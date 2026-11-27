@@ -261,3 +261,40 @@ L["warm4_guides"] = [
           support=_S(["Pour water into 2 cups and leave 1 cup empty.", "Look inside each cup: is there water?"], ["Point to the bottom of each cup.", "Circle the cup with no water."],
                      "“No water at all: empty.”", [{"k": "jug", "scale": False, "jugs": [0.7, 1, 0]}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Fair or not fair: matchline (planned: pair the two plates one to one, left-overs glow)
+# with compare (built) and equal groups; sharing out: equalgroups (plates), counters dealt in rows.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+c = lambda s, i, j=0, **k: bt.card(L, s, i, j, **k)
+ML, EG, CT, CP = bt.ML, bt.EG, bt.CT, bt.CP
+_sb(L, {
+    "warm": [[bt.FG(5), bt.CM(5, "counter", "line"), bt.DC(5)],
+             [o("warm", 1), c("warm", 1), bt.PB(["square", "square"])],
+             [o("warm", 2), bt.NT(10, 13, marker=10), bt.RK(13)],
+             [o("warm", 3), bt.JG(1, 0)]],
+    "prereq": [[bt.CM(5, "strawberry", "line"), CT(5), bt.FG(5)],
+               [ML(2, 4, "apple"), CP(2, 4), CT(6, rows=2)]],
+    "ido": [[ML(4, 2, "strawberry"), CP(4, 2), EG(2, 3, 6, "strawberries")],
+            [EG(2, 3, 6, "strawberries"), CT(6, rows=2), ML(3, 3, "strawberry")]],
+    "wedo": [[ML(4, 4, "shell"), EG(2, 4, 8, "shells"), CP(4, 4)],
+             [ML(3, 3, "car"), EG(2, 3, 6, "cars"), CP(3, 3)],
+             [ML(5, 3, "cookie"), CP(5, 3), EG(2, 4, 8, "cookies")],
+             [EG(3, 3, 9, "dates"), CT(9, rows=3), bt.DC(9, "dice")]],
+    "youdo": [[ML(3, 3, "cookie"), ML(4, 2, "cookie"), EG(2, 3, 6, "cookies")],
+              [ML(3, 1, "apple"), CP(3, 1), EG(2, 2, 4, "apples")],
+              [EG(2, 2, 4, "cookies"), CT(4, rows=2), ML(2, 2, "cookie")],
+              [EG(3, 2, 6, "apples"), CT(6, rows=3)]],
+    "exit": [[ML(5, 2, "strawberry"), CP(5, 2), EG(2, 2, 4, "objects")]],
+})
+_sst(L, {
+    "warm": [(bt.FG(5), bt.CM(5, "counter", "line")), (bt.PB(["square"]), c("warm", 1)), (o("warm", 2), bt.NT(10, 13, marker=10)), (o("warm", 3), o("warm", 3))],
+    "prereq": [(CT(5), bt.CM(5, "strawberry", "line")), (ML(2, 4, "apple"), CP(2, 4))],
+    "ido": [(ML(4, 2, "strawberry"), CP(4, 2)), (EG(2, 3, 6, "strawberries"), CT(6, rows=2))],
+    "wedo": [(ML(4, 4, "shell"), CP(4, 4)), (ML(3, 3, "car"), CP(3, 3)), (ML(5, 3, "cookie"), EG(2, 4, 8, "cookies")), (EG(3, 3, 9, "dates"), CT(9, rows=3))],
+    "youdo": [(ML(4, 2, "cookie"), CP(3, 3)), (ML(3, 1, "apple"), CP(3, 1)), (EG(2, 2, 4, "cookies"), CT(4, rows=2)), (EG(3, 2, 6, "apples"), CT(6, rows=3))],
+    "exit": [(ML(5, 2, "strawberry"), CP(5, 2))],
+})

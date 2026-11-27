@@ -542,6 +542,39 @@ P('numeralwrite', 'Write the number (formation)', 31, 150, 'PK-K', 'K.CC.A.3',
   {'n': 5, 'show_amount': True},
   'Making the numeral with playdough or sand -> tracing on screen -> writing it on paper.',
   near='numcards, tenframe')
+# ---- early years, added 27 Nov (best tools wave, PK lessons B): pattern, map and sequencing ideas with no tool yet
+P('actionpattern', 'Action and sound patterns (clap, stamp)', 32, 150, 'PK-K', 'K.OA (readiness), K.MD.B.3 (readiness)',
+  'A repeating pattern of actions and sounds (clap, stamp, tap, jump) that plays in rhythm while the class joins in, then is translated into colors and letters.',
+  'A strip of action cards (clap, stamp, tap knees, jump, click) built from the setup pattern (AB, AAB, ABB, ABC). Play '
+  'lights each card in turn and plays its sound at a steady beat, looping, so children perform the pattern with their '
+  'bodies; "?" cards at the end ask "What comes next?". Ring the unit of repeat. A Translate button shows the same rule '
+  'as colored cubes, then as letters (clap clap stamp = red red blue = AAB), so children see that one rule can be made '
+  'with different things. Spot-the-mistake mode plays one wrong action.',
+  'pattern ("AB"|"AAB"|"ABB"|"ABC"|"AABB"), actions (["clap", "stamp"]), repeats, blanks, show ("actions"|"colors"|"letters"), mistake, beat (per minute)',
+  {'pattern': 'AAB', 'actions': ['clap', 'clap', 'stamp'], 'repeats': 2, 'blanks': 3},
+  'Clapping and stamping a pattern as a class -> the action strip lit up in rhythm -> the same rule in cubes and letters.',
+  near='patternmaker')
+P('topview', 'Scene and map builder (side view and view from above)', 33, 150, 'PK-K', 'K.G.A.1, K.G.B.5',
+  'Build a small-world scene (houses, trees, roads, toys) on a mat, then switch between the side view and the view from above: the scene becomes a map.',
+  'A mat with a bar of small-world pieces (house, school, tree, road, car, bridge, pond, blocks). Drag pieces on; a '
+  'Turn button tilts the camera from the side view down to the bird\'s-eye view, so each piece becomes its map symbol '
+  '(a roof becomes a square, a tree a circle). Copy mode shows a model scene or a map beside an empty mat to rebuild it '
+  'piece by piece; Route mode draws a path between two places and reads the position words (next to, in front of, '
+  'behind, between, above). Pre-load the pieces at their places so the teacher opens THIS scene.',
+  'items ([[x, y, "house"], ...]), cols, rows, view ("side"|"above"|"both"), copy (true: rebuild a model), route ([[x, y], ...]), words (true)',
+  {'items': [[0, 0, 'house'], [2, 0, 'tree'], [1, 2, 'school']], 'cols': 4, 'rows': 4, 'view': 'both'},
+  'Building with real blocks and toys and looking down on them -> the scene tilting into a map on screen -> reading and drawing a simple map.',
+  near='gridmap, position, shapes3d')
+P('sequencecards', 'Sequence cards (first, then, finally)', 34, 120, 'PK-K', 'K.MD (readiness: time and order)',
+  'Picture cards of a routine or a story (wake up, eat, school; seed, sprout, flower) to drag into order under First, Then, Finally, or to sort into day and night.',
+  'Cards start shuffled under empty First / Then / Finally slots (2 to 5 slots). Drag a card into a slot; Check rings the '
+  'cards in the right order and plays the sentence "First ..., then ..., finally ...". Sort mode gives two labelled '
+  'columns (day / night, morning / afternoon, before / after) to sort the cards into. A days-of-the-week strip mode '
+  'lays out the 7 days in order to find a day, the day after and the day before. Pre-load the problem\'s cards.',
+  'cards (["egg", "crack", "chick"]), order ([0, 1, 2]), slots (["First", "Then", "Finally"]), mode ("order"|"sort"|"week"), groups (["day", "night"]), find ("Thursday")',
+  {'cards': ['seed', 'sprout', 'flower'], 'slots': ['First', 'Then', 'Finally']},
+  'Ordering real photo cards of the class day -> dragging cards into First / Then / Finally on screen -> telling the sequence in words.',
+  near='clock, calendar, numbertrack')
 
 # build priority = rank by estimated use (ties: the order above); best_tools_report.py gives the real counts
 for _i, _t in enumerate(sorted(PLANNED.values(), key=lambda t: (-t['est_problems'], t['priority']))): _t['priority'] = _i + 1

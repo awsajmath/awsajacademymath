@@ -279,3 +279,33 @@ L["warm4_guides"] = [
           support=_S(["Put a feather and a teddy on a real balance.", "Watch which side goes down: the teddy."], ["Point to the low side of the balance.", "Circle what is on it."],
                      "“The heavier side goes down.”", [{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["teddy"]}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Find 0 to 5: countmat (planned: touch each one once, the last number is how many; an empty
+# mat is 0), the five / ten frame (an empty frame is 0), dot cards, fingers (a fist is 0), number cards and track.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+c = lambda s, i, j=0, **k: bt.card(L, s, i, j, **k)
+_sb(L, {
+    "warm": [[bt.SQ(["sun", "moon"], mode="sort", groups=["day", "night"]), o("warm", 0)],
+             [bt.DC(4), bt.CM(4, "counter", "scatter"), bt.TF5(4)],
+             [o("warm", 2), c("warm", 2), bt.PB(["square", "triangle"])],
+             [o("warm", 3), bt.BAL(["teddy"], ["teddy"])]],
+    "prereq": [[bt.DC(0), bt.TF5(0), bt.FG(0)], [bt.FG(3), bt.CM(3, "counter", "line"), bt.CT(3)]],
+    "ido": [[bt.CM(5, "counter", "scatter"), bt.DC(5), bt.TF5(5)], [bt.CM(4, "strawberry", "line"), bt.TF5(4), bt.NT(0, 5, marker=4)]],
+    "wedo": [[bt.TF5(0), bt.FG(0), bt.DC(0)], [bt.CM(0, "beanbag", "scatter"), bt.CT(2), bt.TF5(0)],
+             [bt.DC(3), bt.FG(3), bt.NC(0, 5)]],
+    "youdo": [[bt.CM(2, "ball", "line"), bt.OB("ball", 2), bt.NC(1, 3)], [bt.TF5(0), bt.CM(0, "date", "scatter"), bt.NC(0, 3)],
+              [bt.FG(2), bt.DC(0), bt.NC(0, 2)], [bt.CM(0, "fish", "scatter"), bt.NT(0, 5, marker=0), bt.NC(0, 2)]],
+    "exit": [[bt.DC(0), bt.DC(4), bt.FG(2)]],
+})
+_sst(L, {
+    "warm": [(o("warm", 0), bt.SQ(["sun", "moon"], mode="sort", groups=["day", "night"])), (bt.CT(4), bt.DC(4)), (bt.PB(["square", "triangle"]), c("warm", 2)), (o("warm", 3), o("warm", 3))],
+    "prereq": [(bt.DC(0), bt.TF5(0)), (bt.FG(3, hide=True), bt.CM(3, "counter", "line"))],
+    "ido": [(bt.TF5(5), bt.DC(5)), (bt.CM(4, "strawberry", "line"), bt.NT(0, 5, marker=4))],
+    "wedo": [(bt.FG(0), bt.DC(0)), (bt.CT(2), bt.NC(0, 2)), (bt.FG(3), bt.DC(3))],
+    "youdo": [(bt.OB("ball", 2), bt.NC(1, 3)), (bt.TF5(0), bt.NC(0, 3)), (bt.FG(2), bt.DC(0)), (bt.CM(0, "fish", "scatter"), bt.NT(0, 5, marker=0))],
+    "exit": [(bt.DC(4), bt.DC(0))],
+})

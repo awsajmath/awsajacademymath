@@ -305,3 +305,32 @@ L["warm4_guides"] = [
         support=_S(["Make 2 towers: 4 cubes and 4 cubes.", "Stand them side by side: the same.", "Make 4 and 3: not the same."], ["Draw a line from each dot on one side to a dot on the other.", "None left over: a double."],
                    "“Same on both sides: a double.”", [{"k": "dotcards", "n": 8, "layout": "domino", "parts": [4, 4]}, {"k": "dice", "n": 2, "values": [4, 4], "doubles": True}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. 2-D in 3-D: shapes3d with its flat faces drawn beside it (the print a face makes), the 2-D
+# shape to name, and nets (planned: unfold the box, every face laid flat).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+F = lambda *s: bt.S3(*s, show=["faces2d"])
+S = lambda *s: bt.S2(*s, show=["sides"])
+_sb(L, {
+    "warm": [[o("warm", 0), bt.DC(5), bt.CM(5, "counter", "line")], [o("warm", 1), bt.JG(1, 0)],
+             [bt.CM(10, "apple", "scatter"), o("warm", 2), bt.TF(10)], [o("warm", 3), bt.CU(4, 4), bt.DI(4, 4)]],
+    "prereq": [[o("prereq", 0), S("square"), bt.NETS("cube")], [S("circle", "triangle", "square"), bt.PB(["triangle", "square"])]],
+    "ido": [[F("cube"), S("square"), bt.NETS("cube")], [F("cylinder"), S("circle"), o("ido", 1)]],
+    "wedo": [[F("cuboid"), S("rectangle", "square"), bt.NETS("cuboid")], [F("cone"), S("circle")],
+             [F("cube", "cylinder", "cone", "cuboid"), S("square")], [F("cylinder", "cone"), S("circle")]],
+    "youdo": [[F("cube", "cylinder"), S("circle")], [F("cube"), S("circle", "square", "triangle"), bt.NETS("cube")],
+              [F("cube", "cylinder", "cuboid"), S("rectangle", "square", "circle")], [F("cone"), S("circle")]],
+    "exit": [[F("cube", "cuboid", "cone"), S("square", "circle")]],
+})
+_sst(L, {
+    "warm": [(bt.CT(5), bt.DC(5)), (o("warm", 1), o("warm", 1)), (bt.TF(10), bt.NC(8, 10)), (bt.CU(4, 4), bt.ML(4, 4, "dot"))],
+    "prereq": [(o("prereq", 0), F("sphere", "cube")), (bt.PB(["triangle", "square"]), S("circle", "triangle", "square"))],
+    "ido": [(F("cube"), S("square")), (F("cylinder"), S("circle"))],
+    "wedo": [(F("cuboid"), S("rectangle")), (F("cone"), S("circle")), (F("cube", "cylinder", "cone", "cuboid"), S("square")), (F("cylinder", "cone"), S("circle"))],
+    "youdo": [(F("cube", "cylinder"), S("circle")), (F("cube"), S("circle", "square", "triangle")), (F("cube", "cylinder", "cuboid"), S("rectangle", "square", "circle")), (F("cone"), S("circle"))],
+    "exit": [(F("cube", "cuboid", "cone"), S("square", "circle"))],
+})

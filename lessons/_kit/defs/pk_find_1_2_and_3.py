@@ -258,3 +258,34 @@ L["warm4_guides"] = [
           support=_S(["Thread red, blue, red, blue beads.", "Say the colors. Add the next bead."], ["Point and say each bead color.", "Color the next one."],
                      "“Red, blue, red, blue ... red comes next.”", [{"k": "patternmaker", "pattern": "AB", "items": "colors", "repeats": 2, "blanks": 1}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Find 1, 2 and 3: countmat (planned: touch each one once, the last number is how many),
+# dot cards / fingers / picture counters (2 can look many ways), flashdots (planned) and number cards to match.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+CM, DC, FG, NC = bt.CM, bt.DC, bt.FG, bt.NC
+_sb(L, {
+    "warm": [[o("warm", 0), bt.VE(["yellow"], ["yellow star", "blue star", "red star"])],
+             [o("warm", 1), bt.OBS(("ball", 1, None, "small"), ("ball", 1))],
+             [bt.ML(3, 1, "strawberry"), bt.CP(3, 1), o("warm", 2, 1)],
+             [o("warm", 3), bt.AP("AB", 2, 1), bt.PM("AB", "colors", 2, 1)]],
+    "prereq": [[CM(3, "ball", "line"), bt.OB("ball", 3), bt.TF5(3)], [bt.ML(2, 2, "car", "finger"), FG(2), bt.OB("car", 2)]],
+    "ido": [[CM(3, "pencil", "line"), bt.CT(3), bt.TF5(3)], [DC(2), FG(2), bt.FD(2, "random")]],
+    "wedo": [[DC(3), FG(3), bt.OB("apple", 3)], [DC(1), FG(1), bt.OB("strawberry", 1)],
+             [NC(1, 3), bt.OBS(("ball", 3), ("teddy", 1), ("fish", 2)), CM(3, "ball", "line")]],
+    "youdo": [[DC(3), bt.OBS(("apple", 3), ("duck", 3)), bt.FD(3, "random")], [CM(3, "fish", "line"), NC(1, 3), bt.TF5(3)],
+              [FG(2), NC(1, 3), DC(2)], [NC(1, 3), bt.OBS(("banana", 1), ("cookie", 3), ("bird", 2)), CM(3, "cookie", "line")]],
+    "exit": [[DC(2), FG(2), bt.OB("star", 2)]],
+})
+_sst(L, {
+    "warm": [(o("warm", 0), bt.VE(["yellow"], ["yellow star", "blue star", "red star"])), (o("warm", 1), o("warm", 1)),
+             (bt.ML(3, 1, "counter"), bt.CP(3, 1)), (bt.PM("AB", "colors", 2, 1), o("warm", 3))],
+    "prereq": [(bt.OB("ball", 3), CM(3, "ball", "line")), (bt.ML(2, 2, "car", "finger"), FG(2))],
+    "ido": [(CM(3, "pencil", "line"), bt.TF5(3)), (bt.CT(2), DC(2))],
+    "wedo": [(bt.CT(3), DC(3)), (bt.OB("strawberry", 1), DC(1)), (bt.OBS(("ball", 3), ("teddy", 1), ("fish", 2)), NC(1, 3))],
+    "youdo": [(bt.CT(3), DC(3)), (CM(3, "fish", "line"), NC(1, 3)), (FG(2), NC(1, 3)), (bt.OBS(("banana", 1), ("cookie", 3), ("bird", 2)), NC(1, 3))],
+    "exit": [(bt.CT(2), DC(2))],
+})

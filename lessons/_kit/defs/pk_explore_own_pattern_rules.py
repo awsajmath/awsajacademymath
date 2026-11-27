@@ -291,3 +291,41 @@ L["warm4_guides"] = [
           support=_S(["Close the curtains and turn off the lights: dark like night.", "Open them: light like day."], ["Point to the sun in one picture, the moon in the other.", "Circle the moon: night."],
                      "“The moon and stars come out at night.”", [{"k": "clock", "time": "8:00", "digital": False}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Patterns: patternmaker with this problem's objects (the slide), the same rule in cubes
+# (colors), and actionpattern (planned: clap / stamp the rule, then see it as colors and letters).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+P, A = bt.PM, bt.AP
+_sb(L, {
+    "warm": [[bt.FG(4), bt.CM(4, "counter", "line"), bt.DC(4, "line")],
+             [bt.JG(0.2, 0.95, 0.5), bt.JG(1, 0)],
+             [bt.EG(3, 2, 6, "apples"), bt.CT(6, rows=2), bt.DC(6, "domino")],
+             [bt.SQ(["sun", "moon"], mode="sort", groups=["day", "night"]), bt.CL("8:00", digital=False)]],
+    "prereq": [[P("AB", "objects", 2, 2), A("AB", 2, 2), P("AB", "colors", 2, 2)],
+               [P("AAB", "objects", 2, 1), A("AAB", 2, 1), P("AAB", "colors", 2, 1)]],
+    "ido": [[P("AB", "objects", 3, 0), A("AB", 3, show="letters"), P("AB", "colors", 3, 0)],
+            [P("AB", "objects", 2, 3), P("AB", "colors", 2, 3), A("AB", 2, 3)]],
+    "wedo": [[P("ABC", "colors", 3, 0), P("ABC", "colors", 1, 6), A("ABC", 2)],
+             [P("AAB", "objects", 2, 0), P("AAB", "colors", 1, 3), A("AAB", 2, show="letters")],
+             [P("AB", "colors", 2, 6), bt.CM(8, "counter", "ring"), bt.CT(8, rows=8)],
+             [P("AB", "objects", 3, 0), P("AB", "objects", 3, 0, mistake=4), A("AB", 3, mistake=4)]],
+    "youdo": [[P("AB", "objects", 2, 4), P("AB", "colors", 2, 4), A("AB", 2, 4)],
+              [P("AB", "objects", 3, 0), bt.OBS(("cup", 3, "blue"), ("spoon", 3, "green")), P("AB", "objects", 3, 0, mistake=3)],
+              [P("ABC", "colors", 2, 3), A("ABC", 2, 3)],
+              [P("AAB", "colors", 1, 3), P("AAB", "objects", 2, 0), A("AAB", 2, show="letters")]],
+    "exit": [[P("ABB", "objects", 2, 3), P("ABB", "colors", 2, 3), A("ABB", 2, 3)]],
+})
+_sst(L, {
+    "warm": [(bt.FG(4, hide=True), bt.DC(4, "line")), (bt.JG(0.2, 0.95, 0.5), bt.JG(0.2, 0.95, 0.5)),
+             (bt.CT(6, rows=2), bt.EG(3, 2, 6, "apples")), (bt.SQ(["sun", "moon"], mode="sort", groups=["day", "night"]), bt.CL("8:00", digital=False))],
+    "prereq": [(A("AB", 2, 2), P("AB", "objects", 2, 2)), (P("AAB", "objects", 2, 1), P("AAB", "colors", 2, 1))],
+    "ido": [(P("AB", "objects", 3, 0), P("AB", "colors", 3, 0)), (P("AB", "objects", 2, 3), P("AB", "colors", 2, 3))],
+    "wedo": [(P("ABC", "colors", 1, 6), P("ABC", "colors", 3, 0)), (P("AAB", "colors", 1, 3), A("AAB", 2, show="letters")),
+             (bt.CT(8, rows=8), P("AB", "colors", 2, 6)), (P("AB", "objects", 3, 0, mistake=4), P("AB", "objects", 3, 0))],
+    "youdo": [(P("AB", "objects", 2, 4), P("AB", "colors", 2, 4)), (bt.OBS(("cup", 3, "blue"), ("spoon", 3, "green")), P("AB", "objects", 3, 0)),
+              (P("ABC", "colors", 2, 3), P("ABC", "colors", 2, 3)), (P("AAB", "colors", 1, 3), A("AAB", 2, show="letters"))],
+    "exit": [(P("ABB", "objects", 2, 3), P("ABB", "colors", 2, 3))],
+})

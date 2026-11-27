@@ -262,3 +262,34 @@ L["warm4_guides"] = [
         support=_S(["Lay 2 real ribbons side by side.", "Line up the ends.", "Point to the one that stops first."], ["Put a finger at the start of both ribbons.", "Slide along. Which ends first?"],
                    "“Ends together. The one that stops first is shorter.”", [{"k": "unitmeasure", "mode": "length", "items": [{"name": "green", "len": 8, "color": "green"}, {"name": "purple", "len": 4, "color": "purple"}]}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. 2-D in 3-D: shapes3d with its flat faces drawn beside it (the print a face makes), the 2-D
+# shape to name, and nets (planned: unfold the box, every face laid flat).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+F = lambda *s: bt.S3(*s, show=["faces2d"])
+S = lambda *s: bt.S2(*s, show=["sides"])
+_sb(L, {
+    "warm": [[bt.TF(9), bt.CM(9, "counter", "line"), bt.FG(9)],
+             [bt.SM("plate", "apple", 7, 3, "leave"), bt.CT(7), bt.NT(1, 10, marker=7)],
+             [o("warm", 2), bt.CT(7, rows=2)],
+             [o("warm", 3), bt.ML(8, 4, "ribbon", mode="lengths")]],
+    "prereq": [[F("cylinder", "cube", "cone"), bt.NETS("cube")], [S("circle", "triangle", "square"), bt.PB(["triangle", "square"])]],
+    "ido": [[F("cube"), S("square"), bt.NETS("cube")], [F("cuboid", "cube"), S("rectangle"), bt.NETS("cuboid")]],
+    "wedo": [[F("cylinder"), S("circle"), F("cube", "cylinder", "square pyramid")], [F("cube"), S("square")],
+             [F("cone"), S("circle")], [F("cylinder", "cuboid"), S("circle", "rectangle")]],
+    "youdo": [[F("cube"), S("circle", "square", "triangle")], [F("cylinder"), S("square", "triangle", "circle")],
+              [F("cube", "cylinder", "square pyramid"), S("triangle"), bt.NETS("square pyramid")], [F("cuboid"), S("rectangle")]],
+    "exit": [[F("cone"), S("square", "triangle", "circle")]],
+})
+_sst(L, {
+    "warm": [(bt.TF(9), bt.FG(9)), (bt.CT(7), bt.SM("plate", "apple", 7, 3, "leave")), (o("warm", 2), bt.CT(7, rows=2)), (o("warm", 3), bt.ML(8, 4, "ribbon", mode="lengths"))],
+    "prereq": [(F("cylinder", "cube", "cone"), bt.NETS("cube")), (bt.PB(["triangle", "square"]), S("circle", "triangle", "square"))],
+    "ido": [(F("cube"), S("square")), (F("cuboid", "cube"), S("rectangle"))],
+    "wedo": [(F("cylinder"), S("circle")), (F("cube"), S("square")), (F("cone"), S("circle")), (F("cylinder", "cuboid"), S("circle", "rectangle"))],
+    "youdo": [(F("cube"), S("circle", "square", "triangle")), (F("cylinder"), S("square", "triangle", "circle")), (F("cube", "cylinder", "square pyramid"), S("triangle")), (F("cuboid"), S("rectangle"))],
+    "exit": [(F("cone"), S("square", "triangle", "circle"))],
+})
