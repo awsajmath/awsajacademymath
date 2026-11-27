@@ -2633,6 +2633,17 @@
    "ccss": "2.NBT.B.7"
   },
   {
+   "id": "G2_Subtract_two_numbers_no_exchange",
+   "grade": "G2",
+   "title": "Subtract two numbers (no exchange)",
+   "path": "lessons/g2-subtract-two-numbers-no-exchange/",
+   "sheet": "lessons/g2-subtract-two-numbers-no-exchange/sheet.pdf",
+   "extra": "lessons/g2-subtract-two-numbers-no-exchange/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 3 · Autumn Block 2 · Step 12",
+   "ccss": "2.NBT.B.7"
+  },
+  {
    "id": "G2_Tell_the_time_to_5_minutes",
    "grade": "G2",
    "title": "Tell the time to 5 minutes",
