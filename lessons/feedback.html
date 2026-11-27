@@ -69,6 +69,9 @@ h2.sec{font-size:16px;margin:20px 0 8px}
     <label>Status<select id="fStatus"><option value="open">Open</option><option value="done">Done</option><option value="wontfix">Won't fix</option><option value="all">All</option></select></label>
     <label>Search<input id="fText" type="search" placeholder="Words in the note"></label>
     <button type="button" id="fClear">Clear</button>
+    <button type="button" id="xCopy" title="Copy the notes shown, as text to paste into Claude">📋 Copy for Claude</button>
+    <button type="button" id="xJson" title="Download the notes shown (JSON)">⬇ JSON</button>
+    <button type="button" id="xCsv" title="Download the notes shown (spreadsheet)">⬇ CSV</button>
     <span class="n" id="count"></span>
   </div>
   <div class="grid">
@@ -167,6 +170,42 @@ ${r.reply ? `<div class="ptext">Reply: ${esc(r.reply)}</div>` : ''}
     const dl = $('dlLocal'); if (dl) dl.onclick = () => { const a = document.createElement('a');
       a.href = URL.createObjectURL(new Blob([JSON.stringify(queue(), null, 2)], { type: 'application/json' })); a.download = 'feedback-waiting.json'; a.click(); };
   }
+  // export the notes that match the filters: text for Claude, JSON, CSV
+  const shown = () => { const f = F(); return (state === 'ok' ? rows : []).concat(localRows).filter(r => match(r, f)); };
+  function digest(list) {
+    const out = ['# Awsaj lesson feedback (' + list.length + ' notes, exported ' + new Date().toISOString().slice(0, 16).replace('T', ' ') + ')', ''];
+    const by = new Map(); list.forEach(r => { const k = (r.grade ? r.grade + ' · ' : '') + (r.title || r.lesson || 'site'); if (!by.has(k)) by.set(k, []); by.get(k).push(r); });
+    [...by.keys()].sort().forEach(k => {
+      out.push('## ' + k + (by.get(k)[0].lesson ? ' (' + by.get(k)[0].lesson + ')' : ''));
+      by.get(k).forEach(r => {
+        const where = r.view === 'sheet' ? 'sheet p' + (r.page || '?') : r.view === 'home' ? 'home page' : r.slide ? 'slide ' + r.slide + (r.section ? ' · ' + r.section : '') : (r.section || '');
+        out.push('- [' + (r.id != null ? '#' + r.id : 'waiting') + ' · ' + r.type + (r.tags.length ? ' · ' + r.tags.join(', ') : '') + ' · ' + r.status + '] ' +
+          (r.problemLabel ? r.problemLabel + ': ' : '') + (r.text || '(no note)').replace(/\s+/g, ' '));
+        const d = [];
+        if (r.problemText) d.push('problem: ' + r.problemText.replace(/\s+/g, ' '));
+        if (r.tool) d.push('tool: ' + r.tool + (r.toolCfg ? ' ' + JSON.stringify(r.toolCfg) : '') + (r.toolState ? ' now ' + JSON.stringify(r.toolState) : ''));
+        if (where) d.push('where: ' + where);
+        d.push((r.name || r.teacher || 'no name') + (r.device ? ' · ' + r.device : '') + ' · ' + (r.at || '').slice(0, 16) + (r.version ? ' · ' + r.version : ''));
+        out.push('  ' + d.join(' | '));
+      });
+      out.push('');
+    });
+    return out.join('\n');
+  }
+  function save(name, text, type) { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], { type })); a.download = name; a.click(); }
+  const stamp = () => new Date().toISOString().slice(0, 10);
+  $('xCopy').onclick = async () => {
+    const t = digest(shown());
+    try { await navigator.clipboard.writeText(t); $('xCopy').textContent = '✓ Copied — paste it into Claude'; }
+    catch (e) { save('feedback-for-claude-' + stamp() + '.md', t, 'text/markdown'); $('xCopy').textContent = '✓ Saved as a file'; }
+    setTimeout(() => { $('xCopy').textContent = '📋 Copy for Claude'; }, 3000);
+  };
+  $('xJson').onclick = () => save('feedback-' + stamp() + '.json', JSON.stringify(shown(), null, 2), 'application/json');
+  $('xCsv').onclick = () => {
+    const cols = ['id', 'status', 'type', 'grade', 'lesson', 'title', 'problemLabel', 'problemText', 'tool', 'toolCfg', 'tags', 'text', 'view', 'slide', 'page', 'name', 'teacher', 'device', 'at', 'url', 'version'];
+    const cell = v => { v = v == null ? '' : typeof v === 'object' ? JSON.stringify(v) : String(v); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
+    save('feedback-' + stamp() + '.csv', '\ufeff' + [cols.join(',')].concat(shown().map(r => cols.map(c => cell(r[c])).join(','))).join('\r\n'), 'text/csv');
+  };
   function banner(kind, html) { $('banner').innerHTML = html ? `<div class="banner ${kind}">${html}</div>` : ''; }
   async function load() {
     state = 'loading'; render();
