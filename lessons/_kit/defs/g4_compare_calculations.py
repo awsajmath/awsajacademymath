@@ -15,8 +15,8 @@ NL = lambda a, b, **k: dict({"k": "numberline", "from": a, "to": b}, **k)
 
 WARM4 = [
     calc("7 × 8 =", "56", "Multiplication facts", "fluency"),
-    Wm(wq("Count back in 1s. Write the next number.") + fr("2, 1, 0, {B}"), "−1",
-       "Count back in 1s: 2, 1, 0, ___", "Negative numbers", "last week"),
+    Wm(wq("Count back in 1,000s. Write the next number.") + fr("4,000, 3,000, 2,000, {B}"), "1,000",
+       "Count back in 1,000s: 4,000, 3,000, 2,000, ___", "Place value", "last week"),   # off-grade audit 27 Nov: was counting back past 0 (negative numbers are 6.NS.C)
     Wm(wq("Round 4,372 to the nearest hundred.", None, "{B}"), "4,400", "Round 4,372 to the nearest hundred.", "Rounding", "last month"),
     Wm(wq("A rectangle is 8 cm long and 3 cm wide. Find the perimeter.") + fr("Perimeter = {B} cm"), "22 cm",
        "A rectangle is 8 cm long and 3 cm wide. Find the perimeter.", "Perimeter", "last term"),
@@ -91,7 +91,7 @@ L["guide"] = guide(
     dnm="Do not calculate. Add more: the total is greater. Take away more: less is left (a smaller difference). The same numbers in any order: =.",
     model="Bar models drawn to the same scale: the part that is the same lines up, so the eye sees the part that changes.",
     avoid="Working out both answers. Saying a greater number taken away gives a greater answer.",
-    strands=["multiplication facts (fluency)", "negative numbers (last week)", "rounding (last month)", "perimeter (last term)"],
+    strands=["multiplication facts (fluency)", "place value (last week)", "rounding (last month)", "perimeter (last term)"],
     checks=["361 is greater than 261.", "47 < 74.", "45 + 30 = 75."],
     gate="if students mix up < and >, stop: say the words first (“greater than”, “less than”), then write the symbol: the open side faces the greater number.",
     vocab=[("compare", "look at what is the same and what is different"), ("greater than", "more than: >"), ("less than", "fewer than: <")],
@@ -111,7 +111,7 @@ L["guide"] = guide(
     stems="“___ is the same.” “___ is greater than ___, so ___.” “If I take away more, less is left.”",
     support="Bar model strips, place value counters, a 0 to 1,000 number line.",
 )
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a number line from −5 to 5 for box 2, a number line from 4,300 to 4,400 for box 3 and squared paper for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a number line from 0 to 5,000 for box 2, a number line from 4,300 to 4,400 for box 3 and squared paper for box 4.")
 L["learn_guide"] = gd(intro="In this part we learn 3 words: compare, greater than and less than.",
                       point="983 is in both bars, so we only compare 410 and 510. 510 is greater, so 983 + 510 is greater. We see it in the longer bar, no adding.",
                       ell="Say the words, then the sign: “greater than” (>), “less than” (<). Hands: wide side to the greater number.",
@@ -273,9 +273,9 @@ L["warm4_guides"] = [
     _gd0(intro="We find 7 × 8.", steps=["7 × 4 = 28.", "Double it: 56."], point="8 is double 4, so 7 × 8 is double 7 × 4.", ell="Frame: “7 groups of 8 is ___.”",
          tier2="Multiplication chart: read down the 8 column.", watch="Writing 54. Response: “Double 28.”", tools=[{"k": "multchart", "col": 8, "hit": [7, 8]}],
          support=_S(["Make 7 rows of 8 counters.", "Split into 2 halves of 7 rows of 4: 28 each."], ["Draw a 7 by 8 array split in the middle."], "“28 + 28 = 56.”", [{"k": "array", "rows": 7, "cols": 8, "split": 4, "showTotal": True}])),
-    _gd0(intro="We count back through 0.", steps=["Say 2, 1, 0.", "1 less than 0 is −1.", "Write −1."], point="Numbers keep going below 0: 1 less than 0 is negative 1.", ell="Frame: “1 less than 0 is ___.”",
-         tier2="Number line −5 to 5.", watch="Writing 1. Response: “Going down past 0.”", tools=[NL(-5, 5, jumps=[[2, 1, "−1"], [1, 0, "−1"], [0, -1, "−1"]])],
-         support=_S(["Make a floor number line −5 to 5.", "Step back from 2: 1, 0, −1."], ["Draw −5 to 5. Draw the jumps back."], "“After 0 going down comes −1.”", [NL(-5, 5, jumps=[[2, 1, "−1"], [1, 0, "−1"], [0, -1, "−1"]])])),
+    _gd0(intro="We count back in 1,000s.", steps=["Say 4,000, 3,000, 2,000.", "1,000 less than 2,000 is 1,000.", "Write 1,000."], point="Counting back in 1,000s: only the thousands digit changes.", ell="Frame: “1,000 less than 2,000 is ___.”",
+         tier2="Number line 0 to 5,000 in 1,000s.", watch="Writing 1,900 (took away 100). Response: “Each jump is 1,000.”", tools=[NL(0, 5000, step=1000, labels="all", jumps=[[4000, 3000, "−1,000"], [3000, 2000, "−1,000"], [2000, 1000, "−1,000"]])],
+         support=_S(["Hold 4 thousand counters.", "Take 1 away each time: 3, 2, then 1 thousand."], ["Draw 0 to 5,000 in 1,000s. Draw the jumps back."], "“1,000 less each time.”", [NL(0, 5000, step=1000, labels="all", jumps=[[4000, 3000, "−1,000"], [3000, 2000, "−1,000"], [2000, 1000, "−1,000"]])])),
     _gd0(intro="We round 4,372 to the nearest hundred.", steps=["4,372 is between 4,300 and 4,400.", "Halfway is 4,350.", "4,372 is past halfway: 4,400."], point="We round to the closer hundred: 4,372 is nearer 4,400.",
          ell="Frame: “4,372 is closer to ___.”", tier2="Number line 4,300 to 4,400.", watch="Writing 4,300. Response: “Is 72 past halfway?”",
          tools=[NL(4300, 4400, step=10, labels=[4300, 4350, 4400], marks=[4372])],

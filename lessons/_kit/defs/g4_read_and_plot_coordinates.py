@@ -307,3 +307,6 @@ _warm(L, [
         support=dict(concrete=["Put a counter at 567 on a 500 to 600 number line.", "Is it closer to 500 or 600?"], visual=["Draw a number line 500 to 600 with 550 in the middle.", "Mark 567."],
                      say="“567 is past halfway, so it is nearer 600.”", tools=[{"k": "numberline", "from": 500, "to": 600, "step": 10, "labels": [500, 550, 600], "marks": [567]}])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 4 CCSS: Coordinates are Grade 5 (5.G.A.1)."

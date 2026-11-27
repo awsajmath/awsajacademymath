@@ -252,3 +252,6 @@ L["warm4_guides"] = [
 
 big_boxes(L)
 finish(L)
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 4 CCSS: Volume in cubic units is Grade 5 (5.MD.C.3-4)."

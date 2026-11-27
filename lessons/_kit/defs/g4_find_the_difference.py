@@ -244,3 +244,6 @@ L["warm4_guides"] = [
 for w, g in zip(L["warm4"], L["warm4_guides"]):
     w["guide"] = g
 
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 4 CCSS: Differences across zero with negative numbers are Grade 6-7 (6.NS.C.7, 7.NS.A.1)."

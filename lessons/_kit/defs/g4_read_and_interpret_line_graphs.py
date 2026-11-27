@@ -363,3 +363,6 @@ _warm(L, [
                      visual=["1. Draw jumps of 6 on a number line.", "2. Land on 26."], say="“The same jump each time makes a pattern.”",
                      tools=[{"k": "numberline", "from": 0, "to": 30, "step": 2, "labels": "all", "jumps": [[8, 14, "+6"], [14, 20, "+6"], [20, 26, "+6"]]}])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 4 CCSS: Line graphs are not in the K-5 CCSS (nearest: graphing points, 5.G.A.2)."

@@ -297,3 +297,6 @@ _warm(L, [
        support=dict(concrete=["Put a counter at 6,482 on the number line.", "Which end is closer?"], visual=["Draw the number line with 6,500 in the middle. Mark 6,482."],
                     say="“Before halfway rounds down.”", tools=[{"k": "numberline", "from": 6000, "to": 7000, "step": 100, "labels": [6000, 6500, 7000], "marks": [6482]}])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 4 CCSS: Reflections are transformations, Grade 8 (8.G.A.1), here with coordinates (5.G.A.1)."
