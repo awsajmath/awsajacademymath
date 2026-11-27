@@ -6594,6 +6594,17 @@
    "ccss": "6.RP.A.3"
   },
   {
+   "id": "G5_Ratio_and_fractions",
+   "grade": "G5",
+   "title": "Ratio and fractions",
+   "path": "lessons/g5-ratio-and-fractions/",
+   "sheet": "lessons/g5-ratio-and-fractions/sheet.pdf",
+   "extra": "lessons/g5-ratio-and-fractions/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 6 · Spring Block 1 · Step 4",
+   "ccss": "6.RP.A.1"
+  },
+  {
    "id": "G5_Ratio_problems",
    "grade": "G5",
    "title": "Ratio problems",
@@ -6605,13 +6616,35 @@
    "ccss": "6.RP.A.3"
   },
   {
+   "id": "G5_Read_and_plot_points_in_four_quadrants",
+   "grade": "G5",
+   "title": "Read and plot points in four quadrants",
+   "path": "lessons/g5-read-and-plot-points-in-four-quadrants/",
+   "sheet": "lessons/g5-read-and-plot-points-in-four-quadrants/sheet.pdf",
+   "extra": "lessons/g5-read-and-plot-points-in-four-quadrants/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 6 · Summer Block 2 · Step 2",
+   "ccss": "5.G.A.1"
+  },
+  {
+   "id": "G5_Read_and_write_numbers_to_10000000",
+   "grade": "G5",
+   "title": "Read and write numbers to 10,000,000",
+   "path": "lessons/g5-read-and-write-numbers-to-10000000/",
+   "sheet": "lessons/g5-read-and-write-numbers-to-10000000/sheet.pdf",
+   "extra": "lessons/g5-read-and-write-numbers-to-10000000/extra.pdf",
+   "slides": 16,
+   "wrm": "WRM Year 6 · Autumn Block 1 · Step 3",
+   "ccss": "5.NBT.A.1, 4.NBT.A.2"
+  },
+  {
    "id": "G5_Reason_from_known_facts",
    "grade": "G5",
    "title": "Reason from known facts",
    "path": "lessons/g5-reason-from-known-facts/",
    "sheet": "lessons/g5-reason-from-known-facts/sheet.pdf",
    "extra": "lessons/g5-reason-from-known-facts/extra.pdf",
-   "slides": 16,
+   "slides": 17,
    "wrm": "WRM Year 6 · Autumn Block 2 · Step 17",
    "ccss": "5.NBT.B.5, 3.OA.B.5"
   },
@@ -6627,6 +6660,28 @@
    "ccss": "5.OA.A.1"
   },
   {
+   "id": "G5_Recipes",
+   "grade": "G5",
+   "title": "Recipes",
+   "path": "lessons/g5-recipes/",
+   "sheet": "lessons/g5-recipes/sheet.pdf",
+   "extra": "lessons/g5-recipes/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 6 · Spring Block 1 · Step 10",
+   "ccss": "6.RP.A.3"
+  },
+  {
+   "id": "G5_Reflections",
+   "grade": "G5",
+   "title": "Reflections",
+   "path": "lessons/g5-reflections/",
+   "sheet": "lessons/g5-reflections/sheet.pdf",
+   "extra": "lessons/g5-reflections/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 6 · Summer Block 2 · Step 5",
+   "ccss": "5.G.A.1"
+  },
+  {
    "id": "G5_Round_any_integer",
    "grade": "G5",
    "title": "Round any integer",
@@ -6636,6 +6691,17 @@
    "slides": 19,
    "wrm": "WRM Year 6 · Autumn Block 1 · Step 7",
    "ccss": "4.NBT.A.3, 5.NBT.A.1"
+  },
+  {
+   "id": "G5_Round_decimals",
+   "grade": "G5",
+   "title": "Round decimals",
+   "path": "lessons/g5-round-decimals/",
+   "sheet": "lessons/g5-round-decimals/sheet.pdf",
+   "extra": "lessons/g5-round-decimals/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 6 · Spring Block 3 · Step 3",
+   "ccss": "5.NBT.A.4"
   },
   {
    "id": "G5_Rules_of_divisibility",
@@ -6648,6 +6714,39 @@
    "ccss": "4.OA.B.4"
   },
   {
+   "id": "G5_Scale_drawing",
+   "grade": "G5",
+   "title": "Scale drawing",
+   "path": "lessons/g5-scale-drawing/",
+   "sheet": "lessons/g5-scale-drawing/sheet.pdf",
+   "extra": "lessons/g5-scale-drawing/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 6 · Spring Block 1 · Step 5",
+   "ccss": "6.RP.A.3"
+  },
+  {
+   "id": "G5_Shapes_same_area",
+   "grade": "G5",
+   "title": "Shapes - same area",
+   "path": "lessons/g5-shapes-same-area/",
+   "sheet": "lessons/g5-shapes-same-area/sheet.pdf",
+   "extra": "lessons/g5-shapes-same-area/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 6 · Spring Block 5 · Step 1",
+   "ccss": "3.MD.D.8"
+  },
+  {
+   "id": "G5_Short_division",
+   "grade": "G5",
+   "title": "Short division",
+   "path": "lessons/g5-short-division/",
+   "sheet": "lessons/g5-short-division/sheet.pdf",
+   "extra": "lessons/g5-short-division/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 6 · Autumn Block 2 · Step 9",
+   "ccss": "5.NBT.B.6"
+  },
+  {
    "id": "G5_Similar_shapes",
    "grade": "G5",
    "title": "Similar shapes",
@@ -6657,6 +6756,17 @@
    "slides": 18,
    "wrm": "WRM Year 6 · Spring Block 1 · Step 7",
    "ccss": "6.RP.A.3"
+  },
+  {
+   "id": "G5_Solve_1_step_equations",
+   "grade": "G5",
+   "title": "Solve 1-step equations",
+   "path": "lessons/g5-solve-1-step-equations/",
+   "sheet": "lessons/g5-solve-1-step-equations/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "WRM Year 6 · Spring Block 2 · Step 7",
+   "ccss": "6.EE.B.7"
   },
   {
    "id": "G5_Solve_multi_step_problems",
@@ -6675,8 +6785,8 @@
    "title": "Solve problems with coordinates",
    "path": "lessons/g5-solve-problems-with-coordinates/",
    "sheet": "lessons/g5-solve-problems-with-coordinates/sheet.pdf",
-   "extra": null,
-   "slides": 16,
+   "extra": "lessons/g5-solve-problems-with-coordinates/extra.pdf",
+   "slides": 19,
    "wrm": "WRM Year 6 · Summer Block 2 · Step 3",
    "ccss": "5.G.A.2"
   },
