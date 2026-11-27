@@ -1,4 +1,27 @@
-# qw2 log: G1 content QA wave 3 + 26 Nov additions (assembled from qw2/part*_log.md)
+# qw2 log: G1 content QA wave 3 + 26 Nov additions (27 Nov)
+
+Scope: 87 new-design G1 lessons (not in qa1/qa2 logs, not in r7_fail_ids.txt), 6 reviewers (qw2/part00..05).
+Final state: all 87 audit "problems missing something: 0", check_layout 0 FAIL, slashcheck 0. Every problem has a
+support card; every lesson has 4 warm4_guides, also copied onto L["warm4"][i]["guide"] (render_site reads that field).
+
+## Totals
+reviewed=87 found=364 fixed=334. Not fixed: WARN-only layout (slides-only items where sheet 5 pp + Extra 2 pp are full;
+small pictures held by renderer caps) and 6 omission items in part02 (slides only). Content: math 1, picture 9,
+unanswerable 2, wording 49, teacher-notes 10, money 2, ccss-test-type 5, repeat 55, practice-level 47, tools 54.
+
+## Needs shared fix (merged)
+1. render_site / player: nothing reads L["warm4_guides"]; each def now also sets warm4[i]["guide"] as a workaround.
+2. render_sheet2 / render_sheet_weasy Extra Practice packing: items marked "slides only" while the last Extra page has
+   room (Related facts, Find change, Partition numbers to 100...). Fill leftover space before dropping.
+3. render_sheet2: full-row check box prints first (C, A, B order); pictograms always take a full row; long sums wrap
+   mid-expression (wrap only before "="); pagination left G1_Find_a_quarter page 2 half empty.
+4. Small pictures: picture beside Yes/No does not grow; defs/_yb65 hthermo small in half cells; defs/_yb26 coins_row
+   label reaches rim at r=26; check_layout 50% height FAIL on height-capped coin pictures.
+5. render_site: "&lt;"/"&gt;" in answers double-escaped on slides/guide (fixed in 3 defs by plain < >).
+6. audit.py: does not check support cards / warm4_guides / tools.
+7. Scale tool lacks melon, book, pencil, bottle, can objects.
+8. For Tim: "vertices" kept in G1_Sort_2D_shapes (WRM + CCSS use it; Fixed math words says "corner" to G1).
+
 
 # qw2 part 00 log (G1, content QA wave 3 + 26 Nov additions)
 
