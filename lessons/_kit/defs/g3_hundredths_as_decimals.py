@@ -254,3 +254,57 @@ for p, gg in zip(L["exit"], [
         tier2="Hundred square allowed; no adult prompting.", watch="Writing 3 or 0.03. Note who.",
         reveals="Partitions a decimal."),
 ]): p["guide"] = gg
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, PV, PVD, DG, FB, CLK  # noqa: E402
+
+
+def hd(n, extra=None):
+    """support card: n hundredths as a decimal."""
+    t, h = divmod(n, 10)
+    q = f"0.{t}{h}"
+    return S([f"Shade {n} small square{'s' if n > 1 else ''} on a hundred square" + (f": {t} full column{'s' if t > 1 else ''} and {h} more." if t else "."),
+              f"Each column is 1 tenth. Each small square is 1 hundredth.", f"{t} tenth{'s' if t != 1 else ''} and {h} hundredth{'s' if h != 1 else ''} is {q}."],
+             [f"Draw an O t h chart. Write 0 ones, {t} tenths, {h} hundredths.", f"Read: {q}."],
+             "“The second place after the point is hundredths.”", [DG(n), PVD(q)], extra)
+
+
+done(L, warm=[
+    wmul(9, 7),
+    W("In this box we find the value of the 7 in 572.", ["Say the columns: hundreds, tens, ones.", "The 7 is in the tens.", "It is worth 70."],
+      "A digit's value depends on its column.", "Frame: “The 7 is in the ___ column. It is worth ___.”", "Build 572 with base 10 blocks.",
+      "Writing 7. Response: “7 what? Which column is it in?”", [PV(572, ["H", "T", "O"])],
+      S(["Build 572: 5 flats, 7 rods, 2 cubes.", "The 7 rods are 7 tens: 70."], ["Write 572 in an H T O chart.", "Circle the 7. Read the column: tens."], "“7 tens is 70.”", [PV(572, ["H", "T", "O"])])),
+    W("In this box we subtract 5 eighths − 2 eighths.", ["Both are eighths.", "5 − 2 = 3.", "3 eighths."],
+      "Same denominator: subtract the numerators. The parts stay eighths.", "Frame: “5 eighths take away 2 eighths is ___ eighths.”", "Shade 5 eighths on a strip. Cross out 2.",
+      "Writing 3/0 or 3/16. Response: “The parts are still eighths.”", [FB(8, 5)],
+      S(["Fold a strip into 8 parts. Shade 5.", "Cover 2 shaded parts. Count what is left: 3."], ["Draw a bar in 8 parts. Shade 5. Cross out 2.", "3 eighths are left."], "“Take away parts. The part size stays.”", [FB(8, 5), FB(8, 3)])),
+    W("In this box we read the time 9:15.", ["The hour hand is just past 9.", "The minute hand is on 3: 15 minutes.", "9:15, quarter past 9."],
+      "Read the hour, then the minutes past.", "Frame: “It is ___ : ___.”", "Set a real clock to 9:15.",
+      "Writing 3:09 (reads the hands the wrong way). Response: “Short hand is the hour.”", [CLK("9:15")],
+      S(["Set a real clock to 9:15.", "Count the minute hand in 5s: 15."], ["Draw a clock. Shade 1 quarter after 12.", "Write 9:15."], "“Quarter past is 15 minutes.”", [CLK("9:15")])),
+], sup={
+    "prereq": [
+        S(["Shade 1 column of a hundred square: 1 tenth.", "Count the small squares in it: 10."], ["Draw a tenth strip next to 10 hundredth squares.", "Same size."], "“1 tenth is 10 hundredths.”", [DG(10)]),
+        S(["Fold a strip into 10 parts. Shade 3.", "3 tenths: 0.3."], ["Draw an O t chart: 0, 3.", "Read: 0.3."], "“3 tenths is 0.3.”", [FB(10, 3), PVD("0.3")]),
+        S(["Fold a strip into 10 parts.", "All 10 parts fill the strip: 1 whole."], ["Draw the bar. Shade all 10.", "10 tenths = 1."], "“10 tenths make 1 whole.”", [FB(10, 10)]),
+    ],
+    "ido": [
+        S(["Shade 3 small squares on one hundred square and 3 columns on another.", "3 hundredths = 0.03. 3 tenths = 0.3."], ["Write both in an O t h chart.", "The 3 is in a different place."], "“3 hundredths is smaller than 3 tenths.”", [DG(3), DG(30)]),
+        hd(10, "10 hundredths is 1 tenth: 0.1."),
+        hd(13),
+    ],
+    "wedo": [
+        S(["Shade 6 small squares: 6 hundredths.", "6 hundreds would be 600: far bigger."], ["Write 0.06 in the O t h chart.", "The 6 is after the point: hundredths."], "“Hundredths, not hundreds.”", [DG(6), PVD("0.06")]),
+        hd(36), hd(14), hd(48, "0.48 is 4 tenths and 8 hundredths."),
+    ],
+    "youdo": [
+        hd(24), hd(9), hd(25), hd(35),
+        S(["Build 300 with 3 hundred flats. Shade 3 small squares on a hundred square.", "300 is big. 0.03 is tiny."], ["Write 300 and 0.03 in one chart.", "Hundreds are left of the ones. Hundredths are right of the point."],
+          "“Hundreds and hundredths are different.”", [PV(300, ["H", "T", "O"]), PVD("0.03")]),
+        hd(40, "4 tenths is 40 hundredths: 0.40 = 0.4."),
+        S(["Shade 6 columns of a hundred square.", "6 columns = 6 tenths = 0.6. Count the squares: 60 hundredths."], ["Write 0.6 and 0.60 in a chart.", "Both cover the same."], "“6 tenths is 60 hundredths. Both are right.”", [DG(60), PVD("0.60")]),
+        S(["Shade 12 squares: 1 column and 2 more.", "Shade 12 squares a different way: 12 squares anywhere."], ["Draw 2 hundred squares. Shade 12 in each, 2 ways.", "Both are 0.12."], "“Any 12 small squares is 0.12.”", [DG(12)]),
+    ],
+    "exit": [hd(82), hd(36, "0.36 is 3 tenths and 6 hundredths.")],
+})

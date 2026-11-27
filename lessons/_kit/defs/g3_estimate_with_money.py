@@ -182,3 +182,67 @@ attach(L, {
     ],
 })
 keep_amounts(L)
+
+# ---------- 27 Nov gap fix: warm-up box notes, a support card on every problem (defs/_g3gap.py)
+from defs._g3gap import done, S, W, wmul, wsub, NL, MON, PV, BAR  # noqa: E402
+
+
+def amt(r, d):
+    return f"QR {r} and {d} dh" if d else f"QR {r}"
+
+
+def rr(r, d):
+    """support card: round QR r and d dh to the nearest riyal."""
+    to = r + 1 if d >= 50 else r
+    side = "50 dh or more: round up" if d >= 50 else "less than 50 dh: round down"
+    return S([f"Make a floor line from QR {r} to QR {r + 1}. Put a sticky note at the halfway, QR {r} and 50 dh.", f"Stand on {amt(r, d)}: {side}.", f"It rounds to QR {to}."],
+             [f"Draw the line in dirhams: {r * 100} to {(r + 1) * 100}. Mark {r * 100 + 50}.", f"Mark {r * 100 + d}. Which end is nearer?"],
+             "“50 dh or more rounds up.”", [NL(r * 100, (r + 1) * 100, 10, labels="ends", marks=[r * 100 + 50, r * 100 + d])])
+
+
+def r10(n):
+    lo = n // 10 * 10
+    to = lo + 10 if n % 10 >= 5 else lo
+    return S([f"Make a floor line from {lo} dh to {lo + 10} dh. Stand on {n} dh.", f"Walk to the nearer end: {to} dh."], [f"Draw the line. Mark the halfway {lo + 5}.", f"{n} is {'past' if n % 10 >= 5 else 'before'} halfway."],
+             f"“{n} dh is nearer {to} dh.”", [NL(lo, lo + 10, 1, labels="ends", marks=[lo + 5, n])])
+
+
+def tot(items, enough=None):
+    rs = [r + (1 if d >= 50 else 0) for r, d in items]
+    st = [f"Round each price to the nearest riyal: " + ", ".join(f"{amt(r, d)} is about QR {x}" for (r, d), x in zip(items, rs)) + ".", f"Add the rounded riyals: {' + '.join(map(str, rs))} = {sum(rs)}."]
+    if enough: st.append(f"Compare with QR {enough}.")
+    return S(st, ["Draw a bar model. Write each rounded price in a part.", "The whole is the estimate."], "“Round first. Then add.”", [BAR(rs, unit="QR")])
+
+
+done(L, warm=[
+    wmul(7, 8),
+    W("In this box we change QR 2 and 45 dh to dirhams.", ["QR 1 is 100 dh, so QR 2 is 200 dh.", "Add the 45 dh.", "245 dh."],
+      "Riyals are hundreds of dirhams.", "Frame: “QR 2 and 45 dh is ___ dh.”", "Show 2 play QR 1 notes and 45 dh in coins.",
+      "Writing 2,45 or 47. Response: “QR 2 is 200 dh. Then add 45.”", [MON([1, 1], [25, 10, 10]), PV(245, ["H", "T", "O"])],
+      S(["Lay 2 QR 1 notes and 45 dh in coins.", "Count: 100, 200, then 45 more: 245."], ["Draw an H T O chart: 2, 4, 5.", "Read: 245."], "“2 riyals is 200 dirhams.”", [PV(245, ["H", "T", "O"])])),
+    W("In this box we round 352 to the nearest 100.", ["352 is between 300 and 400.", "The tens digit is 5: 5 or more rounds up.", "400."],
+      "Find the 2 hundreds on each side. Which is nearer?", "Frame: “352 is nearer ___.”", "Use a number line from 300 to 400.",
+      "Writing 300 or 350. Response: “Is 352 past the halfway, 350?”", [NL(300, 400, 10, labels="ends", marks=[350, 352])],
+      S(["Make a floor line from 300 to 400. Stand on 352.", "It is just past halfway: walk to 400."], ["Draw the line. Mark the halfway 350.", "352 is past 350: round up."], "“352 is nearer 400.”", [NL(300, 400, 10, labels="ends", marks=[350, 352])])),
+    wsub(1000, 350),
+], sup={
+    "prereq": [
+        r10(46),
+        S(["Make a floor line from QR 6 to QR 7.", "Fold it in half: QR 6 and 50 dh."], ["Draw the line in dirhams: 600 to 700.", "Halfway is 650."], "“Half of 100 dh is 50 dh.”", [NL(600, 700, 10, labels="ends", marks=[650])]),
+        S(["Lay 3 QR 1 notes and 40 dh in coins.", "Count: 100, 200, 300, then 40 more: 340 dh."], ["Draw an H T O chart: 3, 4, 0.", "Read: 340."], "“3 riyals is 300 dirhams.”", [MON([1, 1, 1], [25, 10, 5]), PV(340, ["H", "T", "O"])]),
+    ],
+    "ido": [rr(6, 55), r10(234), tot([(4, 85), (2, 70)])],
+    "wedo": [
+        rr(8, 49), r10(395),
+        S(["Round each thing to the nearest riyal: QR 6 and 95 dh is about QR 7. QR 2 and 80 dh is about QR 3.", "Add: 7 + 3 = 10. Both rounded up, so the real total is less than QR 10: enough."], ["Draw a bar model: 7 and 3. The whole is 10.", "Put QR 10 under it."], "“Round first. Then compare.”", [MON([5, 5], []), BAR([7, 3], unit="QR")]),
+        tot([(4, 12), (5, 89)]),
+    ],
+    "youdo": [
+        rr(5, 20), rr(7, 80), r10(146), tot([(3, 10), (4, 95)]), rr(6, 50),
+        S(["Make a floor line from QR 3 to QR 5. Mark QR 3 and 50 dh and QR 4 and 50 dh.", "Every amount between those 2 marks rounds to QR 4."], ["Draw the line in dirhams: 300 to 500. Mark 350 and 450.", "Circle the amounts between them."],
+          "“QR 4 is the nearest riyal for everything from QR 3 and 50 dh to just under QR 4 and 50 dh.”", [NL(300, 500, 10, labels="ends", marks=[350, 400, 450])]),
+        tot([(5, 85), (2, 10), (3, 90)], enough=12),
+        S(["Round the bag to the nearest riyal: QR 9.", "Count on from QR 9 to QR 20 with play notes: 11."], ["Draw a bar of QR 20. Mark QR 9 for the bag.", "The other part is the change: about QR 11."], "“Round first. Then subtract.”", [BAR([9, "?"], whole=20, unit="QR")]),
+    ],
+    "exit": [rr(6, 55), tot([(4, 85), (2, 70)])],
+})
