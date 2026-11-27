@@ -10,6 +10,7 @@ from lessons import yes_no, lines
 from defs._yb43 import N, attach, finish_warm, guide, gd, fr, frs, wq, Wm, calc, mc, choices, big, finish36
 from defs._yb40 import tf_rows
 from defs._yb62 import nl0, thermo, table, gurl
+from defs._yb13 import sized
 
 M = "−"
 NL = lambda **k: nl0(-8, 8, 1, W_=560, fs=22, **k)
@@ -30,7 +31,7 @@ L = dict(
     ccss="6.NS.C.6",
     wrm="WRM Year 6 · Autumn Block 1 · Step 8",
     prereq=[
-        dict(q=wq("Find the missing number.", nl0(-4, 4, 1, W_=300, fs=22, blanks=(-2,))), a="−2", slide="Find the missing number on the line: −4, −3, ___, −1, 0"),
+        dict(q="Find the missing number." + big(f"{M}4, {M}3, {{B}}, {M}1, 0"), a="−2", slide="Find the missing number on the line: −4, −3, ___, −1, 0"),
         dict(q='<p class="big">5 − 8 =</p>', a="−3", slide="5 − 8 = ___ (use a number line)", calc=True),
         dict(q="Which is colder? Circle." + choices(["2 °C", f"{M}3 °C"]), a="−3 °C", slide="Which is colder: 2 °C or −3 °C?"),
     ],
@@ -44,8 +45,8 @@ L = dict(
     ido=[
         dict(wide=True, prompt="Find 4 less than 1.", svg=NL(jumps=[(1, 0, "1"), (0, -3, "3")], marks=(1,)), work=big(f"1 − 4 = {{B}}"), a="−3",
              notes="Jump 1 to get to 0. 3 more jumps past 0: −3."),
-        dict(prompt="The temperature is 9 °C. At night it is −4 °C. Find the difference.", svg=thermo(-6, 10, 1, at=9, label_every=2, H=400, fs=34, w=200,
-             arrows=[(9, "day"), (-4, "night")]), work=fr("{B} degrees"), a="13 degrees",
+        dict(prompt="The temperature is 9 °C. At night it is −4 °C. Find the difference.", svg=sized(thermo(-6, 10, 1, at=9, label_every=2, H=400, fs=34, w=200,
+             arrows=[(9, "day"), (-4, "night")]), 4.5), work=fr("{B} degrees"), a="13 degrees",
              notes="9 down to 0 is 9. 0 down to −4 is 4. 9 + 4 = 13."),
         dict(prompt="Complete.", work=frs(f"{M}3 + 5 = {{B}}", f"{M}4 + 4 = {{B}}"), a="2. 0.", notes="−3 to 0 is 3 jumps. 2 more: 2. −4 + 4 lands on 0."),
     ],
@@ -64,7 +65,7 @@ L = dict(
         dict(stars=1, prompt="Which is warmer? Circle 1.", work=mc([f"{M}6 °C", f"{M}2 °C", f"{M}9 °C"]), a="b) −2 °C"),
         dict(stars=2, prompt="Complete.", work=frs(f"{M}1 − 3 = {{B}}", f"{M}4 + 7 = {{B}}"), a="−4. 3."),
         dict(stars=2, prompt="A lift is on floor 3. It goes down 5 floors. Which floor is it on now?", work=fr("floor {B}"), a="floor −2"),
-        dict(stars=2, prompt="Find the difference between −6 °C and 8 °C.", svg=thermo(-8, 10, 2, label_every=1, H=400, fs=34, w=200), work=fr("{B} degrees"), a="14 degrees"),
+        dict(stars=2, prompt="Find the difference between −6 °C and 8 °C.", svg=sized(thermo(-8, 10, 2, label_every=1, H=400, fs=34, w=200), 4.5), work=fr("{B} degrees"), a="14 degrees"),
         dict(stars=3, wide=True, prompt="Circle True or False for each one.", work=tf_rows(f"{M}5 &gt; {M}3", f"{M}2 + 6 = 4", f"0 − 7 = {M}7"),
              a="False (−5 is less than −3). True. True."),
         dict(stars=3, wide=True, work=True, prompt="At 6 am it is −4 °C. By 12 pm it is 9 degrees warmer. By 8 pm it is 6 degrees colder than at 12 pm. What is the temperature at 8 pm?",
@@ -167,3 +168,78 @@ attach(L, {
     ],
 })
 finish36(L)
+
+
+# ---------- 26 Nov: Visual / concrete support card on every problem + warm-up guides (QA qw6 part 4)
+from lessons import _gd as _gd26
+def _S(c, v, s, t, i=None):
+    return dict(concrete=c, visual=v, say=s, tools=t, **({"ideas": i} if i else {}))
+def _X(start, chg, ans, lo=-8, hi=8):
+    d = "right" if chg > 0 else "left"
+    to0 = abs(start)
+    rest = abs(chg) - to0
+    jumps = [[start, 0, str(to0)], [0, ans, str(rest)]] if (start > 0) != (ans > 0) and start != 0 and ans != 0 else [[start, ans, str(abs(chg))]]
+    return _S(["Make a floor number line with tape: 0 in the middle.", f"Stand on {start}. Step {abs(chg)} steps {d}, counting each step.", f"Stop: {ans}."],
+              [f"Draw a number line from {lo} to {hi}.", f"Jump from {start} to 0 first, then past 0." if len(jumps) == 2 else f"Draw the jump from {start}.", f"Land on {ans}."],
+              "“How far to 0? How far past 0?”", [NLT(lo, hi, jumps, [start])])
+def _DF(hi_, lo_, unit="degrees"):
+    return _S([f"Use a thermometer or a vertical floor line.", f"Count the steps from {lo_} up to 0: {abs(lo_)}.", f"Count from 0 up to {hi_}: {hi_}. Add: {hi_ + abs(lo_)} {unit}."],
+              ["Draw a vertical line with 0 marked.", f"Draw 2 jumps: {lo_} to 0 and 0 to {hi_}.", f"{abs(lo_)} + {hi_} = {hi_ + abs(lo_)}."],
+              "“The difference across 0: to 0, then past 0.”", [NLT(lo_ - 1, hi_ + 1, [[lo_, 0, str(abs(lo_))], [0, hi_, str(hi_)]])])
+_SUP = {
+    "prereq": [
+        _S(["Floor number line: stand on 0, step left: −1, −2.", "The gap between −3 and −1 is −2."], ["Draw the line. Count left from 0 to the box."], "“Left of 0 is negative.”", [NLT(-4, 4)]),
+        _X(5, -8, -3),
+        _S(["Hold a thermometer picture.", "Put a finger on 2 and on −3. −3 is lower: colder."], ["Draw a thermometer from −5 to 5. Mark both."], "“Lower is colder.”", [NLT(-5, 5, [], [-3, 2])]),
+    ],
+    "ido": [_X(1, -4, -3), _DF(9, -4), _X(-3, 5, 2)],
+    "wedo": [
+        _X(-3, 5, 2),
+        _S(["Mark the 4 cities on a vertical floor line.", "Count from Oslo (−5) to 0, then to Madrid (7): 12.", "Count Moscow (−8) to 0, then to Doha (16): 24."],
+           ["Draw a thermometer from −10 to 20.", "Draw 2 jumps for each pair."], "“To 0, then past 0.”", [NLT(-10, 20, [[-5, 0, "5"], [0, 7, "7"]]), NLT(-10, 20, [[-8, 0, "8"], [0, 16, "16"]])]),
+        _DF(11, -5, "m"),
+        _S(["Write each number on a card.", "Put the cards on a floor number line.", "Read them from left to right."], ["Mark each number on a line from −8 to 4.", "Write them from left to right."],
+           "“Further left is smaller.”", [NLT(-8, 4, [], [-7, -4, -2, 0, 3])]),
+    ],
+    "youdo": [
+        _S(["Floor number line: stand on 0, count left −1, −2 … and right 1, 2.", "Say each missing number."], ["Count from 0 to each box."], "“Count from 0.”", [NLT(-6, 4)]),
+        _X(3, -5, -2),
+        _S(["Mark −6, −2 and −9 on a thermometer picture.", "The highest one is warmest: −2."], ["Draw a thermometer from −10 to 0. Mark the 3."], "“Higher is warmer.”", [NLT(-10, 0, [], [-9, -6, -2])]),
+        _X(-4, 7, 3),
+        _S(["Make a vertical floor line: floors −5 to 5.", "Stand on floor 3. Go down 5 steps: 3 to 0, then 2 more: −2."], ["Draw the lift line. Draw the jumps 3 and 2."], "“Floors below 0 are negative.”",
+           [NLT(-5, 5, [[3, 0, "3"], [0, -2, "2"]], [3])]),
+        _DF(8, -6),
+        _S(["Check each sentence on a floor line with a counter.", "−5 is left of −3: smaller. −2 + 6 = 4. 0 − 7 = −7."], ["Draw each on the number line."], "“Use the line to test it.”",
+           [NLT(-8, 8, [[-2, 4, "6"], [0, -7, "7"]], [-5, -3])]),
+        _S(["Use a thermometer picture with a clip.", "Start at −4. Move up 9: 5. Move down 6: −1."], ["Draw the thermometer. Draw the 2 jumps."], "“One change at a time.”",
+           [NLT(-5, 6, [[-4, 5, "9"], [5, -1, "6"]], [-4])]),
+    ],
+    "exit": [_X(2, -6, -4), _DF(7, -3)],
+}
+for _k, _rows in _SUP.items():
+    assert len(_rows) == len(L[_k]), (_k, len(_rows), len(L[_k]))
+    for _p, _s in zip(L[_k], _rows):
+        _p["guide"] = _p["guide"] + _gd26(support=_s)
+L["warm4_guides"] = [
+    _gd26(intro="In this box we multiply 7 by 8.", steps=["Think 7 × 4 = 28.", "Double it: 56."], point="8 is double 4, so 7 × 8 is double 7 × 4.",
+          ell="Frame: “7 times 8 is ___.”", tier2="Multiplication chart, column 8.", watch="Writing 54 or 63. Response: “Double 28.”", tools=[{"k": "multchart", "col": 8, "hit": [7, 8]}],
+          support=_S(["Make 7 rows of 8 counters.", "Count 7 rows of 4, then double: 56."], ["Draw a 7 by 8 array split in half."], "“Double 7 fours.”", [{"k": "array", "rows": 7, "cols": 8, "split": 4}])),
+    _gd26(intro="In this box we round 4,762 to the nearest 100.", steps=["It is between 4,700 and 4,800.", "Look at the tens: 6.", "6 rounds up: 4,800."],
+          point="4,762 is past 4,750 (halfway), so it is closer to 4,800.", ell="Frame: “It rounds to ___.”", tier2="Number line 4,700 to 4,800.",
+          watch="Writing 4,700. Response: “Is it past halfway?”", tools=[{"k": "numberline", "from": 4700, "to": 4800, "step": 10, "labels": "ends", "marks": [4750, 4762]}],
+          support=_S(["Put 4,762 on a place value chart.", "Cover the tens and ones; look at the tens digit: 6, round up."], ["Number line 4,700 to 4,800. Mark 4,750 and 4,762."],
+                     "“Which hundred is it closer to?”", [{"k": "numberline", "from": 4700, "to": 4800, "step": 10, "labels": "ends", "marks": [4750, 4762]}])),
+    _gd26(intro="In this box we add 2,450 and 380.", steps=["Ones: 0. Tens: 5 + 8 = 13: write 3, exchange 1 hundred.", "Hundreds: 4 + 3 + 1 = 8.", "2,830."],
+          point="10 tens make 1 hundred, so 13 tens is 1 hundred and 3 tens.", ell="Frame: “The total is ___.”", tier2="Place value counters.",
+          watch="Writing 2,730 (lost the exchanged hundred). Response: “13 tens: exchange 10 tens.”", tools=[{"k": "column", "op": "+", "a": "2,450", "b": 380}],
+          support=_S(["Make 2,450 and 380 with place value counters.", "13 tens: exchange 10 tens for 1 hundred.", "Count: 2,830."], ["Number line: 2,450 + 300 = 2,750, + 80 = 2,830."],
+                     "“10 tens make 1 hundred.”", [{"k": "pvchart", "digits": "2,450", "cols": ["Th", "H", "T", "O"]}, {"k": "numberline", "from": 2400, "to": 2900, "step": 50, "marks": [2450, 2750, 2830]}])),
+    _gd26(intro="In this box we subtract 1,250 from 6,000.", steps=["Count on from 1,250 to 2,000: 750.", "2,000 to 6,000: 4,000.", "750 + 4,000 = 4,750."],
+          point="Counting on finds the difference without many exchanges across the zeros.", ell="Frame: “6,000 take away 1,250 is ___.”", tier2="Number line.",
+          watch="Writing 5,250 (took the smaller digit from the bigger). Response: “Count on from 1,250.”", tools=[{"k": "column", "op": "-", "a": "6,000", "b": "1,250"}],
+          support=_S(["Make 6,000 with thousands counters. Exchange 1 thousand for 10 hundreds, 1 hundred for 10 tens.", "Take away 1,250. Count: 4,750."],
+                     ["Number line: 1,250 → 2,000 (750) → 6,000 (4,000)."], "“Count on to find the difference.”",
+                     [{"k": "numberline", "from": 1000, "to": 6000, "step": 250, "marks": [1250, 2000, 6000]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]):
+    _w["guide"] = _g

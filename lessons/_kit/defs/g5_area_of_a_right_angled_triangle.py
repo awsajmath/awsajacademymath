@@ -273,3 +273,6 @@ L["warm4_guides"] = [
         support=_S(["Take 18 counters.", "Share them one by one into 2 groups.", "Count one group: 9."], ["Bar of 18 in 2 equal parts. One part is 9."], "“1 half: 2 equal parts, take 1.”",
                    [{"k": "equalgroups", "groups": 2, "each": 9, "total": 18}, {"k": "barmodel", "mode": "share", "total": 18, "groups": 2, "each": "?", "answer": 9}])),
 ]
+
+# the renderer reads each warm-up box guide from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

@@ -327,3 +327,6 @@ L["warm4_guides"] = [
         support=_S(["Shade 3.47 on decimal grids: 3 whole grids and 47 hundredths.", "47 hundredths is nearer 50 than 40: 3.5."], ["Draw a number line 3.4 to 3.5. Mark 3.45 and 3.47."],
                    "“Which tenth is it nearer?”", [{"k": "decimalgrid", "shaded": 47}, {"k": "numberline", "from": 3.4, "to": 3.5, "step": 0.01, "decimals": 2, "labels": [3.4, 3.45, 3.5], "marks": [3.47]}])),
 ]
+
+# the renderer shows a warm-up box note from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

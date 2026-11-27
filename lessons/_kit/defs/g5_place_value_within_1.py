@@ -55,8 +55,8 @@ L = dict(
         dict(prompt="Write 0.208 in the chart.", svg=dg(None, None, None, None), a="0, 2, 0, 8"),
     ],
     youdo=[
-        dict(stars=1, prompt="Write the number.", svg=ch(0, 2, 5, 7), work=fr("The number is {B}."), a="0.257"),
-        dict(stars=1, prompt="Write the number.", svg=ch(0, 7, 0, 4), work=fr("The number is {B}."), a="0.704"),
+        dict(stars=1, wide=True, prompt="Write the number.", svg=ch(0, 2, 5, 7), work=fr("The number is {B}."), a="0.257"),
+        dict(stars=1, wide=True, prompt="Write the number.", svg=ch(0, 7, 0, 4), work=fr("The number is {B}."), a="0.704"),
         dict(stars=1, prompt="Write the value of the 9.", work=big("0.392") + fr("The 9 is worth {B}."), a="0.09 (9 hundredths)"),
         dict(stars=2, prompt="Complete.", work=frs("0.648 = 0.6 + {B} + 0.008", "0.405 = {B} + 0.005"), a="0.04; 0.4"),
         dict(stars=2, prompt="Circle all that have 3 hundredths.", work=mc(["0.135", "0.03", "0.3", "0.703"]),
@@ -173,3 +173,79 @@ attach(L, {
           "Read aloud.", "Writing 0.5 + 0.7 + 0.3. Note it.", reveals="Knows the value of each digit."),
     ],
 })
+
+
+# ---- 26 Nov additions: support card on every problem, warm-up guides, tools pre-loaded with each problem's numbers ----
+from lessons import _gd as _gdl
+
+
+def SC(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _support(L, cards, warm):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            kw = getattr(g, "kw", None)
+            if kw is not None:
+                kw = dict(kw, support=s); kw.setdefault("tools", s["tools"])
+                g2 = type(g)(_gdl(**kw)); g2.kw = kw; p["guide"] = g2
+            else:
+                p["guide"] = ("" if "gtools" in g else _gdl(tools=s["tools"])) + g + _gdl(support=s)
+    assert len(warm) == 4
+    L["warm4_guides"] = [_gdl(**w) for w in warm]
+    for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+def _pv(num):
+    t, h, th = num[2], num[3], num[4]
+    return SC([f"Put {t} tenth, {h} hundredth and {th} thousandth counters on a place value chart.", "Read each column from left to right." + (" An empty column gets a 0." if "0" in (t, h, th) else ""),
+               f"Write the digits after the point: {num}."],
+              [f"Decimal grid: {t} columns (tenths) and {h} small squares (hundredths) shaded = {int(t) * 10 + int(h)} hundredths.", f"Then {th} thousandths more: {num}."],
+              "“Each counter's column gives its value. 10 of a place make 1 of the place to its left.”", [PVD(num), DG(int(t) * 10 + int(h))])
+_support(L, {
+    "prereq": [SC(["Put 10 tenth counters in the tenths column.", "Swap them for 1 one counter."], ["Bar of 1 whole cut into 10 tenths."], "“10 tenths make 1 whole.”", [{"k": "fractionbar", "den": 10, "shaded": 10}, PVD("1")]),
+               SC(["Shade 5 parts of a 10-part strip.", "5 tenths is half the strip: 0.5."], ["Number line 0 to 1 in tenths: 0.5 is the 5th tick."], "“0.5 is 5 tenths.”", [{"k": "fractionbar", "den": 10, "shaded": 5}, PVD("0.5")]),
+               SC(["Shade 34 squares on a hundred grid: 3 full columns and 4 more.", "3 columns = 3 tenths; 4 squares = 4 hundredths."], ["Place value chart: 3 tenths, 4 hundredths."], "“A column of the grid is 1 tenth = 10 hundredths.”", [DG(34), PVD("0.34")])],
+    "ido": [_pv("0.352"),
+            SC(["Put 10 thousandth counters together; swap for 1 hundredth.", "10 hundredths: swap for 1 tenth. 10 tenths: swap for 1 one."], ["Draw the chart with arrows: × 10 to the left each time."],
+               "“10 of a place make 1 of the next place to the left.”", [PVD("0.001"), DG(10)])],
+    "wedo": [_pv("0.063"),
+             SC(["Build 0.381 with counters: 3 tenths, 8 hundredths, 1 thousandth.", "Pull each column apart: 0.3, 0.08, 0.001."], ["Bar: 0.381 split into 3 parts: 0.3 + 0.08 + 0.001."], "“Each column is one part.”", [PVD("0.381")]),
+             _pv("0.208")],
+    "youdo": [_pv("0.257"), _pv("0.704"),
+              SC(["Build 0.392 with counters.", "The 9 sits in the hundredths column: 9 hundredths = 0.09."], ["Hundred grid: 9 small squares (hundredths) shaded."], "“The column gives the value of the digit.”", [PVD("0.392"), DG(9)]),
+              SC(["Build 0.648 and 0.405 with counters.", "Take each column out on its own."], ["Bar: 0.648 = 0.6 + 0.04 + 0.008; 0.405 = 0.4 + 0 + 0.005."], "“An empty column adds nothing.”", [PVD("0.648"), PVD("0.405")]),
+              SC(["Build each number with counters.", "Look only at the hundredths column: which have 3 counters?"], ["Write each number in a place value chart; circle the hundredths digit."], "“3 hundredths means a 3 in the hundredths column.”",
+                 [PVD("0.135"), PVD("0.03")]),
+              SC(["0.07: 7 hundredth counters, not tenths.", "10 thousandths swap for 1 hundredth.", "0.4 and 0.400: the same 4 tenths, the 0s add nothing."], ["Hundred grid: 7 small squares for 0.07; 4 columns for 0.4."],
+                 "“Zeros at the end do not change the value.”", [DG(7), DG(40)]),
+              SC(["Digit cards 0, 3, 5, 8.", "0 in the ones (less than 1). Put the smallest digit in the tenths, then the next."], ["Chart: 0 . 3 5 8."], "“The biggest place gets the smallest digit for the smallest number.”", [PVD("0.358")]),
+              SC(["Shade 0.1 (1 column = 10 squares) and 0.07 (7 squares) on two hundred grids.", "10 squares is more than 7."], ["Number line 0 to 0.1 in hundredths: 0.07 is before 0.1."], "“Compare in the same unit: 10 hundredths and 7 hundredths.”",
+                 [DG(10), DG(7), {"k": "numberline", "from": 0, "to": 0.1, "step": 0.01, "labels": "ends", "marks": [0.07]}])],
+    "exit": [_pv("0.463"), SC(["Build 0.573 with counters.", "Pull each column apart: 0.5, 0.07, 0.003."], ["Bar: 0.573 = 0.5 + 0.07 + 0.003."], "“Each column is one part.”", [PVD("0.573")])],
+}, [
+    dict(intro="In this box we multiply 7 by 8.", point="7 × 8 is 7 groups of 8: 5 eights (40) and 2 eights (16): 56.", steps=["5 × 8 = 40.", "2 × 8 = 16.", "40 + 16 = 56."],
+         ell="Frame: “7 times 8 is ___.”", tier2="Multiplication chart: the 8 column.", watch="Saying 54 or 63. Response: “5 eights and 2 eights.”",
+         tools=[{"k": "array", "rows": 7, "cols": 8, "split": 5, "showTotal": True}],
+         support=SC(["Make 7 rows of 8 cubes.", "Split: 5 rows (40) and 2 rows (16): 56."], ["Array 7 by 8 split after 5 rows."], "“Split a hard fact into 2 easy facts.”",
+                    [{"k": "array", "rows": 7, "cols": 8, "showTotal": True}])),
+    dict(intro="In this box we divide by 6.", point="Share each place: 42 hundreds ÷ 6 = 7 hundreds; 3 tens ÷ 6 = 0 r 3; 36 ones ÷ 6 = 6: 706.", steps=["42 ÷ 6 = 7.", "3 ÷ 6 = 0: write 0.", "36 ÷ 6 = 6."],
+         ell="Frame: “4,236 divided by 6 is ___.”", tier2="Place value counters in 6 groups.", watch="Writing 76 (no 0). Response: “What goes in the tens?”",
+         tools=[{"k": "column", "op": "÷", "a": "4,236", "b": 6}],
+         support=SC(["Show 4,236 with counters. Share into 6 groups.", "4 thousands: exchange for 40 hundreds (42 hundreds): 7 each.", "3 tens will not share: exchange for 30 ones, 36 ones: 6 each."],
+                    ["Bar of 4,236 in 6 equal parts: 706 each."], "“When a place will not share, we write 0 and exchange.”", [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "4,236"}, {"k": "column", "op": "÷", "a": "4,236", "b": 6}])),
+    dict(intro="In this box we round to the nearest million.", point="3,748,215 is between 3 million and 4 million; 748 thousand is past halfway (500 thousand): 4,000,000.",
+         steps=["Find the millions on each side.", "Halfway is 3,500,000.", "3,748,215 is past halfway: 4,000,000."], ell="Frame: “It rounds to ___.”", tier2="Number line 3,000,000 to 4,000,000.",
+         watch="Writing 3,000,000. Response: “Is it past halfway?”", tools=[{"k": "numberline", "from": 3000000, "to": 4000000, "step": 100000, "labels": [3000000, 3500000, 4000000], "marks": [3748215]}],
+         support=SC(["Show 3,748,215 on a place value chart.", "Look at the hundred thousands: 7 is 5 or more: round up."], ["Number line 3,000,000 to 4,000,000; mark 3,748,215 nearer 4,000,000."], "“Round to the closer million.”",
+                    [{"k": "numberline", "from": 3000000, "to": 4000000, "step": 100000, "labels": [3000000, 3500000, 4000000], "marks": [3748215]}])),
+    dict(intro="In this box we add tenths.", point="3 tenths and 4 tenths make 7 tenths: 0.7.", steps=["3 + 4 = 7.", "7 tenths = 0.7."],
+         ell="Frame: “3 tenths and 4 tenths is ___ tenths.”", tier2="Tenths strip.", watch="Writing 0.07. Response: “Tenths stay in the tenths place.”",
+         tools=[{"k": "decimalgrid", "shaded": 30, "shaded2": 40}],
+         support=SC(["Put 3 and then 4 tenth counters on a chart.", "Count: 7 tenths = 0.7."], ["Tenths strip: shade 3, then 4 more."], "“We count tenths: 7 tenths.”",
+                    [{"k": "decimalgrid", "shaded": 30, "shaded2": 40}, {"k": "fractionbar", "den": 10, "shaded": 7}])),
+])

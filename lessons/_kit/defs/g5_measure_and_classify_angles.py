@@ -248,3 +248,6 @@ L["warm4_guides"] = [
         support=_S(["Build 7,350 with base-10. Is it nearer 7 or 8 thousands?"], ["Draw the line 7,000 to 8,000. Mark 7,500 and 7,350."], "“Which thousand is it nearer?”",
                    [{"k": "numberline", "from": 7000, "to": 8000, "step": 100, "labels": "all", "marks": [7350, 7500]}])),
 ]
+
+# the renderer shows a warm-up box note from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

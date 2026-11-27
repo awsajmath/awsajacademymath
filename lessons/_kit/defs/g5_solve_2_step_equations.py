@@ -18,7 +18,7 @@ WARM4 = [
     calc("7 × 9 =", "63", "Multiplication facts", "fluency"),
     Wm(wq("a = 5. Find the value of 3a + 2.") + fr("3a + 2 = {B}"), "17", "a = 5. Find the value of 3a + 2.", "Substitution", "last week"),
     Wm(wq("Find 25% of 80.") + fr("{B}"), "20", "Find 25% of 80.", "Percentages", "last month"),
-    calc("2.4 × 3 =", "7.2", "Multiply decimals", "last term"),
+    calc("2,406 × 3 =", "7,218", "Multiply", "last term"),
 ]
 
 L = dict(
@@ -91,7 +91,7 @@ L["guide"] = guide(
     dnm="undo the last operation first and keep the equation balanced (same to both sides). Say “subtract 2 from both sides”, never “move the 2 over”.",
     model="A level balance with letter cubes and counters, cups hiding equal counters, then an equation bar model beside the written steps.",
     avoid="Jumping to a rule with no model; dividing before subtracting; negative answers.",
-    strands=["multiplication facts (fluency)", "substitution (last week)", "percentages (last month)", "multiply decimals (last term)"],
+    strands=["multiplication facts (fluency)", "substitution (last week)", "percentages (last month)", "4-digit × 1-digit (last term)"],
     checks=["a + 4 = 20, so a = 16.", "3a = 30, so a = 10.", "− 5 undoes + 5."],
     gate="if 1-step equations are not secure, stay there. Build 2 cups and 7 counters on one pan, 11 counters on the other, and undo one step at a time.",
     vocab=[("equation", "2 sides that are equal, with an = sign"), ("inverse", "the opposite operation: − undoes +, ÷ undoes ×"),
@@ -195,3 +195,96 @@ attach(L, {
           reveals="Solves an equation written the other way round and checks."),
     ],
 })
+
+
+# ---------- 26 Nov additions (qw6): support card on every problem, warm-up guides with tools ----------
+from lessons import _gd
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return _gd(support=d)
+
+
+def _cards(kind, cards):
+    assert len(cards) == len(L[kind]), (kind, len(cards), len(L[kind]))
+    for p, c in zip(L[kind], cards):
+        p["guide"] = p.get("guide", "") + c
+
+
+def _tools(kind, i, tools):
+    """give a problem with no Tools row its pre-loaded tools (qw6)."""
+    import json as _j, html as _h
+    p = L[kind][i]
+    if 'class="gtools"' not in p.get("guide", "").split("<h4>")[0]:
+        p["guide"] = f'<div class="gtools" data-tools="{_h.escape(_j.dumps(tools))}"></div>' + p.get("guide", "")
+
+
+PW = lambda whole, parts, ans=None: dict({"k": "barmodel", "mode": "partwhole", "whole": whole, "parts": parts}, **({"answer": ans} if ans is not None else {}))
+FMQ = lambda rules, out, ans: {"k": "functionmachine", "input": "?", "rules": rules, "output": out, "answer": ans}
+_tools("prereq", 1, [{"k": "barmodel", "mode": "share", "total": 30, "groups": 3, "each": "?", "answer": 10}])
+_tools("prereq", 2, [{"k": "numberline", "from": 0, "to": 15, "step": 1, "marks": [5, 10], "jumps": [[5, 10, "+ 5"], [10, 5, "− 5"]]}])
+_tools("wedo", 2, [PW(31, ["x", "x", "x", "x", "x", 1]), FMQ(["× 5", "+ 1"], 31, 6)])
+_tools("wedo", 3, [PW(20, ["x", "x", 6]), FMQ(["× 2", "+ 6"], 20, 7)])
+_tools("youdo", 0, [PW(14, ["x", "x", "x", 2]), FMQ(["× 3", "+ 2"], 14, 4)])
+_tools("youdo", 3, [FMQ(["× 10", "− 2"], 46, 4.8), {"k": "pvchart", "cols": ["T", "O", "t"], "digits": 48}])
+_tools("youdo", 4, [{"k": "functionmachine", "input": 4, "rules": ["× 2", "+ 1"], "output": "?", "answer": 9}, {"k": "functionmachine", "input": 4, "rules": ["× 5", "+ 4"], "output": "?", "answer": 24}])
+_tools("exit", 0, [PW(19, ["b", "b", "b", 4]), FMQ(["× 3", "+ 4"], 19, 5)])
+_tools("exit", 1, [PW(20, ["b", "b", "b", "b", 2]), FMQ(["× 4", "+ 2"], 20, 4.5)])
+
+
+def EQ(k, v, op, c, total, ans, ctx=None):
+    """support: k v op c = total."""
+    mid = total - c if op == "+" else total + c
+    undo = f"take away {c}" if op == "+" else f"put {c} back"
+    conc = [f"Make {k} cups (each holds {v}) and {c} loose counters" + (" taken away" if op == "−" else "") + f": the total is {total}.",
+            f"Undo {op} {c}: {undo}. Now {mid} counters are in the {k} cups.", f"Share {mid} equally into the {k} cups: {ans} in each."]
+    if ctx: conc.insert(0, ctx)
+    return _sup(conc, [f"Bar model: {total} on top; {k} boxes of {v} and a box of {c} below." if op == "+" else f"Bar model: {k} boxes of {v} = {total} + {c} = {mid}.",
+                       (f"Cover the {c}: {k}{v} = {mid}." if op == "+" else f"{k}{v} = {mid}.") + f" Then {mid} ÷ {k} = {ans}."],
+                f"“Undo the {op} first, then the ×. Check: {k} × {ans} {op} {c} = {total}.”",
+                [PW(total, [v] * k + [c]) if op == "+" else PW(mid, [v] * k), FMQ([f"× {k}", f"{op} {c}"], total, ans)])
+
+
+_cards("prereq", [
+    _sup(["Take 20 counters. Hide 4.", "Count the rest: a = 16."], ["Bar: 20 = a + 4."], "“What with 4 makes 20?”", [PW(20, ["a", 4], 16)]),
+    _sup(["Take 30 counters. Share into 3 cups: 10 each."], ["Bar of 30 in 3 parts of a."], "“3a means 3 lots of a.”", [{"k": "barmodel", "mode": "share", "total": 30, "groups": 3, "each": "?", "answer": 10}]),
+    _sup(["Put 5 counters on, then take the 5 off: back where we started."], ["Number line: + 5 jump, then − 5 jump back."], "“The inverse undoes it.”",
+         [{"k": "numberline", "from": 0, "to": 15, "step": 1, "marks": [5, 10], "jumps": [[5, 10, "+ 5"], [10, 5, "− 5"]]}]),
+])
+_cards("ido", [EQ(2, "s", "+", 2, 10, 4, "On a balance: 2 cups and 2 counters on one side, 10 counters on the other. Take 2 off both sides."),
+               EQ(3, "x", "+", 3, 21, 6), EQ(4, "t", "−", 4, 36, 10)])
+_cards("wedo", [EQ(2, "y", "+", 4, 16, 6), EQ(3, "b", "+", 10, 46, 12), EQ(5, "x", "+", 1, 31, 6),
+                EQ(2, "x", "+", 6, 20, 7, "Tiny divided first. Check Tiny's 4: 2 × 4 + 6 = 14, not 20.")])
+_cards("youdo", [EQ(3, "x", "+", 2, 14, 4), EQ(2, "a", "+", 9, 21, 6), EQ(3, "n", "+", 2, 17, 5), EQ(10, "g", "−", 2, 46, 4.8),
+                 _sup(["Put 4 counters in each x cup.", "2x + 1: 2 cups and 1 = 9. True.", "3x − 2: 12 − 2 = 10. True.", "5x + 4: 20 + 4 = 24, not 20. 4x − 6: 16 − 6 = 10. True."],
+                      ["Replace x with 4 in each equation."], "“Put 4 in for x. Are both sides the same?”",
+                      [{"k": "functionmachine", "input": 4, "rules": ["× 5", "+ 4"], "output": "?", "answer": 24}]),
+                 EQ(2, "n", "+", 3, 15, 6, "Jo's number: doubled is 2n, add 3: 2n + 3 = 15."),
+                 _sup(["Make the rectangle with string: 2 long sides (2x + 1) and 2 short sides (5).", "40 − 10 = 30 for the 2 long sides: each is 15.", "2x + 1 = 15: 2x = 14, x = 7.", "Area: 15 × 5 = 75 cm²."],
+                      ["Bar: 40 = long + 5 + long + 5."], "“Find the long side first. Then solve for x.”", [PW(40, ["?", 5, "?", 5]), {"k": "array", "rows": 5, "cols": 15, "showTotal": True}]),
+                 EQ(2, "y", "+", 3, 25, 11, "Alex is y, Brett is y + 3: y + y + 3 = 25. Brett is 11 + 3 = 14.")])
+_cards("exit", [EQ(3, "b", "+", 4, 19, 5), EQ(4, "b", "+", 2, 20, 4.5, "20 = 4b + 2 is the same as 4b + 2 = 20.")])
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we use a times fact.", steps=["7 × 9: 7 × 10 = 70.", "Take away 1 seven: 63."], point="9 sevens is 10 sevens take away 1 seven.",
+        ell="Frame: “7 times 9 is ___.”", tier2="Multiplication chart: row 7, column 9.", watch="Writing 72 or 56.", tools=[{"k": "multchart", "row": 7, "col": 9}],
+        support=dict(concrete=["Make 7 rows of 9 counters.", "Or 7 rows of 10, then take 1 from each row: 63."], visual=["Array 7 by 9."], say="“10 sevens is 70. 1 seven less is 63.”",
+                     tools=[{"k": "array", "rows": 7, "cols": 9, "showTotal": True}])),
+    _gd(intro="In this box we put a number into an expression.", steps=["a is 5.", "3a = 3 × 5 = 15.", "15 + 2 = 17."], point="3a means 3 groups of a.",
+        ell="Frame: “When a is 5, 3a + 2 is ___.”", tier2="Write 3 × 5 + 2.", watch="Writing 37 (35 + 2).",
+        tools=[{"k": "functionmachine", "input": 5, "rules": ["× 3", "+ 2"], "output": "?", "answer": 17}],
+        support=dict(concrete=["Make 3 cups of 5 counters and 2 loose counters.", "Count: 17."], visual=["Bar: a | a | a | 2 with 5 in each a."], say="“3a is 3 cups of a.”",
+                     tools=[PW("?", [5, 5, 5, 2], 17)])),
+    _gd(intro="In this box we find 25% of an amount.", steps=["25% is 1 quarter.", "80 ÷ 4 = 20."], point="25 out of 100 is 1 out of 4 equal parts.",
+        ell="Frame: “25% of 80 is ___.”", tier2="Bar of 80 in 4 parts.", watch="Writing 25 or 320.", tools=[{"k": "barmodel", "mode": "share", "total": 80, "groups": 4, "each": "?", "answer": 20}],
+        support=dict(concrete=["Share 80 counters into 4 groups: 20."], visual=["Bar of 80 in 4 parts of 20."], say="“25% is a quarter.”",
+                     tools=[{"k": "barmodel", "mode": "share", "total": 80, "groups": 4, "each": "?", "answer": 20}])),
+    _gd(intro="In this box we multiply a 4-digit number by 3.", steps=["2,000 × 3 = 6,000.", "400 × 3 = 1,200. 6 × 3 = 18.", "6,000 + 1,200 + 18 = 7,218."],
+        point="We multiply each place value, then add.", ell="Frame: “2,406 times 3 is ___.”", tier2="Place value counters.", watch="Writing 6,218 (forgetting the exchange).",
+        tools=[{"k": "column", "op": "x", "a": "2,406", "b": 3}],
+        support=dict(concrete=["Make 2,406 with place value counters 3 times.", "Exchange 10 ones for 1 ten and 10 hundreds for 1 thousand."], visual=["Area model: 2,000 | 400 | 6 by 3."],
+                     say="“3 groups of 2,406.”", tools=[{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "2,406"}, {"k": "column", "op": "x", "a": "2,406", "b": 3}])),
+]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

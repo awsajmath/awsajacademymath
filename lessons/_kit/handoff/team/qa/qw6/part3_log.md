@@ -78,3 +78,76 @@
 - [tools] exits had no tools -> column 312 × 23, place value chart 2,580
 - [support] support cards on all 21 problems (split the 2-digit number into tens and ones with counters; area-model sketch with each partial product; column tools for each partial product) + 4 warm4_guides
 - answers recomputed (882, 720, 43,452, 43,452, 145,078, 16,732, 65,455, True 28 / 8, 96,864, 55,499, 128,908, 60,000, < (46,139 < 58,899), 3,910 / 2,660, 625 / QR 11,250, False 10,000, 7,176, 2,580; warm 63, 60,000, 34, 8,381): correct. check_layout now PASS.
+
+## G5_Numbers_to_10000000
+- [layout-overflow] We Do 2 "4,260,800 = 4,000,000 + ☐ + 60,000 + 800" ran past the side of the page (check_layout FAIL) -> "The missing part is ☐." (the part-whole picture shows the parts)
+- [unanswerable] check C "What does the 0 in 302,530 hold?": 302,530 has 2 zeros -> "Circle the place of the first 0 in 302,530." (the slide already said first 0)
+- [wording-sped-ell] check A, I Do 1, We Do 1, You Do 1, You Do 2, exit 2 "What is the value ...?" / "What number is shown?" -> "Write the value ..." / "Write the number shown." / "Circle the value ..."; We Do 4 "True or False? ..." -> statement + "Circle True or False."
+- [tools] exits had no tools -> place value charts 3,020,503 and 2,741,906
+- [support] support cards on all 22 problems (counters on a grouped chart, cover 2 groups, 0 cards in empty places; digit cards ringed in 3s from the right; part-whole piles per column) + 4 warm4_guides
+- [practice-level] warm-up (245 × 3, area 8 × 5, 1/2 = 2/4, QR 4.75 + QR 2.50) already G4 level: no change
+- answers recomputed (400,000, millions, ten thousands, 2,080,201, 367,842, 400,000, 200,000, 4,104,053, True 52, 3,125,406, 6,000,000, 1,360,325, chart, 2,437,105 and 5,031,284, 6,000,000 and 300, partition, HTh and TTh, 3,020,503, 40,000): correct; long answers already in a=.
+
+## G5_Pie_charts_with_percentages
+- [picture-mismatch] You Do 1: categories Red / Blue / Green drawn in the key as blue / yellow / green ("Red" in a blue square) -> a game survey: Chess / Cards / Puzzles; notes updated
+- [repeat] warm4 box 2 "10% of 60" practises what the lesson builds on (check B/C are 50% of 40, 25% of 80) -> "A square has sides of 6 cm. Find its perimeter." (24); strand list + warm tools note updated
+- [wording-sped-ell] check A "The whole circle is what percent?", I Do 1-2, We Do 4, You Do 1, 3, 7, exit 1 "How many ...?" -> "Write the percent ...", "Find how many ...", "Circle how many ..."; warm slide 4 "What type is it?" -> "Circle the type."
+- [tools] We Do 3, exits had no tools -> compare bar Class A 10 / Class B 20; decimal grid 20% + bar 200 in 10 parts; bar 10 × 12
+- [support] support cards on all 20 problems (share the total into 10 piles = 10% each and build the percent; cups of the known percent filled to 100%) + 4 warm4_guides
+- answers recomputed (100, 20, 20, 60, 30, 120, 20 / 10, 90, False, 60, 40, 20, 30, 20 / 32, 80, A and C, 32, False 30, 40, 120; warm 63, 24, 8, obtuse): correct.
+
+## G5_Primes_to_100
+- [repeat] warm4 box 2 "Circle all the factors of 20" practises what the lesson builds on (check A lists the factors of 8) -> "Break starts at 9:50. It lasts 25 minutes. It ends at ☐" (10:15, time)
+- [practice-level] warm4 box 3: smallest of 0.5, 0.45, 0.405 (thousandths, G5) -> 0.5, 0.45, 0.54 (0.45, hundredths, G4); warm tools note updated
+- [wording-sped-ell] check B/C, We Do 1, We Do 4, You Do 3, exit 1 yes/no questions with no command -> "... Circle." / "Circle Yes or No."; You Do 7 "Do you agree?" -> "Is Tiny right? Circle. Explain." with frames 8 + 7 = ☐, 87 = 3 × ☐; exit 1 "Explain" line -> frame "2 has ☐ factors: ☐ and ☐."
+- [omission] exit 2 (prime factors of 30, factor tree) stays on Extra Practice -> not fixed: dropped wide=True on both exits and shortened exit 1 and You Do 7, but the sheet fitter still moves the factor tree off the half-page exit ticket (renderer layout choice)
+- [tools] exits had no tools -> arrays 1 × 2; 2 × 15 and 3 × 5; support tools add column ÷ for 51, 57, 87 ÷ 3
+- [support] support cards on all 21 problems (counters made into rectangles: one rectangle = prime; hundred-square sieve with counters; factor trees as split rectangles) + 4 warm4_guides
+- answers recomputed (1, 2, 4, 8; Yes; Yes 6; 7 prime / 8 composite; 1 not prime, 2 prime; primes to 30; 9 composite; False; 2 × 2 × 2 × 3; 57 = 3 × 19; 2, 3, 5, 7; 17, 23; 1, 13; any 5 / 5; 31, 37, 41, 43, 47; 3 × 3 × 5; No 87 = 3 × 29; 7 + 23, 11 + 19, 13 + 17; 2 prime; 2 × 3 × 5; warm 48, 10:15, 0.45, 7,511): correct.
+
+## G5_Read_and_plot_points_in_four_quadrants
+- [layout-fill] the "write the coordinates" grids (We Do 1, 3, You Do 1, 2, 6, 8, exit 1) printed as tiny pictures (about 25 mm) while the plot grids were full size -> the grids with points are sized like the plot grids (qgrid write=True in the def's G); exit 1 and 2 side by side (no wide) so the exit grid is readable. I Do 1-3 and check B grids are still small (page 2 / page 1 room) -> not fixed: teacher models I Do on the slides
+- [practice-level] warm4 box 4: 4.5 × 10 (decimal × 10, G5) -> "Write 7 tenths as a decimal." (0.7)
+- [picture-mismatch] warm4 box 2 "Line graph: the bike goes 4 km each hour" with no graph -> "A bike goes 4 km each hour. Find how far it goes in 3 hours." (strand measurement); strand list + warm tools note updated; warm slide 3 "180 − 50 − 60 = ___" -> the sheet question
+- [wording-sped-ell] We Do 4, You Do 3, exit 2 "The point ... is in which quadrant? Circle." -> "Circle the quadrant of the point ..."
+- [tools] every problem had a blank 10 by 10 grid paper tool (not pre-loaded) -> x and y number lines −6 to 6 marking that problem's coordinates (the coordinate grid tool has no negative axes: see Needs shared fix); exits got tools
+- [support] support cards on all 20 problems (walk a floor grid from 0: across, then up or down; red negative half-axes; quadrant sign cards) + 4 warm4_guides
+- 2 You Do items (M and N, Mo) now print on Extra Practice (the bigger grids); all items still on sheet or Extra.
+- answers recomputed ((3, 2), (−4, 2), (−2, −3), (4, −1), plots, False (3, −2), 2nd, (−1, 3), (2, −5), 3rd, plots, (3, −2) and (5, −1), (−5, −2) / (4, 4), rectangle, first (−2, 4), (−3, −4), 4th; warm 96, 12, 70, 0.7): correct.
+
+## G5_Reflections
+- [repeat] warm4 box 2 "3 − 8" (negative numbers) and box 3 "Write the coordinates of A" practise what the lesson builds on (check A/B/C are negatives and coordinates) -> "Round 5,280 to the nearest 100." (5,300) and "Find 3/5 of 25." (15)
+- [practice-level] warm4 box 4: 4.5 + 2.75 (decimal +, G5) -> 6,005 − 2,348 (3,657, G4); strand list + warm tools note updated
+- [omission] exit: exit 2 ((−3, 2) in the y-axis) was pushed to Extra Practice -> dropped wide=True on both exits; exit 1 grid made −4 to 4 so it stays readable in the half-width cell; both on the exit ticket
+- [layout-fill] check C grid printed about 15 mm -> bigger cells (44)
+- [wording-sped-ell] We Do 3 "Is Tiny right? Explain." -> "+ Circle Yes or No."; You Do 4 "Where is it now? Circle 1." -> "Circle where it is now."
+- [tools] every problem had blank 12 by 12 grid paper -> number lines −6 to 6 marking that problem's x (or y) values and their reflections across 0 (coordinate grid tool has no negative axes); exits got tools
+- [support] support cards on all 20 problems (a pencil as the mirror on a printed grid, counters moved the same number of squares to the other side, check with a mirror / tracing paper) + 4 warm4_guides
+- answers recomputed ((−3, 2); (−1, 1) (−4, 1) (−3, 4); rectangle (−4, −1) (−1, −1) (−1, −3) (−4, −3); (−2, −4); shape; No (−4, −1); (−2, 1) (−5, 1) (−5, 4) (−2, 4); (−4, 3); (2, −5); triangle; (−3, −5); shape; (−2, 3) and (2, −3); T T F; double reflection; exit (1, −1) (3, −1) (1, −4) and (3, 2); warm 72, 5,300, 15, 3,657): correct.
+
+## G5_Shapes_same_area
+- [repeat] warm4 box 4 "Circle all the factors of 12" practises what the lesson builds on (check C is factor pairs of 8) -> "Round 3,462 to the nearest 1,000." (3,000)
+- [practice-level] warm4 box 3: 0.6 + 0.25 (decimal +, G5) -> "0.6 = ☐ hundredths" (60, G4); strand list + warm tools note updated; check C slide "Which are ...?" -> "Circle all the factor pairs of 8 ..."
+- [tools] generic 12 by 8 grid paper on We Do 1, We Do 3, You Do 6, You Do 7 -> grid 8 by 3, arrays 2 × 3 / 1 × 6, 2 × 6 / 3 × 4, 16 by 8 grid; check C, We Do 2, You Do 4, You Do 5 and both exits had no tools -> arrays with each problem's sizes
+- [support] support cards on all 21 problems (1 cm square tiles: build, count rows × squares in a row; push the same tiles into a new shape; split rectilinear shapes) + 4 warm4_guides
+- [layout-fill] the rectangles in I Do 1 and You Do 1 print small (sheet at fit level 2) -> not fixed: bigger pictures push items off the 5 pages
+- answers recomputed (6, 24, 1 × 8 and 2 × 4, 20, True 12 / 12, 1 × 12 2 × 6 3 × 4, False 12, A C D, 1 by 6 or 2 by 3, 1 2 4 8 True, 12, 12, 14, A and B, 15, 2 of the 12 rectangles, 24, 1 × 24 2 × 12 3 × 8 4 × 6, 21, 2 rectangles; warm 56, 12, 60, 3,000): correct.
+
+## G5_Solve_problems_with_coordinates
+- [layout-fill] the coordinate grids printed as small pictures (check A, I Do 1-3, We Do 1, 2, 4, You Do 1, 2, 6, exit 1, about 25 mm) -> sized as work grids (qgrid write=True in the def's G); exits side by side (no wide) so the exit grid is full size. You Do 3 grid is still small (shares its row with a no-picture item) -> not fixed
+- [practice-level] check C "4 − (−1) =" (subtracting a negative, G7) -> "From −1 to 4 is ☐ steps." (as the slide already said); warm4 box 4: 6.4 − 2.8 (decimal −, G5) -> "Write 3 and 5 tenths as a decimal." (3.5)
+- [repeat] warm4 box 2 "(−2, 5) is in which quadrant?" practises what the lesson builds on (check A reads a 4-quadrant point) -> "Find 1/4 of 36." (9); strand list + warm tools note updated; warm slide 3 "180 − 70 − 70 = ___" -> the sheet question
+- [tools] every problem had blank 10 by 10 grid paper -> x and y number lines marking that problem's coordinates (coordinate grid tool has no negative axes); exits got tools
+- [support] support cards on all 20 problems (rulers laid along the horizontal / vertical line with a sliding counter; 2 rulers from the known corners meet at the missing vertex; walk across 0 for side lengths) + 4 warm4_guides
+- answers recomputed ((−3, 2), equal, 5, (1, 3), (3, −2), (−3, −2), (2, 1), A (−2, 3) C (4, −4), False, 4, (3, −2), (2, −1), (−4, −3), (−6, −2), (0, 4) and (−2, 4), 5, (−2, 4) and (3, 4), A / (−5, −1), (−3, 2), (−4, −3); warm 91, 9, 40, 3.5): correct.
+
+## G5_Substitution
+- [omission] exit: exit 2 (a = 5, b = 12, 2b − a) was pushed to Extra Practice -> dropped wide=True on both exits and multistep on exit 2 (its 2 frames show both steps); both on the exit ticket
+- [practice-level] warm4 box 4: 0.4 + 0.35 (decimal +, G5) -> "Write 35 hundredths as a decimal." (0.35); strand list + warm tools note updated
+- [wording-sped-ell] warm4 box 2 ratio beads with no command -> "Find the number of blue beads."; We Do 4 "What is the value ...? Circle it." -> "Circle the value of 20 − 2m."; You Do 6 prompt "p = 7 and q = 3" -> "+ Find the value of 2p + q."; check A/B slides "What ...?" -> "Find ..." / "Circle ..."
+- [tools] check B, We Do 3, We Do 4, You Do 1, 5, 6, 8 and both exits had no tools -> rule tables / bar models with each problem's values
+- [support] support cards on all 21 problems (letter cubes swapped for counters of the given value; equal-part bars; multiply first) + 4 warm4_guides
+- answers recomputed (15, 4 × x, 16, 11, 14 / 21, 39, 13, 5 / 25 / 50, False 10, 8, 15, 24, 14, 11 / 17 / 35, 2y y + 8 24 − y, 17, 5 / 9 / 41, False 13, 13, 19; warm 48, 12, 35, 0.35): correct.
+
+## Note (all lessons above)
+- [support] lead note 27 Nov: the renderer reads warm-up box notes from L["warm4"][i]["guide"] only -> every def above now also sets `for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g` after L["warm4_guides"]; all lessons re-rendered in the final pass.

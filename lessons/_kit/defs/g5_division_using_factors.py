@@ -353,3 +353,6 @@ L["warm4_guides"] = [
                    "“It is past halfway, so it rounds up.”", [{"k": "pvchart", "cols": ["M", "HTh", "TTh", "Th", "H", "T", "O"], "digits": 3456789},
                                                               {"k": "numberline", "from": 3400000, "to": 3500000, "step": 10000, "labels": [3400000, 3450000, 3500000], "marks": [3456789]}])),
 ]
+
+# the renderer reads each warm-up box guide from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

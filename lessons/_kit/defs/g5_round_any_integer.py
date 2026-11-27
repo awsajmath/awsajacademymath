@@ -61,7 +61,7 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, wide=True, prompt="Round 46,372 to the nearest 1,000.", svg=nl(46000, 47000, 10, labels={0, 5, 10}, arrows=(46372,)), work=fr(RND("1,000")), a="46,000"),
-        dict(stars=1, wide=True, prompt="Round 274,815 to the nearest 10,000.", svg=nl(270000, 280000, 10, labels={0, 5, 10}, arrows=(274815,)), work=fr(RND("10,000")), a="270,000"),
+        dict(stars=1, wide=True, prompt="Round 273,815 to the nearest 10,000.", svg=nl(270000, 280000, 10, labels={0, 5, 10}, arrows=(273815,)), work=fr(RND("10,000")), a="270,000"),
         dict(stars=1, prompt="Round 3,250,000 to the nearest 1,000,000.", work=fr(f"{wb(9)}"), a="3,000,000"),
         dict(stars=2, wide=True, prompt="Round 68,547 to the nearest:", svg=ans_table(["nearest 10", "nearest 100", "nearest 1,000", "nearest 10,000"]), work="",
              a="68,550; 68,500; 69,000; 70,000"),
@@ -72,7 +72,7 @@ L = dict(
         dict(stars=3, prompt="Find the greatest whole number that rounds to 70,000 (nearest 10,000).", work=fr(f"{W7}"), a="74,999"),
     ],
     exit=[
-        dict(wide=True, prompt="Round 68,547.", work=frs(f"To the nearest 1,000: {W7}", f"To the nearest 10,000: {W7}"), a="69,000; 70,000"),
+        dict(wide=True, prompt="Round 34,682.", work=frs(f"To the nearest 1,000: {W7}", f"To the nearest 10,000: {W7}"), a="35,000; 30,000"),
         dict(wide=True, prompt="Round 4,712,300 to the nearest 1,000,000. Explain how you know.", work=fr(wb(9)), a="5,000,000: the hundred thousands digit is 7, past the midpoint."),
     ],
 )
@@ -101,7 +101,7 @@ L["guide"] = guide(
     stuck="Forced choice: “420,000 or 430,000?” Then explain with the midpoint.",
     indep="Check every child's first ★ problem within 2 minutes. Underline the rounding digit, circle the next digit, sketch a line.",
     skip="Protect: 2 multiples, midpoint, closer one, the stem. Leave missing digits and the greatest number (★★★) until secure.",
-    exits=["68,547: 69,000 and 70,000 (one number, 2 powers).", "4,712,300 → 5,000,000 with a reason."],
+    exits=["34,682: 35,000 and 30,000 (one number, 2 powers).", "4,712,300 → 5,000,000 with a reason."],
     show="Show 427,241 on a line: “Round it to the nearest 10,000 and the nearest 100,000. Why are the answers different?”",
     stems="“The previous multiple of ___ is ___.” “The next multiple of ___ is ___.” “___ is closer to ___ than ___.” “___ rounded to the nearest ___ is ___.”",
     support="Number lines, place value charts, highlighters for the rounding and next digits.",
@@ -119,7 +119,7 @@ attach(L, {
           "Frame: “3,404 rounded to the nearest 100 is 3,400.”", "Number line 3,400 to 3,500.", "Writing 3,500. Response: “Is it past 3,450?”", tools=[NL(3400, 3500, 10)]),
         N("In this problem we count in multiples of 10,000.", "Each step adds 1 ten thousand: 420,000, then 430,000.", ["Look at the ten thousands: 1, 2.", "Add 1: 3.", "Write 430,000."],
           "Frame: “The next multiple of 10,000 is 430,000.”", "Number line in 10,000s.", "Writing 421,000. Response: “Count in 10,000s.”", tools=[NL(400000, 450000, 10000)],
-          stuck="Gate: if the 2 multiples are not secure, practise on a 200,000 to 300,000 line."),
+          stuck="Gate: if the 2 multiples are not secure, practice on a 200,000 to 300,000 line."),
         N("In this problem we halve 10,000.", "Half of 10 thousand is 5 thousand. We use it to find a midpoint: 420,000 + 5,000 = 425,000.", ["Half of 10 is 5.", "Write 5,000."], "Frame: “Half of 10,000 is 5,000.”",
           "Number line 0 to 10,000.", "Writing 500. Response: “Half of 10 thousand?”", tools=[NL(420000, 430000, 1000)]),
     ],
@@ -149,7 +149,7 @@ attach(L, {
     "youdo": [
         N("In this problem we round to 1,000.", "Hundreds 3: before the midpoint: 46,000.", ["Multiples: 46,000 and 47,000.", "Hundreds: 3.", "Write 46,000."], "Frame: “46,372 is closer to 46,000.”",
           "Number line.", "Writing 47,000. Response: “Is it past 46,500?”", tell="“Look at the next digit down.”", tools=[NL(46000, 47000, 100)]),
-        N("In this problem we round to 10,000.", "Thousands 4: before 275,000: 270,000.", ["Multiples: 270,000 and 280,000.", "Thousands: 4.", "Write 270,000."], "Frame: “274,815 is closer to 270,000.”",
+        N("In this problem we round to 10,000.", "Thousands 3: before 275,000: 270,000.", ["Multiples: 270,000 and 280,000.", "Thousands: 3.", "Write 270,000."], "Frame: “273,815 is closer to 270,000.”",
           "Number line.", "Writing 280,000. Response: “Is it past the midpoint?”", tell="“Find the midpoint first.”", tools=[NL(270000, 280000, 1000)]),
         N("In this problem we round to a million.", "Hundred thousands 2: 3,000,000.", ["Multiples: 3,000,000 and 4,000,000.", "Next digit: 2.", "Write 3,000,000."], "Frame: “3,250,000 is closer to 3,000,000.”",
           "Line 3 to 4 million.", "Writing 3,300,000. Response: “Is that a multiple of 1,000,000?”", tell="“The answer is a multiple of 1,000,000.”", tools=[NL(3000000, 4000000, 100000)]),
@@ -169,9 +169,88 @@ attach(L, {
           reveals="Uses the halfway rule. Skip if overloaded.", tools=[NL(70000, 80000, 1000)]),
     ],
     "exit": [
-        N("In this problem we round one number 2 ways.", "69,000 and 70,000.", ["Look at the next digit each time."], "Read the question aloud.", "Read aloud; no prompting.",
-          "Same answer both times. Note it.", reveals="Rounds one number to two powers."),
+        N("In this problem we round one number 2 ways.", "Nearest 1,000: hundreds 6, so 35,000. Nearest 10,000: thousands 4, so 30,000.", ["Look at the next digit each time."], "Read the question aloud.", "Read aloud; no prompting.",
+          "Writing 35,000 for both. Note it.", reveals="Rounds one number to two powers.", tools=[NL(34000, 35000, 100), NL(30000, 40000, 1000)]),
         N("In this problem we round to a million.", "Hundred thousands 7: 5,000,000.", ["Multiples: 4 and 5 million."], "Read the question aloud.", "Read aloud.",
-          "Writing 4,000,000. Note it.", reveals="Rounds to the nearest million and justifies."),
+          "Writing 4,000,000. Note it.", reveals="Rounds to the nearest million and justifies.", tools=[NL(4000000, 5000000, 100000)]),
     ],
 })
+
+
+# ---------- 26 Nov: Visual / concrete support card on every problem + warm-up guides (QA qw6 part 4)
+from lessons import _gd as _gd26
+def _S(c, v, s, t, i=None):
+    return dict(concrete=c, visual=v, say=s, tools=t, **({"ideas": i} if i else {}))
+def _R(n, lo, hi, ans, what):
+    mid = (lo + hi) // 2
+    return _S(["Make a floor number line with tape. Put a card at each end: " + f"{lo:,} and {hi:,}.", f"Put a card at the midpoint: {mid:,}.",
+               f"Stand on {n:,}. Which end is closer? Walk to it: {ans}."],
+              [f"Draw a line from {lo:,} to {hi:,}. Mark the midpoint {mid:,}.", f"Mark {n:,} with an arrow.", f"Circle the closer end: {ans}."],
+              f"“{n:,} is closer to {ans} than to the other multiple of {what}.”", [NL(lo, hi, (hi - lo) // 10) | {"marks": [mid, n]}])
+PVR = lambda d, cols: {"k": "pvchart", "digits": d, "cols": cols}
+_SUP = {
+    "prereq": [
+        _R(3404, 3400, 3500, "3,400", "100"),
+        _S(["Count along a floor line in 10,000 steps: 410,000, 420,000, 430,000."], ["Number line in 10,000s. Write the next one."], "“Each step is 10 thousand.”", [NL(400000, 450000, 10000)]),
+        _S(["Take 10 thousand-cubes (or 10 cards of 1,000).", "Share them into 2 equal groups: 5 each = 5,000."], ["Bar of 10,000 in 2 equal parts: 5,000 each."], "“Half of 10 thousand is 5 thousand.”",
+           [{"k": "barmodel", "mode": "share", "total": 10000, "groups": 2, "each": 5000}]),
+    ],
+    "ido": [
+        _R(427241, 420000, 430000, "430,000", "10,000"),
+        _R(427241, 400000, 500000, "400,000", "100,000"),
+        _R(32847, 32000, 33000, "33,000", "1,000"),
+    ],
+    "wedo": [
+        _R(8982604, 8000000, 9000000, "9,000,000", "1,000,000"),
+        _S(["Put 547,639 on a place value chart with counters.", "For each place, cover the digits to its right and look at the next digit down.", "547,600; 548,000; 550,000; 500,000."],
+           ["Draw 4 short number lines, one for each place.", "Mark the 2 multiples, the midpoint and 547,639 on each."], "“Each time: 2 multiples, then the next digit down.”",
+           [PVR("547639", ["HTh", "TTh", "Th", "H", "T", "O"]), NL(547000, 548000, 100)]),
+        _S(["Floor line from 37,000 to 39,000 with 37,500 and 38,500 marked.", "Put each number card on the line. Which are between 37,500 and 38,499?"], ["Shade the part of the line that rounds to 38,000."],
+           "“Halfway rounds up.”", [NL(37000, 39000, 500) | {"marks": [37499, 37500, 38050, 38499, 38500]}]),
+        _R(65000, 60000, 70000, "70,000 (halfway rounds up)", "10,000"),
+    ],
+    "youdo": [
+        _R(46372, 46000, 47000, "46,000", "1,000"),
+        _R(273815, 270000, 280000, "270,000", "10,000"),
+        _R(3250000, 3000000, 4000000, "3,000,000", "1,000,000"),
+        _S(["Put 68,547 on a place value chart.", "For each place, cover the digits to its right; look at the next digit down.", "68,550; 68,500; 69,000; 70,000."],
+           ["Draw 4 short number lines with the 2 multiples and the midpoint."], "“Each time, look at the next digit down.”", [PVR("68547", ["TTh", "Th", "H", "T", "O"]), NL(68500, 68600, 10)]),
+        _R(428513, 400000, 500000, "400,000", "100,000"),
+        _S(["Floor line from 400,000 to 600,000 with 450,000 and 550,000 marked.", "Put each card on the line. Only 512,300 is between them."], ["Shade 450,000 to 549,999."],
+           "“Which numbers round to 500,000?”", [NL(400000, 600000, 50000) | {"marks": [449999, 512300, 550000]}]),
+        _S(["Floor line 14,000 to 15,000 in hundreds.", "Try 14,000, 14,100 ... 14,900. Which are before 14,500?"], ["Shade 14,000 to 14,400."], "“Before the midpoint rounds down.”",
+           [NL(14000, 15000, 100) | {"marks": [14500]}]),
+        _S(["Floor line 70,000 to 80,000 with 75,000 marked.", "75,000 rounds up. Step back 1: 74,999."], ["Mark 75,000 and 74,999."], "“Halfway rounds up, so the greatest is just before it.”",
+           [NL(70000, 80000, 1000) | {"marks": [74999, 75000]}]),
+    ],
+    "exit": [
+        _S(["Put 34,682 on a place value chart.", "Nearest 1,000: look at the hundreds (6): 35,000.", "Nearest 10,000: look at the thousands (4): 30,000."], ["Draw 2 short number lines with the midpoints 34,500 and 35,000."],
+           "“Same number, different multiples.”", [NL(34000, 35000, 100) | {"marks": [34500, 34682]}, NL(30000, 40000, 1000) | {"marks": [34682, 35000]}]),
+        _R(4712300, 4000000, 5000000, "5,000,000", "1,000,000"),
+    ],
+}
+for _k, _rows in _SUP.items():
+    assert len(_rows) == len(L[_k]), (_k, len(_rows), len(L[_k]))
+    for _p, _s in zip(L[_k], _rows):
+        _p["guide"] = _p["guide"] + _gd26(support=_s)
+L["warm4_guides"] = [
+    _gd26(intro="In this box we multiply 9 by 6.", steps=["10 × 6 = 60.", "Take away one 6: 54."], point="9 sixes is 10 sixes take away 1 six.",
+          ell="Frame: “9 times 6 is ___.”", tier2="Multiplication chart, column 6.", watch="Writing 56 or 45. Response: “10 sixes take away 1 six.”", tools=[{"k": "multchart", "col": 6, "hit": [9, 6]}],
+          support=_S(["Make 10 rows of 6 counters: 60.", "Take away 1 row: 54."], ["Draw a 9 by 6 array."], "“1 six less than 60.”", [{"k": "array", "rows": 9, "cols": 6}])),
+    _gd26(intro="In this box we compare 543 and 554.", steps=["Hundreds: 5 and 5, the same.", "Tens: 4 and 5.", "4 tens is less: 543 < 554."], point="We compare from the greatest place; the first place that is different decides.",
+          ell="Frame: “543 is less than 554.”", tier2="Base-10 blocks.", watch="Writing > because 3 < 4 in the ones. Response: “Start with the hundreds.”",
+          tools=[{"k": "compare", "a": 543, "b": 554}],
+          support=_S(["Build 543 and 554 with base-10.", "Same hundreds. Compare the tens: 4 rods and 5 rods."], ["Number line 540 to 560: mark both."], "“Start at the greatest place.”",
+                     [{"k": "compare", "a": 543, "b": 554}, NL(540, 560, 2) | {"marks": [543, 554]}])),
+    _gd26(intro="In this box we subtract 28,915 from 45,662.", steps=["Line up the places.", "Exchange where the top digit is smaller.", "16,747."],
+          point="When a place has too few, we exchange 1 from the next place for 10.", ell="Frame: “45,662 take away 28,915 is ___.”", tier2="Place value counters.",
+          watch="Writing 23,253 (took the smaller digit from the bigger). Response: “Top minus bottom. Exchange.”", tools=[{"k": "column", "op": "-", "a": "45,662", "b": "28,915"}],
+          support=_S(["Make 45,662 with place value counters.", "Exchange where needed. Take away 28,915.", "Count: 16,747."], ["Number line: count on from 28,915 to 29,000 (85), to 45,000 (16,000), to 45,662 (662)."],
+                     "“Count on to find the difference.”", [{"k": "pvchart", "digits": "45,662", "cols": ["TTh", "Th", "H", "T", "O"]}])),
+    _gd26(intro="In this box we round 46 to the nearest 10.", steps=["46 is between 40 and 50.", "The midpoint is 45.", "46 is past it: 50."], point="46 is closer to 50 than to 40.",
+          ell="Frame: “46 rounds to ___.”", tier2="Number line 40 to 50.", watch="Writing 40. Response: “Is 46 past 45?”", tools=[NL(40, 50, 1) | {"marks": [45, 46]}],
+          support=_S(["Floor line 40 to 50. Stand on 46.", "Count steps to 40 (6) and to 50 (4): 50 is closer."], ["Mark 40, 45, 50 and 46."], "“Which ten is closer?”", [NL(40, 50, 1) | {"marks": [45, 46]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]):
+    _w["guide"] = _g
+L["prereq"] = [L["prereq"][i] for i in (1, 0, 2)]   # the wide check box prints first: make it Check A

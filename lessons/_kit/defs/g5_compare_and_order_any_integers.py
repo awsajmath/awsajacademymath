@@ -280,3 +280,6 @@ L["warm4_guides"] = [
         support=_S(["Give a paper rectangle and a folded square corner.", "Test each corner: it fits.", "Count 4."], ["Draw a rectangle. Mark each square corner."],
                    "“Every corner of a rectangle is a right angle.”", [{"k": "shapes2d", "shape": "rectangle", "show": ["angles"]}, {"k": "angle", "deg": 90}])),
 ]
+
+# the renderer reads each warm-up box guide from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

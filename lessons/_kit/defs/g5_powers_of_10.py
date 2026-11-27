@@ -49,7 +49,7 @@ L = dict(
         dict(prompt="Find 78,500 ÷ 100. Use the chart: down 2 rows.", svg=gat(GT, hl=[(10000, 7), (1000, 8), (100, 5)], ds=range(4, 10), fs=26),
              work=fr("78,500 ÷ 100 = {B}"), a="785"),
         dict(prompt="Complete.", work=frs("63 × {B} = 6,300", "9,000 ÷ {B} = 9"), a="100; 1,000"),
-        dict(prompt="Start with 24. Do × 1,000, then ÷ 100. What is the output?", work=frs("24 × 1,000 = {B}", "{B} ÷ 100 = {B}"),
+        dict(prompt="Start with 24. Do × 1,000, then ÷ 100. Find the output.", work=frs("24 × 1,000 = {B}", "{B} ÷ 100 = {B}"),
              a="24,000; 240. Overall it is × 10."),
         dict(prompt="Jack says: “× 10, then × 10 is × 20.” Circle True or False.", work=TF + fr("35 × 10 × 10 = {B}"),
              a="False. 35 × 10 × 10 = 3,500 = 35 × 100."),
@@ -58,11 +58,11 @@ L = dict(
         dict(stars=1, prompt="Find 47 × 1,000.", svg=shift(47, C6, 3, lab="× 1,000"), work="", a="47,000"),
         dict(stars=1, prompt="Complete.", work=frs("612 × 10 = {B}", "612 × 100 = {B}"), a="6,120; 61,200"),
         dict(stars=1, prompt="Find one-hundredth the size of 39,000.", work=fr("39,000 ÷ 100 = {B}"), calc=False, a="390"),
-        dict(stars=2, prompt="Which is 1,000 times the size of 85? Circle.", work=mc(["850", "8,500", "85,000", "1,085"]), a="c) 85,000"),
+        dict(stars=2, prompt="Circle the number that is 1,000 times the size of 85.", work=mc(["850", "8,500", "85,000", "1,085"]), a="c) 85,000"),
         dict(stars=2, prompt="Circle all the ways to make 4,700 from 47.", work=choices(["× 100", "× 10 × 10", "× 20", "× 1,000 ÷ 10"]),
              a="× 100, × 10 × 10, × 1,000 ÷ 10"),
         dict(stars=2, prompt="Complete.", work=frs("{B} × 100 = 52,000", "{B} ÷ 10 = 306"), a="520; 3,060"),
-        dict(stars=3, prompt="A school bus drives 1,200 km in 10 weeks. It drives the same each week. How far is that in 1 week? In 100 weeks?",
+        dict(stars=3, prompt="A school bus drives 1,200 km in 10 weeks. It drives the same each week. Find how far it drives in 1 week and in 100 weeks.",
              work=frs("1 week: {B} km", "100 weeks: {B} km"), a="120 km; 12,000 km", multistep=True),
         dict(stars=3, prompt="Look at the pattern. Explain it.", work=big("6 × 10 = 60") + big("6 × 100 = 600") + big("6 × 1,000 = 6,000") +
              fr("Each time the 6 moves {B} more place left.") + lines(1),
@@ -70,7 +70,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Complete.", work=frs("5,241 × 100 = {B}", "{B} is one-tenth the size of 52,410."), a="524,100; 5,241"),
-        dict(wide=True, prompt="Is 46 × 10 × 10 the same as 46 × 20? Circle. Explain.", work='<p class="frame"><span class="pick">Yes</span> <span class="pick">No</span></p>' + frs("46 × 10 × 10 = {B}", "46 × 20 = {B}"),
+        dict(wide=True, prompt="Is 46 × 10 × 10 the same as 46 × 20? Circle Yes or No.", work='<p class="frame"><span class="pick">Yes</span> <span class="pick">No</span></p>' + frs("46 × 10 × 10 = {B}", "46 × 20 = {B}"),
              a="No. 4,600 and 920. × 10 twice is × 100."),
     ],
 )
@@ -175,3 +175,90 @@ attach(L, {
 
 # the "Explain the pattern" test item stays on the sheet; the 2-step story may go to Extra Practice
 L["youdo"][6], L["youdo"][7] = L["youdo"][7], L["youdo"][6]
+
+
+# ---------- 26 Nov: visual / concrete support card on every problem + warm-up guides (def-only) ----------
+from lessons import _gd
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            ng = type(g)(g + _gd(support=s))
+            if hasattr(g, "kw"): ng.kw = dict(g.kw, support=s)
+            p["guide"] = ng
+
+
+def P10(x, op, ans, say=None):
+    """x op ans: counters on a place value chart, each counter swapped for one worth 10 times as much (or a tenth)."""
+    k = {"10": 1, "100": 2, "1,000": 3}[op[2:]]
+    left = op[0] == "×"
+    return _S([f"Show {x} on a place value chart with counters (or digit cards).",
+               f"{op}: swap each counter for one worth {'10 times as much' if left else 'one-tenth as much'}, {k} time{'s' if k > 1 else ''}: it moves {k} column{'s' if k > 1 else ''} {'left' if left else 'right'}.",
+               f"Fill empty places up to the ones with 0 cards. Read {ans}."],
+              [f"Draw the chart. Write {x}. Draw an arrow from each digit {k} place{'s' if k > 1 else ''} {'left' if left else 'right'}.", f"Write {ans} under it."],
+              say or f"“Each digit becomes {'10' if k == 1 else ('100' if k == 2 else '1,000')} times {'the size' if left else 'smaller'}: {x} {op} = {ans}.”",
+              [PVT(int(x.replace(",", "")), C6), PVT(int(ans.replace(",", "")), C6)])
+
+
+_add_support(L, {
+    "prereq": [P10("34", "× 10", "340"), P10("500", "÷ 10", "50"),
+               _S(["Show 300 with 3 hundred flats.", "Exchange each flat for 10 ten rods.", "Count the rods: 30."], ["Draw 3 squares of 100, each cut into 10 strips: 30 strips."],
+                  "“Each hundred is 10 tens.”", [{"k": "bundles", "tens": 30, "ones": 0}, PVT(300, ["H", "T", "O"])])],
+    "ido": [P10("256", "× 100", "25,600", "“× 100 is × 10 twice: 2 places left. × 1,000 is 3 places: 256,000.”"), P10("48,310", "÷ 10", "4,831")],
+    "wedo": [_S(["Put counters on the Gattegno chart: 70,000, 8,000 and 500.", "Move each counter down 2 rows: 700, 80, 5.", "Read 785."],
+                ["Place value chart: 78,500 with arrows 2 places right."], "“Down 2 rows is one-hundredth the size.”", [PVT(78500, C6), PVT(785, C6)]),
+             _S(["Put 63 and 6,300 on one chart: the digits moved 2 places: × 100.", "Put 9,000 and 9: moved 3 places right: ÷ 1,000."], ["Draw arrows between the two numbers on a chart."],
+                "“Count the places the digits moved.”", [PVT(6300, C6), PVT(9000, C6)]),
+             _S(["Show 24 with digit cards.", "× 1,000: move 3 places left: 24,000.", "÷ 100: move 2 places right: 240."], ["Draw 3 arrows left, then 2 arrows right: 1 left overall."],
+                "“3 left and 2 right is 1 left: × 10.”", [PVT(24000, C6), PVT(240, C6)]),
+             _S(["Show 35 with counters. × 10: 1 place left (350). × 10 again: 3,500.", "Make 35 × 20 with counters: 700."], ["Gattegno chart: up 1 row, up 1 more row."],
+                "“× 10 twice is × 100, not × 20.”", [PVT(3500, C6), PVT(700, C6)])],
+    "youdo": [P10("47", "× 1,000", "47,000"),
+              _S(["Show 612 with counters.", "× 10: 1 column left (6,120). × 100: 2 columns (61,200)."], ["Draw 2 charts with arrows."], "“× 100 moves 1 more place than × 10.”",
+                 [PVT(6120, C6), PVT(61200, C6)]),
+              P10("39,000", "÷ 100", "390"), P10("85", "× 1,000", "85,000"),
+              _S(["Show 47 with digit cards.", "Try each card: × 100, × 10 × 10, × 1,000 ÷ 10 all end at 4,700.", "47 × 20 makes 940."], ["Draw arrows for each way: 2 places left overall."],
+                 "“Ways that move the digits 2 places left make 4,700.”", [PVT(4700, C6), PVT(940, C6)]),
+              _S(["Put 52,000 on a chart. Undo × 100: move 2 places right: 520.", "Put 306 on a chart. Undo ÷ 10: move 1 place left: 3,060."], ["Draw the inverse arrows."],
+                 "“Undo × 100 with ÷ 100.”", [PVT(520, C6), PVT(3060, C6)]),
+              _S(["Show 6 with a counter in the ones.", "× 10, × 100, × 1,000: the counter moves 1, 2, 3 places left.", "0 cards fill the empty places."],
+                 ["Write 6, 60, 600, 6,000 under each other in a chart."], "“Each × 10 moves the 6 one more place left.”", [PVT(6000, C6)]),
+              _S(["Share 1,200 counters (12 hundreds) into 10 weeks: 120 each.", "100 weeks: 120 moved 2 places left: 12,000."], ["Table: 10 weeks 1,200 km; 1 week 120 km; 100 weeks 12,000 km."],
+                 "“÷ 10 for 1 week, then × 100 for 100 weeks.”", [{"k": "barmodel", "mode": "share", "total": 1200, "groups": 10, "each": "?", "answer": 120}, PVT(12000, C6)])],
+    "exit": [P10("5,241", "× 100", "524,100"),
+             _S(["Show 46 × 10 × 10 with counters: 4,600.", "Make 46 × 20: 920."], ["Write both answers side by side."], "“× 10 twice is × 100.”", [PVT(4600, C6), PVT(920, C6)])],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 8 × 12.", steps=["8 × 10 = 80.", "8 × 2 = 16.", "80 + 16 = 96."],
+       point="8 groups of 12 is 8 groups of 10 and 8 groups of 2.", ell="Frame: “8 times 12 is ___.”", tier2="Multiplication chart: column 12, down to row 8.",
+       watch="Writing 86 or 98. Response: “8 tens is 80. 8 twos is 16.”", tools=[{"k": "multchart", "col": 12, "hit": [8, 12]}, {"k": "array", "rows": 8, "cols": 12}],
+       support=_S(["Make 8 rows of 12 counters.", "Split each row into 10 and 2."], ["Draw an 8 by 12 array split after 10 columns."], "“8 × 12 = 8 × 10 + 8 × 2.”", [{"k": "array", "rows": 8, "cols": 12}])),
+    gd(intro="In this box we convert 3 hours to minutes.", steps=["1 hour = 60 minutes.", "3 × 60 = 180.", "Write 180."],
+       point="Each hour is 60 minutes, so 3 hours is 3 groups of 60.", ell="Frame: “3 hours is ___ minutes.”", tier2="A clock: turn the minute hand round 3 times.",
+       watch="Writing 300. Response: “An hour has 60 minutes, not 100.”", tools=[{"k": "convert", "pair": "h-min", "rows": [1, 2, 3]}],
+       support=_S(["Turn the minute hand round 3 times.", "Count 60, 120, 180."], ["Bar of 3 parts, 60 each."], "“3 groups of 60 minutes.”",
+                  [{"k": "convert", "pair": "h-min", "rows": [1, 2, 3]}, {"k": "clock", "time": "1:00", "to": "4:00"}])),
+    gd(intro="In this box we find 1 third of 18.", steps=["Share 18 into 3 equal groups.", "Each group: 6.", "Write 6."],
+       point="1 third means 3 equal parts; take 1.", ell="Frame: “1 third of 18 is ___.”", tier2="18 counters in 3 groups.",
+       watch="Writing 54 or 15. Response: “A third is smaller: share into 3.”", tools=[{"k": "barmodel", "mode": "share", "total": 18, "groups": 3, "each": "?", "answer": 6}],
+       support=_S(["Take 18 counters.", "Share into 3 cups: 6 each."], ["Bar of 18 in 3 parts."], "“3 equal parts, take 1.”",
+                  [{"k": "equalgroups", "groups": 3, "each": 6}, {"k": "fractionbar", "den": 3, "shaded": 1}])),
+    gd(intro="In this box we count the lines of symmetry of a square.", steps=["Fold top to bottom.", "Fold side to side.", "Fold on both diagonals.", "Count: 4."],
+       point="A line of symmetry folds a shape into matching halves; a square folds 4 ways.", ell="Frame: “A square has ___ lines of symmetry.”", tier2="A paper square to fold.",
+       watch="Writing 2. Response: “Try folding corner to corner.”", tools=[{"k": "shapes2d", "shape": "square", "show": ["symmetry"]}],
+       support=_S(["Fold a paper square 4 ways.", "Open it: count the folds."], ["Draw a square with its 4 lines."], "“Each fold makes matching halves.”",
+                  [{"k": "shapes2d", "shape": "square", "show": ["symmetry"]}])),
+]
+
+# the renderer reads each warm-up box guide from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

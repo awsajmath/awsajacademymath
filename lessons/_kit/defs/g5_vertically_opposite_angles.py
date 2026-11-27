@@ -20,9 +20,9 @@ def three_pics():
 
 WARM4 = [
     calc("7 × 12 =", "84", "Multiplication facts", "fluency"),
-    Wm(wq("Find the mean of 3, 5 and 10.") + big("{B}"), "6", "Find the mean of 3, 5 and 10.", "The mean", "last week"),
-    Wm(wq("A cuboid is 4 cm long, 3 cm wide and 2 cm tall. Find the volume.") + big("{B} cubic cm"), "24 cubic cm",
-       "4 cm by 3 cm by 2 cm. Find the volume.", "Volume of a cuboid", "last month"),
+    Wm(wq("Find the mean of 4, 7 and 10.") + big("{B}"), "7", "Find the mean of 4, 7 and 10.", "The mean", "last week"),
+    Wm(wq("A cuboid is 6 cm long, 2 cm wide and 3 cm tall. Find the volume.") + big("{B} cubic cm"), "36 cubic cm",
+       "6 cm by 2 cm by 3 cm. Find the volume.", "Volume of a cuboid", "last month"),
     calc("3/4 × 8 =", "6", "Multiply fractions by integers", "last term"),
 ]
 
@@ -82,8 +82,8 @@ L = dict(
     exit=[
         dict(wide=True, prompt="Find x and y.", svg=cross(132, ["132°", "x", "y", None], R=150), work=fr("x = " + DEG + "&nbsp;&nbsp; y = " + DEG),
              a="x = 48° (straight line); y = 132° (vertically opposite)"),
-        dict(wide=True, prompt="Are the marked angles vertically opposite? Circle Yes or No.", svg=bend(), work=YN,
-             a="No: one line is bent."),
+        dict(wide=True, prompt="Find a.", svg=cross(40, [None, "a", None, "140°"], R=150), work=fr("a = " + DEG),
+             a="a = 140° because vertically opposite angles are equal"),
     ],
 )
 L["student_intro"] = "In this lesson we will find vertically opposite angles. When 2 straight lines cross, opposite angles are equal."
@@ -112,7 +112,7 @@ L["guide"] = guide(
     stuck="Give 2 straws to cross and turn: as one angle grows, the facing one grows the same.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud. 2-step problems have a grid to work on.",
     skip="Protect: find the facing angle and the next-door angle with a reason. Leave the ★★★ items until it is secure.",
-    exits=["x = 48°, y = 132°.", "No: one line is bent."],
+    exits=["x = 48°, y = 132°.", "a = 140°: vertically opposite."],
     show="Show 2 crossed lines with 62° marked. “Which angle is equal to it? Which 2 are 118°? Prove it.”",
     stems="“Angle ___ and angle ___ are vertically opposite, so they are equal.” “These 2 are on a straight line, so they add to 180°.”",
     support="2 straws or rulers, colored pencils for the pairs, an angle maker.",
@@ -183,7 +183,79 @@ attach(L, {
     "exit": [
         N("In this problem we find 2 angles.", "x is next to 132°: 48°. y faces 132°: 132°.", ["Next to: 180 − 132.", "Facing: equal."],
           "Read the question aloud.", "Read aloud; no prompting.", "x = 132°. Note it.", reveals="Uses both facts."),
-        N("In this problem we test a non-example.", "One line is bent: No.", ["Check each line is straight."],
-          "Read the question aloud.", "Read aloud.", "Circling Yes. Note it.", reveals="Knows the lines must be straight and cross."),
+        N("In this problem we find an opposite angle.", "a faces 140° across the point: a = 140°.", ["Find the angle facing a.", "Equal: 140°."],
+          "Read the question aloud.", "Read aloud.", "Writing 40 (180 − 140). Note it.", reveals="Uses the vertically opposite fact with a reason."),
     ],
 })
+
+
+# ---- 26 Nov additions: support card on every problem, warm-up guides, tools pre-loaded with each problem's numbers ----
+from lessons import _gd as _gdl
+
+
+def SC(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _support(L, cards, warm):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            kw = getattr(g, "kw", None)
+            if kw is not None:
+                kw = dict(kw, support=s); kw.setdefault("tools", s["tools"])
+                g2 = type(g)(_gdl(**kw)); g2.kw = kw; p["guide"] = g2
+            else:
+                p["guide"] = ("" if "gtools" in g else _gdl(tools=s["tools"])) + g + _gdl(support=s)
+    assert len(warm) == 4
+    L["warm4_guides"] = [_gdl(**w) for w in warm]
+    for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+def _vo(k):
+    return SC(["Cross 2 straws (or 2 rulers) so they make the picture.", f"Open an angle maker to {k}° in one corner. Turn the straws: the corner across the point matches it."],
+              [f"Color {k}° and the angle facing it the same color.", f"Each is 180 − (the angle next to it) = {k}."], "“Facing angles are equal: each one makes a straight line with the same neighbor.”",
+              [ANG(k), ANG(180, k)])
+def _line(k):
+    return SC(["Lay a ruler: a straight line is a half turn, 180°.", f"Open the angle maker to {k}°; the rest of the line is {180 - k}°."], [f"Bar of 180: {k} and ?.", f"? = {180 - k}."],
+              "“Angles next to each other on a straight line add to 180°.”", [ANG(180, k), BAR(180, [k, "?"])])
+def _all(k, names):
+    return SC(["Cross 2 straws. Open an angle maker to " + str(k) + "° in one corner.", f"Next to it: 180 − {k} = {180 - k}. Across: {k}. Across from {180 - k}: {180 - k}."],
+              ["Color the 2 pairs: same color = equal.", f"{names}"], "“Find the neighbor with the straight line, then the opposite with the equal fact.”", [ANG(180, k), BAR(180, [k, "?"])])
+STRAIGHT = SC(["Lay a ruler on each line in the picture.", "If one line bends away from the ruler, it is not 2 straight lines: the rule does not work."], ["Trace each line with a colored pencil. Is each one straight?"],
+              "“Vertically opposite angles need 2 straight lines that cross.”", [{"k": "angle", "deg": 180}])
+_support(L, {
+    "prereq": [SC(["Count on from 132 to 140 (8), then to 180 (40): 48."], ["Number line 132 to 180: + 8, + 40."], "“Count on to find the difference.”",
+                  [{"k": "numberline", "from": 130, "to": 180, "step": 2, "labels": "ends", "open": True, "jumps": [[132, 140, "+8"], [140, 180, "+40"]]}]), _line(70), STRAIGHT],
+    "ido": [_vo(62), _all(62, "a = 118°, b = 62°, c = 118°."), STRAIGHT],
+    "wedo": [_vo(35), _vo(110),
+             SC(["Cross 2 straws. Put sticky notes a, b, c, d in the 4 corners.", "Point across the crossing from each note: a faces c, b faces d."], ["Color a and c red, b and d blue."], "“Opposite means across the point, not next to.”",
+                [ANG(55), ANG(125)]),
+             _all(125, "x = 55°, y = 125°, z = 55°.")],
+    "youdo": [_vo(48), _vo(105), _line(30), _all(64, "a = 116°, b = 64°, c = 116°."),
+              SC(["Cross 2 straws: a and b sit next to each other on one straight line.", "Open the angle maker to 70° for a: b is the rest of the line, 110°."], ["Bar of 180: a + b. They are not equal."],
+                 "“Next to each other on a line: they add to 180°. Facing: they are equal.”", [ANG(180, 70), BAR(180, [70, 110])]),
+              STRAIGHT,
+              SC(["Cross 2 straws. The 2 angles marked a are equal and add to 140°: share 140 into 2: 70.", "b is next to a on a line: 180 − 70 = 110."], ["Bar of 140 split in 2 equal parts.", "Bar of 180: 70 and ?."],
+                 "“The 2 a's are equal, so halve the total.”", [{"k": "barmodel", "mode": "share", "total": 140, "groups": 2, "each": "?"}, BAR(180, [70, "?"])]),
+              SC(["a and b make a straight line: 180°.", "b is 2 times a: 3 equal parts make 180. 1 part = 60."], ["Bar of 180: a is 1 part, b is 2 parts: 3 parts of 60."], "“Equal parts: 180 ÷ 3 = 60.”",
+                 [{"k": "barmodel", "mode": "share", "total": 180, "groups": 3, "each": "?"}, ANG(180, 60)])],
+    "exit": [_all(132, "x = 48°, y = 132°."), _vo(140)],
+}, [
+    dict(intro="In this box we multiply 7 by 12.", point="7 × 12 is 7 tens and 7 twos: 70 + 14 = 84.", steps=["7 × 10 = 70.", "7 × 2 = 14.", "70 + 14 = 84."], ell="Frame: “7 times 12 is ___.”",
+         tier2="Multiplication chart: the 12 column.", watch="Writing 74. Response: “7 tens and 7 twos.”", tools=[{"k": "array", "rows": 7, "cols": 12, "split": 10, "showTotal": True}],
+         support=SC(["Make 7 rows of 12 cubes; split each row into 10 and 2."], ["Area model 7 by 10 and 7 by 2."], "“12 is 10 and 2.”", [{"k": "array", "rows": 7, "cols": 12, "split": 10, "showTotal": True}])),
+    dict(intro="In this box we find the mean.", point="The mean shares the total equally: 4 + 7 + 10 = 21, 21 ÷ 3 = 7.", steps=["Add: 21.", "Divide by 3: 7."], ell="Frame: “The mean is ___.”",
+         tier2="Cube towers of 4, 7 and 10: level them.", watch="Dividing by 10. Response: “How many numbers?”", tools=[{"k": "barchart", "cats": ["A", "B", "C"], "vals": [4, 7, 10]}],
+         support=SC(["Build towers of 4, 7 and 10 cubes. Move 3 cubes from 10 to 4: all are 7."], ["Bar graph with a line at 7."], "“The mean makes the towers the same.”",
+                    [{"k": "barchart", "cats": ["A", "B", "C"], "vals": [4, 7, 10]}])),
+    dict(intro="In this box we find the volume of a cuboid.", point="One layer is 6 × 2 = 12 cubes; 3 layers: 36 cubic cm.", steps=["6 × 2 = 12.", "12 × 3 = 36."], ell="Frame: “The volume is ___ cubic cm.”",
+         tier2="Build it with cubes.", watch="Adding 6 + 2 + 3 = 11. Response: “How many cubes in one layer?”", tools=[{"k": "volume", "l": 6, "w": 2, "h": 3, "layers": True}],
+         support=SC(["Build one layer 6 by 2 = 12. Stack 3 layers: 36."], ["Draw the layers: 12 + 12 + 12."], "“Volume counts the cubes.”", [{"k": "volume", "l": 6, "w": 2, "h": 3, "layers": True}])),
+    dict(intro="In this box we multiply a fraction by 8.", point="3/4 × 8 is 3 quarters of 8: 1 quarter is 2, so 3 quarters is 6.", steps=["8 ÷ 4 = 2.", "2 × 3 = 6."], ell="Frame: “3 quarters of 8 is ___.”",
+         tier2="8 counters in 4 cups.", watch="Writing 24 or 32. Response: “Quarters of 8: share first.”", tools=[{"k": "barmodel", "mode": "share", "total": 8, "groups": 4, "each": 2}],
+         support=SC(["Share 8 counters into 4 cups: 2 each. Take 3 cups: 6."], ["Bar of 8 in 4 parts; shade 3."], "“3/4 × 8 means 3 quarters of 8.”",
+                    [{"k": "barmodel", "mode": "share", "total": 8, "groups": 4, "each": 2}, {"k": "fractionbar", "den": 4, "shaded": 3}])),
+])

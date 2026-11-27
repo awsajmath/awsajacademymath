@@ -19,7 +19,7 @@ WARM4 = [
     calc("56 ÷ 7 =", "8", "Division facts", "fluency"),
     Wm(wq("Is the angle acute or obtuse? Circle.", angle(130, R=120)) + f'<p class="frame">{"".join(pick(x) for x in ("acute", "obtuse"))}</p>', "obtuse",
        "Is a 130° angle acute or obtuse?", "Angles", "last week"),
-    dict(q='<p class="big">2.4 + 3.75 =</p>', a="6.15", slide="2.4 + 3.75 = ___", strand="Decimals", when="last month", calc=True),
+    dict(q='<p class="big">4,250 + 1,875 =</p>', a="6,125", slide="4,250 + 1,875 = ___", strand="Add", when="last month", calc=True),
     dict(q='<p class="big">3/4 of 20 =</p>', a="15", slide="3/4 of 20 = ___", strand="Fractions", when="last term", calc=True),
 ]
 
@@ -56,7 +56,7 @@ L = dict(
         dict(prompt="The mean of 5 numbers is 6. What is the total of the 5 numbers?", svg="", work=fr("Total = {B}"), a="30",
              notes="Work back: mean × number of items = total. 6 × 5 = 30."),
         dict(prompt="Find the mean of 3, 5 and 10. Tiny says: “18 ÷ 10.” Circle True or False. Explain why.", svg=towers([3, 5, 10], s=26),
-             work=True, a="False. Divide by the number of items (3), not the biggest number: 18 ÷ 3 = 6."),
+             work=TF + fr("18 ÷ {B} = {B}"), a="False. Divide by the number of items (3), not the biggest number: 18 ÷ 3 = 6."),
     ],
     youdo=[
         dict(stars=1, prompt="Find the mean of 6, 2 and 4.", svg=towers([6, 2, 4], s=34), work=M(), a="4"),
@@ -64,7 +64,7 @@ L = dict(
         dict(stars=1, prompt="Find the mean of 5, 7, 9 and 3.", svg="", work=True, a="24 ÷ 4 = 6"),
         dict(stars=2, prompt="4 glasses hold 200 mL, 150 mL, 250 mL and 200 mL of juice. Find the mean.", svg="", work=True, a="800 ÷ 4 = 200 mL"),
         dict(stars=2, prompt="Ali saves QR 3, QR 5 and QR 4 in 3 weeks. Find the mean each week.", svg="", work=True, a="QR 12 ÷ 3 = QR 4"),
-        dict(stars=2, prompt="What is the mean of 2, 4, 6 and 8? Circle.", svg="", work=mc(["4", "5", "20"]), a="b) 5"),
+        dict(stars=2, prompt="What is the mean of 1, 3, 5 and 7? Circle.", svg="", work=mc(["16", "4", "5"]), a="b) 4"),
         dict(stars=3, prompt="The mean of 3 numbers is 8. Two of the numbers are 6 and 10. Find the third number.", svg="", work=True,
              a="Total 8 × 3 = 24. 6 + 10 = 16. 24 − 16 = 8."),
         dict(stars=3, prompt="A team scored a mean of 3 goals in 5 games. The first 4 games: 2, 4, 3 and 1 goals. How many goals in game 5?", svg="", work=True,
@@ -85,7 +85,7 @@ L["guide"] = guide(
     dnm="pool it, then level it: add ALL the values, then divide by HOW MANY values (not by the biggest value). Work back: mean × number of items = total.",
     model="Cube towers of different heights levelled to equal height; the written step “total ÷ number of items” beside them.",
     avoid="Median, mode and range (not this step). Accepting the total as the mean. Dividing by a value in the set.",
-    strands=["division facts (fluency)", "angles (last week)", "decimals (last month)", "fractions (last term)"],
+    strands=["division facts (fluency)", "angles (last week)", "add (last month)", "fractions (last term)"],
     checks=["7 + 3 + 5 = 15.", "15 ÷ 3 = 5.", "6 × 4 = 24."],
     gate="if addition or division is shaky, the mean fails on arithmetic, not the idea: secure both first (TA pre-teach).",
     vocab=[("mean", "the total shared equally between the items"), ("total", "all the values added"), ("number of items", "how many values there are")],
@@ -152,8 +152,8 @@ attach(L, {
           "Frame: “The mean is 200 mL.”", "Pair 150 and 250 to make 400.", "Writing 800. Response: “Share it between 4 glasses.”", tell="“Keep the unit: mL.”", tools=[SHR(800, 4)]),
         N("In this problem we find a mean of money.", "★★ QR 3 + QR 5 + QR 4 = QR 12; QR 12 ÷ 3 = QR 4.", ["1. Add: QR 12.", "2. 3 weeks.", "3. QR 12 ÷ 3 = QR 4."],
           "Frame: “The mean is QR 4 each week.”", "Plain QR notes to share.", "Writing QR 12. Response: “Each week, shared equally.”", tell="“Write QR.”", tools=[SHR(12, 3)]),
-        N("In this problem we choose the mean.", "★★ 2 + 4 + 6 + 8 = 20; 20 ÷ 4 = 5 (a test format: circle 1 answer).", ["1. Add: 20.", "2. 20 ÷ 4 = 5.", "3. Circle b."],
-          "Read the choices aloud.", "Cube towers.", "Circling 20 (the total). Response: “Now divide.”", tell="“The total is not the mean.”", tools=[SHR(20, 4)]),
+        N("In this problem we choose the mean.", "★★ 1 + 3 + 5 + 7 = 16; 16 ÷ 4 = 4 (a test format: circle 1 answer).", ["1. Add: 16.", "2. 16 ÷ 4 = 4.", "3. Circle b."],
+          "Read the choices aloud.", "Cube towers.", "Circling 16 (the total). Response: “Now divide.”", tell="“The total is not the mean.”", tools=[SHR(16, 4)]),
         N("In this problem we find a missing number.", "★★★ Mean 8 for 3 numbers: total 24; 6 + 10 = 16; 24 − 16 = 8.",
           ["1. Total: 8 × 3 = 24.", "2. Known: 6 + 10 = 16.", "3. 24 − 16 = 8."], "Frame: “The total is 24. The missing number is 8.”",
           "3 towers levelled at 8; take away 6 and 10.", "Writing 8 ÷ 3. Response: “Find the total first.”", tell="“Total first: mean × how many.”",
@@ -170,3 +170,76 @@ attach(L, {
     ],
 })
 finish(L)
+
+
+# ---- 26 Nov additions: support card on every problem, warm-up guides, tools pre-loaded with each problem's numbers ----
+from lessons import _gd as _gdl
+
+
+def SC(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _support(L, cards, warm):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            kw = getattr(g, "kw", None)
+            if kw is not None:
+                kw = dict(kw, support=s); kw.setdefault("tools", s["tools"])
+                g2 = type(g)(_gdl(**kw)); g2.kw = kw; p["guide"] = g2
+            else:
+                p["guide"] = ("" if "gtools" in g else _gdl(tools=s["tools"])) + g + _gdl(support=s)
+    assert len(warm) == 4
+    L["warm4_guides"] = [_gdl(**w) for w in warm]
+    for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+def _mean(vals, unit=""):
+    t = sum(vals); n = len(vals); m = t // n
+    u = f" {unit}" if unit else ""
+    small = max(vals) <= 12
+    return SC([f"Build cube towers of {', '.join(map(str, vals))}." if small else f"Show {', '.join(map(str, vals))}{u} with base-10 pieces (or play money).",
+               "Move cubes from the tall towers to the short ones until all are the same height." if small else f"Put it all together: {t}{u}. Share it equally into {n} groups.",
+               f"Each is {m}{u}: the mean."],
+              [f"Bar graph of {', '.join(map(str, vals))} with a line at {m}: the bits above fill the gaps below.", f"Total {t} ÷ {n} items = {m}."],
+              "“The mean is what each one gets if we share the total equally.”",
+              ([CUBES(vals)] if small else []) + [SHR(t, n), {"k": "barchart", "cats": [str(i + 1) for i in range(n)], "vals": vals}])
+def _back(m, n, known=(), unit=""):
+    t = m * n; rest = t - sum(known)
+    return SC([f"Make {n} towers of {m} cubes: {t} cubes in all (the total)." + (f" Build the known towers: {', '.join(map(str, known))}." if known else ""),
+               ("Count the cubes left over for the last one: " + str(rest) + ".") if known else f"Count them all: {t}."],
+              [f"Bar of {n} equal parts of {m} = {t}.", f"{t} − {sum(known)} = {rest}." if known else f"{m} × {n} = {t}."], "“Mean × number of items = total.”",
+              [{"k": "barmodel", "mode": "equal", "groups": n, "each": m, "total": "?"}, CUBES([m] * n)])
+_support(L, {
+    "prereq": [SC(["Make towers of 7, 3 and 5 cubes; stack them into one tower: 15."], ["Number line: 7, + 3 = 10, + 5 = 15."], "“Total means all of them together.”", [CUBES([7, 3, 5])]),
+               SC(["Share 15 cubes into 3 equal towers: 5 each."], ["Bar of 15 in 3 parts."], "“Divide means share equally.”", [SHR(15, 3)]),
+               SC(["Make 6 rows of 4 cubes: 24."], ["Array 6 by 4."], "“6 fours.”", [{"k": "array", "rows": 6, "cols": 4, "showTotal": True}])],
+    "ido": [_mean([7, 3, 5]), _mean([3, 9, 6, 10])],
+    "wedo": [_mean([2, 6, 4]), _mean([12, 15, 9]), _back(6, 5),
+             SC(["Build towers 3, 5 and 10 and level them: 3 towers of 6.", "Tiny divided by 10, the biggest number, not by the 3 towers."], ["18 ÷ 3 = 6, not 18 ÷ 10."], "“Divide by how many items there are.”",
+                [CUBES([3, 5, 10]), SHR(18, 3)])],
+    "youdo": [_mean([6, 2, 4]), _mean([10, 20, 30]), _mean([5, 7, 9, 3]), _mean([200, 150, 250, 200], "mL"), _mean([3, 5, 4], "QR"), _mean([1, 3, 5, 7]),
+              _back(8, 3, (6, 10)), _back(3, 5, (2, 4, 3, 1), "goals")],
+    "exit": [_mean([4, 8, 9, 3]), _back(11, 4)],
+}, [
+    dict(intro="In this box we use a division fact.", point="56 ÷ 7 asks how many 7s make 56: 8 × 7 = 56, so 8.", steps=["Think 7 × ___ = 56.", "7 × 8 = 56: 8."], ell="Frame: “56 divided by 7 is ___.”",
+         tier2="Times table grid: the 7 column.", watch="Writing 9 or 7. Response: “Count in 7s to 56.”", tools=[{"k": "multchart", "col": 7}],
+         support=SC(["Take 56 counters. Make groups of 7: 8 groups."], ["Array 8 by 7."], "“Division undoes multiplication.”", [{"k": "array", "rows": 8, "cols": 7, "showTotal": True}])),
+    dict(intro="In this box we name an angle.", point="130° is more than a right angle (90°) and less than a straight line (180°): obtuse.", steps=["Compare with a right angle corner.", "Bigger than 90°: obtuse."],
+         ell="Frame: “The angle is obtuse because ___.”", tier2="Hold a paper corner (90°) against it.", watch="Circling acute. Response: “Is it wider than the paper corner?”",
+         tools=[{"k": "angle", "deg": 130, "hideDeg": True}],
+         support=SC(["Fold a paper corner: a right angle.", "Put it in the angle: the angle is wider: obtuse."], ["Draw 90° and 130° side by side."], "“Acute is less than 90°, obtuse is more.”",
+                    [{"k": "angle", "deg": 130, "hideDeg": True}])),
+    dict(intro="In this box we add two 4-digit numbers.", point="Ones 0 + 5 = 5; tens 5 + 7 = 12, regroup; hundreds 2 + 8 + 1 = 11, regroup; thousands 4 + 1 + 1 = 6: 6,125.",
+         steps=["Ones: 5.", "Tens: 12. Write 2, regroup 1.", "Hundreds: 11. Write 1, regroup 1.", "Thousands: 6."], ell="Frame: “The total is ___.”", tier2="Place value counters.",
+         watch="Not regrouping. Response: “12 tens: more than 9?”", tools=[{"k": "column", "op": "+", "a": "4,250", "b": "1,875"}],
+         support=SC(["Build both numbers with counters. Join each column; exchange 10 for 1 of the next place."], ["Column method with regrouped 1s written above."], "“10 of a place make 1 of the next.”",
+                    [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "4,250"}, {"k": "column", "op": "+", "a": "4,250", "b": "1,875"}])),
+    dict(intro="In this box we find 3 quarters of 20.", point="1 quarter of 20 is 5, so 3 quarters is 15.", steps=["20 ÷ 4 = 5.", "5 × 3 = 15."], ell="Frame: “3 quarters of 20 is ___.”",
+         tier2="Bar of 20 in 4 parts.", watch="Writing 5. Response: “How many quarters?”", tools=[{"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": 5}],
+         support=SC(["Share 20 counters into 4 cups; take 3 cups: 15."], ["Bar of 20 in 4 parts; shade 3."], "“Quarters: 4 equal parts. We take 3.”",
+                    [{"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": 5}, {"k": "fractionbar", "den": 4, "shaded": 3}])),
+])

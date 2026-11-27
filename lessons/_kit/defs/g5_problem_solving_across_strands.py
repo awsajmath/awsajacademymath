@@ -13,8 +13,8 @@ GRID = {"k": "grid"}
 WARM4 = [
     calc("8 × 7 =", "56", "Multiplication facts", "fluency"),
     Wm(wq("A net has 6 squares. Circle the 3D shape.") + choices(["cube", "cuboid", "pyramid"]), "cube", "A net has 6 squares. Which 3D shape?", "Nets", "last week"),
-    calc("20% of 50 =", "10", "Percentages", "last month"),
-    calc("3.6 + 2.75 =", "6.35", "Add decimals", "last term"),
+    calc("250 ÷ 5 =", "50", "Division", "last month"),
+    calc("3,600 + 2,750 =", "6,350", "Addition", "last term"),
 ]
 
 L = dict(
@@ -85,7 +85,7 @@ L["guide"] = guide(
     dnm="Underline the question before calculating. Change to the same unit first (2 liters = 2,000 ml). Check the answer makes sense.",
     model="A bar model for each problem: the whole and the parts, with the unknown as a ?. Steps numbered 1, 2 on the grid.",
     avoid="Grabbing the numbers and adding them. Mixing units (m and cm) in one calculation.",
-    strands=["multiplication facts (fluency)", "nets (last week)", "percentages (last month)", "add decimals (last term)"],
+    strands=["multiplication facts (fluency)", "nets (last week)", "division (last month)", "addition (last term)"],
     checks=["QR 5.00 − QR 1.75 = QR 3.25.", "1 kg = 1,000 g.", "Perimeter of 5 cm by 3 cm = 16 cm."],
     gate="if students cannot say what the question asks, stop: read it aloud together, underline the question, say it in your own words.",
     vocab=[("multi-step", "a problem with more than 1 step"), ("plan", "decide the steps before you start"), ("check", "make sure the answer makes sense")],
@@ -104,7 +104,7 @@ L["guide"] = guide(
     stems="“First I find ___.” “Then I find ___.” “My answer is ___ because ___.”",
     support="Bar model strips, squared paper, a clock, a meter stick, a place value header.",
 )
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a cube net for box 2, a bar of 10 parts for box 3 and a place value header for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a cube net for box 2, 5 equal groups of counters for box 3 and place value counters for box 4.")
 L["learn_guide"] = gd(intro="In this part we learn 3 words: multi-step, plan and check.",
                       point="The bar model shows QR 50: one part is the cost of 3 books (QR 37.50), the other part is the change. We need the cost first, so this is 2 steps.",
                       ell="Act it out with play money: pay QR 50, take back the change. Echo: “First I find the cost. Then I find the change.”",
@@ -120,7 +120,7 @@ attach(L, {
         N("In this problem we recall a conversion.", "Kilo means 1,000: 1 kg = 1,000 g.", ["Say “kilo means 1,000”.", "Write 1,000."], "Frame: “1 kg = 1,000 g.”",
           "Show a 1 kg bag.", "Writing 100. Response: “Kilo means 1,000.”", tools=[{"k": "convert", "pair": "kg-g"}]),
         N("In this problem we find a perimeter.", "Perimeter is the distance around: 5 + 3 + 5 + 3 = 16 cm.", ["Add all 4 sides.", "5 + 3 + 5 + 3 = 16."],
-          "Frame: “The perimeter is 16 cm.”", "Trace round the rectangle with a finger.", "Writing 15 (5 × 3, the area). Response: “Perimeter is around, not inside.”"),
+          "Frame: “The perimeter is 16 cm.”", "Trace round the rectangle with a finger.", "Writing 15 (5 × 3, the area). Response: “Perimeter is around, not inside.”", tools=[{"k": "grid", "cols": 7, "rows": 5}]),
     ],
     "ido": [
         N("In this problem we find change.", "2 steps: the cost of 3 books (3 × 12.50 = 37.50), then the change (50 − 37.50 = 12.50).",
@@ -145,7 +145,7 @@ attach(L, {
           "Frame: “5 × 4 × 3 = 60.”", "Build 1 layer of 20 cubes; 3 layers.", "Circling 12 (5 + 4 + 3). Response: “Volume: multiply the 3 lengths.”",
           tools=[{"k": "volume", "l": 5, "w": 4, "h": 3}]),
         N("In this problem we check Tiny.", "Half is 50%. 50% of 30 = 15 and 40% of 30 = 12. 15 > 12, so Tiny is right.", ["Half of 30 = 15.", "10% = 3, so 40% = 12.", "Circle True."],
-          "Frame: “50% is more than 40%.”", "Bar of 30 in 10 parts of 3.", "Circling False. Response: “Find both numbers.”"),
+          "Frame: “50% is more than 40%.”", "Bar of 30 in 10 parts of 3.", "Circling False. Response: “Find both numbers.”", tools=[BM(mode="equal", groups=10, each=3, total=30)]),
     ],
     "youdo": [
         N("In this problem we find what is left.", "QR 20 − QR 4.75 = QR 15.25.", ["Write 20.00.", "Subtract 4.75.", "15.25."], "Frame: “QR 15.25 is left.”",
@@ -154,7 +154,7 @@ attach(L, {
         N("In this problem we change units, then divide.", "3 m = 300 cm. 300 ÷ 6 = 50 cm.", ["3 m = 300 cm.", "300 ÷ 6 = 50."], "Frame: “First I change m to cm.”",
           "Meter stick: 100 cm.", "Writing 0.5. Response: “The answer must be in cm.”", tell="“Look at the unit in the question.”", tools=[{"k": "convert", "pair": "m-cm"}]),
         N("In this problem we find the mean.", "Add: 6 + 8 + 10 = 24. Share equally: 24 ÷ 3 = 8.", ["Add the numbers: 24.", "Divide by 3: 8."], "Frame: “The mean is 8.”",
-          "Towers of 6, 8 and 10 cubes; level them.", "Writing 24. Response: “Now share it into 3.”", tell="“Add, then divide by how many.”"),
+          "Towers of 6, 8 and 10 cubes; level them.", "Writing 24. Response: “Now share it into 3.”", tell="“Add, then divide by how many.”", tools=[{"k": "barchart", "cats": ["A", "B", "C"], "vals": [6, 8, 10], "step": 2, "max": 12}]),
         N("In this problem we share money.", "QR 50 ÷ 4 = QR 12.50.", ["50 ÷ 4 = 12 r 2.", "QR 2 = 200 dirhams ÷ 4 = 50 dirhams.", "QR 12.50."],
           "Frame: “Each friend gets QR 12.50.”", "Play money notes and coins to share.", "Writing 12 r 2. Response: “Share the QR 2 too.”", tell="“Share every riyal.”",
           tools=[{"k": "coins", "bills": [10, 10, 10, 10, 10]}]),
@@ -166,10 +166,10 @@ attach(L, {
           tools=[{"k": "column", "op": "x", "a": 125, "b": 14}]),
         N("In this problem we take away, then add.", "3.5 − 1.75 = 1.75. 1.75 + 0.8 = 2.55 liters.", ["3.50 − 1.75 = 1.75.", "1.75 + 0.80 = 2.55."],
           "Frame: “First used, then added.”", "Jug picture: mark each step.", "Writing 6.05 (added all). Response: “Used means take away.”",
-          tell="“Used: subtract. Added: add.”", reveals="Keeps track of 2 changes."),
+          tell="“Used: subtract. Added: add.”", reveals="Keeps track of 2 changes.", tools=[{"k": "column", "op": "-", "a": "3.50", "b": "1.75"}]),
         N("In this problem we use a percent and a fraction.", "25% of 240 = 60 in Grade 5. 1/3 of 60 = 20 play football.", ["240 ÷ 4 = 60.", "60 ÷ 3 = 20."],
           "Frame: “First 25% of 240. Then 1/3 of that.”", "Bar of 240 in 4; split one part in 3.", "Writing 80 (1/3 of 240). Response: “1/3 of the Grade 5 students.”",
-          tell="“Find Grade 5 first.”", reveals="Chains a percent and a fraction."),
+          tell="“Find Grade 5 first.”", reveals="Chains a percent and a fraction.", tools=[BM(mode="share", total=240, groups=4, each=60)]),
     ],
     "exit": [
         N("In this problem we multiply money.", "3 × QR 7.50 = QR 22.50.", ["3 × 7 = 21.", "3 × 0.50 = 1.50."], "Read the question aloud.", "Read aloud; no prompting.",
@@ -178,3 +178,82 @@ attach(L, {
           "Read aloud.", "Writing 33 (35 − 2). Note it.", reveals="Same unit first."),
     ],
 })
+
+L["prereq"] = [L["prereq"][i] for i in (1, 0, 2)]   # the wide check box prints first: make it Check A
+
+# ---------- 26 Nov: Visual / concrete support card on every problem + warm-up guides (QA qw6 part 4)
+from lessons import _gd as _gd26
+def _S(c, v, s, t, i=None):
+    return dict(concrete=c, visual=v, say=s, tools=t, **({"ideas": i} if i else {}))
+COINS = lambda **k: dict({"k": "coins"}, **k)
+_SUP = {
+    "prereq": [
+        _S(["Show a 1 kg bag of rice and a 1 g paper clip.", "1,000 paper clips weigh about 1 kg."], ["Draw a bar: 1 kg = 1,000 g."], "“Kilo means 1,000.”", [{"k": "convert", "pair": "kg-g", "rows": [1, 2]}]),
+        _S(["Lay out QR 5 in notes.", "Take away QR 1 and 75 dirhams: exchange QR 1 for 100 dirhams.", "Count what is left: QR 3.25."], ["Number line: count on from 1.75 to 2.00 (0.25), then to 5.00 (3.00)."],
+           "“Count on to find the difference.”", [COINS(bills=[1, 1, 1, 1, 1]), {"k": "numberline", "from": 1.5, "to": 5, "step": 0.25, "labels": "ends", "marks": [1.75, 2, 5]}]),
+        _S(["Lay string around a 5 by 3 tile rectangle.", "Count the sides: 5 + 3 + 5 + 3 = 16."], ["Trace around the rectangle. Write each side and add."], "“Perimeter: the distance around.”", [{"k": "grid", "cols": 7, "rows": 5}]),
+    ],
+    "ido": [
+        _S(["Act it out: pay QR 50 with play notes.", "3 books of QR 12.50: QR 37.50. Take back the change: QR 12.50."], ["Bar model: QR 50 whole, 37.50 for books, ? change."],
+           "“First the cost, then the change.”", [BM(mode="partwhole", whole=50, parts=[37.5, "?"], answer=12.5), COINS(bills=[10, 10, 10, 10, 10])]),
+        _S(["Build 8 by 5 with square tiles: 40 tiles inside.", "Lay string around: 8 + 5 + 8 + 5 = 26."], ["Draw the rectangle on squared paper.", "Shade inside (area), trace around (perimeter)."],
+           "“Inside is area. Around is perimeter.”", [{"k": "array", "rows": 5, "cols": 8, "showTotal": True}, {"k": "grid", "cols": 10, "rows": 7}]),
+        _S(["Pour 2 liters of water into 250 ml cups.", "Count the cups: 8."], ["Bar of 2,000 ml split into parts of 250: 8 parts."], "“Same unit first: 2 liters = 2,000 ml.”",
+           [{"k": "jug", "value": 2000, "max": 2000, "step": 250, "unit": "ml"}, BM(mode="group", total=2000, each=250, groups=8)]),
+    ],
+    "wedo": [
+        _S(["Take 30 counters. Make 5 equal groups of 6.", "2 groups walk: 12. The other 3 groups do not: 18."], ["Bar of 30 in 5 parts. Shade 2 parts: 12 walk.", "3 parts left: 18."],
+           "“Who does the question ask about?”", [BM(mode="equal", groups=5, each=6, total=30)]),
+        _S(["Set a clock to 8:45. Move the hands 1 hour: 9:45.", "Move 15 minutes to 10:00, then 10 more: 10:10."], ["Time line: 8:45, 9:45, 10:00, 10:10."], "“Add the hour, then the minutes.”",
+           [{"k": "clock", "time": "8:45", "to": "10:10"}]),
+        _S(["Build 1 layer of 5 by 4 cubes: 20.", "Stack 3 layers: 60 cubes."], ["Draw the box. 5 × 4 = 20 in a layer, × 3 layers."], "“Count a layer, then the layers.”", [{"k": "volume", "l": 5, "w": 4, "h": 3, "layers": True}]),
+        _S(["Take 30 counters in 10 groups of 3.", "Half: 5 groups = 15. 40%: 4 groups = 12."], ["Bar of 30 in 10 parts of 3.", "Shade 5 parts and 4 parts. Compare."], "“Find both numbers, then compare.”",
+           [BM(mode="equal", groups=10, each=3, total=30)]),
+    ],
+    "youdo": [
+        _S(["Lay out QR 20. Take away QR 4.75 (exchange QR 1 for 100 dirhams).", "Count what is left: QR 15.25."], ["Number line: 4.75 to 5 (0.25), 5 to 20 (15)."], "“Count on to find what is left.”",
+           [COINS(bills=[10, 10]), {"k": "numberline", "from": 4, "to": 20, "step": 1, "labels": "ends", "marks": [4.75, 5, 20]}]),
+        _S(["Lay 3 meter sticks: 300 cm.", "Cut a 300 cm string into 6 equal pieces: 50 cm."], ["Bar of 300 cm in 6 equal parts: 50 each."], "“Same unit first, then share.”",
+           [{"k": "convert", "pair": "m-cm", "rows": [1, 3]}, BM(mode="share", total=300, groups=6, each=50)]),
+        _S(["Build towers of 6, 8 and 10 cubes.", "Move cubes to make them level: 8 each."], ["Add: 24. Share into 3: 8."], "“The mean levels the towers.”", [{"k": "barchart", "cats": ["A", "B", "C"], "vals": [6, 8, 10], "step": 2, "max": 12}]),
+        _S(["Share QR 50 in notes into 4 groups: QR 12 each, QR 2 left.", "Change QR 2 into dirham coins: 50 dirhams each."], ["Bar of QR 50 in 4 parts: QR 12.50 each."], "“Share every riyal.”",
+           [COINS(bills=[10, 10, 10, 10, 10]), BM(mode="share", total=50, groups=4, each=12.5)]),
+        _S(["Make 48 tiles in rows of 8: 6 rows.", "Lay string around: 8 + 6 + 8 + 6 = 28."], ["Sketch the rectangle. Label 8 cm and 6 cm. Add the sides."], "“Find the width first.”",
+           [{"k": "array", "rows": 6, "cols": 8, "showTotal": True}]),
+        _S(["Count 14 days on a calendar (2 weeks).", "Make 14 groups of 125 with place value counters: 1,750."], ["Area model: 100, 20, 5 across, 10 and 4 down."], "“2 weeks is 14 days.”",
+           [{"k": "calendar", "month": "March", "from": 1, "to": 15}, {"k": "column", "op": "x", "a": 125, "b": 14}]),
+        _S(["Fill a jug to 3.5 liters. Pour out 1.75: 1.75 left.", "Add 0.8: 2.55."], ["Draw the jug level after each step."], "“Used: take away. Added: add.”", [{"k": "jug", "value": 3500, "max": 4000, "step": 500, "unit": "ml"}]),
+        _S(["Take 240 counters in 4 equal groups: 60 in Grade 5.", "Split the 60 into 3 groups: 20."], ["Bar of 240 in 4 parts. Split 1 part in 3."], "“Find Grade 5 first.”",
+           [BM(mode="share", total=240, groups=4, each=60), BM(mode="share", total=60, groups=3, each=20)]),
+    ],
+    "exit": [
+        _S(["Lay out 3 sets of QR 7.50 in play money.", "Count the notes: QR 21. Count the coins: QR 1.50. Total QR 22.50."], ["Bar: 3 parts of 7.50."], "“3 groups of QR 7.50.”",
+           [BM(mode="equal", groups=3, each=7.5, total=22.5)]),
+        _S(["Lay 2 meter sticks: 200 cm.", "Cut off 35 cm. Measure what is left: 165 cm."], ["Bar of 200 cm with 35 cut off: ? left."], "“Same unit first.”",
+           [BM(mode="partwhole", whole=200, parts=[35, "?"], answer=165)]),
+    ],
+}
+for _k, _rows in _SUP.items():
+    assert len(_rows) == len(L[_k]), (_k, len(_rows), len(L[_k]))
+    for _p, _s in zip(L[_k], _rows):
+        _p["guide"] = _p["guide"] + _gd26(support=_s)
+L["warm4_guides"] = [
+    _gd26(intro="In this box we multiply 8 by 7.", steps=["Think 8 × 5 = 40.", "8 × 2 = 16.", "40 + 16 = 56."], point="7 eights is 5 eights and 2 eights.",
+          ell="Frame: “8 times 7 is ___.”", tier2="Multiplication chart, column 7.", watch="Writing 54 or 63. Response: “5 eights and 2 eights.”", tools=[{"k": "multchart", "col": 7, "hit": [8, 7]}],
+          support=_S(["Make 7 rows of 8 counters.", "Split after 5 rows: 40 and 16."], ["Draw a 7 by 8 array split after 5 rows."], "“5 eights and 2 eights.”", [{"k": "array", "rows": 7, "cols": 8}])),
+    _gd26(intro="In this box we find the 3D shape with a net of 6 squares.", steps=["Fold the net.", "6 square faces: a cube."], point="A cube has 6 square faces, so its net has 6 squares.",
+          ell="Frame: “It is a ___.”", tier2="A paper cube net to fold.", watch="Circling cuboid. Response: “Are all the faces squares?”", tools=[{"k": "shapes3d", "shape": "cube", "show": ["faces2d"]}],
+          support=_S(["Fold a paper net of 6 squares.", "It makes a cube."], ["Draw the net. Number the faces 1 to 6."], "“6 square faces: a cube.”", [{"k": "shapes3d", "shape": "cube", "show": ["faces"]}])),
+    _gd26(intro="In this box we divide 250 by 5.", steps=["25 tens ÷ 5 = 5 tens.", "50."], point="250 is 25 tens; 25 tens shared into 5 groups is 5 tens each.",
+          ell="Frame: “250 divided by 5 is ___.”", tier2="Ten rods in 5 groups.", watch="Writing 5 or 500. Response: “25 tens shared into 5.”",
+          tools=[{"k": "barmodel", "mode": "share", "total": 250, "groups": 5, "each": 50}],
+          support=_S(["Make 250 with 25 ten rods.", "Share them into 5 groups: 5 rods = 50 each."], ["Bar of 250 in 5 parts: 50 each."], "“Share the tens.”",
+                     [{"k": "equalgroups", "groups": 5, "each": 50, "total": 250}])),
+    _gd26(intro="In this box we add 3,600 and 2,750.", steps=["Hundreds: 6 + 7 = 13: write 3, exchange 1 thousand.", "Thousands: 3 + 2 + 1 = 6.", "6,350."],
+          point="10 hundreds make 1 thousand, so 13 hundreds is 1 thousand and 3 hundreds.", ell="Frame: “The total is ___.”", tier2="Place value counters.",
+          watch="Writing 5,350 (lost the exchanged thousand). Response: “13 hundreds: exchange 10.”", tools=[{"k": "column", "op": "+", "a": "3,600", "b": "2,750"}],
+          support=_S(["Make 3,600 and 2,750 with counters.", "Exchange 10 hundreds for 1 thousand.", "Count: 6,350."], ["Number line: 3,600 + 2,000 = 5,600, + 750 = 6,350."],
+                     "“10 hundreds make 1 thousand.”", [{"k": "pvchart", "digits": "3,600", "cols": ["Th", "H", "T", "O"]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]):
+    _w["guide"] = _g

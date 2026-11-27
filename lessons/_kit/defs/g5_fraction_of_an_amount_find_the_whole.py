@@ -264,3 +264,6 @@ L["warm4_guides"] = [
         support=_S(["Show 6,749 on a place value chart.", "Look at the ones: 9 ones is 5 or more, so go up."], ["Number line 6,740 to 6,750. Mark 6,749."], "“6,749 is closer to 6,750.”",
                    [PV_T(6749, ("Th", "H", "T", "O")), NL_T(6740, 6750, 1, labels=[6740, 6745, 6750], marks=[6749])])),
 ]
+
+# the renderer reads each warm-up box guide from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

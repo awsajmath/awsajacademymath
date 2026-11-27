@@ -11,10 +11,10 @@ from defs._yb70_pct import pb, ladder, SF, BAR_T, GRID_T, COL_T
 
 WARM4 = [
     calc("6 × 45 =", "270", "Multiply", "fluency"),
-    Wm(big(f"{SF(3, 10)} = {{B}}%"), "30", "Write 3 tenths as a percent.", "Percentages", "last week"),
+    Wm(big(f"{SF(3, 10)} = {{B}}"), "0.3", "Write 3 tenths as a decimal.", "Fractions and decimals", "last year"),
     Wm(wq("For every 2 red cubes there are 3 blue cubes. There are 10 red cubes.", None, "{B} blue cubes"), "15",
        "For every 2 red cubes there are 3 blue cubes. 10 red cubes: how many blue?", "Ratio", "last month"),
-    calc("3.6 × 4 =", "14.4", "Decimals", "last term"),
+    Wm(f'Circle the larger decimal.{mc(["3.6", "3.06"])}', "a) 3.6", "Which is larger: 3.6 or 3.06?", "Compare decimals", "last term"),
 ]
 
 L = dict(
@@ -79,7 +79,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will find any percent of an amount. We build it from percents we know."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a hundred square for box 2, red and blue cubes for box 3 and grid paper for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, tenths strips for box 2, red and blue cubes for box 3 and a place value chart for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 4 · Step 8 · Percentage of an amount – multi-step"
 L["guide_url"] = "https://drive.google.com/file/d/1fkIAUQBp4s50tVDnUhPxEwt_AGurvKdc/view"
@@ -88,7 +88,7 @@ L["guide"] = guide(
     dnm="break the percent into known parts, find each amount, then combine. Subtraction is often quickest: 99% = 100% − 1%, 45% = 50% − 5%.",
     model="A bar in 10% parts with the parts for the target percent shaded, and a “find 10%, then scale” ladder (× n, halve for 5%).",
     avoid="Always using 1% × the percent (75% = 25% × 3 is quicker); dividing by the percent number (÷ 60 for 60%); percent increase and decrease (later).",
-    strands=["multiply (fluency)", "percentages (last week)", "ratio (last month)", "decimals (last term)"],
+    strands=["multiply (fluency)", "fractions and decimals (last year)", "ratio (last month)", "compare decimals (last term)"],
     checks=["50% of 620 = 310.", "10% of 620 = 62.", "10% is 50, so 20% is 100."],
     gate="if any one-step percent is shaky (50%, 25%, 10%, 1%), go back to the bar from the last lesson first.",
     vocab=[("made up of", "built from parts"), ("combine", "put together: add"), ("efficient", "the fewest steps")],
@@ -182,3 +182,78 @@ attach(L, {
           "Writing 60 as the answer. Note it.", reveals="Subtraction from 100%."),
     ],
 })
+
+
+# ---- 26 Nov additions: support card on every problem, warm-up guides, tools pre-loaded with each problem's numbers ----
+from lessons import _gd as _gdl
+
+
+def SC(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _support(L, cards, warm):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            kw = getattr(g, "kw", None)
+            if kw is not None:
+                kw = dict(kw, support=s); kw.setdefault("tools", s["tools"])
+                g2 = type(g)(_gdl(**kw)); g2.kw = kw; p["guide"] = g2
+            else:
+                p["guide"] = ("" if "gtools" in g else _gdl(tools=s["tools"])) + g + _gdl(support=s)
+    assert len(warm) == 4
+    L["warm4_guides"] = [_gdl(**w) for w in warm]
+    for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+def _pc(whole, steps, ans, say, parts=10, shade=None):
+    """steps: list of short strings (the known percents and how they combine)"""
+    return SC([f"Show {whole:,} as a strip (paper or cubes) for 100%.", f"Fold or cut it into {parts} equal parts: each part is {100 // parts}% = {whole // parts:,}." if whole % parts == 0 else f"Fold it into {parts} equal parts.", *steps[:2]],
+              [f"Bar model: {whole:,} on top, {parts} equal parts of {100 // parts}% below.", *steps, f"Answer: {ans}."], say,
+              [{"k": "barmodel", "mode": "share", "total": whole, "groups": parts, "each": "?"}, {"k": "decimalgrid", "shaded": shade if shade is not None else 0, "show": "hidden"}])
+_support(L, {
+    "prereq": [_pc(620, ["50% is half: 620 ÷ 2 = 310."], "310", "“50% is half of the whole.”", parts=2, shade=50),
+               _pc(620, ["10% is 1 of 10 equal parts: 620 ÷ 10 = 62."], "62", "“10% is one tenth of the whole.”", shade=10),
+               _pc(500, ["10% = 50.", "20% is 2 lots of 10%: 100."], "100", "“20% is made up of 10% and 10%.”", shade=20)],
+    "ido": [_pc(500, ["10% = 50.", "30% = 3 × 50 = 150."], "150", "“30% is made up of 3 lots of 10%.”", shade=30),
+            _pc(80, ["10% = 8.", "5% is half of 10%: 4.", "15% = 8 + 4 = 12."], "12", "“15% is made up of 10% and 5%.”", shade=15),
+            _pc(8000, ["1% = 8,000 ÷ 100 = 80.", "99% = 100% − 1% = 8,000 − 80 = 7,920."], "7,920", "“99% is the whole take away 1%.”", parts=100, shade=99)],
+    "wedo": [_pc(340, ["25% = 340 ÷ 4 = 85.", "75% = 3 × 85 = 255."], "255", "“75% is made up of 3 lots of 25%.”", parts=4, shade=75),
+             _pc(500, ["50% = QR 250. 5% = QR 25.", "45% = 50% − 5% = QR 225."], "QR 225", "“45% is 50% take away 5%.”", shade=45),
+             _pc(80, ["60% of 80: 10% = 8, × 6 = 48.", "80% of 60: 10% = 6, × 8 = 48."], "both 48", "“Both are 6 lots of 8, or 8 lots of 6: 48.”", shade=60),
+             _pc(400, ["100% − 10% = 400 − 40 = 360.", "9 × 10% = 9 × 40 = 360.", "50% + 40% = 200 + 160 = 360."], "360", "“Many ways make 90%. 90 × 400 is far too big.”", shade=90)],
+    "youdo": [_pc(500, ["10% = 50.", "20% = 100; 70% = 7 × 50 = 350."], "100 and 350", "“Count the 10% parts.”", shade=70),
+              _pc(400, ["10% = 40.", "5% is half: 20."], "20", "“5% is half of 10%.”", shade=5),
+              _pc(90, ["10% = 9.", "30% = 3 × 9 = 27."], "27", "“30% is 3 lots of 10%.”", shade=30),
+              _pc(300, ["10% = 30. 5% = 15.", "15% = 30 + 15 = 45."], "45", "“15% is 10% and 5%.”", shade=15),
+              _pc(1000, ["50% = 500. 5% = 50.", "55% = 500 + 50 = 550."], "550", "“55% is 50% and 5%.”", shade=55),
+              _pc(200, ["10% of 200 = 20.", "Fold the 10% part in half: 10. That is 5%."], "5% = half of 10%", "“2 lots of 5% make 10%, so 5% is half.”", shade=5),
+              _pc(1200, ["10% = 120. 60% = 720. 5% = 60, so 15% = 180.", "Paid 720 + 180 = 900. Left: 1,200 − 900 = 300."], "QR 300", "“Find each part, then what is left.”", shade=75),
+              _pc(10, ["20% of 10: 10% = 1, so 2.", "10% of 20: 2."], "both 2", "“Both are 2: the numbers just swap.”", shade=20)],
+    "exit": [_pc(600, ["10% = 60; 30% = 180.", "75% of 320: 25% = 80; × 3 = 240."], "180 and 240", "“Build each percent from one you know.”", shade=30),
+             _pc(6000, ["1% = 60.", "99% = 6,000 − 60 = 5,940."], "5,940", "“99% is the whole take away 1%.”", parts=100, shade=99)],
+}, [
+    dict(intro="In this box we multiply 6 by 45.", point="6 × 45 = 6 × 40 + 6 × 5 = 240 + 30 = 270.", steps=["6 × 40 = 240.", "6 × 5 = 30.", "240 + 30 = 270."],
+         ell="Frame: “6 times 45 is ___.”", tier2="Area model 6 by 40 and 6 by 5.", watch="Writing 245 (6 × 40 + 5). Response: “Multiply the 5 too.”",
+         tools=[{"k": "column", "op": "x", "a": 45, "b": 6}],
+         support=SC(["Make 6 groups of 45 with base-10 (4 tens, 5 ones).", "Tens: 24 tens = 240. Ones: 30. Total 270."], ["Area model 6 by (40 + 5): 240 and 30."], "“Multiply the tens and the ones, then add.”",
+                    [{"k": "column", "op": "x", "a": 45, "b": 6}, {"k": "array", "rows": 6, "cols": 45, "split": 40}])),
+    dict(intro="In this box we write 3 tenths as a decimal.", point="3 tenths is 3 parts of 10: in the tenths place, 0.3.", steps=["Tenths go after the point.", "3 tenths = 0.3."],
+         ell="Frame: “3 tenths is ___.”", tier2="Tenths strip: shade 3.", watch="Writing 3.10 or 0.03. Response: “Tenths: 1 place after the point.”",
+         tools=[{"k": "pvchart", "cols": ["O", "t"], "digits": "0.3"}],
+         support=SC(["Shade 3 parts of a 10-part strip.", "Put 3 tenth counters on a place value chart: 0.3."], ["Number line 0 to 1 in tenths: mark 0.3."], "“3 tenths: 3 in the tenths place.”",
+                    [{"k": "fractionbar", "den": 10, "shaded": 3}, {"k": "pvchart", "cols": ["O", "t"], "digits": "0.3"}])),
+    dict(intro="In this box we use a ratio.", point="For every 2 red there are 3 blue. 10 red is 5 groups of 2, so 5 groups of 3 blue: 15.", steps=["10 ÷ 2 = 5 groups.", "5 × 3 = 15 blue."],
+         ell="Frame: “For every 2 red there are 3 blue.”", tier2="Red and blue cubes in groups.", watch="Writing 11 (10 + 1). Response: “How many groups of 2 red?”",
+         tools=[{"k": "datatable", "cols": ["red", "blue"], "data": [[2, 3], [4, 6], [6, 9], [8, 12], [10, "?"]], "answers": [15]}],
+         support=SC(["Make groups: 2 red and 3 blue cubes in each.", "Make groups until there are 10 red: 5 groups. Count blue: 15."], ["Table: red 2, 4, 6, 8, 10; blue 3, 6, 9, 12, 15."],
+                    "“Each group keeps the same ratio: 2 red to 3 blue.”", [{"k": "datatable", "cols": ["red", "blue"], "data": [[2, 3], [4, 6], [6, 9], [8, 12], [10, "?"]], "answers": [15]}])),
+    dict(intro="In this box we compare 2 decimals.", point="3.6 is 3 ones and 6 tenths; 3.06 is 3 ones and 0 tenths. 6 tenths is more.", steps=["Ones are the same: 3.", "Tenths: 6 and 0.", "3.6 is larger."],
+         ell="Frame: “___ is larger than ___.”", tier2="Place value chart for both.", watch="Choosing 3.06 (more digits). Response: “Compare the tenths.”",
+         tools=[{"k": "pvchart", "cols": ["O", "t", "h"], "digits": "3.6"}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "3.06"}],
+         support=SC(["Put 3.6 and 3.06 with counters on two place value charts.", "Same ones; 6 tenths beats 0 tenths."], ["Number line 3 to 4: 3.06 is just past 3, 3.6 is past the middle."],
+                    "“More digits does not mean bigger. Compare place by place.”", [{"k": "numberline", "from": 3, "to": 4, "step": 0.1, "labels": "all", "marks": [3.06, 3.6]}])),
+])

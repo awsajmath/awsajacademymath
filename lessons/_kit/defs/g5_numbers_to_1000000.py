@@ -250,3 +250,4 @@ L["warm4_guides"] = [
         support=dict(concrete=["Put 7 tenth counters on the chart.", "Read: 0.7."], visual=["Bar of 10 parts, 7 shaded."], say="“7 of the 10 equal parts.”",
                      tools=[{"k": "pvchart", "cols": ["O", "t"], "digits": 0.7}, {"k": "decimalgrid", "grid": 10, "shaded": 7}])),
 ]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

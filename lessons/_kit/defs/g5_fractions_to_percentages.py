@@ -253,3 +253,6 @@ L["warm4_guides"] = [
         support=_S(["Build both numbers with base-10.", "Join each column; swap 10 tens for 1 hundred."], ["Write the column method, ones under ones."], "“10 tens make 1 hundred.”",
                    [{"k": "column", "op": "+", "a": "1250", "b": "3680"}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "1250"}])),
 ]
+
+# the renderer shows a warm-up box note from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

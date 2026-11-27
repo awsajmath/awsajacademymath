@@ -256,3 +256,6 @@ L["warm4_guides"] = [
        support=_S(["Make 45°, 90° and 120° with 2 rulers or the angle tool.", "Hold a square corner on each: 120° is wider."], ["Draw the 3 angles. Mark the right angle with a square."],
                   "“Obtuse: wider than a square corner.”", [{"k": "angle", "deg": 120}, {"k": "angle", "deg": 90}])),
 ]
+
+# the renderer reads each warm-up box guide from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

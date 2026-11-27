@@ -304,3 +304,6 @@ L["warm4_guides"] = [
         support=_S(["Show 47,362 on a place value chart.", "Look at the hundreds: 3 hundreds is less than 5 hundreds, so stay at 47,000."], ["Number line 47,000 to 48,000. Mark 47,362 and 47,500."],
                    "“47,362 is closer to 47,000.”", [{"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": 47362}, {"k": "numberline", "from": 47000, "to": 48000, "step": 100, "labels": [47000, 47500, 48000], "marks": [47362]}])),
 ]
+
+# the renderer reads each warm-up box guide from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

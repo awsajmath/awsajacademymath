@@ -54,3 +54,52 @@ Note for all entries: the renderer does not read L["warm4_guides"] yet, so each 
 - [tools] check A, B (12 × 5, 16 × 3) had a generic grid -> arrays 5 × 12 and 3 × 16 split at 10
 - [support] support cards on 23 problems + 4 warm4_guides (12 × 4, 10 miles to km, 2,450 ÷ 5, 1 m to cm); tools preloaded (convert ft-in / lb-oz / gallons-pints with the problem's rows, bar models equal / group with the numbers, rulers in inches and cm, convert miles-km and m-cm, column ÷)
 - answers recomputed (48, 16, 490, 100; 60, 48, centimeter; pound ounce inch, 120, 15; 5, 60 and 68, >, False; 12, 16, 24, 6, 240, >, 112, <, 32 pints, 155 cm, 36; 84, 10): correct. No CCSS gaps listed. audit 0, check_layout 0 FAIL.
+
+## G5_Multi_step_problems
+- [practice-level] warm4 box 2: "1/2 × 1/4" (G5 fraction ×) -> "2/5 + 1/5" (3/5, G4 same denominator); box 3: "3.6 × 4" (G5 decimal ×) -> "1,236 × 4" (4,944); strand lists (Guide D + warm guide) updated
+- [omission] no Extra Practice sheet -> 3 more You Do: ★★ 1/2 + 1/3 + 1/6 (6/6 = 1), ★★ Sam walks 1 1/2 km then 3/4 km (2 1/4 km, CCSS word format), ★★★ Lina 5 m ribbon uses 1 1/2 and 2 1/4 (1 1/4 m, work grid); notes + tools; ★★ before ★★★; Extra Practice now 1 page
+- [support] support cards on 23 problems + 4 warm4_guides (12 × 11, 2/5 + 1/5, 1,236 × 4, 2 3/4 to quarters); tools preloaded (fraction lines with the problem's denominators, mixed numbers with the problem's improper fraction, part-whole with the given parts, number lines in eighths / quarters with marks and jumps, jug, column ×, array)
+- answers recomputed (132, 3/5, 4,944, 11/4; 5/6, 1 3/4, 1/2; 1 5/9, 17/20 L; 19/20, 1 5/8, 6 3/4, 1; 11/12, 2 1/4, 1 1/2, True, 7/10, 2 3/4, 1, 2 1/4, 1 5/8, 2 3/8, 1 1/4; 1 7/12, 11/20): correct. CCSS NF Q3/Q4 formats present. audit 0, check_layout 0 FAIL.
+
+## G5_Negative_numbers
+- [layout-fill] check A: number line −4 to 4 drawn about 15 mm wide in its cell (labels unreadable) -> the same question as a number row "−4, −3, □, −1, 0"
+- [layout-fill] youdo[5] thermometer −8 to 10 small -> sized to 4.5 box heights (now full height on Extra Practice); ido[1] thermometer sized too (still smallish in its half cell, readable)
+- [support] support cards on 20 problems + 4 warm4_guides (7 × 8, round 4,762, 2,450 + 380, 6,000 − 1,250); tools preloaded (number lines with the start marked and the 2 jumps to 0 and past 0 for each problem, vertical difference lines, column + −, multchart, arrays)
+- answers recomputed (56, 4,800, 2,830, 4,750; −2, −3, −3 °C; −3, 13, 2 and 0; 2, 12 and 24, 16 m, −7 −4 −2 0 3; −5 −3 −1 2, −2 and 2, −2 °C, −4 and 3, floor −2, 14, F T T, −1 °C; −4 and 3, 10): correct. Practice level OK. No CCSS gaps listed. audit 0, check_layout 0 FAIL.
+
+## G5_Order_fractions_decimals_and_percentages
+- [practice-level] warm4 box 4: "2.5 × 3 =" (G5 decimal ×) -> "2,508 × 3 =" (7,524), strand Multiply; strand list + tier2 updated
+- [repeat] exit[0] "3 fifths ___ 35%" = We Do 3 word for word -> "4 fifths ___ 85%" (<, 80%); notes, tools, Guide D exits updated
+- [repeat] youdo[3] ordered the same cards as We Do 2 (0.6, 2 fifths, 11%) -> cards 0.7, 3 fifths, 18% (18%, 3 fifths, 0.7); Point / Watch updated
+- [tools] prereq[1] and youdo[5] had a bare {"k": "pvchart"} -> pvchart with 0.45 / 0.09 in O t h (+ decimal grid)
+- [support] support cards on 20 problems + 4 warm4_guides (12 × 5, 0.35 as %, d ÷ 4 = 9, 2,508 × 3); tools preloaded (decimal grid with the first amount, 0 to 1 number line marking every amount as hundredths, fraction bars, part-whole bar for the cake, column ×)
+- answers recomputed (60, 35%, 36, 7,524; 60%, <, 0.5 = 50%; 3 fourths 95% 0.97, less / more; D A C B, No 0.6, >, b) 7 twentieths; >, =, 0.45 2 fifths 9%, 18% 3 fifths 0.7, 0.8 3 fourths 72%, T T F, No 80%, Bea 25%; <, 13 hundredths 21% 7 tenths 0.9): correct. No CCSS gaps listed. audit 0, check_layout 0 FAIL.
+
+## G5_Place_value_integers_and_decimals
+- [repeat] exit[1] "4 tens, 3 ones, 0 tenths, 2 hundredths, 7 thousandths" = 43.027, the I Do 2 number -> 6 tens, 1 one, 0 tenths, 5 hundredths, 9 thousandths (61.059); notes, tools, Guide D exits updated
+- [layout-fill] check boxes printed in the order B, A, C (the wide B box goes first) -> check items reordered so the wide one is Check A (0.6 = ___ hundredths); check text as frames
+- [support] support cards on 20 problems + 4 warm4_guides (9 × 6, 3,120 ÷ 4, round 6,451,309, QR 2.50 + QR 1.25); tools preloaded (pvchart T O t h th with each problem's number, decimal grids 60 / 12 / 50, column ÷, number line 6,450,000 to 6,460,000, Qatari money notes and coins)
+- answers recomputed (54, 780, 6,450,000, QR 3.75; 60, 0.007, 40; 23.507, 40 3 0.02 0.007; 7 0 8, 5 0.5 50, T T; 14.062, 50.38, 0.08, 0.2 / 0.4 + 0.07, c), a) c), 5 / 5 and 0, 20.73; 3 0.3 0.003, 61.059): correct. Practice level OK. No CCSS gaps listed. audit 0, check_layout 0 FAIL (sheet prints at squeeze level 2; youdo[0] chart counters small but countable).
+
+## G5_Problem_solving_across_strands
+- [practice-level] warm4 box 3: "20% of 50 =" (percent of an amount, G6) -> "250 ÷ 5 =" (50, Division); box 4: "3.6 + 2.75 =" (G5 decimal +) -> "3,600 + 2,750 =" (6,350, Addition); strand list + tier2 updated
+- [layout-fill] check boxes printed in the order B, A, C (wide box first) -> reordered so 1 kg = ___ g is Check A
+- [tools] prereq[2], wedo[3], youdo[2], youdo[6], youdo[7] had no tools -> grid 7 × 5, bar 10 × 3, bar graph 6 8 10, column 3.50 − 1.75, bar 240 shared in 4
+- [support] support cards on 20 problems + 4 warm4_guides (8 × 7, net of 6 squares, 250 ÷ 5, 3,600 + 2,750); tools preloaded (Qatari notes, bar models part-whole / equal / share / group with each problem's numbers, clock 8:45 to 10:10, volume 5 × 4 × 3, jug 2,000 / 3,500 ml, calendar 14 days, convert m-cm and kg-g, column ×, shapes3d cube)
+- answers recomputed (56, cube, 50, 6,350; 1,000, 3.25, 16; QR 12.50, 40 m² and 26 m, 8 cups; 18, 10:10, 60 cm³, True; QR 15.25, 50 cm, 8, QR 12.50, 28 cm, 1,750, 2.55 liters, 20; QR 22.50, 165 cm): correct. Fractions in prompts are stacked by the renderer. No CCSS gaps listed. audit 0, check_layout 0 FAIL.
+
+## G5_Read_and_write_numbers_to_10000000
+- [support] support cards on 20 problems + 4 warm4_guides (96 ÷ 4, factors of 12, 2 kg in g, 0.45 vs 0.5); tools preloaded (grouped pvchart and part-whole split at the commas for each number, number lines to 1,000,000 / 1,500,000 with the numbers marked, arrays, convert kg-g, decimal grids, share bar)
+- answers recomputed (24, 1 2 6 12, 2,000, 0.5; three hundred twenty-six, 4,326,509, 2,000,000; 1,250,341 words, 2,046,143; 326,000 + words, 5,317,418, 500,000 and 3,500,000, True; 2,615,307 words, 4,200,060, 3,704,215 expanded, b), 550,000 and 1,500,000, 9,080,800 words, False 1,070,012, thousands; 2,083,012 and 500,000, 4,505,604 words): correct; US words, no "and". Practice level OK. Long answers in a=. No CCSS gaps listed. audit 0, check_layout 0 FAIL. No content errors found.
+
+## G5_Round_any_integer
+- [picture-mismatch] youdo[1] 274,815 to the nearest 10,000: on the drawn line the arrow sits on the 275,000 midpoint (looks halfway, so "round up") -> 273,815 (clearly before the midpoint; answer 270,000); Point / steps updated
+- [repeat] exit[0] rounded 68,547 = the You Do 4 number -> 34,682 (35,000 and 30,000); notes, tools, Guide D exits updated; exit[1] got a number line tool
+- [layout-fill] check boxes printed in the order B, A, C (wide box first) -> reordered so "Count in 10,000s" is Check A
+- [spelling-style] Check B stuck note "practise" -> "practice"
+- [support] support cards on 20 problems + 4 warm4_guides (9 × 6, 543 vs 554, 45,662 − 28,915, round 46); tools preloaded (number lines from the previous to the next multiple with the midpoint and the number marked, pvchart 547,639 / 68,547, compare tool, column −, multchart)
+- answers recomputed (54, <, 16,747, 50; 3,400, 430,000, 5,000; 430,000, 400,000, 33,000; 9,000,000, 547,600 548,000 550,000 500,000, 37,500 38,499 38,050, 70,000; 46,000, 270,000, 3,000,000, 68,550 68,500 69,000 70,000, False 400,000, c), 0 to 4, 74,999; 35,000 30,000, 5,000,000): correct. CCSS test type (one 6-digit number 4 ways) present. Practice level OK (5-digit − is 4.NBT.4). audit 0, check_layout 0 FAIL.
+
+## G5_Short_division
+- [support] support cards on 20 problems + 4 warm4_guides (9 × 8, round 4,562,318, 45,210 − 18,635, perimeter 12 by 7); tools preloaded (pvchart with each dividend in its own columns + short division column tool, equal groups 6 × 7 and 758 = 4 × 189 r 2, number lines, column −, grid)
+- answers recomputed (72, 5,000,000, 26,575, 38 cm; 7, 300, 10; 1,221, 1,322 r 3, 4,107; 3,123, 87 r 1, False 2,009; 2,141, 1,417, 127 r 2, 23,609, c), 2,306, 163, 87 r 2 less than 3; 1,563, 44): correct; I Do 1 counters match 4,884. Practice level OK. No CCSS gaps listed. audit 0, check_layout 0 FAIL. No content errors found.

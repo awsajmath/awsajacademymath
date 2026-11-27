@@ -399,3 +399,6 @@ L["warm4_guides"] = [
         support=_S(["Make the rectangle with 2 straws of 9 cm and 2 of 4 cm.", "Lay them in a line and measure: 26 cm."], ["Draw the rectangle and label 9, 4, 9, 4."],
                    "“9 + 4 + 9 + 4 = 26.”", [{"k": "grid", "cols": 11, "rows": 6}, {"k": "ruler", "unit": "cm", "length": 30, "start": 0, "end": 26}])),
 ]
+
+# the renderer reads each warm-up box guide from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

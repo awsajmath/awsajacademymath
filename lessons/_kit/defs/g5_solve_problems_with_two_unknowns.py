@@ -27,8 +27,8 @@ def sm(one, many, total, n, k=3):
 
 WARM4 = [
     calc("48 ÷ 6 =", "8", "Division facts", "fluency"),
-    Wm(wq("Solve 2x + 3 = 11.") + fr("x = {B}"), "4", "Solve 2x + 3 = 11.", "2-step equations", "last week"),
-    Wm(wq("Find 10% of 350.") + fr("{B}"), "35", "Find 10% of 350.", "Percentages", "last month"),
+    Wm(wq("Convert to meters.") + fr("2 km = {B} m"), "2,000", "2 km = ___ m", "Measurement", "last week"),
+    calc("6,432 − 2,519 =", "3,913", "Subtraction", "last month"),
     Wm(wq("Round 4.68 to 1 decimal place.") + fr("{B}"), "4.7", "Round 4.68 to 1 decimal place.", "Decimals", "last term"),
 ]
 
@@ -73,8 +73,8 @@ L = dict(
              a="51 − 13 = 38, 38 ÷ 2 = 19: f = 19, e = 32", multistep=True),
         dict(prompt="x + y = 16. x is 3 times y. Circle the value of y.", svg=sm("y", "x", "16", 3),
              work=mc(["y = 4", "y = 8", "y = 12", "y = 5"]), a="a) y = 4 (4 equal parts, 16 ÷ 4)"),
-        dict(prompt="a + b = 30. a is 4 more than b. Tiny says: “a = 15 and b = 15.” Circle True or False. Explain.",
-             work=TF + frs("b = {B}", "a = {B}"), a="False. The bars are not equal. 30 − 4 = 26, 26 ÷ 2 = 13: b = 13, a = 17."),
+        dict(prompt="a + b = 40. a is 6 more than b. Tiny says: “a = 20 and b = 20.” Circle True or False. Explain.",
+             work=TF + frs("b = {B}", "a = {B}"), a="False. The bars are not equal. 40 − 6 = 34, 34 ÷ 2 = 17: b = 17, a = 23."),
     ],
     youdo=[
         dict(stars=1, prompt="a + b = 17. a is 5 more than b. Find a and b.", svg=sd("a", "b", "17", 5),
@@ -101,7 +101,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will find 2 unknowns. We draw a bar for each one, make the bars equal, then divide."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, cups and counters for box 2, a 100 bar in 10 parts for box 3 and a number line from 4.6 to 4.7 for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a conversion table for box 2, place value counters for box 3 and a number line from 4.6 to 4.7 for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 2 · Step 10 · Solve problems with two unknowns"
 L["guide_url"] = "https://drive.google.com/file/d/19GEkVuYkKam_1SVcMyIH_A0QyAzZWkpW/view"
@@ -110,7 +110,7 @@ L["guide"] = guide(
     dnm="do not halve the sum while the bars are unequal: take the difference away first. In “a is 5 more than b”, the a bar is the longer one.",
     model="2 bars lined up on the left, the extra part (the difference) in orange, a brace with the sum. Paper strips to cut and fold.",
     avoid="Formal simultaneous equations and elimination on paper; skipping the bar on the harder problems.",
-    strands=["division facts (fluency)", "2-step equations (last week)", "percentages (last month)", "decimals (last term)"],
+    strands=["division facts (fluency)", "measurement (last week)", "subtraction (last month)", "decimals (last term)"],
     checks=["12 in 2 equal parts is 6.", "a is 5 more, so the a bar is longer.", "3d + 2 = 32, so d = 10."],
     gate="if students cannot see that the 2 bars share 1 total, stay here. Build each bar with cubes and line them up before any calculation.",
     vocab=[("sum", "the total when we add"), ("difference", "how much more one number is than the other"), ("unknown", "a number we must find")],
@@ -123,7 +123,7 @@ L["guide"] = guide(
                "<b>Counts 2 parts for “double”:</b> “Count every box: 1 for p and 2 for q. How many?”"],
     talk="Partner A reads the sum and the clue. Partner B points to the longer bar and the extra part. Then both say the steps.",
     wedo_watch=["<b>Adds the difference to the sum:</b> “Point to the extra part. Do we take it off or add it?”",
-                "<b>Agrees with Tiny:</b> “Is a 4 more than b? Check: 15 − 15 = 0.”"],
+                "<b>Agrees with Tiny:</b> “Is a 6 more than b? Check: 20 − 20 = 0.”"],
     stuck="Give 2 paper strips. Make 1 longer, cut the extra part off, fold the rest in half.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud. Multi-step problems have a grid to draw and work on.",
     skip="Protect: sum and difference with a drawn bar (take away, halve, add back). Leave the pens and rulers (★★ 6) and x − y (★★★ 8) until one bar method is secure.",
@@ -172,9 +172,9 @@ attach(L, {
           "Give a bar frame to fill in.", "Writing 64 and 13 (51 + 13). Response: “Take the difference off, do not add it.”", tools=[CMPB(32, 19, "e", "f"), GRID]),
         N("In this problem we choose the value of y.", "x is 3 parts, y is 1 part: 4 equal parts make 16. 16 ÷ 4 = 4.", ["Count the parts: 4.", "16 ÷ 4 = 4.", "Circle a)."],
           "Frame: “There are ___ equal parts.”", "Point to each part as you count.", "Circling 5 (16 ÷ 3). Response: “Count y's part too.”"),
-        N("In this problem we check Tiny's answer.", "15 and 15 have no difference, but a must be 4 more. Take 4 off: 26 ÷ 2 = 13. b = 13, a = 17.",
-          ["Is 15 four more than 15? No.", "Circle False.", "30 − 4 = 26, 26 ÷ 2 = 13."], "Frame: “Tiny is wrong because ___.”",
-          "Draw the 2 bars: are they equal?", "Circling True. Response: “What is the difference between 15 and 15?”"),
+        N("In this problem we check Tiny's answer.", "20 and 20 have no difference, but a must be 6 more. Take 6 off: 34 ÷ 2 = 17. b = 17, a = 23.",
+          ["Is 20 six more than 20? No.", "Circle False.", "40 − 6 = 34, 34 ÷ 2 = 17.", "17 + 6 = 23."], "Frame: “Tiny is wrong because ___.”",
+          "Draw the 2 bars: are they equal?", "Circling True. Response: “What is the difference between 20 and 20?”", tools=[CMPB(23, 17)]),
     ],
     "youdo": [
         N("In this problem we use a sum and a difference.", "17 − 5 = 12, 12 ÷ 2 = 6: b = 6, a = 11.", ["Take away 5.", "Halve.", "Add 5 back."],
@@ -213,3 +213,95 @@ attach(L, {
           "Read aloud.", "Writing 15 and 15. Note it.", reveals="Sum and multiple (counts the equal parts)."),
     ],
 })
+
+
+# ---------- 26 Nov: visual / concrete support card on every problem + warm-up guides (def-only) ----------
+from lessons import _gd
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            ng = type(g)(g + _gd(support=s))
+            if hasattr(g, "kw"): ng.kw = dict(g.kw, support=s)
+            p["guide"] = ng
+
+
+def SDs(big_, small_, total, diff, unit=""):
+    """sum and difference: 2 cube towers, take the extra off, share the rest equally."""
+    sm_ = (total - diff) // 2
+    return _S([f"Take {total} cubes. Build 2 towers: {big_} is {diff} taller than {small_}.", f"Take the {diff} extra cubes off {big_}'s tower: {total - diff} cubes are left.",
+               f"Share them into 2 equal towers: {sm_} each. Put the {diff} back on {big_}: {sm_ + diff}."],
+              [f"Draw 2 bars lined up, {big_} longer by {diff}, brace {total}.", f"Cross out the {diff}. {total - diff} ÷ 2 = {sm_}."],
+              f"“The sum is {total}. The difference is {diff}. Make the bars equal, then halve.”", [CMPB(sm_ + diff, sm_, big_, small_), BAR(total, [sm_ + diff, sm_])])
+
+
+def SMs(one, many, total, n):
+    """sum and multiple: n + 1 equal cube towers."""
+    p = total // (n + 1)
+    return _S([f"Take {total} cubes. {one} is 1 tower; {many} is {n} towers the same size.", f"Share the cubes into {n + 1} equal towers: {p} each."],
+              [f"Draw 1 box for {one} and {n} boxes for {many}, brace {total}.", f"{total} ÷ {n + 1} = {p}."],
+              f"“Count every equal part: {n + 1}. Divide the sum by {n + 1}.”", [EQ(n + 1, p, total), {"k": "array", "rows": n + 1, "cols": p}])
+
+
+_add_support(L, {
+    "prereq": [
+        _S(["Take 12 cubes. Share into 2 rows, one at a time.", "Count one row: 6."], ["Bar of 12 in 2 equal parts."], "“Halving: 2 equal parts.”", [EQ(2, "?", 12)]),
+        _S(["Build 2 cube towers: b, and a with 5 more cubes on top.", "The tower with the extra 5 is longer: a."], ["Draw 2 bars; color the extra 5 on a."], "“a has the 5 more, so a is longer.”",
+           [CMPB(8, 3)]),
+        _S(["Put 32 counters out: 3 cups (d) and 2 loose counters.", "Take the 2 loose counters away: 30.", "Share 30 into the 3 cups: 10 each."], ["Bar: d, d, d and 2 make 32."],
+           "“Undo + 2, then share into 3.”", [BAR(32, ["d", "d", "d", 2])]),
+    ],
+    "ido": [SDs("a", "b", 30, 4), SMs("p", "q", 36, 2),
+            _S(["Lay out the 2 shopping rows with picture cards and QR notes: QR 5 and QR 9.", "Cover the matching apple and 2 bananas in both rows.", "The 2 extra bananas cost QR 4: QR 2 each. The apple: QR 1."],
+               ["Draw both rows of boxes. Shade the extra 2 bananas."], "“Compare the 2 totals: what is different costs the difference.”",
+               [{"k": "coins", "bills": [1, 1, 1, 1], "price": "QR 4"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "row 2", "value": 9}, {"label": "row 1", "value": 5}], "diff": "?"}])],
+    "wedo": [SDs("c", "d", 20, 4), SDs("e", "f", 51, 13), SMs("y", "x", 16, 3),
+             _S(["Take 40 cubes. Build 2 towers of 20: is one 6 taller? No.", "Take 6 off and share 34: 17 each. Put 6 back: 23."], ["Draw 2 bars, a longer by 6, brace 40."],
+                "“Equal towers have no difference. a must be 6 more.”", [CMPB(23, 17), BAR(40, [23, 17])])],
+    "youdo": [SDs("a", "b", 17, 5), SMs("p", "q", 24, 2), SMs("s", "r", 18, 2), SDs("larger", "smaller", 40, 12),
+              _S(["Build a tower for x. Build y with 2 towers the same size as x.", "Check each pair: is y 2 towers of x?"], ["Draw x and y bars for each pair: y should be 2 x-bars."],
+                 "“Double: y is 2 times x.”", [{"k": "multchart", "col": 2}, EQ(2, 3, 6)]),
+              _S(["Lay out the 2 rows with picture cards and QR notes: QR 9 and QR 15.", "Cover the matching pen and ruler in both rows.", "2 extra rulers cost QR 6: QR 3 each. The pen: QR 6."],
+                 ["Draw both rows of boxes. Shade the 2 extra rulers."], "“What is different between the rows costs the difference.”",
+                 [{"k": "coins", "bills": [5, 1], "price": "QR 6"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "row 2", "value": 15}, {"label": "row 1", "value": 9}], "diff": "?"}]),
+              _S(["Build the box as 1 tower, the bag as 3 towers the same size.", "The bag has 2 more towers: they weigh 240 g, so 1 tower is 120 g.", "4 towers in all: 480 g."],
+                 ["Draw box 1 part, bag 3 parts. Brace the 2 extra parts: 240 g."], "“The difference is 2 parts, not 1.”",
+                 [{"k": "barmodel", "mode": "compare", "bars": [{"label": "bag", "value": 360}, {"label": "box", "value": 120}], "diff": "?"}, EQ(4, 120, "?")]),
+              SDs("x", "y", 184, 56)],
+    "exit": [SDs("a", "b", 13, 5), SMs("p", "q", 30, 2)],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we divide 48 by 6.", steps=["Think: 6 times what is 48?", "6 × 8 = 48.", "Write 8."],
+       point="Division undoes multiplication: 48 shared into 6 equal groups is 8 each.", ell="Frame: “48 divided by 6 is ___.”", tier2="Multiplication chart: column 6, find 48.",
+       watch="Writing 7 or 9. Response: “Check: 6 × 8 = 48.”", tools=[{"k": "multchart", "col": 6, "hit": [8, 6]}, {"k": "array", "rows": 6, "cols": 8}],
+       support=_S(["Take 48 counters. Share into 6 rows.", "Count one row: 8."], ["Draw 48 as 6 rows of 8."], "“How many 6s make 48?”", [{"k": "array", "rows": 6, "cols": 8}])),
+    gd(intro="In this box we convert 2 kilometers to meters.", steps=["1 km = 1,000 m.", "2 km = 2 × 1,000 m.", "Write 2,000."],
+       point="Each kilometer is 1,000 meters, so 2 kilometers is 2 groups of 1,000.", ell="Frame: “2 kilometers is ___ meters.”", tier2="Conversion table: 1, 2 km.",
+       watch="Writing 200 or 20. Response: “1 kilometer is 1,000 meters.”", tools=[{"k": "convert", "pair": "km-m", "rows": [1, 2]}],
+       support=_S(["Walk 100 m on the school track 10 times: 1 km.", "2 km is that twice: 2,000 m."], ["Draw 2 bars of 1,000 m."], "“2 kilometers is 2 thousand meters.”",
+                  [{"k": "convert", "pair": "km-m", "rows": [1, 2]}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 1000, "total": "?", "unit": "m", "answer": 2000}])),
+    gd(intro="In this box we subtract 2,519 from 6,432.", steps=["Ones: 2 − 9: exchange 1 ten. 12 − 9 = 3.", "Tens: 2 − 1 = 1.", "Hundreds: 4 − 5: exchange 1 thousand. 14 − 5 = 9.", "Thousands: 5 − 2 = 3. Write 3,913."],
+       point="When a place does not have enough, we exchange 1 from the next place.", ell="Frame: “6,432 minus 2,519 is ___.”", tier2="Place value counters on a chart.",
+       watch="Writing 4,127 (smaller digit from bigger). Response: “2 − 9: do we have enough ones? Exchange.”",
+       tools=[{"k": "column", "op": "-", "a": "6,432", "b": "2,519"}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 6432}],
+       support=_S(["Show 6,432 with place value counters.", "Exchange where a place does not have enough.", "Take away 2,519."], ["Number line: 2,519 to 2,600 (81), to 6,400 (3,800), to 6,432 (32)."],
+                  "“81 + 3,800 + 32 = 3,913.”", [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 6432}, {"k": "numberline", "from": 2500, "to": 6500, "step": 100, "labels": [2519, 2600, 6400, 6432], "jumps": [[2519, 2600, "+ 81"], [2600, 6400, "+ 3,800"], [6400, 6432, "+ 32"]]}])),
+    gd(intro="In this box we round 4.68 to 1 decimal place.", steps=["The tenths before and after: 4.6 and 4.7.", "Halfway is 4.65.", "4.68 is past halfway: 4.7."],
+       point="We round to the closer tenth; the hundredths digit 8 is 5 or more.", ell="Frame: “4.68 is closer to ___.”", tier2="Number line 4.6 to 4.7.",
+       watch="Writing 4.6 or 5. Response: “1 decimal place means tenths.”", tools=[{"k": "numberline", "from": 4.6, "to": 4.7, "step": 0.01, "decimals": 2, "labels": [4.6, 4.65, 4.7], "marks": [4.68]}],
+       support=_S(["Show 4.68 with place value counters.", "8 hundredths is 5 or more: round up to 4.7."], ["Number line 4.6 to 4.7. Mark 4.68."], "“4.68 is closer to 4.7.”",
+                  [{"k": "pvchart", "cols": ["O", "t", "h"], "digits": "4.68"}, {"k": "numberline", "from": 4.6, "to": 4.7, "step": 0.01, "decimals": 2, "labels": [4.6, 4.65, 4.7], "marks": [4.68]}])),
+]
+
+# the renderer reads each warm-up box guide from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

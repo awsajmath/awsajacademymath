@@ -261,3 +261,4 @@ L["warm4_guides"] = [
         support=dict(concrete=["Share 20 counters into 4 equal groups: 5 each.", "Take 3 groups.", "15 counters."], visual=["Bar of 20 in 4 parts of 5. Shade 3 parts."],
                      say="“Quarters: 4 equal groups. We take 3.”", tools=[{"k": "fractionbar", "den": 4, "shaded": 3}, {"k": "equalgroups", "groups": 4, "each": 5, "total": 20}])),
 ]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

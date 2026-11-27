@@ -313,3 +313,4 @@ L["warm4_guides"] = [
                      visual=["Column method with the exchanges written below."], say="“10 ones make 1 ten. We exchange.”",
                      tools=[{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "1,456"}, COL("+", "1,456", "2,789")])),
 ]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

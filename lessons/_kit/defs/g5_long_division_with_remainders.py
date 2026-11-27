@@ -289,3 +289,4 @@ L["warm4_guides"] = [
         support=dict(concrete=["Make the rectangle with a string on a geoboard (12 by 7).", "Straighten the string along a ruler: 38 cm."], visual=["Bar: 12 | 7 | 12 | 7 = 38."],
                      say="“All the way round.”", tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 7, 12, 7], "answer": 38}, {"k": "grid", "cols": 14, "rows": 9}])),
 ]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

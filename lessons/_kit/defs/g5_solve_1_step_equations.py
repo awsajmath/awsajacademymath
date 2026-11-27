@@ -13,9 +13,9 @@ CT = lambda n: {"k": "counters", "n": n, "color": "yellow"}
 
 WARM4 = [
     calc("56 ÷ 8 =", "7", "Division facts", "fluency"),
-    Wm(wq("c = 4h + 2. Find c when h = 5.") + fr("c = {B}"), "22", "c = 4h + 2. Find c when h = 5.", "Formulae", "last week"),
+    Wm(wq("A rectangle is 6 cm by 4 cm. Find the area.") + fr("{B} square cm"), "24", "Area of a 6 cm by 4 cm rectangle: ___ square cm", "Area", "last week"),
     Wm(wq("3 pens cost QR 6. Find the cost of 9 pens.") + fr("QR {B}"), "QR 18", "3 pens cost QR 6. What do 9 pens cost?", "Proportion", "last month"),
-    calc("2.5 × 4 =", "10", "Multiply decimals", "last term"),
+    calc("5,031 − 2,784 =", "2,247", "Subtraction", "last term"),
 ]
 
 L = dict(
@@ -72,7 +72,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will solve equations. We keep both sides balanced and use the inverse."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, letter cubes for box 2, a ratio table for box 3 and a place value chart for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, squared paper for box 2, a ratio table for box 3 and place value counters for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 2 · Step 7 · Solve 1-step equations"
 L["guide_url"] = "https://drive.google.com/file/d/1nmhoLnmyYBYr5JfxMc1-saLABC47vUws/view"
@@ -81,7 +81,7 @@ L["guide"] = guide(
     dnm="use the inverse, not the same operation (x + 3 = 5 gives x = 2, not 8). Do it to BOTH sides. Check by substituting the answer back.",
     model="A balance with letter cubes and counters, then a bar model (the whole on top), then a function machine run backwards.",
     avoid="Guessing; 2-step equations and formal rearranging (later); carrying a solved x into the next equation.",
-    strands=["division facts (fluency)", "formulae (last week)", "proportion (last month)", "multiply decimals (last term)"],
+    strands=["division facts (fluency)", "area (last week)", "proportion (last month)", "subtraction (last term)"],
     checks=["The inverse of × 3 is ÷ 3.", "7 + 5 = 12.", "3 equal parts make 15: 3a = 15."],
     gate="if students pick the wrong inverse (x + 3 = 5 gives 8), stop. Hide 3 counters under a cup with 2 beside it: 5 in all. How many under the cup?",
     vocab=[("equation", "2 sides with an = sign, worth the same"), ("balanced", "both sides are worth the same"),
@@ -180,3 +180,93 @@ attach(L, {
           "Read aloud.", "Writing 18 (21 − 3). Note it.", reveals="Uses the inverse of ×."),
     ],
 })
+
+
+# ---------- 26 Nov: visual / concrete support card on every problem + warm-up guides (def-only) ----------
+from lessons import _gd
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            ng = type(g)(g + _gd(support=s))
+            if hasattr(g, "kw"): ng.kw = dict(g.kw, support=s)
+            p["guide"] = ng
+
+
+def AS(x, a, rhs, ans):
+    """x + a = rhs on 2 plates."""
+    return _S([f"Plate 1: a cup ({x}) and {a} counters. Plate 2: {rhs} counters.", f"Take {a} counters off BOTH plates.", f"The cup matches {ans} counters: {x} = {ans}."],
+              [f"Bar model: whole {rhs}, parts {x} and {a}.", f"{rhs} − {a} = {ans}."], f"“The inverse of + {a} is − {a}. Whatever I do to one side, I do to the other.”",
+              [BM(rhs, [x, a]), {"k": "numberline", "from": 0, "to": rhs + 2, "jumps": [[ans, rhs, f"+ {a}"]]}])
+
+
+def MS(x, k, rhs, ans):
+    """k x = rhs: share both plates into k groups."""
+    return _S([f"Plate 1: {k} cups ({x}). Plate 2: {rhs} counters.", f"Share the {rhs} counters into {k} equal groups, one for each cup.", f"Each cup is {ans}: {x} = {ans}."],
+              [f"Bar of {rhs} in {k} equal parts, each {x}.", f"{rhs} ÷ {k} = {ans}."], f"“{k}{x} means {k} × {x}. The inverse of × {k} is ÷ {k}.”",
+              [EQ(k, "?", rhs), {"k": "array", "rows": k, "cols": ans}])
+
+
+def WS(x, a, part, op, ans):
+    """the letter is the whole: x − a = part or x ÷ a = part."""
+    if op == "−":
+        return _S([f"{x} is the whole. Put {part} counters and {a} counters together.", f"Count them all: {ans}."], [f"Bar: whole {x}, parts {part} and {a}.", f"{part} + {a} = {ans}."],
+                  f"“The inverse of − {a} is + {a}.”", [BM("?", [part, a]), {"k": "numberline", "from": 0, "to": ans + 2, "jumps": [[part, ans, f"+ {a}"]]}])
+    return _S([f"{x} is shared into {a} groups of {part}.", f"Make {a} groups of {part} counters. Count them all: {ans}."], [f"Bar: {a} parts of {part}; {x} is the whole."],
+              f"“The inverse of ÷ {a} is × {a}.”", [EQ(a, part, "?"), {"k": "array", "rows": a, "cols": part}])
+
+
+_add_support(L, {
+    "prereq": [
+        _S(["Make 4 groups of 3 counters: 12 (× 3).", "Share the 12 back into 3 groups: 4 (÷ 3)."], ["Fact family: 4 × 3 = 12, 12 ÷ 3 = 4."], "“÷ 3 undoes × 3.”", [EQ(4, 3, 12), {"k": "multchart", "col": 3}]),
+        AS("?", 5, 12, 7),
+        _S(["Make 3 cups with the same number of counters, 15 in all.", "Each cup is a. 3 cups: 3a."], ["Bar: 15 on top, 3 equal parts a."], "“3 parts of a make 15: 3a = 15.”", [EQ(3, "a", 15)]),
+    ],
+    "ido": [AS("x", 3, 8, 5), MS("c", 3, 9, 3), WS("q", 4, 5, "÷", 20)],
+    "wedo": [AS("y", 6, 13, 7), MS("a", 4, 20, 5),
+             _S(["Plate 1: a cup (x) and 3 counters. Plate 2: 5 counters.", "Take 3 off both plates: the cup is 2.", "Try Tiny's 8: 8 + 3 is 11, not 5."], ["Bar: whole 5, parts x and 3."],
+                "“Tiny added 3. The inverse of + 3 is − 3.”", [BM(5, ["x", 3]), {"k": "numberline", "from": 0, "to": 12, "jumps": [[2, 5, "+ 3"]]}]),
+             _S(["Hold 20 counters (the output).", "The machine added 9. Take 9 away: 11.", "Check: 11 + 9 = 20."], ["Draw the machine with a backwards arrow: − 9."],
+                "“Go backwards: undo + 9 with − 9.”", [{"k": "ruletable", "rule": "+ 9", "inputs": [11], "outputs": ["?"]}, BM(20, ["n", 9])])],
+    "youdo": [AS("a", 7, 15, 8), MS("b", 5, 35, 7), WS("m", 4, 10, "−", 14), MS("n", 6, 42, 7), WS("p", 6, 12, "−", 18), WS("q", 3, 9, "÷", 27),
+              _S(["Put out 20 counters. Nijah's x had 8 taken away to leave 20.", "Put the 8 back: 28.", "Try Nijah's 12: 12 − 8 is 4, not 20."], ["Bar: whole x, parts 20 and 8."],
+                 "“The inverse of − 8 is + 8.”", [BM("?", [20, 8]), {"k": "numberline", "from": 0, "to": 30, "step": 2, "jumps": [[20, 28, "+ 8"]]}]),
+              _S(["Put 12 counters (kg) into 3 bags equally.", "Each bag: 4."], ["Bar: 12 kg on top, 3 equal parts b."], "“3 bags of b make 12: 3b = 12, so b = 12 ÷ 3.”",
+                 [EQ(3, "?", 12), {"k": "scale", "mode": "dial", "value": 12, "max": 20, "unit": "kg"}])],
+    "exit": [AS("y", 5, 11, 6), MS("x", 3, 21, 7)],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we divide 56 by 8.", steps=["Think: 8 times what is 56?", "8 × 7 = 56.", "Write 7."],
+       point="Division undoes multiplication: 56 shared into 8 equal groups is 7 each.", ell="Frame: “56 divided by 8 is ___.”", tier2="Multiplication chart: column 8, find 56.",
+       watch="Writing 6 or 8. Response: “Check: 8 × 7 = 56.”", tools=[{"k": "multchart", "col": 8, "hit": [7, 8]}, {"k": "array", "rows": 8, "cols": 7}],
+       support=_S(["Take 56 counters. Share into 8 rows.", "Count one row: 7."], ["Draw 56 as 8 rows of 7."], "“How many 8s make 56?”", [{"k": "array", "rows": 8, "cols": 7}])),
+    gd(intro="In this box we find the area of a 6 cm by 4 cm rectangle.", steps=["Area is the squares inside.", "4 rows of 6.", "6 × 4 = 24 square cm."],
+       point="A rectangle's area is rows × squares in each row.", ell="Frame: “The area is ___ square cm.”", tier2="Squared paper: draw it and count.",
+       watch="Writing 20 (perimeter). Response: “Area is inside: count the squares.”", tools=[{"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "grid", "cols": 8, "rows": 6}],
+       support=_S(["Cover the rectangle with square tiles.", "4 rows of 6: 24."], ["Draw it on squared paper."], "“Area counts the squares inside.”", [{"k": "array", "rows": 4, "cols": 6, "showTotal": True}])),
+    gd(intro="In this box we find the cost of 9 pens.", steps=["9 pens is 3 times 3 pens.", "QR 6 × 3 = QR 18.", "Write QR 18."],
+       point="3 times as many pens cost 3 times as much.", ell="Frame: “9 pens cost QR ___.”", tier2="A table: 3 pens QR 6, 6 pens QR 12, 9 pens QR 18.",
+       watch="Writing QR 12 (6 + 6). Response: “9 is 3 groups of 3 pens.”", tools=[{"k": "datatable", "cols": ["Pens", "Cost (QR)"], "data": [[3, 6], [6, 12], [9, "?"]], "answers": [18]}],
+       support=_S(["Make 3 groups of 3 pens; put QR 6 (notes) under each group.", "Count the money: QR 18."], ["Bar: 3 parts of QR 6."], "“3 groups of 3 pens: 3 groups of QR 6.”",
+                  [{"k": "coins", "bills": [5, 1, 5, 1, 5, 1], "price": "QR 18"}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 6, "total": "?", "unit": "QR", "answer": 18}])),
+    gd(intro="In this box we subtract 2,784 from 5,031.", steps=["Ones: 1 − 4. 3 tens: exchange 1 ten. 11 − 4 = 7.", "Tens: 2 − 8: exchange 1 hundred (0 hundreds: exchange 1 thousand first). 12 − 8 = 4.", "Hundreds: 9 − 7 = 2.", "Thousands: 4 − 2 = 2. Write 2,247."],
+       point="When a place does not have enough, we exchange 1 from the next place.", ell="Frame: “5,031 minus 2,784 is ___.”", tier2="Place value counters on a chart.",
+       watch="Writing 3,353 (smaller digit from bigger). Response: “1 − 4: do we have enough ones? Exchange.”",
+       tools=[{"k": "column", "op": "-", "a": "5,031", "b": "2,784"}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 5031}],
+       support=_S(["Show 5,031 with place value counters.", "Exchange where a place does not have enough.", "Take away 2,784."],
+                  ["Number line: 2,784 to 2,800 (16), to 5,000 (2,200), to 5,031 (31)."], "“16 + 2,200 + 31 = 2,247.”",
+                  [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 5031}, {"k": "numberline", "from": 2700, "to": 5100, "step": 100, "labels": [2784, 2800, 5000, 5031], "jumps": [[2784, 2800, "+ 16"], [2800, 5000, "+ 2,200"], [5000, 5031, "+ 31"]]}])),
+]
+
+# the renderer reads each warm-up box guide from L["warm4"][i]["guide"]
+for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
