@@ -98,8 +98,8 @@ L = dict(
              high=dict(q=f'A cat is about…{choices(["4 g", "4 kg", "40 kg"])}', a="4 kg", slide="A cat is about 4 g, 4 kg or 40 kg?")),
     ],
     prereq=[
-        dict(q=f'What does <b>5 × 4</b> mean?{choices(["5 groups of 4", "5 + 4"])}', a="5 groups of 4", slide="What does 5 × 4 mean?  5 groups of 4, or 5 + 4?"),
-        dict(q=f'Which shows this array?<div class="vis">{array(2, 5, r=10, gap=27)}</div>{choices(["2 × 5", "2 × 4"])}',
+        dict(q=f'Circle what <b>5 × 4</b> means.{choices(["5 groups of 4", "5 + 4"])}', a="5 groups of 4", slide="What does 5 × 4 mean?  5 groups of 4, or 5 + 4?"),
+        dict(q=f'Circle the multiplication for this array.<div class="vis">{array(2, 5, r=10, gap=27)}</div>{choices(["2 × 5", "2 × 4"])}',
              a="2 × 5", slide="2 rows of 5. Which shows this array: 2 × 5 or 2 × 4?"),
         dict(q=f'<p class="big">4 × 5 = {SBOX}</p>', a="20", slide="4 × 5 = ___"),
     ],
@@ -146,11 +146,11 @@ L = dict(
              a="= · = · >"),
         dict(stars=2, prompt="Write &lt;, &gt; or =.", work=cmp("24 ÷ 2", "24 ÷ 3") + cmp("30 ÷ 10", "30 ÷ 6") + cmp("16 ÷ 2", "16 ÷ 4"),
              a="> · < · >"),
-        dict(stars=2, prompt="Share 12 slices into 4 bowls, or onto 3 plates. Which has more: a bowl or a plate?",
+        dict(stars=2, prompt="Share 12 slices into 4 bowls, or onto 3 plates. Circle which has more: a bowl or a plate.",
              svg=bars(12, 4, 3, show=False),
              work=f'<p class="frame">12 ÷ 4 = {BOX}</p><p class="frame">12 ÷ 3 = {BOX}</p>' + choices(["bowl", "plate"]),
              a="3 · 4 · a plate (4 > 3)"),
-        dict(stars=3, prompt="Tiny says 8 × 4 is more than 4 × 8. Is Tiny correct?",
+        dict(stars=3, prompt="Tiny says 8 × 4 is more than 4 × 8. Is Tiny correct? Circle Yes or No.",
              svg=svg.speech("Tiny", "8 × 4 is more. It starts with 8.", 290),
              work=yes_no() + cmp("8 × 4", "4 × 8"), a="No. The factors are swapped, so they are equal: 32 = 32"),
         dict(stars=3, prompt="Write a number to make it true.",
@@ -158,7 +158,7 @@ L = dict(
              a="any number 0 to 6 · 6 · 10 or more"),
     ],
     exit=[
-        dict(wide=True, prompt="Write &lt;, &gt; or =. How do you know?",
+        dict(wide=True, prompt="Write &lt;, &gt; or =. Explain how you know.",
              work=pw(svg.stack(label(array(4, 5), "4 × 5"), label(array(5, 4, color=BLUE), "5 × 4"), gap=14),
                      cmp("4 × 5", "5 × 4") + '<p class="frame">I know because</p>' + lines(2)),
              a="=. The factors are the same, swapped (20 = 20)"),
@@ -354,3 +354,63 @@ L["exit"][0]["work"] = cmp("4 × 5", "5 × 4") + '<p class="frame">I know becaus
 L["exit"][1]["svg"] = compare(bar(20, 4, 220, show=False), "20 ÷ 4", bar(20, 5, 220, show=False), "20 ÷ 5", gap=60)
 L["exit"][1]["work"] = cmp("20 ÷ 4", "20 ÷ 5")
 _upgrade_notes(L)
+
+
+# ---------- 26 Nov: problem tools (pre-loaded), Visual / concrete support card on every problem; warm-up wording ----------
+AR = lambda r, c: {"k": "array", "rows": r, "cols": c, "showTotal": True}
+SH = lambda t, g: {"k": "barmodel", "mode": "share", "total": t, "groups": g, "each": "?", "answer": t // g}
+CMP2 = lambda a, b: {"k": "compare", "a": a, "b": b, "towers": False}
+MCH = lambda col: {"k": "multchart", "col": col, "upTo": 10}
+def _add(p, tools, concrete, visual, say, stools):
+    p["guide"] = _gd(tools=tools) + str(p.get("guide", "")) + _gd(support=dict(concrete=concrete, visual=visual, say=say, tools=stools))
+TURN = lambda r, c: [f"Build {r} rows of {c} counters on a tray.", "Turn the tray a quarter turn.", f"Now it is {c} rows of {r}: the same counters."]
+for p, a in zip(L["prereq"] + L["ido"] + L["wedo"] + L["youdo"] + L["exit"], [
+    ([{"k": "equalgroups", "groups": 5, "each": 4, "total": 20}], ["Make 5 cups with 4 counters each.", "5 cups is 5 groups, 4 in each."], ["Draw 5 circles with 4 dots each."], "“5 × 4 is 5 groups of 4, not 5 + 4.”", [{"k": "equalgroups", "groups": 5, "each": 4, "total": 20}]),
+    ([AR(2, 5)], ["Build 2 rows of 5 counters.", "Count the rows: 2. Count one row: 5."], ["Draw a loop round each row.", "2 loops of 5: 2 × 5."], "“2 rows of 5 is 2 × 5.”", [AR(2, 5)]),
+    ([AR(4, 5), MCH(5)], ["Make 4 rows of 5 counters.", "Count in 5s: 5, 10, 15, 20."], ["Draw a 4 by 5 array.", "Count in 5s down the rows."], "“4 fives is 20.”", [AR(4, 5)]),
+    ([AR(4, 3), AR(3, 4)], TURN(4, 3), ["Draw the 4 by 3 array.", "Draw it again turned: 3 by 4.", "Count both: 12 and 12."], "“Same factors swapped: equal.”", [AR(4, 3), AR(3, 4)]),
+    ([AR(2, 6), AR(2, 7)], ["Build 6 columns of 2 and 7 columns of 2.", "Put them side by side.", "The 7 columns have 1 more column: more."], ["Draw both arrays.", "Cross off column by column: one column is left on 7 × 2."], "“Same factor 2. 6 groups or 7 groups: 7 is more.”", [AR(2, 6), AR(2, 7)]),
+    ([SH(15, 3), SH(15, 5)], ["Share 15 counters onto 3 plates: 5 each.", "Share 15 counters onto 5 plates: 3 each.", "Compare one plate from each."], ["Draw 2 bars of 15.", "Split one into 3 parts and one into 5 parts.", "The 3 parts are bigger."], "“Same whole. Fewer parts, bigger parts.”", [SH(15, 3), SH(15, 5)]),
+    ([AR(3, 5), AR(5, 3)], TURN(3, 5), ["Draw the 3 by 5 array.", "Draw the 5 by 3 array.", "Count both: 15 and 15."], "“Turned round, same counters: equal.”", [AR(3, 5), AR(5, 3)]),
+    ([AR(5, 6), AR(4, 6)], ["Build 5 rows of 6 and 4 rows of 6.", "Line them up: one has an extra row of 6."], ["Draw both arrays.", "Cover the matching rows: 1 row of 6 is left."], "“Same factor 6. 5 groups is more than 4 groups.”", [AR(5, 6), AR(4, 6)]),
+    ([SH(18, 2), SH(18, 3)], ["Share 18 counters onto 2 plates: 9 each.", "Share 18 onto 3 plates: 6 each.", "Compare one plate from each."], ["Draw 2 bars of 18.", "Split into 2 parts and 3 parts.", "Write 9 and 6 in the parts."], "“Fewer parts, so each part is bigger.”", [SH(18, 2), SH(18, 3)]),
+    ([AR(3, 8), MCH(8)], ["Build 3 rows of 8.", "Build fewer rows of 8: 2, 1 or 0.", "Compare: 3 rows is more."], ["Draw 3 rows of 8.", "Draw 2 rows of 8 in the box."], "“8 × ___ must be fewer groups of 8 than 3.”", [AR(3, 8), AR(2, 8)]),
+    ([AR(3, 6), AR(6, 3)], TURN(3, 6), ["Draw the 3 by 6 array.", "Draw it turned: 6 by 3.", "Count both: 18."], "“Same factors swapped: equal.”", [AR(3, 6), AR(6, 3)]),
+    ([AR(2, 5), AR(2, 4)], ["Build 5 columns of 2 and 4 columns of 2.", "Line them up: 5 columns has 1 more."], ["Draw both arrays.", "Cover the matching columns: 1 column of 2 is left."], "“Same factor 2. 5 groups is more than 4 groups.”", [AR(2, 5), AR(2, 4)]),
+    ([AR(6, 5), AR(3, 4), AR(9, 2)], ["Build 6 rows of 5 and turn it: 5 rows of 6.", "Build 3 rows of 4 and 3 rows of 5: compare.", "Build 9 rows of 2 and 8 rows of 2: compare."], ["Draw each pair as arrays.", "Same factor? Compare the other number."], "“Swapped: equal. Same factor: compare the other one.”", [AR(3, 4), AR(3, 5), CMP2(18, 16)]),
+    ([AR(4, 3), AR(2, 6), CMP2(24, 24)], ["Build 4 × 3 with 12 counters.", "Move them into 2 rows of 6: still 12.", "Do the same for 8 × 3 and 4 × 6: 24 and 24."], ["Draw each array.", "Write the total under each: 12 = 12, 24 = 24, 15 > 12."], "“Different factors can still be equal. Check the totals.”", [AR(4, 3), AR(2, 6), AR(5, 3)]),
+    ([SH(24, 2), SH(24, 3), SH(16, 4)], ["Share 24 counters onto 2 plates and onto 3 plates.", "Share 30 onto 10 and onto 6 plates.", "Compare one plate from each."], ["Draw 2 bars for each pair.", "Fewer parts: bigger parts."], "“Same whole: dividing by a smaller number gives a bigger share.”", [SH(24, 2), SH(24, 3), SH(30, 10)]),
+    ([SH(12, 4), SH(12, 3)], ["Share 12 counters into 4 bowls: 3 each.", "Share 12 counters onto 3 plates: 4 each.", "A plate has more."], ["Draw 2 bars of 12.", "Split into 4 parts and 3 parts.", "3 parts are bigger: 4 each."], "“Fewer plates, so each plate gets more.”", [SH(12, 4), SH(12, 3)]),
+    ([AR(8, 4), AR(4, 8)], TURN(8, 4), ["Draw 8 rows of 4 and 4 rows of 8.", "Count both: 32."], "“Starting with 8 does not make it more. Swapped: equal.”", [AR(8, 4), AR(4, 8)]),
+    ([AR(7, 3), AR(6, 4), MCH(2)], ["Build 7 rows of 3. Build fewer rows of 3.", "Build 6 rows of 4, turn it: 4 rows of 6.", "Build 9 columns of 2, then more than 9 columns."], ["Draw arrays for each.", "Same factor: compare the other number."], "“Fewer groups is less. Swapped is equal. More groups is more.”", [AR(7, 3), AR(6, 4), AR(2, 9)]),
+    ([AR(4, 5), AR(5, 4)], TURN(4, 5), ["Draw both arrays.", "Count both: 20."], "“Same factors swapped: equal.”", [AR(4, 5), AR(5, 4)]),
+    ([SH(20, 4), SH(20, 5)], ["Share 20 counters onto 4 plates: 5 each.", "Share 20 onto 5 plates: 4 each."], ["Draw 2 bars of 20.", "Split into 4 parts and 5 parts.", "4 parts are bigger."], "“Fewer parts, bigger parts.”", [SH(20, 4), SH(20, 5)]),
+]):
+    _add(p, *a)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we find 9 + 6.", steps=["Make 10: 9 + 1 = 10.", "5 more: 15.", "Write 15."],
+        point="Split 6 into 1 and 5 so 9 makes 10 first: 10 and 5 is 15.", ell="Frame: “9 + 6 = ___.”",
+        tier2="Use 2 ten frames.", watch="Writing 14. Response: “Make 10 first, then count on.”",
+        tools=[{"k": "tenframe", "count": 9, "count2": 6}],
+        support=dict(concrete=["Put 9 and 6 counters on 2 ten frames.", "Move 1 to fill the first frame: 10 and 5."], visual=["Number line 0 to 20.", "Jump 1 from 9 to 10, then 5 to 15."],
+                     say="“9 and 1 make 10. 10 and 5 is 15.”", tools=[{"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "jumps": [[9, 10, "+1"], [10, 15, "+5"]]}])),
+    _gd(intro="In this box we count the money.", steps=["Start with the biggest coin: 50.", "Count on 10: 60.", "Count on 5: 65 dirhams."],
+        point="Start with the biggest coin and count on, so we count less.", ell="Frame: “There are ___ dirhams.”",
+        tier2="Touch each coin as you count on.", watch="Writing 3 (counts coins). Response: “Count the dirhams, not the coins.”",
+        tools=[{"k": "coins", "coins": [50, 10, 5], "grade": "Grade 2"}],
+        support=dict(concrete=["Lay out play coins: 50, 10, 5 dh.", "Count on: 50, 60, 65."], visual=["Number line 0 to 70.", "Jump 50, 10, 5."],
+                     say="“65 dirhams.”", tools=[{"k": "coins", "coins": [50, 10, 5], "grade": "Grade 2"}])),
+    _gd(intro="In this box we find the number bond to 100.", steps=["Start at 70.", "Count on in 10s: 80, 90, 100.", "3 tens: write 30."],
+        point="7 + 3 = 10, so 7 tens and 3 tens make 10 tens: 70 + 30 = 100.", ell="Frame: “70 and ___ make 100.”",
+        tier2="Count on in 10s on a hundred square.", watch="Writing 3. Response: “3 tens is 30.”",
+        tools=[{"k": "hundred", "shade": [70, 80, 90, 100]}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[70, 100, "+30"]]}],
+        support=dict(concrete=["Lay out 7 rods.", "Add rods to make 10 rods: 3 more.", "3 rods is 30."], visual=["Number line 0 to 100 in tens.", "Jump from 70 to 100: 3 jumps of 10."],
+                     say="“70 and 30 make 100.”", tools=[{"k": "bundles", "tens": 7, "ones": 0}])),
+    _gd(intro="In this box we find 73 − 28.", steps=["Subtract 30: 73 − 30 = 43.", "Add 2 back: 45.", "Write 45."],
+        point="28 is 2 less than 30: take 30 away, then give 2 back.", ell="Frame: “73 − 28 = ___.”",
+        tier2="Build 73 with base 10; exchange a ten for 10 ones.", watch="Writing 55 (8 − 3). Response: “3 take away 8? Exchange a ten.”",
+        tools=[{"k": "numberline", "from": 40, "to": 80, "step": 10, "labels": "all", "open": True, "jumps": [[73, 43, "−30"], [43, 45, "+2"]]}, {"k": "column", "op": "-", "a": 73, "b": 28}],
+        support=dict(concrete=["Build 73: 7 rods, 3 cubes.", "Take away 2 rods. Exchange 1 rod for 10 cubes.", "Take away 8 cubes: 4 rods and 5 cubes."], visual=["Open number line.", "Jump back 30 to 43, then forward 2 to 45."],
+                     say="“73 take away 28 is 45.”", tools=[{"k": "bundles", "tens": 7, "ones": 3}])),
+]

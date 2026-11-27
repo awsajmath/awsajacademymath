@@ -28,8 +28,8 @@ def base10_parts(tens, ones, parts=2):
 WARM4 = [
     calc("15 ÷ 5 =", "3", "Division", "fluency"),
     Wm(wq("What fraction is shaded?", bar_parts(3, 1, w=240, h=70)) + fr("1/{S}"), "1 third", "What fraction is shaded?", "Fractions", "last week"),
-    calc("6 × 3 =", "18", "Multiplication", "last month"),
-    calc("245 + 30 =", "275", "Addition", "last term"),
+    calc("6 × 2 =", "12", "Multiplication", "last month"),
+    calc("45 + 30 =", "75", "Addition", "last term"),
 ]
 
 L = dict(
@@ -90,7 +90,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will find a unit fraction of a set. We divide the set into equal parts."
-finish_warm(L, WARM4, "Share 12 counters onto 4 plates; fold a paper strip in 3; use a multiplication chart (read down the columns); build 245 with base 10.")
+finish_warm(L, WARM4, "Share 12 counters onto 4 plates; fold a paper strip in 3; make 6 pairs of cubes; build 45 with base 10.")
 
 # ---------- Guide D (Y3 Sum B1 Step 4), keyed to problem types ----------
 L["guide_src"] = "Guide D · WRM Y3 · Summer · Block 1 · Step 4 · Unit fractions of a set of objects"
@@ -149,7 +149,7 @@ attach(L, {
           tools=[SH(12, 3)]),
         N("In this problem we find 1 half of 84 with base 10.", "Share the tens, then the ones: 4 tens and 2 ones in each half: 42.",
           ["Share 8 tens into 2: 4 tens each.", "Share 4 ones into 2: 2 each.", "Each part: 42."], "Frame: “1 half of 84 is 42.”",
-          "Real base 10: 8 rods and 4 cubes on 2 plates.", "Writing 44 (halving only the tens). Response: “Share the ones too.”", tools=[{"k": "pv10"}, SH(84, 2)]),
+          "Real base 10: 8 rods and 4 cubes on 2 plates.", "Writing 44 (halving only the tens). Response: “Share the ones too.”", tools=[{"k": "bundles", "tens": 8, "ones": 4}, SH(84, 2)]),
     ],
     "wedo": [
         N("In this problem we find 1 fifth of 15.", "5 equal rows of 3: 1 row is 1 fifth.", ["5 rows: fifths.", "Count 1 row: 3.", "15 ÷ 5 = 3."],
@@ -192,3 +192,83 @@ attach(L, {
     ],
 })
 finish(L)
+
+
+# ---------------- 26 Nov: visual / concrete support card on every problem, warm-up teacher wording + tools (def-only)
+from lessons import _gd as _gd_s
+
+
+def SC(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide") or ""
+            ng = type(g)(g + _gd_s(support=s))
+            if hasattr(g, "kw"): ng.kw = {**g.kw, "support": s}
+            p["guide"] = ng
+
+
+def WG(intro, steps, point, ell, tier2, watch, tools, support):
+    return _gd_s(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch, tools=tools, support=support)
+
+
+def _of(d, n, extra=None):
+    e = n // d
+    w = WORD[d]
+    return SC([f"Count out {n} counters: the whole.", f"Deal them 1 at a time onto {d} plates (the bottom number is {d}).", f"Count 1 plate: {e}. 1 {w} of {n} is {e}."],
+              [f"Draw a bar split into {d} equal parts. Write {n} above it.", f"Share {n}: write {e} in each part.", f"Check: {' + '.join([str(e)] * d)} = {n}."],
+              f"“1 {w} means 1 of {d} equal parts, so we divide by {d}: {n} ÷ {d} = {e}.”", [SH(n, d), EG(d, e)] + (extra or []))
+
+
+def _whole(d, part):
+    w = WORD[d]
+    return SC([f"Put {part} counters on 1 plate. That is 1 {w}.", f"Fill {d} plates with {part} each.", f"Count all the counters: {d * part}."],
+              [f"Draw {d} equal parts. Write {part} in each.", f"Add the parts: {d * part}."], f"“{part} is ONE part. The whole is {d} parts.”", [SH(d * part, d), EG(d, part)])
+
+
+_add_support(L, {
+    "prereq": [SC(["Deal 12 counters onto 4 plates.", "Count 1 plate: 3."], ["Draw 4 rings. Share 12 dots."], "“12 shared into 4 equal groups is 3 each.”", [EG(4, 3)]),
+               SC(["Deal 12 counters onto 3 paper plates, 1 at a time.", "Count each plate: 4."], ["Draw 3 plates. Draw dots round and round until 12."], "“Equal groups: the same on each plate.”", [EG(3, 4)]),
+               SC(["Fold a paper strip in half, then half again: 4 parts.", "Point to 1 part: 1 quarter."], ["Draw a bar in 4 equal parts. Shade 1."], "“Quarters: 4 equal parts.”",
+                  [{"k": "fractionbar", "den": 4, "shaded": 1}])],
+    "ido": [_of(4, 12), _of(3, 12),
+            SC(["Build 84 with 8 rods and 4 cubes.", "Share the rods onto 2 plates: 4 each. Share the cubes: 2 each.", "1 plate: 42."],
+               ["Draw 2 boxes. Draw 4 sticks and 2 dots in each."], "“1 half of 84 is 84 ÷ 2: 42.”", [{"k": "bundles", "tens": 8, "ones": 4}, SH(84, 2)])],
+    "wedo": [_of(5, 15),
+             SC(["Share 8 counters onto 4 plates: 2 each.", "Share 6 counters onto 2 plates: 3 each."], ["Table: quarter → divide by 4 → 2."], "“The bottom number tells what we divide by.”", [SH(8, 4), SH(6, 2)]),
+             _of(2, 6),
+             SC(["Share 15 counters onto 3 plates: 5 each.", "Share 15 onto 5 plates: 3 each.", "Compare 1 plate of each: 5 is more."],
+                ["Draw 2 bars of 15: one in 3 parts, one in 5 parts.", "Compare 1 part."], "“Fewer parts means bigger parts.”", [SH(15, 3), SH(15, 5)])],
+    "youdo": [_of(3, 9), _of(2, 16), _of(4, 20), _of(5, 30),
+              SC(["Build 36 with 3 rods and 6 cubes.", "Share onto 3 plates: 1 rod and 2 cubes each.", "1 plate: 12."], ["Draw 3 boxes with 1 stick and 2 dots."],
+                 "“1 third of 36 is 36 ÷ 3: 12.”", [{"k": "bundles", "tens": 3, "ones": 6}, SH(36, 3)]),
+              _whole(2, 30),
+              SC(["Share 24 counters onto 3 plates (8) and onto 4 plates (6).", "Compare 1 plate of each."], ["Two bars of 24: 3 parts of 8 and 4 parts of 6."],
+                 "“1 third is 8, 1 quarter is 6. Fewer parts means bigger parts.”", [SH(24, 3), SH(24, 4)]),
+              SC(["Rosie: share 24 onto 3 plates, take 1 plate: 8.", "Amir: share 24 onto 4 plates, take 1 plate: 6.", "Put both together: 14."],
+                 ["Bar model: 8 and 6 make 14."], "“Find each child's part first, then add.”",
+                 [SH(24, 3), SH(24, 4), {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [8, 6], "answer": 14}])],
+    "exit": [_of(5, 20), _whole(3, 6)],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we divide 15 by 5.", steps=["Count in 5s to 15.", "Count the 5s: 3.", "Write 3."], point="15 ÷ 5 asks how many 5s make 15.", ell="Frame: “15 ÷ 5 is ___.”",
+       tier2="Use hands of 5.", watch="Writing 10. Response: “Divide, not take away.”", tools=[{"k": "barmodel", "mode": "group", "total": 15, "each": 5, "groups": 3}],
+       support=SC(["Make towers of 5 from 15 cubes. Count the towers: 3."], ["Number line: jumps of 5 to 15."], "“3 fives make 15.”", [EG(3, 5)])),
+    gd(intro="In this box we name the shaded fraction.", steps=["Count the equal parts: 3.", "1 part is shaded.", "Write 3 in the box: 1 third."], point="3 equal parts are thirds.",
+       ell="Frame: “1 of 3 equal parts is shaded.”", tier2="Fold a strip in 3.", watch="Writing 2. Response: “Count all the parts.”", tools=[{"k": "fractionbar", "den": 3, "shaded": 1}],
+       support=SC(["Fold a strip into 3 equal parts. Color 1."], ["Draw a bar in 3 equal parts. Shade 1."], "“3 equal parts are thirds.”", [{"k": "fractionbar", "den": 3, "shaded": 1}])),
+    gd(intro="In this box we multiply: 6 groups of 2.", steps=["Count in 2s 6 times.", "2, 4 … 12.", "Write 12."], point="6 × 2 is double 6.", ell="Frame: “6 groups of 2 is ___.”",
+       tier2="Use 6 pairs of cubes.", watch="Writing 8. Response: “× means groups of.”", tools=[{"k": "equalgroups", "groups": 6, "each": 2, "total": 12}],
+       support=SC(["Make 6 pairs of cubes. Count in 2s."], ["Draw 6 pairs of dots."], "“Double 6 is 12.”", [{"k": "array", "rows": 6, "cols": 2}])),
+    gd(intro="In this box we add 45 + 30.", steps=["30 is 3 tens.", "55, 65, 75.", "Write 75."], point="Adding tens changes only the tens.", ell="Frame: “45 and 3 tens is ___.”",
+       tier2="Use base 10.", watch="Writing 48. Response: “30 is 3 tens.”", tools=[{"k": "bundles", "tens": 4, "ones": 5}],
+       support=SC(["Build 45. Add 3 rods. Count: 75."], ["Number line from 45: 3 jumps of 10."], "“Only the tens change.”",
+                  [{"k": "numberline", "from": 40, "to": 80, "step": 5, "labels": "all", "jumps": [[45, 55, "+10"], [55, 65, "+10"], [65, 75, "+10"]]}])),
+]

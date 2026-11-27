@@ -15,7 +15,7 @@ JUNE = dict(name="June", start=2, ndays=30)
 WARM4 = [
     calc("4 × 10 =", "40", "Multiply", "fluency"),
     Wm(wq("Write the time.", clock(10, 40, r=96), "{B}"), "10:40", "What time does the clock show?", "Time", "last week"),
-    dict(q='<p class="big">72 − 35</p>', a="37", slide="72 − 35 = ___ (column method)", strand="Subtract 2-digit numbers",
+    dict(q='<p class="big">72 − 31</p>', a="41", slide="72 − 31 = ___", strand="Subtract 2-digit numbers",
          when="last term", calc=True),
     Wm(wq("Complete.", None, "1/2 of 8 = {B}"), "4", "1/2 of 8 = ___", "Fractions", "last month"),
 ]
@@ -171,3 +171,88 @@ attach(L, {
           "Read aloud.", "Writing <. Note it.", reveals="Changes weeks to days to compare."),
     ],
 })
+
+# ---------- qw3 (27 Nov): visual / concrete support card on every problem, warm-up guides, tools preloaded ----------
+from lessons import _gd as _g0  # noqa: E402
+
+
+def _S(c, v, s, *t, i=None):
+    d = dict(concrete=c, visual=v, say=s, tools=list(t))
+    if i: d["ideas"] = i
+    return d
+
+
+def _sup(L, sups):
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            kw = getattr(p.get("guide"), "kw", None)
+            if kw is not None:
+                kw = dict(kw); kw.setdefault("tools", s["tools"])
+                p["guide"] = _g0(**{**kw, "support": s})
+            else:
+                p["guide"] = p.get("guide", "") + _g0(support=s)
+
+
+def _wk(n):
+    """support card: n weeks in days"""
+    return _S([f"Make {n} cube trains of 7 (1 train = 1 week).", f"Count all the cubes in 7s: {', '.join(str(7 * (i + 1)) for i in range(n))}."],
+              [f"Draw {n} rows of 7 squares, one row a week.", f"Count in 7s down the rows: {7 * n}."], f"“Every week has 7 days, so {n} weeks is {n} × 7 = {7 * n} days.”",
+              CV(list(range(1, n + 1))), {"k": "array", "rows": n, "cols": 7, "showTotal": True})
+
+
+def _cmp(left, ldays, right, rdays):
+    return _S([f"Build {left} with trains of 7 cubes: {ldays} cubes.", f"Build {right}: {rdays} cubes. Line them up. Which is longer?"],
+              ["Draw 2 bars: change both to days first.", "Compare the numbers."], "“Change to days first. Then compare.”",
+              {"k": "barmodel", "mode": "compare", "bars": [{"label": left, "value": ldays}, {"label": right, "value": rdays}], "diff": "?", "answer": abs(ldays - rdays), "unit": "days"})
+
+
+def _chart(what, tool=None):
+    return _S(["Lay out 12 month cards in order.", f"Find {what}. Read the days on the card."], ["Use the months chart. Point to the month. Read the number."],
+              "“Each month has its own number of days: 28 or 29, 30 or 31.”", tool or {"k": "calendar", "mode": "year"})
+
+
+JUNE_T = {"k": "calendar", "month": "June", "start": "Tuesday", "days": 30}
+_sup(L, {
+    "prereq": [_S(["Put 7 day cards in order on a line.", "Point to Monday. Move 1 card on."], ["Draw the 7 days in a circle. Draw an arrow from Monday to the next day."],
+                  "“After Monday comes Tuesday.”", {"k": "calendar", "month": "June", "start": "Tuesday", "days": 30}),
+               _S(["Put 12 month cards in a circle.", "Point to January. Move 1 card back."], ["Draw the months in a circle. The year goes round: December, January."],
+                  "“The year goes round: December comes before January.”", {"k": "calendar", "mode": "year"}),
+               _wk(2)],
+    "ido": [_wk(2), _chart("April"),
+            _S(["Make 4 trains of 7 cubes: 28 (4 weeks).", "Make a train of 31 (March). Line them up: 3 left over."], ["Draw March on a calendar. Ring 4 rows of 7. 3 days are left."],
+               "“4 weeks is 28 days. Most months are longer.”", _cmp("4 weeks", 28, "March", 31)["tools"][0], {"k": "calendar", "month": "March", "start": 0, "days": 31})],
+    "wedo": [_wk(3), _S(["Find the Mon column on the calendar.", "Put a counter on each Monday. Count the counters."], ["Shade the Mon column. Count down it: 7, 14, 21, 28."],
+                       "“Each column is 1 day of the week. Count down the column.”", {**JUNE_T, "highlight": [7, 14, 21, 28]}),
+             _cmp("2 weeks", 14, "14 days", 14),
+             _S(["Show February on a calendar: 28 days.", "Add 1 day: February 29. Count the year: 365 + 1."], ["Draw a bar of 365. Add 1 more day."], "“A leap year has 1 extra day: 366.”",
+                {"k": "calendar", "month": "February", "days": 29, "start": 0})],
+    "youdo": [_S(["Count 12 month cards."], ["Point to each month on the chart and count."], "“A year has 12 months.”", {"k": "calendar", "mode": "year"}),
+              _S(["Put the month cards in order. Point to June. Move 1 card on."], ["Draw the months in order. Arrow from June to the next month."], "“After June comes July.”", {"k": "calendar", "mode": "year"}),
+              _wk(4), _chart("April, May, June and July"),
+              _S(["Put a finger on 15.", "Slide straight up to the day name."], ["Draw a line from 15 up to the top row."], "“Each column is 1 day of the week.”", {**JUNE_T, "highlight": [15]}),
+              _chart("February (28, or 29 in a leap year)", {"k": "calendar", "month": "February", "days": 29, "start": 0}),
+              _cmp("5 weeks", 35, "30 days", 30), _cmp("4 weeks", 28, "January", 31)],
+    "exit": [_S(["Show a year of 12 months: count 365 days on a calendar list.", "A leap year: February 29 adds 1."], ["Draw a bar of 365 and 1 more."], "“365 days. 366 in a leap year.”", {"k": "calendar", "mode": "year"}),
+             _cmp("5 weeks", 35, "1 month (31)", 31)],
+})
+
+L["warm4_guides"] = [
+    gd(intro="We multiply by 10.", steps=["4 × 10 is 4 groups of 10.", "Count in 10s: 10, 20, 30, 40.", "Write 40."],
+       point="4 groups of 10 is 4 tens: 40.", ell="Frame: “4 tens is ___.”", tier2="Count 4 rods in 10s.",
+       watch="Writing 14. Response: “Count in 10s.”", tools=[{"k": "equalgroups", "groups": 4, "each": 10, "total": 40}],
+       support=_S(["Lay 4 rods.", "Count in 10s."], ["Draw 4 sticks. Count 10, 20, 30, 40."], "“4 tens is 40.”", {"k": "bundles", "tens": 4, "ones": 0})),
+    gd(intro="We read the clock.", steps=["The short hand is past 10: the hour is 10.", "The long hand is on 8: count in 5s, 40.", "Write 10:40."],
+       point="The long hand counts minutes in 5s, so on the 8 it shows 8 fives, 40 minutes.", ell="Frame: “It is ___ : ___.”", tier2="Count in 5s around the clock to the 8.",
+       watch="Writing 8:10. Response: “Short hand: hour. Long hand: minutes.”", tools=[{"k": "clock", "time": "10:40"}],
+       support=_S(["Set a clock to 10:00.", "Move the long hand to the 8, counting 5, 10 ... 40."], ["Draw the clock. Write 5, 10 ... 40 by the numbers 1 to 8."], "“The long hand on 8 is 40 minutes.”",
+                  {"k": "clock", "time": "10:40"})),
+    gd(intro="We subtract 31 from 72.", steps=["Ones: 2 − 1 = 1.", "Tens: 7 − 3 = 4.", "Write 41."],
+       point="Ones from ones and tens from tens, because they are different sizes.", ell="Frame: “72 take away 31 is ___.”", tier2="Build 72 with rods and cubes.",
+       watch="Writing 103 (added). Response: “Take away.”", tools=[{"k": "column", "op": "-", "a": 72, "b": 31}],
+       support=_S(["Build 72: 7 rods, 2 cubes.", "Take away 3 rods and 1 cube."], ["Draw 7 sticks and 2 dots. Cross out 3 sticks and 1 dot."], "“4 tens and 1 one: 41.”", {"k": "bundles", "tens": 7, "ones": 2})),
+    gd(intro="We find half of 8.", steps=["Share 8 into 2 equal groups.", "Count 1 group: 4.", "Write 4."],
+       point="Half means 2 equal parts; 4 and 4 make 8.", ell="Frame: “Half of 8 is ___.”", tier2="Share 8 counters into 2 cups.",
+       watch="Writing 16. Response: “Half: share into 2.”", tools=[{"k": "barmodel", "mode": "share", "total": 8, "groups": 2, "each": "?", "answer": 4}],
+       support=_S(["Share 8 counters into 2 cups.", "Count 1 cup."], ["Draw a bar of 8 split into 2 equal parts."], "“2 equal parts of 8 are 4 each.”", {"k": "counters", "n": 8, "rows": 4})),
+]

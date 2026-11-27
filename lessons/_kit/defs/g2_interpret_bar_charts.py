@@ -63,7 +63,7 @@ L = dict(
     ccss="2.MD.D.10",
     wrm="WRM Year 3 · Summer Block 5 · Step 3",
     prereq=[
-        dict(q=big("10, 20, 30, {B}"), a="40", slide="Count in 10s: 10, 20, 30, ___"),
+        dict(q="Count in 10s." + big("10, 20, 30, {B}"), a="40", slide="Count in 10s: 10, 20, 30, ___"),
         dict(q='<p class="big">50 − 30 =</p>', a="20", slide="50 − 30 = ___", calc=True),
         dict(q=f'Count the tally marks.{vis(tally(7))}{big("{B}")}', a="7", slide="Count the tally marks."),
     ],
@@ -75,31 +75,31 @@ L = dict(
         stem="The scale goes up in ___. This bar reaches ___.",
     ),
     ido=[
-        dict(prompt="How many children chose apple?", svg=C1(), work=fr("{B} children"), a="8 children"),
-        dict(prompt="How many more children chose apple than grapes?", svg=C1(), work=fr("{B} − {B} = {B}"), a="8 − 4 = 4 more"),
+        dict(prompt="Find how many children chose apple.", svg=C1(), work=fr("{B} children"), a="8 children"),
+        dict(prompt="Find how many more children chose apple than grapes.", svg=C1(), work=fr("{B} − {B} = {B}"), a="8 − 4 = 4 more"),
     ],
     wedo=[
-        dict(prompt="Which day had the most children?", svg=C2(), work=mc(["Mon", "Tue", "Wed"]), a="c) Wednesday (50)"),
-        dict(prompt="How many more children came on Wednesday than Tuesday?", svg=C2(), work=fr("{B} − {B} = {B}"), a="50 − 30 = 20 more"),
-        dict(prompt="The scale goes up in 2s. How many children chose running?", svg=C3(), work=fr("{B} children"), a="7 (halfway between 6 and 8)"),
+        dict(prompt="Circle the day with the most children.", svg=C2(), work=mc(["Mon", "Tue", "Wed"]), a="c) Wednesday (50)"),
+        dict(prompt="Find how many more children came on Wednesday than Tuesday.", svg=C2(), work=fr("{B} − {B} = {B}"), a="50 − 30 = 20 more"),
+        dict(prompt="The scale goes up in 2s. Find how many children chose running.", svg=C3(), work=fr("{B} children"), a="7 (halfway between 6 and 8)"),
     ],
     youdo=[
-        dict(stars=1, prompt="How many children have a dog?", svg=C4(), work=fr("{B} children"), a="7"),
-        dict(stars=1, prompt="Which pet has the fewest children?", svg=C4(), work=mc(["cat", "fish", "bird"]), a="c) bird (2)"),
-        dict(stars=1, prompt="How many more children have a cat than a fish?", svg=C4(), work=fr("{B} − {B} = {B}"), a="5 − 3 = 2 more"),
-        dict(stars=2, prompt="The scale goes up in 2s. How many books did Omar read?", svg=C5(), work=fr("{B} books"), a="9 (halfway between 8 and 10)"),
-        dict(stars=2, prompt="How many more books did Sara read than Mona?", svg=C5(), work=fr("{B} − {B} = {B}"), a="10 − 4 = 6 more"),
+        dict(stars=1, prompt="Find how many children have a dog.", svg=C4(), work=fr("{B} children"), a="7"),
+        dict(stars=1, prompt="Circle the pet with the fewest children.", svg=C4(), work=mc(["cat", "fish", "bird"]), a="c) bird (2)"),
+        dict(stars=1, prompt="Find how many more children have a cat than a fish.", svg=C4(), work=fr("{B} − {B} = {B}"), a="5 − 3 = 2 more"),
+        dict(stars=2, prompt="The scale goes up in 2s. Find how many books Omar read.", svg=C5(), work=fr("{B} books"), a="9 (halfway between 8 and 10)"),
+        dict(stars=2, prompt="Find how many more books Sara read than Mona.", svg=C5(), work=fr("{B} − {B} = {B}"), a="10 − 4 = 6 more"),
         dict(stars=2, wide=True, prompt="Use the chart. Circle True or False for each one.", svg=C5(),
-             work=tf_rows("Ali read 6 books.", "Mona read the most books.", "Sara read 2 more books than Omar."),
+             work=tf_rows("Ali read 6 books.", "Mona read the most books.", "Sara read 2 more than Omar."),
              a="True. False (Sara read the most). False (10 − 9 = 1 more)."),
-        dict(stars=3, prompt="Tiny says 25 children came on Tuesday. Is Tiny right? Explain.", svg=C2(), work=yes_no() + lines(1),
+        dict(stars=3, prompt="Tiny says 25 children came on Tuesday. Is Tiny right? Circle Yes or No. Explain.", svg=C2(), work=yes_no() + lines(1),
              a="No. The scale goes up in 10s. The Tuesday bar reaches 30."),
-        dict(stars=3, work=True, multistep=True, svg=C1(), prompt="How many children are in the class? Use the fruit chart.",
+        dict(stars=3, work=True, multistep=True, svg=C1(), prompt="Use the fruit chart. Find how many children are in the class.",
              a="8 + 6 + 4 + 3 = 21 children"),
     ],
     exit=[
-        dict(wide=True, prompt="How many points did Ali get?", svg=C6(), work=fr("{B} points"), a="45 (halfway between 40 and 50)"),
-        dict(wide=True, prompt="How many more points did Sam get than Teddy?", svg=C6(), work=fr("{B} − {B} = {B}"), a="70 − 40 = 30 more"),
+        dict(wide=True, prompt="Find how many points Ali got.", svg=C6(), work=fr("{B} points"), a="45 (halfway between 40 and 50)"),
+        dict(wide=True, prompt="Find how many more points Sam got than Teddy.", svg=C6(), work=fr("{B} − {B} = {B}"), a="70 − 40 = 30 more"),
     ],
 )
 L["student_intro"] = "In this lesson we will read bar charts. We check the scale first. Then we answer questions."
@@ -200,3 +200,76 @@ attach(L, {
 })
 big_boxes(L)
 finish(L)
+
+# ---------- 26 Nov: visual / concrete support card on every problem; warm-up guides (def-only) ----------
+from lessons import _gd as _G26  # noqa: E402
+
+
+def _S(c, v, s, t):
+    return _G26(support=dict(concrete=c, visual=v, say=s, tools=t))
+
+
+def _add_support(L, cards):
+    for k, lst in cards.items():
+        assert len(lst) == len(L[k]), (L["id"], k, len(lst), len(L[k]))
+        for p, c in zip(L[k], lst):
+            p["guide"] = p.get("guide", "") + c
+
+
+def BC(F, step, mx, title, axis):
+    return {"k": "barchart", "cats": F[0], "vals": F[1], "step": step, "max": mx, "title": title, "axis": axis}
+
+
+B1, B2 = BC(F1, 1, 10, "Our favorite fruit", "children"), BC(F2, 10, 60, "After-school club", "children")
+B3 = {"k": "barchart", "cats": F3[0], "vals": F3[1], "step": 2, "max": 10, "title": "Our favorite sport", "xlabel": "children"}
+B4, B5, B6 = BC(F4, 1, 8, "Our pets", "children"), BC(F5, 2, 12, "Books we read", "books"), BC(F6, 10, 80, "Points in a game", "points")
+CMP = lambda a, va, b, vb, u: {"k": "barmodel", "mode": "compare", "bars": [{"label": a, "value": va}, {"label": b, "value": vb}], "diff": "?", "unit": u}
+READ = lambda B, name, v, step: _S([f"Build the {name} bar with cubes: 1 cube for each {'1' if step == 1 else str(step)}.", "Lay a ruler across from the top of the bar.", f"Read the scale: {v}."],
+                                   [f"Draw a line from the top of the {name} bar to the scale.", f"Count up the scale in {step}s to the line: {v}."],
+                                   "“Read the scale first. Then go across.”", [B, NL(0, max(10, v + step), step)])
+MORE = lambda B, a, va, b, vb, u: _S([f"Build 2 cube towers: {va} and {vb}.", "Stand them side by side.", f"Count the extra cubes on the taller tower: {va - vb}."],
+                                     [f"Draw 2 bars: {va} and {vb}.", f"Mark the gap: {va} − {vb} = {va - vb}."], "“How many more: find the difference.”", [B, CMP(a, va, b, vb, u)])
+_add_support(L, {
+    "prereq": [
+        _S(["Lay out ten rods one at a time.", "Count in 10s: 10, 20, 30, 40."], ["Draw jumps of 10 on a number line.", "Write the next number: 40."], "“We count in 10s.”", [NL(0, 60, 10)]),
+        _S(["Take 5 ten rods. Take 3 away.", "Count what is left: 2 rods, 20."], ["Draw 5 tens. Cross out 3.", "2 tens left: 20."], "“5 tens take away 3 tens is 2 tens.”", [{"k": "bundles", "tens": 5, "ones": 0}]),
+        _S(["Put out 7 sticks in a gate of 5 and 2.", "Count the gate: 5, then 6, 7."], ["Draw 1 gate and 2 marks.", "Count in 5s, then on."], "“A gate is 5.”", [{"k": "tally", "n": 7}]),
+    ],
+    "ido": [READ(B1, "apple", 8, 1), MORE(B1, "apple", 8, "grapes", 4, "children")],
+    "wedo": [
+        _S(["Build 4 cube towers: 4, 3, 5 and 4 cubes (1 cube for 10).", "Find the tallest tower."], ["Point to each bar.", "Ring the tallest bar: Wednesday."], "“The most is the tallest bar.”", [B2]),
+        MORE(B2, "Wednesday", 50, "Tuesday", 30, "children"),
+        READ(B3, "running", 7, 2),
+    ],
+    "youdo": [READ(B4, "dog", 7, 1),
+              _S(["Build cube towers: 5, 7, 3, 2.", "Find the shortest tower: bird."], ["Point to each bar.", "Ring the shortest bar."], "“The fewest is the shortest bar.”", [B4]),
+              MORE(B4, "cat", 5, "fish", 3, "children"), READ(B5, "Omar", 9, 2), MORE(B5, "Sara", 10, "Mona", 4, "books"),
+              _S(["Build cube towers: 6, 10, 9, 4.", "Check each sentence with the towers."], ["Write the number on top of each bar.", "Check each sentence: 6? most? 10 − 9?"],
+                 "“Check each sentence on the chart.”", [B5]),
+              _S(["Count up the scale with a finger: 10, 20, 30.", "Stop at the top of the Tuesday bar: 30."], ["Write 10, 20, 30 ... next to each mark.", "The Tuesday bar meets 30, not 25."],
+                 "“Each mark is 10.”", [B2, NL(0, 60, 10)]),
+              _S(["Build cube towers: 8, 6, 4, 3.", "Join them into one tower.", "Count: 21."], ["Write each bar's number.", "Add 2 at a time: 8 + 6 = 14, 14 + 4 = 18, 18 + 3 = 21."],
+                 "“Read every bar. Then add.”", [B1, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [8, 6, 4, 3], "unit": "children", "answer": 21}])],
+    "exit": [READ(B6, "Ali", 45, 10), MORE(B6, "Sam", 70, "Teddy", 40, "points")],
+})
+
+L["warm4_guides"] = [
+    _G26(intro="In this box we multiply 5 by 3.", steps=["Count in 5s 3 times.", "5, 10, 15.", "Write 15."], point="5 × 3 is 5 groups of 3, the same total as 3 groups of 5: 15.",
+         ell="Frame: “5 × 3 = 15.”", tier2="3 hands of 5 fingers.", watch="Writing 8 (added). Response: “× means groups of.”", tools=[{"k": "equalgroups", "groups": 3, "each": 5}],
+         support=dict(concrete=["Make 3 towers of 5 cubes.", "Count in 5s: 15."], visual=["Draw 3 jumps of 5.", "Read the end: 15."], say="“3 groups of 5 is 15.”",
+                      tools=[{"k": "array", "rows": 3, "cols": 5, "showTotal": True}])),
+    _G26(intro="In this box we count tally marks.", steps=["Count the gate: 5.", "Count on: 6, 7, 8.", "Write 8."], point="A gate is 5 marks, so we count it as 5 and count on.",
+         ell="Frame: “There are 8 tally marks.”", tier2="Touch each mark.", watch="Counting the gate line as 6. Response: “The line across makes 5.”", tools=[{"k": "tally", "n": 8}],
+         support=dict(concrete=["Lay out 8 sticks: 4 and 1 across, then 3.", "Count 5, then 6, 7, 8."], visual=["Draw 1 gate and 3 marks.", "Count in 5s, then on."], say="“A gate is 5.”",
+                      tools=[{"k": "tally", "n": 8, "hide": True}])),
+    _G26(intro="In this box we subtract 24 from 60.", steps=["Take away 20: 40.", "Take away 4: 36.", "Write 36."], point="Take 24 in parts: 2 tens, then 4 ones.",
+         ell="Frame: “60 take away 24 is 36.”", tier2="6 ten rods: swap 1 for 10 cubes.", watch="Writing 44 (0 − 4 as 4). Response: “Exchange a ten.”",
+         tools=[NL(30, 60, 2)],
+         support=dict(concrete=["Make 60 with 6 rods.", "Swap 1 rod for 10 cubes.", "Take away 2 rods and 4 cubes: 36."], visual=["Draw a number line.", "Jump back 20, then 4."],
+                      say="“Take 24 away in 2 jumps.”", tools=[{"k": "numberline", "from": 30, "to": 60, "step": 2, "labels": "all", "jumps": [[60, 40, "−20"], [40, 36, "−4"]]}])),
+    _G26(intro="In this box we add 45 and 38.", steps=["Add the tens: 45 + 30 = 75.", "Add 5 to make 80.", "Add 3 more: 83."], point="We add the tens first, then make the next ten with the ones.",
+         ell="Frame: “45 and 38 make 83.”", tier2="Base 10: exchange 10 ones for 1 ten.", watch="Writing 73 (no exchange). Response: “13 ones is 1 ten and 3.”",
+         tools=[{"k": "column", "op": "+", "a": 45, "b": 38}],
+         support=dict(concrete=["Make 45 and 38 with base 10.", "Join the cubes: 13. Swap 10 cubes for 1 rod.", "Count: 83."], visual=["Draw a number line from 45.", "Jump 30, then 5, then 3."],
+                      say="“Tens first. Then make the next ten.”", tools=[{"k": "numberline", "from": 40, "to": 90, "step": 5, "labels": "all", "jumps": [[45, 75, "+30"], [75, 80, "+5"], [80, 83, "+3"]]}])),
+]

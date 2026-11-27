@@ -67,7 +67,7 @@ L = dict(
         dict(stars=3, prompt="Tiny says 3/8 + 3/8 = 1. True or false? Explain why.", svg=vstack(SB(8, [3]), xeq([(3, 8), "+", (None, None), "=", "1"], fs=36, write=True), gap=14), work=TF, a="False. 3/8 + 5/8 = 1 (3 + 5 = 8)."),
     ],
     exit=[
-        dict(wide=True, prompt="Complete.", svg=xeq([(3, 7), "+", (None, None), "=", "1"], fs=44, write=True), work="", a="4/7"),
+        dict(wide=True, prompt="Complete.", svg=xeq([(5, 9), "+", (None, None), "=", "1"], fs=44, write=True), work="", a="4/9"),
         dict(wide=True, prompt="True or false? When the numerator and the denominator are the same, the fraction is 1.", svg="", work=TF, a="True: all the equal parts are 1 whole."),
     ],
 )
@@ -102,7 +102,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Use halves and thirds first; pair each with a whole-number bond (2 and 3 make 5).</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction bars on the tables. The class problem (★★★) has grid paper to work on.</p>
 <h4>Skip if overloaded</h4><p>Protect: 1 whole = n/n, split into two parts, find the missing part. Leave three parts and the class problem until two parts are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3/7 + 4/7 = 1. Shows: finds the missing part to 1.</li><li>True: n/n = 1. Shows: knows every equal part is the whole.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>5/9 + 4/9 = 1. Shows: finds the missing part to 1.</li><li>True: n/n = 1. Shows: knows every equal part is the whole.</li></ul>
 <h4>Show call</h4><p>Show a bar of 7 with 3 shaded. “What fraction is shaded? What fraction is not shaded? How do you know they make 1?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The whole is divided into ___ equal parts.” “I have ___ fifths, so I need ___ more fifths to make a whole.”</p><h4>Support</h4><p>Fraction bars, paper strips, part-whole mats.</p>""",
@@ -199,11 +199,104 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 
 for p, g in zip(L["exit"], [
-    _gd(intro="In this problem we find the missing part to 1.", steps=["3 sevenths.", "3 and 4 make 7.", "Write 4 over 7."], tools=[FBT(7, 3)],
+    _gd(intro="In this problem we find the missing part to 1.", steps=["5 ninths.", "5 and 4 make 9.", "Write 4 over 9."], tools=[FBT(9, 5)],
         point="Find the missing part to 1.", ell="Read the task aloud once.", tier2="No adult prompting.",
-        watch="Writing 3/7 or 4/14. Note it for tomorrow.", reveals="Finds the missing part to 1."),
+        watch="Writing 5/9 or 4/18. Note it for tomorrow.", reveals="Finds the missing part to 1."),
     _gd(intro="In this problem we check a rule about 1 whole.", steps=["Numerator = denominator.", "Every equal part is shaded.", "Circle True."], tools=[FBT(5, 5)],
         point="n over n = 1.", ell="Read the task aloud once.", tier2="No adult prompting.",
         watch="Circling False. Note who for tomorrow.", reveals="Knows n over n is 1 whole."),
 ]): p["guide"] = g
 finish(L)
+
+
+# ---------------------------------------------------------------- 26 Nov: support cards, warm-up guides (def-only)
+from lessons import _gd as _gd_s
+
+
+class _Gs(str):
+    pass
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _G(**kw):
+    g = _Gs(_gd_s(**kw)); g.kw = kw
+    return g
+
+
+def _add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide")
+            kw = dict(getattr(g, "kw", None) or {})
+            if kw:
+                kw["support"] = s
+                p["guide"] = _G(**kw)
+            else:                                   # an older note string: add the card after it
+                assert g, (L["id"], sec, "no guide")
+                p["guide"] = str(g) + _gd_s(support=s)
+
+
+_W = {3: "thirds", 4: "quarters", 5: "fifths", 6: "sixths", 7: "sevenths", 8: "eighths", 9: "ninths", 10: "tenths"}
+
+
+def _miss(d, have, extra=None):
+    """support card: have/d + ? = 1."""
+    w = _W[d]
+    return _S([f"Take a strip of {d} equal parts: that is 1 whole.", f"Cover {have} parts with cubes.", f"Count the parts not covered: {d - have}."],
+              [f"Draw a bar of {d} parts. Shade {have}.", f"The empty parts are {d - have} {w}.", f"{have} + {d - have} = {d}: 1 whole."],
+              f"“{d} {w} make 1 whole. I have {have}, so I need {d - have} more.”", [FBT(d, have), PWT("1", [f"{have}/{d}", "?"])], extra)
+
+
+L["warm4_guides"] = [
+    _G(intro="In this box we multiply 5 by 4.", steps=["4 groups of 5.", "Count in 5s: 5, 10, 15, 20.", "Write 20."],
+       point="5 × 4 is 4 groups of 5, so we count in 5s 4 times.", ell="Frame: “4 groups of 5 is ___.”", tier2="Counters on 4 plates.",
+       watch="Writing 9 (adds). Response: “× means groups of.”", tools=[{"k": "array", "rows": 4, "cols": 5}],
+       support=_S(["Put 5 counters on each of 4 plates.", "Count in 5s: 20."], ["Draw 4 rows of 5 dots.", "Count each row."], "“4 groups of 5 is 20.”",
+                  [{"k": "equalgroups", "groups": 4, "each": 5, "total": 20}])),
+    _G(intro="In this box we count the money.", steps=["Start with 50 dh.", "Count on 25: 75.", "Count on 5: 80."],
+       point="We start with the biggest coin and count on.", ell="Frame: “There are ___ dirhams.”", tier2="Coin circles.",
+       watch="Writing 3. Response: “Count the dirhams.”", tools=[{"k": "coins", "coins": [50, 25, 5]}],
+       support=_S(["Lay 50 dh, 25 dh and 5 dh coins.", "Count on: 50, 75, 80."], ["Draw a line 50 to 80.", "Jump +25, then +5."], "“Count the dirhams on each coin.”",
+                  [{"k": "coins", "coins": [50, 25, 5]}])),
+    _G(intro="In this box we write 6 hundreds, 0 tens, 4 ones.", steps=["Hundreds: 6.", "Tens: 0.", "Ones: 4. Write 604."],
+       point="0 holds the tens place so the 6 stays in the hundreds.", ell="Frame: “6 hundreds, 0 tens, 4 ones is ___.”", tier2="Place value chart.",
+       watch="Writing 64. Response: “Hold the tens place with 0.”", tools=[{"k": "pvchart", "digits": 604}],
+       support=_S(["Put 6 flats and 4 cubes on a chart.", "The tens column is empty: 0."], ["Draw H | T | O. Write 6, 0, 4."], "“0 tens: the 0 holds the place.”",
+                  [{"k": "pvchart", "digits": 604}])),
+    _G(intro="In this box we compare 1 third and 1 fifth.", steps=["Look at 2 bars the same size.", "1 third is 1 of 3 parts. 1 fifth is 1 of 5 parts.", "Thirds are bigger: circle 1 third."],
+       point="The whole is cut into fewer parts for thirds, so each third is bigger than a fifth.", ell="Frame: “1 third is greater than 1 fifth.”",
+       tier2="2 paper strips folded into 3 and 5.", watch="Circling 1 fifth (5 is bigger). Response: “More parts means smaller parts.”",
+       tools=[{"k": "fractionlines", "dens": [3, 5]}],
+       support=_S(["Fold one strip into 3 and one into 5.", "Lay 1 third next to 1 fifth.", "The third is longer."], ["Draw 2 bars the same length: 3 parts and 5 parts.", "Shade 1 part of each. Compare."],
+                  "“Fewer parts, bigger parts.”", [FBT(3, 1), FBT(5, 1)])),
+]
+
+_add_support(L, {
+    "prereq": [_S(["Take 10 cubes.", "Move 6 to one side.", "Count the rest: 4."], ["Draw a bar of 10 split into 6 and ?.", "Count on from 6 to 10."], "“6 and 4 make 10.”", [PWT(10, [6, "?"])]),
+               _S(["Take a strip of 5 parts. Cover 2.", "All parts: 5 (bottom). Covered: 2 (top)."], ["Count all the parts. Write 5 on the bottom.", "Count the shaded. Write 2 on top."],
+                  "“The bottom number is all the equal parts.”", [FBT(5, 2)]),
+               _S(["Put a cube on each part of the bar.", "Count the cubes: 8."], ["Touch each space, not the lines.", "Count to 8."], "“Count the parts, not the lines.”", [FBT(8, 0)])],
+    "ido": [_S(["Take a strip of 4 parts.", "Cover all 4.", "The whole strip is covered: 1 whole."], ["Draw a bar of 4. Shade all 4.", "Write 4 over 4 = 1."],
+               "“All the parts: the whole.”", [FBT(4, 4)]),
+            _miss(3, 1), _miss(7, 3, "Act it out: 7 dates (cubes) in a bag; Mo takes 3, Dora has the rest.")],
+    "wedo": [_miss(5, 2), _miss(8, 5),
+             _S(["Take a strip of 6 parts.", "Cover all 6: the whole strip.", "6 sixths is 1 whole: True."], ["Draw a bar of 6. Shade all 6."], "“Every part shaded is 1 whole.”", [FBT(6, 6)]),
+             _S(["Take a strip of 4 parts and 2 colors of cubes.", "Make 1 + 3, then 2 + 2, then 3 + 1."], ["Draw 3 bars of 4.", "Shade 1, 2, then 3 parts. Write each pair."],
+                "“The numerators always make 4.”", [FBT(4, 1), FBT(4, 2), FBT(4, 3)])],
+    "youdo": [_miss(6, 4), _miss(9, 3), _miss(10, 7), _miss(7, 2),
+              _S(["Make strips for 5 fifths, 1 fifth, 8 eighths, 3 quarters.", "Which strips are fully covered? 5 fifths and 8 eighths."], ["Draw a bar for each. Shade the numerator.", "Ring the bars that are full."],
+                 "“Numerator = denominator: the whole bar.”", [FBT(5, 5), FBT(5, 1), FBT(8, 8), FBT(4, 3)]),
+              _miss(6, 3, "Cover 1 part in one color and 2 parts in another: 3 parts are left."),
+              _S(["Line up 28 cubes: the whole class.", "Color 12 for milk and 9 for water: 21.", "Count the rest: 7 juice."], ["Draw a bar of 28 squares on the grid.", "Shade 12, then 9. Count the empty: 7."],
+                 "“The whole class is 28 twenty-eighths.”", [{"k": "barmodel", "mode": "partwhole", "whole": 28, "parts": [12, 9, "?"]}]),
+              _miss(8, 3, "Then cover 3 more: the strip is not full, so 3 eighths + 3 eighths is not 1.")],
+    "exit": [_miss(9, 5),
+             _S(["Take strips of 3, 5 and 8 parts.", "Cover all the parts of each: always the whole strip."], ["Draw 3 bars. Shade every part.", "Each one is 1 whole."], "“n out of n parts is 1 whole.”",
+                [FBT(5, 5), FBT(8, 8)])],
+})

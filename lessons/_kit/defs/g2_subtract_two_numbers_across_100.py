@@ -28,55 +28,55 @@ L = dict(
         stem="I can’t take ___ tens from ___ tens, so I exchange 1 hundred for 10 tens.",
     ),
     ido=[
-        dict(prompt="Work out 326 − 134. Make only 326.", svg=side(pvc([(2, 12, 6)], ghost={0: (1, 0, 0)}, ring=[(0, 1)]), colm("326", "134", "−", exch={0: "2"}, gets={1})),
+        dict(prompt="Find 326 − 134. Make only 326.", svg=side(pvc([(2, 12, 6)], ghost={0: (1, 0, 0)}, ring=[(0, 1)]), colm("326", "134", "−", exch={0: "2"}, gets={1})),
              work=eqn("326 − 134 = {B}"),
              a="Ones: 6 − 4 = 2 · Tens: 2 − 3, exchange: 12 − 3 = 9 · Hundreds: 2 − 1 = 1 · 192",
              notes="SAY: 'Ones first. 6 − 4 = 2.' 'Tens: 2 tens − 3 tens? Not enough.' DO: swap 1 hundred counter for 10 tens. 'Now 2 hundreds and 12 tens. Still 326.' Cross out 3, write 2 above, small 1 by the tens. '12 − 3 = 9. 2 − 1 = 1. 192.' ASK: 'Which column needed the exchange?'"),
-        dict(prompt="One exchange or two exchanges?", svg=side(colm("537", "252", "−"), colm("531", "252", "−"), gap=60),
+        dict(prompt="Circle 1 exchange or 2 exchanges for each.", svg=side(colm("537", "252", "−"), colm("531", "252", "−"), gap=60),
              work=frame("537 − 252: " + pick("1 exchange", "2 exchanges")) + frame("531 − 252: " + pick("1 exchange", "2 exchanges")),
              a="537 − 252 = 285 (1 exchange, in the tens) · 531 − 252 = 279 (2 exchanges: a ten, then a hundred)",
              notes="SAY: '537 − 252. Ones: 7 − 2 = 5. Tens: 3 − 5, exchange a hundred: 13 − 5 = 8. Hundreds: 4 − 2 = 2. 285.' Then: '531 − 252. Ones: 1 − 2, exchange a ten. 11 − 2 = 9. Tens: now 2 − 5, exchange a hundred. 12 − 5 = 7. 4 − 2 = 2. 279.' ASK: 'Why did the second one need two?'"),
-        dict(prompt="Tiny says 627 − 354 = 373. Is Tiny right?", svg=colm("627", "354", "−", ans="373"),
+        dict(prompt="Tiny says 627 − 354 = 373. Is Tiny right? Circle Yes or No.", svg=colm("627", "354", "−", ans="373"),
              work=frame(pick("Yes", "No")) + eqn("627 − 354 = {B}"),
              a="No. Tiny exchanged a hundred but did not cross out the 6. 627 − 354 = 273",
              notes="SAY: 'Ones: 7 − 4 = 3. Tens: 2 − 5, exchange: 12 − 5 = 7. Hundreds: Tiny did 6 − 3 = 3. But 1 hundred was exchanged.' Fix: 5 − 3 = 2. 273. ASK: 'What must you do to the hundreds digit after an exchange?'"),
     ],
     wedo=[
-        dict(prompt="Use place value counters. Work out 444 − 262.", svg=side(pvc([(4, 4, 4)], write=True), colm("444", "262", "−")),
+        dict(prompt="Use place value counters. Find 444 − 262.", svg=side(pvc([(4, 4, 4)], write=True), colm("444", "262", "−")),
              work=eqn("444 − 262 = {B}"), a="4 − 2 = 2 · 4 − 6: exchange, 14 − 6 = 8 · 3 − 2 = 1 · 182",
              notes="Partners: A says 'enough' or 'not enough' for each column, B moves the counters. Exchange 1 hundred for 10 tens: 3 hundreds 14 tens. 14 − 6 = 8, 3 − 2 = 1: 182. Both say the stem."),
-        dict(prompt="Sort the calculations. Which exchanges do they need?",
+        dict(prompt="Sort the calculations by the exchanges they need.",
              svg=sorter(["563 − 213", "480 − 112", "628 − 377", "752 − 168"], heads=("No exchange", "Exchange a 10", "Exchange a 100", "Both"), tw=520, lw=200),
              work="", a="No exchange: 563 − 213 · Exchange a 10: 480 − 112 · Exchange a 100: 628 − 377 · Both: 752 − 168",
              notes="SAY: 'Check the ones, then the tens.' 480 − 112: 0 − 2, ten. 628 − 377: 2 − 7 in the tens, hundred. 752 − 168: 2 − 8 and then 4 − 6: both. ASK: 'After the ones exchange in 752 − 168, how many tens are left?' (4)."),
-        dict(prompt="Work out 834 − 157. How many exchanges?", svg=colm("834", "157", "−"),
+        dict(prompt="Find 834 − 157. Count the exchanges.", svg=colm("834", "157", "−"),
              work=eqn("834 − 157 = {B}"), a="4 − 7: exchange, 14 − 7 = 7 · 2 − 5: exchange, 12 − 5 = 7 · 7 − 1 = 6 · 677 (2 exchanges)",
              notes="SAY: 'Ones: 4 − 7, not enough. Exchange a ten: 2 tens, 14 ones. 14 − 7 = 7.' 'Tens: 2 − 5, not enough. Exchange a hundred: 7 hundreds, 12 tens. 12 − 5 = 7.' '7 − 1 = 6. 677.' Watch the tens digit: it changes twice (3 → 2 → 12)."),
-        dict(prompt="Hamad has 528 stickers. Hamad has 163 more than Ali. How many stickers does Ali have?",
+        dict(prompt="Hamad has 528 stickers. Hamad has 163 more than Ali. Find how many stickers Ali has.",
              svg=side(cmp("Ali", "?", "Hamad", 528, diff=163, wa=365, wb=528, W=300, lw=86), colm("528", "163", "−")),
              work=eqn("528 − 163 = {B}"), a="Ali has 365 stickers",
              notes="ASK: 'Who has more?' (Hamad). 'Ali has 163 fewer, so subtract.' 8 − 3 = 5. 2 − 6: exchange a hundred, 12 − 6 = 6. 4 − 1 = 3. 365."),
     ],
     youdo=[
         dict(stars=1, prompt="Complete the column subtraction.", svg=colm("514", "241", "−"), work="", a="4 − 1 = 3 · 11 − 4 = 7 · 4 − 2 = 2 · 273"),
-        dict(stars=1, prompt="Use the place value chart. Work out 745 − 372.", svg=side(pvc([(7, 4, 5)], write=True), colm("745", "372", "−")),
+        dict(stars=1, prompt="Use the place value chart. Find 745 − 372.", svg=side(pvc([(7, 4, 5)], write=True), colm("745", "372", "−")),
              work=eqn("745 − 372 = {B}"), a="6 hundreds 14 tens · 373"),
-        dict(stars=1, prompt="Work out.", work=eqn("836 − 396 = {B}"), a="440"),
-        dict(stars=2, prompt="A library has 723 books. 157 books are taken out. How many books are left?",
+        dict(stars=1, prompt="Find the difference.", work=eqn("836 − 396 = {B}"), a="440"),
+        dict(stars=2, prompt="A library has 723 books. 157 books are taken out. Find how many books are left.",
              work=eqn("723 − 157 = {B} books"), a="566 books (2 exchanges)"),
-        dict(stars=2, prompt="Sort the calculations. Which exchanges do they need?",
+        dict(stars=2, prompt="Sort the calculations by the exchanges they need.",
              svg=sorter(["452 − 124", "672 − 301", "835 − 261", "532 − 247"], heads=("No exchange", "Exchange a 10", "Exchange a 100", "Both"), tw=520, lw=200),
              work="", a="No exchange: 672 − 301 · Exchange a 10: 452 − 124 · Exchange a 100: 835 − 261 · Both: 532 − 247"),
-        dict(stars=2, prompt="Dana says 315 − 221 is more than 100. Is Dana right?",
+        dict(stars=2, prompt="Dana says 315 − 221 is more than 100. Is Dana right? Circle Yes or No.",
              work=frame(pick("Yes", "No")) + eqn("315 − 221 = {B}"), a="No. 315 − 221 = 94 (0 hundreds)"),
-        dict(stars=3, prompt="What are the missing digits?", svg=colm("5?6", "?83", "−", ans="263"), work="",
+        dict(stars=3, prompt="Find the missing digits.", svg=colm("5?6", "?83", "−", ans="263"), work="",
              a="546 − 283 = 263 (4 and 2)"),
-        dict(stars=3, prompt="A shop has 852 dates. It sells 167 in the morning and 245 in the afternoon. How many dates are left?",
+        dict(stars=3, prompt="A shop has 852 dates. It sells 167 in the morning and 245 in the afternoon. Find how many dates are left.",
              work=eqn("Morning: 852 − 167 = {B}") + eqn("Afternoon: {B} − 245 = {B}"), a="852 − 167 = 685 · 685 − 245 = 440 dates left"),
     ],
     exit=[
-        dict(wide=True, prompt="Work out 418 − 153. Show the exchange.", work=eqn("418 − 153 = {B}"), a="8 − 3 = 5 · 11 − 5 = 6 · 3 − 1 = 2 · 265"),
-        dict(wide=True, prompt="How many exchanges does 621 − 245 need? Work it out.",
+        dict(wide=True, prompt="Find 418 − 153. Show the exchange.", work=eqn("418 − 153 = {B}"), a="8 − 3 = 5 · 11 − 5 = 6 · 3 − 1 = 2 · 265"),
+        dict(wide=True, prompt="Circle how many exchanges 621 − 245 needs. Then find the answer.",
              work=choices(["0", "1", "2"]) + eqn("621 − 245 = {B}"), a="2 exchanges · 376"),
     ],
 )
@@ -236,7 +236,7 @@ for p, g in zip(L["exit"], [
 from defs._yb19 import upgrade, E, col, pvx, calc, Wm, wq, big  # noqa: E402
 
 WARM4 = [
-    calc("140 − 60 =", "80", "Subtraction", "fluency"),
+    calc("90 − 40 =", "50", "Subtraction", "fluency"),
     Wm(big("10 × 6 = {B}"), "60", "10 × 6 = ___", "Multiplication", "last week"),
     Wm(big("50 dh − 20 dh = {B} dh"), "30 dh", "50 dh − 20 dh = ___ dh", "Money", "last month"),
     Wm(big("A cube has {B} faces."), "6", "A cube has ___ faces.", "Shape", "last term"),
@@ -247,15 +247,87 @@ upgrade(L, {
                E("In this problem we subtract with an exchange in the tens.", col("-", 451, 325))],
     "ido": [E("In this problem we exchange 1 hundred for 10 tens.", pvx(326), col("-", 326, 134)), E("In this problem we count the exchanges.", col("-", 537, 252), col("-", 531, 252)),
             E("In this problem we check Tiny's answer.", col("-", 627, 354))],
-    "wedo": [E("In this problem we subtract with counters.", pvx(444), col("-", 444, 262)), E("In this problem we sort by the exchanges.", pvx(642)),
+    "wedo": [E("In this problem we subtract with counters.", pvx(444), col("-", 444, 262)), E("In this problem we sort by the exchanges.", col("-", 752, 168), col("-", 480, 112)),
              E("In this problem we make 2 exchanges.", col("-", 834, 157)), E("In this problem we find Ali's stickers.", col("-", 528, 163))],
     "youdo": [E("In this problem we complete a column subtraction.", col("-", 514, 241)), E("In this problem we use a chart, then columns.", pvx(745), col("-", 745, 372)),
               E("In this problem we subtract on grid paper.", col("-", 836, 396)), E("In this problem books are taken out.", col("-", 723, 157)),
-              E("In this problem we sort by the exchanges.", pvx(500)), E("In this problem we check Dana's idea.", col("-", 315, 221)),
+              E("In this problem we sort by the exchanges.", col("-", 532, 247), col("-", 835, 261)), E("In this problem we check Dana's idea.", col("-", 315, 221)),
               E("In this problem we find missing digits.", col("-", 546, 283)), E("In this problem we subtract 2 times.", col("-", 852, 167), col("-", 685, 245))],
     "exit": [E("In this problem we show the exchange.", col("-", 418, 153)), E("In this problem we count the exchanges.", col("-", 621, 245))],
 }, WARM4, "In this lesson we will subtract two 3-digit numbers. When we cannot take away the tens, we exchange 1 hundred for 10 tens.",
-   "Count back in 10s for 140 − 60; use 6 rods; take away 10 dh coins; turn a cube and count the faces.")
+   "Count back in 10s for 90 − 40; use 6 rods; take away 10 dh coins; turn a cube and count the faces.")
 for _sec in ("ido", "wedo"):
     for _p in L[_sec]: _p.setdefault("multistep", False)
-L["wedo"].append(L["ido"].pop(2))   # the Tiny check becomes the last We Do (2 modeled I Do keep the sheet in its cap)
+
+# ---------- 26 Nov: visual / concrete support card on every problem; warm-up guides (def-only) ----------
+from lessons import _gd as _G26  # noqa: E402
+
+
+def _S(c, v, s, t):
+    return _G26(support=dict(concrete=c, visual=v, say=s, tools=t))
+
+
+def _add_support(L, cards):
+    for k, lst in cards.items():
+        assert len(lst) == len(L[k]), (L["id"], k, len(lst), len(L[k]))
+        for p, c in zip(L[k], lst):
+            p["guide"] = p.get("guide", "") + c
+
+
+def SUB(a, b):
+    """counters for a only; exchange where a column has too few; then the column method."""
+    A, B = str(a), str(b).rjust(3, "0")
+    steps = [f"Make {a} with place value counters (only {a}).", "Ones, then tens: not enough? Exchange 1 from the next column for 10.",
+             f"Take away {b}. Count what is left: {a - b}."]
+    return _S(steps, [f"Draw {a} as counters in a place value chart.", "Cross out what you take away. Show each exchange with a ring of 10.", f"Write it in columns: {a} − {b} = {a - b}."],
+              "“Not enough tens? Exchange 1 hundred for 10 tens. The number is the same.”", [pvx(a), col("-", a, b)])
+
+
+SORT = lambda pairs: _S(["Make the first number with counters.", "Check the ones: enough? Check the tens: enough?", "Put the card in its row."],
+                        ["Cover all but the ones column. Then all but the tens.", "Write a tick (enough) or an E (exchange) above each column."],
+                        "“Check the ones, then the tens.”", [col("-", a, b) for a, b in pairs])
+_add_support(L, {
+    "prereq": [
+        _S(["Lay out 13 ten rods.", "Take away 5 rods.", "Count: 8 tens."], ["Draw 13 lines. Cross out 5.", "8 lines left: 8 tens."], "“13 tens take away 5 tens is 8 tens.”", [{"k": "bundles", "tens": 13, "ones": 0}]),
+        _S(["Make 537 with counters.", "Swap 1 hundred for 10 tens: 4 hundreds, 13 tens, 7 ones."], ["Draw a part-whole model: 400, 130, 7.", "Check: 400 + 130 + 7 = 537."],
+           "“1 hundred can be 10 tens.”", [pvx(537)]),
+        SUB(451, 325),
+    ],
+    "ido": [SUB(326, 134),
+            _S(["Make 537. Take 252: 1 exchange (tens).", "Make 531. Take 252: ones exchange, then tens exchange."], ["Write both in columns.", "Mark each exchange with a small 1."],
+               "“Check every column. 531 needs 2 exchanges.”", [col("-", 537, 252), col("-", 531, 252)]), SUB(627, 354)],
+    "wedo": [SUB(444, 262), SORT([(563, 213), (480, 112), (628, 377), (752, 168)]), SUB(834, 157),
+             _S(["Build 2 cube towers: Hamad 528 (5 flats, 2 rods, 8 cubes) and Ali shorter.", "Ali has 163 fewer: take 163 from 528."],
+                ["Draw 2 bars: Hamad 528, Ali shorter by 163.", "528 − 163 = 365."], "“Hamad has more. Ali has 163 fewer: subtract.”",
+                [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Hamad", "value": 528}, {"label": "Ali", "value": "?"}], "diff": 163, "answer": 365}, col("-", 528, 163)])],
+    "youdo": [SUB(514, 241), SUB(745, 372), SUB(836, 396), SUB(723, 157), SORT([(452, 124), (672, 301), (835, 261), (532, 247)]), SUB(315, 221),
+              _S(["Make 546 with counters.", "Try each digit: which take away 283 gives 263?"], ["Write the column. Ones: 6 − 3 = 3.", "Tens: ? − 8 = 6 needs an exchange: 14 − 8, so the digit is 4.", "Hundreds: 4 − ? = 2: 2."],
+                 "“The tens answer is 6. What take away 8 gives 6?”", [col("-", 546, 283)]),
+              _S(["Make 852 with counters.", "Take away 167: 685.", "Take away 245: 440."], ["Draw a bar of 852: 167, 245 and ?.", "Subtract one part, then the other."], "“Use the morning answer in the afternoon.”",
+                 [col("-", 852, 167), col("-", 685, 245), {"k": "barmodel", "mode": "partwhole", "whole": 852, "parts": [167, 245, "?"], "answer": 440}])],
+    "exit": [SUB(418, 153), SUB(621, 245)],
+})
+
+L["warm4_guides"] = [
+    _G26(intro="In this box we subtract 40 from 90.", steps=["90 is 9 tens.", "Take away 4 tens.", "5 tens: 50."], point="We subtract tens like ones: 9 − 4 = 5, so 9 tens − 4 tens = 5 tens.",
+         ell="Frame: “90 take away 40 is 50.”", tier2="9 ten rods.", watch="Writing 5. Response: “5 tens is 50.”", tools=[{"k": "bundles", "tens": 9, "ones": 0}],
+         support=dict(concrete=["Lay out 9 rods.", "Take 4 away.", "Count in 10s: 50."], visual=["Draw a number line in 10s.", "Jump back 4 tens from 90."], say="“9 tens take away 4 tens.”",
+                      tools=[{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[90, 50, "−40"]]}])),
+    _G26(intro="In this box we multiply 10 by 6.", steps=["Count in 10s 6 times.", "10, 20 ... 60.", "Write 60."], point="10 × 6 is 6 groups of 10: 6 tens is 60.",
+         ell="Frame: “6 tens is 60.”", tier2="6 ten rods.", watch="Writing 16. Response: “6 groups of 10.”", tools=[{"k": "equalgroups", "groups": 6, "each": 10}],
+         support=dict(concrete=["Lay out 6 rods.", "Count in 10s: 60."], visual=["Draw 6 jumps of 10.", "Read the end: 60."], say="“6 groups of 10 is 60.”",
+                      tools=[{"k": "numberline", "from": 0, "to": 60, "step": 10, "labels": "all", "jumps": [[10 * i, 10 * i + 10, "10"] for i in range(6)]}])),
+    _G26(intro="In this box we take away dirhams.", steps=["Start with 50 dh.", "Take away 20 dh.", "30 dh is left."], point="Taking away 2 tens from 5 tens leaves 3 tens: 30 dh.",
+         ell="Frame: “50 dh take away 20 dh is 30 dh.”", tier2="Five 10 dh coins.", watch="Writing 70 dh (added). Response: “Minus: take away.”", tools=[{"k": "coins", "coins": [10, 10, 10, 10, 10]}],
+         support=dict(concrete=["Lay out five 10 dh coins.", "Take away two.", "Count: 30 dh."], visual=["Draw a bar of 50: 20 and ?.", "The rest: 30."], say="“Take away 20 dh.”",
+                      tools=[{"k": "barmodel", "mode": "partwhole", "whole": 50, "parts": [20, "?"], "unit": "dh", "answer": 30}])),
+    _G26(intro="In this box we count the faces of a cube.", steps=["Count the faces you see: 3.", "Turn it: 3 hidden.", "6 faces."], point="A cube has 6 faces; we count the hidden ones too.",
+         ell="Frame: “A cube has 6 faces.”", tier2="A real cube with stickers.", watch="Writing 3. Response: “Turn it round.”", tools=[{"k": "shapes3d", "shape": "cube", "show": ["faces"]}],
+         support=dict(concrete=["Put a sticker on each face of a real cube.", "Count the stickers: 6."], visual=["Draw the cube; name the hidden faces: back, bottom, side."], say="“Count the hidden faces too.”",
+                      tools=[{"k": "shapes3d", "shape": "cube", "show": ["faces", "faces2d"]}])),
+]
+
+# QA qw3 (27 Nov): with I Do on the sheet, the 5-page cap pushed We Do 3 to 5 to Extra Practice and the 2-page Extra cap
+# then dropped them from the sheet AND the slides. The I Do (3 modeled problems, Tiny's check back as I Do 3) is modeled on
+# the slides ("Watch"), so it stays on the slides only.
+L["sheet_skip"] = ["ido"]

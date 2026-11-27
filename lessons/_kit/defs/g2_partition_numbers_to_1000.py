@@ -179,3 +179,89 @@ for p, g in zip(L["exit"], [
     _gd(intro="In this problem we find what the 3 in 390 is worth.", steps=["The 3 is in the hundreds place.", "Circle 300."], tools=[PV(390)],
         point="Reads value from the place.", reveals="300.", ell="Read the prompt aloud.", tier2="Allow a place value chart.", watch="Circling 3 or 30. Note it for tomorrow."),
 ]): p["guide"] = g
+
+# ---------------------------------------------------------------- qw3 (27 Nov): why on every teaching point
+from defs._yb03 import add_note as _why
+for sec, ws in {
+    "prereq": ["The 2 is in the tens place, so it is worth 2 tens, 20; the rest is 4 ones.",
+               "Its place gives a digit its value: 3 in the tens place is 3 tens, 30.",
+               "We write the hundreds digit first, then tens, then ones, so the digits are in the right places: 125."],
+    "youdo": ["The 5 is in the tens place, so it is worth 50, and the 7 is 7 ones; 100 + 50 + 7 = 157.",
+              "Each column tells the value of its counters: 3 hundreds is 300, 1 ten is 10, 5 ones is 5.",
+              "Each kind of block has its own value: 2 flats are 200, 3 rods are 30, 4 cubes are 4.",
+              "The 7 is in the tens place, so the missing part is 7 tens, 70.",
+              "There are 0 tens, so there is no tens part: 206 is only 200 and 6.",
+              "The same digit is worth more in a place further left: 3 tens is 30, 3 hundreds is 300.",
+              "The 3 is in the tens place, so it is worth 30; 500 + 3 + 8 is only 511.",
+              "Each part tells its own place, so we put the hundreds part first, whatever order the parts are in."],
+    "exit": ["Each digit's place gives its value: 5 hundreds, 1 ten, 8 ones is 500 + 10 + 8.",
+             "The 3 is in the hundreds place, so it is worth 3 hundreds, 300."],
+}.items():
+    for p, w in zip(L[sec], ws):
+        p["guide"] = _why(p["guide"], None, w)
+
+# ---------------------------------------------------------------- 26 Nov: support card on every problem + warm-up guides
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = p["guide"] + _gd(support=s)
+
+
+def _part(n):
+    h, t, o = n // 100, n // 10 % 10, n % 10
+    parts = [x for x in (h * 100, t * 10, o) if x]
+    blocks = ", ".join(x for x in (f"{h} flats" if h else "", f"{t} rods" if t else "", f"{o} cubes" if o else "") if x)
+    return _S([f"Build {n} with base 10: {blocks}.", "Move each kind of block into its own circle of a part-whole mat.", "Count each circle: " + ", ".join(str(x) for x in parts) + "."],
+              [f"Draw a part-whole model: {n} on top.", "Write " + ", ".join(str(x) for x in parts) + " in the parts.", f"Check: {' + '.join(str(x) for x in parts)} = {n}."],
+              f"“{' is a part, '.join(str(x) for x in parts)} is a part. The whole is {n}.”",
+              [PV(n), {"k": "partwhole", "whole": n, "parts": parts}])
+
+
+def _val(n, d):
+    return _S([f"Build {n} on a place value chart with counters.", f"Find the column with the {d}.", "Say the column name: that is what it is worth."],
+              [f"Write {n} in a chart with H, T, O.", f"Circle the {d}. Read its column."], f"“Which place is the {d} in? So it is worth ___.”", [PV(n)])
+
+
+_add_support(L, {
+    "prereq": [_part(24), _val(38, 3),
+               _S(["Put 1 flat, 2 rods and 5 cubes in a row.", "Count: 100, 110, 120, 121 ... 125."], ["Write 1, 2, 5 in H, T, O."], "“Hundreds first, then tens, then ones.”", [PV(125)])],
+    "ido": [_part(343), _part(257), _part(406)],
+    "wedo": [_part(425),
+             _S(["Put counters on a chart: 2 hundreds, 6 tens, 1 one.", "Read the number: 261.", "Move the counters into the part circles: 200, 60, 1."], ["Write 261 on top, 200, 60 and 1 below."],
+                "“Count each column. Then write its value.”", [PV(261), {"k": "partwhole", "whole": 261, "parts": [200, 60, 1]}]),
+             _val(462, 6), _part(738)],
+    "youdo": [_part(157),
+              _S(["Put counters on a chart: 3 hundreds, 1 ten, 5 ones.", "Read: 315. Move them into parts: 300, 10, 5."], ["Write 315 on top; 300, 10, 5 below."], "“1 ten is worth 10.”",
+                 [PV(315), {"k": "partwhole", "whole": 315, "parts": [300, 10, 5]}]),
+              _part(234), _part(673), _part(206),
+              _S(["Build 137 and 390 on 2 place value charts.", "Find the 3 in each.", "137: tens, 30. 390: hundreds, 300."], ["Write both numbers in H, T, O.", "Circle each 3 and read its column."],
+                 "“Same digit, different place, different value.”", [PV(137), PV(390)]),
+              _S(["Build 538: 5 flats, 3 rods, 8 cubes.", "The 3 rods are 30, not 3.", "So 500 + 3 + 8 is wrong: false."], ["Part-whole model: 538 on top, 500, 30, 8 below."],
+                 "“Count the rods in 10s.”", [PV(538), {"k": "partwhole", "whole": 538, "parts": [500, 30, 8]}]),
+              _S(["Build 700 + 5: 7 flats, no rods, 5 cubes: 705.", "Build 60 + 2 + 400: 4 flats, 6 rods, 2 cubes: 462."], ["Write each part in its column of an H, T, O chart.", "Read the number."],
+                 "“Put the hundreds first.”", [PV(705), PV(462)])],
+    "exit": [_part(518), _val(390, 3)],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="Box 1: we add 7 and 6.", steps=["7 and 3 make 10.", "3 more: 13."], point="Making 10 first is easier: 7 + 3 = 10, and 6 is 3 and 3.", ell="Frame: “7 + 6 = ___.”",
+        tier2="Use a double ten frame.", watch="Writing 12. Response: “Count on 6 from 7.”", tools=[{"k": "tenframe", "count": 7, "count2": 6, "frames": 2}],
+        support=_S(["Put 7 counters in a ten frame and 6 in another.", "Move 3 to fill the first frame: 10 and 3. 13."], ["Number line 0 to 20: jump 7 to 10, then 10 to 13."], "“Make 10 first.”",
+                   [{"k": "tenframe", "count": 7, "count2": 6, "frames": 2}])),
+    _gd(intro="Box 2: we read the clock.", steps=["The minute hand is on 6.", "That is half way round: half past.", "The hour hand is past 3: half past 3."], point="When the minute hand is on 6 it has gone half way round, so it is half past the hour.",
+        ell="Frame: “It is half past ___.”", tier2="Use a geared clock.", watch="Choosing 3 o’clock. Response: “Where is the long hand?”", tools=[{"k": "clock", "time": "3:30"}],
+        support=_S(["Set a clock to 3:00.", "Turn the minute hand half way round to 6: half past 3."], ["Draw a clock. Shade half of it from 12 to 6."], "“Half way round is half past.”", [{"k": "clock", "time": "3:30"}])),
+    _gd(intro="Box 3: we count dirhams.", steps=["25.", "35.", "40."], point="Start with the coin worth the most, then count on.", ell="Frame: “There are ___ dirhams.”",
+        tier2="Use play coins.", watch="Writing 3. Response: “What is each coin worth?”", tools=[{"k": "coins", "coins": [25, 10, 5]}],
+        support=_S(["Lay out play coins 25, 10, 5.", "Count on: 25, 35, 40."], ["Write the count under each coin."], "“Start with the biggest coin.”", [{"k": "coins", "coins": [25, 10, 5]}])),
+    _gd(intro="Box 4: we take away tens.", steps=["46 take away 2 tens.", "46, 36, 26."], point="20 is 2 tens, so only the tens change: 4 tens − 2 tens = 2 tens.", ell="Frame: “46 − 20 = ___.”",
+        tier2="Use rods and cubes.", watch="Writing 44. Response: “20 is 2 tens.”", tools=[{"k": "numberline", "from": 20, "to": 50, "step": 2, "labels": [20, 26, 36, 46, 50], "jumps": [[46, 36, "−10"], [36, 26, "−10"]]}],
+        support=_S(["Make 46 with 4 rods and 6 cubes.", "Take away 2 rods: 26."], ["Hundred square: start at 46, go up 2 rows: 26."], "“Take away the tens.”", [{"k": "hundred", "shade": [26, 36, 46]}])),
+]

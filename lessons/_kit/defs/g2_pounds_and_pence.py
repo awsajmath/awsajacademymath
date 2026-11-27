@@ -20,7 +20,7 @@ def stack2(top, bot, la, lb, fs=26):
     def dims(p):
         m = re.search(r'viewBox="0 0 ([\d.]+) ([\d.]+)"', p); return float(m.group(1)), float(m.group(2))
     (w1, h1), (w2, h2) = dims(top), dims(bot)
-    lw = 90
+    lw = max(90, int(fs * 0.62 * max(len(la), len(lb))) + 16)
     inner = lambda p: re.sub(r'^<svg[^>]*>', '', p)[:-6]
     b = (f'<text x="{lw - 10}" y="{h1 / 2 + fs * 0.36:.1f}" {F} font-size="{fs}" font-weight="700" text-anchor="end">{la}</text>'
          f'<g transform="translate({lw},0)">{inner(top)}</g>'
@@ -69,7 +69,7 @@ L = dict(
              notes="Partners: start with the 25s: 25, 50. Then 60, 70, 75."),
         dict(prompt="Count the money.", svg=M([1, 1], [25, 25, 10, 5, 1]), work=fr(RD), a="2 riyals and 66 dirhams",
              notes="Test format: notes first, 2 riyals. Coins: 25, 50, 60, 65, 66 dirhams."),
-        dict(prompt="Who has more money? Circle.", svg=stack2(C(50, 50, 50), C(10, 10, 10, 5, 5, 5), "Mo", "Jo"), work=choices(["Mo", "Jo"]),
+        dict(prompt="Who has more money? Circle.", wide=True, svg=stack2(C(50, 50, 50), C(10, 10, 10, 5, 5, 5), "Mo", "Jo"), work=choices(["Mo", "Jo"]),
              a="Mo (150 dirhams). Jo has 45 dirhams.", notes="ASK: “Who has more coins?” (Jo.) “Who has more money?” Count both: 150 and 45. More coins is not more money."),
         dict(prompt="Circle 2 coins that make 75 dirhams.", svg=C(50, 25, 10, 5), a="50 dh and 25 dh",
              notes="ASK: “Start with the greatest coin: 50. How many more to 75?” (25.)"),
@@ -78,7 +78,7 @@ L = dict(
         dict(stars=1, prompt="Count the money.", svg=C(10, 10, 5, 1, 1), work=fr("{S} dirhams"), a="27 dirhams"),
         dict(stars=1, prompt="Circle the money with the greater value.", svg=M([1], [50]), work=choices(["QR 1", "50 dh"]), a="QR 1 (100 dirhams)"),
         dict(stars=1, prompt="Count the money.", svg=notes_svg([5, 1, 1]), work=fr("{S} riyals"), a="7 riyals"),
-        dict(stars=2, prompt="Count the money.", svg=M([10, 5], [25, 10, 1]), work=fr(RD), a="15 riyals and 36 dirhams"),
+        dict(stars=2, prompt="How much money? QR 10, QR 5, 25 dh, 10 dh, 1 dh", work=fr(RD), a="15 riyals and 36 dirhams"),
         dict(stars=2, prompt="Circle the coins that make 60 dirhams.", svg=C(50, 25, 10, 5, 1), a="50 dh and 10 dh"),
         dict(stars=2, prompt="Which shows 2 riyals and 35 dirhams? Circle.", wide=True,
              svg=labeled([M([1, 1], [25, 10]), M([1], [25, 10]), M([1, 1], [25, 5])], gap=40), work=choices(["A", "B", "C"]), a="A"),
@@ -175,7 +175,7 @@ attach(L, {
           "Frame: “QR 1 has a greater value.”", "Hold a play note and coin.", "Circling 50 dh. Response: “1 riyal is 100 dirhams.”", tell="“Look at QR or dh.”", tools=[CO([50], [1])]),
         N("In this problem we count notes.", "QR 5, QR 1, QR 1: 5, 6, 7 riyals.", ["Start with QR 5.", "6, 7.", "Write 7."], "Frame: “There are 7 riyals.”",
           "Play notes.", "Writing 3 (notes). Response: “Count the value.”", tell="“Count the value, not the notes.”", tools=[CO([], [5, 1, 1])]),
-        N("In this problem we count notes and coins.", "★★ Riyals: 10, 15. Dirhams: 25, 35, 36.", ["Notes: 10, 15 riyals.", "Coins: 25, 35, 36 dirhams.", "Write 15 and 36."],
+        N("In this problem we count a written list of notes and coins (test format).", "★★ Riyals: 10, 15. Dirhams: 25, 35, 36.", ["Notes: 10, 15 riyals.", "Coins: 25, 35, 36 dirhams.", "Write 15 and 36."],
           "Frame: “There are 15 riyals and 36 dirhams.”", "Sort play money first.", "Adding it all (51). Response: “Two piles.”",
           tell="“Sort the notes and the coins first.”", tools=[CO([25, 10, 1], [10, 5])]),
         N("In this problem we make 60 dirhams.", "★★ 50 and 10 make 60.", ["Take 50.", "60 − 50 = 10.", "Circle 50 dh and 10 dh."],
@@ -202,3 +202,90 @@ attach(L, {
     ],
 })
 finish(L)
+
+# ---------- qw3 (27 Nov): visual / concrete support card on every problem, warm-up guides, tools preloaded ----------
+from lessons import _gd as _g0  # noqa: E402
+
+
+def _S(c, v, s, *t, i=None):
+    d = dict(concrete=c, visual=v, say=s, tools=list(t))
+    if i: d["ideas"] = i
+    return d
+
+
+def _sup(L, sups):
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            kw = getattr(p.get("guide"), "kw", None)
+            if kw is not None:
+                kw = dict(kw); kw.setdefault("tools", s["tools"])
+                p["guide"] = _g0(**{**kw, "support": s})
+            else:
+                p["guide"] = p.get("guide", "") + _g0(support=s)
+
+
+def _run(xs):
+    return ", ".join(str(sum(xs[:i + 1])) for i in range(len(xs)))
+
+
+def _cc(coins, notes=()):
+    """support card: count a set of notes and coins, greatest first"""
+    coins, notes = sorted(coins, reverse=True), sorted(notes, reverse=True)
+    c = (["Sort: notes on one side of the mat, coins on the other.", f"Count the notes in riyals: {_run(notes)}."] if notes else ["Line up the coins, greatest first."])
+    c.append(f"Count the coins in dirhams: {_run(coins)}." if coins else "There are no coins.")
+    return _S(c, ["Draw a 2-part mat: riyals | dirhams." if notes else "Draw a number line from 0.", "Write the running total under each coin." if not notes else "Write the total in each part."],
+              "“We count the value, not how many. Riyals and dirhams are counted apart.”" if notes else "“Each coin has a value. Start with the greatest and count on.”",
+              {"k": "coins", "coins": list(coins), "bills": list(notes), "grade": G2},
+              *([{"k": "numberline", "from": 0, "to": sum(coins), "step": 5 if sum(coins) % 5 == 0 else 1, "labels": "ends",
+                  "jumps": [[sum(coins[:i]), sum(coins[:i + 1]), f"+{x}"] for i, x in enumerate(coins)]}] if coins and not notes and sum(coins) <= 150 else []))
+
+
+def _vs(a_lab, a_dh, b_lab, b_dh, tools):
+    return _S([f"Change both to dirhams: {a_lab} is {a_dh} dirhams, {b_lab} is {b_dh} dirhams.", "Build each with play money (1 riyal = 100 one-dirham coins, or 1 hundred flat)."],
+              ["Draw 2 bars to scale: one for each amount.", "The longer bar has the greater value."], "“Look at the unit first. 1 riyal is 100 dirhams.”", *tools,
+              {"k": "barmodel", "mode": "compare", "bars": [{"label": a_lab, "value": a_dh}, {"label": b_lab, "value": b_dh}], "diff": "?", "unit": "dh"})
+
+
+_sup(L, {
+    "prereq": [_cc([25]), _cc([10, 10, 10, 5]), _vs("5 dh", 5, "50 dh", 50, [{"k": "coins", "coins": [5, 50], "grade": G2}])],
+    "ido": [_vs("QR 5", 500, "50 dh", 50, [{"k": "coins", "coins": [50], "bills": [5], "grade": G2}]), _cc([50, 25, 10, 5, 1]), _cc([50, 10, 5, 1], [5, 1])],
+    "wedo": [_cc([25, 25, 10, 10, 5]), _cc([25, 25, 10, 5, 1], [1, 1]),
+             _S(["Count Mo's coins: 50, 100, 150.", "Count Jo's coins: 10, 20, 30, 35, 40, 45.", "Build both with base 10: 150 and 45. Which pile is bigger?"],
+                ["Draw 2 bars: Mo 150, Jo 45.", "Mo's bar is longer."], "“More coins is not more money. Count the value.”",
+                {"k": "barmodel", "mode": "compare", "bars": [{"label": "Mo", "value": 150}, {"label": "Jo", "value": 45}], "diff": "?", "answer": 105, "unit": "dh"}),
+             _S(["Take the 50 dh coin.", "Count on to 75: you need 25 more. Find the 25 dh coin."], ["Draw a number line 0 to 75. Jump +50, then +25."], "“Start with the greatest coin, then find the rest.”",
+                {"k": "numberline", "from": 0, "to": 75, "step": 25, "labels": "all", "jumps": [[0, 50, "+50"], [50, 75, "+25"]]}, {"k": "coins", "coins": [50, 25, 10, 5], "grade": G2})],
+    "youdo": [_cc([10, 10, 5, 1, 1]), _vs("QR 1", 100, "50 dh", 50, [{"k": "coins", "coins": [50], "bills": [1], "grade": G2}]), _cc([], [5, 1, 1]), _cc([25, 10, 1], [10, 5]),
+              _S(["Take the 50 dh coin.", "Count on to 60: 10 more. Find the 10 dh coin."], ["Draw a number line. Jump +50, then +10."], "“Greatest coin first, then the rest.”",
+                 {"k": "numberline", "from": 0, "to": 60, "step": 10, "labels": "all", "jumps": [[0, 50, "+50"], [50, 60, "+10"]]}, {"k": "coins", "coins": [50, 25, 10, 5, 1], "grade": G2}),
+              _S(["Build A, B and C with play money.", "For each: count the notes (2?), then the coins (35?)."], ["Write riyals | dirhams under each set.", "Find the one with 2 and 35."],
+                 "“Both parts must match: 2 riyals and 35 dirhams.”", {"k": "coins", "coins": [25, 10], "bills": [1, 1], "grade": G2}),
+              _S(["Count the coins: 50, 75, 100, 110.", "Swap 100 dirhams of coins for a QR 1 note.", "Now: 1 riyal and 10 dirhams."], ["Draw a bar of 110: 100 and 10.", "Label 100 as 1 riyal."],
+                 "“100 dirhams is 1 riyal, so 110 dirhams is 1 riyal and 10 dirhams.”", {"k": "coins", "coins": [50, 25, 25, 10], "grade": G2}, {"k": "barmodel", "mode": "partwhole", "whole": 110, "parts": [100, 10]}),
+              _S(["Count 6 coins of 1 dh: 6 dirhams.", "Count 3 coins of 25 dh: 75 dirhams.", "Build 6 and 75 with cubes and rods. Which is more?"], ["Draw 2 bars: 6 and 75."],
+                 "“The value counts, not the number of coins.”", {"k": "barmodel", "mode": "compare", "bars": [{"label": "6 coins", "value": 6}, {"label": "3 coins", "value": 75}], "diff": "?", "answer": 69, "unit": "dh"})],
+    "exit": [_cc([50, 10, 5], [5, 1, 1]),
+             _S(["Count 4 coins of 25 dh: 25, 50, 75, 100.", "Swap them for a QR 1 note."], ["Draw a bar of 100 in 4 parts of 25."], "“100 dirhams make 1 riyal.”",
+                {"k": "coins", "coins": [25, 25, 25, 25], "grade": G2}, {"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [25, 25, 25, 25]})],
+})
+
+L["warm4_guides"] = [
+    gd(intro="We multiply by 2.", steps=["8 × 2 is 8 groups of 2.", "Count in 2s 8 times: 2, 4 ... 16.", "Write 16."],
+       point="× 2 is double: 8 and 8 more is 16.", ell="Frame: “Double 8 is ___.”", tier2="Count pairs of cubes in 2s.",
+       watch="Writing 10 (added). Response: “× means groups.”", tools=[{"k": "array", "rows": 2, "cols": 8, "showTotal": True}],
+       support=_S(["Make 8 pairs of cubes.", "Count in 2s."], ["Draw 8 groups of 2 dots."], "“8 groups of 2 is 16.”", {"k": "equalgroups", "groups": 8, "each": 2, "total": 16})),
+    gd(intro="We add 1 ten.", steps=["50 is 5 tens.", "Add 1 ten: 6 tens.", "Write 60."],
+       point="Adding a ten moves to the next ten, because 5 tens and 1 ten is 6 tens.", ell="Frame: “50 and 10 is ___.”", tier2="Go down 1 row on a 100 square.",
+       watch="Writing 51. Response: “10 is 1 ten.”", tools=[{"k": "hundred", "shade": [50, 60]}],
+       support=_S(["Lay 5 rods. Add 1 rod.", "Count in 10s."], ["Draw 6 sticks. Count in 10s."], "“5 tens and 1 ten is 6 tens.”", {"k": "bundles", "tens": 6, "ones": 0})),
+    gd(intro="We add 75 and 25.", steps=["75 + 5 = 80.", "80 + 20 = 100.", "Write 100."],
+       point="Making the next ten first makes it easy: 25 is 5 and 20.", ell="Frame: “75 and 25 make ___.”", tier2="Use a number line: jump +5, then +20.",
+       watch="Writing 90 (forgot the 5 ones). Response: “25 is 2 tens and 5 ones.”", tools=[{"k": "numberline", "from": 70, "to": 100, "step": 5, "labels": "all", "jumps": [[75, 80, "+5"], [80, 100, "+20"]]}],
+       support=_S(["Build 75: 7 rods, 5 cubes. Add 2 rods and 5 cubes.", "10 cubes make a rod: 10 rods = 100."], ["Draw a number line. Jump +5 to 80, then +20 to 100."],
+                  "“75 and 25 make 100: 3 coins of 25 dh and 1 more.”", {"k": "bundles", "tens": 7, "ones": 5})),
+    gd(intro="We subtract 3 tens from 100.", steps=["100 is 10 tens.", "Take away 3 tens: 7 tens.", "Write 70."],
+       point="100 is 10 tens, so taking 3 tens leaves 7 tens.", ell="Frame: “100 take away 30 is ___.”", tier2="Count back in 10s on a number line.",
+       watch="Writing 97 (took 3 ones). Response: “30 is 3 tens.”", tools=[{"k": "numberline", "from": 60, "to": 100, "step": 10, "labels": "all", "jumps": [[100, 70, "−30"]]}],
+       support=_S(["Lay 10 rods (100). Take away 3 rods.", "Count the rods left in 10s."], ["Draw 10 sticks. Cross out 3."], "“10 tens take away 3 tens is 7 tens.”", {"k": "bundles", "tens": 10, "ones": 0})),
+]

@@ -15,7 +15,7 @@ BAR8 = lambda n: numbar(n, ["8"] * n, whole="?", w=min(84 * n, 480), h=80, fs=34
 
 WARM4 = [
     calc("5 × 4 =", "20", "Multiply", "fluency"),
-    Wm(wq("Count in 4s.", count5([4, 8, 12, None, None], cell=58, h=52, fs=26)), "16, 20", "4, 8, 12, ___, ___", "Counting", "last week"),
+    Wm(wq("Count in 10s.", count5([30, 40, 50, None, None], cell=58, h=52, fs=26)), "60, 70", "30, 40, 50, ___, ___", "Counting", "last week"),
     calc("Double 6 =", "12", "Doubles", "last month"),
     calc("47 + 35 =", "82", "Add", "last term"),
 ]
@@ -71,7 +71,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will multiply by 8. We use equal groups of 8."
-finish_warm(L, WARM4, "Counters in groups of 4 for box 1; a number line in 4s for box 2; cubes for box 3; a hundred square for box 4.")
+finish_warm(L, WARM4, "Counters in groups of 4 for box 1; a number line in 10s for box 2; cubes for box 3; a hundred square for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y3 · Autumn · Block 3 · Step 12 · Multiply by 8"
 L["guide_url"] = gurl("G2", 3, 12)
@@ -112,7 +112,7 @@ MC = {"k": "multchart", "col": 8}
 attach(L, {
     "prereq": [
         N("In this problem we double 4.", "Double means 2 times as many: 4 and 4 make 8.", ["Show 4 fingers.", "Show 4 more.", "Write 8."],
-          "Frame: “Double 4 is 8.”", "Use cubes.", "Writing 6. Response: “4 and 4 is?”", tools=[EG(1)],
+          "Frame: “Double 4 is 8.”", "Use cubes.", "Writing 6. Response: “4 and 4 is?”", tools=[{"k": "equalgroups", "groups": 2, "each": 4}],
           stuck="Gate: if the 4 times-table is not secure, practice 4s first."),
         N("In this problem we multiply by 4.", "3 groups of 4: 4, 8, 12.", ["Count in 4s 3 times.", "Write 12."], "Frame: “3 × 4 = 12.”",
           "Counters in 3 groups of 4.", "Writing 7. Response: “3 groups of 4, not 3 + 4.”", tools=[{"k": "equalgroups", "groups": 3, "each": 4}]),
@@ -165,8 +165,93 @@ attach(L, {
     ],
     "exit": [
         N("In this problem 7 bags have 8 dates each.", "56.", ["7 groups of 8.", "Double 7 × 4 = 28: 56."], "Read the question aloud.", "Read aloud.",
-          "Writing 15. Note it.", reveals="Groups and size in a story."),
-        N("In this problem we double the 4s.", "72.", ["Double 36."], "Read the question aloud.", "Read aloud.", "Writing 36. Note it.", reveals="Uses × 8 = double × 4."),
+          "Writing 15. Note it.", reveals="Groups and size in a story.", tools=[EG(7)]),
+        N("In this problem we double the 4s.", "72.", ["Double 36."], "Read the question aloud.", "Read aloud.", "Writing 36. Note it.", reveals="Uses × 8 = double × 4.", tools=[AR(9, 8)]),
     ],
 })
 finish36(L)
+
+
+# ---------------------------------------------------------------- 26 Nov: support cards, warm-up guides (def-only)
+from lessons import _gd as _gd_s
+
+
+class _Gs(str):
+    pass
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _G(**kw):
+    g = _Gs(_gd_s(**kw)); g.kw = kw
+    return g
+
+
+def _add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide")
+            kw = dict(getattr(g, "kw", None) or {})
+            if kw:
+                kw["support"] = s
+                p["guide"] = _G(**kw)
+            else:                                   # an older note string: add the card after it
+                assert g, (L["id"], sec, "no guide")
+                p["guide"] = str(g) + _gd_s(support=s)
+
+
+def _x8(g, extra=None, say=None):
+    """support card: g × 8 as g groups of 8, and as double g × 4."""
+    return _S([f"Build {g} towers of 8 cubes (each tower is 2 towers of 4 joined).", f"Count the towers in 8s: {', '.join(str(8 * i) for i in range(1, g + 1))}."],
+              [f"Draw an array: {g} rows of 8 dots.", f"Cover half of each row: {g} × 4 = {g * 4}.", f"Double it: {g * 8}."],
+              say or f"“{g} groups of 8 is {g * 8}. A group of 8 is 2 groups of 4.”", [EG(g), AR(g, 8)], extra)
+
+
+L["warm4_guides"] = [
+    _G(intro="In this box we multiply 5 by 4.", steps=["4 groups of 5.", "Count in 5s: 5, 10, 15, 20.", "Write 20."],
+       point="5 × 4 is 4 groups of 5, so we count in 5s 4 times.", ell="Frame: “4 groups of 5 is ___.”", tier2="Counters on 4 plates.",
+       watch="Writing 9 (adds). Response: “× means groups of.”", tools=[{"k": "array", "rows": 4, "cols": 5}],
+       support=_S(["Put 5 counters on each of 4 plates.", "Count in 5s: 20."], ["Draw 4 rows of 5 dots.", "Count each row: 5, 10, 15, 20."], "“4 groups of 5 is 20.”",
+                  [{"k": "equalgroups", "groups": 4, "each": 5, "total": 20}])),
+    _G(intro="In this box we count in 10s.", steps=["Read 30, 40, 50.", "Add 1 ten: 60.", "Add 1 more ten: 70."],
+       point="Counting in 10s adds 1 ten each time, so only the tens digit goes up.", ell="Frame: “After 50 comes ___.”", tier2="Rods to add one at a time.",
+       watch="Writing 51. Response: “We jump 10, not 1.”", tools=[{"k": "numberline", "from": 30, "to": 70, "step": 10, "labels": "all"}],
+       support=_S(["Lay 3 rods: 30.", "Add a rod at a time and say 40, 50, 60, 70."], ["Draw a line 30 to 70.", "Jump 10 each time."], "“Each rod is 1 more ten.”",
+                  [{"k": "bundles", "tens": 5, "ones": 0}, {"k": "numberline", "from": 30, "to": 70, "step": 10, "labels": "all"}])),
+    _G(intro="In this box we double 6.", steps=["Double means 2 lots.", "6 and 6.", "Write 12."],
+       point="Double 6 is 2 groups of 6: 6 + 6 = 12.", ell="Frame: “Double 6 is ___.”", tier2="Cubes in 2 towers of 6.",
+       watch="Writing 8 (6 + 2). Response: “Double: 6 and 6 more.”", tools=[{"k": "tenframe", "count": 6, "count2": 6}],
+       support=_S(["Build 2 towers of 6 cubes.", "Put them together and count: 12."], ["Draw 2 rows of 6 dots.", "Count: 12."], "“Double means 2 of the same.”",
+                  [{"k": "tenframe", "count": 6, "count2": 6}])),
+    _G(intro="In this box we add 47 and 35.", steps=["Add the tens: 40 + 30 = 70.", "Add the ones: 7 + 5 = 12.", "70 + 12 = 82."],
+       point="12 ones is 1 ten and 2 ones, so the tens go up by 1.", ell="Frame: “47 + 35 = ___.”", tier2="Rods and cubes.",
+       watch="Writing 712. Response: “12 ones: make a new ten.”", tools=[{"k": "column", "op": "+", "a": 47, "b": 35}],
+       support=_S(["Show 47 and 35 with rods and cubes.", "Join the cubes: 12. Swap 10 for a rod.", "Count: 8 rods, 2 cubes is 82."], ["Draw a line from 47.", "Jump +30 to 77, +3 to 80, +2 to 82."],
+                  "“10 ones make a new ten.”", [{"k": "bundles", "tens": 4, "ones": 7}, {"k": "column", "op": "+", "a": 47, "b": 35}])),
+]
+
+_add_support(L, {
+    "prereq": [_S(["Make a tower of 4 cubes.", "Make another tower of 4.", "Join them: 8."], ["Draw 4 dots and 4 more dots.", "Count: 8."], "“Double 4 is 4 and 4 more.”",
+                  [{"k": "equalgroups", "groups": 2, "each": 4}]),
+               _S(["Put 4 counters on each of 3 plates.", "Count in 4s: 4, 8, 12."], ["Draw 3 rows of 4 dots.", "Count each row."], "“3 groups of 4 is 12.”",
+                  [{"k": "equalgroups", "groups": 3, "each": 4}, {"k": "array", "rows": 3, "cols": 4}]),
+               _S(["Make 5 pairs of cubes.", "Count in 2s: 2, 4, 6, 8, 10."], ["Draw 5 rows of 2 dots.", "Count in 2s."], "“5 groups of 2 is 10.”",
+                  [{"k": "equalgroups", "groups": 5, "each": 2}])],
+    "ido": [_x8(4), _x8(5, "Lay 5 towers of 8 cubes along a paper bar: each part is 8."), _x8(3, say="“3 × 4 = 12. Double 12 is 24, so 3 × 8 = 24.”")],
+    "wedo": [_x8(2), _x8(6), _x8(6, say="“6 × 4 = 24. Double 24 is 48. Jack is right.”"),
+             _S(["Put out 10 bags (cups).", "Take 4 away: Ron has 6.", "Put 8 cubes in each of the 6: count in 8s, 48."], ["Draw 10 boxes. Cross out 4.", "Write 8 in each of the 6 left: 6 × 8."],
+                "“First find Ron's packets. Then multiply.”", [BM(6), AR(6, 8)])],
+    "youdo": [_x8(2), _x8(3), _x8(5), _x8(4, say="“4 × 4 = 16. Double 16 is 32.”"), _x8(3, say="“Each spider is a group of 8 legs.”"),
+              _S(["Build an array of 7 rows of 8 cubes.", "Turn it a quarter turn: 8 rows of 7.", "Same cubes: 7 × 8 = 8 × 7."], ["Draw 7 rows of 8 dots.", "Ring 8 columns of 7."],
+                 "“Turning the array does not change how many.”", [AR(7, 8), AR(8, 7)]),
+              _S(["Build 2 towers of 8: 16. True.", "Build 8 × 3 and 3 × 8 as arrays: same.", "Build 6 towers of 8: count 48, not 42."], ["Draw each array.", "Count and compare."],
+                 "“Check each one with groups of 8.”", [AR(2, 8), AR(6, 8), MC]),
+              _S(["Put 8 cubes in each of 3 boxes: 24.", "Take 5 away.", "Count what is left: 19."], ["Draw 3 boxes of 8. Cross out 5.", "24 − 5 = 19."],
+                 "“Multiply first, then subtract.”", [BM(3), {"k": "numberline", "from": 15, "to": 25, "step": 1, "jumps": [[24, 19, "−5"]]}])],
+    "exit": [_x8(7), _x8(9, say="“9 × 4 = 36. Double 36 is 72.”")],
+})

@@ -275,3 +275,102 @@ upgrade(L, {
         ("In this problem we double twice to find 6 × 4.", None, [{"k": "multchart", "col": 4, "hit": [6, 4]}]),
     ],
 })
+
+# ---------------------------------------------------------------- qw3 (27 Nov): why on every You Do / exit point
+from defs._yb03 import add_note as _why
+for p, w in zip(L["youdo"] + L["exit"], [
+    "5 boxes with 4 in each is 5 equal groups of 4, so counting in 4s 5 times gives the total: 5 × 4 = 20.",
+    "2 groups of 4 is 4 + 4, so 2 × 4 = 8.",
+    "4 towers with 3 in each is 4 equal groups of 3, so 3 + 3 + 3 + 3 and 4 × 3 both give 12.",
+    "Every part of the bar is 4 and there are 7 parts, so the whole is 7 groups of 4: 28.",
+    "4 is 2 × 2, so doubling twice multiplies by 4: 11, 22, 44.",
+    "Each jump adds one more group of 4, so the 6th jump lands on 6 × 4 = 24.",
+    "Doubling twice is × 2 × 2, which is × 4, so Ron's rule always works.",
+    "7 bottles of 4 liters is 7 groups of 4: 28 liters, and 28 is less than 30.",
+    "The same 20 counters can be read as 4 rows of 5 or 5 columns of 4, so both facts are true.",
+    "4 is 2 × 2, so doubling 6 twice gives 6 × 4: 12, then 24.",
+]):
+    p["guide"] = _why(p["guide"], None, w)
+
+# ---------------------------------------------------------------- qw3 (27 Nov): every problem on paper
+# The renderer left We Do 3 (Dora, 9 × 4 dirhams) and We Do 4 (pencils) on the slides only (Extra Practice full).
+# Taken out instead: You Do ★ 2 × 4 (the same type as ★ 5 boxes of 4) and ★★ the 4s number line (the same as We Do 1).
+L["youdo"].pop(5)
+L["youdo"].pop(1)
+
+# ---------------------------------------------------------------- 26 Nov: support card on every problem + warm-up guides
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = p["guide"] + _gd(support=s)
+
+
+EG = lambda g, e=4: {"k": "equalgroups", "groups": g, "each": e, "total": "?", "answer": g * e}
+NL4 = lambda n: {"k": "numberline", "from": 0, "to": 4 * n + 4, "step": 4, "labels": "all", "jumps": [[4 * i, 4 * i + 4, "+4"] for i in range(n)]}
+
+
+def _groups(n, what="counters"):
+    return _S([f"Put out {n} plates.", f"Put 4 {what} on each plate.", f"Count in 4s: {', '.join(str(4 * i) for i in range(1, n + 1))}."],
+              [f"Draw {n} rings with 4 dots in each.", f"Or jump in 4s {n} times on a number line."], f"“{n} groups of 4 is {4 * n}.”", [EG(n), NL4(n)])
+
+
+def _dd(n):
+    return _S([f"Make {n} with cubes.", f"Make another {n}: push them together. That is double: {2 * n}.", f"Make the same again and push together: {4 * n}."],
+              [f"Draw {n} → {2 * n} → {4 * n} with 2 arrows.", f"Or draw 4 rows of {n} as an array: 2 rows is {2 * n}, 4 rows is {4 * n}."],
+              f"“Double {n} is {2 * n}. Double {2 * n} is {4 * n}. So {n} × 4 = {4 * n}.”", [{"k": "array", "rows": 4, "cols": n, "split": n, "showTotal": True}, EG(n)])
+
+
+_add_support(L, {
+    "prereq": [
+        _S(["Build cube towers of 4.", "Count them in 4s: 4, 8, 12, 16."], ["Number line 0 to 20: jump 4 each time.", "After 12 comes 16."], "“Add 4 each time.”", [NL4(4)]),
+        _S(["Put 6 counters in one ten frame and 6 in another.", "Move 4 to fill the first frame: 10 and 2. 12."], ["Draw 6 dots and 6 more dots. Count all: 12."], "“Double means the same again.”",
+           [{"k": "tenframe", "count": 6, "count2": 6, "frames": 2}]),
+        _S(["Put 4 counters on each of 3 plates.", "Touch each plate: 1, 2, 3 groups."], ["Draw a ring round each group.", "Count the rings: 3."], "“Count the groups, not the counters.”",
+           [{"k": "equalgroups", "groups": 3, "each": 4}]),
+    ],
+    "ido": [_groups(8), _dd(7)],
+    "wedo": [
+        _S(["Hop a toy along a floor number line, 4 steps at a time.", "Count the hops: 5. Land on 20."], ["Draw the number line 0 to 20 with 5 jumps of 4."], "“5 jumps of 4 is 20.”", [NL4(5)]),
+        _S(["Build 4 rows of 10 cubes.", "Count the rows in 10s: 40.", "Turn the tray: 10 rows of 4. Still 40."], ["Draw the array. Ring a row of 10, then a column of 4."], "“Same counters, so same total.”",
+           [{"k": "array", "rows": 4, "cols": 10, "showTotal": True}]),
+        _S(["Put out 9 cards. Put 4 dh in coins on each card.", "Count the dirhams in 4s: 36."], ["Draw a bar with 9 parts of 4.", "Count in 4s along the bar."], "“9 cards, 4 dirhams each: 9 groups of 4.”",
+           [{"k": "barmodel", "mode": "equal", "groups": 9, "each": 4, "total": "?", "unit": "dirhams", "answer": 36}, {"k": "coins", "coins": [1, 1, 1, 1]}]),
+        _S(["Put 4 pencils (or straws) in each of 8 cups.", "Count in 4s: 32.", "Give one to each of 29 children: 3 left."], ["Double, double: 8, 16, 32.", "Number line: 32 is past 29."],
+           "“Find the total. Then compare with 29.”", [EG(8), {"k": "compare", "a": 32, "b": 29}]),
+    ],
+    "youdo": [_groups(5),
+              _S(["Build 4 towers of 3 cubes.", "Add the towers: 3, 6, 9, 12."], ["Draw 4 columns of 3 dots.", "Write 3 + 3 + 3 + 3 under it."], "“4 towers of 3 is 12.”",
+                 [{"k": "array", "rows": 3, "cols": 4, "showTotal": True}]),
+              _S(["Lay 7 strips of 4 cubes end to end.", "Count in 4s: 28."], ["Draw the bar with 7 parts of 4.", "Count in 4s along it."], "“7 parts of 4 is 28.”",
+                 [{"k": "barmodel", "mode": "equal", "groups": 7, "each": 4, "total": "?", "answer": 28}]),
+              _dd(11), _dd(5),
+              _S(["Put 4 liters (4 cubes) in each of 7 bottles (cups).", "Count in 4s: 28.", "Compare with 30: 2 short."], ["Bar of 7 parts of 4 = 28 next to a bar of 30."],
+                 "“Find the total, then check if it is enough.”", [{"k": "barmodel", "mode": "equal", "groups": 7, "each": 4, "total": "?", "answer": 28}, {"k": "compare", "a": 28, "b": 30}])],
+    "exit": [
+        _S(["Build 4 rows of 5 cubes.", "Count rows: 5, 10, 15, 20. Count columns: 4, 8 ... 20."], ["Draw the array. Ring a row, then a column."], "“4 × 5 and 5 × 4 are the same 20.”",
+           [{"k": "array", "rows": 4, "cols": 5, "showTotal": True}]),
+        _dd(6),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="Box 1: we add 20 to 36.", steps=["36 and 2 tens.", "Count on in 10s: 46, 56."], point="20 is 2 tens, so only the tens change: 3 tens + 2 tens = 5 tens.", ell="Frame: “36 + 20 = ___.”",
+        tier2="Use a hundred square.", watch="Writing 38. Response: “20 is 2 tens.”", tools=[{"k": "numberline", "from": 30, "to": 60, "step": 2, "labels": [30, 36, 46, 56, 60], "jumps": [[36, 46, "+10"], [46, 56, "+10"]]}],
+        support=_S(["Make 36 with 3 rods and 6 cubes.", "Add 2 rods.", "5 rods and 6 cubes: 56."], ["Hundred square: start at 36, go down 2 rows: 56."], "“Add the tens.”", [{"k": "hundred", "shade": [36, 46, 56]}])),
+    _gd(intro="Box 2: we read a place value chart.", steps=["6 hundreds.", "1 ten.", "2 ones.", "612."], point="The column tells what each counter is worth: hundreds, tens, ones.", ell="Frame: “6 hundreds, 1 ten, 2 ones is ___.”",
+        tier2="Use base 10.", watch="Writing 9 (counts counters). Response: “What is each column worth?”", tools=[{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 612}],
+        support=_S(["Build 612 with 6 flats, 1 rod, 2 cubes."], ["Write 6, 1, 2 in the H, T, O columns."], "“Each column has its own value.”", [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 612}])),
+    _gd(intro="Box 3: we count dirhams.", steps=["50.", "60.", "61, 62, 63."], point="Start with the coin worth the most, then count on.", ell="Frame: “There are ___ dirhams.”",
+        tier2="Use play coins.", watch="Writing 5 (coins). Response: “What is each coin worth?”", tools=[{"k": "coins", "coins": [50, 10, 1, 1, 1]}],
+        support=_S(["Lay out play coins 50, 10, 1, 1, 1.", "Count on: 50, 60, 61, 62, 63."], ["Write the count under each coin."], "“Start with the biggest coin.”", [{"k": "coins", "coins": [50, 10, 1, 1, 1]}])),
+    _gd(intro="Box 4: we count the sides.", steps=["Put a dot on one side.", "Count round: 8.", "8 sides."], point="Marking the first side stops us counting a side twice.", ell="Frame: “The shape has ___ sides.”",
+        tier2="Trace each side with a finger.", watch="Writing 7 or 9. Response: “Start at the dot.”", tools=[{"k": "shapes2d", "shape": "octagon", "show": ["sides"]}],
+        support=_S(["Make the shape with 8 straws.", "Count the straws: 8."], ["Draw the shape. Number each side 1 to 8."], "“Each straw is one side.”", [{"k": "shapes2d", "shape": "octagon", "show": ["sides"]}])),
+]

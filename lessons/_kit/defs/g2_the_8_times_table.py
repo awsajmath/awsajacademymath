@@ -11,9 +11,9 @@ from defs._yb40 import tf_rows
 from defs._yb62 import ring_groups, array, nl0, ctrack, track2, gurl
 
 WARM4 = [
-    calc("7 × 4 =", "28", "Multiply", "fluency"),
-    calc("40 ÷ 8 =", "5", "Divide", "last week"),
-    calc("3 × 8 =", "24", "Multiply", "last week"),
+    calc("7 × 2 =", "14", "Multiply", "fluency"),
+    calc("40 ÷ 10 =", "4", "Divide", "last week"),
+    calc("3 × 5 =", "15", "Multiply", "last month"),
     calc("83 − 46 =", "37", "Subtract", "last term"),
 ]
 
@@ -67,12 +67,12 @@ L = dict(
              a="5 × 8 = 40; 8 × 4 = 32; 40 + 32 = 72 people"),
     ],
     exit=[
-        dict(wide=True, prompt="Complete.", work=frs("6 × 8 = {B}", "72 ÷ 8 = {B}"), a="48. 9."),
-        dict(wide=True, prompt="5 × 8 = 40. Use it to find 7 × 8. Explain.", work=big("7 × 8 = {B}") + lines(1), a="56. 2 more 8s: 40 + 16 = 56."),
+        dict(wide=True, prompt="Complete.", work=frs("8 × 6 = {B}", "48 ÷ 8 = {B}"), a="48. 6."),
+        dict(wide=True, prompt="10 × 8 = 80. Use it to find 9 × 8. Explain.", work=big("9 × 8 = {B}") + lines(1), a="72. 1 less 8: 80 − 8 = 72."),
     ],
 )
 L["student_intro"] = "In this lesson we will learn the 8 times-table. We use it to multiply and divide."
-finish_warm(L, WARM4, "Counters in groups of 4 for box 1; cube towers of 8 for boxes 2 and 3; a number line for box 4.")
+finish_warm(L, WARM4, "Pairs of cubes for box 1; rods of 10 for box 2; hands of 5 for box 3; a number line for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y3 · Autumn · Block 3 · Step 14 · The 8 times-table"
 L["guide_url"] = gurl("G2", 3, 14)
@@ -81,7 +81,7 @@ L["guide"] = guide(
     dnm="count in 8s from 0 (not from 1). Every 8s fact is double the 4s fact. Each × fact has ÷ facts in its family.",
     model="A 4s track over an 8s track (double), a number line with jumps of 8, arrays with rows of 8.",
     avoid="Counting every 8s fact from 0 each time; use an anchor fact (5 × 8 = 40, 10 × 8 = 80).",
-    strands=["multiply (fluency)", "divide by 8 (last week)", "multiply by 8 (last week)", "subtract (last term)"],
+    strands=["multiply by 2 (fluency)", "divide by 10 (last week)", "multiply by 5 (last month)", "subtract (last term)"],
     checks=["2 × 8 = 16.", "16 ÷ 8 = 2.", "4 × 4 = 16."],
     gate="if × 8 and ÷ 8 are not secure, go back to the last 2 steps with cube towers of 8. Run the TA pre-teach: count in 8s on a track.",
     vocab=[("times-table", "the facts for 1 number: 1 × 8, 2 × 8 …"), ("multiple", "a number in a times-table: 8, 16, 24 …"),
@@ -96,7 +96,7 @@ L["guide"] = guide(
     stuck="Use the 4s track over the 8s track. Find the 4s fact, then double it.",
     indep="Check every student's first ★ problem within 2 minutes. A multiplication chart (read down the 8 column) on the tables. Read each question aloud. The ★★★ word problem has grid paper.",
     skip="Protect: count in 8s, the facts and their divisions. Leave the true or false and the 2-step problem until the facts are secure.",
-    exits=["6 × 8 = 48 and 72 ÷ 8 = 9: recalls a fact and its inverse.", "7 × 8 from 5 × 8: derives a fact."],
+    exits=["8 × 6 = 48 and 48 ÷ 8 = 6: recalls a fact and its inverse.", "9 × 8 from 10 × 8: derives a fact."],
     show="Show the 4s track over the 8s track. “What do you notice?” (Each 8s number is double the 4s number.)",
     stems="“___ × 8 = ___.” “___ ÷ 8 = ___.” “I know ___, so ___.”",
     support="A multiplication chart, cube towers of 8, a number line in 8s, a 4s and 8s track.",
@@ -160,9 +160,95 @@ attach(L, {
           tell="“Find each kind of boat. Then add.”", reveals="Solves a multi-step problem. Skip if overloaded.", tools=[AR(5)]),
     ],
     "exit": [
-        N("In this problem we recall a fact and its inverse.", "48 and 9.", ["Double 24.", "9 × 8 = 72."], "Read the question aloud.", "Read aloud.", "Writing 8 for 72 ÷ 8. Note it.",
+        N("In this problem we recall a fact and its inverse.", "48 and 6: 8 × 6 = 48, so 48 ÷ 8 = 6.", ["Double 4 × 6 = 24: 48.", "48 ÷ 8: 6 × 8 = 48, so 6."], "Read the question aloud.", "Read aloud.", "Writing 8 for 48 ÷ 8. Note it.",
           reveals="Recalls a fact and its inverse."),
-        N("In this problem we use 5 × 8 = 40.", "56.", ["2 more 8s."], "Read the question aloud.", "Read aloud.", "Writing 42. Note it.", reveals="Derives a fact from a known one."),
+        N("In this problem we use 10 × 8 = 80.", "72: 9 × 8 is 1 less 8 than 10 × 8.", ["1 less 8: 80 − 8."], "Read the question aloud.", "Read aloud.", "Writing 79 (took 1). Note it.", reveals="Derives a fact from a known one."),
     ],
 })
 finish36(L)
+
+
+# ---------------- 26 Nov: visual / concrete support card on every problem, warm-up teacher wording + tools (def-only)
+from lessons import _gd as _gd_s
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide") or ""
+            ng = type(g)(g + _gd_s(support=s))
+            if hasattr(g, "kw"): ng.kw = {**g.kw, "support": s}
+            p["guide"] = ng
+
+
+def WG(intro, steps, point, ell, tier2, watch, tools, support):
+    return _gd_s(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch, tools=tools, support=support)
+
+
+def _x8(n, word="towers"):
+    return S([f"Make {n} cube towers of 8.", f"Count in 8s as you touch each tower: {', '.join(str(8 * i) for i in range(1, n + 1))}."],
+             [f"Number line from 0: draw {n} jumps of 8.", f"Or draw {n} rows of 8 dots (an array).", f"{n} × 8 = {8 * n}."],
+             f"“{n} groups of 8 is {8 * n}. Each 8 is double 4, so it is double {n} × 4 = {4 * n}.”", [AR(n), NL(n)])
+
+
+def _d8(t):
+    n = t // 8
+    return S([f"Take {t} cubes. Snap them into towers of 8.", f"Count the towers: {n}."], [f"Number line 0 to {t}: jumps of 8. Count the jumps: {n}."],
+             f"“{t} ÷ 8 asks how many 8s make {t}. {n} × 8 = {t}.”", [NL(n), AR(n)])
+
+
+_add_support(L, {
+    "prereq": [_x8(2), _d8(16),
+               S(["Make 4 towers of 4 cubes. Count in 4s: 16."], ["Draw 4 rows of 4 dots."], "“4 groups of 4 is 16.”", [{"k": "array", "rows": 4, "cols": 4}])],
+    "ido": [S(["Add a cube tower of 8 at a time. Say the total each time.", "8, 16, 24, 32 … 64."], ["Number line 0 to 64 in jumps of 8.", "Under the 4s track, double each 4s number."],
+              "“Each step adds one more group of 8.”", [NL(8)]),
+            S(["Make 3 rows of 8 counters.", "Turn the mat: 8 rows of 3.", "Split into rows: 24 ÷ 8 = 3; into columns: 24 ÷ 3 = 8."], ["Draw the 3 by 8 array. Write all 4 facts."],
+              "“One array shows 2 × facts and 2 ÷ facts.”", [AR(3)]),
+            S(["Make 5 towers of 8: 40.", "Add 2 more towers: 16 more.", "Count: 56."], ["Array: 5 rows of 8, then 2 more rows. 40 + 16 = 56."],
+              "“7 eights is 5 eights and 2 eights.”", [AR(7), {"k": "numberline", "from": 0, "to": 56, "step": 8, "labels": "all", "jumps": [[0, 40, "5 × 8"], [40, 56, "2 × 8"]]}])],
+    "wedo": [_x8(7),
+             S(["Towers of 8: make 6 (48). Make towers until 56 (7). Snap 72 cubes into 8s (9)."], ["Use the 8s number line: 48, 56, 72 are at jumps 6, 7, 9."],
+               "“Use the 8s to find the missing number.”", [MC, NL(9)]),
+             _x8(5),
+             S(["Make 32 cubes as towers of 4: 8 towers.", "Make 32 cubes as towers of 8: 4 towers."], ["Mark 32 on a 4s track and on the 8s track."],
+               "“32 is 8 fours and 4 eights.”", [{"k": "array", "rows": 4, "cols": 8}, {"k": "array", "rows": 8, "cols": 4}])],
+    "youdo": [S(["Start with 12 towers of 8 (96). Take away 1 tower at a time.", "Say the totals: 88, 80, 72, 64, 56, 48."], ["Number line: jump back 8 from 96."],
+                "“Counting back takes away one 8 each time.”", [NL(12)]),
+              S(["Make 4 towers of 8: 32. Make 8 towers of 8: 64."], ["Double the 4s: 4 × 4 = 16, so 4 × 8 = 32."], "“8s are double 4s.”", [AR(4), AR(8)]),
+              _x8(4),
+              S(["Snap 40 cubes into 8s: 5 towers.", "8 × ? = 80: make towers of 8 until 80: 10."], ["Number line in 8s: 40 at jump 5, 80 at jump 10."], "“Use the fact family.”", [NL(10), MC]),
+              S(["Make 8 rows of 4 seeds (counters).", "Count in 4s or 8s: 32."], ["Draw 8 rows of 4 dots."], "“8 rows of 4 is the same as 4 rows of 8.”", [{"k": "array", "rows": 8, "cols": 4, "showTotal": True}]),
+              S(["Snap 36, 48 and 60 cubes into towers of 8.", "Only 48 makes towers with none left: 6 towers."], ["Number line in 8s: 48 is on a jump; 36 and 60 are not."],
+                "“A number in the 8s makes equal groups of 8.”", [NL(8)]),
+              S(["Build each fact with towers of 8: 9 towers is 72; 8 towers is 64; 6 rows of 8 turned is 8 rows of 6."], ["Array 6 by 8: turn it to 8 by 6."],
+                "“64 ÷ 8 = 8, so 7 is false.”", [AR(9), AR(8), AR(6)]),
+              S(["Make 5 boats of 8 counters: 40.", "Make 8 boats of 4 counters: 32.", "Put them together: 72."], ["Bar model: 40 and 32 make 72."],
+                "“Find each kind of boat, then add.”", [AR(5), {"k": "array", "rows": 8, "cols": 4}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [40, 32], "answer": 72}])],
+    "exit": [_x8(6),
+             S(["Make 10 towers of 8: 80.", "Take 1 tower away: 72."], ["Array: 10 rows of 8, cover 1 row."], "“9 eights is 1 eight less than 10 eights.”", [AR(9), AR(10)])],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply: 7 groups of 2.", steps=["Count in 2s 7 times.", "2, 4 … 14.", "Write 14."], point="7 × 2 is double 7.", ell="Frame: “7 groups of 2 is ___.”",
+       tier2="Use 7 pairs of cubes.", watch="Writing 9. Response: “× means groups of.”", tools=[{"k": "equalgroups", "groups": 7, "each": 2, "total": 14}],
+       support=S(["Make 7 pairs of cubes. Count in 2s."], ["Draw 7 pairs of dots."], "“Double 7 is 14.”", [{"k": "array", "rows": 7, "cols": 2}])),
+    gd(intro="In this box we divide 40 by 10.", steps=["40 is 4 tens.", "How many 10s in 40? 4.", "Write 4."], point="40 ÷ 10 asks how many tens make 40.", ell="Frame: “There are ___ tens in 40.”",
+       tier2="Use 4 rods.", watch="Writing 30. Response: “Divide, not take away.”", tools=[{"k": "bundles", "tens": 4, "ones": 0}],
+       support=S(["Take 40 cubes as rods of 10. Count the rods: 4."], ["Number line: jumps of 10 to 40. Count the jumps."], "“4 tens make 40.”",
+                 [{"k": "numberline", "from": 0, "to": 40, "step": 10, "labels": "all", "jumps": [[0, 10, ""], [10, 20, ""], [20, 30, ""], [30, 40, ""]]}])),
+    gd(intro="In this box we multiply: 3 groups of 5.", steps=["Count in 5s 3 times.", "5, 10, 15.", "Write 15."], point="3 × 5 is 3 equal groups of 5.", ell="Frame: “3 groups of 5 is ___.”",
+       tier2="Show 3 hands.", watch="Writing 8. Response: “× means groups of.”", tools=[{"k": "equalgroups", "groups": 3, "each": 5, "total": 15}],
+       support=S(["Make 3 towers of 5 cubes. Count in 5s."], ["Draw 3 rows of 5 dots."], "“3 fives is 15.”", [{"k": "array", "rows": 3, "cols": 5}])),
+    gd(intro="In this box we subtract 83 − 46.", steps=["83 − 40 = 43.", "43 − 3 = 40.", "40 − 3 = 37."], point="Taking 46 as 40, 3 and 3 uses 40 as a stop.",
+       ell="Frame: “83 take away 46 is ___.”", tier2="Use base 10.", watch="Writing 43 (6 − 3). Response: “Can we take 6 ones from 3 ones?”",
+       tools=[{"k": "column", "op": "-", "a": 83, "b": 46, "mode": "steps"}],
+       support=S(["Build 83 with rods and cubes. Swap 1 rod for 10 cubes.", "Take away 4 rods and 6 cubes.", "Count: 37."], ["Number line: back 40, back 3, back 3."],
+                 "“A ten can be split into 10 ones.”", [{"k": "numberline", "from": 30, "to": 85, "step": 5, "labels": "all", "jumps": [[83, 43, "−40"], [43, 40, "−3"], [40, 37, "−3"]]}])),
+]
