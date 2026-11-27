@@ -17,11 +17,11 @@ TSH = ["Mon", "Tue", "Wed", "Thu", "Fri"]
 
 WARM4 = [
     calc("7 × 8 =", "56", "Times tables", "fluency"),
-    Wm(big("3:00 p.m. = {B} (24-hour time)"), "15:00", "Write 3:00 p.m. in 24-hour time.", "Time", "last week"),
+    Wm(wq("Write 3:00 p.m. in 24-hour time.") + big("{B}"), "15:00", "Write 3:00 p.m. in 24-hour time.", "Time", "last week"),
     Wm(big("A square has sides of 5 cm. Its perimeter is {B} cm."), "20", "Perimeter of a square with 5 cm sides?", "Perimeter", "last month"),
     dict(q='<p class="big">346 + 278 =</p>', a="624", slide="346 + 278 = ___ (column method)", strand="Add 3-digit numbers", when="last term", calc=True),
 ]
-VOTES = dtable(["Color", "Votes"], [["Blue", 8], ["Yellow", 5], ["Green", 13], ["Red", 12]], widths=[170, 120], rh=50, fs=28)
+PETS = dtable(["Pet", "Children"], [["Cats", 6], ["Dogs", 11], ["Fish", 3], ["Birds", 9]], widths=[170, 140], rh=50, fs=28)
 
 L = dict(
     id="G3_Interpret_charts", warm_h=30, check_h=46,
@@ -73,18 +73,18 @@ L = dict(
         dict(stars=2, prompt="How many more children chose dates than pears?", svg=picgraph(["Apples", "Pears", "Dates"], [8, 4, 6], key=2, col="#8fd18a"),
              work=fr("{B} more children"), a="2"),
         dict(stars=3, prompt="Draw the bars. Use the table.", wide=True,
-             svg=bar_graph(["Blue", "Yellow", "Green", "Red"], [None] * 4, 16, step=2, cw=90, gap=30, ylab="Votes", fs=34),
-             work="", a="Bars to 8, 5, 13 and 12."),
-        dict(stars=3, prompt="Use the table. How many votes in all?", svg=VOTES, work=True, a="8 + 5 + 13 + 12 = 38 votes"),
+             svg=bar_graph(["Cats", "Dogs", "Fish", "Birds"], [None] * 4, 12, step=2, cw=90, gap=30, ylab="Children", fs=34),
+             work="", a="Bars to 6, 11 (between 10 and 12), 3 (between 2 and 4) and 9 (between 8 and 10)."),
+        dict(stars=3, prompt="Use the table. How many children in all?", svg=PETS, work=True, a="6 + 11 + 3 + 9 = 29 children"),
     ],
     exit=[
-        dict(wide=True, prompt="1 circle = 2 children. How many children?", svg=picgraph(["Swim"], [8], key=2), work=fr("{B} children"), a="8"),
-        dict(wide=True, prompt="Tiny says: “1 circle stands for 4 children.” Circle True or False.", svg=picgraph(["Run", "Jump"], [6, 4], key=2),
+        dict(prompt="1 circle = 2 children. How many children?", svg=picgraph(["Swim"], [8], key=2), work=fr("{B} children"), a="8"),
+        dict(prompt="Tiny says: “1 circle stands for 4 children.” Circle True or False.", svg=picgraph(["Run", "Jump"], [6, 4], key=2),
              work=TF, a="False. 1 circle = 2 children."),
     ],
 )
-for p in (L["wedo"][1], L["youdo"][6]):
-    p["prompt"] = "Draw the bars: Blue 8, Yellow 5, Green 13, Red 12."
+L["wedo"][1]["prompt"] = "Draw the bars: Blue 8, Yellow 5, Green 13, Red 12."
+L["youdo"][6]["prompt"] = "Draw the bars: Cats 6, Dogs 11, Fish 3, Birds 9."
 L["student_intro"] = "In this lesson we will read picture graphs and bar graphs. We read the key or the scale first."
 finish_warm(L, WARM4, "Times table grid for box 1; a 24-hour clock line for box 2; a square with 4 sides labeled for box 3; base ten for box 4.")
 
@@ -164,13 +164,13 @@ attach(L, {
           "Frame: “It is halfway between 8 and 10.”", "Pencil the odd numbers on the scale.", "Writing 8. Response: “Past 8?”", tell=TS, tools=[{"k": "barchart", "cats": ["Team A", "Team B", "Team C"], "vals": [6, 9, 4], "step": 2, "max": 12, "axis": "Goals"}]),
         N("In this problem we compare 2 rows.", "★★ Dates 6, pears 4 (key 2): 6 − 4 = 2 more.", ["1. Read dates: 6.", "2. Read pears: 4.", "3. 6 − 4 = 2."],
           "Frame: “There are 2 more children.”", "Line up the rows; count the extra symbols in 2s.", "Writing 1 (1 extra symbol). Response: " + TK, tell="“Read both rows first.”", tools=[{"k": "barchart", "mode": "picture", "cats": ["Apples", "Pears", "Dates"], "vals": [8, 4, 6], "key": 2}]),
-        N("In this problem we draw a bar graph.", "★★★ Scale of 2: 8 and 12 on lines; 5 and 13 halfway between (a CCSS test item).",
-          ["1. Read each number in the table.", "2. Find the height on the scale.", "3. Draw each bar with a ruler."], "Frame: “13 is halfway between 12 and 14.”",
+        N("In this problem we draw a bar graph.", "★★★ Scale of 2: 6 on a line; 11, 3 and 9 halfway between 2 lines (a CCSS test item).",
+          ["1. Read each number.", "2. Find the height on the scale.", "3. Draw each bar with a ruler."], "Frame: “11 is halfway between 10 and 12.”",
           "Dots first, then bars.", "Bars for odd numbers on the wrong line. Response: “Halfway between.”", tell="“The scale goes up in 2s.”",
-          reveals="Draws a scaled bar graph. Skip if overloaded.", tools=[{"k": "barchart", "cats": ["Blue", "Yellow", "Green", "Red"], "vals": [0, 0, 0, 0], "step": 2, "max": 16, "axis": "Votes"}]),
-        N("In this problem we find the total from the table.", "★★★ Add all 4: 8 + 12 = 20, 5 + 13 = 18, 20 + 18 = 38.", ["1. Make 10s: 8 + 12.", "2. 5 + 13.", "3. Add the 2 totals."],
-          "Frame: “There are 38 votes in all.”", "Column addition on the grid.", "Adding only 3 numbers. Response: “Tick each number as you add it.”",
-          tell="“Tick each number you add.”", reveals="Adds a data set. Skip if overloaded.", tools=[{"k": "datatable", "cols": ["Votes"], "rows": ["Blue", "Yellow", "Green", "Red"], "data": [[8], [5], [13], [12]], "corner": "Color"}, {"k": "column", "op": "+", "a": 20, "b": 18}]),
+          reveals="Draws a scaled bar graph. Skip if overloaded.", tools=[{"k": "barchart", "cats": ["Cats", "Dogs", "Fish", "Birds"], "vals": [0, 0, 0, 0], "step": 2, "max": 12, "axis": "Children"}]),
+        N("In this problem we find the total from the table.", "★★★ Add all 4: 11 + 9 = 20, 6 + 3 = 9, 20 + 9 = 29.", ["1. Make 10s: 11 + 9.", "2. 6 + 3.", "3. Add the 2 totals."],
+          "Frame: “There are 29 children in all.”", "Column addition on the grid.", "Adding only 3 numbers. Response: “Tick each number as you add it.”",
+          tell="“Tick each number you add.”", reveals="Adds a data set. Skip if overloaded.", tools=[{"k": "datatable", "cols": ["Children"], "rows": ["Cats", "Dogs", "Fish", "Birds"], "data": [[6], [11], [3], [9]], "corner": "Pet"}, {"k": "column", "op": "+", "a": 20, "b": 9}]),
     ],
     "exit": [
         N("In this problem we use a key of 2.", "4 circles, key 2: 8.", ["Read the key.", "Count in 2s."], "Read the question aloud.", "Read aloud; no prompting.",
@@ -179,4 +179,69 @@ attach(L, {
           reveals="Reads the key before deciding.", tools=[{"k": "barchart", "mode": "picture", "cats": ["Run", "Jump"], "vals": [6, 4], "key": 2}]),
     ],
 })
+# Visual / concrete support card for every problem (26 Nov), added to each problem's guide.
+from lessons import _gd as _gd0
+S = lambda concrete, visual, say, ideas, tools: _gd0(support=dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools))
+PG = lambda cats, vals, key: {"k": "barchart", "mode": "picture", "cats": cats, "vals": vals, "key": key}
+BG = lambda cats, vals, step, mx: {"k": "barchart", "cats": cats, "vals": vals, "step": step, "max": mx}
+KEYC = lambda k: f"Put {k} counters on each paper circle. Count all the counters."
+_SUP = {
+    "prereq": [
+        S(["Take 4 counters.", "Share them into 2 equal groups.", "Count 1 group: 2."], ["Draw a bar of 4 squares.", "Split it in half. Shade 1 half."], "“Half means 2 equal parts.”", "Fold a paper strip of 4 squares in half.", [{"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "counters", "n": 4, "rows": 2}]),
+        S(["Take 4 counters.", "Put 1 in each of 4 parts.", "Count 3 parts: 3."], ["Draw a bar of 4 parts.", "Shade 3 parts. Count them."], "“4 in 4 equal parts is 1 each. 3 parts is 3.”", "Find 1 quarter of 4 first.", [{"k": "fractionbar", "den": 4, "shaded": 3}]),
+        S(["Make tally marks with lolly sticks: 2 gates of 5 and 3 more.", "Count the gates in 5s, then the ones."], ["Circle each gate of 5.", "Count 5, 10, 11, 12, 13."], "“A gate is 5. Count in 5s first.”", "Make a gate with 5 sticks: 4 and 1 across.", [{"k": "tally", "n": 13, "hide": True}]),
+    ],
+    "ido": [
+        S([KEYC(4), "Cut a paper circle in half: put 2 counters on it.", "Tuesday: 4 + 4 + 2 = 10."], ["Write 4 in each whole circle.", "Write 2 in the half circle.", "Add."],
+          "“1 circle is 4. Half a circle is half of 4.”", "Count Monday first: 4, 8, 12.", [PG(["Mon", "Tue", "Wed"], [12, 10, 7], 4)]),
+        S(["Build towers of cubes: 6, 3, 8, 5.", "Stand a ruler next to the scale.", "Music tower: between 2 and 4: 3."], ["Lay a ruler across from the top of the bar.", "Write 1, 3, 5 ... in pencil on the scale."],
+          "“The scale goes up in 2s. Halfway between 2 and 4 is 3.”", "Count up the scale in 2s first.", [BG(["Art", "Music", "PE", "Math"], [6, 3, 8, 5], 2, 10)]),
+    ],
+    "wedo": [
+        S([KEYC(2), "Class A: 2, 4, 6. Tiny said 3: is it right?"], ["Point to the key.", "Write 2 in each circle."], "“The key tells what 1 circle is worth.”", "Cover the graph. Read only the key.", [PG(["Class A", "Class B"], [6, 8], 2)]),
+        S(["Build cube towers: 8, 5, 13, 12.", "Stand each tower by the scale to see the height.", "Draw each bar to the top of its tower."], ["Put a dot at each height first.", "5: halfway between 4 and 6.", "Draw the bars with a ruler."],
+          "“The scale goes up in 2s. Odd numbers are halfway between lines.”", "Draw Blue 8 and Red 12 first: they are on lines.", [BG(["Blue", "Yellow", "Green", "Red"], [8, 5, 13, 12], 2, 16)]),
+    ],
+    "youdo": [
+        S([KEYC(2), "Apples: 4 circles: 2, 4, 6, 8."], ["Write 2 in each apple circle.", "Count in 2s."], "“1 circle is 2 children.”", "Count the pears row first: 2, 4.", [PG(["Apples", "Pears", "Dates"], [8, 4, 6], 2)]),
+        S(["Build cube towers: 15, 25, 10.", "Stand them by the scale."], ["Lay a ruler across from the top of the walk bar.", "Read the scale: 15."], "“The scale goes up in 5s.”", "Count up in 5s with a finger.", [BG(["Walk", "Car", "Bus"], [15, 25, 10], 5, 30)]),
+        S(["Put 10 counters on each paper circle.", "Red: 10, 20, 30."], ["Find the key.", "Read the number next to the circle."], "“The key says what 1 circle is.”", "Cover the choices. Read the key first.", [PG(["Red", "Blue"], [30, 20], 10)]),
+        S([KEYC(2), "Half a circle: 1 counter.", "Sara: 2, 4, 6, 7."], ["Write 2 in each whole circle, 1 in the half.", "Add."], "“Half of 2 is 1.”", "Cut a paper circle in half.", [PG(["Sara", "Omar", "Huda"], [7, 4, 9], 2)]),
+        S(["Build cube towers: 6, 9, 4.", "Stand them by the scale.", "Team B: between 8 and 10: 9."], ["Lay a ruler across.", "Write 9 between 8 and 10."], "“Halfway between 8 and 10 is 9.”", "Count up the scale in 2s first.", [BG(["Team A", "Team B", "Team C"], [6, 9, 4], 2, 12)]),
+        S([KEYC(2), "Dates: 6. Pears: 4.", "Line them up: 2 more."], ["Line up the 2 rows.", "Count the extra circle: 1 circle is 2."], "“1 extra circle is 2 more children.”", "Read both rows first, then subtract.", [PG(["Apples", "Pears", "Dates"], [8, 4, 6], 2)]),
+        S(["Build cube towers: 6, 11, 3, 9.", "Stand each tower by the scale.", "Draw each bar to the top of its tower."], ["Put a dot at each height first.", "11: halfway between 10 and 12.", "Draw the bars with a ruler."],
+          "“Odd numbers are halfway between 2 lines.”", "Draw Cats 6 first: it is on a line.", [BG(["Cats", "Dogs", "Fish", "Birds"], [6, 11, 3, 9], 2, 12)]),
+        S(["Take cubes: 6, 11, 3 and 9.", "Make 10s: 11 + 9 = 20. 6 + 3 = 9.", "Count all: 29."], ["Tick each number as you add it.", "Add in columns: 20 + 9."], "“Add all 4 numbers. Tick each one.”", "Add 2 at a time.",
+          [{"k": "datatable", "cols": ["Children"], "rows": ["Cats", "Dogs", "Fish", "Birds"], "data": [[6], [11], [3], [9]], "corner": "Pet", "totals": "cols", "hideTotals": True}]),
+    ],
+    "exit": [
+        S([KEYC(2), "Swim: 2, 4, 6, 8."], ["Write 2 in each circle."], "“1 circle is 2 children.”", "Exit ticket: support only after the student tries alone.", [PG(["Swim"], [8], 2)]),
+        S(["Put 2 counters on the key circle.", "Is it 4? No: False."], ["Point to the key.", "Read the number."], "“The key tells what 1 circle is.”", "Exit ticket: support only after the student tries alone.", [PG(["Run", "Jump"], [6, 4], 2)]),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(L[_sec]), _sec
+    for _p, _s in zip(L[_sec], _ss):
+        _p["guide"] = str(_p.get("guide", "")) + _s
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (26 Nov).
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 7 by 8.", steps=["Read 7 × 8.", "Use 7 × 4 = 28.", "Double it: 56."], point="8 is double 4, so 7 × 8 is double 7 × 4.",
+       ell="Frame: “7 × 8 = ___.”", tier2="Multiplication chart.", watch="Writing 15 (adds). Response: “7 groups of 8.”", tools=[{"k": "multchart", "hit": [7, 8]}, {"k": "array", "rows": 7, "cols": 8, "split": 4, "showTotal": True}],
+       support=dict(concrete=["Make 7 rows of 8 counters.", "Count in 8s: 8, 16 ... 56."], visual=["Draw a 7 by 8 array.", "Split each row into 4 and 4."], say="“Double 28 is 56.”",
+                    ideas="Use 5 × 8 = 40, then 2 more 8s.", tools=[{"k": "array", "rows": 7, "cols": 8, "split": 4, "showTotal": True}])),
+    gd(intro="In this box we write a p.m. time in 24-hour time.", steps=["p.m. is after 12 noon.", "Add 12 to the hour: 3 + 12 = 15.", "Write 15:00."], point="The 24-hour clock keeps counting after 12, so 3 hours after noon is 15:00.",
+       ell="Frame: “3:00 p.m. is ___.”", tier2="A 24-hour time line 0 to 24.", watch="Writing 3:00 or 13:00. Response: “Count on 3 hours from 12.”", tools=[{"k": "clock", "time": "15:00"}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "marks": [12, 15], "jumps": [[12, 15, "+3"]]}],
+       support=dict(concrete=["Use a clock.", "Go round once to 12 noon: say 12.", "Go on 3 more hours: 13, 14, 15."], visual=["Draw a number line 0 to 24.", "Jump 3 from 12 to 15."], say="“After 12 we keep counting: 13, 14, 15.”",
+                    ideas="Do 1:00 p.m. = 13:00 first.", tools=[{"k": "numberline", "from": 0, "to": 24, "step": 1, "marks": [12, 15], "jumps": [[12, 15, "+3"]]}])),
+    gd(intro="In this box we find the perimeter of a square.", steps=["A square has 4 equal sides.", "Each side is 5 cm.", "5 + 5 + 5 + 5 = 20 cm."], point="Perimeter is the distance all the way round, so we add the 4 sides.",
+       ell="Frame: “The perimeter is ___ cm.”", tier2="Draw the square and label every side 5 cm.", watch="Writing 25 (area). Response: “Perimeter goes round the edge: add the sides.”", tools=[{"k": "grid", "cols": 7, "rows": 7}],
+       support=dict(concrete=["Make a square with 4 straws, each 5 cm.", "Lay the straws in a line and measure: 20 cm."], visual=["Draw the square.", "Write 5 on every side.", "Count on in 5s round the square."], say="“Walk round the edge: 5, 10, 15, 20.”",
+                    ideas="Use 4 × 5 = 20.", tools=[{"k": "grid", "cols": 7, "rows": 7}])),
+    gd(intro="In this box we add 346 and 278.", steps=["Ones: 6 + 8 = 14. Exchange 10 ones.", "Tens: 4 + 7 + 1 = 12. Exchange 10 tens.", "Hundreds: 3 + 2 + 1 = 6. Write 624."], point="10 ones make 1 ten and 10 tens make 1 hundred, so we exchange twice.",
+       ell="Frame: “346 + 278 = ___.”", tier2="Base 10 blocks on a place value mat.", watch="Writing 5114 (no exchange). Response: “14 ones: exchange 10 ones.”", tools=[{"k": "column", "op": "+", "a": 346, "b": 278}],
+       support=dict(concrete=["Make 346 and 278 with base 10 blocks.", "Exchange 10 ones for 1 ten, and 10 tens for 1 hundred.", "Count: 624."], visual=["Draw a place value chart.", "Draw the dots and ring each 10."], say="“We exchange when a place has 10 or more.”",
+                    ideas="Round to check: 350 + 280 = 630.", tools=[{"k": "pvchart", "digits": 346}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 finish(L)

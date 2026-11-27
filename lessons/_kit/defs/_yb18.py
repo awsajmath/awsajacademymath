@@ -291,6 +291,7 @@ def rect_parts(widths, shaded=(), w=200, h=110, vertical=True, write=False):
             b += f'<rect x="4" y="{y:.1f}" width="{w}" height="{hh:.1f}" fill="{SHADE if i in shaded else "white"}" stroke="{INK}" stroke-width="2.6" data-cell="0"/>'
         pos += k
     out = svg._svg(w + 8, h + 8, b)
+    if len(widths) > 1 and len(set(widths)) == 1 and set(range(len(widths))) <= set(shaded): out = svg.whole_ring(out, 4, 4, w, h)
     return W(out) if write else out
 
 
@@ -300,7 +301,8 @@ def square_grid(r, c, shaded=(), s=110):
     for i in range(r * c):
         x, y = 4 + (i % c) * s / c, 4 + (i // c) * s / r
         b += f'<rect x="{x:.1f}" y="{y:.1f}" width="{s/c:.1f}" height="{s/r:.1f}" fill="{SHADE if i in shaded else "white"}" stroke="{INK}" stroke-width="2.6" data-cell="0"/>'
-    return svg._svg(s + 8, s + 8, b)
+    out = svg._svg(s + 8, s + 8, b)
+    return svg.whole_ring(out, 4, 4, s, s) if r * c > 1 and set(range(r * c)) <= set(shaded) else out
 
 
 def square_x(shaded=(), s=110):
@@ -323,7 +325,9 @@ def circle_parts(angles, shaded=(), r=58):
         b += (f'<path d="M{cx},{cy} L{x0:.1f},{y0:.1f} A{r},{r} 0 {1 if a > 180 else 0} 1 {x1:.1f},{y1:.1f} Z" '
               f'fill="{SHADE if i in shaded else "white"}" stroke="{INK}" stroke-width="2.6"/>')
         a0 = a1
-    return svg._svg(2 * r + 8, 2 * r + 8, b)
+    out = svg._svg(2 * r + 8, 2 * r + 8, b)
+    if len(set(angles)) == 1 and set(range(len(angles))) <= set(shaded): out = svg.whole_ring(out, 4, 4, 2 * r, 2 * r, shape="circle")
+    return out
 
 
 def tri4(shaded=(), s=130):

@@ -14,6 +14,8 @@ RU = {"k": "ruler", "unit": "cm", "length": 15}
 PW = lambda w, p: {"k": "barmodel", "mode": "partwhole", "whole": w, "parts": p, "unit": "cm"}
 COL = lambda nums: {"k": "column", "op": "+", "a": nums[0], "b": nums[1]}
 WORK = dict(multistep=True)
+SB = lambda sides, u="cm": {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": sides, "unit": u, "answer": sum(sides)}
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
 P = lambda u="cm": fr("Perimeter = {B} " + u)
 
 
@@ -27,9 +29,8 @@ def ushape():
 WARM4 = [
     calc("7 × 3 =", "21", "Multiply", "fluency"),
     Wm(wq("Write the time.", clock(10, 22, r=96), "{B}"), "10:22", "What time does the clock show?", "Time to the minute", "last month"),
-    dict(q='<p class="big">2,468 + 1,357</p>', a="3,825", slide="2,468 + 1,357 = ___ (column method)", strand="Add 4-digit numbers",
-         when="last term", calc=True),
-    Wm(wq("Find the missing side.", lsh(9, 6, 5, 2, show=(0, 1, 3, 4, 5), hide=(2,), size=240), "{B} cm"), "4", "Bottom 9 cm, top 5 cm: the step is ___", "Missing lengths", "last week"),
+    calc("468 + 357 =", "825", "Add 3-digit numbers", "last term"),
+    Wm(wq("Write the number.", None, "100 more than 562 = {B}"), "662", "100 more than 562 = ___", "Place value", "last week"),
 ]
 
 L = dict(
@@ -64,7 +65,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Find the perimeter.", svg=lsh(10, 8, 6, 3, show=(0, 1, 4, 5)), work=P(), a="36 cm (6 + 3 + 4 + 5 + 10 + 8)", **WORK),
-        dict(prompt="Find the perimeter.", svg=rect(15, 12), work=fr("15 + 12 = {B}") + fr("{B} × 2 = {B} cm"), a="27; 27 × 2 = 54 cm", **WORK),
+        dict(prompt="Find the perimeter.", svg=rect(15, 12), work=fr("15 + 12 = {B}") + fr("{B} × 2 = {B} cm"), a="27; 27 × 2 = 54 cm", multistep=False),
         dict(prompt="A garden is a rectangle. It is 9 m long and 6 m wide. Find the perimeter.", svg=None, work=P("m"), a="30 m (9 + 6 + 9 + 6)", multistep=False),
         dict(prompt="Perimeter is the number of squares inside a shape. Circle True or False.", svg=None, work=TF, a="False. Perimeter is the distance around."),
     ],
@@ -74,17 +75,17 @@ L = dict(
         dict(stars=1, prompt="Find the perimeter.", svg=lsh(9, 7, 4, 3), work=P(), a="32 cm (4 + 3 + 5 + 4 + 9 + 7)", multistep=False),
         dict(stars=2, prompt="Find the perimeter.", svg=lsh(12, 8, 7, 5, show=(0, 1, 2, 4, 5)), work=P(), a="40 cm (right side 3 cm)", **WORK),
         dict(stars=2, prompt="Find the perimeter.", svg=lsh(11, 10, 5, 4, show=(0, 1, 4, 5)), work=P(), a="42 cm (step 6 cm, right side 6 cm)", **WORK),
-        dict(stars=2, prompt="A rug is a rectangle. It is 8 feet long and 5 feet wide. Find the perimeter.", svg=None, work=P("feet"), a="26 feet", multistep=False),
+        dict(stars=2, prompt="A rug is a rectangle. It is 10 feet long and 4 feet wide. Find the perimeter.", svg=None, work=P("feet"), a="28 feet", multistep=False),
         dict(stars=3, prompt="Find the perimeter.", svg=ushape(), work=P(), a="40 cm (3 + 4 + 3 + 4 + 3 + 7 + 9 + 7)", **WORK),
         dict(stars=3, prompt="A sign has 8 equal sides. Each side is 4 inches. Find the perimeter.", svg=None, work=P("inches"), a="32 inches (8 × 4)", multistep=False),
     ],
     exit=[
-        dict(wide=True, prompt="Find the perimeter.", svg=lsh(10, 8, 7, 3, hide=(2,)), work=P(), a="36 cm (missing side 3 cm)", **WORK),
-        dict(wide=True, prompt="A rectangle is 7 cm long and 5 cm wide. Find the perimeter.", svg=None, work=P(), a="24 cm", multistep=False),
+        dict(prompt="Find the perimeter.", svg=lsh(11, 8, 7, 2, hide=(2,)), work=P(), a="38 cm (missing side 4 cm)", multistep=False),
+        dict(prompt="A rectangle is 7 cm long and 5 cm wide. Find the perimeter.", svg=None, work=P(), a="24 cm", multistep=False),
     ],
 )
 L["student_intro"] = "In this lesson we will find the perimeter of shapes. We find the missing sides, then add all the sides."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a clock for box 2, grid paper for box 3 and a bar model card for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a clock for box 2, base 10 blocks for box 3 and a place value chart for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y4 · Spring · Block 2 · Step 7 · Calculate the perimeter of rectilinear shapes"
 L["guide_url"] = "https://drive.google.com/file/d/1Sr9UsmRT874it1LxwVyDqYK5ouoV0M8y/view"
@@ -93,7 +94,7 @@ L["guide"] = guide(
     dnm="every side counts, even when it has no number: find it first (opposite sides, part and whole). Tick each side as you add it, go around in order, and write the unit.",
     model="A labeled shape: trace the outline with a finger, write each length on its side, tick it as you add.",
     avoid="Teaching (length + width) × 2 as a rule before students can add all the sides; mixing perimeter with area (squares inside).",
-    strands=["multiply (fluency)", "time to the minute (last month)", "add 4-digit numbers (last term)", "missing lengths (last week)"],
+    strands=["multiply (fluency)", "time to the minute (last month)", "add 3-digit numbers (last term)", "place value (last week)"],
     checks=["8 + 5 + 8 + 5 = 26.", "Perimeter is the distance around.", "Finds a missing side (10 − 7)."],
     gate="if students cannot find a missing side, go back to part and whole: the 2 parts make the whole side.",
     vocab=[("perimeter", "the distance all the way around a shape"), ("side", "a straight edge of a shape"),
@@ -111,7 +112,7 @@ L["guide"] = guide(
     stuck="Give the missing side, or smaller numbers. Add in pairs on grid paper. Use the column method for big totals.",
     indep="Check every student's first ★ problem within 2 minutes. Grid paper beside every problem. Read each question aloud.",
     skip="Protect: find missing sides, add every side once, write the unit. Leave the U shape and the octagon until the L shapes are secure.",
-    exits=["36 cm: finds the missing side, then adds all 6 sides.", "24 cm: adds 4 sides of a rectangle with no picture."],
+    exits=["38 cm: finds the missing side (4 cm), then adds all 6 sides.", "24 cm: adds 4 sides of a rectangle with no picture."],
     show="Show Tiny's 19 cm shape. “Is 19 cm right? Which sides did Tiny forget?” (The step and the left side: 28 cm.)",
     stems="“Perimeter is the distance all the way around.” “The missing side is ___ because ___.” “I add all the sides: ___ = ___ cm.”",
     support="Grid paper, a ruler, string to go around a shape, a colored pencil to tick sides, a column method card.",
@@ -123,12 +124,12 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: perimeter, side, rec
                       tier2="Students lay string around a shape, then straighten it and measure it with a ruler.",
                       watch="Students who count squares inside. Response: “Perimeter is the outside path, a length.”")
 
-attach(L, {
+_NOTES = {
     "prereq": [
         N("In this problem we add 4 numbers.", "Add in pairs: 8 + 5 = 13, 13 + 13 = 26.", ["Add 8 + 5 = 13.", "Add the other 8 + 5 = 13.", "13 + 13 = 26."],
           "Frame: “8 + 5 + 8 + 5 = 26.”", "Use a number line.", "Writing 13. Response: “Add all 4 numbers.”", tools=[GR]),
         N("In this problem we say what perimeter is.", "Perimeter is the distance around the edge, a length.", ["Trace a shape on your desk.", "Circle the first one."],
-          "Frame: “Perimeter is the distance all the way around.”", "Walk a finger around the desk edge.", "Circling the space inside. Response: “That is area.”"),
+          "Frame: “Perimeter is the distance all the way around.”", "Walk a finger around the desk edge.", "Circling the space inside. Response: “That is area.”", tools=[{"k": "shapes2d", "shape": "rectangle", "show": ["sides"]}]),
         N("In this problem we find a missing side.", "The bottom (10) is the whole; the top (7) is a part: 10 − 7 = 3 cm.", ["Whole: 10.", "Part: 7.", "10 − 7 = 3."],
           "Frame: “It is a part, so I subtract.”", "Use 2 paper strips.", "Writing 17. Response: “Part or whole?”", tools=[PW(10, [7, "?"])]),
     ],
@@ -150,7 +151,7 @@ attach(L, {
         N("In this problem there is no picture.", "Draw a rectangle: 9, 6, 9, 6; add all 4: 30 m.", ["Draw and label a rectangle.", "Add 9 + 6 + 9 + 6.", "Write 30 m."],
           "Frame: “The perimeter is 30 m.”", "Sketch the rectangle on grid paper.", "Writing 15 or 54. Response: “Draw it. How many sides?”", tools=[GR]),
         N("In this problem we check a statement.", "Squares inside is area; perimeter is the distance around.", ["Think: around or inside?", "Circle False."],
-          "Frame: “Perimeter is the distance around, so it is false.”", "Trace the edge, then shade the inside.", "Circling True. Response: “Squares inside is area.”"),
+          "Frame: “Perimeter is the distance around, so it is false.”", "Trace the edge, then shade the inside.", "Circling True. Response: “Squares inside is area.”", tools=[{"k": "grid", "cols": 5, "rows": 3}]),
     ],
     "youdo": [
         N("In this problem we find a rectangle's perimeter.", "6 + 4 + 6 + 4 = 20 cm.", ["Label all 4 sides.", "Add them.", "Write 20 cm."],
@@ -163,8 +164,8 @@ attach(L, {
           "Frame: “The missing side is 3 cm. The perimeter is 40 cm.”", "Write the 3 on the shape first.", "37 (left out a side). Response: “Find every side first.”", tell="“Find the missing side first.”", tools=[PW(8, [5, "?"]), GR]),
         N("In this problem 2 sides are missing.", "Step = 11 − 5 = 6; right = 10 − 4 = 6; all 6 sides: 42 cm.", ["1. Step: 11 − 5 = 6.", "2. Right side: 10 − 4 = 6.", "3. Add all 6 sides: 42 cm."],
           "Frame: “The perimeter is 42 cm.”", "Write each missing side on the shape.", "Adding only 4 sides. Response: “Count the sides.”", tell="“Find both missing sides first.”", tools=[GR]),
-        N("In this problem there is no picture.", "Draw a rectangle 8 by 5; 8 + 5 + 8 + 5 = 26 feet.", ["Draw and label it.", "Add all 4 sides.", "Write 26 feet."],
-          "Frame: “The perimeter is 26 feet.”", "Sketch on grid paper.", "Writing 40 (8 × 5, area). Response: “Around, not inside.”", tell="“Draw it first. Write feet.”", tools=[GR]),
+        N("In this problem there is no picture.", "Draw a rectangle 10 by 4; 10 + 4 + 10 + 4 = 28 feet.", ["Draw and label it.", "Add all 4 sides.", "Write 28 feet."],
+          "Frame: “The perimeter is 28 feet.”", "Sketch on grid paper.", "Writing 40 (10 × 4, area). Response: “Around, not inside.”", tell="“Draw it first. Write feet.”", tools=[GR]),
         N("In this problem the shape has 8 sides.", "The unlabeled inner side matches the other inner side (4); all 8 sides: 40 cm.", ["Find the missing inner side: 4.", "Add all 8 sides in order.", "Write 40 cm."],
           "Frame: “The perimeter is 40 cm.”", "Tick each side with a pencil.", "Missing the inner sides (29). Response: “Trace inside the U too.”",
           tell="“Trace into the U and out again.”", reveals="Adds many sides. Skip if overloaded.", tools=[GR]),
@@ -173,9 +174,102 @@ attach(L, {
           tell="“Draw it. Count the sides.”", reveals="Solves a perimeter word problem. Skip if overloaded.", tools=[GR]),
     ],
     "exit": [
-        N("In this problem 1 side is missing.", "10 − 7 = 3; all 6 sides: 36 cm.", ["Missing side.", "Add all sides."], "Read the question aloud.",
-          "Read aloud; no prompting.", "33 (left out a side). Note it.", reveals="Finds a missing side, then adds all sides."),
-        N("In this problem there is no picture.", "7 + 5 + 7 + 5 = 24 cm.", ["Draw it.", "Add 4 sides."], "Read the question aloud.",
-          "Read aloud.", "Writing 12 or 35. Note it.", reveals="Uses equal opposite sides."),
+        N("In this problem 1 side is missing.", "The bottom (11) is the whole and the top (7) is a part: 11 − 7 = 4 cm. Then every side counts once: 38 cm.",
+          ["Find the missing side: 11 − 7 = 4.", "Add all 6 sides in order.", "Write 38 cm."], "Read the question aloud.",
+          "Read aloud; no prompting.", "34 (left out a side). Note it.", reveals="Finds a missing side, then adds all sides.", tools=[PW(11, [7, "?"]), GR]),
+        N("In this problem there is no picture.", "A rectangle has 2 pairs of equal sides: 7 + 5 + 7 + 5 = 24 cm.", ["Draw and label a rectangle.", "Add 4 sides.", "Write 24 cm."], "Read the question aloud.",
+          "Read aloud.", "Writing 12 or 35. Note it.", reveals="Uses equal opposite sides.", tools=[GR]),
     ],
-})
+}
+
+# Every perimeter problem also opens a bar model with this shape's sides as the parts (the total is the perimeter).
+_SIDES = {
+    "ido": [[8, 5, 8, 5], [7, 3, 3, 6, 10, 9], [5, 2, 3, 4, 8, 6]],
+    "wedo": [[6, 3, 4, 5, 10, 8], [15, 12, 15, 12], ([9, 6, 9, 6], "m"), None],
+    "youdo": [[6, 4, 6, 4], [5, 5, 5, 5], [4, 3, 5, 4, 9, 7], [7, 5, 5, 3, 12, 8], [5, 4, 6, 6, 11, 10], ([10, 4, 10, 4], "feet"),
+              [3, 4, 3, 4, 3, 7, 9, 7], ([4] * 8, "inches")],
+    "exit": [[7, 2, 4, 6, 11, 8], [7, 5, 7, 5]],
+}
+for _sec, _ls in _SIDES.items():
+    for _n, _sd in zip(_NOTES[_sec], _ls):
+        if _sd is None: continue
+        _sd, _u = _sd if isinstance(_sd, tuple) else (_sd, "cm")
+        _n["tools"] = [SB(_sd, _u)] + [t for t in _n.get("tools", []) if t is not GR][:1] + [GR]
+_ST = lambda sides, u="cm": [SB(sides, u)]
+_RECT = lambda w, h, u="cm": S(["Lay 4 strips of paper as a rectangle: " + f"{w}, {h}, {w}, {h} {u}.", "Walk a finger around and say each side.", "Add the 4 strips: " + f"{2 * (w + h)} {u}."],
+                               ["Draw the rectangle on grid paper.", "Write a number on every side.", "Tick each side as you add."],
+                               "“Opposite sides are equal. We add all 4 sides.”", f"Add in pairs: {w} + {h} = {w + h}, then double.", _ST([w, h, w, h], u))
+_LSH = lambda sides, miss, say: S(["Make the shape with straws or strips, one strip for each side.", "Find the missing side: " + miss + ".", f"Lay all {len(sides)} strips end to end in a line. Measure: {sum(sides)} cm."],
+                                  ["Trace the outline with a colored pencil.", "Write the missing length on its side.", "Tick each side as you add: " + " + ".join(map(str, sides)) + "."],
+                                  say, "Count the sides first and write the count. Then check you added that many numbers.", _ST(sides))
+_SUP = {
+    "prereq": [
+        S(["Make 8, 5, 8 and 5 with base 10.", "Join 8 and 5: 13. Join the other 8 and 5: 13.", "13 + 13 = 26."], ["Draw a number line.", "Jump 8, 5, 8, 5 from 0."],
+          "“Add in pairs: 8 + 5 twice.”", "Make 10: 8 + 2, then 3 more.", [{"k": "numberline", "from": 0, "to": 30, "step": 1, "labels": [0, 10, 20, 30], "jumps": [[0, 8, "+8"], [8, 13, "+5"], [13, 21, "+8"], [21, 26, "+5"]]}]),
+        S(["Walk around the edge of a rug.", "Run a finger around the edge of a book."], ["Draw a rectangle.", "Trace the edge in red: perimeter.", "Shade the inside: not perimeter."],
+          "“Perimeter is the distance all the way around.”", "Put string around a book, then straighten it.", [{"k": "shapes2d", "shape": "rectangle", "show": ["sides"]}]),
+        S(["Use 2 strips: 10 cm and 7 cm.", "Line them up at one end.", "The extra part is 3 cm."], ["Draw a bar of 10.", "Show a part of 7.", "The other part is 3."],
+          "“The bottom is the whole. The top is a part. Part + part = whole.”", "Count on from 7 to 10: 3.", [PW(10, [7, "?"])]),
+    ],
+    "ido": [
+        _RECT(8, 5),
+        _LSH([7, 3, 3, 6, 10, 9], "10 − 7 = 3", "“Missing side first. Then every side counts once.”"),
+        _LSH([5, 2, 3, 4, 8, 6], "8 − 5 = 3 and 2 + 4 = 6", "“Tiny went part of the way around. Perimeter is all the way around.”"),
+    ],
+    "wedo": [
+        _LSH([6, 3, 4, 5, 10, 8], "10 − 6 = 4 and 8 − 3 = 5", "“Find both missing sides. Then add all 6.”"),
+        _RECT(15, 12),
+        _RECT(9, 6, "m"),
+        S(["Make a shape with 6 square tiles.", "Run a finger around the edge: perimeter.", "Touch the tiles inside: area, not perimeter."],
+          ["Draw a rectangle on grid paper.", "Trace the edge in red.", "Shade the squares inside in blue."],
+          "“Perimeter is around. Squares inside is area.”", "Ask: “Is a length around or inside?”", [{"k": "grid", "cols": 5, "rows": 3}]),
+    ],
+    "youdo": [
+        _RECT(6, 4),
+        S(["Lay 4 strips of 5 cm in a square.", "Count in 5s: 5, 10, 15, 20."], ["Draw the square.", "Write 5 cm on every side.", "Add: 5 + 5 + 5 + 5."],
+          "“All 4 sides are equal: 4 sides of 5 cm.”", "4 × 5 = 20 is the same as 5 + 5 + 5 + 5.", _ST([5, 5, 5, 5])),
+        _LSH([4, 3, 5, 4, 9, 7], "none, every side has a number", "“Go around in order. Tick each side.”"),
+        _LSH([7, 5, 5, 3, 12, 8], "8 − 5 = 3", "“The right side and the drop make the left side.”"),
+        _LSH([5, 4, 6, 6, 11, 10], "11 − 5 = 6 and 10 − 4 = 6", "“Find both missing sides. Then add all 6.”"),
+        _RECT(10, 4, "feet"),
+        _LSH([3, 4, 3, 4, 3, 7, 9, 7], "the 2 sides of the U are both 4", "“Go into the U and out again. 8 sides.”"),
+        S(["Lay 8 strips of 4 in a ring (8 sides).", "Count in 4s: 4, 8 ... 32."], ["Draw 8 sides.", "Write 4 on each side.", "Count in 4s."],
+          "“8 equal sides, each 4 inches: 8 × 4.”", "Use the 4s column of a multiplication chart.", [{"k": "shapes2d", "shape": "octagon", "show": ["sides"]}, {"k": "multchart", "hit": [8, 4]}]),
+    ],
+    "exit": [
+        _LSH([7, 2, 4, 6, 11, 8], "11 − 7 = 4", "Exit ticket: support only after the student tries alone."),
+        _RECT(7, 5),
+    ],
+}
+_SUP["exit"][1]["say"] = "Exit ticket: support only after the student tries alone."
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(_NOTES[_sec]), _sec
+    for _n, _s in zip(_NOTES[_sec], _ss):
+        _n["support"] = _s
+attach(L, _NOTES)
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (27 Nov).
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply.", steps=["Read 7 × 3.", "Think 7 groups of 3.", "Count in 3s 7 times.", "Write 21."],
+       point="7 × 3 is 7 groups of 3: 3, 6, 9, 12, 15, 18, 21.", ell="Frame: “7 × 3 = ___.”", tier2="Give a multiplication chart, 3s column.",
+       watch="Writing 10 (7 + 3). Response: “7 groups of 3, not 7 + 3.”", tools=[{"k": "multchart", "hit": [7, 3]}, {"k": "equalgroups", "groups": 7, "each": 3, "total": 21}],
+       support=S(["Make 7 groups of 3 counters.", "Count in 3s: 21."], ["Draw 7 rows of 3 dots.", "Count in 3s."], "“× means groups of.”", "Start with 5 × 3 = 15, then 2 more threes.",
+                 [{"k": "equalgroups", "groups": 7, "each": 3, "total": 21}])),
+    gd(intro="In this box we read the time.", steps=["Find the hour hand: past 10.", "Count the minutes in 5s: 5, 10, 15, 20.", "Count on 2 more: 22.", "Write 10:22."],
+       point="The short hand shows the hour. The long hand shows the minutes: count in 5s, then 1s.", ell="Frame: “It is ___ : ___.”", tier2="Give a clock with movable hands.",
+       watch="Writing 4:50 (hands swapped). Response: “The short hand is the hour.”", tools=[{"k": "clock", "time": "10:22"}],
+       support=S(["Set a real clock to 10:22.", "Move the long hand from 12, counting in 5s, then 1s."], ["Draw a clock.", "Write 5, 10, 15 ... next to the numbers."],
+                 "“Count the minutes in 5s, then in 1s.”", "Read 10:20 first, then 2 more minutes.", [{"k": "clock", "time": "10:22"}])),
+    gd(intro="In this box we add 3-digit numbers.", steps=["Write 468 + 357 in columns.", "Ones: 8 + 7 = 15. Exchange 10 ones for 1 ten.", "Tens: 6 + 5 + 1 = 12. Exchange 10 tens for 1 hundred.", "Hundreds: 4 + 3 + 1 = 8: 825."],
+       point="We exchange 10 ones for 1 ten and 10 tens for 1 hundred.", ell="Frame: “468 + 357 = ___.”", tier2="Give base 10 blocks and a place value chart.",
+       watch="Writing 715 (no exchange). Response: “15 ones: exchange 10 ones for 1 ten.”", tools=[{"k": "column", "op": "+", "a": 468, "b": 357}],
+       support=S(["Make 468 and 357 with base 10.", "Put the ones together and exchange.", "Put the tens together and exchange.", "Count: 825."],
+                 ["Draw a place value chart.", "Draw both numbers as counters.", "Ring 10 ones, then 10 tens."],
+                 "“10 ones make 1 ten. 10 tens make 1 hundred.”", "Try 68 + 57 first.", [{"k": "pvchart", "digits": 468}])),
+    gd(intro="In this box we find 100 more.", steps=["Read 100 more than 562.", "Find the hundreds digit: 5.", "1 more hundred: 6 hundreds.", "Write 662."],
+       point="100 more changes the hundreds digit. The tens and ones stay the same.", ell="Frame: “100 more than 562 is ___.”", tier2="Give base 10 blocks: 5 hundreds, 6 tens, 2 ones.",
+       watch="Writing 563 or 572. Response: “100 is 1 hundred. Which digit is the hundreds?”", tools=[{"k": "pvchart", "digits": 562}],
+       support=S(["Make 562 with base 10.", "Add 1 hundred flat.", "Count: 662."], ["Draw a number line from 500 to 700.", "Jump 100 from 562."],
+                 "“+ 100 is 1 more hundred.”", "Do 62 + 100 first.", [{"k": "numberline", "from": 500, "to": 700, "step": 10, "labels": [500, 600, 700], "marks": [562], "jumps": [[562, 662, "+100"]]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

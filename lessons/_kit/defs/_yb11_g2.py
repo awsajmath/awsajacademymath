@@ -1,6 +1,6 @@
 """Helpers for batch yb11, the G2 W13 upgrades (Apply number bonds within 10, Add and subtract on a number line,
 Estimate on a number line to 1,000). Not a lesson (leading underscore): imported by those defs."""
-from svg import _svg
+from svg import _svg, whole_ring
 
 F = 'font-family="Andika, sans-serif"'
 INK, SHADE = "#222", "#8fc3f0"
@@ -11,7 +11,8 @@ def frac_bar(n, k, W=300, h=60):
     w = W / n
     body = ''.join(f'<rect x="{4 + i * w:.1f}" y="4" width="{w:.1f}" height="{h}" fill="{SHADE if i < k else "white"}" '
                    f'stroke="{INK}" stroke-width="2.6"/>' for i in range(n))
-    return _svg(W + 8, h + 8, body)
+    out = _svg(W + 8, h + 8, body)
+    return whole_ring(out, 4, 4, W, h) if n > 1 and k >= n else out
 
 
 def pairs(n, r=13, gap=34, color="#2f6fd6"):

@@ -407,7 +407,9 @@ def fbar(n, shaded, cell=60, col=BLU, col2="#f4f4f4", fs=26, labels=None):
     for j in range(n):
         x = 6 + j * cell
         b += f'<rect x="{x}" y="6" width="{cell}" height="{cell}" fill="{col if j < shaded else col2}" stroke="{INK}" stroke-width="2.4" data-cell="0"/>'
-    return nc(svg._svg(12 + n * cell, cell + 12, b))
+    out = svg._svg(12 + n * cell, cell + 12, b)
+    if n > 1 and shaded >= n: out = svg.whole_ring(out, 6, 6, n * cell, cell)
+    return nc(out)
 
 
 # ---------------------------------------------------------------- K: hands of 5, groups of 5

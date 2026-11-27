@@ -4,7 +4,7 @@ and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: rows of w
 mixed numbers line up), < > circles, mixed number cards with write-in order rows and a number line from 1 to 3."""
 from lessons import SBOX, BOX, choices, _gd as _gd_old  # noqa: F401
 from defs._yb18 import nc, gd as _gd, upgrade, Wm, wq, calc as wcalc
-from defs._yb24 import finish as yfinish
+from defs._yb24 import finish as yfinish, fwords
 from lessons import coins_svg
 import svg as SV
 from defs._w09_g3g4 import M, O, mbars, cmp, nl, xeq, cards2, order_row, bubble, says_t, ord_boxes, row, col
@@ -253,9 +253,15 @@ L["youdo"][3] = dict(stars=2, prompt="Circle all the numbers greater than 3 2/4.
 WARM4 = [
     wcalc("7 × 6 =", "42", "Multiplication facts", "fluency"),
     Wm(wq("Write the time.", SV.clock(4, 45, r=70), "{B}"), "4:45", "Write the time: the hour hand is near 5, the minute hand on 9.", "Time", "last term"),
+<<<<<<< HEAD
     Wm(wq("Count the money.", coins_svg([100, 25, 25], grade="Grade 3"), "QR {B} and {B} dh"), "QR 1 and 50 dh",
        "Count the money: QR 1 note, 25 dh, 25 dh. QR ___ and ___ dh", "Money", "last month"),
     wcalc("2,456 + 1,378 =", "3,834", "Addition (4-digit)", "last week"),
+=======
+    Wm(wq("Count the money.", coins_svg([100, 25, 25]), "QR {B} and {B} dh"), "QR 1 and 50 dh",
+       "Count the money: a QR 1 note, 25 dh, 25 dh. QR ___ and ___ dh", "Money", "last month"),
+    wcalc("345 + 278 =", "623", "Addition", "last week"),
+>>>>>>> origin/qw4
 ]
 upgrade(L, {
     "prereq": [
@@ -314,7 +320,98 @@ upgrade(L, {
              steps=["Find the smallest whole.", "Same wholes: compare the quarters.", "Write in order."]),
     ],
 }, WARM4, "In this lesson we will compare and order mixed numbers. We look at the whole numbers first.",
-   "Multiplication chart for 7 × 6; a clock to move; QR coins and a note; the column grid for 2,456 + 1,378.",
+   "Multiplication chart for 7 × 6; a clock to move; a QR 1 note and 25 dh coins; the column grid for 345 + 278.",
    learn=dict(intro="In this part we learn 3 words: whole number, mixed number, compare.",
               point="The fraction in a mixed number is always less than 1 whole, so the whole numbers decide first. Only when the wholes are the same do the fractions decide."))
+# Visual / concrete support card for every problem (26 Nov). Fractions in words (fwords stacks any left).
+S = lambda concrete, visual, say, ideas, tools: _gd_old(support=dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools))
+_SUP = {
+    "prereq": [
+        S(["Take 2 fraction strips cut into eighths.", "Shade 3 eighths on one, 5 eighths on the other.", "Lay them side by side."], ["Draw 2 bars of 8 equal parts.", "Shade 3 and 5 parts.", "The longer shading is greater."],
+          "“Same size parts. 5 parts is more than 3 parts.”", "Use 8 cubes: 3 red, then 5 red.", [{"k": "fractionlines", "dens": [8], "marks": ["3/8", "5/8"]}]),
+        S(["Make a tower of 7 cubes and a tower of 4 cubes.", "Put the open hand mouth toward the taller tower."], ["Draw a number line 0 to 10.", "Mark 4 and 7. 7 is further right."],
+          "“7 is greater than 4. The open side faces 7.”", "Read it aloud with a partner.", [{"k": "compare", "a": 7, "b": 4}]),
+        S(["Take 3 paper strips cut into quarters.", "Shade 2 whole strips and 1 quarter.", "Count: 2 wholes and 1 quarter."], ["Tick each full bar.", "Count the parts in the last bar."],
+          "“Full bars are wholes. The last bar shows the fraction.”", "Say it: “2 and 1 quarter.”", [{"k": "mixedfrac", "whole": 2, "num": 1, "den": 4}]),
+    ],
+    "ido": [
+        S(["Make 2 and 1 third with fraction strips: 2 full strips and 1 third.", "Make 1 and 2 thirds below it.", "Line them up: the top row is longer."],
+          ["Draw the 2 rows of bars.", "Circle the whole bars in each row.", "2 wholes beats 1 whole."], "“Any fraction is less than 1 whole, so the wholes decide.”",
+          "Cover the fractions and compare 2 and 1.", [{"k": "fractionlines", "dens": [3], "to": 3, "marks": ["2 1/3", "1 2/3"]}]),
+        S(["Make 1 and 1 quarter and 1 and 3 quarters with strips.", "The 1 whole strips match.", "Compare the last strips: 1 quarter and 3 quarters."],
+          ["Draw the 2 rows.", "Cross out the 2 whole bars: they are the same.", "Compare the shaded quarters."], "“Same wholes, so the fractions decide.”",
+          "Use 4 cubes: 1 red, then 3 red.", [{"k": "fractionlines", "dens": [4], "to": 2, "marks": ["1 1/4", "1 3/4"]}]),
+        S(["Write the 4 numbers on cards.", "Sort the cards by the whole number: 1, 3, 3, 5.", "The two 3s: compare 3 sixths and 4 sixths."],
+          ["Draw a number line 0 to 6.", "Mark each number near its whole.", "Read them from left to right."], "“Wholes first. Same wholes: compare the sixths.”",
+          "Order only 1 and 1 sixth, and 5 and 2 sixths first.", [{"k": "fractionlines", "dens": [6], "to": 6, "marks": ["3 4/6", "5 2/6", "1 1/6", "3 3/6"]}]),
+    ],
+    "wedo": [
+        S(["Make 3 and 2 fifths and 2 and 4 fifths with fifth strips.", "Line them up at the start.", "Which row is longer?"], ["Count the whole bars: 3 and 2.", "Write the sign."],
+          "“2 and 4 fifths needs 1 more fifth to make 3. So it is less.”", "Count on in fifths from 2 and 4 fifths to 3.", [{"k": "fractionlines", "dens": [5], "to": 4, "marks": ["3 2/5", "2 4/5"]}]),
+        S(["Make 6 and 7 ninths and 6 and 2 ninths: 6 cubes each, then 7 and 2 red cubes.", "The 6s match.", "7 ninths is more."], ["Draw 2 bars of 9 parts.", "Shade 7 and 2.", "Is the sentence right?"],
+          "“Work it out first. Then check the sign.”", "Say the sentence aloud: “6 and 7 ninths is less than 6 and 2 ninths.” Is it true?", [{"k": "fractionlines", "dens": [9], "to": 7, "marks": ["6 7/9", "6 2/9"]}]),
+        S(["Make a floor number line from 1 to 3 with tape.", "Mark 4 equal steps between each whole.", "Stand on 1 and 1 quarter, 2 and 1 quarter, 2 and 3 quarters."],
+          ["Draw the line from 1 to 3.", "Find the whole first.", "Count on the quarters and draw the arrow."], "“The whole tells us where to start. The quarters tell us how far.”",
+          "Mark the halfway point between 1 and 2 first.", [{"k": "numberline", "from": 1, "to": 3, "den": 4, "labels": "all"}]),
+        S(["Make 3 and 1 tenth: 3 full strips and 1 tenth.", "Make 2 and 9 tenths: 2 full strips and 9 tenths.", "Line them up: 3 and 1 tenth is longer."],
+          ["Draw 3 bars and a bit, and 2 bars and almost 1 more.", "Compare the wholes."], "“Tiny compared the tenths. We compare the wholes first.”",
+          "2 and 9 tenths is 1 tenth less than 3.", [{"k": "fractionlines", "dens": [10], "to": 4, "marks": ["3 1/10", "2 9/10"]}]),
+    ],
+    "youdo": [
+        S(["Make each row with half strips.", "Count the full strips, then the half."], ["Tick each full bar.", "Write wholes and 1 half for each row.", "Compare the wholes."],
+          "“3 and 1 half. 2 and 1 half. 3 wholes is more.”", "Say each number aloud before you write.", [{"k": "mixedfrac", "whole": 3, "num": 1, "den": 2}, {"k": "mixedfrac", "whole": 2, "num": 1, "den": 2}]),
+        S(["Make 1 and 4 fifths and 1 and 2 fifths with strips.", "The 1 whole strips match.", "Compare 4 fifths and 2 fifths."], ["Cover the whole bars.", "Compare the last bars."],
+          "“Same wholes: 4 fifths is more than 2 fifths.”", "Count the shaded parts in each last bar.", [{"k": "fractionlines", "dens": [5], "to": 2, "marks": ["1 4/5", "1 2/5"]}]),
+        S(["Make 7 and 5 with cubes.", "Make 13 and 6 with cubes.", "The fractions are less than 1 cube each."], ["Circle the wholes: 7 and 5, 13 and 6.", "The greater whole wins."],
+          "“8 ninths is less than 1 whole. 13 wholes beats 6 wholes.”", "Cover the fractions with a finger.", [{"k": "compare", "a": 13, "b": 6}]),
+        S(["Make 3 and 2 quarters with strips.", "Make each other number and lay it under.", "Longer than 3 and 2 quarters: circle it."], ["Draw a number line 2 to 5 in quarters.", "Mark 3 and 2 quarters.", "Numbers to the right are greater."],
+          "“Check every number. There can be more than one answer.”", "Start with 4 and 1 quarter: 4 wholes.", [{"k": "fractionlines", "dens": [4], "to": 5, "marks": ["3 2/4", "3 3/4", "2 3/4", "4 1/4", "3 1/4"]}]),
+        S(["Write the 4 numbers on cards.", "4 fifths has 0 wholes: it goes first.", "Sort by wholes. The two 2s: compare 1 fifth and 4 fifths."], ["Draw a number line 0 to 8.", "Mark each number.", "Read left to right."],
+          "“A fraction with no whole is the smallest.”", "Order the two 2s first.", [{"k": "fractionlines", "dens": [5], "to": 7, "marks": ["2 4/5", "7 1/5", "4/5", "2 1/5"]}]),
+        S(["Write the 4 numbers on cards.", "Greatest whole first: the two 3s.", "Compare 5 eighths and 1 eighth."], ["Draw a number line 0 to 4.", "Mark each number.", "Read right to left."],
+          "“Greatest first. Same wholes: compare the eighths.”", "Point to the arrow: greatest to smallest.", [{"k": "fractionlines", "dens": [8], "to": 4, "marks": ["3 5/8", "1 7/8", "3 1/8", "2 3/8"]}]),
+        S(["Make 3 and 2 fifths and 1 and 4 fifths with strips.", "Line them up.", "Which row is longer?"], ["Draw 3 bars and a bit, and 1 bar and a bit.", "Circle the wholes."],
+          "“4 fifths is less than 1 whole. 3 wholes is more than 1 whole and 4 fifths.”", "Read Amir's words aloud: do they compare the wholes?", [{"k": "fractionlines", "dens": [5], "to": 4, "marks": ["3 2/5", "1 4/5"]}]),
+        S(["Make a floor number line from 2 to 5.", "Stand on 2 and 3 fifths, then on 4 and 1 fifth.", "Step anywhere between them: say the number."], ["Draw a number line from 2 to 5 in fifths.", "Mark both ends.", "Pick a point between."],
+          "“Any number with 3 wholes is between them.”", "Try 3 first.", [{"k": "numberline", "from": 2, "to": 5, "den": 5, "labels": "all", "marks": ["2 3/5", "4 1/5"]}]),
+    ],
+    "exit": [
+        S(["Make each pair with fraction strips.", "Compare the wholes. Same wholes: compare the fractions."], ["Draw the pair as bars.", "Which row is longer?"],
+          "“Wholes first. Then the fractions.”", "Exit ticket: support only after the student tries alone.", [{"k": "fractionlines", "dens": [10], "to": 5, "marks": ["2 3/5", "2 4/5", "4 1/2", "2 1/2"]}]),
+        S(["Write the 3 numbers on cards.", "Sort by wholes: 1, 1, 2.", "The two 1s: compare 1 quarter and 3 quarters."], ["Draw a number line 1 to 3 in quarters.", "Mark each number."],
+          "“Smallest whole first. Same wholes: compare the quarters.”", "Exit ticket: support only after the student tries alone.", [{"k": "fractionlines", "dens": [4], "to": 3, "marks": ["1 3/4", "2 1/4", "1 1/4"]}]),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(L[_sec]), _sec
+    for _p, _s in zip(L[_sec], _ss):
+        _p["guide"] = str(_p.get("guide", "")) + _s
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (26 Nov).
+L["warm4_guides"] = [
+    _gd_old(intro="In this box we multiply 7 by 6.", steps=["Read 7 × 6.", "Use 5 × 6 = 30.", "Add 2 more 6s: 42."],
+            point="7 × 6 is 7 groups of 6: 5 sixes and 2 more sixes.", ell="Frame: “7 × 6 = ___.”", tier2="Multiplication chart, 6s column.",
+            watch="Writing 13 (adds). Response: “7 groups of 6, not 7 add 6.”", tools=[{"k": "multchart", "col": 6, "hit": [7, 6]}, {"k": "array", "rows": 7, "cols": 6, "showTotal": True}],
+            support=dict(concrete=["Make 7 rows of 6 counters.", "Count in 6s: 6, 12 ... 42."], visual=["Draw 7 rows of 6 dots.", "Ring 5 rows: 30. Add 2 rows: 12."],
+                         say="“7 × 6 is 5 sixes and 2 more sixes.”", ideas="Start with 6 × 6 = 36, then add 6.", tools=[{"k": "array", "rows": 7, "cols": 6, "split": 5, "showTotal": True}])),
+    _gd_old(intro="In this box we read the time.", steps=["The minute hand is on 9: 45 minutes.", "The hour hand is just before 5: still 4.", "Write 4:45."],
+            point="The hour hand has not reached 5, so the hour is still 4. The minute hand on 9 is 45 minutes past.", ell="Frame: “It is ___ : ___.”", tier2="A clock to move. Count in 5s round to 9.",
+            watch="Writing 5:45. Response: “Has the hour hand reached 5?”", tools=[{"k": "clock", "time": "4:45"}],
+            support=dict(concrete=["Use a real clock.", "Move the minute hand round in 5s to 9: 45.", "Look at the hour hand: before 5."], visual=["Draw the clock.", "Write 5, 10, 15 ... round the edge."],
+                         say="“Quarter to 5 is 4:45.”", ideas="Show 4:00 first, then move to 4:45.", tools=[{"k": "clock", "time": "4:45"}])),
+    _gd_old(intro="In this box we count the money.", steps=["The note is QR 1.", "25 dh + 25 dh = 50 dh.", "Write QR 1 and 50 dh."],
+            point="QR 1 is 100 dh. The coins make 50 dh, half a riyal.", ell="Frame: “It is QR ___ and ___ dh.”", tier2="Real or paper QR 1 note and 25 dh coins.",
+            watch="Writing QR 3 (counts each piece as 1). Response: “What is each coin worth?”", tools=[{"k": "coins", "coins": [25, 25], "bills": [1]}],
+            support=dict(concrete=["Put down a QR 1 note and 2 coins of 25 dh.", "Count the coins: 25, 50.", "Say: QR 1 and 50 dh."], visual=["Draw the note and 2 coins.", "Write 25 on each coin.", "Add the coins."],
+                         say="“Count the note first, then the coins.”", ideas="Show that 4 coins of 25 dh make QR 1.", tools=[{"k": "coins", "coins": [25, 25], "bills": [1]}])),
+    _gd_old(intro="In this box we add 345 and 278.", steps=["Ones: 5 + 8 = 13. Exchange 10 ones.", "Tens: 4 + 7 + 1 = 12. Exchange 10 tens.", "Hundreds: 3 + 2 + 1 = 6. Answer 623."],
+            point="10 ones make 1 ten and 10 tens make 1 hundred, so we exchange.", ell="Frame: “345 + 278 = ___.”", tier2="Base 10 blocks on a place value mat.",
+            watch="Writing 5113 (no exchange). Response: “13 ones: exchange 10 ones for 1 ten.”", tools=[{"k": "column", "op": "+", "a": 345, "b": 278}, {"k": "pvchart", "digits": 345}],
+            support=dict(concrete=["Make 345 and 278 with base 10 blocks.", "Put the ones together: exchange 10 ones.", "Put the tens together: exchange 10 tens.", "Count: 623."],
+                         visual=["Draw a place value chart.", "Draw dots for each number.", "Ring 10 ones and 10 tens."], say="“We exchange when a place has 10 or more.”",
+                         ideas="Round first: 350 + 280 = 630, so the answer is near 630.", tools=[{"k": "column", "op": "+", "a": 345, "b": 278}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
 yfinish(L)
+for _w in L["warm4"]: _w["guide"] = fwords(_w["guide"])

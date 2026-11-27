@@ -167,7 +167,8 @@ def frac_bar(d, shade=0, w=520, h=70, split=1, lab=None, fs=26, shade2=0):
     if lab:
         body += sfrac(w / 2, y0 + h + 40, lab[0], lab[1], fs)
         hh = y0 + h + 40 + fs + 12
-    return svg._svg(w, hh, body)
+    out = svg._svg(w, hh, body)
+    return svg.whole_ring(out, x0, y0, w - 2 * x0, h) if d > 1 and shade >= d else out
 
 
 def stack_svgs(*svgs, gap=12):

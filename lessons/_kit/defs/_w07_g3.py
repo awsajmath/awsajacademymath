@@ -157,7 +157,10 @@ def rparts(cuts, w=300, h=110, shade=(), vertical=True, write=False, fill=C1):
         else:
             body += f'<rect x="6" y="{6 + a * h:.1f}" width="{w}" height="{(b - a) * h:.1f}" fill="{f}" stroke="#222" stroke-width="3"/>'
     body += f'<rect x="6" y="6" width="{w}" height="{h}" fill="none" stroke="#222" stroke-width="4"/>'
-    return _wr(svg._svg(w + 12, h + 12, body), write)
+    out = svg._svg(w + 12, h + 12, body)
+    n_ = len(xs) - 1
+    if n_ > 1 and set(range(n_)) <= set(shade) and len({round(xs[i + 1] - xs[i], 4) for i in range(n_)}) == 1: out = svg.whole_ring(out, 6, 6, w, h)
+    return _wr(out, write)
 
 
 def cparts(fracs, r=70, shade=(), fill=C1, write=False):

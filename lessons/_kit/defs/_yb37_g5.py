@@ -49,7 +49,8 @@ def split_bar(d, shade, k, pick=0, w=540, h=72, fs=26, lab=None):
     if lab:
         body += sfrac(w / 2, y0 + h + 40, lab[0], lab[1], fs)
         hh = y0 + h + 40 + fs + 12
-    return svg._svg(w, hh, body)
+    out = svg._svg(w, hh, body)
+    return svg.whole_ring(out, x0, y0, w - 2 * x0, h) if d > 1 and shade >= d else out
 
 
 def rect_pic(top, side, w=300, h=150, fs=26, fill="#d6ecd0", unit="m"):
