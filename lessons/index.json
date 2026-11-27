@@ -2737,6 +2737,17 @@
    "ccss": "4.NF.B.3"
   },
   {
+   "id": "G2_Subtract_money",
+   "grade": "G2",
+   "title": "Subtract money (riyals and dirhams)",
+   "path": "lessons/g2-subtract-money-us-dollars-cents/",
+   "sheet": "lessons/g2-subtract-money-us-dollars-cents/sheet.pdf",
+   "extra": "lessons/g2-subtract-money-us-dollars-cents/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 3 · Summer Block 2 · Step 4",
+   "ccss": "2.MD.C.8"
+  },
+  {
    "id": "G2_Subtract_two_numbers_across_a_10",
    "grade": "G2",
    "title": "Subtract two numbers (across a 10)",
@@ -3659,6 +3670,17 @@
    "slides": 20,
    "wrm": "WRM Year 4 · Spring Block 4 · Step 8",
    "ccss": "3.NF.A.1, 4.NF.C.6"
+  },
+  {
+   "id": "G3_Hundredths_as_fractions",
+   "grade": "G3",
+   "title": "Hundredths as fractions",
+   "path": "lessons/g3-hundredths-as-fractions/",
+   "sheet": "lessons/g3-hundredths-as-fractions/sheet.pdf",
+   "extra": "lessons/g3-hundredths-as-fractions/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 4 · Spring Block 4 · Step 7",
+   "ccss": "3.NF.A.1, 4.NF.C.5"
   },
   {
    "id": "G3_Hundredths_on_a_place_value_chart",
