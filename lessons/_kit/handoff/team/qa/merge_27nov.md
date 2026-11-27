@@ -58,3 +58,10 @@ Rendered lesson folders: took ours on conflict, then re-rendered each lesson who
   answer line now wraps ("QR _ and _ dh"); 0 FAIL.
 - 26 lessons re-rendered (resolved defs + conflicted folders + clean both-side defs): audit 0 missing,
   check_decimals 0 FAIL, check_layout 0 FAIL.
+
+## qw5 round 2 (G4)
+- 47 conflicting files: defs/g4_multiply_by_10_100_and_1000.py + rendered files in 12 G4 folders.
+- qw5 had merged drafts-w09 and written its own whole-number support cards / warm4_guides on top of the earlier
+  whole-number resolution (same problems; refined wording, convert rows [1, 10, 13], compare bar for the tree,
+  money tool for the notes box). Took qw5's version for all 7 hunks: whole numbers kept, no decimals.
+- 12 lessons re-rendered: audit 0 missing, check_decimals 0 FAIL, check_layout 0 FAIL.
