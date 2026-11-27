@@ -395,9 +395,17 @@ ${main}${tw}</body></html>`;
     const inner = gbl => { const c = gbl.cloneNode(true); const s = c.querySelector('.gsub'); const sub = s ? s.textContent.replace(/:\s*$/, '').trim() : '';
       if (s) s.remove(); let h = c.innerHTML.trim(); const m = h.match(/^<p>([\s\S]*)<\/p>$/); if (m && !/<p>/.test(m[1])) h = m[1].trim(); return { sub, h }; };
     const stepsOf = h => { const box = document.createElement('div'); box.innerHTML = h;
-      const lis = box.querySelectorAll('li'); if (lis.length) return [...lis].map(li => li.innerHTML.replace(/^\s*\d+[.)]\s*/, '').trim());
-      const t = box.innerHTML, bits = t.split(/(?:^|\s)\d+[.)]\s+/).map(x => x.trim()).filter(Boolean);
-      return bits.length > 1 ? bits : [t]; };
+      const lis = box.querySelectorAll('li'); if (lis.length) return [...lis].map((li, i) => li.innerHTML.replace(new RegExp('^\\s*' + (i + 1) + '[.)]\\s+'), '').trim());   // only its own number ("84. Circle" stays)
+      // "1. Start at 16. 2. Jump 4 to 20. 3. ..." -> the steps: find 1., 2., 3. ... in order, so a number that ends a
+      // sentence ("at 16.") stays in its step (QA 27 Nov: splitting on every "N. " dropped those numbers)
+      const t = box.innerHTML, at = []; let pos = 0;
+      for (let k = 1; k < 30; k++) {
+        const re = new RegExp('(^|\\s)' + k + '[.)]\\s+', 'g'); re.lastIndex = pos; const m = re.exec(t); if (!m) break;
+        at.push([m.index + m[1].length, m.index + m[0].length]); pos = m.index + m[0].length;
+      }
+      const bits = at.map((a, i) => t.slice(a[1], i + 1 < at.length ? at[i + 1][0] : t.length).trim()).filter(Boolean);
+      if (at.length && t.slice(0, at[0][0]).trim()) bits.unshift(t.slice(0, at[0][0]).trim());   // a lead-in before "1."
+      return bits.length > 1 ? bits : [t.replace(/^\s*1[.)]\s+/, '')]; };
     [...host.children].forEach(b => {
       if (b.matches('.gtools')) { P.tools = b; return; }
       if (b.matches('.gsupport')) { P.support = b; return; }
