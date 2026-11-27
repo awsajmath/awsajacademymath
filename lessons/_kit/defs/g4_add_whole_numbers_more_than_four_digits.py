@@ -387,3 +387,84 @@ L["warm4_guides"] = [
                     "“Perimeter: all 4 sides.”", [{"k": "grid", "cols": 8, "rows": 6}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "hit": [7, 8]}, {"k": "array", "rows": 7, "cols": 8, "split": 4, "showTotal": True}, {"k": "column", "op": "x", "a": "7", "b": "8"}],
+        [{"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "23,456"}, {"k": "arrowcards", "n": 23456, "split": True}, {"k": "numberline", "from": 20000, "to": 30000, "step": 1000, "labels": "ends", "marks": [23456]}],
+        [{"k": "numberline", "from": 46000, "to": 47000, "step": 100, "labels": "ends", "marks": [46382]}, {"k": "pvchart", "digits": 46382}],
+        [{"k": "grid", "cols": 8, "rows": 6}, {"k": "array", "rows": 6, "cols": 8, "showTotal": True}, {"k": "areatiles", "cols": 8, "rows": 6}],
+    ],
+    "prereq": [
+        [{"k": "column", "op": "+", "a": 413, "b": 203, "mode": "steps"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "413"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [413, 203], "answer": 616}],
+        [{"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": 12}, {"k": "numberline", "from": 10, "to": 20, "step": 1, "labels": "ends", "marks": [12]}, {"k": "arrowcards", "n": 12, "split": True}],
+        [{"k": "column", "op": "+", "a": 4714, "b": 4561, "mode": "steps"}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "4,714"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [4714, 4561], "answer": 9275}],
+    ],
+    "ido": [
+        [{"k": "column", "op": "+", "a": 26584, "b": 13201, "mode": "steps"}, {"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "26,584"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [26584, 13201], "answer": 39785}],
+        [{"k": "column", "op": "+", "a": 25367, "b": 14448, "mode": "steps"}, {"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "25,367"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [25367, 14448], "answer": 39815}],
+        [{"k": "column", "op": "+", "a": 324846, "b": 12475, "mode": "steps"}, {"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "324,846"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [324846, 12475], "answer": 337321}],
+    ],
+    "wedo": [
+        [{"k": "column", "op": "+", "a": 8113, "b": 3926, "mode": "steps"}, {"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "8,113"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [8113, 3926], "answer": 12039}],
+        [{"k": "column", "op": "+", "a": 17654, "b": 2935, "mode": "steps"}, {"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "17,654"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [17654, 2935], "answer": 20589}],
+        [{"k": "numberline", "from": 5000, "to": 10000, "step": 1000, "open": True, "jumps": [[5368, 5370, "+ 2"], [5370, 5400, "+ 30"], [5400, 6000, "+ 600"], [6000, 10000, "+ 4,000"]]}, {"k": "barmodel", "mode": "partwhole", "whole": 10000, "parts": [5368, "?"], "answer": 4632}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [53640, 12930]}, {"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "53,640"}, {"k": "numberline", "from": 50000, "to": 60000, "step": 1000, "labels": "ends", "marks": [53640]}],
+    ],
+    "youdo": [
+        [{"k": "column", "op": "+", "a": 43215, "b": 25432, "mode": "steps"}, {"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "43,215"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [43215, 25432], "answer": 68647}],
+        [{"k": "column", "op": "+", "a": 36458, "b": 21327, "mode": "steps"}, {"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "36,458"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [36458, 21327], "answer": 57785}],
+        [{"k": "column", "op": "+", "a": 52764, "b": 8349, "mode": "steps"}, {"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "52,764"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [52764, 8349], "answer": 61113}],
+        [{"k": "column", "op": "+", "a": 245768, "b": 132453, "mode": "steps"}, {"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "245,768"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [245768, 132453], "answer": 378221}],
+        [{"k": "numberline", "from": 48000, "to": 52000, "step": 500, "labels": "ends", "marks": [49500, 50000, 51050, 51100]}, {"k": "pvchart", "digits": 49500}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [31250, 19800], "answer": 51050}],
+        [{"k": "column", "op": "+", "a": 23450, "b": 8675, "mode": "steps"}, {"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "23,450"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [23450, 8675], "answer": 32125}],
+        [{"k": "column", "op": "+", "a": 35480, "b": 32490, "mode": "steps"}, {"k": "pvchart", "digits": "35480"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [35480, 32490, 42630], "unit": "fans", "answer": 110600}],
+        [{"k": "column", "op": "+", "a": 46375, "b": 28519, "mode": "steps"}, {"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "46,375"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [46375, 28519], "answer": 74894}],
+    ],
+    "exit": [
+        [{"k": "column", "op": "+", "a": 32461, "b": 4352, "mode": "steps"}, {"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "32,461"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [32461, 4352], "answer": 36813}],
+        [{"k": "column", "op": "+", "a": 54937, "b": 23592, "mode": "steps"}, {"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "54,937"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [54937, 23592], "answer": 78529}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 7, "cols": 8, "split": 4, "showTotal": True}, {"k": "array", "rows": 7, "cols": 8, "split": 4, "showTotal": True}),
+        ({"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "23,456"}, {"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "23,456"}),
+        ({"k": "numberline", "from": 46000, "to": 47000, "step": 100, "labels": "ends", "marks": [46382, 46500]}, {"k": "numberline", "from": 46000, "to": 47000, "step": 100, "labels": "ends", "marks": [46382, 46500]}),
+        ({"k": "grid", "cols": 8, "rows": 6}, {"k": "grid", "cols": 8, "rows": 6}),
+    ],
+    "prereq": [
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "413"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "413"}),
+        ({"k": "pvchart", "cols": ["T", "O"], "digits": "12"}, {"k": "tenframe", "count": 10, "count2": 2}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "4,714"}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "4,714"}),
+    ],
+    "ido": [
+        ({"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "26,584"}, {"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "26,584"}),
+        ({"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "25,367"}, {"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "25,367"}),
+        ({"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "324,846"}, {"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "324,846"}),
+    ],
+    "wedo": [
+        ({"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "8,113"}, {"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "8,113"}),
+        ({"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "17,654"}, {"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "17,654"}),
+        ({"k": "numberline", "from": 5000, "to": 10000, "step": 1000, "open": True, "jumps": [[5368, 5370, "+ 2"], [5370, 5400, "+ 30"], [5400, 6000, "+ 600"], [6000, 10000, "+ 4,000"]]}, {"k": "numberline", "from": 5000, "to": 10000, "step": 1000, "open": True, "jumps": [[5368, 5370, "+ 2"], [5370, 5400, "+ 30"], [5400, 6000, "+ 600"], [6000, 10000, "+ 4,000"]]}),
+        ({"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "53,640"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [53640, 12930]}),
+    ],
+    "youdo": [
+        ({"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "43,215"}, {"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "43,215"}),
+        ({"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "36,458"}, {"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "36,458"}),
+        ({"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "52,764"}, {"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "52,764"}),
+        ({"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "245,768"}, {"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "245,768"}),
+        ({"k": "pvchart", "digits": 49500}, {"k": "numberline", "from": 48000, "to": 52000, "step": 500, "labels": "ends", "marks": [49500, 50000, 51050, 51100]}),
+        ({"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "23,450"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [23450, 8675], "answer": 32125}),
+        ({"k": "pvchart", "digits": "35480"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [35480, 32490, 42630], "unit": "fans", "answer": 110600}),
+        ({"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "46,375"}, {"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "46,375"}),
+    ],
+    "exit": [
+        ({"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "32,461"}, {"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "32,461"}),
+        ({"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "54,937"}, {"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "54,937"}),
+    ],
+})
+# ---- end best tools ----

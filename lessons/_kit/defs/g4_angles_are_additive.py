@@ -283,3 +283,84 @@ L["warm4_guides"] = [
                      "“Jump to the hour first.”", [{"k": "clock", "time": "3:35", "to": "4:10"}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 9, "hit": [8, 9]}, {"k": "array", "rows": 8, "cols": 9, "showTotal": True}, {"k": "countingstick", "step": 9}],
+        [{"k": "fractionlines", "dens": [2, 4], "marks": ["1/2"]}, {"k": "fractionstrips", "dens": [1, 2, 4], "line": "1/2"}, {"k": "fractionbar", "den": 4, "shaded": 2}],
+        [{"k": "column", "op": "+", "a": 456, "b": 278}, {"k": "base10", "a": 456, "b": 278, "op": "+"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 456}],
+        [{"k": "clock", "time": "3:35", "to": "4:10"}, {"k": "timeline", "start": "3:35", "end": "4:10", "ticks": 5}],
+    ],
+    "prereq": [
+        [{"k": "numberline", "from": 30, "to": 90, "step": 5, "labels": "all", "jumps": [[35, 40, "5"], [40, 90, "50"]]}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [35, "?"], "unit": "", "answer": 55}, {"k": "pvchart", "digits": "90"}],
+        [{"k": "numberline", "from": 40, "to": 80, "step": 5, "labels": "all", "jumps": [[45, 55, "+10"], [55, 65, "+10"], [65, 75, "+10"]]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [45, 30], "answer": 75}, {"k": "pvchart", "digits": "45"}],
+        [{"k": "angle", "deg": 90}, {"k": "protractor", "deg": 90}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}],
+    ],
+    "ido": [
+        [{"k": "angle", "deg": 75, "split": 30}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [30, 45], "unit": "°", "answer": 75}, {"k": "protractor", "deg": 75}],
+        [{"k": "angle", "deg": 90, "split": 60}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [60, "?"], "unit": "°", "answer": 30}, {"k": "protractor", "deg": 90}],
+        [{"k": "angle", "deg": 120, "split": 85}, {"k": "barmodel", "mode": "partwhole", "whole": 120, "parts": [85, "?"], "unit": "°", "answer": 35}, {"k": "protractor", "deg": 120}],
+    ],
+    "wedo": [
+        [{"k": "angle", "deg": 90, "split": 50}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [50, 40], "unit": "°", "answer": 90}, {"k": "protractor", "deg": 90}],
+        [{"k": "angle", "deg": 90, "split": 25}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [25, "?"], "unit": "°", "answer": 65}, {"k": "protractor", "deg": 90}],
+        [{"k": "angle", "deg": 140, "split": 70}, {"k": "barmodel", "mode": "partwhole", "whole": 140, "parts": [70, "?"], "unit": "°", "answer": 70}, {"k": "protractor", "deg": 140}],
+        [{"k": "angle", "deg": 90, "split": 35}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [35, "?"], "unit": "°", "answer": 55}, {"k": "protractor", "deg": 90}],
+    ],
+    "youdo": [
+        [{"k": "angle", "deg": 80, "split": 20}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [20, 60], "unit": "°", "answer": 80}, {"k": "protractor", "deg": 80}],
+        [{"k": "angle", "deg": 90, "split": 40}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [40, "?"], "unit": "°", "answer": 50}, {"k": "protractor", "deg": 90}],
+        [{"k": "angle", "deg": 90, "split": 35}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [35, 55], "unit": "°", "answer": 90}, {"k": "protractor", "deg": 90}],
+        [{"k": "angle", "deg": 150, "split": 90}, {"k": "barmodel", "mode": "partwhole", "whole": 150, "parts": [90, "?"], "unit": "°", "answer": 60}, {"k": "protractor", "deg": 150}],
+        [{"k": "angle", "deg": 110, "split": 45}, {"k": "barmodel", "mode": "partwhole", "whole": 110, "parts": [45, "?"], "unit": "°", "answer": 65}, {"k": "protractor", "deg": 110}],
+        [{"k": "angle", "deg": 90, "split": 30}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [30, 30, 30], "unit": "°", "answer": 90}, {"k": "protractor", "deg": 90}],
+        [{"k": "angle", "deg": 90, "split": 65}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [25, 40, "?"], "unit": "°", "answer": 25}, {"k": "protractor", "deg": 90}],
+        [{"k": "angle", "deg": 75, "split": 35}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [35, 40], "unit": "°", "answer": 75}, {"k": "protractor", "deg": 75}],
+    ],
+    "exit": [
+        [{"k": "angle", "deg": 70, "split": 45}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [45, 25], "unit": "°", "answer": 70}, {"k": "protractor", "deg": 70}],
+        [{"k": "angle", "deg": 90, "split": 30}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [30, "?"], "unit": "°", "answer": 60}, {"k": "protractor", "deg": 90}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 8, "cols": 9, "showTotal": True}, {"k": "array", "rows": 8, "cols": 9, "showTotal": True}),
+        ([{"k": "paperfold", "shape": "strip", "parts": 4, "shade": 2}, {"k": "fractionbar", "den": 4, "shaded": 2}], {"k": "fractionbar", "den": 4, "shaded": 2}),
+        ([{"k": "base10", "a": 456, "b": 278, "op": "+"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 456}], {"k": "numberline", "from": 450, "to": 750, "step": 50, "open": True, "jumps": [[456, 656, "+200"], [656, 726, "+70"], [726, 734, "+8"]]}),
+        ({"k": "clock", "time": "3:35", "to": "4:10"}, [{"k": "timeline", "start": "3:35", "end": "4:10", "ticks": 5}, {"k": "clock", "time": "3:35", "to": "4:10"}]),
+    ],
+    "prereq": [
+        ([{"k": "base10", "a": 90, "b": 35, "op": "-"}, {"k": "pvchart", "digits": "90"}], {"k": "numberline", "from": 30, "to": 90, "step": 5, "labels": "all", "jumps": [[35, 40, "5"], [40, 90, "50"]]}),
+        ([{"k": "base10", "a": 45, "b": 30, "op": "+"}, {"k": "pvchart", "digits": "45"}], {"k": "numberline", "from": 40, "to": 80, "step": 5, "labels": "all", "jumps": [[45, 55, "+10"], [55, 65, "+10"], [65, 75, "+10"]]}),
+        ({"k": "angle", "deg": 90}, {"k": "angle", "deg": 50}),
+    ],
+    "ido": [
+        ({"k": "angle", "deg": 75, "split": 30}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [30, 45], "unit": "°", "answer": 75}),
+        ({"k": "angle", "deg": 90, "split": 60}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [60, "?"], "unit": "°", "answer": 30}),
+        ({"k": "angle", "deg": 120, "split": 85}, {"k": "barmodel", "mode": "partwhole", "whole": 120, "parts": [85, "?"], "unit": "°", "answer": 35}),
+    ],
+    "wedo": [
+        ({"k": "angle", "deg": 90, "split": 50}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [50, 40], "unit": "°", "answer": 90}),
+        ({"k": "angle", "deg": 90, "split": 25}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [25, "?"], "unit": "°", "answer": 65}),
+        ({"k": "angle", "deg": 140, "split": 70}, {"k": "barmodel", "mode": "partwhole", "whole": 140, "parts": [70, "?"], "unit": "°", "answer": 70}),
+        ({"k": "angle", "deg": 90, "split": 35}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [35, "?"], "unit": "°", "answer": 55}),
+    ],
+    "youdo": [
+        ({"k": "angle", "deg": 80, "split": 20}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [20, 60], "unit": "°", "answer": 80}),
+        ({"k": "angle", "deg": 90, "split": 40}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [40, "?"], "unit": "°", "answer": 50}),
+        ({"k": "angle", "deg": 90, "split": 35}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [35, 55], "unit": "°", "answer": 90}),
+        ({"k": "angle", "deg": 150, "split": 90}, {"k": "barmodel", "mode": "partwhole", "whole": 150, "parts": [90, "?"], "unit": "°", "answer": 60}),
+        ({"k": "angle", "deg": 110, "split": 45}, {"k": "barmodel", "mode": "partwhole", "whole": 110, "parts": [45, "?"], "unit": "°", "answer": 65}),
+        ({"k": "angle", "deg": 90, "split": 30}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [30, 30, 30], "unit": "°", "answer": 90}),
+        ({"k": "angle", "deg": 90, "split": 65}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [25, 40, "?"], "unit": "°", "answer": 25}),
+        ({"k": "angle", "deg": 75, "split": 35}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [35, 40], "unit": "°", "answer": 75}),
+    ],
+    "exit": [
+        ({"k": "angle", "deg": 70, "split": 45}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [45, 25], "unit": "°", "answer": 70}),
+        ({"k": "angle", "deg": 90, "split": 30}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [30, "?"], "unit": "°", "answer": 60}),
+    ],
+})
+# ---- end best tools ----

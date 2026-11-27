@@ -897,6 +897,83 @@ G4["warm4_guides"] = [
                      tools=[{"k": "clock", "time": "8:10", "to": "8:45"}, {"k": "numberline", "from": 10, "to": 45, "step": 5, "labels": "all", "jumps": [[10, 40, "+30"], [40, 45, "+5"]], "label": "Time line: minutes after 8"}])),
 ]
 
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+set_best(G4, {
+    "warm": [
+        [{"k": "numberline", "from": 300, "to": 400, "step": 10, "labels": [300, 350, 400], "marks": [372]}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 372}],
+        [{"k": "column", "op": "-", "a": 506, "b": 248}, {"k": "base10", "a": 506, "b": 248, "op": "-"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 506}],
+        [{"k": "multchart", "col": 4, "hit": [9, 4]}, {"k": "array", "rows": 9, "cols": 4, "showTotal": True}, {"k": "equalgroups", "groups": "?", "each": 4, "total": 36, "answer": 9}],
+        [{"k": "clock", "time": "8:10", "to": "8:45"}, {"k": "timeline", "start": "8:10", "end": "8:45", "ticks": 5}, {"k": "numberline", "from": 10, "to": 45, "step": 5, "labels": "all", "jumps": [[10, 40, "+30"], [40, 45, "+5"]], "label": "Time line: minutes after 8"}],
+    ],
+    "prereq": [
+        [{"k": "numberline", "from": 0, "to": 25, "step": 5, "labels": [0, 5, 10]}, {"k": "multchart", "col": 5}, {"k": "hundred", "end": 100, "shade": [0, 5, 10, 15, 20], "window": [1, 20]}],
+        [{"k": "multchart", "col": 5, "hit": [6, 5]}, {"k": "array", "rows": 6, "cols": 5, "showTotal": True}, {"k": "countingstick", "step": 5}],
+        [{"k": "multchart", "col": 5, "hit": [6, 5]}, {"k": "hundred", "end": 100, "multiples": 5, "window": [1, 40]}, {"k": "array", "rows": 6, "cols": 5, "showTotal": True}],
+    ],
+    "ido": [
+        [{"k": "counters", "n": 9, "color": "red", "rows": 3}, {"k": "multchart", "col": 3}, {"k": "hundred", "end": 100, "shade": [0, 3, 6, 9], "window": [1, 10]}],
+        [{"k": "multchart", "col": 7}, {"k": "hundred", "end": 100, "multiples": 7}, {"k": "array", "rows": 12, "cols": 7, "showTotal": True}],
+    ],
+    "wedo": [
+        [{"k": "counters", "n": 20, "color": "red", "rows": 5}, {"k": "multchart", "col": 5}, {"k": "hundred", "end": 100, "shade": [0, 5, 10, 15, 20], "window": [1, 20]}],
+        [{"k": "multchart", "col": 9}, {"k": "hundred", "end": 100, "multiples": 9}, {"k": "numberline", "from": 0, "to": 90, "step": 9, "labels": [0, 9, 45, 81]}],
+        [{"k": "multchart", "col": 2}, {"k": "hundred", "end": 100, "window": [1, 20]}, {"k": "array", "rows": 10, "cols": 2, "showTotal": True}],
+        [{"k": "multchart", "col": 3}, {"k": "hundred", "end": 100, "multiples": 3, "window": [1, 40]}, {"k": "numberline", "from": 0, "to": 33, "step": 3, "labels": "all"}],
+    ],
+    "youdo": [
+        [{"k": "numberline", "from": 0, "to": 20, "step": 4, "labels": [0]}, {"k": "multchart", "col": 4}, {"k": "hundred", "end": 100, "shade": [0, 4, 8, 12, 16, 20], "window": [1, 20]}],
+        [{"k": "numberline", "from": 0, "to": 70, "step": 7, "labels": [7, 14, 21, 42, 49, 70]}, {"k": "multchart", "col": 7}, {"k": "hundred", "end": 100, "multiples": 7, "window": [1, 70]}],
+        [{"k": "numberline", "from": 0, "to": 80, "step": 8, "labels": [8, 16, 40]}, {"k": "multchart", "col": 8}, {"k": "hundred", "end": 100, "shade": [0, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80], "window": [1, 80]}],
+        [{"k": "hundred", "end": 100, "multiples": 5}, {"k": "multchart", "col": 5}, {"k": "countingstick", "step": 5}],
+        [{"k": "numberline", "from": 40, "to": 48, "step": 1, "labels": "all", "marks": [40, 44, 48], "jumps": [[40, 44, "+4"], [44, 48, "+4"]]}, {"k": "multchart", "col": 4}, {"k": "hundred", "end": 100, "shade": [40, 44, 48], "window": [1, 50]}],
+        [{"k": "multchart", "col": 8}, {"k": "hundred", "end": 100, "shade": [0, 8, 16, 24, 32, 40, 48, 56], "window": [1, 60]}, {"k": "array", "rows": 7, "cols": 8, "showTotal": True}],
+        [{"k": "numberline", "from": 90, "to": 165, "step": 15, "labels": [90, 150], "marks": [100, 160]}, {"k": "countingstick", "step": 15, "from": 90}, {"k": "ruletable", "rule": "+ 15", "inputs": [90, 105, 120, 135, 150], "outputs": [105, 120, 135, 150, 165]}],
+        [{"k": "hundred", "end": 100, "multiples": 10}, {"k": "multchart", "col": 3}, {"k": "numberline", "from": 0, "to": 90, "step": 1, "labels": [0, 15, 30, 45, 60, 75, 90], "jumps": [[15, 30, "+15"], [30, 45, "+15"], [45, 60, "+15"], [60, 75, "+15"], [75, 90, "+15"]]}],
+    ],
+    "exit": [
+        [{"k": "multchart", "col": 6}, {"k": "hundred", "end": 100, "shade": [0, 6, 12, 18, 24, 30], "window": [1, 30]}, {"k": "array", "rows": 5, "cols": 6, "showTotal": True}],
+        [{"k": "numberline", "from": 48, "to": 60, "step": 1, "labels": "all", "marks": [48, 54, 60], "jumps": [[48, 54, "+6"], [54, 60, "+6"]]}, {"k": "multchart", "col": 6}, {"k": "hundred", "end": 100, "shade": [48, 54, 60], "window": [1, 60]}],
+    ],
+})
+set_support_tools(G4, {
+    "warm": [
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": 372}, {"k": "numberline", "from": 300, "to": 400, "step": 10, "labels": [300, 350, 400], "marks": [372]}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": 506}, {"k": "numberline", "from": 248, "to": 506, "open": True, "jumps": [[248, 250, "+2"], [250, 500, "+250"], [500, 506, "+6"]]}),
+        ([{"k": "sharemat", "total": 36, "groups": 4, "mode": "share", "answer": 9}, {"k": "equalgroups", "groups": "?", "each": 4, "total": 36, "answer": 9}], {"k": "numberline", "from": 0, "to": 36, "step": 4, "labels": "all", "jumps": [[0, 4, "+4"], [4, 8, "+4"], [8, 12, "+4"], [12, 16, "+4"], [16, 20, "+4"], [20, 24, "+4"], [24, 28, "+4"], [28, 32, "+4"], [32, 36, "+4"]]}),
+        ({"k": "clock", "time": "8:10", "to": "8:45"}, [{"k": "timeline", "start": "8:10", "end": "8:45", "ticks": 5}, {"k": "clock", "time": "8:10", "to": "8:45"}]),
+    ],
+    "prereq": [
+        ({"k": "equalgroups", "groups": 4, "each": 5, "total": 20, "item": "cubes"}, {"k": "numberline", "from": 0, "to": 25, "step": 5, "labels": [0, 5, 10], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"]]}),
+        ([{"k": "sharemat", "total": 30, "groups": 6, "mode": "share", "answer": 5}, {"k": "equalgroups", "groups": 6, "each": 5, "total": "?", "answer": 30}], {"k": "array", "rows": 6, "cols": 5, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 6, "each": 5, "total": 30, "item": "cubes"}, {"k": "hundred", "end": 100, "multiples": 5, "window": [1, 40]}),
+    ],
+    "ido": [
+        ({"k": "array", "rows": 3, "cols": 3, "showTotal": True}, {"k": "array", "rows": 3, "cols": 3, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 12, "each": 7, "total": 84, "item": "cubes"}, {"k": "hundred", "end": 100, "multiples": 7}),
+    ],
+    "wedo": [
+        ({"k": "array", "rows": 4, "cols": 5, "showTotal": True}, {"k": "numberline", "from": 0, "to": 20, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"]]}),
+        ({"k": "hundred", "end": 100, "multiples": 9}, {"k": "hundred", "end": 100, "multiples": 9}),
+        ({"k": "equalgroups", "groups": 10, "each": 2, "total": 20}, {"k": "hundred", "end": 100, "multiples": 2, "window": [1, 20]}),
+        ({"k": "equalgroups", "groups": 4, "each": 3, "total": 13, "remainder": 1, "item": "cubes"}, {"k": "hundred", "end": 100, "multiples": 3, "window": [1, 40]}),
+    ],
+    "youdo": [
+        ({"k": "array", "rows": 5, "cols": 4, "showTotal": True}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": [0, 4, 8, 12, 16, 20], "jumps": [[0, 4, "+4"], [4, 8, "+4"], [8, 12, "+4"], [12, 16, "+4"], [16, 20, "+4"]]}),
+        ({"k": "hundred", "end": 100, "multiples": 7, "window": [1, 70]}, {"k": "hundred", "end": 100, "multiples": 7, "window": [1, 70]}),
+        ({"k": "equalgroups", "groups": 10, "each": 8, "total": 80, "item": "cubes"}, {"k": "numberline", "from": 0, "to": 80, "step": 8, "labels": [8, 16, 40], "jumps": [[0, 8, "+8"], [8, 16, "+8"], [16, 24, "+8"], [24, 32, "+8"], [32, 40, "+8"], [40, 48, "+8"], [48, 56, "+8"], [56, 64, "+8"], [64, 72, "+8"], [72, 80, "+8"]]}),
+        ({"k": "equalgroups", "groups": 10, "each": 5, "total": 53, "remainder": 3, "item": "cubes"}, {"k": "hundred", "end": 100, "multiples": 5}),
+        ([{"k": "sharemat", "total": 47, "groups": 11, "mode": "share", "answer": 4}, {"k": "equalgroups", "groups": 11, "each": 4, "total": 47, "remainder": 3}], {"k": "numberline", "from": 36, "to": 48, "step": 1, "labels": [36, 40, 44, 47, 48], "marks": [47], "jumps": [[36, 40, "+4"], [40, 44, "+4"], [44, 48, "+4"]]}),
+        ({"k": "equalgroups", "groups": 7, "each": 8, "total": 56, "item": "cubes"}, {"k": "numberline", "from": 0, "to": 56, "step": 8, "labels": "all", "marks": [6], "jumps": [[0, 8, "+8"], [8, 16, "+8"], [16, 24, "+8"], [24, 32, "+8"], [32, 40, "+8"], [40, 48, "+8"], [48, 56, "+8"]]}),
+        ({"k": "numberline", "from": 90, "to": 165, "step": 15, "labels": "all", "marks": [100, 160], "jumps": [[90, 105, "+15"], [105, 120, "+15"], [120, 135, "+15"], [135, 150, "+15"], [150, 165, "+15"]]}, {"k": "numberline", "from": 90, "to": 165, "step": 15, "labels": "all", "marks": [100, 160], "jumps": [[90, 105, "+15"], [105, 120, "+15"], [120, 135, "+15"], [135, 150, "+15"], [150, 165, "+15"]]}),
+        ({"k": "hundred", "end": 100, "shade": [15, 30, 45, 60, 75, 90], "label": "Multiples of 3 and 5"}, {"k": "hundred", "end": 100, "multiples": 10, "label": "Multiples of 10"}),
+    ],
+    "exit": [
+        ({"k": "array", "rows": 5, "cols": 6, "showTotal": True}, {"k": "numberline", "from": 0, "to": 30, "step": 6, "labels": "all", "jumps": [[0, 6, "+6"], [6, 12, "+6"], [12, 18, "+6"], [18, 24, "+6"], [24, 30, "+6"]]}),
+        ([{"k": "sharemat", "total": 57, "groups": 9, "mode": "share", "answer": 6}, {"k": "equalgroups", "groups": 9, "each": 6, "total": 57, "remainder": 3}], {"k": "numberline", "from": 48, "to": 60, "step": 1, "labels": [48, 54, 57, 60], "marks": [57], "jumps": [[48, 54, "+6"], [54, 60, "+6"]]}),
+    ],
+})
+# ---- end best tools ----
+
 
 # ---------- more lessons: one file per lesson in defs/ (each defines L, and FRESH if it has redrawn pictures) ----------
 def _load_defs():
