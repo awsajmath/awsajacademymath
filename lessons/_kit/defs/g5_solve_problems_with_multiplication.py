@@ -264,3 +264,6 @@ _support(L, {
          support=SC(["Shade 70 and 65 squares on two hundred grids."], ["Number line 0.6 to 0.8: 0.65 comes before 0.7."], "“Tenths first.”",
                     [{"k": "decimalgrid", "shaded": 70}, {"k": "numberline", "from": 0.6, "to": 0.8, "step": 0.01, "labels": "ends", "marks": [0.65, 0.7]}])),
 ])
+
+# R7 (page cap: answer-sized boxes made the sheet longer; the last I Do is taught on the slides only)
+L["ido"][-1]["sheet"] = False

@@ -259,3 +259,6 @@ L["warm4_guides"] = [
                  "“20 minutes later: the minute hand moves on 20.”", "Count on in 10s.", [{"k": "clock", "time": "3:30", "to": "3:50"}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# R7 (page cap: answer-sized boxes made the sheet longer; the last I Do is taught on the slides only)
+L["ido"][-1]["sheet"] = False
