@@ -60,10 +60,10 @@ L = dict(
              svg=num_rows([("12", [None] * 6), ("20", [None] * 6)]),
              work=S("Common factors: □ □ □"), a="12: 1, 2, 3, 4, 6, 12. 20: 1, 2, 4, 5, 10, 20. Common: 1, 2, 4.",
              notes="ASK: “Start at 1. What pairs with it?” Fill 12, then 20. “Ring the numbers in both rows.” 1, 2, 4."),
-        dict(prompt="Alex has 35 sweets and 25 balloons. Alex shares them all into party bags. Every bag is the same. How many bags can Alex make? (More than 1 bag.)",
-             work=S("Bags: □", "Each bag: □ sweets", "and □ balloons"),
-             a="Common factors: 1 and 5. 5 bags, each with 7 sweets and 5 balloons.",
-             notes="SAY: “The number of bags must divide 35 and 25 exactly: a common factor.” 5 bags: 35 ÷ 5 = 7 sweets, 25 ÷ 5 = 5 balloons. “1 bag works too, but it is not much of a party!”"),
+        dict(prompt="Alex has 35 candies and 25 balloons. Alex shares them all into party bags. Every bag is the same. How many bags can Alex make? (More than 1 bag.)",
+             work=S("Bags: □", "Each bag: □ candies", "and □ balloons"),
+             a="Common factors: 1 and 5. 5 bags, each with 7 candies and 5 balloons.",
+             notes="SAY: “The number of bags must divide 35 and 25 exactly: a common factor.” 5 bags: 35 ÷ 5 = 7 candies, 25 ÷ 5 = 5 balloons. “1 bag works too, but it is not much of a party!”"),
         dict(prompt="Is 1 a common factor of every pair of numbers? Explain.",
              work=yes_no() + lines(1), a="Yes. 1 is a factor of every number (1 × n = n).",
              notes="ASK: “What is 1 × 17? 1 × 50?” “1 is in every factor list, so it is always a common factor.”"),
@@ -167,9 +167,9 @@ for p, g in zip(L["wedo"], [
         ell="Partners read each row aloud.", tier2="Give 12 and 20 counters to build arrays.",
         watch="Ringing 10 and 6. “Is 10 in the 12 row?”"),
     _gd(point="A common factor tells how many equal bags.", say="“The number of bags must divide 35 and 25.”",
-        student="“5 bags, with 7 sweets and 5 balloons in each.”",
-        ell="Teach “share equally” with a gesture.", tier2="Act it out with 7 sweets and 5 balloons per bag drawn.",
-        watch="Saying 5 sweets in each bag. “35 ÷ 5 = 7 sweets in each of 5 bags.”"),
+        student="“5 bags, with 7 candies and 5 balloons in each.”",
+        ell="Teach “share equally” with a gesture.", tier2="Act it out with 7 candies and 5 balloons per bag drawn.",
+        watch="Saying 5 candies in each bag. “35 ÷ 5 = 7 candies in each of 5 bags.”"),
     _gd(point="1 is a factor of every number.", say="“What is 1 × 17?”",
         student="“Yes, because 1 × any number = that number.”",
         ell="Frame: “Yes, because ___.”", tier2="Test 3 pairs: 4 and 9, 5 and 7, 10 and 12.",
@@ -287,3 +287,86 @@ fillpics(L, skip={("ido", 1), ("ido", 2), ("wedo", 0), ("youdo", 1)})
 L["youdo"][7]["work"] = fr("Bags: {B}") + fr("Pencils in each bag: {B}") + fr("Erasers in each bag: {B}")
 L["prereq"][0]["q"] = f'Circle all the factors of 16.{circ(["2", "3", "4", "6", "8"])}'
 L["prereq"][0].update(a="2, 4, 8", slide="Circle all the factors of 16: 2, 3, 4, 6, 8.")
+
+
+# ---------- 26 Nov: Visual / concrete support card on every problem + warm-up guides (QA qw6 part 4)
+from lessons import _gd as _gd26
+NL26 = lambda a, b, s, **k: dict({"k": "numberline", "from": a, "to": b, "step": s}, **k)
+def _S(c, v, s, t, i=None):
+    return dict(concrete=c, visual=v, say=s, tools=t, **({"ideas": i} if i else {}))
+def _CF(a, b, fa, fb, com):
+    return _S([f"Take {a} counters. Make every array you can: the rows are the factors.", f"Do the same with {b} counters.", f"Put a cube on each number in both lists: {com}."],
+              [f"Write the factors of {a} in order: {fa}.", f"Write the factors of {b} under them: {fb}.", "Ring the numbers in both rows."],
+              f"“A common factor goes into {a} AND {b} with none left over.”", [AR(1, a), AR(1, b)])
+_SUP = {
+    "prereq": [
+        _S(["Take 16 counters.", "Try rows of 2, 3, 4, 6, 8. Keep the ones with none left over."], ["Draw arrays: 2 by 8, 4 by 4.", "3 and 6 leave counters over."],
+           "“A factor makes equal rows with none left over.”", [AR(2, 8), AR(4, 4)]),
+        _S(["Take 21 counters.", "Make rows of 7. Count the rows: 3, none left."], ["Count in 7s on a number line: 7, 14, 21."], "“7 × 3 = 21, so 7 is a factor.”",
+           [AR(3, 7), NL26(0, 21, 7)]),
+        _S(["Take 11 counters.", "Try 2, 3, 4, 5 rows: always 1 left over.", "Only 1 row of 11 works."], ["Draw 1 by 11. No other array."], "“11 has only 2 factors: 1 and 11.”", [AR(1, 11)]),
+    ],
+    "ido": [
+        _CF(10, 20, "1, 2, 5, 10", "1, 2, 4, 5, 10, 20", "1, 2, 5, 10"),
+        _S(["Two hoops on the floor, labeled 12 and 8.", "Take a number card. Test it with counters for 12, then 8.", "Both: put it where the hoops overlap."],
+           ["Draw the Venn.", "Write 1, 2, 4 in the overlap; 3, 6, 12 left; 8 right."], "“The overlap is in both: the common factors.”", [AR(3, 4), AR(2, 4)]),
+        _S(["Take 45 counters. Make rows of 3, 5, 9, 15.", "Take 30 counters. Rows of 2 work for 30 but not 45."],
+           ["List factors of 45: 1, 3, 5, 9, 15, 45.", "Ring the ones in the 30 list too: 1, 3, 5, 15."], "“15 is a factor, so try 30 and 45.”", [AR(3, 15), AR(2, 15)]),
+    ],
+    "wedo": [
+        _S(["Two hoops: 15 and 24. Number cards 1 to 24.", "Test each card with counters for 15, then 24.", "Place each card."],
+           ["Draw the Venn.", "Overlap: 1, 3. 15 only: 5, 15. 24 only: 2, 4, 6, 8, 12, 24."], "“Ask 2 questions for every number.”", [AR(3, 5), AR(4, 6)]),
+        _CF(12, 20, "1, 2, 3, 4, 6, 12", "1, 2, 4, 5, 10, 20", "1, 2, 4"),
+        _S(["Take 35 red and 25 blue counters.", "Share both into 5 bags: 7 red and 5 blue in each.", "Try 2 bags: counters are left over."],
+           ["Draw 5 bags.", "Write 7 and 5 in each."], "“The number of bags must go into 35 and 25.”", [{"k": "equalgroups", "groups": 5, "each": 7, "total": 35, "item": "candies"}]),
+        _S(["Take 7 counters. Make 1 row of 7.", "Take 9 counters. Make 1 row of 9.", "Rows of 1 always work."], ["Draw 1 × 7 and 1 × 9 arrays."], "“1 × any number = that number.”", [AR(1, 7), AR(1, 9)]),
+    ],
+    "youdo": [
+        _CF(6, 9, "1, 2, 3, 6", "1, 3, 9", "1, 3"),
+        _S(["Two hoops: 8 and 10. Cards 1, 2, 4, 5, 8, 10.", "Test each card with counters."], ["Draw the Venn.", "Overlap: 1, 2. 8 only: 4, 8. 10 only: 5, 10."],
+           "“Is it a factor of 8? Of 10?”", [AR(2, 4), AR(2, 5)]),
+        _S(["Take 32 counters: rows of 4 make 8 rows.", "Take 44 counters: rows of 4 make 11 rows."], ["Count in 4s on a number line: 32 and 44 are both hit."], "“4 must go into BOTH.”",
+           [AR(8, 4), AR(11, 4)]),
+        _CF(20, 50, "1, 2, 4, 5, 10, 20", "1, 2, 5, 10, 25, 50", "1, 2, 5, 10"),
+        _S(["Take 20 counters. Try rows of 4, 5, 6, 10.", "6 leaves counters over."], ["Multiplication chart: is 20 in the 6 column? No."], "“NOT: find the one that does not go into 20.”",
+           [MC(6), AR(4, 5)]),
+        _S(["Test each with counters: 15 and 20 in rows of 5.", "18 in rows of 4: 2 left over.", "7 and 9 in rows of 1."], ["Draw the arrays for each test."], "“Check both numbers every time.”",
+           [AR(3, 5), AR(4, 5), {"k": "equalgroups", "groups": 4, "each": 4, "total": 18, "remainder": 2}]),
+        _CF(24, 36, "1, 2, 3, 4, 6, 8, 12, 24", "1, 2, 3, 4, 6, 9, 12, 18, 36", "1, 2, 3, 4, 6, 12 (greatest 12)"),
+        _S(["Take 24 pencils and 18 erasers (or counters).", "Share into 6 bags: 4 pencils and 3 erasers each.", "Try 8 bags: erasers do not share."],
+           ["Draw 6 bags with 4 and 3 in each."], "“The most bags is the greatest common factor.”", [{"k": "equalgroups", "groups": 6, "each": 4, "total": 24}, AR(3, 6)]),
+    ],
+    "exit": [
+        _S(["Take 24 counters.", "Make every array: 1 by 24, 2 by 12, 3 by 8, 4 by 6."], ["Draw the factor rainbow: 1 to 24, 2 to 12, 3 to 8, 4 to 6."],
+           "“Factors come in pairs.”", [AR(4, 6), MC(6)]),
+        _CF(24, 30, "1, 2, 3, 4, 6, 8, 12, 24", "1, 2, 3, 5, 6, 10, 15, 30", "1, 2, 3, 6"),
+    ],
+}
+for _k, _rows in _SUP.items():
+    assert len(_rows) == len(L[_k]), (_k, len(_rows), len(L[_k]))
+    for _p, _s in zip(L[_k], _rows):
+        _p["guide"] = _p["guide"] + _gd26(support=_s)
+L["warm4_guides"] = [
+    _gd26(intro="In this box we multiply 8 by 6.", steps=["Think 8 × 5 = 40.", "Add one more 8: 48."], point="8 × 6 is 5 eights and 1 more eight.",
+          ell="Frame: “8 times 6 is ___.”", tier2="Multiplication chart, column 6.", watch="Writing 42 or 56. Response: “Count on one 8 from 40.”",
+          tools=[AR(6, 8), MC(6, hit=[8, 6])],
+          support=_S(["Make 6 rows of 8 counters.", "Count 5 rows: 40. One more row: 48."], ["Draw a 6 by 8 array split after 5 rows."], "“5 eights and 1 more eight.”", [AR(6, 8)])),
+    _gd26(intro="In this box we round 7.46 to 1 decimal place.", steps=["7.46 is between 7.4 and 7.5.", "Halfway is 7.45.", "7.46 is past halfway: 7.5."],
+          point="We find the 2 tenths it is between and see which it is closer to.", ell="Frame: “7.46 rounds to ___.”", tier2="Number line from 7.4 to 7.5 in hundredths.",
+          watch="Writing 7.4. Response: “Is 7.46 past halfway?”", tools=[NL26(7.4, 7.5, 0.01, labels="ends", marks=[7.45, 7.46])],
+          support=_S(["Put 7.46 on a place value chart with counters.", "Look at the hundredths: 6, so round up the tenths."], ["Draw a number line 7.4 to 7.5.", "Mark 7.45 (halfway) and 7.46."],
+                     "“Which tenth is it closer to?”", [NL26(7.4, 7.5, 0.01, labels="ends", marks=[7.45, 7.46]), {"k": "pvchart", "digits": "7.46", "cols": ["O", "t", "h"]}])),
+    _gd26(intro="In this box we subtract 2,450 from 6,000.", steps=["Exchange 1 thousand for 10 hundreds, 1 hundred for 10 tens.", "Subtract each place.", "3,550."],
+          point="6,000 has no hundreds or tens, so we exchange a thousand to subtract.", ell="Frame: “6,000 take away 2,450 is ___.”", tier2="Number line: 2,450 to 3,000 to 6,000.",
+          watch="Writing 4,450 (took the smaller digit from the bigger). Response: “Can we take 5 tens from 0 tens?”", tools=[{"k": "column", "op": "-", "a": "6,000", "b": "2,450"}],
+          support=_S(["Make 6,000 with 6 thousands counters.", "Exchange to take away 2 thousands, 4 hundreds, 5 tens.", "Count what is left: 3,550."],
+                     ["Number line: count on from 2,450 to 2,500 (50), to 3,000 (500), to 6,000 (3,000).", "50 + 500 + 3,000 = 3,550."], "“Count on to find the difference.”",
+                     [NL26(2000, 6000, 500, marks=[2450, 3000, 6000]), {"k": "pvchart", "digits": "6,000", "cols": ["Th", "H", "T", "O"]}])),
+    _gd26(intro="In this box we count the lines of symmetry of a square.", steps=["Fold a paper square in half 4 ways.", "Each fold matches: 4 lines."],
+          point="A line of symmetry folds a shape onto itself; a square folds 2 ways across and 2 ways corner to corner.", ell="Frame: “A square has ___ lines of symmetry.”",
+          tier2="A paper square to fold.", watch="Circling 2 (missing the diagonals). Response: “Fold corner to corner.”", tools=[{"k": "shapes2d", "shapes": ["square"]}],
+          support=_S(["Fold a paper square: side to side, top to bottom.", "Fold corner to corner both ways.", "Count the folds: 4."], ["Draw a square. Draw the 4 fold lines."],
+                     "“Does one half fit on the other?”", [{"k": "shapes2d", "shapes": ["square"]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]):
+    _w["guide"] = _g

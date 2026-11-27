@@ -234,7 +234,7 @@ BAR = lambda mode, **k: dict(k="barmodel", mode=mode, **k)
 COL = lambda op, a, b: {"k": "column", "op": op, "a": a, "b": b, "mode": "steps"}
 DG = lambda n: {"k": "decimalgrid", "shaded": n}
 swap(L, "youdo", 1, dict(stars=1, prompt="Circle True or False for each one.",
-                          work=tf_rows("0.12 × 9 = 1.08", "8.4 ÷ 4 = 2.1", "0.7 × 8 = 0.56"), a="True. True. False (0.7 × 8 = 5.6).", wide=True),
+                          work=tf_rows("0.12 × 9 = 1.08", "9.6 ÷ 4 = 2.4", "0.7 × 8 = 0.56"), a="True. True. False (0.7 × 8 = 5.6).", wide=True),
      intro="In this problem we check 3 calculations.", point="★ Use a known fact and place value: 7 × 8 = 56, and 7 tenths × 8 = 56 tenths = 5.6.",
      steps="1. Do the fact with whole numbers. 2. Count the tenths or hundredths. 3. Same as the answer shown: True. Different: False.",
      tell="“56 tenths is 5.6, not 0.56.”", ell="Teach True = right, False = not right.",
@@ -301,3 +301,86 @@ L["youdo"][1]["wide"] = False
 L["youdo"][1]["wide"] = True
 L["wedo"][2]["multistep"] = True
 L["youdo"][6]["multistep"] = False
+
+
+# ---- 26 Nov additions: support card on every problem, warm-up guides, tools pre-loaded with each problem's numbers ----
+from lessons import _gd as _gdl
+
+
+def SC(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _support(L, cards, warm):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            kw = getattr(g, "kw", None)
+            if kw is not None:
+                kw = dict(kw, support=s); kw.setdefault("tools", s["tools"])
+                g2 = type(g)(_gdl(**kw)); g2.kw = kw; p["guide"] = g2
+            else:
+                p["guide"] = ("" if "gtools" in g else _gdl(tools=s["tools"])) + g + _gdl(support=s)
+    assert len(warm) == 4
+    L["warm4_guides"] = [_gdl(**w) for w in warm]
+    for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+def _mul(each, n, tot, unit, what):
+    return SC([f"Make 1 {what} with place value counters: {each} {unit}.", f"Make {n} of them. Join the counters; exchange 10 of a place for 1 of the next.", f"Total: {tot} {unit}."],
+              [f"Bar model: {n} equal parts of {each}; the whole is ?.", f"Whole unknown, so multiply: {each} × {n} = {tot}."],
+              "“We know one part and the whole is missing, so we multiply.”",
+              [BAR("equal", groups=n, each=float(each), total="?", unit=unit), COL("x", each, str(n))])
+def _div(tot, n, each, unit, what):
+    return SC([f"Show {tot} {unit} with place value counters (or play money).", f"Share them into {n} equal groups. Exchange a counter when it will not share.", f"Each group: {each} {unit}."],
+              [f"Bar model: the whole {tot} split into {n} equal parts; one part is ?.", f"Part unknown, so divide: {tot} ÷ {n} = {each}."],
+              f"“We know the whole and the number of equal parts, so we divide to find 1 {what}.”",
+              [BAR("share", total=float(tot), groups=n, each="?", unit=unit), COL("÷", tot, n)])
+_support(L, {
+    "prereq": [_mul("0.3", 6, "1.8", "", "group"), _div("8.4", 4, "2.1", "", "group"),
+               SC(["5 bags of 0.3 kg: put 3 tenth counters in each of 5 cups.", "We want all of them together: the whole."], ["Bar of 5 equal parts of 0.3; the whole is ?.", "Whole unknown: ×."],
+                  "“Whole missing: multiply. Part missing: divide.”", [BAR("equal", groups=5, each=0.3, total="?", unit="kg")])],
+    "ido": [_mul("0.18", 7, "1.26", "kg", "banana"), _div("29.40", 7, "4.20", "QR", "wash"),
+            SC(["Play money: QR 7.55. Share it into 5 equal piles: QR 1.51 each.", "The box is 4 piles, the bar is 1 pile: the box has 3 more piles."], ["Comparison bars: box 4 parts, bar 1 part; together 5 parts = QR 7.55.", "1 part = QR 1.51; 3 parts = QR 4.53."],
+               "“Find 1 part first. The difference is 3 parts.”", [BAR("compare", bars=[{"label": "Box", "value": 6.04}, {"label": "Bar", "value": 1.51}], diff="?", unit="QR"), COL("÷", "7.55", 5)])],
+    "wedo": [_div("12.6", 3, "4.2", "g", "marble"), _mul("0.7", 8, "5.6", "m", "table"),
+             SC(["Play money: 5 comics of QR 3.29: QR 16.45.", "Pay with QR 20. Count on to 20: QR 0.55 to QR 17, then QR 3: change QR 3.55."], ["Bar: 5 parts of 3.29 = 16.45.", "Number line from 16.45 to 20: jumps 0.55 and 3."],
+                "“Step 1: the cost. Step 2: the change.”", [COL("x", "3.29", "5"), {"k": "numberline", "from": 16, "to": 20, "step": 0.05, "labels": [16, 17, 20], "open": True, "jumps": [[16.45, 17, "+0.55"], [17, 20, "+3"]]}])],
+    "youdo": [_mul("0.3", 6, "1.8", "kg", "cake"),
+              SC(["Check each with counters: 9 groups of 12 hundredths = 108 hundredths = 1.08.", "9.6 shared by 4: 2 each, 16 tenths left, 4 tenths each: 2.4.", "8 groups of 7 tenths = 56 tenths = 5.6, not 0.56."],
+                 ["Estimate first: 0.7 × 8 is about 1 × 8 = 8, so 0.56 is too small."], "“Do the fact, then think: tenths or hundredths?”",
+                 [COL("x", "0.12", "9"), COL("÷", "9.6", 4), {"k": "pvchart", "cols": ["O", "t"], "digits": "5.6"}]),
+              _div("16.65", 5, "3.33", "QR", "week"), _div("19.80", 4, "4.95", "QR", "can"),
+              SC(["Measure 4.6 m with a tape (or 46 cubes for tenths). Fold it in half: 2.3 m.", "Eva is 2 parts, Jack is 1 part."], ["Comparison bars: Eva 2 parts = 4.6, Jack 1 part = ?.", "4.6 ÷ 2 = 2.3."],
+                 "“Twice as far means 2 equal parts. Jack is 1 part.”", [BAR("compare", bars=[{"label": "Eva", "value": 4.6}, {"label": "Jack", "value": 2.3}], diff="?", unit="m"), COL("÷", "4.6", 2)]),
+              SC(["Play money: share QR 23.40 into 5 piles and QR 14.01 into 3 piles.", "Compare one pile from each: QR 4.68 and QR 4.67."], ["Two bars: 5 parts of 23.40, 3 parts of 14.01.", "4.67 < 4.68: Shop B."],
+                 "“Find the price of 1 can in each shop, then compare.”", [COL("÷", "23.40", 5), COL("÷", "14.01", 3)]),
+              SC(["Play money: share QR 2.32 into 8 piles: QR 0.29 each (cost).", "Share QR 3.20 into 5 piles: QR 0.64 each (price).", "0.64 − 0.29 = QR 0.35 profit."],
+                 ["Bar 1: 8 parts of 2.32. Bar 2: 5 parts of 3.20.", "Compare 1 part of each: the difference is the profit."], "“Profit is the price minus the cost for 1 key ring.”",
+                 [COL("÷", "2.32", 8), COL("÷", "3.20", 5), COL("-", "0.64", "0.29")])],
+    "exit": [_div("0.84", 7, "0.12", "m", "rod"), _mul("1.09", 5, "5.45", "QR", "bottle")],
+}, [
+    dict(intro="In this box we multiply 6 by 7.", point="6 × 7 is 6 groups of 7: 5 sevens (35) and 1 more seven: 42.", steps=["5 × 7 = 35.", "35 + 7 = 42."],
+         ell="Frame: “6 times 7 is ___.”", tier2="Multiplication chart: the 7 column.", watch="Saying 48 or 36. Response: “5 sevens and 1 more.”",
+         tools=[{"k": "array", "rows": 6, "cols": 7, "split": 5, "showTotal": True}],
+         support=SC(["Make 6 rows of 7 cubes.", "Split off 5 rows (35) and 1 row (7): 42."], ["Array 6 by 7 split after 5 rows.", "35 + 7 = 42."], "“6 sevens is 5 sevens and 1 more seven.”",
+                    [{"k": "array", "rows": 6, "cols": 7, "showTotal": True}])),
+    dict(intro="In this box we circle the prime numbers.", point="A prime number has exactly 2 factors: 1 and itself. 15 = 3 × 5 and 21 = 3 × 7 are not prime.",
+         steps=["Try to make each number as a rectangle (array).", "Only 1 row works: prime.", "Circle 17 and 23."], ell="Frame: “___ is prime because ___.”", tier2="Counters: try to make arrays.",
+         watch="Circling 21 (odd). Response: “Odd is not the same as prime. 3 × 7 = 21.”", tools=[{"k": "array", "rows": 3, "cols": 5, "showTotal": True}, {"k": "array", "rows": 3, "cols": 7, "showTotal": True}],
+         support=SC(["Take 15 counters. Make rows: 3 rows of 5 work, so 15 is not prime.", "Try 17: only 1 row of 17 works. Prime."], ["Draw arrays: 3 by 5, 3 by 7.", "17 and 23 make only a 1-row array."],
+                    "“A prime number makes only one rectangle: 1 row.”", [{"k": "array", "rows": 3, "cols": 5, "showTotal": True}, {"k": "counters", "n": 17}])),
+    dict(intro="In this box we multiply a 4-digit number by 3.", point="Multiply each place: 6 × 3 = 18 ones: regroup 1 ten; 5 × 3 + 1 = 16 tens; 4 × 3 + 1 = 13 hundreds; 3 × 3 + 1 = 10 thousands.",
+         steps=["Ones: 18. Write 8, regroup 1.", "Tens: 15 + 1 = 16. Write 6, regroup 1.", "Hundreds: 12 + 1 = 13. Write 3, regroup 1.", "Thousands: 9 + 1 = 10."],
+         ell="Frame: “3,456 times 3 is ___.”", tier2="Place value counters: 3 groups of 3,456.", watch="Forgetting a regrouped 1. Response: “Did you add the 1 you carried?”",
+         tools=[{"k": "column", "op": "x", "a": "3,456", "b": "3"}],
+         support=SC(["Make 3,456 with counters 3 times.", "Join each place and exchange 10 for 1 of the next place."], ["Area model: 3 × 3,000, 3 × 400, 3 × 50, 3 × 6.", "9,000 + 1,200 + 150 + 18 = 10,368."],
+                    "“We multiply every place, then regroup.”", [{"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "3,456"}, {"k": "column", "op": "x", "a": "3,456", "b": "3"}])),
+    dict(intro="In this box we find 2 fifths of 30.", point="1 fifth of 30 is 6, so 2 fifths is 12.", steps=["30 ÷ 5 = 6.", "6 × 2 = 12."],
+         ell="Frame: “2 fifths of 30 is ___.”", tier2="30 counters in 5 cups.", watch="Writing 6 (1 fifth only). Response: “How many fifths?”",
+         tools=[{"k": "barmodel", "mode": "share", "total": 30, "groups": 5, "each": 6}],
+         support=SC(["Share 30 counters into 5 cups: 6 each.", "Take 2 cups: 12."], ["Bar of 30 in 5 parts. Shade 2: 12."], "“Fifths: 5 equal parts. We take 2.”",
+                    [{"k": "barmodel", "mode": "share", "total": 30, "groups": 5, "each": 6}, {"k": "fractionbar", "den": 5, "shaded": 2}])),
+])

@@ -39,7 +39,7 @@ L = dict(
              strand="Coordinates", when="last week"),
         dict(q=f'Circle the prime number.{choices(["21", "27", "29", "33"])}', a="29", slide="Circle the prime number: 21, 27, 29, 33",
              strand="Primes", when="last month"),
-        dict(q='<p class="big">3.45 + 2.8 =</p>', a="6.25", slide="3.45 + 2.8 = ___", strand="Decimals", when="last term", calc=True),
+        dict(q='<p class="big">4,527 + 1,386 =</p>', a="5,913", slide="4,527 + 1,386 = ___", strand="Add", when="last term", calc=True),
     ],
     prereq=[
         dict(q=f'Complete.<div class="vis">{scale(3, 4, 3, n2=None)}</div>', a="9/12", slide="3/4 = ___/12"),
@@ -65,7 +65,7 @@ L = dict(
         dict(prompt="Simplify 4/8.", svg=stack(bars2((4, 8), (1, 2)), E((4, 8), "=", (None, None), fs=40)), a="4/8 = 1/2 (÷ 4)"),
         dict(prompt="Simplify 6/10.", svg=simp_pic(6, 10, 2), a="÷ 2: 6/10 = 3/5"),
         dict(prompt="Simplify 30/42 in one step.", svg=simp_pic(30, 42, 6), a="÷ 6: 30/42 = 5/7"),
-        dict(prompt="Tiny says 35/40 = 7/10. Is Tiny right?", svg=E((35, 40), "=", (None, None), fs=44), work=choices(["Yes", "No"]),
+        dict(prompt="Tiny says 35/40 = 7/10. Circle Yes or No.", svg=E((35, 40), "=", (None, None), fs=44), work=choices(["Yes", "No"]),
              a="No. ÷ 5 top and bottom: 35/40 = 7/8. Tiny divided 40 by 4."),
     ],
     youdo=[
@@ -81,7 +81,7 @@ L = dict(
     ],
     exit=[
         dict(prompt="Simplify 9/12.", svg=E((9, 12), "=", (None, None), fs=44), a="÷ 3: 9/12 = 3/4"),
-        dict(prompt="Can 7/10 be simplified? Explain.", svg=col(flist(7, [1, 7], fs=30), flist(10, [1, 2, 5, 10], fs=30), gap=4),
+        dict(prompt="Can 7/10 be simplified? Circle Yes or No.", svg=col(flist(7, [1, 7], fs=30), flist(10, [1, 2, 5, 10], fs=30), gap=4),
              work=choices(["Yes", "No"]), a="No. 7 and 10 have no common factor but 1."),
     ],
 )
@@ -94,7 +94,7 @@ L["guide"] = guide(
     dnm="divide top and bottom by the SAME number. Keep going until the only common factor is 1. Some fractions are already in their simplest form (7/10).",
     model="Two fraction bars of the same length with the same amount shaded; factor lists with the common factors ringed; ÷ arrows top and bottom.",
     avoid="“Odd and even” rules or only halving. Dividing top and bottom by different numbers. Saying “cancel”.",
-    strands=["multiply facts", "coordinates", "prime numbers", "add decimals"],
+    strands=["multiply facts", "coordinates", "prime numbers", "addition"],
     checks=["Equivalent fractions: 3/4 = 9/12.", "Factors of 12.", "A common factor of 6 and 9."],
     gate="if students cannot find a common factor, list the factors of both numbers and ring the shared ones (TA pre-teach) before simplifying.",
     vocab=[("simplify", "divide the numerator and the denominator by the same number"), ("common factor", "a factor of both numbers"),
@@ -114,7 +114,7 @@ L["guide"] = guide(
     stems="“Both ___ and ___ can be divided by ___.” · “It is in its simplest form because the only common factor is 1.”",
     support="Fraction strips or a fraction wall, multiplication chart, factor lists.",
 )
-L["warm_guide"] = warm_guide(["multiply facts", "coordinates", "prime numbers", "add decimals"],
+L["warm_guide"] = warm_guide(["multiply facts", "coordinates", "prime numbers", "addition"],
                              "Give a multiplication chart for boxes 1 and 3. For box 2: “Across first, then up.”")
 L["learn_guide"] = learn_guide(
     intro="In this lesson we will simplify fractions with common factors.",
@@ -143,7 +143,7 @@ finish(L, {
               [FL([4, 12], ["3/4"])], you=False),
         n_gen("We find a factor of 12.", "6 is a factor of 12 because 2 × 6 = 12. 5, 7 and 8 do not divide 12 exactly.", ["Count in 5s, 6s, 7s, 8s.", "Which one lands on 12? 6.", "Circle 6."],
               "Frame: “___ × ___ = 12.”", "Build 12 counters as an array: 2 rows of 6.", "Circling 8. Response: “Is 12 in the 8 times table?”",
-              [{"k": "factorpairs", "n": 12}, MC(3, 4)], you=False, stuck="Gate: if factors are not secure, practice factor pairs first."),
+              [{"k": "array", "rows": 2, "cols": 6, "showTotal": True}, MC(6, 2)], you=False, stuck="Gate: if factors are not secure, practice factor pairs first."),
         n_gen("We find a common factor of 6 and 9.", "Factors of 6: 1, 2, 3, 6. Factors of 9: 1, 3, 9. 3 is in both lists.", ["List the factors of 6.", "List the factors of 9.", "Circle 3."],
               "Frame: “___ is a factor of 6 and of 9.”", "Multiplication chart: is 6 in the 3 column? Is 9?", "Circling 2. Response: “Is 9 in the 2 times table?”",
               [MC(3)], you=False),
@@ -195,3 +195,82 @@ finish(L, {
               reveals="Recognizes the simplest form and explains it."),
     ],
 })
+
+
+# ---------- 26 Nov: visual / concrete support card on every problem + warm-up guides (def-only) ----------
+from lessons import _gd
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            ng = type(g)(g + _gd(support=s))
+            if hasattr(g, "kw"): ng.kw = dict(g.kw, support=s)
+            p["guide"] = ng
+
+
+def SS(n, d, g, say=None):
+    """simplify n/d by g: fraction strips grouped in g's, then 2 bars of the same length."""
+    return _S([f"Lay out {d} fraction strips of 1/{d}. Shade (or turn over) {n}.", f"Group the strips in {g}s: {d // g} groups in all, {n // g} groups shaded.",
+               f"Under it, lay {d // g} strips of 1/{d // g}: {n // g} cover the same length."],
+              [f"Draw a bar in {d} parts, shade {n}.", f"Ring the parts in groups of {g}: {n // g} of {d // g} groups.", f"Write {n}/{d} = {n // g}/{d // g}."],
+              say or f"“Groups of {g}: bigger parts, fewer of them, the same amount.”",
+              [{"k": "fractionbar", "den": d, "shaded": n}, {"k": "fractionbar", "den": d // g, "shaded": n // g}, FL([d // g, d], [f"{n}/{d}"])])
+
+
+_add_support(L, {
+    "prereq": [
+        _S(["Lay 4 quarter strips, shade 3.", "Cut each quarter into 3 equal parts: 12 parts.", "Count the shaded: 9."], ["Draw a bar in 4 parts, shade 3. Split each part into 3: 9 of 12."],
+           "“Each quarter is 3 twelfths, so 3 quarters is 9 twelfths.”", [{"k": "fractionbar", "den": 4, "shaded": 3}, {"k": "fractionbar", "den": 12, "shaded": 9}, FL([4, 12], ["3/4"])]),
+        _S(["Take 12 counters.", "Try rows of 5, 6, 7, 8.", "Only rows of 6 work: 2 rows."], ["Draw 12 as 2 rows of 6."], "“6 is a factor: 12 shares into 6s with none left.”",
+           [{"k": "array", "rows": 2, "cols": 6, "showTotal": True}, MC(6, 2)]),
+        _S(["Take 6 counters and 9 counters.", "Try groups of 2, 3, 4, 5 on both.", "Groups of 3 work for both."], ["Draw 6 as 2 rows of 3 and 9 as 3 rows of 3."],
+           "“3 shares both 6 and 9 equally.”", [{"k": "array", "rows": 2, "cols": 3}, {"k": "array", "rows": 3, "cols": 3}]),
+    ],
+    "ido": [SS(6, 9, 3), SS(12, 16, 4, "“Groups of 4 (or halve twice): 3 of 4 groups.”"), SS(5, 10, 5, "“5 tenths line up with 1 half.”")],
+    "wedo": [SS(4, 8, 4), SS(6, 10, 2), SS(30, 42, 6, "“6 is the greatest common factor: one step.”"),
+             _S(["Lay 40 strips of 1/40, shade 35 (or use a bar in 8 groups of 5).", "Group in 5s: 7 of 8 groups.", "Lay 10 tenth strips with 7 shaded: it is shorter."],
+                ["Draw a bar of 8 parts, shade 7. Draw a bar of 10 parts, shade 7. They do not match."], "“35 ÷ 5 = 7 and 40 ÷ 5 = 8. Tiny divided by different numbers.”",
+                [{"k": "fractionbar", "den": 8, "shaded": 7}, {"k": "fractionbar", "den": 10, "shaded": 7}, MC(5)])],
+    "youdo": [SS(2, 4, 2), SS(3, 9, 3), SS(4, 10, 2), SS(10, 15, 5), SS(18, 24, 6),
+              _S(["Put out 4 whole strips. Next to them, 16 sixteenth strips with 12 shaded.", "Group the sixteenths in 4s: 3 of 4 groups.", "The 4 wholes stay."],
+                 ["Draw 4 whole bars and a bar of 16 with 12 shaded, ringed in 4s."], "“Keep the whole number. Simplify only the fraction.”",
+                 [{"k": "mixedfrac", "whole": 4, "num": 12, "den": 16}, {"k": "fractionbar", "den": 4, "shaded": 3}]),
+              _S(["Make each fraction with strips.", "Try to group the shaded and unshaded parts in 2s or 3s.", "5 ninths cannot be grouped: simplest form."],
+                 ["Draw each bar. Ring groups of 2 where you can."], "“Simplest form: no common factor but 1.”", [{"k": "fractionbar", "den": 9, "shaded": 5}, {"k": "fractionbar", "den": 8, "shaded": 6}]),
+              _S(["Lay 5 fifth strips, shade 2.", "Cut each fifth into 2: 4 of 10. Cut each into 3: 6 of 15."], ["Draw the fifths bar, then split it into tenths and fifteenths."],
+                 "“Split every part the same way: the shaded amount stays the same.”", [FL([5, 10, 15], ["2/5"]), {"k": "fractionbar", "den": 10, "shaded": 4}])],
+    "exit": [SS(9, 12, 3),
+             _S(["Lay 10 tenth strips, shade 7.", "Try groups of 2 and 5: the 7 shaded do not split equally.", "So 7 tenths stays."], ["Draw a bar of 10, shade 7. Try ringing 2s and 5s."],
+                "“7 and 10 have no common factor but 1.”", [{"k": "fractionbar", "den": 10, "shaded": 7}])],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 8 × 7.", steps=["Think 8 × 5 = 40.", "8 × 2 = 16.", "40 + 16 = 56."],
+        point="8 groups of 7 is 8 groups of 5 and 8 groups of 2.", ell="Frame: “8 times 7 is ___.”", tier2="Multiplication chart: column 7, down to row 8.",
+        watch="Writing 54. Response: “8 fives is 40. 8 twos is 16.”", tools=[MC(7, 8), {"k": "array", "rows": 8, "cols": 7}],
+        support=_S(["Make 8 rows of 7 counters.", "Split each row into 5 and 2."], ["Draw an 8 by 7 array split after 5 columns."], "“8 × 7 = 8 × 5 + 8 × 2.”", [{"k": "array", "rows": 8, "cols": 7}])),
+    _gd(intro="In this box we write the coordinates of A.", steps=["Start at 0.", "Go across: 3.", "Go up: 2.", "Write (3, 2)."],
+        point="Coordinates give across first, then up: (x, y).", ell="Frame: “A is at (3, 2).”", tier2="Trace across, then up, with a finger.",
+        watch="Writing (2, 3). Response: “Across first, then up.”", tools=[{"k": "coordgrid", "xmax": 6, "ymax": 5, "points": [[3, 2, "A"]]}],
+        support=_S(["Walk on a floor grid: 3 steps across, then 2 steps up.", "Say the numbers in order: 3, 2."], ["Draw arrows on the grid: across 3, up 2."],
+                   "“Along the corridor, then up the stairs.”", [{"k": "coordgrid", "xmax": 6, "ymax": 5, "points": [[3, 2, "A"]]}])),
+    _gd(intro="In this box we find the prime number.", steps=["Test each number for factors.", "21 = 3 × 7, 27 = 3 × 9, 33 = 3 × 11.", "29 has only 1 and 29: circle it."],
+        point="A prime number has exactly 2 factors: 1 and itself.", ell="Frame: “29 is prime. Its factors are 1 and 29.”", tier2="Multiplication chart: is the number in a column?",
+        watch="Circling 21 or 33 because they are odd. Response: “Is it in the 3 times table?”", tools=[{"k": "array", "rows": 1, "cols": 29}, {"k": "array", "rows": 3, "cols": 7}],
+        support=_S(["Take 29 counters. Try rows of 2, 3, 4, 5: none work.", "Take 21: 3 rows of 7 works."], ["Draw the arrays you can make. Only 1 row: prime."], "“Prime: only 1 row works.”",
+                   [{"k": "array", "rows": 1, "cols": 29}, {"k": "array", "rows": 3, "cols": 11}])),
+    _gd(intro="In this box we add 4,527 + 1,386.", steps=["Ones: 7 + 6 = 13. Exchange 10 ones for 1 ten.", "Tens: 2 + 8 + 1 = 11. Exchange.", "Hundreds: 5 + 3 + 1 = 9.", "Thousands: 4 + 1 = 5. Write 5,913."],
+        point="10 in a place makes 1 of the next place.", ell="Frame: “4,527 plus 1,386 is ___.”", tier2="Place value counters on a chart.",
+        watch="Writing 5,803 (lost exchange). Response: “13 ones: exchange 10 for 1 ten.”", tools=[{"k": "column", "op": "+", "a": "4,527", "b": "1,386"}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4527}],
+        support=_S(["Show both numbers with place value counters.", "Join each place, ones first.", "Exchange 10 ones for 1 ten, 10 tens for 1 hundred."], ["Column method on squared paper."],
+                   "“We exchange when a place has 10 or more.”", [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4527}, {"k": "column", "op": "+", "a": "4,527", "b": "1,386"}])),
+]

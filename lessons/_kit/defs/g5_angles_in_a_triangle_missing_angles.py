@@ -19,7 +19,7 @@ WARM4 = [
     Wm(wq("Find the mean of 2, 4, 6 and 8.") + big("{B}"), "5", "Find the mean of 2, 4, 6 and 8.", "The mean", "last week"),
     Wm(wq("A cuboid is 5 cm long, 2 cm wide and 3 cm tall. Find the volume.") + big("{B} cubic cm"), "30 cubic cm",
        "5 cm by 2 cm by 3 cm. Find the volume.", "Volume of a cuboid", "last month"),
-    calc("4/5 − 1/2 =", "3/10", "Subtract fractions", "last term"),
+    calc("9/10 − 3/10 =", "6/10", "Subtract fractions", "last term"),
 ]
 
 L = dict(
@@ -81,8 +81,8 @@ L = dict(
     exit=[
         dict(wide=True, prompt="Find d. Write the reason.", svg=on_line([137], ["137°", "d"], R=170),
              work=fr("d = " + DEG + " because angles on a straight {B} add to 180°."), a="d = 43°; line"),
-        dict(wide=True, prompt="Find a. Then find b.", svg=tri(90, 55, [None, "b", "a"], right=0, topx="35°", base=260),
-             work=fr("a = " + DEG + "&nbsp;&nbsp; b = " + DEG), a="a = 35°; b = 55°", multistep=True),
+        dict(wide=True, prompt="Find a. Then find b.", svg=tri(90, 50, [None, "b", "a"], right=0, topx="40°", base=380),
+             work=fr("a = " + DEG + "&nbsp;&nbsp; b = " + DEG), a="a = 40°; b = 50°", multistep=True),
     ],
 )
 L["student_intro"] = "In this lesson we will find missing angles in steps. We give a reason for each step."
@@ -111,7 +111,7 @@ L["guide"] = guide(
     stuck="Give the picture with the first angle already filled in, and a fact card to point to.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud. Each chain has a grid to work on.",
     skip="Protect: the one-step ★ items and one 2-step chain with reasons. Leave the ★★★ items until it is secure.",
-    exits=["d = 43°, line.", "a = 35°, b = 55°."],
+    exits=["d = 43°, line.", "a = 40°, b = 50°."],
     show="Show the crossing-lines triangle. “Talk me through it: angle and reason at each step.”",
     stems="“___ = ___° because angles on a straight line add to 180°.” “___ = ___° because vertically opposite angles are equal.” “___ = ___° because angles in a triangle add to 180°.”",
     support="A fact card (line 180°, vertically opposite equal, triangle 180°, point 360°), colored pencils, an angle maker.",
@@ -126,7 +126,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: angle fact, reason, 
 attach(L, {
     "prereq": [
         N("In this problem the angles are on a straight line.", "137 + d = 180: d = 43°.", ["Fact: 180°.", "d = 180 − 137 = 43°."], "Frame: “d = 43° because ___.”",
-          "Ruler on the line.", "Writing 223 (used 360). Response: “Straight line: 180.”", tools=[ANG(180)]),
+          "Ruler on the line.", "Writing 223 (used 360). Response: “Straight line: 180.”", tools=[{"k": "angle", "deg": 180, "split": 137}]),
         N("In this problem the angles face each other.", "Vertically opposite angles are equal: a = 71°.", ["Find the angle facing 71°.", "a = 71°."],
           "Frame: “a = 71° because they are vertically opposite.”", "Cross 2 straws.", "Writing 109. Response: “Facing or next to?”"),
         N("In this problem we use the triangle fact.", "50 + 70 = 120; x = 60°.", ["Add the 2 known.", "Subtract from 180."], "Frame: “x = 60° because ___.”",
@@ -184,7 +184,89 @@ attach(L, {
     "exit": [
         N("In this problem we find d with a reason.", "d = 43° because angles on a straight line add to 180°.", ["Name the fact.", "Subtract."],
           "Read the question aloud.", "Read aloud; no prompting.", "No reason. Note it.", reveals="One-step fact and reason."),
-        N("In this problem we carry an angle into a triangle.", "a = 35°; b = 55°.", ["Vertically opposite.", "Triangle with 90."],
-          "Read the question aloud.", "Read aloud.", "b = 145. Note it.", reveals="Carries an angle and uses the triangle sum."),
+        N("In this problem we carry an angle into a triangle.", "a = 40°; b = 50°.", ["Vertically opposite.", "Triangle with 90."],
+          "Read the question aloud.", "Read aloud.", "b = 140. Note it.", reveals="Carries an angle and uses the triangle sum."),
     ],
 })
+
+
+# ---- 26 Nov additions: support card on every problem, warm-up guides, tools pre-loaded with each problem's numbers ----
+from lessons import _gd as _gdl
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _support(L, cards, warm):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            kw = getattr(g, "kw", None)
+            if kw is not None:
+                kw = dict(kw, support=s); kw.setdefault("tools", s["tools"])
+                g2 = type(g)(_gdl(**kw)); g2.kw = kw; p["guide"] = g2
+            else:
+                p["guide"] = ("" if "gtools" in g else _gdl(tools=s["tools"])) + g + _gdl(support=s)
+    assert len(warm) == 4
+    L["warm4_guides"] = [_gdl(**w) for w in warm]
+    for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+LINE = lambda k: {"k": "angle", "deg": 180, "split": k}
+TRI = lambda a, b: BAR(180, [a, b, "?"])
+_TC = ["Cut out a paper triangle. Tear off its 3 corners.", "Put the 3 corners together on a ruler edge: they make a straight line, 180°."]
+def _tri(a, b, x):
+    return S(_TC + [f"Write {a}° and {b}° on two corners. The third corner fills the rest of the line: {x}°."],
+             [f"Draw a 180 bar. Mark parts {a} and {b}.", f"The missing part is 180 − {a} − {b} = {x}."],
+             "“The 3 angles of a triangle make a straight line. Together they are 180°.”", [TRI(a, b)])
+def _line(k, x):
+    return S(["Lay a ruler: the edge is a straight line, a half turn.", f"Open an angle maker to {k}° on the ruler. The rest of the half turn is the missing angle."],
+             [f"Draw a 180 bar. Mark {k}.", f"The other part is 180 − {k} = {x}."],
+             "“A straight line is a half turn: 180°. The two angles share it.”", [LINE(k)])
+def _vo(k):
+    return S(["Cross 2 straws (or 2 pencils) like the picture.", f"Turn them: the angle across from {k}° always matches it."],
+             [f"Color {k}° and the angle facing it the same color.", f"Both sit next to the same angle on a straight line, so both are 180 minus that angle."],
+             "“Facing angles across a crossing are equal. Each one plus the angle beside it makes 180°.”", [{"k": "angle", "deg": k}])
+def _chain(first, f1, a, b, x, t1):
+    c = _tri(a, b, x)
+    c["concrete"] = [f"Find the first angle with one fact: {first}. Write it on a sticky note on the picture."] + c["concrete"][1:]
+    c["visual"] = [f"Step 1: {f1}.", f"Step 2: draw a 180 bar with {a} and {b}; the missing part is {x}."]
+    c["say"] = "“One angle, one fact, one reason. The angle we found opens the next step.”"
+    c["tools"] = [t1, TRI(a, b)]
+    return c
+_support(L, {
+    "prereq": [_line(137, 43), _vo(71), _tri(50, 70, 60)],
+    "ido": [_chain("b on the line", "b = 180 − 130 = 50", 60, 50, 70, LINE(130)), _chain("a faces 50°", "a = 50 (vertically opposite)", 90, 50, 40, {"k": "angle", "deg": 50}),
+            _chain("b on the line", "b = 180 − 140 = 40", 90, 40, 50, LINE(140))],
+    "wedo": [_line(125, 55), _chain("b on the line", "b = 180 − 135 = 45", 65, 45, 70, LINE(135)), _chain("a faces 70°", "a = 70 (vertically opposite)", 60, 70, 50, {"k": "angle", "deg": 70}),
+             _line(130, 50)],
+    "youdo": [_line(120, 60), _vo(75), _tri(40, 85, 55), _chain("b on the line", "b = 180 − 110 = 70", 50, 70, 60, LINE(110)),
+              _chain("a faces 65°", "a = 65 (vertically opposite)", 90, 65, 25, {"k": "angle", "deg": 65}), _vo(75),
+              _chain("b on the line", "b = 180 − 115 = 65", 90, 65, 25, LINE(115)), _chain("b on the line", "b = 180 − 135 = 45", 65, 45, 70, LINE(135))],
+    "exit": [_line(137, 43), _chain("a faces 40°", "a = 40 (vertically opposite)", 90, 40, 50, {"k": "angle", "deg": 40})],
+}, [
+    dict(intro="In this box we use a multiplication fact.", point="8 × 6 is 8 groups of 6: 48. Double 4 × 6 = 24 to get 48.",
+         steps=["Find 4 × 6 = 24.", "Double it: 48."], ell="Frame: “8 times 6 is ___.”", tier2="Give the multiplication chart: read down the 6 column.",
+         watch="Saying 42 or 54 (a neighbor fact). Response: “Count on from 4 × 6 twice.”", tools=[{"k": "array", "rows": 8, "cols": 6, "showTotal": True}],
+         support=S(["Make 8 rows of 6 cubes.", "Split it into 2 blocks of 4 rows: 24 and 24."], ["Draw an 8 by 6 array.", "Split it in half: 24 + 24 = 48."],
+                   "“8 sixes is double 4 sixes.”", [{"k": "array", "rows": 8, "cols": 6, "split": 3}])),
+    dict(intro="In this box we find the mean.", point="The mean shares the total equally: 2 + 4 + 6 + 8 = 20, and 20 ÷ 4 = 5.",
+         steps=["Add the 4 numbers: 20.", "Divide by 4: 5."], ell="Frame: “The total is ___. Shared by 4 it is ___.”", tier2="Use cube towers of 2, 4, 6 and 8 and level them.",
+         watch="Dividing by 2 or forgetting to divide. Response: “How many numbers are there?”", tools=[{"k": "barchart", "cats": ["A", "B", "C", "D"], "vals": [2, 4, 6, 8]}],
+         support=S(["Build towers of 2, 4, 6 and 8 cubes.", "Move cubes from tall towers to short ones until all are the same: 5 each."],
+                   ["Draw 4 bars: 2, 4, 6, 8.", "Draw a line at 5: the parts above fill the gaps below."], "“The mean makes all the towers the same height.”",
+                   [{"k": "barchart", "cats": ["A", "B", "C", "D"], "vals": [2, 4, 6, 8]}])),
+    dict(intro="In this box we find the volume of a cuboid.", point="Volume counts cubes: 5 × 2 = 10 cubes in one layer, 3 layers: 30 cubic cm.",
+         steps=["One layer: 5 × 2 = 10.", "3 layers: 10 × 3 = 30."], ell="Frame: “The volume is ___ cubic cm.”", tier2="Build it with cubes, one layer at a time.",
+         watch="Adding 5 + 2 + 3 = 10. Response: “How many cubes fill one layer?”", tools=[{"k": "volume", "l": 5, "w": 2, "h": 3, "layers": True}],
+         support=S(["Build one layer: 5 cubes by 2 cubes = 10.", "Stack 3 layers: 10, 20, 30 cubes."], ["Draw the cuboid with one layer shaded.", "Write 10 + 10 + 10 = 30."],
+                   "“Volume is how many cubes fill it.”", [{"k": "volume", "l": 5, "w": 2, "h": 3, "layers": True}])),
+    dict(intro="In this box we subtract tenths.", point="Same denominator: we take 3 tenths away from 9 tenths, so 6 tenths are left.",
+         steps=["Look: both are tenths.", "9 − 3 = 6: 6 tenths."], ell="Frame: “9 tenths take away 3 tenths is ___ tenths.”", tier2="Shade 9 parts of a 10-part bar, cross out 3.",
+         watch="Subtracting the denominators too (6/0). Response: “The size of the parts does not change.”", tools=[{"k": "fractionbar", "den": 10, "shaded": 9}],
+         support=S(["Take a fraction strip in 10 parts. Cover 9 parts.", "Take 3 parts away: 6 tenths are left."], ["Draw a bar in 10 parts. Shade 9.", "Cross out 3: 6 tenths left."],
+                   "“We take away parts. The parts stay tenths.”", [{"k": "fractionbar", "den": 10, "shaded": 9}])),
+])

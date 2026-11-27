@@ -4,7 +4,7 @@ false and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn (def
 whole as "?" above, the known amount under the numerator's parts (a brace), the value of one part written in. Route
 (Guide D): the known amount is part of the whole; divide by the numerator to find one part, multiply by the
 denominator to build the whole. Money is in riyals (QR)."""
-from defs._yb39 import (BOX, SFB, big, fr, vis, fbar, col, choices, mc, tf_rows, done, guide, C, Wb, BAR_T, FB_T, MC_T)
+from defs._yb39 import (BOX, SFB, big, fr, vis, fbar, col, choices, mc, tf_rows, done, guide, C, Wb, BAR_T, FB_T, MC_T, EQG_T, PV_T, COL_T, NL_T)
 
 FW = lambda d, k, known, parts=None, w=None: fbar(d, "?", parts=parts or [""] * d, shade=k, under=(0, k - 1, known), w=min(40 * d + 120, 320), h=80, fs=44)
 
@@ -19,9 +19,9 @@ L = dict(
     student_intro="In this lesson we will work back from a part to the whole. We find one part first.",
     warm4=[
         C("9 × 8 =", "72", "Multiply", "fluency"),
-        C("6.3 − 2.45 =", "3.85", "Decimals", "last month"),
-        Wb(f'Write 2 1/3 as an improper fraction.{big(f"2 1/3 = {SFB}")}', "7/3", "Write 2 1/3 as an improper fraction.", "Fractions", "last month"),
-        C("4,500 ÷ 100 =", "45", "Divide by 100", "last term"),
+        C("7,205 − 3,468 =", "3,737", "Subtract", "last month"),
+        Wb(f'A rectangle is 7 cm by 5 cm. Find the area.{big(f"{BOX} square cm")}', "35", "Area of a 7 cm by 5 cm rectangle: ___ square cm", "Area", "last month"),
+        Wb(f'Round 6,749 to the nearest 10.{big(BOX)}', "6,750", "Round 6,749 to the nearest 10.", "Place value", "last term"),
     ],
     prereq=[
         dict(q=f'1/3 of 18 = ? Circle.{choices(["6", "15", "54"])}', a="6", slide="1/3 of 18 = ? 6, 15 or 54?"),
@@ -47,9 +47,9 @@ L = dict(
     wedo=[
         dict(prompt="5/8 of a number is 75. Find the number.", svg=FW(8, 5, "75", w=520), work=fr(f"One part is {BOX}") + fr(f"The whole is {BOX}"), a="15 and 120",
              notes="Partner A: “75 is 5 parts: 75 ÷ 5 = 15.” Partner B: “8 parts: 15 × 8 = 120.” Swap the roles."),
-        dict(prompt="1/4 of the people in a town voted. 125 people voted. How many people are in the town?", svg=FW(4, 1, "125", w=440), work=fr(f"{BOX} people"), a="125 × 4 = 500",
+        dict(prompt="1/4 of the people in a town voted. 125 people voted. Find how many people are in the town.", svg=FW(4, 1, "125", w=440), work=fr(f"{BOX} people"), a="125 × 4 = 500",
              notes="ASK: “Is 125 the whole town?” (No, 1 part.) “4 parts: 500.”"),
-        dict(prompt="Tiny says, “3/4 of a number is 24, so the number is 18.” Do you agree?", svg=FW(4, 3, "24", w=440),
+        dict(prompt="Tiny says, “3/4 of a number is 24, so the number is 18.” Circle Agree or Disagree.", svg=FW(4, 3, "24", w=440),
              work=choices(["Agree", "Disagree"]) + fr(f"The number is {BOX}"), a="Disagree. 24 ÷ 3 = 8, 8 × 4 = 32. Tiny found 3/4 of 24.",
              notes="ASK: “Is the whole bigger or smaller than 24?” (Bigger: 24 is only part.) “24 ÷ 3 = 8. 8 × 4 = 32.” Tiny found 3/4 OF 24 instead."),
         dict(prompt="2/3 of a number is 40. Circle the number.", work=mc(["60", "20", "80", "27"]), a="a) 60 (40 ÷ 2 = 20, 20 × 3 = 60)",
@@ -62,12 +62,12 @@ L = dict(
         dict(stars=2, prompt="4/7 of a number is 32. Find the number.", svg=FW(7, 4, "32", w=500), work=fr(f"The whole is {BOX}"), a="56 (32 ÷ 4 = 8, 8 × 7 = 56)"),
         dict(stars=2, prompt="Complete.", work=big(f"1/2 of {BOX} = 30") + big(f"1/5 of {BOX} = 30") + big(f"3/5 of {BOX} = 30"), a="60, 150, 50"),
         dict(stars=2, prompt="3/4 of a number is 45. Circle the number.", work=mc(["60", "15", "33.75", "180"]), a="a) 60 (45 ÷ 3 = 15, 15 × 4 = 60)"),
-        dict(stars=3, prompt="Noor spends 3/8 of her money on a book. She has QR 40 left. How much did the book cost?", work=True,
+        dict(stars=3, prompt="Noor spends 3/8 of her money on a book. She has QR 40 left. Find the cost of the book.", work=True,
              a="QR 40 is 5/8. 40 ÷ 5 = 8 in one part. The book is 3 parts: 3 × 8 = QR 24."),
         dict(stars=3, prompt="True or false? Circle.", work=tf_rows("1/3 of 60 = 20", "2/5 of 40 = 20"), a="True. False (2/5 of 40 = 16; 2/5 of 50 = 20)."),
     ],
     exit=[
-        dict(wide=True, prompt="1/3 of an amount is 20. What is the whole?", svg=FW(3, 1, "20", w=420), work=fr(f"The whole is {BOX}"), a="60"),
+        dict(wide=True, prompt="1/3 of an amount is 20. Find the whole.", svg=FW(3, 1, "20", w=420), work=fr(f"The whole is {BOX}"), a="60"),
         dict(wide=True, prompt="4/5 of an amount is 20. Find one part. Then find the whole.", svg=FW(5, 4, "20", w=460),
              work=fr(f"One part is {BOX}") + fr(f"The whole is {BOX}"), a="5 and 25"),
     ],
@@ -80,7 +80,7 @@ L["guide"] = guide(
     dnm="The amount given is PART of the whole, not the whole. Divide by the numerator (one part), multiply by the denominator (the whole).",
     model="A bar model: the whole is ?, the known amount fills the numerator's parts, one part is found and the empty parts complete the whole.",
     avoid="Multiplying the amount by the fraction (finding a part again). Skipping the bar in word problems.",
-    rotate="multiply facts (fluency), subtracting decimals (last month), improper fractions (last month), divide by 100 (last term)",
+    rotate="multiply facts (fluency), subtraction (last month), area (last month), rounding (last term)",
     checks=["1/3 of 18 = 6.", "50 × 5 = 250.", "One part is not the whole."],
     gate="students must be fluent finding a unit fraction OF an amount: if not, rehearse “If 1/4 is ___, then the whole is ___” on a 4-part bar (TA pre-teach).",
     vocab=[("whole", "all of it"), ("equal parts", "parts the same size"), ("numerator", "the number of parts we know")],
@@ -170,11 +170,97 @@ for p, g in zip(L["exit"], [
          tier2="No prompting.", watch="16 or 100. Note who multiplies the part.", reveals="The 2-step method.", tools=[BAR_T(25, 5, 5)]),
 ]): p["g"] = g
 
-done(L, ["multiply facts", "subtract decimals", "improper fractions", "divide by 100"],
-     "Read the boxes aloud. Have a multiplication chart, a place value chart and fraction strips.",
+done(L, ["multiply facts", "subtraction", "area", "rounding"],
+     "Read the boxes aloud. Have a multiplication chart, place value counters, squared paper and a number line.",
      dict(intro="In this lesson we will work back from a part to the whole. We find one part first.",
           point="Finding the whole is the inverse of finding a fraction of an amount. The bar shows the known amount fills some parts; one part times the number of parts gives the whole.",
           ell="Pre-teach 3 words with the bar: whole (sweep the bar), equal parts (tap each), numerator (the parts we know).",
           student="“If ___ is ___, then one part is ___, so the whole is ___.” Choral, partner, alone.",
           tier2="Draw the bar for every problem: shade what you know, write one part in every box.",
           watch="Students who multiply the amount by the fraction. Response: “Is this the whole or a part?”"))
+
+
+# ---------- 26 Nov: visual / concrete support card on every problem + warm-up guides (def-only) ----------
+from lessons import _gd
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            ng = type(g)(g + _gd(support=s))
+            if hasattr(g, "kw"): ng.kw = dict(g.kw, support=s)
+            p["guide"] = ng
+
+
+def WS(k, d, known, unit="", say=None):
+    """k/d of a number is known: counters on a strip of d boxes, then the bar model."""
+    one = known // k
+    u = f" {unit}" if unit else ""
+    first = (f"Put {known}{u} counters in the first box: that is 1 part." if k == 1 else
+             f"Share {known}{u} counters equally into the first {k} boxes: {one} in each.")
+    return _S([f"Draw a strip of {d} equal boxes on paper (or use {d} cups).", first, f"Put {one} in every other box. Count all the counters: {one} × {d} = {one * d}."],
+              [f"Bar of {d} equal parts with ? above.", f"Shade {k} part{'s' if k > 1 else ''} = {known}. Write {one} in every part.", f"Whole: {one} × {d} = {one * d}."],
+              say or f"“{known} is only part of the whole. One part is {one}, so the whole is {one * d}.”",
+              [{"k": "barmodel", "mode": "equal", "groups": d, "each": one, "total": "?", "answer": one * d}, FB_T(d, k)])
+
+
+_add_support(L, {
+    "prereq": [
+        _S(["Take 18 counters.", "Share them into 3 cups.", "Count one cup: 6."], ["Bar of 18 in 3 equal parts: 6 each."], "“1 third of 18: 3 equal parts, take 1.”",
+           [BAR_T(18, 3, "?"), EQG_T(3, 6)]),
+        _S(["Make 5 groups of 5 ten rods.", "Count the rods: 25 tens.", "25 tens = 250."], ["Draw 5 bars of 50. Count in 50s: 50, 100, 150, 200, 250."], "“5 groups of 50 is 250.”",
+           [{"k": "barmodel", "mode": "equal", "groups": 5, "each": 50, "total": "?", "answer": 250}, {"k": "bundles", "tens": 25, "ones": 0}]),
+        _S(["Draw a strip of 6 boxes. Put 30 counters in the first box.", "The other 5 boxes are empty: the strip is not full.", "30 is 1 part, not the whole."],
+           ["Shade 1 of 6 parts. Write 30 in it."], "“Is the bar full? No, so 30 is one part.”", [FB_T(6, 1), {"k": "barmodel", "mode": "equal", "groups": 6, "each": 30, "total": "?", "answer": 180}]),
+    ],
+    "ido": [
+        _S(["Line 1: share 18 counters into 3 cups: 6 in one cup.", "Line 2: put 18 counters in 1 cup. Fill 3 cups the same: 54."],
+           ["Draw 2 bars: 18 split into 3 parts; then 3 parts of 18 with ? above."], "“First line: the whole is 18. Second line: one part is 18.”",
+           [BAR_T(18, 3, "?"), {"k": "barmodel", "mode": "equal", "groups": 3, "each": 18, "total": "?", "answer": 54}]),
+        WS(1, 6, 30), WS(2, 5, 100),
+    ],
+    "wedo": [WS(5, 8, 75), WS(1, 4, 125, "people"), WS(3, 4, 24, say="“24 is 3 parts. The whole must be bigger than 24: 32.”"), WS(2, 3, 40)],
+    "youdo": [WS(1, 4, 9), WS(1, 5, 12), WS(2, 3, 18), WS(4, 7, 32),
+              _S(["Draw 3 strips: 2 boxes, 5 boxes, 5 boxes.", "Strip 1: 30 in 1 box: whole 60. Strip 2: 30 in 1 box: whole 150.", "Strip 3: share 30 into 3 boxes (10 each): whole 50."],
+                 ["Draw 3 bars with ? above. Write one part in every box."], "“Each line is a new bar. Find one part, then the whole.”",
+                 [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 30, "total": "?", "answer": 60}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 10, "total": "?", "answer": 50}]),
+              WS(3, 4, 45),
+              _S(["Draw 8 boxes. Shade 3 for the book.", "Share QR 40 (QR 1 notes) into the 5 empty boxes: QR 8 each.", "The book: 3 boxes × QR 8 = QR 24."],
+                 ["Bar of 8 parts: 3 parts book, 5 parts = QR 40.", "One part: QR 8."], "“The QR 40 left is 5 parts.”",
+                 [{"k": "barmodel", "mode": "equal", "groups": 8, "each": 8, "total": "?", "unit": "QR", "answer": 64}, {"k": "coins", "bills": [5, 1, 1, 1], "price": "QR 8"}]),
+              _S(["Share 60 counters into 3 cups: 20. True.", "Share 40 counters into 5 cups: 8. Take 2 cups: 16, not 20. False."], ["Draw both bars and write one part in each."],
+                 "“Check each line by finding the part.”", [BAR_T(60, 3, "?"), BAR_T(40, 5, "?")])],
+    "exit": [WS(1, 3, 20), WS(4, 5, 20)],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 9 × 8.", steps=["Think 10 × 8 = 80.", "Take away one 8: 72.", "Write 72."],
+        point="9 groups of 8 is one group less than 10 groups of 8.", ell="Frame: “9 times 8 is ___.”", tier2="Multiplication chart: column 8, down to row 9.",
+        watch="Writing 64 or 81. Response: “10 eights is 80. Take one 8 away.”", tools=[MC_T(8), {"k": "array", "rows": 9, "cols": 8}],
+        support=_S(["Make 9 rows of 8 counters.", "Count 10 rows of 8 would be 80; take 1 row: 72."], ["Draw a 9 by 8 array."], "“9 × 8 = 10 × 8 − 8.”", [{"k": "array", "rows": 9, "cols": 8}])),
+    _gd(intro="In this box we subtract 3,468 from 7,205.", steps=["Ones: 5 − 8. 0 tens, so exchange 1 hundred for 10 tens, then 1 ten for 10 ones. 15 − 8 = 7.", "Tens: 9 − 6 = 3.", "Hundreds: 1 − 4: exchange 1 thousand. 11 − 4 = 7.", "Thousands: 6 − 3 = 3. Write 3,737."],
+        point="When a place does not have enough, we exchange 1 from the next place.", ell="Frame: “7,205 minus 3,468 is ___.”", tier2="Place value counters on a chart.",
+        watch="Writing 4,263 (smaller digit from bigger). Response: “5 − 8: do we have enough ones? Exchange.”",
+        tools=[COL_T("-", "7,205", "3,468"), PV_T(7205, ("Th", "H", "T", "O"))],
+        support=_S(["Show 7,205 with place value counters.", "Exchange where a place does not have enough.", "Take away 3,468 one place at a time."],
+                   ["Number line: 3,468 to 3,500 (32), to 7,000 (3,500), to 7,205 (205).", "32 + 3,500 + 205 = 3,737."], "“We exchange when a place does not have enough.”",
+                   [PV_T(7205, ("Th", "H", "T", "O")), NL_T(3400, 7300, 100, labels=[3468, 3500, 7000, 7205], jumps=[[3468, 3500, "+ 32"], [3500, 7000, "+ 3,500"], [7000, 7205, "+ 205"]])])),
+    _gd(intro="In this box we find the area of a 7 cm by 5 cm rectangle.", steps=["Area is the squares inside.", "5 rows of 7.", "7 × 5 = 35 square cm."],
+        point="A rectangle's area is rows × squares in each row.", ell="Frame: “The area is ___ square cm.”", tier2="Squared paper: draw the rectangle and count.",
+        watch="Writing 24 (perimeter). Response: “Area is inside: count the squares.”", tools=[{"k": "array", "rows": 5, "cols": 7, "showTotal": True}, {"k": "grid", "cols": 9, "rows": 7}],
+        support=_S(["Cover a 7 by 5 rectangle with square tiles.", "Count the rows: 5 rows of 7."], ["Draw the rectangle on squared paper. 7 × 5 = 35."], "“Area counts the squares inside.”",
+                   [{"k": "array", "rows": 5, "cols": 7, "showTotal": True}])),
+    _gd(intro="In this box we round 6,749 to the nearest 10.", steps=["The tens before and after: 6,740 and 6,750.", "Halfway is 6,745.", "6,749 is past halfway: 6,750."],
+        point="We round to the closer ten; 6,749 is 1 from 6,750.", ell="Frame: “6,749 is closer to ___.”", tier2="Number line 6,740 to 6,750.",
+        watch="Writing 6,700 or 6,740. Response: “Nearest 10: look at the ones digit.”", tools=[NL_T(6740, 6750, 1, labels=[6740, 6745, 6750], marks=[6749])],
+        support=_S(["Show 6,749 on a place value chart.", "Look at the ones: 9 ones is 5 or more, so go up."], ["Number line 6,740 to 6,750. Mark 6,749."], "“6,749 is closer to 6,750.”",
+                   [PV_T(6749, ("Th", "H", "T", "O")), NL_T(6740, 6750, 1, labels=[6740, 6745, 6750], marks=[6749])])),
+]

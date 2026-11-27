@@ -24,7 +24,7 @@ L = dict(
     student_intro="In this lesson we will see that a fraction is a division and find the decimal.",
     warm4=[
         calc("63 ÷ 9 =", "7", "Divide", "fluency"),
-        Wm(f'Find the answer.{big("8/9 ÷ 4 = {F}")}', "2/9", "8/9 ÷ 4 = ___", "Fractions", "last week"),
+        Wm(f'Find the answer.{big("2/9 + 5/9 = {F}")}', "7/9", "2/9 + 5/9 = ___", "Add fractions", "last week"),
         calc("3/4 of 12 =", "9", "Fractions", "last month"),
         calc("1,476 ÷ 4 =", "369", "Divide", "last term"),
     ],
@@ -93,14 +93,14 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the order: top ÷ bottom (3/5 = 3 ÷ 5, not 5 ÷ 3). Keep dividing with zero placeholders (3.00), never “remainder 2”.</div>
 <h4>Key model</h4><p>Pizzas shared into equal slices, then place value counters (exchange 1 one for 10 tenths), then short division.</p>
 <h4>Avoid</h4><p>Short division before the sharing model. Accepting a decimal more than 1 for a proper fraction.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: division facts (fluency), fraction ÷ integer (last week), fraction of an amount (last month), short division (last term).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: division facts (fluency), add fractions (last week), fraction of an amount (last month), short division (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>12 ÷ 4 = 3.</li><li>1 one = 10 tenths.</li><li>3/4 = 0.75.</li></ul>
 <div class="dnm"><b>Gate:</b> if “1 one = 10 tenths” is not secure, exchange real place value counters before any short division.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>divide</b> = share into equal groups</li><li><b>exchange</b> = swap 1 one for 10 tenths</li><li><b>numerator</b> = the top number: the amount we share</li></ul>
 <h4>Teacher words</h4><ul><li>“Which number is shared? The top. Into how many parts? The bottom.”</li><li>“Can you share 1 one into 4 equal parts? What do you exchange it for?”</li></ul>
-<h4>Routine</h4><p>Say the fraction as a division → set out short division → exchange → add a zero and keep dividing → read the decimal → check: less than 1?</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>3 pizzas between 4: each child gets 3 slices of 1/4: 3/4. So 3 ÷ 4 = 3/4.</li><li>1 ÷ 2: exchange 1 one for 10 tenths, share: 0.5.</li><li>3 ÷ 4: exchange, then add a zero: 0.75.</li></ol>
-<h4>Watch for</h4><ul><li><b>3 ÷ 4 = 0.7 r 2:</b> “Add a zero and keep exchanging.”</li></ul>""",
+<h4>Routine</h4><p>Say the fraction as a division → set out short division → exchange what is left for the next smaller place (tenths, hundredths) and keep sharing → read the decimal → check: less than 1?</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>3 pizzas between 4: each child gets 3 slices of 1/4: 3/4. So 3 ÷ 4 = 3/4.</li><li>1 ÷ 2: exchange 1 one for 10 tenths, share: 0.5.</li><li>3 ÷ 4: exchange 3 ones for 30 tenths, then the 2 tenths left for 20 hundredths: 0.75.</li></ol>
+<h4>Watch for</h4><ul><li><b>3 ÷ 4 = 0.7 r 2:</b> “2 tenths are left. Exchange them for 20 hundredths and keep sharing.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A reads the fraction. B says the stem “The fraction ___ is ___ ÷ ___.” Swap.</p>
 <h4>Watch for</h4><ul><li><b>22 dates:</b> “2 dates are left. Share them too: each child gets 2/4 more.”</li><li><b>Tiny's 5 ÷ 3:</b> “Is 3/5 more or less than 1? Is 5 ÷ 3?”</li></ul>
 <h4>If stuck</h4><p>Forced choice: “Is the answer more or less than 1?”, then “How do you know?”</p>""",
@@ -143,8 +143,8 @@ for p, g in zip(L["ido"], [
         watch="Writing 2 or 0.2. Response: “Is a half bigger or smaller than 1?”", tools=[PV("1")]),
     _gd(intro="In this problem we find 3 ÷ 4 as a decimal.", point="3 ones will not share into 4: exchange for 30 tenths. 30 ÷ 4 = 7 r 2, so exchange 2 tenths for 20 hundredths. 20 ÷ 4 = 5. 0.75.",
         steps="1. Write 3.00. 2. 3 ÷ 4 = 0, exchange: 30 tenths. 3. 30 ÷ 4 = 7, 2 left: exchange to 20 hundredths. 4. 20 ÷ 4 = 5. 5. 0.75.",
-        say="“Add a zero. Keep dividing.”", student="“3/4 = 3 ÷ 4 = 0.75.”", ell="Frame: “I exchange ___ for ___.”",
-        tier2="Place value counters on a chart; share into 4 groups.", watch="Writing 0.7 r 2. Response: “Add a zero placeholder and exchange the 2 tenths.”",
+        say="“2 tenths are left. Exchange them for 20 hundredths. Keep sharing.”", student="“3/4 = 3 ÷ 4 = 0.75.”", ell="Frame: “I exchange ___ for ___.”",
+        tier2="Place value counters on a chart; share into 4 groups.", watch="Writing 0.7 r 2. Response: “3 is 3.00. Exchange the 2 tenths for 20 hundredths.”",
         tools=[PV("3")]),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
@@ -178,7 +178,7 @@ for p, g in zip(L["youdo"], [
         watch="Writing 0.2 r 2. Response: “Exchange the 2 tenths and keep going.”", tools=[PV("1")]),
     _gd(intro="In this problem we find 3/8 as a decimal.", point="★★ 3 ÷ 8 needs 3 zeros: 30 ÷ 8 = 3 r 6, 60 ÷ 8 = 7 r 4, 40 ÷ 8 = 5. 0.375.",
         steps="1. Write 3.000. 2. Divide each place. 3. Exchange the remainder into the next place. 4. Stop when nothing is left.",
-        tell="“Keep adding zeros until nothing is left.”", ell="Frame: “3/8 = 3 ÷ 8 = ___.”", tier2="Multiplication chart for the 8s column.",
+        tell="“Write 3 as 3.000. Keep exchanging what is left for the next place until nothing is left.”", ell="Frame: “3/8 = 3 ÷ 8 = ___.”", tier2="Multiplication chart for the 8s column.",
         watch="Writing 2.6 (8 ÷ 3). Response: “3/8 is less than 1. Is your answer less than 1?”", tools=[PV("3")]),
     _gd(intro="In this problem we choose the fraction for 7 ÷ 8.", point="★★ 7 ÷ 8 = 7/8 (top ÷ bottom). 8/7 is 8 ÷ 7.",
         steps="1. Write 7 ÷ 8 as a fraction. 2. Find it in the choices. 3. Circle it.", tell="“The first number is the numerator.”",
@@ -201,9 +201,104 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we write 1/8 as a division and a decimal.", point="1/8 = 1 ÷ 8 = 0.125.", reveals="Fraction as division and short division.",
-        ell="Read it aloud.", tier2="Allow place value counters.", watch="Writing 8 ÷ 1 = 8. Note it; reteach top ÷ bottom."),
+        ell="Read it aloud.", tier2="Allow place value counters.", watch="Writing 8 ÷ 1 = 8. Note it; reteach top ÷ bottom.", tools=[{"k": "pvchart", "cols": ["O", "t", "h", "th"], "digits": "1"}, {"k": "fractionbar", "den": 8, "shaded": 1}]),
     _gd(intro="In this problem we share 7 dates between 3.", point="7 ÷ 3 = 2 with 1 left; 1/3 each: 2 1/3 dates.", reveals="Shares with a mixed number answer.",
-        ell="Read it aloud. Show a date.", tier2="Allow counters.", watch="Writing 2 r 1. Note it; reteach sharing what is left."),
+        ell="Read it aloud. Show a date.", tier2="Allow counters.", watch="Writing 2 r 1. Note it; reteach sharing what is left.", tools=[{"k": "mixedfrac", "num": 7, "den": 3, "shape": "circle"}, {"k": "equalgroups", "groups": 3, "each": 2, "total": 7, "remainder": 1, "item": "dates"}]),
 ]): p["guide"] = g
 big_boxes(L)
 finish(L)
+
+
+# ---------- 26 Nov additions (qw6): support card on every problem, warm-up guides with tools ----------
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return _gd(support=d)
+
+
+def _cards(kind, cards):
+    assert len(cards) == len(L[kind]), (kind, len(cards), len(L[kind]))
+    for p, c in zip(L[kind], cards):
+        p["guide"] = p.get("guide", "") + c
+
+
+PV4 = lambda d: {"k": "pvchart", "cols": ["O", "t", "h", "th"], "digits": d}
+FBR = lambda d, k: {"k": "fractionbar", "den": d, "shaded": k}
+
+
+def SD(n, d, dec):
+    """support: n ÷ d as a decimal by sharing place value counters."""
+    return _sup([f"Put {n} one counter{'s' if n > 1 else ''} on a place value chart.", f"{n} will not share into {d}: exchange for {n * 10} tenths.",
+                 f"Share the counters into {d} equal groups. Exchange any left over for the next place and share again.", f"Each group: {dec}."],
+                [f"Bar of {n} whole{'s' if n > 1 else ''} cut into {d} equal parts.", f"Number line 0 to 1: mark {n}/{d} at {dec}."],
+                f"“{n}/{d} means {n} shared into {d}. We exchange so we can keep sharing.”",
+                [PV4(str(n)), FBR(d, n), {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "marks": [float(dec)]}])
+
+
+def SM(n, d, item):
+    """support: n items shared by d with a fraction answer."""
+    w, r = divmod(n, d)
+    return _sup([f"Take {n} {item} (counters).", f"Deal them into {d} groups: {w} each, {r} left.", f"Cut each of the {r} left into {d} equal parts and share: each gets {r}/{d}.",
+                 f"Each gets {w} and {r}/{d}."],
+                [f"Bar of {n} in {d} equal parts.", f"Number line: {n}/{d} is between {w} and {w + 1}."], f"“{n} ÷ {d} = {n}/{d}. We share what is left too.”",
+                [{"k": "equalgroups", "groups": d, "each": w, "total": n, "remainder": r, "item": item}, {"k": "mixedfrac", "num": n, "den": d, "shape": "circle"}])
+
+
+def FD(pairs):
+    """support: fraction <-> division"""
+    return _sup(["Take " + " and ".join(f"{a} paper circle{'s' if a > 1 else ''}" for a, b in pairs) + ".",
+                 "Share each set into equal parts: " + "; ".join(f"{a} shared into {b} gives {a}/{b} each" for a, b in pairs) + "."],
+                ["Bar model: " + "; ".join(f"{a} bar{'s' if a > 1 else ''} cut into {b} groups" for a, b in pairs) + "."],
+                "“The numerator is shared. The denominator is how many share it.”", [FBR(b, a) for a, b in pairs])
+
+
+_cards("prereq", [
+    _sup(["Take 12 counters.", "Share them into 4 groups.", "3 in each."], ["Bar of 12 in 4 parts."], "“Share into 4 equal groups.”", [{"k": "equalgroups", "groups": 4, "each": 3, "total": 12}]),
+    _sup(["Put 1 one counter on the chart.", "Exchange it for tenth counters: 10."], ["Number line 0 to 1 in tenths: 10 jumps."], "“1 one is the same as 10 tenths.”",
+         [PV4("1"), {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1}]),
+    _sup(["Shade 3 quarters of a hundred square: 3 blocks of 25.", "75 hundredths: 0.75."], ["Hundred square in 4 blocks, 3 shaded."], "“1 quarter is 25 hundredths.”",
+         [{"k": "decimalgrid", "shaded": 75}, FBR(4, 3)]),
+])
+_cards("ido", [_sup(["Cut 3 paper pizzas into 4 slices each.", "Give each of 4 children 1 slice from each pizza.", "Each child has 3 quarters: 3/4."],
+                    ["Bar of 3 wholes cut into 4 equal groups: each group is 3 quarters."], "“3 shared by 4 is 3/4 each.”", [{"k": "mixedfrac", "num": 3, "den": 4, "shape": "circle"}, FBR(4, 3)]),
+               SD(1, 2, "0.5"), SD(3, 4, "0.75")])
+_cards("wedo", [FD([(2, 3), (4, 7), (3, 5)]),
+                SD(4, 5, "0.8"),
+                SM(22, 4, "dates"),
+                _sup(["Take 3 paper strips. Share them into 5 equal parts.", "Each part is 3/5 of a strip.", "5 strips shared by 3 would give more than 1 each: not 3/5."],
+                     ["Bar of 3 wholes cut into 5 groups."], "“3/5 is 3 shared into 5: 3 ÷ 5.”", [FBR(5, 3)])])
+_cards("youdo", [FD([(1, 3), (5, 8)]), FD([(2, 9), (7, 10)]), SD(1, 4, "0.25"), SD(3, 8, "0.375"),
+                 _sup(["Take 7 paper strips. Share them into 8 equal parts.", "Each gets 7/8."], ["Bar of 7 wholes in 8 groups."], "“7 ÷ 8 is 7 shared by 8: 7/8.”", [FBR(8, 7)]),
+                 _sup(["Check each one with counters on a place value chart.", "1 ÷ 2: 10 tenths into 2: 0.5.", "5 ÷ 8: less than 1, so not 1.6.", "2 ÷ 5: 20 tenths into 5: 0.4."],
+                      ["Number line 0 to 2: 0.5, 0.4 and 0.625 are all less than 1."], "“A fraction less than 1 gives a decimal less than 1.”",
+                      [PV4("5"), {"k": "numberline", "from": 0, "to": 2, "step": 0.1, "decimals": 1, "marks": [0.4, 0.5, 0.625]}]),
+                 SM(12, 5, "cakes"),
+                 _sup(["Cut 3 paper pizzas for 4 friends: 3/4 each.", "Cut 4 paper pizzas for 5 friends: 4/5 each.", "Lay one share on the other: 4/5 is bigger."],
+                      ["Number line 0 to 1: mark 0.75 and 0.8."], "“Change both to decimals, then compare.”",
+                      [{"k": "fractionlines", "dens": [4, 5], "marks": ["3/4", "4/5"]}, {"k": "numberline", "from": 0, "to": 1, "step": 0.05, "decimals": 2, "marks": [0.75, 0.8]}])])
+_cards("exit", [SD(1, 8, "0.125"), SM(7, 3, "dates")])
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we use a division fact.", steps=["Think: 9 × ? = 63.", "9 × 7 = 63.", "63 ÷ 9 = 7."], point="Division undoes multiplication.",
+        ell="Frame: “63 divided by 9 is ___.”", tier2="Multiplication chart: column 9.", watch="Writing 6 or 8.", tools=[{"k": "multchart", "col": 9}],
+        support=dict(concrete=["Take 63 counters.", "Make rows of 9.", "Count the rows: 7."], visual=["Array 7 rows of 9."], say="“How many 9s make 63?”",
+                     tools=[{"k": "array", "rows": 7, "cols": 9, "showTotal": True}])),
+    _gd(intro="In this box we add fractions with the same denominator.", steps=["The parts are ninths.", "2 ninths + 5 ninths = 7 ninths.", "7/9."],
+        point="Same size parts: add how many parts; the size (ninths) stays.", ell="Frame: “2 ninths and 5 ninths is ___ ninths.”",
+        tier2="Fraction strip of 9.", watch="Writing 7/18.", tools=[FBR(9, 7)],
+        support=dict(concrete=["Take 2 ninth pieces and 5 ninth pieces.", "Put them together.", "Count: 7 ninths."], visual=["Bar of 9: shade 2, then 5 more."],
+                     say="“The parts are still ninths.”", tools=[FBR(9, 7), {"k": "fractionlines", "dens": [9], "marks": ["2/9", "7/9"]}])),
+    _gd(intro="In this box we find a fraction of an amount.", steps=["12 ÷ 4 = 3: 1 quarter.", "3 quarters: 3 × 3 = 9."], point="Find 1 quarter first, then take 3 of them.",
+        ell="Frame: “1 quarter is ___, so 3 quarters is ___.”", tier2="12 counters in 4 groups.", watch="Writing 3 (only 1 quarter).",
+        tools=[{"k": "barmodel", "mode": "share", "total": 12, "groups": 4, "each": "?", "answer": 3}],
+        support=dict(concrete=["Share 12 counters into 4 groups: 3 each.", "Take 3 groups: 9."], visual=["Bar of 12 in 4 parts; shade 3."], say="“4 equal groups. Take 3.”",
+                     tools=[{"k": "equalgroups", "groups": 4, "each": 3, "total": 12}, FBR(4, 3)])),
+    _gd(intro="In this box we divide a 4-digit number by 4.", steps=["Short division.", "14 hundreds ÷ 4 = 3 r 2: exchange 2 hundreds for 20 tens.", "27 tens ÷ 4 = 6 r 3: 36 ones.", "36 ÷ 4 = 9: 369."],
+        point="We share each place value and exchange what is left to the next place.", ell="Frame: “___ shared into 4 is ___.”",
+        tier2="Place value counters in 4 groups.", watch="Writing 369 r … or 309.", tools=[{"k": "column", "op": "÷", "a": "1,476", "b": 4, "layout": "short"}],
+        support=dict(concrete=["Make 1,476 with place value counters.", "Share into 4 groups, starting with the thousands.", "Exchange what is left for the next place."],
+                     visual=["Bar of 1,476 in 4 equal parts: 369 each."], say="“Share, exchange, share again.”",
+                     tools=[{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "1,476"}, {"k": "column", "op": "÷", "a": "1,476", "b": 4, "layout": "short"}])),
+]

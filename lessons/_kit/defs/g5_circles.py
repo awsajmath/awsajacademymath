@@ -15,6 +15,9 @@ from defs._yb70_geo import circ, on, radius, diameter, rings2, tab, tabh, pie, f
 RUL = lambda: {"k": "ruler", "unit": "cm", "length": 15, "mm": True}
 SH = {"k": "shapes2d", "shape": "circle"}
 GRID_T = {"k": "grid", "cols": 12, "rows": 8}
+RL = lambda e: {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": e, "mm": True}
+DBL = lambda r, u: {"k": "barmodel", "mode": "equal", "groups": 2, "each": r, "total": "?", "answer": 2 * r, "unit": u}
+HLF = lambda d, u: {"k": "barmodel", "mode": "share", "total": d, "groups": 2, "each": "?", "answer": d / 2 if d % 2 else d // 2, "unit": u}
 TAB_T = lambda rows, data: {"k": "datatable", "cols": ["Radius", "Diameter"], "rows": rows, "data": data}
 
 
@@ -48,8 +51,8 @@ TAB2 = fixed(tab(["Radius", "Diameter"], [["3.5 km", None], [None, "9 mm"], [Non
 
 WARM4 = [
     calc("8 × 12 =", "96", "Multiplication", "fluency"),
-    Wm(wq("40 children. Half chose red. How many chose red?", pie([1, 1], None, r=70, shade=["#ef7f6c", "white"]), "{B}"), "20",
-       "Half of 40 children chose red. How many?", "Pie charts", "last week"),
+    Wm(wq("40 children. Half chose red. Find how many chose red.", pie([1, 1], None, r=70, shade=["#ef7f6c", "white"]), "{B}"), "20",
+       "Half of 40 children chose red. Find how many.", "Pie charts", "last week"),
     Wm(wq("Find 20% of 40.", None, "{B}"), "8", "20% of 40 = ___", "Percentages", "last month"),
     Wm(wq("Round 3.47 to 1 decimal place.", None, "{B}"), "3.5", "Round 3.47 to 1 decimal place.", "Decimals", "last term"),
 ]
@@ -100,7 +103,7 @@ L = dict(
         dict(stars=2, prompt="Complete the table.", work=TAB2, a="7 km; 4.5 mm; 6.3 cm; 8 cm"),
         dict(stars=2, prompt="A circle has a radius of 15 cm. What is the diameter? Circle.", work=mc(["7.5 cm", "15 cm", "30 cm", "45 cm"]), a="c) 30 cm"),
         dict(stars=2, wide=True, prompt="Circle True or False.",
-             work=tf_rows("The diameter is 2 times the radius.", "Every line across a circle is a diameter.", "The radius goes from the center to the edge."),
+             work=tf_rows("The diameter is 2 times the radius.", "Every line across a circle is a diameter.", "A radius starts at the center."),
              a="True; False; True"),
         dict(stars=3, wide=True, prompt="Dana says: “The diameter of a circle is always longer than the radius.” Is Dana right? Explain why.",
              work=fr(pick("Yes", "No") + ", because") + lines(1), a="Yes. The diameter is 2 radii, so it is 2 times as long as the radius."),
@@ -108,8 +111,8 @@ L = dict(
              svg=rings2(5, 2, scale=22, fs=30), work=frs("Big circle radius: {B} cm", "Big circle diameter: {B} cm"), a="7 cm; 14 cm", multistep=True),
     ],
     exit=[
-        dict(wide=True, prompt="The radius is 9 cm. Find the diameter.", svg=R9, work=fr("diameter = {B} cm"), a="18"),
-        dict(wide=True, prompt="The diameter is 7 m. Find the radius.", svg=D7, work=fr("radius = {B} m"), a="3.5"),
+        dict(prompt="The radius is 9 cm. Find the diameter.", svg=R9, work=fr("diameter = {B} cm"), a="18"),
+        dict(prompt="The diameter is 7 m. Find the radius.", svg=D7, work=fr("radius = {B} m"), a="3.5"),
     ],
 )
 FIXW = {"ido": [None, 40, 40], "wedo": [100, None, None], "youdo": [44, 44, 120, None, None, None, None, 56], "exit": [44, 44]}
@@ -157,12 +160,12 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: radius, diameter, ci
 attach(L, {
     "prereq": [
         N("In this problem we double.", "Double means 2 times: 154 + 154 = 308.", ["Double 150 = 300.", "Double 4 = 8.", "300 + 8 = 308."],
-          "Frame: “Double 154 is ___.”", "Place value counters.", "Writing 208. Response: “Double the hundreds too.”", tools=[GRID_T]),
+          "Frame: “Double 154 is ___.”", "Place value counters.", "Writing 208. Response: “Double the hundreds too.”", tools=[{"k": "column", "op": "x", "a": "154", "b": "2"}]),
         N("In this problem we halve.", "Half of 74: half of 70 = 35, half of 4 = 2, so 37.", ["Half of 70 = 35.", "Half of 4 = 2.", "35 + 2 = 37."],
           "Frame: “Half of 74 is ___.”", "Share 74 counters into 2 groups.", "Writing 32. Response: “Half of 70 is 35.”",
-          stuck="Gate: if double and half are not secure, practice them before d = 2 × r.", tools=[GRID_T]),
+          stuck="Gate: if double and half are not secure, practice them before d = 2 × r.", tools=[{"k": "column", "op": "÷", "a": "74", "b": "2"}]),
         N("In this problem we find 2 times as far.", "2 times as far as 5 km is 2 × 5 = 10 km.", ["Ali: 5 km.", "Eva: 2 × 5 = 10 km."],
-          "Pre-teach “2 times as far”. Frame: “Eva ran ___ km.”", "Draw 2 bars of 5.", "Writing 7 (5 + 2). Response: “2 times, not 2 more.”", tools=[GRID_T]),
+          "Pre-teach “2 times as far”. Frame: “Eva ran ___ km.”", "Draw 2 bars of 5.", "Writing 7 (5 + 2). Response: “2 times, not 2 more.”", tools=[DBL(5, "km")]),
     ],
     "ido": [
         N("In this problem we name the parts.", "Each part has its own job: the center is the middle, a radius starts at the center, a diameter crosses through it, the circumference goes around.",
@@ -171,10 +174,10 @@ attach(L, {
           "Calling the red line the diameter. Response: “Does it go all the way across?”", say="“Does it go through the center?”", tools=[SH]),
         N("In this problem we find the diameter.", "The diameter is 2 radii end to end through the center: 5 + 5 = 10 cm.", ["Radius: 5 cm.", "2 × 5 = 10 cm."],
           "Frame: “The diameter is 2 × 5 = 10 cm.”", "Draw a second radius to make the diameter.", "Writing 2.5 cm. Response: “The diameter is bigger.”",
-          tools=[RUL(), SH]),
+          tools=[RL(5), DBL(5, "cm")]),
         N("In this problem we find the radius.", "The diameter is 2 radii, so 1 radius is half: 8 ÷ 2 = 4 cm.", ["Diameter: 8 cm.", "8 ÷ 2 = 4 cm."],
           "Frame: “The radius is 8 ÷ 2 = 4 cm.”", "Fold the diameter in half at the center.", "Writing 16 cm. Response: “The radius is smaller.”",
-          tools=[RUL(), SH]),
+          tools=[RL(8), HLF(8, "cm")]),
     ],
     "wedo": [
         N("In this problem we check each line.", "A radius starts at the center and ends at the edge. A and C do; B starts away from the center.",
@@ -186,15 +189,15 @@ attach(L, {
           tools=[TAB_T(["1", "2", "3", "4"], [["8 cm", "16 cm"], ["4.2 m", "8.4 m"], ["16 km", "32 km"], ["7 mm", "14 mm"]])]),
         N("In this problem we check Max.", "The diameter is 2 radii, so it must be bigger than 12 cm: 2 × 12 = 24 cm. Max halved.",
           ["Radius: 12 cm.", "Diameter: 2 × 12 = 24 cm.", "Circle False."], "Frame: “Max is wrong because the diameter is 2 times the radius.”",
-          "Draw 2 radii of 12 end to end.", "Circling True. Response: “Is the diameter bigger or smaller?”", tools=[SH]),
+          "Draw 2 radii of 12 end to end.", "Circling True. Response: “Is the diameter bigger or smaller?”", tools=[DBL(12, "cm")]),
     ],
     "youdo": [
         N("In this problem we find the diameter.", "2 radii make a diameter: 2 × 4 = 8 cm.", ["Radius 4 cm.", "2 × 4 = 8 cm."],
           "Frame: “The diameter is 2 × 4 = ___ cm.”", "Draw the second radius.", "Writing 2. Response: “The diameter is bigger.”", tell="“Diameter: 2 times the radius.”",
-          tools=[SH]),
+          tools=[RL(4), DBL(4, "cm")]),
         N("In this problem we find the radius.", "The radius is half the diameter: 12 ÷ 2 = 6 m.", ["Diameter 12 m.", "12 ÷ 2 = 6 m."],
           "Frame: “The radius is 12 ÷ 2 = ___ m.”", "Fold a paper circle in half.", "Writing 24. Response: “The radius is smaller.”", tell="“Radius: half the diameter.”",
-          tools=[SH]),
+          tools=[HLF(12, "m")]),
         N("In this problem we find the diameter.", "A diameter goes edge to edge THROUGH the center: only B.", ["Find the center dot.", "Does the line go through it?", "Circle B."],
           "Frame: “B is a diameter because it goes through the center.”", "Lay a ruler on each line: does it cover the dot?", "Circling A. Response: “Does it go through the center?”",
           tell="“Look for the line that crosses the center dot.”", tools=[SH]),
@@ -203,7 +206,7 @@ attach(L, {
           tell="“Which column is empty? Bigger: × 2. Smaller: ÷ 2.”",
           tools=[TAB_T(["1", "2", "3", "4"], [["3.5 km", "7 km"], ["4.5 mm", "9 mm"], ["6.3 cm", "12.6 cm"], ["4 cm", "8 cm"]])]),
         N("In this problem we choose the diameter.", "Diameter = 2 × radius = 2 × 15 = 30 cm.", ["2 × 15 = 30.", "Circle c)."], "Frame: “2 × 15 = ___.”",
-          "Multiplication chart.", "Circling 7.5 cm. Response: “That is half. The diameter is bigger.”", tell="“Diameter: 2 times.”", tools=[SH]),
+          "Multiplication chart.", "Circling 7.5 cm. Response: “That is half. The diameter is bigger.”", tell="“Diameter: 2 times.”", tools=[DBL(15, "cm")]),
         N("In this problem we check 3 sentences.", "A diameter needs the center; a line across that misses the center is not a diameter.",
           ["Sentence 1: True.", "Sentence 2: False (it must go through the center).", "Sentence 3: True."], "Frame: “It is false because ___.”",
           "Draw a line across a circle that misses the center.", "Circling True for sentence 2. Response: “Does every line go through the center?”",
@@ -215,7 +218,7 @@ attach(L, {
         N("In this problem we use 2 circles.", "The big radius is the small radius plus the gap: 5 + 2 = 7 cm. Diameter 2 × 7 = 14 cm.",
           ["Big radius: 5 + 2 = 7 cm.", "Big diameter: 2 × 7 = 14 cm."], "Frame: “The big radius is ___ + ___ = ___ cm.”",
           "Trace the red line and the blue line together.", "Answering 10 cm. Response: “That is the small diameter.”", tell="“2 steps: radius first, then diameter.”",
-          reveals="Builds a radius from 2 parts. Skip if overloaded.", tools=[GRID_T]),
+          reveals="Builds a radius from 2 parts. Skip if overloaded.", tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [5, 2], "unit": "cm", "answer": 7}, DBL(7, "cm")]),
     ],
     "exit": [
         N("In this problem we find the diameter.", "2 × 9 = 18 cm.", ["2 × the radius."], "Read the question aloud.", "Read aloud; no prompting.",
@@ -225,3 +228,102 @@ attach(L, {
     ],
 })
 finish(L)
+
+# ---- 26 Nov additions: Visual / concrete support card on every problem + warm-up notes (qw6 part 3) ----
+from lessons import _gd
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _r2d(r, u):
+    return _S([f"Cut a paper strip {r} long (a radius). Cut a second strip the same length.", "Lay both strips end to end through the center of a paper circle.",
+               f"Together they reach edge to edge: the diameter is {r} + {r} = {2 * r if isinstance(r, int) else r * 2} {u}."],
+              [f"Draw a circle. Draw the radius {r} {u} and a second radius straight on from it.", f"Draw a bar of 2 equal parts, {r} each."],
+              "“A diameter is 2 radii end to end through the center.”", [DBL(r, u)] + ([RL(r)] if u == "cm" and r <= 15 else []))
+
+
+def _d2r(d, u):
+    h = d / 2 if d % 2 else d // 2
+    return _S([f"Cut a paper strip {d} {u} long: the diameter.", "Fold it in half: each half is a radius.", f"Half of {d} is {h}: the radius is {h} {u}."],
+              [f"Draw the circle with the diameter. Mark the center in the middle.", f"Draw a bar {d} split into 2 equal parts: {h} each."],
+              "“The center splits the diameter into 2 equal radii.”", [HLF(d, u)] + ([RL(d)] if u == "cm" and d <= 15 else []))
+
+
+SUP = {
+    "prereq": [
+        _S(["Build 154 with base-10: 1 hundred, 5 tens, 4 ones.", "Build it again. Join the 2 sets: 2 hundreds, 10 tens, 8 ones.", "Exchange 10 tens for 1 hundred: 308."],
+           ["Draw a bar of 2 equal parts, 154 each.", "Double each part: 300 + 8 = 308."], "“Double means 2 groups of the same number.”",
+           [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "154"}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 154, "total": "?", "answer": 308}]),
+        _S(["Build 74 with 7 tens and 4 ones.", "Share into 2 groups: 3 tens each, 1 ten left. Exchange it for 10 ones.", "Share the 14 ones: 7 each. Each group: 37."],
+           ["Draw a bar of 74 split into 2 equal parts.", "35 + 2 = 37 in each part."], "“Halving shares into 2 equal groups.”",
+           [{"k": "barmodel", "mode": "share", "total": 74, "groups": 2, "each": "?", "answer": 37}, {"k": "pvchart", "cols": ["T", "O"], "digits": "74"}]),
+        _S(["Lay a strip of 5 cubes for Ali.", "Lay 2 strips of 5 cubes for Eva: 10."], ["Draw Ali's bar: 5. Draw Eva's bar: 2 bars of 5.", "Eva: 10 km."],
+           "“2 times as far means 2 of Ali's runs.”", [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Ali", "value": 5}, {"label": "Eva", "value": 10}], "diff": "?"}]),
+    ],
+    "ido": [
+        _S(["Fold a paper circle in half, then in half again: the folds cross at the center.", "Trace the edge with a finger: circumference.", "Lay a red strip from the center to the edge (radius) and a green strip across through the center (diameter)."],
+           ["Draw the circle. Color the radius red, the diameter green, the edge blue.", "Write each word next to its color."], "“Center in the middle, radius to the edge, diameter through the center, circumference around.”",
+           [SH, {"k": "shapes2d", "shape": "circle", "show": ["sides"]}]),
+        _r2d(5, "cm"),
+        _d2r(8, "cm"),
+    ],
+    "wedo": [
+        _S(["Fold a paper circle to find its center. Put a dot there.", "Lay a straw from the dot to the edge: a radius.", "Check A, B and C: start at the dot? stop at the edge? A and C do."],
+           ["Draw the 3 circles. Ring the center dot in each.", "Tick a line only if it touches the ring and the edge."], "“A radius starts at the center.”", [SH]),
+        _S(["Cut strips for each radius (8, 16) and fold strips for each diameter (8.4, 14).", "Radius to diameter: lay 2 strips end to end.", "Diameter to radius: fold in half."],
+           ["Draw × 2 arrows from Radius to Diameter, ÷ 2 arrows back.", "8 → 16; 4.2 ← 8.4; 16 → 32; 7 ← 14."], "“Bigger column is × 2, smaller column is ÷ 2.”",
+           [TAB_T(["1", "2", "3", "4"], [["8 cm", "16 cm"], ["4.2 m", "8.4 m"], ["16 km", "32 km"], ["7 mm", "14 mm"]]), DBL(8, "cm"), HLF(8.4, "m")]),
+        _r2d(12, "cm"),
+    ],
+    "youdo": [
+        _r2d(4, "cm"),
+        _d2r(12, "m"),
+        _S(["Find the center dot of each circle.", "Lay a ruler on each green line. Does the ruler cover the dot?", "Only B goes through the center."],
+           ["Draw each circle. Ring the dot.", "Tick the line that crosses the ring: B."], "“A diameter goes through the center.”", [SH]),
+        _S(["3.5 km: lay 2 strips of 3.5 end to end: 7.", "9 mm: fold a 9 strip in half: 4.5.", "12.6 cm: fold in half: 6.3. 4 cm: 2 strips: 8."],
+           ["Draw × 2 and ÷ 2 arrows beside the table.", "Draw a bar of 9 split in 2: 4.5 each."], "“Radius × 2 is the diameter. Diameter ÷ 2 is the radius.”",
+           [TAB_T(["1", "2", "3", "4"], [["3.5 km", "7 km"], ["4.5 mm", "9 mm"], ["6.3 cm", "12.6 cm"], ["4 cm", "8 cm"]]), HLF(9, "mm")]),
+        _r2d(15, "cm"),
+        _S(["Fold a paper circle: the fold through the center is a diameter.", "Draw a line across that misses the center: not a diameter.", "Lay a strip from the center to the edge: a radius."],
+           ["Draw a circle with a diameter, a radius and a line that misses the center.", "Label each one."], "“Only a line through the center is a diameter.”", [SH]),
+        _S(["Fold a paper circle in half: the fold is a diameter.", "Fold it again: each half of the first fold is a radius.", "2 radii make a diameter, so the diameter is longer."],
+           ["Draw the circle with a radius and a diameter.", "Draw bars: radius 1 part, diameter 2 parts."], "“The diameter is 2 radii, so it is always longer.”", [DBL(5, "cm"), SH]),
+        _S(["Lay a 5 cm strip from the center to the small circle.", "Add a 2 cm strip to reach the big circle: 7 cm.", "Lay 2 of these 7 cm strips end to end: 14 cm."],
+           ["Draw a bar: 5 and 2 make 7.", "Draw 2 bars of 7: 14."], "“The big radius is the small radius and the gap.”",
+           [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [5, 2], "unit": "cm", "answer": 7}, DBL(7, "cm"), RL(7)]),
+    ],
+    "exit": [_r2d(9, "cm"), _d2r(7, "m")],
+}
+for _k, _lst in SUP.items():
+    assert len(_lst) == len(L[_k]), (_k, len(_lst), len(L[_k]))
+    for _p, _s in zip(L[_k], _lst):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+L["exit"][0]["guide"] = _gd(tools=[DBL(9, "cm"), RL(9)]) + L["exit"][0]["guide"]
+L["exit"][1]["guide"] = _gd(tools=[HLF(7, "m")]) + L["exit"][1]["guide"]
+
+L["warm4_guides"] = [
+    _gd(intro="We multiply 8 by 12.", steps=["Split 12 into 10 and 2.", "8 × 10 = 80. 8 × 2 = 16.", "80 + 16 = 96."], point="8 groups of 12 is 8 groups of 10 and 8 groups of 2.",
+        ell="Frame: “8 times 12 is ___.”", tier2="Read the chart down the 12 column.", watch="Writing 86. Response: “Add 80 and 16.”",
+        tools=[{"k": "multchart", "col": 12, "hit": [8, 12]}, {"k": "array", "rows": 8, "cols": 12, "split": 10, "showTotal": True}],
+        support=_S(["Build 8 rows of 12 cubes.", "Split each row into 10 and 2: 80 and 16.", "96 cubes."], ["Draw an area model: 8 by 10 and 8 by 2.", "80 + 16 = 96."],
+                   "“12 is 10 and 2.”", [{"k": "array", "rows": 8, "cols": 12, "split": 10, "showTotal": True}])),
+    _gd(intro="We read a pie chart.", steps=["Half the circle is red.", "Half of 40 is 20.", "Write 20."], point="The whole circle is all 40 children, so half the circle is half of 40.",
+        ell="Frame: “Half of 40 is ___.”", tier2="Share 40 counters into 2 groups.", watch="Writing 40. Response: “Is all of the circle red?”",
+        tools=[{"k": "barmodel", "mode": "share", "total": 40, "groups": 2, "each": "?", "answer": 20}],
+        support=_S(["Fold a paper circle in half. Color one half red.", "Share 40 counters onto the 2 halves: 20 on red."], ["Draw a bar of 40 split into 2 equal parts: 20 each."],
+                   "“The whole circle is 40 children.”", [{"k": "barmodel", "mode": "share", "total": 40, "groups": 2, "each": "?", "answer": 20}, {"k": "counters", "n": 40, "rows": 10}])),
+    _gd(intro="We find a percentage of an amount.", steps=["10% of 40 is 4.", "20% is 2 × 10%.", "2 × 4 = 8."], point="10% is 1 of 10 equal parts, so 10% of 40 is 4; 20% is 2 of those parts.",
+        ell="Frame: “20% of 40 is ___.”", tier2="Use a bar of 10 equal parts.", watch="Writing 20. Response: “What is 10% first?”",
+        tools=[{"k": "barmodel", "mode": "share", "total": 40, "groups": 10, "each": 4}],
+        support=_S(["Share 40 counters into 10 equal groups: 4 each.", "Take 2 groups: 8."], ["Draw a bar of 40 in 10 equal parts. Shade 2 parts: 8."],
+                   "“100% is the whole 40. 10% is 1 of 10 parts.”", [{"k": "barmodel", "mode": "share", "total": 40, "groups": 10, "each": 4}, {"k": "percentgrid"}])),
+    _gd(intro="We round to 1 decimal place.", steps=["3.47 is between 3.4 and 3.5.", "Look at the hundredths: 7.", "Round up: 3.5."], point="3.47 is past the halfway point 3.45, so it is nearer 3.5.",
+        ell="Frame: “3.47 is nearer ___.”", tier2="Use the number line from 3.4 to 3.5.", watch="Writing 3.4. Response: “Is it past 3.45?”",
+        tools=[{"k": "numberline", "from": 3.4, "to": 3.5, "step": 0.01, "decimals": 2, "labels": [3.4, 3.45, 3.5], "marks": [3.47]}],
+        support=_S(["Shade 3.47 on decimal grids: 3 whole grids and 47 hundredths.", "47 hundredths is nearer 50 than 40: 3.5."], ["Draw a number line 3.4 to 3.5. Mark 3.45 and 3.47."],
+                   "“Which tenth is it nearer?”", [{"k": "decimalgrid", "shaded": 47}, {"k": "numberline", "from": 3.4, "to": 3.5, "step": 0.01, "decimals": 2, "labels": [3.4, 3.45, 3.5], "marks": [3.47]}])),
+]
