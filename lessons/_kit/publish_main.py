@@ -237,7 +237,11 @@ def ensure_main():
         sh(['git', '-C', DRAFT, 'fetch', 'origin', 'main'])
         sh(['git', '-C', DRAFT, 'worktree', 'add', '-B', 'main', MAIN, 'origin/main'])
     st = sh(['git', '-C', MAIN, 'status', '--porcelain']).stdout.strip()
-    if st: raise RuntimeError(f'{MAIN} has uncommitted changes, clean it first:\n{st}')
+    if st:                                        # leftovers of a publish round cut off by a restart: only we write here
+        print('main worktree had leftovers of an interrupted round; resetting to origin/main', flush=True)
+        sh(['git', '-C', MAIN, 'fetch', 'origin', 'main'])
+        sh(['git', '-C', MAIN, 'reset', '--hard', 'origin/main'])
+        sh(['git', '-C', MAIN, 'clean', '-fd', 'lessons/'])
     for i in range(4):
         r = sh(['git', '-C', MAIN, 'pull', '--ff-only', 'origin', 'main'], check=False)
         if r.returncode == 0: return
