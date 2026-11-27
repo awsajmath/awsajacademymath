@@ -161,7 +161,7 @@ def rclock(h=None, m=0, r=110, show=True, blanks=(), hands=True):
         body += (f'<line x1="{c}" y1="{c}" x2="{c + r * .52 * math.sin(ah):.1f}" y2="{c - r * .52 * math.cos(ah):.1f}" stroke="{INK}" stroke-width="8" stroke-linecap="round"/>'
                  f'<line x1="{c}" y1="{c}" x2="{c + r * .8 * math.sin(am):.1f}" y2="{c - r * .8 * math.cos(am):.1f}" stroke="{BLUE}" stroke-width="5" stroke-linecap="round"/>'
                  f'<circle cx="{c}" cy="{c}" r="7" fill="{INK}"/>')
-    out = svg._svg(2 * c, 2 * c, body)
+    out = svg._svg(2 * c, 2 * c, svg.lift_numbers(body))
     return W(out) if blanks else out
 
 
