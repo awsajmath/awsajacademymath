@@ -206,7 +206,11 @@
   M.focusCell = function (c) {
     const n = (M.P().cells || []).length;
     M.st.cell = c != null && c >= 0 && c < n ? c : null;
-    setFree(false); M.refit(true); M.emit('cam', false); M.emit('cell', M.st.cell);
+    setFree(false); M.refit(true);
+    // an open tool follows the box when the box lists it (its own numbers)
+    const box = M.st.cell != null && M.P().cells[M.st.cell];
+    if (box) M.wins.forEach(w => { const t = (box.best || []).concat(box.support || []).find(x => x.k === w.k); if (t) M.openTool(t, { quiet: true }); });
+    M.emit('cam', false); M.emit('cell', M.st.cell);
   };
   M.wholeSlide = () => M.focusCell(null);
   function clampT(S, T) {
@@ -394,7 +398,18 @@
     if (M.opts.cellStep && M.st.cell != null) return M.focusCell(M.st.cell > 0 ? M.st.cell - 1 : null);
     M.go(M.st.prob - 1);
   };
-  function bestFor(k) { const p = M.P(); return p.best.concat(p.support).find(t => t.k === k); }
+  // the tool's settings from the problem (the focused box first, when the problem has boxes)
+  function bestFor(k) {
+    const p = M.P(), c = M.st.cell != null && (p.cells || [])[M.st.cell];
+    return (c ? (c.best || []).concat(c.support || []) : []).concat(p.best, p.support).find(t => t.k === k);
+  }
+  M.bestFor = bestFor;
+  M.curLabel = () => { const p = M.P(), c = M.st.cell != null && (p.cells || [])[M.st.cell]; return c ? c.label : p.label; };
+  // a tool the problem does not use opens on a small example, labelled as one (never an empty "from the problem: 0")
+  M.EXAMPLES = {
+    base10: { h: 1, t: 2, o: 4 }, decgrid: { value: 0.4, unit: 'tenths' },
+    numberline: { from: 0, to: 10, step: 1, jumps: [[0, 2], [2, 4], [4, 6]] },
+  };
 
   /* ---------------------------------------------------------------- view switch with FLIP morph */
   M.setView = function (v) {
@@ -603,6 +618,7 @@
         const mine = LS.get(`dg:${ctx.pkey}`, null), last = LS.get('dg:last', null);
         let unit, src;
         if (mine) { unit = mine; src = `You chose <b>${mine}</b> for this problem`; }
+        else if (spec.example) { unit = last || spec.unit; src = `Example to start: <b>${spec.value}</b> (this problem has no decimal)`; }
         else if (spec.unit) { unit = spec.unit; src = spec.value || spec.target ? `From the problem: <b>${spec.value || spec.target}</b> is in <b>${spec.unit}</b>` : `From the problem: <b>${spec.unit}</b>`; }
         else if (last) { unit = last; src = `Last used: <b>${last}</b>`; }
         else { unit = 'tenths'; src = 'Tenths to start'; }
@@ -652,7 +668,7 @@
       init(spec, ctx) {
         const mine = LS.get('b10:mode', null);
         return { h: spec.h || 0, t: spec.t || 0, o: spec.o || 0, mode: spec.mode || mine || 'blocks', hint: spec.hint || '',
-          src: `From the problem: <b>${fmt((spec.h || 0) * 100 + (spec.t || 0) * 10 + (spec.o || 0))}</b>` + (mine && !spec.mode ? ` · ${mine} (last used)` : '') };
+          src: `${spec.example ? 'Example to start' : 'From the problem'}: <b>${fmt((spec.h || 0) * 100 + (spec.t || 0) * 10 + (spec.o || 0))}</b>` + (mine && !spec.mode ? ` · ${mine} (last used)` : '') };
       },
       ctl: st => `<div class="seg"><button data-act="mode" data-v="blocks" class="${st.mode === 'blocks' ? 'on' : ''}">Blocks</button><button data-act="mode" data-v="bundles" class="${st.mode === 'bundles' ? 'on' : ''}">Bundles</button></div>
         <button class="tbtn wide" data-act="brk" ${st.h ? '' : 'disabled'}>Break 100 → 10 tens</button>
@@ -734,7 +750,7 @@
       size: [900, 340], wide: true,
       init(spec) {
         return { from: spec.from, to: spec.to, step: spec.step, dec: spec.dec || 0, jumps: spec.jumps || [], marks: spec.marks || [], shown: 0,
-          src: `From the problem: <b>${fmt(spec.from, spec.dec)} to ${fmt(spec.to, spec.dec)}</b>, steps of ${fmt(spec.step, spec.dec)}` };
+          src: `${spec.example ? 'Example to start' : 'From the problem'}: <b>${fmt(spec.from, spec.dec)} to ${fmt(spec.to, spec.dec)}</b>, steps of ${fmt(spec.step, spec.dec)}` };
       },
       ctl: st => `<button class="tbtn wide" data-act="next" ${st.jumps.length ? '' : 'disabled'}>Next jump ▶</button><button class="tbtn wide" data-act="all" ${st.jumps.length ? '' : 'disabled'}>Show all</button><button class="tbtn wide" data-act="reset">Reset</button>`,
       act(st, a) { if (a === 'next') st.shown = Math.min(st.jumps.length, st.shown + 1); if (a === 'all') st.shown = st.jumps.length; if (a === 'reset') st.shown = 0; },
@@ -764,11 +780,11 @@
     },
     _placeholder: {
       size: [480, 380],
-      init(spec) { return { cfg: spec.cfg || '', src: spec.cfg ? `From the problem: <b>${esc(spec.cfg)}</b>` : '' }; },
+      init(spec) { return { cfg: spec.cfg || '', src: spec.cfg ? `From the problem: <b>${esc(spec.cfg)}</b>` : 'Opens on an example: this problem does not use it' }; },
       ctl: () => '',
       act() {},
       draw: (st, w, hh, k) => `<text x="${w / 2}" y="${hh / 2}" text-anchor="middle" dominant-baseline="middle" font-size="${Math.min(w, hh) * .42}">${M.tool(k).icon}</text>`,
-      read: (st, k) => `<span class="sub">Mockup: the existing ${esc(M.tool(k).name)} tool goes here, opened set to ${esc(st.cfg || 'the problem')}.</span>`
+      read: (st, k) => `<span class="sub">Mockup: the existing ${esc(M.tool(k).name)} tool goes here, opened set to ${esc(st.cfg || 'an example')}.</span>`
     }
   };
 
@@ -779,6 +795,8 @@
     if (info.status === 'planned') { M.toast(`${info.icon} ${info.name} is a planned tool: coming soon. Tap 💬 to say what it should do.`); return null; }
     const T = M.TOOLS[k] || M.TOOLS._placeholder;
     const ctx = { pkey: `${M.st.lesson}:${M.st.prob}`, k };
+    // opened from the toolbox with no numbers: the problem's own settings if it lists the tool, else an example
+    if (Object.keys(spec).length === 1) spec = bestFor(k) || (M.EXAMPLES[k] ? Object.assign({ example: true }, M.EXAMPLES[k], { k }) : spec);
     let w = M.wins.find(x => x.k === k);
     const st = T.init(spec, ctx);
     if (w) { w.st = st; w.ctx = ctx; w.fromProblem = !!(bestFor(k)); renderWin(w); if (!o.quiet) pulse(w.el); return w; }

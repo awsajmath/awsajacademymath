@@ -142,9 +142,17 @@
     return p;
   }
   const partCls = P => 'p-' + P.part.replace(/\W/g, '').toLowerCase();
+  // what the Guide, Support and ★ tools show: the focused box of a slide with several problems, else the problem
+  function view() {
+    const P = M.P(), c = M.st.cell != null && (P.cells || [])[M.st.cell];
+    if (!c) return P;
+    return Object.assign({}, P, { label: c.label, guide: c.guide || P.guide, intro: (c.guide && c.guide.intro) || P.intro,
+      best: c.best && c.best.length ? c.best : P.best, support: c.support && c.support.length >= 2 ? c.support : P.support });
+  }
+  M.view = view;
   function renderGuide() {
     const p = pane('guide', false); if (!p) return;
-    const P = M.P(), g = P.guide;
+    const P = view(), g = P.guide;
     const notes = [['w', 'Watch for', g.watch], ['e', 'ELL', g.ell], ['t', 'Tier 2', g.tier2]].filter(x => x[2]).map(([c, n, t]) => `<p class="note ${c}"><b>${n}</b>${esc(t)}</p>`).join('');
     $('.doc', p).innerHTML = `<div class="g-top"><span class="pp ${partCls(P)}">${esc(P.label)}</span><span class="g-stu">Students: ${esc(P.intro || g.intro || '')}</span></div>
       <div class="g-say"><small>Say</small>${esc(g.say || g.point || '')}</div>
@@ -155,7 +163,7 @@
   }
   function renderSupport() {
     const p = pane('support', false); if (!p) return;
-    const P = M.P();
+    const P = view();
     $('.doc', p).innerHTML = `<div class="g-top"><span class="pp ${partCls(P)}">${esc(P.label)}</span><span class="g-stu">Concrete first, then the picture</span></div>${M.supportHTML(P)}
       <p class="place-key">Tools open where they work best: in a tab, as a band or a split of the stage, or on the problem. ⤢ makes a tool bigger, ⤡ puts it back. Drag a tool's title bar to an edge of the stage to dock it there. While a tool is out, tap its tab to bring it in, and again to send it back out.</p>`;
     swap(p);
@@ -483,7 +491,7 @@
   function noteUpdated(w) {
     let n = $('.tw-note', w.el);
     if (!n) { n = h('div', 'tw-note'); w.el.appendChild(n); }
-    n.textContent = '↻ Updated to ' + M.P().label;
+    n.textContent = '↻ Updated to ' + M.curLabel();
     n.classList.remove('off'); clearTimeout(n._t); n._t = setTimeout(() => n.classList.add('off'), 3600);
     const t = tab('tool:' + w.k); if (t && S.active !== t.id && S.stage !== w.k) t.upd = true;
   }
@@ -860,7 +868,7 @@
       PINNED.forEach(id => { S.tabs.push({ id }); pane(id); });
       st.tabs.forEach(t => {
         if (!isTool(t.id)) { const x = tab(t.id); if (x && t.f) floatDoc(t.id); else if (x) x.tucked = !!t.t; return; }
-        const k = kOf(t.id), P = M.P(), spec = P.best.concat(P.support).find(x => x.k === k) || { k };
+        const k = kOf(t.id), spec = M.bestFor(k) || { k };
         M.openTool(spec, { quiet: true, floating: t.f });
         const x = tab(t.id); if (x && !t.f) x.tucked = !!t.t;
       });
@@ -884,7 +892,7 @@
   M.on('problem', p => {
     const L = M.L();
     $('#lt').textContent = L.title; $('#lg').textContent = `${L.grade} · ${L.ican}`;
-    $('#barBest').innerHTML = p.best.filter(t => M.tool(t.k).status !== 'planned').slice(0, 2).map((t, i) => M.toolBtn(t, i + 1)).join('');
+    barBest();
     $('#prev').disabled = M.st.prob === 0 && M.st.cell == null; $('#next').disabled = M.st.prob === L.problems.length - 1 && !((p.cells || []).length && (M.st.cell == null || M.st.cell < p.cells.length - 1));
     renderGuide(); renderSupport(); renderContents();
     toolsPop(false);
@@ -892,6 +900,8 @@
     render();
     requestAnimationFrame(() => ovlLayout(true));
   });
+  function barBest() { $('#barBest').innerHTML = view().best.filter(t => M.tool(t.k).status !== 'planned').slice(0, 2).map((t, i) => M.toolBtn(t, i + 1)).join(''); }
+  M.on('cell', () => { renderGuide(); renderSupport(); barBest(); toolsPop(false); });
   M.on('cell', () => { const L = M.L(), p = M.P(); $('#prev').disabled = M.st.prob === 0 && M.st.cell == null; $('#next').disabled = M.st.prob === L.problems.length - 1 && !((p.cells || []).length && (M.st.cell == null || M.st.cell < p.cells.length - 1)); });
   M.on('view', v => { $$('#views button').forEach(b => b.classList.toggle('on', b.dataset.v === v)); layoutStage(true); camState(); renderContents(); });
   M.on('ink', m => { $$('[data-ink]').forEach(b => b.classList.toggle('on', b.dataset.ink === m)); penPop(); });
@@ -926,7 +936,7 @@
   });
   const PLACE_LBL = { tab: 'in a tab', band: 'band', split: 'split', overlay: 'on the problem' };
   function toolsPop(show) {
-    const pop = $('#toolsPop'), p = M.P();
+    const pop = $('#toolsPop'), p = view();
     if (show) {
       const btn = t => M.toolBtn(t, 0).replace(/<\/button>\s*$/, `<span class="pl">${PLACE_LBL[catPlace(t.k)]}</span></button>`);
       const others = Object.keys(M.D.tools).filter(k => !p.best.concat(p.support).some(t => t.k === k) && M.D.tools[k].status !== 'planned');

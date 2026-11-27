@@ -294,6 +294,8 @@ async function runA2(W, H, theme) {
   await p.click('#toolsPop [data-tool*=\'"base10"\']'); await settle(p);
   s = await st(p);
   ok(s.stage === 'base10' && s.tabs.filter(t => t.startsWith('tool:')).length === 3, `${label}: base-ten mat split, 3 tool tabs ${JSON.stringify(s.tabs)}`);
+  const ex = await p.evaluate(() => { const w = Mock.wins.find(x => x.k === 'base10'); return { v: w.st.h * 100 + w.st.t * 10 + w.st.o, src: w.el.querySelector('.tw-src').textContent }; });
+  ok(ex.v > 0 && /Example to start/.test(ex.src) && !/From the problem: 0/.test(ex.src), `${label}: base-ten mat from the toolbox opens on a labelled example ${JSON.stringify(ex)}`);
   ok(await p.evaluate(() => document.querySelector('#tabs .tab[data-id="tool:numberline"]').classList.contains('tucked')), `${label}: number line tucked (↗)`);
   await V('split');
   if (W === 1366 && theme === 'light') await shotA2(p, '1366-light-tabs');
@@ -349,6 +351,18 @@ async function runA2(W, H, theme) {
     if (v === 'sheet' && W === 1366 && theme === 'dark') await shotA2(p, '1366-dark-sheet');
   }
   await noHScroll(p, label); await contrast(p, label); await smallButtons(p, label);
+  const cover = await p.evaluate(() => {
+    const m = document.querySelector('#mockSwitch').getBoundingClientRect(), hit = r => r.width && Math.min(m.right, r.right) - Math.max(m.left, r.left) > 0 && Math.min(m.bottom, r.bottom) - Math.max(m.top, r.top) > 0;
+    return [...document.querySelectorAll('#hdr .ttl, button, .tab')].filter(e => !e.closest('#mockSwitch') && hit(e.getBoundingClientRect())).map(e => e.id || e.className);
+  });
+  ok(!cover.length, `${label}: the mockup switcher covers ${cover.join(', ')}`);
+  const cut = await p.evaluate(() => [...document.querySelectorAll('#tabs .tab:not(.closing)')].filter(t => {
+    const r = t.getBoundingClientRect(), i = t.querySelector('.ti').getBoundingClientRect(), n = t.querySelector('.tn'), nr = n.getBoundingClientRect();
+    const box = t.parentNode.getBoundingClientRect();
+    if (r.right <= box.left || r.left >= box.right) return false; // scrolled out of view: listed under ▾
+    return i.left < r.left - 1 || i.right > r.right + 1 || nr.left < r.left - 1 || (n.scrollWidth > n.clientWidth + 1 && getComputedStyle(n).textOverflow !== 'ellipsis');
+  }).map(t => t.dataset.id));
+  ok(!cut.length, `${label}: tab icons / names cut ${cut.join(', ')}`);
   // dark mode toggle: remembered over a reload, with the tabs and the width
   const before = await st(p);
   await p.click('#themeBtn'); await settle(p);
@@ -378,6 +392,17 @@ async function featuresA2(W, H, theme) {
   const V = l => visible(p, 'a2', `${label} ${l}`);
   const idx = lab => p.evaluate(l => Mock.L().problems.findIndex(x => x.label === l), lab);
 
+  // --- the Guide, Support and ★ tools follow the focused box: all 4 warm-up boxes
+  for (let i = 0; i < 4; i++) {
+    await p.evaluate(i => Mock.focusCell(i), i); await settle(p);
+    const g = await p.evaluate(() => {
+      const c = Mock.P().cells[Mock.st.cell], want = c.guide.say || c.guide.point || '';
+      return { want, say: document.querySelector('.pane[data-id=guide] .g-say').textContent, lab: document.querySelector('.pane[data-id=guide] .g-top .pp').textContent, label: c.label,
+        best: JSON.parse(document.querySelector('#barBest [data-tool]').dataset.tool).k, cb: c.best[0].k, sup: document.querySelector('.pane[data-id=support] .g-top .pp').textContent };
+    });
+    ok(g.say.includes(g.want) && g.lab === g.label && g.sup === g.label && g.best === g.cb, `${label}: Guide follows warm-up box ${i + 1} ${JSON.stringify(g)}`);
+  }
+  await p.evaluate(() => Mock.focusCell(null)); await settle(p);
   // --- slide focus: the 4-box warm-up
   const cell = await p.evaluate(() => { const S = Mock.surf.slides, c = S.cells[1], T = S.T, vp = Mock.vp.getBoundingClientRect(); return [vp.left + T.x + (c.x + c.w / 2) * T.s, vp.top + T.y + (c.y + c.h / 2) * T.s]; });
   await p.mouse.click(cell[0], cell[1]); await settle(p);
