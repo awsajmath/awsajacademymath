@@ -220,8 +220,8 @@
     ctx.inkMode = on => setInk(ctx, on);
     ctx.help = (i, tab) => help(ctx, i || 0, tab);
     ctx.coach = force => coach(ctx, force);
-    ctx.destroy = () => { LIVE.delete(ctx); if (coachCtx === ctx) dropCoach(); if (ctx.ro) ctx.ro.disconnect(); if (pop && pop._ctx === ctx) closePops(); };
-    ctx.close = () => { persist(ctx, true); ctx.s.ink = []; persist(ctx); ctx.destroy(); };    // ✕: keeps the values, clears the ink (Tim)
+    ctx.destroy = () => { if (!LIVE.has(ctx)) return; clearTimeout(ctx._saveT); persist(ctx, true); LIVE.delete(ctx); if (coachCtx === ctx) dropCoach(); if (ctx.ro) ctx.ro.disconnect(); if (pop && pop._ctx === ctx) closePops(); };
+    ctx.close = () => { ctx.s.ink = []; persist(ctx, true); ctx.destroy(); };    // ✕: keeps the values, clears the ink (Tim)
     root._tk = ctx;
     if (ctx.win) ctx.win._tk = ctx;
     // the picture keeps its shape inside its box
@@ -254,7 +254,7 @@
   function fit(ctx) {
     const { v, def } = ctx, headH = (def.headH || 0) * (def.headZoom === false ? 1 : 1);
     const aw = v.host.clientWidth, ah = v.host.clientHeight - headH;
-    const rw = ctx.root.clientWidth; ctx.root.classList.toggle('narrow', rw > 0 && rw < 600); ctx.root.classList.toggle('compact', rw > 0 && rw < 1450);
+    const rw = ctx.root.clientWidth; ctx.root.classList.toggle('narrow', rw > 0 && rw < 600); ctx.root.classList.toggle('compact', rw > 0 && rw < 1700);
     if (aw <= 0) return;
     const w = Math.max(10, Math.min(aw, Math.max(40, ah) * ctx.W / ctx.H));
     v.pic.style.width = Math.floor(w) + 'px'; v.pic.style.height = Math.floor(w * ctx.H / ctx.W + headH) + 'px';
@@ -669,10 +669,10 @@
       const p = body.closest('.panel') || body.parentNode;
       p.classList.add('wyp', 'wy'); p.style.width = '860px'; p.style.height = '600px';
       ctx = mount(key, body, cfg, { win: p });
-      winChrome(p, ctx);
     });
     const p = document.getElementById(id);
     if (!p || !ctx) return ctx;
+    winChrome(p, ctx);          // after panel() has wired its own title-bar buttons: the kit's A− / A+ / 💬 / ✕ replace them
     const body = p.querySelector('.pb2'); if (body) body.style.zoom = '';
     placeWin(p, ctx, keep);
     fit(ctx);
