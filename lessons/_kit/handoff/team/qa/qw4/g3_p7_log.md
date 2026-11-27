@@ -80,3 +80,12 @@
 - [support-card] warm4: added L["warm4_guides"] (equal groups 7 × 0 and 3 × 6, fraction bar 1 fourth, column 46 + 37) and attached to the boxes
 - [tools-preload] existing tools already loaded each problem -> no change
 - after: audit 0 missing, check_layout 0 FAIL (11 WARN), slashcheck 0
+
+## G3_Represent_numbers_to_1000
+- [practice-level] warm4 box 2 "2/5 + 2/5" (adding fractions, a G4 skill) -> "Count in 5s: 35, 40, 45, ___" (50); warm tier2 updated (base 10 blocks, no fraction strips)
+- [picture-mismatch] I Do 1 steps said "Count the bags of 10" but the picture shows jars of 10 -> "Count the jars of 10" (intro "in jars")
+- [layout-fill] We Do 1 jumbled base 10 printed tiny in a half-width cell -> wide cell; pieces now countable
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): added support cards (build on an H T O mat, write 0 in the empty column, compare columns for the missing-counter problems), tools place value chart + bundles of the number
+- [support-card] warm4: added L["warm4_guides"] (column 48 + 35, 100 square 5s, clock 6:30, kg-g convert) and attached to the boxes
+- [repeat] checked: no repeated problem between I Do / We Do / You Do / exit
+- after: audit 0 missing, check_layout 0 FAIL (11 WARN), slashcheck 0
