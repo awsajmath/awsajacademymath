@@ -45,15 +45,14 @@ L = dict(
     student_intro="In this lesson we will order numbers to 10,000. We compare them by place value, starting with the thousands.",
     warm4=[
         W(big("72 − 38 ="), "34", "72 − 38 = ___", "Subtract", "fluency", calc=True),
-        W(f'Circle the greater number.{choices(["4,099", "4,109"])}', "4,109", "Circle the greater number: 4,099 or 4,109",
-          "Compare", "last week"),
-        W(f'Find 100 more than 2,950.{fr(BOX)}', "3,050", "Find 100 more than 2,950.", "Place value", "last month"),
-        W(f'Find the total.{vis(coins_svg([50, 10, 10, 5], grade="Grade 3"))}{fr("QR " + BOX)}', "QR 0.75",
-          "Find the total: 0.50, 0.10, 0.10 and 0.05.", "Money", "last term"),
+        W(f'Round 46 to the nearest 10.{fr(BOX)}', "50", "Round 46 to the nearest 10.", "Rounding", "last week"),
+        W(f'Find 100 more than 450.{fr(BOX)}', "550", "Find 100 more than 450.", "Place value", "last month"),
+        W(f'Find the total.{vis(coins_svg([50, 10, 10, 5]))}{fr(BOX + " dh")}', "75 dh",
+          "Find the total: 50 dh, 10 dh, 10 dh and 5 dh.", "Money", "last term"),
     ],
     prereq=[
         dict(q=f'Circle the greater number.{choices(["2,540", "2,600"])}', a="2,600", slide="Circle the greater number: 2,540 or 2,600"),
-        dict(q=f'Circle the sign.{big("178 ◯ 175")}{choices([LT, GT, "="])}', a=GT, slide="Circle the sign: 178 ○ 175"),
+        dict(q=f'Circle the sign.{big("178 ◯ 175")}{choices([LT, GT, "="])}', a=">", slide="Circle the sign: 178 ○ 175"),
         dict(q=f'Circle the smallest number.{choices(["625", "1,400", "4,000"])}', a="625", slide="Circle the smallest number: 625, 1,400, 4,000"),
     ],
     intro=dict(
@@ -65,10 +64,10 @@ L = dict(
     ),
     ido=[
         dict(prompt="Order the numbers from smallest to greatest.", svg=pvc_cmp([3150, 2400, 3105], names=["A", "B", "C"]),
-             work=UP(3), a="2,400 &lt; 3,105 &lt; 3,150",
+             work=UP(3), a="2,400 < 3,105 < 3,150",
              notes="SAY: 'Thousands first.' B has 2 thousands: the smallest. A and C both have 3 thousands. 'Hundreds: 1 and 1. Tens: 5 and 0.' C is smaller than A. Write 2,400, 3,105, 3,150."),
         dict(prompt="Order the numbers from greatest to smallest.", svg=lined("2,600", "2,540", "2,595", cw=96, rh=64, fs=40),
-             work=DOWN(3), a="2,600 &gt; 2,595 &gt; 2,540",
+             work=DOWN(3), a="2,600 > 2,595 > 2,540",
              notes="SAY: 'Descending: greatest first.' Line up. Thousands are all 2. Hundreds: 6, 5, 5. 2,600 is the greatest. 2,540 and 2,595: tens 4 and 9. Write 2,600, 2,595, 2,540."),
         dict(prompt="Jack says 982 is greater than 2,340 because 9 is greater than 2. Do you agree?",
              svg=row(says("Jack", "982 > 2,340 because 9 > 2", w=290), lined("982", "2,340"), gap=26),
@@ -84,28 +83,28 @@ L = dict(
              work=choices(["Noor", "Ali", "Sara", "Omar"]), a="Ali (1,138 m)",
              notes="ASK: 'Shortest means the smallest number.' Ali and Omar have 1 thousand. 'Hundreds: 1 and 1. Tens: 3 and 5.' Ali ran the shortest distance."),
         dict(prompt="Order the numbers from smallest to greatest.", svg=cards(["2,600", "1,750", "1,780", "2,304"]),
-             work=UP(4), a="1,750 &lt; 1,780 &lt; 2,304 &lt; 2,600",
+             work=UP(4), a="1,750 < 1,780 < 2,304 < 2,600",
              notes="Partners: A finds the smallest, B the next, then swap. 1 thousand: 1,750 and 1,780 (tens 5 and 8). 2 thousands: 2,304 and 2,600."),
     ],
     youdo=[
         dict(stars=1, prompt="Order the numbers from smallest to greatest.", svg=pvc_cmp([1230, 3020, 2130], names=["A", "B", "C"]),
-             work=UP(3), a="1,230 &lt; 2,130 &lt; 3,020"),
+             work=UP(3), a="1,230 < 2,130 < 3,020"),
         dict(stars=1, prompt="Circle the greatest number.", work=choices(["4,326", "4,632", "4,263"]), a="4,632"),
         dict(stars=1, prompt="Circle the smallest number.", work=choices(["6,180", "6,175", "6,190", "6,241"]), a="6,175"),
         dict(stars=2, prompt="Order the numbers from greatest to smallest.", svg=cards(["728", "8,200", "1,322", "8,079"]),
-             work=DOWN(4), a="8,200 &gt; 8,079 &gt; 1,322 &gt; 728"),
+             work=DOWN(4), a="8,200 > 8,079 > 1,322 > 728"),
         dict(stars=2, prompt="True or false? The numbers are in order from smallest to greatest.", svg=cards(["3,099", "3,190", "3,109"]),
              work=tf(), a="False: 3,190 is greater than 3,109. The order is 3,099, 3,109, 3,190."),
         dict(stars=2, prompt="Order the masses from lightest to heaviest.", svg=cards(["1,250 g", "1,025 g", "1,520 g"], w=130),
-             work=UP(3), a="1,025 g &lt; 1,250 g &lt; 1,520 g"),
+             work=UP(3), a="1,025 g < 1,250 g < 1,520 g"),
         dict(stars=3, wide=True, prompt="The numbers are in order from smallest to greatest. Write a digit in each box.",
-             work=big(f'3,{BOX}25 {LT} 3,76{BOX} {LT} 3,{BOX}58'), a="Many answers, for example 3,525 &lt; 3,760 &lt; 3,858"),
+             work=big(f'3,{BOX}25 {LT} 3,76{BOX} {LT} 3,{BOX}58'), a="Many answers, for example 3,525 < 3,760 < 3,858"),
         dict(stars=3, prompt="Use each card once. Make the smallest 4-digit number.", svg=svg.digit_cards([2, 0, 6, 9]),
              work=fr(BOX), a="2,069: 0 cannot go in the thousands, so 2 goes first, then 0"),
     ],
     exit=[
         dict(wide=True, prompt="Order the numbers from smallest to greatest.", svg=cards(["5,407", "4,750", "5,074"]),
-             work=UP(3), a="4,750 &lt; 5,074 &lt; 5,407"),
+             work=UP(3), a="4,750 < 5,074 < 5,407"),
         dict(wide=True, prompt="Circle the greatest number. Explain how you know.", work=choices(["9,099", "9,909", "9,990"]) + '<div class="wline"></div>',
              a="9,990: the thousands are the same; 9 hundreds, then 9 tens is the most"),
     ],
@@ -117,8 +116,8 @@ L["guide"] = guide(
     one="To order numbers we compare them by place value from the thousands, find the smallest and the greatest, and write them ascending (smallest first) or descending (greatest first): “___ is the smallest because ___.”",
     dnm="say the direction before ordering (ascending or descending), and compare the same places: 982 &lt; 2,340 because 982 has 0 thousands.",
     model="Place value counters in a Th | H | T | O chart, then number cards and the numbers lined up digit under digit.",
-    avoid="Judging by the first digit alone. Leaving “ascending” and “descending” undefined.",
-    strands=["subtract", "compare", "place value", "money"],
+    avoid="Judging by the first digit alone. Not teaching what “ascending” and “descending” mean.",
+    strands=["subtract", "rounding", "place value", "money"],
     checks=["2,600 &gt; 2,540.", "178 &gt; 175.", "625 is the smallest of 625, 1,400, 4,000."],
     gate="if comparing two numbers is not secure, run the TA pre-teach: compare two numbers with counters, column by column.",
     vocab=[("order", "put numbers in a line by size"), ("ascending", "smallest first"), ("descending", "greatest first")],
@@ -139,8 +138,8 @@ L["guide"] = guide(
     show="“Ali orders 4,060, 4,600, 4,006 from smallest: 4,060, 4,006, 4,600. Is Ali right?” (No: 4,006 is the smallest.)",
     stems="“___ is the smallest because ___.” “___ is greater than ___, so it goes ___.”",
     support="Place value counters, a Th | H | T | O chart, number cards, a number line 0 to 10,000.")
-L["warm_guide"] = warm_guide(["subtract", "compare", "place value", "money"],
-                             "Read the boxes aloud. Have base 10, a place value chart and play coins (0.50, 0.10, 0.05).")
+L["warm_guide"] = warm_guide(["subtract", "rounding", "place value", "money"],
+                             "Read the boxes aloud. Have base 10, a place value chart and play coins (50 dh, 10 dh, 5 dh).")
 L["learn_guide"] = gd(intro="In this lesson we will order numbers to 10,000.",
                       point="Ordering is comparing again and again. The thousands have the greatest value, so they decide first.",
                       ell="Pre-teach 3 words: order, ascending, descending. Gesture: hand going up stairs for ascending, down for descending.",
@@ -228,3 +227,72 @@ finish(L, {
           tools=[PV(9990)], reveals="Explains with place value."),
     ],
 })
+
+# Visual / concrete support card for every problem (26 Nov), added to each problem's guide.
+from lessons import _gd as _gd0
+S = lambda concrete, visual, say, ideas, tools: _gd0(support=dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools))
+CARDS = lambda nums: ["Write " + ", ".join(nums) + " on cards.", "Put the cards one under the other on a Th | H | T | O chart.", "Compare column by column from the thousands."]
+_SUP = {
+    "prereq": [
+        S(["Build 2,540 and 2,600 with place value counters.", "Thousands: same. Hundreds: 5 and 6."], ["Write the 2 numbers lined up.", "Circle the first place where they are different."],
+          "“Same thousands, so look at the hundreds.”", "Use a number line 2,500 to 2,700.", [PV(2540), PV(2600)]),
+        S(["Build 178 and 175 with base 10 blocks.", "The ones: 8 and 5."], ["Write 178 over 175.", "Circle the ones digits."], "“178 is greater than 175. The open side faces 178.”", "Make the sign with your hands.", [{"k": "compare", "a": 178, "b": 175}]),
+        S(["Build 625 with counters: 0 thousands.", "Build 1,400 and 4,000."], ["Draw a number line 0 to 5,000.", "Mark the 3 numbers. The leftmost is smallest."], "“625 has no thousands, so it is the smallest.”", "Count the digits: 3 digits is less than 4 digits.", [NL(0, 5000, 625, 1400, 4000)]),
+    ],
+    "ido": [
+        S(["Build A, B and C with place value counters.", "Count the thousand counters: 3, 2, 3.", "A and C: compare the tens: 5 and 0."], ["Draw a Th | H | T | O chart.", "Write the 3 numbers lined up.", "Number them 1, 2, 3 in order."],
+          "“Thousands first. Then move right until the digits are different.”", "Order just A and C first.", [PV(3150), PV(2400), PV(3105)]),
+        S(CARDS(["2,600", "2,540", "2,595"]), ["Draw a number line 2,500 to 2,700.", "Mark the 3 numbers.", "Read them from right to left."], "“Descending: greatest first. Walk down the stairs.”", "Find the greatest first, then the smallest.",
+          [{"k": "numberline", "from": 2500, "to": 2700, "step": 20, "labels": "ends", "marks": [2540, 2595, 2600]}]),
+        S(["Build 982 and 2,340 with place value counters.", "982 has no thousand counters.", "2,340 has 2 thousand counters."], ["Write 982 under 2,340, ones under ones.", "The thousands place of 982 is empty."],
+          "“Line up the places, not the first digits.”", "Put both on a number line 0 to 3,000.", [PV(982), PV(2340)]),
+    ],
+    "wedo": [
+        S(CARDS(["1,700", "3,803", "7,500", "5,270"]), ["Draw a number line 0 to 10,000.", "Mark each number.", "The one furthest right is greatest."], "“The most thousands is the greatest.”", "Say only the thousands digit of each card.", [NL(0, 10000, 1700, 3803, 7500, 5270)]),
+        S(CARDS(["2,372", "2,400", "2,089", "2,103"]), ["Write the numbers lined up.", "Circle the hundreds digits: 3, 4, 0, 1."], "“Same thousands, so the fewest hundreds is the smallest.”", "Build 2,089 and 2,103 with counters.", [PV(2089), PV(2103)]),
+        S(["Cut paper strips for each run: 1 cm for every 100 m.", "Lay the strips side by side.", "The shortest strip is Ali's."], ["Write the 4 distances lined up.", "Circle the ones with 1 thousand.", "Compare their tens."],
+          "“Shortest means the smallest number.”", "Compare just Ali and Omar.", [PV(1138), PV(1150)]),
+        S(CARDS(["2,600", "1,750", "1,780", "2,304"]), ["Draw a number line 1,000 to 3,000.", "Mark each number.", "Read left to right."], "“Make 2 groups by thousands. Order each group.”", "Order the 1 thousand group first.", [NL(1000, 3000, 2600, 1750, 1780, 2304)]),
+    ],
+    "youdo": [
+        S(["Build A, B and C with place value counters.", "Count the thousand counters: 1, 3, 2."], ["Write the 3 numbers lined up.", "Order by the thousands digit."], "“The thousands are all different, so they decide.”", "Point to each thousands column.", [PV(1230), PV(3020), PV(2130)]),
+        S(CARDS(["4,326", "4,632", "4,263"]), ["Write the numbers lined up.", "Circle the hundreds digits: 3, 6, 2."], "“Same thousands: the most hundreds is the greatest.”", "Build 4,632 with counters.", [PV(4632)]),
+        S(CARDS(["6,180", "6,175", "6,190", "6,241"]), ["Write the numbers lined up.", "Cross out 6,241 (2 hundreds).", "Compare the tens: 8, 7, 9."], "“Move right until the digits are different.”", "Use a number line 6,100 to 6,300.",
+          [{"k": "numberline", "from": 6100, "to": 6300, "step": 20, "labels": "ends", "marks": [6175, 6180, 6190, 6241]}]),
+        S(CARDS(["728", "8,200", "1,322", "8,079"]), ["Draw a number line 0 to 10,000.", "Mark each number.", "Read right to left."], "“728 has no thousands: it goes last.”", "Find the greatest first.", [NL(0, 10000, 728, 8200, 1322, 8079)]),
+        S(["Build 3,190 and 3,109 with counters.", "Tens: 9 and 0.", "3,190 is greater, so it should come last."], ["Write the 3 numbers lined up.", "Check each pair with < or >."], "“Check every pair.”", "Put the cards in the right order.", [PV(3190), PV(3109)]),
+        S(["Use 3 bags with labels 1,250 g, 1,025 g and 1,520 g.", "Line up the numbers on a chart.", "Lightest first."], ["Write the masses lined up.", "Compare the hundreds: 2, 0, 5."], "“Lightest is the smallest number.”", "Use a number line 1,000 to 1,600.",
+          [{"k": "numberline", "from": 1000, "to": 1600, "step": 50, "labels": "ends", "marks": [1025, 1250, 1520]}]),
+        S(["Use digit cards 0 to 9.", "Try a card in each box.", "Check each pair: is it still in order?"], ["Write the 3 numbers lined up.", "The middle hundreds digit is 7.", "First: 7 or less. Last: 7 or more."], "“There are many answers. Check each pair.”", "Fill the middle box first.", [PV(3525)]),
+        S(["Put digit cards 2, 0, 6, 9 on a Th | H | T | O chart.", "Try 0 first: it is not a 4-digit number.", "Put 2 first, then 0, 6, 9."], ["Draw the chart.", "Write the smallest digit that is not 0 in the thousands."], "“0 cannot go in the thousands.”", "Make the greatest number too: 9,620.", [PV(2069)]),
+    ],
+    "exit": [
+        S(CARDS(["5,407", "4,750", "5,074"]), ["Write the numbers lined up."], "“Thousands first, then hundreds.”", "Exit ticket: support only after the student tries alone.", [PV(4750), PV(5074), PV(5407)]),
+        S(CARDS(["9,099", "9,909", "9,990"]), ["Write the numbers lined up.", "Circle the first different digits."], "“Same thousands: look at the hundreds, then the tens.”", "Exit ticket: support only after the student tries alone.", [PV(9990)]),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(L[_sec]), _sec
+    for _p, _s in zip(L[_sec], _ss):
+        _p["guide"] = str(_p.get("guide", "")) + _s
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (26 Nov).
+L["warm4_guides"] = [
+    _gd0(intro="In this box we subtract 38 from 72.", steps=["Ones: 2 − 8? Exchange 1 ten.", "12 − 8 = 4.", "6 tens − 3 tens = 3 tens: 34."], point="We exchange 1 ten for 10 ones when there are not enough ones.",
+         ell="Frame: “72 − 38 = ___.”", tier2="Base 10 blocks.", watch="Writing 46 (8 − 2). Response: “Top number first: 2 − 8. Exchange.”", tools=[{"k": "column", "op": "-", "a": 72, "b": 38}],
+         support=dict(concrete=["Make 72 with 7 tens and 2 ones.", "Exchange 1 ten for 10 ones.", "Take away 3 tens and 8 ones: 34."], visual=["Draw a number line.", "Jump back 30 from 72 to 42.", "Jump back 8 to 34."],
+                      say="“Not enough ones, so we exchange a ten.”", ideas="Count on from 38 to 72: 2, 30, 2.", tools=[{"k": "numberline", "from": 30, "to": 75, "step": 1, "labels": [30, 34, 42, 72], "jumps": [[72, 42, "−30"], [42, 34, "−8"]]}])),
+    _gd0(intro="In this box we round 46 to the nearest 10.", steps=["46 is between 40 and 50.", "The ones digit is 6: 5 or more.", "Round up: 50."], point="46 is 4 away from 50 and 6 away from 40, so it rounds to 50.",
+         ell="Frame: “46 rounds to ___.”", tier2="Number line 40 to 50.", watch="Writing 40. Response: “Which ten is closer?”", tools=[{"k": "numberline", "from": 40, "to": 50, "step": 1, "marks": [46]}],
+         support=dict(concrete=["Make 46: 4 tens and 6 ones.", "6 ones is more than half a ten."], visual=["Draw a number line 40 to 50.", "Mark 46 and count to each end."], say="“5 or more: round up.”",
+                      ideas="Round 44 too: it rounds down.", tools=[{"k": "numberline", "from": 40, "to": 50, "step": 1, "marks": [46]}])),
+    _gd0(intro="In this box we find 100 more than 450.", steps=["Find the hundreds digit: 4.", "1 more hundred: 5.", "Write 550."], point="Adding 100 changes only the hundreds digit.",
+         ell="Frame: “100 more than 450 is ___.”", tier2="Place value chart.", watch="Writing 460 (adds 10). Response: “100 is 1 hundred.”", tools=[{"k": "pvchart", "digits": 450}],
+         support=dict(concrete=["Make 450 with base 10 blocks.", "Add 1 hundred flat.", "Count: 550."], visual=["Draw a place value chart.", "Add 1 to the hundreds."], say="“+ 100 is 1 more hundred.”",
+                      ideas="Count on in 100s: 450, 550, 650.", tools=[{"k": "pvchart", "digits": 450}])),
+    _gd0(intro="In this box we count the money.", steps=["Start with the biggest coin: 50 dh.", "Count on: 60, 70.", "Add 5: 75 dh."], point="Count from the biggest coin and count on.",
+         ell="Frame: “The total is ___ dh.”", tier2="Play coins to move.", watch="Writing 4 (counts the coins). Response: “What is each coin worth?”", tools=[{"k": "coins", "coins": [50, 10, 10, 5]}],
+         support=dict(concrete=["Put the coins in order, biggest first.", "Touch each coin and count on: 50, 60, 70, 75."], visual=["Draw the coins.", "Write the value on each.", "Count on."], say="“Biggest coin first, then count on.”",
+                      ideas="Show that 75 dh and 25 dh more make QR 1.", tools=[{"k": "coins", "coins": [50, 10, 10, 5]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

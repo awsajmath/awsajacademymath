@@ -22,3 +22,13 @@
 - [support-card] all 24 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): added support cards (strips / straws for each side, trace and tick, this shape's numbers)
 - [support-card] warm4: added L["warm4_guides"] (multchart 7 × 3, clock 10:22, column 468 + 357, place value 562) and attached to the boxes
 - after: audit 0 missing, check_layout 0 FAIL (5 WARN), slashcheck 0
+
+## G3_Convert_improper_fractions_to_mixed_numbers
+- [repeat] You Do ★ bars "11 fourths" was the same as exit 1 (11 fourths = 2 and 3 fourths) -> 11 thirds = 3 and 2 thirds (bars of 3); note, intro, tool updated
+- [practice-level] exit 2 "85 fifths" needed 85 ÷ 5 (2-digit division, beyond G3 facts) -> 24 sixths = 4 (24 ÷ 6, no remainder); note, guide Exit list, tool updated
+- [picture-mismatch] We Do 3 number line: the 9 fourths label sat right beside the "2" label and read "2 9/4" -> point moved to 10 fourths (mid-way, clear of the whole-number labels), line wider; answer 2 and 2 fourths; note, tool updated
+- [layout-fill] I Do 1 (10 thirds) and We Do 1 (12 fifths) counters printed tiny in one long row -> 2 groups / 1 group a row, counters fill the cell
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): support card appended to each note (fraction pieces / bars with this problem's numbers, fractionbar tool)
+- [support-card] warm4: added L["warm4_guides"] (QR notes 10 + 5 + 5, multchart 6 × 8, column 503 − 278, array 4 × 6 and part-whole 24 − 5) and attached to the boxes
+- [practice-level] warm4 checked: QR 20 (no decimals), 6 × 8, 503 − 278, 2-step 4 × 6 − 5 are G3 practice -> no change
+- after: audit 0 missing, check_layout 0 FAIL (6 WARN), slashcheck 0

@@ -30,3 +30,20 @@
 - [support-card] warm4: added L["warm4_guides"] (array 6 × 7 split at 5, clock 2:25, money, 2 × 3 × 5) and attached to the boxes
 - [practice-level] warm4 checked (6 × 7, time, money, 2 × 3 × 5): G3 fluency -> no change
 - after: audit 0 missing, check_layout 0 FAIL (3 WARN), slashcheck 0
+
+## G3_Draw_line_graphs
+- [practice-level] warm4 box 3 "0.5 + 0.3 = 0.8" (decimals; G3 has no decimals) -> money "50 dh + 30 dh =" (80 dh); warm tier2 (coins) and guide Rotate line (money) updated
+- [layout-fill] exit 2 graph printed very small (k=4) -> k=4.4 (the largest that keeps both exits on page 5; 5.5 and 4.8 moved exit 2 to Extra Practice)
+- [tools-preload] exits, You Do ★ axis and ★★ True/False had no tools -> number line 0 to 60 in 10s; grid 4 × 10 + ruler; grid; number line in 5s. No line graph tool is built yet, so plot problems open grid paper sized to the graph (columns = times, rows = scale jumps) + ruler
+- [support-card] all 19 problems (check 3, I Do 2, We Do 4, You Do 8, exit 2): added support cards
+- [support-card] warm4: added L["warm4_guides"] (multchart 7 × 3, clock 3:00 to 4:00, coins, column 618 − 245) and attached to the boxes
+- after: audit 0 missing, check_layout 0 FAIL (7 WARN), slashcheck 0
+
+## G3_Flexible_partitioning_of_numbers_to_10000
+- [repeat] exit 2 "20 hundreds = 2,000" repeated I Do 3 (20 hundreds) and You Do ★★ True/False line 1 -> "50 tens = 5,000" (False: 50 tens = 500); note, guide exit line updated
+- [other] check: the sheet printed check B ("10 hundreds =") wide on top, above A and C (read B, A, C) -> 10 hundreds is now check A, 30 ones check B (notes and guide checks list follow)
+- [tools-preload] exits had no tools -> part-whole 2,339 with the missing part; pvchart 500
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): added support cards (counters exchange on a chart, part-whole with this problem's parts)
+- [support-card] warm4: added L["warm4_guides"] (multchart 9 × 4, angle 90, clock 15:45, column 602 − 245) and attached to the boxes
+- [practice-level] warm4 checked (9 × 4, right angle, 24-hour time, 602 − 245): fluency / review level -> no change
+- after: audit 0 missing, check_layout 0 FAIL (4 WARN), slashcheck 0

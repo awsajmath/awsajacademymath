@@ -60,3 +60,54 @@
 - [support-card] warm4: added L["warm4_guides"] (7 × 8, area 6 by 3, 27 ÷ 3, round 846) with tools, attached
 - Checked: all perimeters / sides recomputed (15, 20 m, 24, 24, A and C, 4, False, 21, 36, 40, 40 in, c) 30, 7, 6 and 8, 16 < 20, exit 32 in and 5 cm). No gaps-file test types listed.
 - after: audit 0 missing, check_layout 0 FAIL (1 WARN), slashcheck 0
+
+## G3_Number_lines_with_mixed_numbers
+- [money] warm4 box 2: coins "1.00 1.00 0.50 0.25", answer "QR 2.75" (decimal, dc1 rule) -> QR 1 notes + 50 dh and 25 dh coins, frame "QR ___ and ___ dh" (non-breaking parts; the first try in big type crossed the cell edge, check_layout FAIL, so the frame is in normal size), answer QR 2 and 75 dh, slide line in dh
+- [fraction-slash] slashcheck 1: Learn vocab "like 4 1/2" showed a slash in the guide -> "like 4 and 1 half"
+- [layout-fill] Extra Practice "Which letter shows 7 2/4?" line was very small (w 330) -> w 460; still smallish (sheet at squeeze level 2)
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): added support cards (floor number line, hop from the whole number before), number line tools pre-loaded with each problem's marks
+- [support-card] warm4: added L["warm4_guides"] (7 × 6, QR 2 and 75 dh, interval in sixths, 8 × 30) with tools, attached
+- [practice-level] warm4 checked: 7 × 6, money, 0 to 1 interval, 8 × 30: G3 fluency level -> no change
+- Checked: all answers recomputed (30, 1 2/5, 1/4, fifths, 3 1/4, left; thirds 1 to 3; 6 4/6 and 7 1/6; arrows 5 3/4, 6 1/4; Dexter no; 5 1/5, 5 3/5; quarters 3 to 5; 7 2/3, 8 1/3; 2 3/8, 2 6/8; B; 4 9/10 and 4 3/5; exit 2 4/6, left). Both exits on page 5. No gaps-file test types listed.
+- after: audit 0 missing, check_layout 0 FAIL (4 WARN), slashcheck 0
+
+## G3_Understand_improper_fractions
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): added support cards (fraction pieces filling whole strips, count across the wholes), fraction bar / number line tools pre-loaded with each problem's fraction
+- [support-card] warm4: added L["warm4_guides"] (57 + 26, QR 1 = 100 dirhams, 2 vs 5 sixths, 3 × 4 array) with tools, attached
+- [practice-level] warm4 checked: 57 + 26, QR 1 = 100 dirhams (no decimals), same-denominator compare, array: G2/G3 level -> no change
+- [layout-fill] I Do 2 (9/3, 15/5, 30/10 bars) and I Do 3 double number line print small in their cells -> not fixed (renderer sizes; readable, teacher-led)
+- Checked: all answers recomputed (3, 1 whole, 3/4 4/4; 12/4 = 3; all 3 wholes; 5/4 = 1 1/4; 12 thirds; 5/2 and 9/4; Jack no, 1 1/6; Tiny no, 3: 7/4, 26/9, 5/5; 1 and 2 wholes; 6, 3, 2; 8/3, 12/5; 5/3, 8/5; 3/3 4/3 6/3 9/3; 5, 3, 2; both; 13/6 and 17/6; exit 12/4, 5/5 and 7/4). Both exits on page 5. No gaps-file test types listed.
+- after: audit 0 missing, check_layout 0 FAIL (2 WARN), slashcheck 0
+
+## G3_Equivalent_fraction_families
+- [ccss-test-type] gaps file NF test Q9 "list one equivalent fraction" (add in Exit) was missing -> exit 2 is now "Write one fraction equal to 4/6." (2/3 or 8/12, any equal fraction); its note, steps, watch and the guide Exit list updated (the 3/4 family exit is covered by We Do 1 / You Do ★★ families)
+- [fraction-slash] exit 1 prompt printed "2/3 = ___/9" (a slash with a blank; slashcheck does not catch a blank numerator) and exit 2 "3/4 = ___/8 = ___/12" -> prompts are words only ("Split each third into 3 equal parts. Complete."); the stacked equation is in the picture
+- [omission] exit: the 2 wide exits were over half a page, so exit 2 went to Extra Practice and You Do ★★ (family of 2/5) was also dropped to slides only -> exits not wide, exit 1 picture = small bars beside the stacked equation (measured 469 of 475 px half page), exit 2 = the stacked equation only; both exits on page 5, You Do ★★ back on Extra Practice
+- [omission] We Do 4 (Ali: 2/5 = 2/4?) is still "slides only (Extra Practice PDF full)" -> not fixed: it was so before this review; the 5 moved You Do problems already fill the 2 Extra pages at squeeze level 2 (tested: smaller bars, no frame, no picture, merged ★ problems: still 3 pages); render_sheet_weasy.drop_extra drops the We Do first. Teacher does it on the slide.
+- [teacher-notes] You Do / exit intros were bare commands ("Shade the bottom bar ...") -> "In this problem we ..."
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): added support cards (fold a paper strip, split every part, ruler down the wall), fraction bar / fraction lines tools pre-loaded
+- [support-card] warm4: added L["warm4_guides"] (36 ÷ 4, clock 6:15, 604 − 258, place value 3,524) with tools, attached
+- [practice-level] warm4 checked: 36 ÷ 4 (G3 fluency), time, 604 − 258 (G2), 3,524: no change
+- Checked: all answers recomputed (6/10, 9/15, 3/12; 4/8 6/12; 4/6 8/12; 2/6 1/3; Ali no; 3/6, 4/8, 2/8; 2/4 4/8; 2/10 3/15; 4/10 6/15; Mariam split one part, 2/6; Amir no, 3/9; exit 6/9 and 2/3 or 8/12)
+- after: audit 0 missing, check_layout 0 FAIL, slashcheck 0
+
+## G3_Round_to_the_nearest_10
+- [money] warm4 box 4 (and the old warm row): coins "0.50 0.25 0.10 0.10", answer "QR 0.95" (decimal, dc1 rule) -> coins drawn in dh, frame "___ dh", answer 95 dh, slide line and warm tier2 coins in dh
+- [omission] exit: the 2 wide exits were over half a page, so exit 2 (circle the numbers that round to 760) went to Extra Practice -> exits not wide, exit 1 written "34 → ___ / 145 → ___ / 898 → ___" (with "rounds to" each line wrapped in the half-width cell and pushed exit 2 off again; note tells the teacher to read the arrow as "rounds to"); both exits on page 5
+- [teacher-notes] guide We Do "Watch for" named a Tiny problem that is not in the lesson ("445 can round to 440 (Tiny)") -> "245 circled as rounding to 240" (We Do 4)
+- [layout-overflow] tried non-breaking "41 rounds to ___" frames (they wrap "41 rounds / to") -> 11 check_layout FAIL (past the cell edge in narrow cells), reverted; wrapping left as it was
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): added support cards (floor line with the red halfway mark, count steps to each ten), number line tools with each problem's numbers
+- [support-card] warm4: added L["warm4_guides"] (7 × 4, octagon sides, 3 vs 6 sevenths, coins 95 dh) with tools, attached
+- [practice-level] warm4 checked: 7 × 4, sides, same-denominator compare, coins: G2/G3 level -> no change
+- Checked: all answers recomputed (3, 80, 40 and 300; 70, 80, 140; 80, 300, 150, 235/239/244; 30, 20, 50; 40/80/100; 710/130/700; 379/381/375; Annie no 560; False 54; exit 30/150/900 and 761/763). No gaps-file test types listed.
+- after: audit 0 missing, check_layout 0 FAIL (8 WARN), slashcheck 0
+
+## Needs shared fix
+- lessons.py coin_label / money(): Grade 3 coins are labeled "0.25" and money(…, 'Grade 3') returns "QR 0.75", against the 27 Nov dc1 rule (no decimals in G3). Worked around per lesson with coins_svg(..., grade="Grade 2") (coins read "25 dh") and answers "QR 1 and 10 dh" / "85 dh". Proposed: Grade 3 coin_label -> "25 dh", money() -> "QR 1 and 10 dh".
+- render_sheet_weasy.exit_plan: in 7 of these 10 lessons the 2-problem exit ticket (wide=True, or a fraction picture with write-in boxes, or "N rounds to ___" lines in half-width cells) was over half a page, so exit 2 silently moved to Extra Practice (and pushed other problems off Extra). Fixed per lesson; an audit flag ("exit moved to Extra") would catch the rest.
+- render_sheet_weasy.drop_extra: G3_Equivalent_fraction_families We Do 4 (Ali) stays "slides only" because 5 fraction problems with write-in boxes fill the 2 Extra pages; it drops the We Do first. Proposed: drop the latest ★ You Do of a repeated type before a We Do, or allow the We Do on the sheet's last page.
+- defs that `from render_html import frac_html` fail at load in some runs ("cannot import name 'frac_html'", circular import with render_html); seen for g3_describe_position_using_coordinates (fixed here with a local stacked-fraction lambda) and other reviewers' defs (g3_area_as_multiplication, g3_make_a_whole_with_tenths). A lesson that fails to load silently renders its OLD folder. Proposed: move frac_html to a small module both import.
+- qw4/slashcheck.js: a slash fraction with a blank numerator ("___/9") is not caught (regex needs digits on both sides); G3_Equivalent_fraction_families exit prompt had one. Proposed: also match (_{2,}|\d+)\s?/\s?(_{2,}|\d+).
+- check render (shared index.json/weasyprint): early in the session render_site.py failed with "No module named 'weasyprint'" and left the lesson folder with only img/ (transient; re-run fixed it).
+
+COUNTS reviewed=10 found=56 fixed=49 by type: support-card=20, omission=7, layout-fill=6 (5 not fixed), money=5, practice-level=4, teacher-notes=4, fraction-slash=3, tools-preload=3, ccss-test-type=1, wording-sped-ell=1, other=1, layout-overflow=1 (not fixed, reverted), math=0, picture-mismatch=0, repeat=0

@@ -87,8 +87,9 @@ L = dict(
              a="False. 54 is the greatest (55 rounds to 60)."),
     ],
     exit=[
-        dict(wide=True, prompt="Round each number to the nearest 10.", work=RS(34) + RS(145) + RS(898), a="30 · 150 · 900"),
-        dict(wide=True, prompt="Circle the numbers that round to 760.", work=choices([761, 765, 763, 767]), a="761 and 763 (765 and 767 round to 770)"),
+        dict(prompt="Round each number to the nearest 10. Write it in the box.", work="".join(f'<p class="frame">{n} &rarr; {BOX}</p>' for n in (34, 145, 898)),
+             a="34 → 30 · 145 → 150 · 898 → 900"),   # the arrow keeps both exits in half a page ("rounds to" wraps in a half-width cell)
+        dict(prompt="Circle the numbers that round to 760.", work=choices([761, 765, 763, 767]), a="761 and 763 (765 and 767 round to 770)"),
     ],
 )
 
@@ -109,7 +110,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Name the two multiples of 10 either side.</li><li>Place the number on the line.</li><li>Which is closer? Count the jumps.</li><li>The ones digit: 0 to 4 back, 5 to 9 forward.</li><li>A 5 goes to the next multiple of 10.</li><li>Then 3-digit numbers.</li></ol>
 <h4>Watch for</h4><ul><li><b>52 → 40 (reads the tens):</b> “Check the ones: 2 is less than 5, so 50.”</li><li><b>“Rounds down” → 42:</b> never say up or down: “52 is between 50 and 60, closer to 50.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A names the two tens and points to the closer one; partner B says the stem; swap.</p>
-<h4>Watch for</h4><ul><li><b>300 “is not a multiple of 10”:</b> it ends in 0. 304 is between 300 and 310.</li><li><b>445 can round to 440 (Tiny):</b> “A 5 goes to the next ten: 450.”</li></ul>
+<h4>Watch for</h4><ul><li><b>300 “is not a multiple of 10”:</b> it ends in 0. 304 is between 300 and 310.</li><li><b>245 circled as rounding to 240:</b> “A 5 goes to the next ten: 250.”</li></ul>
 <h4>If stuck</h4><p>Forced choice: “70 or 80?” before “How do you know?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 0 to 100 line visible.</p>
 <h4>Skip if overloaded</h4><p>Protect: two multiples, closer, the ones digit and the 5 rule on 2-digit numbers. Leave 3-digit numbers and the ★★★ reasoning until 2-digit rounding is secure.</p>""",
@@ -171,7 +172,7 @@ for p, g in zip(L["youdo"], [
         reveals="Understands the range on both sides of a multiple. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(point="34 → 30, 145 → 150, 898 → 900.", ell="Read each number aloud.", tier2="Allow a number line.", watch="145 → 140. Response: “A 5 goes to the next ten.”",
+    _gd(point="34 → 30, 145 → 150, 898 → 900.", ell="Read each number aloud. Say the arrow as “rounds to”.", tier2="Allow a number line.", watch="145 → 140. Response: “A 5 goes to the next ten.”",
         reveals="The ones digit check and the 5 rule."),
     _gd(point="761 and 763 round to 760.", ell="Frame: “___ rounds to ___.”", tier2="Allow a 750 to 770 line.", watch="Circling 765. Response: “5 or more goes to 770.”",
         reveals="Students who circle all four need the TA pre-teach tomorrow."),
@@ -189,8 +190,8 @@ def _nl(v, lo, hi):
              "labels": [lo, (lo + hi) // 2, hi], "marks": [v]}]
 
 
-L["warm"][3] = dict(low=dict(q=f'Find the total.{coins_svg([50, 25, 10, 10], grade="Grade 3")}', a="QR 0.95", slide="Find the total."),
-                    high=dict(q=f'Find the total.{coins_svg([50, 25, 10, 10], grade="Grade 3")}', a="QR 0.95", slide="Find the total."))
+L["warm"][3] = dict(low=dict(q=f'Find the total.{coins_svg([50, 25, 10, 10], grade="Grade 2")}', a="95 dh", slide="Find the total."),
+                    high=dict(q=f'Find the total.{coins_svg([50, 25, 10, 10], grade="Grade 2")}', a="95 dh", slide="Find the total."))
 L["warm_domains"] = ["Multiply", "Fractions", "Shapes", "Money"]
 L["warm4"] = [
     dict(q='<p class="big">7 × 4 =</p>', a="28", slide="7 × 4 = ___", strand="Multiply", when="fluency", calc=True),
@@ -198,8 +199,8 @@ L["warm4"] = [
          slide="Count the sides of the shape. ___ sides", strand="Geometry", when="last term", calc=False),
     dict(q=f'Circle the <b>greater</b> fraction.{fbars([FR_(7, 3, lab=(3, 7)), FR_(7, 6, lab=(6, 7))], unit=200, h=40)}', a="6/7",
          slide="Circle the greater fraction: 3/7 or 6/7.", strand="Fractions", when="last month", calc=False),
-    dict(q=f'Find the total.<div class="vis">{coins_svg([50, 25, 10, 10], grade="Grade 3")}</div><p class="frame">QR {BOX}</p>', a="QR 0.95",
-         slide="Find the total: 0.50, 0.25, 0.10 and 0.10. QR ___", strand="Money", when="last week", calc=False),
+    dict(q=f'Find the total.<div class="vis">{coins_svg([50, 25, 10, 10], grade="Grade 2")}</div><p class="frame">{BOX} dh</p>', a="95 dh",
+         slide="Find the total: 50 dh, 25 dh, 10 dh and 10 dh. ___ dh", strand="Money", when="last week", calc=False),
 ]
 L["student_intro"] = "In this lesson we will round a number to the nearest 10. We find the 2 tens it is between and pick the closer one."
 L["guide"]["Warm-up"] = "<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply, shapes, fractions, money.</p>"
@@ -207,7 +208,7 @@ L["guide"]["Sheet"] = L["guide"]["Sheet"].replace("warm-up (one side)", "warm-up
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
-    tier2="Read the boxes aloud. Have shape cards, fraction strips and play coins (0.50, 0.25, 0.10) ready.")
+    tier2="Read the boxes aloud. Have shape cards, fraction strips and play coins (50 dh, 25 dh, 10 dh) ready.")
 L["learn_guide"] = L["learn_guide"].replace("<h4>Teaching point</h4>", "<h4>Introduce</h4><p>In this part we learn to round to the nearest 10.</p><h4>Teaching point</h4>", 1)
 S3 = ["Find the 2 tens: before and after.", "Is it before or after the red halfway mark?", "Pick the closer ten.", "Say: “___ rounded to the nearest 10 is ___.”"]
 upgrade_all(L, "prereq", [
@@ -240,3 +241,67 @@ upgrade_all(L, "exit", [
     ("In this problem we round 34, 145 and 898.", S3, _nl(145, 140, 150)),
     ("In this problem we find the numbers that round to 760.", ["Find the 2 tens for each number.", "Is it closer to 760?", "Circle 761 and 763."], [{"k": "numberline", "from": 750, "to": 770, "step": 1, "labels": [750, 755, 760, 765, 770], "marks": [761, 763, 765, 767]}]),
 ])
+
+
+# ---------- Visual / concrete support card for every problem (QA 27 Nov) ----------
+SP = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+
+
+def RN(n, ideas=None):
+    lo = n // 10 * 10; hi = lo + 10; r = hi if n % 10 >= 5 else lo
+    return SP([f"Make a floor line from {lo} to {hi} with tape. Mark {lo + 5} in red: halfway.", f"Stand on {n}.",
+               f"Count the steps to {lo} ({n - lo}) and to {hi} ({hi - n}). {'On halfway: go to the next ten.' if n % 10 == 5 else 'Fewer steps is closer.'}"],
+              [f"Draw a line from {lo} to {hi} with {lo + 5} in the middle.", f"Mark {n}.", f"Ring the closer ten: {r}."],
+              f"“{n} is between {lo} and {hi}. {n} rounded to the nearest 10 is {r}.”",
+              ideas or f"Use base 10: {n % 10} ones. Is it nearer 0 ones or 10 ones?", _nl(n, lo, hi))
+
+
+_SUP = {
+    "prereq": [
+        SP(["Build 73 with 7 ten rods and 3 ones cubes.", "The loose cubes are the ones: 3."], ["Draw a T O chart.", "Write 7 and 3. Ring the O column."], "“The ones digit is the last digit.”", "Point and say: tens, ones.", [{"k": "pvchart", "cols": ["T", "O"], "digits": 73}]),
+        SP(["Build 73 with rods and cubes.", "Add cubes until you can make another rod: 80."], ["Find 73 on a hundred square.", "Look along the row to the end: 80."], "“The next multiple of 10 after 73 is 80.”", "Count on in 1s from 73 to 80.", [{"k": "hundred", "shade": [70, 73, 80]}]),
+        SP(["Build each number with rods and cubes.", "Only rods, no loose cubes: a multiple of 10."], ["Write each number.", "Ring the last digit. Is it 0?"], "“A multiple of 10 ends in 0.”", "300 is 30 rods: no loose cubes.", [{"k": "hundred", "multiples": 10}]),
+    ],
+    "ido": [RN(73), RN(75, "Ask: is 75 closer to 70 or 80? Neither: the rule takes it to 80."), RN(144, "Cover the hundreds digit: think 44.")],
+    "wedo": [RN(78), RN(304, "300 ends in 0: it is a multiple of 10."), RN(153),
+             SP(["Make a floor line 230 to 250.", "Stand on each number on the cards.", "Is 240 the closest ten? Keep the card."], ["Draw a line 230 to 250.", "Mark 235 and 245 in red.", "Numbers from 235 to 244 round to 240."],
+                "“A number rounds to 240 if 240 is the closest ten.”", "Test the numbers next to 240 first: 239 and 244.", [{"k": "numberline", "from": 230, "to": 250, "step": 1, "labels": [230, 235, 240, 245, 250], "marks": [234, 235, 239, 244, 245, 248]}])],
+    "youdo": [RN(27), RN(23), RN(45, "Point to the red halfway mark: a 5 goes to the next ten."),
+              SP(["Build each number with rods and cubes.", "Look at the loose cubes: 0 to 4 stay, 5 to 9 make the next ten."], ["Draw a short line for each: 40 to 50, 70 to 80, 90 to 100.", "Mark the number. Ring the closer ten."],
+                 "“99 is between 90 and 100. It is closer to 100.”", "Do 41 first, then 79, then 99.", _nl(99, 90, 100)),
+              SP(["Cover the hundreds digit of each number.", "Round the last 2 digits: 12 to 10, 25 to 30, 97 to 100.", "Put the hundreds back: 710, 130, 700."], ["Draw a short line for each: 710 to 720, 120 to 130, 690 to 700.", "Mark the number. Ring the closer ten."],
+                 "“Only the tens and ones change. 697 is between 690 and 700.”", "Do 712 first.", _nl(697, 690, 700)),
+              SP(["Make a floor line 370 to 390.", "Stand on each number.", "Keep the cards where 380 is the closest ten."], ["Draw a line 370 to 390.", "Mark 375 and 385 in red.", "375 to 384 round to 380."],
+                 "“375 goes to 380. 385 goes to 390.”", "Test 379 and 381 first.", [{"k": "numberline", "from": 370, "to": 390, "step": 1, "labels": [370, 375, 380, 385, 390], "marks": [371, 375, 379, 381, 385, 389]}]),
+              RN(562, "Ask: which digit tells us? The ones, not the tens."),
+              SP(["Make a floor line 40 to 60.", "Stand on 50. Walk forward: 51, 52, 53, 54 still round to 50.", "55 goes to 60."], ["Draw a line 40 to 60.", "Shade every number that rounds to 50: 45 to 54."],
+                 "“Numbers after 50 can round to 50 too.”", "Round 52 first. Does it round to 50?", [{"k": "numberline", "from": 40, "to": 60, "step": 1, "labels": [40, 45, 50, 55, 60], "marks": [49, 54, 55]}])],
+    "exit": [RN(145, "Exit ticket: support only after the student tries alone."),
+             SP(["Make a floor line 750 to 770.", "Stand on each number.", "Keep the cards where 760 is the closest ten."], ["Draw a line 750 to 770 with 755 and 765 in red.", "Mark each number."],
+                "“765 is halfway: it goes to 770.”", "Exit ticket: support only after the student tries alone.", [{"k": "numberline", "from": 750, "to": 770, "step": 1, "labels": [750, 755, 760, 765, 770], "marks": [761, 763, 765, 767]}])],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(L[_sec]), _sec
+    for _p, _s in zip(L[_sec], _ss):
+        _p["guide"] = _p.get("guide", "") + _gd(support=_s)
+
+# ---------- Warm-up teacher wording, tools and support for each of the 4 boxes (QA 27 Nov) ----------
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 7 × 4.", steps=["7 × 4 is 7 groups of 4.", "Double 7 = 14. Double again = 28.", "Write 28."],
+        point="× 4 is double, then double again: 7, 14, 28.", ell="Frame: “7 × 4 = ___.”", tier2="Give a multiplication chart.",
+        watch="Writing 11 (7 + 4). Response: “× means groups of.”", tools=[{"k": "multchart", "col": 4, "hit": [7, 4]}, {"k": "equalgroups", "groups": 7, "each": 4, "total": 28}],
+        support=SP(["Make 7 groups of 4 counters.", "Count in 4s: 28."], ["Draw 7 rows of 4 dots.", "Count each row in 4s."], "“Double 7 is 14. Double 14 is 28.”", "Count in 4s on fingers.", [{"k": "equalgroups", "groups": 7, "each": 4, "total": 28}])),
+    _gd(intro="In this box we count the sides of a shape.", steps=["Put a dot on one side.", "Count each side once: 8.", "Write 8 sides."],
+        point="Each straight edge is a side. This shape is an octagon: 8 sides.", ell="Frame: “It has ___ sides.”", tier2="Give a shape card to touch.",
+        watch="Counting a side twice. Response: “Start at the dot. Stop when you get back.”", tools=[{"k": "shapes2d", "shape": "octagon", "show": ["sides"]}],
+        support=SP(["Put a counter on each side of an octagon card.", "Count the counters: 8."], ["Draw the shape.", "Number each side 1 to 8."], "“Octagon: 8 sides.”", "Make the shape with 8 straws.", [{"k": "shapes2d", "shape": "octagon", "show": ["sides"]}])),
+    _gd(intro="In this box we compare 3 sevenths and 6 sevenths.", steps=["Both are sevenths: same-size parts.", "6 parts is more than 3 parts.", "Circle 6 sevenths."],
+        point="Same denominator: same-size parts, so more parts is greater.", ell="Frame: “6 sevenths is greater than 3 sevenths.”", tier2="Give a sevenths strip.",
+        watch="Circling 3 sevenths. Response: “Which has more shaded?”", tools=[{"k": "fractionbar", "den": 7, "shaded": 3}, {"k": "fractionbar", "den": 7, "shaded": 6}],
+        support=SP(["Shade 3 and 6 parts on 2 sevenths strips.", "Lay them side by side."], ["Draw 2 bars in 7 parts.", "Shade 3 and 6."], "“Same-size parts: count the parts.”", "Use 7 cubes: 3 red, then 6 red.", [{"k": "fractionbar", "den": 7, "shaded": 6}])),
+    _gd(intro="In this box we find the total of the coins.", steps=["50 dh + 25 dh = 75 dh.", "75 + 10 = 85. 85 + 10 = 95.", "Write 95 dh."],
+        point="Start with the biggest coin, then count on.", ell="Frame: “The total is ___ dh.”", tier2="Give play coins.",
+        watch="Writing 4 (counting coins). Response: “Count the value on each coin.”", tools=[{"k": "coins", "coins": [50, 25, 10, 10], "grade": "Grade 2", "total": False}],
+        support=SP(["Put down 50 dh, 25 dh, 10 dh, 10 dh.", "Count on: 50, 75, 85, 95."], ["Draw the coins.", "Write the running total under each coin."], "“Biggest coin first. Count on.”", "Is 95 dh more than QR 1? No: QR 1 is 100 dh.", [{"k": "coins", "coins": [50, 25, 10, 10], "grade": "Grade 2", "total": False}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

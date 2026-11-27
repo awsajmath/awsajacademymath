@@ -79,7 +79,7 @@ L = dict(
         stem="There are ___ groups, so ___ wholes, and ___ remaining.",
     ),
     ido=[
-        dict(wide=True, prompt="Each counter is 1 third. Count the groups of 3 thirds.", svg=pic(GROUPS(3, 10), EQ((10, 3), "=", M(None, None, 3))),
+        dict(wide=True, prompt="Each counter is 1 third. Count the groups of 3 thirds.", svg=pic(GROUPS(3, 10, per=2), EQ((10, 3), "=", M(None, None, 3))),
              work=fr(f"There are {BOX} groups of 3 thirds.") + fr(f"There is {BOX} third remaining."),
              a="3 groups, 1 third remaining: 3 and 1 third"),
         dict(wide=True, prompt="Each bar is 1 whole. Write the mixed number.", svg=side(BARS(4, [15], w=320, h=40), EQ((15, 4), "=", M(None, None, 4))), work="",
@@ -88,13 +88,13 @@ L = dict(
              a="17 ÷ 5 = 3 r 2, so 3 and 2 fifths"),
     ],
     wedo=[
-        dict(wide=True, prompt="Each counter is 1 fifth. Count the groups of 5 fifths.", svg=pic(GROUPS(5, 12, r=28), EQ((12, 5), "=", M(None, None, 5))),
+        dict(wide=True, prompt="Each counter is 1 fifth. Count the groups of 5 fifths.", svg=pic(GROUPS(5, 12, r=28, per=1), EQ((12, 5), "=", M(None, None, 5))),
              work=fr(f"There are {BOX} groups of 5 fifths.") + fr(f"There are {BOX} fifths remaining."),
              a="2 groups, 2 fifths remaining: 2 and 2 fifths"),
         dict(wide=True, prompt="Each bar is 1 whole. Write the mixed number.", svg=side(BARS(6, [13], w=330, h=40), EQ((13, 6), "=", M(None, None, 6))), work="",
              a="2 and 1 sixth"),
         dict(wide=True, prompt="Find the point on the number line. Write the mixed number.",
-             svg=side(NL(4, 0, 3, marks={9: (9, 4)}, w=520), EQ((9, 4), "=", M(None, None, 4))), work="", a="2 and 1 fourth"),
+             svg=side(NL(4, 0, 3, marks={10: (10, 4)}, w=640), EQ((10, 4), "=", M(None, None, 4))), work="", a="2 and 2 fourths"),
         dict(prompt="Amir divides. Is Amir right? Explain why.",
              svg=pic(SAYS("Amir", [(32, 6), "=", M(4, 8, 6)]), EQ((32, 6), "=", M(None, None, 6), fs=40)),
              work=yes_no() + fr("Amir is not right because") + lines(1),
@@ -106,8 +106,8 @@ L = dict(
         dict(stars=1, prompt="Circle True or False for each one.",
              svg=TF([(7, 5), "=", M(1, 2, 5)], [(9, 4), "=", M(1, 5, 4)], [(10, 3), "=", M(3, 1, 3)]), work="",
              a="True. False (9 fourths = 2 and 1 fourth). True."),
-        dict(stars=1, prompt="Each bar is 1 whole. Write the mixed number.", svg=pic(BARS(4, [11], w=320, h=36), EQ((11, 4), "=", M(None, None, 4))), work="",
-             a="2 and 3 fourths"),
+        dict(stars=1, prompt="Each bar is 1 whole. Write the mixed number.", svg=pic(BARS(3, [11], w=320, h=36), EQ((11, 3), "=", M(None, None, 3))), work="",
+             a="3 and 2 thirds"),
         dict(stars=2, prompt="Kim converts. Is Kim right? Explain why.",
              svg=pic(SAYS("Kim", [(22, 5), "=", M(3, 7, 5)]), EQ((22, 5), "=", M(None, None, 5), fs=40)),
              work=yes_no() + fr("Kim is not right because") + lines(1),
@@ -124,8 +124,8 @@ L = dict(
     ],
     exit=[
         dict(prompt="Write as a mixed number.", svg=EQ((11, 4), "=", M(None, None, 4)), work="", a="2 and 3 fourths (11 ÷ 4 = 2 r 3)"),
-        dict(prompt="Is it equal to a whole number? Circle. Then write it.", svg=EQ((85, 5), "=", None), work=yes_no(),
-             a="Yes. 85 ÷ 5 = 17 with no remainder, so 17"),
+        dict(prompt="Is it equal to a whole number? Circle. Then write it.", svg=EQ((24, 6), "=", None), work=yes_no(),
+             a="Yes. 24 ÷ 6 = 4 with no remainder, so 4"),
     ],
 )
 
@@ -150,7 +150,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips, counters and a number line in fourths on the tables.</p>
 <h4>Test formats practiced</h4><p>True or false equations (★ 2), “Explain why” (★★ 4 and We Do 4), multiple choice (★★ 6), “circle all” (★★★ 8), a word problem with a working grid (★★★ 7).</p>
 <h4>Skip if overloaded</h4><p>Protect: group the parts into wholes, name the parts left over, write the mixed number. Leave the division method and ★★★ until the model is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>11 fourths = 2 and 3 fourths. Shows: converts and keeps the denominator.</li><li>85 fifths = 17. Shows: no remainder means a whole number (85 ÷ 5 = 17).</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>11 fourths = 2 and 3 fourths. Shows: converts and keeps the denominator.</li><li>24 sixths = 4. Shows: no remainder means a whole number (24 ÷ 6 = 4).</li></ul>
 <h4>Show call</h4><p>Display “32 sixths = 4 and 8 sixths”. “Is this finished? What has gone wrong?” (8 sixths is more than 1 whole: 5 and 2 sixths.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ parts make 1 whole.” · “There are ___ groups, so ___ wholes, and ___ remaining.” · “The denominator stays the same.”</p><h4>Support</h4><p>Fraction strips, counters and a number line from 0 to 3.</p>""",
@@ -201,10 +201,10 @@ for p, g in zip(L["wedo"], [
     _gd(point="6 sixths fill a bar: 13 sixths is 2 bars and 1 sixth: 2 and 1 sixth.", say="“How many full bars?”",
         ell="Frame: “There are ___ full bars and ___ sixth.”", tier2="Cover the full bars one at a time while counting “1 whole, 2 wholes”.",
         watch="Writing 2 and 1 thirteenth. Response: “What size are the parts? Sixths.”"),
-    _gd(point="Count in fourths past 1 and 2: 9 fourths is at 2 and 1 fourth, because 8 fourths is 2.", say="“Where is 4 fourths? 8 fourths?”",
-        steps="1. Find 1 (4 fourths) and 2 (8 fourths). 2. 1 more fourth. 3. Write 2 and 1 fourth.",
+    _gd(point="Count in fourths past 1 and 2: 10 fourths is at 2 and 2 fourths, because 8 fourths is 2.", say="“Where is 4 fourths? 8 fourths?”",
+        steps="1. Find 1 (4 fourths) and 2 (8 fourths). 2. 2 more fourths. 3. Write 2 and 2 fourths.",
         ell="Count in fourths together, saying “1 whole” at 4 and “2 wholes” at 8.", tier2="Finger on the line; jump one fourth at a time.",
-        watch="Writing 9 and 1 fourth. Response: “Which whole number is just before the point?”"),
+        watch="Writing 10 and 2 fourths. Response: “Which whole number is just before the point?”"),
     _gd(point="Explain why: 8 sixths is more than 1 whole, so Amir did not finish. 32 ÷ 6 = 5 r 2: 5 and 2 sixths.",
         student="“Amir is not right because 8 sixths makes 1 more whole.”",
         ell="Frame: “Amir is not right because ___.” Thumbs up / down first.",
@@ -221,10 +221,10 @@ for p, g in zip(L["youdo"], [
         steps="1. Read one row. 2. Divide the numerator by the denominator. 3. Same as the right side: True. 4. Not the same: False.",
         tell="“Check the fraction part: is it smaller than 1 whole?”", ell="Teach True = right, False = not right. Frame: “It is false because ___.”",
         tier2="Check one row at a time with fraction strips.", watch="Circling True for row 2. Response: “Can 5 fourths make another whole?”"),
-    _gd(point="★ 4 fourths fill a bar: 11 fourths is 2 bars and 3 fourths: 2 and 3 fourths.",
-        steps="1. Count the full bars: 2. 2. Count the fourths on the last bar: 3. 3. Write 2 and 3 fourths.",
-        tell="“Count full bars first. The last bar is the fraction.”", ell="Frame: “There are ___ full bars and ___ fourths.”",
-        tier2="Count each fourth aloud; say “1 whole” at 4 and “2 wholes” at 8.", watch="Writing 2 and 3 elevenths. Response: “The parts are fourths.”"),
+    _gd(point="★ 3 thirds fill a bar: 11 thirds is 3 bars and 2 thirds: 3 and 2 thirds.",
+        steps="1. Count the full bars: 3. 2. Count the thirds on the last bar: 2. 3. Write 3 and 2 thirds.",
+        tell="“Count full bars first. The last bar is the fraction.”", ell="Frame: “There are ___ full bars and ___ thirds.”",
+        tier2="Count each third aloud; say “1 whole” at 3, “2 wholes” at 6 and “3 wholes” at 9.", watch="Writing 3 and 2 elevenths. Response: “The parts are thirds.”"),
     _gd(point="★★ Explain why: 7 fifths is more than 1 whole. 22 ÷ 5 = 4 r 2, so 4 and 2 fifths.",
         steps="1. Look at the fraction part: 7 fifths. 2. Is it more than 1 whole? Yes. 3. Divide 22 ÷ 5 = 4 r 2. 4. Write 4 and 2 fifths. 5. Write why.",
         tell="“The remainder must be smaller than the denominator.”", ell="Frame: “Kim is not right because ___.”",
@@ -254,7 +254,7 @@ for p, g in zip(L["youdo"], [
 for p, g in zip(L["exit"], [
     _gd(point="11 ÷ 4 = 2 r 3: 2 and 3 fourths.", ell="Read it aloud once.", tier2="Fraction strips stay on the table; no prompting.",
         watch="Writing 3 and 2 fourths or 2 and 3 elevenths. Note who swaps or changes the denominator.", reveals="Converts and keeps the denominator."),
-    _gd(point="85 ÷ 5 = 17 with no remainder, so 85 fifths is the whole number 17.", ell="Read it aloud. Point to “whole number”.",
+    _gd(point="24 ÷ 6 = 4 with no remainder, so 24 sixths is the whole number 4: 4 groups of 6 sixths, nothing left.", ell="Read it aloud. Point to “whole number”.",
         tier2="Allow a multiplication chart.", watch="Circling No. Note it; reteach “no remainder means a whole number”.",
         reveals="Knows an improper fraction can equal a whole number."),
 ]): p["guide"] = g
@@ -264,7 +264,7 @@ add_intros(L,
     ido=["In this problem we group thirds into wholes.", "In this problem we count full bars.", "In this problem we divide to find the mixed number."],
     wedo=["In this problem we group fifths into wholes.", "In this problem we count full bars of sixths.",
           "In this problem we find a point on the number line.", "In this problem we check Amir's answer and explain why."],
-    youdo=["In this problem we circle groups of thirds.", "In this problem we check if each equation is true.", "In this problem we count full bars of fourths.",
+    youdo=["In this problem we circle groups of thirds.", "In this problem we check if each equation is true.", "In this problem we count full bars of thirds.",
            "In this problem we check Kim's answer and explain why.", "In this problem we divide to find the mixed number.",
            "In this problem we choose the equal mixed number.", "In this problem we find how many whole cakes Omar has.",
            "In this problem we find fractions equal to a whole number."],
@@ -272,9 +272,93 @@ add_intros(L,
 CN = lambda n: {"k": "counters", "n": n, "rows": 6}
 add_tools(L, "prereq", [[fbar(4, 11, 3)], [CN(23)], [fbar(5, 5, 1)]])
 add_tools(L, "ido", [[fbar(3, 10, 4), CN(10)], [fbar(4, 15, 4)], [fbar(5, 17, 4)]])
-add_tools(L, "wedo", [[fbar(5, 12, 3), CN(12)], [fbar(6, 13, 3)], [ntool(4, 0, 3, 9)], [fbar(6, 32, 6)]])
-add_tools(L, "youdo", [[fbar(3, 7, 3), CN(7)], [fbar(4, 9, 3)], [fbar(4, 11, 3)], [fbar(5, 22, 5)], [fbar(6, 23, 4)], [fbar(8, 19, 3)],
+add_tools(L, "wedo", [[fbar(5, 12, 3), CN(12)], [fbar(6, 13, 3)], [ntool(4, 0, 3, 10)], [fbar(6, 32, 6)]])
+add_tools(L, "youdo", [[fbar(3, 7, 3), CN(7)], [fbar(4, 9, 3)], [fbar(3, 11, 4)], [fbar(5, 22, 5)], [fbar(6, 23, 4)], [fbar(8, 19, 3)],
                        [fbar(4, 18, 5), {"k": "grid", "cols": 16, "rows": 10}], [{"k": "multchart", "upTo": 12}]])
-add_tools(L, "exit", [[fbar(4, 11, 3)], [{"k": "multchart", "col": 5}]])
+add_tools(L, "exit", [[fbar(4, 11, 3)], [fbar(6, 24, 4), {"k": "multchart", "col": 6}]])
 big_boxes(L)
 fix_prompts(L)
+
+# Visual / concrete support card for every problem (27 Nov), appended to each problem's note.
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+_FS = lambda n, d, w, r, ideas: S([f"Take {n} fraction pieces, each 1 out of {d} equal parts.", f"Put {d} pieces together to make 1 whole. Do it again.",
+                                   f"Count the wholes: {w}. Count the pieces left: {r}."],
+                                  [f"Draw bars cut into {d} equal parts.", f"Shade {n} parts, one bar at a time.", f"Count full bars: {w}. Parts on the last bar: {r}."],
+                                  f"“{d} parts make 1 whole. The parts left over are the fraction. The denominator stays {d}.”", ideas,
+                                  [fbar(d, n, w + (1 if r else 0))])
+_SUP = {
+    "prereq": [
+        S(["Show 2 whole paper circles and 3 fourth pieces.", "Say: “2 wholes and 3 fourths: a mixed number.”"], ["Point to the whole number, then the fraction.", "A mixed number has both."],
+          "“A mixed number is a whole number and a fraction.”", "Cover the whole number: is a fraction left? Then it is mixed.", [fbar(4, 11, 3)]),
+        S(["Take 23 counters.", "Make groups of 5.", "Count the groups: 4. Count the counters left: 3."], ["Draw 23 dots.", "Ring groups of 5.", "Count the rings and the dots left."],
+          "“The remainder is what is left over. It is smaller than 5.”", "Count in 5s: 5, 10, 15, 20. 3 more makes 23.", [CN(23)]),
+        S(["Take a strip cut into 5 equal parts.", "Count the parts: 5 fifths.", "Put them together: 1 whole."], ["Draw a bar cut into 5 parts.", "Count the parts."],
+          "“The denominator tells how many parts make 1 whole.”", "Try halves and fourths first: 2 halves, 4 fourths.", [fbar(5, 5, 1)]),
+    ],
+    "ido": [
+        _FS(10, 3, 3, 1, "Ring the groups with a finger before writing."),
+        _FS(15, 4, 3, 3, "Say “1 whole” at 4, “2 wholes” at 8, “3 wholes” at 12."),
+        _FS(17, 5, 3, 2, "Line up the bars beside 17 ÷ 5: 3 full bars, 2 fifths left."),
+    ],
+    "wedo": [
+        _FS(12, 5, 2, 2, "Move the counters into rings of 5 with real counters."),
+        _FS(13, 6, 2, 1, "Cover each full bar as you say “1 whole, 2 wholes”."),
+        S(["Make a floor number line 0 to 3 with 4 steps in each whole.", "Step 10 fourths from 0.", "Say where you stop: 2 and 2 fourths."],
+          ["Count in fourths along the line.", "Write 4 fourths under 1 and 8 fourths under 2.", "2 more fourths: 2 and 2 fourths."],
+          "“8 fourths is 2 wholes. 2 more fourths.”", "Count back from 3: is the point before or after 2?", [ntool(4, 0, 3, 10)]),
+        S(["Take 32 sixth pieces.", "Make wholes of 6 sixths: 5 wholes.", "2 sixths are left. Amir's 8 sixths makes 1 more whole."],
+          ["Draw 6 bars cut into sixths.", "Shade 32 parts.", "Count full bars: 5. Parts left: 2."],
+          "“The remainder must be smaller than the denominator.”", "Show 8 sixth pieces: make 1 whole and see 2 left.", [fbar(6, 32, 6)]),
+    ],
+    "youdo": [
+        _FS(7, 3, 2, 1, "Move the counters into groups of 3 first, then circle."),
+        S(["Make each fraction with fraction pieces.", "Make the wholes. Count what is left.", "Same as the mixed number: True."],
+          ["Draw bars for 9 fourths.", "2 full bars and 1 fourth: so 1 and 5 fourths is False."],
+          "“Check the fraction part: is it smaller than 1 whole?”", "Check one row at a time.", [fbar(4, 9, 3), fbar(5, 7, 2)]),
+        _FS(11, 3, 3, 2, "Say “1 whole” at 3, “2 wholes” at 6, “3 wholes” at 9."),
+        _FS(22, 5, 4, 2, "Build Kim's 7 fifths: 1 whole and 2 fifths. So 1 more whole."),
+        _FS(23, 6, 3, 5, "Count in 6s on a multiplication chart: 6, 12, 18. 5 more is 23."),
+        _FS(19, 8, 2, 3, "Cross out the choices that are not eighths or have more than 8 eighths."),
+        S(["Draw 5 circles. Cut each into 4 parts.", "Shade 18 parts, 1 cake at a time.", "Count the full cakes: 4. Parts left: 2 fourths."],
+          ["Draw a bar model: 18 split into groups of 4.", "Count the groups: 4. Left over: 2."],
+          "“4 fourths make 1 whole cake.”", "Use real paper circles cut into 4.", [fbar(4, 18, 5)]),
+        S(["Make each fraction with fraction pieces.", "Make the wholes.", "No pieces left: a whole number."],
+          ["Use the multiplication chart.", "Is the numerator in the denominator's column?", "Yes: no remainder."],
+          "“No remainder means a whole number.”", "Try 12 fourths with pieces first: 3 wholes, none left.", [fbar(4, 12, 3), fbar(6, 20, 4)]),
+    ],
+    "exit": [
+        _FS(11, 4, 2, 3, "Exit ticket: support only after the student tries alone."),
+        _FS(24, 6, 4, 0, "Exit ticket: support only after the student tries alone."),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(L[_sec]), _sec
+    for _p, _s in zip(L[_sec], _ss):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (27 Nov).
+L["warm4_guides"] = [
+    _gd(intro="In this box we find the total money.", steps=["Read each note: QR 10, QR 5, QR 5.", "Start with QR 10.", "Count on 5 and 5: 15, 20.", "Write QR 20."],
+        point="We add the notes. Start with the biggest note, then count on.", ell="Frame: “The total is QR ___.”", tier2="Give play QR notes.",
+        watch="Writing QR 3 (counting the notes). Response: “Add the value on each note.”", tools=[{"k": "coins", "bills": [10, 5, 5], "grade": "Grade 3"}],
+        support=S(["Use play notes: QR 10, QR 5, QR 5.", "Count on from 10: 15, 20."], ["Draw the 3 notes.", "Write 10 + 5 + 5."], "“Start with the biggest note.”",
+                  "QR 5 + QR 5 is QR 10.", [{"k": "coins", "bills": [10, 5, 5], "grade": "Grade 3"}])),
+    _gd(intro="In this box we multiply.", steps=["Read 6 × 8.", "Think 5 × 8 = 40.", "1 more 8: 48.", "Write 48."],
+        point="6 × 8 is 6 groups of 8: 5 groups of 8 and 1 more 8.", ell="Frame: “6 × 8 = ___.”", tier2="Give a multiplication chart.",
+        watch="Writing 14 (6 + 8). Response: “6 groups of 8, not 6 + 8.”", tools=[{"k": "multchart", "hit": [6, 8]}, {"k": "array", "rows": 6, "cols": 8, "showTotal": True}],
+        support=S(["Make 6 rows of 8 counters.", "Count 5 rows: 40. 1 more row: 48."], ["Draw an array: 6 rows of 8.", "Ring 5 rows."], "“5 groups of 8 and 1 more group.”",
+                  "Double 3 × 8 = 24.", [{"k": "array", "rows": 6, "cols": 8, "showTotal": True}])),
+    _gd(intro="In this box we subtract.", steps=["Write 503 − 278 in columns.", "Ones: 3 − 8? No tens: exchange 1 hundred for 10 tens.", "Exchange 1 ten for 10 ones: 13 − 8 = 5.", "9 tens − 7 tens = 2. 4 hundreds − 2 = 2: 225."],
+        point="When there are 0 tens, we exchange 1 hundred for 10 tens first.", ell="Frame: “503 − 278 = ___.”", tier2="Give base 10 blocks to make 503.",
+        watch="Writing 375 (smaller from bigger). Response: “Top number first: 3 − 8. Exchange.”", tools=[{"k": "column", "op": "-", "a": 503, "b": 278}],
+        support=S(["Make 503 with base 10.", "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.", "Take away 278. Count: 225."],
+                  ["Draw a number line.", "Count on from 278 to 300 (22), then to 503 (203).", "22 + 203 = 225."],
+                  "“Exchange so we have enough ones.”", "Count on from 278 instead.", [{"k": "numberline", "from": 270, "to": 510, "step": 10, "labels": [300, 400, 500], "jumps": [[278, 300, "+22"], [300, 503, "+203"]]}])),
+    _gd(intro="In this box we solve a 2-step problem.", steps=["Find all the cakes: 4 × 6 = 24.", "5 are sold: 24 − 5.", "Write 19 cakes."],
+        point="2 steps: multiply to find all the cakes, then subtract the cakes sold.", ell="Point to “rows” and “sold”. Frame: “There are ___ cakes left.”",
+        tier2="Give 4 rows of 6 counters.", watch="Writing 24 (stopping after step 1). Response: “5 are sold. Take them away.”",
+        tools=[{"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "barmodel", "mode": "partwhole", "whole": 24, "parts": [5, "?"], "answer": 19}],
+        support=S(["Make 4 rows of 6 counters: 24.", "Take away 5.", "Count: 19."], ["Draw 4 rows of 6 dots.", "Cross out 5.", "Count the rest."],
+                  "“First all the cakes, then take away.”", "Do step 1 and check it before step 2.", [{"k": "array", "rows": 4, "cols": 6, "showTotal": True}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

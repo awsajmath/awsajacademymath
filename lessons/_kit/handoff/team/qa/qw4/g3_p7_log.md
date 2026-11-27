@@ -11,3 +11,15 @@
 - [support-card] warm4: added L["warm4_guides"] (4 boxes with tools and support) and attached to the boxes
 - [layout-fill] Extra Practice True/False in a half-width cell stacks True and False under each fact -> not fixed: renderer pairs Extra cells; readable
 - after: audit 0 missing, check_layout 0 FAIL (5 WARN), slashcheck 0
+
+## G3_Checking_strategies
+- [omission] exit: exit 2 (Mo) went to Extra Practice (exit block 564 > half page 475: wide cells, a grid for the addition and Yes/No buttons) -> exits not wide, Mo is "Check: add 2,317 + 1,195. Is Mo right? Circle." with Yes / No chips (no grid, room to work below); both exits on page 5
+- [repeat] exit 1 "2,160 + 2,403 = 4,563" repeated We Do 4 (fact family of 4,563) -> "3,215 + 1,432 = 4,647" (4,647 − 1,432 = 3,215); note, guide exit line, tools updated
+- [practice-level] warm4 box 3 "5,634 − 2,745" (4-digit subtraction, above grade) -> "534 − 245" (289); box 2 "Round 3,462" -> "Round 462 to the nearest 100" (500)
+- [layout-overflow] after the exit fix, You Do ★★ 5,203 − 1,189 moved to Extra Practice and its line "___ + 1,189 = ___" ran 5 mm out of its cell (check_layout 2 FAIL) -> split into "___ + 1,189" / "= ___"
+- [omission] We Do 3 (Teddy) and We Do 4 (fact family 4,563) are slides only (Extra Practice at its 2-page cap; renderer drops We Do first) -> not fixed: You Do ★★ 5,203 − 1,189 is back on Extra Practice; Yes/No buttons -> chips and We Do 4 not wide did not free enough room. Both are on the slides (Extra Practice 6 and 7).
+- [tools-preload] check B number line had no step; added share/column tools; support tools pre-loaded with each problem's numbers (bar models, column method, number lines, money notes for Ali)
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): added support cards
+- [support-card] warm4: added L["warm4_guides"] (multchart/array 6 × 4, number line 400 to 500 with 462, column 534 − 245, fraction bars 2 fourths / 1 half) and attached to the boxes
+- [other] lesson uses 4-digit numbers (WRM Y4 source) while 3.NBT.A.2 is within 1000 -> not fixed: whole-lesson rescope, lead to decide
+- after: audit 0 missing, check_layout 0 FAIL (6 WARN), slashcheck 0

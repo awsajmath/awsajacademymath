@@ -28,3 +28,23 @@
 - [layout-fill] We Do 4 count-back track (5 cells) prints small in its half cell (72% empty WARN) -> not fixed: making it wide pushed We Do 4 to Extra Practice; reverted. Readable.
 - math: all counts recomputed (3/5; 1 1/4 to 1 3/4; 1 4/6, 2; 1 1/3, 1 2/3; 1 3/5; Tiny missed 2; 1 1/4, 1; fifths, tenths, 1 5/6, 1 4/5 and 2 1/5, 1 1/4, 1 7/8 and 1 6/8, jump 2/8 then 2 and 2 2/8, 4/5 2/5 0; exits) -> correct
 - after: audit 0 missing, check_layout 0 FAIL (8 space/box WARN), slashcheck 0
+
+## G3_Efficient_subtraction
+- [omission] We Do 3 (7,385 − 1,999) and We Do 4 (True/False 6,800 − 4,538) were dropped to slides only, and exit 2 went to Extra Practice (wide exits over half a page) -> I Do 1 number line not wide (W=400, shares a row with the towers), both exits not wide: all problems now print, both exits on page 5, We Do 3 and 4 on Extra Practice p1
+- [repeat] You Do ★★★ Eva "7,385 − 1,999" repeated We Do 3 exactly -> "4,562 − 1,999" (2,563); answer, note and number-line tool updated
+- [practice-level] warm4 box 3 "1/4 + 2/4" (adding fractions is G4, 4.NF.B.3, and a slash on the sheet) -> "4 quarters = ___ whole" (1)
+- [wording-sped-ell] exit 1 "Work out" -> "Find"
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): added support cards (open number lines with the jumps, cube towers as compare bars, column tool with the adjusted numbers)
+- [support-card] warm4: added L["warm4_guides"] (7 × 8, 1 m = 100 cm, 4 quarters, clock 7:20) with tools and support; attached to the boxes
+- math: all answers recomputed (5; 1,999; 352; 18; 2, 2, 2; 352; 8; 4,248; 5,386; 2,262 True; 5; 8; 28; 3,855; 1,724 three cards (2,999 − 1,276 = 1,723 no); 4,150; 1,217; 2,563; 908; True 1,276) -> correct
+- [layout-fill] I Do 1 number line prints smaller now (48% empty WARN) -> not fixed further; readable
+- after: audit 0 missing, check_layout 0 FAIL (6 space WARN), slashcheck 0
+
+## G3_Hours_minutes_and_seconds
+- [practice-level] warm4 box 4 "3,456 + 1,275" (4-digit column addition is G4, 4.NBT.B.4) -> "456 + 275" (731, G3 review); guide Rotate line updated
+- [omission] exits were wide=True (exit ticket risk of going to Extra Practice as in other wide-exit lessons) -> not wide; both exits side by side on page 5
+- [tools-preload] check B multchart had no values -> 6s column, hit 6 × 6, plus 6 groups of 60; You Do ★ brushing teeth and both exits had no tools -> timer; conversion tables (min-s 1, 2, 4 and 1, 5, 6)
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): added support cards (bags of 60, geared clock, time lines with the problem's jumps, timers, compare bars)
+- [support-card] warm4: added L["warm4_guides"] (6 × 7, clock 4:35, perimeter 6 by 4, 456 + 275) with tools and support; attached to the boxes
+- math: all answers recomputed (60; 360; 3:10; 180; 6; 12:41; 240; 200 min > 180; 12:41 hands; False; 120; 72; 2 minutes; 5; 240 < 250; c) 120; 10:35; 120 and shorter; 240; 360 s = 6 min) -> correct
+- after: audit 0 missing, check_layout 0 FAIL (7 space WARN), slashcheck 0

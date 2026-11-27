@@ -10,3 +10,23 @@
 - [support-card] warm4: added L["warm4_guides"] (4 boxes, tools pre-loaded) and attached to the boxes
 - [practice-level] warm4 checked (6 × 10, 60 + 6, round 67, 54 ÷ 6): G3 fluency or earlier -> no other change
 - after: audit 0 missing, check_layout 0 FAIL (7 WARN), slashcheck 0
+
+## G3_Area_as_multiplication
+- [work-area] exit 1 (old exit 2, moved to You Do by exit_swap) had work="" -> no answer box on the sheet -> exit 1 now "Area = ___ square units"; the moved problem removed (see below)
+- [omission] exit 2 (rug 9 × 8, CCSS no-picture item) was over half a page and moved to Extra Practice; We Do 3 and We Do 4 were slides only (Extra full) -> rug exit not wide, one line "Area = ___ square feet"; Tiny We Do one answer line; the old exit 2 (4 × 7 from side lengths) that exit_swap moved to You Do removed (same type as the ★★ side-length problems); now every problem is on the sheet or Extra Practice, both exits on page 5
+- [repeat] exit 1 3 × 6 repeated We Do 3 (Tiny 3 × 6) -> 5 × 6 (30); You Do ★★ 6 × 3 repeated it too -> 2 cm by 7 cm (14); You Do ★★ missing side 4 × ? = 24 repeated I Do 2 (4 by 6) -> 3 × ? = 24 (8 cm); notes, guide exit lines updated
+- [practice-level] warm4 box 2 "34 × 10" (G4, 2-digit × 10) -> "4 × 30" (3.NBT.3); box 4 "9 × 6" (third × / ÷ box) -> "52 − 27" (subtraction, G2); warm guide and tier2 updated
+- [layout-fill] You Do ★★★ circle the 2 rectangles: A, B, C pictures were tiny in a half cell -> wide
+- [teacher-notes] missing-side and exit points were steps only -> say why (division undoes ×; rows × squares counts every square)
+- [support-card] all 21 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): support cards appended with this problem's rows and columns (array + grid tools)
+- [support-card] warm4: added L["warm4_guides"] (share bar 48 ÷ 4, equal groups 4 × 30, fraction bar 3 of 4, column 52 − 27) and attached to the boxes
+- after: audit 0 missing, check_layout 0 FAIL (3 WARN), slashcheck 0
+
+## G3_Convert_from_the_24_hour_clock
+- [money] warm4 box 3 "QR 5 − QR 3.40 = QR 1.60" used decimals (G3 has none) -> "You pay QR 5. It costs QR 3 and 40 dh. Find the change." answer "QR ___ and ___ dh" (QR 1 and 60 dh)
+- [practice-level] warm4 box 4 "5,000 − 1,250" (4-digit, G4) -> "500 − 125" (375, G3 / earlier); strand list updated
+- [repeat] exit 1 18:10 and exit 2 00:45 were the I Do 2 and I Do 3 times -> 22:35 (10:35 p.m.) and 00:20 (12:20 a.m.); notes and guide exit lines updated
+- [teacher-notes] exit notes had 1 step and no tools; check C and exits had no tools; several points were answers only -> points say why (the 24-hour clock keeps counting after noon, take away the 12 hours before noon); clock + day line tools added
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): support cards with the day line marked at this problem's hour and a geared clock set to its 12-hour time
+- [support-card] warm4: added L["warm4_guides"] (multchart 9 × 4, day line 12 to 15, coins for the change, column 500 − 125) and attached to the boxes
+- after: audit 0 missing, check_layout 0 FAIL (3 WARN), slashcheck 0

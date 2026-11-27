@@ -34,3 +34,15 @@
 - [layout-fill] page 2 is half empty (Learn only; the I Do pair is too tall to follow it) -> not fixed: renderer page plan; I Do pictures already reduced, the 4-line work frames set the height
 - answers recomputed (20, 200, 211, 144, 213, 152, 212 r 2, 243, 321, 221, 105, 104, T T F (102), 125, 73 / 53, True 317, 106, 212 cm): all correct
 - after: audit 0 missing, check_layout 0 FAIL (6 WARN), slashcheck 0
+
+## G3_Estimate_on_a_number_line_to_10000
+- [money] warm4 box 4: "QR 2.35" with coins drawn "0.25", "0.10" (G3 has no decimals) -> coins drawn "25 dh", "10 dh"; frame "QR ___ and ___ dh"; answer "QR 2 and 35 dh"; slide text without decimals
+- [practice-level] warm4 box 3: not-shaded fraction of a bar of 10 (tenths are G4) -> bar of 8 equal parts, 5 shaded: 3/8 (renders stacked)
+- [omission] We Do 3 and We Do 4 were both dropped from print (Extra Practice full) -> I Do 1 / I Do 2 and We Do 1 / We Do 2 lines made half-width (W 440), exits not wide (both exits now on page 5, exit 2 was on Extra Practice); We Do 3 now prints
+- [omission] We Do 4 (end point 8,000 from midpoint 4,000) still slides only -> not fixed: the Extra Practice rows (We Do 4 352 px, ★ 321, ★ / ★★ pair 512, ★★ A B C 486, ★★★ 308) pack to 3 pages by the renderer; tried shorter left/right work, no picture, dropping the ★★★ repeat: still 3 pages. Taught on its slide.
+- [layout-fill] You Do ★★ A, B, C: "A ≈ B ≈ C ≈" frame split boxes from words (check_layout FAIL after the moves) -> 2 frames (A, B / C)
+- [tools-preload] every problem already had a number line with marks (yb12 upgrade) -> no change; warm-ups got tools (multchart 3, clock 9:45, fraction bar 8 with 5 shaded, coins QR 1, QR 1, 25 dh, 10 dh)
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): added support cards (paper strip folding, floor line, pre-loaded number lines)
+- [support-card] warm4: added L["warm4_guides"] (4 boxes) and attached
+- answers recomputed (500, 5,000, 25, 50, about 1,500, 7,000, 4,500 / 7,300 placements, A 1,200 B 2,900 C 9,900, 8,000, 500, about 3,000, left / right, about 6,250 / 6,800, A 1,000 B 7,000 C 9,900, Huan, 6,000, 5,000 / 7,500, about 6,000): all correct
+- after: audit 0 missing, check_layout 0 FAIL (8 WARN), slashcheck 0

@@ -44,3 +44,34 @@
 - [practice-level] warm4 checked: G3 level -> no change
 - [math] all graph readings rechecked against the drawn graphs (10, 3, False, 8, 15, 10 cars, 7, 9, 2, 29, 8, False) -> correct
 - after: audit 0 missing, check_layout 0 FAIL (3 WARN), slashcheck 0; Extra Practice now empty (it only held the moved exit)
+
+## G3_Multiply_and_divide_by_6
+- [other] warm4 box 4 answer "&gt;" showed as a literal "&gt;" on the slides (slashcheck 1) -> answer ">"
+- [repeat] exit 1 "8 × 3, 8 × 6" repeated You Do ★★ (8 × 3 = 24, which is 8 × 6?) and the check (8 × 3) -> "Find 6 × 6. Use a 3s fact." (18; 36); guide exit line, notes and tools updated
+- [repeat] exit 2 "30 ÷ 6" repeated You Do ★ (30 apples in bags of 6) -> "60 ÷ 6" (10)
+- [omission] exit: wide=True exits made exit 2 move to Extra Practice (sheet exit had 1 problem) -> exits not wide and not calc-grid; both exits on page 5
+- [tools-preload] exits had no tools -> array 6 × 6 + multchart 6; share bar 60 into 6
+- [support-card] all 18 problems (check 3, I Do 2, We Do 3, You Do 8, exit 2): added support cards (cups, plates, arrays split into 3 and 3 with this problem's numbers)
+- [support-card] warm4: added L["warm4_guides"] (4 × 3, 300 + 40 + 5, 46 + 27, 5 × 10 vs 45) with tools and support, attached to the boxes
+- [practice-level] warm4 checked: G2/G3 fluency -> no change
+- after: audit 0 missing, check_layout 0 FAIL (7 WARN), slashcheck 0
+
+## G3_Order_numbers_to_10000
+- [money] warm4 box 4 coins read "0.50, 0.10, 0.05" and the answer was "QR 0.75" (decimals in G3) -> coins labelled in dh, answer line "___ dh", a = "75 dh", slide "50 dh, 10 dh, 10 dh and 5 dh"; warm tier2 line updated
+- [repeat] warm4 box 2 "Circle the greater number: 4,099 or 4,109" was today's skill (comparing 4-digit numbers) -> "Round 46 to the nearest 10" (50)
+- [practice-level] warm4 box 3 "100 more than 2,950" (4-digit, the G4 standard) -> "100 more than 450" (550); guide strands updated
+- [other] slashcheck 19 literal "&lt;" / "&gt;" in the answers shown on the slides (and check B a=GT) -> answers use plain < and >
+- [other] slashcheck "undefined" in the guide ("Leaving ascending and descending undefined") -> "Not teaching what ascending and descending mean"
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): added support cards (number cards on a Th H T O chart, counters, number lines with this problem's numbers)
+- [support-card] warm4: added L["warm4_guides"] (72 − 38, round 46, 100 more than 450, 75 dh) with tools and support, attached to the boxes
+- [math] counters in the I Do 1 / You Do 1 charts checked against 3,150 / 2,400 / 3,105 and 1,230 / 3,020 / 2,130; all orders rechecked -> correct
+- [layout-fill] We Do 3 distance table prints small beside the 4 name choices -> not fixed (sized by the renderer; still readable at print size)
+- after: audit 0 missing, check_layout 0 FAIL (9 WARN), slashcheck 0
+
+## G3_Plot_coordinates
+- [practice-level] warm4 box 3 "0.35 = 0.3 + ___" (decimals: none in G3, dc1 rule) -> "83 − 27" (56, subtract); guide warm-up rotate line and warm_guide strands updated
+- [omission] exit: wide=True exits made exit 2 (plot (0, 3)) move to Extra Practice (sheet exit had 1 problem) -> exits not wide; both exits on page 5
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): added support cards (floor grid walk across then up, rulers, colored axes, gridmap with this problem's points to plot)
+- [support-card] warm4: added L["warm4_guides"] (7 × 6, x-coordinate of (3, 5), 83 − 27, round 682) with tools and support, attached to the boxes
+- [math] crosses checked on the pictures (Tiny's cross at (3, 4), P at (1, 4)); all answers rechecked -> correct
+- after: audit 0 missing, check_layout 0 FAIL (7 WARN), slashcheck 0
