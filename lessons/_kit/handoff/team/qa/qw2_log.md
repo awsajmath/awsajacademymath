@@ -6,7 +6,7 @@ support card; every lesson has 4 warm4_guides, also copied onto L["warm4"][i]["g
 
 ## Totals
 reviewed=87 found=364 fixed=334. Not fixed: WARN-only layout (slides-only items where sheet 5 pp + Extra 2 pp are full;
-small pictures held by renderer caps) and 6 omission items in part02 (slides only). Content: math 1, picture 9,
+small pictures held by renderer caps) and 6 omission items in part02 (slides only). Content: math 1, picture 7,
 unanswerable 2, wording 49, teacher-notes 10, money 2, ccss-test-type 5, repeat 55, practice-level 47, tools 54.
 
 ## Needs shared fix (merged)
