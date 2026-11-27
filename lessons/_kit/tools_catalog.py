@@ -648,6 +648,21 @@ P('numrods', 'Number rods (Cuisenaire-style, lengths 1 to 10)', 35, 200, 'PK-2',
   'Real number rods lined up on the table -> rods snapping into trains on screen -> "4 is double 2" and number bonds.',
   near='unitmeasure, cube, numbertrack')
 
+# ---- K (27 Nov, best-Ka): estimating on a number line
+P('estimateline', 'Estimate on a number line (place it, then check)', 34, 150, 'K-3', 'K.CC readiness, 1.NBT.B.3, 2.MD.B.6, 2.NBT.A.2',
+  'A line with only its ends (and halfway) labeled: drag the arrow to where a number goes, or read an arrow; then reveal the true position.',
+  'Shows a line such as 10 to 20 or 0 to 50 with only the end numbers. Step 1: find halfway (a fold line or a tap on '
+  '"Halfway" marks 15). Step 2: students drag an arrow to where 17 goes, or say what number an arrow shows. Step 3: '
+  'Check reveals all the ticks, the true place and how far off the estimate was ("1 too far"), with "closer to 10 or to '
+  '20?" shading each half. A bead-string strip under the line (10 beads per ten) links the line to counting. Rounds of '
+  'several numbers build the sense of where numbers live on a line.',
+  'from, to, n (the number to place, or "?" when reading an arrow at), at (where the arrow points), half (true: show '
+  'the halfway mark), ticks ("none"|"tens"|"fives"|"all"), reveal (false), beads (true: bead strip under the line)',
+  {'from': 10, 'to': 20, 'n': 17, 'half': True, 'ticks': 'none'},
+  'Placing a peg on a real bead string or a washing line -> dragging the arrow on an unmarked line and checking -> '
+  'reading and estimating numbers on number lines and scales.',
+  near='numberline, numbertrack, rekenrek')
+
 # build priority = rank by estimated use (ties: the order above); best_tools_report.py gives the real counts
 for _i, _t in enumerate(sorted(PLANNED.values(), key=lambda t: (-t['est_problems'], t['priority']))): _t['priority'] = _i + 1
 CATALOG = dict(EXISTING, **PLANNED)

@@ -289,3 +289,82 @@ L["warm4_guides"] = [
        S(["Fill one ten frame. Put 6 in the next.", "Touch the full one: 10.", "Count on: 11 ... 16."], ["Draw a full frame: write 10.", "Draw 6 dots: count on to 16."],
          "“10 and 6 make 16.”", [{"k": "tenframe", "count": 10, "frames": 2, "count2": 6}, {"k": "bundles", "tens": 1, "ones": 6}])),
 ]
+
+# ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
+# this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "dotcards", "n": 8, "layout": "frame"}, {"k": "flashdots", "n": 8, "style": "tenframe", "seconds": 2}, {"k": "tenframe", "count": 8}],
+        [{"k": "tenframe", "count": 7, "frames": 1}, {"k": "dotcards", "n": 7, "layout": "frame"}, {"k": "rekenrek", "beads": 20, "show": 7}],
+        [{"k": "scale", "mode": "balance", "left": ["cube"], "right": ["ball"]}, {"k": "balance", "left": ["cube"], "right": ["ball"]}],
+        [{"k": "tenframe", "count": 10, "frames": 2, "count2": 6}, {"k": "rekenrek", "beads": 20, "show": 16}, {"k": "cube", "towers": [10, 6]}],
+    ],
+    "prereq": [
+        [{"k": "jug", "scale": False, "jugs": [1.0, 0.0]}, {"k": "pour", "containers": ["jug", "cup"], "levels": [1.0, 0.0], "mode": "pour"}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 10, "color": "blue"}, {"name": "B", "len": 0, "color": "blue"}]}],
+        [{"k": "cube", "n": 3}, {"k": "pour", "containers": ["cup"], "levels": [0.3], "mode": "scoops", "holds": [3], "scoop": "cup"}, {"k": "jug", "value": 3, "max": 10, "step": 1, "unit": "cups"}],
+        [{"k": "compare", "a": 5, "b": 3}, {"k": "matchline", "a": 5, "b": 3, "kind_a": "apple", "kind_b": "apple", "mode": "objects"}, {"k": "cube", "towers": [5, 3]}],
+    ],
+    "ido": [
+        [{"k": "pour", "containers": ["jug", "cup"], "levels": [0.9, 0.5], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.9, 0.5]}, {"k": "cube", "towers": [9, 5]}],
+        [{"k": "pour", "containers": ["jug", "cup"], "levels": [0.4, 0.8], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.4, 0.8]}, {"k": "cube", "towers": [4, 8]}],
+    ],
+    "wedo": [
+        [{"k": "pour", "containers": ["jug", "cup"], "levels": [0.5, 1.0], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.5, 1.0]}, {"k": "cube", "towers": [5, 10]}],
+        [{"k": "pour", "containers": ["jug", "cup"], "levels": [0.4, 0.6], "mode": "scoops", "holds": [4, 6], "scoop": "cup"}, {"k": "compare", "a": 4, "b": 6}, {"k": "cube", "towers": [4, 6]}],
+        [{"k": "pour", "containers": ["jug", "cup"], "levels": [0.3, 0.9], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.3, 0.9]}, {"k": "cube", "towers": [3, 9]}],
+        [{"k": "jug", "scale": False, "jugs": [0.6, 0.4]}, {"k": "pour", "containers": ["jug", "cup"], "levels": [0.6, 0.4], "mode": "scoops", "holds": [6, 4], "scoop": "cup"}, {"k": "cube", "towers": [6, 4]}],
+    ],
+    "youdo": [
+        [{"k": "pour", "containers": ["jug", "cup"], "levels": [0.4, 0.9], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.4, 0.9]}, {"k": "cube", "towers": [4, 9]}],
+        [{"k": "pour", "containers": ["jug", "cup"], "levels": [1.0, 0.5], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [1.0, 0.5]}, {"k": "cube", "towers": [10, 5]}],
+        [{"k": "pour", "containers": ["jug", "cup"], "levels": [0.8, 0.4], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.8, 0.4]}, {"k": "cube", "towers": [8, 4]}],
+        [{"k": "pour", "containers": ["jug", "cup"], "levels": [0.5, 0.5], "mode": "scoops", "holds": [5, 5], "scoop": "cup"}, {"k": "compare", "a": 5, "b": 5}, {"k": "cube", "towers": [5, 5]}],
+        [{"k": "pour", "containers": ["jug", "cup"], "levels": [0.3, 0.6], "mode": "scoops", "holds": [3, 6], "scoop": "cup"}, {"k": "compare", "a": 3, "b": 6}, {"k": "cube", "towers": [3, 6]}],
+        [{"k": "cube", "n": 7}, {"k": "pour", "containers": ["cup"], "levels": [0.7], "mode": "scoops", "holds": [7], "scoop": "cup"}, {"k": "jug", "value": 7, "max": 10, "step": 1, "unit": "cups"}],
+        [{"k": "cube", "n": 4}, {"k": "pour", "containers": ["cup"], "levels": [0.4], "mode": "scoops", "holds": [4], "scoop": "cup"}, {"k": "jug", "value": 4, "max": 10, "step": 1, "unit": "cups"}],
+        [{"k": "pour", "containers": ["jug", "cup"], "levels": [0.5, 0.9], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.5, 0.9]}, {"k": "cube", "towers": [5, 9]}],
+    ],
+    "exit": [
+        [{"k": "pour", "containers": ["jug", "cup"], "levels": [0.9, 0.3], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.9, 0.3]}, {"k": "cube", "towers": [9, 3]}],
+        [{"k": "compare", "a": 7, "b": 2}, {"k": "matchline", "a": 7, "b": 2, "kind_a": "apple", "kind_b": "apple", "mode": "objects"}, {"k": "cube", "towers": [7, 2]}],
+    ],
+})
+# support card: (concrete_tool = the virtual twin of the hands-on materials, visual_tool = the picture way)
+set_support_tools(L, {
+    "warm": [
+        ({"k": "countmat", "n": 8, "kind": "counter", "layout": "line"}, {"k": "dotcards", "n": 2, "layout": "line"}),
+        ({"k": "tenframe", "count": 5, "count2": 2}, {"k": "dotcards", "n": 5, "layout": "line", "parts": [5, 2]}),
+        ({"k": "scale", "mode": "balance", "left": ["cube"], "right": ["ball"]}, {"k": "balance", "left": ["cube"], "right": ["ball"]}),
+        ({"k": "tenframe", "count": 6}, {"k": "dotcards", "n": 10, "layout": "line"}),
+    ],
+    "prereq": [
+        ({"k": "pour", "containers": ["jug", "cup"], "levels": [1.0, 0.0], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [1.0, 0.0]}),
+        ({"k": "pour", "containers": ["cup"], "levels": [0.3], "mode": "scoops", "holds": [3], "scoop": "cup"}, {"k": "jug", "value": 3, "max": 10, "step": 1, "unit": "cups"}),
+        ({"k": "cube", "n": 5}, {"k": "compare", "a": 5, "b": 3}),
+    ],
+    "ido": [
+        ({"k": "pour", "containers": ["jug", "cup"], "levels": [0.9, 0.5], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.9, 0.5]}),
+        ({"k": "pour", "containers": ["jug", "cup"], "levels": [0.4, 0.8], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.4, 0.8]}),
+    ],
+    "wedo": [
+        ({"k": "pour", "containers": ["jug", "cup"], "levels": [0.5, 1.0], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.5, 1.0]}),
+        ({"k": "cube", "n": 4}, {"k": "jug", "scale": False, "jugs": [0.8, 0.3]}),
+        ({"k": "pour", "containers": ["jug", "cup"], "levels": [0.3, 0.9], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.3, 0.9]}),
+        ({"k": "pour", "containers": ["jug", "cup"], "levels": [0.6, 0.4], "mode": "scoops", "holds": [6, 4], "scoop": "cup"}, {"k": "cube", "towers": [6, 4]}),
+    ],
+    "youdo": [
+        ({"k": "pour", "containers": ["jug", "cup"], "levels": [0.4, 0.9], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.4, 0.9]}),
+        ({"k": "pour", "containers": ["jug", "cup"], "levels": [1.0, 0.5], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [1.0, 0.5]}),
+        ({"k": "pour", "containers": ["jug", "cup"], "levels": [0.8, 0.4], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.8, 0.4]}),
+        ({"k": "cube", "towers": [2, 5]}, {"k": "jug", "scale": False, "jugs": [0.8, 0.3]}),
+        ({"k": "cube", "towers": [3, 6]}, {"k": "jug", "scale": False, "jugs": [0.8, 0.3]}),
+        ({"k": "cube", "towers": [7, 5]}, {"k": "dotcards", "n": 3, "layout": "line"}),
+        ({"k": "pour", "containers": ["cup"], "levels": [0.4], "mode": "scoops", "holds": [4], "scoop": "cup"}, {"k": "jug", "value": 4, "max": 10, "step": 1, "unit": "cups"}),
+        ({"k": "pour", "containers": ["jug", "cup"], "levels": [0.5, 0.9], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.5, 0.9]}),
+    ],
+    "exit": [
+        ({"k": "pour", "containers": ["jug", "cup"], "levels": [0.9, 0.3], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.9, 0.3]}),
+        ({"k": "cube", "towers": [7, 2]}, {"k": "compare", "a": 7, "b": 2}),
+    ],
+})
