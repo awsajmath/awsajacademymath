@@ -189,3 +189,96 @@ attach(L, {
 })
 big_boxes(L)
 finish(L)
+
+
+# ---------- QA qw1 (27 Nov): visual / concrete support cards, warm-up teacher notes, tools preloaded ----------
+from lessons import _gd as _lgd
+
+
+def _set(p, **upd):
+    kw = dict(getattr(p.get("guide"), "kw", None) or {})
+    assert kw, p.get("prompt") or p.get("q")
+    kw.update(upd); p["guide"] = gd(**kw)
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+KIND = {"apple": "apple", "ball": "ball", "cup": "cup", "car": "car", "teddy": "teddy"}   # scale tool pictures; other objects use the cup
+
+
+def lvl(obj, n):                       # level scale: mass is n cubes
+    k = KIND.get(obj, "cup")
+    return _S([f"Put a real {obj} (or a classroom object) in one pan of a balance scale.", "Add cubes to the other pan, 1 at a time. Count each one.",
+               f"Stop when the pans are level. Count the cubes: {n}.", f"Say: “The mass of the {obj} is {n} cubes.”"],
+              [f"Draw the scale with the {obj} on one side and {n} cubes on the other.", "Draw the beam flat: level means the same mass.", f"Number the cubes 1 to {n}."],
+              f"“Level means both sides have the same mass, so the {obj} is as heavy as {n} cubes.”", [SC([k], ["cube"] * n)])
+
+
+def tilt(obj, n):                      # the object side is down: not n cubes
+    k = KIND.get(obj, "cup")
+    return _S([f"Put the {obj} in one pan and {n} cubes in the other.", f"The {obj} side goes down: the {obj} is heavier.", "Add more cubes until the pans are level.",
+               f"The mass is more than {n} cubes."],
+              ["Draw the scale tipped: the heavy side is down.", "Draw an arrow: add more cubes to the up side."],
+              f"“A tilted scale shows heavier, not the mass. We need a level scale to count the mass.”", [SC([k], ["cube"] * n)])
+
+
+def draw(obj, n):
+    k = KIND.get(obj, "cup")
+    return _S([f"Put the {obj} in one pan.", f"Put {n} cubes in the other pan, counting 1 to {n}.", "Check: the pans are level."],
+              [f"Draw {n} cubes in the empty pan. Number them 1 to {n}."], f"“The mass is {n} cubes, so {n} cubes make the scale level.”", [SC([k], ["cube"] * n)])
+
+
+def heavier(a, na, b, nb):
+    big = a if na > nb else b
+    return _S([f"Measure the {a}: {na} cubes. Measure the {b}: {nb} cubes.", f"Build 2 cube towers: {na} and {nb}.", f"The taller tower is more cubes: the {big} is heavier."],
+              [f"Write the 2 masses: {a} {na} cubes, {b} {nb} cubes.", f"Ring the bigger number: {max(na, nb)}."],
+              f"“More cubes means more mass. {max(na, nb)} cubes is more than {min(na, nb)} cubes, so the {big} is heavier.”",
+              [SC([KIND.get(a, "cup")], [KIND.get(b, "ball")]), {"k": "compare", "a": na, "b": nb}])
+
+
+for p, s in zip(L["prereq"], [
+    _S(["Hold a book in one hand and a pencil in the other.", "Put them in the 2 pans of a balance scale.", "The book side goes down: the book is heavier."],
+       ["Draw the scale tipped to the book side. Draw an arrow down: heavier."], "“The heavier side goes down.”", [SC(["teddy"], ["cube"])]),
+    _S(["Put 2 cubes in each pan.", "Look: the pans are level.", "Take 1 cube off: the scale tips."], ["Draw the beam flat with 2 cubes on each side."],
+       "“Level means both sides have the same mass.”", [SC(["cube", "cube"], ["cube", "cube"])]),
+    _S(["Build a tower of 6 cubes.", "Touch each cube as you count: 1 to 6."], ["Draw the tower and number the cubes."], "“The last number tells how many cubes: 6.”",
+       [{"k": "counters", "n": 6, "rows": 3}]),
+]): _set(p, support=s, tools=s["tools"])
+for p, s in zip(L["ido"], [lvl("apple", 3), lvl("bottle", 9)]): _set(p, support=s)
+for p, s in zip(L["wedo"], [lvl("book", 6), tilt("apple", 2), draw("car", 5), heavier("pencil", 2, "book", 7)]): _set(p, support=s)
+four = _S(["Put a cup with 4 cubes on 3 scales.", "Look at each scale: level or tipped?", "Only a level scale shows the mass: A and C."],
+          ["Draw a tick under each level scale and a cross under the tipped one."], "“A tipped scale shows heavier, not the mass. Level scales A and C show 4 cubes.”",
+          [SC(["cup"], ["cube"] * 4), SC(["ball"], ["cube"] * 4)])
+ali = _S(["Balance a book with 7 cubes: level.", "Take away 2 cubes: 5 are left.", "Watch: the book side goes down."],
+         ["Draw the scale tipped to the book side. Cross out 2 cubes."], "“The book still has the mass of 7 cubes. 5 cubes are lighter, so the book side goes down.”",
+         [SC(["cup"], ["cube"] * 5)])
+for p, s in zip(L["youdo"], [lvl("bottle", 4), lvl("ball", 2), lvl("melon", 8), draw("pencil", 3), tilt("bag", 5), heavier("apple", 3, "can", 6), four, ali]):
+    _set(p, support=s)
+for p, s in zip(L["exit"], [lvl("can", 7), tilt("ball", 4)]): _set(p, support=s)
+
+L["warm4_guides"] = [
+    _lgd(intro="In this box we count the apples.", steps=["Touch each apple once.", "Count: 1 to 7.", "Write 7."], point="The last number we say is how many apples.",
+         ell="Frame: “There are ___ apples.”", tier2="Put a counter on each apple.", watch="Counting one twice. Response: “Touch each one once.”",
+         tools=[{"k": "objects", "kind": "apple", "n": 7}],
+         support=_S(["Put 7 counters in a line. Move each one as you count."], ["Draw a dot on each apple: 4 and 3."], "“The last number tells how many: 7.”",
+                    [{"k": "objects", "kind": "apple", "n": 7}, {"k": "tenframe", "count": 7}])),
+    _lgd(intro="In this box we count on to 19.", steps=["Read 16, 17, 18.", "Say the next number: 19.", "Write 19."], point="Counting on, each number is 1 more.",
+         ell="Frame: “After 18 comes ___.”", tier2="Count along a number track with a finger.", watch="Writing 20. Response: “Say each number. Touch each box.”",
+         tools=[{"k": "numbertrack", "from": 14, "to": 20, "marker": 18}],
+         support=_S(["Put 18 counters on 2 ten frames. Add 1 more: 19."], ["Number track 14 to 20: step 1 right from 18."], "“1 more than 18 is 19.”",
+                    [{"k": "numbertrack", "from": 14, "to": 20, "marker": 18}, {"k": "tenframe", "count": 18}])),
+    _lgd(intro="In this box we find the heavier one.", steps=["Look at the scale.", "The melon side is down.", "Circle the melon."], point="The heavier side of a balance goes down.",
+         ell="Frame: “The ___ is heavier.”", tier2="Hold a heavy and a light object, one in each hand.", watch="Circling the clip. Response: “Which side is down?”",
+         tools=[{"k": "scale", "mode": "balance", "left": ["apple"], "right": ["leaf"]}],
+         support=_S(["Hold a heavy thing in one hand and a paper clip in the other.", "Put them on a balance: the heavy side goes down."], ["Draw an arrow down on the heavy side."],
+                    "“Heavier things push their side down.”", [{"k": "scale", "mode": "balance", "left": ["apple"], "right": ["leaf"]}])),
+    _lgd(intro="In this box we add 3 and 4.", steps=["Count 3 dots.", "Count on 4: 4, 5, 6, 7.", "Write 7."], point="Adding puts the 2 parts together: 3 and 4 make 7.",
+         ell="Frame: “3 and 4 make ___.”", tier2="Use 3 red and 4 yellow counters.", watch="Writing 34 or 6. Response: “Count all the dots.”",
+         tools=[{"k": "tenframe", "count": 3, "count2": 4}],
+         support=_S(["Put 3 red and 4 yellow counters on a ten frame.", "Count them all: 7."], ["Draw the domino: 3 dots and 4 dots. Count on from 4: 5, 6, 7."],
+                    "“3 and 4 make 7. We can start with the bigger part and count on.”", [{"k": "tenframe", "count": 3, "count2": 4}, {"k": "dotcards", "n": 7, "parts": [3, 4]}])),
+]

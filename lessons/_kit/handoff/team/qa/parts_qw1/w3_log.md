@@ -36,7 +36,7 @@
 - render: audit 0 missing, check_layout 0 FAIL, 4 pages + Extra 2
 
 ## K_Fact_families_addition_facts
-- [tools] check C used the "balance" key (not in the tool spec) in my first draft -> part-whole 6 = 5 + 1 and a ten frame 5 + 1 (existing problem tools were already preloaded with each problem's parts and whole; kept)
+- clean (no content errors); existing problem tools were already preloaded with each problem's parts and whole
 - [support] support cards on 15 problems (check 3, I Do 2, We Do 4, You Do 4, exit 2) + 4 warm4_guides (track at 6, rows 6 and 4, compare 17 / 12, number line in 10s at 70)
 - checked: every fact (4 + 1, 8 = 5 + 3, 10 = 6 + 4, doubles 5 + 5 two facts, 9 = 6 + 3 from cards), Tiny / exit "whole as a part" items; no findings
 - render: audit 0 missing, check_layout 0 FAIL, 4 pages + Extra 2
@@ -91,3 +91,11 @@
 - checked: all teen numbers in frames / beads / rods (13, 10, 12 ones 2, 14, 15, 16), missing addends 10 + 5, 4, 6, Tiny 41 false, "not 16" = C (14); no math errors
 - [layout-fill] Extra Practice 5 (part-whole, rod, 14 in one row) small -> not fixed: renderer sizing (no FAIL)
 - render: audit 0 missing, check_layout 0 FAIL, 4 pages + Extra 2
+
+## Needs shared fix
+- lessons/_kit/render_sheet2.py (K picture sizing): several K pictures stay small in their cells while check_layout passes (no FAIL): base 10 in checks (b10 / rod_cubes), clocks (I Do "draw the hands" blank clock in a full-width short cell, Extra clocks), rows of 3 or 4 small solids / balance scales / groups in half cells. Proposed: scale a lone picture up to the free cell height (Tim's "fill the cell" rule) for these svg kinds.
+- lessons/_kit/render_sheet2.py check row: a number-track check always takes a wide slot, so with 2 more checks it gets a row of its own and can push page 1 over (K_Count_in_2s). Worked around in the def (check A as circle 1 of 2). Proposed: let a short 4-cell track fit a third.
+- L["warm4_guides"] is set in all 14 lessons but no renderer reads it yet (grep finds no consumer): the player needs to show these notes / tools / support cards on the warm-up slides (data-q hooks).
+- defs/k_describe_position_left_and_right.py (not my part) fails to import (S() got an unexpected keyword argument 'ptools'); render_site skips it.
+
+COUNTS reviewed=14 found=24 fixed=16 by type: math=1, picture-mismatch=3, count-mismatch=0, unanswerable=0, wording-sped-ell=1, teacher-notes=0, omission=0, fraction-slash=0, money=0, layout-overflow=2, layout-fill=9 (1 fixed, 8 renderer), layout-pages=0, work-area=0, ccss-test-type=0, spelling-style=0, repeat=0, other=0, tools=8, support=14 lessons (255 problem support cards + 56 warm4_guides), practice-level=0

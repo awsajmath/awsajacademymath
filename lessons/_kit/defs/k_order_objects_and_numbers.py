@@ -13,7 +13,9 @@ from defs._k_w09 import trk, tfn
 from defs._yb13 import sized
 
 NT = {"k": "numbertrack", "from": 0, "to": 10}
-CU = lambda *ns: {"k": "cube", "towers": list(ns)}
+COLS = ["red", "blue", "green", "yellow"]
+CU = lambda *ns: {"k": "unitmeasure", "mode": "height", "unit": "cubes", "units": True,          # cube towers of these heights (QA qw1: was "cube", which has no towers setup)
+                  "items": [{"name": f"{n} cubes", "len": n, "color": COLS[i]} for i, n in enumerate(ns)]}
 ORD = big("{B}, {B}, {B}")
 CARDS = lambda *ns: cards([str(n) for n in ns], w=100, h=90, fs=54, gap=28)
 
@@ -161,3 +163,93 @@ attach(L, {
         N("In this problem we find the smallest.", "4.", ["Circle 4."], "Read the question aloud.", "Read aloud.", "Circling 9. Note it.", reveals="Knows smallest."),
     ],
 })
+
+
+# ---------- QA qw1 (27 Nov): tools preloaded, visual / concrete support cards, warm-up teacher notes ----------
+from lessons import _gd as _lgd
+
+
+def _set(p, **upd):
+    kw = dict(getattr(p.get("guide"), "kw", None) or {})
+    assert kw, p.get("prompt") or p.get("q")
+    kw.update(upd); p["guide"] = gd(**kw)
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+NTM = lambda *ns: {"k": "numbertrack", "from": 0, "to": 10, "label": "Number track 0 to 10: " + ", ".join(map(str, ns))}
+OBJ = lambda gs: {"k": "objects", "items": [{"kind": k, "n": n, "color": c} for (k, n), c in zip(gs, ["yellow", "red", "blue"])]}
+
+
+def order(ns, up=True, what="numbers"):        # order 3 numbers
+    s = sorted(ns, reverse=not up)
+    lo, hi = min(ns), max(ns)
+    return _S([f"Build a cube tower for each number: {', '.join(map(str, ns))}.", "Stand the towers side by side on the table, bottoms lined up.",
+               f"Move the shortest ({lo}) to the {'left' if up else 'right'} and the tallest ({hi}) to the {'right' if up else 'left'}.", f"Put the last tower between. Read: {', '.join(map(str, s))}."],
+              [f"Find each number on a 0 to 10 number track and ring it.", f"Read the rings from {'left to right' if up else 'right to left'}: {', '.join(map(str, s))}."],
+              f"“{lo} is the smallest: fewest cubes. {hi} is the greatest: most cubes. Numbers further along the track are greater.”", [CU(*ns), NTM(*ns)])
+
+
+def groups(gs, most=True):                     # gs = [(kind, n, letter)]
+    pick_ = max(gs, key=lambda g: g[1]) if most else min(gs, key=lambda g: g[1])
+    return _S([f"Put a counter on each picture. Make a tower of counters for each group: {', '.join(str(g[1]) for g in gs)}.", "Stand the towers side by side.",
+               f"The {'tallest' if most else 'shortest'} tower is group {pick_[2]} ({pick_[1]})."],
+              ["Write the number under each group.", f"Ring the {'biggest' if most else 'smallest'} number: {pick_[1]}."],
+              f"“Count each group: the {'greatest' if most else 'smallest'} group has the {'most' if most else 'fewest'}, not the biggest pictures.”",
+              [OBJ([(g[0], g[1]) for g in gs]), CU(*[g[1] for g in gs])])
+
+
+for p, s in zip(L["prereq"], [
+    _S(["Build towers of 4 and 6 cubes. Stand them side by side.", "The taller tower has more: 6."], ["Number track 0 to 10: 6 is after 4."], "“6 comes after 4 when we count, so 6 is greater.”",
+       [CU(4, 6), {"k": "compare", "a": 4, "b": 6}]),
+    _S(["Build towers of 5 and 3 cubes, bottoms lined up.", "Run a finger across the tops: 3 is lower."], ["Draw both towers on squared paper and count the squares."],
+       "“The tower with fewer cubes is shorter: 3 cubes.”", [CU(5, 3)]),
+    _S(["Put a counter on each apple, then count the counters in a line: 7."], ["Draw a dot on each apple as you count."], "“The last number tells how many: 7.”",
+       [{"k": "objects", "kind": "apple", "n": 7}]),
+]): _set(p, support=s, tools=s["tools"])
+_set(L["ido"][0], support=groups([("star", 2, "A"), ("apple", 5, "B"), ("ball", 3, "C")]), tools=[OBJ([("star", 2), ("apple", 5), ("ball", 3)]), CU(2, 5, 3)])
+_set(L["ido"][1], support=order([5, 9, 3], up=False))
+_set(L["wedo"][0], support=groups([("apple", 4, "A"), ("star", 1, "B"), ("ball", 6, "C")], most=False), tools=[OBJ([("apple", 4), ("star", 1), ("ball", 6)]), CU(4, 1, 6)])
+_set(L["wedo"][1], support=order([6, 3, 9]))
+t = order([9, 4, 1]); t["say"] = "“Smallest to greatest starts with the fewest cubes: 1. Tiny started with 9, the greatest, so Tiny is not right.”"
+_set(L["wedo"][2], support=t)
+y = [order([2, 7, 4]),
+     _S(["Build towers of 8, 3 and 5 cubes. The tallest is 8."], ["Ring 8, 3 and 5 on a number track. 8 is the furthest along."], "“8 comes last when we count, so 8 is the greatest.”",
+        [CU(8, 3, 5), NTM(8, 3, 5)]),
+     groups([("ball", 3, "A"), ("apple", 2, "B"), ("star", 6, "C")]),
+     order([1, 9, 4]), order([0, 6, 5], up=False),
+     _S(["Build towers of 2 and 8. Try towers of 1, 5, 7 and 9 between them.", "Taller than 2 and shorter than 8 fits: 5 and 7."],
+        ["Number track 0 to 10: cover the numbers before 2 and after 8. Which cards are still showing? 5 and 7."], "“Between 2 and 8 means greater than 2 and smaller than 8.”",
+        [CU(2, 5, 7, 8), NTM(1, 2, 5, 7, 8, 9)]),
+     _S(["Build towers of 3 and 6 cubes.", "Build a tower taller than 3 and shorter than 6: 4 or 5 cubes."], ["Draw your train between the 3 train and the 6 train."],
+        "“Between 3 and 6 means more than 3 cubes and fewer than 6: 4 or 5.”", [CU(3, 4, 6)])]
+for i, s in enumerate(y): _set(L["youdo"][i], support=s, tools=s["tools"])
+_set(L["exit"][0], support=order([5, 2, 8]), tools=[CU(5, 2, 8)])
+e = _S(["Build towers of 7, 4 and 9 cubes. The shortest is 4."], ["Ring 7, 4 and 9 on a number track. 4 comes first."], "“4 comes first when we count, so 4 is the smallest.”",
+       [CU(7, 4, 9), NTM(7, 4, 9)])
+_set(L["exit"][1], support=e, tools=[CU(7, 4, 9)])
+
+L["warm4_guides"] = [
+    _lgd(intro="In this box we count the stars.", steps=["Touch each star once.", "Count: 1 to 6.", "Write 6."], point="The last number we say is how many stars.",
+         ell="Frame: “There are ___ stars.”", tier2="Put a counter on each star.", watch="Counting one twice. Response: “Touch each one once.”",
+         tools=[{"k": "objects", "kind": "star", "n": 6}],
+         support=_S(["Put 6 counters in a line. Move each one as you count."], ["Draw a dot on each star: 3 and 3."], "“The last number tells how many: 6.”",
+                    [{"k": "objects", "kind": "star", "n": 6}, {"k": "dotcards", "n": 6}])),
+    _lgd(intro="In this box we find the greater number.", steps=["Build 4 and 7 with cubes.", "The taller tower is greater.", "Circle 7."], point="7 comes after 4 when we count, so 7 is greater.",
+         ell="Frame: “7 is greater than 4.”", tier2="Build 2 cube towers side by side.", watch="Circling 4. Response: “Which tower has more?”", tools=[{"k": "compare", "a": 4, "b": 7}],
+         support=_S(["Build towers of 4 and 7 cubes.", "Stand them side by side: 7 is taller."], ["Ring 4 and 7 on a number track: 7 is further along."], "“7 has 3 more than 4, so 7 is greater.”",
+                    [{"k": "compare", "a": 4, "b": 7}, CU(4, 7)])),
+    _lgd(intro="In this box we count on.", steps=["Read 7, 8, 9.", "Say the next number: 10.", "Write 10."], point="Counting on, each number is 1 more: after 9 comes 10.",
+         ell="Frame: “After 9 comes ___.”", tier2="Count along a number track with a finger.", watch="Writing 1 or 0. Response: “9, then 10.”",
+         tools=[{"k": "numbertrack", "from": 5, "to": 10, "marker": 9}],
+         support=_S(["Put 9 counters on a ten frame. Add 1: the frame is full, 10."], ["Number track 5 to 10: step 1 right from 9."], "“1 more than 9 fills the ten frame: 10.”",
+                    [{"k": "tenframe", "count": 9}, {"k": "numbertrack", "from": 5, "to": 10, "marker": 9}])),
+    _lgd(intro="In this box we count the counters in a ten frame.", steps=["The top row is full: 5.", "Count on the bottom row: 6, 7, 8.", "Write 8."], point="A full row is 5, so we count on from 5.",
+         ell="Frame: “There are ___ counters.”", tier2="Touch each counter.", watch="Counting the empty boxes. Response: “Count only the counters.”", tools=[{"k": "tenframe", "count": 8}],
+         support=_S(["Put 8 counters on a ten frame: 5 on top, 3 below."], ["Count the empty boxes: 2. 10 take away 2 is 8."], "“5 and 3 more is 8. 2 empty boxes, so 2 less than 10.”",
+                    [{"k": "tenframe", "count": 8}])),
+]
