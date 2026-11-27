@@ -371,8 +371,14 @@ def _gd(**k):
     """One problem's teacher note. intro: one sentence that introduces the problem. steps: a list of short steps (or one
     string). tools: the digital tools for this problem, each a dict {"k": tool key, ...its setup}, so the tool opens already
     loaded with this problem's numbers (lessons/README.md "Teacher notes and tools").
+    best: the problem's 2-3 BEST tools, ranked best first, same dicts as tools (planned tool keys allowed: they show as
+    "coming soon"); every key must be in tools_catalog.py (unknown key = ValueError). Shown as the "Best tools" row at
+    the top of the guide. Without best the player uses the first 3 tools. Brief: handoff/team/BESTTOOLS.md.
     support: the "Visual / concrete support" card, opened only if needed: a dict with concrete (hands-on way), visual
-    (picture way), say (teacher words), ideas, tools (pre-loaded like tools). Each value a string or list of steps."""
+    (picture way), say (teacher words), ideas, tools (pre-loaded like tools). Each value a string or list of steps.
+    concrete_tool / visual_tool (in support): the tool that matches the concrete way and the visual way (one setup or a
+    list of up to 2; planned keys allowed), shown right under that part of the card. Or add them later with
+    set_support_tools(L, ...)."""
     import json as _j, html as _h
     order = [('intro', 'Introduce'), ('point', 'Teaching point'), ('steps', 'How to do it'), ('say', 'Teacher words'), ('student', 'Students say'),
              ('tell', 'Tell students'), ('ell', 'ELL access'), ('tier2', 'Tier 2 access'), ('watch', 'Watch for'),
@@ -386,6 +392,17 @@ def _gd(**k):
         return f'<p>{v}</p>'
     tools = k.get('tools')
     top = f'<div class="gtools" data-tools="{_h.escape(_j.dumps(tools))}"></div>' if tools else ''
+    # best: the problem's 2-3 best tools, ranked best first (same dicts as tools; planned keys allowed; keys checked
+    # against tools_catalog.py). The player shows them as the "Best tools" row at the TOP of the guide
+    # (handoff/team/BESTTOOLS.md). The div goes LAST in the note so defs that read a note's leading gtools div still work.
+    # No best: nothing is written; the player and the audit fall back to the note's first 3 tools.
+    import tools_catalog as _tc
+    best, tail = k.get('best'), ''
+    if best is not None:
+        best = _tc.validate_best(best)
+        bm = {t['k']: _tc.meta(t['k']) for t in best if _tc.is_planned(t['k'])}
+        tail = (f'<div class="gbest" data-src="best" data-best="{_h.escape(_j.dumps(best))}"'
+                + (f' data-meta="{_h.escape(_j.dumps(bm))}"' if bm else '') + '></div>')
     sup = k.get('support')                        # Visual / concrete support card (opened only if needed)
     card = ''
     if sup:
@@ -393,9 +410,95 @@ def _gd(**k):
         parts = [('concrete', 'Concrete (hands-on)'), ('visual', 'Visual'), ('say', 'Teacher words'), ('ideas', 'More ideas')]
         stools = sup.get('tools')
         st = f'<div class="gtools" data-tools="{_h.escape(_j.dumps(stools))}"></div>' if stools else ''
-        inner = ''.join(f'<h5>{t}</h5>{body2(sup[x])}' for x, t in parts if sup.get(x))
+        # concrete_tool / visual_tool: the tool that matches the hands-on way and the picture way (a virtual twin of
+        # the materials, pre-loaded; planned keys show as "coming soon"), right under that part of the card
+        inner = ''.join(f'<h5>{t}</h5>{body2(sup[x])}' + (support_tool_div(x, sup[x + "_tool"]) if sup.get(x + '_tool') else '')
+                        for x, t in parts if sup.get(x))
         card = f'<details class="gsupport"><summary>Visual / concrete support</summary>{st}{inner}</details>'
-    return top + ''.join(f'<h4>{t}</h4>{body(x)}' for x, t in order if k.get(x)) + card
+    return top + ''.join(f'<h4>{t}</h4>{body(x)}' for x, t in order if k.get(x)) + card + tail
+
+
+def set_best(L, best):
+    """Give each problem its best tools AFTER the def has built (and maybe trimmed or post-processed) its notes; the same
+    as _gd(best=...) on each note. best = {"warm": [4 lists, one per warm-up box], "prereq": [...], "ido": [...],
+    "wedo": [...], "youdo": [...], "exit": [...]}: one list (ranked tool setups) per problem in the def's FINAL order;
+    None leaves that problem as it is. A best row already in a note is replaced. Call it last in the def."""
+    import re as _re
+    def put(g, b, where):
+        div = _gd(best=b)                                  # validates the keys (tools_catalog.py)
+        g0 = g or ''
+        ng = _re.sub(r'<div class="gbest"[^>]*></div>', '', str(g0)) + div
+        if hasattr(g0, 'kw'):                             # notes that remember their fields (defs/_yb18.G)
+            n2 = type(g0)(ng); n2.kw = dict(g0.kw, best=b); return n2
+        return ng
+    for sec, lists in best.items():
+        if sec == 'warm':
+            W = L.get('warm4') or []
+            wg = list(L.get('warm4_guides') or [])
+            assert len(lists) == len(W), (L['id'], 'warm', len(lists), len(W))
+            wg += [''] * (len(W) - len(wg))
+            for i, b in enumerate(lists):
+                if b is None: continue
+                if isinstance(W[i], dict) and W[i].get('guide'):         # a box's own guide wins (render_site.py)
+                    W[i]['guide'] = put(W[i]['guide'], b, f'warm[{i}]')
+                    if wg[i]: wg[i] = W[i]['guide']
+                else: wg[i] = put(wg[i] or L.get('warm_guide', ''), b, f'warm[{i}]')
+            L['warm4_guides'] = wg
+            continue
+        items = L[sec]
+        assert len(lists) == len(items), (L['id'], sec, len(lists), len(items))
+        for i, (p, b) in enumerate(zip(items, lists)):
+            if b is not None: p['guide'] = put(p.get('guide', ''), b, f'{sec}[{i}]')
+    return L
+
+
+def support_tool_div(role, tools):
+    """The support card's tool row for role "concrete" or "visual": one setup or a list of up to 2 (checked against
+    tools_catalog.py). Planned tools carry their name and purpose for the player's "coming soon" chip."""
+    import json as _j, html as _h, tools_catalog as _tc
+    tl = _tc.validate_tools(tools, f'support {role}_tool')
+    bm = {t['k']: _tc.meta(t['k']) for t in tl if _tc.is_planned(t['k'])}
+    return (f'<div class="gstool" data-role="{role}" data-best="{_h.escape(_j.dumps(tl))}"'
+            + (f' data-meta="{_h.escape(_j.dumps(bm))}"' if bm else '') + '></div>')
+
+
+def set_support_tools(L, tools):
+    """Give each problem's Visual / concrete support card its matching tools AFTER the def has built its notes (the same
+    as _gd(support=dict(concrete_tool=..., visual_tool=...))). tools = {"warm": [...], "prereq": [...], ...}: per
+    problem in the def's final order a pair (concrete_tool, visual_tool), each one setup, a list of up to 2, or None
+    (keep). The row goes right after that part's steps in the card; a row already there is replaced. Notes with no
+    support card are left alone (assert: give the problem a card first). Call it last in the def (after set_best is fine)."""
+    import re as _re
+    heads = {'concrete': 'Concrete (hands-on)', 'visual': 'Visual'}
+    def put(g, pair, where):
+        g0 = g or ''; s = str(g0)
+        assert '<details class="gsupport">' in s, f'{L["id"]} {where}: no Visual / concrete support card in this note'
+        for role, tl in zip(('concrete', 'visual'), pair):
+            if tl is None: continue
+            s = _re.sub(r'<div class="gstool" data-role="' + role + r'"[^>]*></div>', '', s)
+            m = _re.search(r'<h5>' + _re.escape(heads[role]) + r'</h5>(<ol>.*?</ol>|<p>.*?</p>)', s, _re.S)
+            assert m, f'{L["id"]} {where}: the support card has no {heads[role]} part for {role}_tool'
+            s = s[:m.end()] + support_tool_div(role, tl) + s[m.end():]
+        if hasattr(g0, 'kw'):                             # notes that remember their fields (defs/_yb18.G)
+            n2 = type(g0)(s); n2.kw = dict(g0.kw); return n2
+        return s
+    for sec, lists in tools.items():
+        if sec == 'warm':
+            W = L.get('warm4') or []; wg = list(L.get('warm4_guides') or []); wg += [''] * (len(W) - len(wg))
+            assert len(lists) == len(W), (L['id'], 'warm', len(lists), len(W))
+            for i, pair in enumerate(lists):
+                if pair is None: continue
+                if isinstance(W[i], dict) and W[i].get('guide'):
+                    W[i]['guide'] = put(W[i]['guide'], pair, f'warm[{i}]')
+                    if wg[i]: wg[i] = W[i]['guide']
+                else: wg[i] = put(wg[i], pair, f'warm[{i}]')
+            L['warm4_guides'] = wg
+            continue
+        items = L[sec]
+        assert len(lists) == len(items), (L['id'], sec, len(lists), len(items))
+        for i, (p, pair) in enumerate(zip(items, lists)):
+            if pair is not None: p['guide'] = put(p.get('guide', ''), pair, f'{sec}[{i}]')
+    return L
 
 G1["guide_url"] = "https://drive.google.com/file/d/1jux8bvrBt2vrl4-GgAJuokyju-T1PfZC/view"
 G1["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read each ★ question aloud for students who need it. Let them point to the answer before writing.")

@@ -281,3 +281,76 @@ L["warm4_guides"] = [
 
 from defs._yb20 import no_slash  # noqa: E402
 no_slash(L)
+
+# ---------- best tools (27 Nov, pilot; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The number line in this problem's own denominator first (the lesson's model), then the fraction bar (the same whole
+# as a bar: the paper-strip link), then the fraction wall (planned) or a non-example tool. Called after no_slash so the
+# fraction strings in the setups stay as they are.
+from lessons import set_best  # noqa: E402
+NLB = lambda d, **k: dict({"k": "numberline", "from": 0, "to": 1, "den": d, "labels": "ends"}, **k)
+FBL = lambda d, s=0: {"k": "fractionbar", "den": d, "shaded": s, "labelParts": True}
+WALL = lambda d, s=None: dict({"k": "fractionstrips", "dens": [1, d]}, **({"shade": {str(d): s}} if s else {}))
+AT = lambda n, d: {"at": f"{n}/{d}", "show": "?"}
+RULER = lambda n: {"k": "ruler", "unit": "cm", "length": n, "start": 0, "end": n, "object": "ribbon"}
+set_best(L, {
+    "warm": [
+        [{"k": "bundles", "tens": 6, "ones": 0}, {"k": "multchart", "col": 6, "hit": [10, 6]}, {"k": "countingstick", "step": 10}],
+        [{"k": "base10", "a": 47, "b": 47, "op": "+"}, {"k": "column", "op": "+", "a": 47, "b": 47},
+         {"k": "numberline", "from": 40, "to": 100, "step": 10, "labels": "all", "open": True, "jumps": [[47, 87, "+40"], [87, 94, "+7"]]}],
+        [{"k": "clock", "time": "9:20"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [20]}],
+        [{"k": "numberline", "from": 380, "to": 400, "step": 1, "labels": [380, 385, 390, 395, 400], "marks": [389, 398]},
+         {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 398}, {"k": "compare", "a": 389, "b": 398}],
+    ],
+    "prereq": [
+        [FBL(5), {"k": "partition", "shape": "rectangle", "parts": 5}, WALL(5)],
+        [{"k": "fractionbar", "den": 3, "shaded": 1, "labelParts": True}, {"k": "fractioncircles", "den": 3, "shaded": 1}, WALL(3, 1)],
+        [{"k": "partition", "shape": "rectangle", "parts": 3, "unequal": True}, FBL(3)],
+    ],
+    "ido": [
+        [NLB(4), FBL(4), WALL(4)],
+        [NLB(5), FBL(5), WALL(5)],
+        [NLB(4, marks=[AT(3, 4)], jumps=[[0, "1/4", "1/4"], ["1/4", "1/2", "1/4"], ["1/2", "3/4", "1/4"]]), {"k": "fractionbar", "den": 4, "shaded": 3}, WALL(4, 3)],
+    ],
+    "wedo": [
+        [NLB(3), FBL(3), WALL(3)],
+        [NLB(4), FBL(4), RULER(12)],
+        [NLB(5), {"k": "partition", "shape": "rectangle", "parts": 5, "unequal": True}, FBL(5)],
+        [NLB(5, marks=[AT(2, 5)]), {"k": "fractionbar", "den": 5, "shaded": 2}, WALL(5, 2)],
+    ],
+    "youdo": [
+        [NLB(6), FBL(6), WALL(6)],
+        [NLB(8), FBL(8), {"k": "fractionstrips", "dens": [1, 2, 4, 8]}],
+        [NLB(5, marks=[AT(3, 5)]), {"k": "fractionbar", "den": 5, "shaded": 3}, WALL(5, 3)],
+        [NLB(3), FBL(3), RULER(12)],
+        [NLB(8), NLB(10), FBL(8)],
+        [NLB(5, marks=[AT(1, 5)]), {"k": "fractionbar", "den": 5, "shaded": 1}, WALL(5, 1)],
+        [NLB(6, marks=[AT(5, 6)]), {"k": "fractionbar", "den": 6, "shaded": 5}, WALL(6, 5)],
+        [{"k": "fractionlines", "dens": [4, 5]}, NLB(4), NLB(5)],
+    ],
+    "exit": [
+        [NLB(7), FBL(7)],
+        [NLB(5), FBL(5), RULER(10)],
+    ],
+})
+
+# the Visual / concrete support card's own tools (Tim, 27 Nov): (concrete_tool, visual_tool) per problem. Concrete =
+# the virtual twin of the hands-on way (a folded paper strip: planned paperfold; ten rods; base-ten blocks), visual =
+# the picture way (the number line or bar the card asks students to draw).
+from lessons import set_support_tools  # noqa: E402
+PF = lambda d, s=0, **k: dict({"k": "paperfold", "shape": "strip", "parts": d, "line": True}, **({"shade": s} if s else {}), **k)
+UNEQ = lambda d: {"k": "partition", "shape": "rectangle", "parts": d, "unequal": True}
+set_support_tools(L, {
+    "warm": [
+        ({"k": "rod", "n": 6}, {"k": "bundles", "tens": 6, "ones": 0}),
+        ({"k": "base10", "a": 47, "b": 47, "op": "+"}, {"k": "numberline", "from": 40, "to": 100, "step": 10, "labels": "all", "open": True, "jumps": [[47, 87, "+40"], [87, 94, "+7"]]}),
+        ({"k": "clock", "time": "9:20"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [20]}),
+        ({"k": "base10", "a": 389, "b": 398, "op": "show"}, [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 389}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 398}]),
+    ],
+    "prereq": [(PF(5, line=False), FBL(5)), (PF(3, 1, line=False), {"k": "fractionbar", "den": 3, "shaded": 1}), (UNEQ(3), FBL(3))],
+    "ido": [(PF(4), NLB(4)), (PF(5), NLB(5)), (PF(4, 3), NLB(4, marks=[AT(3, 4)], jumps=[[0, "1/4", "1/4"], ["1/4", "1/2", "1/4"], ["1/2", "3/4", "1/4"]]))],
+    "wedo": [(PF(3), NLB(3)), (PF(4, folds=["half", "half"]), NLB(4)), (UNEQ(5), NLB(5)), (PF(5, 2), NLB(5, marks=[AT(2, 5)]))],
+    "youdo": [(PF(6), NLB(6)), (PF(8, folds=["half", "half", "half"]), NLB(8)), (PF(5, 3), NLB(5, marks=[AT(3, 5)])), (PF(3), NLB(3)),
+              ([PF(8), PF(10)], [NLB(8), NLB(10)]), (PF(5), NLB(5, marks=[AT(1, 5)])), (PF(6, 5), NLB(6, marks=[AT(5, 6)])),
+              ([PF(4), PF(5)], {"k": "fractionlines", "dens": [4, 5]})],
+    "exit": [(PF(7), NLB(7)), (PF(5), NLB(5))],
+})

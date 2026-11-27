@@ -141,6 +141,11 @@ interactive tool because it already has it".
 - **Tools** buttons open each tool already set up with the problem's own numbers (`_gd(tools=[{"k": key, ...}])`; the fields
   for each tool are in `_kit/TOOLS_SPEC.md`). The teacher sets nothing; a tool's own controls are there only for free use.
   1 to 3 tools per problem, the one that models the lesson's method first. A key that is not built yet shows as "Coming soon".
+- **Best tools** (Tim, 27 Nov): `_gd(best=[...])` (or `lessons.set_best(L, ...)`) ranks each problem's 2-3 best tools
+  (planned tools allowed); they show first in the guide as "★ Best tools". The Visual / concrete support card gets a
+  matching tool for each way: `support=dict(concrete_tool=..., visual_tool=...)` (or `lessons.set_support_tools`).
+  Keys are checked against `_kit/tools_catalog.py` (all built and planned tools; `_kit/handoff/team/TOOLS_CATALOG.md`).
+  Brief and rules: `_kit/handoff/team/BESTTOOLS.md`; coverage and build priority: `_kit/best_tools_report.py`.
 - New tools live in `player/tools.js` and `player/tools.css`; the existing ones in `player/player.js`. Build order: most lessons
   served first (the catalogue with counts is in `_kit/TOOLS_CATALOGUE.md`).
 

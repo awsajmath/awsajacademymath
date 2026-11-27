@@ -209,11 +209,12 @@
         const b = document.createElement('b'); b.className = 'dsl'; b.textContent = k === 'stu' ? 'For the class' : t; row.appendChild(b); out.appendChild(row); return;
       }
       if (n.nodeType === 1 && n.classList.contains('gtools')) { n.dataset.k = 'tools'; out.appendChild(n); row = null; return; }
+      if (n.nodeType === 1 && n.classList.contains('gbest')) { n.dataset.k = 'best'; out.appendChild(n); row = null; return; }   // best tools: first
       if (n.nodeType === 3 && !n.textContent.trim()) return;
       if (!row) { row = document.createElement('div'); row.className = 'dsr'; row.dataset.k = /^\s*(“|")?\s*in this (lesson|problem)\b/i.test(n.textContent || '') ? 'stu' : 'oth'; row.classList.add('k-' + row.dataset.k); out.appendChild(row); }
       row.appendChild(n);
     });
-    const rank = el => el.dataset.k === 'tools' ? 99 : KORDER.indexOf(el.dataset.k || 'oth');
+    const rank = el => el.dataset.k === 'best' ? -1 : el.dataset.k === 'tools' ? 99 : KORDER.indexOf(el.dataset.k || 'oth');
     [...out.children].map((el, i) => [el, i]).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).forEach(x => out.appendChild(x[0]));
     out.innerHTML = out.innerHTML.replace(/“([^”<]{2,300})”/g, '<b class="kw">“$1”</b>');
     return { title, el: out };
@@ -229,6 +230,8 @@
         g.appendChild(b);
       });
     });
+    const AP = window.AwsajPlayer || {};                       // the problem's best tools row (player.js bestFill)
+    if (AP.bestFill) box.querySelectorAll('.gbest, .gstool').forEach(el => AP.bestFill(el));
   }
   let dimEls = [], stripEl = null, stripKey = '';
   function clearDim() { dimEls.forEach(d => d.remove()); dimEls = []; }

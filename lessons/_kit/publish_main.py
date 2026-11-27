@@ -219,6 +219,17 @@ def fractions(c):
     return out
 
 
+def warnings(c):
+    """WARNINGS only (not part of the gate yet, so they never fail a lesson or change the cache): problems with fewer
+    than 2 chosen best tools (_gd(best=...)) and support cards without a concrete_tool / visual_tool
+    (handoff/team/BESTTOOLS.md). Returns ['best tools: 12 of 23 problems ...', ...] or []."""
+    import tools_catalog as TC
+    n = len(TC.problems(c['L'])); b = TC.audit_best(c['L']); s = TC.audit_support(c['L']); out = []
+    if b: out.append(f'best tools: {len(b)} of {n} problems have fewer than 2 ({"; ".join(b[:2])}{" ..." if len(b) > 2 else ""})')
+    if s: out.append(f'support tools: {len(s)} cards miss a concrete or visual tool')
+    return out
+
+
 def check(c):
     reasons = []
     a = audit(c['L'])
@@ -514,6 +525,9 @@ def main(argv):
             r = [f'error: {type(e).__name__}: {e} (re-run once the folder is rebuilt)']
         print(f"  {'PASS' if not r else 'FAIL'} {c['id']} [{['W11', 'W12-14', 'W07-10', 'rest'][c['rank']]}] "
               f"({time.time() - t1:.0f}s){'  ' + ' | '.join(r) if r else ''}", flush=True)
+        try: wn = warnings(c)
+        except Exception as e: wn = [f'could not check: {e}']
+        if wn: print(f"  WARN {c['id']}: " + ' | '.join(wn), flush=True)
         with lock:
             cache[c['id']] = {'hash': c['hash'], 'pass': not r, 'reasons': r, 'checked': time.strftime('%Y-%m-%d %H:%M')}
             tmp = cache_path + '.tmp'; json.dump(cache, open(tmp, 'w'), indent=1, ensure_ascii=False); os.replace(tmp, cache_path)
@@ -559,6 +573,10 @@ def main(argv):
     by, counts = counts_of(ok)
     print(f'\npublished: {len(ok)} ({counts}){" [dry run]" if dry else ""}  ({(time.time() - t0) / 60:.0f} min)')
     print(f'failed: {len(failed)}')
+    try: nw = sum(1 for c in cands if warnings(c))
+    except Exception: nw = '?'
+    print(f'warnings (best tools / support tools, not a failure yet): {nw} of {len(cands)} lessons; '
+          f'details: python3 best_tools_report.py --missing')
     for i, r in failed: print(f'  {i}: {r}')
     if commits: print('main commits:', ' '.join(commits))
     return 0
