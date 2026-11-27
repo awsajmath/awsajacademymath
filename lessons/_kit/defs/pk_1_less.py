@@ -333,3 +333,53 @@ L["warm4_guides"] = [
 ]
 
 L["student_intro"] = "In this lesson we will find 1 less. 1 less is the number just before."
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_T5 = lambda m, **k: b.NT(1, 5, marker=m, **k)
+_LESS = lambda n, item="bun": b.SM("plate", item, n, 1, "leave", show="pictures")
+set_best(L, {
+    "warm": [
+        [b.FG(4), b.DC(4, "line"), b.CM(4, "teddy", "line")],
+        [b.JUG(0.8, 0), b.POUR(["bucket", "bucket"], [0.8, 0], ask="empty")],
+        [b.POS("ball"), b.PS("table", [["ball", "under", "table"]], ask="under")],
+        [b.OBI(("teddy", 2), ("ball", 1)), b.SORT(["ball", "teddy", "duck"], ["the same as teddy", "not the same"], answers=["not the same", "the same as teddy", "not the same"])],
+    ],
+    "prereq": [
+        [b.NT(5, 1, marker=5, hide=[2]), b.FG(5), b.NC(1, 5, hide=[2])],
+        [b.ML(5, 4, "bun", "bun"), b.CMP(5, 4), b.CT(5, 4)],
+    ],
+    "ido": [
+        [_LESS(5), b.FV(5), _T5(5, hide=[4])],
+        [_LESS(4), b.FV(4), _T5(4, hide=[3])],
+    ],
+    "wedo": [
+        [b.FV(3), _LESS(3), b.FG(3)],
+        [b.NT(5, 1, marker=3, hide=[2]), b.FG(5), b.NC(1, 5, hide=[2])],
+        [b.OB("cube", 4, "blue"), b.FV(4), _T5(4, hide=[3])],
+        [b.FV(1), _LESS(1), b.FG(1)],
+    ],
+    "youdo": [
+        [b.OB("ball", 3, "red"), b.FV(3), b.FG(3)],
+        [b.CM(3, "car", "line"), b.OB("car", 4), _T5(4, hide=[3])],
+        [b.FV(5), b.FV(3), _T5(5)],
+        [b.DC(3, "line"), b.FV(3), b.FG(3)],
+    ],
+    "exit": [
+        [b.FG(5), _T5(3, hide=[2]), b.FV(5)],
+    ],
+})
+set_support_tools(L, {
+    "warm": [(b.FG(4), b.DC(4, "line")), (b.POUR(["cup", "cup"], [0.8, 0], ask="empty"), b.JUG(0.8, 0)),
+             (b.PS("table", [["ball", "on", "table"], ["ball", "under", "table"]], ask="under"), b.POS("ball")),
+             (b.OBI(("teddy", 2), ("ball", 1)), b.OBI(("teddy", 2), ("ball", 1)))],
+    "prereq": [(b.FG(5), b.NT(5, 1, marker=3, hide=[2])), (b.ML(5, 4, "counter", "counter"), b.ML(5, 4, "bun", "bun"))],
+    "ido": [(b.FV(5), _T5(5)), (b.FV(4), _T5(4))],
+    "wedo": [(b.SM("plate", "bun", 3, 1, "leave"), _T5(3)), (b.NT(5, 1, marker=3, hide=[2]), _T5(3, hide=[2])),
+             (b.OB("cube", 4, "blue"), b.FV(4)), (b.FV(1), b.FG(1))],
+    "youdo": [(b.CN(3, color="red"), b.FV(3)), (b.OB("car", 4), _T5(4)), ([b.FV(5), b.FV(3)], _T5(5)), (b.CN(3, color="red"), b.FG(3))],
+    "exit": [(b.FG(5), _T5(5))],
+})

@@ -1,7 +1,7 @@
 # Tool catalogue (generated: do not edit by hand)
 
 Source: `lessons/_kit/tools_catalog.py` (edit there, then `cd lessons/_kit && python3 tools_catalog.py`).
-**71 tools the player opens today** (58 distinct, 13 variants/aliases) and **31 planned tools** to build.
+**71 tools the player opens today** (58 distinct, 13 variants/aliases) and **36 planned tools** to build.
 Each problem names its 2-3 best tools with `_gd(best=[...])` (brief: `BESTTOOLS.md`). Setup keys: full contract in `lessons/_kit/TOOLS_SPEC.md` and `lessons/README.md` "Tool setup keys". Any number may be `"?"` (tap to show).
 
 ## Planned tools (build priority)
@@ -33,12 +33,17 @@ Each problem names its 2-3 best tools with `_gd(best=[...])` (brief: `BESTTOOLS.
 | 23 | `matchline` | Match and compare (one-to-one lines) | ~200 | PK-K | Two rows of objects; drag lines (or tap pairs) to match one to one and see which group has more, fewer or the same. | compare, cubes, unitmeasure |
 | 24 | `venn` | Venn and Carroll diagrams | ~150 | 1-5 | Sort numbers or shapes into overlapping circles (Venn) or a 2 × 2 grid (Carroll) by two rules. | sorter |
 | 25 | `numeralwrite` | Write the number (formation) | ~150 | PK-K | Animated stroke order for 0-20 with a start dot and arrows; students trace with finger or pen, then write it free. | numcards, tenframe |
-| 26 | `nets` | Nets (fold and unfold) | ~130 | 1-5 | Fold a net into a 3D shape and unfold it again; test which nets make a cube. | shapes3d (show net) |
-| 27 | `expression` | Order of operations stepper | ~110 | 4-5 | Step through an expression with parentheses one operation at a time, underlining what is done next. | barmodel, array |
-| 28 | `symmetry` | Mirror and symmetry | ~90 | 1-5 | Draw or complete a shape across a mirror line; find lines of symmetry by folding. | shapes2d (show symmetry) |
-| 29 | `linegraph` | Line graph | ~60 | 4-5 | Plot points of change over time and join them; read between points. | barchart, coordgrid |
-| 30 | `thermometer` | Thermometer | ~50 | 1-5 | A vertical number line thermometer (°C) with intervals, negatives, and temperature change. | numberline, scale (dial) |
-| 31 | `percentgrid` | Percent grid | ~50 | 5 | A 100 grid read as percent, fraction and decimal at once. | decimalgrid |
+| 26 | `sharemat` | Share fairly (one for you, one for me) | ~150 | PK-1 | Share objects onto 2 (or 3, 4) plates one at a time: are the shares equal, or is 1 left over? Even and odd, doubles, halving. | equalgroups, objects, tenframe, counters |
+| 27 | `nets` | Nets (fold and unfold) | ~130 | 1-5 | Fold a net into a 3D shape and unfold it again; test which nets make a cube. | shapes3d (show net) |
+| 28 | `pour` | Pour and compare (capacity) | ~120 | PK-1 | Fill one container, pour it into another: does it overflow, fit exactly or leave space? Holds more, holds less, full, half full, empty. | jug (scale false, jugs), volume (capacity) |
+| 29 | `placescene` | Position scene (where is it?) | ~120 | PK-1 | A picture scene (bedroom, park, classroom, farm) with toys to drag on, under, next to, between, behind, in front of, inside; the position sentence is read. | position, gridmap (items) |
+| 30 | `expression` | Order of operations stepper | ~110 | 4-5 | Step through an expression with parentheses one operation at a time, underlining what is done next. | barmodel, array |
+| 31 | `shapehunt` | Shape hunt (everyday objects) | ~110 | PK-2 | Pictures of everyday things (tin, ball, box, party hat, clock, door, pizza slice) to sort by the shape inside them: tap one to see the 2D or 3D shape over it. | shapes3d, shapes2d, objects (sorting hoops) |
+| 32 | `sequence` | Sequence cards (first, then, next; day and night) | ~100 | PK-1 | Picture cards of a familiar sequence (seed, sprout, plant, flower; wake, eat, school, sleep; day and night) to put in order and say "first, then, next, last". | numcards (order), clock, calendar |
+| 33 | `symmetry` | Mirror and symmetry | ~90 | 1-5 | Draw or complete a shape across a mirror line; find lines of symmetry by folding. | shapes2d (show symmetry) |
+| 34 | `linegraph` | Line graph | ~60 | 4-5 | Plot points of change over time and join them; read between points. | barchart, coordgrid |
+| 35 | `thermometer` | Thermometer | ~50 | 1-5 | A vertical number line thermometer (°C) with intervals, negatives, and temperature change. | numberline, scale (dial) |
+| 36 | `percentgrid` | Percent grid | ~50 | 5 | A 100 grid read as percent, fraction and decimal at once. | decimalgrid |
 
 Estimates: title-keyword counts over the 935 lessons times the share of their problems the tool fits. Real counts once lessons have `best`: `python3 best_tools_report.py`.
 
@@ -292,7 +297,17 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 - **Bridges understanding:** Making the numeral with playdough or sand -> tracing on screen -> writing it on paper.
 - **Use today instead:** numcards, tenframe
 
-### 26. `nets`: Nets (fold and unfold) (planned, ~130 problems)
+### 26. `sharemat`: Share fairly (one for you, one for me) (planned, ~150 problems)
+
+- **Purpose:** Share objects onto 2 (or 3, 4) plates one at a time: are the shares equal, or is 1 left over? Even and odd, doubles, halving.
+- **Grades / CCSS:** PK-1 · K.OA.A.3 (readiness), 1.OA.C.6 (doubles), 2.OA.C.3 (even and odd)
+- **Build spec:** Pictures (cookies, cars, cubes) start in a pile; each tap deals the next one onto the next plate ("one for you, one for me"), or drag them. When the pile is empty it reads "4 and 4: fair, 8 is even" or "4 and 4 and 1 left over: 9 is odd"; the two shares can be lined up in pairs (the double) and slid back together (double 4 is 8). Groups mode: put n into groups of a size (2s, 3s) and see the groups and what is left. The virtual twin of sharing real snacks between two teddies.
+- **Setup keys:** n, groups (2), kind (picture-counter kind), deal ("one"|"drag"), mode ("share"|"groups"), size (groups mode), pairs (true: line the shares up in pairs)
+- **Example:** `{"k": "sharemat", "n": 7, "groups": 2, "kind": "cookie"}`
+- **Bridges understanding:** Sharing real snacks between 2 teddies -> dealing on screen -> "equal or 1 left over" and the double / even-odd words.
+- **Use today instead:** equalgroups, objects, tenframe, counters
+
+### 27. `nets`: Nets (fold and unfold) (planned, ~130 problems)
 
 - **Purpose:** Fold a net into a 3D shape and unfold it again; test which nets make a cube.
 - **Grades / CCSS:** 1-5 · 1.G.A.2, 2.G.A.1, 5.MD.C (readiness)
@@ -302,7 +317,27 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 - **Bridges understanding:** Unfold a real box → fold the net on screen → faces, edges and vertices counted on both.
 - **Use today instead:** shapes3d (show net)
 
-### 27. `expression`: Order of operations stepper (planned, ~110 problems)
+### 28. `pour`: Pour and compare (capacity) (planned, ~120 problems)
+
+- **Purpose:** Fill one container, pour it into another: does it overflow, fit exactly or leave space? Holds more, holds less, full, half full, empty.
+- **Grades / CCSS:** PK-1 · K.MD.A.1, K.MD.A.2, 1.MD.A.2 (readiness)
+- **Build spec:** Two or three containers (cup, bottle, jug, bucket, bowl, a tall thin and a short wide one). Tap a tap to fill one; drag it over another to pour, with the water level rising and an overflow splash when the second is too small ("The jug holds more"). Fill-with-scoops mode counts cups of water (or sand) into each container to compare by a unit. Tall-thin vs short-wide pairs show that the taller one does not always hold more. The virtual twin of the water tray.
+- **Setup keys:** containers (["cup", "jug"] kinds: cup, bottle, jug, bucket, bowl, tall, wide), levels ([1, 0]: fractions full), mode ("pour"|"scoops"), scoop ("cup"), holds ([2, 2, 3]: scoops each container holds, scoops mode), ask ("more"|"less"|"full"|"empty")
+- **Example:** `{"k": "pour", "containers": ["jug", "cup"], "levels": [1, 0], "mode": "pour"}`
+- **Bridges understanding:** Pouring water between real containers at the water tray -> pouring on screen -> "holds more / holds less" and counting scoops.
+- **Use today instead:** jug (scale false, jugs), volume (capacity)
+
+### 29. `placescene`: Position scene (where is it?) (planned, ~120 problems)
+
+- **Purpose:** A picture scene (bedroom, park, classroom, farm) with toys to drag on, under, next to, between, behind, in front of, inside; the position sentence is read.
+- **Grades / CCSS:** PK-1 · K.G.A.1, 1.G (readiness)
+- **Build spec:** Pick a scene and 2-4 movable objects; dragging one reads "The cat is under the bed" (or "between the tree and the house"). Quiz mode: "Put the ball behind the box" with a check, or a hidden object and position clues. A "from above" toggle turns the scene into a simple picture map of the same place (bridge to making maps), with a path to draw between places. The virtual twin of the small-world tray and the position song.
+- **Setup keys:** scene ("bedroom"|"park"|"classroom"|"farm"|"table"), items ([["ball", "under", "table"], ...]), ask (a position word or sentence), hide (true: position words tap-to-show), above (true: start in the map view), path ([from, to])
+- **Example:** `{"k": "placescene", "scene": "bedroom", "items": [["teddy", "on", "bed"], ["ball", "under", "bed"]], "hide": true}`
+- **Bridges understanding:** Moving real toys in a small-world tray -> dragging them in the scene -> saying the sentence, then the scene from above as a map.
+- **Use today instead:** position, gridmap (items)
+
+### 30. `expression`: Order of operations stepper (planned, ~110 problems)
 
 - **Purpose:** Step through an expression with parentheses one operation at a time, underlining what is done next.
 - **Grades / CCSS:** 4-5 · 5.OA.A.1-2
@@ -312,7 +347,27 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 - **Bridges understanding:** Acting out "3 groups of 4 and 2" → a picture of the expression → evaluating it in order.
 - **Use today instead:** barmodel, array
 
-### 28. `symmetry`: Mirror and symmetry (planned, ~90 problems)
+### 31. `shapehunt`: Shape hunt (everyday objects) (planned, ~110 problems)
+
+- **Purpose:** Pictures of everyday things (tin, ball, box, party hat, clock, door, pizza slice) to sort by the shape inside them: tap one to see the 2D or 3D shape over it.
+- **Grades / CCSS:** PK-2 · K.G.A.1, K.G.A.2, K.G.B.4, 1.G.A.1
+- **Build spec:** A shelf or a room of everyday objects. Drag each into a shape hoop (cylinder, sphere, cube, cuboid, cone, pyramid; or circle, triangle, square, rectangle); tapping an object lays its shape over the picture (the tin becomes a cylinder with its circle faces lit). "Almost" objects (a castle tower with bumps, a rounded box) show what is the same and what is not. Bridges real shape hunts in the classroom to the shape names and their faces, sides and corners.
+- **Setup keys:** mode ("3d"|"2d"), shapes (the hoops: ["cylinder", "sphere"]), objects (["tin", "drum", "ball", "orange", "box", "party hat", "book", "dice", "clock", "door", "pizza slice", "window", "plate", "sign"]), overlay (true: shape drawn over), ask (a shape name to find)
+- **Example:** `{"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "sphere"], "objects": ["tin", "ball", "drum", "orange", "box"]}`
+- **Bridges understanding:** Finding shapes in the room and holding a real tin next to a cylinder -> the picture hunt with the shape laid over -> naming the shape and its faces.
+- **Use today instead:** shapes3d, shapes2d, objects (sorting hoops)
+
+### 32. `sequence`: Sequence cards (first, then, next; day and night) (planned, ~100 problems)
+
+- **Purpose:** Picture cards of a familiar sequence (seed, sprout, plant, flower; wake, eat, school, sleep; day and night) to put in order and say "first, then, next, last".
+- **Grades / CCSS:** PK-1 · K.MD (readiness), 1.MD.B.3 (readiness)
+- **Build spec:** Two to five cards in a row of slots; drag them into order, then ▶ plays the story with the order words under each card (first, then, next, last). Sets: growing plant, getting dressed, making a sandwich, the school day, morning / afternoon / night, day and night sky, before and after. A "which comes first?" mode shows 2 cards to choose from. Builds the language of order and time before clocks.
+- **Setup keys:** set ("plant"|"dressing"|"sandwich"|"school day"|"day and night"|"morning-night"), cards (number of cards, 2-5), ask ("first"|"next"|"last"|"day"|"night"), order ("shuffle")
+- **Example:** `{"k": "sequence", "set": "plant", "cards": 3, "order": "shuffle", "ask": "first"}`
+- **Bridges understanding:** Acting out a routine and ordering real photos -> dragging the cards into order -> telling it with first, then, next.
+- **Use today instead:** numcards (order), clock, calendar
+
+### 33. `symmetry`: Mirror and symmetry (planned, ~90 problems)
 
 - **Purpose:** Draw or complete a shape across a mirror line; find lines of symmetry by folding.
 - **Grades / CCSS:** 1-5 · 4.G.A.3, 1.G (readiness)
@@ -322,7 +377,7 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 - **Bridges understanding:** Folding paper and mirrors → reflection on the grid → lines of symmetry named.
 - **Use today instead:** shapes2d (show symmetry)
 
-### 29. `linegraph`: Line graph (planned, ~60 problems)
+### 34. `linegraph`: Line graph (planned, ~60 problems)
 
 - **Purpose:** Plot points of change over time and join them; read between points.
 - **Grades / CCSS:** 4-5 · 5.G.A.2, 4.MD (readiness)
@@ -332,7 +387,7 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 - **Bridges understanding:** A real temperature reading each hour → plotted points → reading the change.
 - **Use today instead:** barchart, coordgrid
 
-### 30. `thermometer`: Thermometer (planned, ~50 problems)
+### 35. `thermometer`: Thermometer (planned, ~50 problems)
 
 - **Purpose:** A vertical number line thermometer (°C) with intervals, negatives, and temperature change.
 - **Grades / CCSS:** 1-5 · 2.MD.B.6 (readiness), 3.MD (readiness), 6.NS (readiness)
@@ -342,7 +397,7 @@ Estimates: title-keyword counts over the 935 lessons times the share of their pr
 - **Bridges understanding:** A real thermometer → the vertical number line → temperature differences as subtraction.
 - **Use today instead:** numberline, scale (dial)
 
-### 31. `percentgrid`: Percent grid (planned, ~50 problems)
+### 36. `percentgrid`: Percent grid (planned, ~50 problems)
 
 - **Purpose:** A 100 grid read as percent, fraction and decimal at once.
 - **Grades / CCSS:** 5 · 5.NBT (readiness), 6.RP.A.3c (readiness)

@@ -287,3 +287,51 @@ L["warm4_guides"] = [
           support=_S(["Fill 2 ten frames: 20.", "Put 1 more counter: 21."], ["Point to 18, 19, 20 on the track.", "Step 1 box along: 21."],
                      "“After 20 comes 21: 1 more.”", [{"k": "numbertrack", "from": 18, "to": 21, "hide": [21], "marker": 20}, {"k": "tenframe", "count": 10, "count2": 10, "frames": 2}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_T = lambda m, **k: b.NT(0, 10, marker=m, **k)
+_ADD = lambda scene, item, s, c: b.SM(scene, item, s, c, "join", show="pictures")
+set_best(L, {
+    "warm": [
+        [b.TF(9), b.CM(9, "star", "array"), b.RK(9)],
+        [b.UM(("blue", 4, "blue"), ("green", 7, "green"), mode="height", unit="cubes"), b.CT(4, 7), b.ML(4, 7, mode="towers")],
+        [b.TF(10, 3, frames=2), b.NT(8, 15, marker=10, hide=[13]), b.RK(13)],
+        [b.NT(18, 21, marker=20, hide=[21]), b.TF(10, 10, frames=2), b.NC(18, 21, hide=[21])],
+    ],
+    "prereq": [
+        [b.TF(6), b.CM(6, "counter", "line"), b.FG(6)],
+        [b.TF(4), _T(4, hide=[5]), b.FG(4)],
+    ],
+    "ido": [
+        [b.FG(7), b.TF(5, 2), _T(5, hide=[7])],
+        [_ADD("plate", "apple", 6, 3), b.TF(6, 3), _T(6, hide=[9])],
+    ],
+    "wedo": [
+        [b.TF(4, 4), _T(4, hide=[8]), b.FG(8)],
+        [b.TF(8, 2), _T(8, hide=[10]), b.FG(10)],
+        [_ADD("bus", "child", 2, 2), b.TF(2, 2), _T(2, hide=[4])],
+        [_ADD("pond", "duck", 3, 2), b.TF(3, 2), _T(3, hide=[5])],
+    ],
+    "youdo": [
+        [b.TF(5, 3), _T(5, hide=[8]), b.RK(8)],
+        [_ADD("plate", "apple", 4, 2), b.TF(4, 2), b.OB("apple", 4, "red")],
+        [b.TF(7, 2), _T(7, hide=[9]), b.OB("ball", 9)],
+        [b.TF(5, 4), _T(5, hide=[9]), b.FG(9)],
+    ],
+    "exit": [
+        [b.TF(4, 3), _T(4, hide=[7]), _ADD("plate", "apple", 4, 3)],
+    ],
+})
+set_support_tools(L, {
+    "warm": [(b.TF(9), b.CM(9, "star", "array")), (b.CT(4, 7), b.UM(("blue", 4, "blue"), ("green", 7, "green"), mode="height")),
+             (b.TF(10, 3, frames=2), b.NT(8, 15, marker=10)), (b.TF(10, 10, frames=2), b.NT(18, 21, marker=20, hide=[21]))],
+    "prereq": [(b.CM(6, "counter", "line"), b.TF(6)), (b.TF(4, 1), _T(4))],
+    "ido": [(b.FG(7), b.DC(7, "line", parts=[5, 2])), (b.TF(6, 3), _T(6, hide=[9]))],
+    "wedo": [(b.TF(4, 4), _T(4)), (b.TF(8, 2), _T(8)), (_ADD("bus", "child", 2, 2), b.DC(4, "line", parts=[2, 2])), (_ADD("pond", "duck", 3, 2), _T(3))],
+    "youdo": [(b.TF(5, 3), _T(5)), (b.OB("apple", 6), b.TF(4, 2)), (b.OB("ball", 9), _T(7)), (b.TF(5, 4), _T(5))],
+    "exit": [(b.TF(4, 3), _T(4))],
+})
