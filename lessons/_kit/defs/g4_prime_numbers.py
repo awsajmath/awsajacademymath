@@ -45,8 +45,8 @@ L = dict(
     ],
     prereq=[
         dict(q=f'How many factors does 1 have?{choices(["0", "1", "2"])}', a="1 (just 1)", slide="How many factors does 1 have?"),
-        dict(q=f'List the factors of 9.<p class="frame">{SBOX} {SBOX} {SBOX}</p>', a="1, 3, 9", slide="List the factors of 9."),
-        dict(q=f'List the factors of 17.<p class="frame">{SBOX} {SBOX}</p>', a="1, 17", slide="List the factors of 17."),
+        dict(q=f'List the factors of 9.<p class="frame">{SBOX} {SBOX} {SBOX}</p>', a="1, 3, 9", slide="Write the factors of 9."),
+        dict(q=f'List the factors of 17.<p class="frame">{SBOX} {SBOX}</p>', a="1, 17", slide="Write the factors of 17."),
     ],
     intro=dict(
         vocab=[("prime number", "exactly 2 factors: 1 and itself"), ("composite number", "more than 2 factors"),
@@ -67,12 +67,12 @@ L = dict(
         dict(prompt="Complete the table.", svg=FT([["9", "", ""], ["11", "", ""], ["14", "", ""]]),
              a="9: 1, 3, 9 (No) · 11: 1, 11 (Yes) · 14: 1, 2, 7, 14 (No)",
              notes="Partner A lists the factor pairs out loud; partner B writes them. ASK each time: 'Exactly two factors?' Remember 3 × 3 = 9: 3 is written once."),
-        dict(prompt="Ring the prime numbers up to 20.", svg=grid100(20, cols=5, cell=56, fs=26, write=True), a="2, 3, 5, 7, 11, 13, 17, 19",
-             notes="Work through together: cross 1 (one factor). Ring 2 (the only even prime). Cross the other even numbers. Test 9 and 15: 3 × 3, 3 × 5. Ring the rest."),
-        dict(prompt="None of these are prime. How do you know?", svg=numcards(["126", "175", "2,378", "777"]),
-             work=f'<p class="frame">126 and 2,378 are {BOX}. 175 ends in {BOX}. 777 is a multiple of {BOX}.</p>', a="126 and 2,378 are even (÷ 2). 175 ends in 5 (÷ 5). 777: 7 + 7 + 7 = 21, so ÷ 3.",
+        dict(prompt="Circle the prime numbers up to 20.", svg=grid100(20, cols=5, cell=56, fs=26, write=True), a="2, 3, 5, 7, 11, 13, 17, 19",
+             notes="Work through together: cross 1 (one factor). Circle 2 (the only even prime). Cross the other even numbers. Test 9 and 15: 3 × 3, 3 × 5. Circle the rest."),
+        dict(prompt="None of these are prime. Explain why.", svg=numcards(["126", "175", "2,378", "777"]),
+             work=f'<p class="frame">126 and 2,378 are {BOX}. 175 ends in {BOX}. 777 is a multiple of {BOX}.</p>', a="126 and 2,378 are even (÷ 2). 175 ends in 5 (÷ 5). 777: 7 + 7 + 7 = 21, so ÷ 3 (7 is also right: 7 × 111).",
              notes="SAY: 'Big numbers: look for a quick factor.' Even means 2 is a factor. Ends in 0 or 5 means 5 is a factor. Digit sum divisible by 3 means 3 is a factor."),
-        dict(prompt="Mo says, “Prime numbers are always odd.” Do you agree?", svg=A(2, [(1, 2)]),
+        dict(prompt="Mo says, “Prime numbers are always odd.” Circle Agree or Disagree.", svg=A(2, [(1, 2)]),
              work=choices(["Agree", "Disagree"]) + f'<p class="frame">{BOX} is prime and even.</p>', a="Disagree. 2 is prime (factors 1 and 2) and even.",
              notes="ASK: 'What are the factors of 2?' (1 and 2: exactly two.) 'So 2 is prime, and 2 is even.' SAY: '2 is the only even prime.'"),
     ],
@@ -81,18 +81,18 @@ L = dict(
         dict(stars=1, prompt="Is 14 a prime number?", svg=col(A(14, [(1, 14)], gap=22), A(14, [(2, 7)], gap=26), gap=6), work=S("Factors: □ □ □ □") + yes_no(), a="1, 2, 7, 14. No, 14 is composite."),
         dict(stars=1, prompt="Complete the table.", svg=FT([["5", "1 and 5", "Yes"], ["12", "", ""], ["19", "", ""]]),
              a="12: 1, 2, 3, 4, 6, 12 (No) · 19: 1, 19 (Yes)"),
-        dict(stars=2, prompt="Is 25 a prime number? How do you know?", work=S("Factors: □ □ □") + yes_no(), a="No. 1, 5, 25: three factors."),
+        dict(stars=2, prompt="Write the factors of 25. Is 25 prime?", work=S("Factors: □ □ □") + yes_no(), a="No. 1, 5, 25: three factors."),
         dict(stars=2, prompt="These are prime numbers in order. Complete them.", svg=col(numcards(["7", "11", "13", "?", "19"], fs=34), numcards(["37", "31", "29", "?", "19"], fs=34), gap=16),
              a="17 and 23"),
-        dict(stars=2, prompt="Ring all the prime numbers.", svg=grid100(80, start=51, cell=48, fs=21, write=True), a="53, 59, 61, 67, 71, 73, 79"),
+        dict(stars=2, prompt="Circle all the prime numbers.", svg=grid100(80, start=51, cell=48, fs=21, write=True), a="53, 59, 61, 67, 71, 73, 79"),
         dict(stars=3, prompt="Teddy's number is prime. It is between 10 and 39. It is 1 more than a multiple of 6. It is 3 less than a multiple of 10. What is it?",
              work=S("Teddy's number is □"), a="37 (36 + 1, 40 − 3)"),
         dict(stars=3, prompt="Kim's number is prime. It is 1 more than a multiple of 11 and 1 less than a factor of 48. What is it?",
              work=S("Kim's number is □"), a="23 (22 + 1, and 24 is a factor of 48)"),
     ],
     exit=[
-        dict(wide=True, prompt="Is 15 prime? List its factors.", work=S("Factors: □ □ □ □") + yes_no(), a="No. 1, 3, 5, 15: four factors, so composite."),
-        dict(wide=True, prompt="Which is the only even prime number?", work=choices(["2", "4", "10"]), a="2 (factors 1 and 2)"),
+        dict(wide=True, prompt="Write the factors of 15. Is 15 prime?", work=S("Factors: □ □ □ □") + yes_no(), a="No. 1, 3, 5, 15: four factors, so composite."),
+        dict(wide=True, prompt="Circle the only even prime number.", work=choices(["2", "4", "10"]), a="2 (factors 1 and 2)"),
     ],
 )
 
@@ -160,9 +160,9 @@ for p, g in zip(L["wedo"], [
     _gd(point="Use a table to classify.", say="“Say the factor pairs out loud.”", student="“11 has exactly two factors, so it is prime.”",
         ell="Partner A says the pairs, partner B writes.", tier2="Use a multiplication chart to find pairs.",
         watch="Calling 9 prime because it is odd. Response: “3 × 3 = 9. So 3 is a factor.”"),
-    _gd(point="Find all the primes to 20.", say="“Cross 1. Ring 2. Cross the other evens.”", student="“The primes to 20 are 2, 3, 5, 7, 11, 13, 17, 19.”",
-        ell="Pre-teach “ring” and “cross out” with gestures.", tier2="Work one row at a time.",
-        watch="Ringing 9 or 15. Response: “Does 3 divide it?”"),
+    _gd(point="Find all the primes to 20.", say="“Cross out 1. Circle 2. Cross out the other even numbers.”", student="“The primes to 20 are 2, 3, 5, 7, 11, 13, 17, 19.”",
+        ell="Pre-teach “circle” and “cross out” with gestures.", tier2="Work one row at a time.",
+        watch="Circling 9 or 15. Response: “Does 3 divide it?”"),
     _gd(point="Quick factors prove a big number is not prime.", say="“Is there a quick factor?”", student="“126 is even, so 2 is a factor.”",
         ell="Frame: “___ is not prime because ___ is a factor.”", tier2="Give the divisibility clues card: 2, 5, 3.",
         watch="Thinking big numbers are hard to check. Response: “Look at the last digit first.”"),
@@ -194,7 +194,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★ Find primes from 51 to 80.",
         steps="1. Cross even numbers. 2. Cross numbers ending in 5. 3. Test digit sums for 3. 4. Check 7s: 63, 77.",
         tell="“Check 3 and 7 too, not only even.”", ell="Frame: “___ is prime because ___.”",
-        tier2="Divisibility clue card.", watch="Ringing 51 or 57. Response: “Digit sum 6 or 12: divisible by 3.”"),
+        tier2="Divisibility clue card.", watch="Circling 51 or 57. Response: “Digit sum 6 or 12: divisible by 3.”"),
     _gd(point="★★★ Use clues to find a prime.", student="“37 is 36 + 1 and 40 − 3.”",
         steps="1. List primes 11 to 37. 2. Keep 1 more than 6s: 13, 19, 31, 37. 3. Check 3 less than 10s: 37.",
         tell="“Use one clue at a time and cross out.”", ell="Pre-teach “multiple of 6”.",
@@ -230,8 +230,8 @@ L["youdo"][2] = dict(stars=1, wide=True, prompt="Circle True or False.",
 up(L,
    warm4=[
        dict(q='<p class="big">8 × 7 =</p>', a="56", slide="8 × 7 = ___", strand="Multiply", when="fluency", calc=True),
-       dict(q=f'Find 3,600 ÷ 100.<p class="frame">{BOX}</p>', a="36", slide="3,600 ÷ 100 = ___", strand="Place value", when="last week"),
-       dict(q='<p class="big">5,207 + 2,946 =</p>', a="8,153", slide="5,207 + 2,946 = ___", strand="Add", when="last month", calc=True),
+       dict(q=f'Complete.<p class="frame">3,600 = {BOX} hundreds</p>', a="36", slide="3,600 = ___ hundreds", strand="Place value", when="last week"),
+       dict(q='<p class="big">527 + 346 =</p>', a="873", slide="527 + 346 = ___", strand="Add", when="last month", calc=True),
        dict(q=f'Complete.<p class="frame">1 kg = {BOX} g</p>', a="1,000 g", slide="1 kg = ___ g", strand="Measurement", when="last term"),
    ],
    student_intro="In this lesson we will find prime numbers. A prime number has exactly 2 factors.",
@@ -241,20 +241,160 @@ up(L,
    prereq=["In this problem we count the factors of 1.", "In this problem we list the factors of 9.",
            "In this problem we list the factors of 17."],
    ido=["In this problem we check if 5 is prime.", "In this problem we check if 6 is prime.", "In this problem we check if 1 is prime."],
-   wedo=["In this problem we complete a table of factors.", "In this problem we ring the prime numbers up to 20.",
+   wedo=["In this problem we complete a table of factors.", "In this problem we circle the prime numbers up to 20.",
          "In this problem we explain why big numbers are not prime.", "In this problem we check what Mo says."],
    youdo=["In this problem we check if 7 is prime.", "In this problem we check if 14 is prime.",
           "In this problem we decide true or false.", "In this problem we explain if 25 is prime.",
-          "In this problem we complete prime numbers in order.", "In this problem we ring the prime numbers.",
+          "In this problem we complete prime numbers in order.", "In this problem we circle the prime numbers.",
           "In this problem we find Teddy's number.", "In this problem we find Kim's number."],
    exit=["In this problem we check if 15 is prime.", "In this problem we find the only even prime number."])
 L["youdo"][6]["work"] = True    # multi-step puzzles: grid paper beside them
 L["youdo"][7]["work"] = True
 # factor lists in rows of 2 boxes (a row of 4 landscape boxes runs past a half-width cell)
 from defs._yb25 import boxes
-L["prereq"][1]["q"] = "List the factors of 9." + boxes(3)
-L["prereq"][2]["q"] = "List the factors of 17." + boxes(2)
+L["prereq"][1]["q"] = "Write the factors of 9." + boxes(3)
+L["prereq"][2]["q"] = "Write the factors of 17." + boxes(2)
 for p, n in ((L["ido"][0], 2), (L["ido"][1], 4), (L["youdo"][0], 2), (L["youdo"][1], 4), (L["youdo"][3], 3), (L["exit"][0], 4)):
     p["work"] = boxes(n, "Factors: ") + yes_no()
 for p in (L["youdo"][6], L["youdo"][7]):
     p["multistep"] = True       # render_sheet2._cell clears work=True before its multi-step test
+
+
+# ---------- QA qw5 b06 (27 Nov): tools pre-loaded with each problem's numbers, Visual / concrete support cards,
+# warm-up teacher notes (Tim's requests 1, 2, 3, 9). Steps written "1. .. 2. .." become a numbered list.
+import re as _re
+from lessons import _gd as _g26
+
+
+def _steps_ol(h):
+    def fix(m):
+        t = m.group(1)
+        if not t.startswith("1. "): return m.group(0)
+        parts, pos, i = [], 3, 1
+        while True:
+            j = t.find(f" {i + 1}. ", pos)
+            if j < 0: parts.append(t[pos:].strip()); break
+            parts.append(t[pos:j].strip()); pos = j + len(f" {i + 1}. "); i += 1
+        if len(parts) < 2: return m.group(0)
+        return "<h4>How to do it</h4><ol>" + "".join(f"<li>{x}</li>" for x in parts) + "</ol>"
+    return _re.sub(r"<h4>How to do it</h4><p>(.*?)</p>", fix, h, flags=_re.S)
+
+
+def _sup(p, tools, concrete, visual, say, ideas=None):
+    """Set this problem's tools (pre-loaded with its numbers; replaces a generic Tools row) and add its Visual /
+    concrete support card."""
+    g = _re.sub(r'<div class="gtools" data-tools="[^"]*"></div>', "", _steps_ol(p.get("guide", "")))
+    ol = lambda v: [_re.sub(r"^\d+\.\s+", "", x) for x in v] if isinstance(v, list) else v    # the card numbers its lists
+    p["guide"] = g + _g26(tools=tools, support=dict(concrete=ol(concrete), visual=ol(visual), say=say, ideas=ideas, tools=tools))
+
+
+def _warm(L, guides):
+    """Teacher notes for the 4 warm-up boxes (the sheet view reads each box's own guide)."""
+    L["warm4_guides"] = guides
+    guides = [_re.sub(r"<li>\d+\.\s+", "<li>", g) for g in guides]          # the lists number themselves
+    L["warm4_guides"] = guides
+    for w, g in zip(L["warm4"], guides): w["guide"] = g
+
+
+def _pr(p, n, rows_cols, concrete_extra=""):
+    """support for an 'is n prime?' problem: counters in rows, arrays for each factor pair."""
+    pairs = ", ".join(f"{r} × {c}" for r, c in rows_cols)
+    t = [{"k": "counters", "n": n, "rows": rows_cols[-1][1], "label": f"{n} counters"}] + \
+        [{"k": "array", "rows": r, "cols": c, "showTotal": True} for r, c in rows_cols[:2]]
+    _sup(p, t,
+         [f"1. Give {n} counters.", f"2. Try to put them in equal rows: 1 row, 2 rows, 3 rows ...",
+          f"3. Keep each way that works: {pairs}.", "4. Count the factors. Exactly 2: prime. More than 2: composite."],
+         [f"1. Draw a dot array for each way: {pairs}.", "2. Write the 2 numbers of each array as factors.",
+          "3. Count the different factors."],
+         "“Each array gives a factor pair. A prime number makes only 1 array: 1 row.”" + concrete_extra)
+
+
+_pr(L["prereq"][0], 1, [(1, 1)])
+_sup(L["prereq"][1], [{"k": "array", "rows": 1, "cols": 9}, {"k": "array", "rows": 3, "cols": 3}, {"k": "multchart", "col": 3}],
+     ["1. Give 9 counters.", "2. Make 1 row of 9. Then try 2 rows, 3 rows.", "3. 3 rows of 3 works. 2 rows does not."],
+     ["1. Draw 1 × 9 and 3 × 3 as dot arrays.", "2. Write each factor once: 1, 3, 9."],
+     "“3 × 3 uses the factor 3 twice. We write it once.”")
+_pr(L["prereq"][2], 17, [(1, 17)])
+_pr(L["ido"][0], 5, [(1, 5)])
+_pr(L["ido"][1], 6, [(1, 6), (2, 3)])
+_pr(L["ido"][2], 1, [(1, 1)])
+_sup(L["wedo"][0], [{"k": "array", "rows": 3, "cols": 3}, {"k": "array", "rows": 1, "cols": 11}, {"k": "array", "rows": 2, "cols": 7},
+                    {"k": "multchart", "col": 7}],
+     ["1. Give 9, then 11, then 14 counters.", "2. Make every equal-row array you can.", "3. Write the factors in the table.",
+      "4. Exactly 2 factors: write Yes."],
+     ["1. Draw dot arrays: 3 × 3; 1 × 11; 1 × 14 and 2 × 7.", "2. Count the factors for each number."],
+     "“11 makes only 1 array, so it has exactly 2 factors: 1 and 11.”")
+_sup(L["wedo"][1], [{"k": "hundred", "start": 1, "end": 100, "window": [1, 20], "shade": [2, 3, 5, 7, 11, 13, 17, 19]},
+                    {"k": "counters", "n": 9, "rows": 3}],
+     ["1. Cross out 1: it has 1 factor.", "2. Circle 2. Cross out the other even numbers: 2 is a factor.",
+      "3. Make 9 and 15 with counters in 3 rows: they are not prime.", "4. Circle the numbers left."],
+     ["1. Color the multiples of 2 (not 2) on the hundred square.", "2. Color the multiples of 3 (not 3).",
+      "3. The numbers not colored (not 1) are prime."],
+     "“A crossed out number has another factor, so it has more than 2 factors.”")
+_sup(L["wedo"][2], [{"k": "column", "op": "÷", "a": 126, "b": 2}, {"k": "column", "op": "÷", "a": 175, "b": 5},
+                    {"k": "column", "op": "÷", "a": 777, "b": 3}],
+     ["1. Look at the ones digit of each card.", "2. Even: 2 is a factor. Ends in 5: 5 is a factor.",
+      "3. 777: add the digits, 7 + 7 + 7 = 21. 21 is in the 3 times table, so 3 is a factor."],
+     ["1. Show 126 ÷ 2 = 63 in the column method: no remainder.", "2. So 126 = 2 × 63: more than 2 factors."],
+     "“If we find one more factor, the number is not prime.”")
+_pr(L["wedo"][3], 2, [(1, 2)])
+_pr(L["youdo"][0], 7, [(1, 7)])
+_pr(L["youdo"][1], 14, [(1, 14), (2, 7)])
+_sup(L["youdo"][2], [{"k": "array", "rows": 1, "cols": 13}, {"k": "array", "rows": 3, "cols": 7}, {"k": "array", "rows": 1, "cols": 2}],
+     ["1. Make 13 counters in equal rows: only 1 row works.", "2. Make 21: 3 rows of 7 works too.", "3. Make 2: only 1 row."],
+     ["1. Draw the arrays.", "2. Only 1 array: True (prime). More arrays: False."],
+     "“21 is odd, but 3 × 7 = 21. So 21 has 4 factors.”")
+_pr(L["youdo"][3], 25, [(1, 25), (5, 5)])
+_sup(L["youdo"][4], [{"k": "hundred", "start": 1, "end": 100, "window": [1, 40], "shade": [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37]}],
+     ["1. Count on from 13: 14, 15, 16, 17.", "2. Make each number with counters in equal rows.", "3. The first one with only 1 row is the next prime."],
+     ["1. Find the primes on a hundred square.", "2. Read them in order: 7, 11, 13, 17, 19.", "3. Go back: 37, 31, 29, 23, 19."],
+     "“Primes in order: we do not skip a prime.”")
+_sup(L["youdo"][5], [{"k": "hundred", "start": 1, "end": 100, "window": [51, 80]}, {"k": "multchart", "col": 7}],
+     ["1. Cross out the even numbers.", "2. Cross out numbers that end in 5.", "3. Add the digits: 51 (5 + 1 = 6) is in the 3 times table. Cross it out.",
+      "4. Check 7s: 63, 77. Circle the rest."],
+     ["1. Color the multiples of 2, 3, 5 and 7 on the hundred square.", "2. The numbers left are prime."],
+     "“A number we cross out has a factor that is not 1 or itself.”")
+_sup(L["youdo"][6], [{"k": "hundred", "start": 1, "end": 100, "window": [11, 40], "shade": [13, 19, 31, 37]},
+                     {"k": "numberline", "from": 30, "to": 40, "marks": [36, 37, 40]}],
+     ["1. Put a counter on each prime from 11 to 37 on a hundred square.", "2. Keep the ones that are 1 more than 12, 18, 24, 30, 36.",
+      "3. Keep the one that is 3 less than 10, 20, 30 or 40."],
+     ["1. Write the list: 13, 19, 31, 37.", "2. Check 3 less than a multiple of 10: 37 = 40 − 3."],
+     "“We use one clue at a time and cross out what does not fit.”")
+_sup(L["youdo"][7], [{"k": "array", "rows": 6, "cols": 8, "showTotal": True}, {"k": "numberline", "from": 20, "to": 25, "marks": [22, 23, 24]}],
+     ["1. Make 48 counters in equal rows to find the factors of 48.", "2. Take 1 away from each factor: 23, 15, 11, 7 ...",
+      "3. Keep the primes. Which one is 1 more than 11, 22, 33?"],
+     ["1. Write the factors of 48: 1, 2, 3, 4, 6, 8, 12, 16, 24, 48.", "2. 24 − 1 = 23. 23 = 22 + 1. 23 is prime."],
+     "“23 fits every clue. We check each clue.”")
+_pr(L["exit"][0], 15, [(1, 15), (3, 5)])
+_pr(L["exit"][1], 2, [(1, 2)])
+
+_warm(L, [
+    _gd(intro="In this box we multiply 8 × 7.", point="8 × 7 is 8 groups of 7. 8 × 7 = 56.",
+        steps=["Think 8 × 7.", "Use 5 × 7 = 35 and 3 × 7 = 21.", "35 + 21 = 56."], ell="Frame: “8 times 7 is ___.”",
+        tier2="Multiplication chart: column 8, down to row 7.", watch="Writing 54 or 63. Response: “Find 5 × 7 and 3 × 7. Add them.”",
+        tools=[{"k": "multchart", "col": 8, "row": 7}, {"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}],
+        support=dict(concrete=["1. Make 8 rows of 7 counters.", "2. Split into 5 rows and 3 rows.", "3. 35 + 21 = 56."],
+                     visual=["1. Draw an 8 by 7 array.", "2. Draw a line after 5 rows."], say="“8 rows of 7 is 56.”",
+                     tools=[{"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}])),
+    _gd(intro="In this box we find how many hundreds are in 3,600.", point="10 hundreds make 1 thousand, so 3 thousands are 30 hundreds. 30 + 6 = 36 hundreds.",
+        steps=["Put 3,600 in a place value chart.", "Exchange 3 thousands for 30 hundreds.", "30 + 6 = 36 hundreds."],
+        ell="Frame: “3,600 is ___ hundreds.”", tier2="Place value counters on a chart.", watch="Writing 6. Response: “The thousands are hundreds too. 1 thousand = 10 hundreds.”",
+        tools=[{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "3,600"}],
+        support=dict(concrete=["1. Put 3 thousand counters and 6 hundred counters on the chart.", "2. Exchange each thousand for 10 hundreds.", "3. Count the hundreds: 36."],
+                     visual=["1. Draw 36 hundred squares in rows of 10.", "2. Each row of 10 hundreds is 1,000."], say="“10 hundreds make 1 thousand.”",
+                     tools=[{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "3,600"}])),
+    _gd(intro="In this box we add 527 + 346.", point="Add ones, tens, then hundreds. 7 + 6 = 13 ones: exchange 10 ones for 1 ten.",
+        steps=["Line up ones under ones.", "7 + 6 = 13. Write 3, exchange 1 ten.", "2 + 4 + 1 = 7 tens.", "5 + 3 = 8 hundreds: 873."],
+        ell="Frame: “The total is ___.”", tier2="Column method mat with place value counters.", watch="Writing 863 (no exchange). Response: “13 ones: where does the ten go?”",
+        tools=[{"k": "column", "op": "+", "a": 527, "b": 346}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 527}],
+        support=dict(concrete=["1. Make 527 and 346 with place value counters.", "2. Put the ones together: 13. Exchange 10 ones for 1 ten.", "3. Count tens and hundreds."],
+                     visual=["1. Draw the column method.", "2. Write the exchanged ten under the tens."], say="“10 ones make 1 ten.”",
+                     tools=[{"k": "column", "op": "+", "a": 527, "b": 346}])),
+    _gd(intro="In this box we write 1 kg in grams.", point="1 kilogram is 1,000 grams.",
+        steps=["Say “1 kilogram is 1,000 grams”.", "Write 1,000."], ell="Frame: “1 kg = ___ g.”", tier2="Hold a 1 kg bag of rice.",
+        watch="Writing 100. Response: “Kilo means 1,000.”",
+        tools=[{"k": "convert", "pair": "kg-g", "rows": [1, 2, 3]}, {"k": "scale", "mode": "dial", "value": 1000, "max": 1000, "step": 100, "unit": "g"}],
+        support=dict(concrete=["1. Put a 1 kg bag on a scale.", "2. Read the scale in grams: 1,000 g."],
+                     visual=["1. Draw a scale from 0 to 1,000 g.", "2. Mark 1 kg at 1,000."], say="“1 kg and 1,000 g are the same mass.”",
+                     tools=[{"k": "scale", "mode": "dial", "value": 1000, "max": 1000, "step": 100, "unit": "g"}])),
+])

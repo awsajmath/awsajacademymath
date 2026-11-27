@@ -351,3 +351,4 @@ body.inking #wrap{touch-action:none}
 @media (max-width:1500px){#bar .sw,#bar .sizes{display:none}}
 body.gpos-bottom #guide{top:auto!important;bottom:70px!important}
 body.gpos-top #guide .gthis,body.gpos-bottom #guide .gthis{border:0;padding:0;background:none}
+#ink{width:1600px;height:900px}

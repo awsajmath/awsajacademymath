@@ -19,7 +19,7 @@ SQ3 = lambda shaded=(), s=150: rect_parts([1, 1, 1], shaded=shaded, w=s, h=s)
 WARM4 = [
     calc("9 + 6 =", "15", "Addition", "fluency"),
     Wm(big("4 tens and 7 ones = {B}"), "47", "4 tens and 7 ones = ___", "Place value", "last term"),
-    Wm(wq(f"Is {QUARTER} shaded? Circle.", square_grid(2, 2, (2,), s=96)) + yes_no(), "yes", "Is 1 quarter shaded?", "Fractions", "last month"),
+    Wm("Count in 10s." + fr("20, 30, {B}"), "40", "Count in 10s: 20, 30, ___", "Count in 10s", "last month"),
     calc("70 − 30 =", "40", "Subtract tens", "last week"),
 ]
 
@@ -32,9 +32,9 @@ L = dict(
     ccss="",
     wrm="WRM Year 2 · Summer Block 1 · Step 7",
     prereq=[
-        dict(q=wq("Are the parts equal? Circle.", rect_parts([1, 2, 1], w=230, h=80)) + yes_no(), a="no", slide="Are the parts equal?"),
+        dict(q=wq("Are the parts equal? Circle.", rect_parts([1, 3, 2], w=230, h=80)) + yes_no(), a="no", slide="Are the parts equal?"),
         dict(q=wq(f"Is {HALF} shaded? Circle.", pie(2, 1, r=56)) + yes_no(), a="yes", slide="Is 1 half shaded?"),
-        dict(q=wq("How many equal parts?", bar_parts(3, 0, w=230, h=80)) + big("{B}"), a="3", slide="How many equal parts?"),
+        dict(q=wq("Count the equal parts.", bar_parts(3, 0, w=230, h=80)) + big("{B}"), a="3", slide="How many equal parts?"),
     ],
     intro=dict(
         vocab=[("third", "1 of 3 equal parts"), ("equal parts", "parts that are the same size"), ("whole", "the shape before it is split")],
@@ -43,7 +43,7 @@ L = dict(
         stem="The whole is split into 3 equal parts. Each part is 1 third.",
     ),
     ido=[
-        dict(prompt="What fraction is shaded?", svg=pie(3, 1, r=100), work=fr("1/{S}"),
+        dict(prompt="Write the fraction that is shaded.", svg=pie(3, 1, r=100), work=fr("1/{S}"),
              a="3 equal parts. 1 third.",
              notes="SAY: “The whole is split into 3 equal parts. 1 part is shaded. Each part is 1 third.” Write 1 on top, 3 on the bottom."),
         dict(prompt="Does this show a third? Circle.", svg=rect_parts([1, 2, 1], shaded=(0,), w=330, h=100), work=yes_no(),
@@ -63,7 +63,7 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Color 1 third of the circle.", svg=pie(3, 0, r=80, write=True), a="Color any 1 of the 3 parts."),
-        dict(stars=1, prompt="Is 1 third shaded? Circle.", svg=bar_parts(3, 1, w=300, h=90), work=yes_no(), a="yes"),
+        dict(stars=1, prompt="Is 1 third shaded? Circle.", svg=rect_parts([1, 1, 1], shaded=(2,), w=240, h=160), work=yes_no(), a="yes"),
         dict(stars=1, prompt="How much is shaded? Circle.", svg=pie(2, 1, r=74), work=mc("one half", "one third", "one quarter"), a="A. one half"),
         dict(stars=2, prompt="Circle all the shapes with 1 third shaded.", wide=True,
              svg=labeled([SQ3((0,), s=140), rect_parts([2, 1, 1], (1,), w=190, h=110), poly_parts(3, (2,), r=80), bar_parts(4, 1, w=190, h=110)], gap=40, fs=34),
@@ -79,14 +79,14 @@ L = dict(
              a="No. 1 half is bigger: the whole is split into 2 parts, so each part is bigger than 1 of 3 parts."),
     ],
     exit=[
-        dict(wide=True, prompt="Does this show 1 third? Circle.", svg=bar_parts(3, 1, w=330, h=90), work=yes_no() + fr("1/{S}"),
+        dict(wide=True, prompt="Does this show 1 third? Circle.", svg=rect_parts([1, 1, 1], shaded=(1,), w=330, h=90), work=yes_no() + fr("1/{S}"),
              a="Yes. 3 equal parts, 1 shaded: 1 third."),
         dict(wide=True, prompt="Does this show a third? Circle.", svg=rect_parts([1, 1, 2], shaded=(2,), w=330, h=90), work=yes_no(),
              a="No. The parts are not equal."),
     ],
 )
 L["student_intro"] = "In this lesson we will find a third of a shape. A third is 1 of 3 equal parts."
-finish_warm(L, WARM4, "Make 9 and 6 with cubes; build 47 with tens and ones; fold a paper square in 2 and in 2 again; count back in tens on a number line.")
+finish_warm(L, WARM4, "Make 9 and 6 with cubes; build 47 with tens and ones; count bundles of 10 straws; count back in tens on a number line.")
 
 L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 1 · Step 7 · Recognise a third"
 L["guide_url"] = "https://drive.google.com/file/d/1Xe06Ps57IXnWkj1Eli-McVf8mAUFPRSj/view"
@@ -95,7 +95,7 @@ L["guide"] = guide(
     dnm="the 3 parts must be EQUAL. 3 parts that are not the same size are not thirds; 4 equal parts are quarters. Say “one third”, not “one over three”.",
     model="A paper strip or square folded into 3 equal parts, 1 part shaded; a fraction bar in thirds beside it.",
     avoid="Finding a third of an amount (next lesson). Two thirds (later). Saying “3 parts” without “equal”.",
-    strands=["addition (fluency)", "place value (last term)", "fractions (last month)", "subtract tens (last week)"],
+    strands=["addition (fluency)", "place value (last term)", "count in 10s (last month)", "subtract tens (last week)"],
     checks=["3 parts of different sizes: not equal.", "1 of 2 equal parts shaded: 1 half.", "A bar in 3 equal parts."],
     gate="if students do not insist the parts are equal, stay here: run the TA pre-teach (share 12 cubes into 3 groups; “Is it equal? How do you know?”).",
     vocab=[("third", "1 of 3 equal parts"), ("equal parts", "the same size"), ("whole", "the shape before it is split")],
@@ -126,7 +126,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: third, equal parts, 
 
 attach(L, {
     "prereq": [
-        N("In this problem we check if the parts are equal.", "The middle part is bigger, so the parts are not equal.",
+        N("In this problem we check if the parts are equal.", "The parts are different sizes, so the parts are not equal.",
           ["Look at each part.", "Same size? No.", "Circle no."], "Frame: “The parts are not equal.”",
           "Cut the parts out of paper and lay them on top of each other.", "Circling yes (there are 3 parts). Response: “Same size?”",
           stuck="Gate: if equal parts is not secure, run the TA pre-teach first.", tools=[SH("rectangle")]),
@@ -204,3 +204,87 @@ attach(L, {
     ],
 })
 finish(L)
+
+
+# ---------------------------------------------------------------- 26 Nov: support cards, warm-up guides
+from lessons import _gd as _gd_s
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def S3(shape):
+    """support card: fold a paper shape into 3 equal parts, check, shade 1."""
+    return S([f"Take a paper {shape}. Fold it into 3 equal parts (roll it like a letter).", "Open it. Lay the parts on top of each other: same size.",
+              "Color 1 part: 1 third."],
+             [f"Draw the {shape} with 2 lines.", "Number the parts 1, 2, 3.", "Shade 1 part. Write 1 of 3 equal parts."],
+             "“3 equal parts. 1 part is a third, because 3 of them make the whole.”", [FB(3), SH(shape)])
+
+
+def S_no(parts, why):
+    return S([f"Cut a paper strip into the {parts} parts in the picture.", "Lay the parts on top of each other.", why],
+             ["Draw a bar in 3 equal parts above the picture.", "Compare the lines: they do not line up."],
+             "“A third needs 3 EQUAL parts.”", [FB(3), FB(parts if isinstance(parts, int) else 3)])
+
+
+SUPPORT = {
+    "prereq": [S_no(3, "They do not match: not equal."),
+               S(["Fold a paper circle in half.", "Check the 2 parts match.", "Color 1 part: 1 half."], ["Draw a circle with 1 line.", "Shade 1 part. Write 1 of 2."],
+                 "“2 equal parts. 1 is shaded: 1 half.”", [FB(2)]),
+               S(["Fold a paper strip into 3.", "Put 1 counter on each part.", "Count the counters: 3."], ["Draw the bar.", "Number the parts 1, 2, 3."],
+                 "“Count the parts, not the lines: 2 lines make 3 parts.”", [FB(3, 0), {"k": "counters", "n": 3}])],
+    "ido": [S3("circle"), S_no(3, "The middle part is bigger: not a third.")],
+    "wedo": [S3("square"),
+             S(["Fold a paper square in half and in half again: 4 parts.", "Fold a strip into 3 parts.", "Compare: 4 parts are quarters, not thirds."], ["Draw the square. Number the parts 1 to 4.", "Draw a bar in 3 parts under it."],
+               "“1 of 4 equal parts is a quarter, not a third.”", [FB(4), FB(3)]),
+             S(["Cut a paper triangle into its 3 parts.", "Lay them on top of each other: same size.", "3 equal parts: thirds."], ["Draw the triangle.", "Number the parts.", "Match: 2 halves, 3 thirds, 4 quarters."],
+               "“We name the parts by counting them: 3 equal parts are thirds.”", [SH("triangle"), FB(3)]),
+             S3("rectangle")],
+    "youdo": [S3("circle"), S3("rectangle"),
+              S(["Fold a paper circle in half.", "Count the parts: 2.", "1 part is 1 half."], ["Draw the circle with 1 line.", "Shade 1. Write 1 of 2 equal parts."],
+                "“2 equal parts make halves, not thirds.”", [FB(2), FB(3)]),
+              S(["Make each shape from paper.", "Count the parts. Lay them on top of each other.", "Keep the shapes with 3 equal parts and 1 colored."], ["Write the number of parts under each shape.", "Tick the ones with 3 equal parts."],
+                "“A third needs 3 parts AND equal parts.”", [FB(3), FB(4), SH("square", "triangle")]),
+              S(["Fold a paper circle in half and in half again.", "Count: 4 parts.", "4 equal parts are quarters."], ["Draw the circle.", "Number the parts 1 to 4."],
+                "“4 equal parts: quarters.”", [FB(4)]),
+              S3("rectangle"),
+              S(["Give 3 paper pieces the same size as the picture.", "Put them side by side.", "That is the whole: 3 thirds."], ["Draw the piece.", "Draw 2 more the same size next to it.", "Count: 3 thirds."],
+                "“1 third is 1 of 3 parts, so the whole is 3 of these.”", [FB(3, 1)]),
+              S(["Fold 2 strips the same length: one in 2, one in 3.", "Cut out 1 half and 1 third.", "Lay them on top of each other: the half is bigger."], ["Draw 2 bars the same length.", "Split one in 2, one in 3.", "Shade 1 part of each. Compare."],
+                "“The same whole in more parts makes smaller parts. 1 half is bigger than 1 third.”", [FB(2), FB(3)])],
+    "exit": [S3("rectangle"), S_no(3, "The last part is bigger: not a third.")],
+}
+for _sec, _lst in SUPPORT.items():
+    assert len(_lst) == len(L[_sec]), (_sec, len(_lst), len(L[_sec]))
+    for _p, _s in zip(L[_sec], _lst):
+        _p["guide"] = _p["guide"] + _gd_s(support=_s)
+
+L["warm4_guides"] = [
+    _gd_s(intro="In this box we add 9 and 6.", steps=["Start at 9.", "Make 10: 9 and 1.", "5 more: 15.", "Write 15."],
+          point="6 is 1 and 5. 9 + 1 makes 10, then 5 more is 15.", ell="Frame: “9 and 6 is ___.”", tier2="Fill a ten frame with 9, then add 6 counters.",
+          watch="Writing 14. Response: “Count the counters on the second frame.”",
+          tools=[{"k": "tenframe", "count": 10, "frames": 2, "count2": 5}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[9, 10, "+1"], [10, 15, "+5"]]}],
+          support=S(["Put 9 counters on a ten frame.", "Add 6: 1 fills the frame, 5 go on the next.", "10 and 5 is 15."], ["Draw a number line 5 to 20.", "Jump 1 to 10.", "Jump 5 to 15."],
+                    "“Make 10 first. 10 and 5 is 15.”", [{"k": "tenframe", "count": 10, "frames": 2, "count2": 5}, {"k": "partwhole", "whole": 6, "parts": [1, 5]}])),
+    _gd_s(intro="In this box we make 4 tens and 7 ones.", steps=["4 tens is 40.", "7 ones is 7.", "Write 47."],
+          point="4 tens and 7 ones is 47: the tens digit is 4, the ones digit is 7.", ell="Frame: “4 tens and 7 ones is ___.”",
+          tier2="Build it with rods and cubes.", watch="Writing 11 or 74. Response: “Tens first: forty-seven.”",
+          tools=[{"k": "bundles", "tens": 4, "ones": 7}, {"k": "pvchart", "cols": ["T", "O"], "digits": 47}],
+          support=S(["Take 4 rods and 7 cubes.", "Count: 10, 20, 30, 40, then 41 ... 47."], ["Draw 4 sticks and 7 dots.", "Write 47."],
+                    "“4 tens is 40. 7 more ones is 47.”", [{"k": "bundles", "tens": 4, "ones": 7}])),
+    _gd_s(intro="In this box we count in 10s.", steps=["Say 10, 20, 30.", "10 more is 40.", "Write 40."],
+          point="Counting in 10s adds 1 ten each time: 3 tens and 1 more ten is 4 tens, 40.", ell="Frame: “After 30 comes ___ in 10s.”",
+          tier2="Count bundles of 10 straws.", watch="Writing 31. Response: “We jump 10 each time.”",
+          tools=[{"k": "hundred", "multiples": 10}, {"k": "bundles", "tens": 4, "ones": 0}],
+          support=S(["Lay out bundles of 10 straws one at a time.", "Count: 10, 20, 30, 40."], ["Draw a number line 0 to 50.", "Jump 10 each time.", "Write where you land."],
+                    "“Each bundle is 10. 4 bundles is 40.”", [{"k": "bundles", "tens": 4, "ones": 0}, {"k": "numberline", "from": 0, "to": 50, "step": 10, "jumps": [[30, 40, "+10"]]}])),
+    _gd_s(intro="In this box we subtract 30 from 70.", steps=["70 is 7 tens.", "Take away 3 tens.", "4 tens is 40.", "Write 40."],
+          point="7 − 3 = 4, so 7 tens − 3 tens = 4 tens, 40.", ell="Frame: “7 tens take away 3 tens is ___ tens.”", tier2="Take 3 rods away from 7 rods.",
+          watch="Writing 4. Response: “4 what? 4 tens is 40.”",
+          tools=[{"k": "bundles", "tens": 7, "ones": 0}, {"k": "numberline", "from": 0, "to": 80, "step": 10, "jumps": [[70, 60, "−10"], [60, 50, "−10"], [50, 40, "−10"]]}],
+          support=S(["Take 7 bundles of 10 straws.", "Take away 3 bundles.", "Count in tens: 40."], ["Draw 7 sticks.", "Cross out 3.", "Count in tens: 10, 20, 30, 40."],
+                    "“7 tens take away 3 tens leaves 4 tens.”", [{"k": "bundles", "tens": 7, "ones": 0}])),
+]

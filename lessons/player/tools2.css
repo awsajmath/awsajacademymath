@@ -84,3 +84,12 @@
 .tk-cmonth b{font-size:16px;color:#888}
 .tk-cmonth small{font-size:15px;color:#555}
 .tk-cmonth.on{background:#fff3c4;border-color:#b8900a}
+/* sorter: cards to sort into boxes */
+.tk-spool{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;min-height:70px;padding:8px;border:2px dashed #b9c7d6;border-radius:12px;background:#f7f9fb}
+.tk-sboxes{display:flex;gap:10px;margin-top:10px}
+.tk-sbox{flex:1;min-height:180px;padding:6px;border:3px solid #1d2a3a;border-radius:12px;background:#fff;display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start;justify-content:center;cursor:pointer}
+.tk-sname{flex-basis:100%;text-align:center;font:700 20px Andika,sans-serif;color:#555}
+.tk-scard{font:700 30px Andika,sans-serif;min-width:76px;padding:6px 12px;border:3px solid #1d2a3a;border-radius:10px;background:#ffe08a;cursor:pointer}
+.tk-scard.sel{outline:4px dashed #2f6fbd;outline-offset:2px}
+.tk-scard.ok{background:#c8ecd2;border-color:#1E7B34}
+.tk-scard.no{background:#f8d0cc;border-color:#c0392b}

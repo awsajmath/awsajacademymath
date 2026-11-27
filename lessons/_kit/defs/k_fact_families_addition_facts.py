@@ -212,3 +212,74 @@ _wide3(L)
 from defs._kcap import pics_only as _pics_only, remove as _remove, wide_sents as _wide_sents
 _pics_only(L)
 _remove(L, "youdo", [1])          # whole 9, whole first: the same practice as ★★ problem 4 (whole first)
+
+
+# ---------- QA qw1 (27 Nov): visual / concrete support cards, warm-up teacher notes ----------
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+PW = lambda w, a, b: {"k": "partwhole", "whole": w, "parts": [a, b]}
+TF2 = lambda a, b: {"k": "tenframe", "count": a, "count2": b}
+
+
+def swap(a, b, first="part"):          # facts for parts a, b; whole a + b
+    w = a + b
+    facts = f"{a} + {b} = {w} and {b} + {a} = {w}" if first == "part" else f"{w} = {a} + {b} and {w} = {b} + {a}"
+    return _S([f"Put {a} red and {b} yellow counters on a part-whole mat: {a} in one part, {b} in the other.", f"Push them all into the whole: count {w}.",
+               f"Swap the 2 parts on the mat. Count the whole again: still {w}.", f"Say the facts: {facts}."],
+              [f"Draw a part-whole model: {w} on top, {a} and {b} below.", f"Draw {a} dots and {b} dots in 2 colors.", f"Touch part, part, whole for each fact."],
+              f"“Swapping the parts does not change the counters, so the whole is still {w}. The whole is all of it, the biggest number.”",
+              [PW(w, a, b), TF2(a, b)])
+
+
+for p, s in zip(L["prereq"], [
+    _S(["Put 4 counters in one part and 2 in the other on a part-whole mat.", "Slide them all into the whole.", "Count: 5, 6. The whole is 6."],
+       ["Draw 4 dots and 2 dots. Ring them all and count: 6."], "“The whole is all of it: 4 and 2 together make 6.”", [{"k": "partwhole", "whole": "?", "parts": [4, 2], "answer": 6}, TF2(4, 2)]),
+    _S(["Put 3 red and 1 yellow counter in a row.", "Count the red: 3. Count on the yellow: 4."], ["Draw 3 red dots and 1 yellow dot. Count them all."],
+       "“3 and 1 more is 4. The + puts the 2 parts together.”", [TF2(3, 1)]),
+    _S(["Build a tower of 6 cubes.", "Build 5 cubes and 1 cube and join them.", "Stand the towers side by side: the same."], ["Draw 6 dots. Ring 5 of them and 1 of them."],
+       "“= means is equal to: both sides are the same amount. 6 is the same as 5 and 1.”", [PW(6, 5, 1), TF2(5, 1)]),
+]): p["guide"] += _gd(support=s)
+for p, s in zip(L["ido"], [swap(4, 1), swap(5, 3, "whole")]): p["guide"] += _gd(support=s)
+d5 = _S(["Put 5 red and 5 yellow counters on a ten frame.", "Swap the colors: it still looks the same.", "Say the facts: 5 + 5 = 10 and 10 = 5 + 5."],
+        ["Draw a part-whole model: 10 on top, 5 and 5 below.", "Swap the parts: 5 and 5 again. Only 2 facts."],
+        "“Both parts are 5, so swapping them makes the same fact. A double has only 2 facts.”", [PW(10, 5, 5), TF2(5, 5)])
+t9 = _S(["Put 5 and 4 counters in the parts of a part-whole mat.", "Slide them into the whole: 9. 9 is the biggest number.", "Can 4 be all of it? No: 4 is a part."],
+        ["Draw the model: 9 on top. Write 9 = 5 + 4: the whole first."], "“The whole is all of it, so it is the biggest number. 4 cannot be the whole.”", [PW(9, 5, 4)])
+b10 = swap(6, 4, "whole"); b10["tools"] = [{"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [6, 4]}, TF2(6, 4)]
+b10["visual"] = ["Draw a bar of 10 on top. Split the bar below into 6 and 4.", "Write the whole first: 10 = 6 + 4, then 10 = 4 + 6."]
+for p, s in zip(L["wedo"], [swap(5, 4), b10, t9, d5]): p["guide"] += _gd(support=s)
+b3 = lambda first: dict(swap(2, 1, first), tools=[{"k": "barmodel", "mode": "partwhole", "whole": 3, "parts": [2, 1]}, TF2(2, 1)])
+c9 = _S(["Lay the cards 6, 9 and 3 on a part-whole mat.", "Put the biggest card, 9, in the whole.", "Put 6 and 3 in the parts. Check: 6 and 3 counters make 9."],
+        ["Draw the model with 9 on top, 6 and 3 below.", "Write the whole first: 9 = 6 + 3."], "“The whole is all of it, so it is the biggest card: 9.”",
+        [{"k": "partwhole", "whole": "?", "parts": [6, 3], "answer": 9}, TF2(6, 3)])
+for p, s in zip(L["youdo"], [swap(4, 2), b3("part"), b3("whole"), c9]): p["guide"] += _gd(support=s)
+e2 = _S(["Put 3 and 2 counters in the parts of a mat. Slide them into the whole: 5.", "Is 3 all of it? No: 5 is the whole."], ["Draw the model: 5 on top, 3 and 2 below. Write 5 = 3 + 2."],
+        "“The whole is the biggest number. 3 is a part, so 3 = 5 + 2 is not right.”", [PW(5, 3, 2)])
+for p, s in zip(L["exit"], [swap(6, 1, "whole"), e2]): p["guide"] += _gd(support=s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count forwards.", steps=["Read 4, 5, 6.", "Say the next number: 7.", "Write 7."], point="Counting forwards, each number is 1 more.",
+        ell="Frame: “After 6 comes ___.”", tier2="Count along a number track with a finger.", watch="Writing 8. Response: “Say each number. Touch each box.”",
+        tools=[{"k": "numbertrack", "from": 1, "to": 10, "marker": 6}],
+        support=_S(["Build towers of 4, 5 and 6 cubes.", "Make the next tower: 1 more cube, 7."], ["Number track 1 to 10: step 1 right from 6."],
+                   "“Each number is 1 more than the one before: 6, 7.”", [{"k": "numbertrack", "from": 1, "to": 10, "marker": 6}])),
+    _gd(intro="In this box we find the row with more.", steps=["Match the top and bottom counters 1 to 1.", "The top row has some left over.", "Circle the top row."],
+        point="The row with counters left over after matching has more.", ell="Frame: “The top row has more.”", tier2="Put real counters in 2 rows and match them.",
+        watch="Circling the longer-looking row without matching. Response: “Match them 1 to 1.”", tools=[{"k": "counters", "n": 6, "rows": 6}],
+        support=_S(["Make a row of 6 red counters and a row of 4 yellow counters.", "Match them 1 to 1.", "2 red are left over: the red row has more."],
+                   ["Draw lines to match the dots. Ring the ones left over."], "“6 is 2 more than 4. The row with some left over has more.”", [{"k": "compare", "a": 6, "b": 4}])),
+    _gd(intro="In this box we find the bigger number.", steps=["Read 17 and 12.", "Both have 1 ten. 7 ones is more than 2 ones.", "Circle 17."],
+        point="17 and 12 both have 1 ten, so the ones decide: 17 is bigger.", ell="Frame: “17 is bigger than 12.”", tier2="Find both on a number track: the one further right is bigger.",
+        watch="Circling 12. Response: “Which comes later when we count?”", tools=[{"k": "compare", "a": 17, "b": 12}],
+        support=_S(["Put 17 and 12 counters on 2 double ten frames.", "Both have 1 full frame. Compare the rest: 7 and 2."], ["Number track 10 to 20: ring 12 and 17. 17 is further right."],
+                   "“17 comes after 12 when we count, so 17 is bigger.”", [{"k": "compare", "a": 17, "b": 12}, {"k": "numbertrack", "from": 10, "to": 20}])),
+    _gd(intro="In this box we read the number the arrow is on.", steps=["Count the tens along the line: 10, 20 ... 70.", "The arrow is on 70.", "Write 70."],
+        point="Each mark on this line is 10 more, so we count in 10s.", ell="Frame: “The arrow is on ___.”", tier2="Count ten rods: 10, 20, 30 ... 70.",
+        watch="Writing 7. Response: “Each mark is a ten. 7 tens is 70.”", tools=[{"k": "numberline", "from": 0, "to": 100, "step": 10, "marks": [70]}],
+        support=_S(["Lay ten rods in a line. Count in 10s as you touch each one: 10 to 70."], ["Point to each mark on the line and say 10, 20 ... 70."],
+                   "“The marks go up in 10s. 7 jumps of 10 is 70.”", [{"k": "numberline", "from": 0, "to": 100, "step": 10, "marks": [70]}, {"k": "bundles", "tens": 7, "ones": 0}])),
+]

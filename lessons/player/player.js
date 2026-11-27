@@ -688,7 +688,12 @@
   /* number line: cfg from, to, step, labels ("all" | "ends" | "none" | [values]), marks ([values] or {at, show:"?", label, answer}),
      jumps ([[from, to, "label", answer?]], shown one at a time), open (no ticks), den (fraction ticks), decimals (places) */
   function numberLine(raw) {
-    const c = cfgOf(raw), C = c || {}, W = 1000;
+    const c = cfgOf(raw), W = 1000;
+    let C = c || {};
+    // mark: one mark (another name for marks); step "1/4" (a unit fraction) draws fraction ticks, as den 4 does
+    if (C.marks == null && C.mark != null) C = Object.assign({}, C, { marks: [C.mark] });
+    const sf = typeof C.step === 'string' && C.step.trim().match(/^1\s*\/\s*(\d+)$/);
+    if (sf && C.den == null) C = Object.assign({}, C, { den: +sf[1] });
     const D0 = int(C.den, 0), frac = D0 >= 2, open = !!C.open;
     const jumps = (Array.isArray(C.jumps) ? C.jumps : []).filter(j => Array.isArray(j))
       .map(j => ({ a: parseNum(j[0]), b: parseNum(j[1]), t: j[2] == null ? '' : String(j[2]), ans: j[3] }))
@@ -696,6 +701,10 @@
     const marks = (Array.isArray(C.marks) ? C.marks : C.marks == null ? [] : [C.marks])
       .map(m => m && typeof m === 'object' ? { v: parseNum(m.at), q: m.show === '?', t: m.label, ans: m.answer } : { v: parseNum(m) })
       .filter(m => Number.isFinite(m.v));
+    // answers [..] go to the "?" marks in order; answer goes to the only "?" mark
+    const qm = marks.filter(m => m.q);
+    qm.forEach((m, i) => { if (m.ans == null && Array.isArray(C.answers) && C.answers[i] != null) m.ans = C.answers[i]; });
+    if (qm.length === 1 && qm[0].ans == null && C.answer != null && !jumps.some(j => j.t === '?')) qm[0].ans = C.answer;
     const setVals = Array.isArray(C.labels) ? nums(C.labels) : null;
     const vs = jumps.reduce((l, j) => l.concat([j.a, j.b]), []).concat(marks.map(m => m.v), setVals || []);
     let a0 = c ? num(C.from, NaN) : 0, z0 = c ? num(C.to, NaN) : 50;
@@ -788,6 +797,14 @@
           const r = rev.has(k);
           let s = `<g data-q="${k}" style="cursor:pointer"><rect x="${cx - w / 2}" y="${y}" width="${w}" height="${h}" rx="8" fill="${r ? '#e6f4ea' : '#fff7d6'}" stroke="${r ? '#1E7B34' : '#C0392B'}" stroke-width="3"${r ? '' : ' stroke-dasharray="8 5"'}/>`;
           if (!r) s += `<text x="${cx}" y="${y + h / 2 + 12}" font-size="34" font-weight="700" text-anchor="middle" fill="#C0392B">?</text>`;
+          else if (ans != null && /^[+−-]?\s*(\d+\s+)?\d+\/\d+$/.test(String(ans).trim())) {
+            // a fraction answer is drawn stacked (sign and whole number, then numerator over denominator)
+            const m = String(ans).trim().match(/^([+−-]?)\s*(?:(\d+)\s+)?(\d+)\/(\d+)$/), pre = m[1] + (m[2] || ''), F = Math.min(20, (h - 8) / 2.3);
+            const fw = Math.max(m[3].length, m[4].length) * F * 0.62 + 8, pw = pre ? pre.length * 17 + 4 : 0, x0 = cx - (pw + fw) / 2, fx = x0 + pw + fw / 2, cy = y + h / 2;
+            if (pre) s += `<text x="${x0}" y="${cy + 10}" font-size="28" font-weight="700" fill="#1E7B34">${esc(pre)}</text>`;
+            s += `<text x="${fx}" y="${cy - 4}" font-size="${F}" font-weight="700" text-anchor="middle" fill="#1E7B34">${m[3]}</text><line x1="${fx - fw / 2 + 2}" y1="${cy}" x2="${fx + fw / 2 - 2}" y2="${cy}" stroke="#1E7B34" stroke-width="2.5"/>` +
+              `<text x="${fx}" y="${cy + F + 1}" font-size="${F}" font-weight="700" text-anchor="middle" fill="#1E7B34">${m[4]}</text>`;
+          }
           else if (ans != null) s += `<text x="${cx}" y="${y + h / 2 + 11}" font-size="30" font-weight="700" text-anchor="middle" fill="#1E7B34">${esc(ans)}</text>`;
           else s += L.svg(cx, y + 4, '#1E7B34');
           return s + '</g>';
@@ -911,10 +928,18 @@
     }],
     numberline: ['📏 Number line', cfg => numberLine(cfg)],
     tenframe: ['🔟 Ten frame', cfg => {
-      const c = cfgOf(cfg); if (!c) return addPiece('tenframe');
+      let c = cfgOf(cfg); if (!c) return addPiece('tenframe');
+      if (c.count == null && c.n != null) c = Object.assign({}, c, { count: c.n });   // n: another name for count
       if (c.five) {
         const f = Array(5).fill(0); for (let i = 0; i < clamp(int(c.count, 0), 0, 5); i++) f[i] = 1;
         return showPieces('tenframe', [Object.assign({ k: 'tenframe', f }, placeAt(330, 70))], 'Five frame: tap a box to put a counter in it');
+      }
+      // more than 2 frames (frames 3, or count over 20): one ten frame per 10, filled in order, 2 frames to a row
+      const nf = Math.max(int(c.frames, 0), Math.ceil(int(c.count, 0) / 10));
+      if (nf > 2 && !Number.isFinite(parseNum(c.count2))) {
+        const k = clamp(nf, 3, 10), tot = clamp(int(c.count, 0), 0, k * 10), o = placeAt(680, Math.ceil(k / 2) * 145), list = [];
+        for (let i = 0; i < k; i++) { const f = Array(10).fill(0); for (let j = 0; j < clamp(tot - i * 10, 0, 10); j++) f[j] = 1; list.push({ k: 'tenframe', f, x: o.x + (i % 2) * 345, y: o.y + Math.floor(i / 2) * 145 }); }
+        return showPieces('tenframe', list, k + ' ten frames: tap a box to put a counter in it');
       }
       const cnt = clamp(int(c.count, 0), 0, 20), has2 = Number.isFinite(parseNum(c.count2));
       const two = int(c.frames, 0) === 2 || has2 || cnt > 10;
@@ -924,8 +949,24 @@
       for (let i = 0; i < q; i++) f[10 + i] = has2 ? 2 : 1;          // a second number gets the other color
       showPieces('tenframe', [Object.assign({ k: 'tenframe', f }, placeAt(330, two ? 290 : 135))], (two ? 'Double ten frame' : 'Ten frame') + ': tap a box to put a counter in it');
     }],
-    rod: ['▮ Ten rod', () => addPiece('rod')],
-    cube: ['▪ One cube', () => addPiece('cube')],
+    // rod: n ten rods side by side; with no cfg one rod, as before
+    rod: ['▮ Ten rod', cfg => {
+      const c = cfgOf(cfg), n = c ? clamp(int(c.n != null ? c.n : c.count, 1), 1, 20) : 0; if (!n) return addPiece('rod');
+      const o = placeAt(n * 44, 280), list = []; for (let i = 0; i < n; i++) list.push({ k: 'rod', x: o.x + i * 44, y: o.y });
+      showPieces('rod', list, n + (n === 1 ? ' ten rod' : ' ten rods'));
+    }],
+    // cube: towers [4, 6] (cube towers side by side), or n / count cubes in one tower; with no cfg one cube, as before
+    cube: ['▪ One cube', cfg => {
+      const c = cfgOf(cfg); if (!c) return addPiece('cube');
+      let tw = nums(c.towers).map(x => clamp(Math.round(x), 0, 20));
+      if (!tw.length) { const n = int(c.n != null ? c.n : c.count, 0); if (n > 0) tw = [clamp(n, 1, 30)]; }
+      if (!tw.length) return addPiece('cube');
+      const S = 28, G = 70, hi = Math.max(1, ...tw), o = placeAt(tw.length * G, hi * S), list = [];
+      tw.forEach((h, i) => { for (let j = 0; j < h; j++) list.push({ k: 'cube', x: o.x + i * G, y: o.y + (hi - 1 - j) * S }); });
+      showPieces('cube', list, tw.length > 1 ? 'Cube towers: ' + tw.join(' and ') : tw[0] + (tw[0] === 1 ? ' cube' : ' cubes'));
+    }],
+    // cubes: the cube towers (towers [4, 6], or n)
+    cubes: ['▪ Cube towers', cfg => TOOLS.cube[1](cfgOf(cfg) ? cfg : { k: 'cubes', towers: [5, 3] })],
     counters: ['🔴 Counter', cfg => {
       const c = cfgOf(cfg); if (!c) return addPiece('red');
       const n = clamp(int(c.n, 10), 1, 100), col = c.color === 'yellow' ? 'yellow' : 'red';
@@ -940,8 +981,14 @@
     pvchart: ['▥ Place value chart', cfg => {
       const c = cfgOf(cfg);
       if (!c) { if (mode === 'sheet') setMode('slides'); (pieces[cur] = pieces[cur] || []).unshift({ k: 'pvchart', x: 380, y: 300 }); store('pieces', pieces); renderPieces(); setTool('point'); return; }
-      const cols = pvCols(c), w = cols.length * pvW(cols.length) + 6, h = 376;
-      showPieces('pvchart', [{ k: 'pvchart', cols, n: pvCounts(cols, c.digits), x: Math.max(20, (1600 - w) / 2), y: Math.max(110, 900 - h - 40) }],
+      const d = c.digits != null ? c.digits : c.n != null ? c.n : c.value, g = pvDigits(d);
+      let cols = pvCols(Object.assign({}, c, { digits: d }));
+      if (g && Array.isArray(c.cols) && c.cols.length) {     // never lose a digit: add the columns the number needs
+        const es = cols.map(pvPlace).filter(Boolean).map(p => p.e), ih = clamp(g.ip.replace(/^0+/, '').length - 1, 0, 6), fl = -Math.min(3, g.fp.length);
+        if (es.length) { const hi = Math.max(ih, ...es), lo = Math.min(fl, ...es); cols = []; for (let e = hi; e >= lo; e--) cols.push(E2C[e]); }
+      }
+      const w = cols.length * pvW(cols.length) + 6, h = 376;
+      showPieces('pvchart', [{ k: 'pvchart', cols, n: pvCounts(cols, d), x: Math.max(20, (1600 - w) / 2), y: Math.max(110, 900 - h - 40) }],
         'Place value chart: tap a column to add a counter, tap a counter to take it away');
     }],
     timer: ['⏱ Timer', () => panel('p-timer', 'Timer', b => {
@@ -954,9 +1001,12 @@
     grid: ['▦ Grid paper', cfg => {
       const c = cfgOf(cfg), C = c ? clamp(int(c.cols, 0), 0, 40) : 0, R = c ? clamp(int(c.rows, 0), 0, 30) : 0;
       if (!C && !R) { paper.className = paper.className === 'grid' ? '' : 'grid'; return; }   // no size: the whole-slide grid paper, on or off
-      const cc = C || 10, rr = R || 10, sq = clamp(Math.floor(Math.min(64, 1300 / cc, 700 / rr)), 20, 64);
-      showPieces('grid', [Object.assign({ k: 'gridp', c: cc, r: rr, sq }, placeAt(cc * sq + 4, rr * sq + 4))], `Grid paper ${cc} × ${rr}: tap a square to shade it`);
+      const cc = C || 10, rr = R || 10, sq = clamp(Math.floor(Math.min(64, 1300 / cc, 700 / rr)), 20, 64), sp = clamp(int(c.split, 0), 0, cc);
+      const sh = []; if (sp && sp < cc) for (let i = 0; i < cc * rr; i++) if (i % cc < sp) sh.push(i);     // split: the first columns shaded
+      showPieces('grid', [Object.assign({ k: 'gridp', c: cc, r: rr, sq, sh }, placeAt(cc * sq + 4, rr * sq + 4))], (c.label ? c.label + ': ' : '') + `Grid paper ${cc} × ${rr}: tap a square to shade it`);
     }],
+    // area tiles: a grid of square tiles to shade (cols, rows; 6 × 4 when not given)
+    areatiles: ['▦ Area tiles', cfg => { const c = cfgOf(cfg) || {}; TOOLS.grid[1](Object.assign({ cols: 6, rows: 4 }, c, { k: 'areatiles' })); }],
     dots: ['⠿ Dot paper', () => { paper.className = paper.className === 'dots' ? '' : 'dots'; }],
   };
   // Lesson-specific tools can be added by a lesson: window.LESSON_TOOLS_EXTRA = { key: [label, fn] }

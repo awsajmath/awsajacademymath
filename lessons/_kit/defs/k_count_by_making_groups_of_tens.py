@@ -42,13 +42,13 @@ L = dict(
     ido=[
         dict(wide=True, prompt="Count the groups of ten. Count the ones.", svg=loops("apple", 4, 2, s=30, gpr=2), work=frs(GT, TOT), a="4; 2; 42",
              notes="4 groups of ten: 10, 20, 30, 40. Then the ones: 41, 42. 42 in total."),
-        dict(prompt="Circle groups of ten. Count.", svg=rows10("frog", 23, s=36, per=5), work=fr(TOT), a="23",
+        dict(prompt="Circle groups of ten. Count.", svg=rows10("frog", 23, s=36), work=fr(TOT), a="23",
              notes="Circle each row of 10: 2 groups of ten. 3 more. Count: 10, 20, 21, 22, 23."),
     ],
     wedo=[
         dict(prompt="Each pack has 10 pencils. Count the pencils.", svg=pencil_packs(3, 4, s=1.2), work=fr(TOT), a="34",
              notes="3 packs of ten: 10, 20, 30. 4 loose pencils: 31, 32, 33, 34."),
-        dict(prompt="Circle groups of ten. Count.", svg=rows10("ball", 41, s=32, per=5), work=fr(TOT), a="41",
+        dict(prompt="Circle groups of ten. Count.", svg=rows10("ball", 41, s=32), work=fr(TOT), a="41",
              notes="4 rows of 10: 10, 20, 30, 40. 1 more: 41."),
         dict(prompt="Kim has packs. Max has loose pencils. Who has more?",
              svg=named([pencil_packs(2, 4, s=1.0), pencil_packs(0, 24, s=0.8)], ["Kim", "Max"], gap=50),
@@ -62,8 +62,8 @@ L = dict(
         dict(stars=1, prompt="Count the groups of ten.", svg=loops("star", 2, 5, s=30, gpr=2), work=fr("{B} tens"), a="2"),
         dict(stars=1, prompt="Count the groups of ten. Write the total.", svg=loops("apple", 3, 0, s=30, gpr=2), work=fr(TOT), a="30"),
         dict(stars=1, prompt="Each pack has 10 pencils. Count the pencils.", svg=pencil_packs(4, 3, s=1.1), work=fr(TOT), a="43"),
-        dict(stars=2, prompt="Circle groups of ten. Count.", svg=rows10("frog", 32, s=34, per=5), work=fr(TOT), a="32"),
-        dict(stars=2, prompt="Circle groups of ten. Circle the number.", svg=rows10("ball", 27, s=34, per=5), work=mc(["207", "27", "72"]),
+        dict(stars=2, prompt="Circle groups of ten. Count.", svg=rows10("frog", 32, s=34), work=fr(TOT), a="32"),
+        dict(stars=2, prompt="Circle groups of ten. Circle the number.", svg=rows10("ball", 27, s=34), work=mc(["207", "27", "72"]),
              a="b) 27"),
         dict(stars=2, prompt="Each rod is 10 cubes. Count the cubes.", svg=rods(3, 5, s=22), work=fr(TOT), a="35"),
         dict(stars=3, prompt="Count the counters.", svg=frames_grid([10, 10, 10, 6], cell=34), work=fr(TOT), a="36"),
@@ -135,7 +135,7 @@ attach(L, {
           "Frame: “There are 4 tens and 2 ones. There are 42 in total.”", "Use 4 bundles of 10 straws and 2 straws.",
           "Writing 6 (4 + 2). Response: “Each loop is ten. Count in tens.”",
           say="“How many groups of ten? How many more?”", student="“There are 42 in total.”", tools=[BU(4, 2)]),
-        N("In this problem we make the groups of ten ourselves.", "2 rows of 5 frogs make 10. Circle them: 1 ten.",
+        N("In this problem we make the groups of ten ourselves.", "1 row of 10 frogs is 1 ten. Circle it.",
           ["Count 10 frogs. Circle them.", "Do it again.", "Count: 10, 20, 21, 22, 23.", "Write 23."],
           "Frame: “There are 2 tens and 3 ones.”", "Cover the ones with a hand while you count the tens.",
           "Circling 9 or 11. Response: “Count that group. Is it really ten?”", tools=[BU(2, 3)]),
@@ -146,7 +146,7 @@ attach(L, {
           "Partner A counts the packs, partner B counts on the ones.", "Use real bundles of 10 straws.",
           "Writing 304. Response: “3 tens is 30. The 4 goes where the 0 is: 34.”", tools=[BU(3, 4)]),
         N("In this problem we circle 4 groups of ten.", "4 groups of ten and 1 more is 41.",
-          ["Circle 10 balls (2 rows). Do it 4 times.", "Count in tens: 10, 20, 30, 40.", "Count on: 41."], "Frame: “There are 41 in total.”",
+          ["Circle a row of 10 balls. Do it 4 times.", "Count in tens: 10, 20, 30, 40.", "Count on: 41."], "Frame: “There are 41 in total.”",
           "Put a finger on each ball as you count a row.", "Writing 14. Response: “Groups of ten first, then the ones.”",
           tools=[BU(4, 1)]),
         N("In this problem we compare packs and loose pencils.", "2 packs and 4 is 24. 24 loose pencils is also 24. Same number.",
@@ -179,16 +179,99 @@ attach(L, {
           tell="“A rod is 10 cubes.”", tools=[BU(3, 5)]),
         N("In this problem we count full ten frames.", "3 full frames are 30. 6 more: 36.", ["Check each frame: full is 10.", "Count: 10, 20, 30.", "Count on: 31 to 36."],
           "Frame: “There are 36 in total.”", "Use real ten frames and counters.", "Writing 40 (counts the last frame as ten). Response: “Is it full?”",
-          tell="“Check each frame. Is it full?”", reveals="Checks a frame is full before counting it as ten. Skip if overloaded.", tools=[TF_(10)]),
+          tell="“Check each frame. Is it full?”", reveals="Checks a frame is full before counting it as ten. Skip if overloaded.", tools=[BU(3, 6), TF_(6)]),
         N("In this problem there is no picture.", "4 groups of ten is 40. 5 more is 45.", ["Say 10, 20, 30, 40.", "Count on 5: 45.", "Circle 45."],
           "Frame: “4 groups of ten and 5 more is 45.”", "Build it with 4 bundles and 5 straws.", "Circling 405. Response: “4 tens is 40. The 5 goes in place of the 0.”",
           tell="“Build it first if you need to.”", reveals="Groups of ten without a picture. Skip if overloaded.", tools=[BU(4, 5)]),
     ],
     "exit": [
         N("In this problem we circle groups of ten.", "3 groups of ten and 4 more: 34.", ["Circle 3 tens.", "Count on the ones."],
-          "Read the question aloud.", "Read aloud; no prompting.", "Writing 304 or 7. Note it.", reveals="3, 4, 34: groups into tens."),
+          "Read the question aloud.", "Read aloud; no prompting.", "Writing 304 or 7. Note it.", reveals="3, 4, 34: groups into tens.", tools=[BU(3, 4)]),
         N("In this problem we check Tiny's frames.", "The frames hold 8 and 9: not full, so not tens. 8, 9 and 4 is 21.",
           ["Check each frame.", "Count all: 21."], "Read the question aloud.", "Read aloud.", "Agreeing with Tiny. Note it.",
-          reveals="Checks a group really is ten."),
+          reveals="Checks a group really is ten.", tools=[{"k": "tenframe", "count": 8, "count2": 9, "frames": 2}, {"k": "counters", "n": 21}]),
     ],
 })
+
+# ---------- Visual / concrete support cards + warm-up wording and tools (QA qw1, 26 Nov additions) ----------
+from lessons import _gd
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+        for p, c in zip(L[sec], lst):
+            kw = dict(getattr(p["guide"], "kw", {}) or {}); kw["support"] = c; p["guide"] = gd(**kw)
+
+
+def T(t, o, things="straws"):
+    """support card: make t tens and o ones from real things."""
+    tens = ", ".join(str(10 * i) for i in range(1, t + 1))
+    on = ", ".join(str(10 * t + i) for i in range(1, o + 1))
+    conc = [f"Count out 10 {things}. Put a band round them: 1 ten.", f"Make {t} bundles like that." if t > 1 else "That is 1 bundle.",
+            f"Put {o} loose {things} beside them." if o else "No loose ones.", f"Count the bundles: {tens}." + (f" Count on: {on}." if o else "")]
+    vis = [f"Draw {t} long rods (one for each ten).", f"Draw {o} small dots for the ones." if o else "No dots: no ones.",
+           f"Write 10 on each rod. Count: {tens}" + (f", then {on}." if o else ".")]
+    return S(conc, vis, f"“{t} tens and {o} ones. {10 * t + o} in total.”", [{"k": "bundles", "tens": t, "ones": o}, {"k": "tenframe", "count": 10}])
+
+
+_support(L, {
+    "prereq": [
+        S(["Put 1 counter in each square of a ten frame.", "Count as you place them: 1 to 10.", "Every square is full: 10."],
+          ["Cross off each counter as you count."], "“A full ten frame is 10.”", [{"k": "tenframe", "count": 10}]),
+        S(["Hold up 1 bundle of 10 straws: 10.", "Add a bundle each time: 20, 30.", "One more bundle: 40."],
+          ["Draw 4 rods.", "Write 10, 20, 30, 40 under them."], "“Each bundle is 10. Count in 10s.”",
+          [{"k": "bundles", "tens": 4, "ones": 0}, {"k": "hundred", "multiples": 10}]),
+        S(["Put 10 cubes in a hoop.", "Count each cube as you take it out: 1 to 10."], ["Cross off each ball in the loop as you count."],
+          "“The loop holds 10. That is 1 ten.”", [{"k": "counters", "n": 10, "rows": 5}]),
+    ],
+    "ido": [T(4, 2, "apples"), T(2, 3, "cubes")],
+    "wedo": [T(3, 4, "pencils"), T(4, 1, "cubes"),
+             S(["Make Kim's: 2 bundles of 10 straws and 4 straws.", "Give Max 24 loose straws.", "Bundle Max's straws into tens: 2 tens and 4.", "They match: the same."],
+               ["Draw Kim's 2 rods and 4 dots.", "Ring Max's pencils in groups of 10.", "Both: 2 tens and 4 ones, 24."],
+               "“Packed or loose, 24 is 24.”", [{"k": "bundles", "tens": 2, "ones": 4}, {"k": "counters", "n": 24}]),
+             S(["Count 10 cubes into a cup, then 9 into another.", "Is the second cup a ten? No, 9.", "Add 4 more. Count all: 23."],
+               ["Write the number in each loop: 10, 9.", "Only one loop is a ten.", "10, then count on 9 and 4: 23."],
+               "“A ten must have 10. Count every group.”", [{"k": "counters", "n": 23}, {"k": "bundles", "tens": 2, "ones": 3}])],
+    "youdo": [T(2, 5, "stars"), T(3, 0, "apples"), T(4, 3, "pencils"), T(3, 2, "cubes"), T(2, 7, "cubes"), T(3, 5, "cubes"),
+              S(["Fill 3 ten frames: 10 each.", "Put 6 on the last frame.", "Count the full frames: 10, 20, 30. Count on: 31 to 36."],
+                ["Draw a ring round each full frame.", "Write 10 on each full frame and 6 on the last.", "10, 20, 30, then 36."],
+                "“Only a full frame is a ten.”", [{"k": "bundles", "tens": 3, "ones": 6}, {"k": "tenframe", "count": 6}]),
+              T(4, 5, "straws")],
+    "exit": [T(3, 4, "crayons"),
+             S(["Put 8, 9 and 4 counters on 3 ten frames.", "Is any frame full? No.", "Move counters to fill a frame: 10, then 11 more: 21."],
+               ["Write 8, 9, 4 under the frames.", "No frame is full: no tens yet.", "Count all: 21."],
+               "“A ten frame is a ten only when it is full.”", [{"k": "tenframe", "count": 8, "count2": 9, "frames": 2}, {"k": "counters", "n": 21}])],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="Count the stars.", steps=["Touch each star once.", "Say one number for each star.", "Write 7."],
+        point="The last number we say tells how many.", ell="Frame: “There are 7 stars.”", tier2="Put a counter on each star.",
+        watch="Counting a star twice. Response: “Touch each one once.”", tools=[{"k": "objects", "kind": "star", "n": 7}],
+        support=S(["Put 7 counters in a line.", "Move each one as you count it."], ["Cross off each star as you count it."],
+                  "“Touch, then say the number.”", [{"k": "counters", "n": 7}])),
+    _gd(intro="Find the triangle.", steps=["Look at each shape.", "Count the sides: 3.", "Circle the triangle."],
+        point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 sides.”",
+        tier2="Hold a real triangle block. Run a finger along each side.", watch="Circling the square. Response: “Count the sides.”",
+        tools=[{"k": "shapes2d", "shapes": ["circle", "triangle", "square"]}],
+        support=S(["Feel a triangle, a circle and a square block.", "Count the sides of each."], ["Trace the triangle. Number its sides 1, 2, 3."],
+                  "“A triangle has 3 sides.”", [{"k": "shapes2d", "shape": "triangle", "show": ["sides"]}])),
+    _gd(intro="Which is heavier: the cup or the book?", steps=["Look at the scale.", "The heavy side goes down.", "Circle the book."],
+        point="On a balance the heavier object goes down.", ell="Frame: “The book is heavier.” Gesture: hands up and down.",
+        tier2="Hold a cup in one hand and a book in the other.", watch="Circling the side that is up. Response: “Heavy goes down.”",
+        tools=[{"k": "scale", "mode": "balance", "left": ["cup"], "right": ["teddy"]}],
+        support=S(["Hold a cup and a book, one in each hand.", "Which hand goes down? The book: heavier."], ["Point to the low pan.", "Draw a down arrow by the book."],
+                  "“The heavier one goes down.”", [{"k": "scale", "mode": "balance", "left": ["cup"], "right": ["teddy"]}])),
+    _gd(intro="Take 2 away from 5.", steps=["Show 5 fingers.", "Fold down 2.", "Count what is left: 3.", "Write 3."],
+        point="Take away means some go; we count what is left.", ell="Frame: “5 take away 2 is 3.”", tier2="Use 5 real cubes.",
+        watch="Writing 7 (adding). Response: “Take away: do we get more or fewer?”",
+        tools=[{"k": "fingers", "n": 5}, {"k": "numberline", "from": 0, "to": 5, "jumps": [[5, 4, "−1"], [4, 3, "−1"]]}],
+        support=S(["Put 5 cubes in a row.", "Take 2 away.", "Count the cubes left: 3."], ["Draw 5 dots.", "Cross out 2.", "Count the dots left: 3."],
+                  "“5, take away 2. How many are left?”", [{"k": "counters", "n": 5}, {"k": "fingers", "n": 5}])),
+]

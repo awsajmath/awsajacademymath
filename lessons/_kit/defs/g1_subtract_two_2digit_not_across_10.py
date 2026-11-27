@@ -231,7 +231,7 @@ L["warm4"] = [
     W(calc("9 + 6"), "15", "9 + 6 = ___", "Add", "fluency", calc=True),
     W(f'Circle the number <b>after</b> 69.{_picks(68, 70, 79)}', "70", "Circle the number after 69: 68, 70, 79.", "Place value", "last month"),
     W(f'How much money?{coins_svg([10, 10, 5], grade="Grade 1")}<p class="frame">{BOX} dirhams</p>', "25 dirhams", "10 dh + 10 dh + 5 dh = ___ dirhams", "Money", "last term"),
-    W(calc("68 − 20"), "48", "68 − 20 = ___", "Subtract", "last week", calc=True),
+    W(calc("60 − 20"), "40", "60 − 20 = ___", "Subtract", "last week", calc=True),
 ]
 PV = lambda n: {"k": "pvchart", "cols": ["T", "O"], "digits": n}
 BAR = lambda w, p: {"k": "barmodel", "mode": "partwhole", "whole": w, "parts": [p, "?"]}
@@ -339,9 +339,9 @@ L["warm4_guides"] = [
           tools=[{"k": "coins", "coins": [10, 10, 5], "price": "25 dh"}],
           support=_s(["Put out 10 dh, 10 dh and 5 dh coins.", "Touch each coin and count on: 10, 20, 25."], ["Draw a number line 0 to 25.", "Jump 10, 10, then 5."], "“We count what each coin is worth, not how many coins.”",
                      [{"k": "coins", "coins": [10, 10, 5]}, {"k": "numberline", "from": 0, "to": 30, "step": 5, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 25, "+5"]]}])),
-    _gd26(intro="In this box we take 20 from 68.", steps=["20 is 2 tens.", "6 tens − 2 tens = 4 tens.", "The ones stay: 48."], point="Only the tens change when we take away tens.",
-          ell="Frame: “6 tens − 2 tens = ___ tens.”", tier2="Base 10: take 2 rods.", watch="Writing 66. Response: “20 is 2 tens. Take rods.”",
-          tools=[PV(68), {"k": "bundles", "tens": 6, "ones": 8}],
-          support=_s(["Build 68: 6 rods, 8 cubes.", "Take away 2 rods.", "4 rods and 8 cubes: 48."], ["Find 68 on a 100 square.", "Move up 2 rows: 58, 48."], "“20 is 2 tens. The 8 ones do not change.”",
-                     [{"k": "bundles", "tens": 6, "ones": 8}, {"k": "hundred", "shade": [68, 58, 48]}])),
+    _gd26(intro="In this box we take 20 from 60.", steps=["60 is 6 tens. 20 is 2 tens.", "6 tens − 2 tens = 4 tens.", "Write 40."], point="We take away tens like ones: 6 tens − 2 tens = 4 tens, and 4 tens is 40.",
+          ell="Frame: “6 tens − 2 tens = ___ tens.”", tier2="Base 10: take 2 rods.", watch="Writing 4. Response: “4 tens. What is that worth?”",
+          tools=[PV(60), {"k": "bundles", "tens": 6, "ones": 0}],
+          support=_s(["Build 60: 6 rods.", "Take away 2 rods.", "4 rods: 40."], ["Draw a number line 0 to 60 in tens.", "Jump back 10, then 10 again."], "“6 tens take away 2 tens is 4 tens: 40.”",
+                     [{"k": "bundles", "tens": 6, "ones": 0}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "jumps": [[60, 50, "−10"], [50, 40, "−10"]]}])),
 ]

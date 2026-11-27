@@ -108,16 +108,16 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: 1 more, next and cou
 attach(L, {
     "prereq": [
         N("In this problem we say what comes next.", "After 4 comes 5.", ["Read 2, 3, 4.", "Say the next number: 5."], "Frame: “After 4 comes 5.”",
-          "Point along a number track.", "Writing 6. Response: “Say 2, 3, 4 and the next one.”", tools=[NT(0, 10)]),
+          "Point along a number track.", "Writing 6. Response: “Say 2, 3, 4 and the next one.”", tools=[NT(2, 5, hide=[5])]),
         N("In this problem we count counters.", "5 in the top row and 1 more: 6.", ["Count the top row: 5.", "Count on: 6."], "Frame: “There are 6 counters.”",
           "Touch each counter once.", "Counting one twice. Response: “Touch each one once.”", tools=[TF_T(6)]),
         N("In this problem we find the number after.", "After 3 is 4: the next number.", ["Count 1, 2, 3.", "The next is 4.", "Circle 4."], "Frame: “After 3 comes 4.”",
-          "Count on fingers.", "Circling 2. Response: “2 comes before 3.”", stuck="Gate: if this fails, count on the 0 to 10 track first.", tools=[NT(0, 10)]),
+          "Count on fingers.", "Circling 2. Response: “2 comes before 3.”", stuck="Gate: if this fails, count on the 0 to 10 track first.", tools=[NT(1, 6, marker=3)]),
     ],
     "ido": [
         N("In this problem we add 1 more cube.", "The tower of 4 gets 1 more cube, so it is 5: the next number.",
           ["Count the tower: 4.", "Add 1 cube.", "Count on: 4 ... 5."], "Frame: “1 more than 4 is 5.”", "Each child builds 4 cubes and adds 1.",
-          "Counting all from 1. Response: “We know it is 4. Count on.”", say="“4 cubes. 1 more cube. 4 ... 5.”", tools=[{"k": "cube", "n": 5}]),
+          "Counting all from 1. Response: “We know it is 4. Count on.”", say="“4 cubes. 1 more cube. 4 ... 5.”", tools=[TF_T(4), NT(0, 10, marker=4)]),
         N("In this problem we tell a story.", "First 2 frogs, then 1 more, now 3. 1 more than 2 is 3.",
           ["First: 2 frogs.", "Then: 1 more jumps in.", "Now: 3."], "Gesture “jump in”. Frame: “First ___, then 1 more, now ___.”", "Act it out with 3 children.",
           "Saying 2 (not counting the new frog). Response: “Point to the yellow ring.”", tools=[{"k": "counters", "n": 3}]),
@@ -133,7 +133,7 @@ attach(L, {
         N("In this problem we check Tiny.", "1 more makes the number bigger. 1 more than 5 is 6, not 4.", ["Count 5.", "Add 1: 6.", "Circle False."],
           "Frame: “Tiny is wrong. 1 more than 5 is 6.”", "Add a real counter to 5.", "Circling True. Response: “4 is 1 LESS than 5.”", tools=[TF_T(5)]),
         N("In this problem we find the missing number.", "5 is 1 more than 4, so the missing number is 4: the number before 5.",
-          ["Find 5.", "Which number comes just before?", "4."], "Frame: “1 more than 4 is 5.”", "Forced choice: “Is it 4 or 6?” Check with counters.",
+          ["Find 5.", "Which number comes just before?", "Write 4."], "Frame: “1 more than 4 is 5.”", "Forced choice: “Is it 4 or 6?” Check with counters.",
           "Writing 6. Response: “Check: is 1 more than 6 equal to 5?”", tools=[NT(3, 6)]),
     ],
     "youdo": [
@@ -158,8 +158,99 @@ attach(L, {
     ],
     "exit": [
         N("In this problem we draw 1 more.", "6 and 1 more is 7.", ["Draw 1 counter.", "Write 7."], "Read the question aloud.", "Read aloud; no prompting.",
-          "Writing 6 or drawing 2. Note it.", reveals="Adds 1 and counts on."),
+          "Writing 6 or drawing 2. Note it.", reveals="Adds 1 and counts on.", tools=[TF_T(6)]),
         N("In this problem we find the missing number.", "1 more than 3 is 4.", ["Think: which number comes before 4?"], "Read the question aloud.", "Read aloud.",
-          "Writing 5. Note it.", reveals="Works backwards from 1 more."),
+          "Writing 5. Note it.", reveals="Works backwards from 1 more.", tools=[NT(0, 5)]),
     ],
 })
+
+
+# ---- 26 Nov additions: visual / concrete support card on every problem, warm-up teacher wording and tools
+from lessons import _gd as _gd0
+
+
+def _more(n, track=False, back=False):
+    """support card for 1 more than n (back: find the number before n, n = the bigger number)."""
+    a = n - 1 if back else n
+    b = a + 1
+    if back:
+        con = [f"Put {b} counters on a ten frame.", "Take 1 off. Count what is left: " + str(a) + ".",
+               f"Put it back: “1 more than {a} is {b}.”"]
+        vis = [f"Draw a number track 0 to {b + 1}.", f"Find {b}. Step back 1 box: {a}.", f"Check: hop 1 right from {a}. You land on {b}."]
+        say = f"“Which number is just before {b}? 1 more than {a} is {b}.”"
+    else:
+        con = [f"Put {a} counters on a ten frame.", "Add 1 yellow counter.", f"Count on: “{a} ... {b}.”"]
+        if track:
+            con = [f"Put a counter on {a} on a floor number track.", "Hop it 1 box to the right.", f"Read the box: {b}."]
+        vis = [f"Draw {a} dots in a ten frame.", "Draw 1 more dot.", f"Touch the new dot and say {b}."]
+        if track:
+            vis = [f"Draw a number track. Ring {a}.", "Draw 1 hop to the right.", f"Write {b} under the hop."]
+        say = f"“{a} and 1 more is the next number: {b}.” “How do you know?”"
+    return dict(concrete=con, visual=vis, say=say, ideas="Build it with cubes too: a tower of " + str(a) + ", add 1 cube.",
+                tools=[TF_T(a), NT(0, 10, marker=a)])
+
+
+_SUP = {
+    "prereq": [
+        dict(concrete=["Lay number cards 2, 3, 4 in a row.", "Ask: “Which card comes next?”", "Put the 5 card after 4."],
+             visual=["Point along the track: 2, 3, 4.", "Say the next number in the empty box: 5."],
+             say="“2, 3, 4 ... the next number is 5.”", tools=[{"k": "numcards", "from": 2, "to": 5}, NT(2, 5, hide=[5])]),
+        dict(concrete=["Put 6 counters on a ten frame: 5 on top, 1 below.", "Touch each counter once and count.", "The last number is how many: 6."],
+             visual=["Draw the frame with 6 dots.", "Cross each dot as you count it."],
+             say="“5 on top. 1 more is 6. There are 6 counters.”", tools=[TF_T(6)]),
+        dict(concrete=["Hold up 3 fingers.", "Put up 1 more finger.", "Say the number: 4. 4 comes after 3."],
+             visual=["Draw a track 1 to 6.", "Ring 3. Hop 1 box right: 4."],
+             say="“After 3 comes 4. 2 is before 3. 6 is too far.”", tools=[{"k": "fingers", "n": 3}, NT(1, 6, marker=3)]),
+    ],
+    "ido": [
+        dict(concrete=["Build a tower of 4 cubes.", "Add 1 cube on top.", "Count on: “4 ... 5.”"],
+             visual=["Draw 4 squares in a tower.", "Draw 1 more square on top in yellow.", "Write 5."],
+             say="“The tower was 4. 1 more cube makes it 5, the next number.”", tools=[TF_T(4), NT(0, 10, marker=4)]),
+        dict(concrete=["Act it out: 2 children are frogs.", "1 more child jumps in.", "Count on: “2 ... 3.”"],
+             visual=["Draw 2 circles.", "Draw 1 more circle in yellow.", "Count on: 3."],
+             say="“First 2. Then 1 more. Now 3. 1 more than 2 is 3.”", tools=[{"k": "counters", "n": 3}, TF_T(2)]),
+        _more(8, track=True),
+    ],
+    "wedo": [_more(7), _more(6, track=True),
+             dict(concrete=["Put 5 counters on a ten frame.", "Add 1 counter. Count on: 6.", "Is it 4? No. Tiny is wrong."],
+                  visual=["Draw a track 3 to 7. Ring 5.", "Hop 1 right: 6. 4 is to the left: 1 less."],
+                  say="“1 more makes the number bigger. 1 more than 5 is 6, not 4.”", tools=[TF_T(5), NT(3, 7, marker=5)]),
+             _more(5, back=True)],
+    "youdo": [_more(3), _more(1, track=True), _more(5), _more(7), _more(9, track=True), _more(0, track=True), _more(9, back=True),
+              dict(concrete=["Lay number cards 10 down to 1 on the floor.", "Stand on 8. Find 9: the card on its left.", "Ring 9."],
+                   visual=["Read the track aloud: 10, 9, 8 ...", "Find 8. Find the number 1 more: 9.", "Color 9."],
+                   say="“1 more than 8 is 9. Here 9 is on the left because the track counts back.”", tools=[NT(10, 1, marker=8)])],
+    "exit": [_more(6), _more(4, back=True)],
+}
+for _sec, _lst in _SUP.items():
+    assert len(_lst) == len(L[_sec]), (_sec, len(_lst), len(L[_sec]))
+    for _p, _s in zip(L[_sec], _lst):
+        _p["guide"] = _p["guide"] + _gd0(support=_s)
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we count apples.", steps=["Touch each apple once.", "Say the numbers: 1, 2, 3, 4.", "Write 4."],
+         point="The last number we say is how many: 4.", ell="Frame: “There are 4 apples.”", tier2="Count real objects: 4 apples or cubes.",
+         watch="Counting an apple twice. Response: “Touch each one once.”", tools=[{"k": "objects", "kind": "apple", "n": 4}],
+         support=dict(concrete=["Put 4 cubes in a line.", "Move each cube as you count it.", "Say the last number: 4."],
+                      visual=["Cross each apple as you count.", "Write 4."], say="“The last number tells how many.”",
+                      tools=[{"k": "objects", "kind": "apple", "n": 4}])),
+    _gd0(intro="In this box we find the square.", steps=["Look at each shape.", "Count the sides of the middle shape: 4.", "Circle the square."],
+         point="A square has 4 straight sides, all the same length.", ell="Frame: “This is a square. It has 4 sides.”",
+         tier2="Hold a real square and a triangle. Trace the sides.", watch="Circling the triangle. Response: “Count its sides: 3.”",
+         tools=[{"k": "shapes2d", "shapes": ["triangle", "square", "circle"], "hideNames": True}],
+         support=dict(concrete=["Give a triangle, square and circle block.", "Trace each side with a finger.", "Find the one with 4 same sides."],
+                      visual=["Draw a dot on each side of the middle shape.", "4 dots: a square."], say="“A square has 4 sides. They are the same length.”",
+                      tools=[{"k": "shapes2d", "shapes": ["triangle", "square", "circle"], "show": ["sides"]}])),
+    _gd0(intro="In this box we compare 3 and 8.", steps=["Show 3 cubes and 8 cubes.", "Which tower is taller?", "Circle 8."],
+         point="8 is bigger than 3: 8 comes after 3 when we count.", ell="Frame: “8 is bigger than 3.”", tier2="Build two cube towers side by side.",
+         watch="Circling 3. Response: “Which tower has more cubes?”", tools=[{"k": "compare", "a": 3, "b": 8}],
+         support=dict(concrete=["Build a tower of 3 and a tower of 8.", "Stand them side by side.", "The taller tower is 8."],
+                      visual=["Draw 3 dots and 8 dots in two rows.", "Match them 1 to 1.", "8 has dots left over: 8 is bigger."],
+                      say="“8 has more. 8 is bigger than 3.”", tools=[{"k": "compare", "a": 3, "b": 8}, NT(0, 10)])),
+    _gd0(intro="In this box we find the missing number.", steps=["Read 5, 6.", "Say the next number: 7.", "Check: 7, then 8."],
+         point="Numbers go in counting order: each one is the next.", ell="Frame: “After 6 comes 7.”", tier2="Count along a number track with a finger.",
+         watch="Writing 9. Response: “Read it: 5, 6, ___, 8. Say the gap.”", tools=[NT(5, 8, hide=[7])],
+         support=dict(concrete=["Lay number cards 5, 6, 8.", "Count aloud and stop at the gap.", "Put the 7 card in the gap."],
+                      visual=["Point to each box and count.", "Write 7 in the empty box."], say="“5, 6, 7, 8. 7 is between 6 and 8.”",
+                      tools=[{"k": "numcards", "from": 5, "to": 8, "hide": [7]}])),
+]

@@ -64,7 +64,7 @@ L = dict(
         dict(prompt="Which pairs have only one common factor? Circle them.", work=choices(["9 and 10", "6 and 8", "7 and 11", "4 and 12"]),
              a="9 and 10, 7 and 11 (their only common factor is 1)",
              notes="ASK: 'What is always a common factor?' (1.) For each pair, look for another: 6 and 8 share 2. 4 and 12 share 2 and 4. 9 and 10 and 7 and 11 share only 1."),
-        dict(prompt="Sara has 20 dates. Omar has 28 dates. They each pack their dates into bags of the same size, with none left over. Which bag sizes work for both: 2, 4, 5 or 7?",
+        dict(prompt="Sara has 20 dates. Omar has 28 dates. They each pack their dates into bags of the same size, with none left over. Circle the bag sizes that work for both.",
              work=choices(["2", "4", "5", "7"]), a="2 or 4 (common factors of 20 and 28). 5 is not a factor of 28. 7 is not a factor of 20",
              notes="ASK: 'Can 20 dates go into bags of 5? Can 28?' Test each size for both numbers. SAY: 'The bag size must be a common factor of 20 and 28.'"),
     ],
@@ -120,54 +120,54 @@ L["learn_guide"] = _gd(point="A common factor is a factor of both numbers.",
                        student="“4 is a common factor of 12 and 16 because it is a factor of both.” Rehearse: choral, partner, alone.",
                        tier2="Two lists in two colors. Multiplication chart.")
 for p, g in zip(L["prereq"], [
-    _gd(point="List factors.", say="“What times what makes 15?”",
+    _gd(point="A factor divides 15 with no remainder; factors come in pairs (1 × 15, 3 × 5), so we find them 2 at a time.", say="“What times what makes 15?”",
         ell="Frame: “The factors of 15 are ___.”", tier2="Factor bug template.",
         watch="Missing 1 and 15. Response: “1 × 15 is a pair.”",
         stuck="Gate: if listing factors is not secure, practice with factor bugs first."),
-    _gd(point="Check a factor.", say="“Is 30 in the 4 times table?”",
+    _gd(point="4 is a factor of 30 only if 30 shares into groups of 4 exactly; 4 × 7 = 28 and 4 × 8 = 32 jump over 30.", say="“Is 30 in the 4 times table?”",
         ell="Frame: “4 is not a factor of 30 because ___.”", tier2="Multiplication chart: 4s column.",
         watch="Saying yes. Response: “4 × 7 = 28, 4 × 8 = 32.”"),
-    _gd(point="1 is a factor of every number.", say="“What is 1 × 13?”",
+    _gd(point="1 is a factor of every number because 1 group of 13 is 13.", say="“What is 1 × 13?”",
         ell="Frame: “1 is a factor of 13 because ___.”", tier2="13 counters in 1 row.",
         watch="Saying no. Response: “1 row of 13 is an array.”"),
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
-    _gd(point="Two lists, ring the common factors.", say="“Which numbers are in both lists?”",
+    _gd(point="A common factor must divide both numbers, so it is in both lists: 1 and 7.", say="“Which numbers are in both lists?”",
         student="“7 is a common factor of 14 and 21.”",
         ell="Point to each ringed number. Frame: “___ is in both lists.”", tier2="Two colors.",
         steps="1. Factors of 14. 2. Factors of 21. 3. Ring 1 and 7.",
         watch="Ringing 2 or 3. Response: “Is 2 a factor of 21?”"),
-    _gd(point="Sort into a Venn diagram.", say="“Factor of 9? Factor of 15?”",
+    _gd(point="The overlap of the circles is in both circles, so it holds the factors of both numbers.", say="“Factor of 9? Factor of 15?”",
         student="“3 goes in the middle because it is a factor of 9 and 15.”",
         ell="Frame: “___ goes in ___ because ___.”", tier2="Two yes or no questions for each number.",
         steps="1. Ask both questions for each number. 2. Both: middle. 3. One: its circle.",
         watch="Putting 1 in one circle. Response: “1 is a factor of both.”"),
-    _gd(point="The greatest common factor.", say="“Which common factor is the greatest?”",
+    _gd(point="The greatest common factor is the biggest number that divides both: 8 divides 16 and 24, 16 does not divide 24.", say="“Which common factor is the greatest?”",
         student="“8 is the greatest common factor of 16 and 24.”",
         ell="Frame: “The greatest common factor is ___.”", tier2="Factor bugs for both numbers.",
         steps="1. List both. 2. Ring 1, 2, 4, 8. 3. The greatest is 8.",
         watch="Saying 24. Response: “Is 24 a factor of 16?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(point="Common factors of 10 and 15.", say="“Partner A: 10. Partner B: 15.”", student="“5 is a common factor of 10 and 15.”",
+    _gd(point="1 and 5 divide both 10 and 15, so they are in both lists.", say="“Partner A: 10. Partner B: 15.”", student="“5 is a common factor of 10 and 15.”",
         ell="Partners say the lists aloud in turn.", tier2="Counters.",
         watch="Ringing 10 or 15. Response: “Is 15 a factor of 10?”"),
-    _gd(point="Venn for 12 and 18.", say="“Factor of 12? Factor of 18?”", student="“6 is the greatest common factor.”",
+    _gd(point="Each number goes where it belongs: factor of 12 only, of 18 only, or of both (the overlap).", say="“Factor of 12? Factor of 18?”", student="“6 is the greatest common factor.”",
         ell="Frame: “___ goes in the middle because ___.”", tier2="Multiplication chart.",
         watch="Putting 9 in the middle. Response: “Is 9 a factor of 12?”"),
-    _gd(point="Only one common factor: 1.", say="“Is there a common factor other than 1?”", student="“9 and 10 have only 1 as a common factor.”",
+    _gd(point="1 is always a common factor; some pairs share nothing else, because no other number divides both.", say="“Is there a common factor other than 1?”", student="“9 and 10 have only 1 as a common factor.”",
         ell="Frame: “___ and ___ share only 1.”", tier2="List the factors of each.",
         watch="Circling 6 and 8. Response: “Is 2 a factor of both?”"),
-    _gd(point="Common factors in a story.", say="“Can both amounts go into bags of this size?”", student="“Bags of 2 or 4 work for both.”",
+    _gd(point="Equal bags with none left over means the bag size divides the number, so it must divide 20 and 28: a common factor.", say="“Can both amounts go into bags of this size?”", student="“Bags of 2 or 4 work for both.”",
         ell="Key words: same size, none left over.", tier2="20 and 28 counters to group.",
         watch="Choosing 5. Response: “Does 28 ÷ 5 have a remainder?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(point="Two lists, ring the common factors.",
+    _gd(point="A common factor must divide both numbers, so it is in both lists: 1 and 7.",
         steps="1. Factors of 6: 1, 2, 3, 6. 2. Factors of 15: 1, 3, 5, 15. 3. Ring 1 and 3.",
         tell="“Ring numbers in both lists.”", ell="Frame: “___ is a common factor of 6 and 15.”",
         tier2="Factor bug template.", watch="Ringing 5. Response: “Is 5 a factor of 6?”"),
-    _gd(point="Sort into a Venn diagram.",
+    _gd(point="The overlap of the circles is in both circles, so it holds the factors of both numbers.",
         steps="1. Factor of 8? 2. Factor of 14? 3. Both: middle.",
         tell="“Ask two questions for each number.”", ell="Frame: “___ goes in the middle because ___.”",
         tier2="Multiplication chart.", watch="Putting 7 in the middle. Response: “Is 7 a factor of 8?”"),
@@ -199,10 +199,10 @@ for p, g in zip(L["youdo"], [
         reveals="Generalizes about factors."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(point="Find common factors.", ell="Read the prompt aloud. Frame: “The common factors are ___.”",
+    _gd(point="Common factors divide both 20 and 32, so they are in both lists: 1, 2, 4.", ell="Read the prompt aloud. Frame: “The common factors are ___.”",
         tier2="Allow a multiplication chart.", watch="Writing 1 only. Response: “Is 2 a factor of both? 4?”",
         reveals="Finds common factors: 1, 2, 4."),
-    _gd(point="The greatest common factor.", ell="Frame: “The greatest common factor is ___.”",
+    _gd(point="The greatest common factor is the biggest number that divides both: 14 divides 28 and 42, 28 does not divide 42.", ell="Frame: “The greatest common factor is ___.”",
         tier2="Allow a multiplication chart.", watch="Writing 7. Response: “Is 14 a factor of both?”",
         reveals="Finds the greatest common factor: 14."),
 ]): p["guide"] = g
@@ -230,8 +230,8 @@ L["youdo"][6]["multistep"] = True       # multi-step: grid paper beside it
 up(L,
    warm4=[
        dict(q='<p class="big">6 × 8 =</p>', a="48", slide="6 × 8 = ___", strand="Multiply", when="fluency", calc=True),
-       dict(q=f'Find 52 × 100.<p class="frame">{BOX}</p>', a="5,200", slide="52 × 100 = ___", strand="Place value", when="last week"),
-       dict(q='<p class="big">3,024 − 1,567 =</p>', a="1,457", slide="3,024 − 1,567 = ___", strand="Subtract", when="last month", calc=True),
+       dict(q=f'Write the value of the digit 7 in 4,723.<p class="frame">{BOX}</p>', a="700", slide="Write the value of the digit 7 in 4,723.", strand="Place value", when="last term"),
+       dict(q='<p class="big">524 − 267 =</p>', a="257", slide="524 − 267 = ___", strand="Subtract", when="earlier grade", calc=True),
        dict(q=f'Find the total.<div class="vis">{coins_svg([25, 25, 25, 10, 5], grade="Grade 4")}</div><p class="frame">QR {BOX}</p>',
             a="QR 0.90", slide="Find the total: 0.25, 0.25, 0.25, 0.10 and 0.05.", strand="Money", when="last term"),
    ],
@@ -255,5 +255,101 @@ from defs._yb18 import nc
 for p, a, b, nums in ((L["ido"][1], "Factors of 9", "Factors of 15", "1, 3, 5, 9, 15"),
                       (L["wedo"][1], "Factors of 12", "Factors of 18", "1, 2, 3, 4, 6, 9, 12, 18"),
                       (L["youdo"][1], "Factors of 8", "Factors of 14", "1, 2, 4, 7, 8, 14")):
-    p["svg"] = nc(venn(a, b, w=600, h=210, fs=30))
+    p["svg"] = nc(venn(a, b, w=460, h=300, fs=30))
     p["prompt"] = f"Sort the {a.lower()} and {b[11:]} into the Venn diagram: {nums}."
+
+
+# ---------------------------------------------------------------- 26 Nov: support cards + warm-up guides (QA qw5)
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = (p.get("guide") or "") + _gd(support=s)
+
+
+AR = lambda r, c: {"k": "array", "rows": r, "cols": c, "showTotal": True}
+MC = lambda c: {"k": "multchart", "col": c, "upTo": 12}
+
+
+def _cf(a, b, common, extra=None):
+    """support card for a common-factor problem with numbers a and b."""
+    return _S([f"Take {a} counters. Make every array you can (1 row, 2 rows, 3 rows ...). Each row count that works is a factor.",
+               f"Do the same with {b} counters.", f"Put a cube on each number that worked for both: {common}."],
+              [f"Draw 2 lists in 2 colors: factors of {a}, factors of {b}.", "Draw a ring round each number in both lists."],
+              f"“A common factor makes equal rows for {a} AND for {b}.”", [AR(1, a), MC(b if b <= 12 else a if a <= 12 else 12)], extra)
+
+
+_add_support(L, {
+    "prereq": [
+        _S(["Take 15 counters.", "Make arrays: 1 row of 15, 3 rows of 5.", "2 rows and 4 rows leave counters over."],
+           ["Draw a factor bug: 1 and 15 on the outside legs, 3 and 5 inside."], "“Factors come in pairs. Each pair makes an array.”", [AR(3, 5)]),
+        _S(["Take 30 counters.", "Make rows of 4.", "7 rows use 28; 2 counters are left over."], ["Count in 4s on a number line: 28, 32. 30 is not on it."],
+           "“A remainder means 4 is not a factor of 30.”", [{"k": "equalgroups", "groups": 7, "each": 4, "total": 30, "remainder": 2}]),
+        _S(["Take 13 counters.", "Put them in 1 row.", "1 row of 13 works with none left."], ["Draw 1 row of 13 dots."], "“1 × 13 = 13, so 1 is a factor.”", [AR(1, 13)]),
+    ],
+    "ido": [
+        _cf(14, 21, "1 and 7"),
+        _S(["Write 1, 3, 5, 9 and 15 on cards.", "Draw 2 hoops that overlap on the table.", "Ask 2 questions per card and place it."],
+           ["Draw the 2 circles.", "Overlap: 1, 3. Only 9: 9. Only 15: 5, 15."], "“The overlap is in both circles, so it holds the common factors.”",
+           [{"k": "sorter"}, MC(3)]),
+        _cf(16, 24, "1, 2, 4 and 8; the greatest is 8"),
+    ],
+    "wedo": [
+        _cf(10, 15, "1 and 5"),
+        _S(["Write 1, 2, 3, 4, 6, 9, 12 and 18 on cards.", "Put 2 hoops on the table, overlapping.", "Place each card: 12 only, 18 only, or both."],
+           ["Draw the Venn diagram.", "Middle: 1, 2, 3, 6. Only 12: 4, 12. Only 18: 9, 18."], "“Middle means a factor of 12 and of 18.”", [{"k": "sorter"}, MC(6)]),
+        _S(["Take 9 and 10 counters.", "Try rows of 2, 3, 5 for both.", "Only rows of 1 work for both."], ["List factors of each pair.", "Ring the shared numbers."],
+           "“1 is always shared. Look for another.”", [AR(3, 3), AR(2, 5)]),
+        _S(["Take 20 and 28 counters.", "Put them in bags of 2, then 4, 5, 7.", "Keep the sizes with none left for both."],
+           ["Draw bars of 20 and 28.", "Cut each into equal parts of 4: 5 parts and 7 parts."], "“The bag size must divide 20 and 28.”",
+           [{"k": "equalgroups", "groups": 5, "each": 4, "total": 20}, {"k": "equalgroups", "groups": 7, "each": 4, "total": 28}]),
+    ],
+    "youdo": [
+        _cf(6, 15, "1 and 3"),
+        _S(["Write 1, 2, 4, 7, 8, 14 on cards.", "Place each card in 2 overlapping hoops."], ["Middle: 1, 2. Only 8: 4, 8. Only 14: 7, 14."],
+           "“Ask: factor of 8? Factor of 14?”", [{"k": "sorter"}, MC(2)]),
+        _S(["Take 21 and 27 counters. Make rows of 3.", "Take 9 and 12. Make rows of 2: 9 leaves 1.", "Take 15 and 40. Make rows of 5."],
+           ["Write a fact for each number: 3 × 7, 3 × 9.", "No fact means False."], "“Both numbers must work.”", [MC(3), MC(5)]),
+        _cf(22, 33, "1 and 11"),
+        _S(["Take 30 and 42 counters.", "Try rows of 5, 6, 7 and 10 for both.", "Only rows of 6 work for both."],
+           ["Draw 2 lists of factors.", "Ring the choices in both lists."], "“The answer must divide 30 AND 42.”", [MC(6), AR(5, 6)]),
+        _cf(27, 36, "1, 3 and 9; the greatest is 9"),
+        _S(["Take 32 red and 40 yellow counters.", "Share both into 8 bags.", "Each bag: 4 red, 5 yellow, none left."],
+           ["Draw 2 bars: 32 and 40.", "Cut both into 8 equal parts."], "“The number of bags must divide 32 and 40.”",
+           [{"k": "barmodel", "mode": "share", "total": 32, "groups": 8, "each": "?", "answer": 4}, {"k": "barmodel", "mode": "share", "total": 40, "groups": 8, "each": "?", "answer": 5}]),
+        _S(["Take 45 counters. Make 3 groups of 15.", "Any equal rows of 15 also fit each group of 15.", "So 1, 3, 5, 15 divide 45 too."],
+           ["Draw a bar of 45 cut into 3 bars of 15."], "“15 is a factor of 45, so all factors of 15 divide 45.”", [AR(3, 15)]),
+    ],
+    "exit": [
+        _cf(20, 32, "1, 2 and 4"),
+        _cf(28, 42, "1, 2, 7 and 14; the greatest is 14"),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="We find 6 × 8.", steps=["6 groups of 8.", "5 × 8 = 40, add 1 more 8.", "40 + 8 = 48."], point="6 × 8 is 5 eights and 1 more eight.",
+        ell="Frame: “6 groups of 8 is ___.”", tier2="Array of 6 rows of 8.", watch="Writing 42. Response: “Count in 8s.”", tools=[AR(6, 8)],
+        support=_S(["Make 6 rows of 8 counters.", "Count 5 rows: 40. Add 8."], ["Draw a 6 by 8 array.", "Split it into 5 rows and 1 row."], "“5 eights and 1 more eight.”", [AR(6, 8)])),
+    _gd(intro="We find the value of the 7 in 4,723.", steps=["Find the 7.", "It is in the hundreds place.", "Its value is 700."], point="A digit's value depends on its place: 7 hundreds is 700.",
+        ell="Frame: “The 7 is in the ___ place. Its value is ___.”", tier2="Place value chart.", watch="Writing 7. Response: “7 what?”",
+        tools=[{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4723}],
+        support=_S(["Build 4,723 with place value counters.", "Point to the 7 counters in the hundreds."], ["Draw the chart. Write 4, 7, 2, 3 in it."], "“7 hundreds is 700.”",
+                   [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4723}])),
+    _gd(intro="We subtract 267 from 524.", steps=["Ones: exchange 1 ten: 14 − 7 = 7.", "Tens: exchange 1 hundred: 11 − 6 = 5.", "Hundreds: 4 − 2 = 2."],
+        point="Exchanging keeps the number the same: 524 is also 4 hundreds, 11 tens, 14 ones.", ell="Frame: “I exchange 1 ___ for 10 ___.”", tier2="Base-10 blocks.",
+        watch="Taking 4 from 7. Response: “Top minus bottom. Exchange first.”", tools=[{"k": "column", "op": "-", "a": 524, "b": 267}],
+        support=_S(["Build 524 with base-10 blocks.", "Exchange, then take away 267."], ["Draw 524 as hundreds, tens and ones. Cross out 267."], "“524 − 267 = 257.”",
+                   [{"k": "column", "op": "-", "a": 524, "b": 267}])),
+    _gd(intro="We find the total of 5 coins.", steps=["3 × 0.25 = QR 0.75.", "Add 0.10: QR 0.85.", "Add 0.05: QR 0.90."], point="Count the biggest coins first, then count on.",
+        ell="Frame: “The total is QR ___.”", tier2="Play coins.", watch="Writing QR 0.70. Response: “Count on from 0.75.”",
+        tools=[{"k": "coins", "coins": [25, 25, 25, 10, 5], "grade": "Grade 4"}],
+        support=_S(["Lay out play coins 0.25, 0.25, 0.25, 0.10, 0.05.", "Count on: 0.25, 0.50, 0.75, 0.85, 0.90."], ["Draw a number line 0 to 1. Jump 0.25 three times, then 0.10 and 0.05."],
+                   "“Count on from the biggest coin.”", [{"k": "coins", "coins": [25, 25, 25, 10, 5], "grade": "Grade 4"}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

@@ -64,7 +64,7 @@ L = dict(
              notes="ASK: 'Check: 210 × 4 = 840. Is that 952?' SAY: '9 ÷ 4 = 2 with 1 hundred left. Tiny lost it.' Redo with exchanges: 238."),
     ],
     youdo=[
-        dict(stars=1, prompt="Work out 648 ÷ 2, one place at a time.",
+        dict(stars=1, prompt="Find 648 ÷ 2, one place at a time.",
              work=S("6 hundreds ÷ 2 = □ hundreds", "4 tens ÷ 2 = □ tens", "8 ones ÷ 2 = □ ones", "648 ÷ 2 = □"), a="3 · 2 · 4 · 324"),
         dict(stars=1, prompt="78 ÷ 3. Use the counters to help.", svg=row(pvc([7, 8], per_row=3), bus("78", 3), gap=30), a="7 ÷ 3 = 2 r 1, 18 ÷ 3 = 6. 78 ÷ 3 = 26"),
         dict(stars=1, prompt="484 ÷ 4", svg=bus("484", 4), a="121"),
@@ -81,7 +81,7 @@ L = dict(
     exit=[
         dict(wide=True, work="", prompt="Work out 615 ÷ 5. Use short division.", svg=bus("615", 5), a="6 ÷ 5 = 1 r 1, 11 ÷ 5 = 2 r 1, 15 ÷ 5 = 3. 615 ÷ 5 = 123"),
         dict(wide=True, work=f'<p class="frame">In the hundreds place I write {SBOX}</p><p class="frame">552 ÷ 6 = {BOX}</p>',
-             prompt="Work out 552 ÷ 6. What do you write in the hundreds place?", svg=bus("552", 6),
+             prompt="Find 552 ÷ 6. Write the digit in the hundreds place.", svg=bus("552", 6),
              a="0 (no 6s in 5 hundreds: exchange them for 50 tens). 55 ÷ 6 = 9 r 1, 12 ÷ 6 = 2. 552 ÷ 6 = 92"),
     ],
 )
@@ -134,17 +134,17 @@ for p, g in zip(L["ido"], [
     _gd(point="Count the rings in each column.", say="“How many groups of 3 tens?”",
         student="“First I divide the tens. Then I divide the ones.”",
         ell="Point to each ring while counting.", tier2="Real counters on a place value chart.",
-        steps="1. 6 tens ÷ 3 = 2 tens. 2. 9 ones ÷ 3 = 3 ones. 3. Answer 23.",
+        steps=["6 tens ÷ 3 = 2 tens.", "9 ones ÷ 3 = 3 ones.", "Answer 23."],
         watch="Writing 32. Response: “Tens answer goes in the tens column.”"),
     _gd(point="Exchange a hundred into tens.", say="“What is left? Write it small.”",
         student="“I exchange the 1 hundred left over for 10 tens.”",
         ell="Gesture sliding the 1 to the next column.", tier2="Swap one hundred counter for 10 tens.",
-        steps="1. 7 ÷ 2 = 3 r 1. 2. Small 1 before 4: 14. 3. 14 ÷ 2 = 7. 4. 2 ÷ 2 = 1.",
+        steps=["7 ÷ 2 = 3 r 1.", "Small 1 before 4: 14.", "14 ÷ 2 = 7.", "2 ÷ 2 = 1."],
         watch="Writing 321 (lost the 1). Response: “Where did the 1 hundred go?”"),
     _gd(point="A 0 in the answer.", say="“How many 6s in 2 tens?”",
         student="“There are no 6s in 2, so I write 0 and exchange.”",
         ell="Frame: “There are ___ sixes in ___.”", tier2="Counters: 2 tens cannot make a group of 6.",
-        steps="1. 6 ÷ 6 = 1. 2. 2 ÷ 6 = 0 r 2. 3. 24 ÷ 6 = 4. 4. Answer 104.",
+        steps=["6 ÷ 6 = 1.", "2 ÷ 6 = 0 r 2.", "24 ÷ 6 = 4.", "Answer 104."],
         watch="Writing 14. Response: “Check: 14 × 6 = 84.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
@@ -163,36 +163,36 @@ for p, g in zip(L["wedo"], [
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Divide each place.",
-        steps="1. 6 hundreds ÷ 2. 2. 4 tens ÷ 2. 3. 8 ones ÷ 2. 4. Put them together.",
+        steps=["6 hundreds ÷ 2.", "4 tens ÷ 2.", "8 ones ÷ 2.", "Put them together."],
         tell="“One place at a time, from the left.”", ell="Frame: “6 hundreds divided by 2 is ___ hundreds.”",
         tier2="Counters on a place value chart.", watch="Writing 300 in the first box. Response: “How many hundreds?”"),
     _gd(point="One exchange, with counters.",
-        steps="1. Ring groups of 3 tens: 2. 2. 1 ten left: exchange for 10 ones. 3. 18 ones ÷ 3 = 6.",
+        steps=["Ring groups of 3 tens: 2.", "1 ten left: exchange for 10 ones.", "18 ones ÷ 3 = 6."],
         tell="“What is left? Exchange it.”", ell="Frame: “I exchange the 1 ten left over for 10 ones.”",
         tier2="Real counters.", watch="Writing 2 r 1 and stopping. Response: “Exchange the ten and keep going.”"),
     _gd(point="No exchange.",
-        steps="1. 4 ÷ 4 = 1. 2. 8 ÷ 4 = 2. 3. 4 ÷ 4 = 1.",
+        steps=["4 ÷ 4 = 1.", "8 ÷ 4 = 2.", "4 ÷ 4 = 1."],
         tell="“Divide each digit from the left.”", ell="Frame: “4 hundreds divided by 4 is ___.”",
         tier2="Counters.", watch="Writing 12. Response: “One digit for each place.”"),
     _gd(point="★★ Two exchanges.",
-        steps="1. 6 ÷ 4 = 1 r 2. 2. 27 ÷ 4 = 6 r 3. 3. 32 ÷ 4 = 8.",
+        steps=["6 ÷ 4 = 1 r 2.", "27 ÷ 4 = 6 r 3.", "32 ÷ 4 = 8."],
         tell="“Write each remainder small in front of the next digit.”", ell="Frame: “There are ___ fours in ___.”",
         tier2="Multiplication chart: 4s column.", watch="Using 7 instead of 27. Response: “Read the small digit too.”"),
     _gd(point="★★ A 0 in the tens.",
-        steps="1. 9 ÷ 9 = 1. 2. 2 ÷ 9 = 0 r 2. 3. 27 ÷ 9 = 3.",
+        steps=["9 ÷ 9 = 1.", "2 ÷ 9 = 0 r 2.", "27 ÷ 9 = 3."],
         tell="“No 9s? Write 0.”", ell="Frame: “There are no nines in 2, so I write 0.”",
         tier2="Check: 13 × 9 = 117.", watch="Writing 13. Response: “Check with multiplication.”"),
     _gd(point="★★ Compare two divisions.",
-        steps="1. 525 ÷ 5 = 105. 2. 312 ÷ 3 = 104. 3. Compare.",
+        steps=["525 ÷ 5 = 105.", "312 ÷ 3 = 104.", "Compare."],
         tell="“Work out both, then compare.”", ell="Frame: “___ is greater than ___.”",
         tier2="Forced choice: &gt; or &lt;.", watch="Comparing 525 and 312 only. Response: “Compare the answers.”"),
     _gd(point="★★★ Find the missing 0.", student="“Tiny forgot the 0 in the tens.”",
-        steps="1. Check: 26 × 3 = 78. 2. 6 ÷ 3 = 2. 3. 1 ÷ 3 = 0 r 1. 4. 18 ÷ 3 = 6.",
+        steps=["Check: 26 × 3 = 78.", "6 ÷ 3 = 2.", "1 ÷ 3 = 0 r 1.", "18 ÷ 3 = 6."],
         tell="“Check Tiny with multiplication.”", ell="Frame: “The mistake is ___.”",
         tier2="Counters for 1 ten.", watch="Saying 26 is right. Response: “Is 26 × 3 = 618?”",
         reveals="Understands the placeholder 0."),
     _gd(point="★★★ Make a division.", student="“864 ÷ 2 = 432 has no remainder.”",
-        steps="1. Choose a divisor. 2. Make a 3-digit number. 3. Divide. 4. Check there is no remainder.",
+        steps=["Choose a divisor.", "Make a 3-digit number.", "Divide.", "Check there is no remainder."],
         tell="“Try dividing by 2 first.”", ell="Frame: “I made ___ ÷ ___ = ___.”",
         tier2="Start with ÷ 2 and an even ones digit.", watch="Using a digit twice. Response: “Each card once.”",
         reveals="Reasons about divisibility."),
@@ -214,7 +214,7 @@ L["warm4"] = [
     dict(q='<p class="big">7 × 8 =</p>', a="56", slide="7 × 8 = ___", strand="Multiply", when="fluency", calc=True),
     dict(q=f'Write the value of the 6 in 4,682.{FR(BOX)}', a="600", slide="Write the value of the 6 in 4,682.",
          strand="Place value", when="last month"),
-    dict(q='<p class="big">213 × 3 =</p>', a="639", slide="213 × 3 = ___", strand="Multiply", when="last week", calc=True),
+    dict(q='<p class="big">6 × 40 =</p>', a="240", slide="6 × 40 = ___", strand="Multiply", when="last week", calc=True),
     dict(q=f'Find the total.<div class="vis">{coins_svg([50, 25, 25, 10], grade="Grade 4")}</div>{FR("QR " + BOX)}', a="QR 1.10",
          slide="Find the total: 0.50, 0.25, 0.25 and 0.10.", strand="Money", when="last term"),
 ]
@@ -228,7 +228,7 @@ L["youdo"][5] = dict(stars=2, prompt="Circle all the divisions that equal 104.",
                      work=choices(["525 ÷ 5", "312 ÷ 3", "624 ÷ 6", "832 ÷ 8"]),
                      a="312 ÷ 3, 624 ÷ 6 and 832 ÷ 8 (525 ÷ 5 = 105)")
 L["youdo"][5]["guide"] = _gd(point="★★ Circle all that apply: work out each one, there can be more than one answer.",
-    steps="1. Divide each one with short division. 2. Is the answer 104? 3. Circle every one that is.",
+    steps=["Divide each one with short division.", "Is the answer 104?", "Circle every one that is."],
     tell="“More than one can be right. Check all 4.”", ell="Frame: “___ ÷ ___ = 104, so I circle it.”",
     tier2="Do them on squared paper, one at a time. Tick or cross each card.",
     watch="Stopping after the first one. Response: “Circle ALL. Check every card.”")
@@ -236,7 +236,7 @@ L["youdo"][5]["guide"] = _gd(point="★★ Circle all that apply: work out each 
 L["youdo"][7] = dict(stars=3, prompt="Noor and 4 friends share 145 stickers equally. How many stickers does each person get?",
                      work="", multistep=True, a="5 people. 145 ÷ 5 = 29 stickers each")
 L["youdo"][7]["guide"] = _gd(point="★★★ Count the people first: Noor and 4 friends is 5 people, so divide by 5.",
-    steps="1. Count the people: Noor + 4 friends = 5. 2. Divide: 145 ÷ 5. 3. 14 ÷ 5 = 2 r 4. 4. 45 ÷ 5 = 9. 5. 29 stickers each.",
+    steps=["Count the people: Noor + 4 friends = 5.", "Divide: 145 ÷ 5.", "14 ÷ 5 = 2 r 4.", "45 ÷ 5 = 9.", "29 stickers each."],
     tell="“Look out: Noor gets stickers too. Count Noor.”", ell="Frame: “There are ___ people, so I divide by ___.”",
     tier2="Draw 5 faces: Noor and 4 friends. Then divide.",
     watch="Dividing by 4. Response: “Does Noor get stickers? Count Noor too.”", reveals="Finds a hidden divisor.")
@@ -262,3 +262,161 @@ intros(L,
            "In this problem we find Tiny's mistake.", "In this problem we find how many stickers each person gets."],
     exit=["In this problem we find how many marbles each person gets.", "In this problem we divide 552 by 6."])
 fit_boxes(L)
+
+
+# ---------- QA qw5 b07 (27 Nov): tools pre-loaded, Visual / concrete support cards, warm-up teacher wording ----------
+def _qa(p, tools, concrete, visual, say, ideas=None):
+    """put this problem's pre-loaded tools first in its note and add the Visual / concrete support card."""
+    import re as _re
+    g = _re.sub(r'^<div class="gtools"[^>]*></div>', '', p.get("guide", ""))
+    p["guide"] = _gd(tools=tools) + g + _gd(support=dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools))
+
+
+def _dv(a, b):
+    return {"k": "column", "op": "÷", "a": a, "b": b, "layout": "short"}
+
+
+def _pv(d, cols=None):
+    t = {"k": "pvchart", "digits": d}
+    if cols: t["cols"] = cols
+    return t
+
+
+def _sh(total, groups, each):
+    return {"k": "barmodel", "mode": "share", "total": total, "groups": groups, "each": "?", "answer": each}
+
+
+_SUP = {
+    "prereq": [
+        ([{"k": "equalgroups", "groups": 3, "each": 8, "total": 24}, {"k": "multchart", "col": 3, "hit": [8, 3]}],
+         ["Count out 24 counters.", "Share them into 3 groups, one at a time.", "Count one group: 8."],
+         ["Draw 3 circles.", "Put dots in turn until you have drawn 24.", "Count the dots in one circle."],
+         "“Share 24 into 3 equal groups. How many in each group?”"),
+        ([_pv(100, ["H", "T", "O"])],
+         ["Put 1 hundred flat on the table.", "Lay ten rods on top of it.", "Count the rods: 10 tens."],
+         ["Draw a 10 by 10 square.", "Color one column of 10 at a time.", "Count the columns: 10 tens."],
+         "“1 hundred is the same as 10 tens. We exchange, the value stays the same.”"),
+        ([_pv(93, ["T", "O"]), _dv(93, 3)],
+         ["Make 93 with 9 tens and 3 ones counters.", "Share the 9 tens into 3 groups: 3 tens each.", "Share the 3 ones: 1 each."],
+         ["Draw 3 circles.", "Draw 3 tens and 1 one in each circle.", "Read one circle: 31."],
+         "“We share the tens, then the ones. Each group gets 3 tens and 1 one.”"),
+    ],
+    "ido": [
+        ([_pv(69, ["T", "O"]), _dv(69, 3)],
+         ["Make 69: 6 tens, 9 ones.", "Make groups of 3 tens: 2 groups.", "Make groups of 3 ones: 3 groups."],
+         ["Draw the place value chart.", "Ring groups of 3 in each column.", "Write the number of rings: 2 tens, 3 ones."],
+         "“How many groups of 3 tens? How many groups of 3 ones?”"),
+        ([_pv(742), _dv(742, 2)],
+         ["Make 742 with counters.", "Share 7 hundreds into 2 groups: 3 each, 1 left.", "Exchange the 1 hundred for 10 tens: 14 tens.", "Share 14 tens, then 2 ones."],
+         ["Draw 2 circles.", "Draw 3 hundreds in each, cross out the extra hundred and draw 10 tens.", "Draw 7 tens and 1 one in each circle."],
+         "“The hundred left over is not lost. We exchange it for 10 tens.”"),
+        ([_pv(624), _dv(624, 6)],
+         ["Make 624 with counters.", "6 hundreds: 1 group of 6.", "2 tens: no group of 6. Exchange for 20 ones.", "24 ones: 4 groups of 6."],
+         ["Draw the chart: 6 | 2 | 4.", "Ring 6 hundreds. Write 1.", "No ring in tens: write 0. Draw 20 ones.", "Ring 24 ones in 6s: 4."],
+         "“No groups of 6 in 2 tens, so the tens digit is 0. The 0 keeps the place.”"),
+    ],
+    "wedo": [
+        ([_pv(963), _dv(963, 3)],
+         ["Make 963 with counters.", "Make groups of 3 in each column.", "Count the groups: 3, 2, 1."],
+         ["Use the picture.", "Ring groups of 3 in each column.", "Write the rings under each column."],
+         "“Each column gets its own groups. Count the rings: 321.”"),
+        ([_pv(756), _dv(756, 6)],
+         ["Make 756 with counters.", "7 hundreds: 1 group of 6, 1 left. Exchange: 15 tens.", "15 tens: 2 groups of 6, 3 left. Exchange: 36 ones.", "36 ones: 6 groups."],
+         ["Draw 6 circles.", "Put 1 hundred, 2 tens and 6 ones in each.", "Check: 6 × 126 = 756."],
+         "“After each place, what is left? We exchange it into the next place.”"),
+        ([_pv(296), _dv(296, 4)],
+         ["Make 296 with counters.", "2 hundreds: no group of 4. Exchange for 20 tens: 29 tens.", "29 tens: 7 groups of 4, 1 left. Exchange: 16 ones.", "16 ones: 4 groups."],
+         ["Draw 4 circles.", "Put 7 tens and 4 ones in each.", "Check: 4 × 74 = 296."],
+         "“No groups of 4 in 2 hundreds. We exchange the hundreds for tens and keep going.”"),
+        ([_dv(952, 4), {"k": "equalgroups", "groups": 4, "each": 210, "total": 840}],
+         ["Make 952 with counters.", "Share into 4 groups, one place at a time.", "Exchange each part left over.", "Count one group: 238."],
+         ["Draw 4 circles with 210 in each.", "Total: 840. That is not 952.", "Do the division again with exchanges: 238."],
+         "“Multiply to check. 210 × 4 = 840, not 952, so Tiny is wrong.”"),
+    ],
+    "youdo": [
+        ([_pv(648), _dv(648, 2)],
+         ["Make 648 with counters.", "Share each column into 2 groups.", "One group: 3 hundreds, 2 tens, 4 ones."],
+         ["Draw 2 circles.", "Draw 3 hundreds, 2 tens, 4 ones in each.", "Read one circle: 324."],
+         "“Share one place at a time. Each group gets the same.”"),
+        ([_pv(78, ["T", "O"]), _dv(78, 3)],
+         ["Make 78 with counters.", "Make groups of 3 tens: 2 groups, 1 ten left.", "Exchange the ten for 10 ones: 18 ones.", "18 ones: 6 groups of 3."],
+         ["Ring 2 groups of 3 tens.", "Cross out the last ten, draw 10 ones.", "Ring 6 groups of 3 ones: 26."],
+         "“1 ten is left. We exchange it for 10 ones, so we have 18 ones.”"),
+        ([_pv(484), _dv(484, 4)],
+         ["Make 484 with counters.", "Share each column into 4 groups.", "One group: 1 hundred, 2 tens, 1 one."],
+         ["Draw 4 circles.", "Draw 1 hundred, 2 tens, 1 one in each.", "Read one circle: 121."],
+         "“Every digit shares into 4 with nothing left, so there is no exchange.”"),
+        ([_pv(672), _dv(672, 4)],
+         ["Make 672 with counters.", "6 hundreds into 4: 1 each, 2 left. Exchange: 27 tens.", "27 tens into 4: 6 each, 3 left. Exchange: 32 ones.", "32 ones into 4: 8 each."],
+         ["Draw 4 circles.", "Draw 1 hundred, 6 tens, 8 ones in each.", "Check: 4 × 168 = 672."],
+         "“Two exchanges: hundreds to tens, then tens to ones.”"),
+        ([_pv(927), _dv(927, 9)],
+         ["Make 927 with counters.", "9 hundreds into 9: 1 each.", "2 tens: no group of 9. Exchange: 27 ones.", "27 ones into 9: 3 each."],
+         ["Draw the chart: 9 | 2 | 7.", "Write 1, then 0 for the tens.", "Ring 27 ones in 9s: 3."],
+         "“2 tens cannot make 9 groups, so we write 0 and exchange.”"),
+        ([_dv(624, 6), _dv(832, 8), _dv(525, 5)],
+         ["Make 104 with counters.", "Make 3 groups of 104: is it 312?", "Do the same with 6 groups and 8 groups.", "5 groups of 104 is 520, not 525."],
+         ["Write each card on squared paper.", "Do the short division.", "Tick each answer that is 104."],
+         "“Check every card. More than one card can be right.”"),
+        ([_pv(618), _dv(618, 3)],
+         ["Make 618 with counters.", "6 hundreds into 3: 2 each.", "1 ten: no group of 3. Write 0, exchange: 18 ones.", "18 ones into 3: 6 each."],
+         ["Draw 3 circles.", "Draw 2 hundreds and 6 ones in each.", "Check: 3 × 206 = 618, but 3 × 26 = 78."],
+         "“Tiny left out the 0. The 0 shows there are no tens.”"),
+        ([_sh(145, 5, 29), _dv(145, 5)],
+         ["Draw Noor and 4 friends: 5 people.", "Share 145 counters (1 hundred, 4 tens, 5 ones) into 5 groups.", "Exchange as you go. Count one group: 29."],
+         ["Draw a bar of 145 in 5 equal parts.", "Each part is 145 ÷ 5.", "Write 29 in each part."],
+         "“Noor gets stickers too. 5 people share.”"),
+    ],
+    "exit": [
+        ([_sh(236, 4, 59), _dv(236, 4)],
+         ["Draw Ali and 3 friends: 4 people.", "Share 236 counters into 4 groups.", "Exchange as you go. Count one group: 59."],
+         ["Draw a bar of 236 in 4 equal parts.", "Write 59 in each part.", "Check: 4 × 59 = 236."],
+         "“Ali shares with himself too. That is 4 people.”"),
+        ([_pv(552), _dv(552, 6)],
+         ["Make 552 with counters.", "5 hundreds: no group of 6. Exchange: 55 tens.", "55 tens into 6: 9 each, 1 left. Exchange: 12 ones.", "12 ones into 6: 2 each."],
+         ["Draw the chart: 5 | 5 | 2.", "Write 0 in the hundreds place.", "Divide 55 tens, then 12 ones: 92."],
+         "“No 6s in 5 hundreds, so 0 hundreds. We exchange them for 50 tens.”"),
+    ],
+}
+for _k, _rows in _SUP.items():
+    for _p, (_t, _c, _v, _s) in zip(L[_k], _rows):
+        _qa(_p, _t, _c, _v, _s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we recall a multiplication fact.", steps=["Read 7 × 8.", "Say the 8s or use a fact you know.", "Write 56."],
+        point="7 × 8 is 7 groups of 8. 5 groups of 8 is 40 and 2 more groups is 16: 56.",
+        ell="Frame: “7 times 8 is ___.”", tier2="Multiplication chart: column 8, down to row 7.",
+        watch="Writing 54 or 48. Response: “5 eights is 40. Add 2 more eights.”",
+        tools=[{"k": "multchart", "col": 8, "row": 7, "hit": [7, 8]}],
+        support=dict(concrete=["Make 7 rows of 8 cubes.", "Count 5 rows: 40.", "Count on 2 rows: 48, 56."],
+                     visual=["Draw an array 7 by 8.", "Split it after 5 rows.", "5 × 8 = 40, 2 × 8 = 16, 40 + 16 = 56."],
+                     say="“Split the array: 5 eights and 2 eights.”",
+                     tools=[{"k": "array", "rows": 7, "cols": 8, "split": 5, "showTotal": True}])),
+    _gd(intro="In this box we find the value of a digit.", steps=["Find the 6 in 4,682.", "Name its place: hundreds.", "Write its value: 600."],
+        point="A digit's value depends on its place. 6 in the hundreds place is 6 hundreds: 600.",
+        ell="Frame: “The 6 is in the ___ place. Its value is ___.”", tier2="Place value chart with the number written in.",
+        watch="Writing 6. Response: “6 what? 6 hundreds is 600.”",
+        tools=[_pv("4,682", ["Th", "H", "T", "O"])],
+        support=dict(concrete=["Make 4,682 with counters on a chart.", "Point to the hundreds column: 6 counters.", "Each is 100: 600."],
+                     visual=["Write 4,682 in a place value chart.", "Circle the 6.", "Read the column name: hundreds."],
+                     say="“The 6 is in the hundreds place, so it is worth 600.”", tools=[_pv("4,682", ["Th", "H", "T", "O"])])),
+    _gd(intro="In this box we multiply by a multiple of 10.", steps=["Find 6 × 4 = 24.", "6 × 4 tens = 24 tens.", "24 tens = 240."],
+        point="40 is 4 tens. 6 × 4 tens = 24 tens, and 24 tens is 240.",
+        ell="Frame: “6 times 4 tens is ___ tens.”", tier2="Place value counters: 6 groups of 4 tens.",
+        watch="Writing 24. Response: “6 × 4 tens. Tens, not ones.”",
+        tools=[{"k": "equalgroups", "groups": 6, "each": 40, "total": 240}],
+        support=dict(concrete=["Make 6 groups of 4 ten counters.", "Count the tens: 24 tens.", "Exchange 20 tens for 2 hundreds: 240."],
+                     visual=["Draw 6 boxes with 4 tens in each.", "Count the tens: 24.", "24 tens = 240."],
+                     say="“We multiply tens. 24 tens is 240.”", tools=[_pv(240, ["H", "T", "O"])])),
+    _gd(intro="In this box we find a total of money.", steps=["Start with QR 0.50.", "Add QR 0.25 and QR 0.25: QR 1.00.", "Add QR 0.10: QR 1.10."],
+        point="Two QR 0.25 coins make QR 0.50, and two QR 0.50 make QR 1. Then add QR 0.10.",
+        ell="Frame: “The total is QR ___.”", tier2="Play coins to move and count.",
+        watch="Writing QR 0.110 or 110. Response: “100 dirhams is QR 1. Write QR 1.10.”",
+        tools=[{"k": "coins", "coins": [0.5, 0.25, 0.25, 0.1], "grade": "Grade 4"}],
+        support=dict(concrete=["Lay out the 4 play coins.", "Put the two QR 0.25 coins together: QR 0.50.", "QR 0.50 + QR 0.50 = QR 1. Add QR 0.10."],
+                     visual=["Draw the 4 coins.", "Ring the coins that make QR 1.", "Add the last coin: QR 1.10."],
+                     say="“Make QR 1 first, then add the rest.”",
+                     tools=[{"k": "coins", "coins": [0.5, 0.25, 0.25, 0.1], "price": "QR 1.10", "grade": "Grade 4"}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]):   # render_site.py reads each warm-up box's note from warm4[i]["guide"]
+    _w["guide"] = _g

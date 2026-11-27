@@ -10,6 +10,8 @@
   const INK = '#1d2a3a', GREEN = '#1E7B34', ORANGE = '#E07B00';
   const PARTS = ['#ffe08a', '#a8d5a2', '#f4b6a6', '#c9b3f0'];
   const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  // text for HTML with every fraction drawn stacked (numerator over denominator, never a slash): "3/4" -> stacked 3 over 4
+  const fracH = s => esc(s).replace(/(\d+)\/(\d+)/g, '<span class="tk-fr"><span>$1</span><span>$2</span></span>');
   const isQ = v => typeof v === 'string' && v.trim() === '?';
   const fin = v => typeof v === 'number' && isFinite(v);
   const sum = a => a.reduce((s, x) => s + x, 0);
@@ -90,6 +92,14 @@
     }
     return w;
   }
+  // "one whole": a blue rounded ring round every part of a whole that is fully shaded, with a small "1 whole" tag on the ring
+  const WHOLE = '#1F5FA8';
+  const wholeTag = (cx, cy) => `<g class="tk-whole-tag" pointer-events="none"><rect x="${cx - 52}" y="${cy - 14}" width="104" height="28" rx="14" fill="${WHOLE}"/>` +
+    `<text x="${cx}" y="${cy + 1}" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central" ${FONT}>1 whole</text></g>`;
+  // a ring box round x, y, w, h (pad outside it); the tag sits on the ring's top edge (tagX: its centre, default the box's right end)
+  const wholeRing = (x, y, w, h, pad = 12, tagX) => `<rect class="tk-whole" x="${x - pad}" y="${y - pad}" width="${w + 2 * pad}" height="${h + 2 * pad}" rx="${pad + 6}" fill="none" stroke="${WHOLE}" stroke-width="5" pointer-events="none"/>` +
+    wholeTag(tagX != null ? tagX : x + w - 52, y - pad);
+  const wholeCircle = (cx, cy, r, pad = 10) => `<circle class="tk-whole" cx="${cx}" cy="${cy}" r="${r + pad}" fill="none" stroke="${WHOLE}" stroke-width="5" pointer-events="none"/>` + wholeTag(cx, cy - r - pad);
   function svgXY(svg, e) {
     const r = svg.getBoundingClientRect(), vb = svg.viewBox.baseVal;
     return [(e.clientX - r.left) * vb.width / (r.width || 1), (e.clientY - r.top) * vb.height / (r.height || 1)];
@@ -148,7 +158,7 @@
   // an HTML "?" readout: <span> that reveals on tap
   function hq(st, key, value) {
     const on = shown(st, key);
-    return `<span class="tk-hq${on ? ' on' : ''}" data-q="${key}">${esc(on ? value : '?')}</span>`;
+    return `<span class="tk-hq${on ? ' on' : ''}" data-q="${key}">${on ? fracH(value) : '?'}</span>`;
   }
   function tapHQ(el, st, redraw) {
     el.addEventListener('click', e => { const s = e.target.closest && e.target.closest('[data-q]'); if (!s) return; const k = s.getAttribute('data-q'); st.rev[k] = !st.rev[k]; redraw(); });
@@ -161,7 +171,7 @@
     let pos = null;
     if (old) { if (!has) { old.remove(); return; } pos = [old.style.left, old.style.top]; old.remove(); }
     const t = given.label ? String(given.label) : title;
-    AP.panel(id, esc(t), b => build(b, given, !has), x, y);
+    AP.panel(id, fracH(t), b => build(b, given, !has), x, y);
     const p = document.getElementById(id);
     if (p && pos) { p.style.left = pos[0]; p.style.top = pos[1]; }
   }
@@ -195,6 +205,11 @@
   function barmodel(b, cfg, fresh) {
     const f = frame(b);
     const mode0 = BAR_DEF[cfg.mode] ? cfg.mode : 'partwhole';
+    // compare with a / b: the two bars (a is the first), the difference to find
+    if (mode0 === 'compare' && !Array.isArray(cfg.bars) && (cfg.a != null || cfg.b != null)) {
+      cfg = Object.assign({}, cfg, { bars: [{ value: cfg.a != null ? cfg.a : '?' }, { value: cfg.b != null ? cfg.b : '?' }] });
+      if (cfg.diff === undefined) cfg.diff = '?';
+    }
     let st = Object.assign({ mode: mode0 }, JSON.parse(JSON.stringify(BAR_DEF[mode0])), cfg, { mode: mode0, rev: {} });
     const X = 40, BW = 820, W = 900;
     function draw(reset) {
@@ -311,8 +326,18 @@
       g += circ('w', cx, 110, wr, '#cfe3f7', s.whole);
       s.parts.forEach((p, i) => { g += circ('p' + i, xs[i], 330, pr, '#ffe08a', p); });
       f.view.innerHTML = svgOpen(W, 430) + g + '</svg>';
+      // fact family (facts: true, or the factfamily tool): the 4 (or 8) number sentences from the whole and 2 parts, tap each to show
+      const w = fmt(s.whole.value, st.unit), a = s.parts[0] && fmt(s.parts[0].value, st.unit), c = s.parts[1] && fmt(s.parts[1].value, st.unit);
+      if (st.facts && n === 2) {
+        let fs = [`${a} + ${c} = ${w}`, `${c} + ${a} = ${w}`, `${w} − ${a} = ${c}`, `${w} − ${c} = ${a}`];
+        if (eight) fs = fs.concat([`${w} = ${a} + ${c}`, `${w} = ${c} + ${a}`, `${c} = ${w} − ${a}`, `${a} = ${w} − ${c}`]);
+        f.out.innerHTML = '<div class="tk-facts">' + fs.map((x, i) => hq(st, 'f' + i, x)).join('') + '</div>';
+      } else f.out.innerHTML = '';
     }
+    let eight = st.facts === 8 || st.facts === '8';
+    if (st.facts) { const eb = btn(f.btns, eight ? '4 facts' : '8 facts', () => { eight = !eight; eb.textContent = eight ? '4 facts' : '8 facts'; draw(); }); }
     tapQ(f.view, st, () => draw());
+    tapHQ(f.out, st, () => draw());
     showAll(f.btns, st, () => draw());
     fields(f.row, [fld(st, 'whole', 'Whole'), fld(st, 'parts', 'Parts (2 to 4)', 'list')], draw);
     draw(); if (fresh) f.set.open = true;
@@ -322,32 +347,38 @@
   function fractionbar(b, cfg, fresh) {
     const f = frame(b), st = Object.assign({ den: 4, shaded: 3 }, cfg, { rev: {} });
     let on = [];
+    // shaded "?" with an answer: the bars open empty (the children shade them) and "Show answer" shades the answer
+    const target = () => isQ(st.shaded) ? Math.max(0, Math.round(num(Array.isArray(st.answers) ? st.answers[0] : st.answer)) || 0) : null;
     const setup = () => {
       st.den = clamp(Math.round(num(st.den)) || 4, 1, 100);
-      const sh = Math.max(0, Math.round(num(st.shaded)) || 0);
-      st.nb = clamp(Math.round(num(st.bars)) || Math.max(1, Math.ceil(sh / st.den)), 1, 8);
+      const sh = Math.max(0, Math.round(num(st.shaded)) || 0), need = Math.max(sh, target() || 0);
+      st.nb = clamp(Math.round(num(st.bars)) || Math.max(1, Math.ceil(need / st.den)), 1, 8);
       on = Array.from({ length: st.nb * st.den }, (x, i) => i < sh);
     };
+    // each bar is one whole: rows leave room for the "1 whole" ring and its tag
+    const RH = 136, Y0 = 40;
     function draw(reset) {
       if (reset) { st.rev = {}; setup(); }
       const W = 900, X = 70, BW = 790, d = st.den, pw = BW / d, lab = st.labelParts === true;
       let g = '';
       for (let k = 0; k < st.nb; k++) {
-        const y = 20 + k * 110;
-        g += T(X - 30, y + 45, '1', 30);
+        const y = Y0 + k * RH;
+        g += T(X - 34, y + 45, '1', 30);
         for (let j = 0; j < d; j++) {
           const i = k * d + j;
           g += `<g class="tk-part" data-i="${i}">${R(X + j * pw, y, pw, 90, on[i] ? '#7fb3e6' : '#fff')}` +
-            (lab ? T(X + j * pw + pw / 2, y + 45, '1/' + d, fitSize('1/' + d, pw, 28), INK) : '') + '</g>';
+            (lab ? fracT(X + j * pw + pw / 2, y + 45, 1, d, clamp(pw / 3.2, 12, 24), INK) : '') + '</g>';
         }
+        if (on.slice(k * d, k * d + d).every(Boolean)) g += wholeRing(X, y, BW, 90, 14);
       }
-      f.view.innerHTML = svgOpen(W, 30 + st.nb * 110) + g + '</svg>';
+      f.view.innerHTML = svgOpen(W, Y0 + st.nb * RH - 20) + g + '</svg>';
       const c = on.filter(Boolean).length, wh = Math.floor(c / d), r = c % d;
       const txt = c + '/' + d + (c > d && d > 1 ? ' = ' + wh + (r ? ' ' + r + '/' + d : '') : '');
       f.out.innerHTML = 'Shaded: ' + hq(st, 'f', txt);
     }
     f.view.addEventListener('click', e => { const p = e.target.closest && e.target.closest('[data-i]'); if (!p) return; const i = +p.getAttribute('data-i'); on[i] = !on[i]; draw(); });
     tapHQ(f.out, st, () => draw());
+    if (target() != null) btn(f.btns, 'Show answer', () => { const t = target(); while (st.nb < 8 && st.nb * st.den < t) { st.nb++; on = on.concat(Array(st.den).fill(false)); } on = on.map((x, i) => i < t); st.rev.f = true; draw(); });
     btn(f.btns, 'Clear', () => { on = on.map(() => false); draw(); });
     btn(f.btns, '+ 1 bar', () => { st.nb = Math.min(8, st.nb + 1); st.bars = st.nb; on = on.concat(Array(st.den).fill(false)); draw(); });
     btn(f.btns, '− 1 bar', () => { if (st.nb > 1) { st.nb--; st.bars = st.nb; on = on.slice(0, st.nb * st.den); draw(); } });
@@ -585,7 +616,8 @@
   function coins(b, cfg, fresh) {
     const f = frame(b), st = Object.assign({}, cfg, { rev: {} });
     const G = () => gradeNum(st.grade != null ? st.grade : (window.LESSON || {}).grade);
-    if (fresh && !cfg.coins && !cfg.bills && !cfg.notes) st.coins = G() >= 3 ? [50, 25, 10, 5, 1] : [10, 10, 5, 1, 1];
+    // no coins or notes given (the Tools menu, or a problem that only names the money): a starter purse for the grade
+    if (cfg.coins == null && cfg.bills == null && cfg.notes == null && cfg.price == null) st.coins = G() >= 3 ? [50, 25, 10, 5, 1] : [10, 10, 5, 1, 1];
     if (st.notes != null && st.bills == null) st.bills = st.notes;
     let items = [];
     const mat = document.createElement('div'); mat.className = 'tk-mat'; f.view.appendChild(mat);
@@ -707,7 +739,8 @@
       if (!fin(a)) a = 1; if (!fin(z)) z = a + 9;
       dir = z < a ? -1 : 1; z = a + dir * Math.min(Math.abs(z - a), 119);  // from > to counts back: squares run in that order
       lo = Math.min(a, z); hi = Math.max(a, z);
-      mk = st.marker != null && fin(num(st.marker)) ? clamp(Math.round(num(st.marker)), lo, hi) : null;
+      const m0 = st.marker != null ? st.marker : Array.isArray(st.marks) ? st.marks[0] : st.marks;   // marks [6]: the marker on 6
+      mk = m0 != null && fin(num(m0)) ? clamp(Math.round(num(m0)), lo, hi) : null;
     };
     function draw(reset) {
       if (reset) { st.rev = {}; setup(); }
@@ -838,7 +871,8 @@
   }
   function pvchart(b, cfg, fresh) {
     const f = frame(b), st = Object.assign({ cols: ['H', 'T', 'O'] }, cfg, { rev: {} });
-    if (fresh && cfg.digits == null) st.digits = 245;
+    if (st.digits == null) st.digits = st.n != null ? st.n : st.value;   // n / value: other names for the number
+    if (fresh && st.digits == null) st.digits = 245;
     let ps = [2, 1, 0], cnt = {};
     const setup = () => {
       const d = pvParse(st.digits) || {};
@@ -912,28 +946,30 @@
 
   /* ========== 12. Mixed numbers and improper fractions (squares or circles) ========== */
   const GRID = { 4: [2, 2], 6: [3, 2], 8: [4, 2], 9: [3, 3], 10: [5, 2], 12: [4, 3] };
+  // any other denominator: the most square grid it divides into (20: 5 × 4, 100: 10 × 10; a prime is one row)
+  const gridOf = d => { if (GRID[d]) return GRID[d]; let c = d; for (let k = Math.ceil(Math.sqrt(d)); k <= d; k++) if (d % k === 0) { c = k; break; } return [c, d / c]; };
   function mixedfrac(b, cfg, fresh) {
     const f = frame(b), st = Object.assign({ num: 11, den: 4 }, cfg, { rev: {} });
     let d = 4, on = [], nW = 1, shape = 'square';
     const setup = () => {
-      d = clamp(Math.round(num(st.den)) || 4, 1, 12);
+      d = clamp(Math.round(num(st.den)) || 4, 1, 100);
       const wn = num(st.whole), nn = num(st.num);
       let c = st.whole != null && fin(wn) && fin(nn) ? wn * d + nn : fin(nn) ? nn : NaN;
       if (!fin(c)) { const a = fracOf(Array.isArray(st.answers) ? st.answers[0] : st.answer); if (a && a[1]) c = a[0] / a[1] * d; }
-      c = clamp(Math.round(c) || 0, 0, 6 * d);
-      nW = clamp(Math.ceil(c / d), 1, 6); on = Array.from({ length: nW * d }, (x, i) => i < c);
+      c = clamp(Math.round(c) || 0, 0, 8 * d);
+      nW = clamp(Math.ceil(c / d), 1, 8); on = Array.from({ length: nW * d }, (x, i) => i < c);
       shape = st.shape === 'circle' ? 'circle' : 'square';
     };
     function draw(reset) {
       if (reset) { st.rev = {}; setup(); }
-      const W = 900, S = Math.min(150, (860 - (nW - 1) * 24) / nW), x0 = (W - (nW * S + (nW - 1) * 24)) / 2, y0 = 20;
+      const W = 900, S = Math.min(150, (860 - (nW - 1) * 24) / nW), x0 = (W - (nW * S + (nW - 1) * 24)) / 2, y0 = 44;
       let g = '';
       for (let k = 0; k < nW; k++) {
         const x = x0 + k * (S + 24);
         for (let j = 0; j < d; j++) {
           const i = k * d + j, fill = on[i] ? '#7fb3e6' : '#fff';
           if (shape === 'square') {
-            const [gc, gr] = GRID[d] || [d, 1], w = S / gc, h = S / gr;
+            const [gc, gr] = gridOf(d), w = S / gc, h = S / gr;
             g += `<g class="tk-part" data-i="${i}">${R(x + (j % gc) * w, y0 + Math.floor(j / gc) * h, w, h, fill)}</g>`;
           } else {
             const cx = x + S / 2, cy = y0 + S / 2, r = S / 2 - 2;
@@ -942,6 +978,8 @@
             g += `<g class="tk-part" data-i="${i}"><path d="M${cx} ${cy} L${cx + r * Math.cos(a0)} ${cy + r * Math.sin(a0)} A${r} ${r} 0 ${d === 2 ? 1 : 0} 1 ${cx + r * Math.cos(a1)} ${cy + r * Math.sin(a1)} Z" fill="${fill}" stroke="${INK}" stroke-width="3"/></g>`;
           }
         }
+        // a whole with every part shaded: the blue "1 whole" ring
+        if (on.slice(k * d, k * d + d).every(Boolean)) g += shape === 'square' ? wholeRing(x, y0, S, S, 10, x + S / 2) : wholeCircle(x + S / 2, y0 + S / 2, S / 2 - 2, 9);
       }
       const c = on.filter(Boolean).length, ry = y0 + S + 50, fy = ry + 80;
       // the unknown reading: from show, or from a "?" (num "?" with a whole given is the mixed number's numerator)
@@ -952,10 +990,15 @@
         const o = shown(st, key);
         return `<g class="tk-q" data-q="${key}"><rect x="${cx - 90}" y="${fy - 62}" width="180" height="124" rx="10" fill="#fff" stroke="${o ? GREEN : ORANGE}" stroke-width="3" stroke-dasharray="${o ? '' : '8 5'}"/>${o ? art(GREEN) : T(cx, fy, '?', 44, ORANGE)}</g>`;
       };
-      g += T(W / 2 - 200, ry, 'Mixed number', 22, '#555', 'middle', 400) + T(W / 2 + 200, ry, 'Improper fraction', 22, '#555', 'middle', 400);
-      g += reading('mx', W / 2 - 200, mixedQ, col => mixedT(W / 2 - 200, fy, c, d, 36, col));
-      g += T(W / 2, fy, '=', 44);
-      g += reading('im', W / 2 + 200, impQ, col => fracT(W / 2 + 200, fy, c, d, 36, col));
+      if (st.reading === 'fraction') {
+        // fraction circles: one reading, the fraction shaded (tap to show)
+        g += T(W / 2, ry, 'Shaded', 22, '#555', 'middle', 400) + reading('fr', W / 2, true, col => fracT(W / 2, fy, c, d, 36, col));
+      } else {
+        g += T(W / 2 - 200, ry, 'Mixed number', 22, '#555', 'middle', 400) + T(W / 2 + 200, ry, 'Improper fraction', 22, '#555', 'middle', 400);
+        g += reading('mx', W / 2 - 200, mixedQ, col => mixedT(W / 2 - 200, fy, c, d, 36, col));
+        g += T(W / 2, fy, '=', 44);
+        g += reading('im', W / 2 + 200, impQ, col => fracT(W / 2 + 200, fy, c, d, 36, col));
+      }
       f.view.innerHTML = svgOpen(W, fy + 75) + g + '</svg>';
     }
     f.view.addEventListener('click', e => {
@@ -964,7 +1007,7 @@
       draw();
     });
     const sb = btn(f.btns, 'Circles', () => { shape = shape === 'square' ? 'circle' : 'square'; sb.textContent = shape === 'square' ? 'Circles' : 'Squares'; draw(); });
-    btn(f.btns, '+ 1 whole', () => { if (nW < 6) { nW++; on = on.concat(Array(d).fill(false)); draw(); } });
+    btn(f.btns, '+ 1 whole', () => { if (nW < 8) { nW++; on = on.concat(Array(d).fill(false)); draw(); } });
     btn(f.btns, '− 1 whole', () => { if (nW > 1) { nW--; on = on.slice(0, nW * d); draw(); } });
     btn(f.btns, 'Clear', () => { on = on.map(() => false); draw(); });
     showAll(f.btns, st, () => draw());
@@ -980,9 +1023,10 @@
   function fractionlines(b, cfg, fresh) {
     const f = frame(b), st = Object.assign({ dens: [2, 4, 8], to: 1 }, cfg, { rev: {} });
     let dens = [], to = 1, labels = true, gx = null, drag = false;
-    const X0 = 150, X1 = 860, L = X1 - X0, RH = 105, W = 900;
+    const X0 = 150, X1 = 860, L = X1 - X0, W = 900;
+    let RH = 105;
     const setup = () => {
-      dens = (Array.isArray(st.dens) ? st.dens : typeof st.dens === 'string' ? st.dens.split(/[\s,]+/) : [2, 4, 8]).map(x => clamp(Math.round(num(x)) || 2, 1, 12)).slice(0, 5);
+      dens = (Array.isArray(st.dens) ? st.dens : typeof st.dens === 'string' ? st.dens.split(/[\s,]+/) : [2, 4, 8]).map(x => clamp(Math.round(num(x)) || 2, 1, 100)).slice(0, 5);
       if (!dens.length) dens = [2];
       to = clamp(Math.round(num(st.to)) || 1, 1, 3); labels = st.labels !== false; gx = null;
     };
@@ -996,16 +1040,18 @@
       if (li < 0) li = 0;
       const q = !!(m && typeof m === 'object' && isQ(m.show));
       const txt = m && typeof m === 'object' && m.at != null ? String(m.at) : typeof m === 'string' ? m : fr[0] + '/' + fr[1];
-      return { i, v, li, q, txt };
+      return { i, v, li, q, txt, fr: fracOf(txt) || fr };
     }).filter(Boolean);
     const px = v => X0 + v / to * L;
     function draw(reset) {
       if (reset) { st.rev = {}; setup(); }
-      const marks = markList(), H = 60 + dens.length * RH;
+      const marks = markList();
+      RH = marks.length ? 140 : 105;          // a mark's label is a stacked fraction above its line: more room
+      const top = marks.length ? 95 : 60, H = top + dens.length * RH - (marks.length ? 35 : 0);
       let g = '';
       if (st.align !== false) for (let w = 0; w <= to; w++) g += `<line x1="${px(w)}" y1="30" x2="${px(w)}" y2="${H - 30}" stroke="#bbb" stroke-width="2" stroke-dasharray="6 6"/>`;
       dens.forEach((d, li) => {
-        const y = 60 + li * RH, n = to * d, sp = L / n, fs = clamp(sp * 0.42, 10, 20);
+        const y = top + li * RH, n = to * d, sp = L / n, fs = clamp(sp * 0.42, 10, 20);
         g += T(X0 - 20, y - 6, DEN_WORD[d] || d + 'ths', 20, '#555', 'end', 400);
         for (let k = 0; k < n; k++) g += `<rect x="${px(k / d)}" y="${y - 16}" width="${sp}" height="16" fill="${k % 2 ? '#fff3c4' : '#ffe08a'}" stroke="#c9a640" stroke-width="1"/>`;
         g += `<line x1="${X0}" y1="${y}" x2="${X1}" y2="${y}" stroke="${INK}" stroke-width="3"/>`;
@@ -1017,17 +1063,22 @@
           if (labels && !hidden) g += whole ? T(x, y + 32, String(k / d), 24) : mixedT(x, y + 36, k, d, fs);
         }
       });
+      // a mark's label: its fraction drawn stacked (a "?" box for an unknown, tap to show)
+      const markLab = (m, cx, cy, col) => { const [n0, d0] = m.fr; return d0 === 1 ? T(cx, cy, String(n0), 26, col) : mixedT(cx, cy, n0, d0, 19, col); };
       marks.forEach(m => {
-        const x = px(m.v), y = 60 + m.li * RH;
+        const x = px(m.v), y = top + m.li * RH, cy = y - 56;
         g += `<circle cx="${x}" cy="${y}" r="9" fill="#e63946" stroke="${INK}" stroke-width="2"/>`;
-        g += m.q ? qbox(st, 'm' + m.i, x, y - 42, m.txt, true, 20) : T(x, y - 36, m.txt, 20, '#c0392b');
+        if (!m.q) { g += markLab(m, x, cy, '#c0392b'); return; }
+        const o = shown(st, 'm' + m.i);
+        g += `<g class="tk-q" data-q="m${m.i}"><rect x="${x - 34}" y="${cy - 30}" width="68" height="60" rx="8" fill="#fff" stroke="${o ? GREEN : ORANGE}" stroke-width="3" stroke-dasharray="${o ? '' : '8 5'}"/>` +
+          (o ? markLab(m, x, cy, GREEN) : T(x, cy, '?', 30, ORANGE)) + '</g>';
       });
       if (gx != null) g += `<line x1="${gx}" y1="24" x2="${gx}" y2="${H - 24}" stroke="#e63946" stroke-width="3"/>`;
       f.view.innerHTML = svgOpen(W, H) + g + '</svg>';
       // the fractions the guide line passes exactly through: equal amounts
       if (gx == null) { f.out.innerHTML = ''; return; }
       const eq = []; dens.forEach(d => { const k = (gx - X0) / L * to * d; if (Math.abs(k - Math.round(k)) < 0.01) { const kk = Math.round(k); eq.push(kk % d === 0 ? String(kk / d) : (kk > d ? Math.floor(kk / d) + ' ' + (kk % d) + '/' + d : kk + '/' + d)); } });
-      f.out.innerHTML = eq.length > 1 ? esc(eq.join(' = ')) : '';
+      f.out.innerHTML = eq.length > 1 ? fracH(eq.join(' = ')) : '';
     }
     const v = f.view;
     const snap = x => {
@@ -1068,10 +1119,21 @@
     bundles: ['🥢 Tens and ones bundles', c => open('p-bundles', 'Tens and ones: tap a bundle to break it', c, bundles, 110, 80)],
     pvchart: ['▥ Place value chart', c => open('p-pvchart', 'Place value chart: tap a column to add a counter, tap a counter to take it away', c, pvchart, 70, 60)],
     mixedfrac: ['◔ Mixed numbers', c => open('p-mixedfrac', 'Mixed numbers: tap a part to shade it', c, mixedfrac, 110, 70)],
+    // fraction circles: the mixed-number circles with one reading; den, shaded (parts shaded, may be more than one whole)
+    fractioncircles: ['◕ Fraction circles', c => { const g = norm(c); const has = Object.keys(g).length > 0;
+      open('p-mixedfrac', 'Fraction circles: tap a part to shade it', has ? Object.assign({ shape: 'circle', den: 4, num: g.shaded != null ? g.shaded : 1 }, g, { k: 'fractioncircles', reading: num(g.shaded) > num(g.den) ? undefined : 'fraction' }) : {}, mixedfrac, 110, 70); }],
+    // money: the Qatari money mat (QR notes, dh coins); currency is always QR / dh
+    money: ['🪙 Money', c => X.coins[1](c)],
+    // bar: a part-whole bar model; parts [41, 19] (the whole is their total unless whole is given)
+    bar: ['▭ Bar model', c => { const g = norm(c); if (!Object.keys(g).length) return X.barmodel[1](c);
+      const ps = Array.isArray(g.parts) ? g.parts : [], ok = ps.length && ps.every(p => fin(num(p)));
+      X.barmodel[1](Object.assign({ mode: 'partwhole', whole: ok ? sum(ps.map(num)) : '?' }, g, { k: 'bar' })); }],
+    // fact family: the part-whole model with its number sentences; whole, parts [a, b], facts 8 for the eight facts
+    factfamily: ['👪 Fact family', c => { const g = norm(c); open('p-partwhole', 'Fact family', Object.assign({ k: 'factfamily' }, g, { facts: g.facts || true }), partwhole, 140, 90); }],
     fractionlines: ['📏 Compare fraction lines', c => open('p-fractionlines', 'Compare fraction lines: tap or drag to line up', c, fractionlines, 90, 60)],
   });
   // for testing and for lessons that want to call a tool directly
-  window.AwsajTools = { open, num, fmt, keys: Object.keys(X), frame, btn, fields, fld, svgXY, svgOpen, esc, T, R, fitSize, INK, GREEN, ORANGE };
+  window.AwsajTools = { open, num, fmt, keys: Object.keys(X), frame, btn, fields, fld, svgXY, svgOpen, esc, fracH, T, R, fitSize, INK, GREEN, ORANGE, WHOLE, wholeRing, wholeTag, wholeCircle, fracT, norm };
   // more tools (tools2.js: fingers, dice, dot cards, ruler, pattern blocks, ...): loaded right here, before player.js reads the tool list
   if (!window.AwsajTools2 && document.readyState === 'loading') {
     const me = document.currentScript && document.currentScript.src;

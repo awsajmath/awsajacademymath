@@ -161,7 +161,7 @@ attach(L, {
         N("In this problem we find 10,000 more and less.", "★★ Ten thousands: 6 + 1 = 7 and 6 − 1 = 5.", ["Find the TTh digit: 6.", "More: 74,309.", "Less: 54,309."],
           "Frame: “10,000 more than 64,309 is 74,309.”", "Shaded chart.", "Changing the thousands. Response: “Which column is 10,000?”",
           tell="“The yellow column changes.”", tools=[PV(64309, COLS5)]),
-        N("In this problem 100 more crosses 2 columns.", "★★ Hundreds: 9 + 1 = 10: exchange. Then thousands 9 + 1 = 10: exchange. 200,050.",
+        N("In this problem 100 more makes 3 exchanges.", "★★ Hundreds: 9 + 1 = 10: exchange. Thousands: 9 + 1 = 10: exchange. Ten thousands: 9 + 1 = 10: exchange. Hundred thousands: 1 + 1 = 2. 200,050.",
           ["Hundreds: 9 + 1 = 10, exchange.", "Thousands: 9 + 1 = 10, exchange.", "Ten thousands: 9 + 1 = 10, exchange.", "Write 200,050."],
           "Frame: “10 hundreds exchange for 1 thousand.”", "Counters on a chart.", "Writing 1,991,050. Response: “One column at a time. Exchange each 10.”",
           tell="“Check for 10 in a column.”", tools=[PV(199950)]),
@@ -184,3 +184,126 @@ attach(L, {
           "Read aloud.", "No change found. Note it.", reveals="Crosses a boundary with an exchange."),
     ],
 })
+
+
+# ---- 26 Nov (QA qw5): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+from lessons import _gd as _gd0
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            kw = dict(getattr(g, "kw", {}) or {})
+            if kw:
+                kw.setdefault("tools", s["tools"]); kw["support"] = s
+                p["guide"] = gd(**kw)
+            else:
+                p["guide"] = g + _gd0(support=s)
+
+
+TH4 = ("Th", "H", "T", "O")
+_add_support(L, {
+    "prereq": [
+        _sup(["Build 3,684 with place value counters on a Th H T O chart.", "Add 1 tens counter.", "Count the tens: 9. Read 3,694."],
+             ["Draw the chart with 3,684.", "Shade the tens column.", "Write 8 + 1 = 9 under it."],
+             "“10 is 1 ten. Only the tens get 1 more.”", [PV(3684, TH4)]),
+        _sup(["Build 5,210 with counters.", "Take away 1 thousands counter.", "Read 4,210."],
+             ["Draw a number line 4,000 to 6,000 in 1,000s.", "Mark 5,210. Jump back 1,000 to 4,210."],
+             "“1,000 is 1 thousand. Only the thousands get 1 less.”", [PV(5210, TH4), NL(4000, 6000, 1000)]),
+        _sup(["Build 7,240 with counters.", "Add 1 thousands counter: 8 thousands.", "Read 8,240."],
+             ["Number line 6,000 to 9,000 in 1,000s.", "Mark 7,240 and jump 1,000 forward."],
+             "“Count the thousands: 7, then 8.”", [PV(7240, TH4)]),
+    ],
+    "ido": [
+        _sup(["Build 312,368 with counters on a HTh to O chart.", "Add 1 tens counter: 7 tens.", "The other columns do not change. Read 312,378."],
+             ["Write 312,368 in a chart.", "Shade the tens. Write 6 + 1 = 7.", "Copy the other digits."],
+             "“10 more is 1 more ten. Which column holds the tens?”", [PV(312368)]),
+        _sup(["Build 312,368 with counters.", "Take away 1 counter from the TTh column: 0 left.", "Keep the 0 in the chart. Read 302,368."],
+             ["Draw the chart. Shade TTh.", "Write 1 − 1 = 0.", "Count the digits: still 6."],
+             "“The 0 shows there are no ten thousands. It holds the place.”", [PV(312368)]),
+        _sup(["Build 2,090: 2 thousands, 9 tens.", "Add 1 ten: now 10 tens.", "Swap 10 tens for 1 hundred counter.", "Read 2,100."],
+             ["Number line 2,060 to 2,110 in 10s.", "Mark 2,090 and jump 10 to 2,100."],
+             "“10 tens make 1 hundred. We exchange.”", [PV(2090, TH4), NL(2060, 2110, 10)]),
+    ],
+    "wedo": [
+        _sup(["Build 45,420 with counters.", "Add 1 hundreds counter: 45,520.", "Add 1 more: 45,620."],
+             ["Number line 45,300 to 45,700 in 100s.", "Mark each number. Jump 100 each time."],
+             "“Each jump is 1 hundred. Only the hundreds digit changes.”", [NL(45300, 45700, 100), PV(45420, COLS5)]),
+        _sup(["Build 274,815 with counters.", "Add 1 counter in the HTh column: 3.", "Read 374,815."],
+             ["Draw the chart. Shade HTh.", "Write 2 + 1 = 3. Copy the other digits."],
+             "“100,000 is 1 hundred thousand.”", [PV(274815)]),
+        _sup(["Build 2,062: 2 thousands, 0 hundreds, 6 tens, 2 ones.", "No hundreds to take. Swap 1 thousand for 10 hundreds.", "Take 1 hundred: 1 thousand, 9 hundreds. Read 1,962."],
+             ["Number line 1,900 to 2,100 in 100s.", "Mark 2,062. Jump back 100: 1,962.", "2,962 is more, not less."],
+             "“Less must be smaller. Is 2,962 smaller than 2,062?”", [PV(2062, TH4), NL(1900, 2100, 100)]),
+        _sup(["Build 49,500 with counters.", "Add 1 thousand: 10 thousands.", "Swap 10 thousands for 1 ten thousand. Read 50,500."],
+             ["Number line 48,500 to 51,500 in 1,000s.", "Mark 49,500. Jump 1,000: 50,500."],
+             "“10 thousands make 1 ten thousand.”", [PV(49500, COLS5), NL(48500, 51500, 1000)]),
+    ],
+    "youdo": [
+        _sup(["Build 45,627. Add 1 tens counter.", "Read 45,637."], ["Chart: shade the tens. 2 + 1 = 3."],
+             "“10 more: the tens go up by 1.”", [PV(45627, COLS5)]),
+        _sup(["Build 83,950. Take 1 hundreds counter.", "Read 83,850."], ["Number line 83,800 to 84,000 in 100s.", "Jump back 100."],
+             "“100 less: the hundreds go down by 1.”", [PV(83950, COLS5), NL(83800, 84000, 100)]),
+        _sup(["Build 256,301. Add 1 thousands counter.", "Read 257,301."], ["Chart: shade the Th column. 6 + 1 = 7."],
+             "“Find the thousands. Change only that digit.”", [PV(256301)]),
+        _sup(["Build 64,309.", "Add 1 TTh counter: 74,309.", "Go back. Take 1 TTh counter: 54,309."],
+             ["Number line 54,309 to 74,309: 3 marks, jumps of 10,000.", "Write the number at each end."],
+             "“10,000 more and 10,000 less: the TTh digit goes up 1, then down 1.”", [PV(64309, COLS5), NL(50000, 80000, 10000)]),
+        _sup(["Build 199,950.", "Add 1 hundred: 10 hundreds. Swap for 1 thousand.", "Now 10 thousands: swap. Then 10 ten thousands: swap.", "Read 200,050."],
+             ["Number line 199,900 to 200,100 in 50s.", "Mark 199,950. Jump 100: 200,050."],
+             "“Each 10 in a column makes 1 in the next column.”", [PV(199950), NL(199900, 200100, 50)]),
+        _sup(["Build 3,950. Add 1 hundred: 10 hundreds, swap for 1 thousand: 4,050.", "Build 5,450. Add 1 hundred: 5,550. No swap.", "Do 6,920 and 12,980 the same way."],
+             ["Number line 3,800 to 4,200 in 100s.", "Jump 100 from 3,950: it passes 4,000.", "Only a 9 in the hundreds passes a thousand."],
+             "“The thousands change when the hundreds pass 9.”", [PV(3950, TH4), NL(3800, 4200, 100)]),
+        _sup(["Build 9,492. Add 1 ten: 9,502. Add 1 ten: 9,512.", "We added tens, not hundreds."],
+             ["Number line 9,490 to 9,520 in 10s.", "Mark 9,492, 9,502, 9,512. Each jump is 10."],
+             "“Find the difference between 2 numbers. That is the step.”", [NL(9490, 9520, 10), PV(9492, TH4)]),
+        _sup(["Build 312,368. Add 1 tens counter: 312,378.", "Build 3,123,680: it needs a millions column. Far too big."],
+             ["Number line 312,360 to 312,380 in 10s.", "10 more lands on 312,378."],
+             "“10 more is 1 more ten, not 10 times as many.”", [PV(312368), NL(312360, 312380, 10)]),
+    ],
+    "exit": [
+        _sup(["Build 20,417. Take 1 thousand: no thousands, so swap 1 ten thousand for 10 thousands, take 1: 19,417.", "Build 20,417 again. Take 1 ten: 20,407."],
+             ["Number line 19,000 to 21,000 in 1,000s: jump back 1,000.", "Number line 20,400 to 20,420 in 10s: jump back 10."],
+             "“Less: find the column, take 1, exchange if it is 0.”", [PV(20417, COLS5), NL(19000, 21000, 1000)]),
+        _sup(["Build 7,875. Add 1 thousand each time: 8,875, 9,875.", "Add 1 more: 10 thousands, swap for 1 ten thousand: 10,875."],
+             ["Number line 7,000 to 12,000 in 1,000s.", "Mark the numbers. 11,875 is 2 jumps from 9,875."],
+             "“Each step is 1,000. Check every jump.”", [NL(7000, 12000, 1000), PV(9875, COLS5)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 6 × 7.", steps=["Find 6 rows of 7.", "Count on in 7s: 7, 14, 21, 28, 35, 42.", "Write 42."],
+       point="6 × 7 means 6 groups of 7. 5 sevens are 35 and 1 more seven is 42.", ell="Frame: “6 groups of 7 is 42.”",
+       tier2="Use the 5 × 7 fact: 35, then add 7.", watch="Writing 48 or 36. Response: “Count 6 groups of 7.”",
+       tools=[{"k": "multchart", "hit": [6, 7]}, {"k": "array", "rows": 6, "cols": 7, "showTotal": True}],
+       support=_sup(["Make 6 rows of 7 counters.", "Count 5 rows: 35. Add the last row: 42."], ["Draw a 6 by 7 array.", "Split it after 5 rows: 35 + 7."],
+                    "“6 sevens. 5 sevens and 1 more seven.”", [{"k": "array", "rows": 6, "cols": 7, "split": 5, "showTotal": True}])),
+    gd(intro="In this box we find the value of the 5 in 352,410.", steps=["Write 352,410 in a chart.", "Find the 5: TTh column.", "Write 50,000."],
+       point="A digit's value depends on its column. The 5 is in the ten thousands, so it is worth 5 ten thousands: 50,000.", ell="Frame: “The 5 is worth 50,000.”",
+       tier2="Point to each column name from the right: ones, tens, hundreds...", watch="Writing 5 or 5,000. Response: “Which column is it in?”",
+       tools=[PV(352410)],
+       support=_sup(["Build 352,410 with counters.", "Count the counters in the TTh column: 5.", "5 ten thousands = 50,000."], ["Chart with the TTh column shaded."],
+                    "“The column tells us what the digit is worth.”", [PV(352410)])),
+    gd(intro="In this box we add 345 + 200.", steps=["Hundreds: 3 + 2 = 5.", "Tens and ones stay the same.", "Write 545."],
+       point="200 is 2 hundreds, so only the hundreds change: 3 hundreds + 2 hundreds = 5 hundreds.", ell="Frame: “345 + 200 = 545.”",
+       tier2="Base 10: add 2 hundred flats.", watch="Writing 365 (added to the tens). Response: “200 is hundreds.”",
+       tools=[{"k": "column", "op": "+", "a": 345, "b": 200}, PV(345, ("H", "T", "O"))],
+       support=_sup(["Build 345 with base 10.", "Add 2 hundred flats.", "Count: 545."], ["Number line 300 to 600 in 100s: jump 2 hundreds from 345."],
+                    "“Add the hundreds to the hundreds.”", [PV(345, ("H", "T", "O")), {"k": "numberline", "from": 300, "to": 600, "step": 100, "marks": [345, 545]}])),
+    gd(intro="In this box we round 46 to the nearest 10.", steps=["Find the tens before and after: 40 and 50.", "46 is past the middle, 45.", "Write 50."],
+       point="46 is between 40 and 50. It is closer to 50, so it rounds to 50.", ell="Frame: “46 is closer to 50.”",
+       tier2="Count the steps on the number line: 6 to 40, 4 to 50.", watch="Writing 40. Response: “Which ten is closer?”",
+       tools=[{"k": "numberline", "from": 40, "to": 50, "step": 1, "labels": "all", "marks": [46]}],
+       support=_sup(["Make 46 with 4 tens and 6 ones.", "How many more to make 50? 4. How many back to 40? 6."], ["Number line 40 to 50. Mark 46. Mark the middle, 45."],
+                    "“Closer to 50, so 46 rounds to 50.”", [{"k": "numberline", "from": 40, "to": 50, "step": 1, "labels": "all", "marks": [45, 46]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
