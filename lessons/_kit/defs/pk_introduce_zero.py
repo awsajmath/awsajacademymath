@@ -118,7 +118,7 @@ L["learn_guide"] = _gd(point="Zero means none. We write 0.",
 for p, g in zip(L["ido"], [
     _gd(intro="We find zero fish.",
         steps=["Count the fish in the first bowl: 3.", "Look at the second bowl.", "Say: “There are zero fish.”", "Show the 0 card."],
-        tools=[{"k": "counters", "n": 3, "color": "orange"}, {"k": "tenframe", "count": 0}],
+        tools=[{"k": "objects", "items": [{"kind": "fish", "n": 3, "color": "orange"}]}, {"k": "tenframe", "count": 0}],
         point="Zero means none. An empty bowl has zero fish, because there are no fish to count.", say="“How many fish? How do you know?”", student="“There are zero fish.”",
         ell="Point and say “zero” with empty hands.", tier2="Use a real bowl and toy fish.",
         watch="Counting the water. Response: “We count fish, not water. Are there any fish? None: zero.”"),
@@ -138,7 +138,7 @@ for p, g in zip(L["wedo"], [
         watch="Stopping at 1. Response: “Take the last one. 1 less than 1 is none: zero.”"),
     _gd(intro="We find zero dates.",
         steps=["Count the dates: 3.", "Take them away one by one.", "Say: “There are zero dates.”"],
-        tools=[{"k": "counters", "n": 3, "color": "brown"}],
+        tools=[{"k": "counters", "n": 3, "color": "red"}, {"k": "tenframe", "count": 0}],
         point="When all are gone, there are zero.", say="“Is it zero? How do you know?”", student="“There are zero dates.”",
         ell="Frame: “All gone. Zero.”", tier2="Do it with real objects.",
         watch="Saying “none” only. Response: “Yes. None is zero. We write it 0.”"),
@@ -185,3 +185,87 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.fingers(5), _E[0], _E[1], w.pattern_next(["star", "ball", "star", "ball"], ["ball", "star", "car"], "star", when="last term")])
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+_TF = lambda n: {"k": "tenframe", "count": n}
+_OB = lambda kind, n, col=None: {"k": "objects", "items": [dict({"kind": kind, "n": n}, **({"color": col} if col else {}))]}
+_add26(L, {
+    "prereq": [
+        _S(["Put a counter on each strawberry.", "Move each counter to a five frame: 1 to 5."], ["Touch each strawberry and count.", "Say the last number: 5."],
+           "“1, 2, 3, 4, 5. There are 5 strawberries.”", [_TF(5)]),
+        _S(["Put 2 counters on one plate and none on the other.", "Point to the plate with none."], ["Point to each plate.", "Circle the plate with nothing on it."],
+           "“This plate has none.”", [_TF(2), _TF(0)]),
+    ],
+    "ido": [
+        _S(["Put 3 counters in one bowl and none in the other.", "Count each bowl: 3, then none.", "Put the 0 card by the empty bowl."], ["Point to each fish and count: 3.", "Point to the empty bowl: zero."],
+           "“There are zero fish. We write 0.”", [_OB("fish", 3, "orange"), _TF(0)]),
+        _S(["Put 4 counters on a paper tree, none on the other.", "Count each tree."], ["Count the apples on the first tree: 4.", "Point to the bare tree: zero."],
+           "“There are zero apples.”", [_OB("apple", 4, "red"), _TF(0)]),
+    ],
+    "wedo": [
+        _S(["Put 3 counters on a five frame.", "Take 1 off each verse: 2, 1, 0.", "Hold up the numeral each time."], ["Point to each five frame.", "Count the counters: 3, 2, 1, 0."],
+           "“3, 2, 1, zero. There are zero monkeys.”", [_TF(3), {"k": "numbertrack", "from": 0, "to": 5, "marker": 3}]),
+        _S(["Put 3 real dates on a plate.", "Take them one by one: 2, 1, 0."], ["Count the dates on each plate: 3 and none.", "Put the 0 card by the empty plate."],
+           "“All gone. There are zero dates.”", [{"k": "counters", "n": 3, "color": "red"}, _TF(0)]),
+        _S(["Make 2 hoops: 0 and not 0.", "Hold up each card. Can you see any?", "Put it in a hoop."], ["Point to each picture.", "Say “zero” or “not zero”."],
+           "“It is zero because there are none.”", [{"k": "dotcards", "n": 3}, _TF(0)]),
+    ],
+    "youdo": [
+        _S(["Put 2 counters in one cup, none in the other.", "Find the cup with none."], ["Count the fish in each bowl.", "Circle the bowl with none."],
+           "“There are zero fish in this bowl.”", [_OB("fish", 2, "orange"), _TF(0)]),
+        _S(["Put 3 counters on one paper tree, none on the other.", "Find the tree with none."], ["Count the apples on each tree.", "Circle the tree with none."],
+           "“There are zero apples on this tree.”", [_OB("apple", 3, "red"), _TF(0)]),
+        _S(["Lay number cards 3, 0, 5.", "Put an empty plate by the 0."], ["Point to each card and say it.", "Circle the 0."],
+           "“This is 0. It means none.”", [{"k": "numcards", "from": 0, "to": 5}]),
+        _S(["Hold up a closed fist: zero fingers.", "Show an empty five frame."], ["Count what you see in each picture.", "Circle the ones with none."],
+           "“No fingers up. Zero.”", [_TF(0), {"k": "fingers", "n": 0}]),
+    ],
+    "exit": [
+        _S(["Show a plate with 4 counters and an empty plate.", "Point to the plate with none."], ["Count the dates on each plate.", "Circle the one with none."],
+           "“There are zero dates.”", [{"k": "counters", "n": 4, "color": "red"}, _TF(0)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the fingers.", steps=["Touch each finger.", "Count: 1 to 5.", "Say: “5.”"],
+          point="Touch each finger once. The last number we say is how many.", ell="Frame: “There are 5 fingers.”", tier2="Show the same fingers on your hand.",
+          watch="Counting a finger twice. Response: “One touch, one number.”",
+          tools=[{"k": "fingers", "n": 5}],
+          support=_S(["Hold up your hand like the picture.", "Touch each finger and count: 1 to 5."], ["Point to each finger in the picture.", "Say the last number."],
+                     "“5 fingers. A whole hand is 5.”", [{"k": "fingers", "n": 5}])),
+    _gd26(intro="In this box we find the rectangle.", steps=["Look at the 3 shapes.", "Count the sides of each.", "Circle the rectangle."],
+          point="A rectangle has 4 straight sides: 2 long and 2 short.", ell="Frame: “This is a rectangle.”", tier2="Trace a real rectangle tile.",
+          watch="Circling the triangle. Response: “Count its sides: 3. A rectangle has 4.”",
+          tools=[{"k": "shapes2d", "shapes": ["circle", "rectangle", "triangle"], "show": ["sides"]}],
+          support=_S(["Hold a rectangle tile.", "Lay it on each shape. Which one fits?"], ["Count the sides of each shape.", "Circle the one with 4."],
+                     "“2 long sides, 2 short sides. A rectangle.”", [{"k": "shapes2d", "shapes": ["circle", "rectangle", "triangle"], "show": ["sides"]}])),
+    _gd26(intro="In this box we count the cubes.", steps=["Touch each cube.", "Count: 1 to 5.", "Say: “5.”"],
+          point="The last number we say tells how many cubes.", ell="Frame: “There are 5 cubes.”", tier2="Count real cubes and move each one.",
+          watch="Missing a cube. Response: “Start at the end. Touch each one.”",
+          tools=[{"k": "tenframe", "count": 5}],
+          support=_S(["Line up 5 real cubes.", "Move each one as you count."], ["Put a counter on each cube in the picture.", "Count the counters: 5."],
+                     "“1, 2, 3, 4, 5. There are 5 cubes.”", [{"k": "counters", "n": 5, "color": "red"}])),
+    _gd26(intro="In this box we find what comes next.", steps=["Say: star, ball, star, ball.", "Ball was last.", "Circle the star."],
+          point="The part star, ball repeats, so after ball comes star.", ell="Frame: “Star comes next.”", tier2="Build it with real objects.",
+          watch="Circling the ball. Response: “Say it with me: star, ball, star, ball ... ?”",
+          tools=[{"k": "patternmaker", "pattern": "AB", "items": "objects", "repeats": 2, "blanks": 1}],
+          support=_S(["Lay a real star and ball: star, ball, star, ball.", "Say it. Add the next one."], ["Point and say each picture.", "Circle what comes next."],
+                     "“Star, ball, star, ball ... star.”", [{"k": "patternmaker", "pattern": "AB", "items": "objects", "repeats": 2, "blanks": 1}])),
+]

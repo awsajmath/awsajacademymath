@@ -141,14 +141,14 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we find the cat under the table.",
         steps=["Point to each cat.", "Ask: “Is it on top or under?”", "Circle the cat under the table."],
-        tools=[{"k": "position"}, {"k": "objects"}],
+        tools=[{"k": "position", "obj": "ball", "hide": True, "label": "Position: under (cat under the table)"}],
         point="Under means lower down, below something: the cat is below the table top.", say="“Where is the cat? How do you know?”", ell="Frame: “The cat is under the table.” Gesture: hand under the other hand.",
         tier2="Put a toy cat under a real table first.",
         watch="Circling the cat on the table. Response: “On top is up here. Under is down here.”",
         stuck="Gate: if under, on top of, next to are shaky, play Describe positions with real objects first."),
     _gd(intro="In this problem we find the tower that is the same.",
         steps=["Look at the yellow card tower.", "Say the colors from the bottom: blue, red, yellow.", "Check each tower.", "Circle the same one."],
-        tools=[{"k": "cube"}, {"k": "objects"}],
+        tools=[{"k": "objects", "items": [{"kind": "cube", "n": 1, "color": "blue"}, {"kind": "cube", "n": 1, "color": "red"}, {"kind": "cube", "n": 1, "color": "yellow"}], "label": "Cubes: blue, red, yellow"}, {"k": "objects", "items": [{"kind": "cube", "n": 1, "color": "red"}, {"kind": "cube", "n": 1, "color": "blue"}, {"kind": "cube", "n": 1, "color": "yellow"}], "label": "Cubes: red, blue, yellow"}],
         point="A copy is the same when each cube is the same color in the same place.", say="“Is it the same? Check each cube.”", ell="Frame: “It is the same. Blue, red, yellow.”",
         tier2="Build the yellow card tower with real cubes and hold it next to each one.",
         watch="Circling the first tower (same colors, wrong order). Response: “Same colors is not enough. Check the bottom cube. Is it blue?”"),
@@ -161,13 +161,13 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: instruction, next t
 for p, g in zip(L["ido"], [
     _gd(intro="In this problem we tell the builder where the hay is.",
         steps=["Put up the screen.", "Put the hay next to the fence.", "Say: “I have put the hay next to the fence.”", "Lift the screen: same?"],
-        tools=[{"k": "position"}, {"k": "objects"}],
+        tools=[{"k": "position", "obj": "car", "hide": True, "label": "Position: next to (hay next to the fence)"}],
         point="An instruction says what and where. The builder cannot see, so the position word must tell them.", say="“I can't see your farm. Tell me what and where.”", student="“I have put the hay next to the fence.”",
         ell="Point to next to on the real set while you say it.", tier2="Sit beside the child so both see the same front.",
         watch="Builder puts the hay inside the fence. Response: “Inside is in the pen. Next to is at the side. Listen again.”"),
     _gd(intro="In this problem we tell the builder where the cow is.",
         steps=["Put the cow under the tree.", "Say: “Next, you need to put the cow under the tree.”", "Wait for the builder.", "Lift the screen: same?"],
-        tools=[{"k": "position"}, {"k": "objects"}],
+        tools=[{"k": "position", "obj": "teddy", "hide": True, "label": "Position: under (cow under the tree)"}],
         point="One instruction at a time, then wait, so the builder can do each step.", say="“Next, you need to ___. Why do we wait?”", student="“The cow is under the tree.”",
         ell="Chorus: “under the tree.” Hand under the other hand.", tier2="Give the builder only the cow.",
         watch="Builder puts the cow next to the tree. Response: re-model with the real cow; chorus “under the tree: below the branches.”"),
@@ -175,25 +175,25 @@ for p, g in zip(L["ido"], [
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem a child tells us where the sheep is.",
         steps=["A child is the leader.", "Leader puts the sheep inside the fence.", "Leader says the stem.", "Class places it. Lift the screen."],
-        tools=[{"k": "position"}, {"k": "objects"}],
+        tools=[{"k": "position", "obj": "teddy", "hide": True, "label": "Position: in (sheep inside the fence)"}],
         point="Inside the fence means in the pen, with the fence all around.", say="“Say the position word. Why must you say it?”", student="“Next, you need to put the sheep inside the fence.”",
         ell="Frame: “Next, you need to put the ___ inside the ___.”", tier2="Forced choice: “Inside or next to the fence?”",
         watch="Leader points over the screen. Response: “I can't see your finger. The word tells me. Say it.”"),
     _gd(intro="In this problem we put the hen on top of the hay.",
         steps=["A new leader puts the hen on top of the hay.", "Leader says: “on top of the hay.”", "Builder places it.", "Lift the screen: same?"],
-        tools=[{"k": "position"}, {"k": "objects"}],
+        tools=[{"k": "position", "obj": "teddy", "hide": True, "label": "Position: on (hen on top of the hay)"}],
         point="On top of: the hen is up on the hay, touching its top.", say="“Where is the hen? How do you know?”", student="“The hen is on top of the hay.”",
         ell="Gesture: one hand on top of the other.", tier2="Hand the builder the hen and the hay only.",
         watch="Saying “on the hay” then the builder puts it next to it. Response: “Say on top of. Show me with your hands.”"),
     _gd(intro="In this problem we look at 2 farms. Are they the same?",
         steps=["Lift the screen.", "Look at the cow on each farm.", "Say what is different.", "Say a clearer instruction."],
-        tools=[{"k": "position"}, {"k": "objects"}],
+        tools=[{"k": "position", "obj": "teddy", "hide": True, "label": "Position: under or next to (the cow)"}],
         point="An unclear word makes a different model: the builder heard “by the tree”, not “under the tree”.", say="“Which instruction was not clear? Why did the farm change?”", student="“They are different. The cow is next to the tree.”",
         ell="Frame: “They are different because ___.”", tier2="Cover all but the cows; compare one thing.",
         watch="Saying “the same” at a glance. Response: “Point to the cow on this farm. Now this farm. Same place?”"),
     _gd(intro="In this problem we build a tower. Listen to each instruction.",
         steps=["Put the blue cube down.", "Put the red cube on top of the blue cube.", "Put the yellow cube on top of the red cube.", "Compare the towers."],
-        tools=[{"k": "cube"}, {"k": "objects"}],
+        tools=[{"k": "objects", "items": [{"kind": "cube", "n": 1, "color": "blue"}, {"kind": "cube", "n": 1, "color": "red"}, {"kind": "cube", "n": 1, "color": "yellow"}], "label": "Cubes: blue, red, yellow (bottom to top)"}, {"k": "cube", "n": 3}],
         point="Follow instructions one step at a time, in order, so the tower is built the same.", say="“Next, you need to put the red cube on top of the blue cube. Why not guess?”", student="“I have put the red cube on top.”",
         ell="Hold up each cube as you say its color.", tier2="Give the child only the 3 cubes they need.",
         watch="Builder guesses ahead. Response: “Wait. Place only what you hear, so it matches my tower.”"),
@@ -201,25 +201,25 @@ for p, g in zip(L["wedo"], [
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find the cow under the tree.",
         steps=["Look at the cow in each picture.", "Ask: “Is it under the tree?”", "Circle that picture."],
-        tools=[{"k": "position"}, {"k": "objects"}],
+        tools=[{"k": "position", "obj": "teddy", "hide": True, "label": "Position: under (cow under the tree)"}],
         point="Match an instruction to a picture: find the tree, then check what is under it.", ell="Frame: “The cow is under the tree.”", tier2="Put a toy cow under a toy tree first.",
         tell="“Look for the tree. Find the cow under it.”",
         watch="Circling the bottom farm. Response: “Where is the tree? Is the cow below its branches?”"),
     _gd(intro="In this problem we draw a hen on top of the hay.",
         steps=["Find the hay.", "Put a finger on top of the hay.", "Draw the hen there."],
-        tools=[{"k": "position"}, {"k": "objects"}],
+        tools=[{"k": "position", "obj": "teddy", "hide": True, "label": "Position: on (hen on top of the hay)"}],
         point="On top of means up on the hay, touching its top.", ell="Frame: “I have put the hen on top of the hay.”", tier2="Put a real counter on top of the hay first; draw a circle for the hen.",
         tell="“On top of means up on the hay.”",
         watch="Drawing the hen next to the hay. Response: “Next to is at the side. Is it on top? Show me with your hands.”"),
     _gd(intro="In this problem we find the dog in front of the hay.",
         steps=["Look at each dog.", "Ask: “Can I see all the dog?”", "In front of: the dog is at the front.", "Circle that picture."],
-        tools=[{"k": "position"}, {"k": "objects"}],
+        tools=[{"k": "position", "obj": "ball", "hide": True, "label": "Position: in front of (dog in front of the hay)"}],
         point="★★ In front of is at the front, nearer to us; behind is at the back.", ell="Frame: “The dog is in front of the hay.”", tier2="Hold a toy dog in front of a real box, then behind it.",
         tell="“Behind is at the back. In front is at the front.”",
         watch="Circling the dog behind (it looks higher). Response: “Is the dog at the back or the front? Which one hides part of the hay?”"),
     _gd(intro="In this problem we find what is different on 2 farms.",
         steps=["Look at the cow on both farms.", "Look at the sheep. Then the hen.", "Find what is not the same.", "Circle it."],
-        tools=[{"k": "position"}, {"k": "objects"}],
+        tools=[{"k": "position", "obj": "teddy", "hide": True, "label": "Position: on or in front of (the hen)"}],
         point="★★★ Compare two models: the different one shows which instruction was not followed.", ell="Frame: “The hen is different. It is in front of the hay.”", tier2="Cover the farms and show one animal at a time.",
         tell="“Check one animal at a time.”",
         watch="Circling the cow. Response: “Is the cow under the tree on both? Then it is the same. Check the hen.”", reveals="Compares two models one object at a time. Skip if overloaded."),
@@ -227,7 +227,7 @@ for p, g in zip(L["youdo"], [
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem you tell me where to put the sheep. Then you put the hen.",
         steps=["Child gives 1 instruction for the sheep.", "Listen for a position word.", "Say: “Put the hen on top of the hay.”", "Child places the hen."],
-        tools=[{"k": "position"}, {"k": "objects"}],
+        tools=[{"k": "position", "obj": "teddy", "hide": True, "label": "Position: in and on (sheep in the fence, hen on the hay)"}],
         point="Give and follow a clear position instruction: say what and where.", reveals="Gives one clear instruction with a position word; follows on top of. Note who points or says “there”.",
         ell="Frame: “Put the sheep ___ the ___.”", tier2="Allow real animals and a forced choice of 2 position words.",
         watch="Saying “there”. Note it; do not correct during the exit ticket."),
@@ -242,3 +242,84 @@ L["warm4"] = [
          a="3 and 3 (on top)", slide="Circle the plates that are fair.", strand="Sharing", when="last month", calc=False),
 ]
 L["student_intro"] = "In this lesson we will explain where things go."
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd(support=sup)
+
+
+_P = lambda obj, lab: {"k": "position", "obj": obj, "hide": True, "label": "Position: " + lab}
+_T = lambda cols, lab: {"k": "objects", "items": [{"kind": "cube", "n": 1, "color": c} for c in cols], "label": lab}
+_add26(L, {
+    "prereq": [
+        _S(["Put a toy cat on a table, then under it.", "Say: “on”, then “under”."], ["Point to each cat.", "Circle the one below the table."],
+           "“Under: below the table.”", [_P("ball", "under")]),
+        _S(["Build blue, red, yellow with real cubes.", "Hold it next to each tower in the picture.", "Find the one that matches, cube by cube."], ["Say the colors from the bottom: blue, red, yellow.", "Check each tower the same way."],
+           "“Same colors in the same order: the same tower.”", [_T(["blue", "red", "yellow"], "Cubes: blue, red, yellow")]),
+    ],
+    "ido": [
+        _S(["Give 2 children the same farm set and a screen.", "Leader puts the hay next to the fence and says it.", "Builder copies. Lift the screen: same?"], ["Point to the hay and the fence in the picture.", "Show “next to” with 2 hands side by side."],
+           "“Next to: at the side. Say the place word, your friend cannot see.”", [_P("car", "next to")]),
+        _S(["Put a toy cow under a toy tree.", "Say: “Put the cow under the tree.”", "Builder copies; check."], ["Point to the cow and the tree in the picture.", "Show “under” with one hand below the other."],
+           "“Under: below the tree.”", [_P("teddy", "under")]),
+    ],
+    "wedo": [
+        _S(["Make a fence with blocks. Put a toy sheep inside.", "Leader says: “Put the sheep inside the fence.”"], ["Point to the fence. Trace around it.", "Point inside it."],
+           "“Inside: in the middle, the fence all around it.”", [_P("teddy", "in")]),
+        _S(["Put a toy hen on top of a block of hay.", "Leader says: “Put the hen on top of the hay.”"], ["Point to the hay, then the top of it.", "Show “on top of” with one hand on the other."],
+           "“On top of: up on it.”", [_P("teddy", "on")]),
+        _S(["Build both farms with toys, side by side.", "Point to the cow on each one: under or next to?"], ["Point to the cow in each picture.", "Say where it is on each farm."],
+           "“Under and next to are different. Say the right word.”", [_P("teddy", "under or next to")]),
+        _S(["Give a blue, a red and a yellow cube.", "Listen: “Put the blue cube down.”", "“Put the red on top. Put the yellow on top.”"], ["Point to the bottom cube, then up.", "Say: blue, red, yellow."],
+           "“One step at a time. On top of means up on it.”", [_T(["blue", "red", "yellow"], "Cubes: blue, red, yellow (bottom to top)")]),
+    ],
+    "youdo": [
+        _S(["Put a toy cow under a toy tree, then next to it.", "Say each place."], ["Point to the cow in each picture.", "Circle the cow below the tree."],
+           "“Under: below the tree.”", [_P("teddy", "under")]),
+        _S(["Put a toy hen on top of a block.", "Point to the top of the hay in the picture."], ["Put a finger on top of the hay.", "Draw the hen there."],
+           "“On top of: up on it.”", [_P("teddy", "on")]),
+        _S(["Put a toy dog in front of a box, then behind it.", "Which can you see all of?"], ["Point to the dog in each picture.", "Circle the dog at the front."],
+           "“In front of: nearer to me. I can see all of it.”", [_P("ball", "in front of")]),
+        _S(["Build both farms with toys.", "Check one animal at a time: cow, sheep, hen."], ["Point to each animal on the top farm, then the bottom.", "Circle the one that is not the same."],
+           "“Check each animal. The hen is on top, then in front.”", [_P("teddy", "on or in front of")]),
+    ],
+    "exit": [
+        _S(["Give a toy sheep, a toy hen and a fence of blocks.", "Child tells you where to put the sheep.", "Child puts the hen on top of the hay."], ["Point to the fence and the hay in the picture.", "Say a place word for each animal."],
+           "“Use a place word: inside, on top of.”", [_P("teddy", "in and on")]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count the apples.", steps=["Touch each apple.", "Say one number for each apple.", "The last number is how many: 6."],
+        point="The last number we say tells how many: 6.", ell="Frame: “There are 6 apples.”", tier2="Put a counter on each apple.",
+        watch="Counting an apple twice. Response: “One touch, one number.”", tools=[{"k": "objects", "items": [{"kind": "apple", "n": 6}]}, {"k": "tenframe", "count": 6}],
+        support=_S(["Put a counter on each apple.", "Move the counters into a ten frame: 5 and 1 more."], ["Cross off each apple as you count.", "Say the last number: 6."],
+                   "“The last number tells how many: 6.”", [{"k": "tenframe", "count": 6}, {"k": "fingers", "n": 6}])),
+    _gd(intro="In this box we find the longer pencil.", steps=["Look at the 2 pencils.", "The ends start together.", "Circle the one that goes further: longer."],
+        point="Line up the ends. The one that goes further is longer.", ell="Frame: “The blue pencil is longer.” Hands wide apart for long.",
+        tier2="Lay 2 real pencils side by side, ends together.", watch="Circling the red pencil. Response: “Which one goes further?”",
+        tools=[{"k": "unitmeasure", "mode": "length", "items": [{"name": "blue", "len": 8, "color": "blue"}, {"name": "red", "len": 5, "color": "red"}]}],
+        support=_S(["Lay a long and a short pencil side by side.", "Line up the ends.", "Point to the one that goes further."], ["Put a finger at the start of both pencils.", "Slide along. Which ends last?"],
+                   "“Ends together. The one that goes further is longer.”", [{"k": "unitmeasure", "mode": "length", "items": [{"name": "blue", "len": 8, "color": "blue"}, {"name": "red", "len": 5, "color": "red"}]}])),
+    _gd(intro="In this box we find the double.", steps=["Count the dots on each part.", "Are both parts the same?", "Circle 3 and 3."],
+        point="A double has the same number in both parts.", ell="Frame: “3 and 3 is a double.”", tier2="Put counters on each part and match them.",
+        watch="Circling 3 and 2. Response: “Count each part. Are they the same?”", tools=[{"k": "dotcards", "n": 6, "layout": "domino", "parts": [3, 3]}],
+        support=_S(["Make 2 towers: 3 cubes and 3 cubes.", "Stand them side by side: the same.", "Make 3 and 2: not the same."], ["Draw a line from each dot on top to a dot below.", "None left over: a double."],
+                   "“Same in both parts: a double.”", [{"k": "dotcards", "n": 6, "layout": "domino", "parts": [3, 3]}, {"k": "dice", "n": 2, "values": [3, 3], "doubles": True}])),
+    _gd(intro="In this box we find the fair plates.", steps=["Count the apples on each plate.", "Are both plates the same?", "Circle 3 and 3."],
+        point="Fair means each plate has the same number.", ell="Frame: “It is fair. 3 and 3.”", tier2="Share 6 real counters onto 2 plates, one at a time.",
+        watch="Circling 4 and 2. Response: “Count each plate. Is it the same?”",
+        tools=[{"k": "equalgroups", "groups": 2, "each": 3, "total": 6, "item": "apples"}],
+        support=_S(["Put 6 counters and 2 plates out.", "Share them: 1 for you, 1 for you.", "Count each plate: 3 and 3, fair."], ["Count the apples on each plate.", "Circle the pair that is the same."],
+                   "“Fair: the same on each plate.”", [{"k": "equalgroups", "groups": 2, "each": 3, "total": 6, "item": "apples"}])),
+]

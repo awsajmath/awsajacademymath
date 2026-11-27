@@ -7,7 +7,10 @@ All pictures are redrawn."""
 from lessons import _gd
 from defs._pk_b5 import (V, finish, heights, balance, domino, side, stack, lengths, frame, RED, BLU, GRN, YEL, PNK, PUR, ORG, LBLU, _w)
 
-TOWERS = lambda *ns: {"k": "barmodel", "mode": "compare", "bars": [{"label": l, "value": v} for l, v in ns], "unit": "cubes"}
+_TCOL = {"Ali": "blue", "Mariam": "red", "tree 1": "green", "tree 2": "green", "my tower": "green", "your tower": "blue"}
+# qw7: the towers open in "Measure with units" (cube towers, ends lined up; "Which is taller?" tap-to-show), not a bar model
+TOWERS = lambda *ns, mode="height": {"k": "unitmeasure", "mode": mode, "unit": "cubes",
+                                     "items": [{"name": l, "len": 1 if v == "?" else v, "color": _TCOL.get(l, l)} for l, v in ns]}
 
 L = dict(
     id="PK_Explore_height", warm_h=30, check_h=46,
@@ -116,12 +119,12 @@ L["warm_guide"] = _gd(intro="We look back at heavy and light, and doubles.", poi
 for p, g in zip(L["prereq"], [
     _gd(intro="Which pencil is short?",
         steps=["Look at both pencils.", "Find the one that does not go as far.", "Circle the short pencil."],
-        tools=[TOWERS(("blue", 8), ("red", 4))],
+        tools=[TOWERS(("blue", 8), ("red", 4), mode="length")],
         point="Short does not go far from end to end. Long goes a long way.", say="“Which pencil is short? How do you know?”", ell="Gesture: hands close together for short.",
         tier2="Two real pencils, one very short.", watch="Circling the long one. Response: “Run your finger along each. Short does not go far. Which one?”"),
     _gd(intro="Every tower has a bottom and a top.",
         steps=["Put a finger on the bottom cube.", "Move up to the top cube.", "Circle the top."],
-        tools=[{"k": "cube"}],
+        tools=[TOWERS(("green", 5))],
         point="Height goes from the bottom to the top. The top is the highest cube.", say="“Show me the bottom. Show me the top. Which is higher?”", ell="Point and say: “bottom ... top.”",
         tier2="Build the tower with real cubes and touch each one going up.",
         watch="Circling the bottom. Response: “The bottom is on the table. The top is the highest cube.”",
@@ -167,7 +170,7 @@ for p, g in zip(L["wedo"], [
         watch="Saying one is taller because of color. Response: “Color does not change height. Look at the tops. Level.”"),
     _gd(intro="My tower has 3 cubes. Build a taller one.",
         steps=["Look at my tower.", "Build next to it.", "Keep going past the top.", "Say: “My tower is taller.”"],
-        tools=[TOWERS(("my tower", 3), ("your tower", "?")), {"k": "cube"}],
+        tools=[TOWERS(("my tower", 3), ("your tower", "?"))],
         point="A taller tower reaches up higher. Stand it next to mine on the same table to see.", say="“Does it reach up higher? How do you know?”", student="“My tower is taller.”",
         ell="Frame: “My tower is taller.”", tier2="Build right next to the teacher's tower so the tops are easy to see.",
         watch="Building far away. Response: “Stand it next to mine, on the same table, to see the tops.”"),
@@ -190,7 +193,7 @@ for p, g in zip(L["youdo"], [
         tell="“Same height: the tops are level.”", watch="Circling two that are next to each other. Response: “Next to is not the same. Are the tops level?”"),
     _gd(intro="Draw a tower taller than the purple tower.",
         steps=["Start on the ground.", "Draw up past the top of the purple tower.", "Say: “My tower is taller.”"],
-        tools=[TOWERS(("purple", 3), ("my tower", "?")), {"k": "cube"}],
+        tools=[TOWERS(("purple", 3), ("my tower", "?"))],
         point="★★★ A taller tower starts on the ground and reaches higher.", ell="Frame: “My tower is taller.”", tier2="Build it with real cubes first.",
         tell="“Start on the ground. Go higher.”", watch="Starting the tower in the air. Response: “Towers stand on the ground, so we can compare the tops.”",
         reveals="Can make a height taller than a given one. Skip if overloaded."),
@@ -208,3 +211,89 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.dots(5), _E[0], w.count("apple", 7, [6, 7, 8], when="last month"), _E[1]])
+
+# ---- qw7 b15 (26 Nov additions): pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _sup26(L, cards):
+    """cards: {section: [support or (tools, support), ...]}; puts tools first in a note that has none and adds the
+    support card at the end of each problem's note."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, c in zip(L[sec], lst):
+            tools, sup = c if isinstance(c, tuple) else (None, c)
+            g = str(p.get("guide", ""))
+            head = _gd26(tools=tools) if tools and "gtools" not in g else ""
+            p["guide"] = head + g + _gd26(support=sup)
+
+
+def _tall(a, b, what, word="tall"):
+    """support card: compare 2 things standing on the same line (a is the answer)."""
+    return _S([f"Stand 2 real {what} on the table, bottoms on the same line.", "Put a hand flat on top of each one.", f"The hand that is higher is on the {word} one." if word == "tall" else f"The hand that is lower is on the {word} one."],
+              ["Run a finger from the bottom to the top of each.", "Draw a line across the top of each one.", "Circle the one that reaches up highest." if word == "tall" else "Circle the one that does not reach up high."],
+              f"“Bottoms level. Look at the tops. The {a} {'reaches up high' if word == 'tall' else 'does not reach up high'}.”", [TOWERS(*b)])
+
+
+_sup26(L, {
+    "prereq": [
+        _S(["Lay a long and a short pencil side by side, ends together.", "Look at the other end: the red one stops first."], ["Draw a line at the left end of both pencils.", "Point to the one that ends first: short."],
+           "“Ends together. The red pencil stops first, so it is short.”", [TOWERS(("blue", 8), ("red", 4), mode="length")]),
+        _S(["Build a tower of 5 cubes.", "Touch the bottom cube, then go up 1 cube at a time.", "The last cube is the top."], ["Put a finger on the bottom.", "Move up to the cube with nothing above it."],
+           "“Nothing is above the top cube.”", [TOWERS(("green", 5))]),
+    ],
+    "ido": [
+        _tall("yellow flower", (("yellow", 9), ("pink", 4)), "flowers (or sticks)"),
+        _tall("purple tower", (("orange", 6), ("purple", 2)), "cube towers", "short"),
+    ],
+    "wedo": [
+        _tall("yellow tower", (("green", 3), ("yellow", 7)), "cube towers"),
+        _S(["Build a tower of 6 cubes for Ali and 3 cubes for Mariam.", "Stand them side by side on the table.", "Ali's tower reaches up higher."], ["Draw a line across the top of each tower.", "Circle the tower with the higher line."],
+           "“Ali's tower reaches up higher, so it is taller.”", [TOWERS(("Ali", 6), ("Mariam", 3))]),
+        _S(["Build 2 towers of 4 cubes.", "Lay a book flat across both tops.", "The book is level: the same height."], ["Draw a line across both tops.", "One straight line: the same height."],
+           "“The tops are level, so they are the same height.”", [TOWERS(("orange", 4), ("blue", 4))]),
+        _S(["Build my tower of 3 cubes.", "Build your tower next to it, 1 cube at a time.", "Stop when it reaches higher than mine."], ["Draw a line at the top of my tower.", "Draw your tower so it goes past the line."],
+           "“Taller means it reaches up higher than my tower.”", [TOWERS(("my tower", 3), ("your tower", "?"))]),
+    ],
+    "youdo": [
+        _tall("big tree", (("tree 1", 9), ("tree 2", 4)), "sticks (the trees)"),
+        _tall("blue bottle", (("blue", 4), ("green", 8)), "bottles", "short"),
+        _S(["Build towers of 5, 2 and 5 cubes.", "Lay a book across the tops.", "It is level on the red and the yellow tower."], ["Draw a line across the top of the red tower.", "Find the tower that also reaches the line: yellow."],
+           "“The red and yellow tops are level: the same height.”", [TOWERS(("red", 5), ("blue", 2), ("yellow", 5))]),
+        _S(["Build a tower of 3 cubes.", "Build a tower next to it with more cubes, until it goes past the top."], ["Draw a line at the top of the purple tower.", "Draw your tower from the bottom past the line."],
+           "“Taller reaches up higher than the purple tower.”", [TOWERS(("purple", 3), ("my tower", "?"))]),
+    ],
+    "exit": [
+        _S(["Build towers of 5 and 1 cubes, side by side.", "Put a hand on top of each: high hand, tall; low hand, short."], ["Draw a line across the top of each tower.", "Point to the high line: tall. The low line: short."],
+           "“The green tower reaches up high: tall. The yellow tower is short.”", [TOWERS(("green", 5), ("yellow", 1))]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 5."],
+          point="The last number we say tells how many: 5.", ell="Frame: “There are 5 dots.”", tier2="Put a counter on each dot as you count.",
+          watch="Counting the middle dot twice. Response: “Touch each dot once.”", tools=[{"k": "dice", "n": 1, "value": 5}],
+          support=_S(["Put a counter on each of the 5 dots.", "Move each one off as you count."], ["Draw the 5 dots.", "Tick each dot as you count."],
+                     "“The last number tells how many: 5.”", [{"k": "dotcards", "n": 5}, {"k": "counters", "n": 5, "color": "red"}])),
+    _gd26(intro="In this box we find the heavier one.", steps=["Look at the balance.", "Find the side that is down.", "Circle the brick."],
+          point="The heavier one pushes its side of the balance down.", ell="Frame: “The brick is heavier.” Push a hand down for heavier.", tier2="Hold a feather in one hand and a brick in the other.",
+          watch="Circling the feather, the side that is up. Response: “Heavy goes down.”", tools=[{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube", "cube", "cube"]}],
+          support=_S(["Put a feather and a brick on a real balance.", "Watch which side goes down: the brick."], ["Point to the low side of the balance.", "Circle what is on it."],
+                     "“The heavier side goes down.”", [{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube", "cube", "cube"]}])),
+    _gd26(intro="In this box we count the apples and circle the number.", steps=["Touch each apple.", "Say one number for each apple.", "The last number is 7. Circle 7."],
+          point="Touch each apple once. The last number tells how many: 7.", ell="Frame: “There are 7 apples.”", tier2="Cross out each apple as you count it.",
+          watch="Missing an apple and circling 6. Response: “Touch each apple once. Count again.”", tools=[{"k": "objects", "kind": "apple", "n": 7}, {"k": "numcards", "from": 6, "to": 8}],
+          support=_S(["Put a counter on each apple.", "Move the counters onto a ten frame as you count: 7."], ["Tick each apple as you count.", "Find the card 7."],
+                     "“The last number tells how many: 7.”", [{"k": "tenframe", "count": 7}, {"k": "numcards", "from": 6, "to": 8}])),
+    _gd26(intro="In this box we find the double.", steps=["Count the dots on each side of each domino.", "Find the domino with the same on both sides.", "Circle 3 and 3."],
+          point="A double has the same number on both sides: 3 and 3.", ell="Frame: “3 and 3 is a double.”", tier2="Cover one side of each domino, then the other.",
+          watch="Circling 3 and 4. Response: “Is it the same on both sides?”", tools=[{"k": "dotcards", "n": 6, "layout": "domino", "parts": [3, 3]}],
+          support=_S(["Make a cube tower for each side of each domino.", "Stand the 2 towers side by side.", "Only 3 and 3 are the same height."], ["Write the number on each side: 3 and 4, 3 and 3, 2 and 5.", "Circle the one with the same numbers."],
+                     "“The same on both sides: a double.”", [{"k": "dotcards", "n": 6, "layout": "domino", "parts": [3, 3]}, {"k": "dotcards", "n": 7, "layout": "domino", "parts": [3, 4]}])),
+]

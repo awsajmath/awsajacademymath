@@ -176,3 +176,88 @@ attach(L, {
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.nextnum([1, 2]), _E[1], _E[0], w.heavy("dog", "feather", "left", when="last month")])
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+_SH = lambda *names: {"k": "shapes2d", "shapes": list(names), "show": ["sides", "vertices"]}
+_add26(L, {
+    "prereq": [
+        _S(["Put 2 real stars and 1 ball on the table.", "Hold each one next to a star.", "Put the 2 that look the same together."], ["Point to each picture.", "Find the 2 with points. Circle them."],
+           "“These 2 are the same. They are both stars.”", [{"k": "objects", "items": [{"kind": "star", "n": 2}, {"kind": "ball", "n": 1}]}]),
+        _S(["Put 3 counters in a line.", "Touch and move each one: 1, 2, 3."], ["Put a counter on each dot.", "Count the counters: 1, 2, 3."],
+           "“One touch, one number. The last number is 3.”", [{"k": "counters", "n": 3, "color": "red"}, {"k": "dotcards", "n": 3, "layout": "line"}]),
+    ],
+    "ido": [
+        _S(["Hold a real circle tile.", "Run a finger all the way around.", "Feel: no corners."], ["Trace the circle in the picture.", "Draw a circle in the air."],
+           "“It is round. It has no corners. It is a circle.”", [_SH("circle")]),
+        _S(["Hold a real triangle tile.", "Touch each corner: 1, 2, 3.", "Run a finger along each side: 1, 2, 3."], ["Put a dot on each corner in the picture.", "Count the dots: 3."],
+           "“3 straight sides, 3 corners. It is a triangle.”", [_SH("triangle")]),
+    ],
+    "wedo": [
+        _S(["Lay a paper circle on the mouse's ear.", "Does it fit? Trace the round edge."], ["Point to each round part of the mouse.", "Say “circle” each time."],
+           "“The ear is round. It is a circle.”", [_SH("circle")]),
+        _S(["Lay a paper triangle on the mouse's face.", "Turn it so the point is down.", "Count its corners: 3."], ["Put a dot on each corner of the face.", "Count the dots: 3."],
+           "“3 corners, point down. It is still a triangle.”", [{"k": "shapes2d", "shapes": [{"name": "triangle", "rotate": 180}], "show": ["sides", "vertices"]}]),
+        _S(["Put a paper circle and paper triangles on the sun.", "Name each one as you place it."], ["Trace the middle of the sun: round.", "Count the corners of 1 ray: 3."],
+           "“The middle is a circle. Each ray is a triangle.”", [_SH("circle", "triangle")]),
+        _S(["Put 1 circle and 1 triangle in a bag.", "Feel one. Feel for corners.", "Take it out and check."], ["Show a circle and a triangle.", "Point: round, or 3 corners?"],
+           "“I can feel 3 corners. It is a triangle.”", [_SH("circle", "triangle")]),
+    ],
+    "youdo": [
+        _S(["Match a triangle tile to each picture.", "Turn the tile to fit the upside-down one.", "Count its corners: 3."], ["Put a dot on each corner.", "Circle the shapes with 3 dots."],
+           "“3 corners: a triangle, even upside down.”", [_SH("triangle", "circle"), {"k": "shapes2d", "shapes": [{"name": "triangle", "rotate": 180}], "show": ["sides", "vertices"]}]),
+        _S(["Trace around a real circle tile on paper.", "Go slowly, no corners."], ["Trace the dotted circle with a finger first.", "Then trace it with a crayon."],
+           "“Round and round. No corners.”", [_SH("circle")]),
+        _S(["Put circle tiles of 3 sizes on the pictures.", "Round ones fit. Triangles do not."], ["Point to each shape: round or corners?", "Color the round ones."],
+           "“Big or small, round is a circle.”", [_SH("circle", "triangle")]),
+        _S(["Make a triangle with 3 straws.", "Join the ends: 3 corners."], ["Draw 3 dots.", "Join the dots with 3 straight lines."],
+           "“3 straight sides join at 3 corners.”", [_SH("triangle")]),
+    ],
+    "exit": [
+        _S(["Hold a triangle tile.", "Touch and count the corners: 3."], ["Point to each shape.", "Count the corners. Find 3."],
+           "“It has 3 straight sides and 3 corners.”", [_SH("triangle", "circle")]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we find the next number.", steps=["Read the cards: 1, 2.", "Say the next number.", "Say: “3.”"],
+          point="Counting goes up by 1 each time: after 2 comes 3.", ell="Frame: “After 2 comes 3.”", tier2="Step along a floor number track.",
+          watch="Saying 2 again. Response: “Say it with me: 1, 2 ... what comes next?”",
+          tools=[{"k": "numcards", "from": 1, "to": 3, "hide": [3]}],
+          support=_S(["Lay number cards 1 and 2 in a line.", "Step on each one. Step to the next: 3."], ["Point to 1, then 2.", "Say the next number."],
+                     "“1, 2, 3. The next number is 3.”", [{"k": "numbertrack", "from": 1, "to": 5, "hide": [3]}])),
+    _gd26(intro="In this box we find the full bottle.", steps=["Look at the 3 bottles.", "Find the one filled to the top.", "Circle it."],
+          point="Full means filled to the top. No more water fits.", ell="Frame: “This bottle is full.”", tier2="Fill a real bottle with water.",
+          watch="Circling the half-full bottle. Response: “Is the water at the top?”",
+          tools=[{"k": "jug", "scale": False, "jugs": [0.2, 0.95, 0.5]}],
+          support=_S(["Pour water into a real bottle up to the top.", "Can more fit? No. It is full."], ["Point to the water in each bottle.", "Circle the one with water at the top."],
+                     "“The water is at the top. It is full.”", [{"k": "jug", "scale": False, "jugs": [0.2, 0.95, 0.5]}])),
+    _gd26(intro="In this box we count the ducks.", steps=["Touch each duck: 1, 2.", "Say the last number: 2.", "Circle 2."],
+          point="The last number we say tells how many.", ell="Frame: “There are 2 ducks.”", tier2="Put a counter on each duck.",
+          watch="Circling 3. Response: “Touch and count again. What did you say last?”",
+          tools=[{"k": "counters", "n": 2, "color": "yellow"}, {"k": "numcards", "from": 1, "to": 3}],
+          support=_S(["Put a counter on each duck.", "Move them and count: 1, 2."], ["Point to each duck and count.", "Circle the number you said last."],
+                     "“1, 2. There are 2 ducks.”", [{"k": "counters", "n": 2, "color": "yellow"}])),
+    _gd26(intro="In this box we find the heavier one.", steps=["Look at the balance.", "Find the side that is down.", "Circle the dog."],
+          point="The heavier thing pushes its side of the balance down.", ell="Frame: “The dog is heavier.”", tier2="Hold a toy and a feather in your hands.",
+          watch="Circling the feather because it is up. Response: “Which side went down? Down is heavier.”",
+          tools=[{"k": "scale", "mode": "balance", "left": ["teddy"], "right": ["leaf"]}],
+          support=_S(["Hold a toy dog in one hand and a feather in the other.", "Which hand goes down?"], ["Point to the low side of the balance.", "Circle what is on it."],
+                     "“The dog side is down. The dog is heavier.”", [{"k": "scale", "mode": "balance", "left": ["teddy"], "right": ["leaf"]}])),
+]

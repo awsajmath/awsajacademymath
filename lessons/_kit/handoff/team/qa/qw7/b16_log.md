@@ -34,3 +34,30 @@
 - answers rechecked (4, 5, night, cat under; 5 ducks, card 5; 8, 6 = 6, 7 fingers, 8 pencils, 7 / 6 / 8, 6 buttons; You Do 6, bottom frame 8, 7 of 10 circles, dice-6 / fingers-7 / fish-8; exit 6 dots): no errors; problem tools already pre-loaded
 - practice level checked: warm-up count 4, subitize 5, night, under (PK): no change
 - audit 0 missing, check_layout 0 FAIL
+
+## PK_Find_9_and_10
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (tenframe / counters / rekenrek 9 / fingers / domino dot cards with each card's count, number cards 6 to 8, 9 to 10, 8 to 10; warm: dice 6, clock 12:00 for day, containers full / empty, towers 4, 5, 2)
+- answers rechecked (6, day, empty bottle, red tower; 8 stars, 7; 9, full frame 10; 9 cards (not the 8 hands), 10 cards (not the 9 frame), 10 ducks, 9 beads; You Do middle frame 9, 10 cookies, hands + full frame (stars 9, domino 8), 9 of 10 circles; exit 9 strawberries + full frame): no errors; problem tools already pre-loaded
+- practice level checked: warm-up count 6, day, empty, shortest (PK): no change
+- audit 0 missing, check_layout 0 FAIL
+
+## PK_Find_a_balance
+- [tools] all 11 problem tool lists were a bare {"k": "cube"} (one loose cube) -> balance scale pre-loaded with the problem's sides (teddy vs feather; apple vs 3 cubes; apple vs 1 cube tipped + apple vs 3 level; teddy vs 4 cubes; feather vs cubes; the player's masses make apple = 3 cubes and teddy = 4 cubes, as in the pictures) or a cube tower of the answer (strawberry 1, ball 5, pear 2, plum 3, towers 3 and 5), plus number track / number cards matching the choices
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (warm: dice 5, empty ten frame + 0 fingers, shapes2d rectangle/triangle/square, patternmaker AB objects)
+- answers rechecked (5, empty plate, square, apple; teddy, 5; 3, second scale, 1, 5, shell; You Do 2, bottom scale, 4, ball; exit 3): no errors
+- practice level checked: warm-up count 5, zero, square, AB (PK): no change
+- audit 0 missing, check_layout 0 FAIL
+
+## PK_Give_instructions_to_build
+- [tools] all 13 problem tool lists were bare {"k": "position"}, {"k": "objects"} / {"k": "cube"} -> position tool with the problem's place word as its label and the word hidden (tap to show), picture-counter cubes in the tower's colors (blue, red, yellow; red, blue, yellow for the wrong tower)
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (warm: 6 apples + tenframe 6, ribbons 8 and 5 for the pencils, domino 3 and 3, equal groups 2 x 3 for the fair plates)
+- answers rechecked (6, blue pencil, 3 and 3, fair 3 and 3; cat under (right), blue-red-yellow tower (right); next to, under; inside, on top of, cow next to vs under, tower blue-red-yellow; You Do top picture, hen drawn on the hay, dog in front (bottom), the hen; exit): no errors
+- practice level checked: warm-up count 6, longer, double 3 and 3, fair (PK): no change
+- audit 0 missing, check_layout 0 FAIL
+
+## PK_Grouping
+- [tools] check B and We Do 2 had a bare {"k": "cube"} (one loose cube) -> cube towers 3 and 3 / 2 and 4; towers 3, 3, 3, 3
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (equal groups with each problem's groups / each / total / left over; warm: dice 4, shapes2d circle/triangle/square, ribbons 9 and 5, balance leaf vs cubes)
+- answers rechecked (4, triangle, pink ribbon, brick; 6, 3 and 3; 2 groups of 3, 3 groups of 3; 4 groups of 2, 4 towers of 3, 2 pots + 1 left, 2 teams of 4; You Do 2 on each of 3, 3 groups of 2, 2 groups of 3 + 1 left, 3 teams of 4; exit 3 biscuits, 1 empty): no errors
+- practice level checked: warm-up count 4, triangle, longer, heavier (PK): no change
+- audit 0 missing, check_layout 0 FAIL

@@ -126,20 +126,20 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     tier2="Read every box aloud. Children point first, then circle. Help: touch each flower; say the pattern aloud; push down on 2 real objects; pour water into a real cup.")
 # the school map as a grid map: each place in the square where it is on the map (4 across, 5 up), a bug at the school door
 SCHOOL_GM = {"k": "gridmap", "cols": 4, "rows": 5, "mode": "arrows", "start": [1, 2],
-             "items": [[1, 4, "parking lot"], [3, 4, "garden"], [0, 3, "road"], [3, 3, "road"], [2, 2, "playground"], [2, 0, "soccer field"]]}
-_MAP = [SCHOOL_GM, {"k": "position"}]
-_route = lambda r, show=True: [dict(SCHOOL_GM, route=r, showRoute=show), {"k": "position"}]
+             "items": [[1, 4, "parking lot"], [3, 4, "garden"], [0, 3, "road"], [3, 3, "road"], [1, 2, "school"], [2, 2, "playground"], [2, 0, "soccer field"]]}
+_MAP = [SCHOOL_GM]
+_route = lambda r, show=True: [dict(SCHOOL_GM, route=r, showRoute=show)]
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we find the table seen from above.",
         steps=["Look at each table.", "Ask: “What does a bird see?”", "A bird sees the top.", "Circle the table top."],
-        tools=[{"k": "shapes3d", "shape": "cuboid"}, {"k": "objects"}],
+        tools=[{"k": "shapes3d", "shape": "cuboid", "show": ["faces2d"]}],
         point="From above we see the top of things, like a bird looking down. We cannot see the legs.", say="“A bird looks down. What does it see? Why not the legs?”", ell="Frame: “From above I see the top.” Gesture: hand flat, look down.",
         tier2="Stand up and look down on a real table with 2 plates.",
         watch="Circling the side view. Response: “Can a bird see the legs? The top is in the way. Look down.”",
         stuck="Gate: if from above is not secure, look down on real objects and a model before the map."),
     _gd(intro="In this problem we find the ball next to the box.",
         steps=["Look at each ball.", "Ask: “Is it in or next to?”", "Circle the ball next to the box."],
-        tools=[{"k": "position"}, {"k": "objects"}],
+        tools=[{"k": "position", "obj": "ball", "hide": True}],
         point="Next to means at the side of something, touching or close.", say="“Where is the ball? How do you know?”", ell="Frame: “The ball is next to the box.” Gesture: 2 hands side by side.",
         tier2="Put a real ball in a box, then next to it.",
         watch="Circling the ball in the box. Response: “In is inside. Next to is at the side.”"),
@@ -234,3 +234,88 @@ L["warm4"] = [
          a="the middle cup", slide="Circle the full cup.", strand="Capacity", when="last term", calc=False),
 ]
 L["student_intro"] = "In this lesson we will find places on a map."
+
+# ---- qw7 b15 (26 Nov additions): pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _sup26(L, cards):
+    """cards: {section: [support or (tools, support), ...]}; puts tools first in a note that has none and adds the
+    support card at the end of each problem's note."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, c in zip(L[sec], lst):
+            tools, sup = c if isinstance(c, tuple) else (None, c)
+            g = str(p.get("guide", ""))
+            head = _gd26(tools=tools) if tools and "gtools" not in g else ""
+            p["guide"] = head + g + _gd26(support=sup)
+
+
+_PL = lambda *names: [dict(SCHOOL_GM, items=[it for it in SCHOOL_GM["items"] if it[2] in names])]   # only these places, to match
+_sup26(L, {
+    "prereq": [
+        _S(["Put 2 plates on a real table.", "Stand up and look down on it, like a bird.", "You see the top and the plates, not the legs."], ["Draw the table top as a rectangle.", "Draw 2 circles for the plates."],
+           "“From above we see the top. The top hides the legs.”", [{"k": "shapes3d", "shape": "cuboid", "show": ["faces2d"]}]),
+        _S(["Put a real ball in a box.", "Move it out to the side of the box: next to.", "Say in or next to each time."], ["Point to the side of the box in each picture.", "Is the ball there? Circle it."],
+           "“The ball is at the side of the box, so it is next to.”", [{"k": "position", "obj": "ball"}]),
+    ],
+    "ido": [
+        _S(["Put a toy slide and a toy car on the floor.", "Stand up and look down: this is what a map shows.", "Find the slide on the map."], ["Point to the slide and the round climbing frame on the map.", "Say: “I can see a playground.”"],
+           "“The map is the school from above. The slide shows the playground.”", _MAP),
+        _S(["Put a box (the school) and a mat (the playground) side by side on the floor.", "Look down on them.", "Touch both: side by side."], ["Put a counter on the school and one on the playground.", "The counters are side by side: next to."],
+           "“They are side by side, so the playground is next to the school.”", _PL("school", "playground")),
+    ],
+    "wedo": [
+        _S(["Put toy cars in a row on a tray.", "Look down on them: small boxes.", "Find the boxes on the map: the parking lot."], ["Point to each car on the map and count.", "Say: “I can see a parking lot.”"],
+           "“From above a car looks like a small box. Many cars: a parking lot.”", _PL("parking lot", "road")),
+        _S(["Put a long strip (the road) on a table.", "Put the toy cars higher up on the table than the road."], ["Put a finger on the road.", "Move it up the page to the parking lot: above."],
+           "“Higher on the map is above. The parking lot is above the road.”", _PL("parking lot", "road")),
+        _S(["Put a toy palm tree next to the toy cars.", "Look down: side by side."], ["Point to the palm trees on the map.", "Point to what is at their side: the parking lot."],
+           "“The garden is at the side of the parking lot: next to.”", _PL("parking lot", "garden", "road")),
+        _S(["Lay a paper path on the floor from a box (the school) to a palm tree.", "Walk a toy person along it."], ["Put a finger on the dot by the school door.", "Follow the dashed line to the garden."],
+           "“The map shows the way: out of the door, along the path, over the crossing.”", _route("1 up, 2 right, 1 up")),
+    ],
+    "youdo": [
+        _S(["Put a toy slide on the floor and look down on it."], ["Find the slide on the map.", "Circle the place it is in."],
+           "“The slide tells us it is the playground.”", _PL("playground", "school", "road")),
+        _S(["Put toy cars in a row and look down on them."], ["Find the small boxes on the map: cars.", "Circle the place with the cars."],
+           "“Many cars together: the parking lot.”", _PL("parking lot", "road")),
+        _S(["Put a box for the parking lot on a table.", "Put a toy tree at its side."], ["Put a finger on the parking lot.", "Slide it to the side, not down.", "Circle that place."],
+           "“Next to is at the side: the garden.”", _PL("parking lot", "garden", "road")),
+        _S(["Walk a toy person on a paper path from the school door to the soccer field."], ["Put a finger on the school door.", "Move it along the path and down to the field.", "Then draw the line."],
+           "“Stay on the path from the school to the field.”", _route("1 up, 2 right, 3 down, 1 left")),
+    ],
+    "exit": [
+        _S(["Look down on toy cars, a box and a strip on the floor.", "Name each one: parking lot, school, road."], ["Point to 1 place on the map and say it.", "Put a finger on the road. What is higher? The parking lot."],
+           "“I can see a ___. The road is below the parking lot.”", _MAP),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the flowers.", steps=["Touch each flower.", "Say one number for each flower.", "The last number is how many: 7."],
+          point="The last number we say tells how many: 7.", ell="Frame: “There are 7 flowers.”", tier2="Put a counter on each flower as you count.",
+          watch="Counting a flower twice. Response: “Touch each flower once.”", tools=[{"k": "objects", "kind": "flower", "n": 7}],
+          support=_S(["Put a counter on each flower.", "Move the counters onto a ten frame as you count: 7."], ["Tick each flower as you count.", "Say the last number: 7."],
+                     "“The last number tells how many: 7.”", [{"k": "tenframe", "count": 7}, {"k": "objects", "kind": "flower", "n": 7}])),
+    _gd26(intro="In this box we find the heavier one.", steps=["Look at the balance.", "Find the side that is down.", "Circle the brick."],
+          point="The heavier one pushes its side of the balance down.", ell="Frame: “The brick is heavier.” Push a hand down for heavier.", tier2="Hold a ball in one hand and a brick in the other.",
+          watch="Circling the ball, the side that is up. Response: “Heavy goes down.”", tools=[{"k": "scale", "mode": "balance", "left": ["ball"], "right": ["cube", "cube", "cube"]}],
+          support=_S(["Put a ball and a brick on a real balance.", "Watch which side goes down: the brick."], ["Point to the low side of the balance.", "Circle what is on it."],
+                     "“The heavier side goes down.”", [{"k": "scale", "mode": "balance", "left": ["ball"], "right": ["cube", "cube", "cube"]}])),
+    _gd26(intro="In this box we find what comes next in the pattern.", steps=["Say the pattern: apple, banana, apple, banana.", "Say what comes next: apple.", "Circle the apple."],
+          point="An AB pattern repeats: apple, banana, again and again. After banana comes apple.", ell="Clap and say: “apple, banana, apple, banana, apple.”", tier2="Point to each fruit as you say it.",
+          watch="Circling the banana. Response: “What comes after banana? Say it again.”", tools=[{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 1, "items": "objects"}],
+          support=_S(["Make the pattern with red and yellow cubes: red, yellow, red, yellow.", "Say it. Add the next cube: red."], ["Point to each fruit and say it.", "Say the next one: apple."],
+                     "“Apple, banana, apple, banana ... apple comes next.”", [{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 1, "items": "colors"}])),
+    _gd26(intro="In this box we find the full cup.", steps=["Look at the water in each cup.", "Find the cup with water to the top.", "Circle it."],
+          point="Full means the water is at the top. Half full and empty are not full.", ell="Frame: “This cup is full.” Hand flat at the top: full.", tier2="Fill a real cup to the top.",
+          watch="Circling the half full cup. Response: “Is the water at the top?”", tools=[{"k": "jug", "scale": False, "jugs": [0.5, 1, 0]}],
+          support=_S(["Pour water into 3 cups: half, to the top, none.", "Touch the top of each cup: is the water there?"], ["Point to the top of each cup.", "Circle the cup with water at the top."],
+                     "“Water right to the top: full.”", [{"k": "jug", "scale": False, "jugs": [0.5, 1, 0]}])),
+]

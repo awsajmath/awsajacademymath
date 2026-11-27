@@ -140,7 +140,7 @@ attach(L,
         _gd(intro="We find the rectangle.", steps=["Look at each shape.", "Find 2 long sides and 2 short sides.", "Circle the rectangle."], tools=S(shapes=["circle", "rectangle", "triangle"]),
             point="A rectangle has 4 sides: 2 long and 2 short.", say="“Point to the rectangle. How do you know?”", ell="Frame: “This is a rectangle.”", tier2="Match a real tile.",
             watch="Circling the triangle. Response: “Count its sides: 3. A rectangle has 4, with long sides.”"),
-        _gd(intro="We find the ball on the box.", steps=["Look at both pictures.", "Find the ball on top of the box.", "Circle it."], tools=S(shapes=["square", "circle"]),
+        _gd(intro="We find the ball on the box.", steps=["Look at both pictures.", "Find the ball on top of the box.", "Circle it."], tools=[{"k": "position", "obj": "ball", "hide": True}],
             point="On means on top of something: the ball sits on the box.", say="“Where is the ball? How do you know?”", ell="Act it out with a real ball and box.", tier2="Put a real ball on a box.",
             watch="Circling in front. Response: “On means on top. Is the ball on the top of the box?”",
             stuck="Gate: no position words yet? Act out on, under and next to with a box and a ball first."),
@@ -209,3 +209,90 @@ attach(L,
             watch="Says “there”. Note it; do not correct during the exit ticket."),
     ])
 set_warm(L, "explain")
+
+# ---- qw7 b15 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _sup26(L, cards):
+    """cards: {section: [support, ...]}; adds the support card to the end of each problem's note."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+_MAT = S(shapes=["triangle", "square", "circle", "rectangle", "circle", "square"])
+_sup26(L, {
+    "prereq": [
+        _S(["Hold a rectangle tile and a square tile.", "Run a finger along each side: long, short, long, short."], ["Point to each shape.", "Find 2 long sides and 2 short sides: the rectangle."],
+           "“2 long sides and 2 short sides: a rectangle.”", S(shapes=["circle", "rectangle", "triangle"], show=["sides"])),
+        _S(["Put a real ball on a box.", "Then put it in front of the box.", "Say on or in front each time."], ["Point to the top of the box in each picture.", "Is the ball there? Circle it."],
+           "“The ball is on top of the box, so it is on.”", [{"k": "position", "obj": "ball"}]),
+    ],
+    "ido": [
+        _S(["Lay the 6 tiles on a mat like the picture.", "Put a finger on the blue square.", "Slide a finger to the shape at its side: the red triangle."],
+           ["Point to the blue square.", "Draw an arrow to the shape at its side."],
+           "“The red triangle helps me say where the blue square is.”", _MAT),
+        _S(["Put a finger on the red triangle and one on the yellow circle.", "The blue square is in the middle of your fingers."],
+           ["Point to the shape on each side of the blue square.", "Ring the blue square in the middle."],
+           "“One shape on each side: the blue square is between them.”", S(shapes=["triangle", "square", "circle"])),
+    ],
+    "wedo": [
+        _S(["Lay the tiles like the picture.", "Hold the blue square up high, the purple circle low.", "Put them back: the circle is below the square."],
+           ["Point to the purple circle.", "Look up: the blue square is above it.", "So the circle is below."],
+           "“The square is higher up, so the circle is below it.”", _MAT),
+        _S(["Put a finger on the orange square.", "Move to the side: the purple circle. Move up: the yellow circle."],
+           ["Draw an arrow from the orange square to the side.", "Draw an arrow up. Say both shapes."],
+           "“A different shape to help gives a different way to say it.”", _MAT),
+        _S(["Drop real shapes on the carpet.", "Pick up a square.", "Put it back and touch the shape closest to it."],
+           ["Point to a square in the picture.", "Point to the shape next to it."],
+           "“Next to what? Say the shape that helps.”", S(shapes=["square", "triangle", "circle", "rectangle", "square", "triangle"])),
+        _S(["Put the square tile on the table.", "Hold the circle up high over it.", "Put the circle down on the mat, higher up than the square."],
+           ["Point to the square.", "Draw the circle higher up than the square."],
+           "“Above means higher up than the square.”", S(shapes=["square", "circle", "triangle"])),
+    ],
+    "youdo": [
+        _S(["Lay a circle, a square and a triangle like the picture.", "Touch the circle. Slide to its side: the square."], ["Put a finger on the circle.", "Move it to the side and circle that shape."],
+           "“At the side of the circle is the square.”", S(shapes=["circle", "square", "triangle"])),
+        _S(["Stack the tiles on a mat: triangle, square, circle, top to bottom.", "Touch the square. Move up: the triangle."], ["Put a finger on the square.", "Move it up and circle that shape."],
+           "“Higher up than the square is the triangle.”", S(shapes=["triangle", "square", "circle"])),
+        _S(["Lay 2 circles with a square in the middle.", "Put one finger on each circle.", "The square is in the middle of your fingers."], ["Ring the 2 circles.", "Circle the shape in the middle."],
+           "“A circle on each side, so the square is between.”", S(shapes=["circle", "square", "circle", "triangle", "rectangle"])),
+        _S(["Put a square tile on the mat.", "Put a triangle tile higher up than it."], ["Point to the square.", "Point to the space higher up.", "Draw the triangle there."],
+           "“Above is higher up. The triangle goes higher than the square.”", S(shapes=["square", "triangle", "circle"])),
+    ],
+    "exit": [
+        _S(["Lay the 4 tiles like the picture.", "Touch the square. Move up: the triangle. Move to the side: the rectangle."], ["Draw an arrow from the square up.", "Draw an arrow to the side."],
+           "“The square is below the triangle. It is next to the rectangle.”", S(shapes=["triangle", "circle", "square", "rectangle"])),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the fingers.", steps=["Touch each finger.", "Say one number for each finger.", "The last number is how many: 4."],
+          point="The last number we say tells how many fingers: 4.", ell="Frame: “There are 4 fingers.”", tier2="Children hold up the same fingers and count them.",
+          watch="Counting the thumb that is down. Response: “Count only the fingers that are up.”", tools=[{"k": "fingers", "n": 4}],
+          support=_S(["Hold up 4 fingers.", "Touch each one on your nose as you count: 1, 2, 3, 4."], ["Draw 4 lines for the fingers.", "Tick each line as you count."],
+                     "“The last number tells how many: 4.”", [{"k": "fingers", "n": 4, "hide": True}, {"k": "counters", "n": 4, "color": "red"}])),
+    _gd26(intro="In this box 2 cars drive away. We count the cars left.", steps=["Count all the cars: 5.", "Cover the 2 crossed cars.", "Count the cars left: 3."],
+          point="Take away 2 from 5: the cars left are 3.", ell="Frame: “There are 3 cars left.”", tier2="Act it out with 5 toy cars.",
+          watch="Counting all 5. Response: “The crossed cars drove away. Count the ones left.”", tools=[{"k": "objects", "kind": "car", "n": 5}],
+          support=_S(["Line up 5 toy cars.", "Drive 2 away.", "Count the cars left: 3."], ["Draw 5 cars.", "Cross out 2.", "Count the ones not crossed out."],
+                     "“2 drove away, so we count only the cars left.”", [{"k": "objects", "kind": "car", "n": 5}, {"k": "numbertrack", "from": 0, "to": 5, "marker": 5}])),
+    _gd26(intro="In this box we count all the dots on the domino.", steps=["Count the dots on one side: 3.", "Count on the other side: 4, 5, 6.", "There are 6 dots."],
+          point="3 and 3 is a double: the same on both sides. 6 dots in all.", ell="Frame: “3 and 3 makes 6.”", tier2="Touch each dot as you count.",
+          watch="Counting only one side. Response: “Count all the dots, both sides.”", tools=[{"k": "dotcards", "n": 6, "layout": "domino", "parts": [3, 3]}],
+          support=_S(["Put a red counter on each dot on one side and a blue counter on each dot on the other.", "Count all the counters: 6."], ["Draw the domino.", "Tick each dot as you count."],
+                     "“3 and 3, the same on both sides: 6.”", [{"k": "dotcards", "n": 6, "layout": "domino", "parts": [3, 3]}, {"k": "counters", "n": 6, "color": "red", "rows": 3}])),
+    _gd26(intro="In this box we find the taller tower.", steps=["Look at the 3 towers.", "Find the tower that goes up highest.", "Circle the red tower."],
+          point="Taller means it goes up higher. The towers stand on the same line.", ell="Frame: “The red tower is taller.” Hand up high: tall.", tier2="Build the towers with real cubes.",
+          watch="Circling the tower with fewer cubes. Response: “Which one goes up highest?”", tools=[{"k": "unitmeasure", "mode": "height", "items": [{"name": "blue", "len": 3, "color": "blue"}, {"name": "red", "len": 6, "color": "red"}, {"name": "green", "len": 4, "color": "green"}], "unit": "cubes"}],
+          support=_S(["Build towers of 3, 6 and 4 cubes on the table.", "Put a hand flat on top of each one.", "The highest hand is on the red tower."], ["Draw a line along the top of each tower.", "Circle the tower with the highest line."],
+                     "“The red tower goes up highest, so it is taller.”", [{"k": "unitmeasure", "mode": "height", "items": [{"name": "blue", "len": 3, "color": "blue"}, {"name": "red", "len": 6, "color": "red"}, {"name": "green", "len": 4, "color": "green"}], "unit": "cubes", "units": True}])),
+]

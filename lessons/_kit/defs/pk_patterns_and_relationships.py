@@ -145,7 +145,7 @@ L["learn_guide"] = _gd(intro="In this part we learn: measure the same as, double
 for p, g in zip(L["ido"], [
     _gd(intro="In this problem we match small rods to a purple rod.",
         steps=["Put the purple rod at the start line.", "Line up small rods under it.", "Stop when the ends match.", "Count: 4."],
-        tools=[{"k": "numbertrack", "from": 1, "to": 4}, {"k": "cube"}],
+        tools=[{"k": "numbertrack", "from": 1, "to": 4}, {"k": "objects", "kind": "cube", "n": 4, "color": "yellow"}],
         point="Small rods in a line, with no gaps, can measure the same as a long rod: the ends match.", say="“How many small rods measure the same?”", student="“4 small rods measure the same as 1 purple rod.”",
         ell="Slide a finger along both rods: “The ends match.”", tier2="Child places each small rod while the class counts.",
         watch="Leaving gaps between the small rods. Response: “Push them together. No gaps.”"),
@@ -221,3 +221,93 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.dots(6), _E[1], _E[0], w.count("duck", 9, [8, 9, 10], when="last term")])
+
+# ---- qw7 b18 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides with tools
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+_RC = {1: "#efe3c2", 2: "red", 3: "green", 4: "purple", 5: "yellow", 6: "#2e7d32", 8: "brown"}
+_RN = {1: "small rod", 2: "red rod", 3: "light green rod", 4: "purple rod", 5: "yellow rod", 6: "dark green rod", 8: "brown rod"}
+UM = lambda *lens, **k: {"k": "unitmeasure", "mode": "length", "unit": "cubes",
+                         "items": [{"name": _RN[n], "len": n, "color": _RC[n]} for n in lens], **k}
+CB = lambda n, col="red": {"k": "objects", "kind": "cube", "n": n, "color": col}
+_add26(L, {
+    "prereq": [
+        _S(["Put a yellow rod and a light green rod on the table.", "Push both ends against a book.", "Look at the other ends: the yellow rod sticks out."],
+           ["Point to the blue start line.", "Slide a finger to the end of each rod."], "“Same start. The yellow rod goes further, so it is longer.”", [UM(5, 3)]),
+        _S(["Give 3 rods: purple, red, purple.", "Lay one rod on top of another.", "The 2 purple rods match end to end."],
+           ["Point to the start of each rod.", "Point to each end. Which 2 ends match?"], "“Same start and same end: the same length.”", [UM(4, 2, 4)]),
+    ],
+    "ido": [
+        _S(["Put a purple rod on the start line.", "Put small rods under it, no gaps.", "Stop at the end. Count: 1, 2, 3, 4."],
+           ["Point to each small rod and count.", "Slide a finger along both rods: the ends match."],
+           "“4 small rods fill the purple rod. 4 small rods measure the same as 1 purple rod.”", [UM(4, 1, units=True), CB(4, "yellow")]),
+        _S(["Hold 2 red rods and 1 purple rod.", "Put the 2 red rods end to end under the purple rod.", "Check the ends match."],
+           ["Point to red rod 1, then red rod 2.", "Trace the purple rod above them: same length."],
+           "“2 red rods the same make 1 purple rod. The purple rod is double the red rod.”", [UM(4, 2, 2)]),
+    ],
+    "wedo": [
+        _S(["Put a dark green rod on the start line.", "Put small rods under it, no gaps.", "Count: 1 to 6."],
+           ["Touch each small rod and count.", "Check the ends match."], "“6 small rods measure the same as 1 dark green rod.”", [UM(6, 1, units=True), CB(6, "yellow")]),
+        _S(["Put the yellow rod on the start line.", "Put the green rod 3 steps further on.", "Push the green rod back to the start. Compare again."],
+           ["Point to the 2 starts: not the same.", "Picture both at the blue line: the yellow rod is longer."],
+           "“A fair compare has the same start. Now the yellow rod is longer.”", [UM(5, 3, aligned=False)]),
+        _S(["Put a dark green rod on the start line.", "Put red rods under it, end to end.", "Count: 1, 2, 3."],
+           ["Point to each red rod and count.", "Check the ends match."], "“Red rods are longer than small rods, so we need fewer: 3.”", [UM(6, 2, 2, 2)]),
+        _S(["Build stairs with rods 1, 2, 4, 5 from one start.", "Try rods in the gap.", "The light green rod fits: 1 longer than 2."],
+           ["Point along the stairs: 1, 2, ?, 4, 5.", "Each step is 1 longer. Count: 3."], "“Each step is 1 longer. After 2 comes 3.”",
+           [{"k": "numbertrack", "from": 1, "to": 5, "hide": [3]}, UM(2, 3, 4)]),
+    ],
+    "youdo": [
+        _S(["Put a light green rod on the table.", "Put small rods under it, no gaps.", "Count: 1, 2, 3."],
+           ["Touch each small rod in the picture.", "Count them: 3. Circle 3."], "“3 small rods measure the same as the long rod.”", [UM(3, 1, units=True)]),
+        _S(["Put a purple rod on the table.", "Make a row of 3 small rods and a row of 4.", "Check which row matches the ends."],
+           ["Slide a finger along each row.", "The row of 4 stops where the long rod stops."], "“The ends must match, with no gap: 4 small rods.”", [UM(4, 1, units=True), CB(4, "yellow")]),
+        _S(["Hold 2 red rods end to end.", "Lay them next to each rod.", "They match the purple rod."],
+           ["Point to the red rod. Think: 2 of them.", "Find the rod that is 2 red rods long."], "“Double means 2 the same. 2 red rods make the purple rod.”", [UM(2, 2, 4)]),
+        _S(["Put a dark green rod on the table.", "Put red rods under it until the ends match.", "Count the red rods: 3."],
+           ["Draw a red rod in each dashed space.", "Count all the red rods: 3."], "“Start where the long rod starts. Stop where it stops: 3 red rods.”", [UM(6, 2, 2, 2)]),
+    ],
+    "exit": [
+        _S(["Put a brown rod on the start line.", "Put red rods under it, end to end.", "Count: 1, 2, 3, 4."],
+           ["Point to each red rod and count.", "Check the ends match."], "“4 red rods measure the same as 1 brown rod.”", [UM(8, 2, 2, 2, 2)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count dots.", steps=["Touch each dot once.", "Say one number for each dot.", "Circle or say the last number: 6."],
+          point="The last number we say tells how many: 6.", ell="Frame: “There are 6 dots.”", tier2="Put a counter on each dot as you count.",
+          watch="Counting a dot twice. Response: “Touch each dot once.”", tools=[{"k": "dotcards", "n": 6}],
+          support=_S(["Put a counter on each dot.", "Move each counter as you count: 1 to 6."], ["Point to each dot.", "Tick each dot as you count."],
+                     "“One number for each dot. The last number is how many.”", [{"k": "dotcards", "n": 6}, {"k": "counters", "n": 6, "color": "red"}])),
+    _gd26(intro="In this box we find the lighter one.", steps=["Look at the balance.", "Find the side that is up.", "Circle the feather."],
+          point="The heavier thing pushes its side down, so the lighter one goes up.", ell="Frame: “The feather is lighter.”",
+          tier2="Hold a real feather and a real brick, one in each hand.", watch="Circling the brick. Response: “Which side is up? Up is lighter.”",
+          tools=[{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube"]}],
+          support=_S(["Hold a feather in one hand, a brick in the other.", "Put them on a balance. The brick side goes down."], ["Point to the low side: heavy.", "Point to the high side: lighter."],
+                     "“Down is heavier. Up is lighter.”", [{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube"]}])),
+    _gd26(intro="In this box we find the tree next to the house.", steps=["Find the house.", "Find a tree beside it.", "Circle that tree."],
+          point="Next to means right beside, with nothing in between.", ell="Frame: “The tree is next to the house.”",
+          tier2="Stand next to a child. Say “I am next to you.”", watch="Circling the far tree. Response: “Is it beside the house?”",
+          tools=[{"k": "position", "obj": "teddy", "hide": True}],
+          support=_S(["Put a toy house and 2 toy trees on the table.", "Put one tree right beside the house."], ["Put a finger on the house.", "Slide to the tree that touches it."],
+                     "“Next to means right beside.”", [{"k": "position", "obj": "teddy"}])),
+    _gd26(intro="In this box we count ducks.", steps=["Touch each duck once.", "Count: 1 to 9.", "Circle 9."],
+          point="The last number we say is how many: 9.", ell="Frame: “There are 9 ducks.”", tier2="Put a counter on each duck, then count the counters.",
+          watch="Circling 10. Response: “Touch each duck once. Count again.”", tools=[{"k": "objects", "kind": "fish", "n": 9}, {"k": "tenframe", "count": 9}],
+          support=_S(["Put a counter on each duck.", "Move the counters to a ten frame.", "Count: 9. 1 box is empty."], ["Point to each duck.", "Tick each one as you count."],
+                     "“9 ducks: the ten frame has 1 empty box.”", [{"k": "tenframe", "count": 9}, {"k": "numcards", "from": 8, "to": 10}])),
+]

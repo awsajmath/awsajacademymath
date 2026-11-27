@@ -221,3 +221,84 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.nextnum([7, 8, 9]), w.full("cup", "empty", when="last term"), _E[0], _E[1]])
+
+# ---- qw7 b18 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides with tools
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+S3 = lambda *sh, **k: {"k": "shapes3d", "shapes": list(sh), **k}
+_add26(L, {
+    "prereq": [
+        _S(["Put a real box and a real ball on a slope.", "Let go. Which one rolls?"], ["Point to the round ball.", "Point to the flat sides of the box."],
+           "“Round all over rolls. Flat sides slide.”", [S3("sphere", "cuboid")]),
+        _S(["Hold a square, a circle and a triangle card.", "Run a finger round each edge.", "Find the one with no corners."], ["Trace each shape with a finger.", "The circle is round all the way."],
+           "“A circle is round. It has no corners.”", [{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["vertices"]}]),
+    ],
+    "ido": [
+        _S(["Hold a real cube or a dice.", "Rub each face: flat.", "Stack 2 cubes: they stack."], ["Point to each flat face in the picture.", "Count the faces you can see: 3."],
+           "“A cube has flat faces, all squares. It stacks.”", [S3("cube", show=["faces", "faces2d"])]),
+        _S(["Hold a cube and a cereal box.", "Rub the faces: flat.", "Put them side by side: the box is longer."], ["Point to the long faces of the cuboid.", "Compare with the cube: all squares."],
+           "“A cuboid is like a box: flat faces, and it is longer than a cube.”", [S3("cuboid", "cube", show=["faces"])]),
+    ],
+    "wedo": [
+        _S(["Pass round a ball.", "Feel all over: no flat part.", "Roll it."], ["Trace the round edge of the sphere picture.", "No corners, no flat faces."],
+           "“A sphere has a curved surface all over. It rolls.”", [S3("sphere")]),
+        _S(["Hold a tube or a can.", "Rub the 2 ends: flat. Rub the side: curved.", "Roll it, then stand it up."], ["Point to the 2 flat ends.", "Trace the curved side."],
+           "“A cylinder has 2 flat faces and a curved surface. It rolls and it stacks.”", [S3("cylinder", show=["faces", "faces2d"])]),
+        _S(["Hold a party hat or a cone.", "Rub the bottom: 1 flat face.", "Touch the tip."], ["Point to the flat circle at the bottom.", "Trace the side up to the tip."],
+           "“A cone has 1 flat face, a curved surface and a tip.”", [S3("cone", show=["faces"])]),
+        _S(["Hold a pyramid block.", "Rub the faces: flat.", "Touch the point at the top."], ["Point to each flat face.", "Follow the faces up to the point."],
+           "“A pyramid has flat faces that meet at a point.”", [S3("square pyramid", "cone", show=["faces"])]),
+    ],
+    "youdo": [
+        _S(["Put a cube, a can and a cone on the table.", "Find the one with 2 flat ends and a round side."], ["Point to each shape.", "Find 2 flat circle ends: the cylinder."],
+           "“2 flat faces and a curved surface: a cylinder.”", [S3("cube", "cylinder", "cone")]),
+        _S(["Put a can, a pyramid and a dice on the table.", "Find the one with all flat square faces."], ["Point to each shape.", "Find the one like a dice: the cube."],
+           "“All flat faces, all squares: a cube.”", [S3("cylinder", "square pyramid", "cube")]),
+        _S(["Put a ball, a dice, a box and a can on a slope.", "Push each one gently.", "Which ones roll?"], ["Point to each shape.", "Find a curved surface: the sphere and the cylinder."],
+           "“A curved surface can roll.”", [S3("sphere", "cube", "cuboid", "cylinder")]),
+        _S(["Hold a real can, ball and box.", "Put each next to the block that has the same shape."], ["Point to the can, then the cylinder.", "Draw a line from each thing to its shape."],
+           "“A can is a cylinder. A ball is a sphere. A box is a cuboid.”", [S3("cylinder", "sphere", "cuboid")]),
+    ],
+    "exit": [
+        _S(["Put a dice, a can, a ball and a cone on the table.", "Roll each one.", "Find the one that rolls every way: the ball."], ["Point to each shape.", "Find the one round all over."],
+           "“A sphere has a curved surface, so it rolls.”", [S3("cube", "cylinder", "sphere", "cone")]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we find the next number.", steps=["Say 7, 8, 9.", "Say the next number.", "Write or say 10."],
+          point="Counting goes up by 1 each time. After 9 comes 10.", ell="Frame: “After 9 comes 10.”", tier2="Step along a floor number track.",
+          watch="Saying 8. Response: “Count on: 7, 8, 9, ...?”", tools=[{"k": "numbertrack", "from": 7, "to": 10, "hide": [10]}],
+          support=_S(["Show 9 fingers.", "Put up 1 more: 10."], ["Point to 7, 8, 9 on the track.", "Step 1 box along: 10."],
+                     "“The next number is 1 more: 10.”", [{"k": "numbertrack", "from": 7, "to": 10, "hide": [10], "marker": 9}, {"k": "fingers", "n": 9}])),
+    _gd26(intro="In this box we find the empty cup.", steps=["Look at the 2 cups.", "Find the one with nothing in it.", "Circle it."],
+          point="Empty means nothing is inside.", ell="Frame: “This cup is empty.”", tier2="Pour water out of a real cup.",
+          watch="Circling the full cup. Response: “Is there water in it?”", tools=[{"k": "jug", "scale": False, "jugs": [1, 0]}],
+          support=_S(["Fill one cup with water. Leave one empty.", "Look inside each cup."], ["Point to the water line in each cup.", "No water: empty."],
+                     "“Empty means nothing inside.”", [{"k": "jug", "scale": False, "jugs": [1, 0]}])),
+    _gd26(intro="In this box we find what comes next.", steps=["Say: apple, banana, apple, banana.", "Say what comes next.", "Circle the apple."],
+          point="Apple, banana repeats. After banana comes apple.", ell="Frame: “Apple comes next.”", tier2="Lay real fruit or picture cards in a row.",
+          watch="Circling the banana. Response: “Say it with me: apple, banana, apple, banana, ...?”",
+          tools=[{"k": "patternmaker", "pattern": "AB", "items": "objects", "repeats": 2, "blanks": 1}],
+          support=_S(["Lay apple, banana, apple, banana cards.", "Say each one. Put the next card."], ["Point to each fruit and say it.", "Clap on apple, tap on banana."],
+                     "“Apple, banana repeats. Next is apple.”", [{"k": "patternmaker", "pattern": "AB", "items": "objects", "repeats": 2, "blanks": 1}])),
+    _gd26(intro="In this box we find the double.", steps=["Count the spots on each side of each ladybug.", "Find the same on both sides.", "Circle 3 and 3."],
+          point="A double has the same number on both sides.", ell="Frame: “3 and 3 is a double.”", tier2="Put counters on the spots and compare.",
+          watch="Circling 2 and 3. Response: “Are both sides the same?”", tools=[{"k": "dotcards", "n": 6, "layout": "domino", "parts": [3, 3]}],
+          support=_S(["Put 3 counters on each wing.", "Match them in pairs: the same."], ["Point to each side.", "Count: 3 and 3. Same."],
+                     "“Same on both sides is a double.”", [{"k": "dotcards", "n": 6, "layout": "domino", "parts": [3, 3]}, {"k": "dice", "n": 2, "values": [3, 3]}])),
+]

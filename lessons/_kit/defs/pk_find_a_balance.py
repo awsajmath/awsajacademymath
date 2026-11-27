@@ -105,7 +105,7 @@ L["warm_guide"] = _gd(point="Warm-up is review, not new learning.",
                       tier2="Read every question aloud. Let children point first. Help: “Which plate has none?”; count the sides.")
 for p, g in zip(L["prereq"], [
     _gd(intro="We find the heavier object.", steps=["Look at the scale.", "Find the side that is down.", "Circle that object."],
-        tools=[{"k": "cube"}],
+        tools=[{"k": "scale", "mode": "balance", "left": ["teddy"], "right": ["leaf"], "label": "Balance: teddy and feather"}],
         point="The heavier object pulls its side down, so the lower side is heavier: the teddy.", say="“Which side is heavier? How do you know?”", ell="Gesture arm down: heavier.",
         tier2="Use a real scale.", watch="Circling the up side. Response: “Heavy pulls down, like your hand when you hold it. Which side is down?”",
         stuck="Gate: if the lower side is not linked to heavier, redo Step 1 with a real scale."),
@@ -121,13 +121,13 @@ L["learn_guide"] = _gd(point="Balanced means level: both sides have the same mas
 for p, g in zip(L["ido"], [
     _gd(intro="We balance the apple with cubes.",
         steps=["Put the apple on one side.", "Add cubes one at a time.", "Stop when the line is level.", "Count the cubes: 3."],
-        tools=[{"k": "cube"}, {"k": "numbertrack", "from": 0, "to": 5, "marker": 3}],
+        tools=[{"k": "scale", "mode": "balance", "left": ["apple"], "right": ["cube", "cube", "cube"], "label": "Balance: apple and 3 cubes"}, {"k": "numbertrack", "from": 0, "to": 5, "marker": 3}],
         point="Add cubes until the scale is level: then the apple and the cubes weigh the same, so its mass is 3 cubes.", say="“Is it balanced? How do you know? So how many cubes is the apple?”", student="“The mass of the apple is 3 cubes.”",
         ell="Gesture a flat line: balanced.", tier2="Count each cube as it goes on.",
         watch="Stopping too early. Response: “Is the line flat? The apple's side is still down, so add another cube.”"),
     _gd(intro="We check if the scale is balanced.",
         steps=["Look at the line.", "Tipped: not balanced.", "Level: balanced."],
-        tools=[{"k": "cube"}],
+        tools=[{"k": "scale", "mode": "balance", "left": ["apple"], "right": ["cube"], "label": "Apple and 1 cube: tips"}, {"k": "scale", "mode": "balance", "left": ["apple"], "right": ["cube", "cube", "cube"], "label": "Apple and 3 cubes: level"}],
         point="A tipped scale is not balanced: one side is heavier and pulls down.", say="“Is it balanced? How do you know?”", student="“It is balanced. The line is level.”",
         ell="Frame: “It is / is not balanced.”", tier2="Hold a ruler flat beside the scale.",
         watch="Calling the tipped scale balanced. Response: “Is the line flat? One side is down, so one side is heavier.”"),
@@ -135,19 +135,19 @@ for p, g in zip(L["ido"], [
 for p, g in zip(L["wedo"], [
     _gd(intro="We balance a strawberry.",
         steps=["Put the strawberry on.", "Add 1 cube.", "Look: level.", "Say: “1 cube.”"],
-        tools=[{"k": "cube"}],
+        tools=[{"k": "cube", "n": 1, "label": "Strawberry: 1 cube"}, {"k": "numbertrack", "from": 0, "to": 5, "marker": 1}],
         point="A light object needs few cubes to balance: the strawberry is 1 cube.", say="“How many cubes? Why so few?”", student="“The mass of the strawberry is 1 cube.”",
         ell="Frame: “The mass of the ___ is ___ cube.”", tier2="Use a real strawberry and scale.",
         watch="Adding more cubes after it is level. Response: “Stop. It is level. More cubes would make the cube side heavier.”"),
     _gd(intro="We balance a ball.",
         steps=["Guess: more or fewer cubes?", "Add cubes until level.", "Count: 5."],
-        tools=[{"k": "cube"}, {"k": "numbertrack", "from": 0, "to": 5, "marker": 5}],
+        tools=[{"k": "cube", "n": 5, "label": "Ball: 5 cubes"}, {"k": "numbertrack", "from": 0, "to": 5, "marker": 5}],
         point="A heavier object needs more cubes to balance: the ball is 5 cubes.", say="“More or fewer cubes than the apple? So is the ball heavier or lighter?”", student="“The mass of the ball is 5 cubes.”",
         ell="Frame: “It needs more cubes.”", tier2="Count the cubes into a five frame.",
         watch="Not counting the cubes. Response: “Count them. The number of cubes is the mass.”"),
     _gd(intro="We test a big feather and a small shell.",
         steps=["Guess: which needs more cubes?", "Balance each one.", "Count the cubes.", "Say: “The shell needs more.”"],
-        tools=[{"k": "cube"}],
+        tools=[{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube", "cube"], "label": "Balance: feather and cubes"}],
         point="Big is not always heavier. The small shell needs more cubes, so it is heavier.", say="“Which will need more cubes? Let's test. Were you right? How do you know?”", student="“The shell needs more cubes.”",
         ell="Frame: “I think the ___ needs more.”", tier2="Hold both before testing.",
         watch="Saying the big feather is heavier. Response: “Big is size. Let's test it with cubes.”"),
@@ -155,22 +155,22 @@ for p, g in zip(L["wedo"], [
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we count the cubes.",
         steps=["Look: the scale is level.", "Count the cubes: 2.", "Circle 2."],
-        tools=[{"k": "cube"}],
+        tools=[{"k": "cube", "n": 2, "label": "Pear: 2 cubes"}, {"k": "numcards", "from": 1, "to": 3}],
         point="Count the cubes that balance the pear: that number is its mass.", ell="Frame: “The mass of the pear is 2 cubes.”", tier2="Build it with real cubes.",
         tell="“Count the cubes.”", watch="Circling 1. Response: “Touch each cube. 2 cubes balance the pear.”"),
     _gd(intro="In this problem we find the balanced scale.",
         steps=["Look at each scale.", "Find the level line.", "Circle that scale."],
-        tools=[{"k": "cube"}],
+        tools=[{"k": "scale", "mode": "balance", "left": ["apple"], "right": ["cube"], "label": "Apple and 1 cube: tips"}, {"k": "scale", "mode": "balance", "left": ["apple"], "right": ["cube", "cube", "cube"], "label": "Apple and 3 cubes: level"}],
         point="Balanced means level: both sides weigh the same.", ell="Frame: “It is balanced. The line is level.”", tier2="Hold a ruler flat beside each picture.",
         tell="“Look for a flat line.”", watch="Circling the tipped scale. Response: “Is the line flat? If one side is down, it is not balanced.”"),
     _gd(intro="In this problem we count the cubes.",
         steps=["Look: the scale is level.", "Count the cubes: 4.", "Circle 4."],
-        tools=[{"k": "cube"}],
+        tools=[{"k": "scale", "mode": "balance", "left": ["teddy"], "right": ["cube", "cube", "cube", "cube"], "label": "Balance: teddy and 4 cubes"}, {"k": "numcards", "from": 3, "to": 5}],
         point="★★ 4 cubes balance the teddy, so its mass is 4 cubes.", ell="Frame: “The mass of the teddy is 4 cubes.”", tier2="Build 4 real cubes.",
         tell="“Count each cube once.”", watch="Circling 5. Response: “Touch and count again, one touch each.”"),
     _gd(intro="In this problem we find the heavier object.",
         steps=["Count the apple's cubes: 3.", "Count the ball's cubes: 5.", "Circle the one with more cubes."],
-        tools=[{"k": "cube"}],
+        tools=[{"k": "cube", "towers": [3, 5], "label": "Apple 3 cubes, ball 5 cubes"}],
         point="★★★ The object that needs more cubes to balance is heavier.", ell="Frame: “The ball is heavier. It needs more cubes.”", tier2="Build both towers and compare.",
         tell="“More cubes to balance: heavier.”", watch="Circling the apple. Response: “Which needs more cubes? More cubes means it pulls down more.”",
         reveals="Links heavier to more cubes."),
@@ -178,7 +178,7 @@ for p, g in zip(L["youdo"], [
 for p, g in zip(L["exit"], [
     _gd(intro="Count the cubes.",
         steps=["Look: the scale is level.", "Count the cubes: 3.", "Circle 3.", "Say: “The mass of the plum is 3 cubes.”"],
-        tools=[{"k": "cube"}],
+        tools=[{"k": "cube", "n": 3, "label": "Plum: 3 cubes"}, {"k": "numcards", "from": 2, "to": 4}],
         point="Balance and measure with cubes; say why heavier objects need more cubes.", reveals="Counts 3 and uses the stem; says a heavier object needs more cubes.",
         ell="Frame: “The mass of the ___ is ___ cubes.”", tier2="Let the child count real cubes.",
         watch="Circling 2 or 4. Note it; do not correct during the exit ticket."),
@@ -188,3 +188,82 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.dots(5), _E[0], _E[1], w.pattern_next(["apple", "banana", "apple", "banana"], ["banana", "apple", "pear"], "apple", when="last term")])
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd(support=sup)
+
+
+_B = lambda l, r: {"k": "scale", "mode": "balance", "left": l, "right": r}
+_C = lambda n: ["cube"] * n
+_add26(L, {
+    "prereq": [
+        _S(["Put a teddy and a feather on a real balance.", "Watch: the teddy side goes down."], ["Point to the low side of the scale.", "Circle what is on it."],
+           "“The heavier side goes down.”", [_B(["teddy"], ["leaf"])]),
+        _S(["Line up 5 real cubes.", "Touch and move each one: 1 to 5."], ["Put a counter on each cube.", "Say the last number: 5."],
+           "“The last number tells how many: 5.”", [{"k": "cube", "n": 5}, {"k": "tenframe", "count": 5}]),
+    ],
+    "ido": [
+        _S(["Put an apple on a real balance.", "Add 1 cube at a time. Watch the line.", "Stop when it is level. Count: 3."], ["Point to the level line.", "Touch and count the cubes: 1, 2, 3."],
+           "“Level means balanced. The apple and 3 cubes have the same mass.”", [_B(["apple"], _C(3)), {"k": "cube", "n": 3}]),
+        _S(["Put an apple and 1 cube on a balance: it tips.", "Add 2 more cubes: it is level."], ["Run a finger along each line.", "Tipped: not balanced. Level: balanced."],
+           "“Tipped is not balanced. Level is balanced.”", [_B(["apple"], ["cube"]), _B(["apple"], _C(3))]),
+    ],
+    "wedo": [
+        _S(["Put a strawberry on a balance.", "Add 1 cube: level. Stop."], ["Point to the level line.", "Count the cubes: 1."],
+           "“The mass of the strawberry is 1 cube.”", [{"k": "cube", "n": 1}, {"k": "numbertrack", "from": 0, "to": 5, "marker": 1}]),
+        _S(["Put a ball on a balance.", "Add cubes one at a time until it is level.", "Count them: 5."], ["Build a tower of 5 cubes.", "Count the cubes: 1 to 5."],
+           "“The ball is heavier than the apple: it needs more cubes, 5.”", [{"k": "cube", "n": 5}, {"k": "numbertrack", "from": 0, "to": 5, "marker": 5}]),
+        _S(["Put a big feather on a balance: add cubes until level.", "Do the same with a small shell.", "Compare the 2 cube towers."], ["Build a short tower for the feather, a taller one for the shell.", "Point to the taller tower."],
+           "“Big is not always heavy. The shell needs more cubes.”", [_B(["leaf"], _C(2)), {"k": "cube", "towers": [1, 3]}]),
+    ],
+    "youdo": [
+        _S(["Put a pear on a balance. Add cubes until level.", "Count the cubes: 2."], ["Touch each cube in the picture.", "Circle the number you said last."],
+           "“The mass of the pear is 2 cubes.”", [{"k": "cube", "n": 2}, {"k": "numcards", "from": 1, "to": 3}]),
+        _S(["Put an apple and 1 cube on a balance: it tips.", "Add cubes to 3: it is level."], ["Run a finger along each line.", "Circle the scale with a level line."],
+           "“Level is balanced.”", [_B(["apple"], ["cube"]), _B(["apple"], _C(3))]),
+        _S(["Put a teddy on a balance. Add cubes until level.", "Count the cubes: 4."], ["Touch each cube in the picture.", "Circle the number you said last."],
+           "“The mass of the teddy is 4 cubes.”", [_B(["teddy"], _C(4)), {"k": "numcards", "from": 3, "to": 5}]),
+        _S(["Build a tower of 3 cubes for the apple, 5 for the ball.", "Stand them side by side."], ["Count the cubes on each scale: 3 and 5.", "Circle the one with more cubes."],
+           "“More cubes means heavier: the ball.”", [{"k": "cube", "towers": [3, 5]}, _B(["apple"], _C(3))]),
+    ],
+    "exit": [
+        _S(["Put a plum on a balance. Add cubes until level.", "Count the cubes: 3."], ["Touch each cube in the picture.", "Circle the number you said last."],
+           "“The mass of the plum is 3 cubes.”", [{"k": "cube", "n": 3}, {"k": "numcards", "from": 2, "to": 4}]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 5."],
+        point="The last number we say tells how many: 5.", ell="Frame: “There are 5 dots.”", tier2="Put a counter on each dot.",
+        watch="Counting a dot twice. Response: “One touch, one number.”", tools=[{"k": "dice", "n": 1, "value": 5}],
+        support=_S(["Put a counter on each dot.", "Count: 1 to 5."], ["Draw 5 dots like the dice.", "Tick each dot as you count."], "“The last number tells how many: 5.”",
+                   [{"k": "dotcards", "n": 5}, {"k": "fingers", "n": 5}])),
+    _gd(intro="In this box we find the plate with zero.", steps=["Look at the 2 plates.", "Which has nothing on it?", "Circle the empty plate."],
+        point="Zero means none: nothing is on the plate.", ell="Frame: “This plate has zero.” Show an empty hand.", tier2="Use 2 real plates: 3 counters and none.",
+        watch="Circling the plate with 3. Response: “How many on this plate? None is zero.”", tools=[{"k": "tenframe", "count": 0}, {"k": "fingers", "n": 0}],
+        support=_S(["Put 3 counters on one plate, none on the other.", "Count each plate.", "Nothing to count: zero."], ["Point to each plate.", "Circle the plate with nothing."],
+                   "“None. Zero.”", [{"k": "tenframe", "count": 0}, {"k": "fingers", "n": 0}])),
+    _gd(intro="In this box we find the square.", steps=["Look at the 3 shapes.", "Find 4 sides, all the same.", "Circle the square."],
+        point="A square has 4 sides, all the same. A rectangle has 2 long and 2 short sides.", ell="Frame: “This is a square.” Trace 4 sides in the air.",
+        tier2="Feel a square and a rectangle card.", watch="Circling the rectangle. Response: “Are all the sides the same?”",
+        tools=[{"k": "shapes2d", "shapes": ["rectangle", "triangle", "square"], "show": ["sides"]}],
+        support=_S(["Give a rectangle, a triangle and a square card.", "Lay a straw along each side. Are they all the same?"], ["Count the sides of each shape.", "Circle the one with 4 sides the same."],
+                   "“4 sides, all the same: a square.”", [{"k": "shapes2d", "shapes": ["rectangle", "triangle", "square"], "show": ["sides"]}])),
+    _gd(intro="In this box we find what comes next.", steps=["Read the pattern: apple, banana, apple, banana.", "Say what comes next.", "Circle the apple."],
+        point="A pattern repeats the same part again and again: after banana comes apple.", ell="Frame: “Next is apple.”", tier2="Lay real fruit in the pattern.",
+        watch="Circling the banana. Response: “Read it with me: apple, banana, apple, banana ... ?”",
+        tools=[{"k": "patternmaker", "pattern": "AB", "items": "objects", "repeats": 2, "blanks": 1}],
+        support=_S(["Lay apple, banana, apple, banana with real fruit or cards.", "Say it. Put the next one."], ["Point and say each picture.", "Circle the next one: apple."],
+                   "“Apple, banana, again and again. Apple comes next.”", [{"k": "patternmaker", "pattern": "AB", "items": "objects", "repeats": 2, "blanks": 1}])),
+]

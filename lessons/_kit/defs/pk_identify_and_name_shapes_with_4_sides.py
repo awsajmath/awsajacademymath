@@ -141,7 +141,7 @@ for p, g in zip(L["prereq"], [
         point="Count to 4, touching each once. We count sides the same way.", say="“How many cubes? How do you know?”", ell="Frame: “There are 4 cubes.”",
         tier2="Move each cube as you count it.", watch="Touching a cube twice. Response: “One number for each cube. Move it as you count.”"),
     _gd(intro="We find the straight line.", steps=["Run a finger along each line.", "Say: “straight” or “round”.", "Circle the straight line."],
-        tools=[{"k": "shapes2d"}],
+        tools=[{"k": "shapes2d", "shapes": ["square", "circle"], "show": ["sides"]}],
         point="A straight side does not bend. Round lines bend.", say="“Is it straight or round? How do you know?”", ell="Gesture: flat hand for straight, curved hand for round.",
         tier2="Give a ruler (straight) and a hoop (round) to feel.", watch="Circling the curve. Response: “Run your finger. Does it bend?”",
         stuck="Gate: if a child cannot tell straight from round, trace a square tile and a circle tile first."),
@@ -167,19 +167,19 @@ for p, g in zip(L["ido"], [
 for p, g in zip(L["wedo"], [
     _gd(intro="We find the shapes with 4 sides.",
         steps=["Point to one shape.", "Count its sides.", "Say: “4 sides” or “not 4 sides”."],
-        tools=[{"k": "shapes2d"}],
+        tools=[{"k": "shapes2d", "shapes": ["square", "circle", {"name": "rectangle", "rotate": 90}, "triangle", "rectangle"], "show": ["sides"]}],
         point="Count the sides to find squares and rectangles: both have 4 straight sides.", say="“Does it have 4 sides? How do you know?”", student="“It has 4 sides.”",
         ell="Forced choice: “4 sides or not 4 sides?”", tier2="Hold each real shape and trace it.",
         watch="Choosing by color. Response: “Color does not tell us. Count the sides.”"),
     _gd(intro="We sort the shapes into 2 hoops.",
         steps=["Hold up a shape.", "Count the sides.", "Put it in a hoop.", "Say why."],
-        tools=[{"k": "shapes2d"}],
+        tools=[{"k": "shapes2d", "shapes": ["rectangle", {"name": "square", "rotate": 45}, "circle", "triangle"], "show": ["sides"]}],
         point="Sort by the number of sides: count the sides to choose the hoop.", say="“Which hoop? Why?”", student="“It has 4 sides.”",
         ell="Frame: “It has / does not have 4 sides.”", tier2="Start with a square and a circle only.",
         watch="Putting the turned square in the wrong hoop. Response: “Count its sides. 4. Turning does not change the sides.”"),
     _gd(intro="We turn the square. Is it still a square?",
         steps=["Count the sides of the square: 4.", "Turn it.", "Count again: 4.", "Say: “It is still a square.”"],
-        tools=[{"k": "shapes2d", "shape": "square"}],
+        tools=[{"k": "shapes2d", "shapes": ["square", {"name": "square", "rotate": 45}], "show": ["sides"]}],
         point="Turning a shape does not change it: it still has 4 sides the same, so it is still a square.", say="“Is it still a square? How do you know?”", student="“It is still a square.”",
         ell="Act it out: turn your hand.", tier2="Turn a real tile slowly.",
         watch="Calling it a diamond. Response: “Count the sides: 4, all the same. It is a square on its corner.”"),
@@ -193,29 +193,29 @@ for p, g in zip(L["wedo"], [
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find the square.",
         steps=["Look at each shape.", "Count the sides.", "Circle the square."],
-        tools=[{"k": "shapes2d"}],
+        tools=[{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["sides"]}],
         point="A square has 4 straight sides, all the same.", ell="Say: “This shape is a square.”", tier2="Give a real square tile to match.",
         tell="“Count the sides.”", watch="Circling the circle. Response: “Does it have sides? A circle is round.”"),
     _gd(intro="In this problem we color the shapes with 4 sides.",
         steps=["Count the sides of each shape.", "Color the shapes with 4 sides."],
-        tools=[{"k": "shapes2d"}],
+        tools=[{"k": "shapes2d", "shapes": ["rectangle", "circle", "square"], "show": ["sides"]}],
         point="Every shape with 4 straight sides gets colored: the square and the rectangle.", ell="Frame: “It has 4 sides.”", tier2="Put a finger on each side and count.",
         tell="“There are 2 shapes with 4 sides.”", watch="Coloring only the square. Response: “Count the rectangle's sides. 4, so color it too.”"),
     _gd(intro="In this problem we find the rectangle.",
         steps=["Count the sides of each shape.", "Find 2 long sides and 2 short sides.", "Circle the rectangle."],
-        tools=[{"k": "shapes2d"}],
+        tools=[{"k": "shapes2d", "shapes": ["square", "triangle", {"name": "rectangle", "rotate": 90}], "show": ["sides"]}],
         point="★★ A tall rectangle is still a rectangle: 2 long sides and 2 short sides.", ell="Frame: “This shape is a rectangle.”", tier2="Match with a real rectangle tile, turned up.",
         tell="“Look for 2 long sides.”", watch="Circling the square. Response: “Are all the sides the same? Then it is a square.”"),
     _gd(intro="In this problem we draw a shape with 4 sides.",
         steps=["Draw 1 straight side.", "Draw 3 more sides.", "Count the sides: 4."],
-        tools=[{"k": "grid"}],
+        tools=[{"k": "grid", "cols": 10, "rows": 7}, {"k": "shapes2d", "shapes": ["square", "rectangle"], "show": ["sides"]}],
         point="★★★ Draw 4 straight sides that join at 4 corners.", ell="Frame: “I drew a ___.”", tier2="Trace around a tile first.",
         tell="“Use straight lines.”", watch="Drawing a circle. Response: “A circle has no sides. Make 4 straight sides.”", reveals="Draws a closed 4-sided shape."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="Find the shapes with 4 sides.",
         steps=["Point to each shape.", "Count its sides.", "Circle the square and the rectangle.", "Touch and count the rectangle's sides."],
-        tools=[{"k": "shapes2d"}],
+        tools=[{"k": "shapes2d", "shapes": ["square", "circle", "rectangle", "triangle"], "show": ["sides"]}],
         point="Find and name squares and rectangles and say why: 4 straight sides.", reveals="Circles both 4-sided shapes and counts 4 on the rectangle.",
         ell="Frame: “This shape is a ___. It has 4 sides.”", tier2="Let the child hold real tiles.",
         watch="Circling only the square. Note it; do not correct during the exit ticket."),
@@ -225,3 +225,89 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.dots(4), _E[0], _E[1], w.position("ball", "under", "table", "on", when="last month")])
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+_SH = lambda *names: {"k": "shapes2d", "shapes": list(names), "show": ["sides"]}
+_TALL = {"name": "rectangle", "rotate": 90}
+_add26(L, {
+    "prereq": [
+        _S(["Put 4 cubes in a line.", "Touch and move each one: 1, 2, 3, 4."], ["Put a counter on each cube in the picture.", "Count the counters: 4."],
+           "“One touch, one number. There are 4 cubes.”", [{"k": "counters", "n": 4, "color": "red"}]),
+        _S(["Hold a ruler and a hoop.", "Run a finger along each one.", "The ruler does not bend: straight."], ["Run a finger along each line.", "Circle the one that does not bend."],
+           "“This line does not bend. It is straight.”", [_SH("square", "circle")]),
+    ],
+    "ido": [
+        _S(["Hold a real square tile.", "Put a sticker on each side as you count: 1, 2, 3, 4."], ["Trace each side in the picture.", "Say the number by each side."],
+           "“1, 2, 3, 4. A square has 4 sides.”", [_SH("square")]),
+        _S(["Hold a real rectangle tile.", "Count the sides: 1, 2, 3, 4.", "Find the 2 long sides."], ["Trace the long sides red, the short sides blue.", "Count: 4 sides."],
+           "“2 long, 2 short: 4 sides. It is a rectangle.”", [_SH("rectangle")]),
+    ],
+    "wedo": [
+        _S(["Put the 5 real shapes on the carpet.", "Trace each one and count the sides.", "Put the 4-sided ones in a hoop."], ["Point to each shape.", "Count the sides. Ring the ones with 4."],
+           "“It has 4 sides. It goes in the hoop.”", [_SH("square", "circle", _TALL, "triangle", "rectangle")]),
+        _S(["Make 2 hoops: 4 sides and not 4 sides.", "Count the sides of each tile.", "Put it in its hoop."], ["Point to each shape in the hoops.", "Count its sides. Is it in the right hoop?"],
+           "“It has 4 sides.” “It does not have 4 sides.”", [_SH("rectangle", {"name": "square", "rotate": 45}, "circle", "triangle")]),
+        _S(["Hold a square tile. Count the sides: 4.", "Turn it onto a corner.", "Count again: 4."], ["Point to the sides of each square.", "Count both: 4 and 4."],
+           "“We turned it. It still has 4 sides. It is still a square.”", [_SH("square", {"name": "square", "rotate": 45})]),
+        _S(["Give 4 craft sticks.", "Join the ends to make a square.", "Count the sticks: 4."], ["Point to each stick in the picture.", "Count: 4 sticks, 4 sides."],
+           "“4 sticks make 4 sides.”", [_SH("square")]),
+    ],
+    "youdo": [
+        _S(["Hold a square tile over each picture.", "Which one does it fit?"], ["Count the sides of each shape.", "Circle the one with 4 sides the same."],
+           "“4 sides, all the same. It is a square.”", [_SH("circle", "square", "triangle")]),
+        _S(["Put a counter on each side of a shape.", "4 counters? Color it."], ["Count the sides of each shape.", "Color the ones with 4."],
+           "“The rectangle has 4 sides. The square has 4 sides.”", [_SH("rectangle", "circle", "square")]),
+        _S(["Stand a rectangle tile up tall.", "Lay it on each picture to match."], ["Find 2 long sides and 2 short sides.", "Circle that shape."],
+           "“2 long sides, 2 short sides. It is a rectangle.”", [_SH("square", "triangle", _TALL)]),
+        _S(["Make the shape with 4 craft sticks first.", "Then draw along the sticks."], ["Draw 4 dots for corners.", "Join them with 4 straight lines."],
+           "“4 straight sides join at 4 corners.”", [{"k": "grid", "cols": 10, "rows": 7}]),
+    ],
+    "exit": [
+        _S(["Hold each real tile.", "Trace and count its sides."], ["Point to each shape.", "Count its sides. Circle the ones with 4."],
+           "“The square has 4 sides. The rectangle has 4 sides.”", [_SH("square", "circle", "rectangle", "triangle")]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Count: 1, 2, 3, 4.", "Say: “4.”"],
+          point="Touch each dot once. The last number we say is how many.", ell="Frame: “There are 4 dots.”", tier2="Put a counter on each dot.",
+          watch="Counting a dot twice. Response: “One touch, one number.”",
+          tools=[{"k": "dotcards", "n": 4, "layout": "dice"}],
+          support=_S(["Put a counter on each dot.", "Move them and count: 1, 2, 3, 4."], ["Point to each dot and count.", "Say the last number."],
+                     "“1, 2, 3, 4. There are 4 dots.”", [{"k": "dotcards", "n": 4, "layout": "dice"}, {"k": "counters", "n": 4, "color": "red"}])),
+    _gd26(intro="In this box we count the apples.", steps=["Touch each apple.", "Count: 1, 2, 3.", "Say: “3.”"],
+          point="The last number we say tells how many apples.", ell="Frame: “There are 3 apples.”", tier2="Count real apples or counters.",
+          watch="Saying 4. Response: “Touch each apple once. What did you say last?”",
+          tools=[{"k": "objects", "items": [{"kind": "apple", "n": 3, "color": "red"}]}],
+          support=_S(["Put 3 real apples in a line.", "Touch and move each one: 1, 2, 3."], ["Put a counter on each apple.", "Count the counters: 3."],
+                     "“1, 2, 3. There are 3 apples.”", [{"k": "objects", "items": [{"kind": "apple", "n": 3, "color": "red"}]}])),
+    _gd26(intro="In this box we find the big teddy.", steps=["Look at the 2 teddies.", "Which one takes up more space?", "Circle the big teddy."],
+          point="Big means it takes up more space.", ell="Frame: “This teddy is big.”", tier2="Stand a big and a small teddy side by side.",
+          watch="Circling the small teddy. Response: “Which one is bigger? Put your hands around it.”",
+          tools=[{"k": "objects", "items": [{"kind": "teddy", "n": 1, "size": "small"}, {"kind": "teddy", "n": 1}]}],
+          support=_S(["Stand a big and a small teddy side by side.", "Which one is taller and wider?"], ["Point to each teddy.", "Circle the bigger one."],
+                     "“This teddy is big. That teddy is small.”", [{"k": "objects", "items": [{"kind": "teddy", "n": 1, "size": "small"}, {"kind": "teddy", "n": 1}]}])),
+    _gd26(intro="In this box we find the ball under the table.", steps=["Look at the 2 pictures.", "Find the ball below the table top.", "Circle that picture."],
+          point="Under means below something. The ball is below the table.", ell="Gesture: hand under the other hand for “under”.", tier2="Put a real ball on and under a table.",
+          watch="Circling the ball on the table. Response: “Is it on top or below? Under is below.”",
+          tools=[{"k": "position", "obj": "ball", "hide": True}],
+          support=_S(["Put a real ball on a table, then under it.", "Say where it is each time."], ["Point to the ball in each picture.", "Say “on” or “under”."],
+                     "“The ball is under the table.”", [{"k": "position", "obj": "ball", "hide": True}])),
+]

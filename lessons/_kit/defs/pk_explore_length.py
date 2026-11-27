@@ -129,13 +129,15 @@ L["learn_guide"] = _gd(intro="In this lesson we will find long and short things.
                        ell="Pre-teach 3 words: length (finger along an object), long (hands far apart), short (hands close together).",
                        student="“The ___ is long.” “The ___ is short.” Rehearse: choral, partner, on your own.",
                        tier2="Real objects to hold. Hands far apart for long, close for short.")
+# qw7: each problem's "Measure with units" opens with its own 2 objects (ends lined up), not an empty tool
+_LEN = lambda *its: {"k": "unitmeasure", "mode": "length", "label": "Long and short", "items": [{"name": n, "len": l, "color": c} for n, l, c in its]}
 attach(L,
     prereq=[
-        _gd(intro="In this problem we find the 2 ends of the pencil.", steps=["Find one end: the point.", "Find the other end.", "Circle both ends."],
+        _gd(intro="In this problem we find the 2 ends of the pencil.", steps=["Find one end: the point.", "Find the other end.", "Circle both ends."], tools=[_LEN(("pencil", 10, "yellow"))],
             point="An object has 2 ends: where it starts and where it stops. Length is from one end to the other.", say="“Show me the 2 ends. Where does it start? Where does it stop?”", ell="Frame: “This is an end.”",
             tier2="Hold a real pencil and touch each end.",
             watch="Circling the middle. Response: “Where does it start? Where does it stop? Those are the ends.”"),
-        _gd(intro="In this problem we look at 2 ribbons. The same?", steps=["Look at both ribbons.", "They are the same.", "Circle thumbs up."],
+        _gd(intro="In this problem we look at 2 ribbons. The same?", steps=["Look at both ribbons.", "They are the same.", "Circle thumbs up."], tools=[_LEN(("ribbon", 4, "red"), ("ribbon", 4, "red"))],
             point="The same means they match: lay them side by side, the ends line up.", say="“Are these the same or different? How do you know?”", ell="Frame: “They are the same.”",
             tier2="Lay 2 real ribbons side by side.",
             watch="Circling no. Response: “Put them side by side. Do the ends match? The same.”",
@@ -143,65 +145,155 @@ attach(L,
     ],
     ido=[
         _gd(intro="In this problem we find the long object.", steps=["Run a finger along the ruler.", "Run a finger along the feather.", "Say: “The ruler is long.”"],
-            tools=[{"k": "unitmeasure", "label": "Long and short"}],
+            tools=[_LEN(("ruler", 12, "yellow"), ("feather", 2, "blue"))],
             point="Length is from end to end. The ruler goes a long way from end to end.", say="“Which object is long? How do you know?”", student="“The ruler is long.”",
             ell="Hands far apart: “long”.", tier2="Hold a real ruler and a feather.",
             watch="Saying the feather because it is big. Response: “Run your finger along, end to end. Which is long?”"),
         _gd(intro="In this problem we find the long object.", steps=["Run a finger along the clip: short.", "Run a finger along the stick: long.", "Say: “The stick is long.”"],
-            tools=[{"k": "unitmeasure", "label": "Long and short"}],
+            tools=[_LEN(("clip", 2, "blue"), ("stick", 11, "brown"))],
             point="Long: a lot from end to end. The stick goes further than the clip.", say="“Which is long? How do you know?”", student="“The stick is long.”",
             ell="Frame: “The ___ is long.”", tier2="Use a real clip and stick.",
             watch="Pointing at the clip. Response: “Finger along each one. Which takes longer to go end to end?”"),
     ],
     wedo=[
         _gd(intro="In this problem we find the short object.", steps=["Look at the stick and the ribbon.", "Find the short one.", "Say: “The ribbon is short.”"],
-            tools=[{"k": "unitmeasure", "label": "Long and short"}],
+            tools=[_LEN(("stick", 10, "brown"), ("ribbon", 4, "red"))],
             point="Short: a little from end to end. The ribbon is short; the stick is long.", say="“Which object is short? How do you know?”", student="“The ribbon is short. The stick is long.”",
             ell="Hands close together: “short”.", tier2="Hold the real objects.",
             watch="Calling the stick short because it is thin. Response: “Thin is not short. Length is from end to end.”"),
         _gd(intro="In this problem we find the short object.", steps=["Look at the clip and the pencil.", "Find the short one.", "Say: “The clip is short.”"],
-            tools=[{"k": "unitmeasure", "label": "Long and short"}],
+            tools=[_LEN(("clip", 2, "blue"), ("pencil", 9, "yellow"))],
             point="The clip is short: a little from end to end. The pencil goes further, so it is long.", say="“Which is short? How do you know?”", student="“The clip is short. The pencil is long.”",
             ell="Frame: “The ___ is short.”", tier2="Forced choice: “Long or short?”",
             watch="Mixing up the words. Response: hands far apart, “long”; close, “short”. “Show me the clip with your hands.”"),
         _gd(intro="In this problem we sort the straw.", steps=["Hold the straw.", "Long or short?", "Put it in the long box."],
-            tools=[{"k": "unitmeasure", "label": "Long and short"}],
+            tools=[_LEN(("straw", 8, "green"), ("spoon", 6, "blue"))],
             point="Sort by length: the straw goes a long way end to end, so it goes in long.", say="“Where does it go? Why?”", student="“The straw is long.”",
             ell="Frame: “It goes in long.”", tier2="Compare the straw with the spoon in the long hoop.",
             watch="Putting it in short. Response: “Finger along it. Is it a lot or a little end to end?”"),
         _gd(intro="In this problem we sort the key.", steps=["Hold the key.", "Long or short?", "Put it in the short box."],
-            tools=[{"k": "unitmeasure", "label": "Long and short"}],
+            tools=[_LEN(("key", 3, "yellow"), ("spoon", 6, "blue"), ("straw", 6, "green"))],
             point="The key is a little from end to end, so it goes in the short box.", say="“Long or short? How do you know?”", student="“The key is short.”",
             ell="Frame: “It goes in short.”", tier2="Sort real classroom objects next.",
             watch="Not sure. Response: “Show it with your hands. Hands close or far? Short.”"),
     ],
     youdo=[
         _gd(intro="In this problem we find the long one.", steps=["Look at both.", "Find the long one.", "Circle it."],
-            tools=[{"k": "unitmeasure", "label": "Long and short"}],
+            tools=[_LEN(("worm", 3, "pink"), ("snake", 10, "green"))],
             point="The snake is long: it goes a long way from end to end.", ell="Frame: “The snake is long.”", tier2="Run a finger along each one.",
             tell="“From end to end.”",
             watch="Circling the worm. Response: “Run your finger along each. Which is long from end to end?”"),
         _gd(intro="In this problem we find the short one.", steps=["Look at the pencil and the crayon.", "Find the short one.", "Circle it."],
-            tools=[{"k": "unitmeasure", "label": "Long and short"}],
+            tools=[_LEN(("pencil", 9, "yellow"), ("crayon", 3, "red"))],
             point="The crayon is short: a little from end to end.", ell="Frame: “The crayon is short.”", tier2="Hold a real pencil and crayon.",
             tell="“Short: a little from end to end.”",
             watch="Circling the pencil. Response: “Finger along each. Which one stops soon?”"),
         _gd(intro="In this problem we sort with lines.", steps=["Look at the train: long.", "Draw a line to long.", "Look at the key: short. Draw a line to short."],
-            tools=[{"k": "unitmeasure", "label": "Long and short"}],
+            tools=[_LEN(("train", 8, "red"), ("key", 2, "yellow"))],
             point="★★ Sort by length: the train is a lot end to end; the key is a little.", ell="Frame: “The train is long. The key is short.”", tier2="Sort real objects into 2 hoops first.",
             tell="“One line for each object.”",
             watch="Both lines to one box. Response: “Is the key long? Finger along it.”"),
         _gd(intro="In this problem we draw a long worm and a short worm.", steps=["Draw a long worm.", "Draw a short worm.", "Say which is long."],
-            tools=[{"k": "unitmeasure", "label": "Long and short"}],
+            tools=[_LEN(("long worm", 9, "pink"), ("short worm", 2, "pink"))],
             point="★★★ A long worm goes far from end to end; a short worm stops soon.", ell="Frame: “This worm is long. This worm is short.”", tier2="Roll dough worms first.",
             tell="“Long goes far, end to end. Short stops soon.”",
             watch="Two worms the same. Response: “Make one long and one short. Which goes further?”", reveals="Shows long and short by making them. Skip if overloaded."),
     ],
     exit=[
         _gd(intro="In this problem we point to the long one and the short one.", steps=["Point to the long one.", "Say: “The scarf is long.”", "Point to the short one.", "Say: “The clip is short.”"],
-            tools=[{"k": "unitmeasure", "label": "Long and short"}],
+            tools=[_LEN(("scarf", 12, "red"), ("clip", 2, "blue"))],
             point="Use long and short and say how you know, from end to end.", reveals="Says both stems; stretches a dough worm long. Note who says big or small.",
             ell="Frame: “The ___ is long. The ___ is short.”", tier2="Allow pointing only.",
             watch="Saying big and small. Note it; do not correct during the exit ticket."),
     ],
 )
+
+# ---- qw7 b15 (26 Nov additions): pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _sup26(L, cards):
+    """cards: {section: [support or (tools, support), ...]}; puts tools first in a note that has none and adds the
+    support card at the end of each problem's note."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, c in zip(L[sec], lst):
+            tools, sup = c if isinstance(c, tuple) else (None, c)
+            g = str(p.get("guide", ""))
+            head = _gd26(tools=tools) if tools and "gtools" not in g else ""
+            p["guide"] = head + g + _gd26(support=sup)
+
+
+def _ls(a, b, word, real):
+    """support card: 2 objects, ends lined up; a = the answer (long or short), b = the other one."""
+    return _S([f"Lay a real {real[0]} and a real {real[1]} side by side.", "Line up the ends on one side.", f"Look at the other end: the {a} {'goes further' if word == 'long' else 'stops first'}."],
+              ["Draw a line at the lined-up ends.", "Run a finger from end to end on each one.", f"Point to the one that {'goes further' if word == 'long' else 'stops first'}: {word}."],
+              f"“Ends together. The {a} {'goes further, so it is long' if word == 'long' else 'stops first, so it is short'}.”", None)
+
+
+def _sup(card, tools):
+    card["tools"] = tools
+    return card
+
+
+_sup26(L, {
+    "prereq": [
+        _S(["Hold a real pencil.", "Touch the point: one end.", "Touch the eraser: the other end."], ["Put a finger on one end of the pencil.", "Slide to where it stops: the other end.", "Circle both ends."],
+           "“Length goes from one end to the other end.”", [_LEN(("pencil", 10, "yellow"))]),
+        _S(["Lay 2 real ribbons side by side, ends together.", "Look at the other end: they stop at the same place."], ["Draw a line at both ends of the ribbons.", "The lines match: the same."],
+           "“The ends match, so the ribbons are the same.”", [_LEN(("ribbon", 4, "red"), ("ribbon", 4, "red"))]),
+    ],
+    "ido": [
+        _sup(_ls("ruler", "feather", "long", ("ruler", "feather")), [_LEN(("ruler", 12, "yellow"), ("feather", 2, "blue"))]),
+        _sup(_ls("stick", "clip", "long", ("stick", "paper clip")), [_LEN(("clip", 2, "blue"), ("stick", 11, "brown"))]),
+    ],
+    "wedo": [
+        _sup(_ls("ribbon", "stick", "short", ("stick", "ribbon")), [_LEN(("stick", 10, "brown"), ("ribbon", 4, "red"))]),
+        _sup(_ls("clip", "pencil", "short", ("paper clip", "pencil")), [_LEN(("clip", 2, "blue"), ("pencil", 9, "yellow"))]),
+        _S(["Put the spoon in the long hoop.", "Hold the straw next to the spoon, ends together.", "The straw is long too: it goes in the long hoop."], ["Draw a line at the lined-up ends.", "Point to where the straw stops."],
+           "“The straw is long, like the spoon, so it goes in the long box.”", [_LEN(("straw", 8, "green"), ("spoon", 6, "blue"))]),
+        _S(["Hold the key next to the spoon, ends together.", "The key stops first: short.", "Put it in the short hoop."], ["Draw a line at the lined-up ends.", "Point to where the key stops: very soon."],
+           "“The key stops first, so it goes in the short box.”", [_LEN(("key", 3, "yellow"), ("spoon", 6, "blue"), ("straw", 6, "green"))]),
+    ],
+    "youdo": [
+        _sup(_ls("snake", "worm", "long", ("long ribbon (the snake)", "short ribbon (the worm)")), [_LEN(("worm", 3, "pink"), ("snake", 10, "green"))]),
+        _sup(_ls("crayon", "pencil", "short", ("pencil", "crayon")), [_LEN(("pencil", 9, "yellow"), ("crayon", 3, "red"))]),
+        _S(["Hold a long toy train and a key.", "Put the train in the long hoop and the key in the short hoop."], ["Run a finger from end to end on each one.", "Draw a line from the train to long, from the key to short."],
+           "“The train goes a long way from end to end. The key is short.”", [_LEN(("train", 8, "red"), ("key", 2, "yellow"))]),
+        _S(["Roll a long dough worm and a short dough worm.", "Lay them side by side, ends together."], ["Draw a dot for the start of each worm.", "Draw one worm far, one worm only a little."],
+           "“Long goes a long way from end to end. Short goes only a little.”", [_LEN(("long worm", 9, "pink"), ("short worm", 2, "pink"))]),
+    ],
+    "exit": [
+        _S(["Lay a real scarf and a paper clip side by side, ends together.", "The scarf goes further: long. The clip stops first: short."], ["Run a finger from end to end on each one.", "Point to the long one, then the short one."],
+           "“The scarf is long. The clip is short.”", [_LEN(("scarf", 12, "red"), ("clip", 2, "blue"))]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 7."],
+          point="The last number we say tells how many: 7.", ell="Frame: “There are 7 dots.”", tier2="Put a counter on each dot as you count.",
+          watch="Counting the middle dot twice. Response: “Touch each dot once.”", tools=[{"k": "dotcards", "n": 7, "layout": "scatter"}],
+          support=_S(["Put a counter on each of the 7 dots.", "Move each one onto a ten frame as you count."], ["Draw the 7 dots.", "Tick each dot as you count."],
+                     "“The last number tells how many: 7.”", [{"k": "dotcards", "n": 7}, {"k": "tenframe", "count": 7}])),
+    _gd26(intro="In this box we find the pair of shoes.", steps=["Look at the 2 shoes in each box.", "Find 2 shoes that match.", "Circle the 2 red shoes."],
+          point="A pair is 2 things that match: 2 red shoes.", ell="Frame: “This is a pair. They match.”", tier2="Match real shoes or socks in pairs.",
+          watch="Circling the red and blue shoes. Response: “Do they match? Same color?”", tools=[{"k": "objects", "items": [{"kind": "sock", "n": 1, "color": "red"}, {"kind": "sock", "n": 1, "color": "blue"}, {"kind": "sock", "n": 2, "color": "red"}]}],
+          support=_S(["Put out a red and a blue shoe, and 2 red shoes.", "Hold each 2 together: do they match?"], ["Point to each shoe in a box.", "Same color? Circle that box."],
+                     "“2 that match make a pair.”", [{"k": "objects", "items": [{"kind": "sock", "n": 1, "color": "red"}, {"kind": "sock", "n": 1, "color": "blue"}, {"kind": "sock", "n": 2, "color": "red"}]}])),
+    _gd26(intro="In this box we count the pencils and circle the number.", steps=["Touch each pencil.", "Say one number for each pencil.", "The last number is 7. Circle 7."],
+          point="Touch each pencil once. The last number tells how many: 7.", ell="Frame: “There are 7 pencils.”", tier2="Count real pencils out of a pot.",
+          watch="Counting a pencil twice and circling 8. Response: “Touch each pencil once.”", tools=[{"k": "counters", "n": 7, "color": "yellow"}, {"k": "numcards", "from": 6, "to": 8}],
+          support=_S(["Take 7 pencils out of a pot, one at a time.", "Count each one as it comes out."], ["Tick each pencil as you count.", "Find the card 7."],
+                     "“The last number tells how many: 7.”", [{"k": "tenframe", "count": 7}, {"k": "numcards", "from": 6, "to": 8}])),
+    _gd26(intro="In this box we find the cat next to the box.", steps=["Look at the cat in each picture.", "Find the cat at the side of the box.", "Circle it."],
+          point="Next to means at the side. In means inside.", ell="Frame: “The cat is next to the box.” Stand next to a friend.", tier2="Put a toy in, then next to, a real box.",
+          watch="Circling the cat in the box. Response: “Is the cat inside or at the side?”", tools=[{"k": "position", "obj": "teddy", "hide": True}],
+          support=_S(["Put a toy cat in a box.", "Move it to the side of the box: next to."], ["Point to the side of the box in each picture.", "Is the cat there? Circle it."],
+                     "“The cat is at the side of the box, so it is next to.”", [{"k": "position", "obj": "teddy"}])),
+]
