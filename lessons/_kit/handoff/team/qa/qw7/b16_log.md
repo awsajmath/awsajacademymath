@@ -18,3 +18,13 @@
 - answers rechecked (9, 4 apples left, orange sock, purple ribbon; cube (middle), square; cube, cuboid; cylinder, square, circle, tin-circle / box-rectangle; You Do square, circle, pyramid, rectangle; exit circle): no errors; problem tools already pre-loaded
 - practice level checked: warm-up count 9, 7 take away 3, pairs, shorter (PK): no change
 - audit 0 missing, check_layout 0 FAIL
+
+## PK_Find_4_and_5
+- full review: sheet, Extra Practice and all 17 slides looked at; every answer rechecked against the pictures (warm 3 dots, big ball right, circle right, 2 cars; check stones 1 to 5, 3 apples; I Do 4 chicks, 5 strawberries = 5 dots; We Do dice to 5 / pot (4 pencils) to 4, cars + frogs 4 / birds + bees 5, 5 pencils, red L = 4 cubes; You Do 5 ducks, color 4 of 5 balls, bottom box 5 stars, 4 dots; exit 5 cookies); no CCSS test types listed for this id; no fractions / decimals / money
+- [fraction-slash] guide "There are 4 / 5 ___", "Where can you see 4 / 5?" and the stems line were rendered as the stacked fraction 4/5 on the title and Learn slides -> "4 or 5"
+- [wording-sped-ell] You Do 1 to 4 "How to do it" were single "1. ... 2. ..." strings (the player split "Say 1, 2, 3, 4, 5. 3." and lost text) -> Python lists
+- [teacher-notes] no problem had an Introduce line or tools; check, I Do, We Do and exit had no How to do it steps -> intro + pre-loaded tools on all 13, steps on the 9 non-You Do problems
+- [tools] tools pre-loaded per problem (numbertrack 1 to 5, 3 apples + tenframe 3, counters / fingers 4, scatter dot card 5 + dice 5, dice 5 + numcards 4 to 5, sorting picture counters 4 and 5, tenframe 5, cube towers 4 and 5, counters 5, counters 4, dot cards 4 / 5, dice 4, tenframe 5)
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (warm: dice 3, big / small ball, shapes2d triangle/square/circle, 2 cars + apple)
+- practice level checked: warm-up count 3, big, circle, match (PK): no change
+- audit 0 missing, check_layout 0 FAIL
