@@ -571,14 +571,15 @@
     if (!p || !p.isConnected || p.dataset.docked === '1') return;
     const A = panelArea(), body = p.querySelector('.pb2');
     p.style.maxWidth = (A.r - A.l) + 'px'; p.style.maxHeight = (A.b - A.t) + 'px';
-    if (body) { const hh = (p.querySelector('.ph') || {}).offsetHeight || 36; body.style.maxHeight = Math.max(60, A.b - A.t - hh - 4) + 'px'; }
+    // (the body is CSS-zoomed, which scales its own max-height too: divide by the zoom so the limit is in screen pixels)
+    if (body) { const hh = (p.querySelector('.ph') || {}).offsetHeight || 36, zz = parseFloat(body.style.zoom) || 1; body.style.maxHeight = (Math.max(60, A.b - A.t - hh - 4) / zz) + 'px'; }
     const r = p.getBoundingClientRect();
     let x = p.offsetLeft, y = p.offsetTop;
     if (r.right > A.r) x -= r.right - A.r; if (x < A.l) x = A.l;
     if (r.bottom > A.b) y -= r.bottom - A.b; if (y < A.t) y = A.t;
     p.style.left = Math.round(x) + 'px'; p.style.top = Math.round(y) + 'px';
   }
-  window.addEventListener('resize', () => document.querySelectorAll('body > .panel').forEach(p => p._fit ? p._fit() : keepIn(p)));
+  window.addEventListener('resize', () => document.querySelectorAll('body > .panel').forEach(p => p._fit ? p._fit(true) : keepIn(p)));
   function panel(id, title, bodyFn, x, y) {
     let p = $(id);
     if (p) { p.remove(); return; }
@@ -590,14 +591,20 @@
     const body = p.querySelector('.pb2');
     bodyFn(body);
     let z = PANEL_ZOOM[id] || 1;
-    const setZ = v => { z = Math.max(0.3, Math.min(3, v)); body.style.zoom = z; PANEL_ZOOM[id] = z; };
+    const setZ = v => { z = Math.max(0.3, Math.min(3, v)); body.style.zoom = z; PANEL_ZOOM[id] = z; if (p.isConnected) keepIn(p); };
     // the tool's content always fits the window's width (Tim 27 Nov: the number line 0 to 1,000 was cut off, with a
     // scroll bar inside the window): when the window is as wide as the screen allows, the content is scaled down to fit
     const fitW = () => {
       if (p.dataset.docked === '1' || body.style.display === 'none') return;
       for (let k = 0; k < 4; k++) { const sw = body.scrollWidth, cw = body.clientWidth; if (!cw || sw <= cw + 1) break; setZ(z * cw / sw * 0.995); }
     };
-    p._fit = () => { keepIn(p); fitW(); keepIn(p); };
+    // ...and on open (and when the screen changes size) its height too, so every control is in view without scrolling
+    // inside the window (Tim 27 Nov: the decimal grid's tenths/hundredths switch was below the fold)
+    const fitH = () => {
+      if (p.dataset.docked === '1' || body.style.display === 'none') return;
+      for (let k = 0; k < 4; k++) { const sh = body.scrollHeight, ch = body.clientHeight; if (!ch || sh <= ch + 1) break; setZ(z * ch / sh * 0.995); }
+    };
+    p._fit = all => { keepIn(p); fitW(); if (all) { keepIn(p); fitH(); } keepIn(p); };
     setZ(z);
     p.querySelector('.zm').onclick = () => { setZ(z / 1.2); p._fit(); };
     p.querySelector('.zp').onclick = () => { setZ(z * 1.2); p._fit(); };
@@ -644,9 +651,9 @@
     const endMove = e => { if (mv !== e.pointerId) return; mv = null; p.classList.remove('moving'); keepIn(p); };
     p.addEventListener('pointerup', endMove); p.addEventListener('pointercancel', endMove);
     if (window.ResizeObserver) new ResizeObserver(() => { if (mv == null && !pr) keepIn(p); }).observe(p);
-    p._fit();
+    p._fit(true);
     // pictures and fonts inside the tool can change its size after it opens: fit again once they are in
-    setTimeout(() => p.isConnected && p._fit(), 60);
+    setTimeout(() => p.isConnected && p._fit(true), 60);
   }
   const PANEL_ZOOM = {};
   /* ---------- tools opened already set up with a problem's numbers ----------
@@ -1088,7 +1095,8 @@
     followT = setTimeout(() => { const b = $('sheet').getBoundingClientRect();
       // keep the picked problem while any of it is still in view (an arrow key scrolls to it); re-pick only once it has left
       const f = document.querySelector('.sfocus'), fr = f && f.getBoundingClientRect();
-      if (fr && fr.bottom > b.top + 8 && fr.top < b.bottom - 8) return;
+      if (fr && fr.bottom > b.top + 8 && fr.top < b.bottom - 8) { followHold = 0; return; }
+      if (performance.now() < followHold) return;
       focusSheet(sheetSpotAt(b.top + b.height * 0.4)); }, 120); });
   $('sheet').addEventListener('click', e => { if (tool === 'point') focusSheet(sheetSpotAt(e.clientY, e.clientX)); });
   async function loadSheet() {
@@ -1197,7 +1205,10 @@
     if (!sheetW) noteSheetAnchor();
     sheetW = box.clientWidth;
   }
-  let sheetAnchor = null, anchorHold = 0;      // where the picked problem's frame sits in the sheet view (px from its top), kept as it scrolls
+  let sheetAnchor = null, anchorHold = 0, followHold = 0;
+  // scroll the picked problem into view; while that smooth scroll runs (it can pause on a busy computer) the sheet does
+  // not re-pick the problem under the middle of the view
+  function scrollToFocus(f) { followHold = performance.now() + 2500; f.scrollIntoView({ block: 'center', behavior: 'smooth' }); }      // where the picked problem's frame sits in the sheet view (px from its top), kept as it scrolls
   function noteSheetAnchor() { const f = document.querySelector('.sfocus'), box = $('sheet'); sheetAnchor = f && box && box.clientWidth ? f.getBoundingClientRect().top - box.getBoundingClientRect().top : null; }
   window.addEventListener('resize', fitHtmlPages);
   window.addEventListener('beforeprint', () => document.querySelectorAll('.hframe').forEach(f => f.style.transform = 'none'));
@@ -1251,7 +1262,7 @@
     let at = sheetQ ? order.findIndex(k => SMAP[k] === sheetQ) : -1;
     at = at === -1 ? (d > 0 ? 0 : order.length - 1) : Math.max(0, Math.min(order.length - 1, at + d));
     const m = SMAP[order[at]]; focusSheet(m);
-    const f = document.querySelector('.sfocus'); if (f) f.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    const f = document.querySelector('.sfocus'); if (f) scrollToFocus(f);
   }
   function focusSheet(m) {
     if (!m || (sheetQ && sheetQ.q === m.q && sheetQ.p === m.p && sheetQ.l === m.l)) return;
@@ -1575,6 +1586,6 @@
   window.AwsajPlayer.nav = { mode: () => mode, cur: () => cur, sheetQ: () => sheetQ, toast, fit,
     go: (i, n) => { if (mode === 'sheet') setMode('slides'); show(i); if (n != null && n >= 0) setPick(n); },
     sheet: m => { if (mode !== 'sheet') setMode('sheet'); else loadSheet();
-      const done = () => { if (!m) return; sheetQ = null; focusSheet(m); const f = document.querySelector('.sfocus'); if (f) f.scrollIntoView({ block: 'center', behavior: 'smooth' }); };
+      const done = () => { if (!m) return; sheetQ = null; focusSheet(m); const f = document.querySelector('.sfocus'); if (f) scrollToFocus(f); };
       let t = 0; const wait = () => sheetPages.length > (m ? m.p : 0) ? done() : (++t < 150 && setTimeout(wait, 100)); wait(); } };
 })();

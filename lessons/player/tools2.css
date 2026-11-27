@@ -93,3 +93,8 @@
 .tk-scard.sel{outline:4px dashed #2f6fbd;outline-offset:2px}
 .tk-scard.ok{background:#c8ecd2;border-color:#1E7B34}
 .tk-scard.no{background:#f8d0cc;border-color:#c0392b}
+/* a segmented switch at the top of a tool (decimal grid: Tenths / Hundredths / Thousandths) */
+.tk-seg{display:flex;justify-content:center;margin:2px auto 8px;border:2px solid #1F5FA8;border-radius:10px;overflow:hidden;width:max-content;max-width:100%}
+.tk-seg button{font:700 17px Andika,sans-serif;padding:7px 16px;border:0;border-left:2px solid #1F5FA8;background:#fff;color:#1F5FA8;cursor:pointer}
+.tk-seg button:first-child{border-left:0}
+.tk-seg button.on{background:#1F5FA8;color:#fff}
