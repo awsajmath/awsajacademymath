@@ -574,7 +574,7 @@
     let p = $(id);
     if (p) { p.remove(); return; }
     p = document.createElement('div'); p.className = 'panel'; p.id = id;
-    p.style.left = ((x || 80) + 30 * (pz % 5)) + 'px'; p.style.top = ((y || 70) + 30 * (pz % 5)) + 'px'; p.style.zIndex = 40 + (++pz);
+    p.style.left = ((x || 80) + 30 * (pz % 5)) + 'px'; p.style.top = ((y || 70) + 30 * (pz % 5)) + 'px'; p.style.zIndex = 45 + (++pz);
     p.innerHTML = `<div class="ph"><span class="pt">${title}</span><span class="pbtns"><button class="pfb" title="Feedback on this tool and problem">💬</button><button class="zm" title="Smaller">A−</button><button class="zp" title="Bigger">A+</button><button class="sm" title="Fold">▾</button><button class="x" title="Close">✕</button></span></div><div class="pb2"></div><b class="rz" title="Drag to make the tool bigger or smaller">⇲</b>`;
     if (toolCtx) { p.dataset.tool = toolCtx.k; p._tool = toolCtx; }
     document.body.appendChild(p);
@@ -602,7 +602,7 @@
       if (!onBar && e.target !== p && e.target !== body) return;      // inside the tool: the tool's own clicks and drags
       if (p.dataset.docked === '1' && window.AwsajDock) { window.AwsajDock.undock(p, e); }
       e.preventDefault(); p.setPointerCapture(e.pointerId); mv = e.pointerId;
-      sx = e.clientX; sy = e.clientY; ox = p.offsetLeft; oy = p.offsetTop; p.style.zIndex = 40 + (++pz); p.classList.add('moving');
+      sx = e.clientX; sy = e.clientY; ox = p.offsetLeft; oy = p.offsetTop; p.style.zIndex = 45 + (++pz); p.classList.add('moving');
     };
     p.addEventListener('pointerdown', startMove);
     p.addEventListener('pointermove', e => {

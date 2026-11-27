@@ -282,7 +282,7 @@ body.popopen #pkBig{background:#FFC400;color:#111}
 @media (max-width:1440px){#bar #xpBtn .xl{display:none}#bar{gap:3px}#bar .sep{margin:0 1px}}
 
 /* ===== tool windows (pl1): move by the title bar or frame, resize only from the ⇲ corner, always on screen ===== */
-.panel{display:flex;flex-direction:column;touch-action:none}
+.panel{display:flex;flex-direction:column;touch-action:none;width:max-content}
 .panel .ph{flex:none;gap:8px;min-width:0}
 .panel .ph .pt{flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .panel .ph .pbtns{flex:none;display:flex;align-items:center;white-space:nowrap}
@@ -349,3 +349,5 @@ body.inking #wrap{touch-action:none}
 /* laptop / Chromebook width: the pen colors and sizes live in the big pen palette (it opens with the pen), so the toolbar
    keeps 💬 Feedback and ⚙ Settings on screen */
 @media (max-width:1500px){#bar .sw,#bar .sizes{display:none}}
+body.gpos-bottom #guide{top:auto!important;bottom:70px!important}
+body.gpos-top #guide .gthis,body.gpos-bottom #guide .gthis{border:0;padding:0;background:none}
