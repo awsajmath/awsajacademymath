@@ -363,3 +363,88 @@ L["warm4_guides"] = [
                      say="“5 tens and 3 tens is 8 tens.”", tools=[{"k": "bundles", "tens": 5, "ones": 0}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[50, 60, "+10"], [60, 70, "+10"], [70, 80, "+10"]]}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 9, "count2": 6}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[9, 10, "+1"], [10, 15, "+5"]]}, {"k": "partwhole", "whole": "?", "parts": [9, 6], "answer": 15}],
+        [{"k": "hundred", "multiples": 5, "window": [1, 30], "hide": [20]}, {"k": "fingers"}, {"k": "numberline", "from": 0, "to": 30, "step": 5, "labels": "all", "jumps": [[10, 15, "+5"], [15, 20, "+5"]], "marks": [{"at": 20, "show": "?"}]}],
+        [{"k": "bundles", "tens": 4, "ones": 7}, {"k": "pvchart", "cols": ["T", "O"], "digits": 47}, {"k": "base10", "a": 47, "op": "show", "cols": ["T", "O"]}],
+        [{"k": "bundles", "tens": 5, "ones": 0}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[50, 60, "+10"], [60, 70, "+10"], [70, 80, "+10"]]}, {"k": "base10", "a": 50, "b": 30, "op": "+", "cols": ["T", "O"], "answer": 80}],
+    ],
+    "prereq": [
+        [{"k": "patternblocks", "set": "blocks", "pieces": ["square"], "outline": "rectangle"}, {"k": "shapes2d", "shapes": ["triangle", "rectangle", "square"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]], [[0, 0], [4, 0], [4, 2], [0, 2]], [[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides"]}],
+        [{"k": "patternblocks", "set": "blocks", "pieces": ["hexagon"]}, {"k": "shapes2d", "shapes": ["hexagon"]}, {"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], "show": ["sides"]}],
+        [{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"]}, {"k": "shapes3d", "shapes": ["sphere", "cube", "cone"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["sphere", "cube", "cone"], "objects": ["ball", "dice", "party hat"]}],
+    ],
+    "ido": [
+        [{"k": "shapes2d", "shapes": ["semicircle", "semicircle", "circle"]}, {"k": "shapehunt", "mode": "2d", "shapes": ["semicircle", "semicircle", "circle"]}],
+        [{"k": "shapes3d", "shapes": ["cube"]}, {"k": "counters", "n": 4, "rows": 3}, {"k": "cube", "n": 4}],
+        [{"k": "patternblocks", "set": "blocks", "pieces": ["square", "square", "square", "square"], "outline": "square"}, {"k": "shapes2d", "shapes": ["square", "rectangle"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]], [[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides"]}],
+    ],
+    "wedo": [
+        [{"k": "patternblocks", "set": "blocks", "pieces": ["trapezoid", "trapezoid"], "outline": "hexagon"}, {"k": "shapes2d", "shapes": ["trapezoid", "hexagon"]}, {"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 2], [0, 2]], [[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], "show": ["sides"]}],
+        [{"k": "patternblocks", "set": "blocks", "pieces": ["triangle", "triangle", "blue rhombus", "blue rhombus"], "outline": "hexagon"}, {"k": "shapes2d", "shapes": ["hexagon", "rhombus"]}, {"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]], [[2, 0], [4, 2], [2, 4], [0, 2]]], "show": ["sides"]}],
+        [{"k": "patternblocks", "set": "blocks", "pieces": ["triangle", "triangle", "triangle", "triangle", "blue rhombus"], "outline": "hexagon"}, {"k": "shapes2d", "shapes": ["hexagon", "equilateral triangle", "rhombus"]}, {"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]], [[2, 0], [4, 2], [2, 4], [0, 2]]], "show": ["sides"]}],
+        [{"k": "shapes3d", "shapes": ["cube"]}, {"k": "counters", "n": 5, "rows": 3}, {"k": "cube", "n": 5}],
+        [{"k": "patternblocks", "set": "blocks", "pieces": [], "outline": "rectangle"}, {"k": "shapes2d", "shapes": ["rectangle", "right triangle"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]], [[0, 0], [0, 3], [3, 3]]], "show": ["sides"]}],
+    ],
+    "youdo": [
+        [{"k": "patternblocks", "set": "blocks", "pieces": ["square", "square"], "outline": "rectangle"}, {"k": "shapes2d", "shapes": ["square", "rectangle"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]], [[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides"]}],
+        [{"k": "patternblocks", "pieces": ["square"]}, {"k": "shapes2d", "shapes": ["square", "right triangle"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]], [[0, 0], [0, 3], [3, 3]]], "show": ["sides"]}],
+        [{"k": "shapes3d", "shapes": ["cube"]}, {"k": "counters", "n": 5, "rows": 1}, {"k": "cube", "n": 5}],
+        [{"k": "shapes2d", "shapes": ["semicircle"]}, {"k": "shapehunt", "mode": "2d", "shapes": ["semicircle"]}],
+        [{"k": "shapes2d", "shapes": ["circle", "semicircle"]}, {"k": "shapehunt", "mode": "2d", "shapes": ["circle", "semicircle"]}],
+        [{"k": "shapes2d", "shapes": ["circle", "semicircle"]}, {"k": "shapehunt", "mode": "2d", "shapes": ["circle", "semicircle"]}],
+        [{"k": "patternblocks", "set": "blocks", "pieces": ["trapezoid", "triangle", "triangle", "triangle"], "outline": "hexagon"}, {"k": "shapes2d", "shapes": ["hexagon", "trapezoid"]}, {"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]], [[1, 0], [3, 0], [4, 2], [0, 2]]], "show": ["sides"]}],
+        [{"k": "patternblocks", "set": "blocks", "pieces": ["square", "square"], "outline": "rectangle"}, {"k": "shapes2d", "shapes": ["right triangle", "square", "rectangle"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [0, 3], [3, 3]], [[0, 0], [3, 0], [3, 3], [0, 3]], [[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides"]}],
+        [{"k": "patternblocks", "pieces": ["triangle"]}, {"k": "shapes2d", "shapes": ["right triangle", "triangle"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [0, 3], [3, 3]], [[0, 4], [4, 4], [2, 0]]], "show": ["sides"]}],
+    ],
+    "exit": [
+        [{"k": "patternblocks", "set": "blocks", "pieces": [], "outline": "square"}, {"k": "shapes2d", "shapes": ["right triangle", "square"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [0, 3], [3, 3]], [[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides"]}],
+        [{"k": "shapes3d", "shapes": ["cube"]}, {"k": "counters", "n": 4, "rows": 2}, {"k": "cube", "n": 4}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 9, "count2": 6}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[9, 10, "+1"], [10, 15, "+5"]]}),
+        ({"k": "fingers"}, {"k": "numberline", "from": 0, "to": 30, "step": 5, "labels": "all", "jumps": [[10, 15, "+5"], [15, 20, "+5"]], "marks": [{"at": 20, "show": "?"}]}),
+        ({"k": "base10", "a": 47, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 7}),
+        ({"k": "bundles", "tens": 5, "ones": 0}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[50, 60, "+10"], [60, 70, "+10"], [70, 80, "+10"]]}),
+    ],
+    "prereq": [
+        ({"k": "patternblocks", "set": "blocks", "pieces": ["square"], "outline": "rectangle"}, {"k": "shapes2d", "shapes": ["triangle", "rectangle", "square"]}),
+        ({"k": "patternblocks", "set": "blocks", "pieces": ["hexagon"]}, {"k": "shapes2d", "shapes": ["hexagon"]}),
+        ({"k": "shapes3d", "shapes": ["sphere", "cube", "cone"]}, {"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"]}),
+    ],
+    "ido": [
+        ({"k": "shapes2d", "shapes": ["semicircle", "semicircle", "circle"]}, {"k": "shapehunt", "mode": "2d", "shapes": ["semicircle", "semicircle", "circle"]}),
+        ({"k": "cube", "n": 4}, {"k": "dotcards", "n": 4, "layout": "scatter"}),
+        ({"k": "patternblocks", "set": "blocks", "pieces": ["square", "square", "square", "square"], "outline": "square"}, {"k": "shapes2d", "shapes": ["square", "rectangle"]}),
+    ],
+    "wedo": [
+        ({"k": "patternblocks", "set": "blocks", "pieces": ["trapezoid", "trapezoid"], "outline": "hexagon"}, {"k": "shapes2d", "shapes": ["trapezoid", "hexagon"]}),
+        ({"k": "patternblocks", "set": "blocks", "pieces": ["triangle", "triangle", "blue rhombus", "blue rhombus"], "outline": "hexagon"}, {"k": "shapes2d", "shapes": ["hexagon", "rhombus", "equilateral triangle"]}),
+        ({"k": "patternblocks", "set": "blocks", "pieces": ["triangle", "triangle", "triangle", "triangle", "blue rhombus"], "outline": "hexagon"}, {"k": "shapes2d", "shapes": ["hexagon", "rhombus"]}),
+        ({"k": "cube", "n": 5}, {"k": "dotcards", "n": 5, "layout": "scatter"}),
+        ({"k": "patternblocks", "set": "blocks", "pieces": [], "outline": "rectangle"}, {"k": "shapes2d", "shapes": ["rectangle", "right triangle"]}),
+    ],
+    "youdo": [
+        ({"k": "patternblocks", "set": "blocks", "pieces": ["square", "square"], "outline": "rectangle"}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]], [[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides"]}),
+        ({"k": "patternblocks", "pieces": ["square"]}, {"k": "shapes2d", "shapes": ["square", "right triangle"]}),
+        ({"k": "cube", "n": 5}, {"k": "dotcards", "n": 5, "layout": "scatter"}),
+        ({"k": "shapes2d", "shapes": ["semicircle", "circle"]}, {"k": "shapes2d", "shapes": ["semicircle"]}),
+        ({"k": "shapes2d", "shapes": ["circle", "semicircle"]}, {"k": "shapehunt", "mode": "2d", "shapes": ["circle", "semicircle"]}),
+        ({"k": "shapes2d", "shapes": ["circle", "semicircle"]}, {"k": "shapehunt", "mode": "2d", "shapes": ["circle", "semicircle"]}),
+        ({"k": "patternblocks", "set": "blocks", "pieces": ["trapezoid", "triangle", "triangle", "triangle"], "outline": "hexagon"}, {"k": "shapes2d", "shapes": ["hexagon", "trapezoid"]}),
+        ({"k": "patternblocks", "set": "blocks", "pieces": ["square", "square"], "outline": "rectangle"}, {"k": "shapes2d", "shapes": ["right triangle", "square", "rectangle"]}),
+        ({"k": "patternblocks", "pieces": ["triangle"]}, {"k": "shapes2d", "shapes": ["right triangle", "square", "triangle"]}),
+    ],
+    "exit": [
+        ({"k": "patternblocks", "set": "blocks", "pieces": [], "outline": "square"}, {"k": "shapes2d", "shapes": ["right triangle", "square"]}),
+        ({"k": "cube", "n": 4}, {"k": "dotcards", "n": 4, "layout": "scatter"}),
+    ],
+})

@@ -349,3 +349,86 @@ warm_guides(L, [
       S(["Give card shapes.", "Put a straw on each side. Count the straws."], ["Mark each side on the picture.", "Count the marks."], "“4 sides: the square.”",
         [SH2(["triangle", "square", "circle"], show=["sides"])])),
 ])
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 8, "frames": 2, "count2": 7}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[8, 10, "+2"], [10, 15, "+5"]]}, {"k": "partwhole", "whole": "?", "parts": [8, 7], "answer": 15}],
+        [{"k": "bundles", "tens": 3, "ones": 6}, {"k": "pvchart", "digits": 36, "cols": ["T", "O"]}, {"k": "base10", "a": 36, "op": "show", "cols": ["T", "O"]}],
+        [{"k": "bundles", "tens": 4, "ones": 7}, {"k": "hundred", "shade": [47, 57]}, {"k": "base10", "a": 47, "b": 10, "op": "+", "cols": ["T", "O"], "answer": 57}],
+        [{"k": "shapes2d", "shapes": ["triangle", "square", "circle"], "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]], [[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides"]}, {"k": "patternblocks", "pieces": ["triangle", "square"]}],
+    ],
+    "prereq": [
+        [{"k": "compare", "a": 26, "b": 28}, {"k": "numberline", "from": 20, "to": 30, "marks": [26, 28]}, {"k": "base10", "a": 26, "b": 28, "op": "show", "cols": ["T", "O"]}],
+        [{"k": "numberline", "from": 10, "to": 40, "step": 1, "labels": "ends", "jumps": [[14, 39, "+25"]]}, {"k": "bundles", "tens": 3, "ones": 9}, {"k": "column", "op": "+", "a": 14, "b": 25}],
+        [{"k": "compare", "a": 45, "b": 45}, {"k": "numberline", "from": 40, "to": 50, "marks": [45, 45]}, {"k": "bundles", "tens": 4, "ones": 5}],
+    ],
+    "ido": [
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "3 + 6", "value": 9}, {"label": "7 + 1", "value": 8}]}, {"k": "compare", "a": 9, "b": 8}, {"k": "numberline", "from": 0, "to": 20, "marks": [9, 8]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "14 + 7", "value": 21}, {"label": "14 + 9", "value": 23}]}, {"k": "compare", "a": 21, "b": 23}, {"k": "tenframe", "count": 10, "frames": 2, "count2": 4}],
+    ],
+    "wedo": [
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "5 + 4", "value": 9}, {"label": "6 + 3", "value": 9}]}, {"k": "compare", "a": 9, "b": 9}, {"k": "numberline", "from": 0, "to": 20, "marks": [9, 9]}],
+        [{"k": "compare", "a": 6, "b": 5}, {"k": "tenframe", "count": 9}, {"k": "numberline", "from": 0, "to": 20, "marks": [6, 5]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "45 − 11", "value": 34}, {"label": "45 − 24", "value": 21}]}, {"k": "compare", "a": 34, "b": 21}, {"k": "numberline", "from": 30, "to": 50, "step": 1, "labels": "ends", "jumps": [[45, 34, "−11"]]}],
+        [{"k": "equationbalance", "left": "14 − 5", "right": "14 + 5", "show": "cubes"}, {"k": "compare", "a": 9, "b": 19}, {"k": "tenframe", "count": 14, "frames": 2}],
+    ],
+    "youdo": [
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "4 + 3", "value": 7}, {"label": "4 + 5", "value": 9}]}, {"k": "compare", "a": 7, "b": 9}, {"k": "numberline", "from": 0, "to": 20, "marks": [7, 9]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "7 + 22", "value": 29}, {"label": "4 + 22", "value": 26}]}, {"k": "compare", "a": 29, "b": 26}, {"k": "numberline", "from": 20, "to": 30, "marks": [29, 26]}],
+        [{"k": "compare", "a": 34, "b": 34}, {"k": "numberline", "from": 30, "to": 40, "marks": [34, 34]}, {"k": "bundles", "tens": 3, "ones": 4}],
+        [{"k": "barmodel", "whole": 18, "parts": [12, 6]}, {"k": "compare", "a": 17, "b": 18}, {"k": "partwhole", "whole": 18, "parts": [12, 6]}],
+        [{"k": "compare", "a": 5, "b": 5}, {"k": "tenframe", "count": 10}, {"k": "numberline", "from": 0, "to": 20, "marks": [5, 5]}],
+        [{"k": "compare", "a": 15, "b": 14}, {"k": "numberline", "from": 10, "to": 20, "jumps": [[20, 15, "−5"], [20, 14, "−6"]]}, {"k": "cube", "towers": [15, 14]}],
+        [{"k": "compare", "a": 16, "b": 15}, {"k": "tenframe", "count": 10, "frames": 2, "count2": 5}, {"k": "partwhole", "whole": 15, "parts": [10, 5]}],
+        [{"k": "compare", "a": 13, "b": 13}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[20, 13, "−7"], [8, 13, "+5"]]}, {"k": "cube", "towers": [13, 13]}],
+        [{"k": "compare", "a": 50, "b": 26}, {"k": "numberline", "from": 20, "to": 60, "marks": [50, 26]}, {"k": "column", "op": "+", "a": 38, "b": 12}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Sam", "value": 82}, {"label": "Mo", "value": 81}]}, {"k": "compare", "a": 82, "b": 81}, {"k": "bundles", "tens": 6, "ones": 5}],
+    ],
+    "exit": [
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "13 + 5", "value": 18}, {"label": "13 + 9", "value": 22}]}, {"k": "compare", "a": 18, "b": 22}, {"k": "numberline", "from": 10, "to": 30, "marks": [18, 22]}],
+        [{"k": "compare", "a": 13, "b": 13}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[20, 13, "−7"], [8, 13, "+5"]]}, {"k": "cube", "towers": [13, 13]}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 8, "frames": 2, "count2": 7}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[8, 10, "+2"], [10, 15, "+5"]]}),
+        ({"k": "base10", "a": 36, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 3, "ones": 6}),
+        ({"k": "base10", "a": 47, "b": 10, "op": "+", "cols": ["T", "O"], "answer": 57}, {"k": "hundred", "shade": [47, 57]}),
+        ({"k": "shapes2d", "shapes": ["triangle", "square", "circle"], "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]], [[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides"]}),
+    ],
+    "prereq": [
+        ({"k": "base10", "a": 26, "b": 28, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 20, "to": 30, "marks": [26, 28]}),
+        ({"k": "base10", "a": 14, "b": 25, "op": "+", "cols": ["T", "O"], "answer": 39}, {"k": "bundles", "tens": 1, "ones": 4}),
+        ({"k": "base10", "a": 45, "b": 45, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 5}),
+    ],
+    "ido": [
+        ({"k": "cube", "towers": [9, 8]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "3 + 6", "value": 9}, {"label": "7 + 1", "value": 8}]}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "14 + 7", "value": 21}, {"label": "14 + 9", "value": 23}]}, {"k": "tenframe", "count": 10, "frames": 2, "count2": 4}),
+    ],
+    "wedo": [
+        ({"k": "cube", "towers": [9, 9]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "5 + 4", "value": 9}, {"label": "6 + 3", "value": 9}]}),
+        ({"k": "counters", "n": 18, "rows": 9}, {"k": "dotcards", "n": 9, "layout": "scatter"}),
+        ({"k": "base10", "a": 45, "b": 11, "op": "-", "cols": ["T", "O"], "answer": 34}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "45 − 11", "value": 34}, {"label": "45 − 24", "value": 21}]}),
+        ({"k": "tenframe", "count": 14, "frames": 2}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[14, 9, "−5"], [14, 19, "+5"]]}),
+    ],
+    "youdo": [
+        ({"k": "cube", "towers": [7, 9]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "4 + 3", "value": 7}, {"label": "4 + 5", "value": 9}]}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "7 + 22", "value": 29}, {"label": "4 + 22", "value": 26}]}, {"k": "compare", "a": 29, "b": 26}),
+        ({"k": "base10", "a": 34, "b": 34, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 3, "ones": 4}),
+        ({"k": "cube", "towers": [12, 6]}, {"k": "barmodel", "mode": "partwhole", "whole": 18, "parts": [12, 6]}),
+        ({"k": "counters", "n": 19, "rows": 10}, {"k": "dotcards", "n": 10, "layout": "scatter"}),
+        ({"k": "cube", "towers": [15, 14]}, {"k": "numberline", "from": 10, "to": 20, "jumps": [[20, 15, "−5"], [20, 14, "−6"]]}),
+        ({"k": "tenframe", "count": 10, "frames": 2, "count2": 5}, {"k": "compare", "a": 16, "b": 15}),
+        ({"k": "numberline", "from": 0, "to": 20, "jumps": [[20, 13, "−7"], [8, 13, "+5"]]}, {"k": "numberline", "from": 0, "to": 20, "marks": [13, 13]}),
+        ({"k": "base10", "a": 50, "b": 26, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 20, "to": 60, "marks": [50, 26]}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Sam", "value": 82}, {"label": "Mo", "value": 81}]}, {"k": "bundles", "tens": 6, "ones": 5}),
+    ],
+    "exit": [
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "13 + 5", "value": 18}, {"label": "13 + 9", "value": 22}]}, {"k": "compare", "a": 18, "b": 22}),
+        ({"k": "numberline", "from": 0, "to": 20, "jumps": [[20, 13, "−7"], [8, 13, "+5"]]}, {"k": "numberline", "from": 0, "to": 20, "marks": [13, 13]}),
+    ],
+})
