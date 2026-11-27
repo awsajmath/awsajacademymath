@@ -14,6 +14,7 @@
 - [omission] warm-up box 4 "10 + 6" (teen numbers = what today's skill builds on, also Check C) -> "Circle the triangle." (shape, last term); Rotate line and warm tier2 updated
 - [repeat] 15 + 4 appeared 3 times (You Do 5 choice, You Do 8, exit 1) -> You Do 5 = 13 + 6 (choices 9, 19, 20), exit 1 = "I know 6 + 3 = 9" with 16 + 3 frames; notes, tools and Guide exit line updated
 - [teacher-notes] exit 1 and exit 2 had no tools -> ten frames 16 and 3; part-whole 18 = 3 + ?
+- [teacher-notes] You Do steps were one "1. ... 2. ..." string (the player splits it wrongly) -> plain lists without numbers
 - [support] support cards on 19 problems + 4 warm4_guides; tools preloaded
 - [practice-level] warm-ups within 10 (dots 9, count on 12 to 15, 7 = 5 + ?); nothing too hard
 
@@ -22,6 +23,7 @@
 - [math] We Do 3 answer said "A is 200 and B is 260" (numbers not in the picture and not the drawn lengths) -> "No. Line them up first: then B goes further, so B is longer."
 - [repeat] exit 2 (pen 330 vs pencil, "longer") was the same item as I Do 1 -> crayon vs pencil, answer "shorter"; note, tool and Guide exit line updated
 - [other] tools: unitmeasure opened with default ribbons, compare (number mat) used for heights, bare "cube" -> unitmeasure length / height with each problem's items and lengths (cube trains with units); scale balance for the elephant / butterfly items; Check C had no tool -> bottle vs pencil heights
+- [teacher-notes] You Do steps were one "1. ... 2. ..." string (the player splits it wrongly) -> plain lists without numbers
 - [support] support cards on 19 problems + 4 warm4_guides; tools preloaded
 
 ## K_Count_from_20_to_50
@@ -29,6 +31,7 @@
 - [wording-sped-ell] You Do 6 "After 29: ___ ___" (2 boxes after one word, unclear) -> "After 39: ___" (40); steps, answer and tool updated
 - [wording-sped-ell] exit 2 was 2 questions in one prompt ("What comes before 44? What comes after 32?") -> "Write the number before 44 and the number after 32."
 - [teacher-notes] exit 1 and exit 2 had no tools -> number track 38 to 42 (40, 41 hidden); 21 to 50 grid with 43, 44, 32, 33 shaded
+- [teacher-notes] You Do steps were one "1. ... 2. ..." string (the player splits it wrongly) -> plain lists without numbers
 - [layout-pages] We Do 4, You Do 6, You Do 8 are slides only (Extra Practice full at 2 pages) -> not fixed: renderer choice within caps, check_layout 0 FAIL
 - [support] support cards on 19 problems + 4 warm4_guides; tools preloaded
 - [practice-level] none needed (warm-ups: count 9, taller tower, fewer 6 vs 4, number line 10 to 20)
