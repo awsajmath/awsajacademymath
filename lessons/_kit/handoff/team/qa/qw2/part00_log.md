@@ -46,3 +46,11 @@
 - [support] support cards on 18 problems + 4 warm4_guides; tools preloaded
 - practice level OK (5 + 5, 7 + _ = 10, 9 − 4). CCSS "is the same as 10 + ___", column, MC, T/F present. Answers recomputed: correct. slashcheck 0.
 - [layout-fill] page 5 has an empty top half above the exit ticket (renderer page break, WARN only) -> not fixed: renderer placement
+
+## G1_Add_equal_groups
+- [practice-level] warm4 box 3: "10 more than 45" (G1 place value skill) -> "1 more than 45" (= 46); Rotate line updated
+- [wording-sped-ell] check A/B, wedo "How many fingers?", "How many dirhams?", "True or false?", youdo Kim "How many ... could Kim have?", "Is 2 + 2 + 2 + 3 equal groups?" -> Count / Circle the answer / Find / Circle True or False / Circle Yes or No (sheet + slides)
+- [layout-fill] check C count-in-2s track tiny (48 x 40) -> 70 x 58; wedo towers of 5 tiny (s 20) -> s 32
+- [tools] exits had no tools -> equal groups 3 x 6, 3 x 5; circle-all now loads each grouping
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded
+- answers recomputed: correct. No CCSS gaps listed. slashcheck 0.

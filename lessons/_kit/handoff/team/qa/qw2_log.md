@@ -49,6 +49,14 @@
 - practice level OK (5 + 5, 7 + _ = 10, 9 − 4). CCSS "is the same as 10 + ___", column, MC, T/F present. Answers recomputed: correct. slashcheck 0.
 - [layout-fill] page 5 has an empty top half above the exit ticket (renderer page break, WARN only) -> not fixed: renderer placement
 
+## G1_Add_equal_groups
+- [practice-level] warm4 box 3: "10 more than 45" (G1 place value skill) -> "1 more than 45" (= 46); Rotate line updated
+- [wording-sped-ell] check A/B, wedo "How many fingers?", "How many dirhams?", "True or false?", youdo Kim "How many ... could Kim have?", "Is 2 + 2 + 2 + 3 equal groups?" -> Count / Circle the answer / Find / Circle True or False / Circle Yes or No (sheet + slides)
+- [layout-fill] check C count-in-2s track tiny (48 x 40) -> 70 x 58; wedo towers of 5 tiny (s 20) -> s 32
+- [tools] exits had no tools -> equal groups 3 x 6, 3 x 5; circle-all now loads each grouping
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded
+- answers recomputed: correct. No CCSS gaps listed. slashcheck 0.
+
 # qw2 part 01 log (G1, 27 Nov)
 
 ## G1_Compare_volume_and_capacity
@@ -125,6 +133,11 @@
 - [practice-level] warm4 box 4: 34 + 25 (2-digit + 2-digit) -> 30 + 20 = 50 (add tens); warm_domains and guide Warm-up text updated
 - [support] support cards on 20 problems + 4 warm4_guides (plain _gd strings with tools already set: card appended, in the final We Do order); tools preloaded (shapes3d per solid with vertices, counters = vertices, part-whole 12 = 6 + 6, number lines marking 0 5 6 8 / 4 6 8 10 / 1 4 6 8, compare 8/0, 0/1, 0/8, tenframe 7, bundles 52 and 5 tens)
 - answers recomputed (6, B, 3, 8, 3 + 3 = 6, 0 0, No 8, 1, B (0 8 5 6), Yes 8, 4, 8 and 0, B sphere, D C A B, more, fewer, No 12, A and C, 5, fewer): correct. slashcheck 0. audit 0, check_layout 0 FAIL (5+2, PASS).
+
+## G1_Describe_movement
+- [support] support cards on 19 problems + 4 warm4_guides; exit notes got tools; tools preloaded (gridmap with each problem's start, goal and facing, position, turns down, numbertrack 1 to 6, tenframe 9+6, fractionbars 2 and 4 shaded 3, pvchart 43)
+- practice level: warm4 9 + 6 and non-operation boxes (equal parts, 43, 3 quarters): no change. No CCSS gaps listed.
+- answers recomputed (left, 6, down, 3 right, dot 2 up, 3 up, dot 3 left, False, 3 right 2 up, right, 3, dot 2 left, dot 3 right, dot 2 right, 3 up 2 right, both, dot 1 up 3 right, dot 2 left 1 up, down): correct. slashcheck 0. audit 0, check_layout 0 FAIL (5+2).
 
 # qw2 part 02 log (G1, 27 Nov)
 

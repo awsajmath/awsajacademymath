@@ -213,3 +213,81 @@ attach(L, {
           "Read the question aloud.", "Read aloud.", "Circling up. Note it.", reveals="Forwards depends on the facing."),
     ],
 })
+
+# ---- 26 Nov: visual / concrete support card on every problem, warm-up guides, tools pre-loaded (def-only) ----
+from lessons import _gd  # noqa: E402
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, sups):
+    """rebuild each remembered note (defs._yb18.G) with its support card; give tools to notes that had none."""
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            kw = dict(p["guide"].kw)
+            kw["support"] = s
+            if not kw.get("tools"): kw["tools"] = s["tools"]
+            p["guide"] = gd(**kw)
+
+
+FLOOR = "Make the grid on the floor with tape or hoops."
+
+
+def MV(n, way, tool, face=None):
+    """support card: one move of n squares (way on the page; face = the arrow's way for forwards / backwards)."""
+    first = f"Stand on the start square facing {face}." if face else "Stand on the start square."
+    return S([FLOOR, first, f"Step {way}: say 1, 2 ... {n} as you land on each new square."],
+             ["Copy the grid.", f"Draw an arrow from square to square, {n} arrows going {way}.", "Number the arrows."],
+             f"“We count the squares we move into, not the start. {n} squares {way}.”", [tool])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Put a ball and a box on the table.", "Make an L with your left hand.", "Which one is on the L side?"], ["Draw the circle and the square.", "Write L under the left one."],
+          "“The circle is on the left of the square.”", [POS]),
+        S(["Put a cube in each square of a 6-square track.", "Count the cubes: 6."], ["Number the squares 1 to 6."], "“One number for each square: 6.”", [NT(1, 6), {"k": "counters", "n": 6, "rows": 6}]),
+        S(["Hold an arrow card.", "Turn it so the point is at the bottom.", "Point your hand the same way: down."], ["Draw the arrow.", "Circle the point."], "“The point shows the way: down.”",
+          [{"k": "turns", "start": "down"}]),
+    ],
+    "ido": [MV(3, "right", GM((0, 1), (3, 1))), MV(2, "up", GM((2, 3), face="up"), face="the front")],
+    "wedo": [MV(3, "up", GM((3, 3), (3, 0))), MV(3, "left", GM((4, 1), face="left"), face="the left wall"),
+             S(["Face the back wall.", "Step forwards: you go to the back.", "Forwards is the way you face."], ["Draw the counter facing down.", "Draw an arrow down: forwards."],
+               "“Forwards is the way it faces. Here it is down. False.”", [GM((1, 1), face="down", cols=3, rows=3), {"k": "turns", "start": "down"}]),
+             S([FLOOR, "Step right 3 squares.", "Then step up 2 squares."], ["Draw 3 arrows right, then 2 arrows up.", "Write 3 and 2."], "“Two moves make a route: 3 right, then 2 up.”",
+               [GM((0, 3), (3, 1))])],
+    "youdo": [MV(3, "right", GM((1, 2), (4, 2))), MV(3, "down", GM((2, 0), (2, 3))), MV(2, "left", GM((3, 1))), MV(3, "right", GM((0, 2), face="right"), face="the right wall"),
+              S(["Stand facing the left wall.", "Walk backwards 2 steps: you go right."], ["Draw the counter facing left.", "Draw 2 arrows to the right."],
+                "“Backwards is the other way from the arrow: 2 squares right.”", [GM((3, 2), face="left")]),
+              S([FLOOR, "Step up 3 squares.", "Then step right 2 squares."], ["Draw 3 arrows up, then 2 arrows right."], "“3 up, then 2 right.”", [GM((0, 3), (2, 0))]),
+              S(["Face the front wall.", "Step forwards 2: you also go up the room.", "Both words fit."], ["Draw the counter facing up.", "Label the 2 arrows: up and forwards."],
+                "“It faces up, so 2 forwards is also 2 up. Both are right.”", [GM((1, 3), (1, 1), face="up", cols=4, rows=4)]),
+              S([FLOOR, "Step up 1 square.", "Then step right 3 squares."], ["Draw 1 arrow up, then 3 arrows right.", "Put a dot at the end."], "“1 up, then 3 right.”", [GM((0, 3))])],
+    "exit": [S([FLOOR, "Step left 2 squares.", "Then step up 1 square."], ["Draw 2 arrows left, then 1 arrow up."], "“2 left, then 1 up.”", [GM((3, 2))]),
+             S(["Face the back wall.", "Step forwards 1."], ["Draw the counter facing down and 1 arrow down."], "“It faces down, so forwards is down.”", [GM((2, 1), face="down", cols=5, rows=3)])],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 9 and 6.", steps=["Start at 9.", "Make 10: 9 + 1.", "Add the 5 left: 15."],
+        point="9 needs 1 to make 10, so we split 6 into 1 and 5: 10 + 5 = 15.", ell="Frame: “9 + 6 = 15.”", tier2="Give 2 ten frames.",
+        watch="Writing 14. Response: “Make 10 first.”", tools=[{"k": "tenframe", "count": 9, "count2": 6}],
+        support=S(["Put 9 counters in a ten frame.", "Add 6: 1 fills it, 5 go in the next."], ["Draw 2 ten frames: 9 and 6 dots."], "“9 and 1 make 10. 10 and 5 make 15.”",
+                  [{"k": "tenframe", "count": 9, "count2": 6}])),
+    _gd(intro="In this box we find equal parts.", steps=["Look at the parts of A and B.", "Are they the same size?", "Circle B."],
+        point="Equal parts are the same size; B is split into 2 same-size parts.", ell="Frame: “B has 2 equal parts.”", tier2="Fold a paper strip in half.",
+        watch="Circling A. Response: “Are the parts the same size?”", tools=[{"k": "fractionbar", "den": 2, "shaded": 0}],
+        support=S(["Fold a strip in half.", "Lay one part on the other: the same."], ["Draw a bar in 2 equal parts."], "“Same size parts are equal.”", [{"k": "fractionbar", "den": 2, "shaded": 0}])),
+    _gd(intro="In this box we write 4 tens and 3 ones.", steps=["Count the rods: 10, 20, 30, 40.", "Count on the cubes: 41, 42, 43.", "Write 43."],
+        point="4 rods are 4 tens and 3 cubes are 3 ones, so the number is 43.", ell="Frame: “4 tens and 3 ones is 43.”", tier2="Give rods and cubes.",
+        watch="Writing 34. Response: “Tens digit first.”", tools=[{"k": "bundles", "tens": 4, "ones": 3}],
+        support=S(["Build 43 with 4 rods and 3 cubes.", "Count in tens, then on in ones."], ["Draw 4 sticks and 3 dots."], "“4 tens and 3 ones: 43.”",
+                  [{"k": "pvchart", "cols": ["T", "O"], "digits": 43}])),
+    _gd(intro="In this box we find 3 quarters shaded.", steps=["Each shape has 4 equal parts.", "Count the shaded parts.", "Circle B (3 shaded)."],
+        point="4 equal parts are quarters; 3 shaded parts are 3 quarters.", ell="Frame: “B has 3 quarters shaded.”", tier2="Fold a strip into 4.",
+        watch="Circling C (2 shaded). Response: “Count the shaded parts: 3?”", tools=[{"k": "fractionbar", "den": 4, "shaded": 3}],
+        support=S(["Fold a strip into 4 equal parts.", "Color 3 parts."], ["Draw a bar of 4 parts and shade 3."], "“4 equal parts, 3 shaded: 3 quarters.”", [{"k": "fractionbar", "den": 4, "shaded": 3}])),
+]
