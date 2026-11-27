@@ -85,7 +85,8 @@
    "extra": "lessons/g1-add-equal-groups/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 2 · Spring Block 2 · Step 3",
-   "ccss": "2.OA.C.4, 3.OA.A.1"
+   "ccss": "2.OA.C.4, 3.OA.A.1",
+   "enrichment": true
   },
   {
    "id": "G1_Add_three_1digit_numbers",
@@ -173,7 +174,8 @@
    "extra": "lessons/g1-calculate-with-money/extra.pdf",
    "slides": 22,
    "wrm": "WRM Year 2 · Spring Block 1 · Step 7",
-   "ccss": "2.MD.C.8"
+   "ccss": "2.MD.C.8",
+   "enrichment": true
   },
   {
    "id": "G1_Choose_notes_and_coins",
@@ -184,7 +186,8 @@
    "extra": "lessons/g1-choose-notes-and-coins/extra.pdf",
    "slides": 20,
    "wrm": "WRM Year 2 · Spring Block 1 · Step 4",
-   "ccss": "2.MD.C.8"
+   "ccss": "2.MD.C.8",
+   "enrichment": true
   },
   {
    "id": "G1_Compare_amounts_of_money",
@@ -195,7 +198,8 @@
    "extra": "lessons/g1-compare-amounts-of-money/extra.pdf",
    "slides": 19,
    "wrm": "WRM Year 2 · Spring Block 1 · Step 6",
-   "ccss": ""
+   "ccss": "",
+   "enrichment": true
   },
   {
    "id": "G1_Compare_lengths_and_heights",
@@ -325,7 +329,8 @@
    "extra": "lessons/g1-count-in-fractions-up-to-a-whole/extra.pdf",
    "slides": 19,
    "wrm": "WRM Year 2 · Summer Block 1 · Step 15",
-   "ccss": "3.NF.A.1, 3.NF.A.3.C"
+   "ccss": "3.NF.A.1, 3.NF.A.3.C",
+   "enrichment": true
   },
   {
    "id": "G1_Count_money_pence",
@@ -336,7 +341,8 @@
    "extra": "lessons/g1-count-money-pence-us-dollars-cents/extra.pdf",
    "slides": 18,
    "wrm": "WRM Year 2 · Spring Block 1 · Step 1",
-   "ccss": "2.MD.C.8"
+   "ccss": "2.MD.C.8",
+   "enrichment": true
   },
   {
    "id": "G1_Count_money_notes_and_coins",
@@ -347,7 +353,8 @@
    "extra": "lessons/g1-count-money-notes-and-coins-us-dollars-cents/extra.pdf",
    "slides": 16,
    "wrm": "WRM Year 2 · Spring Block 1 · Step 2",
-   "ccss": "2.MD.C.8"
+   "ccss": "2.MD.C.8",
+   "enrichment": true
   },
   {
    "id": "G1_Count_money_pounds",
@@ -358,7 +365,8 @@
    "extra": "lessons/g1-count-money-pounds-notes-and-coins-us-dollars-cents/extra.pdf",
    "slides": 18,
    "wrm": "WRM Year 2 · Spring Block 1 · Step 2",
-   "ccss": "2.MD.C.8"
+   "ccss": "2.MD.C.8",
+   "enrichment": true
   },
   {
    "id": "G1_Count_money_pounds_and_pence",
@@ -369,7 +377,8 @@
    "extra": "lessons/g1-count-money-pounds-and-pence/extra.pdf",
    "slides": 18,
    "wrm": "WRM Year 2 · Spring Block 1 · Step 3",
-   "ccss": "2.MD.C.8"
+   "ccss": "2.MD.C.8",
+   "enrichment": true
   },
   {
    "id": "G1_Count_objects_to_100_by_making_10s",
@@ -467,7 +476,8 @@
    "extra": "lessons/g1-divide-by-10/extra.pdf",
    "slides": 22,
    "wrm": "WRM Year 2 · Spring Block 2 · Step 14",
-   "ccss": "3.OA.A.2, 3.OA.C.7"
+   "ccss": "3.OA.A.2, 3.OA.C.7",
+   "enrichment": true
   },
   {
    "id": "G1_Divide_by_2",
@@ -478,7 +488,8 @@
    "extra": "lessons/g1-divide-by-2/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 2 · Spring Block 2 · Step 10",
-   "ccss": "2.OA.C.3, 3.OA.A.2"
+   "ccss": "2.OA.C.3, 3.OA.A.2",
+   "enrichment": true
   },
   {
    "id": "G1_Divide_by_5",
@@ -489,7 +500,8 @@
    "extra": "lessons/g1-divide-by-5/extra.pdf",
    "slides": 16,
    "wrm": "WRM Year 2 · Spring Block 2 · Step 16",
-   "ccss": "3.OA.A.2, 3.OA.C.7"
+   "ccss": "3.OA.A.2, 3.OA.C.7",
+   "enrichment": true
   },
   {
    "id": "G1_Doubling_and_halving",
@@ -532,7 +544,8 @@
    "extra": "lessons/g1-draw-pictograms-2-5-and-10/extra.pdf",
    "slides": 17,
    "wrm": "WRM Year 2 · Summer Block 3 · Step 6",
-   "ccss": "1.MD.C.4, 2.MD.D.10"
+   "ccss": "1.MD.C.4, 2.MD.D.10",
+   "enrichment": true
   },
   {
    "id": "G1_Equal_and_unequal_parts",
@@ -597,7 +610,8 @@
    "extra": "lessons/g1-find-a-third/extra.pdf",
    "slides": 19,
    "wrm": "WRM Year 2 · Summer Block 1 · Step 8",
-   "ccss": "2.G.A.3"
+   "ccss": "2.G.A.3",
+   "enrichment": true
   },
   {
    "id": "G1_Find_change",
@@ -608,7 +622,8 @@
    "extra": "lessons/g1-find-change-us-dollars-cents/extra.pdf",
    "slides": 22,
    "wrm": "WRM Year 2 · Spring Block 1 · Step 9",
-   "ccss": "2.MD.C.8"
+   "ccss": "2.MD.C.8",
+   "enrichment": true
   },
   {
    "id": "G1_Find_the_whole",
@@ -630,7 +645,8 @@
    "extra": "lessons/g1-find-three-quarters/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 2 · Summer Block 1 · Step 14",
-   "ccss": "3.NF.A.1"
+   "ccss": "3.NF.A.1",
+   "enrichment": true
   },
   {
    "id": "G1_Flexibly_partition_numbers_to_100",
@@ -652,7 +668,8 @@
    "extra": "lessons/g1-four-operations-with-lengths-and-heights/extra.pdf",
    "slides": 23,
    "wrm": "WRM Year 2 · Spring Block 3 · Step 5",
-   "ccss": "1.MD.A.1, 2.MD.B.5"
+   "ccss": "1.MD.A.1, 2.MD.B.5",
+   "enrichment": true
   },
   {
    "id": "G1_Four_operations_with_mass",
@@ -663,7 +680,8 @@
    "extra": "lessons/g1-four-operations-with-mass/extra.pdf",
    "slides": 23,
    "wrm": "WRM Year 2 · Spring Block 4 · Step 4",
-   "ccss": "3.MD.A.2"
+   "ccss": "3.MD.A.2",
+   "enrichment": true
   },
   {
    "id": "G1_Four_operations_with_volume_and_capacity",
@@ -672,9 +690,10 @@
    "path": "lessons/g1-four-operations-with-volume-and-capacity/",
    "sheet": "lessons/g1-four-operations-with-volume-and-capacity/sheet.pdf",
    "extra": "lessons/g1-four-operations-with-volume-and-capacity/extra.pdf",
-   "slides": 24,
+   "slides": 23,
    "wrm": "WRM Year 2 · Spring Block 4 · Step 8",
-   "ccss": "3.MD.A.2"
+   "ccss": "3.MD.A.2",
+   "enrichment": true
   },
   {
    "id": "G1_Hours_in_a_day",
@@ -707,7 +726,8 @@
    "extra": "lessons/g1-interpret-pictograms-2-5-and-10/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 2 · Summer Block 3 · Step 7",
-   "ccss": "1.MD.C.4, 2.MD.D.10"
+   "ccss": "1.MD.C.4, 2.MD.D.10",
+   "enrichment": true
   },
   {
    "id": "G1_Introduce_the_multiplication_symbol",
@@ -718,7 +738,8 @@
    "extra": "lessons/g1-introduce-the-multiplication-symbol/extra.pdf",
    "slides": 22,
    "wrm": "WRM Year 2 · Spring Block 2 · Step 4",
-   "ccss": "3.OA.A.1"
+   "ccss": "3.OA.A.1",
+   "enrichment": true
   },
   {
    "id": "G1_Introduction_to_parts_and_whole",
@@ -762,7 +783,8 @@
    "extra": "lessons/g1-make-a-pound/extra.pdf",
    "slides": 19,
    "wrm": "WRM Year 2 · Spring Block 1 · Step 8",
-   "ccss": "2.MD.C.8"
+   "ccss": "2.MD.C.8",
+   "enrichment": true
   },
   {
    "id": "G1_Make_equal_groups",
@@ -773,7 +795,8 @@
    "extra": "lessons/g1-make-equal-groups/extra.pdf",
    "slides": 24,
    "wrm": "WRM Year 2 · Spring Block 2 · Step 2",
-   "ccss": "3.OA.A.1"
+   "ccss": "3.OA.A.1",
+   "enrichment": true
   },
   {
    "id": "G1_Make_equal_groups_grouping",
@@ -784,7 +807,8 @@
    "extra": "lessons/g1-make-equal-groups-grouping/extra.pdf",
    "slides": 22,
    "wrm": "WRM Year 2 · Spring Block 2 · Step 7",
-   "ccss": "3.OA.A.2"
+   "ccss": "3.OA.A.2",
+   "enrichment": true
   },
   {
    "id": "G1_Make_equal_groups_sharing",
@@ -795,7 +819,8 @@
    "extra": "lessons/g1-make-equal-groups-sharing/extra.pdf",
    "slides": 20,
    "wrm": "WRM Year 2 · Spring Block 2 · Step 8",
-   "ccss": "3.OA.A.2"
+   "ccss": "3.OA.A.2",
+   "enrichment": true
   },
   {
    "id": "G1_Make_patterns_with_2D_and_3D_shapes",
@@ -828,18 +853,8 @@
    "extra": "lessons/g1-make-the-same-amount-us-dollars-cents/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 2 · Spring Block 1 · Step 5",
-   "ccss": "2.MD.C.8"
-  },
-  {
-   "id": "G1_Measure_in_centimetres",
-   "grade": "G1",
-   "title": "Measure in centimetres",
-   "path": "lessons/g1-measure-in-centimetres/",
-   "sheet": "lessons/g1-measure-in-centimetres/sheet.pdf",
-   "extra": "lessons/g1-measure-in-centimetres/extra.pdf",
-   "slides": 21,
-   "wrm": "WRM Year 2 · Spring Block 3 · Step 1",
-   "ccss": "1.MD.A.2, 2.MD.A.1"
+   "ccss": "2.MD.C.8",
+   "enrichment": true
   },
   {
    "id": "G1_Measure_in_grams",
@@ -850,7 +865,8 @@
    "extra": "lessons/g1-measure-in-grams/extra.pdf",
    "slides": 22,
    "wrm": "WRM Year 2 · Spring Block 4 · Step 2",
-   "ccss": "K.MD.A.2, 2.MD.A.1 (readiness)"
+   "ccss": "K.MD.A.2, 2.MD.A.1 (readiness)",
+   "enrichment": true
   },
   {
    "id": "G1_Measure_in_kilograms",
@@ -861,7 +877,8 @@
    "extra": "lessons/g1-measure-in-kilograms/extra.pdf",
    "slides": 22,
    "wrm": "WRM Year 2 · Spring Block 4 · Step 3",
-   "ccss": "K.MD.A.2, 2.MD.A.1 (readiness)"
+   "ccss": "K.MD.A.2, 2.MD.A.1 (readiness)",
+   "enrichment": true
   },
   {
    "id": "G1_Measure_in_litres",
@@ -872,7 +889,8 @@
    "extra": "lessons/g1-measure-in-litres/extra.pdf",
    "slides": 17,
    "wrm": "WRM Year 2 · Spring Block 4 · Step 7",
-   "ccss": "3.MD.A.2"
+   "ccss": "3.MD.A.2",
+   "enrichment": true
   },
   {
    "id": "G1_Measure_in_metres",
@@ -883,7 +901,8 @@
    "extra": null,
    "slides": 15,
    "wrm": "WRM Year 2 · Spring Block 3 · Step 2",
-   "ccss": "1.MD.A.2, 2.MD.A.1"
+   "ccss": "1.MD.A.2, 2.MD.A.1",
+   "enrichment": true
   },
   {
    "id": "G1_Measure_in_millilitres",
@@ -894,7 +913,19 @@
    "extra": "lessons/g1-measure-in-millilitres/extra.pdf",
    "slides": 17,
    "wrm": "WRM Year 2 · Spring Block 4 · Step 6",
-   "ccss": "K.MD.A.2, 3.MD.A.2 (readiness)"
+   "ccss": "K.MD.A.2, 3.MD.A.2 (readiness)",
+   "enrichment": true
+  },
+  {
+   "id": "G1_Measure_in_centimetres",
+   "grade": "G1",
+   "title": "Measure length with cubes",
+   "path": "lessons/g1-measure-in-centimetres/",
+   "sheet": "lessons/g1-measure-in-centimetres/sheet.pdf",
+   "extra": "lessons/g1-measure-in-centimetres/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 2 · Spring Block 3 · Step 1",
+   "ccss": "1.MD.A.2, 1.MD.A.1"
   },
   {
    "id": "G1_Minutes_in_an_hour",
@@ -938,7 +969,8 @@
    "extra": "lessons/g1-multiplication-sentences/extra.pdf",
    "slides": 22,
    "wrm": "WRM Year 2 · Spring Block 2 · Step 5",
-   "ccss": "3.OA.A.1"
+   "ccss": "3.OA.A.1",
+   "enrichment": true
   },
   {
    "id": "G1_Non_unit_fractions",
@@ -949,7 +981,8 @@
    "extra": "lessons/g1-non-unit-fractions/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 2 · Summer Block 1 · Step 11",
-   "ccss": "1.G.A.3, 3.NF.A.1"
+   "ccss": "1.G.A.3, 3.NF.A.1",
+   "enrichment": true
   },
   {
    "id": "G1_Numbers_to_20",
@@ -982,7 +1015,8 @@
    "extra": "lessons/g1-odd-and-even-numbers/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 2 · Spring Block 2 · Step 12",
-   "ccss": "2.OA.C.3"
+   "ccss": "2.OA.C.3",
+   "enrichment": true
   },
   {
    "id": "G1_Order_lengths_and_heights",
@@ -1026,7 +1060,8 @@
    "extra": "lessons/g1-quarter-past-and-quarter-to/extra.pdf",
    "slides": 20,
    "wrm": "WRM Year 2 · Summer Block 2 · Step 2",
-   "ccss": "2.MD.C.7"
+   "ccss": "2.MD.C.7",
+   "enrichment": true
   },
   {
    "id": "G1_Recognise_2D_and_3D_shapes",
@@ -1070,7 +1105,8 @@
    "extra": "lessons/g1-recognise-a-third/extra.pdf",
    "slides": 19,
    "wrm": "WRM Year 2 · Summer Block 1 · Step 7",
-   "ccss": ""
+   "ccss": "",
+   "enrichment": true
   },
   {
    "id": "G1_Recognise_equal_groups",
@@ -1081,7 +1117,8 @@
    "extra": "lessons/g1-recognise-equal-groups/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 2 · Spring Block 2 · Step 1",
-   "ccss": "3.OA.A.1"
+   "ccss": "3.OA.A.1",
+   "enrichment": true
   },
   {
    "id": "G1_Recognise_three_quarters",
@@ -8437,7 +8474,8 @@
    "extra": "lessons/k-make-equal-groups-sharing/extra.pdf",
    "slides": 22,
    "wrm": "WRM Year 1 · Summer Block 1 · Step 9",
-   "ccss": ""
+   "ccss": "",
+   "enrichment": true
   },
   {
    "id": "K_Measure_capacity",
@@ -8471,7 +8509,8 @@
    "extra": "lessons/k-measure-length-using-objects/extra.pdf",
    "slides": 23,
    "wrm": "WRM Year 1 · Spring Block 4 · Step 2",
-   "ccss": "K.MD.A.1, 1.MD.A.2"
+   "ccss": "K.MD.A.1, 1.MD.A.2",
+   "enrichment": true
   },
   {
    "id": "K_Measure_mass",
@@ -8515,7 +8554,8 @@
    "extra": "lessons/k-near-doubles/extra.pdf",
    "slides": 23,
    "wrm": "WRM Year 1 · Spring Block 2 · Step 5",
-   "ccss": "K.OA.A.1, 1.OA.C.6"
+   "ccss": "K.OA.A.1, 1.OA.C.6",
+   "enrichment": true
   },
   {
    "id": "K_Number_bonds_to_10",
@@ -8612,7 +8652,8 @@
    "extra": "lessons/k-recognise-a-half-of-a-quantity/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 1 · Summer Block 2 · Step 3",
-   "ccss": ""
+   "ccss": "",
+   "enrichment": true
   },
   {
    "id": "K_Recognise_a_quarter_of_a_quantity",
@@ -8623,7 +8664,8 @@
    "extra": "lessons/k-recognise-a-quarter-of-a-quantity/extra.pdf",
    "slides": 22,
    "wrm": "WRM Year 1 · Summer Block 2 · Step 7",
-   "ccss": ""
+   "ccss": "",
+   "enrichment": true
   },
   {
    "id": "K_Recognise_a_quarter_of_an_object_or_a_shape",
@@ -8634,7 +8676,8 @@
    "extra": "lessons/k-recognise-a-quarter-of-an-object-or-a-shape/extra.pdf",
    "slides": 17,
    "wrm": "WRM Year 1 · Summer Block 2 · Step 5",
-   "ccss": "1.G.A.3"
+   "ccss": "1.G.A.3",
+   "enrichment": true
   },
   {
    "id": "K_Recognise_and_name_3D_shapes",
@@ -8656,7 +8699,8 @@
    "extra": "lessons/k-recognise-equal-groups/extra.pdf",
    "slides": 23,
    "wrm": "WRM Year 1 · Summer Block 1 · Step 4",
-   "ccss": "K.OA.A.1, 3.OA.A.1"
+   "ccss": "K.OA.A.1, 3.OA.A.1",
+   "enrichment": true
   },
   {
    "id": "K_Recognise_notes",
@@ -8667,7 +8711,8 @@
    "extra": "lessons/k-recognise-notes-us-dollars-cents/extra.pdf",
    "slides": 25,
    "wrm": "WRM Year 1 · Summer Block 5 · Step 3",
-   "ccss": "2.MD.C.8 (readiness)"
+   "ccss": "2.MD.C.8 (readiness)",
+   "enrichment": true
   },
   {
    "id": "K_Recognise_numbers_as_words",
@@ -8689,7 +8734,8 @@
    "extra": "lessons/k-recognise-a-half-of-an-object-or-a-shape/extra.pdf",
    "slides": 23,
    "wrm": "WRM Year 1 · Summer Block 2 · Step 1",
-   "ccss": "1.G.A.3"
+   "ccss": "1.G.A.3",
+   "enrichment": true
   },
   {
    "id": "K_Recognise_and_name_2D_shapes",
@@ -8711,7 +8757,8 @@
    "extra": "lessons/k-recognise-coins/extra.pdf",
    "slides": 19,
    "wrm": "WRM Year 1 · Summer Block 5 · Step 2",
-   "ccss": ""
+   "ccss": "",
+   "enrichment": true
   },
   {
    "id": "K_Related_facts",
@@ -8722,7 +8769,8 @@
    "extra": "lessons/k-related-facts/extra.pdf",
    "slides": 18,
    "wrm": "WRM Year 1 · Spring Block 2 · Step 9",
-   "ccss": "K.OA.A.3, 1.OA.B.3, 1.OA.B.4"
+   "ccss": "K.OA.A.3, 1.OA.B.3, 1.OA.B.4",
+   "enrichment": true
   },
   {
    "id": "K_Represent_objects",
@@ -8799,7 +8847,8 @@
    "extra": "lessons/k-subtract-ones-using-number-bonds/extra.pdf",
    "slides": 23,
    "wrm": "WRM Year 1 · Spring Block 2 · Step 6",
-   "ccss": "K.OA.A.1, 1.OA.C.6"
+   "ccss": "K.OA.A.1, 1.OA.C.6",
+   "enrichment": true
   },
   {
    "id": "K_Subtraction_counting_back",
@@ -8810,7 +8859,7 @@
    "extra": "lessons/k-subtraction-counting-back/extra.pdf",
    "slides": 25,
    "wrm": "WRM Year 1 · Spring Block 2 · Step 7",
-   "ccss": "K.OA.A.1, 1.OA.C.5"
+   "ccss": "K.OA.A.2, K.OA.A.1"
   },
   {
    "id": "K_Subtraction_find_a_part",
@@ -8887,7 +8936,8 @@
    "extra": "lessons/k-tell-the-time-to-the-half-hour/extra.pdf",
    "slides": 23,
    "wrm": "WRM Year 1 · Summer Block 6 · Step 6",
-   "ccss": "1.MD.B.3"
+   "ccss": "1.MD.B.3",
+   "enrichment": true
   },
   {
    "id": "K_Tell_the_time_to_the_hour",
@@ -8898,7 +8948,8 @@
    "extra": "lessons/k-tell-the-time-to-the-hour/extra.pdf",
    "slides": 22,
    "wrm": "WRM Year 1 · Summer Block 6 · Step 5",
-   "ccss": "1.MD.B.3"
+   "ccss": "1.MD.B.3",
+   "enrichment": true
   },
   {
    "id": "K_Tens_to_100",
@@ -9016,7 +9067,8 @@
    "extra": "lessons/k-unitising/extra.pdf",
    "slides": 23,
    "wrm": "WRM Year 1 · Summer Block 5 · Step 1",
-   "ccss": "K.CC.A.1, 2.MD.C.8 (readiness)"
+   "ccss": "K.CC.A.1, 2.MD.C.8 (readiness)",
+   "enrichment": true
   },
   {
    "id": "K_Use_a_number_line_to_20",
