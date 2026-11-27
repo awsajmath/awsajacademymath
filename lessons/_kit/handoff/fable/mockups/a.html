@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mockup A · Calm stage</title>
+<link rel="stylesheet" href="shared/core.css">
+<style>
+/* A "Calm stage": the problem sits centred on a calm stage. Tools dock in a fixed right-hand tray that pushes nothing:
+   the stage re-fits to the space that is left. One guide: a collapsible strip at the top. Bottom bar in 3 clusters. */
+:root{--c-bg:#F3F1EC;--c-acc:#1F4E8C;--c-acc-soft:#E6EEF8;--hdr:64px;--bar:92px;--trayw:clamp(440px,31vw,600px)}
+#hdr{position:absolute;left:0;right:0;top:0;height:var(--hdr);display:flex;align-items:center;gap:12px;padding:0 12px;background:#fff;border-bottom:1px solid var(--c-line);z-index:20}
+#hdr .ttl{display:flex;align-items:baseline;gap:10px;min-width:0}
+#hdr .ttl b{font-size:22px;white-space:nowrap}
+#hdr .ttl span{color:var(--c-mute);font-size:16px;white-space:nowrap}
+#hdr .sp{flex:1}
+#hdr .where{font-size:17px;font-weight:700;display:flex;align-items:center;gap:8px;white-space:nowrap}
+#main{position:absolute;left:0;right:0;top:var(--hdr);bottom:var(--bar)}
+#vp{inset:0}
+/* the one guide: a strip at the top */
+#guide{position:absolute;left:0;right:0;top:0;z-index:12;background:#FBFAF7;border-bottom:1px solid var(--c-line);overflow:hidden;
+  transition:height var(--dur) var(--ease),right var(--dur) var(--ease),box-shadow var(--dur);box-shadow:0 6px 16px -10px rgba(20,30,45,.25)}
+#guide.hidden{height:0!important;border:0}
+.gin{padding:10px 16px 12px;max-height:100%;overflow-y:auto;overscroll-behavior:contain}
+.grow{display:flex;align-items:center;gap:14px;min-height:56px}
+.grow .pp{font-size:14px;padding:5px 10px}
+.gline{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.gline .stu{font-size:15px;color:var(--c-mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gline .say{font-family:Andika,sans-serif;font-size:24px;font-weight:700;color:#1C2733;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gline .say small,.gcols h5{font:700 12px Lexend;letter-spacing:.08em;color:#8a6a4a;text-transform:uppercase;margin-right:8px}
+#gMore{min-width:120px}
+.gcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px;margin-top:10px;opacity:0;transform:translateY(-6px);transition:opacity var(--dur) var(--ease),transform var(--dur) var(--ease)}
+#guide.open .gcols{opacity:1;transform:none}
+.gcols h5{margin:0 0 6px;display:block}
+.gcols ol{margin:0;padding-left:26px;font-family:Andika,sans-serif;font-size:19px;line-height:1.4}
+.gcols .note{font-family:Andika,sans-serif;font-size:17px;line-height:1.35;margin:0 0 8px;padding:8px 10px;border-radius:10px;background:#fff;border-left:5px solid #ccc}
+.note.w{border-color:#D14B3C}.note.e{border-color:#1E8C80}.note.t{border-color:#B7791F}
+.note b{font-family:Lexend;font-size:13px;text-transform:uppercase;letter-spacing:.05em;display:block;color:var(--c-mute)}
+/* the tray: docked tools; the stage re-fits, nothing is pushed or clipped */
+#tray{position:absolute;top:0;right:0;bottom:0;width:var(--trayw);z-index:14;background:#E9E6DF;border-left:1px solid var(--c-line);display:flex;flex-direction:column;
+  transform:translateX(100%);transition:transform var(--dur) var(--ease)}
+#tray.on{transform:none}
+.tray-h{display:flex;align-items:center;gap:8px;padding:10px 14px 4px;font-size:14px;color:var(--c-mute);font-weight:700}
+.tray-b{flex:1;display:flex;flex-direction:column;gap:12px;padding:8px 12px 12px;min-height:0}
+/* bottom bar: Navigate · Teach · Tools */
+#bar{position:absolute;left:0;right:0;bottom:0;height:var(--bar);display:flex;align-items:center;gap:12px;padding:0 12px;background:#fff;border-top:1px solid var(--c-line);z-index:20}
+.cl{display:flex;align-items:center;gap:6px;padding:6px 8px 6px;border-radius:18px;background:#F4F2EE;position:relative;height:76px}
+.cl>i{position:absolute;top:-1px;left:14px;font:700 10px Lexend;letter-spacing:.12em;text-transform:uppercase;color:#9a8f80;font-style:normal}
+.cl .ib,.cl .seg,.cl .tool-btn,.cl .nav-lbl{margin-top:8px}
+.nav-lbl{min-width:120px;text-align:center;font-weight:700;font-size:17px;line-height:1.1}
+.nav-lbl small{display:block;font-weight:400;font-size:13px;color:var(--c-mute)}
+.cl .seg button{min-height:52px}
+#bar .sp{flex:1}
+.cl .tool-btn{min-height:56px;padding:4px 12px 4px 6px;border-width:2px}
+.cl .tool-btn .tn small{max-width:110px}
+#fitBtn{width:auto;padding:0 10px;font-size:15px;font-weight:700}
+#fitBtn[hidden]{display:none}
+/* pop-overs above the bar */
+.pop{position:absolute;bottom:calc(var(--bar) + 8px);z-index:30;background:#fff;border-radius:18px;box-shadow:var(--shadow);padding:10px;display:flex;gap:8px;align-items:center;
+  opacity:0;transform:translateY(8px);pointer-events:none;transition:opacity var(--dur) var(--ease),transform var(--dur) var(--ease)}
+.pop.on{opacity:1;transform:none;pointer-events:auto}
+.sw{width:var(--tap);height:var(--tap);border-radius:14px;border:3px solid #fff;box-shadow:0 0 0 2px var(--c-line)}
+.sw.on{box-shadow:0 0 0 4px var(--c-ink)}
+.sz{width:var(--tap);height:var(--tap);border-radius:14px;border:2px solid var(--c-line);background:#fff;display:flex;align-items:center;justify-content:center}
+.sz.on{border-color:var(--c-acc);background:var(--c-acc-soft)}
+.sz i{display:block;border-radius:50%;background:var(--c-ink)}
+#toolsPop{flex-direction:column;align-items:stretch;width:min(460px,92vw);max-height:70vh;overflow:auto;right:12px}
+#toolsPop h6{margin:6px 6px 2px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--c-mute)}
+#toolsPop .tool-btn{width:100%}
+/* menu drawer */
+#drawer{position:fixed;left:0;top:0;bottom:0;width:min(420px,90vw);background:#fff;z-index:60;box-shadow:var(--shadow);transform:translateX(-102%);transition:transform var(--dur) var(--ease);display:flex;flex-direction:column}
+#drawer.on{transform:none}
+#drawer .dh{display:flex;align-items:center;justify-content:space-between;padding:8px 8px 8px 20px;font-size:22px;font-weight:700;border-bottom:1px solid var(--c-line)}
+#drawer .db{flex:1;overflow:auto;padding:12px}
+#drawer .da{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px;border-top:1px solid var(--c-line)}
+#scrim{position:fixed;inset:0;background:rgba(15,23,42,.25);z-index:55;opacity:0;pointer-events:none;transition:opacity var(--dur)}
+#scrim.on{opacity:1;pointer-events:auto}
+/* laptop width */
+@media (max-width:1500px){
+  :root{--trayw:clamp(400px,34vw,520px)}
+  #hdr .ttl span{display:none}
+  .cl .tool-btn .tn{display:none}
+  .cl .tool-btn{padding:4px 8px}
+  #fitBtn{font-size:0}#fitBtn::before{content:'⤢';font-size:24px}
+  .nav-lbl{min-width:96px;font-size:15px}
+  .cl .seg button{padding:0 12px;font-size:15px}
+  #bar{gap:8px;padding:0 8px}
+  .gline .say{font-size:21px}
+  .gcols ol{font-size:17px}.gcols .note{font-size:15px}
+}
+</style>
+</head>
+<body>
+<header id="hdr">
+  <button class="ib" id="menuBtn" aria-label="Menu" title="Menu: contents, print, settings">☰</button>
+  <div class="ttl"><b id="lt"></b><span id="lg"></span></div>
+  <div class="sp"></div>
+  <button class="btn" id="guideBtn" title="Show or hide the guide strip">📘 Guide</button>
+  <button class="btn" data-cmd="print" title="Print checklist">🖨 Print</button>
+</header>
+<div id="main">
+  <div class="vp" id="vp"></div>
+  <div id="guide"><div class="gin">
+    <div class="grow"><span class="pp" id="gPart"></span>
+      <div class="gline"><div class="stu" id="gStu"></div><div class="say" id="gSay"></div></div>
+      <button class="btn" id="gMore" aria-expanded="false">More ▾</button></div>
+    <div class="gcols"><div><h5>How to do it</h5><ol id="gSteps"></ol></div><div id="gNotes"></div><div id="gSup"></div></div>
+  </div></div>
+  <aside id="tray" class="dockzone" aria-label="Docked tools"><div class="tray-h">Docked tools <span style="font-weight:400">· drag a title bar out to float</span></div><div class="tray-b" id="trayB"></div></aside>
+</div>
+<footer id="bar">
+  <div class="cl" id="clNav"><i>Navigate</i>
+    <button class="ib" id="prev" aria-label="Previous problem">◀</button>
+    <div class="nav-lbl" id="pos"></div>
+    <button class="ib" id="next" aria-label="Next problem">▶</button>
+    <div class="seg" id="views"><button data-v="slides">🖥 Slides</button><button data-v="sheet">📄 Sheet</button><button data-v="pdf">🖨 PDF</button></div>
+    <button class="ib" id="fitBtn" title="Whole page or just the problem">⤢ Page</button>
+  </div>
+  <div class="cl" id="clTeach"><i>Teach</i>
+    <button class="ib" data-ink="pointer" title="Pointer (Esc)" aria-label="Pointer">👆</button>
+    <button class="ib" data-ink="pen" title="Pen (P)" aria-label="Pen">✏️</button>
+    <button class="ib" data-ink="hl" title="Highlighter" aria-label="Highlighter">🖍️</button>
+    <button class="ib" data-ink="erase" title="Eraser: tap a line" aria-label="Eraser">🧽</button>
+    <button class="ib" data-ink="magic" title="Magic colour: tap part of a picture" aria-label="Magic colour">🪄</button>
+    <button class="ib" data-ink="answer" title="Magic answer: tap an answer box" aria-label="Magic answer">✨</button>
+    <button class="ib" id="undo" title="Undo" aria-label="Undo">↶</button>
+  </div>
+  <div class="sp"></div>
+  <div class="cl" id="clTools"><i>★ Best tools</i><span id="barBest" style="display:flex;gap:6px"></span>
+    <button class="ib" id="allTools" title="All tools for this problem" aria-label="All tools">🧰</button></div>
+  <button class="ib" data-cmd="feedback" title="Feedback" aria-label="Feedback">💬</button>
+</footer>
+<div class="pop" id="penPop"></div>
+<div class="pop" id="toolsPop"></div>
+<div id="scrim"></div>
+<aside id="drawer"><div class="dh">Lesson menu <button class="twb x" id="drawerX" aria-label="Close">✕</button></div>
+  <div class="db" id="dContents"></div>
+  <div class="da"><button class="btn" data-cmd="print">🖨 Print</button><button class="btn" data-cmd="settings">⚙ Settings</button><button class="btn" data-cmd="feedback">💬 Feedback</button><button class="btn" data-cmd="guide">📖 Whole guide</button></div>
+</aside>
+<script src="shared/content.js"></script>
+<script src="shared/core.js"></script>
+<script>
+(function () {
+  const M = Mock, $ = M.$, $$ = M.$$, esc = M.esc;
+  const guide = $('#guide'), tray = $('#tray');
+  let gOpen = false, gShown = M.LS.get('a:guide', true);
+  
+  function layoutGuide(anim = true) {
+    // open: at most 55% of the height (the rest scrolls inside the strip), so the stage always keeps room
+    const hh = !gShown ? 0 : gOpen ? Math.min($('.gin', guide).scrollHeight, Math.round($('#main').clientHeight * .55)) : $('.grow', guide).offsetHeight + 22;
+    guide.style.height = hh + 'px';
+    guide.classList.toggle('hidden', !gShown);
+    M.setInsets({ top: hh }, anim);
+  }
+  M.start({
+    viewport: $('#vp'),
+    probTransition: 'slide',
+    maxTools: 2,
+    dockHost: () => $('#trayB'),
+    dockZone: () => { const r = $('#main').getBoundingClientRect(); return { x: r.right - 120, y: r.top, w: 120, h: r.height }; },
+    floatBounds: () => { const r = $('#main').getBoundingClientRect(); return { x: 8, y: r.top + 8, w: innerWidth - 16, h: r.height - 16 }; },
+    defaultFloat: w => { const r = $('#main').getBoundingClientRect(); const ww = Math.min(w.T.size[0], innerWidth * .42), hh = Math.min(w.T.size[1], r.height * .6); return { x: innerWidth - ww - 24, y: r.bottom - hh - 24, w: ww, h: hh }; },
+    layoutTools: wins => {
+      // the tray holds docked tools at full height; the guide strip and the stage share the width that is left
+      const d = wins.filter(w => w.docked).length;
+      tray.classList.toggle('on', d > 0); M.insets.right = d ? trayPx() : 0;
+      guide.style.right = M.insets.right + 'px';
+      requestAnimationFrame(() => layoutGuide(true));
+    },
+  });
+  // CSS clamp() can't be read back as a number: compute it the same way
+  function trayPx() { const w = innerWidth; return w <= 1500 ? Math.min(520, Math.max(400, w * .34)) : Math.min(600, Math.max(440, w * .31)); }
+
+  // header + guide + bar contents
+  M.on('problem', p => {
+    const L = M.L(), g = p.guide;
+    $('#lt').textContent = L.title; $('#lg').textContent = `${L.grade} · ${L.ican}`;
+    $('#pos').innerHTML = `${esc(p.label)}<small>${M.st.prob + 1} of ${L.problems.length}</small>`;
+    $('#gPart').className = 'pp p-' + p.part.replace(/\W/g, '').toLowerCase(); $('#gPart').textContent = p.label;
+    $('#gStu').textContent = 'Students: ' + (p.intro || g.intro || '');
+    $('#gSay').innerHTML = `<small>Say</small>${esc(g.say || g.point || '')}`;
+    $('#gSteps').innerHTML = (g.steps && g.steps.length ? g.steps : [g.point]).map(s => `<li>${esc(s)}</li>`).join('');
+    $('#gNotes').innerHTML = [['w', 'Watch for', g.watch], ['e', 'ELL', g.ell], ['t', 'Tier 2', g.tier2]].filter(x => x[2]).map(([c, n, t]) => `<p class="note ${c}"><b>${n}</b>${esc(t)}</p>`).join('');
+    $('#gSup').innerHTML = M.supportHTML(p);
+    $('#barBest').innerHTML = p.best.filter(t => M.tool(t.k).status !== 'planned').slice(0, 2).map((t, i) => M.toolBtn(t, i + 1)).join('');
+    $('#prev').disabled = M.st.prob === 0; $('#next').disabled = M.st.prob === L.problems.length - 1;
+    $('#dContents').innerHTML = M.contentsHTML();
+    toolsPop(false);
+    requestAnimationFrame(() => layoutGuide(true));
+  });
+  M.on('view', v => { $$('#views button').forEach(b => b.classList.toggle('on', b.dataset.v === v)); $('#fitBtn').hidden = v === 'slides'; $('#fitBtn').textContent = M.st.fitPage ? '⤡ Problem' : '⤢ Page'; });
+  M.on('ink', m => { $$('[data-ink]').forEach(b => b.classList.toggle('on', b.dataset.ink === m)); penPop(); });
+
+  $('#views').addEventListener('click', e => { const b = e.target.closest('[data-v]'); if (b) M.setView(b.dataset.v); });
+  $('#fitBtn').onclick = () => M.toggleFitPage();
+  $('#prev').onclick = M.prev; $('#next').onclick = M.next;
+  $('#undo').onclick = M.undo;
+  $('#clTeach').addEventListener('click', e => { const b = e.target.closest('[data-ink]'); if (b) M.setInk(M.st.ink === b.dataset.ink && b.dataset.ink !== 'pointer' ? 'pointer' : b.dataset.ink); });
+  $('#gMore').onclick = () => { gOpen = !gOpen; guide.classList.toggle('open', gOpen); $('#gMore').textContent = gOpen ? 'Less ▴' : 'More ▾'; $('#gMore').setAttribute('aria-expanded', gOpen); layoutGuide(true); };
+  $('#guideBtn').onclick = () => { gShown = !gShown; M.LS.set('a:guide', gShown); $('#guideBtn').classList.toggle('primary', gShown); layoutGuide(true); };
+  $('#guideBtn').classList.toggle('primary', gShown);
+
+  // pen colours and sizes / magic colours: a pop-over above the Teach cluster, only while that mode is on
+  function penPop() {
+    const pop = $('#penPop'), m = M.st.ink, cl = $('#clTeach').getBoundingClientRect();
+    if (m === 'pen') pop.innerHTML = M.PEN_COLORS.map(c => `<button class="sw ${M.st.pen.color === c ? 'on' : ''}" data-c="${c}" style="background:${c}" aria-label="colour"></button>`).join('') +
+      [4, 6, 10].map(s => `<button class="sz ${M.st.pen.size === s ? 'on' : ''}" data-s="${s}" aria-label="size"><i style="width:${s * 2}px;height:${s * 2}px"></i></button>`).join('') + `<button class="ib" data-clear title="Clear ink" aria-label="Clear">🗑</button>`;
+    else if (m === 'magic') pop.innerHTML = M.MAGIC_COLORS.map(c => `<button class="sw ${M.st.mg === c ? 'on' : ''}" data-m="${c}" style="background:${c}" aria-label="magic colour"></button>`).join('') + `<span style="font-size:15px;color:var(--c-mute);padding:0 8px">Tap part of a picture</span>`;
+    else if (m === 'answer') pop.innerHTML = `<span style="font-size:16px;padding:0 10px">✨ Tap an answer box to show its answer. Tap again to hide.</span>`;
+    else if (m === 'hl' || m === 'erase') pop.innerHTML = `<button class="ib" data-clear title="Clear ink" aria-label="Clear">🗑</button><span style="font-size:15px;color:var(--c-mute);padding-right:8px">${m === 'erase' ? 'Tap a line to rub it out' : 'Highlighter'}</span>`;
+    pop.style.left = Math.max(8, cl.left) + 'px';
+    const on = m !== 'pointer', was = pop.classList.contains('on');
+    pop.classList.toggle('on', on);
+    // the palette sits above the bar: the stage leaves room for it, so it never covers the problem
+    if (on !== was) M.setInsets({ bottom: on ? 84 : 0 });
+  }
+  $('#penPop').addEventListener('click', e => {
+    const c = e.target.closest('[data-c]'), s = e.target.closest('[data-s]'), mg = e.target.closest('[data-m]');
+    if (c) M.st.pen.color = c.dataset.c; if (s) M.st.pen.size = +s.dataset.s; if (mg) M.st.mg = mg.dataset.m;
+    if (e.target.closest('[data-clear]')) M.clearInk();
+    penPop();
+  });
+  function toolsPop(show) {
+    const pop = $('#toolsPop'), p = M.P();
+    if (show) {
+      const others = Object.keys(M.D.tools).filter(k => !p.best.concat(p.support).some(t => t.k === k) && M.D.tools[k].status !== 'planned');
+      pop.innerHTML = `<h6>★ Best for ${esc(p.label)}</h6>${M.bestHTML(p)}<h6>Support card</h6>${M.toolBtn(p.support[0], 0)}${M.toolBtn(p.support[1], 0)}<h6>More tools</h6>${others.map(k => M.toolBtn({ k }, 0)).join('')}`;
+    }
+    pop.classList.toggle('on', !!show);
+  }
+  $('#allTools').onclick = e => { e.stopPropagation(); toolsPop(!$('#toolsPop').classList.contains('on')); };
+  document.addEventListener('click', e => { if (!e.target.closest('#toolsPop,#allTools')) toolsPop(false); else if (e.target.closest('#toolsPop [data-tool]')) setTimeout(() => toolsPop(false), 0); });
+  // menu drawer
+  const drawer = (on) => { $('#drawer').classList.toggle('on', on); $('#scrim').classList.toggle('on', on); };
+  $('#menuBtn').onclick = () => drawer(true); $('#drawerX').onclick = () => drawer(false); $('#scrim').onclick = () => drawer(false);
+  M.on('nav', () => drawer(false)); M.on('escape', () => { drawer(false); toolsPop(false); });
+  document.addEventListener('click', e => { if (e.target.closest('#drawer [data-cmd]')) drawer(false); });
+  M.on('resize', () => { layoutGuide(false); penPop(); });
+})();
+</script>
+</body>
+</html>
