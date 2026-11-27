@@ -40,3 +40,21 @@
 - [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (partwhole whole 10 with the 3 parts, "?" part with its answer, tenframe, numbertrack marker 7, counters 10 in rows of 5; warm: dice 4, position, balance leaf vs teddy, patternmaker AB objects)
 - answers rechecked (4, 10; 4-5-1, 2-5-3; 3-3-4, 0-8-2, 2 blue, 3 dots; 10, 6-2-2, 4 blue, own; exit 6-3-1): no errors; problem tools already pre-loaded
 - audit 0 missing, check_layout 0 FAIL
+
+## PK_Build_numbers_beyond_10_10_13
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (two ten frames 10 + the extra, numbertrack 8 to 14 / 8 to 13 with marker 10, objects 9 apples; warm: patternmaker AB colors, unitmeasure towers 4 and 7, shapes3d sphere/cube/cylinder, tenframe 7 + partwhole 10 = 7 + ?)
+- answers rechecked (10, 9; 13, 11; 12, staircase, 12, 11-13; 11, 12, 13/11 match, 11; exit 13): no errors; problem tools already pre-loaded
+- practice level checked: warm-up AB pattern, taller, cube, 3 empty boxes (PK): no change
+- audit 0 missing, check_layout 0 FAIL
+
+## PK_Build_numbers_beyond_10_14_20
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (two ten frames 10 + the extra, bundles 1 ten and the ones, numbertrack 10 to 20 marker 10 / 17; warm: tenframe 9, balance leaf vs bricks, patternmaker ABB, unitmeasure ribbons 5 and 9)
+- answers rechecked (12, 17; 14, 18; 16, 17, 15, 20; 15 (10 yellow + 5 blue counted on the sheet), 19, 19/14 match, 18; exit 16): no errors; problem tools already pre-loaded
+- practice level checked: warm-up count 9, heavier, ABB pattern, longer (PK): no change
+- audit 0 missing, check_layout 0 FAIL
+
+## PK_Combine_2_groups
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (partwhole with each problem's whole and 2 parts, two-color dot cards in a frame layout with the parts, objects 7 fish, dot cards 4 flash + dice 4; warm: fingers 5, dice doubles 2 and 2 + domino, counters 3, clock 10:00)
+- answers rechecked (7, 4; 8, 5; 6, 6, 7, 8; 4, 5, 6, 8; exit 7): no errors; problem tools already pre-loaded
+- practice level checked: warm-up 5 fingers, double 2 and 2, 3 stones, day (PK): no change
+- audit 0 missing, check_layout 0 FAIL

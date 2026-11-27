@@ -193,3 +193,67 @@ attach(L,
             watch="Saying 5. Note it; do not correct during the exit ticket."),
     ],
 )
+
+
+# ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    """cards: {section: [(intro, tools, support), ...]}; adds an intro and tools at the top (if the note has none) and the card."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (intro, tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(intro=intro if "<h4>Introduce</h4>" not in g else None,
+                         tools=tools if "gtools" not in g.split("gsupport")[0] else None)
+            p["guide"] = head + g + _gd26(support=sup)
+
+
+def _two(a, b, what="counters"):
+    return _S(["Put 2 mats on the table.", f"Put {a} {what} on one mat and {b} on the other.", f"Push the mats together. Count all: {a + b}."],
+              [f"Show {a} red and {b} yellow dots in a ten frame.", f"Count every dot: {a + b}."], f"“{a} and {b} make {a + b}. There are {a + b} altogether.”",
+              [{"k": "partwhole", "whole": a + b, "parts": [a, b]}, {"k": "dotcards", "n": a + b, "layout": "frame", "parts": [a, b]}])
+
+
+_add26(L, {
+    "prereq": [
+        (None, None, _S(["Put a counter on each fish.", "Move each one as you count: 1 to 7."], ["Point to each fish in the picture.", "The last number is how many: 7."],
+                        "“One number for each fish. The last number tells how many: 7.”", [{"k": "objects", "kind": "fish", "n": 7}, {"k": "tenframe", "count": 7}])),
+        (None, None, _S(["Make 4 dots with counters: 2 on top, 2 below.", "Cover them. Lift your hand for a second. Say how many."], ["Look at the dice: a square of dots.", "2 and 2: 4."],
+                        "“2 and 2 make a square: 4. We see it without counting.”", [{"k": "dotcards", "n": 4, "flash": 2}, {"k": "dice", "n": 1, "value": 4}])),
+    ],
+    "ido": [(None, None, _two(4, 4, "toy fish")), (None, None, _two(2, 3, "shells"))],
+    "wedo": [(None, None, _two(2, 4, "flowers")), (None, None, _two(3, 3, "flowers")), (None, None, _two(3, 4)), (None, None, _two(5, 3, "counters (fish and stars)"))],
+    "youdo": [(None, None, _two(1, 3)), (None, None, _two(4, 1, "toy fish")), (None, None, _two(5, 1, "toy fish")), (None, None, _two(3, 5, "flowers"))],
+    "exit": [(None, None, _two(2, 5))],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the fingers.", steps=["Touch each finger.", "Say one number for each.", "The last number is how many: 5."],
+          point="One hand has 5 fingers. The last number we say tells how many.", ell="Frame: “There are 5 fingers.”", tier2="Show your own hand. Count the fingers.",
+          watch="Missing the thumb. Response: “The thumb counts too.”", tools=[{"k": "fingers", "n": 5}],
+          support=_S(["Hold up 1 hand.", "Touch each finger and count: 1 to 5."], ["Draw around your hand.", "Number each finger."],
+                     "“1 hand is 5 fingers.”", [{"k": "fingers", "n": 5}, {"k": "dotcards", "n": 5}])),
+    _gd26(intro="In this box we find the double.", steps=["Look at each pair of dice.", "Find 2 dice that are the same.", "Circle 2 and 2."],
+          point="A double is 2 groups that are the same: 2 and 2.", ell="Frame: “2 and 2 is a double.”", tier2="Put counters on each dice.",
+          watch="Circling 2 and 1. Response: “Are they the same?”", tools=[{"k": "dice", "n": 2, "values": [2, 2], "doubles": True}],
+          support=_S(["Make 2 dots and 2 dots with counters.", "Make 2 dots and 1 dot.", "Which pair is the same?"], ["Draw a line from each dot to a dot on the other dice.", "None left over: a double."],
+                     "“Same on both sides: a double.”", [{"k": "dice", "n": 2, "values": [2, 2], "doubles": True}, {"k": "dotcards", "n": 4, "layout": "domino", "parts": [2, 2]}])),
+    _gd26(intro="In this box we count how many stones fill the jug.", steps=["Look at the jug.", "Count the stones: 3.", "Circle 3."],
+          point="We count the stones that fill the jug: 3 stones.", ell="Frame: “3 stones fill the jug.”", tier2="Drop real stones in a cup and count.",
+          watch="Circling 4. Response: “Touch each stone once.”", tools=[{"k": "jug", "scale": False, "jugs": [1, 0]}, {"k": "counters", "n": 3}],
+          support=_S(["Drop stones into a small cup until it is full.", "Tip them out and count: 3."], ["Point to each stone in the picture.", "Count: 3."],
+                     "“3 stones fill the jug.”", [{"k": "counters", "n": 3}])),
+    _gd26(intro="In this box we find the day picture.", steps=["Look at the 2 pictures.", "Find the sun.", "Circle the day picture."],
+          point="In the day we see the sun. At night we see the moon.", ell="Frame: “This is day. I see the sun.”", tier2="Look out of the window.",
+          watch="Circling the moon. Response: “What do we see in the day?”", tools=[{"k": "clock", "time": "10:00", "digital": False}],
+          support=_S(["Hold up a sun card and a moon card.", "Say: “day” for the sun, “night” for the moon."], ["Point to the sun.", "Circle the picture with the sun."],
+                     "“Sun is day. Moon is night.”", [{"k": "clock", "time": "10:00", "digital": False}])),
+]

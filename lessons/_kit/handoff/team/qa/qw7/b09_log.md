@@ -53,3 +53,9 @@
 - [tools] exit 1 and 2 had no tools -> pattern maker AAB / AB + the 2D shapes; 3D shape tools named "pyramid" (not a tool shape) -> "square pyramid"
 - [support] support cards on 19 problems (real shapes in a row, a hoop round each repeating unit, say what comes next; draw and ring the unit) + 4 warm4_guides; tools preloaded (patternmaker with the problem's unit and blanks, shapes2d / shapes3d with the problem's shapes; warm: balls 7, unitmeasure pencils A and B, numbertrack from 7 + tenframe, shapes3d cube / sphere / cone)
 - audit 0 missing, check_layout 0 FAIL (same as before: r7 lesson, no layout change)
+
+## K_Recognise_a_half_of_an_object_or_a_shape
+- [tools] Check C (whole cookie) had a generic counters tool -> 2D circle + fraction bar of 2 parts both shaded (the whole); You Do ★★★ 7 (4 strips, 2 shaded) had a generic grid -> fraction bar 4 parts, 2 shaded + rectangle
+- [support] support cards on 19 problems (cut paper copies on the line, lay one part on the other; color the 2 parts, ring the equal ones) + 4 warm4_guides; tools preloaded (shapes2d with the shape and its fold lines, fraction bar 2 halves / 2 parts not shaded, 4 strips; warm: fingers / partwhole 8 = 5 + 3, tenframe 9, shapes2d, hundred multiples of 10 + bundles)
+- practice level checked: warm-up 5 + 3, count 9, triangle, count in 10s to 40 (K): no change
+- audit 0 missing, check_layout 0 FAIL

@@ -51,3 +51,15 @@
 - [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (part-whole bars, rule tables, equal bar 3 × 7, coins; warm-up multchart 12 × 6, number line 4,800 to 4,900, convert m-cm, share bar 35 ÷ 5)
 - answers recomputed (2x + 3; 3; 23; 2x + 3 = 11; 3a = 21; 2n + 5 = 19; 3x = 18; 2y + 4 = 20; False 3x; b); 4c = 12; x + 5 = 9; 4p = 32; a c; 3n − 4 = 11; 5p + 3 = 18; 2x + 6 = 30, 30 − 6 = 2x; True 3; 5b = 35; 4m + 3 = 23): correct
 - audit 0 missing, check_layout 0 FAIL
+
+## G5_Form_expressions
+- mode r7-additions-only; check_layout before edit: 0 FAIL (no layout changes made)
+- [practice-level] warm4 box 2: coordinates of P (5.G.A.1, G5) -> round 4,678 to the nearest 100 = 4,700 (G4)
+- [practice-level] warm4 box 3: 3.6 × 5 (decimal × whole, 5.NBT.B.7) -> ¾ of 20 = 15 (G4 fraction of an amount; calc grid off so the cell is not mostly empty grid)
+- [practice-level] warm4 box 4: 936 ÷ 12 (2-digit divisor, 5.NBT.B.6) -> missing angle on a straight line, 180 − 110 = 70° (G4); guide Rotate line and warm tier2 updated
+- [wording-sped-ell] check A "What comes out?" -> "Find the output."; check B "What is 3 more than 10?" -> "Find 3 more than 10."; wedo 3 "Are they the same?" -> "Then compare them."; youdo 6 "Is Tiny correct?" -> "Circle Yes or No."
+- [spelling-style] youdo 3 "sweets" (UK) -> "stickers" (prompt, bar label, notes, intro line)
+- [tools] {"k": "cube"} with no setup on 9 problems -> picture counters pre-loaded with the problem's green cubes and red ones (objects kind cube); prereq C, exit and youdo 4 got equal / part-whole bars, rectangle with sides shown + bar a, b, a, b
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (function machines, objects cubes/ones, part-whole bars, ruler, number line 8 to 15, bundles 13, equal groups 3 × 4; warm-up multchart 6 × 12, number line 4,600 to 4,700, share bar 20 ÷ 4, angle 180° split 110°)
+- answers recomputed (17; 13; 4; h + 3; 2x + 3; f + 2; 3x + 3; 2x and x + 2; 5y + 4; 3x + 5; x + 3; s + 5; n + 4, 2n, 3n; 6b + 1; No; 3x + 2; 2a + 2b; y + 5, 2y; 5a + 2): correct
+- audit 0 missing, check_layout 0 FAIL
