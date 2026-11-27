@@ -750,7 +750,8 @@
    "sheet": "lessons/g1-lines-of-symmetry-on-shapes/sheet.pdf",
    "slides": 16,
    "wrm": "WRM Year 2 · Autumn Block 3 · Step 5",
-   "ccss": "1.G.A.1, 4.G.A.3"
+   "ccss": "1.G.A.1, 4.G.A.3",
+   "enrichment": true
   },
   {
    "id": "G1_Make_a_pound",
@@ -1178,7 +1179,8 @@
    "sheet": "lessons/g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10/sheet.pdf",
    "slides": 16,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 12",
-   "ccss": "1.OA.C.6, 2.NBT.B.5"
+   "ccss": "1.OA.C.6, 2.NBT.B.5",
+   "enrichment": true
   },
   {
    "id": "G1_Subtract_across_10",
@@ -1200,7 +1202,8 @@
    "extra": "lessons/g1-subtract-from-a-10/extra.pdf",
    "slides": 16,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 11",
-   "ccss": "1.OA.C.6, 2.NBT.B.5"
+   "ccss": "1.OA.C.6, 2.NBT.B.5",
+   "enrichment": true
   },
   {
    "id": "G1_Subtract_two_2digit_across_10",
@@ -1211,7 +1214,8 @@
    "extra": "lessons/g1-subtract-two-2-digit-numbers-across-a-10/extra.pdf",
    "slides": 22,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 18",
-   "ccss": "1.NBT.C.6, 2.NBT.B.5"
+   "ccss": "1.NBT.C.6, 2.NBT.B.5",
+   "enrichment": true
   },
   {
    "id": "G1_Subtract_two_2digit_not_across_10",
@@ -1222,7 +1226,8 @@
    "extra": "lessons/g1-subtract-two-2-digit-numbers-not-across-a-10/extra.pdf",
    "slides": 22,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 17",
-   "ccss": "1.NBT.C.6, 2.NBT.B.5"
+   "ccss": "1.NBT.C.6, 2.NBT.B.5",
+   "enrichment": true
   },
   {
    "id": "G1_Tables",
@@ -3105,7 +3110,8 @@
    "sheet": "lessons/g3-add-fractions-and-mixed-numbers/sheet.pdf",
    "slides": 17,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 12",
-   "ccss": "3.NF.A.1, 4.NF.B.3"
+   "ccss": "3.NF.A.1, 4.NF.B.3",
+   "enrichment": true
   },
   {
    "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
@@ -3138,7 +3144,8 @@
    "extra": "lessons/g3-add-two-or-more-fractions/extra.pdf",
    "slides": 24,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 11",
-   "ccss": "3.NF.A.1, 4.NF.B.3"
+   "ccss": "3.NF.A.1, 4.NF.B.3",
+   "enrichment": true
   },
   {
    "id": "G3_Add_up_to_two_4_digit_numbers_no_exchange",
@@ -3236,7 +3243,8 @@
    "sheet": "lessons/g3-compare-and-order-mixed-numbers/sheet.pdf",
    "slides": 17,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 5",
-   "ccss": "3.NF.A.3, 4.NF.A.2"
+   "ccss": "3.NF.A.3, 4.NF.A.2",
+   "enrichment": true
   },
   {
    "id": "G3_Compare_and_order_non_unit_fractions",
@@ -3355,7 +3363,8 @@
    "sheet": "lessons/g3-convert-mixed-numbers-to-improper-fractions/sheet.pdf",
    "slides": 17,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 7",
-   "ccss": "3.NF.A.1, 4.NF.B.3.B"
+   "ccss": "3.NF.A.1, 4.NF.B.3.B",
+   "enrichment": true
   },
   {
    "id": "G3_Convert_to_the_24_hour_clock",
@@ -3387,7 +3396,8 @@
    "sheet": "lessons/g3-count-beyond-1/sheet.pdf",
    "slides": 17,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 2",
-   "ccss": "3.NF.A.1"
+   "ccss": "3.NF.A.1",
+   "enrichment": true
   },
   {
    "id": "G3_Count_squares",
@@ -3627,7 +3637,8 @@
    "sheet": "lessons/g3-estimate-on-a-number-line-to-10000/sheet.pdf",
    "slides": 17,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 10",
-   "ccss": "3.NBT.A.1"
+   "ccss": "3.NBT.A.1",
+   "enrichment": true
   },
   {
    "id": "G3_Estimate_with_money",
@@ -3659,7 +3670,8 @@
    "sheet": "lessons/g3-find-1-10-100-1000-more-or-less/sheet.pdf",
    "slides": 16,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 8",
-   "ccss": "2.NBT.B.8, 4.NBT.A.1"
+   "ccss": "2.NBT.B.8, 4.NBT.A.1",
+   "enrichment": true
   },
   {
    "id": "G3_Find_missing_lengths_in_rectilinear_shapes",
@@ -4021,7 +4033,8 @@
    "sheet": "lessons/g3-number-line-to-10000/sheet.pdf",
    "slides": 17,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 9",
-   "ccss": "3.NBT.A.1"
+   "ccss": "3.NBT.A.1",
+   "enrichment": true
   },
   {
    "id": "G3_Number_lines_with_mixed_numbers",
@@ -4032,7 +4045,8 @@
    "extra": "lessons/g3-number-lines-with-mixed-numbers/extra.pdf",
    "slides": 20,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 4",
-   "ccss": "3.NF.A.2"
+   "ccss": "3.NF.A.2",
+   "enrichment": true
   },
   {
    "id": "G3_Order_decimals",
@@ -4065,7 +4079,8 @@
    "extra": "lessons/g3-partition-a-mixed-number/extra.pdf",
    "slides": 20,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 3",
-   "ccss": "3.NF.A.1, 4.NF.B.3"
+   "ccss": "3.NF.A.1, 4.NF.B.3",
+   "enrichment": true
   },
   {
    "id": "G3_Partition_decimals",
@@ -4262,7 +4277,8 @@
    "sheet": "lessons/g3-represent-numbers-to-10000/sheet.pdf",
    "slides": 17,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 5",
-   "ccss": "4.NBT.A.2"
+   "ccss": "4.NBT.A.2",
+   "enrichment": true
   },
   {
    "id": "G3_Roman_numerals",
@@ -4272,7 +4288,8 @@
    "sheet": "lessons/g3-roman-numerals/sheet.pdf",
    "slides": 17,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 13",
-   "ccss": "Enrichment (UK curriculum, no CCSS)"
+   "ccss": "Enrichment (UK curriculum, no CCSS)",
+   "enrichment": true
   },
   {
    "id": "G3_Round_to_the_nearest_1000",
@@ -4360,7 +4377,8 @@
    "extra": "lessons/g3-subtract-from-mixed-numbers/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 15",
-   "ccss": "3.NF.A.1, 4.NF.B.3"
+   "ccss": "3.NF.A.1, 4.NF.B.3",
+   "enrichment": true
   },
   {
    "id": "G3_Subtract_from_whole_amounts",
@@ -4371,7 +4389,8 @@
    "extra": "lessons/g3-subtract-from-whole-amounts/extra.pdf",
    "slides": 22,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 14",
-   "ccss": "3.NF.A.1, 4.NF.B.3"
+   "ccss": "3.NF.A.1, 4.NF.B.3",
+   "enrichment": true
   },
   {
    "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
@@ -4414,7 +4433,8 @@
    "sheet": "lessons/g3-subtract-two-fractions/sheet.pdf",
    "slides": 17,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 13",
-   "ccss": "3.NF.A.1, 4.NF.B.3"
+   "ccss": "3.NF.A.1, 4.NF.B.3",
+   "enrichment": true
   },
   {
    "id": "G3_Tenths_as_decimals",
@@ -4479,7 +4499,8 @@
    "sheet": "lessons/g3-thousands/sheet.pdf",
    "slides": 17,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 4",
-   "ccss": "4.NBT.A.1, 4.NBT.A.2"
+   "ccss": "4.NBT.A.1, 4.NBT.A.2",
+   "enrichment": true
   },
   {
    "id": "G3_Translate_on_a_grid",
@@ -6795,7 +6816,8 @@
    "sheet": "lessons/g5-form-expressions/sheet.pdf",
    "slides": 16,
    "wrm": "WRM Year 6 · Spring Block 2 · Step 3",
-   "ccss": "6.EE.A.2.A"
+   "ccss": "6.EE.A.2.A",
+   "enrichment": true
   },
   {
    "id": "G5_Form_ordered_pairs",
@@ -7773,13 +7795,13 @@
   {
    "id": "K_Add_by_counting_on_within_20",
    "grade": "K",
-   "title": "Add by counting on within 20",
+   "title": "Add by counting on within 10",
    "path": "lessons/k-add-by-counting-on-within-20/",
    "sheet": "lessons/k-add-by-counting-on-within-20/sheet.pdf",
    "extra": "lessons/k-add-by-counting-on-within-20/extra.pdf",
    "slides": 24,
    "wrm": "WRM Year 1 · Spring Block 2 · Step 1",
-   "ccss": "K.OA.A.1, 1.OA.C.6"
+   "ccss": "K.OA.A.2, K.OA.A.1, K.CC.A.2"
   },
   {
    "id": "K_Add_equal_groups",
@@ -7790,7 +7812,8 @@
    "extra": "lessons/k-add-equal-groups/extra.pdf",
    "slides": 23,
    "wrm": "WRM Year 1 · Summer Block 1 · Step 5",
-   "ccss": "K.OA.A.1, 3.OA.A.1 (readiness)"
+   "ccss": "K.OA.A.1, 3.OA.A.1 (readiness)",
+   "enrichment": true
   },
   {
    "id": "K_Add_ones_using_number_bonds",
@@ -7801,7 +7824,8 @@
    "extra": "lessons/k-add-ones-using-number-bonds/extra.pdf",
    "slides": 23,
    "wrm": "WRM Year 1 · Spring Block 2 · Step 2",
-   "ccss": "K.OA.A.1, 1.OA.C.6"
+   "ccss": "K.OA.A.1, 1.OA.C.6",
+   "enrichment": true
   },
   {
    "id": "K_Add_or_subtract_1_or_2",
@@ -7875,7 +7899,8 @@
    "extra": "lessons/k-compare-any-two-numbers/extra.pdf",
    "slides": 24,
    "wrm": "WRM Year 1 · Summer Block 4 · Step 7",
-   "ccss": "1.NBT.B.3"
+   "ccss": "1.NBT.B.3",
+   "enrichment": true
   },
   {
    "id": "K_Compare_capacity",
@@ -7952,7 +7977,8 @@
    "extra": "lessons/k-compare-numbers-with-the-same-number-of-tens/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 1 · Summer Block 4 · Step 6",
-   "ccss": "1.NBT.B.2, 1.NBT.B.3"
+   "ccss": "1.NBT.B.2, 1.NBT.B.3",
+   "enrichment": true
   },
   {
    "id": "K_Compare_volume",
@@ -8040,7 +8066,8 @@
    "extra": "lessons/k-count-in-2s/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 1 · Summer Block 1 · Step 1",
-   "ccss": ""
+   "ccss": "",
+   "enrichment": true
   },
   {
    "id": "K_Count_in_5s",
@@ -8051,7 +8078,8 @@
    "extra": "lessons/k-count-in-5s/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 1 · Summer Block 1 · Step 3",
-   "ccss": "2.NBT.A.2"
+   "ccss": "2.NBT.A.2",
+   "enrichment": true
   },
   {
    "id": "K_Count_in_coins",
@@ -8062,7 +8090,8 @@
    "extra": "lessons/k-count-in-coins/extra.pdf",
    "slides": 18,
    "wrm": "WRM Year 1 · Summer Block 5 · Step 4",
-   "ccss": ""
+   "ccss": "",
+   "enrichment": true
   },
   {
    "id": "K_Count_objects",
@@ -8236,7 +8265,8 @@
    "extra": "lessons/k-find-a-half-of-a-quantity/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 1 · Summer Block 2 · Step 4",
-   "ccss": ""
+   "ccss": "",
+   "enrichment": true
   },
   {
    "id": "K_Find_a_half_of_an_object_or_a_shape",
@@ -8247,7 +8277,8 @@
    "extra": "lessons/k-find-a-half-of-an-object-or-a-shape/extra.pdf",
    "slides": 23,
    "wrm": "WRM Year 1 · Summer Block 2 · Step 2",
-   "ccss": "1.G.A.3"
+   "ccss": "1.G.A.3",
+   "enrichment": true
   },
   {
    "id": "K_Find_a_part",
@@ -8269,7 +8300,8 @@
    "extra": "lessons/k-find-a-quarter-of-a-quantity/extra.pdf",
    "slides": 23,
    "wrm": "WRM Year 1 · Summer Block 2 · Step 8",
-   "ccss": "K.OA.A.3 (readiness), 1.G.A.3 (readiness)"
+   "ccss": "K.OA.A.3 (readiness), 1.G.A.3 (readiness)",
+   "enrichment": true
   },
   {
    "id": "K_Find_a_quarter_of_an_object_or_a_shape",
@@ -8280,7 +8312,8 @@
    "extra": "lessons/k-find-a-quarter-of-an-object-or-a-shape/extra.pdf",
    "slides": 22,
    "wrm": "WRM Year 1 · Summer Block 2 · Step 6",
-   "ccss": "1.G.A.3"
+   "ccss": "1.G.A.3",
+   "enrichment": true
   },
   {
    "id": "K_Find_and_make_number_bonds_to_20",
@@ -8291,7 +8324,8 @@
    "extra": "lessons/k-find-and-make-number-bonds-to-20/extra.pdf",
    "slides": 23,
    "wrm": "WRM Year 1 · Spring Block 2 · Step 3",
-   "ccss": "K.OA.A.1, 1.OA.C.6"
+   "ccss": "K.OA.A.1, 1.OA.C.6",
+   "enrichment": true
   },
   {
    "id": "K_Full_and_empty",
@@ -8335,7 +8369,8 @@
    "extra": "lessons/k-hours-minutes-and-seconds/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 1 · Summer Block 6 · Step 4",
-   "ccss": "1.MD.B.3"
+   "ccss": "1.MD.B.3",
+   "enrichment": true
   },
   {
    "id": "K_Introduce_parts_and_wholes",
@@ -8367,7 +8402,8 @@
    "extra": "lessons/k-make-arrays/extra.pdf",
    "slides": 19,
    "wrm": "WRM Year 1 · Summer Block 1 · Step 6",
-   "ccss": "K.CC.B.5, 2.OA.C.4"
+   "ccss": "K.CC.B.5, 2.OA.C.4",
+   "enrichment": true
   },
   {
    "id": "K_Make_doubles",
@@ -8389,7 +8425,8 @@
    "extra": "lessons/k-make-equal-groups-grouping/extra.pdf",
    "slides": 22,
    "wrm": "WRM Year 1 · Summer Block 1 · Step 8",
-   "ccss": ""
+   "ccss": "",
+   "enrichment": true
   },
   {
    "id": "K_Make_equal_groups_sharing",
@@ -8422,7 +8459,8 @@
    "extra": "lessons/k-measure-length-in-centimetres/extra.pdf",
    "slides": 24,
    "wrm": "WRM Year 1 · Spring Block 4 · Step 3",
-   "ccss": "K.MD.A.1, 2.MD.A.1"
+   "ccss": "K.MD.A.1, 2.MD.A.1",
+   "enrichment": true
   },
   {
    "id": "K_Measure_length_using_objects",
