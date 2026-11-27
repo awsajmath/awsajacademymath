@@ -385,7 +385,7 @@ or r7_fail_ids.txt): G3_Convert_between_analogue_and_digital_times, G3_Describe_
 G3_Equivalent_fractions_on_a_number_line (6 pages), G3_Lines_of_symmetry, G3_Subtract_from_mixed_numbers (6 pages),
 G3_Subtract_from_whole_amounts (6 pages), G3_Understand_the_whole (6 pages), G3_Triangles, G3_Quadrilaterals,
 G4_3D_shapes, G4_Area_of_compound_shapes, G4_Points_lines_line_segments_and_rays, G4_Regular_and_irregular_polygons,
-G4_Translation, G4_Understand_and_use_degrees. All money-unit, G5 and the two rewritten G4 x/÷ lessons: 0 FAIL.
+G4_Translation, G4_Understand_and_use_degrees, G3_Convert_mixed_numbers_to_improper_fractions (6 pages) and G3_Tenths_as_fractions (both already in rerender_fails_*.txt). All money-unit, G5 and the two rewritten G4 x/÷ lessons: 0 FAIL.
 
 ## 6. For Tim to decide
 1. **Money in G3:** your 24 Nov rule (G3 coins "0.25", amounts "QR 1.25") is replaced by "QR 1 and 25 dh" in G3, decimals
