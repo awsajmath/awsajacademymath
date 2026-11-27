@@ -26,6 +26,35 @@ Two tools at once (Tim, 24 Nov): several tools can be open together (e.g. the co
 📄 Sheet (S): the student sheet page by page, to write on with the same pens; printing a marked copy is in the top bar's 🖨 Print menu.
 📘 Guide (G): a sidebar with Guide D notes for this problem, this part of the lesson, or the whole guide.
 💬 Feedback (K): a note on the exact slide or sheet page, sent to the tracker (see `_kit/TRACKER_FEEDBACK.md`).
+Player rules (Tim, 25 to 27 Nov; built on pl1):
+- Tool windows: drag the title bar (or the frame) to MOVE; the size never changes while dragging. Resize only with the
+  round blue ⇲ handle at the bottom-right corner (or A− / A+). A window is always kept on screen, below the top bar and
+  above the toolbar, so its ✕ and the other buttons can always be reached; its body scrolls if it is bigger than the
+  screen. Dragging a docked (side by side) tool floats it. Each tool window has 💬: feedback about that tool, with the
+  lesson, slide, problem (data-q id and label, e.g. "You Do 3") and the tool's key and loaded values filled in.
+- One teacher guide only. It sits at the side, the top or the bottom (◧ ⬒ ⬓ on the guide's title bar, or ⚙ Settings;
+  remembered). The slide or sheet shrinks so the guide never covers it. Zoom to the problem uses the same guide
+  (it opens it if it was closed, and closes it again on zoom out); there is no second notes strip.
+- The whole current problem is always visible: a slide, or a problem box on it, whose content runs past its edge is
+  scaled down to fit (player.js fitSlide).
+- Visual / concrete support card (lessons._gd(support=...), `<details class="gsupport">`): a green card at the end of
+  the problem's note, closed until tapped; its tools open pre-loaded like the others. Printed teacher wording shows it
+  (Cards: a green box in the card; Table: a row under the problem).
+- Warm-up: L['warm4_guides'] = 4 _gd(...) (or a warm4 box's own 'guide') gives each box its own note and tools
+  (guide panel and data-q warm-0..3 on the sheet); boxes without one use L['warm_guide'].
+- Feedback (slide 💬 and tool 💬): "Feedback on: <problem>" with its words, a tick to confirm it is about that problem,
+  quick tags (Too hard, Too easy, Mistake / error, Tool problem, Wording, Other) and a note. See TRACKER_FEEDBACK.md.
+- Print (🖨 in the top bar, or lessons/<slug>/#print, or 🖨 Print… in the site's READY popup): tick Warm-up /
+  prerequisites, Lesson (student sheet), Extra Practice, Teacher wording (Lesson / Extra Practice; Cards or Table);
+  presets Lesson only and Everything; "Open in new tab" builds ONE document (from sheet.html / extra.html, or the
+  PDF pages as pictures) to print or save as PDF. Original sheet page numbers are kept.
+- Pen (Promethean board): Pointer Events with coalesced points, no page scroll or zoom while a pen tool is on, palm
+  rejection (one drawing pointer; a stylus beats a finger; a big contact or a finger just after the stylus is
+  ignored; two fingers scroll the student sheet), canvases drawn at the screen's real resolution and redrawn from the
+  strokes on resize. On a touch screen a big pen palette (60 px buttons: pointer, pen, highlighter, eraser, 4 colors,
+  size, undo, clear, ⇆ side) stays at the edge; with a mouse it shows while a pen tool is on. Default pen 8 px.
+- Tests: lessons/_kit/handoff/team/tests/pl1_player_test.js, pl1_pen_test.js, tools_preload_test.js (serve the repo
+  root with python3 -m http.server).
 Marks and pieces are saved in that browser only. Link to a slide with `#slide=8`, to the sheet with `#sheet`.
 
 ## Tool setup keys
