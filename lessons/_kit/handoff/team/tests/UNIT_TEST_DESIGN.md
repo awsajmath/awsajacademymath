@@ -470,3 +470,7 @@ Size: about 1,600 student items (160 K-G5 tests x ~10) plus 18 PK cards; the lad
 5. **Keys**: A: plain links on the site like the sheets. B: only for signed-in teachers.
 6. **PK**: A: observation cards, no written test. B: a 1-page picture test for the last 4 PK units.
 7. **Pilot**: A: the place value strand (G2 and G4 samples above first). B: the units coming up next (W12-W14).
+
+## Tim's answers (27 Nov): "you can do everything as recommended"
+All seven decisions take the recommended choice (A): 1 test lengths as proposed; 2 pre-test on day 1 of the unit in place of the warm-up; 3 read aloud always allowed, K-G2 always read aloud; 4 scores in the My Teaching tracker; 5 keys as plain links on the site; 6 PK observation cards, no written test; 7 pilot = the place value strand.
+Next: build plan steps 1-2 for the place value strand only (blueprints + 14 tests + 1 ladder) as the pilot for Tim's in-depth review; other strands wait for that review.

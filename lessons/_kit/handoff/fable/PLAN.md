@@ -58,6 +58,6 @@ A teacher on a Promethean board moves smoothly through a lesson. The current pro
 
 ## Decisions for Tim
 
-1. Approve this plan and its order.
-2. Choose the start date for the Fable audit (stage 3). Suggested: after the weekly usage reset, about 3 Dec, once stage 0 is live.
+1. ~~Approve this plan and its order.~~ Approved (27 Nov, "do everything as recommended").
+2. ~~Start date for the Fable audit~~ After the weekly usage reset, about 3 Dec, once stage 0 is live (recommended, accepted).
 3. Skim the top 10 planned-tool specs (stage 1b) before Fable sees them.
