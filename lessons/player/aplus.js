@@ -727,7 +727,7 @@
     }
     function problemScreenRect() {
       if (view === 'slides') {
-        const ps = P.probs(), k = P.pick(), el = !released && ps.length > 1 && k >= 0 ? ps[k] : stage;
+        const ps = P.probs(), k = P.pick(), el = P.popOpen() ? $('#ydpop') : !released && ps.length > 1 && k >= 0 ? ps[k] : stage;
         const r = el.getBoundingClientRect(); return { x: r.left, y: r.top, w: r.width, h: r.height };
       }
       const f = view === 'pdf' ? $('.apfocus', pdfCam) : $('.sfocus', sheetCam);
@@ -1306,7 +1306,7 @@
       const slideChanged = lastKey.split(':')[0] !== String(N.cur());
       lastKey = key; if (slideChanged) released = false;
       if (P.pick() >= 0 && !slideChanged) released = false;
-      if (view === 'slides') { animNext = true; N.fit(); setTimeout(() => { Object.values(W).forEach(w => { if (w.where === 'overlay') placeOverlay(w); }); camHTML(); }, DUR + 30); }
+      if (view === 'slides') layout(true);          // the camera column comes and goes with the slide's boxes (and the You Do pop-up)
       renderBits();
     }).observe(stage, { subtree: true, attributes: true, attributeFilter: ['class', 'hidden'] });
     // keys: G = the guide tab (one guide only, in the deck), C = Contents; the player still has the rest
