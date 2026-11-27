@@ -182,17 +182,6 @@ L = dict(
     ican="I can double a number (× 2) and halve a number (÷ 2).",
     ccss="2.OA.C.3, 3.OA.A.1, 3.OA.A.2",
     wrm="WRM Year 2 · Spring Block 2 · Step 11",
-    warm_domains=["Number", "Subtract", "Time", "Money"],
-    warm=[
-        dict(low=dict(q=f'<p class="big">10 less than 64 = {SBOX}</p>', a="54", slide="10 less than 64 = ___"),
-             high=dict(q=f'<p class="big">100 more than 860 = {SBOX}</p>', a="960", slide="100 more than 860 = ___")),
-        dict(low=dict(q=f'<p class="big">57 − 23 = {SBOX}</p>', a="34", slide="57 − 23 = ___"),
-             high=dict(q=f'<p class="big">70 − 34 = {SBOX}</p>', a="36", slide="70 − 34 = ___")),
-        dict(low=dict(q=f'<p class="big">1 hour after 11 o’clock is {SBOX} o’clock</p>', a="12", slide="1 hour after 11 o’clock is ___ o’clock"),
-             high=dict(q=f'Quarter past 4 is 4:{SBOX}', a="15", slide="Quarter past 4 is 4:___")),
-        dict(low=dict(q=f'A dime and 4 pennies = {SBOX}¢', a="14¢", slide="A dime and 4 pennies = ___¢"),
-             high=dict(q=f'A quarter, a dime and 3 pennies = {SBOX}¢', a="38¢", slide="A quarter, a dime and 3 pennies = ___¢")),
-    ],
     prereq=[
         dict(q=f'<p class="big">16 ÷ 2 = {SBOX}</p>', a="8", slide="16 ÷ 2 = ___"),
         dict(q=f'<p class="big">6 + 6 = {SBOX}</p>', a="12", slide="6 + 6 = ___"),
@@ -206,11 +195,11 @@ L = dict(
         stem="Double ___ is ___.  Half of ___ is ___.",
     ),
     ido=[
-        dict(prompt="Double 4.", svg=pair(tframes(4), tframes(4, 4), "double"),
+        dict(prompt="Double 4.", svg=pair(tframes(4), tframes(4, 4), "double", v=True),
              work=frame(f'4 + 4 = {BOX}') + frame(f'4 × 2 = {BOX}') + frame(f'Double 4 = {BOX}'),
              a="4 + 4 = 8, 4 × 2 = 8, double 4 = 8",
              notes="DO: Point to the 4 red counters. SAY: 'Double means the same amount again.' Add 4 yellow counters, one at a time. SAY: '4 and 4 more. 4 + 4 = 8. That is 2 lots of 4: 4 × 2 = 8. Double 4 is 8.' ASK: 'Did we add 2, or the same amount again?'"),
-        dict(prompt="Half of 8.", svg=pair(tframes(8), halves(8), "halve"),
+        dict(prompt="Half of 8.", svg=pair(tframes(8), halves(8), "halve", v=True),
              work=frame(f'8 ÷ 2 = {BOX}') + frame(f'Half of 8 = {BOX}'),
              a="8 ÷ 2 = 4, half of 8 = 4",
              notes="DO: Deal the 8 counters one by one into 2 boxes: 'one for you, one for you.' SAY: 'Are the 2 parts equal? Yes: 4 and 4. Half of 8 is 4. 8 ÷ 2 = 4.' ASK: 'Is half of 8 the same as 8 take away 2?' (No: 8 - 2 = 6.)"),
@@ -220,13 +209,13 @@ L = dict(
              svg=svg.stack(labelled("A", pair(tframes(3), tframes(3, 3))), labelled("B", pair(tframes(3), tframes(3, 2))), gap=18),
              work=choices(["A", "B"]), a="A (3 and 3 more = 6). B only adds 2.",
              notes="ASK: 'In A, how many red? How many yellow? Same amount again?' Then B: '3 red, 2 yellow. Is that the same amount again?' Students point, then say: 'A shows doubling. B adds 2.'"),
-        dict(wide=True, prompt="Double 6.", svg=roomy(pair(tframes(6, cell=34), tframes(6, 6, cell=34), "double")),
-             work=frame(f'6 + 6 = {BOX}{SP}6 × 2 = {BOX}{SP}Double 6 = {BOX}'),
+        dict(prompt="Double 6.", svg=pair(tframes(6), tframes(6, 6), "double", v=True),
+             work=frame(f'6 + 6 = {BOX}') + frame(f'6 × 2 = {BOX}') + frame(f'Double 6 = {BOX}'),
              a="6 + 6 = 12, 6 × 2 = 12, double 6 = 12",
              notes="Partners: A says 'double 6 is 6 + 6', B says 'that is 6 × 2'. Count the counters together to check: 12."),
-        dict(wide=True, prompt="Half of 12. Then find the missing number.", svg=roomy(pair(tframes(12, cell=34), halves(12, r=13, gap=33), "halve")),
-             work=frame(f'12 ÷ 2 = {BOX}{SP}Half of 12 = {BOX}{SP}So double {BOX} = 12'),
-             a="12 ÷ 2 = 6, half of 12 = 6, so double 6 = 12",
+        dict(prompt="Half of 12. Then find the missing number.", svg=pair(tframes(12), halves(12, r=11, gap=28), "halve", v=True),
+             work=frame(f'12 ÷ 2 = {BOX}') + frame(f'Double {BOX} = 12'),
+             a="12 ÷ 2 = 6, so double 6 = 12",
              notes="Deal the 12 counters into 2 boxes together: 'one for you, one for you.' ASK: 'Are the 2 parts equal?' Choral: 'Half of 12 is 6. 12 ÷ 2 = 6.' THINK ALOUD: 'Double what is 12? Halving undoes doubling. Half of 12 is 6, so double 6 is 12.'"),
         dict(prompt="Double 4 is 8. So what is double 40?", svg=pair(rods(4), rods(8), "double"),
              work=frame(f'Double 4 = {BOX}') + frame(f'Double 40 = {BOX}'),
@@ -236,15 +225,15 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Draw the double. Complete.", svg=pair(cubes_box(5), cubes_box(0, w=310), write=True, v=True),
              work=frame(f'Double 5 = {BOX}'), a="Draw 5 more cubes (10 in all). Double 5 = 10"),
-        dict(stars=1, prompt="Complete.",
-             work=frame('Double 7 = 7 + 7') + frame(f'Double 7 = {BOX} × 2') + frame(f'Double 7 = {BOX}'), a="7 · 14"),
-        dict(stars=1, prompt="Draw counters to show half of 6.", svg=pair(tframes(6), halves(6, show=False), "halve", write=True, v=True),
+        dict(stars=1, prompt="Complete. Double 7 is 7 + 7.",
+             work=frame(f'Double 7 = {BOX} × 2') + frame(f'Double 7 = {BOX}'), a="7 · 14"),
+        dict(stars=1, prompt="Draw counters to show half of 6.", svg=pair(tframes(6), halves(6, show=False), "halve", write=True),
              work=frame(f'Half of 6 = {BOX}'), a="3 in each box. Half of 6 = 3"),
         dict(stars=2, prompt="Max says half of 18 is 16. Is Max correct?",
-             svg=svg.stack(svg.speech("Max", "Half of 18 is 16.", 180), pair(tframes(18), tframes(16)), gap=10),
+             svg=svg.stack(svg.speech("Max", "Half of 18 is 16.", 200), tframes(18), gap=10),
              work=yes_no() + frame(f'Half of 18 = {BOX}'), a="No. Max took away 2. Half of 18 = 9"),
         dict(stars=2, prompt="Complete.",
-             work=frame(f'Half of 14 = 14 ÷ {BOX}') + frame(f'Half of 14 = {BOX}') + frame(f'Half of 4 = {BOX}'), a="2 · 7 · 2"),
+             work=frame(f'14 ÷ 2 = {BOX}') + frame(f'Half of 4 = {BOX}'), a="7 · 2"),
         dict(stars=2, prompt="Work out.",
              work=frame(f'Double 20 = {BOX}') + frame(f'Half of 60 = {BOX}') + frame(f'Double 50 = {BOX}'), a="40 · 30 · 100"),
         dict(stars=3, prompt="Is Jo correct?",
@@ -271,7 +260,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> double = × 2, the same amount again (not + 2). Half = ÷ 2, 2 equal parts (not - 2). They undo each other.</div>
 <h4>Key model</h4><p>Ten frames: fill the same amount again to double; deal the counters into 2 equal boxes to halve.</p>
 <h4>Avoid</h4><p>Halving odd numbers (no equal whole parts yet). Teaching “half” as a fraction of a shape here.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, subtract, time, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add facts, place value, money in dirhams, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>A ÷ 2 fact: 16 ÷ 2.</li><li>Add a number to itself: 6 + 6.</li><li>Equal parts: “Are the two parts equal?”</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot recall × 2 / ÷ 2 facts or add a number to itself, doubling and halving have no anchor. Secure these first: rehearse on a 2s track and run the TA pre-teach.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>double</b> = the same amount again (× 2)</li><li><b>half</b> = one of 2 equal parts (÷ 2)</li><li><b>inverse</b> = it undoes</li></ul>
@@ -286,10 +275,14 @@ L["guide"] = {
 <h4>Skip if overloaded</h4><p>Protect: double = × 2 and half = ÷ 2 with a ten frame, and the inverse link. Leave double 20 / half of 60 and the ★★★ missing numbers until the concrete model is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Double 8 = 16: 8 + 8 and 8 × 2. Shows: doubling as + same and × 2.</li><li>Half of 10 = 5: 10 ÷ 2 = 5. Shows: halving as ÷ 2 into 2 equal parts.</li></ul>
 <h4>Show call</h4><p>Show “Double ? = 18”. “How can halving help you find the missing number?” Draw out double and halve as inverses.</p>""",
-    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“Double ___ is ___. It is ___ × 2.” “Half of ___ is ___. It is ___ ÷ 2.” “Halving undoes doubling.”</p><h4>Support</h4><p>Keep ten frames, counters and cubes on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a hundred square, a clock and real coins on the table.")
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier, 3 and 4 harder.",
+    ell="Read each box aloud once. Point to the key word.", tier2="Have ten frames, base 10 blocks, play dirham coins and a clock on the table.",
+    watch="Students who stop at box 1. Response: “Do box 2 next. Then try box 3.”")
 for p, g in zip(L["prereq"], [
     _gd(point="Recall a ÷ 2 fact.", say="“16 ÷ 2? How do you know?”",
         ell="Read “÷ 2” as “shared into 2”. Frame: “16 shared into 2 is ___.”",
@@ -344,8 +337,8 @@ for p, g in zip(L["wedo"], [
         watch="Writing 44 or 48. Response: “Count the rods. 8 tens is…?”",
         stuck="Say it in tens: “double 4 tens is 8 tens.”"),
 ]): p["guide"] = g
-# sheet order: "which shows doubling" beside double 40 (builds on double 4 from I Do), then Double 6 and Half of 12 as full rows
-L["wedo"] = [L["wedo"][i] for i in (1, 2, 0, 3)]
+# sheet order: Double 6, Half of 12, Double 40 (builds on double 4 from I Do), then "which shows doubling"
+L["wedo"] = [L["wedo"][i] for i in (1, 2, 3, 0)]   # 27 Nov: Double 40 before "which shows doubling" (the last We Do is the first to leave the sheet)
 for p, g in zip(L["youdo"], [
     _gd(point="Draw the same amount again.",
         steps="1. Count the cubes: 5. 2. Draw the same number again. 3. Count all of them.",
@@ -413,3 +406,90 @@ for p, g in zip(L["exit"], [
         watch="Writing 8. Response: “Share into 2 equal parts.”",
         reveals="Halving as ÷ 2 into 2 equal parts. Students who write 8 are taking 2 away."),
 ]): p["guide"] = g
+
+# ---------- 27 Nov: new design: 4-box spaced warm-up (practice from Grade 1), student intro, intro + pre-loaded tools
+# and a visual / concrete support card on every problem ----------
+from lessons import coins_svg  # noqa: E402
+
+L["student_intro"] = "In this lesson we will double a number (× 2) and halve a number (÷ 2). Double means the same amount again. Half means 2 equal parts."
+L["warm4"] = [
+    dict(q='<p class="big">9 + 6 =</p>', a="15", slide="9 + 6 = ___", strand="Add facts", when="fluency", calc=True),
+    dict(q=f'Count the tens and ones. Write the number.<div class="vis">{svg.base10(5, 6)}</div><p class="frame">{BOX}</p>', a="56",
+         slide="Count the tens and ones. Write the number. ___", strand="Place value", when="last month"),
+    dict(q=f'Count the money.<div class="vis">{coins_svg([10, 10, 5, 1], grade="Grade 2")}</div><p class="big">{BOX} dirhams</p>', a="26 dirhams",
+         slide="Count the money: 10 dh, 10 dh, 5 dh, 1 dh. ___ dirhams", strand="Money", when="last term"),
+    dict(q=f'Write the time.<div class="vis">{svg.clock(7, 30, r=80)}</div><p class="frame">half past {BOX}</p>', a="half past 7",
+         slide="Write the time. Half past ___", strand="Time", when="last week"),
+]
+L["warm"] = [dict(low=w, high=w) for w in L["warm4"]]
+L["warm_domains"] = [w["strand"] for w in L["warm4"]]
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 9 and 6.", steps=["Start at 9.", "Add 1 to make 10.", "Add 5 more: 15."], point="Make 10 first: 6 is 1 and 5, so 9 + 1 = 10 and 10 + 5 = 15.",
+        ell="Frame: “9 and 6 make ___.”", tier2="2 ten frames: 9 counters and 6 counters.", watch="Writing 14. Response: “Count on from 9: 10, 11, 12, 13, 14, 15.”",
+        tools=[{"k": "tenframe", "count": 9, "count2": 6}],
+        support=dict(concrete=["Put 9 counters in a ten frame.", "Move 1 of the 6 to fill it.", "10 and 5 more: 15."], visual=["Draw a number line.", "Jump 1 from 9 to 10, then 5 to 15."],
+                     say="“Make 10 first.”", ideas="Link: 10 + 6 = 16, so 9 + 6 is 1 less: 15.",
+                     tools=[{"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "jumps": [[9, 10, "+1"], [10, 15, "+5"]]}])),
+    _gd(intro="In this box we count tens and ones.", steps=["Count the rods in 10s: 10, 20, 30, 40, 50.", "Count on the cubes: 51, 52 ... 56.", "Write 56."],
+        point="Each rod is 1 ten. 5 tens and 6 ones is 56.", ell="Frame: “5 tens and 6 ones is ___.”", tier2="Build it with real rods and cubes.",
+        watch="Writing 65 (ones first). Response: “Tens first. How many tens?”", tools=[{"k": "bundles", "tens": 5, "ones": 6}],
+        support=dict(concrete=["Build 5 rods and 6 cubes.", "Count rods in 10s, then cubes in 1s."], visual=["Draw a tens and ones chart.", "Write 5 under T and 6 under O."],
+                     say="“5 tens, 6 ones: 56.”", ideas="Ask: what is 10 more? (66)", tools=[{"k": "pvchart", "cols": ["T", "O"], "digits": 56}])),
+    _gd(intro="In this box we count dirham coins.", steps=["Start with the biggest: 10, 20.", "Add 5: 25.", "Add 1: 26."], point="Count on from the biggest coin so we count fewer steps.",
+        ell="Frame: “There are ___ dirhams.”", tier2="Real or paper coins to touch.", watch="Writing 4 (counts coins). Response: “Read each coin.”",
+        tools=[{"k": "coins", "coins": [10, 10, 5, 1], "grade": "Grade 2"}],
+        support=dict(concrete=["Lay out 10 dh, 10 dh, 5 dh, 1 dh.", "Touch each coin and count on: 10, 20, 25, 26."], visual=["Draw a number line.", "Jump 10, 10, 5, 1."],
+                     say="“Count on from the biggest coin.”", ideas="Ask: which coins make 26 another way?",
+                     tools=[{"k": "numberline", "from": 0, "to": 30, "step": 1, "labels": "all", "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 25, "+5"], [25, 26, "+1"]]}])),
+    _gd(intro="In this box we read the time.", steps=["The long hand points to 6: half past.", "The short hand is between 7 and 8.", "Half past 7."],
+        point="The long hand on 6 is half way round: half an hour past 7.", ell="Frame: “It is half past ___.”", tier2="Use a real clock; move the long hand from 12 to 6.",
+        watch="Writing half past 8. Response: “The short hand has passed 7, not 8 yet.”", tools=[{"k": "clock", "time": "7:30"}],
+        support=dict(concrete=["Set a clock to 7 o’clock.", "Move the long hand half way round to 6."], visual=["Draw a clock. Shade half the face from 12 to 6."],
+                     say="“Half past 7.”", ideas="Fold a paper circle in half to show half an hour.", tools=[{"k": "clock", "time": "7:30"}])),
+]
+
+TF_ = lambda n, n2=0: {"k": "tenframe", "count": n, "count2": n2} if n + n2 <= 10 else {"k": "tenframe", "count": n, "count2": n2, "frames": 2}
+EG = lambda g, e: {"k": "equalgroups", "groups": g, "each": e, "total": g * e}
+DBL = lambda n: dict(concrete=[f"Make {n} with counters.", f"Make {n} more beside it.", f"Count all: {2 * n}."],
+                     visual=[f"Draw {n} dots in red and {n} dots in yellow.", f"Count all: {2 * n}."],
+                     say=f"“Double {n} is {n} + {n}. It is {n} × 2.”", tools=[TF_(n, n), EG(2, n)],
+                     ideas=f"Doubles make even numbers: {2 * n} splits into 2 equal parts.")
+HLF = lambda n: dict(concrete=[f"Take {n} counters.", "Deal them into 2 cups: one for you, one for you.", f"Count one cup: {n // 2}."],
+                     visual=[f"Draw {n} dots.", "Draw a line to split them into 2 equal groups.", f"Count one group: {n // 2}."],
+                     say=f"“Half of {n} is {n // 2}. {n} ÷ 2 = {n // 2}.”", tools=[EG(2, n // 2), TF_(n)],
+                     ideas=f"Check: double {n // 2} is {n}.")
+ROD = lambda a, b, say: dict(concrete=[f"Take {a} ten rods.", "Do the same fact with the rods.", f"Count the rods in 10s: {b}."],
+                             visual=["Draw the rods as sticks.", "Count them in 10s."], say=say,
+                             tools=[{"k": "bundles", "tens": b // 10, "ones": 0}], ideas="Say the small fact first, then the same with tens.")
+plan = {
+    "prereq": [("In this problem we share 16 into 2 equal groups.", [EG(2, 8)], HLF(16)),
+               ("In this problem we add 6 to itself.", [TF_(6, 6)], DBL(6)),
+               ("In this problem we check if 2 parts are equal.", [{"k": "counters", "red": 4, "yellow": 3}],
+                dict(concrete=["Make a row of 4 and a row of 3.", "Match them one to one: 1 is left over."], visual=["Draw lines to match the counters.", "One has no partner: not equal."],
+                     say="“Equal means the same number in each part.”", tools=[{"k": "counters", "red": 4, "yellow": 3}], ideas="Move 1 counter: can you make them equal? (No: 7 is odd.)"))],
+    "ido": [("In this problem we double 4.", [TF_(4, 4), EG(2, 4)], DBL(4)),
+            ("In this problem we halve 8.", [EG(2, 4), TF_(8)], HLF(8))],
+    "wedo": [("In this problem we double 6.", [TF_(6, 6), EG(2, 6)], DBL(6)),
+             ("In this problem we halve 12, then use it to double.", [EG(2, 6), TF_(12)], HLF(12)),
+             ("In this problem we use double 4 to find double 40.", [{"k": "bundles", "tens": 8, "ones": 0}], ROD(4, 80, "“Double 4 tens is 8 tens: 80.”")),
+             ("In this problem we find the picture that shows doubling.", [TF_(3, 3), TF_(3, 2)],
+              dict(concrete=["Make 3 red counters, then 3 yellow: double.", "Make 3 red, then 2 yellow: + 2."], visual=["Count the yellow in A and B.", "Same as the red? That is double."],
+                   say="“Double is the same amount again, not + 2.”", tools=[TF_(3, 3), TF_(3, 2)], ideas="Students build their own doubling picture and a +2 picture."))],
+    "youdo": [("In this problem we draw the double of 5.", [TF_(5, 5), EG(2, 5)], DBL(5)),
+              ("In this problem we write double 7 as × 2.", [TF_(7, 7), EG(2, 7)], DBL(7)),
+              ("In this problem we draw half of 6.", [EG(2, 3), TF_(6)], HLF(6)),
+              ("In this problem we check Max's answer for half of 18.", [EG(2, 9), TF_(18)], HLF(18)),
+              ("In this problem we halve 14 and 4.", [EG(2, 7), EG(2, 2)], HLF(14)),
+              ("In this problem we double and halve tens.", [{"k": "bundles", "tens": 4, "ones": 0}, {"k": "bundles", "tens": 6, "ones": 0}],
+               ROD(2, 40, "“Double 2 tens is 4 tens. Half of 6 tens is 3 tens. Double 5 tens is 10 tens: 100.”")),
+              ("In this problem we check Jo's answer.", [EG(2, 4)], HLF(8)),
+              ("In this problem we find missing numbers with the inverse.", [EG(2, 5), EG(2, 10)],
+               dict(concrete=["Double ___ = 10: deal 10 counters into 2 cups: 5.", "Half of ___ = 10: make 10 twice: 20."], visual=["Draw 2 equal bars for each.", "Write the known part, find the missing one."],
+                    say="“Do the opposite: halve to undo double, double to undo half.”", tools=[EG(2, 5), EG(2, 10)], ideas="Check each answer by doing the fact forward."))],
+    "exit": [("In this problem we double 8.", [TF_(8, 8), EG(2, 8)], DBL(8)),
+             ("In this problem we halve 10.", [EG(2, 5), TF_(10)], HLF(10))],
+}
+for sec, rows in plan.items():
+    assert len(rows) == len(L[sec]), (sec, len(rows), len(L[sec]))
+    for p, (intro, tools, sup) in zip(L[sec], rows):
+        p["guide"] = _gd(intro=intro, tools=tools) + p.get("guide", "") + _gd(support=sup)

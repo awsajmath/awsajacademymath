@@ -1,250 +1,283 @@
 """G3 · Fractions on a number line.
 Sources: WRM Y3 Spring Block 3 (Fractions) Step 7 teaching slides, worksheet, answers and its Guide D teaching guide
-(Curriculum Hub). Pictures are redrawn: number lines from 0 to 1 with 0 and 1 marked clearly and exact equal
-intervals, boxes over the intervals, blank lines with gray guide dots to draw equal parts, a line with unequal
-intervals (non-example), and lines to match. Students count the intervals (spaces), not the marks. 0 to 1 only."""
-from lessons import SBOX, BOX, choices, lines, _gd
-from defs._w07_g3 import iline, rparts, xeq, row, col, lab, says_t
-from defs._g4_fractions import barsm
+(Curriculum Hub). Pictures are redrawn for SPED/ELL: number lines from 0 to 1 with thick end marks and exact equal
+intervals, write-in boxes over the intervals, blank lines with gray guide dots to draw equal parts, a line with
+unequal intervals (non-example), lettered points, an arrow and hops. Students count the intervals (spaces), not the
+marks. CCSS 3.NF.A.2: (a) 0 to 1 split into b equal intervals, each interval is 1/b; (b) a/b is a hops of 1/b from 0
+(I Do 3, We Do 4, You Do 3 and 7). 0 to 1 only.
+New design (27 Nov): 4-box spaced warm-up, student intro, teacher notes with a visual / concrete support card and
+pre-loaded tools on every problem. Number lines use defs/_yb20.fnl, as the G2 lesson of the same step."""
+from defs._yb20 import (BOX, choices, finish, sheet_guide, warm_guide, _gd, big, fr, xeq, barsm, fnl, NC, rparts, col, lab)
+from defs._w07_g3 import clock
+from defs._yb24 import vstack, hstack
+import svg as _svg
 
-FR = lambda fs=30: xeq([(None, None)], fs=fs, write=True)
-IV = lambda: (f'<p class="frame">There are {BOX} equal intervals from 0 to 1.</p>'
-              + xeq(["Each interval is", (None, None)], fs=26, write=True))
+LL = lambda t, pic: hstack(_svg._svg(40, 60, f'<text x="20" y="44" font-family="Andika, sans-serif" font-size="34" font-weight="700" text-anchor="middle">{t}</text>'), pic, gap=6)
+
+FR = lambda fs=40: xeq([(None, None)], fs=fs, write=True)
+NL = lambda d, w=320, **k: fnl(d, w=w, labels="ends", **k)
+EACH = lambda: xeq(["Each interval is", (None, None)], fs=30, write=True)
+IV = lambda: fr(f'There are {BOX} equal intervals.') + EACH()
+TL = lambda d, marks=(): [{"k": "numberline", "from": 0, "to": 1, "den": d, "labels": "ends", "marks": [round(k / d, 4) for k in marks]}]
+FB = lambda d, k: {"k": "fractionbar", "den": d, "shaded": k}
+W = {2: "halves", 3: "thirds", 4: "quarters", 5: "fifths", 6: "sixths", 7: "sevenths", 8: "eighths", 10: "tenths"}
+
+
+def S(concrete, visual, say, tools, ideas):
+    return dict(concrete=concrete, visual=visual, say=say, tools=tools, ideas=ideas)
+
+
+HOP = lambda d: [f"Lay a paper strip folded into {d} equal parts along a 0 to 1 line.", "Hop a counter along each part from 0 to 1.", f"Count the hops: {d}."]
+SEE = lambda d: [f"Draw a 0 to 1 line. Color each interval a different color.", f"Count the colors: {d}.", f"Write 1/{d} over each interval."]
 
 L = dict(
     id="G3_Fractions_on_a_number_line", warm_h=30, check_h=48,
-    tools=["numberline", "rod", "grid", "counters"],
+    tools=["numberline", "fractionbar", "fractionlines", "ruler"],
     grade="Grade 3",
     title="Fractions on a number line",
     ican="I can split a number line from 0 to 1 into equal intervals and name each interval as a fraction.",
     ccss="3.NF.A.2",
     wrm="WRM Year 3 · Spring Block 3 · Step 7",
-    warm_domains=["Place value", "Add and subtract", "Times", "Shapes"],
-    warm=[
-        dict(low=dict(q=f'Which is greater?{choices([389, 398])}', a="398", slide="Which is greater: 389 or 398?"),
-             high=dict(q=f'What is 100 less than 1,000?<p class="big">{SBOX}</p>', a="900", slide="What is 100 less than 1,000?")),
-        dict(low=dict(q=f'<p class="big">47 + 47 = {SBOX}</p>', a="94", slide="47 + 47 = ___"),
-             high=dict(q=f'<p class="big">621 − 385 = {SBOX}</p>', a="236", slide="621 − 385 = ___")),
-        dict(low=dict(q=f'Count in 4s: 12, 16, 20, ___<p class="big">{SBOX}</p>', a="24", slide="Count in 4s: 12, 16, 20, ___"),
-             high=dict(q=f'<p class="big">9 × 9 = {SBOX}</p>', a="81", slide="9 × 9 = ___")),
-        dict(low=dict(q=f'What shape is each face of a cube?{choices(["square", "triangle", "circle"])}', a="square",
-                      slide="What shape is each face of a cube: square, triangle or circle?"),
-             high=dict(q=f'How many corners does a cube have?<p class="big">{SBOX}</p>', a="8", slide="How many corners does a cube have?")),
+    student_intro="In this lesson we will split a number line from 0 to 1 into equal intervals. We count the intervals, not the marks, and we hop from 0 to find a fraction.",
+    warm4=[
+        dict(q=big("10 × 6 ="), a="60", slide="10 × 6 = ___", strand="Multiply", when="fluency", calc=True),
+        dict(q=big("47 + 47 ="), a="94", slide="47 + 47 = ___", strand="Add and subtract", when="last term", calc=True),
+        dict(q=f'Write the time.<div class="vis">{clock(9, 20, r=70)}</div>{big(f"{BOX} : {BOX}")}', a="9:20",
+             slide="What time does the clock show?", strand="Time", when="last month"),
+        dict(q=f'Circle the greater number.{choices(["389", "398"])}', a="398",
+             slide="Which is greater: 389 or 398?", strand="Place value", when="last week"),
     ],
     prereq=[
-        dict(q=f'How many equal parts? {barsm(5, 0, n=1, w=260, h=44)}<p class="big">{SBOX}</p>', a="5", slide="How many equal parts are in the bar?"),
-        dict(q=f'Which line is split into equal parts? {col(lab(iline(4, w=260, fs=20), "A", fs=20), lab(iline(4, w=260, fs=20, uneven=[0.15, 0.45, 0.6]), "B", fs=20), gap=6)}{choices(["A", "B"])}',
-             a="A", slide="Which line is split into equal parts: A or B?"),
-        dict(q=f'What fraction is shaded? {barsm(3, 1, n=1, w=240, h=44)}{FR(26)}', a="1/3", slide="What fraction is shaded?"),
+        dict(q=f'Count the equal parts.<div class="vis">{NC(barsm(5, 0, n=1, w=230, h=56))}</div>{big(BOX)}', a="5", slide="How many equal parts are in the bar?"),
+        dict(q=f'Write the fraction that is shaded.<div class="vis">{NC(barsm(3, 1, n=1, w=230, h=56))}</div>{FR(32)}', a="1/3", slide="Write the fraction that is shaded."),
+        dict(q=f'Circle Yes or No. Are the parts equal?<div class="vis">{rparts([0.2, 0.55], w=240, h=70)}</div>{choices(["Yes", "No"])}', a="No", slide="Are the parts equal?"),
     ],
     intro=dict(
-        vocab=[("number line", "a line with numbers in order"), ("interval", "the space between two marks"),
-               ("equal intervals", "spaces that are all the same size")],
-        svg=iline(2, w=520, fs=28, over=(1, 2)),
-        rule="Count the intervals (the spaces), not the marks. If 0 to 1 has 2 equal intervals, each interval is 1/2.",
+        vocab=[("interval", "the space between two marks"), ("number line", "numbers at points on a line"), ("equal intervals", "spaces that are all the same size")],
+        svg=fnl(4, w=480, labels="ends", over=(1, 4), fs=30),
+        rule="Count the intervals (the spaces), not the marks. 4 equal intervals from 0 to 1: each interval is 1/4. 3 hops of 1/4 from 0 is 3/4.",
         stem="0 to 1 is split into ___ equal intervals. Each interval is 1/___.",
     ),
     ido=[
-        dict(prompt="How many equal intervals from 0 to 1? What fraction is each interval?", svg=iline(4, w=520, fs=26), work=IV(),
-             a="4 equal intervals. Each interval is 1/4.",
-             notes="DO: Hop a finger from 0 to the first mark: 'That is 1 interval.' Count the hops: 1, 2, 3, 4. SAY: '0 to 1 is split into 4 equal intervals. Each interval is 1/4.' Write 1/4 over each space."),
-        dict(prompt="Count the marks between 0 and 1. Then count the intervals.", svg=iline(5, w=520, fs=26),
-             work=f'<p class="frame">There are {BOX} marks between 0 and 1.</p><p class="frame">There are {BOX} intervals.</p>' + xeq(["Each interval is", (None, None)], fs=26, write=True),
-             a="4 marks, 5 intervals. Each interval is 1/5.",
-             notes="THINK ALOUD: 'I see 4 marks between 0 and 1. Is it quarters?' Hop: 1, 2, 3, 4, 5. 'No: 5 spaces. Fifths.' SAY: 'There is always 1 more interval than marks in between.'"),
-        dict(prompt="Tiny wants quarters. Tiny draws 4 marks between 0 and 1. Does Tiny's line show quarters?", svg=lab(iline(5, w=480, fs=24), "Tiny's line", fs=20),
-             work=choices(["Yes", "No"]) + f'<p class="frame">For quarters, draw {BOX} marks.</p>', a="No. 4 marks make 5 intervals (fifths). For quarters, draw 3 marks.",
-             notes="ASK: 'How many intervals did Tiny make?' (5.) 'Quarters need 4.' Show 3 marks make 4 intervals. SAY: 'Marks between = intervals − 1.'"),
+        dict(prompt="How many equal intervals from 0 to 1? What is each interval?", svg=NL(4), work=IV(), a="4 equal intervals. Each interval is 1/4."),
+        dict(prompt="Count the marks between 0 and 1. Then count the intervals.", svg=NL(5),
+             work=fr(f'Marks: {BOX}') + fr(f'Intervals: {BOX}'), a="4 marks. 5 intervals: each is 1/5."),
+        dict(prompt="Hop 3 intervals from 0. Write the fraction at the arrow.", svg=NL(4, arrow=3, hops=[(0, 1), (1, 2), (2, 3)]), work=FR(), a="3/4"),
     ],
     wedo=[
-        dict(prompt="Write the fraction for each interval.", svg=iline(3, w=480, fs=26, boxes=True), a="1/3 in each box",
-             notes="Partners count the intervals together: 3. Partner A writes 1/3 in the first box, partner B checks and writes the rest. SAY: 'Each interval is 1/3.'"),
-        dict(prompt="Split the line into 4 equal intervals. Use the dots to help.", svg=iline(1, w=480, fs=26, blank=True, guides=12),
-             a="3 marks, at the 3rd, 6th and 9th dots.",
-             notes="ASK: '4 intervals: how many marks between 0 and 1?' (3.) '12 dots: how many dots in each interval?' (3.) Partners draw a mark every 3 dots, then check the spaces are equal."),
-        dict(prompt="Mo says each interval is 1/5. Is Mo right?", svg=iline(5, w=480, fs=26, uneven=[0.12, 0.42, 0.55, 0.82]),
-             work=choices(["Yes", "No"]) + f'<p class="frame">The intervals are not {BOX}.</p>', a="No. The intervals are not equal.",
-             notes="ASK: 'How many intervals?' (5.) 'Are they the same size?' (No.) SAY: 'Fifths must be 5 EQUAL intervals.' Thumbs up or down first."),
-        dict(prompt="Eva says the first mark after 0 is 1/6 because there are 6 marks. Is Eva right?", svg=iline(5, w=480, fs=26, mark=1),
-             work=choices(["Yes", "No"]) + xeq(["The mark is", (None, None)], fs=26, write=True), a="No. There are 5 intervals, so the mark is 1/5.",
-             notes="ASK: 'Eva counted the marks, with 0 and 1. What should we count?' (The intervals: 5.) SAY: 'The first mark after 0 is 1 interval from 0: 1/5.'"),
+        dict(prompt="Write the fraction over each interval.", svg=NL(3, over="box"), work="", a="1/3 over each interval"),
+        dict(prompt="Draw marks to split the line into 4 equal intervals. Use the dots.", svg=NL(4, blank=True, guides=4),
+             work=fr(f'I drew {BOX} marks.'), a="3 marks, one at each dot."),
+        dict(prompt="Mo says each interval is 1/5. Is Mo right?", svg=NL(5, uneven=[0.12, 0.42, 0.55, 0.82]),
+             work=choices(["Yes", "No"]), a="No. The intervals are not equal."),
+        dict(prompt="The line is split into fifths. Which letter shows 2/5?", svg=NL(5, w=420, letters={2: "A", 3: "B", 4: "C"}),
+             work=choices(["A", "B", "C"]), a="A"),
     ],
     youdo=[
-        dict(stars=1, prompt="How many equal intervals from 0 to 1? What fraction is each interval?", svg=iline(6, w=520, fs=26), work=IV(),
-             a="6 equal intervals. Each interval is 1/6."),
-        dict(stars=1, prompt="Write the fraction for each interval.", svg=iline(8, w=600, fs=22, boxes=True), a="1/8 in each box"),
-        dict(stars=1, prompt="Match each line to its fraction.",
-             svg=col(lab(iline(10, w=420, fs=20), "A", fs=20), lab(iline(2, w=420, fs=20), "B", fs=20), lab(iline(3, w=420, fs=20), "C", fs=20), gap=6),
-             work=f'<p class="frame">Thirds: {BOX} Tenths: {BOX} Halves: {BOX}</p>', a="Thirds: C. Tenths: A. Halves: B."),
-        dict(stars=2, prompt="Split the line into 3 equal intervals.", svg=iline(1, w=480, fs=26, blank=True, guides=6),
-             work=f'<p class="frame">I drew {BOX} marks.</p>' + xeq(["Each interval is", (None, None)], fs=26, write=True),
-             a="2 marks (at the 2nd and 4th dots). Each interval is 1/3."),
-        dict(stars=2, prompt="Split the line into 6 equal intervals.", svg=iline(1, w=480, fs=26, blank=True, guides=12),
-             work=f'<p class="frame">I drew {BOX} marks.</p>', a="5 marks (every 2nd dot)."),
+        dict(stars=1, prompt="How many equal intervals from 0 to 1? What is each interval?", svg=NL(6), work=IV(), a="6 equal intervals. Each interval is 1/6."),
+        dict(stars=1, prompt="Write the fraction over each interval.", svg=NL(8, w=480, over="box"), work="", a="1/8 over each interval"),
+        dict(stars=1, prompt="Write the fraction at the arrow.", svg=NL(5, arrow=3), work=FR(), a="3/5"),
+        dict(stars=2, prompt="Draw marks to split the line into 3 equal intervals.", svg=NL(3, blank=True, guides=3),
+             work=fr(f'I drew {BOX} marks.'), a="2 marks, one at each dot. Each interval is 1/3."),
         dict(stars=2, prompt="How many marks do you draw between 0 and 1?", svg="",
-             work=f'<p class="frame">8 equal intervals: {BOX} marks</p><p class="frame">10 equal intervals: {BOX} marks</p>', a="7 marks and 9 marks"),
-        dict(stars=3, prompt="Ali's line shows quarters. Ali wants eighths. Draw a mark in the middle of each interval.", svg=iline(4, w=520, fs=26, guides=8, write=True),
-             work=f'<p class="frame">I drew {BOX} more marks.</p>' + xeq(["Each interval is now", (None, None)], fs=26, write=True),
-             a="4 more marks (one in the middle of each quarter). Now there are 8 equal intervals: each is 1/8."),
-        dict(stars=3, prompt="Which line is the odd one out? Why?",
-             svg=col(lab(iline(4, w=360, fs=20), "A", fs=20), lab(iline(4, w=520, fs=20), "B", fs=20), lab(iline(5, w=460, fs=20), "C", fs=20), gap=6),
-             work=choices(["A", "B", "C"]) + f'<p class="frame">because</p>{lines(1)}', a="C. It shows fifths (5 intervals). A and B show quarters, even though they are different lengths."),
+             work=fr(f'8 equal intervals: {BOX} marks') + fr(f'10 equal intervals: {BOX} marks'), a="7 marks and 9 marks"),
+        dict(stars=2, prompt="Eva says the dot is at 1/6 because there are 6 marks. Is Eva right?", svg=NL(5, dots=[1]),
+             work=choices(["Yes", "No"]) + xeq(["The dot is at", (None, None)], fs=30, write=True), a="No. There are 5 intervals, so the dot is at 1/5."),
+        dict(stars=3, prompt="1. Split the line into 6 equal intervals. 2. Mark 5/6 as point A.", svg=NL(6, blank=True, guides=6), work="",
+             a="5 marks at the dots. A on the 5th mark from 0."),
+        dict(stars=3, wide=True, prompt="Which line is the odd one out?",
+             svg=vstack(LL("A", fnl(4, w=300, labels="ends")), LL("B", fnl(4, w=460, labels="ends")),
+                        LL("C", fnl(5, w=380, labels="ends")), gap=8, write=True),
+             work=choices(["A", "B", "C"]), a="C. It shows fifths (5 intervals). A and B show quarters, even though they are different lengths."),
     ],
     exit=[
-        dict(wide=True, prompt="A line from 0 to 1 has 7 equal intervals. What fraction is each interval?", svg=iline(7, w=520, fs=24), work="", a="1/7"),
-        dict(wide=True, prompt="You want 5 equal intervals from 0 to 1. How many marks do you draw between 0 and 1?", svg="", work="", a="4"),
+        dict(prompt="A line from 0 to 1 has 7 equal intervals. What is each interval?", svg=NL(7), work=EACH(), a="1/7"),
+        dict(prompt="You want 5 equal intervals from 0 to 1. How many marks do you draw between 0 and 1?", svg="", work=big(f'{BOX} marks'), a="4 marks"),
     ],
 )
 
-# ---------- Guide D (WRM Y3 Spring Block 3 Step 7), keyed to problem types ----------
 L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 3 · Step 7 · Fractions on a number line"
 L["guide_url"] = "https://drive.google.com/file/d/17rKe6oOClBbEXJvHvwmr4wFXbo0fDbiL/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A number line from 0 to 1 split into equal intervals shows a fraction: count the intervals, not the marks: “0 to 1 is split into ___ equal intervals. Each interval is 1/___.”</p>
-<div class="dnm"><b>Do not miss:</b> the denominator is the number of intervals (spaces). There is 1 more interval than marks between 0 and 1. Intervals must be equal.</div>
+<div class="dnm"><b>Do not miss:</b> the denominator is the number of intervals (spaces). There is 1 more interval than marks between 0 and 1. Intervals must be equal. 3/4 is 3 hops of 1/4 from 0.</div>
 <h4>Key model</h4><p>A number line from 0 to 1 with 0 and 1 marked clearly. Hop a finger along each interval.</p>
 <h4>Avoid</h4><p>Lines past 1 (next lesson) and comparing. Do not count the marks to find the denominator.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, add and subtract, times, shapes.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Count equal parts: 5.</li><li>Equal intervals: A.</li><li>Name 1/3.</li></ul>
-<div class="dnm"><b>Gate:</b> if students choose B, fold a paper strip into equal parts and lay it along a line before the lesson.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>number line</b> = a line with numbers in order</li><li><b>interval</b> = the space between two marks</li><li><b>equal intervals</b> = spaces that are all the same size</li></ul>
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply facts, add 2-digit numbers, time, place value.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Count equal parts: 5.</li><li>Name 1/3.</li><li>Equal parts: No.</li></ul>
+<div class="dnm"><b>Gate:</b> if students cannot count equal parts or see unequal parts, fold a paper strip into equal parts and lay it along a line before the lesson.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>interval</b> = the space between two marks</li><li><b>number line</b> = numbers at points on a line</li><li><b>equal intervals</b> = spaces that are all the same size</li></ul>
 <h4>Teacher words</h4><ul><li>“Hop, do not count the marks.”</li><li>“How many hops from 0 to 1?”</li><li>“Marks between = intervals − 1.”</li></ul>
-<h4>Routine</h4><p>Check the intervals are equal, hop and count them, name each interval 1/n.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>0 to 1 in 4: each interval 1/4.</li><li>4 marks but 5 intervals: fifths.</li><li>Tiny's 4 marks make fifths, not quarters.</li></ol>
-<h4>Watch for</h4><ul><li><b>Counting marks:</b> “Hop the spaces.”</li><li><b>Counting 0 and 1 as marks:</b> “Start at 0. Hop to the next mark: 1 interval.”</li></ul>""",
+<h4>Routine</h4><p>Check the intervals are equal, hop and count them, name each interval 1/n, hop from 0 to find a fraction.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>0 to 1 in 4: each interval 1/4.</li><li>4 marks but 5 intervals: fifths.</li><li>3 hops of 1/4 from 0: 3/4.</li></ol>
+<h4>Watch for</h4><ul><li><b>Counting marks:</b> “Hop the spaces.”</li><li><b>Counting 0 and 1 as hops:</b> “Start at 0. Hop to the next mark: 1 interval.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A hops and counts the intervals, partner B checks they are equal; both say the stem.</p>
 <h4>Watch for</h4><ul><li><b>Drawing 4 marks for 4 intervals:</b> “Count the spaces you made.”</li><li><b>Accepting unequal intervals:</b> “Are the spaces the same size?”</li></ul>
 <h4>If stuck</h4><p>Lay a folded paper strip (4 parts) along the line; mark at each fold.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Rulers and paper strips on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: count intervals, name 1/n. Leave the ★★★ problems until that is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: count intervals, name 1/n, hop to a/n. Leave the ★★★ problems until that is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7 intervals: each is 1/7. Shows: counts intervals.</li><li>5 intervals need 4 marks. Shows: marks and intervals.</li></ul>
 <h4>Show call</h4><p>Tiny draws 6 marks between 0 and 1 and says the line shows sixths. “Is Tiny right?” (No. 6 marks make 7 intervals: sevenths.)</p>""",
-    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stems</h4><p>“0 to 1 is split into ___ equal intervals. Each interval is 1/___.” “I drew ___ marks.”</p><h4>Support</h4><p>Paper strips to fold, rulers, number lines from 0 to 1.</p>""",
+    "Sheet": sheet_guide("“0 to 1 is split into ___ equal intervals. Each interval is 1/___.” “I drew ___ marks.” “___ hops of 1/___ is ___.”",
+                         "Paper strips to fold, rulers, a big 0 to 1 number line on the floor, counters to hop."),
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a cube to hold for the shapes row.")
-L["learn_guide"] = _gd(point="Count the intervals, not the marks. n equal intervals: each is 1/n.",
-                       ell="Pre-teach 3 words: number line, interval (spread finger and thumb between two marks), equal intervals.",
-                       student="“0 to 1 is split into ___ equal intervals. Each interval is 1/___.” Rehearse: choral, partner, alone.",
-                       tier2="Walk a floor number line; take one step for each interval.")
-for p, g in zip(L["prereq"], [
-    _gd(point="Count equal parts.", say="“Count the spaces.”", ell="Frame: “There are ___ equal parts.”",
-        tier2="Touch and count.", watch="Writing 6 (lines). Response: “Count the spaces.”"),
-    _gd(point="Equal intervals.", say="“Are the spaces the same size?”", ell="Forced choice: “A or B?”",
-        tier2="Lay a paper strip along each line.", watch="Choosing B. Response: “Look at the spaces.”",
-        stuck="Gate: if equal parts on a line are not secure, fold paper strips first."),
-    _gd(point="Name a unit fraction.", say="“1 out of 3 equal parts.”", ell="Frame: “1/___ is shaded.”",
-        tier2="Fold a paper strip into 3.", watch="Writing 1/2 (counts white). Response: “Count ALL the parts.”"),
-]): p["guide"] = g
-for p, g in zip(L["ido"], [
-    _gd(point="Count intervals: 4, each is 1/4.", say="“Hop from 0: 1, 2, 3, 4.”", student="“Each interval is 1/4.”",
-        ell="Hop and count together.", tier2="Hop a finger along a paper line.",
-        watch="Saying 3 (counts inner marks). Response: “Hop the spaces.”"),
-    _gd(point="Marks between 0 and 1 are 1 fewer than intervals.", say="“4 marks, 5 intervals.”", student="“Each interval is 1/5.”",
-        ell="Frame: “There are ___ intervals.”", tier2="Color each interval a different color.",
-        watch="Writing 1/4. Response: “Count the spaces, not the marks.”"),
-    _gd(point="To make n intervals, draw n − 1 marks.", say="“Tiny made 5 spaces.”", student="“For quarters, draw 3 marks.”",
-        ell="Frame: “For quarters, draw ___ marks.”", tier2="Fold a strip into 4 and count the folds: 3.",
-        watch="Saying yes. Response: “Count Tiny's intervals.”"),
-]): p["guide"] = g
-for p, g in zip(L["wedo"], [
-    _gd(point="Label intervals 1/3.", say="“3 intervals: each is 1/3.”", student="“Each interval is 1/3.”",
-        ell="Partners say the stem.", tier2="Color each interval.",
-        watch="Writing 1/3, 2/3, 3/3 in the boxes. Response: “Each SPACE is 1/3.”"),
-    _gd(point="Draw equal intervals.", say="“12 dots: 3 in each interval.”", student="“I drew 3 marks.”",
-        ell="Frame: “I drew ___ marks.”", tier2="Fold a paper strip into 4 and copy the folds.",
-        watch="Drawing 4 marks. Response: “Count the spaces you made.”"),
-    _gd(point="Intervals must be equal.", say="“Same size?”", student="“No. The intervals are not equal.”",
-        ell="Thumbs up or down, then the stem.", tier2="Lay a paper strip along each interval.",
-        watch="Agreeing (5 intervals). Response: “Fifths are EQUAL.”"),
-    _gd(point="The first mark is 1 interval from 0.", say="“Count the intervals, not the marks.”", student="“The mark is 1/5.”",
-        ell="Frame: “The mark is ___.”", tier2="Hop from 0 to the dot: 1 hop of 5.",
-        watch="Agreeing with Eva. Response: “How many hops from 0 to 1?”"),
-]): p["guide"] = g
-for p, g in zip(L["youdo"], [
-    _gd(point="6 intervals: each is 1/6.",
-        steps="1. Start at 0. 2. Hop and count: 6. 3. Each interval is 1/6.",
-        tell="“Hop the spaces.”", ell="Frame: “There are ___ equal intervals.”",
-        tier2="Hop a finger.", watch="Writing 1/5 (counts marks). Response: “Count the spaces.”"),
-    _gd(point="Label each interval 1/8.",
-        steps="1. Count the intervals: 8. 2. Write 1/8 in every box.",
-        tell="“Every space is the same size.”", ell="Frame: “Each interval is ___.”",
-        tier2="Count with a finger first.", watch="Writing 1/7. Response: “Count the spaces again.”"),
-    _gd(point="Match lines to fractions.",
-        steps="1. Count the intervals on each line. 2. 3 = thirds, 10 = tenths, 2 = halves.",
-        tell="“Count spaces on each line.”", ell="Forced choice for each: “thirds, tenths or halves?”",
-        tier2="Write the number of intervals next to each line.", watch="Matching A to thirds. Response: “Count A's spaces.”"),
-    _gd(point="★★ Draw 3 equal intervals.",
-        steps="1. 3 intervals need 2 marks. 2. 6 dots: a mark every 2 dots. 3. Each is 1/3.",
-        tell="“Marks between = intervals − 1.”", ell="Frame: “I drew ___ marks.”",
-        tier2="Fold a strip into 3.", watch="Drawing 3 marks. Response: “Count your spaces.”"),
-    _gd(point="★★ Draw 6 equal intervals.",
-        steps="1. 6 intervals need 5 marks. 2. 12 dots: a mark every 2 dots.",
-        tell="“Check every space is the same.”", ell="Frame: “I drew ___ marks.”",
-        tier2="Count 2 dots, mark; count 2 dots, mark.", watch="Unequal spaces. Response: “Count the dots in each space.”"),
-    _gd(point="★★ Marks are 1 fewer than intervals.",
-        steps="1. 8 intervals: 7 marks. 2. 10 intervals: 9 marks.",
-        tell="“Draw it if you are not sure.”", ell="Frame: “___ intervals: ___ marks.”",
-        tier2="Draw a quick line to check.", watch="Writing 8 and 10. Response: “Draw 8 marks. How many spaces?”"),
-    _gd(point="★★★ Cut every interval in half: quarters become eighths.", student="“I drew 4 more marks. Now there are 8 equal intervals. Each is 1/8.”",
-        steps="1. Count the intervals: 4. 2. Draw a mark in the middle of each one: 4 marks. 3. Count the intervals again: 8. 4. Each is 1/8.",
-        tell="“Cut every quarter in half.”", ell="Frame: “I drew ___ more marks. Each interval is ___.”",
-        tier2="Fold a paper strip into 4, then fold it in half again and count the parts.", watch="Drawing 8 more marks. Response: “You need 8 intervals. You already have 4.”",
-        reveals="Links halving each interval to a new unit fraction. Skip if overloaded."),
-    _gd(point="★★★ Same fraction, different line lengths.", student="“C is the odd one out. It shows fifths.”",
-        steps="1. Count intervals on each line. 2. A: 4, B: 4, C: 5. 3. Length does not change the fraction.",
-        tell="“Count spaces, not length.”", ell="Frame: “___ is the odd one out because ___.”",
-        tier2="Write the number of intervals next to each line.", watch="Choosing B (longest). Response: “Count the spaces on B.”",
-        reveals="Knows the number of equal intervals sets the fraction."),
-]): p["guide"] = g
-for p, g in zip(L["exit"], [
-    _gd(point="Count intervals.", ell="Read the task aloud once.", tier2="Line on the sheet; no prompting.",
-        watch="Writing 1/6 (counts marks). Note it for tomorrow.", reveals="Counts intervals, not marks."),
-    _gd(point="Marks between = intervals − 1.", ell="Read the task aloud once.", tier2="No adult prompting.",
-        watch="Writing 5 or 6. Note it for tomorrow.", reveals="Knows how to draw equal intervals."),
-]): p["guide"] = g
+L["warm_guide"] = warm_guide(["multiply facts", "add 2-digit numbers", "time", "place value"],
+                             "Read the boxes aloud. Have counters, base 10 blocks and a real clock on the table.")
+L["learn_guide"] = _gd(intro="In this lesson we will split a number line from 0 to 1 into equal intervals.",
+    point="The whole from 0 to 1 is cut into equal intervals, like a bar laid on its side. 4 equal intervals make the whole, so each interval is 1/4. Hopping 3 of them from 0 lands on 3/4.",
+    ell="Pre-teach “interval”: spread finger and thumb between two marks. “This space is one interval.” Choral, partner, alone.",
+    student="“0 to 1 is split into ___ equal intervals. Each interval is 1/___.”",
+    tier2="Walk a floor number line from 0 to 1; take one step for each interval.",
+    watch="Students who count 5 marks for 4 intervals. Response: “Hop the spaces. How many hops from 0 to 1?”")
 
-# ---------- CCSS test gap (G3 NF test Q5, Q6): label a NON-unit fraction as a point; which letter shows a fraction (branch tgaps) ----------
-from defs._tgaps import exit_swap
-import svg
+finish(L, {
+    "prereq": [
+        dict(intro="In this problem we count equal parts.", point="The bar has 5 equal parts: count the spaces, not the lines.", say="“Touch each part.”",
+             ell="Frame: “There are ___ equal parts.”", tier2="Touch each part once.", watch="Writing 6 (counts lines). Response: “Count the spaces.”", tools=[FB(5, 0)],
+             support=S(["Fold a strip into 5 equal parts.", "Touch and count each part: 5."], ["Draw the bar.", "Put a dot in each part. Count the dots."],
+                       "“Count the spaces, not the lines.”", [FB(5, 0)], "Put 1 counter in each part and count the counters.")),
+        dict(intro="In this problem we name a unit fraction.", point="1 of 3 equal parts is 1/3.", say="“1 out of 3 equal parts.”",
+             ell="Frame: “1/___ is shaded.”", tier2="Fold a paper strip into 3.", watch="Writing 1/2 (counts the white parts). Response: “Count ALL the parts.”", tools=[FB(3, 1)],
+             support=S(["Fold a strip into 3 equal parts.", "Color 1 part.", "Count all (3), then colored (1)."], ["Draw a bar in 3 parts.", "Shade 1. Write 1 over 3."],
+                       "“1 of 3 equal parts is 1 third.”", [FB(3, 1)], "Use 1 third piece from a fraction set.")),
+        dict(intro="In this problem we check the parts are equal.", point="Fractions need equal parts. These parts are different sizes.", say="“Same size?”",
+             ell="Forced choice: “equal or not equal?”", tier2="Lay a strip of paper over one part and compare.", watch="Saying yes (3 parts). Response: “Are they the same size?”",
+             stuck="Gate: if equal parts are not secure, fold paper strips before the lesson.", tools=[FB(3, 0)],
+             support=S(["Cut 3 pieces of a strip in different sizes.", "Lay one on another: not the same size."], ["Draw the bar.", "Mark the big part and the small part."],
+                       "“Fraction parts must be equal.”", [FB(3, 0)], "Compare with a strip folded into 3 equal parts.")),
+    ],
+    "ido": [
+        dict(intro="In this problem we count the intervals.", point="4 equal intervals from 0 to 1, so each interval is 1/4 of the whole line.",
+             steps=["Find 0 and 1.", "Hop each interval: 1, 2, 3, 4.", "Say: “0 to 1 is split into 4 equal intervals.”", "Each interval is 1/4."],
+             say="“Count the hops, not the marks.”", student="“0 to 1 is split into 4 equal intervals. Each interval is 1/4.”",
+             ell="Gesture a hop with a finger on each interval.", tier2="Lay a strip folded in 4 on the line.",
+             watch="Saying 3 (counts the inner marks) or 5 (all the marks). Response: “Hop the spaces. How many hops?”", tools=TL(4),
+             support=S(HOP(4), SEE(4), "“4 hops from 0 to 1: quarters.”", TL(4), "Walk it on a floor number line: 4 steps.")),
+        dict(intro="In this problem we count the marks, then the intervals.", point="4 marks between 0 and 1 make 5 intervals. There is always 1 more interval than marks in between.",
+             steps=["Count the marks between 0 and 1: 4.", "Hop the intervals: 5.", "Each interval is 1/5."],
+             say="“I see 4 marks. Is it quarters? Hop: 1, 2, 3, 4, 5. No: fifths.”", student="“There are 4 marks and 5 intervals.”",
+             ell="Frame: “There are ___ marks. There are ___ intervals.”", tier2="Color each interval a different color.",
+             watch="Writing 1/4. Response: “Count the spaces, not the marks.”", tools=TL(5),
+             support=S(HOP(5), SEE(5), "“Marks between 0 and 1 are 1 fewer than intervals.”", TL(5), "Fingers: hold up 4 fingers; count the gaps around them as fences and spaces.")),
+        dict(intro="In this problem we hop from 0 to find a fraction.", point="Each interval is 1/4. 3 hops of 1/4 from 0 land on 3/4: the numerator counts the hops.",
+             steps=["Each interval is 1/4.", "Start at 0. Hop: 1 quarter, 2 quarters, 3 quarters.", "Write 3/4 at the arrow."],
+             say="“How many hops from 0? How big is each hop?”", student="“3 hops of 1/4 is 3/4.”",
+             ell="Count the hops aloud together: “1 quarter, 2 quarters, 3 quarters.”", tier2="Hop a counter along the line.",
+             watch="Writing 3/3 or 1/3. Response: “How many intervals make the whole? That is the bottom number.”", tools=TL(4, [3]),
+             support=S(["Fold a strip into 4. Lay it on the line.", "Hop a counter 3 parts from 0.", "Color the 3 parts: 3 quarters."], ["Draw the line in quarters.", "Draw 3 hops from 0.", "Write 1/4 over each hop."],
+                       "“3 lots of 1 quarter is 3 quarters.”", TL(4, [3]) + [FB(4, 3)], "Put the bar under the line: 3 shaded parts end at 3/4.")),
+    ],
+    "wedo": [
+        dict(intro="In this problem we label each interval.", point="3 equal intervals: each interval is 1/3. The fraction goes over the space, not on a mark.",
+             steps=["Hop the intervals: 3.", "Each interval is 1/3.", "Write 1/3 in each box."],
+             ell="Partners: A hops, B writes.", tier2="Shade one interval first: “This is 1/3.”",
+             watch="Writing 1/3, 2/3, 3/3 (counting up). Response: “Each interval is the same size: 1/3.”", tools=TL(3),
+             support=S(HOP(3), SEE(3), "“Each interval is 1 third.”", TL(3), "Fold a strip into 3 and write 1/3 on each part.")),
+        dict(intro="In this problem we draw marks to make 4 equal intervals.", point="4 intervals need 3 marks inside: 0 and 1 are already the ends.",
+             steps=["Find the dots.", "Draw a mark at each dot.", "Count the intervals: 4.", "Count the marks you drew: 3."],
+             ell="Frame: “I drew ___ marks.”", tier2="Fold a strip into 4 and copy the folds.",
+             watch="Drawing 4 marks. Response: “Count the spaces you made.”", tools=TL(4),
+             support=S(["Fold a strip in half, then in half again: 4 parts.", "Lay it on the line. Mark each fold: 3 marks."], ["Draw a mark at each dot.", "Number the intervals 1, 2, 3, 4."],
+                       "“4 intervals need 3 marks.”", TL(4), "Use a ruler so each mark is straight.")),
+        dict(intro="In this problem we check Mo's line.", point="The intervals are different sizes, so they are not fifths. Fifths need 5 EQUAL intervals.",
+             steps=["Count the intervals: 5.", "Are they the same size? No.", "Circle No."],
+             ell="Frame: “The intervals are not ___.”", tier2="Lay a strip of paper on one interval and slide it.",
+             watch="Circling Yes (5 intervals). Response: “Are the spaces the same size?”", tools=TL(5),
+             support=S(["Cut a strip the length of the first interval.", "Slide it along: it does not fit the others."], ["Shade the biggest and the smallest interval.", "Compare them."],
+                       "“Fifths must be 5 equal intervals.”", TL(5), "Show a correct fifths line next to Mo's.")),
+        dict(intro="In this problem we find the letter at 2/5.", point="2/5 is 2 hops of 1/5 from 0.",
+             steps=["Each interval is 1/5.", "Start at 0. Hop 2 intervals.", "Read the letter: A."],
+             ell="Frame: “2/5 is 2 hops from 0.”", tier2="Hop a counter 2 intervals from 0.",
+             watch="Choosing C (counts from 1) or B. Response: “Start at 0. Hop 2.”", tools=TL(5, [2]),
+             support=S(["Fold a strip into 5 and lay it on the line.", "Color 2 parts from 0.", "The end of the color is 2/5."], ["Draw 2 hops from 0.", "Circle the letter where the hops end."],
+                       "“2 hops of 1 fifth is 2 fifths.”", TL(5, [2]), "Ask: which letter shows 4/5? (C)")),
+    ],
+    "youdo": [
+        dict(intro="Count the intervals and name each one.", point="6 equal intervals: each interval is 1/6.",
+             steps=["1. Find 0 and 1.", "2. Hop the intervals: 6.", "3. Write 6.", "4. Write 1/6."],
+             tell="“Count the spaces, not the marks.”", ell="Frame: “Each interval is 1/___.”",
+             tier2="Put a counter in each interval.", watch="Writing 7 or 5. Response: “Hop the spaces.”", tools=TL(6),
+             support=S(HOP(6), SEE(6), "“6 hops from 0 to 1: sixths.”", TL(6), "Count in 2 groups of 3.")),
+        dict(intro="Label each interval.", point="8 equal intervals: each is 1/8.",
+             steps=["1. Count the intervals: 8.", "2. Write 1/8 in each box."],
+             tell="“Each interval gets the same fraction.”", ell="Frame: “Each interval is ___.”",
+             tier2="Count in 2 groups of 4.", watch="Writing 1/9 (counts marks) or counting up. Response: “Same size spaces, same fraction.”", tools=TL(8),
+             support=S(["Fold a strip in half 3 times: 8 parts.", "Lay it on the line and count the parts."], SEE(8), "“8 equal intervals: eighths.”", TL(8), "Check with the fraction bar tool set to 8.")),
+        dict(intro="Name the fraction at the arrow.", point="Each interval is 1/5. The arrow is 3 hops from 0: 3/5.",
+             steps=["1. Count the intervals: 5.", "2. Start at 0. Hop to the arrow: 3.", "3. Write 3/5."],
+             tell="“Bottom: all the intervals. Top: the hops from 0.”", ell="Frame: “The arrow is ___ hops from 0.”",
+             tier2="Hop a counter and count aloud.", watch="Writing 3/6 (counts marks). Response: “Count the intervals from 0 to 1.”", tools=TL(5, [3]),
+             support=S(["Fold a strip into 5 and lay it on the line.", "Color 3 parts from 0."], ["Draw the hops from 0 to the arrow.", "Write 1/5 over each hop."],
+                       "“3 hops of 1 fifth is 3 fifths.”", TL(5, [3]) + [FB(5, 3)], "Put the bar under the line to see 3/5.")),
+        dict(intro="Draw marks to make 3 equal intervals.", point="3 equal intervals need 2 marks, one at each dot.",
+             steps=["1. Find the dots.", "2. Draw a mark at each dot.", "3. Count the intervals: 3.", "4. Write how many marks."],
+             tell="“Use a ruler. Draw at the dots.”", ell="Frame: “I drew ___ marks.”",
+             tier2="Fold a strip in 3 and copy the folds.", watch="Drawing 3 marks. Response: “Count the spaces you made.”", tools=TL(3),
+             support=S(["Fold a strip into 3 equal parts.", "Lay it on the line. Mark each fold: 2 marks."], ["Draw the marks.", "Number the intervals 1, 2, 3."],
+                       "“3 intervals need 2 marks.”", TL(3), "Check each interval with a ruler: same length?")),
+        dict(intro="Find how many marks make 8 and 10 intervals.", point="Marks between 0 and 1 = intervals − 1: 7 marks and 9 marks.",
+             steps=["1. Intervals − 1 = marks.", "2. 8 − 1 = 7.", "3. 10 − 1 = 9."],
+             tell="“Draw it if you are not sure.”", ell="Frame: “8 intervals need ___ marks.”",
+             tier2="Draw a line and try 8 intervals.", watch="Writing 8 and 10. Response: “Draw 8 marks. Count the spaces: 9!”", tools=TL(8) + TL(10),
+             support=S(["Fold a strip into 8. Count the folds: 7.", "Fold a strip into 10. Count the folds: 9."], ["Draw a line with 8 intervals.", "Count the marks inside."],
+                       "“Always 1 fewer mark than intervals.”", TL(8) + TL(10), "Try a small one first: 2 intervals need 1 mark.")),
+        dict(intro="Decide if Eva is right.", point="The line has 6 marks but 5 intervals, so the dot (1 hop from 0) is at 1/5.",
+             steps=["1. Count the intervals: 5.", "2. The dot is 1 hop from 0.", "3. Circle No.", "4. Write 1/5."],
+             tell="“Marks or intervals?”", ell="Frame: “Eva counted the ___.”",
+             tier2="Hop the intervals with a counter.", watch="Agreeing with Eva. Response: “Hop the spaces. 6 or 5?”", tools=TL(5, [1]),
+             support=S(HOP(5), ["Color each interval.", "Count the colors: 5.", "The dot is 1 color from 0: 1/5."], "“Count the intervals, not the marks.”", TL(5, [1]),
+                       "Ask: where is 4/5? (1 hop before 1)")),
+        dict(intro="Split the line and mark 5/6.", point="6 equal intervals need 5 marks. 5/6 is 5 hops from 0, 1 hop before 1.",
+             steps=["1. Draw a mark at each dot: 5 marks.", "2. Start at 0.", "3. Hop 5 intervals.", "4. Write A on that mark."],
+             tell="“5/6 is 5 hops from 0, 1 hop before 1.”", ell="Frame: “A is ___ hops from 0.”",
+             tier2="Hop a counter and count aloud.", watch="Marking A at 1 (6 hops). Response: “6 hops is the whole. Go back 1.”",
+             reveals="Places a non-unit fraction on a line (3.NF.A.2b).", tools=TL(6, [5]),
+             support=S(["Fold a strip into 6: fold in half, then in 3.", "Lay it on the line. Mark each fold.", "Color 5 parts from 0."], ["Draw 5 hops from 0.", "Write A where the hops end."],
+                       "“5 lots of 1 sixth is 5 sixths.”", TL(6, [5]) + [FB(6, 5)], "Then find 1/6 and 3/6 on the same line.")),
+        dict(intro="Find the odd one out.", point="A and B both have 4 equal intervals: quarters, even though the lines are different lengths. C has 5 intervals: fifths.",
+             steps=["1. Count the intervals on A: 4.", "2. On B: 4.", "3. On C: 5.", "4. Circle C."],
+             tell="“Count the intervals, not the length.”", ell="Frame: “C is the odd one out because ___.”",
+             tier2="Put a counter in each interval of each line.", watch="Choosing B (longest). Response: “Count the intervals on each line.”",
+             reveals="Sees that the number of equal intervals names the fraction, not the length. Skip if overloaded.", tools=TL(4) + TL(5),
+             support=S(["Fold a short strip and a long strip each into 4.", "Fold another strip into 5.", "Compare: count the parts, not the length."], ["Write the number of intervals beside each line.", "Circle the one that is different."],
+                       "“Same number of equal intervals, same fraction name.”", TL(4) + TL(5), "Ask: what is each interval on line A? On B? (1/4 both)")),
+    ],
+    "exit": [
+        dict(intro="Name each interval.", point="7 equal intervals: each is 1/7.", ell="Read the task aloud once.", tier2="No prompting.",
+             watch="Writing 1/8 or 1/6. Note it for tomorrow.", reveals="Counts intervals, not marks.", tools=TL(7),
+             support=S(HOP(7), SEE(7), "“7 hops from 0 to 1: sevenths.”", TL(7), "Reteach tomorrow on a floor number line.")),
+        dict(intro="Find the marks for 5 intervals.", point="5 intervals need 4 marks between 0 and 1.", ell="Read the task aloud once.", tier2="Allow a quick sketch.",
+             watch="Writing 5 or 6. Note it for tomorrow.", reveals="Links intervals to marks.", tools=TL(5),
+             support=S(["Fold a strip into 5. Count the folds: 4."], ["Draw a line with 5 intervals.", "Count the marks inside: 4."], "“1 fewer mark than intervals.”", TL(5),
+                       "Reteach tomorrow with strips folded into 3, 4 and 5.")),
+    ],
+})
 
+L["warm4_guides"] = [
+    _gd(intro="In this box we find 10 × 6.", steps=["10 groups of 6, or 6 groups of 10.", "Count in 10s six times: 60.", "Write 60."],
+        point="6 tens is 60: count in 10s.", ell="Frame: “10 times 6 is ___.”", tier2="6 ten rods: count in 10s.",
+        watch="Writing 16 (adds). Response: “Times means groups. 6 groups of 10.”", tools=[{"k": "bundles", "tens": 6, "ones": 0}],
+        support=dict(concrete=["Take 6 ten rods.", "Count in 10s: 10, 20, 30, 40, 50, 60."], visual=["Draw 6 sticks for 6 tens.", "Count in 10s."],
+                     say="“6 tens is 60.”", ideas="Count in 10s on a hundred square.", tools=[{"k": "equalgroups", "groups": 6, "each": 10, "total": 60}])),
+    _gd(intro="In this box we find 47 + 47.", steps=["Add the tens: 40 + 40 = 80.", "Add the ones: 7 + 7 = 14.", "80 + 14 = 94."],
+        point="14 ones is 1 ten and 4 ones, so the tens grow to 9: 94. It is double 47.", ell="Frame: “47 + 47 = ___.”",
+        tier2="Build both with base 10; swap 10 cubes for a rod.", watch="Writing 814. Response: “14 ones is 1 ten and 4 ones.”",
+        tools=[{"k": "column", "op": "+", "a": 47, "b": 47}, {"k": "numberline", "from": 40, "to": 100, "step": 10, "labels": "all", "open": True, "jumps": [[47, 87, "+40"], [87, 94, "+7"]]}],
+        support=dict(concrete=["Build 47 twice with rods and cubes.", "Swap 10 cubes for a rod.", "Count 9 rods and 4 cubes: 94."], visual=["Open number line from 47.", "Jump +40 to 87, then +7 to 94."],
+                     say="“10 ones make a new ten.”", ideas="Double 50 is 100; take away 3 twice: 94.", tools=[{"k": "bundles", "tens": 9, "ones": 4}])),
+    _gd(intro="In this box we read the time.", steps=["The short hand is just past 9.", "The long hand is on 4: count in 5s to 20.", "Write 9:20."],
+        point="The long hand on 4 means 4 jumps of 5 minutes: 20 minutes past 9.", ell="Frame: “It is ___ : ___.”",
+        tier2="Count in 5s around the clock.", watch="Writing 4:45 (swaps the hands). Response: “The short hand tells the hour.”",
+        tools=[{"k": "clock", "time": "9:20"}],
+        support=dict(concrete=["Set a clock to 9:20.", "Move the long hand from 12, counting in 5s to 4: 20."], visual=["Draw a clock.", "Write 5, 10, 15, 20 up to the 4."],
+                     say="“20 minutes past 9: 9:20.”", ideas="Ask: what time is it 10 minutes later? (9:30)", tools=[{"k": "clock", "time": "9:20"}])),
+    _gd(intro="In this box we find the greater number.", steps=["Hundreds: 3 and 3, the same.", "Tens: 8 and 9. 9 tens is more.", "Circle 398."],
+        point="Compare from the biggest place: the hundreds match, so the tens decide.", ell="Frame: “___ is greater than ___.”",
+        tier2="Build both numbers with base 10 and compare the rods.", watch="Circling 389 (9 ones). Response: “Look at the tens first.”",
+        tools=[{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 389}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 398}],
+        support=dict(concrete=["Build 389 and 398 with base 10.", "Same flats. Compare the rods: 8 and 9."], visual=["Write both in a place value chart.", "Circle the first digits that are different."],
+                     say="“9 tens is more than 8 tens.”", ideas="Place both on a number line from 380 to 400.", tools=[{"k": "numberline", "from": 380, "to": 400, "step": 1, "labels": "all", "marks": [389, 398]}])),
+]
 
-def _lettered(n, pts, w=520, fs=26):
-    """a 0 to 1 line in n intervals with dots and letters over some markers: pts = {marker index: letter}."""
-    import re
-    s = iline(n, w=w, fs=fs)
-    vw, vh = map(float, re.search(r'viewBox="0 0 ([\d.]+) ([\d.]+)"', s).groups())
-    inner = s[s.index('>') + 1:s.rindex('</svg>')]
-    add = "".join(f'<circle cx="{30 + k / n * w:.1f}" cy="30" r="8" fill="#e8772e" stroke="#222" stroke-width="1.5"/>'
-                  f'<text x="{30 + k / n * w:.1f}" y="2" font-size="{fs}" font-weight="bold" text-anchor="middle" font-family="Arial">{t}</text>'
-                  for k, t in pts.items())
-    return svg._svg(round(vw), round(vh + 30), f'<g transform="translate(0,30)">{inner}{add}</g>')
-
-
-L["youdo"].insert(3, dict(stars=2, prompt="Split the line into 6 equal parts. Mark 5/6 as point A.", svg=iline(1, w=480, fs=26, blank=True, guides=12),
-    a="5 marks between 0 and 1 at the sixths; point A on the 5th mark (one interval before 1)",
-    guide=_gd(intro="In this problem we split a line into sixths. Then we mark 5/6 with the letter A.",
-        point="★★ 5/6 means 5 intervals of 1/6 from 0. It is a point, not a space: A goes on the 5th mark, one sixth before 1.",
-        steps=["Use every second dot: draw 5 marks. Now there are 6 equal intervals.", "Each interval is 1/6.",
-               "Start at 0. Hop 5 intervals: 1/6, 2/6, 3/6, 4/6, 5/6.", "Put a dot on that mark. Write A above it."],
-        tools=[{"k": "numberline", "from": 0, "to": 1, "step": "1/6", "labels": ["0", "1"]}],
-        tell="“Hop the spaces from 0. Stop on the 5th mark.”",
-        ell="Frame: “A is 5 sixths. I hopped 5 intervals from 0.”",
-        tier2="Fold a paper strip into 6 equal parts. Lay it on the line. Count 5 parts from 0.",
-        watch="Putting A in the middle of the 5th space. Response: “A fraction is a point on a mark. Put A on the mark where the 5th hop lands.”")))
-exit_swap(L, dict(wide=True, prompt="Which letter shows 1/6? Circle it.", svg=_lettered(6, {1: "A", 3: "B", 5: "C"}),
-    work=choices(["A", "B", "C"]), a="A",
-    guide=_gd(intro="In this problem the line is in sixths. We find the letter at 1/6.",
-        steps=["Count the intervals: 6. Each is 1/6.", "Hop 1 interval from 0.", "The letter there is A. Circle A."],
-        tools=[{"k": "numberline", "from": 0, "to": 1, "step": "1/6", "labels": ["0", "1"]}],
-        point="1/6 is 1 interval from 0.",
-        reveals="A. Students who circle C may count back from 1, or read 5/6.",
-        ell="Read the letters aloud.", tier2="Read aloud; let them hop with a finger.",
-        watch="Circling B or C. Note it for tomorrow.")), steps=["5 intervals need 2 end marks: 0 and 1.", "The marks between make the other spaces.", "Marks between = intervals − 1: 5 − 1 = 4."])
-# Page caps: none of these is a multi-step word problem, but the sheet's word-count test gave some of them a grid working
-# area ("How many equal intervals ...? What fraction ...?"). Mark them single-step so the sheet keeps to 5 pages.
-for _k in ("ido", "wedo", "youdo", "exit"):
-    for _q in L[_k]:
-        _q.setdefault("multistep", False)
-# The exit holds 1 problem on this sheet: the test item (which letter shows 1/6) goes first; the 7 intervals item follows.
-L["exit"][0], L["exit"][1] = L["exit"][1], L["exit"][0]
+from defs._yb20 import no_slash  # noqa: E402
+no_slash(L)
