@@ -323,3 +323,57 @@ L["warm4_guides"] = [
           support=_S(["Lay out star, ball, star, ball cards.", "Say it. Put the next card: star."], ["Point to each picture and say it.", "Draw what comes next."],
                      "“Star, ball repeats. Next is star.”", [{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 1, "items": "shapes"}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_S3 = lambda *s, **k: b.S3(*s, **k)
+set_best(L, {
+    "warm": [
+        [b.NT(1, 10, marker=7, hide=[8]), b.FG(7), b.NC(5, 9, hide=[8])],
+        [b.UM(("red", 7, "red"), ("blue", 4, "blue")), b.ML(7, 4, mode="lengths"), b.CT(7, 4)],
+        [b.BAL(["cube", "cube", "cube"], ["leaf"]), b.BAL(["leaf"], ["cube"])],
+        [b.PAT("AB", repeats=2, blanks=1, items="shapes"), b.PAT("AB", repeats=2, blanks=1, items="objects")],
+    ],
+    "prereq": [
+        [_S3("cone", "cylinder", show=["faces"], hide=True), b.HUNT(["tin", "party hat"], ["cone", "cylinder"])],
+        [_S3("sphere", "cube", show=["faces", "faces2d"], hide=True), b.HUNT(["ball", "dice"], ["sphere", "cube"])],
+    ],
+    "ido": [
+        [b.HUNT(["tin"], ["cylinder"], ask="cylinder"), _S3("cylinder", show=["faces", "faces2d"]), b.S2("circle")],
+        [b.HUNT(["box", "dice", "cereal box"], ["cube", "cuboid"], ask="cube"), _S3("cube", "cuboid", show=["faces2d"]), b.S2("square", "rectangle")],
+    ],
+    "wedo": [
+        [b.HUNT(["tin", "drum", "ball", "orange", "box", "party hat"], ["cylinder", "sphere", "cuboid", "cone"]), _S3("cylinder", "sphere", "cuboid", "cone", hide=True)],
+        [_S3("sphere"), b.HUNT(["ball", "orange", "box"], ["sphere"], ask="sphere"), b.OB("ball", 1)],
+        [_S3("cone", show=["faces", "faces2d"]), b.HUNT(["party hat", "ice cream cone", "tin"], ["cone"], ask="cone")],
+        [b.HUNT(["castle tower", "tin"], ["cylinder"], ask="cylinder"), _S3("cylinder", show=["faces"])],
+    ],
+    "youdo": [
+        [b.HUNT(["ball", "box", "orange", "tin"], ["sphere"], ask="sphere"), _S3("sphere", "cube", "cylinder", hide=True)],
+        [_S3("cone", "cylinder", "cube", show=["faces2d"], hide=True), b.HUNT(["drum", "party hat", "box"], ["cylinder"], ask="cylinder")],
+        [b.HUNT(["drum", "party hat", "orange"], ["cylinder", "cone", "sphere"]), _S3("cylinder", "cone", "sphere")],
+        [_S3("cuboid", show=["faces", "faces2d"]), b.HUNT(["book", "box", "brick", "ball"], ["cuboid"], ask="cuboid")],
+    ],
+    "exit": [
+        [_S3("cylinder", "cube", show=["faces2d"]), b.HUNT(["tin", "dice", "box", "ball"], ["cylinder", "cube"]), b.S2("circle", "square")],
+    ],
+})
+set_support_tools(L, {
+    "warm": [(b.FG(7), b.NT(1, 10, marker=7, hide=[8])), (b.UM(("red", 7, "red"), ("blue", 4, "blue")), b.ML(7, 4, mode="lengths")),
+             (b.BAL(["cube", "cube", "cube"], ["leaf"]), b.BAL(["cube", "cube", "cube"], ["leaf"])),
+             (b.PAT("AB", repeats=2, blanks=1, items="objects"), b.PAT("AB", repeats=2, blanks=1, items="shapes"))],
+    "prereq": [(_S3("cone", "cylinder", show=["faces"]), b.HUNT(["tin", "party hat"], ["cone", "cylinder"])),
+               (_S3("sphere", "cube", show=["faces", "faces2d"]), b.S2("square"))],
+    "ido": [(_S3("cylinder", show=["faces", "faces2d"]), b.HUNT(["tin"], ["cylinder"])), (_S3("cube", "cuboid", show=["faces2d"]), b.HUNT(["box", "cereal box"], ["cube", "cuboid"]))],
+    "wedo": [(_S3("cylinder", "sphere"), b.HUNT(["tin", "drum", "ball", "orange", "box", "party hat"], ["cylinder", "sphere", "cuboid", "cone"])),
+             (_S3("sphere"), b.HUNT(["ball"], ["sphere"])), (_S3("cone", show=["faces", "faces2d"]), b.HUNT(["party hat"], ["cone"])),
+             (_S3("cylinder", show=["faces"]), b.HUNT(["castle tower"], ["cylinder"]))],
+    "youdo": [(_S3("sphere", "cube", "cylinder"), b.HUNT(["ball", "box", "orange", "tin"], ["sphere"])),
+              (_S3("cone", "cylinder", "cube"), b.HUNT(["drum", "party hat", "box"], ["cylinder"])),
+              (_S3("cylinder", "cone", "sphere"), b.HUNT(["drum", "party hat", "orange"], ["cylinder", "cone", "sphere"])),
+              (_S3("cuboid", show=["faces", "faces2d"]), b.HUNT(["book", "box"], ["cuboid"]))],
+    "exit": [(_S3("cylinder", "cube", show=["faces2d"]), b.HUNT(["tin", "dice"], ["cylinder", "cube"]))],
+})

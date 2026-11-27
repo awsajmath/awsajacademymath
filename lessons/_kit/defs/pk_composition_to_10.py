@@ -293,3 +293,34 @@ L["warm4_guides"] = [
           support=_S(["Make 6 counters and 8 counters in 2 lines.", "Match them one to one.", "8 has 2 left over: 8 is more."], ["Count each ten frame: 6 and 8.", "The frame with fewer empty boxes has more: 8."],
                      "“8 is more than 6.”", [{"k": "tenframe", "count": 6}, {"k": "tenframe", "count": 8}, {"k": "compare", "a": 6, "b": 8}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+set_best(L, {
+    "warm": [
+        [b.NT(1, 10, marker=8, hide=[9]), b.CT(6, 7, 8, 9), b.FG(8)],
+        [{"k": "timer"}, b.SEQ("day and night", 2, ask="first")],
+        [b.POS("ball"), b.PS("table", [["ball", "under", "table"]], ask="under")],
+        [b.ML(6, 8), b.TF(6, 8, frames=2), b.CMP(6, 8)],
+    ],
+    "prereq": [
+        [b.DC(5, "dice"), b.FD(5, "dice"), b.TF(5)],
+        [b.MAT(7, [4, 3], start="parts"), b.PW(7, [4, 3]), b.TF(4, 3)],
+    ],
+    "ido": [b.PWB(7, 4), b.PWB(10, 6)],
+    "wedo": [b.PWB(6, 4), b.PWB(9, 5), b.PWB(8, 2), [b.DI(4), b.PW(7, [4, "?"], answer=3), b.FG(7)]],
+    "youdo": [b.PWB(5, 3), b.PWB(6, 4, q=True), b.PWB(10, 7), [b.MAT(8, [5, 3]), b.PW(8, [5, 3]), b.DC(8, "domino", parts=[5, 3])]],
+    "exit": [[b.PW(8, [3, 5]), b.MAT(6, [4, 2], hide="part"), b.TF(3, 5)]],
+})
+set_support_tools(L, {
+    "warm": [(b.CT(6, 7, 8, 9), b.NT(1, 10, marker=8, hide=[9])), ({"k": "timer"}, {"k": "timer"}),
+             (b.PS("table", [["ball", "on", "table"], ["ball", "under", "table"]], ask="under"), b.POS("ball")), (b.ML(6, 8, "counter", "counter"), [b.TF(6), b.TF(8)])],
+    "prereq": [(b.DC(5, "dice", flash=2), b.NC(4, 6)), b.PWS(7, 4)],
+    "ido": [b.PWS(7, 4), b.PWS(10, 6)],
+    "wedo": [b.PWS(6, 4), b.PWS(9, 5), b.PWS(8, 2), (b.FG(7), b.TF(4, 3))],
+    "youdo": [b.PWS(5, 3), b.PWS(6, 4), b.PWS(10, 7), (b.MAT(8, [5, 3]), b.DC(8, "frame", parts=[5, 3]))],
+    "exit": [(b.MAT(8, [3, 5]), [b.DC(8, "frame", parts=[3, 5]), b.DC(6, "frame", parts=[4, 2])])],
+})

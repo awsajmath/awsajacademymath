@@ -262,3 +262,59 @@ L["warm4_guides"] = [
           support=_S(["Show 4 fingers on your hand.", "Touch each one and count: 1, 2, 3, 4."], ["Draw 4 lines.", "Tick each one as you count."],
                      "“4 fingers up: the last number is 4.”", [{"k": "fingers", "n": 4}, {"k": "dotcards", "n": 4}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_O = lambda lab, *it: dict(b.OBI(*it), label=lab)
+_R = lambda items, yes, rule: b.SORT(items, [rule, "not " + rule], answers=[rule if y else "not " + rule for y in yes])
+set_best(L, {
+    "warm": [
+        [b.OBI(("car", 1, "blue"), ("car", 1, "red"), ("car", 1, "green")), _R(["blue car", "red car", "green car"], [1, 0, 0], "blue")],
+        [b.DI(2), b.DC(2), b.FD(2, "dice")],
+        [b.OBI(("teddy", 2), ("ball", 1), ("car", 1)), _R(["ball", "car", "teddy"], [0, 0, 1], "the same as teddy")],
+        [b.FG(4), b.DC(4, "dice"), b.FD(4, "fingers")],
+    ],
+    "prereq": [
+        [_O("Picture counters: 3 red", ("cube", 3, "red")), _R(["round button", "square button", "heart button"], [1, 1, 1], "red")],
+        [_O("Sorting hoops: 4 buttons", ("cube", 1, "red"), ("cube", 1, "blue"), ("cube", 1, "blue"), ("cube", 1, "red")),
+         b.SORT(["big red", "small blue", "big blue", "small red"], ["big", "small"], answers=["big", "small", "big", "small"])],
+    ],
+    "ido": [
+        [_O("Sorting hoops: 4 red, 1 blue", ("cube", 4, "red"), ("cube", 1, "blue")), _R(["red", "red", "red", "red", "blue"], [1, 1, 1, 1, 0], "red"), b.CN(4, color="red")],
+        [_O("Picture counters: 4 colors", ("cube", 1, "blue"), ("cube", 1, "yellow"), ("cube", 1, "red"), ("cube", 1, "green")), _R(["blue", "yellow", "red", "green"], [1, 1, 1, 1], "2 holes"), b.DC(2)],
+    ],
+    "wedo": [
+        [b.S2("circle", "circle", "circle", "circle"), _R(["round", "round", "round", "square"], [1, 1, 1, 0], "round")],
+        [_O("Picture counters: fruit and a car", ("apple", 1, "red"), ("apple", 1, "green"), ("apple", 1, "orange"), ("car", 1, "blue")), _R(["apple", "pear", "orange", "car"], [1, 1, 1, 0], "fruit")],
+        [b.S2("square", "square", "square", "circle", "square"), _R(["square", "circle", "square"], [1, 0, 1], "square")],
+        [_O("Sorting hoops: 2 pencils, 2 pens, 1 crayon", ("cube", 2, "yellow"), ("cube", 2, "blue"), ("cube", 1, "red")), _R(["pencil", "pencil", "pen", "pen", "crayon"], [1, 1, 0, 0, 0], "pencils")],
+    ],
+    "youdo": [
+        [_O("Picture counters: 3 the same, 1 odd one out", ("fish", 3, "yellow"), ("ball", 1, "red")), _R(["duck", "duck", "ball", "duck"], [1, 1, 0, 1], "ducks")],
+        [_O("Sorting hoops: 3 red, 1 blue", ("cube", 3, "red"), ("cube", 1, "blue")), _R(["red", "red", "blue", "red"], [1, 1, 0, 1], "red")],
+        [b.S2("circle", "circle", "circle", "square", "circle"), _R(["square", "circle"], [0, 1], "round")],
+        [b.DC(4), _O("Sorting hoops: the set", ("cube", 1, "red"), ("cube", 1, "blue"), ("cube", 1, "yellow")), _R(["4 holes", "2 holes", "4 holes"], [1, 0, 1], "4 holes")],
+    ],
+    "exit": [
+        [_O("Picture counters: stars and a round button", ("star", 1, "yellow"), ("star", 1, "red"), ("ball", 1, "blue"), ("star", 1, "green")), _R(["star", "star", "round", "star"], [1, 1, 0, 1], "stars")],
+    ],
+})
+set_support_tools(L, {
+    "warm": [(b.OBI(("car", 1, "blue"), ("car", 1, "red"), ("car", 1, "green")), _R(["blue car", "red car", "green car"], [1, 0, 0], "blue")), (b.CN(2, color="red"), b.DC(2)),
+             (b.OBI(("teddy", 2), ("ball", 1), ("car", 1)), b.OBI(("teddy", 2), ("ball", 1), ("car", 1))), (b.FG(4), b.DC(4, "line"))],
+    "prereq": [(_O("Picture counters: 3 red", ("cube", 3, "red")), _R(["round button", "square button", "heart button"], [1, 1, 1], "red")),
+               (_O("Sorting hoops: 4 buttons", ("cube", 1, "red"), ("cube", 1, "blue"), ("cube", 1, "blue"), ("cube", 1, "red")), b.SORT(["big red", "small blue", "big blue", "small red"], ["big", "small"], answers=["big", "small", "big", "small"]))],
+    "ido": [(_O("Sorting hoops: 4 red, 1 blue", ("cube", 4, "red"), ("cube", 1, "blue")), _R(["red", "red", "red", "red", "blue"], [1, 1, 1, 1, 0], "red")),
+            (b.DC(2), _R(["blue", "yellow", "red", "green"], [1, 1, 1, 1], "2 holes"))],
+    "wedo": [(b.S2("circle", "circle", "circle", "circle"), _R(["round", "round", "round", "square"], [1, 1, 1, 0], "round")),
+             (_O("Picture counters: fruit and a car", ("apple", 1, "red"), ("apple", 1, "green"), ("apple", 1, "orange"), ("car", 1, "blue")), _R(["apple", "pear", "orange", "car"], [1, 1, 1, 0], "fruit")),
+             (b.S2("square", "square", "square", "circle", "square"), _R(["square", "circle", "square"], [1, 0, 1], "square")),
+             (_O("Sorting hoops: 2 pencils, 2 pens, 1 crayon", ("cube", 2, "yellow"), ("cube", 2, "blue"), ("cube", 1, "red")), _R(["pencil", "pencil", "pen", "pen", "crayon"], [1, 1, 0, 0, 0], "pencils"))],
+    "youdo": [(_O("Picture counters: 3 the same, 1 odd one out", ("fish", 3, "yellow"), ("ball", 1, "red")), _R(["duck", "duck", "ball", "duck"], [1, 1, 0, 1], "ducks")),
+              (_O("Sorting hoops: 3 red, 1 blue", ("cube", 3, "red"), ("cube", 1, "blue")), _R(["red", "red", "blue", "red"], [1, 1, 0, 1], "red")),
+              (b.S2("circle", "circle", "circle", "square", "circle"), _R(["square", "circle"], [0, 1], "round")), (b.DC(4), b.DC(4, "dice"))],
+    "exit": [(_O("Picture counters: stars and a round button", ("star", 1, "yellow"), ("star", 1, "red"), ("ball", 1, "blue"), ("star", 1, "green")), _R(["star", "star", "round", "star"], [1, 1, 0, 1], "stars"))],
+})

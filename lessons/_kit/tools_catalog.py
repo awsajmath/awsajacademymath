@@ -482,7 +482,7 @@ P('paperfold', 'Paper folding (strips and squares)', 25, 700, '1-5', '1.G.A.3, 2
   'the creases become the tick marks), count the folds (n - 1) and the parts (n). Square mode folds columns one way and '
   'rows the other way and shades each in its own color, so the double-shaded overlap is a fraction of a fraction '
   '(2/3 x 4/5 = 8/15). The same moves the class did with real paper, slowed down and kept on the board.',
-  'shape ("strip"|"square"), parts (n) or folds (["half", "half"]), shade (parts), cols, rows, shadeCols, shadeRows (square mode), line (true: lay the strip on a 0 to 1 number line)',
+  'shape ("strip"|"square"|"rectangle"), parts (n) or folds (["half", "half"]; "diagonal" folds corner to corner), cut (true: cut on the folds into loose pieces), shade (parts), cols, rows, shadeCols, shadeRows (square mode), line (true: lay the strip on a 0 to 1 number line)',
   {'shape': 'strip', 'parts': 4, 'shade': 3, 'line': True},
   'Real paper folded in class -> the same fold on screen (creases -> ticks, overlap -> product) -> the fraction written.',
   near='fractionbar, numberline (den), grid')
@@ -542,6 +542,67 @@ P('numeralwrite', 'Write the number (formation)', 31, 150, 'PK-K', 'K.CC.A.3',
   {'n': 5, 'show_amount': True},
   'Making the numeral with playdough or sand -> tracing on screen -> writing it on paper.',
   near='numcards, tenframe')
+P('sharemat', 'Share fairly (one for you, one for me)', 32, 150, 'PK-1', 'K.OA.A.3 (readiness), 1.OA.C.6 (doubles), 2.OA.C.3 (even and odd)',
+  'Share objects onto 2 (or 3, 4) plates one at a time: are the shares equal, or is 1 left over? Even and odd, doubles, halving.',
+  'Pictures (cookies, cars, cubes) start in a pile; each tap deals the next one onto the next plate ("one for you, one for me"), '
+  'or drag them. When the pile is empty it reads "4 and 4: fair, 8 is even" or "4 and 4 and 1 left over: 9 is odd"; the '
+  'two shares can be lined up in pairs (the double) and slid back together (double 4 is 8). Groups mode: put n into groups '
+  'of a size (2s, 3s) and see the groups and what is left. The virtual twin of sharing real snacks between two teddies.',
+  'n, groups (2), kind (picture-counter kind), deal ("one"|"drag"), mode ("share"|"groups"), size (groups mode), pairs (true: line the shares up in pairs)',
+  {'n': 7, 'groups': 2, 'kind': 'cookie'},
+  'Sharing real snacks between 2 teddies -> dealing on screen -> "equal or 1 left over" and the double / even-odd words.',
+  near='equalgroups, objects, tenframe, counters')
+P('pour', 'Pour and compare (capacity)', 33, 120, 'PK-1', 'K.MD.A.1, K.MD.A.2, 1.MD.A.2 (readiness)',
+  'Fill one container, pour it into another: does it overflow, fit exactly or leave space? Holds more, holds less, full, half full, empty.',
+  'Two or three containers (cup, bottle, jug, bucket, bowl, a tall thin and a short wide one). Tap a tap to fill one; drag it '
+  'over another to pour, with the water level rising and an overflow splash when the second is too small ("The jug holds '
+  'more"). Fill-with-scoops mode counts cups of water (or sand) into each container to compare by a unit. Tall-thin vs '
+  'short-wide pairs show that the taller one does not always hold more. The virtual twin of the water tray.',
+  'containers (["cup", "jug"] kinds: cup, bottle, jug, bucket, bowl, tall, wide), levels ([1, 0]: fractions full), mode ("pour"|"scoops"), scoop ("cup"), holds ([2, 2, 3]: scoops each container holds, scoops mode), ask ("more"|"less"|"full"|"empty")',
+  {'containers': ['jug', 'cup'], 'levels': [1, 0], 'mode': 'pour'},
+  'Pouring water between real containers at the water tray -> pouring on screen -> "holds more / holds less" and counting scoops.',
+  near='jug (scale false, jugs), volume (capacity)')
+P('placescene', 'Position scene (where is it?)', 34, 120, 'PK-1', 'K.G.A.1, 1.G (readiness)',
+  'A picture scene (bedroom, park, classroom, farm) with toys to drag on, under, next to, between, behind, in front of, inside; the position sentence is read.',
+  'Pick a scene and 2-4 movable objects; dragging one reads "The cat is under the bed" (or "between the tree and the house"). '
+  'Quiz mode: "Put the ball behind the box" with a check, or a hidden object and position clues. A "from above" toggle '
+  'turns the scene into a simple picture map of the same place (bridge to making maps), with a path to draw between places. '
+  'The virtual twin of the small-world tray and the position song.',
+  'scene ("bedroom"|"park"|"classroom"|"farm"|"table"), items ([["ball", "under", "table"], ...]), ask (a position word or sentence), hide (true: position words tap-to-show), above (true: start in the map view), path ([from, to])',
+  {'scene': 'bedroom', 'items': [['teddy', 'on', 'bed'], ['ball', 'under', 'bed']], 'hide': True},
+  'Moving real toys in a small-world tray -> dragging them in the scene -> saying the sentence, then the scene from above as a map.',
+  near='position, gridmap (items)')
+P('shapehunt', 'Shape hunt (everyday objects)', 35, 110, 'PK-2', 'K.G.A.1, K.G.A.2, K.G.B.4, 1.G.A.1',
+  'Pictures of everyday things (tin, ball, box, party hat, clock, door, pizza slice) to sort by the shape inside them: tap one to see the 2D or 3D shape over it.',
+  'A shelf or a room of everyday objects. Drag each into a shape hoop (cylinder, sphere, cube, cuboid, cone, pyramid; or '
+  'circle, triangle, square, rectangle); tapping an object lays its shape over the picture (the tin becomes a cylinder with '
+  'its circle faces lit). "Almost" objects (a castle tower with bumps, a rounded box) show what is the same and what is not. '
+  'Bridges real shape hunts in the classroom to the shape names and their faces, sides and corners.',
+  'mode ("3d"|"2d"), shapes (the hoops: ["cylinder", "sphere"]), objects (["tin", "drum", "ball", "orange", "box", "party hat", "book", "dice", "clock", "door", "pizza slice", "window", "plate", "sign"]), overlay (true: shape drawn over), ask (a shape name to find)',
+  {'mode': '3d', 'shapes': ['cylinder', 'sphere'], 'objects': ['tin', 'ball', 'drum', 'orange', 'box']},
+  'Finding shapes in the room and holding a real tin next to a cylinder -> the picture hunt with the shape laid over -> naming the shape and its faces.',
+  near='shapes3d, shapes2d, objects (sorting hoops)')
+P('sequence', 'Sequence cards (first, then, next; day and night)', 36, 100, 'PK-1', 'K.MD (readiness), 1.MD.B.3 (readiness)',
+  'Picture cards of a familiar sequence (seed, sprout, plant, flower; wake, eat, school, sleep; day and night) to put in order and say "first, then, next, last".',
+  'Two to five cards in a row of slots; drag them into order, then ▶ plays the story with the order words under each card '
+  '(first, then, next, last). Sets: growing plant, getting dressed, making a sandwich, the school day, morning / afternoon / '
+  'night, day and night sky, before and after. A "which comes first?" mode shows 2 cards to choose from. Builds the '
+  'language of order and time before clocks.',
+  'set ("plant"|"egg to chick"|"dressing"|"sandwich"|"school day"|"house to school"|"day and night"|"morning-night"), cards (number of cards, 2-5), ask ("first"|"next"|"last"|"day"|"night"), order ("shuffle")',
+  {'set': 'plant', 'cards': 3, 'order': 'shuffle', 'ask': 'first'},
+  'Acting out a routine and ordering real photos -> dragging the cards into order -> telling it with first, then, next.',
+  near='numcards (order), clock, calendar')
+P('shapepicture', 'Shape pictures (copy, make, spot the difference)', 37, 120, 'PK-1', 'K.G.B.6, K.G.A.1, 1.G.A.2',
+  'A picture made of shapes (dog, house, rocket, boat, flower) beside a mat of the same loose shapes: copy it (same shape, same place, same turn), build on its outline, or spot the difference.',
+  'Model on the left, workspace on the right (or the model as a faint outline to build on). Shapes snap when they match '
+  'the model\'s shape, place and turn; a ✓ appears on each matched shape. Modes: copy (empty mat), outline (build on top), '
+  'spot ("Is my copy the same?": one shape missing, turned or swapped, tap it), missing (draw or drag the missing shape), '
+  'describe (tap a shape: "the triangle is above the square"). Teaches shape names, position words and turning in one place, '
+  'between real shape tiles and drawing a shape picture.',
+  'picture ("dog"|"house"|"rocket"|"boat"|"flower"|"car"|"tree" or a list of shapes [{name, x, y, rotate, color}]), mode ("copy"|"outline"|"spot"|"missing"|"describe"), diff ({shape, kind: "turned"|"missing"|"swapped"}), colors (true: match colors too)',
+  {'picture': 'house', 'mode': 'copy'},
+  'Putting real shape tiles on a printed picture -> dragging shapes to copy on screen -> drawing the shape picture and describing it.',
+  near='patternblocks (outline), tangram, shapes2d, geoboard (planned, copy)')
 
 # build priority = rank by estimated use (ties: the order above); best_tools_report.py gives the real counts
 for _i, _t in enumerate(sorted(PLANNED.values(), key=lambda t: (-t['est_problems'], t['priority']))): _t['priority'] = _i + 1

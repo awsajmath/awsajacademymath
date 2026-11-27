@@ -256,3 +256,39 @@ L["warm4_guides"] = [
           support=_S(["Put a feather and a brick on a balance.", "Watch which side goes down: the brick."], ["Point to the low side of the balance.", "Circle what is on it."],
                      "“The heavier side goes down.”", [{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube", "cube", "cube"]}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+set_best(L, {
+    "warm": [
+        [b.DI(2), b.DC(2), b.FD(2, "dice")],
+        [b.OBI(("teddy", 3), ("ball", 1)), b.SORT(["teddy", "teddy", "ball", "teddy"], ["the same", "different"], answers=["the same", "the same", "different", "the same"])],
+        [{"k": "objects", "items": [{"kind": "ball", "n": 1}, {"kind": "ball", "n": 1, "size": "small"}]}, b.UM(("big ball", 6, "red"), ("small ball", 3, "blue"), mode="height")],
+        [b.BAL(["leaf"], ["cube", "cube", "cube"]), b.BAL(["leaf"], ["cube"])],
+    ],
+    "prereq": [b.PATB("AB", 2, 2, items="shapes"), [b.PAT("AB", items="colors", repeats=2, blanks=0), b.OBI(("cube", 2, "red"), ("cube", 2, "yellow")), b.CT(4)]],
+    "ido": [[b.OBI(("cube", 3, "red"), ("cube", 3, "yellow")), b.PAT("AB", items="objects", repeats=3, blanks=0), b.PAT("AB", items="colors", repeats=3, blanks=0)],
+            b.PATB("AB", 3, 0, items="objects", mistake=5)],
+    "wedo": [[b.PAT("AB", items="shapes", repeats=2, blanks=2), b.PAT("AB", items="objects", repeats=2, blanks=2)], b.PATB("AB", 3, 0, items="shapes", mistake=4),
+             [b.OBI(("cube", 3, "red"), ("cube", 3, "green")), b.PAT("AB", items="colors", repeats=3, blanks=0), b.CT(6)]],
+    "youdo": [[b.OBI(("cube", 3, "red"), ("cube", 3, "blue")), b.PAT("AB", items="colors", repeats=3, blanks=0), b.PAT("AB", items="shapes", repeats=3, blanks=0)],
+              b.PATB("AB", 3, 0, items="objects", mistake=5, colors=("red", "yellow")),
+              [b.PAT("AB", items="colors", repeats=3, blanks=0), b.OBI(("cube", 3, "red"), ("cube", 3, "yellow")), b.PAT("AB", items="objects", repeats=3, blanks=0)],
+              [b.PAT("AB", items="shapes", repeats=3, blanks=0), b.PB(["square", "triangle"]), b.PAT("AB", items="colors", repeats=3, blanks=0)]],
+    "exit": [[b.PAT("AB", items="colors", repeats=3, blanks=0), b.CN(6, color="red"), b.OBI(("cube", 3, "red"), ("cube", 3, "yellow"))]],
+})
+set_support_tools(L, {
+    "warm": [(b.CN(2, color="red"), b.DC(2)), (b.OBI(("teddy", 3), ("ball", 1)), b.SORT(["teddy", "teddy", "ball", "teddy"], ["the same", "different"], answers=["the same", "the same", "different", "the same"])),
+             ({"k": "objects", "items": [{"kind": "ball", "n": 1}, {"kind": "ball", "n": 1, "size": "small"}]}, b.UM(("big ball", 6, "red"), ("small ball", 3, "blue"), mode="height")),
+             (b.BAL(["leaf"], ["cube", "cube", "cube"]), b.BAL(["leaf"], ["cube", "cube", "cube"]))],
+    "prereq": [b.PATS("AB", 2, 2, items="shapes"), (b.OBI(("cube", 2, "red"), ("cube", 2, "yellow")), b.PAT("AB", items="colors", repeats=2, blanks=0))],
+    "ido": [(b.OBI(("cube", 3, "red"), ("cube", 3, "yellow")), b.PAT("AB", items="objects", repeats=3, blanks=0)), b.PATS("AB", 3, 0, items="objects", mistake=5)],
+    "wedo": [(b.PAT("AB", items="objects", repeats=2, blanks=2), b.PAT("AB", items="shapes", repeats=2, blanks=2)), b.PATS("AB", 3, 0, items="shapes", mistake=4),
+             (b.OBI(("cube", 3, "red"), ("cube", 3, "green")), b.PAT("AB", items="colors", repeats=3, blanks=0))],
+    "youdo": [(b.OBI(("cube", 3, "red"), ("cube", 3, "blue")), b.PAT("AB", items="colors", repeats=3, blanks=0)), b.PATS("AB", 3, 0, items="objects", mistake=5, colors=("red", "yellow")),
+              (b.OBI(("cube", 3, "red"), ("cube", 3, "yellow")), b.PAT("AB", items="colors", repeats=3, blanks=0)), (b.PB(["square", "triangle"]), b.PAT("AB", items="shapes", repeats=3, blanks=0))],
+    "exit": [(b.CN(6, color="red"), b.PAT("AB", items="colors", repeats=3, blanks=0))],
+})

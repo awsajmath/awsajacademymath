@@ -305,3 +305,54 @@ L["warm4_guides"] = [
           support=_S(["Put a toy cat in a box. Say “in”.", "Put it in front of the box. Say “in front of”."], ["Point to the box in each picture.", "Is the cat inside it?"],
                      "“In means inside.”", [{"k": "position", "obj": "teddy", "hide": True}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_L = lambda *it, units=True, **k: b.UM(*it, mode="length", unit="cubes", units=units, **k)
+_LB = lambda *it, **k: [_L(*it, units=False, **k), b.ML(it[0][1], it[1][1], mode="lengths"), b.CT(*[i[1] for i in it])]
+_LS = lambda *it, **k: (b.CT(*[i[1] for i in it]), _L(*it, **k))
+set_best(L, {
+    "warm": [
+        [b.DC(6, "frame"), b.FG(6), b.FD(6, "tenframe")],
+        [b.JUG(0.2, 1, 0), b.POUR(["cup", "cup", "cup"], [0.2, 1, 0], ask="full")],
+        [b.CM(7, "apple", "line"), b.TF(5, 2), b.NC(6, 8)],
+        [b.POS("teddy"), b.PS("table", [["cat", "in", "box"]], ask="in")],
+    ],
+    "prereq": [
+        _LB(("red ribbon", 3, "red"), ("blue ribbon", 7, "blue")),
+        [_L(("green worm", 8, "green"), units=False), b.CT(8)],
+    ],
+    "ido": [
+        _LB(("green ribbon", 6, "green"), ("blue ribbon", 10, "blue")),
+        _LB(("blue pencil", 8, "blue"), ("red pencil", 6, "red"), aligned=False),
+    ],
+    "wedo": [
+        _LB(("pink ribbon", 5, "pink"), ("green ribbon", 9, "green")),
+        _LB(("blue pencil", 5, "blue"), ("red pencil", 8, "red")),
+        _LB(("yellow ribbon", 7, "yellow"), ("purple ribbon", 7, "purple")),
+        [_L(("green ribbon", 7, "green"), ("pink ribbon", 10, "pink"), ("blue ribbon", 4, "blue"), units=False, aligned=False), b.CT(7, 10, 4)],
+    ],
+    "youdo": [
+        _LB(("pink worm", 10, "pink"), ("orange worm", 5, "orange")),
+        _LB(("green pencil", 9, "green"), ("purple pencil", 5, "purple")),
+        [_L(("red ribbon", 8, "red"), ("blue ribbon", 5, "blue"), ("green ribbon", 8, "green"), units=False), b.ML(8, 8, mode="lengths"), b.CT(8, 5, 8)],
+        [_L(("yellow worm", 4, "yellow"), ("my worm", 7, "blue")), b.CT(4, 7), b.ML(4, 7, mode="lengths")],
+    ],
+    "exit": [
+        _LB(("orange pencil", 6, "orange"), ("purple ribbon", 9, "purple")),
+    ],
+})
+set_support_tools(L, {
+    "warm": [(b.CN(6, rows=5, color="red"), b.DC(6, "frame")), (b.POUR(["cup"], [1], ask="full"), b.JUG(1, 0.2, 0)), (b.TF(5, 2), b.NC(6, 8)),
+             (b.PS("table", [["cat", "in", "box"], ["cat", "in front of", "box"]], ask="in"), b.POS("teddy"))],
+    "prereq": [_LS(("red ribbon", 3, "red"), ("blue ribbon", 7, "blue")), _LS(("green worm", 8, "green"))],
+    "ido": [_LS(("green ribbon", 6, "green"), ("blue ribbon", 10, "blue")), _LS(("blue pencil", 8, "blue"), ("red pencil", 6, "red"), aligned=False)],
+    "wedo": [_LS(("pink ribbon", 5, "pink"), ("green ribbon", 9, "green")), _LS(("blue pencil", 5, "blue"), ("red pencil", 8, "red")),
+             _LS(("yellow ribbon", 7, "yellow"), ("purple ribbon", 7, "purple")), _LS(("green ribbon", 7, "green"), ("pink ribbon", 10, "pink"), ("blue ribbon", 4, "blue"))],
+    "youdo": [_LS(("pink worm", 10, "pink"), ("orange worm", 5, "orange")), _LS(("green pencil", 9, "green"), ("purple pencil", 5, "purple")),
+              _LS(("red ribbon", 8, "red"), ("blue ribbon", 5, "blue"), ("green ribbon", 8, "green")), _LS(("yellow worm", 4, "yellow"), ("my worm", 7, "blue"))],
+    "exit": [_LS(("orange pencil", 6, "orange"), ("purple ribbon", 9, "purple"))],
+})

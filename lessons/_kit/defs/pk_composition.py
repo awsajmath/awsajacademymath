@@ -292,3 +292,52 @@ L["warm4_guides"] = [
           support=_S(["Fill a real cup to the top.", "Pour it out: now it is empty."], ["Draw 2 cups.", "Color water to the top of one: full."],
                      "“Full: the water is at the top.”", [{"k": "jug", "scale": False, "jugs": [1, 0]}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_M = lambda w, p, **k: b.MAT(w, p, **k)
+_P = lambda w, p, **k: b.PW(w, p, **k)
+_DL = lambda w, p: b.DC(w, "line", parts=list(p))
+set_best(L, {
+    "warm": [
+        [b.DI(5), b.DC(5, "dice"), b.FD(5, "dice")],
+        [b.NC(0, 3), b.FV(0), b.NT(0, 5, marker=0)],
+        [b.S2("square", "rectangle", "circle", show=["sides"], hide=True), b.GB([[[0, 0], [4, 0], [4, 2], [0, 2]]], show=["sides"]), b.PB(["square"])],
+        [b.JUG(1, 0), b.POUR(["cup", "cup"], [1, 0], ask="full")],
+    ],
+    "prereq": [
+        [b.FD(3, "dice"), b.DC(3, "dice", flash=1.5), b.FG(3)],
+        [b.CM(5, "apple", "line"), b.CN(5, color="red"), b.FV(5)],
+    ],
+    "ido": [
+        [_M(5, [2, 3]), _P(5, [2, 3]), b.FV(2, 3)],
+        [_M(4, [1, 3]), _P(4, [1, 3]), b.FV(1, 3)],
+    ],
+    "wedo": [
+        [_M(5, [3, 2], kind="beanbag"), _P(5, [3, 2]), _DL(5, [3, 2])],
+        [b.CN(5), _P(5, [4, 1]), b.FV(4, 1)],
+        [_M(5, [2, 2, 1]), _P(5, [2, 2, 1]), b.CN(5)],
+        [_M(4, [4, 0], kind="date"), _P(4, [4, 0]), b.FV(4)],
+    ],
+    "youdo": [
+        [_P(3, [1, 2]), _M(3, [1, 2], start="parts"), b.FV(1, 2)],
+        [_M(4, [2, 2]), _DL(4, [2, 2]), _P(4, [2, 2])],
+        [b.FV(1, 4), _P(5, [1, 4]), b.CN(5)],
+        [b.FV(1), _P(5, [1, "?"], answers=[4]), _M(5, [1, 4], hide="part")],
+    ],
+    "exit": [
+        [_M(5, [3, 2]), _P(5, [3, 2]), b.FV(3, 2)],
+    ],
+})
+set_support_tools(L, {
+    "warm": [(b.CN(5, color="red"), b.DC(5, "dice")), (b.FV(0), b.NC(0, 3)), (b.PB(["square"]), b.S2("square", "rectangle", "circle", show=["sides"])),
+             (b.POUR(["cup"], [1], ask="full"), b.JUG(1, 0))],
+    "prereq": [(b.FD(3, "dice"), b.FG(3)), (b.CM(5, "apple", "line"), b.FV(5))],
+    "ido": [(_M(5, [2, 3]), _DL(5, [2, 3])), (_M(4, [1, 3]), _DL(4, [1, 3]))],
+    "wedo": [(_M(5, [3, 2], kind="beanbag"), _DL(5, [3, 2])), (b.CN(5), _DL(5, [4, 1])), (_M(5, [2, 2, 1]), _P(5, [2, 2, 1])), (_M(4, [4, 0], kind="date"), b.FV(4))],
+    "youdo": [(_M(3, [1, 2]), _DL(3, [1, 2])), (_M(4, [2, 2]), _DL(4, [2, 2])), (b.CN(5), _DL(5, [1, 4])), (b.FV(1), _P(5, [1, "?"], answers=[4]))],
+    "exit": [(_M(5, [3, 2]), _DL(5, [3, 2]))],
+})

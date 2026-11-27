@@ -320,3 +320,37 @@ L["warm4_guides"] = [
           support=_S(["Put 6 counters on a ten frame.", "Put 1 more. Count on from 6: 7."], ["Point to 6 on the track.", "Step 1 box along: 7."],
                      "“1 more than 6 is 7.”", [{"k": "tenframe", "count": 6, "frames": 1}, {"k": "numbertrack", "from": 1, "to": 10, "marker": 6, "hide": [7]}])),
 ]
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_MK = lambda n: [b.TF(n, n), b.ML(n, n), b.PW(2 * n, [n, n])]
+set_best(L, {
+    "warm": [
+        [b.FG(4), b.DC(4, "line"), b.FD(4, "fingers")],
+        [b.S2("triangle", "circle", "square", show=["vertices"], hide=True), b.PB(["triangle"]), b.GB([[[0, 0], [4, 0], [2, 3]]], show=["sides"])],
+        [b.BAL(["leaf"], ["cube", "cube", "cube"]), b.BAL(["leaf"], ["cube"])],
+        [b.TF(6, 1), b.NT(1, 10, marker=6, hide=[7]), b.SM("plate", "apple", 6, 1, "join")],
+    ],
+    "prereq": [
+        [b.TF(3), b.CM(3, "counter", "line"), b.CN(3, color="red")],
+        [b.DC(4, "domino", parts=[2, 2]), b.DC(5, "domino", parts=[2, 3]), b.ML(2, 3)],
+    ],
+    "ido": [[b.DI(4), b.TF(4, 4), b.PW(8, [4, 4])], [b.DI(1), b.TF(1, 1), b.PW(2, [1, 1])]],
+    "wedo": [_MK(3), _MK(2), [b.TF(5, 5), b.FG(10), b.PW(10, [5, 5])], [b.SH(8, 2, "cube"), b.PW(8, ["?", "?"], answers=[4, 4]), b.CT(4, 4)]],
+    "youdo": [[b.ML(3, 3, "spot", "spot"), b.DC(6, "domino", parts=[3, 3]), b.PW(6, [3, 3])], _MK(2), [b.DC(8, "domino", parts=[4, 4]), b.ML(4, 4), b.PW(8, [4, 4])],
+              [b.SH(6, 2, "counter"), b.PW(6, ["?", "?"], answers=[3, 3]), b.CN(6, color="red")]],
+    "exit": [_MK(3)],
+})
+set_support_tools(L, {
+    "warm": [(b.FG(4), b.DC(4, "line")), (b.PB(["triangle", "square"]), b.S2("triangle", "circle", "square", show=["vertices"])), (b.BAL(["leaf"], ["cube", "cube", "cube"]), b.BAL(["leaf"], ["cube", "cube", "cube"])),
+             (b.TF(6, 1), b.NT(1, 10, marker=6, hide=[7]))],
+    "prereq": [(b.CN(3, color="red"), b.TF(3)), (b.ML(2, 3, "counter", "counter"), [b.DC(4, "domino", parts=[2, 2]), b.DC(5, "domino", parts=[2, 3])])],
+    "ido": [(b.DI(4), b.PW(8, [4, 4])), (b.DI(1), b.PW(2, [1, 1]))],
+    "wedo": [(b.TF(3, 3), b.PW(6, [3, 3])), (b.TF(2, 2), b.PW(4, [2, 2])), (b.TF(5, 5), b.FG(10)), (b.SH(8, 2, "cube"), b.TF(4, 4))],
+    "youdo": [(b.ML(3, 3, "counter", "counter"), b.DC(6, "domino", parts=[3, 3])), (b.TF(2, 2), b.PW(4, [2, 2])), (b.ML(4, 4, "counter", "counter"), b.PW(8, [4, 4])),
+              (b.SH(6, 2, "counter"), b.PW(6, ["?", "?"], answers=[3, 3]))],
+    "exit": [(b.TF(3, 3), b.PW(6, [3, 3]))],
+})

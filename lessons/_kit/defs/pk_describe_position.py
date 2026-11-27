@@ -290,3 +290,54 @@ L["warm4_guides"] = [
 ]
 
 L["student_intro"] = "In this lesson we will say where things are: in, on, under, behind and between."
+
+
+# ---------- best tools (handoff/team/BESTTOOLS.md, Tim 27 Nov): each problem's 2-3 best tools, ranked, pre-loaded with its
+# values (rank 1 = the lesson's own model, then the bridge, then another view), and the support card's concrete / visual tools
+from lessons import set_best, set_support_tools  # noqa: E402
+from defs import _bpka as b  # noqa: E402
+_P = lambda scene, items, ask: b.PS(scene, items, ask=ask)
+set_best(L, {
+    "warm": [
+        [b.DI(3), b.DC(3, "dice"), b.FD(3, "dice")],
+        [b.S2("square", "circle", "triangle", show=["vertices"], hide=True), b.PB(["triangle"]), b.GB([[[0, 0], [4, 0], [2, 3]]], show=["sides"])],
+        [b.JUG(0, 1), b.POUR(["cup", "cup"], [0, 1], ask="full")],
+        b.PATB("AB", 2, 1, items="objects", colors=("red", "yellow")),
+    ],
+    "prereq": [
+        [b.OBI(("ball", 1, "yellow"), ("car", 1, "red"), ("teddy", 1)), b.SORT(["ball", "car", "teddy"], ["teddy", "not teddy"], answers=["not teddy", "not teddy", "teddy"])],
+        [b.POS("teddy", hide=False), _P("table", [["teddy", "next to", "table"]], "teddy")],
+    ],
+    "ido": [
+        [_P("table", [["teddy", "under", "table"]], "under"), b.POS("teddy"), b.GMAP(cols=3, rows=3, items=[[1, 1, "table"], [1, 0, "teddy"]], char="none")],
+        [_P("park", [["teddy", "between", "cones"]], "between"), {"k": "objects", "items": [{"kind": "cup", "n": 2, "color": "orange"}, {"kind": "teddy", "n": 1}], "label": "Picture counters: 2 cones and teddy"},
+         b.GMAP(cols=3, rows=1, items=[[0, 0, "cone"], [1, 0, "teddy"], [2, 0, "cone"]], char="none")],
+    ],
+    "wedo": [
+        [_P("bedroom", [["teddy", "in", "box"]], "in"), b.POS("teddy")],
+        [_P("park", [["teddy", "behind", "bush"]], "behind"), b.POS("teddy")],
+        [_P("table", [["duck", "on", "box"], ["duck", "in", "box"]], "on"), b.POS("cup")],
+        [_P("bedroom", [["teddy", "in", "box"], ["teddy", "behind", "box"], ["teddy", "on", "box"]], "in, behind, on"), b.POS("teddy", hide=False)],
+    ],
+    "youdo": [
+        [_P("table", [["cat", "on", "table"], ["cat", "under", "table"]], "on"), b.POS("cup")],
+        [_P("classroom", [["duck", "on", "chair"], ["duck", "under", "chair"]], "under"), b.POS("ball")],
+        [_P("table", [["ball", "on", "table"]], "on"), b.POS("ball")],
+        [_P("bedroom", [["teddy", "in front of", "box"], ["teddy", "behind", "box"], ["teddy", "on", "box"]], "behind"), b.POS("teddy")],
+    ],
+    "exit": [
+        [_P("classroom", [["teddy", "under", "chair"], ["teddy", "behind", "box"]], "under"), b.POS("teddy")],
+    ],
+})
+_S = lambda scene, items, ask, obj: (b.PS(scene, items, ask=ask, hide=False), b.POS(obj))
+set_support_tools(L, {
+    "warm": [(b.CN(3, color="red"), b.DC(3)), (b.PB(["triangle", "square"]), b.S2("square", "circle", "triangle", show=["vertices"])), (b.POUR(["cup", "cup"], [0, 1], ask="full"), b.JUG(0, 1)),
+             b.PATS("AB", 2, 1, items="objects", colors=("red", "yellow"))],
+    "prereq": [(b.OBI(("ball", 1, "yellow"), ("car", 1, "red"), ("teddy", 1)), b.OBI(("ball", 1, "yellow"), ("car", 1, "red"), ("teddy", 1))), _S("table", [["teddy", "next to", "table"]], "teddy", "teddy")],
+    "ido": [_S("table", [["teddy", "under", "table"]], "under", "teddy"), (b.PS("park", [["teddy", "between", "cones"]], ask="between", hide=False), b.GMAP(cols=3, rows=1, items=[[0, 0, "cone"], [1, 0, "teddy"], [2, 0, "cone"]], char="none"))],
+    "wedo": [_S("bedroom", [["teddy", "in", "box"]], "in", "teddy"), _S("classroom", [["teddy", "behind", "chair"]], "behind", "teddy"), _S("table", [["cube", "on", "cup"], ["cube", "in", "cup"]], "on", "cup"),
+             _S("bedroom", [["teddy", "in", "box"], ["teddy", "behind", "box"], ["teddy", "on", "box"]], "in, behind, on", "teddy")],
+    "youdo": [_S("table", [["cat", "on", "table"], ["cat", "under", "table"]], "on", "cup"), _S("classroom", [["duck", "on", "chair"], ["duck", "under", "chair"]], "under", "ball"),
+              _S("table", [["ball", "on", "table"]], "on", "ball"), _S("bedroom", [["teddy", "in front of", "box"], ["teddy", "behind", "box"]], "behind", "teddy")],
+    "exit": [_S("classroom", [["teddy", "under", "chair"], ["teddy", "behind", "box"]], "under", "teddy")],
+})
