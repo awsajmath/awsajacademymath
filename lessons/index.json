@@ -4314,6 +4314,17 @@
    "ccss": "4.NF.A.2"
   },
   {
+   "id": "G4_Complements_to_1",
+   "grade": "G4",
+   "title": "Complements to 1",
+   "path": "lessons/g4-complements-to-1/",
+   "sheet": "lessons/g4-complements-to-1/sheet.pdf",
+   "extra": "lessons/g4-complements-to-1/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 5 · Summer Block 3 · Step 2",
+   "ccss": "5.NBT.B.7"
+  },
+  {
    "id": "G4_Convert_between_metric_and_imperial_units",
    "grade": "G4",
    "title": "Convert between metric and imperial units",
@@ -4433,6 +4444,17 @@
    "ccss": "4.MD.A.1"
   },
   {
+   "id": "G4_Decimal_sequences",
+   "grade": "G4",
+   "title": "Decimal sequences",
+   "path": "lessons/g4-decimal-sequences/",
+   "sheet": "lessons/g4-decimal-sequences/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "WRM Year 5 · Summer Block 3 · Step 9",
+   "ccss": ""
+  },
+  {
    "id": "G4_Decimals_up_to_2_decimal_places",
    "grade": "G4",
    "title": "Decimals up to 2 decimal places",
@@ -4486,6 +4508,17 @@
    "ccss": "4.NBT.B.6"
   },
   {
+   "id": "G4_Draw_line_graphs",
+   "grade": "G4",
+   "title": "Draw line graphs",
+   "path": "lessons/g4-draw-line-graphs/",
+   "sheet": "lessons/g4-draw-line-graphs/sheet.pdf",
+   "extra": "lessons/g4-draw-line-graphs/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 5 · Spring Block 5 · Step 1",
+   "ccss": "5.G.A.2"
+  },
+  {
    "id": "G4_Efficient_division",
    "grade": "G4",
    "title": "Efficient division",
@@ -4503,9 +4536,20 @@
    "path": "lessons/g4-efficient-strategies-for-adding-and-subtracting-decimals/",
    "sheet": "lessons/g4-efficient-strategies-for-adding-and-subtracting-decimals/sheet.pdf",
    "extra": "lessons/g4-efficient-strategies-for-adding-and-subtracting-decimals/extra.pdf",
-   "slides": 17,
+   "slides": 21,
    "wrm": "WRM Year 5 · Summer Block 3 · Step 8",
    "ccss": "4.NBT.B.4, 5.NBT.B.7"
+  },
+  {
+   "id": "G4_Equivalent_fractions_and_decimals",
+   "grade": "G4",
+   "title": "Equivalent fractions and decimals",
+   "path": "lessons/g4-equivalent-fractions-and-decimals/",
+   "sheet": "lessons/g4-equivalent-fractions-and-decimals/sheet.pdf",
+   "extra": "lessons/g4-equivalent-fractions-and-decimals/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 5 · Spring Block 3 · Step 4",
+   "ccss": "4.NF.C.6"
   },
   {
    "id": "G4_Equivalent_fractions_and_decimals_hundredths",
@@ -4539,6 +4583,17 @@
    "slides": 15,
    "wrm": "WRM Year 5 · Spring Block 3 · Step 15",
    "ccss": "4.NF.C.5, 4.NF.C.6, 6.RP.A.3"
+  },
+  {
+   "id": "G4_Estimate_angles",
+   "grade": "G4",
+   "title": "Estimate angles",
+   "path": "lessons/g4-estimate-angles/",
+   "sheet": "lessons/g4-estimate-angles/sheet.pdf",
+   "extra": "lessons/g4-estimate-angles/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 5 · Summer Block 1 · Step 3",
+   "ccss": "4.MD.C.6"
   },
   {
    "id": "G4_Estimate_area",
@@ -4657,6 +4712,39 @@
    "ccss": "4.NF.B.4"
   },
   {
+   "id": "G4_Lengths_and_angles_in_shapes",
+   "grade": "G4",
+   "title": "Lengths and angles in shapes",
+   "path": "lessons/g4-lengths-and-angles-in-shapes/",
+   "sheet": "lessons/g4-lengths-and-angles-in-shapes/sheet.pdf",
+   "extra": "lessons/g4-lengths-and-angles-in-shapes/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 5 · Summer Block 1 · Step 8",
+   "ccss": "4.G.A.2, 4.MD.C.7"
+  },
+  {
+   "id": "G4_Lines_of_symmetry",
+   "grade": "G4",
+   "title": "Lines of symmetry",
+   "path": "lessons/g4-lines-of-symmetry/",
+   "sheet": "lessons/g4-lines-of-symmetry/sheet.pdf",
+   "extra": "lessons/g4-lines-of-symmetry/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 5 · Summer Block 2 · Step 5",
+   "ccss": "4.G.A.3"
+  },
+  {
+   "id": "G4_Millimetres_and_millilitres",
+   "grade": "G4",
+   "title": "Millimetres and millilitres",
+   "path": "lessons/g4-millimetres-and-millilitres/",
+   "sheet": "lessons/g4-millimetres-and-millilitres/sheet.pdf",
+   "extra": "lessons/g4-millimetres-and-millilitres/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 5 · Summer Block 5 · Step 2",
+   "ccss": "4.MD.A.1"
+  },
+  {
    "id": "G4_Multi_step_addition_and_subtraction_problems",
    "grade": "G4",
    "title": "Multi-step addition and subtraction problems",
@@ -4730,6 +4818,17 @@
    "ccss": "4.NBT.B.5"
   },
   {
+   "id": "G4_Multiply_2digit_by_2digit_area_model",
+   "grade": "G4",
+   "title": "Multiply a 2-digit number by a 2-digit number (area model)",
+   "path": "lessons/g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model/",
+   "sheet": "lessons/g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model/sheet.pdf",
+   "extra": "lessons/g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 5 · Spring Block 1 · Step 2",
+   "ccss": "4.NBT.B.5"
+  },
+  {
    "id": "G4_Multiply_a_3_digit_number_by_a_2_digit_number",
    "grade": "G4",
    "title": "Multiply a 3-digit number by a 2-digit number",
@@ -4738,6 +4837,17 @@
    "extra": "lessons/g4-multiply-a-3-digit-number-by-a-2-digit-number/extra.pdf",
    "slides": 19,
    "wrm": "WRM Year 5 · Spring Block 1 · Step 4",
+   "ccss": "5.NBT.B.5"
+  },
+  {
+   "id": "G4_Multiply_4digit_by_2digit",
+   "grade": "G4",
+   "title": "Multiply a 4-digit number by a 2-digit number",
+   "path": "lessons/g4-multiply-a-4-digit-number-by-a-2-digit-number/",
+   "sheet": "lessons/g4-multiply-a-4-digit-number-by-a-2-digit-number/sheet.pdf",
+   "extra": "lessons/g4-multiply-a-4-digit-number-by-a-2-digit-number/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 5 · Spring Block 1 · Step 5",
    "ccss": "5.NBT.B.5"
   },
   {
