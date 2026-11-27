@@ -21,7 +21,7 @@ WARM4 = [
     calc("10 − 4 =", "6", "Subtraction", "fluency"),
     Wm(wq("What fraction is shaded?", rect_parts([1, 1, 1, 1], shaded=(0,), w=200, h=70), None) + fr("1/{S}"), "1 quarter",
        "What fraction is shaded?", "Fractions", "last week"),
-    Wm(wq("Count in 10s.", None, "30, 40, 50, {B}"), "60", "Count in 10s: 30, 40, 50, ___", "Counting", "last month"),
+    Wm(wq("Count in 10s.", None, "40, 50, {B}"), "60", "Count in 10s: 40, 50, ___", "Counting", "last month"),
     Wm(wq("What number is the arrow on?", nl100(70), "{B}"), "70", "What number is the arrow on?", "Number line", "last term"),
 ]
 
