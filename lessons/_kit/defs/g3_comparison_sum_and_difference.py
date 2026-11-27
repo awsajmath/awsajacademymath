@@ -39,7 +39,7 @@ L = dict(
     prereq=[
         dict(q=big("How many more is 9 than 4? {B}"), a="5", slide="How many more is 9 than 4?"),
         dict(q=wq("Read the bar.", bar_graph(["A"], [6], 8, step=2, cw=70, gap=30, fs=34)) + big("{B}"), a="6", slide="The scale goes up in 2s. Read the bar."),
-        dict(q=big("13 ○ 6") + CMPW(), a="&gt;", slide="13 ___ 6: greater than, less than or equal to?"),
+        dict(q=big("13 ○ 6") + CMPW(), a="> (13 is greater than 6)", slide="13 ___ 6: greater than, less than or equal to?"),
     ],
     intro=dict(
         vocab=[("difference", "how many more or fewer: subtract"), ("total", "all of them added: add"), ("scale", "the numbers up the side of a bar graph")],
@@ -55,9 +55,9 @@ L = dict(
     ],
     wedo=[
         dict(prompt="How many points did Team C score?", svg=PTS(), work=fr("{B} points"), a="13"),
-        dict(prompt="Compare Team A and Team C. Circle.", svg=PTS(), work=big("6 ○ 13") + CMPW(), a="&lt; (6 is less than 13)"),
+        dict(prompt="Compare Team A and Team C. Circle.", svg=PTS(), work=big("6 ○ 13") + CMPW(), a="< (6 is less than 13)"),
         dict(prompt="How many points did the 4 teams score in all?", svg=PTS(), work=True, a="6 + 6 + 13 + 7 = 32 points"),
-        dict(prompt="How many more votes for Green than for Blue?", svg=bar_graph(["Blue", "Yellow", "Green", "Red"], [8, 5, 13, 12], 16, step=2, cw=80, gap=26, ylab="Votes", fs=34),
+        dict(prompt="How many more votes for Green than for Blue?", svg=bar_graph(["Blue", "Yellow", "Green", "Red"], [8, 5, 13, 12], 16, step=2, every=4, cw=110, gap=30, ylab="Votes", fs=34, H=330),
              work=fr("{B} more votes"), a="5"),
     ],
     youdo=[
@@ -65,7 +65,7 @@ L = dict(
         dict(stars=1, prompt="How many more children chose banana than apple?", svg=FRUIT(), work=fr("{B} more children"), a="8"),
         dict(stars=1, prompt="How many fewer children chose grape than orange?", svg=FRUIT(), work=fr("{B} fewer children"), a="2"),
         dict(stars=2, prompt="How many children in all?", svg=FRUIT(), work=True, a="12 + 20 + 6 + 8 = 46 children"),
-        dict(stars=2, prompt="Compare apple and orange. Circle.", svg=FRUIT(), work=big("12 ○ 8") + CMPW(), a="&gt; (12 is greater than 8)"),
+        dict(stars=2, prompt="Compare apple and orange. Circle.", svg=FRUIT(), work=big("12 ○ 8") + CMPW(), a="> (12 is greater than 8)"),
         dict(stars=2, prompt="Which 2 fruits make 20 together? Circle.", svg=FRUIT(), work=mc(["apple and orange", "grape and orange", "apple and grape"]),
              a="a) apple and orange (12 + 8 = 20)"),
         dict(stars=3, prompt="Tiny says: “More than half of the children chose banana.” Circle True or False. Explain why.", svg=FRUIT(),
@@ -73,8 +73,8 @@ L = dict(
         dict(stars=3, prompt="How many more children chose apple and grape than orange?", svg=FRUIT(), work=True, a="12 + 6 = 18. 18 − 8 = 10 more"),
     ],
     exit=[
-        dict(wide=True, prompt="How many more hours of sun on Wednesday than on Friday?", svg=SUN(), work=fr("{B} more hours"), a="2"),
-        dict(wide=True, prompt="How many hours of sun on Monday and Tuesday in all?", svg=SUN(), work=fr("{B} hours"), a="11"),
+        dict(prompt="How many more hours of sun on Wednesday than on Friday?", svg=SUN(), work=fr("{B} more hours"), a="2"),
+        dict(prompt="How many hours of sun on Monday and Tuesday in all?", svg=SUN(), work=fr("{B} hours"), a="11"),
     ],
 )
 L["student_intro"] = "In this lesson we will find totals and differences from graphs. Difference: subtract. In all: add."
@@ -116,7 +116,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: difference, total, s
 TQ = "“Underline the question word first.”"
 TS = "“Read the scale first.”"
 FR = BAR(FRUIT_C, FRUIT_V, 2)
-attach(L, {
+_NOTES = {
     "prereq": [
         N("In this problem we find how many more.", "How many more is the difference: 9 − 4 = 5.", ["Count on from 4 to 9.", "5 more."], "Frame: “9 is 5 more than 4.”",
           "2 cube towers; count the extra cubes.", "Writing 13. Response: “How many MORE: compare.”", tools=[CMPT(9, "9", 4, "4")],
@@ -124,7 +124,7 @@ attach(L, {
         N("In this problem we read a bar.", "The scale goes up in 2s; the bar ends on the 6 line.", ["Read the scale: 0, 2, 4, 6.", "Read 6."], "Frame: “The bar shows 6.”",
           "Ruler across from the top.", "Writing 3 (gridlines). Response: " + TS, tools=[BAR(["A"], [6], 2)]),
         N("In this problem we compare.", "13 is greater than 6.", ["Compare the tens.", "Circle greater than."], "Frame: “13 is greater than 6.”", "Hundred square.",
-          "Circling less than. Response: “Which is bigger?”", tools=[{"k": "numberline", "from": 0, "to": 20}]),
+          "Circling less than. Response: “Which number is greater?”", tools=[{"k": "numberline", "from": 0, "to": 20}]),
     ],
     "ido": [
         N("In this problem we find a difference.", "How many more is a difference: 7 − 3 = 4, the gap between the 2 bars.",
@@ -155,7 +155,7 @@ attach(L, {
         N("In this problem we find the total.", "★★ 12 + 20 + 6 + 8 = 46.", ["1. Read all 4 bars.", "2. 12 + 8 = 20.", "3. 20 + 20 + 6 = 46."], "Frame: “There are 46 children in all.”",
           "Column addition on the grid.", "Leaving out a bar. Response: “Tick each bar.”", tell="“Tick each bar as you add.”", tools=[FR]),
         N("In this problem we compare.", "★★ 12 is greater than 8.", ["1. Read apple and orange.", "2. Circle greater than."], "Frame: “12 is greater than 8.”",
-          "Point to the taller bar.", "Circling less than. Response: “Which bar is taller?”", tell="“The open side faces the bigger number.”", tools=[FR]),
+          "Point to the taller bar.", "Circling less than. Response: “Which bar is taller?”", tell="“The open side faces the greater number.”", tools=[FR]),
         N("In this problem we find 2 fruits that make 20.", "★★ 12 + 8 = 20 (a test format: circle 1 answer).", ["1. Read the values.", "2. Try each choice.", "3. Circle a."],
           "Read the choices aloud.", "Write the values under the bars.", "Circling c (18). Response: “Add each pair.”", tell="“Check every choice.”", tools=[FR]),
         N("In this problem we test Tiny's claim.", "★★★ Total 46, half is 23; banana is 20, less than 23, so False.",
@@ -172,5 +172,112 @@ attach(L, {
           reveals="Reads the scale and finds a difference."),
         N("In this problem we find a total.", "7 + 4 = 11.", ["Read the 2 bars.", "Add."], "Read aloud.", "Read aloud.", "Subtracting: 3. Note it.", reveals="Adds 2 values."),
     ],
-})
+}
+
+# Visual / concrete support card for every problem (26 Nov) + tools pre-loaded with this problem's values.
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+PG = {"k": "picturegraph", "mode": "picture", "cats": ["Team A", "Team B", "Team C", "Team D"], "vals": [6, 6, 13, 7], "key": 4, "unit": "points"}
+SUNB = BAR(DAYS, [7, 4, 5, 0, 3], 2)
+VOTE = BAR(["Blue", "Yellow", "Green", "Red"], [8, 5, 13, 12], 2)
+TOT = lambda *v: {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": list(v), "answer": sum(v)}
+_NOTES["wedo"][0]["tools"] = [PG]
+_NOTES["wedo"][1]["tools"] = [PG, CMPT(6, "A", 13, "C")]
+_NOTES["wedo"][2]["tools"] = [PG, TOT(6, 6, 13, 7)]
+_NOTES["wedo"][3]["tools"] = [VOTE, CMPT(13, "Green", 8, "Blue")]
+_NOTES["ido"][1]["tools"] = [SUNB, TOT(7, 4, 5, 0, 3)]
+_NOTES["youdo"][3]["tools"] = [FR, TOT(12, 20, 6, 8)]
+_NOTES["youdo"][4]["tools"] = [FR, {"k": "compare", "a": 12, "b": 8}]
+_NOTES["youdo"][5]["tools"] = [FR, TOT(12, 8)]
+_NOTES["youdo"][6]["tools"] = [FR, {"k": "barmodel", "mode": "share", "total": 46, "groups": 2, "each": "?", "answer": 23}]
+_NOTES["prereq"][2]["tools"] = [{"k": "compare", "a": 13, "b": 6}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "marks": [6, 13]}]
+_NOTES["exit"][0]["tools"] = [SUNB, CMPT(5, "Wed", 3, "Fri")]
+_NOTES["exit"][1]["tools"] = [SUNB, TOT(7, 4)]
+_SUP = {
+    "prereq": [
+        S(["Make a tower of 9 cubes and a tower of 4 cubes.", "Stand them side by side.", "Count the extra cubes: 5."], ["Draw 2 bars: 9 and 4.", "Shade the gap. Count it: 5."],
+          "“How many more is the difference: the gap between the 2 towers.”", "Count on from 4 to 9 on fingers.", [CMPT(9, "9", 4, "4")]),
+        S(["Put a ruler across the top of the bar.", "Follow it to the scale.", "Count in 2s up the scale: 2, 4, 6."], ["Write 1, 3, 5, 7 between the lines in pencil.", "Read where the bar ends: 6."],
+          "“The scale goes up in 2s. Read where the top of the bar meets the scale.”", "Build the bar with cubes: 1 cube for each 1.", [BAR(["A"], [6], 2)]),
+        S(["Make a tower of 13 cubes and a tower of 6 cubes.", "Which tower is taller? 13."], ["Mark 6 and 13 on a number line.", "13 is further along: it is greater."],
+          "“13 is greater than 6. The open side faces the greater number.”", "Say it with arms: open arms toward 13.", [{"k": "compare", "a": 13, "b": 6}]),
+    ],
+    "ido": [
+        S(["Make a tower of 7 cubes (Monday) and 3 cubes (Friday).", "Stand them side by side. Count the extra cubes: 4."],
+          ["Draw 2 bars: 7 and 3.", "Shade the gap: 4."], "“How many more: find the difference. Subtract 7 − 3.”", "Read each bar first and write the number on it.",
+          [CMPT(7, "Mon", 3, "Fri"), SUNB]),
+        S(["Make a cube tower for each day: 7, 4, 5, 0, 3.", "Join all the towers into 1 long train.", "Count: 19."],
+          ["Draw 1 long bar with 5 parts: 7, 4, 5, 0, 3.", "Add: 7 + 3 = 10, 4 + 5 = 9, 10 + 9 = 19."], "“In all means add every value, even 0.”",
+          "Tick each bar as you add it.", [TOT(7, 4, 5, 0, 3), SUNB]),
+    ],
+    "wedo": [
+        S(["Put 4 counters on each whole circle of Team C: 12.", "The quarter circle is 1 counter. Count: 13."], ["Write 4 in each whole circle.", "Write 1 in the quarter. Count on in 4s: 4, 8, 12, 13."],
+          "“Read the key first. 1 circle is 4 points, so a quarter circle is 1 point.”", "Cut a paper circle into 4 parts: each part is 1 point.", [PG]),
+        S(["Make Team A with 6 cubes and Team C with 13 cubes.", "Which tower is taller? Team C."], ["Write 6 and 13 by the rows.", "The shorter row is less."],
+          "“6 is less than 13. The open side faces 13.”", "Point to the longer row first.", [CMPT(6, "A", 13, "C"), {"k": "compare", "a": 6, "b": 13}]),
+        S(["Make each team with cubes: 6, 6, 13, 7.", "Join them all. Count: 32."], ["Write each value by its row.", "Add pairs: 6 + 6 = 12, 13 + 7 = 20, 12 + 20 = 32."],
+          "“In all means add every team.”", "Tick each team as you add it.", [TOT(6, 6, 13, 7), PG]),
+        S(["Make Green with 13 cubes and Blue with 8 cubes.", "Stand them side by side. Count the extra: 5."], ["Write 13 on Green and 8 on Blue.", "Draw 2 bars and shade the gap."],
+          "“Green ends between 12 and 14: 13. How many more: subtract 13 − 8.”", "Count on from 8 to 13.", [CMPT(13, "Green", 8, "Blue"), VOTE]),
+    ],
+    "youdo": [
+        S(["Put a ruler across the top of the banana bar.", "Read the scale: 20."], ["Follow the top of the bar to the scale with a finger.", "Write 20 on the bar."],
+          "“Read where the top of the bar meets the scale.”", "Count up the scale in 2s first.", [FR]),
+        S(["Make banana with 20 cubes and apple with 12 cubes.", "Stand them side by side. Count the extra: 8."], ["Draw 2 bars: 20 and 12.", "Shade the gap: 8."],
+          "“How many more: find the difference. 20 − 12 = 8.”", "Count on from 12 to 20.", [CMPT(20, "Banana", 12, "Apple")]),
+        S(["Make orange with 8 cubes and grape with 6 cubes.", "Count the extra cubes: 2."], ["Draw 2 bars: 8 and 6.", "Shade the gap: 2."],
+          "“How many fewer is also a difference: 8 − 6 = 2.”", "Point to the shorter bar: grape has fewer.", [CMPT(8, "Orange", 6, "Grape")]),
+        S(["Write each value on a card: 12, 20, 6, 8.", "Put cards that make 20 together: 12 and 8.", "20 + 20 + 6 = 46."], ["Draw 1 long bar with 4 parts.", "Add: 12 + 8 = 20, 20 + 20 = 40, 40 + 6 = 46."],
+          "“In all means add every bar.”", "Tick each bar as you add it.", [TOT(12, 20, 6, 8), FR]),
+        S(["Make apple with 12 cubes and orange with 8 cubes.", "Which tower is taller? Apple."], ["Write 12 and 8 on the bars.", "The taller bar is greater."],
+          "“12 is greater than 8. The open side faces 12.”", "Say it with arms: open arms toward 12.", [{"k": "compare", "a": 12, "b": 8}]),
+        S(["Make each fruit with cubes.", "Join 2 towers at a time. Which pair makes 20?"], ["Write each value under its bar.", "Add each choice: 12 + 8, 6 + 8, 12 + 6."],
+          "“Try every choice. Only 1 pair makes 20.”", "Use a 20 cube train to check each pair.", [TOT(12, 8), FR]),
+        S(["Take 46 counters (all the children).", "Share them into 2 equal groups: 23 each.", "Banana is 20. Is 20 more than 23? No."],
+          ["Draw a bar of 46 split into 2 halves of 23.", "Draw the banana bar of 20 under it. It is shorter."],
+          "“Half of all the children is 23. 20 is less than 23, so it is false.”", "Find the total first, then halve it.",
+          [{"k": "barmodel", "mode": "share", "total": 46, "groups": 2, "each": "?", "answer": 23}, FR]),
+        S(["Join apple (12 cubes) and grape (6 cubes): 18.", "Stand orange (8 cubes) next to it.", "Count the extra cubes: 10."],
+          ["Draw a bar of 12 and 6 together: 18.", "Draw orange, 8, under it. Shade the gap: 10."],
+          "“2 steps: add apple and grape, then find the difference with orange.”", "Do step 1, check, then step 2.", [CMPT(18, "Apple and grape", 8, "Orange")]),
+    ],
+    "exit": [
+        S(["Make Wednesday with 5 cubes and Friday with 3 cubes.", "Count the extra cubes: 2."], ["Draw 2 bars: 5 and 3.", "Shade the gap."],
+          "“How many more: find the difference.”", "Exit ticket: support only after the student tries alone.", [CMPT(5, "Wed", 3, "Fri")]),
+        S(["Make Monday with 7 cubes and Tuesday with 4 cubes.", "Join them. Count: 11."], ["Draw 1 bar with 2 parts: 7 and 4."],
+          "“In all means add.”", "Exit ticket: support only after the student tries alone.", [TOT(7, 4)]),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(_NOTES[_sec]), _sec
+    for _n, _s in zip(_NOTES[_sec], _ss):
+        _n["support"] = _s
+attach(L, _NOTES)
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (26 Nov).
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply 9 by 6.", steps=["Read 9 × 6.", "10 × 6 = 60.", "Take away 1 six: 60 − 6 = 54."],
+       point="9 × 6 is 9 groups of 6: 1 group less than 10 groups.", ell="Frame: “9 × 6 = ___.”", tier2="Give a multiplication chart, 6s column.",
+       watch="Writing 15 (9 + 6). Response: “9 groups of 6, not 9 add 6.”", tools=[{"k": "multchart", "col": 6, "hit": [9, 6]}, {"k": "array", "rows": 9, "cols": 6, "showTotal": True}],
+       support=S(["Make 10 rows of 6 counters: 60.", "Take away 1 row: 54."], ["Draw 9 rows of 6 dots.", "Count in 6s, or 60 − 6."],
+                 "“9 sixes is 10 sixes take away 1 six.”", "Count in 6s on the multiplication chart.", [{"k": "array", "rows": 9, "cols": 6, "showTotal": True}])),
+    gd(intro="In this box we change 24-hour time to p.m.", steps=["18:00 is after 12:00.", "18 − 12 = 6.", "Write 6:00 p.m."],
+       point="After midday the 24-hour clock keeps counting: 13:00 is 1 p.m., so subtract 12.", ell="Frame: “18:00 is ___ p.m.”", tier2="Give a 24-hour time line.",
+       watch="Writing 8:00 (reading the 8). Response: “18 − 12. What do we get?”", tools=[{"k": "clock", "time": "6:00", "digital": True}],
+       support=S(["Count on from 12 on fingers: 13 is 1, 14 is 2 ... 18 is 6."], ["Draw a time line 12:00 to 18:00.", "Write 1 p.m. to 6 p.m. under 13:00 to 18:00."],
+                 "“After 12:00, subtract 12 to get p.m. time.”", "Do 13:00 and 15:00 first.", [{"k": "clock", "time": "6:00", "digital": True}])),
+    gd(intro="In this box we find the perimeter of a square.", steps=["A square has 4 equal sides.", "4 sides of 4 cm.", "4 + 4 + 4 + 4 = 16 cm."],
+       point="Perimeter is the distance all the way around: add every side.", ell="Frame: “The perimeter is ___ cm.”", tier2="Draw the square and write 4 cm on every side.",
+       watch="Writing 8 (2 sides) or 16 squares as area. Response: “Go all the way around: 4 sides.”",
+       tools=[{"k": "areatiles", "w": 4, "h": 4}, {"k": "grid", "cols": 6, "rows": 6}],
+       support=S(["Lay 4 rulers or 4 strips of 4 cm in a square.", "Walk a finger round. Add: 16 cm."], ["Draw a square on grid paper, 4 squares a side.", "Count the edge units all round: 16."],
+                 "“All 4 sides of a square are equal. Add all 4.”", "Count in 4s: 4, 8, 12, 16.", [{"k": "areatiles", "w": 4, "h": 4}])),
+    gd(intro="In this box we subtract 276 from 503.", steps=["Ones: 3 − 6? Exchange. No tens, so exchange 1 hundred for 10 tens.", "Then 1 ten for 10 ones: 13 − 6 = 7.", "Tens: 9 − 7 = 2.", "Hundreds: 4 − 2 = 2. Write 227."],
+       point="When the tens place is 0, exchange 1 hundred first, then 1 ten.", ell="Frame: “503 − 276 = ___.”", tier2="Give base 10 blocks to make 503.",
+       watch="Writing 373 (6 − 3, 7 − 0). Response: “Top number first: 3 − 6. Exchange.”",
+       tools=[{"k": "column", "op": "-", "a": 503, "b": 276}, {"k": "numberline", "from": 220, "to": 510, "step": 10, "labels": "ends", "marks": [503], "jumps": [[503, 303, "−200"], [303, 233, "−70"], [233, 227, "−6"]]}],
+       support=S(["Make 503 with 5 hundreds and 3 ones.", "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.", "Take away 2 hundreds, 7 tens, 6 ones. Count: 227."],
+                 ["Draw a number line.", "Jump back 200 to 303, 70 to 233, 6 to 227."], "“There are no tens, so we exchange a hundred first.”",
+                 "Try 503 − 200 first, then the rest.", [{"k": "pvchart", "digits": 503}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 finish(L)

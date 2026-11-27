@@ -73,7 +73,7 @@ L = dict(
         dict(stars=1, prompt="A hall has 690 seats. 250 seats are full. Find how many are empty.", svg=PW([(250, "250"), (440, "?", G)], "690"), work=EQ(f'{BOX} empty seats'), a="440 seats"),
         dict(stars=1, prompt="Huda has 560 stickers. Noor has 340. Find how many more Huda has.", svg=CMP(560, 340, "560", "340", "Huda", "Noor"), work=EQ(f'{BOX} more'), a="220 more"),
         dict(stars=2, prompt="A plane has 304 seats. 178 people sit down. Find how many seats are empty.", svg=PW([(178, "178"), (126, "?", G)], "304"), work=EQ(f'{BOX} empty seats'), a="126 seats"),
-        dict(stars=2, prompt="Solve in columns.", big="837 − 659 =", calc=True, a="178"),
+        dict(stars=2, prompt="Solve in columns.", work=f'<p class="big">837 − 659 = {SBOX}</p>', slide="Solve in columns. 837 − 659 = ___", calc=True, a="178"),
         dict(stars=2, prompt="Ali has 386 marbles. Khalid has 147 more than Ali. Find how many Khalid has.", svg=CMP(533, 386, "?", "386", "Khalid", "Ali", "147"), work=EQ(f'{BOX} marbles'), a="533 marbles"),
         dict(stars=3, prompt="A shop has 450 pens. It sells 128 on Monday and 135 on Tuesday. Find how many are left.",
              svg=PW([(128, "128"), (135, "135"), (187, "?", G)], "450"), work=True, multistep=True, a="128 + 135 = 263. 450 − 263 = 187 pens."),
@@ -187,3 +187,97 @@ for p, g in zip(L["exit"], [
     _gd(intro="760 people, 385 adults.", steps=["Whole: 760. Part: 385.", "Subtract: 375."], tools=[BM(mode="partwhole", whole=760, parts=[385, "?"], answer=375)],
         point="760 is the whole; adults and children are the parts.", ell="Read the problem aloud once.", tier2="Base 10 blocks allowed.", watch="Writing 1,145 (adds). Note it for tomorrow.", reveals="Chooses subtract from the bar."),
 ]): p["guide"] = g
+
+# Visual / concrete support card for every problem (26 Nov), added to each problem's guide.
+S = lambda concrete, visual, say, ideas, tools: _gd(support=dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools))
+PV = lambda n: {"k": "pvchart", "digits": n}
+_SUP = {
+    "prereq": [
+        S(["Make 345 with base 10 blocks.", "Add 2 hundred flats.", "Count: 5 hundreds, 4 tens, 5 ones."], ["Draw a place value chart.", "Write 345.", "Add 2 to the hundreds."],
+          "“200 is 2 hundreds. Only the hundreds change.”", "Do 45 + 200 first.", [PV(345)]),
+        S(["Make 600 with 6 hundred flats.", "Take away 2 flats.", "Exchange 1 flat for 10 tens. Take away 5 tens."], ["Draw a number line from 300 to 600.", "Jump back 200, then 50."],
+          "“250 is 200 and 50. Take them one at a time.”", "Do 600 − 200 first.", [{"k": "numberline", "from": 300, "to": 600, "step": 50, "jumps": [[600, 400, "−200"], [400, 350, "−50"]]}]),
+        S(["Make a tower of 3 tens and a tower of 4 tens.", "Put them together. Count in 10s: 70."], ["Draw a bar: 30 and 40.", "Draw the whole bar over both parts.", "Write 70."],
+          "“The parts together make the whole.”", "Do 3 + 4 first, then 3 tens + 4 tens.", [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [30, 40], "answer": 70}]),
+    ],
+    "ido": [
+        S(["Make 268 and 245 with base 10 blocks.", "Push them together.", "Exchange 10 ones for 1 ten and 10 tens for 1 hundred.", "Count: 513."],
+          ["Draw the bar: 268 and 245.", "Write ? over the whole.", "Add in columns."], "“The boys and the girls are the parts. All the children is the whole.”",
+          "Act it out: 2 groups of children, then 1 big group.", [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [268, 245], "answer": 513}, PV(268)]),
+        S(["Make 520 with base 10 blocks.", "Take away 185: exchange a ten and a hundred first.", "Count what is left: 335."],
+          ["Draw the bar: 520 is the whole.", "Shade 185.", "The rest is ?: subtract."], "“520 is all the bottles. 185 go away. The rest are left.”",
+          "Check: 335 + 185 = 520.", [{"k": "barmodel", "mode": "partwhole", "whole": 520, "parts": [185, "?"], "answer": 335}, PV(520)]),
+        S(["Make a tower of 45 cubes (Amal) and 28 cubes (Sara): 1 cube is 10 pages.", "Stand them side by side.", "Count the extra cubes: 17, so 170."],
+          ["Draw 2 bars lined up at the start.", "Mark the gap.", "450 − 280 = 170."], "“How many more? Look at the gap between the bars.”",
+          "Count on from 280 to 450: 280 to 300 is 20, 300 to 450 is 150.", [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Amal", "value": 450}, {"label": "Sara", "value": 280}], "diff": "?", "answer": 170},
+                                                                              {"k": "numberline", "from": 280, "to": 450, "step": 10, "labels": [280, 300, 450], "jumps": [[280, 300, "+20"], [300, 450, "+150"]]}]),
+    ],
+    "wedo": [
+        S(["Make 376 and 158 with base 10 blocks.", "Put them together.", "Exchange 10 ones and 10 tens.", "Count: 534."], ["Draw the bar: 376 and 158.", "Write ? over the whole.", "Add in columns."],
+          "“The library had 376. 158 more come in. Both are parts.”", "Round first: 380 + 160 = 540, so the answer is near 540.", [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [376, 158], "answer": 534}, PV(376)]),
+        S(["Make 800 with 8 hundred flats.", "Exchange 1 flat for 10 tens, 1 ten for 10 ones.", "Take away 345. Count: 455."], ["Draw the bar: 800 is the whole.", "Shade 345 brown.", "The rest is white: ?"],
+          "“Brown and white chickens are the parts. 800 is the whole.”", "Count on from 345 to 800 on a number line.", [{"k": "barmodel", "mode": "partwhole", "whole": 800, "parts": [345, "?"], "answer": 455}, PV(800)]),
+        S(["Cut 2 strips of paper: 1 cm for every 10 cm (62 and 39 long, about).", "Line them up at the start.", "Measure the extra piece."],
+          ["Draw 2 bars lined up.", "Mark the gap.", "625 − 390 = 235."], "“The difference is how much longer the red rope is.”",
+          "Count on from 390 to 625: 10 to 400, 225 to 625.", [{"k": "barmodel", "mode": "compare", "bars": [{"label": "red", "value": 625}, {"label": "blue", "value": 390}], "diff": "?", "answer": 235},
+                                                                 {"k": "numberline", "from": 390, "to": 625, "step": 5, "labels": [390, 400, 625], "jumps": [[390, 400, "+10"], [400, 625, "+225"]]}]),
+        S(["Make 412 and 297 with base 10 blocks.", "Round: about 4 flats and 3 flats: about 700.", "Is 609 close to 700?"], ["Draw a number line from 400 to 800 in 100s.", "Mark 609 and 709.", "Which is near 700?"],
+          "“Round to check. 400 + 300 = 700. The answer must be close to 700.”", "Find Omar's mistake in the tens: 1 + 9 = 10, exchange.",
+          [{"k": "numberline", "from": 400, "to": 800, "step": 100, "marks": [609, 709]}, {"k": "column", "op": "+", "a": 412, "b": 297}]),
+    ],
+    "youdo": [
+        S(["Make 135 and 242 with base 10 blocks.", "Put them together.", "Count: 377."], ["Draw the bar: 135 and 242.", "Write ? over the whole.", "Add."],
+          "“Red cars and blue cars are the parts. Add.”", "No exchange here: add each place.", [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [135, 242], "answer": 377}, PV(135)]),
+        S(["Make 690 with base 10 blocks.", "Take away 250.", "Count: 440."], ["Draw the bar: 690 is the whole.", "Shade 250 full.", "The rest is empty: ?"],
+          "“Full seats and empty seats make all the seats.”", "Count back 200, then 50.", [{"k": "barmodel", "mode": "partwhole", "whole": 690, "parts": [250, "?"], "answer": 440}, PV(690)]),
+        S(["Make a tower of 56 cubes and 34 cubes: 1 cube is 10 stickers.", "Line them up. Count the extra: 22, so 220."], ["Draw 2 bars lined up.", "Mark the gap.", "560 − 340 = 220."],
+          "“How many more? Find the gap.”", "Count on from 340 to 560 in 10s.", [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Huda", "value": 560}, {"label": "Noor", "value": 340}], "diff": "?", "answer": 220}]),
+        S(["Make 304 with base 10 blocks.", "Exchange 1 flat for 10 tens, then 1 ten for 10 ones.", "Take away 178. Count: 126."], ["Draw the bar: 304 is the whole.", "Shade 178.", "The rest is ?"],
+          "“0 tens: exchange a hundred first.”", "Count on from 178 to 304: 2, 20, 104.", [{"k": "barmodel", "mode": "partwhole", "whole": 304, "parts": [178, "?"], "answer": 126}, PV(304)]),
+        S(["Make 837 with base 10 blocks on a place value mat.", "Ones: 7 − 9? Exchange 1 ten.", "Tens: 2 − 5? Exchange 1 hundred.", "Take away 659. Count: 178."],
+          ["Draw a place value chart.", "Cross out and exchange.", "Write each digit under its place."], "“Start with the ones. Exchange when the top digit is smaller.”",
+          "Check: 178 + 659 = 837.", [{"k": "column", "op": "-", "a": 837, "b": 659}, PV(837)]),
+        S(["Make a tower of 386 (Ali) with blocks.", "Make Khalid's: the same, then 147 more.", "Count Khalid's: 533."], ["Draw Ali's bar: 386.", "Draw Khalid's bar longer by 147.", "386 + 147 = 533."],
+          "“Khalid has more. His bar is Ali's bar and 147 more.”", "Ask: “Who has more?” before choosing + or −.", [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Khalid", "value": "?"}, {"label": "Ali", "value": 386}], "diff": 147, "answer": 533}]),
+        S(["Make 450 with base 10 blocks.", "Take away 128 (Monday).", "Take away 135 (Tuesday).", "Count: 187."], ["Draw the bar: 450 is the whole.", "Parts: 128, 135 and ?.", "Add the sold pens, then subtract."],
+          "“Two days of selling. Both are parts of 450.”", "Do step 1, stop, check, then step 2.", [{"k": "barmodel", "mode": "partwhole", "whole": 450, "parts": [128, 135, "?"], "answer": 187}, {"k": "column", "op": "+", "a": 128, "b": 135}]),
+        S(["Make 703 with base 10 blocks.", "Round: about 7 flats take away about 3 and a half flats.", "About 350. Is 455 close?"], ["Draw a number line from 300 to 500.", "Mark 350, 355 and 455.", "Which is near 350?"],
+          "“Round to check. 700 − 350 = 350. The answer must be close to 350.”", "Check Huda's answer: 455 + 348 = 803, not 703.",
+          [{"k": "numberline", "from": 300, "to": 500, "step": 50, "marks": [355, 455]}, {"k": "column", "op": "-", "a": 703, "b": 348}]),
+    ],
+    "exit": [
+        S(["Make 425 and 238 with base 10 blocks.", "Put them together.", "Exchange 10 ones. Count: 663."], ["Draw the bar: 425 and 238.", "Add in columns."],
+          "“Both are parts. Add.”", "Exit ticket: support only after the student tries alone.", [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [425, 238], "answer": 663}]),
+        S(["Make 760 with base 10 blocks.", "Exchange, then take away 385.", "Count: 375."], ["Draw the bar: 760 is the whole.", "Shade 385 adults.", "The rest is children."],
+          "“Adults and children are the parts. 760 is the whole.”", "Exit ticket: support only after the student tries alone.", [{"k": "barmodel", "mode": "partwhole", "whole": 760, "parts": [385, "?"], "answer": 375}]),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(L[_sec]), _sec
+    for _p, _s in zip(L[_sec], _ss):
+        _p["guide"] = _p.get("guide", "") + _s
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (26 Nov).
+L["warm4_guides"] = [
+    _gd(intro="In this box we round to the nearest 10.", steps=["Find 74 on the number line.", "Is it nearer 70 or 80?", "Write 70."],
+        point="74 is 4 away from 70 and 6 away from 80, so it rounds to 70.", ell="Frame: “74 rounds to ___.”", tier2="Number line 70 to 80 with every 1 marked.",
+        watch="Writing 80 (rounds up). Response: “Count the jumps to 70 and to 80.”", tools=[{"k": "numberline", "from": 70, "to": 80, "step": 1, "marks": [74]}],
+        support=dict(concrete=["Make 74: 7 tens and 4 ones.", "Is 4 ones nearer 0 or 10?"], visual=["Draw a number line from 70 to 80.", "Mark 74 and count to each end."],
+                     say="“4 is less than 5, so we round down to 70.”", ideas="Round 72 and 78 too.", tools=[{"k": "numberline", "from": 70, "to": 80, "step": 1, "marks": [74]}])),
+    _gd(intro="In this box we multiply by 8.", steps=["Read 7 × 8.", "Use 7 × 4 = 28.", "Double it: 56."],
+        point="8 is double 4, so 7 × 8 is double 7 × 4.", ell="Frame: “7 × 8 = ___.”", tier2="Multiplication chart, 8s column.",
+        watch="Writing 54 or 15. Response: “7 groups of 8. Double 28.”", tools=[{"k": "multchart", "col": 8, "hit": [7, 8]}, {"k": "array", "rows": 7, "cols": 8, "split": 4, "showTotal": True}],
+        support=dict(concrete=["Make 7 rows of 8 counters.", "Count in 8s: 8, 16, 24 ... 56."], visual=["Draw an array: 7 rows of 8.", "Split each row into 4 and 4."],
+                     say="“7 × 8 is 7 groups of 8.”", ideas="Start from 5 × 8 = 40, then add 2 more 8s.", tools=[{"k": "array", "rows": 7, "cols": 8, "split": 4, "showTotal": True}])),
+    _gd(intro="In this box we estimate by rounding.", steps=["398 rounds to 400.", "205 rounds to 200.", "400 + 200 = 600."],
+        point="Rounding gives friendly numbers, so we can add in our head and check answers.", ell="Frame: “398 + 205 is about ___.”", tier2="Number line 0 to 1,000 in 100s.",
+        watch="Adding the numbers exactly (603). Response: “Estimate: round first.”", tools=[{"k": "numberline", "from": 0, "to": 1000, "step": 100, "marks": [398, 205]}],
+        support=dict(concrete=["Make 398 with blocks: almost 4 flats.", "Make 205: about 2 flats.", "Count the flats: about 6 hundreds."], visual=["Draw a number line in 100s.", "Mark 398 and 205.", "Find the nearest 100 for each."],
+                     say="“398 is close to 400. 205 is close to 200.”", ideas="Compare with the exact answer, 603: is it close?", tools=[{"k": "numberline", "from": 0, "to": 1000, "step": 100, "marks": [398, 205]}])),
+    _gd(intro="In this box we find the rule.", steps=["2 → 8, 3 → 12.", "Each output is 4 times the input.", "4 × 4 = 16."],
+        point="The same rule works for every input: multiply by 4.", ell="Frame: “The rule is ___. 4 makes ___.”", tier2="Multiplication chart, 4s column.",
+        watch="Writing 16 by adding 4 to 12 only. Response: “Check the rule on 2 and 3 too.”", tools=[{"k": "ruletable", "rule": "× 4", "inputs": [2, 3, 4], "outputs": [8, 12, "?"]}],
+        support=dict(concrete=["Make 2 groups of 4 counters: 8.", "Make 3 groups of 4: 12.", "Make 4 groups of 4: 16."], visual=["Draw the table.", "Draw an arrow × 4 from each input."],
+                     say="“The rule does the same thing to every number.”", ideas="Try + 6: 2 + 6 = 8, but 3 + 6 = 9, not 12.", tools=[{"k": "ruletable", "rule": "× 4", "inputs": [2, 3, 4], "outputs": [8, 12, "?"]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

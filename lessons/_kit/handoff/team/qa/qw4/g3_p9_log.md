@@ -1,0 +1,30 @@
+# qw4 G3 p9 log (content QA wave 3 + 26 Nov additions)
+
+## G3_Add_and_subtract_1s_10s_100s_and_1000s
+- [omission] We Do 4 (Noor, 2,562 − 70) was dropped to slides only ("Extra Practice PDF full") -> You Do ★ 5,378 ± 20 / 2,000 and 5,378 − 60 / 300 merged into one wide ★ "Find the answers" box (4 facts, notes merged); Noor now prints on Extra Practice p1
+- [layout-fill] We Do 3 (4,745 − 70) number line printed tiny in its half cell once not wide -> jline W=380, readable
+- [wording-sped-ell] "Work it out." (not a command verb) on We Do 2, You Do ★, ★★★ and both exits -> "Find the answer(s)."
+- [support-card] all 19 problems (check 3, I Do 3, We Do 4, You Do 7, exit 2): added support cards with this problem's numbers and tools
+- [support-card] warm4: added L["warm4_guides"] (7 × 3, 36 ÷ 9, 3 fifths vs 3 eighths, round 462) with tools and support; attached to the boxes
+- [practice-level] warm4 checked (7 × 3, 36 ÷ 9, compare fractions, round to 100): G3 review level, no decimals -> no change
+- math: all answers recomputed (8,347; 5,245; 8,009; 5,578; 6,088 / 6,108; 4,675; 2,492; 3,428; 4,028 / 6,005 / 1,072; 1,842; 30 / 60; 5,212; 5,008; 4,225; 3,775) -> correct
+- after: audit 0 missing, check_layout 0 FAIL (5 WARN: Check B box-fit, space), slashcheck 0
+
+## G3_Compare_areas
+- [omission] exit: the 2 wide exit problems were taller than half a page, so exit 2 (long 8 vs 3 × 3) went to Extra Practice -> both exits not wide (exit 2 picture cell=22, exit 1 work on 3 lines); both exits on page 5
+- [other] literal "&gt;" / "&lt;" on slides and guide (answers of check A, I Do 1, We Do 1, You Do ★, ★★ True/False, exit 1; vocab "more than (&gt;)"; Say it stem) (slashcheck 9) -> plain > and < in those strings
+- [practice-level] warm4 box 2 "45 × 2" (2-digit × 1-digit with exchange, not below grade) -> "40 × 2" (multiply a multiple of 10); Warm-up guide Rotate line updated
+- [tools-preload] check A and C number lines had no values -> marks 18 and 24; 9, 12, 15
+- [support-card] all 19 problems (check 3, I Do 2, We Do 4, You Do 8, exit 2): support cards appended to each note (tiles, arrays, grids with the problem's counts)
+- [support-card] warm4: added L["warm4_guides"] (8 × 4, 40 × 2, 56 ÷ 7, 325 + 487) with tools and support; attached to the boxes
+- math: all counts recomputed (7/6, 8/10, 9/8, 12/12, C 8 A 10 B 12, 7/9, 6/8, 7/5, 10/12, 30, 12/9/13/12, 6/5, 22 − 19 = 3, 11 + 2 = 13, 9/7, 8/9) -> correct
+- after: audit 0 missing, check_layout 0 FAIL (1 space WARN), slashcheck 0
+
+## G3_Count_beyond_1
+- [money] warm4 box 3 used a decimal: coin labelled "0.50", answer "QR 2.50", slide "QR 1 and 0.50" -> coin drawn "50 dh" (money_svg without the G3 decimal label), answer frame "QR ___ and ___ dh", answer "QR 2 and 50 dh", slide "QR 1, QR 1 and 50 dh"
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): added support cards (fraction strips end to end, number lines in the problem's step with the answers marked, mixed-number tool)
+- [support-card] warm4: added L["warm4_guides"] (7 × 4, 703 − 256, money QR 2 and 50 dh, quadrilateral) with tools and support; attached to the boxes
+- [practice-level] warm4 checked (7 × 4, 703 − 256, count money, name a shape): G3 review level -> no change
+- [layout-fill] We Do 4 count-back track (5 cells) prints small in its half cell (72% empty WARN) -> not fixed: making it wide pushed We Do 4 to Extra Practice; reverted. Readable.
+- math: all counts recomputed (3/5; 1 1/4 to 1 3/4; 1 4/6, 2; 1 1/3, 1 2/3; 1 3/5; Tiny missed 2; 1 1/4, 1; fifths, tenths, 1 5/6, 1 4/5 and 2 1/5, 1 1/4, 1 7/8 and 1 6/8, jump 2/8 then 2 and 2 2/8, 4/5 2/5 0; exits) -> correct
+- after: audit 0 missing, check_layout 0 FAIL (8 space/box WARN), slashcheck 0

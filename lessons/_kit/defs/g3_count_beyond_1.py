@@ -22,7 +22,7 @@ L = dict(
     warm4=[
         dict(q=big("7 × 4 ="), a="28", slide="7 × 4 = ___", strand="Multiply", when="fluency", calc=True),
         dict(q=big("703 − 256 ="), a="447", slide="703 − 256 = ___", strand="Add and subtract", when="last month", calc=True),
-        dict(q=f'Count the money.<div class="vis">{money_svg([1, 1], [50], grade="Grade 3")}</div>{big(f"QR {BOX} and {BOX} dh")}', a="QR 2 and 50 dh",
+        dict(q=f'Count the money.<div class="vis">{money_svg([1, 1], [50])}</div>{big(f"QR {BOX} and {BOX} dh")}', a="QR 2 and 50 dh",
              slide="Count the money: QR 1, QR 1 and 50 dh.", strand="Money", when="last term"),
         dict(q=f'Name the shape. Circle.<div class="vis">{poly(4, r=50)}</div>{choices(["triangle", "quadrilateral", "pentagon"])}', a="quadrilateral",
              slide="A shape has 4 sides. Is it a triangle, a quadrilateral or a pentagon?", strand="Shapes", when="last term"),
@@ -113,7 +113,7 @@ L["learn_guide"] = _gd(intro="In this lesson we will count in fractions past 1 w
     tier2="Walk a floor number line from 0 to 2 in quarters, saying each number. Lay fraction strips end to end: 1 whole strip, then parts.",
     watch="Students who say 1/4 after 1. Response: “You still have the 1 whole. Say 1 and 1/4.”")
 
-finish(L, {
+_NOTES = {
     "prereq": [
         dict(intro="In this problem we count in fifths.", point="Each step is 1/5: 1/5, 2/5, 3/5.", ell="Chorus the count.",
              tier2="Point to a 5-part strip as you count.", watch="Writing 3/6 (changes the bottom). Response: “The parts stay fifths.”"),
@@ -200,7 +200,97 @@ finish(L, {
         dict(intro="Count on in 3/7.", point="1 4/7 + 3/7 = 2, then 2 3/7.", ell="Read the task aloud once.", tier2="No prompting.",
              watch="Writing 1 7/7. Note it for tomorrow.", reveals="Counts in a non-unit step past a whole."),
     ],
-})
+}
+
+# Visual / concrete support card for every problem (27 Nov), in the order of the lists above.
+S = lambda c, v, say, ideas, tools: dict(concrete=c, visual=v, say=say, ideas=ideas, tools=tools)
+FB = lambda d, n, bars=None: {"k": "fractionbar", "den": d, "shaded": n, **({"bars": bars} if bars else {})}
+MXF = lambda w, n, d: {"k": "mixedfrac", "whole": w, "num": n, "den": d}
+_SUP = {
+    "prereq": [
+        S(["Take a strip folded into 5 equal parts.", "Shade 1 part at a time.", "Say 1/5, 2/5, 3/5."], ["Draw a bar with 5 equal parts.", "Shade 3 parts."],
+          "“Each step is 1 fifth. The bottom number stays 5.”", "Count on fingers: 1 fifth, 2 fifths, 3 fifths.", [FB(5, 3), NL2(5, 1, [1, 2, 3])[0]]),
+        S(["Take a strip folded into 4 equal parts.", "Shade all 4 parts.", "The whole strip is shaded: 1."], ["Draw a bar with 4 parts.", "Shade them all."],
+          "“4 quarters make 1 whole.”", "Put 4 quarter pieces on top of a whole strip.", [FB(4, 4)]),
+        S(["Fold a strip into 3 equal parts.", "Shade 2 parts.", "Count all the parts: 3."], ["Draw a bar with 3 parts. Shade 2.", "Write 2 over 3."],
+          "“2 parts shaded out of 3 equal parts: 2/3.”", "Count the shaded parts, then all the parts.", [FB(3, 2)]),
+    ],
+    "ido": [
+        S(["Lay a fifths strip on the line from 0 to 1.", "Count the parts to the arrow: 3."], ["Hop a finger on each jump from 0.", "Write 3/5."],
+          "“5 jumps make 1 whole, so each jump is 1 fifth.”", "Count the jumps from 0 to 1 first.", [NL2(5, 1, [3])[0], FB(5, 3)]),
+        S(["Lay a whole strip from 0 to 1.", "Put a quarters strip after it.", "Count the quarters on the second strip: 1 1/4, 1 2/4, 1 3/4."],
+          ["Draw a line from 0 to 2 in quarters.", "Write 1 at the middle. Count on from 1."], "“We keep the 1 whole and count the quarters again.”",
+          "Walk a floor number line from 0 to 2.", [NL2(4, 2, [5, 6, 7])[0], MXF(1, 1, 4)]),
+        S(["Take 2 sixths strips.", "Shade 2 sixths at a time: 2/6, 4/6, 1.", "Go on to the second strip: 1 2/6, 1 4/6, 2."],
+          ["Draw a line from 0 to 2 in sixths.", "Draw jumps of 2 sixths."], "“6 sixths make 1 whole. 1 4/6 and 2/6 make 2.”",
+          "Count in 1 sixth first, then jump 2 at a time.", [NL2(6, 2, [10, 12])[0], MXF(1, 4, 6)]),
+    ],
+    "wedo": [
+        S(["Lay 2 thirds strips end to end.", "Touch each part: 1/3, 2/3, 1, 1 1/3, 1 2/3, 2."], ["Draw a line from 0 to 2 in thirds.", "Write each number under its tick."],
+          "“After 1, keep the 1 and count thirds again.”", "Count on fingers in thirds.", [NL2(3, 2, [4, 5])[0], MXF(1, 1, 3)]),
+        S(["Lay 2 fifths strips end to end.", "Start at 1. Count fifths to the arrow: 3."], ["Mark 1 on the line.", "Hop on from 1: 1 1/5, 1 2/5, 1 3/5."],
+          "“The arrow is after 1, so the number starts with 1.”", "Put a counter on 1 and hop it.", [NL2(5, 2, [8])[0], MXF(1, 3, 5)]),
+        S(["Take 2 sixths strips.", "Count on in sixths with Tiny: 1 4/6, 1 5/6, 2.", "Tiny jumped over 2."], ["Draw a line from 1 to 3 in sixths.", "Mark Tiny's numbers. Find the gap."],
+          "“1 5/6 and 1 more sixth is 2 wholes.”", "Count on in sixths from 1 aloud.", [NL2(6, 3, [10, 11, 13])[0]]),
+        S(["Take 2 quarters strips, all shaded: 2.", "Take away 1 quarter at a time.", "Say 1 3/4, 1 2/4, 1 1/4, 1."], ["Draw a line from 0 to 2 in quarters.", "Jump back from 2."],
+          "“Counting back, the parts get fewer.”", "Count back in 1s first: 5, 4, 3.", [NL2(4, 2, [7, 6, 5, 4])[0], FB(4, 8, 2)]),
+    ],
+    "youdo": [
+        S(["Lay 2 fifths strips end to end.", "Count the parts on the second strip."], ["Draw a line from 0 to 2 in fifths.", "Write 1 1/5, 1 2/5, 1 3/5, 1 4/5."],
+          "“After 1, keep the 1.”", "Say the count aloud first.", [NL2(5, 2, [6, 7, 8, 9])[0]]),
+        S(["Lay 2 tenths strips end to end.", "Count 8/10, 9/10, 1, then on the second strip."], ["Draw a line from 0 to 2 in tenths.", "Hop on from 9/10."],
+          "“10 tenths make 1. Then 1 and 1 tenth.”", "Count in tenths on fingers.", [NL2(10, 2, [11, 12])[0], MXF(1, 2, 10)]),
+        S(["Lay 2 sixths strips end to end.", "Start at 1. Count sixths to the arrow: 5."], ["Mark 1 on the line.", "Hop on from 1 to the arrow."],
+          "“The arrow is after 1, so it is 1 and some sixths.”", "Put a counter on 1 and hop it.", [NL2(6, 2, [11])[0], MXF(1, 5, 6)]),
+        S(["Lay 3 fifths strips end to end.", "Count on in fifths from 1 2/5."], ["Draw a line from 1 to 3 in fifths.", "Mark 2. Count on past it."],
+          "“5 fifths make a whole: 1 4/5, then 2.”", "Count in fifths aloud with a partner.", [NL2(5, 3, [9, 11])[0]]),
+        S(["Lay a whole strip, then a quarters strip.", "Count 2/4, 3/4, 1, then the next quarter."], ["Draw a line from 0 to 2 in quarters.", "Hop from 1 to the next tick."],
+          "“After 1 we still have 1 whole: 1 1/4.”", "Point to the 1 and the 1/4 as you say it.", [NL2(4, 2, [5])[0], MXF(1, 1, 4)]),
+        S(["Take 3 eighths strips. Shade 2 1/8.", "Take away 1 eighth at a time."], ["Draw a line from 1 to 3 in eighths.", "Jump back from 2 1/8."],
+          "“Back past 2: 1 and 7 eighths.”", "Count back in eighths aloud.", [NL2(8, 3, [17, 16, 15, 14])[0]]),
+        S(["Lay 3 eighths strips end to end.", "Find the jump: 2 eighths.", "Jump on 2 eighths twice."], ["Draw a line in eighths.", "Draw jumps of 2 eighths from 1 2/8."],
+          "“1 6/8 and 2/8 make 2.”", "Count in 1 eighth first.", [NL2(8, 3, [10, 12, 14, 16, 18])[0]]),
+        S(["Lay 2 fifths strips, all shaded: 2.", "Take away 2 fifths at a time.", "Stop at 0."], ["Draw a line from 0 to 2 in fifths.", "Jump back 2 fifths each time."],
+          "“1 1/5 back 2 fifths goes past 1: 4/5.”", "Count back in 1 fifth first.", [NL2(5, 2, [10, 8, 6, 4, 2, 0])[0]]),
+    ],
+    "exit": [
+        S(["Lay 2 eighths strips end to end.", "Count on from 6/8."], ["Draw a line from 0 to 2 in eighths.", "Hop on 3 times past 1."],
+          "“After 1, keep the 1.”", "Exit ticket: support only after the student tries alone.", [NL2(8, 2, [9, 10, 11])[0]]),
+        S(["Lay 3 sevenths strips end to end.", "Jump 3 sevenths at a time from 1 1/7."], ["Draw a line in sevenths.", "Draw jumps of 3 sevenths."],
+          "“1 4/7 and 3/7 make 2.”", "Exit ticket: support only after the student tries alone.", [NL2(7, 3, [8, 11, 14, 17])[0]]),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(_NOTES[_sec]), _sec
+    for _n, _s in zip(_NOTES[_sec], _ss):
+        _n["support"] = _s
+finish(L, _NOTES)
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (27 Nov).
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply by 4.", steps=["Read 7 × 4.", "Double 7: 14.", "Double 14: 28."],
+        point="× 4 is double, then double again.", ell="Frame: “7 × 4 = ___.”", tier2="Give a multiplication chart, 4s column.",
+        watch="Writing 11 (7 + 4). Response: “7 groups of 4.”", tools=[{"k": "multchart", "col": 4, "hit": [7, 4]}, {"k": "array", "rows": 7, "cols": 4, "showTotal": True}],
+        support=S(["Make 7 groups of 4 counters.", "Count in 4s: 4, 8 ... 28."], ["Draw 7 rows of 4 dots.", "Count in 4s."],
+                  "“7 × 4 is 7 groups of 4.”", "Use 5 × 4 = 20, then 2 more 4s.", [{"k": "equalgroups", "groups": 7, "each": 4}])),
+    _gd(intro="In this box we subtract.", steps=["Write 703 − 256 in columns.", "Ones: 3 − 6? No tens: exchange 1 hundred for 10 tens.", "Exchange 1 ten for 10 ones: 13 − 6 = 7.", "Tens: 9 − 5 = 4. Hundreds: 6 − 2 = 4: 447."],
+        point="When a place has 0, we exchange from the next place first.", ell="Frame: “703 − 256 = ___.”", tier2="Give base 10 blocks to make 703.",
+        watch="Writing 553 (6 − 3 in the ones). Response: “Top number first: 3 − 6. Exchange.”", tools=[{"k": "column", "op": "-", "a": 703, "b": 256}, {"k": "pvchart", "digits": 703}],
+        support=S(["Make 703 with 7 hundreds and 3 ones.", "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.", "Take away 2 hundreds, 5 tens, 6 ones.", "Count what is left: 447."],
+                  ["Draw a number line.", "Jump back 200 to 503, back 50 to 453, back 6 to 447."], "“There are no tens, so we exchange a hundred first.”", "Try 700 − 256 first.",
+                  [{"k": "column", "op": "-", "a": 703, "b": 256}])),
+    _gd(intro="In this box we count money.", steps=["Count the notes: QR 1, QR 2.", "Count the coin: 50 dh.", "Write QR 2 and 50 dh."],
+        point="Count the notes first, then the coins. 100 dh make QR 1.", ell="Frame: “QR ___ and ___ dh.”", tier2="Give play notes and coins.",
+        watch="Writing QR 52 or QR 3. Response: “50 dh is not QR 50. Count the QR notes, then the dh.”", tools=[{"k": "coins", "bills": [1, 1], "coins": [50], "grade": "Grade 2"}],
+        support=S(["Put out 2 QR 1 notes and a 50 dh coin.", "Count the notes: QR 2.", "Add the coin: QR 2 and 50 dh."], ["Draw the notes and the coin.", "Write QR under the notes and dh under the coin."],
+                  "“Notes are riyals. Coins are dirhams.”", "Count only the notes first.", [{"k": "coins", "bills": [1, 1], "coins": [50], "grade": "Grade 2"}])),
+    _gd(intro="In this box we name a shape.", steps=["Count the sides: 4.", "4 sides: quadrilateral.", "Circle quadrilateral."],
+        point="A shape with 4 straight sides is a quadrilateral.", ell="Frame: “It has 4 sides. It is a ___.”", tier2="Give shape cards to touch and count.",
+        watch="Circling pentagon. Response: “Count the sides. Touch each one.”", tools=[{"k": "shapes2d", "shapes": ["triangle", "square", "pentagon"], "show": ["sides"]}],
+        support=S(["Make the shape with 4 straws.", "Count the straws: 4 sides."], ["Trace the shape.", "Number each side 1, 2, 3, 4."],
+                  "“Quad means 4. A quadrilateral has 4 sides.”", "Compare with a triangle: 3 sides.", [{"k": "shapes2d", "shape": "square", "show": ["sides", "vertices"]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 
 from defs._yb20 import no_slash  # noqa: E402
 no_slash(L)

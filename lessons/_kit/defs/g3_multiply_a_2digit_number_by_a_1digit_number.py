@@ -6,6 +6,7 @@ H T O grid (defs/_yb39.cgrid): the expanded method with partial products labeled
 short method with the exchanged digit small under the answer line."""
 from defs._yb39 import (BOX, SFB, big, fr, vis, cgrid, padx, choices, mc, tf_rows, coins_svg, done, guide, C, Wb, COL_T, PV_T, MC_T, EQG_T)
 from defs._yb24 import pvc
+from lessons import SBOX
 
 H = ("H", "T", "O")
 CH = lambda t, o, k, **kw: padx(pvc([(0, t, o)] * k, n=3, sign="", cw=130, r=12, **kw), right=33)
@@ -24,9 +25,9 @@ L = dict(
     student_intro="In this lesson we will multiply a 2-digit number. We multiply the ones, then the tens, then add the parts.",
     warm4=[
         C("9 × 6 =", "54", "Multiply", "fluency"),
-        Wb(f'Round 3,462 to the nearest 100.{big(BOX)}', "3,500", "Round 3,462 to the nearest 100.", "Place value", "last term"),
+        Wb(f'Round 462 to the nearest 100.{big(BOX)}', "500", "Round 462 to the nearest 100.", "Place value", "last term"),
         Wb(f'Write 7/4 as a mixed number.{big(f"7/4 = {BOX} {SFB}")}', "1 3/4", "Write 7/4 as a mixed number.", "Fractions", "last month"),
-        Wb(f'Find the total.{vis(coins_svg([50, 25, 25, 10], grade="Grade 3"))}{big(f"QR {BOX} and {BOX} dh")}', "QR 1 and 10 dh",
+        Wb(f'Find the total.{vis(coins_svg([50, 25, 25, 10], grade="Grade 2"))}{fr(f"QR&nbsp;{SBOX}&nbsp;and&nbsp;{SBOX}&nbsp;dh")}', "QR 1 and 10 dh",
            "Find the total: 50 dh, 25 dh, 25 dh and 10 dh.", "Money", "last month"),
     ],
     prereq=[
@@ -78,8 +79,8 @@ L = dict(
         dict(stars=3, prompt="True or false? Circle.", work=tf_rows("4 × 25 = 100", "3 × 46 = 128"), a="True. False (3 × 46 = 138)."),
     ],
     exit=[
-        dict(wide=True, prompt="Find the answer.", work=big("34 × 6 ="), calc=True, a="204 (24 + 180)"),
-        dict(wide=True, prompt="Find 71 × 3 in columns.", svg=SHORT(71, 3, "???"), work="", a="213"),
+        dict(prompt="Find the answer.", work=big("34 × 6 ="), calc=True, a="204 (24 + 180)"),
+        dict(prompt="Find 71 × 3 in columns.", svg=SHORT(71, 3, "???"), work="", a="213"),
     ],
 )
 
@@ -198,10 +199,84 @@ for p, g in zip(L["exit"], [
 ]): p["g"] = g
 
 done(L, ["multiply facts", "rounding", "improper fractions", "money"],
-     "Read the boxes aloud. Have a multiplication chart, a number line to 10,000, fraction strips and play coins.",
+     "Read the boxes aloud. Have a multiplication chart, a number line 400 to 500, fraction strips and play coins.",
      dict(intro="In this lesson we will multiply a 2-digit number. We multiply the ones, then the tens, then add the parts.",
           point="32 × 4 is 4 groups of 32. Each group has 3 tens and 2 ones, so we multiply each part and add. The chart shows why 3 tens × 4 is 120.",
           ell="Pre-teach 3 words: partition (split hands apart), partial product (point to one row), exchange (swap gesture).",
           student="“___ ones × ___ = ___. ___ tens × ___ = ___. ___ + ___ = ___.” Choral, partner, alone.",
           tier2="Place value counters in a chart beside the written method. Give a multiplication chart so facts do not block the method.",
           watch="Students who write 12 for 3 tens × 4. Response: “12 what? 12 tens. That is 120.”"))
+
+
+# ---------- Visual / concrete support card for every problem (QA 27 Nov) ----------
+from lessons import _gd as _gd0
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+
+
+def MS(n, m, ideas=None, extra=()):
+    """support for n × m: place value counters in rows, then the expanded column method."""
+    t, o = n // 10, n % 10
+    ones, tens = o * m, t * m
+    ex = (f" Exchange 10 ones for 1 ten." if ones >= 10 else "")
+    return S([f"Build {n} with {t} ten counters and {o} one counters.", f"Make {m} rows: {n} {m} times.",
+              f"Count the ones: {ones}.{ex}", f"Count the tens: {tens} tens = {tens * 10}.", f"Add the parts: {ones} + {tens * 10} = {n * m}."],
+             [f"Draw an H T O chart with {m} rows of {n}.", f"Write the partial products: {o} × {m} = {ones} and {t * 10} × {m} = {tens * 10}.", f"Add: {n * m}."],
+             f"“Ones first, then tens. {t} tens × {m} is {tens} tens, so {tens * 10}.”",
+             ideas or f"Use a multiplication chart for {o} × {m} and {t} × {m}.",
+             [EQG_T(m, n), COL_T("×", str(n), str(m))] + list(extra))
+
+
+_SUP = {
+    "prereq": [
+        S(["Make 3 groups of 2 ten counters.", "Count the tens: 6 tens.", "6 tens is 60."], ["Draw 3 rows of 2 ten rods.", "Count in 10s: 10, 20 ... 60."],
+          "“3 × 2 = 6, so 3 × 2 tens = 6 tens = 60.”", "Say it as tens: 3 times 2 tens.", [EQG_T(3, 20), PV_T(60, H)]),
+        S(["Build 34 with 3 ten counters and 4 one counters.", "Count the tens: 3. Count the ones: 4."], ["Draw a T O chart.", "Write 3 in T and 4 in O."],
+          "“The 3 is in the tens place: 3 tens.”", "Say: 34 is 30 and 4.", [PV_T(34, H)]),
+        S(["Make 4 groups of 6 counters.", "Count in 6s: 6, 12, 18, 24."], ["Draw an array: 4 rows of 6 dots.", "Count each row."],
+          "“4 × 6 is 4 groups of 6, not 4 + 6.”", "Double 2 × 6 = 12: 24.", [EQG_T(4, 6), MC_T(4)]),
+    ],
+    "ido": [MS(21, 4), MS(32, 4), MS(24, 4, "Show the expanded method beside it: 16 + 80 = 96.")],
+    "wedo": [MS(32, 5), MS(28, 6), MS(42, 8, "Do the expanded method first: 16 + 320 = 336. Compare with Tiny's 326."),
+             S(["Build 56 with 5 ten counters and 6 one counters, 5 times.", "Count the ones: 30. Count the tens: 25 tens = 250.", "Add: QR 280."],
+               ["Draw a bar with 5 equal parts of 56.", "Write 6 × 5 = 30 and 50 × 5 = 250.", "Add: 280."],
+               "“56 tickets at QR 5 each is 56 groups of 5. Multiply.”", "Count in 5s for 6 tickets first: 30.", [COL_T("×", "56", "5"), MC_T(5)])],
+    "youdo": [MS(23, 4), MS(27, 3), MS(52, 5), MS(38, 6), MS(45, 9, "40 tens is 4 hundreds: put 4 hundreds in the H column."),
+              MS(29, 8, "Estimate first: 30 × 8 = 240. Which answer is close?"),
+              S(["Make 8 bunches of 17 straws: tens and ones.", "Count all: 136.", "Give away 20 straws. Count what is left: 116."],
+                ["Draw a bar of 8 parts of 17: total 136.", "Draw a second bar: 136 split into 20 and ?.", "Find ?: 116."],
+                "“2 steps: multiply to find all the flowers, then take away 20.”", "Do step 1, check it, then step 2.",
+                [EQG_T(8, 17), {"k": "barmodel", "mode": "partwhole", "whole": 136, "parts": [20, "?"], "answer": 116}]),
+              MS(46, 3, "Check row 1 with 4 groups of 25 counters: 100.")],
+    "exit": [MS(34, 6, "Exit ticket: support only after the student tries alone."), MS(71, 3, "Exit ticket: support only after the student tries alone.")],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(L[_sec]), _sec
+    for _p, _s in zip(L[_sec], _ss):
+        _p["guide"] = str(_p.get("guide", "")) + _gd0(support=_s)
+
+# ---------- Warm-up teacher wording, tools and support for each of the 4 boxes (QA 27 Nov) ----------
+L["warm4_guides"] = [
+    _gd0(intro="In this box we multiply 9 × 6.", steps=["9 × 6 is 9 groups of 6.", "10 × 6 = 60.", "Take away 1 group of 6: 54."],
+         point="9 groups is 1 group less than 10 groups: 60 − 6 = 54.", ell="Frame: “9 × 6 = ___.”", tier2="Give a multiplication chart, 6s column.",
+         watch="Writing 15 (9 + 6). Response: “× means groups of.”", tools=[MC_T(6), EQG_T(9, 6)],
+         support=S(["Make 9 groups of 6 counters.", "Count in 6s: 6, 12 ... 54."], ["Draw 10 rows of 6 dots.", "Cross out 1 row.", "60 − 6 = 54."],
+                   "“10 sixes is 60. 9 sixes is 1 six less.”", "Use 9 × 6 = 6 × 9 on the chart.", [EQG_T(9, 6)])),
+    _gd0(intro="In this box we round 462 to the nearest 100.", steps=["462 is between 400 and 500.", "Look at the tens digit: 6.", "6 is 5 or more: 500."],
+         point="462 is past the halfway mark 450, so it is closer to 500.", ell="Frame: “462 rounds to ___.”", tier2="Give a 400 to 500 number line.",
+         watch="Writing 400 or 460. Response: “Nearest 100: the answer ends in 00. Is it past 450?”",
+         tools=[{"k": "numberline", "from": 400, "to": 500, "step": 10, "labels": [400, 450, 500], "marks": [462]}],
+         support=S(["Walk a floor line from 400 to 500.", "Stand on 462.", "Halfway is 450. You are past it."], ["Draw a line 400 to 500 with 450 in the middle.", "Mark 462."],
+                   "“Past halfway goes to the next hundred.”", "Use base 10: 4 hundreds, 6 tens, 2 ones. Is 6 tens nearer 0 tens or 10 tens?",
+                   [{"k": "numberline", "from": 400, "to": 500, "step": 10, "labels": [400, 450, 500], "marks": [462]}])),
+    _gd0(intro="In this box we write 7 fourths as a mixed number.", steps=["4 fourths make 1 whole.", "7 fourths is 4 fourths and 3 fourths.", "Write 1 and 3 fourths."],
+         point="4 fourths make 1 whole, so 7 fourths is 1 whole and 3 fourths more.", ell="Frame: “7 fourths is 1 and ___ fourths.”", tier2="Give fourths strips.",
+         watch="Writing 1 and 7 fourths. Response: “Take 4 fourths out to make the whole. What is left?”", tools=[{"k": "fractionbar", "den": 4, "shaded": 7, "bars": 2}],
+         support=S(["Take 7 fourth pieces.", "Fill a fourths strip with 4: 1 whole.", "Put the 3 left on a new strip."], ["Draw 2 bars in 4 parts.", "Shade 7 parts: fill the first bar first."],
+                   "“4 fourths make 1 whole.”", "Count the pieces aloud: 1 fourth ... 4 fourths is 1 whole.", [{"k": "mixedfrac", "whole": 1, "num": 3, "den": 4, "show": "mixed"}])),
+    _gd0(intro="In this box we find the total of the coins.", steps=["50 dh + 25 dh + 25 dh = 100 dh = QR 1.", "Add 10 dh.", "Write QR 1 and 10 dh."],
+         point="100 dh make QR 1, so 110 dh is QR 1 and 10 dh.", ell="Frame: “The total is QR ___ and ___ dh.”", tier2="Give play coins.",
+         watch="Writing 4 (counting coins) or 110 QR. Response: “100 dh make QR 1.”", tools=[{"k": "coins", "coins": [50, 25, 25, 10], "grade": "Grade 2", "total": False}],
+         support=S(["Put down 50 dh, 25 dh, 25 dh, 10 dh.", "Count on: 50, 75, 100, 110.", "Swap 100 dh for a QR 1 note."], ["Draw the 4 coins.", "Ring the coins that make 100 dh.", "Write QR 1 and 10 dh."],
+                   "“100 dh is QR 1.”", "Use a QR 1 note to swap the 100 dh.", [{"k": "coins", "coins": [50, 25, 25, 10], "grade": "Grade 2", "total": False}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

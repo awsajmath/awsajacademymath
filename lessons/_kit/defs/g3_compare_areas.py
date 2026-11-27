@@ -31,33 +31,33 @@ L = dict(
     student_intro="In this lesson we will count squares to compare and order areas.",
     warm4=[
         calc("8 × 4 =", "32", "Multiply", "fluency"),
-        calc("45 × 2 =", "90", "Multiply", "last week"),
+        calc("40 × 2 =", "80", "Multiply", "last week"),
         calc("56 ÷ 7 =", "8", "Divide", "last month"),
         calc("325 + 487 =", "812", "Add", "last term"),
     ],
     prereq=[
-        dict(q=f'Write &lt;, &gt; or =.{big("24 {B} 18")}', a="&gt;", slide="24 ___ 18. Write <, > or =."),
+        dict(q=f'Write &lt;, &gt; or =.{big("24 {B} 18")}', a=">", slide="24 ___ 18. Write <, > or =."),
         dict(q=f'Complete.{big("4 × 6 = {B}")}', a="24", slide="4 × 6 = ___"),
         dict(q=f'Order. Start with the smallest.<br>15, 9, 12{big("{B}, {B}, {B}")}', a="9, 12, 15",
              slide="Order 15, 9 and 12. Start with the smallest."),
     ],
     intro=dict(
         vocab=[("area", "the space a flat shape covers"), ("compare", "find which is greater or smaller"),
-               ("greater than", "more than (&gt;)")],
+               ("greater than", "more than (>)")],
         svg=shapes(["#######"], ["###", "###", "###"], cell=36, gap=60),
         rule="Count the squares in each shape. More squares means a greater area. The same number of squares means equal areas. Do not judge by how long or tall a shape looks: A is longer, but B has the greater area (9 &gt; 7).",
-        stem="Shape ___ has the greater area. ___ &gt; ___.",
+        stem="Shape ___ has the greater area. ___ > ___.",
     ),
     ido=[
         dict(prompt="Find each area. Then write &lt;, &gt; or =.", svg=shapes(["###", "###", "#  "], ["###", "###"], cell=40, gap=44),
-             work=frs("A = {B}", "B = {B}", "A {B} B"), a="7 and 6. A &gt; B."),
+             work=frs("A = {B}", "B = {B}", "A {B} B"), a="7 and 6. A > B."),
         dict(prompt="Which shape has the greater area?",
              svg=shapes(["#  ", "#  ", "#  ", "#  ", "#  ", "###"], ["##", "##", "##", "##", "##"], cell=30, gap=44),
              work=frs("A = {B}", "B = {B}", "{B} is greater."), a="8 and 10. B has the greater area."),
     ],
     wedo=[
         dict(prompt="Find each area. Then write &lt;, &gt; or =.", svg=shapes(["###", "###", "###"], ["####", "####"], cell=36),
-             work=frs("A = {B}", "B = {B}", "A {B} B"), a="9 and 8. A &gt; B."),
+             work=frs("A = {B}", "B = {B}", "A {B} B"), a="9 and 8. A > B."),
         dict(prompt="Find each area. Then write &lt;, &gt; or =.", svg=shapes(["####", "####", "####"], ["######", "######"], cell=32),
              work=frs("A = {B}", "B = {B}", "A {B} B"), a="12 and 12. A = B."),
         dict(prompt="Order the shapes by area. Start with the smallest.",
@@ -73,7 +73,7 @@ L = dict(
         dict(stars=1, prompt="Circle the shape with the smaller area.", svg=shapes(["####", "### "], ["###", "## "], cell=40),
              work=f'<p class="frame">{pick("A", "B")}</p>', a="B (5 squares; A has 7)"),
         dict(stars=1, prompt="Find each area. Then write &lt;, &gt; or =.", svg=shapes(["#####", "#####"], ["####", "####", "####"], cell=32),
-             work=frs("A = {B}", "B = {B}", "A {B} B"), a="10 and 12. A &lt; B."),
+             work=frs("A = {B}", "B = {B}", "A {B} B"), a="10 and 12. A < B."),
         dict(stars=2, wide=True, prompt="This is 1 square unit. Find the area of the shaded shape.", svg=gmap(S_CC, cell=40, key=True),
              work=fr("The area is {B} square units."), a="30 square units"),
         dict(stars=2, wide=True, prompt="Which shape has the greatest area? Circle.",
@@ -83,7 +83,7 @@ L = dict(
         dict(stars=2, wide=True, prompt="Look at shapes A and B. Circle True or False for each one.",
              svg=shapes(["######"], ["###", "## "], cell=40, gap=60),
              work=tf_rows("A has an area of 6 square units.", "A &gt; B", "B has an area of 6 square units."),
-             a="True. True (6 &gt; 5). False (B is 5)."),
+             a="True. True (6 > 5). False (B is 5)."),
         dict(stars=3, wide=True, multistep=True, work=True,
              prompt="Each school is 5 by 5 squares. Brown is the garden. Green is the playing field. 1. Find each playing field. 2. Find the difference.",
              svg=shapes(HS, MR, labels=["High Street", "Main Road"], cell=28, gap=40, fs=22),
@@ -93,9 +93,9 @@ L = dict(
              work=frs("A = {B} square units", "My shape = {B} square units"), a="A is 11. Any shape of 13 squares joined side to side."),
     ],
     exit=[
-        dict(wide=True, prompt="Find each area. Then write &lt;, &gt; or =.", svg=shapes(["###", "###", "###"], ["####", "### "], cell=30),
-             work=frs("A = {B}   B = {B}", "A {B} B"), a="9 and 7. A &gt; B."),
-        dict(wide=True, prompt="Circle the shape with the greater area.", svg=shapes(["########"], ["###", "###", "###"], cell=28),
+        dict(prompt="Find each area. Then write &lt;, &gt; or =.", svg=shapes(["###", "###", "###"], ["####", "### "], cell=30),
+             work=frs("A = {B}", "B = {B}", "A {B} B"), a="9 and 7. A > B."),
+        dict(prompt="Circle the shape with the greater area.", svg=shapes(["########"], ["###", "###", "###"], cell=22),
              work=f'<p class="frame">{pick("A", "B")}</p>', a="B (9 squares; A has 8)"),
     ],
 )
@@ -108,7 +108,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> count, do not judge by looks: a tall or long shape can have a smaller area. Same number of squares = equal area. Equal rows: count in rows (4 rows of 6 = 24).</div>
 <h4>Key model</h4><p>Two shapes of equal squares side by side; the count written under each.</p>
 <h4>Avoid</h4><p>Length × width as a rule (not taught yet; rows of squares are fine). “Bigger” without saying area.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply facts (fluency), 2-digit × 1-digit (last week), division facts (last month), column addition (last term).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply facts (fluency), multiply tens (last week), division facts (last month), column addition (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>24 &gt; 18.</li><li>4 × 6 = 24.</li><li>9, 12, 15.</li></ul>
 <div class="dnm"><b>Gate:</b> if &lt; and &gt; are not secure, compare numbers on a number line before comparing shapes.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>area</b> = the space a flat shape covers</li><li><b>compare</b> = find which is greater or smaller</li><li><b>greater than</b> = more than (&gt;)</li></ul>
@@ -136,12 +136,12 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: area, compare and g
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we compare 2 numbers.", point="24 is more than 18: 24 &gt; 18.", say="“Which is greater?”",
         ell="Frame: “24 is greater than 18.”", tier2="Show both on a number line.", watch="Writing &lt;. Response: “The open side faces the greater number.”",
-        tools=[{"k": "numberline", "from": 0, "to": 30}]),
+        tools=[{"k": "numberline", "from": 0, "to": 30, "step": 1, "labels": [0, 10, 18, 20, 24, 30], "marks": [18, 24]}]),
     _gd(intro="In this problem we multiply.", point="4 rows of 6 = 24. Rows of squares count the same way.", say="“4 rows of 6. Count in sixes.”",
         ell="Frame: “4 times 6 is 24.”", tier2="Build 4 rows of 6 tiles.", watch="Writing 10 (4 + 6). Response: “4 groups of 6, not 4 and 6.”", tools=[AR(4, 6)]),
     _gd(intro="In this problem we order 3 numbers.", point="9 &lt; 12 &lt; 15: smallest first.", say="“Which is the smallest? Then the next?”",
         ell="Teach “smallest” and “greatest”.", tier2="Mark the numbers on a number line.", watch="Writing them in the order given. Response: “Find the smallest first.”",
-        stuck="Gate: compare 2 numbers at a time.", tools=[{"k": "numberline", "from": 0, "to": 20}]),
+        stuck="Gate: compare 2 numbers at a time.", tools=[{"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "marks": [9, 12, 15]}]),
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
     _gd(intro="In this problem we compare 2 areas.", point="A covers 7 squares and B covers 6. 7 &gt; 6, so A has the greater area.",
@@ -201,5 +201,92 @@ for p, g in zip(L["exit"], [
     _gd(intro="In this problem we find the greater area.", point="A is long but covers 8; B covers 9. B is greater.", reveals="Compares by counting, not by looks.",
         ell="Read it aloud.", tier2="Allow counts under the shapes.", watch="Circling A. Note it; reteach counting.", tools=[GR(11, 3)]),
 ]): p["guide"] = g
+
+# Visual / concrete support card for every problem (27 Nov), appended to each problem's note.
+S = lambda c, v, say, ideas, tools: dict(concrete=c, visual=v, say=say, ideas=ideas, tools=tools)
+TL = lambda n: {"k": "counters", "n": n, "color": "red"}
+_SUP = {
+    "prereq": [
+        S(["Make a tower of 24 cubes and a tower of 18 cubes.", "Stand them side by side.", "The taller tower is the greater number."],
+          ["Find 18 and 24 on a number line.", "24 is further along, so it is greater."], "“24 is greater than 18. The open side faces 24.”",
+          "Make the &gt; sign with 2 pencils, open side to the tower of 24.", [{"k": "compare", "a": 24, "b": 18}]),
+        S(["Make 4 rows of 6 tiles.", "Count in 6s: 6, 12, 18, 24."], ["Draw 4 rows of 6 squares.", "Count each row in 6s."],
+          "“4 rows of 6 squares is 4 × 6.”", "Count in 2s and say every third number to count in 6s.", [AR(4, 6)]),
+        S(["Make towers of 15, 9 and 12 cubes.", "Put them in a line from shortest to tallest."], ["Mark 9, 12 and 15 on a number line.", "Read them left to right."],
+          "“The smallest is first. On a number line it is furthest left.”", "Compare 2 numbers at a time.", [{"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "marks": [9, 12, 15]}]),
+    ],
+    "ido": [
+        S(["Cover A with square tiles: 7.", "Cover B with square tiles: 6.", "Line up the tiles in 2 rows. A is longer."], ["Dot each square as you count.", "Write 7 under A and 6 under B."],
+          "“More squares means a greater area. 7 is greater than 6.”", "Count in rows of 3 first.", [GR(8, 3), TL(7)]),
+        S(["Cover A with tiles: 8. Cover B with tiles: 10.", "Move A's tiles into rows of 2 next to B."], ["Draw both shapes on squared paper.", "Count B in rows of 2: 2, 4, 6, 8, 10."],
+          "“A looks taller, but B covers more squares.”", "Guess first, then count and check.", [GR(7, 6), AR(5, 2)]),
+    ],
+    "wedo": [
+        S(["Build A: 3 rows of 3 tiles: 9.", "Build B: 2 rows of 4 tiles: 8.", "Put 1 tile of A on each tile of B. 1 tile is left."],
+          ["Write the count of each row at the side.", "Add the rows."], "“9 is greater than 8, so A has the greater area.”", "Count in 3s for A, in 4s for B.", [AR(3, 3), AR(2, 4)]),
+        S(["Build A: 3 rows of 4 tiles.", "Use the same tiles to build B: 2 rows of 6.", "No tiles are left or missing."],
+          ["Count in rows: 4, 8, 12 and 6, 12."], "“Different shapes, same number of squares: equal areas.”", "Move tiles from A to make B.", [AR(3, 4), AR(2, 6)]),
+        S(["Build each shape with tiles.", "Count each one: A 10, B 12, C 8.", "Line the shapes up from fewest to most tiles."],
+          ["Write the count inside each shape.", "Order the 3 numbers."], "“Order the counts, not how big the shapes look.”", "Find the smallest first, then the greatest.", [GR(15, 3), AR(2, 5), AR(3, 4)]),
+        S(["Build A: 7 tiles in a line.", "Build B: 3 rows of 3 tiles.", "Count both: 7 and 9."],
+          ["Write 7 under A and 9 under B.", "Circle the greater number."], "“Longer is not the same as more area. Count.”", "Lay B's tiles in a line next to A: B is longer now.", [GR(7, 7), AR(3, 3)]),
+    ],
+    "youdo": [
+        S(["Cover A with tiles: 6. Cover B with tiles: 8."], ["Dot each square. Write the counts.", "Circle the shape with the greater number."],
+          "“8 is greater than 6, so B has the greater area.”", "Count in rows: 3, 6 and 4, 8.", [AR(2, 3), AR(2, 4)]),
+        S(["Cover A with tiles: 7. Cover B with tiles: 5."], ["Dot each square. Write the counts.", "Circle the smaller number."],
+          "“Smaller area means fewer squares.”", "Point to the word smaller before you count.", [GR(8, 2), TL(7)]),
+        S(["Build A: 2 rows of 5 tiles. Build B: 3 rows of 4 tiles.", "Count: 10 and 12."], ["Write the count of each row at the side.", "Write &lt; between 10 and 12."],
+          "“10 is less than 12. The open side faces B.”", "Count in 5s and in 4s.", [AR(2, 5), AR(3, 4)]),
+        S(["Put a tile on each shaded square, row by row.", "Count the tiles in each row.", "Add the rows."],
+          ["Write each row's count at the side: 3, 5, 8, 7, 5, 2.", "Add: 30."], "“1 square is 1 square unit. Count each square once.”",
+          "Cover the other rows with paper; count 1 row at a time.", [GR(9, 6)]),
+        S(["Build each shape with tiles.", "Count each one: 12, 9, 13, 12."], ["Write the count under each shape.", "Circle the greatest number."],
+          "“2 shapes have 12. The greatest has 1 more.”", "Compare 2 shapes at a time.", [GR(6, 3), AR(2, 6), AR(3, 3)]),
+        S(["Build A: 6 tiles in a line. Build B: 5 tiles.", "Check each line with the tiles."], ["Write 6 on A and 5 on B.", "Read each line. Look at the numbers."],
+          "“Count first. Then each line is true or false.”", "Do line 1 together.", [GR(6, 2), TL(6)]),
+        S(["Make each school with 25 tiles: 5 rows of 5.", "Take away the garden tiles: 3 and 6.", "Count what is left: 22 and 19."],
+          ["Count the green squares row by row.", "Draw a bar: 22 and 19. Find the difference."], "“Each plan is 25 squares. Green squares are the playing field.”",
+          "Count the brown squares first, then subtract from 25.", [AR(5, 5), {"k": "barmodel", "mode": "compare", "bars": [{"label": "High Street", "value": 22}, {"label": "Main Road", "value": 19}], "diff": "?", "answer": 3}]),
+        S(["Build A with 11 tiles.", "Add 2 more tiles, touching side to side: 13.", "Copy your shape on the grid."], ["Draw 13 squares joined side to side.", "Count to check."],
+          "“2 squares greater means 2 more squares.”", "Make a rectangle first, then add squares.", [GR(14, 4), TL(13)]),
+    ],
+    "exit": [
+        S(["Cover A with tiles: 9. Cover B with tiles: 7."], ["Write the counts under the shapes."], "“9 is greater than 7.”",
+          "Exit ticket: support only after the student tries alone.", [AR(3, 3)]),
+        S(["Cover A with tiles: 8. Cover B with tiles: 9."], ["Write the counts under the shapes."], "“A is long, but B covers more squares.”",
+          "Exit ticket: support only after the student tries alone.", [GR(11, 3), AR(3, 3)]),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(L[_sec]), _sec
+    for _p, _s in zip(L[_sec], _ss):
+        _p["guide"] += _gd(support=_s)
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (27 Nov).
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply by 4.", steps=["Read 8 × 4.", "Double 8: 16.", "Double 16: 32."],
+        point="× 4 is double, then double again.", ell="Frame: “8 × 4 = ___.”", tier2="Give a multiplication chart, 4s column.",
+        watch="Writing 12 (8 + 4). Response: “8 groups of 4.”", tools=[{"k": "multchart", "col": 4, "hit": [8, 4]}, AR(8, 4)],
+        support=S(["Make 8 groups of 4 counters.", "Count in 4s: 4, 8 ... 32."], ["Draw 8 rows of 4 dots.", "Count in 4s."],
+                  "“8 × 4 is 8 groups of 4.”", "Use 8 × 2 = 16, then double.", [{"k": "equalgroups", "groups": 8, "each": 4}])),
+    _gd(intro="In this box we multiply a multiple of 10.", steps=["40 is 4 tens.", "4 tens × 2 = 8 tens.", "8 tens is 80."],
+        point="4 × 2 = 8, so 4 tens × 2 = 8 tens.", ell="Frame: “4 tens × 2 = ___ tens.”", tier2="Give 4 ten rods, twice.",
+        watch="Writing 8 or 800. Response: “4 tens times 2 is 8 tens. How much is 8 tens?”", tools=[{"k": "bundles", "tens": 4, "ones": 0}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 40, "total": "?", "answer": 80}],
+        support=S(["Make 40 with 4 ten rods.", "Make 40 again.", "Count the rods in 10s: 80."], ["Draw 2 groups of 4 tens.", "Count in 10s."],
+                  "“4 × 2 = 8, so 40 × 2 = 8 tens: 80.”", "Do 4 × 2 first.", [{"k": "equalgroups", "groups": 2, "each": 40}])),
+    _gd(intro="In this box we divide by 7.", steps=["Read 56 ÷ 7.", "Think: 7 × ? = 56.", "7 × 8 = 56: write 8."],
+        point="Division is the inverse of multiplication.", ell="Frame: “56 ÷ 7 = ___.”", tier2="Give a multiplication chart, 7s column.",
+        watch="Writing 9 or 7. Response: “Count in 7s to 56. How many 7s?”", tools=[{"k": "multchart", "col": 7, "hit": [8, 7]}, {"k": "barmodel", "mode": "group", "total": 56, "each": 7, "groups": "?", "answer": 8}],
+        support=S(["Take 56 counters.", "Make groups of 7.", "Count the groups: 8."], ["Draw a number line from 0 to 56.", "Jump in 7s. Count the jumps."],
+                  "“How many 7s make 56?”", "Start from 5 × 7 = 35, then count on 3 more 7s.", [{"k": "equalgroups", "groups": 8, "each": 7, "total": 56}])),
+    _gd(intro="In this box we add 2 numbers.", steps=["Write 325 + 487 in columns.", "Ones: 5 + 7 = 12. Exchange 10 ones.", "Tens: 2 + 8 + 1 = 11. Exchange 10 tens.", "Hundreds: 3 + 4 + 1 = 8: 812."],
+        point="When a place has 10 or more, we exchange for 1 of the next place.", ell="Frame: “325 + 487 = ___.”", tier2="Give base 10 blocks.",
+        watch="Writing 7112 (no exchange). Response: “12 ones: exchange 10 ones for 1 ten.”", tools=[{"k": "column", "op": "+", "a": 325, "b": 487}, {"k": "pvchart", "digits": 325}],
+        support=S(["Make 325 and 487 with base 10 blocks.", "Put the ones together: 12. Exchange 10 ones.", "Put the tens together: 11. Exchange 10 tens.", "Count: 812."],
+                  ["Draw a number line from 325.", "Jump + 400, + 80, + 7."], "“10 ones make 1 ten. 10 tens make 1 hundred.”", "Add the hundreds first: 300 + 400 = 700.",
+                  [{"k": "column", "op": "+", "a": 325, "b": 487}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 big_boxes(L)
 finish(L)

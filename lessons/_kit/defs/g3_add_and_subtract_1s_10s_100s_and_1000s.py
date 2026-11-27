@@ -49,9 +49,9 @@ L = dict(
     ],
     wedo=[
         dict(prompt="This is 5,378. Add 2 hundreds.", svg=pv4(5, 3, 7, 8), work=big(f"5,378 + 200 = {BOX}"), a="5,578"),
-        dict(prompt="Work it out.", work=big(f"6,058 + 30 = {BOX}") + big(f"6,058 + 50 = {BOX}"),
+        dict(prompt="Find the answers.", work=big(f"6,058 + 30 = {BOX}") + big(f"6,058 + 50 = {BOX}"),
              a="6,088 · 6,108"),
-        dict(wide=True, prompt="Subtract 4,745 − 70. Split the jump.", svg=jline([4675, 4705, 4745], ["−30", "−40"], boxes=(0,)),
+        dict(prompt="Subtract 4,745 − 70. Split the jump.", svg=jline([4675, 4705, 4745], ["−30", "−40"], boxes=(0,), W=380),
              work=big(f"4,745 − 70 = {BOX}"), a="4,675 (4,745 − 40 = 4,705, then − 30 = 4,675)"),
         dict(prompt="Noor says, “I take 10 away from 2,562 again and again. Only the tens digit changes.” Is Noor correct?",
              work=choices(["Yes", "No"]) + big(f"2,562 − 70 = {BOX}"),
@@ -59,8 +59,8 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="This is 3,425. Add 3 ones.", svg=pv4(3, 4, 2, 5), work=big(f"3,425 + 3 = {BOX}"), a="3,428"),
-        dict(stars=1, prompt="Work it out.", work=big(f"5,378 + 20 = {BOX}") + big(f"5,378 + 2,000 = {BOX}"), a="5,398 · 7,378"),
-        dict(stars=1, prompt="Work it out.", work=big(f"5,378 − 60 = {BOX}") + big(f"5,378 − 300 = {BOX}"), a="5,318 · 5,078"),
+        dict(stars=1, wide=True, prompt="Find the answers.", work=big(f"5,378 + 20 = {BOX}") + big(f"5,378 + 2,000 = {BOX}") + big(f"5,378 − 60 = {BOX}") + big(f"5,378 − 300 = {BOX}"),
+             a="5,398 · 7,378 · 5,318 · 5,078"),
         dict(stars=2, prompt="Add 100 to each number. Circle the numbers where the thousands digit changes.",
              work=choices(["2,450", "3,928", "4,180", "5,905", "972"]), a="3,928 (4,028), 5,905 (6,005) and 972 (1,072)"),
         dict(stars=2, prompt="Ali has QR 1,342. He gets QR 500 more. How much money does Ali have now?",
@@ -68,12 +68,12 @@ L = dict(
         dict(stars=2, prompt="Find the missing numbers.", work=big(f"6,951 − {BOX} = 6,921") + big(f"1,706 + {BOX} = 1,766"), a="30 · 60"),
         dict(stars=3, wide=True, prompt="Add 3,812 + 1,400. Add 1,000. Then add 400.", svg=jline([3812, 4812, 5212], ["+1,000", "+400"], boxes=(1, 2)),
              work=big(f"3,812 + 1,400 = {BOX}"), a="5,212 (3,812 + 1,000 = 4,812, then + 400 = 5,212)"),
-        dict(stars=3, prompt="1. Work it out. 2. Circle the places that change.", work=big(f"4,958 + 50 = {BOX}") + choices(["thousands", "hundreds", "tens", "ones"]),
+        dict(stars=3, prompt="1. Find the answer. 2. Circle the places that change.", work=big(f"4,958 + 50 = {BOX}") + choices(["thousands", "hundreds", "tens", "ones"]),
              a="5,008: the thousands, hundreds and tens change."),
     ],
     exit=[
-        dict(prompt="Work it out.", work=big(f"3,825 + 400 = {BOX}"), a="4,225"),
-        dict(prompt="Work it out.", work=big(f"3,825 − 50 = {BOX}"), a="3,775"),
+        dict(prompt="Find the answer.", work=big(f"3,825 + 400 = {BOX}"), a="4,225"),
+        dict(prompt="Find the answer.", work=big(f"3,825 − 50 = {BOX}"), a="3,775"),
     ],
 )
 
@@ -115,7 +115,7 @@ L["learn_guide"] = _gd(intro="In this lesson we will add and subtract ones, tens
     tier2="Concrete first: real counters on a printed chart. Move counters in one place only.",
     watch="Students who change the wrong digit. Response: “Which place did we add? Point to it.”")
 
-finish(L, {
+_NOTES = {
     "prereq": [
         dict(intro="In this problem we add 3 tens to 627.", point="Only the tens digit changes: 2 tens and 3 tens is 5 tens.",
              steps=["Find the tens digit: 2.", "Add 3 tens: 5 tens.", "Write 657."],
@@ -175,14 +175,10 @@ finish(L, {
              steps=["1. Find the ones: 5.", "2. Add 3: 8.", "3. Write 3,428."],
              tell="“3 is 3 ones. Change the ones only.”", ell="Frame: “The ones digit goes up by 3.”",
              tier2="Add 3 counters.", watch="Writing 6,425. Response: “Which place is 3?”", tools=[PV(3425)]),
-        dict(intro="In this problem we add 20 and 2,000 to 5,378.", point="20 changes the tens. 2,000 changes the thousands.",
-             steps=["1. 20 is 2 tens: tens 7 + 2 = 9.", "2. 2,000 is 2 thousands: 5 + 2 = 7.", "3. Write 5,398 and 7,378."],
-             tell="“Say the value first: 2 tens or 2 thousands?”", ell="Frame: “I add ___. The ___ digit goes up by ___.”",
-             tier2="Use the chart from the We Do.", watch="Mixing the places. Response: “Count the zeros: 20 or 2,000?”", tools=[PV(5378)]),
-        dict(intro="In this problem we subtract 60 and 300 from 5,378.", point="60 changes the tens. 300 changes the hundreds.",
-             steps=["1. 60 is 6 tens: 7 − 6 = 1.", "2. 300 is 3 hundreds: 3 − 3 = 0.", "3. Write 5,318 and 5,078."],
-             tell="“The 0 holds the place in 5,078.”", ell="Frame: “The ___ digit goes down by ___.”",
-             tier2="Take away counters on the chart.", watch="Writing 578. Response: “No hundreds? Write 0.”", tools=[PV(5378)]),
+        dict(intro="In this problem we add to and subtract from 5,378.", point="20 and 60 change the tens. 2,000 changes the thousands. 300 changes the hundreds.",
+             steps=["1. 20 is 2 tens: 5,398. 2,000 is 2 thousands: 7,378.", "2. 60 is 6 tens: 7 − 6 = 1: 5,318.", "3. 300 is 3 hundreds: 3 − 3 = 0: 5,078."],
+             tell="“Say the value first: 2 tens or 2 thousands? The 0 holds the place in 5,078.”", ell="Frame: “I add ___. The ___ digit goes up by ___.”",
+             tier2="Use the chart from the We Do. Do the + row first.", watch="Mixing the places, or writing 578. Response: “Count the zeros: 20 or 2,000? No hundreds? Write 0.”", tools=[PV(5378)]),
         dict(intro="In this problem we add 100 and find when the thousands change.", point="The thousands change when the hundreds digit is 9.",
              steps=["1. Look at each hundreds digit.", "2. Is it 9? Then 10 hundreds make 1 thousand.", "3. Circle 3,928, 5,905 and 972."],
              tell="“Look for a 9 in the hundreds.”", ell="Frame: “The hundreds digit is 9, so ___.”",
@@ -216,4 +212,104 @@ finish(L, {
              ell="Point to “−”: subtract.", tier2="Allow a chart and counters.",
              watch="Writing 3,875 or 3,325. Note it.", reveals="Subtracts tens with an exchange.", tools=[PV(3825)]),
     ],
-})
+}
+
+# Visual / concrete support card for every problem (27 Nov), in the order of the lists above.
+S = lambda c, v, say, ideas, tools: dict(concrete=c, visual=v, say=say, ideas=ideas, tools=tools)
+_SUP = {
+    "prereq": [
+        S(["Make 627 with 6 hundreds, 2 tens and 7 ones.", "Add 3 ten counters.", "Count the tens: 5 tens. Read 657."],
+          ["Draw a number line from 627.", "Draw 3 jumps of 10: 637, 647, 657."],
+          "“30 is 3 tens. Only the tens change.”", "Do 27 + 30 first, then 627 + 30.", [PV(627), NL(620, 660, [[627, 637, "+10"], [637, 647, "+10"], [647, 657, "+10"]])]),
+        S(["Put 1 thousand, 3 hundreds and 4 tens counters on a chart.", "Say each place: 1 thousand, 3 hundreds, 4 tens, 0 ones."],
+          ["Draw a Th | H | T | O chart.", "Write 1, 3, 4, 0 in the places."],
+          "“No ones? Write 0 to hold the place.”", "Use place value arrow cards: 1,000 + 300 + 40.", [PV(1340)]),
+        S(["Make 5,830 with counters.", "Take away the thousands and hundreds.", "What is left? 3 tens: 30."],
+          ["Draw a part-whole model: whole 5,830.", "Write the parts 5,000, 800 and ___."],
+          "“The 3 is in the tens. It is worth 30.”", "Point to each digit and say its value.", [{"k": "partwhole", "whole": 5830, "parts": [5000, 800, "?"]}, PV(5830)]),
+    ],
+    "ido": [
+        S(["Make 6,347 with counters.", "Put 2 more thousand counters in the thousands.", "Count the thousands: 8. Read 8,347."],
+          ["Draw the chart with 6,347.", "Draw 2 more circles in the thousands.", "Write the new number."],
+          "“2,000 is 2 thousands. Only the thousands digit changes.”", "Do 6 + 2 = 8 first, then 6 thousands + 2 thousands.", [PV(6347)]),
+        S(["Make 4,745 with counters.", "Add 3 hundreds: 10 hundreds. Exchange for 1 thousand: 5,045.", "Add 2 more hundreds: 5,245."],
+          ["Draw a number line from 4,745.", "Jump + 300 to 5,045.", "Jump + 200 to 5,245."],
+          "“We pass 5,000, so we split 500 into 300 and 200.”", "Count on in hundreds from 4,745 on the number line.", [NL(4700, 5300, [[4745, 5045, "+300"], [5045, 5245, "+200"]], step=100), PV(4745)]),
+        S(["Make 8,039 with counters.", "Take 3 ten counters away.", "No tens are left. Read 8,009."],
+          ["Draw the chart with 8,039.", "Cross out the 3 tens.", "Write 0 in the tens."],
+          "“3 tens take away 3 tens is 0 tens. The 0 holds the place.”", "Do 39 − 30 first.", [PV(8039)]),
+    ],
+    "wedo": [
+        S(["Make 5,378 with counters.", "Add 2 hundred counters.", "Count the hundreds: 5. Read 5,578."],
+          ["Draw the chart with 5,378.", "Draw 2 more circles in the hundreds."],
+          "“200 is 2 hundreds. Only the hundreds change.”", "Say the stem: “I add 2 hundreds. The hundreds digit goes up by 2.”", [PV(5378)]),
+        S(["Make 6,058. Add 3 tens: 8 tens, 6,088.", "Make 6,058 again. Add 5 tens: 10 tens.", "Exchange 10 tens for 1 hundred: 6,108."],
+          ["Draw a number line from 6,058.", "Jump + 50 to 6,108. We pass 6,100."],
+          "“10 tens make 1 hundred, so the hundreds change too.”", "Count on in tens: 6,068, 6,078 ... 6,108.", [PV(6058), NL(6050, 6110, [[6058, 6108, "+50"]])]),
+        S(["Make 4,745 with counters.", "Take away 4 tens: 4,705.", "Take away 3 more tens: exchange 1 hundred for 10 tens. 4,675."],
+          ["Draw a number line from 4,745.", "Jump back − 40 to 4,705.", "Jump back − 30 to 4,675."],
+          "“We pass 4,700, so we split 70 into 40 and 30.”", "Count back in tens from 4,745.", [NL(4600, 4800, [[4745, 4705, "−40"], [4705, 4675, "−30"]]), PV(4745)]),
+        S(["Make 2,562 with counters.", "Take away 1 ten at a time, 7 times.", "At 2,502 there are no tens: exchange 1 hundred."],
+          ["Draw a number line from 2,492 to 2,562.", "Jump back 10 seven times.", "Circle where the hundreds digit changes."],
+          "“When we pass a hundred, the hundreds digit changes too.”", "Count back in tens together and write each number.",
+          [NL(2490, 2570, [[2562, 2552, "−10"], [2552, 2542, "−10"], [2542, 2532, "−10"], [2532, 2522, "−10"], [2522, 2512, "−10"], [2512, 2502, "−10"], [2502, 2492, "−10"]]), PV(2562)]),
+    ],
+    "youdo": [
+        S(["Make 3,425 with counters.", "Add 3 one counters.", "Count the ones: 8. Read 3,428."], ["Draw the chart with 3,425.", "Draw 3 more circles in the ones."],
+          "“3 is 3 ones. Only the ones change.”", "Count on 3 from 25: 26, 27, 28.", [PV(3425)]),
+        S(["Make 5,378. Add 2 tens: 5,398. Make it again. Add 2 thousands: 7,378.", "Make 5,378. Take away 6 tens: 5,318. Make it again. Take away 3 hundreds: 5,078."],
+          ["Draw the chart with 5,378.", "Draw circles to add, cross out circles to subtract.", "Only one place changes each time."],
+          "“Count the zeros: 20 is 2 tens, 2,000 is 2 thousands, 300 is 3 hundreds.”", "Say the value of each number before you start.", [PV(5378)]),
+        S(["Make 3,928 with counters.", "Add 1 hundred: 10 hundreds.", "Exchange for 1 thousand: 4,028.", "Do the same for each number."],
+          ["Write each number on a chart.", "Ring the hundreds digit.", "Is it 9? Then the thousands change."],
+          "“9 hundreds and 1 hundred make 10 hundreds: 1 thousand.”", "Start with 972 + 100 = 1,072.", [PV(3928), PV(972)]),
+        S(["Make QR 1,342 with play notes or counters.", "Add 5 hundreds.", "Count the hundreds: 8. QR 1,842."], ["Draw a bar for QR 1,342 and a part for QR 500.", "Write the whole."],
+          "“Gets more means add. 500 is 5 hundreds.”", "Act it out: give Ali 5 QR 100 notes.", [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [1342, 500], "unit": "QR", "answer": 1842}, PV(1342)]),
+        S(["Make 6,951 with counters.", "Take away tens until you have 6,921: 3 tens.", "Make 1,706. Add tens until you have 1,766: 6 tens."],
+          ["Write both numbers on a chart, one above the other.", "Ring the digit that changed.", "How many tens?"],
+          "“Only the tens changed, so the missing number is tens.”", "Count back in tens: 6,941, 6,931, 6,921.", [PV(6951), NL(6900, 6960, [[6951, 6921, "−30"]])]),
+        S(["Make 3,812 with counters.", "Add 1 thousand: 4,812.", "Add 4 hundreds: 12 hundreds. Exchange: 5,212."],
+          ["Draw a number line from 3,812.", "Jump + 1,000 to 4,812.", "Jump + 400 to 5,212."],
+          "“1,400 is 1 thousand and 4 hundreds. Add the thousands first.”", "Do 3,812 + 1,000 first and stop.", [NL(3800, 5300, [[3812, 4812, "+1,000"], [4812, 5212, "+400"]], step=100), PV(3812)]),
+        S(["Make 4,958 with counters.", "Add 5 tens: 10 tens. Exchange for 1 hundred.", "Now 10 hundreds. Exchange for 1 thousand: 5,008."],
+          ["Draw a number line from 4,958.", "Jump + 50 to 5,008. We pass 5,000.", "Ring the places that changed."],
+          "“Each time we make 10, we exchange. 3 places change.”", "Do 58 + 50 = 108 first.", [PV(4958), NL(4950, 5010, [[4958, 5008, "+50"]])]),
+    ],
+    "exit": [
+        S(["Make 3,825 with counters.", "Add 4 hundreds: 12 hundreds.", "Exchange 10 hundreds for 1 thousand: 4,225."], ["Draw a number line from 3,825.", "Jump + 175 to 4,000, then + 225 to 4,225."],
+          "“8 hundreds and 4 hundreds is 12 hundreds.”", "Exit ticket: support only after the student tries alone.", [PV(3825)]),
+        S(["Make 3,825 with counters.", "Take away 5 tens: only 2 tens.", "Exchange 1 hundred for 10 tens: 3,775."], ["Draw a number line from 3,825.", "Jump back − 20 to 3,805, then − 30 to 3,775."],
+          "“2 tens take away 5 tens: we exchange a hundred.”", "Exit ticket: support only after the student tries alone.", [PV(3825)]),
+    ],
+}
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(_NOTES[_sec]), _sec
+    for _n, _s in zip(_NOTES[_sec], _ss):
+        _n["support"] = _s
+finish(L, _NOTES)
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (27 Nov).
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply by 3.", steps=["Read 7 × 3.", "Count in 3s 7 times.", "Write 21."],
+        point="7 × 3 is 7 groups of 3.", ell="Frame: “7 × 3 = ___.”", tier2="Give a multiplication chart, 3s column.",
+        watch="Writing 10 (7 + 3). Response: “7 groups of 3, not 7 add 3.”", tools=[{"k": "multchart", "col": 3, "hit": [7, 3]}, {"k": "equalgroups", "groups": 7, "each": 3}],
+        support=S(["Make 7 groups of 3 counters.", "Count in 3s: 3, 6 ... 21."], ["Draw 7 rows of 3 dots.", "Count in 3s."],
+                  "“× 3 means groups of 3.”", "Use 5 × 3 = 15, then 2 more 3s.", [{"k": "array", "rows": 7, "cols": 3, "showTotal": True}])),
+    _gd(intro="In this box we divide by 9.", steps=["Read 36 ÷ 9.", "Count in 9s to 36: 9, 18, 27, 36.", "4 jumps: write 4."],
+        point="Division is the inverse of multiplication: 4 × 9 = 36, so 36 ÷ 9 = 4.", ell="Frame: “36 ÷ 9 = ___.”", tier2="Give a multiplication chart, 9s column.",
+        watch="Writing 27 or 45. Response: “How many 9s make 36?”", tools=[{"k": "multchart", "col": 9, "hit": [4, 9]}, {"k": "barmodel", "mode": "group", "total": 36, "each": 9, "groups": "?", "answer": 4}],
+        support=S(["Take 36 counters.", "Make groups of 9.", "Count the groups: 4."], ["Draw a number line from 0 to 36.", "Draw jumps of 9.", "Count the jumps."],
+                  "“How many groups of 9 make 36?”", "Start from 2 × 9 = 18, then double.", [{"k": "equalgroups", "groups": 4, "each": 9, "total": 36}])),
+    _gd(intro="In this box we compare 2 fractions.", steps=["Both fractions have 3 parts shaded.", "Fifths are bigger parts than eighths.", "Circle the fraction with fifths."],
+        point="The same number of parts: bigger parts make the greater fraction.", ell="Frame: “___ is greater because the parts are bigger.”", tier2="Give fraction strips for fifths and eighths.",
+        watch="Circling the eighths (8 is bigger than 5). Response: “More parts means smaller parts.”", tools=[{"k": "fractionstrips"}, {"k": "fractionbar", "den": 5, "shaded": 3}],
+        support=S(["Fold 2 same paper strips: one into 5 parts, one into 8 parts.", "Shade 3 parts of each.", "Lay them side by side."],
+                  ["Look at the 2 bars in the box.", "Which shaded part is longer?"],
+                  "“Same number of parts. Fifths are bigger than eighths.”", "Compare 1 fifth and 1 eighth first.", [{"k": "fractionbar", "den": 8, "shaded": 3}])),
+    _gd(intro="In this box we round to the nearest 100.", steps=["462 is between 400 and 500.", "Look at the tens: 6.", "6 tens is past halfway: round up to 500."],
+        point="We find the closer hundred; 450 is halfway.", ell="Frame: “462 is closer to ___.”", tier2="Give a number line from 400 to 500.",
+        watch="Writing 400 or 460. Response: “Is 462 before or after 450?”", tools=[{"k": "numberline", "from": 400, "to": 500, "step": 10, "labels": "ends", "marks": [450, 462]}],
+        support=S(["Walk a floor number line from 400 to 500.", "Stand on 462.", "Which end is closer?"], ["Draw a line from 400 to 500.", "Mark 450 and 462."],
+                  "“462 is past 450, so it is closer to 500.”", "Round 62 to the nearest 10 first.", [{"k": "numberline", "from": 400, "to": 500, "step": 10, "labels": "all", "marks": [462]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
