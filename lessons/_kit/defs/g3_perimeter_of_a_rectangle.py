@@ -196,3 +196,6 @@ attach(L, {
           "Read aloud.", "Writing 8 or 19. Note it.", reveals="Works back from the perimeter."),
     ],
 })
+
+# R7 (page cap: the last I Do is taught on the slides only)
+L["ido"][-1]["sheet"] = False

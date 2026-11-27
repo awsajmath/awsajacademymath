@@ -261,3 +261,6 @@ upgrade(L, warm4=[
         dict(intro="In this problem we subtract 4/5 from 2 3/5.", steps=["Only 3 fifths: partition 4/5 into 3/5 and 1/5.", "2 3/5 − 3/5 = 2.", "2 − 1/5 = 1 4/5."], tools=[MX(2, 3, 5), {"k": "numberline", "from": 1, "to": 3, "den": 5}]),
     ],
 })
+
+# R7 (page cap: the last I Do is taught on the slides only)
+L["ido"][-1]["sheet"] = False

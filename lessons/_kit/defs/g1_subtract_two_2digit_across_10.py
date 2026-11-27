@@ -274,3 +274,6 @@ upall(L, {
         dict(intro="In this problem we find Tiny's mistake.", steps=["5 − 9? Not enough.", "Exchange: 15 − 9 = 6.", "5 − 2 = 3 tens: 36."]),
     ],
 })
+
+# R7 (page cap: the last I Do is taught on the slides only)
+L["ido"][-1]["sheet"] = False

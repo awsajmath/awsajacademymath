@@ -314,3 +314,9 @@ upgrade(L, {
    learn=dict(intro="In this part we learn 3 words: equivalent, equal divisions, line up.",
               point="A point on a number line shows how far a number is from 0. Two fractions at the same point are the same distance, so they have the same value, even with different numbers of parts."))
 yfinish(L)
+
+# R7 (page cap: the last I Do is taught on the slides only)
+L["ido"][-1]["sheet"] = False
+
+# R7 (page cap: I Do 2 is taught on the slides only too)
+L["ido"][1]["sheet"] = False

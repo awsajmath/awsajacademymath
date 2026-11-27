@@ -230,3 +230,9 @@ _p = dict(stars=2, prompt="Color the cars red. Color the boats blue. Count each 
               tier2="Put a red counter on each car and a blue counter on each boat. Then color.",
               watch="Counting a car again with the boats. Response: “Touch only the red ones. Say one number for each.”"))
 L["youdo"].insert(3, _p)   # the first ★★ always stays on the main sheet
+
+# R7 (page cap: the last I Do is taught on the slides only)
+L["ido"][-1]["sheet"] = False
+
+# R7 (page cap: K pictures stay full size, so the I Do model is on the slides only)
+L["ido"][0]["sheet"] = False

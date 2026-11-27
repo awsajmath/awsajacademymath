@@ -299,3 +299,6 @@ L["youdo"].insert(0, L["youdo"].pop(_tf))
 L["wedo"].pop(0)                   # shading 0.6 × 0.4: the grid model stays in I Do 1 and You Do 2
 L["guide"]["I Do"] = L["guide"]["I Do"].replace("<li>0.5 × 0.7: link to 5 × 7 = 35.</li>", "")
 L["guide"]["We Do"] = L["guide"]["We Do"].replace("<li><b>0.2 × 0.9 = 1.8:</b>", "<li><b>2.4 × 0.2 = 4.8:</b>").replace("less than 0.9?", "less than 2.4?")
+
+# R7 (page cap: the last I Do is taught on the slides only)
+L["ido"][-1]["sheet"] = False

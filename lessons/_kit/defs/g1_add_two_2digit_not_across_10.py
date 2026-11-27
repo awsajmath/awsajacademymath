@@ -240,3 +240,6 @@ L["student_intro"] = "In this lesson we will add two 2-digit numbers. We add the
 
 # the first ★★ and first ★★★ stay on the sheet: the shorter picture problems go first (5-page cap)
 L["youdo"] = [L["youdo"][i] for i in (0, 1, 4, 2, 3, 5)]
+
+# R7 (page cap: the last I Do is taught on the slides only)
+L["ido"][-1]["sheet"] = False

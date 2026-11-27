@@ -596,7 +596,8 @@ def build_pdf(L, pdf_path, extra_path=None):
     # You Do problems move first (one at a time); only if the sheet is still over its cap does the last We Do move too.
     # Kindergarten (Q5): the ★★★ You Do problems, then the last We Do, then more You Do.
     # then more We Do, from the end, while at least 2 We Do stay on the sheet (teacher, 24 Nov)
-    nwm = max(0, nw - 2) if 'wedo' not in L.get('sheet_skip', ()) else 0
+    wcand = [i for i in range(nw) if L['wedo'][i].get('extra') is not True]   # extra=True: that We Do is always on Extra Practice
+    nwm = max(0, len(wcand) - 2) if 'wedo' not in L.get('sheet_skip', ()) else 0
     if L.get('grade') == 'Kindergarten':
         n3 = sum(1 for p in L['youdo'] if p.get('stars', 1) >= 3)
         plans = [(0, r) for r in range(n3 + 1)] + [(m, r) for m in range(1, nwm + 1) for r in range(n3, len(order) + 1)]
@@ -611,7 +612,7 @@ def build_pdf(L, pdf_path, extra_path=None):
     # the sheet is squeezed (levels 1, 2) only when no set of moves fits the cap at full size.
     plans = [(sq, mc, wd, r) for sq in (False, True) for mc, wd, r in plans]
     for sq, mc, wd, r in plans:
-        wedo = list(range(nw - wd))
+        wedo = wcand[:len(wcand) - wd]
         keep = [i for i in range(n) if i not in order[:r]]
         M = Measure(*_parts(L, youdo=keep, wedo=wedo, exits=exits, exit_small=small, mstep_compact=mc), fc, cache)
         M.half_exit = L.get('grade') != 'PK4'            # PK4 (2 pages): the exit ticket keeps its own height

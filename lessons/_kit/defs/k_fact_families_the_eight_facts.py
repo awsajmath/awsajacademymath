@@ -269,3 +269,9 @@ L["warm4"] = [
     dict(q=f'78, 79, ... Circle the next number.{choices([80, 710])}', a="80", slide="78, 79, ___", strand="Count to 100", when="last month", calc=False),
 ]
 L["student_intro"] = "In this lesson we will write the 8 facts for 2 parts and a whole. We will add and subtract."
+
+# R7 (page cap: the last I Do is taught on the slides only)
+L["ido"][-1]["sheet"] = False
+
+# R7 (page cap: K pictures stay full size, so the I Do model is on the slides only)
+L["ido"][0]["sheet"] = False

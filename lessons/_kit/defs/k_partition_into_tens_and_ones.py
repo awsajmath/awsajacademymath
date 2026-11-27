@@ -197,3 +197,6 @@ attach(L, {
           "Read the question aloud.", "Read aloud.", "Writing 43. Note it.", reveals="Finds the whole when the parts are swapped."),
     ],
 })
+
+# R7 (page cap: the last I Do is taught on the slides only)
+L["ido"][-1]["sheet"] = False

@@ -294,3 +294,9 @@ L["warm4"] = [
          slide="Write the time.", strand="Time", when="last week", calc=False),
 ]
 L["student_intro"] = "In this lesson we will pick 1 from each group. We will find all the ways and multiply."
+
+# R7 (page cap: the last I Do is taught on the slides only)
+L["ido"][-1]["sheet"] = False
+
+# R7 (page cap: I Do 2 is taught on the slides only too)
+L["ido"][1]["sheet"] = False

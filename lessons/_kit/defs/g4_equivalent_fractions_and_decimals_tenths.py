@@ -200,3 +200,6 @@ L["wedo"].pop(3)  # counting in tenths across 1 is You Do 8 (Tiny: 0.8, 0.9, 0.1
 L["wedo"].pop(2)  # Huan's hundred square (0.06 is not 0.6) is the exit Show call; keeps the sheet at 5 pages
 big_boxes(L)
 finish(L)
+
+# R7 (page cap: the last I Do is taught on the slides only)
+L["ido"][-1]["sheet"] = False

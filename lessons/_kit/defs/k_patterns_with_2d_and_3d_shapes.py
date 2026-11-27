@@ -221,3 +221,6 @@ attach(L, {
 # K page cap 4 (Tim, Q5): 2 I Do problems share one row; "draw the next 2" is practised in You Do 1 and the exit.
 L["ido"].pop(1)
 done(L)
+
+# R7 (page cap: the last I Do is taught on the slides only)
+L["ido"][-1]["sheet"] = False
