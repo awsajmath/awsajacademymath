@@ -60,7 +60,7 @@
 <div class="tags">${TAGS.map(t => `<button type="button" data-t="${t}">${t}</button>`).join('')}</div>
 <label>Your note<textarea id="sfbText" placeholder="What should change? Be as specific as you can."></textarea></label>
 <label id="sfbNameRow">Your name<input id="sfbName" placeholder="So we can ask you about it"></label><div class="wait" id="sfbWait"></div>
-<div class="row"><a href="${VIEWER}" target="_blank" rel="noopener">See all feedback (teachers)</a><button type="button" id="sfbCancel">Cancel</button><button type="button" class="go" id="sfbSend">Send</button></div><div class="msg" id="sfbMsg"></div></div>`;
+<div class="row"><span></span><button type="button" id="sfbCancel">Cancel</button><button type="button" class="go" id="sfbSend">Send</button></div><div class="msg" id="sfbMsg"></div></div>`;
   const toastEl = document.createElement('div'); toastEl.id = 'sfbToast';
   const toast = t => { toastEl.textContent = t; toastEl.style.display = 'block'; clearTimeout(toast.t); toast.t = setTimeout(() => toastEl.style.display = 'none', 3200); };
   function count() { const n = queue().length, c = btn.querySelector('.ct'); c.hidden = !n; c.textContent = n; c.title = n + ' note(s) waiting on this device'; }
