@@ -6657,8 +6657,9 @@
    "title": "Form ordered pairs from corresponding terms",
    "path": "lessons/g5-form-ordered-pairs-from-corresponding-terms/",
    "sheet": "lessons/g5-form-ordered-pairs-from-corresponding-terms/sheet.pdf",
-   "slides": 16,
-   "wrm": "Custom CCSS lesson · #30",
+   "extra": "lessons/g5-form-ordered-pairs-from-corresponding-terms/extra.pdf",
+   "slides": 17,
+   "wrm": "Custom CCSS lesson · #57",
    "ccss": "5.OA.B.3"
   },
   {
