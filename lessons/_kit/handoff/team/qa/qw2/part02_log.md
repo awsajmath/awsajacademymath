@@ -16,3 +16,12 @@
 - [support] support cards on 19 problems + 4 warm4_guides; tools preloaded
 - practice level: warm-up 10 − 3, 12 ÷ 2 (halving within 20), 10 dh coins, count in 10s: all at K/Y1 level, unchanged
 - answers recomputed: all correct. No CCSS gaps listed. slashcheck 0. audit 0, check_layout 0 FAIL (5 pages + 2 Extra).
+
+## G1_Draw_2D_shapes
+- [practice-level] warm4 box 2: "30 + ___ = 100" (Y2 bonds to 100) -> time "1 hour after 5 o’clock is ___ o’clock" (6 o’clock)
+- [practice-level] warm4 box 3: "48 dates, 6 eaten" (2-digit subtraction, G1 level) -> length "Ali is taller than Omar. Omar is taller than Sara. Circle the shortest." (Sara)
+- [other] warm4 strands were Subtract, Add, Subtract, Compare (3 boxes one strand) -> Subtract, Time, Length, Place value; guide Warm-up line updated
+- [omission] We Do 3 (Kim), We Do 4 (Mo) and You Do 6 (Sam) were dropped from print ("slides only, Extra Practice PDF full") -> drawing grids smaller (SQ 10x7 minh 46 -> 10x6 minh 30; WIDE 20x8 -> 20x6); now only We Do 4 (Mo's painted shape) stays slides only -> not fixed fully: 22 drawing cells do not fit 5 + 2 pages at full size
+- [tools] no problem had tools -> shapes2d (the problem's shape, sides/vertices shown), grid or dot paper on every problem
+- [support] support cards on 21 problems + 4 warm4_guides; tools preloaded
+- answers checked: all correct. No CCSS gaps listed. slashcheck 0. audit 0, check_layout 0 FAIL (5 pages + 2 Extra).

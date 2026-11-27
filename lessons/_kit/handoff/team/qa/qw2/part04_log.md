@@ -29,3 +29,34 @@
 - [wording-sped-ell] Check A "What number is shown?" and Check B "How many tens are in 67?" (questions, no command verb) -> "Write the number." / "Write the tens in 67. 67 has ___ tens"; We Do 3 and You Do ★★ Tiny "Is Tiny right?" -> "... Is Tiny right? Circle."
 - [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (bundles, part-whole with the parts, T | O chart digits, ten frames, number track 106 to 112, hundred square window, unitmeasure lines)
 - answers recomputed: correct. slashcheck 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra; We Do 4 "80 + 7" is slides only because the 2-page Extra Practice is full: renderer choice, left as is).
+
+## G1_Quarter_past_and_quarter_to
+- [repeat] exit 1 "Draw the hands. Show quarter past 3." repeated We Do 3 (draw quarter past 3) -> quarter past 12
+- [repeat] exit 2 quarter to 9 (8:45) repeated You Do ★★ "Draw the hands. Show quarter to 9." -> quarter to 2 (1:45); exit notes, tools and guide exit lines updated
+- [wording-sped-ell] warm box 2 "What time is it?", warm box 3 "How many quarters make a whole?" and Check A "It is half past what? Write the hour." -> "Write the hour.", "Count the quarters in the whole. ___ quarters", "Write the hour. half past ___"
+- [practice-level] warm-up box 4: 63 − 30 -> 70 − 30 (K level: subtract tens); strand "subtracting tens"
+- [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (clock with each time, fraction circles, fraction bars, bundles, number lines)
+- answers recomputed: correct. slashcheck 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra; the exit keeps 1 problem on the page, the other is in Extra Practice).
+
+## G1_Recognise_a_quarter
+- [repeat] You Do ★★★ Tiny's bar (parts 1, 2, 1, 2, first shaded) was the exact I Do 2 picture -> parts 1, 1, 1, 3 with the big part shaded
+- [repeat] exit 1 "Color 1 quarter" of a 2 by 2 square repeated We Do 1 (color 1 quarter of the square) -> a bar in 4 equal parts
+- [other] warm-up box 3 "Is 1 half shaded?" practised the lesson's own strand (fractions; also Check C) -> count in 5s (5, 10, 15, ___); strand list and warm tier2 line updated (first try overflowed the cell by 0.8 mm: check_layout FAIL, fixed with a smaller frame line)
+- [practice-level] warm-up box 4: 45 − 20 -> 60 − 20 (K level: subtract tens)
+- [wording-sped-ell] Check B "How many equal parts?" and I Do 1 "What fraction is shaded?" -> "Count the equal parts." / "Write the fraction that is shaded."
+- [support] support cards on 22 problems + 4 warm4_guides; tools preloaded (fraction bars with den and shaded parts, 2D shapes, ten frames, bundles, hundred square multiples of 5)
+- answers recomputed: correct. CCSS G Q6 word multiple choice present (We Do 4, You Do ★ and ★★ "one whole"). slashcheck 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra; We Do 4 slides only, Extra Practice full: renderer choice).
+
+## G1_Recognise_a_third
+- [repeat] Check A picture (parts 1, 2, 1) was the I Do 2 picture -> parts 1, 3, 2; You Do ★ "Is 1 third shaded?" and exit 1 used the same bar as We Do 4 and Learn (3 parts, first shaded) -> a tall 3-part rectangle (last part shaded) and a bar with the middle part shaded
+- [other] warm-up box 3 "Is 1 quarter shaded?" practised the lesson's own strand (fractions) -> count in 10s (20, 30, ___); strand list and warm tier2 updated (first try "10, 20, 30, ___" overflowed the cell: check_layout FAIL, shortened)
+- [wording-sped-ell] Check C "How many equal parts?" and I Do 1 "What fraction is shaded?" -> "Count the equal parts." / "Write the fraction that is shaded."
+- [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (fraction bars den 2, 3, 4 with shaded parts, 2D shapes, bundles, counters)
+- answers recomputed: correct. Practice level: warm 9 + 6, 70 − 30 (K level). slashcheck 0. Audit 0, check_layout 0 FAIL after the fix (see final render).
+
+## G1_Recognise_equal_groups
+- [other] warm-up had 2 addition boxes (7 + 3 and 8 + 5) -> box 4 is shape (count the sides of a pentagon, last term); strands and the guide's Warm-up line updated
+- [repeat] exit 1 "Draw 4 equal groups of 3" repeated We Do 2 (4 groups of 3) -> "Draw 3 equal groups of 2" (3, 2, 6); exit 2 joined / spread groups of 2 repeated We Do 1 (groups of 2 joined and spread) -> groups of 3; Learn picture 3 plates of 5 was exactly You Do ★ 2 -> 3 plates of 6; exit notes, tools and guide exit lines updated
+- [wording-sped-ell] Check A "How many counters?", Check C "Do the plates have the same number?", I Do 1 "Are the groups equal or unequal?", We Do 1 "Are they equal?", We Do 4 and You Do ★★★ "True or false?", exit "Equal or unequal?" (questions, no command) -> "Count the counters.", "Count each plate. The same number? Circle.", "Circle equal or unequal.", "Circle true or false."
+- [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (equal groups with groups / each / total, counters in rows, number track for 3s, compare 46 and 64, pentagon)
+- answers recomputed: correct. slashcheck 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra).
