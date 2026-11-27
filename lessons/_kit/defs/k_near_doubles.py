@@ -40,8 +40,6 @@ def note(a, b, you=True, less=False, **kw):
     lo = max(a, b) if less else min(a, b)
     word = "less" if less else "more"
     steps = [f"Find the double: double {lo} is {2 * lo}.", f"{a} + {b} is 1 {word}.", f"Count 1 {word}: {a + b}.", f"Write {2 * lo} and {a + b}."]
-    if you:
-        steps = [f"{i + 1}. {s}" for i, s in enumerate(steps)]
     d = dict(intro=f"In this problem we find {a} + {b}.", steps=steps, tools=[CNT(a, b), TFK(min(a + b, 20))],
              point=(f"{a} and {b} are 1 apart. {lo} + {lo} is a double ({2 * lo}); {a} + {b} has 1 {word} counter, so {a + b}. "
                     f"We use a double we know, so we do not count all."),
@@ -96,19 +94,19 @@ L = dict(
     ],
     youdo=[
         P(1, 2, pic=domino(1, 2), stars=1),
-        P(2, 3, pic=hands(2, 3, s=0.8), stars=1),
-        P(4, 5, stars=1),
-        P(5, 6, stars=2),
+        P(3, 2, pic=hands(3, 2, s=0.8), stars=1),
+        P(5, 4, stars=1),
+        P(8, 9, stars=2),
         dict(stars=2, prompt="Circle all the near doubles.", work=choices(["2 + 3", "5 + 5", "6 + 7", "1 + 4"]), a="2 + 3 and 6 + 7"),
-        P(6, 7, stars=2),
+        P(7, 6, stars=2),
         P(9, 10, stars=3),
         dict(stars=3, prompt="Is it true? 15 is double 7 and 1 more. Circle True or False.", svg=nd_rows(7, 8, r=18, gap=44),
              work=TF + AS(7, 7), a="True. Double 7 is 14. 1 more is 15."),
     ],
     exit=[
         P(7, 8),
-        dict(wide=True, prompt="Is it true? 11 is double 5 and 1 more. Circle True or False.", svg=nd_rows(5, 6, r=20, gap=50),
-             work=TF + AS(5, 5), a="True. Double 5 is 10. 1 more is 11."),
+        dict(wide=True, prompt="Is it true? 10 is double 4 and 1 more. Circle True or False.", svg=nd_rows(4, 5, r=20, gap=50),
+             work=TF + AS(4, 4), a="False. Double 4 is 8. 1 more is 9."),
     ],
 )
 for k in ("wedo", "youdo"):
@@ -135,8 +133,8 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>A builds a double with counters; B adds 1 more counter and says the near double: “3 + 4 is double 3 and 1 more.” Swap.</p>
 <h4>Watch for</h4><ul><li><b>Agreeing with Tiny (6 + 7 = 12):</b> “Look at the ringed counter. Did Tiny count it?”</li><li><b>Choosing 3 + 8:</b> “Are 3 and 8 only 1 apart?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters and ten frames on the tables. Read each question aloud.</p>
-<h4>Skip if overloaded</h4><p>Protect: near doubles to 5 + 6 with counters. Leave 9 + 10 and the true or false (★★★) until doubles are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7 + 8: double 7 is 14, 1 more is 15. Shows: uses a double.</li><li>11 is double 5 and 1 more: True. Shows: reasons with a near double.</li></ul>
+<h4>Skip if overloaded</h4><p>Protect: near doubles to 5 + 4 with counters. Leave 9 + 10 and the true or false (★★★) until doubles are secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7 + 8: double 7 is 14, 1 more is 15. Shows: uses a double.</li><li>10 is double 4 and 1 more: False (it is 9). Shows: reasons with a near double.</li></ul>
 <h4>Show call</h4><p>Show Tiny's 6 + 7 = 12: “True or false? How do you know?” (False: double 6 is 12, and 7 is 1 more than 6, so 13.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“Double ___ is ___.” “1 more is ___.” “___ + ___ is double ___ and 1 more.”</p><h4>Support</h4><p>Counters in 2 colors, ten frames, dominoes, a number track.</p>""",
@@ -178,21 +176,105 @@ notes = {
                  tools=[DOTS(3, 4)], point="A near double has 2 numbers that are 1 apart. 3 + 3 is a double; 3 + 8 is not near.",
                  ell="Frame: “3 and 4 are 1 apart.”", tier2="Build each pair with cubes and compare the towers.",
                  watch="Circling 3 + 3. Response: “That is a double. A near double is 1 apart.”")],
-    "youdo": [note(1, 2), note(2, 3), note(4, 5), note(5, 6),
-              _gd(intro="In this problem we circle all the near doubles.", steps=["1. Look at each pair.", "2. Are they 1 apart?", "3. Circle 2 + 3 and 6 + 7."],
+    "youdo": [note(1, 2), note(3, 2), note(5, 4), note(8, 9),
+              _gd(intro="In this problem we circle all the near doubles.", steps=["Look at each pair.", "Are they 1 apart?", "Circle 2 + 3 and 6 + 7."],
                   tools=[DOTS(2, 3)], tell="“There can be more than 1 answer.”", point="★★ Near doubles are 1 apart: 2 + 3 and 6 + 7. 5 + 5 is a double; 1 + 4 is not near.",
                   ell="Frame: “___ and ___ are 1 apart.”", tier2="Cubes for each pair.", watch="Circling 5 + 5. Response: “Is it 1 apart or the same?”"),
-              note(6, 7),
+              note(7, 6),
               note(9, 10, reveals="Uses a bigger double. Skip if overloaded."),
-              _gd(intro="In this problem we check: is 15 double 7 and 1 more?", steps=["1. Double 7 is 14.", "2. 1 more is 15.", "3. Circle True."],
+              _gd(intro="In this problem we check: is 15 double 7 and 1 more?", steps=["Double 7 is 14.", "1 more is 15.", "Circle True."],
                   tools=[CNT(7, 8)], tell="“Find double 7 first.”", point="★★★ Double 7 is 14; 1 more is 15, so it is true.",
                   ell="Thumbs up for true. Frame: “Double 7 is 14. 1 more is 15.”", tier2="Count on from 14 on a number track.",
                   watch="Circling False (counts all and loses count). Response: “Start at 14.”", reveals="Reasons with a near double. Skip if overloaded.")],
     "exit": [note(7, 8, you=False, reveals="Uses double 7 and 1 more: 15."),
-             _gd(intro="In this problem we check: is 11 double 5 and 1 more?", steps=["Double 5 is 10.", "1 more is 11.", "Circle True."], tools=[CNT(5, 6)],
-                 point="Double 5 is 10; 1 more is 11. True.", reveals="Reasons with a near double.", ell="Read the sentence aloud.",
-                 tier2="Read aloud; allow counters.", watch="Circling False. Note it for tomorrow.")],
+             _gd(intro="In this problem we check: is 10 double 4 and 1 more?", steps=["Double 4 is 8.", "1 more is 9, not 10.", "Circle False."], tools=[CNT(4, 5)],
+                 point="Double 4 is 8, and 1 more than 8 is 9, so 10 is not double 4 and 1 more: False.", reveals="Reasons with a near double.", ell="Read the sentence aloud.",
+                 tier2="Read aloud; allow counters.", watch="Circling True (doubles 5). Note it for tomorrow.")],
 }
 for sec, lst in notes.items():
     for p, g in zip(L[sec], lst):
         p["guide"] = g if isinstance(g, str) else _gd(**g)
+
+from lessons import _gd
+# ---------- 26 Nov (Tim 1, 2, 3, 9): Visual / concrete support card on every problem, warm-up guides, pre-loaded tools ----------
+def S(concrete, visual, say, tools, ideas=None, ptools=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    if ptools: d["_ptools"] = ptools
+    return d
+
+
+def add_support(L, cards):
+    """these notes are plain _gd strings: the card is appended; _ptools adds a Tools row first if the note has none."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+        for p, c in zip(L[sec], lst):
+            c = dict(c); g = p.get("guide", "")
+            pt = c.pop("_ptools", None)
+            if pt and not g.startswith('<div class="gtools"'):
+                g = _gd(tools=pt) + g
+            p["guide"] = g + _gd(support=c)
+
+
+def WG(intro, steps, point, ell, tier2, watch, tools, support):
+    return _gd(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch, tools=tools, support=support)
+
+
+
+def ND(a, b, say=None):
+    lo = min(a, b)
+    return S([f"Make 2 cube towers of {lo} (double {lo}).", f"Count both: {2 * lo}.", f"Add 1 cube to one tower: {a} and {b}.", f"Count on 1 from {2 * lo}: {a + b}."],
+             [f"Draw 2 rows of {lo} dots, lined up.", f"Add 1 more dot to one row and ring it.", f"Write double {lo} is {2 * lo}, then 1 more is {a + b}."],
+             say or f"“{a} + {b} is double {lo} and 1 more, so {a + b}.”", [CNT(a, b), DOTS(a, b) if a + b <= 10 else TFK(a + b)])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Put 4 counters on the top row of a ten frame.", "Put 4 on the bottom row.", "Count all: 8."], ["Draw 4 dots and 4 dots under them.", "Count all: 8."],
+          "“Double 4 is 4 and 4 again.”", [TFK(8), {"k": "fingers", "n": 8}]),
+        S(["Build a tower of 6 cubes.", "Add 1 cube.", "Count: 7."], ["Draw a number track 5 to 8.", "Ring 6, hop 1 step on: 7."], "“1 more is the next number.”",
+          [{"k": "numbertrack", "from": 1, "to": 10, "marker": 6, "hide": [7]}]),
+        S(["Build a tower of 9 cubes.", "Take 1 cube off.", "Count: 8."], ["Draw a number track 7 to 10.", "Ring 9, hop 1 step back: 8."], "“1 less is the number before.”",
+          [{"k": "numbertrack", "from": 1, "to": 10, "marker": 9, "hide": [8]}]),
+    ],
+    "ido": [ND(3, 4), ND(5, 6, "“Double 5 is 10, a full ten frame. 1 more is 11.”")],
+    "wedo": [
+        ND(2, 3), ND(4, 5),
+        S(["Make towers of 6 and 7 cubes side by side.", "Snap 1 cube off the 7: now double 6 is 12.", "Put it back: 13. Tiny forgot it."],
+          ["Draw 2 rows: 6 dots and 7 dots.", "Ring the extra dot.", "12 and the ringed dot: 13. Circle False."], "“Tiny found the double but forgot the 1 more.”", [CNT(6, 7)]),
+        S(["Build each pair with 2 cube towers: 3 and 3, 3 and 4, 3 and 8.", "Stand the towers side by side.", "Only 3 and 4 differ by 1 cube."],
+          ["Draw dot rows for each pair.", "Line them up.", "Ring the pair with 1 extra dot: 3 + 4."], "“A near double has 2 numbers 1 apart.”", [DOTS(3, 4), {"k": "compare", "a": 3, "b": 4}]),
+    ],
+    "youdo": [
+        ND(1, 2), ND(3, 2), ND(5, 4), ND(8, 9),
+        S(["Build each pair with 2 cube towers.", "Find the pairs where one tower has just 1 more.", "2 + 3 and 6 + 7."],
+          ["Draw dot rows for each pair.", "Ring the pairs with exactly 1 extra dot."], "“5 + 5 is a double. 1 + 4 is not 1 apart.”", [DOTS(2, 3), CNT(6, 7)]),
+        ND(7, 6), ND(9, 10, "“Double 9 is 18. 1 more is 19.”"),
+        S(["Make 2 towers of 7: 14.", "Add 1 cube: 15.", "So 15 is double 7 and 1 more: True."], ["Draw 7 dots and 7 dots.", "Add 1 ringed dot.", "Count on from 14: 15."],
+          "“Double 7 is 14. 1 more is 15.”", [CNT(7, 8), TFK(15)]),
+    ],
+    "exit": [
+        ND(7, 8, "“Double 7 is 14. 1 more is 15.” (Reteach after the exit ticket.)"),
+        S(["Make 2 towers of 4: 8.", "Add 1 cube: 9, not 10.", "(Reteach after the exit ticket.)"], ["Draw 4 dots and 4 dots, then 1 ringed dot.", "Count: 9. Circle False."],
+          "“Double 4 and 1 more is 9.”", [CNT(4, 5), DOTS(4, 5)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    WG("In this box we count.", ["Touch each one once.", "Say one number for each.", "Write 8."], "Each object gets one number. The last number tells how many.",
+       "Frame: “There are ___.”", "Cross out each one as you count.", "Counting one twice. Response: “Touch each one once.”", [{"k": "counters", "n": 8, "rows": 4}],
+       S(["Put 8 counters in 2 rows of 4.", "Touch and count each."], ["Draw 8 dots.", "Number them 1 to 8."], "“The last number tells how many.”", [{"k": "counters", "n": 8, "rows": 4}])),
+    WG("In this box we find the circle.", ["Look at the 3 shapes.", "Find the round one with no corners.", "Circle it."], "A circle is round: no straight sides, no corners.",
+       "Frame: “It is a circle.”", "Trace each shape with a finger.", "Circling the square. Response: “Does it have corners?”",
+       [{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["vertices"]}],
+       S(["Hold a circle, square and triangle tile.", "Feel for corners.", "Hold up the one with none."], ["Draw the 3 shapes.", "Dot each corner: no dots is the circle."],
+         "“A circle has no corners.”", [{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["vertices"]}])),
+    WG("In this box we find the number after 89.", ["Read 87, 88, 89.", "Say the next number: 90.", "Write 90."], "After 89 the ones go back to 0 and we get a new ten: 90.",
+       "Frame: “After 89 comes ___.”", "Point along the hundred square.", "Writing 810. Response: “8 tens and 9, then 9 tens.”", [{"k": "hundred", "window": [81, 90], "hide": [90]}],
+       S(["Show 8 bundles of 10 and 9 straws.", "Add 1 straw: 10 loose make a new bundle.", "9 bundles: 90."], ["Draw the row 81 to 90 of a hundred square.", "Point to 89, then the next box: 90."],
+         "“89 and 1 more is 90.”", [{"k": "bundles", "tens": 8, "ones": 9}])),
+    WG("In this box we find the bigger number.", ["Read 15 and 51.", "Look at the tens: 1 ten or 5 tens.", "Circle 51."], "The tens digit tells how many tens: 5 tens is more than 1 ten.",
+       "Frame: “51 is bigger than 15.”", "Build both with tens and ones.", "Circling 15 (same digits). Response: “How many tens in each?”", [{"k": "compare", "a": 15, "b": 51}],
+       S(["Build 15 (1 ten stick, 5 cubes) and 51 (5 ten sticks, 1 cube).", "Compare the ten sticks.", "51 has more tens: bigger."], ["Draw 1 stick and 5 dots; 5 sticks and 1 dot.", "Circle the one with more sticks."],
+         "“The same digits, but 51 has 5 tens.”", [{"k": "bundles", "tens": 5, "ones": 1}, {"k": "compare", "a": 15, "b": 51}])),
+]

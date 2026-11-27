@@ -124,8 +124,6 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: quarter, equal part
 
 
 def N(intro, steps, point, ell, tier2, watch, tools, you=False, tell=None, **kw):
-    if you:
-        steps = [f"{i + 1}. {s}" for i, s in enumerate(steps)]
     d = dict(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch, tools=tools)
     if tell:
         d["tell"] = tell

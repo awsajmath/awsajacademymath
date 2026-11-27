@@ -107,7 +107,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> work in order (5 + 0, 4 + 1, 3 + 2...). Include the 0 bonds at both ends. Swapped pairs (2 + 3 and 3 + 2) are 2 sentences.</div>
 <h4>Key model</h4><p>Ten frame or a row of double-sided counters: turn one over each time.</p>
 <h4>Avoid</h4><p>Accepting a list in random order as “all of them”.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), shape (last term), compare (last month), 1 less (last week).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), shape (earlier grade), compare (last month), 1 less (last month).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Find the whole: 6 and 3 make 9.</li><li>Count dots: 7.</li><li>Read a bond from a ten frame: 5 and 2 make 7.</li></ul>
 <div class="dnm"><b>Gate:</b> if bonds to a number are not known at all, this step is too soon. Secure number bonds within 10 first. Here we only put them in order.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>bond</b> = 2 parts that make a number</li><li><b>in order</b> (systematic) = one step at a time</li><li><b>all</b> = none missing</li></ul>
@@ -129,7 +129,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
     ell="Point to each picture as you read. Frames: “There are ___.” “___ is smaller.”",
-    tier2="Touch each counter once; trace each shape with a finger; find both numbers on a number track; count backwards from 61 on the hundred square.")
+    tier2="Touch each counter once; trace each shape with a finger; find both numbers on a number track; find 7 on a number track and step back 1.")
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem the parts are 6 and 3. We find the whole.", steps=['Point to the parts: 6 and 3.', 'Count on from 6: 7, 8, 9.', 'Write 9 in the whole.'], tools=[{"k": "partwhole", "whole": "?", "parts": [6, 3], "answer": 9}],
         point="The 2 parts together make the whole.", say="“6 plus 3 is equal to?”", tier2="Count on from 6.",
@@ -177,33 +177,33 @@ for p, g in zip(L["wedo"], [
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we complete the bonds to 2.", tools=[{"k": "counters", "n": 2}],
         point="Complete the bonds to 2 in order.", tier2="Use 2 real counters, turn one each time.",
-        steps="1. Start with all red: 2 + 0. 2. Turn over 1: 1 + 1. 3. Turn over 1 more: all yellow, 0 + 2.", tell="“Red goes down 1, yellow goes up 1. Stop when all are yellow.”",
+        steps=["Start with all red: 2 + 0.", "Turn over 1: 1 + 1.", "Turn over 1 more: all yellow, 0 + 2."], tell="“Red goes down 1, yellow goes up 1. Stop when all are yellow.”",
         ell="Staircase gesture for “in order”. Frame: “___ red and ___ yellow.”", watch="Stopping before 0 + 2. Response: “Are they all yellow yet? Keep going.”"),
     _gd(intro="In this problem we find the next bond to 9.", tools=[{"k": "counters", "n": 9}, {"k": "tenframe", "count": 9}],
-        point="What comes next in the pattern?", watch="Writing 7 + 2 again. Response: “That one is there. What comes after 7 + 2?”", steps="1. Read the list: 9 + 0, 8 + 1, 7 + 2. 2. The first number goes down 1: 6. 3. The second goes up 1: 3. 4. Write 6 + 3 = 9.",
+        point="What comes next in the pattern?", watch="Writing 7 + 2 again. Response: “That one is there. What comes after 7 + 2?”", steps=["Read the list: 9 + 0, 8 + 1, 7 + 2.", "The first number goes down 1: 6.", "The second goes up 1: 3.", "Write 6 + 3 = 9."],
         tell="“Look at how the numbers change each row.”", ell="Read the list chorally. Frame: “Next is 6 and 3.”", tier2="Build the rows with 9 real counters and turn one more over."),
     _gd(intro="In this problem all 7 counters are yellow.", tools=[{"k": "counters", "n": 7}, {"k": "partwhole", "whole": 7, "parts": [0, 7]}],
-        point="All yellow is a bond too: 0 + 7.", watch="Writing 7 + 7. Response: “How many red can you see? None: 0.”", steps="1. Count the red: 0. 2. Count the yellow: 7. 3. Write 0 + 7 = 7.",
+        point="All yellow is a bond too: 0 + 7.", watch="Writing 7 + 7. Response: “How many red can you see? None: 0.”", steps=["Count the red: 0.", "Count the yellow: 7.", "Write 0 + 7 = 7."],
         tell="“No red means the red part is 0.”", ell="Show an empty hand for zero. Frame: “0 red and 7 yellow.”", tier2="Forced choice: “Red part: 0 or 5?”"),
     _gd(intro="In this problem we find the missing bond to 9.", tools=[{"k": "tenframe", "count": 9}, {"k": "partwhole", "whole": 9, "parts": [4, 5]}],
         point="★★ Spot the missing bond to 9.", watch="Writing 5 + 4 again. Response: “That one is there. What comes after 5 + 4?”",
-        steps="1. Read the list in order. 2. Stop at the gap. 3. After 5 + 4 comes 4 + 5. 4. Write 4 + 5 = 9.", tell="“The gap is in the middle. Read the row before it.”",
+        steps=["Read the list in order.", "Stop at the gap.", "After 5 + 4 comes 4 + 5.", "Write 4 + 5 = 9."], tell="“The gap is in the middle. Read the row before it.”",
         ell="Point to the gap: “missing.” Read the list chorally.", tier2="Build the row before the gap with counters, turn one over."),
     _gd(intro="In this problem we finish the bonds to 6, in order.", tools=[{"k": "counters", "n": 6}, {"k": "tenframe", "count": 6}],
         point="★★ Each row has one more yellow, so the list ends with all yellow: 0 + 6.", tier2="Put 6 real counters on the last row and turn them.", watch="Writing 2 + 4 again. Response: “That row is done. What comes after 2 + 4?”",
-        steps="1. Read the rows in order. 2. After 2 + 4: 1 more yellow. 3. Write 1 + 5 = 6. 4. Last row, all yellow: 0 + 6 = 6.", tell="“Each row has 1 more yellow than the row before.”",
+        steps=["Read the rows in order.", "After 2 + 4: 1 more yellow.", "Write 1 + 5 = 6.", "Last row, all yellow: 0 + 6 = 6."], tell="“Each row has 1 more yellow than the row before.”",
         ell="Frame for each row: “___ red and ___ yellow.” Partners check each other's rows."),
     _gd(intro="In this problem we swap the parts 2 and 7.", tools=[{"k": "partwhole", "whole": 9, "parts": [2, 7]}, {"k": "counters", "n": 9}],
-        point="★★ Same numbers, swapped.", student="“2 + 7 = 9 and 7 + 2 = 9.”", steps="1. Count red: 2. Count yellow: 7. 2. Write 2 + 7 = 9. 3. Swap the parts. 4. Write 7 + 2 = 9.",
+        point="★★ Same numbers, swapped.", student="“2 + 7 = 9 and 7 + 2 = 9.”", steps=["Count red: 2. Count yellow: 7.", "Write 2 + 7 = 9.", "Swap the parts.", "Write 7 + 2 = 9."],
         tell="“The whole stays 9. Only the parts swap places.”", ell="Cross your arms for “swap”. Students read both sentences aloud.",
         tier2="Give 2 red and 7 yellow cubes; swap the 2 groups.", watch="Writing 2 + 7 = 9 twice. Response: “Start with the 7 this time.”"),
     _gd(intro="In this problem we find the bond Eva missed.", tools=[{"k": "counters", "n": 5}, {"k": "partwhole", "whole": 5, "parts": ["?", "?"]}],
         point="★★★ Put a jumbled list in order to find the gap.", tier2="Write each bond on a card and put the cards in order.", reveals="Values working in order. Skip if overloaded.",
-        steps="1. Start the list at 5 + 0. 2. Find 4 + 1, then 3 + 2, in Eva's list. 3. Keep going in order. 4. The one not there is 2 + 3.", tell="“Eva's list is jumbled. Put it in order, then look for the gap.”",
+        steps=["Start the list at 5 + 0.", "Find 4 + 1, then 3 + 2, in Eva's list.", "Keep going in order.", "The one not there is 2 + 3."], tell="“Eva's list is jumbled. Put it in order, then look for the gap.”",
         ell="Teach “jumbled” (mix your hands up) and “in order” (staircase).", watch="Picking a bond Eva already has. Response: “Tick each one you find. Which is not ticked?”"),
     _gd(intro="In this problem we find all the bonds to 7.", tools=[{"k": "counters", "n": 7}, {"k": "tenframe", "count": 7}],
         point="★★★ Find all the bonds to 7 alone.", reveals="Generates a complete ordered set. Skip if overloaded.",
-        steps="1. Start with all red: 7 + 0. 2. One more yellow each row. 3. End with all yellow: 0 + 7. 4. Count: 8 bonds.", tell="“Start all red and end all yellow. Then you miss none.”",
+        steps=["Start with all red: 7 + 0.", "One more yellow each row.", "End with all yellow: 0 + 7.", "Count: 8 bonds."], tell="“Start all red and end all yellow. Then you miss none.”",
         ell="Frame: “There are 8 bonds to 7.”", tier2="Use 7 real double-sided counters and record after each turn.",
         watch="Missing a middle bond or a 0 bond. Response: “Did you turn over just 1 each time?”"),
 ]): p["guide"] = g
@@ -222,9 +222,9 @@ for p, g in zip(L["exit"], [
 from defs._yb01 import w4, wcount, wshape, wcmp, wtrack, beside
 L["warm4"], L["warm"] = w4([
     wcount(9),
-    wshape("square", ("tri", "circle", "square"), "the square (on the right)"),
-    wcmp("smaller", [19, 14], 14),
-    wtrack("What comes before 60?", [None, 60, 61], 59, strand="1 less", when="last week"),
+    dict(wshape("square", ("tri", "circle", "square"), "the square (on the right)"), when="earlier grade"),
+    wcmp("smaller", [8, 5], 5),
+    wtrack("What comes before 7?", [None, 7, 8], 6, strand="1 less", when="last month"),
 ])
 L["warm_domains"] = ["Counting", "Shape", "Compare", "1 less"]
 L["student_intro"] = "In this lesson we will find all the bonds to a number. We work in order, so we miss none."
@@ -241,3 +241,78 @@ _remove(L, "ido", [2])            # 1 + 4 and 4 + 1: the swap is shown in I Do 1
 _remove(L, "wedo", [3])           # the 2 bonds with 0: We Do 3 (Tiny forgot the 0 bonds) teaches the same
 _y = L["youdo"]
 L["youdo"] = [_y[2], _y[0], _y[3], _y[4], _y[6]]   # first ★ is the short one; next bond to 9, swap 2 + 7 and bonds to 7 left out
+
+# ---- 26 Nov: Visual / concrete support card on every problem, warm-up teacher wording and tools (QA qw1)
+from lessons import _gd
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+def WG(intro, steps, point, ell, tier2, watch, tools, support):
+    return _gd(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch, tools=tools, support=support)
+
+PWT = lambda w, a, b, **k: dict({"k": "partwhole", "whole": w, "parts": [a, b]}, **k)
+
+
+def LAD(n):
+    return [f"Line up {n} two-color counters, all red.", "Turn over 1 counter. Say the bond.", "Keep turning 1 at a time until all are yellow."]
+
+
+def LADV(n):
+    return [f"Draw {n} circles in a row. Draw the row again under it.", "Color 1 more yellow in each new row.", "Write the bond next to each row."]
+
+
+add_support(L, {
+    "prereq": [
+        S(["Put 6 counters in one part and 3 in the other.", "Slide them into the whole. Count on from 6: 7, 8, 9."], ["Draw 6 dots and 3 dots.", "Count on from 6: 9."], "“6 and 3 make 9.”", [PWT("?", 6, 3, answer=9)]),
+        S(["Put a counter on each dot.", "Move each one as you count: 7."], ["Draw the 7 dots: 4 and 3.", "Tick each dot."], "“4 and 3 more is 7.”", [{"k": "dotcards", "n": 7, "parts": [4, 3]}]),
+        S(["Put 5 red and 2 yellow counters on a ten frame.", "Cover the red. Count the yellow: 2."], ["Draw 5 red dots and 2 yellow dots.", "Ring the yellow: 2."], "“5 and 2 make 7.”", [{"k": "tenframe", "count": 7}, PWT(7, 5, "?", answer=2)]),
+    ],
+    "ido": [
+        S(LAD(4), LADV(4), "“Red goes down 1, yellow goes up 1. In order, so we miss none: 5 bonds.”", [{"k": "counters", "n": 4}, PWT(4, "?", "?")]),
+        S(["Line up 5 counters: 4 red, 1 yellow.", "Turn over 1 more: 3 red, 2 yellow."], ["Draw the row 4 red, 1 yellow.", "Draw it again with 1 more yellow: 3 + 2."], "“1 less red, 1 more yellow: 3 + 2 = 5.”", [{"k": "counters", "n": 5}, PWT(5, 3, 2)]),
+    ],
+    "wedo": [
+        S(["Line up 8 counters: 2 red, 6 yellow.", "Turn 1: 1 red, 7 yellow.", "Turn the last: 0 red, 8 yellow."], ["Draw the row 2 red, 6 yellow.", "Draw 2 more rows, 1 more yellow each time."], "“The list ends when all are yellow: 0 + 8.”", [{"k": "counters", "n": 8}, PWT(8, 1, 7)]),
+        S(["Line up 7 counters: 5 red, 2 yellow.", "Turn 1 over: 4 red, 3 yellow."], ["Draw the rows in order to the gap.", "After 5 + 2 draw 4 red, 3 yellow."], "“After 5 + 2 comes 4 + 3.”", [{"k": "counters", "n": 7}, PWT(7, 4, 3)]),
+        S(LAD(3), LADV(3), "“All red is 3 + 0. All yellow is 0 + 3. Tiny forgot them.”", [{"k": "counters", "n": 3}, PWT(3, 3, 0)]),
+    ],
+    "youdo": [
+        S(["Line up 7 counters, all yellow.", "Count the red: 0. Count the yellow: 7."], ["Draw 7 yellow dots.", "Write 0 for red, 7 for yellow."], "“No red means the red part is 0.”", [PWT(7, 0, 7)]),
+        S(LAD(2), LADV(2), "“2 + 0, 1 + 1, 0 + 2: 3 bonds.”", [{"k": "counters", "n": 2}]),
+        S(["Line up 9 counters: 5 red, 4 yellow.", "Turn 1 over: 4 red, 5 yellow."], ["Draw the rows in order to the gap.", "After 5 + 4 draw 4 red, 5 yellow."], "“After 5 + 4 comes 4 + 5.”", [{"k": "tenframe", "count": 9}, PWT(9, 4, 5)]),
+        S(["Line up 6 counters: 2 red, 4 yellow.", "Turn 1: 1 + 5. Turn the last: 0 + 6."], ["Draw the row 2 red, 4 yellow.", "Draw 2 more rows, 1 more yellow each time."], "“Each row has 1 more yellow. End with all yellow.”", [{"k": "counters", "n": 6}, PWT(6, 1, 5)]),
+        S(["Write each of Eva's bonds on a card.", "Put the cards in order from 5 + 0.", "Find the gap: 2 + 3."], ["Draw the counter rows 5 + 0 to 0 + 5 in order.", "Tick each one Eva has. 2 + 3 has no tick."], "“Put the list in order. Then the gap shows.”", [{"k": "counters", "n": 5}, PWT(5, 2, 3)]),
+    ],
+    "exit": [
+        S(["Line up 5 counters: 2 red, 3 yellow.", "Turn 1: 1 + 4. Turn the last: 0 + 5."], ["Draw the row 2 red, 3 yellow.", "Draw 2 more rows, 1 more yellow each time."], "“End with all yellow: 0 + 5.”", [{"k": "counters", "n": 5}, PWT(5, 1, 4)]),
+        S(LAD(4), LADV(4), "“4 + 0 and 0 + 4 are missing from Tiny's list.”", [{"k": "counters", "n": 4}, PWT(4, 4, 0)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    WG("In this box we count counters.", ["Touch each counter.", "Say one number for each.", "Write 9."], "The last number we say is how many: 9. 1 box is empty.",
+       "Frame: “There are 9 counters.”", "Put real counters on a ten frame.", "Writing 10. Response: “Count the counters, not the boxes.”", [{"k": "tenframe", "count": 9}],
+       S(["Put 9 counters on a ten frame.", "Say 5 for the full row, then 6, 7, 8, 9."], ["Draw 9 dots on a ten frame.", "Tick each one."], "“1 box is empty: 9.”", [{"k": "tenframe", "count": 9}])),
+    WG("In this box we find the square.", ["Look at the 3 shapes.", "Count the sides.", "Circle the shape with 4 sides the same."], "A square has 4 straight sides, all the same length.",
+       "Frame: “This is a square.”", "Trace each shape with a finger.", "Circling the triangle. Response: “Count the sides.”",
+       [{"k": "shapes2d", "shapes": ["triangle", "circle", "square"], "hideNames": True}],
+       S(["Hold a triangle, circle and square block.", "Count the sides of each."], ["Draw a square.", "Number its 4 sides."], "“4 sides, all the same: a square.”", [{"k": "shapes2d", "shape": "square", "show": ["sides"]}])),
+    WG("In this box we find the smaller number.", ["Build 8 cubes and 5 cubes.", "Which tower is shorter?", "Circle 5."], "5 is smaller than 8: 5 cubes make a shorter tower.",
+       "Frame: “5 is smaller than 8.”", "Build the two cube towers.", "Circling 8. Response: “Which has fewer cubes?”", [{"k": "compare", "a": 8, "b": 5}],
+       S(["Build towers of 8 and 5 cubes.", "Stand them side by side."], ["Draw 8 dots and 5 dots in rows.", "Match them. 5 runs out first."], "“5 is smaller than 8.”", [{"k": "compare", "a": 8, "b": 5}])),
+    WG("In this box we find the number before 7.", ["Find 7.", "Step back 1 box.", "Write 6."], "Before 7 is 1 less: 6.",
+       "Frame: “Before 7 is 6.”", "Hop a finger back 1 box on a track.", "Writing 8. Response: “Before means 1 step back.”", [{"k": "numbertrack", "from": 4, "to": 9, "hide": [6], "marker": 7}],
+       S(["Build a tower of 7 cubes.", "Take 1 off: 6."], ["Draw the track ___, 7, 8.", "Hop back 1 box from 7: 6."], "“1 less than 7 is 6.”", [{"k": "objects", "kind": "cube", "n": 7}])),
+]

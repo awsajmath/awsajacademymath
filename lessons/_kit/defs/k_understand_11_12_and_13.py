@@ -62,7 +62,7 @@ L = dict(
              work=choices(["A", "B", "C"]), a="A and B (C shows 12)"),
     ],
     exit=[
-        dict(wide=True, prompt="Complete the sentence.", svg=teen(12, cell=52), work=HAS(12), a="1 ten and 2 ones"),
+        dict(wide=True, prompt="How many beads?", svg=beadstring(13), work=fr("1 ten and {B} ones. There are {B}."), a="3 ones. There are 13."),
         dict(wide=True, prompt="Write the number.", svg=None, work=fr("1 ten and 3 ones is {B}."), a="13"),
     ],
 )
@@ -92,7 +92,7 @@ L["guide"] = guide(
     stuck="Hand two ten frames and 13 cubes: fill one frame first, then put the ones in the second frame.",
     indep="Check every student's first ★ problem within 2 minutes. Two ten frames and cubes on the tables. Read each question aloud.",
     skip="Protect: 1 ten and some ones, and writing 11, 12, 13. Leave the bead strings and ★★★ until the frames are secure.",
-    exits=["1 ten and 2 ones: a teen is 1 ten and ones.", "13: writes the ten digit first, not 103."],
+    exits=["1 ten and 3 ones, 13 beads: a teen is 1 ten and ones.", "13: writes the ten digit first, not 103."],
     show="Show a full ten frame and 3 loose ones. “How many? How do you know? Which digit is the ten?”",
     stems="“___ has 1 ten and ___ ones.” “I can see 1 full ten, so I do not count them all.”",
     support="Two ten frames, cubes, a bead string, a ten rod, number cards 10 to 13.",
@@ -165,9 +165,75 @@ attach(L, {
           tell="“There can be more than 1 answer.”", reveals="Sees 13 in 3 models. Skip if overloaded.", tools=[TF2(13), BU(13)]),
     ],
     "exit": [
-        N("In this problem we say 12 in tens and ones.", "12 is 1 ten and 2 ones.", ["Count tens.", "Count ones."], "Read the question aloud.",
-          "Read aloud; no prompting.", "Writing 2 tens. Note it.", reveals="A teen is 1 ten and ones."),
+        N("In this problem we count beads.", "10 red beads are 1 ten; 3 white beads are 3 ones: 13.", ["See 10 red: 1 ten.", "Count the white: 3.", "Write 3 and 13."],
+          "Read the question aloud.", "Read aloud; no prompting.", "Counting all from 1, or writing 103. Note it.", reveals="A teen is 1 ten and ones.", tools=[RK(13)]),
         N("In this problem we write 1 ten and 3 ones.", "It is 13.", ["Write 1.", "Write 3."], "Read the question aloud.",
           "Read aloud.", "Writing 103. Note it for tomorrow.", reveals="Writes the ten digit first."),
     ],
 })
+
+
+# ---- 26 Nov additions: visual / concrete support card on every problem, warm-up teacher wording and tools
+def _teen(n, how="frames", task="say"):
+    k = n - 10
+    con = ["Fill 1 ten frame with 10 cubes: that is 1 ten.", f"Put {k} cube{'s' if k > 1 else ''} in a second frame: {k} one{'s' if k > 1 else ''}.",
+           f"Say “10” and count on: {', '.join(str(i) for i in range(11, n + 1))}."]
+    if how == "beads":
+        con = ["Use a 20-bead string: 10 red, then white.", f"Slide 10 red and {k} white.", f"Say “10”, then count on the white: {n}."]
+    if how == "rod":
+        con = ["Snap 10 cubes into a rod: 1 ten.", f"Put {k} loose cube{'s' if k > 1 else ''} next to it.", f"1 ten and {k} ones is {n}."]
+    vis = ["Draw a long box for the ten. Write 10 in it.", f"Draw {k} small dot{'s' if k > 1 else ''} for the ones.", f"Write {n}: 1 for the ten, then {k}."]
+    if task == "draw":
+        vis = ["The first frame is full: 10.", f"Draw {k} dot{'s' if k > 1 else ''} in the second frame.", f"12 has 1 ten and {k} ones."]
+    return dict(concrete=con, visual=vis, say=f"“{n} has 1 ten and {k} one{'s' if k > 1 else ''}. The 1 is the ten.”",
+                ideas=f"Lay number card 10, then put card {k} over the 0: it makes {n}.",
+                tools=[TF2(n), BU(n), RK(n) if how == "beads" else {"k": "numcards", "from": 10, "to": 13}])
+
+
+_SUP = {
+    "prereq": [dict(concrete=["Fill a ten frame with 10 cubes.", "Every box is full.", "A full frame is 10."], visual=["Cross each counter as you count: 10."],
+                    say="“The frame is full. It is 10.”", tools=[{"k": "tenframe", "count": 10}]),
+               dict(concrete=["Build a tower of 9 cubes.", "Touch and count each cube.", "The last number: 9."], visual=["Touch each cube in the picture: 9."],
+                    say="“1 number for each cube: 9.”", tools=[{"k": "unitmeasure", "mode": "height", "items": [{"name": "tower", "len": 9}], "unit": "cubes", "units": True}]),
+               dict(concrete=["Show 10 fingers.", "Hold up the number card 10.", "Trace the 1, then the 0."], visual=["Write 1, then 0 next to it: 10."],
+                    say="“Ten: a 1 and a 0.”", tools=[{"k": "fingers", "n": 10}, {"k": "numcards", "from": 1, "to": 10}])],
+    "ido": [_teen(11), _teen(12)],
+    "wedo": [_teen(13), _teen(12, "beads"),
+             dict(_teen(12), visual=["Say “twelve”: 1 ten and 2 ones.", "Write 1, then 2: 12.", "21 is 2 tens; 102 is too big."]),
+             dict(_teen(13), say="“1 ten and 3 ones is 13, not 103. Tiny is wrong.”")],
+    "youdo": [_teen(11), _teen(12), _teen(13, "rod"),
+              dict(_teen(13), visual=["Say “thirteen”: 1 ten and 3 ones.", "Write 1, then 3: 13.", "31 is 3 tens; 103 is too big."]),
+              _teen(12, task="draw"), _teen(11, "beads"),
+              dict(_teen(13), concrete=["Build 12: a full frame and 2 cubes.", "Add 1 more cube.", "Count: 13."], say="“1 more than 12 is 13.”"),
+              dict(_teen(13), visual=["A: a full frame and 3: 13.", "B: a rod and 3 cubes: 13.", "C: 10 and 2 make 12, not 13."],
+                   say="“A and B show 1 ten and 3 ones. C shows 12.”")],
+    "exit": [_teen(13, "beads"), _teen(13)],
+}
+for _sec, _lst in _SUP.items():
+    assert len(_lst) == len(L[_sec]), (_sec, len(_lst), len(L[_sec]))
+    for _p, _s in zip(L[_sec], _lst):
+        _p["guide"] = _p["guide"] + gd(support=_s)
+
+L["warm4_guides"] = [
+    gd(intro="In this box we take 2 away from 5.", steps=["Count the tower: 5.", "Take 2 away.", "Count what is left: 3."], point="Subtract means take away: 5 take away 2 leaves 3.",
+       ell="Frame: “5 take away 2 is 3.”", tier2="Build 5 cubes; snap 2 off.", watch="Writing 7. Response: “Take away: more or fewer?”",
+       tools=[{"k": "numberline", "from": 0, "to": 5, "labels": "all", "jumps": [[5, 4, ""], [4, 3, ""]]}],
+       support=dict(concrete=["Build a tower of 5 cubes.", "Snap 2 off.", "Count what is left: 3."], visual=["Draw 5 dots. Cross out 2.", "Count the dots left: 3."],
+                    say="“5 take away 2 is 3.”", tools=[{"k": "tenframe", "count": 5}, {"k": "fingers", "n": 5}])),
+    gd(intro="In this box we count on to 18.", steps=["Read 15, 16, 17.", "Say the next number.", "Write 18."], point="Each number is 1 more: after 17 comes 18.",
+       ell="Frame: “After 17 comes 18.”", tier2="Point along a number track.", watch="Writing 71 or 81. Response: “Say it: eighteen. 1 first.”",
+       tools=[{"k": "numbertrack", "from": 15, "to": 18, "hide": [18]}],
+       support=dict(concrete=["Build 17: a full frame and 7.", "Add 1 more: 18."], visual=["Point to 15, 16, 17 on a track.", "The next box: 18."],
+                    say="“15, 16, 17, 18.”", tools=[{"k": "numbertrack", "from": 15, "to": 18, "hide": [18]}])),
+    gd(intro="In this box we find the missing part.", steps=["The whole is 7.", "One part is 5.", "Count on from 5 to 7: 2."], point="The 2 parts make the whole: 5 and 2 make 7.",
+       ell="Frame: “5 and 2 make 7.”", tier2="7 cubes: move 5 away, count the rest.", watch="Writing 12. Response: “A part is smaller than the whole.”",
+       tools=[{"k": "partwhole", "whole": 7, "parts": [5, "?"]}],
+       support=dict(concrete=["Make a tower of 7 cubes.", "Break off 5.", "Count the other part: 2."], visual=["Draw 7 dots. Ring 5.", "Count the dots not ringed: 2."],
+                    say="“The whole is 7. 5 is one part. 2 is the other part.”", tools=[{"k": "partwhole", "whole": 7, "parts": [5, "?"]}])),
+    gd(intro="In this box we find the difference between 6 and 4.", steps=["Count each tower: 6 and 4.", "Match the cubes across.", "Count the extra: 2."],
+       point="The difference is how many more: the extra cubes.", ell="Frame: “6 is 2 more than 4.”", tier2="Build both towers with cubes.",
+       watch="Writing 10. Response: “Count only the extra cubes.”", tools=[{"k": "barmodel", "mode": "compare", "bars": [{"label": "6", "value": 6}, {"label": "4", "value": 4}], "diff": "?", "answer": 2}],
+       support=dict(concrete=["Build towers of 6 and 4 cubes.", "Stand them side by side.", "Count the cubes above the short tower: 2."],
+                    visual=["Draw 6 dots and 4 dots in 2 rows.", "Match them. 2 dots have no partner."], say="“6 is 2 more than 4. The difference is 2.”",
+                    tools=[{"k": "barmodel", "mode": "compare", "bars": [{"label": "6", "value": 6}, {"label": "4", "value": 4}], "diff": "?", "answer": 2}])),
+]

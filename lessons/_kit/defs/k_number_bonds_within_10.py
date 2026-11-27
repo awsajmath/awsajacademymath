@@ -106,7 +106,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> one whole has many bonds. 0 can be a part (0 + 8 = 8). The swap counts (1 + 3 and 3 + 1).</div>
 <h4>Key model</h4><p>Part-whole model with double-sided counters, ten frame and cube towers.</p>
 <h4>Avoid</h4><p>Rushing to recall drills. Changing the whole. Keep it about splitting a whole.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), length (last term), count backwards (last month), number line to 100 (last week).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), length (earlier grade), count back (last month), compare (last month).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count a set: 4 cubes.</li><li>Read a part-whole model: 5 + 3 = 8.</li><li>Add 3 + 7 = 10.</li></ul>
 <div class="dnm"><b>Gate:</b> if the part-whole model is not secure, stay there. Run the TA pre-teach: 7 counters, all one color, turn some over, “3 plus 4 is equal to 7”, then “How else could we make 7?”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>part</b> = some of it</li><li><b>whole</b> = all of it</li><li><b>number bond</b> = 2 parts that make the whole</li></ul>
@@ -128,7 +128,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
     ell="Point to each picture as you read. Frames: “There are ___.” “This line is longer.”",
-    tier2="Touch each ball once; lay a pencil along each line; count backwards on a number track; count in 10s along the line.")
+    tier2="Touch each ball once; lay a pencil along each line; count backwards on a number track; build 4 and 7 with cubes.")
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we count the cubes.", steps=['Touch each cube once.', 'Say the numbers: 1, 2, 3, 4.', 'Write 4.'], tools=[{"k": "counters", "n": 4}],
         point="Count a set once; the last number is how many.", say="“Touch and count. How many cubes?”", watch="Counting a cube twice. Response: “Touch each cube once as you count.”",
@@ -173,35 +173,35 @@ for p, g in zip(L["wedo"], [
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we see 2 parts in the dots: 4 and 3.", tools=[{"k": "dotcards", "n": 7, "parts": [4, 3]}, {"k": "partwhole", "whole": 7, "parts": [4, 3]}],
-        point="See 2 parts in a dot picture.", tier2="Put a counter on each dot.", steps="1. Count the dots in the first box: 4. 2. Count the dots in the second box: 3. 3. Count them all: 7. 4. Write 4 + 3 = 7.",
+        point="See 2 parts in a dot picture.", tier2="Put a counter on each dot.", steps=["Count the dots in the first box: 4.", "Count the dots in the second box: 3.", "Count them all: 7.", "Write 4 + 3 = 7."],
         tell="“Count each box. Then count all the dots for the whole.”", ell="Trace each box with a finger. Frame: “4 is a part. 3 is a part. The whole is 7.”",
         watch="Writing 4 + 3 = 4 or 3. Response: “The whole is all the dots. Count them all.”"),
     _gd(intro="In this problem we read a cube tower: 4 red, 2 yellow.", tools=[{"k": "partwhole", "whole": 6, "parts": [4, 2]}, {"k": "counters", "n": 6}],
-        point="Read a bond from a cube tower.", watch="Counting the yellow as part of the red. Response: “Count the red only. Stop at the first yellow.”", steps="1. Count the red cubes: 4. 2. Count the yellow cubes: 2. 3. Count the whole tower: 6. 4. Write 4 + 2 = 6.",
+        point="Read a bond from a cube tower.", watch="Counting the yellow as part of the red. Response: “Count the red only. Stop at the first yellow.”", steps=["Count the red cubes: 4.", "Count the yellow cubes: 2.", "Count the whole tower: 6.", "Write 4 + 2 = 6."],
         tell="“Stop counting red where the color changes.”", ell="Point to red, then yellow. Frame: “4 and 2 are a number bond to 6.”", tier2="Build the same tower with real cubes and snap it at the color change."),
     _gd(intro="In this problem we find a bond to 9 in a ten frame.", tools=[{"k": "tenframe", "count": 9}, {"k": "partwhole", "whole": 9, "parts": [6, 3]}],
-        point="Read a bond to 9 from a ten frame.", watch="Writing 10 as the whole. Response: “Count the counters, not the squares. Is it 10?”", steps="1. Count the red: 6. 2. Count the yellow: 3. 3. One square is empty, so the whole is 9. 4. Write 6 + 3 = 9.",
+        point="Read a bond to 9 from a ten frame.", watch="Writing 10 as the whole. Response: “Count the counters, not the squares. Is it 10?”", steps=["Count the red: 6.", "Count the yellow: 3.", "One square is empty, so the whole is 9.", "Write 6 + 3 = 9."],
         tell="“Look for the empty square. The whole is not 10.”", ell="Point to the empty square: “empty.” Frame: “6 and 3 are a number bond to 9.”", tier2="Touch-count every counter, not the squares."),
     _gd(intro="In this problem we find 2 ways to make 6.", tools=[{"k": "counters", "n": 6}, {"k": "partwhole", "whole": 6, "parts": ["?", "?"]}],
         point="★★ Find 2 ways to make 6.", tier2="Use 6 double-sided counters: turn some over.", watch="Changing the whole. Response: “The whole stays the same. Only the parts change.”",
-        steps="1. Color some counters red. 2. Color the rest yellow. 3. Write the bond. 4. Do it a different way.", tell="“There are always 6 counters. Only the colors change.”",
+        steps=["Color some counters red.", "Color the rest yellow.", "Write the bond.", "Do it a different way."], tell="“There are always 6 counters. Only the colors change.”",
         ell="Frame: “___ and ___ are a number bond to 6.” Partners share their 2 ways."),
     _gd(intro="In this problem we find the bonds to 6.", tools=[{"k": "counters", "n": 6}, {"k": "tenframe", "count": 6}],
         point="★★ Circle the bonds to 6.", watch="Missing 0 + 6. Response: “0 is a part. 0 and 6: is the whole 6?”", ell="Read each sentence aloud first.",
-        steps="1. Read a sentence. 2. Work out the whole. 3. Is it 6? Circle it. 4. Do the next one.", tell="“Check every one. 0 can be a part.”",
+        steps=["Read a sentence.", "Work out the whole.", "Is it 6? Circle it.", "Do the next one."], tell="“Check every one. 0 can be a part.”",
         tier2="Build each sentence with 6 counters on a ten frame; circle the ones that use all 6 exactly."),
     _gd(intro="In this problem we find the bonds to 9.", tools=[{"k": "tenframe", "count": 9}, {"k": "counters", "n": 9}],
         point="★★ Color the bonds to 9.", tier2="Build each with counters on a ten frame.", reveals="Checks each against the whole 9.",
-        steps="1. Read a sentence. 2. Count on to find the whole. 3. Is it 9? Color it. 4. Check all 6.", tell="“Some make 10 or 8. Only color the ones that make 9.”",
+        steps=["Read a sentence.", "Count on to find the whole.", "Is it 9? Color it.", "Check all 6."], tell="“Some make 10 or 8. Only color the ones that make 9.”",
         ell="Read each sentence aloud with students. Frame: “2 and 7 make 9. Yes.”", watch="Coloring 8 + 2 (makes 10). Response: “Count on from 8: 9, 10. Is it 9?”"),
     _gd(intro="In this problem the whole is 7 and one part is 7.", tools=[{"k": "partwhole", "whole": 7, "parts": [7, "?"], "answer": 0}, {"k": "counters", "n": 7}],
         point="★★★ 0 can be a part.", student="“7 and 0 are a number bond to 7.”", reveals="Knows 0 is a part. Skip if overloaded.",
-        steps="1. The whole is 7. 2. One part is already 7. 3. Nothing is left, so the other part is 0. 4. Write 7 + 0 = 7.", tell="“If one part is all of it, the other part is 0.”",
+        steps=["The whole is 7.", "One part is already 7.", "Nothing is left, so the other part is 0.", "Write 7 + 0 = 7."], tell="“If one part is all of it, the other part is 0.”",
         ell="Show an empty hand: “zero, nothing left.”", tier2="Give 7 cubes: all go in one part. How many in the other?",
         watch="Writing 7 or 14. Response: “The part is already 7, all of it. How many are left?”"),
     _gd(intro="In this problem we make our own bond to 8.", tools=[{"k": "tenframe", "count": 8}, {"k": "partwhole", "whole": 8, "parts": ["?", "?"]}],
         point="★★★ Make your own bond.", tier2="Use 2 colors of counters, then color.", reveals="Can partition 8. Skip if overloaded.",
-        steps="1. Color 8 squares only. 2. Use 2 colors. 3. Count each color. 4. Write ___ + ___ = 8.", tell="“Color 8 squares, not the whole frame.”",
+        steps=["Color 8 squares only.", "Use 2 colors.", "Count each color.", "Write ___ + ___ = 8."], tell="“Color 8 squares, not the whole frame.”",
         ell="Frame: “___ and ___ are a number bond to 8.” Partners compare.", watch="Filling all 10 squares. Response: “The whole is 8. Count your colored squares.”"),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -216,15 +216,15 @@ for p, g in zip(L["exit"], [
 ]): p["guide"] = g
 
 # ---------- yb01 (24 Nov): spaced 4-box warm-up, student line, pictures beside the sentences
-from defs._yb01 import w4, wtrack, wtens, wpics, warrow, big, vis, beside
+from defs._yb01 import w4, wtrack, wtens, wpics, warrow, big, vis, beside, wcmp
 from defs._k_w11 import tower as _tw
 L["warm4"], L["warm"] = w4([
     wpics("ball", 8, "balls"),
-    dict(q=f'Circle the <b>longer</b> line.{vis(wlines(130, 220))}', a="the bottom line", slide="Circle the longer line.", strand="Length", when="last term"),
-    wtrack("Count backwards.", [18, 17, 16, None], 15),
-    warrow(50),
+    dict(q=f'Circle the <b>longer</b> line.{vis(wlines(130, 220))}', a="the bottom line", slide="Circle the longer line.", strand="Length", when="earlier grade"),
+    wtrack("Count backwards.", [8, 7, 6, None], 5, strand="Count back", when="last month"),
+    dict(wcmp("greater", [4, 7], 7), when="last month"),
 ])
-L["warm_domains"] = ["Counting", "Length", "Count backwards", "Number line"]
+L["warm_domains"] = ["Counting", "Length", "Count back", "Compare"]
 L["student_intro"] = "In this lesson we will split a whole into 2 parts in different ways. The 2 parts are a number bond."
 # yb01: beside(L) left out: it drops the picture from the I Do / We Do / You Do slides
 
@@ -237,3 +237,81 @@ _pics_only(L)
 # K cap: 2 I Do, 4 We Do, 6 You Do keep the sheet at 4 pages and Extra Practice at 2 pages
 _remove(L, "ido", [0])            # dots 2 + 3: the same model as We Do 1 (dots 4 + 5) and You Do 1 (dots 4 + 3)
 _remove(L, "youdo", [2, 7])       # bond to 9 on a ten frame (as We Do 2) and color a bond to 8
+
+# ---- 26 Nov: Visual / concrete support card on every problem, warm-up teacher wording and tools (QA qw1)
+from lessons import _gd
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+def WG(intro, steps, point, ell, tier2, watch, tools, support):
+    return _gd(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch, tools=tools, support=support)
+
+PWT = lambda w, a, b, **k: dict({"k": "partwhole", "whole": w, "parts": [a, b]}, **k)
+
+
+def BC(a, b):
+    return [f"Build a tower: {a} red cubes and {b} yellow cubes.", "Snap it at the color change: part, part.", f"Join it again: the whole is {a + b}."]
+
+
+def BV(a, b):
+    return ["Draw a part-whole model.", f"Draw {a} dots in one part and {b} dots in the other.", f"Count all the dots for the whole: {a + b}."]
+
+
+add_support(L, {
+    "prereq": [
+        S(["Build a tower of 4 cubes.", "Move each cube aside as you count: 4."], ["Draw 4 squares.", "Tick each one."], "“The last number tells how many: 4.”", [{"k": "objects", "kind": "cube", "n": 4}]),
+        S(["Put 5 counters in one part circle and 3 in the other.", "Slide them all into the whole. Count: 8."], BV(5, 3), "“The parts go together to make the whole: 8.”", [PWT("?", 5, 3, answer=8)]),
+        S(["Put 3 red and 7 yellow counters on a ten frame.", "Count on from 7: 8, 9, 10."], ["Draw a ten frame: 3 red, 7 yellow.", "Every square is full: 10."], "“3 and 7 fill the frame: 10.”", [{"k": "tenframe", "count": 10}]),
+    ],
+    "ido": [
+        S(BC(3, 1), BV(3, 1), "“3 and 1 are a number bond to 4: the 2 parts make the whole.”", [PWT(4, 3, 1)]),
+        S(["Hold 8 cubes in one hand and none in the other.", "Part 8, part 0. Whole 8."], ["Draw 8 dots in one part.", "Draw an empty part. Write 0."], "“Nothing is added, so the whole is still 8.”", [{"k": "tenframe", "count": 8}, PWT(8, 8, 0)]),
+    ],
+    "wedo": [
+        S(["Put a counter on each dot: 4 and 5.", "Push all the counters together. Count: 9."], BV(4, 5), "“4 is a part. 5 is a part. The whole is 9.”", [{"k": "dotcards", "n": 9, "parts": [4, 5]}, PWT(9, 4, 5)]),
+        S(["Put 8 red and 1 yellow counter on a ten frame.", "Count the counters, not the squares: 9."], ["Draw the ten frame.", "Cross the empty square. Count the dots: 9."], "“8 and 1 are a number bond to 9. The whole is 9, not 10.”", [{"k": "tenframe", "count": 9}, PWT(9, 8, 1)]),
+        S(["Take 4 two-color counters.", "Turn some over. Say the parts.", "Turn them again: a new bond. Still 4."], ["Draw 4 circles.", "Color some red and some yellow.", "Draw 4 more and color them a new way."], "“The counters move between the parts. The whole stays 4.”", [{"k": "counters", "n": 4}, PWT(4, "?", "?")]),
+        S(["Build each sentence with 2 colors of cubes.", "Count each tower. Keep the towers of 5."], ["Draw dots for each sentence.", "Ring the ones with 5 dots."], "“A bond to 5 must make 5 altogether.”", [{"k": "counters", "n": 5}, PWT(5, "?", "?")]),
+    ],
+    "youdo": [
+        S(["Put a counter on each dot: 4 and 3.", "Push them together. Count: 7."], BV(4, 3), "“4 and 3 are a number bond to 7.”", [{"k": "dotcards", "n": 7, "parts": [4, 3]}, PWT(7, 4, 3)]),
+        S(BC(4, 2), BV(4, 2), "“Stop counting red where the color changes: 4 and 2.”", [PWT(6, 4, 2)]),
+        S(["Take 6 two-color counters.", "Turn some over. Say the parts.", "Turn them again: a new bond. Still 6."], ["Draw 6 circles.", "Color some red, some yellow.", "Draw 6 more and color them a new way."], "“There are always 6. Only the colors change.”", [{"k": "counters", "n": 6}, PWT(6, "?", "?")]),
+        S(["Build each sentence with 2 colors of cubes.", "Keep the towers that have 6 cubes."], ["Draw dots for each sentence.", "Ring the ones with 6 dots. 0 + 6 counts."], "“A bond to 6 makes 6. 0 can be a part.”", [{"k": "tenframe", "count": 6}, PWT(6, "?", "?")]),
+        S(["Build each sentence on a ten frame with 2 colors.", "Keep the ones that make 9."], ["Draw dots for each sentence.", "Color the boxes with 9 dots."], "“8 + 2 makes 10, not 9. Only color the 9s.”", [{"k": "tenframe", "count": 9}, PWT(9, "?", "?")]),
+        S(["Put 7 cubes in one part circle.", "How many are left for the other part? None: 0."], ["Draw 7 dots in one part.", "Draw an empty part. Write 0."], "“If one part is all of it, the other part is 0.”", [PWT(7, 7, "?", answer=0), {"k": "counters", "n": 7}]),
+    ],
+    "exit": [
+        S(["Put 8 counters in the whole.", "Move 6 to one part.", "Move the rest to the other part: 2."], ["Draw 8 dots.", "Ring 6 dots. Count the rest: 2."], "“6 and 2 make 8.”", [PWT(8, 6, "?", answer=2)]),
+        S(["Put 5 red and 1 yellow counter in a line.", "Count all: 6."], ["Draw 5 dots and 1 dot.", "Count all: 6, not 5."], "“5 + 1 is a bond to 6, not 5.”", [{"k": "counters", "n": 6}, PWT(6, 5, 1)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    WG("In this box we count balls.", ["Touch each ball.", "Say one number for each.", "Write 8."], "The last number we say is how many: 8.",
+       "Frame: “There are 8 balls.”", "Put a counter on each ball.", "Counting a ball twice. Response: “Touch each one once.”", [{"k": "objects", "kind": "ball", "n": 8}],
+       S(["Put 8 counters on a ten frame.", "Say 5 for the full row, then 6, 7, 8."], ["Draw 8 dots.", "Tick each dot."], "“5 and 3 more is 8.”", [{"k": "tenframe", "count": 8}])),
+    WG("In this box we find the longer line.", ["Line up the ends.", "Look at the other ends.", "Circle the line that goes further."], "Same start, so the line that goes further is longer.",
+       "Frame: “This line is longer.”", "Lay 2 pencils along the lines.", "Circling the shorter line. Response: “Which goes further?”",
+       [{"k": "unitmeasure", "mode": "length", "items": [{"name": "A", "len": 4}, {"name": "B", "len": 7}]}],
+       S(["Lay a short and a long ribbon from one edge.", "Run a finger to each end."], ["Draw the 2 lines from one start mark.", "Ring the line that goes further."], "“Same start. The longer one goes further.”",
+         [{"k": "unitmeasure", "mode": "length", "items": [{"name": "A", "len": 4}, {"name": "B", "len": 7}], "units": True}])),
+    WG("In this box we count back.", ["Say 8, 7, 6.", "Say the next number: 5.", "Write 5."], "Counting back is 1 less each time: 6, then 5.",
+       "Frame: “8, 7, 6, 5.”", "Point along a number track, going back.", "Writing 7. Response: “Back means smaller.”", [{"k": "numbertrack", "from": 8, "to": 4, "hide": [5]}],
+       S(["Build a tower of 8 cubes.", "Take 1 off at a time: 7, 6, 5."], ["Draw the track 8, 7, 6, ___.", "Hop back 1 box: 5."], "“1 less each time.”", [{"k": "objects", "kind": "cube", "n": 8}])),
+    WG("In this box we find the greater number.", ["Build 4 cubes and 7 cubes.", "Which tower is taller?", "Circle 7."], "7 is greater than 4: 7 cubes make a taller tower.",
+       "Frame: “7 is greater than 4.”", "Build the two cube towers.", "Circling 4. Response: “Which has more cubes?”", [{"k": "compare", "a": 4, "b": 7}],
+       S(["Build towers of 4 and 7 cubes.", "Stand them side by side."], ["Draw 4 dots and 7 dots in rows.", "Match them. 7 has more."], "“7 is greater than 4.”", [{"k": "compare", "a": 4, "b": 7}])),
+]

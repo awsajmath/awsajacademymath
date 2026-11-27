@@ -97,8 +97,8 @@ L = dict(
              a="10, 11 · 14, 15, 16"),
         dict(stars=2, prompt="Write the number at the arrow.", svg=nl(10, 20, 10, labels=[10, 20], arrows=[(14, None)], W=W, fs=28),
              a="14"),
-        dict(stars=3, prompt="Write the start and the end.", svg=nl(9, 19, 10, labels=[12, 13], boxes=(9, 19), W=W, fs=28),
-             a="The start is 9. The end is 19."),
+        dict(stars=3, prompt="Write the start and the end.", svg=nl(7, 17, 10, labels=[11, 12], boxes=(7, 17), W=W, fs=28),
+             a="The start is 7. The end is 17."),
         dict(stars=3, prompt="Count back from 20. Complete the number line.", svg=nl(16, 20, 4, labels=[20], boxes=(16, 17, 18, 19), W=W, fs=28),
              a="19, 18, 17, 16"),
     ],
@@ -198,9 +198,9 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★ Read a mark at the arrow by counting on.", steps=["Start at 10.", "Touch each mark: 11, 12, 13.", "Stop at the arrow: 14."],
         tell="“Touch every mark from 10.”", ell="Frame: “The arrow is at ___.”", tier2="Count the marks with a counter.",
         watch="Writing 15 or 13. Response: “Count again from 10. Touch each mark.”"),
-    _gd(point="★★★ Find the start and the end from 2 numbers.", steps=["Read 12, 13.", "Count back to the start: 11, 10, 9.", "Count on to the end: 14 ... 19."],
-        tell="“Do not guess 10 and 20. Count the marks.”", ell="Frame: “The start is 9. The end is 19.”", tier2="Write each number lightly on every mark first.",
-        watch="Writing 10 and 20. Response: “Count back from 12. Where do you stop?”", reveals="Reads the marks, not a guess. Skip if overloaded."),
+    _gd(point="★★★ Find the start and the end from 2 numbers.", steps=["Read 11, 12.", "Count back to the start: 10, 9, 8, 7.", "Count on to the end: 13 ... 17."],
+        tell="“Do not guess 10 and 20. Count the marks.”", ell="Frame: “The start is 7. The end is 17.”", tier2="Write each number lightly on every mark first.",
+        watch="Writing 10 and 20. Response: “Count back from 11. Where do you stop?”", reveals="Reads the marks, not a guess. Skip if overloaded."),
     _gd(point="★★★ Count back from the end, 20.", steps=["Read 20.", "Count back: 19, 18, 17, 16."],
         tell="“Each mark is 1 less.”", ell="Chant 20 back to 16 together.", tier2="Use fingers to count back.",
         watch="Writing 21. Response: “Back means smaller.”", reveals="Counts back in 1s. Skip if overloaded."),
@@ -227,7 +227,7 @@ add_tools(L, "prereq", [[{"k": "numbertrack", "from": 14, "to": 16, "hide": [16]
 add_tools(L, "ido", [[NL(10, 20, [16, 17, 18, 19, 20])], [NL(10, 20, [10, 11, 12, 13])], [NL(8, 16, [8, 9, 10, 14, 15, 16])]])
 add_tools(L, "wedo", [[NL(10, 20, [13, 17])], [NL(10, 20, marks=[13])], [NL(5, 12, [6, 10, 11, 12])], [NL(9, 19, [9, 10, 11, 14, 15, 16, 17, 18, 19])]])
 add_tools(L, "youdo", [[NL(0, 10, [3, 6, 9])], [NL(10, 20, [12, 15, 18])], [NL(10, 20, [17, 18, 19, 20])], [NL(13, 18, [13, 14, 15, 16])],
-                       [NL(10, 16, [10, 11, 14, 15, 16])], [NL(10, 20, [14])], [NL(9, 19, [9, 19])], [NL(16, 20, [16, 17, 18, 19])]])
+                       [NL(10, 16, [10, 11, 14, 15, 16])], [NL(10, 20, [14])], [NL(7, 17, [7, 17])], [NL(16, 20, [16, 17, 18, 19])]])
 add_tools(L, "exit", [[NL(8, 13, [9, 10, 12])], [NL(17, 20, [18, 19])]])
 
 # Spaced warm-up: 4 large boxes in a 2x2 grid, boxes 1-2 easier, 3-4 harder (Tim, 24 Nov, Q1, Q2, Q11).
@@ -238,3 +238,74 @@ L["warm4"] = [
     dict(q=f'30, 40, 50, ... Circle the next ten.{choices([51, 60])}', a="60", slide="Count in 10s: 30, 40, 50, ___", strand="Count in 10s", when="last month", calc=False),
 ]
 L["student_intro"] = "In this lesson we will label a number line to 20. Each mark is one number."
+
+# ---------- Visual / concrete support cards + warm-up wording and tools (QA qw1, 26 Nov additions) ----------
+# The notes are plain _gd strings, so each card (_gd(support=...) alone) is added at the end of its note.
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def LINE(a, b, miss, how="on"):
+    """support card: label the missing marks of an a..b line."""
+    miss = list(miss)
+    seen = [v for v in range(a, b + 1) if v not in miss]
+    return S([f"Lay number cards {a} to {b} on a floor line, face down where the boxes are ({', '.join(map(str, miss))}).",
+              f"Stand on {seen[0]}. Step mark by mark and say each number.", "Turn each card over to check."],
+             [f"Touch each mark from {seen[0]}, one number a mark.", f"Count {'on' if how == 'on' else 'back' if how == 'back' else 'on and back'} and write on the mark: {', '.join(map(str, miss))}."],
+             "“Each mark is one number. Finger on the mark, then write.”",
+             [NL(a, b, miss), {"k": "numbertrack", "from": a, "to": b, "hide": miss}, {"k": "rekenrek", "beads": 20, "show": seen[0]}])
+
+
+_cards = {
+    "prereq": [S(["Walk a floor number track: 14, 15.", "One more step: 16."], ["Point to 14, 15 on a track. The next box is 16."], "“After 15 comes 16.”",
+                 [{"k": "numbertrack", "from": 10, "to": 20, "marker": 15}]),
+               S(["Make 13 on a bead string.", "Slide 1 bead back: 12."], ["Find 13 on a number track. Step 1 back: 12."], "“1 less than 13 is 12.”",
+                 [{"k": "rekenrek", "beads": 20, "show": 13}, {"k": "numbertrack", "from": 10, "to": 20, "marker": 13}]),
+               S(["Fill 1 ten frame (10) and put 7 on the next.", "Say “ten and 7: seven-TEEN”."], ["Write 1 for the ten, then 7 for the ones: 17."], "“Seventeen is 1 ten and 7 ones: 17.”",
+                 [{"k": "tenframe", "count": 10, "count2": 7, "frames": 2}, {"k": "bundles", "tens": 1, "ones": 7}])],
+    "ido": [LINE(10, 20, (16, 17, 18, 19, 20)), LINE(10, 20, (10, 11, 12, 13), "back"), LINE(8, 16, (8, 9, 10, 14, 15, 16), "both")],
+    "wedo": [LINE(10, 20, (13, 17)),
+             S(["Stand on 13 on a floor number line.", "Walk forwards: every number you step on is after 13.", "Hold up the cards 9, 12, 16: only 16 is ahead of you."],
+               ["Put a finger on 13.", "Color the line to the right of 13.", "Circle the card that is in the colored part: 16."], "“After 13 means to the right: 14 to 20.”",
+               [NL(10, 20, marks=[13]), {"k": "numbertrack", "from": 10, "to": 20, "marker": 13}]),
+             LINE(5, 12, (6, 10, 11, 12)),
+             S(["Lay cards 12 and 13 on a floor line.", "Step back from 12: 11, 10, 9. That is the start.", "Tiny said 10: No."],
+               ["Write 11, 10, 9 on the marks before 12.", "The first mark is 9, not 10."], "“Count the marks. Do not guess the start.”",
+               [NL(9, 19, [9, 10, 11]), {"k": "numbertrack", "from": 9, "to": 19, "hide": [9, 10, 11]}])],
+    "youdo": [LINE(0, 10, (3, 6, 9)), LINE(10, 20, (12, 15, 18)), LINE(10, 20, (17, 18, 19, 20)), LINE(13, 18, (13, 14, 15, 16), "back"),
+              LINE(10, 16, (10, 11, 14, 15, 16), "both"),
+              S(["Put a counter on 10 on a floor line.", "Hop it mark by mark to the arrow: 11, 12, 13, 14."], ["Write the numbers under the marks from 10 to the arrow.", "The arrow is on 14."],
+                "“Touch every mark from 10.”", [NL(10, 20, [14]), {"k": "rekenrek", "beads": 20, "show": 14}]),
+              LINE(7, 17, (7, 17), "both"), LINE(16, 20, (16, 17, 18, 19), "back")],
+    "exit": [LINE(8, 13, (9, 10, 12)), LINE(17, 20, (18, 19), "back")],
+}
+for _sec, _lst in _cards.items():
+    assert len(_lst) == len(L[_sec]), (_sec, len(_lst), len(L[_sec]))
+    for _p, _c in zip(L[_sec], _lst):
+        _p["guide"] = _p["guide"] + _gd(support=_c)
+
+L["warm4_guides"] = [
+    _gd(intro="How many stars?", steps=["Touch each star once.", "Count the top row: 4.", "Count on: 5, 6, 7, 8.", "Write 8."], point="The last number we say tells how many.",
+        ell="Frame: “There are 8 stars.”", tier2="Put a counter on each star.", watch="Counting a star twice. Response: “Touch each one once.”",
+        tools=[{"k": "objects", "kind": "star", "n": 8}],
+        support=S(["Put 8 counters in 2 rows of 4.", "Move each one as you count."], ["Cross off each star as you count it."], "“Touch, then say the number.”",
+                  [{"k": "tenframe", "count": 8}])),
+    _gd(intro="Find the circle.", steps=["Look at each shape.", "A circle is round with no corners.", "Circle it."],
+        point="A circle is round. It has no straight sides and no corners.", ell="Frame: “This is a circle. It is round.”",
+        tier2="Hold a real round plate.", watch="Circling the square. Response: “Does it have corners?”",
+        tools=[{"k": "shapes2d", "shapes": ["square", "circle", "triangle"]}],
+        support=S(["Feel a round plate, a square block and a triangle.", "Find the one with no corners."], ["Put a dot on every corner. The circle has none."],
+                  "“Round, no corners: a circle.”", [{"k": "shapes2d", "shape": "circle"}])),
+    _gd(intro="5 and 2 more.", steps=["Show 5 fingers.", "Put up 2 more.", "Count all: 7.", "Circle 7."], point="Adding puts the parts together: 5 and 2 make 7.",
+        ell="Frame: “5 and 2 make 7.”", tier2="Use 5 red and 2 yellow counters.", watch="Circling 3 (takes away). Response: “More means we add.”",
+        tools=[{"k": "tenframe", "count": 7}, {"k": "fingers", "n": 7}],
+        support=S(["Put 5 red and 2 yellow counters on a ten frame.", "Count them all: 7."], ["Draw 5 dots and 2 dots.", "Count all the dots: 7."],
+                  "“5 and 2 more is 7.”", [{"k": "tenframe", "count": 7}])),
+    _gd(intro="Count in 10s: 30, 40, 50.", steps=["Say 30, 40, 50.", "Say the next ten: 60.", "Circle 60."], point="Counting in 10s adds a whole ten each time.",
+        ell="Choral count with a clap on each ten.", tier2="Lay down bundles of 10 straws.", watch="Circling 51. Response: “Jump a whole ten.”",
+        tools=[{"k": "hundred", "multiples": 10, "window": [21, 70]}],
+        support=S(["Lay down bundles of 10 straws: 30, 40, 50.", "Add 1 more bundle: 60."], ["Point down the 10s column of a hundred square: 30, 40, 50, 60."],
+                  "“Each bundle is 10.”", [{"k": "bundles", "tens": 6, "ones": 0}])),
+]
