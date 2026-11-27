@@ -108,3 +108,5 @@ html[data-tk-theme="dark"] .wy {
 .wyt .cm-pad button.wide { font: 700 calc(17px * var(--z)) var(--ui); padding: 0 14px; }
 .wyt .cm-xt { fill: var(--bad); }
 .wyt .wy-tb.pri { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.wyt.narrow .wy-set.small { display: none; }
+.wyt.narrow .wy-head .w1-colh span { display: inline; font-size: 20px; }

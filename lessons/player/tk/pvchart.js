@@ -137,7 +137,7 @@
     },
     heads(ctx, G) {        // + / − on each heading (hidden when a column is too narrow for them: the column bubble has Add / Take)
       const { v, s } = ctx; G = G || geo(s);
-      const px = (v.pic.clientWidth || 800) * G.cw / G.W, steps = px >= 150, key = s.cols.join(',') + ':' + steps;
+      const px = (v.pic.clientWidth || 800) * G.cw / G.W, steps = px >= 124, key = s.cols.join(',') + ':' + steps;
       if (v.head.dataset.cols === key) return; v.head.dataset.cols = key;
       v.head.innerHTML = s.cols.map(p => {
         const x = G.X(p), [, sh, name] = INFO(p);

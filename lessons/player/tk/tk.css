@@ -168,6 +168,7 @@ body.dock-on .panel.wyp[data-docked="1"] .ph { padding-left: 12px; }
 .wyt .nl-arc { fill: none; stroke: var(--jump); stroke-width: 4; stroke-linecap: round; }
 .wyt .nl-arc.ghost { stroke: var(--accent); stroke-dasharray: 10 8; }
 .wyt .nl-head { fill: var(--jump); }
+.wyt .nl-end { fill: var(--nl-line); pointer-events: none; }
 .wyt .nl-jl { fill: var(--jump); font-weight: 700; }
 .wyt .nl-jump { cursor: pointer; } .wyt .nl-jump .hit { fill: transparent; }
 .wyt .nl-jump.sel .hit { fill: var(--accent); fill-opacity: .14; }

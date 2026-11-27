@@ -60,7 +60,7 @@
     fix(ctx) { const s = ctx.s; s.vals = s.vals || {}; s.crossed = s.crossed || {}; s.hid = s.hid || {}; },
     read(ctx) {
       const s = ctx.s, m = model(ctx);
-      return [{ k: 'a', label: 'First', val: s.a || '?' }, { k: 'o', label: 'Sign', val: SYM[s.op] }, { k: 'b', label: 'Second', val: s.b || '?' }, { k: 'r', label: 'Answer', val: m ? m.answer : '?', big: true }];
+      return [{ k: 'a', label: 'First', val: s.a || '?', small: true }, { k: 'o', label: 'Sign', val: SYM[s.op], small: true }, { k: 'b', label: 'Second', val: s.b || '?', small: true }, { k: 'r', label: 'Answer', val: m ? m.answer : '?', big: true }];
     },
     rebuild(s) { Object.assign(s, { k: 0, vals: {}, marks: null, crossed: {}, showAns: false, sel: null, hdr: null, typed: 0, note: '', hid: {} }); },
     edit: {
@@ -73,7 +73,7 @@
     },
     extras(ctx) {
       const s = ctx.s, m = model(ctx), N = m ? m.steps.length : 0, B = (a, ic, l, dis, cls = 'wy-tb') => `<button type="button" class="${cls}" data-cm="${a}" title="${l}" aria-label="${l}"${dis ? ' disabled' : ''}>${ic ? icon(ic) : ''}<span>${l}</span></button>`;
-      let h = `<div class="wy-seg" role="group" aria-label="How to work">` + [['steps', 'Step by step'], ['manual', 'Write it myself']].map(([mm, l]) => `<button type="button" data-mode="${mm}" aria-pressed="${s.mode === mm}" title="${l}" aria-label="${l}">${l}</button>`).join('') + '</div>';
+      let h = `<div class="wy-seg" role="group" aria-label="How to work">` + [['steps', 'Step by step', 'Steps'], ['manual', 'Write it myself', 'Write']].map(([mm, l, sh]) => `<button type="button" data-mode="${mm}" aria-pressed="${s.mode === mm}" title="${l}" aria-label="${l}"><span class="lg">${l}</span><span class="sh">${sh}</span></button>`).join('') + '</div>';
       if (s.op === '÷') h += `<div class="wy-seg" role="group" aria-label="Division">` + [['long', 'Long'], ['short', 'Short']].map(([l, t]) => `<button type="button" data-lay="${l}" aria-pressed="${s.layout === l}" title="${t} division" aria-label="${t} division">${t}</button>`).join('') + '</div>';
       if (s.op === '+') h += `<span class="wy-set small">Regroup <button type="button" data-f="cy" title="Where to write the regrouped digits" aria-label="Where to write the regrouped digits: ${s.carry}">${s.carry}</button></span>`;
       if (m && s.mode === 'steps') h += B('back', 'back', 'Back', s.k === 0) + B('next', 'next', 'Next step', s.k >= N - 1, 'wy-tb pri');
