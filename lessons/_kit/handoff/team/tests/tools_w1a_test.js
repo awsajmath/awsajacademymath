@@ -594,7 +594,7 @@ async function cmB(pg, W, theme) {
   await pg.click(`${P} .wy-f [data-k="o"]`); ok(await pg.isVisible('.wy-kp.choice'), `${L}: the sign: a choice list`); await pg.click('.wy-kp [data-v="-"]'); eq((await s()).op, '-', `${L}: subtract`);
   await pg.click(`${P} .wy-tb[data-t="undo"]`); await pg.click(`${P} .wy-tb[data-t="undo"]`); eq([(await s()).a, (await s()).op], ['345', '+'], `${L}: undo`);
   // manual mode: tap a square, type with the pad, check
-  await pg.click(`${P} [data-mode="manual"]`); ok(await pg.isVisible(`${P} .cm-pad`), `${L}: Write it myself shows the digit pad`);
+  await pg.click(`${P} [data-mode="manual"]`); await pg.waitForTimeout(350); ok(await pg.isVisible(`${P} .cm-pad`), `${L}: Write it myself shows the digit pad`);
   const slot = await pg.evaluate(P => { const t = document.querySelector(P)._tk, m = t._m, sl = m.slots.filter(x => !x.small && m.exp[x.key]).sort((a, b) => b.c - a.c)[0]; return sl.key; }, P);
   await click(pg, await cen(pg, `${P} [data-slot="${slot}"]`)); eq((await s()).sel, slot, `${L}: tap a square selects it`);
   await pg.click(`${P} .cm-pad [data-pd="3"]`); eq((await s()).vals[slot], '3', `${L}: the pad types 3`);
@@ -685,7 +685,7 @@ async function partC(b) {
       return out;
     }, SAMPLE);
     for (const k of Object.keys(m)) ok(m[k].svg && m[k].bar && m[k].place, `${L}: mount ${k} in a box ${JSON.stringify(m[k])}`);
-    eq([m.pvchart.place, m.tenframe.place, m.fractionbar.place, m.partwhole.place, m.barmodel.place, m.column.place], ['band', 'tab', 'band', 'tab', 'band', 'split'], `${L}: places from TOOL_AUDIT`);
+    eq([m.pvchart.place, m.tenframe.place, m.fractionbar.place, m.partwhole.place, m.barmodel.place, m.column.place], ['tab', 'tab', 'band', 'tab', 'band', 'split'], `${L}: places from TOOL_AUDIT (a 4-column chart is a tab; 6+ columns a band)`);
     ok(!pg.errs.length, `${L}: no console errors ${pg.errs.slice(0, 3)}`);
     // New tools off: the old tools open (the before shots), then on again (the after shots)
     for (const on of [0, 1]) {

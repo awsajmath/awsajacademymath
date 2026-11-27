@@ -67,6 +67,8 @@
       const cols = range(Math.max(...want), Math.min(...want)), n = {};
       cols.forEach(p => { n[p] = d[p] || 0; });
       if (piece != null) { if (!cols.includes(piece)) cols.push(piece); n[piece] = (n[piece] || 0) + 1; }
+      // where it goes (TOOL_AUDIT): a wide chart (6+ columns) is a band across the stage, a smaller one a tab beside the problem
+      ctx.def.place = cols.length >= 6 ? 'band' : 'tab';
       const show = cfg.show === 'hidden' || cfg.show === 'number' ? cfg.show : 'tap';
       const s = { cols, n, mode: cfg.show === 'digits' ? 'digits' : 'counters', show };
       s.rev = show === 'number' ? { n: true } : {};

@@ -81,7 +81,7 @@
       else for (let k = 0; k < n; k++) R['e' + k] = [X + k * BW / n, 132, BW / n, 92];
       extra.e = e; H = 320;
     }
-    if (W1.unitWord(s.unit)) H += 40;
+    if (W1.unitWord(s.unit) && !it.some(x => typeof x.v === 'string' && /[a-z]/i.test(x.v))) H += 40;
     return { it, R, H: H + 10, extra };
   }
 
@@ -157,7 +157,7 @@
           `<text x="${W / 2 - 50}" y="301" font-size="28" dominant-baseline="middle" class="t-muted" pointer-events="none">${wd}</text></g>`;
       }
       g += grips;      // the resize handles on top (the compare gap starts where a bar ends)
-      const uw = W1.unitWord(s.unit); if (uw) g += `<text x="${W / 2}" y="${L.H - 22}" font-size="26" text-anchor="middle" dominant-baseline="middle" class="t-muted">${esc(uw)}</text>`;
+      const uw = W1.unitWord(s.unit) && !L.it.some(x => typeof x.v === 'string' && /[a-z]/i.test(x.v)) ? W1.unitWord(s.unit) : ''; if (uw) g += `<text x="${W / 2}" y="${L.H - 22}" font-size="26" text-anchor="middle" dominant-baseline="middle" class="t-muted">${esc(uw)}</text>`;
       v.box.innerHTML = `<svg viewBox="0 0 ${W} ${L.H}" xmlns="${NS}" role="img" aria-label="Bar model">${g}</svg>`;
       size(ctx, W, L.H);
     },
