@@ -1,0 +1,46 @@
+/* Option X "Side rail": a firm dark title bar (like today), a calm settings strip, one labelled rail. */
+.opt-x .win { background: var(--win); border-radius: 14px; box-shadow: var(--shadow); overflow: hidden; border: 1px solid var(--line); }
+.opt-x .win-bar { height: 60px; padding: 0 4px 0 18px; background: #1f2733; color: #f2f5f8; }
+:root[data-theme="dark"] .opt-x .win-bar { background: #0b0f14; }
+.opt-x .win-ico { font-size: 20px; }
+.opt-x .win-title { font-size: calc(17px * var(--z)); }
+.opt-x .win-ctl button { color: #cfd8e3; }
+.opt-x .win-ctl button:hover { background: rgba(255, 255, 255, .1); color: #fff; }
+.opt-x .win-ctl [data-w="x"]:hover { background: var(--bad); }
+.opt-x .win-body { display: flex; flex-direction: column; }
+
+/* the strip: start numbers in plain words, always visible, low contrast until touched */
+.x-strip { flex: none; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; padding: 6px 12px 6px 18px; background: var(--win2); border-bottom: 1px solid var(--line); color: var(--muted); font-size: calc(17px * var(--z)); white-space: nowrap; overflow-x: auto; }
+.x-k { font-weight: 700; color: var(--ink); margin-right: 4px; }
+.x-chip { min-width: 60px; min-height: 56px; padding: 0 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--win); font: 700 calc(22px * var(--z)) var(--num); color: var(--ink); }
+.x-chip:hover { border-color: var(--accent); }
+.x-again { margin-left: auto; display: inline-flex; align-items: center; gap: 8px; min-height: 56px; padding: 0 16px; border: 0; border-radius: 12px; background: none; color: var(--muted); }
+.x-again:hover { background: var(--win); color: var(--ink); }
+.x-again svg { width: 22px; height: 22px; }
+
+.x-main { flex: 1; min-height: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); }
+.x-rail { display: grid; grid-template-columns: 1fr 1fr; align-content: start; gap: 6px; padding: 10px; width: calc(214px * var(--z)); border-right: 1px solid var(--line); overflow-y: auto; }
+.x-grp, .x-seg { grid-column: span 2; }
+.x-btn.wide { grid-column: span 2; flex-direction: row; gap: 10px; min-height: 60px; }
+.x-grp { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 6px 4px 0; }
+.x-grp:first-child { margin-top: 0; }
+.x-btn { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: 80px; padding: 6px 4px; border: 1px solid transparent; border-radius: 14px; background: var(--win2); font-size: calc(14px * var(--z)); line-height: 1.15; text-align: center; color: var(--ink); }
+.x-btn svg { width: 30px; height: 30px; color: var(--accent); }
+.x-btn:hover { border-color: var(--accent); }
+.x-btn:active { transform: scale(.97); }
+.x-btn[aria-disabled="true"] { opacity: .45; }
+.x-btn.on { background: var(--accent); color: var(--accent-ink); }
+.x-btn.on svg { color: var(--accent-ink); }
+.x-seg { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; background: var(--win2); border-radius: 14px; padding: 4px; }
+.x-seg button { min-height: 56px; border: 0; border-radius: 10px; background: none; font: 700 calc(19px * var(--z)) var(--num); color: var(--muted); padding: 0; }
+.x-seg button[aria-pressed="true"] { background: var(--win); color: var(--accent); box-shadow: 0 1px 4px rgba(0, 0, 0, .15); }
+
+.x-pic { min-width: 0; min-height: 0; display: grid; grid-template-rows: minmax(0, 1fr) auto; padding: 12px 18px 12px; gap: 10px; }
+.x-pic .pic-host { height: 100%; align-items: center; }
+.x-read { display: flex; justify-content: center; gap: 10px 28px; flex-wrap: wrap; align-items: center; border-top: 1px dashed var(--line); padding-top: 10px; }
+.x-ri { display: inline-flex; align-items: center; gap: 10px; }
+.x-rl { color: var(--muted); font-size: calc(18px * var(--z)); }
+.x-rv { min-width: 64px; min-height: 56px; padding: 0 12px; border: 0; border-radius: 12px; background: none; font: 700 calc(32px * var(--z))/1 var(--num); color: var(--ink); }
+.x-ri.big .x-rv, .x-ri.big .q { font-size: calc(36px * var(--z)); }
+.x-rv .fr { font-size: .75em; }
+.opt-x .q { min-height: 56px; }
