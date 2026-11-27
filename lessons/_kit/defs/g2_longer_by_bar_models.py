@@ -26,7 +26,7 @@ L = dict(
         dict(q=f'<p class="big">7 + 6 = {SBOX}</p>', a="13", slide="7 + 6 = ___", strand="Add and subtract", when="fluency", calc=True),
         dict(q=f'A triangle has {SBOX} vertices.', a="3", slide="A triangle has ___ vertices.", strand="Shapes", when="last term"),
         dict(q=f'Circle. 17 is{choices(["odd", "even"])}', a="odd", slide="Is 17 odd or even?", strand="Number", when="last month"),
-        dict(q=f'<p>Circle &lt; or &gt;.</p><p class="big">467 ___ 476</p>{choices(["&lt;", "&gt;"])}', a="&lt;", slide="467 ___ 476: circle < or >", strand="Place value", when="last term"),
+        dict(q=f'<p>Circle &lt; or &gt;.</p><p class="big">67 ___ 76</p>{choices(["&lt;", "&gt;"])}', a="&lt;", slide="67 ___ 76: circle < or >", strand="Place value", when="last term"),
     ],
     prereq=[
         dict(q=f'<p class="big">45 − 20 = {SBOX}</p>', a="25", slide="45 − 20 = ___", calc=True),
@@ -227,7 +227,7 @@ L["youdo"].insert(3, dict(stars=2, wide=True, prompt="Ali starts on the 17-meter
               "17 + ? = 54, so we can count on from 17 to 54, or subtract 54 − 17. Both find the gap: 37 m.",
         steps=["Find the start on the field: 17.", "Find the stop: 54.", "Write it as 17 + ? = 54.",
                "Count on: 17 + 3 = 20, 20 + 30 = 50, 50 + 4 = 54.", "Add the jumps: 3 + 30 + 4 = 37.", "Write: Ali runs 37 m."],
-        tools=[NL(17, 54, [3, 30, 4]), {"k": "barmodel", "whole": 54, "parts": [17, "?"]}],
+        tools=[NL(17, 54, [[17, 20, "+3"], [20, 50, "+30"], [50, 54, "+4"]]), {"k": "barmodel", "mode": "partwhole", "whole": 54, "parts": [17, "?"], "answer": 37}],
         tell="“How far is the gap from start to stop. Count on from the start.”",
         ell="Act it out: walk from one line to another. Frame: “Ali starts at ___. He stops at ___. He runs ___ m.”",
         tier2="Use a 0 to 60 number line. Put a finger on 17. Jump to 20, then 50, then 54.",
@@ -235,3 +235,70 @@ L["youdo"].insert(3, dict(stars=2, wide=True, prompt="Ali starts on the 17-meter
 # Page caps: the field problem takes the place of the paper strip problem (the same "___ longer, find the length" type is in
 # We Do 3, You Do ★★★ 2 and Exit 2), so the Extra Practice sheet stays within 2 pages.
 L["youdo"] = [p for p in L["youdo"] if not p["prompt"].startswith("The paper strip is 25 cm.")]
+
+
+# ---- 27 Nov (G2 gaps, half B): Visual / concrete support card on every problem; tools on every problem;
+# teacher wording and pre-loaded tools for each of the 4 warm-up boxes (defs/_g2b.py)
+from defs._g2b import S, sup, W, warm, NL, BUN, CMP, PW, COL, TF, SH2, CNT, PV
+
+_U = {"cm": "cm", "in": "inches"}
+
+
+def _diff(sn, s, ln, l, u):
+    d = l - s
+    return S([f"Cut a strip of {s} {_U[u]} ({sn}) and a strip of {l} {_U[u]} ({ln}).", "Line up the ends on the left.", f"Measure the part that sticks out: {d} {_U[u]}."],
+             [f"Draw a bar of {l} and a bar of {s} from the same start.", f"The gap is {l} − {s} = {d}."], "“How much longer: find the gap. Subtract.”",
+             [CMP(sn, s, ln, l, _U[u], answer=d), NL(0, l + 2 if l < 20 else (l // 10 + 1) * 10, 1 if l < 20 else 5, labels=[0, s, l], jumps=[[s, l, f"+{d}"]])])
+
+
+def _more(sn, s, ln, by, u):
+    l = s + by
+    return S([f"Cut a strip of {s} {_U[u]} for the {sn}.", f"Cut a {by} {_U[u]} strip. Put it on the end: that is the {ln}.", f"Measure both strips together: {l}."],
+             [f"Draw the {sn} bar: {s}. Draw the {ln} bar: {s} and {by} more.", f"The {ln} is {s} + {by} = {l}."], "“Longer than: the short one and the extra part. Add.”",
+             [CMP(sn, s, ln, "?", _U[u], answer=l), COL("+", s, by)])
+
+
+sup(L, {
+    "prereq": [
+        S(["Build 45 with base 10. Take away 2 rods.", "25 is left."], ["Jump back 2 tens from 45 on a number line: 35, 25."], "“45 take away 2 tens is 25.”",
+          [BUN(45), NL(0, 50, 5, jumps=[[45, 25, "−20"]])]),
+        S(["Cut strips of 12 cm and 9 cm. Line up the ends.", "12 cm sticks out: it is longer."], ["Draw 2 bars from the same start. The 12 bar is longer."],
+          "“Line up the ends. The longer one sticks out.”", [CMP("9 cm", 9, "12 cm", 12, "cm", answer=3)]),
+        S(["Make a tower of 20 cubes. Break off 12.", "The other part is 8."], ["Draw a bar of 20. Mark 12. The rest is 8."], "“12 and 8 make 20.”",
+          [PW(20, [12, "?"], answer=8), TF(10, 10)]),
+    ],
+    "ido": [_diff("blue", 28, "red", 45, "cm"), _more("red rope", 30, "blue rope", 15, "in"), _diff("crayon", 5, "pencil", 9, "in")],
+    "wedo": [_diff("Sara", 36, "Omar", 52, "cm"), _diff("eraser", 2, "straw", 7, "in"), _more("green ribbon", 24, "yellow ribbon", 18, "cm"),
+             _diff("desk", 48, "table", 60, "in")],
+    "youdo": [_diff("crayon", 8, "pencil", 15, "cm"), _diff("eraser", 2, "marker", 6, "in"), _diff("blue", 20, "red", 50, "cm"),
+              S(["Walk a number line on the floor from 17 to 54.", "Count the jumps: 17 to 20 is 3, 20 to 50 is 30, 50 to 54 is 4.", "3 + 30 + 4 = 37 m."],
+                ["Draw an open number line: 17 to 20 to 50 to 54. Add the jumps."], "“How far is the gap from the start to the stop.”",
+                [NL(17, 54, 1, labels=[17, 20, 50, 54], jumps=[[17, 20, "+3"], [20, 50, "+30"], [50, 54, "+4"]]), PW(54, [17, "?"], answer=37)]),
+              _diff("Ali", 34, "Noor", 61, "in"),
+              S(["Walk a number line on the floor from 17 to 54.", "Jump 3 to 20, 30 to 50, 4 to 54. Add: 37 m."], ["Draw the jumps on an open number line. Add them."],
+                "“Count on from the start to the stop.”", [NL(17, 54, 1, labels=[17, 20, 50, 54], jumps=[[17, 20, "+3"], [20, 50, "+30"], [50, 54, "+4"]]),
+                                                           CMP("start", 17, "stop", 54, "m", answer=37)]),
+              S(["Cut a 47 cm strip for Fatima.", "Cut off 9 cm: the rest is Yusuf’s ribbon, 38 cm."], ["Draw Fatima’s bar: 47. Draw Yusuf’s bar 9 shorter.", "47 − 9 = 38."],
+                "“Fatima is longer. Yusuf is 47 take away 9.”", [CMP("Yusuf", "?", "Fatima", 47, "cm", answer=38), COL("-", 47, 9)]),
+              _more("blue rope", 56, "red rope", 17, "in")],
+    "exit": [_diff("green", 29, "black", 64, "cm"), _more("mat", 40, "rug", 26, "in")],
+})
+
+warm(L, [
+    W("In this box we add 7 and 6.", ["Make 10 first: 7 + 3 = 10.", "6 is 3 and 3.", "10 + 3 = 13."], "Make 10 first, then add the rest.",
+      "Frame: “7 and 3 make 10. 10 and 3 is 13.”", "Use 2 ten frames.", "Writing 12 (counting slip). Response: “Fill the ten frame first.”", [TF(7, 6)],
+      S(["Put 7 and 6 counters in 2 ten frames.", "Move 3 to fill the first: 10 and 3."], ["Jump 3 to 10, then 3 to 13 on a number line."], "“Make 10 first.”",
+        [TF(7, 6), NL(0, 20, jumps=[[7, 10, "+3"], [10, 13, "+3"]])])),
+    W("In this box we count the vertices of a triangle.", ["A vertex is a corner.", "Touch each corner once.", "Count: 3."], "A triangle has 3 vertices.",
+      "Frame: “A triangle has ___ vertices.”", "Put a counter on each corner of a triangle card.", "Counting sides and corners (6). Response: “Only the corners.”",
+      [SH2(["triangle"], ["vertices"])],
+      S(["Make a triangle with 3 straws. Put a counter where 2 straws meet."], ["Draw a triangle. Dot each corner: 3."], "“Corners are vertices.”", [SH2(["triangle"], ["vertices"])])),
+    W("In this box we say if 17 is odd or even.", ["Make 17 with cubes in pairs.", "8 pairs and 1 left over.", "17 is odd."], "Odd numbers have 1 left over in pairs.",
+      "Frame: “17 is odd. 1 is left over.”", "Build 17 with cubes in pairs.", "Circling even. Response: “Make pairs. Is one left over?”", [CNT(17, 2)],
+      S(["Put 17 counters in pairs.", "1 counter has no partner: odd."], ["Draw 17 dots in 2 rows. 1 dot is alone."], "“1 left over: odd.”", [CNT(17, 2)])),
+    W("In this box we compare 67 and 76.", ["Look at the tens first.", "67 has 6 tens. 76 has 7 tens.", "67 is less: <."], "Compare the tens first; more tens is bigger.",
+      "Frame: “67 is less than 76.”", "Build both numbers with base 10.", "Circling > (7 is bigger than 6 in the ones). Response: “Tens first.”",
+      [PV(67), PV(76)],
+      S(["Build 67 and 76 with rods and cubes.", "Count the rods: 6 and 7. 76 has more."], ["Draw both on a number line from 60 to 80."], "“More tens is bigger.”",
+        [NL(60, 80, 1, labels=[60, 67, 70, 76, 80], marks=[67, 76])])),
+])

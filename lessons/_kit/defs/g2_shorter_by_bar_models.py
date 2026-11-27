@@ -221,3 +221,68 @@ finish(L, {
              tools=[BAR(("straw", "?"), ("stick", 58), 34, "cm")]),
     ],
 })
+
+
+# ---- 27 Nov (G2 gaps, half B): Visual / concrete support card on every problem; tools on every problem;
+# teacher wording and pre-loaded tools for each of the 4 warm-up boxes (defs/_g2b.py)
+from defs._g2b import S, sup, W, warm, NL, BUN, CMP, COL, EQ, MONEY, PV
+
+_U = {"cm": "cm", "in": "inches"}
+
+
+def _diff(sn, s, ln, l, u):
+    d = l - s
+    return S([f"Cut a strip of {s} {_U[u]} ({sn}) and a strip of {l} {_U[u]} ({ln}).", "Line up the ends on the left.", f"The {sn} is shorter. Measure the gap: {d} {_U[u]}."],
+             [f"Draw a bar of {l} and a bar of {s} from the same start.", f"The gap is {l} − {s} = {d}."], "“How much shorter: find the gap. Subtract.”",
+             [CMP(sn, s, ln, l, _U[u], answer=d), NL(0, l + 2 if l < 20 else (l // 10 + 1) * 10, 1 if l < 20 else 5, labels=[0, s, l], jumps=[[s, l, f"+{d}"]])])
+
+
+def _less(ln, l, sn, by, u):
+    s = l - by
+    return S([f"Cut a strip of {l} {_U[u]} for the {ln}.", f"Cut off {by} {_U[u]}. The part left is the {sn}: {s}."],
+             [f"Draw the {ln} bar: {l}. Draw the {sn} bar {by} shorter.", f"{l} − {by} = {s}."], "“Shorter than: take the extra part away. Subtract.”",
+             [CMP(sn, "?", ln, l, _U[u], answer=s), COL("-", l, by)])
+
+
+sup(L, {
+    "prereq": [
+        S(["Build 50 with 5 rods. Take away 3 rods: 20."], ["Jump back 3 tens from 50 on a number line: 40, 30, 20."], "“5 tens take away 3 tens is 2 tens.”",
+          [BUN(50), NL(0, 50, 10, jumps=[[50, 20, "−30"]])]),
+        S(["Cut strips of 14 cm and 19 cm. Line up the ends.", "14 cm does not reach as far: it is shorter."], ["Draw 2 bars from the same start. The 14 bar is shorter."],
+          "“Line up the ends. The shorter one stops first.”", [CMP("14 cm", 14, "19 cm", 19, "cm", answer=5)]),
+        S(["Make towers of 6 and 10 cubes. Stand them side by side.", "Count the cubes in the gap: 4."], ["Draw bars of 6 and 10. The gap is 10 − 6 = 4."],
+          "“The gap is the difference.”", [CMP("A", 6, "B", 10, answer=4), NL(0, 10, jumps=[[6, 10, "+4"]])]),
+    ],
+    "ido": [_diff("crayon", 11, "pencil", 18, "cm"), _less("rope", 40, "string", 12, "in"), _diff("crayon", 3, "straw", 8, "in")],
+    "wedo": [_diff("Hamad’s ribbon", 27, "Mariam’s ribbon", 43, "cm"), _diff("eraser", 3, "pencil", 7, "in"), _less("stick", 35, "straw", 14, "cm"),
+             _diff("strip", 55, "board", 90, "cm")],
+    "youdo": [_diff("eraser", 5, "ruler", 12, "cm"), _diff("crayon", 4, "ribbon", 6, "in"), _diff("blue ribbon", 40, "green ribbon", 70, "cm"),
+              _diff("Sara’s rope", 46, "Ali’s rope", 83, "in"), _less("table", 64, "bench", 25, "in"), _diff("card", 38, "poster", 75, "cm"),
+              S(["Cut a 52 cm strip for the red ribbon.", "The blue ribbon is 16 cm longer: add a 16 cm strip. Measure: 68 cm."],
+                ["Draw the red bar: 52. Draw the blue bar: 52 and 16 more.", "52 + 16 = 68."], "“Red is shorter, so blue is longer. Add.”",
+                [CMP("red", 52, "blue", "?", "cm", answer=68), COL("+", 52, 16)]),
+              S(["Cut strips of 9, 19 and 14 cm.", "Only compare the crayon (9) and the pencil (19). Put the marker away.", "The gap is 10 cm."],
+                ["Draw bars for the crayon and the pencil only. 19 − 9 = 10."], "“Use only the lengths the question asks about.”",
+                [CMP("crayon", 9, "pencil", 19, "cm", answer=10), NL(0, 20, jumps=[[9, 19, "+10"]])])],
+    "exit": [_diff("black rope", 36, "white rope", 71, "in"), _less("stick", 58, "straw", 24, "cm")],
+})
+
+warm(L, [
+    W("In this box we count the money.", ["Start with 50.", "Count on 25: 75.", "Write 75 dirhams."], "Count the biggest coin first, then count on.",
+      "Frame: “There are ___ dirhams.”", "Real coins. Touch each one as you count.", "Writing 2 (coins). Response: “Read the value on each coin.”", [MONEY(coins=[50, 25])],
+      S(["Lay out 50 dh and 25 dh.", "Count on: 50, 75."], ["Draw the coins. Jump on a number line: 50, 75."], "“Big coin first. Count on.”",
+        [MONEY(coins=[50, 25]), NL(0, 80, 5, labels=[0, 50, 75], marks=[50, 75])])),
+    W("In this box we find 10 × 6.", ["6 groups of 10.", "Count in 10s: 10, 20 ... 60.", "Write 60."], "10 × 6 is 6 tens: 60.", "Frame: “6 tens is ___.”",
+      "Give 6 rods of 10.", "Writing 16 (10 + 6). Response: “6 groups of 10. Count in 10s.”", [BUN(60), EQ(6, 10)],
+      S(["Lay out 6 rods. Count in 10s: 60."], ["Draw 6 sticks. Write 10, 20 ... 60."], "“6 tens is 60.”", [BUN(60)])),
+    W("In this box we read a number line to 1,000.", ["The line goes 0 to 1,000 in 100s.", "Count the jumps to the arrow: 100, 200 ... 600.", "Write 600."],
+      "Count the gaps: 10 gaps, so each one is 100.", "Frame: “The arrow is at ___.”", "Hop a finger along the marks in 100s.",
+      "Writing 6. Response: “Each mark is 100, not 1.”", [NL(0, 1000, 100, marks=[600]), PV(600)],
+      S(["Lay 10 hundred flats in a row: 0 to 1,000.", "Count 6 flats: 600."], ["Draw the line. Write 100, 200 ... under the marks."], "“Each jump is 100.”",
+        [NL(0, 1000, 100, marks=[600])])),
+    W("In this box we subtract 37 from 85.", ["Ones: 5 take 7? Not enough.", "Exchange 1 ten: 15 − 7 = 8.", "Tens: 7 − 3 = 4. Write 48."],
+      "When there are not enough ones, exchange 1 ten for 10 ones.", "Frame: “I exchange 1 ten for 10 ones.”", "Build 85 with base 10.",
+      "Writing 52 (7 − 5). Response: “We take 7 from 5: not enough. Exchange.”", [COL("-", 85, 37)],
+      S(["Build 85. Swap 1 rod for 10 cubes.", "Take away 3 rods and 7 cubes. 48 is left."], ["Draw 8 sticks and 5 dots. Cross out 1 stick, draw 10 dots."],
+        "“Not enough ones: exchange a ten.”", [BUN(85), COL("-", 85, 37)])),
+])

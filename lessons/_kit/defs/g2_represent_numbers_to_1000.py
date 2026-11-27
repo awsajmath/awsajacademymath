@@ -247,3 +247,81 @@ for p, g in zip(L["exit"], [
         tools=[{"k": "pvchart", "digits": 307}], point="307 has no tens, so the tens column stays empty and a 0 holds that place.", ell="Frame: “There are ___ tens.”", tier2="Allow base 10 first.",
         watch="Drawing 7 tens. Response: “Which digit is in the tens place?”", reveals="Shows a number with an empty place."),
 ]): p["guide"] = g
+
+
+# ---- 27 Nov (G2 gaps, half B): Visual / concrete support card on every problem; tools on every problem;
+# teacher wording and pre-loaded tools for each of the 4 warm-up boxes (defs/_g2b.py)
+from defs._g2b import S, sup, W, warm, NL, BUN, PV, PWM, MONEY, CMP, SH2, HUND
+
+
+def _made(n, mixed=False):
+    h, t, o = n // 100, n // 10 % 10, n % 10
+    first = "Sort the mixed-up pieces into flats, rods and cubes." if mixed else f"Build {n} with base 10: {h} flats, {t} rods, {o} cubes."
+    return S([first, f"Count the flats in 100s, the rods in 10s, the cubes in 1s.", f"{h} hundreds, {t} tens, {o} ones: {n}."],
+             ["Draw a place value chart. Draw squares, sticks and dots in the columns.", f"Write the digits: {n}."],
+             "“Count the hundreds, then the tens, then the ones.”", [PV(n), PWM(n, [x for x in (h * 100, t * 10, o) if x])])
+
+
+def _hidden(n, shown, hid):
+    return S([f"Build {n} with base 10. Cover some pieces with a cloth.", f"The pieces you see make {shown}.", f"The hidden pieces make {n} − {shown} = {hid}."],
+             [f"Draw a part-whole model: whole {n}, parts {shown} and ?."], "“The whole is the seen part and the hidden part.”",
+             [PWM(n, [shown, "?"], answer=hid), PV(hid)])
+
+
+sup(L, {
+    "prereq": [
+        S(["Count the rods in 10s: 10, 20 ... 60."], ["Draw 6 sticks. Write 10, 20 ... 60."], "“6 tens is 60.”", [BUN(60), NL(0, 100, 10, marks=[60])]),
+        S(["Count the flats in 100s: 100, 200, 300, 400."], ["Draw 4 big squares. Write 100, 200, 300, 400."], "“4 hundreds is 400.”", [PV(400), NL(0, 1000, 100, marks=[400])]),
+        S(["Lay 10 rods on a hundred flat. They cover it exactly."], ["Draw 10 sticks side by side: a big square of 100."], "“10 tens make 100.”", [BUN(100), HUND(multiples=10)]),
+    ],
+    "ido": [_made(548), _made(316, True)],
+    "wedo": [
+        S(["Count the boxes of 100: 600. No bags of 10. Count the single sweets: 605."], ["Draw H T O. Write 6, 0, 5."], "“6 hundreds, 0 tens, 5 ones is 605.”",
+          [PV(605), PWM(605, [600, 5])]),
+        S(["Count out 3 boxes of 100, 4 boxes of 10, 2 singles.", "Circle them: 300, 340, 342."], ["Draw a place value chart: 3 squares, 4 sticks, 2 dots."],
+          "“342 is 3 hundreds, 4 tens and 2 ones.”", [PV(342)]),
+        _hidden(327, 214, 113),
+        S(["Build 200, 70 and 5 with base 10.", "Push them together: 275."], ["Draw the part-whole: parts 200, 70, 5. Whole 275."], "“The parts make the whole.”",
+          [PWM("?", [200, 70, 5], answer=275), PV(275)]),
+    ],
+    "youdo": [
+        _made(431), _made(529, True),
+        S(["Count the boxes of 100: 200. Count the bags of 10: 70.", "No single sweets: 270."], ["Draw H T O. Write 2, 7, 0."], "“2 hundreds and 7 tens is 270.”",
+          [PV(270), PWM(270, [200, 70])]),
+        S(["Build 500, 20 and 7 with base 10.", "Push them together: 527."], ["Draw the part-whole: parts 500, 20, 7. Whole 527."], "“The parts make the whole.”",
+          [PWM("?", [500, 20, 7], answer=527), PV(527)]),
+        S(["Build 540: 5 flats and 4 rods. No cubes."], ["Draw 5 squares and 4 sticks. Write 0 ones."], "“540 is 5 hundreds, 4 tens, 0 ones.”", [PV(540)]),
+        _hidden(573, 351, 222),
+        S(["Build Dora’s number: 2 flats, 2 rods, 2 cubes.", "Build Eva’s: 1 flat, 12 rods, 2 cubes. Swap 10 rods for 1 flat: the same."],
+          ["Draw both in a place value chart. 10 tens = 1 hundred."], "“10 tens is the same as 1 hundred. Both are 222.”", [PV(222)]),
+        S(["Build 540 with base 10.", "Take away the 5 flats: 4 rods are left, 40."], ["Draw the part-whole: whole 540, parts 500 and ?."], "“540 is 500 and 40.”",
+          [PWM(540, [500, "?"], answer=40), PV(540)]),
+    ],
+    "exit": [
+        _made(258),
+        S(["Build 307: 3 flats, no rods, 7 cubes.", "The tens column is empty: 0 tens."], ["Draw 3 squares and 7 dots. Write 0 in tens."], "“307 has 0 tens.”",
+          [PV(307), PWM(307, [300, 7])]),
+    ],
+})
+
+warm(L, [
+    W("In this box we add 40 and 30.", ["40 is 4 tens. 30 is 3 tens.", "4 tens and 3 tens is 7 tens.", "Write 70."],
+      "4 + 3 = 7, so 4 tens + 3 tens = 7 tens.", "Frame: “4 tens and 3 tens is ___ tens.”", "Give rods of 10.",
+      "Writing 7. Response: “7 tens is 70.”", [BUN(70), NL(0, 100, 10, jumps=[[40, 70, "+30"]])],
+      S(["Lay 4 rods and 3 rods. Count in 10s: 70."], ["Jump 3 tens from 40 on a number line: 50, 60, 70."], "“4 + 3 = 7, so 40 + 30 = 70.”",
+        [BUN(70), NL(0, 100, 10, jumps=[[40, 50, "+10"], [50, 60, "+10"], [60, 70, "+10"]])])),
+    W("In this box we find the triangle.", ["Count the sides of each shape.", "A triangle has 3 sides.", "Circle it."],
+      "A triangle has 3 straight sides and 3 corners.", "Frame: “This is a triangle. It has 3 sides.”", "Give shape cards to hold.",
+      "Circling a shape with 4 sides. Response: “Count the sides. A triangle has 3.”", [SH2(["triangle", "square", "pentagon"])],
+      S(["Make a triangle with 3 straws."], ["Draw a triangle. Tick its 3 sides."], "“3 sides: a triangle.”", [SH2(["triangle"])])),
+    W("In this box we count the money.", ["Start with 50.", "Count on: 60, 70, 75.", "Write 75 dirhams."],
+      "Count the biggest coins first, then count on.", "Frame: “There are ___ dirhams.”", "Real coins. Touch each one as you count.",
+      "Writing 4 (coins). Response: “Read the value on each coin.”", [MONEY(coins=[50, 10, 10, 5])],
+      S(["Lay out 50, 10, 10 and 5 dh.", "Count on: 50, 60, 70, 75."], ["Draw the coins. Jump on a number line: 50, 60, 70, 75."],
+        "“Big coins first. Count on.”", [MONEY(coins=[50, 10, 10, 5]), NL(0, 80, 5, labels=[0, 50, 60, 70, 75], marks=[50, 60, 70, 75])])),
+    W("In this box we find how much longer.", ["The pencil is 14 cm. The crayon is 9 cm.", "Find the gap: 14 − 9.", "5 cm."],
+      "How much longer is the difference: the bigger take away the smaller.", "Frame: “The pencil is ___ cm longer.”", "Lay a 14 cm strip and a 9 cm strip side by side.",
+      "Writing 23 (added). Response: “Longer by: find the gap.”", [CMP("crayon", 9, "pencil", 14, "cm", answer=5)],
+      S(["Line up a 14 cm and a 9 cm strip.", "Measure the part that sticks out: 5 cm."], ["Draw 2 bars. The gap is 14 − 9 = 5."], "“The gap is the difference.”",
+        [CMP("crayon", 9, "pencil", 14, "cm", answer=5), NL(0, 15, jumps=[[9, 14, "+5"]])])),
+])

@@ -25,7 +25,7 @@ L = dict(
         dict(q=f'Circle the time.<div class="vis">{svg.clock(4, 0)}</div>{choices(["4 o’clock", "half past 4"])}', a="4 o’clock", slide="Circle the time: 4 o’clock or half past 4?", strand="Time", when="last term"),
         dict(q=f'Count the tally marks.<div class="vis">{tally(7)}</div><p class="big">{SBOX}</p>', a="7", slide="How many tally marks?", strand="Data", when="last week"),
         dict(q=f'How much money?<div class="vis">{coins_svg([10, 10, 5, 1])}</div><p class="big">{SBOX} dirhams</p>', a="26 dirhams", slide="10 dh + 10 dh + 5 dh + 1 dh = ___ dirhams", strand="Money", when="last month"),
-        dict(q=f'<p class="big">345 + 30 = {SBOX}</p>', a="375", slide="345 + 30 = ___", strand="Add and subtract", when="last term", calc=True),
+        dict(q=f'<p class="big">45 + 30 = {SBOX}</p>', a="75", slide="45 + 30 = ___", strand="Add and subtract", when="last term", calc=True),
     ],
     prereq=[
         dict(q=f'Count the squares.<div class="vis">{rect_grid(2, 3, cell=36)}</div><p class="big">{SBOX}</p>', a="6", slide="How many squares?"),
@@ -198,3 +198,62 @@ finish(L, {
              watch="Writing 3 rows of 4. Response: “Rows go across.”", reveals="Counts by rows.", tools=GR(4, 3)),
     ],
 })
+
+
+# ---- 27 Nov (G2 gaps, half B): Visual / concrete support card on every problem; tools on every problem;
+# teacher wording and pre-loaded tools for each of the 4 warm-up boxes (defs/_g2b.py)
+from defs._g2b import S, sup, W, warm, NL, ARR, BUN, GRID, MONEY, CLK, TALLY, HUND
+
+
+def _rc(r, c, draw=False, what="squares"):
+    adds = " + ".join([str(c)] * r)
+    first = (f"Fold a paper rectangle {r - 1} time{'s' if r > 2 else ''} across and {c - 1} time{'s' if c > 2 else ''} down." if draw
+             else f"Cover the rectangle with {r * c} square tiles: {r} rows of {c}.")
+    return S([first, f"Count the {what} in one row: {c}.", f"Add the rows: {adds} = {r * c}."],
+             [f"Draw {r} rows of {c} squares on squared paper.", f"Write {c} at the end of each row. Add: {r * c}."],
+             f"“There are {r} rows of {c}. That is {r * c} {what}.”", [GRID(c, r), ARR(r, c)])
+
+
+def _same(ok):
+    return S(["Cut out one part. Lay it on top of the other parts.", "They match: same size." if ok else "Some parts are bigger: not the same size."],
+             ["Measure each part with a ruler or count grid squares.", "All sides the same: squares." if ok else "Different widths: not same-size squares."],
+             "“Same-size squares match exactly.”", [GRID(3, 3) if ok else GRID(4, 2)])
+
+
+sup(L, {
+    "prereq": [
+        _rc(2, 3),
+        S(["Make 3 towers of 4 cubes.", "Count on: 4, 8, 12."], ["Jump 4, 4, 4 on a number line."], "“4 + 4 + 4 is 12.”",
+          [NL(0, 12, jumps=[[0, 4, "+4"], [4, 8, "+4"], [8, 12, "+4"]]), ARR(3, 4)]),
+        _same(False),
+    ],
+    "ido": [_rc(2, 4), _rc(3, 3, True)],
+    "wedo": [_rc(3, 5), _rc(2, 3, True), _same(False), _rc(4, 2, True)],
+    "youdo": [_rc(2, 5), _rc(2, 2, True), _rc(3, 2), _rc(3, 4, True), _same(True), _rc(4, 3, True), _rc(3, 5, what="tiles"),
+              S(["Cover the rectangle with 4 rows of 4 tiles.", "Count: 4 + 4 + 4 + 4 = 16, not 8.", "Hamad counted only 2 rows."],
+                ["Draw 4 rows of 4 squares. Write 4 at the end of each row."], "“Add every row: 16.”", [GRID(4, 4), ARR(4, 4)])],
+    "exit": [_rc(2, 4, True), _rc(4, 3)],
+})
+
+warm(L, [
+    W("In this box we read the time.", ["The long hand points to 12: o’clock.", "The short hand points to 4.", "4 o’clock."],
+      "When the long hand points to 12, it is o’clock.", "Frame: “It is ___ o’clock.”", "Use a real clock.",
+      "Saying half past 4. Response: “The long hand is on 12, not 6.”", [CLK("4:00", digital=False, hands=True)],
+      S(["Set a toy clock: long hand on 12, short hand on 4."], ["Draw a clock with the long hand on 12."], "“Long hand on 12: o’clock.”",
+        [CLK("4:00", digital=False, hands=True)])),
+    W("In this box we count tally marks.", ["A gate is 5.", "Count on the single marks: 6, 7.", "Write 7."],
+      "A tally gate of 5 lets us count in 5s, then on.", "Frame: “5 and 2 more is ___.”", "Make tally marks with lolly sticks.",
+      "Counting the gate as 4. Response: “The line across is the 5th mark.”", [TALLY(["Marks"], [7])],
+      S(["Lay 4 sticks and 1 across: 5. Add 2 more: 7."], ["Draw a gate of 5 and 2 marks. Count: 5, 6, 7."], "“Count the gate as 5.”",
+        [TALLY(["Marks"], [7])])),
+    W("In this box we count dirham coins.", ["Start with the 10s: 10, 20.", "Count on: 25, 26.", "Write 26 dirhams."],
+      "Count the biggest coins first, then count on.", "Frame: “There are ___ dirhams.”", "Real coins. Touch each one as you count.",
+      "Writing 4 (coins). Response: “Read the value on each coin.”", [MONEY(coins=[10, 10, 5, 1])],
+      S(["Lay out 10, 10, 5 and 1 dh.", "Count on: 10, 20, 25, 26."], ["Draw the coins. Jump on a number line: 10, 20, 25, 26."],
+        "“Big coins first. Count on.”", [MONEY(coins=[10, 10, 5, 1]), NL(0, 30, 5, marks=[10, 20, 25, 26])])),
+    W("In this box we add 3 tens to 45.", ["45 is 4 tens and 5 ones.", "Add 3 tens: 7 tens.", "The ones stay 5: 75."],
+      "Adding tens changes only the tens digit.", "Frame: “4 tens and 3 tens is 7 tens.”", "Build 45 with base 10. Add 3 rods.",
+      "Writing 48 (added 3 ones). Response: “30 is 3 tens. Add 3 rods.”", [BUN(45), HUND([45, 55, 65, 75])],
+      S(["Build 45. Add 3 rods. Count in 10s: 55, 65, 75."], ["Find 45 on a 100 square. Jump down 3 rows: 75."], "“Only the tens change.”",
+        [BUN(75), HUND([45, 55, 65, 75])])),
+])

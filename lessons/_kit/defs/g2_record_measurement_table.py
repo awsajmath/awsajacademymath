@@ -23,7 +23,7 @@ L = dict(
     warm4=[
         dict(q=f'<p>Count the money.</p><div class="vis">{coins_svg([25, 5, 1], grade="Grade 2")}</div><p class="frame">{BOX} dirhams</p>', a="31 dirhams", slide="Count the money: 25 dh, 5 dh, 1 dh. ___ dirhams", strand="Money", when="last term"),
         dict(q=f'<p>Count in 5s. Write the next number.</p><p class="big">25, 30, 35</p><p class="frame">{BOX}</p>', a="40", slide="Count in 5s: 25, 30, 35, ___", strand="Counting", when="last term"),
-        dict(q=f'<p class="big">4 × 7 = {SBOX}</p>', a="28", slide="4 × 7 = ___", strand="Multiply", when="last month", calc=True),
+        dict(q=f'<p class="big">5 × 7 = {SBOX}</p>', a="35", slide="5 × 7 = ___", strand="Multiply", when="last month", calc=True),
         dict(q=f'<p class="big">65 − 40 = {SBOX}</p>', a="25", slide="65 − 40 = ___", strand="Add and subtract", when="last term", calc=True),
     ],
     prereq=[
@@ -218,3 +218,86 @@ finish(L, {
              watch="Circling brush. Response: “Shortest means the smallest number.”", reveals="Reads a table."),
     ],
 })
+
+
+# ---- 27 Nov (G2 gaps, half B): Visual / concrete support card on every problem; tools on every problem;
+# teacher wording and pre-loaded tools for each of the 4 warm-up boxes (defs/_g2b.py)
+from defs._g2b import S, sup, W, warm, NL, EQ, ARR, BUN, CMP, TABLE, RUL, MONEY, COL, TALLY
+
+_IN, _CM = "Length (in)", "Length (cm)"
+
+
+def _meas(items, u):
+    col = _IN if u == "in" else _CM
+    names = [n for n, _ in items]
+    vals = [v for _, v in items]
+    return S(["Measure each object on a ruler, one at a time. One end on 0.", "Read the closest mark. Say it: “The ___ is ___ long.”",
+              "Write each length in its row of the table."],
+             ["Draw the table: object, then length.", "Fill one row for each object you measure."], "“One object, one row.”",
+             [TABLE([col], names, [["?"] for _ in names], corner="Object", answers=vals), RUL(vals[0], unit=u, length=12 if u == "in" else 15)])
+
+
+def _read(names, vals, u, q, ans, corner="Object"):
+    col = _IN if u == "in" else _CM
+    return S(["Cut a paper strip for each length in the table.", q], ["Draw a bar for each row, from the same start.", f"Compare the bars: {ans}."],
+             "“Read across: name, then length.”", [TABLE([col], names, [[v] for v in vals], corner=corner), NL(0, max(vals) + 1, 1, marks=vals)])
+
+
+sup(L, {
+    "prereq": [
+        S(["Read the table: find Noor’s row.", "Read across to the number: 6."], ["Point to Noor, slide your finger right: 6."], "“Find the row. Read across.”",
+          [TABLE(["Toys"], ["Ali", "Noor"], [[4], [6]], corner="Name")]),
+        S(["Lay the crayon on a ruler. One end on 0.", "Count the inch spaces: 3."], ["Draw a ruler line. Shade 3 spaces."], "“Start at 0. Count the spaces.”",
+          [RUL(3, unit="in", length=6, obj="crayon"), NL(0, 4, marks=[3])]),
+        S(["Lay the marker on a ruler. The end is between 3 and 4.", "It is closer to 4: about 4 inches."], ["Draw 3 and 4 with a half way mark. The end is past half way."],
+          "“Which mark is closer?”", [RUL(3.75, unit="in", length=6, obj="stick"), NL(3, 4, 1, marks=[4])]),
+    ],
+    "ido": [_meas([("A pencil", 6), ("B crayon", 3), ("C eraser", 2)], "in"),
+            _read(["pencil", "crayon", "eraser"], [6, 3, 2], "in", "Line up the strips: the pencil strip is longest.", "the pencil (6) is longest"),
+            S(["Give 4 children a card each: 9, 9, 10, 9.", "Stand up if your card says 9: 3 children."], ["Tick each 9 in the table. Count the ticks: 3."],
+              "“Touch each 9 and count.”", [TABLE([_IN], ["Omar", "Sara", "Ali", "Noor"], [[9], [9], [10], [9]], corner="Name"), TALLY(["9 inches", "10 inches"], [3, 1])])],
+    "wedo": [_meas([("A ribbon", 8), ("B stick", 5), ("C glue", 7)], "cm"),
+             _read(["Omar", "Sara", "Ali", "Noor"], [5, 7, 4, 7], "in", "Line up the strips: Ali’s strip is shortest.", "Ali (4) is shortest", "Name"),
+             S(["Give 4 children a card each: 5, 7, 4, 7.", "Stand up if your card says 7: 2 children."], ["Tick each 7 in the table. Count: 2."], "“Touch each 7 and count.”",
+               [TABLE([_IN], ["Omar", "Sara", "Ali", "Noor"], [[5], [7], [4], [7]], corner="Name")]),
+             S(["Write each length on a sticky note: 6, 4, 6, 5, 6.", "Sort the notes into piles: 4, 5 and 6.", "Count each pile: 1, 1, 3."],
+               ["Make a tally for 4, 5 and 6. Then write the totals."], "“Sort, then count each pile.”",
+               [TALLY(["4 in", "5 in", "6 in"], [1, 1, 3]), TABLE(["How many"], ["4", "5", "6"], [["?"], ["?"], ["?"]], corner=_IN, answers=[1, 1, 3])])],
+    "youdo": [_meas([("A straw", 4), ("B crayon", 3)], "in"),
+              _read(["eraser", "glue", "ribbon"], [4, 8, 10], "cm", "Line up the strips: the ribbon strip is longest.", "the ribbon (10) is longest"),
+              S(["Find the marker row in the table.", "Read across: 5 inches."], ["Point to marker, slide your finger right: 5."], "“Find the row. Read across.”",
+                [TABLE([_IN], ["brush", "marker", "straw"], [[7], [5], [6]], corner="Object")]),
+              _meas([("A eraser", 4), ("B crayon", 7), ("C stick", 9)], "cm"),
+              S(["Write each length on a sticky note: 3, 5, 3, 4, 3.", "Sort into piles: 3, 4 and 5. Count each pile: 3, 1, 1."],
+                ["Make a tally for 3, 4 and 5. Then write the totals."], "“Sort, then count each pile.”",
+                [TALLY(["3 in", "4 in", "5 in"], [3, 1, 1]), TABLE(["How many"], ["3", "4", "5"], [["?"], ["?"], ["?"]], corner=_IN, answers=[3, 1, 1])]),
+              S(["Cut strips of 8 and 6 inches. Line up the ends.", "Measure the part that sticks out: 2 inches."], ["Draw 2 bars from the same start. The gap is 8 − 6 = 2."],
+                "“How much longer: find the gap.”", [CMP("Hamad", 6, "Mariam", 8, "inches", answer=2), TABLE([_IN], ["Mariam", "Hamad"], [[8], [6]], corner="Name")]),
+              S(["Sort the 5 lengths: 24, 25, 24, 24, 23.", "The biggest pile is 24: 3 children."], ["Tally each length. The longest tally is 24."], "“Most children: the biggest pile.”",
+                [TABLE([_IN], ["Yusuf", "Fatima", "Hamad", "Sara", "Ali"], [[24], [25], [24], [24], [23]], corner="Name"), TALLY(["23", "24", "25"], [1, 3, 1])]),
+              S(["Cut strips of 7 and 4 inches. Line up the ends.", "Measure the gap: 3 inches."], ["Draw 2 bars from the same start. The gap is 7 − 4 = 3."],
+                "“How much shorter: find the gap.”", [CMP("crayon", 4, "pencil", 7, "inches", answer=3), TABLE([_IN], ["pencil", "crayon"], [[7], [4]], corner="Object")])],
+    "exit": [_meas([("A pencil", 5), ("B crayon", 4)], "in"),
+             _read(["key", "spoon", "brush"], [3, 6, 7], "in", "Line up the strips: the key strip is shortest.", "the key (3) is shortest")],
+})
+
+warm(L, [
+    W("In this box we count the money.", ["Start with 25.", "Count on: 30, 31.", "Write 31 dirhams."],
+      "Count the biggest coins first, then count on.", "Frame: “There are ___ dirhams.”", "Real coins. Touch each one as you count.",
+      "Writing 3 (coins). Response: “Read the value on each coin.”", [MONEY(coins=[25, 5, 1])],
+      S(["Lay out 25, 5 and 1 dh.", "Count on: 25, 30, 31."], ["Draw the coins. Jump on a number line: 25, 30, 31."], "“Big coins first. Count on.”",
+        [MONEY(coins=[25, 5, 1]), NL(20, 35, 1, labels=[20, 25, 30, 35], marks=[25, 30, 31])])),
+    W("In this box we count in 5s.", ["Say 25, 30, 35.", "Each time add 5.", "Next is 40."], "Counting in 5s: each number is 5 more.",
+      "Frame: “After 35 comes ___.”", "Hop on a number line in 5s.", "Writing 36. Response: “We count in 5s. 35 and 5 more.”", [NL(20, 45, 5, marks=[40])],
+      S(["Hold up hands: 5 fingers each. Count: 25, 30, 35, 40."], ["Draw a number line in 5s. Jump from 35 to 40."], "“5 more each time.”",
+        [NL(20, 45, 5, marks=[25, 30, 35, 40])])),
+    W("In this box we find 5 × 7.", ["7 groups of 5.", "Count in 5s: 5, 10 ... 35.", "Write 35."],
+      "5 × 7 is 7 equal groups of 5.", "Frame: “7 groups of 5 is ___.”", "Count in 5s on fingers.",
+      "Writing 12 (5 + 7). Response: “× means groups. Count in 5s.”", [EQ(7, 5), ARR(7, 5)],
+      S(["Make 7 groups of 5 counters.", "Count in 5s: 5, 10 ... 35."], ["Draw 7 rows of 5 dots."], "“7 fives is 35.”", [ARR(7, 5)])),
+    W("In this box we take 4 tens from 65.", ["65 is 6 tens and 5 ones.", "Take away 4 tens: 2 tens.", "The ones stay 5: 25."],
+      "Taking away tens changes only the tens digit.", "Frame: “6 tens take away 4 tens is 2 tens.”", "Build 65 with base 10. Take away 4 rods.",
+      "Writing 61 (took 4 ones). Response: “40 is 4 tens. Take 4 rods.”", [BUN(65), COL("-", 65, 40)],
+      S(["Build 65. Take away 4 rods.", "Count: 2 rods and 5 cubes, 25."], ["Draw 6 sticks and 5 dots. Cross out 4 sticks."], "“Only the tens change.”",
+        [BUN(65), COL("-", 65, 40)])),
+])

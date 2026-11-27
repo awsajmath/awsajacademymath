@@ -308,3 +308,81 @@ L["warm4"] = [
          a="59 stickers (34 + 25 = 59)", slide="Ali has 34 stickers. Ali gets 25 more. How many now?", strand="Word problems", when="last week", calc=False),
 ]
 L["student_intro"] = "In this lesson we will count in 3s. We will use the 3 times table to multiply and divide."
+
+
+# ---- 27 Nov (G2 gaps, half B): Visual / concrete support card on every problem; tools on every problem;
+# teacher wording and pre-loaded tools for each of the 4 warm-up boxes (defs/_g2b.py)
+from defs._g2b import S, sup, W, warm, NL, EQ, ARR, BUN, MCH, CLK, MONEY, RUL, COL, PW, HUND
+
+
+def _j3(n):
+    return [[3 * i, 3 * i + 3, "+3"] for i in range(n)]
+
+
+def _g3(n, item="counters"):
+    return S([f"Make {n} groups of 3 {item}.", f"Count in 3s: {', '.join(str(3 * i) for i in range(1, n + 1))}."],
+             [f"Draw {n} jumps of 3 on a number line.", f"You land on {3 * n}."], f"“{n} groups of 3 is {3 * n}. {n} × 3 = {3 * n}.”",
+             [EQ(n, 3), MCH(3, n), NL(0, 3 * n, 3, labels="all", jumps=_j3(n))])
+
+
+def _use12(n):
+    extra = n - 12
+    sign = "+" if extra > 0 else "−"
+    return S([f"Make 12 groups of 3: 36.", f"{'Add' if extra > 0 else 'Take away'} {abs(extra)} more group{'s' if abs(extra) > 1 else ''} of 3: 36 {sign} {abs(extra) * 3} = {n * 3}."],
+             [f"Draw an array: 3 rows of {n}. Split it after 12 columns.", f"12 × 3 = 36 and {abs(extra)} × 3 = {abs(extra) * 3}."], "“Use the fact you know. Add or take away groups of 3.”",
+             [ARR(3, max(n, 12), split=min(n, 12)), NL(30, 48, 3, labels="all", marks=[36, n * 3])])
+
+
+sup(L, {
+    "prereq": [
+        S(["Hop a counter on a number line in 3s: 12, 15, 18, 21."], ["Draw jumps of 3 from 12."], "“3 more each time.”",
+          [NL(12, 21, 1, labels=[12, 15, 18, 21], jumps=[[12, 15, "+3"], [15, 18, "+3"], [18, 21, "+3"]])]),
+        _g3(5), _g3(4),
+    ],
+    "ido": [S(["Build an array: 4 columns of 3 counters.", "Count: 12. Turn it: 3 rows of 4, still 12.", "Share 12 into groups of 3: 4. Into groups of 4: 3."],
+              ["Draw the array. Write 4 × 3, 3 × 4, 12 ÷ 3, 12 ÷ 4."], "“One array, 4 facts.”", [ARR(3, 4), MCH(3, 4)]),
+            S(["Make 10 groups of 3: 30. Make 2 more groups of 3: 6.", "Put them together: 36."], ["Draw an array 3 × 12. Split it after 10 columns.", "30 + 6 = 36."],
+              "“12 is 10 and 2.”", [ARR(3, 12, split=10), MCH(3, 12)])],
+    "wedo": [S(["Hop in 3s on a floor number line from 0 to 36.", "Say the missing numbers: 9, 15, 21, 24, 30, 36."], ["Draw jumps of 3. Write each number."],
+               "“3 more each time.”", [NL(0, 36, 3, labels="all", jumps=_j3(12)), MCH(3)]),
+             _g3(7),
+             S(["Put a counter on every 3rd square of a 1 to 30 square: 3, 6, 9 ...", "Say them as you go."], ["Shade 3, 6, 9 ... 30."], "“Skip 2, shade the 3rd.”",
+               [HUND(window=[1, 30], multiples=3)]),
+             S(["Count in 3s on fingers to 27: 9 fingers.", "Share 18 into 3s: 6 groups. Count in 3s to 30: 10."], ["Use a 3s number line for each one."], "“Count in 3s to find the missing number.”",
+               [MCH(3), NL(0, 30, 3, labels="all")])],
+    "youdo": [_g3(5),
+              S(["Hop in 3s from 0: 3, 6, 9, 12, 15, 18, 21."], ["Draw jumps of 3. Write the missing numbers."], "“3 more each time.”",
+                [NL(0, 21, 3, labels="all", jumps=_j3(7)), MCH(3)]),
+              S(["Make 2, 6 and 10 groups of 3.", "Count each: 6, 18, 30."], ["Draw a 3s number line. Mark 2, 6 and 10 jumps."], "“Count in 3s.”",
+                [MCH(3), NL(0, 30, 3, labels="all", marks=[6, 18, 30])]),
+              S(["Build an array: 3 rows of 5.", "5 × 3 = 15. Share 15 into groups of 3: 5."], ["Draw the array. Write a × fact and a ÷ fact."], "“One array, a × and a ÷ fact.”",
+                [ARR(3, 5), MCH(3, 5)]),
+              S(["5 groups of 3: 15. 8 groups of 3: 24.", "0 groups of 3: nothing. 0."], ["Use a 3s number line for each one."], "“How many 3s?”",
+                [MCH(3), NL(0, 24, 3, labels="all", marks=[15, 24])]),
+              _g3(6),
+              S(["Make 7 packets of 3 stickers: 21.", "Make 3 packets of 9: 27. Eva has more."], ["Draw 7 groups of 3 and 3 groups of 9. Compare 21 and 27."],
+                "“Find both, then compare.”", [EQ(7, 3, item="stickers"), EQ(3, 9, item="stickers")]),
+              S(["Make 12 groups of 3: 36.", "Add 1 group: 39. Take 1 group: 33. 15 groups: 36 + 9 = 45."], ["Draw an array 3 × 12. Add or cover columns."],
+                "“Use 12 × 3. Add or take away 3s.”", [ARR(3, 13, split=12), MCH(3, 12)])],
+    "exit": [S(["Build an array: 6 columns of 3.", "6 × 3 = 18. Share 18 into 3s: 6."], ["Draw the array. Write a × fact and a ÷ fact."], "“One array, a × and a ÷ fact.”",
+               [ARR(3, 6), MCH(3, 6)]),
+             _use12(14)],
+})
+
+warm(L, [
+    W("In this box we read the time.", ["The long hand points to 12: o’clock.", "The short hand points to 2.", "2 o’clock."], "When the long hand points to 12, it is o’clock.",
+      "Frame: “It is ___ o’clock.”", "Use a real clock.", "Saying half past 2. Response: “The long hand is on 12.”", [CLK("2:00", digital=False, hands=True)],
+      S(["Set a toy clock: long hand on 12, short hand on 2."], ["Draw a clock with the long hand on 12."], "“Long hand on 12: o’clock.”", [CLK("2:00", digital=False, hands=True)])),
+    W("In this box we count the money.", ["Start with 25.", "Count on: 35, 45, 46, 47.", "Write 47 dirhams."], "Count the biggest coins first, then count on.",
+      "Frame: “There are ___ dirhams.”", "Real coins. Touch each one as you count.", "Writing 5 (coins). Response: “Read the value on each coin.”",
+      [MONEY(coins=[25, 10, 10, 1, 1])],
+      S(["Lay out 25, 10, 10, 1 and 1 dh.", "Count on: 25, 35, 45, 46, 47."], ["Draw the coins. Jump on a number line."], "“Big coins first. Count on.”",
+        [MONEY(coins=[25, 10, 10, 1, 1]), NL(20, 50, 5, marks=[25, 35, 45, 47])])),
+    W("In this box we measure the pencil.", ["Put one end on 0.", "Read the number at the other end.", "7 cm."], "Start at 0, count the cm spaces.",
+      "Frame: “The pencil is ___ cm long.”", "Measure a real pencil.", "Starting at 1. Response: “Line up the end with 0.”", [RUL(7, obj="pencil")],
+      S(["Lay a real pencil on a ruler at 0.", "Count the cm spaces: 7."], ["Draw a ruler line. Shade 7 spaces."], "“Start at 0. Count the spaces.”", [RUL(7, obj="pencil")])),
+    W("In this box we add 25 stickers to 34.", ["34 + 25.", "Ones: 4 + 5 = 9. Tens: 3 + 2 = 5.", "59 stickers."], "Gets more means add.",
+      "Frame: “Ali has ___ stickers now.”", "Build 34 and 25 with base 10.", "Subtracting. Response: “More: add.”", [COL("+", 34, 25), PW("?", [34, 25], "stickers", answer=59)],
+      S(["Build 34 and 25. Count the tens: 5. Count the ones: 9."], ["Draw a bar of 34 and a bar of 25 end to end. The whole is 59."], "“More stickers: add.”",
+        [BUN(59), PW("?", [34, 25], "stickers", answer=59)])),
+])

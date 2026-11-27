@@ -234,3 +234,93 @@ attach(L, {
 })
 
 keep_amounts(L)
+
+
+# ---- 27 Nov (G2 gaps, half B): Visual / concrete support card on every problem; tools on every problem;
+# teacher wording and pre-loaded tools for each of the 4 warm-up boxes (defs/_g2b.py)
+from defs._g2b import S, sup, W as Wn, warm, NL, EQ, ARR, BUN, PW, MONEY, COL
+
+
+def _qd(q, d):
+    return f"QR {q} and {d} dh" if d else f"QR {q}"
+
+
+def _coins(d):
+    out = []
+    for c in (50, 25, 10, 5, 1):
+        while d >= c: out.append(c); d -= c
+    return out
+
+
+def _sub(q1, d1, q2, d2):
+    t = (q1 * 100 + d1) - (q2 * 100 + d2)
+    rq, rd = divmod(t, 100)
+    ex = d1 < d2
+    if ex:
+        steps = [f"Make {_qd(q1, d1)} with play notes and coins.", f"Not enough dirhams: change QR 1 for 100 dh. Now QR {q1 - 1} and {d1 + 100} dh.",
+                 f"Take away QR {q2} and {d2} dh. Count what is left: {_qd(rq, rd)}."]
+    else:
+        steps = [f"Make {_qd(q1, d1)} with play notes and coins.", f"Take away QR {q2}: QR {q1 - q2} is left.", f"Take away {d2} dh: {d1 - d2} dh is left. {_qd(rq, rd)}."]
+    return S(steps,
+             [f"Draw a bar: {_qd(q1, d1)}. Cut off {_qd(q2, d2)}.", f"The part left is {_qd(rq, rd)}."],
+             "“Take away the riyals, then the dirhams. Change QR 1 for 100 dh if you need to.”" if ex else "“Take away the riyals. Take away the dirhams.”",
+             [MONEY(coins=_coins(d1), bills=[1] * q1), PW(_qd(q1, d1), [_qd(q2, d2), "?"], "QR", answer=_qd(rq, rd))])
+
+
+def _on(q1, q2, d2):
+    gap = 100 - d2
+    rq = q1 - q2 - 1
+    ans = _qd(rq, gap) if rq else f"{gap} dh"
+    return S([f"Put QR {q2} and {d2} dh on the table.", f"Add coins to make the next riyal: {gap} dh.", f"Add QR {rq} to reach QR {q1}. In all: {ans}." if rq else f"You reach QR {q1}. The difference is {ans}."],
+             [f"Draw a number line from QR {q2} and {d2} dh to QR {q1}.", f"Jump {gap} dh to QR {q2 + 1}" + (f", then QR {rq}." if rq else ".")],
+             "“Count on to the next riyal, then in riyals.”", [MONEY(coins=_coins(d2), bills=[1] * q2), NL(q2, q1, 1, labels="all")])
+
+
+sup(L, {
+    "prereq": [
+        S(["Make 100 dh with ten 10 dh coins.", "Take away 4 coins: 60 dh."], ["Jump back 4 tens from 100: 90, 80, 70, 60."], "“10 tens take away 4 tens is 6 tens.”",
+          [NL(0, 100, 10, jumps=[[100, 60, "−40"]]), BUN(100)]),
+        S(["Put a QR 1 note next to two 50 dh coins.", "They are worth the same: 100 dh."], ["Draw QR 1 = 50 dh + 50 dh."], "“QR 1 is 100 dirhams.”",
+          [MONEY(coins=[50, 50], bills=[1])]),
+        S(["Lay out 7 QR 1 notes. Take away 3.", "4 are left: QR 4."], ["Draw 7 notes. Cross out 3."], "“7 take away 3 is 4.”", [MONEY(bills=[1] * 7)]),
+    ],
+    "ido": [_sub(5, 50, 2, 10), _sub(6, 20, 2, 50), _on(5, 3, 65)],
+    "wedo": [
+        S(["Make QR 8 with notes. Take away QR 5: QR 3.", "Change QR 1 for 100 dh. Take away 75 dh: 25 dh.", "QR 2 and 25 dh is left."],
+          ["Draw a number line: jump back QR 5 from QR 8 to QR 3.", "Jump back 75 dh to QR 2 and 25 dh."], "“Take the riyals. Then take the dirhams.”",
+          [MONEY(bills=[1] * 8), NL(2, 8, 1, labels="all")]),
+        _sub(4, 80, 2, 65), _sub(3, 50, 1, 60)],
+    "youdo": [_sub(7, 90, 4, 40), _sub(5, 75, 2, 50),
+              S(["Make 85 dh with coins. Change a 10 dh coin for ten 1 dh coins.", "Take away 37 dh. 48 dh is left."], ["Write the column: 85 − 37. 15 − 7 = 8, 7 − 3 = 4."],
+                "“Not enough ones: exchange a ten.”", [COL("-", 85, 37), MONEY(coins=[50, 25, 10])]),
+              S(["Make QR 8 and 86 dh. Take away QR 7 and 96 dh.", "Not enough dirhams: change QR 1 for 100 dh. 186 − 96 = 90 dh."],
+                ["Draw the bar: whole QR 8 and 86 dh, part QR 7 and 96 dh.", "Count on from QR 7 and 96 dh: 4 dh to QR 8, then 86 dh. 90 dh."],
+                "“Count on to the next riyal, then on.”", [PW("QR 8 and 86 dh", ["QR 7 and 96 dh", "?"], "QR", answer="90 dh"), MONEY(coins=[50, 25, 10, 1], bills=[1] * 8)]),
+              _sub(3, 50, 1, 60),
+              S(["Make QR 6 with notes. Change QR 1 for 100 dh.", "Take away QR 2 and 40 dh. QR 3 and 60 dh is left."], ["Count on from QR 2 and 40 dh: 60 dh to QR 3, then QR 3 more."],
+                "“QR 6 − QR 2 is QR 4, but we also take 40 dh.”", [MONEY(bills=[1] * 6), PW("QR 6", ["QR 2 and 40 dh", "?"], "QR", answer="QR 3 and 60 dh")]),
+              S(["Make QR 10. Pay QR 4 and 50 dh, then QR 2 and 25 dh.", "Count what is left: QR 3 and 25 dh."], ["Draw a bar of QR 10. Cut off both prices.", "Or add the prices first: QR 6 and 75 dh."],
+                "“Take away one price at a time.”", [MONEY(bills=[10]), PW("QR 10", ["QR 4 and 50 dh", "QR 2 and 25 dh", "?"], "QR", answer="QR 3 and 25 dh")]),
+              _on(5, 4, 85)],
+    "exit": [_sub(6, 75, 2, 40), _sub(4, 80, 1, 90)],
+})
+
+warm(L, [
+    Wn("In this box we subtract 30 from 90.", ["90 is 9 tens.", "Take away 3 tens: 6 tens.", "Write 60."], "9 − 3 = 6, so 9 tens − 3 tens = 6 tens.",
+       "Frame: “9 tens take away 3 tens is ___ tens.”", "Give 9 rods. Take away 3.", "Writing 87 (took 3 ones). Response: “30 is 3 tens.”",
+       [BUN(90), NL(0, 100, 10, jumps=[[90, 60, "−30"]])],
+       S(["Lay out 9 rods. Take away 3. Count: 60."], ["Jump back 3 tens from 90: 80, 70, 60."], "“9 − 3 = 6, so 90 − 30 = 60.”", [BUN(90)])),
+    Wn("In this box we count riyals and dirhams.", ["Count the notes: QR 2.", "Count the coins: 50, 60 dh.", "QR 2 and 60 dh."], "Count the riyals, then the dirhams.",
+       "Frame: “It is QR ___ and ___ dh.”", "Play notes and coins.", "Adding 2 + 50 + 10 = 62. Response: “Riyals and dirhams are different. Count each.”",
+       [MONEY(coins=[50, 10], bills=[1, 1])],
+       S(["Sort the money: notes in one pile, coins in another.", "Count the notes: QR 2. Count the coins: 60 dh."], ["Draw 2 notes and 2 coins. Write QR 2 and 60 dh."],
+         "“Riyals first, then dirhams.”", [MONEY(coins=[50, 10], bills=[1, 1])])),
+    Wn("In this box we find 100 − 35.", ["Count on from 35 to 40: 5.", "Count on from 40 to 100: 60.", "5 + 60 = 65."], "100 − 35 is the bond: 35 and 65 make 100.",
+       "Frame: “35 and ___ make 100.”", "Use a 100 bead string or a number line.", "Writing 75 (forgot the ones). Response: “35 to 40 is 5 more.”",
+       [NL(30, 100, 5, jumps=[[35, 40, "+5"], [40, 100, "+60"]]), PW(100, [35, "?"], answer=65)],
+       S(["Put a counter on 35. Hop to 40: 5. Hop to 100 in 10s: 60.", "Add the hops: 65."], ["Draw a bar of 100. Mark 35. The rest is 65."], "“Count on to the next ten, then to 100.”",
+         [PW(100, [35, "?"], answer=65)])),
+    Wn("In this box we find 6 × 5.", ["6 groups of 5.", "Count in 5s: 5, 10 ... 30.", "Write 30."], "6 × 5 is 6 equal groups of 5.", "Frame: “6 groups of 5 is ___.”",
+       "Count in 5s on fingers.", "Writing 11 (6 + 5). Response: “× means groups.”", [EQ(6, 5), ARR(6, 5)],
+       S(["Make 6 groups of 5 counters. Count in 5s."], ["Draw 6 rows of 5 dots."], "“6 fives is 30.”", [ARR(6, 5)])),
+])

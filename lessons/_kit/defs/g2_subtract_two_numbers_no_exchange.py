@@ -25,7 +25,7 @@ L = dict(
     student_intro="In this lesson we will subtract two numbers in columns. We start with the ones.",
     warm4=[
         W(big("9 − 4 ="), "5", "9 − 4 = ___", "Subtract facts", "fluency", calc=True),
-        W(big("341 + 236 ="), "577", "341 + 236 = ___", "Add in columns", "last week", calc=True),
+        W(big("41 + 36 ="), "77", "41 + 36 = ___", "Add in columns", "last week", calc=True),
         W(f'Count the money.{vis(coins_svg([25, 25, 10, 1], grade=GR))}{fr(BOX + " dirhams")}', "61 dirhams",
           "Count the money: 25, 25, 10 and 1 dirham.", "Money", "last month"),
         W(f'Write the number.{vis(svg.base10_hto(3, 0, 6))}{fr(BOX)}', "306", "Write the number: 3 hundreds, 0 tens, 6 ones.",
@@ -199,3 +199,70 @@ finish(L, {
           "Writing only the answer. Note it: ask for the reason.", tools=[sub_tool(579, 236)], reveals="Explains no exchange."),
     ],
 })
+
+
+# ---- 27 Nov (G2 gaps, half B): Visual / concrete support card on every problem; tools on every problem;
+# teacher wording and pre-loaded tools for each of the 4 warm-up boxes (defs/_g2b.py)
+from defs._g2b import S, sup, W as Wn, warm, NL, BUN, PV, COL, CMP, TF, MONEY
+
+
+def _cs(a, b, first=None):
+    r = a - b
+    ds = [(a // 100, b // 100, "hundreds"), (a // 10 % 10, b // 10 % 10, "tens"), (a % 10, b % 10, "ones")]
+    cols = ", ".join(f"{n} {x} − {y} = {x - y}" for x, y, n in reversed(ds) if x or y)
+    return S([first or f"Build {a} with base 10 on a place value chart.", f"Take away {b}, one column at a time: {cols}.", f"Count what is left: {r}."],
+             [f"Draw {a} as squares, sticks and dots.", f"Cross out {b}. Count the rest: {r}."], "“Ones first, then tens, then hundreds. Each top digit is big enough.”",
+             [PV(a), COL("-", a, b)])
+
+
+sup(L, {
+    "prereq": [
+        S(["Build 769 with base 10.", "Count the rods: 6 tens."], ["Draw H T O. Write 7, 6, 9. Circle the tens digit."], "“The middle digit is the tens.”", [PV(769)]),
+        S(["Put 8 counters in a ten frame. Take away 4.", "4 are left."], ["Draw 8 dots. Cross out 4."], "“8 take away 4 is 4.”", [TF(8), NL(0, 10, jumps=[[8, 4, "−4"]])]),
+        _cs(79, 24),
+    ],
+    "ido": [_cs(438, 325, "Build only 438 with base 10."), _cs(652, 340, "Make 652 with place value counters.")],
+    "wedo": [_cs(586, 243),
+             S(["Build 476. Take away 52: 5 tens and 2 ones, not 5 hundreds.", "424 is left."], ["Write 52 under the tens and ones columns.", "476 − 52 = 424."],
+               "“Line up the ones under the ones.”", [PV(476), COL("-", 476, 52)]),
+             _cs(758, 433, "Build 758. Find each missing digit by taking away column by column."),
+             S(["Build 365 and 142. Line them up by place value.", "Find the gap: 365 − 142 = 223."], ["Draw 2 bars: 365 and 142. The gap is 223."],
+               "“Difference: subtract.”", [CMP("142", 142, "365", 365, answer=223), COL("-", 365, 142)])],
+    "youdo": [_cs(764, 231),
+              S(["Build 58. Take away 23: 35.", "Build 697. Take away 254: 443."], ["Draw each number. Cross out the part you take away."], "“Ones first.”",
+                [COL("-", 58, 23), COL("-", 697, 254)]),
+              _cs(975, 605),
+              S(["Build 849. Take away 36: 3 tens and 6 ones.", "The 8 hundreds stay. 813: True."], ["Write 36 under the tens and ones. Subtract each column."],
+                "“36 has no hundreds. The hundreds stay.”", [PV(849), COL("-", 849, 36)]),
+              S(["Write each one in columns. Look at the top and bottom digits.", "685 − 432 and 394 − 160: every top digit is big enough."],
+                ["Circle any column where the top digit is smaller: 1 − 8 and 2 − 7 need an exchange."], "“Top digit big enough in every column: no exchange.”",
+                [COL("-", 685, 432), COL("-", 394, 160)]),
+              S(["Cut a rope (or bar) of 386 cm. Cut off 154 cm.", "Measure what is left: 232 cm."], ["Draw a bar of 386. Cut off 154. The rest is 232."],
+                "“Cuts off: subtract.”", [COL("-", 386, 154), PV(386)]),
+              S(["Build 867. Take away digits to find 543: the bottom number is 324.", "Check: 543 + 324 = 867."], ["Write the column. Fill each missing digit. Add back to check."],
+                "“Subtract, then add back to check.”", [COL("-", 867, 324), COL("+", 543, 324)]),
+              S(["Build 486. Take away 125: 361.", "Take away 140: 221 books left."], ["Draw a bar of 486. Cut off 125, then 140. 221 is left."], "“One day at a time.”",
+                [COL("-", 486, 125), COL("-", 361, 140)])],
+    "exit": [_cs(678, 345),
+             S(["Build 579. Take away 236.", "9 − 6, 7 − 3, 5 − 2: every top digit is big enough. 343."], ["Write the columns. Tick each column: top bigger than bottom."],
+               "“No exchange because each top digit is bigger.”", [PV(579), COL("-", 579, 236)])],
+})
+
+warm(L, [
+    Wn("In this box we subtract 4 from 9.", ["Start at 9.", "Count back 4: 8, 7, 6, 5.", "Write 5."], "Take away means count back.", "Frame: “9 take away 4 is ___.”",
+       "Use 9 counters.", "Writing 13 (added). Response: “The sign is minus. Take away.”", [TF(9)],
+       S(["Put 9 counters in a ten frame. Take away 4.", "Count: 5."], ["Jump back 4 from 9 on a number line."], "“9 take away 4 is 5.”",
+         [TF(9), NL(0, 10, jumps=[[9, 5, "−4"]])])),
+    Wn("In this box we add 41 and 36.", ["Ones: 1 + 6 = 7.", "Tens: 4 + 3 = 7.", "Write 77."], "Add the ones, then the tens.", "Frame: “4 tens and 3 tens is 7 tens.”",
+       "Build both numbers with base 10.", "Writing 47 (added 6 only). Response: “36 has 3 tens.”", [COL("+", 41, 36)],
+       S(["Build 41 and 36. Count the tens: 7. Count the ones: 7."], ["Draw sticks and dots for both. Count: 77."], "“Tens with tens. Ones with ones.”",
+         [BUN(77), COL("+", 41, 36)])),
+    Wn("In this box we count the money.", ["Start with 25: 25, 50.", "Count on: 60, 61.", "Write 61 dirhams."], "Count the biggest coins first, then count on.",
+       "Frame: “There are ___ dirhams.”", "Real coins. Touch each one as you count.", "Writing 4 (coins). Response: “Read the value on each coin.”",
+       [MONEY(coins=[25, 25, 10, 1])],
+       S(["Lay out 25, 25, 10 and 1 dh.", "Count on: 25, 50, 60, 61."], ["Draw the coins. Jump on a number line: 25, 50, 60, 61."], "“Big coins first. Count on.”",
+         [MONEY(coins=[25, 25, 10, 1]), NL(0, 65, 5, marks=[25, 50, 60, 61])])),
+    Wn("In this box we write a number with 0 tens.", ["3 hundreds: write 3.", "0 tens: write 0.", "6 ones: write 6. 306."], "A 0 holds the tens place.",
+       "Frame: “3 hundreds, 0 tens and 6 ones is ___.”", "Build it on a place value chart.", "Writing 36. Response: “Hold the tens place with 0.”", [PV(306)],
+       S(["Put 3 flats and 6 cubes on a place value chart.", "The tens column is empty: 0."], ["Draw H T O. Write 3, 0, 6."], "“0 means no tens.”", [PV(306)])),
+])

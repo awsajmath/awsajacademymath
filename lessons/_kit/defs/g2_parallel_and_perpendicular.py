@@ -232,3 +232,85 @@ attach(L, {
           "Read the question aloud.", "Read aloud.", "Perpendicular lines that meet at a slant. Note it for tomorrow.", reveals="Draws and checks both kinds of lines."),
     ],
 })
+
+
+# ---- 27 Nov (G2 gaps, half B): Visual / concrete support card on every problem; tools on every problem;
+# teacher wording and pre-loaded tools for each of the 4 warm-up boxes (defs/_g2b.py)
+from defs._g2b import S, sup, W as Wn, warm, COL, BUN, SH2, ANG, GRID, CV, NL
+
+_PAR = S(["Lay 2 pencils on the table like train tracks.", "Slide a ruler between them: the gap stays the same.", "They never meet: parallel."],
+         ["On squared paper, count the squares between the lines at both ends.", "The same number of squares: parallel."],
+         "“Parallel lines stay the same distance apart. They never meet.”", [GRID(9, 5)])
+_PER = S(["Lay 2 pencils so they meet like the corner of a book.", "Fit the corner of a paper square in the angle: it fits."],
+         ["Draw the 2 lines. Draw a small square in the corner where they meet."], "“Perpendicular lines meet at a right angle.”", [ANG(90), GRID(9, 5)])
+
+
+def _not_par():
+    return S(["Lay 2 pencils with one end closer together.", "Slide a ruler between them: the gap gets smaller.", "If you make them longer, they meet: not parallel."],
+             ["On squared paper, count the squares between the lines at each end.", "The numbers are different: not parallel."],
+             "“The gap changes, so they are not parallel.”", [GRID(9, 5)])
+
+
+sup(L, {
+    "prereq": [
+        S(["Fit the corner of a paper square into each angle.", "It fits exactly in B: a right angle."], ["Draw a small square in the corner of B."],
+          "“A right angle is a square corner.”", [ANG(90)]),
+        S(["Fit a paper square corner into each corner of a rectangle.", "All 4 corners fit: 4 right angles."], ["Draw the rectangle. Draw a small square in each corner."],
+          "“A rectangle has 4 square corners.”", [SH2(["rectangle"], ["angles"])]),
+        S(["Lay a pencil flat on the table, like the floor.", "It goes side to side: horizontal."], ["Draw a horizon line across the page: flat like the line."],
+          "“Horizontal is flat, like the floor.”", [GRID(9, 5)]),
+    ],
+    "ido": [_PAR, _not_par(), _PER],
+    "wedo": [
+        S(["Check each pair with a ruler: slide it along the gap.", "A and C keep the same gap: parallel."], ["Count the squares between each pair at both ends."],
+          "“Same gap at both ends: parallel.”", [GRID(9, 5)]),
+        S(["Lay a ruler on the line. Slide it, keeping it straight, to a new place.", "Draw along it: 2 across, 3 up, the same as the first line."],
+          ["Count the squares the line goes: 2 across, 3 up.", "Draw a new line with the same moves."], "“Same moves on the grid: parallel.”", [GRID(9, 5)]),
+        S(["Lay 2 straws that do not touch.", "Push one straw longer until they meet. Check the corner with a paper square: it fits."],
+          ["Draw the lines longer with dashes until they meet.", "Draw the right angle square."], "“Make them longer. Do they meet at a right angle?”", [ANG(90)]),
+    ],
+    "youdo": [
+        _PAR, _PER,
+        S(["Lay a ruler along the line. Slide it up or down, keeping it flat.", "Draw a new flat line."], ["Count the squares: the new line stays the same number of rows away."],
+          "“Same gap all the way: parallel.”", [GRID(9, 5)]),
+        S(["Make train tracks with 2 straws: parallel.", "Make a letter L with 2 straws: perpendicular."], ["Draw = for parallel. Draw L for perpendicular."],
+          "“= is parallel. L is perpendicular.”", [GRID(6, 5), ANG(90)]),
+        S(["Fit a paper square corner into the corners of each shape.", "Where it fits, the 2 sides are perpendicular."], ["Draw a small square in each right angle you find."],
+          "“A right angle means perpendicular sides.”", [SH2(["square", "equilateral triangle", "right triangle", "parallelogram", "rectangle", "hexagon"], ["angles"])]),
+        S(["Hold a ruler upright on the line. Turn it until a paper square fits the corner.", "Draw along the ruler: a flat line across."],
+          ["Draw a line across the up and down line. Draw the right angle square."], "“Up and down meets flat at a right angle.”", [GRID(9, 5), ANG(90)]),
+        S(["Lay a long straw and a short straw like train tracks.", "Slide a ruler between: the gap stays the same."], ["Count the squares between the lines at both ends of the short line."],
+          "“Length does not matter. The gap matters.”", [GRID(9, 5)]),
+        S(["Run a finger along opposite sides of each shape.", "The rectangle has 2 pairs of sides that stay the same distance apart."],
+          ["Mark parallel sides with arrows.", "Count the pairs: the rectangle has 2."], "“Opposite sides of a rectangle are parallel.”",
+          [SH2(["right triangle", "rectangle", "trapezoid", "pentagon"], ["sides"])]),
+    ],
+    "exit": [
+        S(["A: slide a ruler between the lines: same gap. Parallel.", "B: fit a paper square in the corner: it fits. Perpendicular."], ["Draw = next to A. Draw a small square next to B."],
+          "“Same gap: parallel. Square corner: perpendicular.”", [GRID(9, 5), ANG(90)]),
+        S(["Make train tracks with 2 straws.", "Make an L with 2 straws."], ["Draw = for parallel and L for perpendicular on squared paper."],
+          "“Never meet: parallel. Meet at a right angle: perpendicular.”", [GRID(6, 5), ANG(90)]),
+    ],
+})
+
+warm(L, [
+    Wn("In this box we add 36 and 25.", ["Ones: 6 + 5 = 11.", "Exchange 10 ones for 1 ten. Write 1.", "Tens: 3 + 2 + 1 = 6. Write 61."],
+       "11 ones is 1 ten and 1 one, so the tens get 1 more.", "Frame: “11 ones is 1 ten and 1 one.”", "Build both numbers with base 10.",
+       "Writing 511 or 51. Response: “11 ones: exchange 10 for 1 ten.”", [COL("+", 36, 25)],
+       S(["Build 36 and 25 with rods and cubes.", "11 ones: swap 10 for 1 rod. Count: 61."], ["Draw sticks and dots. Circle 10 dots: 1 new ten."],
+         "“10 ones make 1 ten.”", [BUN(61), COL("+", 36, 25)])),
+    Wn("In this box we count the sides of a pentagon.", ["Put a dot on one side.", "Count each side once.", "Stop at the dot: 5."],
+       "A pentagon has 5 straight sides.", "Frame: “A pentagon has ___ sides.”", "Trace each side of a pentagon card with a finger.",
+       "Counting a side twice. Response: “Mark where you start.”", [SH2(["pentagon"])],
+       S(["Make a pentagon with 5 straws.", "Count the straws: 5."], ["Draw a pentagon. Tick each side."], "“5 sides: a pentagon.”", [SH2(["pentagon"])])),
+    Wn("In this box we find the vertical line.", ["Vertical goes straight up and down.", "Look at A, B and C.", "B goes straight up: B."],
+       "Vertical lines go straight up and down, like a flag pole.", "Frame: “Line ___ is vertical.”", "Hold a pencil straight up. Match it to each line.",
+       "Circling the slanted line. Response: “Straight up, like a wall.”", [GRID(9, 5)],
+       S(["Hold a string with a weight on the end. It hangs straight down: vertical.", "Hold it by each line: it matches B."], ["Draw a flag pole. It is vertical."],
+         "“Vertical: straight up and down.”", [GRID(9, 5)])),
+    Wn("In this box we say how many seconds are in 1 minute.", ["Watch the second hand go round once.", "That is 1 minute.", "It counts 60 seconds."],
+       "1 minute is 60 seconds.", "Frame: “1 minute = 60 seconds.”", "Count in 10s with a clock: 10, 20 ... 60.",
+       "Writing 100. Response: “Count the seconds round the clock: 60.”", [CV("min-s", [1, 2])],
+       S(["Watch a timer for 1 minute. Count in 5s on the clock marks: 5, 10 ... 60."], ["Draw a clock. Write 5, 10 ... 60 round it."],
+         "“The second hand goes round once: 60 seconds.”", [CV("min-s", [1, 2]), NL(0, 60, 10, marks=[60])])),
+])

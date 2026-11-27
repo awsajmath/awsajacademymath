@@ -28,8 +28,8 @@ L = dict(
     warm_domains=["Subtract", "Fractions", "Count in 50s", "Add"],
     warm=[
         dict(low=dict(q='<p class="big">13 − 6 =</p>', a="7", slide="13 − 6 = ___"),
-             high=dict(q='<p class="big">136 + 248 =</p>', a="384", slide="136 + 248 = ___")),
-        dict(low=dict(q=f'What fraction is shaded?<div class="vis">{frac_pic("rect", 2, 1, s=60)}</div>{choices(["1/2", "1/4"])}', a="1/2", slide="What fraction is shaded: 1/2 or 1/4?"),
+             high=dict(q='<p class="big">36 + 48 =</p>', a="84", slide="36 + 48 = ___")),
+        dict(low=dict(q=f'What fraction is shaded?<div class="vis">{frac_pic("rect", 2, 1, s=60)}</div>{choices(["1/2", "1/4"])}', a="one half", slide="What fraction is shaded: one half or one quarter?"),
              high=dict(q=f'Count in 50s.<p class="frame">50, 100, {BOX}</p>', a="150", slide="Count in 50s: 50, 100, ___")),
     ],
     prereq=[
@@ -293,13 +293,82 @@ for p, g in zip(L["exit"], [
 # ---------- Spaced warm-up: 4 large boxes, boxes 1-2 easier, 3-4 harder (Tim, 24 Nov, Q1, Q2, Q11).
 L["warm4"] = [
     dict(q='<p class="big">13 − 6 =</p>', a="7", slide="13 − 6 = ___", strand="Subtract", when="fluency", calc=True),
-    dict(q=f'What fraction is shaded?<div class="vis">{frac_pic("rect", 2, 1, s=60)}</div>{choices(["1/2", "1/4"])}', a="1/2 (one half)",
-         slide="What fraction is shaded: 1/2 or 1/4?", strand="Fractions", when="last term", calc=False),
+    dict(q=f'What fraction is shaded?<div class="vis">{frac_pic("rect", 2, 1, s=60)}</div>{choices(["1/2", "1/4"])}', a="one half",
+         slide="What fraction is shaded: one half or one quarter?", strand="Fractions", when="last term", calc=False),
     dict(q=f'Count in 50s.<p class="frame">50, 100, {BOX}</p>', a="150",
          slide="Count in 50s: 50, 100, ___", strand="Count in 50s", when="last month", calc=False),
-    dict(q='<p class="big">136 + 248 =</p>', a="384", slide="136 + 248 = ___", strand="Add", when="last week", calc=True),
+    dict(q='<p class="big">36 + 48 =</p>', a="84", slide="36 + 48 = ___", strand="Add", when="last week", calc=True),
 ]
 L["student_intro"] = "In this lesson we will subtract in columns. When there are not enough ones, we exchange 1 ten for 10 ones."
 # sheet order: the "more than" bar model (WRM slides 9 to 11) before the missing digits (the ★★★ You Do has missing digits too)
 L["wedo"] = [L["wedo"][i] for i in (0, 1, 3, 2)]
 slide_pics(L)
+
+
+# ---- 27 Nov (G2 gaps, half B): Visual / concrete support card on every problem; tools on every problem;
+# teacher wording and pre-loaded tools for each of the 4 warm-up boxes (defs/_g2b.py)
+from defs._g2b import S, sup, W, warm, NL, BUN, PV, COL, CMP, FB, TF, PWM
+
+
+def _cs(a, b, extra=None):
+    r = a - b
+    ao, bo = a % 10, b % 10
+    ex = ao < bo
+    st = ([f"Build {a} on a place value chart.", f"Ones: {ao} take {bo}? Not enough. Exchange 1 ten for 10 ones: {ao + 10} ones.",
+           f"Take away {b}: ones, then tens, then hundreds. {r} is left."] if ex else
+          [f"Build {a} on a place value chart.", f"Ones: {ao} take {bo} is {ao - bo}. No exchange.", f"Take away the tens and hundreds. {r} is left."])
+    return S(extra or st, [f"Draw {a} as squares, sticks and dots.", "Cross out 1 stick and draw 10 dots when the ones are not enough." if ex else "Cross out the parts of " + str(b) + ".",
+                           f"Count what is left: {r}."],
+             "“Not enough ones? Exchange 1 ten for 10 ones.”" if ex else "“Enough ones: no exchange.”", [PV(a), COL("-", a, b)])
+
+
+sup(L, {
+    "prereq": [
+        S(["Fill a ten frame and put 1 more: 11.", "Take away 5. Count: 6."], ["Jump back 5 from 11 on a number line: 6."], "“11 take away 5 is 6.”",
+          [TF(10, 1), NL(0, 12, jumps=[[11, 6, "−5"]])]),
+        S(["Build 562 with base 10. Take away the 500 and the 50.", "12 is left: 1 ten and 2 ones."], ["Draw the part-whole: 562 is 500, 50 and 12."],
+          "“The parts add up to the whole.”", [PWM(562, [500, 50, "?"], answer=12), PV(562)]),
+        _cs(234, 123),
+    ],
+    "ido": [_cs(451, 325),
+            S(["Build 234 twice.", "234 − 123: 4 ones take 3, enough. 234 − 125: 4 ones take 5, not enough: exchange.", "234 − 125 = 109."],
+              ["Draw both columns. Circle the ones that need an exchange: 4 − 5."], "“Look at the ones first.”", [PV(234), COL("-", 234, 125)])],
+    "wedo": [_cs(362, 147), _cs(380, 164),
+             S(["Build 243 for Ahmed.", "Khalid has 135 fewer: take away 135. Exchange a ten for 10 ones.", "108 is left: Khalid’s marbles."],
+               ["Draw 2 bars: Ahmed 243, Khalid shorter by 135.", "243 − 135 = 108."], "“135 more than Khalid: so Khalid has 135 less.”",
+               [CMP("Khalid", "?", "Ahmed", 243, answer=108), COL("-", 243, 135)]),
+             _cs(542, 225, ["Build 542 on a place value chart.", "Exchange 1 ten for 10 ones: 12 ones. 12 − 5 = 7.", "3 tens − 2 tens = 1 ten. 5 − 2 = 3. 317."])],
+    "youdo": [S(["Build 254. Exchange a ten: 14 − 5 = 9. 4 − 2 = 2. 2 − 1 = 1: 129.", "Build 735. Exchange a ten: 15 − 8 = 7. 2 − 1 = 1. 7 − 2 = 5: 517."],
+                ["Draw each number as squares, sticks and dots.", "Cross out 1 stick, draw 10 dots, then take away."], "“Ones first. Exchange when the ones are not enough.”",
+                [COL("-", 254, 125), COL("-", 735, 218)]),
+              _cs(482, 136), _cs(415, 109),
+              S(["Build each top number. Look only at the ones.", "3 take 7, 7 take 9: not enough. 8 take 4, 3 take 1: enough."], ["Circle the ones digits. Is the top one smaller?"],
+                "“Top ones smaller than bottom ones: exchange.”", [COL("-", 323, 117), COL("-", 447, 129)]),
+              _cs(453, 218, ["Build 453. Ones: 3 take 8? Not enough.", "Exchange 1 ten: 13 − 8 = 5. Tens: 4 − 1 = 3. Hundreds: 4 − 2 = 2.", "235, not 245. Yousef did 8 − 3."]),
+              S(["Cut strips of 262 cm and 129 cm (or bars). Line them up.", "Find the gap: 262 − 129. Exchange a ten: 133."], ["Draw 2 bars. The gap is 262 − 129 = 133."],
+                "“Difference: subtract the shorter from the longer.”", [CMP("B", 129, "A", 262, "cm", answer=133), COL("-", 262, 129)]),
+              _cs(692, 147, ["Build 692. 12 − 7 = 5: exchange a ten.", "8 tens − 4 tens = 4 tens. 6 − 1 = 5.", "692 − 147 = 545. The missing digits are 9 and 5."]),
+              S(["Build 426 for 3A. Take away 118 for 3B: 308.", "Put 426 and 308 together: 734."], ["Draw 2 bars: 3A 426, 3B 118 shorter.", "Add both bars: 734."],
+                "“First find 3B. Then add both classes.”", [COL("-", 426, 118), COL("+", 426, 308)])],
+    "exit": [_cs(62, 18), _cs(325, 119)],
+})
+
+warm(L, [
+    W("In this box we subtract 6 from 13.", ["Start at 13.", "Take 3 to get to 10.", "Take 3 more: 7."], "Take away to 10 first, then the rest.", "Frame: “13 take away 6 is ___.”",
+      "Use 2 ten frames with 13 counters.", "Writing 19 (added). Response: “The sign is minus. Take away.”", [TF(10, 3)],
+      S(["Fill a ten frame and 3 more: 13.", "Take away 3, then 3 more. Count: 7."], ["Jump back 3 to 10, then 3 to 7 on a number line."], "“Back to 10 first.”",
+        [TF(10, 3), NL(0, 15, jumps=[[13, 10, "−3"], [10, 7, "−3"]])])),
+    W("In this box we name the fraction shaded.", ["Count the equal parts: 2.", "Count the shaded parts: 1.", "1 out of 2 equal parts: one half."],
+      "One half is 1 of 2 equal parts.", "Frame: “1 of 2 equal parts is shaded. It is one half.”", "Fold a paper rectangle in half. Shade 1 part.",
+      "Choosing one quarter. Response: “How many equal parts? 2, not 4.”", [FB(2, 1)],
+      S(["Fold a paper strip in half. Colour 1 part.", "2 equal parts, 1 shaded: one half."], ["Draw a bar in 2 equal parts. Shade 1."], "“2 equal parts: halves.”",
+        [FB(2, 1), FB(4, 1)])),
+    W("In this box we count in 50s.", ["50, 100.", "Add 50 more.", "150."], "Each jump is 50: 2 jumps make 100.", "Frame: “After 100 comes ___.”",
+      "Use 50 dh coins.", "Writing 101 or 110. Response: “We count in 50s.”", [NL(0, 200, 50, marks=[150])],
+      S(["Lay out 50 dh coins: 50, 100, 150."], ["Draw jumps of 50 on a number line."], "“Each jump is 50.”", [NL(0, 200, 50, marks=[50, 100, 150])])),
+    W("In this box we add 36 and 48.", ["Ones: 6 + 8 = 14.", "Exchange 10 ones for 1 ten. Write 4.", "Tens: 3 + 4 + 1 = 8. Write 84."],
+      "14 ones is 1 ten and 4 ones, so the tens get 1 more.", "Frame: “14 ones is 1 ten and 4 ones.”", "Build both numbers with base 10.",
+      "Writing 714 or 74. Response: “14 ones: exchange 10 for 1 ten.”", [COL("+", 36, 48)],
+      S(["Build 36 and 48. Put the ones together: 14. Swap 10 for 1 rod.", "Count: 8 tens and 4 ones."], ["Draw sticks and dots. Circle 10 dots: 1 new ten. 84."],
+        "“10 ones make 1 ten.”", [BUN(84), COL("+", 36, 48)])),
+])
