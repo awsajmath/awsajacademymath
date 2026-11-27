@@ -15,7 +15,7 @@ NL = lambda a, b, jumps: {"k": "numberline", "from": a, "to": b, "step": 0.1, "l
 
 WARM4 = [
     calc("6 × 8 =", "48", "Multiplication", "fluency"),
-    Wm(big("Round QR 4.65 to the nearest riyal.") + big("QR {B}"), "QR 5", "Round QR 4.65 to the nearest riyal.", "Money", "last week"),
+    Wm(big("Round 347 to the nearest 10.") + big("{B}"), "350", "Round 347 to the nearest 10.", "Place value", "last term"),
     calc("523 − 248 =", "275", "Subtraction", "last month"),
     calc("20 ÷ 4 =", "5", "Division", "last term"),
 ]
@@ -71,12 +71,12 @@ L = dict(
         dict(stars=3, prompt="Complete. QR 4.65 + QR ___ = QR 7", work=fr("QR {B}"), a="QR 2.35"),
     ],
     exit=[
-        dict(wide=True, prompt="Add. QR 3.19 + QR 1.54", work=fr("QR {B}"), a="QR 4.73"),
-        dict(wide=True, prompt="Subtract. QR 5 − QR 2.52", work=fr("QR {B}"), a="QR 2.48"),
+        dict(wide=True, prompt="Add. QR 2.36 + QR 1.42", work=fr("QR {B}"), a="QR 3.78"),
+        dict(wide=True, prompt="Subtract. QR 6 − QR 3.45", work=fr("QR {B}"), a="QR 2.55"),
     ],
 )
 L["student_intro"] = "In this lesson we will add and subtract money. We work with the riyals and the dirhams."
-finish_warm(L, WARM4, "Double 6 × 4 for 6 × 8; mark QR 4.50 on a number line; subtract the hundreds, tens, ones with exchange; share 20 counters into 4 groups.")
+finish_warm(L, WARM4, "Double 6 × 4 for 6 × 8; find 347 on a number line from 340 to 350; subtract the hundreds, tens, ones with exchange; share 20 counters into 4 groups.")
 
 L["guide_src"] = "Guide D · WRM Y4 · Summer · Block 2 · Step 5 · Calculate with money"
 L["guide_url"] = "https://drive.google.com/file/d/1jedA_zntolNwTcz61F2cCS2aJZd8JIYR/view"
@@ -85,7 +85,7 @@ L["guide"] = guide(
     dnm="100 dh make QR 1: 65 dh + 50 dh = 115 dh = QR 1.15, never QR 3.115. To subtract from a whole riyal amount, count up.",
     model="Plain notes and coins on a part-whole mat, a bar model, a count-up number line (to the next 10 dh, the next riyal, then on).",
     avoid="Writing 3 digits after the point (QR 5.110). “Bigger take smaller” in the dirhams. Lining up digits without place value.",
-    strands=["multiplication (fluency)", "money (last week)", "subtraction (last month)", "division (last term)"],
+    strands=["multiplication (fluency)", "place value (last term)", "subtraction (last month)", "division (last term)"],
     checks=["135 dh = QR 1.35.", "QR 1 more than QR 5.42 is QR 6.42.", "82 − 55 = 27."],
     gate="if converting dirhams to riyals (135 dh = QR 1.35) is shaky, exchanges fail: run the TA pre-teach (convert and partition) first.",
     vocab=[("total", "all the amounts added together"), ("change", "the money you get back"), ("difference", "how much more one amount is")],
@@ -98,13 +98,13 @@ L["guide"] = guide(
     ido_watch=["<b>Writes QR 3.115:</b> “115 dirhams is more than 100. Exchange QR 1.”",
                "<b>Counts up and forgets a jump:</b> “Add all the jumps: 8 dh, 40 dh, QR 2.”"],
     talk="Partner A does the riyals, partner B the dirhams. Together: “So the total is QR ___.” Swap.",
-    wedo_watch=["<b>Subtracts QR 6.75 from QR 10 as QR 4.35 (digit by digit):</b> “Count up from QR 6.75 to QR 7.”",
+    wedo_watch=["<b>Writes QR 4.25 (counts QR 6 to QR 10 as 4 riyals):</b> “Count up from QR 6.75 to QR 7.”",
                 "<b>Adds whole and part:</b> “The whole is the top bar. Whole take part.”"],
     stuck="Build it with notes and coins: exchange a QR 1 note for 100 dh of coins when the dirhams run out or pass 100.",
     indep="Check every student's first ★ problem within 2 minutes. Keep notes, coins and number lines on the tables. Read each question aloud.",
     skip="Protect: add and subtract by partitioning. Leave the ★★★ change problem until 1-step problems are secure.",
-    exits=["QR 4.73: adds riyals and dirhams.", "QR 2.48: counts up to subtract from a whole."],
-    show="Show QR 3.60 + QR 2.50 = QR 5.110. “Is this right? Why not?” (110 dh = QR 1.10: QR 6.10.)",
+    exits=["QR 2.36 + QR 1.42 = QR 3.78: adds riyals and dirhams.", "QR 6 − QR 3.45 = QR 2.55: counts up to subtract from a whole."],
+    show="Show QR 4.70 + QR 1.60 = QR 5.130. “Is this right? Why not?” (130 dh = QR 1.30: QR 6.30.)",
     stems="“QR ___ + QR ___ = QR ___.” “___ dh + ___ dh = ___ dh.” “I count up ___, ___ and ___.”",
     support="Plain QR notes and coins, part-whole mats, blank number lines, H T O column frames.",
 )
@@ -114,12 +114,12 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: total, change, diffe
                       student="“QR 3 + QR 1 = QR 4, and 19 dh + 54 dh = 73 dh, so the total is QR 4.73.” Choral, partner, alone.",
                       tier2="Build both amounts with notes and coins. Put the notes together, then the coins. Count.")
 
-attach(L, {
+NOTES = {
     "prereq": [
         N("In this problem we convert dirhams.", "100 dh is QR 1, so 135 dh is QR 1 and 35 dh.", ["Split: 100 + 35.", "QR 1 and 35 dh.", "QR 1.35."],
           "Frame: “135 dh = QR 1.35.”", "Group coins into 100.", "Writing QR 13.5. Response: “How many hundreds?”", tools=[C((1,), (25, 10))]),
         N("In this problem we add QR 1.", "Only the riyals change: 5 becomes 6. The dirhams stay.", ["QR 5 + QR 1 = QR 6.", "Keep 42 dh.", "QR 6.42."],
-          "Frame: “QR 1 more is ___.”", "Add a QR 1 note.", "Writing QR 5.43. Response: “QR 1 more, not 1 dh.”", tools=[C((5, 1), (25, 10, 5, 1, 1))]),
+          "Frame: “QR 1 more is ___.”", "Add a QR 1 note.", "Writing QR 5.43. Response: “QR 1 more, not 1 dh.”", tools=[C((5,), (25, 10, 5, 1, 1))]),
         N("In this problem we subtract.", "82 − 55: count up from 55: + 5 to 60, + 22 to 82: 27.", ["55 + 5 = 60.", "60 + 22 = 82.", "5 + 22 = 27."],
           "Frame: “82 − 55 = 27.”", "Use a number line.", "Writing 33 (bigger take smaller). Response: “Count up from 55.”",
           stuck="Gate: if this is not secure, run the TA pre-teach first.", tools=[col("-", 82, 55)]),
@@ -146,7 +146,7 @@ attach(L, {
           "Use 100 dh notes, 10 dh and 1 dh coins.", "Forgetting the exchanged ten (573). Response: “Did you add the 1 ten?”", tools=[col("+", 345, 238)]),
         N("In this problem Nadia gets change.", "Change = what she paid − the price. Count up from QR 6.75 to QR 10.",
           ["+ 25 dh to QR 7.", "+ QR 3 to QR 10.", "Change: QR 3.25."], "Pre-teach “change”: money back.", "Count up with coins and notes.",
-          "Writing QR 4.35 (10 − 6, 75 − 10?). Response: “Count up from QR 6.75.”", tools=[NL(6.5, 10, [[6.75, 7, "+25 dh"], [7, 10, "+QR 3"]])]),
+          "Writing QR 4.25 (counts QR 6 to QR 10 as 4 riyals). Response: “Count up from QR 6.75.”", tools=[NL(6.5, 10, [[6.75, 7, "+25 dh"], [7, 10, "+QR 3"]])]),
         N("In this problem we find a missing part.", "Whole − part = the other part: QR 8.50 − QR 5.20 = QR 3.30.", ["Riyals: 8 − 5 = 3.", "Dirhams: 50 − 20 = 30.", "QR 3.30."],
           "Frame: “The missing part is QR ___.”", "Point to whole and part on the bar.", "Adding (QR 13.70). Response: “The whole is already the top.”",
           tools=[PW(8.5, [5.2, "?"])]),
@@ -161,7 +161,7 @@ attach(L, {
           tell="“Start with the ones. Not enough? Exchange.”", tools=[col("-", 845, 378)]),
         N("In this problem the dirhams pass 100.", "75 + 50 = 125 dh = QR 1.25: add it to QR 5.", ["Riyals: 3 + 2 = 5.", "Dirhams: 75 + 50 = 125.", "QR 5 + QR 1.25 = QR 6.25."],
           "Frame: “125 dh is QR 1.25.”", "Exchange 100 dh coins for a note.", "Writing QR 5.125. Response: “Exchange 100 dh.”",
-          tell="“100 dh or more? Make a riyal.”", tools=[C((1, 1, 1, 1, 1), (50, 50, 25, 25, 25))]),
+          tell="“100 dh or more? Make a riyal.”", tools=[C((1, 1, 1, 1, 1), (50, 25, 50))]),
         N("In this problem we choose the answer.", "Count up from QR 4.35: + 65 dh to QR 5, + QR 5 to QR 10: QR 5.65.",
           ["+ 65 dh to QR 5.", "+ QR 5 to QR 10.", "Circle b) QR 5.65."], "Read each choice aloud.", "Count up on a number line.",
           "Circling a) QR 6.65. Response: “Check: QR 4.35 + QR 6.65 is QR 11.”", tell="“Work it out first. Then circle.”",
@@ -180,10 +180,148 @@ attach(L, {
           reveals="Uses the inverse. Skip if overloaded.", tools=[NL(4.5, 7, [[4.65, 5, "+35 dh"], [5, 7, "+QR 2"]])]),
     ],
     "exit": [
-        N("In this problem we add.", "QR 4.73.", ["Riyals 4.", "Dirhams 73."], "Read the question aloud.", "Read aloud.",
-          "Writing QR 4.37. Note it; do not correct now.", reveals="Adds riyals and dirhams."),
-        N("In this problem we subtract from a whole.", "QR 2.48.", ["Count up 8, 40, QR 2."], "Read the question aloud.", "Read aloud.",
-          "Writing QR 3.52. Note it for tomorrow.", reveals="Counts up to subtract."),
+        N("In this problem we add.", "Riyals: 2 + 1 = 3. Dirhams: 36 + 42 = 78. QR 3.78.", ["Riyals: 2 + 1 = 3.", "Dirhams: 36 + 42 = 78.", "QR 3.78."],
+          "Read the question aloud.", "Read aloud. Notes and coins on the table.",
+          "Writing QR 3.87 or QR 378. Note it; do not correct now.", reveals="Adds riyals and dirhams.", tools=[PW("?", [2.36, 1.42])]),
+        N("In this problem we subtract from a whole.", "Count up from QR 3.45 to QR 6: + 5 dh, + 50 dh, + QR 2. QR 2.55.",
+          ["+ 5 dh to QR 3.50.", "+ 50 dh to QR 4.", "+ QR 2 to QR 6.", "QR 2.55."], "Read the question aloud.", "Read aloud.",
+          "Writing QR 3.45 or QR 3.65 (subtracts digits). Note it for tomorrow.", reveals="Counts up to subtract.",
+          tools=[NL(3.4, 6, [[3.45, 3.5, "+5 dh"], [3.5, 4, "+50 dh"], [4, 6, "+QR 2"]])]),
     ],
-})
+}
+
+
+def S(concrete, visual, say, ideas, *tools):
+    """the Visual / concrete support card for one problem (26 Nov)."""
+    return dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=list(tools))
+
+
+SUP = {
+    "prereq": [
+        S(["Count out 135 dh in coins.", "Make a group of 100 dh.", "Swap it for a QR 1 note.", "Say: QR 1 and 35 dh."],
+          ["Draw a 100 dh box and a 35 dh box.", "Label the 100 box QR 1.", "Write QR 1.35."],
+          "“100 dirhams make 1 riyal. 135 dh is 1 riyal and 35 dirhams.”", "Start with 100 dh = QR 1, then 120 dh, then 135 dh.",
+          C((), (50, 50, 25, 10)), PW(135, [100, 35])),
+        S(["Build QR 5.42 with a QR 5 note and coins.", "Add one QR 1 note.", "Count the notes, then the coins."],
+          ["Draw the notes and coins.", "Draw one more QR 1 note.", "Only the riyals change: QR 6.42."],
+          "“1 more riyal. The riyals go up by 1. The dirhams stay the same.”", "Try QR 1 more than QR 3.20 first.",
+          C((5,), (25, 10, 5, 1, 1))),
+        S(["Put 55 counters in a row.", "Add counters up to 60, then up to 82.", "Count what you added: 5 and 22."],
+          ["Draw a number line from 55 to 82.", "Jump + 5 to 60, then + 22 to 82.", "Add the jumps: 27."],
+          "“Subtract is the difference. Count up from 55 to 82.”", "Try 62 − 55 first.",
+          {"k": "numberline", "from": 50, "to": 85, "step": 5, "jumps": [[55, 60, "+5"], [60, 82, "+22"]]}, col("-", 82, 55)),
+    ],
+    "ido": [
+        S(["Build QR 3.19 and QR 1.54 with notes and coins.", "Push the notes together: QR 4.", "Push the coins together: 73 dh."],
+          ["Draw a bar: QR 3.19 and QR 1.54.", "Write riyals under riyals, dirhams under dirhams.", "Put them together: QR 4.73."],
+          "“Riyals with riyals. Dirhams with dirhams. Then put them together.”", "Partner A adds riyals, partner B adds dirhams.",
+          PW("?", [3.19, 1.54]), C((1, 1, 1), (10, 5, 1, 1, 1, 1))),
+        S(["Build QR 2.65 and QR 1.50.", "Join the coins: 115 dh.", "Swap 100 dh of coins for a QR 1 note.", "Count: QR 4.15."],
+          ["Draw 65 dh + 50 dh = 115 dh.", "Circle 100 dh. Write QR 1.", "QR 3 + QR 1.15 = QR 4.15."],
+          "“115 dirhams is more than 100. 100 dh is a riyal, so we exchange.”", "Try QR 1.50 + QR 1.50 first.",
+          C((1, 1, 1), (50, 50, 10, 5)), PW("?", [2.65, 1.5])),
+        S(["Build QR 2.52 with coins.", "Add 8 dh to make QR 2.60.", "Add 40 dh to make QR 3, then QR 2 to make QR 5.", "Count what you added."],
+          ["Draw a line from QR 2.52 to QR 5.", "Jump to QR 2.60, to QR 3, then to QR 5.", "Add the jumps: QR 2.48."],
+          "“Count up to the next 10 dh, to the next riyal, then on. The jumps are the difference.”", "Try QR 3 − QR 2.52 first.",
+          NL(2.5, 5, [[2.52, 2.6, "+8 dh"], [2.6, 3, "+40 dh"], [3, 5, "+QR 2"]]), PW(5, [2.52, "?"])),
+    ],
+    "wedo": [
+        S(["Build QR 4.80 with notes and coins.", "Take away a QR 1 note.", "Take away 30 dh of coins.", "Count what is left."],
+          ["Draw a bar of QR 4.80.", "Cross out QR 1 and 30 dh.", "Write what is left: QR 3.50."],
+          "“Take away riyals from riyals. Take away dirhams from dirhams.”", "Act it out: a partner pays QR 1.30 from QR 4.80.",
+          C((1, 1, 1, 1), (50, 25, 5)), PW(4.8, [1.3, "?"])),
+        S(["Build 345 dh and 238 dh with 100 dh, 10 dh, 1 dh coins.", "Join the ones: 13. Exchange 10 ones for 1 ten.", "Join tens, then hundreds.", "583 dh = QR 5.83."],
+          ["Draw H T O columns.", "Write 345 and 238. Add the ones first.", "Write the exchanged ten under the tens."],
+          "“Line up ones under ones. 10 ones make 1 ten, so we exchange.”", "Try 345 + 231 first (no exchange).",
+          col("+", 345, 238), {"k": "pvchart", "digits": 583}),
+        S(["Put a QR 6.75 price tag on a book.", "Count up with coins to QR 7: 25 dh.", "Count up with notes to QR 10: QR 3.", "Change: QR 3.25."],
+          ["Draw a line from QR 6.75 to QR 10.", "Jump + 25 dh to QR 7, + QR 3 to QR 10.", "Add the jumps."],
+          "“Change is the money back. Count up from the price to what Nadia pays.”", "Act it out: shop keeper and buyer.",
+          NL(6.5, 10, [[6.75, 7, "+25 dh"], [7, 10, "+QR 3"]]), C((1, 1, 1), (25,))),
+        S(["Build QR 8.50 with notes and coins.", "Take away QR 5.20.", "Count what is left."],
+          ["Draw the whole bar and the part.", "Write ? on the missing part.", "Whole − part: QR 3.30."],
+          "“The whole is the top bar. Whole take away the part gives the missing part.”", "Try a whole of QR 8 and a part of QR 5 first.",
+          PW(8.5, [5.2, "?"])),
+    ],
+    "youdo": [
+        S(["Build QR 2.30 and QR 4.50.", "Join the notes: QR 6.", "Join the coins: 80 dh."],
+          ["Draw riyals and dirhams in 2 columns.", "Add each column.", "QR 6.80."],
+          "“Riyals with riyals, dirhams with dirhams.”", "Try QR 2 + QR 4 first, then add the dirhams.",
+          PW("?", [2.3, 4.5]), C((1, 1, 1, 1, 1, 1), (50, 25, 5))),
+        S(["Build QR 7.60.", "Take away QR 3 in notes.", "Take away 20 dh in coins.", "Count what is left."],
+          ["Draw QR 7.60 as notes and coins.", "Cross out QR 3 and 20 dh.", "QR 4.40."],
+          "“Subtract riyals, then dirhams. What is left?”", "Try QR 7 − QR 3 first.",
+          PW(7.6, [3.2, "?"]), C((5, 1, 1), (50, 10))),
+        S(["Build 845 with 100 dh, 10 dh and 1 dh coins.", "Not enough ones: exchange 1 ten for 10 ones.", "Take away 378, ones first."],
+          ["Draw H T O columns.", "Cross out and exchange when the top is smaller.", "467 dh = QR 4.67."],
+          "“Start with the ones. Not enough? Exchange 1 ten for 10 ones.”", "Try 845 − 312 first (no exchange).",
+          col("-", 845, 378), {"k": "pvchart", "digits": 845}),
+        S(["Build QR 3.75 and QR 2.50.", "Join the coins: 125 dh.", "Swap 100 dh for a QR 1 note.", "Count: QR 6.25."],
+          ["Draw 75 dh + 50 dh = 125 dh.", "Circle 100 dh = QR 1.", "QR 5 + QR 1.25 = QR 6.25."],
+          "“125 dirhams is 1 riyal and 25 dirhams.”", "Try QR 3.50 + QR 2.50 first.",
+          C((1, 1, 1, 1, 1), (50, 25, 50)), PW("?", [3.75, 2.5])),
+        S(["Build QR 4.35 with coins.", "Count up 65 dh to QR 5.", "Count up QR 5 to QR 10.", "Check each choice."],
+          ["Draw a line from QR 4.35 to QR 10.", "Jump + 65 dh, then + QR 5.", "QR 5.65: circle b."],
+          "“Work it out first. Then find it in the choices.”", "Check a choice: QR 4.35 + QR 5.65 = QR 10?",
+          NL(4, 10, [[4.35, 5, "+65 dh"], [5, 10, "+QR 5"]])),
+        S(["Build QR 3.60 and QR 2.50.", "Join the coins: 110 dh.", "Swap 100 dh for QR 1.", "Count: QR 6.10."],
+          ["Draw 60 dh + 50 dh = 110 dh.", "Circle 100 dh = QR 1.", "Compare QR 6.10 with QR 5.110."],
+          "“Money has 2 digits after the point. 110 dh is QR 1.10.”", "Ask: “Is QR 5.110 more or less than QR 6?”",
+          C((1, 1, 1, 1, 1), (50, 10, 50)), PW("?", [3.6, 2.5])),
+        S(["Put QR 2.45 and QR 3.80 tags on a pen and a notebook.", "Join the prices: QR 6.25.", "Count up to QR 10 with coins and notes."],
+          ["Draw a bar of QR 10.", "Split it: QR 6.25 and ?.", "Count up: QR 3.75."],
+          "“Step 1: the total. Step 2: the change from QR 10.”", "Do step 1 with a partner, then step 2 alone.",
+          PW(10, [2.45, 3.8, "?"]), NL(6, 10, [[6.25, 7, "+75 dh"], [7, 10, "+QR 3"]])),
+        S(["Build QR 4.65.", "Add coins to make QR 5: 35 dh.", "Add notes to make QR 7: QR 2.", "Count what you added."],
+          ["Draw a bar of QR 7.", "Parts: QR 4.65 and ?.", "Count up: QR 2.35."],
+          "“What do we add to QR 4.65 to make QR 7? Count up.”", "Try QR 4.65 + ___ = QR 5 first.",
+          NL(4.5, 7, [[4.65, 5, "+35 dh"], [5, 7, "+QR 2"]]), PW(7, [4.65, "?"])),
+    ],
+    "exit": [
+        S(["Build QR 2.36 and QR 1.42.", "Join the notes: QR 3.", "Join the coins: 78 dh."],
+          ["Draw riyals and dirhams in 2 columns.", "Add each column.", "QR 3.78."],
+          "“Riyals with riyals, dirhams with dirhams.”", "Use only after the exit ticket, to reteach.",
+          PW("?", [2.36, 1.42])),
+        S(["Build QR 3.45.", "Add 5 dh, then 50 dh to make QR 4.", "Add QR 2 to make QR 6.", "Count what you added."],
+          ["Draw a line from QR 3.45 to QR 6.", "Jump + 5 dh, + 50 dh, + QR 2.", "QR 2.55."],
+          "“Count up from the smaller amount. The jumps are the difference.”", "Use only after the exit ticket, to reteach.",
+          NL(3.4, 6, [[3.45, 3.5, "+5 dh"], [3.5, 4, "+50 dh"], [4, 6, "+QR 2"]])),
+    ],
+}
+for _sec, _lst in SUP.items():
+    for _n, _s in zip(NOTES[_sec], _lst): _n["support"] = _s
+attach(L, NOTES)
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply.", steps=["Find 8 × 6: 6 groups of 8.", "Count in 8s: 8, 16, 24, 32, 40, 48.", "Write 48."],
+       point="6 × 8 is 6 groups of 8. Double 3 × 8 = 24: 48.", watch="Writing 42 or 54. Response: “Count in 8s on the chart.”",
+       ell="Frame: “6 groups of 8 is ___.”", tier2="Use the multiplication chart: column 8, down to row 6.",
+       tools=[{"k": "multchart", "col": 8, "row": 6}, {"k": "array", "rows": 6, "cols": 8}],
+       support=S(["Make 6 groups of 8 counters.", "Count in 8s."], ["Draw a 6 by 8 array.", "Split it: 3 rows and 3 rows. 24 + 24 = 48."],
+                 "“6 × 8 is 6 equal groups of 8.”", "Start from 5 × 8 = 40, then add 8.", {"k": "array", "rows": 6, "cols": 8, "split": 4})),
+    gd(intro="In this box we round to the nearest 10.", steps=["Find the tens before and after: 340 and 350.", "Look at the ones: 7.", "7 is 5 or more: round up. 350."],
+       point="347 is between 340 and 350. It is closer to 350.", watch="Writing 340 or 300. Response: “Which ten is closer on the line?”",
+       ell="Frame: “347 is closer to ___.”", tier2="Point to 347 on the number line from 340 to 350.",
+       tools=[{"k": "numberline", "from": 340, "to": 350, "step": 1, "labels": "ends", "marks": [347]}],
+       support=S(["Build 347 with base 10: 3 hundreds, 4 tens, 7 ones.", "Add 3 ones to make the next ten: 350."],
+                 ["Draw a line from 340 to 350.", "Mark 345 in the middle and 347.", "347 is past halfway: 350."],
+                 "“Round to the nearest 10: which ten is closer?”", "Try 342 first.",
+                 {"k": "numberline", "from": 340, "to": 350, "step": 1, "labels": [340, 345, 350], "marks": [347]})),
+    gd(intro="In this box we subtract in columns.", steps=["Ones: 3 − 8: exchange 1 ten. 13 − 8 = 5.", "Tens: 1 − 4: exchange 1 hundred. 11 − 4 = 7.", "Hundreds: 4 − 2 = 2. 275."],
+       point="We exchange when the top digit is smaller. 1 ten is 10 ones.", watch="Writing 325 (bigger take smaller). Response: “Is there enough on top?”",
+       ell="Frame: “I exchanged 1 ___.”", tier2="Build 523 with base 10 and take away 248.",
+       tools=[col("-", 523, 248)],
+       support=S(["Build 523 with base 10.", "Exchange a ten for 10 ones, a hundred for 10 tens.", "Take away 248. Count: 275."],
+                 ["Draw H T O columns.", "Cross out and exchange.", "Check: 275 + 248 = 523."],
+                 "“Start with the ones. Not enough? Exchange.”", "Try 523 − 212 first (no exchange).",
+                 col("-", 523, 248), {"k": "pvchart", "digits": 523})),
+    gd(intro="In this box we divide.", steps=["Share 20 into 4 equal groups.", "Or: 4 × ___ = 20.", "Write 5."],
+       point="Divide is the inverse of multiply: 4 × 5 = 20, so 20 ÷ 4 = 5.", watch="Writing 4 or 16. Response: “How many in each group?”",
+       ell="Frame: “20 shared into 4 groups is ___ each.”", tier2="Share 20 counters onto 4 plates.",
+       tools=[{"k": "equalgroups", "groups": 4, "each": 5, "total": 20}],
+       support=S(["Share 20 counters onto 4 plates, one at a time.", "Count one plate: 5."], ["Draw 4 circles.", "Draw dots in turn until 20.", "5 in each."],
+                 "“Divide means share equally. Each group gets the same.”", "Count in 4s to 20: 5 jumps.",
+                 {"k": "equalgroups", "groups": 4, "each": 5, "total": 20}, {"k": "multchart", "col": 4, "row": 5})),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 keep_amounts(L)
