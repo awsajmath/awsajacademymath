@@ -117,6 +117,35 @@ function paginate(){
     p.innerHTML = '<div class="phead">' + HEAD + '</div><div class="pbody"></div><div class="pfoot">' + FOOT + '<span class="pn"></span></div>';
     pages.appendChild(p); return p.querySelector('.pbody'); }
   const blocks = [...pool.children];
+  // drawn pictures: when something in a picture reaches past the edge of its drawing (a label, the end of a bar,
+  // an axis), grow the drawing's view box to take it in, so nothing is cut off (the picture shrinks a little instead).
+  // Things clipped on purpose (clip-path, mask) are left alone. Runs on pictures that are on screen.
+  function unclipSvgs(root) {
+    root.querySelectorAll('svg').forEach(sv => {
+      if (sv.dataset.unclip || sv.parentElement.closest('svg') || !sv.getBoundingClientRect().width) return;
+      sv.dataset.unclip = '1';
+      const W = +sv.getAttribute('width') || 0, H = +sv.getAttribute('height') || 0;
+      const v = sv.viewBox && sv.viewBox.baseVal && sv.viewBox.baseVal.width ? sv.viewBox.baseVal : { x: 0, y: 0, width: W, height: H };
+      if (!v.width || !v.height) return;
+      const C = sv.getScreenCTM(); if (!C) return;
+      const inv = C.inverse(); let x0 = v.x, y0 = v.y, x1 = v.x + v.width, y1 = v.y + v.height, grow = false;
+      sv.querySelectorAll('rect, circle, ellipse, line, polyline, polygon, path, text, image, svg').forEach(el => {
+        if (el.closest('defs, clipPath, mask, pattern, marker, symbol, [clip-path], [mask]')) return;
+        if (el.parentElement.closest('svg') !== sv) return;      // inside a nested picture: the nested picture's box counts
+        const r = el.getBoundingClientRect(); if (!r.width && !r.height) return;
+        const sw = el.tagName === 'text' ? 0 : 1;
+        [[r.left, r.top], [r.right, r.bottom]].forEach(([px, py], k) => {
+          const p = new DOMPoint(px, py).matrixTransform(inv);
+          if (k === 0) { if (p.x < x0 - 1) { x0 = p.x - 3 - sw; grow = true; } if (p.y < y0 - 1) { y0 = p.y - 3 - sw; grow = true; } }
+          else { if (p.x > x1 + 1) { x1 = p.x + 3 + sw; grow = true; } if (p.y > y1 + 1) { y1 = p.y + 3 + sw; grow = true; } }
+        });
+      });
+      if (!grow) return;
+      sv.setAttribute('viewBox', `${x0.toFixed(1)} ${y0.toFixed(1)} ${(x1 - x0).toFixed(1)} ${(y1 - y0).toFixed(1)}`);
+      if (W && H) { sv.setAttribute('width', (W * (x1 - x0) / v.width).toFixed(1)); sv.setAttribute('height', (H * (y1 - y0) / v.height).toFixed(1)); }
+    });
+  }
+  unclipSvgs(document);
   // Pack with the roomiest minimum sizes first; if that needs more than 4 pages, try tighter minimums
   // (level 1, then 2). Writing boxes never shrink. Keep the level that gives the fewest pages.
   function pack(level) {

@@ -218,7 +218,14 @@ def item(kind, cx, cy, s, col):
         return (f'<path d="M{cx - h * .55},{cy} L{cx},{cy + h} L{cx + h * .55},{cy} Z" fill="#e8c38a" stroke="{INK}" stroke-width="2"/>'
                 f'<circle cx="{cx}" cy="{cy - h * .15}" r="{h * .58}" fill="{col}" stroke="{INK}" stroke-width="2"/>')
     if kind == "bread":
-        return (f'<rect x="{cx - h * .8}" y="{cy - h * .55}" width="{h * 1.6}" height="{h * 1.2}" rx="{h * .35}" fill="{col}" stroke="{INK}" stroke-width="2"/>')
+        # a slice of bread: the rounded top, a crust round the edge, a few crumb holes (was a plain rounded box)
+        x0, x1, yb, ym = cx - h * .72, cx + h * .72, cy + h * .78, cy - h * .15
+        d = (f'M{x0:.1f},{yb:.1f} L{x0:.1f},{ym:.1f} C{x0 - h * .2:.1f},{ym - h * .62:.1f} {cx - h * .22:.1f},{cy - h * .98:.1f} {cx:.1f},{cy - h * .76:.1f} '
+             f'C{cx + h * .22:.1f},{cy - h * .98:.1f} {x1 + h * .2:.1f},{ym - h * .62:.1f} {x1:.1f},{ym:.1f} L{x1:.1f},{yb:.1f} Z')
+        holes = "".join(f'<circle cx="{cx + dx * h:.1f}" cy="{cy + dy * h:.1f}" r="{h * .05:.1f}" fill="#000" fill-opacity=".18"/>'
+                        for dx, dy in ((-.3, -.1), (.25, .05), (-.05, .35), (.35, .45), (-.4, .5)))
+        return (f'<path d="{d}" fill="{col}" stroke="#a5652b" stroke-width="{h * .16:.1f}" stroke-linejoin="round"/>' + holes
+                + f'<path d="{d}" fill="none" stroke="{INK}" stroke-width="2" stroke-linejoin="round"/>')
     return f'<circle cx="{cx}" cy="{cy}" r="{h * .8}" fill="{col}" stroke="{INK}" stroke-width="2"/>'
 
 
