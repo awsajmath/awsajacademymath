@@ -189,7 +189,7 @@ body.gk div[data-level="1"], body.gk div[data-level="1"] { --pic: 34mm; } body.g
 body.g1 div[data-level="1"], body.g1 div[data-level="1"] { --pic: 32mm; } body.g1 div[data-level="2"], body.g1 div[data-level="2"] { --pic: 25mm; --wpic: 17mm; }
 body.g2 div[data-level="1"], body.g2 div[data-level="1"] { --pic: 30mm; } body.g2 div[data-level="2"], body.g2 div[data-level="2"] { --pic: 24mm; --wpic: 16mm; }
 body.g3 div[data-level="1"], body.g3 div[data-level="1"] { --pic: 28mm; } body.g3 div[data-level="2"], body.g3 div[data-level="2"] { --pic: 23mm; --wpic: 15mm; }
-.p1.t1 { --k: .92; } .p1.t2 { --k: .84; } .p1.t3 { --k: .76; } .p1.t4 { --k: .66; }
+.p1.t1 { --k: .92; } .p1.t2 { --k: .84; } .p1.t3 { --k: .76; } .p1.t4 { --k: .66; } .p1.t5 { --k: .58; } .p1.t5 .warmrow.w4 .cell { min-height: 0 !important; } .p1.t5 .checkrow .cell { min-height: 0 !important; }
 .box { width: calc(var(--bw) * var(--k)); height: calc(var(--bh) * var(--k)); }
 .box.sm { width: calc(var(--bw) * var(--k) - 2mm); height: calc(var(--bh) * var(--k) - 1mm); }
 .frame .box { width: calc(var(--bw) * var(--k) - 3mm); }
@@ -257,6 +257,8 @@ body.gpk .warmrow.w4 .cell, body.gk .warmrow.w4 .cell { min-height: calc(36mm * 
 .warmrow.w4 .cell.hasgrid { display: flex; }
 .warmrow.w4 .cell > .gridpad { width: calc(100% - 1mm); align-self: stretch; margin: 1mm 0.5mm 0; }
 .warmrow.w4 .cell.calcA, .checkrow .cell.calcA { display: flex; justify-content: flex-start; }
+.pw.pwl > .vis { flex: 1.4 1 0; width: calc((100% - 4mm) * 0.58); } .pw.pwl > .pwork { flex: 1 1 0; width: calc((100% - 4mm) * 0.42); }
+.cell.sidel { display: flex; flex-direction: column; } .cell.sidel > .pw { flex: 1 1 auto; }
 .pw.pwx > .vis { flex: 1 1 0; width: calc((100% - 4mm) * 0.35); } .pw.pwx > .pwork { flex: 1.9 1 0; width: calc((100% - 4mm) * 0.65); }
 .pw.pwr > .vis { flex: 1 1 0; width: calc((100% - 4mm) * 0.42); } .pw.pwr > .pwork { flex: 1.4 1 0; width: calc((100% - 4mm) * 0.58); }
 .cell.stack > .vis { flex: 1 1 auto; }
@@ -276,6 +278,7 @@ div[data-level] .row > .cell.hasgrid > .gridpad { min-height: calc(var(--grs, 4)
 .cell.mstep > .mleft > .num { position: absolute; left: 0; top: 0; } .cell.mstep > .mleft > .dtag { position: absolute; left: 8mm; top: 0.5mm; float: none; }
 .cell.mstep > .mleft { padding-top: 7mm; } .cell.mstep > .mleft > p.ans { justify-content: center; text-align: center; width: 100%; margin-left: 0; margin-right: 0; } .warmrow.w4 .cell.mstep { padding-top: 2.5mm !important; }
 body.fillg .cell.hasgrid > p.ans, body.fillg .cell.hasgrid > .frame { margin-top: 1mm !important; margin-bottom: 1mm !important; }
+.row > .cell > .vis:only-of-type { flex: 1 1 auto; }
 /* Q3: option A calculation cells: grid paper edge to edge, the problem big on a white band, no answer box */
 .cell.calcA { padding: 0 !important; display: flex; flex-direction: column; overflow: hidden; position: relative; }
 .cell.calcA .cband { flex: none; background: #fff; border-bottom: 1px solid #9fb6cf; padding: 1.5mm 14mm 0.5mm 8mm; text-align: center; position: relative; }
