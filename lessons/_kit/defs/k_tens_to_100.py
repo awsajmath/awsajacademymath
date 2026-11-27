@@ -200,3 +200,6 @@ finish(L, "In this lesson we will count in tens to 100. We will say how many ten
             exit=[[{"k": "bundles", "tens": 7, "ones": 0}], [{"k": "bundles", "tens": 1, "ones": 0}]]))
 L["wedo"] = [L["wedo"][1], L["wedo"][2], L["wedo"][0]]    # 55 and 10 tens side by side on the sheet; the table moves first to Extra Practice
 L["youdo"] = L["youdo"][:3] + [L["youdo"][5], L["youdo"][3], L["youdo"][4]] + L["youdo"][6:]   # first ★★ is the short one (page cap)
+
+# R7 (page cap: the last I Do is taught on the slides only)
+L["ido"][-1]["sheet"] = False

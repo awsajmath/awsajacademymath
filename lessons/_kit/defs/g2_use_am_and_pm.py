@@ -123,7 +123,7 @@ attach(L, {
         N("In this problem we count the hours in a day.", "The hour hand goes around 2 times: 12 + 12 = 24 hours.", ["12 hours, then 12 more.", "Write 24."],
           "Frame: “1 day is 24 hours.”", "Walk the hour hand around 2 times.", "Writing 12. Response: “The hand goes around 2 times.”", tools=[TL]),
         N("In this problem we find a morning job.", "We eat breakfast in the morning, before noon.", ["Think: when do I do it?", "Circle eat breakfast."],
-          "Act it out: eat, then sleep.", "Show 2 picture cards.", "Circling go to bed. Response: “Is it dark when you go to bed?”"),
+          "Act it out: eat, then sleep.", "Show 2 picture cards.", "Circling go to bed. Response: “Is it dark when you go to bed?”", tools=[CL("7:00"), TL]),
     ],
     "ido": [
         N("In this problem we choose a.m. or p.m.", "The sun is up and it is morning, before noon, so 7:00 a.m.", ["Look at the clue: the sun.", "Morning is before noon.", "Circle a.m."],
@@ -167,9 +167,78 @@ attach(L, {
           tell="“Use the words before and after.”", reveals="Explains a.m. Skip if overloaded.", tools=[TL]),
     ],
     "exit": [
-        N("In this problem the clue is breakfast.", "Breakfast is in the morning: a.m.", ["Find the clue.", "Circle a.m."], "Read the question aloud.",
-          "Read aloud; no prompting.", "Circling p.m. Note it.", reveals="Chooses a.m. from a clue."),
+        N("In this problem the clue is breakfast.", "We eat breakfast in the morning, and the morning is before 12 noon, so it is a.m.", ["Find the clue.", "Circle a.m."], "Read the question aloud.",
+          "Read aloud; no prompting.", "Circling p.m. Note it.", reveals="Chooses a.m. from a clue.", tools=[CL("8:00"), TL]),
         N("In this problem we compare 2 times.", "a.m. comes before p.m., so 10:00 a.m. is earlier.", ["Find a.m.", "Circle it."], "Read the question aloud.",
-          "Read aloud.", "Circling 2:00 p.m. (smaller digit). Note it.", reveals="Orders a.m. before p.m."),
+          "Read aloud.", "Circling 2:00 p.m. (smaller digit). Note it.", reveals="Orders a.m. before p.m.", tools=[CL("10:00"), CL("2:00"), TL]),
     ],
 })
+
+# ---------------------------------------------------------------- 26 Nov: support card on every problem + warm-up guides
+from lessons import _gd as _gd0
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = p["guide"] + _gd0(support=s)
+
+
+DAY = "Lay a day time line strip on the desk: 12 midnight, 12 noon, 12 midnight."
+
+
+def _ap(t, clue, half):
+    return _S([DAY, f"Put the {clue} picture card on it.", f"Is the card before or after 12 noon? So {half}."],
+              ["Draw the day line. Color the a.m. half yellow and the p.m. half blue.", f"Draw a dot for {t} ({clue}) on the right half."],
+              f"“{clue.capitalize()} is {'before' if half == 'a.m.' else 'after'} noon, so it is {half}.”", [CL(t), TL])
+
+
+def _order(times, first="earliest"):
+    return _S([DAY, "Write each time on a sticky note.", "Put the a.m. notes on the morning half, the p.m. notes on the afternoon half.", "Read them from left to right."],
+              ["Draw the day line. Mark each time on it.", "Left is earlier, right is later."],
+              "“a.m. comes before p.m. Then look at the hours.”", [TL] + [CL(t) for t in times[:2]])
+
+
+_add_support(L, {
+    "prereq": [
+        _S(["Set a geared clock to 3:00.", "Turn the minute hand to 2, counting 5, 10.", "Read 3:10."], ["Draw a clock. Write 5, 10 by the 1 and the 2."], "“Short hand: hour. Long hand: count in 5s.”", [CL("3:10")]),
+        _S(["Turn the hour hand of a clock once round: 12 hours.", "Turn it round again: 12 more.", "12 + 12 = 24."], ["Draw the day line: 12 hours, then 12 hours."], "“The hour hand goes round 2 times a day.”", [TL]),
+        _S(["Give picture cards: breakfast, bed.", "Put them on a day line strip.", "Breakfast is near the start of the day."], ["Draw a sun by breakfast and a moon by bed."], "“Morning is the start of the day.”", [CL("7:00"), TL]),
+    ],
+    "ido": [_ap("7:00", "the sun is up", "a.m."), _ap("3:10", "school ends", "p.m."), _order(["10:00", "2:00", "8:00"])],
+    "wedo": [_ap("1:45", "dark night", "a.m."), _order(["6:18", "7:59"]),
+             _S([DAY, "Put a sticky note at 12:15 p.m.: just after noon.", "Put a sticky note at 4:00 p.m.: further right.", "Right is later: 4:00 p.m. Tiny is wrong."],
+                ["Draw the p.m. half. Mark 12:15 next to noon and 4:00 further on."], "“12:15 p.m. is just after noon.”", [TL, CL("12:15", "4:00")]),
+             _S(["Set a geared clock to 7:00.", "Turn the minute hand to 8, counting in 5s to 40.", "Look: the hour hand moved past 7, near 8."], ["Draw the long hand to 8 and the short hand between 7 and 8."],
+                "“40 minutes: 8 fives.”", [CL("7:40")])],
+    "youdo": [_ap("12:30", "lunch", "p.m."), _ap("8:15", "bed time", "p.m."), _ap("7:30", "school starts", "a.m."), _order(["10:11", "9:13"]),
+              _S([DAY, "Put 12:13 a.m. right at the start, just after midnight.", "Put the other times on the line: 12:13 a.m. is the first."], ["Mark 12:13 a.m. at the left end of the day line."],
+                 "“12 midnight starts the day.”", [TL, CL("12:13")]),
+              _S(["Set a clock to 9:25.", "Short hand past 9; long hand on 5: 25.", "Morning: a.m."], ["Draw a clock. Count 5, 10 ... 25 to the 5."], "“Count in 5s. Morning is a.m.”", [CL("9:25")]),
+              _order(["7:15", "12:10", "10:04"]),
+              _S([DAY, "Put 3:00 a.m. on the line: the left half, in the dark.", "Afternoon is the right half."], ["Color the a.m. half dark at the start: night."], "“a.m. is before 12 noon.”", [TL, CL("3:00")])],
+    "exit": [_ap("8:00", "breakfast", "a.m."), _order(["10:00", "2:00"])],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="Box 1: we multiply 5 by 3.", steps=["3 groups of 5.", "Count in 5s: 5, 10, 15."], point="5 × 3 is 3 equal groups of 5: count in 5s 3 times.", ell="Frame: “3 fives are ___.”",
+         tier2="Show 3 hands.", watch="Writing 8. Response: “× means groups.”", tools=[{"k": "equalgroups", "groups": 3, "each": 5, "total": 15}],
+         support=_S(["Make 3 towers of 5 cubes.", "Count in 5s: 15."], ["Draw 3 rings of 5 dots."], "“3 fives are 15.”", [{"k": "equalgroups", "groups": 3, "each": 5, "total": 15}])),
+    _gd0(intro="Box 2: we say a length fact.", steps=["A foot ruler has 12 inches.", "Write 12."], point="1 foot is 12 inches long: the inch marks on a foot ruler go up to 12.", ell="Frame: “1 foot = 12 inches.”",
+         tier2="Count the inches on a ruler.", watch="Writing 10. Response: “Count the inch marks.”", tools=[{"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 12}],
+         support=_S(["Lay 12 one-inch tiles along a foot ruler.", "Count: 12."], ["Draw a ruler with 12 inch marks."], "“12 inches make 1 foot.”", [{"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 12}])),
+    _gd0(intro="Box 3: we add 46 and 37.", steps=["Tens: 40 + 30 = 70.", "Ones: 6 + 7 = 13.", "70 + 13 = 83."], point="Tens with tens, ones with ones; 13 ones make 1 ten and 3 ones.", ell="Frame: “46 + 37 = ___.”",
+         tier2="Use base 10.", watch="Writing 713. Response: “13 ones: make a ten.”", tools=[{"k": "column", "op": "+", "a": 46, "b": 37}],
+         support=_S(["Make 46 and 37 with base 10.", "13 ones: swap 10 for a rod.", "8 tens, 3 ones: 83."], ["Number line: 46, jump 30 to 76, jump 7 to 83."], "“10 ones make 1 ten.”",
+                    [{"k": "numberline", "from": 40, "to": 90, "step": 5, "labels": "all", "jumps": [[46, 76, "+30"], [76, 83, "+7"]]}])),
+    _gd0(intro="Box 4: we tell the time.", steps=["Short hand past 4.", "Long hand on 7: count in 5s, 35.", "4:35."], point="The long hand moves 5 minutes from one number to the next, so 7 numbers is 35 minutes.",
+         ell="Frame: “It is ___.”", tier2="Count in 5s round a clock.", watch="Writing 7:20 (hands mixed). Response: “The short hand is the hour.”", tools=[CL("4:35")],
+         support=_S(["Set a geared clock to 4:00.", "Turn the long hand to 7: 5, 10 ... 35."], ["Draw a clock. Write 5 to 35 by the numbers 1 to 7."], "“Count in 5s to the long hand.”", [CL("4:35")])),
+]

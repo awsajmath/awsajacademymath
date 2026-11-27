@@ -255,3 +255,9 @@ for p, g in zip(L["exit"], [
 ]): p["guide"] = g
 
 finish(L, {})
+
+# R7 (page cap: the last I Do is taught on the slides only)
+L["ido"][-1]["sheet"] = False
+
+# R7 (page cap: I Do 2 is taught on the slides only too)
+L["ido"][1]["sheet"] = False
