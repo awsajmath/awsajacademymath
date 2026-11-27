@@ -24,8 +24,8 @@ L = dict(
     student_intro="In this lesson we will see that a fraction is a division and find the decimal.",
     warm4=[
         calc("63 ÷ 9 =", "7", "Divide", "fluency"),
-        Wm(f'Find the answer.{big("2/9 + 5/9 = {F}")}', "7/9", "2/9 + 5/9 = ___", "Add fractions", "last week"),
-        calc("3/4 of 12 =", "9", "Fractions", "last month"),
+        Wm(f'Find the answer.{big("2/9 + 5/9 = {F}")}', "7 ninths", "2 ninths + 5 ninths = ___", "Add fractions", "last week"),
+        dict(calc("3/4 of 12 =", "9", "Fractions", "last month"), slide="3 quarters of 12 = ___"),
         calc("1,476 ÷ 4 =", "369", "Divide", "last term"),
     ],
     prereq=[

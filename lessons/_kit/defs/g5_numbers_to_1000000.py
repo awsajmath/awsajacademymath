@@ -12,7 +12,7 @@ C6 = ["HTh", "TTh", "Th", "H", "T", "O"]
 
 WARM4 = [
     calc("36 × 4 =", "144", "Multiply", "fluency"),
-    Wm(wq("Add.", None, "2/5 + 1/5 = {B}"), "3/5", "2 fifths + 1 fifth = ___", "Fractions", "last term"),
+    Wm(wq("Add.", None, "2/5 + 1/5 = {B}"), "3 fifths", "2 fifths + 1 fifth = ___", "Fractions", "last term"),
     Wm(wq("Complete.", None, "A right angle is {B}°"), "90", "A right angle is ___ degrees.", "Angles", "last term"),
     Wm(wq("Complete.", None, "0.7 = {B} tenths"), "7", "0.7 = ___ tenths", "Decimals", "last term"),
 ]

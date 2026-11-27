@@ -14,8 +14,8 @@ C7 = KEYS
 WARM4 = [
     calc("245 × 3 =", "735", "Multiply", "fluency"),
     Wm(wq("Find the area.", rect(8, 5, unit="m"), "{B} square meters"), "40", "A rectangle is 8 m by 5 m. Area = ___ square meters", "Area", "last term"),
-    Wm(wq("Circle the fraction equal to 1/2.", None, None) + choices(["2/4", "2/3", "3/4"]), "2/4",
-       "Which fraction is equal to 1/2: 2/4, 2/3 or 3/4?", "Fractions", "last term"),
+    Wm(wq("Circle the fraction equal to 1/2.", None, None) + choices(["2/4", "2/3", "3/4"]), "2 quarters",
+       "Which fraction is equal to 1 half: 2 quarters, 2 thirds or 3 quarters?", "Fractions", "last term"),
     Wm(wq("Add.", None, "QR 4.75 + QR 2.50 = QR {B}"), "7.25", "QR 4.75 + QR 2.50 = QR ___", "Money", "last term"),
 ]
 

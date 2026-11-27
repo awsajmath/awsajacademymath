@@ -17,7 +17,7 @@ WARM4 = [
     Wm(wq("Red : blue = 2 : 3. There are 10 red counters.") + fr("{B} blue counters"), "15",
        "Red : blue = 2 : 3. There are 10 red. How many blue?", "Ratio", "last week"),
     Wm(wq("Complete.") + fr("2 kg 500 g = {B} g"), "2,500", "2 kg 500 g = ___ g", "Convert units", "last month"),
-    calc("1/2 of 30 =", "15", "Fractions of amounts", "last term"),
+    dict(calc("1/2 of 30 =", "15", "Fractions of amounts", "last term"), slide="1 half of 30 = ___"),
 ]
 
 PANCAKE = recipe("Pancakes for 4 people", ["200 g flour", "2 eggs", "300 mL milk"])
