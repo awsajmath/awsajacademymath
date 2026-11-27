@@ -5,11 +5,11 @@ Sources: WRM Year 3 Autumn Block 2 (Addition and subtraction) Step 6 teaching sl
 Simplified for Grade 2 (SPED / ELL). Test formats practised: 4-option multiple choice, "circle all that apply",
 True / False, "Explain". Year build yb73."""
 from defs._yb73 import (N, attach, finish_warm, guide, gd, big, fr, frs, wq, Wm, calc, mc, tf_rows, vis, nlj, rods,
-                        coins_svg, yes_no, lines, NL_T, PW_T, BU_T, TF_T)
+                        coins_svg, yes_no, lines, NL_T, PW_T, BU_T, TF_T, PV_T)
 
 WARM4 = [
     calc("6 + 4 =", "10", "Number bonds to 10", "fluency"),
-    calc("243 + 5 =", "248", "Add 1s", "last week"),
+    calc("43 + 5 =", "48", "Add 1s", "last week"),
     Wm(big("300 + 40 + 2 = {B}"), "342", "300 + 40 + 2 = ___", "Place value", "last month"),
     Wm(wq("Find the total.", coins_svg([25, 10, 5], grade="Grade 2"), "{B} dh"), "40 dh", "Find the total: 25 dh, 10 dh, 5 dh.", "Money", "last term"),
 ]
@@ -56,7 +56,7 @@ L = dict(
              work=yes_no() + fr("385 + 7 = {B}") + lines(1), a="No. 385 + 7 = 392. The tens digit changes too."),
     ],
     youdo=[
-        dict(stars=1, prompt="Complete.", svg=J(47, 6, w=440, fs=34), work=fr("47 + 6 = {B}"), a="53"),
+        dict(stars=1, prompt="Complete.", svg=J(47, 6, boxes=True, w=440, fs=34), work=fr("47 + 6 = {B}"), a="50; 53. 47 + 6 = 53."),
         dict(stars=1, prompt="58 + 5. Fill the ten first.", svg=rods(5, 8, add=5), work=frs("58 + 2 = {B}", "60 + 3 = {B}"), a="60; 63"),
         dict(stars=1, prompt="Complete the jumps.", svg=J(73, 9, lab=False), work=fr("73 + 9 = {B}"), a="+7, +2. 82."),
         dict(stars=2, prompt="Complete the jumps: 645 + 7.", svg=J(645, 7, lab=False, boxes=True), work=fr("645 + 7 = {B}"),
@@ -141,38 +141,163 @@ attach(L, {
           tools=[NL_T(536, 542, 1, jumps=[[536, 540, "+4"], [540, 542, "+2"]])]),
         N("In this problem we check Whitney.", "385 + 7 crosses 390, so the tens digit changes: 392.", ["385 + 5 = 390.", "390 + 2 = 392.", "The tens digit changed: No."],
           "Frame: “I disagree because ___.”", "Base 10: 5 ones and 5 more make a ten.", "Agreeing. Response: “Do the ones make a new ten?”",
-          tools=[NL_T(385, 392, 1)]),
+          tools=[NL_T(385, 392, 1, jumps=[[385, 390, "+5"], [390, 392, "+2"]])]),
     ],
     "youdo": [
         N("In this problem we read 2 jumps.", "47 + 3 = 50 makes the ten, then 3 more: 53.", ["Read jump 1: +3 to 50.", "Read jump 2: +3.", "Write 53."],
           "Frame: “I add 3 to get to 50.”", "Point to each jump.", "Writing 410. Response: “Read the end of the line.”",
-          tell="“Look where the jumps stop.”", tools=[NL_T(47, 53, 1)]),
+          tell="“Look where the jumps stop.”", tools=[NL_T(47, 53, 1, jumps=[[47, 50, "+3"], [50, 53, "+3"]])]),
         N("In this problem we fill the ten.", "58 needs 2 to make 60; 5 is 2 and 3, so 63.", ["58 + 2 = 60.", "5 = 2 + 3.", "60 + 3 = 63."],
           "Frame: “58 + 2 = 60.”", "Rods and cubes.", "Writing 513. Response: “13 ones: make a new ten.”", tell="“Fill the ten first.”", tools=[BU_T(5, 8)]),
         N("In this problem we write the jumps.", "73 is 7 from 80, so 9 is 7 and 2: 82.", ["Next 10: 80.", "73 to 80 is +7.", "9 = 7 + 2.", "80 + 2 = 82."],
           "Frame: “I add 7 to get to 80.”", "Count the ticks to 80.", "Writing +9 on jump 1. Response: “Stop at 80.”",
-          tell="“The first jump stops at a 10.”", tools=[NL_T(73, 82, 1)]),
+          tell="“The first jump stops at a 10.”", tools=[NL_T(73, 82, 1, jumps=[[73, 80, "+7"], [80, 82, "+2"]])]),
         N("In this problem we write the jumps and the numbers.", "645 is 5 from 650, so 7 is 5 and 2: 652.", ["Write 650.", "+5.", "+2.", "Write 652."],
           "Frame: “I add 5 to get to 650. Then I add 2 more.”", "Number line with every tick labeled.", "Writing 600. Response: “The next 10 after 645 is 650.”",
-          tell="“The next 10 after 645 is 650, not 700.”", tools=[NL_T(645, 652, 1)]),
+          tell="“The next 10 after 645 is 650, not 700.”", tools=[NL_T(645, 652, 1, jumps=[[645, 650, "+5"], [650, 652, "+2"]])]),
         N("In this problem we choose the answer.", "378 + 2 = 380, then 3 more: 383.", ["378 + 2 = 380.", "380 + 3 = 383.", "Circle b)."],
           "Frame: “378 + 5 = ___.”", "Number line.", "Circling 373 (the tens did not change). Response: “Did we cross 380?”", tell="“Check the tens digit.”",
-          tools=[NL_T(378, 383, 1)]),
+          tools=[NL_T(378, 383, 1, jumps=[[378, 380, "+2"], [380, 383, "+3"]])]),
         N("In this problem we circle all that cross a 10.", "The ones cross a ten when they add to 10 or more: 5 + 7, 8 + 6, 4 + 9. 2 + 3 does not.",
           ["Look at the ones in each.", "Do they make 10 or more?", "Circle a), c) and d)."], "Frame: “The ones make 10 or more.”",
-          "Ten frame for the ones.", "Circling only one. Response: “Check every one.”", tell="“Add the ones digits.”", tools=[TF_T(5, 7)]),
+          "Ten frame for the ones.", "Circling only one. Response: “Check every one.”", tell="“Add the ones digits.”", tools=[TF_T(5, 7), TF_T(8, 6)]),
         N("In this problem we add 2 amounts.", "57 + 6 crosses 60: 63. 63 + 5 crosses no ten: 68.", ["57 + 3 = 60, + 3 = 63.", "63 + 5 = 68.", "68 dh."],
           "Pre-teach “then she gets”. Frame: “She has ___ dh now.”", "Coins: 57 dh as 50 dh, 5 dh, 1 dh, 1 dh.", "Adding only 6. Response: “She gets money 2 times.”",
-          tell="“Do 1 step at a time.”", reveals="Adds across a ten in a story. Skip if overloaded.", tools=[{"k": "coins", "coins": [50, 5, 1, 1]}]),
+          tell="“Do 1 step at a time.”", reveals="Adds across a ten in a story. Skip if overloaded.", tools=[{"k": "coins", "coins": [50, 5, 1, 1]}, NL_T(57, 68, 1, jumps=[[57, 60, "+3"], [60, 63, "+3"], [63, 68, "+5"]])]),
         N("In this problem we explain Tiny's mistake.", "845 + 5 = 850, then 4 more is 854. Crossing a ten changes the tens, not the hundreds.",
           ["845 + 5 = 850.", "850 + 4 = 854.", "Tiny changed the hundreds."], "Frame: “Tiny is wrong because ___.”", "Number line 845 to 855.",
           "Agreeing with Tiny. Response: “Which digits change when we cross a ten?”", tell="“Check which digit changes.”",
-          reveals="Knows which digit changes. Skip if overloaded.", tools=[NL_T(845, 855, 1)]),
+          reveals="Knows which digit changes. Skip if overloaded.", tools=[NL_T(845, 855, 1, jumps=[[845, 850, "+5"], [850, 854, "+4"]])]),
     ],
     "exit": [
         N("In this problem we add with 2 jumps.", "348 is 2 from 350, so 7 = 2 + 5: 355.", ["Find 350.", "+2, +5."], "Read the question aloud.",
-          "Read aloud; no prompting.", "Writing 345 or 358. Note it.", reveals="Partitions and bridges the ten."),
+          "Read aloud; no prompting.", "Writing 345 or 358. Note it.", reveals="Partitions and bridges the ten.", tools=[NL_T(348, 355, 1)]),
         N("In this problem we check 2 sums.", "367 + 5 = 372 is true. 254 + 6 = 260, so 250 is false.", ["Check each one."], "Read the question aloud.",
-          "Read aloud.", "Circling True for 250. Note it.", reveals="Knows the tens digit changes."),
+          "Read aloud.", "Circling True for 250. Note it.", reveals="Knows the tens digit changes.", tools=[NL_T(250, 262, 1)]),
+    ],
+})
+
+
+# ---------------------------------------------------------------- 26 Nov: support cards, warm-up guides (def-only)
+from lessons import _gd as _gd_s
+
+
+class _Gs(str):
+    pass
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _G(**kw):
+    g = _Gs(_gd_s(**kw)); g.kw = kw
+    return g
+
+
+def _add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide")
+            kw = dict(getattr(g, "kw", None) or {})
+            if kw:
+                kw["support"] = s
+                p["guide"] = _G(**kw)
+            else:                                   # an older note string: add the card after it
+                assert g, (L["id"], sec, "no guide")
+                p["guide"] = str(g) + _gd_s(support=s)
+
+
+def _J2(a, n):
+    t = (a // 10 + 1) * 10
+    return NL_T(a, a + n, 1, jumps=[[a, t, f"+{t - a}"], [t, a + n, f"+{a + n - t}"]])
+
+
+L["warm4_guides"] = [
+    _G(intro="In this box we add 6 and 4.", steps=["Show 6 on a ten frame.", "Count the empty spaces: 4.", "6 + 4 fills the frame: 10."],
+       point="6 and 4 is a bond to 10: the 4 fill the empty spaces of the frame.", ell="Frame: “6 + 4 = ___.”",
+       tier2="Ten frame with 6 counters. Add 4 one at a time.", watch="Writing 64. Response: “Put 6, then 4 more. How many in all?”",
+       tools=[TF_T(6, 4)],
+       support=_S(["Put 6 red counters on a ten frame.", "Add 4 yellow counters.", "The frame is full: 10."],
+                  ["Draw a ten frame. Dot 6, then 4 more.", "Count the full frame: 10."],
+                  "“6 and 4 fill the frame. A full frame is 10.”", [TF_T(6, 4)])),
+    _G(intro="In this box we add 5 ones to 43.", steps=["Find the ones: 3.", "3 + 5 = 8.", "The tens stay 4: 48."],
+       point="We add ones to ones. 3 + 5 = 8 does not make a new ten, so the tens stay the same.", ell="Frame: “43 + 5 = ___.”",
+       tier2="Rods and cubes: 4 rods, 3 cubes, add 5 cubes.", watch="Writing 93 (adds 5 to the tens). Response: “5 is 5 ones. Add it to the ones.”",
+       tools=[BU_T(4, 3), NL_T(43, 48, 1, jumps=[[43, 48, "+5"]])],
+       support=_S(["Show 43: 4 ten rods and 3 cubes.", "Add 5 cubes to the ones.", "Count: 4 tens and 8 ones is 48."],
+                  ["Draw a number line from 43 to 48.", "Jump +5 in one jump: 48."],
+                  "“We add ones to ones. The tens do not change.”", [BU_T(4, 3), NL_T(43, 48, 1, jumps=[[43, 48, "+5"]])])),
+    _G(intro="In this box we put hundreds, tens and ones together.", steps=["300 is 3 hundreds.", "40 is 4 tens.", "2 is 2 ones: 342."],
+       point="Each part goes in its own column: 3 hundreds, 4 tens, 2 ones make 342.", ell="Frame: “3 hundreds, 4 tens and 2 ones is ___.”",
+       tier2="Place value chart with the 3 parts.", watch="Writing 30042. Response: “Put each part in its column.”",
+       tools=[PV_T(342)],
+       support=_S(["Put 3 hundred flats, 4 ten rods and 2 cubes on a chart.", "Read each column: 3, 4, 2."],
+                  ["Draw a place value chart H | T | O.", "Write 3, 4, 2 in the columns: 342."],
+                  "“The 3 means 3 hundreds. The 4 means 4 tens.”", [PV_T(342)])),
+    _G(intro="In this box we find the total of 3 coins.", steps=["Start with the biggest coin: 25.", "Count on 10: 35.", "Count on 5: 40 dh."],
+       point="We start with the biggest coin and count on, because it is fewer steps.", ell="Frame: “The total is ___ dh.”",
+       tier2="Real coin circles to move.", watch="Writing 3 (counts the coins). Response: “Count the dirhams, not the coins.”",
+       tools=[{"k": "coins", "coins": [25, 10, 5]}],
+       support=_S(["Lay out 25 dh, 10 dh and 5 dh coins.", "Touch 25, then say 35, then 40."],
+                  ["Draw a number line 25 to 40.", "Jump +10, then +5."],
+                  "“We count the dirhams on each coin.”", [{"k": "coins", "coins": [25, 10, 5]}, NL_T(25, 40, 5, jumps=[[25, 35, "+10"], [35, 40, "+5"]])])),
+]
+
+_add_support(L, {
+    "prereq": [
+        _S(["Put 27 as 2 rods and 7 cubes.", "Add cubes to fill a ten: 3.", "Now there are 3 rods: 30."],
+           ["Draw a ten frame with 7 dots.", "Count the empty squares: 3."], "“7 needs 3 to make 10. So 27 needs 3 to make 30.”", [TF_T(7), BU_T(2, 7)]),
+        _S(["Take 8 cubes.", "Break off 3.", "Count the rest: 5."], ["Draw a part-whole model: 8 on top, 3 and ? below.", "Count on from 3 to 8: 5."],
+           "“The 2 parts make the whole, 8.”", [PW_T(8, [3, "?"])]),
+        _S(["Put 4 ten rods and 6 cubes.", "Count the tens: 10, 20, 30, 40.", "Count on the ones: 41 to 46."],
+           ["Draw 4 sticks and 6 dots.", "Count 10, 20, 30, 40, then 6 more."], "“4 tens and 6 ones is 46.”", [BU_T(4, 6)]),
+    ],
+    "ido": [
+        _S(["Show 25: 2 rods, 5 cubes.", "Add 5 cubes: the ones make a ten.", "Swap 10 cubes for a rod: 30.", "Add the last 2 cubes: 32."],
+           ["Draw 2 ten frames.", "Fill frame 1 with 5 and 5 more.", "Put 2 in frame 2: 30 and 2 is 32."], "“10 ones make a new ten. So 25 + 5 is 30.”",
+           [BU_T(2, 5), TF_T(5, 7)]),
+        _S(["Make 7 cubes.", "Split them: 2 and 5.", "Use 2 to go from 418 to 420.", "Then add 5: 425."],
+           ["Draw a line 418 to 425.", "Jump +2 to 420.", "Jump +5 to 425."], "“418 needs 2 to reach 420. 7 is 2 and 5.”", [_J2(418, 7), PW_T(7, [2, 5])]),
+    ],
+    "wedo": [
+        _S(["Show 36: 3 rods, 6 cubes.", "Add 4 cubes: a new ten, 40.", "Add the other 4 cubes: 44."],
+           ["Draw a ten frame with 6 dots.", "Fill it with 4: 40.", "4 more dots: 44."], "“6 needs 4 to make 10. 8 is 4 and 4.”", [BU_T(3, 6), PW_T(8, [4, 4])]),
+        _S(["Make 6 cubes.", "Split them: 4 and 2.", "Count 536 to 540 with 4, then 2 more."],
+           ["Draw a line 536 to 542.", "Jump +4 to 540, then +2 to 542."], "“536 needs 4 to reach 540.”", [_J2(536, 6), PW_T(6, [4, 2])]),
+        _S(["Show 385 with base 10 (3 flats, 8 rods, 5 cubes).", "Add 7 cubes: 5 cubes and 5 more make a rod.", "Now there are 9 rods: 392."],
+           ["Draw a line 385 to 392.", "Jump +5 to 390, then +2.", "Look: 8 tens became 9 tens."], "“The ones made a new ten, so the tens digit changed.”",
+           [_J2(385, 7), PV_T(385)]),
+    ],
+    "youdo": [
+        _S(["Show 47: 4 rods, 7 cubes.", "Add 3 cubes: a new ten, 50.", "Add 3 more cubes: 53."], ["Point to jump 1: 47 to 50.", "Point to jump 2: 50 to 53."],
+           "“The first jump stops at the 10.”", [_J2(47, 6), BU_T(4, 7)]),
+        _S(["Show 58: 5 rods, 8 cubes.", "Add 2 cubes: 60.", "Add 3 more: 63."], ["Draw a ten frame with 8 dots.", "Fill it with 2.", "3 dots left: 63."],
+           "“8 needs 2 to make 10. 5 is 2 and 3.”", [BU_T(5, 8), PW_T(5, [2, 3])]),
+        _S(["Make 9 cubes. Split them 7 and 2.", "Count 73 to 80 with 7.", "Add 2 more: 82."], ["Draw a line 73 to 82.", "Jump +7 to 80, then +2."],
+           "“73 needs 7 to reach 80.”", [_J2(73, 9), PW_T(9, [7, 2])]),
+        _S(["Make 7 cubes. Split them 5 and 2.", "645 needs 5 to make 650.", "Add 2 more: 652."], ["Draw a line 645 to 652.", "Jump +5 to 650, then +2."],
+           "“The next 10 after 645 is 650.”", [_J2(645, 7), PW_T(7, [5, 2])]),
+        _S(["Make 5 cubes. Split them 2 and 3.", "378 + 2 = 380.", "380 + 3 = 383."], ["Draw a line 378 to 383.", "Jump +2, then +3.", "Find 383 in the choices."],
+           "“We crossed 380, so the tens digit changed.”", [_J2(378, 5)]),
+        _S(["For each one, put the ones digits on 2 ten frames (5 and 7).", "Does it fill a frame? Then it crosses a 10."],
+           ["Write the ones sums: 5 + 7 = 12, 2 + 3 = 5, 8 + 6 = 14, 4 + 9 = 13.", "12, 14 and 13 are 10 or more."],
+           "“If the ones make 10 or more, we cross a ten.”", [TF_T(5, 7), TF_T(2, 3), TF_T(8, 6), TF_T(4, 9)]),
+        _S(["Show 57 dh with coins: 50, 5, 1, 1.", "Add 6 dh: count on to 63.", "Add 5 dh: count on to 68."],
+           ["Draw a line 57 to 68.", "Jump +3, +3 to 63.", "Jump +5 to 68."], "“She gets money 2 times. We add 2 times.”",
+           [{"k": "coins", "coins": [50, 5, 1, 1]}, NL_T(57, 68, 1, jumps=[[57, 60, "+3"], [60, 63, "+3"], [63, 68, "+5"]])]),
+        _S(["Show 845 with base 10.", "Add 5 cubes: a new rod, 850.", "Add 4 cubes: 854.", "The flats stay 8: the hundreds did not change."],
+           ["Draw a line 845 to 854.", "Jump +5 to 850, then +4.", "Circle the hundreds digit: still 8."], "“Only 9 ones were added. That cannot add 100.”",
+           [_J2(845, 9), PV_T(854)]),
+    ],
+    "exit": [
+        _S(["Make 7 cubes. Split them 2 and 5.", "348 + 2 = 350.", "350 + 5 = 355."], ["Draw a line 348 to 355.", "Jump +2, then +5."],
+           "“348 needs 2 to reach 350.”", [_J2(348, 7)]),
+        _S(["Show 367 with base 10. Add 5 cubes: 3 fill a ten, 2 left: 372.", "Show 254. Add 6 cubes: a new ten, 260."],
+           ["Draw a line 254 to 260. Jump +6.", "It ends at 260, not 250."], "“Adding makes the number bigger. 250 is smaller than 254.”",
+           [_J2(367, 5), NL_T(254, 260, 1, jumps=[[254, 260, "+6"]])]),
     ],
 })

@@ -29,7 +29,7 @@ L = dict(
                ("compare", "find which is greater or smaller")],
         svg=bars([(1, 5), (1, 7)], unit=340),
         rule="Same whole: more equal parts make smaller parts. The greater the denominator, the smaller the unit fraction.",
-        stem="1/___ is smaller than 1/___ because the whole is split into more parts.",
+        stem="___ is smaller than ___ because the whole is split into more parts.",
     ),
     ido=[
         dict(prompt="Compare 1/6 and 1/5. Write &lt; or &gt;.", svg=pair((1, 6), (1, 5)), work="", a="1/6 < 1/5",
@@ -100,7 +100,7 @@ L["guide"] = {
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1/7 &gt; 1/8 and 1/10 &lt; 1/8. Shows: compares unit fractions.</li><li>1/9, 1/7, 1/3, 1/2. Shows: orders with the rule.</li></ul>
 <h4>Show call</h4><p>Show 1/8 and 1/3 as lined-up bars. “Tiny says 1/8 is greater. Prove Tiny wrong.”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stems</h4><p>“1/___ is smaller than 1/___.” “The whole is split into more parts, so each part is smaller.”</p><h4>Support</h4><p>Paper strips of the same length to fold.</p>""",
+<h4>Sentence stems</h4><p>“___ is smaller than ___.” “The whole is split into more parts, so each part is smaller.”</p><h4>Support</h4><p>Paper strips of the same length to fold.</p>""",
 }
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
@@ -200,14 +200,102 @@ for p, g in zip(L["youdo"], [
 
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we compare 2 pairs of unit fractions.", steps=["Picture the bars.", "1 seventh &gt; 1 eighth.", "1 tenth &lt; 1 eighth."], tools=[FLT(7, 8, 10)],
-        point="Compare unit fractions with the rule.", ell="Read the task aloud once.", tier2="No adult prompting.",
+        point="The same whole cut into more equal parts gives smaller parts, so 1/7 &gt; 1/8 and 1/10 &lt; 1/8.", ell="Read the task aloud once.", tier2="No adult prompting.",
         watch="Two wrong signs. Note it for the warm-up tomorrow.", reveals="Compares unit fractions correctly."),
     _gd(intro="In this problem we order 4 unit fractions.", steps=["Smallest: most parts.", "1 ninth, 1 seventh, 1 third, 1 half."], tools=[FLT(2, 3, 7, 9)],
-        point="Order with the rule.", ell="Read the task aloud once.", tier2="No adult prompting.",
+        point="The most equal parts make the smallest part, so the greatest denominator goes first: 1/9 is the smallest, 1/2 the greatest.", ell="Read the task aloud once.", tier2="No adult prompting.",
         watch="Ordered by the denominators. Note who for tomorrow.", reveals="Orders using the rule."),
 ]): p["guide"] = g
 # page cap (5 + 2 Extra Practice, nothing left out): ordering is modelled in the We Do (greatest first) with the
 # same think-aloud, so the third I Do (order 1/3, 1/8, 1/5) is not printed.
 L["ido"].pop(2)
 L["guide"]["I Do"] = L["guide"]["I Do"].replace("<li>Order 3 unit fractions with the bars.</li>", "")
+# ---------------------------------------------------------------- 26 Nov: support card on every problem + warm-up guides
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = p["guide"] + _gd(support=s)
+
+
+def _two(a, b):
+    """support card for comparing 1/a and 1/b with same-length strips."""
+    sm, bg = (a, b) if a > b else (b, a)
+    return _S([f"Take 2 paper strips the same length.", f"Fold one into {a} equal parts and one into {b}.", "Shade 1 part of each. Lay the strips together.",
+               f"The part from the {sm} strip is smaller."],
+              [f"Draw 2 bars the same length.", f"Split one into {a} parts, one into {b}.", "Shade 1 part of each and compare."],
+              f"“Same whole. {sm} parts are smaller than {bg} parts.”", [FBT(a), FBT(b), FLT(*sorted({a, b}))])
+
+
+def _ord(dens, big_first=False):
+    ds = sorted(dens, reverse=not big_first)
+    return _S(["Take a fraction strip set: one strip for each denominator.", "Shade 1 part of each strip.", "Line the shaded parts up by size.",
+               "Read them in order."],
+              ["Draw bars the same length, one under the other.", "Shade 1 part of each.", "The bar with the most parts has the smallest part."],
+              "“More parts in the whole make each part smaller.”", [FLT(*sorted(dens))] + [FBT(d) for d in ds[:2]])
+
+
+_add_support(L, {
+    "prereq": [
+        _S(["Fold a paper strip into 4 equal parts.", "Color 1 part.", "Count all the parts: 4. 1 part is shaded."], ["Draw a bar with 4 equal parts.", "Shade 1.", "Write 1 on top, 4 below."],
+           "“1 out of 4 equal parts: 1 quarter.”", [FBT(4)]),
+        _S(["Put 5 cubes and 2 cubes on a balance (1 cube = 1 kg).", "The 5 side goes down: it is heavier.", "The open side faces 5."], ["Draw a tower of 5 and a tower of 2.", "Draw the sign: open side to the tall tower."],
+           "“5 is greater than 2. The open side faces the greater amount.”", [CMPT(5, 2), {"k": "scale", "mode": "balance", "left": ["cube"] * 5, "right": ["cube"] * 2}]),
+        _S(["Fold a strip into 6 equal parts.", "Open it. Touch each part and count."], ["Draw a bar. Dot each part as you count: 6."],
+           "“Count the spaces, not the lines.”", [FBT(6, 0)]),
+    ],
+    "ido": [_two(6, 5), _two(4, 3)],
+    "wedo": [_two(7, 5), _two(2, 4),
+             _S(["Fold one strip into 8 parts, one into 3.", "Shade 1 part of each.", "Lay them together: 1 third is longer.", "Tiny is wrong."],
+                ["Draw 2 bars the same length: 8 parts and 3 parts.", "Shade 1 part each.", "The third is bigger."],
+                "“8 parts are smaller than 3 parts of the same whole.”", [FBT(8), FBT(3), FLT(3, 8)]),
+             _ord([6, 2, 10, 4], big_first=False)],
+    "youdo": [_two(3, 6), _two(9, 4),
+              _S(["Fold strips into 5 and 8. Compare 1 part.", "Fold strips into 10 and 7. Compare 1 part."], ["Draw 2 bars for 5 and 8; then 2 bars for 10 and 7.", "Shade 1 part of each."],
+                 "“More parts: smaller part.”", [FLT(5, 8), FLT(7, 10)]),
+              _S(["Use strips of 11 and 12 from a fraction strip set.", "Shade 1 part of each.", "The 11 part is a little longer."], ["Draw 2 long bars the same length.", "11 parts and 12 parts: the 11 part is bigger."],
+                 "“Fewer parts make bigger parts.”", [FBT(11), FBT(12), FLT(11, 12)]),
+              _ord([7, 2, 9, 5], big_first=True),
+              _S(["Lay out strips for 4, 3, 6, 2 and 10.", "Shade 1 part of each.", "Put each next to the quarter strip.", "Shorter than 1 quarter: circle it."],
+                 ["Draw a bar in 4 parts. Shade 1.", "Draw bars for 3, 6, 2, 10 under it.", "Which shaded parts are shorter?"],
+                 "“Less than 1 quarter means more than 4 parts.”", [FLT(2, 3, 4, 6, 10)]),
+              _S(["Lay out strips for 5, 6, 7 and 8.", "Shade 1 part of each.", "Find a part between the fifth and the eighth."], ["Draw bars for 5, 6, 7, 8 under each other.", "The sixth and seventh parts are in between."],
+                 "“It must be smaller than 1 fifth and bigger than 1 eighth.”", [FLT(5, 6, 7, 8)]),
+              _S(["Fold strips into 10 and 6.", "Shade 1 part of each.", "Lay them together: the tenth is shorter."], ["Draw 2 bars the same length: 10 parts and 6 parts.", "Shade 1 part each."],
+                 "“Tenths are smaller parts than sixths.”", [FBT(10), FBT(6), FLT(6, 10)])],
+    "exit": [_S(["Strips for 7 and 8: compare 1 part.", "Strips for 10 and 8: compare 1 part."], ["Draw bars for 7, 8 and 10 the same length.", "Shade 1 part of each."],
+                "“More parts: smaller part.”", [FLT(7, 8, 10)]),
+             _ord([9, 3, 7, 2], big_first=True)],
+})
+
+NLW = lambda a, b, s, j: {"k": "numberline", "from": a, "to": b, "step": s, "labels": "all", "jumps": j}
+L["warm4_guides"] = [
+    _gd(intro="Box 1: we add 9 and 7.", steps=["Start at 9.", "Make 10: 9 + 1.", "6 more: 16."], point="Making 10 first is easier, because 10 + 6 is easy to see.",
+        ell="Frame: “9 + 7 = ___.”", tier2="Use a double ten frame.", watch="Writing 15 (counts 9 again). Response: “Start at 9, count on 7.”",
+        tools=[{"k": "tenframe", "count": 9, "count2": 7, "frames": 2}, NLW(0, 20, 1, [[9, 10, "+1"], [10, 16, "+6"]])],
+        support=_S(["Put 9 counters in a ten frame.", "Add 7: 1 fills the frame, 6 go in the next.", "10 and 6 make 16."], ["Draw a number line 0 to 20.", "Jump 9 to 10, then 10 to 16."],
+                   "“Make 10 first.”", [{"k": "tenframe", "count": 9, "count2": 7, "frames": 2}])),
+    _gd(intro="Box 2: we count dirhams.", steps=["Start with the biggest coin: 50.", "Count on 10, 10: 60, 70.", "Then 5: 75."], point="Start with the coin worth the most, then count on.",
+        ell="Frame: “There are ___ dirhams.”", tier2="Give play coins.", watch="Counting 4 coins as 4. Response: “What is each coin worth?”",
+        tools=[{"k": "coins", "coins": [50, 10, 10, 5]}],
+        support=_S(["Lay out play coins 50, 10, 10, 5.", "Touch each coin and count on: 50, 60, 70, 75."], ["Draw the coins in a row.", "Write the count under each: 50, 60, 70, 75."],
+                   "“Start with the biggest coin.”", [{"k": "coins", "coins": [50, 10, 10, 5]}])),
+    _gd(intro="Box 3: we build a number.", steps=["3 hundreds: 300.", "5 tens: 50.", "2 ones: 2.", "352."], point="Each digit tells how many hundreds, tens or ones.",
+        ell="Frame: “3 hundreds, 5 tens, 2 ones is ___.”", tier2="Use base 10.", watch="Writing 30052. Response: “One digit in each column.”",
+        tools=[{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 352}],
+        support=_S(["Lay out 3 flats, 5 rods, 2 cubes.", "Count: 300, 350, 352."], ["Draw a place value chart.", "Write 3, 5, 2 in H, T, O."],
+                   "“3 hundreds, 5 tens, 2 ones.”", [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 352}])),
+    _gd(intro="Box 4: we subtract 28 from 63.", steps=["Take away 20: 43.", "Take away 3: 40.", "Take away 5: 35."], point="Taking away in parts keeps each step easy.",
+        ell="Frame: “63 − 28 = ___.”", tier2="Use base 10.", watch="Writing 45 (8 − 3). Response: “3 ones: is there enough to take 8?”",
+        tools=[NLW(30, 70, 5, [[63, 43, "−20"], [43, 40, "−3"], [40, 35, "−5"]]), {"k": "column", "op": "-", "a": 63, "b": 28}],
+        support=_S(["Make 63 with 6 rods and 3 cubes.", "Swap 1 rod for 10 cubes.", "Take away 2 rods and 8 cubes: 35."], ["Draw a number line 30 to 70.", "Jump back 20, then 3, then 5."],
+                   "“Not enough ones: exchange a ten.”", [NLW(30, 70, 5, [[63, 43, "−20"], [43, 40, "−3"], [40, 35, "−5"]])])),
+]
+
 finish(L)
