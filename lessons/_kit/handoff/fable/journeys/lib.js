@@ -431,7 +431,7 @@ class Teacher {
   }
   async closeTool(k) { await this.tapSel(`${await this.ps(k)} .ph .x`); }
   async closeAllTools() {
-    if (APLUS) { if (await this.page.evaluate(() => Object.keys(window.AwsajAplus.W).length)) { await this.tapSel('#apMore'); await this.tapSel('#apMoreMenu [data-mm=closetools]'); } return; } for (let i = 0; i < 8; i++) { if (!(await this.page.locator(PANEL).count())) break; await this.tapSel(`${await this.ps(null)} .ph .x`); } }
+    if (APLUS) { if (await this.page.evaluate(() => Object.keys(window.AwsajAplus.W).length)) { if (await this.page.evaluate(() => window.AwsajAplus.state().collapsed)) await this.tapSel('#apCollapse'); await this.tapSel('#apMore'); await this.tapSel('#apMoreMenu [data-mm=closetools]'); } return; } for (let i = 0; i < 8; i++) { if (!(await this.page.locator(PANEL).count())) break; await this.tapSel(`${await this.ps(null)} .ph .x`); } }
   async toolZoom(k, dir = '+', times = 1) {
     const sel = `${await this.ps(k)} .ph ${dir === '+' ? '.zp' : '.zm'}`;
     if (!(await this.page.locator(sel).isVisible())) return { skip: `A${dir === '+' ? '+' : '−'} is not shown on this tool (docked tools hide A+ / A−)` };

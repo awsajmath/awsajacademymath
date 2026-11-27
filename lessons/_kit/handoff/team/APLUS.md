@@ -81,6 +81,19 @@ Touch + Context tool redesign comes next, in waves); they are wrapped in the new
   port). In A+ they press the A+ buttons that do the same thing (a small selector map) and accept a tool sitting in a
   tab or on the stage.
 
+### Results (27 Nov, branch `aplus`)
+
+| Suite | Off (classic) | On (A+) |
+|---|---|---|
+| `aplus_test.js` main flow, 15 lessons × 3 sizes × 2 themes | n/a | 5,448 passed, 0 failed |
+| `aplus_test.js` features (g2-hundreds, g4 tenths; 1920 light, 1366 dark, 1160 light) | n/a | 458 passed, 0 failed |
+| `besttools_test.js` | 284 / 0 | 284 / 0 |
+| `fb2_feedback_test.js` | 263 / 0 | 263 / 0 |
+| `pl1_player_test.js` | all pass | 5 fail, by design: a drag that ends near a stage edge docks the tool (3), tools in background tabs are hidden (2) |
+| journeys smoke (j01 g2-hundreds, j02 k-part-whole-model, p1, laptop) | 26/54 steps OK (same as `e63eef60` without A+: tool windows cover the problem) | 54/54 steps OK, 2/2 passes clean |
+
+Screenshots (deviceScaleFactor 1): `qa/aplus/*.jpg` (`node aplus_test.js PORT --shots`).
+
 ## Known gaps (next)
 
 - **Tool internals** are unchanged (the WY tool redesign comes next): many tools' own buttons are under 44 px, some

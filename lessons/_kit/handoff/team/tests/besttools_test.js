@@ -180,7 +180,7 @@ srv.listen(0, async () => {
   if (SHOTS) fs.mkdirSync(SHOTS, { recursive: true });
   const b = await chromium.launch();
   for (const [w, h] of [[1920, 1080], [1366, 768]]) {
-    const vp = `${w}x${h}`, ctx = await b.newContext({ viewport: { width: w, height: h } }), pg = await ctx.newPage(); if (process.env.APLUS === '1') await ctx.addInitScript(() => { try { localStorage.setItem('awsajPlayer:layout', 'aplus'); } catch (e) { } });   // the A+ layout on (APLUS.md)
+    const vp = `${w}x${h}`, ctx = await b.newContext({ viewport: { width: w, height: h } }), pg = await ctx.newPage(); if (process.env.APLUS === '1') await ctx.addInitScript(() => { try { localStorage.setItem('awsajPlayer:layout', 'aplus'); Object.keys(localStorage).filter(k => k.startsWith('awsajPlayer:aplus:deck:')).forEach(k => localStorage.removeItem(k)); } catch (e) { } });   // the A+ layout on (APLUS.md); each visit starts with a fresh deck (A+ remembers a lesson's open tools)
     for (const s of PILOTS) { console.log(vp, 'pilot', s); await pilot(pg, base, s, vp); }
     for (const s of OTHERS) { console.log(vp, 'other', s); await other(pg, base, s, vp); }
     await ctx.close();
