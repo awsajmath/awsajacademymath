@@ -85,3 +85,16 @@
 - [teacher-notes] You Do steps were numbered inside the text ("1. Find 9 ...") -> plain lists
 - [support] support cards on 20 problems (plain _gd notes: card added at the end) + 4 warm4_guides; tools preloaded (number line with the start and the jumps back, number track counting back)
 - practice level: warm-ups count 9, double 5: within 10, no change
+
+## K_The_number_line_to_20
+- [repeat] You Do ★★★ "Write the start and the end" used the same line as We Do 4 Tiny (9 to 19, showing 12 and 13) -> a 7 to 17 line showing 11 and 12 (start 7, end 17); note and tool updated
+- [support] support cards on 20 problems (plain _gd notes: card added at the end) + 4 warm4_guides; tools preloaded (number line with the hidden marks, number track, bead string)
+- practice level: warm-up "5 and 2 more" (within 10): PK/K, no change
+
+## K_Unitising
+- [omission] warm-up: 3 boxes were counting and box 4 was money (today's strand: money / counting in a value) -> count apples (fluency), circle the square (shape), 17, 18, 19, ___ (count to 50), 3 + 2 (addition); Rotate line and warm tier2 updated
+- [repeat] exit 1 (three 10-counters, 30) was the same as We Do 3, exit 2 (5-counter to the 5 dh coin) the same as You Do ★★ -> exit five 2-counters (10) and a 1-dot counter to the 1 dh coin; notes and guide exits updated
+- [teacher-notes] We Do 3 tool was a ten frame with frames 3 (the tool takes 1 or 2) -> bundles 3 tens + hundred square in 10s; exit notes had no tools -> added
+- [other] Learn word "counter" has no Arabic in the word bank -> not fixed: shared wordbank.py
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (dot card with the value, money tool with the coins, hundred square in the counting step; no 2 dh coin: 2s use equal groups)
+- [practice-level] warm-up box 4: money (today's strand) -> 3 + 2 (within 5)
