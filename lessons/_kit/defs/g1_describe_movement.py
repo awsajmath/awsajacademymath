@@ -1,0 +1,215 @@
+"""Grade 1 · Describe movement.
+Sources: WRM Y2 Summer Block 4 (Position and direction) Step 2 teaching slides, worksheet and its Guide D teaching guide.
+A movement is a direction and a number of squares: “The counter moves 3 squares to the right.” Do not count the
+square it starts in. Up, down, left and right are on the page; forwards and backwards depend on the way the counter
+faces (its red arrow). Two moves make a route. No turns yet (next step). Year build yb40 (24 Nov)."""
+import svg
+from defs._yb40 import (N, attach, finish_warm, guide, gd, fr, frs, pick, TF, wq, Wm, nc, calc, mc, choices, grid, track,
+                        arrow, rect_parts, labeled, rods, svgw)
+
+LR = pick("left", "right")
+UD = pick("up", "down")
+
+
+def G(items, cols=6, rows=4, write=False, cell=64):
+    return grid(cols, rows, items, cell=cell, write=write)
+
+
+def fr_q(shaded, w=150, h=90):
+    return rect_parts([1, 1, 1, 1], shaded=shaded, w=w, h=h)
+
+
+WARM4 = [
+    calc("9 + 6 =", "15", "Addition", "fluency"),
+    Wm(wq("Circle the shape with equal parts.", labeled([rect_parts([1, 2], w=150, h=90), rect_parts([1, 1], w=150, h=90)], gap=40))
+       + choices(["A", "B"]), "B", "Which shape has 2 equal parts?", "Fractions", "last month"),
+    Wm(wq("Write the number.", rods(4, 3, s=20), "{B}"), "43", "4 tens and 3 ones. Write the number.", "Place value", "last term"),
+    Wm(wq("Circle the shape with three quarters shaded.", labeled([fr_q((0,)), fr_q((0, 1, 2)), fr_q((0, 1))], gap=30))
+       + choices(["A", "B", "C"]), "B", "Which shape has 3 of 4 equal parts shaded?", "Fractions", "last week"),
+]
+
+L = dict(
+    id="G1_Describe_movement", warm_h=30, check_h=48,
+    tools=["gridmap", "numbertrack", "position"],
+    grade="Grade 1",
+    title="Describe movement",
+    ican="I can say how a thing moves: the direction and the number of squares.",
+    ccss="K.G.A.1",
+    wrm="WRM Year 2 · Summer Block 4 · Step 2",
+    prereq=[
+        dict(q=wq("The circle is to the ___ of the square.", track(3, [(0, "circle"), (1, "square")], lr=True, cell=60)) + fr(LR),
+             a="left", slide="The circle is to the left or right of the square?"),
+        dict(q=wq("Count the squares.", track(6, cell=50), "{B}"), a="6", slide="How many squares are on the track?"),
+        dict(q=wq("Which way does the arrow point?", arrow("down", 110)) + fr(UD), a="down", slide="Does the arrow point up or down?"),
+    ],
+    intro=dict(
+        vocab=[("move", "go to a new square"), ("square", "one box on the grid"), ("to the right", "this way →")],
+        svg=G({(1, 2): "dot", (4, 2): "star"}),
+        rule="Say the direction and the number of squares. Do not count the square it starts in.",
+        stem="The ___ moves ___ squares to the right.",
+    ),
+    ido=[
+        dict(prompt="The counter moves to the star. Write the squares. Circle the direction.", svg=G({(0, 1): "dot", (3, 1): "star"}),
+             work=fr("{B} squares " + LR), a="3 squares right",
+             notes="Start on the counter. Count the squares it moves into: 1, 2, 3. It goes right."),
+        dict(prompt="The counter faces up. It moves 2 squares forwards. Draw a dot where it stops.",
+             svg=G({(2, 3): "arrow-up"}, write=True), a="a dot 2 squares above the counter",
+             notes="Forwards is the way it faces: up. Count 1, 2 squares up."),
+    ],
+    wedo=[
+        dict(prompt="The counter moves to the star. Write the squares. Circle the direction.", svg=G({(3, 3): "dot", (3, 0): "star"}),
+             work=fr("{B} squares " + UD), a="3 squares up", notes="Count the squares up: 1, 2, 3. Not the start square."),
+        dict(prompt="The counter faces left. It moves 3 squares forwards. Draw a dot where it stops.",
+             svg=G({(4, 1): "arrow-left"}, write=True), a="a dot 3 squares to the left of the counter",
+             notes="It faces left, so forwards is left. Count 1, 2, 3."),
+        dict(prompt="Tiny says: “Forwards is always up.” Circle True or False.", svg=G({(1, 1): "arrow-down"}, cols=3, rows=3), work=TF,
+             a="False. This counter faces down, so forwards is down.",
+             notes="Forwards is the way the counter faces. This one faces down, so forwards is down."),
+        dict(prompt="The counter moves to the star. Complete the moves.", svg=G({(0, 3): "dot", (3, 1): "star"}),
+             work=frs("{B} squares right", "{B} squares up"), a="3 squares right; 2 squares up",
+             notes="First go right: 1, 2, 3. Then go up: 1, 2. Two moves make the route."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="The counter moves to the star. Circle the direction.", svg=G({(1, 2): "dot", (4, 2): "star"}),
+             work=fr("3 squares " + LR), a="right"),
+        dict(stars=1, prompt="The counter moves to the star. How many squares down?", svg=G({(2, 0): "dot", (2, 3): "star"}),
+             work=fr("{B} squares down"), a="3"),
+        dict(stars=1, prompt="Move the counter 2 squares to the left. Draw a dot where it stops.", svg=G({(3, 1): "dot"}, write=True),
+             a="a dot 2 squares to the left"),
+        dict(stars=2, prompt="The counter faces right. It moves 3 squares forwards. Draw a dot where it stops.",
+             svg=G({(0, 2): "arrow-right"}, write=True), a="a dot 3 squares to the right"),
+        dict(stars=2, prompt="The counter faces left. It moves 2 squares backwards. Draw a dot where it stops.",
+             svg=G({(3, 2): "arrow-left"}, write=True), a="a dot 2 squares to the right (backwards is right)"),
+        dict(stars=2, prompt="The counter moves to the star. Complete the moves.", svg=G({(0, 3): "dot", (2, 0): "star"}),
+             work=frs("{B} squares up", "{B} squares right"), a="3 squares up; 2 squares right"),
+        dict(stars=3, prompt="The counter faces up. Sam says: “It moves 2 squares up.” Ron says: “It moves 2 squares forwards.” Who is right?",
+             svg=grid(4, 4, {(1, 3): "arrow-up"}, cell=64, marks=[(1, 1)]),
+             work=mc(["Sam", "Ron", "both"]), a="c) both"),
+        dict(stars=3, prompt="Move the counter 1 square up. Then move it 3 squares to the right. Draw a dot where it stops.",
+             svg=G({(0, 3): "dot"}, write=True), a="a dot 1 square up and 3 squares to the right of the start"),
+    ],
+    exit=[
+        dict(wide=True, prompt="The counter moves 2 squares to the left and 1 square up. Draw a dot where it stops.",
+             svg=G({(3, 2): "dot"}, write=True), a="a dot 2 squares left and 1 square up from the start"),
+        dict(wide=True, prompt="The counter faces down. It moves 1 square forwards. Which way does it go on the page?",
+             svg=G({(2, 1): "arrow-down"}, cols=5, rows=3), work=mc(["up", "down", "left", "right"]), a="b) down"),
+    ],
+)
+L["student_intro"] = "In this lesson we will describe how a thing moves. We say the direction and the number of squares."
+finish_warm(L, WARM4, "Make 10 first: 9 + 1 + 5; count the parts and check they are the same size; count the tens, then the ones; count the shaded parts.")
+
+L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 4 · Step 2 · Describe movement"
+L["guide_url"] = "https://drive.google.com/file/d/1PWIiQ9DBV880a0HLzOZmwc1uKbrxFbgq/view"
+L["guide"] = guide(
+    one="A movement is a direction and a number of squares: “The ___ moves ___ squares up / down / left / right / forwards / backwards.”",
+    dnm="do not count the square it starts in. Forwards and backwards depend on the way the counter faces.",
+    model="Act it out on a floor grid or hoops, then a counter with a facing arrow on a grid.",
+    avoid="Turns (quarter and half turns: next step). Calling forwards “always up the page”.",
+    strands=["addition (fluency)", "fractions (last month)", "place value (last term)", "fractions (last week)"],
+    checks=["The circle is to the left.", "6 squares.", "The arrow points down."],
+    gate="if left and right or forwards and backwards are not secure, step it on a floor grid before the page.",
+    vocab=[("move", "go to a new square"), ("square", "one box on the grid"), ("to the right", "this way →")],
+    words=["“Which direction? How many squares?”", "“Do you count the square it starts in?”", "“Which way is the counter facing?”"],
+    routine="Face it, step it, count the squares, say the move.",
+    route=["Recap left, right, up and down.", "Move a counter 1 square each way.", "Count the squares: not the start square.",
+           "Forwards and backwards: look at the facing arrow.", "Two moves to reach a place (a route)."],
+    ido_watch=["<b>Counts the start square:</b> “Start counting from the next square.”",
+               "<b>Says forwards = up:</b> “Which way is it facing? Forwards is that way.”"],
+    talk="Partner A says a move. Partner B moves the counter on the grid and checks. Swap.",
+    wedo_watch=["<b>Agrees with Tiny:</b> “Look at this arrow. Which way does it face?”",
+                "<b>Mixes left and right:</b> “Make the L with your left hand.”"],
+    stuck="Do up, down, left and right first. Trace the path square by square, then say the move.",
+    indep="Check every student's first ★ problem within 2 minutes. Keep counters and a grid on the tables.",
+    skip="Protect: a direction and a number of squares; forwards with a facing arrow. Leave routes and Sam and Ron until single moves are secure.",
+    exits=["2 left, 1 up: direction and counting squares.", "down: forwards depends on the facing."],
+    show="A counter facing left on a grid. “Move it 2 squares forwards. Which square? How do you know?”",
+    stems="“The ___ moves ___ squares ___.” “It moves backwards because it faces the other way.” “I do not count the start square.”",
+    support="Floor grid or hoops, counters with an arrow sticker, a 6 by 4 grid on each table.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: move, square, to the right.",
+                      point="A move has 2 parts: which way and how many squares. We count the squares we move into.",
+                      ell="Point and say: “up, down, left, right.” Step on a floor grid: “1 square, 2 squares.” Students echo.",
+                      student="“The counter moves 3 squares to the right.” Rehearse: choral, partner, on your own.",
+                      tier2="Step it on a floor grid first. Put a finger on each square as you count.")
+
+GR = {"k": "grid"}
+
+
+def GM(start, goal=None, face=None, cols=6, rows=4):
+    """the grid map tool with this problem's grid: squares (col, row) as in G() (row 0 at the top), turned into [x, y] from the bottom left.
+    A dot counter moves up / down / left / right; a counter with an arrow (face) moves forwards / backwards."""
+    xy = lambda p: [p[0], rows - 1 - p[1]]
+    d = {"k": "gridmap", "cols": cols, "rows": rows, "start": xy(start)}
+    if goal: d["goal"] = xy(goal)
+    d.update({"face": face, "mode": "turns", "char": "arrow"} if face else {"mode": "arrows"})
+    return d
+NT = lambda a, b, m=None: dict({"k": "numbertrack", "from": a, "to": b}, **({"marker": m} if m else {}))
+POS = {"k": "position", "obj": "ball"}
+attach(L, {
+    "prereq": [
+        N("In this problem we use left and right.", "The circle is on the left side of the square.", ["Find the square.", "Look at the circle.", "Circle left."],
+          "Make an L with the left hand.", "Point with the left hand.", "Circling right. Response: “Make your L.”",
+          stuck="Gate: if left and right are not secure, do the L hand and step on a floor grid.", tools=[POS]),
+        N("In this problem we count squares.", "We count each square once.", ["Touch each square.", "Count to 6.", "Write 6."],
+          "Frame: “There are 6 squares.”", "Put a cube in each square.", "Writing 5. Response: “Touch each one.”", tools=[NT(1, 6)]),
+        N("In this problem we read an arrow.", "The point of the arrow shows the way: down.", ["Find the point.", "It points down.", "Circle down."],
+          "Gesture: point down.", "Hold an arrow card the same way.", "Circling up. Response: “Where is the point?”", tools=[{"k": "turns", "start": "down"}]),
+    ],
+    "ido": [
+        N("In this problem we describe a move.", "The counter moves into 3 squares, going right: 3 squares to the right.",
+          ["Put a finger on the counter.", "Move to the star: 1, 2, 3.", "The way is right.", "Write 3. Circle right."],
+          "Frame: “The counter moves 3 squares to the right.”", "Step it on a floor grid.", "Writing 4 (counts the start). Response: “Start from the next square.”",
+          say="“Which direction? How many squares?”", student="“The counter moves 3 squares to the right.”", tools=[GM((0, 1), (3, 1))]),
+        N("In this problem the counter moves forwards.", "The arrow points up, so forwards is up. 2 squares up.",
+          ["Look at the arrow: up.", "Forwards is up.", "Count 1, 2.", "Draw a dot."], "Frame: “It moves 2 squares forwards.”",
+          "Hold a counter with an arrow sticker and move it.", "Drawing the dot to the right. Response: “Which way is it facing?”", tools=[GM((2, 3), face="up")]),
+    ],
+    "wedo": [
+        N("In this problem the counter moves up.", "3 squares up to the star.", ["Finger on the counter.", "Move up: 1, 2, 3.", "Write 3. Circle up."],
+          "Partner talk: “The counter moves 3 squares up.”", "Trace the path with a finger.", "Writing 4. Response: “Do not count the start square.”",
+          tools=[GM((3, 3), (3, 0))]),
+        N("In this problem the counter faces left.", "Forwards is the way it faces: left. 3 squares.", ["Arrow: left.", "Forwards is left.", "Count 1, 2, 3.", "Draw a dot."],
+          "Frame: “It moves 3 squares forwards.”", "Turn the counter on a real grid.", "Drawing it up the page. Response: “Which way is it facing?”",
+          tools=[GM((4, 1), face="left")]),
+        N("In this problem we check Tiny's idea.", "Forwards is the way it faces. This counter faces down, so forwards is down.",
+          ["Look at the arrow: down.", "Forwards is down.", "Circle False."], "Frame: “False. Forwards is the way it faces.”",
+          "Face the back wall and step forwards.", "Circling True. Response: “Which way is this one facing?”", tools=[GM((1, 1), face="down", cols=3, rows=3)]),
+        N("In this problem we make a route.", "Two moves: 3 squares right, then 2 squares up.",
+          ["Go right to the star's column: 1, 2, 3.", "Go up: 1, 2.", "Write 3 and 2."], "Frame: “3 squares right and 2 squares up.”",
+          "Trace the route with a finger.", "Counting the diagonal. Response: “Move along the squares, not across corners.”", tools=[GM((0, 3), (3, 1))]),
+    ],
+    "youdo": [
+        N("In this problem the counter moves right.", "It moves 3 squares to the right.", ["Finger on the counter.", "Look at the way it goes.", "Circle right."],
+          "Frame: “The counter moves 3 squares to the right.”", "Point with the right hand.", "Circling left. Response: “Make your L.”",
+          tell="“Look where the star is.”", tools=[GM((1, 2), (4, 2))]),
+        N("In this problem the counter moves down.", "3 squares down to the star.", ["Finger on the counter.", "Move down: 1, 2, 3.", "Write 3."],
+          "Frame: “The counter moves 3 squares down.”", "Trace with a finger.", "Writing 4. Response: “Do not count the start square.”",
+          tell="“Do not count the start square.”", tools=[GM((2, 0), (2, 3))]),
+        N("In this problem we move 2 squares to the left.", "Count the squares we move into: 1, 2.", ["Finger on the counter.", "Move left: 1, 2.", "Draw a dot."],
+          "Frame: “It moves 2 squares to the left.”", "Move a real counter.", "Dot to the right. Response: “Left is this way ←.”",
+          tell="“Left is this way ←.”", tools=[GM((3, 1))]),
+        N("In this problem the counter faces right.", "Forwards is right. 3 squares.", ["Arrow: right.", "Count 1, 2, 3.", "Draw a dot."],
+          "Frame: “It moves 3 squares forwards.”", "Move a counter with an arrow sticker.", "Counting the start square. Response: “Start from the next square.”",
+          tell="“Look at the red arrow first.”", tools=[GM((0, 2), face="right")]),
+        N("In this problem the counter moves backwards.", "It faces left, so backwards is right. 2 squares.",
+          ["Arrow: left.", "Backwards is the other way: right.", "Count 1, 2.", "Draw a dot."], "Frame: “It moves 2 squares backwards.”",
+          "Walk backwards 2 steps yourself.", "Dot to the left. Response: “Backwards is the other way.”",
+          tell="“Backwards is the other way from the arrow.”", tools=[GM((3, 2), face="left")]),
+        N("In this problem we make a route.", "3 squares up, then 2 squares right.", ["Go up: 1, 2, 3.", "Go right: 1, 2.", "Write 3 and 2."],
+          "Frame: “3 squares up and 2 squares right.”", "Trace the route with a finger.", "Counting across a corner. Response: “Move along the squares.”",
+          tell="“Do one move at a time.”", tools=[GM((0, 3), (2, 0))]),
+        N("In this problem we compare 2 ways to say a move.", "It faces up, so forwards is up. 2 squares up and 2 squares forwards are the same move.",
+          ["Look at the arrow: up.", "Forwards is up.", "Both are right."], "Frame: “Both are right. Forwards is up here.”",
+          "Act it out facing the front.", "Circling Sam only. Response: “Which way is it facing?”",
+          tell="“Look at the red arrow.”", reveals="Links forwards to the facing. Skip if overloaded.", tools=[GM((1, 3), (1, 1), face="up", cols=4, rows=4)]),
+        N("In this problem we do 2 moves.", "1 square up, then 3 squares right.", ["Move up: 1.", "Move right: 1, 2, 3.", "Draw a dot."],
+          "Frame: “It moves 1 square up and 3 squares right.”", "Trace one move at a time.", "Doing only the first move. Response: “Now do the second move.”",
+          tell="“Do one move, then the next move.”", reveals="Follows a 2-move route. Skip if overloaded.", tools=[GM((0, 3))]),
+    ],
+    "exit": [
+        N("In this problem we do 2 moves.", "2 left, then 1 up.", ["Move left: 1, 2.", "Move up: 1."],
+          "Read the question aloud.", "Read aloud; no prompting.", "Counting the start square. Note it.", reveals="Direction and counting squares."),
+        N("In this problem we read the facing.", "It faces down, so forwards is down on the page.", ["Look at the arrow.", "Circle down."],
+          "Read the question aloud.", "Read aloud.", "Circling up. Note it.", reveals="Forwards depends on the facing."),
+    ],
+})

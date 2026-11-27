@@ -1,0 +1,199 @@
+"""Grade 1 · Find a quarter.
+Sources: WRM Y2 Summer Block 1 (Fractions) Step 6 teaching slides, worksheet, answers, true or false, TA pre-teach and
+its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: counters shared onto 4 plates, a bar in 4 equal
+parts, arrays in 4 equal rows, halve then halve again, big and uncluttered for SPED / ELL Grade 1 students.
+Test formats added (CCSS Geometry test, 1.G.A.3): "How much is shaded?" word multiple choice, true or false, explain why.
+Year build yb36 (24 Nov)."""
+import svg
+from lessons import yes_no
+from defs._yb36 import (choices, N, attach, finish_warm, guide, gd, finish, vis, big, fr, frs, wq, Wm, calc, W, TF, pick, cbar, array,
+                        loose, plates, numbar, bar_parts, pie, square_grid, dtable, mc, QUARTER, HALF)
+
+Q, H = QUARTER, HALF
+
+WARM4 = [
+    calc("7 + 7 =", "14", "Addition", "fluency"),
+    Wm(big("6 tens and 2 ones = {B}"), "62", "6 tens and 2 ones = ___", "Place value", "last term"),
+    Wm(wq(f"Is {H} shaded? Circle.", pie(2, 1, r=48)) + yes_no(), "yes", "Is 1 half shaded?", "Fractions", "last week"),
+    calc("56 − 30 =", "26", "Subtract tens", "last month"),
+]
+
+L = dict(
+    id="G1_Find_a_quarter", warm_h=30, check_h=46,
+    tools=["counters", "equalgroups", "fractionbar", "array"],
+    grade="Grade 1",
+    title="Find a quarter",
+    ican="I can find a quarter of an amount. I share it into 4 equal groups.",
+    ccss="1.G.A.3",
+    wrm="WRM Year 2 · Summer Block 1 · Step 6",
+    prereq=[
+        dict(q=wq(f"Find {H} of 8.", plates([4, 4], r=10)) + fr(f"{H} of 8 = {{S}}"), a="4", slide="Find half of 8."),
+        dict(q=wq(f"Is {Q} shaded? Circle.", square_grid(2, 2, (0,), s=90)) + choices(["Yes", "No"]), a="yes", slide="Is 1 quarter shaded?"),
+        dict(q=wq("Draw 8 counters on 4 plates. Make the groups equal.", plates([0, 0, 0, 0], empty=True)), a="2 on each plate",
+             slide="Share 8 counters onto 4 plates. Make the groups equal."),
+    ],
+    intro=dict(
+        vocab=[("quarter", "1 of 4 equal parts or groups"), ("equal groups", "groups with the same number"), ("altogether", "the whole amount")],
+        svg=plates([2, 2, 2, 2], ring=(0,), r=15),
+        rule="Share the whole amount into 4 equal groups. 1 group is a quarter. A quarter of 8 is 2.",
+        stem="There are ___ altogether. I share into 4 equal groups. There are ___ in each group. A quarter of ___ is ___.",
+    ),
+    ido=[
+        dict(prompt="Share 20 counters into 4 equal groups. Find a quarter of 20.", svg=plates([5, 5, 5, 5], ring=(0,), r=12),
+             work=fr("{S} in each group") + big(f"{Q} of 20 = {{B}}"), a="20 altogether, 5 in each group. A quarter of 20 is 5.",
+             notes="DO: Deal 20 counters one at a time onto 4 plates. Point to ONE plate: “A quarter of 20 is 5.”"),
+        dict(prompt="Find a quarter of 16. Use the array.", svg=array(4, 4, split="rows", ring=(0, 1), r=11, gap=8), work=big(f"{Q} of 16 = {{B}}"), a="4",
+             notes="SAY: “4 equal rows. 1 row is a quarter.” Count the ringed row: 4."),
+    ],
+    wedo=[
+        dict(prompt="Find a quarter of 8.", svg=plates([2, 2, 2, 2], r=14), work=big(f"{Q} of 8 = {{B}}"), a="2",
+             notes="Partners: A counts the plates (4), B counts 1 plate (2). “A quarter of 8 is 2.”"),
+        dict(prompt="Find a quarter of 12. Halve 12. Then halve again.", svg=numbar(2, ["?", "?"], whole=12, w=300),
+             work=big(f"{Q} of 12 = {{B}}"), a="6, then 3. A quarter of 12 is 3.",
+             notes="Kim's method: half of 12 is 6. Half of 6 is 3. “Halve, then halve again: a quarter.”"),
+        dict(prompt="True or false?", svg=loose(8, per=8, r=15), work=big(f"{Q} of 8 = 4") + TF, a="False. A quarter of 8 is 2. Half of 8 is 4.",
+             notes="Share 8 counters onto 4 plates: 2 each. ASK: “Is 4 a quarter or a half?” (Half.)"),
+        dict(prompt="Find a quarter of 20. Write the number in each part.", svg=W(numbar(4, whole=20, w=360)), work=big(f"{Q} of 20 = {{B}}"),
+             a="5 (5 in each part)", notes="ASK: “4 equal parts. What number makes 20 with 4 equal parts?” Try 5: 5, 10, 15, 20."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Find a quarter of 4.", svg=plates([1, 1, 1, 1], ring=(0,), r=16), work=big(f"{Q} of 4 = {{B}}"), a="1"),
+        dict(stars=1, prompt="Find a quarter of 8.", svg=cbar(4, fill=[2, 2, 2, 2], r=13), work=big(f"{Q} of 8 = {{B}}"), a="2"),
+        dict(stars=1, prompt="Find a quarter of 12.", svg=array(4, 3, split="rows", ring=(0, 1), r=14), work=big(f"{Q} of 12 = {{B}}"), a="3"),
+        dict(stars=2, prompt="Find a quarter of 16. Write the number in each part.", svg=W(numbar(4, whole=16, w=340)), work=big(f"{Q} of 16 = {{B}}"),
+             a="4 (4 in each part)"),
+        dict(stars=2, prompt="Complete the table.", svg=dtable(["Amount", "Half", "Quarter"], [[8, 4, None], [16, None, None]], widths=[140, 120, 140]),
+             a="8: half 4, quarter 2. 16: half 8, quarter 4."),
+        dict(stars=2, prompt="How much is shaded? Circle.", svg=bar_parts(4, 1, w=300, h=80), work=mc("one quarter", "two quarters", "one half", "one whole"),
+             a="A. one quarter"),
+        dict(stars=3, prompt="A quarter of a number is 2. Find the number.", svg=numbar(4, ["2", None, None, None], whole="?", w=340), work=big("{B}"), a="8"),
+        dict(stars=3, prompt="Ali says: “A quarter of 20 is 4.” Mona says: “A quarter of 20 is 5.” Who is right? Explain why.",
+             svg=loose(20, per=10, r=12, gap=7), work=f'<p class="frame">{pick("Ali", "Mona")}</p>' + fr("5 + 5 + 5 + 5 = {B}"),
+             a="Mona. 5 + 5 + 5 + 5 = 20, so a quarter of 20 is 5."),
+    ],
+    exit=[
+        dict(wide=True, multistep=False, prompt="Share 16 into 4 equal groups. Find a quarter of 16.", svg=plates([0, 0, 0, 0], empty=True),
+             work=big(f"{Q} of 16 = {{B}}"), a="4"),
+        dict(wide=True, prompt="A quarter of a number is 3. Find the number.", svg=numbar(4, ["3", None, None, None], whole="?", w=340), work=big("{B}"), a="12"),
+    ],
+)
+L["student_intro"] = "In this lesson we will find a quarter of an amount. We share it into 4 equal groups. 1 group is a quarter."
+finish_warm(L, WARM4, "Make the double with cubes; build 62 with tens and ones; share 8 counters onto 2 plates; count back in tens on a number line.")
+
+# ---------- Guide D (Y2 Sum B1 Step 6), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 1 · Step 6 · Find a quarter"
+L["guide_url"] = "https://drive.google.com/file/d/1h-5B20XGEQeVZ9FgY0p-Oezd_Z74GLAf/view"
+L["guide"] = guide(
+    one="To find a quarter of an amount, share it into 4 equal groups and take 1 group: “There are ___ altogether. I share into 4 equal groups. There are ___ in each group. A quarter of ___ is ___.”",
+    dnm="the answer is ONE group, not the total. Share into 4 groups, not 2. Halve, then halve again (not once).",
+    model="Counters dealt onto 4 plates; a bar in 4 equal parts; an array in 4 equal rows.",
+    avoid="Amounts that do not share into 4. Three quarters (a later lesson). Division symbols.",
+    strands=["addition (fluency)", "place value (last term)", "fractions (last week)", "subtract tens (last month)"],
+    checks=["Half of 8 is 4.", "A square in 4 equal parts, 1 shaded: a quarter.", "8 counters on 4 plates: 2 each."],
+    gate="if students cannot share equally into 4, stay here. Run the TA pre-teach: 20 counters dealt one at a time onto 4 plates.",
+    vocab=[("quarter", "1 of 4 equal parts or groups"), ("equal groups", "the same number in each group"), ("altogether", "the whole amount")],
+    words=["“How many are there altogether?”", "“Share them equally into 4 groups.”", "“How many in each group? That one group is the quarter.”",
+           "“Can you halve it, then halve again?”"],
+    routine="See it, touch it (deal into 4), say it, write it.",
+    route=["Count the whole amount: 20 altogether.", "Deal one at a time into 4 equal groups.", "Check the groups are equal.",
+           "Take 1 group: a quarter of 20 is 5.", "Link to a bar in 4 parts and an array in 4 rows; then halve, then halve again."],
+    ido_watch=["<b>Writes the total (a quarter of 20 is 20):</b> “Point to just ONE group. That is the quarter.”",
+               "<b>Shares into 2 groups:</b> “A quarter needs 4 equal groups. Count the plates.”"],
+    talk="Partner A deals the counters onto 4 plates. Partner B points to one plate and says “A quarter of ___ is ___.” Swap.",
+    wedo_watch=["<b>Halves only once (says a quarter of 12 is 6):</b> “Halve, then halve AGAIN.”",
+                "<b>Says true for a quarter of 8 = 4:</b> “Share 8 onto 4 plates. How many on 1 plate?”"],
+    stuck="Share 8 onto 4 plates first, then 12, then return to the bigger number.",
+    indep="Check every student's first ★ problem within 2 minutes. Counters and 4 paper plates on the tables. Read each question aloud.",
+    skip="Protect: share into 4, take 1 group, say “A quarter of ___ is ___.” Leave the table and the ★★★ problems until sharing is secure.",
+    exits=["A quarter of 16 = 4: shares into 4 and takes 1 group.", "A quarter of a number is 3: the number is 12. Reasons back to the whole."],
+    show="Show 12 counters. “Share into 4 equal groups. What is a quarter of 12? How do you know?” (also halve, then halve again).",
+    stems="“There are ___ altogether.” “I share into 4 equal groups.” “There are ___ in each group.” “A quarter of ___ is ___.”",
+    support="Counters, 4 paper plates, paper strips to fold in 4.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: quarter, equal groups, altogether.",
+                      point="A quarter of an amount is 1 of 4 equal groups, so we share the whole into 4 groups with the same number in each.",
+                      ell="Pre-teach 3 words with counters: altogether (sweep the whole set), equal groups (same number on each plate), quarter (1 plate). Say “a quarter of 8 is 2”.",
+                      student="“There are 8 altogether. I share into 4 equal groups. There are 2 in each group. A quarter of 8 is 2.” Rehearse: choral, partner, alone.",
+                      tier2="Deal real counters onto 4 plates before any number sentence. Start with 8, then 12.",
+                      watch="Students who write the total. Response: “Point to ONE plate.”")
+
+EG = lambda g, e: {"k": "equalgroups", "groups": g, "each": e, "item": "counters"}
+FB = lambda d, s=1: {"k": "fractionbar", "den": d, "shaded": s}
+CT = lambda n: {"k": "counters", "n": n}
+attach(L, {
+    "prereq": [
+        N("In this problem we find half of 8.", "8 shared into 2 equal groups is 4 and 4; 1 group is half.",
+          ["Look at the 2 plates.", "Count 1 plate: 4.", "Write 4."], "Frame: “Half of 8 is 4.”", "Share 8 counters onto 2 plates.",
+          "Writing 8. Response: “Half is ONE plate.”", tools=[EG(2, 4)]),
+        N("In this problem we check if 1 quarter is shaded.", "4 equal parts, 1 shaded: a quarter.",
+          ["Count the equal parts: 4.", "1 is shaded.", "Circle yes."], "Frame: “It is a quarter.”", "Fold a paper square into 4.",
+          "Circling no. Response: “4 equal parts, 1 shaded.”", tools=[FB(4)]),
+        N("In this problem we share 8 counters onto 4 plates.", "Equal groups have the same number: 8 shares into 2, 2, 2 and 2.",
+          ["Draw 1 counter on each plate.", "Go round again.", "Stop at 8. Count: 2 on each."], "Frame: “2 on each plate.”",
+          "Give 8 real counters and 4 plates.", "Drawing 8 on one plate. Response: “Share them: one on each plate.”", tools=[EG(4, 2), CT(8)],
+          stuck="Gate: if sharing into 4 is not secure, run the TA pre-teach (20 counters onto 4 plates)."),
+    ],
+    "ido": [
+        N("In this problem we share 20 counters into 4 equal groups.", "Dealing one at a time keeps the 4 groups equal; 1 group of 5 is a quarter of 20.",
+          ["Count: 20 altogether.", "Deal one at a time onto 4 plates.", "Count 1 plate: 5.", "Say “A quarter of 20 is 5.”"],
+          "Point to the whole, then to 1 plate. Frame: “A quarter of 20 is 5.”", "Deal real counters onto 4 plates.",
+          "Writing 20. Response: “The quarter is ONE group.”", say="“How many in each group? That one group is the quarter.”",
+          student="“There are 20 altogether. I share into 4 equal groups. There are 5 in each group. A quarter of 20 is 5.”", tools=[EG(4, 5), CT(20)]),
+        N("In this problem we use an array to find a quarter of 16.", "16 in 4 equal rows; 1 row is a quarter, 4.",
+          ["Count the rows: 4.", "The rows are equal.", "Count 1 row: 4."], "Frame: “A quarter of 16 is 4.”",
+          "Cover 3 rows with a card.", "Writing 16 or 8. Response: “1 row of 4 rows.”", tools=[{"k": "array", "rows": 4, "cols": 4}, CT(16)]),
+    ],
+    "wedo": [
+        N("In this problem we find a quarter of 8.", "8 on 4 plates is 2 on each; 1 plate is a quarter.",
+          ["Count the plates: 4.", "Count 1 plate: 2.", "Write 2."], "Partners: A counts plates, B counts 1 plate.",
+          "Real counters on 4 plates.", "Writing 4 (the plates). Response: “How many ON 1 plate?”", tools=[EG(4, 2), CT(8)]),
+        N("In this problem we halve, then halve again.", "Half of a half is a quarter: half of 12 is 6, half of 6 is 3.",
+          ["Half of 12 = 6.", "Half of 6 = 3.", "A quarter of 12 = 3."], "Frame: “Half of 12 is 6. Half of 6 is 3.”",
+          "Share 12 counters onto 2 plates, then share 1 plate again onto 2.", "Stopping at 6. Response: “Halve, then halve AGAIN.”",
+          tools=[EG(2, 6), EG(4, 3)]),
+        N("In this problem we check a quarter of 8 = 4.", "4 is half of 8; a quarter of 8 is 2, so it is false.",
+          ["Share 8 onto 4 plates.", "1 plate has 2.", "2 is not 4: circle false."], "Frame: “It is false. A quarter of 8 is 2.”",
+          "Real counters on 4 plates.", "Circling true (4 is in the question). Response: “How many on 1 of the 4 plates?”", tools=[EG(4, 2), CT(8)]),
+        N("In this problem we find a quarter of 20 on a bar.", "4 equal parts make 20, so each part is 5.",
+          ["The whole is 20.", "Try 5 in each part: 5, 10, 15, 20.", "Write 5 in each part."], "Frame: “A quarter of 20 is 5.”",
+          "Share 20 counters onto 4 plates.", "Writing 4 in each part. Response: “Do 4, 4, 4, 4 make 20?”", tools=[EG(4, 5), FB(4)]),
+    ],
+    "youdo": [
+        N("In this problem we find a quarter of 4.", "4 on 4 plates is 1 on each; 1 plate is a quarter.",
+          ["Look at the ringed plate.", "Count: 1.", "Write 1."], "Frame: “A quarter of 4 is 1.”", "Real counters on 4 plates.",
+          "Writing 4. Response: “1 plate only.”", tell="“Count only the ringed plate.”", tools=[EG(4, 1)]),
+        N("In this problem we find a quarter of 8 with a bar.", "4 equal parts of 8: 2 in each part.",
+          ["Count 1 part: 2.", "Write 2."], "Frame: “A quarter of 8 is 2.”", "Cover 3 parts with your hand.",
+          "Writing 8. Response: “1 part only.”", tell="“Count 1 part of the bar.”", tools=[FB(4), EG(4, 2)]),
+        N("In this problem we find a quarter of 12 with an array.", "4 equal rows of 3; 1 row is a quarter.",
+          ["Count the rows: 4.", "Count the ringed row: 3.", "Write 3."], "Frame: “A quarter of 12 is 3.”", "Cover the other rows.",
+          "Writing 4 (the rows). Response: “How many in 1 row?”", tell="“Count 1 row.”", tools=[{"k": "array", "rows": 4, "cols": 3}, EG(4, 3)]),
+        N("In this problem we find a quarter of 16 on a bar.", "★★ 4 equal parts make 16, so each part is 4.",
+          ["The whole is 16.", "Try 4 in each part: 4, 8, 12, 16.", "Write 4 in each part."], "Frame: “A quarter of 16 is 4.”",
+          "Share 16 counters onto 4 plates.", "Writing 8 (half). Response: “4 parts, not 2.”", tell="“All 4 parts must be the same.”", tools=[EG(4, 4), FB(4)]),
+        N("In this problem we complete a half and quarter table.", "★★ A quarter is half of a half: half of 8 is 4, half of 4 is 2.",
+          ["Read 8: half is 4.", "Quarter of 8: half of 4 = 2.", "16: half is 8.", "Quarter of 16: half of 8 = 4."],
+          "Frame: “Half of ___ is ___. A quarter of ___ is ___.”", "Use counters on 2 plates, then 4 plates.",
+          "Writing the half in the quarter column. Response: “Halve AGAIN for a quarter.”", tell="“Halve for half. Halve again for a quarter.”",
+          tools=[EG(2, 4), EG(4, 2), EG(4, 4)]),
+        N("In this problem we choose the words for the shaded part.", "★★ 4 equal parts, 1 shaded: one quarter.",
+          ["Count the equal parts: 4.", "Count the shaded parts: 1.", "Circle A, one quarter."], "Read the 4 choices aloud.",
+          "Fold a strip into 4 to match.", "Circling one half. Response: “Half is 2 parts. Count the parts.”", tell="“Count the parts first.”", tools=[FB(4)]),
+        N("In this problem a quarter of a number is 2.", "★★★ 1 part is 2, and all 4 parts are equal: 2, 4, 6, 8.",
+          ["1 part is 2.", "All 4 parts are 2.", "Count: 2, 4, 6, 8.", "Write 8."], "Frame: “A quarter of 8 is 2.”",
+          "Put 2 counters on each of 4 plates.", "Writing 2 or 4. Response: “How many on ALL 4 plates?”", tell="“All 4 parts are the same.”",
+          reveals="Works back from a quarter to the whole. Skip if overloaded.", tools=[EG(4, 2)]),
+        N("In this problem we check Ali's and Mona's answers.", "★★★ 4 groups of 5 make 20, so a quarter of 20 is 5: Mona is right.",
+          ["Try Mona's 5: 5 + 5 + 5 + 5 = 20.", "It makes 20.", "Circle Mona."], "Frame: “Mona is right because 5 + 5 + 5 + 5 = 20.”",
+          "Share 20 counters onto 4 plates.", "Circling Ali. Response: “Do 4 groups of 4 make 20?”", tell="“Check: do the 4 groups make the whole?”",
+          reveals="Explains with a check. Skip if overloaded.", tools=[EG(4, 5), CT(20)]),
+    ],
+    "exit": [
+        N("In this problem we find a quarter of 16.", "Share 16 into 4 equal groups: 4 in each.", ["Draw 16 counters, one on each plate at a time.", "Count 1 plate: 4.", "Write 4."],
+          "Read the question aloud.", "Read aloud. Allow counters.", "Writing 16 or 8. Note it; do not correct during the exit ticket.",
+          reveals="Shares into 4 and takes 1 group.", tools=[EG(4, 4)]),
+        N("In this problem a quarter of a number is 3.", "4 equal parts of 3: 3, 6, 9, 12.", ["1 part is 3.", "4 parts: 3, 6, 9, 12.", "Write 12."],
+          "Read the question aloud.", "Read aloud.", "Writing 3 or 6. Note it for tomorrow.", reveals="Reasons back from 1 group to the whole.", tools=[EG(4, 3)]),
+    ],
+})
+finish(L)

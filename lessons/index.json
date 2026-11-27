@@ -240,6 +240,17 @@
    "ccss": "1.G.A.2"
   },
   {
+   "id": "G1_Count_edges_on_3D_shapes",
+   "grade": "G1",
+   "title": "Count edges on 3D shapes",
+   "path": "lessons/g1-count-edges-on-3d-shapes/",
+   "sheet": "lessons/g1-count-edges-on-3d-shapes/sheet.pdf",
+   "extra": "lessons/g1-count-edges-on-3d-shapes/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 2 · Autumn Block 3 · Step 9",
+   "ccss": "1.G.A.1, 2.G.A.1"
+  },
+  {
    "id": "G1_Count_faces_on_3D_shapes",
    "grade": "G1",
    "title": "Count faces on 3D shapes",
@@ -280,6 +291,28 @@
    "extra": "lessons/g1-count-money-pence-us-dollars-cents/extra.pdf",
    "slides": 18,
    "wrm": "WRM Year 2 · Spring Block 1 · Step 1",
+   "ccss": "2.MD.C.8"
+  },
+  {
+   "id": "G1_Count_money_pounds",
+   "grade": "G1",
+   "title": "Count money - riyals (notes and coins)",
+   "path": "lessons/g1-count-money-pounds-notes-and-coins-us-dollars-cents/",
+   "sheet": "lessons/g1-count-money-pounds-notes-and-coins-us-dollars-cents/sheet.pdf",
+   "extra": "lessons/g1-count-money-pounds-notes-and-coins-us-dollars-cents/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 2 · Spring Block 1 · Step 2",
+   "ccss": "2.MD.C.8"
+  },
+  {
+   "id": "G1_Count_money_pounds_and_pence",
+   "grade": "G1",
+   "title": "Count money - riyals and dirhams",
+   "path": "lessons/g1-count-money-pounds-and-pence/",
+   "sheet": "lessons/g1-count-money-pounds-and-pence/sheet.pdf",
+   "extra": "lessons/g1-count-money-pounds-and-pence/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 2 · Spring Block 1 · Step 3",
    "ccss": "2.MD.C.8"
   },
   {
@@ -326,6 +359,28 @@
    "ccss": "1.G.A.1"
   },
   {
+   "id": "G1_Count_vertices_on_3D_shapes",
+   "grade": "G1",
+   "title": "Count vertices on 3D shapes",
+   "path": "lessons/g1-count-vertices-on-3d-shapes/",
+   "sheet": "lessons/g1-count-vertices-on-3d-shapes/sheet.pdf",
+   "extra": "lessons/g1-count-vertices-on-3d-shapes/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 2 · Autumn Block 3 · Step 10",
+   "ccss": "1.G.A.1, 2.G.A.1"
+  },
+  {
+   "id": "G1_Describe_movement",
+   "grade": "G1",
+   "title": "Describe movement",
+   "path": "lessons/g1-describe-movement/",
+   "sheet": "lessons/g1-describe-movement/sheet.pdf",
+   "extra": "lessons/g1-describe-movement/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 2 · Summer Block 4 · Step 2",
+   "ccss": "K.G.A.1"
+  },
+  {
    "id": "G1_Describe_movement_and_turns",
    "grade": "G1",
    "title": "Describe movement and turns",
@@ -335,6 +390,39 @@
    "slides": 22,
    "wrm": "WRM Year 2 · Summer Block 4 · Step 4",
    "ccss": "K.G.A.1"
+  },
+  {
+   "id": "G1_Describe_turns",
+   "grade": "G1",
+   "title": "Describe turns",
+   "path": "lessons/g1-describe-turns/",
+   "sheet": "lessons/g1-describe-turns/sheet.pdf",
+   "extra": "lessons/g1-describe-turns/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 2 · Summer Block 4 · Step 3",
+   "ccss": "K.G.A.1"
+  },
+  {
+   "id": "G1_Divide_by_10",
+   "grade": "G1",
+   "title": "Divide by 10",
+   "path": "lessons/g1-divide-by-10/",
+   "sheet": "lessons/g1-divide-by-10/sheet.pdf",
+   "extra": "lessons/g1-divide-by-10/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 2 · Spring Block 2 · Step 14",
+   "ccss": "3.OA.A.2, 3.OA.C.7"
+  },
+  {
+   "id": "G1_Divide_by_2",
+   "grade": "G1",
+   "title": "Divide by 2",
+   "path": "lessons/g1-divide-by-2/",
+   "sheet": "lessons/g1-divide-by-2/sheet.pdf",
+   "extra": "lessons/g1-divide-by-2/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 2 · Spring Block 2 · Step 10",
+   "ccss": "2.OA.C.3, 3.OA.A.2"
   },
   {
    "id": "G1_Divide_by_5",
@@ -358,6 +446,17 @@
    "ccss": "1.G.A.1, 2.G.A.1, K.G.B.5"
   },
   {
+   "id": "G1_Draw_pictograms_1_1",
+   "grade": "G1",
+   "title": "Draw pictograms (1-1)",
+   "path": "lessons/g1-draw-pictograms-1-1/",
+   "sheet": "lessons/g1-draw-pictograms-1-1/sheet.pdf",
+   "extra": "lessons/g1-draw-pictograms-1-1/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 2 · Summer Block 3 · Step 4",
+   "ccss": "1.MD.C.4, 2.MD.D.10"
+  },
+  {
    "id": "G1_Draw_pictograms_2_5_and_10",
    "grade": "G1",
    "title": "Draw pictograms (2, 5 and 10)",
@@ -367,6 +466,17 @@
    "slides": 18,
    "wrm": "WRM Year 2 · Summer Block 3 · Step 6",
    "ccss": "1.MD.C.4, 2.MD.D.10"
+  },
+  {
+   "id": "G1_Equal_and_unequal_parts",
+   "grade": "G1",
+   "title": "Equal and unequal parts",
+   "path": "lessons/g1-equal-and-unequal-parts/",
+   "sheet": "lessons/g1-equal-and-unequal-parts/sheet.pdf",
+   "extra": "lessons/g1-equal-and-unequal-parts/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 2 · Summer Block 1 · Step 2",
+   "ccss": "1.G.A.3"
   },
   {
    "id": "G1_Estimate_numbers_on_a_number_line",
@@ -385,9 +495,75 @@
    "path": "lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
    "sheet": "lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/sheet.pdf",
    "extra": "lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/extra.pdf",
-   "slides": 19,
+   "slides": 23,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 2",
    "ccss": "1.OA.B.3, 1.OA.B.4, 1.OA.C.6"
+  },
+  {
+   "id": "G1_Find_a_quarter",
+   "grade": "G1",
+   "title": "Find a quarter",
+   "path": "lessons/g1-find-a-quarter/",
+   "sheet": "lessons/g1-find-a-quarter/sheet.pdf",
+   "extra": "lessons/g1-find-a-quarter/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 2 · Summer Block 1 · Step 6",
+   "ccss": "1.G.A.3"
+  },
+  {
+   "id": "G1_Find_a_third",
+   "grade": "G1",
+   "title": "Find a third",
+   "path": "lessons/g1-find-a-third/",
+   "sheet": "lessons/g1-find-a-third/sheet.pdf",
+   "extra": "lessons/g1-find-a-third/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 2 · Summer Block 1 · Step 8",
+   "ccss": "2.G.A.3"
+  },
+  {
+   "id": "G1_Find_change",
+   "grade": "G1",
+   "title": "Find change (riyals and dirhams)",
+   "path": "lessons/g1-find-change-us-dollars-cents/",
+   "sheet": "lessons/g1-find-change-us-dollars-cents/sheet.pdf",
+   "extra": "lessons/g1-find-change-us-dollars-cents/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 2 · Spring Block 1 · Step 9",
+   "ccss": "2.MD.C.8"
+  },
+  {
+   "id": "G1_Flexibly_partition_numbers_to_100",
+   "grade": "G1",
+   "title": "Flexibly partition numbers to 100",
+   "path": "lessons/g1-flexibly-partition-numbers-to-100/",
+   "sheet": "lessons/g1-flexibly-partition-numbers-to-100/sheet.pdf",
+   "extra": "lessons/g1-flexibly-partition-numbers-to-100/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 2 · Autumn Block 1 · Step 7",
+   "ccss": ""
+  },
+  {
+   "id": "G1_Four_operations_with_lengths_and_heights",
+   "grade": "G1",
+   "title": "Four operations with lengths and heights",
+   "path": "lessons/g1-four-operations-with-lengths-and-heights/",
+   "sheet": "lessons/g1-four-operations-with-lengths-and-heights/sheet.pdf",
+   "extra": "lessons/g1-four-operations-with-lengths-and-heights/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 2 · Spring Block 3 · Step 5",
+   "ccss": "1.MD.A.1, 2.MD.B.5"
+  },
+  {
+   "id": "G1_Four_operations_with_mass",
+   "grade": "G1",
+   "title": "Four operations with mass",
+   "path": "lessons/g1-four-operations-with-mass/",
+   "sheet": "lessons/g1-four-operations-with-mass/sheet.pdf",
+   "extra": "lessons/g1-four-operations-with-mass/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 2 · Spring Block 4 · Step 4",
+   "ccss": "3.MD.A.2"
   },
   {
    "id": "G1_Four_operations_with_volume_and_capacity",
@@ -399,6 +575,28 @@
    "slides": 24,
    "wrm": "WRM Year 2 · Spring Block 4 · Step 8",
    "ccss": "3.MD.A.2"
+  },
+  {
+   "id": "G1_Interpret_pictograms_1_1",
+   "grade": "G1",
+   "title": "Interpret pictograms (1-1)",
+   "path": "lessons/g1-interpret-pictograms-1-1/",
+   "sheet": "lessons/g1-interpret-pictograms-1-1/sheet.pdf",
+   "extra": "lessons/g1-interpret-pictograms-1-1/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 2 · Summer Block 3 · Step 5",
+   "ccss": "1.MD.C.4, 2.MD.D.10"
+  },
+  {
+   "id": "G1_Interpret_pictograms_2_5_and_10",
+   "grade": "G1",
+   "title": "Interpret pictograms (2, 5 and 10)",
+   "path": "lessons/g1-interpret-pictograms-2-5-and-10/",
+   "sheet": "lessons/g1-interpret-pictograms-2-5-and-10/sheet.pdf",
+   "extra": "lessons/g1-interpret-pictograms-2-5-and-10/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 2 · Summer Block 3 · Step 7",
+   "ccss": "1.MD.C.4, 2.MD.D.10"
   },
   {
    "id": "G1_Introduce_the_multiplication_symbol",
