@@ -274,3 +274,82 @@ L["warm4_guides"] = [
        S(["Hold a triangle, square and circle block.", "Run a finger along the sides. Count."], ["Draw a triangle.", "Number its 3 sides."],
          "“3 sides, 3 corners: a triangle.”", [{"k": "shapes2d", "shape": "triangle", "show": ["sides", "vertices"]}])),
 ]
+
+# ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
+# this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "dotcards", "n": 9, "layout": "scatter"}, {"k": "flashdots", "n": 9, "style": "tenframe", "seconds": 2}, {"k": "tenframe", "count": 9}],
+        [{"k": "numbertrack", "from": 10, "to": 16, "hide": [14, 15], "marker": 12}, {"k": "numberline", "from": 10, "to": 16, "labels": "all", "marks": [{"at": 14, "show": "?", "answer": 14}, {"at": 15, "show": "?", "answer": 15}]}, {"k": "numcards", "from": 10, "to": 16, "hide": [14, 15]}],
+        [{"k": "partwhole", "whole": 7, "parts": [5, "?"]}, {"k": "partmat", "whole": 7, "parts": [5, 2], "start": "whole", "hide": "part"}, {"k": "tenframe", "count": 7}],
+        [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "hideNames": True}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "vertices"]}, {"k": "patternblocks", "pieces": ["triangle"]}],
+    ],
+    "prereq": [
+        [{"k": "tenframe", "count": 4, "count2": 5}, {"k": "partwhole", "whole": "?", "parts": [4, 5], "answer": 9}, {"k": "cube", "towers": [4, 5]}],
+        [{"k": "partwhole", "whole": 9, "parts": [5, "?"]}, {"k": "tenframe", "count": 5}, {"k": "equationbalance", "left": "5 + ?", "right": "9", "show": "cubes", "answer": 4}],
+        [{"k": "tenframe", "count": 10, "count2": 5, "frames": 2}, {"k": "rekenrek", "beads": 20, "show": 15}, {"k": "cube", "towers": [10, 5]}],
+    ],
+    "ido": [
+        [{"k": "tenframe", "count": 16, "count2": 2, "frames": 2}, {"k": "partwhole", "whole": "?", "parts": [16, 2], "answer": 18}, {"k": "base10", "a": 16, "b": 2, "op": "+", "cols": ["T", "O"]}],
+        [{"k": "tenframe", "count": 14, "count2": 5, "frames": 2}, {"k": "partwhole", "whole": "?", "parts": [14, 5], "answer": 19}, {"k": "base10", "a": 14, "b": 5, "op": "+", "cols": ["T", "O"]}],
+    ],
+    "wedo": [
+        [{"k": "tenframe", "count": 13, "count2": 4, "frames": 2}, {"k": "partwhole", "whole": "?", "parts": [13, 4], "answer": 17}, {"k": "base10", "a": 13, "b": 4, "op": "+", "cols": ["T", "O"]}],
+        [{"k": "tenframe", "count": 15, "count2": 3, "frames": 2}, {"k": "partwhole", "whole": "?", "parts": [15, 3], "answer": 18}, {"k": "base10", "a": 15, "b": 3, "op": "+", "cols": ["T", "O"]}],
+        [{"k": "tenframe", "count": 12, "count2": 7, "frames": 2}, {"k": "partwhole", "whole": "?", "parts": [12, 7], "answer": 19}, {"k": "base10", "a": 12, "b": 7, "op": "+", "cols": ["T", "O"]}],
+        [{"k": "tenframe", "count": 14, "count2": 2, "frames": 2}, {"k": "partwhole", "whole": "?", "parts": [14, 2], "answer": 16}, {"k": "base10", "a": 14, "b": 2, "op": "+", "cols": ["T", "O"]}],
+    ],
+    "youdo": [
+        [{"k": "tenframe", "count": 13, "count2": 5, "frames": 2}, {"k": "partwhole", "whole": "?", "parts": [13, 5], "answer": 18}, {"k": "base10", "a": 13, "b": 5, "op": "+", "cols": ["T", "O"]}],
+        [{"k": "tenframe", "count": 12, "count2": 4, "frames": 2}, {"k": "partwhole", "whole": "?", "parts": [12, 4], "answer": 16}, {"k": "base10", "a": 12, "b": 4, "op": "+", "cols": ["T", "O"]}],
+        [{"k": "base10", "a": "14", "b": "3", "op": "+", "cols": ["T", "O"]}, {"k": "partwhole", "whole": "143", "parts": ["14", "3"]}],
+        [{"k": "tenframe", "count": 11, "count2": 6, "frames": 2}, {"k": "partwhole", "whole": "?", "parts": [11, 6], "answer": 17}, {"k": "base10", "a": 11, "b": 6, "op": "+", "cols": ["T", "O"]}],
+        [{"k": "tenframe", "count": 13, "count2": 6, "frames": 2}, {"k": "partwhole", "whole": "?", "parts": [13, 6], "answer": 19}, {"k": "base10", "a": 13, "b": 6, "op": "+", "cols": ["T", "O"]}],
+        [{"k": "tenframe", "count": 12, "count2": 4, "frames": 2}, {"k": "partwhole", "whole": "?", "parts": [12, 4], "answer": 16}, {"k": "base10", "a": 12, "b": 4, "op": "+", "cols": ["T", "O"]}],
+        [{"k": "partwhole", "whole": 19, "parts": ["?", 5]}, {"k": "partmat", "whole": 19, "parts": [14, 5], "start": "whole", "hide": "part"}, {"k": "tenframe", "count": 19, "frames": 2}],
+        [{"k": "tenframe", "count": 15, "count2": 4, "frames": 2}, {"k": "partwhole", "whole": "?", "parts": [15, 4], "answer": 19}, {"k": "base10", "a": 15, "b": 4, "op": "+", "cols": ["T", "O"]}],
+    ],
+    "exit": [
+        [{"k": "tenframe", "count": 16, "count2": 3, "frames": 2}, {"k": "partwhole", "whole": "?", "parts": [16, 3], "answer": 19}, {"k": "base10", "a": 16, "b": 3, "op": "+", "cols": ["T", "O"]}],
+        [{"k": "partwhole", "whole": 18, "parts": [3, "?"]}, {"k": "tenframe", "count": 3}, {"k": "equationbalance", "left": "3 + ?", "right": "18", "show": "cubes", "answer": 15}],
+    ],
+})
+# support card: (concrete_tool = the virtual twin of the hands-on materials, visual_tool = the picture way)
+set_support_tools(L, {
+    "warm": [
+        ({"k": "countmat", "n": 9, "kind": "counter", "layout": "line"}, {"k": "tenframe", "count": 9}),
+        ({"k": "tenframe", "count": 12, "frames": 2}, {"k": "numbertrack", "from": 12, "to": 15}),
+        ({"k": "countmat", "n": 7, "kind": "counter", "layout": "scatter"}, {"k": "dotcards", "n": 7, "layout": "line"}),
+        ({"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "hideNames": True}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "vertices"]}),
+    ],
+    "prereq": [
+        ({"k": "tenframe", "count": 4}, {"k": "dotcards", "n": 4, "layout": "line", "parts": [4, 5]}),
+        ({"k": "partmat", "whole": 9, "parts": [5, 4], "start": "whole"}, {"k": "partwhole", "whole": 9, "parts": [5, "?"]}),
+        ({"k": "tenframe", "count": 10}, {"k": "tenframe", "count": 5}),
+    ],
+    "ido": [
+        ({"k": "partwhole", "whole": "?", "parts": [16, 2], "answer": 18}, {"k": "tenframe", "count": 6}),
+        ({"k": "base10", "a": 14, "b": 5, "op": "+", "cols": ["T", "O"]}, {"k": "tenframe", "count": 14, "count2": 5, "frames": 2}),
+    ],
+    "wedo": [
+        ({"k": "partmat", "whole": 17, "parts": [13, 4], "start": "whole"}, {"k": "partwhole", "whole": 17, "parts": [13, 4]}),
+        ({"k": "tenframe", "count": 15, "frames": 2}, {"k": "tenframe", "count": 5}),
+        ({"k": "base10", "a": 12, "b": 7, "op": "+", "cols": ["T", "O"]}, {"k": "tenframe", "count": 12, "count2": 7, "frames": 2}),
+        ({"k": "tenframe", "count": 6}, {"k": "dotcards", "n": 6, "layout": "line"}),
+    ],
+    "youdo": [
+        ({"k": "tenframe", "count": 13, "frames": 2}, {"k": "tenframe", "count": 3}),
+        ({"k": "base10", "a": 12, "b": 4, "op": "+", "cols": ["T", "O"]}, {"k": "tenframe", "count": 12, "count2": 4, "frames": 2}),
+        ({"k": "base10", "a": "14", "b": "3", "op": "+", "cols": ["T", "O"]}, {"k": "partwhole", "whole": "143", "parts": ["14", "3"]}),
+        ({"k": "partmat", "whole": 17, "parts": [11, 6], "start": "whole"}, {"k": "base10", "a": 11, "b": 6, "op": "+", "cols": ["T", "O"]}),
+        ({"k": "partwhole", "whole": "?", "parts": [13, 6], "answer": 19}, {"k": "dotcards", "n": 3, "layout": "line", "parts": [3, 6]}),
+        ({"k": "partwhole", "whole": "?", "parts": [12, 4], "answer": 16}, {"k": "base10", "a": 12, "b": 4, "op": "+", "cols": ["T", "O"]}),
+        ({"k": "partmat", "whole": 19, "parts": [14, 5], "start": "whole", "hide": "part"}, {"k": "partwhole", "whole": 19, "parts": ["?", 5]}),
+        ({"k": "partwhole", "whole": "?", "parts": [15, 4], "answer": 19}, {"k": "dotcards", "n": 9, "layout": "line"}),
+    ],
+    "exit": [
+        ({"k": "partwhole", "whole": "?", "parts": [16, 3], "answer": 19}, {"k": "dotcards", "n": 6, "layout": "line", "parts": [6, 3]}),
+        ({"k": "tenframe", "count": 3}, {"k": "partwhole", "whole": 18, "parts": [3, "?"]}),
+    ],
+})

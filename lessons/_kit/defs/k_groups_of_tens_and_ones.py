@@ -330,3 +330,78 @@ L["warm4_guides"] = [
         support=S(["Put 3 counters and 2 counters on a part-whole mat.", "Push them into the whole.", "Count all: 5."], ["Draw 3 dots and 2 dots.", "Count all: 5."],
                   "“The parts make the whole: 5.”", [{"k": "partwhole", "whole": 5, "parts": [3, 2]}, {"k": "fingers", "n": 5}])),
 ]
+
+# ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
+# this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "objects", "kind": "ball", "n": 6}, {"k": "countmat", "n": 6, "kind": "ball", "layout": "scatter"}, {"k": "tenframe", "count": 6}],
+        [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "hideNames": True}, {"k": "sorter", "items": ["square", "triangle", "circle"], "groups": ["curved", "straight sides"]}],
+        [{"k": "cube", "towers": [7, 4, 7]}, {"k": "numberline", "from": 0, "to": 10, "labels": "all", "marks": [7, 4, 7]}, {"k": "compare", "a": 7, "b": 4}],
+        [{"k": "partwhole", "whole": 5, "parts": [3, 2]}, {"k": "partmat", "whole": 5, "parts": [3, 2], "start": "whole"}, {"k": "tenframe", "count": 3, "count2": 2}],
+    ],
+    "prereq": [
+        [{"k": "tenframe", "count": 10, "count2": 4}, {"k": "rekenrek", "beads": 20, "show": 14}, {"k": "cube", "towers": [10, 4]}],
+        [{"k": "numbertrack", "from": 37, "to": 40, "hide": [40]}, {"k": "numberline", "from": 37, "to": 40, "labels": "all", "marks": [{"at": 40, "show": "?", "answer": 40}]}, {"k": "numcards", "from": 37, "to": 40, "hide": [40]}],
+        [{"k": "bundles", "tens": 5, "ones": 0}, {"k": "base10", "a": 50, "op": "show", "cols": ["T", "O"]}, {"k": "tenframe", "count": 50, "frames": 5}],
+    ],
+    "ido": [
+        [{"k": "bundles", "tens": 2, "ones": 8}, {"k": "base10", "a": 28, "op": "show", "cols": ["T", "O"]}, {"k": "tenframe", "count": 28, "frames": 3}],
+        [{"k": "bundles", "tens": 4, "ones": 7}, {"k": "base10", "a": 47, "op": "show", "cols": ["T", "O"]}, {"k": "tenframe", "count": 47, "frames": 5}],
+    ],
+    "wedo": [
+        [{"k": "bundles", "tens": 3, "ones": 5}, {"k": "base10", "a": 35, "op": "show", "cols": ["T", "O"]}, {"k": "tenframe", "count": 35, "frames": 4}],
+        [{"k": "bundles", "tens": 2, "ones": 3}, {"k": "base10", "a": 23, "op": "show", "cols": ["T", "O"]}, {"k": "tenframe", "count": 23, "frames": 3}],
+        [{"k": "bundles", "tens": 1, "ones": 8}, {"k": "base10", "a": 18, "op": "show", "cols": ["T", "O"]}, {"k": "tenframe", "count": 18, "frames": 2}],
+        [{"k": "bundles", "tens": 2, "ones": 3}, {"k": "base10", "a": 23, "op": "show", "cols": ["T", "O"]}, {"k": "tenframe", "count": 23, "frames": 3}],
+    ],
+    "youdo": [
+        [{"k": "bundles", "tens": 2, "ones": 5}, {"k": "base10", "a": 25, "op": "show", "cols": ["T", "O"]}, {"k": "tenframe", "count": 25, "frames": 3}],
+        [{"k": "bundles", "tens": 1, "ones": 6}, {"k": "base10", "a": 16, "op": "show", "cols": ["T", "O"]}, {"k": "tenframe", "count": 16, "frames": 2}],
+        [{"k": "bundles", "tens": 4, "ones": 3}, {"k": "base10", "a": 43, "op": "show", "cols": ["T", "O"]}, {"k": "tenframe", "count": 43, "frames": 5}],
+        [{"k": "bundles", "tens": 3, "ones": 9}, {"k": "base10", "a": 39, "op": "show", "cols": ["T", "O"]}, {"k": "tenframe", "count": 39, "frames": 4}],
+        [{"k": "bundles", "tens": 2, "ones": 10}, {"k": "base10", "a": 30, "op": "show", "cols": ["T", "O"]}, {"k": "tenframe", "count": 30, "frames": 3}],
+        [{"k": "bundles", "tens": 2, "ones": 9}, {"k": "base10", "a": 29, "op": "show", "cols": ["T", "O"]}, {"k": "tenframe", "count": 29, "frames": 3}],
+    ],
+    "exit": [
+        [{"k": "bundles", "tens": 2, "ones": 4}, {"k": "base10", "a": 24, "op": "show", "cols": ["T", "O"]}, {"k": "tenframe", "count": 24, "frames": 3}],
+        [{"k": "bundles", "tens": 3, "ones": 2}, {"k": "base10", "a": 32, "op": "show", "cols": ["T", "O"]}, {"k": "tenframe", "count": 32, "frames": 4}],
+    ],
+})
+# support card: (concrete_tool = the virtual twin of the hands-on materials, visual_tool = the picture way)
+set_support_tools(L, {
+    "warm": [
+        ({"k": "countmat", "n": 6, "kind": "ball", "layout": "line"}, {"k": "dotcards", "n": 6, "layout": "line"}),
+        ({"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "hideNames": True}, {"k": "sorter", "items": ["square", "triangle", "circle"], "groups": ["curved", "straight sides"]}),
+        ({"k": "cube", "n": 7}, {"k": "numbertrack", "from": 0, "to": 10, "marker": 4}),
+        ({"k": "partmat", "whole": 5, "parts": [3, 2], "start": "whole"}, {"k": "dotcards", "n": 3, "layout": "line", "parts": [3, 2]}),
+    ],
+    "prereq": [
+        ({"k": "tenframe", "count": 10}, {"k": "tenframe", "count": 4}),
+        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "hundred", "shade": [39, 40], "window": [31, 50]}),
+        ({"k": "bundles", "tens": 5, "ones": 0}, {"k": "base10", "a": 50, "op": "show", "cols": ["T", "O"]}),
+    ],
+    "ido": [
+        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "bundles", "tens": 2, "ones": 8}),
+        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "bundles", "tens": 4, "ones": 7}),
+    ],
+    "wedo": [
+        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "bundles", "tens": 3, "ones": 5}),
+        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "bundles", "tens": 2, "ones": 3}),
+        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "bundles", "tens": 1, "ones": 8}),
+        ({"k": "bundles", "tens": 2, "ones": 3}, {"k": "base10", "a": 23, "op": "show", "cols": ["T", "O"]}),
+    ],
+    "youdo": [
+        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "bundles", "tens": 2, "ones": 5}),
+        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "bundles", "tens": 1, "ones": 6}),
+        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "bundles", "tens": 4, "ones": 3}),
+        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "bundles", "tens": 3, "ones": 9}),
+        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "bundles", "tens": 2, "ones": 10}),
+        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "bundles", "tens": 2, "ones": 9}),
+    ],
+    "exit": [
+        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "bundles", "tens": 2, "ones": 4}),
+        ({"k": "bundles", "tens": 3, "ones": 2}, {"k": "base10", "a": 32, "op": "show", "cols": ["T", "O"]}),
+    ],
+})

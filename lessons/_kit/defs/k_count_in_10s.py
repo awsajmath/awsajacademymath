@@ -320,3 +320,78 @@ L["warm4_guides"] = [
                    ["Draw lines to match the apples.", "3 apples have no partner: that group has more."], "“9 is more than 6.”",
                    [{"k": "compare", "a": 6, "b": 9}, {"k": "objects", "items": [{"kind": "apple", "n": 6, "color": "red"}, {"kind": "apple", "n": 9, "color": "green"}]}])),
 ]
+
+# ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
+# this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "objects", "kind": "star", "n": 7}, {"k": "countmat", "n": 7, "kind": "star", "layout": "scatter"}, {"k": "tenframe", "count": 7}],
+        [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "hideNames": True}, {"k": "sorter", "items": ["square", "triangle", "circle"], "groups": ["curved", "straight sides"]}],
+        [{"k": "numbertrack", "from": 36, "to": 39, "hide": [39]}, {"k": "numberline", "from": 36, "to": 39, "labels": "all", "marks": [{"at": 39, "show": "?", "answer": 39}]}, {"k": "numcards", "from": 36, "to": 39, "hide": [39]}],
+        [{"k": "compare", "a": 6, "b": 9}, {"k": "matchline", "a": 6, "b": 9, "kind_a": "apple", "kind_b": "apple", "mode": "objects"}, {"k": "cube", "towers": [6, 9]}],
+    ],
+    "prereq": [
+        [{"k": "tenframe", "count": 10}, {"k": "countingstick", "step": 10, "from": 0, "ask": [1]}, {"k": "hundred", "window": [1, 20], "shade": [10]}],
+        [{"k": "hundred", "window": [1, 50], "shade": [15, 50]}, {"k": "numberline", "from": 0, "to": 50, "labels": "all", "step": 10, "marks": [15, 50]}, {"k": "bundles", "tens": 1, "ones": 5}],
+        [{"k": "hundred", "window": [1, 50], "shade": [10, 20, 30, 40]}, {"k": "numberline", "from": 0, "to": 50, "labels": "all", "step": 10, "marks": [10, 20, 30, 40]}, {"k": "bundles", "tens": 1, "ones": 0}],
+    ],
+    "ido": [
+        [{"k": "rekenrek", "beads": 100, "show": 50}, {"k": "countingstick", "step": 10, "from": 0, "ask": [1]}, {"k": "hundred", "window": [1, 50], "shade": [10, 20, 30, 40, 50]}],
+    ],
+    "wedo": [
+        [{"k": "hundred", "window": [1, 50], "shade": [10, 20, 30, 40, 50]}, {"k": "countingstick", "step": 10, "from": 0, "ask": [2]}, {"k": "numberline", "from": 0, "to": 30, "labels": "all", "step": 10, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"]]}],
+        [{"k": "hundred", "window": [1, 50], "shade": [10, 20, 30, 40]}, {"k": "countingstick", "step": 10, "from": 0, "ask": [2]}, {"k": "numberline", "from": 0, "to": 20, "labels": "all", "step": 10}],
+        [{"k": "hundred", "window": [1, 50], "shade": [10, 20, 30, 40, 50]}, {"k": "countingstick", "step": 10, "from": 0, "ask": [4]}, {"k": "numberline", "from": 0, "to": 40, "labels": "all", "step": 10}],
+    ],
+    "youdo": [
+        [{"k": "equalgroups", "groups": 3, "each": 10, "total": "?", "answer": 30, "item": "muffins"}, {"k": "numberline", "from": 0, "to": 30, "labels": "all", "step": 10, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"]]}, {"k": "countingstick", "step": 10, "from": 0}],
+        [{"k": "equalgroups", "groups": 2, "each": 10, "total": "?", "answer": 20, "item": "apples"}, {"k": "numberline", "from": 0, "to": 20, "labels": "all", "step": 10, "jumps": [[0, 10, "+10"], [10, 20, "+10"]]}, {"k": "countingstick", "step": 10, "from": 0}],
+        [{"k": "equalgroups", "groups": 2, "each": 10, "total": "?", "answer": 20, "item": "counters"}, {"k": "numberline", "from": 0, "to": 20, "labels": "all", "step": 10, "jumps": [[0, 10, "+10"], [10, 20, "+10"]]}, {"k": "countingstick", "step": 10, "from": 0}],
+        [{"k": "hundred", "window": [1, 50], "shade": [10, 20, 30, 40, 50]}, {"k": "countingstick", "step": 10, "from": 0, "ask": [3]}, {"k": "numberline", "from": 0, "to": 50, "labels": "all", "step": 10, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"], [40, 50, "+10"]]}],
+        [{"k": "hundred", "window": [1, 50], "shade": [10, 20, 30, 40, 50]}, {"k": "countingstick", "step": 10, "from": 0, "ask": [5]}, {"k": "numberline", "from": 0, "to": 50, "labels": "all", "step": 10}],
+        [{"k": "hundred", "window": [1, 50], "shade": [20, 30, 40]}, {"k": "countingstick", "step": 10, "from": 0, "ask": [5]}, {"k": "numberline", "from": 0, "to": 50, "labels": "all", "step": 10, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"], [40, 50, "+10"]]}],
+        [{"k": "bundles", "tens": 5, "ones": 0}, {"k": "countingstick", "step": 10, "from": 0, "ask": [1]}, {"k": "hundred", "window": [1, 50], "shade": [10, 20, 30, 40, 50]}],
+        [{"k": "equalgroups", "groups": 3, "each": 10, "total": "?", "answer": 30, "item": "counters"}, {"k": "counters", "n": 30, "rows": 10}, {"k": "countingstick", "step": 10, "from": 0, "ask": [1]}],
+    ],
+    "exit": [
+        [{"k": "hundred", "window": [1, 50], "shade": [10, 20, 30, 40, 50]}, {"k": "countingstick", "step": 10, "from": 0, "ask": [3]}, {"k": "numberline", "from": 0, "to": 30, "labels": "all", "step": 10}],
+        [{"k": "hundred", "window": [1, 50], "shade": [6, 16, 26, 36, 46]}, {"k": "countingstick", "step": 10, "from": 0}, {"k": "numberline", "from": 0, "to": 50, "labels": "all", "step": 10, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"], [40, 50, "+10"]]}],
+    ],
+})
+# support card: (concrete_tool = the virtual twin of the hands-on materials, visual_tool = the picture way)
+set_support_tools(L, {
+    "warm": [
+        ({"k": "countmat", "n": 7, "kind": "star", "layout": "scatter"}, {"k": "objects", "kind": "star", "n": 7}),
+        ({"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "hideNames": True}, {"k": "sorter", "items": ["square", "triangle", "circle"], "groups": ["curved", "straight sides"]}),
+        ({"k": "bundles", "tens": 3, "ones": 8}, {"k": "hundred", "window": [1, 50], "shade": [36, 37, 38]}),
+        ({"k": "cube", "n": 1}, {"k": "compare", "a": 6, "b": 9}),
+    ],
+    "prereq": [
+        ({"k": "tenframe", "count": 1}, {"k": "tenframe", "count": 2}),
+        ({"k": "tenframe", "count": 50, "frames": 5}, {"k": "hundred", "window": [1, 50], "shade": [15, 50]}),
+        ({"k": "bundles", "tens": 1, "ones": 0}, {"k": "hundred", "window": [1, 50], "shade": [10, 20, 30, 40]}),
+    ],
+    "ido": [
+        ({"k": "rekenrek", "beads": 100, "show": 50}, {"k": "countingstick", "step": 10, "from": 0, "ask": [1]}),
+    ],
+    "wedo": [
+        ({"k": "bundles", "tens": 5, "ones": 0}, {"k": "hundred", "window": [1, 50], "shade": [10, 20, 30, 40, 50]}),
+        ({"k": "bundles", "tens": 4, "ones": 0}, {"k": "hundred", "window": [1, 50], "shade": [10, 20, 30, 40]}),
+        ({"k": "bundles", "tens": 5, "ones": 0}, {"k": "hundred", "window": [1, 50], "shade": [10, 20, 30, 40, 50]}),
+    ],
+    "youdo": [
+        ({"k": "tenframe", "count": 3}, {"k": "equalgroups", "groups": 3, "each": 10, "total": "?", "answer": 30, "item": "muffins"}),
+        ({"k": "tenframe", "count": 2}, {"k": "equalgroups", "groups": 2, "each": 10, "total": "?", "answer": 20, "item": "apples"}),
+        ({"k": "tenframe", "count": 2}, {"k": "tenframe", "count": 20, "frames": 2}),
+        ({"k": "bundles", "tens": 5, "ones": 0}, {"k": "hundred", "window": [1, 50], "shade": [10, 20, 30, 40, 50]}),
+        ({"k": "bundles", "tens": 5, "ones": 0}, {"k": "hundred", "window": [1, 50], "shade": [10, 20, 30, 40, 50]}),
+        ({"k": "bundles", "tens": 5, "ones": 0}, {"k": "hundred", "window": [1, 50], "shade": [20, 30, 40]}),
+        ({"k": "cube", "n": 5}, {"k": "equalgroups", "groups": 5, "each": 10, "total": "?", "answer": 50}),
+        ({"k": "tenframe", "count": 3}, {"k": "tenframe", "count": 30, "frames": 3}),
+    ],
+    "exit": [
+        ({"k": "bundles", "tens": 5, "ones": 0}, {"k": "hundred", "window": [1, 50], "shade": [10, 20, 30, 40, 50]}),
+        ({"k": "bundles", "tens": 2, "ones": 6}, {"k": "hundred", "window": [1, 50], "shade": [6, 16, 26, 36, 46]}),
+    ],
+})

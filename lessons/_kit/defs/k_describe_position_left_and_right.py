@@ -312,3 +312,82 @@ L["warm4_guides"] = [
        S(["Put 8 counters on a ten frame.", "Take 2 off.", "Count what is left: 6."], ["Draw 8 dots.", "Cross out 2.", "Count the dots left: 6."], "“8 take away 2 leaves 6.”",
          [{"k": "tenframe", "count": 8, "frames": 1}, {"k": "fingers", "n": 8}])),
 ]
+
+# ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
+# this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 4, "frames": 1}, {"k": "dotcards", "n": 4, "layout": "frame"}, {"k": "rekenrek", "beads": 20, "show": 4}],
+        [{"k": "shapes2d", "shape": "triangle", "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "vertices"]}, {"k": "patternblocks", "pieces": ["triangle"]}],
+        [{"k": "tenframe", "count": 10, "frames": 2, "count2": 5}, {"k": "rekenrek", "beads": 20, "show": 15}, {"k": "cube", "towers": [10, 5]}],
+        [{"k": "tenframe", "count": 8, "frames": 1}, {"k": "numberline", "from": 4, "to": 9, "labels": "all", "marks": [8], "jumps": [[8, 6, "-2"]]}, {"k": "dotcards", "n": 8, "layout": "frame"}],
+    ],
+    "prereq": [
+        [{"k": "shapes2d", "shapes": ["triangle", "square", "circle"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "patternblocks", "pieces": ["square"]}],
+        [{"k": "numbertrack", "from": 1, "to": 5}, {"k": "numberline", "from": 1, "to": 5, "labels": "all"}, {"k": "cube", "towers": [1, 2, 3, 4, 5]}],
+        [{"k": "counters", "n": 4}, {"k": "countmat", "n": 4, "kind": "counter", "layout": "line"}, {"k": "tenframe", "count": 4}],
+    ],
+    "ido": [
+        [{"k": "gridmap", "cols": 5, "rows": 1, "mode": "arrows", "items": [[1, 0, "triangle"], [3, 0, "circle"]], "char": "none"}, {"k": "position", "obj": "ball"}, {"k": "numbertrack", "from": 1, "to": 5}],
+        [{"k": "gridmap", "cols": 6, "rows": 1, "mode": "arrows", "items": [], "char": "star", "start": [1, 0]}, {"k": "numbertrack", "from": 1, "to": 6, "hide": [5], "marker": 2}, {"k": "numberline", "from": 0, "to": 6, "labels": "all", "marks": [1], "jumps": [[1, 2, "+1"], [2, 3, "+1"], [3, 4, "+1"]]}],
+    ],
+    "wedo": [
+        [{"k": "gridmap", "cols": 5, "rows": 1, "mode": "arrows", "items": [[0, 0, "square"], [3, 0, "heart"]], "char": "none"}, {"k": "position", "obj": "ball"}, {"k": "numbertrack", "from": 1, "to": 5}],
+        [{"k": "gridmap", "cols": 5, "rows": 1, "mode": "arrows", "items": [[3, 0, "triangle"]], "char": "circle", "start": [0, 0]}, {"k": "position", "obj": "ball"}, {"k": "numbertrack", "from": 1, "to": 5}],
+        [{"k": "gridmap", "cols": 6, "rows": 1, "mode": "arrows", "items": [], "char": "square", "start": [4, 0]}, {"k": "numbertrack", "from": 1, "to": 6, "hide": [3], "marker": 5}, {"k": "numberline", "from": 0, "to": 6, "labels": "all", "marks": [4], "jumps": [[4, 3, "-1"], [3, 2, "-1"]]}],
+        [{"k": "gridmap", "cols": 4, "rows": 1, "mode": "arrows", "items": [[0, 0, "circle"], [2, 0, "triangle"]], "char": "none"}, {"k": "position", "obj": "ball"}, {"k": "numbertrack", "from": 1, "to": 4}],
+    ],
+    "youdo": [
+        [{"k": "gridmap", "cols": 4, "rows": 1, "mode": "arrows", "items": [[0, 0, "star"], [2, 0, "circle"]], "char": "none"}, {"k": "position", "obj": "ball"}, {"k": "numbertrack", "from": 1, "to": 4}],
+        [{"k": "gridmap", "cols": 4, "rows": 1, "mode": "arrows", "items": [[1, 0, "heart"], [3, 0, "square"]], "char": "none"}, {"k": "position", "obj": "ball"}, {"k": "numbertrack", "from": 1, "to": 4}],
+        [{"k": "gridmap", "cols": 5, "rows": 1, "mode": "arrows", "items": [[1, 0, "star"]], "char": "square", "start": [0, 0]}, {"k": "position", "obj": "ball"}, {"k": "numbertrack", "from": 1, "to": 5}],
+        [{"k": "gridmap", "cols": 6, "rows": 1, "mode": "arrows", "items": [], "char": "circle", "start": [0, 0]}, {"k": "numbertrack", "from": 1, "to": 6, "hide": [5], "marker": 1}, {"k": "numberline", "from": 0, "to": 6, "labels": "all", "marks": [0], "jumps": [[0, 1, "+1"], [1, 2, "+1"], [2, 3, "+1"], [3, 4, "+1"]]}],
+        [{"k": "gridmap", "cols": 6, "rows": 1, "mode": "arrows", "items": [], "char": "triangle", "start": [5, 0]}, {"k": "numbertrack", "from": 1, "to": 6, "hide": [3], "marker": 6}, {"k": "numberline", "from": 0, "to": 6, "labels": "all", "marks": [5], "jumps": [[5, 4, "-1"], [4, 3, "-1"], [3, 2, "-1"]]}],
+        [{"k": "gridmap", "cols": 6, "rows": 1, "mode": "arrows", "items": [], "char": "heart", "start": [1, 0], "goal": [4, 0]}, {"k": "numbertrack", "from": 1, "to": 6, "hide": [1], "marker": 2}, {"k": "numberline", "from": 0, "to": 6, "labels": "all", "marks": [1], "jumps": [[1, 0, "-1"]]}],
+        [{"k": "gridmap", "cols": 6, "rows": 1, "mode": "arrows", "items": [], "char": "star", "start": [0, 0]}, {"k": "numbertrack", "from": 1, "to": 6, "hide": [4], "marker": 1}, {"k": "numberline", "from": 0, "to": 6, "labels": "all", "marks": [0], "jumps": [[0, 1, "+1"], [1, 2, "+1"], [2, 3, "+1"]]}],
+        [{"k": "gridmap", "cols": 6, "rows": 1, "mode": "arrows", "items": [[0, 0, "circle"], [1, 0, "square"], [2, 0, "heart"], [3, 0, "star"], [5, 0, "triangle"]], "char": "none"}, {"k": "position", "obj": "ball"}, {"k": "numbertrack", "from": 1, "to": 6}],
+    ],
+    "exit": [
+        [{"k": "gridmap", "cols": 4, "rows": 1, "mode": "arrows", "items": [[0, 0, "circle"], [1, 0, "square"]], "char": "none"}, {"k": "position", "obj": "ball"}, {"k": "numbertrack", "from": 1, "to": 4}],
+        [{"k": "gridmap", "cols": 6, "rows": 1, "mode": "arrows", "items": [], "char": "triangle", "start": [1, 0]}, {"k": "numbertrack", "from": 1, "to": 6, "hide": [4], "marker": 2}, {"k": "numberline", "from": 0, "to": 6, "labels": "all", "marks": [1], "jumps": [[1, 2, "+1"], [2, 3, "+1"]]}],
+    ],
+})
+# support card: (concrete_tool = the virtual twin of the hands-on materials, visual_tool = the picture way)
+set_support_tools(L, {
+    "warm": [
+        ({"k": "cube", "n": 2}, {"k": "dotcards", "n": 2, "layout": "line", "parts": [2, 2]}),
+        ({"k": "shapes2d", "shape": "triangle", "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "vertices"]}),
+        ({"k": "tenframe", "count": 5}, {"k": "dotcards", "n": 10, "layout": "line"}),
+        ({"k": "tenframe", "count": 8}, {"k": "dotcards", "n": 8, "layout": "line"}),
+    ],
+    "prereq": [
+        ({"k": "fingers", "n": 4}, {"k": "shapes2d", "shapes": ["triangle", "square", "circle"]}),
+        ({"k": "cube", "n": 5}, {"k": "numbertrack", "from": 1, "to": 5}),
+        ({"k": "matchline", "a": 4, "b": 4, "kind_a": "apple", "kind_b": "apple", "mode": "objects"}, {"k": "counters", "n": 4}),
+    ],
+    "ido": [
+        ({"k": "numbertrack", "from": 1, "to": 5}, {"k": "gridmap", "cols": 5, "rows": 1, "mode": "arrows", "items": [[1, 0, "triangle"], [3, 0, "circle"]], "char": "none"}),
+        ({"k": "numbertrack", "from": 1, "to": 6, "hide": [5], "marker": 2}, {"k": "numbertrack", "from": 1, "to": 3}),
+    ],
+    "wedo": [
+        ({"k": "numbertrack", "from": 1, "to": 5}, {"k": "gridmap", "cols": 5, "rows": 1, "mode": "arrows", "items": [[0, 0, "square"], [3, 0, "heart"]], "char": "none"}),
+        ({"k": "numbertrack", "from": 1, "to": 5}, {"k": "gridmap", "cols": 5, "rows": 1, "mode": "arrows", "items": [[3, 0, "triangle"]], "char": "circle", "start": [0, 0]}),
+        ({"k": "numbertrack", "from": 1, "to": 6, "hide": [3], "marker": 5}, {"k": "numbertrack", "from": 1, "to": 2}),
+        ({"k": "numbertrack", "from": 1, "to": 4}, {"k": "gridmap", "cols": 4, "rows": 1, "mode": "arrows", "items": [[0, 0, "circle"], [2, 0, "triangle"]], "char": "none"}),
+    ],
+    "youdo": [
+        ({"k": "numbertrack", "from": 1, "to": 4}, {"k": "gridmap", "cols": 4, "rows": 1, "mode": "arrows", "items": [[0, 0, "star"], [2, 0, "circle"]], "char": "none"}),
+        ({"k": "numbertrack", "from": 1, "to": 4}, {"k": "gridmap", "cols": 4, "rows": 1, "mode": "arrows", "items": [[1, 0, "heart"], [3, 0, "square"]], "char": "none"}),
+        ({"k": "numbertrack", "from": 1, "to": 5}, {"k": "gridmap", "cols": 5, "rows": 1, "mode": "arrows", "items": [[1, 0, "star"]], "char": "square", "start": [0, 0]}),
+        ({"k": "numbertrack", "from": 1, "to": 6, "hide": [5], "marker": 1}, {"k": "numbertrack", "from": 1, "to": 4}),
+        ({"k": "numbertrack", "from": 1, "to": 6, "hide": [3], "marker": 6}, {"k": "numbertrack", "from": 1, "to": 3}),
+        ({"k": "numbertrack", "from": 1, "to": 6, "hide": [1], "marker": 2}, {"k": "gridmap", "cols": 6, "rows": 1, "mode": "arrows", "items": [], "char": "heart", "start": [1, 0], "goal": [4, 0]}),
+        ({"k": "numbertrack", "from": 1, "to": 6, "hide": [4], "marker": 1}, {"k": "gridmap", "cols": 6, "rows": 1, "mode": "arrows", "items": [], "char": "star", "start": [0, 0]}),
+        ({"k": "position", "obj": "ball"}, {"k": "gridmap", "cols": 6, "rows": 1, "mode": "arrows", "items": [[0, 0, "circle"], [1, 0, "square"], [2, 0, "heart"], [3, 0, "star"], [5, 0, "triangle"]], "char": "none"}),
+    ],
+    "exit": [
+        ({"k": "numbertrack", "from": 1, "to": 4}, {"k": "gridmap", "cols": 4, "rows": 1, "mode": "arrows", "items": [[0, 0, "circle"], [1, 0, "square"]], "char": "none"}),
+        ({"k": "numbertrack", "from": 1, "to": 6, "hide": [4], "marker": 2}, {"k": "numbertrack", "from": 1, "to": 2}),
+    ],
+})

@@ -267,3 +267,82 @@ L["warm4_guides"] = [
          support=_S(["Put 8 counters on a ten frame.", "Take 3 away.", "Count what is left: 5."], ["Draw 8 dots. Cross out 3. Count the rest."],
                     "“We take 3 away, so there are fewer: 5 are left.”", [{"k": "tenframe", "count": 8}, {"k": "fingers", "n": 8}])),
 ]
+
+# ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
+# this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "objects", "kind": "apple", "n": 9}, {"k": "countmat", "n": 9, "kind": "apple", "layout": "scatter"}, {"k": "tenframe", "count": 9}],
+        [{"k": "numcards", "from": 1, "to": 2, "label": "Order cards 1, 2"}, {"k": "numbertrack", "from": 1, "to": 2}, {"k": "numberline", "from": 1, "to": 2, "labels": "all"}],
+        [{"k": "numbertrack", "from": 35, "to": 42, "marker": 39}, {"k": "numberline", "from": 35, "to": 42, "labels": "all", "marks": [39]}, {"k": "numcards", "from": 35, "to": 42}],
+        [{"k": "tenframe", "count": 8}, {"k": "numberline", "from": 3, "to": 9, "labels": "all", "marks": [8], "jumps": [[8, 5, "-3"]]}, {"k": "dotcards", "n": 8, "layout": "frame"}],
+    ],
+    "prereq": [
+        [{"k": "numbertrack", "from": 1, "to": 7, "marker": 4}, {"k": "numberline", "from": 1, "to": 7, "labels": "all", "marks": [4]}, {"k": "numcards", "from": 1, "to": 7}],
+        [{"k": "numbertrack", "from": 1, "to": 7, "marker": 7}, {"k": "numberline", "from": 1, "to": 7, "labels": "all", "marks": [7]}, {"k": "numcards", "from": 1, "to": 7}],
+        [{"k": "objects", "kind": "star", "n": 7}, {"k": "countmat", "n": 7, "kind": "star", "layout": "scatter"}, {"k": "tenframe", "count": 7}],
+    ],
+    "ido": [
+        [{"k": "calendar", "month": "November", "start": "Sunday", "days": 30, "highlight": [3], "weekStart": "Sunday", "label": "Calendar: Tuesday"}, {"k": "sequencecards", "cards": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "mode": "week", "find": "Tuesday"}, {"k": "numcards", "from": 1, "to": 7}],
+        [{"k": "calendar", "month": "November", "start": "Sunday", "days": 30, "highlight": [4, 5], "weekStart": "Sunday", "label": "Calendar: Wednesday, Thursday"}, {"k": "sequencecards", "cards": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "mode": "week", "find": "Thursday"}, {"k": "numcards", "from": 1, "to": 7}],
+    ],
+    "wedo": [
+        [{"k": "calendar", "month": "November", "start": "Sunday", "days": 30, "highlight": [2, 1], "weekStart": "Sunday", "label": "Calendar: Monday, Sunday"}, {"k": "sequencecards", "cards": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "mode": "week", "find": "Sunday"}, {"k": "numcards", "from": 1, "to": 7}],
+        [{"k": "calendar", "month": "November", "start": "Sunday", "days": 30, "highlight": [6, 7], "weekStart": "Sunday", "label": "Calendar: weekend"}, {"k": "sequencecards", "cards": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "mode": "week", "find": "Friday"}, {"k": "numcards", "from": 1, "to": 7}],
+        [{"k": "calendar", "month": "November", "start": "Sunday", "days": 30, "highlight": [7, 8], "weekStart": "Sunday", "label": "Calendar: Saturday, Sunday"}, {"k": "sequencecards", "cards": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "mode": "week"}, {"k": "numcards", "from": 1, "to": 7}],
+        [{"k": "calendar", "month": "November", "start": "Sunday", "days": 30, "highlight": [1, 2, 3, 4, 5, 6, 7], "weekStart": "Sunday", "label": "Calendar: 1 week"}, {"k": "tenframe", "count": 7}, {"k": "sequencecards", "cards": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "mode": "week"}],
+    ],
+    "youdo": [
+        [{"k": "calendar", "month": "November", "start": "Sunday", "days": 30, "highlight": [1, 2], "weekStart": "Sunday", "label": "Calendar: Sunday, Monday"}, {"k": "sequencecards", "cards": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "mode": "week", "find": "Monday"}, {"k": "numcards", "from": 1, "to": 7}],
+        [{"k": "calendar", "month": "November", "start": "Sunday", "days": 30, "highlight": [5, 4], "weekStart": "Sunday", "label": "Calendar: Thursday, Wednesday"}, {"k": "sequencecards", "cards": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "mode": "week", "find": "Wednesday"}, {"k": "numcards", "from": 1, "to": 7}],
+        [{"k": "calendar", "month": "November", "start": "Sunday", "days": 30, "highlight": [1, 2, 3, 4, 5], "weekStart": "Sunday", "label": "Calendar: school days"}, {"k": "tenframe", "count": 5}, {"k": "sequencecards", "cards": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "mode": "week"}],
+        [{"k": "calendar", "month": "November", "start": "Sunday", "days": 30, "highlight": [6], "weekStart": "Sunday", "label": "Calendar: Friday"}, {"k": "sequencecards", "cards": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "mode": "week", "find": "Friday"}, {"k": "numcards", "from": 1, "to": 7}],
+        [{"k": "calendar", "month": "November", "start": "Sunday", "days": 30, "highlight": [3, 4], "weekStart": "Sunday", "label": "Calendar: Tuesday, Wednesday"}, {"k": "sequencecards", "cards": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "mode": "week"}, {"k": "numcards", "from": 1, "to": 7}],
+        [{"k": "calendar", "month": "November", "start": "Sunday", "days": 30, "highlight": [1, 2, 3, 4, 5], "weekStart": "Sunday", "label": "Calendar: school days"}, {"k": "sequencecards", "cards": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "mode": "week", "find": "Sunday"}, {"k": "numcards", "from": 1, "to": 7}],
+        [{"k": "calendar", "month": "November", "start": "Sunday", "days": 30, "highlight": [1, 2], "weekStart": "Sunday", "label": "Calendar: Sunday, Monday"}, {"k": "sequencecards", "cards": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "mode": "week", "find": "Sunday"}, {"k": "numcards", "from": 1, "to": 7}],
+        [{"k": "calendar", "month": "November", "start": "Sunday", "days": 30, "highlight": [7, 8], "weekStart": "Sunday", "label": "Calendar: Saturday, Sunday"}, {"k": "sequencecards", "cards": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "mode": "week", "find": "Sunday"}, {"k": "numcards", "from": 1, "to": 7}],
+    ],
+    "exit": [
+        [{"k": "calendar", "month": "November", "start": "Sunday", "days": 30, "highlight": [2, 3], "weekStart": "Sunday", "label": "Calendar: Monday, Tuesday"}, {"k": "sequencecards", "cards": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "mode": "week", "find": "Tuesday"}, {"k": "numcards", "from": 1, "to": 7}],
+        [{"k": "calendar", "month": "November", "start": "Sunday", "days": 30, "highlight": [6, 7], "weekStart": "Sunday", "label": "Calendar: weekend"}, {"k": "sequencecards", "cards": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "mode": "week", "find": "Friday"}, {"k": "numcards", "from": 1, "to": 7}],
+    ],
+})
+# support card: (concrete_tool = the virtual twin of the hands-on materials, visual_tool = the picture way)
+set_support_tools(L, {
+    "warm": [
+        ({"k": "countmat", "n": 9, "kind": "counter", "layout": "line"}, {"k": "counters", "n": 5}),
+        ({"k": "numcards", "from": 1, "to": 2, "label": "Order cards 1, 2"}, {"k": "numbertrack", "from": 1, "to": 2}),
+        ({"k": "bundles", "tens": 3, "ones": 9}, {"k": "numbertrack", "from": 37, "to": 40}),
+        ({"k": "tenframe", "count": 8}, {"k": "dotcards", "n": 8, "layout": "line"}),
+    ],
+    "prereq": [
+        ({"k": "numcards", "from": 1, "to": 7}, {"k": "numbertrack", "from": 1, "to": 7}),
+        ({"k": "numcards", "from": 1, "to": 7}, {"k": "numbertrack", "from": 1, "to": 7}),
+        ({"k": "countmat", "n": 1, "kind": "star", "layout": "scatter"}, {"k": "dotcards", "n": 4, "layout": "line"}),
+    ],
+    "ido": [
+        ({"k": "calendar", "month": "November", "start": "Sunday", "days": 30, "highlight": [3], "weekStart": "Sunday", "label": "Calendar: Tuesday"}, {"k": "sequencecards", "cards": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "mode": "week", "find": "Tuesday"}),
+        ({"k": "calendar", "month": "November", "start": "Sunday", "days": 30, "highlight": [4, 5], "weekStart": "Sunday", "label": "Calendar: Wednesday, Thursday"}, {"k": "sequencecards", "cards": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "mode": "week", "find": "Thursday"}),
+    ],
+    "wedo": [
+        ({"k": "calendar", "month": "November", "start": "Sunday", "days": 30, "highlight": [2, 1], "weekStart": "Sunday", "label": "Calendar: Monday, Sunday"}, {"k": "sequencecards", "cards": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "mode": "week", "find": "Sunday"}),
+        ({"k": "calendar", "month": "November", "start": "Sunday", "days": 30, "highlight": [6, 7], "weekStart": "Sunday", "label": "Calendar: weekend"}, {"k": "sequencecards", "cards": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "mode": "week", "find": "Friday"}),
+        ({"k": "calendar", "month": "November", "start": "Sunday", "days": 30, "highlight": [7, 8], "weekStart": "Sunday", "label": "Calendar: Saturday, Sunday"}, {"k": "sequencecards", "cards": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "mode": "week"}),
+        ({"k": "numcards", "from": 0, "to": 8}, {"k": "calendar", "month": "November", "start": "Sunday", "days": 30, "highlight": [1, 2, 3, 4, 5, 6, 7], "weekStart": "Sunday", "label": "Calendar: 1 week"}),
+    ],
+    "youdo": [
+        ({"k": "calendar", "month": "November", "start": "Sunday", "days": 30, "highlight": [1, 2], "weekStart": "Sunday", "label": "Calendar: Sunday, Monday"}, {"k": "sequencecards", "cards": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "mode": "week", "find": "Monday"}),
+        ({"k": "calendar", "month": "November", "start": "Sunday", "days": 30, "highlight": [5, 4], "weekStart": "Sunday", "label": "Calendar: Thursday, Wednesday"}, {"k": "sequencecards", "cards": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "mode": "week", "find": "Wednesday"}),
+        ({"k": "calendar", "month": "November", "start": "Sunday", "days": 30, "highlight": [1, 2, 3, 4, 5], "weekStart": "Sunday", "label": "Calendar: school days"}, {"k": "tenframe", "count": 5}),
+        ({"k": "calendar", "month": "November", "start": "Sunday", "days": 30, "highlight": [6], "weekStart": "Sunday", "label": "Calendar: Friday"}, {"k": "sequencecards", "cards": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "mode": "week", "find": "Friday"}),
+        ({"k": "calendar", "month": "November", "start": "Sunday", "days": 30, "highlight": [3, 4], "weekStart": "Sunday", "label": "Calendar: Tuesday, Wednesday"}, {"k": "sequencecards", "cards": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "mode": "week"}),
+        ({"k": "calendar", "month": "November", "start": "Sunday", "days": 30, "highlight": [1, 2, 3, 4, 5], "weekStart": "Sunday", "label": "Calendar: school days"}, {"k": "sequencecards", "cards": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "mode": "week", "find": "Sunday"}),
+        ({"k": "calendar", "month": "November", "start": "Sunday", "days": 30, "highlight": [1, 2], "weekStart": "Sunday", "label": "Calendar: Sunday, Monday"}, {"k": "sequencecards", "cards": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "mode": "week", "find": "Sunday"}),
+        ({"k": "calendar", "month": "November", "start": "Sunday", "days": 30, "highlight": [7, 8], "weekStart": "Sunday", "label": "Calendar: Saturday, Sunday"}, {"k": "sequencecards", "cards": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "mode": "week", "find": "Sunday"}),
+    ],
+    "exit": [
+        ({"k": "calendar", "month": "November", "start": "Sunday", "days": 30, "highlight": [2, 3], "weekStart": "Sunday", "label": "Calendar: Monday, Tuesday"}, {"k": "sequencecards", "cards": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "mode": "week", "find": "Tuesday"}),
+        ({"k": "calendar", "month": "November", "start": "Sunday", "days": 30, "highlight": [6, 7], "weekStart": "Sunday", "label": "Calendar: weekend"}, {"k": "sequencecards", "cards": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "mode": "week", "find": "Friday"}),
+    ],
+})

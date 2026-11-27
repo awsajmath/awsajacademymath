@@ -275,3 +275,82 @@ L["warm4_guides"] = [
         support=S(["Put 6 cubes in a row.", "Take 4 away.", "Count the cubes left: 2."], ["Draw 6 dots.", "Cross out 4.", "Count the dots left: 2."],
                   "“6, take away 4. How many are left?”", [{"k": "counters", "n": 6}, {"k": "tenframe", "count": 6}])),
 ]
+
+# ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
+# this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "objects", "kind": "apple", "n": 9}, {"k": "countmat", "n": 9, "kind": "apple", "layout": "scatter"}, {"k": "tenframe", "count": 9}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "pink ribbon", "len": 5, "color": "pink"}, {"name": "blue ribbon", "len": 9, "color": "blue"}]}, {"k": "matchline", "a": 5, "b": 9, "kind_a": "apple", "kind_b": "apple", "mode": "lengths"}, {"k": "cube", "towers": [5, 9]}],
+        [{"k": "tenframe", "count": 10, "count2": 4, "frames": 2}, {"k": "rekenrek", "beads": 20, "show": 14}, {"k": "cube", "towers": [10, 4]}],
+        [{"k": "fingers", "n": 6}, {"k": "tenframe", "count": 6}, {"k": "numberline", "from": 0, "to": 7, "labels": "all", "marks": [6], "jumps": [[6, 2, "-4"]]}],
+    ],
+    "prereq": [
+        [{"k": "partition", "shape": "rectangle", "parts": 2, "ways": 2}, {"k": "fractionbar", "den": 2}, {"k": "fractioncircles", "den": 2, "shaded": 0}],
+        [{"k": "partition", "shape": "circle", "parts": 4, "ways": 2}, {"k": "fractionbar", "den": 4}, {"k": "fractioncircles", "den": 4, "shaded": 0}],
+        [{"k": "turns", "start": "up"}, {"k": "clock", "time": "12:00", "to": "12:15"}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+    ],
+    "ido": [
+        [{"k": "turns", "start": "up", "turn": 1, "dir": "clockwise", "end": True, "hide": True}, {"k": "clock", "time": "12:00", "to": "12:15"}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+        [{"k": "turns", "start": "up", "turn": 2, "dir": "clockwise", "end": True, "hide": True}, {"k": "clock", "time": "12:00", "to": "12:30"}, {"k": "fractioncircles", "den": 4, "shaded": 2}],
+    ],
+    "wedo": [
+        [{"k": "turns", "start": "right", "turn": 3, "dir": "clockwise", "end": True, "hide": True}, {"k": "clock", "time": "12:00", "to": "12:45"}, {"k": "fractioncircles", "den": 4, "shaded": 3}],
+        [{"k": "turns", "start": "up", "turn": 4, "dir": "clockwise", "end": True, "hide": True}, {"k": "clock", "time": "12:00", "to": "1:00"}, {"k": "fractioncircles", "den": 4, "shaded": 4}],
+        [{"k": "turns", "start": "up", "turn": 2, "dir": "clockwise", "end": True, "hide": True}, {"k": "clock", "time": "12:00", "to": "12:30"}, {"k": "fractioncircles", "den": 4, "shaded": 2}],
+        [{"k": "turns", "start": "up", "turn": 1, "dir": "clockwise", "end": False, "hide": False}, {"k": "clock", "time": "12:00", "to": "12:15"}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+    ],
+    "youdo": [
+        [{"k": "turns", "start": "left", "turn": 2, "dir": "clockwise", "end": True, "hide": True}, {"k": "clock", "time": "12:00", "to": "12:30"}, {"k": "fractioncircles", "den": 4, "shaded": 2}],
+        [{"k": "turns", "start": "down", "turn": 1, "dir": "clockwise", "end": True, "hide": True}, {"k": "clock", "time": "12:00", "to": "12:15"}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+        [{"k": "turns", "start": "right", "turn": 4, "dir": "clockwise", "end": True, "hide": True}, {"k": "clock", "time": "12:00", "to": "1:00"}, {"k": "fractioncircles", "den": 4, "shaded": 4}],
+        [{"k": "turns", "start": "up", "turn": 3, "dir": "clockwise", "end": True, "hide": True}, {"k": "clock", "time": "12:00", "to": "12:45"}, {"k": "fractioncircles", "den": 4, "shaded": 3}],
+        [{"k": "turns", "start": "left", "turn": 2, "dir": "clockwise", "end": True, "hide": True}, {"k": "clock", "time": "12:00", "to": "12:30"}, {"k": "fractioncircles", "den": 4, "shaded": 2}],
+        [{"k": "turns", "start": "up", "turn": 2, "dir": "clockwise", "end": False, "hide": False}, {"k": "clock", "time": "12:00", "to": "12:30"}, {"k": "fractioncircles", "den": 4, "shaded": 2}],
+        [{"k": "turns", "start": "up", "turn": 1, "dir": "clockwise", "end": False, "hide": False}, {"k": "clock", "time": "12:00", "to": "12:15"}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+        [{"k": "turns", "start": "up", "turn": 1, "dir": "clockwise", "end": True, "hide": True, "label": "Turns: Kim"}, {"k": "clock", "time": "12:00", "to": "12:15"}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+    ],
+    "exit": [
+        [{"k": "turns", "start": "right", "turn": 2, "dir": "clockwise", "end": True, "hide": True}, {"k": "clock", "time": "12:00", "to": "12:30"}, {"k": "fractioncircles", "den": 4, "shaded": 2}],
+        [{"k": "turns", "start": "left", "turn": 1, "dir": "clockwise", "end": True, "hide": True}, {"k": "clock", "time": "12:00", "to": "12:15"}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+    ],
+})
+# support card: (concrete_tool = the virtual twin of the hands-on materials, visual_tool = the picture way)
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 9}, {"k": "objects", "kind": "apple", "n": 9}),
+        ({"k": "unitmeasure", "mode": "length", "items": [{"name": "pink ribbon", "len": 5, "color": "pink"}, {"name": "blue ribbon", "len": 9, "color": "blue"}]}, {"k": "matchline", "a": 5, "b": 9, "kind_a": "apple", "kind_b": "apple", "mode": "lengths"}),
+        ({"k": "tenframe", "count": 1}, {"k": "dotcards", "n": 10, "layout": "line"}),
+        ({"k": "cube", "n": 6}, {"k": "dotcards", "n": 6, "layout": "line"}),
+    ],
+    "prereq": [
+        ({"k": "partition", "shape": "rectangle", "parts": 2, "ways": 2}, {"k": "fractionbar", "den": 2}),
+        ({"k": "partition", "shape": "circle", "parts": 4, "ways": 2}, {"k": "fractionbar", "den": 4}),
+        ({"k": "clock", "time": "12:00", "to": "12:15"}, {"k": "turns", "start": "up"}),
+    ],
+    "ido": [
+        ({"k": "clock", "time": "12:00", "to": "12:15"}, {"k": "turns", "start": "up", "turn": 1, "dir": "clockwise", "end": True, "hide": True}),
+        ({"k": "clock", "time": "12:00", "to": "12:30"}, {"k": "turns", "start": "up", "turn": 2, "dir": "clockwise", "end": True, "hide": True}),
+    ],
+    "wedo": [
+        ({"k": "clock", "time": "12:00", "to": "12:45"}, {"k": "turns", "start": "right", "turn": 3, "dir": "clockwise", "end": True, "hide": True}),
+        ({"k": "clock", "time": "12:00", "to": "1:00"}, {"k": "turns", "start": "up", "turn": 4, "dir": "clockwise", "end": True, "hide": True}),
+        ({"k": "clock", "time": "12:00", "to": "12:30"}, {"k": "turns", "start": "up", "turn": 2, "dir": "clockwise", "end": True, "hide": True}),
+        ({"k": "clock", "time": "12:00", "to": "12:15"}, {"k": "turns", "start": "up", "turn": 1, "dir": "clockwise", "end": False, "hide": False}),
+    ],
+    "youdo": [
+        ({"k": "clock", "time": "12:00", "to": "12:30"}, {"k": "turns", "start": "left", "turn": 2, "dir": "clockwise", "end": True, "hide": True}),
+        ({"k": "clock", "time": "12:00", "to": "12:15"}, {"k": "turns", "start": "down", "turn": 1, "dir": "clockwise", "end": True, "hide": True}),
+        ({"k": "clock", "time": "12:00", "to": "1:00"}, {"k": "turns", "start": "right", "turn": 4, "dir": "clockwise", "end": True, "hide": True}),
+        ({"k": "clock", "time": "12:00", "to": "12:45"}, {"k": "turns", "start": "up", "turn": 3, "dir": "clockwise", "end": True, "hide": True}),
+        ({"k": "clock", "time": "12:00", "to": "12:30"}, {"k": "turns", "start": "left", "turn": 2, "dir": "clockwise", "end": True, "hide": True}),
+        ({"k": "clock", "time": "12:00", "to": "12:30"}, {"k": "turns", "start": "up", "turn": 2, "dir": "clockwise", "end": False, "hide": False}),
+        ({"k": "turns", "start": "up", "turn": 1, "dir": "clockwise", "end": False, "hide": False}, {"k": "clock", "time": "12:00", "to": "12:15"}),
+        ({"k": "clock", "time": "12:00", "to": "12:15"}, {"k": "turns", "start": "up", "turn": 1, "dir": "clockwise", "end": True, "hide": True, "label": "Turns: Kim"}),
+    ],
+    "exit": [
+        ({"k": "clock", "time": "12:00", "to": "12:30"}, {"k": "turns", "start": "right", "turn": 2, "dir": "clockwise", "end": True, "hide": True}),
+        ({"k": "clock", "time": "12:00", "to": "12:15"}, {"k": "turns", "start": "left", "turn": 1, "dir": "clockwise", "end": True, "hide": True}),
+    ],
+})

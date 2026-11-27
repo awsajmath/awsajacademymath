@@ -283,3 +283,74 @@ L["warm4_guides"] = [
         support=_S(["Lay ten rods in a line. Count in 10s as you touch each one: 10 to 70."], ["Point to each mark on the line and say 10, 20 ... 70."],
                    "“The marks go up in 10s. 7 jumps of 10 is 70.”", [{"k": "numberline", "from": 0, "to": 100, "step": 10, "marks": [70]}, {"k": "bundles", "tens": 7, "ones": 0}])),
 ]
+
+# ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
+# this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "numbertrack", "from": 1, "to": 10, "marker": 6}, {"k": "numberline", "from": 1, "to": 10, "labels": "all", "marks": [6]}, {"k": "numcards", "from": 1, "to": 10}],
+        [{"k": "counters", "n": 6, "rows": 6}, {"k": "countmat", "n": 6, "kind": "counter", "layout": "line"}, {"k": "tenframe", "count": 6}],
+        [{"k": "cube", "towers": [17, 12, 17]}, {"k": "numberline", "from": 0, "to": 20, "labels": "all", "marks": [17, 12, 17]}, {"k": "compare", "a": 17, "b": 12}],
+        [{"k": "numberline", "from": 0, "to": 100, "step": 10, "marks": [70]}, {"k": "hundred", "window": [1, 100]}],
+    ],
+    "prereq": [
+        [{"k": "partwhole", "whole": "?", "parts": [4, 2], "answer": 6}, {"k": "tenframe", "count": 6}],
+        [{"k": "tenframe", "count": 3, "count2": 1}, {"k": "partwhole", "whole": "?", "parts": [3, 1], "answer": 4}, {"k": "cube", "towers": [3, 1]}],
+        [{"k": "partwhole", "whole": 6, "parts": [5, 1]}, {"k": "factfamily", "whole": 6, "parts": [5, 1]}, {"k": "tenframe", "count": 5, "count2": 1}],
+    ],
+    "ido": [
+        [{"k": "partwhole", "whole": 5, "parts": [4, 1]}, {"k": "factfamily", "whole": 5, "parts": [4, 1]}, {"k": "tenframe", "count": 4, "count2": 1}],
+        [{"k": "partwhole", "whole": 8, "parts": [5, 3]}, {"k": "factfamily", "whole": 8, "parts": [5, 3]}, {"k": "tenframe", "count": 5, "count2": 3}],
+    ],
+    "wedo": [
+        [{"k": "partwhole", "whole": 9, "parts": [5, 4]}, {"k": "factfamily", "whole": 9, "parts": [5, 4]}, {"k": "tenframe", "count": 5, "count2": 4}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [6, 4]}, {"k": "tenframe", "count": 6, "count2": 4}, {"k": "partwhole", "whole": "?", "parts": [6, 4], "answer": 10}],
+        [{"k": "partwhole", "whole": 9, "parts": [5, 4]}, {"k": "factfamily", "whole": 9, "parts": [5, 4]}, {"k": "tenframe", "count": 5, "count2": 4}],
+        [{"k": "partwhole", "whole": 10, "parts": [5, 5]}, {"k": "factfamily", "whole": 10, "parts": [5, 5]}, {"k": "tenframe", "count": 5, "count2": 5}],
+    ],
+    "youdo": [
+        [{"k": "partwhole", "whole": 6, "parts": [4, 2]}, {"k": "factfamily", "whole": 6, "parts": [4, 2]}, {"k": "tenframe", "count": 4, "count2": 2}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 3, "parts": [2, 1]}, {"k": "partwhole", "whole": 3, "parts": [2, 1]}, {"k": "cube", "towers": [2, 1]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 3, "parts": [2, 1]}, {"k": "partwhole", "whole": 3, "parts": [2, 1]}, {"k": "cube", "towers": [2, 1]}],
+        [{"k": "partwhole", "whole": "?", "parts": [6, 3], "answer": 9}, {"k": "tenframe", "count": 6, "count2": 3}, {"k": "cube", "towers": [6, 3]}],
+    ],
+    "exit": [
+        [{"k": "partwhole", "whole": 7, "parts": [6, 1]}, {"k": "factfamily", "whole": 7, "parts": [6, 1]}, {"k": "tenframe", "count": 6, "count2": 1}],
+        [{"k": "partwhole", "whole": 5, "parts": [3, 2]}, {"k": "factfamily", "whole": 5, "parts": [3, 2]}, {"k": "tenframe", "count": 3, "count2": 2}],
+    ],
+})
+# support card: (concrete_tool = the virtual twin of the hands-on materials, visual_tool = the picture way)
+set_support_tools(L, {
+    "warm": [
+        ({"k": "cube", "towers": [5, 6]}, {"k": "numbertrack", "from": 1, "to": 10}),
+        ({"k": "compare", "a": 6, "b": 4}, {"k": "counters", "n": 6, "rows": 6}),
+        ({"k": "tenframe", "count": 17, "frames": 2}, {"k": "numbertrack", "from": 10, "to": 20, "marker": 12}),
+        ({"k": "bundles", "tens": 7, "ones": 0}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "marks": [70]}),
+    ],
+    "prereq": [
+        ({"k": "partwhole", "whole": "?", "parts": [4, 2], "answer": 6}, {"k": "dotcards", "n": 4, "layout": "line", "parts": [4, 2]}),
+        ({"k": "partmat", "whole": 4, "parts": [3, 1], "start": "parts"}, {"k": "dotcards", "n": 3, "layout": "line"}),
+        ({"k": "cube", "n": 6}, {"k": "dotcards", "n": 6, "layout": "line"}),
+    ],
+    "ido": [
+        ({"k": "partmat", "whole": 5, "parts": [4, 1], "start": "whole"}, {"k": "partwhole", "whole": 5, "parts": [4, 1]}),
+        ({"k": "partmat", "whole": 8, "parts": [5, 3], "start": "whole"}, {"k": "partwhole", "whole": 8, "parts": [5, 3]}),
+    ],
+    "wedo": [
+        ({"k": "partmat", "whole": 9, "parts": [5, 4], "start": "whole"}, {"k": "partwhole", "whole": 9, "parts": [5, 4]}),
+        ({"k": "partwhole", "whole": "?", "parts": [6, 4], "answer": 10}, {"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [6, 4]}),
+        ({"k": "partmat", "whole": 9, "parts": [5, 4], "start": "whole"}, {"k": "partwhole", "whole": 9, "parts": [5, 4]}),
+        ({"k": "tenframe", "count": 5, "count2": 5}, {"k": "partwhole", "whole": 10, "parts": [5, 5]}),
+    ],
+    "youdo": [
+        ({"k": "partmat", "whole": 6, "parts": [4, 2], "start": "whole"}, {"k": "partwhole", "whole": 6, "parts": [4, 2]}),
+        ({"k": "partmat", "whole": 3, "parts": [2, 1], "start": "whole"}, {"k": "partwhole", "whole": 3, "parts": [2, 1]}),
+        ({"k": "partmat", "whole": 3, "parts": [2, 1], "start": "whole"}, {"k": "partwhole", "whole": 3, "parts": [2, 1]}),
+        ({"k": "partwhole", "whole": "?", "parts": [6, 3], "answer": 9}, {"k": "tenframe", "count": 6, "count2": 3}),
+    ],
+    "exit": [
+        ({"k": "partmat", "whole": 7, "parts": [6, 1], "start": "whole"}, {"k": "partwhole", "whole": 7, "parts": [6, 1]}),
+        ({"k": "countmat", "n": 3, "kind": "counter", "layout": "scatter"}, {"k": "partwhole", "whole": 5, "parts": [3, 2]}),
+    ],
+})
