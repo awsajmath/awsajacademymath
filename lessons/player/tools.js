@@ -946,11 +946,13 @@
 
   /* ========== 12. Mixed numbers and improper fractions (squares or circles) ========== */
   const GRID = { 4: [2, 2], 6: [3, 2], 8: [4, 2], 9: [3, 3], 10: [5, 2], 12: [4, 3] };
+  // any other denominator: the most square grid it divides into (20: 5 × 4, 100: 10 × 10; a prime is one row)
+  const gridOf = d => { if (GRID[d]) return GRID[d]; let c = d; for (let k = Math.ceil(Math.sqrt(d)); k <= d; k++) if (d % k === 0) { c = k; break; } return [c, d / c]; };
   function mixedfrac(b, cfg, fresh) {
     const f = frame(b), st = Object.assign({ num: 11, den: 4 }, cfg, { rev: {} });
     let d = 4, on = [], nW = 1, shape = 'square';
     const setup = () => {
-      d = clamp(Math.round(num(st.den)) || 4, 1, 12);
+      d = clamp(Math.round(num(st.den)) || 4, 1, 100);
       const wn = num(st.whole), nn = num(st.num);
       let c = st.whole != null && fin(wn) && fin(nn) ? wn * d + nn : fin(nn) ? nn : NaN;
       if (!fin(c)) { const a = fracOf(Array.isArray(st.answers) ? st.answers[0] : st.answer); if (a && a[1]) c = a[0] / a[1] * d; }
@@ -967,7 +969,7 @@
         for (let j = 0; j < d; j++) {
           const i = k * d + j, fill = on[i] ? '#7fb3e6' : '#fff';
           if (shape === 'square') {
-            const [gc, gr] = GRID[d] || [d, 1], w = S / gc, h = S / gr;
+            const [gc, gr] = gridOf(d), w = S / gc, h = S / gr;
             g += `<g class="tk-part" data-i="${i}">${R(x + (j % gc) * w, y0 + Math.floor(j / gc) * h, w, h, fill)}</g>`;
           } else {
             const cx = x + S / 2, cy = y0 + S / 2, r = S / 2 - 2;
@@ -1024,7 +1026,7 @@
     const X0 = 150, X1 = 860, L = X1 - X0, W = 900;
     let RH = 105;
     const setup = () => {
-      dens = (Array.isArray(st.dens) ? st.dens : typeof st.dens === 'string' ? st.dens.split(/[\s,]+/) : [2, 4, 8]).map(x => clamp(Math.round(num(x)) || 2, 1, 12)).slice(0, 5);
+      dens = (Array.isArray(st.dens) ? st.dens : typeof st.dens === 'string' ? st.dens.split(/[\s,]+/) : [2, 4, 8]).map(x => clamp(Math.round(num(x)) || 2, 1, 100)).slice(0, 5);
       if (!dens.length) dens = [2];
       to = clamp(Math.round(num(st.to)) || 1, 1, 3); labels = st.labels !== false; gx = null;
     };

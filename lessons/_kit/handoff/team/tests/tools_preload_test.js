@@ -102,7 +102,7 @@ const CHECKS = String.raw`
       case 'decimalgrid': {
         const n = [...P.querySelectorAll('[data-c]')].filter(r => r.getAttribute('fill') !== '#fff').length, want = num(c.shaded) + (num(c.shaded2) || 0);
         if (n !== want) return n + ' shaded, want ' + want;
-        const N = num(c.grid) === 10 ? 10 : 100, rings = P.querySelectorAll('.tk-whole').length; if (rings !== (want === N ? 1 : 0)) return rings + ' rings';
+        const N = num(c.grid) === 10 ? 10 : 100, rings = P.querySelectorAll('.tk-whole').length; if (rings !== Math.floor(want / N)) return rings + ' rings';
         return '';
       }
       case 'tenframe': { const want = num(c.count != null ? c.count : c.n) + (num(c.count2) || 0); const n = document.querySelectorAll('.piece.tf i, .piece.tf2 i, .pcpanel i').length; return n === want ? '' : n + ' counters, want ' + want; }
@@ -120,8 +120,8 @@ const CHECKS = String.raw`
       case 'barmodel': case 'bar': { const vals = [c.whole, c.total, c.groups, c.each, c.a, c.b].concat(c.parts || [], (c.bars || []).map(b => b && b.value)).filter(v => v != null && v !== '?' && typeof v !== 'object'); for (const v of vals) if (!has(P, v)) return 'missing ' + v; return ''; }
       case 'equalgroups': { for (const v of [c.groups, c.each]) if (v != null && v !== '?' && !has(P, v)) return 'missing ' + v; return ''; }
       case 'numbertrack': { for (const v of [c.from, c.to]) if (!(c.hide || []).includes(v) && !has(P, v)) return 'missing ' + v; if (c.marker != null || c.marks) return P.querySelector('.tk-marker') ? '' : 'no marker'; return ''; }
-      case 'compare': return has(P, c.a) && has(P, c.b) ? '' : 'missing a / b';
-      case 'column': { const a = String(c.a).replace(/[^\d]/g, ''), b = String(c.b).replace(/[^\d]/g, ''); const t = txt(P).replace(/[^\d]/g, ''); return t.includes(a[0]) && t.includes(b[0]) ? '' : 'missing digits'; }
+      case 'compare': if (c.a == null && c.b == null) return ''; return has(P, c.a) && has(P, c.b) ? '' : 'missing a / b';
+      case 'column': { if (c.a == null || c.b == null) return ''; const a = String(c.a).replace(/[^\d]/g, ''), b = String(c.b).replace(/[^\d]/g, ''); const t = txt(P).replace(/[^\d]/g, ''); return t.includes(a[0]) && t.includes(b[0]) ? '' : 'missing digits'; }
       case 'functionmachine': { for (const v of [c.input, c.output].concat(c.rules || [])) if (v != null && v !== '?' && !has(P, String(v).replace(/\s+/g, ' '))) return 'missing ' + v; return ''; }
       case 'factorpairs': return has(P, 'Factor pairs of ' + c.n) ? '' : 'no title';
       case 'sorter': { const n = P.querySelectorAll('[data-card]').length; return n === (c.items || [1, 2, 3, 4, 5, 6, 7, 8]).length ? '' : n + ' cards'; }

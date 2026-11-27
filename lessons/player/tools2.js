@@ -993,26 +993,32 @@
   /* ================= 15. Decimal grid: tenths or hundredths, shade with 1 or 2 colors ================= */
   function decimalgrid(b, cfg, fresh) {
     const f = frame(b), st = Object.assign({ grid: 100 }, cfg, { rev: {} });
-    let cells = [], paint = 1, down = false, mode = 0, reading = st.show !== 'hidden';
+    let cells = [], paint = 1, down = false, mode = 0, reading = st.show !== 'hidden', G = 1;
     const N = () => int(st.grid, 100) === 10 ? 10 : 100;
     function setup() {
-      cells = new Array(N()).fill(0);
-      const a = clamp(int(st.shaded, 0), 0, N()), c = clamp(int(st.shaded2, 0), 0, N() - a);
+      // more than one whole shaded (0.63 + 0.70 = 1.33): one grid per whole, up to 3
+      const a0 = Math.max(0, int(st.shaded, 0)), c0 = Math.max(0, int(st.shaded2, 0)); G = clamp(Math.ceil((a0 + c0) / N()) || 1, 1, 3);
+      cells = new Array(N() * G).fill(0);
+      const a = clamp(a0, 0, N() * G), c = clamp(c0, 0, N() * G - a);
       for (let i = 0; i < a; i++) cells[i] = 1; for (let i = a; i < a + c; i++) cells[i] = 2; st.rev = {}; draw();
     }
     // the hundredths fill down the columns: cell i is column floor(i / 10), row i % 10 (so 3 tenths = 3 full columns)
     function draw() {
-      const n = N(), S = 460, x0 = 220, y0 = 30; let g = '';
-      for (let i = 0; i < n; i++) {
-        const c = n === 10 ? i : Math.floor(i / 10), r = n === 10 ? 0 : i % 10, w = S / 10, h = n === 10 ? S : S / 10;
-        g += `<rect class="tk-dc" data-c="${i}" x="${x0 + c * w}" y="${y0 + r * h}" width="${w}" height="${h}" fill="${cells[i] === 1 ? '#f5c518' : cells[i] === 2 ? '#7cb8f0' : '#fff'}" stroke="#555" stroke-width="1.5"/>`;
+      const n = N(), S = G > 1 ? Math.min(460, (860 - (G - 1) * 40) / G) : 460, y0 = 30; let g = '';
+      for (let gi = 0; gi < G; gi++) {
+        const x0 = (900 - (G * S + (G - 1) * 40)) / 2 + gi * (S + 40);
+        for (let j = 0; j < n; j++) {
+          const i = gi * n + j, c = n === 10 ? j : Math.floor(j / 10), r = n === 10 ? 0 : j % 10, w = S / 10, h = n === 10 ? S : S / 10;
+          g += `<rect class="tk-dc" data-c="${i}" x="${x0 + c * w}" y="${y0 + r * h}" width="${w}" height="${h}" fill="${cells[i] === 1 ? '#f5c518' : cells[i] === 2 ? '#7cb8f0' : '#fff'}" stroke="#555" stroke-width="1.5"/>`;
+        }
+        for (let k = 0; k <= 10; k++) g += `<line x1="${x0 + k * S / 10}" y1="${y0}" x2="${x0 + k * S / 10}" y2="${y0 + S}" stroke="${INK}" stroke-width="${k % 10 ? 2.5 : 4}"/>`;
+        g += `<rect x="${x0}" y="${y0}" width="${S}" height="${S}" fill="none" stroke="${INK}" stroke-width="4"/>`;
+        // 10 tenths or 100 hundredths: one whole, ringed in blue
+        if (cells.slice(gi * n, gi * n + n).every(Boolean)) g += wholeRing(x0, y0, S, S, 12, x0 + S / 2);
       }
-      for (let k = 0; k <= 10; k++) g += `<line x1="${x0 + k * S / 10}" y1="${y0}" x2="${x0 + k * S / 10}" y2="${y0 + S}" stroke="${INK}" stroke-width="${k % 10 ? 2.5 : 4}"/>`;
-      g += `<rect x="${x0}" y="${y0}" width="${S}" height="${S}" fill="none" stroke="${INK}" stroke-width="4"/>`;
       const a = cells.filter(v => v === 1).length, c = cells.filter(v => v === 2).length, t = a + c;
-      if (t === n) g += wholeRing(x0, y0, S, S, 12, x0 + S / 2);     // 10 tenths or 100 hundredths: one whole, ringed in blue
       f.view.innerHTML = svgOpen(900, S + 50) + g + '</svg>';
-      const dec = k => n === 10 ? (k === 10 ? '1' : '0.' + k) : (k === 100 ? '1' : '0.' + String(k).padStart(2, '0'));
+      const dec = k => { const v = k / n; return Number.isInteger(v) ? String(v) : v.toFixed(n === 10 ? 1 : 2); };
       const fr = k => k + '/' + n;
       const show = (key, s) => reading ? `<b>${fracH(s)}</b>` : hq(st, key, s);
       let out = `<span>${show('f', fr(t))} = ${show('d', dec(t))}</span>`;
@@ -1033,7 +1039,7 @@
     document.addEventListener('pointerup', () => { down = false; });
     tapOut(f.out, st, draw);
     const cb = btn(f.btns, 'Color: yellow', () => { paint = paint === 1 ? 2 : 1; cb.textContent = 'Color: ' + (paint === 1 ? 'yellow' : 'blue'); }, 'tk-main');
-    btn(f.btns, '+ 1 tenth', () => { let k = 0; for (let i = 0; i < N() && k < N() / 10; i++) if (!cells[i]) { cells[i] = paint; k++; } draw(); });
+    btn(f.btns, '+ 1 tenth', () => { let k = 0; for (let i = 0; i < cells.length && k < N() / 10; i++) if (!cells[i]) { cells[i] = paint; k++; } draw(); });
     btn(f.btns, '+ 1 hundredth', () => { if (N() === 100) { const i = cells.indexOf(0); if (i >= 0) cells[i] = paint; draw(); } });
     const gb = btn(f.btns, N() === 100 ? 'Tenths grid' : 'Hundredths grid', () => { st.grid = N() === 100 ? 10 : 100; st.shaded = 0; st.shaded2 = 0; gb.textContent = N() === 100 ? 'Tenths grid' : 'Hundredths grid'; setup(); });
     const rb = btn(f.btns, reading ? 'Hide reading' : 'Show reading', () => { reading = !reading; st.rev = {}; rb.textContent = reading ? 'Hide reading' : 'Show reading'; draw(); });
