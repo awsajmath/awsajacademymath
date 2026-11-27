@@ -176,3 +176,71 @@ attach(L, {
           "Read aloud.", "Circling noon. Note it.", reveals="Knows midnight."),
     ],
 })
+
+
+# ---- 27 Nov (content gaps): Visual / concrete support and tools on every problem, warm-up box notes
+from defs._gapg1 import S, add_support, warm_guides, W, TF, NL, BUN, HUND, CLOCK, BARPW, COL  # noqa: E402
+_CK = lambda t: CLOCK(t, digital=False, hands=True)
+_DAY = NL(0, 24, [0, 12, "12 hours"], [12, 24, "12 hours"], step=1, labels=[0, 6, 12, 18, 24])
+_TIMER = {"k": "timer", "label": "Timer: 1 minute"}
+_DAYBAR = lambda a, b: BARPW(24, [a, b, "?"], "hours")
+
+add_support(L, {
+    "prereq": [
+        S(["Set a toy clock to 8 o’clock.", "Point to the short hand: 8. The long hand: 12."], ["Draw a clock face.", "Draw the hour hand to 8, the minute hand to 12."],
+          "“The hour hand points to 8: 8 o’clock.”", [_CK("8:00")]),
+        S(["Move the minute hand on a toy clock all the way round.", "Count the minutes in 5s: 5, 10 ... 60."], ["Draw a clock. Write 5, 10, 15 ... round the edge.", "All the way round: 60."],
+          "“1 hour is 60 minutes.”", [_CK("12:00"), NL(0, 60, step=5, labels=[0, 15, 30, 45, 60])]),
+        S(["Show a sun card and a moon card.", "Act it out: sun up, play. Moon up, sleep."], ["Draw a day line: day, then night.", "Put the moon on the night part."],
+          "“The moon is up at night.”", [_DAY]),
+    ],
+    "ido": [
+        S(["Turn the hour hand of a toy clock round once: 12 hours.", "Turn it round again: 12 more.", "12 + 12 = 24."], ["Draw 2 clocks: day and night.", "Write 12 under each. 12 + 12 = 24."],
+          "“The hour hand goes round 2 times in 1 day.”", [_CK("12:00"), _DAY]),
+        S(["Set a toy clock to 8.", "Say: 8 in the morning, I go to school.", "Say: 8 at night, I go to bed."], ["Draw a day line 0 to 24.", "Mark 8 in the morning and 8 at night."],
+          "“The clock shows 8 two times each day.”", [_CK("8:00"), NL(0, 24, step=1, labels=[0, 8, 12, 20, 24], marks=[8, 20])]),
+        S(["Set a toy clock to 12.", "12 at night: midnight, we sleep.", "12 in the day: noon, we eat lunch."], ["Draw a day line.", "Mark midnight at the start and noon in the middle."],
+          "“Midnight is 12 at night. Noon is 12 in the day.”", [_CK("12:00"), _DAY]),
+    ],
+    "wedo": [
+        S(["Set a toy clock to 12.", "Act out midnight: sleeping, a new day starts."], ["Draw a day line.", "Mark midnight at 0: the start."], "“A new day starts at midnight.”", [_CK("12:00"), _DAY]),
+        S(["Make a train of 24 cubes: 1 day.", "Take 10 for sleep and 7 for school.", "Count the rest: 7."], ["Draw a bar of 24.", "Mark 10 and 7. The rest is 7."],
+          "“Take the hours we know from 24.”", [_DAYBAR(10, 7), NL(0, 24, [24, 14, "−10"], [14, 7, "−7"], labels=[0, 7, 14, 24])]),
+        S(["Act it out: a clap (1 second), a song (minutes), a night of sleep (hours).", "Which one is long? Sleep."], ["Draw 3 bars: short, middle, long.", "Write seconds, minutes, hours."],
+          "“Sleep at night takes hours.”", [_TIMER, _DAY]),
+        S(["Turn the hour hand of a toy clock round 2 times.", "Count: 12, then 24."], ["Draw 2 clocks. Write 12 under each.", "12 + 12 = 24, not 12."], "“A day is 24 hours: 12 day and 12 night.”",
+          [_CK("12:00"), _DAY]),
+    ],
+    "youdo": [
+        S(["Turn the hour hand round 2 times.", "12 + 12 = 24."], ["Draw a day line 0 to 24."], "“1 day is 24 hours.”", [_CK("12:00"), _DAY]),
+        S(["Set a toy clock to 12.", "Act out lunch time: noon."], ["Draw a day line.", "Mark noon in the middle."], "“Noon is 12 in the day.”", [_CK("12:00"), _DAY]),
+        S(["Clap 1 time. Use a timer: 1 second.", "It is very short."], ["Draw a short bar for seconds.", "Draw long bars for minutes and hours."], "“A clap takes 1 second.”", [_TIMER]),
+        S(["Make 2 trains of 12 cubes.", "Join them: 24."], ["Draw a number line.", "Start at 12. Jump 12: 24."], "“12 + 12 = 24.”", [NL(0, 30, [12, 24, "+12"]), TF(10, 2)]),
+        S(["Set a toy clock to 2, then to half past 10.", "Ask: at night or in the day? Night: asleep."], ["Draw a day line.", "Mark 2 at night and half past 10 at night."],
+          "“At night we sleep.”", [_CK("2:00"), _CK("10:30"), _DAY]),
+        S(["Act out a school day.", "It is longer than a song: hours."], ["Draw 3 bars: short, middle, long.", "A school day is the long one."], "“A school day takes hours.”", [_TIMER, _DAY]),
+        S(["Make a train of 24 cubes: 1 day.", "Take 11 for sleep and 6 for school.", "Count the rest: 7."], ["Draw a bar of 24.", "Mark 11 and 6. The rest is 7."],
+          "“Take the hours we know from 24.”", [_DAYBAR(11, 6), NL(0, 24, [24, 13, "−11"], [13, 7, "−6"], labels=[0, 7, 13, 24])]),
+        S(["Turn the hour hand round once: 12 hours.", "Round again: 12 more."], ["Draw 2 clocks. Write 12 under each.", "12 + 12 = 24."], "“2 times round: 24 hours.”", [_CK("12:00"), _DAY]),
+    ],
+    "exit": [
+        S(["Turn the hour hand round 2 times.", "12 + 12 = 24."], ["Draw a day line 0 to 24."], "“1 day is 24 hours.”", [_CK("12:00"), _DAY]),
+        S(["Set a toy clock to 12.", "Act out midnight: a new day starts."], ["Draw a day line.", "Mark midnight at 0."], "“A new day starts at midnight.”", [_CK("12:00"), _DAY]),
+    ],
+})
+
+warm_guides(L, [
+    W("In this box we add 12 and 12.", ["12 + 12 is double 12.", "Add the tens: 10 + 10 = 20.", "Add the ones: 2 + 2 = 4. Write 24."], "Double 12 is 24.",
+      "Frame: “12 + 12 = ___.”", "Build 12 twice with rods and cubes.", "Writing 14. Response: “Add the tens too.”", [BUN(12), COL("+", 12, 12)],
+      S(["Build 12 twice with rods and cubes.", "Push them together: 2 rods and 4 cubes."], ["Draw 1 stick and 2 dots, twice.", "Count: 24."], "“12 and 12 is 24.”", [BUN(24), COL("+", 12, 12)])),
+    W("In this box we say the minutes in 1 hour.", ["The minute hand goes all the way round.", "Count in 5s: 5, 10 ... 60.", "Write 60 minutes."], "1 hour = 60 minutes.",
+      "Frame: “1 hour is ___ minutes.”", "Move the minute hand on a toy clock.", "Writing 12 or 100. Response: “Count in 5s round the clock.”", [_CK("12:00")],
+      S(["Move the minute hand round a toy clock.", "Count in 5s at each number: 60."], ["Draw a clock. Write 5, 10 ... 60 round it."], "“All the way round is 60 minutes.”", [_CK("12:00")])),
+    W("In this box we count in 2s.", ["Say 18, 20, 22.", "Add 2 each time.", "Next is 24."], "Counting in 2s: 2 more each time.",
+      "Frame: “After 22 comes ___.”", "Use a hundred square.", "Writing 23. Response: “We count in 2s.”", [NL(16, 26, [18, 20, "+2"], [20, 22, "+2"], [22, 24, "+2"]), HUND([18, 20, 22, 24])],
+      S(["Put out pairs of cubes.", "Count on in 2s from 18: 20, 22, 24."], ["Draw jumps of 2 on a number line.", "Write each number."], "“2 more each time.”",
+        [NL(16, 26, [18, 20, "+2"], [20, 22, "+2"], [22, 24, "+2"])])),
+    W("In this box we take 10 from 24.", ["24 is 2 tens and 4 ones.", "Take 1 ten away: 1 ten.", "The ones stay 4: 14."], "Take 10: the tens digit goes down 1.",
+      "Frame: “10 less than 24 is ___.”", "Build 24 and take 1 rod.", "Writing 23 (took 1). Response: “10 is 1 ten.”", [BUN(24), HUND([24, 14])],
+      S(["Build 24 with rods and cubes.", "Take away 1 rod. Count: 14."], ["Find 24 on a hundred square.", "Go up 1 row: 14."], "“Only the tens change.”", [BUN(14), HUND([24, 14])])),
+])

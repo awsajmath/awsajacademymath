@@ -209,9 +209,14 @@ def ADD2(a, b, say=None, extra=None):
 
 def SUB2(a, b, say=None, extra=None):
     """subtract a 2-digit number with base 10 (with or without an exchange)."""
-    ex = a % 10 < b % 10
-    c = [f"Build {a} with rods and cubes.", (f"Not enough ones: swap 1 rod for 10 cubes." if ex else f"Take away {b % 10} cubes."),
-         (f"Take away {b % 10} cubes and {b // 10} rods." if ex else f"Take away {b // 10} rods."), f"Count what is left: {a - b}."]
-    v = [f"Draw {a} as sticks and dots.", ("Break 1 stick into 10 dots." if ex else f"Cross out {b % 10} dots."), f"Cross out {b // 10} sticks" + (f" and {b % 10} dots." if ex else "."), f"Count what is left: {a - b}."]
+    ex = a % 10 < b % 10; o, t = b % 10, b // 10
+    rods = f"{t} rod{'s' if t != 1 else ''}"; sticks = f"{t} stick{'s' if t != 1 else ''}"
+    if ex:
+        c = [f"Build {a} with rods and cubes.", "Not enough ones: swap 1 rod for 10 cubes.",
+             f"Take away {o} cubes" + (f" and {rods}." if t else "."), f"Count what is left: {a - b}."]
+        v = [f"Draw {a} as sticks and dots.", "Break 1 stick into 10 dots.", f"Cross out {o} dots" + (f" and {sticks}." if t else "."), f"Count what is left: {a - b}."]
+    else:
+        c = [f"Build {a} with rods and cubes.", f"Take away {o} cubes" + (f", then {rods}." if t else "."), f"Count what is left: {a - b}."]
+        v = [f"Draw {a} as sticks and dots.", f"Cross out {o} dots" + (f" and {sticks}." if t else "."), f"Count what is left: {a - b}."]
     s = say or ("“Not enough ones. Exchange 1 ten for 10 ones.”" if ex else "“Ones first, then tens.”")
     return S(c, v, s, [BUN(a), COL("-", a, b)] + (extra or []))

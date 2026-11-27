@@ -222,3 +222,68 @@ finish(L)
 
 # R7 (page cap: the last I Do is taught on the slides only)
 L["ido"][-1]["sheet"] = False
+
+
+# ---- 27 Nov (content gaps): Visual / concrete support on every problem, warm-up box notes
+from defs._gapg1 import S, add_support, warm_guides, W, TF, NL, BUN, HUND, EQG, CNT, FB, SH2, ARR  # noqa: E402
+
+
+def _half(n, say=None, extra=None):
+    return S([f"Count out {n} counters.", "Share them onto 2 plates: 1 for you, 1 for you.", f"Count 1 plate: {n // 2}."], ["Draw a bar in 2 equal parts.", f"Write {n} on top. Split it: {n // 2} and {n // 2}."],
+             say or f"“Half of {n} is {n // 2}. 2 equal groups.”", [EQG(2, n // 2, "counters", n)] + (extra or [{"k": "barmodel", "mode": "share", "total": n, "groups": 2, "each": n // 2}]))
+
+
+add_support(L, {
+    "prereq": [
+        S(["Fold a paper strip in half. Open it.", "Color 1 part.", "1 of 2 equal parts: 1 half."], ["Draw a bar in 2 equal parts.", "Shade 1 part."], "“2 equal parts. 1 is shaded: 1 half.”", [FB(2, 1)]),
+        _half(6, "“3 on each plate. The groups are equal.”"),
+        S(["Put 3 counters and 4 counters in 2 rows.", "Match them 1 to 1.", "1 is left over: not equal."], ["Draw the 2 rows.", "Join pairs with lines. 1 has no partner."],
+          "“Equal means the same number.”", [CNT(7, rows=4)]),
+    ],
+    "ido": [
+        _half(8, "“8 shared into 2 equal groups: 4 each. Half of 8 is 4.”"),
+        _half(10, extra=[FB(2, 1)]),
+        S(["Make 18 counters in 3 rows of 6.", "Put a pencil down the middle.", "Count 1 side: 9."], ["Draw the array.", "Draw a line down the middle. Count 1 side."],
+          "“Split the array in 2 equal parts.”", [ARR(3, 6), EQG(2, 9, "counters", 18)]),
+    ],
+    "wedo": [
+        S(["Make 12 counters in 2 rows of 6.", "Cover 1 row.", "1 row is 6: half of 12."], ["Draw 2 rows of 6 dots.", "Ring 1 row."], "“2 equal rows. 1 row is half.”", [ARR(2, 6), EQG(2, 6, "counters", 12)]),
+        S(["Count out 7 counters.", "Share them onto 2 plates.", "3 and 3, and 1 left over."], ["Draw 7 dots.", "Join them in pairs. 1 has no partner."], "“7 has 1 left over. It cannot make 2 equal groups.”",
+          [CNT(7), EQG(2, 3, "counters", 6)]),
+        S(["Fold a paper rectangle in half.", "Check the 2 parts match.", "Color 1 part."], ["Draw a line down the middle.", "Shade 1 side."], "“Half: 1 of 2 equal parts.”", [SH2("rectangle"), FB(2, 1)]),
+        S(["Fold the shape the same way.", "2 equal parts. 1 is shaded."], ["Count the equal parts: 2.", "Count the shaded parts: 1."], "“1 of 2 equal parts is 1 half.”", [FB(2, 1)]),
+    ],
+    "youdo": [
+        _half(6),
+        _half(10, extra=[FB(2, 1)]),
+        S(["Fold a paper shape the same way.", "Count the equal parts: 2. Shaded: 1."], ["Count the parts on the picture.", "1 of 2: 1 half."], "“2 equal parts. 1 shaded: 1 half.”", [FB(2, 1)]),
+        S(["Make 16 counters in 2 rows of 8.", "Cover 1 row.", "1 row is 8."], ["Draw 2 rows of 8 dots.", "Ring 1 row."], "“2 equal rows. Half of 16 is 8.”", [ARR(2, 8), EQG(2, 8, "counters", 16)]),
+        _half(20, extra=[TF(10, 10)]),
+        S(["Cut out paper copies of the shapes.", "Fold each one. Do the 2 parts match? Is 1 shaded?"], ["Count the equal parts in each.", "Circle the ones with 1 of 2 equal parts shaded."],
+          "“Half: 2 equal parts, 1 shaded.”", [SH2(["rectangle", "circle"]), FB(2, 1)]),
+        S(["Put 5 counters on 1 plate.", "Put the same on the other plate: 5.", "Count both: 10."], ["Draw 2 equal parts. Write 5 in each.", "The whole is 5 + 5: 10."],
+          "“Half is 5. Double 5 to find the whole.”", [EQG(2, 5, "counters", 10), {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [5, 5]}]),
+        S(["Count out 9 counters.", "Share onto 2 plates: 4 and 4, 1 left over.", "4 + 4 = 8, not 9."], ["Draw 9 dots.", "Join them in pairs. 1 has no partner."],
+          "“Half of 9 is not 4. 4 + 4 is 8.”", [CNT(9), EQG(2, 4, "counters", 8)]),
+    ],
+    "exit": [
+        _half(16),
+        S(["Put 6 counters on 1 plate.", "Put the same on the other plate: 6.", "Count both: 12."], ["Draw 2 equal parts. Write 6 in each.", "The whole is 6 + 6: 12."],
+          "“Half is 6. Double 6 to find the whole.”", [EQG(2, 6, "counters", 12), {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [6, 6]}]),
+    ],
+})
+
+warm_guides(L, [
+    W("In this box we add 6 and 6.", ["6 + 6 is double 6.", "Show 6 on each ten frame.", "Count: 12."], "Double 6 is 12.",
+      "Frame: “6 + 6 = ___.”", "Use two ten frames.", "Writing 11 or 13. Response: “Count both frames again.”", [TF(6, 6)],
+      S(["Put 6 counters on each ten frame.", "Move 4 to fill the first frame: 10 and 2."], ["Draw 2 ten frames with 6 dots each.", "Count: 12."], "“6 and 6 is 12.”", [TF(6, 6)])),
+    W("In this box we count the sides.", ["Put a finger on one side.", "Count each side as you go round: 6.", "Write 6 sides."], "This shape (a hexagon) has 6 sides.",
+      "Frame: “The shape has ___ sides.”", "Trace each side with a finger.", "Counting a side twice. Response: “Start at the dot. Stop when you get back.”", [SH2("hexagon", show=["sides"])],
+      S(["Give a card hexagon.", "Lay a straw on each side. Count the straws: 6."], ["Mark each side on the picture.", "Count the marks."], "“6 sides.”", [SH2("hexagon", show=["sides"])])),
+    W("In this box we add 2 tens to 34.", ["34 is 3 tens and 4 ones.", "Add 2 tens: 5 tens.", "The ones stay 4: 54."], "Adding tens changes only the tens digit.",
+      "Frame: “3 tens and 2 tens is 5 tens.”", "Build 34 and add 2 rods.", "Writing 36 (added 2 ones). Response: “20 is 2 tens.”", [BUN(34), HUND([34, 44, 54])],
+      S(["Build 34 with rods and cubes.", "Add 2 rods. Count in 10s from 34: 44, 54."], ["Find 34 on a hundred square.", "Go down 2 rows: 54."], "“Only the tens change.”", [BUN(54), HUND([34, 44, 54])])),
+    W("In this box we check if 2 parts are equal.", ["Look at the 2 parts.", "One part is bigger.", "Circle no."], "Equal parts are the same size.",
+      "Frame: “The parts are not equal.”", "Fold a paper strip. Do the parts match?", "Circling yes (there are 2 parts). Response: “Are they the same size?”", [FB(2, 1), FB(3, 1)],
+      S(["Cut a strip into 2 unequal parts.", "Lay one on the other: they do not match."], ["Draw the bar. Trace each part.", "One part is longer."], "“Equal parts match exactly.”", [FB(2, 1)])),
+])
