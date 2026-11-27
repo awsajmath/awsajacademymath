@@ -158,3 +158,22 @@
 - render_html.py: `frac_html` import failed for defs/g3_make_a_whole_with_tenths.py during one render ("cannot import name 'frac_html'"); was transient (another session editing?) but worth a check. Not my lesson.
 
 COUNTS reviewed=12 found=95 fixed=91 (parts: p1 23/22, p2 27/25, p3 19/18, p4 26/26; per-type counts in qw4/g3_p*_log.md)
+
+# Part 2 (27 Nov): the remaining 80 new-design G3 lessons
+Per-lesson findings: qw4/g3_p5_log.md to qw4/g3_p12_log.md (10 lessons each; ids in qw4/g3_pN.ids, map in qw4/map_rest.tsv).
+Skipped: the 30 G3 ids in r7_fail_ids.txt (round 7 owns them). Also skipped as decimal content, owned by dc1: the 9 decimal/tenths/hundredths lessons,
+Divide a 1-digit / a 2-digit number by 10, Divide a 1- or 2-digit number by 100, Round to the nearest whole number, and the 5 money lessons that teach
+decimal notation (Pounds tens ones and pence, Convert between pounds and pence, Compare amounts of money, Estimate with money, Solve problems with money).
+Applied the dc1 27 Nov rule in the reviewed lessons: no decimals in G3 warm-ups or practice; money reads "QR 1 and 35 dh".
+COUNTS part 2 reviewed=80 found=504 fixed=472. All 80: audit 0 missing, check_layout 0 FAIL, slashcheck 0, 4 warm4_guides, support card on every problem.
+
+## Needs shared fix (part 2, from all 8 part logs)
+- render_sheet_weasy.exit_plan: exit 2 silently moved to Extra Practice in about 35 of the 80 lessons (exit over half a page; wide or pictured exits go one per row). Fixed per lesson; add an audit flag "exit moved to Extra" and measure exits at natural height.
+- render_sheet_weasy.drop_extra: drops a We Do to "slides only" before a later You Do. Still slides-only: Equivalent fraction families We Do 4, Two-step word problems We Do 4, Estimate on a number line to 10,000 We Do 4, Checking strategies We Do 3-4, Translate on a grid We Do 4. Proposed: audit FAIL, drop a ★ You Do first.
+- lessons.money / coin_label / coins_svg(grade="Grade 3") and the player coins tool still give G3 decimals on qw4 (dc1 fixes this in 223851d9). Reviewers worked around it with hand-written "QR _ and _ dh" and coins grade "Grade 2"; after dc1 merges, re-render these lessons.
+- defs/_yb04.py fr/big do not fill {B}/{S} blanks; render_sheet2 ignores `big` in _cc_b3 defs (blank cell).
+- defs/_yb48.gridshape fills solid (hides squares); defs/_yb47.lsh labels do not scale; defs/_tgaps.exit_swap moves the old exit into You Do (repeats / no answer box).
+- slashcheck.js misses blank-over-number slashes like "___/9".
+- Tools not built: roman, linegraph, geoboard (README lists geoboard).
+- Environment: weasyprint missing from /usr/local/bin python3 (pip install weasyprint fixed it); one render wiped a lesson folder when it crashed.
+- For Tim: Checking strategies and Find 1, 10, 100, 1,000 more or less use 4-digit numbers (G3 CCSS is within 1,000).
