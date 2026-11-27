@@ -371,3 +371,85 @@ L["warm4_guides"] = [
                   "“Start with the biggest coin, then count on.”", "Try 50 dh + 25 dh first.", {"k": "coins", "coins": [50, 25, 10, 10], "grade": 3})),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "base10", "a": 46, "b": 38, "op": "+", "cols": ["T", "O"]}, {"k": "column", "op": "+", "a": 46, "b": 38}, {"k": "numberline", "from": 40, "to": 90, "step": 2, "jumps": [[46, 76, "+30"], [76, 84, "+8"]]}],
+        [{"k": "pvchart", "digits": 342}, {"k": "base10", "a": 342, "op": "show", "cols": ["H", "T", "O"]}, {"k": "arrowcards", "n": 342, "split": True}],
+        [{"k": "fractionbar", "den": 5, "shaded": 3}, {"k": "fractionstrips", "dens": [1, 5], "shade": {"5": 3}}, {"k": "numberline", "from": 0, "to": 1, "den": 5, "labels": "ends", "marks": [{"at": "3/5", "show": "?"}]}],
+        [{"k": "coins", "coins": [50, 25, 10, 10], "grade": 3}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "ends", "jumps": [[0, 50, "+50"], [50, 75, "+25"], [75, 85, "+10"], [85, 95, "+10"]], "label": "dh"}],
+    ],
+    "prereq": [
+        [{"k": "partwhole", "whole": 84, "parts": [80, "?"]}, {"k": "base10", "a": 84, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 84}],
+        [{"k": "base10", "a": 80, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 80}, {"k": "barmodel", "mode": "group", "total": 80, "groups": 4, "each": 20}],
+        [{"k": "base10", "a": 10, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 10}, {"k": "arrowcards", "n": 10, "split": True}],
+    ],
+    "ido": [
+        [{"k": "partwhole", "whole": 84, "parts": [80, 4]}, {"k": "base10", "a": 84, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 84}],
+        [{"k": "partwhole", "whole": 96, "parts": [80, 16]}, {"k": "base10", "a": 96, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 96}],
+        [{"k": "partwhole", "whole": 51, "parts": [30, 21]}, {"k": "base10", "a": 51, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 51}],
+    ],
+    "wedo": [
+        [{"k": "base10", "a": 66, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 66}, {"k": "barmodel", "mode": "group", "total": 66, "groups": 3, "each": 22}],
+        [{"k": "partwhole", "whole": 52, "parts": [40, 12]}, {"k": "base10", "a": 52, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 52}],
+        [{"k": "partwhole", "whole": 57, "parts": [30, 27]}, {"k": "barmodel", "mode": "group", "total": 57, "groups": 3, "each": 19}, {"k": "multchart", "col": 3}],
+        [{"k": "partwhole", "whole": 68, "parts": [60, 8]}, {"k": "base10", "a": 60, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 60}],
+    ],
+    "youdo": [
+        [{"k": "partwhole", "whole": 86, "parts": [80, 6]}, {"k": "base10", "a": 86, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 86}],
+        [{"k": "base10", "a": 48, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 48}, {"k": "barmodel", "mode": "group", "total": 48, "groups": 4, "each": 12}],
+        [{"k": "partwhole", "whole": 69, "parts": [60, 9]}, {"k": "base10", "a": 69, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 69}],
+        [{"k": "partwhole", "whole": 72, "parts": [60, 12]}, {"k": "base10", "a": 72, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 72}],
+        [{"k": "base10", "a": 92, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 92}, {"k": "barmodel", "mode": "share", "total": 92, "groups": 4, "each": 23}],
+        [{"k": "barmodel", "mode": "share", "total": 84, "groups": 6, "each": 14}, {"k": "multchart", "col": 6}, {"k": "array", "rows": 6, "cols": 14, "showTotal": True}],
+        [{"k": "partwhole", "whole": 90, "parts": [60, 30]}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [60, 30]}, {"k": "base10", "a": 90, "op": "show", "cols": ["T", "O"]}],
+        [{"k": "partwhole", "whole": 78, "parts": [60, 18]}, {"k": "multchart", "col": 6}, {"k": "barmodel", "mode": "partwhole", "whole": 78, "parts": [60, 18]}],
+    ],
+    "exit": [
+        [{"k": "partwhole", "whole": 63, "parts": [60, 3]}, {"k": "base10", "a": 63, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 63}],
+        [{"k": "partwhole", "whole": 54, "parts": [30, 24]}, {"k": "base10", "a": 54, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 54}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "column", "op": "+", "a": 46, "b": 38}, {"k": "numberline", "from": 40, "to": 90, "step": 2, "jumps": [[46, 76, "+30"], [76, 84, "+8"]]}),
+        ({"k": "base10", "a": 342, "op": "show", "cols": ["H", "T", "O"]}, {"k": "pvchart", "digits": 342}),
+        ({"k": "paperfold", "shape": "strip", "parts": 5, "shade": 3}, {"k": "fractionbar", "den": 5, "shaded": 3}),
+        ({"k": "coins", "coins": [50, 25, 10, 10], "grade": 3}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "ends", "jumps": [[0, 50, "+50"], [50, 75, "+25"], [75, 85, "+10"], [85, 95, "+10"]], "label": "dh"}),
+    ],
+    "prereq": [
+        ({"k": "partwhole", "whole": 84, "parts": [80, "?"]}, {"k": "base10", "a": 84, "op": "show", "cols": ["T", "O"]}),
+        ({"k": "equalgroups", "groups": 4, "each": 20, "total": 80}, {"k": "equalgroups", "groups": 4, "each": 20, "total": 80}),
+        ({"k": "base10", "a": 10, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 10}),
+    ],
+    "ido": [
+        ({"k": "equalgroups", "groups": 4, "each": 21, "total": 84}, {"k": "pvchart", "cols": ["T", "O"], "digits": 84}),
+        ({"k": "equalgroups", "groups": 4, "each": 24, "total": 96}, {"k": "pvchart", "cols": ["T", "O"], "digits": 96}),
+        ({"k": "equalgroups", "groups": 3, "each": 17, "total": 51}, {"k": "partwhole", "whole": 51, "parts": [30, 21]}),
+    ],
+    "wedo": [
+        ({"k": "equalgroups", "groups": 3, "each": 22, "total": 66}, {"k": "base10", "a": 66, "op": "show", "cols": ["T", "O"]}),
+        ({"k": "equalgroups", "groups": 4, "each": 13, "total": 52}, {"k": "partwhole", "whole": 52, "parts": [40, 12]}),
+        ({"k": "equalgroups", "groups": 3, "each": 19, "total": 57}, {"k": "equalgroups", "groups": 3, "each": 19, "total": 57}),
+        ({"k": "equalgroups", "groups": 4, "each": 17, "total": 68}, {"k": "partwhole", "whole": 68, "parts": [60, 8]}),
+    ],
+    "youdo": [
+        ({"k": "equalgroups", "groups": 2, "each": 43, "total": 86}, {"k": "partwhole", "whole": 86, "parts": [80, 6]}),
+        ({"k": "pvchart", "cols": ["T", "O"], "digits": 48}, {"k": "base10", "a": 48, "op": "show", "cols": ["T", "O"]}),
+        ({"k": "partwhole", "whole": 69, "parts": [60, 9]}, {"k": "partwhole", "whole": 69, "parts": [60, 9]}),
+        ({"k": "partwhole", "whole": 72, "parts": [60, 12]}, {"k": "partwhole", "whole": 72, "parts": [60, 12]}),
+        ({"k": "equalgroups", "groups": 4, "each": 23, "total": 92}, {"k": "pvchart", "cols": ["T", "O"], "digits": 92}),
+        ({"k": "equalgroups", "groups": 6, "each": 14, "total": 84}, {"k": "equalgroups", "groups": 6, "each": 14, "total": 84}),
+        ({"k": "partwhole", "whole": 90, "parts": [60, 30]}, {"k": "partwhole", "whole": 90, "parts": [60, 30]}),
+        ({"k": "partwhole", "whole": 78, "parts": [60, 18]}, {"k": "partwhole", "whole": 78, "parts": [60, 18]}),
+    ],
+    "exit": [
+        ({"k": "partwhole", "whole": 63, "parts": [60, 3]}, {"k": "partwhole", "whole": 63, "parts": [60, 3]}),
+        ({"k": "equalgroups", "groups": 3, "each": 18, "total": 54}, {"k": "equalgroups", "groups": 3, "each": 18, "total": 54}),
+    ],
+})

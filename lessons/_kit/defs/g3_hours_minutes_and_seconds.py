@@ -259,3 +259,85 @@ L["warm4_guides"] = [
                   "“When a place has 10 or more, exchange.”", "Add the hundreds first: 400 + 200.", [{"k": "pvchart", "digits": 456}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "array", "rows": 6, "cols": 7, "split": 5, "showTotal": True}, {"k": "countingstick", "step": 7, "ask": [6]}, {"k": "multchart", "col": 7, "hit": [6, 7]}],
+        [{"k": "clock", "time": "4:35"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 35, "show": "?", "answer": 35}], "label": "Minutes past the hour"}, {"k": "countingstick", "step": 5, "ask": [7]}],
+        [{"k": "grid", "cols": 8, "rows": 6}, {"k": "areatiles", "cols": 8, "rows": 6}, {"k": "geoboard", "size": 6}],
+        [{"k": "base10", "a": 456, "b": 275, "op": "+", "cols": ["H", "T", "O"]}, {"k": "column", "op": "+", "a": 456, "b": 275}, {"k": "pvchart", "digits": 456}],
+    ],
+    "prereq": [
+        [{"k": "clock", "time": "3:00", "to": "4:00"}, {"k": "timeline", "start": "3:00", "end": "4:00", "ticks": 5, "clock": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 0, "show": "?", "answer": 0}], "label": "Minutes past the hour"}],
+        [{"k": "multchart", "col": 6, "hit": [6, 6]}, {"k": "equalgroups", "groups": 6, "each": 60}, {"k": "array", "rows": 6, "cols": 6, "showTotal": True}],
+        [{"k": "clock", "time": "3:10"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 10, "show": "?", "answer": 10}], "label": "Minutes past the hour"}, {"k": "countingstick", "step": 5, "ask": [2]}],
+    ],
+    "ido": [
+        [{"k": "convert", "pair": "min-s", "rows": [1, 2, 3]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "min"}, "bottom": {"from": 0, "to": 180, "step": 60, "label": "s"}}, {"k": "barmodel", "mode": "group", "groups": 3, "each": 60}],
+        [{"k": "convert", "pair": "min-s", "rows": [1, 2, 6]}, {"k": "doublenumberline", "top": {"from": 0, "to": 6, "step": 1, "label": "min"}, "bottom": {"from": 0, "to": 360, "step": 60, "label": "s"}}, {"k": "array", "rows": 6, "cols": 60, "showTotal": True}],
+        [{"k": "clock", "time": "11:49", "to": "12:41"}, {"k": "timeline", "start": "11:49", "end": "12:41", "ticks": 5, "clock": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "none", "jumps": [[0, 11, "+11"], [11, 52, "+41"]]}],
+    ],
+    "wedo": [
+        [{"k": "convert", "pair": "h-min", "rows": [1, 2, 4]}, {"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "h"}, "bottom": {"from": 0, "to": 240, "step": 60, "label": "min"}}, {"k": "barmodel", "mode": "group", "groups": 4, "each": 60}],
+        [{"k": "convert", "pair": "h-min", "rows": [1, 2, 3]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "h"}, "bottom": {"from": 0, "to": 180, "step": 60, "label": "min"}}, {"k": "column", "op": "-", "a": 200, "b": 180, "mode": "steps"}],
+        [{"k": "clock", "time": "11:49", "to": "12:41"}, {"k": "timeline", "start": "11:49", "end": "12:41", "ticks": 5, "clock": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 49, "show": "?", "answer": 49}], "label": "Minutes past the hour"}],
+        [{"k": "clock", "time": "3:00", "to": "3:01"}, {"k": "timeline", "start": "3:00", "end": "3:01", "ticks": 5, "clock": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 0, "show": "?", "answer": 0}], "label": "Minutes past the hour"}],
+    ],
+    "youdo": [
+        [{"k": "convert", "pair": "min-s", "rows": [1, 2]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "min"}, "bottom": {"from": 0, "to": 180, "step": 60, "label": "s"}}, {"k": "barmodel", "mode": "group", "groups": 2, "each": 60}],
+        [{"k": "convert", "pair": "d-h", "rows": [1, 2, 3]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "days"}, "bottom": {"from": 0, "to": 72, "step": 24, "label": "h"}}, {"k": "barmodel", "mode": "group", "groups": 3, "each": 24}],
+        [{"k": "timer"}, {"k": "clock", "time": "7:00", "to": "7:02"}, {"k": "timeline", "start": "7:00", "end": "7:02", "ticks": 5, "clock": True}],
+        [{"k": "convert", "pair": "min-s", "rows": [1, 2, 3, 4, 5]}, {"k": "doublenumberline", "top": {"from": 0, "to": 5, "step": 1, "label": "min"}, "bottom": {"from": 0, "to": 300, "step": 60, "label": "s"}}, {"k": "array", "rows": 5, "cols": 60, "showTotal": True}],
+        [{"k": "convert", "pair": "min-s", "rows": [1, 2, 3, 4]}, {"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "min"}, "bottom": {"from": 0, "to": 240, "step": 60, "label": "s"}}, {"k": "numberline", "from": 240, "to": 250, "step": 1, "labels": "ends", "marks": [240, 250]}],
+        [{"k": "convert", "pair": "h-min", "rows": [1, 2]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "h"}, "bottom": {"from": 0, "to": 180, "step": 60, "label": "min"}}, {"k": "barmodel", "mode": "group", "groups": 2, "each": 60}],
+        [{"k": "clock", "time": "9:45", "to": "10:35"}, {"k": "timeline", "start": "9:45", "end": "10:35", "ticks": 5, "clock": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "none", "jumps": [[0, 15, "+15"], [15, 50, "+35"]]}],
+        [{"k": "convert", "pair": "min-s", "rows": [1, 2]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "min"}, "bottom": {"from": 0, "to": 180, "step": 60, "label": "s"}}, {"k": "numberline", "from": 90, "to": 120, "step": 10, "labels": "ends", "marks": [90, 120]}],
+    ],
+    "exit": [
+        [{"k": "convert", "pair": "min-s", "rows": [1, 2, 4]}, {"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "min"}, "bottom": {"from": 0, "to": 240, "step": 60, "label": "s"}}, {"k": "barmodel", "mode": "group", "groups": 4, "each": 60}],
+        [{"k": "convert", "pair": "min-s", "rows": [1, 5, 6]}, {"k": "doublenumberline", "top": {"from": 0, "to": 6, "step": 1, "label": "min"}, "bottom": {"from": 0, "to": 360, "step": 60, "label": "s"}}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "array", "rows": 6, "cols": 7, "split": 5, "showTotal": True}, {"k": "array", "rows": 6, "cols": 7, "split": 5, "showTotal": True}),
+        ({"k": "clock", "time": "4:35"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 35, "show": "?", "answer": 35}], "label": "Minutes past the hour"}),
+        ({"k": "geoboard", "size": 6}, {"k": "grid", "cols": 8, "rows": 6}),
+        ({"k": "base10", "a": 456, "b": 275, "op": "+", "cols": ["H", "T", "O"]}, {"k": "column", "op": "+", "a": 456, "b": 275}),
+    ],
+    "prereq": [
+        ({"k": "clock", "time": "3:00", "to": "4:00"}, {"k": "clock", "time": "3:00", "to": "4:00"}),
+        ({"k": "equalgroups", "groups": 6, "each": 60}, {"k": "barmodel", "mode": "group", "groups": 6, "each": 60}),
+        ({"k": "clock", "time": "3:10"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 10, "show": "?", "answer": 10}], "label": "Minutes past the hour"}),
+    ],
+    "ido": [
+        ({"k": "equalgroups", "groups": 3, "each": 60}, {"k": "barmodel", "mode": "group", "groups": 3, "each": 60}),
+        ({"k": "equalgroups", "groups": "?", "each": 60, "total": 360, "answer": 6}, {"k": "barmodel", "mode": "group", "total": 360, "each": 60, "groups": "?", "answer": 6}),
+        ({"k": "clock", "time": "11:49", "to": "12:41"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "none", "jumps": [[0, 11, "+11"], [11, 52, "+41"]]}),
+    ],
+    "wedo": [
+        ({"k": "equalgroups", "groups": 4, "each": 60}, {"k": "barmodel", "mode": "group", "groups": 4, "each": 60}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "200 minutes", "value": 200}, {"label": "3 hours", "value": 180}], "diff": "?", "answer": 20}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "200 minutes", "value": 200}, {"label": "3 hours", "value": 180}], "diff": "?", "answer": 20}),
+        ({"k": "clock", "time": "11:49", "to": "12:41"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 49, "show": "?", "answer": 49}], "label": "Minutes past the hour"}),
+        ({"k": "timer"}, {"k": "clock", "time": "3:00", "to": "3:01"}),
+    ],
+    "youdo": [
+        ({"k": "equalgroups", "groups": 2, "each": 60}, {"k": "barmodel", "mode": "group", "groups": 2, "each": 60}),
+        ({"k": "equalgroups", "groups": 3, "each": 24}, {"k": "barmodel", "mode": "group", "groups": 3, "each": 24}),
+        ({"k": "timer"}, {"k": "clock", "time": "7:00", "to": "7:02"}),
+        ({"k": "equalgroups", "groups": "?", "each": 60, "total": 300, "answer": 5}, {"k": "barmodel", "mode": "group", "total": 300, "each": 60, "groups": "?", "answer": 5}),
+        ({"k": "compare", "a": 240, "b": 250}, {"k": "convert", "pair": "min-s", "rows": [1, 2, 3, 4]}),
+        ({"k": "equalgroups", "groups": 2, "each": 60}, {"k": "barmodel", "mode": "group", "groups": 2, "each": 60}),
+        ({"k": "clock", "time": "9:45", "to": "10:35"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "none", "jumps": [[0, 15, "+15"], [15, 50, "+35"]]}),
+        ({"k": "compare", "a": 90, "b": 120}, {"k": "convert", "pair": "min-s", "rows": [1, 2]}),
+    ],
+    "exit": [
+        ({"k": "equalgroups", "groups": 4, "each": 60}, {"k": "barmodel", "mode": "group", "groups": 4, "each": 60}),
+        ({"k": "convert", "pair": "min-s", "rows": [1, 5, 6]}, {"k": "doublenumberline", "top": {"from": 0, "to": 6, "step": 1, "label": "min"}, "bottom": {"from": 0, "to": 360, "step": 60, "label": "s"}}),
+    ],
+})
