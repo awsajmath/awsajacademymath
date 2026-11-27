@@ -339,6 +339,12 @@ html.aplus .ap-tb .tn b{white-space:nowrap;overflow:hidden;text-overflow:ellipsi
 html.aplus .ap-tb.planned{border-style:dashed;opacity:.8}
 html.aplus #apFbB .ct{position:absolute;top:2px;right:2px;min-width:18px;height:18px;border-radius:9px;background:#e8720c;color:#fff;font-size:11px;line-height:18px}
 html.aplus #apFbB .ct:empty{display:none}
+/* AA contrast for the guide's chips and block headings (the classic colours are a little light on white / on dark) */
+html.aplus #guide .c-ell,html.aplus #guide .c-tier2,html.aplus #guide .tws-pan.c-ell .tws-pl,html.aplus #guide .tws-pan.c-tier2 .tws-pl{color:#A84300}
+html.aplus #guide .tws-chip.c-ell.on,html.aplus #guide .tws-chip.c-tier2.on{background:#A84300;border-color:#A84300}
+html.aplus[data-theme=dark] #guide .gblk{--gk:#A7B2BE}
+html.aplus[data-theme=dark] #guide .c-ell,html.aplus[data-theme=dark] #guide .c-tier2,html.aplus[data-theme=dark] #guide .tws-pan.c-ell .tws-pl,html.aplus[data-theme=dark] #guide .tws-pan.c-tier2 .tws-pl{color:#FFB060}
+html.aplus[data-theme=dark] #guide .tws-chip.c-ell.on,html.aplus[data-theme=dark] #guide .tws-chip.c-tier2.on{background:#A84300;border-color:#A84300;color:#fff!important}
 /* the You Do pop-up on a small slide: its title bar and buttons grow (in slide units) so they stay >= 46 px on screen */
 html.aplus #ydhead{height:calc(78px * var(--ap-k,1))}
 html.aplus #ydhead .ypx,html.aplus #ydhead .ypp,html.aplus #ydhead .ypf{height:calc(60px * var(--ap-k,1));font-size:calc(30px * var(--ap-k,1));padding:0 calc(22px * var(--ap-k,1));border-radius:calc(14px * var(--ap-k,1))}

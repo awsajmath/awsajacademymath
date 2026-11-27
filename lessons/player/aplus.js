@@ -795,6 +795,8 @@
       mount(w, { fly: fresh && !restoring });
       chromeBtns(w);
       if (fresh) capTools(id);
+      // opened again with a problem's numbers while it was tucked in its tab: back out to its place
+      if (!fresh && !restoring && !quiet && w.where === 'tab' && w.tucked) { sendOut(id); schedule(); save(); return; }
       if (!quiet && !restoring) {
         if (w.where === 'tab') activate('tool:' + id);
         else { if (S.active === 'tool:' + id) S.active = 'guide'; render(); el.classList.remove('ap-pulse'); void el.offsetWidth; el.classList.add('ap-pulse'); }
