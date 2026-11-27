@@ -2954,7 +2954,8 @@
    "extra": "lessons/g2-tell-the-time-to-the-minute/extra.pdf",
    "slides": 20,
    "wrm": "WRM Year 3 · Summer Block 3 · Step 3",
-   "ccss": "2.MD.C.7, 3.MD.A.1"
+   "ccss": "2.MD.C.7, 3.MD.A.1",
+   "enrichment": true
   },
   {
    "id": "G2_The_2_4_and_8_times_tables",
@@ -2963,9 +2964,10 @@
    "path": "lessons/g2-the-2-4-and-8-times-tables/",
    "sheet": "lessons/g2-the-2-4-and-8-times-tables/sheet.pdf",
    "extra": "lessons/g2-the-2-4-and-8-times-tables/extra.pdf",
-   "slides": 19,
+   "slides": 17,
    "wrm": "WRM Year 3 · Autumn Block 3 · Step 15",
-   "ccss": "3.OA.B.5, 3.OA.C.7"
+   "ccss": "3.OA.B.5, 3.OA.C.7",
+   "enrichment": true
   },
   {
    "id": "G2_The_3_times_table",
@@ -2997,7 +2999,8 @@
    "extra": "lessons/g2-the-8-times-table/extra.pdf",
    "slides": 23,
    "wrm": "WRM Year 3 · Autumn Block 3 · Step 14",
-   "ccss": "3.OA.C.7, 3.OA.A.3"
+   "ccss": "3.OA.C.7, 3.OA.A.3",
+   "enrichment": true
   },
   {
    "id": "G2_Turns_and_angles",
@@ -3030,7 +3033,8 @@
    "extra": "lessons/g2-understand-the-denominators-of-unit-fractions/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 3 · Spring Block 3 · Step 1",
-   "ccss": "2.G.A.3, 3.NF.A.1"
+   "ccss": "2.G.A.3, 3.NF.A.1",
+   "enrichment": true
   },
   {
    "id": "G2_Understand_the_numerators_of_non_unit_fractions",
@@ -3041,7 +3045,8 @@
    "extra": "lessons/g2-understand-the-numerators-of-non-unit-fractions/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 3 · Spring Block 3 · Step 3",
-   "ccss": "2.G.A.3, 3.NF.A.1"
+   "ccss": "2.G.A.3, 3.NF.A.1",
+   "enrichment": true
   },
   {
    "id": "G2_Understand_the_whole",
@@ -3050,9 +3055,9 @@
    "path": "lessons/g2-understand-the-whole/",
    "sheet": "lessons/g2-understand-the-whole/sheet.pdf",
    "extra": "lessons/g2-understand-the-whole/extra.pdf",
-   "slides": 23,
+   "slides": 18,
    "wrm": "WRM Year 3 · Spring Block 3 · Step 4",
-   "ccss": "2.G.A.3, 3.NF.A.1"
+   "ccss": "2.G.A.3"
   },
   {
    "id": "G2_Unit_fractions_of_a_set_of_objects",
@@ -3063,7 +3068,8 @@
    "extra": "lessons/g2-unit-fractions-of-a-set-of-objects/extra.pdf",
    "slides": 22,
    "wrm": "WRM Year 3 · Summer Block 1 · Step 4",
-   "ccss": "3.NF.A.1, 3.OA.A.2"
+   "ccss": "3.NF.A.1, 3.OA.A.2",
+   "enrichment": true
   },
   {
    "id": "G2_Units_of_time",
@@ -3107,7 +3113,8 @@
    "extra": "lessons/g2-use-scales/extra.pdf",
    "slides": 18,
    "wrm": "WRM Year 3 · Spring Block 4 · Step 1",
-   "ccss": "2.MD.B.6"
+   "ccss": "2.MD.B.6",
+   "enrichment": true
   },
   {
    "id": "G2_What_is_perimeter",
@@ -3118,7 +3125,8 @@
    "extra": "lessons/g2-what-is-perimeter/extra.pdf",
    "slides": 20,
    "wrm": "WRM Year 3 · Spring Block 2 · Step 10",
-   "ccss": "2.MD.A.1, 3.MD.D.8"
+   "ccss": "2.MD.A.1, 3.MD.D.8",
+   "enrichment": true
   },
   {
    "id": "G2_Years_months_and_days",
@@ -3195,7 +3203,8 @@
    "extra": "lessons/g3-add-and-subtract-1s-10s-100s-and-1000s/extra.pdf",
    "slides": 20,
    "wrm": "WRM Year 4 · Autumn Block 2 · Step 1",
-   "ccss": "3.NBT.A.2"
+   "ccss": "3.NBT.A.2",
+   "enrichment": true
   },
   {
    "id": "G3_Add_fractions_and_mixed_numbers",
@@ -3251,7 +3260,8 @@
    "extra": "lessons/g3-add-up-to-two-4-digit-numbers-no-exchange/extra.pdf",
    "slides": 20,
    "wrm": "WRM Year 4 · Autumn Block 2 · Step 2",
-   "ccss": "3.NBT.A.2, 4.NBT.B.4"
+   "ccss": "3.NBT.A.2, 4.NBT.B.4",
+   "enrichment": true
   },
   {
    "id": "G3_Area_as_multiplication",
