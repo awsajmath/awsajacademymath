@@ -2440,7 +2440,8 @@
    "extra": "lessons/g2-multiply-a-2-digit-number-by-a-1-digit-number-with-exchange/extra.pdf",
    "slides": 23,
    "wrm": "WRM Year 3 · Spring Block 1 · Step 5",
-   "ccss": "3.OA.B.5, 4.NBT.B.5"
+   "ccss": "3.OA.B.5, 4.NBT.B.5",
+   "enrichment": true
   },
   {
    "id": "G2_Multiply_by_3",
@@ -2473,7 +2474,8 @@
    "extra": "lessons/g2-multiply-by-8/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 3 · Autumn Block 3 · Step 12",
-   "ccss": "3.OA.A.1, 3.OA.C.7"
+   "ccss": "3.OA.A.1, 3.OA.C.7",
+   "enrichment": true
   },
   {
    "id": "G2_Non_unit_fractions_of_a_set_of_objects",
@@ -2484,7 +2486,8 @@
    "extra": "lessons/g2-non-unit-fractions-of-a-set-of-objects/extra.pdf",
    "slides": 24,
    "wrm": "WRM Year 3 · Summer Block 1 · Step 5",
-   "ccss": "3.NF.A.1, 3.OA.A.2"
+   "ccss": "3.NF.A.1, 3.OA.A.2",
+   "enrichment": true
   },
   {
    "id": "G2_Number_line_to_1000",
@@ -2537,7 +2540,8 @@
    "extra": "lessons/g2-parallel-and-perpendicular/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 3 · Summer Block 4 · Step 6",
-   "ccss": "2.G.A.1, 4.G.A.1"
+   "ccss": "2.G.A.1, 4.G.A.1",
+   "enrichment": true
   },
   {
    "id": "G2_Partition_rectangle_rows_columns_squares",
@@ -2581,7 +2585,8 @@
    "extra": "lessons/g2-partition-the-whole/extra.pdf",
    "slides": 18,
    "wrm": "WRM Year 3 · Summer Block 1 · Step 3",
-   "ccss": "4.NF.B.3"
+   "ccss": "4.NF.B.3",
+   "enrichment": true
   },
   {
    "id": "G2_Read_write_numbers_to_1000",
@@ -2624,7 +2629,8 @@
    "extra": "lessons/g2-reasoning-with-fractions-of-an-amount/extra.pdf",
    "slides": 23,
    "wrm": "WRM Year 3 · Summer Block 1 · Step 6",
-   "ccss": "3.NF.A.1, 3.OA.A.3"
+   "ccss": "3.NF.A.1, 3.OA.A.3",
+   "enrichment": true
   },
   {
    "id": "G2_Recognise_and_describe_2D_shapes",
@@ -2668,7 +2674,8 @@
    "extra": "lessons/g2-related-calculations/extra.pdf",
    "slides": 17,
    "wrm": "WRM Year 3 · Spring Block 1 · Step 2",
-   "ccss": "3.NBT.A.3, 3.OA.B.5"
+   "ccss": "3.NBT.A.3, 3.OA.B.5",
+   "enrichment": true
   },
   {
    "id": "G2_Represent_numbers_to_1000",
@@ -2723,7 +2730,8 @@
    "extra": "lessons/g2-roman-numerals-to-12/extra.pdf",
    "slides": 20,
    "wrm": "WRM Year 3 · Summer Block 3 · Step 1",
-   "ccss": ""
+   "ccss": "",
+   "enrichment": true
   },
   {
    "id": "G2_Scaling",
@@ -2734,7 +2742,8 @@
    "extra": "lessons/g2-scaling/extra.pdf",
    "slides": 23,
    "wrm": "WRM Year 3 · Spring Block 1 · Step 10",
-   "ccss": "3.OA.A.1, 4.OA.A.1"
+   "ccss": "3.OA.A.1, 4.OA.A.1",
+   "enrichment": true
   },
   {
    "id": "G2_Sharing_and_grouping",
@@ -2745,7 +2754,8 @@
    "extra": "lessons/g2-sharing-and-grouping/extra.pdf",
    "slides": 18,
    "wrm": "WRM Year 3 · Autumn Block 3 · Step 5",
-   "ccss": "3.OA.A.2"
+   "ccss": "3.OA.A.2",
+   "enrichment": true
   },
   {
    "id": "G2_Show_measurement_data_on_a_line_plot",
@@ -2800,7 +2810,8 @@
    "extra": "lessons/g2-solve-problems-with-time/extra.pdf",
    "slides": 20,
    "wrm": "WRM Year 3 · Summer Block 3 · Step 12",
-   "ccss": "2.MD.C.7, 3.MD.A.1"
+   "ccss": "2.MD.C.7, 3.MD.A.1",
+   "enrichment": true
   },
   {
    "id": "G2_Two_step_word_problems",
@@ -2866,7 +2877,8 @@
    "extra": "lessons/g2-subtract-fractions/extra.pdf",
    "slides": 18,
    "wrm": "WRM Year 3 · Summer Block 1 · Step 2",
-   "ccss": "4.NF.B.3"
+   "ccss": "4.NF.B.3",
+   "enrichment": true
   },
   {
    "id": "G2_Subtract_lengths",
