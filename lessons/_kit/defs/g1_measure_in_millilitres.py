@@ -17,10 +17,9 @@ JG = lambda v, st=10: {"k": "jug", "value": v, "max": 100, "step": 10, "minor": 
 
 WARM4 = [
     calc("7 + 8 =", "15", "Add within 20", "fluency"),
-    Wm(wq("Circle the glass with more water.", glasses([0.3, 0.8], labels="AB", s=0.8)) + choices(["A", "B"]), "B",
-       "Which glass has more water?", "Volume", "last month"),
+    Wm(wq("Write the number.") + big("5 tens and 2 ones = {B}"), "52", "5 tens and 2 ones = ___", "Place value", "last month"),
     Wm(wq("Count in 5s.", trk([5, 10, 15, None], cell=64, h=60, fs=30)), "20", "Count in 5s: 5, 10, 15, ___", "Counting", "last week"),
-    dict(q='<p class="big">54 + 32</p>', a="86", slide="54 + 32 = ___ (column method)", strand="Add 2-digit numbers", when="last term", calc=True),
+    calc("40 + 30 =", "70", "Add tens", "last term"),
 ]
 
 L = dict(
@@ -69,12 +68,12 @@ L = dict(
              svg=B5(25), work=frs("Each line is worth {B}.", "The volume is {B} mL."), a="5; 25"),
     ],
     exit=[
-        dict(wide=True, prompt="Read the volume.", svg=B10(70), work=VOL, a="70 mL"),
-        dict(wide=True, prompt="Read the volume.", svg=B5(45), work=VOL, a="45 mL"),
+        dict(wide=True, prompt="Read the volume.", svg=B10(20), work=VOL, a="20 mL"),
+        dict(wide=True, prompt="Read the volume.", svg=B5(85), work=VOL, a="85 mL"),
     ],
 )
 L["student_intro"] = "In this lesson we will measure liquid in milliliters. We read the scale on a beaker."
-finish_warm(L, WARM4, "Give cubes for box 1, 2 same glasses for box 2, a number line for box 3 and base ten for box 4.")
+finish_warm(L, WARM4, "Give cubes for box 1, 5 rods and 2 cubes for box 2, a number line for box 3 and ten rods for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y2 · Spring · Block 4 · Step 6 · Measure in millilitres"
 L["guide_url"] = "https://drive.google.com/file/d/1whQ1SJZMkCo18lZLC1_us1myaFEGai8m/view"
@@ -83,7 +82,7 @@ L["guide"] = guide(
     dnm="not every scale goes up in 10: count the lines between 2 numbers first. Read the line the water touches, not the line below it.",
     model="A clear measuring beaker with a printed mL scale and water; a teaspoon (about 5 mL).",
     avoid="Liters and 1 L = 1,000 mL (later); amounts over 100 mL; reading from the top of the beaker down.",
-    strands=["add within 20 (fluency)", "volume (last month)", "counting in 5s (last week)", "add 2-digit numbers (last term)"],
+    strands=["add within 20 (fluency)", "place value (last month)", "counting in 5s (last week)", "add tens (last term)"],
     checks=["Full or not full.", "Count in 10s.", "40 + 5 = 45."],
     gate="if counting in 10s and 5s is not secure, count up a beaker's scale aloud from the bottom before reading levels.",
     vocab=[("volume", "how much liquid is in it"), ("milliliter", "a small unit of volume. We write mL."), ("interval", "the gap between 2 lines")],
@@ -100,7 +99,7 @@ L["guide"] = guide(
     stuck="Give a beaker strip to lay next to the picture. Put a finger on the water line and count up in 10s from the bottom.",
     indep="Check every student's first ★ problem within 2 minutes. Beakers, water and a teaspoon at a station. Read each question aloud.",
     skip="Protect: read a level on a line worth 10. Leave lines worth 5 and Explain why until that is secure.",
-    exits=["70 mL: reads a level on a line.", "45 mL: reads halfway between 40 and 50."],
+    exits=["20 mL: reads a level on a line.", "85 mL: reads a line worth 5 (80, 85)."],
     show="Show the beaker at 25 mL with lines worth 5. “Tiny says 21 mL. Who is right?”",
     stems="“Each line is worth ___.” “The volume is ___ mL.” “Halfway between ___ and ___ is ___.”",
     support="Clear beakers with an mL scale, water or rice, a teaspoon, a number line in 5s and 10s.",
@@ -117,9 +116,9 @@ attach(L, {
         N("In this problem we find full.", "Full means no more water can go in.", ["Look at the top.", "Circle A."], "Frame: “A is full.”",
           "Fill a real cup.", "Circling B. Response: “Can more water go in?”", tools=[{"k": "jug", "scale": False, "jugs": [1, 0.4]}]),
         N("In this problem we count in 10s.", "A beaker scale often counts in 10s.", ["Say 10, 20, 30.", "Write 40."], "Choral count.",
-          "Use ten rods.", "Writing 31. Response: “Each jump is 10.”", tools=[{"k": "numberline", "from": 0, "to": 50}]),
+          "Use ten rods.", "Writing 31. Response: “Each jump is 10.”", tools=[{"k": "numberline", "from": 0, "to": 50, "step": 10, "labels": "all", "jumps": [[30, 40, "+10"]]}]),
         N("In this problem we add 5.", "40 and 5 more is 45, like halfway between 40 and 50.", ["Start at 40.", "Count on 5.", "Write 45."],
-          "Frame: “40 and 5 is 45.”", "Use a number line.", "Writing 44. Response: “Count 5 jumps.”", tools=[{"k": "numberline", "from": 40, "to": 50}]),
+          "Frame: “40 and 5 is 45.”", "Use a number line.", "Writing 44. Response: “Count 5 jumps.”", tools=[{"k": "numberline", "from": 40, "to": 50, "marks": [45], "jumps": [[40, 45, "+5"]]}]),
     ],
     "ido": [
         N("In this problem the water is on a line.", "The lines go up in 10. The water is on 80.", ["Start at 0.", "Count up in 10s.", "Write 80 mL."],
@@ -139,7 +138,7 @@ attach(L, {
         N("In this problem we draw the level.", "Count up in 10s to 70 and draw the water line there.", ["Count 10, 20 ... 70.", "Find the 70 line.", "Draw a line across."],
           "Frame: “I drew the line at 70.”", "Pour real water to 70 mL.", "Drawing at 7 cm or at 60. Response: “Count up again.”", tools=[JG(70)]),
         N("In this problem we count spoons.", "Each spoon is 5 mL, so count in 5s: 5, 10, 15.", ["Say 5 for spoon 1.", "Count in 5s.", "Write 15 mL."],
-          "Frame: “3 spoons is 15 mL.”", "Pour 3 real teaspoons into a beaker.", "Writing 3. Response: “Each spoon is 5 mL.”", tools=[{"k": "numberline", "from": 0, "to": 20}]),
+          "Frame: “3 spoons is 15 mL.”", "Pour 3 real teaspoons into a beaker.", "Writing 3. Response: “Each spoon is 5 mL.”", tools=[{"k": "numberline", "from": 0, "to": 20, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"]]}]),
     ],
     "youdo": [
         N("In this problem the water is on a line.", "The water is on 30.", ["Count up in 10s.", "Write 30 mL."], "Frame: “The volume is 30 mL.”",
@@ -163,9 +162,80 @@ attach(L, {
           tell="“Check the interval.”", reveals="Explains the interval. Skip if overloaded.", tools=[JG(25, 5)]),
     ],
     "exit": [
-        N("In this problem we read on a line.", "The water is on 70.", ["Count up in 10s.", "Write 70 mL."], "Read the question aloud.",
-          "Read aloud; no prompting.", "Writing 7. Note it.", reveals="Reads a scale in 10s."),
-        N("In this problem the water is between numbers.", "Lines worth 5: 40, then 45.", ["Find 40.", "Count 1 line.", "Write 45 mL."], "Read the question aloud.",
-          "Read aloud.", "Writing 41. Note it.", reveals="Reads lines worth 5."),
+        N("In this problem we read on a line.", "The water is on 20.", ["Count up in 10s.", "Write 20 mL."], "Read the question aloud.",
+          "Read aloud; no prompting.", "Writing 2. Note it.", reveals="Reads a scale in 10s.", tools=[JG(20)]),
+        N("In this problem the water is between numbers.", "Lines worth 5: 80, then 85.", ["Find 80.", "Count 1 line.", "Write 85 mL."], "Read the question aloud.",
+          "Read aloud.", "Writing 81. Note it.", reveals="Reads lines worth 5.", tools=[JG(85, 5)]),
     ],
 })
+
+# ---- 26 Nov: visual / concrete support card on every problem, warm-up teacher wording (def-only)
+def SUP(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, sups):
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sp in zip(L[sec], lst):
+            kw = dict(getattr(p["guide"], "kw", {}) or {})
+            assert kw, (L["id"], sec)
+            kw["support"] = sp
+            p["guide"] = gd(**kw)
+
+
+
+def READ(v, st=10, mid=False):
+    c = ["Pour water into a real beaker with an mL scale.", f"Count the lines between 2 numbers: each line is {st} mL.", f"Count up from 0 to the water: {v} mL."]
+    if mid: c[-1] = f"The water is halfway between {v - 5} and {v + 5}: {v} mL."
+    return SUP(c, [f"Draw a number line from 0 to 100 standing up, in {st}s.", f"Mark the water at {v}."],
+               f"“Each line is worth {st}, so we count in {st}s. The volume is {v} mL.”",
+               [JG(v, st), {"k": "numberline", "from": max(0, v - 20 - v % 10), "to": min(100, v + 20 - v % 10), "step": st, "labels": "all", "marks": [v]}])
+
+
+def DRAWV(v):
+    return SUP(["Pour water into a real beaker.", f"Count up in 10s and stop at {v}.", "Hold a ruler across at the water line."],
+               [f"Put a finger on 0 and count up the lines in 10s to {v}.", "Draw a straight line across there."], f"“The water line goes on the {v} mark: {v} mL.”", [JG(v)])
+
+
+add_support(L, {
+    "prereq": [
+        SUP(["Fill a real cup to the top.", "Try to pour more: it spills. Full."], ["Draw a line at the top of each glass.", "A reaches the top line."], "“Full means no more can go in.”",
+            [{"k": "jug", "scale": False, "jugs": [1, 0.4]}]),
+        SUP(["Lay ten rods one at a time.", "Count: 10, 20, 30, 40."], ["Jump in 10s on a number line to 40."], "“Each jump is 10 more.”",
+            [{"k": "bundles", "tens": 4, "ones": 0}]),
+        SUP(["Lay 4 ten rods and 5 cubes.", "Count: 10, 20, 30, 40, then 41 to 45."], ["Jump 5 ones on a number line from 40 to 45."], "“40 and 5 more is 45.”",
+            [{"k": "bundles", "tens": 4, "ones": 5}]),
+    ],
+    "ido": [READ(80), READ(45, mid=True), READ(35, 5)],
+    "wedo": [READ(60), READ(25, 5), DRAWV(70),
+             SUP(["Pour 3 teaspoons of water into a beaker, 5 mL each.", "Count in 5s: 5, 10, 15."], ["Draw 3 spoons; write 5 on each.", "Jump in 5s: 5, 10, 15."],
+                 "“Each spoon is 5 mL, so 3 spoons is 15 mL.”", [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 5, "total": 15, "unit": "mL"}])],
+    "youdo": [READ(30), READ(90), READ(50), READ(65, mid=True), READ(15, 5), DRAWV(40),
+              SUP(["Pour 55 mL into one beaker and 75 mL into another.", "Stand them side by side: B is higher."], ["Mark 55 and 75 on a number line.", "75 is further: more."],
+                  "“75 is more than 55, so B has more water.”", [JG(55, 5), JG(75, 5)]),
+              SUP(["Count the lines from 20 to 30 on a real beaker: 2 jumps.", "So each line is 5, not 1.", "The line after 20 is 25."], ["Jump in 5s on a number line: 20, 25, 30."],
+                  "“Each line is worth 5. The line after 20 is 25, not 21.”", [JG(25, 5), {"k": "numberline", "from": 20, "to": 30, "step": 5, "labels": "all", "marks": [25]}])],
+    "exit": [READ(20), READ(85, 5)],
+})
+L["warm4_guides"] = [
+    gd(intro="In this box we add 7 and 8.", steps=["8 needs 2 to make 10.", "Take 2 from 7: 5 left.", "10 + 5 = 15."], point="We make 10 first: 7 + 8 is the same as 10 + 5.",
+       ell="Frame: “7 and 8 make 15.”", tier2="7 and 8 counters on 2 ten frames.", watch="Writing 14. Response: “Count on 7 from 8.”", tools=[{"k": "tenframe", "count": 7, "count2": 8}],
+       support=SUP(["Put 7 counters on a ten frame and 8 on another.", "Move 2 from the 7 to fill the 8 frame.", "10 and 5: 15."], ["Jump from 8: 2 to 10, then 5 to 15."], "“Make 10 first.”",
+                   [{"k": "numberline", "from": 5, "to": 20, "marks": [8, 15], "jumps": [[8, 10, "+2"], [10, 15, "+5"]]}])),
+    gd(intro="In this box we write a number from tens and ones.", steps=["5 tens is 50.", "2 ones is 2.", "Write 52."],
+       point="The tens digit tells how many tens and the ones digit how many ones, so 5 tens and 2 ones is 52.", ell="Frame: “5 tens and 2 ones is 52.”",
+       tier2="Build 5 rods and 2 cubes.", watch="Writing 25. Response: “Tens digit first.”", tools=[{"k": "pvchart", "cols": ["T", "O"], "digits": 52}],
+       support=SUP(["Build 5 ten rods and 2 cubes.", "Count the rods: 10 to 50.", "Count on: 51, 52."], ["Draw 5 lines and 2 dots.", "Count: 50, 51, 52."], "“5 tens is 50. 2 more ones make 52.”",
+                   [{"k": "bundles", "tens": 5, "ones": 2}])),
+    gd(intro="In this box we count in 5s.", steps=["Say 5, 10, 15.", "Next: 20."], point="Each step adds 5, so 15 and 5 more is 20.", ell="Frame: “After 15 comes 20.”",
+       tier2="Hands of 5 fingers.", watch="Writing 16. Response: “We count in 5s.”", tools=[{"k": "hundred", "multiples": 5, "window": [1, 30]}],
+       support=SUP(["Show 4 hands of 5 fingers.", "Count: 5, 10, 15, 20."], ["Jump in 5s on a number line to 20."], "“Each jump is 5 more.”",
+                   [{"k": "numberline", "from": 0, "to": 25, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"]]}])),
+    gd(intro="In this box we add 40 and 30.", steps=["40 is 4 tens.", "30 is 3 tens.", "7 tens: 70."], point="4 tens and 3 tens make 7 tens, just like 4 + 3 = 7, so 70.",
+       ell="Frame: “40 and 30 make 70.”", tier2="4 rods and 3 rods.", watch="Writing 7. Response: “7 tens is 70.”", tools=[{"k": "bundles", "tens": 7, "ones": 0}],
+       support=SUP(["Lay 4 ten rods, then 3 more.", "Count in 10s: 70."], ["Jump 3 tens on a number line from 40: 50, 60, 70."], "“4 tens and 3 tens is 7 tens: 70.”",
+                   [{"k": "numberline", "from": 0, "to": 80, "step": 10, "labels": "all", "jumps": [[40, 50, "+10"], [50, 60, "+10"], [60, 70, "+10"]]}])),
+]

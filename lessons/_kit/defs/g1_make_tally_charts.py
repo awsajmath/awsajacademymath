@@ -35,10 +35,10 @@ SH6 = [("square", 6), ("triangle", 8), ("circle", 4)]           # the test-forma
 CH6 = dtable(TCOLS, [["square", ("t", 6), 6], ["triangle", ("t", 8), 8], ["circle", ("t", 4), 4]], widths=TW)
 
 WARM4 = [
-    Wm(wq("Count in 5s. Complete.", track5([5, 10, 15, None, None])), "20, 25", "Count in 5s: 5, 10, 15, ___, ___", "Counting", "fluency"),
+    Wm(wq("Count in 2s. Complete.", track5([2, 4, 6, None, None])), "8, 10", "Count in 2s: 2, 4, 6, ___, ___", "Counting", "fluency"),
     Wm(wq(f"Is {HALF} shaded? Circle.", pie(2, 1, r=48)) + yes_no(), "yes", "Is 1 half shaded?", "Fractions", "last week"),
     Wm(big("4 tens and 7 ones = {B}"), "47", "4 tens and 7 ones = ___", "Place value", "last term"),
-    calc("26 + 10 =", "36", "Add tens", "last month"),
+    calc("30 + 20 =", "50", "Add tens", "last month"),
 ]
 
 L = dict(
@@ -96,12 +96,12 @@ L = dict(
              work=yes_no() + fr("5 + 1 = {B}"), a="No. The gate is 5. 5 + 1 = 6."),
     ],
     exit=[
-        dict(wide=True, prompt="Draw tally marks for 12.", svg=pad(), a="2 gates and 2 marks"),
-        dict(wide=True, prompt="Count the tally marks.", svg=tally(6, h=70, step=18, gx=30), work=big("{B}"), a="6"),
+        dict(wide=True, prompt="Draw tally marks for 14.", svg=pad(), a="2 gates and 4 marks"),
+        dict(wide=True, prompt="Count the tally marks.", svg=tally(11, h=70, step=18, gx=30), work=big("{B}"), a="11"),
     ],
 )
 L["student_intro"] = "In this lesson we will make tally charts. We draw 1 mark for each thing. The 5th mark makes a group of 5."
-finish_warm(L, WARM4, "Count in 5s on a number track; fold a paper circle in 2; build 47 with tens and ones; add a ten with cubes.")
+finish_warm(L, WARM4, "Count in 2s on a number track; fold a paper circle in 2; build 47 with tens and ones; add 3 tens and 2 tens with ten rods.")
 
 # ---------- Guide D (Y2 Sum B3 Step 1), keyed to problem types ----------
 L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 3 · Step 1 · Make tally charts"
@@ -111,7 +111,7 @@ L["guide"] = guide(
     dnm="one mark for one thing. The 5th mark goes ACROSS (a gate), so we count the gates in 5s and then the ones. Sort first, then tally one kind at a time.",
     model="Real objects sorted into groups, a tally mark for each, a gate on every 5th, count 5, 10, 15 ...",
     avoid="Counting grouped marks one at a time. Drawing the 5th mark as another line. Skipping the sorting.",
-    strands=["counting in 5s (fluency)", "fractions (last week)", "place value (last term)", "add tens (last month)"],
+    strands=["counting in 2s (fluency)", "fractions (last week)", "place value (last term)", "add tens (last month)"],
     checks=["Count in 5s: 5, 10, 15, 20, 25.", "10 + 2 = 12.", "Count one kind of shape in a mixed set."],
     gate="if counting in 5s is not secure, the gate has no point. Rehearse 5, 10, 15, 20 with fingers before tallying bigger numbers.",
     vocab=[("tally chart", "1 mark for each thing"), ("total", "how many altogether"), ("data", "the facts we count")],
@@ -128,7 +128,7 @@ L["guide"] = guide(
     stuck="Give exactly 5 cubes: “Make 1 gate.” Then 6 and 7. Tally one kind of shape at a time.",
     indep="Check every student's first ★ problem within 2 minutes. Cubes and a 5s number track on the tables. Read each question aloud.",
     skip="Protect: the gate (4 and 1 across) and counting in 5s. Leave the ★★★ problems (make your own chart, explain Sam) until the gate is secure.",
-    exits=["Tally marks for 12: 2 gates and 2. Uses gates and ones.", "1 gate and 1 mark: 6. Reads the gate as 5."],
+    exits=["Tally marks for 14: 2 gates and 4. Uses gates and ones.", "2 gates and 1 mark: 11. Reads the gates as 5s."],
     show="Show 1 gate and 3 marks. “How many? Count in 5s.” (8.)",
     stems="“One mark for each.” “The 5th mark closes the gate.” “5, 10, and ___ more is ___.” “There are ___ in all.”",
     support="Cubes to sort, shape tiles, a 5s number track, mini whiteboards to draw tallies.",
@@ -213,10 +213,101 @@ attach(L, {
           tell="“The gate is 5 marks.”", reveals="Explains the gate. Skip if overloaded.", tools=[{"k": "tally", "n": 6, "hide": True}, CT(6)]),
     ],
     "exit": [
-        N("In this problem we draw tally marks for 12.", "12 is 5, 10 and 2.", ["Draw 2 gates.", "Draw 2 more marks."],
-          "Read the question aloud.", "Read aloud.", "12 single marks. Note it; do not correct during the exit ticket.", reveals="Uses gates and ones.", tools=[CT(12)]),
-        N("In this problem we count 1 gate and 1 mark.", "The gate is 5; 1 more is 6.", ["Gate: 5.", "1 more: 6."],
-          "Read the question aloud.", "Read aloud.", "Writing 2 or 5. Note it for tomorrow.", reveals="Reads the gate as 5.", tools=[{"k": "tally", "n": 6, "hide": True}, CT(6)]),
+        N("In this problem we draw tally marks for 14.", "14 is 5, 10 and 4.", ["Draw 2 gates.", "Draw 4 more marks."],
+          "Read the question aloud.", "Read aloud.", "14 single marks. Note it; do not correct during the exit ticket.", reveals="Uses gates and ones.", tools=[{"k": "tally", "n": 14, "hide": True}, CT(14)]),
+        N("In this problem we count 2 gates and 1 mark.", "Each gate is 5: 5, 10; 1 more is 11.", ["Gates: 5, 10.", "1 more: 11."],
+          "Read the question aloud.", "Read aloud.", "Writing 3 or 9. Note it for tomorrow.", reveals="Reads the gates as 5s.", tools=[{"k": "tally", "n": 11, "hide": True}, CT(11)]),
     ],
 })
+
+# ---- 26 Nov: visual / concrete support card on every problem, warm-up teacher wording (def-only)
+def SUP(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, sups):
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sp in zip(L[sec], lst):
+            kw = dict(getattr(p["guide"], "kw", {}) or {})
+            assert kw, (L["id"], sec)
+            kw["support"] = sp
+            p["guide"] = gd(**kw)
+
+TL = lambda n: {"k": "tally", "n": n, "hide": True}
+
+
+def READ(n):
+    g, r = divmod(n, 5)
+    fives = ", ".join(str(5 * i) for i in range(1, g + 1))
+    return SUP([f"Lay {g} tower{'s' if g > 1 else ''} of 5 cubes on the gate{'s' if g > 1 else ''}.", f"Lay 1 cube on each of the other {r} marks." if r else "No marks are left over.",
+                f"Count the towers in 5s ({fives}), then count on: {n}."],
+               ["Ring each gate and write 5 inside.", f"Count in 5s, then count on the single marks: {n}."],
+               f"“Each gate is 5, so we count in 5s first: {fives}, then the ones. {n}.”", [TL(n), CT(n)])
+
+
+def DRAW(n):
+    g, r = divmod(n, 5)
+    return SUP([f"Count out {n} cubes.", f"Make towers of 5: {g} tower{'s' if g > 1 else ''}" + (f" and {r} left." if r else "."), "Draw 1 gate for each tower and 1 mark for each cube left."],
+               ["Draw 4 marks, then the 5th mark across: 1 gate.", f"Draw {g} gate{'s' if g > 1 else ''}" + (f", then {r} single mark{'s' if r > 1 else ''}." if r else "."),
+                f"Count in 5s to check: {n}."], f"“The 5th mark closes the gate, so each gate is 5. {n} is {' + '.join(['5'] * g + ([str(r)] if r else []))}.”", [TL(n), CT(n)])
+
+
+def CHART(cats, counts, kinds):
+    return SUP(["Sort real shape tiles into piles, one pile for each shape.", "Take 1 tile at a time and draw 1 mark for it.", "Close a gate on every 5th mark. Write each total."],
+               ["Cross off each shape in the picture as you draw its mark.", "Count each row's marks in 5s to check the total."],
+               "“1 mark for 1 thing. Crossing off means no shape is counted twice.”",
+               [{"k": "tally", "cats": cats, "counts": counts, "hide": True}, {"k": "objects", "items": [{"kind": k, "n": c} for k, c in zip(kinds, counts)]}])
+
+
+add_support(L, {
+    "prereq": [
+        SUP(["Hold up 1 hand: 5. Another hand: 10.", "Keep going with friends' hands: 15, 20, 25."], ["Jump in 5s on a number line: 5, 10, 15, 20, 25."], "“Counting in 5s adds 5 each time.”",
+            [{"k": "numberline", "from": 0, "to": 25, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"]]}]),
+        SUP(["Fill a ten frame: 10.", "Put 2 more counters next to it.", "Count on: 11, 12."], ["Draw 1 ten stick and 2 dots.", "Count: 10, 11, 12."], "“10 and 2 more is 12.”",
+            [{"k": "tenframe", "count": 10, "count2": 2}]),
+        SUP(["Use shape tiles: 4 circles and 3 squares mixed up.", "Pick out only the circles.", "Count them: 4."], ["Cross off each circle in the picture as you count."],
+            "“We count only the circles, each one once.”", [{"k": "objects", "items": [{"kind": "ball", "n": 4}, {"kind": "cube", "n": 3}]}]),
+    ],
+    "ido": [READ(8), DRAW(12), CHART(["square", "triangle", "circle"], [5, 7, 3], ["cube", "star", "ball"])],
+    "wedo": [READ(17), DRAW(6), CHART(["square", "triangle", "circle"], [6, 8, 4], ["cube", "star", "ball"]),
+             SUP(["Build cube towers of 8 (triangles) and 6 (squares).", "Stand them side by side.", "The taller tower is more: triangles."],
+                 ["Draw the 2 tally rows lined up.", "The longer row is more."], "“8 is more than 6, so there are more triangles.”",
+                 [{"k": "compare", "a": 8, "b": 6}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "triangles", "value": 8}, {"label": "squares", "value": 6}], "diff": "?", "answer": 2}])],
+    "youdo": [READ(9), DRAW(7), DRAW(13),
+              SUP(["Use cubes for each row: 11 apples, 8 bananas, 6 pears.", "For apple and pear: count the marks in 5s, write the number.", "For banana: make 8 cubes into a 5 and 3; draw a gate and 3 marks."],
+                  ["Ring each gate in the chart and write 5.", "Count in 5s and on."], "“The tally and the total show the same number in 2 ways.”",
+                  [{"k": "tally", "cats": ["apple", "banana", "pear"], "counts": [11, 8, 6], "hide": True}]),
+              SUP(["Build cube towers of 6, 8 and 4.", "Snap them into 1 long train.", "Count all: 18."], ["Draw a part-whole model: parts 6, 8, 4.", "6 + 4 = 10, then 10 + 8 = 18."],
+                  "“In all means every row. Make 10 first: 6 and 4, then 8 more.”", [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [6, 8, 4], "answer": 18}]),
+              SUP(["Build cube towers of 6 (squares) and 4 (circles).", "Stand them side by side.", "Count the extra cubes: 2."], ["Draw 6 and 4 marks lined up.", "Ring the marks with no partner: 2."],
+                  "“How many more is the difference: 6 − 4 = 2.”", [{"k": "barmodel", "mode": "compare", "bars": [{"label": "squares", "value": 6}, {"label": "circles", "value": 4}], "diff": "?", "answer": 2}]),
+              CHART(["star", "circle"], [9, 5], ["star", "ball"]),
+              SUP(["Lay 5 cubes on the gate and 1 cube on the extra mark.", "Count: 5, 6."], ["Ring the gate and write 5.", "5 + 1 = 6."], "“The gate is already 5, so 1 more is 6, not 5.”", [TL(6), CT(6)])],
+    "exit": [DRAW(14), READ(11)],
+})
+L["warm4_guides"] = [
+    gd(intro="In this box we count in 2s.", steps=["Say 2, 4, 6.", "Then 8, 10."], point="Each step adds 2, so after 6 come 8 and 10.", ell="Frame: “2, 4, 6, 8, 10.”",
+       tier2="Make towers of 2 cubes.", watch="Writing 7. Response: “We jump 2.”",
+       tools=[{"k": "numberline", "from": 0, "to": 12, "step": 2, "labels": "all", "jumps": [[6, 8, "+2"], [8, 10, "+2"]]}],
+       support=SUP(["Make 5 towers of 2 cubes.", "Count them in 2s: 2, 4, 6, 8, 10."], ["Shade every 2nd number on a 100 square: 2, 4, 6, 8, 10."], "“Each jump is 2 more.”",
+                   [{"k": "hundred", "multiples": 2, "window": [1, 20]}])),
+    gd(intro="In this box we check if 1 half is shaded.", steps=["Count the equal parts: 2.", "1 part is shaded.", "Circle yes."],
+       point="A half is 1 of 2 equal parts, so 1 shaded part of 2 equal parts is 1 half.", ell="Frame: “1 half is shaded.”", tier2="Fold a paper circle in 2.",
+       watch="Circling no. Response: “How many equal parts?”", tools=[{"k": "fractionbar", "den": 2, "shaded": 1}],
+       support=SUP(["Fold a paper circle in half.", "Open it: 2 equal parts.", "Color 1: 1 half."], ["Count the parts: 2. Shaded: 1."], "“A half is 1 of 2 equal parts.”",
+                   [{"k": "fractionbar", "den": 2, "shaded": 1}])),
+    gd(intro="In this box we write a number from tens and ones.", steps=["4 tens is 40.", "7 ones is 7.", "Write 47."],
+       point="The tens digit tells how many tens and the ones digit how many ones, so 4 tens and 7 ones is 47.", ell="Frame: “4 tens and 7 ones is 47.”",
+       tier2="Build 4 rods and 7 cubes.", watch="Writing 74. Response: “Tens digit first.”", tools=[{"k": "pvchart", "cols": ["T", "O"], "digits": 47}],
+       support=SUP(["Build 4 ten rods and 7 cubes.", "Count the rods: 10, 20, 30, 40.", "Count on the cubes: 41 to 47."], ["Draw 4 lines and 7 dots.", "Count: 40, then on to 47."],
+                   "“4 tens is 40. 7 more ones make 47.”", [{"k": "bundles", "tens": 4, "ones": 7}])),
+    gd(intro="In this box we add 30 and 20.", steps=["30 is 3 tens.", "20 is 2 tens.", "5 tens: 50."], point="3 tens and 2 tens make 5 tens, just like 3 + 2 = 5, so 30 + 20 = 50.",
+       ell="Frame: “30 and 20 make 50.”", tier2="3 rods and 2 rods.", watch="Writing 5. Response: “5 tens is 50.”", tools=[{"k": "bundles", "tens": 5, "ones": 0}],
+       support=SUP(["Lay 3 ten rods, then 2 more.", "Count in 10s: 10, 20, 30, 40, 50."], ["Jump 2 tens on a number line from 30: 40, 50."], "“3 tens and 2 tens is 5 tens: 50.”",
+                   [{"k": "numberline", "from": 0, "to": 60, "step": 10, "labels": "all", "jumps": [[30, 40, "+10"], [40, 50, "+10"]]}])),
+]
+
 finish(L)

@@ -63,7 +63,7 @@ L = dict(
              notes="Count in 5s: 5, 10. 2 notes of QR 5 make QR 10."),
         dict(prompt="Find the missing coin.", svg=pw("75 dh", "50 dh", None), work=big("{B} dh"), a="25 dh",
              notes="75 is the whole. 50 is one part. 50 and 25 make 75, so the missing coin is 25 dh."),
-        dict(prompt="Tiny says: “5 coins are always more money than 2 coins.” True or false? Explain.",
+        dict(prompt="Tiny says: “5 coins are always more money than 2 coins.” Circle True or False. Explain why.",
              svg=labeled([C(1, 1, 1, 1, 1, per=3, k=1.5), C(25, 25, per=2, k=1.5)], gap=60),
              work=TF + fr("I know because ___."), a="False. A is 5 dh, B is 50 dh. 2 coins can be worth more.",
              notes="A: 5 coins, 5 dh. B: 2 coins, 50 dh. Count the value, not the coins."),
@@ -183,4 +183,100 @@ attach(L, {
           "Circling C (more coins). Note it for tomorrow.", reveals="Matches the same value with fewer coins."),
     ],
 })
+
+# ---- 26 Nov: visual / concrete support card on every problem, warm-up teacher wording (def-only)
+def SUP(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, sups):
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sp in zip(L[sec], lst):
+            kw = dict(getattr(p["guide"], "kw", {}) or {})
+            assert kw, (L["id"], sec)
+            kw["support"] = sp
+            p["guide"] = gd(**kw)
+
+
+
+def RUN(vals):
+    out, t = [], 0
+    for v in vals:
+        t += v; out.append(str(t))
+    return ", ".join(out)
+
+
+def SWAP(big_, small, n, unit="dh", note=False):
+    thing = "note" if note else "coin"
+    lab = (lambda v: f"QR {v}") if note else (lambda v: f"{v} dh")
+    return SUP([f"Put one {lab(big_)} {thing} on the table.", f"Lay {lab(small)} {thing}s next to it, counting in {small}s: {RUN([small] * n)}.", f"Stop at {big_}: {n} {thing}s."],
+               [f"Draw a bar of {big_}.", f"Split it into parts of {small}: {n} parts."], f"“One {lab(big_)} {thing} is worth the same as {n} {thing}s of {lab(small)}. Same value, more {thing}s.”",
+               [CO((big_,) + (small,) * n) if note else CO((), (big_,) + (small,) * n), {"k": "barmodel", "mode": "equal", "groups": n, "each": small, "total": big_}])
+
+
+def SETS(target, sets_, ans):
+    return SUP([f"Build each set with play coins.", "Count each set on, greatest coin first: " + "; ".join(f"{l}: {RUN(st)}" for l, st in zip("ABC", sets_)) + ".", f"Only {ans} makes {target} dh."],
+               ["Write the running total under each coin.", f"Ring the set that ends on {target}."], "“Count the value, not the number of coins.”",
+               [CO((), sets_["ABC".index(ans)])])
+
+
+def MISS(whole, part):
+    return SUP([f"Put {part} dh of play coins on a part-whole mat.", f"Add coins until you have {whole} dh.", f"The coin you added is {whole - part} dh."],
+               [f"Draw a number line from {part} to {whole}.", f"Jump from {part} to {whole}: {whole - part}."], f"“The whole is {whole}. {part} and {whole - part} make {whole}.”",
+               [PW(f"{whole} dh", f"{part} dh", "?"), {"k": "numberline", "from": part - part % 10, "to": whole, "step": 5, "labels": "all", "jumps": [[part, whole, f"+{whole - part}"]]}])
+
+
+add_support(L, {
+    "prereq": [
+        SUP(["Hold a 25 dh play coin.", "Read the number on it: 25."], ["Draw the coin and write 25 dh under it."], "“The number on a coin is its value.”", [CO((), (25,))]),
+        SUP(["Lay the coins: 10, 10, 5.", "Count on: 10, 20, 25."], ["Write the running total under each coin: 10, 20, 25."], "“Count the value of each coin, greatest first.”", [CO((), (10, 10, 5))]),
+        SUP(["Put 20 cubes in a tower.", "Snap off 10.", "The other part is 10."], ["Draw a part-whole model: whole 20, part 10.", "10 + 10 = 20."], "“The parts make the whole: 10 and 10 make 20.”",
+            [PW(20, 10, "?")]),
+    ],
+    "ido": [SUP(["Build A with 6 coins of 10 dh and B with 50 dh and 10 dh.", "Count A in 10s: 60. Count B: 50, 60.", "Both are 60 dh."],
+                ["Draw a bar of 60 for each set.", "A: 6 parts of 10. B: 50 and 10."], "“Different coins, same value: both are 60 dh.”",
+                [CO((), (10, 10, 10, 10, 10, 10)), CO((), (50, 10))]),
+            SWAP(25, 5, 5)],
+    "wedo": [SETS(30, [(25, 5), (10, 10, 5), (10, 10, 1)], "A"), SWAP(10, 5, 2, note=True), MISS(75, 50),
+             SUP(["Put 5 coins of 1 dh in one hand, 2 coins of 25 dh in the other.", "Count each: 5 dh and 50 dh.", "2 coins are worth more: false."],
+                 ["Draw 2 bars: 5 and 50.", "The 50 bar is much longer."], "“More coins is not always more money. Count the value.”", [CO((), (1, 1, 1, 1, 1)), CO((), (25, 25))])],
+    "youdo": [SWAP(10, 5, 2), SETS(20, [(10, 5, 5), (10, 5, 1), (5, 5, 5)], "A"), SWAP(50, 10, 5, note=True), MISS(60, 50),
+              SUP(["Build each choice with play coins.", "Count each: a 40, b 40, c 40, d 36.", "d is not 40."], ["Write the total next to each choice."],
+                  "“Add the values. Only d is not 40 dh: 25 + 10 + 1 = 36.”", [CO((), (25, 10, 1)), CO((), (25, 10, 5))]),
+              SUP(["Use play notes: QR 10, QR 5, QR 5, QR 5.", "Way 1: QR 10 and QR 5.", "Way 2: 3 notes of QR 5."], ["Draw 2 bars of 15.", "Split one into 10 and 5, the other into 5, 5, 5."],
+                  "“Different notes, the same total: QR 15.”", [CO((10, 5, 5, 5))]),
+              SUP(["Count Mo's coins: 25, 50, 60, 70, 80.", "Swap: start with 50 dh, then 25 dh, then 5 dh.", "Count: 50, 75, 80."], ["Draw a bar of 80.", "Split it into 50, 25 and 5."],
+                  "“Bigger coins make the same 80 dh with fewer coins.”", [CO((), (25, 25, 10, 10, 10)), CO((), (50, 25, 5))]),
+              SUP(["Give Ali 5 coins of 10 dh and Sara 2 coins of 25 dh.", "Count both: 50 dh and 50 dh."], ["Draw 2 bars of 50: one in 5 parts, one in 2 parts."],
+                  "“Big coins are worth more, so 2 big coins can match 5 small coins.”", [CO((), (10, 10, 10, 10, 10)), CO((), (25, 25))])],
+    "exit": [SUP(["Make 70 dh with 50, 10, 10.", "Swap the 50 for 25 and 25.", "Count: 25, 50, 60, 70."], ["Draw a bar of 70 and split it a new way."],
+                 "“Swap coins, keep the value: still 70 dh.”", [CO((), (50, 10, 10)), CO((), (25, 25, 10, 10))]),
+             SETS(50, [(25, 25), (25, 10, 10), (10, 10, 10, 10, 5)], "A")],
+})
+for p, t in zip(L["exit"], [[CO((), (50, 10, 10)), CO((), (25, 25, 10, 10))], [CO((), (25, 25)), CO((), (10, 10, 10, 10, 5))]]):
+    kw = dict(p["guide"].kw); kw["tools"] = t; p["guide"] = gd(**kw)
+L["warm4_guides"] = [
+    gd(intro="In this box we add 8 and 8.", steps=["8 + 8 is a double.", "Double 8 is 16."], point="8 needs 2 to make 10; the other 8 gives 2 and keeps 6: 10 + 6 = 16.",
+       ell="Frame: “Double 8 is 16.”", tier2="8 and 8 counters on 2 ten frames.", watch="Writing 88. Response: “Add: how many altogether?”", tools=[{"k": "tenframe", "count": 8, "count2": 8}],
+       support=SUP(["Put 8 counters on each of 2 ten frames.", "Move 2 to fill the first frame.", "10 and 6: 16."], ["Jump from 8: 2 to 10, then 6 to 16."], "“Make 10 first. 10 and 6 is 16.”",
+                   [{"k": "numberline", "from": 5, "to": 20, "marks": [8, 16], "jumps": [[8, 10, "+2"], [10, 16, "+6"]]}])),
+    gd(intro="In this box we count the notes.", steps=["QR 10.", "Add QR 5: QR 15."], point="We count the value of each note: 10, then 5 more is 15.", ell="Frame: “There is QR 15.”",
+       tier2="Use play notes.", watch="Writing 2 (the notes). Response: “What is each note worth?”", tools=[CO((10, 5))],
+       support=SUP(["Lay a QR 10 and a QR 5 play note.", "Count on: 10, 15."], ["Jump 10, then 5 on a number line: 15."], "“Count the value: QR 10 and QR 5 is QR 15.”",
+                   [{"k": "numberline", "from": 0, "to": 20, "step": 5, "labels": "all", "jumps": [[0, 10, "+10"], [10, 15, "+5"]]}])),
+    gd(intro="In this box we count in 2s.", steps=["Say 12, 14, 16.", "Then 18, 20."], point="Each step adds 2, so after 16 come 18 and 20.", ell="Frame: “16, 18, 20.”",
+       tier2="Point along a number track in 2s.", watch="Writing 17. Response: “We jump 2.”",
+       tools=[{"k": "numberline", "from": 10, "to": 20, "step": 2, "labels": "all", "jumps": [[16, 18, "+2"], [18, 20, "+2"]]}],
+       support=SUP(["Make towers of 2 cubes up to 20.", "Count: 12, 14, 16, 18, 20."], ["Shade every 2nd number on a 100 square from 12 to 20."], "“Each jump is 2 more.”",
+                   [{"k": "hundred", "multiples": 2, "window": [1, 20]}])),
+    gd(intro="In this box we find the greater number.", steps=["Look at the tens: 4 tens and 5 tens.", "5 tens is more.", "Circle 54."],
+       point="We compare the tens first because a ten is worth more than any ones: 54 has 5 tens, 45 has 4.", ell="Frame: “54 is greater than 45.”",
+       tier2="Build both with rods and cubes.", watch="Circling 45 (sees 5). Response: “Look at the tens first.”", tools=[{"k": "compare", "a": 45, "b": 54}],
+       support=SUP(["Build 45 (4 rods, 5 cubes) and 54 (5 rods, 4 cubes).", "Compare the rods first: 5 rods is more."], ["Mark 45 and 54 on a number line.", "54 is further along."],
+                   "“Tens first: 5 tens is more than 4 tens, so 54 is greater.”", [{"k": "bundles", "tens": 5, "ones": 4}, {"k": "numberline", "from": 40, "to": 60, "marks": [45, 54]}])),
+]
+
 finish(L)

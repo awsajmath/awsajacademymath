@@ -32,3 +32,25 @@
 - [tools] ido[1] tool was "objects: fish 4" for cats/dogs/birds; most tools were bare counters -> pictogram tool (cats, vals, key 1, icon) and tally tool with each problem's data, on every problem
 - [support] support cards on 21 problems + 4 warm4_guides; tools preloaded
 - answers and picture counts recomputed (animals 4/6/3, shapes 5/3, 4 + 3 + 5 = 12): all correct. No CCSS gaps listed. slashcheck 0. audit 0, check_layout 0 FAIL (5 pages + 2 Extra).
+
+## G1_Draw_pictograms_2_5_and_10
+- [repeat] warm4 box 3 "Half of 10" and box 4 "Count in 2s: 4, 6, ___" practise what the lesson builds on (half symbols, skip counting = check C and the method) -> time "1 hour after 2 o’clock" (3 o’clock) and place value "4 tens and 3 ones" (43); strands and warm tier2 updated
+- [repeat] exit[1] "1 circle = 2. How many circles show 6?" = I Do 2 apple row (6, key 2) -> 12 (6 circles); note, tools and guide exits updated
+- [wording-sped-ell] check A slide "10, 20, 30, ___" did not match the sheet "20, 30, ___" -> slide matches
+- [tools] tools were a 0 to 50 number track in 1s labelled "Count in 5s" -> number line in the key's steps with the jumps to that number, plus the pictogram tool (cats, values, key 2/5/10) for every table problem
+- [support] support cards on 22 problems + 4 warm4_guides; tools preloaded
+- answers recomputed (half symbols 3 = 1 and a half, 7 = 3 and a half, 25 = 2 and a half, 35 = 3 and a half): correct. No CCSS gaps listed. slashcheck 0. audit 0, check_layout 0 FAIL (5 pages + 1 Extra).
+
+## G1_Estimate_numbers_on_a_number_line
+- [repeat] warm4 box 3 "60 to 70 number line, read the arrow" (number lines = today's skill) -> time "half past 7 or half past 6" (clock); guide Warm-up rotate line updated
+- [omission] We Do 4 (Mo, true or false) is "slides only (Extra Practice PDF full)" -> not fixed: renderer moves it; 22 full-width number-line cells do not fit 5 + 2 pages
+- [tools] no problem had tools -> numberline on every problem with its own range, marks and "?" at the arrow (plus a zoomed 10s interval with the halfway mark)
+- [support] support cards on 21 problems + 4 warm4_guides; tools preloaded
+- answers checked (estimates accept a range): correct. No CCSS gaps listed. slashcheck 0. audit 0, check_layout 0 FAIL (5 pages + 2 Extra).
+
+## G1_Fact_families_addition_and_subtraction_bonds_within_20
+- [practice-level] warm4 box 4: "23 + 14 =" (2-digit addition, G1 level; also today's add/subtract domain) -> money "How much money? 10 dh, 10 dh, 5 dh" (25 dh); warm_domains and guide rotate line updated
+- [omission] We Do 3, We Do 4 and You Do 6 are "slides only (Extra Practice PDF full)" -> tried narrower bar models (wide off) -> not fixed: the renderer's cell heights for 2-line fact frames do not fit 5 + 2 pages; needs a layout look
+- [support] support cards on 22 problems + 4 warm4_guides; existing tools already pre-loaded with each problem's numbers (kept)
+- [ccss-test-type] "___ + 7 = 13 and 13 − 7 = ___" think-addition (OA Q6, listed for unbuilt Related facts): already practised by exit 2 "13 + ___ = 15, 15 − ___ = 13"; no change
+- answers recomputed: all correct. slashcheck 0. audit 0, check_layout 0 FAIL (5 pages + 2 Extra).
