@@ -314,3 +314,32 @@ L["warm4_guides"] = [
         support=_S(["Put 2 paper plates down.", "Give 1 counter to each plate, 3 times."], ["Draw 1 dot on each plate, 3 times.", "Count each plate: 3."],
                    "“One for each plate, 3 times: 3 and 3.”", [{"k": "equalgroups", "groups": 2, "each": 3, "total": 6, "item": "dates"}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Different positions: topview (planned: walk round the scene, front / back, and look down
+# from above: "in front of" from one side is "behind" from the other), position (built) and shapes3d for top views.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+T = lambda thing, other="log", side="front", **k: bt.TV([[1, 1, other], [1, 0, thing]], cols=3, rows=3, view="side", **{"from": side}, words=True, **k)
+TOP = lambda *items: bt.TV([[i, 0, t] for i, t in enumerate(items)], cols=len(items), rows=1, view="both")
+_sb(L, {
+    "warm": [[o("warm", 0), bt.FD(4, "dice"), bt.CM(4, "counter", "line")], [o("warm", 1), bt.ML(2, 3, "ball")],
+             [o("warm", 2), bt.ML(6, 3, "cube", mode="towers")], [o("warm", 3), bt.CT(6, rows=3)]],
+    "prereq": [[o("prereq", 0), T("ball", "box")], [o("prereq", 1), T("giraffe", "tree")]],
+    "ido": [[T("giraffe"), T("giraffe", side="back"), o("ido", 0)], [T("bird", "tree"), T("bird", "tree", side="back"), o("ido", 1)]],
+    "wedo": [[T("cow"), T("cow", side="back"), o("wedo", 0)], [T("cat", "box"), T("cat", "box", side="back"), o("wedo", 1)],
+             [TOP("cup", "box"), o("wedo", 2, 0, show=["faces2d"]), o("wedo", 2, 1)]],
+    "youdo": [[o("youdo", 0), T("teddy")], [T("ball", "box", side="back"), o("youdo", 1)], [TOP("box", "ball"), o("youdo", 2, 0, show=["faces2d"]), o("youdo", 2, 1)],
+              [T("duck", side="back"), T("duck"), o("youdo", 3)]],
+    "exit": [[T("camel"), T("camel", side="back"), o("exit", 0)]],
+})
+_sst(L, {
+    "warm": [(bt.CT(4), o("warm", 0)), (o("warm", 1), bt.ML(2, 3, "ball")), (bt.CU(6, 3), o("warm", 2)), (bt.CT(6, rows=3), o("warm", 3))],
+    "prereq": [(o("prereq", 0), T("ball", "box")), (o("prereq", 1), T("giraffe", "tree"))],
+    "ido": [(T("giraffe"), T("giraffe", side="back")), (T("bird", "tree"), T("bird", "tree", side="back"))],
+    "wedo": [(T("cow"), T("cow", side="back")), (T("cat", "box"), T("cat", "box", side="back")), (o("wedo", 2, 0, show=["faces2d"]), TOP("cup", "box"))],
+    "youdo": [(T("teddy"), o("youdo", 0)), (T("ball", "box", side="back"), o("youdo", 1)), (o("youdo", 2, 0, show=["faces2d"]), TOP("box", "ball")), (T("duck", side="back"), T("duck"))],
+    "exit": [(T("camel"), T("camel", side="back"))],
+})

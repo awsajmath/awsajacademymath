@@ -271,13 +271,13 @@ _sb(L, {
     "warm": [[o("warm", 0), bt.VE(["yellow"], ["yellow star", "blue star", "red star"])],
              [o("warm", 1), bt.OBS(("ball", 1, None, "small"), ("ball", 1))],
              [bt.ML(3, 1, "strawberry"), bt.CP(3, 1), o("warm", 2, 1)],
-             [o("warm", 3), bt.AP("AB", 2, 1), bt.PM("AB", "colors", 2, 1)]],
+             [o("warm", 3), bt.AP("AB", 2, 1), bt.PM("AB", "objects", 2, 1)]],
     "prereq": [[CM(3, "ball", "line"), bt.OB("ball", 3), bt.TF5(3)], [bt.ML(2, 2, "car", "finger"), FG(2), bt.OB("car", 2)]],
     "ido": [[CM(3, "pencil", "line"), bt.CT(3), bt.TF5(3)], [DC(2), FG(2), bt.FD(2, "random")]],
-    "wedo": [[DC(3), FG(3), bt.OB("apple", 3)], [DC(1), FG(1), bt.OB("strawberry", 1)],
+    "wedo": [[DC(3), FG(3), bt.OB("apple", 3)], [DC(1), FG(1), bt.OB("apple", 1, "red")],
              [NC(1, 3), bt.OBS(("ball", 3), ("teddy", 1), ("fish", 2)), CM(3, "ball", "line")]],
-    "youdo": [[DC(3), bt.OBS(("apple", 3), ("duck", 3)), bt.FD(3, "random")], [CM(3, "fish", "line"), NC(1, 3), bt.TF5(3)],
-              [FG(2), NC(1, 3), DC(2)], [NC(1, 3), bt.OBS(("banana", 1), ("cookie", 3), ("bird", 2)), CM(3, "cookie", "line")]],
+    "youdo": [[DC(3), bt.OBS(("apple", 3), ("fish", 3, "yellow")), bt.FD(3, "random")], [CM(3, "fish", "line"), NC(1, 3), bt.TF5(3)],
+              [FG(2), NC(1, 3), DC(2)], [NC(1, 3), bt.OBS(("leaf", 1, "yellow"), ("cube", 3, "brown"), ("fish", 2, "blue")), CM(3, "cookie", "line")]],
     "exit": [[DC(2), FG(2), bt.OB("star", 2)]],
 })
 _sst(L, {
@@ -285,7 +285,7 @@ _sst(L, {
              (bt.ML(3, 1, "counter"), bt.CP(3, 1)), (bt.PM("AB", "colors", 2, 1), o("warm", 3))],
     "prereq": [(bt.OB("ball", 3), CM(3, "ball", "line")), (bt.ML(2, 2, "car", "finger"), FG(2))],
     "ido": [(CM(3, "pencil", "line"), bt.TF5(3)), (bt.CT(2), DC(2))],
-    "wedo": [(bt.CT(3), DC(3)), (bt.OB("strawberry", 1), DC(1)), (bt.OBS(("ball", 3), ("teddy", 1), ("fish", 2)), NC(1, 3))],
-    "youdo": [(bt.CT(3), DC(3)), (CM(3, "fish", "line"), NC(1, 3)), (FG(2), NC(1, 3)), (bt.OBS(("banana", 1), ("cookie", 3), ("bird", 2)), NC(1, 3))],
+    "wedo": [(bt.CT(3), DC(3)), (bt.OB("apple", 1, "red"), DC(1)), (bt.OBS(("ball", 3), ("teddy", 1), ("fish", 2)), NC(1, 3))],
+    "youdo": [(bt.CT(3), DC(3)), (CM(3, "fish", "line"), NC(1, 3)), (FG(2), NC(1, 3)), (bt.OBS(("leaf", 1, "yellow"), ("cube", 3, "brown"), ("fish", 2, "blue")), NC(1, 3))],
     "exit": [(bt.CT(2), DC(2))],
 })

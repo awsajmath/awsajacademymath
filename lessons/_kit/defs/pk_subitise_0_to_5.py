@@ -261,3 +261,30 @@ L["warm4_guides"] = [
         support=_S(["Lay out real apples and pears: apple, pear, apple, pear.", "Say it. Add the next fruit."], ["Point and say each fruit.", "Circle the next one: apple."],
                    "“After pear comes apple.”", [{"k": "patternmaker", "pattern": "AB", "items": "objects", "repeats": 2, "blanks": 1}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Subitise 0 to 5: flashdots (planned: a quick look, then hide: "How many? How did you see
+# it?"), dot cards (built: the same amount in a new pattern, flash) and fingers to show it.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+FD, DC, FG = bt.FD, bt.DC, bt.FG
+Q = lambda n, style="dice", layout="dice": [FD(n, style), DC(n, layout), FG(n)]
+_sb(L, {
+    "warm": [[o("warm", 0), bt.NC(1, 5, hide=[5]), FG(5)], [bt.SQ(["sun", "moon"], mode="sort", groups=["day", "night"]), o("warm", 1)],
+             [bt.CM(4, "duck", "line"), bt.TF5(4), FG(4)], [o("warm", 3), bt.AP("AB", 2, 1), bt.PM("AB", "colors", 2, 1)]],
+    "prereq": [Q(2), [bt.NC(0, 5), o("prereq", 1), bt.NW(3)]],
+    "ido": [Q(3, "random", "line"), [bt.TF5(0), FG(0), DC(0)]],
+    "wedo": [Q(5, "random", "line"), [FD(4, "dice"), DC(4, "scatter"), DC(4, "dice")], [DC(3), DC(0), bt.ML(3, 3, "dot", "date")]],
+    "youdo": [Q(2, "random", "line"), Q(3, "dice"), [DC(4), DC(1), bt.NC(0, 5)], [DC(4, "scatter"), DC(4, "dice"), FG(4)]],
+    "exit": [[FD(5, "random"), DC(5), FG(0)]],
+})
+_sst(L, {
+    "warm": [(FG(5), o("warm", 0)), (o("warm", 1), bt.SQ(["sun", "moon"], mode="sort", groups=["day", "night"])), (bt.CM(4, "duck", "line"), bt.TF5(4)), (bt.PM("AB", "objects", 2, 1), o("warm", 3))],
+    "prereq": [(FG(2), DC(2)), (bt.NW(3), bt.NC(0, 5))],
+    "ido": [(FG(3), DC(3, "line")), (FG(0), bt.TF5(0))],
+    "wedo": [(FG(5), DC(5, "line")), (bt.CT(4), DC(4, "scatter")), (bt.CT(3), DC(3))],
+    "youdo": [(FG(2), DC(2, "line")), (FG(3), DC(3)), (bt.CT(4), DC(4)), (bt.CT(4), DC(4, "scatter"))],
+    "exit": [(FG(5), DC(5))],
+})

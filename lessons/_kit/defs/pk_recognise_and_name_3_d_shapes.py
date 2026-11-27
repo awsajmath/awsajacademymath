@@ -302,3 +302,33 @@ L["warm4_guides"] = [
           support=_S(["Put 3 counters on each wing.", "Match them in pairs: the same."], ["Point to each side.", "Count: 3 and 3. Same."],
                      "“Same on both sides is a double.”", [{"k": "dotcards", "n": 6, "layout": "domino", "parts": [3, 3]}, {"k": "dice", "n": 2, "values": [3, 3]}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. 3-D shapes: shapes3d (built: turn it, tap the flat faces and the curved surface), its flat
+# faces drawn as 2-D shapes, and nets (planned: unfold the box to see every face).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+S3 = bt.S3
+F = lambda *s: S3(*s, show=["faces2d"])
+RS = lambda roll, stack: bt.VE(["rolls"], roll + stack)
+_sb(L, {
+    "warm": [[o("warm", 0), bt.NC(7, 10, hide=[10])], [o("warm", 1), bt.JG(1, 0.5, 0)],
+             [o("warm", 2), bt.AP("AB", 2, 1), bt.PM("AB", "colors", 2, 1)], [o("warm", 3), bt.CU(3, 3), bt.DI(3, 3)]],
+    "prereq": [[o("prereq", 0), RS(["ball"], ["box"])], [o("prereq", 1, show=["sides", "vertices"]), S3("cylinder", show=["faces2d"])]],
+    "ido": [[S3("cube", show=["faces"]), F("cube"), bt.NETS("cube")], [o("ido", 0), F("cuboid", "cube"), bt.NETS("cuboid")]],
+    "wedo": [[S3("sphere", "cube"), RS(["sphere"], ["cube"])], [S3("cylinder", show=["faces"]), F("cylinder")],
+             [S3("cone", show=["faces"]), F("cone")], [o("wedo", 3), F("square pyramid", "cone"), bt.NETS("square pyramid")]],
+    "youdo": [[o("youdo", 0), F("cube", "cylinder", "cone")], [o("youdo", 1), F("cylinder", "square pyramid", "cube")],
+              [o("youdo", 2), RS(["sphere", "cylinder"], ["cube", "cuboid"])], [o("youdo", 3), bt.VE(["rolls", "stacks"], ["can", "ball", "box"])]],
+    "exit": [[o("exit", 0), RS(["sphere", "cylinder", "cone"], ["cube"])]],
+})
+_sst(L, {
+    "warm": [(o("warm", 0), bt.NC(7, 10, hide=[10])), (o("warm", 1), o("warm", 1)), (bt.PM("AB", "objects", 2, 1), o("warm", 2)), (bt.CU(3, 3), o("warm", 3))],
+    "prereq": [(o("prereq", 0), RS(["ball"], ["box"])), (S3("cylinder", show=["faces2d"]), o("prereq", 1))],
+    "ido": [(S3("cube", show=["faces"]), F("cube")), (o("ido", 0), F("cuboid"))],
+    "wedo": [(S3("sphere"), RS(["sphere"], ["cube"])), (S3("cylinder", show=["faces"]), F("cylinder")), (S3("cone", show=["faces"]), F("cone")), (o("wedo", 3), F("square pyramid"))],
+    "youdo": [(o("youdo", 0), F("cube", "cylinder", "cone")), (o("youdo", 1), F("cylinder", "square pyramid", "cube")), (o("youdo", 2), RS(["sphere", "cylinder"], ["cube", "cuboid"])), (o("youdo", 3), F("cylinder", "sphere", "cuboid"))],
+    "exit": [(o("exit", 0), RS(["sphere", "cylinder", "cone"], ["cube"]))],
+})

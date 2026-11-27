@@ -301,3 +301,33 @@ L["warm4_guides"] = [
         support=_S(["Hold a real tin, a cube and a ball.", "Find the one with 2 flat round ends."], ["Point to the flat ends in the picture.", "Circle the cylinder."],
                    "“2 round flat faces and a curved side: a cylinder.”", [{"k": "shapes3d", "shapes": ["cube", "cylinder", "sphere"], "show": ["faces2d"]}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Use 3-D shapes: shapes3d (built: flat faces and curved surfaces), venn (planned: rolls /
+# stacks, flat faces / curved surface) and cube towers for stacking.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+S3, V = bt.S3, bt.VE
+F = lambda *s: S3(*s, show=["faces2d"])
+RS = lambda items: V(["rolls", "stacks"], items)
+_sb(L, {
+    "warm": [[bt.FG(3), bt.CM(3, "counter", "line"), bt.DC(3)], [bt.SQ(["sun", "moon"], mode="sort", groups=["day", "night"]), o("warm", 1)],
+             [bt.ML(6, 9, "fish"), o("warm", 2), bt.TF(6, 9)], [o("warm", 3, show=["faces2d"]), V(["rolls"], ["cube", "cylinder", "sphere"])]],
+    "prereq": [[F("cube", "cone", "sphere"), V(["has a point"], ["cube", "cone", "sphere"])], [F("cylinder", "cuboid"), bt.NETS("cuboid")]],
+    "ido": [[o("ido", 0), V(["curved surface"], ["sphere", "cone", "cylinder"])], [F("cube", "cuboid", "square pyramid"), V(["flat faces"], ["cube", "cuboid", "square pyramid"])]],
+    "wedo": [[o("wedo", 0), RS(["sphere", "cube"])], [o("wedo", 1), bt.CU(2, 2), RS(["cuboid", "cube", "sphere"])],
+             [F("cuboid", "cylinder", "square pyramid", "sphere"), RS(["cuboid", "cylinder", "square pyramid", "sphere"])], [F("cone", "sphere"), V(["flat face"], ["cone", "sphere"])]],
+    "youdo": [[o("youdo", 0), RS(["square pyramid", "cylinder"])], [o("youdo", 1), RS(["cube", "square pyramid", "sphere"])], [RS(["sphere", "cube", "cuboid"]), o("youdo", 2)],
+              [o("youdo", 3), bt.CU(1, 1, 1), RS(["cube", "cuboid", "cone"])]],
+    "exit": [[F("sphere", "cube", "cone", "cuboid"), RS(["sphere", "cube", "cone", "cuboid"])]],
+})
+_sst(L, {
+    "warm": [(bt.FG(3), bt.DC(3)), (o("warm", 1), bt.SQ(["sun", "moon"], mode="sort", groups=["day", "night"])), (bt.ML(6, 9, "fish"), o("warm", 2)), (o("warm", 3), o("warm", 3, show=["faces2d"]))],
+    "prereq": [(o("prereq", 0), F("cube", "cone", "sphere")), (o("prereq", 1), F("cylinder", "cuboid"))],
+    "ido": [(o("ido", 0), V(["curved surface"], ["sphere", "cone", "cylinder"])), (o("ido", 1), F("cube", "cuboid", "square pyramid"))],
+    "wedo": [(o("wedo", 0), RS(["sphere", "cube"])), (bt.CU(2, 2), o("wedo", 1)), (o("wedo", 2), F("cuboid", "cylinder", "square pyramid", "sphere")), (o("wedo", 3), F("cone", "sphere"))],
+    "youdo": [(o("youdo", 0), RS(["square pyramid", "cylinder"])), (o("youdo", 1), RS(["cube", "square pyramid", "sphere"])), (o("youdo", 2), RS(["sphere", "cube", "cuboid"])), (bt.CU(1, 1, 1), o("youdo", 3))],
+    "exit": [(o("exit", 0), RS(["sphere", "cube", "cone", "cuboid"]))],
+})

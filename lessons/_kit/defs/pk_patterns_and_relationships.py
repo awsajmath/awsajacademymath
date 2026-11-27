@@ -311,3 +311,36 @@ L["warm4_guides"] = [
           support=_S(["Put a counter on each duck.", "Move the counters to a ten frame.", "Count: 9. 1 box is empty."], ["Point to each duck.", "Tick each one as you count."],
                      "“9 ducks: the ten frame has 1 empty box.”", [{"k": "tenframe", "count": 9}, {"k": "numcards", "from": 8, "to": 10}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Rods: numrods (planned: the lesson's colored rods, small rods end to end under a long rod,
+# doubles, the staircase), unitmeasure (built: line the ends up, measure in cubes) and cube trains of the same lengths.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+RD, CU = bt.RD, bt.CU
+U = lambda *items, **k: bt.UM(list(items), mode="length", unit="cubes", **k)
+MT = lambda long, small, name, color: [RD([long], [[small] * (long // small)], units=True), U((name, long, color), (f"{long // small} small rods", long, "yellow"), units=True), CU(*([small] * (long // small)))]
+_sb(L, {
+    "warm": [[o("warm", 0), bt.FD(6, "dice"), bt.CM(6, "counter", "line")], [o("warm", 1), bt.BAL(["leaf"], ["leaf"])],
+             [bt.TV([[1, 1, "house"], [2, 1, "tree"], [0, 0, "tree"]], cols=3, rows=2, view="side", words=True), o("warm", 2)],
+             [bt.CM(9, "duck", "scatter"), o("warm", 3, 1), o("warm", 3, 0)]],
+    "prereq": [[RD([5, 3]), U(("yellow rod", 5, "yellow"), ("other rod", 3, "green")), bt.ML(5, 3, "rod", mode="lengths")],
+               [RD([4, 3, 4]), U(("top rod", 4, "purple"), ("middle rod", 3, "green"), ("bottom rod", 4, "purple"))]],
+    "ido": [MT(4, 1, "purple rod", "purple"), [RD([4], [[2, 2]]), U(("purple rod", 4, "purple"), ("2 red rods", 4, "red"), units=True), CU(2, 2)]],
+    "wedo": [MT(6, 1, "dark green rod", "green"), [RD([5, 4], aligned=False), U(("yellow rod", 5, "yellow"), ("purple rod", 4, "purple"), aligned=False), bt.ML(5, 4, "rod", mode="lengths", spread="tricky")],
+             MT(6, 2, "dark green rod", "green"), [RD(stairs=True, rods=[1, 2, 3, 4, 5], hide=[3]), CU(1, 2, 3, 4, 5), bt.NT(1, 5, hide=[3])]],
+    "youdo": [[RD([3], [[1, 1, 1]], units=True), CU(3), bt.NT(1, 4)], MT(4, 1, "long rod", "purple"),
+              [RD([2, 4], [[2, 2]]), U(("red rod", 2, "red"), ("purple rod", 4, "purple"), units=True), CU(2, 4)], MT(6, 2, "long rod", "green")],
+    "exit": [[RD([8], [[2, 2, 2, 2]], units=True), CU(2, 2, 2, 2), bt.NT(1, 8)]],
+})
+_sst(L, {
+    "warm": [(bt.CT(6), o("warm", 0)), (o("warm", 1), o("warm", 1)), (o("warm", 2), bt.TV([[1, 1, "house"], [2, 1, "tree"], [0, 0, "tree"]], cols=3, rows=2, view="above")), (o("warm", 3, 1), o("warm", 3, 0))],
+    "prereq": [(RD([5, 3]), U(("yellow rod", 5, "yellow"), ("other rod", 3, "green"))), (RD([4, 3, 4]), U(("top rod", 4, "purple"), ("bottom rod", 4, "purple")))],
+    "ido": [(RD([4], [[1, 1, 1, 1]], units=True), CU(1, 1, 1, 1)), (RD([4], [[2, 2]]), CU(2, 2))],
+    "wedo": [(RD([6], [[1] * 6], units=True), CU(6)), (RD([5, 4], aligned=False), U(("yellow rod", 5, "yellow"), ("purple rod", 4, "purple"))),
+             (RD([6], [[2, 2, 2]]), CU(2, 2, 2)), (RD(stairs=True, rods=[1, 2, 3, 4, 5], hide=[3]), CU(1, 2, 3, 4, 5))],
+    "youdo": [(RD([3], [[1, 1, 1]], units=True), CU(3)), (RD([4], [[1, 1, 1, 1]]), CU(1, 1, 1, 1)), (RD([2, 4], [[2, 2]]), CU(2, 4)), (RD([6], [[2, 2, 2]]), CU(2, 2, 2))],
+    "exit": [(RD([8], [[2, 2, 2, 2]], units=True), CU(2, 2, 2, 2))],
+})

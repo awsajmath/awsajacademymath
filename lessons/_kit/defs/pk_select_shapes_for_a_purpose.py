@@ -295,3 +295,34 @@ L["warm4_guides"] = [
         support=_S(["Make the pattern with red and blue cubes.", "Say the colors. Add the next cube."], ["Point and say each color.", "Circle the next one."],
                    "“Red, blue, red, blue, red ... blue comes next.”", [{"k": "patternmaker", "pattern": "AB", "items": "colors", "repeats": 2, "blanks": 2}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Choose a shape: shapes2d (built: this set of shapes, sides and corners), venn (planned:
+# sort by color, size or shape to find the one that does not belong) and pattern blocks / tangram to build the picture.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+V, PB = bt.VE, bt.PB
+_sb(L, {
+    "warm": [[o("warm", 0, 0), o("warm", 0, 1), bt.CM(4, "counter", "line")], [bt.SM("bus", "car", 3, 2, "join"), o("warm", 1, 1), o("warm", 1, 0)],
+             [o("warm", 2), bt.ML(4, 7, "ribbon", mode="lengths")], [o("warm", 3), bt.AP("AB", 2, 2)]],
+    "prereq": [[o("prereq", 0, show=["sides", "vertices"]), PB(["triangle", "square"])], [o("prereq", 1), bt.OBS(("ball", 1, None, "small"), ("ball", 1), ("ball", 1, None, "small"))]],
+    "ido": [[o("ido", 0), V(["small", "orange", "turned"], ["big square", "small square", "orange square", "turned square"])],
+            [o("ido", 1), V(["blue", "big", "has corners"], ["red circle", "blue circle", "big circle", "triangle"])]],
+    "wedo": [[o("wedo", 0), V(["red", "turned", "long sides"], ["square", "red square", "turned square", "rectangle"])],
+             [o("wedo", 1, show=["vertices"]), bt.S3("cylinder", "cube"), bt.VE(["rolls"], ["square", "circle", "triangle"])],
+             [o("wedo", 2), PB(["square", "triangle"])], [o("wedo", 3), PB(["trapezoid", "triangle"]), bt.TG()]],
+    "youdo": [[o("youdo", 0), V(["blue"], ["red circle", "red circle", "blue circle", "red circle"])],
+              [o("youdo", 1), V(["small"], ["big triangle", "big triangle", "small triangle", "big triangle"])],
+              [o("youdo", 2), bt.GB([[[0, 0], [2, 0], [2, 4], [0, 4]]])], [o("youdo", 3, show=["sides", "vertices"]), PB(["triangle"]), bt.GB([[[0, 0], [4, 0], [2, 3]]])]],
+    "exit": [[o("exit", 0, show=["sides"]), PB(["square"])]],
+})
+_sst(L, {
+    "warm": [(bt.CT(4), o("warm", 0, 1)), (o("warm", 1, 0), o("warm", 1, 1)), (o("warm", 2), o("warm", 2)), (bt.PM("AB", "colors", 2, 2), o("warm", 3))],
+    "prereq": [(PB(["triangle", "square"]), o("prereq", 0)), (o("prereq", 1), o("prereq", 1))],
+    "ido": [(PB(["square", "square"]), o("ido", 0)), (o("ido", 1), V(["blue", "big", "has corners"], ["red circle", "blue circle", "big circle", "triangle"]))],
+    "wedo": [(PB(["square", "square"]), o("wedo", 0)), (bt.S3("cylinder", "cube"), o("wedo", 1)), (PB(["square", "triangle"]), o("wedo", 2)), (PB(["trapezoid", "triangle"]), o("wedo", 3))],
+    "youdo": [(o("youdo", 0), V(["blue"], ["red circle", "red circle", "blue circle", "red circle"])), (PB(["triangle", "triangle"]), o("youdo", 1)), (bt.GB([[[0, 0], [2, 0], [2, 4], [0, 4]]]), o("youdo", 2)), (PB(["triangle"]), o("youdo", 3))],
+    "exit": [(PB(["square"]), o("exit", 0, show=["sides"]))],
+})

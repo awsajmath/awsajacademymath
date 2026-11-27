@@ -322,3 +322,34 @@ L["warm4_guides"] = [
           support=_S(["Lay apple, banana, apple, banana, apple cards.", "Say each one. Put the next card."], ["Point to each fruit and say it.", "Clap on apple, tap on banana."],
                      "“Apple, banana repeats. Next is banana.”", [{"k": "patternmaker", "pattern": "AB", "items": "objects", "repeats": 2, "blanks": 2}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Copy a scene: topview (planned: the model scene beside an empty mat to rebuild piece by
+# piece, position words read out), position (built) for the one place word, and cubes / pattern blocks for towers.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+SCN = [[0, 1, "girl"], [1, 1, "house"], [2, 1, "tree"], [2, 2, "cat"], [1, 0, "car"]]
+PARK = [[1, 1, "bench"], [1, 1, "teddy"], [1, 0, "ball"]]
+S = lambda items=SCN, **k: bt.TV(items, cols=3, rows=3, view="side", copy=True, words=True, **k)
+TWR = lambda *cols: bt.OBS(*[("cube", 1, c) for c in cols])
+_sb(L, {
+    "warm": [[o("warm", 0), bt.FD(5, "dice"), bt.CM(5, "counter", "line")], [o("warm", 1), bt.ML(2, 5, "cube", mode="towers")],
+             [o("warm", 2), bt.ML(2, 2, "apple")], [o("warm", 3), bt.AP("AB", 2, 2), bt.PM("AB", "colors", 2, 2)]],
+    "prereq": [[o("prereq", 0), bt.TV([[1, 1, "tree"], [1, 2, "cat"]], cols=3, rows=3, view="side", words=True)], [o("prereq", 1), bt.CU(3, 3, 3)]],
+    "ido": [[S(), o("ido", 0), o("ido", 0, 1)], [S(), o("ido", 1, 1), o("ido", 0)]],
+    "wedo": [[S(), o("wedo", 0)], [S(PARK), o("wedo", 1)], [TWR("red", "blue", "yellow"), bt.CU(3), S([[1, 0, "red cube"], [1, 0, "blue cube"], [1, 0, "yellow cube"]])],
+             [bt.PB(["square", "square", "triangle"]), o("wedo", 3, 0), S([[0, 0, "red block"], [1, 0, "blue block"], [0, 1, "roof"]])]],
+    "youdo": [[S([[1, 1, "house"], [1, 0, "ball"]]), o("youdo", 0)], [TWR("green", "red", "blue"), bt.CU(3)], [o("youdo", 2), S([[1, 1, "table"], [1, 0, "ball"]])],
+              [S([[1, 1, "bench"], [1, 1, "cat"]]), o("youdo", 3)]],
+    "exit": [[S(), o("exit", 0, 0), o("exit", 0, 1)]],
+})
+_sst(L, {
+    "warm": [(bt.CT(5), o("warm", 0)), (bt.CU(2, 5), o("warm", 1)), (bt.ML(2, 2, "apple"), o("warm", 2)), (bt.PM("AB", "colors", 2, 2), o("warm", 3))],
+    "prereq": [(o("prereq", 0), o("prereq", 0)), (bt.CU(3, 3, 3), o("prereq", 1))],
+    "ido": [(o("ido", 1), S()), (S(), o("ido", 1))],
+    "wedo": [(S(), o("wedo", 0)), (S(PARK), o("wedo", 1)), (TWR("red", "blue", "yellow"), bt.CU(3)), (bt.PB(["square", "square", "triangle"]), o("wedo", 3, 0))],
+    "youdo": [(S([[1, 1, "house"], [1, 0, "ball"]]), o("youdo", 0)), (TWR("green", "red", "blue"), bt.CU(3)), (o("youdo", 2), S([[1, 1, "table"], [1, 0, "ball"]])), (S([[1, 1, "bench"], [1, 1, "cat"]]), o("youdo", 3))],
+    "exit": [(o("exit", 0, 1), S())],
+})
