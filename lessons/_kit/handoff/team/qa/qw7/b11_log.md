@@ -65,3 +65,10 @@
 - answers rechecked (square, rectangle; square, rectangle; rectangle, square, 4, 1 rectangle + 2 squares; square, rectangle, rectangle, 2 lines; exit tall rectangle): no errors; pictures match (2 tall rectangles -> square, horizontal fold -> wide rectangle, vertical fold -> tall rectangle)
 - practice level checked: warm-up dots 5, 4 ducks, under, heavier (PK): no change
 - audit 0 missing, check_layout 0 FAIL
+
+## PK_Compare_amounts
+- [tools] check B (put the socks into 2 groups) had no tools -> picture counters 2 red socks + 2 yellow socks; support cards add the compare mat (a, b) with each problem's two amounts (problem tools were counters with one number only)
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (picture counters with both sets in their kinds and colors: socks 6/2, balls 4 + cubes 6, cups 4 + spoons 3, apples 3/6, fish 1/4...; compare 6/2, 4/6, 3/5, 4/4, 5/2, 4/3, 3/6, 1/4, 4/2, 3/?, 5/2; warm: picture counters blue/yellow/red ball, dice 2, teddies + fish, leaves)
+- answers rechecked (3, 2 groups; red, beanbags; strawberries, same, blue, add 1 spoon; 6 apples, 1 fish, mugs, 3 balls; exit 5 more / 2 fewer): no errors
+- practice level checked: warm-up red ball, 2 dots, odd one out, leaves (PK): no change
+- audit 0 missing, check_layout 0 FAIL

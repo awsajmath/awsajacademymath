@@ -125,7 +125,7 @@ attach(L,
             watch="Missing one in the second row. Response: “Touch each one. Go row by row, then the last number is how many.”",
             stuck="Gate: if counting 6 to 8 is not secure, revisit Steps 1 and 2 first."),
         _gd(intro="In this problem we see small groups without counting.", steps=["Look at each dice.", "Say how many: 3, 2."],
-            tools=[{"k": "counters", "n": 5, "color": "red"}],
+            tools=[{"k": "dice", "n": 2, "values": [3, 2]}, {"k": "dotcards", "n": 5, "layout": "dice", "parts": [3, 2], "flash": 2}],
             point="We see 3 and 2 at a glance: 3 makes a line or a triangle; 2 is a pair.", say="“How many dots? Do not count. How did you see it?”", ell="Frame: “I see 3. I see 2.”",
             tier2="Flash real dice for 1, 2 and 3.",
             watch="Counting each dot. Response: “Look. What shape do they make? A pair is 2.”"),
@@ -176,7 +176,7 @@ attach(L,
             tell="“Draw 3 spots.”",
             watch="Drawing 6 spots. Response: “The whole is 6. There are 3 already. They count.”"),
         _gd(intro="In this problem we find the missing part of 7.", steps=["Count the spots: 5.", "Count on to 7: 6, 7.", "Draw 2 spots."],
-            tools=[{"k": "partwhole", "whole": 7, "parts": [5, "?"]}],
+            tools=[{"k": "partwhole", "whole": 7, "parts": [5, "?"], "answer": 2}],
             point="★★ The whole is 7. 5 is a part; count on from 5 to 7: the other part is 2.", ell="Frame: “If 5 is a part, the other part is 2.”", tier2="Use 7 counters: put 5 on, how many are left?",
             tell="“The whole is 7. Count on.”",
             watch="Drawing 7 spots. Response: “There are 5 already. We need 7 altogether. Count on: 6, 7.”"),
@@ -188,9 +188,79 @@ attach(L,
     ],
     exit=[
         _gd(intro="In this problem we find the other part of 6.", steps=["Count the spots: 4.", "Count on to 6: 5, 6.", "Say: “The other part is 2.”", "Split 6 counters 2 ways."],
-            tools=[{"k": "partwhole", "whole": 6, "parts": [4, "?"]}],
+            tools=[{"k": "partwhole", "whole": 6, "parts": [4, "?"], "answer": 2}],
             point="Find the missing part of a whole by counting on; split 6 in 2 ways.", reveals="Says 2 and uses the stem; finds 2 splits of 6. Note who recounts from 1.",
             ell="Frame: “___ is a part and ___ is a part. The whole is ___.”", tier2="Allow 6 real counters.",
             watch="Saying 6 for the other part. Note it; do not correct during the exit ticket."),
     ],
 )
+
+
+# ---- qw7 b13 (26 Nov additions): Visual / concrete support card on every problem (tools pre-loaded); warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+def _bugS(w, a, b, miss=False, move=False):
+    """a ladybug of w spots: a on one wing, b on the other (miss: b is the part to find; move: 1 spot moved across)."""
+    pw = {"k": "partwhole", "whole": w, "parts": [a, "?" if miss else b]}
+    if miss: pw["answer"] = b
+    c = [f"Count out {w} counters: the whole.", f"Put {a} on one wing of a paper ladybug."]
+    c.append(f"Count on from {a} to {w} as you put the rest on the other wing: {b}." if miss else f"Put {b} on the other wing.")
+    c.append(f"Slide 1 spot across. Count all: still {w}." if move else f"Count each wing: {a} and {b}. Count all: {w}.")
+    return _S(c, [f"Draw a ladybug with a line down the middle.", f"Draw {a} spots on one wing and {b} on the other.", f"Count all the spots: {w}."],
+              f"“{a} is a part and {b} is a part. The whole is {w}.” Moving spots does not change the whole.",
+              [pw, {"k": "dotcards", "n": w, "layout": "frame", "parts": [a, b]}])
+
+
+_add26(L, {
+    "prereq": [
+        _S(["Count out 8 counters in a line.", "Move each one as you count: 1 to 8."], ["Put the counters in a ten frame: 5 on top, 3 below.", "5 and 3 more: 6, 7, 8."],
+           "“One touch, one number. The last number tells how many: 8.”", [{"k": "counters", "n": 8, "color": "red", "rows": 4}, {"k": "tenframe", "count": 8}]),
+        _S(["Make 3 dots and 2 dots with counters, like the dice.", "Cover them. Lift your hand for a second. Say each group."], ["Look at each dice: a line of 3, a pair of 2.", "Say: “3 and 2.”"],
+           "“3 is a line. 2 is a pair. We see them without counting.”", [{"k": "dice", "n": 2, "values": [3, 2]}, {"k": "dotcards", "n": 5, "layout": "dice", "parts": [3, 2], "flash": 2}]),
+    ],
+    "ido": [_bugS(6, 3, 3), _bugS(6, 4, 2, move=True)],
+    "wedo": [_bugS(8, 4, 4), _bugS(8, 5, 3, move=True), _bugS(7, 5, 2), _bugS(7, 4, 3, move=True)],
+    "youdo": [_bugS(6, 4, 2), _bugS(6, 3, 3, miss=True), _bugS(7, 5, 2, miss=True),
+              _S(["Count out 8 counters.", "Put them on 2 wings: for example 4 and 4.", "Move 1 or 2 spots across: a new way, for example 5 and 3 or 6 and 2."],
+                 ["Draw 2 ladybugs.", "Draw 8 spots on each, split a different way.", "Count each ladybug: 8."],
+                 "“The whole is 8 both times. The parts are different.”",
+                 [{"k": "partwhole", "whole": 8, "parts": [4, 4]}, {"k": "partwhole", "whole": 8, "parts": [5, 3]}, {"k": "dotcards", "n": 8, "layout": "frame", "parts": [6, 2]}])],
+    "exit": [_bugS(6, 4, 2, miss=True)],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the stars.", steps=["Touch each star.", "Say one number for each star.", "The last number is 6."],
+          point="One touch, one number. The last number tells how many.", ell="Frame: “There are 6 stars.”", tier2="Put a counter on each star.",
+          watch="Counting a star twice. Response: “Put a counter on each star so we count it once.”", tools=[{"k": "objects", "kind": "star", "n": 6}],
+          support=_S(["Put a counter on each star.", "Move each counter into a line and count: 1 to 6."], ["Count the top row: 3. Count on along the bottom row: 4, 5, 6."],
+                     "“The last number tells how many: 6.”", [{"k": "objects", "kind": "star", "n": 6}, {"k": "tenframe", "count": 6}])),
+    _gd26(intro="In this box we find 1 more than 6.", steps=["Count the ten frame: 6.", "Add 1 more.", "Say: 7. Circle 7."],
+          point="1 more is the next number. After 6 comes 7.", ell="Frame: “1 more than 6 is 7.”", tier2="Put 6 counters, then 1 more; count on.",
+          watch="Circling 6. Response: “6 is before. 1 more: count on, 7.”", tools=[{"k": "tenframe", "count": 7}, {"k": "numbertrack", "from": 1, "to": 10, "marker": 6, "hide": [7]}],
+          support=_S(["Put 6 counters in a ten frame.", "Add 1 more counter.", "Count on from 6: 7."], ["Point to 6 on a number track.", "Step 1 box on: 7."],
+                     "“1 more than 6 is 7. It is the next number.”", [{"k": "tenframe", "count": 7}, {"k": "numbertrack", "from": 1, "to": 10, "marker": 6, "hide": [7]}])),
+    _gd26(intro="In this box we find the one that holds the most.", steps=["Look at the egg cup, the glass and the bucket.", "Find the biggest inside.", "Circle the bucket."],
+          point="The biggest container holds the most water.", ell="Frame: “The bucket holds the most.”", tier2="Pour water from a real cup into a bucket.",
+          watch="Circling the tall glass. Response: “Which one is biggest inside? Which can hold the most water?”", tools=[{"k": "jug", "scale": False, "jugs": [0.2, 0.5, 1]}],
+          support=_S(["Fill an egg cup with water. Pour it into a bucket.", "The bucket is not full: it holds more."], ["Point to each container.", "The bucket is the biggest: it holds the most."],
+                     "“The bucket holds the most.”", [{"k": "jug", "scale": False, "jugs": [0.2, 0.5, 1]}])),
+    _gd26(intro="In this box we find the ball on the box.", steps=["Look at both pictures.", "Find the ball on top of the box.", "Circle it."],
+          point="On means on top of. In means inside.", ell="Frame: “The ball is on the box.”", tier2="Put a real ball on a box, then in it.",
+          watch="Circling the ball in the box. Response: “Is the ball on top or inside?”", tools=[{"k": "position", "obj": "ball"}],
+          support=_S(["Put a ball on a box. Say “on”.", "Put the ball in the box. Say “in”."], ["Point to the top of the box in each picture.", "Circle the ball on top."],
+                     "“On is on top. In is inside.”", [{"k": "position", "obj": "ball"}])),
+]

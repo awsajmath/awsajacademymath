@@ -63,3 +63,22 @@
 - [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (function machines, objects cubes/ones, part-whole bars, ruler, number line 8 to 15, bundles 13, equal groups 3 × 4; warm-up multchart 6 × 12, number line 4,600 to 4,700, share bar 20 ÷ 4, angle 180° split 110°)
 - answers recomputed (17; 13; 4; h + 3; 2x + 3; f + 2; 3x + 3; 2x and x + 2; 5y + 4; 3x + 5; x + 3; s + 5; n + 4, 2n, 3n; 6b + 1; No; 3x + 2; 2a + 2b; y + 5, 2y; 5a + 2): correct
 - audit 0 missing, check_layout 0 FAIL
+
+## G5_Form_ordered_pairs
+- mode r7-additions-only; check_layout before edit: 1 FAIL (p1 Warm-up 3 calc cell 40% not grid paper; round 7 owns layout, no layout changes made)
+- [practice-level] warm4 box 2: coordinates of A (5.G.A.1, G5, and what today's lesson builds on) -> round 3,452 to the nearest 100 = 3,500 (G4 place value); guide warm-up line and warm ell updated
+- [wording-sped-ell] wedo 2 / youdo "Is Tiny correct?" (x2) -> "Circle Yes or No."; youdo "What are the two rules?" -> "Write the two rules."; youdo (7, 21) "... Explain." -> "Circle Yes or No." (the sentence frames below are the explanation)
+- [tools] 15 problems had no Tools row -> coordinate grids with the problem's points to plot, 2-row data tables (x row given, y row tap-to-show), number lines in the rule's steps, rule table × 3, coins QR 20 (Ana)
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (coordgrid points, datatable pairs, gridmap route 2 right 6 up, number lines, ruletable × 3, coins; warm-up multchart 7 × 8, number line 3,400 to 3,500, share bar 24 ÷ 4, convert l-ml + bar 1,000 + 1,000 + 400)
+- answers recomputed ((2, 6); 9; 8; (0, 0) (1, 2) (2, 4) (3, 6) (4, 8); line, y = 2x; (0, 0) (2, 1) (4, 2) (6, 3) (8, 4); No (1, 2); (3, 6) ... (12, 24); (1, 3) (2, 6) (3, 9); line; x 2, y 4, 8; No (6, 12); (2, 3) ... add 2 add 3; (1, 5) ... 5 times; Yes 3 × 7 = 21; (10, 20); (2, 6) (4, 12) (6, 18); 3 times): correct
+- audit 0 missing, check_layout 1 FAIL (same item as before the edit, round 7: Warm-up 3 calc cell, now 37%)
+
+## G5_Fraction_line_plots
+- mode additions-only; check_layout before edit: 0 FAIL
+- [practice-level] warm4 box 3: 3 ÷ 1/4 (divide by a unit fraction, 5.NF.B.7, G5; slash fraction) -> ⅔ of 12 = 8 (G4, stacked)
+- [repeat] warm4 box 4: 1,248 ÷ 4 (a second Multiply/Divide strand beside 7 × 8) -> round 6,750 to the nearest thousand = 7,000 (G4 place value); guide Rotate line and warm tier2 updated
+- [fraction-slash] check C answer "4 (4/8)" and Check guide "½ = 4/8" -> "4 eighths"; teacher steps/watch "3/2", "3/12", "4/4", "4/2", "4/8" (I Do 3, check B, We Do 1 and 4, You Do 5) -> words (3 halves, 3 twelfths, 4 quarters, 4 halves, 4 eighths)
+- [tools] every problem's tools now start with the Line plot tool loaded with that problem's from/to/den and data (empty for the make-a-plot problems), kept the number lines / fraction bars
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (lineplot data, numberline den/marks, fractionbar, equal groups 4 ÷ 8; warm-up multchart 7 × 8, volume 4 × 2 × 2 layers, share bar 12 ÷ 3, number line 6,000 to 7,000)
+- answers recomputed (¾; ¾; 4; 3; ¼ 1 ½ 2 ¾ 3 1 1; 1½; 3; ½ 1 1 2 1½ 3 2 1; 1; 1; 3; 7; ½ 2 1 1 1½ 3; 1; 2; 2; 3; ½ (total 4); 3; 1½): correct
+- audit 0 missing, check_layout 0 FAIL
