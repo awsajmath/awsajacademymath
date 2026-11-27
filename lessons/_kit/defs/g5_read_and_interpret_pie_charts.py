@@ -32,7 +32,7 @@ TV5 = pie([3, 1, 1], ["1 TV", "2 TVs", "0 TVs"], div=5, r=130)
 
 WARM4 = [
     calc("72 ÷ 8 =", "9", "Division", "fluency"),
-    Wm(wq("Find 1/10 of 250.", None, "{B}"), "25", "1/10 of 250 = ___", "Fractions", "last week"),
+    Wm(wq("Find 1/10 of 250.", None, "{B}"), "25", "1 tenth of 250 = ___", "Fractions", "last week"),
     Wm(wq("Find the missing angle.", None, "130° + {B}° = 180°"), "50", "130° + ___° = 180°", "Angles", "last month"),
     Wm(wq("A square has sides of 6 cm. Find the perimeter.", None, "{B} cm"), "24", "A square has sides of 6 cm. Find the perimeter.", "Perimeter", "last term"),
 ]
@@ -100,8 +100,8 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="100 children said how many TVs they have. How many children have 1 TV?", svg=TV5, work=fr("3/5 of 100 = {B}"), a="60"),
-        dict(wide=True, prompt="School A has 64 children. School B has 96 children. 3/8 of each school chose football. Circle the school where more children chose football.",
-             svg=raw_row([SCH("School A", False), SCH("School B")], letters=False), work=fr("School A: {B}&nbsp;&nbsp; School B: {B}") + fr(pick("School A", "School B")), a="24; 36; School B"),
+        dict(wide=True, prompt="School A has 80 children. School B has 56 children. 3/8 of each school chose football. Circle the school where more children chose football.",
+             svg=raw_row([SCH("School A", False), SCH("School B")], letters=False), work=fr("School A: {B}&nbsp;&nbsp; School B: {B}") + fr(pick("School A", "School B")), a="30; 21; School A"),
     ],
 )
 L["student_intro"] = "In this lesson we will read pie charts. Each sector is a fraction of the total. We find that fraction of the total."
@@ -130,7 +130,7 @@ L["guide"] = guide(
     stuck="Put counters in each equal part: total ÷ number of parts in each. Then count the counters in the sector.",
     indep="Check every student's first ★ problem within 2 minutes. Fraction bars and multiplication charts on the tables.",
     skip="Protect: read the fraction and find the amount (★, ★★ TVs). Leave Mona and the counters (★★★) until finding amounts is secure.",
-    exits=["60. Shows: fraction of the total from a pie chart.", "24 and 36, School B. Shows: compares by finding amounts, not by sector size."],
+    exits=["60. Shows: fraction of the total from a pie chart.", "30 and 21, School A. Shows: compares by finding amounts, not by sector size."],
     show="Show the juice chart (56 children). “Apple is 1/8. How many children is that? Show me.” (7.)",
     stems="“The total is ___.” “This sector is ___ of the total.” “___ of ___ = ___.” “It is more / less than half because ___.”",
     support="Fraction bars, paper circles folded into halves and quarters, counters, a multiplication chart.",
@@ -210,7 +210,7 @@ attach(L, {
     "exit": [
         N("In this problem we find a fraction of 100.", "1 TV is 3 of 5 parts: 100 ÷ 5 = 20, 20 × 3 = 60.", ["100 ÷ 5 = 20.", "20 × 3 = 60."],
           "Read the question aloud.", "Read aloud; no prompting.", "Writing 3. Note it.", reveals="Fraction of the total from a pie chart."),
-        N("In this problem we compare 2 schools.", "3/8 of 64 = 24, 3/8 of 96 = 36. School B.", ["Find each amount.", "Compare."],
+        N("In this problem we compare 2 schools.", "3/8 of 80 = 30, 3/8 of 56 = 21. School A.", ["School A: 80 ÷ 8 × 3 = 30.", "School B: 56 ÷ 8 × 3 = 21.", "30 &gt; 21: School A."],
           "Read the question aloud.", "Read aloud.", "Choosing without finding amounts. Note it.", reveals="Compares by amounts, not sector size."),
     ],
 })
@@ -289,8 +289,8 @@ _add_support(L, {
     "exit": [
         _S(["Take 100 counters. Share into 5 parts: 20 each.", "1 TV is 3 parts: 60."], ["Bar of 100 in 5 parts of 20.", "Shade 3: 60."], "“Find 1 part: 100 ÷ 5.”",
            [SH(100, 5, 20), FR_T(5, 3)], pt=[SH(100, 5, 20), FR_T(5, 3)]),
-        _S(["Share 64 into 8: 8 each. 3 parts: 24.", "Share 96 into 8: 12 each. 3 parts: 36."], ["Two bars, 8 parts each.", "Compare 24 and 36."], "“Find each amount. Then compare.”",
-           [SH(64, 8, 8), SH(96, 8, 12)], pt=[SH(64, 8, 8), SH(96, 8, 12)]),
+        _S(["Share 80 into 8: 10 each. 3 parts: 30.", "Share 56 into 8: 7 each. 3 parts: 21."], ["Two bars, 8 parts each.", "Compare 30 and 21."], "“Find each amount. Then compare.”",
+           [SH(80, 8, 10), SH(56, 8, 7)], pt=[SH(80, 8, 10), SH(56, 8, 7)]),
     ],
 })
 

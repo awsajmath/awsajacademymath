@@ -3833,7 +3833,7 @@
    "path": "lessons/g3-make-a-whole-with-hundredths/",
    "sheet": "lessons/g3-make-a-whole-with-hundredths/sheet.pdf",
    "extra": "lessons/g3-make-a-whole-with-hundredths/extra.pdf",
-   "slides": 22,
+   "slides": 21,
    "wrm": "WRM Year 4 · Summer Block 1 · Step 2",
    "ccss": "3.NF.A.1, 4.NF.C.6"
   },
@@ -3844,7 +3844,7 @@
    "path": "lessons/g3-make-a-whole-with-tenths/",
    "sheet": "lessons/g3-make-a-whole-with-tenths/sheet.pdf",
    "extra": "lessons/g3-make-a-whole-with-tenths/extra.pdf",
-   "slides": 23,
+   "slides": 21,
    "wrm": "WRM Year 4 · Summer Block 1 · Step 1",
    "ccss": "3.NF.A.1, 4.NF.C.6"
   },
@@ -4074,7 +4074,7 @@
    "path": "lessons/g3-partition-decimals/",
    "sheet": "lessons/g3-partition-decimals/sheet.pdf",
    "extra": "lessons/g3-partition-decimals/extra.pdf",
-   "slides": 24,
+   "slides": 23,
    "wrm": "WRM Year 4 · Summer Block 1 · Step 3",
    "ccss": "4.NF.C.6, 5.NBT.A.3.A"
   },
