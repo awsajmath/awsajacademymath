@@ -498,3 +498,10 @@ Next: build plan steps 1-2 for the place value strand only (blueprints + 14 test
   pilot uses new numbers.
 - Pages: K-G2 are 2 pages where they fit; several K-G2 tests need 3 at the big K-G2 type (WARN, Tim to decide).
 Pilot follow-up (27 Nov, recommended choices under Tim's "do everything as recommended"): K–G2 tests may run to 3 pages to keep the big K–G2 type (do not shrink type); G4.NBT.5 Negative Numbers gets no test (6.NS, beyond grade); G3 place value tests stay rounding-only (3.NBT.A.1), the unit's other steps are beyond-grade review. Pilot is for Tim's in-depth review before other strands.
+
+## Alignment rule (Tim, 27 Nov): "make sure that our testing is in accordance with the actual curriculum including the CCSS builds and our CCSS standards"
+Every test item must be traceable three ways, and render_test's gate enforces it:
+1. **Our curriculum:** the item's skill is taught in a published, on-grade lesson of that unit (lesson id recorded on the item), scheduled on the calendar before the test (pre-tests: the Ready part comes from earlier units/grades actually taught).
+2. **CCSS builds (progressions):** items and diagnostic rungs follow the CCSS progression order for the domain (each rung/skill only assumes standards from earlier grades/steps); the post-test does not assume a later step of the progression.
+3. **Our CCSS standards:** the item's code is in the school's standards list for that grade (the Awsaj CCSS domain exams / standards map in the repo), and each unit test covers that unit's school standards; nothing outside the list, nothing above grade (enrichment excluded).
+A coverage report per unit lists: standard → lessons that teach it → test items that assess it, and flags gaps both ways (taught but untested, tested but not taught).
