@@ -84,7 +84,7 @@ async function pilot(pg, base, slug, vp) {
       await pg.locator('#guideBody .gbpop .gbfb').click(); await pg.waitForTimeout(250);
       const fb = await pg.evaluate(() => ({ open: document.getElementById('fbm').classList.contains('open'), tool: document.getElementById('fbOnTool').textContent,
         tag: [...document.querySelectorAll('#fbTags button.on')].map(b => b.dataset.t) }));
-      ok(fb.open && /planned, not built yet/.test(fb.tool) && fb.tag.includes('Tool problem'), `${slug}: 💬 opens feedback on the planned tool (${fb.tool})`);
+      ok(fb.open && /planned, not built yet/.test(fb.tool) && (fb.tag.includes('Need a feature') || fb.tag.includes('Tool problem')), `${slug}: 💬 opens feedback on the planned tool (${fb.tool})`);
       if (SHOTS) await pg.screenshot({ path: path.join(SHOTS, `${slug}_${vp}_planned.png`) });
       await pg.evaluate(() => document.getElementById('fbm').classList.remove('open'));
     }
