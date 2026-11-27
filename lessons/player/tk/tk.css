@@ -1,0 +1,295 @@
+/* Awsaj tool kit ("Touch + Context", TOOL_DESIGN.md): the shared look of every tool built on lessons/player/tk/tk.js.
+   Every kit element carries the class .wy, which holds the tokens (light, and dark under html[data-tk-theme="dark"]).
+   Tools never hard-code a UI colour; only the part colours (the magic-pen palette) and the materials are fixed. */
+@font-face { font-family: Lexend; src: url(../fonts/lexend-400.woff) format('woff'); font-weight: 400; font-display: swap; }
+@font-face { font-family: Lexend; src: url(../fonts/lexend-700.woff) format('woff'); font-weight: 700; font-display: swap; }
+@font-face { font-family: Andika; src: url(../fonts/andika-400.woff) format('woff'); font-weight: 400; font-display: swap; }
+@font-face { font-family: Andika; src: url(../fonts/andika-700.woff) format('woff'); font-weight: 700; font-display: swap; }
+
+.wy {
+  --bg: #efece5; --win: #ffffff; --win2: #f7f6f2; --ink: #1f2a37; --muted: #5d6877; --line: #dcdfe4;
+  --accent: #2f6fbd; --accent-ink: #ffffff; --accent-soft: #e3edfa; --good: #2e8b57; --bad: #c0392b;
+  /* AA fix (TOOL_DESIGN 7.2): the light "?" orange was 2.99:1 on its soft fill; #b45f0e is 4.2:1 (large bold text) */
+  --q: #b45f0e; --q-soft: #fff3e6;
+  --go: #23744a; --go-ink: #ffffff;
+  --stick: #e9b96e; --stick-edge: #8a5a1a; --band10: #c0392b; --band100: #1f5fbf;
+  --colH: #edf2fb; --colT: #eef5ff; --colO: #fff6e6; --colEdge: #c9d3e0;
+  --pail1: #9fb8e6; --pail2: #e8f0ff; --pail3: #7f9fd8; --pail-edge: #1f4f9f; --pail-in: #5d7fb8; --plate: #ffffff;
+  --grid-empty: #ffffff; --grid-line: #8a9bb0; --grid-edge: #1f2a37; --whole: #1F5FA8;
+  --nl-line: #1f2a37; --jump: #1F5FA8; --jump-neg: #c0392b; --mark: #C0392B;
+  --shadow: 0 10px 30px rgba(30, 40, 60, .16), 0 2px 6px rgba(30, 40, 60, .1);
+  --ui: Lexend, system-ui, sans-serif; --num: Andika, Lexend, sans-serif;
+  color: var(--ink);
+}
+html[data-tk-theme="dark"] .wy {
+  --bg: #0f1318; --win: #1a2029; --win2: #212833; --ink: #e9eef4; --muted: #9eabba; --line: #313b48;
+  --accent: #5b9be6; --accent-ink: #0d1520; --accent-soft: #1f3550; --good: #4cc38a; --bad: #ef6f5e;
+  --q: #f29a45; --q-soft: #3a2a1a;
+  /* AA fix: white on the dark green was 2.2:1, so the green buttons carry dark ink */
+  --go: #4cc38a; --go-ink: #0d1520;
+  --stick: #e3b064; --stick-edge: #6e4612; --band10: #e0533f; --band100: #4f8ff0;
+  --colH: #1d2633; --colT: #1c2a3c; --colO: #2c261b; --colEdge: #3a4656;
+  --pail1: #46618f; --pail2: #8fa9d6; --pail3: #34507f; --pail-edge: #9cbcf0; --pail-in: #22344f; --plate: #121a24;
+  --grid-empty: #10161e; --grid-line: #4a5a6c; --grid-edge: #c8d6e6; --whole: #7fb0f0;
+  --nl-line: #e9eef4; --jump: #7fb0f0; --jump-neg: #ef6f5e; --mark: #ef6f5e;
+  --shadow: 0 10px 30px rgba(0, 0, 0, .5), 0 2px 6px rgba(0, 0, 0, .4);
+  color-scheme: dark;
+}
+.wy, .wy * { box-sizing: border-box; }
+.wy button { font: inherit; color: inherit; cursor: pointer; }
+.wy button:disabled { cursor: default; opacity: .38; }
+.wy :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.wy svg text { font-family: var(--num); }
+.wy .ic { width: 24px; height: 24px; flex: none; }
+
+/* ---------- the window (a player .panel restyled: title bar 64 px, every control 56 px) ---------- */
+.panel.wyp { background: var(--win); border: 1px solid var(--line); border-radius: 22px; box-shadow: var(--shadow); font: 16px/1.35 var(--ui); overflow: visible; }
+.panel.wyp .ph { min-height: 64px; padding: 4px 6px 4px 18px; background: var(--win); color: var(--ink); border-bottom: 1px solid var(--line); border-radius: 21px 21px 0 0; font: 700 18px var(--ui); gap: 6px; }
+.panel.wyp .ph .pt { font-size: calc(18px * var(--z, 1)); }
+.panel.wyp .ph .pbtns { gap: 4px; }
+body .panel.wyp .ph button {
+  min-width: 56px; width: auto; height: 56px; margin: 0; padding: 0 8px; border: 0; border-radius: 28px; background: none; color: var(--muted);
+  font: 700 18px/1 var(--ui); display: inline-grid; place-items: center; }
+body .panel.wyp .ph button.dks { display: none; }
+body.dock-on .panel.wyp[data-docked="1"] .ph button.dks { display: inline-grid; }
+.panel.wyp .ph .wybtns { flex: none; display: flex; align-items: center; gap: 4px; }
+body .panel.wyp .ph button:hover { background: var(--win2); color: var(--ink); }
+body .panel.wyp .ph button.x:hover { background: var(--bad); color: #fff; }
+body .panel.wyp .ph button.dk.on, body .panel.wyp .ph button.dz.on { background: var(--accent-soft); color: var(--ink); }
+body .panel.wyp .ph button.wyhelp { color: var(--accent); border: 3px solid var(--accent); font: 700 26px/1 var(--ui); width: 56px; }
+body .panel.wyp .ph button.wyhelp:hover { background: var(--accent); color: var(--accent-ink); }
+body .panel.wyp .ph button.wyink[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
+.panel.wyp .ph .sm { display: none !important; }
+.panel.wyp .ph .wyico { font-size: 22px; margin-right: 8px; }
+.panel.wyp .pb2 { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
+.panel.wyp > .rz { display: none; }
+.panel.wyp .wyrz { position: absolute; right: -12px; bottom: -12px; width: 40px; height: 40px; border-radius: 50%; background: var(--accent); color: var(--accent-ink);
+  border: 3px solid var(--win); box-shadow: 0 2px 8px rgba(0, 0, 0, .35); display: grid; place-items: center; cursor: nwse-resize; touch-action: none; z-index: 3; font: 700 18px/1 var(--ui); }
+body.dock-on .panel.wyp[data-docked="1"] .wyrz { display: none; }
+body.dock-on .panel.wyp[data-docked="1"] .ph .pbtns { justify-content: flex-end; }
+/* narrow window (docked tab, < 600 px): heading words and button labels hide */
+.wyt.compact .wy-tb span, .wyt.narrow .wy-tb span, .wyt.narrow .wy-colh span, .wyt.narrow .wy-inkbar button span, .wyt.narrow .wy-inkhint, .wyt.narrow .wy-eye span { display: none; }
+
+/* ---------- the tool body ---------- */
+.wyt { position: relative; flex: 1; min-height: 0; display: flex; flex-direction: column; background: var(--win); font: 16px/1.35 var(--ui); --z: 1; border-radius: 0 0 21px 21px; }
+.wyt.mounted { border-radius: 0; height: 100%; }
+.wy-mbar { flex: none; display: flex; align-items: center; justify-content: flex-end; gap: 4px; padding: 4px 6px; border-bottom: 1px solid var(--line); }
+.wy-mbar button { min-width: 56px; height: 56px; border: 0; border-radius: 28px; background: none; color: var(--muted); font: 700 18px/1 var(--ui); display: inline-grid; place-items: center; }
+.wy-mbar button.wyhelp { color: var(--accent); border: 3px solid var(--accent); font-size: 26px; }
+.wy-mbar button.wyink[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
+.wy-top { flex: none; padding: 8px 14px 6px 18px; border-bottom: 1px solid var(--line); }
+.wy-vals, .wy-inkbar { display: flex; align-items: center; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap; }
+.wy-vals[hidden], .wy-inkbar[hidden] { display: none; }
+.wy-fields { display: flex; align-items: center; gap: 8px 14px; flex-wrap: wrap; }
+.wy-f { display: inline-flex; align-items: center; gap: 8px; font-size: calc(17px * var(--z)); color: var(--muted); }
+.wy-f button { min-width: 72px; min-height: 60px; padding: 0 14px; border-radius: 14px; border: 2px solid var(--line); background: var(--win2); font: 700 calc(32px * var(--z))/1 var(--num); color: var(--ink); }
+.wy-f button.on:hover { border-color: var(--accent); }
+.wy-f button.q { border: 3px dashed var(--q); background: var(--q-soft); color: var(--q); }
+.wy-f.big button { min-width: 110px; font-size: calc(38px * var(--z)); }
+.wy-f.small button { font-size: calc(24px * var(--z)); }
+.wy-eq { font: 700 30px var(--num); color: var(--muted); }
+.wy-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-left: auto; }
+.wy-set { display: inline-flex; align-items: center; gap: 2px; color: var(--muted); font-size: calc(16px * var(--z)); flex-wrap: wrap; }
+.wy-set button { min-height: 56px; min-width: 56px; padding: 0 10px; border: 0; border-radius: 12px; background: none; font: 700 calc(20px * var(--z)) var(--num); color: var(--ink); text-decoration: underline dotted var(--muted); text-underline-offset: 6px; }
+.wy-set button:hover { background: var(--win2); }
+.wy-seg { display: flex; background: var(--win2); border: 1px solid var(--line); border-radius: 16px; padding: 3px; }
+.wy-seg button { min-height: 56px; min-width: 56px; padding: 0 14px; border: 0; border-radius: 12px; background: none; font-size: calc(17px * var(--z)); color: var(--muted); display: inline-flex; align-items: center; gap: 6px; }
+.wy-seg button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); font-weight: 700; }
+.wy-seg .wy-sh { width: 26px; height: 26px; border-radius: 6px; border: 2px solid var(--line); background: var(--sw); }
+.wy-tb { display: inline-flex; align-items: center; gap: 6px; min-height: 56px; min-width: 56px; padding: 0 12px; border-radius: 14px; border: 1px solid var(--line); background: var(--win); color: var(--ink); font-size: 15px; }
+.wy-tb svg, .wy-eye svg { width: 24px; height: 24px; }
+.wy-eye { display: inline-flex; align-items: center; gap: 8px; min-height: 60px; min-width: 60px; padding: 0 20px 0 16px; border-radius: 30px; border: 0; background: var(--accent); color: var(--accent-ink); font-size: calc(17px * var(--z)); font-weight: 700; }
+.wy-eye[aria-pressed="true"] { background: var(--win2); color: var(--ink); border: 2px solid var(--line); }
+.wy-note { flex: none; padding: 2px 18px 4px; color: var(--muted); font-size: calc(16px * var(--z)); min-height: 0; }
+.wy-note:empty { display: none; }
+.wy-note b { color: var(--ink); }
+.wy-note .warn { color: var(--q); font-weight: 700; }
+.wy .fr { display: inline-flex; flex-direction: column; align-items: center; line-height: 1; vertical-align: middle; font-size: .72em; }
+.wy .fr > span:first-child { border-bottom: .09em solid currentColor; padding: 0 .12em .06em; }
+.wy .fr > span:last-child { padding-top: .06em; }
+
+/* ink bar (replaces the header while drawing on the tool) */
+.wy-ib { display: flex; gap: 6px; flex-wrap: wrap; }
+.wy-inkbar button { display: inline-flex; align-items: center; gap: 6px; min-height: 56px; min-width: 56px; padding: 0 12px; border-radius: 14px; border: 1px solid var(--line); background: var(--win2); color: var(--ink); font-size: 15px; }
+.wy-inkbar button svg { width: 24px; height: 24px; }
+.wy-inkbar button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 700; }
+.wy-inkbar .wy-dot { width: 26px; height: 26px; border-radius: 50%; background: var(--sw); border: 2px solid var(--line); }
+.wy-inkbar .done { background: var(--go); color: var(--go-ink); border-color: var(--go); font-weight: 700; }
+.wy-inkhint { color: var(--muted); font-size: 15px; }
+
+/* picture */
+.wy-main { flex: 1; min-height: 0; padding: 8px 16px 12px; display: flex; }
+.wy-host { flex: 1; min-width: 0; min-height: 0; position: relative; display: flex; align-items: flex-start; justify-content: center; }
+.wy-pic { position: relative; flex: none; display: flex; flex-direction: column; }
+.wy-head { flex: none; position: relative; }
+.wy-psvg { flex: 1; min-height: 0; position: relative; }
+.wy-svg { width: 100%; height: 100%; }
+.wy-svg svg { display: block; width: 100%; height: 100%; overflow: visible; touch-action: none; user-select: none; -webkit-user-select: none; }
+.wy-colh { position: absolute; top: 6px; height: 68px; display: flex; align-items: center; justify-content: center; gap: 10px; font: 700 calc(22px * var(--z)) var(--ui); }
+.wy-step { width: 56px; height: 56px; border-radius: 50%; border: 2px solid var(--line); background: var(--win); display: grid; place-items: center; color: var(--ink); flex: none; }
+.wy-step:hover { border-color: var(--accent); color: var(--accent); }
+.wy-step:active { transform: scale(.94); }
+.wy-step svg { width: 26px; height: 26px; }
+.wyt [tabindex]:focus-visible { outline: 3px solid var(--accent); }
+.wy-lasso { fill: var(--accent); fill-opacity: .08; stroke: var(--accent); stroke-width: 4; stroke-dasharray: 14 10; pointer-events: none; }
+.wy-lasso.ten { fill: var(--good); fill-opacity: .14; stroke: var(--good); }
+.wy-ghost { position: fixed; z-index: 9050; transform: translate(-50%, -120%); padding: 10px 16px; border-radius: 14px; background: var(--ink); color: var(--win); font-weight: 700; pointer-events: none; white-space: nowrap; font-family: var(--ui); }
+.wy-ghost.go { background: var(--go); color: var(--go-ink); }
+.wy-cf { pointer-events: none; }
+.wy-toast { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); background: var(--ink); color: var(--win); padding: 12px 20px; border-radius: 14px; font-size: 17px; z-index: 6; pointer-events: none; animation: wyRise .15s ease-out; white-space: nowrap; max-width: 96%; overflow: hidden; text-overflow: ellipsis; }
+
+/* drawing classes shared by the tools */
+.wyt .st-stick { fill: var(--stick); stroke: var(--stick-edge); stroke-width: 1.5; }
+.wyt .st-b10 { fill: var(--band10); } .wyt .st-b100 { fill: var(--band100); }
+.wyt .colbg { stroke: var(--colEdge); stroke-width: 2; cursor: pointer; }
+.wyt .colbg.h { fill: var(--colH); } .wyt .colbg.t { fill: var(--colT); } .wyt .colbg.o { fill: var(--colO); }
+.wyt .colbg.hi { stroke: var(--accent); stroke-width: 5; }
+.wyt .it { cursor: pointer; }
+.wyt .it .hit { fill: transparent; }
+.wyt .it.sel .hit { fill: var(--accent); fill-opacity: .22; stroke: var(--accent); stroke-width: 3; }
+.wyt .it.new { animation: wyPop .38s ease-out both; transform-box: fill-box; transform-origin: center; }
+@keyframes wyPop { from { opacity: 0; transform: scale(.6); } to { opacity: 1; transform: none; } }
+.wyt .pail-body { stroke: var(--pail-edge); stroke-width: 4; stroke-linejoin: round; cursor: pointer; }
+.wyt .pail-rim { fill: none; stroke: var(--pail-edge); stroke-width: 5; }
+.wyt .pail-plate { fill: var(--plate); stroke: var(--pail-edge); stroke-width: 4; }
+.wyt .t-ink { fill: var(--ink); } .wyt .t-acc { fill: var(--pail-edge); } .wyt .t-muted { fill: var(--muted); }
+.wyt .g-u { stroke: var(--grid-line); fill: var(--grid-empty); cursor: pointer; }
+.wyt .g-u.hi { stroke: var(--accent); stroke-width: 4; }
+.wyt .g-line { stroke: var(--grid-edge); pointer-events: none; }
+.wyt .g-edge { fill: none; stroke: var(--grid-edge); stroke-width: 4; pointer-events: none; }
+.wyt .g-whole { fill: none; stroke: var(--whole); stroke-width: 5; pointer-events: none; }
+.wyt .g-wtag rect { fill: var(--whole); } .wyt .g-wtag text { fill: var(--win); }
+.wyt .nl-line { stroke: var(--nl-line); stroke-width: 4; stroke-linecap: round; }
+.wyt .nl-tick { stroke: var(--nl-line); }
+.wyt .nl-hit { fill: transparent; cursor: pointer; }
+.wyt .nl-hit.hi { fill: var(--accent); fill-opacity: .12; }
+.wyt .nl-arc { fill: none; stroke: var(--jump); stroke-width: 4; stroke-linecap: round; }
+.wyt .nl-arc.ghost { stroke: var(--accent); stroke-dasharray: 10 8; }
+.wyt .nl-head { fill: var(--jump); }
+.wyt .nl-jl { fill: var(--jump); font-weight: 700; }
+.wyt .nl-jump { cursor: pointer; } .wyt .nl-jump .hit { fill: transparent; }
+.wyt .nl-jump.sel .hit { fill: var(--accent); fill-opacity: .14; }
+.wyt .nl-mark { fill: var(--mark); } .wyt .nl-mt { fill: var(--mark); font-weight: 700; }
+.wyt .nl-marker { fill: var(--accent); }
+.wyt .nl-next { cursor: pointer; }
+.wyt .qbox { fill: var(--q-soft); stroke: var(--q); stroke-width: 3; stroke-dasharray: 8 6; cursor: pointer; }
+.wyt .qtxt { fill: var(--q); font-weight: 700; pointer-events: none; }
+.wyt .abox { fill: var(--win2); stroke: var(--good); stroke-width: 3; cursor: pointer; }
+.wyt .atxt { fill: var(--good); font-weight: 700; pointer-events: none; }
+
+/* ink on the tool: in the drawing's own units, so it moves and scales with the tool */
+.wy-pen { position: absolute; inset: 0; z-index: 3; cursor: crosshair; touch-action: none; }
+.wy-pen[hidden] { display: none; }
+.wy-ink { pointer-events: none; }
+.wy-ink path { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-width: 6; }
+.wy-ink path.hi { stroke-width: 28; opacity: .35; }
+
+/* ---------- popovers (fixed, on top of every window): bubble, keypad, help, coach ---------- */
+.wy-pop { position: fixed; z-index: 9000; background: var(--win); color: var(--ink); border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow); padding: 8px; display: flex; gap: 6px; animation: wyRise .15s ease-out; font: 16px/1.35 var(--ui); }
+@keyframes wyRise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.wy-bub { flex-direction: column; gap: 6px; padding: 10px; border-radius: 20px; width: 320px; }
+.wy-bt { font-size: 14px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); padding: 2px 8px 0; }
+.wy-act { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 60px; padding: 8px 12px; border-radius: 14px; border: 1px solid var(--line); background: var(--win2); text-align: left; color: var(--ink); }
+.wy-act > svg { width: 28px; height: 28px; color: var(--accent); flex: none; }
+.wy-act > svg:last-child:not(:first-child) { width: 20px; height: 20px; margin-left: auto; color: var(--muted); }
+.wy-act span { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.wy-act b { font-size: 17px; }
+.wy-act small { font-size: 14px; color: var(--muted); line-height: 1.2; }
+.wy-act.pri { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.wy-act.pri > svg, .wy-act.pri small { color: var(--accent-ink); }
+.wy-act[aria-disabled="true"] { opacity: .45; }
+.wy-sw { display: grid; grid-template-columns: repeat(4, 56px); gap: 10px; padding: 4px 8px; justify-content: center; }
+.wy-sw button { width: 56px; height: 56px; border-radius: 50%; border: 3px solid var(--line); background: var(--sw); display: grid; place-items: center; color: var(--muted); }
+.wy-sw button[aria-pressed="true"] { border-color: var(--ink); box-shadow: 0 0 0 3px var(--win), 0 0 0 6px var(--ink); }
+.wy-sw button.none { background: var(--win2); }
+.wy-sw button svg { width: 28px; height: 28px; }
+.wy-back { display: inline-flex; align-items: center; gap: 6px; min-height: 56px; padding: 0 14px; border-radius: 14px; border: 1px solid var(--line); background: var(--win2); color: var(--ink); }
+.wy-back svg { width: 22px; height: 22px; }
+.wy-fb { flex-direction: column; padding: 14px; }
+.wy-fb textarea { width: 300px; height: 110px; border-radius: 12px; border: 1px solid var(--line); background: var(--win2); color: var(--ink); font: 16px var(--ui); padding: 10px; resize: none; }
+
+/* keypad, digit picker, choice list */
+.wy-kp { flex-direction: column; gap: 0; padding: 14px; width: 292px; }
+.wy-kp .kp-title { font-size: 14px; color: var(--muted); margin: 0 4px 6px; }
+.wy-kp .kp-disp { font: 700 40px/1 var(--num); text-align: right; padding: 10px 14px; border-radius: 12px; background: var(--win2); border: 2px solid var(--accent); min-height: 64px; margin-bottom: 10px; overflow: hidden; }
+.wy-kp .kp-keys { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.wy-kp .kp-keys button { height: 60px; min-width: 56px; border-radius: 14px; border: 1px solid var(--line); background: var(--win2); font: 700 26px var(--num); color: var(--ink); }
+.wy-kp .kp-keys button.ok { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font: 700 20px var(--ui); }
+.wy-kp .kp-keys button.cx { font: 400 18px var(--ui); }
+.wy-kp.digits { width: auto; }
+.wy-kp.digits .kp-keys { grid-template-columns: repeat(5, 60px); }
+.wy-kp.choice .kp-keys { grid-template-columns: 1fr; }
+.wy-kp.choice .kp-keys button { font: 700 18px var(--ui); padding: 0 14px; text-align: left; }
+
+/* help popover */
+.wy-help { flex-direction: column; gap: 10px; padding: 16px; width: 480px; max-width: calc(100vw - 16px); border-radius: 22px; }
+.wy-hh { font-size: 15px; color: var(--muted); }
+.wy-hh b { display: block; font-size: 22px; color: var(--ink); }
+.wy-htabs { display: flex; gap: 4px; background: var(--win2); border: 1px solid var(--line); border-radius: 14px; padding: 3px; }
+.wy-htabs button { flex: 1; min-height: 56px; border: 0; border-radius: 11px; background: none; color: var(--muted); font-size: 16px; }
+.wy-htabs button[aria-selected="true"] { background: var(--win); color: var(--ink); font-weight: 700; box-shadow: 0 1px 4px rgba(0, 0, 0, .12); }
+.wy-demo { height: 150px; border-radius: 16px; background: var(--win2); border: 1px solid var(--line); overflow: hidden; }
+.wy-demo svg { width: 100%; height: 100%; display: block; }
+.wy-say { margin: 0; display: flex; gap: 12px; align-items: flex-start; font-size: 23px; line-height: 1.3; min-height: 64px; }
+.wy-n { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); font: 700 20px var(--num); }
+.wy-hnav { display: grid; grid-template-columns: 1fr 1.3fr 1fr; gap: 8px; }
+.wy-hnav button, .wy-again { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 60px; border-radius: 14px; border: 1px solid var(--line); background: var(--win2); font-size: 17px; color: var(--ink); }
+.wy-hnav button.pri { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 700; }
+.wy-hnav svg, .wy-again svg { width: 22px; height: 22px; }
+.wy-dots { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 14px; }
+.wy-dots i { width: 12px; height: 12px; border-radius: 50%; background: var(--line); }
+.wy-dots i.on { background: var(--accent); }
+.wy-dots span { margin-left: auto; }
+.wy-tips { margin: 0; padding: 0 0 0 4px; list-style: none; display: grid; gap: 10px; font-size: 16px; }
+.wy-tips li { display: grid; grid-template-columns: 22px 1fr; gap: 6px; }
+.wy-tips li::before { content: "•"; color: var(--accent); font-weight: 700; }
+.wy-again { padding: 0 16px; }
+.wy .d-tip { fill: var(--accent); fill-opacity: .35; stroke: var(--accent); stroke-width: 3; }
+.wy .d-ink { fill: var(--ink); } .wy .d-mut { fill: var(--muted); } .wy .d-line { stroke: var(--ink); stroke-width: 3; fill: none; }
+.wy .d-stick { fill: var(--stick); stroke: var(--stick-edge); stroke-width: 1; }
+.wy .d-box { fill: var(--win); stroke: var(--line); stroke-width: 2; }
+.wy .d-q { fill: var(--q-soft); stroke: var(--q); stroke-width: 2.5; stroke-dasharray: 6 4; }
+.wy .d-acc { fill: none; stroke: var(--accent); stroke-width: 3; stroke-dasharray: 8 6; }
+.wy .d-cell { fill: var(--grid-empty); stroke: var(--grid-line); stroke-width: 1.5; }
+
+/* first-time coach marks: one at a time, next to the thing they point at */
+.wy-ring { position: fixed; z-index: 8990; border: 4px solid var(--accent); border-radius: 18px; pointer-events: none; animation: wyPulse 1.6s ease-in-out infinite; }
+@keyframes wyPulse { 50% { box-shadow: 0 0 0 10px rgba(47, 111, 189, .25); } }
+.wy-coach { position: fixed; z-index: 8995; width: 360px; max-width: calc(100vw - 16px); background: var(--ink); color: var(--win); border-radius: 18px; padding: 14px; box-shadow: var(--shadow); animation: wyRise .16s ease-out; font: 16px/1.35 var(--ui); }
+.wy-coach p { margin: 0 0 10px; font-size: 20px; line-height: 1.3; }
+.wy-coach .wy-cn { display: block; font-size: 13px; opacity: .8; margin-bottom: 4px; }
+.wy-coach div { display: flex; gap: 8px; justify-content: flex-end; }
+.wy-coach button { min-height: 56px; min-width: 56px; padding: 0 16px; border-radius: 14px; border: 1px solid rgba(255, 255, 255, .4); background: none; color: var(--win); font-size: 16px; }
+html[data-tk-theme="dark"] .wy-coach button { border-color: rgba(0, 0, 0, .35); }
+.wy-coach button.pri { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 700; }
+
+/* "Show me": a ghost finger plays the gesture on the real tool */
+.wy-hand { position: fixed; left: 0; top: 0; z-index: 9100; width: 64px; height: 64px; margin: -11px 0 0 -29px; pointer-events: none; filter: drop-shadow(0 3px 6px rgba(0, 0, 0, .35)); }
+.wy-hand svg { width: 64px; height: 64px; }
+.wy-trail { position: fixed; left: 0; top: 0; width: 100vw; height: 100vh; z-index: 9099; pointer-events: none; }
+.wy-trail polyline { fill: none; stroke: var(--accent); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 2 14; opacity: .8; }
+
+/* the ⚙ settings rows the kit adds to the player's tool settings menu */
+#dockMenu .wyset { border-top: 1px solid #ddd; margin-top: 8px; padding-top: 6px; }
+#dockMenu .wyset button { min-height: 44px; padding: 0 12px; border-radius: 10px; border: 1px solid #999; background: #fff; font: 15px Lexend, sans-serif; cursor: pointer; margin: 4px 0; }
+
+@media (max-height: 800px) {
+  .wy-f button { min-height: 56px; }
+  .wy-main { padding: 4px 12px 8px; }
+  .wy-top { padding: 6px 12px 4px 14px; }
+  .wy-help { gap: 8px; padding: 14px; }
+  .wy-demo { height: 120px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wy-ring, .wyt .it.new, .wy-pop, .wy-coach { animation: none; }
+}
+
+/* narrow (docked column, a tab of the A+ deck): the small extra readings hide, segmented labels shorten */
+.wy-seg .sh { display: none; }
+.wyt.narrow .wy-seg .sh { display: inline; }
+.wyt.narrow .wy-seg .lg { display: none; }
+.wyt.narrow .wy-f.small { display: none; }
+.wyt.narrow .wy-f { font-size: 14px; gap: 4px; }
+.wyt.narrow .wy-seg button { padding: 0 10px; }
+.wyt.narrow .wy-top { padding: 6px 8px 4px 10px; }
+.wyt.narrow .wy-main { padding: 4px 8px 8px; }
