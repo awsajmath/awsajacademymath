@@ -622,6 +622,17 @@
    "ccss": "1.G.A.3"
   },
   {
+   "id": "G1_Find_three_quarters",
+   "grade": "G1",
+   "title": "Find three-quarters",
+   "path": "lessons/g1-find-three-quarters/",
+   "sheet": "lessons/g1-find-three-quarters/sheet.pdf",
+   "extra": "lessons/g1-find-three-quarters/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 2 · Summer Block 1 · Step 14",
+   "ccss": "3.NF.A.1"
+  },
+  {
    "id": "G1_Flexibly_partition_numbers_to_100",
    "grade": "G1",
    "title": "Flexibly partition numbers to 100",
