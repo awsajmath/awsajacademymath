@@ -1,7 +1,15 @@
 """Enrichment (beyond CCSS) (Tim, 27 Nov 2026): a lesson beyond the K-5 Common Core stays published (live, READY on
 the site) but leaves its grade's calendar, Units tab and unit tests, and is listed under "Enrichment (beyond CCSS)".
 
-    cd lessons/_kit && python3 patch_site_enrich.py ../../index.html
+    cd lessons/_kit && python3 patch_site_enrich.py ../../index.html             # apply to the site as it is
+    cd lessons/_kit && python3 patch_site_enrich.py --rebuild ../../index.html   # derive it again from the defs
+
+--rebuild (restore and adapt, Tim 27 Nov: "as long as it does not add to our CCSS gaps"): the site's PACING, CURRICULUM,
+ASSESS and ENRICH (and handoff/scripts/pacing.json) are first taken back to BASE_REV (drafts-w09 before the off-grade
+move), RETITLE is applied, and then the move is done again from the defs. A lesson whose L['enrichment'] was removed
+(restored and adapted to on-grade numbers) is then simply back in all its calendar slots, Units tab and support pills,
+and its review fills are gone. Everything else in the site file is kept as it is now. Only rebuild when no one has
+changed those four site data keys by hand since BASE_REV (check the log of index.html since BASE_REV).
 
 Which lessons: every def with L['enrichment'] (True, or the reason as text), e.g. the G5 pie charts (White Rose Year 6,
 not in the K-5 CCSS). To move another lesson later: put L['enrichment'] = "why" in its def, add a review lesson for its
@@ -22,6 +30,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 TRACKS = ('standard', 'priority', 'intervention')
 MARK = 'enr27'
+BASE_REV = '48b50235'           # drafts-w09 before the off-grade move (27 Nov)
+# restored and adapted lessons whose title named above-grade content: (grade, old site title) -> new title. Applied to
+# the base site data on --rebuild (calendar steps of that grade, support pills, Units tab); the def keeps its old slug.
+RETITLE = {
+    ('K', 'Add by counting on within 20'): 'Add by counting on within 10',
+}
 GRADE_ID = {'PK4': 'PK', 'Kindergarten': 'K', 'Grade 1': 'G1', 'Grade 2': 'G2', 'Grade 3': 'G3', 'Grade 4': 'G4', 'Grade 5': 'G5'}
 
 
@@ -281,15 +295,56 @@ def patch_assess(D):
     return log
 
 
+def retitle(P=None, C=None):
+    """RETITLE on pacing data P (site PACING or pacing.json) and / or CURRICULUM C. Returns the log."""
+    R = {(g, norm(o)): n for (g, o), n in RETITLE.items()}
+    log = []
+    for g in (P or {}).get('grades', {}):
+        for w in P['grades'][g]['weeks']:
+            for tr in TRACKS:
+                T = w['t'].get(tr) or {}
+                for s in T.get('st', []):
+                    n = R.get((s.get('g') or g, norm(s.get('n'))))
+                    if n and s['n'] != n: log.append(f'{g} {w["wk"]} {tr}: "{s["n"]}" -> "{n}"'); s['n'] = n
+                for pl in T.get('pl') or []:
+                    n = R.get((tag_grade(pl.get('tag')) or g, norm(pl.get('name'))))
+                    if n and pl['name'] != n: log.append(f'{g} {w["wk"]} {tr} pill: "{pl["name"]}" -> "{n}"'); pl['name'] = n
+        for u in P['grades'][g].get('units', {}).values():
+            for pl in u.get('pills') or []:
+                n = R.get((tag_grade(pl.get('tag')) or g, norm(pl.get('name'))))
+                if n and pl['name'] != n: log.append(f'{g} unit pill: "{pl["name"]}" -> "{n}"'); pl['name'] = n
+    for g in (C or {}).get('grades', {}):
+        for d in C['grades'][g]['domains']:
+            for s in [s for u in d['coreUnits'] for s in u['steps']] + list(d.get('enrich') or []):
+                n = R.get((g, norm(s.get('title'))))
+                if n and s['title'] != n: log.append(f'Units {g}: "{s["title"]}" -> "{n}"'); s['title'] = n
+    return log
+
+
+def base_file(rel):
+    """a file of the repo at BASE_REV."""
+    import subprocess
+    return subprocess.run(['git', '-C', os.path.join(HERE, '..', '..'), 'show', f'{BASE_REV}:{rel}'], check=True,
+                          capture_output=True, text=True).stdout
+
+
 def main():
-    site = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, '..', '..', 'index.html')
+    args = [a for a in sys.argv[1:] if a != '--rebuild']
+    rebuild = '--rebuild' in sys.argv[1:]
+    site = args[0] if args else os.path.join(HERE, '..', '..', 'index.html')
     EN = enrichment_lessons()
     s = open(site, encoding='utf-8').read()
     m = re.search(r'(<script id="__data"[^>]*>)(.*?)(</script>)', s, re.S)
     D = json.loads(gzip.decompress(base64.b64decode(m.group(2).strip())))
+    rlog = []
+    if rebuild:
+        mb = re.search(r'<script id="__data"[^>]*>(.*?)</script>', base_file('index.html'), re.S)
+        DB = json.loads(gzip.decompress(base64.b64decode(mb.group(1).strip())))
+        for k in ('PACING', 'CURRICULUM', 'ASSESS', 'ENRICH'): D[k] = DB.get(k)
+        rlog = retitle(D['PACING'], D['CURRICULUM'])
     log, was, codes = patch_pacing(D['PACING'], EN)
     l2, codes2 = patch_curriculum(D['CURRICULUM'], EN)
-    log += l2 + patch_assess(D)
+    log = rlog + log + l2 + patch_assess(D)
     old = {norm(e['t']): e for g0, es in (D.get('ENRICH') or {}).items() for e in es if g0 in EN and norm(e['t']) in {norm(x[0]) for x in EN[g0]}}
     E = {}
     for g, items in sorted(EN.items()):
@@ -305,7 +360,8 @@ def main():
     s = s[:m.start(2)] + blob + s[m.end(2):]
     open(site, 'w', encoding='utf-8').write(s)
     pj = os.path.join(HERE, 'handoff', 'scripts', 'pacing.json')
-    P = json.load(open(pj, encoding='utf-8'))
+    P = json.loads(base_file('lessons/_kit/handoff/scripts/pacing.json')) if rebuild else json.load(open(pj, encoding='utf-8'))
+    if rebuild: retitle(P)
     log2, _, _ = patch_pacing(P, EN)
     json.dump(P, open(pj, 'w', encoding='utf-8'), ensure_ascii=False)
     import spaced

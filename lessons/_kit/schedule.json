@@ -1422,9 +1422,10 @@
 ],
 [
 15,
-"Introduce parts and wholes",
+"Add by counting on within 10",
 [
-"K.OA.A.1"
+"K.OA.A.1",
+"1.OA.C.6"
 ]
 ],
 [
@@ -1437,16 +1438,17 @@
 ],
 [
 16,
-"Part-whole model",
+"Introduce parts and wholes",
 [
-"K.OA.A.3"
+"K.OA.A.1"
 ]
 ],
 [
 16,
-"Number bonds within 10",
+"Subtraction - counting back",
 [
-"K.OA.A.3"
+"K.OA.A.1",
+"1.OA.C.5"
 ]
 ],
 [
@@ -1459,7 +1461,7 @@
 ],
 [
 17,
-"Systematic number bonds within 10",
+"Part-whole model",
 [
 "K.OA.A.3"
 ]
@@ -1764,6 +1766,20 @@
 ],
 [
 30,
+"Number bonds within 10",
+[
+"K.OA.A.3"
+]
+],
+[
+31,
+"Systematic number bonds within 10",
+[
+"K.OA.A.3"
+]
+],
+[
+31,
 "Write number sentences",
 [
 "K.OA.A.1"
@@ -1777,24 +1793,24 @@
 ]
 ],
 [
-31,
+32,
+"Understand 10",
+[
+"K.NBT.A.1"
+]
+],
+[
+32,
 "Addition - add together",
 [
 "K.OA.A.1"
 ]
 ],
 [
-31,
+32,
 "Number bonds to 10",
 [
 "K.OA.A.4"
-]
-],
-[
-32,
-"Understand 10",
-[
-"K.NBT.A.1"
 ]
 ],
 [
@@ -1805,29 +1821,15 @@
 ]
 ],
 [
-32,
+33,
 "Find a part",
 [
 "K.OA.A.3"
 ]
 ],
 [
-32,
+33,
 "Subtraction - find a part",
-[
-"K.OA.A.1"
-]
-],
-[
-33,
-"Subtraction - take away (How many left )",
-[
-"K.OA.A.2"
-]
-],
-[
-33,
-"Subtraction - take away cross out (How many left )",
 [
 "K.OA.A.1"
 ]
@@ -1961,16 +1963,17 @@
 ],
 [
 38,
-"Compare mass",
+"Full and empty",
 [
-"K.MD.A.2"
+"K.MD.A.1"
 ]
 ],
 [
 38,
-"Full and empty",
+"Measure capacity",
 [
-"K.MD.A.1"
+"K.MD.A.1",
+"K.MD.A.2"
 ]
 ]
 ],
@@ -2010,7 +2013,7 @@
 ],
 [
 2,
-"Add by counting on within 20",
+"Add by counting on within 10",
 [
 "K.OA.A.1",
 "1.OA.C.6"
@@ -2662,16 +2665,16 @@
 ],
 [
 27,
-"Compare mass",
+"O'clock and half past",
 [
-"K.MD.A.2"
+"1.MD.B.3"
 ]
 ],
 [
 27,
-"O'clock and half past",
+"Make tally charts",
 [
-"1.MD.B.3"
+"1.MD.C.4"
 ]
 ],
 [
@@ -2690,7 +2693,7 @@
 ],
 [
 28,
-"Make tally charts",
+"Tables",
 [
 "1.MD.C.4"
 ]
@@ -2819,13 +2822,6 @@
 ],
 [
 33,
-"Tables",
-[
-"1.MD.C.4"
-]
-],
-[
-33,
 "Equal and unequal parts",
 [
 "1.G.A.3"
@@ -2846,7 +2842,7 @@
 ]
 ],
 [
-34,
+33,
 "Count in 3s",
 [
 "1.NBT.A.1"
@@ -2874,7 +2870,7 @@
 ]
 ],
 [
-35,
+34,
 "Find the whole",
 [
 "1.G.A.3"
@@ -2889,21 +2885,28 @@
 ],
 [
 35,
-"Temperature",
-[]
-],
-[
-36,
 "Language of position",
 [
 "K.G.A.1"
 ]
 ],
 [
+35,
+"Temperature",
+[]
+],
+[
 36,
 "Recognise three quarters",
 [
 "1.G.A.3"
+]
+],
+[
+36,
+"Describe movement",
+[
+"K.G.A.1"
 ]
 ],
 [
@@ -2919,13 +2922,6 @@
 [
 "1.NBT.C.4",
 "1.NBT.C.6"
-]
-],
-[
-37,
-"Describe movement",
-[
-"K.G.A.1"
 ]
 ],
 [
@@ -2950,17 +2946,10 @@
 ]
 ],
 [
-38,
+37,
 "Shape patterns with turns",
 [
 "1.G.A.1"
-]
-],
-[
-38,
-"Compare mass",
-[
-"K.MD.A.2"
 ]
 ],
 [
@@ -2975,6 +2964,21 @@
 "Make tally charts",
 [
 "1.MD.C.4"
+]
+],
+[
+38,
+"Tables",
+[
+"1.MD.C.4"
+]
+],
+[
+38,
+"Add and subtract 1s",
+[
+"1.OA.C.5",
+"1.OA.C.6"
 ]
 ]
 ],
@@ -3539,17 +3543,16 @@
 ],
 [
 18,
-"Make decisions",
+"Add lengths",
 [
-"2.NBT.B.5",
-"2.NBT.B.7"
+"2.MD.B.5"
 ]
 ],
 [
 18,
-"Subtract a 2-digit number from a 3-digit number",
+"Subtract lengths",
 [
-"2.NBT.B.7"
+"2.MD.B.5"
 ]
 ],
 [
@@ -3610,9 +3613,10 @@
 ],
 [
 21,
-"Add lengths",
+"Partition numbers to 100",
 [
-"2.MD.B.5"
+"2.NBT.A.1",
+"1.NBT.B.2"
 ]
 ],
 [
@@ -3645,16 +3649,16 @@
 ],
 [
 22,
-"Subtract lengths",
+"Read time on a digital clock",
 [
-"2.MD.B.5"
+"2.MD.C.7"
 ]
 ],
 [
 22,
-"Compare capacity and volume",
+"Use am and pm",
 [
-"K.MD.A.2"
+"2.MD.C.7"
 ]
 ],
 [
@@ -3673,9 +3677,9 @@
 ],
 [
 23,
-"Compare mass",
+"Years, months and days",
 [
-"K.MD.A.2"
+"2.MD.C.7"
 ]
 ],
 [
@@ -3757,14 +3761,6 @@
 ],
 [
 26,
-"Partition numbers to 100",
-[
-"2.NBT.A.1",
-"1.NBT.B.2"
-]
-],
-[
-27,
 "Multiples of 2",
 [
 "2.OA.C.3",
@@ -3784,6 +3780,13 @@
 "Represent numbers to 100",
 [
 "2.NBT.A.1"
+]
+],
+[
+27,
+"Find 1, 10 or 100 more or less",
+[
+"2.NBT.B.8"
 ]
 ],
 [
@@ -3887,13 +3890,6 @@
 ],
 [
 31,
-"Find 1, 10 or 100 more or less",
-[
-"2.NBT.B.8"
-]
-],
-[
-31,
 "Flexible partitioning of numbers to 1,000",
 [
 "2.NBT.A.3"
@@ -3915,7 +3911,7 @@
 ]
 ],
 [
-32,
+31,
 "Compare numbers to 1,000",
 [
 "2.NBT.A.4"
@@ -3944,7 +3940,7 @@
 ]
 ],
 [
-33,
+32,
 "Add and subtract 10s",
 [
 "2.NBT.B.5",
@@ -3975,27 +3971,13 @@
 ],
 [
 33,
-"Read time on a digital clock",
+"Add 1s across a 10",
 [
-"2.MD.C.7"
+"2.NBT.B.5"
 ]
 ],
 [
-34,
-"Use am and pm",
-[
-"2.MD.C.7"
-]
-],
-[
-34,
-"Years, months and days",
-[
-"2.MD.C.7"
-]
-],
-[
-34,
+33,
 "Days and hours",
 [
 "2.MD.C.7"
@@ -4009,10 +3991,24 @@
 ]
 ],
 [
-35,
-"Add 1s across a 10",
+34,
+"Units of time",
 [
-"2.NBT.B.5"
+"2.MD.C.7"
+]
+],
+[
+34,
+"Draw pictograms",
+[
+"2.MD.D.10"
+]
+],
+[
+34,
+"Interpret pictograms",
+[
+"2.MD.D.10"
 ]
 ],
 [
@@ -4024,41 +4020,27 @@
 ],
 [
 35,
-"Units of time",
+"Subtract 1s across a 10",
 [
-"2.MD.C.7"
+"2.NBT.B.5"
 ]
 ],
 [
 35,
-"Draw pictograms",
-[
-"2.MD.D.10"
-]
-],
-[
-35,
-"Interpret pictograms",
-[
-"2.MD.D.10"
-]
-],
-[
-36,
 "Interpret bar charts",
 [
 "2.MD.D.10"
 ]
 ],
 [
-36,
+35,
 "Collect and represent data",
 [
 "2.MD.D.10"
 ]
 ],
 [
-36,
+35,
 "Draw bar charts",
 [
 "2.MD.D.10"
@@ -4066,27 +4048,20 @@
 ],
 [
 36,
-"Subtract 1s across a 10",
-[
-"2.NBT.B.5"
-]
-],
-[
-37,
 "Add two numbers (across a 10)",
 [
 "2.NBT.B.7"
 ]
 ],
 [
-37,
+36,
 "Add two numbers (no exchange)",
 [
 "2.NBT.B.7"
 ]
 ],
 [
-37,
+36,
 "Make connections",
 [
 "2.NBT.B.5",
@@ -4094,7 +4069,7 @@
 ]
 ],
 [
-37,
+36,
 "Subtract two numbers (no exchange)",
 [
 "2.NBT.B.7"
@@ -4108,31 +4083,61 @@
 ]
 ],
 [
-38,
+37,
 "Add two numbers (across a 100)",
 [
 "2.NBT.B.7"
 ]
 ],
 [
-38,
+37,
 "Subtract two numbers (across a 10)",
 [
 "2.NBT.B.7"
 ]
 ],
 [
-38,
+37,
 "Subtract two numbers (across a 100)",
 [
 "2.NBT.B.7"
 ]
 ],
 [
-38,
+37,
 "Complements to 100",
 [
 "2.NBT.B.5"
+]
+],
+[
+38,
+"Make decisions",
+[
+"2.NBT.B.5",
+"2.NBT.B.7"
+]
+],
+[
+38,
+"Subtract a 2-digit number from a 3-digit number",
+[
+"2.NBT.B.7"
+]
+],
+[
+38,
+"Apply number bonds within 10",
+[
+"2.OA.B.2"
+]
+],
+[
+38,
+"Multiples of 2",
+[
+"2.OA.C.3",
+"2.OA.C.4"
 ]
 ]
 ],
