@@ -344,13 +344,14 @@ ${main}${tw}</body></html>`;
   const noteKind = t => { const k = GKIND.find(g => g[1].test(t.trim())); return k ? k : ['oth', null, t.trim()]; };
   const toolName = k => { const T = (window.AwsajPlayer || {}).TOOLS || {}; return T[k] ? T[k][0] : k; };
   function shapeHost(el) {                          // same blocks as player.js shapeHost (.gblk .gbh .gbl .gsub)
-    const lead = [], blocks = [], tools = [], sup = []; let part = null;
+    const lead = [], blocks = [], tools = [], sup = [], best = []; let part = null;
     const blockOf = (kind, label) => { let b = blocks.find(x => x.kind === kind && (kind !== 'oth' || x.label === label));
       if (!b) { b = { kind, label, parts: [] }; blocks.push(b); } return b; };
     [...el.childNodes].forEach(n => {
       if (n.nodeType === 3 && !n.textContent.trim()) return;
       if (n.nodeType === 1 && n.matches('.gtools')) return tools.push(n);
       if (n.nodeType === 1 && n.matches('.gsupport')) return sup.push(n);
+      if (n.nodeType === 1 && n.matches('.gbest')) return best.push(n);          // best tools: first
       if (n.nodeType === 1 && n.tagName === 'H4') {
         const t = n.textContent.trim(), k = noteKind(t);
         const sub = k[0] === 'oth' || GMAIN.test(t) || k[2].toLowerCase() === t.toLowerCase() ? '' : (GSUB[t.toLowerCase()] || t);
@@ -362,6 +363,7 @@ ${main}${tw}</body></html>`;
     });
     blocks.sort((a, b) => ORDER_K.indexOf(a.kind) - ORDER_K.indexOf(b.kind));
     el.textContent = '';
+    best.forEach(n => el.appendChild(n));
     const add = b => {
       const d = document.createElement('div'); d.className = 'gblk k-' + b.kind;
       const h = document.createElement('div'); h.className = 'gbh'; h.textContent = b.label; d.appendChild(h);
@@ -391,7 +393,7 @@ ${main}${tw}</body></html>`;
   }
   // the parts of one shaped note: { stu, point, steps, say, student, watch, ell, tier2, other: [{label, html}], tools }
   function parts(host) {
-    const P = { stu: [], point: [], steps: [], say: [], student: [], watch: [], ell: [], tier2: [], other: [], tools: null, support: null };
+    const P = { stu: [], point: [], steps: [], say: [], student: [], watch: [], ell: [], tier2: [], other: [], tools: null, support: null, best: null };
     const inner = gbl => { const c = gbl.cloneNode(true); const s = c.querySelector('.gsub'); const sub = s ? s.textContent.replace(/:\s*$/, '').trim() : '';
       if (s) s.remove(); let h = c.innerHTML.trim(); const m = h.match(/^<p>([\s\S]*)<\/p>$/); if (m && !/<p>/.test(m[1])) h = m[1].trim(); return { sub, h }; };
     const stepsOf = h => { const box = document.createElement('div'); box.innerHTML = h;
@@ -408,6 +410,7 @@ ${main}${tw}</body></html>`;
       return bits.length > 1 ? bits : [t.replace(/^\s*1[.)]\s+/, '')]; };
     [...host.children].forEach(b => {
       if (b.matches('.gtools')) { P.tools = b; return; }
+      if (b.matches('.gbest')) { if (!P.best) P.best = b; return; }      // best tools (lessons._gd(best=...))
       if (b.matches('.gsupport')) { P.support = b; return; }
       if (!b.matches('.gblk')) return;
       const kind = (b.className.match(/k-(\w+)/) || [])[1], label = ((b.querySelector('.gbh') || {}).textContent || '').trim();
@@ -490,6 +493,11 @@ ${main}${tw}</body></html>`;
   }).filter(v => v.en);
   const toolsText = P => { if (!P.tools) return ''; let list = []; try { list = JSON.parse(P.tools.dataset.tools || '[]'); } catch (e) { }
     return list.length ? list.map(c => esc(c.label || toolName(c.k))).join(' · ') : ''; };
+  // the best tools in print, as text in rank order: "1. Number line · 2. Fraction bars · 3. Area model (coming soon)"
+  const bestText = P => { if (!P.best || P.best.dataset.src === 'tools') return ''; let l = [], m = {};
+    try { l = JSON.parse(P.best.dataset.best || '[]'); } catch (e) { } try { m = JSON.parse(P.best.dataset.meta || '{}') || {}; } catch (e) { }
+    const T = (window.AwsajPlayer || {}).TOOLS || {};
+    return l.slice(0, 3).map((c, i) => `${i + 1}. ` + esc(c.label || (T[c.k] ? T[c.k][0] : (m[c.k] && m[c.k].name) || c.k)) + (T[c.k] ? '' : ' (coming soon)')).join(' · '); };
   const notePartsOf = (html, intro) => { const box = shapedBox(html, intro); return parts(box); };
   // the Visual / concrete support card in print: its parts, and its tools by name
   function supportHtml(P) {
@@ -497,6 +505,11 @@ ${main}${tw}</body></html>`;
     const c = d.cloneNode(true); const sm = c.querySelector('summary'); if (sm) sm.remove();
     let tl = ''; c.querySelectorAll('.gtools').forEach(g => { let l = []; try { l = JSON.parse(g.dataset.tools || '[]'); } catch (e) { }
       if (l.length) tl = l.map(x => esc(x.label || toolName(x.k))).join(' · '); g.remove(); });
+    c.querySelectorAll('.gstool').forEach(g => { let l = [], m = {}; try { l = JSON.parse(g.dataset.best || '[]'); } catch (e) { }   // the concrete / visual tool, as text
+      try { m = JSON.parse(g.dataset.meta || '{}') || {}; } catch (e) { } const T = (window.AwsajPlayer || {}).TOOLS || {};
+      const s = document.createElement('span'); s.className = 'stl';
+      s.innerHTML = l.length ? ` <b>Tool:</b> ` + l.map(x => esc(x.label || (T[x.k] ? T[x.k][0] : (m[x.k] && m[x.k].name) || x.k)) + (T[x.k] ? '' : ' (coming soon)')).join(' · ') : '';
+      g.replaceWith(s); });
     c.querySelectorAll('h5').forEach(h => { const b = document.createElement('b'); b.className = 'sh'; b.textContent = h.textContent + ': '; h.replaceWith(b); });
     return c.innerHTML + (tl ? `<div class="tl"><b>Tools:</b> ${tl}</div>` : '');
   }
@@ -536,6 +549,7 @@ ${main}${tw}</body></html>`;
     if (P.say.length || P.student.length) h += `<h5 class="say">Say</h5><p>${P.say.map(s => `<b>${unq(s)}</b>`).join(' ')}${P.student.length ? (P.say.length ? '<br>' : '') + 'Students: ' + P.student.map(unq).join(' ') : ''}</p>`;
     if (P.watch.length) h += `<h5 class="watch">Watch for</h5><p>${P.watch.map(watchHtml).join('<br>')}</p>`;
     if (P.ell.length || P.tier2.length) h += `<h5 class="ell">ELL / Tier 2</h5><p>${P.ell.map(x => '<b>ELL:</b> ' + x).concat(P.tier2.map(x => '<b>Tier 2:</b> ' + x)).join('<br>')}</p>`;
+    const bt = bestText(P); if (bt) h += `<div class="tl bt"><b>Best tools:</b> ${bt}</div>`;
     const t = toolsText(P); if (t) h += `<div class="tl"><b>Tools:</b> ${t}</div>`;
     const s = supportHtml(P); if (s) h += `<div class="sup"><h5>🧩 Visual / concrete support</h5>${s}</div>`;
     return h + '</div>';
@@ -546,7 +560,7 @@ ${main}${tw}</body></html>`;
     if (e.learn) c1 += keyWordsHtml();
     if (P.point.length && !e.same) c1 += `<div class="ptl"><b class="pt">Point:</b> ${P.point.join(' ')}</div>`;
     if (e.same) return `<tr><td>${c1}</td><td colspan="4" class="same">Same notes as ${esc(e.same)}.</td></tr>`;
-    const c2 = li(P.steps) + P.other.map(o => `<p><b>${esc(o.label)}:</b> ${o.html}</p>`).join('') + (toolsText(P) ? `<p class="tl"><b>Tools:</b> ${toolsText(P)}</p>` : '');
+    const c2 = li(P.steps) + P.other.map(o => `<p><b>${esc(o.label)}:</b> ${o.html}</p>`).join('') + (bestText(P) ? `<p class="tl bt"><b>Best tools:</b> ${bestText(P)}</p>` : '') + (toolsText(P) ? `<p class="tl"><b>Tools:</b> ${toolsText(P)}</p>` : '');
     const c3 = P.say.map(s => `<b>${unq(s)}</b>`).join('<br>') + (P.student.length ? `<br>Students: ${P.student.map(unq).join(' ')}` : '');
     const c4 = P.watch.map(watchHtml).join('<br>');
     const c5 = P.ell.map(x => '<b>ELL:</b> ' + x).concat(P.tier2.map(x => '<b>Tier 2:</b> ' + x)).join('<br>');
@@ -597,7 +611,7 @@ h2.sec:first-of-type{margin-top:0}.brk{break-before:page}
 .stu{background:#eef4ff;border-radius:1.5mm;padding:1.2mm 2.5mm;font-weight:700;margin:1mm 0 1.5mm}
 .card h5{margin:1.8mm 0 .3mm;font:700 8.5pt Lexend,sans-serif;text-transform:uppercase;letter-spacing:.04em}
 .card p,.card ol{margin:0}.card ol,td ol{padding-left:5mm;margin:0}td p{margin:0 0 1mm}
-.tl{font-size:9pt;color:#444;margin-top:1.5mm}.same{color:#666;font-style:italic;font-size:9pt}b.rs{color:#c62828}
+.tl{font-size:9pt;color:#444;margin-top:1.5mm}.tl.bt b{color:#8a5a00}.same{color:#666;font-style:italic;font-size:9pt}b.rs{color:#c62828}
 table{width:100%;border-collapse:collapse}thead{display:table-header-group}
 th{font:700 9pt Lexend,sans-serif;text-transform:uppercase;text-align:left;padding:1.8mm 2mm;border-bottom:2px solid #333}
 td{vertical-align:top;padding:2mm;border-bottom:1px solid #ccc}tr{break-inside:avoid}

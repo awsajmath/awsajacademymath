@@ -52,3 +52,4 @@ body.dock-on.sheetmode .spage{width:min(980px,94%)}
 #dockStrip .dsr.k-say{background:#e7f0fb}
 #dockStrip .dsr.k-watch{background:#fdeceb}
 #dockStrip .dsr.k-acc{background:#fff1e1}
+#dockStrip .gbest{margin:2px 0 6px;padding:5px 8px 7px}#dockStrip .gbest .gbb{min-height:48px;font-size:15px}

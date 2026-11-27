@@ -93,7 +93,7 @@
   function setGuidePos(v) {
     if (!['side', 'top', 'bottom'].includes(v)) return;
     guidePos = v; try { localStorage.setItem('awsajPlayer:guidePos', v); } catch (e) { }
-    placeGuide(); fit(); window.dispatchEvent(new Event('resize'));
+    placeGuide(); try { bestTop(); } catch (e) { } fit(); window.dispatchEvent(new Event('resize'));
   }
   function fit() {
     placeGuide();
@@ -128,6 +128,7 @@
     gs.forEach((g, k) => g.classList.toggle('gpick', mode === 'slides' && k === pick && gs.length === probs().length));
     const g = gs[pick];
     if (scroll && g && g.classList.contains('gpick')) g.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    bestTop();                          // the picked problem's best tools, on top of the guide
   }
   function arrowStep(d) {
     if (mode === 'sheet') return SMAP.length ? stepSheetProblem(d) : $(d > 0 ? 'next' : 'prev').click();
@@ -1220,7 +1221,7 @@
       if (!b) { b = { kind, label, parts: [] }; blocks.push(b); } return b; };
     [...el.childNodes].forEach(n => {
       if (n.nodeType === 3 && !n.textContent.trim()) return;
-      if (n.nodeType === 1 && n.matches('.gph, .gqh')) return top.push(n);
+      if (n.nodeType === 1 && n.matches('.gph, .gqh, .gbest')) return top.push(n);     // best tools: first, under the heading
       if (n.nodeType === 1 && n.matches('.gtools')) return tools.push(n);
       if (n.nodeType === 1 && n.matches('.gsupport')) return sup.push(n);       // Visual / concrete support card: last
       if (n.nodeType === 1 && n.tagName === 'H4') {
@@ -1280,6 +1281,80 @@
     const plain = html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' '), it = String(intro).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
     return plain.includes(it) ? html : `<h4>Introduce</h4><p>${intro}</p>` + html;
   };
+  /* ---------- Best tools (lessons/_kit/handoff/team/BESTTOOLS.md) ----------
+     A problem's note may carry <div class="gbest" data-src="best" data-best='[cfg, ...]' data-meta='{key: {name, why}}'>
+     (lessons._gd(best=[...])): its 2-3 best tools, ranked best first, each opening pre-loaded with the problem's values.
+     The current problem's row goes at the TOP of the guide (side, top or bottom; one guide only). A note with no best
+     uses its first 3 built tools ("Tools"). A planned tool (not built yet) is a grey "coming soon" chip: a tap shows what
+     it will do and a 💬 button to ask for it (the feedback dialog, with the tool and problem filled in). */
+  const bestParse = el => { let list = [], meta = {}; try { list = JSON.parse(el.dataset.best || '[]'); } catch (e) { }
+    try { meta = JSON.parse(el.dataset.meta || '{}') || {}; } catch (e) { } return { list: Array.isArray(list) ? list.filter(c => c && typeof c.k === 'string') : [], meta, src: el.dataset.src || 'best' }; };
+  const bestName = (cfg, meta) => { const t = TOOLS[cfg.k]; return cfg.label || (t ? t[0] : (meta[cfg.k] && meta[cfg.k].name) || cfg.k); };
+  function bestPop(el, cfg, m) {
+    const old = el.querySelector('.gbpop'); if (old) { old.remove(); if (old.dataset.k === cfg.k) return; }
+    const p = document.createElement('div'); p.className = 'gbpop'; p.dataset.k = cfg.k;
+    const h = document.createElement('b'); h.textContent = (m.name || cfg.k) + ': coming soon'; p.appendChild(h);
+    const t = document.createElement('p'); t.textContent = m.why || 'This tool is planned and not built yet.'; p.appendChild(t);
+    const fb = window.AwsajPlayer && window.AwsajPlayer.feedback;
+    if (fb) { const f = document.createElement('button'); f.type = 'button'; f.className = 'gbfb'; f.textContent = '💬 We need this tool (feedback)';
+      f.onclick = () => fb({ tool: { k: cfg.k, cfg: Object.assign({}, cfg), q: currentProblem() }, title: (m.name || cfg.k) + ' (planned, not built yet)' }); p.appendChild(f); }
+    const x = document.createElement('button'); x.type = 'button'; x.className = 'gbx'; x.textContent = 'Close'; x.onclick = () => p.remove(); p.appendChild(x);
+    el.appendChild(p);
+  }
+  // the same row inside the Visual / concrete support card: <div class="gstool" data-role="concrete"|"visual" ...>, the
+  // tool that matches the hands-on way or the picture way (lessons._gd(support=dict(concrete_tool=..., visual_tool=...)))
+  function bestFill(el, label) {          // (re)build one row's buttons from its data
+    const { list, meta, src } = bestParse(el), sup = el.classList.contains('gstool');
+    el.textContent = ''; if (!sup) el.dataset.src = src;
+    const h = document.createElement('div'); h.className = 'gbh2';
+    h.textContent = sup ? (el.dataset.role === 'visual' ? '👁 Visual tool' : '✋ Concrete tool') : (src === 'best' ? '★ Best tools' : 'Tools') + (label ? ' · ' + label : '');
+    el.appendChild(h);
+    const row = document.createElement('div'); row.className = 'gbrow'; el.appendChild(row);
+    list.slice(0, sup ? 2 : 3).forEach((cfg, i) => {
+      const t = TOOLS[cfg.k], m = meta[cfg.k] || {}, b = document.createElement('button');
+      b.type = 'button'; b.className = 'gbb' + (t ? '' : ' planned'); b.dataset.k = cfg.k;
+      if (!sup) { const n = document.createElement('span'); n.className = 'gbn'; n.textContent = i + 1; b.appendChild(n); }
+      const s = document.createElement('span'); s.className = 'gbt'; s.textContent = bestName(cfg, meta); b.appendChild(s);
+      if (t) { b.title = 'Open it with this problem'; b.onclick = () => t[1](cfg); }
+      else {
+        b.setAttribute('aria-label', bestName(cfg, meta) + ' (coming soon: not built yet)'); b.title = 'Coming soon' + (m.why ? ': ' + m.why : '');
+        const c = document.createElement('span'); c.className = 'gbs'; c.textContent = 'coming soon'; b.appendChild(c);
+        b.onclick = e => { e.stopPropagation(); bestPop(el, cfg, m); };
+      }
+      row.appendChild(b);
+    });
+  }
+  // side guide: first in the guide body; guide at the top or bottom (a band of columns): its own strip above the columns
+  function bestTop() {                    // the current problem's row, first in the guide
+    const gb = $('guideBody'); if (!gb) return;
+    const band = /\bgpos-(top|bottom)\b/.test(document.body.className), box = band ? $('guide') : gb;
+    const put = el => box.insertBefore(el, band ? gb : gb.firstChild);
+    document.querySelectorAll('#guide > .gbest-top[data-copy], #guideBody > .gbest-top[data-copy]').forEach(x => x.remove());
+    const mine = document.querySelector('#guide > .gbest-top, #guideBody > .gbest-top');
+    if (mine) { if (mine.parentElement !== box) put(mine); return; }      // a one-problem note: its own row is already on top
+    if (guideWhole) return;
+    const th = gb.querySelector('.gthis'); if (!th) return;
+    const qs = [...th.querySelectorAll('.gq')];
+    let host = th, label = '';
+    if (qs.length > 1) {                  // several problems on the slide: the picked one (each keeps its own row too)
+      host = th.querySelector('.gq.gpick'); if (!host) return;
+      label = ((host.querySelector('.gqh') || {}).textContent || '').trim();
+    } else if (qs.length === 1) host = qs[0];
+    const out = x => !x.closest('.gsupport');
+    const own = [...host.querySelectorAll('.gbest')].find(out);
+    let el;
+    if (own && qs.length <= 1) el = own;
+    else if (own) { el = document.createElement('div'); el.className = 'gbest'; el.dataset.best = own.dataset.best; el.dataset.src = own.dataset.src || 'best';
+      if (own.dataset.meta) el.dataset.meta = own.dataset.meta; el.dataset.copy = '1'; }
+    else {
+      const g = [...host.querySelectorAll('.gtools')].find(out); if (!g) return;
+      let l = []; try { l = JSON.parse(g.dataset.tools || '[]'); } catch (e) { }
+      l = (Array.isArray(l) ? l : []).filter(c => c && TOOLS[c.k]).slice(0, 3); if (!l.length) return;
+      el = document.createElement('div'); el.className = 'gbest'; el.dataset.src = 'tools'; el.dataset.best = JSON.stringify(l); el.dataset.copy = '1';
+    }
+    el.classList.add('gbest-top'); bestFill(el, label); put(el);
+  }
+  Object.assign(window.AwsajPlayer, { bestFill, bestParse });
   function renderGuide() {
     if (!$('guide').classList.contains('open')) return;
     const link = L.guideUrl ? ` <a href="${L.guideUrl}" target="_blank" rel="noopener">Open the Guide D PDF ↗</a>` : '';
@@ -1308,6 +1383,7 @@
     // key teacher wording (anything in curly quotes) stands out in bold
     html = html.replace(/“([^”<]{2,300})”/g, '<b class="kw">“$1”</b>');
     html = shapeNotes(html);
+    document.querySelectorAll('#guide > .gbest-top').forEach(x => x.remove());   // the last problem's best tools strip (guide top / bottom)
     $('guideBody').innerHTML = btn + (html || '<p>No Guide D notes for this slide.</p>');
     // this problem's tools: each button opens the tool already set up with the problem's numbers
     $('guideBody').querySelectorAll('.gtools').forEach(box => {
@@ -1320,6 +1396,7 @@
         box.appendChild(b);
       });
     });
+    $('guideBody').querySelectorAll('.gbest, .gstool').forEach(el => bestFill(el));   // best tools rows (bestTop puts one on top) + support card tools
     $('gWhole').onclick = () => { guideWhole = !guideWhole; renderGuide(); $('guideBody').scrollTop = 0; };
     applyGuidePick(false);
     $('guideSrc').innerHTML = (L.guideSrc || '') + link;

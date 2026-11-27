@@ -352,3 +352,47 @@ body.inking #wrap{touch-action:none}
 body.gpos-bottom #guide{top:auto!important;bottom:70px!important}
 body.gpos-top #guide .gthis,body.gpos-bottom #guide .gthis{border:0;padding:0;background:none}
 #ink{width:1600px;height:900px}
+
+/* Best tools (lessons._gd(best=...), handoff/team/BESTTOOLS.md): the current problem's 2-3 best tools, ranked, on top of
+   the guide. Big touch targets for the Promethean board (56 px). Planned tools are grey "coming soon" chips. */
+.gbest{margin:0 0 10px;padding:8px 10px 10px;border:2px solid #f0b429;border-radius:12px;background:#fff8e6;break-inside:avoid;break-inside:avoid-column}
+.gbest[data-src="tools"]{border-color:#9cc3f0;background:#f2f7fd}
+.gbest:empty{display:none}
+.gbest .gbh2{font:700 14px Lexend,sans-serif;color:#8a5a00;margin:0 0 6px;letter-spacing:.02em}
+.gbest[data-src="tools"] .gbh2{color:#1F5FA8}
+.gbest .gbrow{display:flex;flex-wrap:wrap;gap:8px}
+.gbest .gbb{display:inline-flex;align-items:center;gap:8px;min-height:56px;min-width:56px;padding:6px 16px 6px 8px;font:600 18px Andika,sans-serif;color:#1F5FA8;background:#fff;border:2px solid #1F5FA8;border-radius:28px;cursor:pointer;touch-action:manipulation;text-align:left;line-height:1.15}
+.gbest .gbb:hover{background:#1F5FA8;color:#fff}
+.gbest .gbn{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#f0b429;color:#3b2a00;font:700 16px Lexend,sans-serif;flex:none}
+.gbest .gbb.planned{color:#6b6b6b;border:2px dashed #a9a9a9;background:#f1f1f1;cursor:help}
+.gbest .gbb.planned:hover{background:#e6e6e6;color:#444}
+.gbest .gbb.planned .gbn{background:#cfcfcf;color:#555}
+.gbest .gbs{font:700 11px Lexend,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:#555;background:#dedede;border-radius:8px;padding:3px 7px;white-space:nowrap}
+.gbest .gbpop{margin-top:8px;padding:10px 12px;border:1.5px solid #a9a9a9;border-radius:10px;background:#fff;font:15px/1.35 Andika,sans-serif;color:#333}
+.gbest .gbpop b{display:block;font:700 15px Lexend,sans-serif;color:#555;margin-bottom:2px}
+.gbest .gbpop p{margin:0 0 8px}
+.gbest .gbpop button{min-height:48px;padding:6px 14px;margin:0 8px 0 0;font:600 15px Andika,sans-serif;border-radius:24px;border:2px solid #1F5FA8;background:#fff;color:#1F5FA8;cursor:pointer}
+.gbest .gbpop button:hover{background:#1F5FA8;color:#fff}
+.gbest .gbpop .gbx{border-color:#999;color:#555}
+
+/* the Visual / concrete support card's own tool rows (concrete_tool / visual_tool) */
+.gstool{margin:4px 12px 8px;padding:6px 8px 8px;border:1.5px dashed #2e7d5b;border-radius:10px;background:#fff}
+.gstool:empty{display:none}
+.gstool .gbh2{font:700 12px Lexend,sans-serif;color:#1f6b4a;margin:0 0 5px;letter-spacing:.03em;text-transform:uppercase}
+.gstool .gbrow{display:flex;flex-wrap:wrap;gap:8px}
+.gstool .gbb{display:inline-flex;align-items:center;gap:8px;min-height:56px;min-width:56px;padding:6px 16px;font:600 17px Andika,sans-serif;color:#1f6b4a;background:#fff;border:2px solid #2e7d5b;border-radius:28px;cursor:pointer;touch-action:manipulation;text-align:left;line-height:1.15}
+.gstool .gbb:hover{background:#2e7d5b;color:#fff}
+.gstool .gbb.planned{color:#6b6b6b;border:2px dashed #a9a9a9;background:#f1f1f1;cursor:help}
+.gstool .gbs{font:700 11px Lexend,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:#555;background:#dedede;border-radius:8px;padding:3px 7px;white-space:nowrap}
+.gstool .gbpop{margin-top:8px;padding:10px 12px;border:1.5px solid #a9a9a9;border-radius:10px;background:#fff;font:15px/1.35 Andika,sans-serif;color:#333}
+.gstool .gbpop b{display:block;font:700 15px Lexend,sans-serif;color:#555;margin-bottom:2px}
+.gstool .gbpop p{margin:0 0 8px}
+.gstool .gbpop button{min-height:48px;padding:6px 14px;margin:0 8px 0 0;font:600 15px Andika,sans-serif;border-radius:24px;border:2px solid #1F5FA8;background:#fff;color:#1F5FA8;cursor:pointer}
+.gbest .gbb.planned,.gstool .gbb.planned{flex-wrap:wrap;row-gap:4px}.gbest .gbb .gbt,.gstool .gbb .gbt{min-width:0}
+
+/* guide at the top or bottom: the current problem's best tools are one strip above the columns (never split) */
+#guide > .gbest-top{flex:none;display:flex;align-items:center;gap:10px;margin:6px 8px 0;padding:5px 10px;overflow-x:auto;flex-wrap:wrap}
+#guide > .gbest-top .gbh2{margin:0;white-space:nowrap}
+#guide > .gbest-top .gbrow{flex-wrap:nowrap}
+#guide > .gbest-top .gbb{min-height:52px;white-space:nowrap}
+#guide > .gbest-top .gbpop{flex-basis:100%}

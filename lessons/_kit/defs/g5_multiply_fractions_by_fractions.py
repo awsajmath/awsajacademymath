@@ -269,3 +269,81 @@ L["warm4_guides"] = [
                      "“Same amount, bigger parts: 3 quarters.”", [FBR(8, 6), FBR(4, 3)])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (27 Nov, pilot; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Fraction x fraction: the area model (planned: a 1 by 1 square cut one way by one fraction and the other way by the other,
+# the overlap is the product) is the best tool; until it is built the grid (the same square on squares) stands in second,
+# then a fraction bar or fraction wall for the product or simplest form.
+from lessons import set_best  # noqa: E402
+AM = lambda a, b, **k: dict({"k": "areamodel", "mode": "fraction", "a": a, "b": b}, **k)
+GR = lambda c, r: {"k": "grid", "cols": c, "rows": r}
+FBP = lambda d, s: {"k": "fractionbar", "den": d, "shaded": s}
+set_best(L, {
+    "warm": [
+        [{"k": "multchart", "col": 9, "hit": [7, 9]}, {"k": "array", "rows": 7, "cols": 9, "split": 5}, {"k": "areamodel", "a": 7, "b": 9, "split": [[7], [5, 4]]}],
+        [{"k": "fractionbar", "den": 5, "shaded": 6, "bars": 2},
+         {"k": "numberline", "from": 0, "to": 2, "den": 5, "labels": "ends", "jumps": [[0, "3/5", "3/5"], ["3/5", "6/5", "3/5"]]},
+         {"k": "mixedfrac", "num": 6, "den": 5}],
+        [{"k": "column", "op": "-", "a": "4,600", "b": "1,250"},
+         {"k": "numberline", "from": 1000, "to": 5000, "open": True, "jumps": [[1250, 2000, "+750"], [2000, 4600, "+2,600"]]},
+         {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4600}],
+        [{"k": "fractionstrips", "dens": [1, 4, 8], "shade": {"8": 6, "4": 3}, "line": "3/4"},
+         {"k": "fractionlines", "dens": [4, 8], "marks": [{"den": 4, "num": 3}, {"den": 8, "num": 6}]}, FBP(8, 6)],
+    ],
+    "prereq": [
+        [{"k": "fractionofset", "total": 6, "num": 1, "den": 3}, {"k": "barmodel", "mode": "share", "total": 6, "groups": 3, "each": "?", "answer": 2},
+         {"k": "equalgroups", "groups": 3, "each": 2, "total": 6}],
+        [{"k": "fractionbar", "den": 3, "shaded": 8, "bars": 3},
+         {"k": "numberline", "from": 0, "to": 3, "den": 3, "labels": "ends", "jumps": [[0, "2/3", "2/3"], ["2/3", "4/3", "2/3"], ["4/3", 2, "2/3"], [2, "8/3", "2/3"]]},
+         {"k": "mixedfrac", "num": 8, "den": 3}],
+        [{"k": "factorpairs", "n": 40}, {"k": "factorpairs", "n": 6}, {"k": "multchart", "col": 2}],
+    ],
+    "ido": [
+        [AM("1/2", "1/3"), GR(2, 3), FBP(6, 1)],
+        [AM("2/3", "4/5"), GR(3, 5), FBP(15, 8)],
+    ],
+    "wedo": [
+        [AM("1/4", "1/3"), GR(4, 3), FBP(12, 1)],
+        [AM("3/4", "1/2"), GR(4, 2), FBP(8, 3)],
+        [{"k": "mixedfrac", "num": 12, "den": 5}, {"k": "fractionbar", "den": 5, "shaded": 12, "bars": 3},
+         {"k": "numberline", "from": 0, "to": 3, "den": 5, "labels": "ends", "marks": [{"at": "12/5", "show": "?"}]}],
+        [AM("2/3", "3/4"), {"k": "fractionstrips", "dens": [1, 2, 12], "shade": {"12": 6, "2": 1}, "line": "1/2"}, GR(3, 4)],
+    ],
+    "youdo": [
+        [AM("1/2", "1/4"), GR(2, 4), FBP(8, 1)],
+        [AM("1/3", "1/5"), GR(3, 5), FBP(15, 1)],
+        [AM("2/3", "1/2"), GR(3, 2), {"k": "fractionstrips", "dens": [1, 3, 6], "shade": {"6": 2, "3": 1}, "line": "1/3"}],
+        [AM("2/3", "4/5"), GR(3, 5)],
+        [AM("3/8", "2/5"), GR(8, 5), {"k": "factorpairs", "n": 40}],
+        [AM("1/10", "1/?", answer=5), {"k": "multchart", "col": 10, "hit": [5, 10]}],
+        [AM("4/5", "2/3", units="m"), GR(5, 3)],
+        [AM("3/4", "1/2", units="m"), GR(4, 2), GR(3, 8)],
+    ],
+    "exit": [
+        [AM("1/5", "1/2"), GR(5, 2)],
+        [AM("3/4", "2/9"), GR(4, 9)],
+    ],
+})
+
+# the Visual / concrete support card's own tools (Tim, 27 Nov): (concrete_tool, visual_tool) per problem. Concrete =
+# folding a paper square into columns and rows (planned paperfold, square mode) or fraction strips (planned
+# fractionstrips); visual = the grid the card asks students to draw (built), or a bar / number line.
+from lessons import set_support_tools  # noqa: E402
+SQ = lambda c, sc, r, sr: {"k": "paperfold", "shape": "square", "cols": c, "shadeCols": sc, "rows": r, "shadeRows": sr}
+set_support_tools(L, {
+    "warm": [
+        ({"k": "counters", "n": 63, "rows": 9}, {"k": "array", "rows": 7, "cols": 9}),
+        ({"k": "fractionstrips", "dens": [1, 5]}, {"k": "numberline", "from": 0, "to": 2, "den": 5, "labels": "ends", "jumps": [[0, "3/5", "3/5"], ["3/5", "6/5", "3/5"]]}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4600}, {"k": "numberline", "from": 1000, "to": 5000, "open": True, "jumps": [[1250, 4250, "+3,000"], [4250, 4600, "+350"]]}),
+        ({"k": "fractionstrips", "dens": [1, 4, 8], "line": "3/4"}, FBP(8, 6)),
+    ],
+    "prereq": [({"k": "equalgroups", "groups": 3, "each": 2, "total": 6}, {"k": "barmodel", "mode": "share", "total": 6, "groups": 3, "each": "?", "answer": 2}),
+               ({"k": "fractionstrips", "dens": [1, 3]}, {"k": "fractionbar", "den": 3, "shaded": 8, "bars": 3}),
+               ({"k": "fractionstrips", "dens": [1, 20, 40], "line": "3/20"}, [FBP(40, 6), FBP(20, 3)])],
+    "ido": [(SQ(2, 1, 3, 1), GR(2, 3)), (SQ(3, 2, 5, 4), GR(3, 5))],
+    "wedo": [(SQ(4, 1, 3, 1), GR(4, 3)), (SQ(4, 3, 2, 1), GR(4, 2)),
+             ({"k": "fractionstrips", "dens": [1, 5]}, {"k": "fractionbar", "den": 5, "shaded": 12, "bars": 3}), (SQ(3, 2, 4, 3), GR(3, 4))],
+    "youdo": [(SQ(2, 1, 4, 1), GR(2, 4)), (SQ(3, 1, 5, 1), GR(3, 5)), (SQ(3, 2, 2, 1), GR(3, 2)), (SQ(3, 2, 5, 4), GR(3, 5)),
+              (SQ(8, 3, 5, 2), GR(8, 5)), (SQ(10, 1, 5, 1), GR(10, 5)), (SQ(5, 4, 3, 2), GR(5, 3)), (SQ(4, 3, 2, 1), [GR(4, 2), GR(3, 8)])],
+    "exit": [(SQ(5, 1, 2, 1), GR(5, 2)), (SQ(4, 3, 9, 2), GR(4, 9))],
+})
