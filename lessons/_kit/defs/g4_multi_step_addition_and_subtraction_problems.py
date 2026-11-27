@@ -343,3 +343,6 @@ L["warm4_guides"] = [
          watch="Writing 10 (2 sides) or 24 (area). Response: “How many sides does it have?”", tools=[{"k": "grid", "cols": 8, "rows": 6}],
          support=SP(["Make the rectangle with 6 cm and 4 cm straws.", "Lay the straws in a line and measure: 20 cm."], ["Draw it on 1 cm grid paper.", "Count the edge lengths round: 20."], "“Go all the way around.”", [{"k": "grid", "cols": 8, "rows": 6}])),
 ]
+
+# R7 (page cap: answer-sized boxes made the sheet longer; the last I Do is taught on the slides only)
+L["ido"][-1]["sheet"] = False
