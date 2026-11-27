@@ -630,8 +630,9 @@
    "title": "Add up to four two-digit numbers",
    "path": "lessons/g2-add-up-to-four-two-digit-numbers/",
    "sheet": "lessons/g2-add-up-to-four-two-digit-numbers/sheet.pdf",
-   "slides": 16,
-   "wrm": "Custom CCSS lesson · #16",
+   "extra": "lessons/g2-add-up-to-four-two-digit-numbers/extra.pdf",
+   "slides": 18,
+   "wrm": "Custom CCSS lesson · #9",
    "ccss": "2.NBT.B.6"
   },
   {
@@ -1039,7 +1040,8 @@
    "title": "Solve one-step word problems using bar models",
    "path": "lessons/g2-solve-one-step-word-problems-using-bar-models/",
    "sheet": "lessons/g2-solve-one-step-word-problems-using-bar-models/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g2-solve-one-step-word-problems-using-bar-models/extra.pdf",
+   "slides": 21,
    "wrm": "Custom CCSS lesson · #17",
    "ccss": "2.OA.A.1"
   },
@@ -1049,8 +1051,9 @@
    "title": "Solve two-step word problems identifying both operations",
    "path": "lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
    "sheet": "lessons/g2-solve-two-step-word-problems-identifying-both-operations/sheet.pdf",
-   "slides": 16,
-   "wrm": "Custom CCSS lesson · #18",
+   "extra": "lessons/g2-solve-two-step-word-problems-identifying-both-operations/extra.pdf",
+   "slides": 21,
+   "wrm": "Custom CCSS lesson · #11",
    "ccss": "2.OA.A.1"
   },
   {
@@ -1102,7 +1105,8 @@
    "title": "Subtract two numbers (across a 100)",
    "path": "lessons/g2-subtract-two-numbers-across-a-100/",
    "sheet": "lessons/g2-subtract-two-numbers-across-a-100/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g2-subtract-two-numbers-across-a-100/extra.pdf",
+   "slides": 24,
    "wrm": "WRM Year 3 · Autumn Block 2 · Step 16",
    "ccss": "2.NBT.B.7"
   },
@@ -1593,7 +1597,8 @@
    "title": "Partition a mixed number",
    "path": "lessons/g3-partition-a-mixed-number/",
    "sheet": "lessons/g3-partition-a-mixed-number/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g3-partition-a-mixed-number/extra.pdf",
+   "slides": 20,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 3",
    "ccss": "3.NF.A.1, 4.NF.B.3"
   },
