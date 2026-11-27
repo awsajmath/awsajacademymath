@@ -14,13 +14,13 @@ PW = lambda w, p: {"k": "barmodel", "mode": "partwhole", "whole": w, "parts": p,
 GR = {"k": "grid", "cols": 10, "rows": 8}
 RU = {"k": "ruler", "unit": "cm", "length": 15}
 WORK = dict(multistep=True)
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
 
 WARM4 = [
     calc("6 × 4 =", "24", "Multiply", "fluency"),
     Wm(wq("Write the time.", clock(3, 47, r=96), "{B}"), "3:47", "What time does the clock show?", "Time to the minute", "last week"),
-    dict(q='<p class="big">5,302 − 1,270</p>', a="4,032", slide="5,302 − 1,270 = ___ (column method)", strand="Subtract 4-digit numbers",
-         when="last term", calc=True),
-    Wm(wq("Complete.", None, "1/4 of 20 = {B}"), "5", "1/4 of 20 = ___", "Fractions", "last month"),
+    calc("532 − 127 =", "405", "Subtract 3-digit numbers", "last term"),
+    Wm(wq("Find half.", None, "Half of 20 = {B}"), "10", "Half of 20 = ___", "Fractions", "last month"),
 ]
 
 L = dict(
@@ -32,7 +32,7 @@ L = dict(
     ccss="3.MD.D.8",
     wrm="WRM Year 4 · Spring Block 2 · Step 6",
     prereq=[
-        calc("12 − 7 =", "5", "Subtract", "check"),
+        calc("11 − 6 =", "5", "Subtract", "check"),
         dict(q=wq("Write the missing part.", nc(svg.part_whole(9, [3, None], r=44, gap=40)), "{B}"), a="6", slide="Whole 9, part 3, other part ___"),
         dict(q=wq("Write the missing side.", rect(8, 3, show=(0, 1), hide=(2,), size=260), "{B} cm"), a="8", slide="A rectangle: top 8 cm. Bottom ___"),
     ],
@@ -69,17 +69,17 @@ L = dict(
              work=mc(["14 + 6 = 20", "14 − 6 = 8", "8 − 6 = 2"]), a="b) 14 − 6 = 8"),
         dict(stars=3, prompt="Find side a and side b.", svg=lsh(15, 11, 9, 4, show=(0, 1, 4, 5), letters={2: "a", 3: "b"}),
              work=fr("a = {B} cm") + fr("b = {B} cm"), a="a = 6 cm (15 − 9); b = 7 cm (11 − 4)", **WORK),
-        dict(stars=3, prompt="Tiny says: “The missing side is 12 + 7 = 19 cm.” Explain why Tiny is wrong.",
-             svg=lsh(12, 7, 7, 3, show=(0, 1, 3, 4, 5), hide=(2,)), work=fr("It is a {B}, so I subtract.") + big("12 − 7 = {B} cm"),
-             a="part; 5 cm"),
+        dict(stars=3, prompt="Tiny says: “The missing side is 13 + 9 = 22 cm.” Explain why Tiny is wrong.",
+             svg=lsh(13, 7, 9, 3, show=(0, 1, 3, 4, 5), hide=(2,)), work=fr("It is a {B}, so I subtract.") + big("13 − 9 = {B} cm"),
+             a="part; 4 cm"),
     ],
     exit=[
-        dict(wide=True, prompt="Find the missing side.", svg=lsh(6, 5, 4, 2, show=(0, 1, 3, 4, 5), hide=(2,)), work=fr("{B} cm"), a="2 cm (6 − 4)"),
-        dict(wide=True, prompt="Find the missing side.", svg=lsh(7, 7, 3, 4, hide=(5,)), work=fr("{B} cm"), a="7 cm (4 + 3)"),
+        dict(prompt="Find the missing side.", svg=lsh(6, 5, 4, 2, show=(0, 1, 3, 4, 5), hide=(2,)), work=fr("{B} cm"), a="2 cm (6 − 4)"),
+        dict(prompt="Find the missing side.", svg=lsh(7, 7, 3, 4, hide=(5,)), work=fr("{B} cm"), a="7 cm (4 + 3)"),
     ],
 )
 L["student_intro"] = "In this lesson we will find missing side lengths. The parts add up to the whole side."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a clock for box 2, grid paper for box 3 and 20 counters for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a clock for box 2, base 10 blocks for box 3 and 20 counters for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y4 · Spring · Block 2 · Step 6 · Find missing lengths in rectilinear shapes"
 L["guide_url"] = "https://drive.google.com/file/d/1EKc69diu-R49Yo8DLkuFJoqzcMPaLQVU/view"
@@ -88,8 +88,8 @@ L["guide"] = guide(
     dnm="ask “part or whole?” every time: a whole side is the 2 parts added; a missing part is the whole minus the known part. Only use sides that line up (both horizontal or both vertical).",
     model="A bar model: the whole side is the whole bar, the 2 shorter sides are the parts. Keep the labeled shape beside it.",
     avoid="Turning it into a perimeter task (next step); pairing a horizontal side with a vertical side; measuring with a ruler (the shapes are labeled).",
-    strands=["multiply (fluency)", "time to the minute (last week)", "subtract 4-digit numbers (last term)", "fractions (last month)"],
-    checks=["12 − 7 = 5.", "Finds a missing part (whole 9, part 3).", "Opposite sides of a rectangle are equal."],
+    strands=["multiply (fluency)", "time to the minute (last week)", "subtract 3-digit numbers (last term)", "fractions (last month)"],
+    checks=["11 − 6 = 5.", "Finds a missing part (whole 9, part 3).", "Opposite sides of a rectangle are equal."],
     gate="if “opposite sides are equal” and part-whole are not secure, color the matching sides of a rectangle and a bar model first.",
     vocab=[("rectilinear shape", "a shape with straight sides and right angles"), ("horizontal", "going across, like the floor"),
            ("vertical", "going up and down, like a wall")],
@@ -118,10 +118,11 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: rectilinear shape, h
                       tier2="Students lay 2 paper strips (the parts) along the whole side and see they match.",
                       watch="Students who add every number on the shape. Response: “Which sides line up with the missing one?”")
 
-attach(L, {
+_NOTES = {
     "prereq": [
-        N("In this problem we subtract.", "12 − 7 = 5: count on from 7 to 12.", ["Count on from 7.", "8, 9, 10, 11, 12: 5.", "Write 5."],
-          "Frame: “12 − 7 = 5.”", "Use a number line.", "Writing 19. Response: “Take away, or count on.”", tools=[{"k": "numberline", "from": 0, "to": 12, "step": 1}]),
+        N("In this problem we subtract.", "11 − 6 = 5: count on from 6 to 11. Subtracting finds a missing part.", ["Count on from 6.", "7, 8, 9, 10, 11: 5.", "Write 5."],
+          "Frame: “11 − 6 = 5.”", "Use a number line.", "Writing 17. Response: “Take away, or count on.”",
+          tools=[{"k": "numberline", "from": 0, "to": 12, "step": 1, "marks": [6, 11], "jumps": [[6, 11, "+5"]]}]),
         N("In this problem we find a part.", "Whole 9, part 3: 9 − 3 = 6.", ["Find the whole: 9.", "Find the part: 3.", "9 − 3 = 6."],
           "Frame: “The whole is 9. The part is 3. The other part is 6.”", "Use 9 counters.", "Writing 12. Response: “Is 12 bigger than the whole?”", tools=[{"k": "partwhole", "whole": 9, "parts": [3, 6]}]),
         N("In this problem we use opposite sides.", "Opposite sides of a rectangle are equal: the bottom is 8 cm.", ["Find the side opposite.", "It is the same length.", "Write 8."],
@@ -163,14 +164,80 @@ attach(L, {
         N("In this problem 2 sides are missing.", "a is a part across: 15 − 9 = 6. b is a part up and down: 11 − 4 = 7.", ["1. Side a: 15 − 9 = 6.", "2. Side b: 11 − 4 = 7.", "Write both with cm."],
           "Frame: “a and b are parts, so I subtract.”", "Do one side at a time; cover the other.", "Using 10 for b's whole. Response: “Which side is the whole height?”",
           tell="“2 steps. Part or whole for each.”", reveals="Finds 2 missing sides. Skip if overloaded.", tools=[PW(15, [9, "?"]), PW(11, [4, "?"]), GR]),
-        N("In this problem Tiny is wrong.", "The missing side is a part of the 12 cm bottom, so subtract: 12 − 7 = 5 cm.", ["Is it a part or a whole? A part.", "Subtract: 12 − 7.", "Write 5."],
-          "Frame: “It is a part, so I subtract. A part cannot be longer than the whole.”", "Show strips: 7 and 5 make 12.", "Agreeing with Tiny. Response: “Is 19 longer than the bottom?”",
-          tell="“A part is shorter than the whole.”", reveals="Explains part and whole. Skip if overloaded.", tools=[PW(12, [7, "?"])]),
+        N("In this problem Tiny is wrong.", "The missing side is a part of the 13 cm bottom, so subtract: 13 − 9 = 4 cm.", ["Is it a part or a whole? A part.", "Subtract: 13 − 9.", "Write 4."],
+          "Frame: “It is a part, so I subtract. A part cannot be longer than the whole.”", "Show strips: 9 and 4 make 13.", "Agreeing with Tiny. Response: “Is 22 longer than the bottom?”",
+          tell="“A part is shorter than the whole.”", reveals="Explains part and whole. Skip if overloaded.", tools=[PW(13, [9, "?"])]),
     ],
     "exit": [
-        N("In this problem we find a part.", "6 − 4 = 2 cm.", ["Part or whole?", "Subtract."], "Read the question aloud.",
-          "Read aloud; no prompting.", "Writing 10. Note it.", reveals="Subtracts a part from the whole."),
-        N("In this problem we find a whole.", "4 + 3 = 7 cm.", ["Part or whole?", "Add."], "Read the question aloud.",
-          "Read aloud.", "Writing 1. Note it.", reveals="Adds 2 parts to find the whole."),
+        N("In this problem we find a part.", "The bottom (6 cm) is the whole width and the top (4 cm) is a part, so the step is 6 − 4 = 2 cm.",
+          ["Find the whole: 6.", "Find the part: 4.", "Subtract: 6 − 4 = 2."], "Read the question aloud.",
+          "Read aloud; no prompting.", "Writing 10. Note it.", reveals="Subtracts a part from the whole.", tools=[PW(6, [4, "?"])]),
+        N("In this problem we find a whole.", "The 2 vertical parts (4 cm and 3 cm) make the whole left side: 4 + 3 = 7 cm.",
+          ["Find the 2 vertical parts.", "The missing side is the whole.", "Add: 4 + 3 = 7."], "Read the question aloud.",
+          "Read aloud.", "Writing 1. Note it.", reveals="Adds 2 parts to find the whole.", tools=[PW(7, [4, 3])]),
     ],
-})
+}
+
+# Visual / concrete support card for every problem (27 Nov), in the order of the lists above.
+_SUB = lambda w, p, u="cm": S([f"Lay a {w} {u} strip for the whole side.", f"Lay a {p} {u} strip under it, lined up at one end.", f"The gap is the missing part: {w - p} {u}."],
+                              ["Draw a bar model: the whole on top, 2 parts below.", f"Write {w} on top and {p} in 1 part.", f"{w} − {p} = {w - p}."],
+                              "“It is a part, so I subtract: whole − part.”", f"Count on from {p} to {w}.", [PW(w, [p, "?"])])
+_ADD = lambda a, b, u="cm": S([f"Lay a {a} {u} strip and a {b} {u} strip end to end.", f"Lay them beside the missing side: they match it.", f"{a} + {b} = {a + b} {u}."],
+                              ["Draw a bar model: 2 parts below, the whole on top.", f"Write {a} and {b} in the parts.", f"Add: {a + b}."],
+                              "“It is the whole, so I add the 2 parts.”", "Trace the 2 parts in one color and the whole in another.", [PW(a + b, [a, b])])
+_SUP = {
+    "prereq": [
+        S(["Take 11 counters.", "Take away 6.", "Count what is left: 5."], ["Draw a number line.", "Jump from 6 to 11: 5."], "“Subtract finds the part that is left.”",
+          "Count on from 6 on fingers.", [{"k": "numberline", "from": 0, "to": 12, "step": 1, "jumps": [[6, 11, "+5"]]}]),
+        S(["Take 9 counters.", "Put 3 in one part.", "The rest go in the other part: 6."], ["Draw the part-whole model.", "Write 9 − 3 = 6."], "“Whole − part = the other part.”",
+          "Use a ten frame: 9 dots, cover 3.", [{"k": "partwhole", "whole": 9, "parts": [3, 6]}]),
+        S(["Make a rectangle with 2 long and 2 short straws.", "Lay the top straw on the bottom: the same length."], ["Color the top and bottom red.", "Color the 2 short sides blue."],
+          "“Opposite sides of a rectangle are equal.”", "Fold a paper rectangle in half: the sides match.", [{"k": "shapes2d", "shape": "rectangle", "show": ["sides"]}]),
+    ],
+    "ido": [_ADD(4, 3), _SUB(8, 4), _SUB(12, 7)],
+    "wedo": [_SUB(10, 6), _ADD(5, 4),
+             S(["Side a: lay a 5 cm strip on the 12 cm strip; the gap is 7 cm.", "Side b: lay 3 cm and 5 cm strips end to end: 8 cm."],
+               ["Draw 2 bar models, one for a and one for b.", "a: whole 12, part 5.", "b: parts 3 and 5."],
+               "“a is a part, so subtract. b is a whole, so add.”", "Cover side b while you find side a.", [PW(12, [5, "?"]), PW(8, [3, 5])]),
+             _SUB(10, 2)],
+    "youdo": [_ADD(3, 5), _SUB(9, 5),
+              S(["Make the rectangle with straws.", "Lay the top straw on the bottom: 15 m."], ["Color the top and bottom the same color."],
+                "“Opposite sides are equal.”", "Point to the side opposite the missing one.", [{"k": "shapes2d", "shape": "rectangle", "show": ["sides"]}]),
+              _ADD(6, 7), _SUB(11, 4), _SUB(14, 6),
+              S(["Side a: lay a 9 cm strip on a 15 cm strip; the gap is 6 cm.", "Side b: lay a 4 cm strip on an 11 cm strip; the gap is 7 cm."],
+                ["Draw 2 bar models.", "a: whole 15, part 9.", "b: whole 11, part 4."], "“Both are parts, so subtract both.”", "Do side a, then cover it and do side b.",
+                [PW(15, [9, "?"]), PW(11, [4, "?"])]),
+              _SUB(13, 9)],
+    "exit": [_SUB(6, 4), _ADD(4, 3)],
+}
+_SUP["exit"] = [dict(x, ideas="Exit ticket: support only after the student tries alone.") for x in _SUP["exit"]]
+for _sec, _ss in _SUP.items():
+    assert len(_ss) == len(_NOTES[_sec]), _sec
+    for _n, _s in zip(_NOTES[_sec], _ss):
+        _n["support"] = _s
+attach(L, _NOTES)
+
+# Warm-up teacher wording, tools and support for each of the 4 boxes (27 Nov).
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply.", steps=["Read 6 × 4.", "Think 6 groups of 4.", "Double 3 × 4 = 12: 24.", "Write 24."],
+       point="6 × 4 is 6 groups of 4. It is double 3 × 4.", ell="Frame: “6 × 4 = ___.”", tier2="Give a multiplication chart, 4s column.",
+       watch="Writing 10 (6 + 4). Response: “6 groups of 4, not 6 + 4.”", tools=[{"k": "multchart", "hit": [6, 4]}, {"k": "equalgroups", "groups": 6, "each": 4, "total": 24}],
+       support=S(["Make 6 groups of 4 counters.", "Count in 4s: 24."], ["Draw 6 rows of 4 dots.", "Count in 4s."], "“× means groups of.”", "Start with 5 × 4 = 20.",
+                 [{"k": "equalgroups", "groups": 6, "each": 4, "total": 24}])),
+    gd(intro="In this box we read the time.", steps=["The hour hand is past 3.", "Count the minutes in 5s to 45.", "Count on 2 more: 47.", "Write 3:47."],
+       point="The short hand shows the hour. The long hand shows the minutes: count in 5s, then 1s.", ell="Frame: “It is ___ : ___.”", tier2="Give a clock with movable hands.",
+       watch="Writing 4:47 (the hour hand is near 4). Response: “The hand has not reached 4 yet.”", tools=[{"k": "clock", "time": "3:47"}],
+       support=S(["Set a clock to 3:47.", "Move the long hand from 12 in 5s, then 1s."], ["Draw a clock.", "Write 5, 10, 15 ... by the numbers."], "“Count the minutes in 5s, then 1s.”",
+                 "Read 3:45 first, then 2 more minutes.", [{"k": "clock", "time": "3:47"}])),
+    gd(intro="In this box we subtract 3-digit numbers.", steps=["Write 532 − 127 in columns.", "Ones: 2 − 7? Exchange 1 ten for 10 ones: 12 − 7 = 5.", "Tens: 2 − 2 = 0.", "Hundreds: 5 − 1 = 4: 405."],
+       point="We exchange 1 ten for 10 ones when there are not enough ones.", ell="Frame: “532 − 127 = ___.”", tier2="Give base 10 blocks to make 532.",
+       watch="Writing 415 (7 − 2 in the ones). Response: “Top number first: 2 − 7. Exchange.”", tools=[{"k": "column", "op": "-", "a": 532, "b": 127}],
+       support=S(["Make 532 with base 10.", "Exchange 1 ten for 10 ones.", "Take away 127. Count: 405."], ["Draw a number line.", "Jump back 100, then 20, then 7."],
+                 "“Not enough ones: exchange a ten.”", "Try 32 − 27 first.", [{"k": "pvchart", "digits": 532}])),
+    gd(intro="In this box we find half.", steps=["Half means 2 equal parts.", "Share 20 into 2 equal groups.", "Write 10."],
+       point="Half of 20 is one of 2 equal parts: 10 + 10 = 20.", ell="Frame: “Half of 20 is ___.”", tier2="Give 20 counters to share.",
+       watch="Writing 40 (double). Response: “Half is smaller. Share into 2 equal parts.”", tools=[{"k": "barmodel", "mode": "share", "total": 20, "groups": 2, "each": "?", "answer": 10}],
+       support=S(["Take 20 counters.", "Share them into 2 groups.", "Count 1 group: 10."], ["Draw a bar for 20.", "Split it into 2 equal parts."], "“Half means 2 equal parts.”",
+                 "Use 2 ten frames: 1 full frame each.", [{"k": "counters", "n": 20}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

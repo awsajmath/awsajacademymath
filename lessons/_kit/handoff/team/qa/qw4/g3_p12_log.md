@@ -46,3 +46,14 @@
 - [support-card] warm4: added L["warm4_guides"] (4 boxes) and attached
 - answers recomputed (500, 5,000, 25, 50, about 1,500, 7,000, 4,500 / 7,300 placements, A 1,200 B 2,900 C 9,900, 8,000, 500, about 3,000, left / right, about 6,250 / 6,800, A 1,000 B 7,000 C 9,900, Huan, 6,000, 5,000 / 7,500, about 6,000): all correct
 - after: audit 0 missing, check_layout 0 FAIL (8 WARN), slashcheck 0
+
+## G3_Interpret_line_graphs
+- [unanswerable] exit 2 "In which year was the tree 7 m?" had no graph, and it printed alone on Extra Practice -> tree graph added; exits not wide, both exits on page 5
+- [unanswerable] We Do 4 "Which day was the plant 12 cm?" and You Do ★ "When was it hottest?" had no graph (alone on their slides) -> plant / temperature graph added
+- [money] warm4 box 2 "0.3 + 0.4" (decimals, none in G3) -> "Round 47 to the nearest 10." = 50; warm tier2 and guide Rotate line updated
+- [tools-preload] every problem had only a blank ruler -> a data table tool loaded with that graph's values (temperature, plant with day 5 as a tap-to-show "?" = 10, tree) first; compare bar models for the differences; check number lines kept
+- [support-card] all 19 problems (check 3, I Do 2, We Do 4, You Do 8, exit 2): added support cards
+- [support-card] warm4: added L["warm4_guides"] (4 boxes) and attached
+- [practice-level] warm4 checked (6 × 4, round 47, 1 fourth of 20, 342 + 157): G3 or lower
+- answers recomputed (graphs: temp 20, 25, 25, 30, 35, 30; plant 0 to 14 in 2s with no day 5 dot; tree 9, 11, 13, 7, 9, 11): all correct; day 5 has no point on the graph (checked at 110 dpi)
+- after: audit 0 missing, check_layout 0 FAIL (3 WARN), slashcheck 0

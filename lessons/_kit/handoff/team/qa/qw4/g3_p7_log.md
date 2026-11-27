@@ -23,3 +23,23 @@
 - [support-card] warm4: added L["warm4_guides"] (multchart/array 6 × 4, number line 400 to 500 with 462, column 534 − 245, fraction bars 2 fourths / 1 half) and attached to the boxes
 - [other] lesson uses 4-digit numbers (WRM Y4 source) while 3.NBT.A.2 is within 1000 -> not fixed: whole-lesson rescope, lead to decide
 - after: audit 0 missing, check_layout 0 FAIL (6 WARN), slashcheck 0
+
+## G3_Convert_to_the_24_hour_clock
+- [repeat] exit 1 "2:35 p.m." repeated You Do ★★ (Which is 2:35 p.m.?) -> "5:50 p.m." (17:50); exit 2 "8:45 a.m." repeated I Do 1 -> "6:10 a.m." (06:10); notes and guide exit line updated
+- [practice-level] warm4 box 4 "4,250 + 1,380" (4-digit addition, above grade) -> "425 + 138" (563); strand "Add"
+- [tools-preload] every problem had the same blank day line (0 to 24) -> each problem now opens the clock at its own time (e.g. "8:45 p.m.", "11:30 p.m." to "12:45 a.m.") and a day line marking its hour with the "+ 12" jump for p.m. times; exits had no tools -> added
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): added support cards (digit cards, geared clock, day line)
+- [support-card] warm4: added L["warm4_guides"] (multchart 7 × 8, equal groups 3 × 60 seconds, kg-g convert, column 425 + 138) and attached to the boxes
+- [omission] no Extra Practice PDF: all 8 You Do fit on the 5 pages -> not fixed: the renderer makes Extra Practice only from problems that do not fit (all You Do are on the sheet)
+- after: audit 0 missing, check_layout 0 FAIL (6 WARN), slashcheck 0
+
+## G3_Draw_2_D_shapes_on_a_grid
+- [money] warm4 box 3 "QR 5 − QR 1.50 = QR 3.50" used a decimal -> "You have QR 5. You spend QR 1 and 50 dh. How much is left?" (QR 3 and 50 dh)
+- [practice-level] warm4 box 4 "Round 4,260 to the nearest 100" (4-digit) -> "Round 260 to the nearest 100" (300)
+- [repeat] exit 1 was the same problem as I Do 2 (A (2, 1), B (6, 1), C (4, 5)) -> A (1, 1), B (3, 4), C (6, 1) (triangle); exit 2 was the same as You Do ★★★ ((3, 1) and (3, 3), square) -> (2, 3) and (4, 3) (other 2: (2, 5) and (4, 5), or (2, 1) and (4, 1)); notes and guide exit line updated
+- [omission] exit: the 2 wide exits were over half a page, so exit 2 went to Extra Practice -> exits not wide, answer pairs on 2 lines; both exits on page 5
+- [layout-fill] check A grid printed tiny in its third-width cell -> grid 5 by 6 with bigger squares (still small; narrow cell). I Do / You Do ★★ / ★★★ grids print small and page 5 has an empty top half above the exit -> not fixed: picture sizes and page packing come from the renderer; grids still readable
+- [tools-preload] We Do 2, We Do 4 (Tiny), You Do ★ pentagon, You Do ★★★ turned square and both exits had no tools -> coordinate grid with the shape's points (+ shapes2d where it helps)
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): added support cards (floor grid / geoboard, paper square, plot-join-count)
+- [support-card] warm4: added L["warm4_guides"] (multchart 8 × 4, clock 11:40 to 12:10, QR 1 notes, number line 200 to 300) and attached to the boxes
+- after: audit 0 missing, check_layout 0 FAIL (3 WARN), slashcheck 0

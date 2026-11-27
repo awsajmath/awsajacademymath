@@ -30,3 +30,22 @@
 - [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): support cards with the day line marked at this problem's hour and a geared clock set to its 12-hour time
 - [support-card] warm4: added L["warm4_guides"] (multchart 9 × 4, day line 12 to 15, coins for the change, column 500 − 125) and attached to the boxes
 - after: audit 0 missing, check_layout 0 FAIL (3 WARN), slashcheck 0
+
+## G3_Divide_a_number_by_1_and_itself
+- [money] warm4 box 4: coins drawn "0.25" / "0.10" (coins_svg grade="Grade 3" riyal decimals) and answer "QR 1.35" -> coins labeled "25 dh", "10 dh" (coins_svg without grade); answer "QR 1 and 35 dh", frame "QR ___ and ___ dh"
+- [repeat] You Do ★★ Huda 14 cards ÷ 1 and You Do ★★★ Noor 14 cards ÷ 1 were the same problem -> Huda has 16 cards (16 children); note updated
+- [teacher-notes] You Do steps carried manual "1. 2. 3." numbers inside the numbered list (shown as "1. 1.") -> removed; exit notes had no steps and point was an answer only -> steps added, points say why (1 group holds all of them; the whole comes first)
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): support cards with this problem's numbers (equal groups / array tools)
+- [support-card] warm4: added L["warm4_guides"] (column 63 + 25, 2 fraction bars of 8, clock 4:30, coins QR 1 + 25 dh + 10 dh) and attached to the boxes
+- [practice-level] warm4 checked (63 + 25, 3 or 5 eighths, 4:30, money): G2 / G3 earlier level -> no other change
+- after: audit 0 missing, check_layout 0 FAIL (5 WARN), slashcheck 0
+
+## G3_Factor_pairs
+- [omission] exit 2 (factor rainbow for 20) needed the full width, the exit ticket was over half a page, so exit 2 went to Extra Practice and the sheet had a 1-problem exit -> rainbow drawn narrower (cw 50) and exit 1 equations as frame lines; both exits on page 5, Extra Practice now 1 page
+- [repeat] exit 1 "4 × ___ = 28" repeated the We Do 28 rainbow (4 × 7) and "___ ÷ 6 = 3" repeated You Do ★ 3 × ___ = 18 -> "5 × ___ = 35", "___ ÷ 4 = 8" (7, 32); guide exit line updated
+- [repeat] You Do ★★ "most factor pairs: 10, 15 or 24" repeated I Do 2 (24) and You Do ★★ (15) -> 14, 16 or 21 (16: 3 pairs; the greatest, 21, has only 2); answer, note and tools updated
+- [fraction-slash] "2 1/2" in We Do 4 prompt, answer and notes -> "2 and a half" (G3; the slides/guide no longer show 1/2)
+- [teacher-notes] You Do steps had manual "1. 2. 3." inside the numbered list -> removed; exit notes had no steps, exit 1 point was answers only -> steps and why added
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): support cards with this problem's arrays (array / counters / equal groups tools)
+- [support-card] warm4: added L["warm4_guides"] (column 90 − 36, fraction bar 2 of 5, clock 9:15, place value chart 3,046) and attached to the boxes
+- after: audit 0 missing, check_layout 0 FAIL (6 WARN), slashcheck 0

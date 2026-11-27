@@ -48,3 +48,13 @@
 - [support-card] warm4: added L["warm4_guides"] (6 × 7, clock 4:35, perimeter 6 by 4, 456 + 275) with tools and support; attached to the boxes
 - math: all answers recomputed (60; 360; 3:10; 180; 6; 12:41; 240; 200 min > 180; 12:41 hands; False; 120; 72; 2 minutes; 5; 240 < 250; c) 120; 10:35; 120 and shorter; 240; 360 s = 6 min) -> correct
 - after: audit 0 missing, check_layout 0 FAIL (7 space WARN), slashcheck 0
+
+## G3_Multiply_a_3_digit_number_by_a_1_digit_number
+- [work-area] We Do 4 (estimate 247 × 4, then work it out) and exit 2 (198 × 3) had no box for the worked answer ("247 × 4 =" with nothing after) -> "247 × 4 = ___" / "198 × 3 = ___" answer boxes (grid paper made them too tall: We Do 4 went to slides only, exit 2 to Extra, so reverted to boxes)
+- [fraction-slash] warm4 box 2 "3/4 = ___ eighths" written as text with a slash -> stacked fraction on the sheet; slide "3 quarters = ___ eighths"; answer "6 eighths"
+- [layout-fill] check C "10 tens = ___ hundred" printed tiny (8 x 6 mm box) -> big text frame, readable
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): added support cards (place value counters the number k times, bar split into hundreds / tens / ones × k, equal-groups bar model, column tool)
+- [support-card] warm4: added L["warm4_guides"] (305 − 128, 3 quarters = 6 eighths, 1 kg = 1,000 g, 4 right angles) with tools and support; attached to the boxes
+- [practice-level] warm4 checked (305 − 128, equivalent fraction, kg to g, right angles): G3 review level -> no change
+- math: all answers recomputed (102; 42; 1; 972; 753; 450; 639; 864; 760; 1,000 and 988; 936; 488; 530; 815; 903; 1,225 Both; 468 km; 784; 856; 600 and 594) -> correct
+- after: audit 0 missing, check_layout 0 FAIL (space / box-shape WARN only), slashcheck 0

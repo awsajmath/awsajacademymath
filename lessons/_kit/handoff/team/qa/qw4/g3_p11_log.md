@@ -75,3 +75,31 @@
 - [support-card] warm4: added L["warm4_guides"] (7 × 6, x-coordinate of (3, 5), 83 − 27, round 682) with tools and support, attached to the boxes
 - [math] crosses checked on the pictures (Tiny's cross at (3, 4), P at (1, 4)); all answers rechecked -> correct
 - after: audit 0 missing, check_layout 0 FAIL (7 WARN), slashcheck 0
+
+## G3_Subtract_two_4_digit_numbers_more_than_one_exchange
+- [repeat] warm4 box 3 "4,526 − 1,314" was today's skill (4-digit subtraction, the G4 standard) -> "58 + 36" (94, add); guide warm-up line, warm_guide point and tier2 updated
+- [repeat] You Do ★★★ True/False lines "3,402 − 1,319" and "5,000 − 1,745" were I Do 2 and I Do 3 -> "4,301 − 1,276 = 3,135" (False, 3,025) and "6,000 − 2,358 = 3,642" (True); notes and tools updated
+- [repeat] You Do ★ "5,435 − 2,136" was choice b) of We Do 2 -> "6,254 − 3,178" (3,076, 2 exchanges), counter chart redrawn; notes updated
+- [picture-mismatch] I Do 1 and You Do ★ counter charts: the 5 tens counters ran past the Tens cell into the Ones cell (cw too small for 5 a row) -> wider cells (cw 128 / 140)
+- [omission] exit: wide=True exits made exit 2 (1,702 − 928) move to Extra Practice -> exits not wide; both on page 5
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): added support cards (place value counters with exchanges, column method in steps, bar model for the jug)
+- [support-card] warm4: added L["warm4_guides"] (8 × 4, hundreds in 1 thousand, 58 + 36, square perimeter) with tools and support, attached to the boxes
+- [math] all differences recomputed (221, 1,937, 2,083, 3,255, 2,533, 4,179, 8, 4,919, 6,714, 3,076, 3,239, 4,744, 360, 984, T/F/T, 2,889, 774) -> correct
+- after: audit 0 missing, check_layout 0 FAIL (5 WARN), slashcheck 0
+
+## G3_Use_factor_pairs
+- [repeat] warm4 box 1 "6 × 7 = 42" was the I Do 1 fact (7 × 6 = 42) -> "4 × 9" (36)
+- [repeat] exit 2 "3 × ___ = 27" repeated the check (9 × 3 = 27) -> "3 × ___ = 21" (7); guide exit line and note updated
+- [omission] exit: wide=True exits (and then a long 2-line chain) made exit 2 move to Extra Practice -> exits not wide, exit 2 on one line, exit 1 as "Find 8 × 6. Split 6 into 3 × 2." with "8 × 3 = ___" / "___ × 2 = ___"; both exits on page 5
+- [tools-preload] I Do 2, We Do 2-4, You Do ★★ 16 × 5, crayons, Mo, b, exit 1 had no tools -> factorpairs 16 / 18 / 8, arrays (13 × 6, 8 × 10, 6 × 6, 12 × 3, 8 × 6), equal groups 8 × 15, number cards, multchart
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): added support cards (counter arrays split by a pencil, factor rainbow, factor cards in any order)
+- [support-card] warm4: added L["warm4_guides"] (4 × 9, factor pair of 12, 2 × 3 × 4, 46 + 38) with tools and support, attached to the boxes
+- [math] all chains rechecked (42, 48, 84, 24, 78, False 126, 48, 63, 84, 6/45, 80, 70/8, 120, 36, b = 3, 48, 7/24) -> correct
+- after: audit 0 missing, check_layout 0 FAIL (7 WARN), slashcheck 0
+
+## Needs shared fix
+- player/tools.js coins tool: from Grade 3 the Money tool labels coins as riyal decimals ("0.25", "QR 1.25"), and lessons.coins_svg / lessons.money with grade="Grade 3" draw "0.25" / "QR 0.75". Under the 27 Nov dc1 rule (no decimals in G3) these should read "25 dh" / "QR 1 and 25 dh" for Grade 3 (worked around in the defs by calling coins_svg without grade; the coins tool pre-loads in G3_Compare_and_order_mixed_numbers and G3_Order_numbers_to_10000 warm-ups will still show decimals until the tool is changed).
+- render_sheet_weasy exit plan: `wide=True` exits (and some 2-line exits) push exit 2 silently onto Extra Practice (5 of my 10 lessons). Fixed per lesson; an audit flag "exit moved to Extra" would catch the rest.
+- render_sheet2 ignores the `big` key on a You Do problem in the custom-CCSS (_cc_b3) defs: "Solve in columns." printed with no numbers (fixed in G3_Solve_addition... by a work line); other defs using `big=` may have the same blank cell.
+
+COUNTS reviewed=10 found=55 fixed=53 by type: support-card=20, repeat=10, omission=5, practice-level=5, money=2, tools-preload=3, other=3, unanswerable=1, layout-overflow=1, picture-mismatch=1, teacher-notes=1, wording-sped-ell=1, layout-fill=2 (not fixed), math=0, fraction-slash=0
