@@ -1,61 +1,410 @@
-# Detector (b) clip: svg picture elements cut by their svg's edge (sweep.js, 1400x900, ink-measured text).
-# Re-run: python3 -m http.server PORT (repo root); node lessons/_kit/handoff/team/qa/pkset/sweep.js PORT . out.json [slug,slug...]
-# 27 Nov, after the helper fixes on claude/confident-mccarthy-d5ifml. Before: 171 clipped elements in 65 lessons (of 935).
-# After: 56 clipped elements in 30 lessons (of 935). All remaining are <= 6 px (one-off pictures, small nicks).
-# columns: px past edge, side, lesson slide, element, text, [viewBox WxH]
-5.7	top	g5-mixed-questions-with-fractions s9	text	3	[0 0 370 210 370x210]
-5.6	top	g5-mixed-questions-with-fractions s7	text	3	[0 0 430 230 430x230]
-5.2	left	g5-calculate-with-metric-measures s6	text	200 mL	[0 0 600 130 600x130]
-5.1	right	pk-explore-height s6	text	short	[0 0 188 330 188x330]
-4.8	right	g5-metric-measures s8	text	bag of rice	[0 0 414.0 152.0 414.0x152.0]
-4.8	left	pk-explore-mapping s10	rect		[0 0 400 520 400x520]
-4.6	bottom	pk-describe-position s10	circle		[0 0 420 300 420x300]
-4.6	bottom	pk-double-to-8-make-a-double s16	ellipse		[0 0 287.5 264.5 287.5x264.5]
-4.6	bottom	pk-double-to-8-make-a-double s16	line		[0 0 287.5 264.5 287.5x264.5]
-4.6	top	pk-give-instructions-to-build s6	ellipse		[0 0 520 270 520x270]
-4.5	top	g2-days-and-hours s7	line		[0 0 550 168 550x168]
-4.4	top	k-compare-lengths-and-heights s20	polygon		[0 0 318.0 284 318.0x284]
-4.3	bottom	g4-draw-line-graphs s4	text	x	[-51.0 0.0 378.0 256.0 378.0x256]
-4.3	bottom	g4-draw-line-graphs s5	text	x	[-51.0 0.0 378.0 256.0 378.0x256]
-4.1	right	g4-convert-between-metric-and-imperial-units s10	rect		[0 0 600 186 600x186]
-4	top	g2-reasoning-with-fractions-of-an-amount s2	polygon		[0 0 112 112 112x112]
-3.9	bottom	g5-form-expressions s12	text	y	[0 0 393.7199999999999 51.52 393.7199999999999x51.52]
-3.9	bottom	g5-form-expressions s12	text	y	[0 0 393.7199999999999 51.52 393.7199999999999x51.52]
-3.9	bottom	g5-form-expressions s12	text	y	[0 0 393.7199999999999 51.52 393.7199999999999x51.52]
-3.9	bottom	g5-form-expressions s12	text	y	[0 0 393.7199999999999 51.52 393.7199999999999x51.52]
-3.9	bottom	g5-form-expressions s12	text	y	[0 0 393.7199999999999 51.52 393.7199999999999x51.52]
-3.9	right	pk-identify-more-complex-patterns s12	ellipse		[0 0 638 78 638x78]
-3.7	top	k-recognise-a-half-of-an-object-or-a-shape s6	ellipse		[0 0 228 228 228x228]
-3.7	top	k-recognise-a-quarter-of-an-object-or-a-shape s6	ellipse		[0 0 228 228 228x228]
-3.2	top	g2-days-and-hours s6	line		[0 0 540 168 540x168]
-3.2	top	g2-use-am-and-pm s6	line		[0 0 540 168 540x168]
-2.9	left	g2-subtract-money-us-dollars-cents s10	rect		[0 0 560 204 560x204]
-2.9	left	pk-compare-mass-spring s12	circle		[0 0 324.0 223.8 324.0x223.8]
-2.8	bottom	g1-four-operations-with-volume-and-capacity s20	text	0	[0 0 222 246 222x246]
-2.8	bottom	g1-measure-in-millilitres s7	text	0	[0 0 322 256 322x256]
-2.8	bottom	g1-measure-in-millilitres s8	text	0	[0 0 322 256 322x256]
-2.8	bottom	g1-measure-in-millilitres s9	text	0	[0 0 322 256 322x256]
-2.8	bottom	g1-measure-in-millilitres s10	text	0	[0 0 322 256 322x256]
-2.8	bottom	g1-measure-in-millilitres s11	text	0	[0 0 322 256 322x256]
-2.8	bottom	g1-measure-in-millilitres s12	text	0	[0 0 322 256 322x256]
-2.8	bottom	g1-measure-in-millilitres s17	text	0	[0 0 322 256 322x256]
-2.8	bottom	g1-measure-in-millilitres s18	text	0	[0 0 322 256 322x256]
-2.8	bottom	g1-measure-in-millilitres s19	text	0	[0 0 322 256 322x256]
-2.8	bottom	g1-measure-in-millilitres s20	text	0	[0 0 322 256 322x256]
-2.8	top	g2-reasoning-with-fractions-of-an-amount s3	polygon		[0 0 112 112 112x112]
-2.7	bottom	g1-four-operations-with-volume-and-capacity s4	text	0	[0 0 222 246 222x246]
-2.7	bottom	g1-four-operations-with-volume-and-capacity s5	text	0	[0 0 222 246 222x246]
-2.7	left	g2-interpret-bar-charts s11	text	basketball	[0 0 506 320 506x320]
-2.6	left	k-add-equal-groups s20	text	10 + 10	[0 0 630 248 630x248]
-2.4	top	g1-four-operations-with-volume-and-capacity s2	text	°C	[0 0 224 364 224x364]
-2.4	bottom	g1-measure-in-litres s4	text	0	[0 0 292 226 292x226]
-2.4	bottom	g1-measure-in-litres s5	text	0	[0 0 292 226 292x226]
-2.4	bottom	g1-measure-in-millilitres s6	text	0	[0 0 322 256 322x256]
-2.4	right	g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle s4	line		[0 0 460 146 460x146]
-2.4	right	g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle s5	line		[0 0 460 146 460x146]
-2.3	left	g1-make-patterns-with-2d-and-3d-shapes s6	rect		[0 0 504 90 504x90]
-2.3	bottom	g1-measure-in-millilitres s16	text	0	[0 0 322 256 322x256]
-2.3	top	k-near-doubles s17	circle		[0 0 294 136 294x136]
-2.2	right	g3-calculate-the-perimeter-of-rectilinear-shapes s11	text	12 cm	[0 0 464 308 464x308]
-2.2	right	g5-the-first-quadrant s21	text	x	[0 0 368 300 368x300]
-2	top	k-near-doubles s19	circle		[0 0 406 136 406x136]
+# (b) pictures cut by their svg viewport / frame (sweep.js, branch fix-pk-set, 27 Nov). px = how far past the edge, screen px at 1400x900.
+# lines/rects past the edge of a bar or pictogram chart are often harmless (axis or guide lines); text = a label cut at the side.
+  88.4  text      g2-compare-lengths                                      slide 6    Let's learnCompare lengths
+  67.6  rect      g2-flexible-partitioning-of-numbers-to-1000             slide 8    I DoFlexible partitioning of numbers to 1,000
+  48.8  line      g1-order-lengths-and-heights                            slide 8    I DoOrder lengths and heights
+  48.8  line      g1-order-lengths-and-heights                            slide 17   Extra PracticeOrder lengths and heights
+  48.2  rect      g5-recipes                                              slide 11   We DoRecipes
+  44.5  line      g1-order-lengths-and-heights                            slide 10   We DoOrder lengths and heights
+    44  line      g1-order-lengths-and-heights                            slide 7    I DoOrder lengths and heights
+  40.2  line      g2-compare-lengths                                      slide 7    I DoCompare lengths
+    40  rect      g2-flexible-partitioning-of-numbers-to-1000             sheet      ido-1 2Exchange 1 ten for 10 ones. Complete.226 = 200 + 10 +
+    39  line      g1-order-lengths-and-heights                            sheet      exit-0 1Order the lines from longest to shortest. Write the letters
+  32.7  line      g2-compare-lengths                                      sheet      ido-0 1Which is longer: 120 cm or 2 m?A120 cmB2 m2 m =  cm120 cm  
+    29  line      g2-compare-lengths                                      slide 4    Which bar is longer, A or B?
+    29  line      g2-compare-lengths                                      slide 5    Which bar is longer, A or B?
+  28.3  line      g1-lines-of-symmetry-on-shapes                          slide 8    I DoLines of symmetry on shapes
+  26.4  line      g1-order-lengths-and-heights                            slide 6    Let's learnOrder lengths and heights
+    26  line      g1-order-lengths-and-heights                            sheet      ido-0 1Order the bars. Start with the shortest.A8 cmB5 cmC7 cm, ,
+    26  line      g1-order-lengths-and-heights                            sheet      ido-1 2Order the lines from shortest to longest. Write the letters
+  25.4  line      g1-lines-of-symmetry-on-shapes                          sheet      ido-1 2Find the shapes with a vertical line of symmetry. Color the
+    25  line      g1-order-lengths-and-heights                            slide 16   Exit ticketOrder lengths and heights
+  24.8  line      g3-perimeter-of-rectilinear-shapes                      slide 7    I DoPerimeter of rectilinear shapes
+  24.8  line      g3-perimeter-of-rectilinear-shapes                      slide 10   We DoPerimeter of rectilinear shapes
+  24.2  line      g1-order-lengths-and-heights                            sheet      wedo-0 1Order the bars from shortest to longest. Write the letters.
+  23.3  rect      g2-draw-pictograms                                      slide 9    We DoDraw pictograms
+  23.2  line      g1-four-operations-with-lengths-and-heights             sheet      warm-1 Circle the shortest line.
+    21  line      g4-area-of-compound-shapes                              slide 10   We DoArea of compound shapes
+    21  line      g4-area-of-compound-shapes                              slide 18   Extra PracticeArea of compound shapes
+  20.9  rect      g1-draw-pictograms-1-1                                  sheet      youdo-6 3★★★There are 4 sunflowers. There is 1 fewer daisy than sunf
+  20.8  line      g4-perimeter-of-rectilinear-shapes                      slide 10   We DoPerimeter of rectilinear shapes
+  20.1  rect      g5-recipes                                              sheet      wedo-1 2Date cookies for 12 people use 300 g flour. Find the flour 
+  19.9  line      g2-compare-lengths                                      sheet      pre-2 Circle the longer bar.
+  19.4  line      g1-four-operations-with-lengths-and-heights             slide 2    Warm-upFour operations with lengths and heights
+  19.1  rect      g1-draw-pictograms-2-5-and-10                           sheet      youdo-2 3★Draw 20 votes. 1 circle = 10 votes.Key:= 10 votesColorVote
+  19.1  rect      g1-draw-pictograms-2-5-and-10                           sheet      youdo-4 5★★Draw 25. 1 circle = 10.Key:= 10 booksItemNumberPictogramb
+  19.1  line      g4-area-of-compound-shapes                              slide 4    Find the area of a 5 by 3 rectangle on a cm grid.
+  19.1  line      g4-area-of-compound-shapes                              slide 5    Find the area of a 5 by 3 rectangle on a cm grid.
+  18.9  rect      g1-draw-pictograms-1-1                                  slide 18   Extra PracticeDraw pictograms (1-1)
+  18.7  line      g4-perimeter-of-rectilinear-shapes                      sheet      youdo-0 1★Find the perimeter. 1 square = 1 cm.Perimeter =  cm
+  18.6  line      g3-perimeter-of-a-rectangle                             slide 4    Count every side: 5 + 3 + 5 + 3
+  18.6  line      g3-perimeter-of-a-rectangle                             slide 5    Count every side: 5 + 3 + 5 + 3
+  18.4  rect      g1-draw-pictograms-1-1                                  slide 16   Extra PracticeDraw pictograms (1-1)
+  18.4  circle    g4-thousandths-as-decimals                              slide 9    We DoThousandths as decimals
+  18.3  line      g1-order-lengths-and-heights                            sheet      youdo-0 1★Order the lines from shortest to longest. Write the letter
+  18.1  rect      g2-draw-pictograms                                      sheet      wedo-0 1Eva drew 4 triangles for 8 children. Write the key.Key:=chi
+  17.9  line      g4-perimeter-of-rectilinear-shapes                      slide 7    I DoPerimeter of rectilinear shapes
+  17.6  text      g3-comparison-sum-and-difference                        slide 7    I DoComparison, sum and difference
+  17.6  text      g3-comparison-sum-and-difference                        slide 8    I DoComparison, sum and difference
+  17.6  text      g3-interpret-charts                                     slide 8    I DoInterpret charts
+  17.6  text      g3-interpret-charts                                     slide 10   We DoInterpret charts
+  17.6  line      g3-perimeter-of-rectilinear-shapes                      sheet      wedo-0 1Find the perimeter. 1 square = 1 cm.The perimeter is  cm.
+  17.2  line      g3-perimeter-of-rectilinear-shapes                      sheet      warm-1 Find the area. 1 square = 1 square cm.
+  17.2  rect      g5-recipes                                              sheet      youdo-3 3★★Tea for 4 cups uses 8 g tea and 400 mL milk. Find the amo
+    17  rect      g2-partition-numbers-to-100                             slide 19   Extra PracticePartition numbers to 100
+    17  line      g4-area-of-compound-shapes                              sheet      wedo-0 1Find the area. Each square is 1 cm². cm²
+  16.8  rect      g1-draw-pictograms-2-5-and-10                           sheet      youdo-6 6★★★Complete the pictogram. 1 circle = 5 days.Key:= 5 daysWe
+  16.3  rect      g1-draw-pictograms-1-1                                  sheet      ido-0 1Complete the pictogram. Use the numbers.Key:= 1 sockSockNum
+  16.3  text      g3-comparison-sum-and-difference                        slide 6    Let's learnComparison, sum and difference
+  16.2  rect      g1-draw-pictograms-1-1                                  sheet      youdo-0 1★4 children chose red. Draw the circles.Key:= 1 childColorN
+  16.1  line      g4-perimeter-of-rectilinear-shapes                      sheet      wedo-0 1Find the perimeter. 1 square = 1 cm.Perimeter =  cm
+    16  polygon   k-describe-position-forwards-and-backwards              slide 12   We DoDescribe position - forwards and backwards
+    16  polygon   k-describe-position-forwards-and-backwards              slide 22   Extra PracticeDescribe position - forwards and backwards
+  15.5  line      g3-perimeter-of-rectilinear-shapes                      sheet      youdo-0 1★Find the perimeter. 1 square = 1 cm.The perimeter is  cm.
+  15.3  rect      g2-draw-pictograms                                      sheet      youdo-2 3★Draw 12 cars. 1 circle = 2 cars.Key:= 2 carsItemNumberPict
+  15.3  line      g4-perimeter-of-rectilinear-shapes                      sheet      ido-0 1Find the perimeter. 1 square = 1 cm.The shape has  sides.Pe
+  14.9  rect      g1-draw-pictograms-1-1                                  slide 7    I DoDraw pictograms (1-1)
+  14.9  rect      g1-draw-pictograms-1-1                                  slide 9    We DoDraw pictograms (1-1)
+  14.9  rect      g1-draw-pictograms-1-1                                  slide 10   We DoDraw pictograms (1-1)
+  14.9  rect      g1-draw-pictograms-1-1                                  slide 11   We DoDraw pictograms (1-1)
+  14.9  rect      g1-draw-pictograms-1-1                                  slide 15   Extra PracticeDraw pictograms (1-1)
+  14.9  rect      g1-draw-pictograms-2-5-and-10                           slide 7    I DoDraw pictograms (2, 5 and 10)
+  14.9  rect      g1-draw-pictograms-2-5-and-10                           slide 8    I DoDraw pictograms (2, 5 and 10)
+  14.9  rect      g1-draw-pictograms-2-5-and-10                           slide 11   We DoDraw pictograms (2, 5 and 10)
+  14.9  rect      g1-interpret-pictograms-2-5-and-10                      slide 7    I DoInterpret pictograms (2, 5 and 10)
+  14.9  rect      g1-interpret-pictograms-2-5-and-10                      slide 8    I DoInterpret pictograms (2, 5 and 10)
+  14.9  rect      g1-interpret-pictograms-2-5-and-10                      slide 9    We DoInterpret pictograms (2, 5 and 10)
+  14.9  rect      g1-interpret-pictograms-2-5-and-10                      slide 10   We DoInterpret pictograms (2, 5 and 10)
+  14.9  rect      g1-interpret-pictograms-2-5-and-10                      slide 11   We DoInterpret pictograms (2, 5 and 10)
+  14.9  rect      g1-interpret-pictograms-2-5-and-10                      slide 20   Extra PracticeInterpret pictograms (2, 5 and 10)
+  14.9  rect      g1-interpret-pictograms-2-5-and-10                      slide 21   Extra PracticeInterpret pictograms (2, 5 and 10)
+  14.9  rect      g1-interpret-pictograms-1-1                             slide 12   We DoInterpret pictograms (1-1)
+  14.9  rect      g1-interpret-pictograms-1-1                             slide 20   Extra PracticeInterpret pictograms (1-1)
+  14.9  rect      g1-interpret-pictograms-1-1                             slide 21   Extra PracticeInterpret pictograms (1-1)
+  14.9  rect      g2-draw-pictograms                                      slide 18   Extra PracticeDraw pictograms
+  14.5  rect      g1-draw-pictograms-1-1                                  sheet      wedo-0 1Complete the pictogram. Use the tally chart.Key:= 1 childFr
+  14.5  line      g3-perimeter-of-rectilinear-shapes                      slide 2    Warm-upPerimeter of rectilinear shapes
+    14  rect      g1-draw-pictograms-1-1                                  sheet      ido-1 2Count the animals. Complete the pictogram.Key:= 1 animalAni
+  13.9  line      g1-lines-of-symmetry-on-shapes                          sheet      youdo-3 4★★Jo drew these lines. Find the correct ones. Color the box
+  13.7  line      g1-four-operations-with-lengths-and-heights             slide 3    2Which line is the shortest?ABC= B
+  13.6  rect      g1-draw-pictograms-1-1                                  slide 6    Let's learnDraw pictograms (1-1)
+  13.6  rect      g1-draw-pictograms-2-5-and-10                           slide 6    Let's learnDraw pictograms (2, 5 and 10)
+  13.6  rect      g1-interpret-pictograms-2-5-and-10                      slide 6    Let's learnInterpret pictograms (2, 5 and 10)
+  13.6  rect      g2-draw-pictograms                                      slide 6    Let's learnDraw pictograms
+  13.4  text      g3-comparison-sum-and-difference                        slide 12   We DoComparison, sum and difference
+  13.2  rect      g5-introduction-to-the-ratio-symbol                     slide 16   Extra PracticeIntroduction to the ratio symbol
+  13.1  line      g4-area-of-compound-shapes                              sheet      pre-0 Find the area.
+    13  line      g3-perimeter-of-a-rectangle                             sheet      pre-0 Find the perimeter. 1 square = 1 cm.
+  12.5  rect      g1-interpret-pictograms-2-5-and-10                      slide 16   Extra PracticeInterpret pictograms (2, 5 and 10)
+  12.5  rect      g1-interpret-pictograms-2-5-and-10                      slide 17   Extra PracticeInterpret pictograms (2, 5 and 10)
+  12.5  rect      g1-interpret-pictograms-2-5-and-10                      slide 18   Extra PracticeInterpret pictograms (2, 5 and 10)
+  12.5  rect      g1-interpret-pictograms-2-5-and-10                      slide 19   Extra PracticeInterpret pictograms (2, 5 and 10)
+  12.5  rect      g1-interpret-pictograms-1-1                             slide 7    I DoInterpret pictograms (1-1)
+  12.5  rect      g1-interpret-pictograms-1-1                             slide 8    I DoInterpret pictograms (1-1)
+  12.5  rect      g1-interpret-pictograms-1-1                             slide 9    We DoInterpret pictograms (1-1)
+  12.5  rect      g1-interpret-pictograms-1-1                             slide 10   We DoInterpret pictograms (1-1)
+  12.5  rect      g1-interpret-pictograms-1-1                             slide 11   We DoInterpret pictograms (1-1)
+  12.5  rect      g1-interpret-pictograms-1-1                             slide 16   Extra PracticeInterpret pictograms (1-1)
+  12.5  rect      g1-interpret-pictograms-1-1                             slide 17   Extra PracticeInterpret pictograms (1-1)
+  12.5  rect      g1-interpret-pictograms-1-1                             slide 18   Extra PracticeInterpret pictograms (1-1)
+  12.5  rect      g1-interpret-pictograms-1-1                             slide 22   Extra PracticeInterpret pictograms (1-1)
+  12.5  rect      g1-interpret-pictograms-1-1                             slide 23   Extra PracticeInterpret pictograms (1-1)
+  12.5  rect      g2-draw-pictograms                                      slide 7    I DoDraw pictograms
+  12.5  rect      g2-draw-pictograms                                      slide 8    I DoDraw pictograms
+  12.5  rect      g2-draw-pictograms                                      slide 10   We DoDraw pictograms
+  12.5  rect      g2-draw-pictograms                                      slide 11   We DoDraw pictograms
+  12.5  rect      g2-draw-pictograms                                      slide 17   Extra PracticeDraw pictograms
+  12.5  rect      g2-interpret-pictograms                                 slide 18   Extra PracticeInterpret pictograms
+  12.5  text      g3-comparison-sum-and-difference                        slide 15   Exit ticketComparison, sum and difference
+  12.5  text      g3-comparison-sum-and-difference                        slide 15   Exit ticketComparison, sum and difference
+  12.1  rect      g1-draw-pictograms-2-5-and-10                           slide 15   Exit ticketDraw pictograms (2, 5 and 10)
+  11.9  rect      g1-interpret-pictograms-1-1                             sheet      ido-1 2Find how many more children chose cheese than egg.Key:= 1 c
+  11.9  rect      g1-interpret-pictograms-1-1                             sheet      wedo-0 1Which sandwich is the most popular? Circle.Key:= 1 childSan
+  11.9  text      g3-comparison-sum-and-difference                        slide 16   Extra PracticeComparison, sum and difference
+  11.9  text      g3-comparison-sum-and-difference                        slide 17   Extra PracticeComparison, sum and difference
+  11.9  text      g3-comparison-sum-and-difference                        slide 18   Extra PracticeComparison, sum and difference
+  11.9  text      g3-comparison-sum-and-difference                        slide 19   Extra PracticeComparison, sum and difference
+  11.8  rect      g1-draw-pictograms-2-5-and-10                           sheet      youdo-3 4★★Complete the pictogram. 1 circle = 2 pets.Key:= 2 petsPet
+  11.8  rect      g1-interpret-pictograms-2-5-and-10                      sheet      wedo-2 3Find how many more chose tuna than egg.Key:= 5 childrenFill
+  11.8  circle    k-compare-lengths-and-heights                           sheet      youdo-0 1★Circle the taller flower.ABAB
+  11.6  rect      g2-interpret-pictograms                                 sheet      ido-0 1Find how many ice creams were sold on Wednesday.Key:= 10 ic
+  11.6  rect      g2-interpret-pictograms                                 sheet      ido-1 2Find how many ice creams were sold on Thursday.Key:= 10 ice
+  11.6  rect      g2-interpret-pictograms                                 sheet      wedo-0 1On which day were the most ice creams sold? Circle.Key:= 10
+  11.6  rect      g2-interpret-pictograms                                 sheet      wedo-1 2Find how many more were sold on Wednesday than on Tuesday.K
+  11.5  rect      g1-interpret-pictograms-2-5-and-10                      sheet      ido-0 1Find how many goals Sam scored.Key:= 2 goalsNameGoalsBenSam
+  11.5  rect      g1-interpret-pictograms-2-5-and-10                      sheet      ido-1 2Find how many more goals Tom scored than Ben.Key:= 2 goalsN
+  11.5  text      k-subtraction-finding-the-difference                    slide 18   Extra PracticeSubtraction - finding the difference
+  11.4  rect      g1-draw-pictograms-1-1                                  slide 14   Exit ticketDraw pictograms (1-1)
+  11.4  rect      g1-interpret-pictograms-1-1                             slide 6    Let's learnInterpret pictograms (1-1)
+  11.3  rect      g1-interpret-pictograms-2-5-and-10                      sheet      wedo-0 1Find how many children chose tuna.Key:= 5 childrenFillingNu
+  11.3  rect      g1-interpret-pictograms-2-5-and-10                      sheet      wedo-1 2Which filling is the most popular? Circle.Key:= 5 childrenF
+  11.3  rect      g1-interpret-pictograms-2-5-and-10                      sheet      exit-0 1Find how many children chose cheese.Key:= 5 childrenFilling
+  11.1  rect      g1-draw-pictograms-2-5-and-10                           sheet      ido-0 1Complete the pictogram. 1 circle = 5 votes.Key:= 5 votesSpo
+  11.1  rect      g1-draw-pictograms-2-5-and-10                           sheet      ido-1 2Complete the pictogram. 1 circle = 2 children.Key:= 2 child
+  11.1  rect      g1-interpret-pictograms-1-1                             sheet      exit-0 1Which lunch did the most teachers have? Circle.Key:= 1 teac
+  11.1  line      g3-compare-and-order-angles                             slide 2    Warm-upCompare and order angles
+  11.1  line      g3-perimeter-of-a-rectangle                             slide 2    Warm-upPerimeter of a rectangle
+    11  rect      g1-interpret-pictograms-1-1                             sheet      wedo-1 2Find how many children chose tuna.Key:= 1 childSandwichNumb
+    11  text      g3-interpret-charts                                     sheet      wedo-1 2Draw the bars: Blue 8, Yellow 5, Green 13, Red 12.024681012
+  10.9  rect      g1-interpret-pictograms-2-5-and-10                      sheet      youdo-0 1★Find how many children chose football.Key:= 10 childrenSpo
+  10.9  rect      g1-interpret-pictograms-2-5-and-10                      sheet      youdo-3 2★★Find how many fewer chose tennis than football.Key:= 10 c
+  10.9  rect      g1-interpret-pictograms-1-1                             sheet      ido-0 1Find how many children chose cheese.Key:= 1 childSandwichNu
+  10.9  frame-spill pk-visualise-from-different-positions                   sheet      youdo-0 1★Circle the teddy in front of the log.
+  10.8  rect      g2-interpret-pictograms                                 slide 7    I DoInterpret pictograms
+  10.8  rect      g2-interpret-pictograms                                 slide 8    I DoInterpret pictograms
+  10.8  rect      g2-interpret-pictograms                                 slide 9    We DoInterpret pictograms
+  10.8  rect      g2-interpret-pictograms                                 slide 10   We DoInterpret pictograms
+  10.8  rect      g2-interpret-pictograms                                 slide 11   We DoInterpret pictograms
+  10.8  rect      g2-interpret-pictograms                                 slide 16   Extra PracticeInterpret pictograms
+  10.7  line      g4-classify-angles                                      sheet      wedo-0 1Tiny says angle x is acute and angle y is obtuse. True or f
+  10.6  text      g3-interpret-charts                                     sheet      youdo-4 5★★How many goals did Team B score?024681012Team ATeam BTeam
+  10.6  line      g3-perimeter-of-a-rectangle                             sheet      warm-1 Find the area. 1 square = 1 square cm.
+  10.5  rect      g1-interpret-pictograms-2-5-and-10                      slide 15   Exit ticketInterpret pictograms (2, 5 and 10)
+  10.5  rect      g1-interpret-pictograms-1-1                             slide 15   Exit ticketInterpret pictograms (1-1)
+  10.5  rect      g2-draw-pictograms                                      slide 15   Exit ticketDraw pictograms
+  10.4  text      g3-comparison-sum-and-difference                        sheet      ido-0 1How many more hours of sun on Monday than on Friday?02468Mo
+  10.3  rect      g1-interpret-pictograms-1-1                             sheet      youdo-0 1★Find how many children chose yellow.Key:= 1 childColorNumb
+  10.3  rect      g1-interpret-pictograms-1-1                             sheet      youdo-3 2★★Find how many more chose purple than blue.Key:= 1 childCo
+  10.3  rect      g2-interpret-pictograms                                 sheet      youdo-0 1★Find how many cars are red and how many are blue.Key:= 2 c
+  10.3  rect      g2-interpret-pictograms                                 sheet      youdo-1 2★★Find how many more white cars than red cars.Key:= 2 carsC
+  10.3  line      g3-perimeter-of-rectilinear-shapes                      slide 3    2Count the squares: 2 rows of 5.= 10 square cm
+  10.2  polygon   g1-measure-in-grams                                     slide 7    I DoMeasure in grams
+  10.2  polygon   g1-measure-in-grams                                     slide 10   We DoMeasure in grams
+  10.2  polygon   g1-measure-in-grams                                     slide 22   Extra PracticeMeasure in grams
+  10.2  polygon   g1-measure-in-kilograms                                 slide 10   We DoMeasure in kilograms
+   9.9  rect      g1-draw-pictograms-1-1                                  sheet      youdo-3 2★★Complete the pictogram. Use the tally chart.Key:= 1 itemI
+   9.9  rect      g1-draw-pictograms-2-5-and-10                           sheet      wedo-2 3Complete the pictogram. 1 circle = 10 votes.Key:= 10 votesC
+   9.8  rect      g2-interpret-pictograms                                 slide 6    Let's learnInterpret pictograms
+   9.8  text      g3-interpret-charts                                     sheet      youdo-6 7★★★Draw the bars: Cats 6, Dogs 11, Fish 3, Birds 9.02468101
+   9.8  rect      g4-find-the-difference                                  slide 11   We DoFind the difference
+   9.5  text      g5-dual-bar-charts                                      slide 22   Extra PracticeDual bar charts
+   9.4  rect      g1-draw-pictograms-2-5-and-10                           sheet      exit-0 1Complete the pictogram. 1 circle = 5 votes.Key:= 5 votesSpo
+   9.4  rect      g2-draw-pictograms                                      sheet      ido-1 2Complete the pictogram. 1 circle = 2 pieces of fruit.Key:= 
+   9.4  text      g3-interpret-charts                                     sheet      ido-1 2How many children chose music?0246810ArtMusicPEMathChildren
+   9.4  line      g3-perimeter-of-rectilinear-shapes                      sheet      ido-0 1Find the perimeter. 1 square = 1 cm.The shape has  sides.Th
+   9.3  rect      g2-draw-pictograms                                      sheet      wedo-1 2Complete the pictogram. 1 circle = 2 children.Key:= 2 child
+   9.3  rect      g2-draw-pictograms                                      sheet      wedo-2 3Draw a picture graph. 1 circle = 1 vote.Key:= 1 voteColorVo
+   9.2  text      g3-comparison-sum-and-difference                        sheet      exit-1 2How many hours of sun on Monday and Tuesday in all?02468Mon
+   9.1  rect      g1-draw-pictograms-1-1                                  sheet      exit-0 1Complete the pictogram. Use the numbers.Key:= 1 voteColorVo
+   9.1  rect      g2-draw-pictograms                                      sheet      exit-0 1Complete the pictogram. 1 circle = 2 pets.Key:= 2 petsPetNu
+     9  circle    g4-thousandths-as-decimals                              sheet      wedo-0 1Partition 0.137. Complete.OnesTenths0.1Hundredths0.010.010.
+   8.6  line      g3-compare-and-order-angles                             sheet      warm-2 Find the area. Count the squares.
+   8.6  rect      g5-solve-1-step-equations                               slide 10   We DoSolve 1-step equations
+   8.5  text      g3-interpret-charts                                     sheet      youdo-1 2★How many children walk to school?051015202530WalkCarBusChi
+   8.4  rect      g2-draw-pictograms                                      sheet      ido-0 1Complete the pictogram. 1 circle = 1 piece of fruit.Key:= 1
+   8.3  rect      g2-interpret-pictograms                                 sheet      exit-0 1Find how many ice creams were sold on Friday.Key:= 10 ice c
+   8.1  text      g3-comparison-sum-and-difference                        sheet      ido-1 2How many hours of sun in all?02468MonTueWedThuFriHours of s
+     8  line      g2-parallel-and-perpendicular                           sheet      pre-0 Circle the right angle.
+     8  rect      g4-find-the-difference                                  sheet      wedo-1 2Find the difference between −5 and 7. Jump to 0.−8−6−4−2024
+     8  rect      g4-find-the-difference                                  sheet      youdo-3 2★★Find the difference between 8 and −4. Jump to 0.−10−8−6−4
+   7.9  line      g3-compare-and-order-angles                             slide 3    3Count the squares.= 12
+   7.9  text      g3-comparison-sum-and-difference                        sheet      youdo-0 1★How many children chose banana?048121620AppleBananaGrapeOr
+   7.8  line      g3-perimeter-of-a-rectangle                             slide 3    2Count the squares: 4 rows of 3? 3 rows of 4.= 12 square cm
+   7.8  text      g5-dual-bar-charts                                      sheet      ido-2 3How many more children had school lunch than home lunch on 
+   7.8  text      g5-dual-bar-charts                                      sheet      wedo-0 1How many children visited the museum in February?AdultsChil
+   7.8  text      g5-solve-problems-with-multiplication                   sheet      youdo-0 1★Find 514 × 21. Use the bar model.514× 10× 10× 1514 × 10 = 
+   7.7  text      g3-comparison-sum-and-difference                        sheet      exit-0 1How many more hours of sun on Wednesday than on Friday?0246
+   7.7  polygon   pk-combine-2-groups                                     sheet      youdo-2 2★★5 fish here. Draw 1 fish here. How many altogether?
+   7.6  rect      g2-interpret-pictograms                                 slide 15   Exit ticketInterpret pictograms
+   7.5  line      g2-days-and-hours                                       slide 7    I DoDays and hours
+   7.4  text      g3-comparison-sum-and-difference                        sheet      youdo-6 4★★★Tiny says: “More than half of the children chose banana.
+   7.4  text      g5-dual-bar-charts                                      slide 7    I DoDual bar charts
+   7.4  text      g5-dual-bar-charts                                      slide 8    I DoDual bar charts
+   7.4  text      g5-dual-bar-charts                                      slide 9    I DoDual bar charts
+   7.4  text      g5-dual-bar-charts                                      slide 10   We DoDual bar charts
+   7.4  text      g5-dual-bar-charts                                      slide 11   We DoDual bar charts
+   7.4  path      pk-compare-capacity-spring                              sheet      pre-0 Circle how many stones.
+   7.1  rect      g1-draw-pictograms-1-1                                  sheet      wedo-1 2Find how many children chose tennis.Key:= 1 childSportNumbe
+   7.1  text      g2-draw-bar-charts                                      slide 6    Let's learnDraw bar charts
+   6.8  path      g1-measure-in-kilograms                                 slide 13   We DoMeasure in kilograms
+   6.8  path      g1-measure-in-kilograms                                 slide 13   We DoMeasure in kilograms
+   6.8  path      g2-compare-mass                                         slide 9    I DoCompare mass
+   6.8  path      g2-compare-mass                                         slide 9    I DoCompare mass
+   6.8  rect      g2-draw-pictograms                                      sheet      youdo-3 4★★Complete the pictogram. 1 circle = 10 minutes.Key:= 10 mi
+   6.8  path      g2-equivalent-masses-kilograms-and-grams                slide 18   Extra PracticeEquivalent masses (kilograms and grams)
+   6.8  path      g2-equivalent-masses-kilograms-and-grams                slide 18   Extra PracticeEquivalent masses (kilograms and grams)
+   6.8  path      g2-measure-mass-in-kilograms-and-grams                  slide 13   We DoMeasure mass in kilograms and grams
+   6.8  path      g2-measure-mass-in-kilograms-and-grams                  slide 13   We DoMeasure mass in kilograms and grams
+   6.8  path      g2-measure-mass-in-kilograms-and-grams                  slide 17   Extra PracticeMeasure mass in kilograms and grams
+   6.8  path      g2-measure-mass-in-kilograms-and-grams                  slide 17   Extra PracticeMeasure mass in kilograms and grams
+   6.8  text      g5-dual-bar-charts                                      slide 6    Let's learnDual bar charts
+   6.7  polygon   g1-measure-in-grams                                     sheet      ido-0 1Add the weights. Write the mass.10 g2 g1 g10 + 2 + 1 =  g
+   6.7  polygon   g1-measure-in-grams                                     sheet      wedo-0 1Add the weights. Write the mass.50 g20 g5 g g
+   6.6  text      g5-dual-bar-charts                                      slide 17   Extra PracticeDual bar charts
+   6.6  text      g5-dual-bar-charts                                      slide 18   Extra PracticeDual bar charts
+   6.6  text      g5-dual-bar-charts                                      slide 19   Extra PracticeDual bar charts
+   6.6  text      g5-dual-bar-charts                                      slide 20   Extra PracticeDual bar charts
+   6.6  text      g5-dual-bar-charts                                      slide 21   Extra PracticeDual bar charts
+   6.3  polygon   pk-double-to-8-make-a-double                            sheet      youdo-2 2★★Put 4 in the pot. Circle what comes out.678
+   6.2  text      g5-calculate-with-metric-measures                       slide 6    Let's learnCalculate with metric measures
+   6.1  polygon   g1-measure-in-kilograms                                 sheet      wedo-0 1Add the weights. Write the mass.5 kg2 kg1 kg kg
+   6.1  text      g2-interpret-bar-charts                                 slide 7    I DoInterpret bar charts
+   6.1  text      g2-interpret-bar-charts                                 slide 8    I DoInterpret bar charts
+   6.1  text      g2-interpret-bar-charts                                 slide 9    We DoInterpret bar charts
+   6.1  text      g2-interpret-bar-charts                                 slide 10   We DoInterpret bar charts
+   6.1  text      g2-interpret-bar-charts                                 slide 15   Extra PracticeInterpret bar charts
+   6.1  text      g2-interpret-bar-charts                                 slide 16   Extra PracticeInterpret bar charts
+   6.1  text      g2-interpret-bar-charts                                 slide 17   Extra PracticeInterpret bar charts
+     6  text      g5-dual-bar-charts                                      sheet      exit-0 1How many children had school lunch on Thursday?School lunch
+   5.8  text      g3-comparison-sum-and-difference                        sheet      wedo-3 4How many more votes for Green than for Blue?0481216BlueYell
+   5.7  text      g2-interpret-bar-charts                                 slide 6    Let's learnInterpret bar charts
+   5.7  text      g5-dual-bar-charts                                      slide 13   We DoDual bar charts
+   5.7  text      g5-dual-bar-charts                                      slide 23   Extra PracticeDual bar charts
+   5.5  line      g1-count-edges-on-3d-shapes                             slide 11   We DoCount edges on 3D shapes
+   5.5  path      g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l slide 6    Let's learnMeasure and estimate mass and liquid volume (g, k
+   5.4  path      g1-measure-in-kilograms                                 slide 6    Let's learnMeasure in kilograms
+   5.4  path      g1-measure-in-kilograms                                 slide 6    Let's learnMeasure in kilograms
+   5.4  path      g2-compare-mass                                         slide 6    Let's learnCompare mass
+   5.4  path      g2-compare-mass                                         slide 6    Let's learnCompare mass
+   5.4  line      g2-days-and-hours                                       slide 6    Let's learnDays and hours
+   5.4  line      g2-use-am-and-pm                                        slide 6    Let's learnUse am and pm
+   5.4  path      pk-double-to-8-make-a-double                            slide 7    I DoDouble to 8 (make a double)
+   5.3  line      pk-combine-shapes-with-4-sides                          slide 7    I DoCombine shapes with 4 sides
+   5.3  path      pk-double-to-8-make-a-double                            slide 8    I DoDouble to 8 (make a double)
+   5.1  text      pk-explore-height                                       slide 6    Let's learnExplore height
+   5.1  ellipse   pk-find-4-and-5                                         sheet      youdo-0 1★How many ducks? Circle the number.45
+   4.9  line      g1-count-edges-on-3d-shapes                             slide 6    Let's learnCount edges on 3D shapes
+   4.9  path      g1-language-of-position                                 slide 9    I DoLanguage of position
+   4.9  text      g4-estimate-capacity                                    sheet      youdo-1 2★Read the jug. The jug holds 1,000 mL when full.500 mL1,000
+   4.9  path      pk-double-to-8-make-a-double                            slide 10   We DoDouble to 8 (make a double)
+   4.8  text      g5-line-graphs                                          sheet      youdo-1 2★Find the height of the plant after 5 weeks.0481216012345Ti
+   4.8  text      g5-line-graphs                                          sheet      youdo-3 4★★Find how much the plant grew from week 1 to week 4.048121
+   4.7  text      g2-interpret-bar-charts                                 sheet      youdo-4 5★★Find how many more books Sara read than Mona.024681012Ali
+   4.7  ellipse   k-recognise-a-half-of-an-object-or-a-shape              slide 6    Let's learnRecognize a half of an object or a shape
+   4.7  ellipse   k-recognise-a-quarter-of-an-object-or-a-shape           slide 6    Let's learnRecognise a quarter of an object or a shape
+   4.7  line      pk-combine-shapes-with-4-sides                          slide 9    We DoCombine shapes with 4 sides
+   4.7  circle    pk-decompose-shapes                                     sheet      exit-0 1Cut the rectangle on the line. Circle the shapes you make.
+   4.7  path      pk-double-to-8-make-a-double                            slide 9    We DoDouble to 8 (make a double)
+   4.6  line      g1-count-edges-on-3d-shapes                             slide 9    We DoCount edges on 3D shapes
+   4.6  text      g2-interpret-bar-charts                                 sheet      youdo-1 2★Circle the pet with the fewest children.012345678catdogfis
+   4.6  text      g2-interpret-bar-charts                                 sheet      youdo-2 3★Find how many more children have a cat than a fish.0123456
+   4.6  text      g2-interpret-bar-charts                                 sheet      youdo-3 4★★The scale goes up in 2s. Find how many books Omar read.02
+   4.6  text      g2-interpret-bar-charts                                 sheet      exit-0 1Find how many points Ali got.01020304050607080SamAliTeddypo
+   4.6  text      g3-comparison-sum-and-difference                        sheet      youdo-1 2★How many more children chose banana than apple?048121620Ap
+   4.6  text      g3-comparison-sum-and-difference                        sheet      youdo-3 3★★How many children in all?048121620AppleBananaGrapeOrangeC
+   4.6  ellipse   pk-identify-more-complex-patterns                       slide 12   We DoIdentify more complex patterns
+   4.5  text      g2-interpret-bar-charts                                 sheet      wedo-1 2Find how many more children came on Wednesday than Tuesday.
+   4.5  text      g2-interpret-bar-charts                                 sheet      youdo-0 1★Find how many children have a dog.012345678catdogfishbirdc
+   4.5  text      g2-interpret-bar-charts                                 slide 14   Exit ticketInterpret bar charts
+   4.5  line      pk-how-many-did-i-add                                   slide 12   We DoHow many did I add
+   4.4  text      g2-interpret-bar-charts                                 sheet      ido-0 1Find how many children chose apple.012345678910applebananag
+   4.4  text      g2-interpret-bar-charts                                 sheet      ido-1 2Find how many more children chose apple than grapes.0123456
+   4.4  text      g2-interpret-bar-charts                                 sheet      wedo-0 1Circle the day with the most children.0102030405060MonTueWe
+   4.3  line      g2-days-and-hours                                       sheet      ido-0 1Find the hours in 1 day.a.m.p.m.12 midnight12 noon12 midnig
+   4.3  text      g5-dual-bar-charts                                      sheet      ido-0 1How many children had school lunch on Tuesday?School lunchH
+   4.3  text      g5-dual-bar-charts                                      sheet      ido-1 2On which day did the most children have home lunch?School l
+   4.3  text      g5-dual-bar-charts                                      sheet      wedo-1 2Find the difference between adults and children in March.Ad
+   4.3  line      pk-how-many-did-i-take-away                             slide 12   We DoHow many did I take away
+   4.2  line      g1-count-edges-on-3d-shapes                             slide 7    I DoCount edges on 3D shapes
+   4.2  text      g2-interpret-bar-charts                                 sheet      youdo-6 6★★★Tiny says 25 children came on Tuesday. Is Tiny right? Ci
+   4.2  path      pk-explore-grouping                                     slide 11   We DoExplore grouping
+   4.2  path      pk-manipulate-shapes                                    slide 9    We DoManipulate shapes
+   4.1  path      g1-measure-in-grams                                     slide 19   Extra PracticeMeasure in grams
+   4.1  path      g1-measure-in-kilograms                                 slide 7    I DoMeasure in kilograms
+   4.1  text      g5-dual-bar-charts                                      slide 16   Exit ticketDual bar charts
+   4.1  rect      g5-solve-1-step-equations                               sheet      wedo-0 1Solve y + 6 = 13.yy + 613y =
+     4  path      g2-equivalent-masses-kilograms-and-grams                slide 9    I DoEquivalent masses (kilograms and grams)
+     4  path      g2-equivalent-masses-kilograms-and-grams                slide 9    I DoEquivalent masses (kilograms and grams)
+     4  path      g2-equivalent-masses-kilograms-and-grams                slide 9    I DoEquivalent masses (kilograms and grams)
+     4  path      g2-equivalent-masses-kilograms-and-grams                slide 9    I DoEquivalent masses (kilograms and grams)
+   3.9  line      g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle slide 4    Which is the right angle: A, B or C?
+   3.9  line      g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle slide 5    Which is the right angle: A, B or C?
+   3.9  line      pk-combine-shapes-with-4-sides                          slide 6    Let's learnCombine shapes with 4 sides
+   3.9  line      pk-double-to-8-make-a-double                            slide 7    I DoDouble to 8 (make a double)
+   3.9  line      pk-double-to-8-make-a-double                            slide 7    I DoDouble to 8 (make a double)
+   3.9  line      pk-how-many-did-i-take-away                             slide 11   We DoHow many did I take away
+   3.8  circle    k-subtraction-find-a-part                               sheet      youdo-0 1★5 children. 2 have hats. How many do not have hats?5 − 2 =
+   3.8  path      pk-compare-size                                         slide 9    We DoCompare size
+   3.8  line      pk-double-to-8-make-a-double                            slide 8    I DoDouble to 8 (make a double)
+   3.8  line      pk-double-to-8-make-a-double                            slide 8    I DoDouble to 8 (make a double)
+   3.6  line      g1-calculate-with-money                                 slide 11   We DoCalculate with money
+   3.6  line      g1-count-edges-on-3d-shapes                             slide 7    I DoCount edges on 3D shapes
+   3.6  line      pk-add-more                                             slide 12   We DoAdd more
+   3.5  line      pk-double-to-8-make-a-double                            slide 10   We DoDouble to 8 (make a double)
+   3.5  line      pk-double-to-8-make-a-double                            slide 10   We DoDouble to 8 (make a double)
+   3.5  path      pk-rotate-shapes                                        slide 7    I DoRotate shapes
+   3.4  line      k-compare-capacity                                      slide 21   Extra PracticeCompare capacity
+   3.4  line      pk-double-to-8-make-a-double                            slide 9    We DoDouble to 8 (make a double)
+   3.4  line      pk-double-to-8-make-a-double                            slide 9    We DoDouble to 8 (make a double)
+   3.3  path      g1-measure-in-grams                                     slide 10   We DoMeasure in grams
+   3.3  path      g2-measure-mass-in-grams                                slide 13   We DoMeasure mass in grams
+   3.3  path      g2-measure-mass-in-grams                                slide 13   We DoMeasure mass in grams
+   3.3  path      g2-measure-mass-in-grams                                slide 13   We DoMeasure mass in grams
+   3.3  path      g2-measure-mass-in-grams                                slide 13   We DoMeasure mass in grams
+   3.3  line      k-compare-capacity                                      slide 19   Extra PracticeCompare capacity
+   3.3  path      pk-manipulate-shapes                                    slide 6    Let's learnManipulate shapes
+   3.3  path      pk-rotate-shapes                                        slide 10   We DoRotate shapes
+   3.3  path      pk-rotate-shapes                                        slide 12   We DoRotate shapes
+   3.2  circle    pk-decompose-shapes                                     slide 11   We DoDecompose shapes
+   3.2  line      pk-deepen-understanding                                 slide 9    We DoDeepen understanding
+   3.2  line      pk-deepen-understanding                                 slide 9    We DoDeepen understanding
+   3.2  line      pk-deepen-understanding                                 slide 12   We DoDeepen understanding
+   3.2  line      pk-how-many-did-i-add                                   slide 11   We DoHow many did I add
+   3.2  path      pk-match-pictures-and-objects                           slide 10   We DoMatch pictures and objects
+   3.1  circle    g1-count-edges-on-3d-shapes                             slide 9    We DoCount edges on 3D shapes
+   3.1  text      g5-dual-bar-charts                                      sheet      youdo-0 1★How many Grade 4 students chose football?Grade 4Grade 5024
+   3.1  text      g5-dual-bar-charts                                      sheet      youdo-3 2★★How many more Grade 4 than Grade 5 students chose swimmin
+     3  line      k-compare-capacity                                      slide 9    We DoCompare capacity
+     3  line      pk-add-more                                             slide 11   We DoAdd more
+     3  line      pk-add-more                                             slide 11   We DoAdd more
+     3  ellipse   pk-double-to-8-make-a-double                            sheet      warm-0 Count the ducks.
+     3  line      pk-how-many-did-i-take-away                             slide 6    Let's learnHow many did I take away
+     3  path      pk-manipulate-shapes                                    slide 7    I DoManipulate shapes
+   2.9  circle    g1-estimate-numbers-on-a-number-line                    sheet      youdo-6 4★★★Kim spills paint on a number on the line. What could the
+   2.9  path      g1-language-of-position                                 slide 16   Exit ticketLanguage of position
+   2.9  line      pk-add-more                                             slide 6    Let's learnAdd more
+   2.9  path      pk-rotate-shapes                                        slide 9    We DoRotate shapes
+   2.8  path      g1-compare-mass                                         slide 11   We DoCompare mass
+   2.8  path      k-heavier-and-lighter                                   slide 18   Extra PracticeHeavier and lighter
+   2.8  path      k-measure-mass                                          slide 18   Extra PracticeMeasure mass
+   2.8  rect      pk-compare-mass                                         slide 4    Is it heavy or light?
+   2.8  rect      pk-compare-mass                                         slide 5    Is it heavy or light?
+   2.8  ellipse   pk-copy-2-d-shape-pictures                              sheet      warm-1 4 ducks. 1 more comes. Count the ducks.
+   2.8  path      pk-rotate-shapes                                        slide 17   Extra PracticeRotate shapes
+   2.7  line      g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle sheet      pre-2 Circle the right angle.
+   2.7  circle    k-sort-3-d-shapes                                       slide 18   Extra PracticeSort 3-D shapes
+   2.7  ellipse   pk-represent-0-to-5                                     sheet      pre-0 Count the ducks.
+   2.6  text      g5-dual-bar-charts                                      sheet      youdo-6 3★★★How many more students chose football than swimming? Use
+   2.6  path      k-describe-position-above-and-below                     slide 10   We DoDescribe position - above and below
+   2.6  path      k-describe-position-above-and-below                     slide 17   Extra PracticeDescribe position - above and below
+   2.6  line      k-full-and-empty                                        slide 7    I DoFull and empty
+   2.5  path      g2-measure-mass-in-grams                                slide 8    I DoMeasure mass in grams
+   2.5  path      g2-measure-mass-in-grams                                slide 12   We DoMeasure mass in grams
+   2.5  line      k-make-equal-groups-sharing                             slide 10   We DoMake equal groups - sharing
+   2.5  path      pk-rotate-shapes                                        slide 8    I DoRotate shapes
+   2.4  path      g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l slide 4    Which is heavier: A, the apple, or B, the melon?
+   2.4  path      g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l slide 5    Which is heavier: A, the apple, or B, the melon?
+   2.4  line      pk-composition                                          slide 11   We DoComposition
+   2.4  line      pk-composition                                          slide 11   We DoComposition
+   2.4  line      pk-composition                                          slide 11   We DoComposition
+   2.4  line      pk-decompose-shapes                                     slide 7    I DoDecompose shapes
+   2.4  ellipse   pk-represent-0-to-5                                     slide 4    Count the ducks.
+   2.4  ellipse   pk-represent-0-to-5                                     slide 5    Count the ducks.
+   2.4  circle    pk-shapes-in-the-environment                            slide 16   Extra PracticeShapes in the environment
+   2.3  path      g1-compare-mass                                         slide 7    I DoCompare mass
+   2.3  path      g1-compare-mass                                         slide 10   We DoCompare mass
+   2.3  path      k-heavier-and-lighter                                   slide 7    I DoHeavier and lighter
+   2.3  path      k-measure-mass                                          slide 7    I DoMeasure mass
+   2.3  path      k-measure-mass                                          slide 10   We DoMeasure mass
+   2.3  line      pk-compare-amounts                                      slide 10   We DoCompare amounts
+   2.2  line      g1-mixed-addition-and-subtraction                       slide 8    I DoMixed addition and subtraction
+   2.2  polyline  g2-parallel-and-perpendicular                           slide 16   Extra PracticeParallel and perpendicular
+   2.2  line      k-tell-the-time-to-the-half-hour                        slide 6    Let's learnTell the time to the half hour
+   2.2  line      k-tell-the-time-to-the-hour                             slide 6    Let's learnTell the time to the hour
+   2.2  line      pk-composition                                          slide 8    I DoComposition
+   2.2  line      pk-composition                                          slide 8    I DoComposition
+   2.1  path      g1-compare-mass                                         slide 6    Let's learnCompare mass
+   2.1  path      k-compare-mass                                          slide 7    I DoCompare mass
+   2.1  path      k-measure-capacity                                      slide 4    Which holds more: the bucket or the cup?
+   2.1  path      k-measure-capacity                                      slide 5    Which holds more: the bucket or the cup?
+   2.1  line      pk-doubles-to-10-find-a-double                          slide 6    Let's learnDoubles to 10 (find a double)
+   2.1  line      pk-explore-length                                       slide 6    Let's learnExplore length
+   2.1  line      pk-identify-a-set                                       slide 8    I DoIdentify a set
+   2.1  line      pk-identify-a-set                                       slide 8    I DoIdentify a set
+   2.1  line      pk-match-pictures-and-objects                           slide 6    Let's learnMatch pictures and objects
+   2.1  path      pk-match-pictures-and-objects                           slide 16   Extra PracticeMatch pictures and objects
+   2.1  path      pk-match-pictures-and-objects                           slide 16   Extra PracticeMatch pictures and objects
+     2  path      g1-measure-in-grams                                     slide 7    I DoMeasure in grams
+     2  path      k-describe-position-above-and-below                     slide 17   Extra PracticeDescribe position - above and below
+     2  ellipse   pk-bonds-to-10-3-parts                                  sheet      pre-1 Count all the ducks.
+     2  ellipse   pk-double-to-8-make-a-double                            slide 2    Warm-upDouble to 8 (make a double)

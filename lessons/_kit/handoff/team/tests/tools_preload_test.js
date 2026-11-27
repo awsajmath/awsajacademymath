@@ -78,6 +78,13 @@ const CHECKS = String.raw`
       }
       case 'numberline': {
         if (!P) return 'no panel';
+        if (P._tk) {        // the kit number line (lessons/player/tk): its model
+          const s = P._tk.s, nm = (Array.isArray(c.marks) ? c.marks : c.marks != null ? [c.marks] : c.mark != null ? [c.mark] : []).length;
+          if (c.from != null && !isNaN(num(c.from)) && num(c.from) <= num(c.to) && Math.abs(s.a - num(c.from)) > 1e-9) return 'from ' + s.a;
+          if (c.to != null && !isNaN(num(c.to)) && num(c.from) <= num(c.to) && Math.abs(s.z - num(c.to)) > 1e-9) return 'to ' + s.z;
+          const dots = P.querySelectorAll('.nl-mark').length; if (dots < Math.min(nm, s.marks.length)) return dots + ' marks, want ' + nm;
+          return '';
+        }
         const a = P.querySelector('input.a'), z = P.querySelector('input.z');
         if (c.from != null && Math.abs(+a.value - num(c.from)) > 1e-9 && !isNaN(num(c.from))) return 'from ' + a.value;
         if (c.to != null && Math.abs(+z.value - num(c.to)) > 1e-9 && !isNaN(num(c.to))) return 'to ' + z.value;
@@ -100,6 +107,13 @@ const CHECKS = String.raw`
         return '';
       }
       case 'decimalgrid': {
+        if (P && P._tk) {   // the kit grid: shaded cells (hundredths counts may be read as tenths or thousandths from the problem)
+          const s = P._tk.s, t = s.c.split('').filter(x => x !== '0').length, want = num(c.shaded) + (num(c.shaded2) || 0);
+          const ok = c.grid != null ? t === Math.min(want, 3 * s.n) : Math.abs(t * 100 / s.n - want) < 1e-6 || t === Math.min(want, 3 * s.n);
+          if (!ok) return t + ' shaded of ' + s.n + ', want ' + want;
+          const rings = P.querySelectorAll('.g-whole').length; if (rings !== Math.floor(t / s.n)) return rings + ' rings';
+          return '';
+        }
         const n = [...P.querySelectorAll('[data-c]')].filter(r => r.getAttribute('fill') !== '#fff').length, want = num(c.shaded) + (num(c.shaded2) || 0);
         if (n !== want) return n + ' shaded, want ' + want;
         const N = num(c.grid) === 10 ? 10 : 100, rings = P.querySelectorAll('.tk-whole').length; if (rings !== Math.floor(want / N)) return rings + ' rings';
@@ -110,7 +124,7 @@ const CHECKS = String.raw`
       case 'cube': case 'cubes': { const want = c.towers ? sum(c.towers.map(num)) : num(c.n != null ? c.n : c.count); if (isNaN(want)) return ''; const n = pieces.filter(p => /\bcube\b/.test(p.className)).length; return n === want ? '' : n + ' cubes, want ' + want; }
       case 'rod': { const want = num(c.n != null ? c.n : 1); const n = pieces.filter(p => /\brod\b/.test(p.className)).length; return n === want ? '' : n + ' rods, want ' + want; }
       case 'grid': case 'areatiles': { if (!c.cols && !c.rows) return ''; const g = pieces.find(p => /gridp/.test(p.className)); if (!g) return 'no grid'; const n = g.querySelectorAll('.gc').length; return n === num(c.cols) * num(c.rows) ? '' : n + ' squares'; }
-      case 'bundles': { const n = P.querySelectorAll('[data-b]').length; return n === Math.min(20, num(c.tens)) ? '' : n + ' bundles, want ' + c.tens; }
+      case 'bundles': { if (P && P._tk) return P._tk.s.t === Math.min(30, num(c.tens)) && P._tk.s.o === Math.min(40, num(c.ones) || 0) ? '' : P._tk.s.t + ' tens, want ' + c.tens; const n = P.querySelectorAll('[data-b]').length; return n === Math.min(20, num(c.tens)) ? '' : n + ' bundles, want ' + c.tens; }
       case 'array': { const r = num(c.rows), q = num(c.cols); if (isNaN(r) || isNaN(q)) return ''; const n = P.querySelectorAll('.tk-view circle').length; return n === r * q ? '' : n + ' dots, want ' + r * q; }
       case 'coins': case 'money': { if (!c.coins && !c.bills && !c.notes) return P.querySelectorAll('.tk-coin,.tk-bill').length ? '' : 'empty mat'; const want = (c.coins || []).length + (c.bills || c.notes || []).length; const n = P.querySelectorAll('.tk-coin,.tk-bill').length; return n === want ? '' : n + ' coins and notes, want ' + want; }
       case 'clock': { if (!c.time || c.hands === false) return ''; const m = String(c.time).match(/(\d+):(\d+)/); const want = (+m[2]) * 6; const hand = [...P.querySelectorAll('line[transform]')].map(l => l.getAttribute('transform'))[1] || ''; return hand.includes('rotate(' + want + ' ') ? '' : 'minute hand ' + hand + ', want ' + want; }

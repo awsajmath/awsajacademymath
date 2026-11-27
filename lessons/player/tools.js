@@ -1193,4 +1193,10 @@
     const me = document.currentScript && document.currentScript.src;
     if (me) document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, 'tools2.js') + '"><\/script>');
   }
+  // the tool kit ("Touch + Context", lessons/player/tk/): its shell, then the tools rebuilt on it (they wrap the old ones,
+  // which stay selectable with ⚙ "New tools (beta)" off)
+  if (!window.AwsajTK && document.readyState === 'loading') {
+    const me = document.currentScript && document.currentScript.src;
+    if (me) ['tk/tk.js', 'tk/numberline.js', 'tk/bundles.js', 'tk/decimalgrid.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
+  }
 })();

@@ -1,87 +1,190 @@
-// Detector (b) "clip": picture elements that run past the edge of their svg viewport and are therefore cut.
-// usage: (serve the repo root: python3 -m http.server PORT)
-//        node lessons/_kit/handoff/team/qa/pkset/sweep.js PORT ROOT OUT.json [slugFilter[,slugFilter...]] [--min=2] [--workers=4]
-// For every lesson folder ROOT/lessons/<slug>/index.html (filtered by substring of the slug), opens the deck at 1400x900,
-// shows each slide in turn, and for every svg that clips (overflow not visible: the picture's own svg or a nested
-// <svg>) measures each drawn child (text, rect, line, path, circle, ellipse, polygon, polyline, image, use) whose
-// nearest svg ancestor is that svg. An element whose box runs more than --min px (screen px) past the svg's box
-// is reported, with how far and on which side. Skipped: invisible elements (no fill, no stroke: sizing slots,
-// tap targets) and content under a clip-path (clipped on purpose). Text is measured by its ink, not its font box. Writes OUT.json and prints a sorted list (biggest first).
-const {chromium}=require('playwright');const fs=require('fs');const path=require('path');
-const [PORT,ROOT,OUT]=process.argv.slice(2,5);
-const opt={};process.argv.slice(5).forEach(a=>{const m=a.match(/^--(\w+)=(.*)$/);if(m)opt[m[1]]=m[2];else opt.filter=a;});
-const MIN=+(opt.min||2);
-// every lesson folder with a deck (lessons/<slug>/index.html), not only those listed in index.json
-const L0=path.join(ROOT,'lessons');
-const list=fs.readdirSync(L0).filter(d=>!/^[_.]|^player$/.test(d)&&fs.existsSync(path.join(L0,d,'index.html')))
-  .filter(d=>!opt.filter||opt.filter.split(',').some(f=>d.includes(f))).sort().map(d=>({path:'lessons/'+d+'/'}));
-(async()=>{
-  const br=await chromium.launch();const all=[];let n=0;const queue=[...list];
-  await Promise.all(Array.from({length:+(opt.workers||4)},async()=>{
-  const page=await br.newPage({viewport:{width:1400,height:900}});
-  for(let e;(e=queue.shift());){
-    const slug=e.path.replace(/\/$/,'').split('/').pop();
-    try{
-      await page.goto(`http://127.0.0.1:${PORT}/${e.path.replace(/^\//,'')}#slides`,{waitUntil:'load',timeout:30000});
-      await page.waitForSelector('#count',{timeout:10000});await page.waitForTimeout(150);
-      const ns=await page.evaluate(()=>document.querySelectorAll('#stage > section').length);
-      for(let i=0;i<ns;i++){
-        const hits=await page.evaluate(({i,MIN})=>{
-          const S=[...document.querySelectorAll('#stage > section')];
-          S.forEach((s,k)=>s.classList.toggle('on',k===i));
-          const sec=S[i];sec.querySelectorAll('.stephide').forEach(x=>x.classList.remove('stephide'));
-          sec.querySelectorAll('.answer').forEach(a=>a.hidden=false);
-          const out=[];
-          // a text's box is its advance x the font's ascent+descent; what is cut is its ink: measure that on a canvas
-          const cx=(window.__cx=window.__cx||document.createElement('canvas').getContext('2d'));
-          function ink(el,r,ec){
-            if(el.querySelector('tspan[font-size],tspan[style*=font],tspan[dy],tspan[y]'))return r;   // mixed sizes/lines: keep the box
-            cx.font=`${ec.fontStyle} ${ec.fontWeight} ${ec.fontSize} ${ec.fontFamily}`;
-            const m=cx.measureText(el.textContent);if(!m.width)return r;
-            // in the text's own user units (getBBox: advance x font box), then through its CTM (handles rotate(-90) labels)
-            const bb=el.getBBox(),k=bb.width/m.width,base=bb.y+m.fontBoundingBoxAscent*k;
-            const x0=bb.x-m.actualBoundingBoxLeft*k,x1=bb.x+m.actualBoundingBoxRight*k,
-                  y0=base-m.actualBoundingBoxAscent*k,y1=base+m.actualBoundingBoxDescent*k;
-            const M=el.getScreenCTM();if(!M)return r;
-            const P=[[x0,y0],[x1,y0],[x0,y1],[x1,y1]].map(([x,y])=>new DOMPoint(x,y).matrixTransform(M));
-            return {left:Math.min(...P.map(p=>p.x)),right:Math.max(...P.map(p=>p.x)),top:Math.min(...P.map(p=>p.y)),bottom:Math.max(...P.map(p=>p.y))};
-          }
-          const TAGS='text,rect,line,path,circle,ellipse,polygon,polyline,image,use';
-          for(const svg of sec.querySelectorAll('svg')){
-            const cs=getComputedStyle(svg);if(cs.overflow==='visible'||cs.display==='none'||cs.visibility==='hidden')continue;
-            const b=svg.getBoundingClientRect();if(b.width<2||b.height<2)continue;
-            for(const el of svg.querySelectorAll(TAGS)){
-              if(el.closest('svg')!==svg)continue;                 // belongs to a nested svg: measured against that one
-              if(el.closest('defs,clipPath,mask,pattern,marker,symbol'))continue;
-              if(el.closest('[clip-path]'))continue;              // clipped on purpose (a fabric swatch, a scarf)
-              const ec=getComputedStyle(el);if(ec.display==='none'||ec.visibility==='hidden'||ec.opacity==='0')continue;
-              const noFill=ec.fill==='none'||+ec.fillOpacity===0,noStroke=ec.stroke==='none'||+ec.strokeOpacity===0||el.tagName==='text';
-              if(noFill&&(noStroke||el.tagName==='text'))continue;  // invisible (a sizing slot, a tap target): nothing to see cut
-              let r=el.getBoundingClientRect();if(r.width===0&&r.height===0)continue;
-              if(el.tagName==='text'&&el.textContent.trim()){r=ink(el,r,ec);if(!r)continue;}
-              const o={left:b.left-r.left,right:r.right-b.right,top:b.top-r.top,bottom:r.bottom-b.bottom};
-              let side='',m=0;for(const k in o)if(o[k]>m){m=o[k];side=k;}
-              if(m>MIN){
-                const sizes=(svg.getAttribute('viewBox')||'')+' '+(svg.getAttribute('width')||'')+'x'+(svg.getAttribute('height')||'');
-                out.push({over:Math.round(m*10)/10,side,tag:el.tagName,text:(el.textContent||'').trim().slice(0,40),
-                  nested:!!svg.parentElement.closest('svg'),svg:sizes.trim(),
-                  cls:(el.getAttribute('class')||'')+(el.getAttribute('stroke-dasharray')?' dashed':''),
-                  html:el.outerHTML.slice(0,200)});
-              }
-            }
-          }
-          return out;
-        },{i,MIN});
-        hits.forEach(h=>all.push({slug,slide:i+1,...h}));
-      }
-    }catch(x){console.error(slug,String(x.message).split('\n')[0]);}
-    if(++n%50===0)console.error(n+'/'+list.length,all.length);
+// Detectors (a)-(d) over every lesson folder (lessons/*/index.html + sheet.html). Tim, 27 Nov: "Identify a set" Check.
+//   node sweep.js PORT REPO_ROOT OUT.json [filterSubstr] [--workers=6]
+// Serve the repo root first:  python3 -m http.server PORT
+// (a) bestname : a best-tool / support-tool button whose visible name is not the catalogue tool name (a config label leaking)
+//                -- every .gbest/.gstool in the lesson's guide notes is filled with the player's own bestFill, then checked
+// (b) clip     : picture content cut by its svg viewport (nested <svg> or the picture's own svg), or spilling over the card
+//                frame it sits in (frame rect + inner picture), or the picture wider/taller than its sheet cell
+// (c) target   : "circle the one that is the same / match" target card (yellow #fff7d6) in ONE ROW with the choice cards
+//                and not set apart (gap target->choices not clearly bigger than between choices, no divider)
+// (d) badge    : problem badge (sheet .num, slide .badge) crossing its cell border; player 💬 sheet chips (L.sheetMap)
+//                sitting on a cell border or on the neighbouring cell
+const {chromium} = require('/opt/node-tools/node_modules/playwright');
+const fs = require('fs'), path = require('path');
+const [PORT, ROOT, OUT] = process.argv.slice(2, 5);
+const opt = {}; let filter = '';
+process.argv.slice(5).forEach(a => { const m = a.match(/^--(\w+)=(.*)$/); if (m) opt[m[1]] = m[2]; else filter = a; });
+const W = +(opt.workers || 6);
+const slugs = fs.readdirSync(path.join(ROOT, 'lessons')).filter(d => fs.existsSync(path.join(ROOT, 'lessons', d, 'index.html')) && (!filter || d.includes(filter))).sort();
+
+// ---- in-page: svg geometry checks (b, c) over a root element ----
+function geo(root, where) {
+  const out = { clip: [], target: [] };
+  const sw = el => parseFloat(el.getAttribute('stroke-width') || getComputedStyle(el).strokeWidth || 0) || 0;
+  const scaleOf = el => { const m = el.getScreenCTM && el.getScreenCTM(); return m ? Math.hypot(m.a, m.b) : 1; };
+  const qOf = el => { const c = el.closest('[data-q], .cell, .ccell, .acell, .ycell, section'); const t = c && (c.querySelector('.qtxt, .ctxt, .ytxt, .q, .bar') || c); return (c && c.dataset && c.dataset.q ? c.dataset.q + ' ' : '') + ((t && t.textContent) || '').trim().slice(0, 60); };
+  const LEAF = 'rect,circle,ellipse,polygon,polyline,path,line,text,image';
+  // (b1) clipped by a viewport: each leaf vs its nearest svg ancestor
+  root.querySelectorAll('svg').forEach(sv => {
+    const R = sv.getBoundingClientRect(); if (R.width < 8 || R.height < 8) return;
+    if (getComputedStyle(sv).overflow === 'visible' && sv.parentElement.closest('svg')) return;
+    let worst = 0, what = '';
+    [...sv.children].forEach(function walk(el) {
+      if (el.tagName === 'svg') return;                    // its own viewport, checked on its own
+      if (/^(defs|clipPath|mask|pattern|symbol|marker)$/.test(el.tagName)) return;
+      if (el.hasAttribute('clip-path') || el.hasAttribute('mask')) return;      // clipped on purpose (water in a glass)
+      if (el.tagName === 'g' || el.tagName === 'a') return [...el.children].forEach(walk);
+      if (!el.matches(LEAF)) return;
+      const fill = el.getAttribute('fill'), stroke = el.getAttribute('stroke');
+      if (fill === 'none' && (!stroke || stroke === 'none')) return;
+      if ((el.getAttribute('opacity') || '1') === '0') return;
+      const r = el.getBoundingClientRect(); if (!r.width && !r.height) return;
+      const s = (stroke && stroke !== 'none' ? sw(el) / 2 : 0) * scaleOf(el);
+      // text: only the ink width matters (its box carries the font's ascent / descent, which is not drawn)
+      const over = el.tagName === 'text' ? Math.max(R.left - r.left, r.right - R.right)
+        : Math.max(R.left - (r.left - s), (r.right + s) - R.right, R.top - (r.top - s), (r.bottom + s) - R.bottom);
+      const size = Math.max(r.width, r.height, 1);
+      // big background rects that fill the whole viewport are intended (bleed); count only real cuts
+      if (over > Math.max(2, 0.06 * size) && over > worst && !(r.width >= R.width * 0.98 && r.height >= R.height * 0.98)) { worst = over; what = el.tagName; }
+    });
+    if (worst) out.clip.push({ where, kind: 'viewport', px: +worst.toFixed(1), el: what, q: qOf(sv) });
+  });
+  // (b2) picture spilling over its card frame: a rect that is the first child, followed by the picture (g or svg)
+  root.querySelectorAll('svg > rect:first-child, g > rect:first-child').forEach(fr => {
+    const nx = fr.nextElementSibling; if (!nx || !/^(g|svg)$/.test(nx.tagName)) return;
+    const rx = parseFloat(fr.getAttribute('rx') || 0); if (!(rx > 0)) return;           // card frames are rounded
+    const F = fr.getBoundingClientRect(); if (F.width < 10) return;
+    let worst = 0;
+    nx.querySelectorAll(LEAF).forEach(el => {
+      if (el.closest('[clip-path], [mask], defs, clipPath, pattern, mask, symbol, marker')) return;
+      const fill = el.getAttribute('fill'), stroke = el.getAttribute('stroke');
+      if (fill === 'none' && (!stroke || stroke === 'none')) return;
+      const r = el.getBoundingClientRect(); if (!r.width && !r.height) return;
+      const over = Math.max(F.left - r.left, r.right - F.right, F.top - r.top, r.bottom - F.bottom);
+      if (over > Math.max(2, 0.04 * F.width)) worst = Math.max(worst, over);
+    });
+    if (worst) out.clip.push({ where, kind: 'frame-spill', px: +worst.toFixed(1), q: qOf(fr) });
+  });
+  // (c) target card in one row with the choices
+  root.querySelectorAll('rect[fill="#fff7d6"], rect[fill="#FFF7D6"]').forEach(t => {
+    const top = t.ownerSVGElement && (t.closest('.vis, .cvis, .avis, .yvis, .vis2') || t.ownerSVGElement); const T = t.getBoundingClientRect();
+    if (!top || T.width < 8) return;
+    const svgTop = [...top.querySelectorAll('svg')].concat(top.tagName === 'svg' ? [top] : []);
+    const cards = [...top.querySelectorAll('rect[rx]')].filter(r => r !== t && r.getAttribute('fill') !== '#fff7d6' && /#777|#9aa3ad|#888/i.test(r.getAttribute('stroke') || ''))
+      .map(r => r.getBoundingClientRect()).filter(r => r.width > T.width * 0.4 && r.width < T.width * 2.5 && r.top < T.bottom && r.bottom > T.top && r.left >= T.right - 1)
+      .sort((a, b) => a.left - b.left);
+    if (!cards.length) return;
+    const gapT = cards[0].left - T.right, gaps = cards.slice(1).map((c, i) => c.left - cards[i].right), gapC = gaps.length ? Math.min(...gaps) : 0;
+    const divider = [...top.querySelectorAll('line, rect, path')].some(el => { if (el.dataset && el.dataset.sep) return true; const r = el.getBoundingClientRect();
+      return r.left >= T.right - 1 && r.right <= cards[0].left + 1 && r.height > T.height * 0.6 && r.width < 12; });
+    if (!divider && gapT < Math.max(gapC * 1.8, T.width * 0.45)) out.target.push({ where, gapT: +gapT.toFixed(1), gapC: +gapC.toFixed(1), q: qOf(t) });
+  });
+  return out;
+}
+
+// ---- in-page: (d) badges vs cell borders ----
+function badges(root, where, sel, cellSel) {
+  const bad = [];
+  root.querySelectorAll(sel).forEach(b => {
+    const c = b.closest(cellSel); if (!c) return;
+    const B = b.getBoundingClientRect(), C = c.getBoundingClientRect(), cs = getComputedStyle(c);
+    if (!B.width || !C.width) return;
+    const bl = parseFloat(cs.borderLeftWidth) || 0, bt = parseFloat(cs.borderTopWidth) || 0;
+    const over = Math.max(C.left + bl - B.left, C.top + bt - B.top, B.right - (C.right - (parseFloat(cs.borderRightWidth) || 0)));
+    if (over > 0.5) bad.push({ where, badge: b.textContent.trim().slice(0, 4), px: +over.toFixed(1) });
+  });
+  return bad;
+}
+
+// ---- in-page: (a) best-tool names ----
+function bestNames() {
+  const AP = window.AwsajPlayer || {}, T = AP.TOOLS || {}, L = window.LESSON || {};
+  if (!AP.bestFill) return { err: 'no bestFill' };
+  const htmls = [];
+  const g = L.guide || {}; Object.values(g).forEach(h => typeof h === 'string' && htmls.push(h));
+  (L.guideSlides || []).forEach(h => typeof h === 'string' && htmls.push(h));
+  Object.values(L.guideProblems || {}).forEach(p => p && typeof p.html === 'string' && htmls.push(p.html));
+  const strip = s => String(s || '').replace(/[\u{1F000}-\u{1FFFF}☀-➿️]/gu, '').replace(/\s+/g, ' ').trim();
+  const bad = [], seen = new Set(); let n = 0;
+  htmls.forEach(h => {
+    const d = document.createElement('div'); d.innerHTML = h;
+    d.querySelectorAll('.gbest, .gstool').forEach(el => {
+      const key = el.outerHTML; if (seen.has(key)) return; seen.add(key);
+      AP.bestFill(el);
+      let meta = {}; try { meta = JSON.parse(el.dataset.meta || '{}') || {}; } catch (e) { }
+      el.querySelectorAll('.gbb').forEach(b => {
+        n++;
+        const k = b.dataset.k, want = strip(T[k] ? T[k][0] : (meta[k] && meta[k].name) || k), g = b.querySelector('.gbt'), got = strip(g ? [...g.childNodes].filter(n => n.nodeType === 3).map(n => n.textContent).join('') : '');
+        if (got !== want) bad.push({ k, shown: got, tool: want });
+      });
+    });
+  });
+  return { n, bad };
+}
+
+async function one(page, slug) {
+  const R = { slug, a: null, b: [], c: [], d: [], err: [] };
+  const base = `http://127.0.0.1:${PORT}/lessons/${slug}/`;
+  try {
+    // sheet.html as printed (all pages visible)
+    await page.goto(base + 'sheet.html', { waitUntil: 'load', timeout: 30000 }); await page.waitForTimeout(150);
+    const s = await page.evaluate(([g, bd]) => { const geo = eval('(' + g + ')'), badges = eval('(' + bd + ')');
+      const o = geo(document.body, 'sheet');
+      // the picture bigger than its cell (cut by the cell)
+      document.querySelectorAll('.cell .vis > svg, .cell .vis > img').forEach(v => { const c = v.closest('.cell'), V = v.getBoundingClientRect(), C = c.getBoundingClientRect();
+        const over = Math.max(C.left - V.left, V.right - C.right, V.bottom - C.bottom); if (over > 2) o.clip.push({ where: 'sheet', kind: 'cell', px: +over.toFixed(1), q: (c.dataset.q || '') + ' ' + ((c.querySelector('.qtxt') || {}).textContent || '').slice(0, 50) }); });
+      o.badge = badges(document.body, 'sheet', '.cell > .num', '.cell'); return o; }, [geo.toString(), badges.toString()]);
+    R.b.push(...s.clip); R.c.push(...s.target); R.d.push(...s.badge);
+  } catch (e) { R.err.push('sheet: ' + String(e.message).split('\n')[0].slice(0, 120)); }
+  try {
+    await page.goto(base + '#slides', { waitUntil: 'load', timeout: 30000 }); await page.waitForSelector('#count', { timeout: 10000 }); await page.waitForTimeout(300);
+    R.a = await page.evaluate(bestNames);
+    // every slide visible at once, for the svg checks and the slide badges
+    await page.addStyleTag({ content: '#stage > section{display:block!important;position:relative!important;visibility:visible!important;opacity:1!important;transform:none!important;left:auto!important;top:auto!important}' });
+    await page.waitForTimeout(100);
+    const s = await page.evaluate(([g, bd]) => { const geo = eval('(' + g + ')'), badges = eval('(' + bd + ')'); const o = { clip: [], target: [], badge: [] };
+      document.querySelectorAll('#stage > section').forEach((sec, i) => { const r = geo(sec, 'slide ' + (i + 1)); o.clip.push(...r.clip); o.target.push(...r.target);
+        o.badge.push(...badges(sec, 'slide ' + (i + 1), '.badge', '.ccell, .acell, .wcell, .ycell, .cell')); });
+      return o; }, [geo.toString(), badges.toString()]);
+    R.b.push(...s.clip); R.c.push(...s.target); R.d.push(...s.badge);
+  } catch (e) { R.err.push('slides: ' + String(e.message).split('\n')[0].slice(0, 120)); }
+  try {   // (d) the player's 💬 chips on the sheet view, measured: on a cell border or on the neighbouring cell
+    await page.goto('about:blank'); await page.goto(base + '#sheet', { waitUntil: 'load', timeout: 30000 });
+    await page.waitForSelector('.sqfb', { timeout: 8000 }).catch(() => { }); await page.waitForTimeout(200);
+    R.d.push(...await page.evaluate(() => { const L = window.LESSON || {}, M = L.sheetMap || [], out = [];
+      const pages = [...document.querySelectorAll('#sheet .spage')];
+      document.querySelectorAll('.sqfb').forEach(ch => { const [p, q] = ch.dataset.id.split('|'); const pg = pages[+p]; if (!pg) return;
+        const P = pg.getBoundingClientRect(), C = ch.getBoundingClientRect();
+        const box = m => ({ l: P.left + m.l * P.width, r: P.left + m.r * P.width, t: P.top + m.t * P.height, b: P.top + m.b * P.height });
+        const me = M.find(m => m.p === +p && m.q === q); if (!me) return; const cell = box(me);
+        const hits = (a, b) => a.left < b.r - 1 && a.right > b.l + 1 && a.top < b.b - 1 && a.bottom > b.t + 1;
+        const onBorder = (C.left < cell.l && C.right > cell.l) || (C.top < cell.t && C.bottom > cell.t) || (C.left < cell.r && C.right > cell.r);
+        const onOther = M.some(o => o !== me && o.p === +p && hits(C, box(o)));
+        if (onBorder || onOther) out.push({ where: 'player-sheet', badge: '💬 ' + q, onBorder, onOther });
+      }); return out; }));
+  } catch (e) { R.err.push('player sheet: ' + String(e.message).split('\n')[0].slice(0, 120)); }
+  return R;
+}
+
+(async () => {
+  const b = await chromium.launch();
+  const res = {}; let i = 0;
+  async function worker() {
+    const ctx = await b.newContext({ viewport: { width: 1400, height: 900 } }); const page = await ctx.newPage();
+    page.on('dialog', d => d.dismiss().catch(() => { }));
+    while (i < slugs.length) { const s = slugs[i++]; res[s] = await one(page, s); if (i % 50 === 0) process.stderr.write(i + ' '); }
+    await ctx.close();
   }
-  await page.close();}));
-  await br.close();
-  all.sort((a,b)=>b.over-a.over);
-  fs.writeFileSync(OUT,JSON.stringify(all,null,1));
-  const L=new Set(all.map(h=>h.slug));
-  console.log(`${all.length} clipped elements in ${L.size} lessons (of ${list.length})`);
-  for(const h of all)console.log(`${h.over}\t${h.side}\t${h.slug} s${h.slide}\t${h.tag}${h.nested?' (nested)':''}\t${h.text}\t[${h.svg}]`);
+  await Promise.all(Array.from({ length: W }, worker));
+  await b.close();
+  fs.writeFileSync(OUT, JSON.stringify(res, null, 1));
+  const L = Object.values(res), cnt = f => L.filter(f).length, sum = f => L.reduce((a, r) => a + f(r), 0);
+  console.log(`lessons ${L.length}`);
+  console.log(`(a) best-tool name != tool name : ${cnt(r => r.a && r.a.bad && r.a.bad.length)} lessons, ${sum(r => r.a && r.a.bad ? r.a.bad.length : 0)} buttons (of ${sum(r => r.a && r.a.n || 0)})`);
+  const bk = k => L.filter(r => r.b.some(x => x.kind === k));
+  console.log(`(b) clipped pictures : viewport ${bk('viewport').length} lessons (${sum(r => r.b.filter(x => x.kind === 'viewport').length)}), frame-spill ${bk('frame-spill').length} lessons (${sum(r => r.b.filter(x => x.kind === 'frame-spill').length)}), cell ${bk('cell').length} lessons (${sum(r => r.b.filter(x => x.kind === 'cell').length)})`);
+  console.log(`(c) target not set apart : ${cnt(r => r.c.length)} lessons, ${sum(r => r.c.length)} pictures`);
+  const dk = w => L.filter(r => r.d.some(x => w(x.where)));
+  console.log(`(d) badges on cell borders : sheet .num ${dk(w => w === 'sheet').length} lessons, slide badges ${dk(w => /^slide/.test(w)).length} lessons, player 💬 chips ${dk(w => w === 'player-sheet').length} lessons (${sum(r => r.d.filter(x => x.where === 'player-sheet').length)} chips)`);
+  console.log(`errors: ${cnt(r => r.err.length)}`);
 })();

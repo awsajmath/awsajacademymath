@@ -136,6 +136,15 @@
     if (!mode || !down || e.pointerId !== down.id) return;
     const d = down; down = null;
     if (Math.hypot(e.clientX - d.x, e.clientY - d.y) > 16 || performance.now() - d.t > 1200) return;
+    // a kit tool window (lessons/player/tk): the colour belongs to the tool's part (stable id), so it survives redraws
+    if (mode === 'color') {
+      const at = document.elementFromPoint(e.clientX, e.clientY), w = at && at.closest && at.closest('.wyt');
+      if (w && w._tk) {
+        const T = w._tk, id = T.partAt(at);
+        if (id) { T.setColour(id, T.getColour(id) === col ? null : col); swallow = { t: performance.now(), x: e.clientX, y: e.clientY }; }
+        return;
+      }
+    }
     const ctx = locate(e.clientX, e.clientY); if (!ctx) return;
     let done = false;
     try { done = mode === 'color' ? colorAt(ctx) : answerAt(ctx); } catch (err) { console.warn('magic', err); }

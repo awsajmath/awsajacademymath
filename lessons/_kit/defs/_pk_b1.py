@@ -5,7 +5,7 @@ Not a lesson (name starts with _). New picture kinds are added to the _pk_a pict
 import math
 import re
 import svg
-from defs._pk_a import (pkpic, MORE, one, choose, frame, side, stack, caption, line_of, grid_of, scat, match, drawbox,
+from defs._pk_a import (apart, pkpic, MORE, one, choose, frame, side, stack, caption, line_of, grid_of, scat, match, drawbox,
                         balance, container, towers, card, INK, BLU, HEAD, _F)
 from defs._k_addition import RED, YEL, GRN, BRN, ORG, K
 from defs._w07_k import _place, _size, _w
@@ -234,8 +234,10 @@ def find_row(tkind, kinds, s=80, ts=100, tcol=None, cols=None):
 
 
 def find_side(tkind, kinds, s=84, ts=96, tcol=None, cols=None):
-    """the target on the left, the boxed choices on the right (short, for the check row)."""
-    return side(target(tkind, ts, tcol), choose(kinds, s=s, col=cols, write=False), gap=44)
+    """the target on the left, the boxed choices on the right (short, for the check row).
+    The choices sit together on a grey tray behind a dashed divider, so the yellow target is never read as a 4th
+    choice (Tim, 27 Nov: "Identify a set" Check B)."""
+    return apart(target(tkind, ts, tcol), choose(kinds, s=s, col=cols, write=False))
 
 
 def shadow(kind, s=90):
