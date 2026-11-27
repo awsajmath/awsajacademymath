@@ -2858,7 +2858,7 @@
    "path": "lessons/g3-9-times-table-and-division-facts/",
    "sheet": "lessons/g3-9-times-table-and-division-facts/sheet.pdf",
    "extra": "lessons/g3-9-times-table-and-division-facts/extra.pdf",
-   "slides": 22,
+   "slides": 23,
    "wrm": "WRM Year 4 · Autumn Block 4 · Step 5",
    "ccss": "3.OA.B.6, 3.OA.C.7"
   },
@@ -2869,7 +2869,7 @@
    "path": "lessons/g3-add-and-subtract-1s-10s-100s-and-1000s/",
    "sheet": "lessons/g3-add-and-subtract-1s-10s-100s-and-1000s/sheet.pdf",
    "extra": "lessons/g3-add-and-subtract-1s-10s-100s-and-1000s/extra.pdf",
-   "slides": 22,
+   "slides": 20,
    "wrm": "WRM Year 4 · Autumn Block 2 · Step 1",
    "ccss": "3.NBT.A.2"
   },
@@ -3052,7 +3052,7 @@
    "path": "lessons/g3-compare-numbers-to-10000/",
    "sheet": "lessons/g3-compare-numbers-to-10000/sheet.pdf",
    "extra": "lessons/g3-compare-numbers-to-10000/extra.pdf",
-   "slides": 21,
+   "slides": 20,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 11",
    "ccss": "4.NBT.A.2"
   },
@@ -3107,7 +3107,7 @@
    "path": "lessons/g3-convert-improper-fractions-to-mixed-numbers/",
    "sheet": "lessons/g3-convert-improper-fractions-to-mixed-numbers/sheet.pdf",
    "extra": "lessons/g3-convert-improper-fractions-to-mixed-numbers/extra.pdf",
-   "slides": 22,
+   "slides": 21,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 8",
    "ccss": "3.NF.A.1, 4.NF.B.3.B"
   },
@@ -3193,7 +3193,7 @@
    "path": "lessons/g3-divide-a-1-digit-number-by-10/",
    "sheet": "lessons/g3-divide-a-1-digit-number-by-10/sheet.pdf",
    "extra": "lessons/g3-divide-a-1-digit-number-by-10/extra.pdf",
-   "slides": 19,
+   "slides": 20,
    "wrm": "WRM Year 4 · Spring Block 4 · Step 5",
    "ccss": "4.NF.C.6, 5.NBT.A.2"
   },
@@ -3215,7 +3215,7 @@
    "path": "lessons/g3-divide-a-2-digit-number-by-a-1-digit-number-1/",
    "sheet": "lessons/g3-divide-a-2-digit-number-by-a-1-digit-number-1/sheet.pdf",
    "extra": "lessons/g3-divide-a-2-digit-number-by-a-1-digit-number-1/extra.pdf",
-   "slides": 23,
+   "slides": 19,
    "wrm": "WRM Year 4 · Spring Block 1 · Step 11",
    "ccss": "3.OA.B.5, 4.NBT.B.6"
   },
