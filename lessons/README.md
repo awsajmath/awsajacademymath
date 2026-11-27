@@ -375,6 +375,18 @@ Tim's rules for every student sheet (24 Nov). Build to them, and check every she
 Answers so far: "twice as tall" read as taller boxes, not yet confirmed.
 
 **Still failing (Tim, 24 Nov, last look; screenshots in lessons/_kit/handoff/tim-feedback-2026-11-24/):** calculation cells such as 57 + 26 and 506 − 248 still look too small: the printed problem, the answer box and the grid sit small in a mostly empty cell. Tim: "not sure what rule we need or what design we need. Maybe no boxes? Maybe the whole area is graph paper within the box." Size rule to add to check_layout.py: the problem text, the answer space and any grid scale to the cell, and no more than a set share of the cell (suggest 35%) is left empty; FAIL above it. Layout options for Tim to pick are in HANDOFF "Fix next".
+**Answer boxes sized from the answer (Tim, 25 Nov, request 10; built in R7):** the renderer reads each box's answer
+from the problem's `a` (numbers only; one box: the last new number in the answer; several boxes: one new number per
+box, in order) and makes the box at least characters x 9 mm (G3 to G5; 11 mm K to G2) + 4 mm wide, landscape. An
+answer of 5 or more characters, or with a decimal point, prints as a **digit strip**: one square per digit (at least
+9 / 11 mm, 0.8 x the grade box height), with the comma or decimal point printed between the squares. Short answers keep
+a box; work areas stay graph paper. Boxes drawn inside an SVG picture are not resized (draw them wide enough in the def).
+Do not size boxes by hand in defs (`style="min-width:..."`): the renderer drops that style and sizes the box itself.
+**A whole (Tim, 25 Nov, request 8):** a fraction picture with every part shaded (10/10, 4/4) shows a blue ring around
+all the parts (svg.whole_ring / ring_rect / ring_circle; built into the common bar, rectangle and circle helpers).
+**Def flags for page caps (R7):** `sheet=False` on an I Do: taught on the slides only (not on the sheet);
+`extra=True` on a We Do or You Do: always on the Extra Practice sheet. Use these before squeezing anything; pictures
+never shrink.
 **Wording must match the picture:** if the words say "double number line" (or two bars, three groups), the picture shows exactly that. Check every item where the stem names a model.
 
 ## Lesson content rules (every grade)
