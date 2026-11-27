@@ -2520,18 +2520,19 @@
 ],
 [
 20,
+"Measure length with cubes",
+[
+"1.MD.A.2",
+"2.MD.A.1"
+]
+],
+[
+21,
 "Fact families - addition and subtraction bonds within 20",
 [
 "1.OA.B.3",
 "1.OA.B.4",
 "1.OA.C.6"
-]
-],
-[
-21,
-"Make patterns with 2D and 3D shapes",
-[
-"K.G.A.2"
 ]
 ],
 [
@@ -2778,13 +2779,20 @@
 ],
 [
 31,
+"Make patterns with 2D and 3D shapes",
+[
+"K.G.A.2"
+]
+],
+[
+31,
 "Use a place value chart",
 [
 "1.NBT.B.2"
 ]
 ],
 [
-31,
+32,
 "Flexibly partition numbers to 100",
 [
 "1.NBT.B.2"
@@ -2793,13 +2801,6 @@
 [
 32,
 "Compare numbers",
-[
-"1.NBT.B.3"
-]
-],
-[
-32,
-"Compare objects",
 [
 "1.NBT.B.3"
 ]
@@ -2836,13 +2837,20 @@
 ],
 [
 33,
+"Compare objects",
+[
+"1.NBT.B.3"
+]
+],
+[
+33,
 "Recognise a half",
 [
 "1.G.A.3"
 ]
 ],
 [
-33,
+34,
 "Count in 3s",
 [
 "1.NBT.A.1"
@@ -2870,7 +2878,7 @@
 ]
 ],
 [
-34,
+35,
 "Find the whole",
 [
 "1.G.A.3"
@@ -2885,28 +2893,21 @@
 ],
 [
 35,
+"Temperature",
+[]
+],
+[
+36,
 "Language of position",
 [
 "K.G.A.1"
 ]
 ],
 [
-35,
-"Temperature",
-[]
-],
-[
 36,
 "Recognise three quarters",
 [
 "1.G.A.3"
-]
-],
-[
-36,
-"Describe movement",
-[
-"K.G.A.1"
 ]
 ],
 [
@@ -2922,6 +2923,13 @@
 [
 "1.NBT.C.4",
 "1.NBT.C.6"
+]
+],
+[
+37,
+"Describe movement",
+[
+"K.G.A.1"
 ]
 ],
 [
@@ -2946,7 +2954,7 @@
 ]
 ],
 [
-37,
+38,
 "Shape patterns with turns",
 [
 "1.G.A.1"
@@ -2971,14 +2979,6 @@
 "Tables",
 [
 "1.MD.C.4"
-]
-],
-[
-38,
-"Add and subtract 1s",
-[
-"1.OA.C.5",
-"1.OA.C.6"
 ]
 ]
 ],
@@ -3777,16 +3777,17 @@
 ],
 [
 27,
-"Represent numbers to 100",
+"Understand the whole",
 [
-"2.NBT.A.1"
+"2.G.A.3",
+"3.NF.A.1"
 ]
 ],
 [
 27,
-"Find 1, 10 or 100 more or less",
+"Represent numbers to 100",
 [
-"2.NBT.B.8"
+"2.NBT.A.1"
 ]
 ],
 [
@@ -3890,6 +3891,13 @@
 ],
 [
 31,
+"Find 1, 10 or 100 more or less",
+[
+"2.NBT.B.8"
+]
+],
+[
+31,
 "Flexible partitioning of numbers to 1,000",
 [
 "2.NBT.A.3"
@@ -3911,7 +3919,7 @@
 ]
 ],
 [
-31,
+32,
 "Compare numbers to 1,000",
 [
 "2.NBT.A.4"
@@ -3940,7 +3948,7 @@
 ]
 ],
 [
-32,
+33,
 "Add and subtract 10s",
 [
 "2.NBT.B.5",
@@ -3971,13 +3979,6 @@
 ],
 [
 33,
-"Add 1s across a 10",
-[
-"2.NBT.B.5"
-]
-],
-[
-33,
 "Days and hours",
 [
 "2.MD.C.7"
@@ -3999,14 +4000,14 @@
 ],
 [
 34,
-"Draw pictograms",
+"Add 1s across a 10",
 [
-"2.MD.D.10"
+"2.NBT.B.5"
 ]
 ],
 [
 34,
-"Interpret pictograms",
+"Draw pictograms",
 [
 "2.MD.D.10"
 ]
@@ -4016,6 +4017,13 @@
 "Subtract 10s across a 100",
 [
 "2.NBT.B.7"
+]
+],
+[
+35,
+"Interpret pictograms",
+[
+"2.MD.D.10"
 ]
 ],
 [
@@ -4040,7 +4048,7 @@
 ]
 ],
 [
-35,
+36,
 "Draw bar charts",
 [
 "2.MD.D.10"
@@ -4069,7 +4077,7 @@
 ]
 ],
 [
-36,
+37,
 "Subtract two numbers (no exchange)",
 [
 "2.NBT.B.7"
@@ -4104,7 +4112,7 @@
 ]
 ],
 [
-37,
+38,
 "Complements to 100",
 [
 "2.NBT.B.5"
@@ -4130,14 +4138,6 @@
 "Apply number bonds within 10",
 [
 "2.OA.B.2"
-]
-],
-[
-38,
-"Multiples of 2",
-[
-"2.OA.C.3",
-"2.OA.C.4"
 ]
 ]
 ],

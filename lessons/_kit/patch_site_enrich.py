@@ -35,6 +35,7 @@ BASE_REV = '48b50235'           # drafts-w09 before the off-grade move (27 Nov)
 # the base site data on --rebuild (calendar steps of that grade, support pills, Units tab); the def keeps its old slug.
 RETITLE = {
     ('K', 'Add by counting on within 20'): 'Add by counting on within 10',
+    ('G1', 'Measure in centimetres'): 'Measure length with cubes',
 }
 GRADE_ID = {'PK4': 'PK', 'Kindergarten': 'K', 'Grade 1': 'G1', 'Grade 2': 'G2', 'Grade 3': 'G3', 'Grade 4': 'G4', 'Grade 5': 'G5'}
 
