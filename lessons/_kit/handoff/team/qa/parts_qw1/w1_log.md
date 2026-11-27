@@ -51,3 +51,20 @@
 - [layout-fill] I Do 2 (two stacked number lines) draws small in its wide cell -> not fixed: stack2 / nline sizing (slide shows it large)
 - [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (numberline marks, rekenrek beads, tracks with markers)
 - [practice-level] warm-up addition kept within 10 (5 + 3)
+
+## K_Find_a_quarter_of_a_quantity
+- [repeat] exit 1 (share 8 onto 4 empty plates) was the same item as We Do 2 -> share 16 (4 each); note, tool, Guide exit line updated
+- [repeat] We Do 3 Tiny (12 on plates 3, 3, 3, 3) used the I Do 1 picture and amount -> Tiny says "A quarter of 8 is 4" (plates of 2; 4 is half): False, 2; note and Guide We Do watch line updated
+- [teacher-notes] exit 1 and exit 2 had no tools -> equal groups 4 x 4 and 4 x 5
+- [repeat] quarter of 12 / 8 / 16 still come back in different formats (only 4, 8, 12, 16, 20 share into 4 at K) -> not fixed, no exact repeats left
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded
+- [practice-level] warm-ups within 10 (5 - 1, 6 + 2, double 3); none too hard
+
+## K_Introduce_parts_and_wholes
+- [omission] warm-up box 4 "Count the tens" (7 rods = 70, tens to 100 is Summer Block 4, not taught yet) and box 3 "14 or 19" (numbers to 20 are Spring Block 1) -> box 3 = greater of 6 and 9 (compare, last week), box 4 = "Count back. 9, 8, 7, ___" (last month); shape marked "earlier grade"; Rotate line, warm_domains and warm tier2 updated
+- [picture-mismatch] We Do 1 note said "a real hoop and 5 bean bags" for the 7 bean bag picture -> 7 bean bags
+- [teacher-notes] You Do steps were one "1. ... 2. ..." string -> plain lists
+- [other] tools: bare "cube" and plain counters -> part-whole tools with each problem's whole and parts (8 and 0, 6 and 0, 3 = 2 + 1 ...)
+- [repeat] exit 2 (7 apples, 0 pears) is close to We Do 3 / You Do 7 (zero as a part) -> not fixed: Guide D exit item, different numbers
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded
+- [practice-level] none needed (warm-ups within 10)
