@@ -270,3 +270,30 @@ L["warm4_guides"] = [
           support=_S(["Put 2 toy fish and 1 toy duck on the table.", "Hold one up to each other one: same?"], ["Point to the first fish.", "Find the one that looks the same."],
                      "“Same animal, same look: a match.”", [{"k": "objects", "items": [{"kind": "fish", "n": 2, "color": "orange"}]}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Subitise 1, 2 and 3: flashdots (planned: a quick look, then hide), dot cards (built: the
+# plates, flash, a new pattern) and fingers to show it; number cards to match.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+FD, DC, FG = bt.FD, bt.DC, bt.FG
+Q = lambda n, style="random", layout="dice": [FD(n, style), DC(n, layout), FG(n)]
+_sb(L, {
+    "warm": [[o("warm", 0), bt.VE(["red"], ["yellow hat", "red hat", "blue hat"])], [o("warm", 1), bt.JG(1, 0)],
+             [o("warm", 2), bt.OBS(("ball", 1), ("ball", 1, None, "small"))], [o("warm", 3), bt.ML(1, 1, "fish")]],
+    "prereq": [[bt.CM(3, "star", "line"), FG(3), bt.CT(3)], [bt.NC(1, 3), bt.NW(2), DC(2)]],
+    "ido": [Q(2), Q(3)],
+    "wedo": [[FD(3, "random"), DC(3, "dice"), DC(3, "line")], [FD(2, "random"), DC(2), DC(1)], [bt.NC(1, 3), DC(3), bt.ML(3, 3, "dot", "numeral")], [DC(3), DC(2), bt.ML(3, 3, "dot")]],
+    "youdo": [[DC(2, "line"), DC(2, "scatter"), FD(2, "random")], [FD(3, "dice"), DC(3), bt.NC(1, 3)], [DC(3, "line"), DC(3, "scatter"), FD(3, "random")], [DC(3), FG(3), bt.CT(3)]],
+    "exit": [Q(3)],
+})
+_sst(L, {
+    "warm": [(o("warm", 0), o("warm", 0)), (o("warm", 1), o("warm", 1)), (o("warm", 2), o("warm", 2)), (o("warm", 3), bt.ML(1, 1, "fish"))],
+    "prereq": [(FG(3), bt.CM(3, "star", "line")), (bt.NW(2), bt.NC(1, 3))],
+    "ido": [(FG(2), DC(2)), (FG(3), DC(3))],
+    "wedo": [(FG(3), DC(3)), (FG(2), DC(2)), (bt.NC(1, 3), DC(3)), (FG(3), DC(3))],
+    "youdo": [(FG(2), DC(2, "line")), (FG(3), DC(3)), (FG(3), DC(3, "line")), (bt.CT(3), DC(3))],
+    "exit": [(FG(3), DC(3))],
+})

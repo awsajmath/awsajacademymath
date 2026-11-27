@@ -330,3 +330,31 @@ L["warm4_guides"] = [
           support=_S(["Lay real counters: red, blue, red, blue, red.", "Say the colors. Add the next one."], ["Point to each circle and say its color.", "Circle what comes next."],
                      "“After red comes blue.”", [{"k": "patternmaker", "pattern": "AB", "items": "colors", "repeats": 2, "blanks": 2}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Slide, turn, flip: tangram / pattern blocks (built: drag to slide, Turn, Flip, snap into the
+# space), shapes2d with the turned shape, and turns (built: the quarter / half turn drawn).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+TG = bt.TG()
+H = bt.TU("half", end=True)
+PBH = bt.PB(["square", "triangle"])
+_sb(L, {
+    "warm": [[o("warm", 0), bt.FD(5, "dice"), bt.CM(5, "counter", "line")], [bt.SM("plate", "cookie", 6, 2, "leave"), o("warm", 1), bt.FG(6)],
+             [o("warm", 2), bt.RK(12), bt.CM(12, "counter", "scatter")], [o("warm", 3), bt.AP("AB", 2, 2)]],
+    "prereq": [[o("prereq", 0, show=["sides", "vertices"]), bt.PB(["triangle", "square"])], [o("prereq", 0), bt.PB(["triangle", "triangle"]), H]],
+    "ido": [[TG, o("ido", 0), H], [TG, o("ido", 1), bt.SYM(line="vertical", shape="parallelogram")]],
+    "wedo": [[TG, o("wedo", 0), H], [TG, o("wedo", 1)], [bt.PB(["triangle", "square"]), o("wedo", 2), H], [TG, PBH, o("wedo", 3)]],
+    "youdo": [[TG, o("youdo", 0), H], [bt.PB(["square", "triangle"]), o("youdo", 1)], [PBH, o("youdo", 2)], [TG, o("youdo", 3)]],
+    "exit": [[TG, o("exit", 0), H]],
+})
+_sst(L, {
+    "warm": [(bt.CT(5), o("warm", 0)), (bt.CT(6, rows=3), bt.SM("plate", "cookie", 6, 2, "leave")), (o("warm", 2), bt.RK(12)), (bt.PM("AB", "colors", 2, 2), o("warm", 3))],
+    "prereq": [(bt.PB(["triangle", "square"]), o("prereq", 0)), (bt.PB(["triangle", "triangle"]), o("prereq", 1))],
+    "ido": [(TG, o("ido", 0)), (TG, o("ido", 1))],
+    "wedo": [(TG, o("wedo", 0)), (TG, o("wedo", 1)), (bt.PB(["triangle", "square"]), o("wedo", 2)), (TG, o("wedo", 3))],
+    "youdo": [(TG, o("youdo", 0)), (bt.PB(["square", "triangle"]), o("youdo", 1)), (PBH, o("youdo", 2)), (TG, o("youdo", 3))],
+    "exit": [(TG, o("exit", 0))],
+})

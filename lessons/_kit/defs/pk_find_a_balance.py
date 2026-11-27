@@ -267,3 +267,32 @@ L["warm4_guides"] = [
         support=_S(["Lay apple, banana, apple, banana with real fruit or cards.", "Say it. Put the next one."], ["Point and say each picture.", "Circle the next one: apple."],
                    "“Apple, banana, again and again. Apple comes next.”", [{"k": "patternmaker", "pattern": "AB", "items": "objects", "repeats": 2, "blanks": 1}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Find a balance: the balance scale with this problem's object and cubes (level = balanced),
+# the cube tower that counts the mass, and a number track or cards to say the number.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+SC, CU = bt.SC, bt.CU
+C = lambda n: ["cube"] * n
+_sb(L, {
+    "warm": [[o("warm", 0), bt.DC(5), bt.CM(5, "counter", "line")], [bt.TF5(0), bt.FG(0), bt.CM(0, "counter", "scatter")],
+             [o("warm", 2), bt.PB(["square", "triangle"])], [o("warm", 3), bt.AP("AB", 2, 1), bt.PM("AB", "colors", 2, 1)]],
+    "prereq": [[o("prereq", 0), bt.BAL(["teddy"], ["teddy"])], [bt.CM(5, "cube", "line"), CU(5), bt.TF5(5)]],
+    "ido": [[SC(["apple"], C(3)), CU(3), bt.NT(0, 5, marker=3)], [SC(["apple"], C(1)), SC(["apple"], C(3))]],
+    "wedo": [[SC(["apple"], C(1)), CU(1), bt.NT(0, 5, marker=1)], [SC(["ball"], C(5)), CU(5), bt.NT(0, 5, marker=5)],
+             [SC(["leaf"], C(2)), SC(["fish"], C(4)), CU(2, 4)]],
+    "youdo": [[SC(["apple"], C(2)), CU(2), bt.NC(1, 3)], [SC(["apple"], C(1)), SC(["apple"], C(3))],
+              [SC(["teddy"], C(4)), CU(4), bt.NC(3, 5)], [CU(3, 5), SC(["apple"], C(3)), SC(["ball"], C(5))]],
+    "exit": [[SC(["apple"], C(3)), CU(3), bt.NC(2, 4)]],
+})
+_sst(L, {
+    "warm": [(bt.CT(5), bt.DC(5)), (bt.CT(3), bt.TF5(0)), (bt.PB(["square", "triangle"]), o("warm", 2)), (bt.PM("AB", "objects", 2, 1), o("warm", 3))],
+    "prereq": [(o("prereq", 0), o("prereq", 0)), (CU(5), bt.TF5(5))],
+    "ido": [(SC(["apple"], C(3)), CU(3)), (SC(["apple"], C(1)), SC(["apple"], C(3)))],
+    "wedo": [(SC(["apple"], C(1)), CU(1)), (SC(["ball"], C(5)), CU(5)), (SC(["fish"], C(4)), CU(2, 4))],
+    "youdo": [(SC(["apple"], C(2)), CU(2)), (SC(["apple"], C(1)), SC(["apple"], C(3))), (SC(["teddy"], C(4)), CU(4)), (CU(3, 5), SC(["ball"], C(5)))],
+    "exit": [(SC(["apple"], C(3)), CU(3))],
+})

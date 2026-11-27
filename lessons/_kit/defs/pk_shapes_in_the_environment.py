@@ -313,3 +313,33 @@ L["warm4_guides"] = [
 ]
 
 L["student_intro"] = "In this lesson we will find circles and triangles around us."
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Shapes around us: shapes2d (built: circle or triangle, corners to tap), venn (planned: sort
+# real things into the circle and triangle hoops), and the print of a real object (shapes3d flat faces) or a triangle tile.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+CT = lambda things: bt.VE(["circle", "triangle"], things)
+PBT = bt.PB(["triangle"])
+LID = bt.S3("cylinder", show=["faces2d"])
+_sb(L, {
+    "warm": [[o("warm", 0, 0), o("warm", 0, 1), bt.CM(3, "counter", "line")], [o("warm", 1), bt.BAL(["ball"], ["ball"])],
+             [o("warm", 2), bt.AP("AB", 2, 2), bt.PM("AB", "colors", 2, 2)], [bt.TF5(2, 1), o("warm", 3, 1), o("warm", 3, 0)]],
+    "prereq": [[o("prereq", 0, show=["vertices"]), LID], [o("prereq", 1), PBT]],
+    "ido": [[o("ido", 0, show=["vertices"]), LID], [o("ido", 1), PBT, bt.GB([[[0, 0], [4, 0], [2, 3]]])]],
+    "wedo": [[o("wedo", 0, show=["vertices"]), CT(["sun", "round window", "roof", "flag"])], [o("wedo", 1, show=["vertices"]), LID],
+             [CT(["jar lid", "wheel", "sandwich", "flag"]), o("wedo", 2)], [LID, PBT, o("wedo", 3)]],
+    "youdo": [[o("youdo", 0, show=["vertices"]), CT(["wheel", "hat", "button", "sail"])], [o("youdo", 1), PBT], [CT(["orange", "tent"]), o("youdo", 2)],
+              [o("youdo", 3), bt.S2("triangle", "semicircle", show=["sides"])]],
+    "exit": [[o("exit", 0, show=["vertices"]), CT(["flag", "sign"])]],
+})
+_sst(L, {
+    "warm": [(bt.CT(3), o("warm", 0, 0)), (o("warm", 1), o("warm", 1)), (bt.PM("AB", "objects", 2, 2), o("warm", 2)), (o("warm", 3, 0), o("warm", 3, 1))],
+    "prereq": [(LID, o("prereq", 0)), (PBT, o("prereq", 1))],
+    "ido": [(LID, o("ido", 0)), (PBT, o("ido", 1))],
+    "wedo": [(PBT, o("wedo", 0)), (LID, o("wedo", 1)), (CT(["jar lid", "wheel", "sandwich", "flag"]), o("wedo", 2)), (LID, o("wedo", 3))],
+    "youdo": [(LID, o("youdo", 0)), (PBT, o("youdo", 1)), (CT(["orange", "tent"]), o("youdo", 2)), (PBT, o("youdo", 3))],
+    "exit": [(PBT, o("exit", 0))],
+})

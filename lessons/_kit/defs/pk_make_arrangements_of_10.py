@@ -324,3 +324,32 @@ L["warm4_guides"] = [
           support=_S(["Put 7 counters in a ten frame.", "Add 1 more. Count: 8."], ["Point to 7 on a number track.", "Step 1 more: 8."],
                      "“7 and 1 more is 8.”", [_TF(8), {"k": "numbertrack", "from": 0, "to": 10, "marker": 7}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Arrangements of 10: the ten frame in two colors (5 and 5, 7 and 3), partwhole / partmat
+# (planned: drag the 10 counters into 2 parts and back), and countmat (planned) in a line, a ring or scattered: still 10.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+TF, PW, PM, CM = bt.TF, bt.PW, bt.PMAT, bt.CM
+P2 = lambda a, b: [TF(a, b), PM(10, [a, b], start="whole"), PW(10, [a, b])]
+_sb(L, {
+    "warm": [[o("warm", 0), bt.FD(6, "dice"), CM(6, "counter", "line")], [o("warm", 1), bt.PB(["triangle"])],
+             [o("warm", 2), bt.ML(2, 5, "cube", mode="towers")], [TF(7, 1), bt.NT(0, 10, marker=7), bt.RK(8)]],
+    "prereq": [[CM(10, "star", "scatter"), TF(10), bt.CT(10, rows=5, color="yellow")], [TF(10), TF(8), bt.FG(10)]],
+    "ido": [P2(5, 5), [CM(10, "counter", "ring"), TF(10), bt.DC(10, "scatter")]],
+    "wedo": [P2(7, 3), P2(6, 4), P2(9, 1), [bt.DC(10, "scatter"), TF(5, 5), CM(10, "counter", "array")]],
+    "youdo": [[TF(5, 5), PW(10, [5, 5]), bt.FG(10)], [CM(10, "pom-pom", "ring"), TF(10), bt.NC(8, 10)],
+              [bt.DC(10, "domino", parts=[5, 5]), bt.DC(8, "scatter"), TF(10)], [bt.CT(10), TF(0), bt.DC(10, "scatter")]],
+    "exit": [[TF(6, 4), PM(10, [6, 4], start="whole"), CM(10, "counter", "scatter")]],
+})
+S2 = lambda a, b: (PM(10, [a, b], start="whole"), TF(a, b))
+_sst(L, {
+    "warm": [(bt.CT(6), o("warm", 0)), (bt.PB(["triangle"]), o("warm", 1)), (bt.CU(2, 5), o("warm", 2)), (TF(7, 1), bt.NT(0, 10, marker=7))],
+    "prereq": [(TF(10), CM(10, "star", "scatter")), (TF(10), TF(8))],
+    "ido": [S2(5, 5), (CM(10, "counter", "ring"), TF(10))],
+    "wedo": [S2(7, 3), S2(6, 4), S2(9, 1), (CM(10, "counter", "array"), bt.DC(10, "scatter"))],
+    "youdo": [S2(5, 5), (CM(10, "pom-pom", "ring"), bt.NC(8, 10)), (bt.CT(10, rows=5), bt.DC(10, "domino", parts=[5, 5])), (bt.CT(10), bt.DC(10, "scatter"))],
+    "exit": [S2(6, 4)],
+})

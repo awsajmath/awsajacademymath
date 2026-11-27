@@ -254,3 +254,30 @@ L["warm4_guides"] = [
           support=_S(["Lay star, flower, star, flower, star cards.", "Say each one. Put the next card."], ["Point to each picture and say it.", "Clap on star, tap on flower."],
                      "“Star, flower repeats. Next is flower.”", [{"k": "patternmaker", "pattern": "AB", "items": "shapes", "repeats": 2, "blanks": 2}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Represent 1, 2 and 3: countmat (planned: touch each bear, bowl, spoon once), the five
+# frame, fingers, numeralwrite (planned: the numeral with its amount), and matchline (planned): 1 cup for each bear.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+F5, FG, NW, CM = bt.TF5, bt.FG, bt.NW, bt.CM
+_sb(L, {
+    "warm": [[o("warm", 0), bt.VE(["blue"], ["yellow fish", "red fish", "blue fish"])], [bt.ML(2, 5, "button"), o("warm", 1), bt.TF(2, 5)],
+             [o("warm", 2), bt.BAL(["ball"], ["ball"])], [o("warm", 3), bt.AP("AB", 2, 2)]],
+    "prereq": [[bt.DC(3), FG(3), bt.FD(3, "dice")], [CM(2, "banana", "line"), F5(2), bt.CT(2)]],
+    "ido": [[CM(3, "bear", "line"), F5(3), NW(3)], [bt.ML(3, 3, "bear", "cup"), CM(3, "cup", "line"), F5(3)]],
+    "wedo": [[CM(3, "bowl", "line"), bt.ML(3, 3, "bear", "bowl"), F5(3)], [CM(3, "spoon", "line"), bt.ML(3, 3, "bear", "spoon"), F5(3)],
+             [CM(3, "candle", "line"), F5(3), NW(3)], [bt.AP("A", 2, acts=["clap"]), F5(2), bt.CT(2)]],
+    "youdo": [[CM(2, "apple", "line"), bt.NC(1, 3), F5(2)], [F5(1), NW(1), FG(1)], [bt.CT(3), F5(3), CM(3, "cup", "line")], [o("youdo", 3, 0), FG(2), F5(2)]],
+    "exit": [[F5(3), bt.CT(3), CM(3, "counter", "line")]],
+})
+_sst(L, {
+    "warm": [(o("warm", 0), o("warm", 0)), (bt.ML(2, 5, "button"), o("warm", 1)), (o("warm", 2), o("warm", 2)), (bt.PM("AB", "colors", 2, 2), o("warm", 3))],
+    "prereq": [(FG(3), bt.DC(3)), (bt.CT(2), F5(2))],
+    "ido": [(CM(3, "bear", "line"), F5(3)), (bt.ML(3, 3, "bear", "cup"), F5(3))],
+    "wedo": [(bt.ML(3, 3, "bear", "bowl"), F5(3)), (bt.ML(3, 3, "bear", "spoon"), F5(3)), (bt.CT(3), NW(3)), (bt.CT(2), F5(2))],
+    "youdo": [(CM(2, "apple", "line"), bt.NC(1, 3)), (bt.CT(1), F5(1)), (bt.CT(3), F5(3)), (o("youdo", 3, 0), FG(2))],
+    "exit": [(bt.CT(3), F5(3))],
+})

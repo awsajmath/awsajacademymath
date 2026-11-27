@@ -267,3 +267,42 @@ L["warm4_guides"] = [
           support=_S(["Put out 3 stones, a leaf and an acorn.", "Put every stone in a tray."], ["Point to each picture: stone or not?", "Circle each stone."],
                      "“All the stones go together.”", [{"k": "objects", "items": [{"kind": "ball", "n": 3, "color": "brown", "size": "small"}, {"kind": "leaf", "n": 1, "color": "green"}]}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Sorting: picture counters with sorting hoops (built: this problem's buttons) and venn
+# (planned: one rule, "red" and "not red", then a second rule), with shapes2d for round / not round.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+V = bt.VE
+B7 = ["red button", "red button", "red button", "green button", "purple button", "yellow button", "blue button"]
+_sb(L, {
+    "warm": [[o("warm", 0), V(["green"], ["red apple", "green apple", "yellow apple"])],
+             [bt.FG(2), bt.DC(2), bt.CM(2, "counter", "line")],
+             [o("warm", 2), bt.OBS(("teddy", 1, "brown"), ("teddy", 1, "brown"))],
+             [o("warm", 3), V(["stone"], ["stone", "stone", "stone", "leaf", "acorn"])]],
+    "prereq": [[o("prereq", 0), V(["red"], ["red button", "red button", "blue button", "yellow button"])],
+               [o("prereq", 1, show=["sides"]), bt.OBS(("ball", 1, "blue"), ("cube", 1, "blue"))]],
+    "ido": [[o("ido", 0), V(["red"], B7)], [o("ido", 1), V(["big"], ["big button", "big button", "big button", "small button", "small button", "small button", "small button"])]],
+    "wedo": [[o("wedo", 0), V(["2 holes"], ["2 holes", "2 holes", "2 holes", "4 holes", "4 holes", "4 holes", "4 holes"]), bt.DC(2, "line")],
+             [o("wedo", 1, show=["sides"]), V(["round"], ["round button", "round button", "square button"])],
+             [V(["can fly"], ["bird", "cow", "bee", "dog", "duck", "cat"]), o("wedo", 2)],
+             [o("wedo", 3), V(["wearing a hat"], ["child with a hat", "child with a hat", "child, no hat"])]],
+    "youdo": [[o("youdo", 0), V(["big"], ["big button", "small button", "big button", "small button", "big button"])],
+              [o("youdo", 1, show=["sides"]), V(["round"], ["round button", "round button", "round button", "square button"])],
+              [o("youdo", 2), V(["2 holes"], ["2 holes", "2 holes", "2 holes", "4 holes", "4 holes"]), bt.DC(2, "line")],
+              [o("youdo", 3), V(["red"], ["red button", "red button", "blue button", "yellow button"])]],
+    "exit": [[o("exit", 0), V(["red"], ["red button", "red button", "red button", "blue button", "blue button", "yellow button"])]],
+})
+_sst(L, {
+    "warm": [(o("warm", 0), V(["green"], ["red apple", "green apple", "yellow apple"])), (bt.FG(2, hide=True), bt.DC(2)),
+             (o("warm", 2), o("warm", 2)), (o("warm", 3), V(["stone"], ["stone", "stone", "stone", "leaf", "acorn"]))],
+    "prereq": [(o("prereq", 0), V(["red"], ["red button", "red button", "blue button", "yellow button"])), (bt.OBS(("ball", 1, "blue"), ("cube", 1, "blue")), o("prereq", 1, show=["sides"]))],
+    "ido": [(o("ido", 0), V(["red"], B7)), (o("ido", 1), V(["big"], ["big button", "big button", "big button", "small button", "small button", "small button", "small button"]))],
+    "wedo": [(o("wedo", 0), bt.DC(2, "line")), (o("wedo", 1), o("wedo", 1, show=["sides"])), (bt.OBS(("teddy", 3, "brown"), ("fish", 3, "orange")), V(["can fly"], ["bird", "cow", "bee", "dog", "duck", "cat"])),
+             (o("wedo", 3), V(["wearing a hat"], ["child with a hat", "child with a hat", "child, no hat"]))],
+    "youdo": [(o("youdo", 0), V(["big"], ["big button", "small button", "big button", "small button", "big button"])), (o("youdo", 1), o("youdo", 1, show=["sides"])),
+              (o("youdo", 2), bt.DC(2, "line")), (o("youdo", 3), V(["red"], ["red button", "red button", "blue button", "yellow button"]))],
+    "exit": [(o("exit", 0), V(["red"], ["red button", "red button", "red button", "blue button", "blue button", "yellow button"]))],
+})

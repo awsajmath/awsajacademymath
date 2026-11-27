@@ -249,3 +249,35 @@ L["warm4_guides"] = [
         support=_S(["Put 2 matching picture cards and 1 different card on the table.", "Lay the card on top of each one: same?"], ["Point to the frog, then each card.", "Circle the same one."],
                    "“Same animal: it is a match.”", [{"k": "objects", "label": "Picture counters: find the match", "items": [{"kind": "fish", "n": 1}, {"kind": "teddy", "n": 1}, {"kind": "fish", "n": 1}]}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Sort to a type: picture counters with sorting hoops (built: this problem's things) and
+# venn (planned: one rule, "leaves" and "not leaves"; then sort another way).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+V = bt.VE
+NAT = ["green leaf", "red leaf", "brown leaf", "stone", "stone", "acorn", "stick", "pine cone"]
+_sb(L, {
+    "warm": [[o("warm", 0), V(["green"], ["red crayon", "blue crayon", "green crayon"])], [bt.FG(2), bt.DC(2), bt.CM(2, "counter", "line")],
+             [o("warm", 2), V(["fruit"], ["apple", "banana", "ball"])], [o("warm", 3), bt.ML(1, 1, "frog")]],
+    "prereq": [[o("prereq", 0), V(["leaf"], ["leaf", "stone"])], [o("prereq", 1), V(["green"], ["green leaf", "red leaf"])]],
+    "ido": [[o("ido", 0), V(["leaf"], NAT)], [V(["leaf"], NAT), o("ido", 1)]],
+    "wedo": [[o("wedo", 0), V(["brown"], ["brown leaf", "acorn", "stick", "green leaf", "stone", "red leaf"])],
+             [o("wedo", 1), V(["red"], ["red button", "red button", "red button", "blue button", "yellow button", "green button"])],
+             [o("wedo", 2), V(["animal"], ["cow", "sheep", "cat", "car", "car", "car"])], [V(["stone", "smooth"], NAT, type="carroll"), o("wedo", 3)]],
+    "youdo": [[o("youdo", 0), V(["acorn"], ["acorn", "acorn", "acorn", "leaf", "pine cone", "stone"])],
+              [o("youdo", 1), V(["star button"], ["star button", "star button", "star button", "round button", "flower button"])],
+              [V(["leaf", "stone"], ["leaf", "stone", "stone"]), o("youdo", 2)], [o("youdo", 3), V(["fruit"], ["red apple", "green apple", "banana"])]],
+    "exit": [[o("exit", 0), V(["car"], ["car", "car", "car", "fish", "ball", "teddy"])]],
+})
+_sst(L, {
+    "warm": [(o("warm", 0), o("warm", 0)), (bt.FG(2), bt.DC(2)), (o("warm", 2), V(["fruit"], ["apple", "banana", "ball"])), (o("warm", 3), bt.ML(1, 1, "frog"))],
+    "prereq": [(o("prereq", 0), o("prereq", 0)), (o("prereq", 1), o("prereq", 1))],
+    "ido": [(o("ido", 0), V(["leaf"], NAT)), (o("ido", 1), V(["leaf"], NAT))],
+    "wedo": [(o("wedo", 0), V(["brown"], ["brown leaf", "acorn", "stick", "green leaf", "stone", "red leaf"])), (o("wedo", 1), V(["red"], ["red button", "blue button", "yellow button"])),
+             (o("wedo", 2), V(["animal"], ["cow", "sheep", "cat", "car", "car", "car"])), (o("wedo", 3), V(["stone"], NAT))],
+    "youdo": [(o("youdo", 0), V(["acorn"], ["acorn", "acorn", "acorn", "leaf", "pine cone", "stone"])), (o("youdo", 1), o("youdo", 1)), (o("youdo", 2), V(["leaf", "stone"], ["leaf", "stone", "stone"])), (o("youdo", 3), o("youdo", 3))],
+    "exit": [(o("exit", 0), V(["car"], ["car", "car", "car", "fish", "ball", "teddy"]))],
+})

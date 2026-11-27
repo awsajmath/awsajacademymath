@@ -289,3 +289,30 @@ L["warm4_guides"] = [
 ]
 
 L["student_intro"] = "In this lesson we will show 4 and 5 in different ways."
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Represent 4 and 5: the five frame (4 has 1 gap, 5 is full), dot cards in two colors
+# ("I can see 2 and 2"), fingers, countmat (planned) and numeralwrite (planned).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+F5, FG, NW, CM, DC = bt.TF5, bt.FG, bt.NW, bt.CM, bt.DC
+_sb(L, {
+    "warm": [[o("warm", 0), bt.FD(3, "dice"), CM(3, "counter", "line")], [o("warm", 1), bt.OBS(("ball", 1), ("ball", 1, None, "small"))],
+             [o("warm", 2), bt.PB(["triangle", "square"])], [o("warm", 3), bt.TV([[1, 1, "box"], [1, 1, "ball"]], cols=3, rows=2, view="side", words=True)]],
+    "prereq": [[CM(5, "shell", "scatter"), F5(5), FG(5)], [bt.NC(1, 5), NW(4), FG(4)]],
+    "ido": [[CM(4, "shell", "line"), F5(4), FG(4)], [DC(4, "dice", parts=[2, 2]), CM(4, "shell", "scatter"), F5(4)]],
+    "wedo": [[DC(4, "line", parts=[1, 3]), bt.FD(4, "random", parts=[1, 3]), F5(4)], [FG(5), DC(5, "dice", parts=[3, 2]), F5(5)],
+             [F5(4), bt.ML(4, 5, "counter", "box"), DC(4)], [bt.ML(4, 4, "candle", "year"), bt.NC(1, 5), F5(4)]],
+    "youdo": [[F5(5), FG(5), NW(5)], [F5(4), bt.CT(4)], [CM(4, "camel", "line"), bt.NC(3, 5), DC(4)], [DC(4, "dice"), DC(4, "line"), DC(4, "scatter")]],
+    "exit": [[F5(5), FG(5), NW(5)]],
+})
+_sst(L, {
+    "warm": [(bt.CT(3), o("warm", 0)), (o("warm", 1), o("warm", 1)), (bt.PB(["triangle", "square"]), o("warm", 2)), (o("warm", 3), o("warm", 3))],
+    "prereq": [(F5(5), FG(5)), (NW(4), bt.NC(1, 5))],
+    "ido": [(CM(4, "shell", "line"), F5(4)), (CM(4, "shell", "scatter"), DC(4, "dice", parts=[2, 2]))],
+    "wedo": [(bt.CT(4), DC(4, "line", parts=[1, 3])), (FG(5), DC(5, "dice", parts=[3, 2])), (F5(4), F5(5)), (bt.CT(4), bt.NC(1, 5))],
+    "youdo": [(FG(5), F5(5)), (bt.CT(4), F5(4)), (CM(4, "camel", "line"), bt.NC(3, 5)), (bt.CT(4), DC(4, "dice"))],
+    "exit": [(F5(5), FG(5))],
+})

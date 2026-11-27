@@ -266,3 +266,30 @@ L["warm4_guides"] = [
           support=_S(["Show a dice with 5 face up.", "Cover it, then show it again quickly."], ["Point to the 4 corners and the middle.", "4 and 1 more: 5."],
                      "“4 corners and 1 in the middle make 5.”", [{"k": "dotcards", "n": 5, "flash": 1.5}, {"k": "dice", "n": 1, "value": 5}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Represent 0 to 5: the five frame, fingers and the numeral (numeralwrite, planned: the
+# numeral beside its amount), countmat (planned) to count objects, and number cards / track to match.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+F5, FG, NW, NC, CM = bt.TF5, bt.FG, bt.NW, bt.NC, bt.CM
+_sb(L, {
+    "warm": [[o("warm", 0), bt.NC(1, 5, hide=[5]), FG(5)], [o("warm", 1), bt.PB(["square", "triangle"])],
+             [o("warm", 2), bt.BAL(["leaf"], ["leaf"])], [bt.FD(5, "dice"), o("warm", 3), FG(5)]],
+    "prereq": [[CM(3, "duck", "line"), F5(3), bt.CT(3, color="yellow")], [NC(0, 5), NW(0), o("prereq", 1)]],
+    "ido": [[F5(4), FG(4), NW(4)], [F5(0), FG(0), NW(0)]],
+    "wedo": [[CM(2, "cube", "line"), FG(2), F5(2)], [CM(3, "shell", "scatter", done_side=True), F5(3), NC(0, 5)],
+             [F5(5), bt.SM("tree", "monkey", 5, 3, "leave"), bt.NT(5, 0, marker=5)]],
+    "youdo": [[F5(3), bt.CT(3), NW(3)], [F5(2), FG(5), NC(0, 5)], [F5(0), FG(0), bt.DC(0)], [bt.CT(4), F5(4), NW(4)]],
+    "exit": [[CM(3, "apple", "line"), NC(0, 5), F5(3)]],
+})
+_sst(L, {
+    "warm": [(o("warm", 0), FG(5)), (bt.PB(["square", "triangle"]), o("warm", 1)), (o("warm", 2), o("warm", 2)), (bt.CT(5), o("warm", 3))],
+    "prereq": [(bt.CT(3, color="yellow"), F5(3)), (NW(0), NC(0, 5))],
+    "ido": [(F5(4), FG(4)), (F5(0), FG(0))],
+    "wedo": [(bt.CU(2), FG(2)), (CM(3, "shell", "scatter", done_side=True), F5(3)), (F5(5), bt.NT(5, 0, marker=5))],
+    "youdo": [(bt.CT(3), F5(3)), (FG(5), F5(2)), (FG(0), F5(0)), (bt.CT(4), NW(4))],
+    "exit": [(CM(3, "apple", "line"), NC(0, 5))],
+})

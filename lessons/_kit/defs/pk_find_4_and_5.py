@@ -280,3 +280,33 @@ L["warm4_guides"] = [
 ]
 
 L["student_intro"] = "In this lesson we will find 4 and 5. We touch and count each one."
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Find 4 and 5: countmat (planned: touch each one once, the last number is how many), the
+# five frame (4 has 1 empty box, 5 is full), dot cards and dice, matchline (planned) for "the same amount".
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+CM, TF5 = bt.CM, bt.TF5
+_sb(L, {
+    "warm": [[o("warm", 0), bt.DC(3), CM(3, "counter", "line")],
+             [o("warm", 1), bt.OBS(("teddy", 1, None, "small"), ("teddy", 1))],
+             [o("warm", 2), o("warm", 2, show=["sides", "vertices"])],
+             [o("warm", 3), bt.VE(["car"], ["car", "car", "apple"])]],
+    "prereq": [[o("prereq", 0), CM(5, "stone", "line"), bt.FG(5)], [CM(3, "apple", "line"), o("prereq", 1), bt.TF5(3)]],
+    "ido": [[CM(4, "chick", "line"), TF5(4), bt.FG(4)], [bt.ML(5, 5, "strawberry", "dot"), o("ido", 1, 0), o("ido", 1, 1)]],
+    "wedo": [[o("wedo", 0, 0), o("wedo", 0, 1), CM(4, "pencil", "line")], [o("wedo", 1, 0), o("wedo", 1, 1), TF5(4)],
+             [CM(5, "pencil", "line"), TF5(5), bt.CT(5)], [o("wedo", 3), bt.CU(4, 5), CM(4, "cube", "line")]],
+    "youdo": [[CM(5, "duck", "scatter"), TF5(5), bt.NC(4, 5)], [bt.CT(4), TF5(4), CM(4, "ball", "line")],
+              [bt.ML(4, 5, "star"), o("youdo", 2, 0), o("youdo", 2, 1)], [o("youdo", 3, 0), o("youdo", 3, 1), TF5(4)]],
+    "exit": [[CM(5, "cookie", "line"), TF5(5), bt.CT(5, color="yellow")]],
+})
+_sst(L, {
+    "warm": [(bt.CT(3), bt.DC(3)), (o("warm", 1), o("warm", 1)), (o("warm", 2), o("warm", 2, show=["sides", "vertices"])), (o("warm", 3), bt.VE(["car"], ["car", "car", "apple"]))],
+    "prereq": [(CM(5, "stone", "line"), o("prereq", 0)), (o("prereq", 1, 0), bt.TF5(3))],
+    "ido": [(CM(4, "chick", "line"), TF5(4)), (bt.ML(5, 5, "strawberry", "dot"), o("ido", 1, 0))],
+    "wedo": [(CM(4, "pencil", "line"), o("wedo", 0, 1)), (o("wedo", 1, 0), o("wedo", 1, 1)), (CM(5, "pencil", "line"), TF5(5)), (bt.CU(4, 5), o("wedo", 3))],
+    "youdo": [(TF5(5), bt.NC(4, 5)), (bt.CT(4), TF5(4)), (bt.ML(4, 5, "star"), o("youdo", 2, 1)), (o("youdo", 3, 0), o("youdo", 3, 1))],
+    "exit": [(CM(5, "cookie", "line"), TF5(5))],
+})

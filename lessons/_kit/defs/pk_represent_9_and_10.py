@@ -290,3 +290,29 @@ L["warm4_guides"] = [
           support=_S(["Put 6 counters on a ten frame.", "Put 1 more. Count on from 6: 7."], ["Point to 6 on the track.", "Step 1 box along: 7."],
                      "“6 and 1 more is 7.”", [{"k": "tenframe", "count": 7}, {"k": "numbertrack", "from": 1, "to": 10, "marker": 6}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Represent 9 and 10: the ten frame (9 has 1 empty box, 10 is full), the bead string /
+# rekenrek (5 red and 4 white), fingers (5 and 4), number cards and numeralwrite (planned) for 9 and 10.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+TF, FG, RK, NW, NC = bt.TF, bt.FG, bt.RK, bt.NW, bt.NC
+_sb(L, {
+    "warm": [[o("warm", 0), bt.FD(5, "dice"), bt.CM(5, "counter", "line")], [o("warm", 1), bt.BAL(["leaf"], ["leaf"])],
+             [bt.SQ(["egg", "chick"], slots=["First", "Then"]), o("warm", 2)], [TF(6, 1), bt.NT(1, 10, marker=6), RK(7)]],
+    "prereq": [[bt.CM(10, "star", "scatter"), TF(10), bt.CT(10, rows=5)], [FG(8), TF(8), NC(6, 10)]],
+    "ido": [[TF(9), RK(9), FG(9)], [TF(10), FG(10), NW(10)]],
+    "wedo": [[RK(9), TF(9), FG(9)], [RK(10), TF(10), FG(10)], [bt.CM(9, "cube", "scatter"), TF(9), NC(1, 10)], [NC(1, 10, hide=[9]), bt.NT(1, 10, hide=[9]), NW(9)]],
+    "youdo": [[TF(9), NW(9), RK(9)], [TF(10), FG(9), NC(9, 10)], [RK(9), RK(10), TF(9)], [bt.CT(10, rows=5), TF(10), bt.DC(10, "domino", parts=[5, 5])]],
+    "exit": [[TF(10), TF(9), RK(10)]],
+})
+_sst(L, {
+    "warm": [(bt.CT(5), o("warm", 0)), (o("warm", 1), o("warm", 1)), (bt.SQ(["egg", "chick"], slots=["First", "Then"]), o("warm", 2)), (TF(6, 1), bt.NT(1, 10, marker=6))],
+    "prereq": [(TF(10), bt.CM(10, "star", "scatter")), (FG(8), TF(8))],
+    "ido": [(FG(9), TF(9)), (TF(10), NW(10))],
+    "wedo": [(RK(9), TF(9)), (RK(10), TF(10)), (bt.CT(9, rows=5), NC(1, 10)), (NC(1, 10, hide=[9]), bt.NT(1, 10, hide=[9]))],
+    "youdo": [(bt.CT(9, rows=5), TF(9)), (FG(9), TF(10)), (RK(9), RK(10)), (bt.CT(10, rows=5), TF(10))],
+    "exit": [(TF(10), TF(9))],
+})

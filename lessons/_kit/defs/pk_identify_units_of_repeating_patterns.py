@@ -295,3 +295,32 @@ L["warm4_guides"] = [
           support=_S(["Hold each shape tile.", "Put a sticker on each side and count."], ["Count the sides of each shape.", "Circle the one with 4."],
                      "“1, 2, 3, 4. The square has 4 sides.”", [{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "show": ["sides"]}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. The unit of repeat: patternmaker (built: ring the repeat, then build it again), the same
+# repeat in cubes or pictures, and actionpattern (planned: clap / jump it, see the repeat start again).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+P, A = bt.PM, bt.AP
+BS = lambda r: P("AB", "shape", r, 0)
+_sb(L, {
+    "warm": [[o("warm", 0), bt.FD(5, "dice"), bt.CM(5, "counter", "line")], [o("warm", 1), bt.ML(9, 5, "pencil", mode="lengths")],
+             [bt.EG(2, 3, 6, "counters"), o("warm", 2), bt.ML(3, 3, "counter")], [o("warm", 3, show=["sides", "vertices"]), bt.PB(["square", "triangle"])]],
+    "prereq": [[o("prereq", 0), A("AB", 2, 2)], [o("prereq", 1), bt.ML(5, 2, "shell", mode="lengths")]],
+    "ido": [[o("ido", 0), P("ABC", "colors", 1, 6), A("ABC", 3)], [o("ido", 1, 0), o("ido", 1, 1), A("AB", 4, acts=["big clap", "small clap"])]],
+    "wedo": [[o("wedo", 0), P("ABC", "colors", 3, 0), A("ABC", 3)], [A("AAB", 2, acts=["clap", "clap", "jump"]), o("wedo", 1)],
+             [o("wedo", 2), P("ABB", "colors", 1, 6), A("ABB", 3)], [A("ABB", 3, show="letters", acts=["drum", "bell", "bell"]), o("wedo", 3)]],
+    "youdo": [[o("youdo", 0), P("AB", "colors", 2, 0), A("AB", 2)], [o("youdo", 1), A("AAB", 2)],
+              [o("youdo", 2), P("ABC", "colors", 1, 3)], [o("youdo", 3), BS(3)]],
+    "exit": [[o("exit", 0), P("ABB", "objects", 3, 0), A("ABB", 3, show="letters")]],
+})
+_sst(L, {
+    "warm": [(bt.CT(5), o("warm", 0)), (o("warm", 1), bt.ML(9, 5, "pencil", mode="lengths")), (o("warm", 2), bt.EG(2, 3, 6, "counters")), (bt.PB(["square", "triangle"]), o("warm", 3))],
+    "prereq": [(o("prereq", 0), o("prereq", 0)), (o("prereq", 1), o("prereq", 1))],
+    "ido": [(P("ABC", "colors", 1, 6), o("ido", 0)), (o("ido", 1, 0), o("ido", 1, 1))],
+    "wedo": [(P("ABC", "colors", 3, 0), o("wedo", 0)), (A("AAB", 2, acts=["clap", "clap", "jump"]), o("wedo", 1)), (P("ABB", "colors", 1, 6), o("wedo", 2)), (A("ABB", 3, acts=["drum", "bell", "bell"]), o("wedo", 3))],
+    "youdo": [(P("AB", "objects", 2, 2), o("youdo", 0)), (P("AAB", "colors", 1, 3), o("youdo", 1)), (P("ABC", "colors", 1, 3), o("youdo", 2)), (o("youdo", 3), BS(3))],
+    "exit": [(P("ABB", "colors", 1, 6), o("exit", 0))],
+})

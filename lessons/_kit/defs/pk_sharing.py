@@ -250,3 +250,33 @@ L["warm4_guides"] = [
                    "“Bottoms together. This one stops first, so it is shorter.”",
                    [{"k": "unitmeasure", "mode": "height", "items": [{"name": "orange", "len": 5, "color": "orange"}, {"name": "purple", "len": 2, "color": "purple"}, {"name": "blue", "len": 6, "color": "blue"}]}])),
 ]
+
+
+# ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
+# concrete and visual tools. Sharing: equalgroups (built: deal onto the teddies' plates, one for you, one for you; the
+# left-over), counters in rows of the share, and matchline (planned) to check each plate is fair.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+import defs._bestpkb as bt  # noqa: E402
+o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)
+EG, CT, ML = bt.EG, bt.CT, bt.ML
+S = lambda g, e, t, item, r=None: [o_eg(g, e, t, item, r), CT(t, rows=g), ML(e, e, item[:-1] if item.endswith("s") else item)]
+o_eg = lambda g, e, t, item, r=None: bt._d("equalgroups", groups=g, each=e, total=t, remainder=r, item=item)
+_sb(L, {
+    "warm": [[bt.TF(6), bt.CM(6, "counter", "line"), bt.FG(6)], [o("warm", 1), bt.PB(["square", "triangle", "triangle"]), bt.SYM(line="diagonal", shape="square")],
+             [o("warm", 2, 0), bt.SM("tree", "apple", 4, 1, "join"), o("warm", 2, 1)], [o("warm", 3), bt.CU(5, 2, 6)]],
+    "prereq": [[ML(2, 2, "apple"), o("prereq", 0, 0), bt.CP(2, 2)], [bt.CM(8, "shell", "scatter"), bt.TF(8), CT(8)]],
+    "ido": [S(2, 3, 6, "shells"), S(2, 5, 10, "buttons")],
+    "wedo": [S(3, 2, 6, "dates"), [o_eg(4, 1, 6, "dates", 2), CT(6, rows=4), bt.DC(6, "scatter")], [o_eg(2, 3, 7, "strawberries", 1), CT(7, rows=2), ML(4, 3, "strawberry")],
+             S(3, 3, 9, "cookies")],
+    "youdo": [S(2, 2, 4, "cookies"), S(3, 1, 3, "apples"), S(4, 2, 8, "buttons"), [o_eg(2, 2, 5, "cookies", 1), CT(5, rows=2), ML(3, 2, "cookie")]],
+    "exit": [S(2, 4, 8, "cookies")],
+})
+P = lambda g, e, t, item, r=None: (o_eg(g, e, t, item, r), CT(t, rows=g))
+_sst(L, {
+    "warm": [(bt.TF(6), bt.FG(6)), (bt.PB(["triangle", "triangle"]), o("warm", 1)), (o("warm", 2, 0), o("warm", 2, 1)), (bt.CU(5, 2, 6), o("warm", 3))],
+    "prereq": [(ML(2, 2, "apple"), o("prereq", 0, 0)), (bt.TF(8), bt.CM(8, "shell", "scatter"))],
+    "ido": [P(2, 3, 6, "shells"), P(2, 5, 10, "buttons")],
+    "wedo": [P(3, 2, 6, "dates"), P(4, 1, 6, "dates", 2), P(2, 3, 7, "strawberries", 1), P(3, 3, 9, "cookies")],
+    "youdo": [P(2, 2, 4, "cookies"), P(3, 1, 3, "apples"), P(4, 2, 8, "buttons"), P(2, 2, 5, "cookies", 1)],
+    "exit": [P(2, 4, 8, "cookies")],
+})
