@@ -165,16 +165,16 @@ for p, g in zip(L["prereq"], [
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
     _gd(point="Take away on one bar: 7 eighths, cross out 1 eighth, 6 eighths left. The parts stay eighths.",
-        say="“7 eighths subtract 1 eighth is 6 eighths.”", steps="1. Shade 7 eighths. 2. Cross out 1. 3. Count what is left: 6. 4. Keep eighths.",
+        say="“7 eighths subtract 1 eighth is 6 eighths.”", steps=["Shade 7 eighths.", "Cross out", "3. Count what is left:", "4. Keep eighths."],
         ell="Students echo the stem twice.", tier2="Fold a strip into eighths; tear off 1 part.",
         watch="Writing 6 over 0. Response: “Did the parts change size? Still eighths.”"),
     _gd(point="Difference: compare 7 eighths and 3 eighths. The gap is 4 eighths, the same as taking away.",
-        say="“How many more eighths in the top bar?”", steps="1. Line up the 2 bars. 2. Find where the blue bar stops. 3. Count the yellow parts past it: 4.",
+        say="“How many more eighths in the top bar?”", steps=["Line up the 2 bars.", "Find where the blue bar stops.", "Count the yellow parts past it: 4."],
         ell="Teach “difference” with 2 towers of cubes. Frame: “The difference is ___ eighths.”", tier2="Put a ruler on the dashed line; count the parts in the gap.",
         watch="Adding (10 eighths). Response: “Difference means how many more, so we subtract.”"),
     _gd(point="Count back on the number line: start at 7 sixths, 5 jumps back, land on 2 sixths.",
         say="“Start at 7 sixths. Count back: 6, 5, 4, 3, 2 sixths.”", student="“7 sixths subtract 5 sixths is 2 sixths.”",
-        steps="1. Put a finger on 7 sixths. 2. Jump back 5 sixths. 3. Read where you land: 2 sixths.",
+        steps=["Put a finger on 7 sixths.", "Jump back 5 sixths.", "Read where you land: 2 sixths."],
         ell="Count back together with a finger on each tick.", tier2="Draw each jump; count the arcs aloud.",
         watch="Counting the start tick as a jump (3 sixths). Response: “A jump goes from tick to tick.”"),
 ]): p["guide"] = g
@@ -194,45 +194,45 @@ for p, g in zip(L["wedo"], [
         watch="Agreeing with Tiny. Response: “Can a whole have 0 parts? The parts are still tenths.”", reveals="Knows the denominator names the part size."),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(point="★ 4 fifths, cross out 1, 3 fifths left.", steps="1. Count the shaded parts: 4. 2. Cross out 1. 3. Count what is left: 3. 4. Keep fifths.",
+    _gd(point="★ 4 fifths, cross out 1, 3 fifths left.", steps=["Count the shaded parts:", "2. Cross out", "3. Count what is left:", "4. Keep fifths."],
         tell="“Only cross out shaded parts. Keep the denominator.”", ell="Frame: “4 fifths subtract 1 fifth is ___ fifths.”",
         tier2="Fifths strip; cover the crossed-out part.", watch="Writing 3 over 0. Response: “Still fifths.”"),
     _gd(point="★ True or false: row 2 is false because the denominator stays 10: 5 tenths.",
-        steps="1. Read one row. 2. Subtract the numerators. 3. Check the denominator stays the same. 4. Circle True or False.",
+        steps=["Read one row.", "Subtract the numerators.", "Check the denominator stays the same.", "Circle True or False."],
         tell="“Check the denominator in every row.”", ell="Teach True = right, False = not right.", tier2="Cover 2 rows; check one at a time.",
         watch="Circling True for row 2. Response: “Can the parts be zeroths? The parts are tenths.”"),
     _gd(point="★ Shade 7 ninths, cross out 4: 3 ninths left. The picture shows why the denominator stays 9.",
-        steps="1. Shade 7 parts. 2. Cross out 4 of them. 3. Count what is left: 3. 4. Write 3 over 9.",
+        steps=["Shade 7 parts.", "Cross out 4 of them.", "Count what is left:", "4. Write 3 over 9."],
         tell="“Shade first. Then cross out shaded parts.”", ell="Frame: “I shaded ___. I crossed out ___. ___ are left.”",
         tier2="Shade with the student first.", watch="Crossing out white parts. Response: “Take away from the parts you have.”"),
     _gd(point="★★ Explain why: 8 ninths − 3 ninths = 5 ninths, not 5. The parts are ninths, so the answer is 5 ninths.",
-        steps="1. Subtract the numerators: 8 − 3 = 5. 2. Keep the denominator 9. 3. Write 5 ninths. 4. Write why Omar is not right.",
+        steps=["Subtract the numerators: 8 − 3 =", "2. Keep the denominator", "3. Write 5 ninths.", "Write why Omar is not right."],
         tell="“5 wholes would be much more than 8 ninths.”", ell="Frame: “Omar is not right because ___.”",
         tier2="Ninths strip: 8 shaded, cross out 3, count the ninths.", watch="Agreeing with Omar. Response: “5 what? 5 ninths.”",
         reveals="Keeps the unit (ninths) in the answer."),
     _gd(point="★★ Multiple choice: the difference is 5 tenths (a). The denominator stays 10.",
-        steps="1. Count the gap: 5. 2. Keep tenths. 3. Circle a.", tell="“Look out: b, c and d change the denominator or add.”",
+        steps=["Count the gap:", "2. Keep tenths.", "Circle a."], tell="“Look out: b, c and d change the denominator or add.”",
         ell="Read the 4 choices aloud.", tier2="Cross out the choices that are not tenths first.",
         watch="Circling c (adding). Response: “Difference means subtract.”"),
     _gd(point="★★ Count back 6 eighths from 13 eighths: land on 7 eighths.",
-        steps="1. Put a finger on 13 eighths. 2. Jump back 6 eighths. 3. Read where you land: 7 eighths.",
+        steps=["Put a finger on 13 eighths.", "Jump back 6 eighths.", "Read where you land: 7 eighths."],
         tell="“Count the jumps, not the ticks.”", ell="Count back aloud: 12, 11, 10, 9, 8, 7 eighths.",
         tier2="Mark each jump with a pencil arc.", watch="Landing on 8 eighths. Response: “Start counting with the first jump.”"),
     _gd(point="★★★ 2 steps: children = 12 twelfths − 7 twelfths = 5 twelfths; no glasses = 5 twelfths − 2 twelfths = 3 twelfths.",
-        steps="1. All the people are 12 twelfths. 2. Subtract the adults: 5 twelfths are children. 3. Subtract the children with glasses: 3 twelfths.",
+        steps=["All the people are 12 twelfths.", "Subtract the adults: 5 twelfths are children.", "Subtract the children with glasses: 3 twelfths."],
         tell="“Use the grid. Draw a bar of 12 parts. Do step 1, then step 2.”",
         ell="Pre-teach “adults”, “children”, “glasses” with pictures. Frame: “___ twelfths are children.”",
         tier2="Draw a bar of 12; color 7 for adults, 2 for glasses; count the rest.",
         watch="Stopping at 5 twelfths. Response: “Some children wear glasses. Take them away too.”", reveals="Solves a 2-step fraction problem. Skip if overloaded."),
     _gd(point="★★★ Missing numerators: 10 − 3 = 7, so 3; 2 wholes = 8 fourths, and 15 − 7 = 8, so 7.",
-        steps="1. Think: 10 − ? = 7. 2. Write 3. 3. 2 = 8 fourths. 4. 15 − ? = 8. 5. Write 7.",
+        steps=["Think: 10 − ? =", "2. Write", "3. 2 = 8 fourths.", "15 − ? =", "5. Write 7."],
         tell="“Change the 2 into fourths first.”", ell="Frame: “10 subtract ___ is 7.”", tier2="Fourths strips: build 15 fourths, take away until 2 wholes are left.",
         watch="Writing 13 for the second (15 − 2). Response: “2 is 2 wholes. How many fourths is that?”"),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(point="11 sixths − 5 sixths = 6 sixths = 1 whole.", ell="Read it aloud once.", tier2="Fraction strips on the table; no prompting.",
+    _gd(point="The parts are sixths, so subtract the numerators: 11 − 5 = 6 sixths. 6 sixths make 1 whole.", steps=["11 − 5 = 6: 6 sixths.", "6 sixths is 1 whole: write 1."], ell="Read it aloud once.", tier2="Fraction strips on the table; no prompting.",
         watch="Writing 6 over 0, or not seeing 6 sixths = 1. Note it; reteach 6 sixths = 1 whole.", reveals="Subtracts from an improper fraction and sees a whole."),
-    _gd(point="7 ninths − 5 ninths = 2 ninths.", ell="Read it aloud once.", tier2="Fraction strips on the table.",
+    _gd(point="Same-size parts: 7 ninths take away 5 ninths leaves 2 ninths. The denominator names the parts, so it stays 9.", steps=["7 − 5 = 2.", "Keep ninths: 2 ninths."], ell="Read it aloud once.", tier2="Fraction strips on the table.",
         watch="Writing 2 over 0. Note who subtracts the denominators.", reveals="Keeps the denominator."),
 ]): p["guide"] = g
 
@@ -253,3 +253,78 @@ add_tools(L, "youdo", [[fbar(5, 4)], [fbar(10, 9)], [fbar(9, 7)], [fbar(9, 8)], 
 add_tools(L, "exit", [[fbar(6, 11, 2)], [fbar(9, 7)]])
 big_boxes(L)
 fix_prompts(L)
+
+
+# ---------- Visual / concrete support card for every problem, warm-up guides with tools (26 Nov) ----------
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+W_ = {2: "halves", 4: "fourths", 5: "fifths", 6: "sixths", 7: "sevenths", 8: "eighths", 9: "ninths", 10: "tenths", 11: "elevenths", 12: "twelfths"}
+TK = lambda d, a, b: S([f"Fold a paper strip into {d} equal parts ({W_[d]}).", f"Color {a} parts.", f"Tear off or cross out {b} colored parts.", f"Count what is left: {a - b} {W_[d]}."],
+                       [f"Draw a bar of {d} equal parts.", f"Shade {a}. Cross out {b}.", f"Write {a - b} over {d}."],
+                       f"“{a} {W_[d]} subtract {b} {W_[d]} is {a - b} {W_[d]}. The parts are still {W_[d]}.”", "Say the unit every time: “fifths”, not just numbers.", [fbar(d, a)])
+NLB = lambda d, a, b: S([f"Make a floor number line in {W_[d]} with tape.", f"Stand on {a} {W_[d]}.", f"Step back {b} times: {a - b} {W_[d]}."],
+                        [f"Draw a number line from 0 to 2 in {W_[d]}.", f"Draw {b} jumps back from {a} {W_[d]}."],
+                        f"“Each jump back is 1 {W_[d][:-1]}. Count the jumps, not the ticks.”", "Use fraction strips under the number line.", [ntool(d, 0, 2, a, [(a / d, (a - b) / d)])])
+SUP = {
+    "prereq": [S(["Color 3 parts of a sevenths strip.", "Color 2 more: 5 sevenths."], ["Draw a bar of 7 parts. Shade 3, then 2."], "“Add the numerators. The parts stay sevenths.”",
+                 "Say: 3 sevenths and 2 more sevenths.", [fbar(7, 5)]),
+               S(["Put 4 counters in a row.", "Cover 3 with a card.", "Count the ones you see: 1."], ["Draw 4 boxes. Cross out 3."], "“Count the parts that are still there.”",
+                 "Use 4 cubes and take 3 away.", [fbar(4, 4)]),
+               S(["Fold a strip into 5 parts. Color 3."], ["Draw the fraction. Circle the top number.", "Write “how many parts” next to it."], "“The numerator is how many parts we have.”",
+                 "Point to the top number and say numerator.", [fbar(5, 3)])],
+    "ido": [TK(8, 7, 1),
+            S(["Make 2 cube towers: 7 cubes and 3 cubes.", "Stand them side by side.", "Count how many more: 4."], ["Draw 2 bars of 8 parts, one under the other.", "Shade 7 and 3.", "Count the parts in the gap."],
+              "“Difference: how many more eighths. It is the same as take away.”", "Line up the bars with a ruler.", [fbar(8, 7), fbar(8, 3)]),
+            NLB(6, 7, 5)],
+    "wedo": [TK(5, 4, 2),
+             S(["Make 2 cube towers: 9 cubes and 3 cubes.", "Count how many more: 6."], ["Draw 2 bars of 10 parts.", "Shade 9 and 3. Count the gap: 6 tenths."],
+               "“The difference is 6 tenths.”", "Count the gap with a finger on each part.", [fbar(10, 9), fbar(10, 3)]),
+             S(["Color 5 parts of a ninths strip.", "Cover 1 part: 4 are left."], ["Draw a part-whole model: 5 ninths, 1 ninth and ?.", "Draw the bar under it."],
+               "“Whole subtract a part gives the other part.”", "Point to whole, part, part.", [fbar(9, 5)]),
+             S(["Color 7 parts of a tenths strip.", "Cross out 4.", "The parts left are still tenths, not zeroths."], ["Draw the bar. Shade 7, cross out 4.", "Write 3 over 10."],
+               "“The parts do not change size. The denominator stays 10.”", "Ask: can a whole have 0 parts?", [fbar(10, 7)])],
+    "youdo": [TK(5, 4, 1),
+              S(["Use fraction strips for each row.", "Make the first fraction, take away the second.", "Compare with the answer in the row."], ["Draw a bar for each row.", "Check the denominator stays the same."],
+                "“Same parts: subtract the numerators, keep the denominator.”", "Do 1 row at a time; cover the others.", [fbar(10, 9)]),
+              TK(9, 7, 4),
+              S(["Color 8 parts of a ninths strip.", "Cross out 3: 5 ninths are left, not 5 wholes."], ["Draw the bar. Write 5 over 9."], "“5 what? 5 ninths.”",
+                "Compare 5 ninths with 5 whole strips.", [fbar(9, 8)]),
+              S(["Make 2 cube towers: 9 and 4.", "Count how many more: 5."], ["Draw 2 bars of 10. Count the gap.", "Cross out choices that are not tenths."], "“The difference is 5 tenths.”",
+                "Cross out b, c and d first.", [fbar(10, 9), fbar(10, 4)]),
+              NLB(8, 13, 6),
+              S(["Use 12 counters for the 12 people.", "Take away 7 adults: 5 children.", "Take away 2 with glasses: 3."], ["Draw a bar of 12 parts.", "Color 7 for adults, 2 for glasses.", "Count the rest: 3 twelfths."],
+                "“Step 1: the children. Step 2: take away the children with glasses.”", "Act it out with 12 students.", [fbar(12, 7)]),
+              S(["Color 10 parts of an elevenths strip. Cover parts until 7 are left: 3.", "Build 15 fourths with strips. Take away until 2 wholes (8 fourths) are left: 7."],
+                ["Draw a bar of 11. Shade 10. How many to cross out to leave 7?", "Draw 4 bars of 4: 2 wholes is 8 fourths."], "“2 wholes is 8 fourths. 15 − 7 = 8.”",
+                "Do the first one alone first.", [fbar(11, 10), fbar(4, 15, 4)])],
+    "exit": [S(["Use 2 sixths strips. Color 11 parts.", "Cross out 5: 6 parts are left, 1 whole strip."], ["Draw 2 bars of 6. Shade 11. Cross out 5."],
+               "“6 sixths make 1 whole.”", "Exit ticket: support only after the student tries alone.", [fbar(6, 11, 2)]),
+             S(["Color 7 parts of a ninths strip.", "Cross out 5: 2 ninths."], ["Draw a bar of 9. Shade 7. Cross out 5."], "“The parts stay ninths.”",
+               "Exit ticket: support only after the student tries alone.", [fbar(9, 7)])],
+}
+for _sec, _ss in SUP.items():
+    assert len(_ss) == len(L[_sec]), _sec
+    for _p, _s in zip(L[_sec], _ss):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we find what is left.", steps=["You have QR 20.", "You spend QR 7.", "20 − 7 = 13: QR 13."], point="Spending takes money away, so we subtract: QR 20 − QR 7 = QR 13.",
+        ell="Frame: “QR ___ is left.”", tier2="Give play QR notes.", watch="Writing QR 27 (adds). Response: “Spend means take away.”",
+        tools=[{"k": "coins", "bills": [10, 10], "price": "QR 7"}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "jumps": [[20, 13, "−7"]]}],
+        support=S(["Put down 2 QR 10 notes.", "Swap 1 for QR 1 notes.", "Take away QR 7: count what is left."], ["Draw a number line from 0 to 20.", "Jump back 7 from 20."],
+                  "“Spend means take away.”", "Count on from 7 to 20 instead.", [{"k": "numberline", "from": 0, "to": 20, "step": 1, "jumps": [[20, 13, "−7"]]}])),
+    _gd(intro="In this box we multiply.", steps=["Read 9 × 3.", "Count in 3s 9 times, or 10 × 3 − 3.", "Write 27."], point="9 × 3 is 9 groups of 3: 10 groups is 30, take 1 group away: 27.",
+        ell="Frame: “9 × 3 = ___.”", tier2="Give a multiplication chart.", watch="Writing 12 (9 + 3). Response: “9 groups of 3.”",
+        tools=[{"k": "multchart", "col": 3, "hit": [9, 3]}, {"k": "array", "rows": 9, "cols": 3, "showTotal": True}],
+        support=S(["Make 9 rows of 3 counters.", "Count in 3s: 27."], ["Draw 9 rows of 3 dots."], "“9 groups of 3.”", "Use 10 × 3 = 30, take away 3.", [{"k": "array", "rows": 9, "cols": 3, "showTotal": True}])),
+    _gd(intro="In this box we subtract in columns.", steps=["Ones: 2 − 7? Exchange 1 ten: 12 − 7 = 5.", "Tens: 0 − 4? Exchange 1 hundred: 10 − 4 = 6.", "Hundreds: 5 − 3 = 2.", "Write 265."],
+        point="We exchange when the top digit is too small, in the ones and then the tens.", ell="Frame: “612 − 347 = ___.”", tier2="Give base 10 to make 612.",
+        watch="Writing 335 (takes the smaller digit from the bigger). Response: “Top number first. Exchange.”", tools=[{"k": "column", "op": "-", "a": 612, "b": 347}],
+        support=S(["Make 612 with base 10.", "Exchange 1 ten for 10 ones, then 1 hundred for 10 tens.", "Take away 347.", "Count: 265."], ["Jump back 300, 40, then 7 on a number line from 612."],
+                  "“Not enough ones or tens: exchange.”", "Do 612 − 300 first.", [{"k": "column", "op": "-", "a": 612, "b": 347}])),
+    _gd(intro="In this box we find a factor pair of 20.", steps=["Try 4 × 5 = 20: yes.", "3 × 7 = 21, 2 × 9 = 18: no.", "Circle 4 × 5."], point="A factor pair multiplies to make the number: 4 × 5 = 20.",
+        ell="Frame: “___ × ___ = 20.”", tier2="Give 20 counters to make arrays.", watch="Circling 3 × 7. Response: “Work it out: 3 × 7 is 21.”",
+        tools=[{"k": "array", "rows": 4, "cols": 5, "showTotal": True}],
+        support=S(["Take 20 counters.", "Make 4 rows of 5: none left over."], ["Draw the 4 by 5 array."], "“Equal rows with none left over: a factor pair.”", "Try 2 rows of 9: 2 are left.",
+                  [{"k": "array", "rows": 4, "cols": 5, "showTotal": True}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

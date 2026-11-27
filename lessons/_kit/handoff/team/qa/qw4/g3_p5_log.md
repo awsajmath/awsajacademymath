@@ -86,3 +86,18 @@
 - [support-card] warm4: added L["warm4_guides"] (number line 70 to 80, share bar 24 ÷ 3, fraction bar 1 of 4, column 352 − 27) and attached to the boxes
 - [layout-fill] exit 1 array (7 rows of 4) prints small beside the long split line -> not fixed: the frame line needs the full width; the dots are countable
 - after: audit 0 missing, check_layout 0 FAIL (9 space WARN), slashcheck 0
+
+## G3_Subtract_two_fractions
+- [teacher-notes] steps on I Do, We Do and You Do were one string "1. ... 2. ... 3. ..." (shown as one paragraph) -> numbered step lists (11 notes); exit notes had no steps and points were answers only -> steps and why (same-size parts, the denominator names the parts; 6 sixths make 1 whole)
+- [support-card] all 20 problems (check 3, I Do 3, We Do 4, You Do 8, exit 2): support cards (paper strip folding / cube towers / floor number line; fraction bar and number line tools with this problem's fractions)
+- [support-card] warm4: added L["warm4_guides"] (QR notes and number line 20 − 7, multchart 9 × 3, column 612 − 347, array 4 × 5) and attached to the boxes
+- [practice-level] warm4 checked (QR 20 − QR 7, 9 × 3, 612 − 347, factor pair of 20): no decimals, G2 / earlier G3 -> no change
+- math checked: all answers recomputed (7 − 1, 7 − 3, 7 − 5 sixths, 13 − 6 eighths, 12 − 7 − 2 twelfths, 15 − 7 = 8 fourths = 2) -> correct
+- after: audit 0 missing, check_layout 0 FAIL (5 WARN), slashcheck 0
+
+## Needs shared fix
+- render_sheet_weasy.exit_plan / render_sheet2.rows: an exit cell whose answer line does not fit 84 mm (e.g. "___ × 11 = 44": a leading box is sized 2.18em) or whose picture is wide (factor rainbow cw 62, wide=True cells) goes full width; the 2-problem exit is then over half a page and exit 2 silently moves to Extra Practice. Hit 5 of my 10 lessons (11s, Area, Factor pairs, Partition, and the exit_swap ones); fixed per lesson. Worth an audit flag "exit moved to Extra Practice".
+- lessons.coins_svg / money_svg with grade="Grade 3" label coins "0.25", "0.50" and lessons.money gives "QR 1.35": both conflict with the 27 Nov no-decimals rule for G3 (worked around per lesson with coins_svg(...) without grade). dc1 branch presumably owns this.
+- defs/_tgaps.exit_swap moves the old exit 2 into You Do as an extra ★★ problem: in Area as multiplication it had work="" (no answer box) and pushed two We Do problems off the Extra Practice PDF (slides only); in Properties of multiplication it repeated an I Do fact. Worth checking other exit_swap lessons for "slides only (Extra Practice PDF full)".
+
+COUNTS reviewed=10 found=58 fixed=57 by type: support-card=20, teacher-notes=10, repeat=9, omission=4, money=3, layout-fill=3 (1 not fixed), work-area=2, practice-level=2, other=2, tools-preload=1, fraction-slash=1, wording-sped-ell=1, math=0, picture-mismatch=0, count-mismatch=0, unanswerable=0
