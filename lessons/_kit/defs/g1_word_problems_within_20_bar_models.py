@@ -29,8 +29,8 @@ def CMPT(l1, v1, l2, v2, diff="?"):
 
 W4, WARM = w4([
     dict(q=big("6 + 4 = {B}"), a="10", slide="6 + 4 = ___", strand="Add", when="fluency", calc=True),
-    dict(q=f'Count. How many?{vis(svg.frames(1, 4, cell=20))}{big("{B}")}', a="14", slide="1 full ten frame and 4 more. How many?", strand="Place value", when="last term"),
-    dict(q=f'Count the sides.{vis(svg.triangle())}{big("{B}")}', a="3", slide="How many sides does a triangle have?", strand="Shape", when="last term"),
+    dict(q=f'Count the dots.{vis(svg.frames(1, 4, cell=20))}{big("{B}")}', a="14", slide="Count the dots: 1 full ten frame and 4 more.", strand="Place value", when="last term"),
+    dict(q=f'Count the sides.{vis(svg.triangle())}{big("{B}")}', a="3", slide="Count the sides of the triangle.", strand="Shape", when="last term"),
     dict(q=big("2 + 3 + 5 = {B}"), a="10", slide="2 + 3 + 5 = ___", strand="Add three numbers", when="last week", calc=True),
 ])
 
@@ -45,7 +45,7 @@ L = dict(
     warm_domains=["Add", "Place value", "Shape", "Add three numbers"],
     warm4=W4, warm=WARM,
     prereq=[
-        dict(q=f'Complete the part-whole model.{vis(svg.part_whole(9, [5, None], r=30, gap=30))}', a="4", slide="The whole is 9. One part is 5. What is the other part?"),
+        dict(q=f'Complete the part-whole model.{vis(svg.part_whole(9, [5, None], r=30, gap=30))}', a="4", slide="The whole is 9. One part is 5. Find the other part."),
         dict(q='<p class="big">8 + 5 =</p>', a="13", slide="8 + 5 = ___", calc=True),
         dict(q='<p class="big">12 − 4 =</p>', a="8", slide="12 − 4 = ___", calc=True),
     ],
@@ -56,41 +56,41 @@ L = dict(
         stem="The whole is ___. The parts are ___ and ___.",
     ),
     ido=[
-        dict(prompt="Sara has 8 red pens. Sara has 5 blue pens. How many pens in all?", svg=bm("?", [8, 5], W=BW), work=EQ(8, "+", 5), a="8 + 5 = 13 pens",
+        dict(prompt="Sara has 8 red pens. Sara has 5 blue pens. Find how many pens in all.", svg=bm("?", [8, 5], W=BW), work=EQ(8, "+", 5), a="8 + 5 = 13 pens",
              notes="DO: Read it twice. ASK: “What do we know?” (8 red, 5 blue.) “What do we want?” (in all.) The whole is missing: add. 8 + 5 = 13."),
-        dict(prompt="There are 15 dates. Ali eats 6. How many dates are left?", svg=bm(15, [6, "?"], W=BW), work=EQ(15, "−", 6), a="15 − 6 = 9 dates",
+        dict(prompt="There are 15 dates. Ali eats 6. Find how many dates are left.", svg=bm(15, [6, "?"], W=BW), work=EQ(15, "−", 6), a="15 − 6 = 9 dates",
              notes="ASK: “Is 15 the whole or a part?” (the whole.) A part is missing: subtract. 15 − 6 = 9. Check: 9 + 6 = 15."),
-        dict(prompt="Omar has 12 stickers. Mona has 7 stickers. How many more stickers does Omar have?", svg=cmp("Mona", 7, "Omar", 12, W=BW), work=EQ(12, "−", 7),
+        dict(prompt="Omar has 12 stickers. Mona has 7 stickers. Find how many more stickers Omar has.", svg=cmp("Mona", 7, "Omar", 12, W=BW), work=EQ(12, "−", 7),
              a="12 − 7 = 5 more stickers", notes="SAY: “Compare: one bar for each child.” Point to the dashed gap. “How many more is the difference. Subtract: 12 − 7 = 5.”"),
     ],
     wedo=[
-        dict(prompt="9 children are on a bus. 7 more get on. How many children are on the bus now?", svg=bm("?", [9, 7], W=BW), work=EQ(9, "+", 7), a="9 + 7 = 16 children",
+        dict(prompt="9 children are on a bus. 7 more get on. Find how many children are on the bus now.", svg=bm("?", [9, 7], W=BW), work=EQ(9, "+", 7), a="9 + 7 = 16 children",
              notes="Partners: A reads, B points to the ?. ASK: “Whole or part missing?” (whole.) Add. Make 10: 9 + 1 + 6."),
-        dict(prompt="There are 14 balloons. 5 pop. How many balloons are left?", svg=bm(14, [5, "?"], W=BW), work=EQ(14, "−", 5), a="14 − 5 = 9 balloons",
+        dict(prompt="There are 14 balloons. 5 pop. Find how many balloons are left.", svg=bm(14, [5, "?"], W=BW), work=EQ(14, "−", 5), a="14 − 5 = 9 balloons",
              notes="ASK: “What is the whole?” (14.) A part is missing: subtract. Count back on a number line: 14, 13 ... 9."),
-        dict(prompt="Huda has 6 books. Huda gets some more. Now Huda has 11 books. How many books did Huda get?", svg=bm(11, [6, "?"], W=BW), work=fr("6 + {B} = 11"),
+        dict(prompt="Huda has 6 books. Huda gets some more. Now Huda has 11 books. Find how many books Huda got.", svg=bm(11, [6, "?"], W=BW), work=fr("6 + {B} = 11"),
              a="6 + ? = 11 · ? = 5 books", notes="SAY: “The ? is in the middle of the story.” ASK: “Is 11 the whole?” (yes.) A part is missing: 11 − 6 = 5."),
-        dict(prompt="Ben has 10 cars. Sam has 4 more cars than Ben. How many cars does Sam have?", svg=cmp("Ben", 10, "Sam", "?", diff=4, W=BW, wb=14), work=EQ(10, "+", 4),
+        dict(prompt="Ben has 10 cars. Sam has 4 more cars than Ben. Find how many cars Sam has.", svg=cmp("Ben", 10, "Sam", "?", diff=4, W=BW, wb=14), work=EQ(10, "+", 4),
              a="10 + 4 = 14 cars", notes="ASK: “Who has more?” (Sam.) Sam's bar is Ben's bar and 4 more. Add: 10 + 4 = 14."),
     ],
     youdo=[
-        dict(stars=1, prompt="There are 7 green apples and 6 red apples. How many apples in all?", svg=bm("?", [7, 6], W=BW), work=fr("? = {B}"), a="7 + 6 = 13 apples"),
-        dict(stars=1, prompt="There are 12 birds. 4 fly away. How many birds are left?", svg=bm(12, [4, "?"], W=BW), work=fr("? = {B}"), a="12 − 4 = 8 birds"),
-        dict(stars=1, prompt="Rami has 5 red cubes and 9 blue cubes. How many cubes in all?", svg=bm("?", [5, 9], W=BW), work=fr("? = {B}"), a="5 + 9 = 14 cubes"),
-        dict(stars=2, prompt="There are 17 children. 8 are boys. How many are girls?", svg=bm(17, [8, "?"], W=BW), work=fr("? = {B}"), a="17 − 8 = 9 girls"),
-        dict(stars=2, prompt="Ana has 16 stickers. Lin has 9 stickers. How many fewer stickers does Lin have?", svg=cmp("Lin", 9, "Ana", 16, W=BW), work=fr("? = {B}"),
+        dict(stars=1, prompt="There are 7 green apples and 6 red apples. Find how many apples in all.", svg=bm("?", [7, 6], W=BW), work=fr("? = {B}"), a="7 + 6 = 13 apples"),
+        dict(stars=1, prompt="There are 12 birds. 4 fly away. Find how many birds are left.", svg=bm(12, [4, "?"], W=BW), work=fr("? = {B}"), a="12 − 4 = 8 birds"),
+        dict(stars=1, prompt="Rami has 5 red cubes and 9 blue cubes. Find how many cubes in all.", svg=bm("?", [5, 9], W=BW), work=fr("? = {B}"), a="5 + 9 = 14 cubes"),
+        dict(stars=2, prompt="There are 17 children. 8 are boys. Find how many are girls.", svg=bm(17, [8, "?"], W=BW), work=fr("? = {B}"), a="17 − 8 = 9 girls"),
+        dict(stars=2, prompt="Ana has 16 stickers. Lin has 9 stickers. Find how many fewer stickers Lin has.", svg=cmp("Lin", 9, "Ana", 16, W=BW), work=fr("? = {B}"),
              a="16 − 9 = 7 fewer"),
-        dict(stars=2, prompt="Write the numbers in the bar model. There are 7 red cars and 8 blue cars. How many cars in all?", svg=bm(None, [None, None], widths=[7, 8], W=BW),
+        dict(stars=2, prompt="Write the numbers in the bar model. There are 7 red cars and 8 blue cars. Find how many cars in all.", svg=bm(None, [None, None], widths=[7, 8], W=BW),
              work=fr("? = {B}"), a="whole ?, parts 7 and 8 · 7 + 8 = 15 cars"),
-        dict(stars=3, prompt="Some fish are in a tank. 6 more fish go in. Now there are 13 fish. How many fish were in the tank at first?", svg=bm(13, ["?", 6], W=BW),
+        dict(stars=3, prompt="Some fish are in a tank. 6 more fish go in. Now there are 13 fish. Find how many fish were in the tank at first.", svg=bm(13, ["?", 6], W=BW),
              work=fr("? = {B}"), a="? + 6 = 13 · ? = 7 fish"),
-        dict(stars=3, prompt="There are 18 cookies. 9 are eaten. Tiny writes 18 + 9 = 27. Circle True or False.", svg=bm(18, [9, "?"], W=BW), work=TF + EQ(18, "−", 9),
+        dict(stars=3, prompt="There are 18 cookies. 9 are eaten. Tiny writes 18 + 9 = 27. Circle True or False.", svg=bm(18, [9, "?"], W=BW), work=TF + fr("? = {B}"),
              a="False. A part is missing, so subtract: 18 − 9 = 9 cookies."),
     ],
     exit=[
-        dict(wide=True, prompt="Write the numbers in the bar model. There are 11 pencils. Ali brings 3 more. How many pencils are there now?", svg=bm(None, [None, None], widths=[11, 3], W=360),
+        dict(wide=True, prompt="Write the numbers in the bar model. There are 11 pencils. Ali brings 3 more. Find how many pencils there are now.", svg=bm(None, [None, None], widths=[11, 3], W=360),
              work=fr("? = {B}"), a="whole ?, parts 11 and 3 · 11 + 3 = 14 pencils"),
-        dict(wide=True, prompt="There are 16 cups. 7 cups break. How many cups are left?", svg=bm(16, [7, "?"], W=360), work=fr("? = {B}"), a="16 − 7 = 9 cups"),
+        dict(wide=True, prompt="There are 16 cups. 7 cups break. Find how many cups are left.", svg=bm(16, [7, "?"], W=360), work=fr("? = {B}"), a="16 − 7 = 9 cups"),
     ],
 )
 # one-step word problems: no grid work area (it shrank the bar models); multi-step items do not occur in this lesson
@@ -191,3 +191,102 @@ for p, g in zip(L["exit"], [
     _gd(intro="In this problem some cups break.", steps=["The whole is 16.", "One part is 7.", "Subtract: 16 − 7 = 9."], tools=[BAR(16, [7, "?"])],
         point="16 is the whole and 7 break, so the part left is 16 − 7.", reveals="16 − 7 = 9.", ell="Read the story aloud.", tier2="Allow a number line.", watch="Writing 23 (adds). Note it for tomorrow."),
 ]): p["guide"] = g
+
+
+# ---------- 26 Nov (Tim, HANDOFF 1, 2, 3): visual / concrete support card on every problem, warm-up guides ----------
+def _sup(p, concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    p["guide"] = p.get("guide", "") + _gd(support=d)
+
+
+def _NL(a, b, lab):
+    lo, hi = min(a, b), max(a, b)
+    return {"k": "numberline", "from": 0, "to": 20, "marks": [lo, hi], "jumps": [[a, b, lab]]}
+
+
+def _add(a, b, name):
+    """support for a whole-missing story: a + b."""
+    return (["Make a cube tower of %d (one color) and %d (another color)." % (a, b), "Put the towers end to end: that is the whole bar.",
+             "Count all the cubes: %d." % (a + b)],
+            ["Draw a bar: %d and %d below, ? on top." % (a, b), "Draw a number line: start at %d, jump %d to %d." % (max(a, b), min(a, b), a + b)],
+            "“Both parts are known. The whole is missing, so we add: %d + %d = %d %s.”" % (a, b, a + b, name),
+            [BAR("?", [a, b]), {"k": "tenframe", "count": a, "count2": b}, _NL(max(a, b), a + b, "+%d" % min(a, b))])
+
+
+def _sub(w, part, name):
+    """support for a part-missing story: w − part."""
+    return (["Make a cube tower of %d: the whole." % w, "Break off %d cubes: that part is gone." % part, "Count the cubes still there: %d." % (w - part)],
+            ["Draw the bar: %d on top, %d and ? below." % (w, part), "Draw a number line: start at %d, jump back %d to %d." % (w, part, w - part)],
+            "“%d is the whole. A part is missing, so we subtract: %d − %d = %d %s.”" % (w, w, part, w - part, name),
+            [BAR(w, [part, "?"]), {"k": "counters", "n": w}, _NL(w, w - part, "−%d" % part)])
+
+
+def _cmp(small, big_, ln, lb, name):
+    return (["Make a tower of %d (%s) and a tower of %d (%s)." % (small, ln, big_, lb), "Stand them side by side, bottoms lined up.",
+             "Count the extra cubes on the taller tower: %d." % (big_ - small)],
+            ["Draw 2 bars that start together: %d and %d." % (small, big_), "Shade the gap. Count on from %d to %d: %d." % (small, big_, big_ - small)],
+            "“The gap between the bars is the difference: %d − %d = %d %s.”" % (big_, small, big_ - small, name),
+            [CMPT(ln, small, lb, big_), _NL(small, big_, "+%d" % (big_ - small))])
+
+
+for _p, _s in zip(L["prereq"], [
+    (["Put 9 cubes in a row: 5 red, then the rest blue.", "Count the blue cubes: 4."], ["Draw the part-whole circles: 9 on top, 5 and ? below.", "Count on from 5 to 9 on fingers: 4."],
+     "“5 and what make 9? 5 and 4 make 9.”", [{"k": "partwhole", "whole": 9, "parts": [5, "?"]}, {"k": "counters", "n": 9}]),
+    (["Put 8 counters on a ten frame.", "Move 2 of the 5 to fill it: 10.", "3 left over: 13."], ["Draw a number line 0 to 20.", "Jump 2 from 8 to 10, then 3 to 13."],
+     "“Make 10 first. 10 and 3 is 13.”", [{"k": "tenframe", "count": 8, "count2": 5}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[8, 10, "+2"], [10, 13, "+3"]]}]),
+    (["Put 12 counters on 2 ten frames (10 and 2).", "Take away the 2, then 2 more from the full frame.", "Count: 8."], ["Draw a number line 0 to 20.", "Jump back 2 from 12 to 10, then 2 to 8."],
+     "“4 is 2 and 2. Back to 10, then 2 more.”", [{"k": "tenframe", "count": 10, "count2": 2}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[12, 10, "−2"], [10, 8, "−2"]]}]),
+]):
+    _sup(_p, *_s)
+for _p, _s in zip(L["ido"], [_add(8, 5, "pens"), _sub(15, 6, "dates"), _cmp(7, 12, "Mona", "Omar", "more stickers")]):
+    _sup(_p, *_s)
+_huda = (["Make a tower of 6 cubes: Huda's books.", "Add cubes 1 at a time, counting on 7, 8, 9, 10, 11.", "Count the cubes you added: 5."],
+         ["Draw the bar: 11 on top, 6 and ? below.", "Draw a number line: jump from 6 to 11. The jump is 5."],
+         "“11 is all the books now. 6 and what make 11? The missing part is 5.”", [BAR(11, [6, "?"]), {"k": "counters", "n": 11}, _NL(6, 11, "+5")])
+_sam = (["Make a tower of 10 cubes for Ben.", "Make the same tower for Sam, then add 4 more cubes.", "Count Sam's tower: 14."],
+        ["Draw Ben's bar: 10. Draw Sam's bar: 10 and 4 more.", "Count on 4 from 10: 11, 12, 13, 14."],
+        "“Sam has the same as Ben and 4 more, so we add: 10 + 4 = 14 cars.”", [CMPT("Ben", 10, "Sam", "?", diff=4), {"k": "tenframe", "count": 10, "count2": 4}, _NL(10, 14, "+4")])
+for _p, _s in zip(L["wedo"], [_add(9, 7, "children"), _sub(14, 5, "balloons"), _huda, _sam]):
+    _sup(_p, *_s)
+_fish = (["Put 13 counters in a tank (a box): all the fish now.", "Take out the 6 that went in last.", "Count the fish left: 7. They were there at first."],
+         ["Draw the bar: 13 on top, ? and 6 below.", "Draw a number line: jump back 6 from 13 to 7."],
+         "“13 is the whole. The start is a missing part: 13 − 6 = 7 fish.”", [BAR(13, ["?", 6]), {"k": "counters", "n": 13}, _NL(13, 7, "−6")])
+_tiny = (["Make a tower of 18 cubes: all the cookies.", "Take away 9: eaten.", "Count what is left: 9. Can 27 be left? No."],
+         ["Draw the bar: 18 on top, 9 and ? below.", "The ? is a part, so it is less than 18. Jump back 9 from 18 to 9."],
+         "“A part is always smaller than the whole. 27 is more than 18, so Tiny is wrong: 18 − 9 = 9.”", [BAR(18, [9, "?"]), {"k": "tenframe", "count": 10, "count2": 8}, _NL(18, 9, "−9")])
+_ys = [_add(7, 6, "apples"), _sub(12, 4, "birds"), _add(5, 9, "cubes"), _sub(17, 8, "girls"), _cmp(9, 16, "Lin", "Ana", "fewer stickers"), _add(7, 8, "cars"), _fish, _tiny]
+for _p, _s in zip(L["youdo"], _ys):
+    _sup(_p, *_s)
+for _p, _s in zip(L["exit"], [_add(11, 3, "pencils"), _sub(16, 7, "cups")]):
+    _sup(_p, *_s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 6 and 4.", steps=["Show 6 on a ten frame.", "Add 4 more counters.", "The frame is full: 10."],
+        point="6 and 4 is a bond to 10: the ten frame is full.", ell="Frame: “6 + 4 = 10.”", tier2="Use fingers: 6 up, then 4 more.",
+        watch="Writing 9 or 11. Response: “Is the frame full? Full is 10.”", tools=[{"k": "tenframe", "count": 6, "count2": 4}],
+        support=dict(concrete=["Put 6 red counters on a ten frame.", "Add 4 yellow counters.", "No gaps: 10."],
+                     visual=["Draw a ten frame.", "Draw 6 dots, then 4 more. Count: 10."],
+                     say="“6 and 4 fill the frame. 6 + 4 = 10.”", tools=[{"k": "tenframe", "count": 6, "count2": 4}, {"k": "partwhole", "whole": 10, "parts": [6, 4]}])),
+    _gd(intro="In this box we count the dots on the ten frames.", steps=["The full frame is 10.", "Count on the dots: 11, 12, 13, 14.", "Write 14."],
+        point="A full ten frame is 10, so we count on from 10 instead of from 1.", ell="Frame: “10 and 4 is 14.”", tier2="Touch each extra dot as you count on.",
+        watch="Counting every dot from 1 and losing count. Response: “The full frame is 10. Start at 10.”", tools=[{"k": "tenframe", "count": 10, "count2": 4}],
+        support=dict(concrete=["Fill a ten frame with 10 counters.", "Put 4 on a second frame.", "Say 10, then count on 11, 12, 13, 14."],
+                     visual=["Draw 1 ten rod and 4 dots.", "Write 1 ten and 4 ones: 14."],
+                     say="“1 ten and 4 ones is 14.”", tools=[{"k": "tenframe", "count": 10, "count2": 4}, {"k": "bundles", "tens": 1, "ones": 4}])),
+    _gd(intro="In this box we count the sides of a triangle.", steps=["Put a finger on 1 side.", "Count each straight side once.", "Write 3."],
+        point="A side is a straight edge; a triangle has 3.", ell="Frame: “A triangle has 3 sides.”", tier2="Trace a paper triangle.",
+        watch="Counting corners and sides together (6). Response: “Count only the straight lines.”",
+        tools=[{"k": "shapes2d", "shape": "triangle", "show": ["sides"]}],
+        support=dict(concrete=["Make a triangle with 3 lolly sticks.", "Count the sticks: 3."], visual=["Draw a triangle.", "Number each side 1, 2, 3."],
+                     say="“3 straight sides: a triangle.”", tools=[{"k": "shapes2d", "shape": "triangle", "show": ["sides"]}])),
+    _gd(intro="In this box we add 3 numbers: 2, 3 and 5.", steps=["Look for a 5: 2 + 3 = 5.", "5 + 5 = 10.", "Write 10."],
+        point="We can add in any order; 2 + 3 makes 5, and double 5 is 10.", ell="Frame: “2 + 3 + 5 = 10.”", tier2="Use 3 colors of cubes.",
+        watch="Adding only 2 numbers (5 or 8). Response: “Touch each number as you add it.”",
+        tools=[{"k": "tenframe", "count": 5, "count2": 5}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[0, 2, "+2"], [2, 5, "+3"], [5, 10, "+5"]]}],
+        support=dict(concrete=["Put 2 red, 3 blue and 5 yellow counters on a ten frame.", "2 and 3 fill the top row: 5.", "Full frame: 10."],
+                     visual=["Draw a number line 0 to 10.", "Jump 2, then 3, then 5."],
+                     say="“2 and 3 make 5. 5 and 5 make 10.”",
+                     tools=[{"k": "tenframe", "count": 5, "count2": 5}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[0, 2, "+2"], [2, 5, "+3"], [5, 10, "+5"]]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
