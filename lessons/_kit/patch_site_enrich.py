@@ -36,6 +36,10 @@ BASE_REV = '48b50235'           # drafts-w09 before the off-grade move (27 Nov)
 RETITLE = {
     ('K', 'Add by counting on within 20'): 'Add by counting on within 10',
     ('G1', 'Measure in centimetres'): 'Measure length with cubes',
+    ('G3', 'Add two 4-digit numbers - one exchange'): 'Add two 3-digit numbers - one exchange',
+    ('G3', 'Add two 4-digit numbers - more than one exchange'): 'Add two 3-digit numbers - more than one exchange',
+    ('G3', 'Subtract two 4-digit numbers - one exchange'): 'Subtract two 3-digit numbers - one exchange',
+    ('G3', 'Subtract two 4-digit numbers - more than one exchange'): 'Subtract two 3-digit numbers - more than one exchange',
 }
 GRADE_ID = {'PK4': 'PK', 'Kindergarten': 'K', 'Grade 1': 'G1', 'Grade 2': 'G2', 'Grade 3': 'G3', 'Grade 4': 'G4', 'Grade 5': 'G5'}
 

@@ -4616,56 +4616,60 @@
 ],
 [
 15,
+"Add two 3-digit numbers - one exchange",
+[
+"3.NBT.A.2",
+"4.NBT.B.4"
+]
+],
+[
+15,
+"Add two 3-digit numbers - more than one exchange",
+[
+"3.NBT.A.2",
+"4.NBT.B.4"
+]
+],
+[
+15,
 "Round to the nearest 100",
 [
 "3.NBT.A.1"
 ]
 ],
 [
-15,
+16,
+"Subtract two 3-digit numbers - one exchange",
+[
+"3.NBT.A.2",
+"4.NBT.B.4"
+]
+],
+[
+16,
+"Subtract two 3-digit numbers - more than one exchange",
+[
+"3.NBT.A.2",
+"4.NBT.B.4"
+]
+],
+[
+16,
 "Subtract two numbers (across a 100)",
 [
 "2.NBT.B.7"
 ]
 ],
 [
-15,
+16,
 "Add 2-digit and 3-digit numbers",
 [
 "2.NBT.B.7"
 ]
 ],
 [
-16,
-"Subtract a 2-digit number from a 3-digit number",
-[
-"2.NBT.B.7"
-]
-],
-[
-16,
-"Add two numbers (across a 10)",
-[
-"2.NBT.B.7"
-]
-],
-[
-16,
-"Subtract two numbers (across a 10)",
-[
-"2.NBT.B.7"
-]
-],
-[
-16,
-"Add 10s across a 100",
-[
-"2.NBT.B.7"
-]
-],
-[
 17,
-"Subtract 10s across a 100",
+"Subtract a 2-digit number from a 3-digit number",
 [
 "2.NBT.B.7"
 ]
@@ -4688,9 +4692,9 @@
 ],
 [
 17,
-"Polygons",
+"Add two numbers (across a 10)",
 [
-"3.G.A.1"
+"2.NBT.B.7"
 ]
 ],
 [
@@ -4703,16 +4707,16 @@
 ],
 [
 18,
-"Compare areas",
+"Subtract two numbers (across a 10)",
 [
-"3.MD.C.6"
+"2.NBT.B.7"
 ]
 ],
 [
 18,
-"Triangles",
+"Add 10s across a 100",
 [
-"3.G.A.1"
+"2.NBT.B.7"
 ]
 ],
 [
@@ -4725,10 +4729,9 @@
 ],
 [
 18,
-"Count squares",
+"Subtract 10s across a 100",
 [
-"3.MD.C.6",
-"2.G.A.2"
+"2.NBT.B.7"
 ]
 ],
 [
@@ -4998,24 +5001,24 @@
 ],
 [
 28,
-"Make shapes",
+"Compare areas",
 [
-"3.MD.C.5",
 "3.MD.C.6"
 ]
 ],
 [
 29,
-"What is area?",
+"Polygons",
 [
-"3.MD.C.5"
+"3.G.A.1"
 ]
 ],
 [
 29,
-"Perimeter on a grid",
+"Count squares",
 [
-"3.MD.D.8"
+"3.MD.C.6",
+"2.G.A.2"
 ]
 ],
 [
@@ -5035,16 +5038,17 @@
 ],
 [
 29,
-"Calculate the perimeter of rectilinear shapes",
+"Make shapes",
 [
-"3.MD.D.8"
+"3.MD.C.5",
+"3.MD.C.6"
 ]
 ],
 [
 30,
-"Find missing lengths in rectilinear shapes",
+"Triangles",
 [
-"3.MD.D.8"
+"3.G.A.1"
 ]
 ],
 [
@@ -5059,34 +5063,62 @@
 ],
 [
 30,
+"What is area?",
+[
+"3.MD.C.5"
+]
+],
+[
+31,
+"Perimeter on a grid",
+[
+"3.MD.D.8"
+]
+],
+[
+31,
+"Calculate the perimeter of rectilinear shapes",
+[
+"3.MD.D.8"
+]
+],
+[
+31,
+"Find missing lengths in rectilinear shapes",
+[
+"3.MD.D.8"
+]
+],
+[
+31,
 "Perimeter of a rectangle",
 [
 "3.MD.D.8"
 ]
 ],
 [
-31,
+32,
 "Perimeter of rectilinear shapes",
 [
 "3.MD.D.8"
 ]
 ],
 [
-31,
+32,
 "Perimeter of regular polygons",
 [
 "3.MD.D.8"
 ]
 ],
 [
-31,
+32,
 "Perimeter of polygons",
 [
 "3.MD.D.8"
 ]
 ],
 [
-31,
+32,
 "Years, months, weeks and days",
 [
 "3.MD.A.1"
@@ -5100,39 +5132,10 @@
 ]
 ],
 [
-32,
+33,
 "Convert from the 24 hour clock",
 [
 "3.MD.A.1"
-]
-],
-[
-32,
-"Convert to the 24 hour clock",
-[
-"3.MD.A.1"
-]
-],
-[
-32,
-"Comparison, sum and difference",
-[
-"3.MD.B.3"
-]
-],
-[
-32,
-"Interpret charts",
-[
-"3.MD.B.3"
-]
-],
-[
-33,
-"Number line to 1,000",
-[
-"2.MD.B.6",
-"2.NBT.A.1"
 ]
 ],
 [
@@ -5284,13 +5287,34 @@
 ],
 [
 37,
+"Convert to the 24 hour clock",
+[
+"3.MD.A.1"
+]
+],
+[
+37,
+"Interpret charts",
+[
+"3.MD.B.3"
+]
+],
+[
+38,
+"Comparison, sum and difference",
+[
+"3.MD.B.3"
+]
+],
+[
+38,
 "Polygons",
 [
 "3.G.A.1"
 ]
 ],
 [
-37,
+38,
 "Triangles",
 [
 "3.G.A.1"
@@ -5309,30 +5333,6 @@
 "6 times-table and division facts",
 [
 "3.OA.B.6",
-"3.OA.C.7"
-]
-],
-[
-38,
-"Understand improper fractions",
-[
-"3.NF.A.1",
-"3.NF.A.3.C"
-]
-],
-[
-38,
-"Represent numbers to 1,000",
-[
-"2.NBT.A.1",
-"2.NBT.A.3"
-]
-],
-[
-38,
-"Multiply and divide by 6",
-[
-"3.OA.B.5",
 "3.OA.C.7"
 ]
 ]
