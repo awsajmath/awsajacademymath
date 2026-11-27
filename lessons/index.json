@@ -3930,7 +3930,7 @@
    "path": "lessons/g3-translate-on-a-grid/",
    "sheet": "lessons/g3-translate-on-a-grid/sheet.pdf",
    "extra": "lessons/g3-translate-on-a-grid/extra.pdf",
-   "slides": 23,
+   "slides": 22,
    "wrm": "WRM Year 4 · Summer Block 6 · Step 4",
    "ccss": "4.G.A.1, 5.G.A.1"
   },
@@ -4181,7 +4181,7 @@
    "extra": "lessons/g4-area-of-compound-shapes/extra.pdf",
    "slides": 22,
    "wrm": "WRM Year 5 · Spring Block 4 · Step 5",
-   "ccss": ""
+   "ccss": "4.MD.A.3"
   },
   {
    "id": "G4_Area_of_rectangles",
@@ -4203,6 +4203,17 @@
    "extra": "lessons/g4-calculate-angles-around-a-point/extra.pdf",
    "slides": 17,
    "wrm": "WRM Year 5 · Summer Block 1 · Step 6",
+   "ccss": "4.MD.C.7"
+  },
+  {
+   "id": "G4_Calculate_angles_on_a_straight_line",
+   "grade": "G4",
+   "title": "Calculate angles on a straight line",
+   "path": "lessons/g4-calculate-angles-on-a-straight-line/",
+   "sheet": "lessons/g4-calculate-angles-on-a-straight-line/sheet.pdf",
+   "extra": "lessons/g4-calculate-angles-on-a-straight-line/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 5 · Summer Block 1 · Step 7",
    "ccss": "4.MD.C.7"
   },
   {
@@ -4312,6 +4323,17 @@
    "slides": 17,
    "wrm": "WRM Year 5 · Autumn Block 4 · Step 6",
    "ccss": "4.NF.A.2"
+  },
+  {
+   "id": "G4_Compare_volume",
+   "grade": "G4",
+   "title": "Compare volume",
+   "path": "lessons/g4-compare-volume/",
+   "sheet": "lessons/g4-compare-volume/sheet.pdf",
+   "extra": "lessons/g4-compare-volume/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 5 · Summer Block 6 · Step 2",
+   "ccss": "5.MD.C.4"
   },
   {
    "id": "G4_Complements_to_1",
@@ -4493,7 +4515,7 @@
    "path": "lessons/g4-divide-by-10-100-and-1000/",
    "sheet": "lessons/g4-divide-by-10-100-and-1000/sheet.pdf",
    "extra": "lessons/g4-divide-by-10-100-and-1000/extra.pdf",
-   "slides": 23,
+   "slides": 22,
    "wrm": "WRM Year 5 · Autumn Block 3 · Step 9",
    "ccss": "4.NBT.A.1"
   },
@@ -4517,6 +4539,17 @@
    "slides": 17,
    "wrm": "WRM Year 5 · Spring Block 5 · Step 1",
    "ccss": "5.G.A.2"
+  },
+  {
+   "id": "G4_Draw_lines_and_angles_accurately",
+   "grade": "G4",
+   "title": "Draw lines and angles accurately",
+   "path": "lessons/g4-draw-lines-and-angles-accurately/",
+   "sheet": "lessons/g4-draw-lines-and-angles-accurately/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "WRM Year 5 · Summer Block 1 · Step 5",
+   "ccss": "4.G.A.1, 4.MD.C.6"
   },
   {
    "id": "G4_Efficient_division",
@@ -4616,6 +4649,17 @@
    "slides": 17,
    "wrm": "WRM Year 5 · Summer Block 6 · Step 4",
    "ccss": "3.MD.A.2"
+  },
+  {
+   "id": "G4_Estimate_volume",
+   "grade": "G4",
+   "title": "Estimate volume",
+   "path": "lessons/g4-estimate-volume/",
+   "sheet": "lessons/g4-estimate-volume/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "WRM Year 5 · Summer Block 6 · Step 3",
+   "ccss": "5.MD.C.3, 5.MD.C.4 (readiness)"
   },
   {
    "id": "G4_Extend_growing_shape_patterns",
