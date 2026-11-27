@@ -85,3 +85,15 @@
 - [support] support cards on 20 problems + 4 warm4_guides; tools preloaded
 - [practice-level] no operations in warm-ups; none changed
 - note: the sheet re-flowed after the prompt change (Extra now 1 page). 4 pages + Extra 1, audit 0, 0 FAIL.
+
+## K_Related_facts
+- [repeat] You Do 1 "5 + 3 = 8. What is 15 + 3?" repeated Check C exactly -> "4 + 3 = 7. What is 14 + 3?" (choices 7, 11, 17; answer 17; note and tool updated)
+- [support] support cards on 14 problems + 4 warm4_guides; tools preloaded (part-whole / bar model / ten frames with each family's numbers)
+- [practice-level] no operations in the warm-ups; the lesson's own facts stay K (within 20); none changed
+- note: earlier build keeps 1 I Do, 5 You Do and 1 exit for the K cap. 4 pages + Extra 2, audit 0, 0 FAIL.
+
+## K_Tell_the_time_to_the_half_hour
+- [other] Warm-up box 3 "What time is it? ___ o’clock" practised time (today's strand; o'clock is Check A, what the lesson builds on) -> "Circle the bigger number: 9 or 4" (compare); Guide D rotate line and warm tier2 updated
+- [support] support cards on 22 problems + 4 warm4_guides; tools preloaded (clock at the half past time + 1 to 12 line with the halfway mark; wake-up problem: clock 7:00 to 7:30)
+- [practice-level] Warm-up 4 is 6 + 2 (PK level); none changed
+- note: the I Do clocks draw a little small beside their 2-line frames (renderer sizing); readable. 4 pages + Extra 2, audit 0, 0 FAIL (PASS).
