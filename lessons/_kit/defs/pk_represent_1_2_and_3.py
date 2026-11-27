@@ -157,6 +157,7 @@ attach(L, {
             tools=N(3), point="★★ Count out 3 from a bigger group. Stop at 3: we do not need them all.", ell="Frame: “I colored 3 cups.”", tier2="Put 3 counters on the cups first.",
             tell="“Count as you color. Stop at 3.”", watch="Coloring all 5. Response: “Stop at 3. Count them.”"),
         _gd(intro="Draw 2 spoons.", steps=["Draw 1 spoon.", "Draw 1 more.", "Count: 1, 2."],
+            tools=[{"k": "objects", "kind": "spoon", "n": 2}, {"k": "fingers", "n": 2}],
             point="★★★ Draw one spoon for each and count. Stop at 2.", ell="Frame: “I drew 2 spoons.”", tier2="Put 2 real spoons in the box first.",
             tell="“Stop at 2.”", watch="Drawing 3. Response: “Count them. Is it 2?”", reveals="Makes a set of 2. Skip if overloaded."),
     ],
@@ -172,3 +173,84 @@ attach(L, {
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.color("fish", "blue", ["yellow", "red"], 2), w.more("button", 2, 5, when="last month"), _E[0], _E[1]])
+
+# ---- qw7 b18 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides with tools
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+TF5 = lambda n: {"k": "tenframe", "count": n, "frames": 1}
+FG = lambda n: {"k": "fingers", "n": n}
+OB = lambda kind, n, col=None: {"k": "objects", "kind": kind, "n": n, **({"color": col} if col else {})}
+_add26(L, {
+    "prereq": [
+        _S(["Put 3 counters on a plate in a triangle.", "Look, then cover them.", "Show 3 fingers."], ["Point to the 3 dots: a triangle shape.", "Match 1 finger to each dot."],
+           "“3 dots make a triangle. 3 fingers show 3.”", [{"k": "dotcards", "n": 3, "flash": 1.5}, FG(3)]),
+        _S(["Put 2 real bananas or counters in a line.", "Move each one as you count: 1, 2."], ["Point to each banana.", "Tick each one as you count."],
+           "“One touch, one number. The last number is how many: 2.”", [{"k": "counters", "n": 2, "color": "red"}, FG(2)]),
+    ],
+    "ido": [
+        _S(["Put 3 teddies on the table.", "Touch each one: 1, 2, 3.", "Sweep your hand over all: 3 altogether."], ["Point to each bear in the picture.", "Draw a ring round all 3."],
+           "“The last number we say is how many: 3 bears.”", [OB("teddy", 3, "brown"), TF5(3)]),
+        _S(["Put 1 cup in front of each teddy.", "Touch and count the cups: 1, 2, 3."], ["Draw a line from each bear to a cup.", "Count the cups: 3."],
+           "“1 cup for each bear. 3 bears, 3 cups.”", [OB("cup", 3, "blue"), TF5(3)]),
+    ],
+    "wedo": [
+        _S(["Give 1 bowl to each teddy.", "Count the bowls. Start with any bowl.", "It is still 3."], ["Point to each bowl.", "Count again from the other end: 3."],
+           "“Start anywhere. Count each one once: 3 bowls.”", [{"k": "counters", "n": 3, "color": "yellow"}, TF5(3)]),
+        _S(["Put 1 spoon by each bowl.", "Count the spoons: 1, 2, 3."], ["Line up the spoons under the bowls.", "Count each row: 3 and 3."],
+           "“3 bowls, 3 spoons: the same number.”", [OB("spoon", 3), TF5(3)]),
+        _S(["Push 3 sticks into a play dough cake.", "Count: 1, 2, 3. Stop."], ["Draw 1 candle at a time.", "Count as you draw. Stop at 3."],
+           "“Baby Bear is 3, so 3 candles: 1 for each year.”", [{"k": "counters", "n": 3, "color": "red"}, FG(3)]),
+        _S(["Clap 2 times, slowly.", "Put 1 counter on the five frame for each clap.", "Count: 2."], ["Point to each clap card.", "Draw 1 counter for each clap."],
+           "“1 counter for each clap: 2 claps.”", [TF5(2), FG(2)]),
+    ],
+    "youdo": [
+        _S(["Put a counter on each apple.", "Count: 1, 2.", "Find the 2 card."], ["Point to each apple.", "Circle 2."], "“2 apples. The last number is 2.”",
+           [OB("apple", 2), {"k": "numcards", "from": 1, "to": 3}]),
+        _S(["Push 1 stick into play dough.", "Say: 1. Stop."], ["Draw 1 candle.", "Say 1. Stop."], "“1 is one on its own.”", [FG(1), TF5(1)]),
+        _S(["Put 5 cups in a row.", "Put a counter in 3 cups: 1, 2, 3. Stop."], ["Color 1 cup at a time.", "Count as you color. Stop at 3."],
+           "“We need 3, not all 5. Stop at 3.”", [OB("cup", 5, "blue"), TF5(3)]),
+        _S(["Put 2 real spoons in a box.", "Count: 1, 2."], ["Draw 1 spoon.", "Draw 1 more. Count: 2."], "“1 spoon and 1 more is 2 spoons.”", [OB("spoon", 2), FG(2)]),
+    ],
+    "exit": [
+        _S(["Put 1 counter in each box of a five frame.", "Count: 1, 2, 3. Stop."], ["Point to each counter.", "Count: 3. 2 boxes are empty."],
+           "“3 counters, 3 altogether.”", [TF5(3), FG(3)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we find the blue fish.", steps=["Look at the 3 fish.", "Find the blue one.", "Circle it."],
+          point="Blue is a color word. We match the word to the color.", ell="Point to something blue in the room: “blue”.", tier2="Hold a blue crayon next to each fish.",
+          watch="Circling the yellow fish. Response: “Is it blue? Find the blue one.”",
+          tools=[{"k": "objects", "items": [{"kind": "fish", "n": 1, "color": "yellow"}, {"kind": "fish", "n": 1, "color": "red"}, {"kind": "fish", "n": 1, "color": "blue"}]}],
+          support=_S(["Put a yellow, a red and a blue cube on the table.", "Pick up the blue one."], ["Point to each fish and say its color.", "Find blue."],
+                     "“This fish is blue.”", [{"k": "objects", "items": [{"kind": "fish", "n": 1, "color": "yellow"}, {"kind": "fish", "n": 1, "color": "red"}, {"kind": "fish", "n": 1, "color": "blue"}]}])),
+    _gd26(intro="In this box we find the set with more.", steps=["Look at the 2 sets of buttons.", "Find the set with more.", "Circle it."],
+          point="More means a bigger amount. 5 buttons is more than 2.", ell="Frame: “This set has more.”", tier2="Match the buttons 1 to 1 with counters.",
+          watch="Circling 2. Response: “Line them up. Which set has some left over?”", tools=[{"k": "compare", "a": 2, "b": 5}],
+          support=_S(["Put 2 counters in one row and 5 in a row under it.", "Match them 1 to 1."], ["Draw lines from each button to one in the other set.", "The set with buttons left over has more."],
+                     "“5 has some left over, so 5 is more.”", [{"k": "compare", "a": 2, "b": 5}, {"k": "counters", "n": 5, "color": "red"}])),
+    _gd26(intro="In this box we find the lighter one.", steps=["Look at the balance.", "Find the side that is up.", "Circle the ball."],
+          point="The heavier thing pushes its side down, so the lighter one goes up.", ell="Frame: “The ball is lighter.”", tier2="Hold a ball and a brick, one in each hand.",
+          watch="Circling the brick. Response: “Which side is up? Up is lighter.”", tools=[{"k": "scale", "mode": "balance", "left": ["ball"], "right": ["cube", "cube", "cube"]}],
+          support=_S(["Put a ball on one pan and 3 cubes on the other.", "Watch the ball side go up."], ["Point to the high side: lighter.", "Circle what is on it."],
+                     "“Up is lighter.”", [{"k": "scale", "mode": "balance", "left": ["ball"], "right": ["cube", "cube", "cube"]}])),
+    _gd26(intro="In this box we find what comes next.", steps=["Say: star, flower, star, flower, star.", "Say what comes next.", "Circle the flower."],
+          point="Star, flower repeats. After star comes flower.", ell="Frame: “Flower comes next.”", tier2="Lay star and flower cards in a row.",
+          watch="Circling the star. Response: “Say it with me: star, flower, star, ...?”", tools=[{"k": "patternmaker", "pattern": "AB", "items": "shapes", "repeats": 2, "blanks": 2}],
+          support=_S(["Lay star, flower, star, flower, star cards.", "Say each one. Put the next card."], ["Point to each picture and say it.", "Clap on star, tap on flower."],
+                     "“Star, flower repeats. Next is flower.”", [{"k": "patternmaker", "pattern": "AB", "items": "shapes", "repeats": 2, "blanks": 2}])),
+]

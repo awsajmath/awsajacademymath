@@ -203,3 +203,87 @@ attach(L,
             watch="Naming odd or even without pairing. Note it; do not correct during the exit ticket."),
     ],
 )
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+_P = lambda n, col="red": {"k": "counters", "n": n, "color": col, "rows": 2}   # counters in 2 rows: pairs side by side
+_TF = lambda n: {"k": "tenframe", "count": n}
+_add26(L, {
+    "prereq": [
+        _S(["Put a counter on each child.", "Move the counters and count: 1 to 6."], ["Touch each child in the picture.", "Say the last number: 6."],
+           "“There are 6 children.”", [{"k": "counters", "n": 6, "color": "red"}]),
+        _S(["Put out a red, a blue and a red sock.", "Hold each sock next to another one.", "Put the 2 that look the same together."], ["Point to each sock and say its color.", "Circle the 2 red socks."],
+           "“These 2 socks match. They are both red.”", [{"k": "objects", "items": [{"kind": "sock", "n": 2, "color": "red"}, {"kind": "sock", "n": 1, "color": "blue"}]}]),
+    ],
+    "ido": [
+        _S(["6 children stand up.", "Hold hands with a partner: 3 pairs.", "Is anyone left over? No."], ["Look at the ten frame: 2 in each column.", "Count the pairs: 3."],
+           "“Everyone has a partner. 6 is even.”", [_P(6), _TF(6)]),
+        _S(["7 children stand up.", "Make pairs: 3 pairs.", "1 child has no partner."], ["Look at the ten frame: 3 full columns.", "Point to the one on its own."],
+           "“One is left over. 7 is odd.”", [_P(7), _TF(7)]),
+    ],
+    "wedo": [
+        _S(["8 children make pairs.", "Count the pairs: 4.", "Is anyone left over? No."], ["Look at the ten frame: 2 in each column.", "Count the pairs: 4."],
+           "“Everyone has a partner. 8 is even.”", [_P(8), _TF(8)]),
+        _S(["Put out 5 real socks.", "Make pairs: 2 pairs.", "1 sock is left over."], ["Draw a loop around each pair.", "Point to the sock with no partner."],
+           "“One is left over. 5 is odd.”", [_P(5), {"k": "objects", "items": [{"kind": "sock", "n": 5, "color": "purple"}]}]),
+        _S(["Put out 6 real shoes.", "Make pairs: 3 pairs.", "Is one left over? No."], ["Draw a loop around each pair.", "Count the loops: 3."],
+           "“Everyone has a partner. 6 is even.”", [_P(6, "yellow")]),
+    ],
+    "youdo": [
+        _S(["Put out 2 red, 2 blue and 2 green socks.", "Put each sock with the one that matches."], ["Find 2 socks of one color.", "Draw a loop around them. Do the next color."],
+           "“2 red socks make a pair.”", [{"k": "objects", "items": [{"kind": "sock", "n": 2, "color": "red"}, {"kind": "sock", "n": 2, "color": "blue"}, {"kind": "sock", "n": 2, "color": "green"}]}]),
+        _S(["Put out 2 red, 2 blue and 1 green sock.", "Make pairs. Which sock is on its own?"], ["Loop the red pair and the blue pair.", "Circle the sock that is left."],
+           "“The green sock has no partner.”", [{"k": "objects", "items": [{"kind": "sock", "n": 2, "color": "red"}, {"kind": "sock", "n": 2, "color": "blue"}, {"kind": "sock", "n": 1, "color": "green"}]}]),
+        _S(["Put 7 cubes in pairs: 2, 2, 2.", "1 cube is left over."], ["Loop each pair in the ten frame.", "Is one left? Circle odd."],
+           "“3 pairs and 1 left over. 7 is odd.”", [_P(7), _TF(7)]),
+        _S(["Put out 8 apples or counters.", "Join them in pairs: 4 pairs.", "Is one left over? No."], ["Draw a line to join each pair.", "Count the pairs: 4. Circle even."],
+           "“Everyone has a partner. 8 is even.”", [_P(8), {"k": "objects", "items": [{"kind": "apple", "n": 8, "color": "red"}]}]),
+    ],
+    "exit": [
+        _S(["Put 6 cubes in pairs: 3 pairs.", "Add 1 more cube. Is one left over now?"], ["Loop the pairs: 6 is even.", "Add 1: one is left over. 7 is odd."],
+           "“6 is even. 1 more makes 7. 7 is odd.”", [_P(6), _TF(6)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the fingers.", steps=["Touch each finger.", "Count: 1 to 6.", "Say: “6.”"],
+          point="5 on one hand and 1 more is 6. The last number we say is how many.", ell="Frame: “There are 6 fingers.”", tier2="Show the same fingers on your hands.",
+          watch="Counting a finger twice. Response: “One touch, one number.”",
+          tools=[{"k": "fingers", "n": 6}],
+          support=_S(["Hold up your hands like the picture.", "Touch each finger and count: 1 to 6."], ["Point to each finger in the picture.", "Say: 5 and 1 more, 6."],
+                     "“5 and 1 more. 6 fingers.”", [{"k": "fingers", "n": 6}])),
+    _gd26(intro="In this box we count the counters.", steps=["Touch each counter.", "Count: 1 to 7.", "Circle 7."],
+          point="The last number we say tells how many counters.", ell="Frame: “There are 7 counters.”", tier2="Count real counters in a ten frame.",
+          watch="Circling 8. Response: “Touch each one once. What did you say last?”",
+          tools=[_TF(7), {"k": "numcards", "from": 6, "to": 8}],
+          support=_S(["Put 7 counters in a ten frame.", "Count them: 1 to 7."], ["Point to each counter and count.", "Circle the number you said last."],
+                     "“5 and 2 more. 7 counters.”", [_TF(7)])),
+    _gd26(intro="In this box we find the one that holds less.", steps=["Look at the mug and the bucket.", "Which one is smaller inside?", "Circle the mug."],
+          point="Holds less means less water fits inside. A small mug holds less than a big bucket.", ell="Frame: “The mug holds less.”", tier2="Pour water from a mug into a bucket.",
+          watch="Circling the bucket. Response: “Which one can we fill with less water?”",
+          tools=[{"k": "jug", "scale": False, "jugs": [1, 1]}],
+          support=_S(["Fill a mug with water.", "Pour it into a bucket. Is the bucket full? No.", "The mug holds less."], ["Point to the mug and the bucket.", "Circle the smaller one."],
+                     "“The mug holds less than the bucket.”", [{"k": "jug", "scale": False, "jugs": [1, 1]}])),
+    _gd26(intro="In this box we find the big teddy.", steps=["Look at the 2 teddies.", "Which one takes up more space?", "Circle the big teddy."],
+          point="Big means it takes up more space.", ell="Frame: “This teddy is big.”", tier2="Stand a big and a small teddy side by side.",
+          watch="Circling the small teddy. Response: “Which one is bigger? Put your hands around it.”",
+          tools=[{"k": "objects", "items": [{"kind": "teddy", "n": 1, "size": "small"}, {"kind": "teddy", "n": 1}]}],
+          support=_S(["Stand a big and a small teddy side by side.", "Which one is taller and wider?"], ["Point to each teddy.", "Circle the bigger one."],
+                     "“This teddy is big. That teddy is small.”", [{"k": "objects", "items": [{"kind": "teddy", "n": 1, "size": "small"}, {"kind": "teddy", "n": 1}]}])),
+]

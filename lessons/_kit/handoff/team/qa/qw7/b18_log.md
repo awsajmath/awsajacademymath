@@ -27,3 +27,24 @@
 - answers rechecked (ball rolls; circle; cube, cuboid, sphere, cylinder, cone, pyramid; You Do cylinder, cube, sphere + cylinder, can-cylinder / ball-sphere / box-cuboid; exit sphere rolls): no errors; problem tools already pre-loaded; steps already lists
 - practice level checked: warm-up next number after 9, empty, AB pattern, double 3 + 3 (PK): no change
 - audit 0 missing, check_layout 0 FAIL (4 WARN)
+
+## PK_Replicate_and_build_scenes_and_constructions
+- [tools] all 13 problems: tools were generic ({"k": "position"} with no setup, bare {"k": "cube"} and {"k": "objects"}) -> position with the problem's object (ball / car / teddy), picture-counter cubes in each tower's colors (red, blue, yellow; green, red, blue), toy set for the scenes, pattern blocks 2 squares + triangle for the block house
+- [other] I Do 1 How to do it: one step held "1. Put the cat behind the tree. 2. Put the car in front of the house." (numbers inside a step) -> 2 separate steps
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (gridmap picture "scene map" with the scene's things in place, position, cube towers in the problem's colors, pattern blocks; warm: dotcards 5, unitmeasure towers 2 and 5, equalgroups 2 plates of 2, patternmaker AB objects)
+- answers rechecked (cat behind = second picture; towers 1 and 3; scene places; car moved; ball under the bench; red, blue, yellow; house; You Do right copy, green / red / blue, ball under the table, the cat; exit cat behind the tree): no errors
+- practice level checked: warm-up count 5, taller, share 4 equally, AB pattern (PK): no change
+- audit 0 missing, check_layout 0 FAIL (7 WARN)
+
+## PK_Represent_0_to_5
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (five frame = tenframe frames 1 with the problem's count, fingers, number cards 0 to 5, picture counters with the problem's objects; warm: numbertrack 1 to 5 with 5 hidden, shapes2d rectangle / square / triangle, balance, dotcards 5 flash)
+- answers rechecked (3 ducks; 0; 4 three ways; 0 empty; 2 cubes; 3 shells; 5, 2, 0; You Do 3 counters, 2-2 and 5-5, empty frame, 4 things; exit 3): no errors; problem tools already pre-loaded; steps already lists
+- practice level checked: warm-up next after 4, square, heavier, see 5 (PK): no change
+- audit 0 missing, check_layout 0 FAIL
+
+## PK_Represent_1_2_and_3
+- [tools] You Do 4 (draw 2 spoons) had no tools -> picture counters spoon n=2 + fingers 2
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (picture counters with each problem's objects and count, five frame with the count, fingers, number cards 1 to 3; warm: picture counters yellow / red / blue fish, compare 2 and 5, balance, patternmaker AB shapes)
+- answers rechecked (3 dots, 2 bananas; 3 bears, 3 cups; 3 bowls, 3 spoons, 3 candles, 2 claps; You Do 2 apples, 1 candle, 3 of 5 cups, 2 spoons; exit 3): no errors; steps already lists
+- practice level checked: warm-up color, more (2 vs 5), lighter, AB pattern (PK): no change
+- audit 0 missing, check_layout 0 FAIL (4 WARN)

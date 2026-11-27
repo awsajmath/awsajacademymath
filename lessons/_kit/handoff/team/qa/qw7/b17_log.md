@@ -34,3 +34,21 @@
 - answers rechecked (5 fingers, rectangle middle, 5 cubes, star; 5 strawberries, empty plate; zero fish, zero apples; 3 2 1 0, empty plate, sort; You Do right bowl, left tree, 0 middle, five frame + fist; exit empty plate): no errors; steps already lists
 - practice level checked: warm-up count 5, rectangle, AB pattern (PK): no change
 - audit 0 missing, check_layout 0 FAIL
+
+## PK_Make_arrangements_of_10
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (problem tools were already pre-loaded: tenframe 10, partwhole 10 with each problem's parts 5+5 / 7+3 / 6+4 / 9+1, counters 10; cards add tenframe 9 vs 10, counters 8 in rows of 4 for the not-10 group; warm: dot card 6, shapes2d circle / square / triangle, unitmeasure towers 2 and 5, tenframe 7 -> 8 + numbertrack 0 to 10 from 7)
+- answers rechecked (6, triangle right, blue tower (5), 8; 10 stars, full frame; 5 and 5, still 10; 7+3, 6+4, 9+1, 10 and 10; You Do 10, 10, 2 groups (not the 8), draw 10; exit 6 and 4 = 10): no errors; steps already lists
+- practice level checked: warm-up count 6, triangle, taller, 7 and 1 more (PK): no change
+- audit 0 missing, check_layout 0 FAIL
+
+## PK_Make_pairs_odd_and_even
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (problem tools already pre-loaded with each count; cards add counters in rows of 2 (pairs side by side) with each problem's number, picture-counter socks by color for the sock problems (2 red + 1 blue; 2 red, 2 blue, 2 green; 2 red, 2 blue, 1 green), 8 apples; warm: fingers 6, tenframe 7 + numcards 6 to 8, 2 plain containers big / small, small / big teddy)
+- answers rechecked (6, 7, mug, right teddy; 6 children, red socks 1st and last; 6 even, 7 odd, 8 even, 5 odd, 6 even; You Do 3 loops, green sock, 7 odd, 8 even; exit 6 even / 7 odd): no errors; steps already lists
+- practice level checked: warm-up count 6 and 7, holds less, big (PK): no change
+- audit 0 missing, check_layout 0 FAIL
+
+## PK_Manipulate_shapes
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (problem tools already pre-loaded: shapes2d with each problem's shapes and turns; cards add pattern blocks square + triangle for the house, tangram parallelogram for the flip, tangram square outline; warm: dot card 5 + fingers 5, counters 6 in rows of 3, tenframe 10 + 2 (2 frames), patternmaker AB)
+- answers rechecked (5, 4 cookies left, 12, blue circle; triangle right, 2 triangles; house slide / turn, boat flip; triangle turned into the square, triangle fits, triangle slot, own picture; You Do triangle, square slot, square + triangle, blue-green piece flipped; exit triangle): no errors; steps already lists
+- practice level checked: warm-up count 5, 6 take away 2, count 12 (full frame + 2; numbers beyond 10 is an earlier PK4 step, Build numbers beyond 10), AB pattern: no change
+- audit 0 missing, check_layout 0 FAIL

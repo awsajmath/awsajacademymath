@@ -110,11 +110,11 @@ L["warm_guide"] = _gd(intro="We start with sets and matching from last week.", p
                       ell="Say “belong” and “match”, children repeat.", tier2="Hold up each real item: “Do we eat it?”",
                       watch="Circling the apple. Response: “Do we eat an apple? Do we eat a ball?”")
 for p, g in zip(L["prereq"], [
-    _gd(intro="Look at the leaf and the stone. Same or different?", steps=["Look at both.", "Say: “They are different.”"],
+    _gd(intro="Look at the leaf and the stone. Same or different?", tools=[{"k": "objects", "label": "Picture counters: a leaf and a stone", "items": [{"kind": "leaf", "n": 1, "color": "green"}, {"kind": "cube", "n": 1, "color": "brown"}]}], steps=["Look at both.", "Say: “They are different.”"],
         point="Look at shape and color. Things are the same when they match in that way.", say="“What is the same? What is different?”", ell="Gesture: hands together same, apart different.",
         tier2="Give a real leaf and stone to hold.", watch="Saying “same” because both are from outside. Response: “Same shape? Same color?”",
         stuck="Gate: compare two objects and name one thing that is the same."),
-    _gd(intro="Look at the leaves. What color?", steps=["Point to the first leaf: “green”.", "Point to the second leaf: “red”."],
+    _gd(intro="Look at the leaves. What color?", tools=[{"k": "objects", "items": [{"kind": "leaf", "n": 1, "color": "green"}, {"kind": "leaf", "n": 1, "color": "red"}]}], steps=["Point to the first leaf: “green”.", "Point to the second leaf: “red”."],
         point="Name a color, so we can sort by it. The color word is the rule.", say="“What color is it?”", ell="Frame: “It is ___.”", tier2="Hold a color card next to each leaf.",
         watch="Naming the object, not the color. Response: “Yes, a leaf. What color?”"),
 ]): p["guide"] = g
@@ -125,44 +125,44 @@ L["learn_guide"] = _gd(intro="In this lesson we will sort objects into groups.",
                        watch="Putting one object in both hoops. Response: “It goes in one hoop. Is it a leaf?”")
 for p, g in zip(L["ido"], [
     _gd(intro="Look at all these things. How can we sort them?", steps=["Pick up one thing.", "Ask: “Is it a leaf?”", "Yes: leaf hoop. No: other hoop."],
-        tools=[{"k": "objects"}], point="Sort by one rule: leaf or not a leaf. Every object fits in one hoop.", say="“Is it a leaf? Yes or no?”", student="“It is a leaf.” “It is not a leaf.”",
+        tools=[{"k": "objects", "label": "Picture counters: 3 leaves, 5 not leaves", "items": [{"kind": "leaf", "n": 3, "color": "green"}, {"kind": "cube", "n": 5, "color": "brown"}]}], point="Sort by one rule: leaf or not a leaf. Every object fits in one hoop.", say="“Is it a leaf? Yes or no?”", student="“It is a leaf.” “It is not a leaf.”",
         ell="Name each object as you pick it up.", tier2="Use real objects and two hoops.", watch="Leaving some objects out. Response: “Every one goes in a hoop.”"),
     _gd(intro="Look at our 2 hoops.", steps=["Point to the leaf hoop: “These are leaves.”", "Point to the other hoop: “These are not leaves.”"],
-        tools=[{"k": "objects"}], point="The rule tells why each thing is in its hoop: leaves, and not leaves.", say="“How have I sorted them?”", student="“These are leaves. These are not leaves.”",
+        tools=[{"k": "objects", "label": "Picture counters: 3 leaves, 5 not leaves", "items": [{"kind": "leaf", "n": 3, "color": "green"}, {"kind": "cube", "n": 5, "color": "brown"}]}], point="The rule tells why each thing is in its hoop: leaves, and not leaves.", say="“How have I sorted them?”", student="“These are leaves. These are not leaves.”",
         ell="Frame: “These are ___. These are not ___.”", tier2="Put a leaf card above the leaf hoop.", watch="Calling the second hoop “stones”. Response: “Stones and acorns and sticks: not leaves.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="Now we sort: brown and not brown.", steps=["Pick one thing.", "Ask: “Is it brown?”", "Put it in a hoop."],
-        tools=[{"k": "objects"}], point="Today the rule is brown. Only the color matters, not what the thing is.", say="“Is it brown? How do you know?”", student="“These are brown. These are not brown.”",
+        tools=[{"k": "objects", "label": "Picture counters: brown and not brown", "items": [{"kind": "leaf", "n": 1, "color": "brown"}, {"kind": "cube", "n": 2, "color": "brown"}, {"kind": "leaf", "n": 1, "color": "green"}, {"kind": "leaf", "n": 1, "color": "red"}, {"kind": "ball", "n": 1, "color": "blue"}]}], point="Today the rule is brown. Only the color matters, not what the thing is.", say="“Is it brown? How do you know?”", student="“These are brown. These are not brown.”",
         ell="Hold a brown card. “Brown? Yes or no?”", tier2="Only 4 objects at first.", watch="Putting the green leaf with the leaves. Response: “Today we sort by brown.”"),
     _gd(intro="Look at the buttons. Sort: red and not red.", steps=["Pick one button.", "Ask: “Is it red?”", "Put it in a group."],
-        tools=[{"k": "counters", "n": 6}], point="One rule makes 2 groups: red and not red.", say="“How can you sort the buttons?”", student="“These are red. These are not red.”",
+        tools=[{"k": "objects", "label": "Picture counters: 3 red, 3 not red", "items": [{"kind": "cube", "n": 3, "color": "red"}, {"kind": "cube", "n": 1, "color": "blue"}, {"kind": "cube", "n": 1, "color": "yellow"}, {"kind": "cube", "n": 1, "color": "green"}]}], point="One rule makes 2 groups: red and not red.", say="“How can you sort the buttons?”", student="“These are red. These are not red.”",
         ell="Echo: “red”, “not red”.", tier2="Give a red card to match against.", watch="Making a group for each color. Response: “Just 2 groups: red and not red.”"),
     _gd(intro="It is tidy-up time. Animals in one box, cars in the other.", steps=["Pick one toy.", "Ask: “Is it an animal?”", "Put it in the right box."],
-        tools=[{"k": "objects"}], point="Sort by type: is it an animal? The color does not matter for this rule.", say="“Where does this go? Why?”", student="“These are animals. These are not animals.”",
+        tools=[{"k": "objects", "label": "Picture counters: 3 animals, 3 cars", "items": [{"kind": "fish", "n": 3}, {"kind": "car", "n": 3}]}], point="Sort by type: is it an animal? The color does not matter for this rule.", say="“Where does this go? Why?”", student="“These are animals. These are not animals.”",
         ell="Name each toy first.", tier2="Picture labels on the 2 boxes.", watch="Putting a red car with a red cat. Response: “Is it an animal?”"),
     _gd(intro="Can we sort these a new way?", steps=["Look at the things.", "Choose a rule: stones and not stones.", "Sort them."],
-        tools=[{"k": "objects"}], point="The same things can be sorted another way. A new rule makes new groups.", say="“How could you sort them a different way?”", student="“These are stones. These are not stones.”",
+        tools=[{"k": "objects", "label": "Picture counters: sort another way", "items": [{"kind": "leaf", "n": 1, "color": "green"}, {"kind": "leaf", "n": 1, "color": "brown"}, {"kind": "cube", "n": 4, "color": "brown"}]}], point="The same things can be sorted another way. A new rule makes new groups.", say="“How could you sort them a different way?”", student="“These are stones. These are not stones.”",
         ell="Frame: “I have sorted by ___.”", tier2="Offer 2 rules to choose from.", watch="Using the old rule again. Response: “That was leaves. What else?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find all the acorns.", steps=["Look at each thing.", "Ask: “Is it an acorn?”", "Circle every acorn."],
-        tools=[{"k": "objects"}], point="★ The rule is acorns. Each thing is an acorn or not an acorn, so we check every one.", ell="Frame: “These are acorns. These are not acorns.”", tier2="Give real acorns to compare.",
+        tools=[{"k": "objects", "label": "Picture counters: 3 acorns, 3 not acorns", "items": [{"kind": "cube", "n": 3, "color": "brown"}, {"kind": "leaf", "n": 1, "color": "brown"}, {"kind": "ball", "n": 1, "color": "brown"}, {"kind": "spoon", "n": 1}]}], point="★ The rule is acorns. Each thing is an acorn or not an acorn, so we check every one.", ell="Frame: “These are acorns. These are not acorns.”", tier2="Give real acorns to compare.",
         tell="“Find every acorn.”", watch="Circling the stone (also round and brown). Response: “Is it an acorn? Look at its hat.”"),
     _gd(intro="In this problem we find all the star buttons.", steps=["Look at each button.", "Ask: “Is it a star?”", "Circle every star button."],
-        tools=[{"k": "counters", "n": 5}], point="★ The buttons are all blue, so color cannot sort them. The rule is shape: stars and not stars.", ell="Frame: “These are stars. These are not stars.”", tier2="Trace each button shape with a finger.",
+        tools=[{"k": "objects", "label": "Picture counters: 3 stars, 2 not stars", "items": [{"kind": "star", "n": 3, "color": "blue"}, {"kind": "ball", "n": 1, "color": "blue"}, {"kind": "flower", "n": 1, "color": "blue"}]}], point="★ The buttons are all blue, so color cannot sort them. The rule is shape: stars and not stars.", ell="Frame: “These are stars. These are not stars.”", tier2="Trace each button shape with a finger.",
         tell="“Only the star buttons.”", watch="Circling every button. Response: “Is this one a star?”"),
     _gd(intro="Put each one in its hoop.", steps=["Touch one thing.", "Is it a leaf or a stone?", "Draw a line to that hoop.", "Do the next one."],
-        tools=[{"k": "objects"}], point="★★ The picture on each hoop shows its rule. Leaf or stone?", ell="Frame: “It is a stone. It goes here.”", tier2="Do the first line together.",
+        tools=[{"k": "objects", "label": "Picture counters: leaves and stones", "items": [{"kind": "leaf", "n": 1, "color": "green"}, {"kind": "cube", "n": 2, "color": "brown"}]}], point="★★ The picture on each hoop shows its rule. Leaf or stone?", ell="Frame: “It is a stone. It goes here.”", tier2="Do the first line together.",
         tell="“Look at the picture on each hoop.”", watch="Lines to the nearest hoop. Response: “Leaf or stone? Look at the hoop picture.”"),
     _gd(intro="This hoop has fruit. Draw 1 more that belongs.", steps=["Look at the hoop.", "Say: “These are fruit.”", "Draw 1 more fruit."],
-        tools=[{"k": "objects"}], point="★★★ The group is fruit: things we eat that grow on plants. Draw one more of the same type.", ell="Frame: “These are fruit.”", tier2="Show real fruit to choose from.",
+        tools=[{"k": "objects", "label": "Picture counters: fruit", "items": [{"kind": "apple", "n": 1, "color": "red"}, {"kind": "apple", "n": 1, "color": "green"}, {"kind": "apple", "n": 1, "color": "yellow"}]}], point="★★★ The group is fruit: things we eat that grow on plants. Draw one more of the same type.", ell="Frame: “These are fruit.”", tier2="Show real fruit to choose from.",
         tell="“Draw something that is the same type.”", watch="Drawing a ball. Response: “Is it fruit? Do we eat it?”",
         reveals="Knows the sorting rule. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="Sort these toys into 2 groups.", steps=["Choose a rule: cars and not cars.", "Sort each toy.", "Say: “These are cars. These are not cars.”"],
-        tools=[{"k": "objects"}], point="Sort by one rule and say it.", reveals="Sorts by one rule and says it. Note who needs the rule given.",
+        tools=[{"k": "objects", "label": "Picture counters: 3 cars, 3 not cars", "items": [{"kind": "car", "n": 3}, {"kind": "fish", "n": 1, "color": "yellow"}, {"kind": "ball", "n": 1}, {"kind": "teddy", "n": 1}]}], point="Sort by one rule and say it.", reveals="Sorts by one rule and says it. Note who needs the rule given.",
         ell="Frame: “These are ___. These are not ___.”", tier2="Give the rule: “Find the cars.”",
         watch="Mixing rules (a car and the yellow duck). Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
@@ -171,3 +171,81 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.color("crayon", "green", ["red", "blue"], 2), w.fingers(2), _E[0], _E[1]])
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd(support=sup)
+
+
+_T = lambda sec, i=0: [t for t in __import__("json").loads(__import__("html").unescape(__import__("re").search(r'data-tools="([^"]*)"', L[sec][i]["guide"]).group(1)))]
+_add26(L, {
+    "prereq": [
+        _S(["Hold a real leaf in one hand, a stone in the other.", "Feel them: flat or hard? Look: green or gray?"], ["Point to the leaf, then the stone.", "Say one thing that is not the same."],
+           "“Not the same shape, not the same color: they are different.”", _T("prereq", 0)),
+        _S(["Hold a green and a red color card.", "Put each leaf on the card it matches."], ["Point to each leaf.", "Say its color."],
+           "“The color is green. The color is red.”", _T("prereq", 1)),
+    ],
+    "ido": [
+        _S(["Put 2 real hoops on the floor.", "Pick up each thing: “Is it a leaf?”", "Yes: leaf hoop. No: the other hoop."], ["Draw 2 rings.", "Put a dot in the leaf ring for each leaf, a dot in the other ring for the rest."],
+           "“One rule: leaf or not a leaf. Every thing goes in one hoop.”", _T("ido", 0)),
+        _S(["Point to each leaf in the leaf hoop: all leaves.", "Point to each thing in the other hoop: not leaves."], ["Put a leaf card above one hoop and a crossed-out leaf card above the other."],
+           "“These are leaves. These are not leaves.”", _T("ido", 1)),
+    ],
+    "wedo": [
+        _S(["Hold a brown card.", "Hold each thing next to it: brown or not brown?", "Put it in a hoop."], ["Point to each picture.", "Say: brown, or not brown."],
+           "“Today only the color matters: brown, or not brown.”", _T("wedo", 0)),
+        _S(["Put a red card down.", "Pick each button: is it red like the card?", "Make 2 groups: red, not red."], ["Point to each button.", "Circle the red ones."],
+           "“Just 2 groups: red and not red.”", _T("wedo", 1)),
+        _S(["Put toy animals and cars in a muddle.", "Pick one: “Is it an animal?”", "Put it in the animal box or the car box."], ["Point to each toy.", "Say: animal, or car."],
+           "“Sort by what it is, not by color.”", _T("wedo", 2)),
+        _S(["Put the same things back in a pile.", "Choose a new rule: stones and not stones.", "Sort again."], ["Point to each stone.", "Say: stone, or not a stone."],
+           "“Same things, new rule, new groups.”", _T("wedo", 3)),
+    ],
+    "youdo": [
+        _S(["Hold a real acorn: it has a hat.", "Check each thing: does it have a hat?"], ["Point to each picture.", "Circle every one with a hat: 3 acorns."],
+           "“The rule is acorns. Check every one.”", _T("youdo", 0)),
+        _S(["Sort real buttons: stars in one pile, the rest in the other.", "Trace each shape with a finger."], ["Point to each button.", "Circle the ones with 5 points."],
+           "“They are all blue, so we sort by shape: star or not star.”", _T("youdo", 1)),
+        _S(["Put a leaf card and a stone card by 2 hoops.", "Put each real leaf or stone in its hoop."], ["Point to a picture, then the hoop picture that matches.", "Draw the line."],
+           "“The picture on the hoop tells its rule.”", _T("youdo", 2)),
+        _S(["Put real fruit in a hoop: apple, pear, banana.", "Choose 1 more fruit to add."], ["Point to each fruit: we eat them.", "Draw 1 more fruit."],
+           "“These are fruit. I add 1 more fruit.”", _T("youdo", 3)),
+    ],
+    "exit": [
+        _S(["Give the child the real toys and 2 hoops.", "Ask: “Is it a car?” for each toy."], ["Point to each toy.", "Say: car, or not a car."],
+           "“These are cars. These are not cars.”", _T("exit", 0)),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we find the green crayon.", steps=["Look at the 3 crayons.", "Find the green one.", "Circle it."],
+        point="Color is one way things are different: only 1 crayon is green.", ell="Frame: “This crayon is green.”", tier2="Hold a real green crayon to match.",
+        watch="Circling the blue one. Response: “Is it green like grass?”", tools=[{"k": "objects", "items": [{"kind": "cube", "n": 1, "color": "red"}, {"kind": "cube", "n": 1, "color": "blue"}, {"kind": "cube", "n": 1, "color": "green"}]}],
+        support=_S(["Put a red, a blue and a green crayon on the table.", "Hold a green leaf next to each one."], ["Point to each crayon. Say its color.", "Circle the green one."],
+                   "“Same color as the leaf: green.”", [{"k": "objects", "items": [{"kind": "cube", "n": 1, "color": "red"}, {"kind": "cube", "n": 1, "color": "blue"}, {"kind": "cube", "n": 1, "color": "green"}]}])),
+    _gd(intro="In this box we count the fingers.", steps=["Touch each finger that is up.", "Count: 1, 2.", "Say: “2.”"],
+        point="Count only the fingers that stand up. The last number is how many.", ell="Show 2 fingers and say “2”.", tier2="Copy the hand with your own fingers.",
+        watch="Counting folded fingers. Response: “Count only the ones that stand up.”", tools=[{"k": "fingers", "n": 2}],
+        support=_S(["Copy the hand: lift 2 fingers.", "Touch each one: 1, 2."], ["Point to each finger that is up.", "Say the last number: 2."],
+                   "“2 fingers up: 2.”", [{"k": "fingers", "n": 2}, {"k": "dotcards", "n": 2}])),
+    _gd(intro="In this box we find the one that does not belong.", steps=["Name each one: sandwich, apple, ball.", "Ask: “Do we eat it?”", "Circle the ball."],
+        point="The sandwich and the apple are food for lunch. The ball is not food, so it does not belong.", ell="Frame: “The ball does not belong. We do not eat it.”", tier2="Hold up each real item: “Do we eat it?”",
+        watch="Circling the apple. Response: “Do we eat an apple? Do we eat a ball?”", tools=[{"k": "objects", "items": [{"kind": "apple", "n": 1}, {"kind": "ball", "n": 1, "color": "yellow"}]}],
+        support=_S(["Put a lunch box, an apple and a ball on the table.", "Ask for each: “Do we eat it?”"], ["Point to each picture.", "Cross out the one we do not eat."],
+                   "“We eat these. We do not eat a ball, so it does not belong.”", [{"k": "objects", "items": [{"kind": "apple", "n": 1}, {"kind": "ball", "n": 1, "color": "yellow"}]}])),
+    _gd(intro="In this box we find the match.", steps=["Look at the frog in the yellow box.", "Look at the 2 cards.", "Circle the frog."],
+        point="A match is the same: same animal, same look.", ell="Frame: “This is the same.”", tier2="Lay a real picture card on top of each one.",
+        watch="Circling the cat. Response: “Is it a frog?”", tools=[{"k": "objects", "items": [{"kind": "fish", "n": 1}, {"kind": "teddy", "n": 1}, {"kind": "fish", "n": 1}]}],
+        support=_S(["Put 2 matching picture cards and 1 different card on the table.", "Lay the card on top of each one: same?"], ["Point to the frog, then each card.", "Circle the same one."],
+                   "“Same animal: it is a match.”", [{"k": "objects", "label": "Picture counters: find the match", "items": [{"kind": "fish", "n": 1}, {"kind": "teddy", "n": 1}, {"kind": "fish", "n": 1}]}])),
+]

@@ -128,44 +128,44 @@ L["learn_guide"] = _gd(intro="In this lesson we will find sets of things that go
                        watch="Calling any pile a set. Response: “Do they go together?”")
 for p, g in zip(L["ido"], [
     _gd(intro="Look in the lunch box.", steps=["Name each thing: sandwich, apple, drink.", "Say: “They go together.”", "Say: “This is a set.”"],
-        tools=[{"k": "objects"}], point="A set is things that go together. A lunch set has a sandwich, an apple and a drink because we eat them at lunch.", say="“They go together. Why? This is a set.”", student="“The sandwich, the apple and the drink are a set.”",
+        tools=[{"k": "objects", "items": [{"kind": "apple", "n": 1}, {"kind": "cup", "n": 1}], "label": "Lunch set: apple and drink (add a sandwich card)"}], point="A set is things that go together. A lunch set has a sandwich, an apple and a drink because we eat them at lunch.", say="“They go together. Why? This is a set.”", student="“The sandwich, the apple and the drink are a set.”",
         ell="Point and name each item; children echo.", tier2="Unpack a real lunch box.", watch="Naming only one item. Response: “What else is in the box? A set has all the things.”"),
     _gd(intro="Look at 2 lunch boxes. Are the sets the same?", steps=["Point to the sandwich, then the other sandwich.", "Do the apple, then the drink.", "Say: “The sets are the same.”"],
-        tools=[{"k": "objects"}], point="Compare 2 sets item by item: if each item has a match, the sets are the same.", say="“Does this set match my set? How do you know?”", student="“The sets are the same.”",
+        tools=[{"k": "objects", "items": [{"kind": "apple", "n": 1}, {"kind": "cup", "n": 1}, {"kind": "apple", "n": 1}, {"kind": "cup", "n": 1}], "label": "2 lunch sets: apple and drink each"}], point="Compare 2 sets item by item: if each item has a match, the sets are the same.", say="“Does this set match my set? How do you know?”", student="“The sets are the same.”",
         ell="Frame: “Both have a ___.”", tier2="Put the 2 real boxes side by side.", watch="Looking at the boxes, not the items. Response: “The box is not the set. Look inside. Item by item.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="Look in this lunch box. Is it a set?", steps=["Name each thing.", "Ask: “Do we eat it?”", "Take out what does not belong."],
-        tools=[{"k": "objects"}], point="A thing does not belong when it does not go with the others: we do not eat a ball or a pencil.", say="“Why is this not a set?”", student="“The ball is not in the set because we do not eat it.”",
+        tools=[{"k": "objects", "items": [{"kind": "ball", "n": 1}, {"kind": "star", "n": 1}], "label": "Not lunch: ball and pencil (star)"}], point="A thing does not belong when it does not go with the others: we do not eat a ball or a pencil.", say="“Why is this not a set?”", student="“The ball is not in the set because we do not eat it.”",
         ell="Thumbs up or down for each item.", tier2="Hold up each item: “Eat it? Yes or no?”", watch="Saying yes because it is full. Response: “Full is not a set. Do we eat a pencil?”"),
     _gd(intro="Something is missing. What is it?", steps=["Check: sandwich? Yes.", "Check: drink? Yes.", "Check: apple? Missing.", "Put in the apple."],
-        tools=[{"k": "objects"}], point="Find the missing item: compare with the full set to see what is not there.", say="“What else do you need to make it a set? How do you know?”", student="“The apple is missing.”",
+        tools=[{"k": "objects", "items": [{"kind": "cup", "n": 1}], "label": "Lunch set: the apple is missing"}], point="Find the missing item: compare with the full set to see what is not there.", say="“What else do you need to make it a set? How do you know?”", student="“The apple is missing.”",
         ell="Teach “missing” with empty hands.", tier2="Show the full set next to it to compare.", watch="Pointing to the empty space only. Response: “What goes there? Look at the full set.”"),
     _gd(intro="Make a set: a red, a blue and a yellow button.", steps=["Find a red button.", "Find a blue button.", "Find a yellow button.", "Check: “Have we all got the same?”"],
-        tools=[{"k": "counters", "n": 3}], point="The same set has the same things: one red, one blue and one yellow button.", say="“Have you got your set? How do you know?”", student="“I have a red, a blue and a yellow button.”",
+        tools=[{"k": "objects", "items": [{"kind": "cube", "n": 1, "color": "blue"}, {"kind": "cube", "n": 1, "color": "green"}, {"kind": "cube", "n": 1, "color": "red"}, {"kind": "cube", "n": 1, "color": "yellow"}, {"kind": "cube", "n": 1, "color": "red"}, {"kind": "cube", "n": 1, "color": "blue"}], "label": "Buttons (cubes): blue, green, red, yellow, red, blue"}], point="The same set has the same things: one red, one blue and one yellow button.", say="“Have you got your set? How do you know?”", student="“I have a red, a blue and a yellow button.”",
         ell="Say each color as children pick it up.", tier2="Give a card with the 3 colors to match onto.", watch="Taking 2 red buttons. Response: “Is there a blue one in your set? Check each color.”"),
     _gd(intro="Look at 3 button sets. One does not match.", steps=["Check each set: red, blue, yellow?", "Find the set without blue.", "Fix it."],
-        tools=[{"k": "objects"}], point="Find the set that is different: check each color against the rule.", say="“Is this set correct?”", student="“This set is different. It has no blue.”",
+        tools=[{"k": "objects", "items": [{"kind": "cube", "n": 1, "color": "red"}, {"kind": "cube", "n": 1, "color": "blue"}, {"kind": "cube", "n": 1, "color": "yellow"}], "label": "Set: red, blue, yellow"}, {"k": "objects", "items": [{"kind": "cube", "n": 1, "color": "red"}, {"kind": "cube", "n": 1, "color": "red"}, {"kind": "cube", "n": 1, "color": "yellow"}], "label": "Set: red, red, yellow"}], point="Find the set that is different: check each color against the rule.", say="“Is this set correct?”", student="“This set is different. It has no blue.”",
         ell="Frame: “This set is different because ___.”", tier2="Use real buttons in 3 small trays.", watch="Choosing a correct set. Response: “Check each color. Red? Blue? Yellow? All there, so it matches.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="Look at 2 lunch boxes. One is a set.", steps=["Look in each box.", "Find the car.", "Circle the box with sandwich, apple, drink."],
-        tools=[{"k": "objects"}], point="★ The lunch set has only things we eat.", ell="Frame: “This is a set.”", tier2="Cover one box at a time.",
+        tools=[{"k": "objects", "items": [{"kind": "car", "n": 1}, {"kind": "cup", "n": 1}], "label": "Box 1: sandwich, car, drink"}, {"k": "objects", "items": [{"kind": "apple", "n": 1}, {"kind": "cup", "n": 1}], "label": "Box 2: sandwich, apple, drink"}], point="★ The lunch set has only things we eat.", ell="Frame: “This is a set.”", tier2="Cover one box at a time.",
         tell="“Do we eat everything in it?”", watch="Circling the box with the car. Response: “Do we eat a car? Then it does not go in a lunch set.”"),
     _gd(intro="The apple is missing. Draw it.", steps=["Find the empty space.", "Draw an apple there."],
-        tools=[{"k": "objects"}], point="★ The set needs a sandwich, a drink and an apple. The apple is missing.", ell="Say: “apple”, then draw.", tier2="Give a real apple to look at.",
+        tools=[{"k": "objects", "items": [{"kind": "cup", "n": 1}, {"kind": "apple", "n": 1}], "label": "Lunch set: add the apple"}], point="★ The set needs a sandwich, a drink and an apple. The apple is missing.", ell="Say: “apple”, then draw.", tier2="Give a real apple to look at.",
         tell="“Draw in the dashed circle.”", watch="Drawing a second sandwich. Response: “There is a sandwich already. What is missing? Apple.”"),
     _gd(intro="One of these is not lunch.", steps=["Name each one.", "Ask: “Do we eat it?”", "Circle the pencil."],
-        tools=[{"k": "objects"}], point="★★ The pencil does not belong, because we do not eat it.", ell="Frame: “The pencil does not belong.”", tier2="Use real items to hold.",
+        tools=[{"k": "objects", "items": [{"kind": "apple", "n": 1}, {"kind": "cup", "n": 1}, {"kind": "star", "n": 1}], "label": "Sandwich, apple, drink, pencil (star)"}], point="★★ The pencil does not belong, because we do not eat it.", ell="Frame: “The pencil does not belong.”", tier2="Use real items to hold.",
         tell="“Which one do we not eat?”", watch="Circling the drink. Response: “Do we have a drink at lunch? Then it belongs.”"),
     _gd(intro="My set is red, blue, yellow. Find the same set.", steps=["Look at my set.", "Check each color in the sets below.", "Circle the set that matches."],
-        tools=[{"k": "objects"}], point="★★★ A matching set has the same things: red, blue and yellow.", ell="Say the colors: red, blue, yellow.", tier2="Give real buttons to copy my set.",
+        tools=[{"k": "objects", "items": [{"kind": "cube", "n": 1, "color": "red"}, {"kind": "cube", "n": 1, "color": "blue"}, {"kind": "cube", "n": 1, "color": "yellow"}], "label": "My set: red, blue, yellow"}, {"k": "objects", "items": [{"kind": "cube", "n": 1, "color": "red"}, {"kind": "cube", "n": 1, "color": "yellow"}, {"kind": "cube", "n": 1, "color": "yellow"}], "label": "Set: red, yellow, yellow"}], point="★★★ A matching set has the same things: red, blue and yellow.", ell="Say the colors: red, blue, yellow.", tier2="Give real buttons to copy my set.",
         tell="“Check each color.”", watch="Circling the set with 2 yellows. Response: “Is there a blue one? Check each color.”",
         reveals="Compares sets item by item. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="Look in this lunch box. Is it a set?", steps=["Name each thing.", "Find the pencil.", "Say: “It is not a set. The pencil does not belong.”"],
-        tools=[{"k": "objects"}], point="Identify a set and say why each thing belongs or does not belong.", reveals="Spots the pencil and says why. Note who needs the real box.",
+        tools=[{"k": "objects", "items": [{"kind": "apple", "n": 1}, {"kind": "star", "n": 1}], "label": "Sandwich, apple, pencil (star)"}], point="Identify a set and say why each thing belongs or does not belong.", reveals="Spots the pencil and says why. Note who needs the real box.",
         ell="Frame: “It is not a set because ___.”", tier2="Allow the child to unpack a real lunch box.",
         watch="Saying “yes, it is a set”. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
@@ -174,3 +174,91 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.color("balloon", "red", ["green", "blue"], 1), w.dots(2), _E[0], _E[1]])
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards, head_tools=None):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for i, (p, sup) in enumerate(zip(L[sec], lst)):
+            g = str(p.get("guide", ""))
+            if head_tools and sec in head_tools and "gtools" not in g:
+                g = _gd(tools=head_tools[sec][i]) + g
+            p["guide"] = g + _gd(support=sup)
+
+
+_O = lambda items, lab: {"k": "objects", "items": items, "label": lab}
+_it = lambda k, n=1, c=None: dict({"kind": k, "n": n}, **({"color": c} if c else {}))
+_LUNCH = [_it("apple"), _it("cup")]
+_B = lambda cols, lab: _O([_it("cube", 1, c) for c in cols], lab)
+_add26(L, {
+    "prereq": [
+        _S(["Hold up a real sandwich (or a picture card).", "Children touch it and say: “I can see a sandwich.”"], ["Point to the picture.", "Say the word with the class."],
+           "“I can see a sandwich.”", [_O([_it("apple"), _it("cup")], "Lunch things: apple, drink")]),
+        _S(["Put a juice box, an apple and a mug on the table.", "Hold up a second juice box. Find the one the same."], ["Point to the drink in the yellow box.", "Point to each picture. Circle the one the same."],
+           "“The same thing, the same shape.”", [_O([_it("apple"), _it("cup"), _it("cup", 1, "blue")], "Find the same: apple, drink, mug")]),
+    ],
+    "ido": [
+        _S(["Unpack a real lunch box: sandwich, apple, drink.", "Put them back together: one set."], ["Point to each thing in the box.", "Draw a ring around all 3."],
+           "“They go together. This is a set.”", [_O(_LUNCH, "Lunch set: apple and drink (add a sandwich card)")]),
+        _S(["Put 2 real lunch boxes side by side.", "Take out the sandwiches and pair them. Then the apples, then the drinks."], ["Draw a line from each thing to the same thing in the other box.", "Every thing has a match."],
+           "“Each thing has a match, so the sets are the same.”", [_O(_LUNCH + _LUNCH, "2 lunch sets: apple and drink each")]),
+    ],
+    "wedo": [
+        _S(["Put a sandwich, a ball and a pencil in a lunch box.", "Ask for each one: “Do we eat it?”", "Take out the ball and the pencil."], ["Point to each thing.", "Cross out what we do not eat."],
+           "“We do not eat a ball or a pencil. It is not a lunch set.”", [_O([_it("ball"), _it("star")], "Not lunch: ball and pencil (star)")]),
+        _S(["Show a full lunch box, then one with the apple gone.", "Check each thing: sandwich, drink, apple?"], ["Point to the empty space.", "Say what goes there: the apple."],
+           "“Sandwich, drink ... the apple is missing.”", [_O([_it("cup")], "Lunch set: the apple is missing")]),
+        _S(["Put out a pile of real buttons.", "Find 1 red, 1 blue and 1 yellow.", "Lay them in a row: a set."], ["Point to a red, a blue and a yellow button.", "Ring the 3 you chose."],
+           "“Red, blue, yellow: that is our set.”", [_B(["blue", "green", "red", "yellow", "red", "blue"], "Buttons (cubes): blue, green, red, yellow, red, blue")]),
+        _S(["Make 3 button sets with real buttons.", "Check each set: red? blue? yellow?"], ["Point to each button in a set and say its color.", "Find the set with no blue."],
+           "“This set has 2 red and no blue. It does not match.”", [_B(["red", "blue", "yellow"], "Set: red, blue, yellow"), _B(["red", "red", "yellow"], "Set: red, red, yellow")]),
+    ],
+    "youdo": [
+        _S(["Pack 2 lunch boxes: one with a toy car, one with an apple.", "Ask: “Do we eat it?”"], ["Point to each thing in each box.", "Circle the box with only lunch things."],
+           "“Sandwich, apple, drink: a lunch set.”", [_O([_it("car"), _it("cup")], "Box 1: sandwich, car, drink"), _O(_LUNCH, "Box 2: sandwich, apple, drink")]),
+        _S(["Put a real apple in the empty space of a lunch box.", "Then draw it."], ["Point to the empty space.", "Draw a round apple there."],
+           "“The set needs an apple.”", [_O([_it("cup"), _it("apple")], "Lunch set: add the apple")]),
+        _S(["Put a sandwich, an apple, a drink and a pencil on a tray.", "Ask for each: “Do we eat it?”"], ["Point to each picture.", "Circle the one we do not eat."],
+           "“We do not eat a pencil. It does not belong.”", [_O([_it("apple"), _it("cup"), _it("star")], "Sandwich, apple, drink, pencil (star)")]),
+        _S(["Make my set with real buttons: red, blue, yellow.", "Lay each set under it and match color to color."], ["Draw a line from each of my buttons to the same color.", "Circle the set where all 3 match."],
+           "“Red, blue, yellow: every color matches.”", [_B(["red", "blue", "yellow"], "My set: red, blue, yellow"), _B(["red", "yellow", "yellow"], "Set: red, yellow, yellow")]),
+    ],
+    "exit": [
+        _S(["Put a sandwich, an apple and a pencil in a lunch box.", "Child takes out what does not belong and puts in a drink."], ["Point to each thing.", "Point to the one we do not eat."],
+           "“The pencil does not belong. We do not eat it.”", [_O([_it("apple"), _it("star")], "Sandwich, apple, pencil (star)")]),
+    ],
+}, head_tools={"prereq": [
+    [_O([_it("apple"), _it("cup")], "Lunch things: apple, drink")],
+    [_O([_it("apple"), _it("cup"), _it("cup", 1, "blue")], "Find the same: apple, drink, mug")],
+]})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we find the red balloon.", steps=["Look at the 3 balloons.", "Find the red one.", "Circle it."],
+        point="Color is one way things are different: only 1 balloon is red.", ell="Frame: “This balloon is red.” Point to something red in the room.",
+        tier2="Hold up a red crayon to match.", watch="Circling the blue balloon. Response: “Is it red like the crayon?”",
+        tools=[{"k": "objects", "items": [{"kind": "ball", "n": 1, "color": "green"}, {"kind": "ball", "n": 1, "color": "red"}, {"kind": "ball", "n": 1, "color": "blue"}]}],
+        support=_S(["Put a green, a red and a blue cube on the table.", "Hold a red crayon next to each one.", "Pick the one that matches."], ["Point to each balloon.", "Say its color. Circle the red one."],
+                   "“Same color as the crayon: red.”", [{"k": "objects", "items": [{"kind": "ball", "n": 1, "color": "green"}, {"kind": "ball", "n": 1, "color": "red"}, {"kind": "ball", "n": 1, "color": "blue"}]}])),
+    _gd(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 2."],
+        point="The last number we say tells how many: 2.", ell="Frame: “There are 2 dots.”", tier2="Put a counter on each dot.",
+        watch="Saying 1, 2, 3. Response: “Touch each dot once.”", tools=[{"k": "dice", "n": 1, "value": 2}],
+        support=_S(["Put a counter on each dot.", "Count: 1, 2."], ["Draw 2 dots.", "Tick each dot as you count."], "“The last number tells how many: 2.”",
+                   [{"k": "dotcards", "n": 2}, {"k": "fingers", "n": 2}])),
+    _gd(intro="In this box we find the match.", steps=["Look at the car in the box.", "Look at the 3 pictures.", "Circle the car."],
+        point="A match is the same thing: car and car.", ell="Frame: “The car matches.”", tier2="Use 2 toy cars, a duck and a ball.",
+        watch="Circling the ball. Response: “Is it the same as the car?”", tools=[{"k": "objects", "items": [{"kind": "car", "n": 2}, {"kind": "ball", "n": 1}]}],
+        support=_S(["Hold up a toy car.", "Put a car, a duck and a ball on the table.", "Put the car next to its match."], ["Point to the car in the box.", "Point to each picture. Circle the car."],
+                   "“Same thing: car and car.”", [{"k": "objects", "items": [{"kind": "car", "n": 2}, {"kind": "ball", "n": 1}]}])),
+    _gd(intro="In this box we find the card that matches.", steps=["Look at the fish in the box.", "Look at each card.", "Circle the fish card."],
+        point="Match same to same: fish and fish.", ell="Frame: “The fish card matches.”", tier2="Use picture cards: cat, frog, fish.",
+        watch="Circling the frog. Response: “Is it a fish?”", tools=[{"k": "objects", "items": [{"kind": "fish", "n": 2}, {"kind": "teddy", "n": 1}]}],
+        support=_S(["Lay cat, frog and fish cards.", "Hold up a fish card. Put it on the one the same."], ["Point to the fish in the box.", "Point to each card. Circle the fish."],
+                   "“Same picture: fish and fish.”", [{"k": "objects", "items": [{"kind": "fish", "n": 2}, {"kind": "teddy", "n": 1}]}])),
+]

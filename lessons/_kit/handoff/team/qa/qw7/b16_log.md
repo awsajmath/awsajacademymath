@@ -61,3 +61,29 @@
 - answers rechecked (4, triangle, pink ribbon, brick; 6, 3 and 3; 2 groups of 3, 3 groups of 3; 4 groups of 2, 4 towers of 3, 2 pots + 1 left, 2 teams of 4; You Do 2 on each of 3, 3 groups of 2, 2 groups of 3 + 1 left, 3 teams of 4; exit 3 biscuits, 1 empty): no errors
 - practice level checked: warm-up count 4, triangle, longer, heavier (PK): no change
 - audit 0 missing, check_layout 0 FAIL
+
+## PK_How_many_did_I_add
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (two-color ten-frame dot card first + added, number track 0 to 10 with the jump from first to now; warm: tenframe 6, balance leaf vs cubes, tenframe 10 + 6 / cube towers 10 and 6, number track 27 to 30 + hundred square row 21 to 30)
+- answers rechecked (6, brick, 16, 30; 9, 7; 3, 2; 3, 1, 3, 2; You Do 2 (middle), 2 (left), 2 yellow, 3 ducks; exit 3): no errors; problem tools already pre-loaded
+- practice level checked: warm-up count 6, heavier, 16 (10 and 6), after 29: counting beyond 10 is taught earlier in PK (Summer Block 1), no operations: no change
+- audit 0 missing, check_layout 0 FAIL
+
+## PK_How_many_did_I_take_away
+- [tools] We Do 1 had a bare {"k": "cube"} (one loose cube) -> a tower of 6 cubes
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (ten frame of the first amount, counters for the ones taken away, number track 0 to 10 from now; warm: tenframe 9, ribbons 5 and 9, shapes3d cylinder/cone/cube, number track 18 to 21 + hundred square rows 11 to 30)
+- answers rechecked (9, red ribbon, cylinder, 21; 4, 10; 5, 5; 2, 2, 3 got on, 3 swam away; You Do 2 (left), 2 (middle), X on 2, 6 (middle); exit 3): no errors
+- practice level checked: warm-up count 9, longer, cylinder, after 20 (PK, no operations): no change
+- audit 0 missing, check_layout 0 FAIL
+
+## PK_Identify_a_set
+- [tools] 10 problem tool lists were a bare {"k": "objects"} (and We Do 3 counters with no colors); the 2 check items had no tools -> picture counters pre-loaded with each problem's things (apple + cup for the lunch set, ball + star (pencil) for the wrong box, the missing apple, a car in box 1) and colored cubes for the button sets (red, blue, yellow vs red, red, yellow / red, yellow, yellow); check A / B get lunch things / apple, drink, mug
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (warm: green / red / blue balls for the balloons, dice 2, 2 cars + ball, 2 fish + teddy)
+- answers rechecked (red balloon middle, 2, car, fish card; sandwich, drink (middle); lunch set, same sets; not a set, apple missing, red-blue-yellow, last set (no blue); You Do second box, apple drawn, pencil, right set; exit not a set, the pencil): no errors
+- practice level checked: warm-up color, count 2, 2 matching boxes (PK). Note: boxes 3 and 4 are both Matching, but this is Autumn Block 1 Step 3 and matching / colors / small counting are the only earlier areas: not changed
+- audit 0 missing, check_layout 0 FAIL
+
+## Needs shared fix
+- The player / renderer turns a guide phrase like "4 / 5" (meaning "4 or 5") into a stacked fraction on the title and Learn slides (seen in PK_Find_4_and_5; fixed in the def by writing "4 or 5"). A PK lesson never has fractions, so the auto-stacking could skip PK4 guides (render_site.py / player fraction stacking). Low priority.
+- Not mine, seen while importing: defs/pk_explore_length.py was being skipped (TypeError: _S() missing 1 required positional argument: 'tools') at one moment; it is another reviewer's file in progress.
+
+COUNTS reviewed=12 found=10 fixed=10 by type: math=0, picture-mismatch=0, count-mismatch=0, unanswerable=0, wording-sped-ell=1, teacher-notes=1, omission=0, fraction-slash=1, money=0, layout-overflow=0, layout-fill=0, layout-pages=0, work-area=0, ccss-test-type=0, spelling-style=0, repeat=0, other=0, support=12, practice-level=0, tools=7

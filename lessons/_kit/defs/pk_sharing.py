@@ -122,7 +122,7 @@ attach(L,
     wedo=[
         _gd(intro="We share 6 dates between 3 teddies.", steps=["Give 1 to each teddy.", "Again.", "Count each: 2."],
             tools=EG(3, 2, "dates"),
-            point="The same buttons for more teddies: each teddy gets fewer.", say="“More or fewer each? Why?”", student="“There are 2 in each.”",
+            point="The same 6 dates for more teddies: each teddy gets fewer.", say="“More or fewer each? Why?”", student="“There are 2 in each.”",
             ell="Frame: “There are ___ in each.”", tier2="Point to each teddy as you deal.",
             watch="Missing a teddy. Response: “Each teddy gets one.”"),
         _gd(intro="We share 6 dates between 4 teddies.", steps=["Give 1 to each teddy.", "Try again: not enough.", "Count the left over: 2."],
@@ -169,3 +169,70 @@ attach(L,
             watch="Unequal plates. Note it; do not correct during the exit ticket."),
     ])
 set_warm(L, "sharing")
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd(support=sup)
+
+
+def _SH(n, g, item, each, rem=0, say=None):
+    """a sharing card: deal n real things to g teddies one at a time; draw 1 dot on each plate per round."""
+    c = [f"Put {n} real {item} and {g} teddies on plates.", "Give 1 to each teddy, then again.", f"Stop when none are left. Count each plate: {each}."]
+    v = [f"Draw {g} circles for the plates.", f"Cross out 1 {dict(strawberries='strawberry').get(item, item[:-1])} at a time and draw a dot on the next plate.", f"Count the dots on each plate: {each}."]
+    if rem:
+        c[2] = f"Stop when you cannot give every teddy one more. Count each plate: {each}. {rem} left over."
+        v.append(f"Ring the {rem} left over.")
+    return _S(c, v, say or f"“One at a time, so each teddy gets the same: {each} each.”", EG(g, each, item, rem)[:1] + [{"k": "counters", "n": n, "color": "red"}])
+
+
+_add26(L, {
+    "prereq": [
+        _S(["Put 2 real apples on each of 2 plates.", "Take 1 from each plate at the same time: 1 and 1, 1 and 1. None left on both."], ["Draw a line from each apple on one plate to an apple on the other.", "No apple has no partner: fair."],
+           "“Each plate has the same, so it is fair.”", EG(2, 2, "apples")),
+        _S(["Put a counter on each shell.", "Move each counter away as you count: 1 to 8."], ["Touch each shell once, row by row.", "Say the last number: 8."],
+           "“One touch, one number. The last number is how many: 8.”", [{"k": "counters", "n": 8, "color": "red", "rows": 4}, {"k": "tenframe", "count": 8}]),
+    ],
+    "ido": [_SH(6, 2, "shells", 3), _SH(10, 2, "buttons", 5)],
+    "wedo": [_SH(6, 3, "dates", 2, say="“The same 6 dates, more teddies: each teddy gets fewer, 2 each.”"),
+             _SH(6, 4, "dates", 1, 2, say="“Each teddy has 1. 2 are left over: not enough for everyone, so they stay out.”"),
+             _SH(7, 2, "strawberries", 3, 1, say="“3 each. 1 is left over. If one teddy takes it, it is not fair.”"),
+             _SH(9, 3, "cookies", 3)],
+    "youdo": [_SH(4, 2, "cookies", 2), _SH(3, 3, "apples", 1, say="“3 apples, 3 teddies: 1 each uses them all.”"),
+              _SH(8, 4, "buttons", 2), _SH(5, 2, "cookies", 2, 1, say="“2 each and 1 left over. 3 and 2 is not fair.”")],
+    "exit": [_SH(8, 2, "cookies", 4)],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count the counters.", steps=["Touch each counter once.", "Count: 1 to 6.", "Say: “6.”"],
+        point="Each counter gets one number. The last number is how many: 6.", ell="Count together: “1, 2, 3, 4, 5, 6.”", tier2="Count the full top row: 5, then 1 more.",
+        watch="Counting the empty boxes. Response: “Count only the boxes with a counter.”", tools=[{"k": "tenframe", "count": 6}],
+        support=_S(["Put 6 real counters on a ten frame.", "Move each one off as you count."], ["Point to each counter.", "Top row 5, then 1 more: 6."],
+                   "“A full row is 5. 1 more is 6.”", [{"k": "tenframe", "count": 6}, {"k": "counters", "n": 6, "color": "red", "rows": 5}])),
+    _gd(intro="In this box we find the 2 shapes the cut makes.", steps=["Look at the cut: corner to corner.", "Look at the 2 cards.", "Circle the 2 triangles."],
+        point="A cut from corner to corner makes 2 shapes with 3 sides: 2 triangles.", ell="Frame: “The cut makes 2 triangles.”", tier2="Cut a real paper square corner to corner.",
+        watch="Circling the 2 rectangles. Response: “Where is the cut? Corner to corner.”", tools=[{"k": "shapes2d", "shapes": ["square", "triangle", "triangle"], "show": ["sides"]}],
+        support=_S(["Fold a paper square corner to corner. Cut on the fold.", "Count the sides of each piece: 3."], ["Trace the cut line on the square.", "Point to each side of the new shapes."],
+                   "“Corner to corner makes 2 triangles.”", [{"k": "shapes2d", "shapes": ["square", "right triangle", "right triangle"], "show": ["sides"]}])),
+    _gd(intro="In this box 4 frogs are here and 2 more come.", steps=["Count the 4 frogs.", "Count on as 2 more come: 5, 6.", "Say: “6 frogs.”"],
+        point="When more come, we count them all: 4 and 2 more is 6.", ell="Frame: “4 and 2 more is 6.”", tier2="Count on with counters.",
+        watch="Saying 2. Response: “Count all the frogs now.”", tools=[{"k": "tenframe", "count": 4, "count2": 2}, {"k": "counters", "n": 6, "color": "red"}],
+        support=_S(["Put 4 counters down. Add 2 more.", "Count them all: 1 to 6."], ["Point to the 4 frogs, then the 2 more.", "Count on: 5, 6."],
+                   "“2 more came, so now there are 6.”", [{"k": "tenframe", "count": 4, "count2": 2}])),
+    _gd(intro="In this box we find the shorter tower.", steps=["Look at the 3 towers.", "Check the bottoms line up.", "Circle the one that stops first: purple."],
+        point="Line up the bottoms. The shorter tower does not go up as far.", ell="Frame: “The purple tower is shorter.”", tier2="Build the towers with real cubes: 5, 2, 6.",
+        watch="Circling the tallest. Response: “Shorter means not as tall.”",
+        tools=[{"k": "unitmeasure", "mode": "height", "items": [{"name": "orange", "len": 5, "color": "orange"}, {"name": "purple", "len": 2, "color": "purple"}, {"name": "blue", "len": 6, "color": "blue"}]}],
+        support=_S(["Build towers of 5, 2 and 6 cubes on the table.", "Stand them side by side. Which stops first?"], ["Draw a line across the top of the purple tower.", "The others go above it."],
+                   "“Bottoms together. This one stops first, so it is shorter.”",
+                   [{"k": "unitmeasure", "mode": "height", "items": [{"name": "orange", "len": 5, "color": "orange"}, {"name": "purple", "len": 2, "color": "purple"}, {"name": "blue", "len": 6, "color": "blue"}]}])),
+]

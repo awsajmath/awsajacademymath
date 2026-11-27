@@ -152,7 +152,7 @@ attach(L,
     wedo=[
         _gd(intro="In this problem we find how many cubes were taken away.",
             steps=["Build a tower of 6.", "Take cubes off until it is 4.", "Count the cubes taken: 2."],
-            tools=[TF(6), {"k": "cube"}],
+            tools=[TF(6), {"k": "cube", "n": 6}],
             point="6 to 4: 2 came off. Taking away makes the tower smaller.", say="“How many did I take away? How do you know?”", student="“I took away 2.”",
             ell="Frame: “I took away ___.”", tier2="Use real cubes.",
             watch="Saying 4. Response: “4 is now. How many came off? Count them.”"),
@@ -207,3 +207,78 @@ attach(L,
             watch="Circling 2. Note it; do not correct during the exit ticket."),
     ],
 )
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd(support=sup)
+
+
+_TRK = lambda a, b: {"k": "numbertrack", "from": 0, "to": 10, "marker": b, "label": f"Number track: {b} to {a}"}
+
+
+def _take(first, now, thing="counters", verb="were taken away"):
+    gone = first - now
+    return _S([f"Put {first} counters in a ten frame: first.", f"Take counters off until {now} are left.", f"Line up the ones you took off. Count them: {gone}."],
+              [f"Point to {now} on a number track.", f"Count on to {first}: that is {gone}."],
+              f"“First there were {first}. Now there are {now}. {gone} {verb}.”", [TF(first), CT(gone), _TRK(first, now)])
+
+
+_add26(L, {
+    "prereq": [
+        _S(["Put 7 counters in a ten frame.", "Take 3 off. Count the ones left: 4."], ["Point to the red counters.", "Count them: 4. The empty circles are gone."],
+           "“7, take away 3, leaves 4.”", [TF(7), CT(3)]),
+        _S(["Put a counter on each shell.", "Move them into a ten frame: full, 10."], ["Count the top row: 5.", "Count on the bottom row: 6 to 10."],
+           "“5 and 5: 10 shells.”", [TF(10), {"k": "numcards", "from": 8, "to": 10}]),
+    ],
+    "ido": [_take(10, 5), _take(8, 3)],
+    "wedo": [
+        _S(["Build a tower of 6 cubes.", "Take cubes off until it is 4.", "Count the cubes you took: 2."], ["Point to 4 on a number track.", "Count on to 6: 2."],
+           "“First 6. Now 4. 2 were taken away.”", [{"k": "cube", "towers": [6, 4]}, CT(2), _TRK(6, 4)]),
+        _take(9, 7),
+        _take(8, 5, verb="got on"),
+        _take(4, 1, verb="swam away"),
+    ],
+    "youdo": [
+        _S(["Build the ten frame: 6 counters and 2 empty circles.", "Touch only the empty circles: 1, 2."], ["Point to each empty circle.", "Circle the number you said last: 2."],
+           "“The empty circles show how many were taken away: 2.”", [TF(8), CT(2), {"k": "numcards", "from": 2, "to": 8}]),
+        _take(5, 3),
+        _S(["Put 8 counters in a ten frame.", "Take 1 off at a time. Stop when 6 are left.", "Count the ones you took: 2."], ["Draw an X on 1 counter at a time.", "Stop when 6 are left. Count the X: 2."],
+           "“First 8. Now 6. 2 were taken away.”", [TF(8), CT(2), _TRK(8, 6)]),
+        _take(10, 4),
+    ],
+    "exit": [_take(5, 2)],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count the counters.", steps=["Touch each counter.", "Say one number for each.", "The last number is how many: 9."],
+        point="The last number we say tells how many: 9.", ell="Frame: “There are 9 counters.”", tier2="Count the full row: 5, then count on.",
+        watch="Counting the empty box. Response: “Count only the counters.”", tools=[TF(9)],
+        support=_S(["Put 9 counters in a real ten frame.", "Count the full row: 5. Count on: 6 to 9."], ["Cross off each counter as you count.", "Say the last number: 9."],
+                   "“5 and 4 more: 9. 1 box is empty.”", [TF(9), {"k": "fingers", "n": 9}])),
+    _gd(intro="In this box we find the longer ribbon.", steps=["Look at the 2 ribbons.", "The ends start together.", "Circle the one that goes further: longer."],
+        point="Line up the ends. The one that goes further is longer.", ell="Frame: “The red ribbon is longer.” Hands wide apart for long.",
+        tier2="Lay 2 real ribbons side by side, ends together.", watch="Circling the short ribbon. Response: “Which one goes further?”",
+        tools=[{"k": "unitmeasure", "mode": "length", "items": [{"name": "short", "len": 5, "color": "blue"}, {"name": "red", "len": 9, "color": "red"}]}],
+        support=_S(["Lay a long and a short ribbon side by side.", "Line up the ends.", "Point to the one that goes further."], ["Put a finger at the start of both ribbons.", "Slide along. Which ends last?"],
+                   "“Ends together. The one that goes further is longer.”", [{"k": "unitmeasure", "mode": "length", "items": [{"name": "short", "len": 5, "color": "blue"}, {"name": "red", "len": 9, "color": "red"}]}])),
+    _gd(intro="In this box we find the cylinder.", steps=["Look at the 3 shapes.", "Find 2 circle faces and a curved side.", "Circle the cylinder."],
+        point="A cylinder has 2 flat circle faces and a curved side, so it can roll.", ell="Frame: “This is a cylinder.” Roll a real tin.", tier2="Hold a tin, a cone and a cube.",
+        watch="Circling the cone. Response: “How many circle faces? A cylinder has 2.”", tools=[{"k": "shapes3d", "shapes": ["cylinder", "cone", "cube"]}],
+        support=_S(["Give a tin, a cone and a cube.", "Feel the flat circle on each end of the tin.", "Roll it: the side is curved."], ["Point to each shape.", "Find the one like a tin. Circle it."],
+                   "“2 circle faces and a curved side: a cylinder.”", [{"k": "shapes3d", "shapes": ["cylinder", "cone", "cube"], "show": ["faces2d"]}])),
+    _gd(intro="In this box we find what comes after 20.", steps=["Say: 18, 19, 20.", "Say the next number.", "Circle 21."],
+        point="After 20 comes 21: 20 and 1 more.", ell="Frame: “After 20 comes 21.”", tier2="Count along a 0 to 30 track with a finger.",
+        watch="Circling 12. Response: “Say it again: 19, 20 ...?”", tools=[{"k": "numbertrack", "from": 18, "to": 21, "hide": [21]}],
+        support=_S(["Walk along a floor number track: 18, 19, 20.", "Take 1 more step: 21."], ["Point to 18, 19, 20.", "Say the next number: 21."],
+                   "“After 20 comes 21.”", [{"k": "numbertrack", "from": 18, "to": 21, "hide": [21]}, {"k": "hundred", "end": 100, "window": [11, 30], "shade": [21]}])),
+]

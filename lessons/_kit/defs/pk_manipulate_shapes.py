@@ -243,3 +243,90 @@ def _tf12(s=54):
 
 
 L["warm4"][2] = W4("Count the counters.", _tf12(), "12", "Count the counters.", "Number", "last month")
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+_SH = lambda *names: {"k": "shapes2d", "shapes": list(names), "show": ["sides"]}
+_RT180 = {"name": "right triangle", "rotate": 180}
+_TG = lambda **k: dict({"k": "tangram", "set": "tangram"}, **k)
+_add26(L, {
+    "prereq": [
+        _S(["Hold a triangle tile.", "Lay it on each shape. Which one fits?"], ["Count the sides of each shape.", "Circle the one with 3."],
+           "“3 sides. It is a triangle.”", [_SH("circle", "square", "triangle")]),
+        _S(["Hold a triangle tile, point up.", "Turn it, point down.", "Count the sides: still 3."], ["Count the sides of each shape.", "Circle both shapes with 3."],
+           "“I turned it. It is still a triangle.”", [_SH({"name": "triangle", "rotate": 180}, "triangle")]),
+    ],
+    "ido": [
+        _S(["Put a square and a triangle tile by a house outline.", "Slide the square into the bottom.", "Turn the triangle point up. Slide it onto the roof."], ["Point to the square space and the roof space.", "Draw an arrow for each move."],
+           "“I slide the square. I turn the triangle.”", [{"k": "patternblocks", "set": "blocks", "pieces": ["square", "triangle"]}]),
+        _S(["Hold the boat piece over the space.", "Turn it: it still does not fit.", "Flip it over like a pancake: it fits."], ["Point to the slant of the space.", "Point to the slant of the piece: the other way."],
+           "“Turning did not work. I flipped it.”", [_TG(pieces=["parallelogram"])]),
+    ],
+    "wedo": [
+        _S(["Put 2 tangram triangles on a square outline.", "Turn one until its square corner fits the corner."], ["Point to the empty corner of the square.", "Point to the square corner of the triangle."],
+           "“I turned it so the square corner fits.”", [_TG(outline="square")]),
+        _S(["Hold each piece over the space.", "Which shape is the same? Turn it to fit."], ["Count the sides of the space: 3.", "Circle the piece with 3 sides."],
+           "“The space has 3 sides. The triangle fits when I turn it.”", [_SH("square", "right triangle", "circle")]),
+        _S(["Hold a triangle over a box with 3 slots.", "Turn it point up. Post it."], ["Look at each slot.", "Circle the slot with 3 sides."],
+           "“I turned it point up. Now it fits.”", [_SH("circle", "triangle", "square")]),
+        _S(["Give 4 tangram pieces.", "Make a picture.", "Say each move: slide, turn, flip."], ["Draw your picture.", "Draw an arrow for each move."],
+           "“I turned it.” “I slid it.” “I flipped it.”", [_TG()]),
+    ],
+    "youdo": [
+        _S(["Hold each piece over the space.", "Turn the triangle until it fits."], ["Count the sides of the space: 3.", "Circle the shape with 3 sides."],
+           "“I turn the triangle to make it fit.”", [_SH("right triangle", _RT180)]),
+        _S(["Hold a square tile over each slot.", "Which slot is the same shape?"], ["Count the sides of each slot.", "Circle the one with 4 equal sides."],
+           "“The square goes in the square slot.”", [_SH("circle", "triangle", "square")]),
+        _S(["Lay tiles on the house outline.", "Which 2 tiles fill it?"], ["Point to the bottom: a square.", "Point to the roof: a triangle."],
+           "“A square and a triangle make the house.”", [{"k": "patternblocks", "set": "blocks", "pieces": ["square", "triangle"]}]),
+        _S(["Hold the blue-green piece over the space.", "Turn it: no. Flip it over: yes."], ["Find the piece with the same shape as the space.", "Circle it."],
+           "“I flip it over. Now it fits.”", [_TG(pieces=["parallelogram"])]),
+    ],
+    "exit": [
+        _S(["Hold each piece over the space.", "Turn the triangle until it fits."], ["Count the sides of the space: 3.", "Circle the shape with 3 sides."],
+           "“I turned it. Now it fits.”", [_SH("square", "circle", "right triangle")]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Count: 1 to 5.", "Say: “5.”"],
+          point="Touch each dot once. The last number we say is how many.", ell="Frame: “There are 5 dots.”", tier2="Put a counter on each dot.",
+          watch="Counting a dot twice. Response: “One touch, one number.”",
+          tools=[{"k": "dotcards", "n": 5, "layout": "dice"}],
+          support=_S(["Put a counter on each dot.", "Move them and count: 1 to 5."], ["Point to each dot and count.", "Show 5 fingers to match."],
+                     "“There are 5 dots.”", [{"k": "dotcards", "n": 5, "layout": "dice"}, {"k": "fingers", "n": 5}])),
+    _gd26(intro="In this box we find how many cookies are left.", steps=["Count all the cookies: 6.", "2 are crossed out: eaten.", "Count the ones left: 4."],
+          point="Take away: when 2 are eaten, fewer are left. Count only the ones left.", ell="Frame: “There are 4 cookies left.”", tier2="Cover the crossed cookies with your hand.",
+          watch="Counting all 6. Response: “The crossed ones are eaten. Count only the ones left.”",
+          tools=[{"k": "counters", "n": 6, "color": "red", "rows": 3}],
+          support=_S(["Put 6 counters on a plate.", "Take 2 away: “eaten”.", "Count the ones left: 4."], ["Cover the 2 crossed cookies.", "Count the rest: 4."],
+                     "“6 cookies. 2 are eaten. 4 are left.”", [{"k": "counters", "n": 6, "color": "red", "rows": 3}])),
+    _gd26(intro="In this box we count the counters.", steps=["The ten frame is full: say 10.", "Count on: 11, 12.", "Say: “12.”"],
+          point="A full ten frame is 10. Count on from 10 for the 2 more.", ell="Frame: “10 and 2 more is 12.”", tier2="Count real counters in a ten frame.",
+          watch="Counting from 1 again. Response: “The frame is full: 10. Count on: 11, 12.”",
+          tools=[{"k": "tenframe", "count": 10, "count2": 2, "frames": 2}],
+          support=_S(["Fill a ten frame with 10 counters.", "Put 2 more under it.", "Say 10, then count on: 11, 12."], ["Point to the full frame: 10.", "Touch the 2 more: 11, 12."],
+                     "“10 and 2 more. 12.”", [{"k": "tenframe", "count": 10, "count2": 2, "frames": 2}])),
+    _gd26(intro="In this box we find what comes next.", steps=["Say: red, blue, red, blue, red.", "Red was last.", "Circle the blue circle."],
+          point="The part red, blue repeats, so after red comes blue.", ell="Frame: “Blue comes next.”", tier2="Build it with real counters.",
+          watch="Circling red. Response: “Say it with me: red, blue, red, blue, red ... ?”",
+          tools=[{"k": "patternmaker", "pattern": "AB", "items": "colors", "repeats": 2, "blanks": 2}],
+          support=_S(["Lay real counters: red, blue, red, blue, red.", "Say the colors. Add the next one."], ["Point to each circle and say its color.", "Circle what comes next."],
+                     "“After red comes blue.”", [{"k": "patternmaker", "pattern": "AB", "items": "colors", "repeats": 2, "blanks": 2}])),
+]
