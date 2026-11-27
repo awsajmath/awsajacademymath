@@ -262,3 +262,83 @@ L["warm4_guides"] = [
                      "“The brackets make one group. Then we double it.”", [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 8, "total": "?", "answer": 16}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# areamodel array grid fractionbar mixedfrac (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 8, "row": 6}, {"k": "array", "rows": 8, "cols": 6, "split": 5, "showTotal": True}, {"k": "areamodel", "a": 6, "b": 8, "split": [[6], [5, 3]]}],
+        [{"k": "fractionbar", "den": 6, "shaded": 5}, {"k": "fractionstrips", "dens": [1, 6], "shade": {"6": 5}}, {"k": "numberline", "from": 0, "to": 1, "den": 6, "labels": "ends", "marks": [{"at": "5/6", "show": "?", "answer": "5/6"}]}],
+        [{"k": "column", "op": "-", "a": "4,206", "b": "1,358"}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "4,206"}, {"k": "base10", "a": 4206, "b": 1358, "op": "-"}],
+        [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 8, "total": "?", "answer": 16}, {"k": "barbuilder", "story": "(5 + 3) × 2 =", "target": {"mode": "equal", "groups": 2, "each": 8, "total": "?", "answer": 16, "k": "barmodel"}}, {"k": "equalgroups", "groups": 2, "each": 8, "total": "?"}],
+    ],
+    "prereq": [
+        [{"k": "array", "rows": 3, "cols": 4, "showTotal": True}, {"k": "grid", "cols": 4, "rows": 3}, {"k": "multchart", "col": 4, "hit": [3, 4]}],
+        [{"k": "areamodel", "mode": "fraction", "a": "1/2", "b": "1/3"}, {"k": "array", "rows": 3, "cols": 2, "label": "1 of 6 parts shaded"}, {"k": "fractionbar", "den": 6, "shaded": 1}],
+        [{"k": "areamodel", "mode": "fraction", "a": "3/4", "b": "2/5"}, {"k": "array", "rows": 5, "cols": 4, "label": "6 of 20 parts shaded"}, {"k": "fractionbar", "den": 20, "shaded": 6}],
+    ],
+    "ido": [
+        [{"k": "areamodel", "mode": "fraction", "a": "1/2", "b": "1/3"}, {"k": "array", "rows": 3, "cols": 2, "label": "1 of 6 parts shaded"}, {"k": "fractionbar", "den": 6, "shaded": 1}],
+        [{"k": "areamodel", "mode": "fraction", "a": "3/4", "b": "2/3"}, {"k": "array", "rows": 3, "cols": 4, "label": "6 of 12 parts shaded"}, {"k": "fractionbar", "den": 12, "shaded": 6}],
+        [{"k": "areamodel", "mode": "fraction", "a": "1 1/2", "b": "2/3"}, {"k": "array", "rows": 2, "cols": 3, "label": "6 of 6 parts shaded"}, {"k": "fractionbar", "den": 6, "shaded": 6}],
+    ],
+    "wedo": [
+        [{"k": "areamodel", "mode": "fraction", "a": "2/3", "b": "1/2"}, {"k": "array", "rows": 2, "cols": 3, "label": "2 of 6 parts shaded"}, {"k": "fractionbar", "den": 6, "shaded": 2}],
+        [{"k": "areamodel", "mode": "fraction", "a": "3/5", "b": "1/2"}, {"k": "array", "rows": 2, "cols": 5, "label": "3 of 10 parts shaded"}, {"k": "fractionbar", "den": 10, "shaded": 3}],
+        [{"k": "array", "rows": 2, "cols": 4, "label": "3 of 8 parts shaded"}, {"k": "fractionbar", "den": 8, "shaded": 3}, {"k": "fractionstrips", "dens": [1, 8], "shade": {"8": 3}}],
+        [{"k": "areamodel", "mode": "fraction", "a": "1 1/4", "b": "1/2"}, {"k": "array", "rows": 2, "cols": 8, "showTotal": True}, {"k": "grid", "cols": 8, "rows": 2}],
+    ],
+    "youdo": [
+        [{"k": "areamodel", "mode": "fraction", "a": "1/2", "b": "1/4"}, {"k": "array", "rows": 4, "cols": 2, "label": "1 of 8 parts shaded"}, {"k": "fractionbar", "den": 8, "shaded": 1}],
+        [{"k": "areamodel", "mode": "fraction", "a": "2/3", "b": "1/3"}, {"k": "array", "rows": 3, "cols": 3, "label": "2 of 9 parts shaded"}, {"k": "fractionbar", "den": 9, "shaded": 2}],
+        [{"k": "areamodel", "mode": "fraction", "a": "3/4", "b": "1/2"}, {"k": "array", "rows": 2, "cols": 4, "label": "3 of 8 parts shaded"}, {"k": "fractionbar", "den": 8, "shaded": 3}],
+        [{"k": "array", "rows": 2, "cols": 5, "label": "2 of 10 parts shaded"}, {"k": "fractionbar", "den": 10, "shaded": 2}, {"k": "fractionstrips", "dens": [1, 10], "shade": {"10": 2}}],
+        [{"k": "array", "rows": 4, "cols": 4, "label": "9 of 16 parts shaded"}, {"k": "fractionbar", "den": 16, "shaded": 9}, {"k": "fractionstrips", "dens": [1, 16], "shade": {"16": 9}}],
+        [{"k": "areamodel", "mode": "fraction", "a": "4/5", "b": "2/3"}, {"k": "array", "rows": 3, "cols": 5, "label": "8 of 15 parts shaded"}, {"k": "fractionbar", "den": 15, "shaded": 8}],
+        [{"k": "array", "rows": 2, "cols": 4, "label": "3 of 4 parts in 1 square shaded"}, {"k": "fractionbar", "den": 4, "shaded": 3}, {"k": "mixedfrac", "whole": 1, "num": 1, "den": 2}],
+        [{"k": "array", "rows": 2, "cols": 2, "label": "1 of 4 parts shaded"}, {"k": "array", "rows": 1, "cols": 4, "label": "1 of 4 parts shaded"}],
+    ],
+    "exit": [
+        [{"k": "areamodel", "mode": "fraction", "a": "2/3", "b": "3/4"}, {"k": "array", "rows": 4, "cols": 3, "label": "6 of 12 parts shaded"}, {"k": "fractionbar", "den": 12, "shaded": 6}],
+        [{"k": "array", "rows": 2, "cols": 5, "label": "3 of 10 parts shaded"}, {"k": "fractionbar", "den": 10, "shaded": 3}, {"k": "fractionstrips", "dens": [1, 10], "shade": {"10": 3}}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 48, "rows": 6}, {"k": "array", "rows": 8, "cols": 6, "split": 5, "showTotal": True}),
+        ({"k": "fractionstrips", "dens": [1, 6], "shade": {"6": 5}}, {"k": "fractionbar", "den": 6, "shaded": 5}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "4,206"}, {"k": "numberline", "open": True, "from": 1358, "to": 4206, "jumps": [[1358, 1400, "+42"], [1400, 4200, "+2,800"], [4200, 4206, "+6"]]}),
+        ({"k": "equalgroups", "groups": 2, "each": 8, "total": "?"}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 8, "total": "?", "answer": 16}),
+    ],
+    "prereq": [
+        ({"k": "counters", "n": 12, "rows": 4}, {"k": "grid", "cols": 4, "rows": 3}),
+        ({"k": "paperfold", "shape": "strip", "parts": 6, "shade": 1}, {"k": "array", "rows": 3, "cols": 2, "label": "1 of 6 parts shaded"}),
+        ({"k": "paperfold", "shape": "square", "cols": 4, "shadeCols": 3, "rows": 5, "shadeRows": 2}, {"k": "array", "rows": 5, "cols": 4, "label": "6 of 20 parts shaded"}),
+    ],
+    "ido": [
+        ({"k": "paperfold", "shape": "strip", "parts": 6, "shade": 1}, {"k": "array", "rows": 3, "cols": 2, "label": "1 of 6 parts shaded"}),
+        ({"k": "paperfold", "shape": "strip", "parts": 12, "shade": 6}, {"k": "array", "rows": 3, "cols": 4, "label": "6 of 12 parts shaded"}),
+        ({"k": "paperfold", "shape": "strip", "parts": 6, "shade": 6}, {"k": "array", "rows": 2, "cols": 3, "label": "6 of 6 parts shaded"}),
+    ],
+    "wedo": [
+        ({"k": "paperfold", "shape": "strip", "parts": 6, "shade": 2}, {"k": "array", "rows": 2, "cols": 3, "label": "2 of 6 parts shaded"}),
+        ({"k": "paperfold", "shape": "strip", "parts": 10, "shade": 3}, {"k": "array", "rows": 2, "cols": 5, "label": "3 of 10 parts shaded"}),
+        ({"k": "paperfold", "shape": "strip", "parts": 8, "shade": 3}, {"k": "array", "rows": 2, "cols": 4, "label": "3 of 8 parts shaded"}),
+        ({"k": "paperfold", "shape": "strip", "parts": 8, "shade": 5}, {"k": "grid", "cols": 8, "rows": 2}),
+    ],
+    "youdo": [
+        ({"k": "paperfold", "shape": "strip", "parts": 8, "shade": 1}, {"k": "array", "rows": 4, "cols": 2, "label": "1 of 8 parts shaded"}),
+        ({"k": "paperfold", "shape": "strip", "parts": 9, "shade": 2}, {"k": "array", "rows": 3, "cols": 3, "label": "2 of 9 parts shaded"}),
+        ({"k": "paperfold", "shape": "strip", "parts": 8, "shade": 3}, {"k": "array", "rows": 2, "cols": 4, "label": "3 of 8 parts shaded"}),
+        ({"k": "paperfold", "shape": "strip", "parts": 10, "shade": 2}, {"k": "array", "rows": 2, "cols": 5, "label": "2 of 10 parts shaded"}),
+        ({"k": "fractionstrips", "dens": [1, 16], "shade": {"16": 9}}, {"k": "array", "rows": 4, "cols": 4, "label": "9 of 16 parts shaded"}),
+        ({"k": "paperfold", "shape": "square", "cols": 5, "shadeCols": 4, "rows": 3, "shadeRows": 2}, {"k": "array", "rows": 3, "cols": 5, "label": "8 of 15 parts shaded"}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4, "shade": 3}, {"k": "array", "rows": 2, "cols": 4, "label": "3 of 4 parts in 1 square shaded"}),
+        ({"k": "array", "rows": 2, "cols": 2, "label": "1 of 4 parts shaded"}, {"k": "array", "rows": 1, "cols": 4, "label": "1 of 4 parts shaded"}),
+    ],
+    "exit": [
+        ({"k": "paperfold", "shape": "strip", "parts": 12, "shade": 6}, {"k": "array", "rows": 4, "cols": 3, "label": "6 of 12 parts shaded"}),
+        ({"k": "paperfold", "shape": "strip", "parts": 10, "shade": 3}, {"k": "array", "rows": 2, "cols": 5, "label": "3 of 10 parts shaded"}),
+    ],
+})

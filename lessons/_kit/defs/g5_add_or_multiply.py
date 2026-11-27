@@ -275,3 +275,83 @@ L["warm4_guides"] = [
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]):
     _w["guide"] = _g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# barmodel numberline multchart array ruletable (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "array", "rows": 6, "cols": 12, "split": 10}, {"k": "multchart", "col": 6}, {"k": "areamodel", "a": 12, "b": 6, "split": "place"}],
+        [{"k": "fractionbar", "den": 8, "shaded": 6}, {"k": "fractionstrips", "dens": [1, 4, 8], "line": "6/8"}, {"k": "numberline", "from": 0, "to": 1, "den": 8, "labels": "ends", "marks": [{"at": "6/8", "show": "?", "answer": "6/8"}]}],
+        [{"k": "column", "op": "+", "a": "4,358", "b": "2,764", "mode": "steps"}, {"k": "pvchart", "digits": "4,358", "cols": ["Th", "H", "T", "O"]}, {"k": "base10", "a": 4358, "b": 2764, "op": "+"}],
+        [{"k": "numberline", "from": 4000000, "to": 5000000, "step": 100000, "labels": "ends", "marks": [4567890]}, {"k": "pvchart", "digits": "4,567,890"}, {"k": "zoomline", "n": "4567890", "round": "1000000"}],
+    ],
+    "prereq": [
+        [{"k": "barmodel", "mode": "equal", "groups": 6, "each": 5, "total": 30}, {"k": "multchart", "col": 5}, {"k": "barbuilder", "story": "30 is how many times the size of 5? Circle. 6 25 35", "target": {"mode": "equal", "groups": 6, "each": 5, "total": 30, "k": "barmodel"}}],
+        [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 2, "total": 8}, {"k": "numberline", "open": True, "from": 4, "to": 8, "jumps": [[4, 8, "+4"]]}, {"k": "multchart", "col": 4}],
+        [{"k": "numberline", "from": 0, "to": 20, "step": 4}, {"k": "hundred", "start": 1, "end": 100, "shade": [4, 8, 12], "hide": [16]}, {"k": "countingstick", "step": 4, "from": 0, "ask": 4}],
+    ],
+    "ido": [
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 2}, {"label": "B", "value": 8}], "diff": "?"}, {"k": "barbuilder", "story": "Link 2 and 8 by adding.", "target": {"mode": "compare", "bars": [{"label": "A", "value": 2}, {"label": "B", "value": 8}], "diff": "?", "k": "barmodel"}}],
+        [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 2, "total": 8}, {"k": "multchart", "col": 2}, {"k": "barbuilder", "story": "Link 2 and 8 by multiplying.", "target": {"mode": "equal", "groups": 4, "each": 2, "total": 8, "k": "barmodel"}}],
+        [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 6, "total": 12}, {"k": "numberline", "from": 0, "to": 15, "step": 3}, {"k": "barbuilder", "story": "What comes next? Find 2 answers.", "target": {"mode": "equal", "groups": 2, "each": 6, "total": 12, "k": "barmodel"}}],
+    ],
+    "wedo": [
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 4}, {"label": "B", "value": 12}], "diff": "?"}, {"k": "barbuilder", "story": "Link 4 and 12 in 2 ways.", "target": {"mode": "compare", "bars": [{"label": "A", "value": 4}, {"label": "B", "value": 12}], "diff": "?", "k": "barmodel"}}],
+        [{"k": "numberline", "from": 0, "to": 40, "step": 4}, {"k": "pvchart", "digits": "4", "cols": ["T", "O"]}],
+        [{"k": "multchart", "col": 3}, {"k": "ruletable", "rule": "× 3", "inputs": [2, 4, 6, 8], "outputs": [6, "?", "?", "?"]}, {"k": "functionmachine", "input": 2, "rules": ["× 3"], "output": "?"}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 10}, {"label": "B", "value": 100}], "diff": "?"}, {"k": "barbuilder", "story": "Circle all that are true for 10 and 100.", "target": {"mode": "compare", "bars": [{"label": "A", "value": 10}, {"label": "B", "value": 100}], "diff": "?", "k": "barmodel"}}],
+    ],
+    "youdo": [
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 5}, {"label": "B", "value": 15}], "diff": "?"}, {"k": "barbuilder", "story": "Link 5 and 15 by adding. Fill the boxes.", "target": {"mode": "compare", "bars": [{"label": "A", "value": 5}, {"label": "B", "value": 15}], "diff": "?", "k": "barmodel"}}],
+        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 5, "total": 15}, {"k": "multchart", "col": 5}, {"k": "barbuilder", "story": "Link 5 and 15 by multiplying. Fill the boxes.", "target": {"mode": "equal", "groups": 3, "each": 5, "total": 15, "k": "barmodel"}}],
+        [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 3, "total": 12}, {"k": "barbuilder", "story": "Complete.", "target": {"mode": "equal", "groups": 4, "each": 3, "total": 12, "k": "barmodel"}}, {"k": "equalgroups", "groups": 4, "each": 3, "total": 12}],
+        [{"k": "numberline", "from": 0, "to": 40, "step": 5}, {"k": "numberline", "from": 0, "to": 40, "step": 5, "marks": [5, 10]}],
+        [{"k": "multchart", "col": 4}, {"k": "ruletable", "rule": "× 4", "inputs": [3, 6, 9, 12], "outputs": [12, "?", "?", "?"]}, {"k": "functionmachine", "input": 3, "rules": ["× 4"], "output": "?"}],
+        [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 6, "total": 24}, {"k": "barbuilder", "story": "Which is true for 6 and 24? Circle.", "target": {"mode": "equal", "groups": 4, "each": 6, "total": 24, "k": "barmodel"}}, {"k": "equalgroups", "groups": 4, "each": 6, "total": 24}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 4}, {"label": "B", "value": 20}], "diff": "?"}, {"k": "barbuilder", "story": "True or false? Circle.", "target": {"mode": "compare", "bars": [{"label": "A", "value": 4}, {"label": "B", "value": 20}], "diff": "?", "k": "barmodel"}}],
+        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 6, "total": 18}, {"k": "numberline", "from": 0, "to": 20, "step": 2}, {"k": "barbuilder", "story": "Mo says the next number in 2, 6 is 10. Amir says 18. Who is right? Explain.", "target": {"mode": "equal", "groups": 3, "each": 6, "total": 18, "k": "barmodel"}}],
+    ],
+    "exit": [
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 3}, {"label": "B", "value": 9}], "diff": "?"}, {"k": "barbuilder", "story": "Link 3 and 9 in 2 ways.", "target": {"mode": "compare", "bars": [{"label": "A", "value": 3}, {"label": "B", "value": 9}], "diff": "?", "k": "barmodel"}}],
+        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 21, "total": 63}, {"k": "numberline", "from": 0, "to": 70, "step": 7, "marks": [7, 21]}, {"k": "multchart", "col": 3}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 72, "rows": 12}, {"k": "array", "rows": 6, "cols": 12, "split": 10}),
+        ({"k": "fractionstrips", "dens": [1, 4, 8], "line": "6/8"}, {"k": "fractionbar", "den": 8, "shaded": 6}),
+        ({"k": "pvchart", "digits": "4,358", "cols": ["Th", "H", "T", "O"]}, {"k": "column", "op": "+", "a": "4,358", "b": "2,764", "mode": "steps"}),
+        ({"k": "pvchart", "digits": "4,567,890"}, {"k": "numberline", "from": 4000000, "to": 5000000, "step": 100000, "labels": "ends", "marks": [4500000, 4567890]}),
+    ],
+    "prereq": [
+        ({"k": "equalgroups", "groups": 6, "each": 5, "total": 30}, {"k": "barmodel", "mode": "equal", "groups": 6, "each": 5, "total": 30}),
+        ({"k": "equalgroups", "groups": 4, "each": 2, "total": 8}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 2, "total": 8}),
+        ({"k": "numberline", "from": 0, "to": 20, "step": 4, "marks": [4, 8, 12]}, {"k": "hundred", "start": 1, "end": 100, "shade": [4, 8, 12], "hide": [16]}),
+    ],
+    "ido": [
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 2}, {"label": "B", "value": 8}], "diff": "?"}, {"k": "barbuilder", "story": "Link 2 and 8 by adding.", "target": {"mode": "compare", "bars": [{"label": "A", "value": 2}, {"label": "B", "value": 8}], "diff": "?", "k": "barmodel"}}),
+        ({"k": "equalgroups", "groups": 4, "each": 2, "total": 8}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 2, "total": 8}),
+        ({"k": "equalgroups", "groups": 2, "each": 6, "total": 12}, {"k": "numberline", "from": 0, "to": 15, "step": 3, "marks": [3, 6]}),
+    ],
+    "wedo": [
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 4}, {"label": "B", "value": 12}], "diff": "?"}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 4, "total": 12}),
+        ({"k": "pvchart", "digits": "4", "cols": ["T", "O"]}, {"k": "numberline", "from": 0, "to": 40, "step": 4, "marks": [4, 12]}),
+        ({"k": "ruletable", "rule": "× 3", "inputs": [2, 4, 6, 8], "outputs": [6, "?", "?", "?"]}, {"k": "multchart", "col": 3}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 10}, {"label": "B", "value": 100}], "diff": "?"}, {"k": "barmodel", "mode": "equal", "groups": 10, "each": 10, "total": 100}),
+    ],
+    "youdo": [
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 5}, {"label": "B", "value": 15}], "diff": "?"}, {"k": "barbuilder", "story": "Link 5 and 15 by adding. Fill the boxes.", "target": {"mode": "compare", "bars": [{"label": "A", "value": 5}, {"label": "B", "value": 15}], "diff": "?", "k": "barmodel"}}),
+        ({"k": "equalgroups", "groups": 3, "each": 5, "total": 15}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 5, "total": 15}),
+        ({"k": "equalgroups", "groups": 4, "each": 3, "total": 12}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 3, "total": 12}),
+        ({"k": "numberline", "from": 0, "to": 40, "step": 5, "marks": [5, 10]}, {"k": "numberline", "from": 0, "to": 40, "step": 5}),
+        ({"k": "ruletable", "rule": "× 4", "inputs": [3, 6, 9, 12], "outputs": [12, "?", "?", "?"]}, {"k": "multchart", "col": 4}),
+        ({"k": "equalgroups", "groups": 4, "each": 6, "total": 24}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 6, "total": 24}),
+        ({"k": "equalgroups", "groups": 3, "each": 3, "total": 9}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 3, "total": 9}),
+        ({"k": "equalgroups", "groups": 3, "each": 6, "total": 18}, {"k": "numberline", "from": 0, "to": 20, "step": 2, "marks": [2, 6]}),
+    ],
+    "exit": [
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 3}, {"label": "B", "value": 9}], "diff": "?"}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 3, "total": 9}),
+        ({"k": "pvchart", "digits": "7", "cols": ["T", "O"]}, {"k": "numberline", "from": 0, "to": 70, "step": 7, "marks": [7, 21]}),
+    ],
+})
