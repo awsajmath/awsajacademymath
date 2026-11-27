@@ -295,3 +295,6 @@ L["warm4_guides"] = [
                    "“Start with the biggest coin. Count on.”", "Check: 85 dh is less than QR 1 (100 dh).", [{"k": "coins", "coins": [50, 25, 10], "grade": "Grade 2", "total": False}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 3 CCSS: 2-digit x 1-digit written methods (34 x 6) are Grade 4 (4.NBT.B.5)."

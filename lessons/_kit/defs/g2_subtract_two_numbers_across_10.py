@@ -293,7 +293,7 @@ for p, g in zip(L["exit"], [
 # ---------- Spaced warm-up: 4 large boxes, boxes 1-2 easier, 3-4 harder (Tim, 24 Nov, Q1, Q2, Q11).
 L["warm4"] = [
     dict(q='<p class="big">13 − 6 =</p>', a="7", slide="13 − 6 = ___", strand="Subtract", when="fluency", calc=True),
-    dict(q=f'What fraction is shaded?<div class="vis">{frac_pic("rect", 2, 1, s=60)}</div>{choices(["1/2", "1/4"])}', a="one half",
+    dict(q=f'How much is shaded?<div class="vis">{frac_pic("rect", 2, 1, s=60)}</div>{choices(["one half", "one quarter"])}', a="one half",   # off-grade audit 27 Nov: words, not 1/2 (3.NF.A.1)
          slide="What fraction is shaded: one half or one quarter?", strand="Fractions", when="last term", calc=False),
     dict(q=f'Count in 50s.<p class="frame">50, 100, {BOX}</p>', a="150",
          slide="Count in 50s: 50, 100, ___", strand="Count in 50s", when="last month", calc=False),

@@ -269,3 +269,6 @@ warm_guides(L, [
          support=S(["Build 82 with rods and cubes.", "Take away 4 rods. Count: 42."], ["Draw 8 sticks and 2 dots.", "Cross out 4 sticks."],
                    "“Only the tens change.”", [BUN(42)])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Perimeter is Grade 3 (3.MD.D.8)."

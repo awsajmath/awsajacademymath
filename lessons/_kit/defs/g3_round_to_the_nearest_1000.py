@@ -290,3 +290,6 @@ done(L, warm=[
     ],
     "exit": [r1000(5300), three(2904)],
 })
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 3 CCSS: Rounding to the nearest 1,000 is Grade 4 (4.NBT.A.3); Grade 3 rounds to 10 or 100 (3.NBT.A.1)."

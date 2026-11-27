@@ -671,3 +671,6 @@ L["youdo"] = [L["youdo"][i] for i in (0, 2, 1, 6, 5, 3, 7, 4)]
 L["youdo"][3]["stars"] = 2      # explain why (Tiny): the first ★★ stays on the sheet
 L["youdo"][7]["stars"] = 3      # crossing a whole on the number line
 L["exit"] = L["exit"][::-1]     # crossing a whole first: only the first exit problem fits in half a page
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 3 CCSS: Adding fractions and mixed numbers is Grade 4 (4.NF.B.3a, c)."

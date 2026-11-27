@@ -248,6 +248,9 @@ L["warm4_guides"] = [
                    "“A circle has no corners.”", [{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["vertices"]}])),
 ]
 
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Subtracting from a teen number is Grade 1 (1.OA.C.6); Kindergarten subtracts within 10."
+
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
 # 8 - 3 = 5, so 18 - 3 = 15: the double ten frame (a full ten and the ones; cover the ten, take from the ones) first;
 # the same number as 1 ten bundle and loose ones (take only loose ones away; the ten stays) second; the two hops back on

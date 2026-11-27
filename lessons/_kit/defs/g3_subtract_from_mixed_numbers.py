@@ -331,3 +331,6 @@ done(L, warm=[
         brk(2, 3, 5, 4),
     ],
 })
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 3 CCSS: Subtracting from mixed numbers is Grade 4 (4.NF.B.3c)."

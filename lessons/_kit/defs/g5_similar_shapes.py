@@ -275,3 +275,6 @@ _support(L, {
          tier2="Fraction strips in quarters.", watch="Writing 3/8. Response: “The parts stay quarters.”", tools=[{"k": "fractionbar", "den": 4, "shaded": 3}],
          support=SC(["Take 1 quarter strip and 2 quarter strips: 3 quarters."], ["Bar in 4 parts: shade 1, then 2 more."], "“We count the parts.”", [{"k": "fractionbar", "den": 4, "shaded": 3}])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 5 CCSS: Similar shapes are Grade 7-8 (7.G.A.1, 8.G.A.4)."

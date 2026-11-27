@@ -257,6 +257,9 @@ L["warm4_guides"] = [
                   "“69, then the next ten: 70.”", [{"k": "bundles", "tens": 6, "ones": 9}])),
 ]
 
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Sharing equally is division (3.OA.A.2)."
+
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
 # Sharing: the total and the number of plates are known, how many on each plate is the "?". Dealing one by one (planned
 # sharemat, "one for you, one for you") is the structure; equal groups on plates is the built picture of the page; the

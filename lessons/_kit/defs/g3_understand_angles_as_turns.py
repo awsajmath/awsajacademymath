@@ -292,3 +292,6 @@ L["warm4_guides"] = [
                   "“481 is past 450, so it rounds to 500.”", "Round 81 to the nearest 100 first.", [{"k": "numberline", "from": 400, "to": 500, "step": 10, "labels": "all", "marks": [481]}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 3 CCSS: Angles as turns are Grade 4 (4.MD.C.5)."

@@ -249,8 +249,8 @@ WARM4 = [
     wcalc("9 × 3 =", "27", "Multiplication facts", "fluency"),
     Wm(wq("Count the money.", coins_svg([100, 50, 10], grade="Grade 3"), "QR {B} and {B} dh"), "QR 1 and 60 dh",
        "Count the money: QR 1 note, 50 dh, 10 dh. QR ___ and ___ dh", "Money", "last term"),
-    Wm(wq("Round 3,462 to the nearest 1,000.", None, "{B}"), "3,000", "Round 3,462 to the nearest 1,000.", "Rounding", "last month"),
-    wcalc("3,648 + 2,475 =", "6,123", "Addition (4-digit)", "last week"),
+    Wm(wq("Round 462 to the nearest 100.", None, "{B}"), "500", "Round 462 to the nearest 100.", "Rounding", "last month"),   # off-grade audit 27 Nov: was round 3,462 to the nearest 1,000 (4.NBT.A.3)
+    wcalc("648 + 275 =", "923", "Addition (3-digit)", "last week"),   # off-grade audit 27 Nov: was 3,648 + 2,475 (4.NBT.B.4)
 ]
 upgrade(L, {
     "prereq": [
@@ -310,7 +310,7 @@ upgrade(L, {
              steps=["3 1/3 is just after 3.", "6 2/6 is just after 6.", "Different points: circle No. Write why."]),
     ],
 }, WARM4, "In this lesson we will find equivalent fractions on two number lines. Fractions at the same point are equal.",
-   "Multiplication chart for 9 × 3; QR coins and a note; a 0 to 10,000 number line for rounding; the column grid for 3,648 + 2,475.",
+   "Multiplication chart for 9 × 3; QR coins and a note; a 400 to 500 number line for rounding; the column grid for 648 + 275.",
    learn=dict(intro="In this part we learn 3 words: equivalent, equal divisions, line up.",
               point="A point on a number line shows how far a number is from 0. Two fractions at the same point are the same distance, so they have the same value, even with different numbers of parts."))
 yfinish(L)
@@ -339,12 +339,12 @@ done(L, warm=[
       "Count the note first, then the coins.", "Frame: “QR ___ and ___ dh.”", "Give play money: a QR 1 note, 50 dh and 10 dh.",
       "Writing 61 (counting each coin as 1). Response: “Read the number on each coin.”", [MON([1], [50, 10])],
       S(["Lay the note, then the coins.", "Count on the coins: 50, 60 dh."], ["Draw the note and 2 circles: 50 and 10.", "Write QR 1 and 60 dh."], "“The note is QR 1. The coins make 60 dh.”", [MON([1], [50, 10])])),
-    W("In this box we round 3,462 to the nearest 1,000.", ["3,462 is between 3,000 and 4,000.", "The hundreds digit is 4: less than 5, round down.", "3,000."],
-      "Find the 2 thousands on each side. Which is nearer?", "Frame: “3,462 is nearer ___.”", "Use a number line from 3,000 to 4,000.",
-      "Writing 3,500 or 4,000. Response: “Is 3,462 past the halfway, 3,500?”", [NL(3000, 4000, 100, labels=[3000, 3500, 4000], marks=[3462])],
-      S(["Make a floor line from 3,000 to 4,000. Stand on 3,462.", "Walk to the nearer end: 3,000."], ["Draw the line. Mark the halfway 3,500.", "3,462 is before halfway: round down."],
-        "“3,462 is nearer 3,000.”", [NL(3000, 4000, 100, labels=[3000, 3500, 4000], marks=[3462, 3500])])),
-    wadd(3648, 2475),
+    W("In this box we round 462 to the nearest 100.", ["462 is between 400 and 500.", "The tens digit is 6: 5 or more, round up.", "500."],
+      "Find the 2 hundreds on each side. Which is nearer?", "Frame: “462 is nearer ___.”", "Use a number line from 400 to 500.",
+      "Writing 400 or 460. Response: “Is 462 past the halfway, 450?”", [NL(400, 500, 10, labels=[400, 450, 500], marks=[462])],
+      S(["Make a floor line from 400 to 500. Stand on 462.", "Walk to the nearer end: 500."], ["Draw the line. Mark the halfway 450.", "462 is past halfway: round up."],
+        "“462 is nearer 500.”", [NL(400, 500, 10, labels=[400, 450, 500], marks=[462, 450])])),
+    wadd(648, 275),
 ], sup={
     "prereq": [
         S(["Fold a strip into 5 equal parts.", "Count the folds from 0: 1 fifth, 2 fifths, 3 fifths, 4 fifths."], ["Draw a 0 to 1 line in 5 jumps.", "Write each fifth under its mark."], "“Count the jumps in fifths.”", [NL(0, 1, den=5, labels="all")]),

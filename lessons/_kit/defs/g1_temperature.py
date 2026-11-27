@@ -6,6 +6,7 @@ numbered marks; a longer red line is warmer. Pictures are our own: big plain the
 Contexts fit Qatar (a hot day in Doha). No temperatures below 0.
 Test formats practised: multiple choice (a, b, c), True / False with "Explain", order numbers, a 2-step difference
 problem with its own working grid (multistep=True). Year build yb65."""
+import svg  # off-grade audit: base10 pictures for the warm-up
 from lessons import coins_svg
 from defs._yb65 import N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, nc, W, hthermo, hthermos
 from defs._k_w09 import trk
@@ -17,7 +18,7 @@ C = "°C"
 WARM4 = [
     calc("8 + 6 =", "14", "Addition facts", "fluency"),
     calc("Half of 14 =", "7", "Halving", "last week"),
-    Wm(wq("Count the money.", coins_svg([10, 5, 5]), "{B} dirhams"), "20 dirhams", "Count the coins: 10 dh, 5 dh, 5 dh.", "Money", "last month"),
+    Wm(wq("Count the tens and ones.", svg.base10(2, 0), "{B}"), "20", "Count the tens and ones: 2 tens.", "Place value", "last month"),   # off-grade audit 27 Nov: was a money box (money is 2.MD.C.8)
     Wm(wq("Count in 2s. What comes next?", trk([2, 4, 6, None], cell=70, h=60, fs=30)), "8", "2, 4, 6, ___", "Count in 2s", "last term"),
 ]
 
@@ -76,7 +77,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will read thermometers. Temperature is measured in degrees Celsius (°C)."
-finish_warm(L, WARM4, "Count on from 8 for box 1; share 14 cubes into 2 for box 2; touch each coin for box 3; count in 2s on a number line for box 4.")
+finish_warm(L, WARM4, "Count on from 8 for box 1; share 14 cubes into 2 for box 2; touch each rod, then each cube for box 3; count in 2s on a number line for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y2 · Spring · Block 4 · Step 9 · Temperature"
 L["guide_url"] = "https://drive.google.com/file/d/1AnKI-Y7YWwjHdkGE5yxShPsvUzXDrfBV/view"
@@ -85,7 +86,7 @@ L["guide"] = guide(
     dnm="work out the mark value FIRST (not always 1). Read the end of the red line. A longer red line is warmer.",
     model="A big thermometer next to a number line with the same marks.",
     avoid="Temperatures below 0 (later). Guessing a halfway value without counting the marks.",
-    strands=["addition facts (fluency)", "halving (last week)", "money (last month)", "count in 2s (last term)"],
+    strands=["addition facts (fluency)", "halving (last week)", "tens and ones (last month)", "count in 2s (last term)"],
     checks=["10, 20, 30, 40, 50.", "0, 2, 4, 6.", "25 is greater than 18."],
     gate="if children cannot read a marked number line counting in 2s, 5s and 10s, stay there. Count up a 0 to 20 line together.",
     vocab=[("temperature", "how hot or cold something is"), ("thermometer", "a tool that measures temperature"),
@@ -229,11 +230,11 @@ L["warm4_guides"] = [
           tools=[{"k": "equalgroups", "groups": 2, "each": 7, "total": 14}],
           support=_s(["Put 14 cubes in a line.", "Share them onto 2 plates, 1 each turn.", "Count 1 plate: 7."], ["Draw a bar of 14 split into 2 equal parts.", "Write 7 in each part."], "“7 and 7 make 14, so half of 14 is 7.”",
                      [{"k": "equalgroups", "groups": 2, "each": 7, "total": 14}, {"k": "barmodel", "mode": "share", "total": 14, "groups": 2, "each": "?", "answer": 7}])),
-    _gd26(intro="In this box we count money.", steps=["Start with the 10 dh coin: 10.", "Count on 5: 15.", "Count on 5: 20."], point="Count what each coin is worth, biggest first.",
-          ell="Frame: “There are ___ dirhams.”", tier2="Play coins to touch.", watch="Writing 3 (counted coins). Response: “What is each coin worth?”",
-          tools=[{"k": "coins", "coins": [10, 5, 5], "price": "20 dh"}],
-          support=_s(["Put out 10 dh, 5 dh and 5 dh coins.", "Touch each coin and count on: 10, 15, 20."], ["Draw a number line 0 to 20 in 5s.", "Jump 10, then 5, then 5."], "“We count the value of each coin, not the number of coins.”",
-                     [{"k": "coins", "coins": [10, 5, 5]}, {"k": "numberline", "from": 0, "to": 20, "step": 5, "jumps": [[0, 10, "+10"], [10, 15, "+5"], [15, 20, "+5"]]}])),
+    _gd26(intro="In this box we count tens and ones.", steps=["Count the rods in 10s: 10, 20.", "There are no ones.", "Write 20."],
+        point="A rod is 1 ten. Count the tens first, then count on the ones.", ell="Frame: “2 tens is 20.”",
+        tier2="Lay real rods and cubes on the picture.", watch="Counting every cube in a rod as 1. Response: “A rod is 1 ten. Say 10, 20.”",
+        tools=[{"k": "bundles", "tens": 2, "ones": 0}],
+          support=_s(["Take 2 ten rods.", "Count the rods in 10s, then count on the cubes."], ["Draw 2 sticks.", "Count the sticks in 10s, then the dots."], "“2 tens is 20.”", [{"k": "bundles", "tens": 2, "ones": 0}])),
     _gd26(intro="In this box we count in 2s.", steps=["Say 2, 4, 6.", "Add 2 more.", "Write 8."], point="Counting in 2s adds 2 each time.",
           ell="Frame: “After 6 comes ___.”", tier2="Number line in 2s.", watch="Writing 7. Response: “Jump 2, not 1.”",
           tools=[{"k": "numberline", "from": 0, "to": 10, "step": 2, "jumps": [[2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"]]}],

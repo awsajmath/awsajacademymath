@@ -27,7 +27,7 @@ L = dict(
     ican="I can use a fact I know to find a related fact with tens.",
     ccss="1.OA.B.4, 1.NBT.C.4, 1.NBT.C.6",
     wrm="WRM Year 2 · Autumn Block 2 · Step 3",
-    warm_domains=["Add", "Money", "Place value", "Add tens"],
+    warm_domains=["Add", "Place value", "Place value", "Add tens"],
     warm=[],
     prereq=[
         dict(q=f'<p class="big">3 + 5 = {SBOX}</p>', a="8", slide="3 + 5 = ___"),
@@ -176,11 +176,11 @@ for p, g in zip(L["exit"], [
 
 finish(L, "In this lesson we will use a fact we know to find related facts with tens.",
        [W(big("9 + 1 ="), "10", "9 + 1 = ___", "Add", "fluency", calc=True),
-        W(f'Count the money.<div class="vis">{coins_row(4, 5, r=26)}</div><p class="big">{BOX} dirhams</p>', "20 dirhams", "How much money? 4 coins of 5 dh.", "Money", "last term"),
+        W(f'Count the tens and ones.<div class="vis">{svg.base10(2, 0)}</div><p class="big">{BOX}</p>', "20", "Count the tens and ones: 2 tens.", "Place value", "last term"),   # off-grade audit 27 Nov: was a money box (money is 2.MD.C.8)
         W(f'Circle the <b>greater</b> number.{choices([39, 93])}', "93", "Circle the greater number: 39 or 93.", "Compare", "last month"),
         W(big("16 + 4 ="), "20", "16 + 4 = ___", "Add to the next 10", "last week", calc=True)],
-       "add, money, compare, add to the next 10",
-       "Read every box aloud. Let students point first. Help: a ten frame for 9 + 1; count the coins in 5s; compare the tens first; fill the ten for 16 + 4.",
+       "add, tens and ones, compare, add to the next 10",
+       "Read every box aloud. Let students point first. Help: a ten frame for 9 + 1; count the rods and cubes; compare the tens first; fill the ten for 16 + 4.",
        {})
 
 L["youdo"][6], L["youdo"][7] = L["youdo"][7], L["youdo"][6]    # the 2-step story stays on the sheet (first ★★★), with its grid
@@ -249,11 +249,10 @@ L["warm4_guides"] = [
         ell="Frame: “9 and 1 is ___.”", tier2="Fill a ten frame.", watch="Writing 91. Response: “1 more than 9.”", tools=[{"k": "tenframe", "count": 10}],
         support=S(["Put 9 counters on a ten frame.", "Add 1: the frame is full."], ["Draw a ten frame with 9 dots.", "Draw 1 more: 10."], "“9 and 1 fill the frame.”",
                   [{"k": "tenframe", "count": 10}, PW(10, 9, 1)])),
-    _gd(intro="In this box we count the money.", steps=["Each coin is 5 dh.", "Count in 5s: 5, 10, 15, 20.", "Write 20."],
-        point="All the coins are the same, so we count in 5s: 4 coins of 5 dh is 20 dirhams.", ell="Frame: “There are ___ dirhams.”",
-        tier2="Count real 5 dh coins.", watch="Writing 4 (the coins). Response: “Each coin is 5 dirhams.”", tools=[{"k": "coins", "coins": [5, 5, 5, 5]}],
-        support=S(["Lay out 4 coins of 5 dh.", "Count in 5s: 5, 10, 15, 20."], ["Draw 4 circles. Write 5 in each.", "Write 5, 10, 15, 20 under them."],
-                  "“We count the value, not the coins.”", [{"k": "coins", "coins": [5, 5, 5, 5]}, {"k": "numberline", "from": 0, "to": 25, "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"]]}])),
+    _gd(intro="In this box we count tens and ones.", steps=["Count the rods in 10s: 10, 20.", "There are no ones.", "Write 20."],
+        point="A rod is 1 ten. Count the tens first, then count on the ones.", ell="Frame: “2 tens is 20.”",
+        tier2="Lay real rods and cubes on the picture.", watch="Counting every cube in a rod as 1. Response: “A rod is 1 ten. Say 10, 20.”",
+        tools=[{"k": "bundles", "tens": 2, "ones": 0}]),
     _gd(intro="In this box we compare 39 and 93.", steps=["Look at the tens: 3 and 9.", "9 tens is more.", "Circle 93."],
         point="We compare the tens first: 93 has 9 tens, 39 has only 3 tens.", ell="Frame: “___ is greater than ___.”", tier2="Build both with rods and cubes.",
         watch="Circling 39 (9 ones). Response: “Look at the tens first.”", tools=[{"k": "compare", "a": 39, "b": 93}],

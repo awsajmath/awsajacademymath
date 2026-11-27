@@ -259,3 +259,6 @@ _support(L, {
          support=SC(["Share 8 counters into 4 cups: 2 each. Take 3 cups: 6."], ["Bar of 8 in 4 parts; shade 3."], "“3/4 × 8 means 3 quarters of 8.”",
                     [{"k": "barmodel", "mode": "share", "total": 8, "groups": 4, "each": 2}, {"k": "fractionbar", "den": 4, "shaded": 3}])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 5 CCSS: Vertical (vertically opposite) angles are Grade 7 (7.G.B.5)."

@@ -281,3 +281,6 @@ L["warm4_guides"] = [
 # ---- 27 Nov (player QA gaps): each warm-up box shows its own wording, tools and support card (L['warm4_guides'])
 from defs._g2gap import close_gaps  # noqa: E402
 close_gaps(L)
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Comparing fractions is Grade 3 (3.NF.A.3d)."

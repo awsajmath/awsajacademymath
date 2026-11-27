@@ -287,3 +287,6 @@ L["warm4_guides"] = [
                  "“Past the middle, round up.”", "Round 26 to the nearest 10 first.", [{"k": "numberline", "from": 200, "to": 300, "step": 10, "marks": [250, 260]}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 3 CCSS: Plotting vertices with coordinates (2, 3) is Grade 5 (5.G.A.1)."

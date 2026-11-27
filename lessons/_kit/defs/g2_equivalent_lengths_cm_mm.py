@@ -265,3 +265,6 @@ L["warm4_guides"] = [
        watch="Writing 51. Response: “Add 1 ten, not 1 one.”", tools=[{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [60]}],
        support=S(["Lay 3 rods. Add 1 rod at a time: 40, 50, 60."], ["Number line in 10s. Jump from 50 to 60."], "“Each rod is 1 more ten.”", [{"k": "bundles", "tens": 6, "ones": 0}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Converting centimetres and millimetres is Grade 4-5 (4.MD.A.1, 5.MD.A.1); millimetres are not a Grade 2 unit."

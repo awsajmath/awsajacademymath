@@ -240,6 +240,9 @@ L["warm4_guides"] = [
                   "“Double 4 is 4 and 4 more: 8.”", [{"k": "fingers", "n": 8}])),
 ]
 
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Halves are Grade 1 (1.G.A.3, shapes only); a half of a set of objects is later still (3.NF)."
+
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
 # Halves of a group are 2 EQUAL groups. Equal: the 2 hoops (equal groups, the page's picture), then the two groups
 # matched 1 to 1 (planned matchline: none left over), then 2 cube towers the same height. Not equal (Tiny's "2 groups"):

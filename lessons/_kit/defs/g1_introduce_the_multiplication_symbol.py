@@ -277,3 +277,6 @@ L["warm4_guides"] = [
                      say="“3 tens and 2 tens is 5 tens.”", tools=[{"k": "bundles", "tens": 3, "ones": 0}, {"k": "numberline", "from": 0, "to": 50, "step": 10, "labels": "all", "jumps": [[30, 40, "+10"], [40, 50, "+10"]]}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 1 CCSS: The multiplication sign and products are Grade 3 (3.OA.A.1)."

@@ -273,3 +273,6 @@ _warm(L, [
                     visual=["Draw the column method with the exchanges."], say="“No tens to exchange, so we go to the hundreds first.”",
                     tools=[{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 605}])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 4 CCSS: Roman numerals are not in the Common Core (K-8)."

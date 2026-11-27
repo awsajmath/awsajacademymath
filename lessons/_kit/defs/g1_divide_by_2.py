@@ -250,3 +250,6 @@ warm_guides(L, [
       "Frame: “4 tens and 2 tens is 6 tens.”", "Build 43 and add 2 rods.", "Writing 45 (added 2 ones). Response: “20 is 2 tens.”", [BUN(43), HUND([43, 53, 63])],
       S(["Build 43 with rods and cubes.", "Add 2 rods. Count in 10s from 43: 53, 63."], ["Find 43 on a hundred square.", "Go down 2 rows: 63."], "“Only the tens change.”", [BUN(63), HUND([43, 53, 63])])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 1 CCSS: Division is Grade 3 (3.OA.A.2, 3.OA.C.7)."

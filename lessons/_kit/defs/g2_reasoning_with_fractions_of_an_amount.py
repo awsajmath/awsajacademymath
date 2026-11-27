@@ -292,3 +292,6 @@ warm(L, [
        S(["Set a toy clock to 4 o’clock. Move the long hand to 3.", "Count in 5s: 5, 10, 15. 4:15."], ["Draw a clock. Shade the quarter from 12 to 3."],
          "“15 minutes past 4 is 4:15.”", [CLK("4:15", digital=True, hands=True)])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Fractions of an amount are beyond Grade 2 (3.NF.A.1, 4.NF.B.4)."

@@ -296,3 +296,6 @@ L["warm4_guides"] = [
           tools=[{"k": "clock", "time": "3:00", "to": "4:00"}],
           support=S(["Turn the minute hand once around. Count in 5s."], ["Write 5, 10 … 60 by the numbers on a clock drawing."], "“Once around is 60 minutes.”", [{"k": "convert", "pair": "h-min", "rows": [1]}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Subtracting fractions is Grade 4 (4.NF.B.3a)."

@@ -444,3 +444,6 @@ done(L, warm=[
         m2i(3, 1, 4, "Teddy counted only 1 whole."),
     ],
 })
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 3 CCSS: Converting mixed numbers is Grade 4 (4.NF.B.3b-c)."

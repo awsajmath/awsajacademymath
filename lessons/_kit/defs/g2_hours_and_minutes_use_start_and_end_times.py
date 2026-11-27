@@ -242,3 +242,6 @@ close_gaps(L, {
          ell="Frame: “1 day = ___ hours.”", tier2="Count the hours on a clock twice.", watch="Writing 12. Response: “The clock goes round twice in a day.”", tools=[CONV("d-h", [1])],
          support=S(["Move the hour hand round a clock twice. Count: 24."], ["Draw 2 clocks: a.m. and p.m. 12 + 12."], "“2 lots of 12 hours.”", [CONV("d-h", [1])])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Elapsed time is Grade 3 (3.MD.A.1)."

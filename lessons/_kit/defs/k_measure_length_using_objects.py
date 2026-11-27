@@ -443,6 +443,9 @@ L["warm4_guides"] = [
                   "“4 and 2 more is 6.”", [{"k": "tenframe", "count": 6}, {"k": "partwhole", "whole": 6, "parts": [4, 2]}])),
 ]
 
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Measuring with length units (cubes, clips) is Grade 1 (1.MD.A.2); Kindergarten compares lengths directly (K.MD.A.2)."
+
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
 # Measure with units (cubes or clips laid end to end, no gaps, from the start) first; then a real cube train of that
 # length; then the hops of one unit on a number line (each cube is one hop: the bridge to a ruler later).

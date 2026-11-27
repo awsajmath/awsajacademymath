@@ -362,3 +362,6 @@ L["warm4_guides"] = [
                   "“First all the cakes, then take away.”", "Do step 1 and check it before step 2.", [{"k": "array", "rows": 4, "cols": 6, "showTotal": True}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 3 CCSS: Converting improper fractions to mixed numbers is Grade 4 (4.NF.B.3b-c)."

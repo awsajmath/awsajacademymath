@@ -302,6 +302,9 @@ L["warm4_guides"] = [
                   "“Start at 7. Count on 2.”", [{"k": "tenframe", "count": 9}, {"k": "numbertrack", "from": 0, "to": 10, "marker": 7}])),
 ]
 
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Adding equal groups (repeated addition) is Grade 2 (2.OA.C.4)."
+
 # ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
 # this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
 from lessons import set_best, set_support_tools  # noqa: E402

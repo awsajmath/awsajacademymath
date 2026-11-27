@@ -300,3 +300,6 @@ _add_support(L, {
              _S(["Take strips of 3, 5 and 8 parts.", "Cover all the parts of each: always the whole strip."], ["Draw 3 bars. Shade every part.", "Each one is 1 whole."], "“n out of n parts is 1 whole.”",
                 [FBT(5, 5), FBT(8, 8)])],
 })
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Decomposing a fraction into a sum of fractions is Grade 4 (4.NF.B.3b)."

@@ -1,0 +1,409 @@
+/* A+ "Calm stage with tabs" (lessons/_kit/handoff/team/APLUS.md). Loaded by player.js only when the new layout is on
+   (⚙ Settings → New layout, or ?layout=aplus). Every rule starts with html.aplus, so the old layout is untouched.
+   Layout: header (64 px) · the stage (the current problem, fitted into the free space) · ONE side deck on the right with
+   tabs (📘 Guide, 🧩 Support, ☰ Contents, then up to 5 tools) · the bottom bar (92 px: Navigate · Teach · ★ Best tools). */
+html.aplus{--ap-hdr:64px;--ap-bar:92px;--tap:56px;--ease:cubic-bezier(.2,.7,.2,1);
+  --c-bg:#F3F1EC;--c-stage:#E9E6DF;--c-panel:#fff;--c-panel2:#F7F5F1;--c-ink:#1C2733;--c-mute:#55606C;--c-line:#DDD8CE;
+  --c-acc:#1F4E8C;--c-acc-soft:#E6EEF8;--c-tabbar:#E6E2D9;--c-tabtxt:#38424D;--c-cl:#F4F2EE;--c-lbl:#5F5547;
+  --c-star:#7E5310;--c-star-soft:#FFF4DC;--c-sup:#F2FAF4;--c-sup-line:#9CCBA8;--c-sup-ink:#1B6130;
+  --c-hover:rgba(0,0,0,.05);--c-x-hover:#FDE3E1;--c-x-ink:#B42318;--c-scrim:rgba(15,23,42,.25);
+  --c-tool-h:#2E3A46;--c-tool-ht:#fff;
+  --shadow:0 10px 30px rgba(20,30,45,.16),0 2px 6px rgba(20,30,45,.08)}
+html.aplus[data-theme=dark]{
+  --c-bg:#0F1419;--c-stage:#0B0F13;--c-panel:#1A2129;--c-panel2:#222B35;--c-ink:#E6EBF0;--c-mute:#A7B2BE;--c-line:#36424F;
+  --c-acc:#8AB8F5;--c-acc-soft:#1F3552;--c-tabbar:#11171E;--c-tabtxt:#C3CCD6;--c-cl:#212A34;--c-lbl:#A7B2BE;
+  --c-star:#F0C060;--c-star-soft:#3A2F14;--c-sup:#14241A;--c-sup-line:#3C6B4A;--c-sup-ink:#86D9A0;
+  --c-hover:rgba(255,255,255,.08);--c-x-hover:#4A1D1A;--c-x-ink:#FFB4AB;--c-scrim:rgba(0,0,0,.5);
+  --c-tool-h:#0B0F13;--c-tool-ht:#E6EBF0;
+  --shadow:0 10px 30px rgba(0,0,0,.55),0 2px 6px rgba(0,0,0,.4);color-scheme:dark}
+html.aplus body{background:var(--c-stage)}
+html.aplus #stage{color:#111}
+/* until aplus.js has built its chrome, the old bars stay hidden (no flash) */
+html.aplus-boot #bar,html.aplus-boot #navbar,html.aplus-boot #guide,html.aplus-boot #penpal,html.aplus-boot #wrap,html.aplus-boot #sheet{visibility:hidden}
+/* the old furniture the new layout replaces (its buttons stay in the page: the new ones press them) */
+html.aplus #bar,html.aplus #navbar,html.aplus #penpal,html.aplus #mgPal,html.aplus #more,html.aplus #dockMenu,html.aplus #dockStrip{display:none!important}
+html.aplus .panel .ph .dz,html.aplus .panel .ph .dk,html.aplus .panel .ph .dks{display:none!important}
+html.aplus .dk-dim{display:none!important}
+html.aplus.theming body,html.aplus.theming body *{transition:background-color .2s ease,color .2s ease,border-color .2s ease!important}
+html.aplus[data-dim] #stage,html.aplus[data-dim] .spage{filter:brightness(.8)}
+html.aplus .ap-ui{font-family:Lexend,'Segoe UI',sans-serif;color:var(--c-ink);-webkit-tap-highlight-color:transparent}
+html.aplus .ap-ui button{font-family:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+html.aplus .ap-ui button:focus-visible{outline:3px solid #F2B705;outline-offset:2px}
+html.aplus .ap-ui button[disabled]{opacity:.38;cursor:default}
+@media (prefers-reduced-motion:reduce){html.aplus *{transition-duration:0ms!important;animation-duration:0ms!important}}
+
+/* ---------- generic touch buttons */
+html.aplus .ap-ib{width:var(--tap);height:var(--tap);border-radius:14px;border:2px solid transparent;background:transparent;font-size:24px;display:inline-flex;
+  align-items:center;justify-content:center;position:relative;transition:background .15s,border-color .15s,transform .1s;flex:none;padding:0;line-height:1}
+html.aplus .ap-ib:hover{background:var(--c-hover)}
+html.aplus .ap-ib:active{transform:scale(.95)}
+html.aplus .ap-ib.on{background:var(--c-acc-soft);border-color:var(--c-acc)}
+html.aplus .ap-ib small{position:absolute;bottom:1px;left:0;right:0;font-size:10px;font-weight:700;letter-spacing:.02em;color:var(--c-mute);text-align:center}
+html.aplus .ap-btn{min-height:var(--tap);min-width:var(--tap);padding:0 16px;border-radius:14px;border:2px solid var(--c-line);background:var(--c-panel);
+  font-weight:700;font-size:17px;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:background .15s,border-color .15s;flex:none;white-space:nowrap}
+html.aplus .ap-btn:hover{background:var(--c-hover)}
+html.aplus .ap-btn.primary{background:var(--c-acc);border-color:var(--c-acc);color:#fff}
+html.aplus[data-theme=dark] .ap-btn.primary{color:#0B0F13}
+html.aplus .ap-seg{display:inline-flex;background:rgba(0,0,0,.06);border-radius:14px;padding:3px;gap:3px;flex:none}
+html.aplus[data-theme=dark] .ap-seg{background:rgba(255,255,255,.07)}
+html.aplus .ap-seg button{min-height:52px;min-width:56px;padding:0 14px;border:0;border-radius:11px;background:transparent;font-weight:700;font-size:17px;color:var(--c-mute);transition:background .2s var(--ease),color .2s;white-space:nowrap}
+html.aplus .ap-seg button.on{background:var(--c-panel);color:var(--c-ink);box-shadow:0 1px 4px rgba(0,0,0,.15)}
+html.aplus[data-theme=dark] .ap-seg button.on{background:var(--c-panel2)}
+
+/* ---------- header */
+html.aplus #aphdr{position:fixed;left:0;right:0;top:0;height:var(--ap-hdr);display:flex;align-items:center;gap:8px;padding:0 10px;background:var(--c-panel);border-bottom:1px solid var(--c-line);z-index:40}
+html.aplus #aphdr .ttl{display:flex;align-items:baseline;gap:10px;min-width:0;overflow:hidden;flex:1 1 auto}
+html.aplus #aphdr .ttl b{font-size:21px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html.aplus #aphdr .ttl span{color:var(--c-mute);font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html.aplus #aphdr .ap-btn{background:var(--c-panel);color:var(--c-ink);border-color:var(--c-line)}
+html.aplus #aphdr .ap-btn.primary{background:var(--c-acc);border-color:var(--c-acc);color:#fff}
+html.aplus[data-theme=dark] #aphdr .ap-btn.primary{color:#0B0F13}
+html.aplus #apTheme{border:2px solid var(--c-line);font-size:24px}
+html.aplus #apHdrAns[hidden],html.aplus #apHdrXp[hidden]{display:none}
+
+/* ---------- the stage area (between the header and the bar) */
+html.aplus #wrap{position:fixed!important;left:0!important;right:0!important;top:var(--ap-hdr)!important;bottom:var(--ap-bar)!important;inset:var(--ap-hdr) 0 var(--ap-bar) 0!important;display:block!important;overflow:hidden;background:var(--c-stage)}
+html.aplus body.sheetmode #wrap{display:none!important}
+html.aplus #stage{position:absolute!important;left:0;top:0;transform-origin:0 0!important;box-shadow:0 4px 22px rgba(0,0,0,.22)}
+html.aplus #stage.ap-anim{transition:transform .22s var(--ease)}
+/* a focused box on a slide with several problems: the frame sits outside it, the rest of the slide is dimmed */
+html.aplus #stage.ap-focus .picked{animation:none}
+html.aplus #apHole{position:absolute;z-index:3;pointer-events:none;border-radius:16px;box-shadow:0 0 0 4000px rgba(30,41,59,.28);opacity:0;transition:opacity .2s var(--ease)}
+html.aplus #apHole.on{opacity:1}
+html.aplus body.popopen #apHole{display:none}
+/* the student sheet and the PDF: one page column moved by the camera (no scroll bars) */
+html.aplus #sheet,html.aplus #appdf{position:fixed!important;left:0!important;right:0!important;top:var(--ap-hdr)!important;bottom:var(--ap-bar)!important;overflow:hidden!important;padding:0!important;background:var(--c-stage)!important;touch-action:none}
+html.aplus #appdf{display:none;z-index:1}
+html.aplus body.ap-v-pdf #appdf{display:block}
+html.aplus body.ap-v-pdf #sheet{visibility:hidden!important;pointer-events:none}
+html.aplus .apcam{position:absolute;left:0;top:0;width:794px;transform-origin:0 0;will-change:transform}
+html.aplus .apcam.ap-anim{transition:transform .22s var(--ease)}
+html.aplus .apcam .spage{width:794px!important;margin:0 0 28px!important}
+html.aplus .apcam .spage .plabel{color:var(--c-mute);right:0}
+html.aplus #sheet .sheetmsg,html.aplus #appdf .sheetmsg{color:var(--c-ink);padding:40px;font:18px Lexend,sans-serif}
+html.aplus .apfocus{position:absolute;border:3px solid #FFC400;border-radius:10px;pointer-events:none;box-sizing:border-box;z-index:2}
+html.aplus body.ap-free .sfocus,html.aplus body.ap-free .apfocus{opacity:.55}
+html.aplus body.ap-panning #sheet,html.aplus body.ap-panning #appdf{cursor:grabbing}
+html.aplus body:not(.inking):not(.mg-on) #sheet,html.aplus body:not(.inking):not(.mg-on) #appdf{cursor:grab}
+html.aplus body.ap-fade #wrap,html.aplus body.ap-fade #sheet,html.aplus body.ap-fade #appdf{opacity:0}
+html.aplus #wrap,html.aplus #sheet,html.aplus #appdf{transition:opacity .2s var(--ease)}
+
+/* ---------- camera column (sheet, PDF, and a slide with several boxes) */
+html.aplus #apCam{position:fixed;left:0;top:var(--ap-hdr);bottom:var(--ap-bar);width:80px;z-index:24;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;
+  background:var(--c-panel);border-right:1px solid var(--c-line);transform:translateX(-100%);opacity:0;pointer-events:none;transition:transform .22s var(--ease),opacity .2s var(--ease)}
+html.aplus #apCam.on{transform:none;opacity:1;pointer-events:auto}
+html.aplus #apCam .ap-ib{width:64px;height:58px;font-size:24px}
+html.aplus #apCam .ap-ib.on{border-color:var(--c-acc);background:var(--c-acc-soft)}
+html.aplus #apCam .cellb{font-size:20px;font-weight:700}
+html.aplus #apCam .pg{font-size:13px;color:var(--c-mute);font-weight:700;text-align:center;line-height:1.2}
+html.aplus #apCam hr{width:44px;border:0;border-top:1px solid var(--c-line);margin:2px 0}
+
+/* ---------- the side deck */
+html.aplus #apdeck{position:fixed;top:var(--ap-hdr);right:0;bottom:var(--ap-bar);z-index:30;background:var(--c-panel);border-left:1px solid var(--c-line);transition:width .22s var(--ease)}
+html.aplus #apdeck.resizing,html.aplus #apdeck.resizing *{transition:none!important}
+html.aplus #apEdge{position:absolute;left:-14px;top:0;bottom:0;width:28px;z-index:6;cursor:ew-resize;touch-action:none;display:flex;align-items:center;justify-content:center}
+html.aplus #apEdge i{display:block;width:6px;height:72px;border-radius:3px;background:var(--c-line);transition:background .15s,height .15s}
+html.aplus #apEdge:hover i,html.aplus #apdeck.resizing #apEdge i{background:var(--c-acc);height:110px}
+html.aplus #apTabbar{position:absolute;left:0;right:0;top:0;height:68px;display:flex;align-items:flex-end;gap:2px;padding-right:4px;background:var(--c-tabbar);border-bottom:2px solid var(--c-line);z-index:4}
+html.aplus #apTabbar>.ap-ib{align-self:center;color:var(--c-ink);width:48px}
+html.aplus #apTabs{flex:1;min-width:0;height:100%;display:flex;align-items:flex-end;gap:6px;padding:0 0 0 6px}
+html.aplus #apPins,html.aplus #apScroll{display:flex;align-items:flex-end;gap:4px;height:100%}
+html.aplus #apPins{flex:none}
+html.aplus #apScroll{flex:1;min-width:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;padding-right:6px}
+html.aplus #apScroll::-webkit-scrollbar{display:none}
+html.aplus #apScroll.more-r{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent)}
+html.aplus .ap-tab{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;height:60px;min-width:60px;max-width:250px;padding:0 6px;margin-bottom:-2px;border:2px solid transparent;border-bottom:0;border-radius:14px 14px 0 0;
+  color:var(--c-tabtxt);font-weight:700;font-size:16px;cursor:pointer;touch-action:none;position:relative;user-select:none;
+  transition:background .18s,color .18s,max-width .2s var(--ease),opacity .18s,padding .2s,box-shadow .18s}
+html.aplus #apScroll .ap-tab:not(.on){flex:0 1 auto;overflow:hidden}
+html.aplus .ap-tab:hover{background:var(--c-hover)}
+html.aplus .ap-tab:focus-visible{outline:3px solid #F2B705;outline-offset:-3px}
+html.aplus .ap-tab.on{background:var(--c-panel);color:var(--c-ink);border-color:var(--c-line);box-shadow:inset 0 4px 0 var(--c-acc);flex-direction:row;gap:4px;padding:0 2px 0 10px}
+html.aplus .ap-tab.on::after{content:'';position:absolute;left:0;right:0;bottom:-2px;height:4px;background:var(--c-panel)}
+html.aplus .ap-tab.on.pinned{padding-right:12px}
+html.aplus .ap-tab .ti{font-size:22px;line-height:1}
+html.aplus .ap-tab .tn{display:block;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:84px;font-size:12px}
+html.aplus .ap-tab.on .tn{font-size:15px;max-width:120px}
+html.aplus #apPins .ap-tab:not(.on){min-width:58px;padding:0 3px}
+html.aplus #apTabbar [data-tidy][disabled]{display:none}
+html.aplus .ap-tab:not(.on) .tx,html.aplus .ap-tab:not(.on) .tpl{display:none}
+html.aplus .ap-tab .tx,html.aplus .ap-tab .tpl{flex:none;width:44px;height:44px;border:0;border-radius:10px;background:transparent;font-size:18px;font-weight:700;color:inherit;display:inline-flex;align-items:center;justify-content:center;padding:0}
+html.aplus .ap-tab .tx:hover{background:var(--c-x-hover);color:var(--c-x-ink)}
+html.aplus .ap-tab .tpl:hover{background:var(--c-acc-soft)}
+html.aplus .ap-tab .tpl[hidden]{display:none}
+html.aplus .ap-tab .tst{display:none;position:absolute;top:2px;right:4px;font-size:13px;font-weight:700;color:var(--c-acc)}
+html.aplus .ap-tab.on .tst{position:static}
+html.aplus .ap-tab.shadow{border:2px dashed var(--c-mute);border-bottom:0;color:var(--c-mute)}
+html.aplus .ap-tab.shadow.on{border-color:var(--c-acc);color:var(--c-ink)}
+html.aplus .ap-tab.shadow .ti{opacity:.7}
+html.aplus .ap-tab.tucked .tst{display:inline}
+html.aplus .ap-tab.upd::before{content:'';position:absolute;left:6px;top:8px;width:10px;height:10px;border-radius:50%;background:#E8A200;box-shadow:0 0 0 2px var(--c-tabbar)}
+html.aplus .ap-tab.new,html.aplus .ap-tab.closing{max-width:0;min-width:0;opacity:0;padding:0;border-width:0;pointer-events:none}
+html.aplus .ap-tab.dragging{background:var(--c-acc-soft);color:var(--c-ink);z-index:3}
+html.aplus .ap-tab.will-pop{outline:3px dashed var(--c-acc);outline-offset:-3px}
+html.aplus #apMore b{position:absolute;top:2px;right:0;min-width:22px;height:22px;border-radius:11px;background:var(--c-acc);color:var(--c-panel);font-size:13px;line-height:22px}
+html.aplus #apMore b:empty{display:none}
+html.aplus #apCollapse{transition:transform .22s var(--ease)}
+html.aplus #apBody{position:absolute;top:68px;left:0;right:0;bottom:0;transition:opacity .18s var(--ease)}
+html.aplus .appane{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .18s var(--ease),visibility 0s linear .18s}
+html.aplus .appane.on{opacity:1;visibility:visible;transition:opacity .18s var(--ease)}
+html.aplus .apdoc{position:absolute;inset:0;overflow-y:auto;overscroll-behavior:contain;padding:14px 18px 28px}
+html.aplus .apdoc>.doc{transition:opacity .2s var(--ease),transform .2s var(--ease)}
+html.aplus .apdoc.swap>.doc{opacity:0;transform:translateY(6px);transition:none}
+html.aplus .appane-tool{position:absolute;inset:8px}
+html.aplus #apOut{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:24px;font-size:18px;
+  background:repeating-linear-gradient(135deg,transparent 0 14px,var(--c-hover) 14px 28px);opacity:0;visibility:hidden;transition:opacity .18s var(--ease),visibility 0s linear .18s}
+html.aplus #apOut.on{opacity:1;visibility:visible;transition:opacity .18s var(--ease)}
+html.aplus #apOut p{margin:0;color:var(--c-mute);max-width:360px}html.aplus #apOut p b{color:var(--c-ink)}
+html.aplus #apMoreMenu{position:absolute;top:72px;right:8px;z-index:8;width:min(340px,calc(100% - 16px));max-height:calc(100% - 84px);overflow:auto;background:var(--c-panel);border-radius:16px;box-shadow:var(--shadow);padding:8px;display:flex;flex-direction:column;gap:2px;
+  opacity:0;transform:translateY(-6px);pointer-events:none;transition:opacity .18s var(--ease),transform .18s var(--ease)}
+html.aplus #apMoreMenu.on{opacity:1;transform:none;pointer-events:auto}
+html.aplus #apMoreMenu h6,html.aplus #apTools h6{margin:6px 6px 2px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--c-lbl)}
+html.aplus .ap-mm{min-height:56px;border:0;border-radius:12px;background:transparent;text-align:left;padding:0 12px;font-size:17px;font-weight:700;color:var(--c-ink);display:flex;align-items:center;gap:8px}
+html.aplus .ap-mm:hover{background:var(--c-hover)}
+html.aplus .ap-mm small{margin-left:auto;font-size:13px;color:var(--c-mute)}
+/* collapsed: a rail of tab icons */
+html.aplus #apdeck.collapsed #apTabbar{bottom:0;height:auto;flex-direction:column;align-items:center;padding:6px 0;border-bottom:0;gap:6px}
+html.aplus #apdeck.collapsed #apTabs{flex-direction:column;align-items:center;padding:4px 0;min-height:0;gap:6px}
+html.aplus #apdeck.collapsed #apPins,html.aplus #apdeck.collapsed #apScroll{flex-direction:column;align-items:center;height:auto;gap:6px;padding:0}
+html.aplus #apdeck.collapsed #apScroll{overflow-y:auto;overflow-x:hidden;-webkit-mask-image:none;mask-image:none}
+html.aplus #apdeck.collapsed .ap-tab{width:60px;height:58px;max-width:60px;padding:0;margin:0;justify-content:center;border-radius:14px;border:2px solid transparent}
+html.aplus #apdeck.collapsed .ap-tab .tn,html.aplus #apdeck.collapsed .ap-tab .tx,html.aplus #apdeck.collapsed .ap-tab .tpl,html.aplus #apdeck.collapsed .ap-tab .tst{display:none}
+html.aplus #apdeck.collapsed .ap-tab.on{box-shadow:inset 4px 0 0 var(--c-acc)}
+html.aplus #apdeck.collapsed .ap-tab.on::after{display:none}
+html.aplus #apdeck.collapsed #apCollapse{order:-1;transform:rotate(180deg)}
+html.aplus #apdeck.collapsed #apMore,html.aplus #apdeck.collapsed #apTabbar [data-tidy]{display:none}
+html.aplus #apdeck.collapsed #apBody{opacity:0;visibility:hidden;pointer-events:none}
+
+/* ---------- the Guide tab: the one teacher guide (Guide D), moved into the deck */
+html.aplus #guide{position:absolute!important;inset:0!important;width:auto!important;height:auto!important;display:flex!important;flex-direction:column;border:0!important;border-radius:0!important;box-shadow:none!important;background:var(--c-panel)!important;z-index:1!important;color:var(--c-ink)}
+html.aplus #guide .gh{background:transparent!important;color:var(--c-mute)!important;padding:8px 18px 0!important;font:700 13px Lexend,sans-serif!important;letter-spacing:.04em;border-radius:0!important}
+html.aplus #guide .gh .gpos,html.aplus #guide .gh #guideX{display:none!important}
+html.aplus #guide .gb{column-width:auto!important;overflow-x:hidden!important;overflow-y:auto!important;flex:1 1 auto;min-height:0;padding:10px 18px 24px!important;font-size:17px!important;color:var(--c-ink)!important;overscroll-behavior:contain}
+html.aplus #guide .gsrc{display:none!important}
+html.aplus #guide details.gsupport{display:none!important}
+/* only the focused box's note shows (the slide's other boxes have theirs when they are focused) */
+html.aplus #guide .gthis:has(.gq.gpick) .gq:not(.gpick){display:none}
+html.aplus #guide .gq.gpick{animation:none;outline:0;background:transparent;padding:2px 0 2px 10px}
+html.aplus #guide .gthis{border-width:0!important;padding:0!important;background:transparent!important}
+html.aplus #guide .tws{font-size:18px!important}
+html.aplus #guide .tws-say{font-size:24px!important;line-height:1.3!important}
+html.aplus #guide .tws-chip{min-height:44px!important;padding:6px 14px!important;font-size:15px!important}
+html.aplus #guide .tws-all,html.aplus #guide .gw{min-height:44px;padding:6px 14px;font-size:14px}
+html.aplus #guide .gbest .gbb,html.aplus #apSupport .gbb{min-height:56px}
+html.aplus #guide .gtools .gtb,html.aplus #apSupport .gtools .gtb{min-height:44px;padding:6px 14px}
+html.aplus #guide .gqfb{min-width:44px;min-height:44px}
+/* dark: the guide's colored blocks on the dark deck */
+html.aplus[data-theme=dark] #guide .gb b.kw{color:#9CC3F5}
+html.aplus[data-theme=dark] #guide .gph{background:#2B5C9E!important;color:#fff!important}
+html.aplus[data-theme=dark] #guide .gpart .gph{background:#4A5868!important}
+html.aplus[data-theme=dark] #guide .gpart{border-top-color:var(--c-line)}
+html.aplus[data-theme=dark] #guide .gqh{color:#9CC3F5}
+html.aplus[data-theme=dark] #guide .gq{border-left-color:#3E6CA8}
+html.aplus[data-theme=dark] #guide .gw,html.aplus[data-theme=dark] #guide .tws-all{background:var(--c-panel2);color:#9CC3F5;border-color:#3E6CA8}
+html.aplus[data-theme=dark] #guide .tws-all.on{background:#2B5C9E;color:#fff}
+html.aplus[data-theme=dark] #guide .tws{color:var(--c-ink)}
+html.aplus[data-theme=dark] #guide .tws-stu{background:#1D2F48;border-left-color:#8AB8F5;color:#DCE8F8}
+html.aplus[data-theme=dark] #guide .tws-say{color:#9CC3F5}
+html.aplus[data-theme=dark] #guide .tws-st b,html.aplus[data-theme=dark] #guide .tws-st b.kw{color:#E6EBF0}
+html.aplus[data-theme=dark] #guide .tws-chips{border-top-color:var(--c-line)}
+html.aplus[data-theme=dark] #guide .tws-chip{background:var(--c-panel2)}
+html.aplus[data-theme=dark] #guide .c-watch{color:#FF8A80}html.aplus[data-theme=dark] #guide .c-ell,html.aplus[data-theme=dark] #guide .c-tier2{color:#FFB060}
+html.aplus[data-theme=dark] #guide .c-point{color:#D1A8F0}html.aplus[data-theme=dark] #guide .c-oth{color:#86D9A0}
+html.aplus[data-theme=dark] #guide .tws-chip.on{color:#fff!important}
+html.aplus[data-theme=dark] #guide .tws-pan{background:var(--c-panel2);color:var(--c-ink)}
+html.aplus[data-theme=dark] #guide .tws-pan.c-watch{background:#3A1E1E}html.aplus[data-theme=dark] #guide .tws-pan.c-ell,html.aplus[data-theme=dark] #guide .tws-pan.c-tier2{background:#3A2A16}
+html.aplus[data-theme=dark] #guide .tws-pan.c-point{background:#2C2140}html.aplus[data-theme=dark] #guide .tws-pan.c-oth{background:#18301E}
+html.aplus[data-theme=dark] #guide .tws-pan b.kw{color:#9CC3F5}
+html.aplus[data-theme=dark] #guide .gblk{background:var(--c-panel2)}
+html.aplus[data-theme=dark] #guide .gblk.k-stu{--gk:#8AB8F5;border-color:#8AB8F5}
+html.aplus[data-theme=dark] #guide .gblk.k-stu .gbl p{color:#DCE8F8}
+html.aplus[data-theme=dark] #guide .gblk.k-pt{--gk:#C9A8F0}html.aplus[data-theme=dark] #guide .gblk.k-do{--gk:#86D9A0}
+html.aplus[data-theme=dark] #guide .gblk.k-say{--gk:#9CC3F5}html.aplus[data-theme=dark] #guide .gblk.k-watch{--gk:#FF8A80}
+html.aplus[data-theme=dark] #guide .gblk.k-acc{--gk:#FFB060}html.aplus[data-theme=dark] #guide .gblk.k-kw{--gk:#7DD3C8}
+html.aplus[data-theme=dark] #guide .gkwl li{background:var(--c-panel)}
+html.aplus[data-theme=dark] #guide .gkwl .kwen{color:var(--c-ink)}html.aplus[data-theme=dark] #guide .gkwl .kwar{color:#7DD3C8}
+html.aplus[data-theme=dark] #guide .gkwl .kwtr,html.aplus[data-theme=dark] #guide .gkwl .kwm{color:var(--c-mute)}
+html.aplus[data-theme=dark] #guide .gtools .gtl{color:#9CC3F5}
+html.aplus[data-theme=dark] :is(#guide,#apSupport) .gtools .gtb{background:var(--c-panel2);color:#9CC3F5;border-color:#3E6CA8}
+html.aplus[data-theme=dark] :is(#guide,#apSupport) .gbh2{color:var(--c-lbl)}
+html.aplus[data-theme=dark] :is(#guide,#apSupport) .gbb{background:var(--c-panel2);color:var(--c-ink);border-color:var(--c-line)}
+html.aplus[data-theme=dark] :is(#guide,#apSupport) .gbb .gbn{background:#F0C060;color:#1A2129}
+html.aplus[data-theme=dark] :is(#guide,#apSupport) .gbb.planned{background:transparent;color:var(--c-mute)}
+html.aplus[data-theme=dark] :is(#guide,#apSupport) .gbb .gbs{color:#F2A766}
+html.aplus[data-theme=dark] :is(#guide,#apSupport) .gbpop{background:var(--c-panel2);color:var(--c-ink);border-color:var(--c-line)}
+html.aplus[data-theme=dark] :is(#guide,#apSupport) .gbest{background:#2A2618;border-color:#7E5E1A}
+html.aplus[data-theme=dark] :is(#guide,#apSupport) .gbest[data-src="tools"]{background:#1A2738;border-color:#3E6CA8}
+html.aplus[data-theme=dark] :is(#guide,#apSupport) .gbest .gbh2{color:#F0C060}
+html.aplus[data-theme=dark] :is(#guide,#apSupport) .gbest[data-src="tools"] .gbh2{color:#9CC3F5}
+html.aplus[data-theme=dark] :is(#guide,#apSupport) .gstool{background:var(--c-panel);border-color:#3C6B4A}
+html.aplus[data-theme=dark] :is(#guide,#apSupport) .gstool .gbh2{color:#86D9A0}
+html.aplus[data-theme=dark] :is(#guide,#apSupport) .gbs{background:#3A3F48;color:#E6EBF0}
+html.aplus[data-theme=dark] :is(#guide,#apSupport) .gbpop b{color:var(--c-mute)}
+html.aplus[data-theme=dark] :is(#guide,#apSupport) .gbpop button{background:var(--c-panel);color:#9CC3F5;border-color:#3E6CA8}
+html.aplus[data-theme=dark] #guide .gb h4,html.aplus[data-theme=dark] #guide .gb h5{color:#9CC3F5}
+html.aplus[data-theme=dark] #guide .gb .dnm{background:#3A2F14;color:var(--c-ink)}
+
+/* ---------- Support and Contents tabs */
+html.aplus .ap-gtop{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+html.aplus .ap-pp{display:inline-flex;align-items:center;border-radius:999px;padding:5px 12px;font-size:14px;font-weight:700;color:#fff;background:#1F5FA8}
+html.aplus .ap-stu{font-family:Andika,sans-serif;font-size:16px;color:var(--c-mute)}
+html.aplus #apSupport .ap-sup{border:2px solid var(--c-sup-line);background:var(--c-sup);border-radius:14px;padding:12px 14px;font-family:Andika,sans-serif;font-size:17px;line-height:1.4}
+html.aplus #apSupport .ap-sup h5{margin:10px 0 4px;font:700 13px Lexend,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--c-sup-ink)}
+html.aplus #apSupport .ap-sup h5:first-child{margin-top:0}
+html.aplus #apSupport .ap-sup ol,html.aplus #apSupport .ap-sup ul{margin:2px 0 6px 22px;padding:0}
+html.aplus #apSupport .ap-sup p{margin:2px 0 6px}
+html.aplus #apSupport .gstool{margin:8px 0;padding:8px 10px;border-radius:12px;background:var(--c-panel)}
+html.aplus #apSupport .gbh2{font:700 13px Lexend,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--c-lbl);margin-bottom:6px}
+html.aplus #apSupport .gbrow{display:flex;flex-wrap:wrap;gap:8px}
+html.aplus #apSupport .gtools{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0}
+html.aplus #apSupport .gtools .gtb{font:600 15px Andika,sans-serif;border:1.5px solid var(--c-acc);background:var(--c-panel);color:var(--c-acc);border-radius:16px;cursor:pointer}
+html.aplus #apSupport .gbb{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--c-line);background:var(--c-panel);border-radius:14px;padding:6px 14px;font:700 16px Lexend,sans-serif;cursor:pointer;color:var(--c-ink)}
+html.aplus #apSupport .gbb.planned{border-style:dashed;color:var(--c-mute)}
+html.aplus #apSupport .gbb .gbs{font-size:12px;color:#B54708}
+html.aplus .ap-none{color:var(--c-mute);font-size:17px;line-height:1.45}
+html.aplus .ap-key{margin-top:14px;font-size:14px;color:var(--c-mute);line-height:1.5}
+html.aplus .ct-hint{margin:0 0 8px;color:var(--c-mute);font-size:15px}
+html.aplus .ct-part{margin:12px 4px 4px}
+html.aplus .ct-p{display:flex;align-items:center;gap:10px;width:100%;min-height:56px;border:0;border-radius:12px;background:transparent;font-size:17px;font-weight:700;text-align:left;padding:0 12px;color:var(--c-ink)}
+html.aplus .ct-p:hover{background:var(--c-hover)}
+html.aplus .ct-p.on{background:var(--c-acc-soft);box-shadow:inset 4px 0 0 var(--c-acc)}
+html.aplus .ct-w{margin-left:auto;font-size:14px;font-weight:400;color:var(--c-mute);white-space:nowrap}
+
+/* ---------- a tool window inside a tab, a band or a split: the same window, in the new chrome */
+html.aplus .ap-host>.panel{position:absolute!important;left:0!important;top:0!important;right:0!important;bottom:0!important;width:auto!important;height:auto!important;max-width:none!important;max-height:none!important;
+  transform:none!important;display:flex;flex-direction:column;z-index:1!important;border-radius:14px;border:2px solid var(--c-line);box-shadow:none}
+html.aplus .ap-host>.panel>.pb2{flex:1 1 auto;min-height:0;overflow:auto;max-height:none!important}
+html.aplus .ap-host>.panel>.rz{display:none}
+html.aplus .panel{border-radius:14px}
+html.aplus .panel .ph{background:var(--c-tool-h);color:var(--c-tool-ht);min-height:52px;padding:2px 6px 2px 12px;border-radius:12px 12px 0 0;gap:4px}
+html.aplus .panel .ph .pt{flex:1 1 auto;min-width:36px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:16px}
+html.aplus .panel .ph .pbtns{display:flex;align-items:center;gap:2px;flex:none}
+html.aplus .panel .ph button{min-width:44px;height:44px;margin:0!important;border-radius:10px;font-size:19px;display:inline-flex;align-items:center;justify-content:center;padding:0 6px;color:var(--c-tool-ht)}
+html.aplus .panel .ph button:hover{background:rgba(255,255,255,.12)}
+html.aplus .panel .ph button.x:hover{background:#B42318}
+html.aplus .panel .ph button.zm,html.aplus .panel .ph button.zp{border:1px solid rgba(255,255,255,.4);font-size:15px}
+html.aplus .ap-host>.panel .ph .sm{display:none}
+html.aplus .panel.ap-pulse{animation:appulse .6s var(--ease)}
+@keyframes appulse{0%{box-shadow:0 0 0 0 rgba(31,78,140,.55)}100%{box-shadow:0 0 0 16px rgba(31,78,140,0)}}
+html.aplus .panel.ap-fly{transition:transform .22s cubic-bezier(.2,.7,.2,1)!important}
+/* a tool laid on the problem (ruler, protractor, angle): see-through */
+html.aplus .panel.ap-ovl{background:rgba(255,255,255,.6);box-shadow:0 4px 18px rgba(0,0,0,.25)}
+html.aplus .panel.ap-ovl>.pb2{background:transparent}
+/* the stage band / split that holds one tool */
+html.aplus #apStage{position:fixed;z-index:22;display:flex;flex-direction:column;padding:8px;background:var(--c-panel2);border:0 solid var(--c-line);opacity:0;pointer-events:none;
+  transition:opacity .2s var(--ease),transform .22s var(--ease)}
+html.aplus #apStage.band{border-top-width:1px;transform:translateY(24px)}
+html.aplus #apStage.band.e-top{border-top-width:0;border-bottom-width:1px;transform:translateY(-24px)}
+html.aplus #apStage.split{border-left-width:1px;transform:translateX(24px)}
+html.aplus #apStage.split.e-left{border-left-width:0;border-right-width:1px;transform:translateX(-24px)}
+html.aplus #apStage.on,html.aplus #apStage.on.band.e-top,html.aplus #apStage.on.split.e-left{opacity:1;pointer-events:auto;transform:none}
+html.aplus #apStage.resizing{transition:none}
+html.aplus #apStage .st-in{position:relative;flex:1;min-height:0}
+html.aplus #apStage .st-edge{position:absolute;z-index:3;touch-action:none;display:flex;align-items:center;justify-content:center}
+html.aplus #apStage .st-edge i{display:block;background:var(--c-line);border-radius:3px;transition:background .15s}
+html.aplus #apStage .st-edge:hover i,html.aplus #apStage.resizing .st-edge i{background:var(--c-acc)}
+html.aplus #apStage.band .st-edge{left:0;right:0;top:-14px;height:28px;cursor:ns-resize}html.aplus #apStage.band .st-edge i{width:72px;height:6px}
+html.aplus #apStage.band.e-top .st-edge{top:auto;bottom:-14px}
+html.aplus #apStage.split .st-edge{top:0;bottom:0;left:-14px;width:28px;cursor:ew-resize}html.aplus #apStage.split .st-edge i{width:6px;height:72px}
+html.aplus #apStage.split.e-left .st-edge{left:auto;right:-14px}
+html.aplus .panel .pnew{font-size:15px}
+html.aplus .panel .pnew button{min-height:44px}
+/* drop zones while a tool is dragged */
+html.aplus #apZones{position:fixed;inset:var(--ap-hdr) 0 var(--ap-bar) 0;z-index:44;pointer-events:none;opacity:0;transition:opacity .15s}
+html.aplus #apZones.on{opacity:1}
+html.aplus #apZones .zn{position:absolute;border:3px dashed var(--c-acc);border-radius:16px;background:color-mix(in srgb,var(--c-acc) 10%,transparent);display:flex;align-items:center;justify-content:center;transition:background .12s}
+html.aplus #apZones .zn span{background:var(--c-panel);color:var(--c-ink);font-weight:700;font-size:16px;padding:8px 14px;border-radius:12px;box-shadow:var(--shadow)}
+html.aplus #apZones .zn.hot{background:color-mix(in srgb,var(--c-acc) 28%,transparent);border-style:solid}
+html.aplus #apZones .zghost{position:absolute;border-radius:14px;background:color-mix(in srgb,var(--c-acc) 22%,transparent);border:3px solid var(--c-acc);opacity:0;transition:opacity .12s}
+html.aplus #apZones .zghost.on{opacity:1}
+
+/* ---------- the bottom bar: Navigate · Teach · ★ Best tools */
+html.aplus #apbar{position:fixed;left:0;right:0;bottom:0;height:var(--ap-bar);display:flex;align-items:center;gap:8px;padding:0 8px;background:var(--c-panel);border-top:1px solid var(--c-line);z-index:40}
+html.aplus .ap-cl{display:flex;align-items:center;gap:4px;padding:6px;border-radius:18px;background:var(--c-cl);position:relative;height:78px;flex:none}
+html.aplus .ap-cl>i{position:absolute;top:0;left:14px;font:700 10px Lexend,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--c-lbl);font-style:normal;white-space:nowrap}
+html.aplus .ap-cl>.ap-ib,html.aplus .ap-cl>.ap-seg,html.aplus .ap-cl>.ap-pos,html.aplus .ap-cl>#apBest{margin-top:9px}
+html.aplus .ap-cl .ap-ib{color:var(--c-ink)}
+html.aplus .ap-pos{min-width:120px;max-width:170px;text-align:center;font-weight:700;font-size:16px;line-height:1.1;overflow:hidden}
+html.aplus .ap-pos span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html.aplus .ap-pos small{display:block;font-weight:400;font-size:13px;color:var(--c-mute);white-space:nowrap}
+html.aplus #apbar .sp{flex:1}
+html.aplus #apBest{display:flex;gap:4px}
+html.aplus .ap-tb{display:inline-flex;align-items:center;gap:8px;min-height:56px;min-width:56px;padding:4px 12px 4px 6px;border-radius:14px;border:2px solid var(--c-line);background:var(--c-panel);text-align:left;flex:none;color:var(--c-ink)}
+html.aplus .ap-tb:hover{border-color:var(--c-acc)}
+html.aplus .ap-tb .rk{font-size:13px;font-weight:700;color:#4a3200;background:#F6C344;border-radius:8px;padding:2px 6px}
+html.aplus .ap-tb .ti{font-size:24px;min-width:28px;text-align:center}
+html.aplus .ap-tb .tn{display:flex;flex-direction:column;font-weight:700;font-size:15px;line-height:1.15;max-width:130px}
+html.aplus .ap-tb .tn small{font-weight:400;font-size:12px;color:var(--c-mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html.aplus .ap-tb .tn b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html.aplus .ap-tb.planned{border-style:dashed;opacity:.8}
+html.aplus #apFbB .ct{position:absolute;top:2px;right:2px;min-width:18px;height:18px;border-radius:9px;background:#e8720c;color:#fff;font-size:11px;line-height:18px}
+html.aplus #apFbB .ct:empty{display:none}
+/* AA contrast for the guide's chips and block headings (the classic colours are a little light on white / on dark) */
+html.aplus #guide .c-ell,html.aplus #guide .c-tier2,html.aplus #guide .tws-pan.c-ell .tws-pl,html.aplus #guide .tws-pan.c-tier2 .tws-pl{color:#A84300}
+html.aplus #guide .tws-chip.c-ell.on,html.aplus #guide .tws-chip.c-tier2.on{background:#A84300;border-color:#A84300}
+html.aplus[data-theme=dark] #guide .gblk{--gk:#A7B2BE}
+html.aplus[data-theme=dark] #guide .c-ell,html.aplus[data-theme=dark] #guide .c-tier2,html.aplus[data-theme=dark] #guide .tws-pan.c-ell .tws-pl,html.aplus[data-theme=dark] #guide .tws-pan.c-tier2 .tws-pl{color:#FFB060}
+html.aplus[data-theme=dark] #guide .tws-chip.c-ell.on,html.aplus[data-theme=dark] #guide .tws-chip.c-tier2.on{background:#A84300;border-color:#A84300;color:#fff!important}
+/* the You Do pop-up on a small slide: its title bar and buttons grow (in slide units) so they stay >= 46 px on screen */
+html.aplus #ydhead{height:calc(78px * var(--ap-k,1))}
+html.aplus #ydhead .ypx,html.aplus #ydhead .ypp,html.aplus #ydhead .ypf{height:calc(60px * var(--ap-k,1));font-size:calc(30px * var(--ap-k,1));padding:0 calc(22px * var(--ap-k,1));border-radius:calc(14px * var(--ap-k,1))}
+html.aplus #ydpop .ypb{margin-top:calc(78px * var(--ap-k,1));height:calc(100% - 78px * var(--ap-k,1))}
+/* pop-overs above the bar */
+html.aplus .ap-pop{position:fixed;bottom:calc(var(--ap-bar) + 8px);z-index:46;background:var(--c-panel);border-radius:18px;box-shadow:var(--shadow);padding:10px;display:flex;gap:8px;align-items:center;
+  opacity:0;transform:translateY(8px);pointer-events:none;transition:opacity .2s var(--ease),transform .2s var(--ease)}
+html.aplus .ap-pop.on{opacity:1;transform:none;pointer-events:auto}
+html.aplus .ap-sw{width:var(--tap);height:var(--tap);border-radius:14px;border:3px solid var(--c-panel);box-shadow:0 0 0 2px var(--c-line);flex:none}
+html.aplus .ap-sw.on{box-shadow:0 0 0 4px var(--c-ink)}
+html.aplus .ap-sz{width:var(--tap);height:var(--tap);border-radius:14px;border:2px solid var(--c-line);background:var(--c-panel);display:flex;align-items:center;justify-content:center;flex:none}
+html.aplus .ap-sz.on{border-color:var(--c-acc);background:var(--c-acc-soft)}
+html.aplus .ap-sz i{display:block;border-radius:50%;background:var(--c-ink)}
+html.aplus .ap-pop .hint{font-size:15px;color:var(--c-mute);padding:0 8px;white-space:nowrap}
+html.aplus #apTools{flex-direction:column;align-items:stretch;width:min(460px,92vw);max-height:calc(100vh - var(--ap-bar) - var(--ap-hdr) - 24px);overflow:auto;right:12px}
+html.aplus #apTools .ap-tb{width:100%}
+html.aplus #apTools .ap-tb .pl{margin-left:auto;font-size:13px;font-weight:700;color:var(--c-mute)}
+html.aplus #apTools .ap-tb .tn{max-width:none}
+/* the lesson menu (drawer) and Settings */
+html.aplus #apDrawer{position:fixed;left:0;top:0;bottom:0;width:min(420px,90vw);z-index:62;background:var(--c-panel);box-shadow:var(--shadow);transform:translateX(-102%);transition:transform .24s var(--ease);display:flex;flex-direction:column}
+html.aplus #apDrawer.on{transform:none}
+html.aplus #apDrawer .dh{display:flex;align-items:center;justify-content:space-between;padding:8px 8px 8px 20px;font-size:21px;font-weight:700;border-bottom:1px solid var(--c-line)}
+html.aplus #apDrawer .db{flex:1;overflow:auto;padding:12px;display:flex;flex-direction:column;gap:6px}
+html.aplus #apScrim{position:fixed;inset:0;background:var(--c-scrim);z-index:61;opacity:0;pointer-events:none;transition:opacity .24s}
+html.aplus #apScrim.on{opacity:1;pointer-events:auto}
+html.aplus #apSet{position:fixed;inset:0;z-index:75;background:var(--c-scrim);display:none;align-items:center;justify-content:center}
+html.aplus #apSet.on{display:flex}
+html.aplus #apSet .box{background:var(--c-panel);color:var(--c-ink);border-radius:18px;width:min(560px,94vw);max-height:90vh;overflow:auto;box-shadow:var(--shadow);padding:16px 20px;display:flex;flex-direction:column;gap:12px}
+html.aplus #apSet h3{margin:0;font-size:21px;display:flex;align-items:center;justify-content:space-between}
+html.aplus #apSet .grp{display:flex;flex-direction:column;gap:8px;padding-bottom:12px;border-bottom:1px solid var(--c-line)}
+html.aplus #apSet .grp>b{font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--c-lbl)}
+html.aplus #apSet label{display:flex;gap:12px;align-items:flex-start;font-size:17px;min-height:44px;cursor:pointer}
+html.aplus #apSet label input{width:26px;height:26px;flex:none;margin-top:2px}
+html.aplus #apSet label small{display:block;color:var(--c-mute);font-size:14px}
+/* the old panels the new layout still uses, in its colors */
+html.aplus .navpop{top:calc(var(--ap-hdr) + 6px)!important;z-index:70}
+html.aplus #notes{bottom:calc(var(--ap-bar) + 8px);z-index:45}
+html.aplus #toast{bottom:calc(var(--ap-bar) + 14px)}
+html.aplus[data-theme=dark] #toast{background:#E6EBF0;color:#0F1419}
+html.aplus #bar #mgFb{display:none}
+
+/* laptop widths */
+@media (max-width:1500px){
+  html.aplus #aphdr .ttl span{display:none}
+  html.aplus #aphdr .ap-btn .bl{display:none}
+  html.aplus #aphdr .ap-btn{padding:0 10px}
+  html.aplus #apbar .ap-tb .tn{display:none}
+  html.aplus #apbar .ap-tb{padding:4px 6px}
+  html.aplus .ap-pos{min-width:96px;max-width:120px;font-size:15px}
+  html.aplus .ap-cl .ap-seg button{padding:0 10px;font-size:20px;min-width:56px}
+  html.aplus .ap-cl .ap-seg .vl{display:none}
+  html.aplus #apbar{gap:6px;padding:0 6px}
+  html.aplus #guide .tws-say{font-size:21px!important}html.aplus #guide .tws{font-size:16px!important}
+}
+@media (max-width:1250px){
+  html.aplus .ap-cl{gap:2px;padding:6px 4px}
+  html.aplus .ap-cl>i{left:10px}
+  html.aplus .ap-pos{min-width:80px;max-width:96px;font-size:14px}
+  html.aplus #apbar .ap-tb .rk{display:none}
+}
+@media print{html.aplus #aphdr,html.aplus #apbar,html.aplus #apdeck,html.aplus #apStage,html.aplus #apCam,html.aplus .ap-pop,html.aplus #appdf{display:none!important}
+  html.aplus #sheet{position:static!important;overflow:visible!important}html.aplus .apcam{transform:none!important;position:static!important}}

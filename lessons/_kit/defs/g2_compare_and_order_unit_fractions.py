@@ -299,3 +299,6 @@ L["warm4_guides"] = [
 ]
 
 finish(L)
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Comparing fractions is Grade 3 (3.NF.A.3d)."

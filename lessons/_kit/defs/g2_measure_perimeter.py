@@ -252,3 +252,6 @@ warm_guides(L, [
          support=S(["Make 3 with counters in pairs.", "1 counter has no partner: odd."], ["Draw 3 dots in pairs.", "Circle the dot with no partner."],
                    "“One left over means odd.”", [{"k": "counters", "n": 3, "rows": 2}])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Perimeter is Grade 3 (3.MD.D.8)."

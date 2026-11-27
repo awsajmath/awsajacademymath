@@ -305,3 +305,6 @@ L["warm4_guides"] = [
                  "“1 m is 100 cm.”", "Line up 10 rulers of 10 cm.", [{"k": "ruler", "unit": "cm", "length": 30}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 3 CCSS: Dividing 3-digit numbers by 10 with place value (350 ÷ 10) is Grade 4-5 (4.NBT.A.1, 5.NBT.A.2); Grade 3 divides within 100 (3.OA.C.7)."

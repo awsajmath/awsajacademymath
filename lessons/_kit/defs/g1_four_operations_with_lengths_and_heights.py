@@ -263,3 +263,6 @@ warm_guides(L, [
       S(["Build 37 with rods and cubes.", "Take away 2 cubes, then 1 rod.", "Count: 25."], ["Draw 3 sticks and 7 dots.", "Cross out 2 dots and 1 stick. 25 left."], "“Ones first, then tens.”",
         [BUN(37), COL("-", 37, 12)])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 1 CCSS: Word problems with lengths in standard units are Grade 2 (2.MD.B.5)."

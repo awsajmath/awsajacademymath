@@ -32,7 +32,7 @@ L = dict(
     ican="I can estimate where a number goes on a number line.",
     ccss="1.NBT.A.1, 2.MD.B.6",
     wrm="WRM Year 2 · Autumn Block 1 · Step 11",
-    warm_domains=["Money", "Length", "Subtract", "Time"],
+    warm_domains=["Place value", "Length", "Subtract", "Time"],
     warm=[
         dict(low=dict(q=f'How many 1 dh coins make 10 dh?<p class="big">{SBOX}</p>', a="10", slide="How many 1 dh coins make 10 dh?"),
              high=dict(q=f'10 dh and 4 dh is<p class="big">{SBOX} dh</p>', a="14", slide="10 dh and 4 dh is ___ dh")),
@@ -113,7 +113,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> an estimate is a careful guess. Two arrows that are both close can both be correct.</div>
 <h4>Key model</h4><p>A 0 to 100 line marked in 10s. Mark halfway, then ask “before or past halfway?”</p>
 <h4>Avoid</h4><p>Demanding one exact point. Marking a close arrow wrong.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: subtract (fluency), shape (last term), time (last week), money (last month).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: subtract (fluency), shape (last term), time (last week), tens and ones (last month).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>9 is closer to 10 than to 0.</li><li>Halfway between 0 and 10 is 5.</li><li>Read a 0 to 100 line in 10s: 30.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot say what each interval is worth, they cannot estimate. Label a 0 to 100 line in 10s together first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>estimate</b> = a careful guess</li><li><b>halfway</b> = the middle</li><li><b>closer to</b> = nearer to</li></ul>
@@ -134,7 +134,7 @@ L["guide"] = {
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
-    tier2="Read every box aloud. Allow cubes, coins and a number line.")
+    tier2="Read every box aloud. Allow cubes, rods and a number line.")
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: estimate, halfway, closer to.", point="Find the two 10s, find halfway, then decide which 10 it is closer to.",
                        ell="Pre-teach 3 words only: estimate, halfway, closer to. Hands apart for the two 10s; one hand in the middle for halfway.",
                        student="“45 is between 40 and 50. It is halfway.” Rehearse: choral, partner, on your own.",
@@ -212,8 +212,8 @@ L["warm4"] = [
          slide="How many corners does a square have?", strand="Shape", when="last term", calc=False),
     dict(q=f'What time is it? <div class="vis">{clock(7, 30, r=50)}</div>{choices(["half past 7", "half past 6"])}', a="half past 7",
          slide="What time is it? Half past 7 or half past 6?", strand="Time", when="last week", calc=False),
-    dict(q=f'How much money?{coins_svg([10, 10, 5, 1], grade="Grade 1")}<p class="frame">{BOX} dh</p>', a="26 dh", slide="How much money? 10 dh, 10 dh, 5 dh, 1 dh.",
-         strand="Money", when="last month", calc=False),
+    dict(q=f'Count the tens and ones.{svg.base10(2, 6)}<p class="frame">{BOX}</p>', a="26", slide="Count the tens and ones: 2 tens and 6 ones.",
+         strand="Place value", when="last month", calc=False),   # off-grade audit 27 Nov: was a money box (money is 2.MD.C.8)
 ]
 for k in ("ido", "wedo", "youdo"):        # 0 to 100 lines need the whole width of the page
     for p in L[k]:
@@ -307,10 +307,11 @@ L["warm4_guides"] = [
         tools=[{"k": "clock", "time": "7:30"}],
         support=dict(concrete=["Set a geared clock to 7 o'clock.", "Turn the long hand half way round to 6.", "The short hand moves half way to 8."],
                      visual=["Draw a clock. Shade the half the long hand went round."], say="“Half past 7: half an hour after 7 o'clock.”", tools=[{"k": "clock", "time": "7:00", "to": "7:30"}])),
-    _gd(intro="In this box we count the money.", steps=["Start with the biggest coin: 10.", "10, 20.", "Then 5: 25. Then 1: 26."], point="Count the biggest coins first, then count on.",
-        ell="Frame: “There is 26 dh.”", tier2="Give real or paper coins.", watch="Writing 4 (the number of coins). Response: “How much is each coin worth?”",
-        tools=[{"k": "coins", "coins": [10, 10, 5, 1]}],
-        support=dict(concrete=["Lay the coins in order: 10, 10, 5, 1.", "Touch and count on: 10, 20, 25, 26."], visual=["Draw a number line 0 to 30.", "Jump 10, 10, 5, 1."],
-                     say="“Each coin has its own value. We count on.”", tools=[{"k": "coins", "coins": [10, 10, 5, 1]}, {"k": "numberline", "from": 0, "to": 30, "step": 5, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 25, "+5"], [25, 26, "+1"]]}])),
+    _gd(intro="In this box we count tens and ones.", steps=["Count the rods in 10s: 10, 20.", "Count on the ones to 26.", "Write 26."],
+        point="A rod is 1 ten. Count the tens first, then count on the ones.", ell="Frame: “2 tens and 6 ones is 26.”",
+        tier2="Lay real rods and cubes on the picture.", watch="Counting every cube in a rod as 1. Response: “A rod is 1 ten. Say 10, 20.”",
+        tools=[{"k": "bundles", "tens": 2, "ones": 6}],
+        support=dict(concrete=["Take 2 ten rods and 6 cubes.", "Count the rods in 10s, then count on the cubes."], visual=["Draw 2 sticks and 6 dots.", "Count 10, 20, then the dots."],
+                     say="“2 tens and 6 ones is 26.”", tools=[{"k": "bundles", "tens": 2, "ones": 6}])),
 ]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

@@ -252,3 +252,6 @@ warm_guides(L, [
       "Frame: “58 + 10 = ___.”", "Build 58 and add 1 rod.", "Writing 59 (1 more). Response: “10 more is 1 more ten.”", [BUN(58), HUND([58, 68])],
       S(["Build 58 with rods and cubes.", "Add 1 rod. Count: 68."], ["Find 58 on a hundred square.", "Go down 1 row: 68."], "“10 more: 1 more ten.”", [BUN(68), HUND([58, 68])])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 1 CCSS: Times tables are Grade 3 (3.OA.C.7)."

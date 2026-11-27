@@ -12,6 +12,12 @@
   const TK = window.AwsajTK; if (!TK) return;
   const { esc, clamp, num, int, parseNum, NS, P2S, R2S, elC, HELPBTN, svgPt, pt, size, grade } = TK.util;
   const W = 1100;
+  // a quadratic arc that stops `cut` units before its end (de Casteljau), so the arrowhead (tip at the true end) covers the join
+  const arcTo = (x0, y0, cx, cy, x2, y2, cut) => {
+    const t = Math.max(0.5, 1 - cut / (2 * Math.hypot(x2 - cx, y2 - cy) || 1)), q = (a, b) => a + (b - a) * t;
+    const ax = q(x0, cx), ay = q(y0, cy), bx = q(cx, x2), by = q(cy, y2), ex = q(ax, bx), ey = q(ay, by);
+    return `M${x0} ${y0} Q${ax.toFixed(2)} ${ay.toFixed(2)} ${ex.toFixed(2)} ${ey.toFixed(2)}`;
+  };
   const key = v => String(Math.round(v * 1e6));
   const mod = (x, m) => ((x % m) + m) % m;
   const nice = x => { const p = Math.pow(10, Math.floor(Math.log10(x))), r = x / p; return (r <= 1 ? 1 : r <= 2 ? 2 : r <= 5 ? 5 : 10) * p; };
@@ -177,7 +183,11 @@
       ctx.G = G;
       let g = '';
       if (s.shown < s.jumps.length) g += `<rect data-nj="1" class="nl-next" x="0" y="0" width="${W}" height="${G.lineY - 24}" fill="transparent"/>`;
-      g += `<line class="nl-line" x1="${X(s.a) - 16}" y1="${G.lineY}" x2="${X(s.z) + 16}" y2="${G.lineY}"/>`;
+      // the line with an arrowhead at each end: each head's tip is the line's end, pointing along the line (Tim, 27 Nov)
+      { const L0 = X(s.a) - 30, L1 = X(s.z) + 30, y = G.lineY;
+        g += `<line class="nl-line" x1="${L0 + 3}" y1="${y}" x2="${L1 - 3}" y2="${y}"/>` +
+          `<polygon class="nl-end" data-tip="${L0},${y}" data-dir="-1,0" points="${L0},${y} ${L0 + 20},${y - 11} ${L0 + 20},${y + 11}"/>` +
+          `<polygon class="nl-end" data-tip="${L1},${y}" data-dir="1,0" points="${L1},${y} ${L1 - 20},${y - 11} ${L1 - 20},${y + 11}"/>`; }
       const qAt = new Set(s.marks.filter(m => m.q).map(m => key(m.v)));
       const markKeys = new Set(s.marks.filter(m => !m.q).map(m => key(m.v)));
       const firstA = s.jumps.length ? key(s.jumps[0].a) : null, ends = new Set();
@@ -219,7 +229,7 @@
         let dx = r.xb - xm, dy = y1 - cy; const dl = Math.hypot(dx, dy) || 1; dx /= dl; dy /= dl;
         const bx = r.xb - dx * 16, by = y1 - dy * 16, j = r.j;
         g += `<g class="nl-jump${sel.j === i ? ' sel' : ''}" data-jump="${i}"><rect class="hit" x="${Math.min(r.xa, r.xb)}" y="${y1 - r.h - G.jfs - 26}" width="${Math.max(40, Math.abs(r.xb - r.xa))}" height="${r.h + G.jfs + 22}" rx="14"/>` +
-          `<path class="nl-arc" d="M${r.xa} ${y1} Q${xm} ${cy} ${r.xb} ${y1}"/><polygon class="nl-head" points="${r.xb},${y1} ${bx - dy * 8},${by + dx * 8} ${bx + dy * 8},${by - dx * 8}"/>`;
+          `<path class="nl-arc" d="${arcTo(r.xa, y1, xm, cy, r.xb, y1, 10)}"/><polygon class="nl-head" data-tip="${r.xb},${y1}" data-dir="${dx.toFixed(4)},${dy.toFixed(4)}" points="${r.xb},${y1} ${bx - dy * 8},${by + dx * 8} ${bx + dy * 8},${by - dx * 8}"/>`;
         const hid = (j.t === '?' || s.jhide[i]) && !ctx.shown('j' + i), lab = ansTxt(s, j);
         if (hid) g += `<g data-q="j${i}"><rect class="qbox" x="${xm - 40}" y="${y1 - r.h - G.jfs - 22}" width="80" height="${G.jfs + 16}" rx="10"/><text x="${xm}" y="${y1 - r.h - 14 - G.jfs / 2 + 2}" font-size="30" text-anchor="middle" dominant-baseline="middle" class="qtxt">?</text></g>`;
         else if (j.t === '?' || s.jhide[i]) { const w = Math.max(70, lab.length * 18 + 24); g += `<g data-q="j${i}"><rect class="abox" x="${xm - w / 2}" y="${y1 - r.h - G.jfs - 22}" width="${w}" height="${G.jfs + 16}" rx="10"/>${ansSVG(xm, y1 - r.h - 14 - G.jfs / 2, G.jfs + 16, lab)}</g>`; }

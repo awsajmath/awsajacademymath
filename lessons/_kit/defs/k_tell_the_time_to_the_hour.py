@@ -266,6 +266,9 @@ L["warm4_guides"] = [
          support=_S(["Put 5 red and 5 yellow counters on a ten frame."], ["Draw a full ten frame: 2 rows of 5."], "“2 rows of 5 fill the frame: 10.”", [{"k": "tenframe", "count": 5, "count2": 5}])),
 ]
 
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Telling time to the hour is Grade 1 (1.MD.B.3)."
+
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
 # O'clock: the teaching clock at that time (long hand on 12, the short hand names the hour) first; the hour on a 1 to 12
 # number track (the clock face's numbers laid in a line: the short hand is a marker on it) second; the same clock with

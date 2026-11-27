@@ -115,7 +115,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the open side of &lt; and &gt; faces the greater number. Read every symbol aloud as words.</div>
 <h4>Key model</h4><p>A short number line (further right is greater) and Tens | Ones tables side by side.</p>
 <h4>Avoid</h4><p>Comparing the ones first. Calling the symbols “the alligator” without the words.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: shape, add, number line, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: shape, add, number line, tens and ones.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>45 is 4 tens and 5 ones.</li><li>Read a 30 to 40 line in 1s: 33.</li><li>14 &lt; 20 with base 10.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot split a number into tens and ones, build it with rods and cubes before comparing.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>compare</b> = look at which is more</li><li><b>greater than (&gt;)</b> = more</li><li><b>less than (&lt;)</b> = fewer</li></ul>
@@ -136,7 +136,7 @@ L["guide"] = {
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
-    tier2="Read every box aloud. Allow cubes, coins and a number line.")
+    tier2="Read every box aloud. Allow cubes, rods and a number line.")
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: compare, greater than, less than.", point="Compare the tens first. If the tens are the same, compare the ones.",
                        ell="Pre-teach 3 words only: compare, greater than, less than. Point to each symbol as you say the words.",
                        student="“63 is greater than 36.” Rehearse: choral, partner, on your own.",
@@ -214,8 +214,8 @@ L["warm4"] = [
     dict(q='<p class="big">9 + 4 =</p>', a="13", slide="9 + 4 = ___", strand="Add", when="fluency", calc=True),
     dict(q=f'Circle the ten that 38 is closer to.<div class="vis">{nl(30, 40, 10, labels=[30, 35, 38, 40], W=380, fs=28)}</div>{choices([30, 40])}', a="40",
          slide="Circle the ten that 38 is closer to: 30 or 40.", strand="Number line", when="last week", calc=False),
-    dict(q=f'Count the money.{coins_svg([10, 10, 5], grade="Grade 1")}<p class="frame">{BOX} dh</p>', a="25 dh", slide="Count the money: 10 dh, 10 dh, 5 dh.",
-         strand="Money", when="last month", calc=False),
+    dict(q=f'Count the tens and ones.{svg.base10(2, 5)}<p class="frame">{BOX}</p>', a="25", slide="Count the tens and ones: 2 tens and 5 ones.",
+         strand="Place value", when="last month", calc=False),   # off-grade audit 27 Nov: was a money box (money is 2.MD.C.8)
 ]
 L["student_intro"] = "In this lesson we will compare 2 numbers. We will use &lt;, &gt; and =."
 
@@ -318,10 +318,11 @@ L["warm4_guides"] = [
          tools=[{"k": "numberline", "from": 30, "to": 40, "labels": "all", "marks": [38], "jumps": [[38, 40, "+2"]]}],
          support=dict(concrete=["Make a 30 to 40 track with cubes.", "Put a counter on 38.", "Count the cubes to 40 (2) and to 30 (8)."], visual=["Draw both jumps on the line.", "The shorter jump wins."],
                       say="“38 is 2 from 40 and 8 from 30. It is closer to 40.”", tools=[{"k": "numberline", "from": 30, "to": 40, "labels": "all", "marks": [38], "jumps": [[38, 40, "+2"], [38, 30, "−8"]]}])),
-    _gd0(intro="In this box we count the money.", steps=["Start with 10 dh.", "Count on: 20, 25.", "Write 25."], point="Count on from the biggest value.",
-         ell="Frame: “There are ___ dh.”", tier2="Use real coins.", watch="Writing 3 (coins). Response: “Read each value.”",
-         tools=[{"k": "coins", "coins": [10, 10, 5], "price": "25 dh"}],
-         support=dict(concrete=["Use coin cards 10, 10, 5.", "Count on: 10, 20, 25."], visual=["Jump 10, 10, 5 on a number line."],
-                      say="“10, 20, 25.”", tools=[{"k": "coins", "coins": [10, 10, 5], "price": "25 dh"}, {"k": "numberline", "from": 0, "to": 25, "step": 5, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 25, "+5"]]}])),
+    _gd0(intro="In this box we count tens and ones.", steps=["Count the rods in 10s: 10, 20.", "Count on the ones to 25.", "Write 25."],
+        point="A rod is 1 ten. Count the tens first, then count on the ones.", ell="Frame: “2 tens and 5 ones is 25.”",
+        tier2="Lay real rods and cubes on the picture.", watch="Counting every cube in a rod as 1. Response: “A rod is 1 ten. Say 10, 20.”",
+        tools=[{"k": "bundles", "tens": 2, "ones": 5}],
+        support=dict(concrete=["Take 2 ten rods and 5 cubes.", "Count the rods in 10s, then count on the cubes."], visual=["Draw 2 sticks and 5 dots.", "Count 10, 20, then the dots."],
+                     say="“2 tens and 5 ones is 25.”", tools=[{"k": "bundles", "tens": 2, "ones": 5}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

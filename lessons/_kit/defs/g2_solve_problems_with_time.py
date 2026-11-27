@@ -313,3 +313,6 @@ for _p, _t in ((L["youdo"][0], [{"k": "convert", "pair": "wk-d", "rows": [1]}, {
                                                                            "jumps": [[0, 30, "1:30 to 2:00"], [30, 75, "2:00 to 2:45"]]}])):
     if 'class="gtools"' not in str(_p.get("guide", "")).split("gsupport")[0]:
         _p["guide"] = f'<div class="gtools" data-tools="{_hh.escape(_jj.dumps(_t))}"></div>' + str(_p.get("guide", ""))
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Time word problems with elapsed time are Grade 3 (3.MD.A.1)."

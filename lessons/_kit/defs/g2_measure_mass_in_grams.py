@@ -278,3 +278,6 @@ warm(L, [
        S(["Build 52 with 5 rods and 2 cubes.", "Add 4 rods. Count in 10s from 52: 62, 72, 82, 92."], ["Find 52 on a 100 square. Jump down 4 rows: 92."],
          "“Only the tens change.”", [BUN(92), {"k": "hundred", "shade": [52, 62, 72, 82, 92]}])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Mass in grams is Grade 3 (3.MD.A.2)."

@@ -286,3 +286,6 @@ L["warm4_guides"] = [
 
 big_boxes(L)
 finish(L)
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 4 CCSS: Line graphs are not in the K-5 CCSS (nearest: graphing points, 5.G.A.2)."

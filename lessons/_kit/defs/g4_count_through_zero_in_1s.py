@@ -266,3 +266,6 @@ L["warm4_guides"] = [
                     "“We exchange, we do not change the number: 615 is still 615.”", [{"k": "pvchart", "digits": 615}, {"k": "barmodel", "mode": "partwhole", "whole": 615, "parts": [238, "?"], "answer": 377}])),
 ]
 finish(L)
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 4 CCSS: Negative numbers are Grade 6 (6.NS.C.6)."

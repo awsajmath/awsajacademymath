@@ -13,7 +13,7 @@ GRID = {"k": "grid"}
 
 WARM4 = [
     calc("8 × 7 =", "56", "Multiplication facts", "fluency"),
-    Wm(wq("A net has 6 squares. Circle the 3D shape.") + choices(["cube", "rectangular prism", "pyramid"]), "cube", "A net has 6 squares. Which 3D shape?", "Nets", "last week"),
+    Wm(wq("A cube is 2 cm by 2 cm by 2 cm. Find the volume.") + fr("{B} cm³"), "8", "A 2 by 2 by 2 cube. Volume?", "Volume", "last week"),   # off-grade audit 27 Nov: was a net (6.G.A.4)
     calc("250 ÷ 5 =", "50", "Division", "last month"),
     calc("3,600 + 2,750 =", "6,350", "Addition", "last term"),
 ]
@@ -86,7 +86,7 @@ L["guide"] = guide(
     dnm="Underline the question before calculating. Change to the same unit first (2 liters = 2,000 ml). Check the answer makes sense.",
     model="A bar model for each problem: the whole and the parts, with the unknown as a ?. Steps numbered 1, 2 on the grid.",
     avoid="Grabbing the numbers and adding them. Mixing units (m and cm) in one calculation.",
-    strands=["multiplication facts (fluency)", "nets (last week)", "division (last month)", "addition (last term)"],
+    strands=["multiplication facts (fluency)", "volume (last week)", "division (last month)", "addition (last term)"],
     checks=["QR 5.00 − QR 1.75 = QR 3.25.", "1 kg = 1,000 g.", "Perimeter of 5 cm by 3 cm = 16 cm."],
     gate="if students cannot say what the question asks, stop: read it aloud together, underline the question, say it in your own words.",
     vocab=[("multi-step", "a problem with more than 1 step"), ("plan", "decide the steps before you start"), ("check", "make sure the answer makes sense")],
@@ -105,7 +105,7 @@ L["guide"] = guide(
     stems="“First I find ___.” “Then I find ___.” “My answer is ___ because ___.”",
     support="Bar model strips, squared paper, a clock, a meter stick, a place value header.",
 )
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a cube net for box 2, 5 equal groups of counters for box 3 and place value counters for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, 8 cubes for box 2, 5 equal groups of counters for box 3 and place value counters for box 4.")
 L["learn_guide"] = gd(intro="In this part we learn 3 words: multi-step, plan and check.",
                       point="The bar model shows QR 50: one part is the cost of 3 books (QR 37.50), the other part is the change. We need the cost first, so this is 2 steps.",
                       ell="Act it out with play money: pay QR 50, take back the change. Echo: “First I find the cost. Then I find the change.”",
@@ -242,9 +242,9 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we multiply 8 by 7.", steps=["Think 8 × 5 = 40.", "8 × 2 = 16.", "40 + 16 = 56."], point="7 eights is 5 eights and 2 eights.",
           ell="Frame: “8 times 7 is ___.”", tier2="Multiplication chart, column 7.", watch="Writing 54 or 63. Response: “5 eights and 2 eights.”", tools=[{"k": "multchart", "col": 7, "hit": [8, 7]}],
           support=_S(["Make 7 rows of 8 counters.", "Split after 5 rows: 40 and 16."], ["Draw a 7 by 8 array split after 5 rows."], "“5 eights and 2 eights.”", [{"k": "array", "rows": 7, "cols": 8}])),
-    _gd26(intro="In this box we find the 3D shape with a net of 6 squares.", steps=["Fold the net.", "6 square faces: a cube."], point="A cube has 6 square faces, so its net has 6 squares.",
-          ell="Frame: “It is a ___.”", tier2="A paper cube net to fold.", watch="Circling rectangular prism. Response: “Are all the faces squares?”", tools=[{"k": "shapes3d", "shape": "cube", "show": ["faces2d"]}],
-          support=_S(["Fold a paper net of 6 squares.", "It makes a cube."], ["Draw the net. Number the faces 1 to 6."], "“6 square faces: a cube.”", [{"k": "shapes3d", "shape": "cube", "show": ["faces"]}])),
+    _gd26(intro="In this box we find the volume of a 2 by 2 by 2 cube.", steps=["1 layer: 2 × 2 = 4 cubes.", "2 layers: 8 cubes.", "Write 8 cm³."], point="Volume counts the unit cubes: length × width × height.",
+          ell="Frame: “The volume is ___ cubic centimeters.”", tier2="Build it with 8 cubes.", watch="Writing 6 (added 2 + 2 + 2). Response: “Count the cubes: multiply.”", tools=[{"k": "volume", "l": 2, "w": 2, "h": 2, "layers": True}],
+          support=_S(["Build a 2 by 2 layer: 4 cubes.", "Add a second layer: 8."], ["Draw the cube. Count 1 layer, then double."], "“4 in a layer, 2 layers: 8.”", [{"k": "volume", "l": 2, "w": 2, "h": 2, "layers": True}])),
     _gd26(intro="In this box we divide 250 by 5.", steps=["25 tens ÷ 5 = 5 tens.", "50."], point="250 is 25 tens; 25 tens shared into 5 groups is 5 tens each.",
           ell="Frame: “250 divided by 5 is ___.”", tier2="Ten rods in 5 groups.", watch="Writing 5 or 500. Response: “25 tens shared into 5.”",
           tools=[{"k": "barmodel", "mode": "share", "total": 250, "groups": 5, "each": 50}],

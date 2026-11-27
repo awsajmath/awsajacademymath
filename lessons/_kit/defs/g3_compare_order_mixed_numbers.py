@@ -409,3 +409,6 @@ for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 
 yfinish(L)
 for _w in L["warm4"]: _w["guide"] = fwords(_w["guide"])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 3 CCSS: Mixed numbers are Grade 4 (4.NF.B.3c)."

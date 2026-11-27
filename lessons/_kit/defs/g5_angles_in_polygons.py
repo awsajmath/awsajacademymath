@@ -314,3 +314,6 @@ L["warm4_guides"] = [
                      tools=[{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "1,456"}, COL("+", "1,456", "2,789")])),
 ]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 5 CCSS: Angle sums of polygons are Grade 8 and beyond (8.G.A.5)."

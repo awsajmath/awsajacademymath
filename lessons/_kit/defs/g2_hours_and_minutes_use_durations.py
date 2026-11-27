@@ -290,3 +290,6 @@ L["warm4_guides"] = [
        support=S(["Hold a 1 kg bag in one hand and 900 g of cubes in the other.", "2 kg is two 1 kg bags: even heavier."], ["Draw a balance: 2 kg side goes down."],
                  "“900 g is less than 1 kg, so 2 kg is heavier.”", [{"k": "scale", "mode": "dial", "value": 900, "max": 2000, "step": 500}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Time intervals (durations) are Grade 3 (3.MD.A.1)."

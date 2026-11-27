@@ -252,3 +252,6 @@ L["warm4_guides"] = [
          tier2="Use hundreds flats.", watch="Writing 801. Response: “Count in hundreds.”", tools=[NL(0, 1000, 100)],
          support=_S(["Lay out 6 flats. Add 1 flat at a time: 700, 800, 900."], ["Number line 0 to 1,000 in 100s: jump from 800."], "“1 more hundred each time.”", [NL(0, 1000, 100)])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Mass in kilograms and grams is Grade 3 (3.MD.A.2)."

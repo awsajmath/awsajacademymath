@@ -254,3 +254,6 @@ L["warm4_guides"] = [
          support=dict(concrete=["Make 45 and 26 with base 10.", "Join the cubes: 11. Swap 10 for 1 rod.", "Count: 7 rods, 1 cube: 71."], visual=["Draw a number line from 45.", "Jump 20, then 5, then 1."],
                       say="“Ones first. Exchange 10 ones for 1 ten.”", tools=[{"k": "numberline", "from": 40, "to": 75, "step": 5, "labels": "all", "jumps": [[45, 65, "+20"], [65, 70, "+5"], [70, 71, "+1"]]}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Liquid volume in millilitres is Grade 3 (3.MD.A.2)."

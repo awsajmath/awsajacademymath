@@ -258,3 +258,6 @@ done(L, warm=[
         S(["Cut out each shape. Fold to find a line on each.", "Draw the line on the fold."], ["Trace each shape.", MIRROR], "“Draw the line where the fold is.”", [SY("circle", "trapezoid", "rhombus", "square")]),
     ],
 })
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 3 CCSS: Lines of symmetry are Grade 4 (4.G.A.3)."

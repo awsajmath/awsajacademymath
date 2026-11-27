@@ -25,7 +25,7 @@ L = dict(
     ican="I can add across a 10 by making the ten first.",
     ccss="1.NBT.C.4, 1.OA.C.6",
     wrm="WRM Year 2 · Autumn Block 2 · Step 9",
-    warm_domains=["Add", "Money", "Place value", "Add tens"],
+    warm_domains=["Add", "Place value", "Place value", "Add tens"],
     warm=[],   # replaced by the 4-box spaced warm-up L["warm4"] (yb26)
     prereq=[
         dict(q=f'<p class="big">The bond to 10 for 8 is {SBOX}</p>', a="2", slide="The bond to 10 for 8 is ___"),
@@ -88,7 +88,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> split the number we add using the bond to 10 (6 + 5: 5 is 4 and 1). It works with 2-digit numbers too: 18 + 7 = 18 + 2 + 5 = 25.</div>
 <h4>Key model</h4><p>Ten frame and counters, then the part-whole split, then the number line (jump to the ten, then jump on).</p>
 <h4>Avoid</h4><p>Counting on in ones without making the ten. The column layout is only another way to write the same sum (tests use it): ones under ones, tens under tens.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: money, data, time, shapes.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: tens and ones, data, time, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Bond to 10 for 8 is 2.</li><li>Split 5 into 4 and 1.</li><li>10 + 3 = 13.</li></ul>
 <div class="dnm"><b>Gate:</b> if bonds to 10 are not automatic, stay there. Run the TA pre-teach: 8 + 4 on two ten frames, move 2 across to make 10, then 10 + 2.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>make a ten</b> = fill up to 10 first</li><li><b>split</b> = break a number into 2 parts</li><li><b>across a 10</b> = go past a ten</li></ul>
@@ -198,11 +198,11 @@ L["exit"][0]["prompt"] = "Find 8 + 5. Make a ten. Draw 5 counters."
 from defs._yb26 import coins_row  # noqa: E402
 finish(L, "In this lesson we will add across a 10. We make the ten first, then add the rest.",
        [W(big("6 + 4 ="), "10", "6 + 4 = ___", "Add", "fluency", calc=True),
-        W(f'How much money?<div class="vis">{coins_row(3, 5)}</div><p class="big">{BOX} dirhams</p>', "15 dirhams", "How much money? 3 coins of 5 dh.", "Money", "last term"),
+        W(f'Count the tens and ones.<div class="vis">{svg.base10(1, 5)}</div><p class="big">{BOX}</p>', "15", "Count the tens and ones: 1 ten and 5 ones.", "Place value", "last term"),   # off-grade audit 27 Nov: was a money box (money is 2.MD.C.8)
         W(f'Count the tens and ones.<div class="vis">{svg.base10(5, 2)}</div><p class="frame">{BOX} tens</p><p class="frame">{BOX} ones</p>', "5 tens 2 ones (52)", "Count the tens and ones.", "Place value", "last month"),
         W(big("40 + 30 ="), "70", "40 + 30 = ___", "Add tens", "last week", calc=True)],
-       "add, money, place value, add tens",
-       "Read every box aloud. Let students point first. Help: a ten frame for 6 + 4; count the coins in 5s; touch each rod, then each cube; 4 tens and 3 tens with rods.",
+       "add, tens and ones, place value, add tens",
+       "Read every box aloud. Let students point first. Help: a ten frame for 6 + 4; count the rods and cubes; touch each rod, then each cube; 4 tens and 3 tens with rods.",
        dict(prereq=["In this problem we find the bond to 10 for 8.", "In this problem we split 5 into 2 parts.", "In this problem we add 10 + 3."],
             ido=["In this problem we find 6 + 5. We make the ten first.", "In this problem we find 18 + 7. We jump to 20 first.", "In this problem we find 28 + 7. What is the same?"],
             wedo=["In this problem we find 8 + 4 on ten frames.", "In this problem we find 25 + 7 on a number line.", "",
@@ -312,11 +312,12 @@ L["warm4_guides"] = [
         watch="Writing 11. Response: “Count the empty squares. Is the frame full?”", tools=[_tf(6, 0), {"k": "fingers", "n": 6}],
         support=dict(concrete=["Put 6 red counters on a ten frame.", "Add 4 yellow.", "The frame is full: 10."], visual=["Draw a ten frame with 6 dots.", "Draw 4 more. Count: 10."],
                      say="“6 and 4 fill the frame. That is 10.”", tools=[{"k": "tenframe", "count": 10}, {"k": "partwhole", "whole": 10, "parts": [6, 4]}])),
-    _gd(intro="In this box we count the money.", steps=["Each coin is 5 dh.", "Count in 5s: 5, 10, 15.", "Write 15."],
-        point="Equal coins: count in 5s.", ell="Frame: “There are ___ dirhams.”", tier2="Touch each coin as you count.",
-        watch="Writing 3 (counted coins). Response: “Each coin is worth 5. Count in 5s.”", tools=[{"k": "coins", "coins": [5, 5, 5], "price": "15 dh"}],
-        support=dict(concrete=["Put out 3 coin cards of 5 dh.", "Put 5 cubes on each coin.", "Count the cubes in 5s: 15."], visual=["Draw a number line 0 to 15.", "Jump 5, 5, 5."],
-                     say="“Each coin is 5 dh. 5, 10, 15.”", tools=[{"k": "coins", "coins": [5, 5, 5], "price": "15 dh"}, {"k": "numberline", "from": 0, "to": 15, "step": 5, "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"]]}])),
+    _gd(intro="In this box we count tens and ones.", steps=["Count the rods in 10s: 10.", "Count on the ones to 15.", "Write 15."],
+        point="A rod is 1 ten. Count the tens first, then count on the ones.", ell="Frame: “1 ten and 5 ones is 15.”",
+        tier2="Lay real rods and cubes on the picture.", watch="Counting every cube in a rod as 1. Response: “A rod is 1 ten. Say 10.”",
+        tools=[{"k": "bundles", "tens": 1, "ones": 5}],
+        support=dict(concrete=["Take 1 ten rod and 5 cubes.", "Count the rods in 10s, then count on the cubes."], visual=["Draw 1 stick and 5 dots.", "Count 10, then the dots."],
+                     say="“1 ten and 5 ones is 15.”", tools=[{"k": "bundles", "tens": 1, "ones": 5}])),
     _gd(intro="In this box we count the tens and ones.", steps=["Count the rods in 10s: 10, 20, 30, 40, 50.", "Count the cubes: 2.", "Write 5 tens 2 ones."],
         point="A rod is 1 ten. A cube is 1 one.", ell="Frame: “___ tens ___ ones.”", tier2="Touch each rod, then each cube.",
         watch="Writing 2 tens 5 ones. Response: “Rods are tens. Count the rods first.”", tools=[{"k": "bundles", "tens": 5, "ones": 2}],

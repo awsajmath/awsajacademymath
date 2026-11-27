@@ -271,3 +271,6 @@ L["warm4_guides"] = [
                       "“The denominator names the part. It stays 9.”", [{"k": "fractionbar", "den": 9, "shaded": 7}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 5 CCSS: The angle sum of a triangle (180°) is Grade 7-8 (7.G.B.5, 8.G.A.5); Grade 5 angle work is Grade 4 review (4.MD.C.7)."

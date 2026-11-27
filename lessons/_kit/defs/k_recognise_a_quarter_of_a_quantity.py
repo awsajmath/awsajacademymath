@@ -256,6 +256,9 @@ L["warm4_guides"] = [
        S(["Put counters in pairs: 4 pairs.", "Count the pairs in 2s: 2, 4, 6, 8."], ["Draw 4 pairs of dots.", "Write 2, 4, 6, 8 under them."], "“Each pair adds 2.”", [{"k": "equalgroups", "groups": 4, "each": 2, "total": 8}])),
 ]
 
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Quarters are Grade 1 (1.G.A.3, shapes only); a quarter of a set of objects is later still (3.NF)."
+
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
 # Quarters of a group are 4 EQUAL groups. "A quarter of 12 is ?": dealing 12 onto 4 plates and ringing 1 plate (planned
 # fractionofset) first, the 4 plates as equal groups (built) second, the bar in 4 equal parts third. "Are these

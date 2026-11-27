@@ -253,3 +253,6 @@ L["warm4_guides"] = [
                      say="“1 more ten makes 7 tens: 70.”", tools=[{"k": "bundles", "tens": 7, "ones": 0}, {"k": "hundred", "multiples": 10}])),
 ]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 1 CCSS: Division is Grade 3 (3.OA.A.2, 3.OA.C.7)."

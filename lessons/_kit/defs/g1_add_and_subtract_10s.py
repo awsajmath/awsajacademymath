@@ -127,7 +127,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> +20 = add 2 tens, not 2 ones. The ones never change in this step.</div>
 <h4>Key model</h4><p>Base 10 in a Tens / Ones chart (add or remove whole rods), then a number line or hundred square in jumps of 10.</p>
 <h4>Avoid</h4><p>Crossing a 10 or exchanging. The ones never change here.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add (fluency), place value, money, subtract within 20.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add (fluency), place value, tens and ones, subtract within 20.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Known fact: 6 − 3 = 3.</li><li>Count packs of 10: 50.</li><li>10 less than 76 is 66.</li></ul>
 <div class="dnm"><b>Gate:</b> if 10 more / 10 less is not secure, teach that first. This step repeats that move several times: start by adding one rod, then two.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>add 20</b> = add 2 tens</li><li><b>subtract 30</b> = take away 3 tens</li><li><b>stays the same</b> = does not change</li></ul>
@@ -273,7 +273,7 @@ L["student_intro"] = "In this lesson we will add and subtract 10s. Only the tens
 L["warm4"], L["warm"] = _w4([
     W(_calc("7 + 3"), "10", "7 + 3 = ___", "Add", "fluency", calc=True),
     W(f'Circle the <b>greater</b> number.{_picks(47, 74)}', "74", "Circle the greater number: 47 or 74.", "Place value", "last month"),
-    W(f'How much money?{coins_svg([10, 5, 1], grade="Grade 1")}<p class="frame">{BOX} dirhams</p>', "16 dirhams", "10 dh + 5 dh + 1 dh = ___ dirhams", "Money", "last term"),
+    W(f'Count the tens and ones.{svg.base10(1, 6, s=8)}<p class="frame">{BOX}</p>', "16", "Count the tens and ones: 1 ten and 6 ones.", "Place value", "last term"),   # off-grade audit 27 Nov: was a money box (money is 2.MD.C.8)
     W(_calc("15 − 6"), "9", "15 − 6 = ___", "Subtract", "last week", calc=True),
 ])
 # yb29: fewer, bigger problems so the sheet keeps 5 pages (the CCSS column problems stay on the sheet).
@@ -409,11 +409,12 @@ L["warm4_guides"] = [
         tools=[{"k": "compare", "a": 47, "b": 74}],
         support=dict(concrete=["Build 47 and 74 with rods and cubes.", "Count the rods in each: 4 and 7."], visual=["Mark 47 and 74 on a number line 0 to 100.", "The one further along is greater."],
                      say="“74 has more tens, so 74 is greater.”", tools=[B10(47), B10(74), {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [47, 74]}])),
-    _gd(intro="In this box we count the money.", steps=["Start with 10 dh.", "Count on 5: 15.", "Count on 1: 16."], point="Start with the coin worth the most, then count on.",
-        ell="Frame: “There are ___ dirhams.”", tier2="Use coin cards.", watch="Writing 3 (counted coins). Response: “Read the number on each coin.”",
-        tools=[{"k": "coins", "coins": [10, 5, 1], "price": "16 dh"}],
-        support=dict(concrete=["Use coin cards 10 dh, 5 dh, 1 dh.", "Swap each for cubes: 1 rod, 5 cubes, 1 cube.", "Count: 16."], visual=["Draw a number line 0 to 20.", "Jump 10, then 5, then 1."],
-                     say="“Count on from 10: 15, 16.”", tools=[{"k": "coins", "coins": [10, 5, 1], "price": "16 dh"}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[0, 10, "+10"], [10, 15, "+5"], [15, 16, "+1"]]}])),
+    _gd(intro="In this box we count tens and ones.", steps=["Count the rods in 10s: 10.", "Count on the ones to 16.", "Write 16."],
+        point="A rod is 1 ten. Count the tens first, then count on the ones.", ell="Frame: “1 ten and 6 ones is 16.”",
+        tier2="Lay real rods and cubes on the picture.", watch="Counting every cube in a rod as 1. Response: “A rod is 1 ten. Say 10.”",
+        tools=[{"k": "bundles", "tens": 1, "ones": 6}],
+        support=dict(concrete=["Take 1 ten rod and 6 cubes.", "Count the rods in 10s, then count on the cubes."], visual=["Draw 1 stick and 6 dots.", "Count 10, then the dots."],
+                     say="“1 ten and 6 ones is 16.”", tools=[{"k": "bundles", "tens": 1, "ones": 6}])),
     _gd(intro="In this box we subtract 6 from 15.", steps=["Show 15: a full ten frame and 5.", "Take away the 5. Then 1 more.", "Write 9."], point="15 − 6: take 5 to get to 10, then 1 more. 6 is 5 and 1.",
         ell="Frame: “15 − 6 = ___.”", tier2="Use two ten frames.", watch="Writing 11 or 8. Response: “Take 5 to get to 10. How many more?”",
         tools=[{"k": "tenframe", "count": 10, "count2": 5}, {"k": "numberline", "from": 0, "to": 15, "jumps": [[15, 10, "−5"], [10, 9, "−1"]]}],

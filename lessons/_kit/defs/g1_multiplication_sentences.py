@@ -282,3 +282,6 @@ L["warm4_guides"] = [
                      say="“Take away the 5 ones. 10 is left.”", tools=[{"k": "tenframe", "count": 15}, {"k": "numberline", "from": 0, "to": 15, "jumps": [[15, 10, "−5"]]}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 1 CCSS: Multiplication sentences are Grade 3 (3.OA.A.1)."

@@ -257,3 +257,6 @@ L["warm4_guides"] = [
                    [{"k": "decimalgrid", "shaded": 80}, {"k": "decimalgrid", "shaded": 75}])),
 ]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 5 CCSS: Ratio is Grade 6 (6.RP.A.1)."

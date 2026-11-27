@@ -17,7 +17,7 @@ WARM4 = [
     Wm(wq("Write the time.", clock(10, 40, r=96), "{B}"), "10:40", "What time does the clock show?", "Time", "last week"),
     dict(q='<p class="big">72 − 31</p>', a="41", slide="72 − 31 = ___", strand="Subtract 2-digit numbers",
          when="last term", calc=True),
-    Wm(wq("Complete.", None, "1/2 of 8 = {B}"), "4", "1/2 of 8 = ___", "Fractions", "last month"),
+    Wm(wq("Complete.", None, "Half of 8 = {B}"), "4", "Half of 8 = ___", "Fractions", "last month"),   # off-grade audit 27 Nov: words, not 1/2 (3.NF.A.1)
 ]
 
 L = dict(

@@ -256,3 +256,6 @@ warm_guides(L, [
       "Frame: “I colored 1 half.”", "Fold a paper shape in half.", "Coloring both parts. Response: “Half is 1 of the 2 parts.”", [FB(2, 1), SH2("rectangle", show=["symmetry"])],
       S(["Fold a paper shape in half.", "Color 1 part."], ["Draw a line through the middle.", "Shade 1 side."], "“1 of 2 equal parts.”", [FB(2, 1)])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 1 CCSS: Time to 5 minutes is Grade 2 (2.MD.C.7)."

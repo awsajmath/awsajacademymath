@@ -253,3 +253,6 @@ close_gaps(L, {
          ell="Frame: “Half of 12 is ___.”", tier2="Share 12 cubes onto 2 plates.", watch="Writing 24 (doubles). Response: “Half: share into 2.”", tools=[EQG(2, 6)],
          support=S(["Share 12 cubes onto 2 plates, one at a time.", "Count one plate: 6."], ["Draw 12 dots. Draw a line down the middle."], "“2 equal groups of 6.”", [CNT(12, 6), EQG(2, 6)])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Acute and obtuse angles are Grade 4 (4.G.A.1, 4.MD.C.5)."
