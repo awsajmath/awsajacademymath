@@ -336,3 +336,68 @@ L["warm4_guides"] = [
         support=S(["Fill a ten frame with counters: 10.", "Put 6 on a second frame. Count on: 11 to 16."], ["Draw a full ten frame and 6 dots.", "Count on from 10: 16."], "“1 full ten and 6 ones is 16.”",
                   [{"k": "tenframe", "frames": 2, "count": 10, "count2": 6}, {"k": "bundles", "tens": 1, "ones": 6}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Sort, count each group, find the total: the picture counters with sorting hoops (counts per hoop; the lesson's
+# activity) first; the groups as two colours on a ten frame (count on from the first group to the total) second; the
+# part-whole model with each group as a part and the total as the whole "?" third. More / fewer: match the groups 1 to
+# 1 (planned matchline) and compare.
+from lessons import set_best, set_support_tools  # noqa: E402
+OB = lambda *g: {"k": "objects", "items": [dict({"kind": k, "n": n}, **({"color": c} if c else {})) for k, n, c in g]}
+TF = lambda a, b: dict({"k": "tenframe", "count": a, "count2": b}, **({"frames": 2} if a + b > 10 else {}))
+PW = lambda *p: {"k": "partwhole", "whole": "?", "parts": list(p), "answer": sum(p)}
+DC = lambda a, b: {"k": "dotcards", "n": a + b, "layout": "frame", "parts": [a, b]}
+TOT = lambda g, a, b: [g, TF(a, b), PW(a, b)]
+set_best(L, {
+    "warm": [
+        [DC(3, 2), {"k": "fingers", "n": 5}, PW(3, 2)],
+        [{"k": "compare", "a": 12, "b": 18}, {"k": "tenframe", "frames": 2, "count": 10, "count2": 8}, {"k": "numbertrack", "from": 10, "to": 20, "marker": 18}],
+        [{"k": "numbertrack", "from": 15, "to": 10, "hide": [12], "marker": 13}, {"k": "cube", "n": 15}, {"k": "numberline", "from": 10, "to": 15, "jumps": [[15, 14, "-1"], [14, 13, "-1"], [13, 12, "-1"]]}],
+        [{"k": "tenframe", "frames": 2, "count": 10, "count2": 6}, {"k": "bundles", "tens": 1, "ones": 6}, {"k": "rekenrek", "beads": 20, "show": 16}],
+    ],
+    "prereq": [
+        [{"k": "countmat", "n": 6, "kind": "teddy", "layout": "line"}, OB(("teddy", 6, None)), {"k": "tenframe", "count": 6}],
+        [OB(("apple", 3, "red"), ("car", 1, "blue")), {"k": "sorter", "items": ["apple", "apple", "car", "apple"], "groups": ["apples", "not apples"]}],
+        [OB(("ball", 3, "yellow"), ("ball", 2, "yellow")), DC(3, 2), PW(3, 2)],
+    ],
+    "ido": [TOT(OB(("apple", 3, "red"), ("car", 2, "red")), 3, 2), TOT(OB(("ball", 4, "red"), ("ball", 3, "blue")), 4, 3)],
+    "wedo": [
+        TOT(OB(("star", 5, "yellow"), ("star", 3, "red")), 5, 3),
+        TOT(OB(("cube", 6, "brown"), ("ball", 4, "green")), 6, 4),
+        [OB(("car", 4, "blue"), ("teddy", 6, None)), {"k": "matchline", "a": 4, "b": 6, "kind_a": "car", "kind_b": "teddy", "spread": "even"}, {"k": "compare", "a": 4, "b": 6}],
+        [OB(("apple", 3, "red"), ("ball", 1, "yellow"), ("car", 3, "red")), {"k": "sorter", "items": ["apple", "apple", "ball", "apple"], "groups": ["apples", "not apples"]}],
+    ],
+    "youdo": [
+        TOT(OB(("apple", 3, "red"), ("ball", 2, "yellow")), 3, 2),
+        TOT(OB(("car", 3, "red"), ("ball", 4, "blue")), 3, 4),
+        TOT(OB(("cube", 4, "green"), ("cube", 2, "blue")), 4, 2),
+        TOT(OB(("car", 3, "red"), ("cube", 4, "blue")), 3, 4),
+        [OB(("teddy", 3, None), ("ball", 4, "yellow"), ("car", 2, "red")), {"k": "tenframe", "count": 9}, PW(3, 4, 2)],
+        [OB(("cube", 5, "red"), ("cube", 7, "yellow")), {"k": "matchline", "a": 5, "b": 7, "kind_a": "balloon", "kind_b": "banana", "spread": "even"}, {"k": "compare", "a": 5, "b": 7}],
+        [OB(("cube", 7, "brown"), ("star", 5, "yellow")), TF(7, 5), {"k": "numbertrack", "from": 7, "to": 12, "marker": 7}],
+        [OB(("cube", 3, "brown"), ("cube", 3, "orange"), ("cube", 1, "brown")), {"k": "sorter", "items": ["cat", "cat", "dog", "cat"], "groups": ["cats", "dogs"]}],
+        [OB(("apple", 5, "red"), ("cube", 4, "green"), ("cube", 3, "orange")), {"k": "tenframe", "frames": 2, "count": 10, "count2": 2}, PW(5, 4, 3)],
+    ],
+    "exit": [TOT(OB(("ball", 4, "red"), ("teddy", 3, None)), 4, 3), TOT(OB(("cube", 5, "green"), ("cube", 3, "orange")), 5, 3)],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "cube", "towers": [3, 2]}, DC(3, 2)),
+        ({"k": "tenframe", "frames": 2, "count": 10, "count2": 8}, {"k": "cube", "towers": [12, 18]}),
+        ({"k": "cube", "n": 15}, {"k": "numbertrack", "from": 15, "to": 12, "hide": [12]}),
+        ({"k": "tenframe", "frames": 2, "count": 10, "count2": 6}, {"k": "bundles", "tens": 1, "ones": 6}),
+    ],
+    "prereq": [(OB(("teddy", 6, None)), {"k": "dotcards", "n": 6, "layout": "line"}), (OB(("apple", 3, "red"), ("car", 1, "blue")), OB(("apple", 3, "red"), ("car", 1, "blue"))),
+               ({"k": "cube", "towers": [3, 2]}, DC(3, 2))],
+    "ido": [(OB(("apple", 3, "red"), ("car", 2, "red")), PW(3, 2)), (OB(("ball", 4, "red"), ("ball", 3, "blue")), TF(4, 3))],
+    "wedo": [(OB(("star", 5, "yellow"), ("star", 3, "red")), TF(5, 3)), (OB(("cube", 6, "brown"), ("ball", 4, "green")), TF(6, 4)),
+             (OB(("car", 4, "blue"), ("teddy", 6, None)), {"k": "matchline", "a": 4, "b": 6, "kind_a": "car", "kind_b": "teddy", "spread": "even"}),
+             (OB(("apple", 3, "red"), ("ball", 1, "yellow")), {"k": "sorter", "items": ["apple", "apple", "ball", "apple"], "groups": ["apples", "not apples"]})],
+    "youdo": [(OB(("apple", 3, "red"), ("ball", 2, "yellow")), DC(3, 2)), (OB(("car", 3, "red"), ("ball", 4, "blue")), DC(3, 4)), (OB(("cube", 4, "green"), ("cube", 2, "blue")), DC(4, 2)),
+              (OB(("car", 3, "red"), ("cube", 4, "blue")), DC(3, 4)), (OB(("teddy", 3, None), ("ball", 4, "yellow"), ("car", 2, "red")), PW(3, 4, 2)),
+              ({"k": "cube", "towers": [5, 7]}, {"k": "matchline", "a": 5, "b": 7, "kind_a": "counter", "kind_b": "counter", "spread": "even"}),
+              ({"k": "tenframe", "frames": 2, "count": 10, "count2": 2}, TF(7, 5)),
+              (OB(("cube", 3, "brown"), ("cube", 3, "orange"), ("cube", 1, "brown")), {"k": "sorter", "items": ["cat", "cat", "dog", "cat"], "groups": ["cats", "dogs"]}),
+              (OB(("apple", 5, "red"), ("cube", 4, "green"), ("cube", 3, "orange")), {"k": "tenframe", "frames": 2, "count": 10, "count2": 2})],
+    "exit": [(OB(("ball", 4, "red"), ("teddy", 3, None)), DC(4, 3)), (OB(("cube", 5, "green"), ("cube", 3, "orange")), TF(5, 3))],
+})

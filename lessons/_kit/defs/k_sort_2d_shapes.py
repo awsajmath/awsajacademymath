@@ -310,3 +310,74 @@ L["warm4_guides"] = [
         support=S(["Show 5 tens.", "Break 1 ten into 10 ones and take 1 away each time: 49, 48, 47."], ["Draw the track 50, 49, 48, ___.", "Hop back 1 box: 47."], "“Back 1 box is 1 less.”",
                   [NT(50, 45, hide=[47], marker=48)])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Sorting 2D shapes by a rule (shape, number of sides, colour) and saying the rule: the sorter with the problem's shapes
+# and labelled hoops first; the 2D shapes tool with the same shapes (count the sides to decide, turned shapes too)
+# second; pattern-block tiles or the geoboard to make a shape that fits (or breaks) the rule third.
+from lessons import set_best, set_support_tools  # noqa: E402
+SO = lambda items, groups: {"k": "sorter", "items": items, "groups": groups}
+S2 = lambda *s, show=("sides",): {"k": "shapes2d", "shapes": list(s), "show": list(show)}
+R = lambda d: {"name": "square", "rotate": d}
+T180 = {"name": "triangle", "rotate": 180}
+TIRR = {"name": "triangle", "regular": False}
+PB = lambda *p: {"k": "patternblocks", "pieces": list(p)}
+GB = {"k": "geoboard", "size": 5, "shapes": [], "show": ["sides"]}
+set_best(L, {
+    "warm": [
+        [{"k": "fingers", "n": 5}, {"k": "numbertrack", "from": 0, "to": 5, "marker": 5, "hide": [4]}, {"k": "cube", "n": 5}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "top", "len": 8, "color": "red"}, {"name": "bottom", "len": 5, "color": "blue"}]}, {"k": "matchline", "a": 8, "b": 5, "mode": "lengths"}],
+        [{"k": "numbertrack", "from": 26, "to": 31, "hide": [30], "marker": 29}, {"k": "bundles", "tens": 2, "ones": 9}, {"k": "hundred", "window": [21, 40], "shade": [29], "hide": [30]}],
+        [{"k": "numbertrack", "from": 50, "to": 45, "hide": [47], "marker": 48}, {"k": "bundles", "tens": 4, "ones": 8}, {"k": "hundred", "window": [41, 50], "hide": [47]}],
+    ],
+    "prereq": [
+        [S2("square", "triangle", "circle"), PB("square", "triangle")],
+        [S2("rectangle", show=["sides", "vertices"]), {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides"]}],
+        [S2("square", R(45)), {"k": "geoboard", "size": 5, "shapes": [[[2, 0], [4, 2], [2, 4], [0, 2]]], "show": ["sides"]}, PB("square")],
+    ],
+    "ido": [
+        [SO(["A red square", "B blue triangle", "C red circle", "D blue rectangle"], ["red", "blue"]), S2("square", "triangle", "circle", "rectangle", show=()), {"k": "objects", "items": [{"kind": "cube", "n": 2, "color": "red"}, {"kind": "cube", "n": 2, "color": "blue"}]}],
+        [SO(["A circle", "B square", "C square", "D circle", "E triangle"], ["circles", "squares"]), S2("circle", R(20), "square", "circle", "triangle"), PB("square", "triangle")],
+    ],
+    "wedo": [
+        [SO(["triangle", "triangle", "triangle", "square", "square", "square"], ["triangles", "squares"]), S2("triangle", "right triangle", T180, "square", R(45), R(20))],
+        [SO(["A triangle", "B rectangle", "C square", "D triangle", "E square"], ["3 sides", "4 sides"]), S2("triangle", "rectangle", R(45), TIRR, "square"), GB],
+        [S2("square", "rectangle", R(20)), SO(["square", "rectangle", "square"], ["squares", "not squares"]), {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]], [[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides"]}],
+        [SO(["red triangle", "red square", "red circle", "blue triangle", "blue rectangle", "blue circle"], ["red", "blue"]), S2("triangle", "square", "circle", "triangle", "rectangle", "circle", show=())],
+    ],
+    "youdo": [
+        [S2("triangle", "right triangle", T180, TIRR), SO(["triangle", "right triangle", "upside-down triangle", "long triangle"], ["triangles", "circles"])],
+        [S2("circle", "circle", "circle", "circle", show=["vertices"]), SO(["circle", "circle", "circle", "circle"], ["squares", "circles"])],
+        [SO(["A triangle", "B circle", "C circle", "D triangle"], ["triangles", "circles"]), S2("triangle", "circle", "circle", "right triangle"), PB("triangle")],
+        [SO(["yellow square", "yellow triangle", "yellow circle", "red rectangle", "red triangle", "red square"], ["yellow", "red"]), S2("square", "triangle", "circle", "rectangle", "right triangle", R(20), show=())],
+        [SO(["A square", "B triangle", "C rectangle", "D triangle", "E rectangle"], ["3 sides", "4 sides"]), S2(R(20), "triangle", "rectangle", T180, "rectangle"), GB],
+        [SO(["A triangle", "B house", "C square", "D triangle"], ["triangles", "not triangles"]), S2("triangle", "pentagon", "square", "right triangle"), GB],
+        [S2("triangle", T180, "right triangle", TIRR), SO(["triangle", "upside-down triangle", "right triangle", "long triangle"], ["triangles", "not triangles"])],
+        [GB, S2("square", "rectangle", show=["sides", "vertices"]), {"k": "dots"}],
+    ],
+    "exit": [
+        [SO(["A triangle", "B square", "C square", "D triangle", "E square"], ["triangles", "squares"]), S2("triangle", R(45), "square", "right triangle", R(20)), PB("square", "triangle")],
+        [S2(R(45), "square", R(20)), SO(["turned square", "square", "turned square"], ["squares", "rectangles"]), PB("square")],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "cube", "n": 5}, {"k": "dotcards", "n": 5, "layout": "line"}),
+        ({"k": "matchline", "a": 8, "b": 5, "mode": "lengths"}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "top", "len": 8, "color": "red"}, {"name": "bottom", "len": 5, "color": "blue"}], "units": True}),
+        ({"k": "bundles", "tens": 2, "ones": 9}, {"k": "numbertrack", "from": 28, "to": 30, "hide": [30]}),
+        ({"k": "bundles", "tens": 5, "ones": 0}, {"k": "numbertrack", "from": 50, "to": 47, "hide": [47]}),
+    ],
+    "prereq": [(PB("square", "triangle"), S2("square", "triangle", "circle")), (PB("square", "square"), S2("rectangle")), (PB("square"), S2("square", R(45)))],
+    "ido": [(SO(["A red square", "B blue triangle", "C red circle", "D blue rectangle"], ["red", "blue"]), S2("square", "triangle", "circle", "rectangle", show=())),
+            (SO(["A circle", "B square", "C square", "D circle", "E triangle"], ["circles", "squares"]), S2("circle", R(20), "square", "circle", "triangle"))],
+    "wedo": [(PB("triangle", "square"), S2("triangle", "right triangle", T180, "square", R(45), R(20))), (SO(["A triangle", "B rectangle", "C square", "D triangle", "E square"], ["3 sides", "4 sides"]), S2("triangle", "rectangle", R(45), TIRR, "square")),
+             ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]], [[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides"]}, S2("square", "rectangle", R(20))),
+             (SO(["red triangle", "red square", "red circle", "blue triangle", "blue rectangle", "blue circle"], ["red", "blue"]), S2("triangle", "square", "circle", "triangle", "rectangle", "circle", show=()))],
+    "youdo": [(PB("triangle"), S2("triangle", "right triangle", T180, TIRR)), (S2("circle", show=["vertices"]), S2("circle", "circle", "circle", "circle", show=["vertices"])),
+              (SO(["A triangle", "B circle", "C circle", "D triangle"], ["triangles", "circles"]), S2("triangle", "circle", "circle", "right triangle")),
+              (SO(["yellow square", "yellow triangle", "yellow circle", "red rectangle", "red triangle", "red square"], ["yellow", "red"]), S2("square", "triangle", "circle", "rectangle", "right triangle", R(20), show=())),
+              (SO(["A square", "B triangle", "C rectangle", "D triangle", "E rectangle"], ["3 sides", "4 sides"]), S2(R(20), "triangle", "rectangle", T180, "rectangle")),
+              (SO(["A triangle", "B house", "C square", "D triangle"], ["triangles", "not triangles"]), S2("triangle", "pentagon", "square", "right triangle")),
+              (PB("triangle"), S2("triangle", T180, "right triangle", TIRR)), (GB, {"k": "dots"})],
+    "exit": [(SO(["A triangle", "B square", "C square", "D triangle", "E square"], ["triangles", "squares"]), S2("triangle", R(45), "square", "right triangle", R(20))), (PB("square"), S2(R(45), "square", R(20)))],
+})

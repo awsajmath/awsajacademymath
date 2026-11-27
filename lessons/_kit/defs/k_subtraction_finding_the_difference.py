@@ -294,3 +294,48 @@ L["warm4_guides"] = [
         support=S(["Show 5 tens and 9 ones.", "Add 1 one: 10 ones make a new ten. 6 tens: 60."], ["Draw the track 57, 58, 59, ___.", "Hop on 1: 60."], "“1 more than 59 is 60.”",
                   [{"k": "bundles", "tens": 5, "ones": 9}, {"k": "hundred", "window": [51, 70], "shade": [59]}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The difference is a COMPARISON: line the 2 groups up 1 to 1 and count the ones with no partner (planned matchline,
+# the lesson's "line up 2 groups") first; the two cube towers side by side (snap off the extra cubes; built) second;
+# the bar model compare (the same extra as a "?" bar, the bridge to 5 - 3 = 2) third. "Tiny has 2 more than Kay":
+# the bar model with Kay's bar as the "?" first.
+from lessons import set_best, set_support_tools  # noqa: E402
+ML = lambda a, b, ka="counter", kb=None: {"k": "matchline", "a": a, "b": b, "kind_a": ka, "kind_b": kb or ka, "spread": "even"}
+TW = lambda a, b: {"k": "cube", "towers": [a, b]}
+BC = lambda la, a, lb, b: {"k": "barmodel", "mode": "compare", "bars": [{"label": la, "value": a}, {"label": lb, "value": b}], "diff": "?", "answer": abs(a - b)}
+DIF = lambda la, a, lb, b, kind="counter": [ML(a, b, kind), TW(a, b), BC(la, a, lb, b)]
+MORE = lambda big, d: [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Tiny", "value": big}, {"label": "Kay", "value": "?"}], "diff": d, "answer": big - d}, TW(big, big - d), {"k": "numberline", "from": 0, "to": max(10, big + 1), "jumps": [[big - i, big - i - 1, ""] for i in range(d)], "marks": [big, {"at": big - d, "show": "?", "answer": big - d}]}]
+set_best(L, {
+    "warm": [
+        [{"k": "countmat", "n": 6, "kind": "cube", "layout": "line"}, {"k": "cube", "n": 6}, {"k": "tenframe", "count": 6}],
+        [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["vertices"], "hideNames": True}, {"k": "patternblocks", "pieces": ["square", "triangle"]}],
+        [{"k": "compare", "a": 17, "b": 12}, {"k": "tenframe", "frames": 2, "count": 10, "count2": 2}, {"k": "numbertrack", "from": 10, "to": 20, "marker": 12}],
+        [{"k": "numbertrack", "from": 56, "to": 61, "hide": [60], "marker": 59}, {"k": "bundles", "tens": 5, "ones": 9}, {"k": "hundred", "window": [51, 70], "shade": [59], "hide": [60]}],
+    ],
+    "prereq": [
+        [{"k": "counters", "n": 6, "rows": 6}, {"k": "tenframe", "count": 6}, {"k": "numberline", "from": 0, "to": 6, "jumps": [[6, 5, ""], [5, 4, ""]]}],
+        [ML(3, 5, "cube"), TW(3, 5), {"k": "compare", "a": 3, "b": 5}],
+        [{"k": "numbertrack", "from": 5, "to": 10, "marker": 7, "hide": [8]}, {"k": "cube", "towers": [5, 3]}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[5, 6, "+1"], [6, 7, "+1"], [7, 8, "+1"]]}],
+    ],
+    "ido": [DIF("Mo", 3, "Fay", 5, "apple")],
+    "wedo": [DIF("Ben", 4, "Jo", 8, "cookie"), DIF("A", 4, "B", 7), DIF("11", 11, "4", 4), MORE(6, 2)],
+    "youdo": [DIF("A", 2, "B", 4, "star"), DIF("A", 5, "B", 3, "ball"), DIF("A", 3, "B", 6), DIF("9", 9, "5", 5), DIF("10", 10, "7", 7),
+              [BC("Tom", 12, "Max", 15), TW(12, 15), {"k": "numberline", "from": 10, "to": 16, "labels": "all", "jumps": [[12, 13, ""], [13, 14, ""], [14, 15, ""]]}],
+              MORE(12, 4), DIF("A", 6, "B", 10)],
+    "exit": [DIF("Mo", 5, "Ali", 9, "car"), DIF("8", 8, "3", 3)],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "cube", "n": 6}, {"k": "countmat", "n": 6, "kind": "cube", "layout": "line"}),
+        ({"k": "patternblocks", "pieces": ["square", "triangle"]}, {"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["vertices"]}),
+        ({"k": "tenframe", "frames": 2, "count": 10, "count2": 2}, TW(12, 17)),
+        ({"k": "bundles", "tens": 5, "ones": 9}, {"k": "numbertrack", "from": 57, "to": 60, "hide": [60]}),
+    ],
+    "prereq": [({"k": "counters", "n": 6, "rows": 6}, {"k": "numbertrack", "from": 6, "to": 0, "marker": 6}), (TW(3, 5), ML(3, 5, "cube")), ({"k": "cube", "towers": [5, 3]}, {"k": "numbertrack", "from": 5, "to": 10, "marker": 7})],
+    "ido": [(TW(3, 5), ML(3, 5, "apple"))],
+    "wedo": [(TW(4, 8), ML(4, 8, "cookie")), (TW(4, 7), ML(4, 7)), (TW(11, 4), ML(11, 4)), (TW(6, 4), {"k": "numberline", "from": 0, "to": 10, "jumps": [[6, 5, ""], [5, 4, ""]], "marks": [6, 4]})],
+    "youdo": [(TW(2, 4), ML(2, 4, "star")), (TW(5, 3), ML(5, 3, "ball")), (TW(3, 6), ML(3, 6)), (TW(9, 5), ML(9, 5)), (TW(10, 7), ML(10, 7)),
+              (TW(12, 15), ML(12, 15)), (TW(12, 8), {"k": "numberline", "from": 0, "to": 13, "jumps": [[12, 11, ""], [11, 10, ""], [10, 9, ""], [9, 8, ""]], "marks": [12, 8]}), (TW(6, 10), ML(6, 10))],
+    "exit": [(TW(5, 9), ML(5, 9, "car")), (TW(8, 3), ML(8, 3))],
+})
