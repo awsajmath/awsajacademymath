@@ -20,7 +20,7 @@ WARM4 = [
        "Translation", "last week"),
     Wm(wq("An angle is 120°. Circle its type.", None, None) + choices(["acute", "right", "obtuse"]), "obtuse", "120°: acute, right or obtuse?",
        "Angles", "last month"),
-    Wm(wq("Write 25/100 as a decimal.", None, "{B}"), "0.25", "25/100 as a decimal?", "Decimals", "last month"),
+    Wm(wq("Write 25/100 as a decimal.", None, "{B}"), "0.25", "25 hundredths as a decimal?", "Decimals", "last month"),
 ]
 
 L = dict(
@@ -283,3 +283,8 @@ L["warm4_guides"] = [
          support=SP(["Take a hundred grid.", "Shade 25 squares.", "25 of 100 squares: 0.25."], ["Draw a 10 by 10 grid.", "Shade 2 columns and 5 squares."], "“Hundredths: 100 equal parts.”",
                     [{"k": "decimalgrid", "shaded": 25}])),
 ]
+
+# ---- 27 Nov (content gaps): a tools row on the 2 problems that had none
+from defs._gapg1 import set_tools as _set_tools  # noqa: E402
+_set_tools(L, "prereq", 1, [{"k": "shapes2d", "shapes": ["rectangle"], "show": ["symmetry"]}, {"k": "grid", "cols": 6, "rows": 6}])
+_set_tools(L, "youdo", 1, [{"k": "grid", "cols": 8, "rows": 8}, {"k": "shapes2d", "shapes": ["kite"], "show": ["symmetry"]}])
