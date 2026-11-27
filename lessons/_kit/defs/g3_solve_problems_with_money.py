@@ -257,3 +257,85 @@ done(L, warm=[
     ],
     "exit": [diff(370, 845), add([150, 150, 425])],
 })
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "array", "rows": 4, "cols": 9, "showTotal": True}, {"k": "countingstick", "step": 9, "ask": [4]}, {"k": "multchart", "col": 9, "hit": [4, 9]}],
+        [{"k": "base10", "a": 345, "b": 230, "op": "+", "cols": ["H", "T", "O"]}, {"k": "column", "op": "+", "a": 345, "b": 230, "mode": "steps"}, {"k": "pvchart", "digits": 575}],
+        [{"k": "convert", "pair": "m-cm", "rows": [1, 2]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "m"}, "bottom": {"from": 0, "to": 300, "step": 100, "label": "cm"}}],
+        [{"k": "barmodel", "mode": "group", "total": 36, "groups": 4, "each": 9}, {"k": "array", "rows": 9, "cols": 4, "showTotal": True}, {"k": "multchart", "col": 4, "hit": [9, 4]}],
+    ],
+    "prereq": [
+        [{"k": "coins", "bills": [1], "coins": [], "grade": 3}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "ends", "jumps": [[0, 50, "+50"], [50, 100, "+50"]], "label": "dh"}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 200, "step": 100, "label": "dh"}, "pairs": [[1, "?"]], "answers": [100]}],
+        [{"k": "coins", "bills": [], "coins": [25, 10], "grade": 3}, {"k": "numberline", "from": 0, "to": 35, "step": 5, "labels": "ends", "jumps": [[0, 25, "+25"], [25, 35, "+10"]], "label": "dh"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [35, 65], "answer": 100}],
+        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 200, "total": "?", "unit": "dh"}, {"k": "equalgroups", "groups": 3, "each": 200, "total": "?"}],
+    ],
+    "ido": [
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 240}, {"label": "B", "value": 540}], "diff": "?", "unit": "dh"}, {"k": "barbuilder", "story": "A pen costs QR 2 and 40 dh. A book costs QR 3 more than the pen. How much is the book?", "target": {"mode": "compare", "bars": [{"label": "A", "value": 240}, {"label": "B", "value": 540}], "diff": "?", "unit": "dh"}}, {"k": "column", "op": "+", "a": 240, "b": 300, "mode": "steps"}],
+        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 360, "total": "?", "unit": "dh"}, {"k": "barbuilder", "story": "Caps cost QR 3 and 60 dh each. Find the cost of 3 caps.", "target": {"mode": "equal", "groups": 3, "each": 360, "total": "?", "unit": "dh"}}, {"k": "column", "op": "x", "a": 360, "b": 3, "mode": "steps"}],
+        [{"k": "numberline", "from": 370, "to": 850, "step": 10, "labels": "ends", "jumps": [[370, 400, "+30 dh"], [400, 800, "+QR 4"], [800, 845, "+45 dh"]]}, {"k": "coins", "bills": [5, 1, 1, 1], "coins": [25, 10, 10], "grade": 3}, {"k": "barmodel", "unit": "dh", "mode": "compare", "bars": [{"label": "A", "value": 845}, {"label": "B", "value": 370}], "diff": "?"}],
+    ],
+    "wedo": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [150, 150, 425], "unit": "dh"}, {"k": "barbuilder", "story": "Rosie buys 2 drinks for QR 1 and 50 dh each and a sandwich for QR 4 and 25 dh. How much does she spend?", "target": {"mode": "partwhole", "whole": "?", "parts": [150, 150, 425], "unit": "dh"}}, {"k": "column", "op": "+", "a": 150, "b": 150, "mode": "steps"}],
+        [{"k": "barmodel", "mode": "share", "total": 1550, "groups": 5, "each": "?", "unit": "dh"}, {"k": "barbuilder", "story": "5 friends share QR 15 and 50 dh equally. How much does each friend get?", "target": {"mode": "share", "total": 1550, "groups": 5, "each": "?", "unit": "dh"}}, {"k": "column", "op": "÷", "a": 1550, "b": 5, "mode": "steps"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 1000, "parts": [675, "?"], "unit": "dh"}, {"k": "barbuilder", "story": "Huda has QR 10. She buys a bag for QR 6 and 75 dh. Which calculation finds her change? Circle it.", "target": {"mode": "partwhole", "whole": 1000, "parts": [675, "?"], "unit": "dh"}}, {"k": "numberline", "from": 0, "to": 1000, "step": 50, "labels": "ends", "jumps": [[0, 675, "+675"], [675, 1000, "+325"]], "label": "dh"}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 795}, {"label": "B", "value": 450}], "diff": "?", "unit": "dh"}, {"k": "column", "op": "-", "a": 795, "b": 450, "mode": "steps"}, {"k": "estimateline", "from": 400, "to": 800, "half": True, "ticks": "none", "n": 450}],
+    ],
+    "youdo": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [225, 350], "unit": "dh"}, {"k": "barbuilder", "story": "A juice costs QR 2 and 25 dh. A bag costs QR 3 and 50 dh. Find the total.", "target": {"mode": "partwhole", "whole": "?", "parts": [225, 350], "unit": "dh"}}, {"k": "numberline", "from": 0, "to": 600, "step": 50, "labels": "ends", "jumps": [[0, 225, "+225"], [225, 575, "+350"]], "label": "dh"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 1000, "parts": [640, "?"], "unit": "dh"}, {"k": "numberline", "from": 0, "to": 1000, "step": 50, "labels": "ends", "jumps": [[0, 640, "+640"], [640, 1000, "+360"]], "label": "dh"}, {"k": "column", "op": "-", "a": 1000, "b": 640, "mode": "steps"}],
+        [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 125, "total": "?", "unit": "dh"}, {"k": "barbuilder", "story": "Pencils cost QR 1 and 25 dh each. Find the cost of 4 pencils.", "target": {"mode": "equal", "groups": 4, "each": 125, "total": "?", "unit": "dh"}}, {"k": "column", "op": "x", "a": 125, "b": 4, "mode": "steps"}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 1550}, {"label": "B", "value": 820}], "diff": "?", "unit": "dh"}, {"k": "column", "op": "-", "a": 1550, "b": 820, "mode": "steps"}, {"k": "estimateline", "from": 800, "to": 1600, "half": True, "ticks": "none", "n": 820}],
+        [{"k": "barmodel", "mode": "share", "total": 650, "groups": 2, "each": "?", "unit": "dh"}, {"k": "equalgroups", "groups": 2, "each": "?", "total": 650, "answer": 325}],
+        [{"k": "barmodel", "unit": "dh", "mode": "equal", "groups": 2, "each": 480, "total": "?"}, {"k": "barbuilder", "story": "Circle all the totals that are less than QR 10.", "target": {"unit": "dh", "mode": "equal", "groups": 2, "each": 480, "total": "?"}}, {"k": "equalgroups", "groups": 2, "each": 480, "total": "?"}],
+        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 360, "total": "?", "unit": "dh"}, {"k": "barbuilder", "story": "Caps cost QR 3 and 60 dh each. Ali buys 3 caps. The shop takes QR 5 off the total. How much does Ali pay?", "target": {"mode": "equal", "groups": 3, "each": 360, "total": "?", "unit": "dh"}}, {"k": "column", "op": "x", "a": 360, "b": 3, "mode": "steps"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 1500, "parts": [950, "?"], "unit": "dh"}, {"k": "barbuilder", "story": "Sara has QR 15. She buys 2 books for QR 4 and 75 dh each. She shares the money left equally with her brother. How much does each get?", "target": {"mode": "partwhole", "whole": 1500, "parts": [950, "?"], "unit": "dh"}}, {"k": "numberline", "from": 0, "to": 1500, "step": 100, "labels": "ends", "jumps": [[0, 950, "+950"], [950, 1500, "+550"]], "label": "dh"}],
+    ],
+    "exit": [
+        [{"k": "barmodel", "unit": "dh", "mode": "compare", "bars": [{"label": "A", "value": 845}, {"label": "B", "value": 370}], "diff": "?"}, {"k": "column", "op": "-", "a": 845, "b": 370, "mode": "steps"}, {"k": "estimateline", "from": 300, "to": 900, "half": True, "ticks": "none", "n": 370}],
+        [{"k": "barmodel", "unit": "dh", "mode": "partwhole", "whole": "?", "parts": [150, 150, 425]}, {"k": "barbuilder", "story": "Rosie buys 2 drinks for QR 1 and 50 dh each and a sandwich for QR 4 and 25 dh. How much does she spend?", "target": {"unit": "dh", "mode": "partwhole", "whole": "?", "parts": [150, 150, 425]}}, {"k": "column", "op": "+", "a": 150, "b": 150, "mode": "steps"}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "array", "rows": 4, "cols": 9, "showTotal": True}, {"k": "array", "rows": 4, "cols": 9, "showTotal": True}),
+        ({"k": "base10", "a": 345, "b": 230, "op": "+", "cols": ["H", "T", "O"]}, {"k": "pvchart", "digits": 575}),
+        ({"k": "convert", "pair": "m-cm", "rows": [1, 2]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "m"}, "bottom": {"from": 0, "to": 300, "step": 100, "label": "cm"}}),
+        ({"k": "equalgroups", "groups": 4, "each": 9, "total": 36}, {"k": "equalgroups", "groups": 4, "each": 9, "total": 36}),
+    ],
+    "prereq": [
+        ({"k": "coins", "bills": [1], "coins": [], "grade": 3}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "ends", "jumps": [[0, 50, "+50"], [50, 100, "+50"]], "label": "dh"}),
+        ({"k": "coins", "bills": [], "coins": [25, 10], "grade": 3}, {"k": "numberline", "from": 30, "to": 100, "step": 5, "labels": "all", "jumps": [[35, 40, "+5"], [40, 100, "+60"]]}),
+        ({"k": "equalgroups", "groups": 3, "each": 200, "total": "?"}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 200, "total": "?", "unit": "dh"}),
+    ],
+    "ido": [
+        ({"k": "barmodel", "unit": "dh", "mode": "partwhole", "whole": "?", "parts": [240, 300]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 240}, {"label": "B", "value": 540}], "diff": "?", "unit": "dh"}),
+        ({"k": "barmodel", "unit": "dh", "mode": "equal", "groups": 3, "each": 360, "total": "?"}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 360, "total": "?", "unit": "dh"}),
+        ({"k": "coins", "bills": [5, 1, 1, 1], "coins": [25, 10, 10], "grade": 3}, {"k": "numberline", "from": 370, "to": 850, "step": 10, "labels": "ends", "jumps": [[370, 400, "+30 dh"], [400, 800, "+QR 4"], [800, 845, "+45 dh"]]}),
+    ],
+    "wedo": [
+        ({"k": "barmodel", "unit": "dh", "mode": "partwhole", "whole": "?", "parts": [150, 150, 425]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [150, 150, 425], "unit": "dh"}),
+        ({"k": "equalgroups", "groups": 5, "each": "?", "total": 1550, "answer": 310}, {"k": "barmodel", "mode": "share", "total": 1550, "groups": 5, "each": "?", "unit": "dh"}),
+        ({"k": "barmodel", "unit": "dh", "mode": "partwhole", "whole": 1000, "parts": [675, "?"]}, {"k": "barmodel", "mode": "partwhole", "whole": 1000, "parts": [675, "?"], "unit": "dh"}),
+        ({"k": "barmodel", "unit": "dh", "mode": "compare", "bars": [{"label": "A", "value": 795}, {"label": "B", "value": 450}], "diff": "?"}, {"k": "numberline", "from": 400, "to": 800, "step": 10, "labels": "ends", "marks": [450, 795]}),
+    ],
+    "youdo": [
+        ({"k": "barmodel", "unit": "dh", "mode": "partwhole", "whole": "?", "parts": [225, 350]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [225, 350], "unit": "dh"}),
+        ({"k": "barmodel", "unit": "dh", "mode": "partwhole", "whole": 1000, "parts": [640, "?"]}, {"k": "barmodel", "mode": "partwhole", "whole": 1000, "parts": [640, "?"], "unit": "dh"}),
+        ({"k": "barmodel", "unit": "dh", "mode": "equal", "groups": 4, "each": 125, "total": "?"}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 125, "total": "?", "unit": "dh"}),
+        ({"k": "barmodel", "unit": "dh", "mode": "compare", "bars": [{"label": "A", "value": 1550}, {"label": "B", "value": 820}], "diff": "?"}, {"k": "numberline", "from": 800, "to": 1600, "step": 10, "labels": "ends", "marks": [820, 1550]}),
+        ({"k": "equalgroups", "groups": 2, "each": "?", "total": 650, "answer": 325}, {"k": "barmodel", "mode": "share", "total": 650, "groups": 2, "each": "?", "unit": "dh"}),
+        ({"k": "barmodel", "unit": "dh", "mode": "equal", "groups": 2, "each": 480, "total": "?"}, {"k": "barbuilder", "story": "Circle all the totals that are less than QR 10.", "target": {"unit": "dh", "mode": "equal", "groups": 2, "each": 480, "total": "?"}}),
+        ({"k": "barmodel", "unit": "dh", "mode": "equal", "groups": 3, "each": 360, "total": "?"}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 360, "total": "?", "unit": "dh"}),
+        ({"k": "equalgroups", "groups": 2, "each": "?", "total": 550, "answer": 275}, {"k": "barmodel", "mode": "partwhole", "whole": 1500, "parts": [950, "?"], "unit": "dh"}),
+    ],
+    "exit": [
+        ({"k": "barmodel", "unit": "dh", "mode": "compare", "bars": [{"label": "A", "value": 845}, {"label": "B", "value": 370}], "diff": "?"}, {"k": "numberline", "from": 300, "to": 900, "step": 10, "labels": "ends", "marks": [370, 845]}),
+        ({"k": "barmodel", "unit": "dh", "mode": "partwhole", "whole": "?", "parts": [150, 150, 425]}, {"k": "barmodel", "unit": "dh", "mode": "partwhole", "whole": "?", "parts": [150, 150, 425]}),
+    ],
+})

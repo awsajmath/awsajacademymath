@@ -268,3 +268,85 @@ done(L, warm=[
         S(["Fold a strip into 10 parts. Shade 6.", "Count the white parts: 4 tenths."], ["Draw the bar. Shade 6.", "6/10 + 4/10 = 1."], "“How many more fill the whole?”", [FB(10, 6), PW(1, ["6/10", "?"])]),
     ],
 })
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "array", "rows": 8, "cols": 4, "showTotal": True}, {"k": "countingstick", "step": 4, "ask": [8]}, {"k": "multchart", "col": 4, "hit": [8, 4]}],
+        [{"k": "base10", "a": 415, "b": 286, "op": "+", "cols": ["H", "T", "O"]}, {"k": "column", "op": "+", "a": 415, "b": 286, "mode": "steps"}, {"k": "pvchart", "digits": 701}],
+        [{"k": "coins", "bills": [1], "coins": [25, 10], "grade": 3}, {"k": "numberline", "from": 0, "to": 140, "step": 10, "labels": "ends", "jumps": [[0, 100, "+100"], [100, 125, "+25"], [125, 135, "+10"]], "label": "dh"}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 200, "step": 100, "label": "dh"}, "pairs": [["QR 1 and 35 dh", "?"]], "answers": [135]}],
+        [{"k": "clock", "time": "8:55"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 55, "show": "?", "answer": 55}], "label": "Minutes past the hour"}, {"k": "countingstick", "step": 5}],
+    ],
+    "prereq": [
+        [{"k": "fractionbar", "den": 5, "shaded": 2}, {"k": "paperfold", "shape": "strip", "parts": 5, "shade": 2}, {"k": "partition", "shape": "rectangle", "parts": 5, "shade": 2}],
+        [{"k": "fractionbar", "den": 6, "shaded": 1}, {"k": "paperfold", "shape": "strip", "parts": 6, "shade": 1}, {"k": "partition", "shape": "rectangle", "parts": 6, "shade": 1}],
+        [{"k": "fractionbar", "den": 4, "shaded": 0, "labelParts": True}, {"k": "partition", "shape": "circle", "parts": 4}, {"k": "fractionstrips", "dens": [1, 4]}],
+    ],
+    "ido": [
+        [{"k": "fractionbar", "den": 4, "shaded": 0}, {"k": "paperfold", "shape": "strip", "parts": 4}, {"k": "partition", "shape": "rectangle", "parts": 4}],
+        [{"k": "fractionbar", "den": 8, "shaded": 8}, {"k": "paperfold", "shape": "strip", "parts": 8, "shade": 8}, {"k": "partition", "shape": "rectangle", "parts": 8, "shade": 8}],
+        [{"k": "fractionbar", "den": 5, "shaded": 3}, {"k": "paperfold", "shape": "strip", "parts": 5, "shade": 3}, {"k": "partition", "shape": "rectangle", "parts": 5, "shade": 3}],
+    ],
+    "wedo": [
+        [{"k": "fractionbar", "den": 4, "shaded": 0}, {"k": "paperfold", "shape": "strip", "parts": 4}, {"k": "partition", "shape": "rectangle", "parts": 4}],
+        [{"k": "fractionbar", "den": 7, "shaded": 3}, {"k": "paperfold", "shape": "strip", "parts": 7, "shade": 3}, {"k": "partition", "shape": "rectangle", "parts": 7, "shade": 3}],
+        [{"k": "partwhole", "whole": "1", "parts": ["5/9", "?"]}, {"k": "barmodel", "mode": "partwhole", "whole": "1", "parts": ["5/9", "?"]}, {"k": "fractionstrips", "dens": [1, 9], "shade": {"9": 5}}],
+        [{"k": "fractionbar", "den": 4, "shaded": 0}, {"k": "paperfold", "shape": "strip", "parts": 4}, {"k": "partition", "shape": "rectangle", "parts": 4}],
+    ],
+    "youdo": [
+        [{"k": "fractionbar", "den": 6, "shaded": 0}, {"k": "paperfold", "shape": "strip", "parts": 6}, {"k": "partition", "shape": "rectangle", "parts": 6}],
+        [{"k": "fractionbar", "den": 9, "shaded": 9}, {"k": "paperfold", "shape": "strip", "parts": 9, "shade": 9}, {"k": "partition", "shape": "rectangle", "parts": 9, "shade": 9}],
+        [{"k": "fractionbar", "den": 4, "shaded": 0}, {"k": "paperfold", "shape": "strip", "parts": 4}, {"k": "partition", "shape": "rectangle", "parts": 4}],
+        [{"k": "fractionbar", "den": 8, "shaded": 5}, {"k": "paperfold", "shape": "strip", "parts": 8, "shade": 5}, {"k": "partition", "shape": "rectangle", "parts": 8, "shade": 5}],
+        [{"k": "fractionbar", "den": 7, "shaded": 2}, {"k": "paperfold", "shape": "strip", "parts": 7, "shade": 2}, {"k": "partition", "shape": "rectangle", "parts": 7, "shade": 2}],
+        [{"k": "partwhole", "whole": "1", "parts": ["3/10", "?", "2/10"]}, {"k": "fractionbar", "den": 10, "shaded": 5}, {"k": "fractionstrips", "dens": [1, 10], "shade": {"10": 5}}],
+        [{"k": "fractionbar", "den": 6, "shaded": 1}, {"k": "paperfold", "shape": "strip", "parts": 6, "shade": 1}, {"k": "partition", "shape": "rectangle", "parts": 6, "shade": 1}],
+        [{"k": "fractionbar", "den": 4, "shaded": 4}, {"k": "paperfold", "shape": "strip", "parts": 4, "shade": 4}, {"k": "partition", "shape": "rectangle", "parts": 4, "shade": 4}],
+    ],
+    "exit": [
+        [{"k": "fractionbar", "den": 5, "shaded": 0}, {"k": "paperfold", "shape": "strip", "parts": 5}, {"k": "partition", "shape": "rectangle", "parts": 5}],
+        [{"k": "fractionbar", "den": 10, "shaded": 6}, {"k": "numberline", "from": 0, "to": 1, "den": 10, "labels": "ends", "marks": [{"at": "6/10", "show": "?"}]}, {"k": "paperfold", "shape": "strip", "parts": 10, "shade": 6}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "array", "rows": 8, "cols": 4, "showTotal": True}, {"k": "array", "rows": 8, "cols": 4, "showTotal": True}),
+        ({"k": "base10", "a": 415, "b": 286, "op": "+", "cols": ["H", "T", "O"]}, {"k": "pvchart", "digits": 701}),
+        ({"k": "coins", "bills": [1], "coins": [25, 10], "grade": 3}, {"k": "numberline", "from": 0, "to": 140, "step": 10, "labels": "ends", "jumps": [[0, 100, "+100"], [100, 125, "+25"], [125, 135, "+10"]], "label": "dh"}),
+        ({"k": "clock", "time": "8:55"}, {"k": "clock", "time": "8:55"}),
+    ],
+    "prereq": [
+        ({"k": "paperfold", "shape": "strip", "parts": 5, "shade": 2}, {"k": "fractionbar", "den": 5, "shaded": 2}),
+        ({"k": "paperfold", "shape": "strip", "parts": 6, "shade": 1}, {"k": "fractionbar", "den": 6, "shaded": 1}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4}, {"k": "fractionbar", "den": 4, "shaded": 0, "labelParts": True}),
+    ],
+    "ido": [
+        ({"k": "paperfold", "shape": "strip", "parts": 4}, {"k": "fractionbar", "den": 4, "shaded": 0}),
+        ({"k": "paperfold", "shape": "strip", "parts": 8, "shade": 8}, {"k": "fractionbar", "den": 8, "shaded": 8}),
+        ({"k": "paperfold", "shape": "strip", "parts": 5, "shade": 3}, {"k": "fractionbar", "den": 5, "shaded": 3}),
+    ],
+    "wedo": [
+        ({"k": "paperfold", "shape": "strip", "parts": 4}, {"k": "fractionbar", "den": 4, "shaded": 0}),
+        ({"k": "paperfold", "shape": "strip", "parts": 7, "shade": 3}, {"k": "fractionbar", "den": 7, "shaded": 3}),
+        ({"k": "paperfold", "shape": "strip", "parts": 9, "shade": 5}, {"k": "partwhole", "whole": "1", "parts": ["5/9", "?"]}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4}, {"k": "fractionbar", "den": 4, "shaded": 0}),
+    ],
+    "youdo": [
+        ({"k": "paperfold", "shape": "strip", "parts": 6}, {"k": "fractionbar", "den": 6, "shaded": 0}),
+        ({"k": "paperfold", "shape": "strip", "parts": 9, "shade": 9}, {"k": "fractionbar", "den": 9, "shaded": 9}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4}, {"k": "fractionbar", "den": 4, "shaded": 0}),
+        ({"k": "paperfold", "shape": "strip", "parts": 8, "shade": 5}, {"k": "fractionbar", "den": 8, "shaded": 5}),
+        ({"k": "paperfold", "shape": "strip", "parts": 7, "shade": 2}, {"k": "fractionbar", "den": 7, "shaded": 2}),
+        ({"k": "paperfold", "shape": "strip", "parts": 10, "shade": 5}, {"k": "partwhole", "whole": "1", "parts": ["3/10", "?", "2/10"]}),
+        ({"k": "paperfold", "shape": "strip", "parts": 6, "shade": 1}, {"k": "fractionbar", "den": 6, "shaded": 1}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4, "shade": 4}, {"k": "fractionbar", "den": 4, "shaded": 4}),
+    ],
+    "exit": [
+        ({"k": "paperfold", "shape": "strip", "parts": 5}, {"k": "fractionbar", "den": 5, "shaded": 0}),
+        ({"k": "paperfold", "shape": "strip", "parts": 10, "shade": 6}, {"k": "fractionbar", "den": 10, "shaded": 6}),
+    ],
+})

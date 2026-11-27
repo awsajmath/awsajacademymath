@@ -254,3 +254,85 @@ L["warm4_guides"] = [
                     ideas="Round to check: 50 + 40 = 90, close.", tools=[{"k": "numberline", "from": 40, "to": 90, "step": 1, "labels": [40, 46, 76, 84, 90], "jumps": [[46, 76, "+30"], [76, 84, "+8"]]}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "array", "rows": 4, "cols": 9, "showTotal": True}, {"k": "countingstick", "step": 9, "ask": [4]}, {"k": "multchart", "col": 9, "hit": [4, 9]}],
+        [{"k": "factorpairs", "n": 12}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}, {"k": "multchart", "col": 4, "hit": [3, 4]}],
+        [{"k": "array", "rows": 6, "cols": 4, "showTotal": True}, {"k": "countingstick", "step": 4, "ask": [6]}, {"k": "multchart", "col": 4, "hit": [6, 4]}],
+        [{"k": "base10", "a": 46, "b": 38, "op": "+", "cols": ["T", "O"]}, {"k": "column", "op": "+", "a": 46, "b": 38}, {"k": "numberline", "from": 40, "to": 90, "step": 1, "labels": [40, 46, 76, 84, 90], "jumps": [[46, 76, "+30"], [76, 84, "+8"]]}],
+    ],
+    "prereq": [
+        [{"k": "array", "rows": 3, "cols": 6, "showTotal": True}, {"k": "factorpairs", "n": 18}, {"k": "multchart", "col": 6, "hit": [3, 6]}],
+        [{"k": "array", "rows": 7, "cols": 2, "showTotal": True}, {"k": "factorpairs", "n": 14}, {"k": "multchart", "col": 2, "hit": [7, 2]}],
+        [{"k": "array", "rows": 3, "cols": 9, "showTotal": True}, {"k": "factorpairs", "n": 27}, {"k": "multchart", "col": 9, "hit": [3, 9]}],
+    ],
+    "ido": [
+        [{"k": "array", "rows": 7, "cols": 6, "showTotal": True}, {"k": "factorpairs", "n": 42}, {"k": "multchart", "col": 6, "hit": [7, 6]}],
+        [{"k": "array", "rows": 8, "cols": 6, "showTotal": True}, {"k": "factorpairs", "n": 16}, {"k": "multchart", "col": 6, "hit": [8, 6]}],
+        [{"k": "array", "rows": 7, "cols": 12, "split": 10, "showTotal": True}, {"k": "factorpairs", "n": 84}, {"k": "multchart", "col": 12, "hit": [7, 12]}],
+    ],
+    "wedo": [
+        [{"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "factorpairs", "n": 24}, {"k": "multchart", "col": 6, "hit": [4, 6]}],
+        [{"k": "array", "rows": 13, "cols": 6, "showTotal": True}, {"k": "factorpairs", "n": 78}, {"k": "countingstick", "step": 6}],
+        [{"k": "areamodel", "a": 18, "b": 7, "split": [[10, 8], [7]]}, {"k": "array", "rows": 7, "cols": 18, "split": 10, "showTotal": True}, {"k": "factorpairs", "n": 18}],
+        [{"k": "array", "rows": 6, "cols": 4, "showTotal": True}, {"k": "countingstick", "step": 4, "ask": [6]}, {"k": "multchart", "col": 4, "hit": [6, 4]}],
+    ],
+    "youdo": [
+        [{"k": "array", "rows": 7, "cols": 9, "showTotal": True}, {"k": "factorpairs", "n": 63}, {"k": "multchart", "col": 9, "hit": [7, 9]}],
+        [{"k": "array", "rows": 6, "cols": 7, "showTotal": True}, {"k": "factorpairs", "n": 12}, {"k": "multchart", "col": 7, "hit": [6, 7]}],
+        [{"k": "array", "rows": 3, "cols": 6, "showTotal": True}, {"k": "factorpairs", "n": 18}, {"k": "multchart", "col": 9, "hit": [5, 9]}],
+        [{"k": "array", "rows": 8, "cols": 10, "showTotal": True}, {"k": "factorpairs", "n": 16}, {"k": "multchart", "col": 10, "hit": [8, 10]}],
+        [{"k": "array", "rows": 10, "cols": 7, "showTotal": True}, {"k": "factorpairs", "n": 70}, {"k": "multchart", "col": 7, "hit": [10, 7]}],
+        [{"k": "factorpairs", "n": 8}, {"k": "equalgroups", "groups": 8, "each": 15, "total": 120, "item": "crayons"}, {"k": "barmodel", "mode": "group", "total": 120, "groups": 8, "each": 15}],
+        [{"k": "array", "rows": 6, "cols": 6, "showTotal": True}, {"k": "factorpairs", "n": 36}, {"k": "multchart", "col": 6, "hit": [6, 6]}],
+        [{"k": "equationbalance", "left": "3 × 6 × 8", "right": "b × 6 × 8", "answer": 3}, {"k": "numcards", "from": 3, "to": 8}, {"k": "factorpairs", "n": 18}],
+    ],
+    "exit": [
+        [{"k": "array", "rows": 8, "cols": 6, "showTotal": True}, {"k": "factorpairs", "n": 48}, {"k": "multchart", "col": 6, "hit": [8, 6]}],
+        [{"k": "array", "rows": 3, "cols": 7, "showTotal": True}, {"k": "factorpairs", "n": 21}, {"k": "multchart", "col": 3, "hit": [7, 3]}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "array", "rows": 4, "cols": 9, "showTotal": True}, {"k": "array", "rows": 4, "cols": 9, "showTotal": True}),
+        ({"k": "factorpairs", "n": 12}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}),
+        ({"k": "array", "rows": 6, "cols": 4, "showTotal": True}, {"k": "array", "rows": 6, "cols": 4, "showTotal": True}),
+        ({"k": "base10", "a": 46, "b": 38, "op": "+", "cols": ["T", "O"]}, {"k": "numberline", "from": 40, "to": 90, "step": 1, "labels": [40, 46, 76, 84, 90], "jumps": [[46, 76, "+30"], [76, 84, "+8"]]}),
+    ],
+    "prereq": [
+        ({"k": "array", "rows": 2, "cols": 9, "showTotal": True}, {"k": "array", "rows": 3, "cols": 6, "showTotal": True}),
+        ({"k": "array", "rows": 7, "cols": 2, "showTotal": True}, {"k": "array", "rows": 7, "cols": 2, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 3, "each": 9, "total": "?", "answer": 27}, {"k": "array", "rows": 3, "cols": 9, "showTotal": True}),
+    ],
+    "ido": [
+        ({"k": "array", "rows": 7, "cols": 6, "showTotal": True}, {"k": "array", "rows": 7, "cols": 6, "showTotal": True}),
+        ({"k": "factorpairs", "n": 16}, {"k": "array", "rows": 8, "cols": 6, "showTotal": True}),
+        ({"k": "array", "rows": 7, "cols": 12, "split": 10, "showTotal": True}, {"k": "factorpairs", "n": 84}),
+    ],
+    "wedo": [
+        ({"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "factorpairs", "n": 24}),
+        ({"k": "array", "rows": 13, "cols": 6, "split": 3, "showTotal": True}, {"k": "factorpairs", "n": 78}),
+        ({"k": "factorpairs", "n": 18}, {"k": "areamodel", "a": 18, "b": 7, "split": [[10, 8], [7]]}),
+        ({"k": "numcards", "from": 2, "to": 6}, {"k": "array", "rows": 6, "cols": 4, "showTotal": True}),
+    ],
+    "youdo": [
+        ({"k": "array", "rows": 7, "cols": 9, "showTotal": True}, {"k": "factorpairs", "n": 63}),
+        ({"k": "factorpairs", "n": 12}, {"k": "array", "rows": 6, "cols": 7, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 5, "each": 9, "total": 45}, {"k": "equalgroups", "groups": 5, "each": 9, "total": 45}),
+        ({"k": "array", "rows": 8, "cols": 10, "showTotal": True}, {"k": "factorpairs", "n": 16}),
+        ({"k": "equalgroups", "groups": 10, "each": 7, "total": "?", "answer": 70}, {"k": "array", "rows": 10, "cols": 7, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 8, "each": 15, "total": 120, "item": "crayons"}, {"k": "factorpairs", "n": 8}),
+        ({"k": "array", "rows": 12, "cols": 3, "showTotal": True}, {"k": "factorpairs", "n": 36}),
+        ({"k": "numcards", "from": 3, "to": 8}, {"k": "equationbalance", "left": "3 × 6 × 8", "right": "b × 6 × 8", "answer": 3}),
+    ],
+    "exit": [
+        ({"k": "array", "rows": 8, "cols": 6, "showTotal": True}, {"k": "factorpairs", "n": 48}),
+        ({"k": "equalgroups", "groups": 4, "each": 6, "total": 24}, {"k": "equalgroups", "groups": 4, "each": 6, "total": 24}),
+    ],
+})

@@ -391,3 +391,85 @@ L["warm4_guides"] = [
                      tools=[{"k": "coins", "coins": [100, 50, 25, 5], "price": "QR 1.80"}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "array", "rows": 6, "cols": 8, "showTotal": True}, {"k": "countingstick", "step": 8, "ask": [6]}, {"k": "multchart", "col": 8, "hit": [6, 8]}],
+        [{"k": "clock", "time": "7:15"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 15, "show": "?", "answer": 15}], "label": "Minutes past the hour"}, {"k": "countingstick", "step": 5, "ask": [3]}],
+        [{"k": "shapes2d", "shapes": ["pentagon", "octagon"], "show": ["sides"]}, {"k": "geoboard", "size": 10, "shapes": [[[1, 0], [3, 0], [4, 2], [2, 4], [0, 2]], [[6, 0], [8, 0], [9, 1], [9, 3], [8, 4], [6, 4], [5, 3], [5, 1]]], "show": ["sides", "angles"]}],
+        [{"k": "coins", "coins": [100, 50, 25, 5], "price": "QR 1 and 80 dh"}, {"k": "numberline", "from": 0, "to": 180, "step": 10, "labels": "ends", "jumps": [[0, 100, "+100"], [100, 150, "+50"], [150, 175, "+25"], [175, 180, "+5"]], "label": "dh"}],
+    ],
+    "prereq": [
+        [{"k": "numberline", "from": 2000, "to": 3000, "step": 100, "labels": [2000, 2500, 3000], "marks": [2478]}, {"k": "zoomline", "n": 2478, "from": 2000, "to": 3000, "showHalf": True}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 2478}],
+        [{"k": "numberline", "from": 620, "to": 630, "step": 1, "labels": [620, 625, 630], "marks": [628]}, {"k": "zoomline", "n": 628, "from": 620, "to": 630, "showHalf": True}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 628}],
+        [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 3851}, {"k": "base10", "a": 3851, "op": "show", "cols": ["Th", "H", "T", "O"]}, {"k": "arrowcards", "n": 3851, "split": True}],
+    ],
+    "ido": [
+        [{"k": "numberline", "from": 2470, "to": 2480, "step": 1, "labels": [2470, 2475, 2480], "marks": [2478]}, {"k": "zoomline", "n": 2478, "from": 2470, "to": 2480, "showHalf": True}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 2478}],
+        [{"k": "numberline", "from": 2400, "to": 2500, "step": 10, "labels": [2400, 2450, 2500], "marks": [2478]}, {"k": "zoomline", "n": 2478, "from": 2400, "to": 2500, "showHalf": True}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 2478}],
+        [{"k": "numberline", "from": 2000, "to": 3000, "step": 100, "labels": [2000, 2500, 3000], "marks": [2478]}, {"k": "zoomline", "n": 2478, "from": 2000, "to": 3000, "showHalf": True}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 2478}],
+    ],
+    "wedo": [
+        [{"k": "numberline", "from": 9500, "to": 9600, "step": 10, "labels": [9500, 9550, 9600], "marks": [9515]}, {"k": "zoomline", "n": 9515, "from": 9500, "to": 9600, "showHalf": True}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 9515}],
+        [{"k": "numberline", "from": 9510, "to": 9520, "step": 1, "labels": [9510, 9515, 9520], "marks": [9515]}, {"k": "zoomline", "n": 9515, "from": 9510, "to": 9520, "showHalf": True}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 9515}],
+        [{"k": "numberline", "from": 9000, "to": 10000, "step": 100, "labels": [9000, 9500, 10000], "marks": [9515]}, {"k": "zoomline", "n": 9515, "from": 9000, "to": 10000, "showHalf": True}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 9515}],
+        [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 3851}, {"k": "numberline", "from": 3000, "to": 4000, "step": 100, "labels": [3000, 3500, 4000], "marks": [3851]}, {"k": "zoomline", "n": 3851, "from": 3000, "to": 4000, "showHalf": True}],
+    ],
+    "youdo": [
+        [{"k": "numberline", "from": 3450, "to": 3460, "step": 1, "labels": [3450, 3455, 3460], "marks": [3452]}, {"k": "zoomline", "n": 3452, "from": 3450, "to": 3460, "showHalf": True}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 3452}],
+        [{"k": "numberline", "from": 7300, "to": 7400, "step": 10, "labels": [7300, 7350, 7400], "marks": [7329]}, {"k": "zoomline", "n": 7329, "from": 7300, "to": 7400, "showHalf": True}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 7329}],
+        [{"k": "numberline", "from": 6000, "to": 7000, "step": 100, "labels": [6000, 6500, 7000], "marks": [6700]}, {"k": "zoomline", "n": 6700, "from": 6000, "to": 7000, "showHalf": True}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 6700}],
+        [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 2004}, {"k": "numberline", "from": 2000, "to": 2010, "step": 1, "labels": [2000, 2005, 2010], "marks": [2004]}, {"k": "zoomline", "n": 2004, "from": 2000, "to": 2010, "showHalf": True}],
+        [{"k": "numberline", "from": 8900, "to": 9000, "step": 10, "labels": [8900, 8950, 9000], "marks": [8962]}, {"k": "zoomline", "n": 8962, "from": 8900, "to": 9000, "showHalf": True}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 8962}],
+        [{"k": "numberline", "from": 4000, "to": 6000, "step": 500, "labels": "all", "marks": [4499, 4500, 4950, 5050, 5499, 5500]}, {"k": "zoomline", "n": 4499, "from": 4000, "to": 6000, "showHalf": True}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4499}],
+        [{"k": "numberline", "from": 4500, "to": 4600, "step": 10, "labels": [4500, 4550, 4600], "marks": [4549]}, {"k": "zoomline", "n": 4549, "from": 4500, "to": 4600, "showHalf": True}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4549}],
+        [{"k": "numberline", "from": 2500, "to": 2700, "step": 50, "labels": "all"}, {"k": "zoomline", "n": 2550, "from": 2500, "to": 2700, "showHalf": True}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 2550}],
+    ],
+    "exit": [
+        [{"k": "numberline", "from": 7120, "to": 7130, "step": 1, "labels": [7120, 7125, 7130], "marks": [7126]}, {"k": "zoomline", "n": 7126, "from": 7120, "to": 7130, "showHalf": True}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 7126}],
+        [{"k": "numberline", "from": 4900, "to": 5000, "step": 10, "labels": [4900, 4950, 5000], "marks": [4996]}, {"k": "zoomline", "n": 4996, "from": 4900, "to": 5000, "showHalf": True}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4996}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "equalgroups", "groups": 6, "each": 8, "total": 48}, {"k": "array", "rows": 6, "cols": 8, "showTotal": True}),
+        ({"k": "clock", "time": "7:15"}, {"k": "clock", "time": "7:15"}),
+        ({"k": "geoboard", "size": 10, "shapes": [[[1, 0], [3, 0], [4, 2], [2, 4], [0, 2]], [[6, 0], [8, 0], [9, 1], [9, 3], [8, 4], [6, 4], [5, 3], [5, 1]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["pentagon", "octagon"], "show": ["sides"]}),
+        ({"k": "coins", "coins": [100, 50, 25, 5], "price": "QR 1 and 80 dh"}, {"k": "numberline", "from": 0, "to": 180, "step": 10, "labels": "ends", "jumps": [[0, 100, "+100"], [100, 150, "+50"], [150, 175, "+25"], [175, 180, "+5"]], "label": "dh"}),
+    ],
+    "prereq": [
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 2478}, {"k": "numberline", "from": 2000, "to": 3000, "step": 100, "labels": [2000, 2500, 3000], "marks": [2478]}),
+        ({"k": "base10", "a": 628, "op": "show", "cols": ["H", "T", "O"]}, {"k": "numberline", "from": 620, "to": 630, "step": 1, "labels": [620, 625, 630], "marks": [628]}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 3851}, {"k": "base10", "a": 3851, "op": "show", "cols": ["Th", "H", "T", "O"]}),
+    ],
+    "ido": [
+        ({"k": "numberline", "from": 2470, "to": 2480, "step": 1, "labels": [2470, 2475, 2480], "marks": [2478]}, {"k": "zoomline", "n": 2478, "from": 2470, "to": 2480, "showHalf": True}),
+        ({"k": "numberline", "from": 2400, "to": 2500, "step": 10, "labels": [2400, 2450, 2500], "marks": [2478]}, {"k": "zoomline", "n": 2478, "from": 2400, "to": 2500, "showHalf": True}),
+        ({"k": "numberline", "from": 2000, "to": 3000, "step": 100, "labels": [2000, 2500, 3000], "marks": [2478]}, {"k": "zoomline", "n": 2478, "from": 2000, "to": 3000, "showHalf": True}),
+    ],
+    "wedo": [
+        ({"k": "numberline", "from": 9500, "to": 9600, "step": 10, "labels": [9500, 9550, 9600], "marks": [9515]}, {"k": "zoomline", "n": 9515, "from": 9500, "to": 9600, "showHalf": True}),
+        ({"k": "numberline", "from": 9510, "to": 9520, "step": 1, "labels": [9510, 9515, 9520], "marks": [9515]}, {"k": "numberline", "from": 9510, "to": 9520, "step": 1, "labels": [9510, 9515, 9520], "marks": [9515]}),
+        ({"k": "numberline", "from": 9000, "to": 10000, "step": 100, "labels": [9000, 9500, 10000], "marks": [9515]}, {"k": "zoomline", "n": 9515, "from": 9000, "to": 10000, "showHalf": True}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 3851}, {"k": "numberline", "from": 3000, "to": 4000, "step": 100, "labels": [3000, 3500, 4000], "marks": [3851]}),
+    ],
+    "youdo": [
+        ({"k": "numberline", "from": 3450, "to": 3460, "step": 1, "labels": [3450, 3455, 3460], "marks": [3452]}, {"k": "numberline", "from": 3450, "to": 3460, "step": 1, "labels": [3450, 3455, 3460], "marks": [3452]}),
+        ({"k": "numberline", "from": 7300, "to": 7400, "step": 10, "labels": [7300, 7350, 7400], "marks": [7329]}, {"k": "numberline", "from": 7300, "to": 7400, "step": 10, "labels": [7300, 7350, 7400], "marks": [7329]}),
+        ({"k": "numberline", "from": 6000, "to": 7000, "step": 100, "labels": [6000, 6500, 7000], "marks": [6700]}, {"k": "numberline", "from": 6000, "to": 7000, "step": 100, "labels": [6000, 6500, 7000], "marks": [6700]}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 2004}, {"k": "numberline", "from": 2000, "to": 2010, "step": 1, "labels": [2000, 2005, 2010], "marks": [2004]}),
+        ({"k": "numberline", "from": 8900, "to": 9000, "step": 10, "labels": [8900, 8950, 9000], "marks": [8962]}, {"k": "numberline", "from": 8900, "to": 9000, "step": 10, "labels": [8900, 8950, 9000], "marks": [8962]}),
+        ({"k": "numberline", "from": 4000, "to": 6000, "step": 500, "labels": "all", "marks": [4499, 4500, 4950, 5050, 5499, 5500]}, {"k": "zoomline", "n": 4499, "from": 4000, "to": 6000, "showHalf": True}),
+        ({"k": "numberline", "from": 4500, "to": 4600, "step": 10, "labels": [4500, 4550, 4600], "marks": [4549]}, {"k": "numberline", "from": 4500, "to": 4600, "step": 10, "labels": [4500, 4550, 4600], "marks": [4549]}),
+        ({"k": "numberline", "from": 2500, "to": 2700, "step": 50, "labels": "all", "marks": [2550, 2600]}, {"k": "zoomline", "n": 2550, "from": 2500, "to": 2700, "showHalf": True}),
+    ],
+    "exit": [
+        ({"k": "numberline", "from": 7120, "to": 7130, "step": 1, "labels": [7120, 7125, 7130], "marks": [7126]}, {"k": "numberline", "from": 7120, "to": 7130, "step": 1, "labels": [7120, 7125, 7130], "marks": [7126]}),
+        ({"k": "numberline", "from": 4900, "to": 5000, "step": 10, "labels": [4900, 4950, 5000], "marks": [4996]}, {"k": "zoomline", "n": 4996, "from": 4900, "to": 5000, "showHalf": True}),
+    ],
+})

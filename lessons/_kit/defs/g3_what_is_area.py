@@ -277,3 +277,83 @@ done(L, warm=[
     ],
     "exit": [cover(8, 5, 5), cmp2(10, 9, 9, 3)],
 })
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "array", "rows": 7, "cols": 4, "showTotal": True}, {"k": "countingstick", "step": 4, "ask": [7]}, {"k": "multchart", "col": 4, "hit": [7, 4]}],
+        [{"k": "equalgroups", "groups": 3, "each": 23, "total": "?", "answer": 69}, {"k": "column", "op": "x", "a": 23, "b": 3, "mode": "steps"}, {"k": "areamodel", "a": 23, "b": 3, "split": "place"}],
+        [{"k": "fractionbar", "den": 4, "shaded": 1}, {"k": "fractionstrips", "dens": [1, 3, 4], "shade": {"4": 1, "3": 1}}, {"k": "numberline", "from": 0, "to": 1, "den": 4, "labels": "ends", "marks": [{"at": "1/4", "show": "?"}]}],
+        [{"k": "base10", "a": 562, "b": 238, "op": "-", "cols": ["H", "T", "O"]}, {"k": "column", "op": "-", "a": 562, "b": 238, "mode": "steps"}, {"k": "pvchart", "digits": 562}],
+    ],
+    "prereq": [
+        [{"k": "shapes2d"}, {"k": "geoboard", "size": 9, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]], [[4, 0], [8, 0], [6, 3]]], "show": ["sides", "angles"]}],
+        [{"k": "numberline", "from": 0, "to": 20}, {"k": "compare", "a": 12, "b": 15, "towers": True}],
+        [{"k": "grid", "cols": 4, "rows": 5}, {"k": "areatiles", "cols": 4, "rows": 5}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [4, 5], [0, 5]]], "show": ["area", "perimeter"]}],
+    ],
+    "ido": [
+        [{"k": "grid", "cols": 7, "rows": 5}, {"k": "areatiles", "cols": 7, "rows": 5}, {"k": "geoboard", "size": 8, "shapes": [[[0, 0], [7, 0], [7, 5], [0, 5]]], "show": ["area", "perimeter"]}],
+        [{"k": "grid", "cols": 8, "rows": 4}, {"k": "areatiles", "cols": 8, "rows": 4}, {"k": "geoboard", "size": 9, "shapes": [[[0, 0], [8, 0], [8, 4], [0, 4]]], "show": ["area", "perimeter"]}],
+    ],
+    "wedo": [
+        [{"k": "grid", "cols": 5, "rows": 3}, {"k": "areatiles", "cols": 5, "rows": 3}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [5, 0], [5, 3], [0, 3]]], "show": ["area", "perimeter"]}],
+        [{"k": "counters"}, {"k": "array", "rows": 5, "cols": 4, "showTotal": True}, {"k": "areatiles", "cols": 5, "rows": 4}],
+        [{"k": "grid", "cols": 10, "rows": 3}, {"k": "areatiles", "cols": 10, "rows": 3}, {"k": "geoboard", "size": 11, "shapes": [[[0, 0], [10, 0], [10, 3], [0, 3]]], "show": ["area", "perimeter"]}],
+        [{"k": "grid", "cols": 9, "rows": 3}, {"k": "areatiles", "cols": 9, "rows": 3}, {"k": "geoboard", "size": 10, "shapes": [[[0, 0], [9, 0], [9, 3], [0, 3]]], "show": ["area", "perimeter"]}],
+    ],
+    "youdo": [
+        [{"k": "grid", "cols": 7, "rows": 5}, {"k": "areatiles", "cols": 7, "rows": 5}, {"k": "geoboard", "size": 8, "shapes": [[[0, 0], [7, 0], [7, 5], [0, 5]]], "show": ["area", "perimeter"]}],
+        [{"k": "grid", "cols": 6, "rows": 2}, {"k": "areatiles", "cols": 6, "rows": 2}, {"k": "geoboard", "size": 7, "shapes": [[[0, 0], [6, 0], [6, 2], [0, 2]]], "show": ["area", "perimeter"]}],
+        [{"k": "grid", "cols": 10, "rows": 3}, {"k": "areatiles", "cols": 10, "rows": 3}, {"k": "geoboard", "size": 11, "shapes": [[[0, 0], [10, 0], [10, 3], [0, 3]]], "show": ["area", "perimeter"]}],
+        [{"k": "grid", "cols": 9, "rows": 6}, {"k": "areatiles", "cols": 9, "rows": 6}, {"k": "geoboard", "size": 10, "shapes": [[[0, 0], [9, 0], [9, 6], [0, 6]]], "show": ["area", "perimeter"]}],
+        [{"k": "grid", "cols": 12, "rows": 4}, {"k": "areatiles", "cols": 12, "rows": 4}, {"k": "array", "rows": 4, "cols": 12, "showTotal": True}],
+        [{"k": "grid", "cols": 9, "rows": 2}, {"k": "areatiles", "cols": 9, "rows": 2}, {"k": "geoboard", "size": 10, "shapes": [[[0, 0], [9, 0], [9, 2], [0, 2]]], "show": ["area", "perimeter"]}],
+        [{"k": "grid", "cols": 12, "rows": 5}, {"k": "areatiles", "cols": 12, "rows": 5}, {"k": "array", "rows": 5, "cols": 12, "showTotal": True}],
+        [{"k": "grid", "cols": 10, "rows": 3}, {"k": "areatiles", "cols": 10, "rows": 3}, {"k": "geoboard", "size": 11, "shapes": [[[0, 0], [10, 0], [10, 3], [0, 3]]], "show": ["area", "perimeter"]}],
+    ],
+    "exit": [
+        [{"k": "grid", "cols": 5, "rows": 5}, {"k": "areatiles", "cols": 5, "rows": 5}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [5, 0], [5, 5], [0, 5]]], "show": ["area", "perimeter"]}],
+        [{"k": "grid", "cols": 9, "rows": 3}, {"k": "areatiles", "cols": 9, "rows": 3}, {"k": "geoboard", "size": 10, "shapes": [[[0, 0], [9, 0], [9, 3], [0, 3]]], "show": ["area", "perimeter"]}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "array", "rows": 7, "cols": 4, "showTotal": True}, {"k": "array", "rows": 7, "cols": 4, "showTotal": True}),
+        ({"k": "base10", "a": 69, "op": "show", "cols": ["T", "O"]}, {"k": "equalgroups", "groups": 3, "each": 23, "total": "?", "answer": 69}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}, {"k": "fractionbar", "den": 4, "shaded": 1}),
+        ({"k": "base10", "a": 562, "b": 238, "op": "-", "cols": ["H", "T", "O"]}, {"k": "pvchart", "digits": 562}),
+    ],
+    "prereq": [
+        ({"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"]}, {"k": "shapes2d"}),
+        ({"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": [0, 5, 10, 12, 15, 20], "marks": [12, 15]}, {"k": "numberline", "from": 0, "to": 20}),
+        ({"k": "array", "rows": 5, "cols": 4, "showTotal": True}, {"k": "array", "rows": 5, "cols": 4, "showTotal": True}),
+    ],
+    "ido": [
+        ({"k": "areatiles", "cols": 7, "rows": 5}, {"k": "grid", "cols": 7, "rows": 5}),
+        ({"k": "areatiles", "cols": 8, "rows": 4}, {"k": "grid", "cols": 8, "rows": 4}),
+    ],
+    "wedo": [
+        ({"k": "areatiles", "cols": 5, "rows": 3}, {"k": "grid", "cols": 5, "rows": 3}),
+        ({"k": "areatiles", "cols": 5, "rows": 4}, {"k": "equalgroups", "groups": 5, "each": 4, "total": "?", "answer": 20}),
+        ({"k": "areatiles", "cols": 10, "rows": 3}, {"k": "grid", "cols": 10, "rows": 3}),
+        ({"k": "areatiles", "cols": 9, "rows": 3}, {"k": "grid", "cols": 9, "rows": 3}),
+    ],
+    "youdo": [
+        ({"k": "areatiles", "cols": 7, "rows": 5}, {"k": "grid", "cols": 7, "rows": 5}),
+        ({"k": "areatiles", "cols": 6, "rows": 2}, {"k": "grid", "cols": 6, "rows": 2}),
+        ({"k": "areatiles", "cols": 10, "rows": 3}, {"k": "grid", "cols": 10, "rows": 3}),
+        ({"k": "areatiles", "cols": 9, "rows": 6}, {"k": "grid", "cols": 9, "rows": 6}),
+        ({"k": "areatiles", "cols": 12, "rows": 4}, {"k": "grid", "cols": 12, "rows": 4}),
+        ({"k": "areatiles", "cols": 9, "rows": 2}, {"k": "grid", "cols": 9, "rows": 2}),
+        ({"k": "areatiles", "cols": 12, "rows": 5}, {"k": "grid", "cols": 12, "rows": 5}),
+        ({"k": "areatiles", "cols": 10, "rows": 3}, {"k": "grid", "cols": 10, "rows": 3}),
+    ],
+    "exit": [
+        ({"k": "areatiles", "cols": 5, "rows": 5}, {"k": "grid", "cols": 5, "rows": 5}),
+        ({"k": "areatiles", "cols": 9, "rows": 3}, {"k": "grid", "cols": 9, "rows": 3}),
+    ],
+})
