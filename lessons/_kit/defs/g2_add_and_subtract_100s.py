@@ -257,3 +257,109 @@ for p, g in zip(L["exit"], [
         tier2="Allow flats.", watch="Writing 913. Response: “500 is 5 hundreds, not 5 tens.”",
         reveals="Scales the fact; names the place that changed."),
 ]): p["guide"] = g
+
+# ---------- 26 Nov: Visual / concrete support card on every problem; warm-up wording and tools ----------
+def _sup(p, concrete, visual, say, tools, ideas=None):
+    s = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: s["ideas"] = ideas
+    p["guide"] = p.get("guide", "") + _gd(support=s)
+
+def _hto(n, more):
+    return f"Build {n} with flats, rods and cubes on the chart. {more}"
+
+for p, s in zip(L["prereq"] + L["ido"] + L["wedo"] + L["youdo"] + L["exit"], [
+    # check
+    (["Put 8 counters on a ten frame.", "Take away 5 counters.", "Count what is left: 3."],
+     ["Draw a number line 0 to 10.", "Start at 8. Jump back 5 ones.", "You land on 3."],
+     "“8 take away 5 leaves 3.”", [{"k": "tenframe", "count": 8}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "jumps": [[8, 3, "−5"]]}]),
+    (["Build 461: 4 flats, 6 rods, 1 cube.", "Touch each flat: 1, 2, 3, 4 hundreds."],
+     ["Draw a place value chart.", "Write 4 in Hundreds, 6 in Tens, 1 in Ones."],
+     "“Each flat is 100. 4 flats is 4 hundreds.”", [PV(461, "number")]),
+    (["Put 5 hundred counters and 2 ten counters on the chart.", "Count: 100, 200, 300, 400, 500, 510, 520."],
+     ["Draw the chart: 5 in Hundreds, 2 in Tens, 0 in Ones.", "Read it: 520."],
+     "“5 hundreds and 2 tens is 520. No ones, so we write 0.”", [PV(520)]),
+    # I Do
+    (["Build 434 with flats, rods and cubes.", "Add 2 flats to the hundreds.", "Count the flats: 6 hundreds. Read 634."],
+     ["Draw 434 on a place value chart.", "Draw 2 more squares in Hundreds.", "Change only the hundreds digit: 634."],
+     "“200 is 2 hundreds. 4 hundreds plus 2 hundreds is 6 hundreds.”", [PV(434), HUND(434, 634)]),
+    (["Build 634.", "Take away 4 flats.", "Count the flats left: 2 hundreds. Read 234."],
+     ["Draw 634 on the chart.", "Cross out 4 hundreds.", "Write what is left: 234."],
+     "“6 hundreds minus 4 hundreds is 2 hundreds. Tens and ones stay.”", [PV(634), HUND(634, 234)]),
+    # We Do
+    (["Build 523: 5 flats, 2 rods, 3 cubes in 3 piles.", "Add 2 flats to the flat pile: 7 flats.", "Push the piles together: 723."],
+     ["Draw the part-whole model 500, 20, 3.", "Change 500 to 700.", "Put the parts back: 700, 20 and 3 is 723."],
+     "“200 joins the hundreds part. 523 + 200 = 723.”", [PW(523, [500, 20, 3]), PV(523)]),
+    (["Build 412.", "Take away 3 flats (the part 300).", "What is left is the other part: 112."],
+     ["Draw a bar of 412: 300 and ?.", "4 hundreds minus 3 hundreds is 1 hundred.", "The other part is 112."],
+     "“Whole minus a part is the other part.”", [PW(412, [300, "?"]), {"k": "barmodel", "mode": "partwhole", "whole": 412, "parts": [300, "?"], "answer": 112}]),
+    (["Build 547 with counters.", "Take away 4 hundred counters (not 4 ten counters).", "Read what is left: 147."],
+     ["Draw the chart with 547.", "Cross out 4 hundreds.", "Compare 147 with Tiny's 507."],
+     "“400 is 4 hundreds. Take them from the hundreds.”", [PV(547), HUND(547, 147)]),
+    (["Build 721.", "Add back the 2 flats Sara took away.", "Read the start number: 921."],
+     ["Draw a number line 600 to 1,000.", "Jump forward 200 from 721.", "Land on 921. Check: 921 − 200 = 721."],
+     "“Add undoes subtract. We go back with + 200.”", [{"k": "numberline", "from": 600, "to": 1000, "step": 100, "labels": "all", "marks": [721], "jumps": [[721, 921, "+200"]]}, PV(721)]),
+    # You Do
+    (["Build 351 with counters.", "Add 3 hundred counters.", "Count the hundreds: 6. Read 651."],
+     ["Draw 351 on the chart.", "Draw 3 more circles in Hundreds.", "Write 651."],
+     "“3 hundreds plus 3 hundreds is 6 hundreds.”", [PV(351), HUND(351, 651)]),
+    (["Build 726 with flats, rods and cubes.", "Take away 4 flats.", "Read 326."],
+     ["Cross out 4 flats in the picture.", "Count the flats left: 3.", "Write 326."],
+     "“7 hundreds minus 4 hundreds is 3 hundreds.”", [PV(726), HUND(726, 326)]),
+    (["Put 4 flats on the table. Add 3 flats.", "Count the flats: 7 hundreds."],
+     ["Draw 4 squares and 3 squares.", "7 squares is 7 hundreds: 700."],
+     "“4 + 3 = 7, so 4 hundreds plus 3 hundreds is 7 hundreds.”", [{"k": "counters", "n": 7, "color": "red"}, HUND(400, 700)]),
+    (["Build 872.", "Take away 572: 5 flats, 7 rods, 2 cubes.", "Only 3 flats are left: 300."],
+     ["Draw a bar of 872: 572 and ?.", "Tens and ones match.", "8 hundreds minus 5 hundreds: 300."],
+     "“The parts differ only in the hundreds.”", [PW(872, [572, "?"]), {"k": "barmodel", "mode": "partwhole", "whole": 872, "parts": [572, "?"], "answer": 300}]),
+    (["Build 148. Add flats until you have 648.", "Count the flats you added: 5, so 500.", "Build 397. Take away flats to 197: 2, so 200."],
+     ["Number line: jump 148 to 648 in hundreds.", "Count the jumps: 5 jumps is 500.", "Jump back 397 to 197: 2 jumps is 200."],
+     "“Count the hundreds that changed.”", [{"k": "numberline", "from": 100, "to": 700, "step": 100, "labels": "all", "marks": [148, 648]}, PV(148), PV(397)]),
+    (["Build 736.", "Take away all 7 flats.", "Read the rods and cubes: 36."],
+     ["Draw the chart. Cross out 7 hundreds.", "Hundreds is empty. Write 36."],
+     "“0 hundreds: we do not write a 0 in front.”", [PV(736), HUND(736, 36)]),
+    (["Build 731. Take away 3 flats: 431.", "Build 231. Add flats until it is 431.", "Count the flats added: 2, so 200."],
+     ["Number line 200 to 800.", "Jump back 300 from 731 to 431.", "Jump from 231 to 431: 2 jumps of 100."],
+     "“Find Eva's number first. Then Tommy goes to the same number.”", [{"k": "numberline", "from": 200, "to": 800, "step": 100, "labels": "all", "jumps": [[731, 431, "−300"], [231, 431, "+200"]]}, PV(731), PV(231)]),
+    (["Build 295. Add 4 flats: 695.", "Take away 1 flat: 595."],
+     ["Number line 200 to 700.", "Jump +400 from 295 to 695.", "Jump −100 to 595."],
+     "“Bakes is add. Sells is subtract. Only the hundreds change.”", [{"k": "numberline", "from": 200, "to": 700, "step": 100, "labels": "all", "jumps": [[295, 695, "+400"], [695, 595, "−100"]]}, PV(295)]),
+    # exit
+    (["Build 462. Add 3 flats: 762.", "Build 845. Take away 8 flats: 45."],
+     ["Draw each number on a chart.", "Change only the hundreds digit.", "845 − 800: Hundreds is empty, write 45."],
+     "“Only the hundreds change.”", [PV(462), PV(845)]),
+    (["Build 963.", "Take away 5 flats.", "Read 463. The hundreds changed."],
+     ["Draw 963 on the chart.", "Cross out 5 hundreds.", "Circle the hundreds place."],
+     "“9 − 5 = 4, so 9 hundreds minus 5 hundreds is 4 hundreds.”", [PV(963), HUND(963, 463)]),
+]):
+    _sup(p, *s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we find 13 − 5.", steps=["Start at 13.", "Count back 5.", "Write 8."],
+        point="Count back 3 to get to 10, then 2 more: 13 − 5 = 8.", ell="Frame: “13 − 5 = ___.”",
+        tier2="Use 13 counters in two ten frames.", watch="Writing 18 (adds). Response: “Minus means take away.”",
+        tools=[{"k": "tenframe", "count": 10, "count2": 3}, {"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all", "jumps": [[13, 8, "−5"]]}],
+        support=dict(concrete=["Put 13 counters on two ten frames.", "Take away 3, then 2 more.", "Count what is left: 8."],
+                     visual=["Number line 0 to 15.", "Jump back 3 to 10, then 2 to 8."],
+                     say="“13 take away 5 is 8.”", tools=[{"k": "tenframe", "count": 10, "count2": 3}])),
+    _gd(intro="In this box we count the sides of a shape.", steps=["Put a finger on one side.", "Count each side once.", "Write 5."],
+        point="A side is a straight line. This shape has 5 sides, so it is a pentagon.", ell="Frame: “It has ___ sides.”",
+        tier2="Mark each side with a dot as you count.", watch="Counting a side twice. Response: “Start at the dot. Stop when you get back.”",
+        tools=[{"k": "shapes2d", "shape": "pentagon", "show": ["sides"]}],
+        support=dict(concrete=["Make the shape on a geoboard.", "Count the bands: 5 sides."],
+                     visual=["Number each side 1 to 5 on the picture."],
+                     say="“Count each side once: 5 sides.”", tools=[{"k": "shapes2d", "shape": "pentagon", "show": ["sides"]}])),
+    _gd(intro="In this box we count the money.", steps=["Start with the biggest coin: 25.", "Count on 10: 35.", "Count on 10: 45. Write 45."],
+        point="Start with the biggest coin and count on, so we count less.", ell="Frame: “There are ___ dirhams.”",
+        tier2="Touch each coin as you count on.", watch="Writing 3 (counts coins). Response: “Count the dirhams, not the coins.”",
+        tools=[{"k": "coins", "coins": [25, 10, 10], "grade": "Grade 2"}],
+        support=dict(concrete=["Lay out a 25 dh coin and two 10 dh coins.", "Count on: 25, 35, 45."],
+                     visual=["Number line 0 to 50.", "Jump 25, then 10, then 10."],
+                     say="“25, 35, 45 dirhams.”", tools=[{"k": "coins", "coins": [25, 10, 10], "grade": "Grade 2"}])),
+    _gd(intro="In this box we find 5 groups of 3.", steps=["Count the groups: 5.", "Each group has 3.", "Count in 3s or 5s: 15. Write 15."],
+        point="5 groups of 3 is 5 × 3. 3 rows of 5 is the same, so count in 5s: 5, 10, 15.", ell="Frame: “5 groups of 3 is ___.”",
+        tier2="Count the counters one by one, then in 5s.", watch="Writing 8 (adds 5 + 3). Response: “5 groups, 3 in each. Count them.”",
+        tools=[{"k": "equalgroups", "groups": 5, "each": 3, "total": 15}],
+        support=dict(concrete=["Make 5 plates with 3 counters each.", "Count all: 15."],
+                     visual=["Draw 5 circles with 3 dots in each.", "Count in 5s across: 5, 10, 15."],
+                     say="“5 groups of 3 is 15.”", tools=[{"k": "equalgroups", "groups": 5, "each": 3, "total": 15}, {"k": "array", "rows": 3, "cols": 5}])),
+]

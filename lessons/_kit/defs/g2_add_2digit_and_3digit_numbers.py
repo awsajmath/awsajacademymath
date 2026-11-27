@@ -187,7 +187,7 @@ for p, g in zip(L["youdo"], [
         watch="511 (the small 1 from the ones not added). Response: “Add every small 1.”"),
     _gd(point="Money: line up and add.",
         steps="1. Altogether: add. 2. Ones: 9 + 8 = 17: write 7, exchange. 3. Tens: 3 + 6 + 1 = 10: write 0, exchange. 4. Hundreds: 7 + 1 = 8.",
-        tell="“Write the dollar sign in the answer.”",
+        tell="“Write QR before the answer.”",
         ell="Pre-teach “bike”, “helmet” and “costs”.",
         tier2="Draw a bar: QR 739 and QR 68.",
         watch="QR 87 (no 0 tens). Response: “10 tens: write 0, exchange.”"),
@@ -229,7 +229,7 @@ for p, g in zip(L["exit"], [
 from defs._yb19 import upgrade, E, col, pvx, calc, Wm, wq, big  # noqa: E402
 
 WARM4 = [
-    calc("70 + 50 =", "120", "Addition", "fluency"),
+    calc("40 + 50 =", "90", "Addition", "fluency"),
     Wm(big("5 × 4 = {B}"), "20", "5 × 4 = ___", "Multiplication", "last week"),
     Wm(wq("Write &lt;, &gt; or =.", None, "476 {B} 467"), ">", "476 ___ 467", "Place value", "last month"),
     Wm(big("Half of 18 = {B}"), "9", "Half of 18 = ___", "Fractions", "last term"),
@@ -250,7 +250,94 @@ upgrade(L, {
               E("In this problem we make a number that needs 1 exchange.", pvx(241)), E("In this problem we find missing digits.", col("+", 357, 49))],
     "exit": [E("In this problem we add in columns.", col("+", 156, 63)), E("In this problem we line up the tens.", col("+", 307, 84))],
 }, WARM4, "In this lesson we will add a 2-digit number to a 3-digit number. We line up the ones and the tens, then exchange when we need to.",
-   "Use rods for 70 + 50; draw 5 groups of 4; build both numbers with counters; share 18 counters into 2 groups.")
+   "Use rods for 40 + 50; draw 5 groups of 4; build both numbers with counters; share 18 counters into 2 groups.")
 for _sec in ("ido", "wedo"):
     for _p in L[_sec]: _p.setdefault("multistep", False)
 L["wedo"].insert(0, L["ido"].pop(2))   # the Tiny check becomes the first We Do (2 modeled I Do keep the sheet in its cap)
+
+# ---------- qw3 (27 Nov): visual / concrete support card on every problem, warm-up guides, tools preloaded ----------
+from lessons import _gd as _g0  # noqa: E402
+
+
+def _S(c, v, s, *t, i=None):
+    d = dict(concrete=c, visual=v, say=s, tools=list(t))
+    if i: d["ideas"] = i
+    return d
+
+
+def _sup(L, sups):
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            kw = getattr(p.get("guide"), "kw", None)
+            p["guide"] = _g0(**{**kw, "support": s}) if kw is not None else p.get("guide", "") + _g0(support=s)
+
+
+def _add(a, b, ex):
+    """support card for a column addition a + b with base 10 on a place value chart"""
+    return _S([f"Build {a} with base 10 on a place value chart.", f"Build {b} under it: tens and ones only.",
+               "Put the ones together, then the tens, then the hundreds." + (" 10 ones? Swap them for 1 ten rod." if ex else "")],
+              [f"Draw {a} and {b} as sticks (tens) and dots (ones) in H, T, O columns.", "Ring each group of 10 you can make.",
+               "Write one digit in each column."],
+              f"“{b} has no hundreds. Its digits go under the tens and ones, because that is their value.”",
+              pvx(a), col("+", a, b))
+
+
+_sup(L, {
+    "prereq": [_S(["Build 252 with base 10: 2 flats, 5 rods, 2 cubes.", "Touch the 5 rods. Count them in tens: 10, 20, 30, 40, 50."],
+                  ["Draw 252 on a place value chart with dots.", "Ring the tens column. Write 50 under it."],
+                  "“The 5 is in the tens column. 5 tens is 50.”", pvx(252)),
+               _S(["Build 45 with 4 rods and 5 cubes.", "Add 2 rods. Count the rods in tens: 10, 20 ... 60, then the 5 cubes."],
+                  ["Draw a number line from 40 to 70.", "Jump +10, +10 from 45: 55, 65."],
+                  "“20 is 2 tens. The ones stay the same.”", {"k": "numberline", "from": 40, "to": 70, "step": 5, "marks": [45, 65], "jumps": [[45, 55, "+10"], [55, 65, "+10"]]}),
+               _add(156, 263, True)],
+    "ido": [_add(252, 23, False), _add(105, 87, True)],
+    "wedo": [_S(["Build 341 and 52 with base 10.", "Put 52 in the tens and ones. Is there a flat in 52? No.", "Add: 3 hundreds, 9 tens, 3 ones."],
+                ["Draw 52 as 5 sticks and 2 dots.", "Compare with Tiny's columns: 5 sticks are tens, not hundreds."],
+                "“52 has no hundreds. The 5 has a value of 50.”", pvx(341), col("+", 341, 52)),
+             _add(328, 36, True), _add(754, 66, True),
+             _S(["Make 234 with base 10.", "Add 5 rods one at a time: 244, 254, 264, 274, 284.", "Add 7 cubes: 291."],
+                 ["Draw an empty number line. Start at 234.", "Jump +50 to 284, then +7 to 291."],
+                 "“57 is 50 and 7. Add the tens, then the ones.”",
+                 {"k": "numberline", "from": 230, "to": 300, "step": 10, "marks": [234, 284, 291], "jumps": [[234, 284, "+50"], [284, 291, "+7"]]}),
+             _add(168, 42, True)],
+    "youdo": [_add(572, 45, True), _add(147, 38, True), _add(845, 72, True), _add(436, 85, True),
+              _S(["Use QR 100, QR 10 and QR 1 notes: make QR 739 and QR 68.", "Put the notes together. Swap 10 QR 1 notes for 1 QR 10 note."],
+                 ["Draw a bar: QR 739 and QR 68 are the parts.", "The whole is the cost altogether."],
+                 "“Altogether means add the 2 parts.”", {"k": "barmodel", "mode": "partwhole", "parts": [739, 68], "whole": "?", "answer": 807, "unit": "QR"}, col("+", 739, 68)),
+              _add(286, 69, True),
+              _S(["Build 241 with base 10.", "Make 83 with 8 rods and 3 cubes. Add them.", "Count the swaps: 12 tens, so 1 swap."],
+                 ["Write 241 + 83 in columns.", "Check each column: is it 10 or more?"],
+                 "“An exchange happens when a column has 10 or more.”", pvx(241), col("+", 241, 83)),
+              _S(["Build 49 with base 10.", "Add cubes to 9 ones until you have 16 ones: 7 more. So the missing ones digit is 7.", "Swap 10 ones for 1 ten. Find the tens: 5 + ? + 1 = 10, so 4."],
+                 ["Draw the column sum with boxes.", "Write the small 1 under the tens."],
+                 "“Which number add 9 gives 6 in the ones?”", col("+", 357, 49))],
+    "exit": [_add(156, 63, True), _add(307, 84, True)],
+})
+
+L["warm4_guides"] = [
+    _g0(intro="We add tens.", steps=["Say 40 as 4 tens and 50 as 5 tens.", "Add the tens: 4 + 5 = 9 tens.", "9 tens is 90."],
+        point="Adding tens is like adding ones: 4 tens + 5 tens = 9 tens, because we count tens like ones.", ell="Frame: “4 tens and 5 tens is ___ tens.”",
+        tier2="Give 9 rods to count.", watch="Writing 9. Response: “9 what? 9 tens is 90.”",
+        tools=[{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[40, 90, "+50"]]}],
+        support=_S(["Make 40 with 4 rods and 50 with 5 rods.", "Count all the rods in tens: 10, 20 ... 90."], ["Draw 4 sticks and 5 sticks.", "Count them in tens."],
+                   "“4 tens and 5 tens make 9 tens.”", {"k": "bundles", "tens": 9, "ones": 0})),
+    _g0(intro="We multiply by 5.", steps=["5 × 4 means 5 groups of 4.", "Count in 4s or count in 5s 4 times.", "Write 20."],
+        point="5 × 4 is 5 equal groups of 4; counting the groups gives the total.", ell="Frame: “5 groups of 4 is ___.”",
+        tier2="Count 5s on fingers: 5, 10, 15, 20.", watch="Writing 9 (added). Response: “× means groups. How many in each group?”",
+        tools=[{"k": "array", "rows": 5, "cols": 4, "showTotal": True}],
+        support=_S(["Make 5 groups of 4 cubes.", "Count all the cubes."], ["Draw 5 rows of 4 dots.", "Count in 4s: 4, 8, 12, 16, 20."],
+                   "“5 groups. 4 in each group. 20 in all.”", {"k": "equalgroups", "groups": 5, "each": 4, "total": 20})),
+    _g0(intro="We compare 2 numbers.", steps=["Look at the hundreds: 4 and 4, the same.", "Look at the tens: 7 and 6.", "7 tens is more, so 476 > 467."],
+        point="We compare the biggest place first, because 1 ten is worth more than all the ones.", ell="Frame: “___ is greater than ___.”",
+        tier2="Build both numbers with base 10.", watch="Looking at the ones (6 < 7). Response: “Start with the hundreds, then the tens.”",
+        tools=[{"k": "compare", "a": 476, "b": 467}],
+        support=_S(["Build 476 and 467 with base 10.", "Match the flats, then the rods. Who has more rods?"], ["Draw both on place value charts.", "Ring the tens: 7 and 6."],
+                   "“Same hundreds. 7 tens is more than 6 tens.”", {"k": "pvchart", "digits": 476}, {"k": "pvchart", "digits": 467})),
+    _g0(intro="We find half of 18.", steps=["Take 18 counters.", "Share them into 2 equal groups.", "Count one group: 9."],
+        point="Half means 2 equal parts; each part is half of the whole.", ell="Frame: “Half of 18 is ___.”",
+        tier2="Share 18 counters into 2 cups, one at a time.", watch="Unequal groups. Response: “Are the 2 groups the same?”",
+        tools=[{"k": "barmodel", "mode": "share", "total": 18, "groups": 2, "each": "?", "answer": 9}],
+        support=_S(["Share 18 counters into 2 cups, 1 at a time.", "Count one cup."], ["Draw a bar of 18 split into 2 equal parts.", "Write 9 in each part."],
+                   "“2 equal parts. Each part is half.”", {"k": "counters", "n": 18, "rows": 9})),
+]
