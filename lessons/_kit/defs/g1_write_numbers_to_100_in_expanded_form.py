@@ -27,7 +27,7 @@ def drawbox(w=420, h=200, label="Draw here."):
 WARM4 = [
     calc("8 + 5 =", "13", "Addition facts", "fluency"),
     calc("14 − 6 =", "8", "Subtract across 10", "last week"),
-    Wm(wq("Count the tens and ones.", TO(6, 2, 16), "{B}"), "62", "6 tens and 2 ones. What number?", "Place value", "last month"),
+    Wm(wq("Count the tens and ones.", TO(6, 2, 12), "{B}"), "62", "6 tens and 2 ones. What number?", "Place value", "last month"),
     Wm(wq("Count the coins.", coins_svg([10, 10, 10, 5]), "{B} dirhams"), "35 dirhams", "Count the coins: 10 dh, 10 dh, 10 dh, 5 dh.",
        "Money", "last term"),
 ]
@@ -43,7 +43,7 @@ L = dict(
     prereq=[
         dict(q=wq("Count the tens and ones.", TO(5, 3, 16), "{B} tens {B} ones"), a="5 tens 3 ones", slide="How many tens? How many ones?"),
         dict(q=big("50 + 3 = {B}"), a="53", slide="50 + 3 = ___"),
-        dict(q=big("4 tens = {B}"), a="40", slide="4 tens = ___"),
+        dict(q=wq("Count the tens.", TO(4, 0, 16), "{B}"), a="40", slide="4 tens = ___"),
     ],
     intro=dict(
         vocab=[("expanded form", "a number written as tens + ones: 50 + 3"), ("value", "what a digit is worth: the 5 in 53 is 50"),
@@ -68,8 +68,8 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Complete.", svg=TO(3, 6), work=big("36 = {B} + {B}"), a="30 + 6"),
         dict(stars=1, prompt="Complete.", svg=PW(29, [20, 9], r=50), work=big("29 = {B} + {B}"), a="20 + 9"),
-        dict(stars=1, prompt="Write the number.", work=big("60 + 7 = {B}"), a="67"),
-        dict(stars=2, prompt="Write 45 in expanded form.", work=big("45 = {B} + {B}"), a="40 + 5"),
+        dict(stars=1, prompt="Write the number.", work=big("60 + 7 = {B}"), calc=False, a="67"),
+        dict(stars=2, prompt="Write 52 in expanded form.", work=big("52 = {B} + {B}"), a="50 + 2"),
         dict(stars=2, prompt="Draw 47 with tens and ones. Then complete.", svg=drawbox(), work=big("47 = {B} + {B}"),
              a="4 tens and 7 ones; 40 + 7"),
         dict(stars=2, prompt="Circle all that are equal to 58.", work=choices(["50 + 8", "5 + 8", "8 + 50", "80 + 5"]),
@@ -160,9 +160,9 @@ attach(L, {
         N("In this problem we write the number.", "60 is 6 tens, 7 is 7 ones: 67.", ["6 tens.", "7 ones.", "67."], "Frame: “60 + 7 = ___.”",
           "Build it with rods and cubes.", "Writing 607. Response: “6 tens and 7 ones. How many digits?”", tell="“Tens digit first, then ones.”",
           tools=[BUN(6, 7)]),
-        N("In this problem we write 45 in expanded form.", "4 tens is 40, 5 ones is 5. 45 = 40 + 5.", ["Find the tens: 40.", "Find the ones: 5."],
-          "Frame: “45 is equal to ___ plus ___.”", "Place value chart.", "Writing 4 + 5. Response: “4 + 5 is 9, not 45.”", tell="“The tens part ends in 0.”",
-          tools=[BUN(4, 5)]),
+        N("In this problem we write 52 in expanded form.", "5 tens is 50, 2 ones is 2. 52 = 50 + 2.", ["Find the tens: 50.", "Find the ones: 2."],
+          "Frame: “52 is equal to ___ plus ___.”", "Place value chart.", "Writing 5 + 2. Response: “5 + 2 is 7, not 52.”", tell="“The tens part ends in 0.”",
+          tools=[BUN(5, 2), {"k": "pvchart", "cols": ["T", "O"], "digits": 52}]),
         N("In this problem we draw 47.", "Draw 4 rods (sticks) and 7 cubes (dots). 47 = 40 + 7.", ["Draw 4 tens.", "Draw 7 ones.", "Write 40 + 7."],
           "Frame: “I drew ___ tens and ___ ones.”", "Show how to draw a rod as a long stick and a cube as a dot.",
           "Drawing 47 cubes. Response: “Draw a ten as 1 stick.”", tell="“A stick is 10. A dot is 1.”", tools=[BUN(4, 7)]),
@@ -182,3 +182,62 @@ attach(L, {
           "Circling True. Note it.", reveals="Reads both sides of = by value."),
     ],
 })
+
+
+# ---------- 26 Nov additions (qw2 part05): support cards, warm4_guides, tools pre-loaded ----------
+from lessons import _gd as _gd26
+
+
+def _s(c, v, say, tools, ideas=None):
+    d = dict(concrete=c, visual=v, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add(sec, sups):
+    assert len(sups) == len(L[sec]), (sec, len(sups), len(L[sec]))
+    for p, s in zip(L[sec], sups): p["guide"] = p.get("guide", "") + _gd26(support=s)
+
+
+PV = lambda n: {"k": "pvchart", "cols": ["T", "O"], "digits": n}
+
+
+def _ex(t, o, say=None, draw=False):
+    n = 10 * t + o
+    c = [f"Build {n}: {t} rods and {o} cubes." if not draw else f"Build {n} with {t} rods and {o} cubes, then draw them: a stick for each rod, a dot for each cube.",
+         f"Slide the rods to one side and count in 10s: {', '.join(str(10 * i) for i in range(1, t + 1)) if t else '0'}.", f"Slide the cubes to the other side: {o}.", f"{n} = {10 * t} + {o}."]
+    return _s(c, [f"Draw a part-whole model: {n} at the top.", f"Write {10 * t} in one part and {o} in the other.", f"Write {n} = {10 * t} + {o}."],
+              say or f"“The {t} is in the tens, so it is worth {10 * t}. {n} is equal to {10 * t} plus {o}.”", [BUN(t, o), PWT(n, [10 * t, o]), PV(n)],
+              "Use arrow cards: put the 3 card on top of the 50 card to make 53, then pull them apart.")
+
+
+_add("prereq", [_ex(5, 3, "“5 rods are 5 tens. 3 cubes are 3 ones.”"), _ex(5, 3, "“50 is 5 tens. 50 and 3 make 53.”"),
+                _s(["Line up 4 rods.", "Count in 10s: 10, 20, 30, 40."], ["Jump 4 times in 10s on a number line."], "“4 tens is worth 40.”", [BUN(4, 0), {"k": "numberline", "from": 0, "to": 50, "step": 10, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"]]}])])
+_add("ido", [_ex(5, 3), _ex(7, 6)])
+_add("wedo", [_ex(8, 1), _ex(4, 4, "“Both digits are 4, but the tens 4 is worth 40. 44 = 40 + 4.”"),
+              _ex(8, 4, "“80 is the tens part even when it is written second. 4 + 80 = 84, not 48.”")])
+_add("youdo", [_ex(3, 6), _ex(2, 9), _ex(6, 7, "“60 is 6 tens and 7 is 7 ones: 67.”"), _ex(5, 2), _ex(4, 7, draw=True),
+               _s(["Build 58: 5 rods and 8 cubes.", "Build each choice: 50 + 8, 5 + 8, 8 + 50, 80 + 5.", "Which ones look the same as 58? 50 + 8 and 8 + 50."], ["Draw a part-whole model for 58: 50 and 8.", "Check each choice against the parts."],
+                  "“The order of the parts does not change the whole.”", [BUN(5, 8), PWT(58, [50, 8])]),
+               _ex(4, 5, "“45 has 4 tens and 5 ones. 4 tens is 40, so 45 = 40 + 5.”"), _ex(9, 3, "“9 tens is 90, so 93 = 90 + 3, not 9 + 3.”")])
+_add("exit", [_ex(6, 8), _ex(6, 7, "“7 + 60: 60 is 6 tens, 7 is 7 ones. That is 67, not 76.”")])
+for p, t in zip([L["youdo"][5], L["youdo"][7]] + L["exit"], [[BUN(5, 8), PWT(58, [50, 8])], [BUN(9, 3), PV(93)], [BUN(6, 8), PV(68)], [BUN(6, 7), PWT(67, [60, 7])]]):
+    p["guide"] = _gd26(tools=t) + p["guide"]
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we add 8 and 5.", steps=["8 needs 2 to make 10.", "5 is 2 and 3.", "10 + 3 = 13."], point="Make 10 first: 8 + 2 = 10, then 3 more is 13.",
+          ell="Frame: “8 and 5 make ___.”", tier2="2 ten frames.", watch="Writing 12. Response: “5 is 2 and 3. 10 and 3?”",
+          tools=[{"k": "tenframe", "count": 10, "frames": 2, "count2": 3}],
+          support=_s(["Put 8 counters on a ten frame.", "Add 5: 2 fill it, 3 go on the next frame.", "10 and 3: 13."], ["Draw a number line 8 to 13. Jump +2, then +3."], "“Fill the ten first.”", [{"k": "tenframe", "count": 8}])),
+    _gd26(intro="In this box we take 6 from 14.", steps=["14 − 4 = 10.", "6 is 4 and 2.", "10 − 2 = 8."], point="Take away to 10 first, then the rest.",
+          ell="Frame: “14 take away 6 is ___.”", tier2="2 ten frames.", watch="Writing 20. Response: “Take away makes fewer.”",
+          tools=[{"k": "numberline", "from": 6, "to": 14, "jumps": [[14, 10, "−4"], [10, 8, "−2"]]}],
+          support=_s(["Put 14 counters on 2 ten frames.", "Take the 4 loose ones: 10.", "Take 2 more: 8."], ["Draw a number line 6 to 14. Jump −4, then −2."], "“6 is 4 and 2. 14 − 4 = 10, 10 − 2 = 8.”", [{"k": "tenframe", "count": 10, "frames": 2, "count2": 4}])),
+    _gd26(intro="In this box we count tens and ones.", steps=["Count the rods in 10s: 60.", "Count on the cubes: 61, 62.", "Write 62."], point="6 tens and 2 ones is 62.",
+          ell="Frame: “6 tens and 2 ones is ___.”", tier2="Rods and cubes.", watch="Writing 8. Response: “Each rod is 10.”",
+          tools=[BUN(6, 2)], support=_ex(6, 2, "“Count the rods in 10s, then count on the ones: 62.”")),
+    _gd26(intro="In this box we count coins.", steps=["Count the 10 dh coins: 10, 20, 30.", "Count on the 5 dh coin: 35.", "Write 35."], point="Count the biggest coins first, then count on.",
+          ell="Frame: “There are ___ dirhams.”", tier2="Play coins.", watch="Writing 4 (counted coins). Response: “What is each coin worth?”",
+          tools=[{"k": "coins", "coins": [10, 10, 10, 5]}],
+          support=_s(["Put out 3 coins of 10 dh and 1 coin of 5 dh.", "Touch each: 10, 20, 30, 35."], ["Jump 10, 10, 10, then 5 on a number line."], "“We count what each coin is worth.”", [{"k": "coins", "coins": [10, 10, 10, 5]}])),
+]

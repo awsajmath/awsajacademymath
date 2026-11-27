@@ -84,3 +84,11 @@
 - [tools] exits had no tools; circle-all loaded 5 + 4 only -> all 5 cards; exit bonds and columns pre-loaded
 - [support] support cards on 19 problems + 4 warm4_guides; tools preloaded
 - practice level OK (6 + 3; 14 − 8 is in today's column ★★★). CCSS column format present. Answers recomputed: correct. slashcheck 0.
+
+## G1_Bonds_to_100_tens
+- [practice-level] warm4 box 4: "10 more than 46" (G1 place value) -> "Double 4" (= 8); Rotate line and help line updated
+- [layout-fill] warm4 box 3 "{BOX} tens {BOX} ones" wrapped -> two lines; rekenreks r 8 -> 11 (ido 70, wedo 90, youdo 60); hundred square cell 20 -> 26
+- [wording-sped-ell] 3 x "What bonds can you see?", 3 x "How many more to make 100?", "What mistake has Tiny made?", "Fill in the missing numbers." x2, "True or false? Circle.", "What do you notice?", "Is Tiny right?", exit "what is 80 + ___ = 100? How do you know?" -> Write / Find / Complete / Circle / Explain
+- [tools] generic tools (hundred 1 to 100 multiples, 1 rod for 1 ten, empty rekenrek, a 3-rod bundle for Tiny's 30 + 7) -> each problem's own tens, rekenrek count and jumps
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded
+- answers recomputed: correct. T/F test format present. slashcheck 0.

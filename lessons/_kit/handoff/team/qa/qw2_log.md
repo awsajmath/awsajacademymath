@@ -87,6 +87,14 @@
 - [support] support cards on 19 problems + 4 warm4_guides; tools preloaded
 - practice level OK (6 + 3; 14 − 8 is in today's column ★★★). CCSS column format present. Answers recomputed: correct. slashcheck 0.
 
+## G1_Bonds_to_100_tens
+- [practice-level] warm4 box 4: "10 more than 46" (G1 place value) -> "Double 4" (= 8); Rotate line and help line updated
+- [layout-fill] warm4 box 3 "{BOX} tens {BOX} ones" wrapped -> two lines; rekenreks r 8 -> 11 (ido 70, wedo 90, youdo 60); hundred square cell 20 -> 26
+- [wording-sped-ell] 3 x "What bonds can you see?", 3 x "How many more to make 100?", "What mistake has Tiny made?", "Fill in the missing numbers." x2, "True or false? Circle.", "What do you notice?", "Is Tiny right?", exit "what is 80 + ___ = 100? How do you know?" -> Write / Find / Complete / Circle / Explain
+- [tools] generic tools (hundred 1 to 100 multiples, 1 rod for 1 ten, empty rekenrek, a 3-rod bundle for Tiny's 30 + 7) -> each problem's own tens, rekenrek count and jumps
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded
+- answers recomputed: correct. T/F test format present. slashcheck 0.
+
 # qw2 part 01 log (G1, 27 Nov)
 
 ## G1_Compare_volume_and_capacity
@@ -268,6 +276,32 @@ COUNTS reviewed=14 found=45 fixed=45 by type: math=0, picture-mismatch=1, count-
 - [tools] exit problems had no tools -> bundles / part-whole with their numbers
 - [support] support cards on 20 problems + 4 warm4_guides; tools preloaded
 - answers recomputed (5, 15, 16, 12, 14, 16, 17, 18, 5 and 15, 13 and 23, 35, 60, 33, 3 and 13): correct. No CCSS gaps listed. slashcheck 0. audit 0, check_layout 0 FAIL (5 pages + 2 Extra).
+
+## G1_Four_operations_with_mass
+- [practice-level] warm4 box 2: "Share 20 into 5 equal groups" (divide by 5, Y2) -> "Share 10 into 2 equal groups" (5)
+- [practice-level] warm4 box 4: "47 + 31" column (2-digit addition, G1 level) -> "40 + 30 =" (70, add tens); strands and warm tier2 updated
+- [tools] check B, You Do 8 (balance) and both exit problems had no tools -> number line 12/24, bar model 12 + 8 with equal groups 4 x 5 kg, bar model 40 + 50, equal groups 6 x 2 kg
+- [omission] We Do 4 (Noor 64 − 23, column) is "slides only (Extra Practice PDF full)" -> not fixed: renderer packing
+- [layout-fill] I Do 1 and 2 dial scales print very small (sheet squeezed to level 2) -> not fixed: renderer level; readable on slides
+- [support] support cards on 22 problems + 4 warm4_guides; tools preloaded
+- answers recomputed (60, 20, 20 kg, 80, 20, 6, 41, 80, 30, 10 kg, 77, 17, 10, 5 and 13, True 20 = 20, 90, 12): correct. No CCSS gaps listed. slashcheck 0. audit 0, check_layout 0 FAIL (5 pages + 2 Extra).
+
+## G1_Four_operations_with_volume_and_capacity
+- [practice-level] warm4 box 3: "5 × 4 =" (multiplication sign, Y2) -> "Count in 5s: 5, 10, 15, ___" (20)
+- [practice-level] warm4 box 4: "64 − 30 =" (2-digit minus tens) -> "60 − 30 =" (30); strands and warm tier2 updated
+- [repeat] exit 1 "A has 40 mL. B has 25 mL. Find the total. Find the difference." = I Do 1 + I Do 2 -> 50 mL and 35 mL (85 mL; 15 mL); note and guide exits updated
+- [wording-sped-ell] I Do 3 "Sam pours 3 bottles ... Each bottle has 2 L." had no command -> "... Find the total volume."
+- [tools] We Do 2, You Do 3, You Do 6, You Do 8 and both exits had no tools -> equal groups (bottles x L), number line jumps 12 − 7 + 6, bar models with the exit numbers
+- [omission] We Do 4 (share 30 mL) is "slides only (Extra Practice PDF full)" -> not fixed: renderer packing
+- [support] support cards on 22 problems + 4 warm4_guides; tools preloaded
+- answers recomputed (65, 15, 6 L, 90, 20 L, 85 then 35, 15, 80, 50, 20 L, 77, 25, three cards = 20 L, 83 then 49, False 11 L, 85 and 15, 8 L): correct. No CCSS gaps listed. slashcheck 0. audit 0, check_layout 0 FAIL (5 pages + 2 Extra).
+
+## Needs shared fix
+- warm4_guides are not read by the renderer: render_site.py (guideProblems 'warm-i') and the slide notes use L["warm4"][i]["guide"] only. Every def here sets both L["warm4_guides"] and each warm4 box's "guide". Proposed: in render_html.warm4(), `w.setdefault("guide", (L.get("warm4_guides") or [None]*4)[i])`.
+- render_sheet_weasy.py Extra Practice packing: items are reported "slides only (Extra Practice PDF full)" while the Extra PDF has room (G1_Find_change: Extra page 2 two thirds empty, 3 items dropped; also G1_Fact_families 3, G1_Draw_2D_shapes 1, G1_Estimate 1, G1_Four_operations_with_mass 1, G1_Four_operations_with_volume 1). Proposed: after placing, try each dropped item again in leftover space before giving up, or shrink cells to level 1/2 on the Extra PDF before dropping.
+- render_sheet_weasy.py pagination: G1_Find_a_quarter page 2 holds only the Learn box (half a page empty) because the 2 I Do cells move to page 3 together.
+
+COUNTS reviewed=13 found=63 fixed=55 by type: math=0, picture-mismatch=1, count-mismatch=0, unanswerable=0, wording-sped-ell=2, teacher-notes=0, omission=6 (0 fixed; Draw_2D_shapes reduced 3 -> 1), fraction-slash=0, money=0, layout-overflow=1, layout-fill=3 (1 fixed), layout-pages=0, work-area=0, ccss-test-type=0, spelling-style=0, repeat=15, other=2, support=13, practice-level=9, tools=11
 
 # qw2 part03 log (G1, 27 Nov)
 
@@ -605,4 +639,17 @@ COUNTS reviewed=14 found=50 fixed=49 by type: math=0, picture-mismatch=1, count-
 - [tools] every grid tool was generic {"k": "grid"} -> 6 by 6 grid like the pictures; "circle the shapes with a line of symmetry" opened plain pattern blocks -> shapes2d with that problem's 5 shapes and symmetry shown
 - [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (6 × 6 grid, geoboard, shapes2d lists with symmetry, hexagon sides, bundles 5 tens, number lines)
 - answers recomputed: correct (Yes, Yes, 3; rectangle 2 each side, triangle vertex 2 right; T shape, No (a copy), B C E, middle lines; rectangle 4 × 2, triangle 1 right, trapezoid 1 and 2, lines, A C E, I shape, arrow, True; house 2 right, lines). Practice level: 7 + 6, hexagon sides, 50 − 20, count in 2s (K). No CCSS gaps listed (test types already in: circle shapes with a line of symmetry, draw the line). slashcheck TOTAL 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra).
+
+## G1_Write_numbers_to_100_in_expanded_form
+- [repeat] You Do 4 "Write 45 in expanded form" repeated You Do 7 (Explain why 45 = 40 + 5) -> "Write 52 in expanded form" (50 + 2); note + tools updated
+- [layout-pages] check_layout 4 FAIL on page 1 (warm-up 1 and 2 calc grids only 22 mm, 37% not grid) because check C "4 tens = ___" took a row of its own -> check C is now "Count the tens." with a picture of 4 rods (3 checks in one row); 0 FAIL
+- [layout-fill] Extra You Do 3 "60 + 7 = ___" got a calc grid (36% not grid, FAIL) -> calc=False (an answer box; the task is to write the number)
+- [tools] You Do 6, You Do 8 and both exits had no tools -> bundles + part-whole / pvchart with each number
+- [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (bundles tens/ones, part-whole with the tens value and ones, pvchart T/O, ten frames, number lines, coins 10 10 10 5)
+- answers recomputed: correct (5/3, 53, 40; 5 tens 3 ones / 50 + 3, 70 + 6; 8 1 / 80 + 1 = 81, 40 + 4, False 84; 30 + 6, 20 + 9, 67, 50 + 2, 40 + 7, 50 + 8 and 8 + 50, 4 5 40, b); 60 + 8, False 67). Practice level: 8 + 5, 14 − 6, 6 tens 2 ones, 35 dh (K). No CCSS gaps listed. slashcheck TOTAL 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra).
+
+## G1_Write_numbers_to_100_in_words
+- [tools] check A and B, We Do 4 (Tiny "twenty-ten"), You Do 6 and 7 and both exits had no tools -> ten frame 9, bundles 17, 100 square 29/30, bundles + pvchart 42 / 53 / 91, rods for forty and twenty
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (bundles tens/ones, part-whole with the tens value, 100 square with the number shaded, pvchart T/O, ten frames, number line −5 −2)
+- answers recomputed: correct (nine, seventeen, 3/5; seventy-six, eighty-three, 58; 45 forty-five, thirty-nine, 48, False thirty; seventy, twenty-one, 64, 36, eighty-seven, b) 42, forty and twenty, False fifty-seven; 53 fifty-three, 91); cube pictures checked (48, 36, 53 in rows of 10). Practice level: 9 + 4, 15 − 7, 4 tens 7 ones, count in 10s (K). No CCSS gaps listed. slashcheck TOTAL 0. Audit 0, check_layout 0 FAIL (5 + 1 Extra).
 

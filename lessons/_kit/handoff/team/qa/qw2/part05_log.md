@@ -83,3 +83,16 @@
 - [tools] every grid tool was generic {"k": "grid"} -> 6 by 6 grid like the pictures; "circle the shapes with a line of symmetry" opened plain pattern blocks -> shapes2d with that problem's 5 shapes and symmetry shown
 - [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (6 × 6 grid, geoboard, shapes2d lists with symmetry, hexagon sides, bundles 5 tens, number lines)
 - answers recomputed: correct (Yes, Yes, 3; rectangle 2 each side, triangle vertex 2 right; T shape, No (a copy), B C E, middle lines; rectangle 4 × 2, triangle 1 right, trapezoid 1 and 2, lines, A C E, I shape, arrow, True; house 2 right, lines). Practice level: 7 + 6, hexagon sides, 50 − 20, count in 2s (K). No CCSS gaps listed (test types already in: circle shapes with a line of symmetry, draw the line). slashcheck TOTAL 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra).
+
+## G1_Write_numbers_to_100_in_expanded_form
+- [repeat] You Do 4 "Write 45 in expanded form" repeated You Do 7 (Explain why 45 = 40 + 5) -> "Write 52 in expanded form" (50 + 2); note + tools updated
+- [layout-pages] check_layout 4 FAIL on page 1 (warm-up 1 and 2 calc grids only 22 mm, 37% not grid) because check C "4 tens = ___" took a row of its own -> check C is now "Count the tens." with a picture of 4 rods (3 checks in one row); 0 FAIL
+- [layout-fill] Extra You Do 3 "60 + 7 = ___" got a calc grid (36% not grid, FAIL) -> calc=False (an answer box; the task is to write the number)
+- [tools] You Do 6, You Do 8 and both exits had no tools -> bundles + part-whole / pvchart with each number
+- [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (bundles tens/ones, part-whole with the tens value and ones, pvchart T/O, ten frames, number lines, coins 10 10 10 5)
+- answers recomputed: correct (5/3, 53, 40; 5 tens 3 ones / 50 + 3, 70 + 6; 8 1 / 80 + 1 = 81, 40 + 4, False 84; 30 + 6, 20 + 9, 67, 50 + 2, 40 + 7, 50 + 8 and 8 + 50, 4 5 40, b); 60 + 8, False 67). Practice level: 8 + 5, 14 − 6, 6 tens 2 ones, 35 dh (K). No CCSS gaps listed. slashcheck TOTAL 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra).
+
+## G1_Write_numbers_to_100_in_words
+- [tools] check A and B, We Do 4 (Tiny "twenty-ten"), You Do 6 and 7 and both exits had no tools -> ten frame 9, bundles 17, 100 square 29/30, bundles + pvchart 42 / 53 / 91, rods for forty and twenty
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (bundles tens/ones, part-whole with the tens value, 100 square with the number shaded, pvchart T/O, ten frames, number line −5 −2)
+- answers recomputed: correct (nine, seventeen, 3/5; seventy-six, eighty-three, 58; 45 forty-five, thirty-nine, 48, False thirty; seventy, twenty-one, 64, 36, eighty-seven, b) 42, forty and twenty, False fifty-seven; 53 fifty-three, 91); cube pictures checked (48, 36, 53 in rows of 10). Practice level: 9 + 4, 15 − 7, 4 tens 7 ones, count in 10s (K). No CCSS gaps listed. slashcheck TOTAL 0. Audit 0, check_layout 0 FAIL (5 + 1 Extra).
