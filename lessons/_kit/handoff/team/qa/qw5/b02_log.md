@@ -93,3 +93,9 @@
 - [practice-level] warm4 box 2: 8.45 − 3.21 (decimals, G4/G5) -> 845 − 321 = 524; box 3: round 6.82 to 1 decimal place (G5) -> round 682 to the nearest 10 = 680; box 4: 3,406 + 2,795 (G4) -> 406 + 295 = 701; strands and warm tier2 note updated
 - [support] support cards on 19 problems + 4 warm4_guides with tools; tools preloaded
 - answers recomputed (0.3; 9.4; 9.5; 4.76; 9.67; 11.1; No 5.3; 7.29; column; 9.5; 6.5; 7.2; 8.4; 9.19; 43.33; QR 12.49, QR 7.51; Yes 14.49; 10.75; 4.39): correct. No CCSS gaps listed. QR money only.
+
+## Needs shared fix
+- defs/_yb05.py / renderer: none blocking. Note only: the sheet layout puts a wide check frame before narrower ones and keeps the A/B/C labels, so labels can print out of order (seen in G4_Efficient_division, fixed in the def by reordering prereq). A renderer-side relabel in page order would prevent this elsewhere.
+- Several older defs (_g4_problems / _cc_b2 / _yb37 based) build notes with lessons._gd directly; support cards and tools were appended as a second _gd block (tools strip + card at the end of the note). If the player expects the tools strip first, lessons._gd-based upgrade helpers would be needed.
+
+COUNTS reviewed=13 found=54 fixed=54 by type: repeat=10 (14 items), practice-level=12 (26 items), tools=12, support=13, picture-mismatch=1, fraction-slash=1, layout-fill=2, work-area=1, teacher-notes=1, other=1, math=0, count-mismatch=0, unanswerable=0, wording-sped-ell=0, omission=0, money=0, layout-overflow=0, layout-pages=0, ccss-test-type=0, spelling-style=0
