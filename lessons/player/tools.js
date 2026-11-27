@@ -789,38 +789,70 @@
     setup(); draw(); if (fresh) f.set.open = true;
   }
 
-  /* ========== 10. Tens and ones bundles (sticks) ========== */
+  /* ========== 10. Hundreds, tens and ones bundles (sticks) ==========
+     A hundred is a big bundle of 10 ten-bundles (blue band). Tap a hundred to break it into 10 tens,
+     tap a ten to break it into 10 ones. The Hundreds column shows when cfg.hundreds is set (even 0),
+     when there are hundreds, or after "Make a hundred". */
   function bundles(b, cfg, fresh) {
     const f = frame(b), st = Object.assign({ tens: 2, ones: 4 }, cfg, { rev: {} });
-    let t = 0, o = 0;
-    const setup = () => { t = clamp(Math.round(num(st.tens)) || 0, 0, 20); o = clamp(Math.round(num(st.ones)) || 0, 0, 40); };
-    const stick = (x, y) => `<rect x="${x}" y="${y}" width="9" height="120" rx="3" fill="#e9b96e" stroke="#8a5a1a" stroke-width="1.5"/>`;
+    let h = 0, t = 0, o = 0, showH = cfg && cfg.hundreds != null;
+    const setup = () => { h = clamp(Math.round(num(st.hundreds)) || 0, 0, 9); t = clamp(Math.round(num(st.tens)) || 0, 0, 30); o = clamp(Math.round(num(st.ones)) || 0, 0, 40); if (h) showH = true; };
+    const stick = (x, y, w = 9) => `<rect x="${x}" y="${y}" width="${w}" height="120" rx="3" fill="#e9b96e" stroke="#8a5a1a" stroke-width="1.5"/>`;
+    // one ten: 10 sticks with a red band
+    const ten = (x, y) => { let s = ''; for (let j = 0; j < 10; j++) s += stick(x + j * 11, y); return s + `<rect x="${x - 4}" y="${y + 52}" width="${10 * 11 + 6}" height="14" rx="4" fill="#c0392b"/>`; };
+    // one hundred: 10 thin ten-bundles side by side (each with its red band) tied by a blue band
+    const hundred = (x, y) => {
+      let s = '';
+      for (let k = 0; k < 10; k++) { const bx = x + k * 21; for (let j = 0; j < 4; j++) s += stick(bx + j * 4.5, y, 4); s += `<rect x="${bx - 1}" y="${y + 30}" width="20" height="8" rx="2" fill="#c0392b"/>`; }
+      return s + `<rect x="${x - 6}" y="${y + 52}" width="${10 * 21 + 10}" height="18" rx="5" fill="#1f5fbf"/>`;
+    };
     function draw(reset) {
-      if (reset) { st.rev = {}; setup(); }
-      const W = 900, TX = 20, TW = 580, OX = 630, per = 4, oper = 10;
-      const rows = Math.max(1, Math.ceil(t / per), Math.ceil(o / oper));
-      let g = `<rect x="${TX}" y="10" width="${TW}" height="${50 + rows * 150}" rx="10" fill="#eef5ff" stroke="#9bb" stroke-width="2"/>` +
-        `<rect x="${OX}" y="10" width="${W - OX - 10}" height="${50 + rows * 150}" rx="10" fill="#fff6e6" stroke="#cba" stroke-width="2"/>` +
-        T(TX + TW / 2, 34, 'Tens', 28) + T(OX + (W - OX - 10) / 2, 34, 'Ones', 28);
-      for (let k = 0; k < t; k++) {
-        const x = TX + 22 + (k % per) * 140, y = 70 + Math.floor(k / per) * 150;
-        let s = ''; for (let j = 0; j < 10; j++) s += stick(x + j * 11, y);
-        g += `<g class="tk-bundle" data-b="${k}">${s}<rect x="${x - 4}" y="${y + 52}" width="${10 * 11 + 6}" height="14" rx="4" fill="#c0392b"/></g>`;
+      if (reset) { st.rev = {}; showH = cfg && cfg.hundreds != null; setup(); }
+      const HW = showH ? 360 : 0, HX = 20, TX = HX + HW + (showH ? 20 : 0), TW = 580, OX = TX + TW + 30, OW = 260, W = OX + OW + 10;
+      const hper = 2, per = 4, oper = 10;
+      const rows = Math.max(showH ? 3 : 1, Math.ceil(t / per), Math.ceil(o / oper));
+      const H = 50 + rows * 150;
+      let g = '';
+      g += `<rect x="${TX}" y="10" width="${TW}" height="${H}" rx="10" fill="#eef5ff" stroke="#9bb" stroke-width="2"/>` +
+        `<rect x="${OX}" y="10" width="${OW}" height="${H}" rx="10" fill="#fff6e6" stroke="#cba" stroke-width="2"/>` +
+        T(TX + TW / 2, 34, 'Tens', 28) + T(OX + OW / 2, 34, 'Ones', 28);
+      if (showH) {   // the hundreds bucket: bundles of 100 drop in, the number on the bucket counts them
+        const bx = HX + 30, bw = HW - 60, by = 120, bh = Math.max(330, H - 170);
+        g += T(HX + HW / 2, 34, 'Hundreds', 28) +
+          `<path d="M${bx + bw * 0.25} ${by} A ${bw * 0.25} 60 0 0 ${bx + bw * 0.75} ${by}" fill="none" stroke="#6b7c93" stroke-width="5"/>` +
+          `<path d="M${bx} ${by} L${bx + bw} ${by} L${bx + bw - 40} ${by + bh} L${bx + 40} ${by + bh} Z" fill="#dfe9fb" stroke="#1f5fbf" stroke-width="4"/>` +
+          `<ellipse cx="${bx + bw / 2}" cy="${by}" rx="${bw / 2}" ry="14" fill="#c9d9f5" stroke="#1f5fbf" stroke-width="4"/>`;
+        for (let k = 0; k < h; k++) {   // bundles stack inside the bucket, small
+          const cx = bx + 30 + (k % 2) * 125, cy = by + 26 + Math.floor(k / 2) * 50;
+          g += `<g class="tk-bundle" data-h="${k}" transform="translate(${cx} ${cy}) scale(0.5)">${hundred(0, 0)}</g>`;
+        }
+        g += `<circle cx="${HX + HW / 2}" cy="${by + bh - 46}" r="40" fill="#1f5fbf"/>` + T(HX + HW / 2, by + bh - 34, String(h), 40, '#fff') +
+          T(HX + HW / 2, by + bh + 38, `${h} hundred${h === 1 ? '' : 's'} = ${(h * 100).toLocaleString('en-US')}`, 24);
       }
+      for (let k = 0; k < t; k++) g += `<g class="tk-bundle" data-b="${k}">${ten(TX + 22 + (k % per) * 140, 70 + Math.floor(k / per) * 150)}</g>`;
       for (let k = 0; k < o; k++) g += stick(OX + 20 + (k % oper) * 22, 70 + Math.floor(k / oper) * 150);
       f.view.innerHTML = svgOpen(W, 70 + rows * 150) + g + '</svg>';
-      f.out.innerHTML = 'Tens: ' + hq(st, 't', String(t)) + ' Ones: ' + hq(st, 'o', String(o)) + ' Number: ' + hq(st, 'n', (t * 10 + o).toLocaleString('en-US'));
+      f.out.innerHTML = (showH ? 'Hundreds: ' + hq(st, 'h', String(h)) + ' ' : '') + 'Tens: ' + hq(st, 't', String(t)) + ' Ones: ' + hq(st, 'o', String(o)) +
+        ' Number: ' + hq(st, 'n', (h * 100 + t * 10 + o).toLocaleString('en-US'));
     }
-    f.view.addEventListener('click', e => { if (e.target.closest && e.target.closest('[data-b]') && t > 0) { t--; o += 10; draw(); } });
+    f.view.addEventListener('click', e => {
+      const el = e.target.closest && e.target.closest('[data-h],[data-b]'); if (!el) return;
+      if (el.hasAttribute('data-h') && h > 0 && t <= 20) { h--; t += 10; draw(); }
+      else if (el.hasAttribute('data-b') && t > 0 && o <= 30) { t--; o += 10; draw(); }
+    });
     tapHQ(f.out, st, () => draw());
-    btn(f.btns, 'Make a ten', () => { if (o >= 10) { o -= 10; t++; draw(); } });
-    btn(f.btns, 'Break a ten', () => { if (t > 0) { t--; o += 10; draw(); } });
-    btn(f.btns, '+ 1 ten', () => { if (t < 20) { t++; draw(); } });
+    btn(f.btns, 'Make a ten', () => { if (o >= 10 && t < 30) { o -= 10; t++; draw(); } });
+    btn(f.btns, 'Break a ten', () => { if (t > 0 && o <= 30) { t--; o += 10; draw(); } });
+    btn(f.btns, 'Make a hundred', () => { if (t >= 10 && h < 9) { t -= 10; h++; showH = true; draw(); } });
+    btn(f.btns, 'Break a hundred', () => { if (h > 0 && t <= 20) { h--; t += 10; draw(); } });
+    btn(f.btns, '+ 1 hundred', () => { if (h < 9) { h++; showH = true; draw(); } });
+    btn(f.btns, '+ 1 ten', () => { if (t < 30) { t++; draw(); } });
     btn(f.btns, '+ 1 one', () => { if (o < 40) { o++; draw(); } });
+    btn(f.btns, '− 1 hundred', () => { if (h > 0) { h--; draw(); } });
     btn(f.btns, '− 1 ten', () => { if (t > 0) { t--; draw(); } });
     btn(f.btns, '− 1 one', () => { if (o > 0) { o--; draw(); } });
     btn(f.btns, 'Show all', () => { st.all = !st.all; if (!st.all) st.rev = {}; draw(); });
-    fields(f.row, [fld(st, 'tens', 'Tens'), fld(st, 'ones', 'Ones')], draw);
+    fields(f.row, [fld(st, 'hundreds', 'Hundreds'), fld(st, 'tens', 'Tens'), fld(st, 'ones', 'Ones')], () => { if (num(st.hundreds) > 0) showH = true; draw(); });
     setup(); draw(); if (fresh) f.set.open = true;
   }
 
@@ -1119,7 +1151,7 @@
     coins: ['🪙 Money', c => open('p-coins', 'Money (QR notes, dh coins): drag them', c, coins, 100, 70)],
     rekenrek: ['🧮 Rekenrek', c => open('p-rekenrek', 'Rekenrek: tap a bead to slide it', c, rekenrek, 110, 90)],
     numbertrack: ['🔢 Number track', c => open('p-numbertrack', 'Number track', c, numbertrack, 100, 100)],
-    bundles: ['🥢 Tens and ones bundles', c => open('p-bundles', 'Tens and ones: tap a bundle to break it', c, bundles, 110, 80)],
+    bundles: ['🥢 Hundreds, tens and ones bundles', c => open('p-bundles', 'Hundreds, tens and ones: tap a bundle to break it', c, bundles, 110, 80)],
     pvchart: ['▥ Place value chart', c => open('p-pvchart', 'Place value chart: tap a column to add a counter, tap a counter to take it away', c, pvchart, 70, 60)],
     mixedfrac: ['◔ Mixed numbers', c => open('p-mixedfrac', 'Mixed numbers: tap a part to shade it', c, mixedfrac, 110, 70)],
     // fraction circles: the mixed-number circles with one reading; den, shaded (parts shaded, may be more than one whole)
