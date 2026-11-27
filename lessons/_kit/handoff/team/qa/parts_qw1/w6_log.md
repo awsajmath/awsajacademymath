@@ -57,3 +57,17 @@
 - [teacher-notes] steps had leading "1. 2. 3." in the list items -> plain lists; exit notes had no tools -> bar model share 12 / 3 and 15 / 5
 - [support] support cards on 18 problems (plain _gd notes: card added at the end) + 4 warm4_guides; tools preloaded
 - practice level: warm-ups count 7, 15 vs 18, after 69: K level, no operations, no change
+
+## K_Number_bonds_to_10
+- [ccss-test-type] OA test Q6 (cubes + ___ = ten rod) was missing -> You Do ★★ "How many more cubes make 10?": 6 red cubes above a ten rod, 6 + ___ = 10 (replaces the second "Complete the bar model", 6 + 4); note with bundles / ten frame / part-whole tools
+- [omission] warm-up box 4 "Find the whole" (part-whole: what today's lesson builds on) -> circle the triangle (shape); Rotate line, warm_domains, warm guide tools and watch line updated
+- [wording-sped-ell] warm-up 2 "Circle the bigger number" -> "greater" (fixed math word)
+- [support] support cards on 19 problems (plain _gd notes: card added at the end) + 4 warm4_guides; tools preloaded
+- shared helpers in this file (wshapes, wlines, wtowers, tower ...) unchanged; lessons that import them still import
+
+## K_Recognise_a_half_of_a_quantity
+- [repeat] exit 1 (6 in 2 groups of 3) repeated I Do (6 oranges, 3 and 3); exit 2 (4 and 2) repeated You Do ★★ (4 circled, 2 not) -> exit 12 grapes in 2 groups of 6 (Yes) and 5 and 2 (No); notes and guide exits updated
+- [teacher-notes] steps list items had leading "1. 2. 3." -> plain lists; exit notes had no tools -> equal groups 2 of 6, counters 7
+- [layout-fill] Extra "Circle half of the counters": 10 tiny counters in one row (77% empty) -> 2 rows of 5, bigger (62%, WARN only)
+- [support] support cards on 18 problems (plain _gd notes: card added at the end) + 4 warm4_guides; tools preloaded
+- practice level: warm-ups count 5, 12 vs 21, double 4: within 10 / K, no change
