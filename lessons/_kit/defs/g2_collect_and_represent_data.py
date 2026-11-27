@@ -181,3 +181,67 @@ attach(L, {
           "Read aloud.", "Writing 1. Note it.", reveals="Uses the key to show a total."),
     ],
 })
+
+
+# ---- 27 Nov (player QA gaps): Visual / concrete support card on every problem; wording and tools for each warm-up box
+from defs._g2gap import S, close_gaps, TF, COL, BUN, NLJ  # noqa: E402
+
+
+def _tal(cats, counts, hide=True):
+    return {"k": "tally", "cats": cats, "counts": counts, "hide": hide}
+
+
+def _pg(cats, vals, unit="child"):
+    return {"k": "barchart", "mode": "picture", "cats": cats, "vals": vals, "key": 1, "unit": unit}
+
+
+close_gaps(L, {
+    "prereq": [
+        S(["Make tally marks with lolly sticks: a gate of 5, a gate of 5, 1 more.", "Count: 5, 10, 11."], ["Draw the marks. Ring each gate of 5."],
+          "“A gate is 5. Count in 5s, then 1s.”", [{"k": "tally", "n": 11, "hide": True}]),
+        S(["Make towers of 5 cubes. Add one tower at a time.", "Count: 5, 10, 15, 20."], ["Draw a number line. Jump 5 each time."], "“Add 5 each time.”", [NLJ(0, 20, 5, [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"]])]),
+        S(["Put a counter on each blue picture.", "Count the counters: 6."], ["Point to the blue row. Count each picture once."], "“1 picture is 1 child.”", [_pg(["Red", "Blue"], [4, 6]), {"k": "counters", "n": 6}]),
+    ],
+    "ido": [
+        S(["Give out shape cards: 5 squares, 3 circles, 4 triangles.", "Sort them in piles. Make a mark for each card."], ["Cross out each shape on the picture as you tally it."],
+          "“1 shape, 1 mark. The 5th mark goes across.”", [_tal(["square", "circle", "triangle"], [5, 3, 4])]),
+        S(["Give each child a cube to put in a row: 4, 2, 3.", "Each cube is 1 child."], ["Draw 1 circle for each child in each row. Line them up."],
+          "“1 circle is 1 child. Line up the circles.”", [_pg(["A", "B", "C"], [4, 2, 3]), {"k": "grid", "cols": 8, "rows": 4}]),
+    ],
+    "wedo": [
+        S(["Make each row with lolly sticks.", "Count the gates in 5s, then the 1s."], ["Ring each gate of 5. Write the total."], "“No marks: 0.”", [_tal(["Cat", "Dog", "Fish", "Bird"], [7, 5, 0, 3])]),
+        S(["Put cubes in rows: 5, 3, 6.", "1 cube is 1 child."], ["Draw 1 circle a child. Start each row at the line."], "“1 circle is 1 child.”", [_pg(["A", "B", "C"], [5, 3, 6]), {"k": "grid", "cols": 8, "rows": 4}]),
+        S(["Make the rows with cubes: 5, 3, 6.", "Push all together: 14.", "Line Jump and Run up: 3 more in Jump."], ["Count all the circles.", "Match Run and Jump circles. Count the extra ones."],
+          "“How many more: match them up, count the extra.”", [_pg(["Swim", "Run", "Jump"], [5, 3, 6]), NLJ(0, 15, 1, [[3, 6, "+3"]])]),
+        S(["Use the same cube for every row.", "Count each row: 3 and 5."], ["Draw the graph with one key: 1 circle = 1 child."], "“One key for the whole graph.”", [_pg(["Bus", "Car"], [3, 5])]),
+    ],
+    "youdo": [
+        S(["Lay 8 lolly sticks: 4 up, 1 across, then 3 up."], ["Draw 4 marks, 1 across. Then 3 marks."], "“5 is a gate. 5 and 3 is 8.”", [{"k": "tally", "n": 8, "hide": True}]),
+        S(["Make each row with lolly sticks.", "Count: 5, 6. Then 5, 6, 7, 8, 9."], ["Ring each gate of 5."], "“Count the gate as 5.”", [_tal(["Apple", "Pear"], [6, 9])]),
+        S(["Put a counter on each blue picture. Count: 5."], ["Point to the blue row only."], "“Find the row first.”", [_pg(["Red", "Blue", "Green"], [3, 5, 2])]),
+        S(["Put cubes in rows: 4, 6, 2."], ["Draw 1 circle a child. Line them up."], "“1 circle is 1 child.”", [_pg(["A", "B", "C"], [4, 6, 2]), {"k": "grid", "cols": 8, "rows": 4}]),
+        S(["Give out shape cards: 6 circles, 4 stars. Sort them.", "Make a mark for each card."], ["Cross out each shape as you tally it."], "“1 shape, 1 mark.”", [_tal(["circle", "star"], [6, 4])]),
+        S(["Make the rows with cubes: 4, 7, 2.", "Push all together: 13. Match Dog and Cat: 3 extra."], ["Count all the circles.", "Match Cat and Dog circles."], "“Match them, count the extra.”", [_pg(["Cat", "Dog", "Fish"], [4, 7, 2])]),
+        S(["Put cubes in rows: 6, 7, 5, 2."], ["Draw 1 circle a vote. Line them up."], "“1 circle is 1 vote.”", [_pg(["Blue", "Yellow", "Green", "Red"], [6, 7, 5, 2], "vote"), {"k": "grid", "cols": 10, "rows": 5}]),
+        S(["Make the rows with cubes. Push all together: 20.", "Line up Yellow and Red: 5 extra."], ["Count all the circles.", "Match Red and Yellow circles."], "“Match them, count the extra.”", [_pg(["Blue", "Yellow", "Green", "Red"], [6, 7, 5, 2], "vote")]),
+    ],
+    "exit": [
+        S(["Lay 13 lolly sticks in gates of 5."], ["Draw 2 gates and 3 marks."], "“5, 10, then 3 more.”", [{"k": "tally", "n": 13, "hide": True}]),
+        S(["Put out 1 cube for each of 5 children."], ["Draw 5 circles in a row."], "“1 circle for each child.”", [_pg(["Children"], [5])]),
+    ],
+}, [
+    dict(intro="In this box we add 8 + 7.", steps=["Take 2 from 7 to make 10 with 8.", "10 + 5 = 15."], point="Make 10 first: 8 + 2 = 10, then 5 more.",
+         ell="Frame: “8 + 7 = ___.”", tier2="Use 2 ten frames.", watch="Writing 14. Response: “Count on from 8.”", tools=[TF(8, 7)],
+         support=S(["Put 8 and 7 counters in 2 ten frames.", "Move 2 over: 10 and 5."], ["Draw 2 ten frames. Move 2 dots."], "“8 and 2 make 10.”", [TF(8, 7)])),
+    dict(intro="In this box we compare 2 rows of a picture graph.", steps=["Count red. Count blue.", "Match them up.", "Count the extra red ones."],
+         point="How many more: match the pictures one to one, then count the extra.", ell="Frame: “___ more chose red.”", tier2="Put a counter on each picture.",
+         watch="Writing the red total. Response: “How many more? Match them first.”", tools=[_pg(["Red", "Blue"], [6, 4])],
+         support=S(["Make the 2 rows with cubes.", "Line them up. Count the extra."], ["Draw lines from each blue to a red."], "“Match, then count the extra.”", [_pg(["Red", "Blue"], [6, 4])])),
+    dict(intro="In this box we add money.", steps=["50 + 25.", "50 + 20 = 70. 70 + 5 = 75.", "Write 75 dh."], point="Add the tens, then the ones.",
+         ell="Frame: “50 dh and 25 dh is ___ dh.”", tier2="Use play coins.", watch="Writing 70. Response: “Add the 5 too.”", tools=[{"k": "coins", "coins": [50, 25]}],
+         support=S(["Use play coins: 50 and 25.", "Count on from 50: 75."], ["Draw the 2 coins. Count on."], "“Start with 50, count on 25.”", [{"k": "coins", "coins": [50, 25]}])),
+    dict(intro="In this box we add 46 + 27.", steps=["Ones: 6 + 7 = 13. Exchange 10 ones.", "Tens: 4 + 2 + 1 = 7.", "Write 73."],
+         point="13 ones is 1 ten and 3 ones.", ell="Frame: “46 + 27 = ___.”", tier2="Build both numbers with base 10.",
+         watch="Writing 63. Response: “Add the exchanged ten.”", tools=[COL("+", 46, 27)],
+         support=S(["Build 46 and 27. 13 cubes: swap 10 for a rod.", "7 rods, 3 cubes: 73."], ["Draw sticks and dots. Ring 10 dots."], "“10 ones make 1 ten.”", [BUN(73), COL("+", 46, 27)])),
+])

@@ -261,3 +261,67 @@ upgrade(L, {
 for _sec in ("ido", "wedo"):
     for _p in L[_sec]: _p.setdefault("multistep", False)
 L["wedo"].append(L["ido"].pop(2))   # the Tiny check becomes the last We Do (2 modeled I Do keep the sheet in its cap)
+
+
+# ---- 27 Nov (player QA gaps): Visual / concrete support card on every problem; wording and tools for each warm-up box
+from defs._g2gap import S, close_gaps, PV, BUN, COL, NLJ, EQG, ARR, SHAPE, BAR_PW  # noqa: E402
+
+close_gaps(L, {
+    "prereq": [
+        S(["Put out 7 rods, then 6 more rods.", "Count the rods: 13."], ["Draw 7 sticks and 6 sticks. Count all."], "“7 tens and 6 tens is 13 tens.”", [BUN(130)]),
+        S(["Put 13 rods on a place value chart.", "Swap 10 rods for 1 flat. 3 rods are left."], ["Draw 13 tens. Ring 10 of them: 1 hundred."],
+          "“10 tens make 1 hundred.”", [PV(130)]),
+        S(["Build 156 and 128 with base 10.", "14 ones: swap 10 ones for 1 ten: 284."], ["Draw the H T O chart. Ring 10 ones."], "“Ones first.”", [COL("+", 156, 128), PV(156)]),
+    ],
+    "ido": [
+        S(["Build 243 and 172 with base 10.", "11 rods: swap 10 rods for 1 flat.", "4 flats, 1 rod, 5 cubes: 415."], ["Draw the chart. Ring 10 tens. Draw an arrow to H."],
+          "“11 tens is 1 hundred and 1 ten.”", [PV(243), COL("+", 243, 172)]),
+        S(["Build 371 and 263 with counters.", "13 tens: swap 10 tens for 1 hundred: 634."], ["Draw a bar model: 371 and 263, ? on top.", "Then the column."],
+          "“Altogether means add.”", [COL("+", 371, 263), BAR_PW("?", [371, 263], "points")]),
+    ],
+    "wedo": [
+        S(["Build 254 and 162 with counters.", "11 tens: swap 10 for 1 hundred: 416."], ["Draw the chart. Ring 10 tens."], "“10 tens make 1 hundred.”", [PV(254), COL("+", 254, 162)]),
+        S(["For each sum, add only the ones, then only the tens.", "10 or more ones: across a 10. 10 or more tens: across a 100."], ["Write the ones sum and the tens sum under each addition."],
+          "“Which column makes 10 or more?”", [COL("+", 438, 245), COL("+", 365, 172)]),
+        S(["Build 637 and 295 with counters.", "12 ones: swap. 13 tens: swap again.", "2 swaps: 932."], ["Draw the column. Write each small 1 in a different color."],
+          "“Count the exchanges.”", [COL("+", 637, 295), PV(637)]),
+        S(["Build 346 with counters.", "Add counters until you have 627. Count what you added in each column."], ["Fill one column at a time, ones first."],
+          "“What makes 7 ones? What makes 12 tens?”", [COL("+", 346, 281), PV(346)]),
+        S(["Build 257 and 161. 11 tens: swap for 1 flat.", "4 hundreds, not 3: 418."], ["Draw Tiny's column. Write the small 1 under the hundreds."],
+          "“Where did the new hundred go?”", [COL("+", 257, 161), PV(257)]),
+    ],
+    "youdo": [
+        S(["Build 281 and 436. 11 tens: swap for 1 hundred: 717."], ["Draw the chart. Ring 10 tens."], "“Write 1 ten, exchange 1 hundred.”", [COL("+", 281, 436), PV(281)]),
+        S(["Build 187 and 471 on the chart. 15 tens: swap 10 for 1 hundred: 658."], ["Draw the counters. Ring 10 tens."], "“15 tens is 1 hundred and 5 tens.”", [PV(187), COL("+", 187, 471)]),
+        S(["Build 392 and 144. 13 tens: exchange: 536."], ["Draw the chart. Ring 10 tens."], "“Tens make 10 or more: exchange.”", [COL("+", 392, 144), PV(392)]),
+        S(["Build 248 and 390. 13 tens: exchange: 638."], ["Draw a bar: 248 and 390, ? on top."], "“Altogether means add.”", [COL("+", 248, 390), BAR_PW("?", [248, 390], "stickers")]),
+        S(["Build 345 and 258. 13 ones: swap. Now 10 tens: swap again.", "2 exchanges: 603."], ["Draw the column. Ring both small 1s."], "“Check every column.”", [COL("+", 345, 258), PV(345)]),
+        S(["Add only the ones of each sum, then only the tens.", "Which one makes 10 or more?"], ["Write the ones sum and the tens sum under each."],
+          "“Ones 10 or more: across a 10. Tens 10 or more: across a 100.”", [COL("+", 134, 209), COL("+", 482, 283)]),
+        S(["Build 466 with counters.", "Add counters until you have 719. Count what you added in each column."], ["Fill one column at a time, ones first."],
+          "“Did the tens make 10 or more?”", [COL("+", 466, 253), PV(466)]),
+        S(["Turn 2: build 277 and 114 more: 391.", "Total: build 277 and 391: 668."], ["Draw a bar for turn 1 and a longer bar for turn 2.", "Add both bars."],
+          "“First find turn 2. Then add both turns.”", [COL("+", 277, 114), COL("+", 277, 391)]),
+    ],
+    "exit": [
+        S(["Build 284 and 135. 11 tens: exchange: 419."], ["Draw the chart. Ring 10 tens."], "“Ones, tens, then hundreds.”", [COL("+", 284, 135), PV(284)]),
+        S(["Build 245 and 356. 11 ones: swap. 10 tens: swap: 601."], ["Write the ones sum and the tens sum."], "“Check the tens with the exchanged ten.”", [COL("+", 245, 356), PV(245)]),
+    ],
+}, [
+    dict(intro="In this box we add 90 + 40.", steps=["9 tens and 4 tens is 13 tens.", "13 tens is 130."],
+         point="Add the tens like ones: 9 + 4 = 13, so 90 + 40 = 130.", ell="Frame: “9 tens and 4 tens is ___ tens.”", tier2="Use 13 rods.",
+         watch="Writing 13 or 1,030. Response: “13 tens. Write 130.”", tools=[BUN(130)],
+         support=S(["Put out 9 rods and 4 rods.", "Count in 10s: 130."], ["Draw 9 sticks and 4 sticks. Count in 10s."], "“13 tens is 130.”", [BUN(130)])),
+    dict(intro="In this box we find 5 × 6.", steps=["5 groups of 6, or 6 groups of 5.", "Count in 5s: 5, 10, 15, 20, 25, 30."],
+         point="5 × 6 is the same as 6 fives: 30.", ell="Frame: “5 × 6 = ___.”", tier2="Count in 5s on fingers: 6 fingers.",
+         watch="Writing 11 (adds). Response: “Groups of 5. Count in 5s.”", tools=[ARR(5, 6)],
+         support=S(["Make 6 towers of 5 cubes.", "Count in 5s: 30."], ["Draw a 5 by 6 array. Count in 5s."], "“6 fives is 30.”", [ARR(5, 6), EQG(6, 5)])),
+    dict(intro="In this box we count the vertices of a triangle.", steps=["A vertex is a corner.", "Touch each corner: 1, 2, 3.", "Write 3."],
+         point="A triangle has 3 sides and 3 vertices.", ell="Frame: “A triangle has ___ vertices.”", tier2="Make a triangle with 3 straws.",
+         watch="Writing 4. Response: “Touch each corner once.”", tools=[SHAPE("triangle", ("vertices",))],
+         support=S(["Make a triangle with 3 straws.", "Touch each corner: 3."], ["Draw a triangle. Dot each corner."], "“3 corners: 3 vertices.”", [SHAPE("triangle", ("vertices",))])),
+    dict(intro="In this box we count the money.", steps=["Start with 25.", "Count on 10: 35.", "Count on 5: 40."],
+         point="Start with the biggest coin, then count on.", ell="Frame: “There are ___ dirhams.”", tier2="Touch each coin as you count.",
+         watch="Writing 3 (counts coins). Response: “What is each coin worth?”", tools=[{"k": "coins", "coins": [25, 10, 5]}],
+         support=S(["Use play coins: 25, 10, 5.", "Count on: 25, 35, 40."], ["Draw the coins. Write the total under each one."], "“Count the value.”", [{"k": "coins", "coins": [25, 10, 5]}])),
+])

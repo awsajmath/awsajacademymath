@@ -431,3 +431,61 @@ L["warm4"] = [
 ]
 L["student_intro"] = "In this lesson we will add two numbers in columns. We start with the ones."
 slide_pics(L)
+
+
+# ---- 27 Nov (player QA gaps): Visual / concrete support card on every problem; wording and tools for each warm-up box
+from defs._g2gap import S, close_gaps, PV, BUN, COL, NLJ, TF, PWT, BAR_PW  # noqa: E402
+
+close_gaps(L, {
+    "prereq": [
+        S(["Build 345 with base 10.", "Count the rods: 4."], ["Draw the H T O chart. Write 3, 4, 5. Ring T."], "“The middle digit is the tens.”", [PV(345)]),
+        S(["Put 4 counters in a ten frame.", "Add counters until there are 9. Count what you added: 5."], ["Draw 9 dots. Ring 4. Count the rest."],
+          "“4 and 5 make 9.”", [TF(4), PWT(9, [4, "?"])]),
+        S(["Build 43 and 23 with base 10.", "Ones: 3 + 3 = 6. Tens: 4 + 2 = 6."], ["Draw sticks and dots in a T O chart."], "“Ones with ones, tens with tens.”", [COL("+", 43, 23), PV(43)]),
+    ],
+    "ido": [
+        S(["Build 212 and 147 with base 10.", "Push the ones together: 9. Tens: 5. Hundreds: 3."], ["Draw the chart. Count each column."],
+          "“Start with the ones.”", [PV(212), COL("+", 212, 147)]),
+        S(["Build 351 and 213 with counters.", "Ones: 4. Tens: 6. Hundreds: 5: 564."], ["Draw the counters in H T O. Count each column."],
+          "“Each column on its own.”", [PV(351), COL("+", 351, 213)]),
+    ],
+    "wedo": [
+        S(["Build 425. Build 32 under it: 3 rods, 2 cubes.", "Put rods with rods, cubes with cubes: 457."], ["Draw the chart. Write 32 in T and O, not H and T."],
+          "“Ones under ones.”", [COL("+", 425, 32), PV(425)]),
+        S(["Build 206 and 503. No rods at all.", "Ones: 9. Tens: 0. Hundreds: 7: 709."], ["Draw the chart. Write 0 in the tens."], "“0 tens: write 0.”", [COL("+", 206, 503), PV(206)]),
+        S(["Build 314 and 121. Push together: 435.", "Do the same for 121 and 420, then for the top."], ["Draw the pyramid. Add 2 bricks for the one above."],
+          "“2 bricks below make the brick above.”", [COL("+", 314, 121), COL("+", 435, 541)]),
+        S(["Build 652 with counters.", "Add counters until you have 985. Count what you added in each column."], ["Fill one column at a time."],
+          "“What do I add to 2 to make 5?”", [COL("+", 652, 333), PWT(9, [6, "?"])]),
+    ],
+    "youdo": [
+        S(["Build 34 and 53: 87.", "Build 711 and 140: 851."], ["Draw each in a chart. Count each column."], "“Ones first.”", [COL("+", 34, 53), COL("+", 711, 140)]),
+        S(["Lay a 230 strip and a 169 strip end to end.", "Build both with base 10: 399."], ["Draw a bar model: 230 and 169, ? on top."], "“Total means add.”", [BAR_PW("?", [230, 169], "km"), COL("+", 230, 169)]),
+        S(["Build 362 and 205: 567."], ["Draw the chart. Count each column."], "“0 tens add nothing.”", [COL("+", 362, 205), PV(362)]),
+        S(["Build 624 and 53: put 53 under the tens and ones.", "Build 405 and 361."], ["Draw the chart. Line up the ones."], "“Ones under ones.”", [COL("+", 624, 53), COL("+", 405, 361)]),
+        S(["Build 121 and 203. Push together: 324.", "203 and 42: 245. Then 324 + 245: 569."], ["Draw the pyramid. Add 2 bricks for the one above."], "“2 bricks make the brick above.”", [COL("+", 121, 203), COL("+", 324, 245)]),
+        S(["Build 480 and 309: 789."], ["Draw the chart. 0 ones and 9 ones."], "“Each column on its own.”", [COL("+", 480, 309), PV(480)]),
+        S(["Build 615. Add counters until you have 819.", "Count what you added: 204."], ["Fill one column at a time."], "“What do I add to 1 to make 1? To 6 to make 8?”", [COL("+", 615, 204), PV(615)]),
+        S(["Build 432 and 215. Push together: 647.", "Swap the order. Same counters: 647."], ["Draw both bars. Same parts, same whole."], "“Same parts in any order: same total.”", [BAR_PW("?", [432, 215]), COL("+", 432, 215)]),
+    ],
+    "exit": [
+        S(["Build 345 and 432: 777."], ["Draw the chart. Count each column."], "“Ones, tens, hundreds.”", [COL("+", 345, 432), PV(345)]),
+        S(["Build 524 and 373. Count each column: all less than 10."], ["Write the sum of each column."], "“Less than 10 in each column: no exchange.”", [COL("+", 524, 373), PV(524)]),
+    ],
+}, [
+    dict(intro="In this box we add 6 + 3.", steps=["Start at 6.", "Count on 3: 7, 8, 9."], point="Start with the bigger number and count on.",
+         ell="Frame: “6 + 3 = ___.”", tier2="Use a ten frame.", watch="Writing 8. Response: “Count on 3 fingers from 6.”", tools=[TF(6, 3)],
+         support=S(["Put 6 counters, then 3 more.", "Count on: 7, 8, 9."], ["Draw 6 dots and 3 dots. Count on."], "“6 and 3 more is 9.”", [TF(9)])),
+    dict(intro="In this box we count the money.", steps=["Start with the 10s: 10, 20.", "Count on 5: 25.", "Count on 1: 26."],
+         point="Count the biggest coins first, then count on.", ell="Frame: “There are ___ dirhams.”", tier2="Touch each coin as you count.",
+         watch="Writing 4 (counts the coins). Response: “What is each coin worth?”", tools=[{"k": "coins", "coins": [10, 10, 5, 1]}],
+         support=S(["Use play coins: 10, 10, 5, 1.", "Count on: 10, 20, 25, 26."], ["Draw the coins. Write the total under each one."], "“Count the value.”", [{"k": "coins", "coins": [10, 10, 5, 1]}])),
+    dict(intro="In this box we write a number from its parts.", steps=["2 hundreds: write 2.", "4 tens: write 4.", "3 ones: write 3. 243."],
+         point="Each digit shows how many of that place.", ell="Frame: “2 hundreds, 4 tens, 3 ones is ___.”", tier2="Build it with base 10.",
+         watch="Writing 200403. Response: “One digit in each place.”", tools=[PV(243)],
+         support=S(["Build 2 flats, 4 rods, 3 cubes.", "Put each in its column. Read the digits."], ["Draw the H T O chart. Write a digit in each column."], "“One digit for each place.”", [PV(243)])),
+    dict(intro="In this box we add 20 to 340.", steps=["4 tens and 2 tens is 6 tens.", "The hundreds and ones stay.", "Write 360."],
+         point="Adding tens changes only the tens digit here.", ell="Frame: “4 tens and 2 tens is ___ tens.”", tier2="Build 340. Add 2 rods.",
+         watch="Writing 342. Response: “20 is 2 tens, not 2 ones.”", tools=[PV(340), NLJ(340, 370, 10, [[340, 350, "+10"], [350, 360, "+10"]])],
+         support=S(["Build 340. Add 2 rods.", "Count: 3 flats, 6 rods: 360."], ["Draw a line. 2 jumps of 10 from 340."], "“20 is 2 tens.”", [PV(340)])),
+])

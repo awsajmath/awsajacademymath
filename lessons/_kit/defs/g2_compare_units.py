@@ -223,3 +223,68 @@ finish(L, {
              watch="Circling inches. Response: “Which unit is smaller?”", reveals="Links unit size to the number."),
     ],
 })
+
+
+# ---- 27 Nov (player QA gaps): Visual / concrete support card on every problem; tools on every problem; warm-up wording
+from defs._g2gap import S, close_gaps, CONV, COL, BUN, PV, ARR, SHAPE  # noqa: E402
+
+
+def _r(unit, end, length, obj="pencil"):
+    return {"k": "ruler", "unit": unit, "start": 0, "end": end, "length": length, "object": obj}
+
+
+def _cubes(small, big):
+    return {"k": "unitmeasure", "mode": "length", "items": [{"name": "ribbon", "len": small, "color": "red"}], "unit": "cubes", "units": True}
+
+
+def _both(inch, cm, obj):
+    return S([f"Lay the {obj} on a ruler at 0, inch side: {inch} inches.", f"Turn the ruler to the cm side: about {cm} cm."],
+             ["Draw the object on a line. Mark inches above it and cm below it.", "More small marks fit under it."],
+             "“Centimeters are smaller, so there are more of them.”", [_r("in", inch, 12, obj), _r("cm", cm, 30, obj)])
+
+
+close_gaps(L, {
+    "prereq": [
+        S(["Lay a crayon on a ruler at 0.", "Read the number at the end: 4."], ["Draw the crayon on a line from 0. Count the spaces."], "“Start at 0. Count the spaces.”", [_r("cm", 4, 10, "crayon")]),
+        S(["Lay a pencil on an inch ruler at 0.", "Read the end: 5."], ["Draw the pencil on a line from 0. Count the spaces."], "“Start at 0.”", [_r("in", 5, 12, "pencil")]),
+        S(["Hold a 12 inch ruler. It is 1 foot long.", "A yard stick is 3 rulers."], ["Draw 1 ruler: 12 inches. Draw 3 rulers: 1 yard."], "“12 inches is 1 foot.”", [CONV("ft-in", [1, 2]), CONV("yd-ft", [1])]),
+    ],
+    "ido": [
+        S(["Measure a ribbon with small cubes: 8.", "Measure it with big cubes: 4."], ["Draw the ribbon. Draw small boxes under it, then big boxes."], "“Bigger units: fewer of them.”", [_cubes(8, 4)]),
+        _both(4, 10, "pencil"),
+        S(["Show a cm cube, an inch tile, a ruler and a yard stick.", "Line them up from short to long."], ["Draw a short bar for cm, longer for inch, foot, yard."], "“cm, inch, foot, yard: short to long.”", [_r("cm", 1, 10, "ribbon"), CONV("yd-ft", [1])]),
+    ],
+    "wedo": [
+        S(["Measure a straw with small cubes: 10.", "Measure it with big cubes: 5."], ["Draw the straw. Draw small boxes under it, then big boxes."], "“Big cube is 2 small cubes.”", [_cubes(10, 5)]),
+        _both(6, 15, "crayon"),
+        S(["Lay 3 rulers (1 foot each) along a yard stick.", "Count the rulers: 3."], ["Draw a yard bar. Split it into 3 feet."], "“1 yard is 3 feet.”", [CONV("yd-ft", [1, 2, 3])]),
+        S(["Measure a book with an inch ruler, then with cm.", "Compare the 2 numbers."], ["Draw the book with inch marks and cm marks."], "“Small units: a bigger number.”", [_r("in", 10, 12, "stick"), _r("cm", 25, 30, "stick")]),
+    ],
+    "youdo": [
+        _both(2, 5, "crayon"),
+        S(["Measure a crayon with small cubes: 6.", "With big cubes: 3."], ["Draw the crayon. Draw small boxes, then big boxes."], "“Big cubes: fewer of them.”", [_cubes(6, 3)]),
+        S(["Lay 1 ruler down. Count the inch marks: 12."], ["Draw 1 foot. Mark 12 inches."], "“1 foot is 12 inches.”", [CONV("ft-in", [1]), _r("in", 12, 12, "stick")]),
+        _both(3, 8, "stick"),
+        S(["Lay 2 rulers end to end.", "Count: 12, 24 inches."], ["Draw 2 bars of 12 inches."], "“Each foot is 12 inches.”", [CONV("ft-in", [1, 2]), {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 12], "unit": "inches"}]),
+        S(["Lay 2 yard sticks on the floor.", "Lay rulers along them: 6 feet."], ["Draw 2 yards. Split each into 3 feet."], "“Feet are smaller: more of them.”", [CONV("yd-ft", [1, 2])]),
+        S(["Lay the 12 inch ribbon on a ruler.", "It is exactly 1 ruler: 1 foot."], ["Draw the ribbon by a 1 foot ruler."], "“12 inches is 1 foot.”", [CONV("ft-in", [1]), _r("in", 12, 12, "ribbon")]),
+        S(["Lay 3 rulers by a yard stick.", "They match."], ["Draw 3 feet and 1 yard: same length."], "“3 feet is 1 yard.”", [CONV("yd-ft", [1])]),
+    ],
+    "exit": [
+        _both(5, 13, "stick"),
+        S(["Measure a pencil in inches and in cm.", "Compare the numbers."], ["Draw the pencil with inch marks and cm marks."], "“Smaller units: bigger number.”", [_r("in", 6, 12, "pencil"), _r("cm", 15, 30, "pencil")]),
+    ],
+}, [
+    dict(intro="In this box we count the sides of a hexagon.", steps=["Put a dot on one side.", "Count each side once: 6."], point="A hexagon has 6 sides.",
+         ell="Frame: “A hexagon has ___ sides.”", tier2="Make it with 6 straws.", watch="Counting a side twice. Response: “Start at the dot.”", tools=[SHAPE("hexagon")],
+         support=S(["Make a hexagon with 6 straws."], ["Number each side 1 to 6."], "“Hexa means 6.”", [SHAPE("hexagon")])),
+    dict(intro="In this box we find 5 × 4.", steps=["5 groups of 4, or 4 groups of 5.", "Count in 5s: 5, 10, 15, 20."], point="5 × 4 is 4 fives: 20.",
+         ell="Frame: “5 × 4 = ___.”", tier2="Count in 5s on fingers.", watch="Writing 9 (adds). Response: “Groups. Count in 5s.”", tools=[ARR(4, 5)],
+         support=S(["Make 4 towers of 5 cubes. Count in 5s."], ["Draw 4 rows of 5 dots."], "“4 fives is 20.”", [ARR(4, 5)])),
+    dict(intro="In this box we put the parts together.", steps=["300 is 3 hundreds.", "40 is 4 tens. 6 is 6 ones.", "Write 346."], point="Each part goes in its own place.",
+         ell="Frame: “300 + 40 + 6 = ___.”", tier2="Build it with base 10.", watch="Writing 30,046. Response: “One digit in each place.”", tools=[PV(346)],
+         support=S(["Build 3 flats, 4 rods, 6 cubes."], ["Write 3, 4, 6 in the H T O chart."], "“Hundreds, tens, ones.”", [PV(346)])),
+    dict(intro="In this box we add 46 + 27.", steps=["Ones: 6 + 7 = 13. Exchange.", "Tens: 4 + 2 + 1 = 7.", "Write 73."], point="13 ones is 1 ten and 3 ones.",
+         ell="Frame: “46 + 27 = ___.”", tier2="Build with base 10.", watch="Writing 63. Response: “Add the exchanged ten.”", tools=[COL("+", 46, 27)],
+         support=S(["Build 46 and 27. Swap 10 cubes for a rod: 73."], ["Draw sticks and dots. Ring 10 dots."], "“10 ones make 1 ten.”", [BUN(73), COL("+", 46, 27)])),
+])
