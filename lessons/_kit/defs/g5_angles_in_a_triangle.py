@@ -18,7 +18,7 @@ WARM4 = [
     Wm(wq("Circle the acute angle.", angles_row([120, 90, 35], R=80)), "C", "Which angle is acute: A, B or C?", "Classify angles", "last week"),
     Wm(wq("A rectangle is 7 cm long and 4 cm wide. Find the area.") + big("{B} square cm"), "28 square cm",
        "7 cm by 4 cm. Find the area.", "Area and perimeter", "last month"),
-    calc("1/2 + 1/3 =", "5/6", "Add fractions", "last term"),
+    calc("5/9 + 2/9 =", "7/9", "Add fractions", "last term"),
 ]
 
 L = dict(
@@ -178,3 +178,96 @@ attach(L, {
           "Read the question aloud.", "Read aloud.", "Writing 143 (forgot 90). Note it.", reveals="Includes the right angle."),
     ],
 })
+
+
+# ---- 27 Nov (QA qw7): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+from lessons import _gd as _gd0
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _ts(a, b, name, right=False):
+    """support for a missing angle: tear the corners onto a straight line; a 180° bar split into the parts."""
+    s, x = a + b, 180 - a - b
+    first = "Mark the square corner: 90°. " if right else ""
+    return _sup([f"Cut out a paper triangle like this one. {first}Tear off the 3 corners.", "Line them up on a ruler edge: a straight line, 180°.",
+                 f"The 2 known corners take {a}° + {b}° = {s}°. The gap is {name}: {x}°."],
+                [f"Draw a 180° bar. Split it into {a}, {b} and {name}.", f"{a} + {b} = {s}. 180 − {s} = {x}."],
+                f"“The 3 angles fill a straight line, 180°. {name} is the part that is left.”",
+                [BAR([a, b, "?"]), {"k": "angle", "deg": 180, "parts": [s, x]}])
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s_ in zip(L[sec], lst):
+            p["guide"] = p.get("guide", "") + _gd0(support=s_)
+
+
+_add_support(L, {
+    "prereq": [
+        _sup(["Build 92 and 47 with tens and ones.", "Join the tens: 13 tens. Join the ones: 9.", "Read 139."], ["Number line: 92, jump 40 to 132, jump 7 to 139."],
+             "“Add the tens, then the ones.”", [{"k": "numberline", "open": True, "from": 92, "to": 139, "jumps": [[92, 132, "+40"], [132, 139, "+7"]]}, {"k": "bundles", "tens": 9, "ones": 2}]),
+        _sup(["Build 139 with tens and ones.", "Count on to 180: 1 one to 140, 4 tens to 180.", "1 + 40 = 41."], ["Number line from 139 to 180: jump 1, then 40."],
+             "“Count on from 139 to 180. The jumps make the difference.”", [{"k": "numberline", "open": True, "from": 139, "to": 180, "jumps": [[139, 140, "+1"], [140, 180, "+40"]]}]),
+        _sup(["Lay a ruler: a straight line is 180°.", "Fold a paper strip at 125°: the other side is a.", "180 − 125 = 55."], ["180° bar: 125 and a.", "a = 55°."],
+             "“Angles on a straight line add to 180°.”", [{"k": "angle", "deg": 180, "parts": [125, 55]}, BAR([125, "?"])]),
+    ],
+    "ido": [
+        _sup(["Cut out a paper triangle. Tear off the 3 corners.", "Line them up on a ruler: 70°, 50°, 60° make a straight line."], ["180° bar: 70, 50, 60.", "70 + 50 + 60 = 180."],
+             "“Every triangle's corners make a straight line.”", [BAR([70, 50, 60]), {"k": "angle", "deg": 180, "parts": [120, 60]}]),
+        _ts(92, 47, "x"), _ts(90, 32, "p", True),
+    ],
+    "wedo": [
+        _ts(65, 45, "x"), _ts(90, 28, "y", True),
+        _sup(["Make 2 obtuse angles with 2 angle makers (100° each).", "Try to join them into a triangle: the sides go apart.", "100 + 100 = 200: more than 180."],
+             ["180° bar: 100 and 100 do not fit.", "Nothing is left for the third angle."], "“2 obtuse angles are already more than 180°.”",
+             [{"k": "angle", "deg": 100}, BAR([100, 100])]),
+        _sup(["Write each set on a card.", "Add each set with a calculator or on paper.", "Keep the card that makes 180: 90, 45, 45."], ["180° bar: 90, 45, 45 fill it.", "60 + 60 + 70 = 190: too long."],
+             "“The 3 angles must make 180° exactly.”", [BAR([90, 45, 45])]),
+    ],
+    "youdo": [
+        _ts(50, 60, "a"), _ts(40, 100, "b"), _ts(90, 45, "c", True), _ts(35, 75, "d"),
+        _sup(["Write each set on a card. Add each set.", "Keep the cards that make 180.", "90 + 80 + 20 = 190: put it away."], ["180° bars for each set.", "Ring each bar that fits exactly."],
+             "“Circle every set that makes 180°.”", [BAR([50, 60, 70]), BAR([100, 40, 40])]),
+        _sup(["Cut out the triangle. Tear the corners: 45°, 60° and x.", "Line them up: 45 + 60 = 105. The gap is 75°."], ["180° bar: 45, 60, x.", "Tiny left out the 60."],
+             "“Use both known angles.”", [BAR([45, 60, "?"]), {"k": "angle", "deg": 180, "parts": [105, 75]}]),
+        _sup(["Fold a paper square on the diagonal: a right triangle.", "The 2 other corners fit on each other: equal.", "90° is left, shared: 45° each."],
+             ["180° bar: 90, a, a.", "90 ÷ 2 = 45."], "“Same letter, same size. Share what is left.”", [BAR([90, "a", "a"]), {"k": "angle", "deg": 90, "parts": [45, 45]}]),
+        _sup(["Make 3 equal strips for 120°: x is 1 strip, y is 2 strips.", "120 ÷ 3 = 40.", "x = 40°, y = 80°."], ["180° bar: 60, then x (1 part), y (2 parts).", "3 parts = 120, 1 part = 40."],
+             "“y is 2 times x: count the parts.”", [BAR([60, "x", "y"]), {"k": "barmodel", "mode": "share", "total": 120, "groups": 3, "each": "?", "answer": 40}]),
+    ],
+    "exit": [_ts(58, 37, "x"), _ts(90, 37, "p", True)],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we multiply 6 × 7.", steps=["Find 5 × 7 = 35.", "Add 1 more 7: 42.", "Write 42."],
+         point="6 × 7 is 6 groups of 7: 5 groups is 35, 1 more group is 42.", ell="Frame: “6 times 7 is 42.”",
+         tier2="Multiplication chart: read down the 6s column to 7.", watch="Writing 48 or 36. Response: “5 sevens and 1 more seven.”",
+         tools=[{"k": "multchart", "col": 6, "row": 7}, {"k": "array", "rows": 6, "cols": 7, "split": 5, "showTotal": True}],
+         support=_sup(["Make 6 rows of 7 counters.", "Count 5 rows: 35. Add the last row: 42."], ["Draw a 6 by 7 array split after 5 rows.", "35 + 7 = 42."],
+                      "“6 sevens: 5 sevens and 1 more seven.”", [{"k": "array", "rows": 6, "cols": 7, "split": 5, "showTotal": True}])),
+    _gd0(intro="In this box we find the acute angle.", steps=["Hold a paper right angle on each angle.", "Acute is smaller than the right angle.", "Circle C."],
+         point="An acute angle is less than 90°, smaller than a square corner. 35° is acute; 90° is right; 120° is obtuse.", ell="Frame: “C is acute. It is smaller than a right angle.”",
+         tier2="Make each angle with an angle maker.", watch="Circling B (the right angle). Response: “Is it smaller than the square corner?”",
+         tools=[{"k": "angle", "deg": 35}],
+         support=_sup(["Fold a paper square corner.", "Hold it on each angle: A is bigger, B fits, C is smaller."], ["Draw a square corner on each angle.", "Shade the one inside the square: C."],
+                      "“Acute means smaller than a right angle.”", [{"k": "angle", "deg": 35}, {"k": "angle", "deg": 120}])),
+    _gd0(intro="In this box we find the area of a 7 cm by 4 cm rectangle.", steps=["Area = length × width.", "7 × 4 = 28.", "Write 28 square cm."],
+         point="Area counts the squares inside: 4 rows of 7 squares is 28.", ell="Frame: “The area is 28 square cm.”",
+         tier2="Grid: draw 7 by 4 and count rows of 7.", watch="Writing 22 (perimeter). Response: “Area is the squares inside.”",
+         tools=[{"k": "array", "rows": 4, "cols": 7, "showTotal": True}, {"k": "grid", "cols": 7, "rows": 4}],
+         support=_sup(["Cover a 7 by 4 rectangle with square tiles.", "Count 4 rows of 7: 28."], ["Draw it on grid paper and shade it.", "7, 14, 21, 28."],
+                      "“Area is how many squares cover it.”", [{"k": "array", "rows": 4, "cols": 7, "showTotal": True}])),
+    _gd0(intro="In this box we add 5/9 + 2/9.", steps=["Both are ninths.", "5 + 2 = 7.", "Write 7/9."],
+         point="The parts are the same size, so we count them: 5 ninths and 2 ninths make 7 ninths.", ell="Frame: “5 ninths and 2 ninths make 7 ninths.”",
+         tier2="Fraction bar in ninths.", watch="Writing 7/18. Response: “Are the parts still ninths?”",
+         tools=[{"k": "fractionbar", "den": 9, "shaded": 7}],
+         support=_sup(["Lay 5 ninth strips and 2 more.", "Count: 7 ninths."], ["Draw a bar in 9. Shade 5, then 2 more.", "7 of 9 parts are shaded."],
+                      "“The denominator names the part. It stays 9.”", [{"k": "fractionbar", "den": 9, "shaded": 7}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

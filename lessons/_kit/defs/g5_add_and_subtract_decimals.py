@@ -244,13 +244,13 @@ L["exit"][1].update(work=f'<p class="frame">12.25 − 3.09 = {BOX}</p>' + lines(
 L["student_intro"] = "In this lesson we will add and subtract decimals. We line up the decimal points."
 L["warm4"] = [
     dict(q=calc("8 × 7 ="), a="56", slide="8 × 7 = ___", strand="Multiply", when="fluency", calc=True),
-    dict(q=calc("0.7 + 0.2 ="), a="0.9", slide="0.7 + 0.2 = ___", strand="Decimals", when="last week", calc=True),
+    dict(q=calc("2/5 + 1/5 ="), a="3/5", slide="2/5 + 1/5 = ___", strand="Fractions", when="last week", calc=True),
     dict(q=calc("3,406 + 2,875 ="), a="6,281", slide="3,406 + 2,875 = ___", strand="Add", when="last month", calc=True),
     dict(q=f'A rectangle is 9 m long and 7 m wide. Find the area.<p class="frame">{BOX} m²</p>', a="63 m²",
          slide="A rectangle is 9 m long and 7 m wide. Find the area.", strand="Measurement", when="last term", calc=False),
 ]
-warm_text(L, "multiply facts (fluency), tenths (last week), column addition (last month), area (last term)")
-L["warm_guide"] = warm_guide("Multiplication chart for box 1; tenths counters for box 2; grid paper for box 3; draw the rectangle for box 4.")
+warm_text(L, "multiply facts (fluency), add fractions (last week), column addition (last month), area (last term)")
+L["warm_guide"] = warm_guide("Multiplication chart for box 1; fraction strips for box 2; grid paper for box 3; draw the rectangle for box 4.")
 add_intros(L,
     prereq=["In this problem we write a decimal in tenths.", "In this problem we exchange 10 hundredths.", "In this problem we add 3-digit numbers."],
     ido=["In this problem we add 2.5 and 3.16 on the chart.", "In this problem we add with an exchange.", "In this problem we subtract with an exchange."],
@@ -292,3 +292,95 @@ L["wedo"][2]["multistep"] = False
 L["youdo"].pop(5)  # 7 You Do: keeps the sheet at 5 pages and Extra Practice at 2
 L["ido"].pop(1)  # the thousandths exchange stays in the We Do (15.027 + 9.58); keeps the sheet at 5 pages
 L["warm"] = []  # replaced by warm4 (the old rows held slash fractions)
+
+
+# ---- 27 Nov (QA qw7): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _ds(a, b, op, ans, ex=None):
+    """support for a decimal column + or −: counters on the place value chart, then the column method with the points lined up."""
+    cols = ["T", "O", "t", "h", "th"] if max(len(a), len(b)) > 5 or "." in a and len(a.split(".")[1]) == 3 or "." in b and len(b.split(".")[1]) == 3 else ["T", "O", "t", "h"]
+    if not any(float(x) >= 10 for x in (a, b)): cols = cols[1:]
+    act = "Put in the counters for both numbers" if op == "+" else f"Build {a} with counters. Take away {b}"
+    c = [f"{act} on a place value chart, point under point.", "Start with the smallest column." + (f" {ex}" if ex else ""), f"Read the chart: {ans}."]
+    v = [f"Write {a} {op} {b} on grid paper. Decimal points on one line.", "Fill any empty column with a 0.", f"Work from the smallest column: {ans}."]
+    say = "“10 of one column make 1 of the next. Points in a line keep tenths with tenths.”"
+    return _sup(c, v, say, [PV(a, cols), COL("+" if op == "+" else "-", a, b)])
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = p.get("guide", "") + _gd(support=s)
+
+
+_add_support(L, {
+    "prereq": [
+        _sup(["Put 3 ones counters on the chart.", "Exchange each one for 10 tenths: 30 tenths.", "Add the 1 tenth: 31 tenths."],
+             ["Draw a number line 0 to 4 in tenths.", "Count the tenths to 3.1: 31 jumps."],
+             "“1 one is 10 tenths. 3 ones are 30 tenths.”", [PV("3.1", ["O", "t"]), {"k": "numberline", "from": 0, "to": 4, "step": 0.1, "decimals": 1, "labels": [0, 1, 2, 3, 4], "marks": [3.1]}]),
+        _sup(["Put 10 hundredths counters in the h column.", "Exchange them for 1 tenth counter.", "The value stays the same."],
+             ["Decimal grid: shade 10 small squares.", "They fill 1 column: 1 tenth."],
+             "“10 hundredths fill 1 tenth.”", [{"k": "decimalgrid", "shaded": 10}, PV("0.10", ["O", "t", "h"])]),
+        _sup(["Build 0.5 and 0.45 with counters, point under point.", "Compare the tenths: 5 and 4.", "5 tenths is more."],
+             ["Decimal grid: shade 50 for 0.5 and 45 for 0.45.", "50 squares is more than 45."],
+             "“Compare the biggest place first: the tenths.”", [{"k": "decimalgrid", "shaded": 50}, {"k": "decimalgrid", "shaded": 45}]),
+    ],
+    "ido": [_ds("2.5", "3.16", "+", "5.66"), _ds("3.18", "1.6", "−", "1.58", "1 tenth − 6 tenths: exchange 1 one for 10 tenths.")],
+    "wedo": [
+        _ds("6.73", "1.3", "−", "5.43"),
+        _ds("15.027", "9.58", "+", "24.607", "Exchange 10 hundredths for 1 tenth, then 10 ones for 1 ten."),
+        _sup(["Build 1.50 with counters: 1 one, 5 tenths.", "Take 0.65: exchange 1 tenth for 10 hundredths, then 1 one for 10 tenths.", "Counters left: 0.85."],
+             ["Bar model: whole 1.5 L, part 0.65 L, the other part ?", "1.50 − 0.65 = 0.85 on grid paper."],
+             "“Drinks means take away. The part left is 0.85 L.”", [{"k": "barmodel", "mode": "partwhole", "whole": 1.5, "parts": [0.65, "?"], "unit": "L", "answer": 0.85}, COL("-", "1.5", "0.65")]),
+    ],
+    "youdo": [
+        _ds("12.35", "4.12", "+", "16.47"), _ds("18.62", "4.31", "−", "14.31"),
+        _ds("6.48", "2.35", "+", "8.83", "8 + 5 = 13 hundredths: exchange 10 for 1 tenth."),
+        _ds("4.5", "2.35", "+", "6.85"),
+        _ds("23.42", "1.06", "−", "22.36", "2 − 6 hundredths: exchange 1 tenth for 10 hundredths."),
+        _sup(["Build 11.84 with counters.", "Put 5.3 under it: 5 ones, 3 tenths, point under point.", "Take away 5.30: 6.54 left."],
+             ["Write 11.84 and 5.30 on grid paper, points on one line.", "Compare with Tiny's line-up: the 3 is under the hundredths.", "Estimate: 12 − 5 is about 7, not 11."],
+             "“5.3 has 3 tenths, so the 3 goes under the tenths.”", [PV("11.84", ["T", "O", "t", "h"]), COL("-", "11.84", "5.30")]),
+        _sup(["Make strips of paper for the 3 planks, labeled 0.56 m, 1.12 m and 0.975 m.", "Lay them end to end and add: 2.655 m."],
+             ["Bar model: B 1.12 m, C is 0.145 m shorter: 0.975 m.", "Bar model: A + B + C = 2.655 m."],
+             "“Find plank C first. Then put all 3 together.”", [{"k": "barmodel", "mode": "compare", "bars": [{"label": "B", "value": 1.12}, {"label": "C", "value": 0.975}], "diff": 0.145, "unit": "m"},
+                                                                {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [0.56, 1.12, 0.975], "unit": "m", "answer": 2.655}]),
+    ],
+    "exit": [_ds("12.25", "3.09", "+", "15.34", "9 + 5 = 14 hundredths: exchange."),
+             _ds("12.25", "3.09", "−", "9.16", "Exchange 1 tenth for 10 hundredths, then 1 ten for 10 ones.")],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 8 × 7.", steps=["Find 8 groups of 7.", "Use 8 × 5 = 40 and 8 × 2 = 16.", "40 + 16 = 56. Write 56."],
+        point="8 × 7 is 8 groups of 7. Split 7 into 5 and 2: 40 + 16 = 56.", ell="Frame: “8 times 7 is 56.”",
+        tier2="Multiplication chart: read down the 8s column to 7.", watch="Writing 54 or 48. Response: “7 × 7 = 49, and 7 more.”",
+        tools=[{"k": "multchart", "col": 8, "row": 7}, {"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}],
+        support=_sup(["Make 8 rows of 7 counters.", "Split each row into 5 and 2.", "Count 40 and 16: 56."], ["Draw an 8 by 7 array split after 5 columns.", "40 + 16 = 56."],
+                     "“8 sevens: 8 fives and 8 twos.”", [{"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}])),
+    _gd(intro="In this box we add 2/5 + 1/5.", steps=["The parts are fifths.", "2 fifths + 1 fifth = 3 fifths.", "Write 3/5."],
+        point="The parts are the same size, so we count them: 2 fifths and 1 fifth make 3 fifths. The denominator stays 5.",
+        ell="Frame: “2 fifths and 1 fifth make 3 fifths.”", tier2="Fraction strips in fifths.",
+        watch="Writing 3/10. Response: “Are the parts still fifths?”", tools=[{"k": "fractionbar", "den": 5, "shaded": 3}],
+        support=_sup(["Take 2 fifth strips and 1 more fifth strip.", "Count the fifths: 3."], ["Draw a bar cut in 5. Shade 2, then 1 more.", "3 of 5 parts are shaded."],
+                     "“Count the fifths. The size of the parts does not change.”", [{"k": "fractionbar", "den": 5, "shaded": 3}])),
+    _gd(intro="In this box we add 3,406 + 2,875.", steps=["Ones: 6 + 5 = 11. Write 1, exchange 1 ten.", "Tens: 0 + 7 + 1 = 8.", "Hundreds: 4 + 8 = 12. Write 2, exchange.", "Thousands: 3 + 2 + 1 = 6. Write 6,281."],
+        point="Add one place at a time; 10 of one place make 1 of the next.", ell="Frame: “11 ones: I exchange 10 ones for 1 ten.”",
+        tier2="Grid paper with Th H T O headers.", watch="Writing 5,1211. Response: “One digit per column. Exchange the 10.”",
+        tools=[COL("+", "3,406", "2,875")],
+        support=_sup(["Build 3,406 and 2,875 with place value counters.", "Join each column. Exchange 10 for 1 when you can.", "Read 6,281."],
+                     ["Column method on grid paper, ones first.", "Small exchange digits under the answer line."],
+                     "“10 ones make 1 ten. 10 hundreds make 1 thousand.”", [PV("3,406", ["Th", "H", "T", "O"]), COL("+", "3,406", "2,875")])),
+    _gd(intro="In this box we find the area of a 9 m by 7 m rectangle.", steps=["Area = length × width.", "9 × 7 = 63.", "Write 63 m²."],
+        point="Area counts the square meters inside. 7 rows of 9 squares: 9 × 7 = 63.", ell="Frame: “The area is 63 square meters.”",
+        tier2="Grid: draw 9 by 7 and count rows of 9.", watch="Writing 32 (perimeter). Response: “Area is the squares inside.”",
+        tools=[{"k": "array", "rows": 7, "cols": 9, "showTotal": True}, {"k": "grid", "cols": 9, "rows": 7}],
+        support=_sup(["Make a 9 by 7 rectangle with square tiles.", "Count the rows: 7 rows of 9 = 63."], ["Draw the rectangle on grid paper, 9 by 7.", "Shade it: 63 squares."],
+                     "“Area is how many squares cover it.”", [{"k": "array", "rows": 7, "cols": 9, "showTotal": True}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

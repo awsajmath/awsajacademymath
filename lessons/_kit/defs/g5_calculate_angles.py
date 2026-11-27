@@ -28,7 +28,7 @@ WARM4 = [
     Wm(wq("Find the mean of 4, 6 and 8.") + big("{B}"), "6", "Find the mean of 4, 6 and 8.", "The mean", "last week"),
     Wm(wq("A triangle has a base of 8 cm and a height of 5 cm. Find the area.") + big("{B} square cm"), "20 square cm",
        "Base 8 cm, height 5 cm. Find the area of the triangle.", "Area of a triangle", "last month"),
-    calc("2/3 of 24 =", "16", "Fraction of an amount", "last term"),
+    calc("3/4 of 28 =", "21", "Fraction of an amount", "last term"),
 ]
 
 L = dict(
@@ -200,3 +200,94 @@ attach(L, {
           "Read the question aloud.", "Read aloud.", "Writing 85 or 205. Note it.", reveals="Uses 360° with 2 known parts."),
     ],
 })
+
+
+# ---- 27 Nov (QA qw7): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+from lessons import _gd as _gd0
+
+FACTW = {90: "a right angle (a square corner)", 180: "a straight line (a half turn)", 360: "a full turn around a point"}
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _cs(whole, known, name="a", fact=True):
+    """support for a missing angle: the whole is the fact (or the given whole), the parts are the angles; bar model + angle maker."""
+    k = sum(known); x = whole - k
+    what = FACTW[whole] if fact else f"the whole angle, {whole}°"
+    kn = " + ".join(str(v) for v in known)
+    c = [f"Fold paper: show {what}." if fact else f"Make {whole}° with the angle maker.",
+         f"Cover the known angle{'s' if len(known) > 1 else ''} ({kn}) with paper wedges.", f"The gap left is {name}: {whole} − {k} = {x}°."]
+    v = [f"Draw a bar of {whole}. Split it into {', '.join(map(str, known))} and {name}.", f"{whole} − {k} = {x}. Check: {kn} + {x} = {whole}."]
+    tools = [BAR(whole, list(known) + ["?"])]
+    if whole <= 180: tools.append(ANG(whole, k))
+    return _sup(c, v, f"“The whole is {whole}°. The parts fill it. {name} is the part that is left.”", tools)
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s_ in zip(L[sec], lst):
+            p["guide"] = p.get("guide", "") + _gd0(support=s_)
+
+
+_add_support(L, {
+    "prereq": [
+        _sup(["Build 98 with tens and ones.", "Count on with counters: 2 to 100, 80 to 180.", "2 + 80 = 82."], ["Open number line from 98 to 180: jumps of 2 and 80."],
+             "“Count on from 98 to 180. The jumps make the difference.”", [{"k": "numberline", "open": True, "from": 98, "to": 180, "jumps": [[98, 100, "+2"], [100, 180, "+80"]]}]),
+        _sup(["Build 275 with base 10.", "Count on: 25 to 300, then 60 to 360.", "25 + 60 = 85."], ["Open number line from 275 to 360: jumps of 25 and 60."],
+             "“Count on from 275 to 360.”", [{"k": "numberline", "open": True, "from": 275, "to": 360, "jumps": [[275, 300, "+25"], [300, 360, "+60"]]}]),
+        _sup(["Put 2 paper right angles side by side on a ruler.", "They fill the straight line: 90 + 90 = 180."], ["Draw a straight line with 2 square corners on it.", "Write 90 + 90 = 180."],
+             "“A straight line is 2 right angles: 180°.”", [ANG(180, 90)]),
+    ],
+    "ido": [_cs(90, [23]), _cs(180, [98]), _cs(360, [162, 113])],
+    "wedo": [
+        _sup(["Stand up. Point forwards and turn all the way around.", "That is a full turn: 360°.", "4 paper right angles fit around the point."],
+             ["Draw 4 square corners around a point.", "4 × 90 = 360."], "“All the way around one point is 360°.”", [ANG(180, 90), BAR(360, [90, 90, 90, 90])]),
+        _cs(180, [35, 70]), _cs(360, [90, 125]), _cs(155, [75], fact=False),
+    ],
+    "youdo": [
+        _cs(90, [62]), _cs(180, [47]),
+        _sup(["Lay a ruler along the line: both angles sit on it.", "Straight line: 180°.", "a = 180 − 60 = 120°."], ["Bar of 180: 60 and a.", "Circle 180°."],
+             "“Name the fact: a straight line is 180°.”", [BAR(180, ["?", 60]), ANG(180, 120)]),
+        _cs(360, [130, 120]), _cs(180, [28, 72]), _cs(70, [30], fact=False),
+        _sup(["Copy the picture. Put a counter on each angle's corner.", "There are 2 corners, not 1.", "180° is only for angles next to each other at one point."],
+             ["Draw the 2 angles at one point: they share a line and add to 180.", "Draw them at 2 points: they do not."],
+             "“Angles on a straight line meet at one point.”", [ANG(180, 64)]),
+        _sup(["Cut a strip into 4 equal parts: b is 1 part, a is 3 parts.", "The strip is 180°: 180 ÷ 4 = 45.", "b = 45°, a = 3 × 45 = 135°."],
+             ["Bar of 180 in 4 equal parts. Label 1 part b and 3 parts a.", "1 part = 45°."], "“a is 3 times b: 4 equal parts in all.”",
+             [BAR(180, ["b", "a", "a", "a"]), ANG(180, 45), {"k": "barmodel", "mode": "share", "total": 180, "groups": 4, "each": "?", "answer": 45}]),
+    ],
+    "exit": [_cs(180, [58]), _cs(360, [150, 115])],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we multiply 9 × 8.", steps=["Find 10 × 8 = 80.", "Take away 1 eight: 72.", "Write 72."],
+         point="9 × 8 is 1 group of 8 less than 10 × 8.", ell="Frame: “9 times 8 is 72.”",
+         tier2="Multiplication chart: read down the 9s column to 8.", watch="Writing 81 or 64. Response: “10 eights take away 1 eight.”",
+         tools=[{"k": "multchart", "col": 9, "row": 8}, {"k": "array", "rows": 9, "cols": 8, "showTotal": True}],
+         support=_sup(["Make 10 rows of 8 counters: 80.", "Take away 1 row: 72."], ["Draw a 9 by 8 array.", "80 − 8 = 72."],
+                      "“9 eights is 1 eight less than 10 eights.”", [{"k": "array", "rows": 9, "cols": 8, "showTotal": True}])),
+    _gd0(intro="In this box we find the mean of 4, 6 and 8.", steps=["Add: 4 + 6 + 8 = 18.", "Share by 3 numbers: 18 ÷ 3 = 6.", "Write 6."],
+         point="The mean shares the total equally. 18 shared into 3 is 6 each.", ell="Frame: “The mean is 6.”",
+         tier2="Cube towers of 4, 6 and 8: move cubes to make them level.", watch="Writing 18 (did not share). Response: “Share the total into 3.”",
+         tools=[{"k": "barmodel", "mode": "share", "total": 18, "groups": 3, "each": "?", "answer": 6}],
+         support=_sup(["Make towers of 4, 6 and 8 cubes.", "Move 2 cubes from the 8 tower to the 4 tower.", "All towers are 6."], ["Draw 3 bars: 4, 6, 8.", "Level them: 6, 6, 6."],
+                      "“The mean makes them all the same.”", [{"k": "barchart", "cats": ["A", "B", "C"], "vals": [4, 6, 8]}])),
+    _gd0(intro="In this box we find the area of a triangle: base 8 cm, height 5 cm.", steps=["Rectangle: 8 × 5 = 40.", "The triangle is half: 40 ÷ 2 = 20.", "Write 20 square cm."],
+         point="A triangle is half of the rectangle around it with the same base and height.", ell="Frame: “Half of 40 is 20.”",
+         tier2="Grid paper: draw the 8 by 5 rectangle and the triangle in it.", watch="Writing 40. Response: “The triangle is half of the rectangle.”",
+         tools=[{"k": "grid", "cols": 8, "rows": 5}, {"k": "array", "rows": 5, "cols": 8, "showTotal": True}],
+         support=_sup(["Cut out an 8 by 5 paper rectangle.", "Cut it on the diagonal: 2 equal triangles.", "Each is 40 ÷ 2 = 20."], ["Draw the rectangle around the triangle.", "Shade half: 20."],
+                      "“The triangle is half of the rectangle.”", [{"k": "grid", "cols": 8, "rows": 5}])),
+    _gd0(intro="In this box we find 3/4 of 28.", steps=["Find 1/4: 28 ÷ 4 = 7.", "3 quarters: 3 × 7 = 21.", "Write 21."],
+         point="Quarters are 4 equal parts. 1 part is 7, so 3 parts are 21.", ell="Frame: “1 quarter is 7. 3 quarters are 21.”",
+         tier2="Bar of 28 in 4 equal parts.", watch="Writing 7 (stopped at 1 quarter). Response: “We need 3 quarters.”",
+         tools=[{"k": "barmodel", "mode": "share", "total": 28, "groups": 4, "each": "?", "answer": 7}],
+         support=_sup(["Share 28 counters into 4 equal groups: 7 each.", "Take 3 groups: 21."], ["Bar of 28 in 4 parts. Shade 3.", "3 × 7 = 21."],
+                      "“Divide by the denominator. Multiply by the numerator.”", [{"k": "barmodel", "mode": "share", "total": 28, "groups": 4, "each": "?", "answer": 7}, {"k": "fractionbar", "den": 4, "shaded": 3}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

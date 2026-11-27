@@ -230,7 +230,7 @@ L["warm4"] = [
          slide="Ali has 4 pens. Sara has 3 times as many. How many pens does Sara have?", strand="Times as many", when="last week", calc=False),
     dict(q=f'Find the perimeter.<div class="vis">{rect("13 cm", "6 cm")}</div><p class="frame">Perimeter = {BOX} cm</p>', a="38 cm",
          slide="A rectangle is 13 cm by 6 cm. Find the perimeter.", strand="Measure", when="last term", calc=False),
-    dict(q='<p class="big">96 ÷ 4 =</p>', a="24", slide="96 ÷ 4 = ___", strand="Divide", when="last month", calc=True),
+    dict(q='<p class="big">36 ÷ 4 =</p>', a="9", slide="36 ÷ 4 = ___", strand="Divide", when="earlier grade", calc=True),
 ]
 L["student_intro"] = "In this lesson we will find missing numbers. We will see how two calculations are related."
 warm_guide(L, ["multiply", "times as many", "perimeter", "divide"], "Read each box aloud. Allow a times table square. Draw the 4 sides for the perimeter.")
@@ -255,3 +255,105 @@ for _k in ("ido", "wedo", "youdo", "exit"):
         if "The missing number is" in _p.get("work", "") and "□" in _p.get("prompt", ""):
             _w = max(24, round(len(_p["a"].split()[0]) * 6.4 + 4))
             _p["work"] = '<p class="frame">' + _p["prompt"].replace("□", _B(_w)) + '</p>'
+
+
+
+# ---- 26 Nov additions (qw7): tools pre-loaded with each problem's numbers, support card on every problem, warm-up guides
+def PWb(whole, parts, ans=None):
+    d = {"k": "barmodel", "mode": "partwhole", "whole": whole, "parts": parts}
+    if ans is not None: d["answer"] = ans
+    return d
+
+
+def NLj(a, b, jumps, marks=None):
+    d = {"k": "numberline", "from": a, "to": b, "open": True, "jumps": jumps}
+    if marks: d["marks"] = marks
+    return d
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _tot(a, b, c, ans):
+    """same total: a + b = c + ans."""
+    k = c - a; mv = f"+ {k}" if k > 0 else f"− {-k}"; back = f"− {k}" if k > 0 else f"+ {-k}"
+    return _sup([f"Build {a} and {b} as two cube towers (or with base 10).", f"Move {abs(k)} from one tower to the other: {a} {mv} = {c}, {b} {back} = {ans}.", "Count all the cubes: the total did not change."],
+                [f"Draw two bars: {a} and {b}. Under them draw {c} and ?.", f"{a} to {c} is {mv}, so {b} {back} = {ans}."],
+                f"“Same total: if one number goes {'up' if k > 0 else 'down'} {abs(k)}, the other goes {'down' if k > 0 else 'up'} {abs(k)}.”",
+                [PWb(a + b, [c, "?"], ans), PWb(a + b, [a, b])])
+
+
+def _dif(a, b, c, d, ans):
+    """same difference: a − b = c − ans (or the unknown first): both move the same way."""
+    k = c - a; mv = f"+ {k:,}" if k > 0 else f"− {-k:,}"
+    return _sup([f"Cut a paper strip as long as the gap from {b:,} to {a:,} on a number line.", f"Slide the strip {mv.split()[1]} along the line {'right' if k > 0 else 'left'}: both ends move the same way.", f"The ends are now {ans:,} and {c:,}."],
+                [f"Number line: mark {b:,} and {a:,}. Shade the gap.", f"Move both marks {mv}: {ans:,} and {c:,}. The gap is still {a - b:,}."],
+                "“Same difference: both numbers move the same way.”",
+                [NLj(min(b, ans) - 2, max(a, c) + 2, [[b, ans, mv], [a, c, mv]], marks=[a, b]), {"k": "barmodel", "mode": "compare", "bars": [{"label": f"{a:,}", "value": a}, {"label": f"{b:,}", "value": b}], "diff": "?", "answer": a - b}])
+
+
+TOOLS = {
+    "prereq": [[PWb(120, [80, "?"], 40)], [PWb(50, [30, "?"], 20)], [{"k": "column", "op": "-", "a": 1000, "b": 473}, NLj(470, 1000, [[473, 500, "+27"], [500, 1000, "+500"]])]],
+    "ido": [[PWb(5587, [2431, 3156])], [PWb(121, [46, "?"], 75)], [{"k": "barmodel", "mode": "compare", "bars": [{"label": "68", "value": 68}, {"label": "54", "value": 54}], "diff": "?", "answer": 14}]],
+    "wedo": [[PWb(121, [42, "?"], 79)], [PWb(170, [100, "?"], 70)], [NLj(97, 566, [[99, 100, "+1"], [563, 564, "+1"]], [99, 563])], [PWb(121, [46, "?"], 75)]],
+    "youdo": [[PWb(81, [35, "?"], 46)], [PWb(81, [50, "?"], 31)], [NLj(37, 78, [[39, 40, "+1"], [75, 76, "+1"]], [39, 75])], [PWb(888, [100, "?"], 788)],
+              [NLj(600, 2600, [[676, 876, "+200"], [2342, 2542, "+200"]], [676, 2342])], [NLj(5000, 10010, [[5016, 5020, "+4"], [9996, 10000, "+4"]], [5016, 9996])],
+              [NLj(190, 5250, [[199, 200, "+1"], [5238, 5237, "−1"]], [199, 5238])], [PWb(71, [25, "?"], 46)]],
+    "exit": [[PWb(811, [540, "?"], 271)], [NLj(500, 3010, [[513, 512, "−1"], [3000, 2999, "−1"]], [513, 3000])]],
+}
+SUP = {
+    "prereq": [
+        _sup(["Make 120 with 12 ten rods: 80 and 40.", "Take 80 away. 40 is left."], ["Bar: whole 120, parts 80 and 40.", "Cover 40: 120 − 80 = 40."], "“Subtraction undoes addition.”", TOOLS["prereq"][0]),
+        _sup(["Make 50 with 5 ten rods. Take 3 rods (30) away.", "2 rods are left: 20."], ["Bar: whole 50, part 30, part ?.", "Count on from 30 to 50: 20."], "“Whole take away a part leaves the other part.”", TOOLS["prereq"][1]),
+        _sup(["Build 1,000 with base 10 (1 thousand cube).", "Exchange it for 9 hundreds, 9 tens, 10 ones. Take away 473: 527."], ["Number line: count on from 473 to 500 (27), then to 1,000 (500): 527."],
+             "“Count on to 1,000: 27 + 500 = 527.”", TOOLS["prereq"][2]),
+    ],
+    "ido": [
+        _sup(["Make a long paper strip for 5,587. Cut it into 2,431 and 3,156.", "Cover one part: the other part is the whole take away the covered part."], ["Bar: whole 5,587, parts 2,431 and 3,156.", "Find each box on the bar."],
+             "“Part + part = whole. Whole − part = part.”", TOOLS["ido"][0]),
+        _tot(47, 74, 46, 75),
+        _dif(68, 54, 67, 53, 53),
+    ],
+    "wedo": [_tot(47, 74, 42, 79), _tot(98, 72, 100, 70), _dif(563, 99, 564, 100, 100),
+             _sup(["Build 47 and 74 as cube towers: 121.", "Take 1 from each tower: 46 and 73 = 119. 2 cubes are gone.", "Move 1 cube instead: 46 and 75."],
+                  ["Draw both bar pairs. 46 + 73 is shorter than 47 + 74."], "“For a total, the numbers move opposite ways.”", TOOLS["wedo"][3])],
+    "youdo": [_tot(36, 45, 35, 46), _tot(53, 28, 50, 31), _dif(75, 39, 76, 40, 40), _tot(105, 783, 100, 788), _dif(2342, 676, 2542, 876, 876), _dif(9996, 5016, 10000, 5020, 5020),
+              _sup(["Number line: mark 199 and 5,238. Cut a strip for the gap.", "Move 199 up 1 and 5,238 down 1: the gap is 2 shorter. Not the same."], ["Two number lines: the gap shrinks.", "Same difference needs 5,239 − 200."],
+                   "“For a difference, both numbers move the same way.”", TOOLS["youdo"][6]),
+              _tot(23, 48, 25, 46)],
+    "exit": [_tot(536, 275, 540, 271), _dif(3000, 513, 2999, 512, 512)],
+}
+for _sec in TOOLS:
+    assert len(TOOLS[_sec]) == len(L[_sec]) == len(SUP[_sec]), _sec
+    for _p, _t, _s in zip(L[_sec], TOOLS[_sec], SUP[_sec]):
+        _p["guide"] = _gd(tools=_t) + _p["guide"] + _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 7 × 8.", steps=["Find 5 × 8 = 40.", "Add 2 more groups of 8: 16.", "40 + 16 = 56."],
+        point="7 × 8 is 7 groups of 8: 5 eights (40) and 2 eights (16) make 56.", ell="Frame: “7 groups of 8 is 56.”",
+        tier2="Multiplication chart: column 8, down to row 7.", watch="Writing 54 or 48. Response: “7 groups of 8.”", tools=[{"k": "multchart", "col": 8, "hit": [7, 8]}],
+        support=_sup(["Make 7 rows of 8 counters.", "Count 5 rows: 40. Add 2 rows: 16. 56."], ["Draw a 7 by 8 array. Split after 5 rows: 40 + 16."], "“7 eights: 5 eights and 2 eights.”",
+                     [{"k": "array", "rows": 7, "cols": 8, "split": 5, "showTotal": True}])),
+    _gd(intro="In this box Sara has 3 times as many pens as Ali.", steps=["Ali has 4.", "3 times as many: 3 × 4.", "Write 12."],
+        point="3 times as many means 3 groups the size of Ali's: 3 × 4 = 12.", ell="Frame: “Sara has 3 times as many: 12 pens.”",
+        tier2="Draw Ali's bar of 4, then 3 bars of 4 for Sara.", watch="Writing 7 (adding 3). Response: “3 times, not 3 more.”",
+        tools=[{"k": "barmodel", "mode": "equal", "groups": 3, "each": 4, "total": "?", "unit": "pens", "answer": 12}],
+        support=_sup(["Ali: 4 cubes. Sara: 3 towers of 4 cubes.", "Count Sara's cubes: 12."], ["Bar: Ali 1 box of 4. Sara 3 boxes of 4."], "“3 times as many is 3 groups of Ali's.”",
+                     [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 4, "total": "?", "unit": "pens", "answer": 12}])),
+    _gd(intro="In this box we find the perimeter of a 13 cm by 6 cm rectangle.", steps=["The sides are 13, 6, 13, 6.", "13 + 13 = 26. 6 + 6 = 12.", "26 + 12 = 38 cm."],
+        point="Perimeter is the distance all the way around: 2 long sides and 2 short sides.", ell="Frame: “The perimeter is 38 cm.”",
+        tier2="Write a number on all 4 sides first.", watch="Writing 19 (2 sides) or 78 (area). Response: “Go all the way around: 4 sides.”",
+        tools=[{"k": "grid", "cols": 15, "rows": 8}],
+        support=_sup(["Make the rectangle with string: 13 cm, 6 cm, 13 cm, 6 cm.", "Straighten the string and measure: 38 cm."], ["Draw the rectangle. Write all 4 sides.", "Add: 13 + 6 + 13 + 6 = 38."],
+                     "“Perimeter: all the way around.”", [{"k": "grid", "cols": 15, "rows": 8}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [13, 6, 13, 6], "unit": "cm", "answer": 38}])),
+    _gd(intro="In this box we divide 36 ÷ 4.", steps=["Think: 4 times what is 36?", "4 × 9 = 36.", "Write 9."],
+        point="Dividing is the inverse of multiplying: 4 × 9 = 36, so 36 ÷ 4 = 9.", ell="Frame: “36 ÷ 4 = 9 because 4 × 9 = 36.”",
+        tier2="Multiplication chart: column 4, go down to 36.", watch="Writing 8 or 32. Response: “4 times what is 36?”",
+        tools=[{"k": "multchart", "col": 4, "hit": [9, 4]}],
+        support=_sup(["Share 36 counters into 4 cups, one at a time.", "Count one cup: 9."], ["Draw 36 dots in 4 rows. Count one row: 9."], "“36 shared into 4 equal groups: 9 in each.”",
+                     [{"k": "equalgroups", "groups": 4, "each": 9, "total": 36}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

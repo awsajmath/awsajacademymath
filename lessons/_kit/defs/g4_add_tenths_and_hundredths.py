@@ -38,9 +38,9 @@ L = dict(
         dict(q='<p class="big">8 × 7 =</p>', a="56", slide="8 × 7 = ___", strand="Multiply", when="fluency", calc=True),
         dict(q=f'Complete the chain.<div class="vis">{chain([6, None, None], ["× 10", "× 10"], fs=30, gap=96)}</div>', a="60, 600",
              slide="Complete: 6 × 10 = ___, then × 10 = ___", strand="Place value", when="last term"),
-        dict(q='<p class="big">1,236 × 4 =</p>', a="4,944", slide="1,236 × 4 = ___", strand="Multiply", when="last term", calc=True),
-        dict(q=f'Find 2/5 of 30.<div class="vis">{counters(5, 6, 1, r=16, cols=2, ggap=16)}</div><p class="frame">{BOX}</p>',
-             a="12", slide="Find 2/5 of 30.", strand="Fractions", when="last month"),
+        dict(q='<p class="big">476 + 358 =</p>', a="834", slide="476 + 358 = ___", strand="Addition", when="last term", calc=True),
+        dict(q=f'Find 1/5 of 30.<div class="vis">{counters(1, 30, 1, r=14, cols=10)}</div><p class="frame">{BOX}</p>',
+             a="6", slide="Find 1/5 of 30.", strand="Fractions", when="earlier grade"),
     ],
     prereq=[
         dict(q=f'Write 23 hundredths as a fraction.<div class="vis">{xeq([(None, 100)], fs=44)}</div>', a="23/100", slide="Write 23 hundredths as a fraction."),
@@ -93,7 +93,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> we only add fractions with the same denominator; never add the denominators (7/110 is wrong). 1 tenth is a whole column of 10 squares.</div>
 <h4>Key model</h4><p>A 10 by 10 grid: tenths are blue columns, hundredths are orange squares; then 3 lines: rename, add, answer.</p>
 <h4>Avoid</h4><p>Decimal notation and totals over 1 (later lessons).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply facts, place value, multiply, fraction of an amount.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply facts, place value, addition, unit fraction of an amount.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Read hundredths on a grid.</li><li>1/10 = 10/100.</li><li>Add tenths: 3/10 + 4/10.</li></ul>
 <div class="dnm"><b>Gate:</b> if 1/10 = 10/100 is not secure, shade one column of a hundred grid and count the squares.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>tenth</b> = 1 of 10 equal parts of 1 whole</li><li><b>hundredth</b> = 1 of 100 equal parts of 1 whole</li><li><b>equivalent fractions</b> = same value: 3/10 = 30/100</li></ul>
@@ -109,7 +109,7 @@ L["guide"] = {
 <h4>Show call</h4><p>Show 4/10 + 5/100 = 9/100. “What went wrong?”</p>""",
     "Sheet": sheet_guide("“___ tenths = ___ hundredths.” “___ hundredths + ___ hundredths = ___ hundredths.”", "Hundred grids, colored pencils (blue for tenths, orange for hundredths), fraction strips."),
 }
-L["warm_guide"] = warm_guide(["multiply facts", "place value", "multiply", "fraction of an amount"], "Give a multiplication chart for box 1 and grid paper for box 3.")
+L["warm_guide"] = warm_guide(["multiply facts", "place value", "addition", "unit fraction of an amount"], "Give a multiplication chart for box 1 and grid paper for box 3.")
 L["learn_guide"] = _gd(
     intro="In this lesson we will rename tenths as hundredths and add.",
     point="Rename the tenths as hundredths, then add the hundredths: 3/10 + 4/100 = 30/100 + 4/100 = 34/100.",
@@ -118,7 +118,7 @@ L["learn_guide"] = _gd(
     tier2="Shade the tenths blue and the hundredths orange on a real hundred grid, then count all the shaded squares.",
     watch="Students who add the denominators (7/110). Response: “Same denominator first. Rename the tenths.”")
 
-finish(L, {
+_NOTES = {
     "prereq": [
         dict(intro="We write 23 hundredths as a fraction.", point="Hundredths means 100 equal parts in 1 whole, so the denominator is 100. 23 parts: 23/100.", steps=["Hundredths: the denominator is 100.", "23 parts: the numerator is 23.", "Write 23/100."],
              ell="Frame: “___ hundredths is ___ out of 100.”", tier2="Shade 23 squares on a hundred grid: 2 columns, then 3 squares.",
@@ -196,4 +196,87 @@ finish(L, {
         dict(intro="Find 2/100 + 6/10.", point="6 tenths = 60 hundredths, so 2/100 + 60/100 = 62/100.", ell="Frame: “The tenths are ___.”", tier2="Allow a hundred grid.",
              watch="Writing 8/100. Response: “6 tenths is 60 hundredths.”", reveals="Renames when the tenths are second.", tools=[DG]),
     ],
-})
+}
+
+
+# ---- 27 Nov (QA qw7): every tool pre-loaded with the problem's numbers; Visual / concrete support card on every problem
+def DGv(t, h, hidden=True):
+    d = {"k": "decimalgrid", "shaded": 10 * t}
+    if h: d["shaded2"] = h
+    if hidden: d["show"] = "hidden"
+    return d
+
+
+def _sup(concrete, visual, say, tools):
+    return dict(concrete=concrete, visual=visual, say=say, tools=tools)
+
+
+def _sa(t, h, say=None):
+    """support for t/10 + h/100 (own numbers): base 10 pieces on a hundred flat, and a hundred grid."""
+    return _sup([f"A hundred flat is 1 whole. A ten rod is 1 tenth. A small cube is 1 hundredth.",
+                 f"Lay {t} rods on the flat: {t} tenths. Count the cubes in them: {10 * t}.",
+                 f"Add {h} small cubes. Count all the cubes: {10 * t + h} hundredths."],
+                [f"Hundred grid: shade {t} columns blue: {10 * t} squares.", f"Shade {h} more squares orange.",
+                 f"Count all the shaded squares: {10 * t + h}/100."],
+                say or f"“1 tenth is 10 hundredths, so {t} tenths are {10 * t} hundredths. Now the parts are the same size.”",
+                [DGv(t, h), FB(100, 10 * t + h)])
+
+
+VALS = {"ido": [(3, 4), (6, 25), (7, 4)], "wedo": [(2, 5), (5, 32), (1, 9), (3, 4)],
+        "youdo": [(1, 6), (4, 3), (7, 0), (8, 11), (6, 15), (3, 22), (5, 7), (4, 35)], "exit": [(5, 9), (6, 2)]}
+for sec, vals in VALS.items():
+    for n, (t, h) in zip(_NOTES[sec], vals):
+        n["tools"] = [DGv(t, h)] + [x for x in n.get("tools", []) if x is not DG]
+        n["support"] = _sa(t, h)
+_NOTES["prereq"][0]["tools"] = [DGv(0, 23)]
+_NOTES["prereq"][1]["tools"] = [DGv(1, 0, False), FB(10, 1)]
+_NOTES["prereq"][2]["tools"] = [FB(10, 7), DGv(3, 0, False) | {"shaded2": 40}]
+_NOTES["prereq"][0]["support"] = _sup(["A hundred flat is 1 whole. Put 23 small cubes on it.", "Swap 20 cubes for 2 ten rods: 2 rods and 3 cubes.", "23 of 100 parts: 23/100."],
+                                      ["Hundred grid: shade 2 columns and 3 squares.", "Count: 23 of 100 squares."],
+                                      "“Hundredths: 100 equal parts. 23 of them: 23/100.”", [DGv(0, 23)])
+_NOTES["prereq"][1]["support"] = _sup(["Lay 1 ten rod on a hundred flat.", "Line up 10 small cubes next to it: the same length.", "1 tenth = 10 hundredths."],
+                                      ["Hundred grid: shade 1 column.", "Count the squares in it: 10."],
+                                      "“1 column is 1 tenth. It has 10 squares: 10 hundredths.”", [DGv(1, 0, False), FB(10, 1)])
+_NOTES["prereq"][2]["support"] = _sup(["Take 3 tenth strips and 4 tenth strips.", "Lay them end to end: 7 tenths."],
+                                      ["Draw a bar in 10 parts. Shade 3, then 4 more.", "Count: 7/10."],
+                                      "“Tenths + tenths = tenths. The parts are the same size.”", [FB(10, 7)])
+_NOTES["wedo"][3]["support"] = _sa(3, 4, "“Count the shaded squares: 34, not 7. Adding the denominators makes no sense: the grid still has 100 squares.”")
+_NOTES["youdo"][5]["support"] = _sup(["A hundred flat is 1 whole. Lay 3 ten rods: 30 cubes.", "Add small cubes, counting on from 30 to 52.", "You added 22 cubes: 22/100."],
+                                     ["Hundred grid: shade 3 columns (30).", "Shade on to 52. Count the new squares: 22."],
+                                     "“3 tenths is 30 hundredths. 30 + 22 = 52.”", [DGv(3, 22), {"k": "numberline", "from": 30, "to": 52, "step": 2, "labels": [30, 40, 50, 52], "jumps": [[30, 52, "?"]]}])
+_NOTES["youdo"][6]["support"] = _sup(["Lay 3 ten rods, then 2 more: 5 rods = 5 tenths.", "Count the cubes in them: 50.", "Add 7 small cubes: 57 hundredths."],
+                                     ["Hundred grid: shade 3 columns, then 2 columns, then 7 squares.", "Count: 57/100."],
+                                     "“Add the tenths first: 5 tenths. Then rename: 50 hundredths.”", [DGv(5, 7), FB(10, 5)])
+finish(L, _NOTES)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 8 × 7.", steps=["Find 5 × 7 = 35.", "Add 3 more sevens: 21.", "35 + 21 = 56."],
+        point="8 × 7 is 8 groups of 7: 5 sevens (35) and 3 sevens (21) make 56.", ell="Frame: “8 groups of 7 is 56.”",
+        tier2="Read the chart down the 7 column to row 8.", watch="Writing 54 or 63. Response: “Count 8 groups of 7.”",
+        tools=[{"k": "multchart", "col": 7, "hit": [8, 7]}],
+        support=_sup(["Make 8 rows of 7 counters.", "Count 5 rows: 35. Add 3 rows: 56."], ["Draw an 8 by 7 array split after 5 rows: 35 + 21."],
+                     "“5 sevens and 3 sevens make 8 sevens.”", [{"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}])),
+    _gd(intro="In this box we multiply 6 by 10, then by 10 again.", steps=["6 × 10 = 60: 6 ones become 6 tens.", "60 × 10 = 600: 6 tens become 6 hundreds.", "Write 60 and 600."],
+        point="× 10 makes each digit 10 times bigger, so it moves 1 place to the left. The 0 holds the ones place.", ell="Frame: “6 × 10 = 60. 60 × 10 = 600.”",
+        tier2="Place value chart: move the 6 one column left each time.", watch="Writing 610. Response: “10 times as many, not 10 more.”",
+        tools=[{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 6}],
+        support=_sup(["Put 6 cubes. Make 10 groups of them: 60 = 6 ten rods.", "Make 10 groups of 6 rods: 6 hundred flats = 600."],
+                     ["Place value chart: write 6 in the ones, then the tens, then the hundreds."],
+                     "“10 times bigger: the digit moves 1 place left.”", [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 600}])),
+    _gd(intro="In this box we add 476 + 358.", steps=["Ones: 6 + 8 = 14. Write 4, exchange 1 ten.", "Tens: 7 + 5 + 1 = 13. Write 3, exchange 1 hundred.", "Hundreds: 4 + 3 + 1 = 8. Write 834."],
+        point="10 ones make 1 ten and 10 tens make 1 hundred, so we exchange when a place has 10 or more.", ell="Frame: “476 + 358 = 834.”",
+        tier2="Base 10 on a place value chart.", watch="Writing 7,134. Response: “Only 1 digit in each place. Exchange.”",
+        tools=[{"k": "column", "op": "+", "a": 476, "b": 358}],
+        support=_sup(["Build 476 and 358 with base 10.", "14 ones: swap 10 for 1 ten.", "13 tens: swap 10 for 1 hundred. Count: 834."],
+                     ["Number line: 476, jump 300 to 776, jump 50 to 826, jump 8 to 834."],
+                     "“10 ones make 1 ten. 10 tens make 1 hundred.”", [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 476},
+                                                                    {"k": "numberline", "from": 450, "to": 850, "step": 50, "open": True, "jumps": [[476, 776, "+300"], [776, 826, "+50"], [826, 834, "+8"]]}])),
+    _gd(intro="In this box we find 1/5 of 30.", steps=["Share 30 into 5 equal groups.", "Count 1 group: 6.", "Write 6."],
+        point="1/5 means 1 of 5 equal parts. 30 shared into 5 equal groups is 6 in each, so 1/5 of 30 = 6.", ell="Frame: “1/5 of 30 is 6.”",
+        tier2="Share 30 counters onto 5 plates.", watch="Writing 25 or 150. Response: “Share into 5 equal groups.”",
+        tools=[{"k": "barmodel", "mode": "share", "total": 30, "groups": 5, "each": "?", "answer": 6}],
+        support=_sup(["Take 30 counters and 5 plates.", "Deal them out 1 at a time.", "Count 1 plate: 6."],
+                     ["Bar model: a bar of 30 split into 5 equal parts.", "Write 6 in each part."],
+                     "“1 fifth is 1 of 5 equal parts.”", [{"k": "equalgroups", "groups": 5, "each": 6, "total": 30, "item": "counters"}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

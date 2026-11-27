@@ -33,7 +33,7 @@ L = dict(
         dict(q='<p class="big">7 × 9 =</p>', a="63", slide="7 × 9 = ___", strand="Multiply", when="fluency", calc=True),
         dict(q=f'Round 46,382 to the nearest 1,000.<div class="vis">{pad_svg(svg.round_line(46000, 47000, 46382))}</div><p class="frame">{BOX}</p>',
              a="46,000", slide="Round 46,382 to the nearest 1,000.", strand="Rounding", when="last month"),
-        dict(q='<p class="big">35,406 + 12,385 =</p>', a="47,791", slide="35,406 + 12,385 = ___", strand="Add and subtract", when="last week", calc=True),
+        dict(q='<p class="big">456 + 378 =</p>', a="834", slide="456 + 378 = ___", strand="Add and subtract", when="earlier grade", calc=True),
         dict(q=f'Find the perimeter.<div class="vis">{rect_lab("9 cm", "4 cm")}</div><p class="frame">{BOX} cm</p>',
              a="26 cm", slide="Find the perimeter.", strand="Measurement", when="last term"),
     ],
@@ -66,7 +66,7 @@ L = dict(
              work=frame(f'10 × 600 = {BOX}'), a="6,000"),
         dict(prompt="Find one tenth of 2,000.", svg=pvchart([2000, "?"], hot={(0, 0)}, arrows=[DN(0, 1, 0, 1)]),
              work=frame(f'2,000 ÷ 10 = {BOX}'), a="200"),
-        dict(prompt="Tiny says the 3 in 3,000 is 100 times the 3 in 300. Is Tiny right?",
+        dict(prompt="Tiny says the 3 in 3,000 is 100 times the 3 in 300. Circle Yes or No.",
              svg=pvchart([3000, 300], hot={(0, 0), (1, 1)}), work=choices(["Yes", "No"]) + frame(f'3,000 is {BOX} times 300.'),
              a="No. 3,000 is 10 times 300."),
     ],
@@ -85,7 +85,7 @@ L = dict(
         dict(stars=3, prompt="Compare the 7 in the thousands place and the 7 in the hundreds place.",
              svg=pvchart([77777], heads=("TTh", "Th", "H", "T", "O"), hot={(0, 1), (0, 2)}, cw=82),
              work=frame(f'7,000 is {BOX} times 700.'), a="10"),
-        dict(stars=3, prompt="Yusuf says 800 ÷ 80 = 8. Is Yusuf right?", svg=pvchart([800, 80], hot={(0, 1), (1, 2)}),
+        dict(stars=3, prompt="Yusuf says 800 ÷ 80 = 8. Circle Yes or No.", svg=pvchart([800, 80], hot={(0, 1), (1, 2)}),
              work=choices(["Yes", "No"]) + frame(f'800 ÷ 80 = {BOX}'), a="No. 800 ÷ 80 = 10."),
     ],
     exit=[
@@ -128,7 +128,7 @@ L["learn_guide"] = _gd(
     tier2="EE access (M.EE.5.NBT.1): build 30 and 300 with place value counters and compare the two piles.",
     watch="Students who say “100 times” for one place. Response: “Count the places: one place is 10 times.”")
 
-finish(L, {
+NOTES = {
     "prereq": [
         dict(intro="We find the value of the 4.", point="The place tells the value: the 4 is in the hundreds place, so it is 4 hundreds, 400.",
              steps=["Find the 4.", "Read the column: H.", "Say the value: 400."],
@@ -177,7 +177,7 @@ finish(L, {
              steps=["Find the 3 in 300: hundreds.", "Find the 3 in 3,000: thousands.", "One place: 10 times.", "Circle No."],
              say="“Count the places it moved.”", student="“No. 3,000 is 10 times 300.”",
              ell="Frame: “I agree / I do not agree because ___.”", tier2="Point and count the place moved: one.",
-             watch="Agreeing because 3,000 is big. Response: “How many places did the 3 move?”"),
+             watch="Agreeing because 3,000 is big. Response: “How many places did the 3 move?”", tools=[PV(3000), PV(300)]),
     ],
     "youdo": [
         dict(intro="Find 10 times 80.", point="10 tens make 1 hundred, so 10 times 8 tens is 8 hundreds: 800.",
@@ -224,7 +224,103 @@ finish(L, {
              ell="Read aloud. Frame: “___ is 10 times ___.”", tier2="Allow counters.",
              watch="Writing 100. Response: “Count the places.”", reveals="One place left = × 10.", tools=[PV(200)]),
     ],
-})
+}
+
+# ---- 26 Nov (QA qw7): Visual / concrete support card on every problem; warm-up wording and tools (pre-loaded)
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+C5 = ("TTh", "Th", "H", "T", "O")
+NLS = lambda to, step: {"k": "numberline", "from": 0, "to": to, "step": step, "labels": "all"}
+SUP = {
+    "prereq": [
+        S(["Build 3,482 with place value counters.", "Point to the H column: 4 hundreds counters.", "4 hundreds = 400."], ["Chart: shade the H column. Write 400 under it."],
+          "“The place tells the value. The 4 is in the hundreds.”", [PV(3482)]),
+        S(["Make 10 ten counters (or 10 rods).", "Count in tens: 10, 20 ... 100.", "Exchange them for 1 hundred counter (or a flat)."],
+          ["Draw 10 rods next to 1 flat. Same amount."], "“10 tens make 1 hundred.”", [PV(100, ("H", "T", "O")), {"k": "bundles", "tens": 10, "ones": 0}]),
+        S(["Make 7 groups of 10 cubes (7 rods).", "Count in tens: 70."], ["Chart: 7 in the ones. Arrow 1 place left: 7 tens, 70."],
+          "“× 10: 7 ones become 7 tens.”", [{"k": "multchart", "col": 10, "row": 7}, PV(70, ("H", "T", "O"))]),
+    ],
+    "ido": [
+        S(["Build 50 with 5 ten counters.", "Make it 10 times: each ten counter becomes a hundred counter.", "5 hundreds = 500."],
+          ["Chart: 50 on one row, 500 below.", "Draw an arrow: the 5 moves 1 place left."], "“One place left: 10 times as much.”", [PV(50), PV(500)]),
+        S(["Build 7,000 with 7 thousand counters.", "Exchange each thousand for 10 hundreds: 70 hundreds.", "Share into 10 equal groups: 7 hundreds each."],
+          ["Chart: 7,000. Arrow 1 place right: 700."], "“One tenth: ÷ 10, one place to the right.”", [PV(7000), PV(700)]),
+        S(["Count out groups of 70 (7 ten counters each) until you reach 700.", "Count the groups: 10."], ["Number line 0 to 700 in jumps of 70.", "Count the jumps: 10."],
+          "“How many 70s make 700? 10.”", [NLS(700, 70), {"k": "equalgroups", "groups": 10, "each": 70, "total": 700}]),
+    ],
+    "wedo": [
+        S(["Build 44: 4 ten counters, 4 one counters.", "Make 10 groups of the 4 ones: 40. That matches the 4 tens."], ["Chart: circle each 4. Write 40 and 4 under them."],
+          "“Same digit, different place: 40 is 10 times 4.”", [PV(44, ("H", "T", "O")), {"k": "bundles", "tens": 4, "ones": 4}]),
+        S(["Build 600: 6 hundred counters.", "Make 10 of them: 60 hundreds. Exchange 10 hundreds for 1 thousand, 6 times: 6,000."],
+          ["Chart: 600, then an arrow 1 place left: 6,000."], "“10 hundreds make 1 thousand.”", [PV(600), PV(6000)]),
+        S(["Build 2,000: 2 thousand counters.", "Exchange each for 10 hundreds: 20 hundreds.", "Share into 10 groups: 2 hundreds each, 200."],
+          ["Chart: 2,000. Arrow 1 place right: 200."], "“One tenth: one place to the right.”", [PV(2000), PV(200)]),
+        S(["Build 300 and 3,000 with counters.", "Exchange: 3,000 is 30 hundreds. 30 hundreds is 10 groups of 3 hundreds."],
+          ["Chart: 300 under 3,000. The 3 moved 1 place, not 2."], "“One place is 10 times. 100 times is 2 places.”", [PV(3000), PV(300)]),
+    ],
+    "youdo": [
+        S(["Build 80: 8 ten counters.", "10 groups of 8 tens: 80 tens. Exchange 10 tens for 1 hundred: 8 hundreds."], ["Chart: 80, arrow 1 place left: 800."],
+          "“10 times: one place left.”", [PV(80), PV(800)]),
+        S(["Build 900: 9 hundred counters.", "Exchange each for 10 tens: 90 tens.", "Share into 10 groups: 9 tens each, 90."], ["Chart: 900, arrow 1 place right: 90."],
+          "“One tenth: one place right.”", [PV(900), PV(90)]),
+        S(["Build 6,600: 6 thousand counters, 6 hundred counters.", "Count each column's value: 6,000 and 600."], ["Chart: circle each 6. Write its value under it."],
+          "“Same digit, different place, different value.”", [PV(6600)]),
+        S(["Build 8,240. The 4 tens are worth 40.", "10 times 40 is 400: 4 hundreds.", "Build each choice. Which has 4 hundreds? 6,412."],
+          ["Write the numbers in a chart, one under another.", "Arrow from the 4 in 8,240, 1 place left: the hundreds."], "“10 times: the 4 must be one place to the left.”",
+          [PV(8240), PV(6412)]),
+        S(["Count out groups of 400 (4 hundred counters) until you reach 4,000.", "Count the groups: 10."], ["Number line 0 to 4,000 in jumps of 400: 10 jumps."],
+          "“4,000 is 10 times 400.”", [NLS(4000, 400), PV(4000)]),
+        S(["Build 30 with 3 ten counters.", "× 10: swap for 3 hundred counters: 300.", "× 10 again: 3 thousand counters: 3,000."],
+          ["Chart: 30, 300, 3,000 in 3 rows. The 3 moves 1 place each time."], "“Each × 10 moves the digit one place left.”", [PV(30), PV(3000)]),
+        S(["Build 7,000 and 700 with counters.", "7,000 is 70 hundreds: 10 groups of 7 hundreds."], ["Chart: circle the 2 red 7s. Arrow 1 place left from H to Th."],
+          "“One place left: 10 times.”", [PV(77777, C5)]),
+        S(["Count out groups of 80 (8 ten counters) until you reach 800.", "Count the groups: 10, not 8."], ["Number line 0 to 800 in jumps of 80: 10 jumps."],
+          "“Look at the values, not the digits.”", [NLS(800, 80)]),
+    ],
+    "exit": [
+        S(["Build 5,280. The 5 thousands are worth 5,000.", "One tenth of 5,000 is 500: 5 hundreds.", "Build each choice. Which has 5 hundreds? 3,507."],
+          ["Write the numbers in a chart.", "Arrow from the 5 in 5,280, 1 place right: the hundreds."], "“One tenth: the 5 must be one place to the right.”", [PV(5280), PV(3507)]),
+        S(["Build 20: 2 ten counters.", "Make 10 groups of them: 20 tens. Exchange for 2 hundreds: 200."], ["Chart: 20 under 200. Arrow 1 place left."],
+          "“The 2 moved one place left: 10 times.”", [PV(200), PV(20)]),
+    ],
+}
+for _sec, _l in SUP.items():
+    for _d, _s in zip(NOTES[_sec], _l): _d["support"] = _s
+finish(L, NOTES)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 7 × 9.", steps=["Find column 7 on the chart.", "Go down to row 9.", "Write 63."],
+        point="7 × 9 is 7 groups of 9. 7 tens are 70; take away 7: 63.", ell="Frame: “7 times 9 is 63.”",
+        tier2="Use 7 × 10 = 70, then take away 7.", watch="Writing 56 or 72. Response: “Count 7 groups of 9.”",
+        tools=[{"k": "multchart", "col": 7, "hit": [9, 7]}, {"k": "array", "rows": 7, "cols": 9, "showTotal": True}],
+        support=S(["Make 7 rows of 10 counters: 70.", "Take 1 counter off each row: 70 − 7 = 63."], ["Draw a 7 by 9 array. Split it after 5 rows: 45 + 18."],
+                  "“7 nines is 7 tens take away 7.”", [{"k": "array", "rows": 7, "cols": 9, "split": 5, "showTotal": True}])),
+    _gd(intro="In this box we round 46,382 to the nearest 1,000.", steps=["Find the thousands before and after: 46,000 and 47,000.", "The middle is 46,500. 46,382 is below it.", "Write 46,000."],
+        point="46,382 is between 46,000 and 47,000. It is closer to 46,000, so it rounds down.", ell="Frame: “46,382 is closer to 46,000.”",
+        tier2="Look at the hundreds digit: 3. Less than 5: round down.", watch="Writing 47,000 or 46,400. Response: “Nearest 1,000: which thousand is closer?”",
+        tools=[{"k": "numberline", "from": 46000, "to": 47000, "step": 100, "labels": "ends", "marks": [46382, 46500]}],
+        support=S(["Build 46,382 with counters.", "Look at the hundreds: 3 hundreds. Less than 5 hundreds, so closer to 46,000."],
+                  ["Number line 46,000 to 47,000. Mark the middle, 46,500.", "Mark 46,382: it is on the 46,000 side."], "“Closer to 46,000.”",
+                  [{"k": "numberline", "from": 46000, "to": 47000, "step": 100, "labels": "ends", "marks": [46382, 46500]}, PV(46382, C5)])),
+    _gd(intro="In this box we add 456 + 378.", steps=["Ones: 6 + 8 = 14. Exchange 10 ones for 1 ten.", "Tens: 5 + 7 + 1 = 13. Exchange 10 tens for 1 hundred.", "Hundreds: 4 + 3 + 1 = 8. Write 834."],
+        point="When a place has 10 or more, we exchange 10 of them for 1 in the next place.", ell="Frame: “456 + 378 = 834.”",
+        tier2="Build both numbers with base 10 and exchange.", watch="Writing 7,214 (no exchange). Response: “Only one digit in each place.”",
+        tools=[{"k": "column", "op": "+", "a": 456, "b": 378}],
+        support=S(["Build 456 and 378 with base 10.", "Put the ones together: 14. Exchange 10 ones for 1 ten.", "Put the tens together: 13. Exchange 10 tens for 1 hundred. Count: 834."],
+                  ["Column method: line up ones under ones.", "Write the exchanged 1s small under the line."], "“10 in a place: exchange for 1 in the next place.”",
+                  [{"k": "column", "op": "+", "a": 456, "b": 378}, PV(456, ("H", "T", "O"))])),
+    _gd(intro="In this box we find the perimeter of a rectangle 9 cm by 4 cm.", steps=["Write the 4 sides: 9, 4, 9, 4.", "Add: 9 + 4 + 9 + 4 = 26.", "Write 26 cm."],
+        point="Perimeter is the distance all the way around. Opposite sides of a rectangle are equal.", ell="Frame: “The perimeter is 26 cm.”",
+        tier2="Trace the sides with a finger and say each length.", watch="Writing 13 (2 sides) or 36 (area). Response: “Go all the way around.”",
+        tools=[{"k": "grid", "cols": 10, "rows": 5}],
+        support=S(["Draw a 9 by 4 rectangle on cm grid paper.", "Count the cm along each side as you go round: 26."], ["Sketch the rectangle. Label every side: 9, 4, 9, 4."],
+                  "“Perimeter: all the way around.”", [{"k": "grid", "cols": 10, "rows": 5}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 
 # ---------- CCSS test gap (G4 NBT test Q2): choose WHICH number has a digit worth 10 times / 1/10 of a digit (branch tgaps) ----------
 from defs._tgaps import exit_swap
@@ -239,7 +335,11 @@ L["youdo"].insert(3, dict(stars=2, prompt="Which number has a 6 worth 10 times t
         tell="“Find the place first. 10 times moves one place to the left.”",
         ell="Frame: “The 6 in 4,365 is worth ___. The 6 in ___ is worth ___.”",
         tier2="Write each choice in a place value chart. Color the 6. Compare the columns.",
-        watch="Circling b) 6,203 (the biggest number). Response: “We compare the 6s, not the numbers. What is the 6 in 6,203 worth?”")))
+        watch="Circling b) 6,203 (the biggest number). Response: “We compare the 6s, not the numbers. What is the 6 in 6,203 worth?”",
+        support=S(["Build 4,365 with place value counters. The 6 tens are worth 60.", "Make 10 groups of 6 tens: 60 tens. Exchange for 6 hundreds.",
+                   "Build each choice. Which has 6 counters in the hundreds? 2,618."],
+                  ["Write all 5 numbers in a Th H T O chart, one under another.", "Color each 6. Draw an arrow 1 place left from the 6 in 4,365.", "The arrow lands on the hundreds: 2,618."],
+                  "“10 times is one place to the left. Find the 6 in the hundreds.”", [PV(4365), PV(2618)]))))
 exit_swap(L, dict(wide=True, prompt="Which number has a 4 worth 1/10 of the 4 in 32,427? Circle it.",
     work=choices(["a) 43,803", "b) 19,542", "c) 24,170", "d) 51,409"]), a="b) 19,542 (40 is 1/10 of 400)",
     guide=_gd(intro="In this problem we find a 4 worth one tenth of the 4 in 32,427.",
@@ -248,6 +348,10 @@ exit_swap(L, dict(wide=True, prompt="Which number has a 4 worth 1/10 of the 4 in
         point="One tenth of a place is the place to its right.",
         reveals="b). Students who circle d) found the same place, not one tenth.",
         ell="Read “one tenth of” aloud.", tier2="Read aloud; give a place value chart.",
-        watch="Circling d) 51,409. Note it for tomorrow.")), steps=["Put 5,000 in the place value chart.", "One tenth: move each digit 1 place to the right.", "5 thousands becomes 5 hundreds: 500."])
+        watch="Circling d) 51,409. Note it for tomorrow.",
+        support=S(["Build 32,427 with counters. The 4 hundreds are worth 400.", "Exchange 1 hundred for 10 tens: 400 is 40 tens; one tenth is 4 tens: 40.",
+                   "Build each choice. Which has 4 counters in the tens? 19,542."],
+                  ["Write all 5 numbers in a TTh Th H T O chart.", "Color each 4. Draw an arrow 1 place right from the 4 in 32,427.", "The arrow lands on the tens: 19,542."],
+                  "“One tenth is one place to the right.”", [PV(32427, ("TTh", "Th", "H", "T", "O")), PV(19542, ("TTh", "Th", "H", "T", "O"))]))), steps=["Put 5,000 in the place value chart.", "One tenth: move each digit 1 place to the right.", "5 thousands becomes 5 hundreds: 500."])
 # This sheet's exit ticket holds 1 problem: the test-format problem goes first (the other exit problem prints on Extra Practice).
 L["exit"][0], L["exit"][1] = L["exit"][1], L["exit"][0]

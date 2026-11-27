@@ -261,10 +261,10 @@ L["warm4"] = [
     dict(q='<p class="big">47 + 38 = 50 + □</p>', a="35", slide="47 + 38 = 50 + ___", strand="Missing numbers", when="last week", calc=True),
     dict(q=f'Round 3,482 to the nearest 100.<p class="frame">{BOX}</p>', a="3,500", slide="Round 3,482 to the nearest 100.",
          strand="Rounding", when="last term", calc=False),
-    dict(q='<p class="big">23 × 14 =</p>', a="322", slide="23 × 14 = ___", strand="Multiply", when="last month", calc=True),
+    dict(q='<p class="big">46 × 3 =</p>', a="138", slide="46 × 3 = ___", strand="Multiply", when="last month", calc=True),
 ]
 L["student_intro"] = "In this lesson we will solve word problems. We will choose × or ÷ and answer in a sentence."
-warm_guide(L, ["multiply", "missing numbers", "rounding", "2-digit by 2-digit multiplication"])
+warm_guide(L, ["multiply", "missing numbers", "rounding", "2-digit by 1-digit multiplication"])
 intros(L,
     learn="In this part we learn 3 words: operation, remainder and altogether.",
     prereq=["In this problem we choose × or ÷.", "In this problem we divide 84 by 4.", "In this problem we divide with a remainder."],
@@ -278,3 +278,146 @@ intros(L,
            "In this problem we find how much Sara pays."],
     exit=["In this problem we find tables and empty seats.", "In this problem we share stickers in 2 steps."])
 fit_boxes(L)
+
+
+# ---- 27 Nov (QA qw7): tools pre-loaded on every problem, Visual / concrete support card, warm-up wording and tools
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+COLT = lambda op, a, b: {"k": "column", "op": op, "a": a, "b": b}
+EQ = lambda g, e, r=0, item=None: dict({"k": "equalgroups", "groups": g, "each": e, "total": g * e + r}, **({"remainder": r} if r else {}), **({"item": item} if item else {}))
+BAR_EQ = lambda g, e, unit: {"k": "barmodel", "mode": "equal", "groups": g, "each": e, "total": "?", "unit": unit, "answer": g * e}
+BAR_GR = lambda t, e, unit, ans: {"k": "barmodel", "mode": "group", "total": t, "each": e, "groups": "?", "unit": unit, "answer": ans}
+BAR_SH = lambda t, g, unit, ans: {"k": "barmodel", "mode": "share", "total": t, "groups": g, "each": "?", "unit": unit, "answer": ans}
+BAR_PW = lambda w, parts, unit, ans: {"k": "barmodel", "mode": "partwhole", "whole": w, "parts": parts, "unit": unit, "answer": ans}
+MCH = lambda c, r=None: dict({"k": "multchart", "col": c}, **({"hit": [r, c]} if r else {}))
+
+
+def _add(L, sec, items):
+    assert len(items) == len(L[sec]), (sec, len(items), len(L[sec]))
+    for p, (tools, sup) in zip(L[sec], items):
+        p["guide"] = _gd(tools=tools) + p.get("guide", "") + _gd(support=sup)
+
+
+_add(L, "prereq", [
+    ([BAR_EQ(4, 6, "sweets"), EQ(4, 6, item="sweets")],
+     _sup(["Put 6 counters in each of 4 cups.", "Count them all: 6, 12, 18, 24.", "We found a total: that is ×."],
+          ["Draw 4 bags with 6 dots in each.", "Draw a bar of 4 equal parts of 6 and a ? for the total."],
+          "“Equal groups and we find the total, so we multiply.”", [EQ(4, 6, item="sweets")])),
+    ([COLT("÷", 84, 4), {"k": "pvchart", "cols": ["T", "O"], "digits": 84}],
+     _sup(["Build 84 with 8 tens and 4 ones.", "Share the tens into 4 rows: 2 each.", "Share the ones: 1 each. Each row is 21."],
+          ["Draw 4 circles. Share 8 tens, then 4 ones.", "Each circle has 2 tens and 1 one: 21."],
+          "“Share the tens first, then the ones.”", [{"k": "pvchart", "cols": ["T", "O"], "digits": 84}, BAR_SH(84, 4, "", 21)])),
+    ([COLT("÷", 26, 4), EQ(6, 4, 2)],
+     _sup(["Take 26 counters.", "Make groups of 4: 6 groups.", "2 counters are left: the remainder."],
+          ["Draw 26 dots. Ring groups of 4.", "Count the rings: 6. Count the dots left: 2."],
+          "“6 groups of 4 is 24. 2 are left over.”", [EQ(6, 4, 2), MCH(4, 6)])),
+])
+_add(L, "ido", [
+    ([BAR_EQ(32, 15, "players"), COLT("x", 15, 32)],
+     _sup(["Show 1 team as 1 ten rod and 5 cubes: 15.", "32 teams is too many to build. Build 3 teams, then think of 30 and 2.", "30 teams: 450. 2 teams: 30. Total 480."],
+          ["Draw an area model: 15 by 30 and 15 by 2.", "450 + 30 = 480."],
+          "“32 equal teams of 15. Equal groups, find the total: multiply.”", [{"k": "array", "rows": 15, "cols": 32, "split": 30, "showTotal": True}])),
+    ([BAR_PW(480, [378, "?"], "players", 102), COLT("-", 480, 378)],
+     _sup(["Build 480 with base 10.", "Take away 378: exchange 1 hundred for 10 tens, then 1 ten for 10 ones.", "102 are left."],
+          ["Draw a bar of 480 with 2 parts: 378 and ?.", "Count up on a number line: 378 to 380 to 480. 2 + 100 = 102."],
+          "“The ? is a part. Part unknown: subtract.”", [BAR_PW(480, [378, "?"], "players", 102), {"k": "numberline", "from": 370, "to": 490, "step": 10, "open": True, "jumps": [[378, 380, "+2"], [380, 480, "+100"]]}])),
+    ([BAR_GR(615, 4, "sweets", "153 r 3"), COLT("÷", 615, 4)],
+     _sup(["Build 615 with place value counters: 6 hundreds, 1 ten, 5 ones.", "Share into 4 rows; exchange what is left.", "Each row has 153. 3 ones are left."],
+          ["Short division on grid paper: 615 ÷ 4.", "Draw the last bag with 3 sweets: it is not full."],
+          "“3 sweets cannot fill a bag of 4. So 153 bags.”", [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 615}, COLT("÷", 615, 4)])),
+])
+_add(L, "wedo", [
+    ([BAR_GR(735, 6, "pencils", "122 r 3"), COLT("÷", 735, 6)],
+     _sup(["Build 735 with place value counters.", "Share into 6 rows, exchanging when you cannot share.", "122 in each row. 3 left over."],
+          ["Short division on grid paper: 735 ÷ 6.", "Draw the last box with 3 pencils: not full."],
+          "“122 is the full boxes. The 3 is left over.”", [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 735}, COLT("÷", 735, 6)])),
+    ([BAR_GR(150, 8, "people", 19), COLT("÷", 150, 8)],
+     _sup(["Count out 150 in 8s on the multiplication chart: 18 groups is 144.", "6 people are left. Give them one more table."],
+          ["Draw 18 tables of 8 as a bar. Draw the last table with 6 people and 2 empty seats."],
+          "“Everyone needs a seat, so we need 19 tables.”", [MCH(8, 18), COLT("÷", 150, 8)])),
+    ([{"k": "barmodel", "mode": "equal", "groups": 3, "each": 6, "total": "?", "unit": "bottles", "answer": 18}, COLT("x", 18, 24)],
+     _sup(["Make 1 box: 3 cups of 6 counters: 18.", "Now think: 24 boxes of 18.", "18 × 20 = 360, 18 × 4 = 72: 432."],
+          ["Draw 1 box as a bar of 3 parts of 6.", "Area model: 18 by 20 and 18 by 4."],
+          "“First find 1 box. Then 24 boxes.”", [EQ(3, 6, item="bottles"), {"k": "array", "rows": 18, "cols": 24, "split": 20, "showTotal": True}])),
+    ([BAR_EQ(13, 5, "crayons"), COLT("÷", 65, 8)],
+     _sup(["Make 13 packs of 5 counters: 65.", "Put them into pots of 8: 8 pots.", "1 crayon is left: it needs a pot too."],
+          ["Draw 13 × 5 = 65 as a bar.", "Draw 8 pots of 8 and 1 more pot with 1 crayon."],
+          "“First the total, then the pots. The last crayon needs a pot.”", [EQ(13, 5, item="crayons"), EQ(8, 8, 1, item="crayons")])),
+])
+_add(L, "youdo", [
+    ([BAR_EQ(7, 24, "eggs"), COLT("x", 24, 7)],
+     _sup(["Build 24 with 2 ten rods and 4 cubes. Make 7 of them.", "Count the tens: 14 tens = 140. The ones: 28. Total 168."],
+          ["Area model: 7 by 20 and 7 by 4.", "140 + 28 = 168."],
+          "“7 equal boxes. Find the total: multiply.”", [{"k": "array", "rows": 7, "cols": 24, "split": 20, "showTotal": True}])),
+    ([BAR_SH(96, 4, "stickers", 24), COLT("÷", 96, 4)],
+     _sup(["Build 96: 9 tens, 6 ones.", "Share the tens into 4 rows: 2 each, 1 ten left. Exchange it for 10 ones.", "Share 16 ones: 4 each. Each row: 24."],
+          ["Draw a bar of 96 split into 4 equal parts.", "Write 24 in each part."],
+          "“Share means give the same to each.”", [{"k": "pvchart", "cols": ["T", "O"], "digits": 96}, BAR_SH(96, 4, "stickers", 24)])),
+    ([BAR_GR(47, 5, "apples", "9 r 2"), EQ(9, 5, 2, item="apples")],
+     _sup(["Take 47 counters. Make bags of 5.", "Count the full bags: 9. 2 apples are left."],
+          ["Draw 47 dots in rows of 5.", "Ring the full rows: 9."],
+          "“Full bags only. The 2 do not fill a bag.”", [EQ(9, 5, 2, item="apples")])),
+    ([BAR_GR(30, 4, "children", 8), EQ(7, 4, 2, item="children")],
+     _sup(["Take 30 counters. Make cars of 4.", "7 cars are full. 2 children are left: they need 1 more car."],
+          ["Draw 8 cars. Put 4 dots in 7 cars and 2 dots in the last car."],
+          "“Needed: every child must go. So 8 cars.”", [EQ(7, 4, 2, item="children")])),
+    ([BAR_EQ(8, 25, "pens"), COLT("-", 200, 64)],
+     _sup(["Make 8 groups of 25 with base 10 (2 rods, 5 cubes). 4 groups make 100.", "8 boxes: 200. Take away 64 with base 10: 136."],
+          ["Bar of 8 parts of 25: 200.", "Bar of 200 with parts 64 and ?."],
+          "“Find all the pens first. Then take away the sold ones.”", [BAR_EQ(8, 25, "pens"), BAR_PW(200, [64, "?"], "pens", 136)])),
+    ([BAR_GR(243, 5, "notebooks", 49), COLT("÷", 243, 5)],
+     _sup(["Build 243 with place value counters.", "Share into groups of 5 using exchange: 48 groups, 3 left.", "3 notebooks still need a pack: 49."],
+          ["Short division on grid paper: 243 ÷ 5 = 48 r 3.", "Draw the last pack with 3 notebooks."],
+          "“Every notebook needs a pack. So 49 packs.”", [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 243}, COLT("÷", 243, 5)])),
+    ([BAR_SH(60, 4, "cards", 15), COLT("÷", 60, 4)],
+     _sup(["Act it out: Amir and 3 friends stand up. Count: 4 people.", "Share 6 ten rods: exchange to share fairly. Each gets 15."],
+          ["Draw 4 stick people.", "Bar of 60 in 4 equal parts: 15 each."],
+          "“Count the people. Amir is one of them.”", [BAR_SH(60, 4, "cards", 15)])),
+    ([BAR_GR(40, 6, "cakes", 7), {"k": "coins", "bills": [1, 1, 1, 1], "price": "QR 4"}],
+     _sup(["Make boxes of 6 counters until you have 40: 6 boxes give 36, 7 boxes give 42.", "Pay QR 4 for each of the 7 boxes with play notes: QR 28."],
+          ["Draw 7 boxes of 6 cakes.", "Write QR 4 under each box. Count in 4s: 28."],
+          "“Find the boxes first. Then find the cost.”", [EQ(6, 6, 4, item="cakes"), {"k": "coins", "bills": [5, 5, 5, 5, 5, 1, 1, 1], "price": "QR 28"}])),
+])
+_add(L, "exit", [
+    ([BAR_GR(259, 8, "people", 33), COLT("÷", 259, 8)],
+     _sup(["Count in 8s on the multiplication chart: 32 tables seat 256.", "3 people are left: 1 more table. 8 − 3 = 5 seats are empty."],
+          ["Short division: 259 ÷ 8 = 32 r 3.", "Draw the last table: 3 people, 5 empty seats."],
+          "“Everyone needs a seat. The last table has 3 people.”", [MCH(8), COLT("÷", 259, 8)])),
+    ([BAR_EQ(6, 24, "stickers"), COLT("÷", 144, 3)],
+     _sup(["Make 6 packs of 24 with rods and cubes: 144.", "Share 144 into 3 rows: 48 each."],
+          ["Bar of 6 parts of 24: 144.", "Bar of 144 in 3 equal parts: 48."],
+          "“First the total, then share it.”", [BAR_EQ(6, 24, "stickers"), BAR_SH(144, 3, "stickers", 48)])),
+])
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 6 × 9.", steps=["Think 6 groups of 9.", "5 nines are 45.", "1 more nine: 54."],
+        point="6 × 9 is 6 groups of 9. 5 groups are 45, and 1 more group of 9 makes 54.", ell="Frame: “6 groups of 9 is 54.”",
+        tier2="Use 6 × 10 = 60, then take away 6.", watch="Writing 56 or 45. Response: “Count 6 groups of 9.”",
+        tools=[MCH(9, 6), {"k": "array", "rows": 6, "cols": 9, "showTotal": True}],
+        support=_sup(["Make 6 rows of 9 counters.", "Count 5 rows: 45. Add the last row: 54."], ["Draw a 6 by 9 array. Split it after 5 rows: 45 + 9."],
+                     "“6 nines. 5 nines and 1 more nine.”", [{"k": "array", "rows": 6, "cols": 9, "split": 5, "showTotal": True}])),
+    _gd(intro="In this box we find the missing number.", steps=["Work out 47 + 38 = 85.", "50 + ? = 85.", "Write 35."],
+        point="The equals sign means both sides are the same amount. 47 + 38 = 85, so 50 + 35 = 85.", ell="Frame: “Both sides make 85.”",
+        tier2="Move 3 from 38 to 47: 50 + 35.", watch="Writing 85. Response: “50 + 85 is not 85. Both sides must match.”",
+        tools=[{"k": "barmodel", "mode": "partwhole", "whole": 85, "parts": [50, "?"], "answer": 35}],
+        support=_sup(["Build 47 and 38 with base 10.", "Move 3 ones from 38 to 47: 50 and 35.", "The total did not change."],
+                     ["Draw 2 bars of 85: one with 47 and 38, one with 50 and ?."],
+                     "“Both sides are the same amount.”", [{"k": "numberline", "from": 0, "to": 90, "step": 10, "open": True, "jumps": [[0, 47, "47"], [47, 85, "38"]]}])),
+    _gd(intro="In this box we round 3,482 to the nearest 100.", steps=["Name the hundreds: 3,400 and 3,500.", "Halfway: 3,450.", "3,482 is after halfway: 3,500."],
+        point="3,482 is between 3,400 and 3,500. It is past halfway, so it is closer to 3,500.", ell="Frame: “3,482 is closer to 3,500.”",
+        tier2="Look at the tens digit: 8, 5 or more.", watch="Writing 3,400 or 3,480. Response: “Which hundred is closer?”",
+        tools=[{"k": "numberline", "from": 3400, "to": 3500, "step": 10, "marks": [3450, 3482]}],
+        support=_sup(["Tape floor line 3,400 to 3,500. Stand on 3,482.", "Step to the closer end: 3,500."], ["Number line 3,400 to 3,500. Mark halfway, 3,450."],
+                     "“After halfway, it rounds to the next hundred.”", [{"k": "numberline", "from": 3400, "to": 3500, "step": 10, "marks": [3450, 3482]}])),
+    _gd(intro="In this box we multiply 46 × 3.", steps=["Tens: 40 × 3 = 120.", "Ones: 6 × 3 = 18.", "120 + 18 = 138."],
+        point="46 is 4 tens and 6 ones. 3 groups of 4 tens is 12 tens, and 3 groups of 6 ones is 18 ones: 138.", ell="Frame: “3 groups of 46 is 138.”",
+        tier2="Base 10: make 46 three times.", watch="Writing 128 (no regrouping). Response: “18 ones: regroup 10 ones as 1 ten.”",
+        tools=[COLT("x", 46, 3), {"k": "array", "rows": 3, "cols": 46, "split": 40, "showTotal": True}],
+        support=_sup(["Build 46 three times with base 10.", "Count the tens: 12 tens = 120. The ones: 18.", "120 + 18 = 138."],
+                     ["Area model: 3 by 40 and 3 by 6.", "120 + 18 = 138."],
+                     "“Multiply the tens, then the ones, then add.”", [{"k": "array", "rows": 3, "cols": 46, "split": 40, "showTotal": True}])),
+]

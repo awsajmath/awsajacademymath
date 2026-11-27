@@ -20,10 +20,10 @@ L = dict(
     wrm="WRM Year 5 · Autumn Block 2 · Step 5",
     student_intro="In this lesson we will use the inverse. Subtraction undoes addition, and addition undoes subtraction.",
     warm4=[
-        dict(q='<p class="big">12 × 6 =</p>', a="72", slide="12 × 6 = ___", strand="Multiply", when="fluency", calc=True),
-        dict(q=f'Complete the equivalent fraction.<p class="frame">1/3 = {BOX}/12</p>', a="4", slide="1/3 = ___/12", strand="Fractions", when="last week"),
-        dict(q=f'Round 58,617 to the nearest 1,000.<p class="frame">{BOX}</p>', a="59,000", slide="Round 58,617 to the nearest 1,000.",
-             strand="Place value", when="last term"),
+        dict(q='<p class="big">7 × 6 =</p>', a="42", slide="7 × 6 = ___", strand="Multiply", when="fluency", calc=True),
+        dict(q=f'A rectangle is 6 cm long and 4 cm wide. Find the perimeter.<p class="frame">{BOX} cm</p>', a="20 cm", slide="A rectangle is 6 cm by 4 cm. Perimeter = ___ cm", strand="Measurement", when="last term"),
+        dict(q=f'What time is 25 minutes after 2:40?<p class="frame">{BOX}</p>', a="3:05", slide="What time is 25 minutes after 2:40?",
+             strand="Time", when="last month"),
         dict(q=f'Circle the factors of 18.{choices(["4", "6", "9", "5"])}', a="6 and 9",
              slide="Circle the factors of 18: 4, 6, 9, 5.", strand="Factors and multiples", when="last month"),
     ],
@@ -91,7 +91,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> find the whole first. A subtraction check starts with the whole. Whole − part = the other part.</div>
 <h4>Key model</h4><p>The bar model (whole on top, parts below) and the part-whole model, beside the 4 facts of the fact family.</p>
 <h4>Avoid</h4><p>“Opposite” for inverse. Adding the whole and a part to “check”.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply, fractions, place value, factors.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply, perimeter, time, factors.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Round 6,212 to the nearest 100: 6,200.</li><li>Estimate 5,993 + 4,011: about 10,000.</li><li>800 = 500 + 300.</li></ul>
 <div class="dnm"><b>Gate:</b> if column addition with exchange is not secure, a check will not catch errors. Run the TA pre-teach: part-whole facts with 3-digit numbers.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>inverse</b> = the operation that undoes it</li><li><b>fact family</b> = 3 numbers, 2 add facts, 2 subtract facts</li><li><b>check</b> = use the inverse to see if an answer is right</li></ul>
@@ -112,7 +112,7 @@ L["guide"] = {
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
-    tier2="Read the boxes aloud. Have a multiplication chart, fraction strips and a number line.")
+    tier2="Read the boxes aloud. Have a multiplication chart, grid paper and a clock.")
 L["learn_guide"] = _gd(intro="In this lesson we will use the inverse. Subtraction undoes addition, and addition undoes subtraction.",
     point="One bar shows 4 facts: the parts add to the whole, and the whole minus a part leaves the other part. That is why the inverse can check an answer.",
     ell="Pre-teach 3 words: inverse, fact family, check. Gesture: step forward (add), step back (subtract) to show undo.",
@@ -243,3 +243,113 @@ for p, gg in zip(L["exit"], [
         tier2="Grid paper allowed; no adult prompting.", watch="Writing 19,265 (adding). Note who.",
         reveals="Finds a missing part using subtraction."),
 ]): p["guide"] = gg
+
+
+# ---- 27 Nov (QA qw7): Visual / concrete support card on every problem, warm-up wording and tools (pre-loaded)
+from lessons import _gd as _gd0
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    """append the support card to each problem's note; a note with no Tools row gets the card's tools as its Tools row."""
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = str(p.get("guide") or "")
+            if 'class="gtools"' not in g.split("<details")[0]: g = _gd0(tools=s["tools"]) + g
+            p["guide"] = g + _gd0(support=s)
+
+
+f_ = lambda n: f"{n:,}"
+PVC = lambda n: {"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"] if n >= 10000 else ["Th", "H", "T", "O"], "digits": f_(n)}
+
+
+def _inv(whole, parts, say, find=None):
+    """support card for a bar with this whole and parts (find: the value we work out)."""
+    ps = " and ".join(f_(p) for p in parts)
+    c = [f"Cut a paper strip for the whole: {f_(whole)}. Cut it into the parts: {ps}.",
+         "Put the parts back together: they make the whole again.",
+         "Take one part away: the other part is left."]
+    if find is not None: c.append(f"Build {f_(whole)} with place value counters and take the known part away: {f_(find)}.")
+    v = [f"Draw a bar. Write {f_(whole)} on top and {ps} below.", "Parts + parts = whole. Whole − part = the other part."]
+    return _sup(c, v, say, [BM(whole, list(parts)), PVC(whole)])
+
+
+_add_support(L, {
+    "prereq": [
+        _sup(["Build 6,212 with place value counters.", "Is it nearer 62 hundreds or 63 hundreds? Only 12 past 6,200."],
+             ["Number line 6,200 to 6,300. Mark 6,212 and the middle, 6,250.", "6,212 is before the middle: 6,200."],
+             "“Which hundred is closer?”", [{"k": "numberline", "from": 6200, "to": 6300, "step": 10, "marks": [6212, 6250]}]),
+        _sup(["Mark 5,993 and 4,011 on a line in 1,000s.", "5,993 is next to 6,000. 4,011 is next to 4,000.", "Add the round numbers: 10,000."],
+             ["Two number lines: 5,000 to 7,000 and 3,000 to 5,000. Mark each number."], "“An estimate is a close, easy number.”",
+             [{"k": "numberline", "from": 5000, "to": 7000, "step": 1000, "marks": [5993]}, {"k": "numberline", "from": 3000, "to": 5000, "step": 1000, "marks": [4011]}]),
+        _sup(["Take 8 hundred flats: 800.", "Move 5 flats away: 500.", "3 flats are left: 300."], ["Draw a bar of 800. Mark 500. The rest is 300."],
+             "“Whole − part = the other part.”", [FF(800, [500, "?"]), BM(800, [500, "?"])]),
+    ],
+    "ido": [
+        _inv(9251, (2417, 6834), "“One bar, 4 facts. The whole is 9,251.”"),
+        _inv(7125, (1641, 5484), "“Add the 2 parts to get back the whole.”"),
+        _sup(["Cut a strip for 8,050. Mark 2,777 and 3,188 on it.", "Take away 2,777: 5,273 is left.", "Take away 3,188: 2,085 is left."],
+             ["Draw the bar with 3 parts. Write 8,050 on top.", "8,050 − 2,777 = 5,273. 5,273 − 3,188 = 2,085."],
+             "“Take each part we know from the whole.”", [BM(8050, [2777, 3188, "?"]), COL("-", "8,050", "2,777")]),
+    ],
+    "wedo": [
+        _inv(9895, (5485, 4410), "“If the check gives back 5,485, the addition is right.”", 5485),
+        _inv(1039, (320, 719), "“A subtraction check starts with the whole: 1,039.”"),
+        _sup(["Build 2,350 and 1,903 with place value counters.", "Put them together. Exchange 10 hundreds for 1 thousand: 4,253.", "Take 1,903 from 3,253: 1,350, not 2,350."],
+             ["Draw the bar: 2,350 and 1,903 below.", "Estimate: 2,000 + 2,000 = 4,000. 3,253 is too small."],
+             "“The check does not give back 2,350, so the total is wrong.”", [BM(4253, [2350, 1903]), COL("+", "2,350", "1,903")]),
+        _inv(2420, (1210, 1210), "“Dora's number is the whole. To undo subtract, add.”", 2420),
+    ],
+    "youdo": [
+        _inv(4096, (2356, 1740), "“The check adds the 2 parts.”"),
+        _inv(3000, (1200, 1800), "“Same 3 numbers, 4 facts.”"),
+        _sup(["Take 6 thousands counters: 6,000.", "Take away 2,500: exchange 1 thousand for 10 hundreds.", "3,500 is left."],
+             ["Number line from 2,500 to 6,000: jump 500 to 3,000, then 3,000 to 6,000. 3,500."], "“Whole − part = the other part.”",
+             [BM(6000, [2500, "?"]), {"k": "numberline", "from": 2500, "to": 6000, "step": 500, "jumps": [[2500, 3000, "500"], [3000, 6000, "3,000"]]}]),
+        _sup(["Build 4,072 and 763 with place value counters.", "Put the ones together, then tens, hundreds, thousands. Exchange 10 tens.", "Read 4,835. Take 763 away: 4,072 is back."],
+             ["Draw a bar: 4,072 and 763 below, the whole is ?."], "“Ones under ones. Then check with the inverse.”",
+             [COL("+", "763", "4,072"), BM("?", [4072, 763])]),
+        _inv(8711, (7658, 1053), "“The answer plus the part gives the whole.”"),
+        _inv(6050, (2450, 3600), "“The first number in a subtraction is the whole.”", 6050),
+        _inv(7460, (2910, 4550), "“Alex added 4,550. To undo it, subtract 4,550.”", 2910),
+        _sup(["Cut a strip for 9,000. Mark 1,250 and 4,600.", "Add the parts we know: 5,850.", "9,000 − 5,850 = 3,150."],
+             ["Draw the bar with 3 parts. Write 9,000 on top.", "Join the 2 known parts. The gap is 3,150."], "“The parts make the whole.”",
+             [BM(9000, [1250, "?", 4600]), COL("-", "9,000", "5,850")]),
+    ],
+    "exit": [_inv(3864, (1346, 2518), "“Start with the whole: 3,864.”"),
+             _inv(15000, (4265, 10735), "“Whole − part = the other part.”", 10735)],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 7 × 6.", steps=["Think 5 × 6 = 30.", "Add 2 × 6 = 12.", "Write 42."],
+        point="7 × 6 is 7 groups of 6: 5 sixes and 2 more sixes.", ell="Frame: “7 × 6 = 42.”", tier2="Count in 6s on a multiplication chart.",
+        watch="Writing 36 or 48. Response: “Count 7 groups of 6.”", tools=[{"k": "multchart", "hit": [7, 6]}, {"k": "array", "rows": 7, "cols": 6, "showTotal": True}],
+        support=_sup(["Make 7 rows of 6 counters.", "5 rows: 30. 2 more rows: 12. 42."], ["Draw a 7 by 6 array split after 5 rows."],
+                     "“5 sixes and 2 sixes make 7 sixes.”", [{"k": "array", "rows": 7, "cols": 6, "split": 5, "showTotal": True}])),
+    _gd(intro="In this box we find the perimeter of a rectangle.", steps=["Sides: 6, 4, 6, 4.", "6 + 4 + 6 + 4 = 20.", "Write 20 cm."],
+        point="Perimeter is the distance all the way around: add all 4 sides.", ell="Frame: “The perimeter is 20 cm.”",
+        tier2="Draw it on grid paper and count round the edge.", watch="Writing 10 (2 sides) or 24 (area). Response: “Go all the way round.”",
+        tools=[{"k": "grid", "cols": 8, "rows": 6}],
+        support=_sup(["Make the rectangle with 2 straws of 6 cm and 2 of 4 cm.", "Lay the straws end to end. Measure: 20 cm."],
+                     ["Draw a 6 by 4 rectangle on grid paper. Count the edges round it."], "“Perimeter: all the way around.”",
+                     [{"k": "grid", "cols": 8, "rows": 6}, {"k": "ruler", "unit": "cm", "length": 20, "start": 0, "end": 20}])),
+    _gd(intro="In this box we find the time 25 minutes after 2:40.", steps=["2:40 + 20 minutes = 3:00.", "5 more minutes: 3:05.", "Write 3:05."],
+        point="Count on to the next hour first: 20 minutes to 3:00, then 5 more.", ell="Frame: “25 minutes after 2:40 is 3:05.”",
+        tier2="Move the minute hand on a clock in 5s.", watch="Writing 2:65. Response: “60 minutes make 1 hour.”",
+        tools=[{"k": "clock", "time": "2:40", "to": "3:05"}],
+        support=_sup(["Set a clock to 2:40.", "Move the minute hand 5 minutes at a time: 5 jumps.", "Read 3:05."],
+                     ["Time line: 2:40 to 3:00 is 20 minutes, 3:00 to 3:05 is 5 minutes."], "“Go to the next hour first.”",
+                     [{"k": "clock", "time": "2:40", "to": "3:05"}])),
+    _gd(intro="In this box we find the factors of 18.", steps=["Try each number: does it go into 18?", "6 × 3 = 18. 9 × 2 = 18.", "Circle 6 and 9."],
+        point="A factor divides 18 with nothing left over.", ell="Frame: “6 is a factor of 18 because 6 × 3 = 18.”",
+        tier2="Make arrays with 18 counters.", watch="Circling 4 or 5. Response: “Make equal rows. Is any left over?”",
+        tools=[{"k": "array", "rows": 3, "cols": 6, "showTotal": True}, {"k": "array", "rows": 2, "cols": 9, "showTotal": True}],
+        support=_sup(["Take 18 counters.", "Try rows of 4, 5, 6 and 9.", "Rows of 6 and of 9 come out equal."], ["Draw a 3 by 6 array and a 2 by 9 array."],
+                     "“A factor makes equal rows with none left.”", [{"k": "array", "rows": 3, "cols": 6, "showTotal": True}])),
+]

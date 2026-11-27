@@ -25,7 +25,7 @@ L = dict(
     warm4=[
         dict(q='<p class="big">8 × 12 =</p>', a="96", slide="8 × 12 = ___", strand="Multiply", when="fluency", calc=True),
         dict(q=f'<p class="big">3/4 of 20 = {BOX}</p>', a="15", slide="3/4 of 20 = ___", strand="Fractions", when="last month", calc=False),
-        dict(q='<p class="big">4.6 × 10 =</p>', a="46", slide="4.6 × 10 = ___", strand="Decimals", when="last term", calc=True),
+        dict(q='<p class="big">3,508 − 1,276 =</p>', a="2,232", slide="3,508 − 1,276 = ___", strand="Subtract", when="last term", calc=True),
         dict(q=f'Find the missing angle.<div class="vis">{svg.right_angle_split(60)}</div>{frame(f"60° + {BOX}° = 90°")}', a="30°",
              slide="60° + ___° = 90°", strand="Angles", when="last term", calc=False),
     ],
@@ -78,7 +78,7 @@ L["guide"] = guide(
     dnm="12 inches = 1 foot, 3 feet = 1 yard, 36 inches = 1 yard, 5,280 feet = 1 mile. Ask “Will the number get bigger or smaller?” before calculating.",
     model="A conversion table (feet and inches) and the yard bar: 1 yard over 3 feet, with 12 inch marks in each foot.",
     avoid="Multiplying both ways. Check: “More small units, fewer big units.”",
-    strands=["multiply facts", "fraction of an amount", "decimals", "angles"],
+    strands=["multiply facts", "fraction of an amount", "subtract", "angles"],
     checks=["1 foot = 12 inches.", "1 yard = 3 feet.", "4 × 12 = 48."],
     gate="if the unit facts are not known, give the fact card (12, 3, 36, 5,280) and practice with a real ruler and yardstick.",
     vocab=[("convert", "change to a different unit"), ("foot (feet)", "12 inches"), ("yard", "3 feet, or 36 inches")],
@@ -96,7 +96,7 @@ L["guide"] = guide(
     stems="“1 ___ = ___ ___. So ___ ___ = ___ ___.” “Feet are bigger, so I divide.”",
     support="A fact card (12 inches = 1 foot, 3 feet = 1 yard, 36 inches = 1 yard, 5,280 feet = 1 mile), a ruler and a yardstick.",
 )
-L["warm_guide"] = warm_guide(["multiply facts", "fraction of an amount", "decimals", "angles"], "Give a multiplication chart for box 1 and a place value chart for box 3.")
+L["warm_guide"] = warm_guide(["multiply facts", "fraction of an amount", "subtract", "angles"], "Give a multiplication chart for box 1 and place value counters for box 3.")
 L["learn_guide"] = learn_guide(
     intro="In this lesson we will convert lengths between customary units.",
     point="Big unit to small unit: multiply. Small unit to big unit: divide.",
@@ -186,3 +186,108 @@ L["youdo"].insert(6, dict(stars=3, multistep=True, prompt="Ali jumps 6 feet. Oma
         ell="Frame: “They jump ___ feet. ___ feet is ___ inches.”",
         tier2="Lay 11 foot rulers in a row. Count the inches in 12s.",
         watch="Writing 11 inches, or 6 × 5. Response: “What unit does the question ask for? Is it feet or inches?”")))
+
+
+# ---- 27 Nov (QA qw7) ----
+# The test-gap problem (You Do 7) repeats the old You Do "Ali jumps 6 feet. Omar jumps 5 feet ... in inches": the old one goes.
+assert "total length in inches" in L["youdo"][8]["prompt"]
+L["youdo"].pop(8)
+
+
+def _sup(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _big(n, big, small, f, total, tools):
+    """big unit to small unit: n groups of f."""
+    return _sup([f"Lay {n} {big} {'rulers' if big in ('feet', 'foot') else 'strips'} in a row.", f"Each {big[:-1] if big.endswith('s') else big} is {f} {small}: count in {f}s.", f"{n} × {f} = {total} {small}."],
+                [f"Bar model: {n} equal parts of {f} {small}.", f"Count on: {', '.join(str(f * i) for i in range(1, min(n, 4) + 1))}{' ...' if n > 4 else ''} {total}."],
+                f"“{big.capitalize()} are bigger, so there are more {small}: multiply.”", tools)
+
+
+def _small(total, small, big, f, n, tools):
+    """small unit to big unit: how many groups of f in total."""
+    return _sup([f"Make {total} {small} with cubes or marks on a strip.", f"Ring groups of {f} {small}: each group is 1 {big[:-1] if big.endswith('s') else big}.", f"Count the groups: {n}."],
+                [f"Number line 0 to {total}, jumps of {f}.", f"{n} jumps: {total} ÷ {f} = {n}."],
+                f"“{big.capitalize()} are bigger, so there are fewer of them: divide.”", tools)
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s_ in zip(L[sec], lst):
+            p["guide"] = p.get("guide", "") + _gd(support=s_)
+
+
+NLJ = lambda to, step: {"k": "numberline", "from": 0, "to": to, "step": step, "labels": "all"}
+_add_support(L, {
+    "prereq": [
+        _sup(["Hold a foot ruler.", "Count the inch marks: 12."], ["Draw a bar of 1 foot with 12 inch marks."], "“1 foot is 12 inches.”",
+             [{"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 12}]),
+        _sup(["Lay 3 foot rulers along a yardstick.", "They fit exactly: 3 feet."], ["Draw the yard bar: 3 feet."], "“1 yard is 3 feet.”", [CT("yd-ft", 1, 2)]),
+        _sup(["Make 4 groups of 12 cubes (1 ten and 2 ones each).", "4 tens = 40, 4 twos = 8: 48."], ["Area model: 4 by 10 and 4 by 2.", "40 + 8 = 48."],
+             "“4 twelves: 4 tens and 4 twos.”", [CV(4, 12, ""), MC(4)]),
+    ],
+    "ido": [
+        _big(3, "feet", "inches", 12, 36, [CV(3, 12, "inches"), CT("ft-in", 1, 2, 3)]),
+        _big(6, "yards", "feet", 3, 18, [CV(6, 3, "feet"), CT("yd-ft", 1, 2, 6)]),
+        _small(48, "inches", "feet", 12, 4, [GP(48, 12, "inches"), NLJ(48, 12)]),
+    ],
+    "wedo": [
+        _big(5, "feet", "inches", 12, 60, [CV(5, 12, "inches"), CT("ft-in", 1, 5)]),
+        _big(4, "yards", "feet", 3, 12, [CV(4, 3, "feet"), CT("yd-ft", 1, 4)]),
+        _sup(["Show 1 mile as a card “5,280 feet”.", "Take 2 cards: 5,280 + 5,280.", "5,000 + 5,000 = 10,000; 280 + 280 = 560: 10,560."], ["Bar model: 2 equal parts of 5,280 feet.", "Double 5,280."],
+             "“Miles are bigger, so there are more feet: multiply.”", [CV(2, 5280, "feet"), CT("mi-ft", 1, 2)]),
+        _small(9, "feet", "yards", 3, 3, [GP(9, 3, "feet"), CT("yd-ft", 1, 2, 3)]),
+    ],
+    "youdo": [
+        _big(2, "feet", "inches", 12, 24, [CV(2, 12, "inches"), CT("ft-in", 1, 2)]),
+        _big(3, "yards", "feet", 3, 9, [CV(3, 3, "feet"), CT("yd-ft", 1, 2, 3)]),
+        _big(3, "feet", "inches", 12, 36, [CV(3, 12, "inches"), CT("yd-in", 1)]),
+        _small(72, "inches", "feet", 12, 6, [GP(72, 12, "inches"), NLJ(72, 12)]),
+        _small(15, "feet", "yards", 3, 5, [GP(15, 3, "feet"), NLJ(15, 3)]),
+        _sup(["Lay 4 foot rulers in a row: 48 inches.", "Lay a 50-inch tape next to them: the tape is longer.", "4 feet < 50 inches."], ["Number line 0 to 50 in inches. Mark 48 and 50."],
+             "“Same unit first. Then compare.”", [CT("ft-in", 1, 4), {"k": "numberline", "from": 40, "to": 52, "step": 1, "labels": [40, 48, 50, 52], "marks": [48, 50]}]),
+        _sup(["Lay 6 foot rulers, then 5 more: 11 feet.", "Count the inches in 12s: 11 × 12 = 132."], ["Bar: 6 feet and 5 feet make 11 feet.", "Bar model: 11 equal parts of 12 inches: 120 + 12."],
+             "“Add the feet. Then change to inches.”", [CV(11, 12, "inches"), CT("ft-in", 1, 5, 6, 11)]),
+        _sup(["Make 7 yards with 21 foot strips (3 for each yard).", "Take away 5 foot strips.", "Count: 16 feet left."], ["Draw 7 yard bars split into 3 feet.", "Cross out 5 feet. Count the rest: 16."],
+             "“Make the units the same, then subtract.”", [CV(7, 3, "feet"), {"k": "barmodel", "mode": "partwhole", "whole": 21, "parts": [5, "?"], "unit": "feet", "answer": 16}]),
+        _small(1760, "yards", "laps", 440, 4, [GP(1760, 440, "yards"), NLJ(1760, 440)]),
+    ],
+    "exit": [
+        _big(8, "feet", "inches", 12, 96, [CV(8, 12, "inches"), CT("ft-in", 1, 8)]),
+        _small(24, "feet", "yards", 3, 8, [GP(24, 3, "feet"), NLJ(24, 3)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 8 × 12.", steps=["8 × 10 = 80.", "8 × 2 = 16.", "80 + 16 = 96."],
+        point="12 is 10 and 2, so 8 twelves is 8 tens and 8 twos: 80 + 16 = 96.", ell="Frame: “8 times 12 is 96.”",
+        tier2="Multiplication chart: read down the 8s column to 12.", watch="Writing 86 or 108. Response: “8 tens and 8 twos.”",
+        tools=[{"k": "multchart", "col": 8, "row": 12}, {"k": "array", "rows": 8, "cols": 12, "split": 10, "showTotal": True}],
+        support=_sup(["Make 8 rows of 12 counters.", "Split each row into 10 and 2.", "80 + 16 = 96."], ["Area model: 8 by 10 and 8 by 2.", "80 + 16 = 96."],
+                     "“Split 12 into 10 and 2.”", [{"k": "array", "rows": 8, "cols": 12, "split": 10, "showTotal": True}])),
+    _gd(intro="In this box we find 3/4 of 20.", steps=["Find 1/4: 20 ÷ 4 = 5.", "3 quarters: 3 × 5 = 15.", "Write 15."],
+        point="Quarters are 4 equal parts. 1 part is 5, so 3 parts are 15.", ell="Frame: “1 quarter is 5. 3 quarters are 15.”",
+        tier2="Bar of 20 in 4 equal parts.", watch="Writing 5 (stopped at 1 quarter). Response: “We need 3 quarters.”",
+        tools=[{"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": "?", "answer": 5}],
+        support=_sup(["Share 20 counters into 4 equal groups: 5 each.", "Take 3 groups: 15."], ["Bar of 20 in 4 parts. Shade 3.", "3 × 5 = 15."],
+                     "“Divide by the denominator. Multiply by the numerator.”", [{"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": "?", "answer": 5}, {"k": "fractionbar", "den": 4, "shaded": 3}])),
+    _gd(intro="In this box we subtract 3,508 − 1,276.", steps=["Ones: 8 − 6 = 2.", "Tens: 0 − 7: exchange 1 hundred. 10 − 7 = 3.", "Hundreds: 4 − 2 = 2.", "Thousands: 3 − 1 = 2. Write 2,232."],
+        point="When the top digit is too small, exchange 1 from the next place for 10.", ell="Frame: “0 − 7? Not enough. I exchange.”",
+        tier2="Place value counters on a Th H T O chart.", watch="Writing 2,372 (bottom minus top). Response: “Top minus bottom. Exchange first.”",
+        tools=[{"k": "column", "op": "-", "a": "3,508", "b": "1,276"}],
+        support=_sup(["Build 3,508 with place value counters.", "Exchange 1 hundred for 10 tens.", "Take away 1,276. Read 2,232."],
+                     ["Open number line: 1,276 to 1,300 (+24), to 3,500 (+2,200), to 3,508 (+8).", "24 + 2,200 + 8 = 2,232."], "“Exchange 1 for 10 when a column is not enough.”",
+                     [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "3,508"},
+                      {"k": "numberline", "open": True, "from": 1276, "to": 3508, "jumps": [[1276, 1300, "+24"], [1300, 3500, "+2,200"], [3500, 3508, "+8"]]}])),
+    _gd(intro="In this box we find the missing angle in a right angle.", steps=["A right angle is 90°.", "90 − 60 = 30.", "Write 30°."],
+        point="The 2 parts fill the right angle, so they add to 90°.", ell="Frame: “60 + 30 = 90.”",
+        tier2="Count on from 60 to 90 in 10s.", watch="Writing 120 (used 180). Response: “The square means 90°.”",
+        tools=[{"k": "angle", "deg": 90, "split": 60}],
+        support=_sup(["Fold a paper square corner: 90°.", "Cover 60° with a paper wedge.", "The gap is 30°."], ["Bar of 90: 60 and ?", "90 − 60 = 30."],
+                     "“The parts fill the right angle.”", [{"k": "angle", "deg": 90, "split": 60}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [60, "?"], "answer": 30}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
