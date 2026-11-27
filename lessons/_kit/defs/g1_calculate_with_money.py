@@ -254,3 +254,6 @@ warm_guides(L, [
       S(["Make a floor number line with tape: 0, 10, 20 ... 100.", "Walk along it in 10s. Stop at 60."], ["Draw 6 sticks of 10.", "Count in 10s: 10, 20 ... 60."], "“Count in 10s to the arrow: 60.”",
         [NL(0, 100, step=10, marks=[60])])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 1 CCSS: Money word problems are Grade 2 (2.MD.C.8)."

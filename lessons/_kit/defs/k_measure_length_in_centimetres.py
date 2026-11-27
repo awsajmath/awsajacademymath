@@ -315,6 +315,9 @@ L["warm4_guides"] = [
                      say="“20, 19, 18. 1 less each time.”", tools=[{"k": "numbertrack", "from": 20, "to": 15}])),
 ]
 
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Measuring with a ruler in centimetres is Grade 2 (2.MD.A.1); Kindergarten describes and directly compares lengths (K.MD.A.1-2)."
+
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
 # The cm ruler (the lesson's tool) first; then 1 cm cubes laid along the object (each cm is one unit, no gaps); then the
 # ruler as a number line: the length is the hop from the start to the end (so a start at 2 gives 4, not 6).

@@ -288,3 +288,6 @@ L["warm4_guides"] = [
                      say="“4 + 3 = 7, so 4 tens + 3 tens = 7 tens.”", tools=[{"k": "bundles", "tens": 7, "ones": 0}, {"k": "numberline", "from": 0, "to": 80, "step": 10, "jumps": [[40, 70, "+30"]]}])),
 ]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 1 CCSS: Word problems with masses are Grade 3 (3.MD.A.2)."

@@ -257,3 +257,6 @@ warm_guides(L, [
       S(["Build 47 with rods and cubes.", "Take away 5 cubes, then 2 rods.", "Count: 22."], ["Draw 4 sticks and 7 dots.", "Cross out 5 dots and 2 sticks."], "“Ones first, then tens.”",
         [BUN(47), COL("-", 47, 25)])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 1 CCSS: Measuring mass in kilograms is Grade 3 (3.MD.A.2)."

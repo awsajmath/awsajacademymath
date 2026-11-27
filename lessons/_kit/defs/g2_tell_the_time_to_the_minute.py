@@ -270,3 +270,6 @@ _add_support(L, {
               _to(2, 31, "Tiny named the hour just passed. The hour hand is going to 3.")],
     "exit": [_past(6, 18), _to(12, 54)],
 })
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Time to the nearest minute is Grade 3 (3.MD.A.1); Grade 2 tells time to 5 minutes (2.MD.C.7)."

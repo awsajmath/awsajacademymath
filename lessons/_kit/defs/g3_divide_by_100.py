@@ -361,3 +361,6 @@ done(L, warm=[
         S(["Build 600 with 6 hundred flats.", "÷ 10: 60 (60 tens). ÷ 100: 6 (6 hundreds)."], ["Draw 600 in the chart twice.", "Move the digits 1 place, then 2 places."], "“÷ 10 is 1 place. ÷ 100 is 2 places.”", [PV(600, TH)]),
     ],
 })
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 3 CCSS: Dividing by 100 with place value is Grade 4-5 (4.NBT.A.1, 5.NBT.A.2)."

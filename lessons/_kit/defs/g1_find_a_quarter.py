@@ -14,7 +14,7 @@ Q, H = QUARTER, HALF
 WARM4 = [
     calc("7 + 7 =", "14", "Addition", "fluency"),
     Wm(big("6 tens and 2 ones = {B}"), "62", "6 tens and 2 ones = ___", "Place value", "last term"),
-    Wm(f'How much money?{coins_svg([10, 5, 1], grade="Grade 1")}' + big("{B} dh"), "16 dh", "How much money? 10 dh, 5 dh, 1 dh.", "Money", "last week"),
+    Wm(f'Count the tens and ones.{svg.base10(1, 6)}' + big("{B}"), "16", "Count the tens and ones: 1 ten and 6 ones.", "Place value", "last week"),   # off-grade audit 27 Nov: was a money box (money is 2.MD.C.8)
     calc("50 − 30 =", "20", "Subtract tens", "last month"),
 ]
 
@@ -78,7 +78,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will find a quarter of an amount. We share it into 4 equal groups. 1 group is a quarter."
-finish_warm(L, WARM4, "Make the double with cubes; build 62 with tens and ones; touch and count on each coin; count back in tens on a number line.")
+finish_warm(L, WARM4, "Make the double with cubes; build 62 with tens and ones; count the rod, then count on the cubes; count back in tens on a number line.")
 
 # ---------- Guide D (Y2 Sum B1 Step 6), keyed to problem types ----------
 L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 1 · Step 6 · Find a quarter"
@@ -88,7 +88,7 @@ L["guide"] = guide(
     dnm="the answer is ONE group, not the total. Share into 4 groups, not 2. Halve, then halve again (not once).",
     model="Counters dealt onto 4 plates; a bar in 4 equal parts; an array in 4 equal rows.",
     avoid="Amounts that do not share into 4. Three quarters (a later lesson). Division symbols.",
-    strands=["addition (fluency)", "place value (last term)", "money (last week)", "subtract tens (last month)"],
+    strands=["addition (fluency)", "place value (last term)", "tens and ones (last week)", "subtract tens (last month)"],
     checks=["Half of 8 is 4.", "A square in 4 equal parts, 1 shaded: a quarter.", "8 counters on 4 plates: 2 each."],
     gate="if students cannot share equally into 4, stay here. Run the TA pre-teach: 20 counters dealt one at a time onto 4 plates.",
     vocab=[("quarter", "1 of 4 equal parts or groups"), ("equal groups", "the same number in each group"), ("altogether", "the whole amount")],
@@ -263,11 +263,12 @@ L["warm4_guides"] = [
         ell="Frame: “6 tens and 2 ones is 62.”", tier2="Give 6 rods and 2 cubes.", watch="Writing 26. Response: “Tens first.”", tools=[{"k": "pvchart", "cols": ["T", "O"], "digits": 62}],
         support=dict(concrete=["Take 6 ten rods and 2 cubes.", "Count the rods: 10, 20 ... 60.", "Count on: 61, 62."], visual=["Draw 6 long lines and 2 dots.", "Count in 10s, then 1s."],
                      say="“Tens first, then ones.”", tools=[{"k": "bundles", "tens": 6, "ones": 2}, {"k": "pvchart", "cols": ["T", "O"], "digits": 62}])),
-    _gd(intro="In this box we count the money.", steps=["Start with 10.", "Then 5: 15.", "Then 1: 16."], point="Count the biggest coin first, then count on.",
-        ell="Frame: “There is 16 dh.”", tier2="Give real or paper coins.", watch="Writing 3 (the number of coins). Response: “How much is each coin worth?”",
-        tools=[{"k": "coins", "coins": [10, 5, 1]}],
-        support=dict(concrete=["Lay the coins in order: 10, 5, 1.", "Touch and count on: 10, 15, 16."], visual=["Draw a number line 0 to 20.", "Jump 10, then 5, then 1."],
-                     say="“Each coin has its own value. We count on.”", tools=[{"k": "coins", "coins": [10, 5, 1]}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[0, 10, "+10"], [10, 15, "+5"], [15, 16, "+1"]]}])),
+    _gd(intro="In this box we count tens and ones.", steps=["Count the rods in 10s: 10.", "Count on the ones to 16.", "Write 16."],
+        point="A rod is 1 ten. Count the tens first, then count on the ones.", ell="Frame: “1 ten and 6 ones is 16.”",
+        tier2="Lay real rods and cubes on the picture.", watch="Counting every cube in a rod as 1. Response: “A rod is 1 ten. Say 10.”",
+        tools=[{"k": "bundles", "tens": 1, "ones": 6}],
+        support=dict(concrete=["Take 1 ten rod and 6 cubes.", "Count the rods in 10s, then count on the cubes."], visual=["Draw 1 stick and 6 dots.", "Count 10, then the dots."],
+                     say="“1 ten and 6 ones is 16.”", tools=[{"k": "bundles", "tens": 1, "ones": 6}])),
     _gd(intro="In this box we take 3 tens from 5 tens.", steps=["50 is 5 tens.", "Take away 3 tens.", "2 tens: 20."], point="5 tens take away 3 tens is 2 tens, like 5 − 3 = 2.",
         ell="Frame: “50 − 30 = 20.”", tier2="Give 5 ten rods.", watch="Writing 2. Response: “2 tens: how much is that?”", tools=[{"k": "bundles", "tens": 5, "ones": 0}],
         support=dict(concrete=["Lay down 5 ten rods: 50.", "Take away 3 rods.", "Count the rods left in 10s: 20."], visual=["Draw a number line in 10s.", "Jump back 30 from 50."],

@@ -235,3 +235,6 @@ close_gaps(L, {
          ell="Frame: “1 kg = ___ g.”", tier2="Hold a 1 kg bag.", watch="Writing 100. Response: “1 kg is 10 lots of 100 g.”", tools=[CONV("kg-g", [1])],
          support=S(["Put ten 100 g weights on a scale: 1 kg."], ["Draw 10 blocks of 100 g. Count in 100s."], "“10 hundreds make 1,000.”", [CONV("kg-g", [1])])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Liquid volume in litres and millilitres is Grade 3 (3.MD.A.2)."

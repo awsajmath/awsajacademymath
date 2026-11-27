@@ -16,8 +16,8 @@ GR9 = {"k": "grid", "cols": 9, "rows": 7}
 
 WARM4 = [
     calc("9 × 7 =", "63", "Multiply", "fluency"),
-    Wm(wq("Translate (2, 3) 4 squares right. Write the new point.", None, "({B}, {B})"), "(6, 3)", "(2, 3) moves 4 right: new point?",
-       "Translation", "last week"),
+    Wm(wq("A square has sides of 5 cm. Find the perimeter.", None, "{B} cm"), "20", "A square has sides of 5 cm. Find the perimeter.",
+       "Perimeter", "last week"),   # off-grade audit 27 Nov: was a translation with coordinates (5.G.A.1, 8.G.A.1)
     Wm(wq("An angle is 120°. Circle its type.", None, None) + choices(["acute", "right", "obtuse"]), "obtuse", "120°: acute, right or obtuse?",
        "Angles", "last month"),
     Wm(wq("Write 25/100 as a decimal.", None, "{B}"), "0.25", "25 hundredths as a decimal?", "Decimals", "last month"),
@@ -84,7 +84,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will find lines of symmetry. We will fold and check that the halves match."
-finish_warm(L, WARM4, "Give a coordinate grid for box 2, an angle card (right angle) for box 3 and a hundred square for box 4.")
+finish_warm(L, WARM4, "Give squared paper and a ruler for box 2, an angle card (right angle) for box 3 and a hundred square for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y5 · Summer · Block 2 · Step 5 · Lines of symmetry"
 L["guide_url"] = "https://drive.google.com/file/d/1irJr_xvL1Vu2HnDQH33yZVpOcF3VaVab/view"
@@ -93,7 +93,7 @@ L["guide"] = guide(
     dnm="2 equal parts are not enough: the halves must be mirror images (fold test). Look for horizontal and diagonal lines, not only vertical. Keep looking after the first line.",
     model="Fold a paper shape or put a mirror on the line; on a grid, count the squares from the line on each side.",
     avoid="Reflecting a shape across a line (next step). Saying “it looks even”. “Mirror line” (say line of symmetry).",
-    strands=["multiply (fluency)", "translation (last week)", "angles (last month)", "decimals (last month)"],
+    strands=["multiply (fluency)", "perimeter (last week)", "angles (last month)", "decimals (last month)"],
     checks=["A vertical line of symmetry on a square.", "Knows vertical.", "A hexagon has 6 sides."],
     gate="if students only look for a vertical line, fold a paper square both ways (then corner to corner) before the lesson.",
     vocab=[("line of symmetry", "folds a shape into 2 matching halves"), ("vertical", "straight up and down"), ("horizontal", "straight across, side to side")],
@@ -264,12 +264,12 @@ L["warm4_guides"] = [
          tools=[{"k": "multchart", "col": 9, "hit": [7, 9]}],
          support=SP(["Make 9 rows of 7 counters.", "Count in 7s: 7, 14, ... 63."], ["Draw a 9 by 7 array.", "Split it: 10 × 7 = 70, take 1 row: 63."], "“9 groups of 7 is 1 group less than 70.”",
                     [{"k": "array", "rows": 9, "cols": 7, "showTotal": True}])),
-    _gd0(intro="In this box we move the point (2, 3) 4 squares right.", steps=["Put your finger on (2, 3).", "Count 4 squares right: 3, 4, 5, 6.", "Up and down stays the same: (6, 3)."],
-         point="Moving right changes only the first number (across). 2 + 4 = 6; the second number stays 3.",
-         ell="Frame: “The new point is (___, ___).”", tier2="Move a counter on a grid, one square at a time.", watch="Writing (2, 7). Response: “Right is across. Which number tells across?”",
-         tools=[{"k": "coordgrid", "xmax": 8, "ymax": 6, "points": [[2, 3, "A"], [6, 3, "B"]], "plot": True}],
-         support=SP(["Put a counter on (2, 3) on a grid.", "Slide it 4 squares right.", "Read the new point."], ["Draw an arrow of 4 squares to the right.", "Write the new point at its end."], "“Across first, then up.”",
-                    [{"k": "coordgrid", "xmax": 8, "ymax": 6, "points": [[2, 3, "A"], [6, 3, "B"]], "plot": True}])),
+    _gd0(intro="In this box we find the perimeter of a square.", steps=["A square has 4 equal sides.", "4 sides of 5 cm: 5 + 5 + 5 + 5.", "4 × 5 = 20. Write 20 cm."],
+         point="Perimeter is the distance all the way round: add every side. A square's 4 sides are equal, so 4 × the side.",
+         ell="Frame: “The perimeter is ___ cm.”", tier2="Draw the square. Write 5 cm on every side.", watch="Writing 25 (5 × 5, the area). Response: “Perimeter goes round the outside: add the 4 sides.”",
+         tools=[{"k": "numberline", "from": 0, "to": 20, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"]]}],
+         support=SP(["Make a square with 4 straws of 5 cm.", "Lay the straws end to end: 20 cm."], ["Draw the square. Label every side 5 cm.", "Add the 4 sides."], "“Round the outside: 5, 10, 15, 20.”",
+                    [{"k": "numberline", "from": 0, "to": 20, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"]]}])),
     _gd0(intro="In this box we name a 120° angle.", steps=["Compare 120° with a right angle, 90°.", "120 is more than 90.", "Circle obtuse."],
          point="An obtuse angle is bigger than a right angle (90°) and less than 180°. 120° is between them.",
          ell="Frame: “120° is more than 90°, so it is ___.”", tier2="Hold a right-angle card on the angle.", watch="Circling acute. Response: “Is 120 more or less than 90?”",

@@ -233,3 +233,6 @@ L["warm4_guides"] = [
 ]
 
 finish36(L)
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Multiplying by multiples of 10 (3 x 40) is Grade 3 (3.NBT.A.3)."

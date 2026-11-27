@@ -28,8 +28,8 @@ WARM4 = [
     calc("8 + 5 =", "13", "Addition facts", "fluency"),
     calc("14 − 6 =", "8", "Subtract across 10", "last week"),
     Wm(wq("Count the tens and ones.", TO(6, 2, 12), "{B}"), "62", "6 tens and 2 ones. What number?", "Place value", "last month"),
-    Wm(wq("Count the coins.", coins_svg([10, 10, 10, 5]), "{B} dirhams"), "35 dirhams", "Count the coins: 10 dh, 10 dh, 10 dh, 5 dh.",
-       "Money", "last term"),
+    Wm(wq("Count the tens and ones.", svg.base10(3, 5), "{B}"), "35", "Count the tens and ones: 3 tens and 5 ones.",
+       "Place value", "last term"),   # off-grade audit 27 Nov: was a money box (money is 2.MD.C.8)
 ]
 
 L = dict(
@@ -84,7 +84,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will write numbers to 100 in expanded form. We write what each digit is worth: 53 = 50 + 3."
-finish_warm(L, WARM4, "Give counters for box 1, a ten frame for box 2, tens rods and ones cubes for box 3 and real 10 dh and 5 dh coins for box 4.")
+finish_warm(L, WARM4, "Give counters for box 1, a ten frame for box 2, tens rods and ones cubes for box 3 and tens rods and ones cubes for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y2 · Autumn · Block 1 · Step 8 · Write numbers to 100 in expanded form"
 L["guide_url"] = "https://drive.google.com/file/d/12ap5qPwHMWDR1NkBlxlK1d74rV-Kmq1a/view"
@@ -93,7 +93,7 @@ L["guide"] = guide(
     dnm="write the VALUE of each digit (50, not 5), joined by +. Read = as “is equal to”, never “makes”.",
     model="Tens rods and ones cubes, then the part-whole model, then the number sentence beside it.",
     avoid="Writing 45 = 4 + 5 (digits, not values); reading = as “makes”; column addition and 3-digit numbers.",
-    strands=["addition facts (fluency)", "subtract across 10 (last week)", "place value (last month)", "money (last term)"],
+    strands=["addition facts (fluency)", "subtract across 10 (last week)", "place value (last month)", "tens and ones (last term)"],
     checks=["53 is 5 tens and 3 ones.", "50 + 3 = 53.", "4 tens = 40."],
     gate="if a student cannot say “53 is 5 tens and 3 ones” or what the 5 is worth, stop. Build 53 with tens rods and ones cubes first.",
     vocab=[("expanded form", "a number written as tens + ones: 50 + 3"), ("value", "what a digit is worth: the 5 in 53 is 50"),
@@ -236,10 +236,11 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count tens and ones.", steps=["Count the rods in 10s: 60.", "Count on the cubes: 61, 62.", "Write 62."], point="6 tens and 2 ones is 62.",
           ell="Frame: “6 tens and 2 ones is ___.”", tier2="Rods and cubes.", watch="Writing 8. Response: “Each rod is 10.”",
           tools=[BUN(6, 2)], support=_ex(6, 2, "“Count the rods in 10s, then count on the ones: 62.”")),
-    _gd26(intro="In this box we count coins.", steps=["Count the 10 dh coins: 10, 20, 30.", "Count on the 5 dh coin: 35.", "Write 35."], point="Count the biggest coins first, then count on.",
-          ell="Frame: “There are ___ dirhams.”", tier2="Play coins.", watch="Writing 4 (counted coins). Response: “What is each coin worth?”",
-          tools=[{"k": "coins", "coins": [10, 10, 10, 5]}],
-          support=_s(["Put out 3 coins of 10 dh and 1 coin of 5 dh.", "Touch each: 10, 20, 30, 35."], ["Jump 10, 10, 10, then 5 on a number line."], "“We count what each coin is worth.”", [{"k": "coins", "coins": [10, 10, 10, 5]}])),
+    _gd26(intro="In this box we count tens and ones.", steps=["Count the rods in 10s: 10, 20, 30.", "Count on the ones to 35.", "Write 35."],
+        point="A rod is 1 ten. Count the tens first, then count on the ones.", ell="Frame: “3 tens and 5 ones is 35.”",
+        tier2="Lay real rods and cubes on the picture.", watch="Counting every cube in a rod as 1. Response: “A rod is 1 ten. Say 10, 20.”",
+        tools=[{"k": "bundles", "tens": 3, "ones": 5}],
+          support=_s(["Take 3 ten rods and 5 cubes.", "Count the rods in 10s, then count on the cubes."], ["Draw 3 sticks and 5 dots.", "Count the sticks in 10s, then the dots."], "“3 tens and 5 ones is 35.”", [{"k": "bundles", "tens": 3, "ones": 5}])),
 ]
 
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

@@ -301,3 +301,6 @@ L["warm4_guides"] = [
                   ["Number line: 36 + 20 = 56, + 4 = 60, + 3 = 63."], "“10 ones make 1 ten.”",
                   [{"k": "numberline", "from": 30, "to": 70, "step": 5, "labels": "all", "jumps": [[36, 56, "+20"], [56, 60, "+4"], [60, 63, "+3"]]}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Division (sharing and grouping) is Grade 3 (3.OA.A.2)."

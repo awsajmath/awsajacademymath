@@ -247,3 +247,6 @@ warm(L, [
        S(["Share 12 counters onto 4 plates.", "Count one plate: 3."], ["Draw a bar of 12 in 4 equal parts. Write 3 in each."], "“Share into 4. Take 1 part.”",
          [SHARE(12, 4, 3), FB(4, 1)])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Reading scales for mass is Grade 3 (3.MD.A.2)."

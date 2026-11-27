@@ -478,3 +478,6 @@ L["warm4_guides"] = [
        (["Fold a paper strip flat: a straight angle.", "Draw a ray at 110° with a protractor.", "Measure the other part: 70°."], ["Part-whole bar: whole 180, parts 110 and ?.", "Count on from 110 to 180."], "“The 2 parts make the straight angle: 180°.”")),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 5 CCSS: Expressions with letters (variables) are Grade 6 (6.EE.A.2); Grade 5 writes numerical expressions (5.OA.A.2)."

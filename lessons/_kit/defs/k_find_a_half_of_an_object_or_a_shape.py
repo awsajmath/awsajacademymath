@@ -313,6 +313,9 @@ L["warm4_guides"] = [
                   "“The bigger number has more: 9.”", [{"k": "compare", "a": 6, "b": 9}, {"k": "numbertrack", "from": 0, "to": 10}])),
 ]
 
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Halves of shapes are Grade 1 (1.G.A.3)."
+
 # ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
 # this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
 from lessons import set_best, set_support_tools  # noqa: E402

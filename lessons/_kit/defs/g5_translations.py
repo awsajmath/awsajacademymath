@@ -334,3 +334,6 @@ L["warm4_guides"] = [
                   "“We exchange when a place has 10 or more.”", [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4750}, {"k": "column", "op": "+", "a": "4,750", "b": "2,368"}])),
 ]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 5 CCSS: Translations in four quadrants are Grade 8 (8.G.A.1, 8.G.A.3) with Grade 6 coordinates (6.NS.C.6)."

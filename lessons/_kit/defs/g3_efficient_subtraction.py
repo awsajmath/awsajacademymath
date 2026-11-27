@@ -314,3 +314,6 @@ L["warm4_guides"] = [
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 nofrac(L)
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 3 CCSS: Most items are 4-digit subtractions (3,008 - 2,990): Grade 4 (4.NBT.B.4)."

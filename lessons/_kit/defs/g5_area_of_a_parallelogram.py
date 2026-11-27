@@ -260,3 +260,6 @@ _support(L, {
          support=S(["Share 6 counters into 3 cups: 2 in each.", "Take 2 cups: 4 counters."], ["Draw a bar of 6 split into 3 equal parts.", "Shade 2 parts: 4."],
                    "“Thirds means 3 equal groups. We take 2 of them.”", [{"k": "barmodel", "mode": "share", "total": 6, "groups": 3, "each": 2}, {"k": "fractionbar", "den": 3, "shaded": 2}])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 5 CCSS: Area of parallelograms is Grade 6 (6.G.A.1)."

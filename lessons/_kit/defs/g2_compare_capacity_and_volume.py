@@ -291,3 +291,6 @@ _add_support(L, {
              _S(["Fill a 1 liter jug. Pour half into a second jug: 500 mL.", "Fill a third jug to 400 mL. Compare."], ["Draw a jug 0 to 1,000. Mark half: 500.", "Mark 400. 500 > 400."],
                 "“Half of 1,000 mL is 500 mL.”", [JG(500), JG(400), CMP(500, 400)])],
 })
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Liquid volume in mL and L (3 L > 300 mL, half a liter = 500 mL) is Grade 3 (3.MD.A.2) with L/mL conversion Grade 4 (4.MD.A.1)."

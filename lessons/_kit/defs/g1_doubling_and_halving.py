@@ -21,7 +21,7 @@ L = dict(
     ican="I can double a number and halve a number.",
     ccss="2.OA.C.3, 3.OA.A.1, 3.OA.A.2",
     wrm="WRM Year 2 · Spring Block 2 · Step 11",
-    warm_domains=["Add", "Place value", "Money", "Time"],
+    warm_domains=["Add", "Place value", "Place value", "Time"],
     prereq=[
         dict(q=calc("5 + 5"), a="10", slide="5 + 5 = ___", calc=True),
         dict(q=calc("4 × 2"), a="8", slide="4 × 2 = ___", calc=True),
@@ -92,8 +92,8 @@ L["warm4"] = [
     W(calc("9 + 5"), "14", "9 + 5 = ___", "Add", "fluency", calc=True),
     W(f'Count the tens and ones. Write the number.<div class="vis">{svg.base10(4, 3)}</div>' + eq("{B}"), "43",
       "Count the tens and ones. Write the number. ___", "Place value", "last month"),
-    W(f'Count the money.<div class="vis">{coins_svg([10, 5, 1, 1], grade="Grade 1")}</div>' + eq("{B} dirhams"), "17 dirhams",
-      "Count the money: 10 dh, 5 dh, 1 dh, 1 dh. ___ dirhams", "Money", "last term"),
+    W(f'Count the tens and ones.<div class="vis">{svg.base10(1, 7)}</div>' + eq("{B}"), "17",
+      "Count the tens and ones: 1 ten and 7 ones.", "Place value", "last term"),   # off-grade audit 27 Nov: was a money box (money is 2.MD.C.8)
     W(f'Write the time.<div class="vis">{svg.clock(4, 0, r=96)}</div>' + eq("{B} o’clock"), "4 o’clock",
       "Write the time. ___ o’clock (the hour hand points to 4)", "Time", "last week"),
 ]
@@ -107,7 +107,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> doubling is NOT adding 2, and halving is NOT taking away 2. The 2 parts of a half must be equal.</div>
 <h4>Key model</h4><p>Ten frames: fill the same amount again to double; deal into 2 equal boxes to halve.</p>
 <h4>Avoid</h4><p>Halving odd numbers. Calling unequal parts “half”.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add, place value, money, time.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add, place value, tens and ones, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Add a number to itself: 5 + 5.</li><li>Count in 2s.</li><li>Are the 2 parts equal?</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot add a number to itself or see equal parts, run the TA pre-teach first: build 4 and 4 on a ten frame; split 8 cubes into 2 equal towers.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>double</b> = the same amount again (× 2)</li><li><b>half</b> = one of 2 equal parts (÷ 2)</li><li><b>equal parts</b> = parts that are the same</li></ul>
@@ -128,7 +128,7 @@ L["guide"] = {
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
-    tier2="Read the boxes aloud. Have counters, base ten, play dirham coins and a clock on the table.")
+    tier2="Read the boxes aloud. Have counters, base ten, rods and cubes and a clock on the table.")
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: double, half, equal parts.",
     point="Double is the same amount again, so the amount gets 2 times bigger. Half is 2 equal parts, so it undoes double.",
     ell="Pre-teach 3 words only. Gesture: two hands showing the same amount for “double”; one hand cutting down the middle for “half”.",
@@ -327,9 +327,9 @@ warm_guides(L, [
     W("In this box we count tens and ones.", ["Count the rods in 10s: 10, 20, 30, 40.", "Count on the cubes: 41, 42, 43.", "Write 43."], "4 tens and 3 ones is 43.",
       "Frame: “4 tens and 3 ones is ___.”", "Build it with rods and cubes.", "Writing 34 or 7. Response: “Count the rods in 10s.”", [BUN(43), PV(43)],
       S(["Build 4 rods and 3 cubes.", "Count in 10s, then on: 43."], ["Write 4 under T and 3 under O.", "Read it: 43."], "“4 tens and 3 ones is 43.”", [BUN(43), PV(43)])),
-    W("In this box we count money.", ["Start with the biggest coin: 10.", "Count on 5: 15.", "Count on 1, 1: 16, 17."], "Start with the biggest coin. Count on.",
-      "Frame: “It is ___ dirhams.”", "Use play coins.", "Writing 4 (counting coins). Response: “Count the value on each coin.”", [COINS([10, 5, 1, 1]), NL(0, 20, [10, 15, "+5"], [15, 17, "+2"])],
-      S(["Put out play coins: 10, 5, 1, 1.", "Count on from 10: 15, 16, 17."], ["Draw the coins with their values.", "Count on from 10."], "“Biggest coin first. Count on.”", [COINS([10, 5, 1, 1])])),
+    W("In this box we count tens and ones.", ["Count the rod: 10.", "Count on the ones: 11, 12 ... 17.", "Write 17."], "A rod is 1 ten. Count the ten first, then count on the ones.",
+      "Frame: “1 ten and 7 ones is 17.”", "Lay real rods and cubes on the picture.", "Counting every cube in the rod as 1. Response: “A rod is 1 ten. Say 10, then count on.”", [{"k": "bundles", "tens": 1, "ones": 7}],
+      S(["Take 1 ten rod and 7 cubes.", "Say 10, then count on the cubes: 11 to 17."], ["Draw 1 stick and 7 dots.", "Count 10, then the dots."], "“1 ten and 7 ones is 17.”", [{"k": "bundles", "tens": 1, "ones": 7}])),   # off-grade audit 27 Nov: was a money box
     W("In this box we tell the time.", ["Find the minute hand: it points to 12.", "Find the hour hand: it points to 4.", "It is 4 o’clock."], "Minute hand on 12 means o’clock.",
       "Frame: “It is ___ o’clock.”", "Use a clock with hands.", "Writing 12 o’clock. Response: “Read the short hand, the hour hand.”", [CLOCK("4:00")],
       S(["Set a toy clock to 4 o’clock.", "Point to the short hand: 4. The long hand: 12."], ["Draw a clock face.", "Draw the short hand to 4 and the long hand to 12."], "“The hour hand points to 4.”",

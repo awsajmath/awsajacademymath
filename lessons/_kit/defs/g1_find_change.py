@@ -255,3 +255,6 @@ L["warm4_guides"] = [
                      say="“Double 7 is 14, so half of 14 is 7.”", tools=[{"k": "equalgroups", "groups": 2, "each": 7, "total": 14}])),
 ]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 1 CCSS: Giving change is money, Grade 2 (2.MD.C.8)."

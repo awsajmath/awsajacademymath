@@ -303,3 +303,6 @@ L["warm4_guides"] = [
                      tools=[{"k": "barmodel", "mode": "share", "total": 30, "groups": 2, "each": "?", "answer": 15}])),
 ]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 5 CCSS: Scaling recipes (ratio reasoning) is Grade 6 (6.RP.A.3)."

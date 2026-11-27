@@ -308,6 +308,9 @@ L["warm4_guides"] = [
                   "“23 comes after 19, so 23 is greater.”", [{"k": "bundles", "tens": 2, "ones": 3}, {"k": "compare", "a": 19, "b": 23}])),
 ]
 
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Money is Grade 2 (2.MD.C.8); not in the Kindergarten CCSS."
+
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
 # Riyal notes are named and compared by the NUMBER on them, not the paper size: the money tool with the problem's notes
 # first; the values on a 0 to 50 number line (further along = worth more; the order) or as cube towers second; for "2

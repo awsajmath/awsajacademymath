@@ -44,8 +44,8 @@ def two_rects():
 
 WARM4 = [
     calc("8 × 7 =", "56", "Multiplication facts", "fluency"),
-    Wm(wq("Point A is at (2, 3). Translate it 3 squares right. Write the new point.") + big("( {B} , {B} )"), "(5, 3)",
-       "A is at (2, 3). Translate it 3 squares right. What is the new point?", "Translation with coordinates", "last week"),
+    Wm(wq("Round 6,250 to the nearest 1,000.") + big("{B}"), "6,000",
+       "Round 6,250 to the nearest 1,000.", "Rounding", "last week"),   # off-grade audit 27 Nov: was a translation with coordinates (5.G.A.1, 8.G.A.1)
     Wm(wq("Circle the obtuse angle.", angles_row([40, 90, 130], R=80)), "C", "Which angle is obtuse: A, B or C?", "Classify angles", "last month"),
     Wm(wq("Circle the greater fraction.") + choices(["3/8", "5/8"]), "5/8", "Which is greater: 3/8 or 5/8?", "Compare fractions", "earlier grade"),
 ]
@@ -113,7 +113,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will find the perimeter of rectilinear shapes. We find the unknown sides first."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a grid with A plotted for box 2, a paper right angle for box 3 and a fraction bar for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a number line from 6,000 to 7,000 for box 2, a paper right angle for box 3 and a fraction bar for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y5 · Spring · Block 4 · Step 2 · Perimeter of rectilinear shapes"
 L["guide_url"] = "https://drive.google.com/file/d/1fgCtyl2mE5HGpmKeCiLNFL7rk2GgMPnn/view"
@@ -122,7 +122,7 @@ L["guide"] = guide(
     dnm="mark each side as you count it, and find every unknown side before adding. Leaving out an unlabeled side is the biggest error.",
     model="A labeled L shape; the 2 short sides lined up under the long side, a bar model to find the part, then a tick on each side as it is added.",
     avoid="Mixing in area (only the last ★★★ item asks for area, and says so); adding only the labeled numbers.",
-    strands=["multiplication facts (fluency)", "translation with coordinates (last week)", "classify angles (last month)", "compare fractions (earlier grade)"],
+    strands=["multiplication facts (fluency)", "rounding (last week)", "classify angles (last month)", "compare fractions (earlier grade)"],
     checks=["Perimeter of a 6 cm by 4 cm rectangle: 20 cm.", "17 = 9 + ?: 8.", "Adds 6 lengths: 28."],
     gate="if finding a missing part (17 = 9 + ?) is not secure, students cannot find unknown sides. Model it with a bar model first.",
     vocab=[("rectilinear shape", "a shape with straight sides and only right angles"), ("perimeter", "the distance all the way around a shape"),
@@ -309,12 +309,12 @@ L["warm4_guides"] = [
        tools=[{"k": "multchart", "col": 8, "hit": [7, 8]}, {"k": "array", "rows": 8, "cols": 7, "showTotal": True}],
        support=S(["Make 8 rows of 7 counters.", "Count 4 rows: 28. 4 more rows: 28. Total 56."], ["Draw an 8 by 7 array. Split after 4 rows: 28 + 28."],
                  "“8 sevens is double 4 sevens.”", [{"k": "array", "rows": 8, "cols": 7, "split": 4, "showTotal": True}])),
-    gd(intro="In this box we move point A 3 squares right.", steps=["A is at (2, 3).", "Right changes the first number: 2 + 3 = 5.", "Up stays 3. Write (5, 3)."],
-       point="Moving right changes only the across number. Moving up or down changes only the up number.", ell="Frame: “A moves to (5, 3).”",
-       tier2="Put a counter on (2, 3) and slide it 3 squares right.", watch="Writing (2, 6). Response: “Right is across: the first number.”",
-       tools=[{"k": "coordgrid", "xmax": 8, "ymax": 6, "points": [[2, 3, "A"], [5, 3, "A'"]], "plot": True}],
-       support=S(["Put a counter on (2, 3) on a grid.", "Slide it 3 squares right.", "Read across, then up: (5, 3)."], ["Draw an arrow 3 squares right from A. Label the new point."],
-                 "“Across first, then up.”", [{"k": "coordgrid", "xmax": 8, "ymax": 6, "points": [[2, 3, "A"], [5, 3, "A'"]], "plot": True}])),
+    gd(intro="In this box we round 6,250 to the nearest 1,000.", steps=["6,250 is between 6,000 and 7,000.", "Halfway is 6,500. 6,250 is before halfway.", "Write 6,000."],
+       point="Nearest 1,000: look at the hundreds digit. 2 is less than 5, so round down.", ell="Frame: “6,250 is nearer ___.”",
+       tier2="Use a number line from 6,000 to 7,000.", watch="Writing 7,000 or 6,300. Response: “Is 6,250 past 6,500?”",
+       tools=[{"k": "numberline", "from": 6000, "to": 7000, "step": 100, "labels": [6000, 6500, 7000], "marks": [6250]}],
+       support=S(["Make a floor line from 6,000 to 7,000. Stand on 6,250.", "Walk to the nearer end: 6,000."], ["Draw the line. Mark halfway, 6,500."],
+                 "“6,250 is before halfway, so 6,000.”", [{"k": "numberline", "from": 6000, "to": 7000, "step": 100, "labels": [6000, 6500, 7000], "marks": [6250]}])),
     gd(intro="In this box we find the obtuse angle.", steps=["Compare each angle with a right angle.", "A is smaller, B is a right angle.", "C is bigger: circle C."],
        point="An obtuse angle is bigger than a right angle and smaller than a straight line.", ell="Frame: “C is obtuse. It is bigger than a right angle.”",
        tier2="Hold a paper right angle (a folded corner) on each angle.", watch="Circling B. Response: “B is exactly a right angle.”",

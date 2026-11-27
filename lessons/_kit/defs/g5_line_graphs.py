@@ -21,7 +21,7 @@ HOT_G = lgraph(["8:00", "10:00", "12:00", "14:00", "16:00"], [([20, 24, 30, 32, 
 
 WARM4 = [
     calc("11 × 7 =", "77", "Multiply", "fluency"),
-    Wm(wq("An isosceles triangle has a top angle of 40°. Find each base angle.", None, "{B}°"), "70", "(180 − 40) ÷ 2 = ___", "Angles", "last week"),
+    Wm(wq("2 angles make a straight line. One is 40°. Find the other.", None, "{B}°"), "140", "180 − 40 = ___", "Angles", "last week"),   # off-grade audit 27 Nov: was isosceles base angles (triangle sum 180° is 8.G.A.5)
     Wm(wq("Find the mean of 10, 20 and 30.", None, "{B}"), "20", "Mean of 10, 20, 30?", "Statistics", "last month"),
     calc("2,476 + 3,859 =", "6,335", "Addition", "last term"),
 ]
@@ -258,11 +258,11 @@ L["warm4_guides"] = [
        point="11 groups of 7 is 10 groups of 7 and 1 more group.", ell="Frame: “11 times 7 is ___.”", tier2="Multiplication chart: column 7, down to row 11.",
        watch="Writing 71 or 78. Response: “10 sevens and 1 more seven.”", tools=[{"k": "multchart", "col": 7, "hit": [11, 7]}, {"k": "array", "rows": 11, "cols": 7}],
        support=_S(["Make 11 rows of 7 counters.", "10 rows: 70. 1 more row: 77."], ["Draw an 11 by 7 array split into 10 rows and 1 row."], "“11 × 7 = 10 × 7 + 7.”", [{"k": "array", "rows": 11, "cols": 7}])),
-    gd(intro="In this box we find the base angles of an isosceles triangle.", steps=["180 − 40 = 140.", "2 equal base angles share 140.", "140 ÷ 2 = 70."],
-       point="The angles in a triangle sum to 180°, and the 2 base angles are equal.", ell="Frame: “Each base angle is ___°.”", tier2="A bar of 180: 40 and 2 equal parts.",
-       watch="Writing 140. Response: “Share 140 between 2 angles.”", tools=[{"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [40, "?", "?"]}, {"k": "angle", "deg": 70}],
-       support=_S(["Fold a paper isosceles triangle: the base angles match.", "Tear off the corners: they make 180°."], ["Bar of 180: 40, 70, 70."], "“Take away 40. Share the rest.”",
-                  [{"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [40, "?", "?"]}])),
+    gd(intro="In this box we find a missing angle on a straight line.", steps=["Angles on a straight line make 180°.", "180 − 40 = 140.", "Write 140°."],
+       point="The 2 angles together make a straight angle, 180°.", ell="Frame: “The missing angle is ___°.”", tier2="A bar of 180: 40 and ?.",
+       watch="Writing 50 (used 90). Response: “A straight line is 180°, not 90°.”", tools=[{"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [40, "?"], "answer": 140}, {"k": "angle", "deg": 140}],
+       support=_S(["Lay 2 paper strips on a straight line, meeting at a point.", "Measure: 40° and 140° make 180°."], ["Bar of 180: 40 and 140."], "“Take 40 from 180.”",
+                  [{"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [40, "?"], "answer": 140}])),
     gd(intro="In this box we find the mean of 10, 20 and 30.", steps=["Add: 10 + 20 + 30 = 60.", "There are 3 numbers.", "60 ÷ 3 = 20."],
        point="The mean shares the total equally between the numbers.", ell="Frame: “The mean is ___.”", tier2="Cube towers of 10, 20, 30 (in tens): level them.",
        watch="Writing 60. Response: “Now share it into 3.”", tools=[{"k": "barchart", "cats": ["A", "B", "C"], "vals": [10, 20, 30]}],

@@ -232,3 +232,6 @@ L["warm4_guides"] = [
          support=dict(concrete=["Make 72: 7 rods, 2 cubes.", "Swap 1 rod for 10 cubes.", "Take away 2 rods and 8 cubes: 44."], visual=["Draw a number line.", "Jump back 20, 2, then 6."],
                       say="“Take 28 away in small jumps.”", tools=[{"k": "pvchart", "cols": ["T", "O"], "digits": 72}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Division is Grade 3 (3.OA.A.2, 3.OA.C.7)."

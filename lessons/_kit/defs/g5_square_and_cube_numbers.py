@@ -253,3 +253,6 @@ L["warm4_guides"] = [
                      say="“4 groups of 1,250.”", tools=[{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "1,250"}, {"k": "column", "op": "x", "a": "1,250", "b": 4}])),
 ]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 5 CCSS: Square and cube numbers (exponents) are Grade 6 (6.EE.A.1); Grade 5 uses exponents only for powers of 10 (5.NBT.A.2)."

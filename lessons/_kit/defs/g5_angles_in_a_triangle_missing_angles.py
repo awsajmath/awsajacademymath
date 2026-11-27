@@ -270,3 +270,6 @@ _support(L, {
          support=S(["Take a fraction strip in 10 parts. Cover 9 parts.", "Take 3 parts away: 6 tenths are left."], ["Draw a bar in 10 parts. Shade 9.", "Cross out 3: 6 tenths left."],
                    "“We take away parts. The parts stay tenths.”", [{"k": "fractionbar", "den": 10, "shaded": 9}])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 5 CCSS: Missing angles from the triangle sum (180°) are Grade 7-8 (7.G.B.5, 8.G.A.5)."

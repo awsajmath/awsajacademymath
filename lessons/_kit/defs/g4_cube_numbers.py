@@ -239,3 +239,6 @@ L["warm4_guides"] = [
 ]
 # R7 (page room): You Do 6 and 8 go to Extra Practice so You Do 1 keeps room for its picture
 for _i in (5, 7): L["youdo"][_i]["extra"] = True
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 4 CCSS: Cube numbers (exponents) are Grade 6 (6.EE.A.1)."

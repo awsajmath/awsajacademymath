@@ -317,3 +317,6 @@ warm_guides(L, [
       S(["Build 47 with rods and cubes.", "Add 3 cubes: 10 ones, swap for a rod: 50.", "Add 3 more: 53."], ["Draw a number line 45 to 55.", "Jump 3 to 50, then 3 more."], "“Make 50 first.”",
         [BUN(47), NL(45, 55, [47, 50, "+3"], [50, 53, "+3"], labels="all")])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 1 CCSS: Subtracting a 1-digit number from 30, 50, 80 (80 - 4) is subtraction within 100, Grade 2 (2.NBT.B.5); Grade 1 subtracts within 20 and multiples of 10 (1.OA.C.6, 1.NBT.C.6)."

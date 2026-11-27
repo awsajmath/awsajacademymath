@@ -6,6 +6,7 @@ compare by the number of cubes. Bigger is not always heavier. Simplified for Gra
 listed on the site. Test formats practised: "circle all that apply", True / False with "Explain why", 3-option
 choices, a 2-step word problem with a working grid. Pictures are our own: balance scales with plain objects and
 cubes. Year build yb49."""
+import svg  # off-grade audit: base10 pictures for the warm-up
 from defs._yb49 import (N, attach, finish_warm, guide, gd, big, fr, choices, TF, wq, Wm, calc, finish, W)
 from defs._yb49 import balance as _bal
 from defs._k_w09 import trk
@@ -22,7 +23,7 @@ def balance(left, right, tip, w=360):
 
 WARM4 = [
     calc("9 + 6 =", "15", "Add within 20", "fluency"),
-    Wm(wq("Count the money.", C(10, 10, 5)) + big("{B} dh"), "25 dh", "Count the money: 10 dh, 10 dh, 5 dh", "Money", "last month"),
+    Wm(wq("Count the tens and ones.", svg.base10(2, 5)) + big("{B}"), "25", "Count the tens and ones: 2 tens and 5 ones.", "Place value", "last month"),   # off-grade audit 27 Nov: was a money box (money is 2.MD.C.8)
     Wm(wq("Count in 5s.", trk([30, 35, 40, None, None], cell=64, h=60, fs=30)), "45, 50", "Count in 5s: 30, 35, 40, ___, ___", "Count in 5s", "last week"),
     Wm(wq("Compare. Write &lt;, &gt; or =.", None, None) + big("45 {B} 54"), "<", "45 ___ 54", "Compare numbers", "last term"),
 ]
@@ -83,7 +84,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will use a balance. We will find which is heavier and which is lighter."
-finish_warm(L, WARM4, "Give cubes for box 1, coins for box 2, a number track for box 3 and base 10 for box 4.")
+finish_warm(L, WARM4, "Give cubes for box 1, rods and cubes for box 2, a number track for box 3 and base 10 for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y2 · Spring · Block 4 · Step 1 · Compare mass"
 L["guide_url"] = "https://drive.google.com/file/d/128E8XUZPI5YeffvHwh4yOCRqBHhijBh6/view"
@@ -92,7 +93,7 @@ L["guide"] = guide(
     dnm="down means heavier. Bigger is not always heavier: look at the scale, not the size.",
     model="A real balance scale with classroom objects and cubes; the pictures show the same.",
     avoid="Grams and kilograms (later); judging mass by size.",
-    strands=["add within 20 (fluency)", "money (last month)", "count in 5s (last week)", "compare numbers (last term)"],
+    strands=["add within 20 (fluency)", "tens and ones (last month)", "count in 5s (last week)", "compare numbers (last term)"],
     checks=["7 is bigger than 4.", "5 + 3 = 8.", "Heavy means harder to lift."],
     gate="if heavier and lighter are not secure, stay here: lift 2 real objects, one in each hand, and say “heavier” and “lighter”.",
     vocab=[("heavier", "harder to lift: its side goes down"), ("lighter", "easier to lift: its side goes up"), ("balance", "level: the same mass")],
@@ -274,11 +275,12 @@ L["warm4_guides"] = [
         tools=[{"k": "tenframe", "count": 9, "count2": 6}],
         support=dict(concrete=["Put 9 and 6 counters on two ten frames.", "Move 1 to fill the first frame.", "10 and 5 is 15."], visual=["Draw a number line 0 to 20.", "Jump 1 to 10, then 5 more."],
                      say="“Make 10. 10 and 5 is 15.”", tools=[{"k": "tenframe", "count": 9, "count2": 6}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[9, 10, "+1"], [10, 15, "+5"]]}])),
-    _gd(intro="In this box we count the money.", steps=["Start with 10 dh.", "Count on: 20, 25.", "Write 25."], point="Count on from the biggest value.",
-        ell="Frame: “There are ___ dh.”", tier2="Use real coins.", watch="Writing 3 (coins). Response: “Read each value.”",
-        tools=[{"k": "coins", "coins": [10, 10, 5], "price": "25 dh"}],
-        support=dict(concrete=["Use coin cards 10, 10, 5.", "Count on: 10, 20, 25."], visual=["Jump 10, 10, 5 on a number line."],
-                     say="“10, 20, 25.”", tools=[{"k": "coins", "coins": [10, 10, 5], "price": "25 dh"}, {"k": "numberline", "from": 0, "to": 25, "step": 5, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 25, "+5"]]}])),
+    _gd(intro="In this box we count tens and ones.", steps=["Count the rods in 10s: 10, 20.", "Count on the ones to 25.", "Write 25."],
+        point="A rod is 1 ten. Count the tens first, then count on the ones.", ell="Frame: “2 tens and 5 ones is 25.”",
+        tier2="Lay real rods and cubes on the picture.", watch="Counting every cube in a rod as 1. Response: “A rod is 1 ten. Say 10, 20.”",
+        tools=[{"k": "bundles", "tens": 2, "ones": 5}],
+        support=dict(concrete=["Take 2 ten rods and 5 cubes.", "Count the rods in 10s, then count on the cubes."], visual=["Draw 2 sticks and 5 dots.", "Count 10, 20, then the dots."],
+                     say="“2 tens and 5 ones is 25.”", tools=[{"k": "bundles", "tens": 2, "ones": 5}])),
     _gd(intro="In this box we count in 5s.", steps=["Say 30, 35, 40.", "5 more: 45.", "5 more: 50."], point="Each count is 5 more.",
         ell="Count aloud in 5s.", tier2="Use a hundred square.", watch="Writing 41, 42. Response: “Jump 5 each time.”",
         tools=[{"k": "hundred", "window": [21, 50], "multiples": 5, "hide": [45, 50]}],

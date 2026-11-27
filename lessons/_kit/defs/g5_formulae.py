@@ -276,3 +276,6 @@ _support(L, {
          support=SC(["Share 12 counters into 4 cups: 3 each.", "Take 3 cups: 9."], ["Bar of 12 in 4 parts. Shade 3 parts: 9."], "“Quarters: 4 equal parts. We take 3 of them.”",
                     [{"k": "barmodel", "mode": "share", "total": 12, "groups": 4, "each": 3}, {"k": "fractionbar", "den": 4, "shaded": 3}])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 5 CCSS: Formulae with letters are Grade 6 (6.EE.A.2c)."

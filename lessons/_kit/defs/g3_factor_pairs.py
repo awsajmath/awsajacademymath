@@ -65,8 +65,8 @@ L = dict(
         Wm(f'Circle the fraction that is shaded.{vis(frac_rect(5, 2, w=260, h=60))}{choices(["2/5", "3/5", "2/3"])}', "2/5",
            "What fraction is shaded? 2 fifths, 3 fifths or 2 thirds", "Fractions", "last week"),
         Wm(f'What time is it?{vis(svg.clock(9, 15, r=70))}{fr("{B}")}', "9:15", "What time is it? (clock: 9:15)", "Time", "last month"),
-        Wm(f'Write the number.<br>3 thousands, 0 hundreds, 4 tens, 6 ones.{fr("{B}")}', "3,046",
-           "3 thousands, 0 hundreds, 4 tens, 6 ones = ___", "Place value", "last term"),
+        Wm(f'Write the number.<br>3 hundreds, 0 tens, 6 ones.{fr("{B}")}', "306",
+           "3 hundreds, 0 tens, 6 ones = ___", "Place value", "last term"),   # off-grade audit 27 Nov: was 3,046 (4-digit place value is 4.NBT.A.2)
     ],
     prereq=[
         dict(q=big(f"3 × 6 = {SBOX}"), a="18", slide="3 × 6 = ___"),
@@ -330,10 +330,10 @@ L["warm4_guides"] = [
        watch="Writing 3:45 (swaps the hands). Response: “The short hand shows the hour.”", tools=[{"k": "clock", "time": "9:15"}],
        support=S(["Set a geared clock to 9:00.", "Turn the long hand to 3: count 5, 10, 15."], ["Color the short hand blue and the long hand red."],
                  "“Count the minutes in 5s to the long hand.”", "Do 9:00 first.", [{"k": "clock", "time": "9:15"}])),
-    gd(intro="In this box we write a 4-digit number.", steps=["3 thousands: write 3.", "0 hundreds: write 0.", "4 tens: write 4.", "6 ones: write 6. 3,046."],
-       point="A 0 holds the hundreds place, so each digit stays in its place.", ell="Frame: “The number is ___.”", tier2="Give a place value chart.",
-       watch="Writing 346 (no 0). Response: “There are 0 hundreds. Write a 0 to hold the place.”", tools=[{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 3046}],
-       support=S(["Put 3 thousands, 4 tens and 6 ones in a place value chart.", "The hundreds column is empty: write 0."], ["Draw the chart. Write a digit in each column."],
-                 "“Every place needs a digit. Empty is 0.”", "Do 3 hundreds, 4 tens, 6 ones first: 346.", [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 3046}])),
+    gd(intro="In this box we write a 3-digit number.", steps=["3 hundreds: write 3.", "0 tens: write 0.", "6 ones: write 6. 306."],
+       point="A 0 holds the tens place, so each digit stays in its place.", ell="Frame: “The number is ___.”", tier2="Give a place value chart.",
+       watch="Writing 36 (no 0). Response: “There are 0 tens. Write a 0 to hold the place.”", tools=[{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 306}],
+       support=S(["Put 3 hundreds and 6 ones in a place value chart.", "The tens column is empty: write 0."], ["Draw the chart. Write a digit in each column."],
+                 "“Every place needs a digit. Empty is 0.”", "Do 3 hundreds, 4 tens, 6 ones first: 346.", [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 306}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

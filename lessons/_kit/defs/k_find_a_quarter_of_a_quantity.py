@@ -246,6 +246,9 @@ L["warm4_guides"] = [
 # R7 (page cap: answer-sized boxes made the sheet longer; the last I Do is taught on the slides only)
 L["ido"][-1]["sheet"] = False
 
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Kindergarten CCSS: Quarters are Grade 1 (1.G.A.3, shapes only); a quarter of a set of objects is later still (3.NF)."
+
 # ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
 # this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
 from lessons import set_best, set_support_tools  # noqa: E402

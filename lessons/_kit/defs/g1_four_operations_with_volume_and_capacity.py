@@ -281,3 +281,6 @@ L["warm4_guides"] = [
                      say="“Each hand is 5 more.”", tools=[{"k": "hundred", "multiples": 5}, {"k": "numberline", "from": 0, "to": 25, "step": 5, "jumps": [[15, 20, "+5"]]}])),
 ]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 1 CCSS: Word problems with liquid volumes are Grade 3 (3.MD.A.2)."

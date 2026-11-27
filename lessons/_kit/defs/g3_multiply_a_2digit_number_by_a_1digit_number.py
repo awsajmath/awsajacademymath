@@ -280,3 +280,6 @@ L["warm4_guides"] = [
                    "“100 dh is QR 1.”", "Use a QR 1 note to swap the 100 dh.", [{"k": "coins", "coins": [50, 25, 25, 10], "grade": "Grade 2", "total": False}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 3 CCSS: 2-digit x 1-digit with products over 100 (6 x 28) is Grade 4 (4.NBT.B.5); Grade 3 multiplies within 100 and 1-digit x multiples of 10 (3.OA.C.7, 3.NBT.A.3)."

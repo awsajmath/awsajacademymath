@@ -22,7 +22,7 @@ L = dict(
     ican="I can find a missing number so both sides of = are equal.",
     ccss="1.OA.D.8",
     wrm="WRM Year 2 · Autumn Block 2 · Step 21",
-    warm_domains=["Add", "Place value", "Subtract", "Money"],
+    warm_domains=["Add", "Place value", "Subtract", "Place value"],
     warm=[],
     prereq=[
         dict(q=f'Complete the part-whole model.<div class="vis">{svg.part_whole(7, [3, None])}</div>', a="4", slide="7 is the whole. 3 is a part. Write the other part."),
@@ -92,8 +92,8 @@ L["warm4"] = [
     W(calc("6 + 6"), "12", "6 + 6 = ___", "Add", "fluency", calc=True),
     W(f'Circle the <b>smaller</b> number.{picks(53, 35)}', "35", "Circle the smaller number: 53 or 35.", "Place value", "last month"),
     W(calc("70 − 20"), "50", "70 − 20 = ___", "Subtract", "last week", calc=True),
-    W(f'Count the money.{coins_svg([10, 5, 1], grade="Grade 1")}' + eq("{B} dirhams"), "16 dirhams",
-      "10 dh + 5 dh + 1 dh = ___ dirhams", "Money", "last term"),
+    W(f'Count the tens and ones.{svg.base10(1, 6)}' + eq("{B}"), "16",
+      "Count the tens and ones: 1 ten and 6 ones.", "Place value", "last term"),   # off-grade audit 27 Nov: was a money box (money is 2.MD.C.8)
 ]
 
 L["guide_src"] = "Guide D · WRM Y2 · Autumn · Block 2 · Step 21 · Missing number problems"
@@ -103,7 +103,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the direction. If one part is more, the other part must be less to stay equal (for addition).</div>
 <h4>Key model</h4><p>Ten frames for both sides; a part-whole model to partition one number.</p>
 <h4>Avoid</h4><p>Reading = as “makes” or “the answer is”. Column methods. A letter for the unknown.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add (fluency), place value, subtract tens, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add (fluency), place value, subtract tens, tens and ones.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Find a missing part: 7 is 3 and 4.</li><li>Subtract within 20: 14 − 7 = 7.</li><li>= means the same on both sides: 10 + 6 = 12 + 4.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot find a missing part of a part-whole model within 20, rebuild that first with cubes.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>equal to</b> = the same on both sides</li><li><b>partition</b> = split a number into parts</li><li><b>missing number</b> = the number we find</li></ul>
@@ -123,7 +123,7 @@ L["guide"] = {
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
-    tier2="Read every box aloud. Allow cubes, a ten frame and real coins.")
+    tier2="Read every box aloud. Allow cubes, a ten frame and rods.")
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: equal to, partition, missing number.",
     point="= means both sides have the same value, like a balance. 10 + 6 and 12 + 4 are both 16.",
     ell="Pre-teach 3 words. Show a balance with hands level for “equal to”.",
@@ -311,10 +311,11 @@ L["warm4_guides"] = [
         tools=[{"k": "bundles", "tens": 7, "ones": 0}],
         support=dict(concrete=["Lay down 7 rods.", "Take away 2 rods.", "Count in 10s: 50."], visual=["Draw a number line 0 to 80 in 10s.", "Jump back 2 tens from 70: 50."],
                      say="“7 tens take away 2 tens is 5 tens.”", tools=[{"k": "bundles", "tens": 7, "ones": 0}, NL(0, 80, step=10, labels="all", jumps=[[70, 60, "−10"], [60, 50, "−10"]])])),
-    _gd(intro="In this box we count the money.", steps=["Start with 10 dh.", "Count on 5: 15.", "Count on 1: 16."], point="Start with the coin worth the most.",
-        ell="Frame: “There are ___ dirhams.”", tier2="Use coin cards.", watch="Writing 3 (coins). Response: “Read the number on each coin.”",
-        tools=[{"k": "coins", "coins": [10, 5, 1], "price": "16 dh"}],
-        support=dict(concrete=["Use coin cards 10 dh, 5 dh, 1 dh.", "Swap each for cubes: 1 rod, 5 cubes, 1 cube.", "Count: 16."], visual=["Draw a number line 0 to 20.", "Jump 10, then 5, then 1."],
-                     say="“Count on from 10: 15, 16.”", tools=[{"k": "coins", "coins": [10, 5, 1], "price": "16 dh"}, NL(0, 20, jumps=[[0, 10, "+10"], [10, 15, "+5"], [15, 16, "+1"]])])),
+    _gd(intro="In this box we count tens and ones.", steps=["Count the rods in 10s: 10.", "Count on the ones to 16.", "Write 16."],
+        point="A rod is 1 ten. Count the tens first, then count on the ones.", ell="Frame: “1 ten and 6 ones is 16.”",
+        tier2="Lay real rods and cubes on the picture.", watch="Counting every cube in a rod as 1. Response: “A rod is 1 ten. Say 10.”",
+        tools=[{"k": "bundles", "tens": 1, "ones": 6}],
+        support=dict(concrete=["Take 1 ten rod and 6 cubes.", "Count the rods in 10s, then count on the cubes."], visual=["Draw 1 stick and 6 dots.", "Count 10, then the dots."],
+                     say="“1 ten and 6 ones is 16.”", tools=[{"k": "bundles", "tens": 1, "ones": 6}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

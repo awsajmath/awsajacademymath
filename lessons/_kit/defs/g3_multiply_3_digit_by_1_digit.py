@@ -312,3 +312,6 @@ L["warm4_guides"] = [
                   "“A square corner is a right angle.”", "Find right angles in the room: a door, a book.", [{"k": "shapes2d", "shape": "rectangle", "show": ["angles"]}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 3 CCSS: 3-digit x 1-digit is Grade 4 (4.NBT.B.5)."

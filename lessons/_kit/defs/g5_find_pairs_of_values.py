@@ -292,3 +292,6 @@ L["warm4_guides"] = [
        (["Fold a square corner card.", "Draw a ray at 35° with a protractor.", "Measure the other part: 55°."], ["Part-whole bar: whole 90, parts 35 and ?.", "Count on from 35 to 90."], "“The parts make the whole right angle: 90°.”")),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 5 CCSS: Equations with two unknown letters (a + b = 8) are Grade 6 (6.EE.B.6)."

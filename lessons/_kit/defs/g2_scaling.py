@@ -264,3 +264,6 @@ warm(L, [
        S(["Build 63. Swap 1 rod for 10 cubes.", "Take away 2 rods and 8 cubes. 35 is left."], ["Draw 6 sticks and 3 dots. Cross out 1 stick, draw 10 dots."],
          "“Not enough ones: exchange a ten.”", [BUN(63), COL("-", 63, 28)])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Multiplicative comparison (times as many) is Grade 4 (4.OA.A.1)."

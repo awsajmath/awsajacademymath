@@ -255,3 +255,6 @@ _add_support(L, {
                  "“Multiply first, then subtract.”", [BM(3), {"k": "numberline", "from": 15, "to": 25, "step": 1, "jumps": [[24, 19, "−5"]]}])],
     "exit": [_x8(7), _x8(9, say="“9 × 4 = 36. Double 36 is 72.”")],
 })
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: The 8 times table is Grade 3 (3.OA.C.7)."

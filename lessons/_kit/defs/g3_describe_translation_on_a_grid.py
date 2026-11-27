@@ -259,3 +259,6 @@ done(L, warm=[
         S(["Put a counter on X. Slide it right: 2.", "Then up: 5."], ["Draw an arrow across, then an arrow up.", "Count the squares under each arrow."], "“Across first, then up.”", [{"k": "coordgrid", "xmax": 8, "ymax": 7, "points": [[2, 1, "X"], [4, 6, "Y"]]}]),
     ],
 })
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 3 CCSS: Translation on a coordinate grid is Grade 5 (5.G.A.1) and transformations Grade 8 (8.G.A.1)."

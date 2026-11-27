@@ -22,7 +22,7 @@ L = dict(
     ican="I can count on to 120 from any number, and read and write the numbers.",
     ccss="1.NBT.A.1",
     wrm="Custom CCSS lesson · #6",
-    warm_domains=["Money", "Add", "Length", "Shapes"],
+    warm_domains=["Place value", "Add", "Length", "Shapes"],
     warm=[
         dict(low=dict(q=f'Circle the coin worth more.{coins_svg([[1], [10]], sep=60, grade="Grade 1")}', a="10 dh", slide="Which coin is worth more: 1 dh or 10 dh?"),
              high=dict(q=f'Circle the group with more money.{coins_svg([[1, 1, 1, 1], [5]], sep=60, grade="Grade 1")}', a="5 dh (more than 4 dh)", slide="Which is more money: four 1 dh coins or one 5 dh coin?")),

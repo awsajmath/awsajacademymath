@@ -271,7 +271,7 @@ L["warm4"] = [
     dict(q='<p class="big">6 × 2 =</p>', a="12", slide="6 × 2 = ___", strand="Multiply", when="fluency", calc=True),
     dict(q=f'Circle the time.<div class="vis">{svg.clock(9, 0, r=70)}</div>{choices(["9 o’clock", "half past 9"])}', a="9 o’clock",
          slide="Circle the time: 9 o’clock or half past 9?", strand="Time", when="last term", calc=False),
-    dict(q=f'Color 1/2 of the bar.<div class="vis">{write(frac_bar(4, 0, W=400, h=62))}</div>', a="2 of the 4 parts",
+    dict(q=f'Color half of the bar.<div class="vis">{write(frac_bar(4, 0, W=400, h=62))}</div>', a="2 of the 4 parts",   # off-grade audit 27 Nov: words, not 1/2 (fraction notation is 3.NF.A.1)
          slide="Color 1 half of the bar.", strand="Fractions", when="last month", calc=False),
     dict(q=f'Count the counters. 4 groups of 4.<div class="vis">{groups(4, 4, r=9)}</div><p class="frame">{BOX} counters</p>', a="16",
          slide="4 groups of 4 = ___", strand="4 times table", when="last week", calc=False),

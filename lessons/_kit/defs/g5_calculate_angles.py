@@ -26,8 +26,8 @@ def tiny_line():
 WARM4 = [
     calc("9 × 8 =", "72", "Multiplication facts", "fluency"),
     Wm(wq("Find the mean of 4, 6 and 8.") + big("{B}"), "6", "Find the mean of 4, 6 and 8.", "The mean", "last week"),
-    Wm(wq("A triangle has a base of 8 cm and a height of 5 cm. Find the area.") + big("{B} square cm"), "20 square cm",
-       "Base 8 cm, height 5 cm. Find the area of the triangle.", "Area of a triangle", "last month"),
+    Wm(wq("A rectangle is 8 cm long and 5 cm wide. Find the area.") + big("{B} square cm"), "40 square cm",
+       "A rectangle is 8 cm by 5 cm. Find the area.", "Area", "last month"),   # off-grade audit 27 Nov: was the area of a triangle (6.G.A.1)
     calc("3/4 of 28 =", "21", "Fraction of an amount", "last term"),
 ]
 
@@ -101,7 +101,7 @@ L["guide"] = guide(
     dnm="name the fact first (90°, 180° or 360°) and check the angles really share the point (and the line). Then add the known parts and subtract.",
     model="A whole-and-parts bar: the whole is the fact (90, 180 or 360), the parts are the angles, the gap is the missing angle.",
     avoid="Measuring with a protractor (these are calculated); vertically opposite angles (next step); the pie chart.",
-    strands=["multiplication facts (fluency)", "the mean (last week)", "area of a triangle (last month)", "fraction of an amount (last term)"],
+    strands=["multiplication facts (fluency)", "the mean (last week)", "area (last month)", "fraction of an amount (last term)"],
     checks=["180 − 98 = 82.", "360 − 275 = 85.", "Angles on a straight line: 180°."],
     gate="if the 3 facts (90, 180, 360) are not automatic, build them first: 2 right angles make a straight line, 4 make a full turn.",
     vocab=[("right angle", "a square corner: 90°"), ("angles on a straight line", "they add to 180°"), ("angles around a point", "they add to 360°")],
@@ -277,12 +277,12 @@ L["warm4_guides"] = [
          tools=[{"k": "barmodel", "mode": "share", "total": 18, "groups": 3, "each": "?", "answer": 6}],
          support=_sup(["Make towers of 4, 6 and 8 cubes.", "Move 2 cubes from the 8 tower to the 4 tower.", "All towers are 6."], ["Draw 3 bars: 4, 6, 8.", "Level them: 6, 6, 6."],
                       "“The mean makes them all the same.”", [{"k": "barchart", "cats": ["A", "B", "C"], "vals": [4, 6, 8]}])),
-    _gd0(intro="In this box we find the area of a triangle: base 8 cm, height 5 cm.", steps=["Rectangle: 8 × 5 = 40.", "The triangle is half: 40 ÷ 2 = 20.", "Write 20 square cm."],
-         point="A triangle is half of the rectangle around it with the same base and height.", ell="Frame: “Half of 40 is 20.”",
-         tier2="Grid paper: draw the 8 by 5 rectangle and the triangle in it.", watch="Writing 40. Response: “The triangle is half of the rectangle.”",
+    _gd0(intro="In this box we find the area of a rectangle: 8 cm by 5 cm.", steps=["Area = length × width.", "8 × 5 = 40.", "Write 40 square cm."],
+         point="The area of a rectangle is length × width: 8 rows of 5 squares.", ell="Frame: “The area is ___ square cm.”",
+         tier2="Grid paper: draw the 8 by 5 rectangle and count the squares in rows.", watch="Writing 26 (added the sides: perimeter). Response: “Area counts the squares inside.”",
          tools=[{"k": "grid", "cols": 8, "rows": 5}, {"k": "array", "rows": 5, "cols": 8, "showTotal": True}],
-         support=_sup(["Cut out an 8 by 5 paper rectangle.", "Cut it on the diagonal: 2 equal triangles.", "Each is 40 ÷ 2 = 20."], ["Draw the rectangle around the triangle.", "Shade half: 20."],
-                      "“The triangle is half of the rectangle.”", [{"k": "grid", "cols": 8, "rows": 5}])),
+         support=_sup(["Cover an 8 by 5 rectangle with 1 cm squares.", "Count 1 row: 8. 5 rows: 40."], ["Draw the rectangle on squared paper.", "Count in 8s: 8, 16, 24, 32, 40."],
+                      "“5 rows of 8 squares is 40 square cm.”", [{"k": "array", "rows": 5, "cols": 8, "showTotal": True}])),
     _gd0(intro="In this box we find 3/4 of 28.", steps=["Find 1/4: 28 ÷ 4 = 7.", "3 quarters: 3 × 7 = 21.", "Write 21."],
          point="Quarters are 4 equal parts. 1 part is 7, so 3 parts are 21.", ell="Frame: “1 quarter is 7. 3 quarters are 21.”",
          tier2="Bar of 28 in 4 equal parts.", watch="Writing 7 (stopped at 1 quarter). Response: “We need 3 quarters.”",

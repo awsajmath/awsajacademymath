@@ -277,3 +277,6 @@ L["warm4_guides"] = [
                      say="“Tens first, then ones.”", tools=[{"k": "bundles", "tens": 4, "ones": 3}, {"k": "pvchart", "cols": ["T", "O"], "digits": 43}])),
 ]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 1 CCSS: Scaled picture graphs (1 symbol = 2, 5 or 10) are Grade 3 (3.MD.B.3)."

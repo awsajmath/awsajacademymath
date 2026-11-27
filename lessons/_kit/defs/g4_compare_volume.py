@@ -274,3 +274,6 @@ L["warm4_guides"] = [
          support=_S(["Cover a 6 by 4 rectangle with square tiles.", "Count in 6s: 6, 12, 18, 24."], ["Draw it on squared paper. Shade the rows."], "“Area is the squares inside.”", [{"k": "array", "rows": 4, "cols": 6, "showTotal": True}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 4 CCSS: Volume is Grade 5 (5.MD.C.4)."

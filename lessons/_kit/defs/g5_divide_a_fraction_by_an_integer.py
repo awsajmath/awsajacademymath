@@ -21,7 +21,7 @@ L = dict(
     warm4=[
         calc("56 ÷ 7 =", "8", "Divide", "fluency"),
         Wm(f'Find the answer.{big("2/5 × 3 = {F}")}', "6/5 = 1 1/5", "2/5 × 3 = ___", "Fractions", "last week"),
-        Wm(f'Find 3n + 2<br>when n = 4.{big("{B}")}', "14", "Find 3n + 2 when n = 4.", "Algebra", "last month"),
+        Wm(f'Find 3 × 4 + 2.{big("{B}")}', "14", "Find 3 × 4 + 2.", "Order of operations", "last month"),   # off-grade audit 27 Nov: was 3n + 2 when n = 4 (letters are 6.EE.A.2)
         calc("4.7 × 100 =", "470", "Decimals", "last term"),
     ],
     prereq=[
@@ -276,11 +276,11 @@ L["warm4_guides"] = [
         support=dict(concrete=["Make 3 groups of 2 fifth pieces.", "Count: 6 fifths.", "Fill 1 whole bar with 5 of them: 1 and 1 fifth."],
                      visual=["Number line 0 to 2 in fifths: 3 jumps of 2 fifths."], say="“The parts are still fifths. We have 6 of them.”",
                      tools=[{"k": "numberline", "from": 0, "to": 2, "den": 5, "jumps": [[0, 0.4, ""], [0.4, 0.8, ""], [0.8, 1.2, ""]]}, {"k": "mixedfrac", "num": 6, "den": 5}])),
-    _gd(intro="In this box we put a number into an expression.", steps=["n is 4.", "3n means 3 × 4 = 12.", "12 + 2 = 14."], point="3n means 3 groups of n.",
-        ell="Frame: “When n is 4, 3n + 2 is ___.”", tier2="Write 3 × 4 + 2 under it.", watch="Writing 34 + 2 = 36.",
+    _gd(intro="In this box we work out 3 × 4 + 2.", steps=["Multiply first: 3 × 4 = 12.", "Then add: 12 + 2 = 14.", "Write 14."], point="Multiply before you add (order of operations).",
+        ell="Frame: “3 times 4, plus 2, is ___.”", tier2="Draw 3 groups of 4 and 2 more.", watch="Writing 18 (3 × 6: added first). Response: “Multiply first.”",
         tools=[{"k": "functionmachine", "input": 4, "rules": ["× 3", "+ 2"], "output": "?", "answer": 14}],
-        support=dict(concrete=["Make 3 bags of 4 cubes (n = 4).", "Add 2 loose cubes.", "Count: 14."], visual=["Bar model: n | n | n | 2 with 4 in each n."],
-                     say="“3n is 3 bags of n.”", tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [4, 4, 4, 2], "answer": 14}])),
+        support=dict(concrete=["Make 3 bags of 4 cubes.", "Add 2 loose cubes.", "Count: 14."], visual=["Bar model: 4 | 4 | 4 | 2."],
+                     say="“3 groups of 4 is 12. 2 more is 14.”", tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [4, 4, 4, 2], "answer": 14}])),
     _gd(intro="In this box we multiply a decimal by 100.", steps=["× 100 makes every digit 100 times bigger.", "4 ones become 4 hundreds; 7 tenths become 7 tens.", "470."],
         point="Each digit moves 2 places to the left on the place value chart because it is worth 100 times as much.", ell="Frame: “4.7 times 100 is ___.”",
         tier2="Place value chart with arrows.", watch="Writing 4.700 or 47.", tools=[{"k": "pvchart", "cols": ["H", "T", "O", "t"], "digits": 4.7}],

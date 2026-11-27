@@ -69,8 +69,8 @@ T3 = lambda *k: {"k": "shapes3d", "shapes": [NM[x] for x in k]}
 
 W4, WARM = w4([
     dict(q='<p class="big">10 − 4 =</p>', a="6", slide="10 − 4 = ___", strand="Subtract facts", when="fluency", calc=True),
-    dict(q=f'Is the red line a line of symmetry?<div class="vis">{pic(ISO, 110, "yellow", vline=1, write=False)}</div>{yes_no()}', a="Yes",
-         slide="Is the red line a line of symmetry? Yes or no?", strand="Shape", when="last week"),
+    dict(q=f'Is this shape a triangle?<div class="vis">{pic(ISO, 110, "yellow", write=False)}</div>{yes_no()}', a="Yes",
+         slide="Is this shape a triangle? Yes or no?", strand="Shape", when="last week"),   # off-grade audit 27 Nov: was a line of symmetry (4.G.A.3)
     dict(q=f'Count in fives.<p class="big">30, 35, {SBOX}</p>', a="40", slide="Count in 5s: 30, 35, ___", strand="Counting", when="last term"),
     dict(q='<p class="big">58 − 23 =</p>', a="35", slide="58 − 23 = ___", strand="Subtract 2-digit numbers", when="last month", calc=True),
 ])
@@ -160,7 +160,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> sort by what you can feel or count, never by color or name alone. Count to check: the square-based pyramid has 5 vertices, not 6 or more.</div>
 <h4>Key model</h4><p>Real 3D shapes placed in 2 labeled sorting hoops; the rule card stays on view.</p>
 <h4>Avoid</h4><p>Sorting by color or size. A group with no rule. Formal Venn or Carroll diagrams.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Subtract facts, line of symmetry, count in 5s, subtract 2-digit numbers.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Subtract facts, name a shape, count in 5s, subtract 2-digit numbers.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name a cone.</li><li>Faces of a cube: 6.</li><li>Vertices of a square-based pyramid: 5.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student can not name cube, cuboid, sphere, cylinder, cone and pyramid, or point to a face and a vertex, re-teach with real shapes first (TA pre-teach: 3 cuboids and a cone, find the odd one out).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>sort</b> = put shapes into groups by a rule</li><li><b>curved surface</b> = a round surface, not flat</li><li><b>odd one out</b> = the one that is different</li></ul>
@@ -364,10 +364,10 @@ warm_guides(L, [
     W("In this box we take 4 from 10.", ["Show 10 on a ten frame.", "Take away 4.", "Count what is left: 6."], "10 − 4 = 6, because 4 and 6 make 10.",
       "Frame: “10 − 4 = ___.”", "Use a ten frame and counters.", "Writing 14 (added). Response: “Take away means fewer.”", [TF(10), NL(0, 10, [10, 6, "−4"])],
       S(["Fill a ten frame with 10 counters.", "Take 4 off. Count: 6."], ["Draw a ten frame with 10 dots.", "Cross out 4."], "“4 and 6 make 10.”", [TF(10), NL(0, 10, [10, 6, "−4"])])),
-    W("In this box we check a line of symmetry.", ["Imagine folding on the red line.", "Do the 2 sides match?", "They match: yes."], "A line of symmetry makes 2 matching halves.",
-      "Frame: “The 2 halves match.”", "Fold a paper triangle on the line.", "Saying no (it looks thin). Response: “Fold it. Do the sides match?”", [SH2("isosceles triangle", show=["symmetry"])],
-      S(["Cut out a paper triangle like it.", "Fold it on the line. The halves match."], ["Put a mirror on the red line.", "The mirror shows the same half."], "“The halves match: yes.”",
-        [SH2("isosceles triangle", show=["symmetry"])])),
+    W("In this box we name a shape.", ["Count the straight sides: 3.", "Count the corners: 3.", "3 sides and 3 corners: a triangle. Yes."], "A triangle has 3 straight sides and 3 corners.",
+      "Frame: “It has 3 sides. It is a triangle.”", "Trace each side with a finger and count.", "Saying no (it looks tall and thin). Response: “Count the sides. Is it 3?”", [SH2("isosceles triangle", show=["sides"])],
+      S(["Hold a paper triangle like it.", "Run a finger along each side: 1, 2, 3."], ["Draw the shape.", "Number its 3 sides."], "“3 straight sides: a triangle, even when it is tall and thin.”",
+        [SH2("isosceles triangle", show=["sides"])])),
     W("In this box we count in 5s.", ["Say 30, 35.", "Add 5 each time.", "Next is 40."], "Counting in 5s: 5 more each time.",
       "Frame: “After 35 comes ___.”", "Use a hundred square.", "Writing 36. Response: “We count in 5s.”", [NL(25, 45, [30, 35, "+5"], [35, 40, "+5"], step=5, labels="all"), HUND([30, 35, 40])],
       S(["Hold up hands: count in 5s from 30.", "35, 40."], ["Draw jumps of 5 on a number line."], "“5 more each time.”", [NL(25, 45, [30, 35, "+5"], [35, 40, "+5"], step=5, labels="all")])),

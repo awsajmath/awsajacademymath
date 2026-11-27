@@ -312,3 +312,6 @@ L["warm4_guides"] = [
                      tools=[{"k": "equalgroups", "groups": 4, "each": 5, "total": 20}, {"k": "fractionbar", "den": 4, "shaded": 3}])),
 ]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 5 CCSS: Ratio problems are Grade 6 (6.RP.A.3)."

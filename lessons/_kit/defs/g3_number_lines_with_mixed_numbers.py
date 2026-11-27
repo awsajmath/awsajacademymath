@@ -330,3 +330,6 @@ L["warm4_guides"] = [
                    "“3 tens × 8 = 24 tens.”", "Say 8 × 3 = 24 first.", [{"k": "equalgroups", "groups": 8, "each": 30, "total": 240}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 3 CCSS: Mixed numbers (3 1/4) are Grade 4 (4.NF.B.3c); Grade 3 places fractions on a number line (3.NF.A.2)."

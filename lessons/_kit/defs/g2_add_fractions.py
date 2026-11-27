@@ -338,3 +338,6 @@ _add_support(L, {
              _S(["Take a strip of 5 parts.", "Cover 2, then 1: 3 fifths.", "Is the strip now 10 parts? No."], ["Draw a 5-part bar. Shade 2 and 1.", "Write 3 over 5, not 3 over 10."],
                 "“The parts are still fifths.”", [FB(5, 3)])],
 })
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Adding fractions is Grade 4 (4.NF.B.3a)."

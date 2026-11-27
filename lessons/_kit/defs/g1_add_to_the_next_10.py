@@ -25,7 +25,7 @@ L = dict(
     ican="I can use a bond to 10 to add to the next 10.",
     ccss="1.NBT.C.4, 1.OA.C.6",
     wrm="WRM Year 2 · Autumn Block 2 · Step 8",
-    warm_domains=["Add", "Money", "Compare", "Add tens"],
+    warm_domains=["Add", "Place value", "Compare", "Add tens"],
     warm=[],   # replaced by the 4-box spaced warm-up L["warm4"] (yb26)
     prereq=[
         dict(q=f'<div class="vis">{tfn(7, cell=26)}</div><p class="big">7 + {SBOX} = 10</p>', a="3", slide="7 + ___ = 10"),
@@ -84,7 +84,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the ones digit decides how much to add (57 has 7 ones, add 3, make 60). The missing number can be in any position: ___ + 53 = 60.</div>
 <h4>Key model</h4><p>Ten frames and base 10 filling to a ten, then a number line landing on the multiple of 10.</p>
 <h4>Avoid</h4><p>Counting on in ones. Adding past the ten (next step).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: money, time, length, shapes.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: tens and ones, time, length, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Bonds to 10: 7 + 3.</li><li>Ones in a 2-digit number: 57 has 7 ones.</li><li>The next 10 after 43 is 50.</li></ul>
 <div class="dnm"><b>Gate:</b> if bonds to 10 are not automatic, stay there. Run the TA pre-teach: 4 + ___ = 10 on a ten frame, then 14 + ___ = 20.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>bond to 10</b> = 2 numbers that make 10</li><li><b>next 10</b> = the multiple of 10 just after the number</li><li><b>multiple of 10</b> = 10, 20, 30 ...</li></ul>
@@ -172,11 +172,11 @@ L["youdo"][5] = dict(stars=2, prompt="Circle the number that makes the next 10."
 fix_prompts(L)
 finish(L, "In this lesson we will add to the next 10. We use a bond to 10.",
        [W(big("8 + 2 ="), "10", "8 + 2 = ___", "Add", "fluency", calc=True),
-        W(f'How much money?<div class="vis">{coins_row(4, 10, r=28)}</div><p class="big">{BOX} dirhams</p>', "40 dirhams", "How much money? 4 coins of 10 dh.", "Money", "last term"),
+        W(f'Count the tens and ones.<div class="vis">{svg.base10(4, 0)}</div><p class="big">{BOX}</p>', "40", "Count the tens and ones: 4 tens.", "Place value", "last term"),   # off-grade audit 27 Nov: was a money box (money is 2.MD.C.8)
         W(f'Circle the <b>greater</b> number.{choices([58, 85])}', "85", "Circle the greater number: 58 or 85.", "Compare", "last month"),
         W(big("60 + 30 ="), "90", "60 + 30 = ___", "Add tens", "last week", calc=True)],
-       "add, money, compare, add tens",
-       "Read every box aloud. Let students point first. Help: a ten frame for 8 + 2; count the coins in 10s; compare the tens first; 6 tens and 3 tens with rods.",
+       "add, tens and ones, compare, add tens",
+       "Read every box aloud. Let students point first. Help: a ten frame for 8 + 2; count the rods in 10s; compare the tens first; 6 tens and 3 tens with rods.",
        dict(prereq=["In this problem we find the bond to 10 for 7.", "In this problem we find the ones in 57.", "In this problem we find the next 10 after 43."],
             ido=["In this problem we add to 10, then to 20, with ten frames.", "In this problem we find 43 + ___ = 50 on a number line.", "In this problem we add ones to 57 to make 60."],
             wedo=["In this problem we add ones to 84 to make 90.", "In this problem we find the next 10 after 37.", "In this problem we check Rosie.", "In this problem we find ___ + 26 = 30."],
@@ -269,11 +269,12 @@ L["warm4_guides"] = [
         tools=[{"k": "tenframe", "count": 8, "count2": 2}],
         support=dict(concrete=["Put 8 counters on a ten frame.", "Add 2. The frame is full: 10."], visual=["Draw a ten frame with 8 dots.", "Draw 2 more."],
                      say="“8 and 2 make 10.”", tools=[{"k": "tenframe", "count": 10}, {"k": "partwhole", "whole": 10, "parts": [8, 2]}])),
-    _gd(intro="In this box we count 4 coins of 10 dh.", steps=["Each coin is 10 dh.", "Count in 10s: 10, 20, 30, 40.", "Write 40."], point="Equal coins: count in 10s.",
-        ell="Frame: “There are ___ dirhams.”", tier2="Touch each coin as you count.", watch="Writing 4. Response: “Each coin is 10. Count in 10s.”",
-        tools=[{"k": "coins", "coins": [10, 10, 10, 10], "price": "40 dh"}],
-        support=dict(concrete=["Lay 4 coin cards of 10 dh.", "Put a ten rod on each.", "Count in 10s: 40."], visual=["Draw 4 jumps of 10 on a number line.", "Land on 40."],
-                     say="“4 tens is 40.”", tools=[{"k": "coins", "coins": [10, 10, 10, 10], "price": "40 dh"}, {"k": "bundles", "tens": 4, "ones": 0}])),
+    _gd(intro="In this box we count tens and ones.", steps=["Count the rods in 10s: 10, 20, 30, 40.", "There are no ones.", "Write 40."],
+        point="A rod is 1 ten. Count the tens first, then count on the ones.", ell="Frame: “4 tens is 40.”",
+        tier2="Lay real rods and cubes on the picture.", watch="Counting every cube in a rod as 1. Response: “A rod is 1 ten. Say 10, 20.”",
+        tools=[{"k": "bundles", "tens": 4, "ones": 0}],
+        support=dict(concrete=["Take 4 ten rods.", "Count the rods in 10s, then count on the cubes."], visual=["Draw 4 sticks.", "Count 10, 20, then the dots."],
+                     say="“4 tens is 40.”", tools=[{"k": "bundles", "tens": 4, "ones": 0}])),
     _gd(intro="In this box we compare 58 and 85.", steps=["58 has 5 tens. 85 has 8 tens.", "8 tens is more.", "Circle 85."], point="Compare the tens first.",
         ell="Frame: “___ is greater than ___.”", tier2="Build both with base 10.", watch="Circling 58. Response: “Count the tens in each.”",
         tools=[{"k": "compare", "a": 58, "b": 85}],

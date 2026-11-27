@@ -240,3 +240,6 @@ warm_guides(L, [
       S(["Put 15 counters on two ten frames.", "Take 5 off the small frame, then 2 off the full one.", "Count: 8."], ["Draw a number line 0 to 20.", "Jump back 5 to 10, then 2 to 8."],
         "“7 is 5 and 2. Back to 10, then 2 more.”", [TF(10, 5), NL(0, 20, [15, 10, "−5"], [10, 8, "−2"])])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 1 CCSS: Odd and even numbers are Grade 2 (2.OA.C.3)."

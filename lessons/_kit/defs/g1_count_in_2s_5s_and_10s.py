@@ -2,6 +2,7 @@
 Sources: WRM Y2 Autumn Block 1 Step 15 teaching slides, worksheet, answers and its Guide D teaching guide
 (Curriculum Hub). Pictures are redrawn for SPED/ELL: cube towers that grow by 2, plates of 2 or 5 counters, rods
 of 10, a jump line with the +2 jumps drawn, big number tracks with empty boxes and a hundred square to color."""
+import svg  # off-grade audit: base10 pictures for the warm-up
 import re
 from lessons import BOX, SBOX, coins_svg, lines, yes_no, choices, _gd as _gd0
 from defs._w07_g1 import eq, eqs, b10, trk, groups, hsq, cube_towers, kids, dot_mix, shape_row, RED, YEL
@@ -100,7 +101,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> spot the pattern in the ones digit: 2s from 0 end in 0, 2, 4, 6, 8; 5s end in 5 or 0; 10s end in 0.</div>
 <h4>Key model</h4><p>Equal groups (towers of 2, plates of 5, rods of 10) first, then a number track and a hundred square.</p>
 <h4>Avoid</h4><p>Chanting with no objects. Counting in 1s between the jumps.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: subtract, shape, compare, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: subtract, shape, compare, tens and ones.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count in 5s: 20.</li><li>Count on in 1s: 88, 89.</li><li>Equal groups: 2 on each plate.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot count on in 1s past a ten, practice on a 100 square first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>count in 2s</b> = add 2 each time</li><li><b>count in 5s</b> = add 5 each time</li><li><b>count back</b> = take away each time</li></ul>
@@ -121,7 +122,7 @@ L["guide"] = {
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
-    tier2="Read every box aloud. Allow a 100 square, cubes and coins.")
+    tier2="Read every box aloud. Allow a 100 square, cubes and rods.")
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: count in 2s, count in 5s, count back.", point="Counting in 2s, 5s or 10s adds the same amount each time.",
                        ell="Pre-teach 3 words only: count in 2s, count in 5s, count back. Clap on each number you say.",
                        student="“I count in 2s: 2, 4, 6.” Rehearse: choral, partner, on your own.",
@@ -201,8 +202,8 @@ L["warm4"] = [
     dict(q=f'Circle the shape with 6 sides.<div class="vis">{shape_row(["square", "hexagon", "triangle"], s=70)}</div>', a="the hexagon (in the middle)",
          slide="Circle the shape with 6 sides.", strand="Shape", when="last term", calc=False),
     dict(q=f'Circle the <b>greater</b> number.{choices([46, 64])}', a="64", slide="Circle the greater number: 46 or 64.", strand="Compare", when="last week", calc=False),
-    dict(q=f'How much money?{coins_svg([10, 10, 10, 5], grade="Grade 1")}<p class="frame">{BOX} dh</p>', a="35 dh", slide="How much money? 10 dh, 10 dh, 10 dh, 5 dh.",
-         strand="Money", when="last month", calc=False),
+    dict(q=f'Count the tens and ones.{svg.base10(3, 5)}<p class="frame">{BOX}</p>', a="35", slide="Count the tens and ones: 3 tens and 5 ones.",
+         strand="Place value", when="last month", calc=False),   # off-grade audit 27 Nov: was a money box (money is 2.MD.C.8)
 ]
 L["student_intro"] = "In this lesson we will count in 2s, 5s and 10s. We will count forwards and backwards."
 
@@ -297,11 +298,10 @@ L["warm4_guides"] = [
          watch="Circling 46 because 6 ones. Response: “Compare the tens first.”", tools=[{"k": "compare", "a": 46, "b": 64}],
          support=S(["Build 46 and 64 with rods and cubes.", "Line up the rods.", "64 has 2 more rods."], ["Draw both as tens and ones."],
                    "“6 tens is more than 4 tens.”", [{"k": "bundles", "tens": 6, "ones": 4}, {"k": "compare", "a": 46, "b": 64}])),
-    _gd0(intro="In this box we count the money.", steps=["Count the 10 dh coins in 10s: 10, 20, 30.", "Add the 5 dh: 35.", "Write 35 dh."],
-         point="Start with the coins worth most and count in 10s, then on 5.", ell="Frame: “There are 35 dirhams.”", tier2="Give coins to touch.",
-         watch="Writing 4 (counting coins). Response: “Count what each coin is worth.”", tools=[{"k": "coins", "coins": [10, 10, 10, 5]}],
-         support=S(["Put out 3 coins of 10 dh and 1 coin of 5 dh.", "Count in 10s, then on 5."], ["Draw a number line: jumps of 10, 10, 10, then 5."],
-                   "“10, 20, 30, 35 dirhams.”", [{"k": "coins", "coins": [10, 10, 10, 5]}])),
+    _gd0(intro="In this box we count tens and ones.", steps=["Count the rods in 10s: 10, 20, 30.", "Count on the ones to 35.", "Write 35."],
+        point="A rod is 1 ten. Count the tens first, then count on the ones.", ell="Frame: “3 tens and 5 ones is 35.”",
+        tier2="Lay real rods and cubes on the picture.", watch="Counting every cube in a rod as 1. Response: “A rod is 1 ten. Say 10, 20.”",
+        tools=[{"k": "bundles", "tens": 3, "ones": 5}]),
 ]
 
 # warm-up notes: render_site reads each warm4 box guide
