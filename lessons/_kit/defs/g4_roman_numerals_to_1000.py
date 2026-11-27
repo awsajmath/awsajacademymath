@@ -219,6 +219,11 @@ def WRITER(p, n, parts, ans):
          "“We partition first, then write each part. The hundreds come first, like in our numbers.”")
 
 
+L["wedo"].append(dict(prompt="Write 456 in Roman numerals.", work=P2(*map(R, ("400 = {R}", "50 = {R}", "6 = {R}"))) + fr(R("456 = {R}")), a="CD; L; VI; CDLVI",
+                      guide=gd(intro="In this problem we write 456 in Roman numerals.", point="456 = 400 + 50 + 6; 400 is C before D (500 − 100), 50 is L, 6 is V and I after it.",
+                               steps=["Partition: 400 + 50 + 6.", "400 = CD.", "50 = L. 6 = VI.", "Join: CDLVI."], ell="Frame: “456 is 400, 50 and 6.”",
+                               tier2="Part-whole mat and the key card.", watch="Writing CCCC for 400. Response: “Never 4 of the same: 400 is CD.”",
+                               say="“Partition first, then write each part.”")))
 READR(L["prereq"][0], [("XV", 15, "10 + 5")], "“V is after X, so we add: 15.”")
 _sup(L["prereq"][1], [PW_T(346, [300, 40, 6]), PV_T(346, ["H", "T", "O"])],
      ["1. Make 346 with 3 flats, 4 rods and 6 cubes.", "2. Count each kind: 300, 40, 6."], ["1. Draw a part-whole model with 3 parts.", "2. Write 300, 40 and 6."],
@@ -242,6 +247,7 @@ _sup(L["youdo"][6], [KEY_T, {"k": "column", "op": "-", "a": 465, "b": 150}, {"k"
      ["1. Draw a bar of 465: 150 read and ? left.", "2. 465 − 150 = 315."], "“First change the numerals to numbers. Then subtract.”")
 READR(L["youdo"][7], [("XL", 40, "50 − 10")], "“We never use 4 of the same symbol, so 40 is 10 before 50.”")
 WRITER(L["exit"][0], 683, [600, 80, 3], "DCLXXXIII")
+WRITER(L["wedo"][3], 456, [400, 50, 6], "CDLVI")
 READR(L["exit"][1], [("DCX", 610, "500 + 100 + 10"), ("CDX", 410, "500 − 100 + 10")], "“Before subtracts, after adds.”")
 
 _warm(L, [

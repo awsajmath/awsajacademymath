@@ -35,7 +35,7 @@
 - [wording-sped-ell] 14 prompts were questions with no command verb ("When does it arrive ...?", "How long is the trip?", "Which is the latest bus ...?", "What lesson ...?") -> "Write the time it arrives ...", "Find how long the trip takes.", "Find the latest bus ...", "Write the lesson ..."; Tiny item "Explain." -> "Complete the sentence." (it has a sentence frame)
 - [tools] generic numberline / grid rows -> data table of each timetable, clock with start and end times (its time line counts on); [support] support cards on 21 problems + 4 warm-up notes (warm4_guides + each box's guide)
 - practice level: warm-up 7 × 6, perimeter, angle, 15:40 -> fine. Answers recomputed (60, 35, Break, 13:03, 14:20 / 14:35, 58, 08:30, 10:36, 1 h 6 min, False 4, 07:35, 07:05, 35, 07:12, 31, F/T, 1 h 21 min, 2, 14:20, 2 h 16 min): correct. No CCSS gaps listed.
-- [layout-fill] train timetables in half-width cells print small (renderer); left
+- train timetables in half-width cells print small (renderer); left, see Needs shared fix
 
 ## G4_Read_and_plot_coordinates
 - [fraction-slash] warm4 box 2 "3/8 + 2/8 =" drawn in an SVG (eqs) with a slash -> replaced (see practice-level)
@@ -44,7 +44,7 @@
 - [wording-sped-ell] check A "Where is the origin?" -> "Circle the origin."; Tiny item "Is Tiny right?" -> "+ Write Yes or No."
 - [tools] gridmap rows kept as problem tools were replaced by coordgrid with each problem's points (plot: true where students plot); [support] support cards on 20 problems + 4 warm-up notes (warm4_guides + each box's guide)
 - answers recomputed ((2, 4), A/(9, 4), (7, 4)/(9, 4), (2, 4)/(2, 8), D (2, 7), No (5, 4), A (1, 7) B (6, 9) C (8, 2), Q, (x, 5), (7, 8), D (1, 5), (2, 6), (6, 3)): correct. CCSS gap (label blank axes, 5.G.A.1) belongs to G5_The_first_quadrant; none listed for this id.
-- [layout-fill] half-width grids print small (renderer); left
+- half-width grids print small (renderer); left, see Needs shared fix
 
 ## G4_Recognise_equivalent_fractions
 - [fraction-slash] warm4 box 2 "1/4 = [ ]/8" (blank numerator, not stacked) -> replaced (see repeat)
@@ -64,8 +64,9 @@
 ## G4_Roman_numerals_to_1000
 - [repeat] exit 1 "Write 974" repeated I Do 2 (974) -> 683 (DCLXXXIII); exit 2 "CD, DC" repeated I Do 1 -> DCX = 610, CDX = 410; You Do TF "CD = 400" repeated I Do 1 -> "CDL = 450" (True); notes and Guide D exits updated
 - [practice-level] warm4 box 1: 7 × 12 -> 7 × 8 = 56; box 4: 3,708 − 1,495 -> 605 − 287 = 318
+- [omission] We Do had 3 problems (rule: 4) -> added We Do 4 "Write 456 in Roman numerals" (CD, L, VI: CDLVI) with notes, support and tools
 - [wording-sped-ell] "What is XV? Circle." / "What is IX? Circle." -> "Circle the number for XV / IX."; "Which is 444? Circle." -> "Circle 444 in Roman numerals."; warm "A right angle is ? degrees. Circle." -> "Circle the size of a right angle."; book problem "How many pages are left?" -> "Find the pages left."
-- [tools] generic pvchart rows (no number) -> Roman numeral key table, place value chart with each problem's number, part-whole with its parts, column method for 465 − 150 (the "roman" builder tool is not built yet, so not used); [support] support cards on 20 problems + 4 warm-up notes (warm4_guides + each box's guide)
+- [tools] generic pvchart rows (no number) -> Roman numeral key table, place value chart with each problem's number, part-whole with its parts, column method for 465 − 150 (the "roman" builder tool is not built yet, so not used); [support] support cards on 19 problems + 4 warm-up notes (warm4_guides + each box's guide)
 - answers recomputed (15, 300 + 40 + 6, 9, 600 / 400, CMLXXIV, 250 / 90, CCXXXVIII, False XCIX, 40 / 60, CCC / D, 700 / 900, CDXLIV, T T F, <, 315, 10 / 40, DCLXXXIII, 610 / 410): correct. No CCSS code, no gaps listed.
 
 ## G4_Round_to_1_decimal_place
@@ -74,7 +75,7 @@
 - [wording-sped-ell] check B "Circle it." for a Yes / No -> "Circle Yes or No."
 - [tools] number lines kept but now set per problem with the number marked; added place value chart (O, t, h) and decimal grid with the number; 3,086.157 chart with Th to th columns; [support] support cards on 20 problems + 4 warm-up notes (warm4_guides + each box's guide)
 - answers recomputed (4.15, Yes, 5, 3.7, 3.5, 7.0, 5.6, 3.8, False 34.0, 10.7, 2.3, 8.6, 4.3 / 7.9, 2.45 2.54 2.49, 3,086.2, 1.7 L, 4.25 and 4.34, False 10.0, 6.5, 8.5): correct. CCSS test item (3,086.157 to the nearest tenth) present.
-- [layout-fill] check A number line prints small (check cells cap pictures at 22 mm; renderer)
+- check A number line prints small (check cells cap pictures at 22 mm; renderer), see Needs shared fix
 
 ## G4_Round_to_nearest_10_100_or_1000
 - [omission] the 3 I Do problems had no answer boxes (students "write it with me") -> boxes added (nearest 10 / 100 / 1,000 lines for 62 and 2,755; one box for 3,500); now 5 pages + 2 Extra Practice
@@ -95,3 +96,13 @@
 - [wording-sped-ell] check C "What is halfway ...?" -> "Find halfway ..."; We Do 3 "Which is ...? Circle." -> "Round 82,519 to the nearest 1,000. Circle the answer."; You Do 5 -> "Circle the number that rounds to ..."; eggs "How many boxes? Explain." -> "Find how many boxes it needs."
 - [tools] lesson tool key "rounding" does not exist -> "compare"; number lines now labeled with both multiples and halfway and the number marked, one per place for the 4-place items; [support] support cards on 20 problems + 4 warm-up notes (warm4_guides + each box's guide)
 - answers recomputed (20,000, 500,000, 25,000, 400,000, 400,000, 700,000, 547,600 / 548,000 / 550,000 / 500,000, 83,000, False 9 boxes, 200,000, 60,000 / 190,000, 600,000 / 500,000, 432,400 / 432,000 / 430,000 / 400,000, 275,600, True / False, 550,000 and 649,999, 96 / 108 / 9, 400,000 / 360,000, 765,000): correct. CCSS NBT Q5 item (one 6-digit number to 4 places) present as a 4-line frame (We Do 2, You Do 4).
+
+## Needs shared fix
+- render_site.py: L["warm4_guides"] is not read anywhere; the sheet view reads each warm4 box's own `guide` (render_site.py `gp[f'warm-{i}']` uses `w.get('guide')`). b06 defs set both. Proposed: read L["warm4_guides"][i] when a box has no guide.
+- render_sheet2.py `_num_space` / half-width cells: pictures in half-width You Do / Extra cells (line graphs, timetables, coordinate grids) print at about 40 mm, much smaller than the cell, and check cells cap pictures at 22 mm (hmax=22), so a check graph or number line is hard to read for SPED. Proposed: let half-cell pictures grow into the free height of the cell (fill rule), and allow a check picture up to the row height.
+- render_site.py drops problems as "slides only (Extra Practice PDF full)" without any check_layout FAIL or WARN (seen on line graphs We Do 3 and 4 before the fix). Proposed: check_layout should FAIL (or at least WARN) when a problem is on no paper.
+- player (guide panel): a steps string written "1. ... 2. ..." is split at every full stop ("1 ×", "2. 5 ×"); b06 defs turn them into lists (def-side). Proposed: the shared helper (lessons._gd) could turn numbered step strings into <ol> for every lesson.
+- tool "roman" (Roman numeral builder) is in the fixed tool list but not built (no player code), so Roman numerals lesson does not use it.
+- unrelated, seen while rendering: defs/g4_subtract_fractions.py fails to import (NameError: name 'conv' is not defined), so that lesson is skipped by render_site.py.
+
+COUNTS reviewed=12 found=42 fixed=42 by type: math=1, picture-mismatch=3, count-mismatch=0, unanswerable=3, wording-sped-ell=11, teacher-notes=1, omission=3, fraction-slash=2, money=0, layout-overflow=0, layout-fill=2, layout-pages=0, work-area=0, ccss-test-type=0, spelling-style=2, repeat=6, other=0, practice-level=8 (lessons; 13 items), support=12 (lessons; 237 problems + 48 warm-up notes), tools=12 (lessons)
