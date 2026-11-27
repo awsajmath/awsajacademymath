@@ -240,3 +240,7 @@ Do these together with round 7 (R7.md) and QA wave 3 (QA3.md); those sessions st
     to print or save as PDF. Parts: Warm-up / prerequisites, Lesson (student sheet), Extra Practice, Teacher wording
     (lesson / Extra Practice; Cards or Table). Presets: "Lesson only" (no warm-up, no Extra Practice), "Everything",
     or tick any mix. One combined document opens in a new tab.
+
+## 27 Nov — Best tools per problem (Tim)
+"for each lesson we need to identify the 2-3 best tools for each problem and have them automatically appear on the teacher guide side bar to open. Note- some of the best tools might not even be built OR conceived yet. But these are the best tools for pedagogy for teaching, visualising, and bridging student understanding."
+Plan: tool catalogue (existing + planned with build specs) in lessons/_kit/tools_catalog.py; per-problem `best=[...]` (2–3, ranked) in `_gd`; "Best tools" row at the top of the guide side bar (planned tools as greyed "coming soon" chips); build-priority report of planned tools. Infrastructure + 3 pilot lessons on branch besttools; then a wave assigns best tools to every lesson (brief: lessons/_kit/handoff/team/BESTTOOLS.md).
