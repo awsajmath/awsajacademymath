@@ -26,7 +26,7 @@ while true; do
   git diff --cached --quiet || git commit -qm "Update publish check cache
 
 $T"
-  for b in r7 pl1 ut1 dc1 qw1 qw2 qw3 qw4 qw5 qw6 qw7; do
+  for b in r7 r8 pl1 ut1 dc1 qw1 qw2 qw3 qw4 qw5 qw6 qw7; do
     git rev-parse -q --verify origin/$b >/dev/null || continue
     [ "$(git rev-list --count HEAD..origin/$b)" = 0 ] && continue
     if git merge -q --no-edit -m "Merge $b (round 7 / QA wave 3)
