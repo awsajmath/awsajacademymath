@@ -24,7 +24,7 @@
 - [repeat] exit 2 (circle 3 of 8 balls, 5 not circled) had the same numbers as We Do 2 (3 of 8 apples) -> circle 4 of 9 balls, 5 not circled; note and guide exit line updated
 - [teacher-notes] tools: "bear" and "frog" are not picture-counter kinds -> teddy / counters; red-and-yellow cube problems now open picture counters with the exact red and yellow cubes; ten frame 6 red 3 yellow as 2-color dot card; exit 1 and 2 had no tools -> added
 - [other] Learn word "count out" has no Arabic in the word bank -> not fixed: shared wordbank.py (see Needs shared fix)
-- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded
+- [support] support cards on 18 problems + 4 warm4_guides; tools preloaded
 - [practice-level] warm-up box 1: count 4 apples (today's skill) -> 3 + 1 (within 5)
 
 ## K_Describe_turns
@@ -96,5 +96,13 @@
 - [repeat] exit 1 (three 10-counters, 30) was the same as We Do 3, exit 2 (5-counter to the 5 dh coin) the same as You Do ★★ -> exit five 2-counters (10) and a 1-dot counter to the 1 dh coin; notes and guide exits updated
 - [teacher-notes] We Do 3 tool was a ten frame with frames 3 (the tool takes 1 or 2) -> bundles 3 tens + hundred square in 10s; exit notes had no tools -> added
 - [other] Learn word "counter" has no Arabic in the word bank -> not fixed: shared wordbank.py
-- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (dot card with the value, money tool with the coins, hundred square in the counting step; no 2 dh coin: 2s use equal groups)
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded (dot card with the value, money tool with the coins, hundred square in the counting step; no 2 dh coin: 2s use equal groups)
 - [practice-level] warm-up box 4: money (today's strand) -> 3 + 2 (within 5)
+
+## Needs shared fix
+- lessons/_kit/wordbank.py: no Arabic for the Learn words "count out" (K_Count_objects_from_a_larger_group) and "counter" (K_Unitising); add entries, e.g. count out = عدّ (ʿadd) / counter = عدّاد or قطعة عدّ (qit'at ʿadd), so the vocab box shows Arabic.
+- render_html.py slides: an exit / problem slide with a picture plus 3 multiple-choice options wraps the choices and cuts the last one at the slide bottom (K_Describe_turns exit 1 "c) full turn"); fit or scale the choices row.
+- render_sheet2.py: a full-width Extra Practice cell with a short picture (K_Compare_groups_by_matching Extra 7, 3 cats to draw under) draws the picture small; let a write-in picture grow to the cell height.
+- Not mine but seen: defs/k_describe_position_left_and_right.py fails to import (S() got an unexpected keyword argument 'ptools'), so render_site skips it (another reviewer's lesson).
+
+COUNTS reviewed=14 found=44 fixed=39 by type: math=1, picture-mismatch=1, count-mismatch=0, unanswerable=0, wording-sped-ell=2, teacher-notes=13, omission=4, fraction-slash=0, money=0, layout-overflow=0, layout-fill=7 (5 fixed), layout-pages=1, work-area=0, ccss-test-type=1, spelling-style=0, repeat=11, other=3 (0 fixed: shared); support=261 problems + 56 warm4_guides (14 lessons), practice-level=2, tools=preloaded on every problem and warm-up box (all 14 lessons; 9 tool fixes counted under teacher-notes)
