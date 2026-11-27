@@ -808,7 +808,7 @@
     };
     function draw(reset) {
       if (reset) { st.rev = {}; showH = cfg && cfg.hundreds != null; setup(); }
-      const HW = showH ? 360 : 0, HX = 20, TX = HX + HW + (showH ? 20 : 0), TW = 580, OX = TX + TW + 30, OW = 260, W = OX + OW + 10;
+      const HW = showH ? 380 : 0, HX = 20, TX = HX + HW + (showH ? 20 : 0), TW = 580, OX = TX + TW + 30, OW = 260, W = OX + OW + 10;
       const hper = 2, per = 4, oper = 10;
       const rows = Math.max(showH ? 3 : 1, Math.ceil(t / per), Math.ceil(o / oper));
       const H = 50 + rows * 150;
@@ -816,18 +816,37 @@
       g += `<rect x="${TX}" y="10" width="${TW}" height="${H}" rx="10" fill="#eef5ff" stroke="#9bb" stroke-width="2"/>` +
         `<rect x="${OX}" y="10" width="${OW}" height="${H}" rx="10" fill="#fff6e6" stroke="#cba" stroke-width="2"/>` +
         T(TX + TW / 2, 34, 'Tens', 28) + T(OX + OW / 2, 34, 'Ones', 28);
-      if (showH) {   // the hundreds bucket: bundles of 100 drop in, the number on the bucket counts them
-        const bx = HX + 30, bw = HW - 60, by = 120, bh = Math.max(330, H - 170);
-        g += T(HX + HW / 2, 34, 'Hundreds', 28) +
-          `<path d="M${bx + bw * 0.25} ${by} A ${bw * 0.25} 60 0 0 ${bx + bw * 0.75} ${by}" fill="none" stroke="#6b7c93" stroke-width="5"/>` +
-          `<path d="M${bx} ${by} L${bx + bw} ${by} L${bx + bw - 40} ${by + bh} L${bx + 40} ${by + bh} Z" fill="#dfe9fb" stroke="#1f5fbf" stroke-width="4"/>` +
-          `<ellipse cx="${bx + bw / 2}" cy="${by}" rx="${bw / 2}" ry="14" fill="#c9d9f5" stroke="#1f5fbf" stroke-width="4"/>`;
-        for (let k = 0; k < h; k++) {   // bundles stack inside the bucket, small
-          const cx = bx + 30 + (k % 2) * 125, cy = by + 26 + Math.floor(k / 2) * 50;
-          g += `<g class="tk-bundle" data-h="${k}" transform="translate(${cx} ${cy}) scale(0.5)">${hundred(0, 0)}</g>`;
+      if (showH) {   // the hundreds bucket: each bundle of 100 drops in; the label on the bucket shows the value (200)
+        const cx0 = HX + HW / 2, bw = HW - 50, bx = cx0 - bw / 2, by = 150, bh = Math.max(300, H - 170), inset = 34;
+        const val = (h * 100).toLocaleString('en-US');
+        g += T(cx0, 34, 'Hundreds', 28) +
+          `<defs><linearGradient id="tkPail" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#9fb8e6"/><stop offset=".35" stop-color="#e8f0ff"/><stop offset=".6" stop-color="#c3d5f5"/><stop offset="1" stop-color="#7f9fd8"/></linearGradient>` +
+          `<linearGradient id="tkPailIn" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#5d7fb8"/><stop offset="1" stop-color="#8fb0e6"/></linearGradient></defs>` +
+          // handle
+          `<path d="M${bx + 8} ${by + 4} C ${bx + 8} ${by - 70}, ${bx + bw - 8} ${by - 70}, ${bx + bw - 8} ${by + 4}" fill="none" stroke="#56657a" stroke-width="6" stroke-linecap="round"/>` +
+          `<circle cx="${bx + 8}" cy="${by + 6}" r="7" fill="#56657a"/><circle cx="${bx + bw - 8}" cy="${by + 6}" r="7" fill="#56657a"/>` +
+          // body (tapered) with ribs
+          `<path d="M${bx} ${by} L${bx + bw} ${by} L${bx + bw - inset} ${by + bh} Q ${cx0} ${by + bh + 16} ${bx + inset} ${by + bh} Z" fill="url(#tkPail)" stroke="#1f4f9f" stroke-width="4" stroke-linejoin="round"/>` +
+          `<path d="M${bx + inset * 0.12} ${by + 26} L${bx + bw - inset * 0.12} ${by + 26}" stroke="#1f4f9f" stroke-opacity=".35" stroke-width="3"/>` +
+          `<path d="M${bx + inset * 0.9} ${by + bh - 18} L${bx + bw - inset * 0.9} ${by + bh - 18}" stroke="#1f4f9f" stroke-opacity=".35" stroke-width="3"/>` +
+          // opening (inside dark) + rim
+          `<ellipse cx="${cx0}" cy="${by}" rx="${bw / 2}" ry="16" fill="url(#tkPailIn)"/>`;
+        // bundles stand up in the bucket, sticking out above the rim (back row first)
+        for (let k = 0; k < h; k++) {
+          const col = k % 2, row = Math.floor(k / 2), sc = 0.55;
+          const x = bx + 34 + col * (bw - 68 - 220 * sc) + (row % 2) * 10, y = by - 32 - row * 13;
+          g += `<g class="tk-bundle" data-h="${k}" transform="translate(${x} ${y}) scale(${sc})">${hundred(0, 0)}</g>`;
         }
-        g += `<circle cx="${HX + HW / 2}" cy="${by + bh - 46}" r="40" fill="#1f5fbf"/>` + T(HX + HW / 2, by + bh - 34, String(h), 40, '#fff') +
-          T(HX + HW / 2, by + bh + 38, `${h} hundred${h === 1 ? '' : 's'} = ${(h * 100).toLocaleString('en-US')}`, 24);
+        g += `<path d="M${bx} ${by} A ${bw / 2} 16 0 0 0 ${bx + bw} ${by}" fill="none" stroke="#1f4f9f" stroke-width="5"/>` +
+          `<path d="M${bx} ${by} L${bx + inset * 0.2} ${by + 60}" stroke="#1f4f9f" stroke-width="0"/>` +
+          // front of the bucket covers the lower part of the bundles
+          `<path d="M${bx + 1} ${by + 2} A ${bw / 2} 16 0 0 0 ${bx + bw - 1} ${by + 2} L${bx + bw - 3} ${by + 40} L${bx + 3} ${by + 40} Z" fill="url(#tkPail)"/>` +
+          `<path d="M${bx} ${by} A ${bw / 2} 16 0 0 0 ${bx + bw} ${by}" fill="none" stroke="#1f4f9f" stroke-width="5"/>`;
+        // the label plate on the bucket: the value, big
+        const lw = Math.min(bw - 2 * inset - 10, 60 + val.length * 34), ly = by + bh * 0.45;
+        g += `<rect x="${cx0 - lw / 2}" y="${ly - 50}" width="${lw}" height="92" rx="14" fill="#fff" stroke="#1f4f9f" stroke-width="4"/>` +
+          T(cx0, ly - 4, val, 64, '#1f4f9f') +
+          T(cx0, ly + 92, `${h} hundred${h === 1 ? '' : 's'}`, 26, '#1f3550');
       }
       for (let k = 0; k < t; k++) g += `<g class="tk-bundle" data-b="${k}">${ten(TX + 22 + (k % per) * 140, 70 + Math.floor(k / per) * 150)}</g>`;
       for (let k = 0; k < o; k++) g += stick(OX + 20 + (k % oper) * 22, 70 + Math.floor(k / oper) * 150);
