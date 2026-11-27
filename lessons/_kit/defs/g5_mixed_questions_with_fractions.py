@@ -1,0 +1,192 @@
+"""G5 · Mixed questions with fractions.
+Sources: WRM Y6 Autumn Block 4 (Fractions B) Step 5 teaching slides, worksheet, TA pre-teach and its Guide D teaching
+guide (Curriculum Hub). Pictures are redrawn: plain rectangles with stacked fraction side lengths (perimeter and area)
+and fraction bars. The CCSS test type (word problems that multiply fractions and mixed numbers: half of 2 1/4 cups,
+3/4 of 5/6 of an hour) is added in We Do and You Do.
+Built by year batch yb37 in the new design (warm4, intros, tools, test formats, work grids)."""
+from defs._yb37 import (_gd, fr, frs, big, calc, Wm, lines, yes_no, mc, tf_rows, choices, warm_guide, big_boxes, finish,
+                        pick)
+from defs._yb37_g5 import rect_pic
+
+L = dict(
+    id="G5_Mixed_questions_with_fractions", warm_h=30, check_h=46,
+    tools=["fractionbar", "barmodel", "mixedfrac", "grid"],
+    grade="Grade 5",
+    title="Mixed questions with fractions",
+    ican="I can choose the operation and solve problems with fractions.",
+    ccss="5.NF.B.6",
+    wrm="WRM Year 6 · Autumn Block 4 · Step 5",
+    student_intro="In this lesson we will choose +, −, × or ÷ and solve problems with fractions.",
+    warm4=[
+        calc("63 ÷ 9 =", "7", "Divide", "fluency"),
+        Wm(f'Find the answer.{big("3/4 ÷ 3 = {F}")}', "1/4", "3/4 ÷ 3 = ___", "Fractions", "last week"),
+        Wm(f'4, 7, 10, 13, ...<br>Write the next term.{big("{B}")}', "16 (add 3)", "4, 7, 10, 13. Write the next term.", "Sequences", "last month"),
+        calc("2.5 × 4 =", "10", "Decimals", "last term"),
+    ],
+    prereq=[
+        dict(q=big("2/3 + 2/3 = {B}"), a="4/3 = 1 1/3", slide="2/3 + 2/3 = ___"),
+        dict(q=big("2/3 × 3 = {B}"), a="6/3 = 2", slide="2/3 × 3 = ___"),
+        dict(q=big("1/2 × 3/5 = {F}"), a="3/10", slide="1/2 × 3/5 = ___"),
+    ],
+    intro=dict(
+        vocab=[("operation", "+, −, × or ÷"), ("perimeter", "the distance all around a shape"), ("area", "the space inside a shape: length × width")],
+        svg=rect_pic((2, 3, 5), (1, 3, 10)),
+        rule="Read the question. Choose the operation first. Then use the rule. × and ÷ come before + and −, unless there are brackets. “of” means ×.",
+        stem="First I choose ___. Then I use the rule for ___.",
+    ),
+    ido=[
+        dict(wide=True, prompt="Find the perimeter of the rectangle.", svg=rect_pic((2, 3, 5), (1, 3, 10), fs=32),
+             work=frs("2 3/5 + 1 3/10 = {B} m", "Perimeter = {B} m"), a="3 9/10 m. 7 4/5 m (3 9/10 × 2)."),
+        dict(wide=True, prompt="Find the answers. Do × before +.", work=frs("(2/3 + 2/3) × 3 = {B}", "2/3 + 2/3 × 3 = {B}"),
+             a="4 (4/3 × 3 = 12/3). 2 2/3 (2/3 + 2)."),
+    ],
+    wedo=[
+        dict(prompt="A rectangle is 3/4 m long and 2/3 m wide. Find the area.", svg=rect_pic((None, 3, 4), (None, 2, 3), w=240, h=130, fs=32),
+             work=fr("3/4 × 2/3 = {F} m²"), a="6/12 = 1/2 m²"),
+        dict(prompt="Rice: 1 1/2 cups. Omar makes 1/2 of the recipe. How much rice does he need?",
+             work=fr("1/2 × 1 1/2 = {F} cups"), a="3/4 cup"),
+        dict(prompt="Find the answer.", work=fr("(2/3 + 2/3) ÷ 3 = {F}"), a="4/9 (4/3 ÷ 3)"),
+        dict(prompt="Half of a half of a half is an eighth. True or false? Explain.",
+             work=f'<p class="frame">{pick("True", "False")}</p>' + lines(1), a="True: 1/2 × 1/2 × 1/2 = 1/8."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Find the answer.", work=fr("2/5 × 3 = {B}"), a="6/5 = 1 1/5"),
+        dict(stars=1, prompt="Find the answer.", work=fr("3/4 ÷ 3 = {F}"), a="1/4"),
+        dict(stars=1, prompt="Find the answer.", work=fr("1/2 × 3/5 = {F}"), a="3/10"),
+        dict(stars=2, prompt="A recipe needs 2 1/4 cups of flour. Mona makes 1/2 of the recipe. How much flour does she need?",
+             work=fr("1/2 × 2 1/4 = {B} cups"), a="1 1/8 cups (9/4 × 1/2 = 9/8)"),
+        dict(stars=2, prompt="Omar reads for 5/6 of an hour. He reads a comic for 3/4 of that time. What fraction of an hour is the comic?",
+             work=fr("3/4 × 5/6 = {F}"), a="15/24 = 5/8 of an hour"),
+        dict(stars=2, prompt="A square has sides of 3/4 m. What is its perimeter? Circle one.", work=mc(["3 m", "3/16 m", "1 1/2 m", "9/16 m"]),
+             a="a) 3 m (3/4 × 4)"),
+        dict(stars=3, wide=True, work=True, multistep=True,
+             prompt="A class has 24 children. 2/3 of the children are boys. 1/4 of the boys wear glasses. How many boys wear glasses?",
+             a="2/3 × 24 = 16 boys. 1/4 × 16 = 4 boys wear glasses."),
+        dict(stars=3, prompt="Circle True or False for each one.", wide=True,
+             work=tf_rows("2/3 + 2/3 × 3 = 4", "(2/3 + 2/3) × 3 = 4", "1/9 > 1/12"), a="False (2 2/3). True. True."),
+    ],
+    exit=[
+        dict(wide=True, prompt="A rectangle is 1 1/2 m long and 3/4 m wide. Find the perimeter.", work=fr("Perimeter = {B} m"),
+             a="4 1/2 m (1 1/2 + 3/4 = 2 1/4; 2 1/4 × 2)"),
+        dict(wide=True, prompt="Find the answer. Do × before +.", work=fr("2/3 + 2/3 × 3 = {B}"), a="2 2/3"),
+    ],
+)
+
+L["guide_src"] = "Guide D · WRM Y6 · Autumn · Block 4 · Step 5 · Mixed questions with fractions"
+L["guide_url"] = ""
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>A mixed fraction problem is solved by choosing the operation first, then using the rule for it in the right order: “First I choose ___. Then I use the rule for ___.”</p>
+<div class="dnm"><b>Do not miss:</b> no new method. Read the words: “of” means ×, “shares” means ÷, “perimeter” means add all the sides. × and ÷ come before + and −, unless there are brackets.</div>
+<h4>Key model</h4><p>A rectangle with fraction side lengths; a fraction bar for “of”.</p>
+<h4>Avoid</h4><p>Re-teaching each rule from scratch. Working left to right without checking the order.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: division facts (fluency), fraction ÷ integer (last week), sequences (last month), decimals × (last term).</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>2/3 + 2/3 = 4/3 = 1 1/3.</li><li>2/3 × 3 = 2.</li><li>1/2 × 3/5 = 3/10.</li></ul>
+<div class="dnm"><b>Gate:</b> if + and × of fractions are not secure, reteach them with fraction bars before the mixed questions.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>operation</b> = +, −, × or ÷</li><li><b>perimeter</b> = the distance all around a shape</li><li><b>area</b> = the space inside: length × width</li></ul>
+<h4>Teacher words</h4><ul><li>“What is the question asking? Which operation?”</li><li>“Which part do we do first?”</li></ul>
+<h4>Routine</h4><p>Read → underline the key word → choose the operation → use the rule → check: does the answer make sense?</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Perimeter: add 2 sides, then double: 7 4/5 m.</li><li>Brackets first, then × before +: 4 and 2 2/3.</li></ol>
+<h4>Watch for</h4><ul><li><b>Adding only 2 sides:</b> “Walk all the way around the rectangle.”</li><li><b>Left to right for 2/3 + 2/3 × 3:</b> “× comes first.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>A names the operation and why. B works it out. Swap.</p>
+<h4>Watch for</h4><ul><li><b>Half of 1 1/2 = 1 1/4:</b> “Halve the whole and the fraction: change 1 1/2 to 3/2 first.”</li></ul>
+<h4>If stuck</h4><p>Draw a bar model for the story before choosing the operation.</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips on every desk. The class problem has grid paper: write both steps.</p>
+<h4>Skip if overloaded</h4><p>Protect: one × word problem and one problem with the order of operations. Leave the ★★★ problems until those are secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Perimeter of 1 1/2 m by 3/4 m: 4 1/2 m. Chooses + and applies it.</li><li>2/3 + 2/3 × 3 = 2 2/3: × before +.</li></ul>
+<h4>Show call</h4><p>Show (2/3 + 2/3) × 3 and 2/3 + 2/3 × 3 side by side. “Why are the answers different?” (Order of operations.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“First I choose ___. Then I use the rule for ___.” “The word ___ tells me to ___.”</p><h4>Support</h4><p>Fraction strips, a card with the order of operations, grid paper.</p>""",
+}
+L["warm_guide"] = warm_guide("Multiplication chart for box 1; fraction strips for box 2; a number line for box 3; place value chart for box 4.")
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: operation, perimeter and area.",
+                       point="The rules are not new. The question tells us which rule: perimeter means add all the sides, area and “of” mean ×, “share” means ÷.",
+                       ell="Make a key word chart: of = ×, share = ÷, perimeter = add all sides, area = length × width. Frame: “First I choose ___.”",
+                       student="“First I choose ×. Then I use the rule for multiplying fractions.” Choral, partner, alone.",
+                       tier2="Give a card with the 4 operations; students point to one before they start.",
+                       watch="Students who start calculating before choosing. Response: “Stop. What is the question asking?”")
+for p, g in zip(L["prereq"], [
+    _gd(intro="In this problem we add 2 thirds and 2 thirds.", point="Same denominator: add the numerators: 4/3 = 1 1/3.", say="“2 thirds and 2 more thirds is how many thirds?”",
+        ell="Frame: “2 thirds + 2 thirds = ___ thirds.”", tier2="Fraction strips: 4 thirds.", watch="Writing 4/6. Response: “Thirds plus thirds are still thirds.”",
+        tools=[{"k": "mixedfrac", "num": 4, "den": 3}]),
+    _gd(intro="In this problem we multiply 2 thirds by 3.", point="3 groups of 2 thirds is 6 thirds = 2.", say="“3 lots of 2 thirds.”",
+        ell="Frame: “3 groups of 2 thirds is ___ thirds.”", tier2="Fraction strips: 3 groups of 2 thirds.", watch="Writing 6/9. Response: “Only the number of thirds changes.”",
+        tools=[{"k": "fractionbar", "den": 3, "shaded": 6, "bars": 2}]),
+    _gd(intro="In this problem we multiply 2 fractions.", point="Half of 3 fifths is 3 tenths: multiply the numerators and the denominators.", say="“Half of 3 fifths. Split every fifth in half.”",
+        ell="Frame: “1/2 of 3/5 is ___.”", tier2="Bar of 5, 3 shaded; split every part in 2.", watch="Writing 4/7 (adding). Response: “× fractions: multiply top and bottom.”",
+        stuck="Gate: if + and × of fractions are not secure, reteach with bars first.", tools=[{"k": "fractionbar", "den": 10, "shaded": 3}]),
+]): p["guide"] = g
+for p, g in zip(L["ido"], [
+    _gd(intro="In this problem we find the perimeter of a rectangle.", point="Perimeter is all the way around: 2 sides + 2 sides. Add a long side and a short side, then double: 7 4/5 m.",
+        steps="1. Perimeter means add all the sides. 2. 2 3/5 + 1 3/10: make tenths: 2 6/10 + 1 3/10 = 3 9/10. 3. Double it: 7 18/10 = 7 4/5 m.",
+        say="“Walk around the rectangle with your finger. How many sides?”", student="“First I choose +. Then I add the wholes and the fractions.”",
+        ell="Gesture: trace around the shape. Frame: “Perimeter is the distance around.”", tier2="Label all 4 sides of the rectangle first.",
+        watch="Adding only 2 sides (3 9/10 m). Response: “Walk all the way around. 4 sides.”", tools=[{"k": "mixedfrac", "whole": 3, "num": 9, "den": 10}]),
+    _gd(intro="In this problem we see why the order matters.", point="Brackets first: 4/3 × 3 = 4. No brackets: × first: 2/3 × 3 = 2, then 2/3 + 2 = 2 2/3.",
+        steps="1. Line 1: brackets first: 2/3 + 2/3 = 4/3. Then × 3 = 12/3 = 4. 2. Line 2: × first: 2/3 × 3 = 2. Then + 2/3 = 2 2/3.",
+        say="“Same numbers, different order, different answer.”", student="“× comes before +, unless there are brackets.”",
+        ell="Point to the brackets: “Do this first.”", tier2="Circle the part to do first in a color.",
+        watch="Working left to right in line 2 (answer 4). Response: “No brackets: × comes before +.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(intro="In this problem we find the area of a rectangle.", point="Area = length × width: 3/4 × 2/3 = 6/12 = 1/2 m².", say="“Area means the space inside. Which operation?”",
+        ell="Frame: “Area = length × width.”", tier2="Draw a square cut into 4 columns and 3 rows; shade 3 by 2.",
+        watch="Adding (17/12). Response: “Area: multiply.”", tools=[{"k": "array", "rows": 3, "cols": 4}]),
+    _gd(intro="In this problem we find half of 1 1/2 cups.", point="“of” means ×. 1 1/2 = 3/2, and 1/2 × 3/2 = 3/4 cup.", say="“Half of 1 and a half. Change it to halves first.”",
+        ell="Pre-teach “recipe” and “cups”. Frame: “1/2 of ___ is ___.”", tier2="Draw 1 1/2 bars; halve them.",
+        watch="Writing 1/2 × 1 1/2 = 1 1/4 (halving only the fraction). Response: “Halve the whole cup too.”", tools=[{"k": "mixedfrac", "whole": 1, "num": 1, "den": 2}]),
+    _gd(intro="In this problem we do the brackets first, then divide.", point="(2/3 + 2/3) = 4/3. 4/3 ÷ 3 = 4/9: split every third into 3.", say="“Brackets first. Then ÷ 3.”",
+        ell="Frame: “First I ___. Then I ___.”", tier2="Bar model: 4 thirds, split every third into 3.", watch="Writing 4/1. Response: “Divide makes it smaller: multiply the denominator.”",
+        tools=[{"k": "fractionbar", "den": 9, "shaded": 4}]),
+    _gd(intro="In this problem we check a statement and explain.", point="Half of a half is a quarter. Half of a quarter is an eighth: 1/2 × 1/2 × 1/2 = 1/8.", say="“Fold a strip in half 3 times.”",
+        ell="Frame: “It is true because ___.”", tier2="Fold a paper strip 3 times and count the parts.", watch="Saying 1/6 (adding denominators). Response: “Fold it and count: 8 parts.”",
+        tools=[{"k": "fractionbar", "den": 8, "shaded": 1}]),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(intro="In this problem we multiply a fraction by 3.", point="★ 3 groups of 2 fifths = 6 fifths = 1 1/5.",
+        steps="1. Multiply the numerator: 2 × 3 = 6. 2. Keep fifths: 6/5. 3. Change to a mixed number: 1 1/5.",
+        tell="“× an integer: only the numerator changes.”", ell="Frame: “3 groups of 2 fifths is ___ fifths.”", tier2="Fraction strips: 3 groups of 2 fifths.",
+        watch="Writing 6/15. Response: “The parts are still fifths.”", tools=[{"k": "mixedfrac", "num": 6, "den": 5}]),
+    _gd(intro="In this problem we divide 3 quarters by 3.", point="★ The numerator shares: 3 quarters ÷ 3 = 1 quarter.",
+        steps="1. Can 3 share into 3? Yes. 2. 3 ÷ 3 = 1. 3. Keep quarters: 1/4.",
+        tell="“÷: is the answer smaller?”", ell="Frame: “3 quarters shared by 3 is ___ quarter.”", tier2="3 quarter strips in 3 piles.",
+        watch="Writing 3/12 and stopping. Response: “3/12 is right too. Can you simplify? 1/4.”", tools=[{"k": "fractionbar", "den": 4, "shaded": 3}]),
+    _gd(intro="In this problem we multiply 2 fractions.", point="★ Half of 3 fifths: multiply numerators and denominators: 3/10.",
+        steps="1. Multiply the numerators: 1 × 3 = 3. 2. Multiply the denominators: 2 × 5 = 10. 3. Write 3/10.",
+        tell="“The answer is smaller than 3/5.”", ell="Frame: “1/2 of 3/5 is ___.”", tier2="Bar of 5 split into halves.",
+        watch="Writing 4/7. Response: “× fractions: multiply, do not add.”", tools=[{"k": "fractionbar", "den": 10, "shaded": 3}]),
+    _gd(intro="In this problem we find half of 2 1/4 cups.", point="★★ “of” means ×. 2 1/4 = 9/4. 1/2 × 9/4 = 9/8 = 1 1/8 cups.",
+        steps="1. Change 2 1/4 to 9/4. 2. Multiply: 1/2 × 9/4 = 9/8. 3. Change to a mixed number: 1 1/8 cups.",
+        tell="“Change the mixed number to an improper fraction first.”", ell="Pre-teach “recipe” and “flour”. Frame: “Half of ___ is ___.”",
+        tier2="Mixed number tool: 2 1/4 as 9 quarters, then halve.", watch="Writing 1 1/8 as 1 1/4 or 2 1/8 (halving one part). Response: “Halve the whole number too.”",
+        tools=[{"k": "mixedfrac", "whole": 2, "num": 1, "den": 4}]),
+    _gd(intro="In this problem we find 3/4 of 5/6 of an hour.", point="★★ “of that time” means ×: 3/4 × 5/6 = 15/24 = 5/8 of an hour.",
+        steps="1. Write 3/4 × 5/6. 2. Multiply the numerators: 15. 3. Multiply the denominators: 24. 4. Simplify: 5/8.",
+        tell="“The comic is part of the reading time, so it is less than 5/6.”", ell="Frame: “3/4 of 5/6 is ___.”", tier2="Bar of 6, 5 shaded; split every part into 4.",
+        watch="Adding (8/10). Response: “of means ×.”", tools=[{"k": "fractionbar", "den": 24, "shaded": 15}]),
+    _gd(intro="In this problem we choose the perimeter of a square.", point="★★ A square has 4 equal sides: 3/4 × 4 = 12/4 = 3 m.",
+        steps="1. Perimeter: add all 4 sides. 2. 4 sides of 3/4: 3/4 × 4 = 12/4. 3. 12/4 = 3. 4. Circle a.",
+        tell="“Look out: 9/16 is the area, not the perimeter.”", ell="Read the 4 choices aloud.", tier2="Draw the square and label all 4 sides.",
+        watch="Circling 9/16 (area). Response: “Perimeter is around the outside: add the sides.”", tools=[{"k": "mixedfrac", "num": 12, "den": 4}]),
+    _gd(intro="In this problem we solve a 2-step class problem.", point="★★★ Step 1: 2/3 of 24 = 16 boys. Step 2: 1/4 of 16 = 4 boys wear glasses.",
+        steps="1. Find the boys: 24 ÷ 3 × 2 = 16. 2. Find the boys with glasses: 16 ÷ 4 = 4. 3. Answer: 4 boys.",
+        tell="“There are 2 steps. Write each step on the grid.”", ell="Pre-teach “glasses”. Frame: “First I find ___. Then I find ___.”",
+        tier2="Bar model on the grid: 24 in 3 parts, then 16 in 4 parts.", watch="Finding 1/4 of 24 (6). Response: “1/4 of the boys, not of the class.”",
+        reveals="Chains 2 fraction-of steps. Skip if overloaded.", tools=[{"k": "barmodel", "mode": "share", "total": 24, "groups": 3, "each": "?"}]),
+    _gd(intro="In this problem we check if each statement is true.", point="★★★ No brackets: × first, so 2/3 + 2/3 × 3 = 2 2/3, not 4. With brackets it is 4. 1/9 > 1/12 because ninths are bigger parts.",
+        steps="1. Find the part to do first. 2. Work it out. 3. Compare with the answer given. 4. Circle True or False.",
+        tell="“Check the order: brackets, then × and ÷, then + and −.”", ell="Teach True = right, False = not right.", tier2="Circle the first step in each line.",
+        watch="Calling line 1 true (left to right). Response: “× comes before +.”", reveals="Applies the order of operations to fractions."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(intro="In this problem we find a perimeter.", point="1 1/2 + 3/4 = 2 1/4; double it: 4 1/2 m.", reveals="Chooses + for perimeter and adds mixed numbers.",
+        ell="Read it aloud.", tier2="Allow a sketch of the rectangle.", watch="Writing 2 1/4 m (2 sides only). Note it; reteach perimeter."),
+    _gd(intro="In this problem we use the order of operations.", point="× first: 2/3 × 3 = 2; then 2/3 + 2 = 2 2/3.", reveals="Applies × before +.",
+        ell="Read it aloud. Point to the box.", tier2="Allow an order of operations card.", watch="Writing 4 (left to right). Note it; reteach the order."),
+]): p["guide"] = g
+big_boxes(L)
+finish(L)
+
+# warm-up slide text and answers go to the player as raw text: fractions in words, never a slash (Tim, 24 Nov)
+from defs._yb24 import fwords as _fw
+for _w in L["warm4"]:
+    _w["slide"], _w["a"] = _fw(_w["slide"]), _fw(_w["a"])
