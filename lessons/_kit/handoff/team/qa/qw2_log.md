@@ -65,6 +65,15 @@
 - [support] support cards on 20 problems + 4 warm4_guides; tools preloaded
 - practice level OK (8 + 2, 40 dh, 58/85, 60 + 30). MC test format present. Answers recomputed: correct. slashcheck 0.
 
+## G1_Add_two_2digit_across_10
+- [ccss-test-type] NBT Q7 column addition (2-digit + 1-digit with exchange, 2-digit + tens) missing -> wedo[3] (37 + 43 part-whole) -> column 36 + 27; youdo[5] (exchange yes/no, same as wedo[1] and exit[1]) -> columns 28 + 6 and 34 + 50; notes written
+- [practice-level] warm4 box 4: 57 + 30 (G1) -> 7 + 6 (= 13); Rotate line updated
+- [wording-sped-ell] 4 x "Work out", "What is 14?", "What mistake has Tiny made?", "What do you notice?", "What could the missing digits be?", "Do you agree?", "Will it need an exchange?", "How does Kim know?" -> Find / Write / Explain / Circle Yes or No
+- [layout-fill] check B and youdo[0] "[ ] ten [ ] ones" frames wrapped with a box alone -> two lines
+- [tools] tools loaded the ANSWER (pvchart 82 for 45 + 37, 62, 41, 63, 73 ...) and exits had none -> bundles for both addends + column with the problem's numbers
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded
+- answers recomputed: correct. slashcheck 0.
+
 # qw2 part 01 log (G1, 27 Nov)
 
 ## G1_Compare_volume_and_capacity
@@ -230,6 +239,14 @@ COUNTS reviewed=14 found=45 fixed=45 by type: math=0, picture-mismatch=1, count-
 - [support] support cards on 22 problems + 4 warm4_guides; tools preloaded
 - practice level: 8 + 7, 70 − 40 at K/Y1 level (unchanged)
 - answers recomputed (2-step: 18 − 6 = 12): correct. No CCSS gaps listed. slashcheck 0. audit 0, check_layout 0 FAIL (5 pages + 2 Extra).
+
+## G1_Find_change
+- [repeat] warm4 box 2 "How many 25 dh coins make QR 1?" (money = today's skill, the step it builds on) -> time "half past ___" (clock, 4)
+- [repeat] warm4 box 4 "40 + ___ = 100" (bonds to 100 = check B and the lesson's method; Y2 level) -> "Half of 14 =" (7); strands and warm tier2 updated
+- [tools] coins tool prices were plain numbers with notes only (30, 40, 72, 54 read as riyals; QR 6 written 600, QR 8 800, QR 40 4000) -> price strings "30 dh", "QR 6" ...; Huda gets a bar model 100 = 36 + 18 + ?; exit tools added
+- [omission] We Do 4 (Tiny), You Do 3 (56 dh count on) and You Do 6 (QR 50) are "slides only (Extra Practice PDF full)" although Extra page 2 is two thirds empty -> not fixed: renderer packing (see Needs shared fix)
+- [support] support cards on 22 problems + 4 warm4_guides; tools preloaded
+- answers recomputed (7, 72, 70, QR 4, 55, 65, 60, QR 2, 44, 28, 36, QR 10, 64, 54 -> 46, 60, 35): correct. No CCSS gaps listed. slashcheck 0. audit 0, check_layout 0 FAIL (5 pages + 2 Extra).
 
 # qw2 part03 log (G1, 27 Nov)
 
@@ -548,4 +565,10 @@ COUNTS reviewed=14 found=50 fixed=49 by type: math=0, picture-mismatch=1, count-
 - [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (bar models per step, play QR notes and dh coins, number lines for change, column 64 − 28 / 47 + 26 / 61 − 37, compare bars 18 vs 9)
 - [other] the planner keeps We Do 4 and You Do 6 on slides only (sheet 5/5 + Extra 2/2 full) -> not fixed: caps reached
 - answers recomputed: correct (27, 13, 4; 10, 39 dh; 8, False 25 dh, 76, 36; 10, 25/15, 9/1, 73, b) 25 dh, 24, 4, 9; 45/25, 13/7). No CCSS gaps listed. slashcheck TOTAL 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra).
+
+## G1_Use_a_place_value_chart
+- [tools] exits had no tools -> bundles 4 tens 7 ones + pvchart 47; pvchart 60
+- [layout-fill] I Do 3 (write the digits for 4 rods) prints a small chart in its half cell -> not fixed: wide=True pushed the sheet to 6 pages; reverted (renderer sizing)
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (pvchart T/O with each number, bundles tens/ones, 100 square tens, column 15 − 4, ten frames)
+- answers recomputed: correct (26, 4/3, 70; 53, 25 drawn, 40; 32, 47 drawn, No 75; 62, 26, 9, 36 drawn, 94, b) 81, T T F, Yes 63; 47, 60). Practice level: 8 + 5, 3 tens 4 ones, 15 − 4, count in tens (K). No CCSS gaps listed. slashcheck TOTAL 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra).
 

@@ -64,3 +64,9 @@
 - [support] support cards on 21 problems + 4 warm4_guides; tools preloaded (bar models per step, play QR notes and dh coins, number lines for change, column 64 − 28 / 47 + 26 / 61 − 37, compare bars 18 vs 9)
 - [other] the planner keeps We Do 4 and You Do 6 on slides only (sheet 5/5 + Extra 2/2 full) -> not fixed: caps reached
 - answers recomputed: correct (27, 13, 4; 10, 39 dh; 8, False 25 dh, 76, 36; 10, 25/15, 9/1, 73, b) 25 dh, 24, 4, 9; 45/25, 13/7). No CCSS gaps listed. slashcheck TOTAL 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra).
+
+## G1_Use_a_place_value_chart
+- [tools] exits had no tools -> bundles 4 tens 7 ones + pvchart 47; pvchart 60
+- [layout-fill] I Do 3 (write the digits for 4 rods) prints a small chart in its half cell -> not fixed: wide=True pushed the sheet to 6 pages; reverted (renderer sizing)
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (pvchart T/O with each number, bundles tens/ones, 100 square tens, column 15 − 4, ten frames)
+- answers recomputed: correct (26, 4/3, 70; 53, 25 drawn, 40; 32, 47 drawn, No 75; 62, 26, 9, 36 drawn, 94, b) 81, T T F, Yes 63; 47, 60). Practice level: 8 + 5, 3 tens 4 ones, 15 − 4, count in tens (K). No CCSS gaps listed. slashcheck TOTAL 0. Audit 0, check_layout 0 FAIL (5 + 2 Extra).

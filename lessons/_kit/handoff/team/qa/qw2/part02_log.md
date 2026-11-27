@@ -69,3 +69,11 @@
 - [support] support cards on 22 problems + 4 warm4_guides; tools preloaded
 - practice level: 8 + 7, 70 − 40 at K/Y1 level (unchanged)
 - answers recomputed (2-step: 18 − 6 = 12): correct. No CCSS gaps listed. slashcheck 0. audit 0, check_layout 0 FAIL (5 pages + 2 Extra).
+
+## G1_Find_change
+- [repeat] warm4 box 2 "How many 25 dh coins make QR 1?" (money = today's skill, the step it builds on) -> time "half past ___" (clock, 4)
+- [repeat] warm4 box 4 "40 + ___ = 100" (bonds to 100 = check B and the lesson's method; Y2 level) -> "Half of 14 =" (7); strands and warm tier2 updated
+- [tools] coins tool prices were plain numbers with notes only (30, 40, 72, 54 read as riyals; QR 6 written 600, QR 8 800, QR 40 4000) -> price strings "30 dh", "QR 6" ...; Huda gets a bar model 100 = 36 + 18 + ?; exit tools added
+- [omission] We Do 4 (Tiny), You Do 3 (56 dh count on) and You Do 6 (QR 50) are "slides only (Extra Practice PDF full)" although Extra page 2 is two thirds empty -> not fixed: renderer packing (see Needs shared fix)
+- [support] support cards on 22 problems + 4 warm4_guides; tools preloaded
+- answers recomputed (7, 72, 70, QR 4, 55, 65, 60, QR 2, 44, 28, 36, QR 10, 64, 54 -> 46, 60, 35): correct. No CCSS gaps listed. slashcheck 0. audit 0, check_layout 0 FAIL (5 pages + 2 Extra).

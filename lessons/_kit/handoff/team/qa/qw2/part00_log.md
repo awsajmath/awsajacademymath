@@ -62,3 +62,12 @@
 - [tools] generic tools (hundred square 1 to 100, number lines with no jump, ten frame 7 for a 4-line list, exit lines with no jump) -> each problem's own start, jump and bond
 - [support] support cards on 20 problems + 4 warm4_guides; tools preloaded
 - practice level OK (8 + 2, 40 dh, 58/85, 60 + 30). MC test format present. Answers recomputed: correct. slashcheck 0.
+
+## G1_Add_two_2digit_across_10
+- [ccss-test-type] NBT Q7 column addition (2-digit + 1-digit with exchange, 2-digit + tens) missing -> wedo[3] (37 + 43 part-whole) -> column 36 + 27; youdo[5] (exchange yes/no, same as wedo[1] and exit[1]) -> columns 28 + 6 and 34 + 50; notes written
+- [practice-level] warm4 box 4: 57 + 30 (G1) -> 7 + 6 (= 13); Rotate line updated
+- [wording-sped-ell] 4 x "Work out", "What is 14?", "What mistake has Tiny made?", "What do you notice?", "What could the missing digits be?", "Do you agree?", "Will it need an exchange?", "How does Kim know?" -> Find / Write / Explain / Circle Yes or No
+- [layout-fill] check B and youdo[0] "[ ] ten [ ] ones" frames wrapped with a box alone -> two lines
+- [tools] tools loaded the ANSWER (pvchart 82 for 45 + 37, 62, 41, 63, 73 ...) and exits had none -> bundles for both addends + column with the problem's numbers
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded
+- answers recomputed: correct. slashcheck 0.
