@@ -1,0 +1,194 @@
+"""G1 · Use a place value chart.
+Sources: WRM Y2 Autumn Block 1 (Place value) Step 4 teaching slides, worksheet, answers, true or false, TA pre-teach and
+its Guide D teaching guide (Curriculum Hub). Pictures are our own: a Tens | Ones chart with tens rods and ones cubes
+(base 10, not place value counters yet, as WRM says), charts with digits, empty charts to draw in, base 10 laid flat.
+Year build yb61 (25 Nov)."""
+from lessons import yes_no, lines
+from defs._yb61 import (fr, frs, big, calc, Wm, vis, choices, tf_rows, big_boxes, finish, N, attach, finish_warm, guide, gd, nc, mc)
+from defs._cc_b1 import col
+from defs._yb61_b import pvc, hrods
+from defs._k_w09 import trk
+
+BU = lambda t, o: {"k": "bundles", "tens": t, "ones": o}
+PV = lambda n: {"k": "pvchart", "cols": ["T", "O"], "digits": n}
+TO = "{B} tens and {B} ones"
+NUM = "The number is {B}."
+
+
+def chart(t, o, **k):
+    return pvc(t, o, kind="base10", **k)
+
+
+def digits(t, o):
+    return pvc(kind=None, digits=(t, o), body_h=0, cw=90)
+
+
+WARM4 = [
+    calc("8 + 5 =", "13", "Add", "fluency"),
+    Wm(f'How many tens? How many ones?{vis(nc(hrods(3, 4)))}{fr(TO)}', "3 tens and 4 ones", "How many tens? How many ones?", "Tens and ones", "last week"),
+    Wm(f'Subtract.{vis(col(15, "−", 4, fs=58))}', "11", "15 − 4 in a column", "Subtract", "last month"),
+    Wm(f'Count in tens.{vis(trk([10, 20, 30, None], cell=80, h=70))}', "40", "Count in tens: 10, 20, 30, ___", "Count in tens", "last term"),
+]
+
+L = dict(
+    id="G1_Use_a_place_value_chart", warm_h=30, check_h=46,
+    tools=["bundles", "pvchart", "hundred", "numberline"],
+    grade="Grade 1",
+    title="Use a place value chart",
+    ican="I can show a number in a place value chart. I write 1 digit in each column.",
+    ccss="1.NBT.B.2",
+    wrm="WRM Year 2 · Autumn Block 1 · Step 4",
+    prereq=[
+        dict(q=big("2 tens and 6 ones is {B}"), a="26", slide="2 tens and 6 ones is ___"),
+        dict(q=big("43 is {B} tens and {B} ones"), a="4 tens and 3 ones", slide="43 is ___ tens and ___ ones"),
+        dict(q=f'Count in tens.{vis(trk([50, 60, None], cell=80, h=70))}', a="70", slide="Count in tens: 50, 60, ___"),
+    ],
+    intro=dict(
+        vocab=[("place value chart", "a chart with a column for tens and a column for ones"), ("column", "an up and down part of the chart"),
+               ("digit", "one number symbol from 0 to 9")],
+        svg=chart(6, 4, digits=(6, 4)),
+        rule="Rods go in the Tens column. Cubes go in the Ones column. Write 1 digit in each column.",
+        stem="There are ___ tens and ___ ones. The number is ___.",
+    ),
+    ido=[
+        dict(wide=True, prompt="Complete the sentences.", svg=chart(5, 3), work=frs(TO, NUM), a="5 tens and 3 ones. 53."),
+        dict(prompt="Draw base 10 to show 25.", svg=pvc(kind=None, body_h=260, cw=170), a="2 rods in Tens. 5 cubes in Ones."),
+        dict(prompt="Write the digits in the chart.", svg=chart(4, 0, digits=(None, None)), work=fr(NUM), a="4 in Tens, 0 in Ones. 40."),
+    ],
+    wedo=[
+        dict(prompt="Complete the sentences.", svg=digits(3, 2), work=frs(TO, NUM), a="3 tens and 2 ones. 32."),
+        dict(prompt="Draw base 10 to show 47.", svg=pvc(kind=None, body_h=260, cw=170), a="4 rods in Tens. 7 cubes in Ones."),
+        dict(prompt="Ron writes 70 in the Tens column. Is Ron correct? Explain.", svg=chart(7, 5), work=yes_no() + lines(1),
+             a="No. Write 7 in Tens, not 70. The 7 means 7 tens. The number is 75."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Complete the sentences.", svg=chart(6, 2), work=frs(TO, NUM), a="6 tens and 2 ones. 62."),
+        dict(stars=1, prompt="What number is shown?", svg=chart(2, 6, digits=(2, 6)), work=big("{B}"), a="26"),
+        dict(stars=1, prompt="Complete the sentences.", svg=digits(0, 9), work=frs(TO, NUM), a="0 tens and 9 ones. 9."),
+        dict(stars=2, prompt="Draw base 10 to show 36.", svg=pvc(kind=None, body_h=260, cw=170), a="3 rods in Tens. 6 cubes in Ones."),
+        dict(stars=2, prompt="There are 9 tens and 4 ones. Write the digits.", svg=pvc(kind=None, digits=(None, None), body_h=0, cw=90), work=fr(NUM),
+             a="9 in Tens, 4 in Ones. 94."),
+        dict(stars=2, prompt="Which number has 8 tens and 1 one? Circle it.", work=mc(["18", "81", "80"]), a="b) 81"),
+        dict(stars=3, wide=True, prompt="Circle True or False for each one.",
+             work=tf_rows("In 64, the 6 is 6 tens.", "In 40, the 0 shows no ones.", "3 tens and 5 ones is 53."),
+             a="True. True. False (it is 35)."),
+        dict(stars=3, prompt="Ron has 3 ones and 6 tens. Tiny says the number is 63. Is Tiny correct? Explain.",
+             svg=pvc(kind=None, digits=(None, None), body_h=0, cw=90), work=yes_no() + lines(1), a="Yes. 6 tens and 3 ones is 63. The tens digit comes first."),
+    ],
+    exit=[
+        dict(wide=True, prompt="Complete the sentences.", svg=chart(4, 7), work=frs(TO, NUM), a="4 tens and 7 ones. 47."),
+        dict(wide=True, prompt="Write 60 in the chart.", svg=pvc(kind=None, digits=(None, None), body_h=0, cw=90), a="6 in Tens, 0 in Ones."),
+    ],
+)
+L["student_intro"] = "In this lesson we will show numbers in a place value chart. Tens go in the Tens column. Ones go in the Ones column."
+
+L["guide_src"] = "Guide D · WRM Y2 · Autumn · Block 1 · Step 4 · Use a place value chart"
+L["guide_url"] = "https://drive.google.com/file/d/1yxnClJ4Pz2I8Fv-2ruKVLSRbgGvLXlSo/view"
+L["guide"] = guide(
+    one="A place value chart puts tens in the Tens column and ones in the Ones column, 1 digit in each: “There are ___ tens and ___ ones. The number is ___.”",
+    dnm="Each column holds 1 digit (0 to 9). The column tells the value: write 2 for 2 tens, not 20. No ones: write 0 in Ones.",
+    model="A Tens | Ones chart mat with base 10: rods under Tens, cubes under Ones, then the digits under them.",
+    avoid="Place value counters (later). Writing the whole number in one column. Writing 20 for 2 tens.",
+    strands=["add (fluency)", "tens and ones (last week)", "subtract in a column (last month)", "count in tens (last term)"],
+    checks=["2 tens and 6 ones is 26.", "43 is 4 tens and 3 ones.", "Count in tens: 50, 60, 70."],
+    gate="if students cannot say how many tens and ones are in a base 10 picture, stop. Go back to the last step with rods and cubes.",
+    vocab=[("place value chart", "a chart with a column for tens and a column for ones"), ("column", "an up and down part of the chart"),
+           ("digit", "one number symbol from 0 to 9")],
+    words=["“Which column does this piece go in?”", "“What does the digit ___ show?”", "“How does the chart show the number?”",
+           "“What do we write if there are no ones?”"],
+    routine="Place it → say the column → count it → write the digit.",
+    route=["Base 10 for 64: what does the 6 show? The 4?", "Put rods under Tens, cubes under Ones.", "Draw base 10 in the chart.",
+           "Write the digit for each column (2, not 20).", "0 as a placeholder: 40.", "Same digits in the same columns: same number."],
+    ido_watch=["<b>Writes 20 for 2 tens:</b> “The column says tens. Write just the digit: 2.”", "<b>Leaves the Ones column empty for 40:</b> “No ones. Write 0.”"],
+    talk="Partner A puts base 10 in the chart. Partner B says “There are ___ tens and ___ ones. The number is ___.” Swap.",
+    wedo_watch=["<b>Agrees with Ron (70 in Tens):</b> “Count the rods: 7. The column already says tens.”", "<b>Draws 47 cubes:</b> “Use rods for tens: 4 rods.”"],
+    stuck="Forced choice: “Does this rod go in Tens or Ones?” Do the Tens column first, cover the Ones column.",
+    indep="Check every student's first ★ problem within 2 minutes. Chart mats and base 10 on the tables. Read each question aloud.",
+    skip="Protect: put base 10 in the right column and write the digit. Leave the ★★★ problems until the chart is secure.",
+    exits=["47 from rods and cubes: reads a chart.", "60 with a 0 in Ones: uses 0 as a placeholder."],
+    show="Show a chart with 4 rods in Tens and nothing in Ones. “What digits do we write? Why a 0?” (40: 0 ones.)",
+    stems="“There are ___ tens and ___ ones.” “The number is ___.” “The digit ___ shows ___ tens.” “I write 0 because there are no ones.”",
+    support="Tens | Ones chart mats, base 10 rods and cubes, digit cards.",
+)
+finish_warm(L, WARM4, "Ten frames for box 1; touch each rod and cube for box 2; base 10 for box 3; a hundred square for box 4.")
+L["learn_guide"] = gd(intro="In this part we learn 3 words: place value chart, column, digit.",
+                      point="The column gives the digit its value. The 6 in the Tens column is 6 tens (60); the 4 in the Ones column is 4 ones. So we write only 1 digit in each column.",
+                      ell="Point to each column and say its name. Gesture up and down for “column”. Hold up a digit card for “digit”. Choral, partner, alone.",
+                      student="“There are 6 tens and 4 ones. The number is 64.”",
+                      tier2="A chart mat on the desk. Rods first, under Tens. Then cubes, under Ones. Then a digit card under each column.",
+                      watch="Writing 60 in the Tens column. Response: “1 digit in each column. How many rods? 6.”")
+
+attach(L, {
+    "prereq": [
+        N("In this problem we read base 10.", "2 rods are 2 tens (20) and 6 cubes are 6 ones, so the number is 26.",
+          ["Count the rods in tens: 10, 20.", "Count on the cubes: 21 ... 26.", "Write 26."], "Frame: “2 tens and 6 ones is 26.”",
+          "Real rods and cubes.", "Writing 8 (counted all pieces as ones). Response: “Each rod is 10.”", tools=[BU(2, 6)]),
+        N("In this problem we count tens and ones.", "4 rods and 3 cubes: 4 tens and 3 ones.",
+          ["Count the rods: 4.", "Count the cubes: 3.", "Write 4 and 3."], "Frame: “There are 4 tens and 3 ones.”",
+          "Rods and cubes to touch.", "Swapping tens and ones. Response: “Rods are tens.”",
+          stuck="Gate: if tens and ones are not secure, go back to the last step.", tools=[BU(4, 3)]),
+        N("In this problem we count in tens.", "Each ten is 10 more: 50, 60, 70.", ["Say 50, 60.", "Add 1 more ten: 70.", "Write 70."],
+          "Choral count in tens.", "Point on a hundred square down a column.", "Writing 61. Response: “We count in tens, not ones.”",
+          tools=[{"k": "hundred", "multiples": 10}]),
+    ],
+    "ido": [
+        N("In this problem we read a chart.", "5 rods in the Tens column are 5 tens; 3 cubes in Ones are 3 ones: 53.",
+          ["Count the rods in Tens: 5.", "Count the cubes in Ones: 3.", "Say the number: 53.", "Write it."], "Frame: “There are 5 tens and 3 ones. The number is 53.”",
+          "Chart mat with base 10.", "Writing 35. Response: “Tens first: how many rods?”", say="“How does the chart show the number?”", tools=[BU(5, 3), PV(53)]),
+        N("In this problem we draw base 10.", "25 is 2 tens and 5 ones: 2 rods in Tens, 5 cubes in Ones.",
+          ["Say 25: 2 tens and 5 ones.", "Draw 2 rods in Tens.", "Draw 5 cubes in Ones.", "Check: 10, 20, 21 ... 25."],
+          "Frame: “25 is 2 tens and 5 ones.”", "Place real base 10 first, then draw.", "Drawing 25 cubes. Response: “Use rods for the tens.”",
+          say="“Which column does this piece go in?”", tools=[BU(2, 5)]),
+        N("In this problem we write a 0.", "4 rods and no cubes: 4 tens, 0 ones. The 0 holds the Ones place, so the number is 40.",
+          ["Count the rods: 4. Write 4 in Tens.", "Count the cubes: 0. Write 0 in Ones.", "The number is 40."],
+          "Frame: “I write 0 because there are no ones.”", "Chart mat: point to the empty Ones column.",
+          "Writing 4 only. Response: “Is 4 the same as 40?”", say="“What do we write if there are no ones?”", tools=[BU(4, 0), PV(40)]),
+    ],
+    "wedo": [
+        N("In this problem we read digits in a chart.", "The 3 is in Tens, so it is 3 tens; the 2 is in Ones: 32.",
+          ["Read the Tens digit: 3.", "Read the Ones digit: 2.", "Say 32."], "Frame: “There are 3 tens and 2 ones.”",
+          "Build 32 with base 10 on the chart.", "Saying 23. Response: “Which column is first?”", tools=[PV(32)]),
+        N("In this problem we draw 47.", "47 is 4 tens and 7 ones: 4 rods and 7 cubes.",
+          ["Say: 4 tens and 7 ones.", "Draw 4 rods in Tens.", "Draw 7 cubes in Ones."], "Frame: “47 is 4 tens and 7 ones.”",
+          "Partners place base 10, then draw.", "Drawing 7 rods. Response: “Which digit is the tens?”", tools=[BU(4, 7)]),
+        N("In this problem we check Ron's chart.", "The column already says tens, so 7 tens is the digit 7. Writing 70 would be 70 tens.",
+          ["Count the rods: 7.", "Write 7 in Tens.", "Count the cubes: 5.", "Ron is not correct: 75."], "Frame: “Ron is not correct because ___.”",
+          "Point to the heading “Tens”.", "Agreeing with Ron. Response: “How many digits go in a column?”", tools=[BU(7, 5), PV(75)]),
+    ],
+    "youdo": [
+        N("In this problem we read a chart.", "★ 6 rods and 2 cubes: 62.", "1. Count the rods: 6. 2. Count the cubes: 2. 3. Write 62.",
+          "Frame: “There are 6 tens and 2 ones.”", "Chart mat and base 10.", "Writing 26. Response: “Tens first.”",
+          tell="“Count the rods first.”", tools=[BU(6, 2)]),
+        N("In this problem we read digits.", "★ 2 in Tens, 6 in Ones: 26.", "1. Read Tens: 2. 2. Read Ones: 6. 3. Write 26.",
+          "Frame: “The number is 26.”", "Build it with base 10.", "Writing 62. Response: “Which column comes first?”",
+          tell="“Read the Tens column first.”", tools=[PV(26)]),
+        N("In this problem the tens digit is 0.", "★ 0 tens and 9 ones: the number is 9.", "1. Tens: 0. 2. Ones: 9. 3. The number is 9.",
+          "Frame: “There are 0 tens and 9 ones.”", "Chart mat: no rods, 9 cubes.", "Writing 90. Response: “How many rods? 0.”",
+          tell="“0 tens means no rods.”", tools=[BU(0, 9)]),
+        N("In this problem we draw 36.", "★★ 3 rods in Tens, 6 cubes in Ones.", "1. Say 3 tens and 6 ones. 2. Draw 3 rods. 3. Draw 6 cubes.",
+          "Frame: “36 is 3 tens and 6 ones.”", "Place base 10 first.", "Drawing 36 cubes. Response: “Use rods.”",
+          tell="“Draw a rod as a long box.”", tools=[BU(3, 6)]),
+        N("In this problem we write digits.", "★★ 9 tens and 4 ones: write 9 in Tens and 4 in Ones: 94.", "1. Write 9 in Tens. 2. Write 4 in Ones. 3. The number is 94.",
+          "Frame: “The number is 94.”", "Digit cards on the chart mat.", "Writing 90 in Tens. Response: “1 digit in each column.”",
+          tell="“1 digit in each column.”", tools=[PV(94)]),
+        N("In this problem we choose the number.", "★★ 8 tens and 1 one is 81.", "1. Tens digit: 8. 2. Ones digit: 1. 3. Circle 81.",
+          "Read the 3 choices aloud.", "Build it with base 10.", "Circling 18. Response: “Where is the 8 in 18?”",
+          tell="“Find the tens digit first.”", tools=[BU(8, 1)]),
+        N("In this problem we check 3 sentences.", "★★★ The 6 in 64 is 6 tens; the 0 in 40 shows no ones; 3 tens and 5 ones is 35, not 53.",
+          "1. Read one sentence. 2. Build it. 3. Circle True or False.", "Teach True = right, False = not right.", "Base 10 for each one.",
+          "Calling the last one true. Response: “Build 3 tens and 5 ones. What number is it?”", tell="“Build it to check.”",
+          tools=[PV(35)], reveals="Separates digit and value. Skip if overloaded."),
+        N("In this problem we check what Tiny says.", "★★★ The ones are said first, but tens go first: 6 tens and 3 ones is 63. Tiny is correct.",
+          "1. Write 6 in Tens. 2. Write 3 in Ones. 3. Read: 63. 4. Tiny is correct.", "Frame: “Tiny is correct because ___.”",
+          "Base 10 on the chart mat.", "Writing 36. Response: “Which is the tens digit?”", tell="“Put each digit in its column first.”",
+          tools=[BU(6, 3)], reveals="Reads tens and ones in any order. Skip if overloaded."),
+    ],
+    "exit": [
+        N("In this problem we read a chart.", "4 tens and 7 ones: 47.", ["Count the rods.", "Count the cubes.", "Write the number."],
+          "Read it aloud once.", "No prompting.", "Writing 74. Note it: reteach tens first.", reveals="Reads a place value chart."),
+        N("In this problem we write 60.", "6 in Tens, 0 in Ones.", ["Say 6 tens and 0 ones.", "Write 6 and 0."],
+          "Read it aloud once.", "No prompting.", "Writing 60 in Tens. Note it for tomorrow's warm-up.", reveals="Uses 0 as a placeholder."),
+    ],
+})
+big_boxes(L)
+finish(L)

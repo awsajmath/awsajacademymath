@@ -904,6 +904,28 @@
    "ccss": "1.NBT.B.2"
   },
   {
+   "id": "G1_Related_facts",
+   "grade": "G1",
+   "title": "Related facts",
+   "path": "lessons/g1-related-facts/",
+   "sheet": "lessons/g1-related-facts/sheet.pdf",
+   "extra": "lessons/g1-related-facts/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 2 · Autumn Block 2 · Step 3",
+   "ccss": "1.OA.B.4, 1.NBT.C.4, 1.NBT.C.6"
+  },
+  {
+   "id": "G1_Shape_patterns_with_turns",
+   "grade": "G1",
+   "title": "Shape patterns with turns",
+   "path": "lessons/g1-shape-patterns-with-turns/",
+   "sheet": "lessons/g1-shape-patterns-with-turns/sheet.pdf",
+   "extra": "lessons/g1-shape-patterns-with-turns/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 2 · Summer Block 4 · Step 5",
+   "ccss": "1.G.A.1"
+  },
+  {
    "id": "G1_Word_problems_within_20_bar_models",
    "grade": "G1",
    "title": "Solve one-step word problems within 20 using bar models",
@@ -934,6 +956,17 @@
    "slides": 16,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 12",
    "ccss": "1.OA.C.6, 2.NBT.B.5"
+  },
+  {
+   "id": "G1_Subtract_across_10",
+   "grade": "G1",
+   "title": "Subtract across 10",
+   "path": "lessons/g1-subtract-across-10/",
+   "sheet": "lessons/g1-subtract-across-10/sheet.pdf",
+   "extra": "lessons/g1-subtract-across-10/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 2 · Autumn Block 2 · Step 10",
+   "ccss": "1.OA.C.6"
   },
   {
    "id": "G1_Subtract_from_a_10",
@@ -968,6 +1001,17 @@
    "ccss": "1.NBT.C.6, 2.NBT.B.5"
   },
   {
+   "id": "G1_Tell_the_time_to_5_minutes",
+   "grade": "G1",
+   "title": "Tell the time to 5 minutes",
+   "path": "lessons/g1-tell-the-time-to-5-minutes/",
+   "sheet": "lessons/g1-tell-the-time-to-5-minutes/sheet.pdf",
+   "extra": "lessons/g1-tell-the-time-to-5-minutes/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 2 · Summer Block 2 · Step 5",
+   "ccss": "2.MD.C.7"
+  },
+  {
    "id": "G1_Tell_time_past_the_hour",
    "grade": "G1",
    "title": "Tell time past the hour",
@@ -977,6 +1021,17 @@
    "slides": 19,
    "wrm": "WRM Year 2 · Summer Block 2 · Step 3",
    "ccss": "2.MD.C.7"
+  },
+  {
+   "id": "G1_Temperature",
+   "grade": "G1",
+   "title": "Temperature",
+   "path": "lessons/g1-temperature/",
+   "sheet": "lessons/g1-temperature/sheet.pdf",
+   "extra": "lessons/g1-temperature/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 2 · Spring Block 4 · Step 9",
+   "ccss": ""
   },
   {
    "id": "G1_The_2_times_table",
@@ -990,6 +1045,28 @@
    "ccss": "2.OA.C.3, 3.OA.C.7"
   },
   {
+   "id": "G1_The_5_and_10_times_tables",
+   "grade": "G1",
+   "title": "The 5 and 10 times-tables",
+   "path": "lessons/g1-the-5-and-10-times-tables/",
+   "sheet": "lessons/g1-the-5-and-10-times-tables/sheet.pdf",
+   "extra": "lessons/g1-the-5-and-10-times-tables/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 2 · Spring Block 1 · Step 17",
+   "ccss": "2.NBT.A.2, 2.OA.C.4"
+  },
+  {
+   "id": "G1_The_5_times_table",
+   "grade": "G1",
+   "title": "The 5 times-table",
+   "path": "lessons/g1-the-5-times-table/",
+   "sheet": "lessons/g1-the-5-times-table/sheet.pdf",
+   "extra": "lessons/g1-the-5-times-table/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 2 · Spring Block 1 · Step 15",
+   "ccss": "2.NBT.A.2, 2.OA.C.4"
+  },
+  {
    "id": "G1_Unit_fractions",
    "grade": "G1",
    "title": "Unit fractions",
@@ -1001,13 +1078,68 @@
    "ccss": "1.G.A.3"
   },
   {
+   "id": "G1_Use_a_place_value_chart",
+   "grade": "G1",
+   "title": "Use a place value chart",
+   "path": "lessons/g1-use-a-place-value-chart/",
+   "sheet": "lessons/g1-use-a-place-value-chart/sheet.pdf",
+   "extra": "lessons/g1-use-a-place-value-chart/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 2 · Autumn Block 1 · Step 4",
+   "ccss": "1.NBT.B.2"
+  },
+  {
+   "id": "G1_Use_arrays",
+   "grade": "G1",
+   "title": "Use arrays",
+   "path": "lessons/g1-use-arrays/",
+   "sheet": "lessons/g1-use-arrays/sheet.pdf",
+   "extra": "lessons/g1-use-arrays/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 2 · Spring Block 1 · Step 6",
+   "ccss": "2.OA.C.4, 1.OA.C.5"
+  },
+  {
+   "id": "G1_Use_lines_of_symmetry_to_complete_shapes",
+   "grade": "G1",
+   "title": "Use lines of symmetry to complete shapes",
+   "path": "lessons/g1-use-lines-of-symmetry-to-complete-shapes/",
+   "sheet": "lessons/g1-use-lines-of-symmetry-to-complete-shapes/sheet.pdf",
+   "extra": "lessons/g1-use-lines-of-symmetry-to-complete-shapes/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 2 · Autumn Block 3 · Step 6",
+   "ccss": "1.G.A.1, 4.G.A.3"
+  },
+  {
+   "id": "G1_Write_numbers_to_100_in_words",
+   "grade": "G1",
+   "title": "Write numbers to 100 in words",
+   "path": "lessons/g1-write-numbers-to-100-in-words/",
+   "sheet": "lessons/g1-write-numbers-to-100-in-words/sheet.pdf",
+   "extra": "lessons/g1-write-numbers-to-100-in-words/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 2 · Autumn Block 1 · Step 6",
+   "ccss": "1.NBT.A.1, 2.NBT.A.3"
+  },
+  {
+   "id": "G2_Add_10s_across_a_100",
+   "grade": "G2",
+   "title": "Add 10s across a 100",
+   "path": "lessons/g2-add-10s-across-a-100/",
+   "sheet": "lessons/g2-add-10s-across-a-100/sheet.pdf",
+   "extra": "lessons/g2-add-10s-across-a-100/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 3 · Autumn Block 2 · Step 7",
+   "ccss": "2.NBT.B.7"
+  },
+  {
    "id": "G2_Add_1s_across_a_10",
    "grade": "G2",
    "title": "Add 1s across a 10",
    "path": "lessons/g2-add-1s-across-a-10/",
    "sheet": "lessons/g2-add-1s-across-a-10/sheet.pdf",
    "extra": "lessons/g2-add-1s-across-a-10/extra.pdf",
-   "slides": 20,
+   "slides": 21,
    "wrm": "WRM Year 3 · Autumn Block 2 · Step 6",
    "ccss": "2.NBT.B.5"
   },
@@ -1023,6 +1155,17 @@
    "ccss": "2.NBT.B.7"
   },
   {
+   "id": "G2_Add_and_subtract_100s",
+   "grade": "G2",
+   "title": "Add and subtract 100s",
+   "path": "lessons/g2-add-and-subtract-100s/",
+   "sheet": "lessons/g2-add-and-subtract-100s/sheet.pdf",
+   "extra": "lessons/g2-add-and-subtract-100s/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 3 · Autumn Block 2 · Step 4",
+   "ccss": "2.NBT.B.7, 2.NBT.B.8"
+  },
+  {
    "id": "G2_Add_and_subtract_capacity_and_volume",
    "grade": "G2",
    "title": "Add and subtract capacity and volume",
@@ -1031,6 +1174,17 @@
    "extra": "lessons/g2-add-and-subtract-capacity-and-volume/extra.pdf",
    "slides": 18,
    "wrm": "WRM Year 3 · Spring Block 4 · Step 11",
+   "ccss": "3.MD.A.2"
+  },
+  {
+   "id": "G2_Add_and_subtract_mass",
+   "grade": "G2",
+   "title": "Add and subtract mass",
+   "path": "lessons/g2-add-and-subtract-mass/",
+   "sheet": "lessons/g2-add-and-subtract-mass/sheet.pdf",
+   "extra": "lessons/g2-add-and-subtract-mass/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 3 · Spring Block 4 · Step 6",
    "ccss": "3.MD.A.2"
   },
   {
