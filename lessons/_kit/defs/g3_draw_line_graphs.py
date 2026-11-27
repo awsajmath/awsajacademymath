@@ -37,7 +37,7 @@ def blank(xs, ymax, step, xt="", yt="", ynums=True, w=600, h=380, minor=1):
 WARM4 = [
     calc("7 × 3 =", "21", "Multiply facts", "fluency"),
     Wm(big("1 hour = {B} minutes"), "60", "1 hour = ___ minutes", "Time", "last week"),
-    calc("0.5 + 0.3 =", "0.8", "Decimals", "last month"),
+    calc("48 ÷ 6 =", "8", "Divide facts", "last month"),
     calc("618 − 245 =", "373", "Subtract", "last term"),
 ]
 
@@ -113,7 +113,7 @@ L["guide"] = guide(
     dnm="read the greatest value first, then choose a scale that reaches it with equal jumps. Plot across, then up. Join neighbor points with straight ruler lines, not a curve.",
     model="A table above a grid: point to one column, go across to the time, up to the value, mark a cross; then join with a ruler.",
     avoid="Joining freehand curves. Plotting before checking the scale. Scales with uneven jumps.",
-    strands=["multiply facts (fluency)", "time (last week)", "decimals (last month)", "subtract (last term)"],
+    strands=["multiply facts (fluency)", "time (last week)", "divide facts (last month)", "subtract (last term)"],
     checks=["Count in 10s.", "Count in 5s.", "100 ÷ 2 = 50."],
     gate="if reading a scale that goes up in 2s, 5s or 10s is not secure, read values off a 2s and a 10s scale first (TA pre-teach).",
     vocab=[("scale", "the numbers along the side"), ("axis", "the number line across or up the side"), ("plot", "mark a point: across, then up")],

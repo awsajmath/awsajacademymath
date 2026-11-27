@@ -1,0 +1,6159 @@
+{
+ "about": "PK-5 unit progression map for the unit tests (UNIT_TEST_DESIGN.md). One row per site unit (Units tab: grade > domain > core unit). strand/sub = the maths strand used for the vertical diagnostics; comes_from / flows_into = unit ids (grade.domain.num): the earlier and later units of the same strand through the grades, plus the cross-strand units it draws on (PREREQ in build_unit_map.py). Supplement units are tested with test_with. exam_items = coverage.json items the post-test mirrors.",
+ "generated_by": "lessons/_kit/handoff/team/tests/build_unit_map.py",
+ "strands": {
+  "counting": {
+   "label": "Counting & cardinality",
+   "subs": []
+  },
+  "place_value": {
+   "label": "Place value (incl. compare, round, negative numbers)",
+   "subs": []
+  },
+  "add_sub": {
+   "label": "Addition & subtraction",
+   "subs": []
+  },
+  "mult_div": {
+   "label": "Multiplication & division",
+   "subs": []
+  },
+  "fractions": {
+   "label": "Fractions",
+   "subs": []
+  },
+  "decimals": {
+   "label": "Decimals & percentages",
+   "subs": []
+  },
+  "algebra": {
+   "label": "Patterns, algebra & ratio",
+   "subs": []
+  },
+  "measurement": {
+   "label": "Measurement",
+   "subs": [
+    "length",
+    "mass_capacity",
+    "area_perimeter_volume",
+    "conversion"
+   ]
+  },
+  "money": {
+   "label": "Money",
+   "subs": []
+  },
+  "time": {
+   "label": "Time",
+   "subs": []
+  },
+  "data": {
+   "label": "Data & statistics",
+   "subs": []
+  },
+  "geometry": {
+   "label": "Geometry",
+   "subs": [
+    "shape",
+    "position"
+   ]
+  }
+ },
+ "units": [
+  {
+   "id": "PK.CC.1",
+   "grade": "PK",
+   "domain": "CC",
+   "domain_name": "Counting & Cardinality (readiness)",
+   "num": 1,
+   "name": "Match, Sort & Compare",
+   "kind": "core",
+   "strand": "counting",
+   "sub": null,
+   "also": [
+    "data"
+   ],
+   "weeks": [
+    "W01",
+    "W02"
+   ],
+   "other_weeks": [],
+   "steps": 7,
+   "built": 7,
+   "step_titles": [
+    "Match objects",
+    "Match pictures and objects",
+    "Identify a set",
+    "Sort objects to a type",
+    "Explore sorting techniques",
+    "Create sorting rules",
+    "Compare amounts"
+   ],
+   "ccss_grade": [
+    "K.CC.C.6",
+    "K.MD.B.3"
+   ],
+   "ccss_other": [],
+   "pacing_unit": null,
+   "domain_exam": null,
+   "exam_items": [],
+   "comes_from": [],
+   "flows_into": [
+    "PK.CC.2"
+   ]
+  },
+  {
+   "id": "PK.CC.2",
+   "grade": "PK",
+   "domain": "CC",
+   "domain_name": "Counting & Cardinality (readiness)",
+   "num": 2,
+   "name": "Numbers 1, 2 & 3",
+   "kind": "core",
+   "strand": "counting",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W04",
+    "W06"
+   ],
+   "other_weeks": [],
+   "steps": 6,
+   "built": 6,
+   "step_titles": [
+    "Find 1, 2 and 3",
+    "Subitise 1, 2 and 3",
+    "Represent 1, 2 and 3",
+    "1 more",
+    "1 less",
+    "Composition of 1, 2 and 3"
+   ],
+   "ccss_grade": [
+    "K.CC.A.3",
+    "K.CC.B.4",
+    "K.CC.B.5",
+    "K.OA.A.3"
+   ],
+   "ccss_other": [],
+   "pacing_unit": null,
+   "domain_exam": null,
+   "exam_items": [],
+   "comes_from": [
+    "PK.CC.1"
+   ],
+   "flows_into": [
+    "PK.CC.3"
+   ]
+  },
+  {
+   "id": "PK.CC.3",
+   "grade": "PK",
+   "domain": "CC",
+   "domain_name": "Counting & Cardinality (readiness)",
+   "num": 3,
+   "name": "Numbers 4 & 5",
+   "kind": "core",
+   "strand": "counting",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W07",
+    "W09"
+   ],
+   "other_weeks": [],
+   "steps": 7,
+   "built": 7,
+   "step_titles": [
+    "Find 4 and 5",
+    "Subitise 4 and 5",
+    "Represent 4 and 5",
+    "1 more",
+    "1 less",
+    "Composition of 4 and 5",
+    "Composition of 1 - 5"
+   ],
+   "ccss_grade": [
+    "K.CC.A.3",
+    "K.CC.B.4",
+    "K.CC.B.5",
+    "K.OA.A.3"
+   ],
+   "ccss_other": [],
+   "pacing_unit": null,
+   "domain_exam": null,
+   "exam_items": [],
+   "comes_from": [
+    "PK.CC.2"
+   ],
+   "flows_into": [
+    "PK.CC.4"
+   ]
+  },
+  {
+   "id": "PK.CC.4",
+   "grade": "PK",
+   "domain": "CC",
+   "domain_name": "Counting & Cardinality (readiness)",
+   "num": 4,
+   "name": "Numbers 0 to 5",
+   "kind": "core",
+   "strand": "counting",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W10",
+    "W12"
+   ],
+   "other_weeks": [],
+   "steps": 8,
+   "built": 8,
+   "step_titles": [
+    "Introduce zero",
+    "Find 0 to 5",
+    "Subitise 0 to 5",
+    "Represent 0 to 5",
+    "1 more",
+    "1 less",
+    "Composition",
+    "Conceptual subitising to 5"
+   ],
+   "ccss_grade": [
+    "K.CC.A.3",
+    "K.CC.B.4",
+    "K.CC.B.5",
+    "K.OA.A.3"
+   ],
+   "ccss_other": [],
+   "pacing_unit": null,
+   "domain_exam": null,
+   "exam_items": [],
+   "comes_from": [
+    "PK.CC.3"
+   ],
+   "flows_into": [
+    "PK.CC.5"
+   ]
+  },
+  {
+   "id": "PK.CC.5",
+   "grade": "PK",
+   "domain": "CC",
+   "domain_name": "Counting & Cardinality (readiness)",
+   "num": 5,
+   "name": "Numbers 6, 7 & 8; Doubles",
+   "kind": "core",
+   "strand": "counting",
+   "sub": null,
+   "also": [
+    "add_sub"
+   ],
+   "weeks": [
+    "W13",
+    "W18"
+   ],
+   "other_weeks": [],
+   "steps": 10,
+   "built": 10,
+   "step_titles": [
+    "Find 6, 7 and 8",
+    "Represent 6, 7 and 8",
+    "1 more",
+    "1 less",
+    "Composition of 6, 7 and 8",
+    "Make pairs-odd and even",
+    "Double to 8 (find a double)",
+    "Double to 8 (make a double)",
+    "Combine 2 groups",
+    "Conceptual subitising"
+   ],
+   "ccss_grade": [
+    "K.CC.A.3",
+    "K.CC.B.4",
+    "K.CC.B.5",
+    "K.OA.A.1",
+    "K.OA.A.2",
+    "K.OA.A.3"
+   ],
+   "ccss_other": [],
+   "pacing_unit": null,
+   "domain_exam": null,
+   "exam_items": [],
+   "comes_from": [
+    "PK.CC.4"
+   ],
+   "flows_into": [
+    "PK.CC.6"
+   ]
+  },
+  {
+   "id": "PK.CC.6",
+   "grade": "PK",
+   "domain": "CC",
+   "domain_name": "Counting & Cardinality (readiness)",
+   "num": 6,
+   "name": "Numbers 9 & 10; Bonds to 10",
+   "kind": "core",
+   "strand": "counting",
+   "sub": null,
+   "also": [
+    "add_sub"
+   ],
+   "weeks": [
+    "W20",
+    "W24"
+   ],
+   "other_weeks": [],
+   "steps": 13,
+   "built": 13,
+   "step_titles": [
+    "Find 9 and 10",
+    "Compare numbers to 10",
+    "Represent 9 and 10",
+    "Conceptual subitising to 10",
+    "1 more",
+    "1 less",
+    "Composition to 10",
+    "Bonds to 10 (2 parts)",
+    "Make arrangements of 10",
+    "Bonds to 10 (3 parts)",
+    "Doubles to 10 (find a double)",
+    "Doubles to 10 (make a double)",
+    "Explore even and odd"
+   ],
+   "ccss_grade": [
+    "K.CC.A.3",
+    "K.CC.B.4",
+    "K.CC.B.5",
+    "K.CC.C.6",
+    "K.CC.C.7",
+    "K.OA.A.1",
+    "K.OA.A.3",
+    "K.OA.A.4"
+   ],
+   "ccss_other": [],
+   "pacing_unit": null,
+   "domain_exam": null,
+   "exam_items": [],
+   "comes_from": [
+    "PK.CC.5"
+   ],
+   "flows_into": [
+    "PK.CC.7"
+   ]
+  },
+  {
+   "id": "PK.CC.7",
+   "grade": "PK",
+   "domain": "CC",
+   "domain_name": "Counting & Cardinality (readiness)",
+   "num": 7,
+   "name": "Numbers Beyond 10 (to 20 & Beyond)",
+   "kind": "core",
+   "strand": "counting",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W27",
+    "W28"
+   ],
+   "other_weeks": [],
+   "steps": 6,
+   "built": 6,
+   "step_titles": [
+    "Build numbers beyond 10 (10 -13)",
+    "Continue patterns beyond 10 (10-13)",
+    "Build numbers beyond 10 (14-20)",
+    "Continue patterns beyond 10 (14-20)",
+    "Verbal counting beyond 20",
+    "Verbal counting patterns"
+   ],
+   "ccss_grade": [
+    "K.CC.A.1",
+    "K.CC.A.2",
+    "K.CC.B.4",
+    "K.CC.B.5",
+    "K.NBT.A.1"
+   ],
+   "ccss_other": [],
+   "pacing_unit": null,
+   "domain_exam": null,
+   "exam_items": [],
+   "comes_from": [
+    "PK.CC.6"
+   ],
+   "flows_into": [
+    "K.CC.1",
+    "PK.OA.1"
+   ]
+  },
+  {
+   "id": "PK.CC.8",
+   "grade": "PK",
+   "domain": "CC",
+   "domain_name": "Counting & Cardinality (readiness)",
+   "num": 8,
+   "name": "Sharing & Grouping; Doubles",
+   "kind": "core",
+   "strand": "mult_div",
+   "sub": null,
+   "also": [
+    "add_sub"
+   ],
+   "weeks": [
+    "W32",
+    "W34"
+   ],
+   "other_weeks": [],
+   "steps": 6,
+   "built": 6,
+   "step_titles": [
+    "Explore sharing",
+    "Sharing",
+    "Explore grouping",
+    "Grouping",
+    "Even and odd sharing",
+    "Play with and build doubles"
+   ],
+   "ccss_grade": [
+    "K.OA.A.1"
+   ],
+   "ccss_other": [],
+   "pacing_unit": null,
+   "domain_exam": null,
+   "exam_items": [],
+   "comes_from": [
+    "PK.OA.1"
+   ],
+   "flows_into": [
+    "K.OA.3",
+    "PK.G.7"
+   ]
+  },
+  {
+   "id": "PK.OA.1",
+   "grade": "PK",
+   "domain": "OA",
+   "domain_name": "Operations & Algebraic Thinking (readiness)",
+   "num": 1,
+   "name": "Addition & Subtraction",
+   "kind": "core",
+   "strand": "add_sub",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W29",
+    "W29"
+   ],
+   "other_weeks": [],
+   "steps": 4,
+   "built": 4,
+   "step_titles": [
+    "Add more",
+    "How many did I add",
+    "Take away",
+    "How many did I take away"
+   ],
+   "ccss_grade": [
+    "K.OA.A.1",
+    "K.OA.A.2"
+   ],
+   "ccss_other": [],
+   "pacing_unit": null,
+   "domain_exam": null,
+   "exam_items": [],
+   "comes_from": [
+    "PK.CC.7"
+   ],
+   "flows_into": [
+    "K.OA.1",
+    "PK.CC.8",
+    "K.OA.3"
+   ]
+  },
+  {
+   "id": "PK.MD.1",
+   "grade": "PK",
+   "domain": "MD",
+   "domain_name": "Measurement & Data (readiness)",
+   "num": 1,
+   "name": "Mass & Capacity",
+   "kind": "core",
+   "strand": "measurement",
+   "sub": "mass_capacity",
+   "also": [],
+   "weeks": [
+    "W12",
+    "W13"
+   ],
+   "other_weeks": [],
+   "steps": 4,
+   "built": 4,
+   "step_titles": [
+    "Compare mass",
+    "Find a balance",
+    "Explore capacity",
+    "Compare capacity"
+   ],
+   "ccss_grade": [
+    "K.MD.A.1",
+    "K.MD.A.2"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Match, sort and compare (W01-W02)",
+   "domain_exam": null,
+   "exam_items": [],
+   "comes_from": [
+    "PK.G.1"
+   ],
+   "flows_into": [
+    "K.MD.2"
+   ]
+  },
+  {
+   "id": "PK.MD.2",
+   "grade": "PK",
+   "domain": "MD",
+   "domain_name": "Measurement & Data (readiness)",
+   "num": 2,
+   "name": "Length, Height & Time",
+   "kind": "core",
+   "strand": "measurement",
+   "sub": "length",
+   "also": [
+    "time"
+   ],
+   "weeks": [
+    "W18",
+    "W19"
+   ],
+   "other_weeks": [],
+   "steps": 6,
+   "built": 6,
+   "step_titles": [
+    "Explore length",
+    "Compare length",
+    "Explore height",
+    "Compare height",
+    "Talk about time",
+    "Order and sequence time"
+   ],
+   "ccss_grade": [
+    "K.MD.A.1",
+    "K.MD.A.2"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Match, sort and compare (W01-W02)",
+   "domain_exam": null,
+   "exam_items": [],
+   "comes_from": [],
+   "flows_into": [
+    "K.MD.1"
+   ]
+  },
+  {
+   "id": "PK.G.1",
+   "grade": "PK",
+   "domain": "G",
+   "domain_name": "Geometry (readiness)",
+   "num": 1,
+   "name": "Compare Size, Mass & Capacity; Patterns",
+   "kind": "core",
+   "strand": "measurement",
+   "sub": "mass_capacity",
+   "also": [
+    "algebra"
+   ],
+   "weeks": [
+    "W03",
+    "W04"
+   ],
+   "other_weeks": [],
+   "steps": 6,
+   "built": 6,
+   "step_titles": [
+    "Compare size",
+    "Compare mass",
+    "Compare capacity",
+    "Explore simple patterns",
+    "Copy and continue simple patterns",
+    "Create simple patterns"
+   ],
+   "ccss_grade": [
+    "K.MD.A.2"
+   ],
+   "ccss_other": [],
+   "pacing_unit": null,
+   "domain_exam": null,
+   "exam_items": [],
+   "comes_from": [],
+   "flows_into": [
+    "PK.MD.1"
+   ]
+  },
+  {
+   "id": "PK.G.2",
+   "grade": "PK",
+   "domain": "G",
+   "domain_name": "Geometry (readiness)",
+   "num": 2,
+   "name": "Circles & Triangles; Position",
+   "kind": "core",
+   "strand": "geometry",
+   "sub": "shape",
+   "also": [],
+   "weeks": [
+    "W06",
+    "W07"
+   ],
+   "other_weeks": [],
+   "steps": 4,
+   "built": 4,
+   "step_titles": [
+    "Identify and name circles and triangles",
+    "Compare circles and triangles",
+    "Shapes in the environment",
+    "Describe position"
+   ],
+   "ccss_grade": [
+    "K.G.A.1",
+    "K.G.A.2",
+    "K.G.B.4"
+   ],
+   "ccss_other": [],
+   "pacing_unit": null,
+   "domain_exam": null,
+   "exam_items": [],
+   "comes_from": [],
+   "flows_into": [
+    "PK.G.3"
+   ]
+  },
+  {
+   "id": "PK.G.3",
+   "grade": "PK",
+   "domain": "G",
+   "domain_name": "Geometry (readiness)",
+   "num": 3,
+   "name": "Shapes with 4 Sides; Day & Night",
+   "kind": "core",
+   "strand": "geometry",
+   "sub": "shape",
+   "also": [
+    "time"
+   ],
+   "weeks": [
+    "W09",
+    "W10"
+   ],
+   "other_weeks": [],
+   "steps": 4,
+   "built": 4,
+   "step_titles": [
+    "Identify and name shapes with 4 sides",
+    "Combine shapes with 4 sides",
+    "Shapes in the environment",
+    "My day and night"
+   ],
+   "ccss_grade": [
+    "K.G.A.1",
+    "K.G.A.2",
+    "K.G.B.6"
+   ],
+   "ccss_other": [],
+   "pacing_unit": null,
+   "domain_exam": null,
+   "exam_items": [],
+   "comes_from": [
+    "PK.G.2"
+   ],
+   "flows_into": [
+    "PK.G.4"
+   ]
+  },
+  {
+   "id": "PK.G.4",
+   "grade": "PK",
+   "domain": "G",
+   "domain_name": "Geometry (readiness)",
+   "num": 4,
+   "name": "3-D Shapes & Patterns",
+   "kind": "core",
+   "strand": "geometry",
+   "sub": "shape",
+   "also": [
+    "algebra"
+   ],
+   "weeks": [
+    "W24",
+    "W27"
+   ],
+   "other_weeks": [],
+   "steps": 7,
+   "built": 6,
+   "step_titles": [
+    "Recognise and name 3-D shapes",
+    "Find 2-D shapes within 3-D shapes",
+    "Use 3-D shapes for tasks",
+    "3-D shapes in the environment",
+    "Identify more complex patterns",
+    "Copy and continue patterns",
+    "Patterns in the environment"
+   ],
+   "ccss_grade": [
+    "K.G.A.1",
+    "K.G.A.2",
+    "K.G.A.3",
+    "K.G.B.4"
+   ],
+   "ccss_other": [],
+   "pacing_unit": null,
+   "domain_exam": null,
+   "exam_items": [],
+   "comes_from": [
+    "PK.G.3"
+   ],
+   "flows_into": [
+    "PK.G.5"
+   ]
+  },
+  {
+   "id": "PK.G.5",
+   "grade": "PK",
+   "domain": "G",
+   "domain_name": "Geometry (readiness)",
+   "num": 5,
+   "name": "Compose & Decompose Shapes",
+   "kind": "core",
+   "strand": "geometry",
+   "sub": "shape",
+   "also": [],
+   "weeks": [
+    "W30",
+    "W32"
+   ],
+   "other_weeks": [],
+   "steps": 8,
+   "built": 8,
+   "step_titles": [
+    "Select shapes for a purpose",
+    "Rotate shapes",
+    "Manipulate shapes",
+    "Explain shape arrangements",
+    "Compose shapes",
+    "Decompose shapes",
+    "Copy 2-D shape pictures",
+    "Find 2-D shapes within 3-D shapes"
+   ],
+   "ccss_grade": [
+    "K.G.A.2",
+    "K.G.A.3",
+    "K.G.B.4",
+    "K.G.B.6"
+   ],
+   "ccss_other": [],
+   "pacing_unit": null,
+   "domain_exam": null,
+   "exam_items": [],
+   "comes_from": [
+    "PK.G.4"
+   ],
+   "flows_into": [
+    "K.G.1"
+   ]
+  },
+  {
+   "id": "PK.G.6",
+   "grade": "PK",
+   "domain": "G",
+   "domain_name": "Geometry (readiness)",
+   "num": 6,
+   "name": "Patterns, Position & Maps",
+   "kind": "core",
+   "strand": "geometry",
+   "sub": "position",
+   "also": [
+    "algebra"
+   ],
+   "weeks": [
+    "W34",
+    "W39"
+   ],
+   "other_weeks": [],
+   "steps": 11,
+   "built": 11,
+   "step_titles": [
+    "Identify units of repeating patterns",
+    "Create own pattern rules",
+    "Explore own pattern rules",
+    "Replicate and build scenes and constructions",
+    "Visualise from different positions",
+    "Describe positions",
+    "Give instructions to build",
+    "Explore mapping",
+    "Represent maps with models",
+    "Create own maps from familiar places",
+    "Create own maps and plans from story situations"
+   ],
+   "ccss_grade": [
+    "K.G.A.1",
+    "K.G.B.5"
+   ],
+   "ccss_other": [],
+   "pacing_unit": null,
+   "domain_exam": null,
+   "exam_items": [],
+   "comes_from": [],
+   "flows_into": [
+    "K.G.3"
+   ]
+  },
+  {
+   "id": "PK.G.7",
+   "grade": "PK",
+   "domain": "G",
+   "domain_name": "Geometry (readiness)",
+   "num": 7,
+   "name": "Consolidation: Patterns & Relationships",
+   "kind": "core",
+   "strand": "algebra",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W39",
+    "W39"
+   ],
+   "other_weeks": [],
+   "steps": 2,
+   "built": 2,
+   "step_titles": [
+    "Deepen understanding",
+    "Patterns and relationships"
+   ],
+   "ccss_grade": [],
+   "ccss_other": [],
+   "pacing_unit": null,
+   "domain_exam": null,
+   "exam_items": [],
+   "comes_from": [
+    "PK.CC.8"
+   ],
+   "flows_into": [
+    "G5.OA.2"
+   ]
+  },
+  {
+   "id": "K.CC.1",
+   "grade": "K",
+   "domain": "CC",
+   "domain_name": "Counting & Cardinality",
+   "num": 1,
+   "name": "Place Value within 10",
+   "kind": "core",
+   "strand": "counting",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W01",
+    "W05"
+   ],
+   "other_weeks": [
+    "W21"
+   ],
+   "steps": 16,
+   "built": 6,
+   "step_titles": [
+    "Sort objects",
+    "Count objects",
+    "Count objects from a larger group",
+    "Represent objects",
+    "Recognise numbers as words",
+    "Verbal counting patterns",
+    "Count on from any number",
+    "1 more",
+    "Count backwards within 10",
+    "1 less",
+    "Compare groups by matching",
+    "Fewer, more, same",
+    "Less than, greater than, equal to",
+    "Compare numbers",
+    "Order objects and numbers",
+    "The number line"
+   ],
+   "ccss_grade": [
+    "K.CC.A.1",
+    "K.CC.A.2",
+    "K.CC.A.3",
+    "K.CC.B.4",
+    "K.CC.B.5",
+    "K.CC.C.6",
+    "K.CC.C.7",
+    "K.MD.B.3"
+   ],
+   "ccss_other": [
+    "2.NBT.A.3"
+   ],
+   "pacing_unit": "Counting & Cardinality (W01-W10)",
+   "domain_exam": "Counting & Cardinality test, W10",
+   "exam_items": [
+    "CC Q1: Rote count: write the numbers 1 to 20 in order on blank lines [write number sequence]",
+    "CC Q2: Count forward from a given number: write the next 15 numbers after 34 on blanks [fill blanks in sequence]",
+    "CC Q3: Count a picture set and write the numeral (How many crayons?) [write numeral on line]",
+    "CC Q4: Domino: count the dots on both halves and write the total (What number is shown?) [write numeral]",
+    "CC Q5: Fill (draw dots in) two ten frames to show a teen number [draw counters]",
+    "CC Q6: Count scattered pictures and write how many (frogs, scattered arrangement) [write numeral]",
+    "CC Q7: Compare two groups of pictures: colour the group that has less [colour the group]",
+    "CC Q8: Compare two written numerals: colour the one with the bigger number [colour the picture]",
+    "MD Q5: Sort by colouring (bikes yellow, planes blue, boats green), then count each category and the total [colour + write counts]"
+   ],
+   "comes_from": [
+    "PK.CC.7"
+   ],
+   "flows_into": [
+    "K.CC.2"
+   ]
+  },
+  {
+   "id": "K.CC.2",
+   "grade": "K",
+   "domain": "CC",
+   "domain_name": "Counting & Cardinality",
+   "num": 2,
+   "name": "Place Value within 20",
+   "kind": "core",
+   "strand": "counting",
+   "sub": null,
+   "also": [
+    "place_value"
+   ],
+   "weeks": [
+    "W05",
+    "W07"
+   ],
+   "other_weeks": [
+    "W18",
+    "W19"
+   ],
+   "steps": 12,
+   "built": 7,
+   "step_titles": [
+    "Count within 20",
+    "Understand 10",
+    "Understand 11, 12 and 13",
+    "Understand 14, 15 and 16",
+    "Understand 17, 18 and 19",
+    "Understand 20",
+    "1 more and 1 less",
+    "The number line to 20",
+    "Use a number line to 20",
+    "Estimate on a number line to 20",
+    "Compare numbers to 20",
+    "Order numbers to 20"
+   ],
+   "ccss_grade": [
+    "K.CC.A.3",
+    "K.CC.B.4",
+    "K.CC.B.5",
+    "K.CC.C.7",
+    "K.NBT.A.1"
+   ],
+   "ccss_other": [
+    "1.NBT.B.3"
+   ],
+   "pacing_unit": "Counting & Cardinality (W01-W10)",
+   "domain_exam": "Counting & Cardinality test, W10",
+   "exam_items": [],
+   "comes_from": [
+    "K.CC.1"
+   ],
+   "flows_into": [
+    "K.OA.1",
+    "K.OA.2",
+    "K.NBT.1",
+    "K.NBT.2",
+    "K.MD.4",
+    "G1.OA.1",
+    "G1.NBT.1",
+    "G1.MD.4",
+    "G1.MD.5"
+   ]
+  },
+  {
+   "id": "K.OA.1",
+   "grade": "K",
+   "domain": "OA",
+   "domain_name": "Operations & Algebraic Thinking",
+   "num": 1,
+   "name": "Addition and Subtraction within 10",
+   "kind": "core",
+   "strand": "add_sub",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W10",
+    "W15"
+   ],
+   "other_weeks": [],
+   "steps": 17,
+   "built": 15,
+   "step_titles": [
+    "Introduce parts and wholes",
+    "Part-whole model",
+    "Write number sentences",
+    "Fact families - addition facts",
+    "Number bonds within 10",
+    "Systematic number bonds within 10",
+    "Number bonds to 10",
+    "Addition - add together",
+    "Addition - add more",
+    "Addition problems",
+    "Find a part",
+    "Fact families - the eight facts",
+    "Subtraction - find a part",
+    "Subtraction - take away cross out (How many left )",
+    "Subtraction - take away (How many left )",
+    "Subtraction on a number line",
+    "Add or subtract 1 or 2"
+   ],
+   "ccss_grade": [
+    "K.OA.A.1",
+    "K.OA.A.2",
+    "K.OA.A.3",
+    "K.OA.A.4",
+    "K.OA.A.5"
+   ],
+   "ccss_other": [
+    "1.OA.B.3",
+    "1.OA.B.4"
+   ],
+   "pacing_unit": "Operations & Algebraic Thinking (W10-W18)",
+   "domain_exam": "Operations & Algebraic Thinking test, W18",
+   "exam_items": [
+    "OA Q1: Subtraction shown with cube pictures: picture - picture = __ [write number]",
+    "OA Q2: Addition word problem (put together) within 10 [write number + label]",
+    "OA Q3: Decompose 7 three different ways: 7 = __ + __ (x3) [fill blanks, answers vary]",
+    "OA Q4: Draw circles to show a different way to make 8 (__ + __ = 8) [draw]",
+    "OA Q5: Find the number that makes 10: __ + 7 = 10 and 4 + __ = 10 [fill blank]",
+    "OA Q6: Cubes + __ = ten rod (how many more cubes make 10) [fill blank]",
+    "OA Q7: Fluency: add and subtract within 5, horizontal (4+1, 3-3) [write number]",
+    "OA Q8: Fluency: add and subtract within 5, vertical column format (2+3, 2-1) [write number under bar]"
+   ],
+   "comes_from": [
+    "PK.OA.1",
+    "K.CC.2"
+   ],
+   "flows_into": [
+    "K.OA.2"
+   ]
+  },
+  {
+   "id": "K.OA.2",
+   "grade": "K",
+   "domain": "OA",
+   "domain_name": "Operations & Algebraic Thinking",
+   "num": 2,
+   "name": "Addition and Subtraction within 20",
+   "kind": "core",
+   "strand": "add_sub",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W15",
+    "W17"
+   ],
+   "other_weeks": [
+    "W30",
+    "W31"
+   ],
+   "steps": 10,
+   "built": 2,
+   "step_titles": [
+    "Add by counting on within 20",
+    "Add ones using number bonds",
+    "Find and make number bonds to 20",
+    "Doubles",
+    "Near doubles",
+    "Subtract ones using number bonds",
+    "Subtraction - counting back",
+    "Subtraction - finding the difference",
+    "Related facts",
+    "Missing number problems"
+   ],
+   "ccss_grade": [
+    "K.OA.A.1"
+   ],
+   "ccss_other": [
+    "1.OA.B.4",
+    "1.OA.C.5",
+    "1.OA.C.6",
+    "1.OA.D.8"
+   ],
+   "pacing_unit": "Operations & Algebraic Thinking (W10-W18)",
+   "domain_exam": "Operations & Algebraic Thinking test, W18",
+   "exam_items": [],
+   "comes_from": [
+    "K.OA.1",
+    "K.CC.2"
+   ],
+   "flows_into": [
+    "G1.OA.1",
+    "K.MD.3"
+   ]
+  },
+  {
+   "id": "K.OA.3",
+   "grade": "K",
+   "domain": "OA",
+   "domain_name": "Operations & Algebraic Thinking",
+   "num": 3,
+   "name": "Multiplication and Division",
+   "kind": "core",
+   "strand": "mult_div",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W08",
+    "W17"
+   ],
+   "other_weeks": [
+    "W31",
+    "W32",
+    "W33"
+   ],
+   "steps": 9,
+   "built": 4,
+   "step_titles": [
+    "Count in 2s",
+    "Count in 10s",
+    "Count in 5s",
+    "Recognise equal groups",
+    "Add equal groups",
+    "Make arrays",
+    "Make doubles",
+    "Make equal groups - grouping",
+    "Make equal groups - sharing"
+   ],
+   "ccss_grade": [
+    "K.CC.A.1",
+    "K.OA.A.1"
+   ],
+   "ccss_other": [
+    "1.OA.C.6",
+    "2.NBT.A.2",
+    "2.OA.C.3",
+    "2.OA.C.4",
+    "3.OA.A.1",
+    "3.OA.A.2"
+   ],
+   "pacing_unit": "Operations & Algebraic Thinking (W10-W18)",
+   "domain_exam": "Operations & Algebraic Thinking test, W18",
+   "exam_items": [],
+   "comes_from": [
+    "PK.CC.8",
+    "PK.OA.1"
+   ],
+   "flows_into": [
+    "G1.OA.2",
+    "K.G.2",
+    "G1.G.2"
+   ]
+  },
+  {
+   "id": "K.OA.90",
+   "grade": "K",
+   "domain": "OA",
+   "domain_name": "Operations & Algebraic Thinking",
+   "num": 90,
+   "name": "Awsaj supplement lessons (domain tests)",
+   "kind": "supplement",
+   "strand": "add_sub",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W15",
+    "W15"
+   ],
+   "other_weeks": [],
+   "steps": 1,
+   "built": 1,
+   "step_titles": [
+    "Add and subtract within 5 written vertically (column form)"
+   ],
+   "ccss_grade": [
+    "K.OA.A.5"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Operations & Algebraic Thinking (W10-W18)",
+   "domain_exam": "Operations & Algebraic Thinking test, W18",
+   "test_with": "K.OA.2",
+   "exam_items": []
+  },
+  {
+   "id": "K.NBT.1",
+   "grade": "K",
+   "domain": "NBT",
+   "domain_name": "Number & Operations in Base Ten",
+   "num": 1,
+   "name": "Place Value within 50",
+   "kind": "core",
+   "strand": "place_value",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W19",
+    "W20"
+   ],
+   "other_weeks": [
+    "W05",
+    "W07",
+    "W08",
+    "W10"
+   ],
+   "steps": 9,
+   "built": 8,
+   "step_titles": [
+    "Count from 20 to 50",
+    "20, 30, 40 and 50",
+    "Count by making groups of tens",
+    "Groups of tens and ones",
+    "Partition into tens and ones",
+    "The number line to 50",
+    "Estimate on a number line to 50",
+    "1 more, 1 less",
+    "1 more and 1 less"
+   ],
+   "ccss_grade": [
+    "K.CC.A.1",
+    "K.CC.A.2",
+    "K.CC.B.4",
+    "K.NBT.A.1"
+   ],
+   "ccss_other": [
+    "1.NBT.A.1",
+    "1.NBT.B.2"
+   ],
+   "pacing_unit": "Number & Operations in Base Ten (W18-W21)",
+   "domain_exam": "Number & Operations in Base Ten test, W21",
+   "exam_items": [
+    "NBT Q1: Base-ten blocks (1 ten rod + ones): How many tens? How many ones? write __ ten(s) __ ones [fill two blanks]",
+    "NBT Q2: Missing addend equation 10 + __ = teen number [fill blank]",
+    "NBT Q3: Two ten frames (full ten + partial) written as 10 + __ = __ (write the ones part / total) [fill blank]"
+   ],
+   "comes_from": [
+    "K.CC.2"
+   ],
+   "flows_into": [
+    "K.NBT.2"
+   ]
+  },
+  {
+   "id": "K.NBT.2",
+   "grade": "K",
+   "domain": "NBT",
+   "domain_name": "Number & Operations in Base Ten",
+   "num": 2,
+   "name": "Place Value within 100",
+   "kind": "core",
+   "strand": "place_value",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W20",
+    "W20"
+   ],
+   "other_weeks": [
+    "W05",
+    "W09",
+    "W10",
+    "W35",
+    "W36"
+   ],
+   "steps": 8,
+   "built": 5,
+   "step_titles": [
+    "Count from 50 to 100",
+    "Tens to 100",
+    "Partition into tens and ones",
+    "The number line to 100",
+    "1 more, 1 less",
+    "1 more and 1 less",
+    "Compare numbers with the same number of tens",
+    "Compare any two numbers"
+   ],
+   "ccss_grade": [
+    "K.CC.A.1",
+    "K.CC.A.2",
+    "K.CC.B.4",
+    "K.NBT.A.1"
+   ],
+   "ccss_other": [
+    "1.NBT.A.1",
+    "1.NBT.B.2",
+    "1.NBT.B.3"
+   ],
+   "pacing_unit": "Number & Operations in Base Ten (W18-W21)",
+   "domain_exam": "Number & Operations in Base Ten test, W21",
+   "exam_items": [],
+   "comes_from": [
+    "K.NBT.1",
+    "K.CC.2"
+   ],
+   "flows_into": [
+    "G1.NBT.1",
+    "K.MD.1",
+    "K.MD.2",
+    "K.MD.3",
+    "K.MD.4",
+    "G1.OA.1"
+   ]
+  },
+  {
+   "id": "K.MD.1",
+   "grade": "K",
+   "domain": "MD",
+   "domain_name": "Measurement & Data",
+   "num": 1,
+   "name": "Length and Height",
+   "kind": "core",
+   "strand": "measurement",
+   "sub": "length",
+   "also": [],
+   "weeks": [
+    "W21",
+    "W22"
+   ],
+   "other_weeks": [],
+   "steps": 3,
+   "built": 0,
+   "step_titles": [
+    "Compare lengths and heights",
+    "Measure length using objects",
+    "Measure length in centimetres"
+   ],
+   "ccss_grade": [
+    "K.MD.A.1",
+    "K.MD.A.2"
+   ],
+   "ccss_other": [
+    "1.MD.A.1",
+    "1.MD.A.2",
+    "2.MD.A.1"
+   ],
+   "pacing_unit": "Measurement & Data (W21-W25)",
+   "domain_exam": "Measurement & Data test, W25",
+   "exam_items": [
+    "MD Q1: Circle all describing words (short/long/heavy/light/large/small) for a pictured object (barn) [circle several words (multi-select)]",
+    "MD Q2: Circle all describing words for a pictured object (butterfly) [circle several words (multi-select)]",
+    "MD Q3: Colour the biggest of two animals [colour]",
+    "MD Q4: Colour the longest of two pencils [colour]"
+   ],
+   "comes_from": [
+    "PK.MD.2",
+    "K.NBT.2"
+   ],
+   "flows_into": [
+    "G1.MD.2"
+   ]
+  },
+  {
+   "id": "K.MD.2",
+   "grade": "K",
+   "domain": "MD",
+   "domain_name": "Measurement & Data",
+   "num": 2,
+   "name": "Mass and Volume",
+   "kind": "core",
+   "strand": "measurement",
+   "sub": "mass_capacity",
+   "also": [],
+   "weeks": [
+    "W22",
+    "W25"
+   ],
+   "other_weeks": [],
+   "steps": 7,
+   "built": 3,
+   "step_titles": [
+    "Heavier and lighter",
+    "Measure mass",
+    "Compare mass",
+    "Full and empty",
+    "Compare volume",
+    "Measure capacity",
+    "Compare capacity"
+   ],
+   "ccss_grade": [
+    "K.MD.A.1",
+    "K.MD.A.2"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Measurement & Data (W21-W25)",
+   "domain_exam": "Measurement & Data test, W25",
+   "exam_items": [],
+   "comes_from": [
+    "PK.MD.1",
+    "K.NBT.2"
+   ],
+   "flows_into": [
+    "G1.MD.3"
+   ]
+  },
+  {
+   "id": "K.MD.3",
+   "grade": "K",
+   "domain": "MD",
+   "domain_name": "Measurement & Data",
+   "num": 3,
+   "name": "Money",
+   "kind": "core",
+   "strand": "money",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W36",
+    "W37"
+   ],
+   "other_weeks": [],
+   "steps": 4,
+   "built": 3,
+   "step_titles": [
+    "Unitising",
+    "Recognise coins (dirhams)",
+    "Recognise notes (QR riyals)",
+    "Count in coins (dirhams)"
+   ],
+   "ccss_grade": [
+    "K.CC.A.1"
+   ],
+   "ccss_other": [
+    "2.MD.C.8"
+   ],
+   "pacing_unit": "Measurement & Data (W21-W25)",
+   "domain_exam": "Measurement & Data test, W25",
+   "exam_items": [],
+   "comes_from": [
+    "K.OA.2",
+    "K.NBT.2"
+   ],
+   "flows_into": [
+    "G1.MD.1"
+   ]
+  },
+  {
+   "id": "K.MD.4",
+   "grade": "K",
+   "domain": "MD",
+   "domain_name": "Measurement & Data",
+   "num": 4,
+   "name": "Time",
+   "kind": "core",
+   "strand": "time",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W37",
+    "W38"
+   ],
+   "other_weeks": [],
+   "steps": 6,
+   "built": 1,
+   "step_titles": [
+    "Before and after",
+    "Days of the week",
+    "Months of the year",
+    "Hours, minutes and seconds",
+    "Tell the time to the hour",
+    "Tell the time to the half hour"
+   ],
+   "ccss_grade": [],
+   "ccss_other": [
+    "1.MD.B.3"
+   ],
+   "pacing_unit": "Measurement & Data (W21-W25)",
+   "domain_exam": "Measurement & Data test, W25",
+   "exam_items": [],
+   "comes_from": [
+    "K.CC.2",
+    "K.NBT.2"
+   ],
+   "flows_into": [
+    "G1.MD.4"
+   ]
+  },
+  {
+   "id": "K.MD.90",
+   "grade": "K",
+   "domain": "MD",
+   "domain_name": "Measurement & Data",
+   "num": 90,
+   "name": "Awsaj supplement lessons (domain tests)",
+   "kind": "supplement",
+   "strand": "data",
+   "sub": null,
+   "also": [
+    "counting"
+   ],
+   "weeks": [
+    "W21",
+    "W21"
+   ],
+   "other_weeks": [],
+   "steps": 1,
+   "built": 1,
+   "step_titles": [
+    "Sort into categories, count each group and find the total"
+   ],
+   "ccss_grade": [
+    "K.CC.B.5",
+    "K.MD.B.3"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Measurement & Data (W21-W25)",
+   "domain_exam": "Measurement & Data test, W25",
+   "test_with": "K.MD.1",
+   "exam_items": []
+  },
+  {
+   "id": "K.G.1",
+   "grade": "K",
+   "domain": "G",
+   "domain_name": "Geometry",
+   "num": 1,
+   "name": "Shape",
+   "kind": "core",
+   "strand": "geometry",
+   "sub": "shape",
+   "also": [],
+   "weeks": [
+    "W27",
+    "W29"
+   ],
+   "other_weeks": [],
+   "steps": 5,
+   "built": 1,
+   "step_titles": [
+    "Recognise and name 3D shapes",
+    "Sort 3D shapes",
+    "Recognise and name 2D shapes",
+    "Sort 2D shapes",
+    "Patterns with 2D and 3D shapes"
+   ],
+   "ccss_grade": [
+    "K.G.A.2",
+    "K.G.A.3",
+    "K.G.B.4"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Geometry (W25-W30)",
+   "domain_exam": "Geometry test, W30",
+   "exam_items": [
+    "G Q2: Colour-by-shape: triangles red, squares blue, rectangles green, circles yellow (shapes in different orientations/sizes) [colour]",
+    "G Q3: Colour flat (2-D) shapes blue and solid (3-D) shapes red [colour]",
+    "G Q4: Count sides and corners of a shape (rotated square/diamond) [write two numbers]"
+   ],
+   "comes_from": [
+    "PK.G.5"
+   ],
+   "flows_into": [
+    "G1.G.1"
+   ]
+  },
+  {
+   "id": "K.G.2",
+   "grade": "K",
+   "domain": "G",
+   "domain_name": "Geometry",
+   "num": 2,
+   "name": "Fractions",
+   "kind": "core",
+   "strand": "fractions",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W33",
+    "W35"
+   ],
+   "other_weeks": [],
+   "steps": 8,
+   "built": 1,
+   "step_titles": [
+    "Recognise a half of an object or a shape",
+    "Find a half of an object or a shape",
+    "Recognise a half of a quantity",
+    "Find a half of a quantity",
+    "Recognise a quarter of an object or a shape",
+    "Find a quarter of an object or a shape",
+    "Recognise a quarter of a quantity",
+    "Find a quarter of a quantity"
+   ],
+   "ccss_grade": [],
+   "ccss_other": [
+    "1.G.A.3"
+   ],
+   "pacing_unit": "Geometry (W25-W30)",
+   "domain_exam": "Geometry test, W30",
+   "exam_items": [],
+   "comes_from": [
+    "K.OA.3"
+   ],
+   "flows_into": [
+    "G1.G.2"
+   ]
+  },
+  {
+   "id": "K.G.3",
+   "grade": "K",
+   "domain": "G",
+   "domain_name": "Geometry",
+   "num": 3,
+   "name": "Position and Direction",
+   "kind": "core",
+   "strand": "geometry",
+   "sub": "position",
+   "also": [],
+   "weeks": [
+    "W25",
+    "W27"
+   ],
+   "other_weeks": [],
+   "steps": 5,
+   "built": 5,
+   "step_titles": [
+    "Describe turns",
+    "Describe position - forwards and backwards",
+    "Describe position - above and below",
+    "Ordinal numbers",
+    "Describe position - left and right"
+   ],
+   "ccss_grade": [
+    "K.G.A.1"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Geometry (W25-W30)",
+   "domain_exam": "Geometry test, W30",
+   "exam_items": [
+    "G Q1: Position words: circle the correct word (below / behind) for a picture [circle word]"
+   ],
+   "comes_from": [
+    "PK.G.6"
+   ],
+   "flows_into": [
+    "G1.G.3"
+   ]
+  },
+  {
+   "id": "K.G.4",
+   "grade": "K",
+   "domain": "G",
+   "domain_name": "Geometry",
+   "num": 4,
+   "name": "Awsaj supplement lessons",
+   "kind": "supplement",
+   "strand": "geometry",
+   "sub": "shape",
+   "also": [],
+   "weeks": [
+    "W29",
+    "W29"
+   ],
+   "other_weeks": [],
+   "steps": 2,
+   "built": 2,
+   "step_titles": [
+    "Build and draw shapes",
+    "Compose shapes from smaller shapes"
+   ],
+   "ccss_grade": [
+    "K.G.B.5",
+    "K.G.B.6"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Geometry (W25-W30)",
+   "domain_exam": "Geometry test, W30",
+   "test_with": "K.G.1",
+   "exam_items": [
+    "G Q5: Complete a drawn shape (draw the missing side of a triangle) [draw]",
+    "G Q6: Use two triangles to draw (compose) a square [draw]"
+   ]
+  },
+  {
+   "id": "G1.OA.1",
+   "grade": "G1",
+   "domain": "OA",
+   "domain_name": "Operations & Algebraic Thinking",
+   "num": 1,
+   "name": "Addition and Subtraction",
+   "kind": "core",
+   "strand": "add_sub",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W01",
+    "W03"
+   ],
+   "other_weeks": [
+    "W09",
+    "W10",
+    "W11",
+    "W12"
+   ],
+   "steps": 21,
+   "built": 17,
+   "step_titles": [
+    "Bonds to 10",
+    "Bonds to 100 (tens)",
+    "Fact families - addition and subtraction bonds within 20",
+    "Related facts",
+    "Add and subtract 1s",
+    "Add by making 10",
+    "Add three 1-digit numbers",
+    "Add to the next 10",
+    "Add across a 10",
+    "Subtract across 10",
+    "Subtract from a 10",
+    "Subtract a 1-digit number from a 2-digit number (across a 10)",
+    "10 more, 10 less",
+    "Add and subtract 10s",
+    "Add two 2-digit numbers (not across a 10)",
+    "Add two 2-digit numbers (across a 10)",
+    "Subtract two 2-digit numbers (not across a 10)",
+    "Subtract two 2-digit numbers (across a 10)",
+    "Mixed addition and subtraction",
+    "Compare number sentences",
+    "Missing number problems"
+   ],
+   "ccss_grade": [
+    "1.NBT.B.2",
+    "1.NBT.C.4",
+    "1.NBT.C.5",
+    "1.NBT.C.6",
+    "1.OA.A.1",
+    "1.OA.A.2",
+    "1.OA.B.3",
+    "1.OA.B.4",
+    "1.OA.C.5",
+    "1.OA.C.6",
+    "1.OA.D.7",
+    "1.OA.D.8"
+   ],
+   "ccss_other": [
+    "2.NBT.B.5",
+    "K.OA.A.4"
+   ],
+   "pacing_unit": "Operations & Algebraic Thinking (W01-W04)",
+   "domain_exam": "Operations & Algebraic Thinking test, W04",
+   "exam_items": [
+    "NBT Q7: Add 2-digit + 1-digit and 2-digit + multiple of 10, vertical column format (with regroup 27+6) [write under bar]",
+    "NBT Q8: Add 2-digit + tens and 2-digit + 1-digit, horizontal equation (31+20, 65+8) [fill blank]",
+    "NBT Q9: Mentally add/subtract 10, vertical column (13+10, 72-10) [write under bar]",
+    "NBT Q10: Mentally add/subtract 10, horizontal (59-10, 86+10) [fill blank]",
+    "NBT Q11: Subtract multiples of 10, vertical column (60-40, 80-30) [write under bar]",
+    "NBT Q12: Subtract multiples of 10, horizontal (30-10, 90-20) [fill blank]",
+    "OA Q1: Add-to word problem (total), within 20 [write number on line]",
+    "OA Q2: Put-together/take-apart word problem with unknown part (15 total, 9 yellow, how many pink) [write number]",
+    "OA Q3: Word problem adding three numbers [write number]",
+    "OA Q4: Commutative pairs: 9+8 and 8+9; 4+6 and 6+4 [fill blanks]",
+    "OA Q5: Add three numbers and missing addend: 5+4+7=__, 5+__=16 [fill blanks]",
+    "OA Q6: Subtraction as unknown addend: __+7=13 paired with 13-7=__ [fill blanks]",
+    "OA Q7: Count on / count back: start at 5 and count up 7; start at 19 count down 13 [write end number]",
+    "OA Q8: Add/subtract within 20 in vertical column format (6+2, 7-4, 14-8) [write under bar]",
+    "OA Q9: Make ten: '5 + 6 is the same as 10 + __' [fill blank]",
+    "OA Q10: Missing number with operations on both sides: 2 + __ = 11 - 4; 7 + __ = 3 + 12 [fill blank]",
+    "OA Q11: True/false equations (17 = 12 + 6; 20 - 7 = 8 + 5; 8 + 8 = 11 + 5) [write True/False]",
+    "OA Q12: Unknown in any position: 17-4=__, 11-__=2, 19=__+6 [fill blank]"
+   ],
+   "comes_from": [
+    "K.OA.2",
+    "K.NBT.2",
+    "K.CC.2"
+   ],
+   "flows_into": [
+    "G2.NBT.2",
+    "G1.OA.2",
+    "G1.MD.1",
+    "G1.MD.5"
+   ]
+  },
+  {
+   "id": "G1.OA.2",
+   "grade": "G1",
+   "domain": "OA",
+   "domain_name": "Operations & Algebraic Thinking",
+   "num": 2,
+   "name": "Multiplication and Division",
+   "kind": "core",
+   "strand": "mult_div",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W29",
+    "W33"
+   ],
+   "other_weeks": [],
+   "steps": 17,
+   "built": 10,
+   "step_titles": [
+    "Recognise equal groups",
+    "Make equal groups",
+    "Add equal groups",
+    "Introduce the multiplication symbol",
+    "Multiplication sentences",
+    "Use arrays",
+    "Make equal groups – grouping",
+    "Make equal groups – sharing",
+    "The 2 times-table",
+    "The 5 times-table",
+    "The 10 times-table",
+    "Odd and even numbers",
+    "Divide by 2",
+    "Doubling and halving",
+    "Divide by 5",
+    "Divide by 10",
+    "The 5 and 10 times-tables"
+   ],
+   "ccss_grade": [],
+   "ccss_other": [
+    "2.NBT.A.2",
+    "2.OA.C.3",
+    "2.OA.C.4",
+    "3.OA.A.1",
+    "3.OA.A.2",
+    "3.OA.C.7"
+   ],
+   "pacing_unit": "Operations & Algebraic Thinking (W01-W04)",
+   "domain_exam": "Operations & Algebraic Thinking test, W04",
+   "exam_items": [],
+   "comes_from": [
+    "K.OA.3",
+    "G1.OA.1",
+    "G1.NBT.1"
+   ],
+   "flows_into": [
+    "G2.OA.2"
+   ]
+  },
+  {
+   "id": "G1.OA.90",
+   "grade": "G1",
+   "domain": "OA",
+   "domain_name": "Operations & Algebraic Thinking",
+   "num": 90,
+   "name": "Awsaj supplement lessons (domain tests)",
+   "kind": "supplement",
+   "strand": "add_sub",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W03",
+    "W03"
+   ],
+   "other_weeks": [],
+   "steps": 1,
+   "built": 1,
+   "step_titles": [
+    "Solve one-step word problems within 20 using bar models"
+   ],
+   "ccss_grade": [
+    "1.OA.A.1"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Operations & Algebraic Thinking (W01-W04)",
+   "domain_exam": "Operations & Algebraic Thinking test, W04",
+   "test_with": "G1.OA.1",
+   "exam_items": []
+  },
+  {
+   "id": "G1.NBT.1",
+   "grade": "G1",
+   "domain": "NBT",
+   "domain_name": "Number & Operations in Base Ten",
+   "num": 1,
+   "name": "Place Value",
+   "kind": "core",
+   "strand": "place_value",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W04",
+    "W08"
+   ],
+   "other_weeks": [],
+   "steps": 16,
+   "built": 9,
+   "step_titles": [
+    "Numbers to 20",
+    "Recognise tens and ones",
+    "Use a place value chart",
+    "Partition numbers to 100",
+    "Write numbers to 100 in words",
+    "Flexibly partition numbers to 100",
+    "Write numbers to 100 in expanded form",
+    "Count objects to 100 by making 10s",
+    "10s on the number line to 100",
+    "10s and 1s on the number line to 100",
+    "Estimate numbers on a number line",
+    "Compare objects",
+    "Compare numbers",
+    "Order objects and numbers",
+    "Count in 3s",
+    "Count in 2s, 5s and 10s"
+   ],
+   "ccss_grade": [
+    "1.NBT.A.1",
+    "1.NBT.B.2",
+    "1.NBT.B.3"
+   ],
+   "ccss_other": [
+    "2.MD.B.6",
+    "2.NBT.A.2",
+    "2.NBT.A.3"
+   ],
+   "pacing_unit": "Number & Operations in Base Ten (W04-W12)",
+   "domain_exam": "Number & Operations in Base Ten test, W12",
+   "exam_items": [
+    "NBT Q1: Continue a counting sequence: write the next 3 numbers (incl. crossing 100 to 115) [fill blanks]",
+    "NBT Q2: Count a large set of unit cubes (rows of 10, last rows partial) and write how many [write numeral]",
+    "NBT Q3: Base-ten picture (8 ten rods + 1 cube): write how many tens and ones [write 'tens / ones']",
+    "NBT Q4: Draw your own base-ten picture (rods and cubes) for a 2-digit number [draw rods+cubes]",
+    "NBT Q5: Compare two 2-digit numbers writing <, >, = in a circle [symbol in circle]",
+    "NBT Q6: Compare two base-ten block pictures with <, >, = [symbol in circle]"
+   ],
+   "comes_from": [
+    "K.NBT.2",
+    "K.CC.2"
+   ],
+   "flows_into": [
+    "G2.NBT.1",
+    "G1.OA.2",
+    "G1.MD.1",
+    "G1.MD.2",
+    "G1.MD.3",
+    "G1.MD.4"
+   ]
+  },
+  {
+   "id": "G1.NBT.2",
+   "grade": "G1",
+   "domain": "NBT",
+   "domain_name": "Number & Operations in Base Ten",
+   "num": 2,
+   "name": "Awsaj supplement lessons",
+   "kind": "supplement",
+   "strand": "place_value",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W09",
+    "W09"
+   ],
+   "other_weeks": [],
+   "steps": 1,
+   "built": 1,
+   "step_titles": [
+    "Count on to 120"
+   ],
+   "ccss_grade": [
+    "1.NBT.A.1"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Number & Operations in Base Ten (W04-W12)",
+   "domain_exam": "Number & Operations in Base Ten test, W12",
+   "test_with": "G1.NBT.1",
+   "exam_items": []
+  },
+  {
+   "id": "G1.MD.1",
+   "grade": "G1",
+   "domain": "MD",
+   "domain_name": "Measurement & Data",
+   "num": 1,
+   "name": "Money",
+   "kind": "core",
+   "strand": "money",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W26",
+    "W27"
+   ],
+   "other_weeks": [
+    "W28",
+    "W29"
+   ],
+   "steps": 14,
+   "built": 8,
+   "step_titles": [
+    "Count money - dirhams",
+    "Count money - riyals (notes and coins)",
+    "Count money - riyals and dirhams",
+    "Choose notes and coins",
+    "Count money - notes and coins (riyals and dirhams)",
+    "Select money (riyals and dirhams)",
+    "Make the same amount (riyals and dirhams)",
+    "Calculate with money",
+    "Make a riyal",
+    "Compare amounts of money",
+    "Find the total (riyals and dirhams)",
+    "Find the difference (riyals and dirhams)",
+    "Find change (riyals and dirhams)",
+    "Two-step problems (riyals and dirhams)"
+   ],
+   "ccss_grade": [
+    "1.NBT.B.3",
+    "1.NBT.C.4",
+    "1.OA.A.1"
+   ],
+   "ccss_other": [
+    "2.MD.C.8",
+    "2.OA.A.1"
+   ],
+   "pacing_unit": "Measurement & Data (W20-W25)",
+   "domain_exam": "Measurement & Data test, W25",
+   "exam_items": [],
+   "comes_from": [
+    "K.MD.3",
+    "G1.OA.1",
+    "G1.NBT.1"
+   ],
+   "flows_into": [
+    "G2.MD.3"
+   ]
+  },
+  {
+   "id": "G1.MD.2",
+   "grade": "G1",
+   "domain": "MD",
+   "domain_name": "Measurement & Data",
+   "num": 2,
+   "name": "Length and Height",
+   "kind": "core",
+   "strand": "measurement",
+   "sub": "length",
+   "also": [],
+   "weeks": [
+    "W20",
+    "W21"
+   ],
+   "other_weeks": [
+    "W33"
+   ],
+   "steps": 5,
+   "built": 3,
+   "step_titles": [
+    "Measure in centimetres",
+    "Measure in metres",
+    "Compare lengths and heights",
+    "Order lengths and heights",
+    "Four operations with lengths and heights"
+   ],
+   "ccss_grade": [
+    "1.MD.A.1",
+    "1.MD.A.2"
+   ],
+   "ccss_other": [
+    "2.MD.A.1",
+    "2.MD.A.4",
+    "2.MD.B.5"
+   ],
+   "pacing_unit": "Measurement & Data (W20-W25)",
+   "domain_exam": "Measurement & Data test, W25",
+   "exam_items": [
+    "MD Q1: Order three lines (dotted segments) by length smallest to largest, letters A/B/C [write letter order]",
+    "MD Q2: Order three bars by length smallest to largest [write letter order]",
+    "MD Q3: Order three lines largest to smallest (reversed direction) [write letter order]",
+    "MD Q4: Measure a picture (bus) with linking cubes drawn underneath/next to it: write how many cubes long [write number]",
+    "MD Q5: Measure a long object (crayon) with linking cubes [write number]"
+   ],
+   "comes_from": [
+    "K.MD.1",
+    "G1.NBT.1"
+   ],
+   "flows_into": [
+    "G2.MD.1"
+   ]
+  },
+  {
+   "id": "G1.MD.3",
+   "grade": "G1",
+   "domain": "MD",
+   "domain_name": "Measurement & Data",
+   "num": 3,
+   "name": "Mass, Capacity and Temperature",
+   "kind": "core",
+   "strand": "measurement",
+   "sub": "mass_capacity",
+   "also": [],
+   "weeks": [
+    "W22",
+    "W22"
+   ],
+   "other_weeks": [
+    "W34",
+    "W35"
+   ],
+   "steps": 9,
+   "built": 8,
+   "step_titles": [
+    "Compare mass",
+    "Four operations with mass",
+    "Measure in grams",
+    "Measure in kilograms",
+    "Compare volume and capacity",
+    "Four operations with volume and capacity",
+    "Measure in millilitres",
+    "Measure in litres",
+    "Temperature"
+   ],
+   "ccss_grade": [],
+   "ccss_other": [
+    "3.MD.A.2",
+    "K.MD.A.2"
+   ],
+   "pacing_unit": "Measurement & Data (W20-W25)",
+   "domain_exam": "Measurement & Data test, W25",
+   "exam_items": [],
+   "comes_from": [
+    "K.MD.2",
+    "G1.NBT.1"
+   ],
+   "flows_into": [
+    "G2.MD.2"
+   ]
+  },
+  {
+   "id": "G1.MD.4",
+   "grade": "G1",
+   "domain": "MD",
+   "domain_name": "Measurement & Data",
+   "num": 4,
+   "name": "Time",
+   "kind": "core",
+   "strand": "time",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W22",
+    "W23"
+   ],
+   "other_weeks": [
+    "W37",
+    "W38"
+   ],
+   "steps": 8,
+   "built": 3,
+   "step_titles": [
+    "O'clock and half past",
+    "Quarter past and quarter to",
+    "Tell time past the hour",
+    "Tell time to the hour",
+    "Tell the time to 5 minutes",
+    "Minutes in an hour",
+    "Hours in a day",
+    "Hours and minutes - use start and end times"
+   ],
+   "ccss_grade": [
+    "1.MD.B.3"
+   ],
+   "ccss_other": [
+    "2.MD.C.7",
+    "3.MD.A.1",
+    "4.MD.A.1"
+   ],
+   "pacing_unit": "Measurement & Data (W20-W25)",
+   "domain_exam": "Measurement & Data test, W25",
+   "exam_items": [
+    "MD Q6: Read an analog clock to the hour and half hour (10:30, 2:00) [write time]",
+    "MD Q7: Draw hands on an analog clock for a digital time (4:30) [draw hands]"
+   ],
+   "comes_from": [
+    "K.MD.4",
+    "K.CC.2",
+    "G1.NBT.1"
+   ],
+   "flows_into": [
+    "G2.MD.4"
+   ]
+  },
+  {
+   "id": "G1.MD.5",
+   "grade": "G1",
+   "domain": "MD",
+   "domain_name": "Measurement & Data",
+   "num": 5,
+   "name": "Statistics",
+   "kind": "core",
+   "strand": "data",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W23",
+    "W25"
+   ],
+   "other_weeks": [],
+   "steps": 7,
+   "built": 3,
+   "step_titles": [
+    "Make tally charts",
+    "Tables",
+    "Draw pictograms (1-1)",
+    "Interpret pictograms (1-1)",
+    "Draw pictograms (2, 5 and 10)",
+    "Interpret pictograms (2, 5 and 10)",
+    "Block diagrams"
+   ],
+   "ccss_grade": [
+    "1.MD.C.4"
+   ],
+   "ccss_other": [
+    "2.MD.D.10",
+    "3.MD.B.3"
+   ],
+   "pacing_unit": "Measurement & Data (W20-W25)",
+   "domain_exam": "Measurement & Data test, W25",
+   "exam_items": [
+    "MD Q8: Count a picture set of shapes into a tally table (square/triangle/circle), then: which is more, total, how many more [fill table + 3 answers]"
+   ],
+   "comes_from": [
+    "K.CC.2",
+    "G1.OA.1"
+   ],
+   "flows_into": [
+    "G2.MD.5"
+   ]
+  },
+  {
+   "id": "G1.G.1",
+   "grade": "G1",
+   "domain": "G",
+   "domain_name": "Geometry",
+   "num": 1,
+   "name": "Shape",
+   "kind": "core",
+   "strand": "geometry",
+   "sub": "shape",
+   "also": [],
+   "weeks": [
+    "W12",
+    "W15"
+   ],
+   "other_weeks": [],
+   "steps": 12,
+   "built": 11,
+   "step_titles": [
+    "Count sides on 2D shapes",
+    "Count vertices on 2D shapes",
+    "Draw 2D shapes",
+    "Sort 2D shapes",
+    "Count faces on 3D shapes",
+    "Count edges on 3D shapes",
+    "Count vertices on 3D shapes",
+    "Sort 3D shapes",
+    "Make patterns with 2D and 3D shapes",
+    "Recognise 2D and 3D shapes",
+    "Lines of symmetry on shapes",
+    "Use lines of symmetry to complete shapes"
+   ],
+   "ccss_grade": [
+    "1.G.A.1"
+   ],
+   "ccss_other": [
+    "2.G.A.1",
+    "4.G.A.3",
+    "K.G.A.2",
+    "K.G.B.4",
+    "K.G.B.5"
+   ],
+   "pacing_unit": "Geometry (W12-W20)",
+   "domain_exam": "Geometry test, W20",
+   "exam_items": [
+    "G Q1: Count the number of sides of a shape (pentagon, rhombus) [write number]",
+    "G Q2: Circle all the rectangles among mixed shapes (incl. rotated square, parallelogram distractor) [circle]",
+    "G Q3: Multiple choice: what word best describes this shape (triangle/trapezoid/square) [circle letter]"
+   ],
+   "comes_from": [
+    "K.G.1"
+   ],
+   "flows_into": [
+    "G2.G.2"
+   ]
+  },
+  {
+   "id": "G1.G.2",
+   "grade": "G1",
+   "domain": "G",
+   "domain_name": "Geometry",
+   "num": 2,
+   "name": "Fractions",
+   "kind": "core",
+   "strand": "fractions",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W16",
+    "W18"
+   ],
+   "other_weeks": [
+    "W36",
+    "W37"
+   ],
+   "steps": 15,
+   "built": 9,
+   "step_titles": [
+    "Introduction to parts and whole",
+    "Equal and unequal parts",
+    "Recognise a half",
+    "Find a half",
+    "Recognise a quarter",
+    "Find a quarter",
+    "Recognise a third",
+    "Find a third",
+    "Find the whole",
+    "Unit fractions",
+    "Non-unit fractions",
+    "Recognise the equivalence of a half and two quarters",
+    "Recognise three quarters",
+    "Find three-quarters",
+    "Count in fractions up to a whole"
+   ],
+   "ccss_grade": [
+    "1.G.A.3"
+   ],
+   "ccss_other": [
+    "2.G.A.3",
+    "3.NF.A.1",
+    "3.NF.A.3.B",
+    "3.NF.A.3.C"
+   ],
+   "pacing_unit": "Geometry (W12-W20)",
+   "domain_exam": "Geometry test, W20",
+   "exam_items": [
+    "G Q6: Multiple choice: portion shaded (one quarter/two quarters/three quarters/one whole) [circle letter]",
+    "G Q7: Multiple choice: portion shaded of a circle (one half) [circle letter]",
+    "G Q8: Draw a rectangle, partition into four equal shares and shade two [draw + shade]"
+   ],
+   "comes_from": [
+    "K.G.2",
+    "K.OA.3"
+   ],
+   "flows_into": [
+    "G2.G.1"
+   ]
+  },
+  {
+   "id": "G1.G.3",
+   "grade": "G1",
+   "domain": "G",
+   "domain_name": "Geometry",
+   "num": 3,
+   "name": "Position and Direction",
+   "kind": "core",
+   "strand": "geometry",
+   "sub": "position",
+   "also": [],
+   "weeks": [
+    "W18",
+    "W20"
+   ],
+   "other_weeks": [],
+   "steps": 5,
+   "built": 5,
+   "step_titles": [
+    "Describe movement",
+    "Describe turns",
+    "Describe movement and turns",
+    "Language of position",
+    "Shape patterns with turns"
+   ],
+   "ccss_grade": [
+    "1.G.A.1"
+   ],
+   "ccss_other": [
+    "K.G.A.1"
+   ],
+   "pacing_unit": "Geometry (W12-W20)",
+   "domain_exam": "Geometry test, W20",
+   "exam_items": [],
+   "comes_from": [
+    "K.G.3"
+   ],
+   "flows_into": [
+    "G3.G.2"
+   ]
+  },
+  {
+   "id": "G1.G.4",
+   "grade": "G1",
+   "domain": "G",
+   "domain_name": "Geometry",
+   "num": 4,
+   "name": "Awsaj supplement lessons",
+   "kind": "supplement",
+   "strand": "geometry",
+   "sub": "shape",
+   "also": [],
+   "weeks": [
+    "W16",
+    "W16"
+   ],
+   "other_weeks": [],
+   "steps": 1,
+   "built": 1,
+   "step_titles": [
+    "Compose and recompose shapes"
+   ],
+   "ccss_grade": [
+    "1.G.A.2"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Geometry (W12-W20)",
+   "domain_exam": "Geometry test, W20",
+   "test_with": "G1.G.3",
+   "exam_items": [
+    "G Q4: Draw lines inside a hexagon to show it made from given shapes (triangles + rhombus) [draw lines]",
+    "G Q5: Draw lines inside a circle to show it made from a half circle and two quarter circles [draw lines]"
+   ]
+  },
+  {
+   "id": "G2.OA.1",
+   "grade": "G2",
+   "domain": "OA",
+   "domain_name": "Operations & Algebraic Thinking",
+   "num": 1,
+   "name": "Multiplication and Division A",
+   "kind": "core",
+   "strand": "mult_div",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W10",
+    "W12"
+   ],
+   "other_weeks": [
+    "W30",
+    "W31",
+    "W32"
+   ],
+   "steps": 15,
+   "built": 9,
+   "step_titles": [
+    "Multiplication - equal groups",
+    "Use arrays",
+    "Multiples of 2",
+    "Multiples of 5 and 10",
+    "Sharing and grouping",
+    "Multiply by 3",
+    "Divide by 3",
+    "The 3 times-table",
+    "Multiply by 4",
+    "Divide by 4",
+    "The 4 times-table",
+    "The 8 times-table",
+    "Multiply by 8",
+    "Divide by 8",
+    "The 2, 4 and 8 times-tables"
+   ],
+   "ccss_grade": [
+    "2.NBT.A.2",
+    "2.OA.C.3",
+    "2.OA.C.4"
+   ],
+   "ccss_other": [
+    "3.OA.A.1",
+    "3.OA.A.2",
+    "3.OA.B.5",
+    "3.OA.C.7"
+   ],
+   "pacing_unit": "Operations & Algebraic Thinking (W09-W13)",
+   "domain_exam": "Operations & Algebraic Thinking test, W13",
+   "exam_items": [
+    "OA Q6: Count a picture group and tell if the number is even or odd [write even/odd]",
+    "OA Q7: Tell whether each number is even or odd (11, 4, 18) [write even/odd]",
+    "OA Q8: Doubles: what number fills both blanks (__ + __ = 6; __ + __ = 14) [fill blanks]",
+    "OA Q9: Write a repeated addition sentence for a picture array and solve (2x5, 3x4) [write equation]",
+    "OA Q10: Draw an array for a repeated addition sentence (3+3+3+3+3=15) [draw array]"
+   ],
+   "comes_from": [
+    "G2.OA.2",
+    "G2.NBT.2",
+    "G2.NBT.1"
+   ],
+   "flows_into": [
+    "G3.OA.1",
+    "G2.NF.1",
+    "G2.G.1"
+   ]
+  },
+  {
+   "id": "G2.OA.2",
+   "grade": "G2",
+   "domain": "OA",
+   "domain_name": "Operations & Algebraic Thinking",
+   "num": 2,
+   "name": "Multiplication and Division B",
+   "kind": "core",
+   "strand": "mult_div",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W09",
+    "W12"
+   ],
+   "other_weeks": [
+    "W32",
+    "W33",
+    "W34"
+   ],
+   "steps": 11,
+   "built": 7,
+   "step_titles": [
+    "Multiples of 10",
+    "Related calculations",
+    "Reasoning about multiplication",
+    "Multiply a 2-digit number by a 1-digit number - no exchange",
+    "Multiply a 2-digit number by a 1-digit number - with exchange",
+    "Link multiplication and division",
+    "Divide a 2-digit number by a 1-digit number - no exchange",
+    "Divide a 2-digit number by a 1-digit number - flexible partitioning",
+    "Divide a 2-digit number by a 1-digit number - with remainders",
+    "Scaling",
+    "How many ways?"
+   ],
+   "ccss_grade": [
+    "2.NBT.A.2",
+    "2.OA.C.4"
+   ],
+   "ccss_other": [
+    "3.NBT.A.3",
+    "3.OA.A.1",
+    "3.OA.A.2",
+    "3.OA.A.3",
+    "3.OA.B.5",
+    "3.OA.B.6",
+    "3.OA.C.7",
+    "4.NBT.B.5",
+    "4.NBT.B.6",
+    "4.OA.A.1"
+   ],
+   "pacing_unit": "Operations & Algebraic Thinking (W09-W13)",
+   "domain_exam": "Operations & Algebraic Thinking test, W13",
+   "exam_items": [],
+   "comes_from": [
+    "G1.OA.2",
+    "G2.NBT.2",
+    "G2.NBT.1"
+   ],
+   "flows_into": [
+    "G2.OA.1"
+   ]
+  },
+  {
+   "id": "G2.OA.3",
+   "grade": "G2",
+   "domain": "OA",
+   "domain_name": "Operations & Algebraic Thinking",
+   "num": 3,
+   "name": "Awsaj supplement lessons",
+   "kind": "supplement",
+   "strand": "add_sub",
+   "sub": null,
+   "also": [
+    "mult_div"
+   ],
+   "weeks": [
+    "W10",
+    "W12"
+   ],
+   "other_weeks": [],
+   "steps": 3,
+   "built": 3,
+   "step_titles": [
+    "Solve one-step word problems using bar models",
+    "Solve two-step word problems identifying both operations",
+    "Odd and even numbers"
+   ],
+   "ccss_grade": [
+    "2.OA.A.1",
+    "2.OA.C.3"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Operations & Algebraic Thinking (W09-W13)",
+   "domain_exam": "Operations & Algebraic Thinking test, W13",
+   "test_with": "G2.OA.1",
+   "exam_items": [
+    "OA Q1: Two-step word problem: total and two known parts, find the third part (83 - 22 - 37) [answer + label]",
+    "OA Q2: Put-together word problem with unknown part (61 total, 27 blue) [answer + label]",
+    "OA Q3: Word problem adding three 2-digit numbers (25+32+19) [answer + label]"
+   ]
+  },
+  {
+   "id": "G2.NBT.1",
+   "grade": "G2",
+   "domain": "NBT",
+   "domain_name": "Number & Operations in Base Ten",
+   "num": 1,
+   "name": "Place Value",
+   "kind": "core",
+   "strand": "place_value",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W01",
+    "W03"
+   ],
+   "other_weeks": [
+    "W13"
+   ],
+   "steps": 14,
+   "built": 9,
+   "step_titles": [
+    "Represent numbers to 100",
+    "Partition numbers to 100",
+    "Number line to 100",
+    "Hundreds",
+    "Represent numbers to 1,000",
+    "Partition numbers to 1,000",
+    "Flexible partitioning of numbers to 1,000",
+    "Hundreds, tens and ones",
+    "Find 1, 10 or 100 more or less",
+    "Number line to 1,000",
+    "Estimate on a number line to 1,000",
+    "Compare numbers to 1,000",
+    "Order numbers to 1,000",
+    "Count in 50s"
+   ],
+   "ccss_grade": [
+    "2.MD.B.6",
+    "2.NBT.A.1",
+    "2.NBT.A.2",
+    "2.NBT.A.3",
+    "2.NBT.A.4",
+    "2.NBT.B.8"
+   ],
+   "ccss_other": [
+    "1.NBT.B.2"
+   ],
+   "pacing_unit": "Number & Operations in Base Ten (W01-W09)",
+   "domain_exam": "Number & Operations in Base Ten test, W09",
+   "exam_items": [
+    "NBT Q1: Create a number from hundreds/tens/ones in words (5 hundreds, 3 tens, 6 ones) [write numeral]",
+    "NBT Q2: Count hundred flats: How many hundreds are shown? [write number]",
+    "NBT Q3: How many groups of 100 can be made from these tens rods? (10 tens = 1 hundred) [write number]",
+    "NBT Q4: Read a base-ten block picture (flats, rods, cubes): What number is shown? [write numeral]",
+    "NBT Q5: Skip-count sequences within 1000 by 1s, 5s, 10s, 100s (non-zero start: 58,63; 372,382 crossing 400) [fill 4 blanks each]",
+    "NBT Q6: Convert between forms: expanded -> standard, standard -> expanded, words -> standard, standard -> words [write number/words]",
+    "NBT Q7: Compare two 3-digit numbers with >, <, = (476 vs 467, 153 vs 160) [symbol in circle]",
+    "NBT Q11: Mentally add/subtract 10 or 100 to 3-digit numbers incl. crossing (197+10, 853-100, 218-10) [fill blank]",
+    "MD Q7: Use a blank number line starting at 49 to solve 49 + 15 = x [write x]"
+   ],
+   "comes_from": [
+    "G1.NBT.1"
+   ],
+   "flows_into": [
+    "G3.NBT.1",
+    "G2.OA.1",
+    "G2.OA.2",
+    "G2.NBT.2",
+    "G2.MD.1",
+    "G2.MD.2",
+    "G2.MD.3",
+    "G2.MD.4",
+    "G3.OA.1",
+    "G3.OA.2"
+   ]
+  },
+  {
+   "id": "G2.NBT.2",
+   "grade": "G2",
+   "domain": "NBT",
+   "domain_name": "Number & Operations in Base Ten",
+   "num": 2,
+   "name": "Addition and Subtraction",
+   "kind": "core",
+   "strand": "add_sub",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W04",
+    "W09"
+   ],
+   "other_weeks": [],
+   "steps": 22,
+   "built": 18,
+   "step_titles": [
+    "Apply number bonds within 10",
+    "Add and subtract 1s",
+    "Add and subtract 10s",
+    "Add and subtract 100s",
+    "Spot the pattern",
+    "Add 1s across a 10",
+    "Add 10s across a 100",
+    "Subtract 1s across a 10",
+    "Subtract 10s across a 100",
+    "Make connections",
+    "Add two numbers (no exchange)",
+    "Subtract two numbers (no exchange)",
+    "Add two numbers (across a 10)",
+    "Add two numbers (across a 100)",
+    "Subtract two numbers (across a 10)",
+    "Subtract two numbers (across a 100)",
+    "Add 2-digit and 3-digit numbers",
+    "Subtract a 2-digit number from a 3-digit number",
+    "Complements to 100",
+    "Estimate answers",
+    "Inverse operations",
+    "Make decisions"
+   ],
+   "ccss_grade": [
+    "2.NBT.B.5",
+    "2.NBT.B.7",
+    "2.NBT.B.8",
+    "2.NBT.B.9",
+    "2.OA.B.2"
+   ],
+   "ccss_other": [
+    "3.NBT.A.1",
+    "3.NBT.A.2"
+   ],
+   "pacing_unit": "Number & Operations in Base Ten (W01-W09)",
+   "domain_exam": "Number & Operations in Base Ten test, W09",
+   "exam_items": [
+    "NBT Q8: Vertical 2-digit add with regroup and subtract with regroup (47+25, 82-39) [write under bar]",
+    "NBT Q10: Vertical 3-digit add/subtract with regrouping (582+271, 594-368) [write under bar]",
+    "NBT Q12: Explain why 325 = 300 + 20 + 5 (written explanation of place value) [written explanation]",
+    "OA Q4: Fluency within 20, vertical column format (7+3, 18-6, 5+8, 9-6, 4+3, 13-7) [write under bar]",
+    "OA Q5: Fluency within 20, horizontal (2+17, 16-8, 6+9) [fill blank]"
+   ],
+   "comes_from": [
+    "G1.OA.1",
+    "G2.NBT.1"
+   ],
+   "flows_into": [
+    "G3.NBT.2",
+    "G2.OA.1",
+    "G2.OA.2",
+    "G2.MD.3",
+    "G2.MD.5",
+    "G3.OA.1",
+    "G3.OA.2"
+   ]
+  },
+  {
+   "id": "G2.NBT.3",
+   "grade": "G2",
+   "domain": "NBT",
+   "domain_name": "Number & Operations in Base Ten",
+   "num": 3,
+   "name": "Awsaj supplement lessons",
+   "kind": "supplement",
+   "strand": "add_sub",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W09",
+    "W09"
+   ],
+   "other_weeks": [],
+   "steps": 1,
+   "built": 1,
+   "step_titles": [
+    "Add up to four two-digit numbers"
+   ],
+   "ccss_grade": [
+    "2.NBT.B.6"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Number & Operations in Base Ten (W01-W09)",
+   "domain_exam": "Number & Operations in Base Ten test, W09",
+   "test_with": "G2.NBT.2",
+   "exam_items": [
+    "NBT Q9: Add four 2-digit numbers in a horizontal equation (87+56+40+19) [fill blank]"
+   ]
+  },
+  {
+   "id": "G2.NBT.90",
+   "grade": "G2",
+   "domain": "NBT",
+   "domain_name": "Number & Operations in Base Ten",
+   "num": 90,
+   "name": "Awsaj supplement lessons (domain tests)",
+   "kind": "supplement",
+   "strand": "place_value",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W02",
+    "W02"
+   ],
+   "other_weeks": [],
+   "steps": 1,
+   "built": 1,
+   "step_titles": [
+    "Read and write numbers to 1,000 in words, numerals and expanded form"
+   ],
+   "ccss_grade": [
+    "2.NBT.A.3"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Number & Operations in Base Ten (W01-W09)",
+   "domain_exam": "Number & Operations in Base Ten test, W09",
+   "test_with": "G2.NBT.1",
+   "exam_items": []
+  },
+  {
+   "id": "G2.NF.1",
+   "grade": "G2",
+   "domain": "NF",
+   "domain_name": "Number & Operations - Fractions",
+   "num": 1,
+   "name": "Fractions B",
+   "kind": "core",
+   "strand": "fractions",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W35",
+    "W38"
+   ],
+   "other_weeks": [],
+   "steps": 8,
+   "built": 6,
+   "step_titles": [
+    "Equivalent fractions on a number line",
+    "Equivalent fractions as bar models",
+    "Add fractions",
+    "Subtract fractions",
+    "Partition the whole",
+    "Unit fractions of a set of objects",
+    "Non-unit fractions of a set of objects",
+    "Reasoning with fractions of an amount"
+   ],
+   "ccss_grade": [],
+   "ccss_other": [
+    "3.NF.A.1",
+    "3.NF.A.2",
+    "3.NF.A.3.A",
+    "3.NF.A.3.B",
+    "3.OA.A.2",
+    "3.OA.A.3",
+    "4.NF.B.3"
+   ],
+   "pacing_unit": null,
+   "domain_exam": null,
+   "exam_items": [],
+   "comes_from": [
+    "G2.G.1",
+    "G2.OA.1"
+   ],
+   "flows_into": [
+    "G3.NF.1"
+   ]
+  },
+  {
+   "id": "G2.MD.1",
+   "grade": "G2",
+   "domain": "MD",
+   "domain_name": "Measurement & Data",
+   "num": 1,
+   "name": "Length and Perimeter",
+   "kind": "core",
+   "strand": "measurement",
+   "sub": "length",
+   "also": [],
+   "weeks": [
+    "W14",
+    "W16"
+   ],
+   "other_weeks": [],
+   "steps": 12,
+   "built": 4,
+   "step_titles": [
+    "Measure in metres and centimetres",
+    "Measure in millimetres",
+    "Measure in centimetres and millimetres",
+    "Metres, centimetres and millimetres",
+    "Equivalent lengths (metres and centimetres)",
+    "Equivalent lengths (centimetres and millimetres)",
+    "Compare lengths",
+    "Add lengths",
+    "Subtract lengths",
+    "What is perimeter?",
+    "Measure perimeter",
+    "Calculate perimeter"
+   ],
+   "ccss_grade": [
+    "2.MD.A.1",
+    "2.MD.A.2",
+    "2.MD.A.4",
+    "2.MD.B.5"
+   ],
+   "ccss_other": [
+    "3.MD.D.8",
+    "4.MD.A.1"
+   ],
+   "pacing_unit": "Measurement & Data (W13-W25)",
+   "domain_exam": "Measurement & Data test, W25",
+   "exam_items": [
+    "MD Q1: Measure a pictured object in inches with a ruler (whole inches) [write length + unit]",
+    "MD Q2: Measure the same object in inches AND centimeters [two lengths]",
+    "MD Q3: Which unit is longer: centimeter or inch; yard or foot [write word]",
+    "MD Q5: Measure length and width of your paper in cm and find the difference [three values]",
+    "MD Q6: Word problem on a football field: start 17-yard line, run x yards, stop at 54 (unknown change) [answer + label]"
+   ],
+   "comes_from": [
+    "G1.MD.2",
+    "G2.NBT.1"
+   ],
+   "flows_into": [
+    "G3.MD.2",
+    "G3.MD.1"
+   ]
+  },
+  {
+   "id": "G2.MD.2",
+   "grade": "G2",
+   "domain": "MD",
+   "domain_name": "Measurement & Data",
+   "num": 2,
+   "name": "Mass and Capacity",
+   "kind": "core",
+   "strand": "measurement",
+   "sub": "mass_capacity",
+   "also": [],
+   "weeks": [
+    "W18",
+    "W18"
+   ],
+   "other_weeks": [
+    "W35",
+    "W36",
+    "W37"
+   ],
+   "steps": 11,
+   "built": 10,
+   "step_titles": [
+    "Compare mass",
+    "Compare capacity and volume",
+    "Use scales",
+    "Measure mass in grams",
+    "Measure mass in kilograms and grams",
+    "Equivalent masses (kilograms and grams)",
+    "Add and subtract mass",
+    "Measure capacity and volume in millilitres",
+    "Measure capacity and volume in litres and millilitres",
+    "Equivalent capacities and volumes (litres and millilitres)",
+    "Add and subtract capacity and volume"
+   ],
+   "ccss_grade": [],
+   "ccss_other": [
+    "3.MD.A.2",
+    "4.MD.A.1",
+    "K.MD.A.2"
+   ],
+   "pacing_unit": "Measurement & Data (W13-W25)",
+   "domain_exam": "Measurement & Data test, W25",
+   "exam_items": [],
+   "comes_from": [
+    "G1.MD.3",
+    "G2.NBT.1"
+   ],
+   "flows_into": []
+  },
+  {
+   "id": "G2.MD.3",
+   "grade": "G2",
+   "domain": "MD",
+   "domain_name": "Measurement & Data",
+   "num": 3,
+   "name": "Money",
+   "kind": "core",
+   "strand": "money",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W19",
+    "W20"
+   ],
+   "other_weeks": [],
+   "steps": 5,
+   "built": 5,
+   "step_titles": [
+    "Riyals and dirhams",
+    "Convert riyals and dirhams",
+    "Add money (riyals and dirhams)",
+    "Subtract money (riyals and dirhams)",
+    "Find change (riyals and dirhams)"
+   ],
+   "ccss_grade": [
+    "2.MD.C.8"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Measurement & Data (W13-W25)",
+   "domain_exam": "Measurement & Data test, W25",
+   "exam_items": [
+    "MD Q9: Money: total of dollar bills, quarters, dimes, nickel, pennies (written list, no pictures) in $ notation [write $ amount]"
+   ],
+   "comes_from": [
+    "G1.MD.1",
+    "G2.NBT.2",
+    "G2.NBT.1"
+   ],
+   "flows_into": [
+    "G3.MD.3"
+   ]
+  },
+  {
+   "id": "G2.MD.4",
+   "grade": "G2",
+   "domain": "MD",
+   "domain_name": "Measurement & Data",
+   "num": 4,
+   "name": "Time",
+   "kind": "core",
+   "strand": "time",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W20",
+    "W23"
+   ],
+   "other_weeks": [],
+   "steps": 12,
+   "built": 5,
+   "step_titles": [
+    "Roman numerals to 12",
+    "Tell the time to 5 minutes",
+    "Tell the time to the minute",
+    "Read time on a digital clock",
+    "Use am and pm",
+    "Years, months and days",
+    "Days and hours",
+    "Hours and minutes - use start and end times",
+    "Hours and minutes - use durations",
+    "Minutes and seconds",
+    "Units of time",
+    "Solve problems with time"
+   ],
+   "ccss_grade": [
+    "2.MD.C.7"
+   ],
+   "ccss_other": [
+    "3.MD.A.1"
+   ],
+   "pacing_unit": "Measurement & Data (W13-W25)",
+   "domain_exam": "Measurement & Data test, W25",
+   "exam_items": [
+    "MD Q8: Draw hands on an analog clock for a digital time to 5 minutes (10:40) [draw hands]"
+   ],
+   "comes_from": [
+    "G1.MD.4",
+    "G2.NBT.1"
+   ],
+   "flows_into": [
+    "G3.MD.4"
+   ]
+  },
+  {
+   "id": "G2.MD.5",
+   "grade": "G2",
+   "domain": "MD",
+   "domain_name": "Measurement & Data",
+   "num": 5,
+   "name": "Statistics",
+   "kind": "core",
+   "strand": "data",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W23",
+    "W25"
+   ],
+   "other_weeks": [],
+   "steps": 6,
+   "built": 4,
+   "step_titles": [
+    "Interpret pictograms",
+    "Draw pictograms",
+    "Interpret bar charts",
+    "Draw bar charts",
+    "Collect and represent data",
+    "Two-way tables"
+   ],
+   "ccss_grade": [
+    "2.MD.D.10"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Measurement & Data (W13-W25)",
+   "domain_exam": "Measurement & Data test, W25",
+   "exam_items": [
+    "MD Q11: Draw a picture graph from a table (1 symbol = 1 vote), then: total surveyed and how many more [draw + 2 answers]"
+   ],
+   "comes_from": [
+    "G1.MD.5",
+    "G2.NBT.2"
+   ],
+   "flows_into": [
+    "G3.MD.5"
+   ]
+  },
+  {
+   "id": "G2.MD.6",
+   "grade": "G2",
+   "domain": "MD",
+   "domain_name": "Measurement & Data",
+   "num": 6,
+   "name": "Awsaj supplement lessons",
+   "kind": "supplement",
+   "strand": "measurement",
+   "sub": "length",
+   "also": [
+    "data"
+   ],
+   "weeks": [
+    "W17",
+    "W18"
+   ],
+   "other_weeks": [],
+   "steps": 6,
+   "built": 6,
+   "step_titles": [
+    "Measure and estimate in inches and feet",
+    "Measure lengths of a set of objects to the nearest whole unit",
+    "Record the measurement data in a table",
+    "Show measurement data on a line plot",
+    "Solve 'longer by' problems using bar models",
+    "Solve 'shorter by' problems using bar models"
+   ],
+   "ccss_grade": [
+    "2.MD.A.3",
+    "2.MD.B.5",
+    "2.MD.D.9"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Measurement & Data (W13-W25)",
+   "domain_exam": "Measurement & Data test, W25",
+   "test_with": "G2.MD.2",
+   "exam_items": [
+    "MD Q4: Estimate length: multiple choice best unit for a guitar (3 cm/3 in/3 ft/3 m) [circle letter]",
+    "MD Q10: Measure 4 lines to the nearest inch, record in a table and plot X's on a line plot 0-4 [table + X marks]"
+   ]
+  },
+  {
+   "id": "G2.MD.90",
+   "grade": "G2",
+   "domain": "MD",
+   "domain_name": "Measurement & Data",
+   "num": 90,
+   "name": "Awsaj supplement lessons (domain tests)",
+   "kind": "supplement",
+   "strand": "measurement",
+   "sub": "length",
+   "also": [
+    "add_sub"
+   ],
+   "weeks": [
+    "W14",
+    "W14"
+   ],
+   "other_weeks": [],
+   "steps": 2,
+   "built": 2,
+   "step_titles": [
+    "Add and subtract within 100 on a number line (jumps of tens and ones)",
+    "Compare units: inches, feet, yards and centimeters"
+   ],
+   "ccss_grade": [
+    "2.MD.A.2",
+    "2.MD.A.3",
+    "2.MD.B.6",
+    "2.NBT.B.5"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Measurement & Data (W13-W25)",
+   "domain_exam": "Measurement & Data test, W25",
+   "test_with": "G2.MD.1",
+   "exam_items": []
+  },
+  {
+   "id": "G2.G.1",
+   "grade": "G2",
+   "domain": "G",
+   "domain_name": "Geometry",
+   "num": 1,
+   "name": "Fractions A",
+   "kind": "core",
+   "strand": "fractions",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W26",
+    "W27"
+   ],
+   "other_weeks": [
+    "W34",
+    "W35"
+   ],
+   "steps": 8,
+   "built": 4,
+   "step_titles": [
+    "Understand the denominators of unit fractions",
+    "Compare and order unit fractions",
+    "Understand the numerators of non-unit fractions",
+    "Understand the whole",
+    "Compare and order non-unit fractions",
+    "Fractions and scales",
+    "Fractions on a number line",
+    "Count in fractions on a number line"
+   ],
+   "ccss_grade": [
+    "2.G.A.3",
+    "2.MD.B.6"
+   ],
+   "ccss_other": [
+    "3.NF.A.1",
+    "3.NF.A.2",
+    "3.NF.A.3.D"
+   ],
+   "pacing_unit": "Geometry (W26-W30)",
+   "domain_exam": "Geometry test, W30",
+   "exam_items": [
+    "G Q5: Name the partition: is the shape split into halves, thirds, or fourths? [write word]",
+    "G Q6: Draw a circle and split it into equal fourths [draw]",
+    "G Q7: True/false: each shaded amount is equal (same-size wholes partitioned differently) [write True/False]"
+   ],
+   "comes_from": [
+    "G1.G.2",
+    "G2.OA.1"
+   ],
+   "flows_into": [
+    "G2.NF.1"
+   ]
+  },
+  {
+   "id": "G2.G.2",
+   "grade": "G2",
+   "domain": "G",
+   "domain_name": "Geometry",
+   "num": 2,
+   "name": "Shape",
+   "kind": "core",
+   "strand": "geometry",
+   "sub": "shape",
+   "also": [],
+   "weeks": [
+    "W28",
+    "W29"
+   ],
+   "other_weeks": [
+    "W23"
+   ],
+   "steps": 10,
+   "built": 6,
+   "step_titles": [
+    "Recognise and describe 2D shapes",
+    "Recognise and describe 3D shapes",
+    "Make 3D shapes",
+    "Turns and angles",
+    "Compare angles",
+    "Horizontal and vertical",
+    "Draw polygons",
+    "Right angles",
+    "Measure and draw accurately",
+    "Parallel and perpendicular"
+   ],
+   "ccss_grade": [
+    "2.G.A.1",
+    "2.MD.A.1"
+   ],
+   "ccss_other": [
+    "1.G.A.1",
+    "1.G.A.2",
+    "3.MD.B.4",
+    "4.G.A.1",
+    "4.G.A.2",
+    "K.G.A.2",
+    "K.G.B.5"
+   ],
+   "pacing_unit": "Geometry (W26-W30)",
+   "domain_exam": "Geometry test, W30",
+   "exam_items": [
+    "G Q1: Identify/name shapes (rectangle, pentagon, cube, square) [write name]",
+    "G Q2: Draw a triangle; draw a hexagon [draw]"
+   ],
+   "comes_from": [
+    "G1.G.1"
+   ],
+   "flows_into": [
+    "G3.G.1"
+   ]
+  },
+  {
+   "id": "G2.G.90",
+   "grade": "G2",
+   "domain": "G",
+   "domain_name": "Geometry",
+   "num": 90,
+   "name": "Awsaj supplement lessons (domain tests)",
+   "kind": "supplement",
+   "strand": "measurement",
+   "sub": "area_perimeter_volume",
+   "also": [],
+   "weeks": [
+    "W26",
+    "W26"
+   ],
+   "other_weeks": [],
+   "steps": 1,
+   "built": 1,
+   "step_titles": [
+    "Partition a rectangle into rows and columns of squares"
+   ],
+   "ccss_grade": [
+    "2.G.A.2"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Geometry (W26-W30)",
+   "domain_exam": "Geometry test, W30",
+   "test_with": "G2.G.1",
+   "exam_items": [
+    "G Q3: Count unit squares in a partitioned rectangle (3 x 5) [write number]",
+    "G Q4: Draw a rectangle partitioned into 4 rows and 2 columns of equal squares and count them [draw + count]"
+   ]
+  },
+  {
+   "id": "G3.OA.1",
+   "grade": "G3",
+   "domain": "OA",
+   "domain_name": "Operations & Algebraic Thinking",
+   "num": 1,
+   "name": "Multiplication and Division A",
+   "kind": "core",
+   "strand": "mult_div",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W02",
+    "W05"
+   ],
+   "other_weeks": [],
+   "steps": 12,
+   "built": 2,
+   "step_titles": [
+    "Multiples of 3",
+    "Multiply and divide by 6",
+    "6 times-table and division facts",
+    "Multiply and divide by 9",
+    "9 times-table and division facts",
+    "The 3, 6 and 9 times-tables",
+    "Multiply and divide by 7",
+    "7 times-table and division facts",
+    "11 times-table and division facts",
+    "12 times-table and division facts",
+    "Multiply three numbers",
+    "Patterns on the multiplication table"
+   ],
+   "ccss_grade": [
+    "3.OA.B.5",
+    "3.OA.B.6",
+    "3.OA.C.7",
+    "3.OA.D.9"
+   ],
+   "ccss_other": [
+    "4.OA.B.4"
+   ],
+   "pacing_unit": "Operations & Algebraic Thinking (W01-W07)",
+   "domain_exam": "Operations & Algebraic Thinking test, W07",
+   "exam_items": [
+    "OA Q7: Properties without calculating: commutative (8x9 -> 9x8), identity (65x1), distributive (4x(7+5) -> (4x7)+(4x5)) [write number]",
+    "OA Q8: Solve for b using associative property and zero property ((3x6)x8 = b x (6x8); 37 x b = 0) [write b]",
+    "OA Q9: Fact-family pairs: 5 x __ = 25 with 64 / __ = 8 (division as unknown factor) [fill blank]",
+    "OA Q10: Fluency: multiply/divide within 100 incl. 12x3 and 90/9 [fill blank]",
+    "OA Q12: Input/output table X->Y: identify the rule (x 9) [write rule]"
+   ],
+   "comes_from": [
+    "G2.OA.1",
+    "G2.NBT.2",
+    "G2.NBT.1"
+   ],
+   "flows_into": [
+    "G3.OA.2"
+   ]
+  },
+  {
+   "id": "G3.OA.2",
+   "grade": "G3",
+   "domain": "OA",
+   "domain_name": "Operations & Algebraic Thinking",
+   "num": 2,
+   "name": "Multiplication and Division B",
+   "kind": "core",
+   "strand": "mult_div",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W04",
+    "W07"
+   ],
+   "other_weeks": [
+    "W17",
+    "W18",
+    "W32"
+   ],
+   "steps": 17,
+   "built": 8,
+   "step_titles": [
+    "Multiply by 1 and 0",
+    "Factor pairs",
+    "Use factor pairs",
+    "Divide by 10",
+    "Divide by 100",
+    "Divide a 3-digit number by a 1-digit number",
+    "Divide a number by 1 and itself",
+    "Multiply by 10",
+    "Multiply by 100",
+    "Related facts - multiplication and division",
+    "Multiply a 3-digit number by a 1-digit number",
+    "Multiply a 2-digit number by a 1-digit number",
+    "Correspondence problems",
+    "Informal written methods for multiplication",
+    "Divide a 2-digit number by a 1-digit number (1)",
+    "Divide a 2-digit number by a 1-digit number (2)",
+    "Efficient multiplication"
+   ],
+   "ccss_grade": [
+    "3.NBT.A.3",
+    "3.OA.A.3",
+    "3.OA.A.4",
+    "3.OA.B.5",
+    "3.OA.B.6",
+    "3.OA.D.8"
+   ],
+   "ccss_other": [
+    "4.NBT.A.1",
+    "4.NBT.B.5",
+    "4.NBT.B.6",
+    "4.OA.B.4",
+    "5.NBT.A.2"
+   ],
+   "pacing_unit": "Operations & Algebraic Thinking (W01-W07)",
+   "domain_exam": "Operations & Algebraic Thinking test, W07",
+   "exam_items": [
+    "NBT Q9: Vertical column: multiple of 10 x 1-digit (40x3, 70x6) [write under bar]",
+    "NBT Q10: Horizontal: multiple of 10 x 1-digit (80x2, 60x5, 30x9, 90x4) [fill blank]",
+    "NBT Q11: Word problem: 1-digit x multiple of 10 (7 books x 40 pages) [answer + label]",
+    "NBT Q12: Word problem: 1-digit x multiple of 10 (6 times x 30 yards) [answer + label]",
+    "OA Q5: Multiplication word problem (8 rows of 4 seeds) -- NOTE key shows 5, error; correct 32 [answer + label]",
+    "OA Q6: Find the unknown in any position: 3 x __ = 18; __ / 7 = 10; __ / 9 = 5 [fill blank]",
+    "OA Q11: Two-step word problem: subtract then divide equally (44-16)/4 [answer + label]"
+   ],
+   "comes_from": [
+    "G3.OA.1",
+    "G2.NBT.2",
+    "G2.NBT.1"
+   ],
+   "flows_into": [
+    "G4.OA.1",
+    "G3.NF.1",
+    "G3.MD.1"
+   ]
+  },
+  {
+   "id": "G3.OA.3",
+   "grade": "G3",
+   "domain": "OA",
+   "domain_name": "Operations & Algebraic Thinking",
+   "num": 3,
+   "name": "Awsaj supplement lessons",
+   "kind": "supplement",
+   "strand": "mult_div",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W06",
+    "W06"
+   ],
+   "other_weeks": [],
+   "steps": 1,
+   "built": 1,
+   "step_titles": [
+    "Two-step word problems with the four operations"
+   ],
+   "ccss_grade": [
+    "3.OA.D.8"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Operations & Algebraic Thinking (W01-W07)",
+   "domain_exam": "Operations & Algebraic Thinking test, W07",
+   "test_with": "G3.OA.2",
+   "exam_items": []
+  },
+  {
+   "id": "G3.OA.90",
+   "grade": "G3",
+   "domain": "OA",
+   "domain_name": "Operations & Algebraic Thinking",
+   "num": 90,
+   "name": "Awsaj supplement lessons (domain tests)",
+   "kind": "supplement",
+   "strand": "mult_div",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W05",
+    "W05"
+   ],
+   "other_weeks": [],
+   "steps": 2,
+   "built": 2,
+   "step_titles": [
+    "Properties of multiplication: commutative, identity and distributive",
+    "Find the rule in an input-output table"
+   ],
+   "ccss_grade": [
+    "3.OA.B.5",
+    "3.OA.D.9"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Operations & Algebraic Thinking (W01-W07)",
+   "domain_exam": "Operations & Algebraic Thinking test, W07",
+   "test_with": "G3.OA.2",
+   "exam_items": []
+  },
+  {
+   "id": "G3.NBT.1",
+   "grade": "G3",
+   "domain": "NBT",
+   "domain_name": "Number & Operations in Base Ten",
+   "num": 1,
+   "name": "Place Value",
+   "kind": "core",
+   "strand": "place_value",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W11",
+    "W14"
+   ],
+   "other_weeks": [
+    "W30",
+    "W31"
+   ],
+   "steps": 18,
+   "built": 13,
+   "step_titles": [
+    "Represent numbers to 1,000",
+    "Partition numbers to 1,000",
+    "Number line to 1,000",
+    "Thousands",
+    "Represent numbers to 10,000",
+    "Partition numbers to 10,000",
+    "Flexible partitioning of numbers to 10,000",
+    "Find 1, 10, 100, 1,000 more or less",
+    "Number line to 10,000",
+    "Estimate on a number line to 10,000",
+    "Compare numbers to 10,000",
+    "Order numbers to 10,000",
+    "Roman numerals",
+    "Round to the nearest 10",
+    "Round to the nearest 100",
+    "Round to the nearest 1,000",
+    "Round to the nearest 10, 100 or 1,000",
+    "Negative numbers"
+   ],
+   "ccss_grade": [
+    "3.NBT.A.1"
+   ],
+   "ccss_other": [
+    "2.MD.B.6",
+    "2.NBT.A.1",
+    "2.NBT.A.3",
+    "2.NBT.B.8",
+    "4.NBT.A.1",
+    "4.NBT.A.2",
+    "4.NBT.A.3",
+    "6.NS.C.6"
+   ],
+   "pacing_unit": "Number & Operations in Base Ten (W11-W19)",
+   "domain_exam": "Number & Operations in Base Ten test, W19",
+   "exam_items": [
+    "NBT Q1: Round 3-digit numbers to the nearest ten (incl. 505 -> 510) [write rounded number]",
+    "NBT Q2: Round 3-digit numbers to the nearest hundred [write rounded number]",
+    "NBT Q3: Round 4-digit numbers to the nearest ten (incl. 8,896 -> 8,900) [write rounded number]",
+    "NBT Q4: Round 4-digit numbers to the nearest hundred [write rounded number]"
+   ],
+   "comes_from": [
+    "G2.NBT.1"
+   ],
+   "flows_into": [
+    "G4.NBT.1",
+    "G3.NBT.2",
+    "G3.MD.1",
+    "G3.MD.2",
+    "G3.MD.3",
+    "G3.MD.4"
+   ]
+  },
+  {
+   "id": "G3.NBT.2",
+   "grade": "G3",
+   "domain": "NBT",
+   "domain_name": "Number & Operations in Base Ten",
+   "num": 2,
+   "name": "Addition and Subtraction",
+   "kind": "core",
+   "strand": "add_sub",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W14",
+    "W17"
+   ],
+   "other_weeks": [],
+   "steps": 10,
+   "built": 3,
+   "step_titles": [
+    "Add and subtract 1s, 10s, 100s and 1,000s",
+    "Add up to two 4-digit numbers - no exchange",
+    "Add two 4-digit numbers - one exchange",
+    "Add two 4-digit numbers - more than one exchange",
+    "Subtract two 4-digit numbers - no exchange",
+    "Subtract two 4-digit numbers - one exchange",
+    "Subtract two 4-digit numbers - more than one exchange",
+    "Efficient subtraction",
+    "Estimate answers",
+    "Checking strategies"
+   ],
+   "ccss_grade": [
+    "3.NBT.A.1",
+    "3.NBT.A.2"
+   ],
+   "ccss_other": [
+    "4.NBT.B.4"
+   ],
+   "pacing_unit": "Number & Operations in Base Ten (W11-W19)",
+   "domain_exam": "Number & Operations in Base Ten test, W19",
+   "exam_items": [
+    "NBT Q5: Vertical column 3-digit add and subtract with regrouping (486+163; 837-659 with exchanges across) [write under bar]",
+    "NBT Q6: Horizontal 3-digit add and subtract (216+458; 504-397 subtract across zero) [fill blank]",
+    "NBT Q7: Addition word problem with 3-digit numbers (274+359 students) [answer + label]",
+    "NBT Q8: Comparison subtraction word problem 'how many more' (603-485) [answer + label]"
+   ],
+   "comes_from": [
+    "G2.NBT.2",
+    "G3.NBT.1"
+   ],
+   "flows_into": [
+    "G4.NBT.2",
+    "G3.MD.3",
+    "G3.MD.5"
+   ]
+  },
+  {
+   "id": "G3.NBT.90",
+   "grade": "G3",
+   "domain": "NBT",
+   "domain_name": "Number & Operations in Base Ten",
+   "num": 90,
+   "name": "Awsaj supplement lessons (domain tests)",
+   "kind": "supplement",
+   "strand": "add_sub",
+   "sub": null,
+   "also": [
+    "mult_div"
+   ],
+   "weeks": [
+    "W17",
+    "W17"
+   ],
+   "other_weeks": [],
+   "steps": 1,
+   "built": 1,
+   "step_titles": [
+    "Solve addition and subtraction word problems within 1,000 using bar models"
+   ],
+   "ccss_grade": [
+    "3.NBT.A.2",
+    "3.OA.D.8"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Number & Operations in Base Ten (W11-W19)",
+   "domain_exam": "Number & Operations in Base Ten test, W19",
+   "test_with": "G3.NBT.2",
+   "exam_items": []
+  },
+  {
+   "id": "G3.NF.1",
+   "grade": "G3",
+   "domain": "NF",
+   "domain_name": "Number & Operations - Fractions",
+   "num": 1,
+   "name": "Fractions",
+   "kind": "core",
+   "strand": "fractions",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W07",
+    "W11"
+   ],
+   "other_weeks": [],
+   "steps": 16,
+   "built": 15,
+   "step_titles": [
+    "Understand the whole",
+    "Count beyond 1",
+    "Partition a mixed number",
+    "Number lines with mixed numbers",
+    "Understand improper fractions",
+    "Convert mixed numbers to improper fractions",
+    "Convert improper fractions to mixed numbers",
+    "Equivalent fraction families",
+    "Fractions on a number line",
+    "Equivalent fractions on a number line",
+    "Compare and order mixed numbers",
+    "Add two or more fractions",
+    "Add fractions and mixed numbers",
+    "Subtract two fractions",
+    "Subtract from whole amounts",
+    "Subtract from mixed numbers"
+   ],
+   "ccss_grade": [
+    "3.NF.A.1",
+    "3.NF.A.2",
+    "3.NF.A.3",
+    "3.NF.A.3.A",
+    "3.NF.A.3.B",
+    "3.NF.A.3.C"
+   ],
+   "ccss_other": [
+    "4.NF.A.1",
+    "4.NF.A.2",
+    "4.NF.B.3",
+    "4.NF.B.3.B"
+   ],
+   "pacing_unit": "Number & Operations: Fractions (W07-W11)",
+   "domain_exam": "Number & Operations: Fractions test, W11",
+   "exam_items": [
+    "NF Q1: How many equal parts and what could you name each part (pentagon in 2, hexagon in 6) [number + unit fraction]",
+    "NF Q2: What fraction is shown (shaded parts of a rectangle) [write fraction]",
+    "NF Q3: Divide a rectangle and shade to show a fraction [draw + shade]",
+    "NF Q4: How many equal pieces is the number line 0-1 split into [write number]",
+    "NF Q5: Partition a 0-1 number line into 6 equal pieces and label 5/6 as point A [draw ticks + point]",
+    "NF Q6: Which letter shows 1/6 on a number line with points A, B, C [write letter]",
+    "NF Q7: Using two blank number lines (fourths/eighths), find the fraction equivalent to 1/4 [write fraction]",
+    "NF Q8: Shade figure B (eighths) to make it equivalent to figure A (fourths shaded) [shade]",
+    "NF Q9: List one equivalent fraction for each (3/6, 2/8, 1/3, 4/6) [write fraction]",
+    "NF Q10: Compare fractions with same denominator / same numerator with >, <, = (4/6 vs 3/6; 5/8 vs 5/6) [symbol in circle]",
+    "NF Q11: Write fractions as whole numbers (8/4, 12/3, 18/6, 14/2) [write whole number]"
+   ],
+   "comes_from": [
+    "G2.NF.1",
+    "G3.OA.2"
+   ],
+   "flows_into": [
+    "G4.NF.1"
+   ]
+  },
+  {
+   "id": "G3.MD.1",
+   "grade": "G3",
+   "domain": "MD",
+   "domain_name": "Measurement & Data",
+   "num": 1,
+   "name": "Area",
+   "kind": "core",
+   "strand": "measurement",
+   "sub": "area_perimeter_volume",
+   "also": [],
+   "weeks": [
+    "W19",
+    "W19"
+   ],
+   "other_weeks": [],
+   "steps": 4,
+   "built": 0,
+   "step_titles": [
+    "Make shapes",
+    "What is area?",
+    "Count squares",
+    "Compare areas"
+   ],
+   "ccss_grade": [
+    "3.MD.C.5",
+    "3.MD.C.6"
+   ],
+   "ccss_other": [
+    "2.G.A.2"
+   ],
+   "pacing_unit": "Measurement & Data (W19-W28)",
+   "domain_exam": "Measurement & Data test, W28",
+   "exam_items": [
+    "MD Q5: Area by counting unit squares in a gridded rectangle [area in units squared]",
+    "MD Q6: Area of an irregular shaded shape on a grid (count squares) [area in units squared]"
+   ],
+   "comes_from": [
+    "G3.NBT.1",
+    "G3.OA.2",
+    "G2.MD.1"
+   ],
+   "flows_into": [
+    "G4.MD.1"
+   ]
+  },
+  {
+   "id": "G3.MD.2",
+   "grade": "G3",
+   "domain": "MD",
+   "domain_name": "Measurement & Data",
+   "num": 2,
+   "name": "Length and Perimeter",
+   "kind": "core",
+   "strand": "measurement",
+   "sub": "length",
+   "also": [],
+   "weeks": [
+    "W20",
+    "W22"
+   ],
+   "other_weeks": [
+    "W32",
+    "W33"
+   ],
+   "steps": 9,
+   "built": 9,
+   "step_titles": [
+    "Measure in kilometres and metres",
+    "Equivalent lengths (kilometres and metres)",
+    "Perimeter on a grid",
+    "Perimeter of a rectangle",
+    "Perimeter of rectilinear shapes",
+    "Find missing lengths in rectilinear shapes",
+    "Calculate the perimeter of rectilinear shapes",
+    "Perimeter of regular polygons",
+    "Perimeter of polygons"
+   ],
+   "ccss_grade": [
+    "3.MD.D.8"
+   ],
+   "ccss_other": [
+    "4.MD.A.1"
+   ],
+   "pacing_unit": "Measurement & Data (W19-W28)",
+   "domain_exam": "Measurement & Data test, W28",
+   "exam_items": [
+    "MD Q10: Perimeter word problem: regular octagon, side 4 in [perimeter + unit]"
+   ],
+   "comes_from": [
+    "G2.MD.1",
+    "G3.NBT.1"
+   ],
+   "flows_into": [
+    "G4.MD.1",
+    "G4.MD.3",
+    "G4.MD.4"
+   ]
+  },
+  {
+   "id": "G3.MD.3",
+   "grade": "G3",
+   "domain": "MD",
+   "domain_name": "Measurement & Data",
+   "num": 3,
+   "name": "Money",
+   "kind": "core",
+   "strand": "money",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W22",
+    "W23"
+   ],
+   "other_weeks": [],
+   "steps": 6,
+   "built": 0,
+   "step_titles": [
+    "Convert between riyals and dirhams",
+    "Riyals, tens, ones and dirhams",
+    "Compare amounts of money",
+    "Solve problems with money (riyals and dirhams)",
+    "Estimate with money (riyals and dirhams)",
+    "Calculate with money (riyals and dirhams)"
+   ],
+   "ccss_grade": [
+    "3.NBT.A.1",
+    "3.OA.D.8"
+   ],
+   "ccss_other": [
+    "2.MD.C.8",
+    "4.MD.A.1",
+    "4.MD.A.2"
+   ],
+   "pacing_unit": "Measurement & Data (W19-W28)",
+   "domain_exam": "Measurement & Data test, W28",
+   "exam_items": [],
+   "comes_from": [
+    "G2.MD.3",
+    "G3.NBT.2",
+    "G3.NBT.1"
+   ],
+   "flows_into": []
+  },
+  {
+   "id": "G3.MD.4",
+   "grade": "G3",
+   "domain": "MD",
+   "domain_name": "Measurement & Data",
+   "num": 4,
+   "name": "Time",
+   "kind": "core",
+   "strand": "time",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W24",
+    "W26"
+   ],
+   "other_weeks": [],
+   "steps": 6,
+   "built": 5,
+   "step_titles": [
+    "Hours, minutes and seconds",
+    "Years, months, weeks and days",
+    "Convert between analogue and digital times",
+    "Convert to the 24 hour clock",
+    "Convert from the 24 hour clock",
+    "Solve problems with time"
+   ],
+   "ccss_grade": [
+    "3.MD.A.1"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Measurement & Data (W19-W28)",
+   "domain_exam": "Measurement & Data test, W28",
+   "exam_items": [
+    "MD Q1: Elapsed time across the hour: it is 11:49, draw hands for the time 52 minutes later [draw hands]"
+   ],
+   "comes_from": [
+    "G2.MD.4",
+    "G3.NBT.1"
+   ],
+   "flows_into": []
+  },
+  {
+   "id": "G3.MD.5",
+   "grade": "G3",
+   "domain": "MD",
+   "domain_name": "Measurement & Data",
+   "num": 5,
+   "name": "Statistics",
+   "kind": "core",
+   "strand": "data",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W26",
+    "W27"
+   ],
+   "other_weeks": [
+    "W37"
+   ],
+   "steps": 7,
+   "built": 2,
+   "step_titles": [
+    "Draw pictograms",
+    "Interpret pictograms",
+    "Draw bar charts",
+    "Interpret charts",
+    "Interpret line graphs",
+    "Comparison, sum and difference",
+    "Draw line graphs"
+   ],
+   "ccss_grade": [
+    "3.MD.B.3"
+   ],
+   "ccss_other": [
+    "5.G.A.2"
+   ],
+   "pacing_unit": "Measurement & Data (W19-W28)",
+   "domain_exam": "Measurement & Data test, W28",
+   "exam_items": [
+    "MD Q3: Draw a scaled bar graph (scale of 2) from a table, then total and how many more [draw bars + 2 answers]"
+   ],
+   "comes_from": [
+    "G2.MD.5",
+    "G3.NBT.2"
+   ],
+   "flows_into": [
+    "G4.MD.2"
+   ]
+  },
+  {
+   "id": "G3.MD.6",
+   "grade": "G3",
+   "domain": "MD",
+   "domain_name": "Measurement & Data",
+   "num": 6,
+   "name": "Awsaj supplement lessons",
+   "kind": "supplement",
+   "strand": "measurement",
+   "sub": "area_perimeter_volume",
+   "also": [
+    "data",
+    "fractions"
+   ],
+   "weeks": [
+    "W20",
+    "W28"
+   ],
+   "other_weeks": [
+    "W07"
+   ],
+   "steps": 6,
+   "built": 6,
+   "step_titles": [
+    "Area as multiplication",
+    "Distributive and additive area",
+    "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+    "Partition shapes into equal areas",
+    "Build a line plot from inch measurements",
+    "Measure to the half and quarter inch"
+   ],
+   "ccss_grade": [
+    "3.G.A.2",
+    "3.MD.A.2",
+    "3.MD.B.4",
+    "3.MD.C.7",
+    "3.MD.C.7.A",
+    "3.MD.C.7.B",
+    "3.MD.C.7.C",
+    "3.MD.C.7.D"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Measurement & Data (W19-W28)",
+   "domain_exam": "Measurement & Data test, W28",
+   "test_with": "G3.MD.2",
+   "exam_items": [
+    "MD Q2: Mass word problem in grams (164 g - 96 g) [answer + unit]",
+    "MD Q4: Measure 5 lines to the nearest half/quarter inch, record in a table, plot on a line plot 0-2 in halves [table + X marks]",
+    "MD Q7: Area of a labelled rectangle (7 m x 5 m) using multiplication [area with unit squared]",
+    "MD Q8: Area word problem (room 9 ft by 8 ft) [area with unit squared]",
+    "MD Q9: Area of a rectilinear (L-shaped) figure by decomposing, labelled sides [area with unit squared]",
+    "G Q5: Partition a shape (parallelogram, trapezoid, square) into 2/3/4 equal parts and label each part as a unit fraction [draw lines + label fraction]",
+    "G Q6: Is this shape partitioned into equal areas? Yes/No (3 shapes) [write Yes/No]"
+   ]
+  },
+  {
+   "id": "G3.G.1",
+   "grade": "G3",
+   "domain": "G",
+   "domain_name": "Geometry",
+   "num": 1,
+   "name": "Shape",
+   "kind": "core",
+   "strand": "geometry",
+   "sub": "shape",
+   "also": [],
+   "weeks": [
+    "W28",
+    "W30"
+   ],
+   "other_weeks": [],
+   "steps": 8,
+   "built": 6,
+   "step_titles": [
+    "Understand angles as turns",
+    "Identify angles",
+    "Compare and order angles",
+    "Triangles",
+    "Quadrilaterals",
+    "Polygons",
+    "Lines of symmetry",
+    "Complete a symmetric figure"
+   ],
+   "ccss_grade": [
+    "3.G.A.1"
+   ],
+   "ccss_other": [
+    "4.G.A.3",
+    "4.MD.C.5",
+    "5.G.B.3"
+   ],
+   "pacing_unit": "Geometry (W28-W30)",
+   "domain_exam": "Geometry test, W30",
+   "exam_items": [
+    "G Q1: List two attributes of a shape (trapezoid; rectangle) [written attributes]",
+    "G Q2: Draw 2 different quadrilaterals; draw two shapes that are not quadrilaterals [draw]",
+    "G Q3: Circle all the quadrilaterals (mixed set incl. kite, rotated square) [circle]",
+    "G Q4: Circle all the rectangles, rhombuses and squares (mixed set) [circle]"
+   ],
+   "comes_from": [
+    "G2.G.2"
+   ],
+   "flows_into": [
+    "G4.G.1"
+   ]
+  },
+  {
+   "id": "G3.G.2",
+   "grade": "G3",
+   "domain": "G",
+   "domain_name": "Geometry",
+   "num": 2,
+   "name": "Position and Direction",
+   "kind": "core",
+   "strand": "geometry",
+   "sub": "position",
+   "also": [],
+   "weeks": [
+    "W38",
+    "W38"
+   ],
+   "other_weeks": [],
+   "steps": 5,
+   "built": 4,
+   "step_titles": [
+    "Describe position using coordinates",
+    "Draw 2-D shapes on a grid",
+    "Translate on a grid",
+    "Plot coordinates",
+    "Describe translation on a grid"
+   ],
+   "ccss_grade": [
+    "3.G.A.1"
+   ],
+   "ccss_other": [
+    "5.G.A.1",
+    "5.G.A.2"
+   ],
+   "pacing_unit": "Geometry (W28-W30)",
+   "domain_exam": "Geometry test, W30",
+   "exam_items": [],
+   "comes_from": [
+    "G1.G.3"
+   ],
+   "flows_into": [
+    "G4.G.2"
+   ]
+  },
+  {
+   "id": "G4.OA.1",
+   "grade": "G4",
+   "domain": "OA",
+   "domain_name": "Operations & Algebraic Thinking",
+   "num": 1,
+   "name": "Multiplication and Division A",
+   "kind": "core",
+   "strand": "mult_div",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W06",
+    "W09"
+   ],
+   "other_weeks": [
+    "W05",
+    "W32",
+    "W33"
+   ],
+   "steps": 10,
+   "built": 7,
+   "step_titles": [
+    "Multiples",
+    "Common multiples",
+    "Factors",
+    "Common factors",
+    "Prime numbers",
+    "Multiply by 10, 100 and 1,000",
+    "Divide by 10, 100 and 1,000",
+    "Multiples of 10, 100 and 1,000",
+    "Square numbers",
+    "Cube numbers"
+   ],
+   "ccss_grade": [
+    "4.NBT.A.1",
+    "4.OA.B.4"
+   ],
+   "ccss_other": [
+    "5.NBT.A.2",
+    "6.EE.A.1",
+    "6.NS.B.4"
+   ],
+   "pacing_unit": "Operations & Algebraic Thinking (W08-W11)",
+   "domain_exam": "Operations & Algebraic Thinking test, W11",
+   "exam_items": [
+    "OA Q8: List all the factors of a number (16, 40, 28) [list]",
+    "OA Q9: List the first five multiples of a number (6, 3, 17) [list]",
+    "OA Q10: Write five prime numbers and five composite numbers [two lists]"
+   ],
+   "comes_from": [
+    "G3.OA.2",
+    "G4.NBT.2",
+    "G4.NBT.1"
+   ],
+   "flows_into": [
+    "G4.NBT.3"
+   ]
+  },
+  {
+   "id": "G4.OA.2",
+   "grade": "G4",
+   "domain": "OA",
+   "domain_name": "Operations & Algebraic Thinking",
+   "num": 2,
+   "name": "Awsaj supplement lessons",
+   "kind": "supplement",
+   "strand": "algebra",
+   "sub": null,
+   "also": [
+    "mult_div"
+   ],
+   "weeks": [
+    "W09",
+    "W10"
+   ],
+   "other_weeks": [],
+   "steps": 3,
+   "built": 3,
+   "step_titles": [
+    "Find emergent features (e.g., units digit cycle)",
+    "Follow a given rule to extend a number pattern",
+    "Multiplicative comparison: times as many"
+   ],
+   "ccss_grade": [
+    "4.OA.A.1",
+    "4.OA.C.5"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Operations & Algebraic Thinking (W08-W11)",
+   "domain_exam": "Operations & Algebraic Thinking test, W11",
+   "test_with": "G4.OA.1",
+   "exam_items": [
+    "OA Q1: Fill in: '40 is 5 times as many as __' (multiplicative comparison statements) [fill blank]",
+    "OA Q2: Write a comparison statement as a multiplication equation ('27 is 9 times as many as 3' -> 27 = 9 x 3) [write equation]",
+    "OA Q11: Number pattern: write the rule and the next 2 terms (85,78,71,64; 19,35,51,67) [rule + terms]",
+    "OA Q12: Shape pattern: draw the next figure in a growing square-tile pattern [draw]"
+   ]
+  },
+  {
+   "id": "G4.OA.90",
+   "grade": "G4",
+   "domain": "OA",
+   "domain_name": "Operations & Algebraic Thinking",
+   "num": 90,
+   "name": "Awsaj supplement lessons (domain tests)",
+   "kind": "supplement",
+   "strand": "mult_div",
+   "sub": null,
+   "also": [
+    "algebra"
+   ],
+   "weeks": [
+    "W10",
+    "W11"
+   ],
+   "other_weeks": [],
+   "steps": 3,
+   "built": 3,
+   "step_titles": [
+    "Extend growing shape patterns",
+    "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
+    "Multi-step word problems: divide and interpret the remainder"
+   ],
+   "ccss_grade": [
+    "4.OA.A.2",
+    "4.OA.A.3",
+    "4.OA.C.5"
+   ],
+   "ccss_other": [
+    "5.NBT.B.6"
+   ],
+   "pacing_unit": "Operations & Algebraic Thinking (W08-W11)",
+   "domain_exam": "Operations & Algebraic Thinking test, W11",
+   "test_with": "G4.OA.1",
+   "exam_items": []
+  },
+  {
+   "id": "G4.NBT.1",
+   "grade": "G4",
+   "domain": "NBT",
+   "domain_name": "Number & Operations in Base Ten",
+   "num": 1,
+   "name": "Place Value",
+   "kind": "core",
+   "strand": "place_value",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W01",
+    "W03"
+   ],
+   "other_weeks": [
+    "W32",
+    "W38"
+   ],
+   "steps": 15,
+   "built": 0,
+   "step_titles": [
+    "Roman numerals to 1,000",
+    "Numbers to 10,000",
+    "Numbers to 100,000",
+    "Numbers to 1,000,000",
+    "Read and write numbers to 1,000,000",
+    "Powers of 10",
+    "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
+    "Partition numbers to 1,000,000",
+    "Number line to 1,000,000",
+    "Compare and order numbers to 100,000",
+    "Compare and order numbers to 1,000,000",
+    "Round to the nearest 10, 100 or 1,000",
+    "Round within 100,000",
+    "Round within 1,000,000",
+    "Negative numbers"
+   ],
+   "ccss_grade": [
+    "4.NBT.A.1",
+    "4.NBT.A.2",
+    "4.NBT.A.3"
+   ],
+   "ccss_other": [
+    "5.NBT.A.2",
+    "6.NS.C.6"
+   ],
+   "pacing_unit": "Number & Operations in Base Ten (W01-W08)",
+   "domain_exam": "Number & Operations in Base Ten test, W08",
+   "exam_items": [
+    "NBT Q1: Multiply/divide by multiples of 10 using place value (300 / 30; 90 x 50) [fill blank]",
+    "NBT Q2: Multiple choice: which number has a 4 worth 1/10 of the 4 in 32,427 (place value x10 relationship) [circle letter]",
+    "NBT Q3: Write a 6-digit number in expanded form and word form; write expanded form in standard form [write forms]",
+    "NBT Q4: Compare multi-digit numbers with >, <, = (726,189 vs 725,189; 96,121 vs 96,211) [symbol in circle]",
+    "NBT Q5: Round a 6-digit number to the nearest hundred, thousand, ten thousand, hundred thousand (table of 4 places) [4 rounded numbers]"
+   ],
+   "comes_from": [
+    "G3.NBT.1"
+   ],
+   "flows_into": [
+    "G4.NBT.5",
+    "G4.OA.1",
+    "G4.NBT.2",
+    "G4.NBT.3",
+    "G4.NF.3",
+    "G4.MD.1",
+    "G4.MD.3",
+    "G4.MD.4"
+   ]
+  },
+  {
+   "id": "G4.NBT.2",
+   "grade": "G4",
+   "domain": "NBT",
+   "domain_name": "Number & Operations in Base Ten",
+   "num": 2,
+   "name": "Addition and Subtraction",
+   "kind": "core",
+   "strand": "add_sub",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W03",
+    "W10"
+   ],
+   "other_weeks": [],
+   "steps": 8,
+   "built": 2,
+   "step_titles": [
+    "Mental strategies",
+    "Add whole numbers with more than four digits",
+    "Subtract whole numbers with more than four digits",
+    "Round to check answers",
+    "Inverse operations (addition and subtraction)",
+    "Multi-step addition and subtraction problems",
+    "Compare calculations",
+    "Find missing numbers"
+   ],
+   "ccss_grade": [
+    "4.NBT.A.3",
+    "4.NBT.B.4",
+    "4.OA.A.3"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Number & Operations in Base Ten (W01-W08)",
+   "domain_exam": "Number & Operations in Base Ten test, W08",
+   "exam_items": [
+    "NBT Q6: Column add and subtract 4-digit numbers with regrouping (8,113+3,926; 4,214-2,539) [write under bar]",
+    "NBT Q7: Comparison subtraction word problem with 5-digit numbers (82,500 - 81,435) [answer + label]",
+    "OA Q6: Multi-step word problem with remainder: 13 pizzas x 8 slices shared by 23 students (each gets, left over) [2 answers]",
+    "OA Q7: Multi-step word problem interpreting remainder (round up): 386 students + 27 teachers, 72 per bus -> 6 buses (answer key misprinted) [answer + label]"
+   ],
+   "comes_from": [
+    "G3.NBT.2",
+    "G4.NBT.1"
+   ],
+   "flows_into": [
+    "G4.OA.1",
+    "G4.NBT.3",
+    "G4.MD.2",
+    "G5.NBT.2",
+    "G5.MD.3"
+   ]
+  },
+  {
+   "id": "G4.NBT.3",
+   "grade": "G4",
+   "domain": "NBT",
+   "domain_name": "Number & Operations in Base Ten",
+   "num": 3,
+   "name": "Multiplication and Division B",
+   "kind": "core",
+   "strand": "mult_div",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W06",
+    "W10"
+   ],
+   "other_weeks": [
+    "W11",
+    "W33"
+   ],
+   "steps": 11,
+   "built": 9,
+   "step_titles": [
+    "Multiply up to a 4-digit number by a 1-digit number",
+    "Multiply a 3-digit number by a 2-digit number",
+    "Multiply a 2-digit number by a 2-digit number (area model)",
+    "Multiply a 2-digit number by a 2-digit number",
+    "Multiply a 4-digit number by a 2-digit number",
+    "Solve problems with multiplication",
+    "Short division",
+    "Divide a 4-digit number by a 1-digit number",
+    "Divide with remainders",
+    "Efficient division",
+    "Solve problems with multiplication and division"
+   ],
+   "ccss_grade": [
+    "4.NBT.B.5",
+    "4.NBT.B.6",
+    "4.OA.A.2",
+    "4.OA.A.3"
+   ],
+   "ccss_other": [
+    "5.NBT.B.5"
+   ],
+   "pacing_unit": "Number & Operations in Base Ten (W01-W08)",
+   "domain_exam": "Number & Operations in Base Ten test, W08",
+   "exam_items": [
+    "NBT Q8: Column multiply 4-digit x 1-digit and 3-digit x 1-digit (5,193x4; 872x6) [write under bar]",
+    "NBT Q9: 2-digit x 2-digit word problem (32 x 96) [answer + label]",
+    "NBT Q10: Long division with bus-stop bracket, 4-digit / 1-digit with remainder (4,159 / 8 = 519 R7) and 3-digit / 1-digit (495/5) [quotient + R]",
+    "NBT Q11: Division word problem: share equally among 'himself and his 3 friends' (236/4) -- hidden divisor [answer + label]",
+    "OA Q3: Multiplicative comparison word problem: 12 times as many as 5 (find bigger quantity) [answer + label]",
+    "OA Q4: Multiplicative comparison word problem: how many times more (32 vs 8) [answer + label]",
+    "OA Q5: Multiplicative comparison word problem with money ($6, 5 times as much) [answer + label]"
+   ],
+   "comes_from": [
+    "G4.OA.1",
+    "G4.NBT.2",
+    "G4.NBT.1"
+   ],
+   "flows_into": [
+    "G5.NBT.2",
+    "G4.NF.1",
+    "G4.NF.2",
+    "G4.MD.1",
+    "G4.MD.3",
+    "G4.MD.4"
+   ]
+  },
+  {
+   "id": "G4.NBT.5",
+   "grade": "G4",
+   "domain": "NBT",
+   "domain_name": "Number & Operations in Base Ten",
+   "num": 5,
+   "name": "Negative Numbers",
+   "kind": "core",
+   "strand": "place_value",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W37",
+    "W38"
+   ],
+   "other_weeks": [],
+   "steps": 5,
+   "built": 4,
+   "step_titles": [
+    "Understand negative numbers",
+    "Count through zero in 1s",
+    "Count through zero in multiples",
+    "Compare and order negative numbers",
+    "Find the difference"
+   ],
+   "ccss_grade": [],
+   "ccss_other": [
+    "6.NS.C.6",
+    "6.NS.C.7"
+   ],
+   "pacing_unit": "Number & Operations in Base Ten (W01-W08)",
+   "domain_exam": "Number & Operations in Base Ten test, W08",
+   "exam_items": [],
+   "comes_from": [
+    "G4.NBT.1"
+   ],
+   "flows_into": [
+    "G5.NBT.1"
+   ]
+  },
+  {
+   "id": "G4.NBT.90",
+   "grade": "G4",
+   "domain": "NBT",
+   "domain_name": "Number & Operations in Base Ten",
+   "num": 90,
+   "name": "Awsaj supplement lessons (domain tests)",
+   "kind": "supplement",
+   "strand": "place_value",
+   "sub": null,
+   "also": [
+    "mult_div"
+   ],
+   "weeks": [
+    "W05",
+    "W06"
+   ],
+   "other_weeks": [],
+   "steps": 2,
+   "built": 2,
+   "step_titles": [
+    "Place value: 10 times and one tenth of a digit's value",
+    "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)"
+   ],
+   "ccss_grade": [
+    "4.NBT.A.1",
+    "4.NBT.B.5",
+    "4.NBT.B.6"
+   ],
+   "ccss_other": [
+    "5.NBT.A.1"
+   ],
+   "pacing_unit": "Number & Operations in Base Ten (W01-W08)",
+   "domain_exam": "Number & Operations in Base Ten test, W08",
+   "test_with": "G4.NBT.1",
+   "exam_items": []
+  },
+  {
+   "id": "G4.NF.1",
+   "grade": "G4",
+   "domain": "NF",
+   "domain_name": "Number & Operations - Fractions",
+   "num": 1,
+   "name": "Fractions A",
+   "kind": "core",
+   "strand": "fractions",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W11",
+    "W15"
+   ],
+   "other_weeks": [],
+   "steps": 18,
+   "built": 12,
+   "step_titles": [
+    "Recognise equivalent fractions",
+    "Find fractions equivalent to a unit fraction",
+    "Find fractions equivalent to a non-unit fraction",
+    "Convert improper fractions to mixed numbers",
+    "Convert mixed numbers to improper fractions",
+    "Compare fractions less than 1",
+    "Order fractions less than 1",
+    "Compare and order fractions greater than 1",
+    "Add and subtract fractions with the same denominator",
+    "Add fractions within 1",
+    "Add fractions with total greater than 1",
+    "Add to a mixed number",
+    "Add two or more fractions",
+    "Add two mixed numbers",
+    "Subtract fractions",
+    "Subtract two mixed numbers",
+    "Subtract from a mixed number - breaking the whole",
+    "Subtract from a mixed number"
+   ],
+   "ccss_grade": [
+    "4.NF.A.1",
+    "4.NF.A.2",
+    "4.NF.B.3"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Number & Operations: Fractions (W11-W21)",
+   "domain_exam": "Number & Operations: Fractions test, W21",
+   "exam_items": [
+    "NF Q1: List two equivalent fractions for a given fraction (1/8, 2/5) [write fractions]",
+    "NF Q2: Draw and label a picture (fraction strip) to show an equivalent fraction (5/6 = 10/12) [draw + label]",
+    "NF Q3: Compare fractions with unlike denominators and numerators using >, <, = (5/6 vs 7/8; 6/10 vs 3/5) [symbol in circle]",
+    "NF Q4: Add like-denominator fractions with sum > 1 written as mixed number (3/5 + 4/5) [mixed number]",
+    "NF Q5: Subtract mixed numbers with exchange (3 1/4 - 2 3/4) [fraction]",
+    "NF Q6: Decompose a fraction as a sum of unit fractions using an equation AND a drawing (4/5) [equation + drawing]"
+   ],
+   "comes_from": [
+    "G3.NF.1",
+    "G4.NBT.3"
+   ],
+   "flows_into": [
+    "G4.NF.2"
+   ]
+  },
+  {
+   "id": "G4.NF.2",
+   "grade": "G4",
+   "domain": "NF",
+   "domain_name": "Number & Operations - Fractions",
+   "num": 2,
+   "name": "Fractions B",
+   "kind": "core",
+   "strand": "fractions",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W16",
+    "W17"
+   ],
+   "other_weeks": [],
+   "steps": 7,
+   "built": 0,
+   "step_titles": [
+    "Multiply a unit fraction by an integer",
+    "Multiply a non-unit fraction by an integer",
+    "Multiply a mixed number by an integer",
+    "Calculate a fraction of a quantity",
+    "Fraction of an amount",
+    "Find the whole",
+    "Use fractions as operators"
+   ],
+   "ccss_grade": [
+    "4.NF.B.4"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Number & Operations: Fractions (W11-W21)",
+   "domain_exam": "Number & Operations: Fractions test, W21",
+   "exam_items": [
+    "NF Q7: Multiply fraction x whole number, answer as mixed number (1/2 x 7; 3 x 5/8) [mixed number]"
+   ],
+   "comes_from": [
+    "G4.NF.1",
+    "G4.NBT.3"
+   ],
+   "flows_into": [
+    "G5.NF.1",
+    "G4.NF.3",
+    "G5.NBT.3"
+   ]
+  },
+  {
+   "id": "G4.NF.3",
+   "grade": "G4",
+   "domain": "NF",
+   "domain_name": "Number & Operations - Fractions",
+   "num": 3,
+   "name": "Decimals (tenths and hundredths)",
+   "kind": "core",
+   "strand": "decimals",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W17",
+    "W20"
+   ],
+   "other_weeks": [],
+   "steps": 15,
+   "built": 8,
+   "step_titles": [
+    "Y4/Gr.3 · Tenths as fractions",
+    "Y4/Gr.3 · Tenths as decimals",
+    "Y4/Gr.3 · Tenths on a place value chart",
+    "Y4/Gr.3 · Tenths on a number line",
+    "Y4/Gr.3 · Hundredths as fractions",
+    "Y4/Gr.3 · Hundredths as decimals",
+    "Y4/Gr.3 · Hundredths on a place value chart",
+    "Decimals up to 2 decimal places",
+    "Equivalent fractions and decimals (tenths)",
+    "Equivalent fractions and decimals (hundredths)",
+    "Equivalent fractions and decimals",
+    "Y4/Gr.3 · Halves and quarters as decimals",
+    "Y4/Gr.3 · Compare decimals",
+    "Y4/Gr.3 · Order decimals",
+    "Y4/Gr.3 · Write money using decimals"
+   ],
+   "ccss_grade": [
+    "4.MD.A.2",
+    "4.NF.C.5",
+    "4.NF.C.6",
+    "4.NF.C.7"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Number & Operations: Fractions (W11-W21)",
+   "domain_exam": "Number & Operations: Fractions test, W21",
+   "exam_items": [
+    "NF Q8: Equivalent tenths and hundredths: write missing numerator (__/10 = 20/100; 9/10 = __/100) [fill numerator]",
+    "NF Q9: Add tenths and hundredths by converting (7/10 + 22/100; 6/100 + 4/10) [fraction /100]",
+    "NF Q10: Locate and label 8 decimals (tenths and hundredths) on a 0-1 number line [plot + label points]",
+    "NF Q11: Convert decimals to fractions (0.04, 0.39) and fractions to decimals (7/10, 52/100) [write]",
+    "NF Q12: Compare decimals to hundredths with >, <, = (0.63 vs 0.7; 0.4 vs 0.40; 0.5 vs 0.29) [symbol in circle]"
+   ],
+   "comes_from": [
+    "G4.NBT.1",
+    "G4.NF.2"
+   ],
+   "flows_into": [
+    "G5.NBT.3",
+    "G4.MD.3"
+   ]
+  },
+  {
+   "id": "G4.NF.90",
+   "grade": "G4",
+   "domain": "NF",
+   "domain_name": "Number & Operations - Fractions",
+   "num": 90,
+   "name": "Awsaj supplement lessons (domain tests)",
+   "kind": "supplement",
+   "strand": "fractions",
+   "sub": null,
+   "also": [
+    "decimals"
+   ],
+   "weeks": [
+    "W13",
+    "W19"
+   ],
+   "other_weeks": [],
+   "steps": 2,
+   "built": 2,
+   "step_titles": [
+    "Decompose a fraction into a sum of fractions (equations and drawings)",
+    "Add tenths and hundredths (rename tenths as hundredths)"
+   ],
+   "ccss_grade": [
+    "4.NF.B.3",
+    "4.NF.C.5"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Number & Operations: Fractions (W11-W21)",
+   "domain_exam": "Number & Operations: Fractions test, W21",
+   "test_with": "G4.NF.1",
+   "exam_items": []
+  },
+  {
+   "id": "G4.MD.1",
+   "grade": "G4",
+   "domain": "MD",
+   "domain_name": "Measurement & Data",
+   "num": 1,
+   "name": "Perimeter and Area",
+   "kind": "core",
+   "strand": "measurement",
+   "sub": "area_perimeter_volume",
+   "also": [],
+   "weeks": [
+    "W26",
+    "W27"
+   ],
+   "other_weeks": [],
+   "steps": 6,
+   "built": 3,
+   "step_titles": [
+    "Perimeter of rectangles",
+    "Perimeter of rectilinear shapes",
+    "Perimeter of polygons",
+    "Area of rectangles",
+    "Area of compound shapes",
+    "Estimate area"
+   ],
+   "ccss_grade": [
+    "4.MD.A.3"
+   ],
+   "ccss_other": [
+    "3.MD.C.6",
+    "3.MD.C.7",
+    "3.MD.D.8"
+   ],
+   "pacing_unit": "Measurement & Data (W26-W32)",
+   "domain_exam": "Measurement & Data test, W32",
+   "exam_items": [
+    "MD Q4: Find area AND perimeter of a labelled rectangle (9 cm x 3 cm) [two answers with units]"
+   ],
+   "comes_from": [
+    "G3.MD.1",
+    "G4.NBT.1",
+    "G4.NBT.3",
+    "G3.MD.2"
+   ],
+   "flows_into": [
+    "G4.MD.4"
+   ]
+  },
+  {
+   "id": "G4.MD.2",
+   "grade": "G4",
+   "domain": "MD",
+   "domain_name": "Measurement & Data",
+   "num": 2,
+   "name": "Statistics",
+   "kind": "core",
+   "strand": "data",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W27",
+    "W34"
+   ],
+   "other_weeks": [],
+   "steps": 5,
+   "built": 0,
+   "step_titles": [
+    "Read and interpret line graphs",
+    "Draw line graphs",
+    "Read and interpret tables",
+    "Two-way tables",
+    "Read and interpret timetables"
+   ],
+   "ccss_grade": [
+    "4.MD.A.2",
+    "4.OA.A.3"
+   ],
+   "ccss_other": [
+    "5.G.A.2"
+   ],
+   "pacing_unit": "Measurement & Data (W26-W32)",
+   "domain_exam": "Measurement & Data test, W32",
+   "exam_items": [
+    "MD Q3: Word problem: 6 books weigh 12 pounds, each book in ounces (divide then convert lb -> oz) [answer + unit]"
+   ],
+   "comes_from": [
+    "G3.MD.5",
+    "G4.NBT.2"
+   ],
+   "flows_into": [
+    "G5.MD.3"
+   ]
+  },
+  {
+   "id": "G4.MD.3",
+   "grade": "G4",
+   "domain": "MD",
+   "domain_name": "Measurement & Data",
+   "num": 3,
+   "name": "Converting Units",
+   "kind": "core",
+   "strand": "measurement",
+   "sub": "conversion",
+   "also": [],
+   "weeks": [
+    "W29",
+    "W31"
+   ],
+   "other_weeks": [],
+   "steps": 7,
+   "built": 4,
+   "step_titles": [
+    "Kilograms and kilometres",
+    "Millimetres and millilitres",
+    "Convert units of length",
+    "Metric measures",
+    "Convert between metric and imperial units",
+    "Convert units of time",
+    "Calculate with timetables"
+   ],
+   "ccss_grade": [
+    "4.MD.A.1",
+    "4.MD.A.2"
+   ],
+   "ccss_other": [
+    "5.MD.A.1"
+   ],
+   "pacing_unit": "Measurement & Data (W26-W32)",
+   "domain_exam": "Measurement & Data test, W32",
+   "exam_items": [
+    "MD Q1: Complete a feet/inches conversion table (both directions: given feet or given inches) [fill table]",
+    "MD Q2: Multiple choice: best estimate for the weight of a laptop (4 lb / 4 g / 4 kg / 4 tons) [circle letter]"
+   ],
+   "comes_from": [
+    "G4.NBT.1",
+    "G4.NBT.3",
+    "G4.NF.3",
+    "G3.MD.2"
+   ],
+   "flows_into": [
+    "G5.MD.1"
+   ]
+  },
+  {
+   "id": "G4.MD.4",
+   "grade": "G4",
+   "domain": "MD",
+   "domain_name": "Measurement & Data",
+   "num": 4,
+   "name": "Volume",
+   "kind": "core",
+   "strand": "measurement",
+   "sub": "area_perimeter_volume",
+   "also": [],
+   "weeks": [
+    "W32",
+    "W32"
+   ],
+   "other_weeks": [
+    "W38"
+   ],
+   "steps": 4,
+   "built": 1,
+   "step_titles": [
+    "Cubic centimetres",
+    "Estimate capacity",
+    "Compare volume",
+    "Estimate volume"
+   ],
+   "ccss_grade": [],
+   "ccss_other": [
+    "3.MD.A.2",
+    "5.MD.C.3",
+    "5.MD.C.4"
+   ],
+   "pacing_unit": "Measurement & Data (W26-W32)",
+   "domain_exam": "Measurement & Data test, W32",
+   "exam_items": [],
+   "comes_from": [
+    "G4.MD.1",
+    "G4.NBT.1",
+    "G4.NBT.3",
+    "G3.MD.2"
+   ],
+   "flows_into": [
+    "G5.MD.2"
+   ]
+  },
+  {
+   "id": "G4.MD.5",
+   "grade": "G4",
+   "domain": "MD",
+   "domain_name": "Measurement & Data",
+   "num": 5,
+   "name": "Awsaj supplement lessons",
+   "kind": "supplement",
+   "strand": "measurement",
+   "sub": "conversion",
+   "also": [
+    "data"
+   ],
+   "weeks": [
+    "W28",
+    "W31"
+   ],
+   "other_weeks": [],
+   "steps": 4,
+   "built": 4,
+   "step_titles": [
+    "Line plots with fractions",
+    "Customary capacity: cups, pints, quarts and gallons",
+    "Customary length and weight - inches, feet, yards, ounces and pounds",
+    "Measurement word problems: distance, time, mass, money and capacity"
+   ],
+   "ccss_grade": [
+    "4.MD.A.1",
+    "4.MD.A.2",
+    "4.MD.B.4"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Measurement & Data (W26-W32)",
+   "domain_exam": "Measurement & Data test, W32",
+   "test_with": "G4.MD.3",
+   "exam_items": [
+    "MD Q5: Read a line plot in eighths (0/8-8/8): total laps of all who ran 6/8; total of all data [fraction/mixed number]"
+   ]
+  },
+  {
+   "id": "G4.MD.90",
+   "grade": "G4",
+   "domain": "MD",
+   "domain_name": "Measurement & Data",
+   "num": 90,
+   "name": "Awsaj supplement lessons (domain tests)",
+   "kind": "supplement",
+   "strand": "geometry",
+   "sub": "shape",
+   "also": [],
+   "weeks": [
+    "W28",
+    "W28"
+   ],
+   "other_weeks": [],
+   "steps": 1,
+   "built": 1,
+   "step_titles": [
+    "Angles are additive: find an unknown angle in a decomposed angle"
+   ],
+   "ccss_grade": [
+    "4.MD.C.7"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Measurement & Data (W26-W32)",
+   "domain_exam": "Measurement & Data test, W32",
+   "test_with": "G4.MD.2",
+   "exam_items": []
+  },
+  {
+   "id": "G4.G.1",
+   "grade": "G4",
+   "domain": "G",
+   "domain_name": "Geometry",
+   "num": 1,
+   "name": "Shape",
+   "kind": "core",
+   "strand": "geometry",
+   "sub": "shape",
+   "also": [],
+   "weeks": [
+    "W21",
+    "W23"
+   ],
+   "other_weeks": [
+    "W28",
+    "W29"
+   ],
+   "steps": 10,
+   "built": 4,
+   "step_titles": [
+    "Understand and use degrees",
+    "Lengths and angles in shapes",
+    "3D shapes",
+    "Classify angles",
+    "Estimate angles",
+    "Measure angles up to 180°",
+    "Draw lines and angles accurately",
+    "Regular and irregular polygons",
+    "Calculate angles around a point",
+    "Calculate angles on a straight line"
+   ],
+   "ccss_grade": [
+    "4.G.A.1",
+    "4.G.A.2",
+    "4.MD.C.6",
+    "4.MD.C.7"
+   ],
+   "ccss_other": [
+    "1.G.A.1",
+    "5.G.B.3"
+   ],
+   "pacing_unit": "Geometry (W21-W25)",
+   "domain_exam": "Geometry test, W25",
+   "exam_items": [
+    "MD Q8: Read a protractor picture: measure angle to nearest 5 degrees [write degrees]",
+    "MD Q9: Use a protractor to draw a given angle (65 degrees) [draw]",
+    "MD Q10: Find unknown angle A in a diagram where adjacent angles add up to a given total (155 - 75; 70 - 30) [write degrees]",
+    "G Q1: Draw a point, a line, a line segment, a ray [draw]",
+    "G Q2: Draw an acute angle, a right angle, an obtuse angle [draw]",
+    "G Q3: Draw a set of perpendicular lines and a set of parallel lines [draw]",
+    "G Q4: Draw a shape with 2 acute angles; draw a shape with at least 2 obtuse angles [draw]",
+    "G Q5: Circle shapes with acute angles AND box shapes with parallel lines (two properties on one set) [circle + box]",
+    "G Q6: Circle shapes with right angles AND box shapes with perpendicular lines [circle + box]",
+    "G Q7: Circle the shapes with obtuse angles (8 shapes) [circle]",
+    "G Q8: Draw two different right triangles [draw]"
+   ],
+   "comes_from": [
+    "G3.G.1"
+   ],
+   "flows_into": [
+    "G5.G.1"
+   ]
+  },
+  {
+   "id": "G4.G.2",
+   "grade": "G4",
+   "domain": "G",
+   "domain_name": "Geometry",
+   "num": 2,
+   "name": "Position and Direction",
+   "kind": "core",
+   "strand": "geometry",
+   "sub": "position",
+   "also": [],
+   "weeks": [
+    "W23",
+    "W25"
+   ],
+   "other_weeks": [],
+   "steps": 6,
+   "built": 6,
+   "step_titles": [
+    "Read and plot coordinates",
+    "Problem solving with coordinates",
+    "Translation",
+    "Translation with coordinates",
+    "Lines of symmetry",
+    "Reflection in horizontal and vertical lines"
+   ],
+   "ccss_grade": [
+    "4.G.A.1",
+    "4.G.A.3"
+   ],
+   "ccss_other": [
+    "5.G.A.1"
+   ],
+   "pacing_unit": "Geometry (W21-W25)",
+   "domain_exam": "Geometry test, W25",
+   "exam_items": [
+    "G Q9: Circle the figures that can have lines of symmetry [circle]",
+    "G Q10: Draw a line of symmetry for each figure (circle, trapezoid, octagon, rhombus, rectangle, hexagon, triangle) [draw dashed line]"
+   ],
+   "comes_from": [
+    "G3.G.2"
+   ],
+   "flows_into": [
+    "G5.G.2"
+   ]
+  },
+  {
+   "id": "G4.G.90",
+   "grade": "G4",
+   "domain": "G",
+   "domain_name": "Geometry",
+   "num": 90,
+   "name": "Awsaj supplement lessons (domain tests)",
+   "kind": "supplement",
+   "strand": "geometry",
+   "sub": "shape",
+   "also": [],
+   "weeks": [
+    "W21",
+    "W21"
+   ],
+   "other_weeks": [],
+   "steps": 1,
+   "built": 1,
+   "step_titles": [
+    "Points, lines, line segments and rays"
+   ],
+   "ccss_grade": [
+    "4.G.A.1"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Geometry (W21-W25)",
+   "domain_exam": "Geometry test, W25",
+   "test_with": "G4.G.1",
+   "exam_items": []
+  },
+  {
+   "id": "G5.OA.1",
+   "grade": "G5",
+   "domain": "OA",
+   "domain_name": "Operations & Algebraic Thinking",
+   "num": 1,
+   "name": "Ratio",
+   "kind": "core",
+   "strand": "algebra",
+   "sub": null,
+   "also": [
+    "mult_div"
+   ],
+   "weeks": [
+    "W31",
+    "W33"
+   ],
+   "other_weeks": [
+    "W18",
+    "W19"
+   ],
+   "steps": 10,
+   "built": 9,
+   "step_titles": [
+    "Add or multiply?",
+    "Use ratio language",
+    "Introduction to the ratio symbol",
+    "Ratio and fractions",
+    "Scale drawing",
+    "Use scale factors",
+    "Similar shapes",
+    "Ratio problems",
+    "Proportion problems",
+    "Recipes"
+   ],
+   "ccss_grade": [
+    "5.NF.B.5"
+   ],
+   "ccss_other": [
+    "4.OA.A.2",
+    "6.RP.A.1",
+    "6.RP.A.3"
+   ],
+   "pacing_unit": "Operations & Algebraic Thinking (W09-W13)",
+   "domain_exam": "Operations & Algebraic Thinking test, W13",
+   "exam_items": [
+    "NF Q9: Without multiplying, choose which product is greater (3/8 x 1/2 vs 3/8 x 1/3) and explain (scaling) [choice + explanation]",
+    "NF Q10: Will the product be more or less than 2 1/3? (2 1/3 x 1 1/2) - scaling by factor >1 [write more/less]"
+   ],
+   "comes_from": [
+    "G5.OA.2",
+    "G5.NBT.2"
+   ],
+   "flows_into": [
+    "G5.OA.3"
+   ]
+  },
+  {
+   "id": "G5.OA.2",
+   "grade": "G5",
+   "domain": "OA",
+   "domain_name": "Operations & Algebraic Thinking",
+   "num": 2,
+   "name": "Algebra",
+   "kind": "core",
+   "strand": "algebra",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W12",
+    "W12"
+   ],
+   "other_weeks": [
+    "W33",
+    "W34"
+   ],
+   "steps": 10,
+   "built": 7,
+   "step_titles": [
+    "Solve 1-step equations",
+    "Find pairs of values",
+    "Solve problems with two unknowns",
+    "1-step function machines",
+    "Solve 2-step equations",
+    "2-step function machines",
+    "Form expressions",
+    "Substitution",
+    "Formulae",
+    "Form equations"
+   ],
+   "ccss_grade": [
+    "5.OA.A.2"
+   ],
+   "ccss_other": [
+    "3.OA.D.8",
+    "4.OA.B.4",
+    "6.EE.A.2.A",
+    "6.EE.A.2.C",
+    "6.EE.B.6",
+    "6.EE.B.7"
+   ],
+   "pacing_unit": "Operations & Algebraic Thinking (W09-W13)",
+   "domain_exam": "Operations & Algebraic Thinking test, W13",
+   "exam_items": [
+    "OA Q4: Write words as a numerical expression ('7 times the sum of 4 and 6'; 'the product of the quantities 7 minus 1 and 3 plus 8') [write expression]",
+    "OA Q5: Write a numerical expression in words (36 / (22-16); [5 x (7+4)] - 19) [write words]"
+   ],
+   "comes_from": [
+    "PK.G.7",
+    "G5.NBT.2"
+   ],
+   "flows_into": [
+    "G5.OA.1"
+   ]
+  },
+  {
+   "id": "G5.OA.3",
+   "grade": "G5",
+   "domain": "OA",
+   "domain_name": "Operations & Algebraic Thinking",
+   "num": 3,
+   "name": "Projects & Taskmaster",
+   "kind": "core",
+   "strand": "algebra",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W38",
+    "W38"
+   ],
+   "other_weeks": [],
+   "steps": 4,
+   "built": 0,
+   "step_titles": [
+    "End-of-year investigation projects",
+    "Consolidation of arithmetic",
+    "Problem solving across strands",
+    "Reasoning tasks"
+   ],
+   "ccss_grade": [
+    "5.OA.A.1"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Operations & Algebraic Thinking (W09-W13)",
+   "domain_exam": "Operations & Algebraic Thinking test, W13",
+   "exam_items": [
+    "OA Q1: Evaluate expressions with parentheses and brackets (45/(17-8); [51-(18+14)] x 3), show steps [write value]",
+    "OA Q2: Evaluate expression with braces, brackets and parentheses {6+[(23-9)/7]} x 11 [write value]",
+    "OA Q3: Insert parentheses to make a statement true (35 - 27 / 2 = 4) [draw parentheses]"
+   ],
+   "comes_from": [
+    "G5.OA.1",
+    "G5.NBT.2"
+   ],
+   "flows_into": []
+  },
+  {
+   "id": "G5.OA.4",
+   "grade": "G5",
+   "domain": "OA",
+   "domain_name": "Operations & Algebraic Thinking",
+   "num": 4,
+   "name": "Awsaj supplement lessons",
+   "kind": "supplement",
+   "strand": "algebra",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W13",
+    "W13"
+   ],
+   "other_weeks": [],
+   "steps": 2,
+   "built": 2,
+   "step_titles": [
+    "Form ordered pairs from corresponding terms",
+    "Generate two sequences using two different rules"
+   ],
+   "ccss_grade": [
+    "5.OA.B.3"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Operations & Algebraic Thinking (W09-W13)",
+   "domain_exam": "Operations & Algebraic Thinking test, W13",
+   "test_with": "G5.OA.2",
+   "exam_items": []
+  },
+  {
+   "id": "G5.OA.90",
+   "grade": "G5",
+   "domain": "OA",
+   "domain_name": "Operations & Algebraic Thinking",
+   "num": 90,
+   "name": "Awsaj supplement lessons (domain tests)",
+   "kind": "supplement",
+   "strand": "algebra",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W11",
+    "W11"
+   ],
+   "other_weeks": [],
+   "steps": 2,
+   "built": 2,
+   "step_titles": [
+    "Evaluate expressions with parentheses, brackets and braces",
+    "Write and interpret numerical expressions (words to expressions, expressions to words)"
+   ],
+   "ccss_grade": [
+    "5.OA.A.1",
+    "5.OA.A.2"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Operations & Algebraic Thinking (W09-W13)",
+   "domain_exam": "Operations & Algebraic Thinking test, W13",
+   "test_with": "G5.OA.2",
+   "exam_items": []
+  },
+  {
+   "id": "G5.NBT.1",
+   "grade": "G5",
+   "domain": "NBT",
+   "domain_name": "Number & Operations in Base Ten",
+   "num": 1,
+   "name": "Place Value",
+   "kind": "core",
+   "strand": "place_value",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W01",
+    "W02"
+   ],
+   "other_weeks": [
+    "W31"
+   ],
+   "steps": 8,
+   "built": 1,
+   "step_titles": [
+    "Numbers to 1,000,000",
+    "Powers of 10",
+    "Numbers to 10,000,000",
+    "Read and write numbers to 10,000,000",
+    "Number line to 10,000,000",
+    "Compare and order any integers",
+    "Round any integer",
+    "Negative numbers"
+   ],
+   "ccss_grade": [
+    "5.NBT.A.1",
+    "5.NBT.A.2"
+   ],
+   "ccss_other": [
+    "4.NBT.A.2",
+    "4.NBT.A.3",
+    "6.NS.C.6",
+    "6.NS.C.7"
+   ],
+   "pacing_unit": "Number & Operations in Base Ten (W01-W09)",
+   "domain_exam": "Number & Operations in Base Ten test, W09",
+   "exam_items": [
+    "NBT Q1: Multiple choice: which number has a 5 worth 10 times the 5 in 345.29 / an 8 worth 1/10 of the 8 in 157.82 (decimals) [circle letter]",
+    "NBT Q2: Multiply and divide a decimal by powers of ten written as exponents (5.82 x 10^1, 10^2, 10^3; 149.3 / 10^n) and explain the pattern [3 answers + written explanation]"
+   ],
+   "comes_from": [
+    "G4.NBT.5"
+   ],
+   "flows_into": [
+    "G5.NBT.2",
+    "G5.NBT.3",
+    "G5.MD.1",
+    "G5.MD.2"
+   ]
+  },
+  {
+   "id": "G5.NBT.2",
+   "grade": "G5",
+   "domain": "NBT",
+   "domain_name": "Number & Operations in Base Ten",
+   "num": 2,
+   "name": "Four Operations",
+   "kind": "core",
+   "strand": "mult_div",
+   "sub": null,
+   "also": [
+    "add_sub"
+   ],
+   "weeks": [
+    "W02",
+    "W11"
+   ],
+   "other_weeks": [
+    "W31"
+   ],
+   "steps": 21,
+   "built": 11,
+   "step_titles": [
+    "Add and subtract integers",
+    "Rules of divisibility",
+    "Primes to 100",
+    "Multiply by 10, 100 and 1,000",
+    "Divide by 10, 100 and 1,000",
+    "Multiply up to a 4-digit number by a 1-digit number",
+    "Factors",
+    "Short division",
+    "Division using factors",
+    "Introduction to long division",
+    "Long division with remainders",
+    "Solve problems with multiplication",
+    "Solve multi-step problems",
+    "Common factors",
+    "Common multiples",
+    "Order of operations",
+    "Mental calculations and estimation",
+    "Reason from known facts",
+    "Square and cube numbers",
+    "Multiply up to a 4-digit number by a 2-digit number",
+    "Solve problems with division"
+   ],
+   "ccss_grade": [
+    "5.NBT.A.2",
+    "5.NBT.B.5",
+    "5.NBT.B.6",
+    "5.NBT.B.7",
+    "5.OA.A.1",
+    "5.OA.A.2"
+   ],
+   "ccss_other": [
+    "3.OA.B.5",
+    "4.NBT.A.3",
+    "4.NBT.B.4",
+    "4.OA.A.3",
+    "4.OA.B.4",
+    "6.EE.A.1",
+    "6.NS.B.4"
+   ],
+   "pacing_unit": "Number & Operations in Base Ten (W01-W09)",
+   "domain_exam": "Number & Operations in Base Ten test, W09",
+   "exam_items": [
+    "NBT Q6: Standard algorithm: 3-digit x 2-digit and 4-digit x 2-digit in columns (356x47; 4,958x26) [write under bar]",
+    "NBT Q7: Long division by a 2-digit divisor with bus-stop bracket, no remainder (578/34; 2,924/68) [quotient]",
+    "NBT Q8: Decimal four operations horizontal: add/subtract to hundredths, multiply 85.3 x 24.6, divide 462.96 / 7.2 [fill blank]"
+   ],
+   "comes_from": [
+    "G4.NBT.3",
+    "G4.NBT.2",
+    "G5.NBT.1"
+   ],
+   "flows_into": [
+    "G5.OA.1",
+    "G5.OA.2",
+    "G5.OA.3",
+    "G5.NF.1",
+    "G5.NF.2",
+    "G5.NF.3",
+    "G5.MD.1",
+    "G5.MD.2"
+   ]
+  },
+  {
+   "id": "G5.NBT.3",
+   "grade": "G5",
+   "domain": "NBT",
+   "domain_name": "Number & Operations in Base Ten",
+   "num": 3,
+   "name": "Decimals",
+   "kind": "core",
+   "strand": "decimals",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W05",
+    "W09"
+   ],
+   "other_weeks": [
+    "W35",
+    "W36",
+    "W37"
+   ],
+   "steps": 17,
+   "built": 9,
+   "step_titles": [
+    "Place value within 1",
+    "Place value - integers and decimals",
+    "Round decimals",
+    "Add and subtract decimals",
+    "Multiply by 10, 100 and 1,000",
+    "Divide by 10, 100 and 1,000",
+    "Multiply decimals by integers",
+    "Divide decimals by integers",
+    "Multiply and divide decimals in context",
+    "Y5/Gr.4 · Use known facts to add and subtract decimals within 1",
+    "Y5/Gr.4 · Complements to 1",
+    "Y5/Gr.4 · Add and subtract decimals across 1",
+    "Y5/Gr.4 · Add decimals with different numbers of decimal places",
+    "Y5/Gr.4 · Subtract decimals with different numbers of decimal places",
+    "Y5/Gr.4 · Efficient strategies for adding and subtracting decimals",
+    "Y5/Gr.4 · Decimal sequences",
+    "Y5/Gr.4 · Multiply and divide decimals - missing values"
+   ],
+   "ccss_grade": [
+    "5.NBT.A.1",
+    "5.NBT.A.2",
+    "5.NBT.A.3",
+    "5.NBT.A.4",
+    "5.NBT.B.7",
+    "5.OA.B.3"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Number & Operations in Base Ten (W01-W09)",
+   "domain_exam": "Number & Operations in Base Ten test, W09",
+   "exam_items": [
+    "NBT Q3: Write a decimal to thousandths in expanded form with fractions (7 x 1 + 4 x 1/10 + ...) and in word form [expanded + words]",
+    "NBT Q4: Compare decimals with >, <, = incl. trailing zero (135.40 vs 135.4) and different lengths (289.68 vs 289.7) [symbol in circle]",
+    "NBT Q5: Round a decimal to the whole number, tenths and hundredths (3,086.157) [3 rounded numbers]",
+    "OA Q6: Two rules table: X add 3, Y add 2 from (0,0): fill the table, write ordered pairs, plot on a coordinate grid [table + pairs + plot]"
+   ],
+   "comes_from": [
+    "G4.NF.3",
+    "G5.NBT.1",
+    "G4.NF.2"
+   ],
+   "flows_into": [
+    "G5.MD.1"
+   ]
+  },
+  {
+   "id": "G5.NBT.90",
+   "grade": "G5",
+   "domain": "NBT",
+   "domain_name": "Number & Operations in Base Ten",
+   "num": 90,
+   "name": "Awsaj supplement lessons (domain tests)",
+   "kind": "supplement",
+   "strand": "decimals",
+   "sub": null,
+   "also": [
+    "place_value"
+   ],
+   "weeks": [
+    "W06",
+    "W08"
+   ],
+   "other_weeks": [],
+   "steps": 5,
+   "built": 5,
+   "step_titles": [
+    "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
+    "Read and write decimals to thousandths in word form and expanded form",
+    "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
+    "Multiply decimals by decimals",
+    "Divide by a decimal"
+   ],
+   "ccss_grade": [
+    "5.NBT.A.1",
+    "5.NBT.A.2",
+    "5.NBT.A.3.A",
+    "5.NBT.B.7"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Number & Operations in Base Ten (W01-W09)",
+   "domain_exam": "Number & Operations in Base Ten test, W09",
+   "test_with": "G5.NBT.3",
+   "exam_items": []
+  },
+  {
+   "id": "G5.NF.1",
+   "grade": "G5",
+   "domain": "NF",
+   "domain_name": "Number & Operations - Fractions",
+   "num": 1,
+   "name": "Fractions A",
+   "kind": "core",
+   "strand": "fractions",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W14",
+    "W16"
+   ],
+   "other_weeks": [],
+   "steps": 9,
+   "built": 5,
+   "step_titles": [
+    "Equivalent fractions and simplifying",
+    "Equivalent fractions on a number line",
+    "Compare and order (denominator)",
+    "Compare and order (numerator)",
+    "Add mixed numbers",
+    "Subtract mixed numbers",
+    "Add and subtract simple fractions",
+    "Add and subtract any two fractions",
+    "Multi-step problems"
+   ],
+   "ccss_grade": [
+    "5.NF.A.1",
+    "5.NF.A.2"
+   ],
+   "ccss_other": [
+    "4.NF.A.1",
+    "4.NF.A.2"
+   ],
+   "pacing_unit": "Number & Operations: Fractions (W14-W19)",
+   "domain_exam": "Number & Operations: Fractions test, W19",
+   "exam_items": [
+    "NF Q1: Add fractions with unlike denominators (1/4 + 5/6 = 1 1/12) [mixed number]",
+    "NF Q2: Subtract mixed numbers with unlike denominators (4 1/3 - 1 5/9) [mixed number]",
+    "NF Q3: Word problem: add fractions with unlike denominators (1/5 cup + 3/4 cup) [answer + unit]",
+    "NF Q4: Word problem: subtract mixed numbers with unlike denominators (4 1/8 in - 2 1/2 in) [answer + unit]"
+   ],
+   "comes_from": [
+    "G4.NF.2",
+    "G5.NBT.2"
+   ],
+   "flows_into": [
+    "G5.NF.2"
+   ]
+  },
+  {
+   "id": "G5.NF.2",
+   "grade": "G5",
+   "domain": "NF",
+   "domain_name": "Number & Operations - Fractions",
+   "num": 2,
+   "name": "Fractions B",
+   "kind": "core",
+   "strand": "fractions",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W16",
+    "W18"
+   ],
+   "other_weeks": [],
+   "steps": 7,
+   "built": 2,
+   "step_titles": [
+    "Multiply fractions by integers",
+    "Multiply fractions by fractions",
+    "Divide a fraction by an integer",
+    "Divide any fraction by an integer",
+    "Mixed questions with fractions",
+    "Fraction of an amount",
+    "Fraction of an amount - find the whole"
+   ],
+   "ccss_grade": [
+    "5.NF.B.4",
+    "5.NF.B.6",
+    "5.NF.B.7"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Number & Operations: Fractions (W14-W19)",
+   "domain_exam": "Number & Operations: Fractions test, W19",
+   "exam_items": [
+    "NF Q7: Multiply fraction x fraction and fraction x whole number (2/3 x 4/5; 2/5 x 6) [fraction/mixed number]",
+    "NF Q8: Area of a rectangle with fractional side lengths (7/10 ft x 2/5 ft) [area with ft squared]",
+    "NF Q11: Word problems multiplying fractions/mixed numbers (1/2 of 2 1/4 cups; 3/4 of 5/6 hour) [answer + unit]",
+    "NF Q12: Divide whole number by unit fraction and unit fraction by whole number (8 / 1/5; 1/9 / 3) + word problem (5/9 pizza split into 3) [answer]"
+   ],
+   "comes_from": [
+    "G5.NF.1",
+    "G5.NBT.2"
+   ],
+   "flows_into": [
+    "G5.NF.3"
+   ]
+  },
+  {
+   "id": "G5.NF.3",
+   "grade": "G5",
+   "domain": "NF",
+   "domain_name": "Number & Operations - Fractions",
+   "num": 3,
+   "name": "Fractions and Decimals",
+   "kind": "core",
+   "strand": "fractions",
+   "sub": null,
+   "also": [
+    "decimals"
+   ],
+   "weeks": [
+    "W19",
+    "W19"
+   ],
+   "other_weeks": [],
+   "steps": 2,
+   "built": 1,
+   "step_titles": [
+    "Decimal and fraction equivalents",
+    "Fractions as division"
+   ],
+   "ccss_grade": [
+    "5.NF.B.3"
+   ],
+   "ccss_other": [
+    "4.NF.C.6"
+   ],
+   "pacing_unit": "Number & Operations: Fractions (W14-W19)",
+   "domain_exam": "Number & Operations: Fractions test, W19",
+   "exam_items": [
+    "NF Q5: Convert an improper fraction to a mixed number (29/6) [mixed number]",
+    "NF Q6: Division word problem with fraction answer (22 cookies shared by 4) + between which two whole numbers [mixed number + 2 whole numbers]"
+   ],
+   "comes_from": [
+    "G5.NF.2",
+    "G5.NBT.2"
+   ],
+   "flows_into": []
+  },
+  {
+   "id": "G5.NF.4",
+   "grade": "G5",
+   "domain": "NF",
+   "domain_name": "Number & Operations - Fractions",
+   "num": 4,
+   "name": "Awsaj supplement lessons",
+   "kind": "supplement",
+   "strand": "fractions",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W16",
+    "W18"
+   ],
+   "other_weeks": [],
+   "steps": 2,
+   "built": 2,
+   "step_titles": [
+    "Multiplication as scaling",
+    "Divide a whole number by a unit fraction"
+   ],
+   "ccss_grade": [
+    "5.NF.B.5",
+    "5.NF.B.5.A",
+    "5.NF.B.5.B",
+    "5.NF.B.7",
+    "5.NF.B.7.B",
+    "5.NF.B.7.C"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Number & Operations: Fractions (W14-W19)",
+   "domain_exam": "Number & Operations: Fractions test, W19",
+   "test_with": "G5.NF.2",
+   "exam_items": []
+  },
+  {
+   "id": "G5.NF.90",
+   "grade": "G5",
+   "domain": "NF",
+   "domain_name": "Number & Operations - Fractions",
+   "num": 90,
+   "name": "Awsaj supplement lessons (domain tests)",
+   "kind": "supplement",
+   "strand": "fractions",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W17",
+    "W17"
+   ],
+   "other_weeks": [],
+   "steps": 1,
+   "built": 1,
+   "step_titles": [
+    "Find the area of a rectangle with fractional side lengths"
+   ],
+   "ccss_grade": [
+    "5.NF.B.4.B"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Number & Operations: Fractions (W14-W19)",
+   "domain_exam": "Number & Operations: Fractions test, W19",
+   "test_with": "G5.NF.2",
+   "exam_items": []
+  },
+  {
+   "id": "G5.MD.1",
+   "grade": "G5",
+   "domain": "MD",
+   "domain_name": "Measurement & Data",
+   "num": 1,
+   "name": "Converting Units",
+   "kind": "core",
+   "strand": "measurement",
+   "sub": "conversion",
+   "also": [],
+   "weeks": [
+    "W20",
+    "W21"
+   ],
+   "other_weeks": [],
+   "steps": 5,
+   "built": 1,
+   "step_titles": [
+    "Convert metric measures",
+    "Metric measures",
+    "Calculate with metric measures",
+    "Miles and kilometres",
+    "Imperial measures"
+   ],
+   "ccss_grade": [
+    "5.MD.A.1"
+   ],
+   "ccss_other": [
+    "4.MD.A.1"
+   ],
+   "pacing_unit": "Measurement & Data (W20-W28)",
+   "domain_exam": "Measurement & Data test, W28",
+   "exam_items": [
+    "MD Q1: Convert units within a system: km -> m, m -> cm, ft -> in, miles -> feet (3 mi = 15,840 ft) [fill blank]",
+    "MD Q2: Word problem: add two lengths in feet and give the total in inches (6 ft + 5 ft = 132 in) [answer + unit]"
+   ],
+   "comes_from": [
+    "G4.MD.3",
+    "G5.NBT.1",
+    "G5.NBT.2",
+    "G5.NBT.3"
+   ],
+   "flows_into": []
+  },
+  {
+   "id": "G5.MD.2",
+   "grade": "G5",
+   "domain": "MD",
+   "domain_name": "Measurement & Data",
+   "num": 2,
+   "name": "Area, Perimeter and Volume",
+   "kind": "core",
+   "strand": "measurement",
+   "sub": "area_perimeter_volume",
+   "also": [],
+   "weeks": [
+    "W21",
+    "W23"
+   ],
+   "other_weeks": [],
+   "steps": 8,
+   "built": 3,
+   "step_titles": [
+    "Area and perimeter",
+    "Area of a triangle (counting squares)",
+    "Area of a right-angled triangle",
+    "Area of any triangle",
+    "Area of a parallelogram",
+    "Shapes - same area",
+    "Volume - counting cubes",
+    "Volume of a cuboid"
+   ],
+   "ccss_grade": [
+    "5.MD.C.4",
+    "5.MD.C.5"
+   ],
+   "ccss_other": [
+    "3.MD.C.6",
+    "3.MD.C.7",
+    "3.MD.D.8",
+    "4.MD.A.3"
+   ],
+   "pacing_unit": "Measurement & Data (W20-W28)",
+   "domain_exam": "Measurement & Data test, W28",
+   "exam_items": [
+    "MD Q6: Volume of a cube-built rectangular prism in cubic inches (count/multiply layers) [cubic inches]",
+    "MD Q7: Given a volume (48 cubic in), give one possible set of dimensions [l x w x h]",
+    "MD Q8: Volume of a labelled rectangular prism (3 cm x 6 cm x 7 cm) using formula [cm cubed]",
+    "MD Q9: Volume word problem (room 7 ft x 8 ft x 9 ft) [ft cubed]"
+   ],
+   "comes_from": [
+    "G4.MD.4",
+    "G5.NBT.1",
+    "G5.NBT.2"
+   ],
+   "flows_into": []
+  },
+  {
+   "id": "G5.MD.3",
+   "grade": "G5",
+   "domain": "MD",
+   "domain_name": "Measurement & Data",
+   "num": 3,
+   "name": "Statistics",
+   "kind": "core",
+   "strand": "data",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W25",
+    "W28"
+   ],
+   "other_weeks": [
+    "W36",
+    "W37"
+   ],
+   "steps": 5,
+   "built": 2,
+   "step_titles": [
+    "Dual bar charts",
+    "Read and interpret pie charts",
+    "The mean",
+    "Line graphs",
+    "Draw pie charts"
+   ],
+   "ccss_grade": [
+    "5.G.A.2"
+   ],
+   "ccss_other": [
+    "3.MD.B.3",
+    "4.MD.C.6",
+    "6.RP.A.3"
+   ],
+   "pacing_unit": "Measurement & Data (W20-W28)",
+   "domain_exam": "Measurement & Data test, W28",
+   "exam_items": [],
+   "comes_from": [
+    "G4.MD.2",
+    "G4.NBT.2"
+   ],
+   "flows_into": []
+  },
+  {
+   "id": "G5.MD.4",
+   "grade": "G5",
+   "domain": "MD",
+   "domain_name": "Measurement & Data",
+   "num": 4,
+   "name": "Awsaj supplement lessons",
+   "kind": "supplement",
+   "strand": "measurement",
+   "sub": "area_perimeter_volume",
+   "also": [
+    "data"
+   ],
+   "weeks": [
+    "W24",
+    "W25"
+   ],
+   "other_weeks": [],
+   "steps": 2,
+   "built": 2,
+   "step_titles": [
+    "Volume of composite solids",
+    "Fraction line plots"
+   ],
+   "ccss_grade": [
+    "5.MD.B.2",
+    "5.MD.C.5",
+    "5.MD.C.5.C"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Measurement & Data (W20-W28)",
+   "domain_exam": "Measurement & Data test, W28",
+   "test_with": "G5.MD.2",
+   "exam_items": [
+    "MD Q3: Line plot with eighths from a data table: plot 9 measurements, most common, how many <= 1/2, total of the 1/4s, total of all, average (fair share = total / 9) [plot + 5 answers]"
+   ]
+  },
+  {
+   "id": "G5.MD.90",
+   "grade": "G5",
+   "domain": "MD",
+   "domain_name": "Measurement & Data",
+   "num": 90,
+   "name": "Awsaj supplement lessons (domain tests)",
+   "kind": "supplement",
+   "strand": "measurement",
+   "sub": "conversion",
+   "also": [],
+   "weeks": [
+    "W21",
+    "W21"
+   ],
+   "other_weeks": [],
+   "steps": 1,
+   "built": 1,
+   "step_titles": [
+    "Convert customary units of length (inches, feet, yards, miles)"
+   ],
+   "ccss_grade": [
+    "5.MD.A.1"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Measurement & Data (W20-W28)",
+   "domain_exam": "Measurement & Data test, W28",
+   "test_with": "G5.MD.2",
+   "exam_items": []
+  },
+  {
+   "id": "G5.G.1",
+   "grade": "G5",
+   "domain": "G",
+   "domain_name": "Geometry",
+   "num": 1,
+   "name": "Shape",
+   "kind": "core",
+   "strand": "geometry",
+   "sub": "shape",
+   "also": [],
+   "weeks": [
+    "W26",
+    "W28"
+   ],
+   "other_weeks": [
+    "W25",
+    "W37"
+   ],
+   "steps": 11,
+   "built": 6,
+   "step_titles": [
+    "Angles in quadrilaterals",
+    "Measure and classify angles",
+    "Calculate angles",
+    "Vertically opposite angles",
+    "Angles in a triangle",
+    "Angles in a triangle - missing angles",
+    "Angles in a triangle - special cases",
+    "Circles",
+    "Angles in polygons",
+    "Draw shapes accurately",
+    "Nets of 3D shapes"
+   ],
+   "ccss_grade": [],
+   "ccss_other": [
+    "4.G.A.1",
+    "4.G.A.2",
+    "4.MD.C.5",
+    "4.MD.C.6",
+    "4.MD.C.7",
+    "6.G.A.4"
+   ],
+   "pacing_unit": "Geometry (W28-W30)",
+   "domain_exam": "Geometry test, W30",
+   "exam_items": [],
+   "comes_from": [
+    "G4.G.1"
+   ],
+   "flows_into": []
+  },
+  {
+   "id": "G5.G.2",
+   "grade": "G5",
+   "domain": "G",
+   "domain_name": "Geometry",
+   "num": 2,
+   "name": "Position and Direction",
+   "kind": "core",
+   "strand": "geometry",
+   "sub": "position",
+   "also": [],
+   "weeks": [
+    "W29",
+    "W30"
+   ],
+   "other_weeks": [
+    "W13"
+   ],
+   "steps": 5,
+   "built": 1,
+   "step_titles": [
+    "The first quadrant",
+    "Read and plot points in four quadrants",
+    "Solve problems with coordinates",
+    "Translations",
+    "Reflections"
+   ],
+   "ccss_grade": [
+    "5.G.A.1",
+    "5.G.A.2"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Geometry (W28-W30)",
+   "domain_exam": "Geometry test, W30",
+   "exam_items": [
+    "G Q1: Label the x-axis, y-axis and origin of a blank grid, number the axes in ones, give origin coordinates, plot and label 8 points incl. points on an axis (0,5) [labels + plotted points]",
+    "G Q2: Graph real-world data from a table (day vs miles run) on a coordinate grid and give the graph axis titles [axis titles + 10 points]"
+   ],
+   "comes_from": [
+    "G4.G.2"
+   ],
+   "flows_into": []
+  },
+  {
+   "id": "G5.G.3",
+   "grade": "G5",
+   "domain": "G",
+   "domain_name": "Geometry",
+   "num": 3,
+   "name": "Awsaj supplement lessons",
+   "kind": "supplement",
+   "strand": "geometry",
+   "sub": "shape",
+   "also": [],
+   "weeks": [
+    "W29",
+    "W29"
+   ],
+   "other_weeks": [],
+   "steps": 1,
+   "built": 1,
+   "step_titles": [
+    "Classify two-dimensional figures in a hierarchy"
+   ],
+   "ccss_grade": [
+    "5.G.B.3",
+    "5.G.B.4"
+   ],
+   "ccss_other": [],
+   "pacing_unit": "Geometry (W28-W30)",
+   "domain_exam": "Geometry test, W30",
+   "test_with": "G5.G.2",
+   "exam_items": [
+    "G Q3: Write two different ways each shape can be classified (square; triangle) [2 names each]",
+    "G Q4: Draw three different quadrilaterals [draw]",
+    "G Q5: Complete a quadrilateral hierarchy diagram (flow chart boxes) using given words: quadrilateral, kite, trapezoid, parallelogram, rhombus, rectangle, square [write words in boxes]"
+   ]
+  }
+ ]
+}

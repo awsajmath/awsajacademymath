@@ -19,8 +19,8 @@ L = dict(
     warm4=[
         W(big("64 + 28 ="), "92", "64 + 28 = ___", "Add and subtract", "fluency", calc=True),
         W(f'Add the fractions.{big(f"2/7 + 3/7 = {BOX}")}', "5/7", "2/7 + 3/7 = ___", "Fractions", "last week"),
-        W(f'Write the total.{vis(money_svg([1], [25, 10], grade="Grade 3"))}{fr(f"QR {BOX}")}', "QR 1.35",
-          "A QR 1 note, a 0.25 coin and a 0.10 coin. Total = QR ___", "Money", "last month"),
+        W(f'Write the total.{vis(money_svg([1], [25, 10], grade="Grade 3"))}{fr(f"QR {BOX} and {BOX} dh")}', "QR 1 and 35 dh",
+          "A QR 1 note, a 25 dh coin and a 10 dh coin. Total = QR ___ and ___ dh", "Money", "last month"),
         W(f'Write the time.{vis(svg.clock(4, 35, r=70))}{fr(f"{BOX} : {BOX}")}', "4:35", "What time is it? (4:35)", "Time", "last term"),
     ],
     prereq=[

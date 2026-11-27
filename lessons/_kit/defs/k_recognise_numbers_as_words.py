@@ -15,9 +15,9 @@ WORD = lambda w: nc(wcards([w], w=200, h=84, fs=46))
 
 WARM4 = [
     Wm(wq("Count the cubes.", cubes(3), "{B}"), "3", "Count the cubes.", "Counting", "fluency"),
-    Wm(wq("Circle the triangle.", wshapes("circle", "square", "tri")), "the triangle (on the right)", "Circle the triangle.", "Shape", "last term"),
+    Wm(wq("Circle the triangle.", wshapes("circle", "square", "tri")), "the triangle (on the right)", "Circle the triangle.", "Shape", "earlier grade"),
     Wm(wq("Write the missing number.", TRK([6, 7, None, 9])), "8", "6, 7, ___, 9", "Number order", "last week"),
-    Wm(wq("Circle the <b>bigger</b> number.", None) + choices([10, 6]), "10", "Circle the bigger number: 10 or 6.", "Compare", "last month"),
+    Wm(wq("Circle the <b>bigger</b> number.", None) + choices([10, 6]), "10", "Circle the bigger number: 10 or 6.", "Compare", "earlier grade"),
 ]
 
 L = dict(
@@ -76,7 +76,7 @@ L["guide"] = guide(
     dnm="match and read only: children do not spell or write the words. A longer word is not a bigger number (seven, ten).",
     model="The grid: ten frame dots, numeral, word in one column for each number.",
     avoid="Asking children to write the words; look-alike words without a check (four and five, six and seven).",
-    strands=["counting (fluency)", "shape (last term)", "number order (last week)", "compare (last month)"],
+    strands=["counting (fluency)", "shape (earlier grade)", "number order (last week)", "compare (earlier grade)"],
     checks=["Count 6 counters and write 6.", "Find the numeral 9.", "Count 4 apples and write 4."],
     gate="if children cannot read the numerals 0 to 10, read digit cards first (TA pre-teach).",
     vocab=[("numeral", "a number symbol: 5"), ("word", "the number in letters: five"), ("zero", "none: 0")],
@@ -137,12 +137,12 @@ attach(L, {
           "Drawing 3. Response: “Count as you draw.”", tell="“Count as you draw.”", tools=[TF_T(2)]),
         N("In this problem we circle four cubes.", "four is 4: circle any 4 cubes.", ["Read “four”.", "Touch and count 4 cubes.", "Circle them."],
           "Frame: “I circled four cubes.”", "Touch each cube as you count.", "Circling all 7. Response: “four. Stop at 4.”", tell="“Count 4, then stop.”",
-          tools=[{"k": "cube", "n": 4}]),
+          tools=[{"k": "objects", "kind": "cube", "n": 7, "color": "yellow"}]),
         N("In this problem we match numerals to words.", "four is 4, nine is 9, zero is 0.", ["Read each word.", "Find the numeral.", "Draw the line."],
           "Frame: “The word for 9 is nine.”", "Use the grid.", "Matching zero to 10. Response: “zero means none: 0.”", tell="“Read the word first.”", tools=[NT(0, 10)]),
         N("In this problem we count cubes and circle the word.", "8 cubes: eight.", ["Count the cubes: 8.", "Read the words.", "Circle eight."],
           "Frame: “The word for 8 is eight.”", "Build 8 cubes.", "Circling six. Response: “Count again. Check the grid.”", tell="“Count first. Then find the word.”",
-          tools=[{"k": "cube", "n": 8}]),
+          tools=[{"k": "objects", "kind": "cube", "n": 8, "color": "yellow"}]),
         N("In this problem we find the word for 7.", "7 is seven: s-e-v-e-n. six is s-i-x.", ["Read all 3 words.", "Circle seven."], "Frame: “The word for 7 is seven.”",
           "Point to the grid column for 7.", "Circling six (both start with s). Response: “Look at the next letter.”", tell="“Look past the first letter.”", tools=[NT(0, 10)]),
         N("In this problem we check Tiny.", "seven is a longer word, but 7 is less than 10. A long word is not a big number. False.",
@@ -155,8 +155,83 @@ attach(L, {
     ],
     "exit": [
         N("In this problem we write numerals.", "eight is 8; three is 3.", ["Read each word.", "Write the numeral."], "Read the question aloud.", "Read aloud; no prompting.",
-          "Mixing eight and three. Note it.", reveals="Reads a word and writes the numeral."),
+          "Mixing eight and three. Note it.", reveals="Reads a word and writes the numeral.", tools=[NT(0, 10)]),
         N("In this problem we circle the word for 5.", "five.", ["Read the words.", "Circle five."], "Read the question aloud.", "Read aloud.",
-          "Circling four. Note it.", reveals="Tells look-alike words apart."),
+          "Circling four. Note it.", reveals="Tells look-alike words apart.", tools=[{"k": "fingers", "n": 5}]),
     ],
 })
+
+# ---- 26 Nov: Visual / concrete support card on every problem, warm-up teacher wording and tools (QA qw1)
+from lessons import _gd
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+def WG(intro, steps, point, ell, tier2, watch, tools, support):
+    return _gd(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch, tools=tools, support=support)
+
+NC = lambda a, b: {"k": "numcards", "from": a, "to": b}
+
+
+def WC(pairs):
+    return [f"Lay word cards {', '.join(w for w, _ in pairs)}.", "Put that many counters under each word, using the grid.", "Put the numeral card under the counters."]
+
+
+add_support(L, {
+    "prereq": [
+        S(["Put 6 counters on a ten frame.", "Touch each one: 1 to 6.", "Find the 6 card."], ["Draw 6 dots: 5 in the top row and 1 more.", "Write 6 next to them."], "“5 and 1 more is 6.”", [TF_T(6)]),
+        S(["Lay digit cards 6, 9 and 3.", "Trace each with a finger. 9 has the circle at the top."], ["Draw 9 dots in a ten frame.", "Write 9 next to them."], "“9 is the numeral for nine.”", [NC(0, 10)]),
+        S(["Put 4 real counters in a line.", "Touch each one: 4."], ["Draw 4 dots.", "Write 4 next to them."], "“The last number tells how many: 4.”", [{"k": "objects", "kind": "apple", "n": 4}]),
+    ],
+    "ido": [
+        S(WC([("five", 5), ("three", 3), ("one", 1)]), ["Draw the grid column for 1, 3, 5: dots, numeral, word.", "Draw a line from each numeral to its word."], "“Dots, numeral and word all show the same number.”", [NC(0, 5), TF_T(3)]),
+        S(["Put 4 counters on a ten frame.", "Lay word cards four and five. Read them: f-o-u-r, f-i-v-e."], ["Draw 4 dots.", "Copy the word four under the dots."], "“4 dots is four. Look past the f.”", [TF_T(4)]),
+    ],
+    "wedo": [
+        S(WC([("six", 6), ("two", 2), ("eight", 8)]), ["Draw dots for 2, 6, 8.", "Join each to its word."], "“two is 2, six is 6, eight is 8.”", [NC(0, 10)]),
+        S(["Find seven on the grid. Put 7 counters out.", "Find zero. Put out no counters: 0."], ["Draw 7 dots by seven.", "Draw an empty frame by zero."], "“zero is a number: none, 0.”", [TF_T(7), NC(0, 10)]),
+        S(["Put counters on a ten frame, 1 in each box.", "Stop at nine: 1 box is empty."], ["Draw dots in the frame.", "Count as you draw. Stop at 9."], "“nine is 9: 1 less than a full frame.”", [TF_T(9)]),
+        S(["Lay the four and five cards side by side.", "Point to each letter: o-u or i-v?"], ["Copy f-o-u-r and f-i-v-e.", "Ring the letters that are different."], "“The card says f-i-v-e: five. Tiny is wrong.”", [{"k": "fingers", "n": 5}]),
+    ],
+    "youdo": [
+        S(["Find one and ten on the grid.", "Put 1 counter and 10 counters out."], ["Draw 1 dot by one, a full ten frame by ten.", "Write 1 and 10."], "“ten has 2 digits: 1 and 0.”", [TF_T(10), NC(0, 10)]),
+        S(["Read two. Put 2 counters on the ten frame."], ["Draw 1 dot, then 1 more.", "Count: 2. Stop."], "“two is 2. Count as you draw.”", [TF_T(2)]),
+        S(["Put 7 cubes out.", "Move 4 cubes to one side: 1, 2, 3, 4."], ["Draw 7 cubes.", "Ring 4 of them, counting as you ring."], "“four is 4. Count 4, then stop.”", [{"k": "objects", "kind": "cube", "n": 7, "color": "yellow"}]),
+        S(WC([("nine", 9), ("zero", 0), ("four", 4)]), ["Draw dots for 4 and 9 and an empty frame for 0.", "Join each to its word."], "“zero means none: 0.”", [NC(0, 10)]),
+        S(["Build 8 cubes. Count them.", "Lay six, eight, three. Find eight on the grid."], ["Draw 8 dots.", "Copy eight next to them."], "“8 cubes is eight.”", [{"k": "objects", "kind": "cube", "n": 8, "color": "yellow"}]),
+        S(["Show 7 fingers.", "Lay six, seven, ten. Find seven on the grid."], ["Draw 7 dots.", "Copy seven: s-e-v-e-n."], "“six and seven both start with s. Look at the next letter.”", [{"k": "fingers", "n": 7}]),
+        S(["Put out 7 counters and 10 counters in 2 rows.", "Match them: 10 has more."], ["Draw 7 dots and 10 dots in rows.", "Ring the longer row of dots, not the longer word."], "“7 is less than 10. A long word is not a big number.”", [{"k": "compare", "a": 7, "b": 10}]),
+        S(["Put 1, 2 and 3 counters under the word cards.", "Order the cards: fewest counters first."], ["Draw the dots under each word.", "Write the numerals: 1, 2, 3."], "“one, two, three: smallest first.”", [NC(1, 3)]),
+    ],
+    "exit": [
+        S(["Find eight and three on the grid.", "Put 8 and 3 counters out."], ["Draw 8 dots and 3 dots.", "Write 8 and 3."], "“eight is 8. three is 3.”", [NC(0, 10)]),
+        S(["Show 5 fingers.", "Lay four, five, nine. Find five on the grid."], ["Draw 5 dots.", "Copy five next to them."], "“f-i-v-e: five.”", [{"k": "fingers", "n": 5}]),
+    ],
+})
+
+L["warm4_guides"] = [
+    WG("In this box we count cubes.", ["Touch each cube.", "Say one number for each.", "Write 3."], "The last number we say is how many: 3.",
+       "Frame: “There are 3 cubes.”", "Use 3 real cubes.", "Counting a cube twice. Response: “Touch each one once.”", [{"k": "objects", "kind": "cube", "n": 3, "color": "yellow"}],
+       S(["Put 3 cubes in a line.", "Move each as you count."], ["Draw 3 squares.", "Tick each one."], "“The last number tells how many.”", [TF_T(3)])),
+    WG("In this box we find the triangle.", ["Look at the 3 shapes.", "Count the sides.", "Circle the shape with 3 sides."], "A triangle has 3 straight sides and 3 corners.",
+       "Frame: “This is a triangle.”", "Trace each shape with a finger.", "Circling the square. Response: “Count the sides.”",
+       [{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "hideNames": True}],
+       S(["Hold a circle, square and triangle block.", "Count the sides of each."], ["Draw a triangle.", "Number its 3 sides."], "“3 sides: a triangle.”", [{"k": "shapes2d", "shape": "triangle", "show": ["sides"]}])),
+    WG("In this box we find a missing number.", ["Say 6, 7.", "Say the next number: 8.", "Write 8."], "Each box is 1 more: 7, then 8.",
+       "Frame: “After 7 comes 8.”", "Point along a number track.", "Writing 9. Response: “9 is there. What comes after 7?”", [NT(5, 10, hide=[8])],
+       S(["Build towers of 6, 7, ___, 9 cubes.", "Build the missing tower: 8."], ["Draw the track 6 to 9.", "Hop 1 box from 7: 8."], "“1 more than 7 is 8.”", [{"k": "objects", "kind": "cube", "n": 8}])),
+    WG("In this box we find the bigger number.", ["Build 10 cubes and 6 cubes.", "Which tower is taller?", "Circle 10."], "10 is bigger than 6: 10 cubes make a taller tower.",
+       "Frame: “10 is bigger than 6.”", "Build the two cube towers.", "Circling 6. Response: “Which has more cubes?”", [{"k": "compare", "a": 10, "b": 6}],
+       S(["Build towers of 10 and 6 cubes.", "Stand them side by side."], ["Draw 10 dots and 6 dots in rows.", "Match them. 10 has more."], "“10 is more than 6.”", [{"k": "compare", "a": 10, "b": 6}])),
+]

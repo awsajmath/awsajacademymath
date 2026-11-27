@@ -85,8 +85,8 @@ L = dict(
              a="even · it ends in 0, because 0 + 5 = 5", multistep=True),
     ],
     exit=[
-        dict(wide=True, prompt="Complete.", work=frs("421 + 3 = {B}", "344 − 2 = {B}"), a="424 · 342"),
-        dict(wide=True, prompt="What is 532 − 2? Circle the answer.", work=mc(["53", "530", "503"]), a="b) 530"),
+        dict(wide=True, prompt="Complete.", work=frs("632 + 4 = {B}", "857 − 5 = {B}"), a="636 · 852"),
+        dict(wide=True, prompt="What is 461 − 1? Circle the answer.", work=mc(["46", "460", "406"]), a="b) 460"),
     ],
 )
 L["student_intro"] = "In this lesson we will add and subtract 1s. We will see that only the ones digit changes."
@@ -118,7 +118,7 @@ L["guide"] = guide(
     stuck="Cover the hundreds and tens counters so only the ones column shows. Forced choice: “Does the tens change: yes or no?”",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud. The ★★★ word problems have a grid to work on.",
     skip="Protect: add and subtract ones and name the column that changes. Leave the odd or even problem (★★★) until the rule is secure.",
-    exits=["421 + 3 = 424 and 344 − 2 = 342.", "532 − 2 = 530 (keeps the 0)."],
+    exits=["632 + 4 = 636 and 857 − 5 = 852.", "461 − 1 = 460 (keeps the 0)."],
     show="Show “253 + 3 = 283”. “Is this right? Which column changed by mistake? What is the answer?” (256)",
     stems="“___ ones plus ___ ones is equal to ___ ones.” “If I know ___, then I know ___.” “Only the ones column changes.”",
     support="Place value chart, place value counters (1s, 10s, 100s), a number line, the column method tool.",
@@ -200,9 +200,102 @@ attach(L, {
           tell="“Work back to the start.”", reveals="Reasons about the ones digit."),
     ],
     "exit": [
-        N("In this problem we add and subtract 1s.", "1 + 3 = 4 so 424. 4 − 2 = 2 so 342.", ["Change the ones.", "Copy the tens and hundreds."],
+        N("In this problem we add and subtract 1s.", "2 + 4 = 6 so 636. 7 − 5 = 2 so 852.", ["Change the ones.", "Copy the tens and hundreds."],
           "Read the question aloud.", "Read aloud; no prompting.", "Changing the tens. Note it.", reveals="Adds and subtracts ones only."),
-        N("In this problem we keep the 0.", "2 ones − 2 ones = 0 ones. 530 keeps the 0 in the ones.", ["2 − 2 = 0.", "Circle b)."],
-          "Read the choices aloud.", "Read aloud.", "Circling 53. Note it.", reveals="Holds the 0 as a placeholder."),
+        N("In this problem we keep the 0.", "1 one − 1 one = 0 ones. 460 keeps the 0 in the ones.", ["1 − 1 = 0.", "Circle b)."],
+          "Read the choices aloud.", "Read aloud.", "Circling 46. Note it.", reveals="Holds the 0 as a placeholder."),
     ],
 })
+
+
+# ---------------- 26 Nov: visual / concrete support card on every problem, warm-up teacher wording + tools (def-only)
+from lessons import _gd as _gd_s
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide") or ""
+            ng = type(g)(g + _gd_s(support=s))
+            if hasattr(g, "kw"): ng.kw = {**g.kw, "support": s}
+            p["guide"] = ng
+
+
+def WG(intro, steps, point, ell, tier2, watch, tools, support):
+    return _gd_s(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch, tools=tools, support=support)
+
+
+def _pv(n, op, k):
+    """support card: build n on the chart, add or take away k ones."""
+    t = n + k if op == "+" else n - k
+    act = f"Put in {k} more 1 counters." if op == "+" else f"Take away {k} 1 counters."
+    return S([f"Build {n} with place value counters on a H T O chart.", act, "Count the ones. Read the new number."],
+             [f"Draw {n}: hundreds as big circles, tens as sticks, ones as dots.", "Add or cross out the ones dots only.", f"Write {n} {op} {k} = {t}."],
+             f"“Only the ones changed. The tens and hundreds stay because we did not add or take any.”", [PVC(n)])
+
+
+_add_support(L, {
+    "prereq": [_pv(34, "+", 2), _pv(46, "-", 3),
+               S(["Take 5 hundred counters, 2 ten counters and 6 one counters.", "Put them in H, T and O on the chart.", "Read the digits left to right."],
+                 ["Draw a H T O chart.", "Write 5, 2, 6 in the columns.", "Read: 526."], "“Each digit shows how many in its column.”", [PVC(526)])],
+    "ido": [S(["Build 25 with 2 tens and 5 ones.", "Add 2 ones: 7 ones.", "Add 1 hundred counter: 125 + 2 is 127."],
+              ["Draw 5 dots and 2 more dots: 7.", "Write 25 + 2 = 27, then 125 + 2 = 127."], "“5 + 2 = 7 is inside both. The ones fact does the work.”", [PVC(125)]),
+            _pv(421, "+", 3), _pv(344, "-", 2)],
+    "wedo": [S(["Build 532.", "Take away 2 ones. The ones column is empty.", "Read it: 5 hundreds, 3 tens, 0 ones is 530."],
+               ["Draw 532 on a chart.", "Cross out the 2 ones dots.", "Write 0 in the ones: 530."], "“0 ones still has a place. It keeps the 3 in the tens.”", [PVC(532)]),
+             S(["Make a floor number line 470 to 480 with cards.", "Stand on 475. Take 4 steps forward.", "Say each number: 476, 477, 478, 479."],
+               ["Draw 4 jumps from 475 on the line.", "Write the end number: 479."], "“Each jump is 1 more. 4 jumps is 4 more.”", [NL(470, 480, 475)]),
+             S(["Build 243 and 5 with counters in H T O rows.", "Push the ones together: 3 + 5 = 8.", "Tens and hundreds stay: 248."],
+               ["Draw the column grid.", "Add the ones first: 8.", "Bring down 4 tens and 2 hundreds."], "“Ones go with ones. That is why we line up the columns.”", [COL("+", 243, 5)]),
+             S(["Build 645. Take ones away until you see 641. Count them: 4.", "Build 143. Add ones until 148. Count them: 5."],
+               ["Number line 640 to 650: jump back from 645 to 641.", "Number line 140 to 150: jump on from 143 to 148."], "“The missing number is how many ones changed.”",
+               [NL(640, 650, 645, 641), NL(140, 150, 143, 148)])],
+    "youdo": [_pv(352, "+", 4), _pv(768, "-", 3),
+              S(["Build 589 with counters.", "Take away 6 ones: 3 ones left.", "Tens and hundreds stay: 583."],
+                ["Draw the column grid.", "Ones first: 9 − 6 = 3.", "Bring down 8 and 5."], "“We subtract ones from ones.”", [COL("-", 589, 6)]),
+              S(["Build each number on the chart.", "Add or take the ones.", "Read the new number."],
+                ["Draw only the ones dots for each.", "6 + 3 = 9, 1 − 1 = 0, 5 + 3 = 8.", "Write 279, 310, 628."], "“Find the ones fact first.”",
+                [PVC(276), PVC(311), PVC(625)]),
+              S(["Floor number line 480 to 490.", "Stand on 486. Take 5 steps back.", "Say 485, 484, 483, 482, 481."],
+                ["Draw 5 jumps back from 486.", "Write 481."], "“Count back: each jump is 1 less.”", [NL(480, 490, 486, 481)]),
+              S(["Build 253 and add 3 ones. Which tens digit do you see?", "Build 647 and take 4 ones. Build 532 and take 2."],
+                ["Draw each on a chart.", "Check: did only the ones change?", "Circle a) and c)."], "“If the tens changed, we added tens, not ones.”", [PVC(253), PVC(647), PVC(532)]),
+              S(["Count out 526 as counters: 5 hundreds, 2 tens, 6 ones.", "Add 3 ones: 529.", "Take away 2 ones: 527."],
+                ["Bar model: 526 and 3 make 529.", "Bar model: 529 take away 2 is 527."], "“More means add. Lost means take away.”",
+                [PVC(526), {"k": "barmodel", "mode": "partwhole", "whole": 529, "parts": [526, 3], "unit": "books"}]),
+              S(["Pick a number that ends in 0, like 120. Add 5 counters: 125.", "Try one that ends in 1: 121 + 5 = 126. It does not end in 5."],
+                ["Draw the ones dots: ? + 5 = 5.", "So the ones digit was 0. Numbers ending in 0 are even."], "“Work back: 5 − 5 = 0.”", [PVC(120)])],
+    "exit": [S(["Build 632. Add 4 ones.", "Build 857. Take 5 ones."], ["Draw the ones dots and change only them.", "Write 636 and 852."],
+               "“Only the ones change.”", [PVC(632), PVC(857)]),
+             S(["Build 461. Take away 1 one.", "The ones column is empty: 0 ones."], ["Draw 461. Cross out 1 one.", "Write 460."],
+               "“0 holds the ones place.”", [PVC(461)])],
+})
+
+L["warm4_guides"] = [
+    WG("In this box we add 2 small numbers.", ["Show 6 fingers.", "Count on 3: 7, 8, 9.", "Write 9."],
+       "Counting on from the bigger number is fast: 6 is already there.", "Frame: “6 plus 3 is equal to 9.”", "Use 9 counters in a ten frame.",
+       "Counting 6 again. Response: “Start at 6. The next number is 7.”", [{"k": "tenframe", "count": 6}, {"k": "numberline", "from": 0, "to": 10, "marks": [6, 9]}],
+       S(["Put 6 counters in a ten frame.", "Add 3 more. Count: 9."], ["Draw 6 dots and 3 dots.", "Count all: 9."], "“6 and 3 more is 9.”", [{"k": "tenframe", "count": 9}])),
+    WG("In this box we put hundreds, tens and ones together.", ["400 is 4 hundreds.", "70 is 7 tens.", "3 is 3 ones. Write 473."],
+       "Each part fills its own column, so the digits are 4, 7, 3.", "Point and say: “hundreds, tens, ones”.", "Build it with place value counters.",
+       "Writing 40073. Response: “3 columns, 3 digits.”", [PVC(473)],
+       S(["Place 4 hundreds, 7 tens and 3 ones counters on the chart.", "Read the number: 473."], ["Draw a H T O chart with 4, 7, 3."],
+         "“Each part goes in its own column.”", [PVC(473)])),
+    WG("In this box we count money.", ["Start with the biggest coin: 25.", "Count on 10: 35.", "Count on 5: 40."],
+       "Start with the biggest coin so the counting is short.", "Frame: “There are ___ dirhams.”", "Use real or picture coins.",
+       "Counting 3 (the coins). Response: “Count the value on each coin.”", [{"k": "coins", "coins": [25, 10, 5]}],
+       S(["Lay out 25 dh, 10 dh and 5 dh coins.", "Touch each coin and count on: 25, 35, 40."], ["Number line from 25: jump 10, then 5."],
+         "“We count what each coin is worth.”", [{"k": "coins", "coins": [25, 10, 5]}, {"k": "numberline", "from": 25, "to": 40, "step": 5, "jumps": [[25, 35, "+10"], [35, 40, "+5"]]}])),
+    WG("In this box we count on a number line.", ["Finger on 12.", "Jump 5 times.", "End on 17."],
+       "Each jump is 1 more, so 5 jumps is 5 more: 12 + 5.", "Frame: “I start at 12. I end at ___.”", "Count the jumps aloud.",
+       "Counting 12 as a jump. Response: “The first jump lands on 13.”", [NL(10, 20, 12)],
+       S(["Floor number line: stand on 12.", "Take 5 steps forward. Say 13 to 17."], ["Draw 5 jumps from 12.", "Write 17."],
+         "“5 jumps on is 5 more.”", [NL(10, 20, 12, 17)])),
+]

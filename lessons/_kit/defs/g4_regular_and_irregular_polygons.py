@@ -25,7 +25,7 @@ REG = pick("regular", "irregular")
 WARM4 = [
     calc("9 × 12 =", "108", "Multiplication", "fluency"),
     Wm(wq("How many faces does a cube have?", None, "{B}"), "6", "How many faces does a cube have?", "Shape", "last week"),
-    calc("0.45 + 0.3 =", "0.75", "Decimals", "last month"),
+    calc("45/100 + 3/10 =", "75/100", "Fractions", "last month"),
     Wm(big("Round 4,672 to the nearest 100.") + big("{B}"), "4,700", "Round 4,672 to the nearest 100.", "Rounding", "last term"),
 ]
 
@@ -105,7 +105,7 @@ L["guide"] = guide(
     dnm="both conditions. A rhombus (equal sides) and a rectangle (equal angles) are irregular. Joining 2 regular shapes does not make a regular shape.",
     model="Shapes with equal-side marks and angle sizes; a regular pentagon (all 108°) next to a rhombus (60° and 120°).",
     avoid="Saying regular means “normal” or “looks nice”. Judging by eye without marks or measures.",
-    strands=["multiplication (fluency)", "shape (last week)", "decimals (last month)", "rounding (last term)"],
+    strands=["multiplication (fluency)", "shape (last week)", "fractions (last month)", "rounding (last term)"],
     checks=["A circle is not a polygon.", "A hexagon has 6 sides.", "A 60° angle is acute."],
     gate="if students cannot say what a polygon is or name angles, run the TA pre-teach (polygon or not; right, acute, obtuse) first.",
     vocab=[("polygon", "a closed 2D shape with straight sides"), ("regular", "all sides equal and all angles equal"), ("irregular", "not regular: sides or angles not all equal")],

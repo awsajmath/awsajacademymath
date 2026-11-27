@@ -14,7 +14,7 @@ from defs._yb26 import nowrite
 
 TF_ = lambda n, take, cell=34: nowrite(tfn(n, cell=cell, take=take, frames=2, per=1))
 NLT = lambda a, b, **k: dict({"k": "numberline", "from": a, "to": b, "step": 1}, **k)
-TEN = lambda n: {"k": "tenframe", "n": n}
+TEN = lambda n: {"k": "tenframe", "count": min(n, 10), "frames": 2 if n > 10 else 1, **({"count2": n - 10} if n > 10 else {})}
 PW = lambda whole, parts: {"k": "partwhole", "whole": whole, "parts": parts}
 
 
@@ -82,14 +82,14 @@ L = dict(
         dict(stars=2, prompt="Complete. What do you notice?", work=eqs("11 − 4 = {B}", "13 − 6 = {B}", "15 − 8 = {B}"), calc=False, a="7 · 7 · 7. The answers are all 7."),
         dict(stars=2, prompt="Subtract.", svg=vfacts([(14, 8, "−"), (12, 5, "−"), (16, 9, "−")], gap=40), a="6 · 7 · 7"),
         dict(stars=2, prompt="Eva sees 15 birds. Some fly away. Now there are 7. How many fly away?", work=eq("15 − {B} = 7"), a="8"),
-        dict(stars=3, prompt="Amir finds 16 − 7. Amir partitions 7 into 6 and 1. Is Amir right? Circle True or False.",
-             work=TF + eq("16 − 7 = {B}"), a="True. 16 − 6 = 10, 10 − 1 = 9."),
+        dict(stars=3, prompt="Amir finds 17 − 8. Amir partitions 8 into 7 and 1. Is Amir right? Circle True or False.",
+             work=TF + eq("17 − 8 = {B}"), a="True. 17 − 7 = 10, 10 − 1 = 9."),
         dict(stars=3, prompt="Sara has 12 stickers. Sara gives 3 to Ali. Then Sara gives 5 to Mona. How many stickers are left?",
              work=fr("{B} stickers"), a="4 stickers (12 − 3 = 9, 9 − 5 = 4)", multistep=True),
     ],
     exit=[
-        dict(wide=True, prompt="Find 14 − 6. Get to 10 first.", work=eq("14 − 6 = {B}"), a="8 (14 − 4 = 10, 10 − 2 = 8)"),
-        dict(wide=True, prompt="Add or subtract.", svg=vfacts([(6, 2, "+"), (7, 4, "−"), (14, 8, "−")], gap=60), a="8 · 3 · 6"),
+        dict(wide=True, prompt="Find 13 − 5. Get to 10 first.", work=eq("13 − 5 = {B}"), a="8 (13 − 3 = 10, 10 − 2 = 8)"),
+        dict(wide=True, prompt="Add or subtract.", svg=vfacts([(6, 2, "+"), (7, 4, "−"), (17, 9, "−")], gap=60), a="8 · 3 · 8"),
     ],
 )
 L["student_intro"] = "In this lesson we will subtract across 10. We get to 10 first, then take away the rest."
@@ -119,7 +119,7 @@ L["guide"] = guide(
     stuck="Use 2 ten frames and real counters. Take the ones away first, then take from the full ten.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud. The stickers problem has a grid to work on.",
     skip="Protect: partition, get to 10, take the rest. Leave the ★★★ problems until the 2 steps are secure.",
-    exits=["14 − 4 = 10, 10 − 2 = 8.", "6 + 2 = 8, 7 − 4 = 3, 14 − 8 = 6 in columns."],
+    exits=["13 − 3 = 10, 10 − 2 = 8.", "6 + 2 = 8, 7 − 4 = 3, 17 − 9 = 8 in columns."],
     show="Show Jo's working: 13 − 3 = 10, 10 + 6 = 16. “How do you know Jo is wrong? Fix it.”",
     stems="“I need to subtract ___ to get to 10.” “I partition ___ into ___ and ___.” “I subtract ___ more.”",
     support="2 ten frames and counters, a part-whole model, a number line 0 to 20, a rekenrek.",
@@ -183,17 +183,94 @@ attach(L, {
         N("In this problem we find a missing number.", "15 − ? = 7. From 15, take 5 to 10, then 3 more to 7: 8 fly away.", ["15 − 5 = 10.", "10 − 3 = 7.", "5 + 3 = 8."],
           "Point to “fly away”. Frame: “___ birds fly away.”", "15 counters: take away until 7 are left.", "Writing 22 (added). Response: “Fewer are left. Subtract.”",
           tell="“Some go away: subtract.”", tools=[TEN(15)]),
-        N("In this problem we check Amir.", "16 − 6 = 10, 10 − 1 = 9. 6 and 1 make 7, so Amir is right.", ["16 − 6 = 10.", "10 − 1 = 9.", "Circle True."],
+        N("In this problem we check Amir.", "17 − 7 = 10, 10 − 1 = 9. 7 and 1 make 8, so Amir is right.", ["17 − 7 = 10.", "10 − 1 = 9.", "Circle True."],
           "Frame: “Amir is right because ___.”", "Part-whole: 7 is 6 and 1.", "Circling False. Response: “Try his steps.”",
-          tell="“Try the steps before you choose.”", tools=[PW(7, [6, 1])]),
+          tell="“Try the steps before you choose.”", tools=[PW(8, [7, 1])]),
         N("In this problem we subtract 2 times.", "12 − 3 = 9. Then 9 − 5 = 4. 4 stickers are left.", ["12 − 3 = 9.", "9 − 5 = 4.", "Write 4."],
           "Frame: “Sara has ___ stickers left.”", "12 counters: take 3, then 5.", "Stopping at 9. Response: “Sara gives stickers 2 times.”",
           tell="“2 steps: take away, then take away again.”", reveals="Plans a 2-step problem."),
     ],
     "exit": [
-        N("In this problem we get to 10 first.", "14 − 4 = 10, 10 − 2 = 8.", ["Get to 10.", "Take the rest."], "Read the question aloud.",
+        N("In this problem we get to 10 first.", "13 − 3 = 10, 10 − 2 = 8.", ["Get to 10.", "Take the rest."], "Read the question aloud.",
           "Read aloud; no prompting.", "Writing 10 + 2. Note it.", reveals="Partition to 10 and 2-step recording."),
-        N("In this problem we add and subtract in columns.", "6 + 2 = 8. 7 − 4 = 3. 14 − 8 = 6.", ["Read the sign.", "Work it out.", "Write under the line."],
+        N("In this problem we add and subtract in columns.", "6 + 2 = 8. 7 − 4 = 3. 17 − 9 = 8.", ["Read the sign.", "Work it out.", "Write under the line."],
           "Read the signs aloud.", "Read aloud.", "Adding in the − columns. Note it.", reveals="Column format within 20."),
     ],
 })
+
+
+# ---------- 26 Nov additions (qw2 part05): support cards, warm4_guides, tools pre-loaded ----------
+from lessons import _gd as _gd26
+
+
+def _s(c, v, say, tools, ideas=None):
+    d = dict(concrete=c, visual=v, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add(sec, sups):
+    assert len(sups) == len(L[sec]), (sec, len(sups), len(L[sec]))
+    for p, s in zip(L[sec], sups): p["guide"] = p.get("guide", "") + _gd26(support=s)
+
+
+def _take(n, t, lo=None):
+    """support for n - t across 10: ten frames, then 2 jumps on a number line."""
+    a = n - 10; b = t - a
+    return _s([f"Put {n} counters on 2 ten frames: 10 and {a}.", f"Take away the {a} loose counters. 10 is left.",
+               f"Take {b} more from the full frame.", f"Count what is left: {n - t}."],
+              [f"Draw a number line from {lo or n - t - 2} to {n}.", f"Jump back {a} to 10.", f"Jump back {b} more. Land on {n - t}."],
+              f"“{t} is {a} and {b}. {n} − {a} = 10. 10 − {b} = {n - t}.”",
+              [TEN(n), PW(t, [a, b]), NLT(max(0, n - t - 2), n, jumps=[[n, 10, f"−{a}"], [10, n - t, f"−{b}"]])])
+
+
+_add("prereq", [
+    _s(["Put 5 cubes in a line.", "Slide 4 to one side.", "Count the rest: 1."], ["Draw a part-whole model: 5 at the top.", "Write 4 in one part.", "Draw dots to fill 5: 1 more."],
+       "“The 2 parts make the whole. 4 and 1 make 5.”", [PW(5, [4, "?"]), {"k": "counters", "n": 5}]),
+    _s(["Put 8 counters on a ten frame.", "Count the empty boxes: 2."], ["Draw a ten frame with 8 dots.", "Count the empty boxes."],
+       "“8 and 2 make 10. The empty boxes show the missing part.”", [TEN(8)]),
+    _s(["Show 14 on 2 ten frames: 10 and 4.", "Take away the 4 loose counters.", "1 full frame is left: 10."], ["Draw 1 full ten frame and 4 dots.", "Cross out the 4 dots."],
+       "“14 is 10 and 4. Take the 4 ones: 10 is left.”", [TEN(14), NLT(8, 16, jumps=[[14, 10, "−4"]])]),
+])
+_add("ido", [
+    _s(["Put 18 counters on 2 ten frames: 10 and 8.", "Take away the 8 loose counters.", "1 full frame is left: 10."], ["Draw a number line 8 to 18.", "Jump back 8 from 18.", "Land on 10."],
+       "“18 is 10 and 8. Take the 8 ones and we land on 10.”", [TEN(18), NLT(8, 18, jumps=[[18, 10, "−8"]])]),
+    _take(14, 6, 6), _take(13, 7, 5),
+])
+_add("wedo", [_take(12, 4, 6), _take(12, 8, 2), _take(16, 7, 8),
+               _s(["Show 13 counters.", "Take 9 away.", "Count what is left: 4. It is less than 13."], ["Draw 13 on a number line.", "Jump back 3 to 10, then back 6 to 4.", "Jo jumped forward: that is adding."],
+                  "“Subtract makes it smaller. 13 − 9 cannot be 16.”", [TEN(13), NLT(2, 16, jumps=[[13, 10, "−3"], [10, 4, "−6"]])])])
+_add("youdo", [
+    _take(15, 7, 6), _take(11, 4, 5), _take(14, 5, 7),
+    _s(["Make 11 with counters on ten frames. Take 4: 7.", "Make 13. Take 6: 7.", "Make 15. Take 8: 7."], ["Draw 3 number lines.", "Get to 10 on each, then jump the rest.", "Each lands on 7."],
+       "“Both numbers go up by 2, so the difference stays the same.”", [TEN(13), NLT(5, 15, jumps=[[15, 10, "−5"], [10, 7, "−3"]])]),
+    _s(["Show the top number with counters on 2 ten frames.", "Take away the bottom number: the ones first, then from the 10.", "Count what is left."], ["Draw a ten frame sketch beside each column.", "Cross out the bottom number.", "Write what is left under the line."],
+       "“The top number is the whole. We take the bottom number away.”", [{"k": "column", "op": "-", "a": 14, "b": 8}, TEN(14)], "Do 12 − 5 and 16 − 9 the same way."),
+    _s(["Put out 15 counters: the birds.", "Move birds away until 7 are left.", "Count the birds you moved: 8."], ["Draw a number line 7 to 15.", "Jump back 5 to 10, then 3 to 7.", "5 and 3 make 8."],
+       "“15 birds, some fly away, 7 stay. The jumps show how many flew.”", [TEN(15), NLT(6, 16, jumps=[[15, 10, "−5"], [10, 7, "−3"]]), {"k": "barmodel", "mode": "partwhole", "whole": 15, "parts": [7, "?"], "answer": 8}]),
+    _take(17, 8, 7),
+    _s(["Put out 12 counters: the stickers.", "Give 3 to Ali: 9 left.", "Give 5 to Mona: 4 left."], ["Draw a number line 0 to 12.", "Jump back 3, then jump back 5.", "Land on 4."],
+       "“2 steps. Each time Sara gives stickers away, there are fewer.”", [{"k": "counters", "n": 12}, NLT(0, 12, jumps=[[12, 9, "−3"], [9, 4, "−5"]])]),
+])
+_add("exit", [_take(13, 5, 6),
+              _s(["6 + 2: show 6 cubes, add 2.", "7 − 4: show 7, take 4.", "17 − 9: 2 ten frames, take 7 then 2."], ["Draw dots for each top number.", "Add or cross out the bottom number."],
+                 "“Read the sign first: + adds, − takes away.”", [{"k": "column", "op": "-", "a": 17, "b": 9}, TEN(17)])])
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we add 6 and 3.", steps=["Start at 6.", "Count on 3: 7, 8, 9.", "Write 9."], point="Count on from the bigger number: it is quicker and the total is the same.",
+          ell="Frame: “6 and 3 make ___.”", tier2="9 cubes: 6 red, 3 blue.", watch="Counting 6 again (writes 8). Response: “Start AT 6, then count 3 more.”",
+          tools=[TEN(9)], support=_s(["Put 6 red cubes and 3 blue cubes in a tower.", "Count all: 9."], ["Draw a ten frame: 6 dots, then 3 more.", "1 box is empty: 9."], "“6 and 3 make 9.”", [TEN(9), NLT(0, 10, jumps=[[6, 9, "+3"]])])),
+    _gd26(intro="In this box we add across 10.", steps=["8 needs 2 to make 10.", "5 is 2 and 3.", "10 + 3 = 13."], point="Make 10 first: 8 + 2 = 10, then the 3 left over make 13.",
+          ell="Frame: “8 and 2 make 10. 10 and 3 make ___.”", tier2="2 ten frames: fill the first with 8, move 2.", watch="Writing 12 (lost 1). Response: “Check: 5 is 2 and 3.”",
+          tools=[TEN(13), NLT(6, 14, jumps=[[8, 10, "+2"], [10, 13, "+3"]])],
+          support=_s(["Put 8 counters on a ten frame.", "Add 2 of the 5 to fill it.", "Put the other 3 on frame 2: 13."], ["Draw a number line 8 to 13.", "Jump +2 to 10, then +3."], "“Fill the ten first. 10 and 3 more is 13.”", [TEN(13), PW(5, [2, 3])])),
+    _gd26(intro="In this box we find the ones in 15.", steps=["15 is 1 ten and some ones.", "Count the ones: 5.", "Write 5."], point="15 is 1 ten and 5 ones, so 15 = 10 + 5.",
+          ell="Frame: “15 is 10 and ___.”", tier2="1 ten rod and 5 cubes.", watch="Writing 15 or 1. Response: “How many ones are there?”",
+          tools=[PW(15, [10, "?"]), {"k": "bundles", "tens": 1, "ones": 5}],
+          support=_s(["Show 15 with 1 ten rod and 5 cubes.", "The rod is 10. The cubes are 5."], ["Draw a part-whole model: 15, 10, ___.", "Draw 5 dots in the empty part."], "“15 is 10 and 5.”", [{"k": "bundles", "tens": 1, "ones": 5}, TEN(15)])),
+    _gd26(intro="In this box we find a bond to 10.", steps=["Show 7 on a ten frame.", "Count the empty boxes: 3.", "Write 3."], point="7 and 3 make 10: the empty boxes show the missing part.",
+          ell="Frame: “___ and 7 make 10.”", tier2="Ten frame with 7 counters.", watch="Writing 17. Response: “The whole is 10. Count the empty boxes.”",
+          tools=[TEN(7)], support=_s(["Put 7 counters on a ten frame.", "Fill the empty boxes with another color: 3."], ["Draw a ten frame with 7 dots.", "Count the empty boxes."], "“3 and 7 make 10.”", [TEN(7), PW(10, ["?", 7])])),
+]
+
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

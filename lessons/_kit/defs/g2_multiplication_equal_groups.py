@@ -6,7 +6,7 @@ Upgraded in place by year batch yb30 to the new design (warm4, student_intro, in
 Qatari money, landscape boxes, big pictures on top of the sentences, test formats: circle all that apply, multiple
 choice, explain why)."""
 import svg
-from lessons import BOX, choices, coins_svg, _gd
+from lessons import BOX, choices, coins_svg, _gd, lines
 from defs._g2_mult import groups, label, frame, BLUE, RED, GRN, YEL, ORG
 from defs._w10_g2g3 import plates, bags, rings, match, arr
 from defs._w07_g3 import clock
@@ -57,10 +57,10 @@ L = dict(
              a="65 dirhams", slide="Count the money: 25 dh, 25 dh, 10 dh, 5 dh.", strand="Money", when="last term", calc=False),
     ],
     prereq=[
-        dict(q=f'How many in this group?<div class="vis">{plates([6], r=13)}</div>{big(BOX)}', a="6", slide="How many counters in the group?"),
-        dict(q=f'Are the groups equal?<div class="vis">{plates([4, 4, 3], r=9)}</div>{choices(["equal", "not equal"])}',
+        dict(q=f'Count the counters in this group.<div class="vis">{plates([6], r=13)}</div>{big(BOX)}', a="6", slide="How many counters in the group?"),
+        dict(q=f'Circle equal or not equal.<div class="vis">{plates([4, 4, 3], r=9)}</div>{choices(["equal", "not equal"])}',
              a="not equal (4, 4 and 3)", slide="Are the groups equal or not equal?"),
-        dict(q=f'Equal means …{choices(["the same", "different"])}', a="the same", slide="Equal means the same or different?"),
+        dict(q=f'Circle what equal means.{choices(["the same", "different"])}', a="the same", slide="Equal means the same or different?"),
     ],
     intro=dict(
         vocab=[("equal groups", "the same number in each group"), ("not equal", "the groups are not the same"), ("altogether", "the total")],
@@ -102,7 +102,7 @@ L = dict(
              work=STEM_G(), a="4 equal groups of 3"),
         dict(stars=1, prompt="Complete the sentence.", svg=NC(bags([5, 5, 5, 5])),
              work=STEM_G(), a="4 equal groups of 5"),
-        dict(stars=1, prompt="Equal or not equal? Circle.", svg=NC(svg.stack(label(plates([4, 4, 4], r=12), "A", 28), label(plates([2, 4, 3], r=12, colors=[RED]), "B", 28), gap=12)),
+        dict(stars=1, prompt="Circle equal or not equal.", svg=NC(svg.stack(label(plates([4, 4, 4], r=12), "A", 28), label(plates([2, 4, 3], r=12, colors=[RED]), "B", 28), gap=12)),
              work=eq_pick("A:") + eq_pick("B:"), a="A equal. B not equal"),
         dict(stars=2, prompt="Match the words to the pictures.",
              svg=match(["3 equal|groups of 4", "3 equal|groups of 3", "4 equal|groups of 3"],
@@ -113,7 +113,7 @@ L = dict(
              work=frame(f'There are {BOX} coins in each group.'), a="2 coins in each group"),
         dict(stars=2, prompt="Circle 4 groups of 2 in the array.", svg=WR(arr(2, 4, r=16, gap=48)),
              work=frame(f'2 + 2 + 2 + 2 = {BOX}'), a="Circle each column of 2. 2 + 2 + 2 + 2 = 8"),
-        dict(stars=3, prompt="5 plates. 0 on each plate. How many altogether? Circle.", svg=NC(plates([0] * 5, r=10)),
+        dict(stars=3, prompt="5 plates. 0 on each plate. Circle how many altogether.", svg=NC(plates([0] * 5, r=10)),
              work=mc(["0", "1", "5", "50"]), a="a) 0 (5 groups of 0 is 0)"),
         dict(stars=3, prompt="Filip has 5 equal groups of 3. Draw more counters to make 5 equal groups of 4.", svg=WR(arr(5, 3, r=11, gap=32)),
              work=frame(f'I drew {BOX} more counters.'), a="1 more in each row: 5 more counters (15 to 20)"),
@@ -121,9 +121,9 @@ L = dict(
     exit=[
         dict(wide=True, prompt="Make 4 equal groups of 3. Draw them.", svg=rings(4, S=86),
              work=frame(f'There are {BOX} altogether.'), a="3 in each circle · 12 altogether"),
-        dict(wide=True, prompt="Equal or not equal? Circle. Explain why.",
+        dict(wide=True, prompt="Circle equal or not equal. Explain why.",
              svg=ab(plates([5, 5, 5], r=9), plates([4, 5, 4], r=9, colors=[RED]), gap=40),
-             work=eq_pick("A:") + eq_pick("B:") + frame(f'B is not equal because {BOX}'),
+             work=eq_pick("A:") + eq_pick("B:") + frame('B is not equal because') + lines(1),
              a="A equal (5, 5, 5). B not equal (4, 5, 4): each group needs the same number"),
     ],
 )
@@ -287,3 +287,69 @@ finish(L, {
 })
 # the dirham coin sharing problem first among the ★★ (it stays on the sheet; matching moves to Extra Practice first)
 L["youdo"][3], L["youdo"][4] = L["youdo"][4], L["youdo"][3]
+
+
+# ---------- 26 Nov: Visual / concrete support card on every problem; warm-up wording and tools ----------
+def _sup(p, concrete, visual, say, tools, ideas=None):
+    s = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: s["ideas"] = ideas
+    p["guide"] = str(p.get("guide", "")) + _gd(support=s)
+CUPS = lambda g, e: [f"Put out {g} paper plates.", f"Put {e} counters on each plate.", f"Count in {e}s for altogether: {g * e}."]
+for p, s in zip(L["prereq"] + L["ido"] + L["wedo"] + L["youdo"] + L["exit"], [
+    (["Put 6 counters on a plate.", "Move each one off as you count: 1 to 6."], ["Draw 6 dots.", "Tick each dot as you count."], "“Touch, move, count: 6.”", [CT(6)]),
+    (["Put 4, 4 and 3 counters on 3 plates.", "Line each plate up as a tower of cubes.", "One tower is shorter: not equal."], ["Write the number under each plate: 4, 4, 3."], "“Equal means every group has the same number.”", [CT(11), EG(3, 4)]),
+    (["Build 2 towers of 4 cubes: the same.", "Build towers of 4 and 2: different."], ["Draw 2 bars the same length.", "Write = between them."], "“Equal means the same.”", [{"k": "compare", "a": 4, "b": 4}]),
+    (CUPS(3, 5), ["Draw 3 circles with 5 dots in each.", "Write 5 under each: 5, 10, 15."], "“3 equal groups of 5 is 15 altogether.”", [EG(3, 5, "counters"), {"k": "array", "rows": 3, "cols": 5}]),
+    (CUPS(5, 4), ["Draw 5 boxes with 4 dots each.", "Write 4 + 4 + 4 + 4 + 4 under them."], "“One 4 for each die.”", [EG(5, 4, "spots"), {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "jumps": [[0, 4, "+4"], [4, 8, "+4"], [8, 12, "+4"], [12, 16, "+4"], [16, 20, "+4"]]}]),
+    (["Build A, B, C and D with counters on plates.", "Stack each plate as a tower.", "Same heights: equal (A and C)."], ["Write the number on each plate.", "All the same? Circle the letter."], "“Color does not matter. Count.”", [{"k": "dotcards", "n": 4, "layout": "dice"}, EG(3, 4, "counters")]),
+    (["Build 4 cups of 5, 4 cups of 4 and 5 cups of 4.", "Hold up each card and find its cups."], ["Draw the groups: circle for each group, dots inside.", "Count the circles first, then one circle."], "“Groups first, then how many in each.”", [EG(4, 5), EG(4, 4), EG(5, 4)]),
+    (["Give 12 counters and 3 plates.", "Deal one at a time: one for you, one for you, one for you.", "Count one plate: 4."], ["Draw 3 circles.", "Draw 1 dot in each circle until 12 dots."], "“Dealing one at a time keeps the groups equal.”", [EG(3, 4, "counters"), CT(12)]),
+    (CUPS(4, 3), ["Draw 4 bags with 3 dots each.", "Write 3 + 3 + 3 + 3 = 12."], "“One 3 for each bag.”", [EG(4, 3, "apples"), {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"]]}]),
+    (CUPS(4, 3), ["Draw 4 circles with 3 dots in each.", "Write 4 under the circles and 3 in one circle."], "“4 groups, 3 in each.”", [EG(4, 3)]),
+    (CUPS(4, 5), ["Draw 4 bags with 5 dots in each."], "“4 bags, 5 in each bag.”", [EG(4, 5, "apples")]),
+    (["Build A (4, 4, 4) and B (2, 4, 3) on plates.", "Make each plate a tower.", "A towers match. B towers do not."], ["Write the number under each plate.", "All the same: equal."], "“Count every plate.”", [EG(3, 4), CT(9)]),
+    (["Give 6 play 5 dh coins and 3 cups.", "Deal one coin in each cup, again and again.", "Count one cup: 2."], ["Draw 3 circles.", "Draw coins one at a time in each circle: 2 each."], "“6 coins shared into 3 is 2 in each.”", [{"k": "coins", "coins": [5, 5, 5, 5, 5, 5], "grade": "Grade 2"}, EG(3, 2, "coins")]),
+    (["Build 3 cups of 4, 3 cups of 3 and 4 cups of 3.", "Match each card to its cups."], ["Draw circles for the groups and dots inside.", "Count the circles first."], "“3 groups of 4 is not 4 groups of 3.”", [EG(3, 4), EG(3, 3), EG(4, 3)]),
+    (["Build the array: 2 rows of 4 counters.", "Push each column of 2 apart.", "4 groups of 2: 8."], ["Draw a loop around each column.", "Write 2 under each loop: 2, 4, 6, 8."], "“Each column is a group of 2.”", [{"k": "array", "rows": 2, "cols": 4}, EG(4, 2)]),
+    (["Put out 5 empty plates.", "Put 0 counters on each.", "Count all the counters: 0."], ["Draw 5 empty circles.", "0 + 0 + 0 + 0 + 0 = 0."], "“5 groups of nothing is nothing.”", [EG(5, 0)]),
+    (["Build 5 rows of 3 counters.", "Add 1 counter to each row.", "Count the new counters: 5."], ["Draw 5 rows of 3 dots.", "Draw 1 more dot in each row in a new color.", "Count the new color: 5."], "“5 groups each get 1 more: 5 more.”", [{"k": "array", "rows": 5, "cols": 3}, {"k": "array", "rows": 5, "cols": 4}]),
+    (["Give 12 counters and 4 plates.", "Put 3 on each plate.", "Count all: 12."], ["Draw 3 dots in each circle.", "Count in 3s: 3, 6, 9, 12."], "“4 equal groups of 3 is 12.”", [EG(4, 3), CT(12)]),
+    (["Build A (5, 5, 5) and B (4, 5, 4) on plates.", "Stack each plate as a tower: B towers are not the same."], ["Write the number under each plate.", "B has 4, 5, 4: not the same."], "“Equal groups need the same number in each.”", [EG(3, 5), CT(13)]),
+]):
+    _sup(p, *s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we write the number for 4 tens and 6 ones.", steps=["4 tens is 40.", "6 ones is 6.", "Write 46."],
+        point="The tens digit tells the tens and the ones digit tells the ones: 4 tens and 6 ones is 46.", ell="Frame: “4 tens and 6 ones is ___.”",
+        tier2="Build it with 4 rods and 6 cubes.", watch="Writing 64. Response: “Tens first.”",
+        tools=[{"k": "bundles", "tens": 4, "ones": 6}, {"k": "pvchart", "cols": ["T", "O"], "digits": 46}],
+        support=dict(concrete=["Take 4 bundles of 10 straws and 6 single straws.", "Count: 10, 20, 30, 40, 41 ... 46."], visual=["Draw 4 sticks and 6 dots.", "Write 4 under Tens, 6 under Ones."],
+                     say="“4 tens and 6 ones is 46.”", tools=[{"k": "bundles", "tens": 4, "ones": 6}])),
+    _gd(intro="In this box we find 57 + 36.", steps=["Add the tens: 50 + 30 = 80.", "Add the ones: 7 + 6 = 13.", "80 + 13 = 93."],
+        point="13 ones is 1 ten and 3 ones, so the tens grow to 9: 93.", ell="Frame: “57 + 36 = ___.”",
+        tier2="Build both with base 10; swap 10 cubes for a rod.", watch="Writing 813. Response: “13 ones is 1 ten and 3 ones.”",
+        tools=[{"k": "column", "op": "+", "a": 57, "b": 36}, {"k": "numberline", "from": 50, "to": 100, "step": 10, "labels": "all", "open": True, "jumps": [[57, 87, "+30"], [87, 93, "+6"]]}],
+        support=dict(concrete=["Build 57 and 36 with rods and cubes.", "Swap 10 cubes for a rod.", "Count 9 rods and 3 cubes: 93."], visual=["Open number line from 57.", "Jump +30 to 87, then +6 to 93."],
+                     say="“10 ones make a new ten.”", tools=[{"k": "bundles", "tens": 9, "ones": 3}])),
+    _gd(intro="In this box we read the time.", steps=["The short hand is between 10 and 11.", "The long hand is on 6: 30 minutes.", "Write 10:30."],
+        point="The long hand on 6 is half way around: 30 minutes past 10.", ell="Frame: “It is ___ : ___.”",
+        tier2="Count in 5s from 12 to 6.", watch="Writing 6:10 (swaps the hands). Response: “The short hand tells the hour.”",
+        tools=[{"k": "clock", "time": "10:30"}],
+        support=dict(concrete=["Set a clock to 10:30.", "Move the long hand from 12 to 6 counting in 5s: 30."], visual=["Draw a clock.", "Shade the half from 12 to 6."],
+                     say="“Half past 10 is 10:30.”", tools=[{"k": "clock", "time": "10:30"}])),
+    _gd(intro="In this box we count the money.", steps=["Start with the biggest coins: 25, 50.", "Count on 10: 60.", "Count on 5: 65 dirhams."],
+        point="Start with the biggest coin and count on, so we count less.", ell="Frame: “There are ___ dirhams.”",
+        tier2="Touch each coin as you count on.", watch="Writing 4 (counts coins). Response: “Count the dirhams, not the coins.”",
+        tools=[{"k": "coins", "coins": [25, 25, 10, 5], "grade": "Grade 2"}],
+        support=dict(concrete=["Lay out play coins: 25, 25, 10, 5 dh.", "Count on: 25, 50, 60, 65."], visual=["Number line 0 to 70.", "Jump 25, 25, 10, 5."],
+                     say="“65 dirhams.”", tools=[{"k": "coins", "coins": [25, 25, 10, 5], "grade": "Grade 2"}])),
+]
+
+# every problem gets a Tools row: problems without one take the pre-loaded tools of their support card
+import re as _re
+for _k in ("prereq", "ido", "wedo", "youdo", "exit"):
+    for _p in L[_k]:
+        _g = str(_p.get("guide", ""))
+        if "data-tools" not in _g.split("<details")[0]:
+            _m = _re.search(r'<details class="gsupport"><summary>[^<]*</summary><div class="gtools" data-tools="([^"]*)"', _g)
+            if _m: _p["guide"] = f'<div class="gtools" data-tools="{_m.group(1)}"></div>' + _g

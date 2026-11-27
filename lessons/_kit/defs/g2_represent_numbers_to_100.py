@@ -14,7 +14,7 @@ NUM = "The number is {B}."
 
 WARM4 = [
     calc("6 + 4 =", "10", "Addition facts", "fluency"),
-    Wm(wq("Count in 10s.", trk([10, 20, 30, None], cell=78, h=66, fs=32)), "40", "Count in 10s: 10, 20, 30, ___", "Counting", "last term"),
+    Wm(wq("Count in 2s.", trk([2, 4, 6, None], cell=78, h=66, fs=32)), "8", "Count in 2s: 2, 4, 6, ___", "Counting", "last term"),
     calc("15 − 5 =", "10", "Subtraction", "last term"),
     Wm(wq("Count in 5s.", trk([5, 10, 15, None], cell=78, h=66, fs=32)), "20", "Count in 5s: 5, 10, 15, ___", "Counting", "earlier grade"),
 ]
@@ -63,7 +63,7 @@ L = dict(
         dict(stars=2, wide=True, prompt="Exchange 1 ten for 10 ones. Complete.", svg=tens_rods(4, 7, s=20), work=frs("47 = 4 tens and {B} ones", "47 = 3 tens and {B} ones"), a="7; 17"),
         dict(stars=2, prompt="Which number is 8 tens and 5 ones? Circle it.", work=mc(["58", "85", "805"]), a="b) 85"),
         dict(stars=3, wide=True, prompt="10 tens make 100. Count the tens. How many groups of 100?", svg=tens_rods(10, 0, s=19),
-             work=frs("There are {B} tens.", "{B} tens = {B}"), a="10 tens; 10 tens = 100. 1 group of 100."),
+             work=frs("There are {B} tens.", "{B} tens = {B} group of 100"), a="10 tens; 10 tens = 1 group of 100 (100)."),
         dict(stars=3, prompt="Use the cards 7, 0 and 2. Make the smallest 2-digit number. Explain.", work=choices([7, 0, 2]) + fr(NUM),
              a="20. 0 tens is not a 2-digit number, so 2 goes in the tens."),
     ],
@@ -73,7 +73,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will show numbers to 100 as tens and ones. 10 ones make 1 ten."
-finish_warm(L, WARM4, "Count on from 6 with fingers for box 1; a hundred square for box 2; count back on a number line for box 3; count in 5s with hands for box 4.")
+finish_warm(L, WARM4, "Count on from 6 with fingers for box 1; pairs of cubes for box 2; count back on a number line for box 3; count in 5s with hands for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y3 · Autumn · Block 1 · Step 1 · Represent numbers to 100"
 L["guide_url"] = ""
@@ -82,8 +82,8 @@ L["guide"] = guide(
     dnm="count a ten as 10, not 1. The first digit is the tens: 4 tens and 3 ones is 43, not 34. A line is a ten, a dot is a one.",
     model="Bead strings and base 10 (a rod is 10 cubes long), then lines and dots to record.",
     avoid="Place value counters (they hide that a ten is 10 ones). Numbers past 100.",
-    strands=["addition facts (fluency)", "counting in 10s (last term)", "subtraction (last term)", "counting in 5s (earlier grade)"],
-    checks=["10 ones = 1 ten.", "1 ten and 4 ones is 14.", "40, 50, 60, 70."],
+    strands=["addition facts (fluency)", "counting in 2s (last term)", "subtraction (last term)", "counting in 5s (earlier grade)"],
+    checks=["40, 50, 60, 70.", "10 ones = 1 ten.", "1 ten and 4 ones is 14."],
     gate="if “10 ones = 1 ten” is not secure, stop here. Make a ten from 10 cubes and put it beside a rod: the same length.",
     vocab=[("tens", "groups of 10"), ("ones", "single objects"), ("exchange", "swap 10 ones for 1 ten")],
     words=["“How many ones make 1 ten?”", "“How many tens? How many ones?”", "“Is it quicker to count in ones or in tens?”", "“How else can you show this number?”"],
@@ -108,7 +108,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: tens, ones and excha
                       tier2="Lay 10 cubes next to a rod: the same length. Then build 42.",
                       watch="Children who count each rod as 1. Response: “Count the cubes in a rod. It is 10.”")
 
-R = lambda t, o: {"k": "rod", "n": t}
+R = lambda t, o: {"k": "bundles", "tens": t, "ones": o}
 HS = {"k": "hundred"}
 PVC = lambda d: {"k": "pvchart", "cols": ["T", "O"], "digits": d}
 attach(L, {
@@ -161,7 +161,7 @@ attach(L, {
         N("In this problem we choose 8 tens and 5 ones.", "★★ 8 tens is 80; 5 more is 85.", ["8 tens: 80.", "5 ones: 85.", "Circle b)."], "Frame: “8 tens and 5 ones is 85.”",
           "Place value chart: 8 in tens, 5 in ones.", "Circling 58. Response: “Which digit shows the tens?”", tell="“The tens digit comes first.”", tools=[PVC("85")]),
         N("In this problem we count 10 tens. This is a test question.", "★★★ 10 tens make 100, so the 10 rods make 1 group of 100.",
-          ["Count the rods in 10s: 10 to 100.", "Write 10 tens.", "Write 10 tens = 100.", "Say: “1 group of 100.”"],
+          ["Count the rods in 10s: 10 to 100.", "Write 10 tens.", "Write 10 tens = 1 group of 100.", "Say: “10 tens make 100.”"],
           "Frame: “10 tens make 100.”", "Lay 10 rods on a hundred flat.", "Writing 10 for the total. Response: “Count in 10s: what do you reach?”",
           tell="“Count the rods in 10s.”", reveals="Sees 10 tens as 100. Skip if overloaded.", tools=[HS]),
         N("In this problem we make the smallest 2-digit number.", "★★★ 0 cannot be the tens digit (02 is just 2). The smallest tens digit is 2, then 0 ones: 20.",
@@ -176,3 +176,88 @@ attach(L, {
           "Writing 76. Note it.", reveals="Reads tens and ones."),
     ],
 })
+
+
+# ---------------------------------------------------------------- 26 Nov: support cards, warm-up guides (def-only)
+from lessons import _gd as _gd_s
+
+
+class _Gs(str):
+    pass
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _G(**kw):
+    g = _Gs(_gd_s(**kw)); g.kw = kw
+    return g
+
+
+def _add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide")
+            kw = dict(getattr(g, "kw", None) or {})
+            if kw:
+                kw["support"] = s
+                p["guide"] = _G(**kw)
+            else:                                   # an older note string: add the card after it
+                assert g, (L["id"], sec, "no guide")
+                p["guide"] = str(g) + _gd_s(support=s)
+
+
+def _to(n, extra=None, say=None):
+    """support card: n as tens and ones."""
+    t, o = divmod(n, 10)
+    return _S([f"Build {n}: {t} rods and {o} cubes." if o else f"Build {n}: {t} rods, no cubes.", f"Touch each rod and count in 10s to {t * 10}.",
+               f"Count on the cubes to {n}." if o else "There are no cubes: 0 ones."],
+              [f"Draw {t} lines and {o} dots." if o else f"Draw {t} lines.", f"Write {t} in the tens and {o} in the ones: {n}."],
+              say or f"“{t} tens and {o} ones. The number is {n}.”", [R(t, o), PVC(str(n))], extra)
+
+
+L["warm4_guides"] = [
+    _G(intro="In this box we add 6 and 4.", steps=["Show 6 on a ten frame.", "Add 4: the frame is full.", "Write 10."],
+       point="6 and 4 is a bond to 10: the 4 fill the empty spaces.", ell="Frame: “6 + 4 = ___.”", tier2="Ten frame and counters.",
+       watch="Writing 64. Response: “6, then 4 more. How many?”", tools=[{"k": "tenframe", "count": 6, "count2": 4}],
+       support=_S(["Put 6 counters on a ten frame.", "Add 4 more: full, 10."], ["Draw a ten frame: 6 dots, then 4."], "“A full frame is 10.”", [{"k": "tenframe", "count": 6, "count2": 4}])),
+    _G(intro="In this box we count in 2s.", steps=["Read 2, 4, 6.", "Add 2 more.", "Write 8."],
+       point="Each step adds 2, so 6 and 2 more is 8.", ell="Frame: “After 6 comes ___.”", tier2="Pairs of cubes.",
+       watch="Writing 7. Response: “We count in 2s: jump 2.”", tools=[{"k": "numberline", "from": 0, "to": 10, "step": 2, "labels": "all"}],
+       support=_S(["Make pairs of cubes.", "Count the pairs in 2s: 2, 4, 6, 8."], ["Draw a line 0 to 10. Jump 2 each time."], "“Each jump is 2.”",
+                  [{"k": "numberline", "from": 0, "to": 10, "step": 2, "labels": "all"}, {"k": "counters", "n": 8, "rows": 2}])),
+    _G(intro="In this box we take 5 from 15.", steps=["15 is 10 and 5.", "Take away the 5.", "10 is left."],
+       point="15 is 1 ten and 5 ones; taking the 5 ones leaves the ten.", ell="Frame: “15 − 5 = ___.”", tier2="A rod and 5 cubes.",
+       watch="Writing 20. Response: “Take away: smaller.”", tools=[{"k": "tenframe", "count": 10, "count2": 5}],
+       support=_S(["Show 15: a rod and 5 cubes.", "Take the 5 cubes away: the rod is left, 10."], ["Draw a line 10 to 15. Jump back 5."], "“Take the ones away: 1 ten is left.”",
+                  [R(1, 5), {"k": "numberline", "from": 8, "to": 16, "step": 1, "jumps": [[15, 10, "−5"]]}])),
+    _G(intro="In this box we count in 5s.", steps=["Read 5, 10, 15.", "Add 5 more.", "Write 20."],
+       point="Each step adds 5: 15 and 5 is 20.", ell="Frame: “After 15 comes ___.”", tier2="Hands: 5 fingers each.",
+       watch="Writing 16. Response: “We count in 5s.”", tools=[{"k": "numberline", "from": 0, "to": 25, "step": 5, "labels": "all"}],
+       support=_S(["Hold up hands of 5 fingers: 5, 10, 15, 20."], ["Draw a line 0 to 25. Jump 5 each time."], "“Each hand is 5.”", [{"k": "numberline", "from": 0, "to": 25, "step": 5, "labels": "all"}])),
+]
+
+_add_support(L, {
+    "prereq": [_S(["Line up 10 cubes.", "Join them into a stick.", "Lay it by a rod: the same. 1 ten."], ["Draw 10 dots in a row.", "Ring them: 1 ten."], "“10 ones make 1 ten.”", [R(0, 10), R(1, 0)]),
+               _to(14), _S(["Lay 4 rods: 40.", "Add rods one at a time: 50, 60, 70."], ["Draw a line 40 to 70. Jump 10."], "“Each rod is 10 more.”", [R(7, 0)])],
+    "ido": [_to(23, "Slide the beads: each color group is 10."), _to(42)],
+    "wedo": [_S(["Build 32: 3 rods, 2 cubes.", "Hold it next to A, B and C.", "Count tens and ones in each picture."], ["Write the tens and ones under each picture: A 3, 2; B 2, 3; C 3, 2."],
+                "“The picture can look different. Count the tens and ones.”", [R(3, 2), PVC("32")]),
+             _S(["Build 41: 4 rods, 1 cube.", "Swap 1 rod for 10 cubes.", "Now 3 rods and 11 cubes: still 41."], ["Draw 4 lines and 1 dot.", "Cross out 1 line. Draw 10 more dots: 3 lines, 11 dots."],
+                "“The number stays the same. We only swap a ten for 10 ones.”", [R(4, 1), R(3, 11)]),
+             _to(43, say="“A line is a ten. A dot is a one.”"), _to(43, say="“4 lines are 4 tens: 43, not 34.”")],
+    "youdo": [_to(56), _to(37, "Slide the beads: each color group is 10."), _to(64), _to(50, say="“5 tens and 0 ones. No dots.”"),
+              _S(["Build 47: 4 rods, 7 cubes.", "Swap 1 rod for 10 cubes.", "Now 3 rods and 17 cubes: still 47."], ["Draw 4 lines and 7 dots.", "Cross out 1 line. Draw 10 more dots."],
+                 "“10 ones were 1 ten. 7 + 10 = 17 ones.”", [R(4, 7), R(3, 17)]),
+              _to(85), _S(["Lay 10 rods on a hundred flat.", "They cover it: 10 tens = 100."], ["Draw 10 lines in a square.", "Count in 10s to 100."], "“10 tens make 1 hundred.”",
+                          [R(10, 0), {"k": "hundred"}]),
+              _S(["Put the cards 7, 0, 2 on a T | O chart.", "Try 0 in the tens: 02 is just 2. No.", "Try 2 in the tens, 0 in the ones: 20."], ["Draw T | O. Write 2 and 0."],
+                 "“The tens digit cannot be 0 in a 2-digit number.”", [PVC("20")])],
+    "exit": [_to(52), _to(67)],
+})
+# the sheet places the full-width check first: keep the letters in order (A = count in 10s)
+L["prereq"].insert(0, L["prereq"].pop(2))

@@ -52,7 +52,7 @@ L = dict(
     prereq=[
         dict(q=f'Circle the time.{vis(svg.clock(4, 0, r=52))}{choices(["4 o’clock", "half past 4"])}', a="4 o’clock", slide="Circle the time: 4 o’clock or half past 4?"),
         dict(q=f'Circle the time.{vis(svg.clock(2, 30, r=52))}{choices(["2 o’clock", "half past 2"])}', a="half past 2", slide="Circle the time: 2 o’clock or half past 2?"),
-        dict(q=big("1 less than 10 is {B}"), a="9", slide="1 less than 10 is ___"),
+        dict(q="Write the number." + big("1 less than 10 is {B}"), a="9", slide="Write the number. 1 less than 10 is ___"),
     ],
     intro=dict(
         vocab=[("Roman numerals", "letters for numbers: I is 1, V is 5, X is 10"), ("before", "on the left: take away. IV is 5 − 1"), ("after", "on the right: add. VI is 5 + 1")],
@@ -184,3 +184,63 @@ for p, g in zip(L["exit"], [
     _gd(intro="In this problem we write 4 and 6.", steps=["4: IV.", "6: VI."], tools=[TRK()],
         point="Writes with the rule.", reveals="IV · VI.", ell="Read the prompt aloud.", tier2="Allow the clock face.", watch="IIII for 4. Note it for tomorrow."),
 ]): p["guide"] = g
+
+
+# ---------- 26 Nov: Visual / concrete support card on every problem; warm-up wording and tools ----------
+def _sup(p, concrete, visual, say, tools, ideas=None):
+    s = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: s["ideas"] = ideas
+    p["guide"] = str(p.get("guide", "")) + _gd(support=s)
+TRKM = lambda m, hide=(): {"k": "numbertrack", "from": 1, "to": 12, "marker": m, "hide": list(hide)}
+STRAW = lambda n, how: [f"Build {ROMAN[n]} with straws: {how}.", f"Find {ROMAN[n]} on a Roman clock face.", f"Read the number beside it: {n}."]
+LINE = lambda *ns: ["Draw a number line 1 to 12.", "Write the Roman numeral under each number.", "Find " + ", ".join(ROMAN[n] for n in ns) + "."]
+for p, s in zip(L["prereq"] + L["ido"] + L["wedo"] + L["youdo"] + L["exit"], [
+    (["Set a clock to 4 o'clock.", "Long hand on 12, short hand on 4."], ["Draw a clock.", "Color the short hand red: it points to 4."], "“The long hand on 12 means o'clock.”", [CLK("4:00")]),
+    (["Set a clock to 2:30.", "Move the long hand from 12 to 6: half way round."], ["Draw a clock.", "Shade the half from 12 to 6."], "“The long hand on 6 means half past.”", [CLK("2:30")]),
+    (["Hold up 10 fingers.", "Fold down 1: 9 fingers."], ["Number track 1 to 12.", "Start on 10. Step back 1: 9."], "“1 less than 10 is 9.”", [TRKM(10)]),
+    (["Build I, II, III with 1, 2, 3 straws.", "Make V with 2 straws: 5.", "Put 1 straw before V (IV) and after V (VI)."], LINE(1, 2, 3, 4, 5, 6), "“Before V: take away. After V: add.”", [TRKM(1), CLK("6:00")]),
+    (["Make V with straws.", "Put 1 straw on the left: IV. 5 − 1 = 4.", "Move it to the right: VI. 5 + 1 = 6."], ["Draw V.", "Write IV under 4 and VI under 6 on a number line."], "“Same letters, different places.”", [TRKM(4), TRKM(6)]),
+    (["Set a Roman clock to 3 o'clock.", "Put the number card 3 next to III."], ["Draw a clock with Roman numerals.", "Write 3 beside III."], "“The short hand points to III: 3 o'clock.”", [CLK("3:00")]),
+    (["Build V with straws. Add 2 straws after it: VII.", "Build X. Put 1 straw before it: IX."], LINE(7, 8, 9, 10, 11, 12), "“V and more I's: add. I before X: take away.”", [TRKM(7), CLK("9:00")]),
+    (STRAW(3, "3 straws in a row") , ["Draw tally lines: 2 lines is II, 3 lines is III.", "10 has its own letter: X."], "“I repeats up to 3 times.”", [TRKM(2), TRKM(3), TRKM(10)]),
+    (["Build X with straws.", "Put 1 straw before X: IX. 10 − 1 = 9.", "Put 1 straw after X: XI. 10 + 1 = 11."], ["Number line 8 to 12.", "Write IX under 9 and XI under 11."], "“I before X is 9. I after X is 11.”", [TRKM(9), TRKM(11)]),
+    (["Set a Roman clock to half past 7.", "Long hand on VI. Short hand between VII and VIII."], ["Draw a clock.", "Shade from XII to VI.", "Draw the short hand between VII and VIII."], "“Half past 7: the short hand is half way to VIII.”", [CLK("7:30")]),
+    (["Build II with 2 straws, V with 2 straws in a V, X with 2 straws crossed.", "Find each on the Roman clock."], LINE(2, 5, 10), "“I is 1, V is 5, X is 10.”", [TRKM(2), TRKM(5), TRKM(10)]),
+    (STRAW(8, "V and 3 straws after it"), ["Draw V and 3 lines.", "5 + 3 = 8."], "“VIII is 5 and 3 more: 8.”", [TRKM(8)]),
+    (["Set a Roman clock to 9 o'clock.", "Put the number card 9 next to IX."], ["Draw a clock with Roman numerals.", "Color the short hand pointing to IX."], "“The short hand points to IX: 9 o'clock.”", [CLK("9:00")]),
+    (["Make V with straws. Add 1 before: IV. Add 1 after: VI.", "Make X. Add 1 after: XI."], LINE(4, 6, 11), "“4 is 1 before 5. 6 and 11 are 1 after.”", [TRKM(4), TRKM(6), TRKM(11)]),
+    (["Lay numeral cards I to VII in a row.", "Count 1, 2, 3 ... at each card.", "Make IV and VI with straws for the gaps."], ["Number track 1 to 7 with 4 and 6 blank.", "Write IV and VI in the gaps."], "“After III comes IV. After V comes VI.”", [TRKM(3, [4, 6])]),
+    (["Set a Roman clock to half past 11.", "Long hand on VI. Short hand between XI and XII."], ["Draw a clock. Shade from XII to VI.", "The short hand has not reached XII."], "“Half past 11: the hour hand is past XI, not at XII.”", [CLK("11:30")]),
+    (["Build IIII with 4 straws.", "Find 4 on the Roman clock: it shows IV."], ["Draw V and put I before it: IV.", "5 − 1 = 4."], "“I repeats only 3 times. 4 is IV.”", [TRKM(4)]),
+    (["Set a Roman clock to half past 4.", "Long hand on VI. Short hand half way between IV and V."], ["Draw the hands on the picture.", "Shade from XII to VI."], "“Half past 4: half way from IV to V.”", [CLK("4:30")]),
+    (["Build X with straws.", "1 straw before: IX (9). 1 straw after: XI (11)."], ["Number line 8 to 12 with IX and XI."], "“Before: take away. After: add.”", [TRKM(9), TRKM(11)]),
+    (["Build V with straws.", "1 straw before: IV. 1 straw after: VI."], ["Number line 3 to 7 with IV and VI."], "“4 is IV. 6 is VI.”", [TRKM(4), TRKM(6)]),
+]):
+    _sup(p, *s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we find 3 × 4.", steps=["3 groups of 4.", "Count in 4s: 4, 8, 12.", "Write 12."],
+        point="3 × 4 is 3 groups of 4; counting in 4s 3 times gives 12.", ell="Frame: “3 groups of 4 is ___.”",
+        tier2="Use 3 cups of 4 cubes.", watch="Writing 7 (adds). Response: “3 groups of 4. Count in 4s.”",
+        tools=[{"k": "equalgroups", "groups": 3, "each": 4, "total": 12}],
+        support=dict(concrete=["Make 3 cups of 4 cubes.", "Count in 4s: 12."], visual=["Draw a 3 by 4 array.", "Count in 4s down the rows."],
+                     say="“3 fours is 12.”", tools=[{"k": "array", "rows": 3, "cols": 4}])),
+    _gd(intro="In this box we count the money.", steps=["Start with the biggest coin: 50.", "Count on 25: 75.", "Count on 10: 85 dirhams."],
+        point="Start with the biggest coin and count on, so we count less.", ell="Frame: “There are ___ dirhams.”",
+        tier2="Touch each coin as you count on.", watch="Writing 3 (counts coins). Response: “Count the dirhams, not the coins.”",
+        tools=[{"k": "coins", "coins": [50, 25, 10], "grade": "Grade 2"}],
+        support=dict(concrete=["Lay out play coins: 50, 25, 10 dh.", "Count on: 50, 75, 85."], visual=["Number line 0 to 90.", "Jump 50, 25, 10."],
+                     say="“85 dirhams.”", tools=[{"k": "coins", "coins": [50, 25, 10], "grade": "Grade 2"}])),
+    _gd(intro="In this box we find the perimeter of a rectangle.", steps=["Write each side: 5, 3, 5, 3.", "Add: 5 + 5 = 10, 3 + 3 = 6.", "10 + 6 = 16 cm."],
+        point="The perimeter is the distance all the way around, so we add all 4 sides, not only the 2 we see.", ell="Frame: “The perimeter is ___ cm.”",
+        tier2="Trace the 4 sides with a finger and say each length.", watch="Writing 8 (only 2 sides). Response: “Go all the way around: 4 sides.”",
+        tools=[{"k": "ruler", "unit": "cm", "length": 20, "start": 0, "end": 16}, {"k": "grid", "cols": 7, "rows": 5}],
+        support=dict(concrete=["Make the rectangle with a 16 cm string.", "Measure each side: 5, 3, 5, 3."], visual=["Draw the rectangle on cm grid paper.", "Write a length on every side and add."],
+                     say="“Around the outside: 16 cm.”", tools=[{"k": "grid", "cols": 7, "rows": 5}])),
+    _gd(intro="In this box we find 56 + 37.", steps=["Add the tens: 50 + 30 = 80.", "Add the ones: 6 + 7 = 13.", "80 + 13 = 93."],
+        point="13 ones is 1 ten and 3 ones, so the tens grow to 9: 93.", ell="Frame: “56 + 37 = ___.”",
+        tier2="Build both with base 10; swap 10 cubes for a rod.", watch="Writing 813. Response: “13 ones is 1 ten and 3 ones.”",
+        tools=[{"k": "column", "op": "+", "a": 56, "b": 37}, {"k": "numberline", "from": 50, "to": 100, "step": 10, "labels": "all", "open": True, "jumps": [[56, 86, "+30"], [86, 93, "+7"]]}],
+        support=dict(concrete=["Build 56 and 37 with rods and cubes.", "Swap 10 cubes for a rod.", "Count 9 rods and 3 cubes: 93."], visual=["Open number line from 56.", "Jump +30 to 86, then +7 to 93."],
+                     say="“10 ones make a new ten.”", tools=[{"k": "bundles", "tens": 9, "ones": 3}])),
+]

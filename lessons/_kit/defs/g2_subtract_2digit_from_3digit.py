@@ -49,7 +49,7 @@ L = dict(
         dict(prompt="Use base 10. Work out 253 − 27.", svg=colm("253", "27", "−"),
              work="", a="3 − 7: exchange, 4 tens 13 ones · 13 − 7 = 6 · 4 − 2 = 2 · 2 · 226",
              notes="Partners: A lines up 27 and checks each column, B moves the base 10. Swap a rod for 10 cubes. 13 − 7 = 6, 4 − 2 = 2, 2 hundreds: 226. Both say the stem."),
-        dict(prompt="Layla has 180 stickers. Saad has 72 stickers. How many more stickers does Layla have?",
+        dict(prompt="Layla has 180 stickers. Saad has 72 stickers. Find how many more stickers Layla has.",
              svg=colm("180", "72", "−"),
              work="", a="0 − 2: exchange, 7 tens 10 ones · 10 − 2 = 8 · 7 − 7 = 0 · 1 · 108",
              notes="ASK: 'How many more: add or subtract?' (subtract: find the difference). '0 − 2? Exchange a ten: 7 tens, 10 ones. 10 − 2 = 8. 7 − 7 = 0: write 0. 1 hundred.' 108. Watch for 18 (no 0 tens)."),
@@ -65,14 +65,14 @@ L = dict(
         dict(stars=1, prompt="Use the place value chart. Work out 265 − 38.", svg=pvc([(2, 6, 5)], write=True),
              work=eqn("265 − 38 = {B}"), a="5 tens 15 ones · 227"),
         dict(stars=1, prompt="Work out. Use the column method.", work=eqn("538 − 75 = {B}"), a="463", calc=True),
-        dict(stars=2, prompt="A rope is 212 cm long. 42 cm is cut off. How long is the rope now?",
+        dict(stars=2, prompt="A rope is 212 cm long. 42 cm is cut off. Find how long the rope is now.",
              work=eqn("212 − 42 = {B} cm"), a="170 cm"),
-        dict(stars=2, prompt="A school has 300 chairs. 47 chairs are in the hall. How many chairs are not in the hall?",
+        dict(stars=2, prompt="A school has 300 chairs. 47 chairs are in the hall. Find how many chairs are not in the hall.",
              work=eqn("300 − 47 = {B} chairs"), a="253 chairs"),
         dict(stars=2, prompt="Circle the answer to 605 − 48.", work=mc(["643", "557", "567", "553"]), a="557 (5 − 8: exchange a ten, 15 − 8 = 7 · 0 − 4: exchange a hundred, 9 − 4 = 5 · 5)"),
-        dict(stars=3, prompt="Fatima works out 357 − 29 = 332. What mistake did Fatima make?",
+        dict(stars=3, prompt="Fatima works out 357 − 29 = 332. Explain the mistake Fatima made.",
              work=lines(1) + eqn("357 − 29 = {B}"), a="Fatima did 9 − 7 in the ones, not an exchange. 357 − 29 = 328"),
-        dict(stars=3, prompt="What are the missing digits?", svg=colm("4?5", "7?", "−", ans="376"), work="", a="455 − 79 = 376 (5 and 9)"),
+        dict(stars=3, prompt="Find the missing digits.", svg=colm("4?5", "7?", "−", ans="376"), work="", a="455 − 79 = 376 (5 and 9)"),
     ],
     exit=[
         dict(wide=True, prompt="Work out 463 − 38. Line up the digits.", work=eqn("463 − 38 = {B}"), a="13 − 8 = 5 · 5 − 3 = 2 · 4 · 425"),
@@ -241,7 +241,7 @@ WARM4 = [
     Wm(wq("Count the money.", coins_svg([50, 25, 10], grade="Grade 2"), "{B} dirhams"), "85 dirhams",
        "Count the money: 50 dh, 25 dh, 10 dh. ___ dirhams", "Money", "last term"),
     Wm(wq("Write the number.<br>4 hundreds, 0 tens, 7 ones.", None, "{B}"), "407", "4 hundreds, 0 tens, 7 ones = ___", "Place value", "last month"),
-    wcalc("245 + 32 =", "277", "Addition", "last week"),
+    wcalc("45 + 32 =", "77", "Addition", "last week"),
 ]
 upgrade(L, {
     "prereq": [
@@ -292,7 +292,7 @@ upgrade(L, {
         dict(intro="In this problem 302 has no tens.", steps=["Ones: 2 − 5? No tens.", "Exchange 1 hundred, then 1 ten.", "12 − 5 = 7. 9 − 4 = 5. 2.", "Write 257."]),
     ],
 }, WARM4, "In this lesson we will subtract a 2-digit number from a 3-digit number. We line up the digits and exchange when there are not enough.",
-   "Count back from 14 on a number line; play dirham coins; base 10 for 407; column grid for 245 + 32.",
+   "Count back from 14 on a number line; play dirham coins; base 10 for 407; base 10 for 45 + 32.",
    learn=dict(intro="In this part we learn 3 words: line up, exchange, no tens.",
               point="An exchange keeps the value the same: 1 ten is 10 ones. A 0 means there is nothing to exchange there, so we go to the next place first."))
 L["wedo"][2], L["wedo"][3] = L["wedo"][3], L["wedo"][2]     # the true or false test item before the long 400 − 26
@@ -307,3 +307,69 @@ _layla["guide"] = _gd(**dict(_layla["guide"].kw, steps="1. How many more: find t
                        tell="“How many more means find the difference: subtract.”"))
 L["youdo"][2] = _layla
 finish(L)
+
+# ---------- 26 Nov: Visual / concrete support card on every problem; warm-up wording and tools ----------
+from lessons import _gd as _gdl
+def _sup(p, concrete, visual, say, tools, ideas=None):
+    s = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: s["ideas"] = ideas
+    p["guide"] = str(p.get("guide", "")) + _gdl(support=s)
+def B10(a, b, x):
+    return [f"Build {a} with place value counters on the chart (only {a}).", f"Ones first: take {b % 10} ones. {x}", f"Then take {b // 10} tens. Read what is left."]
+def NLB(a, b):
+    t = a - (b // 10) * 10
+    return {"k": "numberline", "from": (a - b) // 10 * 10 - 10, "to": a // 10 * 10 + 10, "step": 10, "labels": "all", "open": True, "jumps": [[a, t, f"−{(b // 10) * 10}"], [t, a - b, f"−{b % 10}"]]}
+def VIS(a, b):
+    return ["Draw an open number line.", f"Jump back {(b // 10) * 10} from {a}, then {b % 10} more.", f"You land on {a - b}."]
+for p, s in zip(L["prereq"] + L["ido"] + L["wedo"] + L["youdo"] + L["exit"], [
+    (["Lay out 12 ten rods.", "Take away 4 rods.", "Count the rods left: 8 tens."], ["Draw 12 sticks. Cross out 4.", "8 sticks: 8 tens."], "“12 − 4 = 8, so 12 tens − 4 tens = 8 tens.”", [{"k": "bundles", "tens": 12, "ones": 0}]),
+    (["Lay out 15 ten rods: 150.", "Take one rod away at a time: 140, 130, 120."], ["Number line 100 to 160 in tens.", "Jump back 10 three times."], "“Each jump back is 1 ten less.”", [{"k": "numberline", "from": 100, "to": 160, "step": 10, "labels": "all", "jumps": [[150, 140, "−10"], [140, 130, "−10"], [130, 120, "−10"]]}]),
+    (B10(372, 145, "2 − 5: exchange 1 ten for 10 ones, 12 − 5 = 7.") + ["Then take 1 hundred."], ["Column method with H, T, O.", "Exchange in the ones: 12 − 5 = 7, 6 − 4 = 2, 3 − 1 = 2."], "“An exchange keeps the number the same: 1 ten is 10 ones.”", [P3(372), C(372, 145)]),
+    (B10(351, 26, "1 − 6: exchange 1 ten for 10 ones, 11 − 6 = 5."), VIS(351, 26), "“We need more ones, so 1 ten becomes 10 ones.”", [P3(351), NLB(351, 26)]),
+    (["Build 201: 2 hundreds, 0 tens, 1 one.", "No tens: exchange 1 hundred for 10 tens.", "Exchange 1 ten for 10 ones: 1, 9, 11. Take 37."], VIS(201, 37), "“No tens, so we go to the hundreds first.”", [P3(201), NLB(201, 37)]),
+    (B10(253, 27, "3 − 7: swap a rod for 10 cubes, 13 − 7 = 6."), VIS(253, 27), "“4 tens and 13 ones is still 253.”", [P3(253), NLB(253, 27)]),
+    (["Build 526 on the chart.", "Take 31: 1 one, 3 tens (not 3 hundreds).", "Read 495."], ["Write 31 under the T and O columns.", "Compare with Tiny's columns."], "“31 is 3 tens and 1 one. It goes under the tens and ones.”", [P3(526), C(526, 31)]),
+    (B10(531, 42, "1 − 2: exchange, 11 − 2 = 9.") + ["2 − 4 tens: exchange 1 hundred, 12 − 4 = 8."], VIS(531, 42), "“2 exchanges: 489, so it is true.”", [P3(531), NLB(531, 42)]),
+    (["Build 400: 4 hundreds only.", "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.", "3 hundreds, 9 tens, 10 ones. Take 26: 374."], VIS(400, 26), "“No tens and no ones: start with the hundreds.”", [P3(400), NLB(400, 26)]),
+    (B10(426, 82, "6 − 2 = 4.") + ["2 − 8 tens: exchange 1 hundred for 10 tens, 12 − 8 = 4."], VIS(426, 82), "“Not enough tens: exchange a hundred.”", [P3(426), NLB(426, 82)]),
+    (B10(265, 38, "5 − 8: exchange 1 ten, 15 − 8 = 7."), VIS(265, 38), "“5 tens and 15 ones is still 265.”", [P3(265), NLB(265, 38)]),
+    (["Build 180 on the chart.", "0 − 2: exchange 1 ten, 10 − 2 = 8.", "7 − 7 = 0 tens. 1 hundred: 108."], ["Draw 2 bars: Layla 180, Saad 72.", "Count on from 72 to 180: 108."], "“How many more is the difference: subtract.”", [P3(180), {"k": "barmodel", "mode": "compare", "bars": [{"label": "Layla", "value": 180}, {"label": "Saad", "value": 72}], "diff": "?"}]),
+    (["Cut a 212 cm string (or use a 212 bar).", "Cut off 42 cm.", "Measure what is left: 170 cm."], VIS(212, 42), "“Cut off means take away.”", [{"k": "barmodel", "mode": "partwhole", "whole": 212, "parts": [42, "?"]}, NLB(212, 42)]),
+    (["Build 300 with 3 hundred counters.", "Exchange 1 hundred for 10 tens, 1 ten for 10 ones.", "Take 47: 253."], VIS(300, 47), "“300 chairs, 47 in the hall: the rest is 253.”", [{"k": "barmodel", "mode": "partwhole", "whole": 300, "parts": [47, "?"]}, P3(300)]),
+    (["Build 605: no tens.", "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.", "Take 48: 557."], VIS(605, 48), "“Work it out first, then circle 557.”", [P3(605), NLB(605, 48)]),
+    (B10(357, 29, "7 − 9: exchange 1 ten, 17 − 9 = 8."), ["Write 357 − 29 in columns.", "Fatima did 9 − 7. Bottom from top is wrong.", "Exchange: 328."], "“We always take the bottom number from the top.”", [P3(357), C(357, 29)]),
+    (["Build 376 and 79 with counters.", "Add them back together: 455.", "The missing digits are 5 and 9."], ["Check with addition: 376 + 79 = 455.", "Compare each column."], "“Subtract and add are inverses: check by adding.”", [C(455, 79), {"k": "column", "op": "+", "a": 376, "b": 79}]),
+    (B10(463, 38, "3 − 8: exchange 1 ten, 13 − 8 = 5."), VIS(463, 38), "“5 tens and 13 ones is still 463.”", [P3(463), C(463, 38), NLB(463, 38)]),
+    (["Build 302: no tens.", "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.", "2 hundreds, 9 tens, 12 ones. Take 45: 257."], VIS(302, 45), "“No tens: go to the hundreds first.”", [P3(302), C(302, 45), NLB(302, 45)]),
+]):
+    _sup(p, *s)
+# the exits had no tools
+L["exit"][0]["guide"] = _gdl(tools=[C(463, 38), P3(463)]) + L["exit"][0]["guide"]
+L["exit"][1]["guide"] = _gdl(tools=[C(302, 45), P3(302)]) + L["exit"][1]["guide"]
+
+L["warm4_guides"] = [
+    _gdl(intro="In this box we find 14 − 6.", steps=["Count back 4 to 10.", "Count back 2 more: 8.", "Write 8."],
+         point="Split 6 into 4 and 2: 14 − 4 = 10, then 10 − 2 = 8.", ell="Frame: “14 − 6 = ___.”",
+         tier2="Use 14 counters on 2 ten frames.", watch="Writing 20 (adds). Response: “Minus means take away.”",
+         tools=[{"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all", "jumps": [[14, 10, "−4"], [10, 8, "−2"]]}],
+         support=dict(concrete=["Put 14 counters on 2 ten frames.", "Take away 4, then 2 more.", "Count: 8."], visual=["Number line 0 to 15.", "Jump back 4 to 10, then 2 to 8."],
+                      say="“14 take away 6 is 8.”", tools=[{"k": "tenframe", "count": 10, "count2": 4}])),
+    _gdl(intro="In this box we count the money.", steps=["Start with the biggest coin: 50.", "Count on 25: 75.", "Count on 10: 85 dirhams."],
+         point="Start with the biggest coin and count on, so we count less.", ell="Frame: “There are ___ dirhams.”",
+         tier2="Touch each coin as you count on.", watch="Writing 3 (counts coins). Response: “Count the dirhams, not the coins.”",
+         tools=[{"k": "coins", "coins": [50, 25, 10], "grade": "Grade 2"}],
+         support=dict(concrete=["Lay out play coins: 50, 25, 10 dh.", "Count on: 50, 75, 85."], visual=["Number line 0 to 90.", "Jump 50, 25, 10."],
+                      say="“85 dirhams.”", tools=[{"k": "coins", "coins": [50, 25, 10], "grade": "Grade 2"}])),
+    _gdl(intro="In this box we write 4 hundreds, 0 tens and 7 ones.", steps=["Write 4 in the hundreds.", "No tens: write 0.", "Write 7 in the ones: 407."],
+         point="The 0 holds the tens place, so the 4 stays in the hundreds: 407, not 47.", ell="Frame: “4 hundreds, 0 tens, 7 ones is ___.”",
+         tier2="Build it with flats and cubes on a chart.", watch="Writing 47. Response: “Where are the hundreds? Hold the tens place with 0.”",
+         tools=[P3(407)],
+         support=dict(concrete=["Put 4 flats and 7 cubes on the chart.", "The tens column is empty: write 0."], visual=["Draw the chart: 4, 0, 7."],
+                      say="“0 holds the tens place.”", tools=[P3(407)])),
+    _gdl(intro="In this box we find 45 + 32.", steps=["Add the tens: 40 + 30 = 70.", "Add the ones: 5 + 2 = 7.", "Write 77."],
+         point="Tens join tens and ones join ones: 7 tens and 7 ones is 77.", ell="Frame: “45 + 32 = ___.”",
+         tier2="Build both with base 10.", watch="Writing 7 + 7 = 14. Response: “7 tens is 70.”",
+         tools=[{"k": "bundles", "tens": 7, "ones": 7}, {"k": "numberline", "from": 40, "to": 80, "step": 10, "labels": "all", "open": True, "jumps": [[45, 75, "+30"], [75, 77, "+2"]]}],
+         support=dict(concrete=["Build 45 and 32 with rods and cubes.", "Push the rods together: 7. Cubes: 7."], visual=["Open number line from 45.", "Jump +30 to 75, then +2 to 77."],
+                      say="“7 tens and 7 ones is 77.”", tools=[{"k": "bundles", "tens": 7, "ones": 7}])),
+]

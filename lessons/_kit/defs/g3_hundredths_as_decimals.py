@@ -60,8 +60,8 @@ L = dict(
              notes="Count the 0.01 counters: 1 hundredth, 2 hundredths … 10 hundredths. SAY: '10 hundredths fill 1 column: 1 tenth.' Swap the ten 0.01 counters for one 0.1 counter. 'We exchange 10 hundredths for 1 tenth: 0.1.'"),
         dict(wide=True, prompt="13 hundredths is 1 tenth and 3 hundredths. Write the decimal.",
              svg=row(g(13), dcounters(0, 1, 3, r=19), gap=50),
-             work=frame(f'0.1 + 0.03 = {BOX}'), a="0.13",
-             notes="SAY: '1 full column is 1 tenth: 0.1. 3 more squares are 3 hundredths: 0.03.' Point to the tenths digit, then the hundredths digit. '0.1 + 0.03 = 0.13. Thirteen hundredths.'"),
+             work=frame(f'1 tenth and 3 hundredths = {BOX}'), a="0.13",
+             notes="SAY: '1 full column is 1 tenth: 0.1. 3 more squares are 3 hundredths: 0.03.' Point to the tenths digit, then the hundredths digit. '1 tenth and 3 hundredths is 0.13. Thirteen hundredths.'"),
     ],
     wedo=[
         dict(prompt="Sam says, “I can see 6 hundreds.” Is Sam correct?", svg=dcounters(0, 0, 6, r=24),
@@ -74,7 +74,7 @@ L = dict(
              work=choices(["0.41", "0.14", "0.5"]), a="0.14",
              notes="ASK: 'How many tenths?' (1.) 'How many hundredths?' (4.) '1 tenth and 4 hundredths: 0.14.' Why not 0.41? 0.41 is 4 tenths and 1 hundredth."),
         dict(prompt="Partition 0.48 into tenths and hundredths.", svg=g(48),
-             work=frame(f'0.4 and {BOX} hundredths'), a="8 hundredths (0.48 = 0.4 + 0.08)",
+             work=frame(f'0.4 and {BOX} hundredths'), a="8 hundredths (0.48 is 4 tenths and 8 hundredths)",
              notes="ASK: 'How many full columns?' (4 tenths: 0.4.) 'How many more squares?' (8 hundredths: 0.08.) Stem: '48 hundredths is 4 tenths and 8 hundredths.'"),
     ],
     youdo=[
@@ -110,7 +110,7 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>hundredth</b> = 1 of 100 equal parts: 0.01</li><li><b>tenth</b> = 1 of 10 equal parts: 0.1</li><li><b>decimal point</b> = it separates the ones from the tenths</li></ul>
 <h4>Teacher words</h4><ul><li>“One hundredth is 0.01.”</li><li>“How many tenths? How many hundredths?”</li><li>“Say the ths: hundred-THS.”</li></ul>
 <h4>Routine</h4><p>Read it, model it (counters or squares), say it, write the decimal, check.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>3/100 = 0.03 and 3/10 = 0.3: compare on two squares.</li><li>10 hundredths = 1 tenth = 0.1 (exchange counters).</li><li>13 hundredths = 0.1 + 0.03 = 0.13.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>3/100 = 0.03 and 3/10 = 0.3: compare on two squares.</li><li>10 hundredths = 1 tenth = 0.1 (exchange counters).</li><li>13 hundredths = 1 tenth and 3 hundredths = 0.13.</li></ol>
 <h4>Watch for</h4><ul><li><b>3/100 written 0.3:</b> “3 tenths is 0.3. 3 hundredths is smaller: 0.03.”</li><li><b>“6 hundreds”:</b> “Hundred-THS. These are 0.01 counters.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says the tenths, partner B says the hundredths; together they say the decimal.</p>
 <h4>Watch for</h4><ul><li><b>Sam (6 hundreds):</b> “Read the counter: 0.01. 6 hundredths.”</li><li><b>0.41 for 1 tenth and 4 hundredths:</b> “Tenths first, then hundredths.”</li></ul>
@@ -165,7 +165,7 @@ for p, gg in zip(L["ido"], [
         ell="Gesture: swap. Frame: “10 hundredths make 1 tenth.”", tier2="Physically swap ten 0.01 counters for one 0.1 counter.",
         watch="Writing 0.010. Response: “1 tenth: the 1 goes in the tenths.”"),
     _gd(intro="In this problem we write 13 hundredths as a decimal.",
-        steps=["1 full column: 1 tenth, 0.1.", "3 more squares: 3 hundredths, 0.03.", "0.1 + 0.03 = 0.13."],
+        steps=["1 full column: 1 tenth, 0.1.", "3 more squares: 3 hundredths, 0.03.", "1 tenth and 3 hundredths: 0.13."],
         tools=[DG(13), PVC("0.13")],
         point="13 hundredths is 1 tenth and 3 hundredths. Each digit shows one part.", say="“How many tenths? How many hundredths?”",
         student="“1 tenth and 3 hundredths is 0.13.”",
@@ -194,9 +194,9 @@ for p, gg in zip(L["wedo"], [
     _gd(intro="In this problem we partition 0.48.",
         steps=["Count full columns: 4 tenths, 0.4.", "Count the extra squares: 8 hundredths.", "Write 8 in the box."],
         tools=[DG(48), PVC("0.48")],
-        point="A decimal is its tenths plus its hundredths.", say="“48 hundredths is 4 tenths and…?”", student="“0.48 = 0.4 + 0.08.”",
+        point="A decimal is its tenths plus its hundredths.", say="“48 hundredths is 4 tenths and…?”", student="“0.48 is 4 tenths and 8 hundredths.”",
         ell="Frame: “48 hundredths is ___ tenths and ___ hundredths.”", tier2="Cover the extra squares, then the columns.",
-        watch="Writing 0.4 + 0.8. Response: “8 squares: 8 hundredths, 0.08.”"),
+        watch="Writing 8 tenths. Response: “8 squares: 8 hundredths, 0.08.”"),
 ]): p["guide"] = gg
 for p, gg in zip(L["youdo"], [
     _gd(intro="In this problem we write the decimal for the square.",

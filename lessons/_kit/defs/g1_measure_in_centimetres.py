@@ -5,7 +5,21 @@ with each centimeter labeled and "cm" written beside it, objects lie exactly fro
 with red dashed lines down to the ruler. Pictures are not true size: students measure real objects with a real ruler
 too. All pictures are drawn in this file (helpers below) from defs._cc_b2 objects and ruler marks."""
 import svg
-from lessons import _gd
+from lessons import _gd as _gd0
+
+
+class _G(str):
+    pass
+
+
+def _gd(**k):
+    """lessons._gd that keeps its fields (so the support card can be added later in this def)."""
+    s = _G(_gd0(**k))
+    s.kw = dict(k)
+    return s
+
+
+gd = _gd
 from defs._cc_b1 import w4, fr, big, choices, vis, W as WR
 from defs._cc_b2 import thing, ruler_body, poly, F, INK, QRED
 
@@ -214,7 +228,7 @@ W4, WARM = w4([
          strand="Shapes", when="last week"),
     dict(q=f'Write the number.{vis(svg.base10(5, 7))}{fr("{B}")}', a="57", slide="5 tens and 7 ones. Write the number.",
          strand="Place value", when="last term"),
-    dict(q=big("42 − 7 ="), a="35", slide="42 − 7 = ___", strand="Subtract", when="last month", calc=True),
+    dict(q=big("15 − 7 ="), a="8", slide="15 − 7 = ___", strand="Subtract", when="last month", calc=True),
 ])
 
 L = dict(
@@ -230,7 +244,7 @@ L = dict(
     prereq=[
         dict(q=f'How many cubes long is the pencil?{vis(cubes_under("pencil", 4, s=52))}{fr("{B}")}', a="4 cubes",
              slide="How many cubes long is the pencil?"),
-        dict(q=f'Is the arrow the length or the height?{vis(tall_arrow())}{choices(["length", "height"])}', a="height",
+        dict(q=f'Is the arrow the length or the height? Circle.{vis(tall_arrow())}{choices(["length", "height"])}', a="height",
              slide="The arrow goes from the bottom to the top. Is it the length or the height?"),
         dict(q=f'Write the missing number.{vis(gap_ruler())}{fr("{B}")}', a="5", slide="A ruler: 0, 1, 2, 3, 4, ___, 6, 7, 8. Write the missing number."),
     ],
@@ -308,7 +322,7 @@ L["guide"] = {
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
-    tier2="Read every box aloud. Help: make 10 (8 + 2 + 3); touch each side once; count the tens, then the ones; subtract 2 to make 40, then 5 more.")
+    tier2="Read every box aloud. Help: make 10 (8 + 2 + 3); touch each side once; count the tens, then the ones; take 5 to make 10, then 2 more.")
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we measure a pencil with cubes.", steps=["Touch each cube once.", "Count: 1, 2, 3, 4.", "Write 4 cubes."],
         tools=[{"k": "unitmeasure", "mode": "length", "items": [{"name": "pencil", "len": 4, "color": "yellow"}]}],
@@ -361,7 +375,7 @@ for p, g in zip(L["wedo"], [
         point="Drawing a length: start at 0, stop at the number.", say="“Where do you start? Where do you stop?”", student="“I start at 0. I stop at 5.”",
         ell="Frame: “My line is 5 cm long.”", tier2="Hold the ruler still for them; they draw.", watch="Starting at 1 (a 4 cm line). Response: “Start on 0.”"),
     _gd(intro="In this problem the straw starts at 2, not 0.", steps=["Start: 2. End: 11.", "Count the spaces: 9.", "Or: 11 − 2 = 9.", "Write 9 cm."],
-        tools=[RU(9, start=2, obj="stick"), {"k": "numberline", "from": 0, "to": 12, "jumps": [[2, 11, "9 cm"]]}],
+        tools=[RU(11, start=2, obj="stick"), {"k": "numberline", "from": 0, "to": 12, "jumps": [[2, 11, "9 cm"]]}],
         point="The end number is the length only when the start is on 0. Here we find the difference.", say="“It starts at 2. Count the spaces.”",
         student="“It does not start at 0, so I find the difference.”", ell="Frame: “It starts at 2. It ends at 11.”", tier2="Hop a finger across each space.",
         watch="Writing 11. Response: “It does not start at 0. Count the spaces.”"),
@@ -385,11 +399,11 @@ for p, g in zip(L["youdo"], [
         point="★★ Measure more than one object.", tell="“Follow each red line to the ruler.”", ell="Frame: “A is 3 cm. B is 7 cm.”", tier2="Cover B while they measure A.",
         watch="Mixing up the red lines. Response: “Put a finger on A's end. Slide straight down.”"),
     _gd(intro="In this problem Kim says the crayon is 6 cm.", steps=["Where does it start? 1.", "Where does it end? 6.", "6 − 1 = 5.", "Write 5."],
-        tools=[RU(5, start=1, obj="crayon"), {"k": "numberline", "from": 0, "to": 7, "jumps": [[1, 6, "5 cm"]]}],
+        tools=[RU(6, start=1, obj="crayon"), {"k": "numberline", "from": 0, "to": 7, "jumps": [[1, 6, "5 cm"]]}],
         point="★★ Kim read the end, but the start is not on 0.", tell="“Look at the start first.”", ell="Frame: “Kim is wrong. The length is 5 cm.”", tier2="Count the spaces with a finger.",
         watch="Writing 6 like Kim. Response: “Is the start on 0? Count the spaces.”"),
     _gd(intro="In this problem the stick starts at 3.", steps=["Start: 3. End: 10.", "Count the spaces: 7.", "Or: 10 − 3 = 7.", "Write 7 cm."],
-        tools=[RU(7, start=3, obj="stick"), {"k": "numberline", "from": 0, "to": 12, "jumps": [[3, 10, "7 cm"]]}],
+        tools=[RU(10, start=3, obj="stick"), {"k": "numberline", "from": 0, "to": 12, "jumps": [[3, 10, "7 cm"]]}],
         point="★★★ Find the difference when the start is not on 0.", tell="“It does not start at 0. Count the spaces.”", ell="Frame: “It starts at 3. It ends at 10.”",
         tier2="Hop a finger across each space.", watch="Writing 10. Response: “10 is where it ends, not how long it is.”", reveals="Understands length as spaces, not the end mark. Skip if overloaded."),
     _gd(intro="In this problem we draw a line longer than 5 cm and shorter than 9 cm.", steps=["Choose 6, 7 or 8.", "Start on 0.", "Draw and stop at your number.", "Write the length."],
@@ -401,7 +415,89 @@ for p, g in zip(L["exit"], [
     _gd(intro="In this problem we measure a marker.", steps=["Check the start is on 0.", "Read the end: 9."], tools=[RU(9, obj="stick")],
         point="Line up at 0, read the end.", reveals="9 cm. Lines up at 0 and reads the end.", ell="Read the prompt aloud.", tier2="Allow a real ruler.",
         watch="Writing 10. Note it for tomorrow."),
-    _gd(intro="In this problem the line starts at 2.", steps=["Start: 2. End: 8.", "8 − 2 = 6, or count the spaces."], tools=[RU(6, start=2, obj="ribbon")],
+    _gd(intro="In this problem the line starts at 2.", steps=["Start: 2. End: 8.", "8 − 2 = 6, or count the spaces."], tools=[RU(8, start=2, obj="ribbon"), {"k": "numberline", "from": 0, "to": 10, "jumps": [[2, 8, "6 cm"]]}],
         point="Find the difference when the start is not on 0.", reveals="6 cm. Students who write 8 need more not-at-0 practice.", ell="Read the prompt aloud.",
         tier2="Read aloud; allow counting the spaces.", watch="Writing 8. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
+
+# ---- 26 Nov: visual / concrete support card on every problem, warm-up teacher wording (def-only)
+def SUP(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, sups):
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sp in zip(L[sec], lst):
+            kw = dict(getattr(p["guide"], "kw", {}) or {})
+            assert kw, (L["id"], sec)
+            kw["support"] = sp
+            p["guide"] = gd(**kw)
+
+CUBES = lambda n: {"k": "unitmeasure", "mode": "length", "items": [{"name": "object", "len": n, "color": "red"}], "unit": "cubes", "units": True}
+
+
+def LEN(n, obj, start=0, h=False):
+    if start:
+        return SUP([f"Lay a real {obj} on a ruler from {start} to {start + n}.", f"Put 1 cm cube in each space under it: {n} cubes.", f"Slide it to 0: the end is now {n}."],
+                   [f"Draw jumps of 1 from {start} to {start + n}.", f"Count the jumps: {n}. Or {start + n} − {start} = {n}."],
+                   f"“Length is the spaces we cover, not the end number. It starts at {start}, so {start + n} − {start} = {n} cm.”",
+                   [RU(start + n, start=start, obj="stick"), {"k": "numberline", "from": 0, "to": start + n + 1, "jumps": [[start, start + n, f"{n} cm"]]}])
+    word = "height" if h else "length"
+    return SUP([f"Stand (or lay) a real {obj} next to a ruler, the {'bottom' if h else 'start'} on 0.", f"Put 1 cm cubes along it: {n} cubes.", f"Read the {'top' if h else 'end'} on the ruler: {n}."],
+               ["Put a finger on 0.", f"Hop along each cm space to the {'top' if h else 'end'}: {n} hops."],
+               f"“Each cm is the same size. {n} cm fit, so the {word} is {n} cm.”", [RU(n, obj="stick"), CUBES(n)])
+
+
+def DRAWL(n):
+    return SUP(["Put a real ruler on the table, pencil on 0.", f"Lay {n} cm cubes along it from 0.", f"Draw along the cubes. Stop at {n}."],
+               [f"Put a sticker on {n} as the stop sign.", f"Draw from the dot at 0 to the sticker."], f"“Start at 0 and stop at {n}, so the line covers {n} cm spaces.”", [RU(n, obj="ribbon")])
+
+
+add_support(L, {
+    "prereq": [
+        SUP(["Lay real cubes along a pencil, touching, no gaps.", "Count the cubes: 4."], ["Tick each cube in the picture as you count."], "“Cubes must touch, so each one is 1 unit.”", [CUBES(4)]),
+        SUP(["Hold a bottle. Run a finger from the bottom to the top: height.", "Run a finger across a table: length."], ["Point to the arrow: it goes up. Up is height."],
+            "“Across is length. Up from the bottom is height.”", [{"k": "unitmeasure", "mode": "height", "items": [{"name": "bottle", "len": 6, "color": "blue"}]}]),
+        SUP(["Hold a real ruler upright, 0 at the bottom.", "Count up the marks: 0, 1, 2, 3, 4, 5."], ["Write the numbers on a strip: 0 to 8.", "Find the gap after 4: 5."],
+            "“A ruler is a number line: it counts on in 1s from 0.”", [{"k": "numberline", "from": 0, "to": 8, "marks": [{"at": 5, "show": "?"}], "answer": 5}]),
+    ],
+    "ido": [SUP(["Measure one real ribbon with small cubes, then with big cubes.", "Count each: 8 small, 4 big."], ["Line up the 2 rows of cubes under the ribbon.", "Each big cube covers 2 small ones."],
+                "“Bigger units give a smaller number. We need one equal unit for everyone: the cm.”",
+                [{"k": "unitmeasure", "mode": "length", "items": [{"name": "ribbon", "len": 8, "color": "red"}], "units": True}, RU(8, obj="ribbon")]),
+            LEN(8, "pencil"), LEN(5, "tower of 5 cubes", h=True)],
+    "wedo": [LEN(6, "crayon"), LEN(7, "plant pot", h=True), DRAWL(5), LEN(9, "straw", start=2)],
+    "youdo": [LEN(4, "eraser"), LEN(6, "bottle", h=True), LEN(11, "pencil"), DRAWL(7),
+              SUP(["Lay a glue stick and a marker on one ruler, both at 0.", "Read each end: 3 and 7."], ["Follow each red line down with a finger.", "Write the number under it."],
+                  "“Both start at 0, so each end number is its length: A 3 cm, B 7 cm.”", [RU(3, obj="stick"), RU(7, obj="crayon")]),
+              LEN(5, "crayon", start=1), LEN(7, "stick", start=3),
+              SUP(["Shade 6, 7 and 8 on a ruler.", "Pick one. Draw from 0 to it."], ["Draw a number line 0 to 10.", "Ring the numbers after 5 and before 9: 6, 7, 8."],
+                  "“Longer than 5 means not 5; shorter than 9 means not 9. So 6, 7 or 8 cm.”", [RU(7, obj="ribbon"), {"k": "numberline", "from": 0, "to": 10, "marks": [6, 7, 8]}])],
+    "exit": [LEN(9, "marker"), LEN(6, "line", start=2)],
+})
+L["warm4_guides"] = [
+    gd(intro="In this box we add 8 and 5.", steps=["8 needs 2 to make 10.", "Take 2 from 5: 3 left.", "10 + 3 = 13."], point="We make 10 first: 8 + 5 is the same as 10 + 3.",
+       ell="Frame: “8 and 5 make 13.”", tier2="8 and 5 counters on 2 ten frames.", watch="Writing 12. Response: “Count on 5 from 8.”", tools=[{"k": "tenframe", "count": 8, "count2": 5}],
+       support=SUP(["Put 8 counters on a ten frame and 5 on another.", "Move 2 to fill the first frame.", "10 and 3: 13."], ["Jump from 8: 2 to 10, then 3 to 13."], "“Make 10 first. 10 and 3 is 13.”",
+                   [{"k": "numberline", "from": 5, "to": 15, "marks": [8, 13], "jumps": [[8, 10, "+2"], [10, 13, "+3"]]}])),
+    gd(intro="In this box we count the sides of a hexagon.", steps=["Put a finger on one side.", "Count each side once.", "Write 6."], point="A side is a straight edge; we count each one once: 6.",
+       ell="Frame: “The shape has 6 sides.”", tier2="Lay a straw on each side.", watch="Counting a side twice. Response: “Mark where you start.”",
+       tools=[{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}],
+       support=SUP(["Use a pattern block hexagon.", "Put a straw on each side.", "Count the straws: 6."], ["Number each side on the picture: 1 to 6."], "“Count each straight side once.”",
+                   [{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}])),
+    gd(intro="In this box we write the number from tens and ones.", steps=["Count the rods in 10s: 50.", "Count on the cubes: 51 to 57.", "Write 57."],
+       point="Each rod is 10 and each cube is 1, so 5 rods and 7 cubes is 57.", ell="Frame: “5 tens and 7 ones is 57.”", tier2="Build it with real rods and cubes.",
+       watch="Writing 75 or 12. Response: “Count the tens in 10s first.”", tools=[{"k": "pvchart", "cols": ["T", "O"], "digits": 57}],
+       support=SUP(["Build 5 ten rods and 7 cubes.", "Count the rods: 10 to 50.", "Count on the cubes: 57."], ["Draw 5 lines and 7 dots.", "Count: 50, then on to 57."], "“5 tens is 50. 7 ones more is 57.”",
+                   [{"k": "bundles", "tens": 5, "ones": 7}])),
+    gd(intro="In this box we subtract 7 from 15.", steps=["Take 5 to get to 10.", "Take 2 more.", "8."], point="7 is 5 and 2, so we take 5 to reach 10, then 2 more: 15 − 7 = 8.",
+       ell="Frame: “15 take away 7 is 8.”", tier2="15 counters on 2 ten frames; take away 7.", watch="Writing 22 (added). Response: “Take away.”",
+       tools=[{"k": "numberline", "from": 5, "to": 15, "marks": [15, 8], "jumps": [[15, 10, "−5"], [10, 8, "−2"]]}],
+       support=SUP(["Put 15 counters on 2 ten frames: 10 and 5.", "Take the 5, then 2 from the full frame.", "8 left."], ["Jump back on a number line: 15 to 10, then 10 to 8."],
+                   "“Take 5 to get to 10. Take 2 more. 8 is left.”", [{"k": "tenframe", "count": 10, "count2": 5}])),
+]
+
+# warm-up notes: render_site reads each warm4 box guide
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

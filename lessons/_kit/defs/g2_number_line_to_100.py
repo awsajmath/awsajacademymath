@@ -30,9 +30,9 @@ L = dict(
              high=dict(q=f'Quarter to 4 is 3:{SBOX}', a="45", slide="Quarter to 4 is 3:___")),
     ],
     prereq=[
-        dict(q=f'<p class="big">50, 60, {SBOX}</p>', a="70", slide="Count in 10s: 50, 60, ___"),
+        dict(q=f'Count in 10s.<p class="big">50, 60, {SBOX}</p>', a="70", slide="Count in 10s: 50, 60, ___"),
         dict(q=f'<p class="big">100 ÷ 10 = {SBOX}</p>', a="10", slide="100 ÷ 10 = ___", calc=False),
-        dict(q=f'Count the <b>intervals</b> (spaces).<div class="vis">{nl(0, 20, 4, W=200, fs=22)}</div><p class="frame">{BOX} intervals</p>', a="4", slide="How many intervals (spaces) from 0 to 20?"),
+        dict(q=f'Count the <b>intervals</b> (spaces).<div class="vis">{nl(0, 20, 4, W=250, fs=24)}</div><p class="frame">{BOX} intervals</p>', a="4", slide="How many intervals (spaces) from 0 to 20?"),
     ],
     intro=dict(
         vocab=[("interval", "the space between two marks"), ("mark", "a line on the number line"), ("estimate", "a close, sensible guess")],
@@ -209,7 +209,7 @@ L["warm4"] = [
          slide="Which shape has 4 sides: triangle, square or pentagon?", strand="Geometry", when="last term", calc=False),
     dict(q=f'Count the money.<div class="vis">{coins_svg([25, 10, 5, 5], grade="Grade 2")}</div><p class="frame">{BOX} dirhams</p>', a="45 dirhams",
          slide="Count the money: 25 dh, 10 dh, 5 dh, 5 dh. ___ dirhams", strand="Money", when="last month", calc=False),
-    dict(q=f'Write the time.<div class="vis">{svg.clock(3, 45, r=48)}</div><p class="frame">{BOX} : {BOX}</p>', a="3:45 (quarter to 4)",
+    dict(q=f'Write the time.<div class="vis">{svg.clock(3, 45, r=56)}</div><p class="frame">{BOX} : {BOX}</p>', a="3:45 (quarter to 4)",
          slide="Write the time.", strand="Time", when="last week", calc=False),
 ]
 L["student_intro"] = "In this lesson we will find what each interval is worth. We will read and place numbers on a number line to 100."
@@ -253,3 +253,77 @@ upgrade_all(L, "exit", [
     ("In this problem we find what each interval is worth.", ["Count the intervals: 5.", "50 ÷ 5 = 10.", "Write 10. The line counts in 10s."], _nl(0, 50, 10, labels=[0, 50])),
     ("In this problem we estimate where 75 belongs.", SE, _nl(0, 100, 10, [75], labels=[0, 20, 40, 60, 80, 100])),
 ])
+
+# ---------- qw3 (27 Nov): visual / concrete support card on every problem, warm-up guides, tools preloaded ----------
+from lessons import _gd as _g0  # noqa: E402
+
+
+def _S(c, v, s, *t, i=None):
+    d = dict(concrete=c, visual=v, say=s, tools=list(t))
+    if i: d["ideas"] = i
+    return d
+
+
+def _sup(L, sups):
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            kw = getattr(p.get("guide"), "kw", None)
+            if kw is not None:
+                kw = dict(kw); kw.setdefault("tools", s["tools"])
+                p["guide"] = _g0(**{**kw, "support": s})
+            else:
+                p["guide"] = p.get("guide", "") + _g0(support=s)
+
+
+def _iv(lo, hi, n, marks=()):
+    """support card: find what each of n intervals from lo to hi is worth"""
+    w = (hi - lo) // n
+    return _S([f"Lay a paper strip from {lo} to {hi}. Fold it into {n} equal parts.", f"Share {hi - lo} cubes (or {(hi - lo) // 10} rods) onto the {n} parts: {w} each." if hi - lo >= 10 else f"Put {w} cube on each part.",
+               f"Count up in {w}s from {lo}."],
+              [f"Draw the line. Draw a jump over each interval.", f"Write +{w} on each jump. Write the number at each mark."],
+              f"“{n} equal intervals share {hi - lo}. Each interval is worth {w}.”",
+              {"k": "numberline", "from": lo, "to": hi, "step": w, "labels": [lo, hi], "jumps": [[lo + i * w, lo + (i + 1) * w, f"+{w}"] for i in range(n)], **({"marks": list(marks)} if marks else {})})
+
+
+def _est(lo, hi, step, nums):
+    return _S(["Lay a meter stick or 10 rods along the line: each rod is 10.", "Find the 2 marks the number is between.", "Put a cube at halfway. Before or after it?"],
+              ["Zoom in: draw the 2 marks with 10 small steps between them.", "Mark halfway. Place the number."],
+              "“It is not on a mark, so we estimate: between which marks, and closer to which one?”",
+              {"k": "numberline", "from": lo, "to": hi, "step": step, "labels": "all", "marks": list(nums)})
+
+
+_sup(L, {
+    "prereq": [_S(["Lay 5 rods, then 6 rods. Add 1 more rod.", "Count the rods in 10s."], ["Draw jumps of 10 from 50."], "“Each jump is 1 ten.”", {"k": "numberline", "from": 40, "to": 80, "step": 10, "labels": "all", "jumps": [[50, 60, "+10"], [60, 70, "+10"]]}),
+               _S(["Make 100 with 10 rods.", "Share the rods into 10 groups: 1 rod each."], ["Draw a bar of 100 in 10 equal parts.", "Write 10 in each part."], "“100 shared into 10 equal parts is 10 each.”",
+                  {"k": "barmodel", "mode": "share", "total": 100, "groups": 10, "each": "?", "answer": 10}),
+               _S(["Put a cube in each space between the marks.", "Count the cubes: 4."], ["Color each space a different color. Count the colors."], "“We count the spaces, not the lines.”",
+                  {"k": "numberline", "from": 0, "to": 20, "step": 5, "labels": [0, 20]})],
+    "ido": [_iv(0, 20, 10), _iv(20, 40, 4), _est(60, 70, 1, [65])],
+    "wedo": [_iv(0, 60, 6), _iv(0, 50, 10), _iv(0, 100, 10, [30, 80]), _est(20, 30, 1, [28])],
+    "youdo": [_iv(0, 100, 10, [30, 40, 70, 90]), _iv(20, 30, 10, [21, 23, 25, 28]), _iv(0, 100, 10, [20, 60, 90]), _iv(60, 70, 10, [63, 66, 69]),
+              _iv(0, 50, 10, [10, 35, 45]), _iv(0, 100, 5, [20, 40, 60, 80]), _est(0, 100, 5, [15, 45, 85]), _est(0, 100, 5, [27, 48, 79])],
+    "exit": [_iv(0, 50, 5), _est(70, 80, 1, [75])],
+})
+
+L["warm4_guides"] = [
+    _g0(intro="We add 3 tens to 48.", steps=["48 is 4 tens and 8 ones.", "Add 3 tens: 7 tens.", "7 tens and 8 ones is 78."],
+        point="Adding tens changes only the tens digit; the ones stay 8.", ell="Frame: “48 and 3 tens is ___.”", tier2="Use a 100 square: go down 3 rows from 48.",
+        watch="Writing 51 (added 3 ones). Response: “30 is 3 tens.”", tools=[{"k": "hundred", "shade": [48, 58, 68, 78]}],
+        support=_S(["Build 48: 4 rods, 8 cubes.", "Add 3 rods. Count: 78."], ["Draw jumps of +10 from 48: 58, 68, 78."], "“3 more tens. The ones stay the same.”", {"k": "bundles", "tens": 7, "ones": 8})),
+    _g0(intro="We find the shape with 4 sides.", steps=["Count the sides of each shape.", "Triangle 3, square 4, pentagon 5.", "Circle square."],
+        point="Shapes are named by their sides: a square has 4 straight sides.", ell="Frame: “A ___ has ___ sides.”", tier2="Run a finger along each side and count.",
+        watch="Circling pentagon. Response: “Count the sides one at a time.”", tools=[{"k": "shapes2d", "shapes": ["triangle", "square", "pentagon"], "show": ["sides"]}],
+        support=_S(["Hold a triangle, a square and a pentagon block.", "Put a straw on each side. Count the straws."], ["Draw each shape. Number the sides."], "“Count each side once. 4 sides: square.”",
+                   {"k": "shapes2d", "shapes": ["triangle", "square", "pentagon"], "show": ["sides"]})),
+    _g0(intro="We count the money.", steps=["Start with 25.", "Count on 10: 35.", "Count on 5, 5: 40, 45."],
+        point="We count the value of each coin, biggest first.", ell="Frame: “There are ___ dirhams.”", tier2="Touch each coin and say the total so far.",
+        watch="Writing 4 (counted coins). Response: “What is each coin worth?”", tools=[{"k": "coins", "coins": [25, 10, 5, 5]}],
+        support=_S(["Lay out 25 dh, 10 dh, 5 dh, 5 dh.", "Count on from 25: 35, 40, 45."], ["Draw a number line from 25. Jump +10, +5, +5."], "“We add the values: 45 dirhams.”",
+                   {"k": "numberline", "from": 25, "to": 50, "step": 5, "labels": "all", "jumps": [[25, 35, "+10"], [35, 40, "+5"], [40, 45, "+5"]]})),
+    _g0(intro="We read the clock.", steps=["The short hand is just before 4: the hour is 3.", "The long hand is on 9: 45 minutes.", "Write 3:45."],
+        point="The long hand counts minutes in 5s; on the 9 it is 9 fives, 45 minutes, a quarter to 4.", ell="Frame: “It is ___ : ___.”", tier2="Count in 5s around the clock to the 9.",
+        watch="Writing 4:45 or 9:3. Response: “The short hand has not reached 4 yet.”", tools=[{"k": "clock", "time": "3:45"}],
+        support=_S(["Set a clock to 3:45.", "Move the long hand from 12 to 9, counting in 5s: 45."], ["Draw the clock. Write 5, 10, 15 ... at each number."], "“The short hand shows the hour, the long hand the minutes.”",
+                   {"k": "clock", "time": "3:45"})),
+]

@@ -15,6 +15,8 @@
   if (!A || !A.frame) return;
   window.AwsajTools2 = true;
   const { open, num, frame, btn, fields, fld, svgXY, svgOpen, esc, T, R, fitSize, INK, GREEN, ORANGE } = A;
+  // fractions in HTML readouts are drawn stacked (tools.js); a fallback keeps an older tools.js working
+  const fracH = A.fracH || esc, wholeRing = A.wholeRing || (() => '');
   // the stylesheet sits next to this file
   (function css() {
     const me = document.currentScript && document.currentScript.src;
@@ -35,7 +37,7 @@
   const gcd = (a, b) => b ? gcd(b, a % b) : a;
   // a readout box: plain, or a "?" that the teacher taps to show (st.rev[key])
   const shown = (st, k) => !!(st.all || (st.rev && st.rev[k]));
-  const hq = (st, key, value) => { const on = shown(st, key); return `<span class="tk-hq${on ? ' on' : ''}" data-q="${key}">${esc(on ? value : '?')}</span>`; };
+  const hq = (st, key, value) => { const on = shown(st, key); return `<span class="tk-hq${on ? ' on' : ''}" data-q="${key}">${on ? fracH(value) : '?'}</span>`; };
   function tapOut(el, st, redraw) {
     el.addEventListener('click', e => { const s = e.target.closest && e.target.closest('[data-q]'); if (!s) return; const k = s.getAttribute('data-q'); st.rev[k] = !st.rev[k]; redraw(); });
   }
@@ -262,7 +264,7 @@
     const mat = document.createElement('div'); mat.className = 'tk-mat tk-cards'; f.view.appendChild(mat);
     let cards = [];
     function setup(order) {
-      let a = int(st.from, 1), z = int(st.to, 5); if (z < a) [a, z] = [z, a]; z = Math.min(z, a + 19);
+      let a = int(st.from, 1), z = int(st.to, 5); if (z < a) [a, z] = [z, a]; z = Math.min(z, a + 20);
       const vals = []; for (let v = a; v <= z; v++) vals.push(v);
       if (order === 'shuffle' || (order == null && st.order === 'shuffle')) for (let i = vals.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [vals[i], vals[j]] = [vals[j], vals[i]]; }
       const hide = (Array.isArray(st.hide) ? st.hide : []).map(x => int(x, NaN));
@@ -758,7 +760,7 @@
       f.view.innerHTML = svgOpen(Math.max(900, RW + 40), 340) + g + '</svg>';
       const a = (ox - rx) / P, z = a + olen, D = cm() ? 10 : 8, fx = v => cm() ? String(Math.round(v * 10) / 10) : fracTxt(Math.round(v * D) / D, D);
       const U = cm() ? 'cm' : (olen === 1 ? 'inch' : 'inches');
-      f.out.innerHTML = `<span>Length: ${hq(st, 'l', fx(olen) + ' ' + U)}</span>` + (Math.abs(a) > 0.01 ? `<span class="tk-small">Starts at ${fx(a)}, ends at ${fx(z)}</span>` : '<span class="tk-small">Lined up at 0</span>');
+      f.out.innerHTML = `<span>Length: ${hq(st, 'l', fx(olen) + ' ' + U)}</span>` + (Math.abs(a) > 0.01 ? `<span class="tk-small">Starts at ${fracH(fx(a))}, ends at ${fracH(fx(z))}</span>` : '<span class="tk-small">Lined up at 0</span>');
     }
     const snapU = v => { const D = cm() ? (st.mm ? 10 : 2) : sub; return Math.round(v * D) / D; };
     pointer(f.view, {
@@ -991,30 +993,37 @@
   /* ================= 15. Decimal grid: tenths or hundredths, shade with 1 or 2 colors ================= */
   function decimalgrid(b, cfg, fresh) {
     const f = frame(b), st = Object.assign({ grid: 100 }, cfg, { rev: {} });
-    let cells = [], paint = 1, down = false, mode = 0, reading = st.show !== 'hidden';
+    let cells = [], paint = 1, down = false, mode = 0, reading = st.show !== 'hidden', G = 1;
     const N = () => int(st.grid, 100) === 10 ? 10 : 100;
     function setup() {
-      cells = new Array(N()).fill(0);
-      const a = clamp(int(st.shaded, 0), 0, N()), c = clamp(int(st.shaded2, 0), 0, N() - a);
+      // more than one whole shaded (0.63 + 0.70 = 1.33): one grid per whole, up to 3
+      const a0 = Math.max(0, int(st.shaded, 0)), c0 = Math.max(0, int(st.shaded2, 0)); G = clamp(Math.ceil((a0 + c0) / N()) || 1, 1, 3);
+      cells = new Array(N() * G).fill(0);
+      const a = clamp(a0, 0, N() * G), c = clamp(c0, 0, N() * G - a);
       for (let i = 0; i < a; i++) cells[i] = 1; for (let i = a; i < a + c; i++) cells[i] = 2; st.rev = {}; draw();
     }
     // the hundredths fill down the columns: cell i is column floor(i / 10), row i % 10 (so 3 tenths = 3 full columns)
     function draw() {
-      const n = N(), S = 460, x0 = 220, y0 = 10; let g = '';
-      for (let i = 0; i < n; i++) {
-        const c = n === 10 ? i : Math.floor(i / 10), r = n === 10 ? 0 : i % 10, w = S / 10, h = n === 10 ? S : S / 10;
-        g += `<rect class="tk-dc" data-c="${i}" x="${x0 + c * w}" y="${y0 + r * h}" width="${w}" height="${h}" fill="${cells[i] === 1 ? '#f5c518' : cells[i] === 2 ? '#7cb8f0' : '#fff'}" stroke="#555" stroke-width="1.5"/>`;
+      const n = N(), S = G > 1 ? Math.min(460, (860 - (G - 1) * 40) / G) : 460, y0 = 30; let g = '';
+      for (let gi = 0; gi < G; gi++) {
+        const x0 = (900 - (G * S + (G - 1) * 40)) / 2 + gi * (S + 40);
+        for (let j = 0; j < n; j++) {
+          const i = gi * n + j, c = n === 10 ? j : Math.floor(j / 10), r = n === 10 ? 0 : j % 10, w = S / 10, h = n === 10 ? S : S / 10;
+          g += `<rect class="tk-dc" data-c="${i}" x="${x0 + c * w}" y="${y0 + r * h}" width="${w}" height="${h}" fill="${cells[i] === 1 ? '#f5c518' : cells[i] === 2 ? '#7cb8f0' : '#fff'}" stroke="#555" stroke-width="1.5"/>`;
+        }
+        for (let k = 0; k <= 10; k++) g += `<line x1="${x0 + k * S / 10}" y1="${y0}" x2="${x0 + k * S / 10}" y2="${y0 + S}" stroke="${INK}" stroke-width="${k % 10 ? 2.5 : 4}"/>`;
+        g += `<rect x="${x0}" y="${y0}" width="${S}" height="${S}" fill="none" stroke="${INK}" stroke-width="4"/>`;
+        // 10 tenths or 100 hundredths: one whole, ringed in blue
+        if (cells.slice(gi * n, gi * n + n).every(Boolean)) g += wholeRing(x0, y0, S, S, 12, x0 + S / 2);
       }
-      for (let k = 0; k <= 10; k++) g += `<line x1="${x0 + k * S / 10}" y1="${y0}" x2="${x0 + k * S / 10}" y2="${y0 + S}" stroke="${INK}" stroke-width="${k % 10 ? 2.5 : 4}"/>`;
-      g += `<rect x="${x0}" y="${y0}" width="${S}" height="${S}" fill="none" stroke="${INK}" stroke-width="4"/>`;
-      f.view.innerHTML = svgOpen(900, S + 20) + g + '</svg>';
       const a = cells.filter(v => v === 1).length, c = cells.filter(v => v === 2).length, t = a + c;
-      const dec = k => n === 10 ? (k === 10 ? '1' : '0.' + k) : (k === 100 ? '1' : '0.' + String(k).padStart(2, '0'));
+      f.view.innerHTML = svgOpen(900, S + 50) + g + '</svg>';
+      const dec = k => { const v = k / n; return Number.isInteger(v) ? String(v) : v.toFixed(n === 10 ? 1 : 2); };
       const fr = k => k + '/' + n;
-      const show = (key, s) => reading ? `<b>${esc(s)}</b>` : hq(st, key, s);
+      const show = (key, s) => reading ? `<b>${fracH(s)}</b>` : hq(st, key, s);
       let out = `<span>${show('f', fr(t))} = ${show('d', dec(t))}</span>`;
       if (c && a) out += `<span class="tk-small"><b style="color:#b8900a">${dec(a)}</b> + <b style="color:#2f6fbd">${dec(c)}</b> = ${show('s', dec(t))}</span>`;
-      if (n === 100 && t % 10 === 0 && t) out += `<span class="tk-small">${t / 10}/10 = ${t}/100</span>`;
+      if (n === 100 && t % 10 === 0 && t) out += `<span class="tk-small">${fracH(t / 10 + '/10 = ' + t + '/100')}</span>`;
       f.out.innerHTML = out;
     }
     const v = f.view;
@@ -1030,7 +1039,7 @@
     document.addEventListener('pointerup', () => { down = false; });
     tapOut(f.out, st, draw);
     const cb = btn(f.btns, 'Color: yellow', () => { paint = paint === 1 ? 2 : 1; cb.textContent = 'Color: ' + (paint === 1 ? 'yellow' : 'blue'); }, 'tk-main');
-    btn(f.btns, '+ 1 tenth', () => { let k = 0; for (let i = 0; i < N() && k < N() / 10; i++) if (!cells[i]) { cells[i] = paint; k++; } draw(); });
+    btn(f.btns, '+ 1 tenth', () => { let k = 0; for (let i = 0; i < cells.length && k < N() / 10; i++) if (!cells[i]) { cells[i] = paint; k++; } draw(); });
     btn(f.btns, '+ 1 hundredth', () => { if (N() === 100) { const i = cells.indexOf(0); if (i >= 0) cells[i] = paint; draw(); } });
     const gb = btn(f.btns, N() === 100 ? 'Tenths grid' : 'Hundredths grid', () => { st.grid = N() === 100 ? 10 : 100; st.shaded = 0; st.shaded2 = 0; gb.textContent = N() === 100 ? 'Tenths grid' : 'Hundredths grid'; setup(); });
     const rb = btn(f.btns, reading ? 'Hide reading' : 'Show reading', () => { reading = !reading; st.rev = {}; rb.textContent = reading ? 'Hide reading' : 'Show reading'; draw(); });
@@ -1872,6 +1881,119 @@
     setup(); tbt();
   }
 
+  /* ================= 25. Function machine: IN, one or more rules, OUT ================= */
+  // input, rules ["× 6"] (or ["+ 2", "× 3"]), output; any of them may be "?" (answer, or answers for more than one right rule)
+  function functionmachine(b, cfg, fresh) {
+    const f = frame(b), st = Object.assign({ input: 4, rules: ['× 3'], output: '?' }, cfg, { rev: {} });
+    const isQ = v => typeof v === 'string' && v.trim() === '?';
+    const r2 = v => Math.round(v * 1000) / 1000;
+    const inv = ops => ops.slice().reverse().map(([o, n]) => [o === '+' ? '-' : o === '-' ? '+' : o === '×' ? '÷' : '×', n]);
+    const opTxt = ops => ops.map(o => (o[0] === '-' ? '−' : o[0]) + ' ' + o[1]).join(' ');
+    function draw() {
+      const rules = (Array.isArray(st.rules) ? st.rules : st.rules != null ? [st.rules] : st.rule != null ? [st.rule] : ['× 3']).slice(0, 3);
+      const rq = rules.map(isQ), iq = isQ(st.input), oq = isQ(st.output) || st.output == null || st.output === '';
+      const ops = rules.map(r => isQ(r) ? null : parseRule(r)), all = ops.every(Boolean) ? [].concat(...ops) : null;
+      const nq = (iq ? 1 : 0) + (oq ? 1 : 0) + rq.filter(Boolean).length;
+      // the value a "?" shows: answers (all the right rules), answer, or worked out
+      const ans = (i, v) => Array.isArray(st.answers) && st.answers.length && nq === 1 ? st.answers.join(' or ') : st.answer != null && nq === 1 ? String(st.answer) : Array.isArray(st.answers) && st.answers[i] != null ? String(st.answers[i]) : v;
+      const iv = num(st.input), ov = num(st.output);
+      const inV = iq ? ans(0, all && fin(ov) ? String(r2(applyRule(inv(all), ov))) : '?') : String(st.input);
+      const outV = oq ? ans(0, all && fin(iv) ? String(r2(applyRule(all, iv))) : '?') : String(st.output);
+      const n = rules.length, BW = 120, MW = Math.min(240, (900 - 2 * BW - 80 - (n + 1) * 46) / n), H = 220, cy = 110;
+      let x = 20, g = '';
+      const box = (key, x0, w, h, v, q, fill) => {
+        const on = !q || shown(st, key), txt = on ? v : '?';
+        const body = R(x0, cy - h / 2, w, h, q ? '#fff' : fill, q && !on ? 'rx="14" stroke-dasharray="10 6"' : 'rx="14"') + T(x0 + w / 2, cy, txt, fitSize(txt, w, 40), q ? (on ? GREEN : ORANGE) : INK);
+        return q ? `<g class="tk-q" data-q="${key}">${body}</g>` : body;
+      };
+      const arrow = x0 => `<path d="M${x0 + 4} ${cy}h30" stroke="${INK}" stroke-width="5"/><path d="M${x0 + 42} ${cy}l-14 -10v20z" fill="${INK}"/>`;
+      g += T(x + BW / 2, cy - 70, 'IN', 24, '#555', 'middle', 400) + box('in', x, BW, 90, inV, iq, '#e6f4ea'); x += BW;
+      rules.forEach((r, i) => {
+        g += arrow(x); x += 46;
+        g += `<rect x="${x}" y="${cy - 62}" width="${MW}" height="124" rx="18" fill="#c9b3f0" stroke="${INK}" stroke-width="4"/>`;
+        const txt = rq[i] ? ans(i, '?') : opTxt(ops[i]) || String(r);
+        g += rq[i] ? box('r' + i, x + 14, MW - 28, 80, txt, true, '#fff') : T(x + MW / 2, cy, txt, fitSize(txt, MW - 20, 40));
+        x += MW;
+      });
+      g += arrow(x); x += 46;
+      g += T(x + BW / 2, cy - 70, 'OUT', 24, '#555', 'middle', 400) + box('out', x, BW, 90, outV, oq, '#fff3c4');
+      f.view.innerHTML = svgOpen(Math.max(900, x + BW + 20), H) + g + '</svg>';
+    }
+    f.view.addEventListener('click', e => { const q = e.target.closest && e.target.closest('[data-q]'); if (!q) return; const k = q.getAttribute('data-q'); st.rev[k] = !st.rev[k]; draw(); });
+    btn(f.btns, 'Show answers', () => { st.all = !st.all; if (!st.all) st.rev = {}; draw(); });
+    fields(f.row, [fld(st, 'input', 'In'), fld(st, 'rules', 'Rules (× 6, + 2)', 'list'), fld(st, 'output', 'Out (? to find)')], () => { st.rev = {}; delete st.answer; delete st.answers; draw(); });
+    draw(); if (fresh) f.set.open = true;
+  }
+
+  /* ================= 26. Factor pairs: every pair that multiplies to n, as an array ================= */
+  function factorpairs(b, cfg, fresh) {
+    const f = frame(b), st = Object.assign({ n: 12 }, cfg, { rev: {} });
+    let cur = -1;
+    const list = () => { const n = clamp(int(st.n, 12), 1, 400), out = []; for (let a = 1; a * a <= n; a++) if (n % a === 0) out.push([a, n / a]); return out; };
+    function draw() {
+      const n = clamp(int(st.n, 12), 1, 400), ps = list(), W = 900;
+      let g = T(W / 2, 30, 'Factor pairs of ' + n, 30);
+      const per = Math.min(ps.length, 4), cw = 200;
+      ps.forEach((p, i) => {
+        const x = W / 2 + ((i % per) - (per - 1) / 2) * cw, y = 85 + Math.floor(i / per) * 60, on = shown(st, 'p' + i);
+        g += `<g class="tk-q" data-q="p${i}"><rect x="${x - 85}" y="${y - 24}" width="170" height="48" rx="10" fill="#fff" stroke="${on ? GREEN : ORANGE}" stroke-width="3"${on ? '' : ' stroke-dasharray="8 5"'}/>` +
+          T(x, y, on ? p[0] + ' × ' + p[1] : '? × ?', 26, on ? GREEN : ORANGE) + '</g>';
+      });
+      let y = 85 + Math.ceil(ps.length / per) * 60;
+      if (cur >= 0 && ps[cur]) {
+        const [r, c] = ps[cur], sp = Math.min(40, 820 / Math.max(r, c), 300 / Math.min(r, c)), rows = Math.min(r, c), cols = Math.max(r, c), ox = (W - cols * sp) / 2;
+        for (let i = 0; i < rows; i++) for (let j = 0; j < cols; j++) g += `<circle cx="${ox + j * sp + sp / 2}" cy="${y + i * sp + sp / 2}" r="${sp * 0.36}" fill="#e63946" stroke="${INK}" stroke-width="1.5"/>`;
+        y += rows * sp + 16;
+        g += T(W / 2, y + 14, rows + (rows === 1 ? ' row of ' : ' rows of ') + cols + ' = ' + n, 26); y += 40;
+      }
+      f.view.innerHTML = svgOpen(W, y + 10) + g + '</svg>';
+      f.out.innerHTML = `<span class="tk-small">How many factor pairs? ${hq(st, 'k', String(ps.length))}</span>`;
+    }
+    f.view.addEventListener('click', e => { const q = e.target.closest && e.target.closest('[data-q]'); if (!q) return; const k = q.getAttribute('data-q'); st.rev[k] = !st.rev[k]; if (st.rev[k] && k[0] === 'p') cur = +k.slice(1); draw(); });
+    tapOut(f.out, st, draw);
+    btn(f.btns, 'Next pair ▶', () => { const ps = list(); const i = ps.findIndex((p, j) => !shown(st, 'p' + j)); if (i >= 0) { st.rev['p' + i] = true; cur = i; } draw(); }, 'tk-main');
+    btn(f.btns, 'Show all', () => { st.all = !st.all; if (!st.all) { st.rev = {}; cur = -1; } draw(); });
+    fields(f.row, [fld(st, 'n', 'Number')], () => { st.rev = {}; cur = -1; draw(); });
+    draw(); if (fresh) f.set.open = true;
+  }
+
+  /* ================= 27. Sorter: tap a card, then tap a box to sort it ================= */
+  // items (numbers or words), groups (box names), sort "ones" (ones digit 0 / 5 / other), "even" (even / odd), or answers [box per item]
+  function sorter(b, cfg, fresh) {
+    const f = frame(b), st = Object.assign({}, cfg, { rev: {} });
+    const RULES = { ones: [['Ones digit 0', 'Ones digit 5', 'Other ones digit'], v => { const d = Math.abs(Math.round(num(v))) % 10; return d === 0 ? 0 : d === 5 ? 1 : 2; }],
+      even: [['Even', 'Odd'], v => Math.abs(Math.round(num(v))) % 2] };
+    const rule = RULES[st.sort] || (!Array.isArray(st.groups) ? RULES.ones : null);
+    const groups = Array.isArray(st.groups) && st.groups.length ? st.groups.slice(0, 4).map(String) : rule ? rule[0] : ['Group 1', 'Group 2'];
+    const items = (Array.isArray(st.items) && st.items.length ? st.items : [15, 20, 35, 40, 52, 65, 70, 83]).slice(0, 16).map(String);
+    const right = i => Array.isArray(st.answers) && st.answers[i] != null ? int(st.answers[i], -1) : rule ? rule[1](items[i]) : -1;
+    let where = items.map(() => -1), sel = null, check = false;
+    function draw() {
+      const card = i => `<button type="button" class="tk-scard${sel === i ? ' sel' : ''}${check && where[i] >= 0 && right(i) >= 0 ? (right(i) === where[i] ? ' ok' : ' no') : ''}" data-card="${i}">${esc(items[i])}</button>`;
+      let h = '<div class="tk-spool" data-box="-1">' + items.map((x, i) => where[i] === -1 ? card(i) : '').join('') + '</div><div class="tk-sboxes">';
+      groups.forEach((gname, k) => { h += `<div class="tk-sbox" data-box="${k}"><div class="tk-sname">${esc(gname)}</div>${items.map((x, i) => where[i] === k ? card(i) : '').join('')}</div>`; });
+      f.view.innerHTML = h + '</div>';
+      const done = where.filter(x => x >= 0).length, ok = where.filter((x, i) => x >= 0 && right(i) === x).length;
+      f.out.innerHTML = check ? `<span class="tk-small">${ok} of ${done} sorted the right way</span>` : '<span class="tk-small">Tap a card, then tap a box</span>';
+    }
+    // tap a card to pick it up; tap a box (or a card in another box) to put it there
+    f.view.addEventListener('click', e => {
+      const c = e.target.closest && e.target.closest('[data-card]'), bx = e.target.closest && e.target.closest('[data-box]');
+      const ci = c ? +c.getAttribute('data-card') : null, bi = bx ? +bx.getAttribute('data-box') : null;
+      if (sel !== null && bi !== null && bi !== where[sel]) { where[sel] = bi; sel = null; }
+      else if (ci !== null) sel = sel === ci ? null : ci;
+      else return;
+      draw();
+    });
+    if (rule || Array.isArray(st.answers)) {
+      btn(f.btns, 'Check', () => { check = !check; draw(); }, 'tk-main');
+      btn(f.btns, 'Sort them all', () => { where = items.map((x, i) => right(i)); check = true; draw(); });
+    }
+    btn(f.btns, 'Start again', () => { where = items.map(() => -1); sel = null; check = false; draw(); });
+    f.set.style.display = 'none';      // the cards come from the problem: nothing to change here
+    draw();
+  }
+
   const X = window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, {
     fingers: ['✋ Fingers', c => open('p-fingers', 'Fingers: tap a finger to show that many', c, fingers, 120, 70)],
     dice: ['🎲 Dice', c => open('p-dice', 'Dice: roll, or tap a dice to change it', c, dice, 140, 80)],
@@ -1905,6 +2027,11 @@
     datatable: ['▦ Table', c => open('p-datatable', 'Table: tap 2 cells to compare', c, datatable, 110, 60)],
     // the coordinate grid is the grid map with axes and no character: xmax / ymax, points [[x, y, "A"]], plot: true (points hidden; tap to plot)
     coordgrid: ['⌗ Coordinate grid', c => { const g = c && c.k ? c : { k: 'coordgrid' }; open('p-gridmap', 'Coordinate grid: tap a point to plot it', Object.assign({ coords: true, char: 'none', cols: g.xmax != null ? g.xmax : (g.size || 10), rows: g.ymax != null ? g.ymax : (g.size || 10), items: g.points }, g), gridmap, 90, 50); }],
+    functionmachine: ['⚙ Function machine', c => open('p-functionmachine', 'Function machine: tap ? to show', c, functionmachine, 100, 80)],
+    factorpairs: ['✖ Factor pairs', c => open('p-factorpairs', 'Factor pairs: tap ? to show a pair', c, factorpairs, 110, 70)],
+    sorter: ['🗂 Sorter', c => open('p-sorter', 'Sorter: tap a card, then tap a box', c, sorter, 100, 70)],
+    // balance: the scale as a balance; left, right (lists of things: cube, apple, teddy, ...)
+    balance: ['⚖ Balance', c => { const g = c && c.k ? c : null; open('p-scale', 'Balance', Object.assign({ k: 'balance' }, g || {}, { mode: 'balance' }), scale, 110, 60); }],
   });
   window.AwsajTools2 = { keys: Object.keys(X), parseRule, applyRule, dotPos, parseRoute, pairs };
 })();

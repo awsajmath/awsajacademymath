@@ -14,7 +14,7 @@ PV = lambda d: {"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": 
 
 WARM4 = [
     calc("9 × 7 =", "63", "Multiply", "fluency"),
-    Wm(wq("Write 45% as a decimal.", None, "45% = {B}"), "0.45", "45% = ___", "Percentages", "last week"),
+    Wm(wq("Write 45/100 as a decimal.", None, "45/100 = {B}"), "0.45", "45/100 = ___", "Decimals", "last week"),
     Wm(wq("Order from smallest to greatest.", None, "0.4 · 0.35 · 0.5") + fr("{B}, {B}, {B}"), "0.35, 0.4, 0.5", "Order 0.4, 0.35, 0.5", "Compare decimals", "last month"),
     calc("5,204 − 1,867 =", "3,337", "Subtract 4-digit numbers", "last term"),
 ]
@@ -83,7 +83,7 @@ L["guide"] = guide(
     dnm="decide the direction first: big unit to small unit gives MORE of them (× 1,000); small to big gives fewer (÷ 1,000).",
     model="A double number line (kg over g) and a conversion table; a place value chart for × and ÷ 1,000.",
     avoid="“Add 3 zeros” or “move the decimal point” (say × 1,000 and use the place value chart); millimeters (next step).",
-    strands=["multiply (fluency)", "percentages (last week)", "compare decimals (last month)", "subtract 4-digit numbers (last term)"],
+    strands=["multiply (fluency)", "decimals (last week)", "compare decimals (last month)", "subtract 4-digit numbers (last term)"],
     checks=["6 × 1,000 = 6,000.", "4,000 ÷ 1,000 = 4.", "1 m = 100 cm."],
     gate="if × and ÷ 1,000 are not secure, practice on a place value chart first: each digit moves 3 places.",
     vocab=[("kilogram (kg)", "1,000 grams"), ("kilometer (km)", "1,000 meters"), ("convert", "change units: 1 kg = 1,000 g")],

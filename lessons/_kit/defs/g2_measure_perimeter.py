@@ -49,7 +49,7 @@ L = dict(
         dict(wide=True, prompt="Read the rulers. Find the perimeter.", svg=rect_rulers(5, 3), work=fr("Perimeter = {B} cm"), a="16 cm (5 + 3 + 5 + 3)",
              notes="Partners: A reads the bottom ruler (5 cm), B reads the side ruler (3 cm). Both say “5, 3, 5, 3”. 16 cm."),
         dict(prompt="Use your ruler. Measure each side of a sticky note. Find the perimeter.", work=frs("Side: {B} cm", "Side: {B} cm", "Perimeter: {B} cm"),
-             a="A 7.5 cm sticky note: about 8 cm each side, 32 cm (answers vary).",
+             a="A small sticky note: about 8 cm each side, 8 + 8 + 8 + 8 = 32 cm (answers vary).",
              notes="Model 0 at the corner. Students measure 2 sides, then say: “Opposite sides are the same.” Add all 4 sides."),
         dict(prompt="Tiny measures a rectangle. Tiny says the top is 8 cm and the bottom is 6 cm. Can Tiny be right? Explain.",
              work=yes_no() + lines(1), a="No. Opposite sides of a rectangle are equal. Measure again.",

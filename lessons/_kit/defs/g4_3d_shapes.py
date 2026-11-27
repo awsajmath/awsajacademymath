@@ -16,7 +16,7 @@ S3 = lambda *n: {"k": "shapes3d", "shapes": list(n)}
 WARM4 = [
     calc("7 × 12 =", "84", "Multiplication", "fluency"),
     Wm(wq("Is the angle acute or obtuse?", angle(130, R=80), pick("acute", "obtuse")), "obtuse", "Is a 130° angle acute or obtuse?", "Angles", "last week"),
-    calc("0.7 + 0.2 =", "0.9", "Decimals", "last month"),
+    calc("7/10 + 20/100 =", "90/100", "Fractions", "last month"),
     calc("4,560 + 2,380 =", "6,940", "Addition", "last term"),
 ]
 
@@ -87,7 +87,7 @@ L["guide"] = guide(
     dnm="count what you cannot see (dashed edges, the back and bottom). Curved surfaces: a sphere has 0 edges and 0 vertices.",
     model="Real solids to hold, with stickers on faces as they are counted; pictures with hidden edges dashed.",
     avoid="Counting only what the picture shows. Mixing up an edge (a line) and a vertex (a point).",
-    strands=["multiplication (fluency)", "angles (last week)", "decimals (last month)", "addition (last term)"],
+    strands=["multiplication (fluency)", "angles (last week)", "fractions (last month)", "addition (last term)"],
     checks=["The shape is a cube.", "A pentagon has 5 sides.", "Each face of a cube is a square."],
     gate="if the 3D shape names or 2D face names are not secure, run the TA pre-teach (name and handle the solids) first.",
     vocab=[("face", "a flat surface of a 3D shape"), ("edge", "where 2 faces meet"), ("vertex", "a corner where edges meet")],

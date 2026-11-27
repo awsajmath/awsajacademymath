@@ -86,7 +86,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Count the tens and the ones.", svg=nc(b10(17, s=48)), work=big("10 + {B} = {B}"), a="10 + 7 = 17"),
-        dict(wide=True, prompt="Find the number on the rekenrek. Circle the word.", svg=rek20(16), work=mc(["sixty", "sixteen", "six"]), a="b) sixteen (16)"),
+        dict(wide=True, prompt="Find the number on the rekenrek. Circle the word.", svg=rek20(19), work=mc(["ninety", "nineteen", "nine"]), a="b) nineteen (19)"),
         dict(prompt="Sam has 1 bundle of 10 straws and 7 more. Tiny says: “That is ten seven.” Circle True or False. Explain.",
              svg=nc(bundles(1, 7, s=1.8)), work=TF + fr("The number is {B}."), a="False. 1 ten and 7 ones is seventeen: 17."),
         dict(prompt="Add. Write the answer in the column.", svg=colsum(10, 4, "+"), a="14 (1 ten and 4 ones)"),
@@ -107,8 +107,8 @@ L = dict(
              work=fr("{B} dirhams"), a="18 dirhams (10 + 5 = 15; 15 + 3 = 18)", multistep=True),
     ],
     exit=[
-        dict(wide=True, prompt="Count. Use the full ten frame first.", svg=nc(tfn(13, cell=80, per=1)), work=big("10 + {B} = {B}"),
-             a="10 + 3 = 13"),
+        dict(wide=True, prompt="Count. Use the full ten frame first.", svg=nc(tfn(11, cell=80, per=1)), work=big("10 + {B} = {B}"),
+             a="10 + 1 = 11"),
         dict(wide=True, prompt="Write the numbers in numerals.", work=frs("fifteen = {B}", "eighteen = {B}"), a="15; 18"),
     ],
 )
@@ -134,11 +134,11 @@ L["guide"] = guide(
     ido_watch=["<b>Counts every counter from 1:</b> “The top frame is full. Start at 10 and count on.”",
                "<b>Writes 61 for sixteen:</b> “We write the ten first: 1, then 6 ones.”"],
     talk="Partner A builds a teen on the rekenrek. Partner B says “There is 1 ten and ___ ones. The number is ___.” Then swap.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “1 ten and 7 ones. We say seventeen.”", "<b>Circles sixty:</b> “Sixty is 6 tens. Count the beads.”"],
+    wedo_watch=["<b>Agrees with Tiny:</b> “1 ten and 7 ones. We say seventeen.”", "<b>Circles ninety:</b> “Ninety is 9 tens. Count the beads.”"],
     stuck="Fill a ten frame to 10 first, then count on the extra ones aloud.",
     indep="Check every child's first ★ problem within 2 minutes. Ten frames, base 10 and a 0 to 20 track on every table. Read each problem aloud.",
     skip="Protect: count to 20, a teen as 1 ten and ones, numeral and word. Leave Tiny's 2 tens (★★★) and the dirham problem until teens are secure.",
-    exits=["1 full ten frame and 3: 1 ten and 3 ones, 13.", "fifteen = 15, eighteen = 18."],
+    exits=["1 full ten frame and 1: 1 ten and 1 one, 11.", "fifteen = 15, eighteen = 18."],
     show="Show Tiny's 2 ten rods: “Tiny says this is 2. What is the mistake?” (Each rod is a ten: 20.)",
     stems="“There is 1 ten and ___ ones.” “The number is ___.” “___ in words is ___.” “It is seventeen, not ten seven.”",
     support="Ten frames and counters, base 10, a 20-bead rekenrek, bundles of straws, a 0 to 20 number track, numeral and word cards.",
@@ -177,8 +177,8 @@ attach(L, {
         N("In this problem we count base 10.", "The rod is 1 ten. 7 single cubes are 7 ones. 1 ten and 7 ones is 17.", ["Touch the rod: 10.", "Count on the cubes: 11 ... 17.", "Write 17."],
           "Frame: “There is 1 ten and ___ ones.”", "Lay 10 single cubes next to the rod: the same length.", "Counting the rod as 1. Response: “The rod is a ten.”",
           tools=[BUN(1, 7)]),
-        N("In this problem we read a rekenrek.", "The top row is all across: 10. The bottom row has 6: 16, sixteen.", ["Top row: 10.", "Bottom row: 6.", "16 is sixteen."],
-          "Say all 3 words. Which one matches 16?", "Use a real rekenrek: push the beads across.", "Circling sixty. Response: “Sixty is 6 tens.”", tools=[REK(16)]),
+        N("In this problem we read a rekenrek.", "The top row is all across: 10. The bottom row has 9: 19, nineteen.", ["Top row: 10.", "Bottom row: 9.", "19 is nineteen."],
+          "Say all 3 words. Which one matches 19?", "Use a real rekenrek: push the beads across.", "Circling ninety. Response: “Ninety is 9 tens.”", tools=[REK(19)]),
         N("In this problem we check what Tiny says.", "1 bundle is 1 ten. 7 straws are 7 ones. We say seventeen, not ten seven.", ["Count the bundle: 10.", "Count on: 17.", "Circle False."],
           "Frame: “It is seventeen, not ten seven.”", "Real straws: 1 bundle and 7 more.", "Circling True. Response: “What do we call 1 ten and 7 ones?”",
           tools=[BUN(1, 7)]),
@@ -209,9 +209,114 @@ attach(L, {
           tell="“2 steps: add, then add again.”", tools=[{"k": "coins", "coins": [10, 5, 1, 1, 1]}], reveals="Plans a 2-step problem."),
     ],
     "exit": [
-        N("In this problem we show a teen as 1 ten and ones.", "Full frame 10, 3 more: 13.", ["Full frame: 10.", "Count on: 13."], "Read the question aloud.",
-          "Read aloud; no prompting.", "Writing 31. Note it.", reveals="A teen as 1 ten and ones."),
+        N("In this problem we show a teen as 1 ten and ones.", "Full frame 10, 1 more: 11.", ["Full frame: 10.", "Count on: 11."], "Read the question aloud.",
+          "Read aloud; no prompting.", "Writing 1 or 2. Note it.", reveals="A teen as 1 ten and ones.", tools=[TF20(11)]),
         N("In this problem we write numerals.", "fifteen is 15, eighteen is 18.", ["Read each word.", "Write the numeral."], "Read the words aloud.",
           "Read aloud.", "Writing 51 or 81. Note it.", reveals="Reads teen words and writes the ten first."),
     ],
 })
+
+# ---------------------------------------------------------------- 26 Nov: support cards, warm-up guides
+from lessons import _gd as _gd_s
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+SUPPORT = {
+    "prereq": [
+        S(["Lay number cards 5 to 10 in a row.", "Turn over 7 and 9.", "Count along: 5, 6 ... say the hidden card.", "Turn it to check."],
+          ["Draw 6 squares in a row.", "Write 5, 6, 8, 10 in them.", "Say each number as you point. Write the gaps."],
+          "“Each number is 1 more. After 6 comes 7.”", [TRK(5, 10, [7, 9]), {"k": "numcards", "from": 5, "to": 10, "hide": [7, 9]}]),
+        S(["Make a tower of 14 cubes.", "Add 1 more cube.", "Count the tower: 15."], ["Draw a number track 13, 14, ___.", "Draw a jump of 1 from 14.", "Write 15."],
+          "“After means 1 more. 14 and 1 more is 15.”", [TRK(10, 20, [15]), {"k": "numberline", "from": 10, "to": 20, "jumps": [[14, 15, "+1"]]}]),
+        S(["Read the word card “seven”.", "Count 7 cubes, one for each number.", "Match the card 7 to the cubes."], ["Draw 7 dots: 5 in a row, then 2.", "Write 7 under the dots."],
+          "“Seven is the name. 7 is how we write it.”", [{"k": "fingers", "n": 7}, {"k": "tenframe", "count": 7}]),
+    ],
+    "ido": [
+        S(["Build a cube tower for 11.", "Add 1 cube: say 12.", "Keep adding 1 cube to 19.", "Stop on 13, 15, 18 and write them."],
+          ["Draw the track 11 to 19.", "Draw a small jump of 1 over each square.", "Write the missing numbers."],
+          "“Each jump is 1 more. The teens grow by 1 each time.”", [TRK(11, 19, [13, 15, 18]), {"k": "numberline", "from": 10, "to": 20, "marks": [13, 15, 18]}]),
+        S(["Put 6 counters on the dice dots.", "Count them: 6.", "Hold up the card 6 and the word card six."], ["Draw 6 dots in 2 rows of 3.", "Write 6 under them.", "Copy the word six from the card."],
+          "“6 and six name the same amount: these 6 dots.”", [{"k": "dice", "n": 1, "value": 6}, {"k": "dotcards", "n": 6}]),
+        S(["Fill a ten frame with 10 counters.", "Put 8 counters on a second frame.", "Touch the full frame: say 10.", "Count on 8: 11 ... 18."],
+          ["Draw 2 ten frames.", "Fill the first frame. Draw 8 dots in the second.", "Write 10 + 8 = 18 under them."],
+          "“The full frame is 10. We count on from 10, so we do not count it again.”", [TF20(18), REK(18)]),
+    ],
+    "wedo": [
+        S(["Take 1 ten rod and 7 one cubes.", "Lay 10 cubes next to the rod: same length.", "Say 10, then count on 11 ... 17."],
+          ["Draw a long stick for the ten.", "Draw 7 small squares for the ones.", "Write 10 + 7 = 17."],
+          "“The rod is 10 ones stuck together. 1 ten and 7 ones is 17.”", [BUN(1, 7), {"k": "tenframe", "count": 10, "frames": 2, "count2": 7}]),
+        S(["Use a real rekenrek.", "Push 10 beads on the top row.", "Push 9 beads on the bottom row.", "Say 10, then count on to 19."],
+          ["Draw 2 ten frames.", "Fill 1 frame and 9 squares.", "Write 19 and the word nineteen."],
+          "“Nineteen is 1 ten and 9 ones. Ninety is 9 tens.”", [REK(19), TF20(19)]),
+        S(["Make 1 bundle of 10 straws.", "Put 7 straws next to it.", "Count: 10, then 11 ... 17.", "Say “seventeen”, not ten seven."],
+          ["Draw a bundle with a band.", "Draw 7 single straws.", "Write 17 = 1 ten and 7 ones."],
+          "“1 ten and 7 ones has a name: seventeen.”", [BUN(1, 7), TF20(17)]),
+        S(["Show 10 as 1 full ten frame.", "Add 4 counters on a new frame.", "Count on from 10: 14."], ["Draw a tens and ones chart.", "Draw 1 stick under tens, 4 dots under ones.", "Write 14."],
+          "“There are 0 ones and 4 ones: 4 ones. 1 ten stays 1 ten.”", [COL("+", 10, 4), TF20(14)]),
+    ],
+    "youdo": [
+        S(["Lay number cards 9 to 15 in order.", "Turn over 9, 12, 13 and 15.", "Count along and say each hidden card."],
+          ["Draw a number line 8 to 16.", "Draw jumps of 1.", "Write the missing numbers."], "“Each step is 1 more.”",
+          [TRK(9, 15, [9, 12, 13, 15]), {"k": "numcards", "from": 9, "to": 15, "hide": [9, 12, 13, 15]}]),
+        S(["Fill a ten frame.", "Put 3 counters on a second frame.", "Say 10, then 11, 12, 13."], ["Draw the full frame as a box with 10.", "Draw 3 dots.", "Write 13."],
+          "“The full frame is 10, so count on: 11, 12, 13.”", [TF20(13), REK(13)]),
+        S(["Make 16 with 1 rod and 6 cubes.", "Take away the 6 cubes.", "What is left? 1 rod: 10."], ["Draw 1 stick and 6 dots.", "Cross out the 6 dots.", "Write 10."],
+          "“We take away the 6 ones. The ten is still there.”", [COL("-", 16, 6), BUN(1, 6)]),
+        S(["Take 1 rod and 5 cubes.", "Lay the rod: say 10.", "Count on the cubes: 11 ... 15."], ["Draw 1 stick and 5 small squares.", "Write 10 + 5 = 15."],
+          "“The rod is 10. 5 more ones make 15.”", [BUN(1, 5), TF20(15)]),
+        S(["Build 14: 1 full frame and 4 counters.", "Read each card. Hold it by the frames.", "Keep the cards that match."], ["Draw 1 stick and 4 dots.", "Draw 4 sticks and 1 dot for 41.", "Compare the 2 pictures."],
+          "“41 has 4 tens. 14 has 1 ten. They are not the same.”", [TF20(14), BUN(1, 4)]),
+        S(["Fill 1 ten frame.", "Put 2 counters on the next frame.", "Count on: 11, 12."], ["Draw 2 ten frames.", "Fill one. Draw 2 dots in the other.", "Write 12."],
+          "“1 full frame is 10. 2 more makes 12.”", [TF20(12), REK(12)]),
+        S(["Take 2 ten rods.", "Lay 10 cubes by each rod.", "Count in 10s: 10, 20."], ["Draw 2 sticks.", "Write 10 under each stick.", "Write 20."],
+          "“Each rod is worth 10, not 1. 2 tens is 20.”", [BUN(2, 0), TF20(20)]),
+        S(["Use coins: one 10 dh and one 5 dh.", "Count: 10, 15 dirhams.", "Add 3 coins of 1 dh: 16, 17, 18."], ["Draw a number line 10 to 20.", "Jump 5 from 10 to 15.", "Jump 3 from 15 to 18."],
+          "“2 steps: add 5, then add 3. She has 18 dirhams.”",
+          [{"k": "coins", "coins": [10, 5, 1, 1, 1]}, {"k": "numberline", "from": 10, "to": 20, "jumps": [[10, 15, "+5"], [15, 18, "+3"]]}]),
+    ],
+    "exit": [
+        S(["Fill a ten frame.", "Put 1 counter on the next frame.", "Say 10, then 11."], ["Draw a full frame and 1 dot.", "Write 10 + 1 = 11."],
+          "“1 ten and 1 one is 11, eleven.”", [TF20(11)]),
+        S(["Read the word card fifteen.", "Build it: 1 rod and 5 cubes.", "Do the same for eighteen."], ["Draw 1 stick and 5 dots: 15.", "Draw 1 stick and 8 dots: 18."],
+          "“Teen words say the ones first, but we write the ten first.”", [BUN(1, 5), BUN(1, 8)]),
+    ],
+}
+for _sec, _lst in SUPPORT.items():
+    assert len(_lst) == len(L[_sec]), (_sec, len(_lst), len(L[_sec]))
+    for _p, _s in zip(L[_sec], _lst):
+        _p["guide"] = _p["guide"] + _gd_s(support=_s)
+
+L["warm4_guides"] = [
+    _gd_s(intro="In this box we add 4 and 3.", steps=["Start at 4.", "Count on 3: 5, 6, 7.", "Write 7."],
+          point="Adding is putting 2 parts together. We count on from 4 because the 4 is already there.",
+          ell="Frame: “4 and 3 more is ___.”", tier2="Show 4 fingers, then 3 more, and count all.", watch="Writing 6 (counting 4 again). Response: “Start after 4: 5, 6, 7.”",
+          tools=[{"k": "tenframe", "count": 7}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[4, 7, "+3"]]}],
+          support=S(["Make a row of 4 red cubes.", "Add 3 blue cubes.", "Count all: 7."], ["Draw 4 dots and 3 dots.", "Draw a ring around all 7."],
+                    "“4 and 3 more makes 7 altogether.”", [{"k": "counters", "n": 7}, {"k": "partwhole", "whole": 7, "parts": [4, 3]}])),
+    _gd_s(intro="In this box we count counters on a ten frame.", steps=["Count the top row: 5.", "Count on the bottom row: 6, 7, 8.", "Write 8."],
+          point="The top row is 5, so we count on from 5. The last number we say tells how many.",
+          ell="Frame: “There are ___ counters.”", tier2="Touch each counter as you count.", watch="Counting the empty squares. Response: “Count only the counters.”",
+          tools=[{"k": "tenframe", "count": 8}],
+          support=S(["Put 8 counters on a ten frame.", "Touch and count each one.", "Say the last number: 8."], ["Draw a ten frame.", "Draw 5 dots on top, 3 below.", "Write 5 and 3 is 8."],
+                    "“A full row is 5. 5 and 3 more is 8.”", [{"k": "tenframe", "count": 8}, {"k": "counters", "n": 8, "rows": 5}])),
+    _gd_s(intro="In this box we find 1 more than 9.", steps=["Read 7, 8, 9.", "Say the next number.", "Write 10."],
+          point="1 more is the next number when we count. After 9 comes 10: a full ten frame.",
+          ell="Frame: “1 more than 9 is ___.”", tier2="Point along a number track.", watch="Writing 8. Response: “1 more is bigger. Count on.”",
+          tools=[{"k": "numbertrack", "from": 7, "to": 10, "hide": [10]}],
+          support=S(["Make a tower of 9 cubes.", "Add 1 cube.", "Count: 10."], ["Draw 9 dots on a ten frame.", "Draw 1 more dot.", "The frame is full: 10."],
+                    "“9 and 1 more fills the frame. That is 10.”", [{"k": "tenframe", "count": 9}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[9, 10, "+1"]]}])),
+    _gd_s(intro="In this box we compare 6 and 9.", steps=["Make 2 towers: 6 and 9.", "Which is taller?", "Circle 9."],
+          point="The greater number has more. 9 comes after 6 when we count, so 9 is greater.",
+          ell="Frame: “___ is greater than ___.”", tier2="Build the 2 towers side by side.", watch="Circling 6. Response: “Which tower has more cubes?”",
+          tools=[{"k": "compare", "a": 6, "b": 9}],
+          support=S(["Build a tower of 6 cubes and a tower of 9.", "Stand them side by side.", "The taller tower is greater: 9."], ["Draw a number line 0 to 10.", "Mark 6 and 9.", "9 is further along: greater."],
+                    "“9 has 3 more than 6, so 9 is greater.”", [{"k": "compare", "a": 6, "b": 9}, {"k": "numberline", "from": 0, "to": 10, "marks": [6, 9]}])),
+]
+
+# warm-up notes: render_site reads each warm4 box guide
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

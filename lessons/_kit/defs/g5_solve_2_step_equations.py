@@ -17,7 +17,7 @@ GRID = {"k": "grid", "cols": 12, "rows": 8}
 WARM4 = [
     calc("7 × 9 =", "63", "Multiplication facts", "fluency"),
     Wm(wq("a = 5. Find the value of 3a + 2.") + fr("3a + 2 = {B}"), "17", "a = 5. Find the value of 3a + 2.", "Substitution", "last week"),
-    Wm(wq("Find 25% of 80.") + fr("{B}"), "20", "Find 25% of 80.", "Percentages", "last month"),
+    Wm(wq("Find 1/4 of 80.") + fr("{B}"), "20", "Find 1/4 of 80.", "Fractions", "last month"),
     calc("2.4 × 3 =", "7.2", "Multiply decimals", "last term"),
 ]
 
@@ -82,7 +82,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will solve 2-step equations. We undo the + or − first, then the × or ÷."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, letter cubes and counters for box 2, a 100 bar in 4 parts for box 3 and a place value chart for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, letter cubes and counters for box 2, a bar of 4 parts for box 3 and a place value chart for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 2 · Step 8 · Solve 2-step equations"
 L["guide_url"] = "https://drive.google.com/file/d/1j_Mz85wWZ_EwqTmll52KerHUrlGyNO3H/view"
@@ -91,7 +91,7 @@ L["guide"] = guide(
     dnm="undo the last operation first and keep the equation balanced (same to both sides). Say “subtract 2 from both sides”, never “move the 2 over”.",
     model="A level balance with letter cubes and counters, cups hiding equal counters, then an equation bar model beside the written steps.",
     avoid="Jumping to a rule with no model; dividing before subtracting; negative answers.",
-    strands=["multiplication facts (fluency)", "substitution (last week)", "percentages (last month)", "multiply decimals (last term)"],
+    strands=["multiplication facts (fluency)", "substitution (last week)", "fractions of amounts (last month)", "multiply decimals (last term)"],
     checks=["a + 4 = 20, so a = 16.", "3a = 30, so a = 10.", "− 5 undoes + 5."],
     gate="if 1-step equations are not secure, stay there. Build 2 cups and 7 counters on one pan, 11 counters on the other, and undo one step at a time.",
     vocab=[("equation", "2 sides that are equal, with an = sign"), ("inverse", "the opposite operation: − undoes +, ÷ undoes ×"),

@@ -27,7 +27,7 @@ def lab(sets, labels, **k):
 
 
 WARM4 = [
-    Wm(wq("Count the cubes.", towers(6, s=34, cols=("#3f9b3a",)), "{B}"), "6", "Count the cubes.", "Counting", "fluency"),
+    Wm(wq("Count the cubes.", towers(6, s=46, cols=("#3f9b3a",)), "{B}"), "6", "Count the cubes.", "Counting", "fluency"),
     Wm(wq("Circle the <b>circle</b>.", None) + vis(svg.side_by_side(svg._svg(90, 90, f'<rect x="5" y="5" width="80" height="80" fill="#2f6fd1" stroke="{INK}" stroke-width="2"/>'),
                                                                    svg._svg(90, 90, f'<circle cx="45" cy="45" r="40" fill="#d62828" stroke="{INK}" stroke-width="2"/>'),
                                                                    svg._svg(96, 90, f'<polygon points="48,5 92,85 4,85" fill="#3f9b3a" stroke="{INK}" stroke-width="2"/>'), gap=40)),
@@ -214,8 +214,96 @@ attach(L, {
     ],
     "exit": [
         N("In this problem we compare 1 note and 3 notes.", "10 riyals is more than 3 riyals.", ["A: 10.", "B: 1, 2, 3.", "Circle A."],
-          "Read the question aloud.", "Read aloud; no prompting.", "Circling B (more notes). Note it for tomorrow.", reveals="A: compares by value."),
+          "Read the question aloud.", "Read aloud; no prompting.", "Circling B (more notes). Note it for tomorrow.", reveals="A: compares by value.", tools=[BILLS(10), BILLS(1, 1, 1)]),
         N("In this problem we order the notes.", "Order by the numbers: 1, 10, 50.", ["Find the smallest.", "Write 1, 10, 50."],
-          "Read the question aloud.", "Read aloud.", "Writing 10, 1, 50. Note it.", reveals="1, 10, 50."),
+          "Read the question aloud.", "Read aloud.", "Writing 10, 1, 50. Note it.", reveals="1, 10, 50.", tools=[BILLS(50, 1, 10)]),
     ],
 })
+
+# ---------- Visual / concrete support cards + warm-up wording and tools (QA qw1, 26 Nov additions) ----------
+from lessons import _gd
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+        for p, c in zip(L[sec], lst):
+            kw = dict(getattr(p["guide"], "kw", {}) or {}); kw["support"] = c; p["guide"] = gd(**kw)
+
+
+def NAME(v):
+    return S([f"Hold a play QR {v} note.", "Put a finger on the number.", f"Put {v} cubes on it to show its value." if v <= 10 else f"Find {v} on a number line."],
+             [f"Trace the number on the note: {v}.", f"Say: “QR {v} is {v} riyals.”"], f"“This is a QR {v} note.”", [BILLS(v), {"k": "counters", "n": v} if v <= 10 else {"k": "numberline", "from": 0, "to": v, "step": 10}])
+
+
+def COUNT(v, mix):
+    n = mix.count(v)
+    return S([f"Sort the play notes into piles by number.", f"Count the QR {v} pile: {n}."], [f"Put a tick on each QR {v} note.", f"Count the ticks: {n}."],
+             f"“Only the QR {v} notes. There are {n}.”", [BILLS(*mix)])
+
+
+def MORE(a, b, ask="more"):
+    hi, lo = max(a, b), min(a, b)
+    pick = hi if ask == "more" else lo
+    return S([f"Put {lo} cubes on the QR {lo} note. Find {hi} on a number line for the QR {hi} note." if hi > 10 else f"Build towers: {a} cubes and {b} cubes.",
+              f"The QR {pick} note is worth {ask}."],
+             [f"Read the numbers: {a} and {b}.", f"Find both on a number line: {hi} is further along.", "Look at the number, not the paper size."],
+             f"“{hi} is greater than {lo}. QR {pick} is worth {ask}.”", [BILLS(a, b), {"k": "compare", "a": a, "b": b}])
+
+
+def ORDER(vals, first="smallest"):
+    srt = sorted(vals, reverse=(first == "greatest"))
+    return S(["Put the play notes on the table.", f"Find the {first} and put it first: {srt[0]}.", "Then the next, and the next: " + ", ".join(map(str, srt)) + "."],
+             [f"Find each number on a 0 to 50 number line.", f"Write them in order, {first} first: " + ", ".join(map(str, srt)) + "."],
+             "“Order by the number on each note.”", [BILLS(*vals), {"k": "numberline", "from": 0, "to": 50, "step": 10, "marks": vals}])
+
+
+SAME = S(["Put 5 cubes on each QR 5 note and 10 cubes on the QR 10 note.", "Stand the cubes in towers: 5 + 5 is as tall as 10."],
+         ["Count the QR 5 notes in 5s: 5, 10.", "The QR 10 note is 10. The same."], "“2 QR 5 notes are the same as 1 QR 10 note.”", [BILLS(5, 5, 10), {"k": "fingers", "n": 10}])
+
+_support(L, {
+    "prereq": [S(["Build towers of 5 and 10 cubes.", "The taller tower is 10: greater."], ["Find 5 and 10 on a number line.", "10 is further along."], "“10 is greater than 5.”",
+                 [{"k": "compare", "a": 5, "b": 10}, {"k": "numberline", "from": 0, "to": 10}]),
+               S(["Show 1 hand: 5. Add a hand each time: 10, 15, 20."], ["Point to 5, 10, 15 on a hundred square.", "Jump 5 more: 20."], "“Each jump is 5.”",
+                 [{"k": "hundred", "multiples": 5, "window": [1, 30]}, {"k": "fingers", "n": 10}]),
+               S(["Find 10 and 50 on a floor number line.", "10 comes first: smaller."], ["Point to 10 and 50 on a number line.", "10 is nearer to 0."], "“10 is smaller than 50.”",
+                 [{"k": "compare", "a": 50, "b": 10}, {"k": "numberline", "from": 0, "to": 50, "step": 10}])],
+    "ido": [NAME(10), COUNT(5, [5, 10, 5, 1, 5]), MORE(5, 50)],
+    "wedo": [ORDER([10, 1, 50, 5]), SAME, SAME, COUNT(10, [10, 5, 10, 1, 10, 10])],
+    "youdo": [S(["Hold up each play note and read it.", "Find the one that says 50."], ["Put a finger on each number: 5, 50, 10.", "Circle the 50."], "“Read the number on each note.”", [BILLS(5, 50, 10)]),
+              NAME(5), COUNT(1, [1, 5, 1, 1]), MORE(10, 50), MORE(10, 1, "less"), ORDER([5, 50, 1], "greatest"),
+              S(["Lay out play notes: QR 1, 5, 10, 50.", "Look for a note with 30. There is none."], ["Read each note in the picture: 1, 5, 10, 50.", "No 30: circle no."],
+                "“Riyal notes are QR 1, 5, 10, 50, 100, 200 and 500.”", [BILLS(1, 5, 10, 50)]), SAME],
+    "exit": [S(["Put 10 cubes on the QR 10 note and 1 cube on each QR 1 note.", "Build 2 towers: 10 and 3. A is taller."], ["Count B: 1, 2, 3 riyals.", "10 is greater than 3."],
+               "“1 note can be worth more than 3 notes.”", [BILLS(10), BILLS(1, 1, 1)]), ORDER([50, 1, 10])],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="Count the cubes.", steps=["Touch each cube once.", "Say one number for each cube.", "Write 6."],
+        point="The last number we say tells how many.", ell="Frame: “There are 6 cubes.”", tier2="Count real cubes in a tower.",
+        watch="Counting a cube twice. Response: “Touch each one once.”", tools=[{"k": "counters", "n": 6}],
+        support=S(["Build a tower of 6 cubes.", "Take each cube off as you count it."], ["Put a dot on each cube as you count."], "“Touch, then say the number.”",
+                  [{"k": "tenframe", "count": 6}])),
+    _gd(intro="Find the circle.", steps=["Look at each shape.", "A circle is round with no corners.", "Circle it."],
+        point="A circle is round. It has no straight sides and no corners.", ell="Frame: “This is a circle. It is round.”",
+        tier2="Hold a real round plate.", watch="Circling the square. Response: “Does it have corners?”",
+        tools=[{"k": "shapes2d", "shapes": ["square", "circle", "triangle"]}],
+        support=S(["Feel a round plate, a square block and a triangle.", "Find the one with no corners."], ["Put a dot on every corner of each shape. The circle has none."],
+                  "“Round, no corners: a circle.”", [{"k": "shapes2d", "shape": "circle"}])),
+    _gd(intro="What number is the arrow on?", steps=["Start at 10.", "Count each mark: 11, 12, 13, 14.", "Write 14."], point="Each mark on the line is the next number.",
+        ell="Frame: “The arrow is on 14.”", tier2="Put a finger on 10 and step along.", watch="Writing 15 (counts the 10). Response: “Start at 10, then step.”",
+        tools=[{"k": "numberline", "from": 10, "to": 20, "marks": [{"at": 14, "show": "?"}], "answer": 14}],
+        support=S(["Walk along a floor number line from 10.", "Stop at the arrow: 14."], ["Write the numbers under the marks: 10, 11, 12, 13, 14."], "“Count the steps from 10.”",
+                  [{"k": "numbertrack", "from": 10, "to": 20, "marker": 14}])),
+    _gd(intro="Which number is greater: 19 or 23?", steps=["Find 19 and 23 on a number line.", "23 comes later.", "Circle 23."],
+        point="23 has 2 tens; 19 has 1 ten. 23 is greater.", ell="Frame: “23 is greater than 19.”", tier2="Build both with bundles of 10.",
+        watch="Circling 19 (sees the 9). Response: “How many tens in each?”", tools=[{"k": "compare", "a": 19, "b": 23}, {"k": "numbertrack", "from": 15, "to": 25}],
+        support=S(["Build 19 and 23 with bundles of 10 straws.", "23 has 2 bundles: greater."], ["Find 19 and 23 on a number track.", "23 is further along."],
+                  "“23 comes after 19, so 23 is greater.”", [{"k": "bundles", "tens": 2, "ones": 3}, {"k": "compare", "a": 19, "b": 23}])),
+]

@@ -20,7 +20,7 @@ WARM4 = [
        "Translation", "last week"),
     Wm(wq("An angle is 120°. Circle its type.", None, None) + choices(["acute", "right", "obtuse"]), "obtuse", "120°: acute, right or obtuse?",
        "Angles", "last month"),
-    Wm(wq("Write 25% as a decimal.", None, "{B}"), "0.25", "25% as a decimal?", "Percentages", "last month"),
+    Wm(wq("Write 25/100 as a decimal.", None, "{B}"), "0.25", "25/100 as a decimal?", "Decimals", "last month"),
 ]
 
 L = dict(
@@ -93,7 +93,7 @@ L["guide"] = guide(
     dnm="2 equal parts are not enough: the halves must be mirror images (fold test). Look for horizontal and diagonal lines, not only vertical. Keep looking after the first line.",
     model="Fold a paper shape or put a mirror on the line; on a grid, count the squares from the line on each side.",
     avoid="Reflecting a shape across a line (next step). Saying “it looks even”. “Mirror line” (say line of symmetry).",
-    strands=["multiply (fluency)", "translation (last week)", "angles (last month)", "percentages (last month)"],
+    strands=["multiply (fluency)", "translation (last week)", "angles (last month)", "decimals (last month)"],
     checks=["A vertical line of symmetry on a square.", "Knows vertical.", "A hexagon has 6 sides."],
     gate="if students only look for a vertical line, fold a paper square both ways (then corner to corner) before the lesson.",
     vocab=[("line of symmetry", "folds a shape into 2 matching halves"), ("vertical", "straight up and down"), ("horizontal", "straight across, side to side")],
@@ -276,10 +276,10 @@ L["warm4_guides"] = [
          tools=[{"k": "angle", "deg": 120}],
          support=SP(["Open 2 rulers to a right angle.", "Open them wider to 120°.", "Wider than a right angle: obtuse."], ["Draw a right angle.", "Draw a wider angle next to it."], "“More than a right angle is obtuse.”",
                     [{"k": "angle", "deg": 120}])),
-    _gd0(intro="In this box we write 25% as a decimal.", steps=["25% means 25 out of 100.", "25 hundredths.", "Write 0.25."],
-         point="Percent means out of 100. 25 out of 100 is 25 hundredths, 0.25.",
-         ell="Frame: “25% is 25 out of 100. It is ___.”", tier2="Shade 25 squares on a hundred grid.", watch="Writing 25.0 or 2.5. Response: “25 out of 100: how many hundredths?”",
+    _gd0(intro="In this box we write 25/100 as a decimal.", steps=["25/100 means 25 out of 100.", "25 hundredths.", "Write 0.25."],
+         point="25/100 is 25 out of 100: 25 hundredths, 0.25.",
+         ell="Frame: “25/100 is 25 hundredths. It is ___.”", tier2="Shade 25 squares on a hundred grid.", watch="Writing 25.0 or 2.5. Response: “25 out of 100: how many hundredths?”",
          tools=[{"k": "decimalgrid", "shaded": 25}],
-         support=SP(["Take a hundred grid.", "Shade 25 squares.", "25 of 100 squares: 0.25."], ["Draw a 10 by 10 grid.", "Shade 2 columns and 5 squares."], "“Percent means out of 100.”",
+         support=SP(["Take a hundred grid.", "Shade 25 squares.", "25 of 100 squares: 0.25."], ["Draw a 10 by 10 grid.", "Shade 2 columns and 5 squares."], "“Hundredths: 100 equal parts.”",
                     [{"k": "decimalgrid", "shaded": 25}])),
 ]

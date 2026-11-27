@@ -30,7 +30,7 @@ WARM4 = [
     calc("8 + 7 =", "15", "Add within 20", "fluency"),
     Wm(wq("A car is 30 g. A ball is 50 g. Find the total mass.") + fr("{B} g"), "80 g", "A car is 30 g. A ball is 50 g. Total mass?", "Mass", "last week"),
     Wm(wq("Count in 5s: 5, 10, 15. What comes next? Circle it.") + mc(["16", "20", "25"]), "b) 20", "Count in 5s: 5, 10, 15, ___", "Count in 5s", "last month"),
-    dict(q='<p class="big">68 − 35</p>', a="33", slide="68 − 35 = ___ (column method)", strand="Subtract 2-digit numbers", when="last term", calc=True),
+    calc("16 − 5 =", "11", "Subtract within 20", "last term"),
 ]
 
 L = dict(
@@ -75,18 +75,18 @@ L = dict(
         dict(stars=1, prompt="Which holds about 1 liter? Circle it.", work=mc(["a spoon", "a big bottle", "a bath"]), a="b) a big bottle"),
         dict(stars=2, prompt="Read the volume.", svg=B(14, maxv=20, n=10, labels=[5, 10]), work=LINE(), a="2 L; 14 L"),
         dict(stars=2, prompt="Read the volume.", svg=B(35, maxv=50, n=5, labels="all"), work=VOL, a="35 L (halfway between 30 and 40)"),
-        dict(stars=2, prompt="Each bucket holds 10 L. Find the total.", svg=bottles(["10 L"] * 3, s=1.1, fs=28), work=VOL, a="30 L"),
+        dict(stars=2, prompt="Each bottle holds 10 L. Find the total.", svg=bottles(["10 L"] * 3, s=1.1, fs=28), work=VOL, a="30 L"),
         dict(stars=3, prompt="Shade the bucket to show 6 L.", svg=B(None, n=5, labels="all", write=True), work="", a="Shade up to the 6 L line (the 3rd line)."),
-        dict(stars=3, prompt="Kim says: “Each line is worth 1 L, so the water is 3 L.” Circle True or False. Explain.",
+        dict(stars=3, prompt="Kim says: “Each line is worth 1 L, so the water is 3 L.” Circle True or False. Explain why.",
              svg=B(6, n=5, labels=[5]), work=TF + LINE(), a="False. Each line is worth 2 L, so the volume is 6 L."),
     ],
     exit=[
-        dict(wide=True, prompt="Each line is worth 2 L. Read the volume.", svg=B(8, n=5, labels="all"), work=VOL, a="8 L"),
-        dict(wide=True, prompt="Would you measure a bath in liters or milliliters? Circle it.", work=choices(["liters", "milliliters"]), a="liters"),
+        dict(prompt="Each line is worth 2 L. Read the volume.", svg=B(4, n=5, labels="all"), work=VOL, a="4 L"),
+        dict(prompt="Would you measure a bath in liters or milliliters? Circle it.", work=choices(["liters", "milliliters"]), a="liters"),
     ],
 )
 L["student_intro"] = "In this lesson we will measure liquid in liters. We find what each line is worth, then read the level."
-finish_warm(L, WARM4, "Give cubes for box 1, a dial scale picture for box 2, a number line in 5s for box 3 and base ten for box 4.")
+finish_warm(L, WARM4, "Give cubes for box 1, a dial scale picture for box 2, a number line in 5s for box 3 and a ten frame for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y2 · Spring · Block 4 · Step 7 · Measure in litres"
 L["guide_url"] = "https://drive.google.com/file/d/1tsrI5Ozt4g53ZzWoq-YbdazlGO-Aio0G/view"
@@ -95,7 +95,7 @@ L["guide"] = guide(
     dnm="not every scale goes up in 1: read 2 numbers and count the lines between them first. Liters for big amounts, milliliters for small.",
     model="A bucket or big jug with a liter scale; real 1 L and 2 L bottles beside a small can.",
     avoid="1 L = 1,000 mL and changing units; numbers over 100; reading the top of the bucket instead of the water.",
-    strands=["add within 20 (fluency)", "mass (last week)", "count in 5s (last month)", "subtract 2-digit numbers (last term)"],
+    strands=["add within 20 (fluency)", "mass (last week)", "count in 5s (last month)", "subtract within 20 (last term)"],
     checks=["40 mL on a beaker.", "2, 4, 6, 8.", "A full glass."],
     gate="if a child cannot say what each line is worth (“each line is 2 liters”), stop and read liter scales together, counting up from 0.",
     vocab=[("liter", "a unit for a lot of liquid. We write L."), ("capacity", "the most a container can hold"),
@@ -111,7 +111,7 @@ L["guide"] = guide(
     stuck="Cover all but 2 numbered lines. “Is it 1 or 2 between them?” Then count up from 0 with a finger.",
     indep="Check every student's first ★ problem within 2 minutes. Read each question aloud. Real bottles and a bucket at a station.",
     skip="Protect: find what each line is worth and read on a line. Leave halfway (★★ 5) and shading (★★★ 7) until on-line reading is secure.",
-    exits=["8 L: lines worth 2.", "Liters: a bath is a big amount."],
+    exits=["4 L: lines worth 2.", "Liters: a bath is a big amount."],
     show="Show Tiny's can: “Should we measure a can of juice in liters? Why?” False: a can is small, use milliliters.",
     stems="“Each line is worth ___ L.” “The volume is ___ L.” “The capacity is ___ L.” “I use liters because it is a big amount.”",
     support="A bucket with a liter scale, 1 L and 2 L bottles, water or rice, a number line in 2s and 5s.",
@@ -174,7 +174,7 @@ attach(L, {
         N("In this problem we read halfway.", "Lines in 10s. The water is halfway between 30 and 40: 35 L.", ["1. Lines are 10 L.", "2. Between 30 and 40.", "3. Halfway is 35 L."],
           "Frame: “Halfway between 30 and 40 is ___.”", "Number line 30 to 40.", "Reading 30 or 40. Response: “Is it on a line?”",
           tell="“Look: on a line or between?”", tools=[JG(35, 50, 10)]),
-        N("In this problem we total liters.", "3 buckets of 10 L: 10, 20, 30 L.", ["1. Touch each bucket.", "2. Count in 10s.", "3. 30 L."],
+        N("In this problem we total liters.", "3 bottles of 10 L: 10, 20, 30 L.", ["1. Touch each bottle.", "2. Count in 10s.", "3. 30 L."],
           "Frame: “3 lots of 10 L is ___ L.”", "Ten rods.", "Writing 3 or 13. Response: “Count the liters.”", tell="“Count in 10s.”"),
         N("In this problem we shade a scale.", "Each line is 2 L. 6 L is the 3rd line: 2, 4, 6. Shade up to it.",
           ["1. Each line is 2 L.", "2. Count 2, 4, 6.", "3. Shade up to that line."], "Frame: “6 L is the 3rd line.”",
@@ -186,9 +186,95 @@ attach(L, {
           reveals="Finds the interval before reading."),
     ],
     "exit": [
-        N("In this problem we read a scale in 2s.", "2, 4, 6, 8: 8 L.", ["Count in 2s to the water."], "Read the question aloud.", "Read aloud; no prompting.",
-          "Writing 4. Note it.", reveals="Finds the interval and reads."),
+        N("In this problem we read a scale in 2s.", "2, 4: 4 L.", ["Count in 2s to the water."], "Read the question aloud.", "Read aloud; no prompting.",
+          "Writing 2 (counted lines). Note it.", reveals="Finds the interval and reads.", tools=[JG(4, 10, 2)]),
         N("In this problem we choose the unit.", "A bath is big: liters.", ["Big amount: liters."], "Read the question aloud.", "Read aloud.",
           "Circling milliliters. Note it.", reveals="Chooses a sensible unit."),
     ],
 })
+
+# ---- 26 Nov: visual / concrete support card on every problem, warm-up teacher wording (def-only)
+def SUP(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, sups):
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sp in zip(L[sec], lst):
+            kw = dict(getattr(p["guide"], "kw", {}) or {})
+            assert kw, (L["id"], sec)
+            kw["support"] = sp
+            p["guide"] = gd(**kw)
+
+
+
+def READ(v, mx, st, mid=False):
+    c = ["Pour water from 1 L bottles into a bucket with a liter scale.", f"Read 2 numbers and count the lines between: each line is {st} L.",
+         f"Count up the lines in {st}s to the water: {v} L."]
+    if mid: c[-1] = f"The water is halfway between {v - st // 2} and {v + st // 2}: {v} L."
+    return SUP(c, [f"Draw a number line from 0 to {mx} in {st}s, standing up.", f"Mark the water at {v}."],
+               f"“Each line is worth {st} L, so we count in {st}s. The volume is {v} L.”",
+               [JG(v, mx, st), {"k": "numberline", "from": 0, "to": mx, "step": st, "labels": "all", "marks": [v]}])
+
+
+def TOTAL(n, each):
+    return SUP([f"Line up {n} bottles of {each} L.", f"Touch each and count in {each}s: {', '.join(str(each * i) for i in range(1, n + 1))}."],
+               [f"Draw a bar with {n} equal parts of {each}.", f"The whole is {n * each} L."], f"“Count the liters, not the bottles: {n} lots of {each} L is {n * each} L.”",
+               [{"k": "barmodel", "mode": "equal", "groups": n, "each": each, "total": n * each, "unit": "L"},
+                {"k": "numberline", "from": 0, "to": n * each, "step": each, "labels": "all", "jumps": [[each * i, each * (i + 1), f"+{each}"] for i in range(n)]}])
+
+
+UNIT = lambda thing, big_: SUP([f"Hold a real {thing} next to a 1 L bottle.", "Bigger than the bottle: liters. Much smaller: milliliters."],
+                               ["Draw a big bottle (1 L) and the thing next to it.", "Ring it: big or small?"],
+                               f"“A {thing} is {'big' if big_ else 'small'}, so we use {'liters' if big_ else 'milliliters'}.”",
+                               [{"k": "jug", "scale": False, "jugs": [0.9, 0.2], "label": "Big or small container"}])
+
+add_support(L, {
+    "prereq": [
+        SUP(["Pour 40 mL into a beaker.", "Count the lines in 10s: 10, 20, 30, 40."], ["Put a finger on the water line.", "Read the number beside it: 40."], "“The lines go up in 10s. The water is on 40 mL.”",
+            [{"k": "jug", "value": 40, "max": 100, "step": 10, "minor": 1, "unit": "ml"}]),
+        SUP(["Make towers of 2 cubes.", "Count: 2, 4, 6, 8."], ["Jump in 2s on a number line to 8."], "“Each jump is 2 more.”",
+            [{"k": "numberline", "from": 0, "to": 10, "step": 2, "labels": "all", "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"]]}]),
+        SUP(["Fill a real cup to the top.", "Try to pour more: it spills. It is full."], ["Draw a line at the top of each glass.", "The water reaches the top line in A."],
+            "“Full means no more can go in.”", [{"k": "jug", "scale": False, "jugs": [1, 0.4]}]),
+    ],
+    "ido": [READ(2, 5, 1), READ(8, 10, 2), READ(3, 10, 2, mid=True)],
+    "wedo": [READ(15, 20, 5), TOTAL(4, 2), UNIT("can of juice", False),
+             SUP(["Pour 3 L into an empty 6 L bucket: half full.", "Pour 3 L more: full.", "3 + 3 = 6 L."], ["Draw the bucket. Mark half: 3.", "Two halves make the whole: 6."],
+                 "“Half full is 3 L. Full is 2 halves, so the capacity is 6 L.”", [JG(3, 6, 1), {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [3, 3], "answer": 6}])],
+    "youdo": [READ(4, 5, 1), READ(7, 10, 1), UNIT("big bottle", True), READ(14, 20, 2), READ(35, 50, 10, mid=True), TOTAL(3, 10),
+              SUP(["Use a bucket with 5 lines and 10 L at the top.", "Count in 2s up the lines: 2, 4, 6.", "Pour water to the 3rd line."], ["Count up 3 lines on the picture.", "Shade from the bottom to that line."],
+                  "“Each line is 2 L, so 6 L is the 3rd line.”", [JG(6, 10, 2)]),
+              SUP(["Count the lines from 0 to 10: 5 lines.", "So each line is 2 L, not 1.", "Count 2, 4, 6: 6 L."], ["Write 2, 4, 6, 8, 10 beside the lines.", "Read the water: 6."],
+                  "“Kim counted lines. Each line is worth 2 L, so the water is 6 L.”", [JG(6, 10, 2)])],
+    "exit": [READ(4, 10, 2), UNIT("bath", True)],
+})
+for sec, i, t in [("wedo", 2, [{"k": "jug", "scale": False, "jugs": [0.9, 0.2], "label": "Big bottle and a can"}]), ("youdo", 2, [{"k": "jug", "value": 1, "max": 2, "step": 1, "minor": 2, "unit": "l"}]),
+                  ("youdo", 5, [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 10, "total": 30, "unit": "L"}]), ("youdo", 7, [JG(6, 10, 2)]),
+                  ("exit", 1, [{"k": "jug", "scale": False, "jugs": [0.9, 0.2], "label": "Big or small container"}])]:
+    kw = dict(L[sec][i]["guide"].kw); kw["tools"] = t; L[sec][i]["guide"] = gd(**kw)
+L["warm4_guides"] = [
+    gd(intro="In this box we add 8 and 7.", steps=["8 needs 2 to make 10.", "Take 2 from 7: 5 left.", "10 + 5 = 15."], point="We make 10 first: 8 + 7 is the same as 10 + 5.",
+       ell="Frame: “8 and 7 make 15.”", tier2="8 and 7 counters on 2 ten frames.", watch="Writing 14. Response: “Count on 7 from 8.”", tools=[{"k": "tenframe", "count": 8, "count2": 7}],
+       support=SUP(["Put 8 counters on a ten frame and 7 on another.", "Move 2 to fill the first frame.", "10 and 5: 15."], ["Jump from 8: 2 to 10, then 5 to 15."], "“Make 10 first.”",
+                   [{"k": "numberline", "from": 5, "to": 20, "marks": [8, 15], "jumps": [[8, 10, "+2"], [10, 15, "+5"]]}])),
+    gd(intro="In this box we add 2 masses.", steps=["30 g is 3 tens.", "50 g is 5 tens.", "8 tens: 80 g."], point="3 tens and 5 tens make 8 tens, just like 3 + 5 = 8, so 80 g.",
+       ell="Frame: “The total mass is 80 g.”", tier2="3 rods and 5 rods.", watch="Writing 8. Response: “8 tens is 80.”", tools=[{"k": "bundles", "tens": 8, "ones": 0}],
+       support=SUP(["Lay 3 ten rods (car) and 5 ten rods (ball).", "Count in 10s: 80."], ["Draw a part-whole model: 30 and 50.", "The whole is 80."], "“3 tens and 5 tens is 8 tens: 80 g.”",
+                   [{"k": "partwhole", "whole": "?", "parts": [30, 50], "answer": 80}])),
+    gd(intro="In this box we count in 5s.", steps=["Say 5, 10, 15.", "Next: 20.", "Circle b."], point="Each step adds 5, so 15 and 5 more is 20.", ell="Frame: “After 15 comes 20.”",
+       tier2="Hands of 5 fingers.", watch="Circling 16. Response: “We count in 5s, not 1s.”", tools=[{"k": "hundred", "multiples": 5, "window": [1, 30]}],
+       support=SUP(["Show 4 hands of 5 fingers.", "Count: 5, 10, 15, 20."], ["Jump in 5s on a number line: 5, 10, 15, 20."], "“Each jump is 5 more.”",
+                   [{"k": "numberline", "from": 0, "to": 25, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"]]}])),
+    gd(intro="In this box we subtract 5 from 16.", steps=["16 is 10 and 6.", "6 − 5 = 1.", "10 and 1: 11."], point="We take the 5 from the 6 ones, so the ten stays: 16 − 5 = 11.",
+       ell="Frame: “16 take away 5 is 11.”", tier2="16 counters on 2 ten frames; take 5 from the second.", watch="Writing 21 (added). Response: “Take away.”",
+       tools=[{"k": "tenframe", "count": 10, "count2": 6}],
+       support=SUP(["Put 16 counters on 2 ten frames: 10 and 6.", "Take 5 off the second frame.", "10 and 1: 11."], ["Jump back 5 on a number line from 16: 11."],
+                   "“The full ten stays. 6 take away 5 is 1. 11.”", [{"k": "numberline", "from": 10, "to": 20, "marks": [16, 11], "jumps": [[16, 11, "−5"]]}])),
+]
+
+# warm-up notes: render_site reads each warm4 box guide
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

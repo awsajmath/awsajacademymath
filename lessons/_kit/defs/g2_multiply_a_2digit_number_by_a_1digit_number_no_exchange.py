@@ -14,10 +14,10 @@ EXP = lambda a, k, p1, p2, tot: cg([str(a), str(k), p1, p2, tot], n=3, op={1: "�
                                    side={2: f"{a % 10} × {k}", 3: f"{a // 10 * 10} × {k}"})
 
 WARM4 = [
-    calc("4 × 8 =", "32", "Multiply", "fluency"),
-    calc("32 ÷ 8 =", "4", "Divide", "last week"),
+    calc("4 × 5 =", "20", "Multiply", "fluency"),
+    calc("30 ÷ 10 =", "3", "Divide", "last week"),
     Wm(wq("Write the number.", None, "XI = {B}"), "11", "XI = ___", "Roman numerals", "last term"),
-    calc("572 − 348 =", "224", "Subtract 3-digit numbers", "last month"),
+    calc("72 − 48 =", "24", "Subtract", "last month"),
 ]
 
 L = dict(
@@ -57,7 +57,7 @@ L = dict(
         dict(stars=1, prompt="Find 32 × 3. Use the chart.", svg=CH(3, 2, 3), work=fr(SP.join(["3 × 2 = {B}", "3 × 30 = {B}", "32 × 3 = {B}"])),
              a="6; 90; 96"),
         dict(stars=1, prompt="Find 21 × 4. Complete the column method.", svg=EXP(21, 4, "?", "??", "??"), work="", a="4; 80; 84"),
-        dict(stars=1, prompt="Find the answers.", work=frs("43 × 2 =", "12 × 4 ="), a="86; 48"),
+        dict(stars=1, prompt="Find the answers.", work=frs("43 × 2 = {B}", "12 × 4 = {B}"), a="86; 48"),
         dict(stars=2, prompt="33 × 3 = ? Circle the answer.", work=mc(["66", "99", "36", "909"]), a="b) 99"),
         dict(stars=2, prompt="Circle True or False.", work=tf_rows("11 × 5 = 55", "41 × 2 = 82", "23 × 3 = 66"), a="True, True, False (69)"),
         dict(stars=3, prompt="1 box has 13 pens. Mr. Ali buys 3 boxes. He gives away 9 pens. How many pens does he have now?",
@@ -66,12 +66,12 @@ L = dict(
              multistep=True),
     ],
     exit=[
-        dict(wide=True, prompt="Find 24 × 2. Partition.", work=fr(SP.join(["2 × 20 = {B}", "2 × 4 = {B}", "24 × 2 = {B}"])), a="40; 8; 48"),
-        dict(wide=True, prompt="Find the answer.", work=big("32 × 3 ="), calc=True, a="96"),
+        dict(wide=True, prompt="Find 23 × 2. Partition.", work=fr(SP.join(["2 × 20 = {B}", "2 × 3 = {B}", "23 × 2 = {B}"])), a="40; 6; 46"),
+        dict(wide=True, prompt="Find the answer.", work=fr("14 × 2 = {B}"), a="28"),
     ],
 )
 L["student_intro"] = "In this lesson we will multiply a 2-digit number. We multiply the ones, then the tens, then add."
-finish_warm(L, WARM4, "Give a multiplication chart for boxes 1 and 2, a Roman numerals card for box 3 and grid paper for box 4.")
+finish_warm(L, WARM4, "Count in 5s for box 1, in 10s for box 2, a Roman numerals card for box 3 and grid paper for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 1 · Step 4 · Multiply a 2-digit number by a 1-digit number - no exchange"
 L["guide"] = guide(
@@ -79,7 +79,7 @@ L["guide"] = guide(
     dnm="the tens digit is TENS: 3 tens × 2 = 6 tens = 60, not 6. Multiply BOTH parts, then add.",
     model="Place value counters in a Tens | Ones chart (one row per group), then the column method with the 2 partial products.",
     avoid="Exchange (next lesson); the short method before the parts make sense; “add a zero” (say “tens”).",
-    strands=["multiply (fluency)", "divide by 8 (last week)", "Roman numerals (last term)", "subtract 3-digit numbers (last month)"],
+    strands=["multiply (fluency)", "divide by 10 (last week)", "Roman numerals (last term)", "subtract (last month)"],
     checks=["3 × 30 = 90 from 3 × 3 = 9.", "24 = 20 + 4.", "2 × 4 = 8."],
     gate="if a student cannot say 3 × 30 = 90 from 3 × 3 = 9, stay with tens counters (TA pre-teach) before 2-digit numbers.",
     vocab=[("multiply", "make equal groups"), ("partition", "split into tens and ones"), ("partial product", "the answer for one part")],
@@ -92,7 +92,7 @@ L["guide"] = guide(
     stuck="Go back to the chart: build each group, count the ones, count the tens.",
     indep="Check every student's first ★ problem within 2 minutes. Counters, charts and a multiplication chart on the tables.",
     skip="Protect: the chart and column ★ problems. Leave the word problem and missing digit until the method is secure.",
-    exits=["40, 8, 48. Shows: partitions and multiplies each part.", "96. Shows: the method without a picture."],
+    exits=["40, 6, 46. Shows: partitions and multiplies each part.", "28. Shows: the method without a picture."],
     show="Show Tiny: 34 × 2 = 14. “What did Tiny forget about the 3?” (The 3 is 30: 30 × 2 = 60; 60 + 8 = 68.)",
     stems="“24 is 2 tens and 4 ones.” “4 ones × 2 = 8 ones.” “2 tens × 2 = 4 tens.” “40 + 8 = 48.”",
     support="Place value counters, a Tens | Ones chart, base 10 blocks, a multiplication chart.",
@@ -138,7 +138,7 @@ attach(L, {
         N("In this problem we use the column method.", "1 × 4 = 4; 20 × 4 = 80; 84.", ["1 × 4 = 4.", "20 × 4 = 80.", "Add: 84."],
           "Frame: “20 × 4 = ___.”", "Build 21 four times.", "Writing 8 for 20 × 4. Response: “2 tens × 4 = 8 tens.”", tell="“Ones first.”",
           tools=[COL_T("×", "21", "4")]),
-        N("In this problem we multiply on grid paper.", "43 × 2: 6 + 80 = 86. 12 × 4: 8 + 40 = 48.", ["Partition.", "Multiply each part.", "Add."],
+        N("In this problem we multiply 2 numbers.", "43 × 2: 6 + 80 = 86. 12 × 4: 8 + 40 = 48.", ["Partition.", "Multiply each part.", "Add."],
           "Frame: “___ × ___ = ___.”", "Draw the chart.", "Writing 46 or 16. Response: “Multiply the tens too.”", tell="“Write the 2 parts.”",
           tools=[COL_T("×", "43", "2"), COL_T("×", "12", "4")]),
         N("In this problem we choose the answer.", "3 × 3 = 9 ones; 30 × 3 = 90; 99.", ["Ones: 9.", "Tens: 90.", "Circle b)."],
@@ -155,9 +155,85 @@ attach(L, {
           tell="“Do the tens first.”", reveals="Reasons with partial products. Skip if overloaded.", tools=[MC_T(3)]),
     ],
     "exit": [
-        N("In this problem we partition 24.", "40 + 8 = 48.", ["Tens, ones, add."], "Read the question aloud.", "Read aloud; no prompting.",
+        N("In this problem we partition 23.", "40 + 6 = 46.", ["Tens, ones, add."], "Read the question aloud.", "Read aloud; no prompting.",
           "Writing 4 for 2 × 20. Note it.", reveals="Partitions and multiplies each part."),
-        N("In this problem we multiply.", "6 + 90 = 96.", ["Ones, tens, add."], "Read the question aloud.", "Read aloud.",
-          "Writing 36 or 66. Note it.", reveals="The method without a picture."),
+        N("In this problem we multiply.", "8 + 20 = 28.", ["Ones, tens, add."], "Read the question aloud.", "Read aloud.",
+          "Writing 18 or 16. Note it.", reveals="The method without a picture."),
     ],
 })
+
+
+# ---------------- 26 Nov: visual / concrete support card on every problem, warm-up teacher wording + tools (def-only)
+from lessons import _gd as _gd_s
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide") or ""
+            ng = type(g)(g + _gd_s(support=s))
+            if hasattr(g, "kw"): ng.kw = {**g.kw, "support": s}
+            p["guide"] = ng
+
+
+def WG(intro, steps, point, ell, tier2, watch, tools, support):
+    return _gd_s(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch, tools=tools, support=support)
+
+
+def _mul(a, k):
+    t, o = a // 10, a % 10
+    return S([f"Build {a} ({t} tens, {o} ones) with place value counters, {k} times: {k} rows on a Tens | Ones chart.",
+              f"Count the ones: {k} × {o} = {k * o}. Count the tens: {k} × {t} tens = {k * t} tens = {k * t * 10}.", f"Add the parts: {k * t * 10} + {k * o} = {a * k}."],
+             [f"Draw an area model: a rectangle {k} tall, split into {t * 10} and {o}.", f"Write {k} × {t * 10} = {k * t * 10} and {k} × {o} = {k * o} inside.", f"Add: {a * k}."],
+             f"“{k} groups of {a} is {k} groups of {t} tens and {k} groups of {o} ones. We multiply both parts.”",
+             [EQG_T(k, a), PV_T(a, ["T", "O"]), COL_T("×", str(a), str(k))])
+
+
+_add_support(L, {
+    "prereq": [S(["Make 3 rows of 3 tens rods.", "Count the rods: 9 tens = 90."], ["Draw 3 rings with 3 sticks of 10.", "Count in 10s: 90."], "“3 × 3 = 9, so 3 × 3 tens = 9 tens.”", [EQG_T(3, 30)]),
+               S(["Build 24 with 2 rods and 4 cubes.", "Put the rods on one side, the cubes on the other."], ["Part-whole: 24 split into 20 and 4."], "“24 is 2 tens and 4 ones.”", [PW_T(24, [20, 4])]),
+               S(["Make 2 groups of 4 cubes.", "Count: 8."], ["Draw 2 rings of 4 dots."], "“2 groups of 4 is 8.”", [EQG_T(2, 4)])],
+    "ido": [S(["Make 3 rows of 3 tens counters.", "Count in tens: 90."], ["Draw 3 bars of 30. Count in 30s: 30, 60, 90."], "“3 groups of 3 tens is 9 tens.”", [EQG_T(3, 30)]),
+            _mul(24, 2)],
+    "wedo": [_mul(31, 3), _mul(22, 4),
+             S(["Build 34 twice: 3 tens and 4 ones in each row.", "Ones: 8. Tens: 6 tens = 60.", "Total 68, not 14."], ["Area model: 2 × 30 = 60 and 2 × 4 = 8.", "Add: 68."],
+               "“The 3 is 3 tens, so 2 × 3 tens = 60.”", [EQG_T(2, 34), PV_T(34, ["T", "O"])])],
+    "youdo": [_mul(32, 3), _mul(21, 4),
+              S(["Build 43 twice, then 12 four times.", "Multiply the ones, then the tens, add."], ["Area models: 2 × 40 + 2 × 3 = 86; 4 × 10 + 4 × 2 = 48."],
+                "“Multiply both parts, then add.”", [COL_T("×", "43", "2"), COL_T("×", "12", "4")]),
+              _mul(33, 3),
+              S(["Build each one on a chart: 11 × 5, 41 × 2, 23 × 3.", "Count the tens and ones you made."], ["Area model for 23 × 3: 60 + 9 = 69, not 66."],
+                "“Check every line with the parts.”", [EQG_T(3, 23), EQG_T(2, 41)]),
+              S(["Make 3 boxes of 13 counters: 39.", "Take away 9: 30."], ["Bar model: 3 parts of 13 make 39.", "Number line: back 9 from 39 to 30."],
+                "“First find all the pens. Then take away the ones he gives.”", [EQG_T(3, 13), {"k": "barmodel", "mode": "equal", "groups": 3, "each": 13, "total": 39}]),
+              S(["Build 3 rows of 2 tens: 60.", "How many ones are needed to make 69? 9.", "9 ones in 3 rows: 3 in each row."], ["Area model: 3 × 20 = 60, 3 × ? = 9."],
+                "“The tens make 60, so the ones must make 9.”", [MC_T(3), PV_T(69, ["T", "O"])])],
+    "exit": [_mul(23, 2), _mul(14, 2)],
+})
+
+L["warm4_guides"] = [
+    gd(intro="In this box we multiply: 4 groups of 5.", steps=["Count in 5s 4 times.", "5, 10, 15, 20.", "Write 20."],
+       point="4 × 5 is 4 equal groups of 5.", ell="Frame: “4 groups of 5 is ___.”", tier2="Show 5 fingers 4 times.", watch="Writing 9. Response: “× means groups of.”",
+       tools=[EQG_T(4, 5)], support=S(["Make 4 towers of 5 cubes. Count in 5s."], ["Draw 4 rows of 5 dots."], "“4 fives is 20.”", [{"k": "array", "rows": 4, "cols": 5}])),
+    gd(intro="In this box we divide 30 by 10.", steps=["30 is 3 tens.", "How many 10s in 30? 3.", "Write 3."],
+       point="30 ÷ 10 asks how many groups of 10 make 30.", ell="Frame: “There are ___ tens in 30.”", tier2="Use 30 cubes as rods.",
+       watch="Writing 20. Response: “Divide, not take away.”", tools=[{"k": "barmodel", "mode": "group", "total": 30, "each": 10, "groups": 3}],
+       support=S(["Take 30 cubes. Make rods of 10.", "Count the rods: 3."], ["Number line 0 to 30: jumps of 10. Count the jumps."], "“3 tens make 30.”", [{"k": "bundles", "tens": 3, "ones": 0}])),
+    gd(intro="In this box we read a Roman numeral.", steps=["X is 10.", "I is 1.", "X then I: 10 + 1 = 11."],
+       point="A smaller numeral after a bigger one adds on: XI = 10 + 1.", ell="Frame: “X is 10. I is 1. XI is ___.”", tier2="Use a Roman numerals card.",
+       watch="Writing 9 (IX). Response: “I is after X, so add.”", tools=[{"k": "bundles", "tens": 1, "ones": 1}],
+       support=S(["Lay a 10 rod and 1 cube under the X and the I.", "Count: 11."], ["Write 10 under X and 1 under I. Add."], "“XI is 10 and 1 more.”", [{"k": "bundles", "tens": 1, "ones": 1}])),
+    gd(intro="In this box we subtract 72 − 48.", steps=["Count on from 48 to 50: 2.", "50 to 70: 20. 70 to 72: 2.", "2 + 20 + 2 = 24."],
+       point="We can find the difference by counting on from 48 to 72.", ell="Frame: “The difference is ___.”", tier2="Use a number line.",
+       watch="Writing 36 (8 − 2 and 7 − 4). Response: “Can we take 8 ones from 2 ones?”",
+       tools=[{"k": "numberline", "from": 45, "to": 75, "step": 5, "labels": "all", "jumps": [[48, 50, "2"], [50, 70, "20"], [70, 72, "2"]]}],
+       support=S(["Build 72 with 7 rods and 2 cubes.", "Swap 1 rod for 10 cubes. Take away 4 rods and 8 cubes.", "Count: 24."],
+                 ["Number line: jump from 48 to 50, 70, 72. Add the jumps."], "“A ten can be split into 10 ones.”", [{"k": "column", "op": "-", "a": 72, "b": 48, "mode": "steps"}])),
+]

@@ -192,3 +192,61 @@ attach(L, {
 })
 big_boxes(L)
 finish(L)
+
+
+# ---------- 26 Nov additions (qw2 part05): support cards, warm4_guides, tools pre-loaded ----------
+from lessons import _gd as _gd26
+
+
+def _s(c, v, say, tools, ideas=None):
+    d = dict(concrete=c, visual=v, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add(sec, sups):
+    assert len(sups) == len(L[sec]), (sec, len(sups), len(L[sec]))
+    for p, s in zip(L[sec], sups): p["guide"] = p.get("guide", "") + _gd26(support=s)
+
+
+def _pv(t, o, say=None, draw=False):
+    n = 10 * t + o
+    c = [f"Put a Tens | Ones mat on the desk.", f"Put {t} rods under Tens." if t else "Put no rods under Tens.", f"Put {o} cubes under Ones." if o else "Put no cubes under Ones.",
+         f"Put a digit card under each column: {t} and {o}. The number is {n}."]
+    if draw: c[-1] = f"Now draw them: {t} long boxes in Tens, {o} small squares in Ones."
+    return _s(c, [f"Sketch {t} sticks in Tens and {o} dots in Ones.", f"Write {t} under Tens and {o} under Ones."],
+              say or f"“The column gives the value. {t} in Tens is {10 * t}. {o} in Ones is {o}. The number is {n}.”",
+              [PV(n), BU(t, o)], "Students build it, then a partner reads it aloud with the stem.")
+
+
+_add("prereq", [_pv(2, 6), _pv(4, 3),
+                _s(["Line up 5 rods, then 1 more, then 1 more.", "Count in tens: 50, 60, 70."], ["Count down the 10s column of a 100 square."], "“Each rod is 10 more.”", [{"k": "hundred", "multiples": 10}, BU(7, 0)])])
+_add("ido", [_pv(5, 3), _pv(2, 5, draw=True), _pv(4, 0, "“4 rods, no cubes. The 0 keeps the 4 in the Tens place: 40, not 4.”")])
+_add("wedo", [_pv(3, 2), _pv(4, 7, draw=True), _pv(7, 5, "“7 rods in Tens: the digit is 7, because the column already says tens.”")])
+_add("youdo", [_pv(6, 2), _pv(2, 6), _pv(0, 9, "“No rods, so 0 tens. 9 ones is the number 9.”"), _pv(3, 6, draw=True), _pv(9, 4), _pv(8, 1, "“8 tens and 1 one: the 8 goes first, 81.”"),
+               _s(["Build 64: 6 rods, 4 cubes. The 6 is 6 rods.", "Build 40: 4 rods, no cubes.", "Build 3 tens and 5 ones: 35, not 53."], ["Sketch each one in a Tens | Ones chart."], "“Build it to check it.”", [PV(35), BU(3, 5), PV(64)]),
+               _pv(6, 3, "“We can say the ones first, but the 6 tens still go in the Tens column: 63.”")])
+_add("exit", [_pv(4, 7), _pv(6, 0, "“6 tens and 0 ones. The 0 holds the Ones place: 60.”")])
+for p, t in zip(L["exit"], [[BU(4, 7), PV(47)], [PV(60)]]):
+    p["guide"] = _gd26(tools=t) + p["guide"]
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we add 8 and 5.", steps=["8 needs 2 to make 10.", "5 is 2 and 3.", "10 + 3 = 13."], point="Make 10 first: 8 + 2 = 10, then 3 more is 13.",
+          ell="Frame: “8 and 5 make ___.”", tier2="2 ten frames.", watch="Writing 12. Response: “5 is 2 and 3. 10 and 3?”",
+          tools=[{"k": "tenframe", "count": 10, "frames": 2, "count2": 3}],
+          support=_s(["Put 8 counters on a ten frame.", "Add 5: 2 fill it, 3 go on the next frame.", "10 and 3: 13."], ["Draw a number line 8 to 13.", "Jump +2 to 10, then +3."], "“Fill the ten first.”",
+                     [{"k": "tenframe", "count": 8}, {"k": "numberline", "from": 6, "to": 14, "jumps": [[8, 10, "+2"], [10, 13, "+3"]]}])),
+    _gd26(intro="In this box we count tens and ones.", steps=["Count the rods: 3.", "Count the cubes: 4.", "Write 3 and 4."], point="Each rod is 1 ten; each cube is 1 one.",
+          ell="Frame: “3 tens and 4 ones.”", tier2="Real rods and cubes.", watch="Writing 7 (all pieces). Response: “Rods are tens.”",
+          tools=[BU(3, 4)], support=_pv(3, 4)),
+    _gd26(intro="In this box we subtract in a column.", steps=["Ones: 5 − 4 = 1.", "Tens: 1 − 0 = 1.", "Write 11."], point="Take ones from ones; the ten stays.",
+          ell="Frame: “5 ones take away 4 ones is ___ one.”", tier2="Build 15 with base 10.", watch="Writing 19 (added). Response: “Read the sign: take away.”",
+          tools=[{"k": "column", "op": "-", "a": 15, "b": 4}],
+          support=_s(["Build 15: 1 rod, 5 cubes.", "Take 4 cubes away.", "1 rod and 1 cube: 11."], ["Draw 15 on a ten frame pair. Cross out 4."], "“Only the ones change. The ten stays.”", [BU(1, 5), {"k": "column", "op": "-", "a": 15, "b": 4}])),
+    _gd26(intro="In this box we count in tens.", steps=["Say 10, 20, 30.", "1 more ten: 40.", "Write 40."], point="Counting in tens adds 1 ten each time.",
+          ell="Frame: “After 30 comes ___.”", tier2="Ten rods.", watch="Writing 31. Response: “Add a ten, not a one.”",
+          tools=[{"k": "hundred", "multiples": 10, "window": [1, 50]}],
+          support=_s(["Line up ten rods: 10, 20, 30.", "Add 1 more rod: 40."], ["Count down the 10s column of a 100 square."], "“Each rod is 10 more.”", [BU(4, 0), {"k": "hundred", "multiples": 10, "window": [1, 50]}])),
+]
+
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

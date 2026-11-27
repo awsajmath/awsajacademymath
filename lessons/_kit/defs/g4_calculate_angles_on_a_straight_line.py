@@ -77,7 +77,7 @@ L["guide"] = guide(
     dnm="Add ALL the known angles first, and a right angle counts as 90°. Use 180, not 360. We calculate; we do not measure.",
     model="A bar of 180 split into parts: each part is one angle on the line; the empty part is the missing angle.",
     avoid="Using a protractor. Using 360 (that is a full turn, around a point). Forgetting the right-angle square.",
-    strands=["multiply (fluency)", "angles (last week)", "perimeter (last month)", "decimals (last term)"],
+    strands=["multiply (fluency)", "angles (last week)", "perimeter (last month)", "fractions (last term)"],
     checks=["Right angle = 90°.", "Straight line = 180°.", "180 − 60 = 120."],
     gate="if students cannot say a straight line is 180° (2 right angles), fold paper twice and show 2 right angles on a line first.",
     vocab=[("straight line", "a half turn: 180°"), ("adjacent angles", "angles next to each other on one point"), ("sum", "the total when we add")],

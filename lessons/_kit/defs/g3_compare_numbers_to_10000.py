@@ -26,8 +26,8 @@ L = dict(
         W(f'Write the number.<p>3 thousands, 0 hundreds,<br>4 tens, 6 ones</p>{fr(BOX)}', "3,046",
           "Write the number: 3 thousands, 0 hundreds, 4 tens, 6 ones.", "Place value", "last week"),
         W(f'Round 47 to the nearest 10.{fr(BOX)}', "50", "Round 47 to the nearest 10.", "Rounding", "last month"),
-        W(f'Find the total.{vis(coins_svg([25, 25, 10], grade="Grade 3"))}{fr("QR " + BOX)}', "QR 0.60",
-          "Find the total: 0.25, 0.25 and 0.10.", "Money", "last term"),
+        W(f'Find the total.{vis(coins_svg([25, 25, 10], grade="Grade 3"))}{fr(BOX + " dh")}', "60 dh",
+          "Find the total: 25 dh, 25 dh and 10 dh.", "Money", "last term"),
     ],
     prereq=[
         dict(q=f'How many hundreds are in 509?{fr(BOX + " hundreds")}', a="5", slide="How many hundreds are in 509?"),
@@ -115,7 +115,7 @@ L["guide"] = guide(
     stems="“___ is greater than ___ because ___.” “If the ___ digits are the same, I look at the ___.”",
     support="Place value counters, a Th | H | T | O chart, a number line 0 to 10,000.")
 L["warm_guide"] = warm_guide(["add", "place value", "rounding", "money"],
-                             "Read the boxes aloud. Have base 10, a place value chart, a number line 0 to 100 and play coins (0.25, 0.10).")
+                             "Read the boxes aloud. Have base 10, a place value chart, a number line 0 to 100 and play coins (25 dh, 10 dh).")
 L["learn_guide"] = gd(intro="In this lesson we will compare numbers to 10,000. We start with the thousands.",
                       point="The greatest place has the greatest value, so it decides first: 1 thousand is more than 9 hundreds.",
                       ell="Pre-teach 3 words: compare, greater than, less than. Gesture: hands wide for greater, close for less.",

@@ -17,7 +17,7 @@ def RS(n, u=None):
 
 
 def R3(n):
-    return f'<p class="frame">nearest 10: {BOX} &nbsp; nearest 100: {BOX} &nbsp; nearest 1,000: {BOX}</p>'
+    return f'<p class="frame">nearest&nbsp;10: {BOX} &nbsp; nearest&nbsp;100: {BOX} &nbsp; nearest&nbsp;1,000: {BOX}</p>'
 
 
 def half(lo, hi, v, **k):
@@ -200,8 +200,8 @@ L["warm4"] = [
          slide="Write the time.", strand="Time", when="last term", calc=False),
     dict(q=f'Count the sides in all.<div class="vis">{polygon(5, r=44)}{polygon(8, r=44)}</div><p class="frame">{BOX} sides</p>', a="13 sides (5 + 8)",
          slide="A pentagon and an octagon. How many sides in all? ___ sides", strand="Geometry", when="last month", calc=False),
-    dict(q=f'Find the total.<div class="vis">{coins_svg([100, 50, 25, 5], grade="Grade 3")}</div><p class="frame">QR {BOX}</p>', a="QR 1.80",
-         slide="Find the total: QR 1, 0.50, 0.25 and 0.05. QR ___", strand="Money", when="last week", calc=False),
+    dict(q=f'Find the total.<div class="vis">{coins_svg([100, 50, 25, 5], grade="Grade 3")}</div><p class="frame">QR {BOX} and {BOX} dh</p>', a="QR 1 and 80 dh",
+         slide="Find the total: QR 1, 50 dh, 25 dh and 5 dh. QR ___ and ___ dh", strand="Money", when="last week", calc=False),
 ]
 L["student_intro"] = "In this lesson we will round 4-digit numbers to the nearest 10, 100 or 1,000. We check a different digit each time."
 L["guide"]["Warm-up"] = "<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply, time, shapes, money.</p>"
@@ -235,13 +235,159 @@ upgrade_all(L, "youdo", [
     ("In this problem we round 3,452 to the nearest 10.", None, _nl(3452, 3450, 3460)),
     ("In this problem we round 7,329 to the nearest 100.", None, _nl(7329, 7300, 7400)),
     ("In this problem we round 6,700 to the nearest 1,000.", None, _nl(6700, 6000, 7000)),
-    ("In this problem we round 2,004 three ways.", None, [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 2004}]),
-    ("In this problem we round 3 numbers.", None, _nl(8962, 8900, 9000) + _nl(7511, 7000, 8000)),
+    ("In this problem we round 2,004 three ways.", None, [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 2004}] + _nl(2004, 2000, 2010)),
+    ("In this problem we round 3 numbers.", None, _nl(8962, 8900, 9000) + _nl(1705, 1000, 2000) + _nl(7511, 7000, 8000)),
     ("In this problem we find the numbers that round to 5,000.", None, [{"k": "numberline", "from": 4000, "to": 6000, "step": 500, "labels": "all", "marks": [4499, 4500, 4950, 5050, 5499, 5500]}]),
     ("In this problem we check Eva. Eva rounds twice.", None, _nl(4549, 4500, 4600)),
     ("In this problem we find a number that rounds to 2,600 and to 3,000.", None, [{"k": "numberline", "from": 2500, "to": 2700, "step": 50, "labels": "all"}]),
 ])
 upgrade_all(L, "exit", [
     ("In this problem we round 7,126 to the nearest 10.", S10, _nl(7126, 7120, 7130)),
-    ("In this problem we round 4,996 and 2,006.", ["4,996 to the nearest 100: check the tens: 9.", "It rounds to 5,000.", "2,006 to the nearest 1,000: check the hundreds: 0.", "It rounds to 2,000."], _nl(4996, 4900, 5000)),
+    ("In this problem we round 4,996 and 2,006.", ["4,996 to the nearest 100: check the tens: 9.", "It rounds to 5,000.", "2,006 to the nearest 1,000: check the hundreds: 0.", "It rounds to 2,000."], _nl(4996, 4900, 5000) + _nl(2006, 2000, 3000)),
 ])
+
+
+# ---------- Visual / concrete support card for every problem (26 Nov); _gd(support=...) returns only the card ----------
+NL = lambda v, lo, hi: _nl(v, lo, hi)[0]
+PV = lambda n: {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": n}
+S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
+_SUP = {
+    "prereq": [
+        S(["Build 2,478 with place value counters: 2 thousands, 4 hundreds, 7 tens, 8 ones.", "Count the thousands: 2. One more thousand is 3,000."],
+          ["Draw a line from 2,000 to 3,000.", "Mark 2,478 on it. Read the two ends."],
+          "“2,478 has 2 thousands. It is more than 2,000 and less than 3,000.”", "Try 478: between 400 and 500.",
+          [NL(2478, 2000, 3000), PV(2478)]),
+        S(["Build 628 with base 10 blocks.", "Is it nearer 62 tens or 63 tens? Add 2 ones: 63 tens = 630."],
+          ["Draw a line from 620 to 630 with halfway 625.", "Mark 628. It is after halfway: 630."],
+          "“628 is between 620 and 630. It is closer to 630.”", "Try 23 to the nearest 10 first.",
+          [NL(628, 620, 630)]),
+        S(["Write 3,851 on cards in a place value chart.", "Point to each place: thousands, hundreds, tens, ones."],
+          ["Draw Th | H | T | O. Write one digit in each column.", "Read the H column: 8."],
+          "“The place tells the value. The 8 is in the hundreds place: 800.”", "Find the tens digit too: 5.",
+          [PV(3851)]),
+    ],
+    "ido": [
+        S(["Build 2,478 with counters.", "Make 2,470 and 2,480. Which needs fewer counters moved? 2,480."],
+          ["Draw 2,470 to 2,480 with halfway 2,475.", "Mark 2,478: after halfway."],
+          "“Nearest 10: the multiples of 10 either side. 2,478 is 2 away from 2,480 and 8 away from 2,470.”", "Count the jumps each way on the line.",
+          [NL(2478, 2470, 2480), PV(2478)]),
+        S(["Show 2,478 on a 2,400 to 2,500 line made of 10 sticky notes (each 10).", "Count the notes to each end: 2 and 8."],
+          ["Draw 2,400 to 2,500 with halfway 2,450.", "Mark 2,478: after halfway."],
+          "“Nearest 100: 2,400 or 2,500. The tens digit 7 is after halfway.”", "Round 478 to the nearest 100 first.",
+          [NL(2478, 2400, 2500), PV(2478)]),
+        S(["Walk a floor line from 2,000 to 3,000, one step per 100.", "Stop at 2,478 (just before the 5th step). Which end is closer?"],
+          ["Draw 2,000 to 3,000 with halfway 2,500.", "Mark 2,478: before halfway."],
+          "“Nearest 1,000: 2,000 or 3,000. 2,478 is before 2,500, so 2,000.”", "Ask: “What changed from the last problem?”",
+          [NL(2478, 2000, 3000), PV(2478)]),
+    ],
+    "wedo": [
+        S(["Build 9,515 with counters.", "Cover the tens and ones: 9,500. The next hundred: 9,600.", "Look at the tens: 1 ten. Back to 9,500."],
+          ["Draw 9,500 to 9,600 with halfway 9,550.", "Mark 9,515: before halfway."],
+          "“Nearest 100: check the tens. 1 ten is less than 5 tens.”", "Forced choice: 9,500 or 9,600?",
+          [NL(9515, 9500, 9600), PV(9515)]),
+        S(["Use 10 counters in a row from 9,510 to 9,520.", "9,515 is the 5th: exactly in the middle."],
+          ["Draw 9,510 to 9,520. Mark 9,515 on the red halfway line.", "Halfway goes to the next 10: 9,520."],
+          "“5 ones is halfway. Halfway rounds to the next multiple.”", "Try 45 to the nearest 10 first.",
+          [NL(9515, 9510, 9520)]),
+        S(["Show 9,515 with counters: 9 thousands and 5 hundreds.", "The next thousand after 9,000 is 10,000."],
+          ["Draw 9,000 to 10,000 with halfway 9,500.", "Mark 9,515: just after halfway."],
+          "“5 hundreds is halfway or more, so the next thousand: 10,000.”", "Count in thousands: 8,000, 9,000, 10,000.",
+          [NL(9515, 9000, 10000), PV(9515)]),
+        S(["Write 3,851 in a place value chart.", "Put a finger on the column after the place you round to.", "Round 3 times."],
+          ["Draw 3 lines: 3,850 to 3,860, 3,800 to 3,900, 3,000 to 4,000.", "Mark 3,851 on each."],
+          "“Each place has its own line. Check the column after the one you round to.”", "Partner A says the column, partner B rounds.",
+          [PV(3851), NL(3851, 3800, 3900)]),
+    ],
+    "youdo": [
+        S(["Build 3,452 with counters.", "Look at the ones: 2. Less than 5: stay at 3,450."],
+          ["Mark 3,452 on the 3,450 to 3,460 line.", "It is before halfway: 3,450."],
+          "“2 ones is less than halfway. 3,452 is closer to 3,450.”", "Count the jumps to each end: 2 and 8.",
+          [NL(3452, 3450, 3460)]),
+        S(["Build 7,329 with counters.", "Look at the tens: 2. Less than 5: 7,300."],
+          ["Mark 7,329 on the 7,300 to 7,400 line.", "It is before 7,350: 7,300."],
+          "“Nearest 100: check the tens. 2 tens is less than 5 tens.”", "Round 329 to the nearest 100 first.",
+          [NL(7329, 7300, 7400), PV(7329)]),
+        S(["Build 6,700 with counters.", "Look at the hundreds: 7. 5 or more: 7,000."],
+          ["Mark 6,700 on the 6,000 to 7,000 line.", "It is after 6,500: 7,000."],
+          "“Nearest 1,000: check the hundreds. 7 hundreds is past halfway.”", "Round 700 to the nearest 1,000 first.",
+          [NL(6700, 6000, 7000), PV(6700)]),
+        S(["Write 2,004 in a place value chart.", "Check the ones (4), the tens (0), the hundreds (0).", "Each time it stays at 2,000."],
+          ["Draw 2,000 to 2,010, 2,000 to 2,100, 2,000 to 3,000.", "2,004 is before halfway on each line."],
+          "“2,004 is very close to 2,000, so every answer is 2,000.”", "Ask: “Can the answers be the same?”",
+          [PV(2004), NL(2004, 2000, 2010)]),
+        S(["Write each number in a place value chart.", "Underline the column after the place: tens for 8,962, hundreds for 1,705 and 7,511."],
+          ["Mark each number on its own line.", "Choose the closer end each time."],
+          "“First say the place. Then check the column after it.”", "Do 8,962 alone first.",
+          [NL(8962, 8900, 9000), NL(1705, 1000, 2000), NL(7511, 7000, 8000)]),
+        S(["Write the 6 numbers on cards.", "Put each card on a floor line from 4,000 to 6,000.", "Keep the cards between 4,500 and 5,499."],
+          ["Draw 4,000 to 6,000 with halfway marks 4,500 and 5,500.", "Shade from 4,500 up to just before 5,500."],
+          "“Numbers on both sides of 5,000 round to 5,000. 4,500 is halfway, so it goes on to 5,000; 5,500 goes on to 6,000.”", "Test 4,499 and 4,500 first.",
+          [{"k": "numberline", "from": 4000, "to": 6000, "step": 500, "labels": "all", "marks": [4499, 4500, 4950, 5050, 5499, 5500]}]),
+        S(["Show 4,549 with counters.", "Look at the tens: 4. Less than 5: 4,500.", "Do not round 4,550 again."],
+          ["Mark 4,549 on the 4,500 to 4,600 line.", "It is just before 4,550: 4,500."],
+          "“We round the number we are given, one time.”", "Compare: 4,549 and 4,550. Which is before halfway?",
+          [NL(4549, 4500, 4600), PV(4549)]),
+        S(["Write number cards 2,500 to 2,700 in 50s.", "Test a card: does it round to 2,600? To 3,000?"],
+          ["Draw 2,500 to 2,700. Shade 2,550 to 2,649.", "Pick any number in the shaded part."],
+          "“Many numbers work. Test your number both ways.”", "Start with 2,600: test it.",
+          [{"k": "numberline", "from": 2500, "to": 2700, "step": 50, "labels": "all", "marks": [2550, 2600]}]),
+    ],
+    "exit": [
+        S(["Build 7,126 with counters.", "Look at the ones: 6. 5 or more: 7,130."],
+          ["Mark 7,126 on the 7,120 to 7,130 line.", "It is after 7,125: 7,130."],
+          "“Nearest 10: check the ones. 6 ones is past halfway.”", "Count the jumps to each end: 6 and 4.",
+          [NL(7126, 7120, 7130)]),
+        S(["Write 4,996 and 2,006 in place value charts.", "4,996: check the tens (9): 5,000. 2,006: check the hundreds (0): 2,000."],
+          ["Mark 4,996 on 4,900 to 5,000.", "Mark 2,006 on 2,000 to 3,000."],
+          "“Say the place, then check the column after it.”", "Do each number alone.",
+          [NL(4996, 4900, 5000), NL(2006, 2000, 3000)]),
+    ],
+}
+for _k, _sl in _SUP.items():
+    assert len(_sl) == len(L[_k]), _k
+    for _p, _s in zip(L[_k], _sl): _p["guide"] += _gd(support=_s)
+
+# ---------- Warm-up teacher wording and tools, one per warm4 box (26 Nov) ----------
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply: 8 × 6.",
+        steps=["8 × 6 is 8 groups of 6, or 6 groups of 8.", "Count in 8s: 8, 16, 24, 32, 40, 48.", "Write 48."],
+        tools=[{"k": "multchart", "col": 8, "hit": [6, 8]}, {"k": "array", "rows": 6, "cols": 8, "showTotal": True}],
+        point="We know the 8 times table: 6 × 8 = 48, so 8 × 6 = 48.",
+        ell="Frame: “8 × 6 = ___.”", tier2="Count in 8s on the fingers.",
+        watch="Writing 14 (adding). Response: “Multiply: equal groups, not 8 + 6.”",
+        support=dict(concrete=["Make 6 groups of 8 counters.", "Count in 8s: 8, 16, 24, 32, 40, 48."],
+                     visual=["Draw an array: 6 rows of 8 dots.", "Count each row in 8s."],
+                     say="“8 × 6 and 6 × 8 are the same array turned. Both are 48.”", ideas="Start from 5 × 8 = 40, add one more 8.",
+                     tools=[{"k": "array", "rows": 6, "cols": 8, "showTotal": True}, {"k": "equalgroups", "groups": 6, "each": 8, "total": 48}])),
+    _gd(intro="In this box we write the time on the clock.",
+        steps=["The short hand is just past 7: the hour is 7.", "The long hand is on the 3: 15 minutes.", "Write 7:15."],
+        tools=[{"k": "clock", "time": "7:15"}],
+        point="The long hand counts minutes in 5s: on the 3 it is 15 minutes past, a quarter past 7.",
+        ell="Frame: “It is ___ : ___.” Say: “quarter past 7.”", tier2="Count in 5s from 12 to the long hand.",
+        watch="Writing 3:07. Response: “The short hand is the hour. The long hand is the minutes.”",
+        support=dict(concrete=["Use a clock with hands. Set 7:00.", "Move the long hand to the 3, counting 5, 10, 15."],
+                     visual=["Write 5, 10, 15 by the 1, 2, 3 on the clock.", "Stop at the long hand: 15."],
+                     say="“The long hand on the 3 is a quarter of the way round: 15 minutes.”", ideas="Read 7:30 and 7:45 on the same clock.",
+                     tools=[{"k": "clock", "time": "7:15"}])),
+    _gd(intro="In this box we count the sides of 2 shapes.",
+        steps=["Count the sides of the pentagon: 5.", "Count the sides of the octagon: 8.", "Add: 5 + 8 = 13."],
+        tools=[{"k": "shapes2d", "shapes": ["pentagon", "octagon"], "show": ["sides"]}],
+        point="A pentagon has 5 sides and an octagon has 8. The total is 13.",
+        ell="Frame: “The pentagon has ___ sides. The octagon has ___ sides.”", tier2="Dot each side as you count it.",
+        watch="Writing 12 or 14 (counting a side twice or missing one). Response: “Mark the first side. Stop when you are back.”",
+        support=dict(concrete=["Build each shape with straws.", "Count the straws: 5 and 8. Put them together: 13."],
+                     visual=["Number the sides of each shape.", "Add the two last numbers: 5 + 8."],
+                     say="“Each straight edge is one side. Count each shape, then add.”", ideas="Count the sides of one shape at a time.",
+                     tools=[{"k": "shapes2d", "shapes": ["pentagon", "octagon"], "show": ["sides"]}])),
+    _gd(intro="In this box we find the total: QR 1, 0.50, 0.25 and 0.05.",
+        steps=["Start with QR 1.", "Count on 0.50: QR 1.50.", "Count on 0.25: QR 1.75.", "Count on 0.05: QR 1.80."],
+        tools=[{"k": "coins", "coins": [100, 50, 25, 5], "price": "QR 1.80"}],
+        point="Start with the biggest value and count on. 100 dirhams make QR 1.",
+        ell="Frame: “The total is QR ___.”", tier2="Touch each coin as you count on.",
+        watch="Writing QR 4 (counting the coins). Response: “Read the value on each coin.”",
+        support=dict(concrete=["Lay out play money: QR 1, 0.50, 0.25, 0.05.", "Count on from the biggest: 1, 1.50, 1.75, 1.80."],
+                     visual=["Draw the coins in a row, biggest first.", "Write the running total under each one."],
+                     say="“Count the value of each coin, not how many coins.”", ideas="First add only QR 1 and 0.50.",
+                     tools=[{"k": "coins", "coins": [100, 50, 25, 5], "price": "QR 1.80"}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

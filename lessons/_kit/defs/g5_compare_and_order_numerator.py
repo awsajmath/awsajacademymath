@@ -56,12 +56,12 @@ L = dict(
              strand="Function machines", when="last month"),
         dict(q=f'Find the next term.<div class="vis">{seq([2, 5, 8, 11, None], "+ 3", fs=34, bw=80, gap=40)}</div>', a="14",
              slide="2, 5, 8, 11, ___", strand="Sequences", when="last week"),
-        dict(q='<p class="big">4.2 ÷ 6 =</p>', a="0.7", slide="4.2 ÷ 6 = ___", strand="Decimals", when="last term", calc=True),
+        dict(q=f'Write as a decimal.<p class="big">3 tenths and 6 hundredths = {BOX}</p>', a="0.36", slide="Write 3 tenths and 6 hundredths as a decimal.", strand="Decimals", when="last term"),
     ],
     prereq=[
         dict(q=f'Write &lt;, &gt; or =.<div class="vis">{E((3, 7), "o", (5, 7), fs=44)}</div>', a="3/7 &lt; 5/7", slide="3/7 ___ 5/7"),
         dict(q=f'Complete.<div class="vis">{scale(3, 7, 2, n2=None)}</div>', a="6/14", slide="3/7 = ___/14"),
-        dict(q=f'Is 7/12 greater than 1/2?{choices(["Yes", "No"])}', a="Yes (1/2 = 6/12)", slide="Is 7/12 greater than 1/2?"),
+        dict(q=f'Is 7/12 greater than 1/2? Circle.{choices(["Yes", "No"])}', a="Yes (1/2 = 6/12)", slide="Is 7/12 greater than 1/2? Circle Yes or No."),
     ],
     intro=dict(
         vocab=[("numerator", "the top number: how many parts"), ("denominator", "the bottom number: the equal parts in 1 whole"),
@@ -79,7 +79,7 @@ L = dict(
         pcmp((3, 5), (3, 8), split=False, a="3/5 &gt; 3/8"),
         dict(prompt="Order from smallest to greatest.", svg=stack(bars3([(2, 3), (2, 9), (2, 5)]), order_row(3, "<", fs=36)), a="2/9, 2/5, 2/3"),
         dict(prompt="Write &lt;, &gt; or =.", svg=cnum((2, 5), (4, 9), 4), a="2/5 = 4/10; 4/10 &lt; 4/9, so 2/5 &lt; 4/9"),
-        dict(prompt="Tiny says 1/4 &lt; 1/5 because 4 &lt; 5. Is Tiny right?", svg=cmp_bars((1, 4), (1, 5)), work=choices(["Yes", "No"]),
+        dict(prompt="Tiny says 1/4 &lt; 1/5 because 4 &lt; 5. Is Tiny right? Circle Yes or No.", svg=cmp_bars((1, 4), (1, 5)), work=choices(["Yes", "No"]),
              a="No. Fourths are bigger than fifths, so 1/4 &gt; 1/5."),
     ],
     youdo=[
@@ -109,7 +109,7 @@ L["guide"] = guide(
     dnm="more parts means smaller parts: 1/4 > 1/5. With different numerators, make a common numerator (or a common denominator), or compare with 1/2.",
     model="Two bars of the same length with the same number of parts shaded: the bar with smaller parts has less shaded.",
     avoid="“Bigger denominator, bigger fraction.” Always reaching for a common denominator when a common numerator or 1/2 is quicker.",
-    strands=["divide facts", "function machines", "sequences", "divide decimals"],
+    strands=["divide facts", "function machines", "sequences", "decimals"],
     checks=["Same denominator: 3/7 < 5/7.", "Equivalent fractions: 3/7 = 6/14.", "Compare with 1/2: 7/12 > 1/2."],
     gate="if students cannot make an equivalent fraction (× top and bottom), neither method works: re-teach with the TA pre-teach first.",
     vocab=[("numerator", "the top number: how many parts"), ("denominator", "the bottom number: the equal parts in 1 whole"), ("compare", "find which is greater or less")],
@@ -128,7 +128,7 @@ L["guide"] = guide(
     stems="“The numerators are the same.” · “___ has smaller parts, so ___ is less than ___.” · “I know ___ is greater than 1/2 because ___.”",
     support="Fraction strips, the Compare fraction lines tool, multiplication chart.",
 )
-L["warm_guide"] = warm_guide(["divide facts", "function machines", "sequences", "divide decimals"],
+L["warm_guide"] = warm_guide(["divide facts", "function machines", "sequences", "decimals"],
                              "Give a multiplication chart for box 1. Read box 2 aloud: “times 3, then add 2.”")
 L["learn_guide"] = learn_guide(
     intro="In this lesson we will compare and order fractions with the same numerator.",
@@ -234,3 +234,104 @@ finish(L, {
               [FL([5, 8, 11], ["3/8", "3/11", "3/5"])], you=False, reveals="Orders a set with the rule."),
     ],
 })
+
+
+# ---- 26 Nov additions: Visual / concrete support card on every problem + warm-up notes (qw6 part 3) ----
+from lessons import _gd
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _fb(n, d):
+    return {"k": "fractionbar", "den": d, "shaded": n, "bars": 1, "labelParts": True}
+
+
+def _sn(a, b):
+    small = a if a[1] > b[1] else b
+    s = "&lt;" if a[1] > b[1] else "&gt;"
+    return _S([f"Take a strip cut into {a[1]} and a strip cut into {b[1]} (the same length).", f"Shade {a[0]} parts on each strip.",
+               f"Put the strips one under the other: {small[1]}ths are smaller, so {small[0]}/{small[1]} covers less."],
+              [f"Draw 2 bars the same length: one in {a[1]} parts, one in {b[1]} parts.", f"Shade {a[0]} on each. Write {a[0]}/{a[1]} {s} {b[0]}/{b[1]}."],
+              "“Same number of parts shaded. More parts in the whole means smaller parts.”",
+              [{"k": "fractionlines", "dens": sorted({a[1], b[1]}), "to": 1, "marks": [f"{a[0]}/{a[1]}", f"{b[0]}/{b[1]}"]}, _fb(*a), _fb(*b)])
+
+
+def _cn(a, b, N):
+    ch = a if a[0] != N else b
+    f = N // ch[0]
+    s = "&lt;" if a[1] * N // a[0] > b[1] * N // b[0] else "&gt;"
+    return _S([f"Shade {ch[0]}/{ch[1]} on a fraction strip.", f"Cut every part into {f}: now {N}/{ch[1] * f}, the same amount.",
+               f"Now both fractions have {N} parts shaded: lay the strips together and compare the part sizes."],
+              [f"Write {ch[0]}/{ch[1]} with × {f} arrows top and bottom: {N}/{ch[1] * f}.", f"Compare {N}/{a[1] * N // a[0]} and {N}/{b[1] * N // b[0]}: {a[0]}/{a[1]} {s} {b[0]}/{b[1]}."],
+              "“× top and bottom by the same number: the same amount, cut into more parts.”",
+              [{"k": "fractionlines", "dens": sorted({a[1], b[1], ch[1] * f}), "to": 1, "marks": [f"{a[0]}/{a[1]}", f"{b[0]}/{b[1]}"]}, MC(ch[0])])
+
+
+def _ord(fr, asc=True):
+    n = fr[0][0]
+    o = sorted(fr, key=lambda t: t[1], reverse=asc)
+    txt = ", ".join(f"{t[0]}/{t[1]}" for t in o)
+    return _S([f"Take strips cut into {', '.join(str(t[1]) for t in fr)} (the same length). Shade {n} parts on each.",
+               "Line the strips up at the left end. Compare how far the shading reaches.", f"Order: {txt}."],
+              [f"Draw the bars one under another. Shade {n} parts on each.", f"Draw a line at the end of each shading: {txt}."],
+              "“Same numerator: fewer parts in the whole means bigger parts.”",
+              [{"k": "fractionlines", "dens": sorted(t[1] for t in fr), "to": 1, "marks": [f"{t[0]}/{t[1]}" for t in fr]}])
+
+
+SUP = {
+    "prereq": [
+        _S(["Take a strip cut into 7. Shade 3 parts.", "Take another 7ths strip. Shade 5 parts.", "Same size parts: 3 parts &lt; 5 parts."],
+           ["Draw 2 bars of 7 parts. Shade 3 and 5.", "Write 3/7 &lt; 5/7."], "“Same denominator: same size parts. Count the parts.”", [_fb(3, 7), _fb(5, 7), FL([7], ["3/7", "5/7"])]),
+        _S(["Shade 3/7 on a strip.", "Cut every seventh into 2: now 14 parts, 6 shaded.", "The shaded amount did not change: 3/7 = 6/14."],
+           ["Draw a bar of 7, shade 3. Draw a line through the middle of each part.", "Count: 6 of 14."], "“× 2 top and bottom: same amount, 2 times as many parts.”",
+           [FL([7, 14], ["3/7", "6/14"]), _fb(3, 7)]),
+        _S(["Take a 12ths strip. Fold it in half: the fold is at 6/12.", "Shade 7 parts: the shading goes past the fold."], ["Draw a bar of 12. Mark half at 6.", "7 is past 6: 7/12 > 1/2."],
+           "“Half of 12 parts is 6 parts.”", [FL([2, 12], ["7/12", "1/2"]), _fb(7, 12)]),
+    ],
+    "ido": [_sn((4, 9), (4, 5)), _sn((2, 3), (2, 7)), _cn((3, 7), (6, 11), 6)],
+    "wedo": [_sn((3, 5), (3, 8)), _ord([(2, 3), (2, 9), (2, 5)]), _cn((2, 5), (4, 9), 4), _sn((1, 4), (1, 5))],
+    "youdo": [_sn((5, 6), (5, 8)), _sn((3, 10), (3, 4)), _sn((1, 7), (1, 3)), _ord([(4, 5), (4, 11), (4, 7)], asc=False),
+              _cn((2, 3), (4, 7), 4), _cn((3, 8), (6, 13), 6),
+              _S(["Take a 7ths strip and an 8ths strip. Fold each in half.", "Shade 5/7: past the fold. Shade 3/8: before the fold.", "5/7 is greater."],
+                 ["Draw bars of 7 and 8 with a half line.", "5 > 3.5 and 3 &lt; 4."], "“More than half beats less than half.”",
+                 [FL([2, 7, 8], ["5/7", "3/8"]), _fb(5, 7), _fb(3, 8)]),
+              _S(["Show 2 wholes with 2 full strips for each number: the wholes match.", "Change 1/5 to 3/15: cut each fifth into 3.", "3/8 and 3/15: eighths are bigger, so 2 3/8 > 2 1/5."],
+                 ["Cover the 2 wholes. Draw bars for 3/8 and 3/15.", "Write 2 3/8 > 2 1/5."], "“Same wholes: compare the fractions.”",
+                 [{"k": "mixedfrac", "whole": 2, "num": 3, "den": 8}, {"k": "mixedfrac", "whole": 2, "num": 1, "den": 5}, FL([5, 8, 15], ["3/8", "1/5"])])],
+    "exit": [_S(["Shade 4 parts on a 7ths strip and a 5ths strip; then 3 parts on a 10ths and an 11ths strip.", "Line each pair up and compare."],
+                ["Draw the 2 pairs of bars. Shade and compare.", "4/7 &lt; 4/5; 3/10 > 3/11."], "“More parts in the whole means smaller parts.”",
+                [FL([5, 7], ["4/7", "4/5"]), FL([10, 11], ["3/10", "3/11"])]),
+             _ord([(3, 8), (3, 11), (3, 5)])],
+}
+for _k, _lst in SUP.items():
+    assert len(_lst) == len(L[_k]), (_k, len(_lst), len(L[_k]))
+    for _p, _s in zip(L[_k], _lst):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="We divide 96 by 8.", steps=["Think: 8 times what is 96?", "8 × 10 = 80, 8 × 2 = 16.", "10 + 2 = 12."], point="Division undoes multiplication: 96 shared into 8 equal groups.",
+        ell="Frame: “96 divided by 8 is ___.”", tier2="Read down the 8 column of the chart to 96.", watch="Writing 11. Response: “Check: 8 × 11 = 88.”",
+        tools=[{"k": "multchart", "col": 8, "hit": [12, 8]}, {"k": "barmodel", "mode": "share", "total": 96, "groups": 8, "each": "?", "answer": 12}],
+        support=_S(["Take 96 cubes. Make groups of 8: 10 groups use 80.", "16 left: 2 more groups. 12 groups."], ["Draw a bar of 96: 80 and 16.", "80 ÷ 8 = 10, 16 ÷ 8 = 2."],
+                   "“How many 8s make 96?”", [{"k": "barmodel", "mode": "group", "total": 96, "each": 8, "groups": "?", "answer": 12}])),
+    _gd(intro="We use a function machine.", steps=["Input 5.", "× 3: 15.", "+ 2: 17."], point="The machine does the steps in order, so we multiply first, then add.",
+        ell="Frame: “5 times 3 is 15. 15 add 2 is 17.”", tier2="Cover the second box until the first is done.", watch="Writing 21 (5 + 2, then × 3). Response: “Which box comes first?”",
+        tools=[{"k": "ruletable", "rule": "× 3 + 2", "inputs": [5], "outputs": ["?"]}],
+        support=_S(["Make 3 groups of 5 counters: 15.", "Add 2 more counters: 17."], ["Draw the 2 boxes with arrows. Write 15 after the first box, 17 after the second."],
+                   "“First box, then second box.”", [{"k": "ruletable", "rule": "× 3 + 2", "inputs": [1, 2, 5], "outputs": ["?", "?", "?"]}])),
+    _gd(intro="We find the next term.", steps=["Find the rule: + 3.", "11 + 3 = 14.", "Write 14."], point="Each term is 3 more than the term before.",
+        ell="Frame: “The rule is add 3. The next term is ___.”", tier2="Jump on a number line in 3s.", watch="Writing 13. Response: “Check the jumps: each is 3.”",
+        tools=[{"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all", "marks": [2, 5, 8, 11], "jumps": [[2, 5, "+ 3"], [5, 8, "+ 3"], [8, 11, "+ 3"], [11, 14, "+ 3"]]}],
+        support=_S(["Build towers of 2, 5, 8 and 11 cubes.", "Each tower is 3 more. Build the next: 14."], ["Draw the jumps of + 3 on a number line from 2 to 14."],
+                   "“Same jump every time.”", [{"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all", "jumps": [[2, 5, "+ 3"], [5, 8, "+ 3"], [8, 11, "+ 3"], [11, 14, "+ 3"]]}])),
+    _gd(intro="We write tenths and hundredths as a decimal.", steps=["3 tenths: 3 in the tenths column.", "6 hundredths: 6 in the hundredths column.", "Write 0.36."],
+        point="Each column is 10 times smaller than the one on its left: 3 tenths and 6 hundredths is 36 hundredths.", ell="Frame: “3 tenths and 6 hundredths is ___.”",
+        tier2="Use the place value chart with O, t, h.", watch="Writing 3.6. Response: “3 tenths, not 3 ones.”",
+        tools=[{"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.36"}, {"k": "decimalgrid", "shaded": 36}],
+        support=_S(["Put 3 tenth counters and 6 hundredth counters on a place value chart.", "No ones: write 0. Read 0.36."], ["Shade 3 columns and 6 squares on a hundred grid: 36 of 100."],
+                   "“Tenths after the point, then hundredths.”", [{"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.36"}, {"k": "decimalgrid", "shaded": 36}])),
+]

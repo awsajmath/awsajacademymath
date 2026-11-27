@@ -98,6 +98,18 @@ def tower(a, b, s=30):
     return svg._svg(8 + (a + b) * s, s + 8, body)
 
 
+def cubes_rod(n, s=40):
+    """n loose red cubes above a ten rod (10 joined yellow cubes), lined up on the left: how many more cubes make 10?
+    (the test's cubes + ___ = ten rod format)."""
+    body = ""
+    for i in range(n):
+        body += f'<rect x="{4+i*s}" y="4" width="{s}" height="{s}" fill="{RED}" stroke="#222" stroke-width="2"/>'
+    for i in range(10):
+        body += f'<rect x="{4+i*s}" y="{s+30}" width="{s}" height="{s}" fill="{YEL}" stroke="#222" stroke-width="1.5"/>'
+    body += f'<rect x="4" y="{s+30}" width="{10*s}" height="{s}" fill="none" stroke="#222" stroke-width="3"/>'
+    return svg._svg(10 * s + 8, 2 * s + 38, body)
+
+
 def bar10(a, s=36, h=46):
     """bar model drawn on 10 equal squares: whole 10 on top, a red counters in the first part, the other part empty."""
     W = 10 * s
@@ -223,7 +235,7 @@ L = dict(
         dict(stars=1, wide=True, prompt="Find the missing part.", svg=svg.side_by_side(_tf(5, 0, cell=60), pw(10, [5, None], r=34), gap=30),
              work=bond(5), a="5. 5 + 5 = 10"),
         dict(stars=2, wide=True, prompt="Complete the bar model.", svg=bar10(7, s=30, h=40), work=bond(7), a="3. 7 + 3 = 10"),
-        dict(stars=2, wide=True, prompt="Complete the bar model.", svg=bar10(6, s=30, h=40), work=bond(6), a="4. 6 + 4 = 10"),
+        dict(stars=2, wide=True, prompt="How many more cubes make 10?", svg=cubes_rod(6), work=f'<p class="frame">6 + {BOX} = 10</p>', a="4. 6 + 4 = 10"),
         dict(stars=2, wide=True, prompt="10 sweets. Sam has 4. Mo has the rest. How many sweets does Mo have?", svg=sweets_grid(),
              work=f'<p class="frame">Mo has {BOX} sweets.</p>', a="6 sweets. 4 + 6 = 10"),
         dict(stars=3, wide=True, prompt="Tiny says 5 + 4 = 10. Is Tiny right?", svg=_tf(5, 4, write=True),
@@ -247,7 +259,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the whole is always 10. The parts can swap (7 + 3 and 3 + 7 are the same bond). Zero is a part too: 10 + 0 = 10.</div>
 <h4>Key model</h4><p>Ten frame filled to 10 with two colors, then the part-whole model (whole 10), then the bar model.</p>
 <h4>Avoid</h4><p>Chanting the bonds without the ten frame. Bonds within 20 and subtraction facts are later steps.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: number (dots), compare, 1 more, part-whole.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: number (dots), compare, 1 more, shape.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count to 10: a full ten frame is 10.</li><li>Altogether: 3 red and 2 yellow is 5.</li><li>Bonds within 10: the whole is 8, one part is 6, the other part is 2.</li></ul>
 <div class="dnm"><b>Gate:</b> if bonds within 10 are not secure, stay there. Run the TA pre-teach first: shake 6 two-color counters, name the 2 parts, fill a part-whole model.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>part</b> = some of it</li><li><b>whole</b> = all of it</li><li><b>number bond to 10</b> = 2 parts that make 10</li></ul>
@@ -267,11 +279,11 @@ L["guide"] = {
 }
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
-    tools=[{"k": "dotcards", "n": 6}, {"k": "numbertrack", "from": 44, "to": 47, "hide": [47], "marker": 46}, {"k": "partwhole", "whole": "?", "parts": [4, 3], "answer": 7}],
+    tools=[{"k": "dotcards", "n": 6}, {"k": "numbertrack", "from": 44, "to": 47, "hide": [47], "marker": 46}, {"k": "shapes2d", "shapes": ["circle", "triangle", "square"]}],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
     ell="Point to each box as you read it. Frames: “There are ___ dots.” “1 more than 46 is ___.”",
     tier2="Read every box aloud. Let students point first. Help: touch each dot once; find 12 and 17 on a number track; say the next number on the track; count both parts with counters.",
-    watch="Box 4: writing 4 or 3 in the whole. Response: “The whole is both parts together. Count them all.”")
+    watch="Box 4: circling the square. Response: “Count the sides: a triangle has 3.”")
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we count a full ten frame.",
         steps=["Touch each counter once.", "Count to 10.", "Say: “It is full. It is 10.”"], tools=[TFR(10), CTR(10)],
@@ -350,10 +362,10 @@ for p, g in zip(L["youdo"], [
         tier2="Put a finger on each empty square and count.",
         steps=["The bar has 10 squares.", "7 are filled.", "Count the empty squares: 3.", "Write 7 + 3 = 10."], tell="“The bar is 10 long. Count the empty part.”",
         ell="Run your finger along the whole bar: “whole, 10.” Then the filled part: “part, 7.”"),
-    _gd(intro="In this problem we complete a bar model. One part is 6.", tools=[BAR(6, 4), TFR(6)],
-        point="★★ Bar model: 6 is one part. Find the other part.", watch="Writing 10 or 6. Response: “How many empty squares?”",
-        steps=["6 squares are filled.", "Count the empty squares: 4.", "Write 6 + 4 = 10."],
-        tell="“Look for the empty squares. Count them.”", ell="Frame: “6 and 4 make 10.” Hold up 6 fingers, then show the last 4.", tier2="Show 6 fingers: “How many more to make 10?”"),
+    _gd(intro="In this problem 6 cubes and a ten rod. How many more cubes make 10?", tools=[{"k": "bundles", "tens": 1, "ones": 6}, TFR(6), PW(6, "?", 4)],
+        point="★★ A ten rod is 10 cubes. 6 cubes and 4 more make a ten rod (the test's cubes + ___ = ten rod format).", watch="Writing 10 or 16. Response: “How many more cubes to make the rod?”",
+        steps=["Count the cubes: 6.", "The rod is 10.", "Count on from 6 to 10: 7, 8, 9, 10.", "Write 4."],
+        tell="“Line the cubes up next to the rod. Count the gap.”", ell="Frame: “6 and 4 make 10.” Hold up 6 fingers, then show the last 4.", tier2="Put 6 real cubes beside a ten rod; add cubes one at a time."),
     _gd(intro="In this problem we share 10 sweets. Sam has 4.", tools=[{"k": "partwhole", "whole": 10, "parts": [4, "?"], "answer": 6}, CTR(10)],
         point="★★ Story: Sam has 4, Mo has the rest.", ell="Read the story aloud twice. Point to Sam's part, then Mo's part.", tier2="Share 10 real cubes: 4 to Sam, the rest to Mo.",
         reveals="Can use a bond to 10 in a story.",
@@ -386,11 +398,91 @@ for p, g in zip(L["exit"], [
 # ---------- Spaced warm-up: 4 large boxes in a 2x2 grid, boxes 1-2 easier, 3-4 harder (Tim, 24 Nov, Q1, Q2, Q11).
 # when: last week / last month / last term (or an earlier grade) / fluency. K W12: last week W11 (part-whole, bonds within 10),
 # last month W08 (1 more, 1 less), last term W07 (compare numbers to 20).
+L["warm_domains"] = ["Number", "Compare", "1 more", "Shape"]
 L["warm4"] = [
     dict(q=f'How many dots?<div class="vis">{svg.dots(6, per_row=3, r=16, gap=44)}</div>', a="6", slide="How many dots?", strand="Number", when="fluency", calc=False),
-    dict(q=f'Circle the <b>bigger</b> number.{choices([12, 17])}', a="17", slide="Circle the bigger number: 12 or 17.", strand="Compare", when="last term", calc=False),
+    dict(q=f'Circle the <b>greater</b> number.{choices([12, 17])}', a="17", slide="Circle the greater number: 12 or 17.", strand="Compare", when="last term", calc=False),
     dict(q=f'Write <b>1 more</b> than 46.<div class="vis">{_trk([44, 45, 46, None])}</div>', a="47", slide="Write 1 more than 46.", strand="1 more", when="last month", calc=False),
-    dict(q=f'Find the whole.<div class="vis">{pw(None, [4, 3], r=34, fs=30)}</div>', a="7", slide="The parts are 4 and 3. Find the whole.", strand="Part-whole", when="last week", calc=False),
+    dict(q=f'Circle the <b>triangle</b>.<div class="vis">{wshapes("circle", "tri", "square")}</div>', a="the triangle (2nd shape)", slide="Circle the triangle.", strand="Shape", when="last term", calc=False),
 ]
 L["warm"] = [dict(low=w, high=w) for w in L["warm4"]]          # old 4-row form, for the PowerPoint builder
 L["student_intro"] = "In this lesson we will find 2 parts that make 10. We will write number bonds to 10."
+
+# ---------- Visual / concrete support cards + warm-up wording and tools (QA qw1, 26 Nov additions) ----------
+# The notes are plain _gd strings, so each card (_gd(support=...) alone) is added at the end of its note.
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _B(a, find=None, ideas=None):
+    """support card for the bond a + (10 - a) = 10; find = 'part' when the other part is unknown."""
+    b = 10 - a
+    conc = [f"Put {a} red counters on a ten frame.", f"Fill the empty squares with yellow: {b}.", f"The frame is full: {a} and {b} make 10."]
+    if find:
+        conc = [f"Put {a} red counters on a ten frame.", f"Count the empty squares: {b}.", f"Fill them with yellow to check: the frame is full."]
+    vis = [f"Draw a ten frame. Color {a} squares red.", f"Color the empty squares yellow and count them: {b}.", f"Write {a} + {b} = 10."]
+    return _S(conc, vis, f"“{a} and {b} are a number bond to 10.”", [TFR(a, b) if not find else TFR(a), PW(a, "?", b)], ideas)
+
+
+_cards = {
+    "prereq": [_S(["Put 1 counter in each square of a ten frame.", "Count as you place them: 1 to 10."], ["Cross off each counter as you count."],
+                  "“A full ten frame is 10.”", [TFR(10)]),
+               _S(["Put 3 red and 2 yellow counters on a ten frame.", "Count them all: 5."], ["Draw 3 red dots and 2 yellow dots.", "Count all the dots: 5."],
+                  "“3 and 2 make 5 altogether.”", [TFR(3, 2), {"k": "partwhole", "whole": "?", "parts": [3, 2], "answer": 5}]),
+               _S(["Put 8 counters on the whole circle of a part-whole mat.", "Move 6 to one part, the rest to the other part.", "Count the other part: 2."],
+                  ["Draw 6 dots. Count on to 8, drawing 2 more.", "The 2 new dots are the other part."], "“6 and 2 make 8.”",
+                  [{"k": "partwhole", "whole": 8, "parts": [6, "?"], "answer": 2}, {"k": "tenframe", "count": 6}])],
+    "ido": [_S(["Build a tower of 10 cubes: 4 red, 6 green.", "Count the red: 4. Count the green: 6.", "The tower is 10."], ["Draw the tower: 4 red squares, 6 green.", "Write 4 + 6 = 10."],
+               "“4 and 6 are a number bond to 10.”", [{"k": "counters", "n": 10, "rows": 5}, PW(4, 6)]),
+            _B(7, ideas="Turn the ten frame round: 3 yellow first, then 7 red. 3 + 7 = 10. Same bond.")],
+    "wedo": [_B(1), _B(2, "part"),
+             _S(["Fill a ten frame with 10 red counters.", "How many yellow? None: 0.", "10 and 0 make 10."], ["Draw a full red ten frame.", "Write 10 + 0 = 10."],
+                "“Zero is a part too: 10 and 0 make 10.”", [TFR(10), PW(10, 0)]),
+             _S(["Put 10 chairs in a row as swings.", "5 students sit down.", "Count the empty chairs: 5."], ["Color 5 squares of the bar.", "Count the empty squares: 5."],
+                "“5 and 5 make 10.”", [BAR(5, 5), TFR(5)])],
+    "youdo": [_B(9), _S(["Fill a ten frame with 10 yellow counters.", "How many red? None: 0."], ["Write 0 for red and 10 for yellow.", "Write 0 + 10 = 10."],
+                        "“0 and 10 make 10.”", [TFR(0, 10), PW(0, 10)]),
+              _B(5, "part"), _B(7, "part", ideas="Run a finger along the bar: 7 filled, then count the empty part."),
+              _S(["Put 6 cubes beside a ten rod.", "Add cubes one at a time until they are as long as the rod: 7, 8, 9, 10.", "You added 4."],
+                 ["Draw 6 cubes and a rod of 10.", "Draw more cubes until they match the rod. Count the new ones: 4."], "“6 and 4 make 10.”",
+                 [{"k": "bundles", "tens": 1, "ones": 6}, PW(6, "?", 4)]),
+              _S(["Put 10 counters for the sweets.", "Give Sam 4. Give Mo the rest.", "Count Mo's: 6."], ["Cross out 4 sweets for Sam.", "Count the sweets left: 6."],
+                 "“4 and 6 make 10. Mo has 6.”", [{"k": "partwhole", "whole": 10, "parts": [4, "?"], "answer": 6}, CTR(10)]),
+              _S(["Put 5 red and 4 yellow counters on a ten frame.", "Is the frame full? No: 1 square is empty.", "5 + 4 = 9, not 10. 5 + 5 = 10."],
+                 ["Count the empty squares in the picture: 1.", "Write 5 + 5 = 10."], "“A bond to 10 fills the frame.”", [TFR(5, 4), PW(5, "?", 5)]),
+              _S(["Fill a ten frame with red and yellow counters.", "Count each color and say the bond.", "Change 1 counter and say a new bond."],
+                 ["Color one frame 3 red, 7 yellow.", "Color the other 5 red, 5 yellow.", "Write the 2 bonds."], "“Any 2 parts that fill the frame make 10.”",
+                 [TFR(3, 7), TFR(5, 5)])],
+    "exit": [_B(3, "part"), _S(["Put 8 red and 2 yellow counters on a ten frame.", "Is it full? Yes: True."], ["Count the empty squares: 0.", "8 + 2 = 10."],
+                               "“8 and 2 are a bond to 10.”", [TFR(8, 2), PW(8, 2)])],
+}
+for _sec, _lst in _cards.items():
+    assert len(_lst) == len(L[_sec]), (_sec, len(_lst), len(L[_sec]))
+    for _p, _c in zip(L[_sec], _lst):
+        _p["guide"] = _p["guide"] + _gd(support=_c)
+
+L["warm4_guides"] = [
+    _gd(intro="How many dots?", steps=["Look at the 2 rows of 3.", "Touch each dot once.", "Write 6."], point="The last number we say tells how many. 3 and 3 is 6.",
+        ell="Frame: “There are 6 dots.”", tier2="Put a counter on each dot.", watch="Counting a dot twice. Response: “Touch each one once.”",
+        tools=[{"k": "dotcards", "n": 6, "layout": "dice"}],
+        support=_S(["Put 6 counters in 2 rows of 3.", "Move each one as you count it."], ["Cross off each dot as you count it."], "“3 and 3 more: 6.”",
+                   [{"k": "counters", "n": 6, "rows": 3}])),
+    _gd(intro="Which number is greater: 12 or 17?", steps=["Find 12 and 17 on a number track.", "17 comes later.", "Circle 17."],
+        point="The number that comes later when we count is greater.", ell="Frame: “17 is greater than 12.”", tier2="Build both with cube towers.",
+        watch="Circling 12. Response: “Which comes later when we count?”", tools=[{"k": "compare", "a": 12, "b": 17}, {"k": "numbertrack", "from": 10, "to": 20}],
+        support=_S(["Build towers of 12 and 17 cubes.", "Stand them side by side: 17 is taller."], ["Find 12 and 17 on a number track.", "17 is further along."],
+                   "“17 comes after 12, so 17 is greater.”", [{"k": "compare", "a": 12, "b": 17}])),
+    _gd(intro="What is 1 more than 46?", steps=["Find 46 on the track.", "Step to the next number.", "Write 47."], point="1 more is the next number when we count.",
+        ell="Frame: “1 more than 46 is 47.”", tier2="Point along a hundred square.", watch="Writing 45. Response: “More: go forwards.”",
+        tools=[{"k": "numbertrack", "from": 44, "to": 47, "hide": [47], "marker": 46}],
+        support=_S(["Lay 4 bundles of 10 straws and 6 straws: 46.", "Add 1 straw: 47."], ["On a hundred square, go to 46 and step 1 forwards: 47."],
+                   "“1 more than 46 is 47.”", [{"k": "bundles", "tens": 4, "ones": 6}, {"k": "hundred", "window": [41, 50]}])),
+    _gd(intro="Find the triangle.", steps=["Look at each shape.", "Count the sides: 3.", "Circle the triangle."],
+        point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 sides.”",
+        tier2="Hold a real triangle block.", watch="Circling the square. Response: “Count the sides.”",
+        tools=[{"k": "shapes2d", "shapes": ["circle", "triangle", "square"]}],
+        support=_S(["Feel a triangle, a circle and a square block.", "Count the sides of each."], ["Trace the triangle. Number its sides 1, 2, 3."],
+                   "“A triangle has 3 sides.”", [{"k": "shapes2d", "shape": "triangle", "show": ["sides"]}])),
+]

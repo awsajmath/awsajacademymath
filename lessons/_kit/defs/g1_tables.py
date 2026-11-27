@@ -10,13 +10,14 @@ from defs._yb36 import (N, attach, finish_warm, guide, gd, finish, vis, big, fr,
 
 SPORT = dtable(["Sport", "Children"], [["football", 16], ["tennis", 8], ["running", 3]], widths=[190, 160])
 FRUIT = dtable(["Fruit", "Children"], [["apple", 7], ["banana", 4], ["orange", 9], ["grapes", 5]], widths=[190, 160])
+PET = dtable(["Pet", "Children"], [["cat", 5], ["dog", 12], ["fish", 7]], widths=[190, 160])
 WX = dtable(["Weather", "Tally", "Total"], [["sun", ("t", 9), None], ["rain", ("t", 8), None], ["cloud", ("t", 14), None]], widths=[150, 200, 110])
 
 WARM4 = [
     calc("9 + 5 =", "14", "Addition", "fluency"),
     Wm(wq("Count the tally marks.", tally(7)) + big("{B}"), "7", "Count the tally marks.", "Data", "last week"),
     Wm(wq(f"Is {HALF} shaded? Circle.", pie(2, 1, r=48)) + yes_no(), "yes", "Is 1 half shaded?", "Fractions", "last month"),
-    calc("47 − 20 =", "27", "Subtract tens", "last term"),
+    calc("50 − 20 =", "30", "Subtract tens", "last term"),
 ]
 
 L = dict(
@@ -74,7 +75,7 @@ L = dict(
     exit=[
         dict(wide=True, prompt="Find how many more chose chocolate than vanilla.", svg=dtable(["Flavor", "Children"], [["chocolate", 13], ["vanilla", 7]], widths=[190, 160]),
              work=big("{B} more"), a="13 − 7 = 6 more"),
-        dict(wide=True, prompt="Which sport is the most popular? Circle.", svg=SPORT, work=choices(["football", "tennis", "running"]), a="football"),
+        dict(wide=True, prompt="Which pet is the most popular? Circle.", svg=PET, work=choices(["cat", "dog", "fish"]), a="dog (12 is the biggest)"),
     ],
 )
 L["student_intro"] = "In this lesson we will read and fill in tables. We read across the row to find the number."
@@ -105,7 +106,7 @@ L["guide"] = guide(
     stuck="Cover the other rows with a card; ask about one row at a time. Use a 2-row table first.",
     indep="Check every student's first ★ problem within 2 minutes. Cubes and a card to cover rows on the tables. Read each question aloud.",
     skip="Protect: read a row, most and least. Leave the ★★★ problems (total of all rows, explain Tiny) until reading rows is secure.",
-    exits=["Chocolate 13, vanilla 7: 6 more. Knows more is the difference.", "Football is most popular: compares the numbers."],
+    exits=["Chocolate 13, vanilla 7: 6 more. Knows more is the difference.", "Dog is most popular (12): compares the numbers."],
     show="Show the sport table. “Which sport is most popular? How do you know?” (football, 16 is the biggest number.)",
     stems="“The table shows ___.” “There are ___ (cows).” “___ is most popular. It has the biggest number.” “To find how many more, I subtract.”",
     support="A card to cover rows, cubes to build towers for each row, mini whiteboards.",
@@ -183,8 +184,114 @@ attach(L, {
         N("In this problem we find how many more chose chocolate.", "The difference: 13 − 7 = 6.", ["Chocolate 13.", "Vanilla 7.", "13 − 7 = 6."],
           "Read the question aloud.", "Read aloud. Allow cubes.", "Writing 20 (adds). Note it; do not correct during the exit ticket.",
           reveals="More is the difference.", tools=[{"k": "datatable", "cols": ["Children"], "rows": ["chocolate", "vanilla"], "data": [[13], [7]], "corner": "Flavor"}, CMP(13, 7, "chocolate", "vanilla")]),
-        N("In this problem we find the most popular sport.", "16 is the biggest: football.", ["Read 16, 8, 3.", "Circle football."],
-          "Read the question aloud.", "Read aloud.", "Circling the first row without reading. Note it for tomorrow.", reveals="Compares numbers in a table.", tools=[{"k": "datatable", "cols": ["Children"], "rows": ["football", "tennis", "running"], "data": [[16], [8], [3]], "corner": "Sport"}, CT(16)]),
+        N("In this problem we find the most popular pet.", "12 is the biggest: dog.", ["Read 5, 12, 7.", "Circle dog."],
+          "Read the question aloud.", "Read aloud.", "Circling the first row without reading. Note it for tomorrow.", reveals="Compares numbers in a table.", tools=[{"k": "datatable", "cols": ["Children"], "rows": ["cat", "dog", "fish"], "data": [[5], [12], [7]], "corner": "Pet"}, {"k": "compare", "a": 12, "b": 7}]),
     ],
 })
 finish(L)
+
+
+# ---------- 26 Nov additions (qw2 part05): support cards, warm4_guides, tools pre-loaded ----------
+from lessons import _gd as _gd26
+
+
+def _s(c, v, say, tools, ideas=None):
+    d = dict(concrete=c, visual=v, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add(sec, sups):
+    assert len(sups) == len(L[sec]), (sec, len(sups), len(L[sec]))
+    for p, s in zip(L[sec], sups): p["guide"] = p.get("guide", "") + _gd26(support=s)
+
+
+def DT(corner, rows, vals):
+    return {"k": "datatable", "cols": ["Children"], "rows": rows, "data": [[v] for v in vals], "corner": corner}
+
+
+def BC(cats, vals):
+    return {"k": "barchart", "cats": cats, "vals": vals, "step": 2 if max(vals) > 10 else 1, "showValues": True}
+
+
+SP = (["football", "tennis", "running"], [16, 8, 3])
+FR = (["apple", "banana", "orange", "grapes"], [7, 4, 9, 5])
+
+
+def _row(corner, rows, vals, want):
+    v = vals[rows.index(want)]
+    return _s([f"Build a cube tower for each row: {', '.join(f'{r} {n}' for r, n in zip(rows, vals))}.", f"Put a card under the {want} row.", f"Count the {want} tower: {v}."],
+              [f"Put your finger on “{want}”.", f"Slide straight across the row to {v}."],
+              f"“Each row pairs a word with its number. {want}: {v}.”", [DT(corner, rows, vals), BC(rows, vals)])
+
+
+def _most(corner, rows, vals, least=False):
+    v = min(vals) if least else max(vals); w = rows[vals.index(v)]
+    word = "shortest" if least else "tallest"
+    return _s([f"Build a cube tower for each row: {', '.join(str(n) for n in vals)}.", "Stand the towers side by side.", f"The {word} tower is {w}: {v}."],
+              ["Draw a bar for each row on squared paper.", f"Circle the {word} bar: {w}."],
+              f"“{'Least' if least else 'Most'} popular has the {'smallest' if least else 'biggest'} number, so the {word} tower.”", [DT(corner, rows, vals), BC(rows, vals)])
+
+
+def _more(corner, rows, vals, a, b):
+    va, vb = vals[rows.index(a)], vals[rows.index(b)]
+    return _s([f"Build a tower of {va} cubes for {a}.", f"Build a tower of {vb} cubes for {b}.", "Stand them side by side.", f"Count the extra cubes on top: {va - vb}."],
+              [f"Draw 2 bars: {a} {va}, {b} {vb}.", f"Shade the gap: {va} − {vb} = {va - vb}."],
+              "“How many more is the gap between the towers. We subtract.”",
+              [{"k": "barmodel", "mode": "compare", "bars": [{"label": a, "value": va}, {"label": b, "value": vb}], "diff": "?", "answer": va - vb}, DT(corner, rows, vals)])
+
+
+def _countin(kinds, items):
+    return _s(["Give paper shapes or picture cards to match the picture.", "Sort them into piles, one pile a kind.", "Count each pile. Write the number in its row."],
+              ["Cross off each picture as you count it.", "Make a tally mark for each one, then count the tally."],
+              "“Count one kind at a time. Each number goes in its own row.”",
+              [{"k": "objects", "items": items}, {"k": "tally", "cats": kinds, "counts": [i["n"] for i in items], "hide": True}])
+
+
+def _tal(cats, counts):
+    return _s([f"Lay cubes on the marks: {', '.join(f'{c} {n}' for c, n in zip(cats, counts))}.", "Snap each gate of 5 cubes into a stick.", "Count the sticks in 5s, then the single cubes."],
+              ["Circle each gate of 5.", "Count: 5, 10, then 1 more each mark."],
+              "“A gate is 5 marks, so we count gates in 5s.”", [{"k": "tally", "cats": cats, "counts": counts, "hide": True}, {"k": "counters", "n": max(counts)}])
+
+
+_add("prereq", [
+    _s(["Lay 12 cubes on the 12 marks.", "Snap each gate of 5 into a stick.", "Count: 5, 10, 11, 12."], ["Circle each gate.", "Count 5, 10, then 11, 12."], "“A gate is 5 marks.”", [{"k": "tally", "n": 12, "hide": True}, {"k": "tenframe", "count": 10, "frames": 2, "count2": 2}]),
+    _s(["Put 14 counters on 2 ten frames.", "Take away 4: 10 left.", "Take away 4 more: 6."], ["Draw a number line 4 to 14.", "Jump back 4 to 10, then 4 more."], "“8 is 4 and 4. 14 − 4 = 10, 10 − 4 = 6.”",
+       [{"k": "tenframe", "count": 10, "frames": 2, "count2": 4}, {"k": "numberline", "from": 4, "to": 14, "jumps": [[14, 10, "−4"], [10, 6, "−4"]]}]),
+    _s(["Build 16 and 8 as cube towers.", "Stand them side by side.", "The taller tower is 16."], ["Draw 16 and 8 on a number line.", "16 is further along."], "“16 has 1 ten and 6 ones. 8 has no tens, so 16 is bigger.”",
+       [{"k": "compare", "a": 16, "b": 8}, {"k": "numberline", "from": 0, "to": 20, "marks": [8, 16]}]),
+])
+_add("ido", [_countin(["cow", "sheep", "bird"], [{"kind": "ball", "n": 2}, {"kind": "cube", "n": 6}, {"kind": "star", "n": 3}]),
+             _tal(["sun", "rain", "cloud"], [9, 8, 14])])
+_add("wedo", [_row("Sport", *SP, "tennis"), _most("Sport", *SP), _more("Sport", *SP, "football", "tennis"),
+              _countin(["square", "triangle", "circle"], [{"kind": "cube", "n": 7}, {"kind": "star", "n": 5}, {"kind": "ball", "n": 6}])])
+_add("youdo", [_row("Fruit", *FR, "banana"), _most("Fruit", *FR), _countin(["star", "circle"], [{"kind": "star", "n": 4}, {"kind": "ball", "n": 6}]),
+               _most("Fruit", *FR, least=True), _more("Fruit", *FR, "orange", "banana"), _tal(["red", "blue", "green"], [6, 11, 3]),
+               _s(["Build cube towers 7, 4, 9 and 5.", "Join 7 and 4: 11. Add 9: 20.", "Add 5: 25 cubes."], ["Draw a part-whole model with 4 parts: 7, 4, 9, 5.", "Add 2 parts at a time. Look for 10."],
+                  "“In all means every row together.”", [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [7, 4, 9, 5], "answer": 25}, DT("Fruit", *FR)]),
+               _more("Fruit", *FR, "orange", "banana")])
+_add("exit", [_more("Flavor", ["chocolate", "vanilla"], [13, 7], "chocolate", "vanilla"), _most("Pet", ["cat", "dog", "fish"], [5, 12, 7])])
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we add 9 and 5.", steps=["9 needs 1 to make 10.", "5 is 1 and 4.", "10 + 4 = 14."], point="Make 10 first: 9 + 1 = 10, then 4 more is 14.",
+          ell="Frame: “9 and 5 make ___.”", tier2="2 ten frames with counters.", watch="Writing 13. Response: “5 is 1 and 4. 10 and 4?”",
+          tools=[{"k": "tenframe", "count": 10, "frames": 2, "count2": 4}],
+          support=_s(["Put 9 counters on a ten frame.", "Add 5: 1 fills it, 4 go on the next frame.", "10 and 4: 14."], ["Draw a number line 8 to 15.", "Jump +1 to 10, then +4."], "“Fill the ten first. 10 and 4 make 14.”",
+                     [{"k": "tenframe", "count": 9}, {"k": "numberline", "from": 8, "to": 15, "jumps": [[9, 10, "+1"], [10, 14, "+4"]]}])),
+    _gd26(intro="In this box we count tally marks.", steps=["Find the gate: 5.", "Count on: 6, 7.", "Write 7."], point="A gate is 5 marks, so we start at 5 and count on.",
+          ell="Frame: “There are ___ marks.”", tier2="Cubes on the marks.", watch="Writing 6 (gate counted as 4). Response: “Count the gate marks: 5.”",
+          tools=[{"k": "tally", "n": 7, "hide": True}],
+          support=_s(["Lay 7 cubes on the 7 marks.", "Snap the gate of 5 into a stick.", "Count 5, 6, 7."], ["Circle the gate.", "Count on from 5."], "“The gate is 5. 5, 6, 7.”", [{"k": "tally", "n": 7, "hide": True}, {"k": "tenframe", "count": 7}])),
+    _gd26(intro="In this box we check if 1 half is shaded.", steps=["Count the parts: 2.", "Are they equal? Yes.", "1 of 2 equal parts is shaded: yes."], point="A half is 1 of 2 equal parts.",
+          ell="Frame: “It has ___ equal parts. ___ is shaded.”", tier2="Fold a paper circle in half.", watch="Saying no because the parts look different. Response: “Fold it. Do they match?”",
+          tools=[{"k": "fractionbar", "den": 2, "shaded": 1}],
+          support=_s(["Fold a paper circle in half.", "Do the 2 parts match? Yes.", "Color 1 part: 1 half."], ["Draw a circle and 1 line through the center.", "Shade 1 of the 2 equal parts."], "“2 equal parts. 1 part is shaded: that is 1 half.”",
+                     [{"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "fractioncircles", "den": 2, "shaded": 1}])),
+    _gd26(intro="In this box we take 20 from 50.", steps=["50 is 5 tens. 20 is 2 tens.", "5 tens − 2 tens = 3 tens.", "Write 30."], point="We take away tens like ones: 5 tens − 2 tens = 3 tens.",
+          ell="Frame: “5 tens − 2 tens = ___ tens.”", tier2="5 ten rods: take away 2.", watch="Writing 3. Response: “3 tens. What is that worth?”",
+          tools=[{"k": "bundles", "tens": 5, "ones": 0}, {"k": "numberline", "from": 0, "to": 50, "step": 10, "jumps": [[50, 40, "−10"], [40, 30, "−10"]]}],
+          support=_s(["Show 5 ten rods.", "Take away 2 rods.", "Count in tens: 10, 20, 30."], ["Draw a number line 0 to 50 in tens.", "Jump back 10 two times."], "“5 tens take away 2 tens is 3 tens: 30.”",
+                     [{"k": "bundles", "tens": 5, "ones": 0}, {"k": "hundred", "shade": [50, 40, 30]}])),
+]
+
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

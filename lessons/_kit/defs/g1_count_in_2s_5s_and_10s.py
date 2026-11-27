@@ -54,7 +54,7 @@ L = dict(
         stem="I count in ___s. ___, ___, ___.",
     ),
     ido=[
-        dict(prompt="Count the cubes in 2s. Keep counting.", svg=cube_towers(2, 5, s=34), work=f'<div class="vis">{trk([2, 4, 6, 8, 10, None, None], **T)}</div>',
+        dict(prompt="Count the cubes in 2s. Keep counting.", svg=cube_towers(2, 5, s=34, nums=False).replace('<svg ', '<svg style="min-height:42mm" ', 1), work=f'<div class="vis">{trk([2, 4, 6, 8, 10, None, None], **T)}</div>',
              a="12, 14",
              notes="THINK ALOUD: 'Each tower has 2 more cubes. I count 2, 4, 6, 8, 10.' Clap on each number. SAY: 'Add 2 each time: 12, 14.' Students echo the count."),
         dict(prompt="Count the counters in 5s.", svg=groups(6, 5), work=f'<div class="vis">{trk([5, 10, None, None, None, None], **T)}</div>',
@@ -205,3 +205,104 @@ L["warm4"] = [
          strand="Money", when="last month", calc=False),
 ]
 L["student_intro"] = "In this lesson we will count in 2s, 5s and 10s. We will count forwards and backwards."
+
+# ---- 26 Nov: visual / concrete support card on every problem, warm-up guides, tools pre-loaded (def-only) ----
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, sups):
+    """the notes here are plain html strings: put the problem's tools on top and the support card at the end."""
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = _gd0(tools=s["tools"]) + p["guide"] + _gd0(support=s)
+
+
+def NL(a, b, step, start, n, back=False):
+    """number line a..b with n jumps of `step` from `start` (back: going down)."""
+    d = -step if back else step
+    js = [[start + i * d, start + (i + 1) * d, ("−" if back else "+") + str(step)] for i in range(n)]
+    return {"k": "numberline", "from": a, "to": b, "step": 1 if step < 5 else step if step == 10 else 5, "marks": [start], "jumps": js}
+
+
+H = lambda m, **k: dict({"k": "hundred", "multiples": m}, **k)
+add_support(L, {
+    "prereq": [
+        S(["Make 4 plates of 5 counters.", "Touch each plate: 5, 10, 15, 20."], ["Draw 4 hands.", "Write 5, 10, 15, 20 under them."],
+          "“Each hand is 5. Add 5 each time.”", [{"k": "equalgroups", "groups": 4, "each": 5, "total": 20}, NL(0, 20, 5, 0, 4)]),
+        S(["Put a counter on 86 on a 100 square.", "Move it 1 square: 87, 88, 89."], ["Draw a number track 86 to 89.", "Draw a hop between each box."],
+          "“1 more each time: 88, 89.”", [{"k": "numbertrack", "from": 84, "to": 92, "hide": [88, 89], "marker": 86}]),
+        S(["Put 2 counters on each of 3 plates.", "Count one plate: 2."], ["Draw 3 circles with 2 dots each.", "Ring one plate and count."],
+          "“Each plate has 2 counters.”", [{"k": "equalgroups", "groups": 3, "each": 2, "total": 6, "item": "counters"}]),
+    ],
+    "ido": [
+        S(["Build towers of 2, 4, 6, 8, 10 cubes.", "Each tower has 2 more cubes.", "Build the next 2: 12, 14."], ["Draw the towers as bars.", "Write 2 more on each new bar."],
+          "“Each tower grows by 2. 10, then 12, then 14.”", [NL(0, 16, 2, 0, 7), {"k": "rekenrek", "beads": 20, "show": 10}]),
+        S(["Put 5 counters on each of 6 plates.", "Touch each plate and count in 5s."], ["Draw 6 hands.", "Write 5, 10, 15 ... 30 under them."],
+          "“Each plate is 5. 5, 10, 15, 20, 25, 30.”", [{"k": "equalgroups", "groups": 6, "each": 5, "total": 30}, NL(0, 30, 5, 0, 6)]),
+        S(["Lay 5 ten rods in a row.", "Touch each rod: 10, 20, 30, 40, 50."], ["Draw 5 long sticks.", "Write 10, 20 ... 50 on them."],
+          "“Each rod is 10. The ones digit stays 0.”", [{"k": "bundles", "tens": 5, "ones": 0}, NL(0, 50, 10, 0, 5)]),
+    ],
+    "wedo": [
+        S(["Put a counter on 4 on a 100 square.", "Hop 2 squares each time.", "Stop at 20."], ["Draw a number line 4 to 20.", "Draw jumps of 2."],
+          "“Add 2 each time: 6, 8, 10 ... 20.”", [NL(0, 20, 2, 4, 8), H(2, window=[1, 20])]),
+        S(["Make plates of 5 counters.", "Add a plate each time and count in 5s to 45."], ["Draw jumps of 5 on a number line.", "Write the numbers on top."],
+          "“The ones digits go 5, 0, 5, 0.”", [NL(0, 45, 5, 5, 8), H(5, window=[1, 50])]),
+        S(["Make 9 pairs of cubes (18).", "Take away 1 pair each time.", "Say how many are left."], ["Draw a number line 0 to 20.", "Draw jumps of 2 going back from 18."],
+          "“Take away 2 each time. The numbers get smaller.”", [NL(0, 20, 2, 18, 8, back=True)]),
+        S(["Put a counter on 5 on a 100 square.", "Move it 5 squares each time.", "Leave a counter on each 5s number."], ["Color the 5s.", "See 2 columns: the 5 column and the 10 column."],
+          "“The 5s make 2 columns.”", [H(5, window=[1, 50])]),
+    ],
+    "youdo": [
+        S(["Put 2 counters on each of 7 plates.", "Touch each plate: 2, 4, 6 ... 14."], ["Draw 7 pairs of dots.", "Write the count under each pair."],
+          "“Each plate is 2 more. 14.”", [{"k": "equalgroups", "groups": 7, "each": 2, "total": 14}, NL(0, 14, 2, 0, 7)]),
+        S(["Put counters on 0, 2, 8 and 12 on a number track.", "Hop in 2s to find the gaps."], ["Draw jumps of 2 from 0 to 12.", "Write the missing numbers."],
+          "“2 more than 2 is 4. 2 more than 8 is 10.”", [NL(0, 12, 2, 0, 6), {"k": "numbertrack", "from": 0, "to": 12, "hide": [4, 6, 10]}]),
+        S(["Make plates of 5 counters to 45.", "Count in 5s from 20."], ["Draw jumps of 5 from 20 to 45.", "Write the missing numbers."],
+          "“After 25 comes 30, then 35.”", [NL(20, 45, 5, 20, 5), H(5, window=[11, 50])]),
+        S(["Lay 3 rods, then add 1 rod at a time.", "Count in 10s to 90."], ["Draw jumps of 10 from 30 to 90.", "Write 50, 60, 80."],
+          "“1 more rod is 10 more: 50, 60.”", [NL(30, 90, 10, 30, 6), {"k": "bundles", "tens": 3, "ones": 0}]),
+        S(["Start with 11 plates of 5 (55).", "Take away 1 plate each time."], ["Draw jumps of 5 back from 55.", "Write 45, 40, 30."],
+          "“Back means take away 5: 50, 45, 40.”", [NL(30, 55, 5, 55, 5, back=True)]),
+        S(["Put counters on the 2s on a 100 square.", "Is there a counter on 9? On 26?"], ["Color the 2s and the 5s.", "Circle the numbers not colored."],
+          "“9 is not in the 2s. 26 is not in the 5s.”", [H(2, window=[1, 10]), H(5, window=[11, 40])]),
+        S(["Build 37 with 3 rods and 7 cubes.", "Add a rod each time: 47, 57, 67.", "Build 37 again. Take a rod away each time: 27, 17, 7."], ["On a 100 square, move down 1 row for 10 more.", "Move up 1 row for 10 less."],
+          "“10 more: 1 more ten. The ones stay 7.”", [{"k": "hundred", "shade": [7, 17, 27, 37, 47, 57, 67]}, {"k": "bundles", "tens": 3, "ones": 7}]),
+        S(["Count in 5s with counters on a 100 square: 25, 30, 35.", "Look for a counter on 32."], ["Color the 5s to 40.", "Is 32 colored?"],
+          "“5s end in 5 or 0. 32 ends in 2, so Eva does not say it.”", [H(5, window=[21, 40])]),
+    ],
+    "exit": [
+        S(["Make plates of 5 counters.", "Count in 5s from 60."], ["Draw jumps of 5 from 60 to 85."], "“70, 75, 80, 85.”", [NL(60, 85, 5, 60, 5)]),
+        S(["Build 82 with 8 rods and 2 cubes.", "Take 1 rod away each time."], ["On a 100 square, move up 1 row each time."],
+          "“10 less: 1 ten less. The ones stay 2.”", [{"k": "hundred", "shade": [52, 62, 72, 82]}, {"k": "bundles", "tens": 8, "ones": 2}]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd0(intro="In this box we take 7 from 10.", steps=["Show 10 in a ten frame.", "Take away 7.", "Count what is left: 3."],
+         point="7 and 3 make 10, so 10 take away 7 leaves 3.", ell="Frame: “10 − 7 = 3.”", tier2="Give a ten frame and 10 counters.",
+         watch="Writing 17. Response: “Take away makes it smaller.”", tools=[{"k": "tenframe", "count": 10}],
+         support=S(["Put 10 counters in a ten frame.", "Take 7 out.", "Count the counters left: 3."], ["Draw 10 dots.", "Cross out 7."],
+                   "“7 and 3 make 10. 10 − 7 = 3.”", [{"k": "tenframe", "count": 10}])),
+    _gd0(intro="In this box we find the shape with 6 sides.", steps=["Count the sides of each shape.", "Find 6.", "Circle the hexagon."],
+         point="A hexagon has 6 straight sides; we count each side once.", ell="Frame: “The hexagon has 6 sides.”", tier2="Give paper shapes to touch.",
+         watch="Circling the square. Response: “Count the sides.”", tools=[{"k": "shapes2d", "shapes": ["square", "hexagon", "triangle"], "show": ["sides"]}],
+         support=S(["Make each shape with straws.", "Count the straws: 4, 6, 3."], ["Number the sides of each shape."],
+                   "“1, 2, 3, 4, 5, 6 sides: hexagon.”", [{"k": "shapes2d", "shapes": ["square", "hexagon", "triangle"], "show": ["sides"]}])),
+    _gd0(intro="In this box we compare 46 and 64.", steps=["Look at the tens.", "46 has 4 tens, 64 has 6 tens.", "Circle 64."],
+         point="Tens are worth more than ones, so the number with more tens is greater.", ell="Frame: “64 is greater than 46.”", tier2="Build both with rods and cubes.",
+         watch="Circling 46 because 6 ones. Response: “Compare the tens first.”", tools=[{"k": "compare", "a": 46, "b": 64}],
+         support=S(["Build 46 and 64 with rods and cubes.", "Line up the rods.", "64 has 2 more rods."], ["Draw both as tens and ones."],
+                   "“6 tens is more than 4 tens.”", [{"k": "bundles", "tens": 6, "ones": 4}, {"k": "compare", "a": 46, "b": 64}])),
+    _gd0(intro="In this box we count the money.", steps=["Count the 10 dh coins in 10s: 10, 20, 30.", "Add the 5 dh: 35.", "Write 35 dh."],
+         point="Start with the coins worth most and count in 10s, then on 5.", ell="Frame: “There are 35 dirhams.”", tier2="Give coins to touch.",
+         watch="Writing 4 (counting coins). Response: “Count what each coin is worth.”", tools=[{"k": "coins", "coins": [10, 10, 10, 5]}],
+         support=S(["Put out 3 coins of 10 dh and 1 coin of 5 dh.", "Count in 10s, then on 5."], ["Draw a number line: jumps of 10, 10, 10, then 5."],
+                   "“10, 20, 30, 35 dirhams.”", [{"k": "coins", "coins": [10, 10, 10, 5]}])),
+]
+
+# warm-up notes: render_site reads each warm4 box guide
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

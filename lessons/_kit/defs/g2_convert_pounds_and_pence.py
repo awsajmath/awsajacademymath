@@ -124,7 +124,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: riyal, dirham, conve
                       watch="Students who think QR 1 is 10 dh. Response: “Count the coins that make QR 1: 100.”")
 
 CO = lambda notes=(), coins=(), **k: {"k": "coins", "bills": list(notes), "coins": list(coins), "grade": G2, **k}
-PV = lambda n: {"k": "pvchart", "n": n}
+PV = lambda n: {"k": "pvchart", "digits": n, "cols": ["H", "T", "O"]}
 attach(L, {
     "prereq": [
         N("In this problem we find a bond to 100.", "5 + 5 = 10, so 50 + 50 = 100.", ["5 + 5 = 10.", "50 + 50 = 100."], "Frame: “50 and 50 make 100.”",
@@ -186,3 +186,91 @@ attach(L, {
 from defs._yb19 import keep_amounts
 keep_amounts(L)
 finish(L)
+
+
+# ---------------- 26 Nov: visual / concrete support card on every problem, warm-up teacher wording + tools (def-only)
+from lessons import _gd as _gd_s
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide") or ""
+            ng = type(g)(g + _gd_s(support=s))
+            if hasattr(g, "kw"): ng.kw = {**g.kw, "support": s}
+            p["guide"] = ng
+
+
+def WG(intro, steps, point, ell, tier2, watch, tools, support):
+    return _gd_s(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch, tools=tools, support=support)
+
+
+def _to_dh(r, d):
+    t = r * 100 + d
+    return S([f"Swap each QR 1 note for 100 dh (2 coins of 50 dh): {r} hundreds.", f"Put {r} hundreds counters and {d} dh on a H T O chart.", f"Read the chart: {t} dh."],
+             [f"Part-whole: whole ?, parts {r * 100} dh and {d} dh.", f"Write {r * 100} + {d} = {t}."],
+             f"“QR 1 is 100 dh, so QR {r} is {r * 100} dh. Then we add the {d} dh.”", [PV(t), CO((1,) * r, ())])
+
+
+def _to_qr(t):
+    r, d = divmod(t, 100)
+    return S([f"Build {t} on a H T O chart with counters.", f"Each hundreds counter is QR 1: {r} riyals.", f"The tens and ones stay dirhams: {d} dh."],
+             [f"Draw {r} squares labeled 100 dh, then the {d} dh left.", f"Write {t} dh = QR {r} and {d} dh."],
+             f"“Each 100 dh makes 1 riyal. What is left stays dirhams.”", [PV(t)])
+
+
+_add_support(L, {
+    "prereq": [S(["Take 5 tens rods. Add rods until you have 10 rods.", "Count the rods you added: 5 tens is 50."], ["Number line 0 to 100 in tens. Jump from 50 to 100."],
+                 "“5 tens and 5 tens make 10 tens: 100.”", [{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[50, 100, "+50"]]}]),
+               S(["Lay out 50 dh, 25 dh and 10 dh coins.", "Count on from the greatest: 50, 75, 85."], ["Number line: start at 50, jump 25, then jump 10."],
+                 "“We count the value of each coin, not how many coins.”", [CO((), (50, 25, 10))]),
+               S(["Count 45 on a hundred chart.", "Count on to 100 in tens and ones: 55."], ["Bar: 100 split into 45 and ?.", "Count on from 45: 55, 95, 100... 55 more."],
+                 "“45 and 55 make 100.”", [{"k": "partwhole", "whole": 100, "parts": [45, "?"]}, {"k": "hundred", "shade": list(range(1, 46))}])],
+    "ido": [S(["Lay out the 8 coins.", "Push 50, 25 and 25 together: 100 dh. Swap them for a QR 1 note.", "Count the rest: 50, 60, 70, 71, 72 dh."],
+              ["Draw the coins. Ring 100 dh.", "Write QR 1 and 72 dh."], "“100 dh and QR 1 are the same value.”", [CO((), (50, 25, 25, 50, 10, 10, 1, 1))]),
+            _to_dh(1, 65)],
+    "wedo": [S(["Lay out QR 1, QR 1, 25, 25, 10, 5 and 1 dh.", "Count the notes: QR 2. Count the coins: 66 dh.", "Swap the notes for 200 dh: 266 dh."],
+               ["Write the list. Cross out each item as you count it.", "Write QR 2 and 66 dh = 266 dh."], "“Notes first, then coins. QR 2 is 200 dh.”", [CO((1, 1), (25, 25, 10, 5, 1))]),
+             _to_dh(3, 7), _to_qr(150), _to_dh(5, 1)],
+    "youdo": [_to_dh(3, 52), _to_qr(718),
+              S(["Lay out 50, 50, 25, 25 and 10 dh.", "Push 50 and 50 together: QR 1.", "Count the rest: 25, 50, 60 dh."], ["Draw the coins. Ring 100 dh.", "Write 160 dh = QR 1 and 60 dh."],
+                "“Each 100 dh makes QR 1.”", [CO((), (50, 50, 25, 25, 10))]),
+              S(["Lay out QR 5, QR 1 and the coins 50, 25, 10, 1 dh.", "Notes: QR 6. Coins: 86 dh.", "QR 6 is 600 dh: 686 dh."], ["Cross out each item as you count.", "Write QR 6 and 86 dh = 686 dh."],
+                "“Notes are riyals. Coins are dirhams.”", [CO((5, 1), (50, 25, 10, 1))]),
+              _to_qr(409), _to_dh(5, 50),
+              S(["Build 165 dh and 650 dh on 2 place value charts.", "Compare the hundreds: 6 is more than 1.", "Count on from 165 to 650: 485 dh."],
+                ["Bar model: 650 on top, 165 below, ? is the difference.", "Number line from 165 to 650: jump 35, 400, 50."], "“Change both to dirhams first. Then compare.”",
+                [PV(165), PV(650), {"k": "barmodel", "mode": "compare", "bars": [{"label": "game", "value": 650}, {"label": "crayons", "value": 165}], "diff": "?", "answer": 485, "unit": "dh"}]),
+              S(["Put 2 coins of 50 dh together: QR 1.", "Make QR 1 three times.", "Count the coins: 6."], ["Draw 3 rings. Put 2 coins of 50 dh in each.", "Count the coins: 2, 4, 6."],
+                "“2 coins make QR 1, so 3 riyals need 3 groups of 2.”", [CO((), (50,) * 6), {"k": "equalgroups", "groups": 3, "each": 2, "total": 6, "item": "coins"}])],
+    "exit": [_to_dh(2, 24), _to_qr(645)],
+})
+
+L["warm4_guides"] = [
+    _gd_s(intro="In this box we find a bond to 100.", steps=["Say 7 + 3 = 10.", "So 7 tens + 3 tens = 10 tens.", "Write 100."],
+          point="7 and 3 make 10, so 7 tens and 3 tens make 10 tens, which is 100.", ell="Frame: “70 and 30 make 100.”", tier2="Use base 10 rods.",
+          watch="Writing 10. Response: “10 tens is 100.”", tools=[{"k": "bundles", "tens": 10, "ones": 0}],
+          support=S(["Take 7 tens rods and 3 tens rods.", "Count in tens: 100."], ["Draw 10 sticks: 7 and 3.", "Count in tens: 100."], "“10 tens is 100.”",
+                    [{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[70, 100, "+30"]]}])),
+    _gd_s(intro="In this box we count in 100s.", steps=["Read 100, 200, 300.", "Add 1 hundred each time.", "Write 400, 500."],
+          point="Each step adds 1 hundred, so the hundreds digit goes up by 1.", ell="Choral count in 100s.", tier2="Use a hundreds counter for each step.",
+          watch="Writing 310. Response: “Add 1 hundred, not 1 ten.”", tools=[{"k": "numberline", "from": 0, "to": 500, "step": 100, "labels": "all", "marks": [400, 500]}],
+          support=S(["Lay down hundreds flats one at a time.", "Count: 100, 200, 300, 400, 500."], ["Number line 0 to 500 in 100s. Jump 5 times."],
+                    "“Each flat is 1 hundred.”", [PV(500)])),
+    _gd_s(intro="In this box we write a 3-digit number.", steps=["3 hundreds: write 3.", "4 tens: write 4.", "5 ones: write 5. 345."],
+          point="Each digit tells how many in its column.", ell="Point and say “hundreds, tens, ones”.", tier2="Build it with place value counters.",
+          watch="Writing 30045. Response: “3 columns, 3 digits.”", tools=[PV(345)],
+          support=S(["Put 3 hundreds, 4 tens and 5 ones counters on the chart.", "Read it: 345."], ["Draw a H T O chart. Write 3, 4, 5."], "“Each digit fills one column.”", [PV(345)])),
+    _gd_s(intro="In this box we multiply: 4 groups of 5.", steps=["Count in 5s 4 times.", "5, 10, 15, 20.", "Write 20."],
+          point="4 × 5 is 4 equal groups of 5.", ell="Frame: “4 groups of 5 is ___.”", tier2="Use an array of 4 rows of 5.",
+          watch="Writing 9. Response: “× means groups of.”", tools=[{"k": "array", "rows": 4, "cols": 5}],
+          support=S(["Make 4 rows of 5 counters.", "Count in 5s: 20."], ["Draw 4 rows of 5 dots.", "Count each row: 5, 10, 15, 20."], "“4 rows of 5 is 20.”",
+                    [{"k": "array", "rows": 4, "cols": 5, "showTotal": True}])),
+]

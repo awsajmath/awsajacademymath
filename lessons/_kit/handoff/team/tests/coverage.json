@@ -5013,9 +5013,9 @@
    "answer_format": "plot + label points",
    "status": "not covered",
    "covered_by": [],
-   "target_lesson": "unbuilt: Decimals up to 2 decimal places (G4 W17, 4.NF.C.6)",
+   "target_lesson": "G3_Tenths_on_a_number_line (G4 W18, copied in from G3) + G4_Decimals_up_to_2_decimal_places (G4 W19)",
    "where": "You Do",
-   "note": "No lesson places tenths and hundredths on a 0 to 1 number line.",
+   "note": "No lesson places tenths and hundredths on a 0 to 1 number line. [27 Nov: G4 decimals now start from fractions; target moved to the lesson on the new G4 calendar.]",
    "example_item": "Mark and label each point on the number line: A 0.4, B 0.53, C 0.02, D 0.86. [0 to 1, marks at tenths]"
   },
   {
@@ -5037,11 +5037,11 @@
    "answer_format": "write",
    "status": "partly",
    "covered_by": [
-    "G3_Hundredths_as_decimals (unscheduled)"
+    "G3_Hundredths_as_decimals"
    ],
-   "target_lesson": "unbuilt: Equivalent fractions and decimals (hundredths) (G4 W18, 4.NF.C.6)",
+   "target_lesson": "G3_Hundredths_as_decimals (G4 W18, copied in from G3) + G4_Equivalent_fractions_and_decimals_hundredths (G4 W19)",
    "where": "You Do + Exit",
-   "note": "Built lesson is not on the G4 calendar; scheduled slots are unbuilt.",
+   "note": "G3_Hundredths_as_decimals is now on the G4 calendar (W18, 27 Nov decimals change). [27 Nov: G4 decimals now start from fractions; target moved to the lesson on the new G4 calendar.]",
    "example_item": "Write as a fraction: 0.39 = ___ (39/100). Write as a decimal: 52/100 = ___ (0.52)"
   },
   {
@@ -5063,9 +5063,9 @@
    "answer_format": "symbol in circle",
    "status": "not covered",
    "covered_by": [],
-   "target_lesson": "unbuilt: Order and compare decimals (same number of decimal places) (G4 W19, 4.NF.C.7)",
+   "target_lesson": "G3_Compare_decimals (G4 W20, copied in from G3, 4.NF.C.7)",
    "where": "You Do + Exit",
-   "note": "No decimal comparison with >, <, =, incl. 0.4 = 0.40 and 0.5 > 0.29.",
+   "note": "No decimal comparison with >, <, =, incl. 0.4 = 0.40 and 0.5 > 0.29. [27 Nov: G4 decimals now start from fractions; target moved to the lesson on the new G4 calendar.]",
    "example_item": "Write >, < or =. 0.63 ___ 0.7 (<). 0.4 ___ 0.40 (=). 0.5 ___ 0.29 (>)"
   },
   {

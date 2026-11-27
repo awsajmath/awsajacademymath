@@ -5,7 +5,7 @@ number, and the last number said is how many. Count only the red cubes in a mixe
 are not circled. Test format added (CCSS K Counting & Cardinality test Q3): count a picture set and WRITE the numeral.
 Pictures are our own (mixed cube rows, cars, balls, apples, frogs, a ten frame with 2 colors). Year build yb77."""
 from defs._k_w09 import trk
-from defs._yb77 import (N, attach, finish_warm, guide, gd, fr, frs, TF, wq, Wm, nc, choices, group, mixcubes, ten_mix,
+from defs._yb77 import (N, attach, finish_warm, guide, gd, fr, frs, TF, wq, Wm, nc, choices, calc, group, mixcubes, ten_mix,
                         RED, YEL, BLU, GRN)
 
 
@@ -17,11 +17,15 @@ def row(kind, n, s=70, per=None, gap=14):
 R, Y, B, G = RED, YEL, BLU, GRN
 LAST = "The last number I said was {B}."
 
+# warm-up: 4 strands from before, none of them counting (today's skill) (QA qw1: all 4 boxes were counting)
+from defs._yb40 import row as shrow, balance
+from defs._w07_k import pencils
 WARM4 = [
-    Wm(wq("Count the apples.", row("apple", 4, s=70), "{B}"), "4", "Count the apples.", "Counting", "fluency"),
-    Wm(wq("What comes next?", trk([3, 4, 5, None], cell=66, h=62, fs=32)), "6", "3, 4, 5, ___", "Counting", "last week"),
-    Wm(wq("Count the dots.", ten_mix(6, R, 0, R, cell=56), "{B}"), "6", "Count the dots on the ten frame.", "Counting", "last week"),
-    Wm(wq("What comes next?", trk([7, 8, 9, None], cell=66, h=62, fs=32)), "10", "7, 8, 9, ___", "Counting", "last month"),
+    calc("3 + 1 =", "4", "Addition", "fluency"),
+    Wm(wq("Circle the circle.", shrow(["triangle", "circle", "square"], s=80, gap=30)), "the circle", "Which shape is the circle?", "Shape", "earlier grade"),
+    Wm(wq("Circle the longer pencil.", nc(pencils(300, 170, h=30, gap=30))), "the top pencil", "Which pencil is longer?", "Length", "earlier grade"),
+    Wm(wq("Circle the heavier one.", balance("cup", "book", tip="right", s=80, W=330)), "the book",
+       "Which is heavier: the cup or the book?", "Mass", "earlier grade"),
 ]
 
 L = dict(
@@ -74,12 +78,12 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Circle 5 apples.", svg=row("apple", 7, s=62, per=7, gap=10), work=fr(LAST), a="5 apples circled; 5"),
-        dict(wide=True, prompt="Circle 3 balls. How many balls are not circled?", svg=row("ball", 8, s=62, per=8, gap=10),
-             work=fr("{B} are not circled."), a="3 circled; 5 not circled"),
+        dict(wide=True, prompt="Circle 4 balls. How many balls are not circled?", svg=row("ball", 9, s=62, per=9, gap=10),
+             work=fr("{B} are not circled."), a="4 circled; 5 not circled"),
     ],
 )
 L["student_intro"] = "In this lesson we will count out some objects from a bigger group. We stop when we say the number."
-finish_warm(L, WARM4, "Touch each apple once; point along a number track; put a counter on each dot; chant 1 to 10.")
+finish_warm(L, WARM4, "Show 3 fingers and 1 more; trace each shape with a finger; lay 2 real pencils side by side; hold a cup and a book.")
 
 L["guide_src"] = "Guide D · WRM Y1 · Autumn · Block 1 · Step 3 · Count objects from a larger group"
 L["guide_url"] = ""
@@ -88,7 +92,7 @@ L["guide"] = guide(
     dnm="stop at the number: do not count the whole group. “Circle 3” means a group of 3, not the 3rd one. Keep the counted ones apart from the rest.",
     model="Real cubes and counters slid onto a mat; in pictures, a ring drawn round the counted ones.",
     avoid="Recounting the whole group to answer “how many?”. Letting counted objects mix back into the pile.",
-    strands=["counting (fluency)", "counting on (last week)", "ten frame (last week)", "counting to 10 (last month)"],
+    strands=["addition (fluency)", "shape (earlier grade)", "length (earlier grade)", "mass (earlier grade)"],
     checks=["Count 5 balls.", "6 comes after 5.", "Count 4 cubes."],
     gate="if a child recounts the whole group when asked “how many?”, the last-number idea is not secure. Count a set, then ask “how many?” without starting again.",
     vocab=[("count out", "take that many"), ("group", "all the objects together"), ("left", "still in the group")],
@@ -105,7 +109,7 @@ L["guide"] = guide(
     stuck="Start with 3 from a group of 6. Slide each counted cube onto a mat so it cannot mix back in.",
     indep="Check every child's first ★ problem within 2 minutes. Read each question aloud. Cubes and a counting mat on every table.",
     skip="Protect: count out a number from a group and say how many. Leave “how many are not circled” and Jo (★★★) until counting out is secure.",
-    exits=["Circles a group of 5 apples from 7 and says “The last number I said was 5.”", "Circles 3 of 8 balls; 5 are not circled."],
+    exits=["Circles a group of 5 apples from 7 and says “The last number I said was 5.”", "Circles 4 of 9 balls; 5 are not circled."],
     show="Show a pile of counters. “Count out 4. How do you know you have 4? How many are left?”",
     stems="“I need to count ___.” “The last number I said was ___, so there are ___.” “There are ___ left.”",
     support="Cubes in 2 colors, counters, a counting mat or tray, a ten frame.",
@@ -121,6 +125,7 @@ OB = lambda kind, n: {"k": "objects", "kind": kind, "n": n}
 TFR = lambda n: {"k": "tenframe", "count": n}
 CT = lambda n: {"k": "counters", "n": n}
 NT = lambda a, b: {"k": "numbertrack", "from": a, "to": b}
+CUBES = lambda r, y: {"k": "objects", "items": [{"kind": "cube", "n": r, "color": "red"}, {"kind": "cube", "n": y, "color": "yellow"}]}
 attach(L, {
     "prereq": [
         N("In this problem we count 5 balls.", "One touch, one number: the last number, 5, is how many.", ["Touch each ball.", "Say 1 to 5.", "Write 5."],
@@ -136,7 +141,7 @@ attach(L, {
           ["Say: “I need to count the red cubes.”", "Touch each red cube: 1, 2, 3, 4.", "Skip the yellow cubes.", "Say: “There are 4 red cubes.”"],
           "Point to red, then yellow. Frame: “The last number I said was 4, so there are 4.”", "Real cubes: slide each red cube onto a mat.",
           "Counting all 7 cubes. Response: “Only the red ones. Is this one red?”",
-          say="“Did we count all the cubes? No, only the red ones.”", student="“There are 4 red cubes.”", tools=[CT(7)]),
+          say="“Did we count all the cubes? No, only the red ones.”", student="“There are 4 red cubes.”", tools=[CUBES(4, 3)]),
         N("In this problem we circle 3 cars.", "“Circle 3” means a group of 3 cars. We count 1, 2, 3 as the ring goes round them, then stop.",
           ["Touch the first car: 1.", "Touch the next: 2, 3.", "Stop at 3.", "Draw a ring round the 3 cars."],
           "Gesture: a ring with your arms. Frame: “I circled 3 cars.”", "Move 3 toy cars onto a mat first, then circle on the sheet.",
@@ -145,30 +150,30 @@ attach(L, {
     "wedo": [
         N("In this problem we count only the yellow cubes.", "We touch only the yellow cubes: 1 to 5. Red cubes are part of the group, but not part of this count.",
           ["Touch each yellow cube.", "Say 1 to 5.", "Write 5."], "Frame: “There are 5 yellow cubes.”", "Real cubes: move the yellow ones onto a mat.",
-          "Writing 9 (all cubes). Response: “Only yellow. Touch the yellow ones.”", tools=[CT(9)]),
+          "Writing 9 (all cubes). Response: “Only yellow. Touch the yellow ones.”", tools=[CUBES(4, 5)]),
         N("In this problem we circle 3 apples and count the rest.", "8 apples: 3 in the ring, so the ones outside are left. Count them: 5.",
           ["Circle 3 apples: 1, 2, 3.", "Count the apples outside the ring: 1 to 5.", "Write 5."],
           "Frame: “5 are not circled.” Teach “not circled” = outside the ring.", "Use 8 real counters: move 3 away, count the rest.",
           "Writing 8 or 3. Response: “Count only the apples outside the ring.”", tools=[CT(8)]),
         N("In this problem Tiny circles 1 frog.", "Circle 5 means a group of 5 frogs inside the ring, not the 5th frog.",
           ["Count 5 frogs: 1 to 5.", "A ring goes round all 5.", "Tiny is wrong: circle False."], "Frame: “Tiny is wrong. I circle 5 frogs.”",
-          "Act it out: 5 children stand inside a hoop.", "Agreeing with Tiny. Response: “How many frogs are inside Tiny's ring? 1.”", tools=[OB("frog", 7)]),
+          "Act it out: 5 children stand inside a hoop.", "Agreeing with Tiny. Response: “How many frogs are inside Tiny's ring? 1.”", tools=[CT(7)]),
         N("In this problem we count bears and write the number. This is a test question.", "Touch each bear once; the last number is 6. We write 6.",
           ["Count the top row: 1, 2, 3.", "Go on: 4, 5, 6.", "Write 6."], "Frame: “There are 6 bears.” Write 6.",
-          "Cross each bear lightly as you count.", "Starting again on row 2. Response: “Keep going: 4, 5, 6.”", tools=[OB("bear", 6)]),
+          "Cross each bear lightly as you count.", "Starting again on row 2. Response: “Keep going: 4, 5, 6.”", tools=[OB("teddy", 6)]),
     ],
     "youdo": [
         N("In this problem we circle 4 balls.", "A group of 4: count 1 to 4 as you ring them, then stop.", ["Touch 1, 2, 3, 4.", "Stop at 4.", "Ring the 4 balls.", "Write 4."],
           "Frame: “The last number I said was 4.”", "Move 4 counters onto the balls first.", "Circling all 7. Response: “Stop at 4.”",
           tell="“Stop when you say 4.”", tools=[OB("ball", 7)]),
         N("In this problem we count only the red cubes.", "Touch only the red cubes: 5.", ["Touch each red cube.", "Skip the yellow.", "Write 5."],
-          "Frame: “There are 5 red cubes.”", "Real cubes, red and yellow.", "Writing 8. Response: “Only red.”", tell="“Only the red cubes.”", tools=[CT(8)]),
+          "Frame: “There are 5 red cubes.”", "Real cubes, red and yellow.", "Writing 8. Response: “Only red.”", tell="“Only the red cubes.”", tools=[CUBES(5, 3)]),
         N("In this problem we count apples and write the number. This is a test question.", "Touch each apple once: 7. Write the numeral 7.",
           ["Count the top row.", "Keep going on the next row.", "Write 7."], "Frame: “There are 7 apples.”", "Cross each apple as you count.",
           "Writing 4 (one row). Response: “Count both rows.”", tell="“Count both rows. Write the number.”", tools=[OB("apple", 7)]),
         N("In this problem we count only the yellow counters.", "The frame has red and yellow counters. Touch only yellow: 3.", ["Find the yellow counters.", "Touch each one: 1, 2, 3.", "Write 3."],
           "Frame: “There are 3 yellow counters.”", "Real ten frame with 2 colors.", "Writing 9. Response: “Only yellow.”",
-          tell="“Count only the yellow ones.”", tools=[TFR(9)]),
+          tell="“Count only the yellow ones.”", tools=[{"k": "counters", "n": 9, "rows": 5}, {"k": "dotcards", "n": 9, "parts": [6, 3], "layout": "frame"}]),
         N("In this problem we circle 6 cars.", "★★ A group of 6 from 9: count 1 to 6 and stop.", ["Touch 1 to 6.", "Stop at 6.", "Ring the 6 cars.", "Write 6."],
           "Frame: “The last number I said was 6.”", "Put a counter on each car as you count.", "Circling 9. Response: “Stop at 6.”",
           tell="“Stop when you say 6.”", tools=[OB("car", 9)]),
@@ -181,8 +186,94 @@ attach(L, {
     ],
     "exit": [
         N("In this problem we circle 5 apples.", "A group of 5 from 7; the last number is 5.", ["Touch 1 to 5.", "Ring them.", "Write 5."], "Read the question aloud.",
-          "Read aloud; no prompting.", "Circling 7. Note it.", reveals="Counts out a set number and says how many."),
-        N("In this problem we circle 3 balls and count the rest.", "3 in the ring, 5 outside.", ["Circle 3.", "Count the rest.", "Write 5."], "Read the question aloud.",
-          "Read aloud.", "Writing 8. Note it.", reveals="Selects an amount and finds how many are left."),
+          "Read aloud; no prompting.", "Circling 7. Note it.", reveals="Counts out a set number and says how many.", tools=[OB("apple", 7)]),
+        N("In this problem we circle 4 balls and count the rest.", "4 in the ring, 5 outside.", ["Circle 4.", "Count the rest.", "Write 5."], "Read the question aloud.",
+          "Read aloud.", "Writing 9. Note it.", reveals="Selects an amount and finds how many are left.", tools=[OB("ball", 9)]),
     ],
 })
+
+# ---------- Visual / concrete support cards + warm-up wording and tools (QA qw1, 26 Nov additions) ----------
+from lessons import _gd
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+        for p, c in zip(L[sec], lst):
+            kw = dict(getattr(p["guide"], "kw", {}) or {}); kw["support"] = c; p["guide"] = gd(**kw)
+
+
+def ALL(n, thing, tool):
+    return S([f"Put {n} real {thing} in a line.", "Slide each one onto a mat as you count it.", f"The last number is how many: {n}."],
+             [f"Cross off each {thing[:-1] if thing.endswith('s') else thing} as you count.", f"Write {n}."],
+             "“One touch, one number. The last number tells how many.”", [tool])
+
+
+def ONLY(n, col, other, total, tool):
+    return S([f"Make the row with real {col} and {other} cubes ({total} cubes).", f"Slide only the {col} cubes onto a mat: 1 to {n}.",
+              f"Count the cubes on the mat: {n}."],
+             [f"Put a dot on each {col} cube.", f"Count only the dots: {n}."], f"“Only {col}. Skip the {other} ones.”", [tool])
+
+
+def OUT(k, n, thing, tool, left=False):
+    conc = [f"Put {n} counters (or toy {thing}) in a line.", f"Count out {k}: 1 to {k}. Stop.", f"Push the {k} into a hoop."]
+    vis = [f"Touch and say 1 to {k}.", f"Draw a ring round those {k} {thing}."]
+    if left:
+        conc.append(f"Count the ones outside the hoop: {n - k}.")
+        vis.append(f"Count the {thing} outside the ring: {n - k}.")
+    say = f"“Stop at {k}. {k} {thing} inside the ring.”" + (f" “{n - k} are left outside.”" if left else "")
+    return S(conc, vis, say, [tool, {"k": "numbertrack", "from": 1, "to": n, "marker": k}])
+
+
+_support(L, {
+    "prereq": [ALL(5, "balls", OB("ball", 5)),
+               S(["Stand on a floor number track at 3.", "Step forward: 4, 5.", "One more step: 6."], ["Point to 3, 4, 5 on the track.", "The next box is 6."],
+                 "“After 5 comes 6.”", [{"k": "numbertrack", "from": 1, "to": 10, "marker": 5, "hide": [6]}]),
+               ALL(4, "cubes", OB("cube", 4))],
+    "ido": [ONLY(4, "red", "yellow", 7, CUBES(4, 3)), OUT(3, 8, "cars", OB("car", 8))],
+    "wedo": [ONLY(5, "yellow", "red", 9, CUBES(4, 5)), OUT(3, 8, "apples", OB("apple", 8), left=True),
+             S(["5 children stand inside a hoop on the floor.", "Count them: 1 to 5.", "1 child in the hoop is not 5."],
+               ["Count 5 frogs: 1 to 5.", "Draw 1 ring round all 5.", "Count inside the ring: 5."], "“Circle 5 means 5 inside the ring.”",
+               [CT(7), {"k": "numbertrack", "from": 1, "to": 7, "marker": 5}]),
+             ALL(6, "bears", OB("teddy", 6))],
+    "youdo": [OUT(4, 7, "balls", OB("ball", 7)), ONLY(5, "red", "yellow", 8, CUBES(5, 3)), ALL(7, "apples", OB("apple", 7)),
+              S(["Fill a ten frame: 6 red and 3 yellow counters.", "Lift off only the yellow ones: 1, 2, 3."], ["Put a tick on each yellow counter.", "Count the ticks: 3."],
+                "“Only yellow. Skip the red.”", [{"k": "dotcards", "n": 9, "parts": [6, 3], "layout": "frame"}]),
+              OUT(6, 9, "cars", OB("car", 9)), OUT(2, 6, "frogs", CT(6), left=True),
+              S(["Put 7 cubes on the table.", "Count out 4: 1, 2, 3, 4. Stop.", "Jo took 7: too many."], ["Draw a ring round 4 cubes.", "Cross out the 3 Jo did not need."],
+                "“Count out 4 means stop at 4.”", [CT(7), {"k": "numbertrack", "from": 1, "to": 7, "marker": 4}])],
+    "exit": [OUT(5, 7, "apples", OB("apple", 7)), OUT(4, 9, "balls", OB("ball", 9), left=True)],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="Add 3 and 1.", steps=["Show 3 fingers.", "Put up 1 more.", "Count: 4.", "Write 4."], point="Adding 1 gives the next number: 1 more than 3 is 4.",
+        ell="Frame: “3 and 1 make 4.”", tier2="Use 3 cubes and 1 more cube.", watch="Writing 31. Response: “3 and 1 more. Count them.”",
+        tools=[{"k": "fingers", "n": 4}, {"k": "numbertrack", "from": 0, "to": 5, "marker": 3}],
+        support=S(["Put 3 cubes in a tower.", "Add 1 cube.", "Count the tower: 4."], ["Draw 3 dots and 1 more dot.", "Count all the dots: 4."],
+                  "“3, and 1 more is 4.”", [{"k": "tenframe", "count": 4}])),
+    _gd(intro="Find the circle.", steps=["Look at each shape.", "A circle is round with no corners.", "Circle it."],
+        point="A circle is round. It has no straight sides and no corners.", ell="Frame: “This is a circle. It is round.”",
+        tier2="Hold a real round plate and a square block.", watch="Circling the square. Response: “Does it have corners?”",
+        tools=[{"k": "shapes2d", "shapes": ["triangle", "circle", "square"]}],
+        support=S(["Feel a plate, a triangle and a square block.", "Find the one with no corners."], ["Trace each shape. Put a dot on every corner.", "The circle has no dots."],
+                  "“Round, no corners: a circle.”", [{"k": "shapes2d", "shape": "circle"}])),
+    _gd(intro="Which pencil is longer?", steps=["The pencils start at the same place.", "Look at the other end.", "Circle the one that goes further."],
+        point="Line up the ends. The longer one goes further.", ell="Frame: “The top pencil is longer.”", tier2="Lay 2 real pencils side by side.",
+        watch="Circling the shorter one. Response: “Which one goes further?”",
+        tools=[{"k": "unitmeasure", "mode": "length", "items": [{"name": "top pencil", "len": 10, "color": "yellow"}, {"name": "bottom pencil", "len": 6, "color": "blue"}]}],
+        support=S(["Lay 2 pencils with the ends lined up.", "Run a finger to the other end of each.", "The one that goes further is longer."],
+                  ["Draw a line down from the end of the short pencil.", "The top pencil goes past the line."], "“Ends lined up. Which goes further?”",
+                  [{"k": "unitmeasure", "mode": "length", "items": [{"name": "top pencil", "len": 10, "color": "yellow"}, {"name": "bottom pencil", "len": 6, "color": "blue"}], "units": True}])),
+    _gd(intro="Which is heavier: the cup or the book?", steps=["Look at the scale.", "The heavy side goes down.", "Circle the book."],
+        point="On a balance the heavier object goes down.", ell="Frame: “The book is heavier.” Gesture: hands up and down.",
+        tier2="Hold a cup in one hand and a book in the other.", watch="Circling the side that is up. Response: “Heavy goes down.”",
+        tools=[{"k": "scale", "mode": "balance", "left": ["cup"], "right": ["teddy"]}],
+        support=S(["Hold a cup and a book, one in each hand.", "Which hand goes down? The book: heavier."], ["Point to the low pan.", "Draw a down arrow by the book."],
+                  "“The heavier one goes down.”", [{"k": "scale", "mode": "balance", "left": ["cup"], "right": ["teddy"]}])),
+]

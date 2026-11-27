@@ -16,9 +16,9 @@ CL = lambda t: {"k": "clock", "time": t, "digital": False, "hands": True}
 
 WARM4 = [
     calc("10 − 4 =", "6", "Subtract within 10", "fluency"),
-    Wm(wq("What time is it?", clock(4, 30, r=100), "half past {B}"), "half past 4", "What time does the clock show?", "Time", "last week"),
+    Wm(wq("What time is it?", clock(7, 30, r=100), "half past {B}"), "half past 7", "What time does the clock show?", "Time", "last week"),
     Wm(wq("Count back in 5s.", trk([60, 55, 50, None], cell=64, h=60, fs=30)), "45", "Count back in 5s: 60, 55, 50, ___", "Counting", "last month"),
-    Wm(wq("Draw the hands. Show 4:30.", clock(None, r=100, write=True)), "minute hand on 6, hour hand between 4 and 5",
+    Wm(wq("Draw the hands. Show half past 4.", clock(None, r=100, write=True)), "minute hand on 6, hour hand between 4 and 5",
        "Draw the hands to show half past 4.", "Time", "last term"),
 ]
 
@@ -123,7 +123,7 @@ attach(L, {
         N("In this problem we find quarter to.", "Quarter to is 15 minutes before 12: the minute hand is on 9.", ["Count back 15 from 12.", "Circle 9."],
           "Frame: “At quarter to, the minute hand is on 9.”", "Use a clock.", "Circling 3. Response: “3 is quarter past.”", tools=[CL("7:45")]),
         N("In this problem we count back in 5s.", "We count back to find minutes to the hour.", ["Say 20, 15, 10.", "Write 5."], "Choral count.",
-          "Use a number line.", "Writing 9. Response: “Jump back 5.”", tools=[{"k": "numberline", "from": 0, "to": 20}]),
+          "Use a number line.", "Writing 9. Response: “Jump back 5.”", tools=[{"k": "numberline", "from": 0, "to": 20, "step": 5, "jumps": [[20, 15, "−5"], [15, 10, "−5"], [10, 5, "−5"]]}]),
     ],
     "ido": [
         N("In this problem we read a “to” time.", "The minute hand is on the left. 20 minutes are left to 7.", ["Left side: to.", "Count back from 12: 5, 10, 15, 20.", "Next hour: 7."],
@@ -173,3 +173,68 @@ attach(L, {
           "Read aloud.", "Hour hand on 5. Note it.", reveals="Draws a “to” time."),
     ],
 })
+
+
+# ---------- 26 Nov additions (qw2 part05): support cards, warm4_guides, tools pre-loaded ----------
+from lessons import _gd as _gd26
+
+
+def _s(c, v, say, tools, ideas=None):
+    d = dict(concrete=c, visual=v, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add(sec, sups):
+    assert len(sups) == len(L[sec]), (sec, len(sups), len(L[sec]))
+    for p, s in zip(L[sec], sups): p["guide"] = p.get("guide", "") + _gd26(support=s)
+
+
+def NLb(left):
+    """minutes left to the hour: count back in 5s from 60."""
+    return {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "jumps": [[60 - i, 55 - i, ""] for i in range(0, left, 5)], "marks": [60 - left]}
+
+
+def _to(h, m, draw=False):
+    left = 60 - m; n = m // 5; nxt = h % 12 + 1
+    name = "quarter" if left == 15 else f"{left} minutes"
+    c = [f"Shade the left half of a paper clock: the “to” side.", f"Put the long hand on {n}." if draw else f"Find the long hand: on {n}.",
+         f"Count back in 5s from {n} to 12: {left} minutes.", f"Put the short hand just before {nxt}." if draw else f"The short hand is nearly at {nxt}."]
+    return _s(c, [f"Draw a number line 0 to 60 in 5s.", f"Start at 60. Jump back to {m}: {left // 5} jumps of 5.", f"{left} minutes are left to the hour."],
+              f"“After half past we count the minutes left to the next hour. It is {name} to {nxt}.”", [CL(f"{h}:{m:02d}"), NLb(left)],
+              "Students stand at 12 on a floor clock and walk back in 5s.")
+
+
+_add("prereq", [
+    _s(["Set a clock to 2 o’clock.", "Turn the long hand to 4, counting 5, 10, 15, 20.", "The short hand moves just past 2."], ["Draw a number line 0 to 60 in 5s.", "Jump 4 times: 20."], "“Each number is 5 minutes. On 4 is 20 minutes past.”", [CL("2:20")]),
+    _s(["Set a clock to 7 o’clock.", "Turn the long hand back a quarter of the way: to 9.", "15 minutes are left to 8."], ["Shade 9 to 12 on a clock: a quarter."], "“Quarter to: a quarter of the hour is left. The long hand is on 9.”", [CL("7:45"), NLb(15)]),
+    _s(["Make 4 towers of 5 cubes: 20.", "Take 1 tower away each time: 15, 10, 5."], ["Draw a number line 0 to 20 in 5s.", "Jump back 5 each time."], "“Counting back in 5s takes 5 away each time.”", [{"k": "numberline", "from": 0, "to": 20, "step": 5, "jumps": [[20, 15, "−5"], [15, 10, "−5"], [10, 5, "−5"]]}]),
+])
+_add("ido", [_to(6, 40), _to(4, 50), _to(2, 45, True)])
+_add("wedo", [_to(8, 35), _to(10, 55), _to(1, 45),
+              _s(["Set a clock to 5:40.", "Count back to 12: 20 minutes.", "Look at the short hand: nearly at 6, not 5."], ["Draw a number line from 5 o’clock to 6 o’clock.", "Mark 40 minutes: nearer to 6."], "“The hour hand is going to 6. So it is 20 minutes to 6.”", [CL("5:40"), NLb(20)])])
+_add("youdo", [_to(3, 50), _to(11, 45), _s(["Set a clock to 7 o’clock.", "Long hand on 12, short hand on 7."], ["Draw a clock. Long hand up to 12, short hand to 7."], "“At o’clock the minute hand is on 12.”", [CL("7:00")]),
+               _to(9, 40), _to(2, 35), _to(5, 50, True),
+               _s(["Shade the left half of a paper clock.", "Set each time on a clock: 5:10, 5:40, 8:55, 8:25.", "Is the long hand on the shaded half? Then it is a “to” time."], ["Draw a line from 12 to 6 on each clock.", "Circle clocks with the long hand on the left."], "“Left side: to. Right side: past.”", [CL("5:40"), CL("8:55")]),
+               _to(3, 35)])
+_add("exit", [_to(7, 50), _to(4, 45, True)])
+for p, t in zip(L["exit"], [[CL("7:50"), NLb(10)], [CL("4:45"), NLb(15)]]):
+    p["guide"] = _gd26(tools=t) + p["guide"]
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we take 4 from 10.", steps=["Show 10 on a ten frame.", "Take away 4.", "Count what is left: 6."], point="10 is 6 and 4, so 10 take away 4 leaves 6.",
+          ell="Frame: “10 take away 4 is ___.”", tier2="10 cubes.", watch="Writing 14. Response: “Take away makes fewer.”",
+          tools=[{"k": "tenframe", "count": 10}], support=_s(["Put 10 counters on a ten frame.", "Take 4 away.", "Count what is left: 6."], ["Draw a ten frame. Cross out 4."], "“10 is 6 and 4. Take the 4 away: 6.”", [{"k": "tenframe", "count": 10}, {"k": "partwhole", "whole": 10, "parts": [4, "?"]}])),
+    _gd26(intro="In this box we read half past.", steps=["Long hand on 6: half past.", "Short hand between 7 and 8.", "Write 7."], point="Half past: the long hand has gone half way round; the short hand is half way to the next hour.",
+          ell="Frame: “It is half past ___.”", tier2="A pupil clock set to the time.", watch="Writing 8. Response: “It is past 7, not 8 yet.”",
+          tools=[CL("7:30")], support=_s(["Set a clock to 7 o’clock.", "Turn the long hand half way round, to 6.", "The short hand moves half way to 8."], ["Shade half a clock face, 12 to 6."], "“Half way round is half past 7.”", [CL("7:30")])),
+    _gd26(intro="In this box we count back in 5s.", steps=["Say 60, 55, 50.", "Take 5 more away.", "Write 45."], point="Counting back in 5s takes 5 away each time.",
+          ell="Frame: “After 50 comes ___.”", tier2="Number line in 5s.", watch="Writing 49. Response: “Jump back 5, not 1.”",
+          tools=[{"k": "numberline", "from": 40, "to": 60, "step": 5, "jumps": [[60, 55, "−5"], [55, 50, "−5"], [50, 45, "−5"]]}],
+          support=_s(["Make 12 towers of 5 cubes: 60.", "Take 1 tower away each time: 55, 50, 45."], ["Draw a number line 40 to 60 in 5s.", "Jump back 5 each time."], "“Each jump back takes 5 away.”", [{"k": "hundred", "multiples": 5, "window": [41, 60]}])),
+    _gd26(intro="In this box we draw half past 4.", steps=["Long hand to 6.", "Short hand between 4 and 5."], point="Half past: the long hand is half way round, so the short hand is half way from 4 to 5.",
+          ell="Frame: “The long hand is on 6.”", tier2="Set a pupil clock first.", watch="Short hand on 4. Response: “Half the hour has gone: half way to 5.”",
+          tools=[CL("4:30")], support=_s(["Set a clock to 4 o’clock.", "Turn the long hand to 6.", "Copy where the short hand is: between 4 and 5."], ["Shade half a clock face, 12 to 6."], "“Half past 4: half way from 4 to 5.”", [CL("4:30")])),
+]
+
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

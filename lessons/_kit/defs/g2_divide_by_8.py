@@ -14,8 +14,8 @@ D = lambda a: big(f"{a} ÷ 8 = {{B}}")
 G8 = lambda n: ring_groups(n, 8, r=13, per_row=(n if n <= 3 else (n + 1) // 2))
 
 WARM4 = [
-    calc("4 × 8 =", "32", "Multiply", "fluency"),
-    calc("20 ÷ 4 =", "5", "Divide", "last week"),
+    calc("4 × 10 =", "40", "Multiply", "fluency"),
+    calc("20 ÷ 5 =", "4", "Divide", "last week"),
     Wm(wq("How many groups of 2?", ring_groups(4, 2, r=13)) + big("{B} groups"), "4", "How many groups of 2?", "Grouping", "last month"),
     calc("65 + 27 =", "92", "Add", "last term"),
 ]
@@ -72,7 +72,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will divide by 8. We share into 8 groups or make groups of 8."
-finish_warm(L, WARM4, "Count in 8s on a multiplication chart for box 1; 4 plates for box 2; counters in pairs for box 3; a number line for box 4.")
+finish_warm(L, WARM4, "Count in 10s on a multiplication chart for box 1; counters in fives for box 2; counters in pairs for box 3; a number line for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y3 · Autumn · Block 3 · Step 13 · Divide by 8"
 L["guide_url"] = gurl("G2", 3, 13)
@@ -81,7 +81,7 @@ L["guide"] = guide(
     dnm="say which meaning: share into 8 (how many in each) or groups of 8 (how many groups). Both give the same answer.",
     model="Rings of 8 counters, 8 plates or trays, arrays with rows of 8, bar models split into 8 equal parts.",
     avoid="Remainders (only say “not exactly” for 36). Counting every counter in ones.",
-    strands=["multiply (fluency)", "divide by 4 (last week)", "grouping (last month)", "add (last term)"],
+    strands=["multiply (fluency)", "divide by 5 (last week)", "grouping (last month)", "add (last term)"],
     checks=["3 × 8 = 24.", "12 ÷ 4 = 3.", "8 + 8 = 16."],
     gate="if the 8 times-table is not secure, go back to multiply by 8 (count in 8s, double the 4s). Run the TA pre-teach: 16 cubes in towers of 8.",
     vocab=[("divide", "÷: split into equal groups"), ("share", "give the same number to each group"), ("groups of", "how many in each group")],
@@ -142,28 +142,109 @@ attach(L, {
           "Circling 28. Response: “Is 28 in the 8s?”", tools=[MC]),
     ],
     "youdo": [
-        N("In this problem we count groups of 8.", "★ 3 groups: 24 ÷ 8 = 3.", ["1. Count the rings.", "2. Write 3."], "Frame: “There are 3 groups of 8 in 24.”",
+        N("In this problem we count groups of 8.", "★ Each ring is a group of 8, so counting the rings tells how many 8s are in 24: 3.", ["1. Count the rings.", "2. Write 3."], "Frame: “There are 3 groups of 8 in 24.”",
           "Cube towers.", "Writing 8. Response: “How many rings?”", tell="“Count the groups.”", tools=[GRP(24)]),
-        N("In this problem we share 8 onto 8 plates.", "★ 1 each.", ["1. Count 1 plate.", "2. Write 1."], "Frame: “8 ÷ 8 = 1.”", "8 plates.", "Writing 8 or 0. Response: “How many on 1 plate?”",
+        N("In this problem we share 8 onto 8 plates.", "★ 8 shared onto 8 plates gives 1 to each plate, because 1 × 8 = 8.", ["1. Count 1 plate.", "2. Write 1."], "Frame: “8 ÷ 8 = 1.”", "8 plates.", "Writing 8 or 0. Response: “How many on 1 plate?”",
           tell="“Count 1 plate.”", tools=[SH(8)]),
-        N("In this problem we use an 8s fact.", "★ 6 × 8 = 48, so 48 ÷ 8 = 6.", ["1. Read the fact.", "2. Turn it round.", "3. Write 6."], "Frame: “6 × 8 = 48, so 48 ÷ 8 = 6.”",
+        N("In this problem we use an 8s fact.", "★ Division undoes multiplication: 6 groups of 8 make 48, so 48 has 6 eights.", ["1. Read the fact.", "2. Turn it round.", "3. Write 6."], "Frame: “6 × 8 = 48, so 48 ÷ 8 = 6.”",
           "Multiplication chart.", "Writing 8. Response: “How many 8s?”", tell="“Use the fact.”", tools=[AR(6)]),
-        N("In this problem we use a bar model.", "★★ 4 parts of 8 make 32: 32 ÷ 8 = 4 and 32 ÷ 4 = 8.", ["1. Count the parts: 4.", "2. Each part: 8.", "3. Write 4 and 8."],
+        N("In this problem we use a bar model.", "★★ The bar shows 32 as 4 equal parts of 8, so 32 has 4 eights and 32 split into 4 parts is 8 each.", ["1. Count the parts: 4.", "2. Each part: 8.", "3. Write 4 and 8."],
           "Frame: “32 ÷ 8 = 4. 32 ÷ 4 = 8.”", "Cube towers.", "Swapping the answers. Response: “÷ 8: how many 8s?”", tell="“Look at the parts and their size.”", tools=[GRP(32)]),
-        N("In this problem we choose the number of groups.", "★★ 56 makes 7 groups of 8 (a test format: circle 1 answer).", ["1. 7 × 8 = 56.", "2. Circle b."],
+        N("In this problem we choose the number of groups.", "★★ Groups of 8 from 56: count in 8s to 56; 7 × 8 = 56, so 7 groups (a test format: circle 1 answer).", ["1. 7 × 8 = 56.", "2. Circle b."],
           "Read the 3 choices aloud.", "Multiplication chart.", "Circling 8. Response: “8 is the group size.”", tell="“Use the 8s.”", tools=[GRP(56)]),
-        N("In this problem pencils go into boxes of 8.", "★★ 72 ÷ 8 = 9 (9 × 8 = 72).", ["1. Count in 8s to 72.", "2. Count the 8s: 9."], "Frame: “There are 9 boxes.”",
+        N("In this problem pencils go into boxes of 8.", "★★ Each box holds a group of 8, so the boxes are the number of 8s in 72: 9 × 8 = 72, so 9 boxes.", ["1. Count in 8s to 72.", "2. Count the 8s: 9."], "Frame: “There are 9 boxes.”",
           "Multiplication chart.", "Writing 8. Response: “How many boxes?”", tell="“Use the 8s.”", tools=[GRP(72)]),
-        N("In this problem we check 3 divisions.", "★★★ True, false, false: 36 is not an 8s number; 8 ÷ 8 = 1.", ["1. Check each with the 8s.", "2. Circle True or False."],
+        N("In this problem we check 3 divisions.", "★★★ Check each with its 8s fact: 10 × 8 = 80 (true); 4 × 8 = 32, not 36 (false); 8 is 1 group of 8, so 8 ÷ 8 = 1 (false).", ["1. Check each with the 8s.", "2. Circle True or False."],
           "Teach True = right, False = not right.", "Multiplication chart.", "Calling 8 ÷ 8 = 0 true. Response: “8 in groups of 8: how many groups?”",
           tell="“Check with the 8s.”", reveals="Checks divisions. Skip if overloaded.", tools=[MC]),
-        N("In this problem we solve a 2-step problem.", "★★★ 50 − 2 = 48 eggs, then 48 ÷ 8 = 6 boxes.", ["Step 1: 50 − 2 = 48.", "Step 2: 48 ÷ 8 = 6.", "Write 6 boxes."],
+        N("In this problem we solve a 2-step problem.", "★★★ Only the eggs that are left go in boxes, so first 50 − 2 = 48, then 48 ÷ 8 = 6 boxes.", ["Step 1: 50 − 2 = 48.", "Step 2: 48 ÷ 8 = 6.", "Write 6 boxes."],
           "Frame: “First ___. Then ___.”", "Draw boxes of 8 on the grid.", "Dividing 50. Response: “2 eggs break first.”",
           tell="“2 steps: subtract, then divide.”", reveals="Solves a 2-step problem. Skip if overloaded.", tools=[GRP(48)]),
     ],
     "exit": [
-        N("In this problem we share 32 between 8.", "4.", ["Share into 8."], "Read the question aloud.", "Read aloud.", "Writing 8. Note it.", reveals="Sharing meaning of ÷ 8."),
-        N("In this problem we use 5 × 8 = 40.", "5.", ["Turn the fact round."], "Read the question aloud.", "Read aloud.", "Writing 8. Note it.", reveals="÷ 8 as the inverse of × 8."),
+        N("In this problem we share 32 between 8.", "Sharing into 8 equal groups: 4 each, because 4 × 8 = 32.", ["Share into 8.", "4 × 8 = 32, so 4 each."], "Read the question aloud.", "Read aloud.", "Writing 8. Note it.", reveals="Sharing meaning of ÷ 8.", tools=[SH(32)]),
+        N("In this problem we use 5 × 8 = 40.", "Division undoes multiplication: 5 groups of 8 make 40, so 40 ÷ 8 = 5.", ["Read the fact.", "Turn the fact round: 40 ÷ 8 = 5."], "Read the question aloud.", "Read aloud.", "Writing 8. Note it.", reveals="÷ 8 as the inverse of × 8.", tools=[AR(5)]),
     ],
 })
+# ---------------------------------------------------------------- 26 Nov: support card on every problem + warm-up guides
+from lessons import _gd
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, sup):
+    for sec, lst in sup.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = p["guide"] + _gd(support=s)
+
+
+def _grp(t, what="cubes"):
+    n = t // 8
+    return _S([f"Count out {t} {what}.", "Make towers of 8.", f"Count the towers: {n}."],
+              [f"Draw {t} dots in rows of 8.", "Ring each row of 8.", f"Count the rings: {n}."],
+              f"“How many groups of 8 in {t}? {n} × 8 = {t}.”", [GRP(t), AR(n)])
+
+
+def _shr(t, what="counters"):
+    n = t // 8
+    return _S(["Put out 8 paper plates.", f"Deal {t} {what} 1 at a time onto the plates.", f"Count 1 plate: {n}."],
+              ["Draw a bar with 8 equal parts.", f"Write {t} over the whole.", f"Try {n} in each part: {n} × 8 = {t}."],
+              f"“{t} shared into 8 equal groups is {n} each.”", [SH(t), {"k": "equalgroups", "groups": 8, "each": n, "total": t}])
+
+
+_add_support(L, {
+    "prereq": [
+        _S(["Make 3 towers of 8 cubes.", "Count in 8s: 8, 16, 24."], ["Draw 3 rows of 8 dots.", "Count in 8s."], "“3 groups of 8 is 24.”", [AR(3)]),
+        _S(["Count out 12 counters.", "Make groups of 4.", "Count the groups: 3."], ["Draw 12 dots.", "Ring 4 at a time.", "3 rings."], "“How many 4s in 12?”",
+           [{"k": "equalgroups", "groups": 3, "each": 4, "total": 12}]),
+        _S(["Make 8 in a ten frame and 8 in another.", "Move 2 to fill the first frame: 10 and 6.", "16."], ["Draw a number line 0 to 20.", "Jump 8, then 8: 16."],
+           "“Double 8 is 16.”", [{"k": "tenframe", "count": 8, "count2": 8, "frames": 2}]),
+    ],
+    "ido": [_grp(16, "flowers"), _shr(16, "cups"),
+            _S(["Build 5 rows of 8 cubes.", "Count the rows: 5 (40 ÷ 8 = 5).", "Count in 1 row: 8 (40 ÷ 5 = 8)."], ["Draw the 5 by 8 array.", "Ring each row of 8."],
+               "“5 rows of 8 is 40.”", [AR(5)])],
+    "wedo": [_shr(32, "coins"), _shr(24), _grp(40, "cubes (1 cube = 1 kg)"),
+             _S(["Build cube towers of 8 and count in 8s: 8, 16, 24, 32 ... 64.", "Is each number in the count?", "Circle 32 and 64."],
+                ["Shade the 8s on a hundred square.", "Check 23, 28, 32, 64, 65."], "“8s numbers: 8, 16, 24, 32, 40, 48, 56, 64.”",
+                [MC, {"k": "hundred", "multiples": 8, "window": [1, 70]}])],
+    "youdo": [_grp(24), _shr(8),
+              _S(["Make 6 towers of 8: 48.", "Count the towers: 6."], ["Draw 6 rows of 8 dots.", "48 has 6 rows of 8."], "“6 × 8 = 48, so 48 ÷ 8 = 6.”", [AR(6), GRP(48)]),
+              _S(["Make 4 towers of 8 cubes: 32.", "Count the towers: 4.", "Count the cubes in 1 tower: 8."], ["Draw the bar: 4 parts of 8.", "4 parts: 32 ÷ 4 = 8. 8 in each: 32 ÷ 8 = 4."],
+                 "“4 eights make 32.”", [GRP(32), {"k": "barmodel", "mode": "share", "total": 32, "groups": 4, "each": "?"}]),
+              _grp(56), _grp(72, "pencils"),
+              _S(["Make 80 in towers of 8: 10 towers.", "Try 36 in towers of 8: 4 towers and 4 left over.", "Put 8 in a tower of 8: 1 tower."],
+                 ["Count in 8s on a number line to 80.", "36 is not on the 8s jumps."], "“Check with an 8s fact.”", [MC, {"k": "numberline", "from": 0, "to": 80, "step": 8, "labels": "all"}]),
+              _S(["Count out 50 cubes. Take away 2: 48.", "Make towers of 8.", "Count the towers: 6."], ["Bar: 50 − 2 = 48.", "Bar of 48 in parts of 8: 6 parts."],
+                 "“First take the broken eggs away. Then make groups of 8.”", [{"k": "barmodel", "mode": "partwhole", "whole": 50, "parts": [2, "?"], "answer": 48}, GRP(48)])],
+    "exit": [_shr(32, "coins"),
+             _S(["Make 5 towers of 8: 40.", "Count the towers: 5."], ["Draw 5 rows of 8.", "40 has 5 eights."], "“5 × 8 = 40, so 40 ÷ 8 = 5.”", [AR(5)])],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="Box 1: we multiply 4 by 10.", steps=["4 × 10 is 4 groups of 10.", "Count in 10s: 10, 20, 30, 40.", "Write 40."], point="4 groups of 10 is 4 tens: 40.",
+        ell="Frame: “4 groups of 10 is ___.”", tier2="Use 4 tens rods.", watch="Writing 14 (adds). Response: “× means groups.”",
+        tools=[{"k": "bundles", "tens": 4, "ones": 0}, {"k": "array", "rows": 4, "cols": 10}],
+        support=_S(["Lay out 4 tens rods.", "Count in 10s: 40."], ["Draw 4 bars of 10.", "Count in 10s."], "“4 tens is 40.”", [{"k": "bundles", "tens": 4, "ones": 0}])),
+    _gd(intro="Box 2: we divide 20 by 5.", steps=["Make groups of 5 from 20.", "Count the groups: 4.", "Write 4."], point="20 ÷ 5 asks how many 5s make 20: 4 × 5 = 20.",
+        ell="Frame: “20 ÷ 5 = ___.”", tier2="Count in 5s on fingers.", watch="Writing 5. Response: “How many groups?”",
+        tools=[{"k": "barmodel", "mode": "group", "total": 20, "each": 5, "groups": "?"}],
+        support=_S(["Count out 20 counters.", "Make groups of 5.", "Count the groups: 4."], ["Draw 20 dots in rows of 5.", "Count the rows: 4."], "“How many 5s in 20?”",
+                   [{"k": "equalgroups", "groups": 4, "each": 5, "total": 20}])),
+    _gd(intro="Box 3: we count groups of 2.", steps=["Touch each ring.", "Count: 1, 2, 3, 4.", "Write 4."], point="Each ring is a group of 2, so we count the rings, not the dots.",
+        ell="Frame: “There are 4 groups of 2.”", tier2="Touch each ring.", watch="Writing 8 (counts dots). Response: “Count the rings.”",
+        tools=[{"k": "equalgroups", "groups": 4, "each": 2, "total": 8}],
+        support=_S(["Put 8 counters in pairs.", "Count the pairs: 4."], ["Draw 8 dots.", "Ring 2 at a time: 4 rings."], "“Count the groups, not the dots.”",
+                   [{"k": "equalgroups", "groups": 4, "each": 2, "total": 8}])),
+    _gd(intro="Box 4: we add 65 and 27.", steps=["Tens: 60 + 20 = 80.", "Ones: 5 + 7 = 12.", "80 + 12 = 92."], point="Tens with tens, ones with ones; 12 ones make 1 ten and 2 ones.",
+        ell="Frame: “65 + 27 = ___.”", tier2="Use base 10.", watch="Writing 812. Response: “12 ones: make a ten.”",
+        tools=[{"k": "column", "op": "+", "a": 65, "b": 27}],
+        support=_S(["Make 65 and 27 with base 10.", "12 ones: swap 10 for a rod.", "9 tens, 2 ones: 92."], ["Number line: 65, jump 20 to 85, jump 7 to 92."], "“10 ones make 1 ten.”",
+                   [{"k": "column", "op": "+", "a": 65, "b": 27}, {"k": "numberline", "from": 60, "to": 100, "step": 5, "labels": "all", "jumps": [[65, 85, "+20"], [85, 92, "+7"]]}])),
+]
+
 finish36(L)

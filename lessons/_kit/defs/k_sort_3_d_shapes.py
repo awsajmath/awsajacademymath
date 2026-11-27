@@ -11,7 +11,7 @@ from defs._yb14_b import row3, hoops3
 from defs._yb63 import thing3d, mixrow, labeled
 from defs._k_w09 import trk
 
-CURVED, FLAT = "curved surface", "flat faces"
+CURVED, FLAT = "curved surface", "only flat faces"   # QA qw1: "flat faces" was ambiguous (a can and a cone have flat faces too)
 S3 = lambda *names: {"k": "shapes3d", "shapes": list(names)}
 OBJ = lambda names, gap=40: labeled([thing3d(n, 110) for n in names], [chr(65 + i) for i in range(len(names))], gap=gap, fs=34)
 LET = "Write the letters in the hoops."
@@ -80,7 +80,7 @@ L = dict(
              work=vis(hoops3([[], []], [FLAT, CURVED], w=250, h=150)), a=f"{FLAT}: B, D · {CURVED}: A, C"),
         dict(stars=2, prompt="Circle the object that is a cone.", svg=OBJ(["tent", "hat", "box"]), work=choices(["A", "B", "C"]), a="B (the party hat)"),
         dict(stars=2, wide=True, prompt="Color the flat shapes blue. Color the solid shapes red.",
-             svg=mixrow([("flat", "circle"), ("solid", "cube"), ("flat", "triangle"), ("solid", "cylinder"), ("flat", "square"), ("solid", "sphere")], size=74, per=6),
+             svg=mixrow([("flat", "circle"), ("solid", "cube"), ("flat", "triangle"), ("solid", "cylinder"), ("flat", "square"), ("solid", "cone")], size=74, per=6),
              a="Blue: A, C, E (flat). Red: B, D, F (solid)."),
         dict(stars=3, prompt="What is the rule? Circle 1 answer.", svg=hoops3([[("cube", "red"), ("cuboid", "green"), ("pyramid", "blue")], [("sphere", "red"), ("cone", "yellow")]], ["", ""], w=240, h=230, size=70, write=False),
              work=mc(["by color", "flat or curved", "by size"]), a="b) flat faces or curved surface"),
@@ -168,7 +168,7 @@ fin(L, {
           "A real party hat or a cone.", "Circling A, the tent (a pyramid). Response: “Is the bottom a circle?”", tell="“A cone has a circle face and a point.”", tools=[S3("cone", "square pyramid")]),
         N("In this problem we sort flat and solid shapes.", "★★ Flat shapes lie on the page; solid shapes have depth: color flat blue, solid red.", ["1. Find the flat shapes.", "2. Color them blue.", "3. Color the solids red."],
           "Frame: “The circle is flat. The cube is solid.”", "Real solids and paper shapes.", "Coloring the circle red. Response: “Can you hold it? Is it flat?”", tell="“Flat shapes: blue. Solid shapes: red.”",
-          tools=[{"k": "shapes2d", "shapes": ["circle", "triangle", "square"]}, S3("cube", "cylinder", "sphere")]),
+          tools=[{"k": "shapes2d", "shapes": ["circle", "triangle", "square"]}, S3("cube", "cylinder", "cone")]),
         N("In this problem we guess the rule.", "★★★ Hoop 1 has only flat faces; hoop 2 has curved surfaces.", ["1. Look in each hoop.", "2. What is the same?", "3. Circle b)."],
           "Frame: “The rule is flat or curved.”", "Real solids.", "Choosing by color. Response: “Are the colors the same?”", tell="“Look for what is the same in each hoop.”",
           reveals="Finds a rule. Skip if overloaded.", tools=[S3("cube", "cuboid", "square pyramid", "sphere", "cone")]),
@@ -183,3 +183,89 @@ fin(L, {
     ],
 })
 wide3(L)
+
+
+# ---------- QA qw1 (27 Nov): visual / concrete support cards, warm-up teacher notes ----------
+from lessons import _gd as _lgd
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add(p, s):
+    p["guide"] = p["guide"] + _lgd(support=s)
+
+
+def odd(same, other, n=3):
+    return _S([f"Put real solids on the table: {n} {same}s and 1 {other}.", "Hold each one. Feel the faces and roll it.", f"Which is not like the others? The {other}."],
+              [f"Ring the {same}s. The one left out is the {other}."], f"“Color does not matter. The {same}s match; the {other} has a different shape.”", [S3(same, other)])
+
+
+def roll(objs, yes):
+    return _S([f"Put real things on a slope: {', '.join(objs)}.", f"Which ones roll down? {' and '.join(yes)}.", "Feel them: they have a curved surface."],
+              ["Draw an arrow by each one that rolls."], "“A curved surface rolls. Flat faces do not roll; they stack.”",
+              [{"k": "objects", "items": [{"kind": "ball" if o == "ball" else ("cup" if o == "can" else "cube"), "n": 1} for o in objs]}, S3("sphere", "cylinder", "cube")])
+
+
+def sort2(items, ans):
+    return _S(["Put 2 hoops on the table: “only flat faces” and “curved surface”.", "Hold each shape. Run a finger over it: is any part round?",
+               "Round part: curved surface hoop. All flat: the other hoop.", f"Check the hoops: {ans}."],
+              ["Draw a curved line under each shape with a curved surface.", "Write its letter in that hoop. Write the others in the flat hoop."],
+              "“If a shape has a curved surface, it goes in the curved hoop, even if it has flat faces too.”", [S3(*items)])
+
+
+for p, s in zip(L["prereq"], [
+    _S(["Hold a ball and a can. The ball is round all over: a sphere."], ["Ring the shape that is round all over."], "“A sphere is round all over, like a ball.”", [S3("sphere", "cylinder")]),
+    _S(["Hold a can and a dice. The can has 2 flat circle faces and a curved surface: a cylinder."], ["Trace the circle faces at the ends."], "“A cylinder is like a can.”", [S3("cylinder", "cube")]),
+    _S(["Roll a dice and a ball on the table.", "The ball rolls: it has a curved surface."], ["Draw an arrow by the one that rolls."], "“Curved surfaces roll. Flat faces do not.”", [S3("cube", "sphere")]),
+]): _add(p, s)
+_add(L["ido"][0], sort2(["sphere", "cuboid", "cylinder", "cube"], "only flat faces: box and dice; curved surface: ball and can"))
+for p, s in zip(L["wedo"], [
+    odd("cube", "sphere"),
+    _S(["Try to stack a box, a ball and a dice.", "The box and the dice stack: flat faces. The ball rolls off."], ["Ring the shapes with flat faces to stand on."],
+       "“Flat faces let shapes stack. A curved surface rolls.”", [S3("cuboid", "sphere", "cube")]),
+    _S(["Make 2 hoops: 2 cones in one, 2 cylinders in the other, mixed colors.", "Ask: same color in a hoop? No. Same shape? Yes."],
+       ["Write the shape name under each hoop: cones, cylinders."], "“The colors are mixed, so the rule is the name of the shape.”", [S3("cone", "cylinder")]),
+    _S(["Stand a can up. Then lay it on its side.", "Feel: same 2 flat faces, same curved surface."], ["Draw the can standing and lying. Same shape."],
+       "“Turning a shape does not change it. It is still a cylinder.”", [S3("cylinder")]),
+]): _add(p, s)
+for p, s in zip(L["youdo"], [
+    odd("cylinder", "cuboid", 2),
+    roll(["can", "box", "ball"], ["the can", "the ball"]),
+    _S(["Put 2 spheres and a cube in the spheres hoop.", "Roll each one: the cube does not roll. Take it out."], ["Ring the shape that is not a sphere."],
+       "“Every shape in the spheres hoop must be round all over.”", [S3("sphere", "cube", "cone")]),
+    sort2(["cone", "cube", "cylinder", "square pyramid"], "only flat faces: cube and pyramid; curved surface: cone and cylinder"),
+    _S(["Hold a party hat, a toy tent and a box.", "The hat has a point and a round flat face: a cone."], ["Trace the round face of each object."], "“A cone has 1 flat circle face and a point.”",
+       [S3("cone", "square pyramid", "cuboid")]),
+    _S(["Hold paper shapes and real solids.", "Try to pick up each one: solids are thick, paper shapes are flat.", "Sort into 2 piles."],
+       ["Color the flat shapes blue and the solid shapes red."], "“Flat shapes are like paper. Solid 3D shapes can be held and have faces.”",
+       [{"k": "shapes2d", "shapes": ["circle", "triangle", "square"]}, S3("cube", "cylinder", "cone")]),
+    _S(["Put the shapes in 2 hoops as in the picture.", "Roll each one: one hoop rolls, the other does not."], ["Write “flat” or “curved” under each hoop."],
+       "“The colors and sizes are mixed. One hoop has only flat faces; the other has a curved surface.”", [S3("cube", "cuboid", "square pyramid", "sphere", "cone")]),
+    _S(["Hold 2 balls, a dice and a can. Which are round all over? The balls."], ["Ring each ball. A can is a cylinder, not a sphere."],
+       "“A sphere is round all over. A can has flat faces too, so it is a cylinder.”", [S3("sphere", "cube", "cylinder")]),
+]): _add(p, s)
+for p, s in zip(L["exit"], [odd("cone", "cube", 2), roll(["ball", "dice", "can"], ["the ball", "the can"])]): _add(p, s)
+
+L["warm4_guides"] = [
+    _lgd(intro="In this box we count in 5s.", steps=["Read 5, 10.", "Say 5 more: 15.", "Check: 20 comes next."], point="Counting in 5s adds 5 each time, 1 hand at a time.",
+         ell="Frame: “After 10 comes ___.”", tier2="Show 1 hand for each 5.", watch="Writing 11. Response: “5 more, not 1 more.”",
+         tools=[{"k": "hundred", "window": [1, 20], "multiples": 5}],
+         support=_S(["Hold up hands: 1 hand 5, 2 hands 10, 3 hands 15."], ["Hundred square 1 to 20: hop in 5s."], "“Each hand is 5 more: 5, 10, 15, 20.”",
+                    [{"k": "hundred", "window": [1, 20], "multiples": 5}, {"k": "fingers", "n": 10}])),
+    _lgd(intro="In this box we add 5 and 5.", steps=["Show 5 fingers.", "Show 5 more.", "Count all: 10.", "Write 10."], point="5 and 5 fill a ten frame: 10.",
+         ell="Frame: “5 and 5 make ___.”", tier2="Use 2 hands.", watch="Writing 55. Response: “Count both hands.”", tools=[{"k": "tenframe", "count": 5, "count2": 5}],
+         support=_S(["Put 5 red and 5 yellow counters on a ten frame."], ["Draw a full ten frame: 2 rows of 5."], "“2 rows of 5 fill the frame: 10.”", [{"k": "tenframe", "count": 5, "count2": 5}])),
+    _lgd(intro="In this box we find the cube.", steps=["Look at each shape.", "A cube has square faces, like a dice.", "Circle B."], point="A cube has 6 square faces.",
+         ell="Frame: “B is a cube.”", tier2="Hold a real dice.", watch="Circling the sphere. Response: “Does it have flat square faces?”", tools=[S3("sphere", "cube", "cone")],
+         support=_S(["Hold a dice. Feel the flat square faces.", "Find the picture that looks like the dice."], ["Trace a square face on the cube picture."], "“A cube is like a dice: all square faces.”",
+                    [S3("sphere", "cube", "cone")])),
+    _lgd(intro="In this box we find the greater number.", steps=["Read 15 and 51.", "15 has 1 ten. 51 has 5 tens.", "Circle 51."], point="The tens tell more: 5 tens is more than 1 ten.",
+         ell="Frame: “51 is greater than 15.”", tier2="Build both with ten rods and cubes.", watch="Circling 15. Response: “How many tens in each?”",
+         tools=[{"k": "compare", "a": 15, "b": 51}],
+         support=_S(["Build 15: 1 ten rod and 5 cubes. Build 51: 5 ten rods and 1 cube.", "51 has more."], ["Find 15 and 51 on a hundred square: 51 is further on."],
+                    "“51 has 5 tens; 15 has only 1 ten. So 51 is greater.”", [{"k": "compare", "a": 15, "b": 51}, {"k": "bundles", "tens": 5, "ones": 1}])),
+]

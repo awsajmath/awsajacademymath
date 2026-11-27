@@ -11,7 +11,7 @@ GRID = {"k": "grid"}
 WARM4 = [
     calc("9 × 7 =", "63", "Multiplication facts", "fluency"),
     Wm(wq("Circle the 3D shape a net of 5 squares can make.") + choices(["cube", "open box", "pyramid"]), "open box", "A net of 5 squares makes ___.", "Nets", "last week"),
-    calc("10% of 90 =", "9", "Percentages", "last month"),
+    calc("1/10 of 90 =", "9", "Fractions", "last month"),
     calc("2/3 + 1/6 =", "5/6", "Add fractions", "last term"),
 ]
 
@@ -38,8 +38,8 @@ L = dict(
              a="always (3 + 5 = 8, 7 + 9 = 16: the 2 odd ones make a pair)", notes="Try examples: 3 + 5 = 8, 1 + 7 = 8, 11 + 9 = 20. Each odd number has 1 left over; 2 left overs make a pair."),
         dict(multistep=True, prompt="Tiny says: “Multiplying always makes a number bigger.” Circle True or False. Explain.", work=TF,
              a="False. 6 × 1 = 6 and 6 × 0.5 = 3. 1 example shows it is not always true.", notes="Look for a counterexample: × 1 keeps it the same; × 0.5 makes it smaller."),
-        dict(multistep=True, prompt="Circle the odd one out. Explain.", work=mc(["1/2", "0.5", "50%", "0.05"]), a="d) 0.05 (the others are all one half)",
-             notes="1/2 = 0.5 = 50%. 0.05 is 5 hundredths, not 5 tenths."),
+        dict(multistep=True, prompt="Circle the odd one out. Explain.", work=mc(["1/2", "0.5", "5/10", "0.05"]), a="d) 0.05 (the others are all one half)",
+             notes="1/2 = 0.5 = 5/10. 0.05 is 5 hundredths, not 5 tenths."),
     ],
     wedo=[
         dict(prompt="A multiple of 6 is a multiple of 3. Circle always, sometimes or never.", work=ASN, a="always (6 = 2 × 3, so every multiple of 6 is a multiple of 3)"),
@@ -56,7 +56,7 @@ L = dict(
              a="always (each even number has a factor 2, so 2 × 2 = 4 is a factor)"),
         dict(multistep=True, stars=2, prompt="Tiny says: “0.25 is greater than 0.3, because 25 is greater than 3.” Circle True or False. Explain.", work=TF,
              a="False. 0.3 = 0.30 and 30 hundredths is more than 25 hundredths."),
-        dict(stars=2, prompt="Circle all the numbers equal to 1/4.", work=choices(["0.25", "25%", "2/8", "0.4"]), a="0.25, 25% and 2/8"),
+        dict(stars=2, prompt="Circle all the numbers equal to 1/4.", work=choices(["0.25", "25/100", "2/8", "0.4"]), a="0.25, 25/100 and 2/8"),
         dict(stars=3, prompt="2 numbers have a sum of 20 and a product of 96. Find the numbers.", work=fr("{B} and {B}"), a="8 and 12 (8 + 12 = 20, 8 × 12 = 96)",
              multistep=True),
         dict(multistep=True, stars=3, prompt="Tiny says: “Add 1 to the numerator and the denominator. The fraction stays equal.” Circle True or False. Explain.", work=TF,
@@ -76,7 +76,7 @@ L["guide"] = guide(
     dnm="1 example that does not work proves “not always”. Many examples that work are a pattern; a model (pairs of counters, a fraction bar) shows why.",
     model="Counters in pairs for odd and even; place value charts for decimals; fraction bars for comparing fractions.",
     avoid="Answering from a feeling (“it looks bigger”). Saying “always” after only 1 example.",
-    strands=["multiplication facts (fluency)", "nets (last week)", "percentages (last month)", "add fractions (last term)"],
+    strands=["multiplication facts (fluency)", "nets (last week)", "fractions of amounts (last month)", "add fractions (last term)"],
     checks=["0.5 + 0.25 = 0.75.", "15 is odd.", "24 is a multiple of 4."],
     gate="if students cannot sort odd and even numbers, stop: build each number with counters in pairs; an odd number has 1 left over.",
     vocab=[("reason", "explain why with math"), ("example", "one case that shows an idea"), ("always / sometimes / never", "true every time / some times / no times")],
@@ -122,8 +122,8 @@ attach(L, {
         N("In this problem we find a counterexample.", "6 × 1 = 6 (the same) and 6 × 0.5 = 3 (smaller). 1 example is enough to show “not always”.",
           ["Try 6 × 2 = 12.", "Try 6 × 0.5 = 3.", "Circle False."], "Frame: “It is not always true. For example, 6 × 0.5 = 3.”",
           "Number line: 6, then half of 6.", "Circling True. Response: “Try × 1 and × 0.5.”", tools=[{"k": "numberline", "from": 0, "to": 12}]),
-        N("In this problem we find the odd one out.", "1/2 = 0.5 = 50%: all one half. 0.05 is 5 hundredths, so it is different.", ["Change each to a decimal.", "Which is different?", "Circle d)."],
-          "Frame: “0.05 is the odd one out because ___.”", "Hundred square: 50 shaded and 5 shaded.", "Circling 50%. Response: “50% is 50 out of 100: 0.5.”",
+        N("In this problem we find the odd one out.", "1/2 = 0.5 = 5/10: all one half. 0.05 is 5 hundredths, so it is different.", ["Change each to a decimal.", "Which is different?", "Circle d)."],
+          "Frame: “0.05 is the odd one out because ___.”", "Hundred square: 50 shaded and 5 shaded.", "Circling 5/10. Response: “5/10 is 5 tenths: 0.5.”",
           tools=[{"k": "decimalgrid", "shaded": 50}]),
     ],
     "wedo": [
@@ -156,7 +156,7 @@ attach(L, {
         N("In this problem we spot a mistake.", "0.3 = 0.30. 30 hundredths > 25 hundredths, so 0.3 is greater.", ["Write 0.3 as 0.30.", "Compare 30 and 25.", "Circle False."],
           "Frame: “0.30 is more than 0.25.”", "Hundred square: shade 30 and 25.", "Circling True. Response: “Write 0.3 with 2 decimal places.”",
           tell="“Give both numbers the same number of places.”", tools=[{"k": "decimalgrid", "shaded": 30}]),
-        N("In this problem we circle all equal to 1/4.", "1/4 = 0.25 = 25% = 2/8. 0.4 is 4 tenths: not a quarter.", ["Change each to a decimal.", "Which are 0.25?", "Circle 3."],
+        N("In this problem we circle all equal to 1/4.", "1/4 = 0.25 = 25/100 = 2/8. 0.4 is 4 tenths: not a quarter.", ["Change each to a decimal.", "Which are 0.25?", "Circle 3."],
           "Frame: “___ is equal to 1/4.”", "Hundred square: 25 shaded.", "Circling 0.4. Response: “0.4 is 40 hundredths.”", tell="“There can be more than 1 answer.”",
           tools=[{"k": "decimalgrid", "shaded": 25}]),
         N("In this problem we use 2 clues.", "Pairs that make 20: 10 and 10 (100), 9 and 11 (99), 8 and 12 (96). 8 and 12.", ["List pairs with sum 20.", "Find each product.", "8 × 12 = 96."],

@@ -13,9 +13,9 @@ T10 = lambda ring=(), **k: TRK(list(range(0, 11)), cell=60, ring=ring, **k)
 
 WARM4 = [
     Wm(wq("Count the counters.", TEN(5, cell=44), "{B}"), "5", "Count the counters.", "Counting", "fluency"),
-    Wm(wq("Circle the circle.", wshapes("square", "tri", "circle")), "the circle (on the right)", "Circle the circle.", "Shape", "last term"),
-    Wm(wq("Circle the <b>smaller</b> number.", None) + choices([9, 4]), "4", "Circle the smaller number: 9 or 4.", "Compare", "last month"),
-    Wm(wq("Count the pears.", nc(group("pear", 7, s=50, per=4)), "{B}"), "7", "How many pears?", "Counting", "last week"),
+    Wm(wq("Circle the circle.", wshapes("square", "tri", "circle")), "the circle (on the right)", "Circle the circle.", "Shape", "earlier grade"),
+    Wm(wq("Circle the <b>smaller</b> number.", None) + choices([9, 4]), "4", "Circle the smaller number: 9 or 4.", "Compare", "earlier grade"),
+    Wm(wq("Circle the word for 5.", nc(wcards(["two", "five", "four"], w=120, h=64, fs=32, gap=14))), "five", "Circle the word for 5.", "Number words", "last week"),
 ]
 
 L = dict(
@@ -63,7 +63,7 @@ L = dict(
         dict(stars=3, prompt="Start at 7. Count on 3. Where do you end?", work=fr("I end at {B}."), a="10"),
     ],
     exit=[
-        dict(wide=True, prompt="Complete the number track.", svg=TRK([5, None, None, None, None, None]), a="6, 7, 8, 9, 10"),
+        dict(wide=True, prompt="Complete the number track.", svg=TRK([2, None, None, None, None]), a="3, 4, 5, 6"),
         dict(wide=True, prompt="Start at 4. Count on 3. Where do you end?", svg=T10(ring=(4,)), work=fr("I end at {B}."), a="7"),
     ],
 )
@@ -76,7 +76,7 @@ L["guide"] = guide(
     dnm="start at the given number; do not go back to 0 or 1. Each counter added is the number after.",
     model="A ten frame beside a number track: add 1 counter and point to the next box.",
     avoid="The number line (later; use the track). Numbers over 10.",
-    strands=["counting (fluency)", "shape (last term)", "compare (last month)", "counting (last week)"],
+    strands=["counting (fluency)", "shape (earlier grade)", "compare (earlier grade)", "number words (last week)"],
     checks=["Count 3 counters.", "1, 2, 3, then 4.", "Find the numeral 7."],
     gate="if children cannot count 0 to 10 on the track, count from 0 to the start number first (TA pre-teach).",
     vocab=[("count on", "keep counting in ones"), ("start", "the first number we say"), ("the number after", "the next number")],
@@ -90,12 +90,12 @@ L["guide"] = guide(
     stuck="Count from 0 up to the start number quietly, then say the rest out loud. Next time start at the number.",
     indep="Check every child's first ★ problem within 2 minutes. Number tracks and ten frames on every table. Read each question aloud.",
     skip="Protect: complete the tracks from any number. Leave “Count on from three” and “Start at 7, count on 3” (★★★) until counting on is secure.",
-    exits=["6, 7, 8, 9, 10. Shows: starts at 5, not 0.", "4, 5, 6, 7: ends at 7. Shows: counts on a given amount."],
+    exits=["3, 4, 5, 6. Shows: starts at 2, not 0.", "4, 5, 6, 7: ends at 7. Shows: counts on a given amount."],
     show="“Start at 6. Count on to 10.” Children say 7, 8, 9, 10. “Which numbers did we not need?” (0 to 5.)",
     stems="“I start at ___.” “The number after ___ is ___.” “I end at ___.”",
     support="A 0 to 10 number track, ten frames, counters, a dice for starting numbers.",
 )
-finish_warm(L, WARM4, "Touch each counter; trace the circle; show each number with counters; touch each pear.")
+finish_warm(L, WARM4, "Touch each counter; trace the circle; show each number with counters; read the 3 words aloud and show 5 fingers.")
 L["learn_guide"] = gd(intro="In this part we learn 3 words: count on, start and the number after.",
                       point="We do not have to begin at 0: the start number already tells how many, so we say the next numbers. 4, then 5, 6, 7.",
                       ell="Point to 4: “start.” Hop: “count on.” Students echo each word with the gesture.",
@@ -110,7 +110,7 @@ attach(L, {
         N("In this problem we say what comes next.", "After 3 comes 4.", ["Read 1, 2, 3.", "Say 4."], "Frame: “After 3 comes 4.”", "Point along a track.",
           "Writing 5. Response: “Say 1, 2, 3 and the next one.”", stuck="Gate: if this fails, count 0 to 10 on the track first.", tools=[NT(0, 10)]),
         N("In this problem we find 7.", "7 is a numeral: the symbol for seven.", ["Look at each number.", "Circle 7."], "Say “seven” and point.", "Trace 7 with a finger.",
-          "Circling 1 (looks like 7). Response: “7 has a line on top.”", tools=[NT(0, 10)]),
+          "Circling 1 (looks like 7). Response: “7 has a line on top.”", tools=[NT(0, 10, marker=7)]),
     ],
     "ido": [
         N("In this problem we count on with counters.", "5 red counters are already counted. Each yellow one is the number after: 6, 7.",
@@ -121,15 +121,15 @@ attach(L, {
           tools=[NT(5, 10)]),
         N("In this problem we count on 4.", "Start at 3. Each hop is 1 more: 4, 5, 6, 7. 4 hops, so we end at 7.",
           ["Finger on 3.", "Hop 4 times. Count the hops on fingers.", "Say where you land: 7."], "Frame: “I start at 3. I end at 7.”",
-          "Show 4 fingers; put 1 down each hop.", "Ending at 6 (counting 3 as a hop). Response: “The first hop lands on 4.”", tools=[NT(0, 10)]),
+          "Show 4 fingers; put 1 down each hop.", "Ending at 6 (counting 3 as a hop). Response: “The first hop lands on 4.”", tools=[NT(0, 10, marker=3)]),
     ],
     "wedo": [
         N("In this problem we complete a track.", "3, 4, 5, then 6, 7, 8.", ["Read 3, 4, 5.", "Count on: 6, 7, 8."], "Frame: “The number after 5 is 6.”",
           "Point to each box.", "Writing 5, 4, 3. Response: “Count on: bigger.”", tools=[NT(3, 8)]),
         N("In this problem we fill the gaps.", "2, 3, 4, 5, 6, 7, 8, 9: say every number, write the missing ones.", ["Read 2, 3.", "Say and write 4, 5, 6.", "Read 7. Write 8, 9."],
-          "Partners say each number aloud.", "Touch each box.", "Writing 7 again. Response: “7 is there. What comes after 7?”", tools=[NT(2, 9)]),
+          "Partners say each number aloud.", "Touch each box.", "Writing 7 again. Response: “7 is there. What comes after 7?”", tools=[NT(2, 9, hide=[4, 5, 6, 8, 9])]),
         N("In this problem we start at 6 and count on 3.", "3 hops from 6: 7, 8, 9. We end at 9.", ["Finger on 6.", "Hop 3 times.", "Land on 9."],
-          "Frame: “I start at 6. I end at 9.”", "3 fingers up; put 1 down each hop.", "Ending at 8. Response: “The first hop lands on 7.”", tools=[NT(0, 10)]),
+          "Frame: “I start at 6. I end at 9.”", "3 fingers up; put 1 down each hop.", "Ending at 8. Response: “The first hop lands on 7.”", tools=[NT(0, 10, marker=6)]),
         N("In this problem we check Max.", "After 4 comes 5, but Max said 6. Max missed 5. False.", ["Count on from 3: 3, 4, 5.", "Max said 6.", "Circle False."],
           "Frame: “Max missed 5.”", "Touch each box and say it.", "Circling True. Response: “Count with me: 3, 4, ...?”", tools=[NT(3, 7)]),
     ],
@@ -144,7 +144,7 @@ attach(L, {
         N("In this problem we complete a long track.", "4, 5, 6, 7, 8, 9, 10.", ["Say 4.", "Write 5 to 10."], "Frame: “I start at 4.”", "Point to each box.",
           "Skipping a number. Response: “Touch each box.”", tell="“One number in each box.”", tools=[NT(4, 10)]),
         N("In this problem we count on 5.", "5 hops from 2: 3, 4, 5, 6, 7. End at 7.", ["Finger on 2.", "Hop 5 times.", "Write 7."], "Frame: “I start at 2. I end at 7.”",
-          "5 fingers up; put 1 down each hop.", "Ending at 6. Response: “The first hop lands on 3.”", tell="“Count the hops, not the start.”", tools=[NT(0, 10)]),
+          "5 fingers up; put 1 down each hop.", "Ending at 6. Response: “The first hop lands on 3.”", tell="“Count the hops, not the start.”", tools=[NT(0, 10, marker=2)]),
         N("In this problem we circle the number after 8.", "After 8 comes 9.", ["Read 5, 6, 7, 8.", "Say the next: 9.", "Circle 9."], "Frame: “The number after 8 is 9.”",
           "Use the track.", "Circling 7. Response: “7 is before 8.”", tell="“After means the next number.”", tools=[NT(5, 10)]),
         N("In this problem we count on from a word.", "three is the same number as 3. Count on: 4, 5, 6.", ["Read “three”: 3.", "Count on: 4, 5, 6.", "Write them."],
@@ -152,12 +152,83 @@ attach(L, {
           tell="“three means 3.”", reveals="Links number words to counting on. Skip if overloaded.", tools=[NT(3, 6)]),
         N("In this problem we count on 3 with no track.", "From 7: 8, 9, 10. End at 10.", ["Say 7.", "Count on 3 on fingers: 8, 9, 10.", "Write 10."],
           "Frame: “I start at 7. I end at 10.”", "Give a track if needed.", "Writing 9. Response: “Put up 3 fingers. Say a number for each.”",
-          tell="“Use your fingers to count the hops.”", reveals="Counts on without a picture. Skip if overloaded.", tools=[NT(0, 10)]),
+          tell="“Use your fingers to count the hops.”", reveals="Counts on without a picture. Skip if overloaded.", tools=[NT(0, 10, marker=7), {"k": "fingers", "n": 3}]),
     ],
     "exit": [
-        N("In this problem we complete a track.", "6, 7, 8, 9, 10.", ["Count on from 5."], "Read the question aloud.", "Read aloud; no prompting.",
-          "Writing 1, 2, 3 (restarting). Note it.", reveals="Starts at 5, not 0."),
+        N("In this problem we complete a track.", "Start at 2: 3, 4, 5, 6.", ["Say 2.", "Count on: 3, 4, 5, 6."], "Read the question aloud.", "Read aloud; no prompting.",
+          "Writing 0, 1 (restarting). Note it.", reveals="Starts at 2, not 0.", tools=[NT(2, 6, hide=[3, 4, 5, 6])]),
         N("In this problem we count on 3.", "4: 5, 6, 7. End at 7.", ["Start at 4.", "Hop 3."], "Read the question aloud.", "Read aloud.",
-          "Writing 6 (counting the start). Note it.", reveals="Counts on a given amount."),
+          "Writing 6 (counting the start). Note it.", reveals="Counts on a given amount.", tools=[NT(0, 10, marker=4)]),
     ],
 })
+
+# ---- 26 Nov: Visual / concrete support card on every problem, warm-up teacher wording and tools (QA qw1)
+from lessons import _gd
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+def WG(intro, steps, point, ell, tier2, watch, tools, support):
+    return _gd(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch, tools=tools, support=support)
+
+CUB = lambda n: {"k": "objects", "kind": "cube", "n": n}
+add_support(L, {
+    "prereq": [
+        S(["Put 3 counters on a ten frame.", "Touch each one: 1, 2, 3."], ["Draw 3 dots.", "Tick each dot as you count."], "“The last number tells how many: 3.”", [TF_T(3)]),
+        S(["Make cube towers of 1, 2, 3.", "Build the next tower: 4."], ["Draw the track 1, 2, 3, ___.", "Hop 1 box: 4."], "“The next number is 1 more: 4.”", [NT(1, 4, hide=[4])]),
+        S(["Lay number cards 1, 7, 4.", "Put 7 counters next to the 7 card."], ["Trace 7 in the air.", "Draw 7 dots under the 7."], "“7 has a line on top and a line going down.”", [NT(0, 10, marker=7), {"k": "numcards", "from": 1, "to": 7}]),
+    ],
+    "ido": [
+        S(["Put 5 red counters on a ten frame. Say 5.", "Add 1 yellow: 6. Add 1 more: 7."], ["Draw 5 dots. Write 5 above them.", "Draw 1 dot at a time: 6, 7."], "“We know there are 5. Start at 5. Each new counter is the number after.”", [TF_T(7)]),
+        S(["Put a counter on 5 on a track.", "Move it 1 box at a time to 10. Say each number."], ["Draw the track 5 to 10.", "Hop 1 box each time and write the number."], "“Start at 5. Do not go back to 0.”", [NT(5, 10, hide=[6, 7, 8, 9, 10])]),
+        S(["Put a counter on 3. Hold up 4 fingers.", "Hop 1 box, put 1 finger down. Do it 4 times.", "Land on 7."], ["Draw the track 0 to 10.", "Draw 4 hops from 3. Number the hops 1 to 4."], "“The first hop lands on 4. 4 hops from 3 is 7.”", [NT(0, 10, marker=3), {"k": "fingers", "n": 4}]),
+    ],
+    "wedo": [
+        S(["Build cube towers of 3, 4, 5.", "Build the next towers: 6, 7, 8."], ["Draw the track 3 to 8.", "Hop 1 box each time."], "“Count on: each box is 1 more.”", [NT(3, 8, hide=[6, 7, 8])]),
+        S(["Lay number cards 2 to 9; turn 4, 5, 6, 8, 9 face down.", "Say each number. Turn each card up."], ["Draw the track.", "Touch each box and say it. Write the gaps."], "“Say every number. Write the ones that are missing.”", [NT(2, 9, hide=[4, 5, 6, 8, 9]), {"k": "numcards", "from": 2, "to": 9, "hide": [4, 5, 6, 8, 9]}]),
+        S(["Put a counter on 6. Hold up 3 fingers.", "Hop 1 box, put 1 finger down. Do it 3 times: 9."], ["Draw 3 hops from 6.", "Number the hops 1, 2, 3."], "“The first hop lands on 7. 3 hops from 6 is 9.”", [NT(0, 10, marker=6), {"k": "fingers", "n": 3}]),
+        S(["Build cube towers 3, 4, 5, 6, 7.", "Point to the towers Max said. Which is missing?"], ["Draw the track 3 to 7.", "Ring the numbers Max said. 5 has no ring."], "“After 4 comes 5. Max missed 5.”", [NT(3, 7)]),
+    ],
+    "youdo": [
+        S(["Put a counter on 6 on a track.", "Move 1 box at a time to 10."], ["Draw the track 6 to 10.", "Hop and write each number."], "“Start at 6. Say each number after.”", [NT(6, 10, hide=[7, 8, 9, 10])]),
+        S(["Put 4 counters on a ten frame. Say 4.", "Add 1: 5."], ["Draw 4 dots. Write 4.", "Draw 1 more dot: 5."], "“The number after 4 is 5: 1 more.”", [TF_T(5)]),
+        S(["Put a counter on 7.", "Move 1 box at a time: 8, 9, 10."], ["Draw the track 7 to 10.", "Hop and write."], "“Stop at 10.”", [NT(7, 10, hide=[8, 9, 10])]),
+        S(["Build a cube tower of 4.", "Add 1 cube at a time. Say 5, 6, 7, 8, 9, 10."], ["Draw the track 4 to 10.", "Hop and write each number."], "“1 more cube each time, 1 more number each time.”", [CUB(4), NT(4, 10, hide=[5, 6, 7, 8, 9, 10])]),
+        S(["Put a counter on 2. Hold up 5 fingers.", "Hop and put 1 finger down each time: 7."], ["Draw 5 hops from 2.", "Number the hops 1 to 5."], "“The first hop lands on 3. 5 hops from 2 is 7.”", [NT(0, 10, marker=2), {"k": "fingers", "n": 5}]),
+        S(["Build towers 5, 6, 7, 8.", "Build the next tower: 9 cubes."], ["Draw the track 5 to 9.", "Hop 1 box after 8: 9."], "“After means the next number: 9.”", [NT(5, 10, hide=[9])]),
+        S(["Put the card “three” by 3 counters.", "Add 1 counter at a time: 4, 5, 6."], ["Draw 3 dots under “three”.", "Draw 1 dot at a time: 4, 5, 6."], "“three means 3. Start at 3 and count on.”", [NT(3, 6, hide=[4, 5, 6]), TF_T(3)]),
+        S(["Show 7 fingers. Say 7.", "Put up 1 more finger at a time: 8, 9, 10."], ["Draw the track 7 to 10.", "Draw 3 hops from 7."], "“3 hops from 7 lands on 10.”", [NT(0, 10, marker=7), {"k": "fingers", "n": 7}]),
+    ],
+    "exit": [
+        S(["Put a counter on 2.", "Move 1 box at a time: 3, 4, 5, 6."], ["Draw the track 2 to 6.", "Hop and write each number."], "“Start at 2. Do not go back to 0.”", [NT(2, 6, hide=[3, 4, 5, 6])]),
+        S(["Put a counter on 4. Hold up 3 fingers.", "Hop 3 times: 5, 6, 7."], ["Draw 3 hops from 4.", "Number the hops 1, 2, 3."], "“The first hop lands on 5. We end at 7.”", [NT(0, 10, marker=4), {"k": "fingers", "n": 3}]),
+    ],
+})
+
+L["warm4_guides"] = [
+    WG("In this box we count counters.", ["Touch each counter.", "Say one number for each.", "Write 5."], "The last number we say is how many: 5.",
+       "Frame: “There are 5 counters.”", "Put real counters on a ten frame.", "Counting the empty boxes. Response: “Count only the counters.”", [TF_T(5)],
+       S(["Put 5 counters on a ten frame.", "Touch each one: 1 to 5."], ["Draw 5 dots in a row.", "Tick each dot."], "“The top row is full: 5.”", [TF_T(5)])),
+    WG("In this box we find the circle.", ["Look at the 3 shapes.", "Find the round shape.", "Circle it."], "A circle is round. It has no straight sides and no corners.",
+       "Frame: “This is a circle. It is round.”", "Trace each shape with a finger.", "Circling the square. Response: “Does it have corners?”",
+       [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "hideNames": True}],
+       S(["Hold a circle, square and triangle block.", "Roll each one. The circle rolls."], ["Draw a circle.", "Trace it: no corners."], "“A circle is round: no corners.”", [{"k": "shapes2d", "shape": "circle"}])),
+    WG("In this box we find the smaller number.", ["Build 9 cubes and 4 cubes.", "Which tower is shorter?", "Circle 4."], "4 is smaller than 9: 4 cubes make a shorter tower.",
+       "Frame: “4 is smaller than 9.”", "Build the two cube towers.", "Circling 9. Response: “Which has fewer cubes?”", [{"k": "compare", "a": 9, "b": 4}],
+       S(["Build towers of 9 and 4 cubes.", "Stand them side by side."], ["Draw 9 dots and 4 dots in rows.", "Match them. 4 runs out first."], "“4 is smaller than 9.”", [{"k": "compare", "a": 9, "b": 4}])),
+    WG("In this box we read number words.", ["Read each word aloud.", "Find the word for 5.", "Circle “five”."], "A number word says the number in letters: five means 5.",
+       "Say each word, point to the number: “five, 5”.", "Show 5 fingers. Match to the word card.", "Circling “four”. Response: “four is 4. Which word is 5?”",
+       [{"k": "fingers", "n": 5}],
+       S(["Put 5 counters next to cards two, five, four.", "Read each card. Match 5 counters to “five”."], ["Draw 5 dots under the word “five”."], "“five is the word for 5.”", [{"k": "fingers", "n": 5}, TF_T(5)])),
+]

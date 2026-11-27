@@ -6,6 +6,7 @@ a ten rod, dice. Year build yb38 (24 Nov)."""
 from defs._yb38 import (N, attach, finish_warm, guide, gd, vis, big, fr, choices, TF, wq, Wm, calc, nc, labeled,
                         tf1, scatter, dice, domino, group, rod_cubes, svg, RED, YEL, BLU, GRN)
 from defs._cc_b1 import row as xrow
+from defs._yb18 import wshapes
 
 
 def rod10(s=40):
@@ -24,8 +25,8 @@ WARM4 = [
     Wm(wq("Add.", domino(4, 1), "4 + 1 = {B}"), "5", "4 + 1 = ___", "Add within 5", "fluency"),
     Wm(wq("Circle the greater number.", None, None) + choices(["6", "9"]), "9", "Circle the greater number: 6 or 9.", "Compare", "last term"),
     Wm(wq("Count. Cross out 2. How many are left?", xrow("apple", 6, take=2, s=56), "6 − 2 = {B}"), "4",
-       "6 apples. Cross out 2. 6 − 2 = ___", "Subtract", "last month"),
-    Wm(wq("Complete.", domino(4, 4), "Double 4 is {B}."), "8", "Double 4 is ___.", "Doubles", "last week"),
+       "6 apples. Cross out 2. 6 − 2 = ___", "Subtract", "last term"),
+    Wm(wq("Circle the rectangle.", wshapes("circle", "rect", "tri")), "the rectangle (in the middle)", "Circle the rectangle.", "Shape", "last term"),
 ]
 
 L = dict(
@@ -75,18 +76,18 @@ L = dict(
         dict(stars=2, prompt="Draw counters to fill the ten frame.", svg=tf1(7, cell=60, empty_write=True), work=fr("7 and {B} make 10."), a="3"),
         dict(stars=2, prompt="Count the cubes in the ten.", svg=rod10(s=46), work=fr("There are {B} ones in 1 ten."), a="10"),
         dict(stars=3, prompt="Circle all the sets that show 10.",
-             svg=labeled([tf1(10, cell=36), scatter(10, r=16, w=200, h=120, seed=7), tf1(9, cell=36)], gap=36),
+             svg=labeled([tf1(10, cell=36), scatter(10, r=16, w=200, h=120, seed=7), tf1(9, cell=36)], gap=12),
              work=choices(["A", "B", "C"]), a="A and B"),
         dict(stars=3, prompt="Tiny rolls 3 dice. Tiny says: “I made 10.” Circle True or False.", svg=dice3(5, 3, 2),
              work=TF + fr("The total is {B}."), a="True. 5, 3 and 2 make 10."),
     ],
     exit=[
-        dict(wide=True, prompt="Does the ten frame show 10? Circle yes or no.", svg=tf1(10, cell=60), work=YN, a="yes. It is full."),
-        dict(wide=True, prompt="Complete the sentence.", svg=rod10(s=44), work=fr("There are {B} ones in 1 ten."), a="10"),
+        dict(wide=True, prompt="Does the ten frame show 10? Circle yes or no.", svg=tf1(2, cell=60, col2=YEL, n2=8), work=YN, a="yes. 2 and 8 fill it."),
+        dict(wide=True, prompt="Draw counters to fill the ten frame.", svg=tf1(1, cell=60, empty_write=True), work=fr("1 and {B} make 10."), a="9"),
     ],
 )
 L["student_intro"] = "In this lesson we will make 10. A full ten frame is 10. 10 ones make 1 ten."
-finish_warm(L, WARM4, "Give counters for box 1, a number track for box 2 and real apples to cross out for box 3.")
+finish_warm(L, WARM4, "Give counters for box 1, a number track for box 2, real apples to cross out for box 3 and shape blocks for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y1 · Spring · Block 1 · Step 2 · Understand 10"
 L["guide_url"] = "https://drive.google.com/file/d/1geNKBAOwmUDb8P7y7vyM2K9tirhsN7Ug/view"
@@ -95,7 +96,7 @@ L["guide"] = guide(
     dnm="10 is 10 however it is arranged (4 and 6, 5 and 5, scattered). A full ten frame is 10 ones, which is 1 ten, not “10 tens”.",
     model="A ten frame filled cube by cube, next to the same 10 counters scattered on the table (see it vs count it).",
     avoid="Teen numbers, tens and ones columns, “1 ten and some ones” (next steps).",
-    strands=["add within 5 (fluency)", "compare (last term)", "subtract (last month)", "doubles (last week)"],
+    strands=["add within 5 (fluency)", "compare (last term)", "subtract (last term)", "shape (last term)"],
     checks=["Subitise 5 on a dice.", "Count 8 counters on a ten frame.", "Count 9 stars, touching each once."],
     gate="if counting to 10 is not reliable, run the pre-teach: 1 cube in each space, count to 10, “The ten frame is full, so I have made 10.”",
     vocab=[("ten frame", "a frame with 10 spaces"), ("full", "no empty spaces"), ("ten", "10 ones together")],
@@ -112,7 +113,7 @@ L["guide"] = guide(
     stuck="Give a real ten frame and cubes: fill it together, then go back to the picture.",
     indep="Check every student's first ★ problem within 2 minutes. Ten frames and cubes on the tables. Read each question aloud.",
     skip="Protect: a full ten frame is 10, 10 ones make 1 ten. Leave the dice problem until the frame idea is secure.",
-    exits=["Yes, full: knows a full frame is 10.", "10 ones in 1 ten: 10 as a unit."],
+    exits=["Yes, full (2 and 8): knows a full frame is 10.", "1 and 9 make 10: fills the frame."],
     show="Show a full ten frame and 10 scattered counters. “Which can you just see is 10? How do you know the other is 10?”",
     stems="“The ten frame is full, so I have made 10.” “There are 10 ones in 1 ten.” “___ and ___ make 10.”",
     support="Ten frames, two-color counters, cubes, a ten rod, dice.",
@@ -130,7 +131,7 @@ attach(L, {
     "prereq": [
         N("In this problem we see 5 dots.", "We can see 5 without counting: the dice pattern.", ["Look at the dots.", "Say the number.", "Write 5."],
           "Frame: “I see 5.”", "Count with a finger if needed.", "Counting from 1 every time. Response: “Look at the pattern: 5.”",
-          tools=[{"k": "dice", "n": 5}]),
+          tools=[{"k": "dice", "n": 1, "value": 5}]),
         N("In this problem we count 8 counters.", "Counting in the frame row by row keeps track: 5 and 3.", ["Count the top row: 5.", "Count on: 6, 7, 8.", "Write 8."],
           "Frame: “There are 8.”", "Touch each counter.", "Writing 10 (frame looks full). Response: “Are any spaces empty?”", tools=[TF_(8)]),
         N("In this problem we count 9 stars.", "Touch each star once; the last number we say is how many.", ["Touch and count.", "Say 9.", "Write 9."],
@@ -185,12 +186,92 @@ attach(L, {
           tell="“There can be more than 1 answer.”", reveals="10 in any arrangement. Skip if overloaded.", tools=[CT(10)]),
         N("In this problem Tiny rolls 3 dice.", "5, 3 and 2 make 10, so Tiny is right.", ["Count 5.", "Count on 3: 8.", "Count on 2: 10.", "Circle True."],
           "Frame: “5, 3 and 2 make 10.”", "Put counters on a ten frame for each dice.", "Counting dice (3). Response: “Count the dots.”",
-          tell="“Count all the dots.”", reveals="Makes 10 from 3 parts. Skip if overloaded.", tools=[TF_(10), {"k": "dice", "n": 5}]),
+          tell="“Count all the dots.”", reveals="Makes 10 from 3 parts. Skip if overloaded.", tools=[TF_(10), {"k": "dotcards", "n": 10, "layout": "scatter"}]),
     ],
     "exit": [
-        N("In this problem we check a ten frame.", "Full frame: 10.", ["Check every space.", "Circle yes."], "Read the question aloud.",
-          "Read aloud; no prompting.", "Circling no. Note it.", reveals="Full frame = 10."),
-        N("In this problem we count the ones in a ten.", "10 ones make 1 ten.", ["Count the cubes.", "Write 10."], "Read the question aloud.",
-          "Read aloud.", "Writing 1. Note it.", reveals="10 as a unit."),
+        N("In this problem we check a ten frame.", "2 red and 8 yellow: no empty spaces, so the frame is full and shows 10.", ["Check every space.", "Circle yes."], "Read the question aloud.",
+          "Read aloud; no prompting.", "Circling no (2 colors). Note it.", reveals="Full frame = 10, in any colors.", tools=[TF_(2, 8)]),
+        N("In this problem we fill the frame.", "1 counter and 9 empty spaces: 1 and 9 make 10.", ["Count the empty spaces: 9.", "Draw 9.", "Write 9."], "Read the question aloud.",
+          "Read aloud.", "Writing 10. Note it.", reveals="Makes 10 from 1 and 9.", tools=[TF_(1)]),
     ],
 })
+
+# ---- 26 Nov: Visual / concrete support card on every problem, warm-up teacher wording and tools (QA qw1)
+from lessons import _gd
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = str(p["guide"]) + _gd(support=s)
+
+
+def WG(intro, steps, point, ell, tier2, watch, tools, support):
+    return _gd(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch, tools=tools, support=support)
+
+ROD = {"k": "bundles", "tens": 1, "ones": 0}
+
+
+def FILLC(a):
+    return [f"Put {a} cubes on a ten frame, 1 in each space.", f"Fill the empty spaces with cubes of a new color: {10 - a}.", "The frame is full: 10."]
+
+
+def FILLV(a):
+    return [f"Draw a ten frame with {a} dots.", f"Draw a dot in each empty space: {10 - a}.", f"Say: “{a} and {10 - a} make 10.”"]
+
+
+add_support(L, {
+    "prereq": [
+        S(["Put 5 counters in the dice pattern.", "Cover it, then show it: “5”."], ["Draw the dice 5 pattern.", "Say 5 without counting."], "“4 corners and 1 in the middle: 5.”", [{"k": "dice", "n": 1, "value": 5}, {"k": "dotcards", "n": 5}]),
+        S(["Put 8 counters on a ten frame.", "Top row 5, then 6, 7, 8."], ["Draw 8 dots on a ten frame.", "Cross the 2 empty spaces."], "“2 spaces are empty, so it is 8, not 10.”", [TF_(8)]),
+        S(["Put a counter on each star.", "Move each one as you count: 9."], ["Draw 9 stars.", "Tick each one."], "“Touch each once. The last number is 9.”", [{"k": "objects", "kind": "star", "n": 9}]),
+    ],
+    "ido": [
+        S(["Put 1 cube in each space of a ten frame.", "No empty spaces: full.", "Snap the 10 cubes into 1 rod."], ["Draw a ten frame.", "Draw a dot in every space. Write 10."], "“The ten frame is full, so I have made 10.”", [TF_(10), ROD]),
+        S(FILLC(4), FILLV(4), "“Two colors, still full: 4 and 6 make 10.”", [TF_(4, 6), {"k": "partwhole", "whole": 10, "parts": [4, 6]}]),
+        S(["Spill 10 counters on the table.", "Move each one into a ten frame as you count.", "The frame is full: 10."], ["Draw the loose dots.", "Tick each dot as you count: 10."], "“Loose counters must be counted. In the frame we can see 10.”", [CT(10), TF_(10)]),
+    ],
+    "wedo": [
+        S(["Put 9 cubes on a ten frame.", "Find the empty space. Add 1 cube: 10."], ["Draw 9 dots on a ten frame.", "Draw 1 more dot in the gap."], "“9 is not full. 1 more makes 10.”", [TF_(9)]),
+        S(["Show 5 fingers and 5 fingers.", "Put 5 red and 5 yellow on a ten frame."], ["Draw 5 dots on top and 5 below.", "The frame is full: 10."], "“5 and 5 make 10.”", [TF_(5, 5), {"k": "fingers", "n": 10}]),
+        S(["Put 10 cubes on a ten frame: each cube is 1 one.", "Snap them into 1 rod: 1 ten."], ["Draw 10 dots in a frame.", "Draw a ring round all 10: 1 ten."], "“10 ones make 1 ten, not 10 tens.”", [TF_(10), ROD]),
+        S(FILLC(6), FILLV(6), "“6 and 4 make 10.”", [TF_(6)]),
+    ],
+    "youdo": [
+        S(["Put 10 apples (or counters) in 2 rows of 5.", "Count the top row: 5. Count on: 6 to 10."], ["Draw 2 rows of 5 dots.", "Count both rows: 10."], "“5 and 5 more is 10.”", [{"k": "objects", "kind": "apple", "n": 10}]),
+        S(["Put 8 cubes on a ten frame.", "Put a finger on each empty space: 2."], ["Draw the frame with 8 dots.", "Cross the 2 empty spaces."], "“Empty spaces mean not full.”", [TF_(8)]),
+        S(["Build a full frame and a frame of 7.", "Find the frame with no empty spaces."], ["Draw both frames.", "Ring the full one."], "“Only a full frame shows 10.”", [TF_(10), TF_(7)]),
+        S(FILLC(3), FILLV(3), "“3 and 7 make 10.”", [TF_(3, 7), {"k": "partwhole", "whole": 10, "parts": [3, 7]}]),
+        S(FILLC(7), FILLV(7), "“7 and 3 make 10.”", [TF_(7)]),
+        S(["Snap 10 cubes into a rod.", "Count each cube: 10."], ["Draw a rod of 10 squares.", "Number the squares 1 to 10."], "“1 ten is 10 ones joined.”", [ROD, TF_(10)]),
+        S(["Build A (full frame), B (10 loose) and C (9 in a frame).", "Move B's counters into a frame: full."], ["Draw each set.", "Count B. Cross the empty space in C."], "“A and B both show 10. C is 9.”", [CT(10), TF_(9)]),
+        S(["Roll or set 3 dice: 5, 3, 2.", "Put that many counters on a ten frame for each dice."], ["Draw 5 dots, 3 dots and 2 dots on a ten frame.", "The frame is full: 10."], "“5, 3 and 2 make 10.”", [TF_(10), {"k": "dotcards", "n": 10, "layout": "scatter"}]),
+    ],
+    "exit": [
+        S(FILLC(2), FILLV(2), "“2 and 8 fill the frame: 10.”", [TF_(2, 8)]),
+        S(FILLC(1), FILLV(1), "“1 and 9 make 10.”", [TF_(1)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    WG("In this box we add 4 and 1.", ["Count the dots on one side: 4.", "Count on 1: 5.", "Write 5."], "Add means put together: 4 and 1 make 5.",
+       "Frame: “4 and 1 make 5.”", "Show 4 fingers and 1 more.", "Writing 41. Response: “Put them together and count.”", [{"k": "dotcards", "n": 5, "layout": "domino", "parts": [4, 1]}],
+       S(["Put 4 red and 1 yellow counter in a line.", "Count all: 5."], ["Draw 4 dots and 1 dot.", "Count on from 4: 5."], "“1 more than 4 is 5.”", [{"k": "fingers", "n": 5}])),
+    WG("In this box we find the greater number.", ["Build 6 cubes and 9 cubes.", "Which tower is taller?", "Circle 9."], "9 is greater than 6: 9 cubes make a taller tower.",
+       "Frame: “9 is greater than 6.”", "Build the two cube towers.", "Circling 6. Response: “Which has more?”", [{"k": "compare", "a": 6, "b": 9}],
+       S(["Build towers of 6 and 9 cubes.", "Stand them side by side."], ["Draw 6 dots and 9 dots in rows.", "Match them. 9 has more."], "“9 is greater than 6.”", [{"k": "compare", "a": 6, "b": 9}])),
+    WG("In this box we take away 2.", ["Count the apples: 6.", "2 are crossed out.", "Count what is left: 4."], "Take away makes fewer: 6 take away 2 leaves 4.",
+       "Frame: “6 take away 2 is 4.”", "Use 6 real counters; take 2 away.", "Writing 8. Response: “Take away: fewer.”", [{"k": "objects", "kind": "apple", "n": 6}],
+       S(["Put 6 counters out.", "Take 2 away. Count the rest: 4."], ["Draw 6 dots.", "Cross out 2. Count the rest: 4."], "“6 take away 2 leaves 4.”", [{"k": "tenframe", "count": 6}])),
+    WG("In this box we find the rectangle.", ["Look at the 3 shapes.", "Find 4 sides: 2 long, 2 short.", "Circle it."], "A rectangle has 4 straight sides and 4 square corners.",
+       "Frame: “This is a rectangle.”", "Trace each shape with a finger.", "Circling the triangle. Response: “Count the sides.”",
+       [{"k": "shapes2d", "shapes": ["circle", "rectangle", "triangle"], "hideNames": True}],
+       S(["Hold a circle, rectangle and triangle block.", "Count the sides of each."], ["Draw a rectangle.", "Number its 4 sides."], "“4 sides, 4 corners: a rectangle.”", [{"k": "shapes2d", "shape": "rectangle", "show": ["sides"]}])),
+]

@@ -73,8 +73,8 @@ L = dict(
         calc("63 + 25 =", "88", "Add and subtract", "fluency"),
         Wm(f'Circle the greater fraction.{choices(["3/8", "5/8"])}', "5/8", "Circle the greater fraction: 3 eighths or 5 eighths", "Fractions", "last week"),
         Wm(f'What time is it?{vis(svg.clock(4, 30, r=70))}{fr("{B}")}', "4:30", "What time is it? (clock: 4:30)", "Time", "last month"),
-        Wm(f'Count the money.{vis(coins_svg([100, 25, 10], grade="Grade 3"))}{fr("QR {B}")}', "QR 1.35",
-           "Count the money: QR 1 note, 0.25 coin, 0.10 coin. QR ___", "Money", "last term"),
+        Wm(f'Count the money.{vis(coins_svg([100, 25, 10], grade="Grade 3"))}{fr("QR {B} and {B} dh")}', "QR 1 and 35 dh",
+           "Count the money: QR 1 note, 25 dh coin, 10 dh coin. QR ___ and ___ dh", "Money", "last term"),
     ],
     prereq=[
         dict(q=big(f"8 × 1 = {SBOX}"), a="8", slide="8 × 1 = ___"),

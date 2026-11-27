@@ -70,7 +70,7 @@ L = dict(
         dict(stars=1, prompt="Circle the cone.", svg=row3([("pyramid", "orange"), ("cone", "orange"), ("sphere", "orange")], size=88), a="B"),
         dict(stars=1, prompt="Is it a cube or a cuboid? Circle.", svg=solid("cube", 140, "teal", pad=6), work=CC, a="cube"),
         dict(stars=2, wide=True, prompt=FLAT_SOLID,
-             svg=mixrow([("flat", "square"), ("solid", "sphere"), ("flat", "hexagon"), ("solid", "prism"), ("flat", "triangle"), ("solid", "cuboid")], size=78, per=3),
+             svg=mixrow([("flat", "square"), ("solid", "cone"), ("flat", "hexagon"), ("solid", "prism"), ("flat", "triangle"), ("solid", "cuboid")], size=78, per=3),
              a="blue: A, C, E (flat) · red: B, D, F (solid)"),
         dict(stars=2, prompt="Circle all the pyramids.", svg=row3([("pyramid", "green"), ("cone", "green"), ("pyramid", "red", 0.7), ("cube", "green")], size=86),
              a="A and C"),
@@ -166,7 +166,7 @@ attach(L, {
         N("In this problem we choose cube or cuboid.", "All the faces are squares, so it is a cube.", ["Look at the faces.", "All squares: cube."],
           "Frame: “It is a cube because ___.”", "Hold a dice.", "Circling cuboid. Response: “Are any faces long?”",
           tell="“Check every face.”", tools=SH3("cube", "cuboid")),
-        N("In this problem we color flat and solid shapes.", "Square, hexagon and triangle are flat; sphere, prism and cuboid are solid.",
+        N("In this problem we color flat and solid shapes.", "Square, hexagon and triangle are flat; cone, prism and cuboid are solid.",
           ["Point to each shape.", "Ask: can I hold it?", "Flat: blue. Solid: red."], "Frame: “The ___ is flat.”",
           "Do 2 shapes at a time; cover the rest.", "Coloring the prism blue. Response: “Can you hold it?”",
           tell="“2 colors: blue for flat, red for solid.”", tools=SH3("sphere", "triangular prism", "cuboid")),
@@ -190,3 +190,97 @@ attach(L, {
           "Read aloud.", "Circling cube. Note it.", reveals="Cube or cuboid."),
     ],
 })
+
+
+# ---------- QA qw1 (27 Nov): tools preloaded, visual / concrete support cards, warm-up teacher notes ----------
+from lessons import _gd as _lgd
+
+
+def _set(p, **upd):
+    kw = dict(getattr(p.get("guide"), "kw", None) or {})
+    assert kw, p.get("prompt") or p.get("q")
+    kw.update(upd); p["guide"] = gd(**kw)
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+FEEL = {"cube": "6 flat faces, all squares (like a dice)", "cuboid": "6 flat faces, some long (like a box)", "sphere": "1 curved surface, it rolls (like a ball)",
+        "cylinder": "2 flat circle faces and a curved surface (like a can)", "cone": "1 flat circle face and a point (like a party hat)",
+        "pyramid": "flat triangle faces that meet at a point", "square pyramid": "flat triangle faces that meet at a point"}
+T3 = lambda *s: {"k": "shapes3d", "shapes": [("square pyramid" if x == "pyramid" else x) for x in s]}
+
+
+def find(target, shapes, many=False):    # circle the target among these solids
+    t = "square pyramid" if target == "pyramid" else target
+    return _S([f"Put real solids on the table: {', '.join(shapes)}.", f"Hold each one. Feel the faces. Does it match: {FEEL[target]}?",
+               f"Put every {target} in a hoop{'' if not many else ' (big or small, any color)'}."],
+              [f"Look at each picture. Trace the faces with a finger.", f"Ring each {target}. Color and size do not change the name."],
+              f"“A {target} has {FEEL[target]}. Big or small, it is still a {target}.”", [T3(*dict.fromkeys(shapes))])
+
+
+def cc(name):                            # cube or cuboid
+    return _S(["Hold a real cube (a dice) and a real cuboid (a small box).", "Put each face on paper and trace it.", f"All squares: cube. Some long faces: cuboid. This one is a {name}."],
+              ["Look at the faces in the picture: are they all squares?", f"Some faces are long, so it is a cuboid." if name == "cuboid" else "All the faces are squares, so it is a cube."],
+              f"“A cube has all square faces. A cuboid has some long faces. This is a {name}.”", [T3("cube", "cuboid")])
+
+
+def flatsolid(flats, solids):
+    return _S(["Put paper shapes and real solids on the table.", "Try to pick each one up and stand it: paper shapes lie flat; solids are thick and you can hold them.",
+               "Sort into 2 hoops: flat and solid."], ["Color the flat shapes blue and the solid shapes red.", "Solids are drawn with depth: you can see more than 1 face."],
+              "“A flat shape is like paper. A solid shape is 3D: you can hold it and it has faces.”",
+              [{"k": "shapes2d", "shapes": flats}, T3(*solids)])
+
+
+def match(pairs):
+    return _S([f"Put the real things next to the solids: {', '.join(f'{a} and {b}' for a, b in pairs)}.", "Hold each pair together. Feel: same faces, same shape?"],
+              ["Draw a line from each solid to the thing with the same shape."], "“Things around us are 3D shapes: " + ", ".join(f"a {b} is a {a}" for a, b in pairs) + ".”",
+              [T3(*[a for a, b in pairs])])
+
+
+for p, s in zip(L["prereq"], [
+    _S(["Hold paper shapes: square, circle, triangle.", "Run a finger round each edge. The circle has no corners."], ["Trace the circle: round, no corners."],
+       "“A circle is round with no corners.”", [{"k": "shapes2d", "shapes": ["square", "circle", "triangle"]}]),
+    _S(["Hold a paper square and a real cube.", "The paper square is flat; you can hold the cube in your hand."], ["The cube picture shows more than 1 face: it is solid."],
+       "“A 3D shape is solid. You can hold it.”", [{"k": "shapes2d", "shape": "square"}, T3("cube")]),
+    _S(["Try to roll a cube and a ball on the table.", "The ball rolls: it has a curved surface."], ["Draw an arrow by the shape that rolls."], "“A sphere has a curved surface, so it rolls. A cube has flat faces.”",
+       [T3("cube", "sphere")]),
+]): _set(p, support=s, tools=s["tools"])
+i_tools = [find("cube", ["cube", "cuboid", "sphere"], True), match([("sphere", "ball"), ("cylinder", "can"), ("cuboid", "box")])]
+for p, s in zip(L["ido"], i_tools): _set(p, support=s, tools=s["tools"])
+w = [find("cylinder", ["cylinder", "cone", "cube"], True), cc("cuboid"), find("sphere", ["cone", "sphere", "cylinder"]),
+     flatsolid(["triangle", "circle"], ["cube", "cylinder"])]
+for p, s in zip(L["wedo"], w): _set(p, support=s, tools=s["tools"])
+y = [find("cube", ["cube", "cylinder", "cone"], True), find("cone", ["pyramid", "cone", "sphere"]), cc("cube"),
+     flatsolid(["square", "hexagon", "triangle"], ["cone", "triangular prism", "cuboid"]), find("pyramid", ["pyramid", "cone", "cube"], True),
+     match([("cube", "dice"), ("cone", "hat"), ("sphere", "ball")]),
+     cc("cuboid"),
+     _S(["Roll a sphere, a cylinder and a cube.", "The sphere and the cylinder roll. Which one has 2 flat faces? Stand it up: the cylinder."],
+        ["Look for 2 flat circle faces at the ends: the cylinder."], "“A cylinder rolls on its curved surface and stands on its 2 flat faces.”", [T3("sphere", "cylinder", "cube")])]
+y[6]["say"] = "“Tiny is not right. A cube has all square faces. This one has long faces, so it is a cuboid.”"
+for p, s in zip(L["youdo"], y): _set(p, support=s, tools=s["tools"])
+for p, s in zip(L["exit"], [find("cylinder", ["cube", "cylinder", "cone"]), cc("cuboid")]): _set(p, support=s, tools=s["tools"])
+
+L["warm4_guides"] = [
+    _lgd(intro="In this box we add 3 and 2.", steps=["Show 3 fingers.", "Show 2 more.", "Count them all: 5.", "Write 5."], point="Adding puts 2 parts together: 3 and 2 make 5.",
+         ell="Frame: “3 and 2 make ___.”", tier2="Use fingers or 5 counters.", watch="Writing 32 or 1. Response: “Put them together. How many?”", tools=[{"k": "fingers", "n": 5}],
+         support=_S(["Put 3 red and 2 yellow counters in a line.", "Count all: 5."], ["Draw 3 dots and 2 dots. Count on from 3: 4, 5."], "“3 and 2 more is 5: one full hand.”",
+                    [{"k": "fingers", "n": 5}, {"k": "tenframe", "count": 3, "count2": 2}])),
+    _lgd(intro="In this box we find the shape above the circle.", steps=["Find the circle.", "Look up: which shape is on top of it?", "Circle the star."], point="Above means higher up.",
+         ell="Frame: “The star is above the circle.”", tier2="Stack real shapes and point up.", watch="Circling the square. Response: “Above is up. Point up from the circle.”",
+         tools=[{"k": "position", "obj": "ball"}],
+         support=_S(["Stack 3 blocks: star, circle, square.", "Put a finger on the circle. Move it up: the star."], ["Draw an arrow up from the circle."], "“Above means higher up.”",
+                    [{"k": "position", "obj": "ball"}])),
+    _lgd(intro="In this box we find the full glass.", steps=["Look at each glass.", "Full means up to the top.", "Circle B."], point="Full means it holds all it can: up to the top.",
+         ell="Frame: “Glass ___ is full.”", tier2="Pour water into real cups: empty, a little, full.", watch="Circling A. Response: “Is the water at the top?”",
+         tools=[{"k": "jug", "scale": False, "jugs": [0.2, 1.0, 0.0]}],
+         support=_S(["Fill a real cup to the top. Put a little water in another.", "Point to the full one."], ["Draw a line at the top of each glass. Which water reaches the line?"],
+                    "“Full means up to the top.”", [{"k": "jug", "scale": False, "jugs": [0.2, 1.0, 0.0]}])),
+    _lgd(intro="In this box we take 2 away from 5.", steps=["Show 5 fingers.", "Put 2 down.", "Count what is left: 3.", "Write 3."], point="Take away: 5 take away 2 leaves 3.",
+         ell="Frame: “5 take away 2 is ___.”", tier2="Use 5 cubes and move 2 away.", watch="Writing 7 (adding). Response: “Take away makes it smaller.”", tools=[{"k": "fingers", "n": 5}],
+         support=_S(["Put 5 counters in a line. Take 2 away.", "Count what is left: 3."], ["Draw 5 dots. Cross out 2. Count the rest."], "“We take 2 away, so 3 are left.”",
+                    [{"k": "fingers", "n": 5}, {"k": "tenframe", "count": 5}])),
+]

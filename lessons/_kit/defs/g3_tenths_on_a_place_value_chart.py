@@ -79,7 +79,7 @@ def says(name, text, w=420):
 
 
 SENT = fr(f"There are {BOX} ones and {BOX} tenths.") + fr(f"The number is {BOX}.")
-SUM = fr(f"{BOX} ones + {BOX} tenths") + fr(f"= {BOX} + {BOX} = {BOX}")
+SUM = fr(f"{BOX} ones and {BOX} tenths") + fr(f"The number is {BOX}.")
 OT = lambda d: PV(d, ["O", "t"])
 TO = lambda d: PV(d, ["T", "O"])
 DG = lambda n: {"k": "decimalgrid", "grid": 10, "shaded": n}
@@ -124,8 +124,8 @@ L = dict(
         dict(wide=True, prompt="Complete the sentences.", svg=chart(2, 6), work=SENT, a="2 ones and 6 tenths. The number is 2.6.",
              notes="Point to the ones: “2 ones.” Point to the tenths: “6 tenths.” Write 2, the decimal point, 6. SAY: “Two point six. 6 tenths, not 60.”"),
         dict(wide=True, prompt="The chart shows digits. Complete.", svg=chart(3, 4, mode="digits"), work=SUM,
-             a="3 ones + 4 tenths = 3 + 0.4 = 3.4",
-             notes="SAY: “3 in the ones is 3. 4 in the tenths is 4 tenths: 0.4.” 3 + 0.4 = 3.4. “The digits sit in the same places as the counters.”"),
+             a="3 ones and 4 tenths. The number is 3.4.",
+             notes="SAY: “3 in the ones is 3 ones. 4 in the tenths is 4 tenths.” 3 ones and 4 tenths is 3.4. “The digits sit in the same places as the counters.”"),
     ],
     wedo=[
         dict(wide=True, prompt="Complete the sentences.", svg=chart(3, 7), work=SENT, a="3 ones and 7 tenths. The number is 3.7.",
@@ -154,8 +154,8 @@ L = dict(
              svg=WR(row(chart(5, 3, cw=150, r=16), chart(3, 5, cw=150, r=16), gap=50)), work=yes_no() + lines(1),
              a="No. 5.3 is 5 ones and 3 tenths. 3.5 is 3 ones and 5 tenths."),
         dict(stars=3, prompt="Which show 2.4? Circle all that apply.",
-             work=all_of(["2 ones and 4 tenths", "24 tenths", "2 + 0.4", "4 ones and 2 tenths"]),
-             a="2 ones and 4 tenths; 24 tenths; 2 + 0.4"),
+             work=all_of(["2 ones and 4 tenths", "24 tenths", "4 tenths and 2 ones", "4 ones and 2 tenths"]),
+             a="2 ones and 4 tenths; 24 tenths; 4 tenths and 2 ones"),
     ],
     exit=[
         dict(wide=True, prompt="Complete the sentences.", svg=chart(3, 5, cw=150, r=16), work=SENT, a="3 ones and 5 tenths. The number is 3.5."),
@@ -177,7 +177,7 @@ L["guide"] = {
 <div class="dnm"><b>Gate:</b> if exchange is shaky, do the TA pre-teach first: make 14 and 24 with counters, exchange 1 ten for 10 ones and back.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>tenth</b> = 1 of 10 equal parts of 1 whole: 0.1</li><li><b>decimal point</b> = it separates the ones from the tenths</li><li><b>exchange</b> = swap for the same value: 10 tenths = 1 one</li></ul>
 <h4>Routine</h4><p>See it (counters) → touch it (point to each column) → say it (the stem) → write it (ones, decimal point, tenths).</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Same counters on a Tens | Ones chart and an Ones | Tenths chart: 42 and 4.2.</li><li>Read counters: 2 ones and 6 tenths = 2.6.</li><li>Digits in the chart: 3 + 0.4 = 3.4.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Same counters on a Tens | Ones chart and an Ones | Tenths chart: 42 and 4.2.</li><li>Read counters: 2 ones and 6 tenths = 2.6.</li><li>Digits in the chart: 3 ones and 4 tenths is 3.4.</li></ol>
 <h4>Watch for</h4><ul><li><b>“Two point sixty”:</b> “6 tenths, not 60. Say each digit: two point six.”</li><li><b>Tenths counter in the ones:</b> “Read the counter: 0.1 goes in the tenths.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A points to each column and says how many. B says the whole stem. Swap.</p>
 <h4>Watch for</h4><ul><li><b>“10 tenths is 0.10”:</b> “10 tenths fill the tenths. Exchange them for 1 one.” Slide 10 blue counters off, put 1 red counter down.</li><li><b>2.1 and 1.2 the same:</b> “Same counters, but which column?”</li></ul>""",
@@ -219,11 +219,11 @@ for p, g in zip(L["ido"], [
         steps="1. Count the ones: 2. 2. Count the tenths: 6. 3. Write 2, the decimal point, 6.",
         ell="Choral read: “two point six.” Frame: the stem.", tier2="Touch each counter as you count it.",
         watch="Reading “two point sixty”. Response: “6 tenths, not 60. Two point six.”"),
-    _gd(point="Digits take the place of counters: 3 in the ones is 3, 4 in the tenths is 0.4. 3 + 0.4 = 3.4.",
-        say="“What is the 4 worth? It is in the tenths: 0.4.”", student="“3 ones + 4 tenths = 3 + 0.4 = 3.4.”",
-        steps="1. Read the ones digit: 3. 2. Read the tenths digit: 4 tenths = 0.4. 3. Add: 3 + 0.4 = 3.4.",
+    _gd(point="Digits take the place of counters: 3 in the ones is 3 ones, 4 in the tenths is 4 tenths. The number is 3.4.",
+        say="“What is the 4 worth? It is in the tenths: 0.4.”", student="“3 ones and 4 tenths is 3.4.”",
+        steps="1. Read the ones digit: 3 ones. 2. Read the tenths digit: 4 tenths. 3. Write 3, the decimal point, 4: 3.4.",
         ell="Frame: “The ___ is in the ___. It is worth ___.”", tier2="Put 3 red and 4 blue counters on the digits.",
-        watch="Writing 3 + 4 = 7. Response: “The 4 is in the tenths. It is 0.4, not 4.”"),
+        watch="Writing 34. Response: “The 4 is in the tenths. Write the decimal point.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(point="3 ones and 7 tenths is 3.7: ones before the decimal point, tenths after.", say="“How many ones? How many tenths?”",
@@ -263,7 +263,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Read chart 1 with the stem. 2. Read chart 2. 3. Compare the ones. 4. Write: Jo is not right because ___.",
         tell="“Look at the columns, not only the digits.”", ell="Frame: “Jo is not right because ___ ones is not ___ ones.”", tier2="Build both on 2 mats.",
         watch="Agreeing with Jo. Response: “Which has more ones?”", reveals="Knows the place gives the value."),
-    _gd(point="★★★ 2.4 has many names: 2 ones and 4 tenths, 24 tenths, 2 + 0.4.", steps="1. Read one card. 2. Build it on the chart. 3. Is it 2.4? Circle it. 4. Check every card.",
+    _gd(point="★★★ 2.4 has many names: 2 ones and 4 tenths, 24 tenths, 4 tenths and 2 ones.", steps="1. Read one card. 2. Build it on the chart. 3. Is it 2.4? Circle it. 4. Check every card.",
         tell="“More than 1 can be right. Check all 4.”", ell="Read each card aloud.", tier2="24 tenths: count 24 blue counters, exchange 20 for 2 ones.",
         watch="Missing 24 tenths. Response: “Exchange 20 tenths: how many ones?”", reveals="Uses exchange to see equal values."),
 ]): p["guide"] = g
@@ -291,18 +291,18 @@ add_tools(L, "exit", [[OT("3.5")], [NL(0, 2, [0.9, 1]), OT("1")]])
 big_boxes(L)
 
 # ---------- layout (5 pages + Extra Practice) ----------
-# The digits chart (3 + 0.4 = 3.4) moves from I Do 3 to We Do 4, so the 2 I Do and 4 We Do stay on the sheet.
+# The digits chart (3 ones and 4 tenths = 3.4) moves from I Do 3 to We Do 4, so the 2 I Do and 4 We Do stay on the sheet.
 _ido3 = L["ido"].pop(2)
 L["wedo"][3] = dict(prompt="The chart shows digits. Complete.", svg=chart(3, 4, mode="digits", cw=150), work=SUM,
-                    a="3 ones + 4 tenths = 3 + 0.4 = 3.4", notes=_ido3["notes"],
+                    a="3 ones and 4 tenths. The number is 3.4.", notes=_ido3["notes"],
                     guide=_gd(intro="In this problem we read digits on the chart.",
                               tools=[OT("3.4")],
-                              point="Digits take the place of counters: 3 in the ones is 3, 4 in the tenths is 4 tenths, 0.4. So 3 + 0.4 = 3.4.",
-                              say="“What is the 4 worth? It is in the tenths: 0.4.”", student="“3 ones + 4 tenths = 3 + 0.4 = 3.4.”",
-                              steps="1. Read the ones digit: 3. 2. Read the tenths digit: 4 tenths = 0.4. 3. Add: 3 + 0.4 = 3.4.",
+                              point="Digits take the place of counters: 3 in the ones is 3 ones, 4 in the tenths is 4 tenths. So the number is 3.4.",
+                              say="“What is the 4 worth? It is in the tenths: 0.4.”", student="“3 ones and 4 tenths is 3.4.”",
+                              steps="1. Read the ones digit: 3 ones. 2. Read the tenths digit: 4 tenths. 3. Write 3, the decimal point, 4: 3.4.",
                               ell="Frame: “The ___ is in the ___. It is worth ___.”", tier2="Put 3 red and 4 blue counters on the digits.",
-                              watch="Writing 3 + 4 = 7. Response: “The 4 is in the tenths. It is 0.4, not 4.”"))
-L["guide"]["I Do"] = L["guide"]["I Do"].replace("<li>Digits in the chart: 3 + 0.4 = 3.4.</li>", "")
+                              watch="Writing 34. Response: “The 4 is in the tenths. Write the decimal point.”"))
+L["guide"]["I Do"] = L["guide"]["I Do"].replace("<li>Digits in the chart: 3 ones and 4 tenths is 3.4.</li>", "")
 L["exit"][0].update(wide=False, prompt="Write the number.", svg=chart(3, 5, cw=210, r=17), work=fr(f"The number is {BOX}."), a="3.5")
 L["exit"][1].update(wide=False, prompt="Whitney says, “After 0.9 comes 0.10.” Is Whitney right? Write the next number.", work=yes_no() + fr(f"0.9, {BOX}"))
 L["exit"][1].pop("svg", None)

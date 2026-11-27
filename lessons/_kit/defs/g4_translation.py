@@ -25,7 +25,7 @@ def g(*shapes, dots=(), arrows=(), write=True, cols=11, rows=7, cell=40):
 WARM4 = [
     calc("7 × 8 =", "56", "Multiplication facts", "fluency"),
     calc("6 × 4 cm =", "24 cm", "Perimeter of regular polygons", "last week"),
-    Wm(big("Write 0.35 as a percent.") + big("{B} %"), "35%", "0.35 = ___ %", "Percentages", "last month"),
+    Wm(big("Write 0.35 as a fraction.") + big("{B}"), "35/100", "0.35 = ___", "Decimals", "last month"),
     calc("3,456 + 2,378 =", "5,834", "Column addition", "last term"),
 ]
 
@@ -108,7 +108,7 @@ L["guide"] = guide(
     dnm="move EVERY vertex the same amount, across first, then up or down. The shape does not turn, flip or change size.",
     model="A square grid with red arrows from one vertex: across, then up or down. Tracing paper to slide the shape.",
     avoid="Coordinates for the move (next step); rotating or reflecting the shape.",
-    strands=["multiplication facts (fluency)", "perimeter of regular polygons (last week)", "percentages (last month)", "column addition (last term)"],
+    strands=["multiplication facts (fluency)", "perimeter of regular polygons (last week)", "decimals (last month)", "column addition (last term)"],
     checks=["Counts squares between 2 points.", "Names a direction.", "Moves a point down."],
     gate="if moving one point is not secure, translate single points before whole shapes.",
     vocab=[("translate", "slide: no turn, no flip"), ("vertex", "a corner point"), ("left, right, up, down", "the 4 ways")],

@@ -28,7 +28,7 @@ WARM4 = [
     calc("7 × 6 =", "42", "Multiplication facts", "fluency"),
     Wm(wq("A film starts at 3:15. It ends at 4:00. How many minutes long is it?") + fr("{B} minutes"), "45 minutes",
        "3:15 to 4:00. How many minutes?", "Problems with time", "last week"),
-    Wm(wq("Find the total of QR 2.50 and QR 1.25.") + fr("QR {B}"), "QR 3.75", "QR 2.50 + QR 1.25", "Money", "last month"),
+    Wm(wq("Find the total of 250 dh and 125 dh.") + fr("{B} dh"), "375 dh", "250 dh + 125 dh", "Money", "last month"),
     Wm(wq("Round 367 to the nearest 10.") + big("{B}"), "370", "Round 367 to the nearest 10.", "Rounding", "last term"),
 ]
 

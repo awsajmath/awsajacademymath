@@ -1,6 +1,6 @@
 """Grade 5 · Problem solving across strands. End-of-year review (G5 W38), custom lesson (no WRM step), CCSS 5.OA.A.1.
 Multi-step word problems that mix the year's strands: money (Qatari riyals, QR 12.50), measures and conversion, time,
-area and perimeter, volume, fractions and percentages of amounts, the mean. One routine every time: read, underline
+area and perimeter, volume, fractions of amounts, the mean. One routine every time: read, underline
 the question, plan the steps, solve 1 step at a time, check. Every multi-step problem has its own working grid.
 Pictures are our own: bar models and labeled rectangles. Test formats practised: multiple choice, True / False with
 "Explain". Year build yb71."""
@@ -13,7 +13,7 @@ GRID = {"k": "grid"}
 WARM4 = [
     calc("8 × 7 =", "56", "Multiplication facts", "fluency"),
     Wm(wq("A net has 6 squares. Circle the 3D shape.") + choices(["cube", "cuboid", "pyramid"]), "cube", "A net has 6 squares. Which 3D shape?", "Nets", "last week"),
-    calc("20% of 50 =", "10", "Percentages", "last month"),
+    calc("1/5 of 50 =", "10", "Fractions", "last month"),
     calc("3.6 + 2.75 =", "6.35", "Add decimals", "last term"),
 ]
 
@@ -53,8 +53,8 @@ L = dict(
         dict(prompt="A bus leaves at 8:45. The trip takes 1 hour 25 minutes. When does the bus arrive?", work=fr("{B}"),
              a="10:10 (8:45 + 1 hour = 9:45; + 25 minutes = 10:10)", multistep=True),
         dict(prompt="A box is 5 cm long, 4 cm wide and 3 cm tall. Circle its volume.", work=mc(["12 cm³", "60 cm³", "47 cm³", "20 cm³"]), a="b) 60 cm³"),
-        dict(prompt="Tiny says: “Half of 30 is more than 40% of 30.” Circle True or False. Explain.", work=TF,
-             a="True. Half of 30 is 15. 40% of 30 is 12. 15 > 12."),
+        dict(prompt="Tiny says: “Half of 30 is more than 2/5 of 30.” Circle True or False. Explain.", work=TF,
+             a="True. Half of 30 is 15. 2/5 of 30 is 12. 15 > 12."),
     ],
     youdo=[
         dict(stars=1, prompt="Ali has QR 20. He buys a pen for QR 4.75. How much is left?", work=fr("QR {B}"), a="QR 15.25"),
@@ -68,8 +68,8 @@ L = dict(
              a="1,750 (2 weeks = 14 days; 125 × 14 = 1,750)", multistep=True),
         dict(stars=3, prompt="A tank has 3.5 liters of water. 1.75 liters are used. Then 0.8 liters are added. How much water is in the tank now?",
              work=fr("{B} liters"), a="2.55 liters (3.5 − 1.75 = 1.75; 1.75 + 0.8 = 2.55)", multistep=True),
-        dict(stars=3, prompt="A school has 240 students. 25% are in Grade 5. 1/3 of the Grade 5 students play football. How many play football?",
-             work=fr("{B} students"), a="20 (25% of 240 = 60; 1/3 of 60 = 20)", multistep=True),
+        dict(stars=3, prompt="A school has 240 students. 1/4 are in Grade 5. 1/3 of the Grade 5 students play football. How many play football?",
+             work=fr("{B} students"), a="20 (1/4 of 240 = 60; 1/3 of 60 = 20)", multistep=True),
     ],
     exit=[
         dict(prompt="3 tickets cost QR 7.50 each. Find the total cost.", work=fr("QR {B}"), a="QR 22.50"),
@@ -85,14 +85,14 @@ L["guide"] = guide(
     dnm="Underline the question before calculating. Change to the same unit first (2 liters = 2,000 ml). Check the answer makes sense.",
     model="A bar model for each problem: the whole and the parts, with the unknown as a ?. Steps numbered 1, 2 on the grid.",
     avoid="Grabbing the numbers and adding them. Mixing units (m and cm) in one calculation.",
-    strands=["multiplication facts (fluency)", "nets (last week)", "percentages (last month)", "add decimals (last term)"],
+    strands=["multiplication facts (fluency)", "nets (last week)", "fractions of amounts (last month)", "add decimals (last term)"],
     checks=["QR 5.00 − QR 1.75 = QR 3.25.", "1 kg = 1,000 g.", "Perimeter of 5 cm by 3 cm = 16 cm."],
     gate="if students cannot say what the question asks, stop: read it aloud together, underline the question, say it in your own words.",
     vocab=[("multi-step", "a problem with more than 1 step"), ("plan", "decide the steps before you start"), ("check", "make sure the answer makes sense")],
     words=["“What is the question asking?”", "“What do we need to find first?”", "“Are the units the same?”", "“Does the answer make sense? How do you know?”"],
     routine="Read. Underline the question. Draw a bar model. Write step 1 and step 2. Solve. Check with an estimate.",
     route=["Money: cost, then change.", "Area and perimeter of 1 shape.", "Change units, then divide.", "Fraction of an amount, then subtract.",
-           "Time across the hour.", "Percent and fraction in 1 problem."],
+           "Time across the hour.", "2 fractions in 1 problem."],
     ido_watch=["<b>Does 50 − 12.50:</b> “That is 1 book. How many books?”", "<b>Does 2 ÷ 250:</b> “Are the units the same? Change liters to ml.”"],
     talk="Partner A reads and underlines the question. Partner B plans step 1 and step 2. Both solve, then check together.",
     wedo_watch=["<b>Answers 12 (the walkers):</b> “Read the question again: who do we want?”", "<b>Writes 9:70:</b> “60 minutes make 1 hour.”"],
@@ -144,8 +144,8 @@ attach(L, {
         N("In this problem we find a volume.", "Volume = length × width × height: 5 × 4 × 3 = 60 cm³.", ["5 × 4 = 20.", "20 × 3 = 60.", "Circle b)."],
           "Frame: “5 × 4 × 3 = 60.”", "Build 1 layer of 20 cubes; 3 layers.", "Circling 12 (5 + 4 + 3). Response: “Volume: multiply the 3 lengths.”",
           tools=[{"k": "volume", "l": 5, "w": 4, "h": 3}]),
-        N("In this problem we check Tiny.", "Half is 50%. 50% of 30 = 15 and 40% of 30 = 12. 15 > 12, so Tiny is right.", ["Half of 30 = 15.", "10% = 3, so 40% = 12.", "Circle True."],
-          "Frame: “50% is more than 40%.”", "Bar of 30 in 10 parts of 3.", "Circling False. Response: “Find both numbers.”"),
+        N("In this problem we check Tiny.", "Half of 30 = 15. 1/5 of 30 = 6, so 2/5 of 30 = 12. 15 > 12, so Tiny is right.", ["Half of 30 = 15.", "1/5 of 30 = 6, so 2/5 = 12.", "Circle True."],
+          "Frame: “15 is more than 12.”", "Bar of 30 in 5 parts of 6.", "Circling False. Response: “Find both numbers.”"),
     ],
     "youdo": [
         N("In this problem we find what is left.", "QR 20 − QR 4.75 = QR 15.25.", ["Write 20.00.", "Subtract 4.75.", "15.25."], "Frame: “QR 15.25 is left.”",
@@ -167,9 +167,9 @@ attach(L, {
         N("In this problem we take away, then add.", "3.5 − 1.75 = 1.75. 1.75 + 0.8 = 2.55 liters.", ["3.50 − 1.75 = 1.75.", "1.75 + 0.80 = 2.55."],
           "Frame: “First used, then added.”", "Jug picture: mark each step.", "Writing 6.05 (added all). Response: “Used means take away.”",
           tell="“Used: subtract. Added: add.”", reveals="Keeps track of 2 changes."),
-        N("In this problem we use a percent and a fraction.", "25% of 240 = 60 in Grade 5. 1/3 of 60 = 20 play football.", ["240 ÷ 4 = 60.", "60 ÷ 3 = 20."],
-          "Frame: “First 25% of 240. Then 1/3 of that.”", "Bar of 240 in 4; split one part in 3.", "Writing 80 (1/3 of 240). Response: “1/3 of the Grade 5 students.”",
-          tell="“Find Grade 5 first.”", reveals="Chains a percent and a fraction."),
+        N("In this problem we use 2 fractions.", "1/4 of 240 = 60 in Grade 5. 1/3 of 60 = 20 play football.", ["240 ÷ 4 = 60.", "60 ÷ 3 = 20."],
+          "Frame: “First 1/4 of 240. Then 1/3 of that.”", "Bar of 240 in 4; split one part in 3.", "Writing 80 (1/3 of 240). Response: “1/3 of the Grade 5 students.”",
+          tell="“Find Grade 5 first.”", reveals="Chains 2 fractions of amounts."),
     ],
     "exit": [
         N("In this problem we multiply money.", "3 × QR 7.50 = QR 22.50.", ["3 × 7 = 21.", "3 × 0.50 = 1.50."], "Read the question aloud.", "Read aloud; no prompting.",

@@ -36,8 +36,8 @@ L = dict(
         W(big("56 + 37 ="), "93", "56 + 37 = ___", "Add and subtract", "fluency", calc=True),
         W(f'Circle the greater fraction.{choices(["3/8", "5/8"])}', "5/8", "Circle the greater fraction: 3/8 or 5/8.", "Fractions", "last week"),
         W(f'Write the time.{vis(svg.clock(9, 20, r=70))}{fr(f"{BOX} : {BOX}")}', "9:20", "What time is it? (9:20)", "Time", "last month"),
-        W(f'Write the total.{vis(money_svg([], [50, 25, 10], grade="Grade 3"))}{fr(f"QR {BOX}")}', "QR 0.85",
-          "A 0.50 coin, a 0.25 coin and a 0.10 coin. Total = QR ___", "Money", "last term"),
+        W(f'Write the total.{vis(money_svg([], [50, 25, 10], grade="Grade 3"))}{fr(f"{BOX} dh")}', "85 dh",
+          "A 50 dh coin, a 25 dh coin and a 10 dh coin. Total = ___ dh", "Money", "last term"),
     ],
     prereq=[
         dict(q=vis(eq(["24", "=", None, "+", "4"], fs=34, bw=70, bh=50)), a="20", slide="24 = ___ + 4"),

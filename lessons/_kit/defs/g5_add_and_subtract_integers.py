@@ -176,3 +176,106 @@ attach(L, {
           reveals="Chooses and explains a method."),
     ],
 })
+
+# ---- 26 Nov additions: Visual / concrete support card on every problem + warm-up notes (qw6 part 3) ----
+from lessons import _gd
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _addcard(a, b, ans, cols, ex):
+    return _S([f"Build {a:,} and {b:,} with counters on a place value chart, one row each.", "Push the two rows together, one column at a time from the ones.",
+               f"{ex}", f"Read the counters in each column: {ans}."],
+              [f"Write {a:,} over {b:,}, ones under ones.", "Draw a ring round each column as you add it.", f"Write the exchanged 1 small, under the next column."],
+              "“Same column, same value. 10 in a column is 1 in the next column.”", [COL("+", a, b), PV(a, cols)])
+
+
+def _subcard(a, b, ans, cols, ex):
+    return _S([f"Build only {a:,} with counters on a place value chart.", f"Take away {b:,}, one column at a time from the ones.",
+               f"{ex}", f"Read what is left: {ans}."],
+              [f"Draw a bar for {a:,}. Mark the part {b:,}. The other part is the answer.", "Write the columns, ones under ones; cross out and rewrite when you exchange."],
+              "“We take away only what is there. Not enough? Exchange 1 from the next column for 10.”",
+              [COL("−", a, b), {"k": "barmodel", "mode": "partwhole", "whole": a, "parts": [b, "?"], "answer": ans}])
+
+
+SUP = {
+    "prereq": [
+        _addcard(623, 358, "981", C4[1:], "3 + 8 = 11 ones: swap 10 ones for 1 ten counter."),
+        _S(["Count 10 one counters into the ones column.", "Swap all 10 for 1 ten counter.", "The value is the same: 10 ones = 1 ten."],
+           ["Draw 10 dots. Ring them all.", "Draw one ten stick beside the ring."], "“10 ones and 1 ten are the same amount.”", [PV(10, C4), {"k": "bundles", "tens": 1, "ones": 0}]),
+        _S(["Put the digit cards 3,460,821 on a place value chart to M.", "Point to each column from the right: O, T, H, Th, TTh, HTh, M.", "The 3 sits on M."],
+           ["Write the column letters over each digit.", "Ring the 3 and its letter: M."], "“7 digits: the first digit is in the millions.”", [PV(3460821)]),
+    ],
+    "ido": [
+        _addcard(40367, 23412, "63,779", COLS5, "Every column has 9 or fewer counters: no exchange."),
+        _addcard(34608, 29087, "63,695", COLS5, "8 + 7 = 15 ones: swap 10 ones for 1 ten."),
+        _subcard(52316, 18245, "34,071", COLS5, "Tens 1 − 4 and thousands 2 − 8: swap 1 counter from the left for 10."),
+    ],
+    "wedo": [
+        _S(["Build 438,321 on a place value chart.", "Build 421 under it: 4 hundreds, 2 tens, 1 one.", "Join the H, T and O columns: 438,742."],
+           ["Write both numbers on squared paper, ones under ones.", "Draw arrows from each digit of 421 to its column."], "“The ones go under the ones. 421 has no thousands.”",
+           [COL("+", 438321, 421), PV(438321, COLS6)]),
+        _addcard(245872, 136519, "382,391", COLS6, "Ones 11, hundreds 13 and thousands 12: swap 10 for 1 each time."),
+        _subcard(703450, 268125, "435,325", COLS6, "Ones 0 − 5: swap 1 ten for 10 ones. Thousands 3 − 8: the ten thousands are 0, so swap 1 hundred thousand for 10 ten thousands, then 1 ten thousand for 10 thousands."),
+        _S(["Build 834,501 on a place value chart.", "Take away 3 hundred thousand counters: 534,501.", "We took 1 too many, so add 1 one back: 534,502."],
+           ["Draw a number line. Jump back 300,000 from 834,501.", "Draw a small jump forward of 1."], "“299,999 is 1 less than 300,000.”",
+           [{"k": "numberline", "from": 500000, "to": 850000, "step": 50000, "labels": "all", "marks": [834501, 534502],
+             "jumps": [[834501, 534501, "− 300,000"], [534501, 534502, "+ 1"]]}, PV(834501, COLS6)]),
+    ],
+    "youdo": [
+        _addcard(8113, 3926, "12,039", COLS5, "1 + 9 = 10 hundreds: swap for 1 thousand. 8 + 3 + 1 = 12 thousands: swap for 1 ten thousand."),
+        _subcard(4214, 2539, "1,675", C4, "Ones 4 − 9, tens 0 − 3, hundreds 1 − 5: swap 1 from the left for 10 each time."),
+        _addcard(56307, 21452, "77,759", COLS5, "Every column has 9 or fewer: no exchange."),
+        _subcard(640215, 312108, "328,107", COLS6, "Ones 5 − 8: swap 1 ten for 10 ones."),
+        _addcard(1245630, 368452, "1,614,082", COLS7, "Hundreds 10, thousands 14, ten thousands 11: swap 10 for 1 in the next column each time."),
+        _S(["Show QR 12,450 and QR 9,875 with QR notes. Put them together: QR 22,325.", "Take away QR 15,000 in notes.", "Count what is left: QR 7,325."],
+           ["Draw a bar: 12,450 and 9,875 make 22,325.", "Draw a second bar: 22,325 = 15,000 + ?. The ? is 7,325."], "“Step 1: money in. Step 2: money out.”",
+           [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12450, 9875], "unit": "QR", "answer": 22325},
+            {"k": "barmodel", "mode": "partwhole", "whole": 22325, "parts": [15000, "?"], "unit": "QR", "answer": 7325}]),
+        _S(["Round with a number line: 38,621 is near 40,000; 41,507 is near 40,000.", "40,000 + 40,000 = 80,000.", "70,128 is far from 80,000: False. Work it out: 80,128."],
+           ["Draw a number line 0 to 100,000. Mark 70,128 and 80,000.", "Write the column method to find 80,128."], "“Is the answer close to my estimate?”",
+           [{"k": "numberline", "from": 0, "to": 100000, "step": 10000, "labels": "all", "marks": [70128, 80128]}, COL("+", 38621, 41507)]),
+        _S(["Build 72,000 on a place value chart.", "Add 1 ten thousand counter: 82,000.", "Take away 1 one (swap down as needed): 81,999."],
+           ["Draw a number line. Jump + 10,000 from 72,000 to 82,000.", "Jump back 1 to 81,999."], "“9,999 is 1 less than 10,000.”",
+           [{"k": "numberline", "from": 72000, "to": 82000, "step": 1000, "labels": "all", "jumps": [[72000, 82000, "+ 10,000"], [82000, 81999, "− 1"]]}]),
+    ],
+    "exit": [
+        _addcard(46729, 28456, "75,185", COLS5, "Ones 15, tens 8, hundreds 11, thousands 15: swap 10 for 1 when a column is full."),
+        _S(["Build 625,300 on a place value chart.", "Take away 2 hundred thousand counters: 425,300.", "We took 1 too many: add 1 one back: 425,301."],
+           ["Draw a number line. Jump back 200,000, then forward 1."], "“199,999 is 1 less than 200,000.”",
+           [{"k": "numberline", "from": 400000, "to": 650000, "step": 50000, "labels": "all", "jumps": [[625300, 425300, "− 200,000"], [425300, 425301, "+ 1"]]}]),
+    ],
+}
+for _k, _lst in SUP.items():
+    assert len(_lst) == len(L[_k]), (_k, len(_lst), len(L[_k]))
+    for _p, _s in zip(L[_k], _lst):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+# the exit problems had no tools row: pre-load them too
+L["exit"][0]["guide"] = _gd(tools=[COL("+", 46729, 28456)]) + L["exit"][0]["guide"]
+L["exit"][1]["guide"] = _gd(tools=[COL("−", 625300, 200000)]) + L["exit"][1]["guide"]
+
+L["warm4_guides"] = [
+    _gd(intro="We subtract thousands.", steps=["Think 60 hundreds − 25 hundreds.", "60 − 25 = 35.", "Write 3,500."], point="6,000 is 60 hundreds, so we can subtract hundreds like small numbers.",
+        ell="Frame: “6,000 take away 2,500 is ___.”", tier2="Count back on a number line in 500s.", watch="Writing 4,500. Response: “Count back 2,500 on the line.”",
+        tools=[{"k": "numberline", "from": 0, "to": 6000, "step": 500, "labels": "all", "jumps": [[6000, 3500, "− 2,500"]]}],
+        support=_S(["Show 6 thousand counters. Swap 1 for 10 hundreds.", "Take away 2 thousands and 5 hundreds.", "Count what is left: 3,500."],
+                   ["Draw a bar 6,000. Mark 2,500. The other part is 3,500."], "“Thousands and hundreds: same column, same value.”",
+                   [{"k": "barmodel", "mode": "partwhole", "whole": 6000, "parts": [2500, "?"], "answer": 3500}, PV(6000, C4)])),
+    _gd(intro="We find the value of a digit.", steps=["Find the 4.", "Name its column: HTh.", "Write 400,000."], point="A digit's value is the digit times its column: 4 hundred thousands = 400,000.",
+        ell="Frame: “The 4 is worth ___.”", tier2="Point to each column from the right.", watch="Writing 4 or 40,000. Response: “Which column is the 4 in?”", tools=[PV(3460821)],
+        support=_S(["Put 3,460,821 on a place value chart to M.", "Leave only the 4 counters in the HTh column.", "Read it: 400,000."],
+                   ["Write the column names over the digits.", "Write the 4 with five zeros under it: 400,000."], "“The column tells the value.”", [PV(3460821), PV(400000)])),
+    _gd(intro="We round to the nearest thousand.", steps=["4,682 is between 4,000 and 5,000.", "Look at the hundreds: 6.", "Round up: 5,000."], point="4,682 is past the halfway point 4,500, so it is nearer 5,000.",
+        ell="Frame: “4,682 is nearer ___.”", tier2="Use the number line from 4,000 to 5,000.", watch="Writing 4,000. Response: “Is it past 4,500?”",
+        tools=[{"k": "numberline", "from": 4000, "to": 5000, "step": 100, "labels": "all", "marks": [4500, 4682]}],
+        support=_S(["Build 4,682 with counters.", "Ask: is it nearer 4 thousands or 5 thousands?"], ["Draw a number line 4,000 to 5,000. Mark 4,500 and 4,682.", "4,682 is past the middle: 5,000."],
+                   "“Which thousand is it nearer?”", [{"k": "numberline", "from": 4000, "to": 5000, "step": 100, "labels": "all", "marks": [4500, 4682]}])),
+    _gd(intro="We divide by 10.", steps=["Put 1,000,000 on the chart.", "Each digit moves 1 column right.", "Write 100,000."], point="Dividing by 10 makes each digit 10 times smaller, so the 1 moves from M to HTh.",
+        ell="Frame: “1,000,000 divided by 10 is ___.”", tier2="Use the place value chart.", watch="Writing 10,000. Response: “Move just 1 column.”", tools=[PV(1000000)],
+        support=_S(["Put 1 counter in the M column.", "Swap it for 10 HTh counters.", "Share them into 10 groups: 1 HTh in each = 100,000."],
+                   ["Draw the chart. Draw an arrow from M to HTh."], "“10 times smaller: 1 column to the right.”", [PV(1000000), PV(100000)])),
+]

@@ -161,3 +161,70 @@ finish(L, "In this lesson we will make arrays. We count rows and columns.",
        "count, shape, compare, count in 10s",
        "Read every box aloud. Let students point first. Help: touch each counter; trace each shape with a finger; find both numbers on a number track; count in 10s on fingers.",
        {})
+
+
+# ---------- QA qw1 (27 Nov): visual / concrete support cards, warm-up teacher notes ----------
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def ar(r, c, by="rows", what="counters"):     # read an r x c array by rows or by columns
+    n = r * c
+    if by == "rows":
+        lead, k, each = f"{r} rows of {c}", r, c
+        seq = ", ".join(str(c * i) for i in range(1, r + 1))
+    else:
+        lead, k, each = f"{c} columns of {r}", c, r
+        seq = ", ".join(str(r * i) for i in range(1, c + 1))
+    line = "across" if by == "rows" else "down"
+    return _S([f"Build it with {n} {what}: {r} rows of {c}.", f"Lay a straw {line} each {by[:-1]}: {k} straws.", f"Count 1 {by[:-1]}: {each}.",
+               f"Count {by[:-1]} by {by[:-1]}: {seq}. Say: “{lead}. {n} altogether.”"],
+              [f"Draw {r} rows of {c} dots, lined up.", f"Loop each {by[:-1]} ({line}). Write the count under each loop: {seq}."],
+              f"“Every {by[:-1]} has the same number, so we can count {by[:-1]} by {by[:-1]}: {lead} is {n}.”", [A(r, c), CT(n, c)])
+
+
+for p, s in zip(L["prereq"], [
+    _S(["Make towers of 2 cubes: 2, 4, 6.", "Add 1 more tower of 2. Count: 8."], ["Number track 1 to 10: hop 2 boxes at a time from 0: 2, 4, 6, 8."],
+       "“Counting in 2s is 2 more each time: 6 and 2 more is 8.”", [{"k": "numbertrack", "from": 0, "to": 10, "hide": [8]}]),
+    _S(["Show 1 hand: 5. 2 hands: 10. 3 hands: 15.", "One more hand: 20."], ["Hundred square: hop in 5s, 5, 10, 15, 20."],
+       "“Counting in 5s is 5 more each time: 15 and 5 more is 20.”", [{"k": "hundred", "end": 100, "multiples": 5, "window": [1, 30]}, {"k": "fingers", "n": 5}]),
+    ar(2, 3),
+]): p["guide"] += _gd(support=s)
+for p, s in zip(L["ido"], [ar(3, 5, "rows", "stars or counters"), ar(3, 5, "cols")]): p["guide"] += _gd(support=s)
+notarr = _S(["Build a row of 5 counters and a row of 4 under it.", "Match them 1 to 1: 1 counter has no partner.", "The rows are not equal, so it is not an array."],
+            ["Draw lines from the top dots to the bottom dots. Ring the one left over."], "“An array has equal rows. 5 and 4 are not equal.”", [CT(9, 5)])
+birds = _S(["Put 5 paper trees in a column. Put 2 counters (birds) in each tree, in a row.", "Count in 2s: 2, 4, 6, 8, 10."],
+           ["Draw 5 rows. Draw 2 dots in each row.", "Write 2, 4, 6, 8, 10 at the end of the rows."],
+           "“Each tree is a row of 2. 5 rows of 2 is 10.”", [A(5, 2), {"k": "equalgroups", "groups": 5, "each": 2, "item": "birds"}])
+for p, s in zip(L["wedo"], [ar(3, 4, "cols", "apples or counters"), notarr, birds]): p["guide"] += _gd(support=s)
+pick = _S(["Build both: rows of 3, 2, 3 and rows of 3, 3, 3.", "Count each row. Only the right one has equal rows."],
+          ["Write the count at the end of each row: 3, 2, 3 and 3, 3, 3."], "“An array needs every row the same. 3, 3, 3 is an array.”", [A(3, 3), CT(8, 3)])
+draw6 = _S(["Put 6 counters on the table in 3 rows of 2.", "Check: every row has 2.", "Count in 2s: 2, 4, 6."], ["Draw 3 rows of 2 dots, lined up under each other."],
+           "“3 rows of 2 is 6. Lining them up makes the rows easy to count.”", [A(3, 2), CT(6, 2)])
+y4 = ar(4, 10, "rows", "cubes (4 ten rods)"); y4["tools"] = [A(4, 10), {"k": "bundles", "tens": 4, "ones": 0}]
+for p, s in zip(L["youdo"], [ar(3, 4, "rows", "sweets or counters"), ar(2, 5), pick, y4, ar(2, 6, "cols", "cakes or counters"), draw6]):
+    p["guide"] += _gd(support=s)
+for p, s in zip(L["exit"], [ar(2, 4)]): p["guide"] += _gd(support=s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count the counters.", steps=["Count the top row: 5.", "Count on the bottom row: 6, 7.", "Write 7."], point="A ten frame row is 5, so we count on from 5.",
+        ell="Frame: “There are ___ counters.”", tier2="Touch each counter once.", watch="Counting a counter twice. Response: “Touch each one once.”", tools=[{"k": "tenframe", "count": 7}],
+        support=_S(["Put 7 counters on a ten frame: 5 on top, 2 below.", "Count on from 5: 6, 7."], ["Draw a ten frame with 7 dots."], "“5 and 2 more is 7.”", [{"k": "tenframe", "count": 7}])),
+    _gd(intro="In this box we find the square.", steps=["Look at each shape.", "Count the sides.", "4 equal sides: circle the square."], point="A square has 4 straight sides, all the same length.",
+        ell="Frame: “This is a square.”", tier2="Trace each shape with a finger.", watch="Circling the triangle. Response: “Count the sides.”",
+        tools=[{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "show": ["sides"]}],
+        support=_S(["Hold a square tile. Trace its 4 sides.", "Find the shape that matches."], ["Number the sides of each shape."], "“A square has 4 sides the same length.”",
+                   [{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "show": ["sides"]}])),
+    _gd(intro="In this box we find the bigger number.", steps=["Read 19 and 15.", "Both have 1 ten. 9 ones is more than 5.", "Circle 19."], point="Same tens, so the ones decide: 19 is bigger.",
+        ell="Frame: “19 is bigger than 15.”", tier2="Find both on a number track.", watch="Circling 15. Response: “Which comes later when we count?”",
+        tools=[{"k": "compare", "a": 19, "b": 15}],
+        support=_S(["Build 19 and 15 on double ten frames. Compare the second frames: 9 and 5."], ["Number track 10 to 20: 19 is further right."],
+                   "“19 comes after 15 when we count, so it is bigger.”", [{"k": "compare", "a": 19, "b": 15}, {"k": "numbertrack", "from": 10, "to": 20}])),
+    _gd(intro="In this box we count in 10s.", steps=["Read 50, 60.", "Say the next ten: 70.", "Check: 80 comes next."], point="Counting in 10s adds 1 ten each time.",
+        ell="Frame: “After 60 comes ___.”", tier2="Count ten rods: 50, 60, 70, 80.", watch="Writing 61. Response: “We count in tens.”",
+        tools=[{"k": "numberline", "from": 0, "to": 100, "step": 10, "marks": [50, 60, 80]}],
+        support=_S(["Lay 5 ten rods: 50. Add 1: 60. Add 1: 70."], ["Draw ten rods as long lines and count in 10s."], "“Each rod is 10 more: 60, 70, 80.”",
+                   [{"k": "bundles", "tens": 7, "ones": 0}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "marks": [50, 60, 80]}])),
+]

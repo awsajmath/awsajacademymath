@@ -28,7 +28,7 @@ L = dict(
     ccss="1.OA.C.5, 1.NBT.C.4",
     wrm="WRM Year 2 · Autumn Block 2 · Step 5",
     prereq=[
-        dict(q=wq("What number is shown?", b10t(34, s=18), "{B}"), a="34", slide="3 tens and 4 ones. What number is shown?"),
+        dict(q=wq("Write the number.", b10t(34, s=18), "{B}"), a="34", slide="3 tens and 4 ones. Write the number."),
         dict(q=wq("Find 1 more than 25.", TRK([24, 25, None])), a="26", slide="1 more than 25 is ___."),
         dict(q=wq("Find 1 less than 38.", TRK([None, 38, 39])), a="37", slide="1 less than 38 is ___."),
     ],
@@ -49,7 +49,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Use the fact. 3 + 5 = 8.", work=frs("83 + 5 = {B}", "53 + 5 = {B}"), a="88; 58"),
-        dict(wide=True, prompt="Start at 19. Count back 13. Where do you end?", svg=hop(0, 20, 19, -1, 13, w=680, fs=24), work=fr("I end at {B}."),
+        dict(wide=True, prompt="Start at 19. Count back 13. Where do you end?", svg=hop(0, 20, 19, -1, 0, w=680, fs=19), work=fr("I end at {B}."),
              a="6", multistep=False),
         dict(prompt="Add in columns.", svg=COL(43, 5, "+"), a="48"),
         dict(prompt="Tiny says: “23 + 1 = 33.” Circle True or False.", work=TF, a="False. 23 + 1 = 24. Only the ones change."),
@@ -59,8 +59,8 @@ L = dict(
         dict(stars=1, prompt="Take away 2 ones.", svg=b10t(57, take=2, s=20), work=fr("57 − 2 = {B}"), a="55"),
         dict(stars=1, prompt="Find the answers.", work=frs("71 + 1 = {B}", "86 − 1 = {B}"), a="72; 85"),
         dict(stars=2, prompt="Subtract in columns.", svg=COL(69, 4, "−"), a="65"),
-        dict(stars=2, wide=True, prompt="Start at 5. Count on 7. Where do you end?", svg=hop(0, 20, 5, 1, 7, w=680, fs=24), work=fr("I end at {B}."), a="12"),
-        dict(stars=2, prompt="Which is the same as 64 + 3? Circle.", work=mc(["94", "67", "61", "34"]), a="b) 67"),
+        dict(stars=2, wide=True, prompt="Start at 5. Count on 7. Where do you end?", svg=hop(0, 20, 5, 1, 0, w=680, fs=19), work=fr("I end at {B}."), a="12"),
+        dict(stars=2, prompt="Circle the answer to 64 + 3.", work=mc(["94", "67", "61", "34"]), a="b) 67"),
         dict(stars=3, prompt="Circle True or False.", work=tf_rows("2 + 47 = 49", "74 − 3 = 44", "4 + 5 = 9, so 54 + 5 = 59"),
              a="True; False (71); True"),
         dict(stars=3, prompt="Tiny says: “To find 2 + 47, count on from 2.” Explain a better way.", work=frs("Start at {B}.", "Count on {B}."),
@@ -166,3 +166,112 @@ attach(L, {
           "Writing 14. Note it.", reveals="Counts back the right number of hops."),
     ],
 })
+
+
+# ---------- 26 Nov (Tim, HANDOFF 1, 2, 3): problem tools with this problem's numbers, support card on every problem, warm-up guides ----------
+import re as _re  # noqa: E402
+from lessons import _gd  # noqa: E402
+
+
+def _settools(p, tools):
+    import json as _j, html as _h
+    new = f'<div class="gtools" data-tools="{_h.escape(_j.dumps(tools))}"></div>'
+    g = p.get("guide", "")
+    p["guide"] = _re.sub(r'^<div class="gtools" data-tools="[^"]*"></div>', lambda m: new, g, 1) if g.startswith('<div class="gtools"') else new + g
+
+
+def _sup(p, concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    p["guide"] = p.get("guide", "") + _gd(support=d)
+
+
+def _ones(a, op, b):
+    r = a + b if op == "+" else a - b
+    lo = a // 10 * 10
+    return dict(concrete=[f"Build {a}: {a // 10} rods and {a % 10} cubes.", f"{'Add' if op == '+' else 'Take away'} {b} cubes. Do not touch the rods.", f"Count: {r}."],
+                visual=[f"Draw a number line {lo} to {lo + 10}.", f"Hop {b} {'on' if op == '+' else 'back'} from {a}, 1 at a time: {r}."],
+                say=f"“We {'add' if op == '+' else 'take away'} ones. The {a // 10} tens stay the same.”",
+                tools=[B10_T(a), NL_T(lo, lo + 10, 1, jumps=[[a + i * (1 if op == '+' else -1), a + (i + 1) * (1 if op == '+' else -1), ("+1" if op == "+" else "−1")] for i in range(b)])])
+
+
+def _hops(start, d, n):
+    end = start + d * n
+    return dict(concrete=[f"Put a counter on {start} on a 0 to 20 number track.", f"Move it {n} times {'on' if d > 0 else 'back'}. Count each move.", f"Read where it stops: {end}."],
+                visual=[f"Draw {n} hops {'forwards' if d > 0 else 'back'} from {start}.", "Tick a tally mark for each hop.", f"Write where you end: {end}."],
+                say="“Count the hops, not the numbers. The start is not a hop.”",
+                tools=[NL_T(0, 20, 1, jumps=[[start + i * d, start + (i + 1) * d, ("+1" if d > 0 else "−1")] for i in range(n)], marks=[start]),
+                       NT_T(0, 20, marker=start)])
+
+
+P = L
+_sup(P["prereq"][0], concrete=["Build 34: 3 rods and 4 cubes.", "Count the rods in 10s: 10, 20, 30.", "Count on the cubes: 31, 32, 33, 34."],
+     visual=["Draw 3 sticks and 4 dots.", "Write 3 under T and 4 under O."], say="“3 tens and 4 ones is 34.”", tools=[B10_T(34), {"k": "pvchart", "cols": ["T", "O"], "digits": 34}])
+_sup(P["prereq"][1], concrete=["Build 25 with base 10.", "Add 1 cube.", "Count: 26."], visual=["Find 25 on a number track.", "Step on 1 box: 26."],
+     say="“1 more is the next number.”", tools=[NT_T(20, 30, marker=25, hide=[26]), B10_T(25)])
+_sup(P["prereq"][2], concrete=["Build 38 with base 10.", "Take 1 cube away.", "Count: 37."], visual=["Find 38 on a number track.", "Step back 1 box: 37."],
+     say="“1 less is the number before.”", tools=[NT_T(30, 40, marker=38, hide=[37]), B10_T(38)])
+_settools(P["ido"][0], [NL_T(30, 40, 1, jumps=[[35, 36, "+1"], [36, 37, "+1"]]), B10_T(35)])
+_sup(P["ido"][0], **_ones(35, "+", 2))
+_settools(P["ido"][1], [B10_T(65), COL_T("+", 65, 4)])
+_sup(P["ido"][1], **_ones(65, "+", 4))
+_sup(P["ido"][2], **_ones(38, "−", 3))
+_settools(P["wedo"][0], [B10_T(83), B10_T(53), {"k": "tenframe", "count": 3, "count2": 5}])
+_sup(P["wedo"][0], concrete=["Put 3 cubes and 5 cubes together: 8.", "Build 83. Add 5 cubes: 88.", "Build 53. Add 5 cubes: 58."],
+     visual=["Write 3 + 5 = 8.", "Under it write 83 + 5 = 88 and 53 + 5 = 58. Circle the ones."],
+     say="“3 ones and 5 ones is 8 ones. The tens stay.”", tools=[B10_T(83), B10_T(53), {"k": "tenframe", "count": 3, "count2": 5}])
+_settools(P["wedo"][1], [NL_T(0, 20, 1, marks=[19]), NT_T(0, 20, marker=19)])
+_sup(P["wedo"][1], **_hops(19, -1, 13))
+_sup(P["wedo"][2], concrete=["Build 43 on a tens and ones mat.", "Put 5 cubes in the ones side.", "Count the ones: 8. The tens: 4. 48."],
+     visual=["Sketch the column with sticks and dots.", "Add the ones dots: 3 and 5 is 8."], say="“Ones first. The 4 tens stay.”", tools=[COL_T("+", 43, 5), B10_T(43)])
+_settools(P["wedo"][3], [B10_T(23), NT_T(20, 35, marker=23)])
+_sup(P["wedo"][3], concrete=["Build 23.", "Add 1 cube: 24.", "Add 1 rod instead: 33. That is 10 more, not 1."],
+     visual=["On a number track, step 1 from 23: 24.", "33 is far along: 10 steps."], say="“+ 1 adds 1 one. Tiny added a ten.”", tools=[B10_T(23), NT_T(20, 35, marker=23)])
+_settools(P["youdo"][0], [B10_T(42), NL_T(40, 50, 1, marks=[42])])
+_sup(P["youdo"][0], **_ones(42, "+", 3))
+_settools(P["youdo"][1], [B10_T(57), NL_T(50, 60, 1, marks=[57])])
+_sup(P["youdo"][1], **_ones(57, "−", 2))
+_settools(P["youdo"][2], [NT_T(68, 75, marker=71, hide=[72]), NT_T(82, 89, marker=86, hide=[85])])
+_sup(P["youdo"][2], concrete=["Build 71. Add 1 cube: 72.", "Build 86. Take 1 cube: 85."], visual=["On a number track, step on 1 from 71.", "Step back 1 from 86."],
+     say="“+ 1 is the next number. − 1 is the number before.”", tools=[NT_T(68, 75, marker=71, hide=[72]), NT_T(82, 89, marker=86, hide=[85])])
+_sup(P["youdo"][3], concrete=["Build 69 on a tens and ones mat.", "Take 4 cubes from the ones side.", "5 ones left, 6 tens: 65."],
+     visual=["Sketch 6 sticks and 9 dots.", "Cross out 4 dots."], say="“Ones first: 9 take 4 is 5. The tens stay 6.”", tools=[COL_T("−", 69, 4), B10_T(69)])
+_settools(P["youdo"][4], [NL_T(0, 20, 1, marks=[5]), NT_T(0, 20, marker=5)])
+_sup(P["youdo"][4], **_hops(5, 1, 7))
+_settools(P["youdo"][5], [B10_T(64), NL_T(60, 70, 1, marks=[64])])
+_sup(P["youdo"][5], **_ones(64, "+", 3))
+_settools(P["youdo"][6], [B10_T(47), B10_T(74), B10_T(54)])
+_sup(P["youdo"][6], concrete=["Build 47, add 2 cubes: 49. True.", "Build 74, take 3 cubes: 71, not 44. False.", "4 + 5 = 9 ones, so 54 + 5 = 59. True."],
+     visual=["Write each answer next to the fact.", "Compare: same or not?"], say="“Change only the ones. Then check.”", tools=[B10_T(47), B10_T(74), B10_T(54)])
+_sup(P["youdo"][7], concrete=["Put a counter on 47 on a 40 to 50 number track.", "Move it 2 times on: 48, 49.", "Then try from 2: 47 moves is slow."],
+     visual=["Draw a number line 40 to 50.", "Hop 2 from 47: 48, 49."], say="“Start at the bigger number, 47. Then only 2 hops: 48, 49.”",
+     tools=[NT_T(40, 50, marker=47), NL_T(40, 50, 1, jumps=[[47, 48, "+1"], [48, 49, "+1"]])])
+_settools(P["exit"][0], [B10_T(34), B10_T(78)])
+_sup(P["exit"][0], concrete=["Build 34. Add 5 cubes: 39.", "Build 78. Take 6 cubes: 72."], visual=["Sketch sticks and dots.", "Draw or cross out the ones dots."],
+     say="“Only the ones change.”", tools=[B10_T(34), B10_T(78)])
+_settools(P["exit"][1], [NL_T(10, 20, 1, marks=[18]), NT_T(10, 20, marker=18)])
+_sup(P["exit"][1], **_hops(18, -1, 5))
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 6 and 3.", steps=["Start at 6.", "Count on 3: 7, 8, 9.", "Write 9."], point="Count on from the bigger number.",
+        ell="Frame: “6 + 3 = ___.”", tier2="Use fingers or counters.", watch="Writing 8 (counted 6 as 1). Response: “Start at 6. Count 3 more.”",
+        tools=[{"k": "tenframe", "count": 6, "count2": 0}, NL_T(0, 10, 1, jumps=[[6, 7, "+1"], [7, 8, "+1"], [8, 9, "+1"]])],
+        support=dict(concrete=["Put 6 counters on a ten frame.", "Add 3 more.", "Count: 9."], visual=["Draw a number line 0 to 10.", "Hop 3 from 6: 9."],
+                     say="“6, then 7, 8, 9.”", tools=[{"k": "tenframe", "count": 9}, NL_T(0, 10, 1, jumps=[[6, 7, "+1"], [7, 8, "+1"], [8, 9, "+1"]])])),
+    _gd(intro="In this box we take 4 from 9.", steps=["Show 9.", "Take away 4.", "Count what is left: 5."], point="Take away 4: 5 are left.",
+        ell="Frame: “9 − 4 = ___.”", tier2="Use 9 cubes.", watch="Writing 13 (added). Response: “Take away means fewer.”",
+        tools=[{"k": "counters", "n": 9}],
+        support=dict(concrete=["Make a tower of 9 cubes.", "Snap off 4.", "Count the rest: 5."], visual=["Draw 9 dots. Cross out 4.", "Or hop back 4 from 9 on a number line."],
+                     say="“9 take away 4 is 5.”", tools=[{"k": "counters", "n": 9}, NL_T(0, 10, 1, jumps=[[9, 8, "−1"], [8, 7, "−1"], [7, 6, "−1"], [6, 5, "−1"]])])),
+    _gd(intro="In this box we find the triangle.", steps=["Count the sides of each shape.", "The triangle has 3 sides.", "Circle it."], point="A triangle has 3 straight sides and 3 corners.",
+        ell="Frame: “It has ___ sides.”", tier2="Trace each side with a finger.", watch="Circling the square. Response: “Count the sides.”",
+        tools=[{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["sides"]}],
+        support=dict(concrete=["Give card shapes: square, triangle, circle.", "Run a finger along each side and count."], visual=["Put a dot on each corner.", "3 dots: the triangle."],
+                     say="“3 sides, 3 corners: a triangle.”", tools=[{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["sides", "vertices"]}])),
+    _gd(intro="In this box we find the missing number.", steps=["Read 47, 48.", "Count on 1: 49.", "Check: 49, then 50."], point="Each box is 1 more.",
+        ell="Frame: “After 48 comes ___.”", tier2="Use a hundred square.", watch="Writing 58. Response: “1 more, not 10 more.”",
+        tools=[NT_T(45, 51, hide=[49], marker=48)],
+        support=dict(concrete=["Build 48. Add 1 cube: 49.", "Add 1 more cube: 50."], visual=["Find 47 on the hundred square.", "Move right: 48, 49, 50."],
+                     say="“48, then 49, then 50.”", tools=[NT_T(45, 51, hide=[49], marker=48), {"k": "hundred", "window": [41, 60], "hide": [49]}])),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

@@ -189,8 +189,8 @@ def _nl(v, lo, hi):
              "labels": [lo, (lo + hi) // 2, hi], "marks": [v]}]
 
 
-L["warm"][3] = dict(low=dict(q=f'Find the total.{coins_svg([50, 25, 10, 10], grade="Grade 3")}', a="QR 0.95", slide="Find the total."),
-                    high=dict(q=f'Find the total.{coins_svg([50, 25, 10, 10], grade="Grade 3")}', a="QR 0.95", slide="Find the total."))
+L["warm"][3] = dict(low=dict(q=f'Find the total.{coins_svg([50, 25, 10, 10], grade="Grade 3")}', a="95 dh", slide="Find the total."),
+                    high=dict(q=f'Find the total.{coins_svg([50, 25, 10, 10], grade="Grade 3")}', a="95 dh", slide="Find the total."))
 L["warm_domains"] = ["Multiply", "Fractions", "Shapes", "Money"]
 L["warm4"] = [
     dict(q='<p class="big">7 × 4 =</p>', a="28", slide="7 × 4 = ___", strand="Multiply", when="fluency", calc=True),
@@ -198,8 +198,8 @@ L["warm4"] = [
          slide="Count the sides of the shape. ___ sides", strand="Geometry", when="last term", calc=False),
     dict(q=f'Circle the <b>greater</b> fraction.{fbars([FR_(7, 3, lab=(3, 7)), FR_(7, 6, lab=(6, 7))], unit=200, h=40)}', a="6/7",
          slide="Circle the greater fraction: 3/7 or 6/7.", strand="Fractions", when="last month", calc=False),
-    dict(q=f'Find the total.<div class="vis">{coins_svg([50, 25, 10, 10], grade="Grade 3")}</div><p class="frame">QR {BOX}</p>', a="QR 0.95",
-         slide="Find the total: 0.50, 0.25, 0.10 and 0.10. QR ___", strand="Money", when="last week", calc=False),
+    dict(q=f'Find the total.<div class="vis">{coins_svg([50, 25, 10, 10], grade="Grade 3")}</div><p class="frame">{BOX} dh</p>', a="95 dh",
+         slide="Find the total: 50 dh, 25 dh, 10 dh and 10 dh. ___ dh", strand="Money", when="last week", calc=False),
 ]
 L["student_intro"] = "In this lesson we will round a number to the nearest 10. We find the 2 tens it is between and pick the closer one."
 L["guide"]["Warm-up"] = "<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply, shapes, fractions, money.</p>"
@@ -207,7 +207,7 @@ L["guide"]["Sheet"] = L["guide"]["Sheet"].replace("warm-up (one side)", "warm-up
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
-    tier2="Read the boxes aloud. Have shape cards, fraction strips and play coins (0.50, 0.25, 0.10) ready.")
+    tier2="Read the boxes aloud. Have shape cards, fraction strips and play coins (50 dh, 25 dh, 10 dh) ready.")
 L["learn_guide"] = L["learn_guide"].replace("<h4>Teaching point</h4>", "<h4>Introduce</h4><p>In this part we learn to round to the nearest 10.</p><h4>Teaching point</h4>", 1)
 S3 = ["Find the 2 tens: before and after.", "Is it before or after the red halfway mark?", "Pick the closer ten.", "Say: “___ rounded to the nearest 10 is ___.”"]
 upgrade_all(L, "prereq", [

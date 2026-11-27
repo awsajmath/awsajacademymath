@@ -31,7 +31,7 @@ TV5 = pie([3, 1, 1], ["1 TV", "2 TVs", "0 TVs"], div=5, r=130)
 
 WARM4 = [
     calc("72 ÷ 8 =", "9", "Division", "fluency"),
-    Wm(wq("Find 10% of 250.", None, "{B}"), "25", "10% of 250 = ___", "Percentages", "last week"),
+    Wm(wq("Find 1/10 of 250.", None, "{B}"), "25", "1/10 of 250 = ___", "Fractions", "last week"),
     Wm(wq("Find the missing angle.", None, "130° + {B}° = 180°"), "50", "130° + ___° = 180°", "Angles", "last month"),
     Wm(wq("Find the mean of 3, 5 and 7.", None, "{B}"), "5", "The mean of 3, 5 and 7 = ___", "Statistics", "last term"),
 ]
@@ -42,7 +42,7 @@ L = dict(
     grade="Grade 5",
     title="Read and interpret pie charts",
     ican="I can read a pie chart: each sector is a fraction of the total.",
-    ccss="6.RP.A.3",
+    ccss="5.NF.B.4",
     wrm="WRM Year 6 · Spring Block 6 · Step 3",
     prereq=[
         calc("3/8 of 56 =", "21", "Fraction of an amount", "check"),
@@ -104,7 +104,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will read pie charts. Each sector is a fraction of the total. We find that fraction of the total."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a 10% bar for box 2, a straight-line picture for box 3 and counters for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a bar of 10 parts for box 2, a straight-line picture for box 3 and counters for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 6 · Step 3 · Read and interpret pie charts"
 L["guide_url"] = "https://drive.google.com/file/d/1cQe2ktKw3nJWuxYpJzujuJAfJ4448DNY/view"
@@ -112,8 +112,8 @@ L["guide"] = guide(
     one="The whole pie chart is the total and each sector is a fraction of it: “The total is ___. This sector is ___ of the total. ___ of ___ = ___.”",
     dnm="a sector is a fraction, not a number of people. Bigger sector means more people ONLY when the totals are the same.",
     model="A pie chart with thin lines for equal parts and a key: count the parts, write the fraction, find the fraction of the total.",
-    avoid="Comparing sector sizes across 2 charts with different totals; percentages and degrees (next steps).",
-    strands=["division (fluency)", "percentages (last week)", "angles (last month)", "mean (last term)"],
+    avoid="Comparing sector sizes across 2 charts with different totals; degrees (next step).",
+    strands=["division (fluency)", "fractions of amounts (last week)", "angles (last month)", "mean (last term)"],
     checks=["3/8 of 56 = 21.", "2 of 5 equal parts: 2/5.", "3/8 is less than half."],
     gate="if fraction of an amount is not secure (3/8 of 56), re-teach: divide by the bottom number, multiply by the top number.",
     vocab=[("pie chart", "a circle that shows all the data split into parts"), ("sector", "one part of a pie chart"), ("total", "all the data")],

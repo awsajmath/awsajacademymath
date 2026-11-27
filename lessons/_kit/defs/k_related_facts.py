@@ -237,10 +237,10 @@ _w[1]["prompt"] = "Find the whole. Then write the add fact."
 L["wedo"] = [_bar, _w[2], _w[1], _w[0]]
 L["youdo"] = [_y[2], _y[0], _y[1], _y[5], _y[3], _y[4], _y[6], _y[7]]
 # short first ★ and first ★★ (they stay on the sheet), test-style choices
-L["youdo"][0] = dict(stars=1, prompt="5 + 3 = 8. What is 15 + 3? Circle it.", work=choices([8, 13, 18]), a="18",
-    guide=_gd(intro="In this problem we use 5 + 3 = 8 to find 15 + 3.", steps=["5 + 3 = 8.", "15 is 10 and 5.", "10 and 8 make 18.", "Circle 18."],
-              tools=[T((10, 5))], point="★ A fact within 10 helps a fact within 20: 15 + 3 is 10 more than 5 + 3.", ell="Frame: “15 + 3 = ___.”",
-              tier2="A full ten frame and 5, then 3 more.", tell="“Look at the ones: 5 + 3.”", watch="Circling 8. Response: “Where is the 10?”"))
+L["youdo"][0] = dict(stars=1, prompt="4 + 3 = 7. What is 14 + 3? Circle it.", work=choices([7, 11, 17]), a="17",
+    guide=_gd(intro="In this problem we use 4 + 3 = 7 to find 14 + 3.", steps=["4 + 3 = 7.", "14 is 10 and 4.", "10 and 7 make 17.", "Circle 17."],
+              tools=[T((10, 4))], point="★ A fact within 10 helps a fact within 20: 14 + 3 is 10 more than 4 + 3.", ell="Frame: “14 + 3 = ___.”",
+              tier2="A full ten frame and 4, then 3 more.", tell="“Look at the ones: 4 + 3.”", watch="Circling 7. Response: “Where is the 10?”"))
 L["youdo"].insert(3, dict(stars=2, prompt=f"10 + 7 = 17. What is 17 {M} 7? Circle it.", work=choices([7, 10, 24]), a="10",
     guide=_gd(intro=f"In this problem we use 10 + 7 = 17 to find 17 {M} 7.", steps=["The whole is 17.", "The parts are 10 and 7.", "Take away the part 7: the other part is left.", "Circle 10."],
               tools=[PW(17, 10, 7), T((10, 7))], point="★★ An add fact tells you the subtract fact: take away one part, the other part is left.",
@@ -259,3 +259,67 @@ L["youdo"] = [_y[0], _y[1], _y[2], _y[3], _y[5]]
 L["exit"] = L["exit"][:1]          # Kindergarten: one exit problem (Extra Practice cap); the fact family is in I Do and We Do
 L["guide"]["Exit"] = (f"<h4>Exit ticket (about 3 minutes)</h4><ul><li>6 + 2 = 8: true, true, false. Shows: same 3 numbers, and the whole comes first in a subtract fact.</li></ul>"
                       f"<h4>Show call</h4><p>“12 {M} 5 = 7. Write an add fact for the same family. How do you know?” (5 + 7 = 12: the same 3 numbers.)</p>")
+
+
+# ---- 26 Nov additions: visual / concrete support card on every problem, warm-up teacher wording and tools
+def _fam(w, a, b, model="part-whole", which="all"):
+    """support: the fact family for whole w, parts a and b."""
+    con = [f"Put {a} red and {b} yellow counters on a part-whole mat (or ten frames).", f"Push them together: {a} and {b} make {w}.",
+           f"Cover the yellow: {w} {M} {b} = {a}. Cover the red: {w} {M} {a} = {b}."]
+    vis = [f"Draw a {'bar model: whole on top' if model == 'bar' else 'part-whole model'}: {w}, then {a} and {b}.",
+           f"Add: point part, part, whole: {a} + {b} = {w}.", f"Subtract: point whole, part, part: {w} {M} {a} = {b}."]
+    return dict(concrete=con, visual=vis, say=f"“{a} and {b} make {w}. The parts can swap when we add. The whole comes first when we take away.”",
+                ideas="Build the whole as a cube tower in 2 colors; snap it apart for the subtract facts.",
+                tools=[PW(w, a, b) if model != "bar" else BM(w, a, b), T((a, b) if a <= 10 else (10, w - 10))])
+
+
+_SUP = {
+    "prereq": [dict(_fam(9, 4, 5), concrete=["Put 4 red and 5 yellow counters in a line.", "Count: 9.", "Turn the line round: 5 and 4. Still 9."],
+                    say="“4 and 5 make 9. 5 and 4 make 9. The parts swap, the whole stays.”"),
+               dict(_fam(7, 3, 4), concrete=["Put 3 counters and 4 counters on the part circles.", "Slide them into the whole circle.", "Count: 7."],
+                    say="“3 and 4 make 7. The whole is both parts.”"),
+               dict(concrete=["Show 5 + 3 on a ten frame: 8.", "Add a full ten frame next to it.", "Now 10 and 8: 18."],
+                    visual=["Draw a full frame and 5 dots, then 3 more.", "Count on from 10: 18."], say="“5 + 3 = 8, so 15 + 3 = 18. The 10 stays.”",
+                    tools=[T((10, 5)), {"k": "numberline", "from": 10, "to": 20, "labels": "all", "jumps": [[15, 18, "+3"]]}])],
+    "ido": [_fam(14, 10, 4)],
+    "wedo": [_fam(17, 11, 6, "bar"),
+             dict(_fam(18, 15, 3), visual=["Write the 3 numbers: 15, 3, 18.", "Check each card: same 3 numbers?", "Subtract cards must start with 18."],
+                  say="“15 + 3 = 18 and 18 − 15 = 3 match. You cannot take away and get more.”"),
+             dict(_fam(12, 4, 8, "bar"), concrete=["Put 4 red and 8 yellow cubes in a tower.", "Count on from 8: 9, 10, 11, 12.", "The whole is 12: 4 + 8 = 12."]),
+             _fam(18, 10, 8)],
+    "youdo": [dict(concrete=["Show 4 + 3 on a ten frame: 7.", "Add a full ten frame next to it.", "Now 10 and 7: 17."],
+                   visual=["Draw a full frame, 4 dots and 3 more.", "Count on from 10: 17."], say="“4 + 3 = 7, so 14 + 3 = 17.”",
+                   tools=[T((10, 4)), {"k": "numberline", "from": 10, "to": 20, "labels": "all", "jumps": [[14, 17, "+3"]]}]),
+              dict(_fam(10, 6, 4), say="“6 and 4 make 10. Take away the 4 yellow: 6 are left.”"),
+              dict(_fam(17, 10, 7), say="“10 and 7 make 17. Take away the 7: the 10 is left.”"),
+              _fam(19, 4, 15, "bar"),
+              dict(_fam(13, 9, 4), concrete=["Put 9 counters out.", "Try to take 13 away: you cannot.", "Start with the whole, 13. Take away 4: 9 left."],
+                   say="“The whole comes first: 13 − 4 = 9. Tiny is not right.”")],
+    "exit": [dict(_fam(8, 6, 2), visual=["Draw the part-whole model: 8, then 6 and 2.", "Check each fact: same numbers, whole first when we take away.", "6 − 8 starts with a part: False."],
+                  say="“2 + 6 = 8 true. 8 − 6 = 2 true. 6 − 8 = 2 false: the whole comes first.”")],
+}
+for _sec, _lst in _SUP.items():
+    assert len(_lst) == len(L[_sec]), (_sec, len(_lst), len(L[_sec]))
+    for _p, _s in zip(L[_sec], _lst):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count counters on a ten frame.", steps=["Count the top row: 5.", "Count on: 6, 7, 8, 9.", "Write 9."], point="1 box is empty: 9 is 1 less than 10.",
+        ell="Frame: “There are 9 counters.”", tier2="Real counters on a ten frame.", watch="Writing 10. Response: “Is every box full?”", tools=[{"k": "tenframe", "count": 9}],
+        support=dict(concrete=["Put 9 counters on a ten frame.", "Count on from 5."], visual=["Cross each dot as you count."], say="“5 and 4 more is 9.”", tools=[{"k": "tenframe", "count": 9}])),
+    _gd(intro="In this box we find the circle.", steps=["Look at each shape.", "Find the round one.", "Circle it."], point="A circle is round with no corners.",
+        ell="Frame: “This is a circle.”", tier2="Trace real shapes.", watch="Circling the square. Response: “Does it have corners?”",
+        tools=[{"k": "shapes2d", "shapes": ["triangle", "square", "circle"], "hideNames": True}],
+        support=dict(concrete=["Give a triangle, square and circle block.", "Feel for corners: no corners is the circle."], visual=["Dot each corner. No dots: circle."],
+                     say="“A circle is round.”", tools=[{"k": "shapes2d", "shapes": ["triangle", "square", "circle"], "show": ["vertices"]}])),
+    _gd(intro="In this box we find the smaller number.", steps=["Read 17 and 12.", "Both have 1 ten. Compare the ones: 7 and 2.", "Circle 12."], point="12 comes before 17, so 12 is smaller.",
+        ell="Frame: “12 is smaller than 17.”", tier2="Find both on a number track.", watch="Circling 17. Response: “Which comes first when we count?”",
+        tools=[{"k": "compare", "a": 17, "b": 12}],
+        support=dict(concrete=["Make 17 and 12 with a full ten frame and loose counters.", "Compare the loose counters: 7 and 2."], visual=["Ring 12 and 17 on a track. 12 comes first."],
+                     say="“12 is smaller than 17.”", tools=[{"k": "compare", "a": 17, "b": 12}, {"k": "numbertrack", "from": 10, "to": 18}])),
+    _gd(intro="In this box we count in 10s.", steps=["Read 30, 40.", "Add 1 more ten: 50.", "Check: then 60."], point="Counting in 10s adds a whole ten each time.",
+        ell="Frame: “After 40 comes 50.”", tier2="Put out ten rods one at a time.", watch="Writing 41. Response: “1 more ten.”",
+        tools=[{"k": "hundred", "window": [21, 70], "shade": [30, 40, 60]}],
+        support=dict(concrete=["Put out 4 ten rods: 40.", "Add 1 more rod: 50."], visual=["Point down the 10s column of a hundred square: 30, 40, 50, 60."],
+                     say="“30, 40, 50, 60.”", tools=[{"k": "bundles", "tens": 5, "ones": 0}])),
+]

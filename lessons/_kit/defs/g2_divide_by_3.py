@@ -18,11 +18,11 @@ NL = lambda to, n=None: {"k": "numberline", "from": 0, "to": to, "step": 1, "lab
 C = lambda e: dict(prompt="", work=f'<p class="big">{e}</p>', calc=True)
 
 WARM4 = [
-    calc("4 × 3 =", "12", "Multiply", "last week"),
+    calc("4 × 5 =", "20", "Multiply", "last week"),
     Wm(f'Count in 3s. Write the missing numbers.{vis(track(["3", "6", "", "12", ""]))}', "9, 15",
        "Count in 3s: 3, 6, ___, 12, ___", "Counting", "last month"),
     calc("14 − 6 =", "8", "Subtract", "fluency"),
-    calc("246 + 30 =", "276", "Add", "last term"),
+    calc("46 + 30 =", "76", "Add", "last term"),
 ]
 
 L = dict(
@@ -88,7 +88,7 @@ L["guide"] = guide(
     dnm="Share into 3 and group in 3s are both ÷ 3. The 3 times table goes back: 7 × 3 = 21, so 21 ÷ 3 = 7. Divide is not take away.",
     model="Counters or cubes first (share, then group), then a number line in jumps of 3, then a bar model split into 3.",
     avoid="Remainders. The consecutive numbers investigation. Saying ÷ 3 means “take away 3”.",
-    strands=["multiply (last week)", "count in 3s (last month)", "subtract facts (fluency)", "add 3-digit and tens (last term)"],
+    strands=["multiply (last week)", "count in 3s (last month)", "subtract facts (fluency)", "add tens (last term)"],
     checks=["6 × 3 = 18.", "Multiples of 3: 6 and 15.", "12 cubes in rings of 3: 4 groups."],
     gate="if the 3 times table and counting in 3s are not secure, stay here. Count groups of 3 cubes aloud: 3, 6, 9 (TA pre-teach).",
     vocab=[("divide", "split into equal groups: ÷"), ("share", "split into 3 equal groups"), ("group", "make groups of 3")],
@@ -108,7 +108,7 @@ L["guide"] = guide(
     stems="“___ ÷ 3 = ___.” “There are ___ in each group.” “There are ___ groups of 3.” “I know ___ × 3 = ___, so ___ ÷ 3 = ___.”",
     support="Cubes, counters, 3-part mats, a 0 to 30 number line, the bar model tool.",
 )
-finish_warm(L, WARM4, "Cubes in 3s for box 1; point along the track for box 2; a number line for boxes 3 and 4.")
+finish_warm(L, WARM4, "Cubes in 5s for box 1; point along the track for box 2; a number line for boxes 3 and 4.")
 L["learn_guide"] = gd(intro="In this part we learn 3 words: divide, share and group.",
                       point="Divide means split into equal groups. 12 ÷ 3 = 4 two ways: share into 3 groups (4 in each) or make groups of 3 (4 groups). The cubes show why both are 4.",
                       ell="Show ÷ and say “divide”. Gesture: deal cards to 3 people (share); scoop 3 at a time (group). Echo each word.",
@@ -173,3 +173,84 @@ attach(L, {
 })
 big_boxes(L)
 finish(L)
+
+
+# ---------------- 26 Nov: visual / concrete support card on every problem, warm-up teacher wording + tools (def-only)
+from lessons import _gd as _gd_s
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide") or ""
+            ng = type(g)(g + _gd_s(support=s))
+            if hasattr(g, "kw"): ng.kw = {**g.kw, "support": s}
+            p["guide"] = ng
+
+
+def WG(intro, steps, point, ell, tier2, watch, tools, support):
+    return _gd_s(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch, tools=tools, support=support)
+
+
+def _share(t, word="counters"):
+    e = t // 3
+    return S([f"Take {t} {word} (counters) and a mat with 3 parts.", "Give 1 to each part, again and again.", f"Count 1 part: {e}."],
+             [f"Draw 3 circles. Draw 1 dot in each in turn until you have {t} dots.", f"Count the dots in 1 circle: {t} ÷ 3 = {e}."],
+             f"“{t} shared into 3 equal groups is {e} in each, because {e} × 3 = {t}.”", [SHR(t), EG(3, e)])
+
+
+def _group(t, word="counters"):
+    g = t // 3
+    return S([f"Take {t} {word} (cubes).", "Make towers of 3.", f"Count the towers: {g}."],
+             [f"Number line 0 to {t}: jump in 3s.", f"Count the jumps: {g}. {t} ÷ 3 = {g}."],
+             f"“{g} groups of 3 make {t}, because {g} × 3 = {t}.”", [GRP(t), NL(t)])
+
+
+_add_support(L, {
+    "prereq": [S(["Make 6 towers of 3 cubes.", "Count in 3s: 3, 6, 9, 12, 15, 18."], ["Draw 6 rings of 3 dots.", "Count in 3s under each ring."],
+                 "“6 groups of 3 is 18.”", [EG(6, 3), NL(18)]),
+               S(["Make towers of 3 cubes: 3, 6, 9, 12, 15.", "Can you build 14 or 10 with towers of 3 only? No."], ["Number line 0 to 15: jump in 3s.", "Circle the numbers you land on."],
+                 "“Multiples of 3 are where the jumps of 3 land.”", [NL(15)]),
+               _group(12, "cubes")],
+    "ido": [_share(6, "children"), _group(21, "cakes")],
+    "wedo": [_group(24, "tarts"), _group(18), _share(30), 
+             S(["Build 15, 27 and 30 with towers of 3.", "Count the towers each time: 5, 9, 10."], ["Number line 0 to 30 in jumps of 3.", "Count the jumps to 15, 27 and 30."],
+               "“27 is 9 jumps of 3, not 8, so 27 ÷ 3 = 8 is false.”", [NL(30), GRP(27)])],
+    "youdo": [_share(15, "pencils"), _group(12), _group(9), _group(27, "cakes"), _group(24), _group(18),
+              S(["Take 15 cubes. Make towers of 3: 5 towers.", "Take 3 away from 15 instead: 12 left. That is take away, not divide."],
+                ["Draw 15 dots. Ring groups of 3: 5 rings.", "Write 15 ÷ 3 = 5, not 12."], "“Divide makes equal groups. Tiny took away.”", [GRP(15)]),
+              S(["Take 15 red cubes and 12 blue cubes. Put them together: 27.", "Make teams of 3: 9 teams."],
+                ["Bar model: 15 and 12 make 27.", "Number line 0 to 27: 9 jumps of 3."], "“First find all the children. Then make the teams.”",
+                [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [15, 12], "answer": 27}, GRP(27)])],
+    "exit": [_share(21, "balloons"), _group(30)],
+})
+
+L["warm4_guides"] = [
+    _gd_s(intro="In this box we multiply: 4 groups of 5.", steps=["Count in 5s 4 times.", "5, 10, 15, 20.", "Write 20."],
+          point="4 × 5 is 4 equal groups of 5, so we count in 5s 4 times.", ell="Frame: “4 groups of 5 is ___.”", tier2="Show 5 fingers 4 times.",
+          watch="Writing 9 (added). Response: “× means groups of.”", tools=[EG(4, 5)],
+          support=S(["Make 4 towers of 5 cubes.", "Count in 5s: 20."], ["Draw 4 rings of 5 dots.", "Count in 5s."], "“4 groups of 5 is 20.”", [{"k": "array", "rows": 4, "cols": 5}])),
+    _gd_s(intro="In this box we count in 3s.", steps=["Read 3, 6.", "Add 3: 9.", "12, then add 3: 15."],
+          point="Counting in 3s adds 3 each time.", ell="Choral count in 3s.", tier2="Add a tower of 3 cubes each time.",
+          watch="Writing 7 or 13 (counting in 1s). Response: “Jump 3, not 1.”", tools=[NL(15)],
+          support=S(["Make towers of 3 cubes. Add one tower at a time.", "Count all the cubes: 3, 6, 9, 12, 15."], ["Number line 0 to 15: draw jumps of 3."],
+                    "“Each tower adds 3.”", [NL(15)])),
+    _gd_s(intro="In this box we subtract: 14 − 6.", steps=["Start at 14.", "Take 4 to get to 10.", "Take 2 more: 8."],
+          point="Taking 6 in 2 parts (4 then 2) uses 10 as a stop.", ell="Frame: “14 take away 6 is ___.”", tier2="Use 2 ten frames.",
+          watch="Writing 12 (6 − 4). Response: “Start at 14 and take 6 away.”",
+          tools=[{"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all", "jumps": [[14, 10, "−4"], [10, 8, "−2"]]}],
+          support=S(["Put 14 counters on 2 ten frames.", "Take 4 off the second frame, then 2 off the first.", "Count what is left: 8."],
+                    ["Number line: jump back 4 to 10, then 2 to 8."], "“6 is 4 and 2. We stop at 10.”", [{"k": "tenframe", "count": 10, "frames": 2, "count2": 4}])),
+    _gd_s(intro="In this box we add tens: 46 + 30.", steps=["30 is 3 tens.", "Count on in tens: 56, 66, 76.", "Write 76."],
+          point="Adding 3 tens changes only the tens: 4 tens + 3 tens = 7 tens.", ell="Frame: “46 and 3 tens is ___.”", tier2="Use base 10 rods.",
+          watch="Writing 49 (added 3 ones). Response: “30 is 3 tens.”", tools=[{"k": "pvchart", "cols": ["T", "O"], "digits": 46}],
+          support=S(["Build 46 with 4 rods and 6 cubes.", "Add 3 rods.", "Count: 7 tens and 6 ones is 76."], ["Number line from 46: 3 jumps of 10."],
+                    "“Only the tens change.”", [{"k": "bundles", "tens": 4, "ones": 6}, {"k": "numberline", "from": 40, "to": 80, "step": 10, "labels": "all", "jumps": [[46, 56, "+10"], [56, 66, "+10"], [66, 76, "+10"]]}])),
+]

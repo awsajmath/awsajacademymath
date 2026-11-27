@@ -48,8 +48,8 @@ L = dict(
         W(f'Circle the greater number.{choices(["4,099", "4,109"])}', "4,109", "Circle the greater number: 4,099 or 4,109",
           "Compare", "last week"),
         W(f'Find 100 more than 2,950.{fr(BOX)}', "3,050", "Find 100 more than 2,950.", "Place value", "last month"),
-        W(f'Find the total.{vis(coins_svg([50, 10, 10, 5], grade="Grade 3"))}{fr("QR " + BOX)}', "QR 0.75",
-          "Find the total: 0.50, 0.10, 0.10 and 0.05.", "Money", "last term"),
+        W(f'Find the total.{vis(coins_svg([50, 10, 10, 5], grade="Grade 3"))}{fr(BOX + " dh")}', "75 dh",
+          "Find the total: 50 dh, 10 dh, 10 dh and 5 dh. ___ dh", "Money", "last term"),
     ],
     prereq=[
         dict(q=f'Circle the greater number.{choices(["2,540", "2,600"])}', a="2,600", slide="Circle the greater number: 2,540 or 2,600"),
@@ -140,7 +140,7 @@ L["guide"] = guide(
     stems="“___ is the smallest because ___.” “___ is greater than ___, so it goes ___.”",
     support="Place value counters, a Th | H | T | O chart, number cards, a number line 0 to 10,000.")
 L["warm_guide"] = warm_guide(["subtract", "compare", "place value", "money"],
-                             "Read the boxes aloud. Have base 10, a place value chart and play coins (0.50, 0.10, 0.05).")
+                             "Read the boxes aloud. Have base 10, a place value chart and play coins (50 dh, 10 dh, 5 dh).")
 L["learn_guide"] = gd(intro="In this lesson we will order numbers to 10,000.",
                       point="Ordering is comparing again and again. The thousands have the greatest value, so they decide first.",
                       ell="Pre-teach 3 words: order, ascending, descending. Gesture: hand going up stairs for ascending, down for descending.",

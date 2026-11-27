@@ -23,7 +23,7 @@ L = dict(
         dict(q='<p class="big">7 × 6 =</p>', a="42", slide="7 × 6 = ___", strand="Multiply", when="fluency", calc=True),
         dict(q=f'Write the x-coordinate of (3, 5).<div class="vis">{eqs("x = {B}", fs=40)}</div>', a="3", slide="What is the x-coordinate of (3, 5)?",
              strand="Position", when="last week"),
-        dict(q=f'Complete.<div class="vis">{eqs("0.35 = 0.3 + {B}", fs=40)}</div>', a="0.05", slide="0.35 = 0.3 + ___", strand="Decimals", when="last month"),
+        dict(q=f'Write &lt;, &gt; or =.<div class="vis">{eqs("1/4 {B} 1/8", fs=40)}</div>', a="&gt; (1/4 &gt; 1/8)", slide="Write <, > or =: 1/4 ___ 1/8", strand="Fractions", when="last month"),
         dict(q=f'Round 682 to the nearest 100.<div class="vis">{eqs("682 is about {B}", fs=40)}</div>', a="700", slide="Round 682 to the nearest 100.",
              strand="Place value", when="last term"),
     ],
@@ -90,7 +90,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> plot on the lines where they cross, not in the squares. (3, 4) and (4, 3) are different points.</div>
 <h4>Key model</h4><p>A grid with blue x numbers and red y numbers, an orange arrow across, then a green arrow up.</p>
 <h4>Avoid</h4><p>Negative numbers and other quadrants.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply facts, coordinates, decimals, rounding.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply facts, coordinates, fractions, rounding.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>The x-axis goes across the bottom.</li><li>Read (1, 2).</li><li>Read (3, 1).</li></ul>
 <div class="dnm"><b>Gate:</b> if reading coordinates is not secure, go back to yesterday's routine: finger on 0, across, then up.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>plot</b> = mark a point on a grid</li><li><b>coordinates</b> = 2 numbers that tell where a point is</li><li><b>origin</b> = the point (0, 0)</li></ul>
@@ -107,7 +107,7 @@ L["guide"] = {
 <h4>Show call</h4><p>Show a cross at (2, 5) for (5, 2). “What went wrong?”</p>""",
     "Sheet": sheet_guide("“To plot (___, ___), I go across ___ and up ___.” “The cross goes where the lines meet.”", "Grids with colored axes, rulers, a sharp pencil."),
 }
-L["warm_guide"] = warm_guide(["multiply facts", "coordinates", "decimals", "rounding"], "Give a multiplication chart for box 1 and a number line to 1,000 for box 4.")
+L["warm_guide"] = warm_guide(["multiply facts", "coordinates", "fractions", "rounding"], "Give a multiplication chart for box 1, fraction strips for box 3 and a number line to 1,000 for box 4.")
 L["learn_guide"] = _gd(
     intro="In this lesson we will plot points on a grid.",
     point="The first number tells how far across, the second how far up. The cross goes where those 2 lines meet, so each pair of numbers has exactly one place.",

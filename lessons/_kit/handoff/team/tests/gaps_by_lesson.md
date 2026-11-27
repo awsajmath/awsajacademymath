@@ -1,5 +1,7 @@
 # CCSS domain tests: problem types our lessons must add
 
+Update 27 Nov (decimals start where the CCSS starts them): G4 decimal targets now point at the lessons on the new G4 calendar (G3 tenths/hundredths lessons copied into G4 W17-W20); there are no Grade 3 decimal lessons or tests.
+
 Teacher request (Tim, 24 Nov): every skill on our CCSS domain tests is explicitly taught AND practised in the lessons, in the same problem format. Source: the site's red "DOMAIN EXAM" rows (window.DOMAIN_TESTS in index.html) link one PDF per grade, "Grade N Math Assessments.pdf" on the shared drive (one 2-page test per domain + answer key). Every item was read from the answer-key pages. Full item list: `coverage.json` (256 rows) in this folder.
 
 How to read this: lessons are listed by grade and week. Each bullet is one test problem type the lesson must ADD (teach in We Do, practise in You Do / Exit, or Extra Practice as marked), with one example item in our style. "unbuilt:" = the lesson is on the site calendar but has no def yet: build it WITH these types. Write every fraction stacked (a/b below is only shorthand for this file), money in QR/dh, short SPED/ELL sentences, one command verb per prompt.
@@ -668,21 +670,21 @@ For: Number & Operations: Fractions Test W21
 - **NF test Q7** (4.NF.B.4, not covered): Multiply fraction x whole number, answer as mixed number (1/2 x 7; 3 x 5/8). Add in: We Do + You Do + Exit. Why: No G4 fraction × whole number lesson built.
   - Example: 1/2 × 7 = ___ (3 1/2). 3 × 5/8 = ___ (1 7/8)
 
-### unbuilt: Decimals up to 2 decimal places (G4 W17, 4.NF.C.6)
+### G3_Tenths_on_a_number_line (G4 W18, copied in) + G4_Decimals_up_to_2_decimal_places (G4 W19, 4.NF.C.6)
 
 For: Number & Operations: Fractions Test W21
 
 - **NF test Q10** (4.NF.C.6, not covered): Locate and label 8 decimals (tenths and hundredths) on a 0-1 number line. Add in: You Do. Why: No lesson places tenths and hundredths on a 0 to 1 number line.
   - Example: Mark and label each point on the number line: A 0.4, B 0.53, C 0.02, D 0.86. [0 to 1, marks at tenths]
 
-### unbuilt: Equivalent fractions and decimals (hundredths) (G4 W18, 4.NF.C.6)
+### G3_Hundredths_as_decimals (G4 W18, copied in) + G4_Equivalent_fractions_and_decimals_hundredths (G4 W19, 4.NF.C.6)
 
 For: Number & Operations: Fractions Test W21
 
 - **NF test Q11** (4.NF.C.6, partly): Convert decimals to fractions (0.04, 0.39) and fractions to decimals (7/10, 52/100). Add in: You Do + Exit. Why: Built lesson is not on the G4 calendar; scheduled slots are unbuilt.; now only in: G3_Hundredths_as_decimals (unscheduled)
   - Example: Write as a fraction: 0.39 = ___ (39/100). Write as a decimal: 52/100 = ___ (0.52)
 
-### unbuilt: Order and compare decimals (same number of decimal places) (G4 W19, 4.NF.C.7)
+### G3_Compare_decimals (G4 W20, copied in, 4.NF.C.7)
 
 For: Number & Operations: Fractions Test W21
 

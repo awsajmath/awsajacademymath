@@ -80,8 +80,8 @@ L = dict(
              svg=nc(tfn(9, add=5, cell=40)), work=big("9 + 5 = {B}"), a="14"),
         dict(stars=1, prompt="Count on from 12. Find 12 + 3.", svg=line(11, 16, start=12, jumps=3, unit=70, fs=36),
              work=big("12 + 3 = {B}"), a="15"),
-        dict(stars=1, prompt="Sam has 12 shells. Then Sam gets 3 more. How many now?", svg=kbar(12, 3),
-             work=big("12 + 3 = {B}"), a="15"),
+        dict(stars=1, prompt="Sam has 14 shells. Then Sam gets 3 more. How many now?", svg=kbar(14, 3),
+             work=big("14 + 3 = {B}"), a="17"),
         dict(stars=2, prompt="Ring 7. Draw 4 jumps. Find 7 + 4.", svg=line(6, 12, unit=66, fs=36, write=True, circles=(7,)),
              work=big("7 + 4 = {B}"), a="11"),
         dict(stars=2, prompt="Find 8 + 6. Circle the answer.", work=choices([13, 14, 15]), a="14"),
@@ -188,36 +188,36 @@ attach(L, {
     ],
     "youdo": [
         N("In this problem children get on a bus.", "★ First 9, then 5 more: count on from 9.",
-          "1. Touch the red: 9. 2. Count on the yellow: 10, 11, 12, 13, 14. 3. Write 14.",
+          ["Touch the red: 9.", "Count on the yellow: 10, 11, 12, 13, 14.", "Write 14."],
           "Frame: “I will count on from 9.”", "Real ten frames and counters.",
           "Counting all from 1. Response: “We know 9. Count on.”", tell="“Start with the red. Count on the yellow.”", tools=[TFR(9, 5)]),
         N("In this problem we count on from 12.", "★ 3 jumps from 12 land on 15.",
-          "1. Touch 12. 2. Jump: 13, 14, 15. 3. Write 15.",
+          ["Touch 12.", "Jump: 13, 14, 15.", "Write 15."],
           "Say each number with a finger jump.", "Finger on the line.",
           "Writing 14 (counted 12). Response: “The first jump lands on 13.”", tell="“The ringed number is your start.”", tools=[NL(10, 20)]),
-        N("In this problem Sam gets more shells.", "★ The bar shows 12 and 3 more: 15.",
-          "1. The blue part is 12. 2. Count the yellow: 13, 14, 15. 3. Write 15.",
-          "Point to “first” (blue) and “more” (yellow).", "Cubes: a stick of 12, then 3 loose.",
-          "Writing 3. Response: “How many altogether?”", tell="“Keep 12 in your head.”", tools=[NL(10, 20)]),
+        N("In this problem Sam gets more shells.", "★ The bar shows 14 and 3 more: 17.",
+          ["The blue part is 14.", "Count the yellow: 15, 16, 17.", "Write 17."],
+          "Point to “first” (blue) and “more” (yellow).", "Cubes: a stick of 14, then 3 loose.",
+          "Writing 3. Response: “How many altogether?”", tell="“Keep 14 in your head.”", tools=[NL(10, 20)]),
         N("In this problem we draw 4 jumps from 7.", "★★ One jump for each more: 4 jumps land on 11.",
-          "1. 7 is ringed. 2. Draw 4 jumps. 3. Say 8, 9, 10, 11. 4. Write 11.",
+          ["7 is ringed.", "Draw 4 jumps.", "Say 8, 9, 10, 11.", "Write 11."],
           "Frame: “I will count on from 7.”", "Count the jumps on fingers.",
           "Drawing too many jumps. Response: “How many more? Draw that many.”", tell="“Draw one jump for each more.”", tools=[NL(0, 20)]),
         N("In this problem we choose the answer.", "★★ Count on from 8: 9, 10, 11, 12, 13, 14.",
-          "1. Start at 8. 2. Count on 6. 3. Land on 14. 4. Circle 14.",
+          ["Start at 8.", "Count on 6.", "Land on 14.", "Circle 14."],
           "Read the choices aloud.", "Number line on the desk.",
           "Circling 13 (counted 8). Response: “Touch 8. Where is the first jump?”", tell="“Count on first. Then circle.”", tools=[NL(0, 20)]),
         N("In this problem we start at the greater number.", "★★ 11 is greater, so count on 4 from 11: 15.",
-          "1. Circle 11. 2. Count on 4: 12, 13, 14, 15. 3. Write 15.",
+          ["Circle 11.", "Count on 4: 12, 13, 14, 15.", "Write 15."],
           "Frame: “11 is greater, so I count on from 11.”", "Two cube towers: 4 and 11.",
           "Counting on 11 from 4. Response: “Which is quicker?”", tell="“Find the greater number first.”", tools=[NL(0, 20)]),
         N("In this problem we check Ali's counting.", "★★★ Ali said 6 as a jump. The first jump lands on 7: 6 + 3 = 9.",
-          "1. Touch 6. 2. Jump: 7, 8, 9. 3. Ali is not correct. 4. Write 9.",
+          ["Touch 6.", "Jump: 7, 8, 9.", "Ali is not correct.", "Write 9."],
           "Frame: “Ali is not correct because ___.”", "Act it out on a number line.",
           "Agreeing with Ali. Response: “Did Ali jump when Ali said 6?”", tell="“Check where the first jump lands.”",
           tools=[NL(0, 10)], reveals="Knows the start is not counted. Skip if overloaded."),
         N("In this problem we find the missing number.", "★★★ From 10 to 13 is 3 jumps, so 10 + 3 = 13.",
-          "1. Touch 10. 2. Jump to 13: 11, 12, 13. 3. Count the jumps: 3. 4. Write 3.",
+          ["Touch 10.", "Jump to 13: 11, 12, 13.", "Count the jumps: 3.", "Write 3."],
           "Frame: “10 and ___ more is 13.”", "Fingers up for each jump.",
           "Writing 13. Response: “How many jumps from 10 to 13?”", tell="“Count the jumps, not where you land.”",
           tools=[NL(10, 15)], reveals="Counts on to find a missing part. Skip if overloaded."),
@@ -233,4 +233,148 @@ attach(L, {
           reveals="Chooses the greater start and counts on."),
     ],
 })
+# ---------- 26 Nov (Tim 1, 2, 3, 9): Visual / concrete support card on every problem, warm-up guides, pre-loaded tools ----------
+from lessons import _gd
+
+
+def S(concrete, visual, say, tools, ideas=None, ptools=None):
+    """one support card; ptools (optional) replaces the problem's own tools with pre-loaded ones."""
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    if ptools: d["_ptools"] = ptools
+    return d
+
+
+def add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+        for p, c in zip(L[sec], lst):
+            kw = dict(p["guide"].kw)
+            c = dict(c)
+            if "_ptools" in c: kw["tools"] = c.pop("_ptools")
+            kw["support"] = c
+            p["guide"] = gd(**kw)
+
+
+def JL(lo, hi, start, n):
+    """number line lo..hi, the start marked, n jumps of +1."""
+    return {"k": "numberline", "from": lo, "to": hi, "labels": "all", "marks": [start],
+            "jumps": [[start + i, start + i + 1, "+1"] for i in range(n)]}
+
+
+def TR(lo, hi, start):
+    return {"k": "numbertrack", "from": lo, "to": hi, "marker": start}
+
+
+add_support(L, {
+    "prereq": [
+        S(["Put number cards 13, 14, 15 in a row.", "Point and say each one.", "Find the card that comes next: 16."],
+          ["Draw a number track 13 to 16.", "Leave the last box empty.", "Say 13, 14, 15, then write 16 in it."],
+          "“After 15 comes 16. The next number is 1 more.”", [TR(10, 16, 15), {"k": "numcards", "from": 13, "to": 16, "hide": [16]}],
+          ptools=[{"k": "numbertrack", "from": 10, "to": 20, "hide": [16], "marker": 15}]),
+        S(["Stand on a floor number track at 16.", "Step and say 17, 18.", "One more step: 19."],
+          ["Draw 4 boxes: 16, 17, 18, empty.", "Touch each box and say it.", "Write 19 in the empty box."],
+          "“We keep going from 16. We do not start at 1.”", [TR(15, 20, 16)],
+          ptools=[{"k": "numberline", "from": 15, "to": 20, "labels": "all", "marks": [{"at": 19, "show": "?"}]}]),
+        S(["Fill one ten frame with 10 counters.", "Put 7 counters in a second frame.", "Touch the full frame: 10. Count on: 11 ... 17."],
+          ["Draw a full ten frame and write 10 under it.", "Draw 7 dots in a second frame.", "Count on from 10 over the dots: 17."],
+          "“A full ten frame is 10. Start at 10 and count on.”", [{"k": "tenframe", "count": 10, "frames": 2, "count2": 7}],
+          ptools=[{"k": "tenframe", "count": 10, "frames": 2, "count2": 7}]),
+    ],
+    "ido": [
+        S(["Put 5 red counters in a ten frame.", "Add 3 yellow counters.", "Touch the red: “5”. Count on the yellow: 6, 7, 8."],
+          ["Draw 5 red dots, then 3 yellow dots.", "Write 5 under the red group.", "Write 6, 7, 8 under the yellow dots."],
+          "“We already know there are 5. We only count the 3 more.”", [TR(0, 10, 5), {"k": "counters", "n": 8}]),
+        S(["Hold 7 cubes in a stick (do not count them again).", "Add 6 cubes one at a time.", "Say 8, 9, 10, 11, 12, 13."],
+          ["Draw a number line 6 to 14.", "Ring 7.", "Draw 6 jumps and say one number for each jump: 13."],
+          "“Keep 7 in your head. Each jump is 1 more.”", [JL(6, 14, 7, 6)], ptools=[JL(0, 20, 7, 6)]),
+        S(["Make a stick of 13 cubes. Put 5 loose cubes beside it.", "Touch the stick: “13”.", "Touch each loose cube: 14, 15, 16, 17, 18."],
+          ["Draw a long bar and write 13 in it.", "Draw 5 small boxes after it.", "Write 14 to 18 in the small boxes."],
+          "“The long bar is 13. We count on the 5 more.”", [JL(10, 20, 13, 5), {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [13, 5], "answer": 18}],
+          ptools=[JL(10, 20, 13, 5), {"k": "counters", "n": 18}]),
+    ],
+    "wedo": [
+        S(["Stand on 7 on a floor number line.", "Jump 5 times, saying 8, 9, 10, 11, 12.", "Where do you land? 12."],
+          ["Draw a number line 6 to 13. Ring 7.", "Draw 5 jumps.", "Write the number you land on: 12."],
+          "“The first jump lands on 8, not 7.”", [JL(6, 13, 7, 5)], ptools=[JL(0, 20, 7, 5)]),
+        S(["Put a counter on 9 on a number track.", "Move it 6 times, one box each time.", "Say 10, 11, 12, 13, 14, 15."],
+          ["Draw a number line 8 to 16. Ring 9.", "Draw 6 jumps, one finger up for each.", "Land on 15."],
+          "“One jump for each more. 6 more means 6 jumps.”", [JL(8, 16, 9, 6)], ptools=[JL(0, 20, 9, 6)]),
+        S(["Build a tower of 5 and a tower of 9.", "Count on 9 from 5, then 5 from 9.", "Both make 14. Which was fewer counts?"],
+          ["Draw two number lines.", "Line 1: start 5, 9 jumps. Line 2: start 9, 5 jumps.", "Both land on 14. Count the jumps."],
+          "“Same answer. Starting at the greater number means fewer jumps.”", [JL(0, 15, 5, 9), JL(0, 15, 9, 5)],
+          ptools=[JL(0, 15, 9, 5), JL(0, 15, 5, 9)]),
+        S(["Stand on 11 on a floor number line.", "Say 11 without moving. Then jump and say 12, 13 ... 18.", "Count the jumps: 7."],
+          ["Draw a number line 10 to 19. Ring 11.", "Draw 7 jumps from 11.", "The first jump lands on 12; the last on 18."],
+          "“Saying the start number is not a jump. Ron is correct.”", [JL(10, 19, 11, 7)], ptools=[JL(10, 19, 11, 7)]),
+    ],
+    "youdo": [
+        S(["Fill a ten frame with 9 red counters.", "Add 5 yellow counters (1 in the first frame, 4 in the next).", "Touch the red: 9. Count on: 10 ... 14."],
+          ["Draw 9 red dots and 5 yellow dots.", "Write 9 under the red.", "Write 10, 11, 12, 13, 14 on the yellow."],
+          "“We know 9. Count on the 5 more.”", [{"k": "tenframe", "count": 10, "frames": 2, "count2": 4}, JL(0, 20, 9, 5)],
+          ptools=[TFR(9, 5)]),
+        S(["Put a counter on 12 on a number track.", "Move it 3 boxes: 13, 14, 15.", "Read where it stops: 15."],
+          ["Draw a number line 11 to 16. Ring 12.", "Draw 3 jumps.", "Write 15."],
+          "“12 is the start. Each jump is 1 more.”", [JL(11, 16, 12, 3)], ptools=[JL(10, 20, 12, 3)]),
+        S(["Make a stick of 14 cubes and 3 loose cubes.", "Touch the stick: 14.", "Touch each loose cube: 15, 16, 17."],
+          ["Draw a long bar with 14 in it.", "Draw 3 small boxes after it.", "Write 15, 16, 17 in the boxes."],
+          "“Keep 14 in your head. Count on the 3 shells.”", [JL(10, 20, 14, 3)], ptools=[JL(10, 20, 14, 3), {"k": "counters", "n": 17}]),
+        S(["Stand on 7 on a floor number track.", "Take 4 steps: 8, 9, 10, 11.", "You stop on 11."],
+          ["Ring 7 on a number line 6 to 12.", "Draw 4 jumps, one for each more.", "Write 11."],
+          "“4 more means 4 jumps.”", [JL(6, 12, 7, 4)], ptools=[JL(6, 12, 7, 4)]),
+        S(["Hold up 8 in your head. Put up 6 fingers.", "Fold a finger for each number: 9, 10, 11, 12, 13, 14.", "Circle 14."],
+          ["Draw a number line 7 to 15. Ring 8.", "Draw 6 jumps.", "Land on 14. Circle 14."],
+          "“Count on first. Then find the answer in the choices.”", [JL(7, 15, 8, 6), {"k": "fingers", "n": 6}], ptools=[JL(0, 20, 8, 6)]),
+        S(["Build a tower of 4 cubes and a tower of 11.", "Point to the taller tower: 11.", "Count on 4 cubes from 11: 12, 13, 14, 15."],
+          ["Draw a number line 10 to 16. Ring 11.", "Draw 4 jumps.", "Write 15."],
+          "“11 is greater. Start there: only 4 jumps.”", [JL(10, 16, 11, 4), {"k": "compare", "a": 4, "b": 11}],
+          ptools=[JL(0, 20, 11, 4)]),
+        S(["Put a counter on 6 on a number track.", "Move it 3 times: 7, 8, 9.", "Ali said 6 as a jump. The answer is 9."],
+          ["Draw a number line 5 to 10. Ring 6.", "Draw 3 jumps: land on 9.", "Cross out Ali's 8. Write 9."],
+          "“The start is not a jump. The first jump lands on 7.”", [JL(5, 10, 6, 3)], ptools=[JL(0, 10, 6, 3)]),
+        S(["Put a counter on 10 on a number track.", "Move it to 13, counting the moves.", "3 moves: 10 + 3 = 13."],
+          ["Draw a number line 9 to 14. Ring 10 and 13.", "Draw jumps from 10 to 13.", "Count the jumps: 3."],
+          "“The jumps are the missing number, not where we land.”", [JL(9, 14, 10, 3)], ptools=[JL(9, 14, 10, 3)]),
+    ],
+    "exit": [
+        S(["Put a counter on 8 on a number track.", "Move it 4 times: 9, 10, 11, 12.", "Write 12."],
+          ["Ring 8 on a number line.", "Draw 4 jumps.", "Write 12."],
+          "“Start at 8. Count on 4.” (Use only after the exit ticket, to reteach.)", [JL(7, 13, 8, 4)], ptools=[JL(7, 13, 8, 4)]),
+        S(["Build a tower of 6 and a tower of 7.", "Start at 7 (the greater). Add 6 cubes: 8 ... 13.", "Write 13."],
+          ["Draw a number line 6 to 14. Ring 7.", "Draw 6 jumps.", "Write 13."],
+          "“Start at the greater number: 7.” (Use only after the exit ticket, to reteach.)", [JL(6, 14, 7, 6)], ptools=[JL(0, 20, 7, 6)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count the balls.", steps=["Touch each ball once.", "Say one number for each ball.", "The last number is how many: 8.", "Write 8."],
+        point="Each ball gets one number. The last number we say tells how many.", ell="Frame: “There are ___ balls.”",
+        tier2="Cross out each ball as you count it.", watch="Counting a ball twice. Response: “Touch, say, cross out.”",
+        tools=[{"k": "objects", "kind": "ball", "n": 8, "color": "yellow"}],
+        support=S(["Put 8 real balls or counters in a line.", "Touch and count each one.", "Say: “8 balls.”"],
+                  ["Draw 8 dots in a row.", "Number them 1 to 8.", "The last number is 8."],
+                  "“The last number tells how many.”", [{"k": "counters", "n": 8, "color": "yellow"}])),
+    _gd(intro="In this box we take away 2 from 5.", steps=["Count the counters: 5.", "Cross out 2.", "Count the ones left: 3.", "Write 3."],
+        point="Taking away makes the group smaller. We count only the ones not crossed out.", ell="Frame: “5 take away 2 is ___.”",
+        tier2="Use 5 real counters. Push 2 away.", watch="Counting the crossed-out counters too. Response: “Count only the ones left.”",
+        tools=[{"k": "tenframe", "count": 5, "frames": 1}],
+        support=S(["Put 5 counters on a ten frame.", "Take 2 off.", "Count what is left: 3."],
+                  ["Draw 5 dots.", "Cross out 2.", "Count the dots left: 3."],
+                  "“5 take away 2 leaves 3.”", [{"k": "tenframe", "count": 5, "frames": 1}, {"k": "fingers", "n": 5}])),
+    _gd(intro="In this box we find the number that makes 10 with 7.", steps=["Show 7 on a ten frame.", "Count the empty boxes: 3.", "Write 3."],
+        point="A ten frame has 10 boxes. The empty boxes show what is missing to make 10.", ell="Frame: “7 and ___ make 10.”",
+        tier2="Show 7 fingers, then count the fingers still down.", watch="Writing 10 or 17. Response: “How many more to make 10?”",
+        tools=[{"k": "tenframe", "count": 7, "frames": 1}],
+        support=S(["Put 7 counters on a ten frame.", "Count the empty boxes: 3.", "Fill them: 7 and 3 make 10."],
+                  ["Draw a ten frame with 7 dots.", "Draw dots in the empty boxes in another color.", "Count them: 3."],
+                  "“7 and 3 make 10.”", [{"k": "tenframe", "count": 7, "frames": 1}, {"k": "fingers", "n": 7}])),
+    _gd(intro="In this box we find the triangle.", steps=["Look at the 3 shapes.", "Count the sides of each.", "The shape with 3 sides is the triangle.", "Circle it."],
+        point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “It is a triangle. It has 3 sides.”",
+        tier2="Trace each shape with a finger and count the sides.", watch="Circling the square. Response: “Count the sides. A triangle has 3.”",
+        tools=[{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["sides"]}],
+        support=S(["Hold a square, a triangle and a circle block.", "Run a finger along each side and count.", "Hold up the one with 3 sides."],
+                  ["Draw the 3 shapes.", "Put a dot on each corner.", "The shape with 3 dots is the triangle."],
+                  "“3 sides, 3 corners: a triangle.”", [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["sides"]}])),
+]
+
 done(L)

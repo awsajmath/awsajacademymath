@@ -70,8 +70,8 @@ L = dict(
 
 L["warm4"] = [
     calc("9 × 6 =", "54", "Multiplication facts", "fluency"),
-    Wm(wq("Count the money.", coins_svg([100, 100, 50, 10], grade="Grade 3"), "QR {B}"), "QR 2.60",
-       "Count the money: QR 1, QR 1, 0.50, 0.10. QR ___", "Money", "last term"),
+    Wm(wq("Count the money.", coins_svg([100, 100, 50, 10], grade="Grade 3"), "QR {B} and {B} dh"), "QR 2 and 60 dh",
+       "Count the money: QR 1, QR 1, 50 dh, 10 dh. QR ___ and ___ dh", "Money", "last term"),
     Wm("Circle the fraction equal to 1." + choices(["5/6", "6/6", "1/6"]), "6/6", "Which fraction is equal to 1: 5/6, 6/6 or 1/6?", "Fractions", "last week"),
     calc("3,648 + 1,275 =", "4,923", "Addition", "last month"),
 ]

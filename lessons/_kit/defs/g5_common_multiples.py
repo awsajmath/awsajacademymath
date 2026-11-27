@@ -49,11 +49,11 @@ L = dict(
              work=S("Common multiples of 5 and 6: □ and □"), a="30 and 60",
              notes="DO: Point to a shaded square: “a multiple of 5.” Point to a ring: “a multiple of 6.” SAY: “Find a square that is shaded AND ringed.” 30 and 60. “These are common multiples. 30 is the first common multiple.”"),
         dict(prompt="Find the common multiples of 4 and 6.",
-             svg=mult_rows([4, 6], count=7, ring={12, 24}),
+             svg=_w(mult_rows([4, 6], count=7)),
              work=S("Common multiples: □ □", "First common multiple: □"), a="12 and 24. First: 12.",
              notes="THINK ALOUD: “I list 4s, then 6s, lined up.” Ring 12 and 24. “4 × 6 = 24, but 12 comes first. The product is a common multiple, but not always the first.”"),
         dict(prompt="Dora builds two towers the same height: one of 5 cm bricks, one of 8 cm bricks. How tall could they be?",
-             svg=mult_rows([5, 8], count=8, ring={40}),
+             svg=_w(mult_rows([5, 8], count=8)),
              work=S("The towers could be □ cm tall."), a="40 cm (or 80 cm, 120 cm: any common multiple of 5 and 8).",
              notes="SAY: “The 5 cm tower grows in 5s. The 8 cm tower grows in 8s.” “Same height means a number in both lists.” 40 cm: 8 bricks and 5 bricks. Next: 80 cm."),
     ],
@@ -255,8 +255,8 @@ L["youdo"][7]["multistep"] = True
 upgrade28(L,
     warm4=[
         Wm(calc("7 × 9 ="), "63", "7 × 9 = ___", "Times facts", "fluency", calc=True),
-        Wm(calc("4.6 × 10 ="), "46", "4.6 × 10 = ___", "Decimals", "last week", calc=True),
-        Wm(calc("24,350 + 18,775 ="), "43,125", "24,350 + 18,775 = ___", "Add", "last month", calc=True),
+        Wm(f'Circle the larger decimal.{mc(["0.6", "0.45"])}', "a) 0.6", "Which is larger: 0.6 or 0.45?", "Decimals", "last week"),
+        Wm(calc("4,350 + 2,775 ="), "7,125", "4,350 + 2,775 = ___", "Add", "last month", calc=True),
         Wm(f'Circle the fraction equal to 1 half.{mc(["2/3", "3/6", "3/5"])}', "b) 3/6", "Which fraction is equal to 1 half: 2/3, 3/6 or 3/5?", "Fractions", "last term"),
     ],
     student_intro="In this lesson we will find common multiples: numbers in both times tables. We find the first one.",
@@ -280,3 +280,82 @@ upgrade28(L,
         exit=[[MC(4), MC(8)], [MC(4), MC(6)]]))
 fillpics(L, skip={("ido", 0), ("wedo", 0), ("youdo", 4)})
 L["ido"][0]["svg"] = grid100(60, shade=set(range(5, 61, 5)), ring=set(range(6, 61, 6)), cell=34, fs=16, write=True)
+
+
+# ---- 26 Nov additions: support card on every problem, warm-up guides, tools pre-loaded with each problem's numbers ----
+from lessons import _gd as _gdl
+
+
+def SC(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _support(L, cards, warm):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            kw = getattr(g, "kw", None)
+            if kw is not None:
+                kw = dict(kw, support=s); kw.setdefault("tools", s["tools"])
+                g2 = type(g)(_gdl(**kw)); g2.kw = kw; p["guide"] = g2
+            else:
+                p["guide"] = ("" if "gtools" in g else _gdl(tools=s["tools"])) + g + _gdl(support=s)
+    assert len(warm) == 4
+    L["warm4_guides"] = [_gdl(**w) for w in warm]
+    for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+def _cm(a, b, common, upto=None):
+    c = common[0]; upto = upto or max(common[-1], c)
+    return SC([f"Build a tower of {a}-cube sticks and a tower of {b}-cube sticks.", f"Add one stick at a time to the shorter tower.",
+               f"Stop when both towers are the same height: {c} cubes. That height is in both times tables."],
+              [f"Draw a number line from 0 to {upto}.", f"Jump in {a}s above the line and in {b}s below it.", f"Where the jumps land together: {', '.join(map(str, common))}."],
+              f"“A common multiple is a number we land on counting in {a}s and counting in {b}s.”",
+              [{"k": "numberline", "from": 0, "to": upto, "step": 1, "labels": "ends", "jumps": [[i, i + a, ""] for i in range(0, upto, a)][:12], "marks": common},
+               HS(multiples=a, window=[1, max(20, -(-upto // 10) * 10)])])
+_support(L, {
+    "prereq": [SC(["Make sticks of 7 cubes.", "Lay them in a line: 7, 14, then one more stick: 21."], ["Number line 0 to 35, jumps of 7.", "The third jump lands on 21."],
+                  "“Each jump adds 7.”", [{"k": "numberline", "from": 0, "to": 35, "step": 7, "labels": "all", "jumps": [[0, 7, ""], [7, 14, ""], [14, 21, ""], [21, 28, ""], [28, 35, ""]]}]),
+               SC(["Take 24 counters.", "Make groups of 6: 4 groups, none left over."], ["Draw 4 rows of 6 (an array).", "4 × 6 = 24, so 24 is in the 6 times table."],
+                  "“24 is a multiple of 6 because 6 fits exactly 4 times.”", [{"k": "array", "rows": 4, "cols": 6, "showTotal": True}]),
+               SC(["Make 3 groups of 4 counters: 12.", "12 is made from 3s, so it is a multiple of 3."], ["Draw a 3 by 4 array: 12.", "3 is a factor (goes in); 12 is the multiple (comes out)."],
+                  "“A multiple comes out of the times table. It is the bigger number.”", [{"k": "array", "rows": 3, "cols": 4, "showTotal": True}])],
+    "ido": [_cm(5, 6, [30, 60], 60), _cm(4, 6, [12, 24], 28), _cm(5, 8, [40], 40)],
+    "wedo": [SC(["Number cards 12, 35, 28, 70, 56, 20 and 2 hoops on the table.", "Test each card: make it with 4-sticks? with 7-sticks? Put it in a hoop or the middle."],
+                ["Draw the Venn.", "Write 4 × 7 = 28 and 8 × 7 = 56 in the middle."], "“The middle is for numbers in both times tables.”",
+                [{"k": "multchart", "col": 4}, {"k": "multchart", "col": 7}]),
+             _cm(5, 7, [35], 35), _cm(4, 6, [12, 24, 36], 36), _cm(6, 8, [24], 24)],
+    "youdo": [_cm(2, 3, [6, 12], 16), SC(["Take 36 counters.", "Make groups of 4: 9 groups. Make groups of 9: 4 groups. None left over."],
+                                       ["Draw a 4 by 9 array.", "Read it both ways: 4 × 9 and 9 × 4."], "“36 is in both times tables, so it is a common multiple.”",
+                                       [{"k": "array", "rows": 4, "cols": 9, "showTotal": True}]),
+              _cm(3, 4, [12], 24), _cm(3, 12, [12, 24, 36, 48, 60], 60),
+              SC(["Number cards 25, 30, 16, 20, 24, 60, 75, 40 and 2 hoops.", "Test each card with 5-sticks and 4-sticks."], ["Draw the Venn.", "Middle: 20, 40, 60 (in the 4s and the 5s)."],
+                 "“Ask 2 questions for every number.”", [HS(multiples=5, window=[1, 80]), HS(multiples=4, window=[1, 80])]),
+              _cm(6, 9, [18, 36, 54], 54), _cm(15, 10, [30, 60, 90], 90), _cm(3, 8, [24, 48, 72, 96], 96)],
+    "exit": [_cm(4, 8, [8, 16, 24], 24), _cm(4, 6, [12], 24)],
+}, [
+    dict(intro="In this box we multiply 7 by 9.", point="7 × 9 is 7 groups of 9: 7 × 10 = 70, take away 7: 63.", steps=["7 × 10 = 70.", "70 − 7 = 63."],
+         ell="Frame: “7 times 9 is ___.”", tier2="Multiplication chart: read down the 9 column.", watch="Saying 56 or 72. Response: “7 tens, then take one 7 away.”",
+         tools=[{"k": "array", "rows": 7, "cols": 9, "showTotal": True}],
+         support=SC(["Make 7 rows of 10 cubes. Take 1 cube off each row.", "Count what is left: 63."], ["Draw a 7 by 10 array. Cross out the last column.", "70 − 7 = 63."],
+                    "“9 is 1 less than 10, so 7 nines is 7 less than 70.”", [{"k": "array", "rows": 7, "cols": 9, "showTotal": True}])),
+    dict(intro="In this box we compare 2 decimals.", point="0.6 is 6 tenths = 60 hundredths; 0.45 is 45 hundredths. 60 hundredths is more.",
+         steps=["Compare the tenths: 6 and 4.", "6 tenths is more: 0.6 is larger."], ell="Frame: “___ is larger than ___.”", tier2="Shade both on a hundred grid.",
+         watch="Choosing 0.45 because 45 > 6. Response: “Compare tenths first.”", tools=[{"k": "decimalgrid", "shaded": 60}, {"k": "decimalgrid", "shaded": 45}],
+         support=SC(["Put 0.6 and 0.45 as place value counters on a chart.", "6 tenth counters beat 4 tenth counters."], ["Shade 60 squares on one hundred grid and 45 on another.", "60 is more."],
+                    "“Tenths are worth more than hundredths. Compare the tenths first.”", [{"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.6"}, {"k": "decimalgrid", "shaded": 45}])),
+    dict(intro="In this box we add two 4-digit numbers.", point="Ones 5 + 0 = 5; tens 5 + 7 = 12, so 1 hundred is regrouped; hundreds 3 + 7 + 1 = 11, so 1 thousand is regrouped.",
+         steps=["Ones: 0 + 5 = 5.", "Tens: 5 + 7 = 12. Write 2, regroup 1 hundred.", "Hundreds: 3 + 7 + 1 = 11. Write 1, regroup 1 thousand.", "Thousands: 4 + 2 + 1 = 7."],
+         ell="Frame: “The total is ___.”", tier2="Place value counters on a chart.", watch="Not regrouping. Response: “12 tens: more than 9?”",
+         tools=[{"k": "column", "op": "+", "a": "4,350", "b": "2,775"}],
+         support=SC(["Show 4,350 and 2,775 with counters on a place value chart.", "Join each column. 10 tens make 1 hundred; 10 hundreds make 1 thousand."],
+                    ["Column method: write each regrouped 1 above the next column."], "“10 of one place make 1 of the next place.”",
+                    [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "4,350"}, {"k": "column", "op": "+", "a": "4,350", "b": "2,775"}])),
+    dict(intro="In this box we find the fraction equal to 1 half.", point="3/6: 3 is half of 6, so 3 sixths is half the whole.",
+         steps=["Is the top number half of the bottom number?", "3 is half of 6: circle 3/6."], ell="Frame: “___ is equal to 1 half.”", tier2="Fraction strips: halves and sixths.",
+         watch="Choosing 3/5 (3 on top). Response: “Is 3 half of 5?”", tools=[{"k": "fractionlines", "dens": [2, 6], "marks": ["1/2", "3/6"]}],
+         support=SC(["Lay a 1 half strip on top of sixths strips.", "3 sixths cover it exactly."], ["Draw a bar in 6 parts. Shade 3.", "It is half the bar."],
+                    "“Equal fractions cover the same amount.”", [{"k": "fractionlines", "dens": [2, 6], "marks": ["1/2", "3/6"]}, {"k": "fractionbar", "den": 6, "shaded": 3}])),
+])

@@ -123,7 +123,7 @@ L = dict(
         dict(prompt="Is the orange split into quarters?", svg=one("orange", size=170, cut=CROSS), work=YN,
              a="Yes. The whole is split into 4 equal parts.",
              notes="DO: Point to the whole orange. Count the parts: 1, 2, 3, 4. ASK: “Are the 4 parts the same size?” SAY: “Yes. 4 equal parts. Each part is a quarter.”"),
-        dict(prompt="Tiny says: “I cut the cake into quarters.” Is Tiny right?", svg=one("cake", size=170, cut=BAD), work=YN + EQ,
+        dict(prompt="Tiny says: “I cut the cake into quarters.” Is Tiny right? Then circle equal or not equal.", svg=one("cake", size=170, cut=BAD), work=YN + EQ,
              a="No. There are 4 parts, but they are not equal.",
              notes="THINK ALOUD: “I count 4 parts. Is one part bigger? Yes. The parts are not equal, so they are not quarters.”"),
     ],
@@ -236,7 +236,7 @@ for p, g in zip(L["wedo"], [
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find the cake cut into 4 equal parts.", tools=[tool("circle")],
-        steps=["1. Count the parts in each cake.", "2. Are they equal?", "3. Circle the cake with 4 equal parts."],
+        steps=["Count the parts in each cake.", "Are they equal?", "Circle the cake with 4 equal parts."],
         point="Equal parts are quarters.", tell="“Look for 4 parts that are the same size.”", ell="Frame: “A is cut into 4 equal parts.”",
         tier2="Forced choice: point to A or B.", watch="Circling B. Response: “Is one part of B bigger?”"),
     _gd(intro="In this problem we check Max. Max says 4 parts are quarters.", tools=[tool("rectangle")],
@@ -245,28 +245,28 @@ for p, g in zip(L["youdo"], [
         student="“Max is not right. The parts are not equal.”", ell="Thumbs up for right, down for not right.", tier2="Cut a paper strip into 4 parts that are not equal.",
         watch="Agreeing with Max. Response: “Is the thin part the same as the wide part?”"),
     _gd(intro="In this problem we find the bar split into quarters.", tools=[tool("rectangle")],
-        steps=["1. Count the parts in each bar: 4.", "2. Are they equal?", "3. Circle the bar with 4 equal parts."],
+        steps=["Count the parts in each bar: 4.", "Are they equal?", "Circle the bar with 4 equal parts."],
         point="Strips can be quarters too, if all 4 are the same size.", tell="“Both have 4 parts. Look at the sizes.”", ell="Point: “thin”, “wide”.",
         tier2="Lay a paper strip folded into 4 on each bar.", watch="Circling A. Response: “Are the strips in A the same size?”"),
     _gd(intro="In this problem we find one quarter shaded.", tools=[tool("circle")],
-        steps=["1. Count the equal parts.", "2. Count the shaded parts.", "3. 1 of 4 equal parts? Circle it."],
+        steps=["Count the equal parts.", "Count the shaded parts.", "1 of 4 equal parts? Circle it."],
         point="★★ One quarter is 1 of 4 equal parts. 2 of 4 is a half, not a quarter.", tell="“Check 2 things: 4 equal parts, and 1 shaded.”",
         ell="Frame: “1 of 4 equal parts is shaded.”", tier2="Check one circle at a time.", watch="Circling B. Response: “How many parts are shaded in B?”"),
     _gd(intro="In this problem we find one quarter shaded in squares.", tools=[tool("square")],
-        steps=["1. Count the parts in each square.", "2. Are they equal?", "3. Is 1 part shaded?", "4. Circle each one that shows a quarter."],
+        steps=["Count the parts in each square.", "Are they equal?", "Is 1 part shaded?", "Circle each one that shows a quarter."],
         point="★★ Quarters can be triangles or strips, as long as the 4 parts are equal.", tell="“There can be more than 1 answer.”",
         ell="Frame: “___ shows one quarter.”", tier2="Give paper squares to fold both ways.", watch="Circling C. Response: “Is the shaded strip in C the same size as the others?”"),
     _gd(intro="In this problem we count the quarters in a whole.", tools=[tool("circle")],
-        steps=["1. Touch each part.", "2. Count: 1, 2, 3, 4.", "3. Write 4."],
+        steps=["Touch each part.", "Count: 1, 2, 3, 4.", "Write 4."],
         point="★★ There are 4 quarters in a whole.", tell="“Count every part once.”", ell="Frame: “There are 4 quarters in a whole.”",
         tier2="Fold and count paper quarters.", watch="Writing 2. Response: “Touch and count every part.”"),
     _gd(intro="In this problem we check Tiny. Tiny says the triangle is not in quarters.", tools=[tool("triangle"), {"k": "patternblocks"}],
-        steps=["1. Count the small triangles: 4.", "2. Are they the same size? Yes.", "3. So they are quarters. Circle no."],
+        steps=["Count the small triangles: 4.", "Are they the same size? Yes.", "So they are quarters. Circle no."],
         point="★★★ 4 equal small triangles are quarters, even if the middle one is upside down.", tell="“Look at all 4 small triangles.”",
         ell="Frame: “Tiny is not right. The 4 parts are equal.”", tier2="Use 4 green triangle pattern blocks to cover a big triangle.",
         watch="Agreeing with Tiny. Response: “Turn the middle one. Is it the same as the others?”", reveals="Sees equal parts in any position. Skip if overloaded."),
     _gd(intro="In this problem we check if the triangle is in quarters.", tools=[tool("triangle")],
-        steps=["1. Count the parts: 4.", "2. Are they equal? No: the bottom parts are bigger.", "3. Circle false."],
+        steps=["Count the parts: 4.", "Are they equal? No: the bottom parts are bigger.", "Circle false."],
         point="★★★ 4 parts that are not equal are not quarters.", tell="“Compare the top parts and the bottom parts.”",
         ell="Teach “true” (thumbs up) and “false” (thumbs down).", tier2="Cut a paper triangle the same way and compare.",
         watch="Circling true. Response: “Is the top part the same size as the bottom part?”", reveals="Checks equal, not only 4. Skip if overloaded."),
@@ -281,3 +281,77 @@ for p, g in zip(L["exit"], [
         point="Quarters are 4 equal parts.", reveals="4. Students who circle 2 mix up half and quarter.", ell="Read the question aloud once.",
         tier2="Read aloud; no other help.", watch="Circling 2. Note it for tomorrow."),
 ]): p["guide"] = g
+
+
+# ---- 26 Nov additions: visual / concrete support card on every problem, warm-up teacher wording and tools
+FB = lambda sh=0: {"k": "fractionbar", "den": 4, "shaded": sh, "bars": 1}
+
+
+def _rq(what, ok, shaded=None, n=4):
+    """support: is it in quarters? (ok: 4 equal parts)."""
+    con = [f"Give a paper copy of the {what}. Cut out the parts.", "Lay the parts on top of each other.",
+           ("They all match: 4 equal parts, quarters." if ok else ("Only 2 parts: halves, not quarters." if n == 2 else "They do not match: not equal, not quarters."))]
+    vis = ["Count the parts on the picture.", ("Fold lines go through the middle: the parts match." if ok else "Ring the part that is bigger or smaller."),
+           ("1 of 4 equal parts is a quarter." if ok else "Not 4 equal parts: not quarters.")]
+    if shaded:
+        vis[2] = f"{shaded} of 4 equal parts is shaded" + (": one quarter." if shaded == 1 else ": that is not one quarter.")
+    say = "“4 equal parts. Each part is a quarter.”" if ok else ("“2 parts is a half, not a quarter.”" if n == 2 else "“4 parts, but not equal. Not quarters.”")
+    return dict(concrete=con, visual=vis, say=say, ideas="Fold a paper circle or square in half, then in half again, to make true quarters to compare.",
+                tools=[FB(shaded or 0), {"k": "shapes2d", "shape": "circle" if what in ("circle", "orange", "cake") else ("triangle" if what == "triangle" else "square"), "show": ["symmetry"]}])
+
+
+def _pick(what, letters, desc):
+    """support: circle the pictures that show quarters."""
+    return dict(concrete=[f"Give paper copies of {', '.join(letters)}.", "Cut each one along its lines and stack the parts.", desc],
+                visual=["Write the number of parts under each picture.", "Check the sizes: same or not?", "Circle the ones with 4 equal parts."],
+                say="“Quarters are 4 EQUAL parts. 4 parts is not enough.”", tools=[FB(1), FB(0)])
+
+
+_SUP = {
+    "prereq": [dict(concrete=["Fold a paper strip in half, then in half again.", "Open it: count the parts, 1, 2, 3, 4."], visual=["Touch each part, not the lines.", "Write 4."],
+                    say="“3 lines make 4 parts.”", tools=[FB(0)]),
+               _rq("square", False), _rq("circle", False, n=2) | dict(say="“2 equal parts: a half.”", concrete=["Fold a paper circle once.", "Open it: 2 parts that match.", "It is cut in half."])],
+    "ido": [_rq("orange", True), _rq("cake", False)],
+    "wedo": [_pick("squares", ["A", "B", "C"], "A and C: 4 parts that match. B: 2 parts, a half."),
+             _pick("circles", ["A", "B", "C"], "B: 4 parts that match. A: not equal. C: 2 parts."),
+             _rq("circle", True, shaded=1)],
+    "youdo": [_pick("cakes", ["A", "B"], "A: 4 parts that match. B: parts not equal."), _rq("bar", False),
+              _pick("bars", ["A", "B"], "B: 4 strips that match. A: strips of different sizes."),
+              _pick("circles", ["A", "B", "C"], "A: 1 of 4 equal parts shaded. B: 2 shaded. C: a half."),
+              _pick("squares", ["A", "B", "C"], "A and B: 1 of 4 equal parts shaded. C: strips not equal."),
+              dict(concrete=["Fold a paper circle into quarters.", "Cut the 4 parts out.", "Count them: 4 quarters make the whole."],
+                   visual=["Touch and count each part.", "Write 4."], say="“There are 4 quarters in a whole.”", tools=[FB(4)]),
+              dict(_rq("triangle", True), concrete=["Cover a big triangle with 4 green triangle pattern blocks.", "Turn the middle one: it is the same.", "4 equal parts: Tiny is not right."],
+                   tools=[{"k": "patternblocks", "pieces": ["triangle", "triangle", "triangle", "triangle"]}, {"k": "shapes2d", "shape": "triangle"}]),
+              _rq("triangle", False)],
+    "exit": [_pick("squares", ["A", "B"], "B: 4 parts that match. A: not equal."),
+             dict(concrete=["Fold a paper square in half, then in half again.", "Count the parts: 4."], visual=["Draw a square with a + through the middle.", "Count: 4 equal parts."],
+                  say="“Quarters: 4 equal parts. Halves: 2.”", tools=[FB(1)])],
+}
+for _sec, _lst in _SUP.items():
+    assert len(_lst) == len(L[_sec]), (_sec, len(_lst), len(L[_sec]))
+    for _p, _s in zip(L[_sec], _lst):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count counters on a ten frame.", steps=["Count the top row: 5.", "Count on: 6, 7.", "Write 7."], point="5 and 2 more is 7.",
+        ell="Frame: “There are 7 counters.”", tier2="Real counters on a ten frame.", watch="Counting empty boxes. Response: “Count only the counters.”",
+        tools=[{"k": "tenframe", "count": 7}],
+        support=dict(concrete=["Put 7 counters on a ten frame.", "Count on from 5: 6, 7."], visual=["Cross each dot as you count."], say="“5 and 2 more is 7.”", tools=[{"k": "tenframe", "count": 7}])),
+    _gd(intro="In this box we find the circle.", steps=["Look at each shape.", "Find the round one.", "Circle it."], point="A circle is round with no corners.",
+        ell="Frame: “This is a circle.”", tier2="Trace real shapes.", watch="Circling the square. Response: “Does it have corners?”",
+        tools=[{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "hideNames": True}],
+        support=dict(concrete=["Give a square, triangle and circle block.", "Feel for corners.", "No corners: circle."], visual=["Dot each corner. No dots: circle."],
+                     say="“A circle is round.”", tools=[{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["vertices"]}])),
+    _gd(intro="In this box we find the smaller number.", steps=["Read 16 and 12.", "Both have 1 ten. Compare the ones: 6 and 2.", "Circle 12."],
+        point="12 comes before 16 when we count, so 12 is smaller.", ell="Frame: “12 is smaller than 16.”", tier2="Find both on a number track.",
+        watch="Circling 16. Response: “Which comes first when we count?”", tools=[{"k": "compare", "a": 16, "b": 12}],
+        support=dict(concrete=["Make 16 and 12 with a full ten frame and loose counters.", "Compare the loose counters: 6 and 2.", "12 has fewer: it is smaller."],
+                     visual=["Ring 12 and 16 on a track.", "12 comes first."], say="“12 is smaller than 16.”",
+                     tools=[{"k": "compare", "a": 16, "b": 12}, {"k": "numbertrack", "from": 10, "to": 17}])),
+    _gd(intro="In this box we count in 10s.", steps=["Read 10, 20, 30.", "Add 1 more ten.", "Write 40."], point="Counting in 10s adds a whole ten each time: 30 and 10 more is 40.",
+        ell="Frame: “After 30 comes 40.”", tier2="Put out ten rods one at a time.", watch="Writing 31. Response: “1 more ten, not 1 more one.”",
+        tools=[{"k": "hundred", "window": [1, 50], "shade": [10, 20, 30]}],
+        support=dict(concrete=["Put out 3 ten rods: 10, 20, 30.", "Add 1 more rod: 40."], visual=["Point down the 10s column of a hundred square.", "The next one: 40."],
+                     say="“10, 20, 30, 40.”", tools=[{"k": "bundles", "tens": 4, "ones": 0}, {"k": "hundred", "window": [1, 50], "shade": [10, 20, 30]}])),
+]

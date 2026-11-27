@@ -22,10 +22,11 @@
 <div id="sheet"></div>
 <div id="notes"></div>
 <div id="more"></div>
-<div id="guide"><div class="gh"><span id="guideTitle">Guide D</span><button id="guideX" title="Hide Guide D (G)">✕</button></div><div class="gb" id="guideBody"></div><div class="gsrc" id="guideSrc"></div></div>
+<div id="guide"><div class="gh"><span id="guideTitle">Guide D</span><span class="gpos" title="Where the guide goes"><button data-p="side" title="Guide at the side">◧</button><button data-p="top" title="Guide at the top">⬒</button><button data-p="bottom" title="Guide at the bottom">⬓</button></span><button id="guideX" title="Hide Guide D (G)">✕</button></div><div class="gb" id="guideBody"></div><div class="gsrc" id="guideSrc"></div></div>
 <div id="fbm"><div class="box">
-  <h3>💬 Feedback on this lesson</h3><div class="where" id="fbWhere"></div>
-  <label>What kind?<select id="fbKind"><option>Wrong answer or mistake</option><option>Picture or layout</option><option>Too hard / too easy</option><option>Wording or language</option><option>Idea to improve</option><option>Other</option></select></label>
+  <h3>💬 Feedback</h3><div class="where" id="fbWhere"></div>
+  <div id="fbOn"><label class="fbon"><input type="checkbox" id="fbOnChk" checked> <span>Feedback on: <b id="fbOnLabel"></b></span></label><div id="fbOnText"></div><div id="fbOnTool"></div></div>
+  <div class="fbtags" id="fbTags" role="group" aria-label="What kind?"><button type="button" data-t="Too hard">Too hard</button><button type="button" data-t="Too easy">Too easy</button><button type="button" data-t="Mistake/error">Mistake / error</button><button type="button" data-t="Tool problem">Tool problem</button><button type="button" data-t="Wording">Wording</button><button type="button" data-t="Other">Other</button></div>
   <label>Your note<textarea id="fbText" placeholder="What should change? Be as specific as you can."></textarea></label>
   <label id="fbNameRow">Your name<input id="fbName" placeholder="So we can ask you about it"></label>
   <div class="row"><button id="fbCancel">Cancel</button><button class="go" id="fbSend">Send</button></div><div class="msg" id="fbMsg"></div>
@@ -69,18 +70,40 @@
   const load = (k, d) => { try { const v = localStorage.getItem(DECK + ':' + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } };
   let strokes = load('ink', {}), pieces = load('pieces', {}), sheetInk = load('sheet', {});
   // pencil size: thin / medium / thick, for the pen, highlighter and eraser; remembered across every lesson in this browser
-  const SIZES = { pen: [3, 6, 12], hl: [18, 28, 44], eraser: [12, 22, 40] };
+  const SIZES = { pen: [4, 8, 14], hl: [20, 32, 48], eraser: [16, 28, 48] };
   let size = (() => { try { const v = +localStorage.getItem('awsajPlayer:penSize'); return v >= 0 && v <= 2 && localStorage.getItem('awsajPlayer:penSize') !== null ? v : 1; } catch (e) { return 1; } })();
   const toast = t => { const el = $('toast'); el.textContent = t; el.style.display = 'block'; clearTimeout(toast.t); toast.t = setTimeout(() => el.style.display = 'none', 3200); };
   document.title = (L.title || 'Lesson') + (L.gradeName ? ' · ' + L.gradeName : '');
 
+  /* ---------- the one teacher guide: at the side, the top or the bottom (⚙ or the guide's own buttons; remembered) ---------- */
+  let guidePos = (() => { try { const v = localStorage.getItem('awsajPlayer:guidePos'); return ['side', 'top', 'bottom'].includes(v) ? v : 'side'; } catch (e) { return 'side'; } })();
+  // the room the open guide takes: w at the side, top / bottom as a band (px, gaps included)
+  function guideBox() {
+    if (!document.body.classList.contains('guideopen')) return { w: 0, top: 0, bottom: 0, pos: guidePos };
+    if (guidePos === 'side') return { w: Math.min(330, window.innerWidth * 0.28) + 10, top: 0, bottom: 0, pos: guidePos };
+    const h = Math.round(Math.max(150, Math.min(270, window.innerHeight * 0.27))) + 8;
+    return { w: 0, top: guidePos === 'top' ? h : 0, bottom: guidePos === 'bottom' ? h : 0, pos: guidePos };
+  }
+  function placeGuide() {
+    const B = document.body, G = guideBox();
+    ['side', 'top', 'bottom'].forEach(k => B.classList.toggle('gpos-' + k, guidePos === k));
+    B.style.setProperty('--gband', (G.top || G.bottom) + 'px');
+    document.querySelectorAll('#guide .gpos button').forEach(b => b.classList.toggle('on', b.dataset.p === guidePos));
+  }
+  function setGuidePos(v) {
+    if (!['side', 'top', 'bottom'].includes(v)) return;
+    guidePos = v; try { localStorage.setItem('awsajPlayer:guidePos', v); } catch (e) { }
+    placeGuide(); fit(); window.dispatchEvent(new Event('resize'));
+  }
   function fit() {
-    const gOpen = document.body.classList.contains('guideopen');
+    placeGuide();
+    const G = guideBox();
     // the tool column (dock.js, "Side by side") also takes its width off the slide area
     const dockW = window.AwsajDock && window.AwsajDock.reserve ? window.AwsajDock.reserve() : 0;
-    const w = window.innerWidth - (gOpen ? Math.min(330, window.innerWidth * 0.28) + 10 : 0) - dockW, h = window.innerHeight - 64 - ((window.AwsajNav && window.AwsajNav.top) || 0);   // nav.js top bar
+    const w = window.innerWidth - G.w - dockW, h = window.innerHeight - 64 - ((window.AwsajNav && window.AwsajNav.top) || 0) - G.top - G.bottom;   // nav.js top bar
     scale = Math.min(w / 1600, h / 900) * 0.995;
     stage.style.transform = `scale(${scale})`;
+    if (inkReady) sizeInk();
   }
   window.addEventListener('resize', fit); fit();
 
@@ -135,8 +158,46 @@
     if (a) a.hidden = true;
     $('notes').innerHTML = NOTES[cur] || '';   // notes are HTML (stacked fractions)
     pick = -1; slides.forEach(s => s.querySelectorAll('.picked').forEach(x => x.classList.remove('picked')));
-    guideWhole = false; redraw(); renderPieces(); renderGuide(); store('pos', cur);
+    guideWhole = false; fitSlide(slides[cur]); redraw(); renderPieces(); renderGuide(); store('pos', cur);
   }
+  /* the whole problem is always visible: a slide (or a problem box on it) whose content runs past its edge is scaled
+     down to fit (CSS zoom on a wrapper of its flowing content; badges and answers placed absolutely stay where they are) */
+  function zoomWrap(box) {
+    let w = box.querySelector(':scope > .fitz');
+    if (w) return w;
+    const kids = [...box.childNodes].filter(n => n.nodeType !== 1 || (getComputedStyle(n).position !== 'absolute' && n.tagName !== 'TEMPLATE'));
+    if (!kids.length) return null;
+    w = document.createElement('div'); w.className = 'fitz';
+    const cs = getComputedStyle(box);                // keep the box's own layout (a flex row stays a row)
+    if (/flex|grid/.test(cs.display)) ['display', 'flexDirection', 'flexWrap', 'alignItems', 'justifyContent', 'gap', 'gridTemplateColumns', 'textAlign'].forEach(k => { w.style[k] = cs[k]; });
+    if (/flex/.test(cs.display)) { w.style.width = '100%'; w.style.height = '100%'; }
+    box.insertBefore(w, kids[0]); kids.forEach(n => w.appendChild(n));
+    return w;
+  }
+  function fitBox(box, maxH, maxW) {
+    const over = () => box.scrollHeight > maxH() + 3 || box.scrollWidth > maxW() + 3;
+    const old = box.querySelector(':scope > .fitz'); if (old) old.style.zoom = '';
+    if (!over()) return;
+    const w = zoomWrap(box); if (!w) return;
+    let k = 1;
+    for (let n = 0; n < 6 && over() && k > 0.35; n++) {
+      k *= Math.max(0.6, Math.min(maxH() / box.scrollHeight, maxW() / box.scrollWidth, 0.98)); w.style.zoom = k;
+    }
+  }
+  function fitSlide(sec) {
+    if (!sec || !sec.classList.contains('on')) return;
+    try {
+      sec.querySelectorAll(PROB_SEL).forEach(c => fitBox(c, () => c.clientHeight, () => c.clientWidth));
+      // the slide itself: everything inside 1600 × 900
+      const bottom = () => { const t = sec.getBoundingClientRect(), k = t.height / 900 || 1; let m = 0;
+        sec.querySelectorAll(':scope > .fitz > *, :scope > *:not(.fitz):not(template)').forEach(e => { const r = e.getBoundingClientRect(); if (r.height) m = Math.max(m, (r.bottom - t.top) / k); }); return m; };
+      const w0 = sec.querySelector(':scope > .fitz'); if (w0) w0.style.zoom = '';
+      let b = bottom();
+      if (b > 902) { const w = zoomWrap(sec); let k = 1;
+        for (let n = 0; n < 6 && b > 902 && k > 0.4; n++) { k *= Math.max(0.6, Math.min(0.98, 890 / b)); w.style.zoom = k; b = bottom(); } }
+    } catch (e) { }
+  }
+
 
   /* ---------- You Do pop-up: one problem, big, for the whole class ---------- */
   // Click a problem on the You Do slide (or pick it with ▲ ▼ and press ⤢ or Enter). The pen works on it, with its own ink.
@@ -178,38 +239,117 @@
   popHead.querySelector('.ypp').onclick = () => stepPop(-1);
   popHead.querySelector('.ypf').onclick = () => stepPop(1);
 
-  /* ---------- slide ink ---------- */
+  /* ---------- ink: pen, highlighter, eraser (finger, stylus or mouse; built for a Promethean touch board) ----------
+     Pointer Events with pointer capture and coalesced points (smooth lines), touch-action:none on the canvas while a pen
+     tool is on (no page scroll or zoom), palm rejection (one drawing pointer at a time; a stylus beats a finger; a finger
+     right after the stylus, or a big contact patch, is ignored; two fingers on the student sheet scroll it).
+     Each canvas keeps its logical size (slides 1600 × 900, sheet pages 1240 wide) and draws at the screen's real
+     resolution (devicePixelRatio); a resize redraws every stroke from its points, so no ink is lost. */
   const inkKey = () => pop >= 0 ? cur + ':y' + pop : cur;      // the You Do pop-up has its own ink for each problem
-  function redraw() { ctx.clearRect(0, 0, 1600, 900); (strokes[inkKey()] || []).forEach(s => drawStroke(ctx, s)); }
-  function drawStroke(c, s) {
-    if (!s.p.length) return;
+  ink._lw = 1600; ink._lh = 900;
+  var inkReady = false;
+  function DPR() { return Math.min(3, window.devicePixelRatio || 1); }
+  function sizeCanvas(cv) {                 // backing store = its size on screen × devicePixelRatio (capped)
+    const r = cv.getBoundingClientRect(); if (!r.width || !r.height) return false;
+    const k = Math.min(DPR(), 4096 / r.width), W = Math.round(r.width * k), Hh = Math.round(r.height * k);
+    if (cv.width === W && cv.height === Hh) return false;
+    cv.width = W; cv.height = Hh; return true;
+  }
+  function paint(cv, list) {
+    const c = cv.getContext('2d'); c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, cv.width, cv.height);
+    c.setTransform(cv.width / cv._lw, 0, 0, cv.height / cv._lh, 0, 0);
+    (list || []).forEach(s => drawStroke(c, s));
+  }
+  function redraw() { paint(ink, strokes[inkKey()]); }
+  function sizeInk() { if (sizeCanvas(ink)) redraw(); }
+  function drawStroke(c, s, from) {
+    const P = s.p; if (!P.length) return;
     c.save(); c.lineCap = 'round'; c.lineJoin = 'round';
     c.strokeStyle = s.c; c.lineWidth = s.w; c.globalAlpha = s.hl ? 0.35 : 1;
-    c.beginPath(); c.moveTo(s.p[0][0], s.p[0][1]); s.p.forEach(q => c.lineTo(q[0], q[1]));
-    if (s.p.length === 1) c.lineTo(s.p[0][0] + 0.1, s.p[0][1]);
+    c.beginPath();
+    if (P.length < 3) { c.moveTo(P[0][0], P[0][1]); c.lineTo((P[1] || P[0])[0] + (P.length === 1 ? 0.1 : 0), (P[1] || P[0])[1]); }
+    else {                                       // smooth: quadratic curves through the midpoints
+      const i0 = Math.max(1, from || 1);
+      const m = (a, b) => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+      const st = i0 === 1 ? P[0] : m(P[i0 - 1], P[i0]); c.moveTo(st[0], st[1]);
+      for (let i = i0; i < P.length - 1; i++) { const q = m(P[i], P[i + 1]); c.quadraticCurveTo(P[i][0], P[i][1], q[0], q[1]); }
+      c.lineTo(P[P.length - 1][0], P[P.length - 1][1]);
+    }
     c.stroke(); c.restore();
   }
   function newStroke(p, k) { return { c: tool === 'hl' ? '#ffd400' : color, w: (tool === 'hl' ? SIZES.hl : SIZES.pen)[size] * k, hl: tool === 'hl', p: [p] }; }
   const hit = (list, p, r) => list.filter(s => !s.p.some(q => Math.hypot(q[0] - p[0], q[1] - p[1]) < r));
+  let penAt = -1e9;                            // last time a stylus touched any canvas (a finger soon after is a palm)
   function bindInk(cv, getList, setList, redrawFn, k, save) {
-    let drawing = null;
-    const pos = e => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) * cv.width / r.width, (e.clientY - r.top) * cv.height / r.height]; };
+    let drawing = null, act = null, raf = 0, drawn = 0;
+    const fingers = new Map();                // touch pointers down now (two on the sheet: scroll it)
+    const pos = e => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) * cv._lw / r.width, (e.clientY - r.top) * cv._lh / r.height]; };
+    const isPalm = e => e.pointerType === 'touch' && (performance.now() - penAt < 1500 || (e.width > 60 && e.height > 60));
+    const frame = () => {                     // draw what is new since the last frame (the highlighter redraws, so it stays even)
+      raf = 0; if (!drawing || drawing.erase) return;
+      if (drawing.hl || drawing.p.length < 3) { redrawFn(); drawn = drawing.p.length - 1; return; }
+      const c = cv.getContext('2d'); c.setTransform(cv.width / cv._lw, 0, 0, cv.height / cv._lh, 0, 0);
+      const from = Math.max(1, drawn - 1); drawStroke(c, { c: drawing.c, w: drawing.w, hl: false, p: drawing.p.slice(from - 1) }, 1); drawn = drawing.p.length - 1;
+    };
+    const cancel = () => { if (drawing && !drawing.erase) { setList(getList().filter(s => s !== drawing)); redrawFn(); } drawing = null; act = null; };
     cv.addEventListener('pointerdown', e => {
-      cv.setPointerCapture(e.pointerId); const p = pos(e);
+      if (tool === 'point') return;
+      e.preventDefault();
+      if (e.pointerType === 'pen') penAt = performance.now();
+      if (e.pointerType === 'touch') {
+        fingers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+        if (fingers.size >= 2) {                // two fingers: no drawing; on the sheet they scroll it
+          if (act && act.type === 'touch' && drawing && !drawing.erase && drawing.p.length < 12) cancel();
+          return;
+        }
+        if (isPalm(e)) return;
+      }
+      if (act) {
+        if (act.type === 'pen' || e.pointerType !== 'pen') return;   // one pointer at a time; a stylus takes over from a finger
+        cancel();
+      }
+      try { cv.setPointerCapture(e.pointerId); } catch (x) { }
+      act = { id: e.pointerId, type: e.pointerType, t: performance.now() };
+      const p = pos(e);
       if (tool === 'eraser') { setList(hit(getList(), p, SIZES.eraser[size] * k)); redrawFn(); drawing = { erase: true }; return; }
-      drawing = newStroke(p, k); const l = getList(); l.push(drawing); setList(l); onDraw(cv);
+      drawing = newStroke(p, k); drawn = 0; const l = getList(); l.push(drawing); setList(l); onDraw(cv); frame();
     });
     cv.addEventListener('pointermove', e => {
-      if (!drawing) return; const p = pos(e);
-      if (drawing.erase) { const l = getList(), n = hit(l, p, SIZES.eraser[size] * k); if (n.length !== l.length) { setList(n); redrawFn(); } return; }
-      drawing.p.push(p); redrawFn();
+      if (e.pointerType === 'pen') penAt = performance.now();
+      if (e.pointerType === 'touch' && fingers.has(e.pointerId)) {
+        const f = fingers.get(e.pointerId), dx = e.clientX - f.x, dy = e.clientY - f.y; f.x = e.clientX; f.y = e.clientY;
+        if (fingers.size >= 2) { const sc = cv.closest('#sheet'); if (sc) { sc.scrollTop -= dy / fingers.size; sc.scrollLeft -= dx / fingers.size; } return; }
+      }
+      if (!drawing || !act || e.pointerId !== act.id) return;
+      e.preventDefault();
+      const evs = e.getCoalescedEvents ? e.getCoalescedEvents() : []; (evs.length ? evs : [e]).forEach(ev => {
+        const p = pos(ev);
+        if (drawing.erase) { const l = getList(), n = hit(l, p, SIZES.eraser[size] * k); if (n.length !== l.length) { setList(n); redrawFn(); } return; }
+        const q = drawing.p[drawing.p.length - 1]; if (Math.abs(q[0] - p[0]) + Math.abs(q[1] - p[1]) >= 0.6) drawing.p.push([Math.round(p[0] * 10) / 10, Math.round(p[1] * 10) / 10]);
+      });
+      if (!drawing.erase && !raf) raf = requestAnimationFrame(frame);
     });
-    const end = () => { if (drawing) { drawing = null; save(); } };
+    const end = e => {
+      if (e.pointerType === 'touch') fingers.delete(e.pointerId);
+      if (e.pointerType === 'pen') penAt = performance.now();
+      if (!act || e.pointerId !== act.id) return;
+      if (raf) { cancelAnimationFrame(raf); raf = 0; }
+      if (drawing && !drawing.erase) redrawFn();
+      act = null; if (drawing) { drawing = null; save(); }
+    };
     cv.addEventListener('pointerup', end); cv.addEventListener('pointercancel', end);
+    cv.addEventListener('lostpointercapture', e => { if (act && e.pointerId === act.id) end(e); });
+    // no long-press menu, no browser gestures on the ink
+    cv.addEventListener('contextmenu', e => { if (tool !== 'point') e.preventDefault(); });
+    cv.addEventListener('touchstart', e => { if (tool !== 'point') e.preventDefault(); }, { passive: false });
+    cv.addEventListener('touchmove', e => { if (tool !== 'point') e.preventDefault(); }, { passive: false });
   }
   bindInk(ink, () => strokes[inkKey()] || [], l => strokes[inkKey()] = l, redraw, 1, () => store('ink', strokes));
+  inkReady = true;
   let lastSheetPage = 0;
   function onDraw(cv) { if (cv.dataset.page) lastSheetPage = +cv.dataset.page; }
+  // no pinch zoom or double-tap zoom of the whole page while a pen tool is on (Safari gestures too)
+  ['gesturestart', 'gesturechange'].forEach(ev => document.addEventListener(ev, e => { if (tool !== 'point') e.preventDefault(); }, { passive: false }));
 
   /* ---------- tools ---------- */
   function setTool(t) {
@@ -217,6 +357,8 @@
     document.querySelectorAll('[data-tool]').forEach(b => b.classList.toggle('on', b.dataset.tool === t));
     ink.classList.toggle('active', t !== 'point');
     document.querySelectorAll('.spage canvas.sink').forEach(c => c.classList.toggle('active', t !== 'point'));
+    document.body.classList.toggle('inking', t !== 'point');
+    if (typeof syncPal === 'function') syncPal();
   }
   document.querySelectorAll('[data-tool]').forEach(b => b.onclick = () => setTool(b.dataset.tool));
   document.querySelectorAll('.sw').forEach(b => b.onclick = () => {
@@ -226,10 +368,44 @@
     size = Math.max(0, Math.min(2, n));
     try { localStorage.setItem('awsajPlayer:penSize', String(size)); } catch (e) { }
     document.querySelectorAll('.sz').forEach(b => b.classList.toggle('on', +b.dataset.sz === size));
-    if (tool === 'point') setTool('pen');
+    if (tool === 'point') setTool('pen'); else if (typeof syncPal === 'function') syncPal();
   }
   document.querySelectorAll('.sz').forEach(b => b.onclick = () => setSize(+b.dataset.sz));
   document.querySelectorAll('.sz').forEach(b => b.classList.toggle('on', +b.dataset.sz === size));
+  /* big pen palette for a touch board (every button 60 px): on a touch screen it is always there (folded to one ✏️ while
+     the pointer is on); with a mouse it shows while a pen tool is on. ⇆ moves it to the other side (remembered). */
+  var pal = document.createElement('div'); pal.id = 'penpal';
+  const PCOL = ['#111111', '#1F5FA8', '#C0392B', '#2E7D32'];
+  pal.innerHTML = `<button data-p="point" title="Pointer: stop drawing (Esc)">👆</button><button data-p="pen" title="Pen (P)">✏️</button>
+<button data-p="hl" title="Highlighter (H)">🖍</button><button data-p="eraser" title="Eraser (E)">🧽</button>` +
+    PCOL.map(c => `<button class="pc" data-c="${c}" title="Pen color" style="--c:${c}"><i></i></button>`).join('') +
+    `<button data-p="size" title="Pen size: thin, medium, thick ([ and ])"><i class="psz"></i></button><button data-p="undo" title="Undo (Ctrl+Z)">↶</button>
+<button data-p="clear" title="Clear the ink here">🗑</button><button data-p="flip" title="Move this palette to the other side">⇆</button>`;
+  document.body.appendChild(pal);
+  const touchy = () => { try { return matchMedia('(any-pointer: coarse)').matches || navigator.maxTouchPoints > 0; } catch (e) { return false; } };
+  var palSide = (() => { try { return localStorage.getItem('awsajPlayer:palSide') === 'r' ? 'r' : 'l'; } catch (e) { return 'l'; } })();
+  function syncPal() {
+    if (!pal) return;
+    const on = tool !== 'point';
+    pal.classList.toggle('show', on || touchy()); pal.classList.toggle('folded', !on); pal.classList.toggle('right', palSide === 'r');
+    pal.querySelectorAll('[data-p]').forEach(b => b.classList.toggle('on', b.dataset.p === tool));
+    pal.querySelectorAll('.pc').forEach(b => b.classList.toggle('on', b.dataset.c === color && tool === 'pen'));
+    const s = pal.querySelector('.psz'); if (s) { const d = [8, 14, 22][size]; s.style.width = s.style.height = d + 'px'; }
+  }
+  pal.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    if (b.dataset.c) { document.querySelector(`#bar .sw[data-col="${b.dataset.c}"]`).click(); return syncPal(); }
+    const a = b.dataset.p;
+    if (a === 'size') setSize((size + 1) % 3);
+    else if (a === 'undo') $('undo').click();
+    else if (a === 'clear') $('clear').click();
+    else if (a === 'flip') { palSide = palSide === 'r' ? 'l' : 'r'; try { localStorage.setItem('awsajPlayer:palSide', palSide); } catch (x) { } }
+    else setTool(a);
+    syncPal();
+  });
+  pal.addEventListener('pointerdown', e => e.stopPropagation());
+  window.addEventListener('pointerdown', e => { if (e.pointerType === 'touch' && !pal.classList.contains('show')) syncPal(); }, true);
+  syncPal();
   $('undo').onclick = () => {
     if (mode === 'sheet') { (sheetInk[lastSheetPage] || []).pop(); redrawSheetPage(lastSheetPage); store('sheet', sheetInk); }
     else { (strokes[inkKey()] || []).pop(); redraw(); store('ink', strokes); }
@@ -371,32 +547,74 @@
     });
   }
 
-  /* ---------- floating panels and the tool library ---------- */
+  /* ---------- floating panels and the tool library ----------
+     A tool window (.panel): drag its title bar (or its frame) to MOVE it; it never changes size while dragged.
+     Resize only with the round ⇲ handle at its bottom-right corner (or A− / A+). The window is always kept on screen,
+     so its ✕ and the other title-bar buttons can always be reached, at any screen size or zoom.
+     💬 on the title bar sends feedback about this tool and the problem it was opened for (lesson, slide, problem, tool, values). */
   let pz = 0;
+  let toolCtx = null;                         // the tool being opened (key and set-up values), for its window's 💬
+  const NAV_TOP = () => (window.AwsajNav && window.AwsajNav.top && !document.body.classList.contains('dock-zoom')) ? window.AwsajNav.top : 0;
+  // the screen area a tool window may use: below the top bar, above the toolbar
+  function panelArea() { return { l: 4, t: NAV_TOP() + 4, r: window.innerWidth - 4, b: window.innerHeight - 64 - 4 }; }
+  // keep a window on screen: never wider or taller than the screen (its body scrolls instead), title bar always visible
+  function keepIn(p) {
+    if (!p || !p.isConnected || p.dataset.docked === '1') return;
+    const A = panelArea(), body = p.querySelector('.pb2');
+    p.style.maxWidth = (A.r - A.l) + 'px'; p.style.maxHeight = (A.b - A.t) + 'px';
+    if (body) { const hh = (p.querySelector('.ph') || {}).offsetHeight || 36; body.style.maxHeight = Math.max(60, A.b - A.t - hh - 4) + 'px'; }
+    const r = p.getBoundingClientRect();
+    let x = p.offsetLeft, y = p.offsetTop;
+    if (r.right > A.r) x -= r.right - A.r; if (x < A.l) x = A.l;
+    if (r.bottom > A.b) y -= r.bottom - A.b; if (y < A.t) y = A.t;
+    p.style.left = Math.round(x) + 'px'; p.style.top = Math.round(y) + 'px';
+  }
+  window.addEventListener('resize', () => document.querySelectorAll('body > .panel').forEach(keepIn));
   function panel(id, title, bodyFn, x, y) {
     let p = $(id);
     if (p) { p.remove(); return; }
     p = document.createElement('div'); p.className = 'panel'; p.id = id;
-    p.style.left = ((x || 80) + 30 * (pz % 5)) + 'px'; p.style.top = ((y || 70) + 30 * (pz % 5)) + 'px'; p.style.zIndex = 40 + (++pz);
-    p.innerHTML = `<div class="ph"><span>${title}</span><span><button class="zm" title="Smaller">A−</button><button class="zp" title="Bigger">A+</button><button class="sm" title="Fold">▾</button><button class="x">✕</button></span></div><div class="pb2"></div><b class="rz" title="Drag to resize"></b>`;
+    p.style.left = ((x || 80) + 30 * (pz % 5)) + 'px'; p.style.top = ((y || 70) + 30 * (pz % 5)) + 'px'; p.style.zIndex = 45 + (++pz);
+    p.innerHTML = `<div class="ph"><span class="pt">${title}</span><span class="pbtns"><button class="pfb" title="Feedback on this tool and problem">💬</button><button class="zm" title="Smaller">A−</button><button class="zp" title="Bigger">A+</button><button class="sm" title="Fold">▾</button><button class="x" title="Close">✕</button></span></div><div class="pb2"></div><b class="rz" title="Drag to make the tool bigger or smaller">⇲</b>`;
+    if (toolCtx) { p.dataset.tool = toolCtx.k; p._tool = toolCtx; }
     document.body.appendChild(p);
     const body = p.querySelector('.pb2');
     bodyFn(body);
     let z = PANEL_ZOOM[id] || 1;
     const setZ = v => { z = Math.max(0.5, Math.min(3, v)); body.style.zoom = z; PANEL_ZOOM[id] = z; };
     setZ(z);
-    p.querySelector('.zm').onclick = () => setZ(z / 1.2);
-    p.querySelector('.zp').onclick = () => setZ(z * 1.2);
+    p.querySelector('.zm').onclick = () => { setZ(z / 1.2); keepIn(p); };
+    p.querySelector('.zp').onclick = () => { setZ(z * 1.2); keepIn(p); };
+    // resize: only the corner handle
     const prz = p.querySelector('.rz'); let pr;
-    prz.addEventListener('pointerdown', e => { prz.setPointerCapture(e.pointerId); pr = { x: e.clientX, w: p.offsetWidth, z }; e.preventDefault(); });
-    prz.addEventListener('pointermove', e => { if (pr) setZ(pr.z * (pr.w + e.clientX - pr.x) / pr.w); });
-    prz.addEventListener('pointerup', () => pr = null);
+    prz.addEventListener('pointerdown', e => { e.stopPropagation(); e.preventDefault(); prz.setPointerCapture(e.pointerId); pr = { x: e.clientX, y: e.clientY, w: p.offsetWidth, h: p.offsetHeight, z }; });
+    prz.addEventListener('pointermove', e => { if (!pr) return; const k = Math.max((pr.w + e.clientX - pr.x) / pr.w, (pr.h + e.clientY - pr.y) / pr.h); setZ(pr.z * k); });
+    const rzEnd = () => { if (pr) { pr = null; keepIn(p); } };
+    prz.addEventListener('pointerup', rzEnd); prz.addEventListener('pointercancel', rzEnd);
     p.querySelector('.x').onclick = () => p.remove();
-    p.querySelector('.sm').onclick = () => { const b = p.querySelector('.pb2'); b.style.display = b.style.display === 'none' ? '' : 'none'; };
-    const h = p.querySelector('.ph'); let sx, sy, ox, oy;
-    h.addEventListener('pointerdown', e => { if (e.target.tagName === 'BUTTON') return; h.setPointerCapture(e.pointerId); sx = e.clientX; sy = e.clientY; ox = p.offsetLeft; oy = p.offsetTop; p.style.zIndex = 40 + (++pz); });
-    h.addEventListener('pointermove', e => { if (sx === undefined) return; p.style.left = ox + e.clientX - sx + 'px'; p.style.top = oy + e.clientY - sy + 'px'; });
-    h.addEventListener('pointerup', () => sx = undefined);
+    p.querySelector('.sm').onclick = () => { body.style.display = body.style.display === 'none' ? '' : 'none'; keepIn(p); };
+    p.querySelector('.pfb').onclick = e => { e.stopPropagation(); openFb({ tool: p._tool || { k: p.dataset.tool || id.replace(/^p-/, '') }, title: p.querySelector('.pt').textContent }); };
+    // move: drag the title bar, or the window's frame (its border and padding); the size never changes while moving
+    let sx, sy, ox, oy, mv = null;
+    const startMove = e => {
+      if (e.button > 0 || (e.target.closest && e.target.closest('button, input, select, textarea, a, .rz'))) return;
+      const onBar = e.target.closest && e.target.closest('.ph');
+      if (!onBar && e.target !== p && e.target !== body) return;      // inside the tool: the tool's own clicks and drags
+      if (p.dataset.docked === '1' && window.AwsajDock) { window.AwsajDock.undock(p, e); }
+      e.preventDefault(); p.setPointerCapture(e.pointerId); mv = e.pointerId;
+      sx = e.clientX; sy = e.clientY; ox = p.offsetLeft; oy = p.offsetTop; p.style.zIndex = 45 + (++pz); p.classList.add('moving');
+    };
+    p.addEventListener('pointerdown', startMove);
+    p.addEventListener('pointermove', e => {
+      if (mv !== e.pointerId) return;
+      const A = panelArea(), w = p.offsetWidth, hb = (p.querySelector('.ph') || p).offsetHeight;
+      p.style.left = Math.max(A.l - w + 120, Math.min(A.r - 120, ox + e.clientX - sx)) + 'px';
+      p.style.top = Math.max(A.t, Math.min(A.b - hb, oy + e.clientY - sy)) + 'px';
+    });
+    const endMove = e => { if (mv !== e.pointerId) return; mv = null; p.classList.remove('moving'); keepIn(p); };
+    p.addEventListener('pointerup', endMove); p.addEventListener('pointercancel', endMove);
+    if (window.ResizeObserver) new ResizeObserver(() => { if (mv == null && !pr) keepIn(p); }).observe(p);
+    keepIn(p);
   }
   const PANEL_ZOOM = {};
   /* ---------- tools opened already set up with a problem's numbers ----------
@@ -470,7 +688,12 @@
   /* number line: cfg from, to, step, labels ("all" | "ends" | "none" | [values]), marks ([values] or {at, show:"?", label, answer}),
      jumps ([[from, to, "label", answer?]], shown one at a time), open (no ticks), den (fraction ticks), decimals (places) */
   function numberLine(raw) {
-    const c = cfgOf(raw), C = c || {}, W = 1000;
+    const c = cfgOf(raw), W = 1000;
+    let C = c || {};
+    // mark: one mark (another name for marks); step "1/4" (a unit fraction) draws fraction ticks, as den 4 does
+    if (C.marks == null && C.mark != null) C = Object.assign({}, C, { marks: [C.mark] });
+    const sf = typeof C.step === 'string' && C.step.trim().match(/^1\s*\/\s*(\d+)$/);
+    if (sf && C.den == null) C = Object.assign({}, C, { den: +sf[1] });
     const D0 = int(C.den, 0), frac = D0 >= 2, open = !!C.open;
     const jumps = (Array.isArray(C.jumps) ? C.jumps : []).filter(j => Array.isArray(j))
       .map(j => ({ a: parseNum(j[0]), b: parseNum(j[1]), t: j[2] == null ? '' : String(j[2]), ans: j[3] }))
@@ -478,6 +701,10 @@
     const marks = (Array.isArray(C.marks) ? C.marks : C.marks == null ? [] : [C.marks])
       .map(m => m && typeof m === 'object' ? { v: parseNum(m.at), q: m.show === '?', t: m.label, ans: m.answer } : { v: parseNum(m) })
       .filter(m => Number.isFinite(m.v));
+    // answers [..] go to the "?" marks in order; answer goes to the only "?" mark
+    const qm = marks.filter(m => m.q);
+    qm.forEach((m, i) => { if (m.ans == null && Array.isArray(C.answers) && C.answers[i] != null) m.ans = C.answers[i]; });
+    if (qm.length === 1 && qm[0].ans == null && C.answer != null && !jumps.some(j => j.t === '?')) qm[0].ans = C.answer;
     const setVals = Array.isArray(C.labels) ? nums(C.labels) : null;
     const vs = jumps.reduce((l, j) => l.concat([j.a, j.b]), []).concat(marks.map(m => m.v), setVals || []);
     let a0 = c ? num(C.from, NaN) : 0, z0 = c ? num(C.to, NaN) : 50;
@@ -570,6 +797,14 @@
           const r = rev.has(k);
           let s = `<g data-q="${k}" style="cursor:pointer"><rect x="${cx - w / 2}" y="${y}" width="${w}" height="${h}" rx="8" fill="${r ? '#e6f4ea' : '#fff7d6'}" stroke="${r ? '#1E7B34' : '#C0392B'}" stroke-width="3"${r ? '' : ' stroke-dasharray="8 5"'}/>`;
           if (!r) s += `<text x="${cx}" y="${y + h / 2 + 12}" font-size="34" font-weight="700" text-anchor="middle" fill="#C0392B">?</text>`;
+          else if (ans != null && /^[+−-]?\s*(\d+\s+)?\d+\/\d+$/.test(String(ans).trim())) {
+            // a fraction answer is drawn stacked (sign and whole number, then numerator over denominator)
+            const m = String(ans).trim().match(/^([+−-]?)\s*(?:(\d+)\s+)?(\d+)\/(\d+)$/), pre = m[1] + (m[2] || ''), F = Math.min(20, (h - 8) / 2.3);
+            const fw = Math.max(m[3].length, m[4].length) * F * 0.62 + 8, pw = pre ? pre.length * 17 + 4 : 0, x0 = cx - (pw + fw) / 2, fx = x0 + pw + fw / 2, cy = y + h / 2;
+            if (pre) s += `<text x="${x0}" y="${cy + 10}" font-size="28" font-weight="700" fill="#1E7B34">${esc(pre)}</text>`;
+            s += `<text x="${fx}" y="${cy - 4}" font-size="${F}" font-weight="700" text-anchor="middle" fill="#1E7B34">${m[3]}</text><line x1="${fx - fw / 2 + 2}" y1="${cy}" x2="${fx + fw / 2 - 2}" y2="${cy}" stroke="#1E7B34" stroke-width="2.5"/>` +
+              `<text x="${fx}" y="${cy + F + 1}" font-size="${F}" font-weight="700" text-anchor="middle" fill="#1E7B34">${m[4]}</text>`;
+          }
           else if (ans != null) s += `<text x="${cx}" y="${y + h / 2 + 11}" font-size="30" font-weight="700" text-anchor="middle" fill="#1E7B34">${esc(ans)}</text>`;
           else s += L.svg(cx, y + 4, '#1E7B34');
           return s + '</g>';
@@ -693,10 +928,18 @@
     }],
     numberline: ['📏 Number line', cfg => numberLine(cfg)],
     tenframe: ['🔟 Ten frame', cfg => {
-      const c = cfgOf(cfg); if (!c) return addPiece('tenframe');
+      let c = cfgOf(cfg); if (!c) return addPiece('tenframe');
+      if (c.count == null && c.n != null) c = Object.assign({}, c, { count: c.n });   // n: another name for count
       if (c.five) {
         const f = Array(5).fill(0); for (let i = 0; i < clamp(int(c.count, 0), 0, 5); i++) f[i] = 1;
         return showPieces('tenframe', [Object.assign({ k: 'tenframe', f }, placeAt(330, 70))], 'Five frame: tap a box to put a counter in it');
+      }
+      // more than 2 frames (frames 3, or count over 20): one ten frame per 10, filled in order, 2 frames to a row
+      const nf = Math.max(int(c.frames, 0), Math.ceil(int(c.count, 0) / 10));
+      if (nf > 2 && !Number.isFinite(parseNum(c.count2))) {
+        const k = clamp(nf, 3, 10), tot = clamp(int(c.count, 0), 0, k * 10), o = placeAt(680, Math.ceil(k / 2) * 145), list = [];
+        for (let i = 0; i < k; i++) { const f = Array(10).fill(0); for (let j = 0; j < clamp(tot - i * 10, 0, 10); j++) f[j] = 1; list.push({ k: 'tenframe', f, x: o.x + (i % 2) * 345, y: o.y + Math.floor(i / 2) * 145 }); }
+        return showPieces('tenframe', list, k + ' ten frames: tap a box to put a counter in it');
       }
       const cnt = clamp(int(c.count, 0), 0, 20), has2 = Number.isFinite(parseNum(c.count2));
       const two = int(c.frames, 0) === 2 || has2 || cnt > 10;
@@ -706,8 +949,24 @@
       for (let i = 0; i < q; i++) f[10 + i] = has2 ? 2 : 1;          // a second number gets the other color
       showPieces('tenframe', [Object.assign({ k: 'tenframe', f }, placeAt(330, two ? 290 : 135))], (two ? 'Double ten frame' : 'Ten frame') + ': tap a box to put a counter in it');
     }],
-    rod: ['▮ Ten rod', () => addPiece('rod')],
-    cube: ['▪ One cube', () => addPiece('cube')],
+    // rod: n ten rods side by side; with no cfg one rod, as before
+    rod: ['▮ Ten rod', cfg => {
+      const c = cfgOf(cfg), n = c ? clamp(int(c.n != null ? c.n : c.count, 1), 1, 20) : 0; if (!n) return addPiece('rod');
+      const o = placeAt(n * 44, 280), list = []; for (let i = 0; i < n; i++) list.push({ k: 'rod', x: o.x + i * 44, y: o.y });
+      showPieces('rod', list, n + (n === 1 ? ' ten rod' : ' ten rods'));
+    }],
+    // cube: towers [4, 6] (cube towers side by side), or n / count cubes in one tower; with no cfg one cube, as before
+    cube: ['▪ One cube', cfg => {
+      const c = cfgOf(cfg); if (!c) return addPiece('cube');
+      let tw = nums(c.towers).map(x => clamp(Math.round(x), 0, 20));
+      if (!tw.length) { const n = int(c.n != null ? c.n : c.count, 0); if (n > 0) tw = [clamp(n, 1, 30)]; }
+      if (!tw.length) return addPiece('cube');
+      const S = 28, G = 70, hi = Math.max(1, ...tw), o = placeAt(tw.length * G, hi * S), list = [];
+      tw.forEach((h, i) => { for (let j = 0; j < h; j++) list.push({ k: 'cube', x: o.x + i * G, y: o.y + (hi - 1 - j) * S }); });
+      showPieces('cube', list, tw.length > 1 ? 'Cube towers: ' + tw.join(' and ') : tw[0] + (tw[0] === 1 ? ' cube' : ' cubes'));
+    }],
+    // cubes: the cube towers (towers [4, 6], or n)
+    cubes: ['▪ Cube towers', cfg => TOOLS.cube[1](cfgOf(cfg) ? cfg : { k: 'cubes', towers: [5, 3] })],
     counters: ['🔴 Counter', cfg => {
       const c = cfgOf(cfg); if (!c) return addPiece('red');
       const n = clamp(int(c.n, 10), 1, 100), col = c.color === 'yellow' ? 'yellow' : 'red';
@@ -722,8 +981,14 @@
     pvchart: ['▥ Place value chart', cfg => {
       const c = cfgOf(cfg);
       if (!c) { if (mode === 'sheet') setMode('slides'); (pieces[cur] = pieces[cur] || []).unshift({ k: 'pvchart', x: 380, y: 300 }); store('pieces', pieces); renderPieces(); setTool('point'); return; }
-      const cols = pvCols(c), w = cols.length * pvW(cols.length) + 6, h = 376;
-      showPieces('pvchart', [{ k: 'pvchart', cols, n: pvCounts(cols, c.digits), x: Math.max(20, (1600 - w) / 2), y: Math.max(110, 900 - h - 40) }],
+      const d = c.digits != null ? c.digits : c.n != null ? c.n : c.value, g = pvDigits(d);
+      let cols = pvCols(Object.assign({}, c, { digits: d }));
+      if (g && Array.isArray(c.cols) && c.cols.length) {     // never lose a digit: add the columns the number needs
+        const es = cols.map(pvPlace).filter(Boolean).map(p => p.e), ih = clamp(g.ip.replace(/^0+/, '').length - 1, 0, 6), fl = -Math.min(3, g.fp.length);
+        if (es.length) { const hi = Math.max(ih, ...es), lo = Math.min(fl, ...es); cols = []; for (let e = hi; e >= lo; e--) cols.push(E2C[e]); }
+      }
+      const w = cols.length * pvW(cols.length) + 6, h = 376;
+      showPieces('pvchart', [{ k: 'pvchart', cols, n: pvCounts(cols, d), x: Math.max(20, (1600 - w) / 2), y: Math.max(110, 900 - h - 40) }],
         'Place value chart: tap a column to add a counter, tap a counter to take it away');
     }],
     timer: ['⏱ Timer', () => panel('p-timer', 'Timer', b => {
@@ -736,14 +1001,23 @@
     grid: ['▦ Grid paper', cfg => {
       const c = cfgOf(cfg), C = c ? clamp(int(c.cols, 0), 0, 40) : 0, R = c ? clamp(int(c.rows, 0), 0, 30) : 0;
       if (!C && !R) { paper.className = paper.className === 'grid' ? '' : 'grid'; return; }   // no size: the whole-slide grid paper, on or off
-      const cc = C || 10, rr = R || 10, sq = clamp(Math.floor(Math.min(64, 1300 / cc, 700 / rr)), 20, 64);
-      showPieces('grid', [Object.assign({ k: 'gridp', c: cc, r: rr, sq }, placeAt(cc * sq + 4, rr * sq + 4))], `Grid paper ${cc} × ${rr}: tap a square to shade it`);
+      const cc = C || 10, rr = R || 10, sq = clamp(Math.floor(Math.min(64, 1300 / cc, 700 / rr)), 20, 64), sp = clamp(int(c.split, 0), 0, cc);
+      const sh = []; if (sp && sp < cc) for (let i = 0; i < cc * rr; i++) if (i % cc < sp) sh.push(i);     // split: the first columns shaded
+      showPieces('grid', [Object.assign({ k: 'gridp', c: cc, r: rr, sq, sh }, placeAt(cc * sq + 4, rr * sq + 4))], (c.label ? c.label + ': ' : '') + `Grid paper ${cc} × ${rr}: tap a square to shade it`);
     }],
+    // area tiles: a grid of square tiles to shade (cols, rows; 6 × 4 when not given)
+    areatiles: ['▦ Area tiles', cfg => { const c = cfgOf(cfg) || {}; TOOLS.grid[1](Object.assign({ cols: 6, rows: 4 }, c, { k: 'areatiles' })); }],
     dots: ['⠿ Dot paper', () => { paper.className = paper.className === 'dots' ? '' : 'dots'; }],
   };
   // Lesson-specific tools can be added by a lesson: window.LESSON_TOOLS_EXTRA = { key: [label, fn] }
   Object.assign(TOOLS, window.LESSON_TOOLS_EXTRA || {});
-  window.AwsajPlayer = { panel, addPiece, TOOLS };
+  window.AwsajPlayer = { panel, addPiece, TOOLS, guideBox, setGuidePos, guidePos: () => guidePos, guide: on => toggleGuide(on), currentProblem: () => currentProblem(), feedback: o => openFb(o) };
+  // every tool remembers what opened it (its key and set-up values), so its window's 💬 can say which tool and problem
+  Object.keys(TOOLS).forEach(k => {
+    const f = TOOLS[k][1]; if (typeof f !== 'function' || f._ctx) return;
+    const w = function (cfg) { const prev = toolCtx; toolCtx = { k, cfg: cfgOf(cfg), q: currentProblem() }; try { return f.apply(this, arguments); } finally { toolCtx = prev; } };
+    w._ctx = true; TOOLS[k][1] = w;
+  });
   const lt = $('lessonTools');
   LESSON_TOOLS.forEach(k => { if (!TOOLS[k]) return; const b = document.createElement('button'); b.className = 'lt'; b.textContent = TOOLS[k][0]; b.onclick = TOOLS[k][1]; lt.appendChild(b); });
   // one tidy Tools menu: this lesson's tools first, then the whole library
@@ -761,9 +1035,11 @@
   let sheetLoaded = false, sheetPages = [];
   function redrawSheetPage(i) {
     const pg = sheetPages[i]; if (!pg) return;
-    const c = pg.ctx; c.clearRect(0, 0, pg.cv.width, pg.cv.height);
-    (sheetInk[i] || []).forEach(s => drawStroke(c, s));
+    sizeCanvas(pg.cv); paint(pg.cv, sheetInk[i]);
   }
+  // a sheet page's ink canvas follows its size on screen (sharp at any zoom), redrawing its strokes
+  const pageRO = window.ResizeObserver ? new ResizeObserver(es => es.forEach(en => { const i = sheetPages.findIndex(pg => pg && pg.cv === en.target); if (i >= 0 && sizeCanvas(en.target)) redrawSheetPage(i); })) : null;
+  function watchPage(i) { const pg = sheetPages[i]; if (pg && pageRO) pageRO.observe(pg.cv); }
   function visiblePage() {
     const box = $('sheet').getBoundingClientRect(); const mid = box.top + box.height / 3;
     let best = 0, bd = 1e9;
@@ -809,7 +1085,7 @@
         el.innerHTML = `<span class="plabel">Page ${n} of ${pdf.numPages}</span>`;
         el.appendChild(base); el.appendChild(cv); box.appendChild(el);
         await page.render({ canvasContext: base.getContext('2d'), viewport: vp }).promise;
-        const i = n - 1; sheetPages[i] = { el, cv, ctx: cv.getContext('2d') };
+        const i = n - 1; sheetPages[i] = { el, cv, ctx: cv.getContext('2d') }; cv._lw = vp.width; cv._lh = vp.height; watchPage(i);
         bindInk(cv, () => sheetInk[i] || [], l => sheetInk[i] = l, () => redrawSheetPage(i), 1240 / 1600 * 1.1, () => store('sheet', sheetInk));
         redrawSheetPage(i);
       }
@@ -849,7 +1125,7 @@
       const cv = document.createElement('canvas'); cv.className = 'sink' + (tool !== 'point' ? ' active' : '');
       cv.width = 1240; cv.height = Math.round(1240 * 296.5 / 210); cv.dataset.page = i;
       el.appendChild(f); el.appendChild(cv); box.appendChild(el);
-      sheetPages[i] = { el, cv, ctx: cv.getContext('2d') };
+      sheetPages[i] = { el, cv, ctx: cv.getContext('2d') }; cv._lw = 1240; cv._lh = Math.round(1240 * 296.5 / 210); watchPage(i);
       bindInk(cv, () => sheetInk[i] || [], l => sheetInk[i] = l, () => redrawSheetPage(i), 1240 / 1600 * 1.1, () => store('sheet', sheetInk));
       redrawSheetPage(i);
     });
@@ -939,13 +1215,14 @@
   const STU_RE = /^\s*(“|")?\s*in this (lesson|problem|part)\b/i;
   function noteKind(t) { const k = GKIND.find(g => g[1].test(t.trim())); return k ? k : ['oth', null, t.trim()]; }
   function shapeHost(el) {
-    const top = [], lead = [], tools = [], blocks = []; let part = null;
+    const top = [], lead = [], tools = [], blocks = [], sup = []; let part = null;
     const blockOf = (kind, label) => { let b = blocks.find(x => x.kind === kind && (kind !== 'oth' || x.label === label));
       if (!b) { b = { kind, label, parts: [] }; blocks.push(b); } return b; };
     [...el.childNodes].forEach(n => {
       if (n.nodeType === 3 && !n.textContent.trim()) return;
       if (n.nodeType === 1 && n.matches('.gph, .gqh')) return top.push(n);
       if (n.nodeType === 1 && n.matches('.gtools')) return tools.push(n);
+      if (n.nodeType === 1 && n.matches('.gsupport')) return sup.push(n);       // Visual / concrete support card: last
       if (n.nodeType === 1 && n.tagName === 'H4') {
         const t = n.textContent.trim(), k = noteKind(t);
         const sub = k[0] === 'oth' || GMAIN.test(t) || k[2].toLowerCase() === t.toLowerCase() ? '' : (GSUB[t.toLowerCase()] || t);
@@ -975,6 +1252,7 @@
     lead.forEach(n => el.appendChild(n));
     blocks.filter(b => b.kind !== 'stu').forEach(add);
     tools.forEach(n => el.appendChild(n));
+    sup.forEach(n => el.appendChild(n));
   }
   function shapeNotes(html) {
     const box = document.createElement('div'); box.innerHTML = html;
@@ -1049,8 +1327,10 @@
   function toggleGuide(on) {
     const g = $('guide'); const open = on === undefined ? !g.classList.contains('open') : on;
     g.classList.toggle('open', open); document.body.classList.toggle('guideopen', open); store('guideOpen', open); fit(); renderGuide();
+    window.dispatchEvent(new Event('resize'));
   }
   $('guideBtn').onclick = () => toggleGuide(); $('guideX').onclick = () => toggleGuide(false);
+  document.querySelectorAll('#guide .gpos button').forEach(b => b.onclick = () => setGuidePos(b.dataset.p));
   if (!Object.keys(G).length && !GS.some(Boolean)) $('guideBtn').style.display = 'none';
 
   /* ---------- Extra Practice (the problems that did not fit on the sheet) ----------
@@ -1095,22 +1375,59 @@
     const n = queue().filter(x => x.lesson === L.id).length;
     $('fbCt').innerHTML = n ? `<span class="badge-ct" title="Notes waiting to be sent from this device">${n}</span>` : '';
   }
-  let fbWhere = null;
-  function openFb() {
+  // the problem on screen now: { key (data-q id), label ("You Do 3"), text (the problem's words) } or null
+  function currentProblem() {
+    const nv = window.AwsajNav, toc = (nv && nv.toc) || [];
+    const clip = s => { s = String(s || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(); return s.length > 160 ? s.slice(0, 157) + '…' : s; };
+    if (mode === 'sheet') {
+      if (!sheetQ) return null;
+      const key = sheetQ.q, g = GP[key] || {}; let it = null;
+      toc.forEach(pt => pt.items.forEach(x => { if (!it && (x.key === key || x.sheet === sheetQ)) it = x; }));
+      return { key, label: g.label || (it && it.label) || key, text: clip((it && it.text) || g.intro || ''), page: sheetQ.p + 1 };
+    }
+    const k = pop >= 0 ? pop : pick, part = toc.find(pt => pt.slides.includes(cur));
+    let it = part && (part.items.find(x => x.slide === cur && x.pick != null && x.pick === k) || (k < 0 || part.items.every(x => x.pick == null) ? part.items.find(x => x.slide === cur) : null));
+    if (!it && k >= 0) { const el = probs()[k]; return { key: '', label: secOf(cur) + ' ' + (k + 1), text: clip(el ? el.textContent : '') }; }
+    if (!it) return null;
+    return { key: it.key || '', label: it.label, text: clip(it.text || ((GP[it.key] || {}).intro) || '') };
+  }
+  const cfgText = c => { if (!c) return ''; const o = Object.assign({}, c); delete o.k; delete o.label;
+    return Object.keys(o).map(k => k + ': ' + (typeof o[k] === 'object' ? JSON.stringify(o[k]) : o[k])).join(' · ').slice(0, 300); };
+  let fbWhere = null, fbProb = null, fbTool = null;
+  function openFb(opt) {
+    opt = opt && opt.tool ? opt : null;
     fbWhere = where(); const a = trkAuth();
+    fbTool = opt ? opt.tool : null;
+    fbProb = (fbTool && fbTool.q) || currentProblem();
     $('fbWhere').textContent = (L.gradeName || L.grade || '') + ' · ' + (L.title || '') + ' · ' + fbWhere.label;
+    $('fbOn').style.display = fbProb || fbTool ? '' : 'none';
+    $('fbOnChk').checked = true;
+    $('fbOnLabel').textContent = fbProb ? fbProb.label : (opt ? opt.title : '');
+    $('fbOnText').textContent = fbProb && fbProb.text ? fbProb.text : '';
+    const T = TOOLS[fbTool && fbTool.k];
+    $('fbOnTool').textContent = fbTool ? 'Tool: ' + (T ? T[0].replace(/^\W+\s*/, '') : (opt && opt.title) || fbTool.k) + (fbTool.cfg ? ' (' + cfgText(fbTool.cfg) + ')' : '') : '';
+    document.querySelectorAll('#fbTags button').forEach(b => b.classList.toggle('on', !!fbTool && b.dataset.t === 'Tool problem'));
     $('fbNameRow').style.display = a.teacher ? 'none' : '';
     $('fbMsg').textContent = ''; $('fbMsg').className = 'msg'; $('fbText').value = '';
     $('fbm').classList.add('open'); setTimeout(() => $('fbText').focus(), 50);
   }
-  $('fbBtn').onclick = openFb;
+  $('fbTags').addEventListener('click', e => { const b = e.target.closest('button'); if (b) b.classList.toggle('on'); });
+  $('fbBtn').onclick = () => openFb();
   $('fbCancel').onclick = () => $('fbm').classList.remove('open');
   $('fbSend').onclick = async () => {
-    const note = $('fbText').value.trim();
-    if (!note) { $('fbMsg').textContent = 'Please write your note first.'; $('fbMsg').className = 'msg err'; return; }
-    const a = trkAuth();
-    const item = Object.assign({ lesson: L.id, grade: L.grade, title: L.title, kind: $('fbKind').value, note,
-      name: a.teacher ? (a.teacher.name || a.teacher.email || '') : $('fbName').value.trim(), at: new Date().toISOString(), url: location.pathname }, fbWhere);
+    const note = $('fbText').value.trim(), tags = [...document.querySelectorAll('#fbTags button.on')].map(b => b.dataset.t);
+    if (!note && !tags.length) { $('fbMsg').textContent = 'Please pick a tag or write a note first.'; $('fbMsg').className = 'msg err'; return; }
+    const a = trkAuth(), on = $('fbOnChk').checked, P = on ? fbProb : null, Tl = on ? fbTool : null;
+    // the tracker keeps lesson, grade, title, view, slide, section, page, kind, note, name; the new fields (problem, tags,
+    // tool) are sent as their own keys AND written into kind / section / note, so nothing is lost before the tracker stores them
+    const ctx = [P ? 'Problem: ' + P.label + (P.key ? ' [' + P.key + ']' : '') + (P.text ? ' · ' + P.text : '') : '',
+      Tl ? 'Tool: ' + Tl.k + (Tl.cfg ? ' · ' + JSON.stringify(Tl.cfg) : '') : ''].filter(Boolean).join('\n');
+    const item = Object.assign({ lesson: L.id, grade: L.grade, title: L.title, kind: tags.join(', ') || 'Other',
+      note: (note || '(no note)') + (ctx ? '\n\n' + ctx : ''),
+      name: a.teacher ? (a.teacher.name || a.teacher.email || '') : $('fbName').value.trim(), at: new Date().toISOString(), url: location.pathname }, fbWhere,
+      { tags, problem: P ? P.key || P.label : null, problemLabel: P ? P.label : null, problemText: P ? P.text : null,
+        tool: Tl ? Tl.k : null, toolCfg: Tl && Tl.cfg ? Tl.cfg : null, text: note });
+    if (P) item.section = (fbWhere.section ? fbWhere.section + ' · ' : '') + P.label;
     try { await sendOne(item); $('fbm').classList.remove('open'); toast('Thank you. Your feedback was sent.'); }
     catch (e) { setQueue(queue().concat([item])); $('fbm').classList.remove('open'); toast('Saved on this device. It will be sent when the site can take it.'); }
   };

@@ -85,3 +85,18 @@ body.navprint #printBtn{display:none}
 #guide .tws-all{font:600 13px Lexend,sans-serif;border:1px solid #1F5FA8;background:#fff;color:#1F5FA8;border-radius:6px;padding:4px 10px;cursor:pointer;margin:0 0 8px 6px}
 #guide .tws-all.on{background:#1F5FA8;color:#fff}
 #guide .tws-pan.c-watch .tws-pl{color:#c62828}#guide .tws-pan.c-ell .tws-pl,#guide .tws-pan.c-tier2 .tws-pl{color:#e65100}#guide .tws-pan.c-point .tws-pl{color:#6a1b9a}#guide .tws-pan.c-oth .tws-pl{color:#2e5e30}
+/* print checklist (pl1): tick the parts, then one document in a new tab */
+.pp-pre{display:flex;gap:6px;margin:2px 0 8px}
+.pp-pre button{flex:1;font:700 15px Lexend,sans-serif;background:#fff;border:2px solid #1F4E8C;color:#1F4E8C;border-radius:10px;padding:8px 6px;cursor:pointer}
+.pp-pre button:hover{background:#e7f0fb}
+.pp-list{display:flex;flex-direction:column;gap:6px}
+.pp-row{display:flex;align-items:center;gap:10px;background:#f3f6fb;border:2px solid #c9d6ea;border-radius:12px;padding:8px 12px;cursor:pointer}
+.pp-row:has(input:checked){background:#fff8d6;border-color:#e0a800}
+.pp-row.off{opacity:.5;cursor:default}
+.pp-row input{width:24px;height:24px;flex:none;margin:0;accent-color:#1F4E8C}
+.pp-row .ic{font-size:24px;width:30px;text-align:center;flex:none}
+.pp-row b{display:block;font:700 16px Lexend,sans-serif}.pp-row small{display:block;font:12.5px Lexend,sans-serif;color:#555}
+.pp-go{display:block;width:100%;margin:10px 0 6px;background:#1F4E8C;color:#fff;border:0;border-radius:12px;padding:12px;font:700 19px Lexend,sans-serif;cursor:pointer}
+.pp-go small{display:block;font:400 12.5px Lexend,sans-serif;color:#dbe7f7;margin-top:2px}
+.pp-go:disabled{background:#9aa7b8;cursor:default}
+.pp-more{font:13px Lexend,sans-serif;color:#555;margin:2px 2px 4px}.pp-more .npo{display:inline;border:0;padding:0}

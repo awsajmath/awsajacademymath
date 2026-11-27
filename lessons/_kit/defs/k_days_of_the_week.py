@@ -174,3 +174,96 @@ attach(L, {
 })
 big_boxes(L)
 finish(L)
+
+
+# ---------- QA qw1 (27 Nov): tools preloaded, visual / concrete support cards, warm-up teacher notes ----------
+from lessons import _gd as _lgd
+
+DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"]
+
+
+def CAL(*days, label=None):      # a week calendar that starts on Sunday (the 1st), with these days highlighted (8 = next Sunday)
+    hl = [d if isinstance(d, int) else DAYS.index(d) + 1 for d in days]
+    return {"k": "calendar", "month": "November", "start": "Sunday", "days": 30, "highlight": hl, "weekStart": "Sunday",
+            "label": label or ("Calendar: " + ", ".join(DAYS[(h - 1) % 7] for h in hl))}
+
+
+def _set(p, **upd):
+    kw = dict(getattr(p.get("guide"), "kw", None) or {})
+    assert kw, p.get("prompt") or p.get("q")
+    kw.update(upd); p["guide"] = gd(**kw)
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def step(day, n, word):          # 1 day on (n=1) or back (n=-1) from day
+    i = DAYS.index(day); ans = DAYS[(i + n) % 7]
+    return _S([f"Lay 7 day cards in a line, Sunday first. Join the ends into a ring.", f"Stand a counter on {day}.",
+               f"{word.capitalize()}: move the counter 1 card {'on' if n > 0 else 'back'}.", f"Read the card: {ans}."],
+              ["Point to the week strip, day by day, from Sunday.", f"Draw an arrow from {day} {'to the next day' if n > 0 else 'to the day before'}: {ans}."],
+              f"“The days always come in the same order. {word.capitalize()} is 1 day {'after' if n > 0 else 'before'}, so it is {ans}.”",
+              [CAL(day, DAYS[(i + n) % 7] if (i + n) >= 0 else 7)])
+
+
+def missing(day):
+    i = DAYS.index(day)
+    return _S(["Lay the 7 day cards in order. Turn one card face down.", "Say the days aloud, touching each card.", f"Say the missing one: {day}. Turn it over."],
+              [f"Read the strip: {DAYS[i - 1]}, ___, {DAYS[(i + 1) % 7]}.", f"The day between them is {day}."],
+              f"“The days are always in the same order, so the gap must be the day after {DAYS[i - 1]}: {day}.”", [CAL(day)])
+
+
+WK = _S(["Use 7 day cards: 5 blue (Sunday to Thursday) and 2 pink (Friday, Saturday).", "Put the pink cards in a pile: the weekend.", "Read them: Friday, Saturday."],
+        ["Color the weekend days pink on a week strip.", "Ring the pink days."], "“In Qatar we go to school Sunday to Thursday. Friday and Saturday are the weekend.”",
+        [CAL("Friday", "Saturday", label="Calendar: weekend")])
+SCH = _S(["Use 7 day cards. Put the blue school days in a line: Sunday to Thursday.", "Touch and count: 1, 2, 3, 4, 5."], ["Color the school days blue on a week strip. Count them: 5."],
+         "“School days are Sunday, Monday, Tuesday, Wednesday and Thursday: 5 days.”", [CAL("Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", label="Calendar: school days")])
+
+for p, s in zip(L["prereq"], [
+    _S(["Lay number cards 1 to 7. Finger on 4.", "Step 1 on: 5."], ["Number track 1 to 7: draw an arrow from 4 to the next box."], "“After 4 comes 5. After is the next one.”",
+       [{"k": "numbertrack", "from": 1, "to": 7, "marker": 4}]),
+    _S(["Lay number cards 1 to 7. Finger on 7.", "Step 1 back: 6."], ["Number track 1 to 7: draw an arrow from 7 back 1 box."], "“Before 7 comes 6. Before is the one just behind.”",
+       [{"k": "numbertrack", "from": 1, "to": 7, "marker": 7}]),
+    _S(["Put a counter on each star.", "Count the counters as you move them: 1 to 7."], ["Draw a dot on each star as you count: 4 and 3."], "“The last number tells how many: 7. A week has 7 days too.”",
+       [{"k": "objects", "kind": "star", "n": 7}]),
+]): _set(p, support=s, tools=s["tools"])
+for p, s in zip(L["ido"], [missing("Tuesday"), step("Wednesday", 1, "tomorrow")]): _set(p, support=s, tools=s["tools"])
+w3 = _S(["Lay the 7 day cards in a line, Sunday to Saturday.", "Bend the line into a ring: Saturday touches Sunday.", "Walk a counter past Saturday: Sunday again."],
+        ["Draw the week as a circle with 7 days.", "Draw an arrow from Saturday to Sunday."], "“The week does not stop. After Saturday, a new week starts with Sunday.”", [CAL("Saturday", 8)])
+w4 = _S(["Lay 7 day cards. Touch each card and count: 1 to 7."], ["Point to each day on the strip and count. Write 7."], "“A week is always 7 days, Sunday to Saturday.”",
+        [CAL(*range(1, 8), label="Calendar: 1 week")])
+for p, s in zip(L["wedo"], [step("Monday", -1, "yesterday"), WK, w3, w4]): _set(p, support=s, tools=s["tools"])
+y7 = _S(["Lay the 7 day cards. Put a counter on Monday (tomorrow).", "Today is 1 day before tomorrow: move the counter back 1.", "Read the card: Sunday."],
+        ["Write “tomorrow” under Monday on the strip.", "Draw an arrow back 1 day: Sunday is today."], "“Today comes just before tomorrow. 1 day before Monday is Sunday.”", [CAL("Sunday", "Monday")])
+for p, s in zip(L["youdo"], [step("Sunday", 1, "the day after"), step("Thursday", -1, "the day before"), SCH, missing("Friday"),
+                            _S(["Lay day cards: Monday, Tuesday, Wednesday, Thursday.", "Point: Tuesday comes first, then Wednesday."],
+                               ["On the strip, draw an arrow from Tuesday to Wednesday."], "“Tuesday is before Wednesday, so Tiny is not right.”", [CAL("Tuesday", "Wednesday")]),
+                            SCH, y7, step("Saturday", 1, "tomorrow")]): _set(p, support=s, tools=s["tools"])
+_set(L["youdo"][7], tools=[CAL("Saturday", 8)]); L["youdo"][7]["guide"].kw["support"]["tools"] = [CAL("Saturday", 8)]; _set(L["youdo"][7])
+for p, s in zip(L["exit"], [step("Monday", 1, "tomorrow"), WK]): _set(p, support=s, tools=s["tools"])
+
+L["warm4_guides"] = [
+    _lgd(intro="In this box we count the apples.", steps=["Touch each apple once.", "Count: 1 to 9.", "Write 9."], point="The last number we say is how many apples.",
+         ell="Frame: “There are ___ apples.”", tier2="Put a counter on each apple, then count the counters.", watch="Counting an apple twice. Response: “Touch each one once.”",
+         tools=[{"k": "objects", "kind": "apple", "n": 9}],
+         support=_S(["Put 9 counters in a line.", "Move each one as you count."], ["Draw a dot on each apple: 5 on top, 4 below."], "“The last number tells how many: 9.”",
+                    [{"k": "objects", "kind": "apple", "n": 9}, {"k": "tenframe", "count": 9}])),
+    _lgd(intro="In this box we find what happens first.", steps=["Look at both pictures.", "Which do we do earlier?", "Circle wake up."], point="We wake up before we go to school: first is earlier.",
+         ell="Frame: “First, I ___.”", tier2="Act it out: wake up, then walk to school.", watch="Circling school. Response: “Can we go to school before we wake up?”",
+         tools=[{"k": "numcards", "from": 1, "to": 2, "label": "Order cards 1, 2"}],
+         support=_S(["Act out: wake up, then go to school.", "Put the wake up card first, the school card next."], ["Write 1 under wake up and 2 under school."],
+                    "“We wake up earlier, so it is first.”", [{"k": "numcards", "from": 1, "to": 2, "label": "Order cards 1, 2"}])),
+    _lgd(intro="In this box we find the number after 39.", steps=["Read 37, 38, 39.", "Say the next number: 40.", "Write 40."], point="After 39 the ones are full: 4 tens make forty.",
+         ell="Frame: “After 39 comes ___.”", tier2="Count along a number track with a finger.", watch="Writing 30 or 310. Response: “39, then a new ten: forty.”",
+         tools=[{"k": "numbertrack", "from": 35, "to": 42, "marker": 39}],
+         support=_S(["Show 39 as 3 ten rods and 9 cubes.", "Add 1 cube: 10 cubes make a new ten.", "Now 4 tens: 40."], ["Number track 37 to 40: step 1 right from 39."],
+                    "“10 ones make a new ten. 4 tens is 40.”", [{"k": "numbertrack", "from": 35, "to": 42, "marker": 39}, {"k": "bundles", "tens": 3, "ones": 9}])),
+    _lgd(intro="In this box we take 3 away from 8.", steps=["Count 8 balls.", "Cross out 3.", "Count what is left: 5.", "Write 5."], point="Take away: 8 take away 3 leaves 5.",
+         ell="Frame: “8 take away 3 is ___.”", tier2="Use 8 real counters and move 3 away.", watch="Writing 11 (adding). Response: “Take away makes it smaller.”",
+         tools=[{"k": "tenframe", "count": 8}],
+         support=_S(["Put 8 counters on a ten frame.", "Take 3 away.", "Count what is left: 5."], ["Draw 8 dots. Cross out 3. Count the rest."],
+                    "“We take 3 away, so there are fewer: 5 are left.”", [{"k": "tenframe", "count": 8}, {"k": "fingers", "n": 8}])),
+]

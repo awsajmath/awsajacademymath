@@ -188,7 +188,7 @@ W4, WARM = w4([
          slide="Count the sides of the hexagon. ___ sides", strand="Shape", when="last week"),
     dict(q=f'How many? Count the tens and ones.<div class="vis">{svg.base10(5, 2)}</div><p class="big">{SBOX}</p>', a="52 (5 tens 2 ones)",
          slide="Count the tens and ones. How many?", strand="Place value", when="last term"),
-    dict(q='<p class="big">34 + 25 =</p>', a="59", slide="34 + 25 = ___", strand="Add 2-digit numbers", when="last month", calc=True),
+    dict(q='<p class="big">30 + 20 =</p>', a="50", slide="30 + 20 = ___", strand="Add tens", when="last month", calc=True),
 ])
 
 L = dict(
@@ -199,7 +199,7 @@ L = dict(
     ican="I can count the vertices on a 3D shape.",
     ccss="1.G.A.1, 2.G.A.1",
     wrm="WRM Year 2 · Autumn Block 3 · Step 10",
-    warm_domains=["Add facts", "Shape", "Place value", "Add 2-digit numbers"],
+    warm_domains=["Add facts", "Shape", "Place value", "Add tens"],
     warm4=W4, warm=WARM,
     prereq=[
         dict(q=f'How many faces? <div class="vis">{vsolid("cube", 70, "yellow")}</div><p class="big">{SBOX}</p>', a="6", slide="How many faces does a cube have?"),
@@ -269,7 +269,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the vertex at the back (a cube has 8, not 7). A sphere and a cylinder have 0 vertices. The point of a cone is 1 vertex.</div>
 <h4>Key model</h4><p>A real solid with a sticker on each vertex as it is counted (Ron's stickers), turned round to find the hidden one.</p>
 <h4>Avoid</h4><p>Counting from a flat picture with no solid to check. Mixing up vertex, edge and face.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Add facts, sides of a 2D shape, tens and ones, add 2-digit numbers.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Add facts, sides of a 2D shape, tens and ones, add tens.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count the faces of a cube: 6.</li><li>Name a cylinder.</li><li>Count the vertices of a triangle: 3.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student can not count faces with a system (touch and mark each one), run the WR TA pre-teach first: hold a cube, mark each part as you count it. Vertex counting uses the same mark-as-you-count method.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>vertex (vertices)</b> = a corner point where edges meet</li><li><b>edge</b> = a line where 2 faces meet</li><li><b>face</b> = a flat surface on a 3D shape</li></ul>
@@ -414,3 +414,94 @@ for p, g in zip(L["exit"], [
 L["wedo"] = [L["wedo"][i] for i in (0, 2, 3, 1)]
 
 L["student_intro"] = "In this lesson we will count the vertices on 3D shapes. We will mark each vertex so we count it once."
+
+# ---- 26 Nov: visual / concrete support card on every problem, warm-up guides, tools pre-loaded (def-only) ----
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, sups):
+    """notes here are html strings (they already carry their tools): add the support card at the end."""
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            p["guide"] = p["guide"] + _gd(support=s)
+
+
+def V3(kind, n, top=None):
+    """support card: count the n vertices of a solid with stickers (top and bottom when given)."""
+    split = f"Count the top: {top[0]}. Turn it over: {top[1]} more." if top else "Turn it and keep counting."
+    return S([f"Hold a real {kind}.", "Put a sticky dot on each corner point.", split, f"Count the dots: {n}."],
+             [f"Draw the {kind} with dashed back edges.", "Dot each vertex, front and back. Number them."],
+             f"“A vertex is a corner point where edges meet. {n} vertices.”", [S3(kind), {"k": "counters", "n": max(n, 1), "rows": max(n, 1)}])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Hold a cube.", "Put a sticky dot on each face.", "Count: 6."], ["Draw the cube net: 6 squares."], "“A cube has 6 faces.”", [S3("cube", ["faces", "net"])]),
+        S(["Hold a cone and a tin.", "Stand each on paper and draw round the flat faces.", "The tin has 2 circles: cylinder."], ["Draw the faces of each."], "“A cylinder has 2 circle faces.”",
+          [S3s("cone", "cylinder")]),
+        S(["Make a triangle with 3 straws.", "Put a counter where 2 straws meet.", "Count: 3."], ["Draw the triangle. Dot each vertex."], "“3 vertices.”",
+          [{"k": "shapes2d", "shape": "triangle", "show": ["vertices"]}]),
+    ],
+    "ido": [
+        V3("cube", 8, (4, 4)),
+        V3("triangular prism", 6, (3, 3)),
+        S(["Pass round a ball and a tin.", "Look for a corner point.", "There is none: 0."], ["Draw a ball and a tin.", "Write 0 under each."], "“No corner points: 0 vertices.”",
+          [S3s("sphere", "cylinder")]),
+    ],
+    "wedo": [
+        S(["Put a sticky dot on each vertex of a cube you can see: 7.", "Turn it round: 1 more at the back.", "Count: 8."], ["Draw the cube with a dashed back corner.", "Dot it: 8."],
+          "“Ron counted only what he can see. 8 vertices.”", [S3("cube"), {"k": "counters", "n": 8, "rows": 4}]),
+        S(["Feel a real cone.", "Put a sticky dot on the point.", "Run a finger round the curved edge: no corner."], ["Draw the cone.", "Dot the point."], "“1 vertex: the point at the top.”",
+          [S3("cone")]),
+        S(["Put stickers on the vertices of each real solid.", "Write the number on a card: 0, 8, 5, 6.", "Move the cards into order."], ["Write 0, 8, 5, 6 under the shapes.", "Circle the number out of order."],
+          "“8 is the most, so the cube goes last.”", [S3s("sphere", "cube", "square pyramid", "triangular prism"), {"k": "numberline", "from": 0, "to": 10, "marks": [0, 5, 6, 8]}]),
+        V3("cuboid", 8, (4, 4)),
+    ],
+    "youdo": [
+        V3("triangular pyramid", 4, (1, 3)),
+        S(["Put sticky dots on the vertices of a box: 8.", "Look for corner points on a tin: none."], ["Draw both.", "Write 8 and 0."], "“Cuboid 8. Cylinder 0.”", [S3("cuboid"), S3("cylinder")]),
+        S(["Feel a cone, a ball and a cube for corner points.", "The ball has none."], ["Write the vertices under each: 1, 0, 8."], "“The sphere has 0 vertices, like the cylinder.”",
+          [S3s("cone", "sphere", "cube")]),
+        S(["Put stickers on the vertices of each real solid.", "Write each number on a card.", "Order the cards: 4, 6, 8, 10."], ["Write the number under each shape.", "Order them: D, C, A, B."],
+          "“Fewest first: 4, 6, 8, 10.”", [S3s("cube", "triangular prism", "triangular pyramid"), {"k": "numberline", "from": 0, "to": 12, "marks": [4, 6, 8, 10]}]),
+        S(["Count the cube's stickers: 8.", "Look for corner points on a ball: 0.", "Build towers of 8 and 0 cubes."], ["Draw a bar of 8 and no bar."], "“8 is more than 0. A cube has more vertices.”",
+          [S3s("cube", "sphere"), {"k": "compare", "a": 8, "b": 0}]),
+        S(["Look for corner points on a ball: 0.", "Find the point on a cone: 1.", "Compare 0 and 1."], ["Write 0 and 1.", "Circle the smaller."], "“0 is fewer than 1.”",
+          [S3s("sphere", "cone"), {"k": "compare", "a": 0, "b": 1}]),
+        S(["Hold a hexagonal prism (or build one).", "Dot the 6 top vertices, then the 6 bottom ones.", "Count: 12."], ["Draw 2 hexagons, one above the other.", "Dot each vertex: 6 + 6."],
+          "“6 on the top and 6 on the bottom: 12, not 11.”", [S3("hexagonal prism"), {"k": "partwhole", "whole": 12, "parts": [6, 6]}]),
+        S(["Put stickers on each solid's vertices.", "Put solids with fewer than 5 in a hoop."], ["Write the number under each: 1, 8, 4, 6.", "Circle numbers less than 5."], "“1 and 4 are fewer than 5.”",
+          [S3s("cone", "cube", "triangular pyramid", "triangular prism"), {"k": "numberline", "from": 0, "to": 10, "marks": [1, 4, 6, 8]}]),
+    ],
+    "exit": [
+        V3("square pyramid", 5, (1, 4)),
+        S(["Look for corner points on a tin: 0.", "Count the cube's: 8."], ["Write 0 and 8. Circle the smaller."], "“0 is fewer than 8.”", [S3s("cylinder", "cube"), {"k": "compare", "a": 0, "b": 8}]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 7 and 3.", steps=["Show 7 in a ten frame.", "Add 3 more.", "The frame is full: 10."],
+        point="7 and 3 fill a ten frame, so they are a bond to 10.", ell="Frame: “7 + 3 = 10.”", tier2="Give a ten frame.",
+        watch="Writing 11. Response: “Is the frame full?”", tools=[{"k": "tenframe", "count": 7}],
+        support=S(["Put 7 counters in a ten frame.", "Fill the gaps: 3 more.", "Count: 10."], ["Draw a ten frame: 7 dots and 3 dots."], "“7 and 3 make 10.”", [{"k": "tenframe", "count": 7}])),
+    _gd(intro="In this box we count the sides of a hexagon.", steps=["Put a finger on a corner.", "Count each side once.", "Write 6."],
+        point="Each straight side counts once; stop when you are back at the start.", ell="Frame: “A hexagon has 6 sides.”", tier2="Give a hexagon tile.",
+        watch="Counting a side twice. Response: “Mark each side.”", tools=[{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}],
+        support=S(["Make a hexagon with 6 straws.", "Count the straws."], ["Number the sides 1 to 6."], "“6 sides.”", [{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}])),
+    _gd(intro="In this box we count tens and ones.", steps=["Count the rods in tens: 10 to 50.", "Count on the cubes: 51, 52.", "Write 52."],
+        point="5 rods are 5 tens (50) and 2 cubes are 2 ones, so the number is 52.", ell="Frame: “5 tens and 2 ones is 52.”", tier2="Give rods and cubes.",
+        watch="Writing 25. Response: “Tens digit first.”", tools=[{"k": "bundles", "tens": 5, "ones": 2}],
+        support=S(["Build 52 with 5 rods and 2 cubes.", "Count: 10, 20, 30, 40, 50, 51, 52."], ["Draw 5 sticks and 2 dots."], "“5 tens and 2 ones: 52.”",
+                  [{"k": "pvchart", "cols": ["T", "O"], "digits": 52}])),
+    _gd(intro="In this box we add tens: 30 + 20.", steps=["Show 3 tens.", "Add 2 tens.", "5 tens is 50."],
+        point="3 tens and 2 tens make 5 tens, like 3 + 2 = 5, so 30 + 20 = 50.", ell="Frame: “3 tens and 2 tens make 5 tens.”", tier2="Give 5 ten rods.",
+        watch="Writing 5 or 32. Response: “5 tens is 50.”", tools=[{"k": "bundles", "tens": 3, "ones": 0}],
+        support=S(["Put out 3 ten rods, then 2 more.", "Count in tens: 50."], ["Draw 3 sticks and 2 sticks."], "“5 tens is 50.”", [{"k": "bundles", "tens": 5, "ones": 0}])),
+]
+
+# warm-up notes: render_site reads each warm4 box guide
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

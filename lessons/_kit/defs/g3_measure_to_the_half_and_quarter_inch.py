@@ -23,7 +23,7 @@ L = dict(
     student_intro="In this lesson we will measure with a ruler to the nearest half inch and quarter inch.",
     warm4=[
         dict(q=f'<p class="big">63 ÷ 7 = {SBOX}</p>', a="9", slide="63 ÷ 7 = ___", strand="Division", when="fluency", calc=True),
-        dict(q=f'Find the total.{money_svg([5, 1], [50], grade="Grade 3")}<p class="big">QR {SBOX}</p>', a="QR 6.50", slide="A QR 5 note, a QR 1 note and a QR 0.50 coin. Find the total.",
+        dict(q=f'Find the total.{money_svg([5, 1], [50], grade="Grade 3")}<p class="big">QR {SBOX} and {SBOX} dh</p>', a="QR 6 and 50 dh", slide="A QR 5 note, a QR 1 note and a 50 dh coin. Find the total.",
              strand="Money", when="last month"),
         dict(q=f'School starts at 7:30. Break is 2 hours later. Write the time of the break.<p class="big">{SBOX}</p>', a="9:30",
              slide="School starts at 7:30. Break is 2 hours later. What time is the break?", strand="Time", when="last week"),

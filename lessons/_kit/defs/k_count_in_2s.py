@@ -30,7 +30,7 @@ def HS(last, start=1):
 
 W4, WARM = w4([
     dict(q=big("5 + 5 = {B}"), a="10", slide="5 + 5 = ___", strand="Add", when="fluency", calc=True),
-    dict(q=f'A full ten frame. How many?{vis(tfn(10, cell=26))}{big("{B}")}', a="10", slide="A full ten frame. How many?", strand="Place value", when="last month"),
+    dict(q=f'A full ten frame. How many?{vis(tfn(10, cell=22))}{big("{B}")}', a="10", slide="A full ten frame. How many?", strand="Place value", when="last month"),
     dict(q=f'Circle the <b>smaller</b> number.{choices([31, 13])}', a="13", slide="Circle the smaller number: 31 or 13.", strand="Compare", when="last term"),
     dict(q=f'Count in 10s.{vis(trk([10, 20, 30, None], cell=56, h=50, fs=26))}', a="40", slide="Count in 10s: 10, 20, 30, ___", strand="Counting", when="last week"),
 ])
@@ -46,9 +46,9 @@ L = dict(
     warm_domains=["Add", "Place value", "Compare", "Counting"],
     warm4=W4, warm=WARM,
     prereq=[
-        dict(q=f'What comes next?{vis(trk([10, 11, 12, None], cell=54, h=50, fs=26))}', a="13", slide="10, 11, 12, ___"),
+        dict(q=f'10, 11, 12. What comes next? Circle it.{choices([13, 14])}', a="13", slide="10, 11, 12, ___"),
         dict(q=f'<b>2 more</b> than 6 is{vis(nl2(5, 10, unit=56, fs=28, write=False))}{big("{B}")}', a="8", slide="2 more than 6 is ___"),
-        dict(q=f'How many socks in 1 pair?{vis(pairs(1, "sock", s=70))}{big("{B}")}', a="2", slide="How many socks in 1 pair?"),
+        dict(q=f'How many socks in 1 pair?{vis(pairs(1, "sock", s=56))}{big("{B}")}', a="2", slide="How many socks in 1 pair?"),
     ],
     intro=dict(
         vocab=[("pair", "2 things that go together"), ("count in 2s", "add 2 each time"), ("altogether", "the whole amount")],
@@ -81,7 +81,7 @@ L = dict(
         dict(stars=1, prompt="How many wheels?", svg=pairs(5, "bike", s=56, per=5, loops=False, pgap=14), work=fr("There are {B} wheels altogether."), a="10 wheels"),
         dict(stars=1, prompt="Count in 2s. Complete the track.", svg=T([2, 4, None, 8, None], cell=60), a="6, 10"),
         dict(stars=2, prompt="Complete the track.", svg=T([10, 12, None, 16, None], cell=54), a="14, 18"),
-        dict(stars=2, prompt="How many shoes?", svg=pairs(8, "shoe", s=44, per=4, pgap=20),
+        dict(stars=2, prompt="How many shoes?", svg=pairs(8, "shoe", s=56, per=4, pgap=20),
              work=fr("There are {B} shoes altogether."), a="16 shoes altogether (8 equal groups of 2)"),
         dict(stars=2, wide=True, prompt="Count in 2s. Write the missing numbers.", svg=nl2(0, 20, 0, 10, unit=40, fs=26, blanks=(8, 14), every=2), a="8, 14"),
         dict(stars=3, prompt="Count back in 2s. Complete the track.", svg=T([30, 28, None, None, 22], cell=60), a="26, 24"),
@@ -196,3 +196,93 @@ for p, g in zip(L["exit"], [
     _gd(intro="In this problem we count back in 2s.", steps=["Read 20, 18.", "Write 16 and 14.", "Check: 2 less is 12."], tools=[NL(20, 12)],
         point="Count back in 2s.", reveals="16, 14.", ell="Read the prompt aloud.", tier2="Allow the number line.", watch="Writing 17. Note it; practice counting back tomorrow."),
 ]): p["guide"] = g
+
+
+# ---------- QA qw1 (27 Nov): visual / concrete support cards, warm-up teacher notes, tools preloaded ----------
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add(p, s):
+    p["guide"] = p["guide"] + _gd(support=s)
+
+
+def pairs_card(n, thing, things):      # n pairs of a thing: count in 2s to 2n
+    seq = ", ".join(str(2 * i) for i in range(1, n + 1))
+    return _S([f"Make {n} pairs: {n} towers of 2 cubes, one tower for each pair of {things}.", "Touch one tower at a time.", f"Say one number for each pair: {seq}.",
+               f"Check: count every cube in 1s. Same answer: {2 * n}."],
+              [f"Ring each pair with a loop: {n} loops.", f"Write the 2s under the loops: {seq}.", f"Show the jumps of 2 on a number line to {2 * n}."],
+              f"“Each pair is 2 {things}, so each pair is 2 more. {n} pairs make {2 * n} {things}.”",
+              [{"k": "objects", "kind": "sock" if thing in ("sock", "glove", "shoe") else "cube", "n": 2 * n}, NL(0, 2 * n, 0, max(10, 2 * n))])
+
+
+def track_card(vals, ans, back=False):  # complete a track counting in 2s
+    a, b = vals[0], vals[-1]
+    st = "2 less" if back else "2 more"
+    return _S([f"Build a cube tower for {a}, or put {a} counters on ten frames.", f"{'Take away' if back else 'Add'} 2 cubes each time and say the number.",
+               f"Write the missing numbers: {ans}."],
+              [f"Draw a number line from {min(a, b)} to {max(a, b)}.", f"Draw jumps of 2 {'back' if back else 'forwards'} from {a}.", f"Each jump lands on the next number: {st}."],
+              f"“Counting in 2s {'back' if back else 'on'} is {st} each time. We skip 1 number.”", [NL(a, b, min(a, b) - (min(a, b) % 10), max(10, max(a, b) + (-max(a, b)) % 10))])
+
+
+for p, s in zip(L["prereq"], [
+    _S(["Line up number cards 10 to 15.", "Touch and say: 10, 11, 12 ...", "Turn over the next card: 13."], ["Number track 10 to 15: step 1 right from 12."],
+       "“Counting on in 1s, each number is 1 more: 12, 13.”", [{"k": "numbertrack", "from": 10, "to": 15, "hide": [13]}]),
+    _S(["Put 6 cubes in a tower.", "Add 1 cube: 7. Add 1 more: 8."], ["Number line 0 to 10: from 6, draw 2 small jumps: 7, 8.", "Then 1 big jump of 2 from 6 to 8."],
+       "“2 more is 1 more and 1 more again: 6, 7, 8.”", [NL(6, 8, 0, 10), {"k": "tenframe", "count": 6, "count2": 2}]),
+    _S(["Hold up 2 real socks.", "Count each sock: 1, 2."], ["Draw 2 socks and a loop around them: 1 pair."], "“A pair is 2 things that go together.”",
+       [{"k": "objects", "kind": "sock", "n": 2}]),
+]): _add(p, s)
+for p, s in zip(L["ido"], [
+    _S(["Put 2 counters in a ten frame: say 2.", "Add 2 more counters: say 4.", "Keep going: 6, 8, 10."],
+       ["Draw a ten frame. Fill 2 boxes at a time.", "Write the total under each step: 2, 4, 6, 8, 10."],
+       "“We add 2 each time, so we say every 2nd number: 2, 4, 6, 8, 10.”", [{"k": "tenframe", "count": 10}, NL(0, 10, 0, 10)]),
+    pairs_card(5, "glove", "gloves"),
+]): _add(p, s)
+for p, s in zip(L["wedo"], [
+    pairs_card(6, "sock", "socks"),
+    _S(["Line up number cards 1 to 20.", "Put a cube on every 2nd card: 2, 4 ... 14.", "Keep going: 16, 18, 20."],
+       ["On the hundred square, say the numbers in 1s: whisper the white ones, say the colored ones loud.", "The next loud numbers are 16, 18, 20."],
+       "“The 2s skip 1 number each time. After 14 we skip 15 and color 16.”", [HS(20), {"k": "numcards", "from": 1, "to": 20}]),
+    track_card([20, 18, 16, 14, 12, 10], "16 and 12", back=True),
+    _S(["Build a tower of 20 cubes in 2s.", "Take away 2 at a time: 18, 16, 14.", "Take 2 more: 12. Tiny wrote 13."],
+       ["Number line: jump back 2 from 14. You land on 12, not 13."], "“Count back in 2s is 2 less. 13 is only 1 less than 14.”", [NL(20, 12)]),
+]): _add(p, s)
+for p, s in zip(L["youdo"], [
+    pairs_card(4, "eye", "eyes"), pairs_card(5, "wheel", "wheels"),
+    track_card([2, 4, 6, 8, 10], "6 and 10"), track_card([10, 12, 14, 16, 18], "14 and 18"),
+    pairs_card(8, "shoe", "shoes"),
+    _S(["Lay a 0 to 20 number track. Hop a counter 2 boxes at a time from 0.", "Say where it lands: 2, 4, 6, 8 ... 14."],
+       ["On the number line, read the jumps: +2 each time.", "The missing numbers are 8 and 14."], "“Each jump is 2 more, so after 6 comes 8, and after 12 comes 14.”", [NL(0, 20)]),
+    track_card([30, 28, 26, 24, 22], "26 and 24", back=True),
+    _S(["Lay number cards 11 to 30. Put a cube on 12, 14, then every 2nd card.", "Look at the cubes: 16 has a cube, 15 does not."],
+       ["Say the colored numbers: 12, 14, 15 ... 15 is only 1 more than 14.", "Ring 15. The 2 should be 16."], "“The 2s are every 2nd number: 12, 14, 16. 15 is not a 2.”", [HS(30, 11)]),
+]): _add(p, s)
+for p, s in zip(L["exit"], [track_card([8, 10, 12, 14, 16, 18], "12, 14 and 18"), track_card([20, 18, 16, 14, 12], "16 and 14", back=True)]): _add(p, s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 5 and 5.", steps=["Show 5 fingers on one hand.", "Show 5 on the other hand.", "Count them all: 10.", "Write 10."],
+        point="5 and 5 make 10: 2 full hands fill a ten frame.", ell="Frame: “5 and 5 make ___.”", tier2="Use 2 hands of fingers.",
+        watch="Writing 55. Response: “Show both hands. How many fingers?”", tools=[{"k": "fingers", "n": 10}],
+        support=_S(["Put 5 red counters and 5 yellow counters on a ten frame.", "Count them all: 10."], ["Draw 5 dots on the top row and 5 on the bottom row of a ten frame."],
+                   "“5 and 5 fill the frame. A full frame is 10.”", [{"k": "tenframe", "count": 5, "count2": 5}, {"k": "fingers", "n": 10}])),
+    _gd(intro="In this box we count a full ten frame.", steps=["Count the top row: 5.", "Count on the bottom row: 6 to 10.", "Write 10."],
+        point="A full ten frame is always 10.", ell="Frame: “A full frame is ___.”", tier2="Fill a real ten frame with counters.",
+        watch="Counting a counter twice. Response: “Touch each one once.”", tools=[{"k": "tenframe", "count": 10}],
+        support=_S(["Fill a ten frame with 10 counters.", "Count each one as you put it in."], ["Count the top row (5) and the bottom row (5): 5 and 5 is 10."],
+                   "“A full ten frame has 10. We can know it without counting.”", [{"k": "tenframe", "count": 10}])),
+    _gd(intro="In this box we circle the smaller number.", steps=["Read 31 and 13.", "13 is 1 ten and 3 ones. 31 is 3 tens and 1 one.", "Circle 13."],
+        point="The tens tell more: 1 ten is less than 3 tens, so 13 is smaller.", ell="Frame: “13 is smaller than 31.”", tier2="Find both on a hundred square.",
+        watch="Circling 31 (sees a 1). Response: “How many tens in each?”", tools=[{"k": "compare", "a": 31, "b": 13}],
+        support=_S(["Build 13: 1 ten rod and 3 cubes. Build 31: 3 ten rods and 1 cube.", "Put them side by side: 13 is smaller."],
+                   ["Find 13 and 31 on a hundred square: 13 comes first."], "“13 has 1 ten. 31 has 3 tens. Fewer tens means smaller.”",
+                   [{"k": "compare", "a": 31, "b": 13}, {"k": "bundles", "tens": 1, "ones": 3}])),
+    _gd(intro="In this box we count in 10s.", steps=["Say 10, 20, 30.", "Say the next ten: 40.", "Write 40."],
+        point="Counting in 10s adds 1 ten each time.", ell="Frame: “After 30 comes ___.”", tier2="Count ten rods: 10, 20, 30, 40.",
+        watch="Writing 31. Response: “We count in tens, not ones.”", tools=[{"k": "numberline", "from": 0, "to": 50, "step": 10, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"]]}],
+        support=_S(["Lay down ten rods one at a time.", "Say 10, 20, 30, then 40."], ["Draw 4 long lines (tens). Write 10, 20, 30, 40 under them."],
+                   "“Each rod is 10. One more rod is 10 more.”", [{"k": "bundles", "tens": 4, "ones": 0}])),
+]
+L["prereq"][0]["guide"] = L["prereq"][0]["guide"].replace("<li>Write 13.</li>", "<li>Circle 13.</li>")   # check A is now circle 1 of 2 (page 1 fit)

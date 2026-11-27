@@ -216,7 +216,7 @@ L["warm4"] = [
     dict(q='<p class="big">3 − 1/4 =</p>', a="2 3/4", slide="3 − 1/4 = ___", strand="Fractions", when="last week", calc=True),
     dict(q=f'Write a factor pair of 18.<p class="frame">{BOX} × {BOX} = 18</p>', a="2 × 9, 3 × 6 or 1 × 18", slide="___ × ___ = 18",
          strand="Multiply", when="last month"),
-    dict(q=f'A pen costs QR 0.75. Pay with QR 2. Find the change.<p class="frame">QR {BOX}</p>', a="QR 1.25",
-         slide="A pen costs QR 0.75. Pay with QR 2. Find the change.", strand="Money", when="last term"),
+    dict(q=f'A pen costs 75 dh. Pay with QR 2. Find the change.<p class="frame">QR {BOX} and {BOX} dh</p>', a="QR 1 and 25 dh",
+         slide="A pen costs 75 dh. Pay with QR 2. Find the change. QR ___ and ___ dh", strand="Money", when="last term"),
 ]
 L["student_intro"] = "In this lesson we will show 4-digit numbers on a place value chart and read them."

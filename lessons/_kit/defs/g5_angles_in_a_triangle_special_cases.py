@@ -14,9 +14,9 @@ AN = lambda d, **k: {"k": "angle", "deg": d, **k}
 
 WARM4 = [
     calc("12 × 8 =", "96", "Multiply", "fluency"),
-    Wm(wq("A quadrilateral has angles 90°, 90° and 110°. Find the 4th angle.", None, "{B}°"), "70", "360 − 90 − 90 − 110 = ___", "Angles", "last week"),
+    Wm(wq("Convert to grams.", None, "4 kg = {B} g"), "4,000", "4 kg = ___ g", "Measurement", "last week"),
     Wm(wq("Find the mean of 4, 6 and 8.", None, "{B}"), "6", "Mean of 4, 6, 8?", "Statistics", "last month"),
-    calc("0.6 × 7 =", "4.2", "Decimals", "last term"),
+    calc("4,306 − 1,580 =", "2,726", "Subtract", "last term"),
 ]
 
 L = dict(
@@ -83,7 +83,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will find missing angles in isosceles and equilateral triangles."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a bar of 360 for box 2, cubes for box 3 and a place value chart for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a conversion ladder for box 2, cubes for box 3 and a place value chart for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y6 · Summer · Block 1 · Step 5 · Angles in a triangle – special cases"
 L["guide_url"] = "https://drive.google.com/file/d/1I9HDNxx2M_w6GAZEIcIz4mI_ysQ1NLTQ/view"
@@ -92,7 +92,7 @@ L["guide"] = guide(
     dnm="Read the dashes to find the equal angles: equal sides face equal angles. Apex known: (180 − apex) ÷ 2. Base known: 180 − base − base.",
     model="A bar of 180: take out the known angle, then halve the rest for the 2 base angles; for equilateral, 3 equal parts.",
     avoid="Trusting the look of a triangle (use the dash marks). Dividing 180 by 2 when one angle is known.",
-    strands=["multiply (fluency)", "angles (last week)", "statistics (last month)", "decimals (last term)"],
+    strands=["multiply (fluency)", "measurement (last week)", "statistics (last month)", "subtract (last term)"],
     checks=["Angles in a triangle sum to 180°.", "180 − 40 = 140.", "140 ÷ 2 = 70."],
     gate="if students do not know the angles of a triangle sum to 180°, tear the 3 corners off a paper triangle and lay them on a straight line first.",
     vocab=[("isosceles triangle", "2 equal sides and 2 equal angles"), ("equilateral triangle", "3 equal sides and 3 angles of 60°"),
@@ -179,3 +179,108 @@ attach(L, {
           reveals="Knows equilateral = 60°."),
     ],
 })
+
+
+# ---------- 26 Nov: visual / concrete support card on every problem + warm-up guides (def-only) ----------
+from lessons import _gd
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, S):
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide", "")
+            ng = type(g)(g + _gd(support=s))
+            if hasattr(g, "kw"): ng.kw = dict(g.kw, support=s)
+            p["guide"] = ng
+
+
+_add_support(L, {
+    "prereq": [
+        _S(["Cut out any paper triangle.", "Tear off the 3 corners.", "Put them side by side: they make a straight line."],
+           ["Draw a straight line with 3 angles on it.", "A straight line is 180°."], "“The 3 angles of a triangle make a straight line: 180°.”",
+           [AN(180, split=60), {"k": "shapes2d", "shape": "triangle", "show": ["angles"]}]),
+        _S(["Show 180 with 18 ten rods.", "Take away 4 rods.", "Count the rods left: 14 tens = 140."],
+           ["Number line 0 to 180 in 10s.", "Jump back 40 from 180: 140."], "“18 tens take away 4 tens is 14 tens.”",
+           [{"k": "bundles", "tens": 18, "ones": 0}, {"k": "numberline", "from": 100, "to": 180, "step": 10, "jumps": [[180, 140, "− 40"]]}]),
+        _S(["Show 140 with 14 ten rods.", "Share them into 2 groups.", "Each group: 7 rods = 70."],
+           ["Draw a bar of 140 cut into 2 equal parts.", "Each part is 70."], "“Halving shares into 2 equal groups.”",
+           [{"k": "barmodel", "mode": "share", "total": 140, "groups": 2, "each": "?", "answer": 70}, {"k": "bundles", "tens": 14, "ones": 0}]),
+    ],
+    "ido": [
+        _S(["Take 3 equal straws: make an equilateral triangle.", "Fold a paper equilateral triangle 3 ways: every angle matches.", "3 equal angles share 180°."],
+           ["Draw a bar of 180 in 3 equal parts.", "Each part: 60."], "“3 equal angles share 180°: 180 ÷ 3 = 60.”",
+           [{"k": "barmodel", "mode": "share", "total": 180, "groups": 3, "each": "?", "answer": 60}, AN(60)]),
+        _S(["Fold a paper isosceles triangle in half: the base angles match.", "Tear off the 3 corners: they make 180°.", "Take the 40° corner away: the 2 base corners make 140°."],
+           ["Bar of 180: 40 and 2 equal parts.", "180 − 40 = 140. 140 ÷ 2 = 70."], "“Take away the top angle. Share the rest between 2 equal angles.”",
+           [BAR([40, "?", "?"]), AN(70)]),
+        _S(["Fold a paper isosceles triangle: both base angles are 65°.", "Put the two 65° corners together: 130°.", "The top corner fills the line to 180°: 50°."],
+           ["Bar of 180: 65, 65 and ?.", "180 − 130 = 50."], "“The 2 base angles are equal. Take both away.”", [BAR([65, 65, "?"]), AN(130, split=65)]),
+    ],
+    "wedo": [
+        _S(["Make the 100° top angle with the angle tool or 2 rulers.", "Fold the paper triangle: the 2 base angles match.", "The base angles share 80°."],
+           ["Bar of 180: 100 and 2 equal parts.", "80 ÷ 2 = 40."], "“180 − 100 = 80. Two equal angles share 80.”", [BAR([100, "?", "?"]), AN(100)]),
+        _S(["Fold a paper isosceles triangle: both base angles are 75°.", "Put the two 75° corners together: 150°.", "What fills the line to 180°? 30°."],
+           ["Bar of 180: 75, 75 and ?.", "180 − 150 = 30."], "“Use both base angles.”", [BAR([75, 75, "?"]), AN(150, split=75)]),
+        _S(["Fold the triangle: there are two 50° angles.", "Put both 50° corners together: 100°.", "The top corner: 80°, not 130°."],
+           ["Bar of 180: 50, 50 and ?.", "180 − 100 = 80."], "“Tiny took away only one 50°. There are two.”", [BAR([50, 50, "?"]), AN(80)]),
+        _S(["Fold a paper square on its diagonal: an isosceles triangle with a right angle.", "Fold it again: the 2 small angles match.", "Each is half of 90°: 45°."],
+           ["Bar of 180: 90 and 2 equal parts.", "90 ÷ 2 = 45."], "“The right angle is 90°. The other 90° is shared by 2 equal angles.”", [BAR([90, "?", "?"]), AN(90, split=45)]),
+    ],
+    "youdo": [
+        _S(["Make a triangle with 3 equal straws.", "Fold it: every angle matches.", "Check each angle with the angle tool: 60°."],
+           ["Bar of 180 in 3 equal parts: 60 each.", "45 × 3 = 135 and 90 × 3 = 270: not 180."], "“3 equal angles share 180°.”",
+           [{"k": "barmodel", "mode": "share", "total": 180, "groups": 3, "each": "?", "answer": 60}, AN(60)]),
+        _S(["Make the 20° top angle with the angle tool.", "Fold the paper triangle: the base angles match.", "They share 160°."],
+           ["Bar of 180: 20 and 2 equal parts.", "160 ÷ 2 = 80."], "“Take away 20. Share the rest.”", [BAR([20, "?", "?"]), AN(80)]),
+        _S(["Fold the triangle: both base angles are 35°.", "Put the two 35° corners together: 70°.", "The top fills the line: 110°."],
+           ["Bar of 180: 35, 35 and ?.", "180 − 70 = 110."], "“Both base angles are 35°.”", [BAR([35, 35, "?"]), AN(110)]),
+        _S(["Make the 56° top angle with the angle tool.", "Fold: the base angles match.", "They share 124°."],
+           ["Bar of 180: 56 and 2 equal parts.", "124 ÷ 2 = 62."], "“Take away the top angle, then halve.”", [BAR([56, "?", "?"]), AN(62)]),
+        _S(["Fold the triangle: a matches the 72° angle.", "Put the two 72° corners together: 144°.", "The top corner b: 36°."],
+           ["Bar of 180: 72, 72 and ?.", "180 − 144 = 36."], "“Find the equal angle first, then the last angle.”", [BAR([72, 72, "?"]), AN(36)]),
+        _S(["Fold a paper square on its diagonal.", "Fold again: the 2 small angles match.", "Each is 45°."],
+           ["Bar of 180: 90 and 2 equal parts of 45."], "“The 2 equal angles share the other 90°.”", [BAR([90, "?", "?"]), AN(90, split=45)]),
+        _S(["Make 2 paper isosceles triangles.", "Triangle 1: 80° at the top. Triangle 2: 80° at the base.", "Find the other angles of each."],
+           ["Bar 1: 80, 50, 50.", "Bar 2: 80, 80, 20."], "“The 80° can be the top angle or a base angle.”", [BAR([80, "?", "?"]), BAR([80, 80, "?"])]),
+        _S(["Make angles of 70°, 70° and 50° with the angle tool.", "Put them side by side: they go past a straight line.", "190° is more than 180°."],
+           ["Bar of 180 with 70, 70 and 50: it does not fit.", "70 + 70 + 50 = 190."], "“The 3 angles must make exactly 180°.”", [BAR([70, 70, 50]), AN(180)]),
+    ],
+    "exit": [
+        _S(["Make the 50° top angle with the angle tool.", "Fold: the base angles match.", "They share 130°."],
+           ["Bar of 180: 50 and 2 equal parts.", "130 ÷ 2 = 65."], "“Take away 50. Share 130 between 2 angles.”", [BAR([50, "?", "?"]), AN(65)]),
+        _S(["Make a triangle with 3 equal straws.", "Fold: all 3 angles match."], ["Bar of 180 in 3 equal parts: 60."], "“180 ÷ 3 = 60.”",
+           [{"k": "barmodel", "mode": "share", "total": 180, "groups": 3, "each": "?", "answer": 60}]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we multiply 12 × 8.", steps=["Partition 12: 10 and 2.", "10 × 8 = 80 and 2 × 8 = 16.", "80 + 16 = 96."],
+        point="12 groups of 8 is 10 groups of 8 and 2 more groups of 8.", ell="Frame: “12 times 8 is ___.”", tier2="Multiplication chart: column 8, down to row 12.",
+        watch="Writing 86 or 98. Response: “10 eights is 80. 2 eights is 16.”", tools=[{"k": "multchart", "col": 8, "hit": [12, 8]}, {"k": "array", "rows": 12, "cols": 8}],
+        support=_S(["Make 12 rows of 8 counters.", "Split off 10 rows: 80. 2 rows: 16."], ["Draw a 12 by 8 array. Split it into 10 rows and 2 rows."], "“12 × 8 is 10 × 8 and 2 × 8.”",
+                   [{"k": "array", "rows": 12, "cols": 8}])),
+    _gd(intro="In this box we convert kilograms to grams.", steps=["1 kg = 1,000 g.", "4 kg = 4 × 1,000 g.", "Write 4,000."],
+        point="Each kilogram is 1,000 grams, so 4 kilograms is 4 groups of 1,000 grams.", ell="Frame: “4 kilograms is ___ grams.”", tier2="Conversion table: 1, 2, 3, 4 kg.",
+        watch="Writing 400 or 40. Response: “1 kg is 1,000 g. How many in 4?”", tools=[{"k": "convert", "pair": "kg-g", "rows": [1, 2, 3, 4]}],
+        support=_S(["Put a 1 kg bag on a scale: it reads 1,000 g.", "Add bags one at a time: 2,000, 3,000, 4,000 g."], ["Draw 4 bars of 1,000 g. Count in thousands."],
+                   "“4 kilograms is 4 thousand grams.”", [{"k": "convert", "pair": "kg-g", "rows": [1, 2, 3, 4]}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 1000, "total": "?", "answer": 4000}])),
+    _gd(intro="In this box we find the mean of 4, 6 and 8.", steps=["Add: 4 + 6 + 8 = 18.", "There are 3 numbers.", "18 ÷ 3 = 6."],
+        point="The mean shares the total equally: 18 shared into 3 equal groups is 6 each.", ell="Frame: “The mean is ___.”", tier2="Cube towers of 4, 6 and 8: move cubes to make them level.",
+        watch="Writing 18 (only the total). Response: “Now share it into 3.”", tools=[{"k": "barchart", "cats": ["A", "B", "C"], "vals": [4, 6, 8]}],
+        support=_S(["Build towers of 4, 6 and 8 cubes.", "Move 2 cubes from the 8 tower to the 4 tower.", "All towers are 6."], ["Draw 3 bars: 4, 6, 8. Level them: 6, 6, 6."],
+                   "“The mean makes all the towers the same height.”", [{"k": "barchart", "cats": ["A", "B", "C"], "vals": [4, 6, 8], "showValues": True}])),
+    _gd(intro="In this box we subtract 1,580 from 4,306.", steps=["Ones: 6 − 0 = 6.", "Tens: 0 − 8: exchange 1 hundred. 10 − 8 = 2.", "Hundreds: 2 − 5: exchange 1 thousand. 12 − 5 = 7.", "Thousands: 3 − 1 = 2. Write 2,726."],
+        point="When a place does not have enough, we exchange 1 from the next place: 1 thousand = 10 hundreds.", ell="Frame: “4,306 minus 1,580 is ___.”", tier2="Place value counters on a chart.",
+        watch="Writing 3,286 (taking the small digit from the big one). Response: “0 − 8: do we have enough tens? Exchange.”",
+        tools=[{"k": "column", "op": "-", "a": "4,306", "b": "1,580"}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4306}],
+        support=_S(["Show 4,306 with place value counters.", "Take away 8 tens: exchange 1 hundred for 10 tens first.", "Take away 5 hundreds: exchange 1 thousand. Take away 1 thousand."],
+                   ["Number line: 1,580 to 2,000 (420), to 4,000 (2,000), to 4,306 (306).", "420 + 2,000 + 306 = 2,726."], "“We exchange when a place does not have enough.”",
+                   [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4306}, {"k": "numberline", "from": 1500, "to": 4400, "step": 100, "labels": [1580, 2000, 4000, 4306], "jumps": [[1580, 2000, "+ 420"], [2000, 4000, "+ 2,000"], [4000, 4306, "+ 306"]]}])),
+]

@@ -67,7 +67,7 @@ L = dict(
         dict(prompt="Shade the multiples of 5. Circle the multiples of 10.", wide=True, svg=roomy(hsq(50, write=True)),
              work=frame(f'A multiple of 10 has a {BOX} in the ones place.'), a="Shade 5, 10, 15 … 50. Circle 10, 20, 30, 40, 50. 0",
              notes="Count in 5s together while students shade. Then count in 10s and circle. ASK: 'What do you notice?' (two columns shaded: the 5 column and the 0 column; the circles are all in the 0 column)."),
-        dict(prompt="Count back. Fill in the tracks.",
+        dict(prompt="Find the jump. Fill in the tracks.",
              svg=svg.stack(track4(["100", "", "", "70", "60"]), track4(["320", "325", "", "", ""]), gap=14),
              work="", a="90, 80 · 330, 335, 340",
              notes="ASK: 'Is it going up or down? In 5s or 10s?' Track 1 counts back in 10s. Track 2 counts on in 5s. Partners say each number aloud as they write."),
@@ -300,3 +300,102 @@ upgrade(L, {
         ("In this problem we circle the multiples of 5.", None, [{"k": "hundred", "end": 100, "multiples": 5}]),
     ],
 })
+
+# ---------- qw3 (27 Nov): visual / concrete support card on every problem, warm-up guides, tools preloaded ----------
+from lessons import _gd as _g0  # noqa: E402
+
+
+def _S(c, v, s, *t, i=None):
+    d = dict(concrete=c, visual=v, say=s, tools=list(t))
+    if i: d["ideas"] = i
+    return d
+
+
+def _sup(L, sups):
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            kw = getattr(p.get("guide"), "kw", None)
+            if kw is not None:
+                kw = dict(kw); kw.setdefault("tools", s["tools"])
+                p["guide"] = _g0(**{**kw, "support": s})
+            else:
+                p["guide"] = p.get("guide", "") + _g0(support=s)
+
+
+def _cnt(start, step, n, back=False):
+    """support card: count in steps on a track"""
+    vals = [start - i * step if back else start + i * step for i in range(n)]
+    lo, hi = min(vals), max(vals)
+    return _S([f"Make towers of {step} cubes (or use {step} dh coins).", f"Add {'(take away) ' if back else ''}1 tower at a time. Say the total each time."],
+              [f"Draw a number line from {lo} to {hi}.", f"Draw jumps of {step}. Write the number at each jump."],
+              f"“Each jump is {step}. Look: the ones digit goes " + ("5, 0, 5, 0.”" if step == 5 else "0, 0, 0.”"),
+              {"k": "numberline", "from": lo, "to": hi, "step": step, "labels": "all"})
+
+
+def _ones(nums, what="5"):
+    return _S(["Build each number with rods and cubes.", "Look at the loose cubes (the ones). 0 or 5 cubes left? Then it is in the 5s."],
+              ["Find each number on a 100 square with the 5s shaded.", "Is it in the shaded columns (5 and 0)?"],
+              "“Counting in 5s lands on 5 or 0 in the ones, because 2 fives make a ten.”",
+              {"k": "hundred", "end": 100, "multiples": 5, "shade": list(nums)})
+
+
+def _money(coins):
+    t = sum(coins)
+    tens = [c for c in coins if c == 10]
+    return _S(["Lay out the coins. Put the 10 dh coins first.", f"Count the 10s: {', '.join(str(10 * (i + 1)) for i in range(len(tens)))}. Count on the 5s."],
+              ["Draw a number line. Jump 10s, then 5s.", f"Land on {t}."], "“Each coin is worth its number. 10s first, then count on in 5s.”",
+              {"k": "coins", "coins": list(coins)}, {"k": "numberline", "from": 0, "to": t, "step": 5, "labels": "all"})
+
+
+_sup(L, {
+    "prereq": [_cnt(20, 5, 3), _cnt(60, 10, 3),
+               _S(["Build 45: 4 rods and 5 cubes.", "The loose cubes are the ones: 5."], ["Draw 45 on a Tens | Ones chart.", "Ring the ones column."], "“The ones digit is the last digit: 5.”",
+                  {"k": "pvchart", "cols": ["T", "O"], "digits": 45})],
+    "ido": [_S(["Lay out 6 coins of 5 dh.", "Touch each one: 5, 10, 15, 20, 25, 30."], ["Draw 6 jumps of 5 on a number line.", "Write each landing number."],
+               "“6 groups of 5 is 30. Every count ends in 5 or 0.”", {"k": "coins", "coins": [5, 5, 5, 5, 5, 5]}, {"k": "numberline", "from": 0, "to": 30, "step": 5, "labels": "all"}),
+            _S(["Make a cube train in towers of 5 from 30 to 65.", "Join every 2 towers of 5 to make a 10. Count in 10s to 100."], ["Draw a 5s line over a 10s line.", "Ring the numbers on both lines."],
+               "“2 jumps of 5 make 1 jump of 10, so the 10s are on the 5s line too.”", {"k": "numberline", "from": 30, "to": 65, "step": 5, "labels": "all"}, {"k": "numberline", "from": 30, "to": 100, "step": 10, "labels": "all"}),
+            _ones([35, 70, 42, 90])],
+    "wedo": [_S(["Put a counter on every 5th square of a 1 to 50 square.", "Put a ring on every 10th square."], ["Shade the 5s. Circle the 10s.", "See the 2 columns."],
+                "“The 10s are inside the 5s, because 10 is 2 fives.”", {"k": "hundred", "end": 100, "window": [1, 50], "multiples": 5}),
+             _S(["Track 1: take away 1 ten rod at a time from 100.", "Track 2: add 5 cubes at a time from 320."], ["Draw jumps on 2 number lines.", "Write the missing numbers."],
+                "“Find the jump first: the same jump every time.”", {"k": "numberline", "from": 60, "to": 100, "step": 10, "labels": "all"}, {"k": "numberline", "from": 320, "to": 340, "step": 5, "labels": "all"}),
+             _ones([10, 20, 25, 30, 35]), _money([10, 10, 10, 10, 5, 5, 5, 5])],
+    "youdo": [_cnt(5, 5, 8), _cnt(10, 10, 8),
+              _S(["Count 5 dh coins: look at each total. Count 10 dh coins: look at each total."], ["Write the 5s and the 10s in 2 rows.", "Ring the last digit of each."],
+                 "“The rule comes from counting: 5s end in 5 or 0, 10s end in 0.”", {"k": "hundred", "end": 100, "multiples": 5}),
+              _ones([15, 22, 40, 53, 65, 90]),
+              _S(["Count in 5s from 455 with cubes in towers of 5.", "Which card is not on your count?"], ["Draw jumps of 5 from 455 to 475.", "469 is not on a jump."],
+                 "“Every 5s number ends in 5 or 0. 469 ends in 9.”", {"k": "numberline", "from": 455, "to": 475, "step": 5, "labels": "all"}),
+              _money([10, 10, 10, 5, 5]),
+              _S(["Write each number on a card.", "Build each with rods and cubes. Sort by the loose cubes: 5, 0 or other."], ["Draw 3 boxes: 5s not 10s, both, neither.", "Look at the ones digit of each."],
+                 "“0 ones: in the 5s and the 10s. 5 ones: only the 5s.”", {"k": "sorter"}, {"k": "hundred", "end": 100, "multiples": 5, "shade": [35, 60, 82, 100, 45, 17]}),
+              _S(["Make 65 dh with 10 dh and 5 dh coins.", "Put the 10s in one pile: 60. One 5 dh left: 5. So 60 + 5.", "Swap: 50 + 15, 40 + 25."],
+                 ["Draw a bar of 65. Split it: a 10s part and a part ending in 5."], "“One part ends in 0, the other ends in 5.”",
+                 {"k": "barmodel", "mode": "partwhole", "whole": 65, "parts": [60, 5]}, {"k": "coins", "coins": [10, 10, 10, 10, 10, 10, 5]})],
+    "exit": [_ones([90]), _ones([45, 52, 70, 63])],
+})
+
+L["warm4_guides"] = [
+    _g0(intro="We subtract 8 from 17.", steps=["Count back 7 to 10.", "Count back 1 more: 9.", "Write 9."],
+        point="Going back to 10 first makes the step easy, because 17 is 10 and 7.", ell="Frame: “17 take away 8 is ___.”", tier2="Use a ten frame: 17 counters, take 8.",
+        watch="Writing 11 or 25. Response: “Take away means count back.”", tools=[{"k": "numberline", "from": 5, "to": 20, "step": 1, "labels": "all", "jumps": [[17, 10, "−7"], [10, 9, "−1"]]}],
+        support=_S(["Put 17 counters on 2 ten frames.", "Take away 7 from the second frame, then 1 from the first.", "Count what is left: 9."], ["Draw 17 dots: a full 10 and 7.", "Cross out 8."],
+                   "“17 take away 8 leaves 9.”", {"k": "tenframe", "count": 10, "frames": 2, "count2": 7})),
+    _g0(intro="We count the vertices.", steps=["Put a finger on one corner.", "Count each corner once: 1 to 6.", "Write 6."],
+        point="A vertex is a corner where 2 sides meet; a hexagon has 6.", ell="Frame: “The shape has ___ vertices.”", tier2="Put a counter on each corner.",
+        watch="Counting the same corner twice. Response: “Mark each corner when you count it.”", tools=[{"k": "shapes2d", "shape": "hexagon", "show": ["vertices"]}],
+        support=_S(["Hold a hexagon pattern block.", "Put a sticker on each corner. Count the stickers."], ["Draw the hexagon. Dot each corner and number it."],
+                   "“Each corner is a vertex. 6 vertices.”", {"k": "patternblocks", "pieces": ["hexagon"]})),
+    _g0(intro="We choose the unit.", steps=["Think: how tall is a desk?", "70 m is taller than a building.", "70 cm fits a desk: circle cm."],
+        point="We pick the unit that makes sense: centimeters for small things, meters for big things.", ell="Frame: “A desk is 70 ___ tall.”", tier2="Show a meter stick next to a desk.",
+        watch="Circling m. Response: “Is a desk taller than the classroom?”", tools=[{"k": "ruler", "unit": "cm", "length": 30}],
+        support=_S(["Stand a meter stick next to a desk.", "The desk is less than 1 m: about 70 cm."], ["Draw a desk next to a 1 m bar.", "The desk is shorter than 1 m."],
+                   "“1 m is 100 cm. A desk is less than 1 m, so we use cm.”", {"k": "ruler", "unit": "cm", "length": 30})),
+    _g0(intro="We find half of 8.", steps=["Share 8 dots into 2 equal groups.", "Count 1 group: 4.", "Write 4."],
+        point="Half means 2 equal parts; 4 and 4 make 8.", ell="Frame: “Half of 8 is ___.”", tier2="Share 8 counters into 2 cups.",
+        watch="Writing 16 (doubled). Response: “Half: share into 2.”", tools=[{"k": "counters", "n": 8, "rows": 4}],
+        support=_S(["Share 8 counters into 2 cups.", "Count 1 cup."], ["Draw a line through the middle of the 8 dots.", "Count 1 side."], "“2 equal parts of 8 are 4 each.”",
+                   {"k": "barmodel", "mode": "share", "total": 8, "groups": 2, "each": "?", "answer": 4})),
+]
