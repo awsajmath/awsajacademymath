@@ -1,6 +1,6 @@
-"""Grade 5 · End-of-year investigation projects. End-of-year review (G5 W38), custom lesson (no WRM step), CCSS 5.OA.A.1.
+"""Grade 5 · End-of-year investigation projects. End-of-year review (G5 W38), custom lesson (no WRM step), CCSS 5.NBT.B.7, 5.MD.B.2, 5.MD.C.5.
 3 small investigations that use the year's math in a real plan: a class party on a budget (money in QR, ×, ÷, −),
-a class survey (a table, fractions of a total, choosing a graph), and a school garden (area,
+a class survey (a table, fractions of a total), and a school garden (a line plot of seedling heights in quarter inches, 5.MD.B.2; area,
 perimeter, cost, a growing pattern, and choosing the best rectangle). One routine: ask a question, collect the data,
 organize it, find the answer, explain. Pictures are our own: a survey table and labeled rectangles. Test formats
 practised: multiple choice, True / False with "Explain", multi-step problems with their own working grid.
@@ -14,12 +14,41 @@ DT = {"k": "datatable"}
 SURVEY = pct_table([("Football", "12"), ("Basketball", "6"), ("Swimming", "4"), ("Tennis", "2")], head=("Sport", "Students"), cw=(240, 180))
 BED = rect_lab(6, 4, "m")
 
+
+def seed_plot():
+    """garden line plot (5.MD.B.2): 8 seedling heights in quarter inches, X marks, stacked fraction labels."""
+    import svg as _svg
+    F_ = 'font-family="Andika, sans-serif"'
+    data = {1: 1, 2: 3, 3: 2, 4: 2}            # quarters: 1/4 x1, 1/2 x3, 3/4 x2, 1 x2
+    x0, sp, base, W = 50, 110, 150, 540
+    b = f'<text x="{W / 2:.0f}" y="24" {F_} font-size="22" font-weight="700" text-anchor="middle">Seedling heights (inches)</text>'
+    b += f'<line x1="{x0 - 20}" y1="{base}" x2="{x0 + 4 * sp + 20}" y2="{base}" stroke="#222" stroke-width="3"/>'
+    lab = {0: None, 1: (1, 4), 2: (1, 2), 3: (3, 4), 4: None}
+    for i in range(5):
+        x = x0 + i * sp
+        b += f'<line x1="{x}" y1="{base - 9}" x2="{x}" y2="{base + 9}" stroke="#222" stroke-width="2.6"/>'
+        if lab[i] is None:
+            b += f'<text x="{x}" y="{base + 42}" {F_} font-size="24" text-anchor="middle">{0 if i == 0 else 1}</text>'
+        else:
+            n, d = lab[i]
+            b += (f'<text x="{x}" y="{base + 32}" {F_} font-size="20" text-anchor="middle">{n}</text>'
+                  f'<line x1="{x - 9}" y1="{base + 38}" x2="{x + 9}" y2="{base + 38}" stroke="#222" stroke-width="2"/>'
+                  f'<text x="{x}" y="{base + 58}" {F_} font-size="20" text-anchor="middle">{d}</text>')
+        for k in range(data.get(i, 0)):
+            b += f'<text x="{x}" y="{base - 16 - k * 30}" {F_} font-size="28" font-weight="700" fill="#2a5db0" text-anchor="middle">X</text>'
+    return _svg._svg(W, base + 70, b)
+
+
+SEEDS = seed_plot()
+LP = {"k": "lineplot", "from": 0, "to": 1, "den": 4, "data": [0.25, 0.5, 0.5, 0.5, 0.75, 0.75, 1, 1], "title": "Seedling heights (inches)"}
+
 WARM4 = [
     calc("25 × 4 =", "100", "Multiplication facts", "fluency"),
     calc("1/4 of 60 =", "15", "Fractions of an amount", "last year"),
     Wm(wq("Find the volume. Each cube is 1 cm³.", cuboid(3, 2, 2, s=30)) + fr("{B} cm³"), "12 cm³", "Find the volume of a 3 by 2 by 2 cuboid.", "Volume", "last month"),
     calc("5,000 − 2,346 =", "2,654", "Subtract", "last term"),
 ]
+WARM4[1]["slide"] = "1 quarter of 60 = ___"   # slide text in words (the sheet stacks 1/4 of 60)
 
 L = dict(
     id="G5_Endofyear_investigation_projects", warm_h=30, check_h=46,
@@ -27,7 +56,7 @@ L = dict(
     grade="Grade 5",
     title="End-of-year investigation projects",
     ican="I can use math to plan and investigate a real project.",
-    ccss="5.OA.A.1",
+    ccss="5.NBT.B.7, 5.MD.B.2, 5.MD.C.5",
     wrm="Custom end-of-year lesson · no WRM step",
     prereq=[
         calc("QR 2.50 × 4 =", "QR 10", "Multiply money", "check"),
@@ -52,7 +81,8 @@ L = dict(
         dict(wide=True, prompt="24 students chose a sport. What fraction chose football?", svg=SURVEY, work=fr("{B}"), a="1/2 (12 out of 24 is a half)"),
         dict(wide=True, prompt="What fraction chose basketball?", svg=SURVEY, work=fr("{B}"), a="1/4 (6 out of 24 is a quarter)"),
         dict(prompt="Tiny says: “Most students chose swimming.” Circle True or False. Explain.", work=TF + lines(1), a="False. Football has the most: 12 students."),
-        dict(prompt="Which graph best shows parts of a whole? Circle.", work=mc(["pie chart", "line graph", "table"]), a="a) pie chart"),
+        dict(wide=True, prompt="The class measured 8 seedlings for the garden. Find the difference between the tallest and the shortest seedling. Circle.",
+             svg=SEEDS, work=mc(["1/4 inch", "3/4 inch", "1 1/4 inches"]), a="b) 3/4 inch (1 − 1/4 = 3/4)"),
     ],
     youdo=[
         dict(stars=1, wide=True, prompt="A garden bed is 6 m long and 4 m wide. Find the area.", svg=BED, work=fr("{B} m²"), a="24 m²"),
@@ -74,7 +104,7 @@ L = dict(
 )
 L["student_intro"] = "In this lesson we will investigate real projects. We plan a party, a survey and a garden."
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.OA.A.1"
+L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.NBT.B.7, 5.MD.B.2, 5.MD.C.5"
 L["guide_url"] = ""
 L["guide"] = guide(
     one="An investigation uses math to answer a real question: ask, collect, organize, answer, explain: “I found that ___ because ___.”",
@@ -88,7 +118,7 @@ L["guide"] = guide(
     words=["“What is our question?”", "“What data do we need?”", "“Is there enough money? How do you know?”", "“Is there another answer that works?”"],
     routine="Read the project card. Say the question. Write the data in a table. Plan the steps on the grid. Answer in a sentence with units.",
     route=["Party: cost of juice (×).", "Party: budget left, then pizzas (−, ÷).", "Gift box: many boxes with volume 24.",
-           "Survey: a table, then fractions of a total.", "Survey: choose the best graph.", "Garden: area, perimeter, cost, then best shape."],
+           "Survey: a table, then fractions of a total.", "Garden: read a line plot of seedling heights.", "Garden: area, perimeter, cost, then best shape."],
     ido_watch=["<b>Writes 26.50 (24 + 2.50):</b> “Each student gets 1. How many lots of 2.50?”", "<b>Divides 200 by 35:</b> “Did we spend some money already?”"],
     talk="Partner A reads the project card and says the question. Partner B plans the steps. Both solve and agree on the sentence answer.",
     wedo_watch=["<b>Writes 1/12:</b> “12 is the part. 24 is the whole. What fraction is that?”", "<b>Agrees with Tiny:</b> “Which number in the table is the greatest?”"],
@@ -138,8 +168,12 @@ attach(L, {
         N("In this problem we check Tiny.", "Football has 12, swimming has 4. The most is football.", ["Find the greatest number: 12.", "That is football.", "Circle False."],
           "Frame: “Most students chose football.”", "Bar chart of the table.", "Circling True. Response: “Which number is the greatest?”",
           tools=[{"k": "barchart", "cats": ["Football", "Basketball", "Swimming", "Tennis"], "vals": [12, 6, 4, 2]}]),
-        N("In this problem we choose a graph.", "A pie chart shows parts of 1 whole. A line graph shows change over time.", ["Parts of a whole?", "Circle a)."],
-          "Frame: “A pie chart shows parts of a whole.”", "Show a pie chart and a line graph side by side.", "Circling line graph. Response: “Does it change over time?”"),
+        N("In this problem we read a line plot.", "Each X is 1 seedling. The tallest is at 1 inch (4 quarters), the shortest at 1 quarter inch. 4 quarters take away 1 quarter is 3 quarters.",
+          ["Find the X furthest right: 1 inch.", "Find the X furthest left: 1 quarter inch.", "1 − 1 quarter = 3 quarters.", "Circle b)."],
+          "Frame: “The tallest is ___. The shortest is ___. The difference is ___.” Pre-teach tallest, shortest, difference.",
+          "Count the quarter jumps on the line from the shortest X to the tallest X: 3 jumps.",
+          "Circling 1 1/4 (added). Response: “Difference: how far from the shortest to the tallest?”",
+          tools=[LP, {"k": "fractionbar", "den": 4, "shaded": 3}]),
     ],
     "youdo": [
         N("In this problem we find an area.", "6 × 4 = 24 m².", ["Length × width.", "6 × 4 = 24."], "Frame: “The area is 24 m².”", "Squared paper sketch.",
@@ -222,8 +256,10 @@ _support(L, {
     "wedo": [_pct(12, 24, "1 half", 50), _pct(6, 24, "1 quarter", 25),
              SC(["Make cube towers: 12, 6, 4 and 2 for the 4 sports.", "The tallest tower is football."], ["Draw a bar graph of the table.", "The tallest bar shows the most."],
                 "“Most means the greatest number.”", [{"k": "barchart", "cats": ["Football", "Basketball", "Swimming", "Tennis"], "vals": [12, 6, 4, 2]}, SPORT]),
-             SC(["Cut a paper circle into 4 parts for the 4 sports.", "The whole circle is all 24 students."], ["Sketch a pie chart and a line graph side by side.", "The pie chart shows parts of 1 whole."],
-                "“A pie chart is one whole cut into parts.”", [{"k": "barchart", "cats": ["Football", "Basketball", "Swimming", "Tennis"], "vals": [12, 6, 4, 2]}])],
+             SC(["Lay a ruler marked in quarter inches. Put a cube above each height: 1 at 1 quarter, 3 at 1 half, 2 at 3 quarters, 2 at 1 inch.",
+                 "Put a finger on the shortest cube and walk to the tallest: 3 quarter-inch jumps."],
+                ["Draw the line 0 to 1 in quarters. Mark the shortest and the tallest X.", "Draw 3 jumps of 1 quarter between them: 3 quarters."],
+                "“The difference is the distance from the shortest to the tallest: 4 quarters − 1 quarter = 3 quarters.”", [LP, {"k": "fractionbar", "den": 4, "shaded": 3}])],
     "youdo": [_area(6, 4),
               SC(["Walk around a 6 by 4 rectangle of tiles, counting each edge.", "6 + 4 + 6 + 4 = 20."], ["Draw the bed. Write each side length.", "Add the 4 sides: 20 m."],
                  "“Perimeter is the distance around the edge.”", [{"k": "grid", "cols": 8, "rows": 6}]),

@@ -1,4 +1,4 @@
-"""Grade 5 · Reasoning tasks. End-of-year review (G5 W38), custom lesson (no WRM step), CCSS 5.OA.A.1.
+"""Grade 5 · Reasoning tasks. End-of-year review (G5 W38), custom lesson (no WRM step), CCSS 5.NBT.A.3.B, 5.NF.B.5, 5.G.B.3, 4.OA.B.4.
 Reasoning with the year's number work: always, sometimes or never; true or false with "Explain"; spot the mistake;
 odd one out; find all the possibilities; find 2 numbers from clues. One routine: try examples, look for a pattern,
 explain with math words and a model, and test a counterexample. Test formats practised: multiple choice, "circle all
@@ -10,10 +10,12 @@ GRID = {"k": "grid"}
 
 WARM4 = [
     calc("9 × 7 =", "63", "Multiplication facts", "fluency"),
-    Wm(wq("Circle the 3D shape a net of 5 squares can make.") + choices(["cube", "open box", "pyramid"]), "open box", "A net of 5 squares makes ___.", "Nets", "last week"),
+    Wm(wq("Circle the 3D shape a net of 5 squares can make.") + choices(["cube", "cube with no top", "pyramid"]), "cube with no top", "A net of 5 squares makes ___.", "Nets", "last week"),
     calc("3,452 − 1,267 =", "2,185", "Subtraction", "last month"),
     calc("3/8 + 4/8 =", "7/8", "Add fractions", "last term"),
 ]
+WARM4[3]["slide"] = "3 eighths + 4 eighths = ___"   # slide text in words (the sheet stacks 3/8 + 4/8)
+WARM4[3]["a"] = "7 eighths"
 
 L = dict(
     id="G5_Reasoning_tasks", warm_h=30, check_h=46,
@@ -21,7 +23,7 @@ L = dict(
     grade="Grade 5",
     title="Reasoning tasks",
     ican="I can explain my thinking with examples and math words.",
-    ccss="5.OA.A.1",
+    ccss="5.NBT.A.3.B, 5.NF.B.5, 5.G.B.3, 4.OA.B.4",
     wrm="Custom end-of-year lesson · no WRM step",
     prereq=[
         calc("0.5 + 0.25 =", "0.75", "Add decimals", "check"),
@@ -69,7 +71,7 @@ L = dict(
 )
 L["student_intro"] = "In this lesson we will reason about numbers. We explain our thinking with examples."
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.OA.A.1"
+L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.NBT.A.3.B, 5.NF.B.5, 5.G.B.3, 4.OA.B.4"
 L["guide_url"] = ""
 L["guide"] = guide(
     one="We reason by trying examples, finding the pattern and explaining with math words: “It is ___ true because ___. For example, ___.”",
@@ -253,10 +255,10 @@ L["warm4_guides"] = [
        point="9 groups of 7 is one group less than 10 groups of 7.", ell="Frame: “9 times 7 is ___.”", tier2="Multiplication chart: column 7, down to row 9.",
        watch="Writing 56 or 72. Response: “10 sevens is 70. Take one 7 away.”", tools=[{"k": "multchart", "col": 7, "hit": [9, 7]}, {"k": "array", "rows": 9, "cols": 7}],
        support=_S(["Make 9 rows of 7 counters.", "10 rows would be 70; take 1 row: 63."], ["Draw a 9 by 7 array."], "“9 × 7 = 10 × 7 − 7.”", [{"k": "array", "rows": 9, "cols": 7}])),
-    gd(intro="In this box we find the shape a net of 5 squares makes.", steps=["A cube needs 6 square faces.", "5 squares: one face is missing.", "Circle open box."],
-       point="A net folds into a 3D shape; 5 squares make a cube with no lid.", ell="Frame: “5 squares make an ___.”", tier2="Fold a paper net.",
+    gd(intro="In this box we find the shape a net of 5 squares makes.", steps=["A cube needs 6 square faces.", "5 squares: one face is missing.", "Circle cube with no top."],
+       point="A net folds into a 3D shape; 5 squares make a cube with no lid.", ell="Frame: “5 squares make a ___.”", tier2="Fold a paper net.",
        watch="Circling cube. Response: “Count the faces of a cube: 6.”", tools=[{"k": "shapes3d", "shape": "cube", "show": ["net"]}],
-       support=_S(["Cut out a net of 5 squares.", "Fold it up: the top is open."], ["Draw the cross-shaped net and shade the missing lid."], "“A cube has 6 faces; 5 make an open box.”",
+       support=_S(["Cut out a net of 5 squares.", "Fold it up: the top is open."], ["Draw the cross-shaped net and shade the missing lid."], "“A cube has 6 faces; 5 make a cube with no top.”",
                   [{"k": "shapes3d", "shape": "cube", "show": ["faces", "net"]}])),
     gd(intro="In this box we subtract 1,267 from 3,452.", steps=["Ones: 2 − 7: exchange 1 ten. 12 − 7 = 5.", "Tens: 4 − 6: exchange 1 hundred. 14 − 6 = 8.", "Hundreds: 3 − 2 = 1.", "Thousands: 3 − 1 = 2. Write 2,185."],
        point="When a place does not have enough, we exchange 1 from the next place.", ell="Frame: “3,452 minus 1,267 is ___.”", tier2="Place value counters on a chart.",

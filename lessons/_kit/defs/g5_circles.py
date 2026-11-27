@@ -54,8 +54,8 @@ WARM4 = [
     # was a pie chart review: pie charts are now G5 enrichment (beyond CCSS), so last week's review is decimal sequences
     Wm(wq("Count up in 0.25s. What comes after 0.75?", None, "{B}"), "1",
        "0.25, 0.5, 0.75, ___", "Decimal sequences", "last week"),
-    Wm(wq("Find 1/5 of 40.", None, "{B}"), "8", "1/5 of 40 = ___", "Fractions", "last month"),
-    Wm(wq("Round 3.47 to 1 decimal place.", None, "{B}"), "3.5", "Round 3.47 to 1 decimal place.", "Decimals", "last term"),
+    Wm(wq("Find 1/5 of 40.", None, "{B}"), "8", "1 fifth of 40 = ___", "Fractions", "last month"),
+    Wm(wq("Round 3.47 to the nearest tenth.", None, "{B}"), "3.5", "Round 3.47 to the nearest tenth.", "Decimals", "last term"),
 ]
 
 L = dict(
@@ -241,7 +241,9 @@ def _S(concrete, visual, say, tools, ideas=None):
 
 
 def _r2d(r, u):
-    return _S([f"Cut a paper strip {r} long (a radius). Cut a second strip the same length.", "Lay both strips end to end through the center of a paper circle.",
+    s = f"{r} {u}" if u == "cm" else f"{r} cm long to stand for {r} {u}"
+    return _S([f"Cut a paper strip {s} (a radius). Cut a second strip the same length.",
+               "Lay both strips end to end through the center of a paper circle.",
                f"Together they reach edge to edge: the diameter is {r} + {r} = {2 * r if isinstance(r, int) else r * 2} {u}."],
               [f"Draw a circle. Draw the radius {r} {u} and a second radius straight on from it.", f"Draw a bar of 2 equal parts, {r} each."],
               "“A diameter is 2 radii end to end through the center.”", [DBL(r, u)] + ([RL(r)] if u == "cm" and r <= 15 else []))
@@ -249,7 +251,8 @@ def _r2d(r, u):
 
 def _d2r(d, u):
     h = d / 2 if d % 2 else d // 2
-    return _S([f"Cut a paper strip {d} {u} long: the diameter.", "Fold it in half: each half is a radius.", f"Half of {d} is {h}: the radius is {h} {u}."],
+    s = f"{d} {u} long" if u == "cm" else f"{d} cm long to stand for {d} {u}"
+    return _S([f"Cut a paper strip {s}: the diameter.", "Fold it in half: each half is a radius.", f"Half of {d} is {h}: the radius is {h} {u}."],
               [f"Draw the circle with the diameter. Mark the center in the middle.", f"Draw a bar {d} split into 2 equal parts: {h} each."],
               "“The center splits the diameter into 2 equal radii.”", [HLF(d, u)] + ([RL(d)] if u == "cm" and d <= 15 else []))
 
@@ -275,7 +278,7 @@ SUP = {
     "wedo": [
         _S(["Fold a paper circle to find its center. Put a dot there.", "Lay a straw from the dot to the edge: a radius.", "Check A, B and C: start at the dot? stop at the edge? A and C do."],
            ["Draw the 3 circles. Ring the center dot in each.", "Tick a line only if it touches the ring and the edge."], "“A radius starts at the center.”", [SH]),
-        _S(["Cut strips for each radius (8, 16) and fold strips for each diameter (8.4, 14).", "Radius to diameter: lay 2 strips end to end.", "Diameter to radius: fold in half."],
+        _S(["Cut paper strips to stand for each length: radius 8 and 16, diameter 8.4 and 14.", "Radius to diameter: lay 2 strips end to end.", "Diameter to radius: fold in half."],
            ["Draw × 2 arrows from Radius to Diameter, ÷ 2 arrows back.", "8 → 16; 4.2 ← 8.4; 16 → 32; 7 ← 14."], "“Bigger column is × 2, smaller column is ÷ 2.”",
            [TAB_T(["1", "2", "3", "4"], [["8 cm", "16 cm"], ["4.2 m", "8.4 m"], ["16 km", "32 km"], ["7 mm", "14 mm"]]), DBL(8, "cm"), HLF(8.4, "m")]),
         _r2d(12, "cm"),
@@ -285,7 +288,7 @@ SUP = {
         _d2r(12, "m"),
         _S(["Find the center dot of each circle.", "Lay a ruler on each green line. Does the ruler cover the dot?", "Only B goes through the center."],
            ["Draw each circle. Ring the dot.", "Tick the line that crosses the ring: B."], "“A diameter goes through the center.”", [SH]),
-        _S(["3.5 km: lay 2 strips of 3.5 end to end: 7.", "9 mm: fold a 9 strip in half: 4.5.", "12.6 cm: fold in half: 6.3. 4 cm: 2 strips: 8."],
+        _S(["Paper strips stand for the lengths. 3.5 km: lay 2 strips of 3.5 end to end: 7.", "9 mm: fold a 9 strip in half: 4.5.", "12.6 cm: fold in half: 6.3. 4 cm: 2 strips: 8."],
            ["Draw × 2 and ÷ 2 arrows beside the table.", "Draw a bar of 9 split in 2: 4.5 each."], "“Radius × 2 is the diameter. Diameter ÷ 2 is the radius.”",
            [TAB_T(["1", "2", "3", "4"], [["3.5 km", "7 km"], ["4.5 mm", "9 mm"], ["6.3 cm", "12.6 cm"], ["4 cm", "8 cm"]]), HLF(9, "mm")]),
         _r2d(15, "cm"),
@@ -315,14 +318,14 @@ L["warm4_guides"] = [
     _gd(intro="We continue a decimal sequence.", steps=["Each step adds 0.25.", "0.75 + 0.25 = 1.", "Write 1."], point="The numbers go up by 0.25 each time. 4 quarters make 1 whole, so after 0.75 comes 1.",
         ell="Frame: “The next number is ___.”", tier2="Jump in quarters on a number line from 0 to 1.", watch="Writing 0.100 or 0.80. Response: “75 hundredths and 25 hundredths make 100 hundredths. That is 1.”",
         tools=[{"k": "numberline", "from": 0, "to": 1, "den": 4, "labels": "all", "jumps": [[0, 0.25, "+ 0.25"], [0.25, 0.5, "+ 0.25"], [0.5, 0.75, "+ 0.25"], [0.75, 1, "+ 0.25"]]}],
-        support=_S(["Use 4 quarter coins (25 dh each) and count: 25, 50, 75, 100 dh.", "100 dh is QR 1, so the next number is 1."], ["Draw a number line 0 to 1 in quarters.", "Jump 0.25 each time: 0.25, 0.5, 0.75, 1."],
+        support=_S(["Use 4 coins of 25 dh and count: 25, 50, 75, 100 dh.", "100 dh is QR 1, so the next number is 1."], ["Draw a number line 0 to 1 in quarters.", "Jump 0.25 each time: 0.25, 0.5, 0.75, 1."],
                    "“Add 0.25 each time.”", [{"k": "numberline", "from": 0, "to": 1, "den": 4, "labels": "all"}, {"k": "decimalgrid", "shaded": 75}])),
     _gd(intro="We find a fraction of an amount.", steps=["1/5 means 1 of 5 equal parts.", "40 ÷ 5 = 8.", "Write 8."], point="To find 1/5 of 40, we share 40 into 5 equal parts.",
         ell="Frame: “1/5 of 40 is ___.”", tier2="Use a bar of 5 equal parts.", watch="Writing 200 or 35. Response: “Share 40 into 5 equal parts.”",
         tools=[{"k": "barmodel", "mode": "share", "total": 40, "groups": 5, "each": "?", "answer": 8}],
         support=_S(["Share 40 counters into 5 equal groups: 8 each.", "Take 1 group: 8."], ["Draw a bar of 40 in 5 equal parts. Shade 1 part: 8."],
                    "“The whole is 40. 1/5 is 1 of 5 equal parts.”", [{"k": "barmodel", "mode": "share", "total": 40, "groups": 5, "each": "?", "answer": 8}, {"k": "fractionbar", "den": 5, "shaded": 1}])),
-    _gd(intro="We round to 1 decimal place.", steps=["3.47 is between 3.4 and 3.5.", "Look at the hundredths: 7.", "Round up: 3.5."], point="3.47 is past the halfway point 3.45, so it is nearer 3.5.",
+    _gd(intro="We round 3.47 to the nearest tenth.", steps=["3.47 is between 3.4 and 3.5.", "Look at the hundredths: 7.", "Round up: 3.5."], point="3.47 is past the halfway point 3.45, so it is nearer 3.5.",
         ell="Frame: “3.47 is nearer ___.”", tier2="Use the number line from 3.4 to 3.5.", watch="Writing 3.4. Response: “Is it past 3.45?”",
         tools=[{"k": "numberline", "from": 3.4, "to": 3.5, "step": 0.01, "decimals": 2, "labels": [3.4, 3.45, 3.5], "marks": [3.47]}],
         support=_S(["Shade 3.47 on decimal grids: 3 whole grids and 47 hundredths.", "47 hundredths is nearer 50 than 40: 3.5."], ["Draw a number line 3.4 to 3.5. Mark 3.45 and 3.47."],

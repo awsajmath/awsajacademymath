@@ -17,7 +17,7 @@ GRID = {"k": "grid", "cols": 12, "rows": 8}
 WARM4 = [
     calc("7 × 9 =", "63", "Multiplication facts", "fluency"),
     Wm(wq("a = 5. Find the value of 3a + 2.") + fr("3a + 2 = {B}"), "17", "a = 5. Find the value of 3a + 2.", "Substitution", "last week"),
-    Wm(wq("Find 1/4 of 80.") + fr("{B}"), "20", "Find 1/4 of 80.", "Fractions", "last month"),
+    Wm(wq("Find 1/4 of 80.") + fr("{B}"), "20", "Find 1 quarter of 80.", "Fractions", "last month"),
     calc("2,406 × 3 =", "7,218", "Multiply", "last term"),
 ]
 
@@ -70,14 +70,14 @@ L = dict(
         dict(stars=2, prompt="Jo thinks of a number, n. She doubles it. Then she adds 3. She gets 15. Write an equation. Find n.",
              work=fr("n = {B}"), a="2n + 3 = 15, so 2n = 12 and n = 6", multistep=True),
         dict(stars=3, prompt="The perimeter of the rectangle is 40 cm. Find x. Then find the area.",
-             svg=rect_dims("2x + 1 cm", "5 cm", w=380, h=150), work=frs("x = {B}", "Area = {B} cm²"),
+             svg=rect_dims("(2x + 1) cm", "5 cm", w=380, h=150), work=frs("x = {B}", "Area = {B} cm²"),
              a="x = 7 (2 × (2x + 1) + 10 = 40, so 2x + 1 = 15); area = 15 × 5 = 75 cm²", multistep=True),
         dict(stars=3, prompt="Alex is y years old. Brett is 3 years older. Their ages add up to 25. How old is each?",
              work=frs("Alex = {B}", "Brett = {B}"), a="y + y + 3 = 25, so 2y = 22: Alex 11, Brett 14", multistep=True),
     ],
     exit=[
         dict(wide=True, prompt="Solve 3b + 4 = 19. Show both steps.", work=frs("3b = {B}", "b = {B}"), a="15; 5"),
-        dict(wide=True, prompt="Solve 20 = 4b + 2. Then check your answer.", work=frs("4b = {B}", "b = {B}"), a="18; 4.5 (4 × 4.5 + 2 = 20)",
+        dict(wide=True, prompt="Solve 26 = 4b + 2. Then check your answer.", work=frs("4b = {B}", "b = {B}"), a="24; 6 (4 × 6 + 2 = 26)",
              multistep=True),
     ],
 )
@@ -109,7 +109,7 @@ L["guide"] = guide(
     stuck="Give cups and counters: hide the same number under each cup, then take counters off both sides.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud. Multi-step problems have a grid to work on.",
     skip="Protect: subtract then divide on equations like 3x + 2 = 14, with a check. Leave the perimeter (★★★ 7) and the ages (★★★ 8) until the order is secure.",
-    exits=["3b = 15, b = 5.", "4b = 18, b = 4.5, check 4 × 4.5 + 2 = 20."],
+    exits=["3b = 15, b = 5.", "4b = 24, b = 6, check 4 × 6 + 2 = 26."],
     show="Show Tiny's “20 ÷ 2 = 10, 10 − 6 = 4”. “Do you agree? Put 4 back in. What went wrong?” Subtract 6 first: x = 7.",
     stems="“First I subtract ___ from both sides.” “Then I divide both sides by ___.” “So x = ___.” “I checked by putting my answer back in.”",
     support="Cups and counters, letter cubes, a balance picture, bar model strips, a multiplication chart.",
@@ -190,8 +190,8 @@ attach(L, {
     "exit": [
         N("In this problem we solve 3b + 4 = 19.", "19 − 4 = 15, 15 ÷ 3 = 5.", ["Subtract 4.", "Divide by 3."], "Read the question aloud.",
           "Read aloud; no prompting.", "Writing 7.67 or 23. Note it.", reveals="Correct order of inverses."),
-        N("In this problem we solve and check.", "The equation is the other way round: 4b + 2 = 20. 20 − 2 = 18, 18 ÷ 4 = 4.5. Check: 4 × 4.5 + 2 = 20.",
-          ["Subtract 2.", "Divide by 4.", "Substitute back."], "Read the question aloud.", "Read aloud.", "Writing 5.5 or no check. Note it.",
+        N("In this problem we solve and check.", "The equation is the other way round: 4b + 2 = 26. 26 − 2 = 24, 24 ÷ 4 = 6. Check: 4 × 6 + 2 = 26.",
+          ["Subtract 2.", "Divide by 4.", "Substitute back."], "Read the question aloud.", "Read aloud.", "Writing 7 (added 2) or no check. Note it.",
           reveals="Solves an equation written the other way round and checks."),
     ],
 })
@@ -231,14 +231,15 @@ _tools("youdo", 0, [PW(14, ["x", "x", "x", 2]), FMQ(["× 3", "+ 2"], 14, 4)])
 _tools("youdo", 3, [FMQ(["× 10", "− 2"], 46, 4.8), {"k": "pvchart", "cols": ["T", "O", "t"], "digits": 48}])
 _tools("youdo", 4, [{"k": "functionmachine", "input": 4, "rules": ["× 2", "+ 1"], "output": "?", "answer": 9}, {"k": "functionmachine", "input": 4, "rules": ["× 5", "+ 4"], "output": "?", "answer": 24}])
 _tools("exit", 0, [PW(19, ["b", "b", "b", 4]), FMQ(["× 3", "+ 4"], 19, 5)])
-_tools("exit", 1, [PW(20, ["b", "b", "b", "b", 2]), FMQ(["× 4", "+ 2"], 20, 4.5)])
+_tools("exit", 1, [PW(26, ["b", "b", "b", "b", 2]), FMQ(["× 4", "+ 2"], 26, 6)])
 
 
 def EQ(k, v, op, c, total, ans, ctx=None):
     """support: k v op c = total."""
     mid = total - c if op == "+" else total + c
     undo = f"take away {c}" if op == "+" else f"put {c} back"
-    conc = [f"Make {k} cups (each holds {v}) and {c} loose counters" + (" taken away" if op == "−" else "") + f": the total is {total}.",
+    conc = [f"Make {k} cups (each holds {v}) and {c} loose counters: the total is {total}." if op == "+" else
+            f"Make {k} cups (each holds {v}). Take {c} counters out: {total} are left.",
             f"Undo {op} {c}: {undo}. Now {mid} counters are in the {k} cups.", f"Share {mid} equally into the {k} cups: {ans} in each."]
     if ctx: conc.insert(0, ctx)
     return _sup(conc, [f"Bar model: {total} on top; {k} boxes of {v} and a box of {c} below." if op == "+" else f"Bar model: {k} boxes of {v} = {total} + {c} = {mid}.",
@@ -257,7 +258,9 @@ _cards("ido", [EQ(2, "s", "+", 2, 10, 4, "On a balance: 2 cups and 2 counters on
                EQ(3, "x", "+", 3, 21, 6), EQ(4, "t", "−", 4, 36, 10)])
 _cards("wedo", [EQ(2, "y", "+", 4, 16, 6), EQ(3, "b", "+", 10, 46, 12), EQ(5, "x", "+", 1, 31, 6),
                 EQ(2, "x", "+", 6, 20, 7, "Tiny divided first. Check Tiny's 4: 2 × 4 + 6 = 14, not 20.")])
-_cards("youdo", [EQ(3, "x", "+", 2, 14, 4), EQ(2, "a", "+", 9, 21, 6), EQ(3, "n", "+", 2, 17, 5), EQ(10, "g", "−", 2, 46, 4.8),
+_cards("youdo", [EQ(3, "x", "+", 2, 14, 4), EQ(2, "a", "+", 9, 21, 6), EQ(3, "n", "+", 2, 17, 5), _sup(["Undo − 2: add 2 to both sides. 46 + 2 = 48, so 10g = 48.", "Put 48 on a place value chart with counters.", "÷ 10: slide every counter 1 place right: 4.8."],
+                      ["Bar model: 10 boxes of g = 46 + 2 = 48.", "48 ÷ 10: each digit moves 1 place right: g = 4.8."], "“Undo the − first, then the ×. Check: 10 × 4.8 − 2 = 46.”",
+                      [FMQ(["× 10", "− 2"], 46, 4.8), {"k": "pvchart", "cols": ["T", "O", "t"], "digits": 48}]),
                  _sup(["Put 4 counters in each x cup.", "2x + 1: 2 cups and 1 = 9. True.", "3x − 2: 12 − 2 = 10. True.", "5x + 4: 20 + 4 = 24, not 20. 4x − 6: 16 − 6 = 10. True."],
                       ["Replace x with 4 in each equation."], "“Put 4 in for x. Are both sides the same?”",
                       [{"k": "functionmachine", "input": 4, "rules": ["× 5", "+ 4"], "output": "?", "answer": 24}]),
@@ -265,7 +268,7 @@ _cards("youdo", [EQ(3, "x", "+", 2, 14, 4), EQ(2, "a", "+", 9, 21, 6), EQ(3, "n"
                  _sup(["Make the rectangle with string: 2 long sides (2x + 1) and 2 short sides (5).", "40 − 10 = 30 for the 2 long sides: each is 15.", "2x + 1 = 15: 2x = 14, x = 7.", "Area: 15 × 5 = 75 cm²."],
                       ["Bar: 40 = long + 5 + long + 5."], "“Find the long side first. Then solve for x.”", [PW(40, ["?", 5, "?", 5]), {"k": "array", "rows": 5, "cols": 15, "showTotal": True}]),
                  EQ(2, "y", "+", 3, 25, 11, "Alex is y, Brett is y + 3: y + y + 3 = 25. Brett is 11 + 3 = 14.")])
-_cards("exit", [EQ(3, "b", "+", 4, 19, 5), EQ(4, "b", "+", 2, 20, 4.5, "20 = 4b + 2 is the same as 4b + 2 = 20.")])
+_cards("exit", [EQ(3, "b", "+", 4, 19, 5), EQ(4, "b", "+", 2, 26, 6, "26 = 4b + 2 is the same as 4b + 2 = 26.")])
 
 L["warm4_guides"] = [
     _gd(intro="In this box we use a times fact.", steps=["7 × 9: 7 × 10 = 70.", "Take away 1 seven: 63."], point="9 sevens is 10 sevens take away 1 seven.",
