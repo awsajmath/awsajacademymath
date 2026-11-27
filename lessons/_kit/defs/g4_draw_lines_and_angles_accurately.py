@@ -16,7 +16,7 @@ RU = {"k": "ruler", "unit": "cm", "length": 15}
 WARM4 = [
     calc("8 × 7 =", "56", "Multiplication", "fluency"),
     Wm(wq("Circle the obtuse angle.", angle_set([50, 120, 90], L=110)), "B (120°)", "Which angle is obtuse?", "Angles", "last week"),
-    Wm(big("0.6 + 0.25 = {B}"), "0.85", "0.6 + 0.25 = ___", "Decimals", "last month"),
+    Wm(big("6/10 + 25/100 = {B}"), "85/100", "6/10 + 25/100 = ___", "Fractions", "last month"),
     calc("3,456 + 2,875 =", "6,331", "Addition", "last term"),
 ]
 
@@ -93,7 +93,7 @@ L["guide"] = guide(
     dnm="the center of the protractor on the end of the line (the vertex) and 0 along the line. Check “bigger or smaller than 90°?” before you mark.",
     model="A protractor on a start line: the red dot is the vertex; count up from the 0 that sits on the line.",
     avoid="Freehand angles. Reflex angles and missing angle sums (later steps).",
-    strands=["multiplication (fluency)", "angles (last week)", "decimals (last month)", "addition (last term)"],
+    strands=["multiplication (fluency)", "angles (last week)", "fractions (last month)", "addition (last term)"],
     checks=["100° is bigger than a right angle.", "Reads a protractor: 50°.", "Reads a ruler: 6 cm."],
     gate="if a student cannot measure an angle (yesterday's step), they cannot mark one. Re-model measuring with a display protractor first.",
     vocab=[("protractor", "a tool to measure and draw angles"), ("vertex", "the point where 2 lines meet"), ("scale", "the numbers around the protractor")],

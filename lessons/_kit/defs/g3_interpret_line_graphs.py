@@ -40,7 +40,7 @@ DIFF = big("{B} − {B} = {B}")
 
 WARM4 = [
     calc("6 × 4 =", "24", "Multiply facts", "fluency"),
-    calc("0.3 + 0.4 =", "0.7", "Decimals", "last week"),
+    calc("35 ÷ 5 =", "7", "Divide facts", "last week"),
     Wm(big(f"Find {sf(1, 4)} of 20.") + big("{B}"), "5", "Find 1 fourth of 20.", "Fractions", "last month"),
     calc("342 + 157 =", "499", "Add", "last term"),
 ]
@@ -106,7 +106,7 @@ L["guide"] = guide(
     dnm="name both axes and the scale first. A value: up from the time to the line, then across. A time: across from the value to the line, then down. Between 2 points we can only estimate.",
     model="The line graph with an L-shaped trace (a ruler or a finger): from the axis to the line to the other axis.",
     avoid="Reading the scale in 1s when it goes up in 2s, 5s or 10s. Saying a value between points cannot be found (estimate it).",
-    strands=["multiply facts (fluency)", "decimals (last week)", "fractions (last month)", "add (last term)"],
+    strands=["multiply facts (fluency)", "divide facts (last week)", "fractions (last month)", "add (last term)"],
     checks=["Count in 5s.", "A scale in 2s: 0, 2, 4, 6, 8.", "35 − 20 = 15."],
     gate="if students cannot say which axis is time and which is the amount, compare a bar graph and a line graph and label both axes first (TA pre-teach).",
     vocab=[("axis", "the number line across or up the side of a graph"), ("scale", "the numbers along the side"), ("estimate", "a careful guess")],

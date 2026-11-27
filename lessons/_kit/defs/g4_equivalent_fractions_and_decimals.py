@@ -30,7 +30,7 @@ L = dict(
         Wb(f'Circle the fraction equal to 1/2.{choices(["3/8", "4/8", "5/8"])}', "4/8", "Which fraction is equal to 1/2: 3/8, 4/8 or 5/8?", "Fractions", "last month"),
     ],
     prereq=[
-        dict(q=f'Write 25/100 as a decimal. Circle.{choices(["0.25", "2.5", "0.025"])}', a="0.25", slide="25/100 as a decimal: 0.25, 2.5 or 0.025?"),
+        dict(q=f'Write 25/100 as a decimal. Circle.{choices(["0.25", "2.5", "0.52"])}', a="0.25", slide="25/100 as a decimal: 0.25, 2.5 or 0.52?"),
         dict(q=f'Complete.{big(f"1/2 = {FD(100)}")}', a="50/100", slide="1/2 = ___ hundredths"),
         dict(q=f'How many equal intervals?{vis(fline(4, top={0: "0", 4: "1"}))}{big(f"{BOX} intervals")}', a="4", slide="How many equal intervals from 0 to 1?"),
     ],

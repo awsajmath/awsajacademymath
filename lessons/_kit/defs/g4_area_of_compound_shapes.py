@@ -29,7 +29,7 @@ ARR = lambda r, c: {"k": "array", "rows": r, "cols": c, "showTotal": True}
 WARM4 = [
     calc("8 × 12 =", "96", "Multiplication", "fluency"),
     Wm(wq("Is a rectangle a regular polygon?", None, pick("yes", "no")), "no", "Is a rectangle a regular polygon?", "Shape", "last week"),
-    calc("3.5 + 2.7 =", "6.2", "Decimals", "last month"),
+    calc("5/10 + 27/100 =", "77/100", "Fractions", "last month"),
     Wm(wq("Find the perimeter.", tri([(0, 0), (6, 0), (6, 4), (0, 4)], s=30, fs=26, labels=["6 cm", "4 cm", None, None]), "{B} cm"), "20 cm",
        "Find the perimeter of a 6 cm by 4 cm rectangle.", "Perimeter", "last term"),
 ]
@@ -104,7 +104,7 @@ L["guide"] = guide(
     dnm="use the right 2 lengths for each rectangle (not the whole shape's sides), find missing lengths first, and write square units (cm², m²).",
     model="An L shape with a dashed split line and letters A and B; the same shape on a 1 cm grid to count and check; a whole rectangle with a cut-out corner.",
     avoid="Multiplying the 2 longest sides (8 × 8). Adding lengths instead of areas. Leaving off the square units.",
-    strands=["multiplication (fluency)", "shape (last week)", "decimals (last month)", "perimeter (last term)"],
+    strands=["multiplication (fluency)", "shape (last week)", "fractions (last month)", "perimeter (last term)"],
     checks=["5 by 3 rectangle: 15 cm².", "6 × 7 = 42.", "9 m by 4 m: 36 m²."],
     gate="if the area of a rectangle is not automatic, run the TA pre-teach (draw 3 by 5 on a cm grid, count, then 5 × 3) first.",
     vocab=[("area", "the space inside a shape, in square units"), ("compound shape", "a shape made of 2 or more rectangles"), ("split", "cut a shape into parts")],

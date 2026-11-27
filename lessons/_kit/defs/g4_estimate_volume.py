@@ -16,7 +16,7 @@ S3 = lambda *names: {"k": "shapes3d", "shapes": list(names)}
 WARM4 = [
     calc("6 × 8 =", "48", "Multiply", "fluency"),
     Wm(wq("Translate (4, 2) 3 squares up. Write the new point.", None, "({B}, {B})"), "(4, 5)", "(4, 2) moves 3 up: new point?", "Translation", "last week"),
-    Wm(wq("Write 0.75 as a percentage.", None, "{B}%"), "75", "0.75 = ___%", "Percentages", "last month"),
+    Wm(wq("Write 75/100 as a decimal.", None, "75/100 = {B}"), "0.75", "75/100 = ___", "Decimals", "last month"),
     dict(q='<p class="big">24 × 6 =</p>', a="144", slide="24 × 6 = ___", strand="Multiply", when="last term", calc=True),
 ]
 
@@ -95,7 +95,7 @@ L["guide"] = guide(
     dnm="Only rectangular prisms give an exact volume with cubes; for curved or slanted solids say “about”. Cubes leave gaps, so the real volume of a can is greater than the cubes used.",
     model="1 layer of cm cubes × the number of layers (the prism: 8 × 7, about 56 cm³); a known volume (a 250 cm³ cup) to estimate big things.",
     avoid="The l × w × h formula (later). Expecting an exact answer for a cone or a sphere. Counting a big object cube by cube.",
-    strands=["multiply (fluency)", "translation (last week)", "percentages (last month)", "multiply (last term)"],
+    strands=["multiply (fluency)", "translation (last week)", "decimals (last month)", "multiply (last term)"],
     checks=["Counts 6 cubes.", "6 × 4 = 24.", "Picks a sensible estimate."],
     gate="if “cubes in 1 layer × layers” is not secure, build a rectangular prism with cubes and count it layer by layer before estimating.",
     vocab=[("volume", "the space a solid takes up, in cubes"), ("estimate", "a close answer, not exact"), ("cubic centimeter (cm³)", "a cube 1 cm long, 1 cm wide and 1 cm tall")],

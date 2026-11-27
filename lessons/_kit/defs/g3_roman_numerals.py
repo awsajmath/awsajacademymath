@@ -183,8 +183,8 @@ def _pv(n):
     return [{"k": "pvchart", "cols": ["H", "T", "O"] if n >= 100 else ["T", "O"], "digits": n}]
 
 
-L["warm"][1] = dict(low=dict(q=f'Find the total.{coins_svg([50, 10, 5], grade="Grade 3")}', a="QR 0.65", slide="Find the total."),
-                    high=dict(q=f'Find the total.{coins_svg([50, 10, 5], grade="Grade 3")}', a="QR 0.65", slide="Find the total."))
+L["warm"][1] = dict(low=dict(q=f'Find the total.{coins_svg([50, 10, 5], grade="Grade 3")}', a="65 dh", slide="Find the total."),
+                    high=dict(q=f'Find the total.{coins_svg([50, 10, 5], grade="Grade 3")}', a="65 dh", slide="Find the total."))
 L["warm4"] = [
     dict(q='<p class="big">48 ÷ 6 =</p>', a="8", slide="48 ÷ 6 = ___", strand="Divide", when="fluency", calc=True),
     dict(q=f'Count the vertices.<div class="vis">{polygon(6, r=56)}</div><p class="frame">{BOX} vertices</p>', a="6 vertices (a hexagon)",

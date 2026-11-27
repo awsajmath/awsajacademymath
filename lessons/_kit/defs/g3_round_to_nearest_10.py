@@ -189,8 +189,8 @@ def _nl(v, lo, hi):
              "labels": [lo, (lo + hi) // 2, hi], "marks": [v]}]
 
 
-L["warm"][3] = dict(low=dict(q=f'Find the total.{coins_svg([50, 25, 10, 10], grade="Grade 3")}', a="QR 0.95", slide="Find the total."),
-                    high=dict(q=f'Find the total.{coins_svg([50, 25, 10, 10], grade="Grade 3")}', a="QR 0.95", slide="Find the total."))
+L["warm"][3] = dict(low=dict(q=f'Find the total.{coins_svg([50, 25, 10, 10], grade="Grade 3")}', a="95 dh", slide="Find the total."),
+                    high=dict(q=f'Find the total.{coins_svg([50, 25, 10, 10], grade="Grade 3")}', a="95 dh", slide="Find the total."))
 L["warm_domains"] = ["Multiply", "Fractions", "Shapes", "Money"]
 L["warm4"] = [
     dict(q='<p class="big">7 × 4 =</p>', a="28", slide="7 × 4 = ___", strand="Multiply", when="fluency", calc=True),

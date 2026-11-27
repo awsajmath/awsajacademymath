@@ -57,8 +57,8 @@ L = dict(
     student_intro="In this lesson we will draw and name points, lines, line segments and rays.",
     warm4=[
         dict(q='<p class="big">9 × 6 =</p>', a="54", slide="9 × 6 = ___", strand="Multiply", when="fluency", calc=True),
-        dict(q=f'Find the percent shaded.<div class="vis">{grid100(3, 0, cell=20)}</div><p class="frame">{BOX} %</p>', a="30%",
-             slide="What percent of the grid is shaded?", strand="Percents", when="last week"),
+        dict(q=f'Write the decimal shaded.<div class="vis">{grid100(3, 0, cell=20)}</div><p class="frame">{BOX}</p>', a="0.3 (or 0.30)",
+             slide="What decimal of the grid is shaded?", strand="Decimals", when="last week"),
         dict(q='<p class="big">5,002 − 1,348 =</p>', a="3,654", slide="5,002 − 1,348 = ___", strand="Subtract", when="last term", calc=True),
         dict(q=f'Find 3/4 of 20.<div class="vis">{counters(4, 5, 1, r=19, cols=2, ggap=18)}</div><p class="frame">{BOX}</p>', a="15",
              slide="Find 3/4 of 20.", strand="Fractions", when="last month"),
@@ -117,7 +117,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> an arrow means it goes on forever; a ray is named from its endpoint first (ray PQ starts at P). Use a ruler for every straight drawing.</div>
 <h4>Key model</h4><p>Black dots with capital letters, straight paths, arrows only where the path goes on forever.</p>
 <h4>Avoid</h4><p>Angles, parallel and perpendicular lines (next lessons). Symbol notation.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply facts, percents, subtract, fractions.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply facts, decimals, subtract, fractions.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count vertices.</li><li>Count sides.</li><li>Straight or curved.</li></ul>
 <div class="dnm"><b>Gate:</b> if “vertex” is not secure, trace shapes with a finger and touch each corner.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>line segment</b> = a straight path with 2 endpoints</li><li><b>ray</b> = 1 endpoint and 1 arrow</li><li><b>line</b> = 2 arrows: it goes on forever both ways</li></ul>
@@ -133,7 +133,7 @@ L["guide"] = {
 <h4>Show call</h4><p>Show a line drawn with no arrows. “Is it a line? What is missing?”</p>""",
     "Sheet": sheet_guide("“This is a ___.” “It has ___ endpoints and ___ arrows.” “Ray ___ starts at ___.”", "Rulers, dot paper, sticky dots for points, string for a line."),
 }
-L["warm_guide"] = warm_guide(["multiply facts", "percents", "subtract", "fractions"], "Give a multiplication chart for box 1 and counters for box 4.")
+L["warm_guide"] = warm_guide(["multiply facts", "decimals", "subtract", "fractions"], "Give a multiplication chart for box 1 and counters for box 4.")
 L["learn_guide"] = _gd(
     intro="In this lesson we will draw and name points, lines, line segments and rays.",
     point="Look at the ends: 2 endpoints, 1 endpoint and 1 arrow, or 2 arrows.",

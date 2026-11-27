@@ -20,7 +20,7 @@ V = f'<div class="vis">{{}}</div>'
 WARM4 = [
     calc("8 × 4 =", "32", "Multiplication facts", "fluency"),
     Wm(big("Translate (2, 3) 3 squares right.") + big("New point: ( {B} , {B} )"), "(5, 3)", "(2, 3) moves 3 right: new point?", "Translation", "last week"),
-    Wm(big("Write QR 2 and 5 dh with a decimal point.") + big("QR {B}"), "2.05", "QR 2 and 5 dh = QR ___", "Money", "last month"),
+    Wm(big("Write QR 2 and 5 dh in dirhams.") + big("{B} dh"), "205", "QR 2 and 5 dh = ___ dh", "Money", "last month"),
     calc("503 − 268 =", "235", "Column subtraction", "last term"),
 ]
 
@@ -96,7 +96,7 @@ L["guide"] = guide(
     dnm="look for diagonal lines too, not only vertical and horizontal. 2 equal parts are not enough: the halves must match when folded.",
     model="Paper shapes to fold and a small mirror on the line; shaded squares on a grid with a dashed line.",
     avoid="Completing a symmetric figure (next step); rotational symmetry; calling any line that cuts a shape in half a line of symmetry (a rectangle's diagonal).",
-    strands=["multiplication facts (fluency)", "translation (last week)", "money with a decimal point (last month)", "column subtraction (last term)"],
+    strands=["multiplication facts (fluency)", "translation (last week)", "money in dirhams (last month)", "column subtraction (last term)"],
     checks=["Says Yes for the line on the heart.", "Names the diagonal line.", "A pentagon has 5 sides."],
     gate="if students think symmetry is only vertical or horizontal, fold a paper square 4 ways first (a diagonal fold still matches).",
     vocab=[("line of symmetry", "a fold line: the 2 halves match"), ("reflection", "a mirror image"), ("diagonal", "a slanted line")],

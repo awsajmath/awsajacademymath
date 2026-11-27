@@ -20,7 +20,7 @@ def J(a, b, **k):
 WARM4 = [
     calc("9 × 6 =", "54", "Multiplication facts", "fluency"),
     Wm(wq("Count back in 2s. Write the next number.") + fr("4, 2, 0, {B}"), "−2", "Count back in 2s: 4, 2, 0, ___", "Negative numbers", "last week"),
-    calc("3.6 × 10 =", "36", "Multiply by 10", "last month"),
+    calc("36 × 10 =", "360", "Multiply by 10", "last month"),
     Wm(wq("A square has sides of 7 cm. Find the perimeter.") + fr("Perimeter = {B} cm"), "28 cm", "A square has sides of 7 cm. Find the perimeter.",
        "Perimeter", "last term"),
 ]

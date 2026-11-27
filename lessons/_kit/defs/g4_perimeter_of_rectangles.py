@@ -15,7 +15,7 @@ PER = lambda u="cm": fr("Perimeter = {B} " + u)
 WARM4 = [
     calc("6 × 9 =", "54", "Multiplication", "fluency"),
     Wm(big("A right angle is {B}°."), "90", "A right angle is ___ degrees.", "Angles", "last week"),
-    Wm(big("0.25 + 0.5 = {B}"), "0.75", "0.25 + 0.5 = ___", "Decimals", "last month"),
+    Wm(big("25/100 + 50/100 = {B}"), "75/100", "25/100 + 50/100 = ___", "Fractions", "last month"),
     calc("5,302 − 1,476 =", "3,826", "Subtraction", "last term"),
 ]
 
@@ -86,7 +86,7 @@ L["guide"] = guide(
     dnm="label the 2 missing sides before adding, so no side is missed. Perimeter is a length: cm, not square cm.",
     model="A rectangle with 2 sides labeled; students write the 2 opposite sides, then add all 4.",
     avoid="Area (a later step). Rectilinear shapes (next steps).",
-    strands=["multiplication (fluency)", "angles (last week)", "decimals (last month)", "subtraction (last term)"],
+    strands=["multiplication (fluency)", "angles (last week)", "fractions (last month)", "subtraction (last term)"],
     checks=["Reads a ruler: 5 cm.", "Adds 4 numbers: 22.", "2 × 7 = 14."],
     gate="if students add only the 2 labeled sides, stop: walk a finger around a real rectangle and count the 4 sides.",
     vocab=[("perimeter", "the distance around a shape"), ("side", "one edge of a shape"), ("opposite", "across from each other")],

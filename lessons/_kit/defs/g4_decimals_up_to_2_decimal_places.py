@@ -48,9 +48,9 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Complete. Use the chart.", svg=pvd([0, 8, 3], cw=120, r=16),
-             work=frs("0.83 = 0.8 + {B}", "0.83 = {B} tenths and {B} hundredths"), a="0.03. 8 tenths and 3 hundredths."),
-        dict(prompt="Partition 0.83 another way. Complete.", work=frs("0.83 = 0.7 + {B}", "0.83 = 7 tenths and {B} hundredths"),
-             a="0.13. 13 hundredths."),
+             work=frs("83 hundredths = 80 hundredths + {B} hundredths", "0.83 = {B} tenths and {B} hundredths"), a="3. 8 tenths and 3 hundredths."),
+        dict(prompt="Partition 0.83 another way. Complete.", work=frs("83 hundredths = 70 hundredths + {B} hundredths", "0.83 = 7 tenths and {B} hundredths"),
+             a="13. 13 hundredths."),
         dict(prompt="Tiny says: “7 ones and 2 hundredths is 7.2.” Is Tiny right?", svg=svg.speech("Tiny", "7 ones and 2 hundredths is 7.2", 300),
              work=yes_no() + fr("The number is {B}"), a="No. There are 0 tenths: 7.02."),
         dict(prompt="Which number has 5 in the tenths? Circle it.", work=mc(["53", "5.3", "0.53", "0.35"]), a="b) 5.3"),
@@ -59,7 +59,7 @@ L = dict(
         dict(stars=1, prompt="Write the number on the chart.", svg=pvd([0, 2, 3], cw=110, r=15), work=fr("The number is {B}"), a="0.23"),
         dict(stars=1, prompt="Each small square is 1 hundredth. Write the shaded part as a decimal.", svg=hsq(8, cell=22),
              work=frs("{B} hundredths", "The decimal is {B}"), a="8 hundredths. 0.08."),
-        dict(stars=1, prompt="Complete.", work=frs("0.3 + 0.05 = {B}", "0.06 + 0.8 = {B}"), a="0.35. 0.86."),
+        dict(stars=1, prompt="Complete.", work=frs("3 tenths and 5 hundredths = {B}", "6 hundredths and 8 tenths = {B}"), a="0.35. 0.86."),
         dict(stars=2, prompt="Write the value of the 4 in each number.", work=frs("14.8: {B}", "8.04: {B}", "42.03: {B}"),
              a="4 ones (4). 4 hundredths (0.04). 4 tens (40)."),
         dict(stars=2, wide=True, prompt="Mark and label each point on the number line: A 0.4, B 0.53, C 0.02, D 0.86",
@@ -95,7 +95,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Hundred square: 35 hundredths = 3 tenths and 5 hundredths = 0.35.</li><li>Chart 4.06: an empty tenths column gets a 0.</li></ol>
 <h4>Watch for</h4><ul><li><b>4.6 for 4.06:</b> “Is the tenths column empty? Write 0 to hold it.”</li><li><b>“Point thirty-five”:</b> “Say each digit after the point: three five.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A makes the number with counters. B says the stem “There are ___ ones, ___ tenths and ___ hundredths.” Swap.</p>
-<h4>Watch for</h4><ul><li><b>0.83 = 0.7 + 0.03:</b> “You took 1 tenth away. Where did it go? It is 10 hundredths: 0.13.”</li></ul>
+<h4>Watch for</h4><ul><li><b>0.83 = 7 tenths and 3 hundredths:</b> “You took 1 tenth away. Where did it go? It is 10 hundredths: 0.13.”</li></ul>
 <h4>If stuck</h4><p>Exchange a real 0.1 counter for 10 counters of 0.01 on the chart.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Charts, counters and hundred squares on every desk.</p>
 <h4>Skip if overloaded</h4><p>Protect: read and write numbers from the chart and the number line. Leave the digit cards and Huan (★★★) until reading is secure.</p>""",
@@ -136,12 +136,12 @@ for p, g in zip(L["ido"], [
         watch="Writing 4.6. Response: “4.6 has 6 tenths. Where are our 6 counters?”", tools=[PV("4.06")]),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(intro="In this problem we partition 0.83.", point="0.83 = 0.8 + 0.03: 8 tenths and 3 hundredths.", say="“What are the tenths worth? The hundredths?”",
+    _gd(intro="In this problem we partition 0.83.", point="0.83 is 8 tenths and 3 hundredths: 80 hundredths and 3 hundredths.", say="“What are the tenths worth? The hundredths?”",
         ell="Frame: “0.83 is ___ tenths and ___ hundredths.”", tier2="Move the counters into 2 groups.",
-        watch="Writing 0.3. Response: “3 hundredths is 0.03.”", tools=[PV("0.83")]),
+        watch="Writing 30. Response: “Count the hundredths counters: 3.”", tools=[PV("0.83")]),
     _gd(intro="In this problem we partition 0.83 another way.", point="Take 1 tenth from 8 tenths and change it to 10 hundredths: 7 tenths and 13 hundredths.",
         say="“We only have 7 tenths. Where did the other tenth go?”", ell="Frame: “1 tenth is 10 hundredths.”",
-        tier2="Exchange a real 0.1 counter for 10 counters of 0.01.", watch="Writing 0.03. Response: “Check: 0.7 + 0.03 = 0.73, not 0.83.”",
+        tier2="Exchange a real 0.1 counter for 10 counters of 0.01.", watch="Writing 3. Response: “Check: 7 tenths and 3 hundredths is 0.73, not 0.83.”",
         tools=[DG(83)]),
     _gd(intro="In this problem we check Tiny's number.", point="7 ones, 0 tenths, 2 hundredths is 7.02. 7.2 has 2 tenths.",
         say="“Where is the 2 in 7.2?”", student="“Tiny is not right. The number is 7.02.”", ell="Frame: “Tiny is not right because ___.”",
@@ -162,7 +162,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we add tenths and hundredths.", point="★ 3 tenths and 5 hundredths = 0.35; 8 tenths and 6 hundredths = 0.86.",
         steps="1. Say the value of each part. 2. Put each digit in its column. 3. Read the number.",
         tell="“Look at the column of each digit, not the order.”", ell="Frame: “___ tenths and ___ hundredths is ___.”",
-        tier2="Counters on a chart for each part.", watch="Writing 0.68 for 0.06 + 0.8. Response: “Which part is tenths?”", tools=[PV("0.86")]),
+        tier2="Counters on a chart for each part.", watch="Writing 0.68 for 6 hundredths and 8 tenths. Response: “Which part is tenths?”", tools=[PV("0.86")]),
     _gd(intro="In this problem we find the value of the 4.", point="★★ The column gives the value: 4 ones, 4 hundredths, 4 tens.",
         steps="1. Find the 4. 2. Name its column. 3. Write its value.", tell="“Find the point first. Then count the columns.”",
         ell="Frame: “The value of the 4 in ___ is ___.”", tier2="Write each number in a chart with T, O, t, h.",

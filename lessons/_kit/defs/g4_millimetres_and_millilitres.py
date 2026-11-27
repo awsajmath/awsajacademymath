@@ -1,6 +1,6 @@
 """Grade 4 · Millimetres and millilitres.
 Sources: WRM Y5 Summer Block 5 (Converting units) Step 2 teaching slides, worksheet, answers and its Guide D teaching
-guide (Curriculum Hub). Milli means one thousandth: 1 m = 1,000 mm and 1 L = 1,000 mL. Big unit to small unit:
+guide (Curriculum Hub). 1 m = 1,000 mm and 1 L = 1,000 mL. Big unit to small unit:
 × 1,000; small to big: ÷ 1,000, with mixed amounts (2 L 400 mL) and one-decimal amounts (2.5 L = 2,500 mL). Lesson text
 uses US spelling (millimeter, milliliter, liter); the title keeps the site's spelling. Support lesson: the site lists no
 CCSS code (4.MD.A.1 related). Simplified for Grade 4 (SPED / ELL). Test formats practised: True / False statements,
@@ -15,7 +15,7 @@ JUG = lambda v: {"k": "jug", "value": v, "max": 1000, "step": 100, "unit": "ml"}
 
 WARM4 = [
     calc("6 × 8 =", "48", "Multiply", "fluency"),
-    Wm(wq("Write 0.25 as a percentage.", None, "0.25 = {B} %"), "25", "0.25 = ___ %", "Percentages", "last week"),
+    Wm(wq("Write 0.25 as hundredths.", None, "0.25 = {B} hundredths"), "25", "0.25 = ___ hundredths", "Decimals", "last week"),
     Wm(wq("Write >, < or =.", None, "0.4 {B} 0.40"), "=", "0.4 ___ 0.40", "Compare decimals", "last month"),
     calc("635 − 248 =", "387", "Subtract 3-digit numbers", "last term"),
 ]
@@ -34,7 +34,7 @@ L = dict(
         dict(q=wq("Complete.", None, "1 cm = {B} mm"), a="10", slide="1 cm = ___ mm"),
     ],
     intro=dict(
-        vocab=[("millimeter (mm)", "1 thousandth of a meter: 1,000 mm = 1 m"), ("milliliter (mL)", "1 thousandth of a liter: 1,000 mL = 1 L"),
+        vocab=[("millimeter (mm)", "a very small unit of length: 1,000 mm = 1 m"), ("milliliter (mL)", "a very small unit of capacity: 1,000 mL = 1 L"),
                ("liter (L)", "a unit of capacity: 1 L = 1,000 mL")],
         svg=table(["L", "mL"], [[1, "1,000"], [2, "2,000"], [3, "3,000"]]),
         rule="1 m = 1,000 mm. 1 L = 1,000 mL. Big unit to small unit: × 1,000. Small to big: ÷ 1,000.",
@@ -80,18 +80,18 @@ finish_warm(L, WARM4, "Give a multiplication chart for box 1, a hundred grid for
 L["guide_src"] = "Guide D · WRM Y5 · Summer · Block 5 · Step 2 · Millimetres and millilitres"
 L["guide_url"] = "https://drive.google.com/file/d/1PT3LznKsXPRGj7obKottX74eQk2rxZUB/view"
 L["guide"] = guide(
-    one="Milli means one thousandth, so 1 m = 1,000 mm and 1 L = 1,000 mL: “To convert ___ to ___, I multiply / divide by 1,000.”",
+    one="1,000 small parts make 1 whole unit, so 1 m = 1,000 mm and 1 L = 1,000 mL: “To convert ___ to ___, I multiply / divide by 1,000.”",
     dnm="1 m is 1,000 mm, not 100 mm (100 is cm). Decide the direction first: big to small gives more of them.",
     model="A conversion table and a double number line; a 1 L jug marked in 100 mL; a meter stick with mm marks.",
     avoid="“Add zeros” or “move the decimal point” (say × 1,000 and use the place value chart); mixing mm with cm without a fact.",
-    strands=["multiply (fluency)", "percentages (last week)", "compare decimals (last month)", "subtract 3-digit numbers (last term)"],
+    strands=["multiply (fluency)", "decimals (last week)", "compare decimals (last month)", "subtract 3-digit numbers (last term)"],
     checks=["3 × 1,000 = 3,000.", "9,000 ÷ 1,000 = 9.", "1 cm = 10 mm."],
     gate="if × and ÷ 1,000 are not secure, practice them on a place value chart first.",
-    vocab=[("millimeter (mm)", "1 thousandth of a meter: 1,000 mm = 1 m"), ("milliliter (mL)", "1 thousandth of a liter: 1,000 mL = 1 L"),
+    vocab=[("millimeter (mm)", "a very small unit of length: 1,000 mm = 1 m"), ("milliliter (mL)", "a very small unit of capacity: 1,000 mL = 1 L"),
            ("liter (L)", "a unit of capacity: 1 L = 1,000 mL")],
     words=["“What does milli mean?”", "“How many mL in 1 L? How many mm in 1 m?”", "“Big to small: multiply. Small to big: divide.”"],
     routine="Say the fact (1 L = 1,000 mL), decide the direction, × or ÷ 1,000, write the new unit.",
-    route=["Milli means one thousandth: 1,000 mL fill 1 L.", "Double number line: count in 1,000s.",
+    route=["1,000 mL fill 1 L.", "Double number line: count in 1,000s.",
            "Big to small: × 1,000.", "Small to big: ÷ 1,000.", "Mixed and decimal amounts: 2 L 400 mL, 2.5 L.",
            "Then compare, estimate and solve word problems."],
     ido_watch=["<b>Uses 100 for m to mm:</b> “That is cm. 1 m is 1,000 mm.”", "<b>Writes 2 L 400 mL = 2,000,400 mL:</b> “2 L is 2,000 mL. Add 400.”"],
@@ -106,7 +106,7 @@ L["guide"] = guide(
     support="A 1 L jug with 100 mL marks, a meter stick, a place value chart with tenths.",
 )
 L["learn_guide"] = gd(intro="In this part we learn 3 words: millimeter, milliliter, liter.",
-                      point="Milli means one thousandth: 1,000 small parts make 1 whole unit, so we × or ÷ by 1,000.",
+                      point="1,000 small parts make 1 whole unit, so we × or ÷ by 1,000.",
                       ell="Pour 1,000 mL into a 1 L jug: “1 liter is 1,000 milliliters.” Students echo.",
                       student="“To convert L to mL, I multiply by 1,000.” Rehearse: choral, partner, on your own.",
                       tier2="Students fill an L to mL table by counting in 1,000s.",
@@ -250,10 +250,10 @@ L["warm4_guides"] = [
          watch="Writing 42 or 54. Response: “5 × 8 = 40. Add 1 more 8.”", tools=[{"k": "multchart", "col": 6, "hit": [8, 6]}],
          support=SP(["Make 6 rows of 8 counters.", "Count in 8s to 48."], ["Draw a 6 by 8 array.", "Split it: 5 × 8 = 40 and 1 × 8 = 8."], "“6 eights is 5 eights and 1 more eight.”",
                     [{"k": "array", "rows": 6, "cols": 8, "split": 5, "showTotal": True}])),
-    _gd0(intro="In this box we write 0.25 as a percentage.", steps=["0.25 is 25 hundredths.", "Percent means out of 100.", "Write 25."],
-         point="0.25 is 25 out of 100, and percent means out of 100: 25%.", ell="Frame: “0.25 is 25 out of 100. It is ___%.”", tier2="Shade 25 squares on a hundred grid.",
-         watch="Writing 0.25% or 2.5%. Response: “How many hundredths?”", tools=[{"k": "decimalgrid", "shaded": 25}],
-         support=SP(["Shade 25 squares on a hundred grid.", "25 of 100 squares: 25%."], ["Draw a 10 by 10 grid.", "Shade 2 columns and 5 squares."], "“Percent means out of 100.”", [{"k": "decimalgrid", "shaded": 25}])),
+    _gd0(intro="In this box we write 0.25 as hundredths.", steps=["The 2 is 2 tenths: 20 hundredths.", "The 5 is 5 hundredths.", "Write 25."],
+         point="0.25 is 2 tenths and 5 hundredths: 25 hundredths, 25/100.", ell="Frame: “0.25 is ___ hundredths.”", tier2="Shade 25 squares on a hundred grid.",
+         watch="Writing 2 or 5. Response: “How many hundredths in all?”", tools=[{"k": "decimalgrid", "shaded": 25}],
+         support=SP(["Shade 25 squares on a hundred grid.", "25 of 100 squares: 25 hundredths."], ["Draw a 10 by 10 grid.", "Shade 2 columns and 5 squares."], "“Each square is 1 hundredth.”", [{"k": "decimalgrid", "shaded": 25}])),
     _gd0(intro="In this box we compare 0.4 and 0.40.", steps=["0.4 is 4 tenths.", "0.40 is 40 hundredths = 4 tenths.", "Write =."],
          point="4 tenths and 40 hundredths cover the same part of a whole, so they are equal.", ell="Frame: “0.4 is equal to 0.40.”", tier2="Shade both on hundred grids.",
          watch="Writing < because 40 > 4. Response: “Shade both. Same amount?”", tools=[{"k": "decimalgrid", "shaded": 40}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.40"}],

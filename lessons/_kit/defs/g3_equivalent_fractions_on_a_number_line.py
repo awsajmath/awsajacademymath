@@ -247,8 +247,8 @@ for sec, i, lines in [("ido", 0, ["2/3 = {N}/12", "4/12 = {N}/3"]), ("ido", 1, [
 
 WARM4 = [
     wcalc("9 × 3 =", "27", "Multiplication facts", "fluency"),
-    Wm(wq("Count the money.", coins_svg([100, 50, 10], grade="Grade 3"), "QR {B}"), "QR 1.60",
-       "Count the money: QR 1 note, 0.50, 0.10. QR ___", "Money", "last term"),
+    Wm(wq("Count the money.", coins_svg([100, 50, 10], grade="Grade 3"), "QR {B} and {B} dh"), "QR 1 and 60 dh",
+       "Count the money: QR 1 note, 50 dh, 10 dh. QR ___ and ___ dh", "Money", "last term"),
     Wm(wq("Round 3,462 to the nearest 1,000.", None, "{B}"), "3,000", "Round 3,462 to the nearest 1,000.", "Rounding", "last month"),
     wcalc("3,648 + 2,475 =", "6,123", "Addition (4-digit)", "last week"),
 ]

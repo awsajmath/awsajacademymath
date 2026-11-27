@@ -17,7 +17,7 @@ FT = fact_card("1 foot = 12 inches")
 WARM4 = [
     calc("8 × 6 =", "48", "Multiplication", "fluency"),
     Wm(wq("Find the perimeter.", rect(5, 2, "5 cm", "2 cm", unit=36), "{B} cm"), "14", "Perimeter of a 5 cm by 2 cm rectangle", "Perimeter", "last week"),
-    Wm(big("0.5 + 0.5 + 0.5 = {B}"), "1.5", "0.5 + 0.5 + 0.5 = ___", "Decimals", "last month"),
+    Wm(big("5/10 + 5/10 + 5/10 = {B}"), "15/10", "5/10 + 5/10 + 5/10 = ___", "Fractions", "last month"),
     calc("25 × 4 =", "100", "Multiplication", "last term"),
 ]
 
@@ -30,7 +30,7 @@ L = dict(
     ccss="4.MD.A.1, 4.MD.A.2",
     wrm="WRM Year 5 · Summer Block 5 · Step 4",
     prereq=[
-        dict(q=big("2.5 + 2.5 = {B}"), a="5", slide="2.5 + 2.5 = ___"),
+        dict(q=big("2.5 cm + 2.5 cm = {B} cm"), a="5", slide="2.5 cm + 2.5 cm = ___ cm"),
         dict(q=big("1 m = {B} cm"), a="100", slide="1 meter = ___ centimeters"),
         dict(q=big("1 foot = {B} inches"), a="12", slide="1 foot = ___ inches"),
     ],
@@ -86,8 +86,8 @@ L["guide"] = guide(
     dnm="≈ means about: the facts are close, not exact. Feet and inches (12 in 1 foot) are exact. Keep both lines lined up step for step.",
     model="A double number line: inches on top, cm below, the same steps lined up.",
     avoid="UK pints and stones. Exact conversions within one system beyond feet and inches (other lessons).",
-    strands=["multiplication (fluency)", "perimeter (last week)", "decimals (last month)", "multiplication (last term)"],
-    checks=["2.5 + 2.5 = 5.", "1 m = 100 cm.", "1 foot = 12 inches."],
+    strands=["multiplication (fluency)", "perimeter (last week)", "fractions (last month)", "multiplication (last term)"],
+    checks=["2.5 cm + 2.5 cm = 5 cm.", "1 m = 100 cm.", "1 foot = 12 inches."],
     gate="if adding 2.5 or 2.2 is not secure, stop: count in 2.5s on a number line together before converting.",
     vocab=[("metric", "units like cm, m, kg, km"), ("imperial", "units like inches, feet, pounds, miles"), ("about", "close to (≈)")],
     words=["“What is the fact?”", "“1 step on top is ___ steps below.”", "“How many lots of 2.5?”", "“Is it exact or about?”"],
@@ -114,8 +114,8 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: metric, imperial, ab
 
 attach(L, {
     "prereq": [
-        N("In this problem we add 2.5.", "2 halves make 1, so 2.5 + 2.5 = 5.", ["2 + 2 = 4.", "0.5 + 0.5 = 1.", "5."], "Frame: “2.5 and 2.5 make 5.”",
-          "Number line in halves.", "Writing 4.10. Response: “2 halves make 1 whole.”", tools=[{"k": "numberline", "min": 0, "max": 10, "step": 0.5}]),
+        N("In this problem we add 2.5 cm and 2.5 cm.", "2 half centimeters make 1 cm, so 2.5 cm and 2.5 cm make 5 cm.", ["2 cm and 2 cm make 4 cm.", "2 halves make 1 more cm.", "5 cm."], "Frame: “2.5 cm and 2.5 cm make 5 cm.”",
+          "Number line in halves.", "Writing 4.10 cm. Response: “2 halves make 1 whole cm.”", tools=[{"k": "numberline", "min": 0, "max": 10, "step": 0.5}]),
         N("In this problem we recall a metric fact.", "1 m = 100 cm.", ["Say: 1 meter is 100 cm.", "Write 100."], "Frame: “1 meter is 100 cm.”", "A meter stick.",
           "Writing 10. Response: “Look at the meter stick.”", tools=[CV("m", "cm", 100, [1, 2])]),
         N("In this problem we recall feet and inches.", "1 foot = 12 inches.", ["Say: 1 foot is 12 inches.", "Write 12."], "Frame: “1 foot is 12 inches.”", "A foot ruler.",

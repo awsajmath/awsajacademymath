@@ -33,7 +33,7 @@ Y7 = sh((0, 0, 0, 3, 1, 2), (0, 0, 2, 1, 1, 3))                      # 7
 WARM4 = [
     calc("6 × 4 =", "24", "Multiplication facts", "fluency"),
     Wm(wq("Circle the greater number.") + choices(["−3", "−7"]), "−3", "Which is greater: −3 or −7?", "Negative numbers", "last week"),
-    calc("0.3 + 0.45 =", "0.75", "Add decimals", "last month"),
+    calc("3/10 + 45/100 =", "75/100", "Add fractions", "last month"),
     Wm(wq("A rectangle is 6 cm long and 4 cm wide. Find the area.") + fr("Area = {B} cm²"), "24 cm²",
        "A rectangle is 6 cm long and 4 cm wide. Find the area.", "Area", "last term"),
 ]
@@ -107,7 +107,7 @@ L["guide"] = guide(
     dnm="Taller is not always greater: count the cubes. The cubes must be the same size to compare by counting.",
     model="Solids built from interlocking cubes (1 cm³ each), then cuboids counted layer by layer: cubes in 1 layer × the number of layers.",
     avoid="Judging by height or by how big a shape looks. Comparing shapes made of different-size cubes by counting.",
-    strands=["multiplication facts (fluency)", "negative numbers (last week)", "add decimals (last month)", "area (last term)"],
+    strands=["multiplication facts (fluency)", "negative numbers (last week)", "add fractions (last month)", "area (last term)"],
     checks=["A tower of 4 cubes.", "4 × 3 = 12.", "8 < 12."],
     gate="if students count a cube twice or miss one, stop: build the shape with real cubes and take each cube off as it is counted.",
     vocab=[("volume", "the space a shape takes up"), ("cubic centimeter", "cm³: a cube 1 cm on each side"), ("compare", "find which is greater or less")],

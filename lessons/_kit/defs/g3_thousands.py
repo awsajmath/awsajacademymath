@@ -239,7 +239,7 @@ for p, g in zip(L["exit"], [
 # ---------- Spaced warm-up: 4 large boxes, boxes 1-2 easier, 3-4 harder (Tim, 24 Nov).
 L["warm4"] = [
     dict(q='<p class="big">6 × 8 =</p>', a="48", slide="6 × 8 = ___", strand="Multiply", when="fluency", calc=True),
-    dict(q='<p class="big">QR 4.25 + QR 2.50 =</p>', a="QR 6.75", slide="QR 4.25 + QR 2.50 = ___", strand="Money", when="last year", calc=True),
+    dict(q='<p class="big">425 dh + 250 dh =</p>', a="675 dh", slide="425 dh + 250 dh = ___ dh", strand="Money", when="last year", calc=True),
     dict(q=f'Write the fraction shaded.<div class="vis">{fbars([R(5, 3, nb=1, lab="box")], unit=150, h=40, write=True)}</div>', a="3/5",
          slide="What fraction of the bar is shaded?", strand="Fractions", when="last month"),
     dict(q=f'Write the time.<div class="vis">{svg.clock(7, 40, r=60)}</div><p class="frame">{BOX} : {BOX}</p>', a="7:40",

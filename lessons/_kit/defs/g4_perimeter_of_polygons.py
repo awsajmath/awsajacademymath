@@ -18,7 +18,7 @@ P = lambda: fr("Perimeter = {B} cm")
 WARM4 = [
     calc("7 × 9 =", "63", "Times tables", "fluency"),
     Wm(wq("How many lines of symmetry?", pshape("square", 80)) + big("{B}"), "4", "How many lines of symmetry does a square have?", "Symmetry", "last week"),
-    dict(q='<p class="big">2.5 + 3.5 =</p>', a="6", slide="2.5 + 3.5 = ___", strand="Decimals", when="last month", calc=True),
+    dict(q='<p class="big">2.5 cm + 3.5 cm =</p>', a="6 cm", slide="2.5 cm + 3.5 cm = ___", strand="Decimals", when="last month", calc=True),
     dict(q='<p class="big">5,000 − 1,250 =</p>', a="3,750", slide="5,000 − 1,250 = ___ (column method)", strand="Subtract 4-digit numbers", when="last term", calc=True),
 ]
 

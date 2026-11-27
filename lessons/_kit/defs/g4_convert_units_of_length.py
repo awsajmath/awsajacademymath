@@ -15,7 +15,7 @@ RU = lambda a, b: {"k": "ruler", "unit": "cm", "mm": True, "length": 10, "start"
 
 WARM4 = [
     calc("7 × 9 =", "63", "Multiply", "fluency"),
-    Wm(wq("Write 60% as a decimal.", None, "60% = {B}"), "0.6", "60% = ___", "Percentages", "last week"),
+    Wm(wq("Write 6/10 as a decimal.", None, "6/10 = {B}"), "0.6", "6/10 = ___", "Decimals", "last week"),
     Wm(wq("Write >, < or =.", None, "0.63 {B} 0.7"), "<", "0.63 ___ 0.7", "Compare decimals", "last month"),
     calc("3,708 + 2,594 =", "6,302", "Add 4-digit numbers", "last term"),
 ]
@@ -83,7 +83,7 @@ L["guide"] = guide(
     dnm="pick the fact for THESE 2 units before calculating: m to cm is 100, m to mm is 1,000, cm to mm is 10.",
     model="A fact table (1 cm = 10 mm, 1 m = 100 cm, 1 m = 1,000 mm, 1 km = 1,000 m) and a ruler with mm marks.",
     avoid="“Add zeros” or “move the decimal point” (say × 100 and use the place value chart); customary units.",
-    strands=["multiply (fluency)", "percentages (last week)", "compare decimals (last month)", "add 4-digit numbers (last term)"],
+    strands=["multiply (fluency)", "decimals (last week)", "compare decimals (last month)", "add 4-digit numbers (last term)"],
     checks=["7 × 10 = 70.", "6 × 100 = 600.", "1 km = 1,000 m."],
     gate="if × and ÷ by 10, 100 and 1,000 are not secure, practice on a place value chart first.",
     vocab=[("millimeter (mm)", "a very short length: 10 mm = 1 cm"), ("centimeter (cm)", "100 cm = 1 m"),
