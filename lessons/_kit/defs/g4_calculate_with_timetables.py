@@ -298,3 +298,84 @@ L["warm4_guides"] = [
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 finish(L)
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "hit": [8, 7]}, {"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}, {"k": "column", "op": "x", "a": "8", "b": "7"}],
+        [{"k": "convert", "pair": "kg-g", "rows": [1, 2, 3]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "kg"}, "bottom": {"from": 0, "to": 3000, "step": 1000, "label": "g"}}, {"k": "ratiotable", "rows": ["kg", "g"], "pairs": [[1, 1000], [2, 2000], [3, 3000]]}],
+        [{"k": "convert", "pair": "h-min", "rows": [1, 2, 3]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "h"}, "bottom": {"from": 0, "to": 180, "step": 60, "label": "min"}}, {"k": "ratiotable", "rows": ["h", "min"], "pairs": [[1, 60], [2, 120], [3, 180]]}],
+        [{"k": "column", "op": "-", "a": 604, "b": 275}, {"k": "base10", "a": 604, "b": 275, "op": "-"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "604"}],
+    ],
+    "prereq": [
+        [{"k": "clock", "time": "09:50", "to": "10:10", "digital": True}, {"k": "timeline", "start": "09:50", "end": "10:10", "ticks": 5}, {"k": "numberline", "from": 50, "to": 70, "open": True, "jumps": [[50, 70, "+20"]]}],
+        [{"k": "clock", "time": "09:54", "to": "10:00", "digital": True}, {"k": "timeline", "start": "09:54", "end": "10:00", "ticks": 5}],
+        [{"k": "clock", "time": "17:00", "to": "17:00", "digital": True}, {"k": "numberline", "from": 12, "to": 17, "step": 1, "labels": "all", "marks": [17]}],
+    ],
+    "ido": [
+        [{"k": "clock", "time": "09:54", "to": "11:12", "digital": True}, {"k": "timeline", "start": "09:54", "end": "11:12", "ticks": 5}],
+        [{"k": "datatable", "title": "Bus timetable", "cols": ["Bus A", "Bus B", "Bus C"], "rows": ["School", "Souq", "Park", "Library"], "data": [["07:45", "08:10", "08:40"], ["07:58", "08:23", "-"], ["08:12", "08:37", "09:06"], ["08:30", "08:55", "09:20"]], "highlight": [[2, 1]]}, {"k": "timeline", "start": "08:10", "end": "08:37", "ticks": 5}, {"k": "clock", "time": "08:10", "to": "08:37", "digital": True}],
+        [{"k": "clock", "time": "08:10", "to": "08:37", "digital": True}, {"k": "timeline", "start": "08:10", "end": "08:37", "ticks": 5}],
+    ],
+    "wedo": [
+        [{"k": "clock", "time": "11:56", "to": "12:25", "digital": True}, {"k": "timeline", "start": "11:56", "end": "12:25", "ticks": 5}],
+        [{"k": "datatable", "title": "Bus timetable", "cols": ["Bus A", "Bus B", "Bus C"], "rows": ["School", "Souq", "Park", "Library"], "data": [["07:45", "08:10", "08:40"], ["07:58", "08:23", "-"], ["08:12", "08:37", "09:06"], ["08:30", "08:55", "09:20"]], "highlight": [[1, 2]]}, {"k": "timeline", "start": "07:45", "end": "08:40", "ticks": 5, "jumps": ["07:58", "08:10", "08:23"]}, {"k": "clock", "time": "7:58", "to": "8:23"}],
+        [{"k": "datatable", "title": "Bus timetable", "cols": ["Bus A", "Bus B", "Bus C"], "rows": ["School", "Souq", "Park", "Library"], "data": [["07:45", "08:10", "08:40"], ["07:58", "08:23", "-"], ["08:12", "08:37", "09:06"], ["08:30", "08:55", "09:20"]], "highlight": [[0, 1], [3, 1]]}, {"k": "timeline", "start": "08:10", "end": "08:55", "ticks": 5}, {"k": "clock", "time": "08:10", "to": "08:55", "digital": True}],
+        [{"k": "clock", "time": "08:40", "to": "09:20", "digital": True}, {"k": "timeline", "start": "08:40", "end": "09:20", "ticks": 5}, {"k": "numberline", "from": 80, "to": 920, "open": True, "jumps": [[920, 80, "−840"]]}],
+    ],
+    "youdo": [
+        [{"k": "clock", "time": "10:45", "to": "11:10", "digital": True}, {"k": "timeline", "start": "10:45", "end": "11:10", "ticks": 5}],
+        [{"k": "datatable", "title": "Metro timetable", "cols": ["Train 1", "Train 2", "Train 3"], "rows": ["Al Wakra", "Airport", "Museum", "Stadium"], "data": [["09:50", "10:20", "10:50"], ["10:02", "10:32", "-"], ["10:18", "10:48", "11:16"], ["10:35", "11:05", "11:33"]], "highlight": [[2, 1]]}, {"k": "clock", "time": "10:20", "to": "10:48"}, {"k": "timeline", "start": "10:20", "end": "10:48", "ticks": 5}],
+        [{"k": "clock", "time": "13:50", "to": "15:05", "digital": True}, {"k": "timeline", "start": "13:50", "end": "15:05", "ticks": 5}],
+        [{"k": "datatable", "title": "Metro timetable", "cols": ["Train 1", "Train 2", "Train 3"], "rows": ["Al Wakra", "Airport", "Museum", "Stadium"], "data": [["09:50", "10:20", "10:50"], ["10:02", "10:32", "-"], ["10:18", "10:48", "11:16"], ["10:35", "11:05", "11:33"]], "highlight": [[0, 0], [3, 0]]}, {"k": "timeline", "start": "09:50", "end": "10:35", "ticks": 5}, {"k": "clock", "time": "09:50", "to": "10:35", "digital": True}],
+        [{"k": "datatable", "title": "Metro timetable", "cols": ["Train 1", "Train 2", "Train 3"], "rows": ["Al Wakra", "Airport", "Museum", "Stadium"], "data": [["09:50", "10:20", "10:50"], ["10:02", "10:32", "-"], ["10:18", "10:48", "11:16"], ["10:35", "11:05", "11:33"]], "highlight": [[1, 2]]}, {"k": "timeline", "start": "09:50", "end": "10:50", "ticks": 5, "jumps": ["10:02", "10:20", "10:32"]}, {"k": "clock", "time": "10:02", "to": "10:32"}],
+        [{"k": "clock", "time": "08:35", "to": "09:20", "digital": True}, {"k": "timeline", "start": "08:35", "end": "09:20", "ticks": 5}],
+        [{"k": "datatable", "title": "Metro timetable", "cols": ["Train 1", "Train 2", "Train 3"], "rows": ["Al Wakra", "Airport", "Museum", "Stadium"], "data": [["09:50", "10:20", "10:50"], ["10:02", "10:32", "-"], ["10:18", "10:48", "11:16"], ["10:35", "11:05", "11:33"]], "highlight": [[3, 1]]}, {"k": "timeline", "start": "10:20", "end": "11:05", "ticks": 5}, {"k": "clock", "time": "10:20", "to": "11:05", "digital": True}],
+        [{"k": "clock", "time": "07:50", "to": "09:05", "digital": True}, {"k": "timeline", "start": "07:50", "end": "09:05", "ticks": 5}, {"k": "numberline", "from": 0, "to": 75, "step": 5, "labels": [0, 25, 50, 75], "jumps": [[0, 25, "+ 25"], [25, 50, "+ 25"], [50, 75, "+ 25"]]}],
+    ],
+    "exit": [
+        [{"k": "clock", "time": "10:48", "to": "12:05", "digital": True}, {"k": "timeline", "start": "10:48", "end": "12:05", "ticks": 5}],
+        [{"k": "datatable", "title": "Bus timetable", "cols": ["Bus A", "Bus B", "Bus C"], "rows": ["School", "Souq", "Park", "Library"], "data": [["07:45", "08:10", "08:40"], ["07:58", "08:23", "-"], ["08:12", "08:37", "09:06"], ["08:30", "08:55", "09:20"]], "highlight": [[1, 1]]}, {"k": "clock", "time": "8:20", "to": "8:23"}, {"k": "timeline", "start": "08:20", "end": "08:37", "ticks": 5, "jumps": ["08:23"]}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}, {"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}),
+        ({"k": "convert", "pair": "kg-g", "rows": [1, 2, 3]}, [{"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "kg"}, "bottom": {"from": 0, "to": 3000, "step": 1000, "label": "g"}}, {"k": "convert", "pair": "kg-g", "rows": [1, 2, 3]}]),
+        ({"k": "clock", "time": "1:00", "to": "3:00"}, {"k": "convert", "pair": "h-min", "rows": [1, 2, 3]}),
+        ([{"k": "base10", "a": 604, "b": 275, "op": "-"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "604"}], {"k": "numberline", "from": 260, "to": 620, "step": 20, "open": True, "jumps": [[275, 300, "+ 25"], [300, 600, "+ 300"], [600, 604, "+ 4"]]}),
+    ],
+    "prereq": [
+        ({"k": "clock", "time": "09:50", "to": "10:10", "digital": True}, [{"k": "timeline", "start": "09:50", "end": "10:10", "ticks": 5}, {"k": "clock", "time": "09:50", "to": "10:10", "digital": True}]),
+        ({"k": "clock", "time": "09:54", "to": "10:00", "digital": True}, [{"k": "timeline", "start": "09:54", "end": "10:00", "ticks": 5}, {"k": "clock", "time": "09:54", "to": "10:00", "digital": True}]),
+        ({"k": "clock", "time": "17:00", "to": "17:00", "digital": True}, {"k": "numberline", "from": 12, "to": 17, "step": 1, "labels": "all", "marks": [17]}),
+    ],
+    "ido": [
+        ({"k": "clock", "time": "09:54", "to": "11:12", "digital": True}, [{"k": "timeline", "start": "09:54", "end": "11:12", "ticks": 5}, {"k": "clock", "time": "09:54", "to": "11:12", "digital": True}]),
+        ({"k": "datatable", "title": "Bus timetable", "cols": ["Bus A", "Bus B", "Bus C"], "rows": ["School", "Souq", "Park", "Library"], "data": [["07:45", "08:10", "08:40"], ["07:58", "08:23", "-"], ["08:12", "08:37", "09:06"], ["08:30", "08:55", "09:20"]], "highlight": [[2, 1]]}, {"k": "clock", "time": "08:10", "to": "08:37", "digital": True}),
+        ({"k": "clock", "time": "08:10", "to": "08:37", "digital": True}, [{"k": "timeline", "start": "08:10", "end": "08:37", "ticks": 5}, {"k": "clock", "time": "08:10", "to": "08:37", "digital": True}]),
+    ],
+    "wedo": [
+        ({"k": "clock", "time": "11:56", "to": "12:25", "digital": True}, [{"k": "timeline", "start": "11:56", "end": "12:25", "ticks": 5}, {"k": "clock", "time": "11:56", "to": "12:25", "digital": True}]),
+        ({"k": "datatable", "title": "Bus timetable", "cols": ["Bus A", "Bus B", "Bus C"], "rows": ["School", "Souq", "Park", "Library"], "data": [["07:45", "08:10", "08:40"], ["07:58", "08:23", "-"], ["08:12", "08:37", "09:06"], ["08:30", "08:55", "09:20"]], "highlight": [[1, 2]]}, {"k": "datatable", "title": "Bus timetable", "cols": ["Bus A", "Bus B", "Bus C"], "rows": ["School", "Souq", "Park", "Library"], "data": [["07:45", "08:10", "08:40"], ["07:58", "08:23", "-"], ["08:12", "08:37", "09:06"], ["08:30", "08:55", "09:20"]], "highlight": [[1, 2]]}),
+        ({"k": "datatable", "title": "Bus timetable", "cols": ["Bus A", "Bus B", "Bus C"], "rows": ["School", "Souq", "Park", "Library"], "data": [["07:45", "08:10", "08:40"], ["07:58", "08:23", "-"], ["08:12", "08:37", "09:06"], ["08:30", "08:55", "09:20"]], "highlight": [[0, 1], [3, 1]]}, [{"k": "timeline", "start": "08:10", "end": "08:55", "ticks": 5}, {"k": "clock", "time": "08:10", "to": "08:55", "digital": True}]),
+        ({"k": "clock", "time": "08:40", "to": "09:20", "digital": True}, [{"k": "timeline", "start": "08:40", "end": "09:20", "ticks": 5}, {"k": "clock", "time": "08:40", "to": "09:20", "digital": True}]),
+    ],
+    "youdo": [
+        ({"k": "clock", "time": "10:45", "to": "11:10", "digital": True}, [{"k": "timeline", "start": "10:45", "end": "11:10", "ticks": 5}, {"k": "clock", "time": "10:45", "to": "11:10", "digital": True}]),
+        ({"k": "datatable", "title": "Metro timetable", "cols": ["Train 1", "Train 2", "Train 3"], "rows": ["Al Wakra", "Airport", "Museum", "Stadium"], "data": [["09:50", "10:20", "10:50"], ["10:02", "10:32", "-"], ["10:18", "10:48", "11:16"], ["10:35", "11:05", "11:33"]], "highlight": [[2, 1]]}, {"k": "datatable", "title": "Metro timetable", "cols": ["Train 1", "Train 2", "Train 3"], "rows": ["Al Wakra", "Airport", "Museum", "Stadium"], "data": [["09:50", "10:20", "10:50"], ["10:02", "10:32", "-"], ["10:18", "10:48", "11:16"], ["10:35", "11:05", "11:33"]], "highlight": [[2, 1]]}),
+        ({"k": "clock", "time": "13:50", "to": "15:05", "digital": True}, [{"k": "timeline", "start": "13:50", "end": "15:05", "ticks": 5}, {"k": "clock", "time": "13:50", "to": "15:05", "digital": True}]),
+        ({"k": "clock", "time": "09:50", "to": "10:35", "digital": True}, [{"k": "timeline", "start": "09:50", "end": "10:35", "ticks": 5}, {"k": "clock", "time": "09:50", "to": "10:35", "digital": True}]),
+        ({"k": "datatable", "title": "Metro timetable", "cols": ["Train 1", "Train 2", "Train 3"], "rows": ["Al Wakra", "Airport", "Museum", "Stadium"], "data": [["09:50", "10:20", "10:50"], ["10:02", "10:32", "-"], ["10:18", "10:48", "11:16"], ["10:35", "11:05", "11:33"]], "highlight": [[1, 2]]}, {"k": "datatable", "title": "Metro timetable", "cols": ["Train 1", "Train 2", "Train 3"], "rows": ["Al Wakra", "Airport", "Museum", "Stadium"], "data": [["09:50", "10:20", "10:50"], ["10:02", "10:32", "-"], ["10:18", "10:48", "11:16"], ["10:35", "11:05", "11:33"]], "highlight": [[1, 2]]}),
+        ({"k": "clock", "time": "08:35", "to": "09:20", "digital": True}, [{"k": "timeline", "start": "08:35", "end": "09:20", "ticks": 5}, {"k": "clock", "time": "08:35", "to": "09:20", "digital": True}]),
+        ({"k": "clock", "time": "10:20", "to": "11:05", "digital": True}, [{"k": "timeline", "start": "10:20", "end": "11:05", "ticks": 5}, {"k": "clock", "time": "10:20", "to": "11:05", "digital": True}]),
+        ({"k": "clock", "time": "07:50", "to": "08:15", "digital": True}, [{"k": "timeline", "start": "07:50", "end": "09:05", "ticks": 5}, {"k": "clock", "time": "07:50", "to": "09:05", "digital": True}]),
+    ],
+    "exit": [
+        ({"k": "clock", "time": "10:48", "to": "12:05", "digital": True}, [{"k": "timeline", "start": "10:48", "end": "12:05", "ticks": 5}, {"k": "clock", "time": "10:48", "to": "12:05", "digital": True}]),
+        ({"k": "datatable", "title": "Bus timetable", "cols": ["Bus A", "Bus B", "Bus C"], "rows": ["School", "Souq", "Park", "Library"], "data": [["07:45", "08:10", "08:40"], ["07:58", "08:23", "-"], ["08:12", "08:37", "09:06"], ["08:30", "08:55", "09:20"]], "highlight": [[1, 1]]}, {"k": "datatable", "title": "Bus timetable", "cols": ["Bus A", "Bus B", "Bus C"], "rows": ["School", "Souq", "Park", "Library"], "data": [["07:45", "08:10", "08:40"], ["07:58", "08:23", "-"], ["08:12", "08:37", "09:06"], ["08:30", "08:55", "09:20"]], "highlight": [[1, 1]]}),
+    ],
+})
+# ---- end best tools ----
