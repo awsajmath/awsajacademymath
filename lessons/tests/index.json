@@ -1,0 +1,200 @@
+{
+ "about": "Unit tests (pilot: place value strand). Built by lessons/_kit/render_test.py. Not linked from the site yet.",
+ "generated": "2026-11-27",
+ "units": [
+  {
+   "unit": "G1.NBT.1",
+   "grade": "G1",
+   "domain": "NBT",
+   "name": "Place Value",
+   "weeks": [
+    "W04",
+    "W08"
+   ],
+   "files": {
+    "pre": "g1-place-value/pre.pdf",
+    "pre_html": "g1-place-value/pre.html",
+    "pre_key": "g1-place-value/pre-key.pdf",
+    "pre_key_html": "g1-place-value/pre-key.html",
+    "post": "g1-place-value/post.pdf",
+    "post_html": "g1-place-value/post.html",
+    "post_key": "g1-place-value/post-key.pdf",
+    "post_key_html": "g1-place-value/post-key.html",
+    "counts": "pre 10 · post 10"
+   }
+  },
+  {
+   "unit": "G2.NBT.1",
+   "grade": "G2",
+   "domain": "NBT",
+   "name": "Place Value",
+   "weeks": [
+    "W01",
+    "W03"
+   ],
+   "files": {
+    "pre": "g2-place-value/pre.pdf",
+    "pre_html": "g2-place-value/pre.html",
+    "pre_key": "g2-place-value/pre-key.pdf",
+    "pre_key_html": "g2-place-value/pre-key.html",
+    "post": "g2-place-value/post.pdf",
+    "post_html": "g2-place-value/post.html",
+    "post_key": "g2-place-value/post-key.pdf",
+    "post_key_html": "g2-place-value/post-key.html",
+    "counts": "pre 10 · post 10"
+   }
+  },
+  {
+   "unit": "G3.NBT.1",
+   "grade": "G3",
+   "domain": "NBT",
+   "name": "Place Value",
+   "weeks": [
+    "W11",
+    "W14"
+   ],
+   "files": {
+    "pre": "g3-place-value/pre.pdf",
+    "pre_html": "g3-place-value/pre.html",
+    "pre_key": "g3-place-value/pre-key.pdf",
+    "pre_key_html": "g3-place-value/pre-key.html",
+    "post": "g3-place-value/post.pdf",
+    "post_html": "g3-place-value/post.html",
+    "post_key": "g3-place-value/post-key.pdf",
+    "post_key_html": "g3-place-value/post-key.html",
+    "counts": "pre 11 · post 12"
+   }
+  },
+  {
+   "unit": "G4.NBT.1",
+   "grade": "G4",
+   "domain": "NBT",
+   "name": "Place Value",
+   "weeks": [
+    "W01",
+    "W03"
+   ],
+   "files": {
+    "pre": "g4-place-value/pre.pdf",
+    "pre_html": "g4-place-value/pre.html",
+    "pre_key": "g4-place-value/pre-key.pdf",
+    "pre_key_html": "g4-place-value/pre-key.html",
+    "post": "g4-place-value/post.pdf",
+    "post_html": "g4-place-value/post.html",
+    "post_key": "g4-place-value/post-key.pdf",
+    "post_key_html": "g4-place-value/post-key.html",
+    "counts": "pre 11 · post 12"
+   }
+  },
+  {
+   "unit": "G5.NBT.1",
+   "grade": "G5",
+   "domain": "NBT",
+   "name": "Place Value",
+   "weeks": [
+    "W01",
+    "W02"
+   ],
+   "files": {
+    "pre": "g5-place-value/pre.pdf",
+    "pre_html": "g5-place-value/pre.html",
+    "pre_key": "g5-place-value/pre-key.pdf",
+    "pre_key_html": "g5-place-value/pre-key.html",
+    "post": "g5-place-value/post.pdf",
+    "post_html": "g5-place-value/post.html",
+    "post_key": "g5-place-value/post-key.pdf",
+    "post_key_html": "g5-place-value/post-key.html",
+    "counts": "pre 11 · post 12"
+   }
+  },
+  {
+   "unit": "K.NBT.1",
+   "grade": "K",
+   "domain": "NBT",
+   "name": "Place Value within 50",
+   "weeks": [
+    "W19",
+    "W20"
+   ],
+   "files": {
+    "pre": "k-place-value-within-50/pre.pdf",
+    "pre_html": "k-place-value-within-50/pre.html",
+    "pre_key": "k-place-value-within-50/pre-key.pdf",
+    "pre_key_html": "k-place-value-within-50/pre-key.html",
+    "post": "k-place-value-within-50/post.pdf",
+    "post_html": "k-place-value-within-50/post.html",
+    "post_key": "k-place-value-within-50/post-key.pdf",
+    "post_key_html": "k-place-value-within-50/post-key.html",
+    "counts": "pre 7 · post 8"
+   }
+  },
+  {
+   "unit": "K.NBT.2",
+   "grade": "K",
+   "domain": "NBT",
+   "name": "Place Value within 100",
+   "weeks": [
+    "W20",
+    "W20"
+   ],
+   "files": {
+    "pre": "k-place-value-within-100/pre.pdf",
+    "pre_html": "k-place-value-within-100/pre.html",
+    "pre_key": "k-place-value-within-100/pre-key.pdf",
+    "pre_key_html": "k-place-value-within-100/pre-key.html",
+    "post": "k-place-value-within-100/post.pdf",
+    "post_html": "k-place-value-within-100/post.html",
+    "post_key": "k-place-value-within-100/post-key.pdf",
+    "post_key_html": "k-place-value-within-100/post-key.html",
+    "counts": "pre 7 · post 8"
+   }
+  }
+ ],
+ "diagnostics": [
+  {
+   "id": "place_value",
+   "title": "Place value check",
+   "rungs": [
+    {
+     "n": 1,
+     "unit": "K.CC.2"
+    },
+    {
+     "n": 2,
+     "unit": "K.NBT.1"
+    },
+    {
+     "n": 3,
+     "unit": "K.NBT.2"
+    },
+    {
+     "n": 4,
+     "unit": "G1.NBT.1"
+    },
+    {
+     "n": 5,
+     "unit": "G2.NBT.1"
+    },
+    {
+     "n": 6,
+     "unit": "G3.NBT.1"
+    },
+    {
+     "n": 7,
+     "unit": "G4.NBT.1"
+    },
+    {
+     "n": 8,
+     "unit": "G5.NBT.1"
+    }
+   ],
+   "pdf": "diagnostic/place-value.pdf",
+   "key": "diagnostic/place-value-key.pdf",
+   "html": "diagnostic/place-value.html",
+   "key_html": "diagnostic/place-value-key.html"
+  }
+ ],
+ "layout": {
+  "summary": "3 PASS, 19 WARN only, 0 FAIL of 22 printed tests and rungs"
+ }
+}
