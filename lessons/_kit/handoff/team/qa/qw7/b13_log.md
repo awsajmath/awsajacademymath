@@ -54,3 +54,34 @@
 - answers rechecked (15, 15; 15, 18; 15 and 17, 11 and 13, 14-15-16-17, 16; 14, 20, 19, 17 (10 yellow + 7 blue); exit 13, 19, 15): no errors
 - practice level checked: warm-up on, cylinder, 13, 7 and 3 make 10 (PK): no change
 - audit 0 missing, check_layout 0 FAIL
+
+## PK_Copy_2_D_shape_pictures
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (shapes2d with each picture's own shapes, incl. the turned triangle for the rocket; position for above; warm: picture counters 6 stars, partwhole 5 = 4 + 1 + numbertrack marker 4 hide 5, numbertrack 18 to 22 hide 20 + number cards, balance teddy vs leaf)
+- answers rechecked (circle, triangle above; dog shapes, copy; 6 triangles + circle + stem, flower copy, sail above the red shape, rocket tip turned; right house (round window), boat colors, middle rocket, circle head; exit roof + window): no errors; existing problem tools already pre-loaded (shapes2d per picture)
+- practice level checked: warm-up count 6, 4 and 1 more, missing 20 in 18 to 22 (PK Summer counting beyond 20), lighter (PK): no change
+- audit 0 missing, check_layout 0 FAIL
+
+## PK_Copy_and_continue_patterns
+- [tools] all 13 problems had a bare {"k": "cube"} (one loose cube) as the tool -> patternmaker pre-loaded with each problem's own pattern unit (AB, AB with the mistake at 5, ABB, AAB, ABC, ABBA copy, ABCD objects, AABB objects, ABB objects with 3 blanks, ABBA with 3 blanks; exit ABB, 3 repeats, 2 blanks)
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (patternmaker as above, cube towers of the unit length; warm: dot cards 6 + dice 6, shapes2d square/circle/triangle with vertices, counters 8 + tenframe 8, shapes3d cone/cuboid with faces)
+- answers rechecked (red, 5th cube; blue, blue; pink, copy ABBA, button, ball; blue, copy RYY, banana banana, red blue blue; exit copy + red, blue): no errors
+- practice level checked: warm-up 6 dots, triangle, 8 ducks, cuboid (PK): no change
+- audit 0 missing, check_layout 0 FAIL
+
+## PK_Copy_and_continue_simple_patterns
+- [tools] 6 problems had no tools (I Do 1, We Do 1, 3, 4, You Do 2, 4) and 7 had a bare {"k": "cube"} / {"k": "objects"} -> every problem pre-loaded: patternmaker AB with the problem's repeats and blanks (objects / colors / shapes), cube tower of the copy's length, picture counter apple for the check
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (as above; warm: fingers 2 + dot cards 2, picture counters ball/car/apple, jug cups 0.15 / 0.95 / 0.5, compare 2 and 5 + counters)
+- answers rechecked (banana, red-blue; clap-jump, apple; date, RY tower copy, cat, shell-feather; red, car, RYRY, dot then ring; exit blue): no errors
+- practice level checked: warm-up 2 fingers, same car, full cup, more (2 or 5) (PK): no change
+- audit 0 missing, check_layout 0 FAIL
+
+## PK_Create_own_maps_and_plans_from_story_situations
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (gridmap story path / road with each problem's own stops in order, the empty end place left off for the draw-the-end items, a follow-the-route of the whole path; warm: dot cards 5 + dice 5, picture counters 7 stars + tenframe 7, balance teddy vs leaf, patternmaker AB objects)
+- answers rechecked (shop, egg; Grandma's house, trees-ducks-wolf-Grandma; wolf, park at the end, cave, toy route; trace, cave, mud, own end; exit park and shop): no errors; existing problem tools already pre-loaded
+- practice level checked: warm-up 5 dots, 7 stars, heavier, AB pattern (PK): no change
+- audit 0 missing, check_layout 0 FAIL
+
+## Needs shared fix
+- none (all fixes made in the lesson defs). Note: lessons.py import currently prints "skipped defs/pk_explore_length.py: TypeError: _S() missing ... 'tools'" - not in this batch (another reviewer's file mid-edit).
+
+COUNTS reviewed=12 found=21 fixed=21 by type: math=0, picture-mismatch=0, count-mismatch=0, unanswerable=0, wording-sped-ell=0, teacher-notes=0, omission=0, fraction-slash=0, money=0, layout-overflow=0, layout-fill=0, layout-pages=0, work-area=0, ccss-test-type=0, spelling-style=0, repeat=0, other=0, support=12, practice-level=0, tools=9

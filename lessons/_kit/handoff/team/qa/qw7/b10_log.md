@@ -59,3 +59,10 @@
 - [support] support cards on 18 problems + 4 warm4_guides; tools preloaded (tenframe with the whole, partwhole whole / taken away / "?", cubes 5 for the 5 − 4 test item; warm: stars 7, shapes2d, numbertrack 0 to 20 + compare, bundles 7 tens, hundred square tens)
 - practice level checked: warm-up within K (count 7, triangle, 13 / 20 / 8, 7 tens): no change
 - audit 0 missing, check_layout 0 FAIL
+
+## K_Tens_to_100
+- r7 baseline check_layout: 0 FAIL (6 WARN)
+- [tools] You Do ★ 3 (4 full ten frames) had one ten frame of 10 -> bundles 4 tens + ten frame; We Do 3 (table 60, 80, 9 tens) had only 6 tens -> bundles 6, 8 and 9 tens
+- [support] support cards on 19 problems + 4 warm4_guides; tools preloaded (bundles with the problem's tens and ones, number line 0 to 50 / 100 in tens with the jumps, hundred square with the multiples or the number shaded; warm: tenframe 8, shapes2d, compare 36 and 63 + bundles, number line in tens with 30 as "?")
+- practice level checked: warm-up within K (count 8, triangle, 36 or 63, count in 10s): no change
+- audit 0 missing, check_layout 0 FAIL (same as before: r7 lesson, no layout change)

@@ -63,3 +63,17 @@
 - answers rechecked (3, triangle; 2 pieces, 3 pieces; 4, bigger triangle 4 pieces, 2 trapezoids, 3 or 6; 3, 6, trapezoid + triangle, 4 small triangles; exit any build): no errors
 - practice level checked: warm-up dots 6, 4 and 1 more = 5, more of 7 and 9, under (PK): no change
 - audit 0 missing, check_layout 0 FAIL
+
+## PK_Composition
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (part-whole model with each whole and its parts: 5 = 2 + 3, 4 = 1 + 3, 5 = 3 + 2, 4 + 1, 2 + 2 + 1, 4 + 0, 3 = 1 + 2, 4 = 2 + 2, 1 + 4, 5 = 1 + ? (4); two-color dot cards with the parts; flash dot card 3; warm: dice 5, number cards 0 to 3, shapes2d, jug full/empty)
+- existing problem tools (ten frames / counters with each whole) already pre-loaded: kept
+- answers rechecked (3, 5; 2 and 3, 1 and 3; 3 and 2, 4 and 1, 2-2-1, 4 and 0; 3, loops of 2, 1 red 4 yellow, 4 dates; exit any parts of 5): no errors
+- practice level checked: warm-up dots 5, 0, rectangle, full (PK): no change
+- audit 0 missing, check_layout 0 FAIL
+
+## PK_Composition_of_1_2_and_3
+- [tools] We Do 4 (3 apples, 1 to each child) had only counters 3 -> part-whole 3 = 1, 1, 1 + counters
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (part-whole with each split: 2 = 1 + 1, 3 = 2 + 1, 3 + 0, 1 + 2, 1 + 1 + 1, 0 + 3; two-color dot cards with the parts; flash dot card 2; warm: fingers 3, big/small teddy, counters 3, compare 3 and 1)
+- answers rechecked (3, 2; 1 and 1, 2 and 1; 3 and 0, 1 and 2, 1 red 2 yellow, 1-1-1; any split of 3, 3, own colors, a new split; exit any split): no errors
+- practice level checked: warm-up fingers 3, small, chicks 3, more of 3 and 1 (PK): no change
+- audit 0 missing, check_layout 0 FAIL

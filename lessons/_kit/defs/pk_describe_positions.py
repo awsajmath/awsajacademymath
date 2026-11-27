@@ -142,15 +142,17 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
     tier2="Read every box aloud. Help: touch each apple; hold a real feather and teddy; count both dice; trace each shape with a finger.")
 POS = {"k": "position"}
+POSn = lambda obj: {"k": "position", "obj": obj, "hide": True}
+MAP = lambda items, cols, rows: {"k": "gridmap", "cols": cols, "rows": rows, "items": items, "char": "none", "label": "Picture map"}
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we find the teddy in front of the box.",
         steps=["Look at both pictures.", "Find the teddy you can see all of.", "Circle it."],
-        tools=[POS], point="In front of means at the front: nothing is in the way, so we see all of the teddy.", say="“Where is the teddy? How do you know?”", ell="Frame: “The teddy is in front of the box.”",
+        tools=[POSn("teddy")], point="In front of means at the front: nothing is in the way, so we see all of the teddy.", say="“Where is the teddy? How do you know?”", ell="Frame: “The teddy is in front of the box.”",
         tier2="Put a real teddy in front of, then behind, a box.",
         watch="Circling the teddy behind. Response: “Is the box in the way? Then the teddy is behind it.”"),
     _gd(intro="In this problem we point to things in the playground.",
         steps=["Look at the picture.", "Point to the slide.", "Point to the swing."],
-        tools=[{"k": "objects"}], point="Name 2 things in a scene, so we can say where one is from the other.", say="“Name the slide. Name the swing. How do you know which is which?”", ell="Frame: “This is the ___.”",
+        tools=[MAP([[0, 0, "slide"], [2, 0, "swing"]], 3, 1)], point="Name 2 things in a scene, so we can say where one is from the other.", say="“Name the slide. Name the swing. How do you know which is which?”", ell="Frame: “This is the ___.”",
         tier2="Point and name one thing at a time; act out a slide and a swing.",
         watch="Mixing up the slide and the swing. Response: “The slide goes down. The swing goes back and forth.”",
         stuck="Gate: if a child cannot name 2 things, look and name one thing at a time first."),
@@ -162,58 +164,58 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: above, under, in be
 for p, g in zip(L["ido"], [
     _gd(intro="In this problem we say where the children are.",
         steps=["Name the school.", "Name the children.", "Point from the children to the school.", "Say: “The children are in front of the school.”"],
-        tools=[POS], point="A position sentence names both things and the word between them: the children, in front of, the school.", say="“Where are the children from the school? How do you know?”", student="“The children are in front of the school.”",
+        tools=[POSn("ball"), MAP([[1, 1, "school"], [0, 0, "child"], [1, 0, "child"], [2, 0, "child"]], 3, 2)], point="A position sentence names both things and the word between them: the children, in front of, the school.", say="“Where are the children from the school? How do you know?”", student="“The children are in front of the school.”",
         ell="Stand in front of the classroom door and say it.", tier2="Use a toy house and 3 toy people.",
         watch="Saying “at school”. Response: “Yes. Where are they from the school? Nothing is in the way: in front of.”"),
     _gd(intro="In this problem we say where the plums are.",
         steps=["Name the rows: bananas, plums, apples.", "Point to the plums.", "Look up: the bananas.", "Say: “The plums are under the bananas.”"],
-        tools=[POS], point="Under means lower down than the other thing: the plums' shelf is below the bananas.", say="“Are the plums above or under the bananas? How do you know?”", student="“The plums are under the bananas.”",
+        tools=[MAP([[0, 2, "bananas"], [0, 1, "plums"], [0, 0, "apples"]], 1, 3), POSn("apple")], point="Under means lower down than the other thing: the plums' shelf is below the bananas.", say="“Are the plums above or under the bananas? How do you know?”", student="“The plums are under the bananas.”",
         ell="Flat hand up (bananas), fist under it (plums).", tier2="Put real fruit on 2 shelves.",
         watch="Saying “above”. Response: “Point to the plums. Now point to the bananas. Which is higher up?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we say where the trees are.",
         steps=["Name the slide, the swing, the trees.", "The slide and the swing are at the front.", "The trees are at the back.", "Say: “The trees are behind the playground.”"],
-        tools=[POS], point="Behind means at the back of the other thing: the playground is in the way.", say="“Where are the trees? How do you know?”", student="“The trees are behind the playground.”",
+        tools=[MAP([[0, 1, "trees"], [1, 1, "trees"], [2, 1, "trees"], [0, 0, "slide"], [2, 0, "swing"]], 3, 2), POSn("ball")], point="Behind means at the back of the other thing: the playground is in the way.", say="“Where are the trees? How do you know?”", student="“The trees are behind the playground.”",
         ell="Frame: “The ___ are behind the ___.”", tier2="Stand a toy tree behind a toy slide.",
         watch="Saying “up”. Response: “They look high, but they are at the back. The playground is in the way: behind.”"),
     _gd(intro="In this problem we say where the apples are.",
         steps=["Name the rows: pears, apples, strawberries.", "Point to the apples.", "Point to the strawberries.", "Say: “The apples are above the strawberries.”"],
-        tools=[POS], point="Above means higher up than the other thing. We compare the apples with the strawberries only.", say="“Are the apples above or under the strawberries? How do you know?”", student="“The apples are above the strawberries.”",
+        tools=[MAP([[0, 2, "pears"], [0, 1, "apples"], [0, 0, "strawberries"]], 1, 3), POSn("apple")], point="Above means higher up than the other thing. We compare the apples with the strawberries only.", say="“Are the apples above or under the strawberries? How do you know?”", student="“The apples are above the strawberries.”",
         ell="Forced choice: “above or under?”", tier2="Hold a real apple up high and a strawberry low.",
         watch="Naming the pears as the other thing. Response: “We look at the apples and the strawberries. Which is higher?”"),
     _gd(intro="In this problem we say where the bird is.",
         steps=["Name the bus.", "Name the bird.", "The bird is higher up.", "Say: “The bird is above the bus.”"],
-        tools=[POS], point="Above means higher up, not touching: the bird is in the air over the bus.", say="“Where is the bird? Is it on the bus? How do you know?”", student="“The bird is above the bus.”",
+        tools=[MAP([[1, 2, "bird"], [1, 0, "bus"]], 3, 3), POSn("ball")], point="Above means higher up, not touching: the bird is in the air over the bus.", say="“Where is the bird? Is it on the bus? How do you know?”", student="“The bird is above the bus.”",
         ell="Children reach up high: “above”.", tier2="Hold a toy bird above a toy bus.",
         watch="Saying “on the bus”. Response: “Is it touching the bus? No. It is higher up: above.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find the dog under the bench.",
         steps=["Look at both pictures.", "Find the dog lower down than the seat.", "Circle it."],
-        tools=[POS], point="Under means lower down: the dog is below the seat of the bench.", ell="Frame: “The dog is under the bench.”",
+        tools=[POSn("ball")], point="Under means lower down: the dog is below the seat of the bench.", ell="Frame: “The dog is under the bench.”",
         tier2="Put a toy dog on and under a toy bench.", tell="“Under is lower down.”",
         watch="Circling the dog on the bench. Response: “On is on top. Under is lower down. Which dog is lower?”"),
     _gd(intro="In this problem we find the fruit under the bananas.",
         steps=["Find the bananas.", "Look at the shelf lower down.", "Circle the strawberries."],
-        tools=[POS], point="Under is the shelf just lower down than the bananas.", ell="Frame: “The strawberries are under the bananas.”",
+        tools=[MAP([[0, 2, "bananas"], [0, 1, "strawberries"], [0, 0, "pears"]], 1, 3), POSn("apple")], point="Under is the shelf just lower down than the bananas.", ell="Frame: “The strawberries are under the bananas.”",
         tier2="Point to the bananas, then slide your finger down one shelf.", tell="“Find the bananas first.”",
         watch="Circling the pears at the bottom. Response: “Under is the next shelf down. Which one is just under?”"),
     _gd(intro="In this problem we draw a ball in front of the school.",
         steps=["Find the school.", "Find the front: the grass by the door.", "Draw a ball there."],
-        tools=[POS], point="★★ In front of: at the front, so nothing is in the way.", ell="Frame: “The ball is in front of the school.”",
+        tools=[POSn("ball"), MAP([[1, 1, "school"]], 3, 2)], point="★★ In front of: at the front, so nothing is in the way.", ell="Frame: “The ball is in front of the school.”",
         tier2="Put a real ball in front of a toy house first.", tell="“Draw it on the grass, at the front.”",
         watch="Drawing the ball on the roof. Response: “That is on the school. In front is at the front, on the grass.”"),
     _gd(intro="In this problem we draw a sun above the bus.",
         steps=["Find the bus.", "Look higher up.", "Draw a sun above the bus."],
-        tools=[POS], point="★★★ Above means higher up, not touching: the sky over the bus.", ell="Frame: “The sun is above the bus.”",
+        tools=[MAP([[1, 0, "bus"]], 3, 3), POSn("ball")], point="★★★ Above means higher up, not touching: the sky over the bus.", ell="Frame: “The sun is above the bus.”",
         tier2="Hold a paper sun above a toy bus first.", tell="“Above is higher up.”",
         watch="Drawing the sun on the bus or under it. Response: “Show me above with your hand. Higher than the bus.”", reveals="Places a thing from a position word. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we say where the ball is.",
         steps=["Name the slide.", "Name the swing.", "Find the ball in the middle.", "Say: “The ball is in between the slide and the swing.”"],
-        tools=[POS], point="In between with 2 named things: the ball has a thing on each side.",
+        tools=[MAP([[0, 0, "slide"], [1, 0, "ball"], [2, 0, "swing"], [1, 1, "trees"]], 3, 2), POSn("ball")], point="In between with 2 named things: the ball has a thing on each side.",
         reveals="Says “in between” and names both things. Then, words only: “The slide is in front of the trees.”",
         ell="Frame: “The ball is in between the ___ and the ___.”", tier2="Allow the child to point to each thing first.",
         watch="Naming only one thing. Note it; do not correct during the exit ticket."),
@@ -228,3 +230,87 @@ L["warm4"] = [
          strand="Shape", when="last term", calc=False),
 ]
 L["student_intro"] = "In this lesson we will say where things are."
+
+
+# ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    """cards: {section: [(intro, tools, support), ...]}; adds an intro and tools at the top (if the note has none) and the card."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (intro, tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(intro=intro if "<h4>Introduce</h4>" not in g else None,
+                         tools=tools if "gtools" not in g.split("gsupport")[0] else None)
+            p["guide"] = head + g + _gd26(support=sup)
+
+_SHELF1 = MAP([[0, 2, "bananas"], [0, 1, "plums"], [0, 0, "apples"]], 1, 3)
+_PLAY = MAP([[0, 0, "slide"], [1, 0, "ball"], [2, 0, "swing"], [1, 1, "trees"]], 3, 2)
+_add26(L, {
+    "prereq": [
+        (None, None, _S(["Put a real teddy in front of a box, then behind it.", "Ask: “Can you see all of teddy?”"], ["Point to the box in each picture.", "Circle the teddy at the front, not hidden."],
+                        "“In front of is at the front. Nothing is in the way.”", [POSn("teddy")])),
+        (None, None, _S(["Show a toy slide and a toy swing (or photos).", "Touch each one and say its name."], ["Point to the slide, then the swing."],
+                        "“First we name the things. Then we say where they are.”", [MAP([[0, 0, "slide"], [2, 0, "swing"]], 3, 1)])),
+    ],
+    "ido": [
+        (None, None, _S(["Put toy people at the front of a toy house (the school).", "Walk a finger from the people to the door."], ["Point to the school, then to the children at the front."],
+                        "“The children are at the front of the school: in front of.”", [POSn("ball"), MAP([[1, 1, "school"], [0, 0, "child"], [1, 0, "child"], [2, 0, "child"]], 3, 2)])),
+        (None, None, _S(["Stack 3 trays: bananas on top, plums, apples at the bottom.", "Touch the bananas, slide your hand down one: plums."], ["Point to the bananas.", "Move your finger down one shelf: plums."],
+                        "“The plums are lower down than the bananas: under.”", [_SHELF1, POSn("apple")])),
+    ],
+    "wedo": [
+        (None, None, _S(["Put toy trees at the back and a toy slide and swing at the front.", "Look from the front: the trees are part hidden."], ["Point to the slide and swing at the front.", "Point to the trees at the back."],
+                        "“The trees are at the back: behind the playground.”", [MAP([[0, 1, "trees"], [1, 1, "trees"], [2, 1, "trees"], [0, 0, "slide"], [2, 0, "swing"]], 3, 2), POSn("ball")])),
+        (None, None, _S(["Stack 3 trays: pears, apples, strawberries.", "Touch the apples. Point up: pears. Point down: strawberries."], ["Point to the apples.", "Is the strawberry shelf higher or lower?"],
+                        "“The apples are higher up than the strawberries: above.”", [MAP([[0, 2, "pears"], [0, 1, "apples"], [0, 0, "strawberries"]], 1, 3), POSn("apple")])),
+        (None, None, _S(["Hold a paper bird higher up than a toy bus, not touching.", "Say: “The bird is above the bus.”"], ["Point to the bus, then move your finger up to the bird."],
+                        "“Above is higher up, not touching.”", [MAP([[1, 2, "bird"], [1, 0, "bus"]], 3, 3), POSn("ball")])),
+    ],
+    "youdo": [
+        (None, None, _S(["Put a toy dog on a toy bench, then under it.", "Say on, under."], ["Point to the seat in each picture.", "Circle the dog lower down."],
+                        "“Under is lower down than the seat.”", [POSn("ball")])),
+        (None, None, _S(["Stack 3 trays: bananas, strawberries, pears.", "Touch the bananas. Slide down one: strawberries."], ["Point to the bananas.", "Move your finger down one shelf. Circle that fruit."],
+                        "“Just under the bananas are the strawberries.”", [MAP([[0, 2, "bananas"], [0, 1, "strawberries"], [0, 0, "pears"]], 1, 3), POSn("apple")])),
+        (None, None, _S(["Put a real ball in front of a toy house.", "Is anything in the way? No: it is at the front."], ["Point to the door of the school.", "Draw the ball on the grass at the front."],
+                        "“In front of is at the front.”", [POSn("ball"), MAP([[1, 1, "school"]], 3, 2)])),
+        (None, None, _S(["Hold a paper sun higher up than a toy bus.", "Do not touch the bus."], ["Point to the bus.", "Move your finger up to the sky. Draw the sun there."],
+                        "“Above is higher up, not touching.”", [MAP([[1, 0, "bus"]], 3, 3), POSn("ball")])),
+    ],
+    "exit": [
+        (None, None, _S(["Put a ball between a toy slide and a toy swing.", "Touch slide, ball, swing."], ["Point to the slide, the ball, then the swing."],
+                        "“A thing on each side: the ball is in between.”", [_PLAY, POSn("ball")])),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the apples.", steps=["Touch each apple.", "Say one number for each apple.", "The last number is how many: 6."],
+          point="The last number we say tells how many: 6 apples, 2 rows of 3.", ell="Frame: “There are 6 apples.”", tier2="Put a counter on each apple.",
+          watch="Counting an apple twice. Response: “Touch each apple once.”", tools=[{"k": "objects", "kind": "apple", "n": 6, "color": "red"}],
+          support=_S(["Put a counter on each apple.", "Move each one as you count: 1 to 6."], ["Draw 6 dots.", "Tick each dot as you count."],
+                     "“The last number tells how many: 6.”", [{"k": "objects", "kind": "apple", "n": 6, "color": "red"}, {"k": "dotcards", "n": 6}])),
+    _gd26(intro="In this box we find the heavier one.", steps=["Look at the balance.", "Find the side that is down.", "Circle the teddy."],
+          point="The heavier one pushes its side of the balance down.", ell="Frame: “The teddy is heavier.” Push a hand down for “heavier”.",
+          tier2="Hold a feather in one hand and a teddy in the other.", watch="Circling the feather, the side that is up. Response: “Heavy goes down.”",
+          tools=[{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["teddy"]}],
+          support=_S(["Put a feather and a teddy on a balance.", "Watch which side goes down: the teddy."], ["Point to the low side of the balance.", "Circle what is on it."],
+                     "“The heavier side goes down.”", [{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["teddy"]}])),
+    _gd26(intro="In this box we find the double.", steps=["Count the dots on each dice.", "2 and 2: the same.", "Circle the double."],
+          point="A double has the same number twice: 2 and 2.", ell="Frame: “2 and 2. It is a double.”", tier2="Put counters on each dice.",
+          watch="Circling 2 and 3. Response: “Are both dice the same?”", tools=[{"k": "dice", "n": 2, "values": [2, 2]}],
+          support=_S(["Put 2 counters on each dice.", "Are both the same? Yes: a double."], ["Draw 2 dots and 2 dots.", "Same on both sides."],
+                     "“Same number twice: a double.”", [{"k": "dice", "n": 2, "values": [2, 2]}, {"k": "dotcards", "n": 4, "layout": "domino", "parts": [2, 2]}])),
+    _gd26(intro="In this box we find the square.", steps=["Look at the 3 shapes.", "Count the sides of each one.", "Circle the shape with 4 sides the same."],
+          point="A square has 4 straight sides, all the same length, and 4 corners.", ell="Frame: “This is a square. It has 4 sides.”", tier2="Trace each shape with a finger.",
+          watch="Circling the triangle. Response: “Count the sides: 3 or 4?”", tools=[{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "hideNames": True}],
+          support=_S(["Hold a circle, a square and a triangle block.", "Run a finger along each side and count."], ["Draw a square.", "Count its 4 sides."],
+                     "“4 sides, all the same: a square.”", [{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["sides"]}])),
+]

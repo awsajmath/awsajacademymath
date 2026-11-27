@@ -195,3 +195,86 @@ attach(L,
             watch="Pointing to 2 and 4 (also 6 dots). Note it; do not correct during the exit ticket."),
     ],
 )
+
+
+# ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    """cards: {section: [(intro, tools, support), ...]}; adds an intro and tools at the top (if the note has none) and the card."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (intro, tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(intro=intro if "<h4>Introduce</h4>" not in g else None,
+                         tools=tools if "gtools" not in g.split("gsupport")[0] else None)
+            p["guide"] = head + g + _gd26(support=sup)
+
+_PW = lambda a, b: {"k": "partwhole", "whole": a + b, "parts": [a, b]}
+_DC = lambda a, b: {"k": "dotcards", "n": a + b, "layout": "domino", "parts": [a, b]}
+_add26(L, {
+    "prereq": [
+        (None, None, _S(["Put a counter on each dot.", "Count: 1 to 6."], ["Touch each dot as you count.", "The last number is 6."],
+                        "“The last number tells how many: 6.”", [{"k": "counters", "n": 6, "color": "red"}, {"k": "dice", "n": 1, "value": 6}])),
+        (None, [{"k": "dice", "n": 2, "values": [3, 3]}], _S(["Put 3 counters on each dice.", "Line up the 2 rows. Do they match? Yes."], ["Draw lines from each dot to a dot on the other dice.", "None left over: the same."],
+                        "“3 and 3: the same.”", [{"k": "dice", "n": 2, "values": [3, 3]}, _DC(3, 3)])),
+    ],
+    "ido": [
+        (None, None, _S(["Show 2 fingers on each hand.", "Hold the hands together: same? Yes.", "Count all: 4."], ["Draw 2 dots and 2 dots.", "Same: a double. Count: 4."],
+                        "“2 and 2 are the same, so it is a double: 4.”", [_PW(2, 2), {"k": "fingers", "n": 4}])),
+        (None, None, _S(["Put 1 banana. Then put 3 bananas.", "Is 3 the same as 1 and 1? No."], ["Draw 1 dot, then 1 dot again: 2.", "3 is not 2: not a double."],
+                        "“Double 1 is 2, not 3. Not a double.”", [{"k": "counters", "n": 3, "color": "yellow"}, _PW(1, 1)])),
+    ],
+    "wedo": [
+        (None, None, _S(["Put 4 counters on each dice.", "Same? Yes. Move them to a ten frame: 8."], ["Draw 4 dots and 4 dots.", "Count all: 8."],
+                        "“4 and 4 are the same: double 4 is 8.”", [{"k": "tenframe", "count": 8}, _DC(4, 4)])),
+        (None, None, _S(["Put 3 cubes in one pot and 2 in the other.", "Line them up: one is left over."], ["Draw 3 dots and 2 dots.", "Match them: 1 left over. Not the same."],
+                        "“3 and 2 are not the same: not a double.”", [{"k": "counters", "n": 5, "color": "red"}, _DC(3, 2)])),
+        (None, None, _S(["Put 3 counters on each dice.", "Same? Yes. Count all: 6."], ["Draw 3 dots and 3 dots.", "Count all: 6."],
+                        "“3 and 3 are the same: double 3 is 6.”", [_PW(3, 3), _DC(3, 3)])),
+    ],
+    "youdo": [
+        (None, None, _S(["Put counters on each side of a domino: 2 and 2, then 1 and 3.", "Which has the same on both sides?"], ["Count each side.", "Circle the domino with 2 and 2."],
+                        "“Same on both sides: 2 and 2 is a double.”", [_DC(2, 2), _DC(1, 3)])),
+        (None, None, _S(["Put 2 strawberries (or counters) in each box.", "Line them up: same? Yes."], ["Count each box: 2 and 2.", "Same: thumb up."],
+                        "“2 and 2 are the same: a double.”", [_PW(2, 2), _DC(2, 2)])),
+        (None, None, _S(["Put counters on each pair: 4 and 3, then 4 and 4.", "Line them up. Which pair has none left over?"], ["Count each dice.", "Circle the pair with 4 and 4."],
+                        "“4 and 4 are the same: a double.”", [{"k": "dice", "n": 2, "values": [4, 4]}, {"k": "tenframe", "count": 8}])),
+        (None, None, _S(["Put 3 apples (or cubes) and 3 more.", "Count all: 6."], ["Draw 3 dots and 3 dots.", "Count all: 6. Circle 6."],
+                        "“Double 3 is 6.”", [_PW(3, 3), {"k": "tenframe", "count": 6}])),
+    ],
+    "exit": [
+        (None, None, _S(["Put counters on each domino: 3 and 3, 2 and 4.", "Which has the same on both sides?", "Show 4 fingers on each hand: 8."], ["Count each side.", "Point to the domino with 3 and 3."],
+                        "“Same on both sides is a double.”", [_DC(3, 3), _PW(4, 4)])),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the fingers.", steps=["Touch each finger that is up.", "Say one number for each finger.", "The last number is how many: 3."],
+          point="Each finger up is one. The last number tells how many: 3.", ell="Frame: “There are 3 fingers.”", tier2="Show the same fingers on your hand.",
+          watch="Counting fingers that are down. Response: “Count only the fingers that are up.”", tools=[{"k": "fingers", "n": 3}],
+          support=_S(["Show 3 fingers on your hand.", "Touch each one and count: 1, 2, 3."], ["Draw 3 lines.", "Tick each one as you count."],
+                     "“3 fingers up: the last number is 3.”", [{"k": "fingers", "n": 3}, {"k": "dotcards", "n": 3}])),
+    _gd26(intro="In this box we find 1 more than 7.", steps=["Count the 7 counters.", "Put 1 more.", "Count on: 8. Circle 8."],
+          point="1 more is the next number: after 7 comes 8.", ell="Frame: “1 more than 7 is 8.”", tier2="Put real counters on a ten frame.",
+          watch="Circling 7. Response: “We put 1 more. Count on from 7.”", tools=[{"k": "tenframe", "count": 7, "frames": 1}],
+          support=_S(["Put 7 counters on a ten frame.", "Put 1 more. Count on from 7: 8."], ["Point to 7 on the track.", "Step 1 box along: 8."],
+                     "“1 more than 7 is 8.”", [{"k": "tenframe", "count": 7, "frames": 1}, {"k": "numbertrack", "from": 1, "to": 10, "marker": 7, "hide": [8]}])),
+    _gd26(intro="In this box we find the full jug.", steps=["Look at both jugs.", "Find the one with water to the top.", "Circle it."],
+          point="Full means it holds as much as it can: water to the top.", ell="Frame: “This jug is full.”", tier2="Fill a real jug with water to the top.",
+          watch="Circling the other jug. Response: “Is its water at the top?”", tools=[{"k": "jug", "scale": False, "jugs": [1, 0.4]}],
+          support=_S(["Fill a clear jug to the top.", "Fill another jug only a little. Which is full?"], ["Point to each jug.", "Circle the one with water to the top."],
+                     "“Full means to the top.”", [{"k": "jug", "scale": False, "jugs": [1, 0.4]}])),
+    _gd26(intro="In this box we find the shape with 3 corners.", steps=["Look at the 3 shapes.", "Count the corners.", "Circle the triangle."],
+          point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 corners.”", tier2="Trace each shape with a finger.",
+          watch="Circling the square. Response: “Count the corners: 3 or 4?”", tools=[{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["vertices"]}],
+          support=_S(["Hold a square, a triangle and a circle block.", "Touch each corner and count."], ["Draw a triangle.", "Dot its 3 corners."],
+                     "“3 corners: a triangle.”", [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["vertices"]}])),
+]

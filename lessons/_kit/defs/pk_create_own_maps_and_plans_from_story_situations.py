@@ -240,3 +240,86 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.dots(5), _E[0], w.heavy("teddy", "feather", "left", when="last term"), _E[1]])
+
+
+# ---- qw7 b13 (26 Nov additions): Visual / concrete support card on every problem (tools pre-loaded); warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+def _walk(stops, ask, say, tool):
+    """walk a toy figure along a paper path past real toys for each stop, in order."""
+    return _S(["Lay a paper path on the floor.", f"Put toys or picture cards along it: {', '.join(stops)}.", "Walk a toy figure along the path. Stop at each place and say it."] + ([ask] if ask else []),
+              ["Trace the path in the picture with a finger.", "Hold up 1, 2, 3 ... fingers at each place."],
+              say, [tool])
+
+
+RRH_T = PATH(RRH)
+HUNT_T = PATH(HUNT)
+_add26(L, {
+    "prereq": [
+        _S(["Lay a paper road with a toy house at the start.", "Put a shop, palm trees and a school along it, in order.", "Walk a figure from the house. Stop at the first place: the shop."],
+           ["Trace the road from the house with a finger.", "The first place you touch is the shop."],
+           "“First, I pass the shop.”", [ROAD([("house", "up"), ("shop", "down"), ("palms", "up"), ("school", "down")])]),
+        _S(["Hold an egg picture and a chick picture.", "Act it: the egg cracks, then the chick comes out.", "Put the egg card first."],
+           ["Point to the egg, then the chick.", "First the egg. Then the chick. Circle the egg."],
+           "“First, the egg. Then, the chick.”", [{"k": "numbertrack", "from": 1, "to": 2, "label": "Number track: first, then"}]),
+    ],
+    "ido": [
+        _walk(["home", "trees", "ducks", "wolf", "Grandma's house"], "Where does the path end? Grandma's house.", "“The path ends at Grandma's house. Red Riding Hood is going to Grandma's house.”", RRH_T),
+        _walk(["home", "trees", "ducks", "wolf", "Grandma's house"], None, "“First, the trees. Next, the ducks. Then, the wolf. Finally, Grandma's house.”", RRH_T),
+    ],
+    "wedo": [
+        _walk(["home", "trees", "ducks", "wolf", "Grandma's house"], "Stop at the ducks. What is next? The wolf.", "“After the ducks comes the wolf.”", RRH_T),
+        _S(["Lay the paper path with home, trees, ducks and a wolf.", "Leave the end empty.", "Put a toy park (a swing or a tree) at the end."],
+           ["Point to the dashed box at the end of the path.", "Draw a park there."],
+           "“I followed the map. It led me to the park.”", [PATH(["house", "forest", "ducks", "wolf", "gap"])]),
+        _walk(["grass", "river", "mud", "forest", "cave"], "Act each one: swish, splash, squelch, stumble, tiptoe.", "“I followed the map. It led me to the cave.”", HUNT_T),
+        _walk(["house", "cow", "ducks", "sheep", "school"], None, "“First, the cow. Next, the ducks. Then, the sheep. Finally, school.”", PATH(["house", "cow", "ducks", "sheep", "school"])),
+    ],
+    "youdo": [
+        _walk(["home", "trees", "ducks", "wolf", "Grandma's house"], "Walk your finger from home to the end.", "“My line goes along the path to Grandma's house.”", RRH_T),
+        _walk(["grass", "river", "mud", "forest"], "What is at the end? Put the cave card there.", "“I followed the map. It led me to the cave.”", PATH(["grass", "river", "mud", "forest", "gap"])),
+        _walk(["grass", "river", "mud", "forest", "cave"], "Stop at the river. What is next? The mud.", "“After the river comes the mud.”", HUNT_T),
+        _S(["Lay a paper path with a house, palm trees and ducks.", "Choose a toy for the end: a shop, a park or a school.", "Walk a figure to it and say where it ends."],
+           ["Point to the empty place at the end of the path.", "Draw your place there."],
+           "“It led me to the ___.” Your map can end where you choose.", [PATH(["house", "palms", "ducks", "gap"])]),
+    ],
+    "exit": [_walk(["school", "palm trees", "ducks", "shop", "park"], "Where does the path end? The park.", "“I followed the map. It led me to the park. Next to the path is the shop.”",
+                   PATH(["school", "palms", "ducks", "shop", "park"]))],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is 5."],
+          point="One touch, one number. 5 on a dice is 4 corners and 1 in the middle.", ell="Frame: “There are 5 dots.”", tier2="Put a counter on each dot.",
+          watch="Counting a dot twice. Response: “Touch each dot once.”", tools=[{"k": "dotcards", "n": 5, "layout": "dice"}],
+          support=_S(["Put a counter on each dot.", "Move them into a line and count: 1 to 5."], ["Look: 4 corners and 1 in the middle: 5."],
+                     "“4 and 1 in the middle: 5 dots.”", [{"k": "dotcards", "n": 5, "layout": "dice"}, {"k": "dice", "n": 1, "value": 5}])),
+    _gd26(intro="In this box we count the stars.", steps=["Touch each star.", "Count: 1 to 7.", "Circle 7."],
+          point="One touch, one number. The last number tells how many.", ell="Frame: “There are 7 stars.”", tier2="Put a counter on each star.",
+          watch="Missing a star. Response: “Put a counter on each star. Count the counters.”", tools=[{"k": "objects", "kind": "star", "n": 7}, {"k": "tenframe", "count": 7}],
+          support=_S(["Put a counter on each star.", "Move the counters into a ten frame: 5 and 2."], ["Count the top row: 4. Count on the bottom row: 5, 6, 7.", "Circle 7."],
+                     "“The last number tells how many: 7.”", [{"k": "objects", "kind": "star", "n": 7}, {"k": "tenframe", "count": 7}])),
+    _gd26(intro="In this box we find the heavier one.", steps=["Look at the balance.", "Find the side that is down.", "Circle the teddy."],
+          point="The heavier side goes down. The lighter side goes up.", ell="Frame: “The teddy is heavier.”", tier2="Hold a teddy and a feather, one in each hand.",
+          watch="Circling the feather. Response: “Which side is down? Down is heavier.”", tools=[{"k": "scale", "mode": "balance", "left": ["teddy"], "right": ["leaf"]}],
+          support=_S(["Hold a teddy in one hand and a feather in the other.", "Which hand goes down? The teddy: heavier."], ["Point to the low pan of the balance.", "Circle what is in it: the teddy."],
+                     "“The heavier one goes down.”", [{"k": "scale", "mode": "balance", "left": ["teddy"], "right": ["leaf"]}])),
+    _gd26(intro="In this box we find what comes next.", steps=["Say it aloud: apple, banana, apple, banana, apple.", "After apple comes banana.", "Circle the banana."],
+          point="An AB pattern goes again and again: apple, banana. After apple always comes banana.", ell="Frame: “The banana comes next.”", tier2="Lay out real fruit in the pattern.",
+          watch="Circling the apple. Response: “The last one is apple. What always comes after apple?”", tools=[{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 2, "items": "objects"}],
+          support=_S(["Lay out real apple, banana, apple, banana, apple.", "Say it aloud. Put the next one: a banana."], ["Ring each apple, banana.", "The last ring has only the apple: a banana comes next."],
+                     "“Apple, banana. The banana comes next.”", [{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 2, "items": "objects"}])),
+]

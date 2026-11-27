@@ -174,3 +174,87 @@ attach(L, {
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.color("star", "yellow", ["blue", "red"], 0), _E[0], w.more("strawberry", 3, 1, when="last month"), _E[1]])
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+_DC = lambda n: {"k": "dotcards", "n": n}
+_OB = lambda kind, n: {"k": "objects", "items": [{"kind": kind, "n": n}]}
+_add26(L, {
+    "prereq": [
+        _S(["Put 3 real balls in a line.", "Touch each ball and move it: 1, 2, 3.", "Say: “3.”"], ["Put a counter on each ball in the picture.", "Count the counters: 1, 2, 3."],
+           "“One touch, one number. The last number tells how many.”", [_OB("ball", 3), {"k": "tenframe", "count": 3}]),
+        _S(["Put 2 toy cars on the table.", "Put 1 finger by each car.", "Count your fingers: 1, 2."], ["Point to a car, lift a finger.", "Point to the next car, lift a finger."],
+           "“1 finger for each car. 2 cars, 2 fingers.”", [_OB("car", 2), {"k": "fingers", "n": 2}]),
+    ],
+    "ido": [
+        _S(["Take the 3 pencils out of the pot.", "Lay them in a line and count: 1, 2, 3.", "Sweep over all: “3 altogether.”"], ["Put a counter on each pencil in the picture.", "Count the counters: 3."],
+           "“We gave each pencil one number. The last number is 3, so there are 3.”", [{"k": "counters", "n": 3, "color": "red"}, {"k": "tenframe", "count": 3}]),
+        _S(["Put a counter on each picture on a card.", "Count the counters. Is it 2?", "Put the card in the “2” hoop or the “not 2” hoop."], ["Show 2 dots, 2 chicks, 2 fingers side by side.", "Count each: 1, 2. All show 2."],
+           "“They look different. We count 2 each time, so they all show 2.”", [_DC(2), {"k": "fingers", "n": 2}]),
+    ],
+    "wedo": [
+        _S(["Put 3 real pears in a hoop.", "Put 3 counters next to them, 1 for each pear.", "Find cards with 3 too."], ["Show 3 pears, 3 dots, 3 fingers side by side.", "Count each: 1, 2, 3."],
+           "“3 pears, 3 dots, 3 fingers. They all count to 3.”", [_DC(3), {"k": "fingers", "n": 3}]),
+        _S(["Hold up 1 strawberry. Then 2 pears.", "Ask: “Is it 1 or not 1?”"], ["Show 1 dot, 1 finger, 1 strawberry.", "Each has just 1 thing."],
+           "“There is 1. Just one thing on its own.”", [_DC(1), {"k": "fingers", "n": 1}]),
+        _S(["Lay numeral cards 1, 2, 3 on the floor.", "Count the real balls, cat and fish toys.", "Put each set by its number."], ["Count the picture on a card.", "Point to that number. Draw a line."],
+           "“Count first. The number we say is the number we match.”", [{"k": "numcards", "from": 1, "to": 3}, {"k": "objects", "items": [{"kind": "ball", "n": 3}, {"kind": "fish", "n": 2}]}]),
+    ],
+    "youdo": [
+        _S(["Put a counter on each apple, then on each duck.", "Count: 1, 2, 3. Both are 3."], ["Point to each card.", "Count it. Circle it if you say 3 last."],
+           "“Count every card. 3 can be apples or ducks.”", [_DC(3), _OB("apple", 3)]),
+        _S(["Put a counter on each fish: 1, 2, 3.", "Find the number card 3."], ["Touch each fish as you count.", "Circle the number you said last."],
+           "“The last number you say is how many: 3.”", [_OB("fish", 3), {"k": "numcards", "from": 1, "to": 3}]),
+        _S(["Copy the hand: lift 2 fingers.", "Touch each finger that is up: 1, 2."], ["Point to each finger that is up.", "Circle 2."],
+           "“Count only the fingers that stand up.”", [{"k": "fingers", "n": 2}, {"k": "numcards", "from": 1, "to": 3}]),
+        _S(["Put real things by numeral cards: 1 banana, 3 cookies, 2 toy birds.", "Count each set, then put it by its number."], ["Cover all but one picture.", "Count it, then draw the line to its number."],
+           "“Count it first. Then find that number.”", [{"k": "numcards", "from": 1, "to": 3}, {"k": "objects", "items": [{"kind": "star", "n": 3}, {"kind": "flower", "n": 2}]}]),
+    ],
+    "exit": [
+        _S(["Put a counter on each picture on a card.", "Count. Is it 2?"], ["Point to each card and count.", "Circle the cards where you say 2 last."],
+           "“2 stars, 2 fingers. Both show 2.”", [_DC(2), {"k": "fingers", "n": 2}]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we find the yellow star.", steps=["Look at the 3 stars.", "Find the yellow one.", "Circle it."],
+          point="Color is one way things are different: only 1 star is yellow.", ell="Frame: “This star is yellow.” Point to something yellow in the room.",
+          tier2="Hold up a real yellow crayon to match.", watch="Circling the red star. Response: “Is it yellow like the sun?”",
+          tools=[{"k": "objects", "items": [{"kind": "star", "n": 1, "color": "yellow"}, {"kind": "star", "n": 1, "color": "blue"}, {"kind": "star", "n": 1, "color": "red"}]}],
+          support=_S(["Put a yellow, a blue and a red cube on the table.", "Hold a yellow crayon next to each one.", "Pick the one that matches."], ["Point to each star.", "Say its color. Circle the yellow one."],
+                     "“Same color as the sun: yellow.”", [{"k": "objects", "items": [{"kind": "star", "n": 1, "color": "yellow"}, {"kind": "star", "n": 1, "color": "blue"}, {"kind": "star", "n": 1, "color": "red"}]}])),
+    _gd26(intro="In this box we find the big dog.", steps=["Look at the 2 dogs.", "Which one takes up more space?", "Circle the big dog."],
+          point="Big means it takes up more space.", ell="Frame: “This dog is big.” Open arms wide for big.", tier2="Hold a big and a small real teddy.",
+          watch="Circling the small dog. Response: “Show me big with your arms. Which dog is like that?”",
+          tools=[{"k": "objects", "items": [{"kind": "teddy", "n": 1}, {"kind": "teddy", "n": 1, "size": "small"}]}],
+          support=_S(["Put a big teddy and a small teddy side by side.", "Which one takes up more space?"], ["Point to each dog.", "Circle the one that is bigger."],
+                     "“Big takes up more space.”", [{"k": "objects", "items": [{"kind": "teddy", "n": 1}, {"kind": "teddy", "n": 1, "size": "small"}]}])),
+    _gd26(intro="In this box we find the set with more.", steps=["Look at the 2 sets.", "Match them: 1 to 1.", "Circle the set with some left over: more."],
+          point="When we match 1 to 1, the set with some left over has more.", ell="Frame: “This set has more.”", tier2="Put real strawberries or counters on the two sets.",
+          watch="Circling the set with 1. Response: “Match them. Which set has some left over?”",
+          tools=[{"k": "compare", "a": 3, "b": 1}, {"k": "objects", "items": [{"kind": "flower", "n": 3, "color": "red"}, {"kind": "flower", "n": 1, "color": "red"}]}],
+          support=_S(["Make 2 lines of counters: 3 and 1.", "Match them 1 to 1.", "The line with counters left over has more."], ["Draw a line from each strawberry in the small set to one in the big set.", "Point to the ones left over."],
+                     "“Some are left over, so this set has more.”", [{"k": "compare", "a": 3, "b": 1}])),
+    _gd26(intro="In this box we color the next bead.", steps=["Read the beads: red, blue, red, blue.", "Say what comes next.", "Color it red."],
+          point="A pattern repeats the same part again and again: after blue comes red.", ell="Frame: “Next is red.”", tier2="Thread real red and blue beads.",
+          watch="Coloring it blue. Response: “Read it with me: red, blue, red, blue ... ?”",
+          tools=[{"k": "patternmaker", "pattern": "AB", "items": "colors", "repeats": 2, "blanks": 1}],
+          support=_S(["Thread red, blue, red, blue beads.", "Say the colors. Add the next bead."], ["Point and say each bead color.", "Color the next one."],
+                     "“Red, blue, red, blue ... red comes next.”", [{"k": "patternmaker", "pattern": "AB", "items": "colors", "repeats": 2, "blanks": 1}])),
+]

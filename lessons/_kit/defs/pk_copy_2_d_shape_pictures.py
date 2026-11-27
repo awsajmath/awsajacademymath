@@ -191,3 +191,97 @@ L["learn_guide"] = _gd(intro="In this lesson we will copy shape pictures. We wil
                        student="“I can see a ___. I made a ___ using ___.” Rehearse: choral, partner, on your own.",
                        tier2="Copy on top of the picture first, then next to it.")
 set_warm(L, "copy")
+
+
+# ---- qw7 b13 (26 Nov additions): Visual / concrete support card on every problem (tools pre-loaded); warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+def _copy(name, shapes, order, say):
+    """copy a shape picture: real shapes on top of the model first, then beside it."""
+    return _S([f"Give real shapes: {shapes}.", f"Put each shape on top of the {name} picture: {order}.", "Lift them off. Build the same picture next to it."],
+              ["Point to one shape in the picture. Find the same shape in the copy.", "Same shape, same place, same turn? Tick it."],
+              say, S(shapes=[s for s in ("rectangle", "square", "circle", "triangle", "trapezoid") if s in shapes]))
+
+
+_add26(L, {
+    "prereq": [
+        _S(["Hold a real circle, square and triangle.", "Run a finger around each edge. The circle has no corners."], ["Trace each shape in the picture.", "Circle the round one."],
+           "“A circle is round. It has no corners.”", S(shapes=["square", "triangle", "circle"])),
+        _S(["Stack 3 real tiles: a triangle, a square, a circle, from the top.", "Point to the square. Look up: the triangle."], ["Put a finger on the square.", "Move it up: the triangle is above. Circle it."],
+           "“Above means higher. The triangle is above the square.”", S(shapes=["triangle", "square", "circle"]) + [{"k": "position", "obj": "teddy"}]),
+    ],
+    "ido": [
+        _S(["Give real shapes: a rectangle, a circle, triangles, thin rectangles.", "Hold each shape on the dog picture. Name it: body, head, ears, tail, legs."],
+           ["Color each shape in the dog a different color.", "Say: “I can see a circle. It is the head.”"],
+           "“The dog is made of shapes: a rectangle body, a circle head, triangle ears.”", S(shapes=["rectangle", "circle", "triangle"])),
+        _copy("dog", "a rectangle, a circle, triangles, thin rectangles", "the body, then the head, legs, ears, tail",
+              "“Same shape, same place, same turn. I made a dog using a rectangle, a circle and triangles.”"),
+    ],
+    "wedo": [
+        _S(["Give a real circle, 6 triangles and a long thin rectangle.", "Put each one on the flower picture and name it.", "Count the triangles together: 6."],
+           ["Put a dot on each triangle in the picture and count: 6.", "Point to the circle in the middle and the stem."],
+           "“I can see 6 triangles around the circle.”", S(shapes=["circle", "triangle", "rectangle"])),
+        _copy("flower", "a circle, 6 triangles, a long rectangle", "the circle first, then the triangles, then the stem",
+              "“Put each shape on its outline. Turn it to fit.”"),
+        _S(["Give a real triangle, the red bottom shape and a mast.", "Put the bottom first, then the mast.", "Turn the triangle until it matches. Put it above the red shape."],
+           ["Point to the triangle in the model.", "Draw an arrow to where it goes in the copy: above the red shape, next to the mast."],
+           "“The triangle goes above the red shape. I turned it to match.”", S(shapes=["triangle", "trapezoid", "rectangle"])),
+        _S(["Build the rocket with real shapes, top triangle point up.", "Build it again with the top triangle point down.", "Put both next to the model. Which is the same?"],
+           ["Circle the top triangle in both pictures.", "Point up or point down? Not the same: turn it."],
+           "“It is not the same. The triangle is turned. I turned it to match.”", S(shapes=["triangle", {"name": "triangle", "rotate": 180}, "rectangle"])),
+    ],
+    "youdo": [
+        _S(["Build the model house with real shapes: a square, a triangle roof, a circle window.", "Put it next to each copy.", "Look for the missing or wrong shape."],
+           ["Tick each shape in a copy that matches the model.", "The copy with 3 ticks is the same: the round window."],
+           "“Same shapes in the same places. This copy has a circle window, like the model.”", S(shapes=["square", "triangle", "circle"])),
+        _S(["Give the real boat shapes in red, brown and yellow.", "Put each one on the outline copy, matching the model."],
+           ["Point to a shape in the model. Say its color.", "Color the same shape in the copy that color: red, brown, yellow."],
+           "“The bottom is red, the mast is brown, the sail is yellow, like the model.”", S(shapes=["trapezoid", "rectangle", "triangle"])),
+        _S(["Build the model rocket with real shapes.", "Put it next to each copy.", "Is a shape missing? Is a shape turned?"],
+           ["Circle the top triangle in each copy.", "Point up and all shapes there: the middle rocket."],
+           "“The middle rocket is the same. One has the triangle turned. One has a shape missing.”", S(shapes=["triangle", "rectangle", "circle"])),
+        _S(["Build the dog with real shapes, but leave out the head.", "Find the shape that is missing: a circle.", "Put it in place: at the top, next to the body."],
+           ["Point to each part of the model and the copy.", "The circle head is missing. Draw a circle there."],
+           "“The head is missing. It is a circle, next to the body at the top.”", S(shapes=["circle", "rectangle", "triangle"])),
+    ],
+    "exit": [_S(["Put a real square on the table.", "Put a triangle on top of the square: the roof.", "Put a circle on the square: the window."],
+                ["Point to each shape in the model.", "Draw the triangle on top and the circle window."],
+                "“I can see a triangle on top of the square. I made a house using a square, a triangle and a circle.”", S(shapes=["square", "triangle", "circle"]))],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the stars.", steps=["Touch each star.", "Say one number for each star.", "The last number is 6."],
+          point="One touch, one number. The last number tells how many.", ell="Frame: “There are 6 stars.”", tier2="Put a counter on each star.",
+          watch="Counting a star twice. Response: “Put a counter on each star so we count it once.”", tools=[{"k": "objects", "kind": "star", "n": 6}],
+          support=_S(["Put a counter on each star.", "Move each counter into a line and count: 1 to 6."], ["Count the top row: 3. Count on along the bottom row: 4, 5, 6."],
+                     "“The last number tells how many: 6.”", [{"k": "objects", "kind": "star", "n": 6}, {"k": "tenframe", "count": 6}])),
+    _gd26(intro="In this box we count 4 ducks and 1 more.", steps=["Count the ducks: 4.", "1 more duck comes.", "Count on: 5."],
+          point="When 1 more comes, we count on 1: 4, then 5.", ell="Frame: “4 and 1 more is 5.”", tier2="Act it out with 5 children.",
+          watch="Saying 4. Response: “1 more came. Count it too.”", tools=[{"k": "partwhole", "whole": 5, "parts": [4, 1]}, {"k": "tenframe", "count": 5}],
+          support=_S(["Put 4 toy ducks on the table.", "1 more duck comes. Count on: 5."], ["Point to the 4 ducks, then the 1 duck.", "Count on: 5."],
+                     "“4 and 1 more is 5.”", [{"k": "tenframe", "count": 5}, {"k": "numbertrack", "from": 1, "to": 6, "marker": 4, "hide": [5]}])),
+    _gd26(intro="In this box we find the missing number.", steps=["Count along: 18, 19.", "Say the next number: 20.", "Then 21, 22."],
+          point="Numbers go in order. After 19 comes 20, then 21 and 22.", ell="Frame: “20 comes after 19.”", tier2="Step along a floor number track.",
+          watch="Saying 10 after 19. Response: “After 19 comes 20. Count it with me.”", tools=[{"k": "numbertrack", "from": 18, "to": 22, "hide": [20]}],
+          support=_S(["Lay number cards 18 to 22 with 20 face down.", "Count along. Turn over 20."], ["Point to each box on the track: 18, 19, the gap, 21, 22.", "The gap is 20."],
+                     "“20 comes after 19 and before 21.”", [{"k": "numbertrack", "from": 18, "to": 22, "hide": [20]}, {"k": "numcards", "from": 18, "to": 22, "hide": [20]}])),
+    _gd26(intro="In this box we find the lighter one.", steps=["Look at the balance.", "Find the side that is up.", "Circle the feather."],
+          point="The lighter side goes up. The heavier side goes down.", ell="Frame: “The feather is lighter.”", tier2="Hold a feather and a teddy, one in each hand.",
+          watch="Circling the side that is down. Response: “Down is heavier. Which side is up?”", tools=[{"k": "scale", "mode": "balance", "left": ["teddy"], "right": ["leaf"]}],
+          support=_S(["Hold a teddy in one hand and a feather in the other.", "Which hand goes up? The feather: lighter."], ["Point to the high pan of the balance.", "Circle what is in it: the feather."],
+                     "“The lighter one goes up.”", [{"k": "scale", "mode": "balance", "left": ["teddy"], "right": ["leaf"]}])),
+]

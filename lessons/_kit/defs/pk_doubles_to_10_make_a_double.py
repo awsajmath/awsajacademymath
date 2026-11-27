@@ -234,3 +234,89 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.fingers(4), w.shape_pick("triangle", ["triangle", "circle", "square"], "triangle", when="last term"), _E[0], w.one_more("apple", 6, [6, 7, 8], when="last month")])
+
+
+# ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    """cards: {section: [(intro, tools, support), ...]}; adds an intro and tools at the top (if the note has none) and the card."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (intro, tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(intro=intro if "<h4>Introduce</h4>" not in g else None,
+                         tools=tools if "gtools" not in g.split("gsupport")[0] else None)
+            p["guide"] = head + g + _gd26(support=sup)
+
+_PW = lambda a, b: {"k": "partwhole", "whole": a + b, "parts": [a, b]}
+_DC = lambda a, b: {"k": "dotcards", "n": a + b, "layout": "domino", "parts": [a, b]}
+_add26(L, {
+    "prereq": [
+        (None, None, _S(["Put a counter on each dot in the top row.", "Count: 1, 2, 3."], ["Touch each dot in the top row.", "Circle 3."],
+                        "“The last number tells how many: 3.”", [{"k": "tenframe", "count": 3}, {"k": "counters", "n": 3, "color": "red"}])),
+        (None, None, _S(["Make each frame with counters: 2 and 2, 2 and 3.", "Line the rows up. Which has none left over?"], ["Count each row.", "Circle the frame with 2 and 2."],
+                        "“2 and 2 the same: a double.”", [_DC(2, 2), _DC(2, 3)])),
+    ],
+    "ido": [
+        (None, None, _S(["Roll a dice: 4.", "Put 4 counters, then 4 more the same.", "Count all: 8."], ["Draw 4 dots and 4 dots.", "Count all: 8."],
+                        "“I rolled 4. The same again: double 4 is 8.”", [{"k": "dice", "n": 1, "value": 4}, _PW(4, 4)])),
+        (None, None, _S(["Roll a dice: 1.", "Put 1 counter, then 1 more the same.", "Count all: 2."], ["Draw 1 dot and 1 dot.", "Count all: 2."],
+                        "“Double 1 is 2.”", [{"k": "dice", "n": 1, "value": 1}, _PW(1, 1)])),
+    ],
+    "wedo": [
+        (None, None, _S(["Put 3 counters in the top row.", "Put 3 under them. Count all: 6."], ["Draw 3 dots and 3 dots.", "Count all: 6."],
+                        "“3 and 3 the same: double 3 is 6.”", [{"k": "tenframe", "count": 6}, _PW(3, 3)])),
+        (None, None, _S(["Put 2 counters in the top row.", "Put 2 under them. Count all: 4."], ["Draw 2 dots and 2 dots.", "Count all: 4."],
+                        "“2 and 2 the same: double 2 is 4.”", [{"k": "tenframe", "count": 4}, _PW(2, 2)])),
+        (None, None, _S(["Fill the top row: 5.", "Fill the bottom row: 5. The frame is full: 10."], ["Show 5 fingers on each hand.", "Count all: 10."],
+                        "“5 and 5 fill the ten frame: double 5 is 10.”", [{"k": "tenframe", "count": 10}, {"k": "fingers", "n": 10}])),
+        (None, None, _S(["Give 8 cubes.", "Share them into 2 towers, one each turn.", "Same? 4 and 4."], ["Draw 8 dots in 2 rows of 4.", "Same in each row: 4."],
+                        "“8 is 4 and 4: double 4.”", [{"k": "tenframe", "count": 8}, {"k": "partwhole", "whole": 8, "parts": ["?", "?"], "answers": [4, 4]}])),
+    ],
+    "youdo": [
+        (None, None, _S(["Put 3 counters on one wing.", "Put 3 on the other wing, one for each. Count: 6."], ["Draw 1 spot for each spot on the other wing.", "Count all: 6."],
+                        "“Same on both wings: double 3 is 6.”", [_PW(3, 3), _DC(3, 3)])),
+        (None, None, _S(["Put 2 counters in the top row.", "Put 1 under each one. Count: 4."], ["Draw 1 dot under each dot.", "Count all: 4."],
+                        "“2 and 2 the same: double 2 is 4.”", [{"k": "tenframe", "count": 4}, _PW(2, 2)])),
+        (None, None, _S(["Put 4 counters on one side of a domino.", "Put 4 on the other side. Count all: 8."], ["Draw 1 dot for each dot on the other side.", "Count all: 8."],
+                        "“4 and 4 the same: double 4 is 8.”", [_DC(4, 4), _PW(4, 4)])),
+        (None, None, _S(["Give 6 counters and 2 plates.", "Share them: 1 on each plate, again and again.", "Count each plate: 3 and 3."], ["Draw 2 plates.", "Draw 3 dots on each one."],
+                        "“6 is 3 and 3: double 3.”", [{"k": "partwhole", "whole": 6, "parts": ["?", "?"], "answers": [3, 3]}, {"k": "counters", "n": 6, "color": "red"}])),
+    ],
+    "exit": [
+        (None, None, _S(["Put 3 counters in the top row.", "Put 3 under them. Count all: 6."], ["Draw 3 dots and 3 dots.", "Count all: 6."],
+                        "“3 and 3 the same: double 3 is 6.”", [{"k": "tenframe", "count": 6}, _PW(3, 3)])),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the fingers.", steps=["Touch each finger that is up.", "Say one number for each finger.", "The last number is how many: 4."],
+          point="Each finger up is one. The last number tells how many: 4.", ell="Frame: “There are 4 fingers.”", tier2="Show the same fingers on your hand.",
+          watch="Counting fingers that are down. Response: “Count only the fingers that are up.”", tools=[{"k": "fingers", "n": 4}],
+          support=_S(["Show 4 fingers on your hand.", "Touch each one and count: 1, 2, 3, 4."], ["Draw 4 lines.", "Tick each one as you count."],
+                     "“4 fingers up: the last number is 4.”", [{"k": "fingers", "n": 4}, {"k": "dotcards", "n": 4}])),
+    _gd26(intro="In this box we find the triangle.", steps=["Look at the 3 shapes.", "Count the corners.", "Circle the shape with 3 corners."],
+          point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 corners.”", tier2="Trace each shape with a finger.",
+          watch="Circling the square. Response: “Count the corners: 3 or 4?”", tools=[{"k": "shapes2d", "shapes": ["triangle", "circle", "square"], "hideNames": True}],
+          support=_S(["Hold a triangle, a circle and a square block.", "Touch each corner and count."], ["Draw a triangle.", "Dot its 3 corners."],
+                     "“3 corners, 3 sides: a triangle.”", [{"k": "shapes2d", "shapes": ["triangle", "circle", "square"], "show": ["vertices"]}])),
+    _gd26(intro="In this box we find the heavier one.", steps=["Look at the balance.", "Find the side that is down.", "Circle the brick."],
+          point="The heavier one pushes its side of the balance down.", ell="Frame: “The brick is heavier.” Push a hand down for “heavier”.",
+          tier2="Hold a feather in one hand and a brick in the other.", watch="Circling the feather, the side that is up. Response: “Heavy goes down.”",
+          tools=[{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube", "cube", "cube"]}],
+          support=_S(["Put a feather and a brick on a balance.", "Watch which side goes down: the brick."], ["Point to the low side of the balance.", "Circle what is on it."],
+                     "“The heavier side goes down.”", [{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube", "cube", "cube"]}])),
+    _gd26(intro="In this box we find 1 more than 6.", steps=["Count the 6 apples.", "1 more: count on, 7.", "Circle 7."],
+          point="1 more is the next number: after 6 comes 7.", ell="Frame: “1 more than 6 is 7.”", tier2="Put counters on a ten frame: 6, then 1 more.",
+          watch="Circling 6. Response: “We put 1 more. Count on from 6.”", tools=[{"k": "tenframe", "count": 6, "frames": 1}],
+          support=_S(["Put 6 counters on a ten frame.", "Put 1 more. Count on from 6: 7."], ["Point to 6 on the track.", "Step 1 box along: 7."],
+                     "“1 more than 6 is 7.”", [{"k": "tenframe", "count": 6, "frames": 1}, {"k": "numbertrack", "from": 1, "to": 10, "marker": 6, "hide": [7]}])),
+]
