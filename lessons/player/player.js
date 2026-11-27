@@ -16,6 +16,20 @@
   const NOTES = L.notes || [];
   const LESSON_TOOLS = L.tools || ['hundred'];
   const $ = id => document.getElementById(id);
+  /* ---------- New layout A+ ("Calm stage with tabs", lessons/_kit/handoff/team/APLUS.md): off unless chosen in ⚙ Settings
+     (remembered on this device) or asked for with ?layout=aplus (?layout=classic turns it off again). aplus.js + aplus.css
+     are loaded at the end; until they are ready the old bars stay hidden, so the page does not flash. */
+  const APLUS = (() => {
+    try {
+      const q = (location.search.match(/[?&]layout=(\w+)/) || [])[1];
+      if (q) localStorage.setItem('awsajPlayer:layout', q === 'aplus' ? 'aplus' : 'classic');
+      return localStorage.getItem('awsajPlayer:layout') === 'aplus';
+    } catch (e) { return /[?&]layout=aplus\b/.test(location.search); }
+  })();
+  if (APLUS && PLAYER_DIR) {
+    document.documentElement.classList.add('aplus', 'aplus-boot');
+    const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'aplus.css'; document.head.appendChild(l);
+  }
 
   /* ---------- page furniture (toolbar, panels) ---------- */
   document.body.insertAdjacentHTML('beforeend', `
@@ -99,6 +113,8 @@
     placeGuide(); try { bestTop(); } catch (e) { } fit(); window.dispatchEvent(new Event('resize'));
   }
   function fit() {
+    // A+ lays the stage out itself (the free part of the screen, focus on a problem box): its scale comes back
+    if (window.AwsajAplus && window.AwsajAplus.fit) { scale = window.AwsajAplus.fit(stage) || scale; if (inkReady) sizeInk(); return; }
     placeGuide();
     const G = guideBox();
     // the tool column (dock.js, "Side by side") also takes its width off the slide area
@@ -140,7 +156,7 @@
     const P = currentProblem(), id = P ? (P.key || P.label) : '';
     const box = document.querySelector('#guideBody .gthis .gq.gpick .gtools') || document.querySelector('#guideBody .gthis .gtools');
     let list = []; try { list = JSON.parse((box && box.dataset.tools) || '[]'); } catch (e) { }
-    document.querySelectorAll('body > .panel').forEach(pn => {
+    document.querySelectorAll('.panel').forEach(pn => {
       const t = pn._tool, old = pn.querySelector('.pnew');
       if (!t || !t.cfg || !t.q) { if (old) old.remove(); return; }
       const was = t.q.key || t.q.label, k = t.k;
@@ -593,7 +609,7 @@
   const LAST_TOOL = {};                       // tool key -> the last toolCtx it was opened with (for the 💬 on its pieces)
   const NAV_TOP = () => (window.AwsajNav && window.AwsajNav.top && !document.body.classList.contains('dock-zoom')) ? window.AwsajNav.top : 0;
   // the screen area a tool window may use: below the top bar, above the toolbar
-  function panelArea() { return { l: 4, t: NAV_TOP() + 4, r: window.innerWidth - 4, b: window.innerHeight - 64 - 4 }; }
+  function panelArea() { if (window.AwsajAplus && window.AwsajAplus.area) return window.AwsajAplus.area(); return { l: 4, t: NAV_TOP() + 4, r: window.innerWidth - 4, b: window.innerHeight - 64 - 4 }; }
   // keep a window on screen: never wider or taller than the screen (its body scrolls instead), title bar always visible
   function keepIn(p) {
     if (!p || !p.isConnected || p.dataset.docked === '1') return;
@@ -607,7 +623,7 @@
     if (r.bottom > A.b) y -= r.bottom - A.b; if (y < A.t) y = A.t;
     p.style.left = Math.round(x) + 'px'; p.style.top = Math.round(y) + 'px';
   }
-  window.addEventListener('resize', () => document.querySelectorAll('body > .panel').forEach(p => p._fit ? p._fit(true) : keepIn(p)));
+  window.addEventListener('resize', () => document.querySelectorAll('.panel').forEach(p => p._fit ? p._fit(true) : keepIn(p)));
   function panel(id, title, bodyFn, x, y) {
     let p = $(id);
     if (p) { p.remove(); return; }
@@ -633,6 +649,7 @@
       for (let k = 0; k < 4; k++) { const sh = body.scrollHeight, ch = body.clientHeight; if (!ch || sh <= ch + 1) break; setZ(z * ch / sh * 0.995); }
     };
     p._fit = all => { keepIn(p); fitW(); if (all) { keepIn(p); fitH(); } keepIn(p); };
+    p._setZ = setZ; p._getZ = () => z;        // A+ fits a tool to its tab or its place on the stage
     setZ(z);
     // a docked tool (side by side) is scaled to fit the column: A+ / A- or the corner handle first let it float again at the
     // size it had in the column, then make it bigger or smaller (so a teacher can enlarge it for the back row)
@@ -1493,7 +1510,7 @@
     let host = th, label = '';
     if (qs.length > 1) {                  // several problems on the slide: the picked one (each keeps its own row too)
       host = th.querySelector('.gq.gpick'); if (!host) return;
-      label = ((host.querySelector('.gqh') || {}).textContent || '').trim();
+      label = ((host.querySelector('.gqh') || {}).textContent || '').replace('💬', '').trim();
     } else if (qs.length === 1) host = qs[0];
     const out = x => !x.closest('.gsupport');
     const own = [...host.querySelectorAll('.gbest')].find(out);
@@ -1873,9 +1890,16 @@
   if (PLAYER_DIR && !window.AwsajMagic) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'magic.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'magic.js'; document.body.appendChild(sc); }
   // nav.js (Contents and Print, lessons/README.md): go to a slide (and pick a problem on it), or to a problem on the sheet
+  // A+ (aplus.js) drives the same functions from its own bar, deck and camera
+  Object.assign(window.AwsajPlayer, { aplus: APLUS, setMode, show, setPick, step: d => arrowStep(d), pick: () => pick, popOpen: () => pop >= 0,
+    openPop, closePop, unpick: () => { pick = -1; slides.forEach(s => s.querySelectorAll('.picked').forEach(x => x.classList.remove('picked'))); applyGuidePick(false); },
+    probs: () => probs(), slides, guideOpen: () => $('guide').classList.contains('open'), renderGuide: () => renderGuide(), extraPractice,
+    inkApi: { bind: bindInk, size: sizeCanvas, paint }, sheetPages: () => sheetPages, sheetMap: SMAP, focusSheet: m => focusSheet(m),
+    color: () => color, size: () => size, setSize, redraw: () => { redraw(); sheetPages.forEach((pg, i) => redrawSheetPage(i)); } });
   window.AwsajPlayer.nav = { mode: () => mode, cur: () => cur, sheetQ: () => sheetQ, toast, fit,
     go: (i, n) => { if (mode === 'sheet') setMode('slides'); show(i); if (n != null && n >= 0) setPick(n); },
     sheet: m => { if (mode !== 'sheet') setMode('sheet'); else loadSheet();
       const done = () => { if (!m) return; sheetQ = null; focusSheet(m); const f = document.querySelector('.sfocus'); if (f) scrollToFocus(f); };
       let t = 0; const wait = () => sheetPages.length > (m ? m.p : 0) ? done() : (++t < 150 && setTimeout(wait, 100)); wait(); } };
+  if (APLUS && PLAYER_DIR && !window.AwsajAplus) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'aplus.js'; document.body.appendChild(sc); }
 })();

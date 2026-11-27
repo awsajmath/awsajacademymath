@@ -40,7 +40,9 @@
     zoom: saved.az === true
   };
   const write = () => { try { localStorage.setItem(KEY, JSON.stringify({ lay: st.layout, side: st.side, az: st.zoom })); } catch (e) { } };
-  const docked = () => st.layout === 'side' || (st.layout === 'auto' && window.innerWidth >= AUTO_W);
+  // the new layout (A+, aplus.js) places the tools itself: no column, no zoom from here
+  const aplus = () => document.documentElement.classList.contains('aplus');
+  const docked = () => !aplus() && (st.layout === 'side' || (st.layout === 'auto' && window.innerWidth >= AUTO_W));
 
   const home = {};          // panel id -> { left, top } where it floated before docking
   let hookCalls = 0, lastReserve = 0, busy = false, queued = false, wasDocked = false;
@@ -153,7 +155,7 @@
   let hookSeen = false;
   const hasHook = () => hookSeen || (hookSeen = hookCalls > 0);
   function fallbackFit(R) {
-    if (hasHook()) return;
+    if (aplus() || hasHook()) return;
     const stage = $('stage'); if (!stage) return;
     const w = window.innerWidth - guideW() - R, h = window.innerHeight - BAR;
     stage.style.transform = `scale(${Math.min(w / 1600, h / 900) * 0.995})`;
@@ -278,7 +280,7 @@
   function zoom() {
     if (Z.busy) return; Z.busy = true;
     try {
-      if (!(st.zoom || Z.manual) || !Z.wanted || !panels().length) return zoomOff();
+      if (aplus() || !(st.zoom || Z.manual) || !Z.wanted || !panels().length) return zoomOff();
       const box = sheetMode() ? $('sheet') : $('wrap'); if (!box) return zoomOff();
       if (Z.box && Z.box !== box) zoomOff();
       const t = target(); if (!t) return zoomOff();
@@ -335,12 +337,16 @@
 <div class="dmg">Column side:</div>
 <label class="dmi"><input type="radio" name="dockSide" value="r"> Right</label><label class="dmi"><input type="radio" name="dockSide" value="l"> Left</label>
 <div class="dmg">Teacher guide (one at a time):</div>
-<label class="dmi"><input type="radio" name="guidePos" value="side"> ◧ Side</label><label class="dmi"><input type="radio" name="guidePos" value="top"> ⬒ Top</label><label class="dmi"><input type="radio" name="guidePos" value="bottom"> ⬓ Bottom</label>`;
+<label class="dmi"><input type="radio" name="guidePos" value="side"> ◧ Side</label><label class="dmi"><input type="radio" name="guidePos" value="top"> ⬒ Top</label><label class="dmi"><input type="radio" name="guidePos" value="bottom"> ⬓ Bottom</label>
+<div class="dmg">Layout:</div>
+<label class="dmz"><input type="checkbox" data-k="aplus"> ✨ New layout (A+): calm stage, one side deck with tabs (on this device)</label>`;
     body.appendChild(menu);
     b.onclick = e => { e.stopPropagation(); menu.classList.toggle('open'); syncMenu(); };
     menu.addEventListener('click', e => e.stopPropagation());
     menu.querySelector('[data-k="zoom"]').onchange = e => { st.zoom = e.target.checked; write(); if (st.zoom && panels().length) Z.wanted = true; layout(); };
     menu.querySelectorAll('[name="dockLay"]').forEach(r => r.onchange = () => setLayout(r.value));
+    menu.querySelector('[data-k="aplus"]').onchange = e => { try { localStorage.setItem('awsajPlayer:layout', e.target.checked ? 'aplus' : 'classic'); } catch (x) { }
+      const u = new URL(location.href); u.searchParams.delete('layout'); if (u.href === location.href) location.reload(); else location.replace(u.href); };
     menu.querySelectorAll('[name="dockSide"]').forEach(r => r.onchange = () => setSide(r.value));
     menu.querySelectorAll('[name="guidePos"]').forEach(r => r.onchange = () => { const P = window.AwsajPlayer; if (P && P.setGuidePos) { P.setGuidePos(r.value); if (!body.classList.contains('guideopen')) P.guide(true); } });
     document.addEventListener('click', () => menu.classList.remove('open'));
@@ -349,6 +355,7 @@
   function syncMenu() {
     if (!menu) return;
     menu.querySelector('[data-k="zoom"]').checked = st.zoom;
+    menu.querySelector('[data-k="aplus"]').checked = aplus();
     menu.querySelectorAll('[name="dockLay"]').forEach(r => r.checked = r.value === st.layout);
     menu.querySelectorAll('[name="dockSide"]').forEach(r => r.checked = r.value === st.side);
     const gp = window.AwsajPlayer && window.AwsajPlayer.guidePos ? window.AwsajPlayer.guidePos() : 'side';

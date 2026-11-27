@@ -631,6 +631,8 @@ ${body || '<p class="none">No teacher wording for this part yet.</p>'}`;
   /* ---------- open / close, where am I ---------- */
   function closeAll() { tocBox.classList.remove('open'); printBox.classList.remove('open'); $('navToc').classList.remove('on'); $('navPrint').classList.remove('on'); }
   function toggle(which) {
+    // the new layout (A+, aplus.js) has Contents as a tab of its side deck
+    if (which === 'toc' && window.AwsajAplus && window.AwsajAplus.ready) { closeAll(); window.AwsajAplus.activate('contents'); return; }
     const box = which === 'toc' ? tocBox : printBox, open = !box.classList.contains('open');
     closeAll(); if (!open) return;
     if (which === 'toc') { tocView = null; renderToc(); } else renderPrint();
