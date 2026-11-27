@@ -1151,7 +1151,8 @@
    "extra": "lessons/g1-recognise-the-equivalence-of-a-half-and-two-quarters/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 2 · Summer Block 1 · Step 12",
-   "ccss": "1.G.A.3, 3.NF.A.3.B"
+   "ccss": "1.G.A.3, 3.NF.A.3.B",
+   "enrichment": true
   },
   {
    "id": "G1_Related_facts",
@@ -1286,7 +1287,8 @@
    "extra": "lessons/g1-tell-the-time-to-5-minutes/extra.pdf",
    "slides": 19,
    "wrm": "WRM Year 2 · Summer Block 2 · Step 5",
-   "ccss": "2.MD.C.7"
+   "ccss": "2.MD.C.7",
+   "enrichment": true
   },
   {
    "id": "G1_Tell_time_past_the_hour",
@@ -1297,7 +1299,8 @@
    "extra": "lessons/g1-tell-time-past-the-hour/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 2 · Summer Block 2 · Step 3",
-   "ccss": "2.MD.C.7"
+   "ccss": "2.MD.C.7",
+   "enrichment": true
   },
   {
    "id": "G1_Tell_time_to_the_hour",
@@ -1308,7 +1311,8 @@
    "extra": "lessons/g1-tell-time-to-the-hour/extra.pdf",
    "slides": 23,
    "wrm": "WRM Year 2 · Summer Block 2 · Step 4",
-   "ccss": "1.MD.B.3, 2.MD.C.7 (readiness)"
+   "ccss": "1.MD.B.3, 2.MD.C.7 (readiness)",
+   "enrichment": true
   },
   {
    "id": "G1_Temperature",
@@ -1330,7 +1334,8 @@
    "extra": "lessons/g1-the-10-times-table/extra.pdf",
    "slides": 20,
    "wrm": "WRM Year 2 · Spring Block 2 · Step 13",
-   "ccss": "2.NBT.A.2, 3.OA.C.7"
+   "ccss": "2.NBT.A.2, 3.OA.C.7",
+   "enrichment": true
   },
   {
    "id": "G1_The_2_times_table",
@@ -1341,7 +1346,8 @@
    "extra": "lessons/g1-the-2-times-table/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 2 · Spring Block 2 · Step 9",
-   "ccss": "2.OA.C.3, 3.OA.C.7"
+   "ccss": "2.OA.C.3, 3.OA.C.7",
+   "enrichment": true
   },
   {
    "id": "G1_The_5_and_10_times_tables",
@@ -1352,7 +1358,8 @@
    "extra": "lessons/g1-the-5-and-10-times-tables/extra.pdf",
    "slides": 19,
    "wrm": "WRM Year 2 · Spring Block 1 · Step 17",
-   "ccss": "2.NBT.A.2, 2.OA.C.4"
+   "ccss": "2.NBT.A.2, 2.OA.C.4",
+   "enrichment": true
   },
   {
    "id": "G1_The_5_times_table",
@@ -1363,7 +1370,8 @@
    "extra": "lessons/g1-the-5-times-table/extra.pdf",
    "slides": 22,
    "wrm": "WRM Year 2 · Spring Block 1 · Step 15",
-   "ccss": "2.NBT.A.2, 2.OA.C.4"
+   "ccss": "2.NBT.A.2, 2.OA.C.4",
+   "enrichment": true
   },
   {
    "id": "G1_Two_step_problems",
@@ -1374,7 +1382,8 @@
    "extra": "lessons/g1-two-step-problems-us-dollars-cents/extra.pdf",
    "slides": 22,
    "wrm": "WRM Year 2 · Spring Block 1 · Step 10",
-   "ccss": "2.MD.C.8, 2.OA.A.1"
+   "ccss": "2.MD.C.8, 2.OA.A.1",
+   "enrichment": true
   },
   {
    "id": "G1_Unit_fractions",
@@ -1407,7 +1416,8 @@
    "extra": "lessons/g1-use-arrays/extra.pdf",
    "slides": 22,
    "wrm": "WRM Year 2 · Spring Block 1 · Step 6",
-   "ccss": "2.OA.C.4, 1.OA.C.5"
+   "ccss": "2.OA.C.4, 1.OA.C.5",
+   "enrichment": true
   },
   {
    "id": "G1_Use_lines_of_symmetry_to_complete_shapes",
@@ -1418,7 +1428,8 @@
    "extra": "lessons/g1-use-lines-of-symmetry-to-complete-shapes/extra.pdf",
    "slides": 20,
    "wrm": "WRM Year 2 · Autumn Block 3 · Step 6",
-   "ccss": "1.G.A.1, 4.G.A.3"
+   "ccss": "1.G.A.1, 4.G.A.3",
+   "enrichment": true
   },
   {
    "id": "G1_Write_numbers_to_100_in_expanded_form",
@@ -1517,7 +1528,8 @@
    "extra": "lessons/g2-add-and-subtract-capacity-and-volume/extra.pdf",
    "slides": 18,
    "wrm": "WRM Year 3 · Spring Block 4 · Step 11",
-   "ccss": "3.MD.A.2"
+   "ccss": "3.MD.A.2",
+   "enrichment": true
   },
   {
    "id": "G2_Add_and_subtract_mass",
@@ -1528,7 +1540,8 @@
    "extra": "lessons/g2-add-and-subtract-mass/extra.pdf",
    "slides": 20,
    "wrm": "WRM Year 3 · Spring Block 4 · Step 6",
-   "ccss": "3.MD.A.2"
+   "ccss": "3.MD.A.2",
+   "enrichment": true
   },
   {
    "id": "G2_Add_and_subtract_on_a_number_line",
@@ -1550,7 +1563,8 @@
    "extra": "lessons/g2-add-fractions/extra.pdf",
    "slides": 20,
    "wrm": "WRM Year 3 · Summer Block 1 · Step 1",
-   "ccss": "3.NF.A.1, 4.NF.B.3.A"
+   "ccss": "3.NF.A.1, 4.NF.B.3.A",
+   "enrichment": true
   },
   {
    "id": "G2_Add_lengths",
