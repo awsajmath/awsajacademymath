@@ -162,6 +162,8 @@
   const LIVE = new Set();
   let coachEl = null, ringEl = null, coachCtx = null;
   const dropCoach = () => { if (coachEl) coachEl.remove(); if (ringEl) ringEl.remove(); coachEl = ringEl = coachCtx = null; };
+  // a first-time tip stays while the tool is used; a press anywhere else (the title bar, the lesson, a dialog) puts it away for now
+  document.addEventListener('pointerdown', e => { if (coachEl && coachCtx && !coachEl.contains(e.target) && !coachCtx.root.contains(e.target)) dropCoach(); }, true);
   const SKIP = ['ink'];
   const snap = s => JSON.stringify(s, function (k, v) { return this === s && SKIP.includes(k) ? undefined : v; });
   const hash = o => { const s = JSON.stringify(o || {}); let h = 5381; for (let i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) | 0; return (h >>> 0).toString(36); };
@@ -368,6 +370,7 @@
     });
   }
   function feedback(ctx, anchor) {
+    dropCoach(); closePops();
     const AP = window.AwsajPlayer;
     const tool = Object.assign({ k: ctx.key, cfg: Object.keys(ctx.cfg).length ? Object.assign({ k: ctx.key }, ctx.cfg) : null, q: AP && AP.currentProblem ? AP.currentProblem() : null },
       ctx.win && ctx.win._tool ? ctx.win._tool : {}, { state: ctx.summary() });

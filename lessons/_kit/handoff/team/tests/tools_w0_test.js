@@ -396,6 +396,8 @@ async function lineB(pg, W, theme) {
   await pg.click(`${P} [data-q="j0"] rect`); ok((await S(pg, k)).rev.j0, `${L}: tap the jump's ? shows its size`);
   await pg.click(`${P} [data-nextj]`); eq((await S(pg, k)).shown, 2, `${L}: Next jump in the header`);
   // drag from 700 to 800: a new jump (+100)
+  await pg.waitForTimeout(150);
+  if (process.env.DBG) console.log(await pg.evaluate(async () => { const t = document.querySelector(".panel.wyp")._tk, p = t.toScreen(t.G.X(700), t.G.lineY), el = document.elementFromPoint(p[0], p[1]); return JSON.stringify({ p, el: el && el.outerHTML.slice(0, 150), pops: [...document.querySelectorAll(".wy-pop, .wy-coach")].map(x => x.className) }); }));
   await drag(pg, await tick(700), await tick(800)); s = await S(pg, k);
   eq([s.jumps.length, s.jumps[2] && s.jumps[2].a, s.jumps[2] && s.jumps[2].b], [3, 700, 800], `${L}: drag from 700 to 800 makes a jump`);
   // tap a number: bubble (jump here, start here, hide, colour)
@@ -454,7 +456,7 @@ async function partB(b) {
   for (const [W, H] of [[1920, 1080], [1366, 768]]) {
     for (const theme of ['light', 'dark']) { if (process.env.BV && process.env.BV !== W + '-' + theme) continue;
       const pg = await page(b, W, H, theme);
-      for (const f of [bundlesB, gridB, lineB]) {
+      for (const f of [bundlesB, gridB, lineB].filter(f => !process.env.BF || process.env.BF.split(',').includes(f.name))) {
         try { await f(pg, W, theme); } catch (e) { ok(false, `${f.name} ${W} ${theme}: ${String(e).slice(0, 300)}`); }
       }
       ok(!pg.errs.length, `B ${W} ${theme}: no console errors ${pg.errs.slice(0, 3)}`);
