@@ -348,7 +348,9 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
                         add('FAIL', pi, lab, 'split', f'answer line {x1 - x0:.0f} mm wide, its cell has {a1 - a0:.0f} mm: it runs out of the box')
             if 'nw' in c and el.tag == 'span' and S.first(el)[1] is b:
                 boxes = S.byel.get(id(el), [])
-                ys = {round(x[1].position_y / S.mm / 2) for x in boxes if x[0] == pi}
+                # the line boxes its words and boxes sit in (a 2 mm rounding grid on their tops split 106.9 / 107.1 mm
+                # into two lines, and a tall box beside small words has a different top on the same line)
+                ys = {LINE.get(id(x)) for f in boxes if f[0] == pi for x in S.leaves(f[1])}
                 if len(ys) > 1:
                     add('FAIL', pi, S.label(anc, el), 'split', 'an answer box sits on a different line from its words')
 
@@ -455,7 +457,7 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
                 ml = [x for x, a in P['boxes'] if el in a and 'mleft' in _cls(x.element) and x.element in el.iter()]
                 if ml: lim = ml[0].width
                 vs = [x for x, a in P['boxes'] if el in a and 'vis' in _cls(x.element) and 'pw' in _cls(PARENT.get(id(x.element)))]
-                if len(vs) >= 2: lim = min(x.width for x in vs)   # pictures side by side: each is limited by its own half
+                if vs: lim = min(x.width for x in vs)   # side by side (with another picture or the work): limited by its own column
                 if free > 0 and ph < .5 * free and S.h(b) > 30 and pw < .85 * lim:   # not when the width is what limits it
                     add('FAIL', pi, lab, 'space', f'picture uses {ph / free:.0%} of the free height in its cell ({ph / S.mm:.0f} of {free / S.mm:.0f} mm): scale it up')
 

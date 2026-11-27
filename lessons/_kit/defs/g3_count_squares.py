@@ -101,7 +101,7 @@ L = dict(
              a="2 rows of 6 squares. The area is 12 squares."),
         dict(stars=2, prompt="This is 1 square unit. Find the area of the shaded shape.", svg=row_of([unit_sq(40, 24, "= 1 square unit"), area(8, 4, S18, s=48)], 20),
              work=fr("The area is {B} square units."), a="18 square units"),
-        dict(stars=2, prompt="Count the squares and the half squares. Find the area.", svg=area(7, 4, rect_cells(2, 1, 3, 2), {(1, 1): "br", (5, 2): "tl"}, s=44),
+        dict(wide=True, stars=2, prompt="Count the squares and the half squares. Find the area.", svg=area(7, 4, rect_cells(2, 1, 3, 2), {(1, 1): "br", (5, 2): "tl"}, s=44),
              work=frs("{B} squares and {B} half squares.", SQ), a="6 squares and 2 half squares. The area is 7 squares."),
         dict(stars=2, prompt="Circle all the shapes with an area of 8 squares.",
              svg=labeled([area(4, 4, rect_cells(0, 1, 4, 2), s=34), area(4, 4, L8, s=34), area(4, 4, minus(rect_cells(0, 0, 3, 3), (2, 0), (2, 1)), s=34)], gap=34),

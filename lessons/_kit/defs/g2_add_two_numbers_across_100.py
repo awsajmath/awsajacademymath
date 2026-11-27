@@ -17,7 +17,7 @@ L = dict(
     wrm="WRM Year 3 · Autumn Block 2 · Step 14",
     prereq=[
         dict(q=f'<p class="big">7 tens + 6 tens = {SBOX} tens</p>', a="13 tens", slide="7 tens + 6 tens = ___ tens"),
-        dict(q=f'<p class="big">13 tens = {SBOX} hundred {SBOX} tens</p>', a="1 hundred 3 tens", slide="13 tens = ___ hundred ___ tens"),
+        dict(q=f'Exchange 10 tens for 1 hundred.<p class="frame">13 tens = {SBOX} hundred + {SBOX} tens</p>', a="1 hundred 3 tens", slide="13 tens = ___ hundred + ___ tens"),
         dict(q=f'<p class="big">156 + 128 = {SBOX}</p>', a="284", slide="156 + 128 = ___"),
     ],
     intro=dict(
@@ -61,7 +61,7 @@ L = dict(
         dict(stars=1, prompt="Use the place value chart. Work out 187 + 471.", svg=side(pvc([(1, 8, 7), (4, 7, 1)]), colm("187", "471")),
              work=eqn("187 + 471 = {B}"), a="15 tens: exchange · 658"),
         dict(stars=1, prompt="Work out.", work=eqn("392 + 144 = {B}"), a="536"),
-        dict(stars=2, prompt="Omar has 248 stickers. Mariam has 390 stickers. How many stickers altogether?",
+        dict(stars=2, prompt="Omar has 248 stickers. Mariam has 390. How many altogether?",
              work=eqn("248 + 390 = {B}"), a="638 stickers"),
         dict(stars=2, prompt="Tiny says: 345 + 258 only has an exchange in the ones. Is Tiny correct?",
              work=yes_no() + eqn("345 + 258 = {B}"), a="No. 13 ones and 10 tens: 2 exchanges. 603"),

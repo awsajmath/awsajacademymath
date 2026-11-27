@@ -236,6 +236,11 @@ body.fillg[data-level="2"] .support svg[data-hs], div[data-level="2"] .support s
    the size of the boxes; boxes taller than before and as wide as the answer needs (sizes set per line by _answers) */
 body.fillg p.ans { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; column-gap: 0.8em; row-gap: 0.3em;
   line-height: 1.4; margin: 1.5mm 0; text-align: center; }
+/* a wrapping flex row inside a column-flex cell: without a definite width WeasyPrint sizes its height as if every
+   item wrapped onto its own line (the row then reserves 2x the height and starves the picture above it) */
+body.fillg p.ans { min-width: 100%; box-sizing: border-box; }
+/* a wrapped sentence's last line: its glyph box (Andika's tall descent) hangs below the line; hold it in the unit */
+body.fillg p.ans .u.wd { padding-bottom: 0.1em; }
 body.fillg p.ans .u { white-space: nowrap; } body.fillg p.ans .u.wd { white-space: normal; max-width: 100%; } body.fillg p.ans .nw { white-space: nowrap; }
 body.fillg p.ans .box, body.fillg p.ans .box.sm { height: 1.35em; margin: 0 0.1em; vertical-align: middle; }
 body.fillg .cell > p.frame:not(.ans), body.fillg .cell > p.big:not(.ans), body.fillg .choices { text-align: center; }
@@ -281,6 +286,8 @@ body.gpk .warmrow.w4 .cell, body.gk .warmrow.w4 .cell { min-height: calc(36mm * 
   min-height: calc(var(--gr, 5) * var(--sq)); width: auto !important; margin: 1mm -3mm -2.5mm !important; border-left: 0; border-right: 0; border-bottom: 0; }
 body[data-level="1"] .row > .cell.hasgrid > .gridpad, body[data-level="2"] .row > .cell.hasgrid > .gridpad,
 div[data-level] .row > .cell.hasgrid > .gridpad { min-height: calc(var(--grs, 4) * var(--sq)); }
+/* page 1 step t1 and on: warm-up cells have 1.5 mm bottom padding, so their grid bleeds 1.5 mm (not 2.5) to the edge */
+.p1.t1 .warmrow .cell.hasgrid > .gridpad { margin-bottom: -1.5mm !important; }
 
 /* multi-step problems: the problem on the left (40%), grid paper to work on at the right (60%), edge to edge */
 .cell.mstep { display: flex !important; flex-direction: row !important; padding-right: 0 !important; padding-bottom: 0 !important; overflow: hidden; }
@@ -339,6 +346,8 @@ body { --ah: 15mm; } body.g3 { --ah: 16mm; } body.g2 { --ah: 17mm; } body.g1 { -
 /* choice boxes: at least the grade's box height, landscape (1.5 x as wide as tall) */
 .choices .ch, .pick { display: inline-block; min-height: calc(var(--ah) * var(--k)); min-width: calc(1.5 * var(--ah) * var(--k)); box-sizing: border-box;
   line-height: calc(var(--ah) * var(--k) - 1mm); text-align: center; vertical-align: middle; }
+/* a word to circle never runs past its cell: narrow cells (a third of the row) give it slimmer side padding */
+.cell .pick { max-width: 100%; } .cell.third .pick, .cell.narrow .pick { padding-left: 2.5mm; padding-right: 2.5mm; margin-right: 1.5mm; }
 /* Q10: Arabic key words under the Learn words (Arabic script + English-letter transliteration) */
 .chip .arw { display: block; margin-top: 0.6mm; font-weight: 400; color: #1E6F66; font-size: .92em; }
 .chip .arw .ar { font-family: 'DejaVu Sans', 'Noto Naskh Arabic', sans-serif; font-size: 1.05em; }
@@ -901,7 +910,10 @@ def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=Fals
 
 
 FRAC_SHEET_CSS = (".sfrac.fbox > .fn .box, .sfrac.fbox > .fd .box { margin: 0.4mm 0; }"
-                  " p.ans .sfrac { vertical-align: middle; } .sfrac .box { display: inline-block; }")
+                  " p.ans .sfrac { vertical-align: middle; } .sfrac .box { display: inline-block; }"
+                  # the denominator's glyph box (Andika's tall ascent + descent) hangs about 0.28em below its 1.05 line:
+                  # pad it so the fraction's own box holds it and it never crosses the bottom edge of its cell
+                  " .cell:not(.calcA) .sfrac > .fd { padding-bottom: 0.2em; }")
 FULL = re.compile(r'<div (?:data-q="[^"]*" )?class="(?:hasgrid )?cell[^"]*\bfull\b')
 
 

@@ -72,7 +72,7 @@ L = dict(
         dict(stars=2, prompt="927 ÷ 9", svg=bus("927", 9), a="9 ÷ 9 = 1, 2 ÷ 9 = 0 r 2, 27 ÷ 9 = 3. 927 ÷ 9 = 103"),
         dict(stars=2, prompt="Write &lt;, &gt; or =.", work=f'<p class="big">525 ÷ 5 {SBOX} 312 ÷ 3</p>', svg=row(bus("525", 5), bus("312", 3), gap=40),
              a="525 ÷ 5 = 105 and 312 ÷ 3 = 104, so 525 ÷ 5 &gt; 312 ÷ 3"),
-        dict(stars=3, prompt="Tiny says 618 ÷ 3 = 26. Find the mistake.", svg=row(TINY("618 ÷ 3 = 26"), bus("618", 3), gap=30),
+        dict(wide=True, stars=3, prompt="Tiny says 618 ÷ 3 = 26. Find the mistake.", svg=row(TINY("618 ÷ 3 = 26"), bus("618", 3), gap=30),
              work=f'<p class="frame">The mistake is {BOX}</p><p class="frame">618 ÷ 3 = {BOX}</p>', a="Tiny missed the 0 in the tens: 1 ÷ 3 = 0 r 1. 618 ÷ 3 = 206"),
         dict(stars=3, prompt="Use each digit card once: 2, 4, 6, 8. Make a division with no remainder.",
              work=f'<p class="big">{SBOX}{SBOX}{SBOX} ÷ {SBOX} = {BOX}</p>' + lines(2),

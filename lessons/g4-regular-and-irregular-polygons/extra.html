@@ -226,6 +226,9 @@ body.fillg div[data-level="2"] .support svg[data-hs], div[data-level="2"] .suppo
    the size of the boxes; boxes taller than before and as wide as the answer needs (sizes set per line by _answers) */
 body.fillg p.ans { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; column-gap: 0.8em; row-gap: 0.3em;
   line-height: 1.4; margin: 1.5mm 0; text-align: center; }
+/* a wrapping flex row inside a column-flex cell: without a definite width WeasyPrint sizes its height as if every
+   item wrapped onto its own line (the row then reserves 2x the height and starves the picture above it) */
+body.fillg p.ans { min-width: 100%; box-sizing: border-box; }
 body.fillg p.ans .u { white-space: nowrap; } body.fillg p.ans .u.wd { white-space: normal; max-width: 100%; } body.fillg p.ans .nw { white-space: nowrap; }
 body.fillg p.ans .box, body.fillg p.ans .box.sm { height: 1.35em; margin: 0 0.1em; vertical-align: middle; }
 body.fillg .cell > p.frame:not(.ans), body.fillg .cell > p.big:not(.ans), body.fillg .choices { text-align: center; }
@@ -262,6 +265,9 @@ body.gpk .warmrow.w4 .cell, body.gk .warmrow.w4 .cell { min-height: calc(36mm * 
 .pw.pwx > .vis { flex: 1 1 0; width: calc((100% - 4mm) * 0.35); } .pw.pwx > .pwork { flex: 1.9 1 0; width: calc((100% - 4mm) * 0.65); }
 .pw.pwr > .vis { flex: 1 1 0; width: calc((100% - 4mm) * 0.42); } .pw.pwr > .pwork { flex: 1.4 1 0; width: calc((100% - 4mm) * 0.58); }
 .cell.stack > .vis { flex: 1 1 auto; }
+.cell.stack > .pw > .vis { flex: 1 1 0; min-width: 0; width: calc((100% - 4mm) / 2); }
+.cell.stack > .pw > .vis > svg, .cell.stack > .pw > .vis > img { max-width: 100%; height: auto; }
+.row > .cell.stack { min-width: 0; }
 .exitblk .cell.stack > .vis, div[data-level] .exitblk .cell.stack > .vis { min-height: 20mm !important; } .cell.stack > .pwork { flex: none; text-align: center; }
 /* working grids fill the rest of their cell: down to the bottom edge and out to both sides (teacher, 24 Nov) */
 .row > .cell.hasgrid > .gridpad, .warmrow.w4 .cell.hasgrid > .gridpad { flex: 1 1 auto; align-self: stretch; height: auto !important;
@@ -279,6 +285,7 @@ div[data-level] .row > .cell.hasgrid > .gridpad { min-height: calc(var(--grs, 4)
 .cell.mstep > .mleft { padding-top: 7mm; } .cell.mstep > .mleft > p.ans { justify-content: center; text-align: center; width: 100%; margin-left: 0; margin-right: 0; } .warmrow.w4 .cell.mstep { padding-top: 2.5mm !important; }
 body.fillg .cell.hasgrid > p.ans, body.fillg .cell.hasgrid > .frame { margin-top: 1mm !important; margin-bottom: 1mm !important; }
 .row > .cell > .vis:only-of-type { flex: 1 1 auto; }
+.row > .cell > svg { max-width: 100%; }   /* a bare picture in the work never runs past its cell */
 /* Q3: option A calculation cells: grid paper edge to edge, the problem big on a white band, no answer box */
 .cell.calcA { padding: 0 !important; display: flex; flex-direction: column; overflow: hidden; position: relative; }
 .cell.calcA .cband { flex: none; background: #fff; border-bottom: 1px solid #9fb6cf; padding: 1.5mm 14mm 0.5mm 8mm; text-align: center; position: relative; }
@@ -329,11 +336,11 @@ body { --ah: 15mm; } body.g3 { --ah: 16mm; } body.g2 { --ah: 17mm; } body.g1 { -
 .chip .arw { display: block; margin-top: 0.6mm; font-weight: 400; color: #1E6F66; font-size: .92em; }
 .chip .arw .ar { font-family: 'DejaVu Sans', 'Noto Naskh Arabic', sans-serif; font-size: 1.05em; }
 .chip .arw i { color: #555; font-size: .85em; }
-.sfrac{display:inline-block;vertical-align:middle;text-align:center;line-height:1.05;margin:0 .08em}.sfrac>.fn,.sfrac>.fd{display:block;padding:0 .12em}.sfrac>.fd{border-top:.07em solid currentColor}.sfrac.fbox>.fn,.sfrac.fbox>.fd{padding:.06em .1em}.mixw{margin-right:.06em}.sfrac.fbox > .fn .box, .sfrac.fbox > .fd .box { margin: 0.4mm 0; } p.ans .sfrac { vertical-align: middle; } .sfrac .box { display: inline-block; }.row > *:only-child { width: 100%; }
+.sfrac{display:inline-block;vertical-align:middle;text-align:center;line-height:1.05;margin:0 .08em}.sfrac>.fn,.sfrac>.fd{display:block;padding:0 .12em}.sfrac>.fd{border-top:.07em solid currentColor}.sfrac.fbox>.fn,.sfrac.fbox>.fd{padding:.06em .1em}.mixw{margin-right:.06em}.sfrac.fbox > .fn .box, .sfrac.fbox > .fd .box { margin: 0.4mm 0; } p.ans .sfrac { vertical-align: middle; } .sfrac .box { display: inline-block; } .cell:not(.calcA) .sfrac > .fd { padding-bottom: 0.2em; }.row > *:only-child { width: 100%; }
 .row > *:first-child:nth-last-child(2), .row > *:first-child:nth-last-child(2) ~ * { width: calc((100% - 1 * 3mm) / 2); }
 .row > *:first-child:nth-last-child(3), .row > *:first-child:nth-last-child(3) ~ * { width: calc((100% - 2 * 3mm) / 3); }
 .row > *:first-child:nth-last-child(4), .row > *:first-child:nth-last-child(4) ~ * { width: calc((100% - 3 * 3mm) / 4); }
-.pw > .vis { width: calc((100% - 4mm) * 0.56522); } .pw > .pwork { width: calc((100% - 4mm) * 0.43478); }
+.pw > .vis { width: calc((100% - 4mm) * 0.50000); } .pw > .pwork { width: calc((100% - 4mm) * 0.50000); }
 
 .exlv { display: flex; flex-direction: column; } .exlv > .blk { flex: 1 1 auto; }
 @page { size: A4; margin: 0; }
