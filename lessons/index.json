@@ -5069,13 +5069,57 @@
    "ccss": "4.G.A.1, 5.G.A.1"
   },
   {
+   "id": "G4_Roman_numerals_to_1000",
+   "grade": "G4",
+   "title": "Roman numerals to 1,000",
+   "path": "lessons/g4-roman-numerals-to-1000/",
+   "sheet": "lessons/g4-roman-numerals-to-1000/sheet.pdf",
+   "extra": "lessons/g4-roman-numerals-to-1000/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 5 · Autumn Block 1 · Step 1",
+   "ccss": ""
+  },
+  {
+   "id": "G4_Round_to_1_decimal_place",
+   "grade": "G4",
+   "title": "Round to 1 decimal place",
+   "path": "lessons/g4-round-to-1-decimal-place/",
+   "sheet": "lessons/g4-round-to-1-decimal-place/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "WRM Year 5 · Spring Block 3 · Step 11",
+   "ccss": "5.NBT.A.4"
+  },
+  {
+   "id": "G4_Round_to_nearest_10_100_or_1000",
+   "grade": "G4",
+   "title": "Round to the nearest 10, 100 or 1,000",
+   "path": "lessons/g4-round-to-the-nearest-10-100-or-1000/",
+   "sheet": "lessons/g4-round-to-the-nearest-10-100-or-1000/sheet.pdf",
+   "extra": "lessons/g4-round-to-the-nearest-10-100-or-1000/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 5 · Autumn Block 1 · Step 12",
+   "ccss": "4.NBT.A.3"
+  },
+  {
+   "id": "G4_Round_to_the_nearest_whole_number",
+   "grade": "G4",
+   "title": "Round to the nearest whole number",
+   "path": "lessons/g4-round-to-the-nearest-whole-number/",
+   "sheet": "lessons/g4-round-to-the-nearest-whole-number/sheet.pdf",
+   "extra": "lessons/g4-round-to-the-nearest-whole-number/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 5 · Spring Block 3 · Step 10",
+   "ccss": "5.NBT.A.4"
+  },
+  {
    "id": "G4_Round_within_1000000",
    "grade": "G4",
    "title": "Round within 1,000,000",
    "path": "lessons/g4-round-within-1000000/",
    "sheet": "lessons/g4-round-within-1000000/sheet.pdf",
    "extra": "lessons/g4-round-within-1000000/extra.pdf",
-   "slides": 20,
+   "slides": 22,
    "wrm": "WRM Year 5 · Autumn Block 1 · Step 14",
    "ccss": "4.NBT.A.3"
   },
@@ -5110,6 +5154,17 @@
    "ccss": "4.OA.A.2, 4.OA.A.3"
   },
   {
+   "id": "G4_Square_numbers",
+   "grade": "G4",
+   "title": "Square numbers",
+   "path": "lessons/g4-square-numbers/",
+   "sheet": "lessons/g4-square-numbers/sheet.pdf",
+   "extra": "lessons/g4-square-numbers/extra.pdf",
+   "slides": 15,
+   "wrm": "WRM Year 5 · Autumn Block 3 · Step 6",
+   "ccss": "6.EE.A.1"
+  },
+  {
    "id": "G4_Subtract_decimals_with_the_same_number_of_decimal_places",
    "grade": "G4",
    "title": "Subtract decimals with the same number of decimal places",
@@ -5121,6 +5176,50 @@
    "ccss": "4.NBT.B.4, 5.NBT.B.7"
   },
   {
+   "id": "G4_Subtract_fractions",
+   "grade": "G4",
+   "title": "Subtract fractions",
+   "path": "lessons/g4-subtract-fractions/",
+   "sheet": "lessons/g4-subtract-fractions/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "WRM Year 5 · Autumn Block 4 · Step 14",
+   "ccss": "4.NF.B.3"
+  },
+  {
+   "id": "G4_Subtract_whole_numbers_more_than_four_digits",
+   "grade": "G4",
+   "title": "Subtract whole numbers with more than four digits",
+   "path": "lessons/g4-subtract-whole-numbers-with-more-than-four-digits/",
+   "sheet": "lessons/g4-subtract-whole-numbers-with-more-than-four-digits/sheet.pdf",
+   "extra": "lessons/g4-subtract-whole-numbers-with-more-than-four-digits/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 5 · Autumn Block 2 · Step 3",
+   "ccss": "4.NBT.B.4"
+  },
+  {
+   "id": "G4_Translation_with_coordinates",
+   "grade": "G4",
+   "title": "Translation with coordinates",
+   "path": "lessons/g4-translation-with-coordinates/",
+   "sheet": "lessons/g4-translation-with-coordinates/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "WRM Year 5 · Summer Block 2 · Step 4",
+   "ccss": "4.G.A.1, 5.G.A.1"
+  },
+  {
+   "id": "G4_Two_way_tables",
+   "grade": "G4",
+   "title": "Two-way tables",
+   "path": "lessons/g4-two-way-tables/",
+   "sheet": "lessons/g4-two-way-tables/sheet.pdf",
+   "extra": "lessons/g4-two-way-tables/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 5 · Spring Block 5 · Step 4",
+   "ccss": "4.OA.A.3"
+  },
+  {
    "id": "G4_Understand_and_use_degrees",
    "grade": "G4",
    "title": "Understand and use degrees",
@@ -5130,6 +5229,28 @@
    "slides": 19,
    "wrm": "WRM Year 5 · Summer Block 1 · Step 1",
    "ccss": "4.MD.C.5"
+  },
+  {
+   "id": "G4_Understand_negative_numbers",
+   "grade": "G4",
+   "title": "Understand negative numbers",
+   "path": "lessons/g4-understand-negative-numbers/",
+   "sheet": "lessons/g4-understand-negative-numbers/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "WRM Year 5 · Summer Block 4 · Step 1",
+   "ccss": "6.NS.C.6"
+  },
+  {
+   "id": "G4_Use_fractions_as_operators",
+   "grade": "G4",
+   "title": "Use fractions as operators",
+   "path": "lessons/g4-use-fractions-as-operators/",
+   "sheet": "lessons/g4-use-fractions-as-operators/sheet.pdf",
+   "extra": "lessons/g4-use-fractions-as-operators/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 5 · Spring Block 2 · Step 7",
+   "ccss": "4.NF.B.4"
   },
   {
    "id": "G5_1_step_function_machines",
@@ -5170,7 +5291,7 @@
    "path": "lessons/g5-add-and-subtract-integers/",
    "sheet": "lessons/g5-add-and-subtract-integers/sheet.pdf",
    "extra": "lessons/g5-add-and-subtract-integers/extra.pdf",
-   "slides": 20,
+   "slides": 21,
    "wrm": "WRM Year 6 · Autumn Block 2 · Step 1",
    "ccss": "4.NBT.B.4"
   },
