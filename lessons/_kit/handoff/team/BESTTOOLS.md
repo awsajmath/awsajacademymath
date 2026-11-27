@@ -141,3 +141,7 @@ see THIS problem. For a planned tool, use the setup keys in its catalogue spec (
 ## Also fix while doing G1 (found 27 Nov)
 - G1 warm-up boxes that are NOT one grade lower (2-digit column add/subtract "last term": 65 − 23, 47 − 25, 58 − 23, 36 + 22; count on to 120): replace with K/early-G1 level items (within 10 / 20, count to 100 by 1s and 10s), update answers, guides and tools to match.
 - G1_Find_three_quarters: replace bare tool setups (e.g. {"k":"barmodel"} with no values) with problem-loaded ones.
+
+## Exit tickets too (Tim, 27 Nov): "even do exit tickets for best tools as teachers might go over the exit ticket"
+- Every exit ticket problem gets its 2–3 best tools and support-card concrete/visual tools, pre-loaded with its values, exactly like other problems — for the teacher going over the exit ticket afterwards.
+- Earlier gap-fill waves put exit-ticket tools only inside the support card (so students do it alone). The best-tools wave must add the best row on exit tickets as well; the tools stay teacher-side (guide), nothing extra on the student's exit ticket.
