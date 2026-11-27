@@ -258,3 +258,81 @@ L["warm4_guides"] = [
                  "“The hour stays 4. The minutes go from 15 to 45.”", "Count on in 5s on the clock face: 20, 25 ... 45.", [{"k": "clock", "time": "4:15", "to": "4:45"}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "array", "rows": 4, "cols": 8, "showTotal": True}, {"k": "countingstick", "step": 8}, {"k": "multchart", "col": 8}],
+        [{"k": "pvchart", "digits": 562}, {"k": "base10", "a": 562, "op": "show", "cols": ["H", "T", "O"]}, {"k": "arrowcards", "n": 562, "split": True}],
+        [{"k": "base10", "a": 75, "b": 18, "op": "+", "cols": ["T", "O"]}, {"k": "column", "op": "+", "a": 75, "b": 18}, {"k": "numberline", "from": 70, "to": 95, "step": 5, "marks": [75], "jumps": [[75, 85, "+10"], [85, 93, "+8"]]}],
+        [{"k": "clock", "time": "4:15", "to": "4:45"}, {"k": "timeline", "start": "4:15", "end": "4:45", "ticks": 5, "clock": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 15, "show": "?", "answer": 15}], "label": "Minutes past the hour"}],
+    ],
+    "prereq": [
+        [{"k": "countingstick", "step": 10}, {"k": "multchart", "col": 10}, {"k": "hundred", "end": 100, "multiples": 10}],
+        [{"k": "numberline", "from": 30, "to": 40, "step": 1, "marks": [40], "jumps": [[40, 36, "−4"]]}, {"k": "barmodel", "mode": "partwhole", "whole": 40, "parts": [4, "?"], "answer": 36}, {"k": "column", "op": "-", "a": 40, "b": 4, "mode": "steps"}],
+        [{"k": "array", "rows": 3, "cols": 3, "showTotal": True}, {"k": "countingstick", "step": 3}, {"k": "multchart", "col": 3}],
+    ],
+    "ido": [
+        [{"k": "equalgroups", "groups": 4, "each": 9, "total": 36}, {"k": "array", "rows": 4, "cols": 9, "showTotal": True}, {"k": "countingstick", "step": 9}],
+        [{"k": "array", "rows": 6, "cols": 10, "split": 9, "showTotal": True, "label": "Array: 6 rows of 10, take 1 from each"}, {"k": "countingstick", "step": 10, "ask": [6]}, {"k": "multchart", "col": 10, "hit": [6, 10]}],
+    ],
+    "wedo": [
+        [{"k": "barmodel", "mode": "share", "total": 27, "groups": 9, "each": 3}, {"k": "barbuilder", "story": "Share 27 fish into 9 tanks. How many fish in each tank?", "target": {"mode": "share", "total": 27, "groups": 9, "each": 3}}, {"k": "array", "rows": 9, "cols": 3, "showTotal": True}],
+        [{"k": "array", "rows": 3, "cols": 9, "showTotal": True}, {"k": "countingstick", "step": 9, "ask": [3]}, {"k": "multchart", "col": 9, "hit": [3, 9]}],
+        [{"k": "array", "rows": 3, "cols": 9, "showTotal": True}, {"k": "countingstick", "step": 9}, {"k": "multchart", "col": 9}],
+    ],
+    "youdo": [
+        [{"k": "equalgroups", "groups": 2, "each": 9, "total": 18}, {"k": "array", "rows": 2, "cols": 9, "showTotal": True}, {"k": "countingstick", "step": 9}],
+        [{"k": "array", "rows": 7, "cols": 10, "split": 9, "showTotal": True, "label": "Array: 7 rows of 10, take 1 from each"}, {"k": "countingstick", "step": 9}, {"k": "multchart", "col": 9}],
+        [{"k": "array", "rows": 10, "cols": 9, "showTotal": True}, {"k": "countingstick", "step": 9}, {"k": "multchart", "col": 9}],
+        [{"k": "equalgroups", "groups": 5, "each": 9, "total": 45}, {"k": "array", "rows": 5, "cols": 10, "split": 9, "showTotal": True, "label": "Array: 5 rows of 10, take 1 from each"}, {"k": "countingstick", "step": 9}],
+        [{"k": "barmodel", "mode": "group", "total": 81, "each": 9, "groups": "?", "answer": 9}, {"k": "barbuilder", "story": "There are 81 players. 9 players are in each team. How many teams?", "target": {"mode": "group", "total": 81, "each": 9, "groups": "?", "answer": 9}}, {"k": "array", "rows": 9, "cols": 9, "showTotal": True}],
+        [{"k": "array", "rows": 11, "cols": 9, "showTotal": True}, {"k": "countingstick", "step": 9}, {"k": "multchart", "col": 9}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 36, "parts": [6, "?"], "unit": "pens", "answer": 30}, {"k": "barbuilder", "story": "Sara has 4 boxes of 9 pens. She gives away 6 pens. How many pens does Sara have now?", "target": {"mode": "partwhole", "whole": 36, "parts": [6, "?"], "unit": "pens", "answer": 30}}, {"k": "array", "rows": 4, "cols": 9, "showTotal": True}],
+        [{"k": "array", "rows": 7, "cols": 10, "split": 9, "showTotal": True, "label": "Array: 7 rows of 10, take 1 from each"}, {"k": "countingstick", "step": 10, "ask": [7]}, {"k": "multchart", "col": 10, "hit": [7, 10]}],
+    ],
+    "exit": [
+        [{"k": "equalgroups", "groups": 8, "each": 9, "total": 72}, {"k": "array", "rows": 8, "cols": 9, "showTotal": True}, {"k": "countingstick", "step": 9}],
+        [{"k": "array", "rows": 5, "cols": 9, "showTotal": True}, {"k": "countingstick", "step": 9, "ask": [5]}, {"k": "multchart", "col": 9, "hit": [5, 9]}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "array", "rows": 4, "cols": 8, "showTotal": True}, {"k": "array", "rows": 4, "cols": 8, "showTotal": True}),
+        ({"k": "base10", "a": 562, "op": "show", "cols": ["H", "T", "O"]}, {"k": "pvchart", "digits": 562}),
+        ({"k": "column", "op": "+", "a": 75, "b": 18}, {"k": "numberline", "from": 70, "to": 95, "step": 5, "marks": [75], "jumps": [[75, 85, "+10"], [85, 93, "+8"]]}),
+        ({"k": "clock", "time": "4:15", "to": "4:45"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 15, "show": "?", "answer": 15}], "label": "Minutes past the hour"}),
+    ],
+    "prereq": [
+        ({"k": "base10", "a": 40, "op": "show", "cols": ["T", "O"]}, {"k": "countingstick", "step": 10}),
+        ({"k": "base10", "a": 40, "b": 4, "op": "-", "cols": ["T", "O"]}, {"k": "numberline", "from": 30, "to": 40, "step": 1, "marks": [40], "jumps": [[40, 36, "−4"]]}),
+        ({"k": "equalgroups", "groups": 3, "each": 3, "total": 9}, {"k": "equalgroups", "groups": 3, "each": 3, "total": 9}),
+    ],
+    "ido": [
+        ({"k": "equalgroups", "groups": 4, "each": 9, "total": 36}, {"k": "array", "rows": 4, "cols": 9, "showTotal": True}),
+        ({"k": "array", "rows": 6, "cols": 10, "split": 9, "showTotal": True, "label": "Array: 6 rows of 10, take 1 from each"}, {"k": "array", "rows": 6, "cols": 10, "split": 9, "showTotal": True, "label": "Array: 6 rows of 10, take 1 from each"}),
+    ],
+    "wedo": [
+        ({"k": "equalgroups", "groups": 9, "each": 3, "total": 27}, {"k": "equalgroups", "groups": 9, "each": 3, "total": 27}),
+        ({"k": "equalgroups", "groups": 3, "each": 9, "total": "?", "answer": 27}, {"k": "array", "rows": 3, "cols": 9, "showTotal": True}),
+        ({"k": "array", "rows": 3, "cols": 9, "showTotal": True}, {"k": "array", "rows": 3, "cols": 9, "showTotal": True}),
+    ],
+    "youdo": [
+        ({"k": "equalgroups", "groups": 2, "each": 9, "total": 18}, {"k": "array", "rows": 2, "cols": 9, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 7, "each": 9, "total": 63}, {"k": "array", "rows": 7, "cols": 10, "split": 9, "showTotal": True, "label": "Array: 7 rows of 10, take 1 from each"}),
+        ({"k": "equalgroups", "groups": 10, "each": 9, "total": "?", "answer": 90}, {"k": "array", "rows": 10, "cols": 9, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 5, "each": 9, "total": 45}, {"k": "array", "rows": 5, "cols": 10, "split": 9, "showTotal": True, "label": "Array: 5 rows of 10, take 1 from each"}),
+        ({"k": "barmodel", "mode": "group", "total": 81, "each": 9, "groups": "?", "answer": 9}, {"k": "barmodel", "mode": "group", "total": 81, "each": 9, "groups": "?", "answer": 9}),
+        ({"k": "array", "rows": 11, "cols": 9, "showTotal": True}, {"k": "array", "rows": 11, "cols": 9, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 4, "each": 9, "total": 36}, {"k": "barmodel", "mode": "partwhole", "whole": 36, "parts": [6, "?"], "unit": "pens", "answer": 30}),
+        ({"k": "array", "rows": 7, "cols": 10, "split": 9, "showTotal": True, "label": "Array: 7 rows of 10, take 1 from each"}, {"k": "array", "rows": 7, "cols": 10, "split": 9, "showTotal": True, "label": "Array: 7 rows of 10, take 1 from each"}),
+    ],
+    "exit": [
+        ({"k": "equalgroups", "groups": 8, "each": 9, "total": 72}, {"k": "array", "rows": 8, "cols": 9, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 5, "each": 9, "total": "?", "answer": 45}, {"k": "array", "rows": 5, "cols": 9, "showTotal": True}),
+    ],
+})

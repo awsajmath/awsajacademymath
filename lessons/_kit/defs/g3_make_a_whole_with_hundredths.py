@@ -334,3 +334,83 @@ done(L, warm=[
         S(["Shade 0.8 on a hundred square: 8 columns = 80 squares.", "Count the white squares: 20, not 92."], ["Draw a bar of 100. Shade 80.", "80 + 20 = 100: 0.8 + 0.2 = 1."], "“0.8 is 80 hundredths.”", [DGH(80)]),
     ],
 })
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "base10", "a": 45, "b": 38, "op": "+", "cols": ["T", "O"]}, {"k": "column", "op": "+", "a": 45, "b": 38, "mode": "steps"}, {"k": "pvchart", "digits": 83}],
+        [{"k": "clock", "time": "8:15"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 15, "show": "?", "answer": 15}], "label": "Minutes past the hour"}, {"k": "countingstick", "step": 5, "ask": [3]}],
+        [{"k": "coins", "bills": [], "coins": [25, 25, 10, 5], "grade": 3}, {"k": "numberline", "from": 0, "to": 70, "step": 10, "labels": "ends", "jumps": [[0, 25, "+25"], [25, 50, "+25"], [50, 60, "+10"], [60, 65, "+5"]], "label": "dh"}],
+        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 5, "total": "?", "answer": 15}, {"k": "array", "rows": 3, "cols": 5, "showTotal": True}, {"k": "multchart", "col": 5, "hit": [3, 5]}],
+    ],
+    "prereq": [
+        [{"k": "hundred", "shade": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60]}, {"k": "barmodel", "mode": "partwhole", "parts": [60, "?"], "whole": 100}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "ends", "jumps": [[0, 60, "+60"], [60, 100, "+40"]]}],
+        [{"k": "decimalgrid", "grid": 10, "shaded": 7}, {"k": "fractionbar", "den": 10, "shaded": 7, "labelParts": True}, {"k": "numberline", "from": 0, "to": 1, "decimals": 1, "labels": "ends", "marks": [{"at": 0.7, "show": "?", "answer": "0.7"}]}],
+        [{"k": "decimalgrid", "grid": 100, "shaded": 0}, {"k": "numberline", "from": 0.0, "to": 0.1, "decimals": 2, "labels": "ends", "marks": [{"at": 0.0, "show": "?", "answer": "0.00"}]}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.00"}],
+    ],
+    "ido": [
+        [{"k": "decimalgrid", "grid": 100, "shaded": 91}, {"k": "numberline", "from": 0.9, "to": 1.0, "decimals": 2, "labels": "ends", "marks": [{"at": 0.91, "show": "?", "answer": "0.91"}]}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.91"}],
+        [{"k": "decimalgrid", "grid": 100, "shaded": 23}, {"k": "numberline", "from": 0.2, "to": 0.3, "decimals": 2, "labels": "ends", "marks": [{"at": 0.23, "show": "?", "answer": "0.23"}]}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.23"}],
+    ],
+    "wedo": [
+        [{"k": "rekenrek", "beads": 100, "show": 34}, {"k": "decimalgrid", "grid": 100, "shaded": 34}, {"k": "numberline", "from": 0.3, "to": 0.4, "decimals": 2, "labels": "ends", "marks": [{"at": 0.34, "show": "?", "answer": "0.34"}]}],
+        [{"k": "partwhole", "whole": 1, "parts": [0.85, "?"]}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.85"}, {"k": "decimalgrid", "grid": 100, "shaded": 85}],
+        [{"k": "decimalgrid", "grid": 100, "shaded": 60}, {"k": "numberline", "from": 0.6, "to": 0.7, "decimals": 2, "labels": "ends", "marks": [{"at": 0.6, "show": "?", "answer": "0.60"}]}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.60"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [36, 22, "?"], "answer": 42, "unit": "cm"}, {"k": "decimalgrid", "grid": 100, "shaded": 58}, {"k": "numberline", "from": 0.5, "to": 0.6, "decimals": 2, "labels": "ends", "marks": [{"at": 0.58, "show": "?", "answer": "0.58"}]}],
+    ],
+    "youdo": [
+        [{"k": "decimalgrid", "grid": 100, "shaded": 45}, {"k": "numberline", "from": 0.4, "to": 0.5, "decimals": 2, "labels": "ends", "marks": [{"at": 0.45, "show": "?", "answer": "0.45"}]}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.45"}],
+        [{"k": "hundred", "shade": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75]}, {"k": "decimalgrid", "grid": 100, "shaded": 75}, {"k": "numberline", "from": 0.7, "to": 0.8, "decimals": 2, "labels": "ends", "marks": [{"at": 0.75, "show": "?", "answer": "0.75"}]}],
+        [{"k": "decimalgrid", "grid": 100, "shaded": 40}, {"k": "numberline", "from": 0.4, "to": 0.5, "decimals": 2, "labels": "ends", "marks": [{"at": 0.4, "show": "?", "answer": "0.40"}]}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.40"}],
+        [{"k": "partwhole", "whole": 1, "parts": ["?", 0.19]}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.19"}, {"k": "decimalgrid", "grid": 100, "shaded": 19}],
+        [{"k": "decimalgrid", "grid": 100, "shaded": 52}, {"k": "rekenrek", "beads": 100, "show": 52}, {"k": "partwhole", "whole": 1, "parts": ["0.52", "?"], "answer": "0.48"}],
+        [{"k": "decimalgrid", "grid": 100, "shaded": 37, "shaded2": 63}, {"k": "numberline", "from": 0.3, "to": 0.4, "decimals": 2, "labels": "ends", "marks": [{"at": 0.37, "show": "?", "answer": "0.37"}]}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.37"}],
+        [{"k": "coins", "bills": [1], "price": "QR 0.45"}, {"k": "decimalgrid", "grid": 100, "shaded": 45}, {"k": "numberline", "from": 0.4, "to": 0.5, "decimals": 2, "labels": "ends", "marks": [{"at": 0.45, "show": "?", "answer": "0.45"}]}],
+        [{"k": "partwhole", "whole": 1, "parts": [0.25, 0.25, "?"]}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.25"}, {"k": "decimalgrid", "grid": 100, "shaded": 25, "shaded2": 25}],
+    ],
+    "exit": [
+        [{"k": "decimalgrid", "grid": 100, "shaded": 34}, {"k": "numberline", "from": 0.3, "to": 0.4, "decimals": 2, "labels": "ends", "marks": [{"at": 0.34, "show": "?", "answer": "0.34"}]}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.34"}],
+        [{"k": "decimalgrid", "grid": 100, "shaded": 80}, {"k": "numberline", "from": 0.8, "to": 0.9, "decimals": 2, "labels": "ends", "marks": [{"at": 0.8, "show": "?", "answer": "0.80"}]}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.80"}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "base10", "a": 45, "b": 38, "op": "+", "cols": ["T", "O"]}, {"k": "pvchart", "digits": 83}),
+        ({"k": "clock", "time": "8:15"}, {"k": "clock", "time": "8:15"}),
+        ({"k": "coins", "bills": [], "coins": [25, 25, 10, 5], "grade": 3}, {"k": "numberline", "from": 0, "to": 70, "step": 10, "labels": "ends", "jumps": [[0, 25, "+25"], [25, 50, "+25"], [50, 60, "+10"], [60, 65, "+5"]], "label": "dh"}),
+        ({"k": "equalgroups", "groups": 3, "each": 5, "total": 15}, {"k": "array", "rows": 3, "cols": 5, "showTotal": True}),
+    ],
+    "prereq": [
+        ({"k": "hundred", "shade": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60]}, {"k": "barmodel", "mode": "partwhole", "parts": [60, "?"], "whole": 100}),
+        ({"k": "paperfold", "shape": "strip", "parts": 10, "shade": 7}, {"k": "fractionbar", "den": 10, "shaded": 7, "labelParts": True}),
+        ({"k": "decimalgrid", "shaded": 100, "grid": 100}, {"k": "numberline", "from": 0.0, "to": 0.1, "decimals": 2, "labels": "ends", "marks": [{"at": 0.0, "show": "?", "answer": "0.00"}]}),
+    ],
+    "ido": [
+        ({"k": "decimalgrid", "shaded": 91, "grid": 100}, {"k": "numberline", "from": 0.9, "to": 1.0, "decimals": 2, "labels": "ends", "marks": [{"at": 0.91, "show": "?", "answer": "0.91"}]}),
+        ({"k": "decimalgrid", "shaded": 23, "grid": 100}, {"k": "numberline", "from": 0.2, "to": 0.3, "decimals": 2, "labels": "ends", "marks": [{"at": 0.23, "show": "?", "answer": "0.23"}]}),
+    ],
+    "wedo": [
+        ({"k": "numberline", "from": 0.3, "to": 0.4, "decimals": 2, "labels": "ends", "marks": [{"at": 0.34, "show": "?", "answer": "0.34"}]}, {"k": "rekenrek", "beads": 100, "show": 34}),
+        ({"k": "decimalgrid", "shaded": 85, "grid": 100}, {"k": "partwhole", "whole": 1, "parts": [0.85, "?"]}),
+        ({"k": "decimalgrid", "shaded": 60, "grid": 100}, {"k": "numberline", "from": 0.6, "to": 0.7, "decimals": 2, "labels": "ends", "marks": [{"at": 0.6, "show": "?", "answer": "0.60"}]}),
+        ({"k": "numberline", "from": 0.5, "to": 0.6, "decimals": 2, "labels": "ends", "marks": [{"at": 0.58, "show": "?", "answer": "0.58"}]}, {"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [36, 22, "?"], "answer": 42, "unit": "cm"}),
+    ],
+    "youdo": [
+        ({"k": "decimalgrid", "shaded": 45, "grid": 100}, {"k": "numberline", "from": 0.4, "to": 0.5, "decimals": 2, "labels": "ends", "marks": [{"at": 0.45, "show": "?", "answer": "0.45"}]}),
+        ({"k": "decimalgrid", "shaded": 75, "grid": 100}, {"k": "hundred", "shade": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75]}),
+        ({"k": "decimalgrid", "shaded": 40, "grid": 100}, {"k": "numberline", "from": 0.4, "to": 0.5, "decimals": 2, "labels": "ends", "marks": [{"at": 0.4, "show": "?", "answer": "0.40"}]}),
+        ({"k": "decimalgrid", "shaded": 19, "grid": 100}, {"k": "partwhole", "whole": 1, "parts": ["?", 0.19]}),
+        ({"k": "rekenrek", "beads": 100, "show": 52}, {"k": "decimalgrid", "grid": 100, "shaded": 52}),
+        ({"k": "decimalgrid", "shaded": 37, "shaded2": 63, "grid": 100}, {"k": "numberline", "from": 0.3, "to": 0.4, "decimals": 2, "labels": "ends", "marks": [{"at": 0.37, "show": "?", "answer": "0.37"}]}),
+        ({"k": "coins", "bills": [1], "price": "QR 0.45"}, {"k": "decimalgrid", "grid": 100, "shaded": 45}),
+        ({"k": "decimalgrid", "shaded": 25, "shaded2": 25, "grid": 100}, {"k": "partwhole", "whole": 1, "parts": [0.25, 0.25, "?"]}),
+    ],
+    "exit": [
+        ({"k": "decimalgrid", "shaded": 34, "grid": 100}, {"k": "numberline", "from": 0.3, "to": 0.4, "decimals": 2, "labels": "ends", "marks": [{"at": 0.34, "show": "?", "answer": "0.34"}]}),
+        ({"k": "decimalgrid", "shaded": 80, "grid": 100}, {"k": "numberline", "from": 0.8, "to": 0.9, "decimals": 2, "labels": "ends", "marks": [{"at": 0.8, "show": "?", "answer": "0.80"}]}),
+    ],
+})

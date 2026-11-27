@@ -292,3 +292,85 @@ L["warm4_guides"] = [
                   [{"k": "numberline", "from": 40, "to": 90, "step": 5, "marks": [46], "jumps": [[46, 76, "+30"], [76, 83, "+7"]]}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "equalgroups", "groups": 7, "each": 0, "total": 0}, {"k": "array", "rows": 7, "cols": 0, "showTotal": True}, {"k": "countingstick", "step": 0}],
+        [{"k": "equalgroups", "groups": 3, "each": 6, "total": 18}, {"k": "array", "rows": 3, "cols": 6, "showTotal": True}, {"k": "countingstick", "step": 6}],
+        [{"k": "fractionbar", "den": 4, "shaded": 1, "bars": 1}, {"k": "fractionstrips", "dens": [1, 4], "shade": {"4": 1}}, {"k": "numberline", "from": 0, "to": 1, "den": 4, "labels": "ends", "marks": [{"at": "1/4", "show": "?"}]}],
+        [{"k": "base10", "a": 46, "b": 37, "op": "+", "cols": ["T", "O"]}, {"k": "column", "op": "+", "a": 46, "b": 37, "mode": "steps"}, {"k": "numberline", "from": 40, "to": 90, "step": 5, "marks": [46], "jumps": [[46, 76, "+30"], [76, 83, "+7"]]}],
+    ],
+    "prereq": [
+        [{"k": "countingstick", "step": 4}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": [0, 4, 8, 12, 16, 20, 24], "jumps": [[12, 16, "+4"]]}, {"k": "hundred", "end": 100, "multiples": 4}],
+        [{"k": "counters", "n": 14, "rows": 2}, {"k": "array", "rows": 2, "cols": 7, "showTotal": True}],
+        [{"k": "array", "rows": 5, "cols": 3, "showTotal": True}, {"k": "countingstick", "step": 3, "ask": [5]}, {"k": "multchart", "col": 3, "row": 5, "hit": [5, 3]}],
+    ],
+    "ido": [
+        [{"k": "countingstick", "step": 5}, {"k": "multchart", "col": 5}, {"k": "hundred", "multiples": 5}],
+        [{"k": "array", "rows": 3, "cols": 4, "split": 2, "showTotal": True}, {"k": "countingstick", "step": 4}, {"k": "multchart", "col": 4}],
+        [{"k": "multchart"}, {"k": "counters", "n": 15, "rows": 3}, {"k": "array", "rows": 3, "cols": 5, "showTotal": True}],
+    ],
+    "wedo": [
+        [{"k": "countingstick", "step": 3}, {"k": "multchart", "col": 3}, {"k": "hundred", "end": 100, "multiples": 3}],
+        [{"k": "array", "rows": 7, "cols": 6, "showTotal": True}, {"k": "countingstick", "step": 6, "ask": [7]}, {"k": "multchart", "col": 6, "row": 7, "hit": [7, 6]}],
+        [{"k": "array", "rows": 4, "cols": 3, "showTotal": True}, {"k": "countingstick", "step": 3, "ask": [4]}, {"k": "multchart", "hit": [4, 3]}],
+        [{"k": "array", "rows": 4, "cols": 10, "split": 5, "showTotal": True}, {"k": "countingstick", "step": 10}, {"k": "multchart", "col": 10}],
+    ],
+    "youdo": [
+        [{"k": "countingstick", "step": 2}, {"k": "multchart", "col": 2}, {"k": "hundred", "multiples": 2}],
+        [{"k": "countingstick", "step": 10}, {"k": "multchart", "col": 10}, {"k": "hundred", "multiples": 10}],
+        [{"k": "array", "rows": 3, "cols": 7, "showTotal": True}, {"k": "countingstick", "step": 7, "ask": [3]}, {"k": "multchart"}],
+        [{"k": "countingstick", "step": 9}, {"k": "multchart", "col": 9}, {"k": "hundred", "multiples": 9}],
+        [{"k": "array", "rows": 6, "cols": 4, "showTotal": True}, {"k": "countingstick", "step": 4, "ask": [6]}, {"k": "multchart", "hit": [3, 8], "upTo": 10}],
+        [{"k": "array", "rows": 7, "cols": 9, "showTotal": True}, {"k": "countingstick", "step": 7, "ask": [9]}, {"k": "multchart", "col": 7, "row": 9, "hit": [9, 7]}],
+        [{"k": "array", "rows": 4, "cols": 6, "split": 3, "showTotal": True}, {"k": "countingstick", "step": 6}, {"k": "multchart", "col": 6}],
+        [{"k": "countingstick", "step": 5}, {"k": "multchart", "col": 5}, {"k": "hundred", "multiples": 5}],
+    ],
+    "exit": [
+        [{"k": "countingstick", "step": 4}, {"k": "multchart", "col": 4}, {"k": "hundred", "end": 100, "multiples": 4}],
+        [{"k": "array", "rows": 5, "cols": 8, "showTotal": True}, {"k": "countingstick", "step": 5, "ask": [8]}, {"k": "multchart", "col": 5, "row": 8, "hit": [8, 5]}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "equalgroups", "groups": 7, "each": 0, "total": 0}, {"k": "equalgroups", "groups": 7, "each": 0, "total": 0}),
+        ({"k": "equalgroups", "groups": 3, "each": 6, "total": 18}, {"k": "array", "rows": 3, "cols": 6, "showTotal": True}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}, {"k": "fractionbar", "den": 4, "shaded": 1, "bars": 1}),
+        ({"k": "numberline", "from": 40, "to": 90, "step": 5, "marks": [46], "jumps": [[46, 76, "+30"], [76, 83, "+7"]]}, {"k": "numberline", "from": 40, "to": 90, "step": 5, "marks": [46], "jumps": [[46, 76, "+30"], [76, 83, "+7"]]}),
+    ],
+    "prereq": [
+        ({"k": "numberline", "from": 10, "to": 20, "step": 1, "jumps": [[12, 16, "+4"]]}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": [0, 4, 8, 12, 16, 20, 24], "jumps": [[12, 16, "+4"]]}),
+        ({"k": "counters", "n": 14, "rows": 2}, {"k": "array", "rows": 2, "cols": 7, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 5, "each": 3, "total": "?", "answer": 15}, {"k": "array", "rows": 5, "cols": 3, "showTotal": True}),
+    ],
+    "ido": [
+        ({"k": "multchart", "col": 5}, {"k": "numberline", "from": 0, "to": 20, "step": 5}),
+        ({"k": "multchart", "col": 4}, {"k": "array", "rows": 3, "cols": 4, "split": 2, "showTotal": True}),
+        ({"k": "array", "rows": 3, "cols": 5, "showTotal": True}, {"k": "multchart"}),
+    ],
+    "wedo": [
+        ({"k": "multchart", "col": 3}, {"k": "numberline", "from": 15, "to": 30, "jumps": [[15, 18, "+3"], [18, 21, "+3"], [21, 24, "+3"]]}),
+        ({"k": "array", "rows": 7, "cols": 6, "showTotal": True}, {"k": "array", "rows": 7, "cols": 6, "showTotal": True}),
+        ({"k": "array", "rows": 4, "cols": 3, "showTotal": True}, {"k": "countingstick", "step": 3, "ask": [4]}),
+        ({"k": "multchart", "col": 10}, {"k": "array", "rows": 4, "cols": 10, "split": 5, "showTotal": True}),
+    ],
+    "youdo": [
+        ({"k": "multchart", "col": 2}, {"k": "numberline", "from": 0, "to": 8, "step": 2}),
+        ({"k": "multchart", "col": 10}, {"k": "countingstick", "step": 10}),
+        ({"k": "array", "rows": 3, "cols": 7, "showTotal": True}, {"k": "array", "rows": 3, "cols": 7, "showTotal": True}),
+        ({"k": "multchart", "col": 9}, {"k": "numberline", "from": 36, "to": 63, "step": 9}),
+        ({"k": "array", "rows": 6, "cols": 4, "showTotal": True}, {"k": "countingstick", "step": 4, "ask": [6]}),
+        ({"k": "array", "rows": 7, "cols": 9, "showTotal": True}, {"k": "array", "rows": 7, "cols": 9, "showTotal": True}),
+        ({"k": "multchart", "col": 6}, {"k": "array", "rows": 4, "cols": 6, "split": 3, "showTotal": True}),
+        ({"k": "multchart", "col": 5}, {"k": "countingstick", "step": 5}),
+    ],
+    "exit": [
+        ({"k": "multchart", "col": 4}, {"k": "countingstick", "step": 4}),
+        ({"k": "array", "rows": 5, "cols": 8, "showTotal": True}, {"k": "array", "rows": 5, "cols": 8, "showTotal": True}),
+    ],
+})
