@@ -5553,6 +5553,28 @@
    "ccss": "5.NBT.B.5"
   },
   {
+   "id": "G4_Multiply_a_mixed_number_by_an_integer",
+   "grade": "G4",
+   "title": "Multiply a mixed number by an integer",
+   "path": "lessons/g4-multiply-a-mixed-number-by-an-integer/",
+   "sheet": "lessons/g4-multiply-a-mixed-number-by-an-integer/sheet.pdf",
+   "extra": "lessons/g4-multiply-a-mixed-number-by-an-integer/extra.pdf",
+   "slides": 24,
+   "wrm": "WRM Year 5 · Spring Block 2 · Step 3",
+   "ccss": "4.NF.B.4"
+  },
+  {
+   "id": "G4_Multiply_a_non_unit_fraction_by_an_integer",
+   "grade": "G4",
+   "title": "Multiply a non-unit fraction by an integer",
+   "path": "lessons/g4-multiply-a-non-unit-fraction-by-an-integer/",
+   "sheet": "lessons/g4-multiply-a-non-unit-fraction-by-an-integer/sheet.pdf",
+   "extra": "lessons/g4-multiply-a-non-unit-fraction-by-an-integer/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 5 · Spring Block 2 · Step 2",
+   "ccss": "4.NF.B.4"
+  },
+  {
    "id": "G4_Multiply_a_unit_fraction_by_an_integer",
    "grade": "G4",
    "title": "Multiply a unit fraction by an integer",
