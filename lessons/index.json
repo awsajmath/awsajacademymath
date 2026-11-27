@@ -6923,6 +6923,17 @@
    "ccss": "5.NF.B.5, 6.RP.A.3"
   },
   {
+   "id": "G5_Vertically_opposite_angles",
+   "grade": "G5",
+   "title": "Vertically opposite angles",
+   "path": "lessons/g5-vertically-opposite-angles/",
+   "sheet": "lessons/g5-vertically-opposite-angles/sheet.pdf",
+   "extra": "lessons/g5-vertically-opposite-angles/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 6 · Summer Block 1 · Step 3",
+   "ccss": "4.MD.C.7"
+  },
+  {
    "id": "G5_Volume_counting_cubes",
    "grade": "G5",
    "title": "Volume - counting cubes",
@@ -6932,6 +6943,28 @@
    "slides": 17,
    "wrm": "WRM Year 6 · Spring Block 5 · Step 7",
    "ccss": "5.MD.C.3, 5.MD.C.4"
+  },
+  {
+   "id": "G5_Volume_of_a_cuboid",
+   "grade": "G5",
+   "title": "Volume of a cuboid",
+   "path": "lessons/g5-volume-of-a-cuboid/",
+   "sheet": "lessons/g5-volume-of-a-cuboid/sheet.pdf",
+   "extra": "lessons/g5-volume-of-a-cuboid/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 6 · Spring Block 5 · Step 8",
+   "ccss": "5.MD.C.5, 5.MD.C.5.A, 5.MD.C.5.B"
+  },
+  {
+   "id": "G5_Volume_of_composite_solids",
+   "grade": "G5",
+   "title": "Volume of composite solids",
+   "path": "lessons/g5-volume-of-composite-solids/",
+   "sheet": "lessons/g5-volume-of-composite-solids/sheet.pdf",
+   "extra": null,
+   "slides": 15,
+   "wrm": "Custom CCSS lesson · #62",
+   "ccss": "5.MD.C.5, 5.MD.C.5.C"
   },
   {
    "id": "G5_Write_and_interpret_numerical_expressions",
