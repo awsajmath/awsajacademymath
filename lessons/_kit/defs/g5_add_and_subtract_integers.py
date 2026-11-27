@@ -17,7 +17,7 @@ HOW = "Use the column method."
 WARM4 = [
     calc("6,000 − 2,500 =", "3,500", "Subtraction facts", "fluency"),
     Wm(wq("In 3,460,821, what is the 4 worth?", None, "{B}"), "400,000", "In 3,460,821, what is the 4 worth?", "Place value", "last week"),
-    calc("523 + 358 =", "881", "Addition", "last term"),
+    Wm(wq("Round 4,682 to the nearest thousand.", None, "{B}"), "5,000", "Round 4,682 to the nearest thousand.", "Rounding", "last term"),
     calc("1,000,000 ÷ 10 =", "100,000", "Place value", "last week"),
 ]
 
@@ -32,7 +32,7 @@ L = dict(
     prereq=[
         dict(q='<p class="big">623 + 358 =</p>', a="981", slide="623 + 358 = ___", calc=True),
         dict(q=big("10 ones = {B} ten"), a="1", slide="10 ones = ___ ten"),
-        dict(q=wq("Which column is the 3 in?", None) + choices(["HTh", "M", "Th"]) + fr("3,460,821"), a="M", slide="In 3,460,821, which column is the 3 in?"),
+        dict(q=wq("Circle the column of the 3.", None) + choices(["HTh", "M", "Th"]) + fr("3,460,821"), a="M", slide="In 3,460,821, which column is the 3 in?"),
     ],
     intro=dict(
         vocab=[("integer", "a whole number"), ("column", "the place value line: ones, tens ..."), ("exchange", "swap 10 in a column for 1 in the next")],
@@ -54,7 +54,7 @@ L = dict(
              notes="421 has 4 hundreds, not 4 hundred thousands. Line up the 1 under the 1."),
         cq("", "245,872 + 136,519 =", "382,391", wide=True),
         cq("", "703,450 − 268,125 =", "435,325", wide=True),
-        dict(wide=True, prompt="Work out 834,501 − 299,999. Circle the answer.", work=mc(["534,502", "534,500", "535,502"]), a="a) 534,502",
+        dict(wide=True, prompt="Find 834,501 − 299,999. Circle the answer.", work=mc(["534,502", "534,500", "535,502"]), a="a) 534,502",
              notes="Mentally: 299,999 is 1 less than 300,000. 834,501 − 300,000 = 534,501, then + 1 = 534,502."),
     ],
     youdo=[
@@ -67,16 +67,16 @@ L = dict(
              work=fr(f"QR {wb(6)}"), a="QR 7,325 (12,450 + 9,875 = 22,325; 22,325 − 15,000 = 7,325)", multistep=True),
         dict(stars=3, wide=True, prompt="Ali says: “38,621 + 41,507 = 70,128.” Estimate. Circle True or False. Explain.", work=TF + fr(f"The answer is {wb(6)}."),
              a="False. Estimate 40,000 + 40,000 = 80,000. 80,128."),
-        dict(stars=3, wide=True, prompt="Work out 72,000 + 9,999. Explain the quick way.", work=big(f"72,000 + 9,999 = {wb(6)}"), a="81,999 (+ 10,000 − 1)"),
+        dict(stars=3, wide=True, prompt="Find 72,000 + 9,999. Explain the quick way.", work=big(f"72,000 + 9,999 = {wb(6)}"), a="81,999 (+ 10,000 − 1)"),
     ],
     exit=[
         cq("", "46,729 + 28,456 =", "75,185"),
-        dict(wide=True, prompt="625,300 − 199,999. Circle the quick way.", work=mc(["− 200,000, then + 1", "− 200,000, then − 1", "− 100,000, then + 1"]) + fr(f"The answer is {wb(7)}."),
+        dict(wide=True, prompt="Find 625,300 − 199,999. Circle the quick way.", work=mc(["− 200,000, then + 1", "− 200,000, then − 1", "− 100,000, then + 1"]) + fr(f"The answer is {wb(7)}."),
              a="a) − 200,000, then + 1. 425,301."),
     ],
 )
 L["student_intro"] = "In this lesson we will add and subtract big whole numbers. We line up the columns and exchange."
-finish_warm(L, WARM4, "A number line for box 1; a place value chart to M for boxes 2 and 4; base 10 for box 3.")
+finish_warm(L, WARM4, "A number line for box 1; a place value chart to M for boxes 2 and 4; a number line to 10,000 for box 3.")
 
 L["guide_src"] = "Guide D · WRM Y6 · Autumn · Block 2 · Step 1 · Add and subtract integers"
 L["guide_url"] = ""
@@ -85,7 +85,7 @@ L["guide"] = guide(
     dnm="line up the ONES, not the first digits. Exchange: 10 in a column becomes 1 in the next (add); 1 from the next column becomes 10 (subtract). Estimate first. Near numbers are quicker in your head.",
     model="A place value chart with counters for the exchange, then the column method beside it; a bar model for subtraction.",
     avoid="Forcing columns on near numbers (− 299,999); skipping the estimate; “borrow” instead of exchange.",
-    strands=["subtraction facts (fluency)", "place value (last week)", "addition (last term)", "place value (last week)"],
+    strands=["subtraction facts (fluency)", "place value (last week)", "rounding (last term)", "place value (last week)"],
     checks=["623 + 358 = 981.", "10 ones = 1 ten.", "The 3 in 3,460,821 is in the millions."],
     gate="if children cannot name the columns or make one exchange (623 + 358), stop and model a 3-digit exchange with counters first.",
     vocab=[("integer", "a whole number"), ("column", "the place value line: ones, tens ..."), ("exchange", "swap 10 in a column for 1 in the next")],
@@ -137,7 +137,7 @@ attach(L, {
     "wedo": [
         N("In this problem we check Tiny.", "421 is 4 hundreds, 2 tens, 1 one. It must sit under the H, T, O columns: 438,742.", ["Find the ones of each number.", "Line them up.", "Circle False.", "Add: 438,742."],
           "Frame: “Tiny is wrong because ___.”", "Labeled chart.", "Agreeing with Tiny. Response: “Which column is the 1 of 421 in?”", tools=[COL("+", 438321, 421)]),
-        N("In this problem we add 6-digit numbers.", "Exchanges in the ones and the thousands: 382,391.", ["Estimate: 250,000 + 140,000.", "Add from the right.", "Exchange when 10 or more.", "Check."],
+        N("In this problem we add 6-digit numbers.", "Exchanges in the ones, hundreds and thousands: 382,391. Each full column (10 or more) becomes 1 in the next column.", ["Estimate: 250,000 + 140,000.", "Add from the right.", "Exchange when 10 or more.", "Check."],
           "Frame: “My estimate was ___.”", "Column tool.", "Forgetting an exchange. Response: “Did any column make 10 or more?”", tools=[COL("+", 245872, 136519)]),
         N("In this problem we subtract with zeros.", "0 − 5: exchange from the tens; continue: 435,325.", ["Estimate: 700,000 − 270,000.", "Subtract from the right.", "Exchange when short.", "Check."],
           "Frame: “I exchange 1 ___ for 10 ___.”", "Column tool, steps mode.", "Writing 5 for 0 − 5. Response: “Top minus bottom.”", tools=[COL("−", 703450, 268125)]),
@@ -146,8 +146,8 @@ attach(L, {
           tools=[{"k": "numberline", "from": 500000, "to": 850000, "step": 50000, "labels": "all"}]),
     ],
     "youdo": [
-        N("In this problem we add 4-digit numbers. This is a test question.", "Exchanges in the ones and thousands: 12,039.", ["Line up.", "Ones 13: write 3, exchange.", "Keep going.", "Write 12,039."],
-          "Frame: “I exchange 10 ones for 1 ten.”", "Column tool.", "Writing 11,039 (lost a 1). Response: “Where did the exchanged 1 go?”", tell="“Line up the ones first.”",
+        N("In this problem we add 4-digit numbers. This is a test question.", "Exchanges in the hundreds and thousands: 1 + 9 = 10 hundreds is 1 thousand, so 1 joins the thousands: 12,039.", ["Line up.", "Ones 9, tens 3: no exchange.", "Hundreds 10: write 0, exchange 1 thousand.", "Thousands 8 + 3 + 1 = 12. Write 12,039."],
+          "Frame: “I exchange 10 ones for 1 ten.”", "Column tool.", "Writing 11,039 or 11,939 (lost a 1). Response: “Where did the exchanged 1 go?”", tell="“Line up the ones first.”",
           tools=[COL("+", 8113, 3926)]),
         N("In this problem we subtract 4-digit numbers. This is a test question.", "Exchanges in the ones, tens and hundreds: 1,675.", ["Ones 4 − 9: exchange.", "Tens, hundreds: exchange.", "Write 1,675."],
           "Frame: “I exchange 1 ten for 10 ones.”", "Counters.", "Writing 2,325 (smaller from larger). Response: “Top minus bottom.”", tell="“Exchange when the top is smaller.”",

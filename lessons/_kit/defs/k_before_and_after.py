@@ -6,7 +6,7 @@ afternoon and evening. No clocks yet. Pictures are our own routine cards (day sk
 False, "circle all that apply". At most 2 sentences per problem (K). Year build yb45 (24 Nov)."""
 from defs._yb45 import (N, attach, finish_warm, guide, gd, wq, Wm, TF, choices, pick, fr, big_boxes, finish, rc, rbox_row, dbox,
                         cups_fill, MS)
-from defs._yb01 import group
+from defs._yb01 import group, domino
 from defs._k_w09 import trk
 
 BA = '<p class="frame">' + pick("before", "after") + '</p>'
@@ -17,7 +17,7 @@ WARM4 = [
     Wm(wq("How many stars?", group("star", 8, s=40, per=4), "{B}"), "8", "Count the stars.", "Count", "fluency"),
     Wm(wq("How many cups fill the jug?", cups_fill("jug", 3, s=0.5), "{B} cups"), "3", "How many cups fill the jug?", "Capacity", "last week"),
     Wm(wq("What comes next?", trk([27, 28, 29, None], cell=64, h=60, fs=30)), "30", "27, 28, 29, ___", "Count to 50", "last month"),
-    Wm(wq("Add.", group("ball", 9, s=40, per=5), "6 + 3 = {B}"), "9", "6 + 3 = ___", "Add within 10", "last term"),
+    Wm(wq("Add.", domino(6, 3, s=30), "6 + 3 = {B}"), "9", "6 + 3 = ___", "Add within 10", "last term"),
 ]
 
 L = dict(
@@ -69,7 +69,7 @@ L = dict(
         dict(stars=3, prompt="Draw something you do <b>after</b> school.", svg=dbox(), wide=True, work="", a="Any sensible after-school activity (play, read, eat dinner)."),
     ],
     exit=[
-        dict(wide=True, prompt="Before I go to school, I ...", svg=rc(["wake", "bed"], s=130), work=choices(["wake up", "go to bed"]), a="wake up"),
+        dict(wide=True, prompt="Circle what I do <b>before</b> school.", svg=rc(["wake", "bed"], s=130), work=choices(["wake up", "go to bed"]), a="wake up"),
         dict(wide=True, prompt="Put the pictures in order. Write 1, 2, 3.", svg=rbox_row(["bed", "bowl", "wake"], s=130), work="",
              a="bed 3, breakfast 2, wake up 1"),
     ],
@@ -170,3 +170,87 @@ attach(L, {
 })
 big_boxes(L)
 finish(L)
+
+
+# ---------- QA qw1 (27 Nov): tools preloaded, visual / concrete support cards, warm-up teacher notes ----------
+from lessons import _gd as _lgd
+
+
+def _set(p, **upd):
+    kw = dict(getattr(p.get("guide"), "kw", None) or {})
+    assert kw, p.get("prompt") or p.get("q")
+    kw.update(upd); p["guide"] = gd(**kw)
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+NC = lambda n: {"k": "numcards", "from": 1, "to": n, "order": "shuffle", "label": f"Order cards 1 to {n}"}
+NT = lambda a, b, m: {"k": "numbertrack", "from": a, "to": b, "marker": m}
+
+
+def two(first, later, word="before"):    # 2 routine cards: which is first / before / after
+    return _S([f"Give 2 picture cards: {first} and {later}.", f"Act out each one: {first}, then {later}.",
+               f"Put {first} on the left (first), {later} on the right (after).", f"Point and say: “I {first} before I {later}.”"],
+              ["Draw an arrow from the first card to the next card.", "Write 1 under the first card and 2 under the next."],
+              f"“I {first} earlier, so it is before. I {later} later, so it is after.”", [NC(2)])
+
+
+def three(a, b, c):                      # order 3 routine cards (a, b, c is the right order)
+    return _S([f"Cut out the 3 cards.", f"Act them out in order: {a}, {b}, {c}.", "Lay them left to right as you act.", "Write 1, 2, 3 under them."],
+              [f"Draw a sun on the morning cards and a moon on the night cards.", f"Draw an arrow: {a} → {b} → {c}."],
+              f"“First, I {a}. Next, I {b}. Finally, I {c}. Each thing happens after the one before.”", [NC(3)])
+
+
+def tod(thing, ans):                     # time of day
+    return _S([f"Hold up a sun card (morning), a half sun (afternoon) and a moon card (evening).", f"Act out: {thing}.",
+               f"Hold it next to the right card: {ans}."],
+              ["Look at the sky in the picture: light or dark?", "Draw a line from the picture to the sun or the moon."],
+              f"“We {thing} in the {ans}. The sky shows the time of day.”", [NC(3)])
+
+
+for p, s in zip(L["prereq"], [
+    two("wake up", "go to bed"),
+    _S(["Line up number cards 1 to 10.", "Put a finger on 6.", "Step 1 to the right: 7."], ["On a number track, draw an arrow from 6 to the next box."],
+       "“After 6 we say 7. After means the next number.”", [NT(1, 10, 6)]),
+    _S(["Line up number cards 1 to 10.", "Put a finger on 9.", "Step 1 to the left: 8."], ["On a number track, draw an arrow from 9 back 1 box."],
+       "“Before 9 we say 8. Before means just behind.”", [NT(1, 10, 9)]),
+]): _set(p, support=s, tools=s["tools"])
+for p, s in zip(L["ido"], [two("eat breakfast", "go to school"), three("wake up", "eat breakfast", "go to school")]): _set(p, support=s, tools=s["tools"])
+for p, s in zip(L["wedo"], [two("eat breakfast", "go to school"), three("eat breakfast", "go to school", "go to bed"), tod("go to bed", "evening"),
+                           two("brush my teeth", "go to bed")]): _set(p, support=s, tools=s["tools"])
+for p, s in zip(L["youdo"], [two("wake up", "go to school"), two("eat breakfast", "go to school"), tod("eat breakfast", "morning"),
+                            three("wake up", "eat breakfast", "go to school"), two("wake up", "go to school"),
+                            _S(["Give the 4 cards. Make 2 piles: sun (morning) and moon (evening).", "Put each card on a pile.", "Circle all the cards in the sun pile."],
+                               ["Draw a sun next to each morning picture."], "“Wake up, breakfast and school are in the morning. Bed is in the evening.”", [NC(4)]),
+                            three("wake up", "play", "go to bed"),
+                            _S(["Act out: go to school. Then act out one thing you do next.", "Say: “After school, I ___.”"],
+                               ["Draw the school, an arrow, then your picture."], "“After means later. What do you do when school ends?”", [NC(2)])]):
+    _set(p, support=s, tools=s["tools"])
+for p, s in zip(L["exit"], [two("wake up", "go to school"), three("wake up", "eat breakfast", "go to bed")]): _set(p, support=s, tools=s["tools"])
+
+L["warm4_guides"] = [
+    _lgd(intro="In this box we count the stars.", steps=["Touch each star once.", "Count: 1 to 8.", "Write 8."],
+         point="The last number we say is how many stars.", ell="Frame: “There are ___ stars.”", tier2="Count 8 real counters, moving each one.",
+         watch="Counting a star twice. Response: “Touch and move each one.”", tools=[{"k": "objects", "kind": "star", "n": 8}],
+         support=_S(["Put 8 counters on the stars.", "Move each counter off as you count it.", "Say the last number: 8."], ["Draw a dot on each star as you count: 4 and 4."],
+                    "“The last number tells how many. 4 and 4 make 8.”", [{"k": "objects", "kind": "star", "n": 8}, {"k": "tenframe", "count": 8}])),
+    _lgd(intro="In this box we find how many cups fill the jug.", steps=["Count the cups: 1, 2, 3.", "3 cups fill the jug.", "Write 3."],
+         point="We measure the jug with cups: we count how many cups of water it holds.", ell="Frame: “___ cups fill the jug.”", tier2="Pour 3 small cups into a real jug.",
+         watch="Writing 1 (the jug). Response: “Count the cups.”", tools=[{"k": "jug", "value": 3, "max": 5, "step": 1, "unit": "cups"}],
+         support=_S(["Fill a jug with water from small cups.", "Count each cup as you pour: 1, 2, 3."], ["Draw 3 cups and ring them: they fill 1 jug."],
+                    "“3 cups of water fill the jug, so the jug holds 3 cups.”", [{"k": "jug", "value": 3, "max": 5, "step": 1, "unit": "cups"}])),
+    _lgd(intro="In this box we find the number after 29.", steps=["Read 27, 28, 29.", "Say the next number: 30.", "Write 30."],
+         point="After 29 the ones are full: 3 tens make thirty.", ell="Frame: “After 29 comes ___.”", tier2="Count along a number track with a finger.",
+         watch="Writing 20 or 210. Response: “29, then a new ten: thirty.”", tools=[NT(25, 32, 29)],
+         support=_S(["Show 29 as 2 ten sticks and 9 cubes.", "Add 1 cube: 10 cubes make a new stick.", "Now 3 sticks: 30."], ["Draw a number track 27 to 30 and step 1 right from 29."],
+                    "“10 ones make a new ten. 3 tens is 30.”", [NT(25, 32, 29), {"k": "bundles", "tens": 2, "ones": 9}])),
+    _lgd(intro="In this box we add 6 and 3.", steps=["Count 6 dots.", "Count on 3 more: 7, 8, 9.", "Write 9."],
+         point="Adding puts the 2 parts together: 6 and 3 make 9.", ell="Frame: “6 and 3 make ___.”", tier2="Use 6 red and 3 yellow counters on a ten frame.",
+         watch="Writing 3 or 6. Response: “Put both parts together. How many now?”", tools=[{"k": "tenframe", "count": 6, "count2": 3}],
+         support=_S(["Put 6 red counters on a ten frame.", "Add 3 yellow counters.", "Count all: 9."], ["Draw 6 dots and 3 dots. Ring them all and count."],
+                    "“6 and 3 more make 9. We count on from 6: 7, 8, 9.”", [{"k": "tenframe", "count": 6, "count2": 3}, {"k": "fingers", "n": 9}])),
+]

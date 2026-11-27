@@ -6,6 +6,7 @@ import svg
 from lessons import BOX, SBOX, lines, yes_no, choices, _gd
 from defs._g1_add_sub import to_chart, fit
 from defs._g1_w10 import ml_chart, ml_table, hwin, rows10, eq, eqs
+from defs._yb20 import vcol  # noqa: E402
 
 BLU_HI, RED_HI, YEL_HI = "#cfe2fb", "#f8cfca", "#fdeebd"
 
@@ -73,7 +74,7 @@ L = dict(
              high=dict(q=f'A circle has {SBOX} corners.', a="0", slide="A circle has ___ corners.")),
     ],
     prereq=[
-        dict(q=f'Count in 10s.<p class="big">20, {SBOX}, 40</p>', a="30", slide="20, ___, 40"),
+        dict(q=f'Count in 10s.<p class="big">20, {SBOX}, 40</p>', a="30", slide="Count in 10s: 20, ___, 40"),
         dict(q=f'<div class="vis">{svg.base10(5, 6)}</div><p class="frame">{SBOX} tens {SBOX} ones</p>', a="5 tens 6 ones", slide="56 = ___ tens and ___ ones"),
         dict(q=f'<p class="big">1 less than 17 is {SBOX}</p>', a="16", slide="1 less than 17 is ___"),
     ],
@@ -94,7 +95,7 @@ L = dict(
     wedo=[
         dict(wide=True, prompt="Use base 10. Find 10 less and 10 more than 29.", svg=mlc(29, show=(False, True, False), s=14, cw=150),
              work=eq("10 less: {B} &nbsp; 10 more: {B}"), a="19 · 39",
-             notes="Partners: A draws 56 with 1 rod fewer, B draws 56 with 1 rod more. ASK: 'Which digit changed? Which stayed the same?'"),
+             notes="Partners: A draws 29 with 1 rod fewer, B draws 29 with 1 rod more. ASK: 'Which digit changed? Which stayed the same?'"),
         dict(prompt="Tiny says: “10 more than 33 is 34. 10 less than 33 is 32.” Circle Yes or No.", svg=hwin(21, rows=3, cols=10, hi={33: YEL_HI, 32: RED_HI, 34: RED_HI}, cell=46),
              work=yes_no() + eq("10 more: {B} &nbsp; 10 less: {B}"), a="No. Tiny found 1 more and 1 less. 10 more is 43, 10 less is 23.",
              notes="ASK: 'Tiny moved left and right. Is that 10?' Point down a row: 43. Up a row: 23. SAY: 'Down a row is 10 more. Up a row is 10 less.'"),
@@ -112,7 +113,8 @@ L = dict(
              work=eqs("10 less: {B} &nbsp; 10 more: {B}"), a="35 · 55"),
         dict(stars=1, prompt="Write 10 less and 10 more than 47.", svg=hwin(31, rows=3, cols=10, blanks=(37, 57), hi={47: YEL_HI, 37: BLU_HI, 57: RED_HI}, cell=40),
              work=eq("10 less: {B} &nbsp; 10 more: {B}"), a="37 · 57"),
-        dict(stars=2, prompt="Complete the sentences.", work=eqs("10 more than {B} is 84", "10 less than {B} is 20"), a="74 · 30"),
+        dict(stars=2, prompt="Write the answers under the line.", svg=svg.side_by_side(vcol("15", "10", "+", heads="TO"), vcol("72", "10", "−", heads="TO"), gap=50).replace('<svg ', '<svg data-write="1" ', 1),
+             work="", a="25 · 62"),
         dict(stars=2, prompt="Complete the column. Look at the ones digit.", svg=hwin(16, rows=5, cols=1, blanks=(26, 46), cell=52),
              work=eq("The ones digit is always {S}."), a="26 · 46 · the ones digit is always 6"),
         dict(stars=2, prompt="Complete the table.", svg=ml_table([(38, None, None), (None, None, 90)]),
@@ -160,7 +162,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     tools=[{"k": "numbertrack", "from": 0, "to": 12, "hide": [12], "marker": 9}, {"k": "unitmeasure"}],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
     ell="Read each box aloud. Frames: “12 − 5 = ___.” “Pencil ___ is longer.”",
-    tier2="Read every box aloud. Allow cubes, a number track and base 10. Help: count back 5 from 12; count in 3s on the track; line up two real pencils; add the tens, then the ones.",
+    tier2="Read every box aloud. Allow cubes, a number track and base 10. Help: count back 5 from 12; count in 3s on the track; line up two real pencils; make 10 for 8 + 7.",
     watch="Box 3: circling the pencil that looks bigger at one end. Response: “Both start at the same place. Which one goes further?”")
 _HS = lambda first, last, **k: dict({"k": "hundred", "end": 100, "window": [first, last]}, **k)
 for p, g in zip(L["prereq"], [
@@ -242,11 +244,11 @@ for p, g in zip(L["youdo"], [
         tools=[_HS(31, 60, hide=[37, 57], shade=[47])],
         tell="“Straight up and straight down. Not left or right.”", ell="Gesture up and down. Frame: “Up is 10 less.”",
         tier2="Slide a finger straight up and down.", watch="Writing 46 and 48. Response: “That is left and right: 1 less, 1 more.”"),
-    _gd(intro="In this problem we complete 2 sentences. The start number is missing.",
-        point="★★ The start is missing: undo it. 10 more than what is 84? Take 1 ten from 84: 74.", steps=["Read the sentence.", "10 more than ___ is 84: take 1 ten from 84.", "10 less than ___ is 20: add 1 ten to 20.", "Check: 10 more than 74 is 84."],
-        tools=[_HS(11, 90, shade=[74, 84, 20, 30]), {"k": "bundles", "tens": 8, "ones": 4}],
-        tell="“For a missing start, work backwards.”", ell="Frame: “10 more than ___ is ___.”", tier2="Use base 10 for each one.",
-        watch="Writing 94 for “10 more than ___ is 84”. Response: “Check: is 10 more than 94 equal to 84?”"),
+    _gd(intro="In this problem we add 10 and subtract 10 in columns.",
+        point="★★ In a column the tens sit under the tens. + 10 adds 1 ten, − 10 takes 1 ten; the ones digit stays the same.", steps=["Start with the ones: 5 + 0 = 5. Write 5.", "Tens: 1 + 1 = 2. Write 2: 25.", "Ones: 2 − 0 = 2. Tens: 7 − 1 = 6: 62."],
+        tools=[{"k": "column", "op": "+", "a": 15, "b": 10}, {"k": "column", "op": "-", "a": 72, "b": 10}, {"k": "bundles", "tens": 1, "ones": 5}],
+        tell="“Ones first. Then the tens. Only the tens change.”", ell="Frame: “15 + 10 = ___. 72 − 10 = ___.”", tier2="Build 15 with base 10 and add 1 rod; build 72 and take 1 rod.",
+        watch="Adding 1 to the ones (16) or writing 11 in the tens. Response: “The 1 in 10 is in the tens. Add it to the tens.”"),
     _gd(intro="In this problem we complete a column of the hundred square.",
         point="★★ Down a column each number is 10 more; the ones digit stays 6.", steps=["Go down 10 each time: 16, 26, 36, 46, 56.", "Look at the ones digit."],
         tools=[_HS(11, 60, hide=[26, 46], shade=[16, 36, 56])],
@@ -289,6 +291,105 @@ L["warm4"] = [
          slide="Count in 3s: 3, 6, 9, ___", strand="Count", when="last month", calc=False),
     dict(q=f'Circle the <b>longer</b> pencil.<div class="vis">{pencils_ab(150, 230)}</div>{choices(["A", "B"])}', a="B",
          slide="Circle the longer pencil: A or B.", strand="Length", when="last term", calc=False),
-    dict(q='<p class="big">34 + 52 =</p>', a="86", slide="34 + 52 = ___", strand="Add", when="last week", calc=True),
+    dict(q='<p class="big">8 + 7 =</p>', a="15", slide="8 + 7 = ___", strand="Add", when="fluency", calc=True),
 ]
 L["student_intro"] = "In this lesson we will find 10 more and 10 less than a number. We will see that the ones stay the same."
+
+
+# ---------- 26 Nov (Tim, HANDOFF 1, 2, 3): visual / concrete support card on every problem, warm-up guides ----------
+def _sup(p, concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    p["guide"] = p.get("guide", "") + _gd(support=d)
+
+
+def _b(n): return {"k": "bundles", "tens": n // 10, "ones": n % 10}
+
+
+def _ml(n):
+    """support card for one 10 less / 10 more problem around n."""
+    return dict(concrete=[f"Build {n} with rods and cubes.", f"Take 1 rod away. Count: {n - 10}.", f"Put it back. Add 1 rod. Count: {n + 10}."],
+                visual=[f"Find {n} on the hundred square.", f"Move up 1 row: {n - 10}.", f"Move down 1 row: {n + 10}."],
+                say=f"“We move 1 ten. The {n % 10} ones stay the same.”",
+                tools=[_b(n), _HS(max(1, (n - 10) // 10 * 10 - 9), min(100, (n + 10) // 10 * 10 + 10), shade=[n - 10, n, n + 10])])
+
+
+for p, s in zip(L["prereq"], [
+    dict(concrete=["Lay down 2 rods: 10, 20.", "Lay down 1 more rod. Count: 30.", "Lay down 1 more rod: 40."],
+         visual=["Draw 4 rods in a row.", "Count in 10s under each: 10, 20, 30, 40."],
+         say="“Each rod is 1 ten. 20, then 1 more ten is 30.”", tools=[{"k": "bundles", "tens": 4, "ones": 0}, _HS(1, 50, multiples=10, hide=[30])]),
+    dict(concrete=["Build 56 with 5 rods and 6 cubes.", "Count the rods in 10s: 50.", "Count the cubes: 6."],
+         visual=["Sketch 5 sticks and 6 dots.", "Write T over the sticks, O over the dots."],
+         say="“5 rods are 5 tens. 6 cubes are 6 ones.”", tools=[_b(56), {"k": "pvchart", "cols": ["T", "O"], "digits": 56}]),
+    dict(concrete=["Make a tower of 17 cubes.", "Take 1 cube off.", "Count what is left: 16."],
+         visual=["Draw a number track 14 to 18.", "Put a finger on 17. Step back 1 box."],
+         say="“1 less is the number just before.”", tools=[{"k": "numbertrack", "from": 14, "to": 18, "hide": [16], "marker": 17}, {"k": "tenframe", "count": 10, "count2": 7}]),
+]): _sup(p, **s)
+for p, n in zip(L["ido"], [32, 68]): _sup(p, **_ml(n))
+_sup(L["wedo"][0], **_ml(29))
+_sup(L["wedo"][1], concrete=["Build 33 with rods and cubes.", "Add 1 cube: 34. That is 1 more.", "Take the cube away. Add 1 rod: 43. That is 10 more."],
+     visual=["On the hundred square, find 33.", "Right 1 square is 34: 1 more.", "Down 1 row is 43: 10 more."],
+     say="“A cube is 1. A rod is 10. Tiny moved 1, not 10.”", tools=[_b(33), _HS(21, 50, shade=[23, 33, 43])])
+_sup(L["wedo"][2], concrete=["Build 23. Add 1 rod: 33. Take 1 rod from 23: 13.", "Build 43. Take 1 rod: 33. So 10 more than 33 is 43.", "Build 73. Add 1 rod: 83."],
+     visual=["Draw a jump of +10 on a number line from 33 to 43.", "Read the jump backwards to find the start."],
+     say="“The start is missing. We undo the 10.”", tools=[_b(43), {"k": "numberline", "from": 0, "to": 90, "step": 10, "labels": "all", "jumps": [[33, 43, "+10"], [83, 73, "−10"]]}])
+_sup(L["wedo"][3], concrete=["Make 15 dh with a 10 dh coin and 5 dh coins.", "Take the 10 dh coin away: 5 dh left.", "Do the same for 22, 35 and 86."],
+     visual=["Draw each price as tens sticks and ones dots.", "Cross out 1 stick for each price."],
+     say="“10 dh less: take away 1 ten. The ones stay.”", tools=[{"k": "coins", "coins": [10, 5], "price": "15 dh"}, _HS(1, 90, shade=[5, 15, 12, 22, 25, 35, 76, 86])])
+_sup(L["youdo"][0], concrete=["Build 24. Take 1 rod: 14. Add 1 rod to 24: 34.", "Build 61. Take 1 rod: 51. Add 1 rod to 61: 71."],
+     visual=["Find 24 and 61 on the hundred square.", "Up 1 row for 10 less, down 1 row for 10 more."],
+     say="“Left is 10 less. Right is 10 more. The ones stay.”", tools=[_b(24), _HS(11, 80, shade=[14, 24, 34, 51, 61, 71])])
+_sup(L["youdo"][1], **_ml(45))
+_sup(L["youdo"][2], **_ml(47))
+_sup(L["youdo"][3], concrete=["Build 15 on a tens and ones mat.", "Add 1 rod to the tens side: 25.", "Build 72. Take 1 rod from the tens side: 62."],
+     visual=["Sketch the column: tens sticks over tens, ones dots over ones.", "Cross out or add 1 stick in the tens column."],
+     say="“The 10 is 1 ten and 0 ones. Only the tens digit changes.”", tools=[{"k": "pvchart", "cols": ["T", "O"], "digits": 15}, {"k": "column", "op": "-", "a": 72, "b": 10}])
+_sup(L["youdo"][4], concrete=["Build 16 with 1 rod and 6 cubes.", "Add 1 rod each time: 26, 36, 46, 56.", "The 6 cubes never move."],
+     visual=["Shade the 16 column on a hundred square.", "Read down: 16, 26, 36, 46, 56."],
+     say="“Each step down is 1 more ten. The 6 ones stay.”", tools=[_b(16), _HS(11, 60, hide=[26, 46], shade=[16, 36, 56])])
+_sup(L["youdo"][5], concrete=["Row 1: build 38. Add 1 rod: 48. Add 1 more rod: 58.", "Row 2: build 90. Take 1 rod: 80. Take 1 more rod: 70."],
+     visual=["Mark 38, 48, 58 on a 10s number line.", "Mark 90, 80, 70 with jumps back."],
+     say="“Find the middle number first. Then 1 more ten.”", tools=[_b(38), {"k": "numberline", "from": 30, "to": 90, "step": 10, "labels": "all", "jumps": [[38, 48, "+10"], [48, 58, "+10"], [90, 80, "−10"], [80, 70, "−10"]]}])
+_sup(L["youdo"][6], concrete=["Make Mo's 27 dh: two 10 dh coins, 7 ones.", "Kim: add one 10 dh coin: 37 dh.", "Jo: take one 10 dh coin away: 17 dh."],
+     visual=["Draw 3 bars: Kim, Mo, Jo.", "Kim's bar is 1 ten longer. Jo's bar is 1 ten shorter."],
+     say="“More is 1 more ten. Less is 1 less ten.”", tools=[{"k": "coins", "coins": [10, 10, 5, 1, 1], "price": "27 dh"}, _b(27)])
+_sup(L["youdo"][7], concrete=["Build 36: 3 rods, 6 cubes.", "Add 1 rod. Count: 46.", "Count from 36 to 40: only 4."],
+     visual=["Draw a number line 30 to 50.", "Jump +10 from 36: land on 46, not 40."],
+     say="“Add 1 rod. Keep the 6 ones.”", tools=[_b(36), {"k": "numberline", "from": 30, "to": 50, "labels": [30, 36, 40, 46, 50], "jumps": [[36, 46, "+10"]]}])
+_sup(L["exit"][0], concrete=["Build 13. Add 1 rod: 23.", "Build 81. Take 1 rod: 71."],
+     visual=["Find 13 on the hundred square. Down 1 row: 23.", "Find 81. Up 1 row: 71."],
+     say="“10 more: 1 more ten. 10 less: 1 less ten.”", tools=[_b(13), _HS(1, 90, shade=[13, 23, 71, 81])])
+_sup(L["exit"][1], concrete=["Build 56. Add 1 rod: 66. Take 2 rods: 46.", "Look at the cubes: always 6."],
+     visual=["Write 46, 56, 66 in a column.", "Circle the ones digit in each: 6, 6, 6."],
+     say="“We move only rods, so the ones digit stays the same.”", tools=[_b(56), _HS(41, 70, shade=[46, 56, 66])])
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we subtract 5 from 12.", steps=["Show 12: a full ten frame and 2.", "Take away the 2. Then take away 3 more.", "Write 7."],
+        point="12 − 5: take 2 to get to 10, then 3 more. 5 is 2 and 3.", ell="Frame: “12 − 5 = ___.”", tier2="Use 12 counters on two ten frames.",
+        watch="Counting 12 as the first number back (answer 8). Response: “Take away 1 counter for each count.”",
+        tools=[{"k": "tenframe", "count": 10, "count2": 2}, {"k": "numberline", "from": 0, "to": 12, "jumps": [[12, 10, "−2"], [10, 7, "−3"]]}],
+        support=dict(concrete=["Put 12 counters on two ten frames.", "Take 2 off the small frame.", "Take 3 off the full frame. Count: 7."],
+                     visual=["Draw a number line 0 to 12.", "Jump back 2 to 10, then 3 to 7."],
+                     say="“5 is 2 and 3. Back to 10, then 3 more.”", tools=[{"k": "tenframe", "count": 10, "count2": 2}, {"k": "numberline", "from": 0, "to": 12, "jumps": [[12, 10, "−2"], [10, 7, "−3"]]}])),
+    _gd(intro="In this box we count in 3s.", steps=["Point to 3, 6, 9.", "Count on 3 more: 10, 11, 12.", "Write 12."],
+        point="Each step is 3 more, so we count on 3 from 9.", ell="Count aloud together: “3, 6, 9, ___.”", tier2="Use cubes in towers of 3.",
+        watch="Writing 10 (1 more). Response: “We count in 3s. 9, then 3 more.”",
+        tools=[{"k": "numbertrack", "from": 0, "to": 12, "hide": [12], "marker": 9}],
+        support=dict(concrete=["Make 4 towers of 3 cubes.", "Count the towers: 3, 6, 9, 12."],
+                     visual=["Draw a number track 0 to 12.", "Jump 3 boxes each time from 0."],
+                     say="“Count in 3s: each jump is 3.”", tools=[{"k": "numbertrack", "from": 0, "to": 12, "hide": [12], "marker": 9}, {"k": "equalgroups", "groups": 4, "each": 3, "total": 12}])),
+    _gd(intro="In this box we compare the length of 2 pencils.", steps=["Look: both pencils start at the same place.", "Find the end that goes further.", "Circle B."],
+        point="Line up the starts. The one that goes further is longer.", ell="Frame: “Pencil ___ is longer.”", tier2="Line up 2 real pencils at one end.",
+        watch="Looking only at the tips. Response: “Both start at the same line. Which one goes further?”",
+        tools=[{"k": "unitmeasure", "mode": "length", "items": [{"name": "A", "len": 6, "color": "yellow"}, {"name": "B", "len": 9, "color": "yellow"}], "unit": "cubes"}],
+        support=dict(concrete=["Line up 2 real pencils on a desk edge.", "Point to the end that sticks out.", "Count cubes along each one."],
+                     visual=["Draw a start line.", "Draw A 6 cubes long, B 9 cubes long."],
+                     say="“Same start. B goes further, so B is longer.”", tools=[{"k": "unitmeasure", "mode": "length", "items": [{"name": "A", "len": 6, "color": "yellow"}, {"name": "B", "len": 9, "color": "yellow"}], "unit": "cubes", "units": True}])),
+    _gd(intro="In this box we add 8 and 7.", steps=["Show 8 on a ten frame.", "Move 2 from the 7 to make 10.", "10 and 5 is 15. Write 15."],
+        point="Make 10 first: 8 + 2 = 10, then 5 more. 7 is 2 and 5.", ell="Frame: “8 + 7 = ___.”", tier2="Use two ten frames and counters.",
+        watch="Answer 14 or 16 (counting on wrong). Response: “Fill the frame first. How many left over?”",
+        tools=[{"k": "tenframe", "count": 8, "count2": 7}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[8, 10, "+2"], [10, 15, "+5"]]}],
+        support=dict(concrete=["Put 8 red counters and 7 yellow on two ten frames.", "Move 2 yellow to fill the first frame.", "Count: 10 and 5 is 15."],
+                     visual=["Draw a number line 0 to 20.", "Jump from 8 to 10, then 5 more to 15."],
+                     say="“Make 10 first. 10 and 5 is 15.”", tools=[{"k": "tenframe", "count": 8, "count2": 7}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[8, 10, "+2"], [10, 15, "+5"]]}])),
+]

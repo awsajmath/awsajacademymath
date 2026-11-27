@@ -189,14 +189,14 @@ for p, g in zip(L["wedo"], [
         ell="Pre-teach “buys more” means add. Frame: “Kim has ___ pencils.”",
         tier2="Give hundreds counters: 4 and 5.",
         watch="Answering 9. Response: “9 hundreds. Write 900.”"),
-    _gd(intro="In this problem we write 4 number sentences from one bar.",
-        steps=["Find the whole: 80.", "Find the parts: 10 and 70.", "Write 2 additions.", "Write 2 subtractions: whole first."],
-        tools=[{"k": "barmodel", "mode": "partwhole", "whole": 80, "parts": [10, 70]}, {"k": "partwhole", "whole": 80, "parts": [10, 70]}],
-        point="One bar gives two additions and two subtractions, because the parts make the whole.", say="“Which is the whole? Which are the parts?”",
-        student="“The whole is 80. The parts are 10 and 70.”",
-        ell="Point to the whole, then each part, before speaking.",
-        tier2="Cover one part with a hand to show 80 − 10 = 70.",
-        watch="Writing 10 − 80. Response: “The whole comes first in a subtraction.”"),
+    _gd(intro="In this problem we find the missing part. The whole is 100.",
+        steps=["Point to the whole: 100. Point to the part: 70.", "Say the bond: 7 and 3 make 10.", "So 7 tens and 3 tens make 10 tens.", "Write 30."],
+        tools=[{"k": "partwhole", "whole": 100, "parts": [70, "?"], "answer": 30}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 70}],
+        point="A bond to 10 gives a bond to 100, because 10 tens is 100: 70 and 30 make 100.", say="“What goes with 7 to make 10? So what goes with 70 to make 100?”",
+        student="“The whole is 100. The parts are 70 and 30.”",
+        ell="Point to the whole, then each part, before speaking. Frame: “The other part is ___.”",
+        tier2="Ten frame with 7 tens counters: count the empty squares in tens.",
+        watch="Writing 3. Response: “3 what? 3 tens is 30.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we add tens: 4 tens + 3 tens.",
@@ -294,3 +294,108 @@ L["warm4"] = [
          slide="Is 7 odd or even?", strand="Odd and even", when="last week", calc=False),
 ]
 L["student_intro"] = "In this lesson we will use a number bond we know. We will add and subtract tens and hundreds."
+
+
+# ---------------- 26 Nov: visual / concrete support card on every problem, warm-up teacher wording + tools (def-only)
+from lessons import _gd as _gd_s
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add_support(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            g = p.get("guide") or ""
+            ng = type(g)(g + _gd_s(support=s))
+            if hasattr(g, "kw"): ng.kw = {**g.kw, "support": s}
+            p["guide"] = ng
+
+
+def WG(intro, steps, point, ell, tier2, watch, tools, support):
+    return _gd_s(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch, tools=tools, support=support)
+
+
+PV = lambda n, cols=("H", "T", "O"): {"k": "pvchart", "cols": list(cols), "digits": n}
+PWT = lambda whole, parts, ans=None: dict({"k": "partwhole", "whole": whole, "parts": parts}, **({"answer": ans} if ans is not None else {}))
+
+
+def _unit(a, b, op, unit, n):
+    """support: the ones bond, then the same picture in tens or hundreds counters."""
+    r = a + b if op == "+" else a - b
+    act = "Put" if op == "+" else "Take away"
+    big = lambda x: x * n
+    return S([f"Make {a} {op} {b} with 1 counters: {r}.", f"Swap every counter for a {n} counter. Same picture.",
+              f"Count in {unit}: {r} {unit} is {big(r)}."],
+             [f"Draw {a} circles and label each “{n}”.", f"{act} {b} more circles." if op == "+" else f"Cross out {b} circles.",
+              f"Write {big(a)} {op} {big(b)} = {big(r)}."],
+             f"“{a} {op} {b} = {r}. Only the unit changed, so {big(a)} {op} {big(b)} = {big(r)}.”",
+             [PV(big(r)) if op == "+" else PV(big(a)), PWT(big(r) if op == "+" else big(a), [big(a), big(b)] if op == "+" else [big(b), "?"], None if op == "+" else big(r))])
+
+
+_add_support(L, {
+    "prereq": [S(["Fill a ten frame with 10 counters.", "Take 7 away.", "Count the counters left: 3."], ["Draw a ten frame. Cross out 7.", "Count the squares with no cross: 3."],
+                 "“7 and 3 make 10, so 10 − 7 = 3.”", [{"k": "tenframe", "count": 10}]),
+               S(["Take 8 counters.", "Put 5 in one part circle.", "Put the rest in the other part: 3."], ["Draw 8 dots. Ring 5.", "Count the dots not ringed: 3."],
+                 "“The parts make the whole. 5 and 3 make 8.”", [PWT(8, [5, "?"], 3)]),
+               S(["Take 4 bundles of 10 straws.", "Count them in tens: 10, 20, 30, 40."], ["Draw 4 sticks for 4 tens.", "Write 40 under them."],
+                 "“Each bundle is 10. 4 tens is 40.”", [{"k": "bundles", "tens": 4, "ones": 0}])],
+    "ido": [_unit(5, 2, "+", "tens", 10),
+            S(["Build 2 + 4 with 1 counters: 6.", "Swap for tens counters: 20 + 40 = 60.", "Swap for hundreds counters: 200 + 400 = 600."],
+              ["Draw 3 part-whole models.", "Write 6, 60 and 600 in the wholes."], "“2 + 4 = 6 is inside all three. Only the unit changes.”",
+              [PWT("?", [20, 40], 60), PWT("?", [200, 400], 600)])],
+    "wedo": [_unit(3, 1, "+", "hundreds", 100), _unit(9, 2, "-", "tens", 10),
+             S(["Take 4 hundreds counters and 5 hundreds counters.", "Push them together.", "Count in hundreds: 900."],
+               ["Bar model: 400 and 500 make the whole.", "Write 900 in the whole."], "“Kim gets more, so we find the whole. 4 + 5 = 9, so 9 hundreds.”",
+               [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [400, 500], "answer": 900, "unit": "pencils"}]),
+             S(["Put 7 tens counters in a ten frame (each square is 10).", "Count the empty squares: 3.", "3 tens is 30."],
+               ["Draw a ten frame. Shade 7 squares. Label each 10.", "Count the empty squares in tens: 30."], "“7 and 3 make 10, so 70 and 30 make 100.”",
+               [PWT(100, [70, "?"], 30), {"k": "tenframe", "count": 7}])],
+    "youdo": [_unit(4, 3, "+", "tens", 10), _unit(2, 5, "+", "hundreds", 100), _unit(8, 5, "-", "hundreds", 100),
+              S(["Ten frame of tens counters: fill 6. Count the gaps in tens: 40.", "Take 9 tens counters. Move 2 aside. Count the rest: 70."],
+                ["Draw 10 sticks. Ring 6. Count the rest: 4 tens.", "Draw 9 sticks. Ring 2. Count the rest: 7 tens."], "“6 and 4 make 10, so 60 and 40 make 100.”",
+                [PWT(100, [60, "?"], 40), PWT(90, [20, "?"], 70)]),
+              S(["Take 2 tens counters and 4 tens counters: 60.", "Cover the 2 tens: 4 tens are left."], ["Draw the bar: 20 and 40 under 60.", "Write 20 + 40 = 60 and 60 − 20 = 40."],
+                "“The parts make the whole. Take a part away and the other part is left.”", [{"k": "barmodel", "mode": "partwhole", "whole": 60, "parts": [20, 40]}]),
+              S(["Take 7 hundreds counters. Move 3 aside. Count the rest: 400.", "Take 9 hundreds counters. Leave 6. How many did you take? 300."],
+                ["Part-whole: 700 with 300 and ?.", "Part-whole: 900 with 600 and ?."], "“4 and 3 make 7, so 400 and 300 make 700.”",
+                [PWT(700, ["?", 300], 400), PWT(900, [600, "?"], 300)]),
+              S(["Take 7 tens counters.", "Split them into 2 groups. Count each group in tens.", "Split again a new way."],
+                ["Draw 7 sticks. Draw a line to split them.", "Write each split: 10 + 60, 20 + 50, 30 + 40."], "“Every bond to 7 gives a way to make 70.”",
+                [PWT(70, ["?", "?"]), PV(70)]),
+              S(["Make 4 hundreds counters for the girls.", "Make 4 hundreds and 1 more hundred for the boys: 500.", "Put all together: 900."],
+                ["Draw 2 bars: girls 400, boys 400 and 100.", "Add the bars: 400 + 500 = 900."], "“First find the boys. Then add both groups.”",
+                [{"k": "barmodel", "mode": "compare", "bars": [{"label": "girls", "value": 400}, {"label": "boys", "value": 500}], "diff": 100},
+                 {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [400, 500], "answer": 900}])],
+    "exit": [_unit(7, 2, "+", "hundreds", 100),
+             S(["Build 30 with 3 tens counters and 5 with 5 ones counters.", "Count: 35, not 80.", "Swap the 5 ones for 5 tens: 80."],
+               ["Draw 3 sticks and 5 dots: 35.", "Draw 3 sticks and 5 sticks: 80."], "“To make 8 tens, both numbers must be tens: 30 + 50.”",
+               [PV(35, ("T", "O")), PV(80, ("T", "O"))])],
+})
+
+L["warm4_guides"] = [
+    _gd_s(intro="In this box we multiply: 3 groups of 5.", steps=["Make 3 groups of 5.", "Count in 5s: 5, 10, 15.", "Write 15."],
+          point="3 × 5 means 3 equal groups of 5, so we count in 5s three times.", ell="Frame: “3 groups of 5 is ___.”", tier2="Show 5 fingers 3 times.",
+          watch="Writing 8 (adding). Response: “× means groups of. 3 groups of 5.”", tools=[{"k": "equalgroups", "groups": 3, "each": 5, "total": 15}],
+          support=S(["Make 3 cups with 5 counters in each.", "Count in 5s: 5, 10, 15."], ["Draw 3 rings of 5 dots.", "Write 5, 10, 15 under them."],
+                    "“3 equal groups of 5 is 15.”", [{"k": "array", "rows": 3, "cols": 5}])),
+    _gd_s(intro="In this box we count money.", steps=["Start with the 10 dh coins: 10, 20.", "Count on 5: 25.", "Count on 1: 26."],
+          point="Start with the biggest coins so the counting is short.", ell="Frame: “There are ___ dirhams.”", tier2="Use real or picture coins.",
+          watch="Writing 4 (the coins). Response: “Count what each coin is worth.”", tools=[{"k": "coins", "coins": [10, 10, 5, 1]}],
+          support=S(["Lay out 10 dh, 10 dh, 5 dh and 1 dh coins.", "Touch and count on: 10, 20, 25, 26."], ["Number line from 0: jump 10, 10, 5, 1."],
+                    "“We count the value of each coin.”", [{"k": "coins", "coins": [10, 10, 5, 1]}, {"k": "numberline", "from": 0, "to": 30, "step": 1, "labels": [0, 10, 20, 25, 26, 30], "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 25, "+5"], [25, 26, "+1"]]}])),
+    _gd_s(intro="In this box we name the shaded fraction.", steps=["Count the equal parts: 4.", "Count the shaded parts: 1.", "Circle 1 quarter."],
+          point="The bar is split into 4 equal parts and 1 is shaded, so it is 1 quarter.", ell="Frame: “1 of 4 equal parts is shaded.”", tier2="Fold a paper strip into 4.",
+          watch="Circling 1 half. Response: “How many equal parts? 4.”", tools=[{"k": "fractionbar", "den": 4, "shaded": 1}],
+          support=S(["Fold a paper strip in half, then in half again: 4 equal parts.", "Color 1 part."], ["Draw a bar with 4 equal parts. Shade 1."],
+                    "“4 equal parts are quarters. 1 is shaded: 1 quarter.”", [{"k": "fractionbar", "den": 4, "shaded": 1}])),
+    _gd_s(intro="In this box we find if 7 is odd or even.", steps=["Make pairs with the dots.", "1 dot has no pair.", "Circle odd."],
+          point="Even numbers make pairs with none left over. 7 has 1 left over, so it is odd.", ell="Frame: “7 is odd because 1 is left over.”", tier2="Pair 7 cubes.",
+          watch="Circling even. Response: “Does every dot have a partner?”", tools=[{"k": "counters", "n": 7, "rows": 2}],
+          support=S(["Take 7 cubes. Make pairs.", "1 cube has no partner: odd."], ["Draw 7 dots in 2 rows.", "Ring the pairs. 1 is left."],
+                    "“If one is left over, the number is odd.”", [{"k": "counters", "n": 7, "rows": 2}])),
+]

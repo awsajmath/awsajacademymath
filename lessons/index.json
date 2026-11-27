@@ -791,7 +791,8 @@
    "title": "Make decisions",
    "path": "lessons/g2-make-decisions/",
    "sheet": "lessons/g2-make-decisions/sheet.pdf",
-   "slides": 16,
+   "extra": "lessons/g2-make-decisions/extra.pdf",
+   "slides": 22,
    "wrm": "WRM Year 3 · Autumn Block 2 · Step 22",
    "ccss": "2.NBT.B.5, 2.NBT.B.7"
   },
