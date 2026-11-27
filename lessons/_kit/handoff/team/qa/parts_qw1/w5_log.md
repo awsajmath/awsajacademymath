@@ -49,3 +49,33 @@
 - [layout-fill] You Do 1 cookies and Check A stars print small -> left (readable, no FAIL)
 - [other] ccss empty (halving is not a K standard) -> left
 - render: audit 0 missing, check_layout 0 FAIL, 4 pages + Extra 2
+
+## K_Heavier_and_lighter
+- [repeat] exit 1 (apple vs sweet, apple side down) was I Do 1 -> exit 1 "The bucket side went down" (bucket vs ball: heavier); notes updated
+- [teacher-notes] exit 1 Point was bare ("Down is heavier.") -> says why (the heavier side pulls down)
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (balance scale with picture kinds standing in for the problem's objects on the same sides; compare mats, hundred square window 41 to 50, dot cards for 2 + 2); exits got tools
+- [practice-level] warm-up: 2 + 2, after 49, 6 − 1, difference 7 and 4 -> within 10, PK / early K
+- [omission] We Do 3 and We Do 4 are slides only (Extra Practice PDF full) -> left: renderer Extra cap
+- [layout-fill] I Do 1 to 3 balances print small in the half-width cells (choice tiles take the height) -> left (no FAIL; slides show them big)
+- render: audit 0 missing, check_layout 0 FAIL, 4 pages + Extra 2
+
+## K_Make_equal_groups_grouping
+- [layout-overflow] page 1 overflow 5.3 mm (Check B and C below the page body; pages FAIL) before any change -> Check A "Count in 2s" written as "2, 4, 6," over its box (no full-width track row), Check B now "How many in each group?" (3 rings of 3: 3) with its box; 0 FAIL
+- [repeat] exit 1 "8 counters, groups of 2" repeated I Do (8 balls in 2s) and You Do 8 (Tiny, 8 in 2s) -> "15 counters. Circle groups of 5." (3); notes and guide Exit updated
+- [omission] We Do 4 (20 in groups of 5) is slides only (Extra Practice PDF full) -> left: renderer Extra cap
+- [support] support cards on 20 problems + 4 warm4_guides (plain _gd strings: card appended); tools preloaded (equal groups with each problem's groups and size, ten frames for groups of 10, 2s jumps on the number line); exits got tools
+- [practice-level] warm-up: count 9, circle, 14 or 11, after 89 -> PK / K level
+- [other] ccss empty (grouping is not a K standard) -> left
+- render: audit 0 missing, check_layout 0 FAIL, 4 pages + Extra 2
+
+## All w5 lessons (coordinator note, 27 Nov)
+- [teacher-notes] steps written as one "1. ... 2. ..." string or as list items starting "1. ", "2. " (player double-numbers / splits them) -> plain Python lists with no leading numbers in k_add_by_counting_on_within_20, k_compare_capacity, k_count_in_coins, k_find_a_half_of_a_quantity, k_make_equal_groups_grouping, k_near_doubles, k_part_whole_model, k_recognise_equal_groups, k_subtract_ones_using_number_bonds, k_the_number_line_to_100 (answers like "7. 6 + 7 = 13." kept)
+
+## K_Near_doubles
+- [repeat] You Do repeated I Do / We Do facts (2 + 3, 4 + 5, 5 + 6) -> You Do 2 now 3 + 2 (hands), You Do 3 5 + 4, You Do 4 8 + 9, You Do 6 7 + 6; notes follow
+- [repeat] exit 2 "11 is double 5 and 1 more" was I Do 2 (5 + 6) -> "Is it true? 10 is double 4 and 1 more" (False: 9); notes and guide Exit updated
+- [teacher-notes] note() numbered You Do steps itself ("1. ...") -> plain list (player numbers them)
+- [support] support cards on 20 problems + 4 warm4_guides (plain _gd strings: card appended); tools preloaded (counters in 2 rows of the problem's numbers, domino dot cards with its parts, ten frames for totals over 10, number tracks with the marker and hidden answer)
+- [practice-level] warm-up: count 8, circle, after 89, 15 or 51 -> no operations, K level
+- [omission] We Do 4 (circle the near double) is slides only (Extra Practice PDF full) -> left: renderer Extra cap
+- render: audit 0 missing, check_layout 0 FAIL, 4 pages + Extra 2
