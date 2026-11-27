@@ -132,9 +132,9 @@ L["guide"] = {
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: point along a 0 to 20 number track for order; say the number word together, then find it; trace each shape with a finger; line up real pencils or cube towers to compare.")
 for p, g in zip(L["prereq"], [
-    _gd(point="Count a group one by one.", say="“Touch and count.”", ell="Frame: “There are ___ counters.” Choral, then partner.",
+    _gd(point="Touch each counter once and say one number for each; the last number we say is how many.", say="“Touch and count.”", ell="Frame: “There are ___ counters.” Choral, then partner.",
         tier2="Give 6 real counters to slide as they count.", watch="Counting a counter twice. Response: “Touch each one once.”"),
-    _gd(point="Count one part of a group.", say="“How many are yellow?”", ell="Point to yellow, say “yellow”, students repeat.",
+    _gd(point="The yellow counters are one part of the group, so we count only them.", say="“How many are yellow?”", ell="Point to yellow, say “yellow”, students repeat.",
         tier2="Cover the red with a card.", watch="Counting all 7. Response: “Only the yellow. Touch the yellow.”"),
     _gd(point="Two parts join to make the whole (Step 1).", say="“4 is a part. 3 is a part. What is the whole?”", ell="Frame: “The whole is ___.” Sweep both hands round all the counters.",
         tier2="Count the red, then keep counting the yellow: 5, 6, 7.", watch="Writing 4 or 3. Response: “The whole is all of them. Count them all.”",
@@ -195,7 +195,7 @@ for p, g in zip(L["youdo"], [
         reveals="Knows the whole is the biggest. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(point="Read a model and say the stem.", reveals="Finds the whole (8) from parts 3 and 5.", ell="Read the question aloud; point to the parts and the whole.",
+    _gd(point="The whole is both parts together: 3 and 5 make 8.", reveals="Finds the whole (8) from parts 3 and 5.", ell="Read the question aloud; point to the parts and the whole.",
         tier2="Read aloud; allow counters.", watch="Writing 3 or 5 as the whole. Note it; do not correct during the exit ticket."),
     _gd(point="Split one whole 2 ways.", reveals="Finds more than one split of 6 (1 and 5, 4 and 2, 6 and 0).", ell="Teach “different” before they start: 2 models that are not the same.",
         tier2="Read aloud; allow 6 counters.", watch="Same split twice, or parts that do not make 6. Note it for tomorrow."),
@@ -244,11 +244,11 @@ big_boxes(L)
 for k, i in [("wedo", 0), ("wedo", 2), ("youdo", 1), ("youdo", 2), ("youdo", 3), ("youdo", 4), ("youdo", 5), ("exit", 0)]:
     L[k][i]["work"] = ""
     L[k][i]["prompt"] = L[k][i]["prompt"].replace("Complete the model and the sentences.", "Write the whole in the circle.")
-for k, i, w, a, b in [("wedo", 2, 8, 7, 1), ("youdo", 4, None, 5, 4), ("youdo", 5, None, 4, 4), ("exit", 0, None, 3, 5)]:
-    L[k][i]["svg"] = pwm(w, a, b, orient="up" if (k, i) in (("wedo", 2), ("youdo", 4)) else "down", hl=(k, i) == ("wedo", 2), write=w is None)
-L["wedo"][2].update(work=f'<p class="frame">Whole: {BOX}</p>', prompt="Where is the whole now? Write it.")
+for k, i, w, a, b in [("wedo", 2, None, 7, 1), ("youdo", 4, None, 5, 4), ("youdo", 5, None, 4, 4), ("exit", 0, None, 3, 5)]:
+    L[k][i]["svg"] = pwm(w, a, b, orient="up" if (k, i) in (("wedo", 2), ("youdo", 4)) else "down", write=w is None)
+L["wedo"][2].update(work=f'<p class="frame">Whole: {BOX}</p>', prompt="The whole is at the bottom. Write it.")
 L["youdo"][0]["work"] = f'<p class="frame">{BOX} bees. {BOX} ant.</p>'
-L["wedo"][1]["work"] = yes_no()
+L["wedo"][1].update(work=yes_no(), prompt="Tiny says: “The whole is always on top.” Is Tiny right? Circle Yes or No.")
 L["youdo"][7]["work"] = yes_no()
 L["ido"][1].update(prompt="7 cubes. Show 2 ways.", svg=svg.side_by_side(pwm(7, 1, 6, r=40), pwm(7, 5, 2, r=40), gap=40),
                    work=f'<p class="frame">The whole is always {BOX}.</p>', a="1 and 6, 5 and 2. The whole is always 7.")
@@ -261,3 +261,88 @@ L["ido"].pop(1)  # 7 cubes in different ways: the parts change, the whole stays 
 L["youdo"][0].update(prompt="5 bees and 1 ant. Write the whole in the circle.", work="", a="The whole is 6 (5 is a part, 1 is a part).")
 L["youdo"].pop(5); L["youdo"].pop(2)  # 6 You Do: Extra Practice stays at 2 pages
 L["youdo"].pop(4)  # 5 You Do: Extra Practice stays at 2 pages (splitting in 3 ways is in We Do discussion)
+
+from lessons import _gd
+# ---------- 26 Nov (Tim 1, 2, 3, 9): Visual / concrete support card on every problem, warm-up guides, pre-loaded tools ----------
+def S(concrete, visual, say, tools, ideas=None, ptools=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    if ptools: d["_ptools"] = ptools
+    return d
+
+
+def add_support(L, cards):
+    """these notes are plain _gd strings: the card is appended; _ptools adds a Tools row first if the note has none."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+        for p, c in zip(L[sec], lst):
+            c = dict(c); g = p.get("guide", "")
+            pt = c.pop("_ptools", None)
+            if pt and not g.startswith('<div class="gtools"'):
+                g = _gd(tools=pt) + g
+            p["guide"] = g + _gd(support=c)
+
+
+def WG(intro, steps, point, ell, tier2, watch, tools, support):
+    return _gd(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch, tools=tools, support=support)
+
+
+
+def MAT(w, a, b, things="counters"):
+    """hands-on with a paper part-whole mat (3 circles), and a drawn model."""
+    return ([f"Put {w} {things} in the whole circle of a paper part-whole mat.", f"Move {a} to one part circle and {b} to the other.",
+             f"Slide them all back: still {w}. The parts join to make the whole."],
+            ["Draw 3 circles joined by 2 lines.", f"Draw {a} dots in one part and {b} dots in the other.", f"Draw all {w} in the whole and count them."])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Give 6 counters in a row.", "Slide each one across as you count.", "Say the last number: 6."], ["Draw 6 dots.", "Number them 1 to 6."], "“The last number tells how many.”",
+          [{"k": "counters", "n": 6, "rows": 6}]),
+        S(["Make the row: 4 red and 3 yellow counters.", "Cover the red with a card.", "Count only the yellow: 3."], ["Draw the row.", "Ring the yellow dots.", "Count the ringed dots: 3."],
+          "“Yellow is one part. Count just that part.”", [{"k": "counters", "n": 7, "rows": 7}]),
+        S(*MAT(7, 4, 3), "“4 is a part. 3 is a part. The whole is 7.”", [PW(7, 4, 3)]),
+    ],
+    "ido": [S(*MAT(5, 3, 2, "toy animals"), "“The dogs are a part. The cats are a part. All 5 animals are the whole.”", [PW(5, 3, 2), {"k": "objects", "items": [{"kind": "teddy", "n": 3}, {"kind": "fish", "n": 2}]}])],
+    "wedo": [
+        S(*MAT(6, 2, 4), "“2 and 4 make the whole, 6.”", [PW(6, 2, 4)]),
+        S(["Lay a paper mat with the whole on the left side.", "Put 4 and 1 counters in the parts, 5 in the whole.", "Turn the mat around: the whole is still the circle both lines join."],
+          ["Draw the model turned on its side.", "Trace both lines with a finger to where they meet.", "Ring that circle: the whole."], "“The whole is not always on top. Tiny is wrong.”", [PW(5, 4, 1)]),
+        S(*MAT(8, 7, 1), "“The lines join at the bottom: that is the whole, 8.”", [PW(8, 7, 1)]),
+    ],
+    "youdo": [
+        S(*MAT(6, 5, 1, "bug pictures (or counters)"), "“5 bees and 1 ant: 6 bugs altogether.”", [PW(6, 5, 1), {"k": "counters", "n": 6}]),
+        S(*MAT(3, 1, 2), "“1 and 2 make 3.”", [PW(3, 1, 2)]),
+        S(*MAT(8, 2, 6), "“The whole is on the side: 8.”", [PW(8, 2, 6)]),
+        S(*MAT(9, 5, 4), "“5 and 4 make 9. The whole is at the bottom.”", [PW(9, 5, 4), {"k": "tenframe", "count": 9, "frames": 1}]),
+        S(["Put 7 counters in one part and 2 in the other.", "Slide them into the whole: 9, not 5.", "A part can not be bigger than the whole."], ["Draw 7 dots and 2 dots in the parts.", "Count all: 9.", "Circle No."],
+          "“Tiny is wrong. The whole is all of it: 9.”", [PW(9, 7, 2)]),
+    ],
+    "exit": [
+        S(MAT(8, 3, 5)[0] + ["(Reteach after the exit ticket.)"], MAT(8, 3, 5)[1], "“3 and 5 make 8.”", [PW(8, 3, 5)]),
+        S(["Put 6 counters in the whole.", "Move 2 to one part.", "The rest go in the other part: 4. (Reteach after the exit ticket.)"], ["Draw 6 dots.", "Ring 2.", "Count the dots not ringed: 4."],
+          "“2 and 4 make 6, so the other part is 4.”", [PW(6, 2, 4)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count the stars.", steps=["Touch each star once.", "Say one number for each.", "Write 6."], point="Each star gets one number. The last number tells how many.",
+        ell="Frame: “There are ___ stars.”", tier2="Cross out each star as you count.", watch="Counting a star twice. Response: “Touch each one once.”",
+        tools=[{"k": "objects", "kind": "star", "n": 6, "color": "yellow"}],
+        support=S(["Put 6 counters in 2 rows of 3.", "Touch and count each."], ["Draw 6 dots.", "Number them 1 to 6."], "“The last number tells how many.”", [{"k": "counters", "n": 6, "rows": 3}])),
+    _gd(intro="In this box we find the triangle.", steps=["Look at the 3 shapes.", "Count the sides.", "Circle the shape with 3 sides."], point="A triangle has 3 straight sides and 3 corners.",
+        ell="Frame: “It is a triangle.”", tier2="Trace each shape with a finger.", watch="Circling the square. Response: “Count the sides.”",
+        tools=[{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["sides"]}],
+        support=S(["Hold a square, a triangle and a circle tile.", "Count the sides of each.", "Hold up the one with 3."], ["Draw the 3 shapes.", "Dot each corner: 3 dots is the triangle."],
+                  "“3 sides, 3 corners: a triangle.”", [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["sides"]}])),
+    _gd(intro="In this box we find what comes after 7.", steps=["Read 5, 6, 7.", "Say the next number: 8.", "Circle 8."], point="Counting on, each number is 1 more: after 7 comes 8.",
+        ell="Frame: “After 7 comes ___.”", tier2="Count on fingers from 5.", watch="Circling 9 (skipped 8). Response: “Say 5, 6, 7 and the next one.”",
+        tools=[{"k": "numbertrack", "from": 1, "to": 10, "marker": 7, "hide": [8]}],
+        support=S(["Stand on 5 on a floor track.", "Step and say 6, 7, 8."], ["Draw boxes 5, 6, 7 and an empty box.", "Write 8."], "“7 and 1 more is 8.”",
+                  [{"k": "numbertrack", "from": 1, "to": 10, "marker": 7, "hide": [8]}])),
+    _gd(intro="In this box we find the longer line.", steps=["Look at the left ends: they line up.", "See which line goes further.", "Circle the top line."], point="When the ends line up, the line that goes further is longer.",
+        ell="Frame: “The top line is longer.”", tier2="Lay a cube train along each line.", watch="Circling the short line. Response: “Which goes further?”",
+        tools=[{"k": "unitmeasure", "items": [{"name": "top line", "len": 10, "color": "red"}, {"name": "bottom line", "len": 5, "color": "blue"}], "unit": "cubes"}],
+        support=S(["Lay 2 strings: one long, one short, ends lined up.", "Run a finger along each.", "The one that goes further is longer."], ["Draw 2 lines with the ends lined up.", "Lay cubes along each and count: 10 and 5."],
+                  "“10 cubes is longer than 5 cubes.”", [{"k": "unitmeasure", "items": [{"name": "top line", "len": 10, "color": "red"}, {"name": "bottom line", "len": 5, "color": "blue"}], "unit": "cubes"}])),
+]

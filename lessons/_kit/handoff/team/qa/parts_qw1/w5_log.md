@@ -79,3 +79,18 @@
 - [practice-level] warm-up: count 8, circle, after 89, 15 or 51 -> no operations, K level
 - [omission] We Do 4 (circle the near double) is slides only (Extra Practice PDF full) -> left: renderer Extra cap
 - render: audit 0 missing, check_layout 0 FAIL, 4 pages + Extra 2
+
+## K_Part_whole_model
+- [unanswerable] We Do 3 "Where is the whole now? Write it." printed the whole (8) already filled and ringed, so the answer was given -> whole circle left blank ("The whole is at the bottom. Write it.", parts 7 and 1: 8)
+- [wording-sped-ell] We Do 2 asked 2 questions ("Tiny says the whole is always on top. Where is the whole?") with Yes / No boxes -> "Tiny says: “The whole is always on top.” Is Tiny right? Circle Yes or No."
+- [teacher-notes] Check A, Check B, exit 1 Points were labels ("Count a group one by one.") -> say why (last number is how many; yellow is one part; both parts make the whole)
+- [support] support cards on 12 problems + 4 warm4_guides (plain _gd strings: card appended); tools already pre-loaded (part-whole with the problem's whole and parts)
+- [practice-level] warm-up: count 6, triangle, after 7, longer line -> no operations, PK / K
+- render: audit 0 missing, check_layout 0 FAIL, 4 pages + Extra 1
+
+## K_Recognise_equal_groups
+- [repeat] exit 2 "2 equal groups of 5" repeated You Do 8 (2 hands, 2 groups of 5); exit 1 (3, 3, 4) was close to We Do 2 (3, 4, 3) -> exit 1 plates 5, 4, 5 (No), exit 2 rings of 4 and 4 (2 equal groups of 4); notes and guide Exit updated
+- [teacher-notes] 6 Points were bare counts ("5, 5, 5: equal.", "3 rings of 3.") -> say why (same number in every group)
+- [support] support cards on 20 problems + 4 warm4_guides (plain _gd strings: card appended); tools preloaded (equal groups with the problem's groups and size; counters for unequal sets; compare mats); exits got tools
+- [practice-level] warm-up: 5s to 20, 4 + 4, circle, 12 or 21 -> within 10, K level
+- render: audit 0 missing, check_layout 0 FAIL, 4 pages + Extra 2

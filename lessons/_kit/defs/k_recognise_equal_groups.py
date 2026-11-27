@@ -79,8 +79,8 @@ L = dict(
         dict(stars=3, prompt="2 hands. Tiny says: “2 equal groups of 5.” Circle True or False.", svg=hands(2, s=0.8), work=TF, a="True. Each hand has 5 fingers."),
     ],
     exit=[
-        dict(wide=True, prompt="Are the groups equal? Circle Yes or No.", svg=plates([3, 3, 4], s=40), work=YN, a="No"),
-        dict(wide=True, prompt="Complete.", svg=ring_rows([5, 5], "ball", s=50), work=EQ(), a="2 equal groups of 5"),
+        dict(wide=True, prompt="Are the groups equal? Circle Yes or No.", svg=plates([5, 4, 5], s=36), work=YN, a="No"),
+        dict(wide=True, prompt="Complete.", svg=ring_rows([4, 4], "ball", s=50), work=EQ(), a="2 equal groups of 4"),
     ],
 )
 
@@ -106,7 +106,7 @@ L["guide"] = guide(
     stuck="Use 3 groups of 2 real counters first, then return to the picture.",
     indep="Check every student's first ★ problem within 2 minutes. Counters on the tables. Read each problem aloud.",
     skip="Protect: count each group and say equal or unequal. Leave the “look different” and Tiny problems until counting groups is secure.",
-    exits=["3, 3, 4: unequal: counts each group.", "2 equal groups of 5: describes equal groups."],
+    exits=["5, 4, 5: unequal: counts each group.", "2 equal groups of 4: describes equal groups."],
     show="Show 3 plates of 4 in different patterns. Tiny says they are not equal. “Is Tiny right? Count them.” (No.)",
     stems="“There are ___ equal groups of ___.” “They are equal because each group has the same number.” “They are unequal because ___ has more.”",
     support="Counters, paper plates or pots, cubes, mini whiteboards.",
@@ -141,7 +141,7 @@ fin(L, {
     "wedo": [
         N("In this problem we describe equal groups.", "4 rings, 2 in each: 4 equal groups of 2.", ["Count the rings: 4.", "Count in 1 ring: 2.", "Write 4 and 2."],
           "Partner A counts rings; B counts in a ring.", "Cover all rings but one.", "Writing 8. Response: “How many groups?”", tools=[EQG(4, 2, "balls")]),
-        N("In this problem we check equal.", "3, 4, 3: not all the same, so No.", ["Count each ring.", "One has 4.", "Circle No."], "Frame: “They are unequal because one has 4.”",
+        N("In this problem we check equal.", "3, 4, 3: equal groups need the same number in each, so No.", ["Count each ring.", "One has 4.", "Circle No."], "Frame: “They are unequal because one has 4.”",
           "Real apples or counters.", "Circling Yes. Response: “Count the middle ring.”", tools=[CNT(10)]),
         N("In this problem we check Tiny.", "Each plate has 4, so they are equal. Tiny is wrong.", ["Count each plate.", "4, 4, 4.", "Circle False."],
           "Frame: “Tiny is wrong. Each plate has 4.”", "Move the counters into rows.", "Circling True. Response: “Did you count?”", tools=[EQG(3, 4)]),
@@ -149,11 +149,11 @@ fin(L, {
           "Frame: “Now there are 3 equal groups of 3.”", "Real counters to add.", "Drawing on a plate with 3. Response: “Which plate has fewer?”", tools=[EQG(3, 3)]),
     ],
     "youdo": [
-        N("In this problem we check equal.", "5, 5, 5: equal.", ["Count each plate.", "All 5: Yes."], "Frame: “They are equal.”", "Counters.",
+        N("In this problem we check equal.", "Every plate has 5, the same number, so the groups are equal.", ["Count each plate.", "All 5: Yes."], "Frame: “They are equal.”", "Counters.",
           "Circling No. Response: “Count each plate.”", tell="“Count every plate.”", tools=[EQG(3, 5)]),
-        N("In this problem we describe groups.", "3 rings of 3.", ["Count the rings.", "Count in 1 ring.", "Write 3 and 3."], "Frame: “3 equal groups of 3.”",
+        N("In this problem we describe groups.", "3 rings, each with the same number (3): 3 equal groups of 3.", ["Count the rings.", "Count in 1 ring.", "Write 3 and 3."], "Frame: “3 equal groups of 3.”",
           "Cover all rings but one.", "Writing 9. Response: “How many groups?”", tell="“Count the rings first.”", tools=[EQG(3, 3, "stars")]),
-        N("In this problem we check equal.", "2, 2, 3: No.", ["Count each ring.", "One has 3.", "Circle No."], "Frame: “They are unequal.”", "Counters.",
+        N("In this problem we check equal.", "2, 2, 3: one ring has a different number, so the groups are not equal.", ["Count each ring.", "One has 3.", "Circle No."], "Frame: “They are unequal.”", "Counters.",
           "Circling Yes. Response: “Count the last ring.”", tell="“Count every group.”", tools=[CNT(7)]),
         N("In this problem we describe groups.", "★★ 5 plates of 4.", ["Count the plates: 5.", "Count on 1 plate: 4.", "Write 5 and 4."],
           "Frame: “5 equal groups of 4.”", "Touch each plate.", "Writing 4 and 5. Response: “Groups first.”", tell="“How many plates? How many on each?”", tools=[EQG(5, 4)]),
@@ -169,10 +169,105 @@ fin(L, {
           tools=[{"k": "fingers", "n": 10}]),
     ],
     "exit": [
-        N("In this problem we check equal.", "3, 3, 4: No.", ["Count each plate.", "Circle."], "Read the problem aloud.", "No prompting.",
+        N("In this problem we check equal.", "5, 4, 5: the middle plate has 4, not the same number, so No.", ["Count each plate.", "Circle."], "Read the problem aloud.", "No prompting.",
           "Circling Yes. Note it for tomorrow.", reveals="No. Counts each group."),
-        N("In this problem we describe groups.", "2 equal groups of 5.", ["Count the rings.", "Count in 1 ring."], "Read the problem aloud.", "No prompting.",
-          "Writing 10. Note it for tomorrow.", reveals="2 equal groups of 5. Uses the stem."),
+        N("In this problem we describe groups.", "2 rings with 4 in each: the same number, so 2 equal groups of 4.", ["Count the rings.", "Count in 1 ring."], "Read the problem aloud.", "No prompting.",
+          "Writing 8. Note it for tomorrow.", reveals="2 equal groups of 4. Uses the stem."),
     ],
 })
 wide3(L)
+
+from lessons import _gd
+# ---------- 26 Nov (Tim 1, 2, 3, 9): Visual / concrete support card on every problem, warm-up guides, pre-loaded tools ----------
+def S(concrete, visual, say, tools, ideas=None, ptools=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    if ptools: d["_ptools"] = ptools
+    return d
+
+
+def add_support(L, cards):
+    """these notes are plain _gd strings: the card is appended; _ptools adds a Tools row first if the note has none."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+        for p, c in zip(L[sec], lst):
+            c = dict(c); g = p.get("guide", "")
+            pt = c.pop("_ptools", None)
+            if pt and not g.startswith('<div class="gtools"'):
+                g = _gd(tools=pt) + g
+            p["guide"] = g + _gd(support=c)
+
+
+def WG(intro, steps, point, ell, tier2, watch, tools, support):
+    return _gd(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch, tools=tools, support=support)
+
+
+
+def PL(ns, thing="counters"):
+    """hands-on: real plates; picture: count and write under each group."""
+    n = len(ns)
+    same = len(set(ns)) == 1
+    return ([f"Put {n} paper plates out. Put {', '.join(map(str, ns))} {thing} on them.", "Line each plate's counters up in a row, one row under the other.",
+             "The rows are all the same length: equal." if same else "One row is a different length: not equal."],
+            [f"Draw {n} circles with the dots.", "Count each circle and write the number under it.",
+             f"All {ns[0]}: equal." if same else f"{', '.join(map(str, ns))}: not all the same."])
+
+
+add_support(L, {
+    "prereq": [
+        S(["Put 4 counters on a plate.", "Touch and count each: 4."], ["Draw a circle with 4 dots.", "Number the dots 1 to 4."], "“The last number tells how many.”", [CNT(4)]),
+        S(["Put 5 counters on plate A and 3 on plate B.", "Match them 1 to 1.", "A has 2 left over: more."], ["Draw lines from each B dot to an A dot.", "Ring the A dots left over."],
+          "“The plate with dots left over has more.”", [{"k": "compare", "a": 5, "b": 3}]),
+        S(["Build 2 towers of 3 cubes.", "Stand them side by side: same height."], ["Draw 3 dots and 3 dots in 2 rows.", "Match them: none left over."], "“3 is the same as 3.”",
+          [{"k": "compare", "a": 3, "b": 3}]),
+    ],
+    "ido": [
+        S(*PL([4, 4, 4, 3]), "“Equal means the same number in every group. One plate has 3.”", [{"k": "equalgroups", "groups": 4, "each": 4, "total": 15, "item": "counters"}, CNT(15, 4)]),
+        S(*PL([6, 6, 6]), "“They look different, but each has 6: 3 equal groups of 6.”", [EQG(3, 6)]),
+    ],
+    "wedo": [
+        S(["Put 2 balls (or counters) in each of 4 hoops.", "Count the hoops: 4. Count in 1 hoop: 2."], ["Draw 4 rings with 2 dots.", "Write 4 under the rings, 2 in one ring."],
+          "“4 equal groups of 2.”", [EQG(4, 2, "balls")]),
+        S(*PL([3, 4, 3], "apples"), "“The middle group has 4, so they are not equal.”", [CNT(10, 4)]),
+        S(*PL([4, 4, 4]), "“Each plate has 4. Tiny is wrong: the look does not matter.”", [EQG(3, 4)]),
+        S(["Put 3, 3 and 2 counters on 3 plates.", "Line them up in rows: the last row is short by 1.", "Add 1 counter to it."], ["Draw the plates.", "Write 3, 3, 2 under them.", "Draw 1 more dot on the plate with 2."],
+          "“Add 1 to the plate with fewer. Now 3 equal groups of 3.”", [EQG(3, 3)]),
+    ],
+    "youdo": [
+        S(*PL([5, 5, 5]), "“Every plate has 5: equal.”", [EQG(3, 5)]),
+        S(["Put 3 stars (or counters) in each of 3 hoops.", "Count the hoops: 3. Count in 1 hoop: 3."], ["Draw 3 rings with 3 dots.", "Write 3 and 3."], "“3 equal groups of 3.”", [EQG(3, 3, "stars")]),
+        S(*PL([2, 2, 3], "apples"), "“One ring has 3: not equal.”", [CNT(7, 3)]),
+        S(["Put 4 counters on each of 5 plates.", "Count the plates: 5. Count on 1 plate: 4."], ["Draw 5 circles with 4 dots.", "Write 5 and 4."], "“5 equal groups of 4.”", [EQG(5, 4)]),
+        S(["Make the 3 pictures with real plates: 2 and 3, 3 and 3, 1 and 3.", "Line up each pair of plates' counters.", "Only 3 and 3 match: b)."], ["Write the numbers under each plate.", "Circle the picture where both numbers are the same."],
+          "“Equal groups have the same number: b) has 3 and 3.”", [EQG(2, 3)]),
+        S(["Put 3 empty plates out.", "Put 2 counters on each plate.", "Check: 2, 2, 2."], ["Draw 2 dots on each plate.", "Write 2 under each."], "“Same number on every plate: 3 equal groups of 2.”", [EQG(3, 2)]),
+        S(*PL([5, 5, 5]), "“They look different, but each has 5: equal.”", [EQG(3, 5)]),
+        S(["Hold up 2 hands.", "Count the fingers on each hand: 5 and 5.", "Same number: 2 equal groups of 5. True."], ["Draw 2 hands.", "Write 5 under each."], "“Each hand is a group of 5.”",
+          [{"k": "fingers", "n": 10}, EQG(2, 5)]),
+    ],
+    "exit": [
+        S(PL([5, 4, 5])[0] + ["(Reteach after the exit ticket.)"], PL([5, 4, 5])[1], "“5, 4, 5: not equal.”", [CNT(14, 5)], ptools=[CNT(14, 5)]),
+        S(["Put 4 counters in each of 2 hoops.", "Count the hoops: 2. Count in 1 hoop: 4.", "(Reteach after the exit ticket.)"], ["Draw 2 rings with 4 dots.", "Write 2 and 4."],
+          "“2 equal groups of 4.”", [EQG(2, 4, "balls")], ptools=[EQG(2, 4, "balls")]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count in 5s.", steps=["Read 5, 10, 15.", "Say the next 5s number: 20.", "Write 20."], point="Counting in 5s adds one hand of 5 each time.",
+        ell="Frame: “5, 10, 15, ___.”", tier2="Show one hand of 5 for each number.", watch="Writing 16. Response: “We jump 5, not 1.”",
+        tools=[{"k": "hundred", "end": 20, "multiples": 5}],
+        support=S(["Hold up 1 hand: 5. 2 hands: 10.", "A partner adds hands: 15, 20."], ["Draw 4 rows of 5 dots.", "Write 5, 10, 15, 20."], "“Each hand is 5 more.”", [{"k": "fingers", "n": 10}])),
+    _gd(intro="In this box we double 4.", steps=["Show 4 fingers on each hand.", "Count all: 8.", "Write 8."], point="Double 4 is 4 and 4 again: 8.",
+        ell="Frame: “4 + 4 = ___.”", tier2="Use 4 and 4 cubes.", watch="Writing 44. Response: “Count all the fingers.”", tools=[{"k": "tenframe", "count": 8, "frames": 1}],
+        support=S(["Put 4 counters on the top row of a ten frame and 4 on the bottom.", "Count all: 8."], ["Draw 4 dots and 4 dots.", "Count all: 8."], "“4 and 4 make 8.”",
+                  [{"k": "tenframe", "count": 8, "frames": 1}, {"k": "fingers", "n": 8}])),
+    _gd(intro="In this box we find the circle.", steps=["Look at the 3 shapes.", "Find the round one with no corners.", "Circle it."], point="A circle is round: no straight sides, no corners.",
+        ell="Frame: “It is a circle.”", tier2="Trace each shape.", watch="Circling the square. Response: “Does it have corners?”",
+        tools=[{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["vertices"]}],
+        support=S(["Hold a square, circle and triangle tile.", "Feel for corners.", "Hold up the one with none."], ["Draw the shapes.", "Dot each corner: no dots is the circle."],
+                  "“A circle has no corners.”", [{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["vertices"]}])),
+    _gd(intro="In this box we find the smaller number.", steps=["Read 12 and 21.", "Look at the tens: 1 ten or 2 tens.", "Circle 12."], point="12 has 1 ten and 21 has 2 tens, so 12 is smaller.",
+        ell="Frame: “12 is smaller than 21.”", tier2="Find both on a number track.", watch="Circling 21 (same digits). Response: “How many tens in each?”", tools=[{"k": "compare", "a": 12, "b": 21}],
+        support=S(["Build 12 (1 ten stick, 2 cubes) and 21 (2 ten sticks, 1 cube).", "Compare the ten sticks.", "12 has fewer tens: smaller."], ["Draw 1 stick and 2 dots; 2 sticks and 1 dot.", "Circle the one with fewer sticks."],
+                  "“The same digits, but 12 has only 1 ten.”", [{"k": "bundles", "tens": 1, "ones": 2}, {"k": "compare", "a": 12, "b": 21}])),
+]
