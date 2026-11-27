@@ -92,8 +92,10 @@ Load order (index.html): `pdf.min.js` → `tools.js` (loads tools2.js) → `tool
   `guideProblems`), `toggleGuide(on)`, `bestTop()` (copies the picked problem's ★ row to the top; in top/bottom mode a
   strip above the columns), `bestFill(el)` (buttons 1-2-3; planned chips → `bestPop` popover with 💬), `shapeNotes` /
   `shapeHost` (coloured blocks), `lessonCard()`.
-- **Feedback**: `openFb(opt)`, `currentProblem()`, `sendOne` / `flush` (TRACKER `/api/feedback`, offline queue in
-  localStorage), quick tags `#fbTags`.
+- **Feedback**: `openFb(opt)` (scope switch `#fbScope`: problem / tool / slide / general; quick tags `#fbTags` per scope),
+  `fbItem` (payload: TRACKER_FEEDBACK.md), `sendOne` / `flush` (TRACKER `/api/feedback`, offline queue `awsaj_feedback_queue`,
+  flushed on load, every 3 min, on `online`), 💬 hooks: `fbGuideMarks` (guide problem headings), `fbSheetMarks` (`.sqfb` by sheet
+  problems), `pieceChip` (`.pcchip` on pieces), `#mgFb` (magic pens). Site pill: `sitefb.js`; viewer: `lessons/feedback.html`.
 - **Public API** `window.AwsajPlayer` = `{ panel, addPiece, TOOLS, guideBox, setGuidePos, guidePos, guide(on),
   currentProblem, feedback, bestFill, bestParse, nav: { mode, cur, sheetQ, toast, fit, go(i, n), sheet(m) } }`.
 

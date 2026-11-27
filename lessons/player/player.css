@@ -396,3 +396,25 @@ body.gpos-top #guide .gthis,body.gpos-bottom #guide .gthis{border:0;padding:0;ba
 #guide > .gbest-top .gbrow{flex-wrap:nowrap}
 #guide > .gbest-top .gbb{min-height:52px;white-space:nowrap}
 #guide > .gbest-top .gbpop{flex-basis:100%}
+/* feedback everywhere (player.js "feedback"): scope switch, waiting notes, 💬 on guide problems, sheet problems, pieces, magic pens */
+#fbm .fbscope{display:flex;flex-wrap:wrap;margin:4px 0 8px;border:2px solid #1F5FA8;border-radius:10px;overflow:hidden;width:max-content;max-width:100%}
+#fbm .fbscope button{border:0;border-radius:0;background:#fff;color:#1F5FA8;padding:7px 12px;font:600 14px Lexend,sans-serif;border-right:1px solid #c5d4ea}
+#fbm .fbscope button:last-child{border-right:0}
+#fbm .fbscope button.on{background:#1F5FA8;color:#fff}
+#fbm .fbscope button[hidden]{display:none}
+#fbOn .fbon{cursor:default}
+#fbOnText,#fbOnTool{margin-left:0}
+#fbm .fbwait{font-size:13px;color:#8a4b00;margin:-4px 0 8px}#fbm .fbwait:empty{display:none}
+#guide .gqfb{margin-left:6px;font-size:13px;line-height:1;padding:2px 5px;border:1px solid #9aaabd;border-radius:6px;background:#fff;cursor:pointer;vertical-align:middle;opacity:.8;text-transform:none;letter-spacing:0}
+#guide .gqfb:hover{opacity:1;border-color:#1F5FA8}
+.spage .sqfb{position:absolute;z-index:6;transform:translate(-100%,-15%);margin-left:-3px;font-size:12px;line-height:1;padding:2px 3px;border:1px solid #9aaabd;border-radius:6px;background:rgba(255,255,255,.92);cursor:pointer;opacity:.55}
+.spage .sqfb:hover{opacity:1;border-color:#1F5FA8}
+body.inking .spage .sqfb{pointer-events:none;opacity:.2}
+.piece>.pcchip{position:absolute;right:-6px;top:-24px;display:none;gap:2px;z-index:2;pointer-events:auto}
+.piece.pcfirst>.pcchip,.piece:hover>.pcchip{display:flex}
+.piece>.pcchip button{font-size:12px;line-height:1;min-width:22px;height:22px;padding:0 3px;border:1px solid #9aaabd;border-radius:6px;background:rgba(255,255,255,.95);cursor:pointer;color:#333}
+.piece>.pcchip .pcx{color:#C0392B;font-weight:700}
+.pcpanel .piece>.pcchip{display:none!important}
+#bar #mgFb{position:fixed;height:auto;min-width:0;right:14px;bottom:72px;z-index:51;font:600 14px Lexend,sans-serif;padding:7px 12px;border-radius:18px;border:2px solid #6A1B9A;background:#fff;color:#6A1B9A;box-shadow:0 3px 10px rgba(0,0,0,.25);cursor:pointer}
+#bar #mgFb[hidden]{display:none}
+@media print{.sqfb,.pcchip,#mgFb{display:none!important}}

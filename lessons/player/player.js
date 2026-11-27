@@ -24,11 +24,14 @@
 <div id="more"></div>
 <div id="guide"><div class="gh"><span id="guideTitle">Guide D</span><span class="gpos" title="Where the guide goes"><button data-p="side" title="Guide at the side">◧</button><button data-p="top" title="Guide at the top">⬒</button><button data-p="bottom" title="Guide at the bottom">⬓</button></span><button id="guideX" title="Hide Guide D (G)">✕</button></div><div class="gb" id="guideBody"></div><div class="gsrc" id="guideSrc"></div></div>
 <div id="fbm"><div class="box">
-  <h3>💬 Feedback</h3><div class="where" id="fbWhere"></div>
-  <div id="fbOn"><label class="fbon"><input type="checkbox" id="fbOnChk" checked> <span>Feedback on: <b id="fbOnLabel"></b></span></label><div id="fbOnText"></div><div id="fbOnTool"></div></div>
-  <div class="fbtags" id="fbTags" role="group" aria-label="What kind?"><button type="button" data-t="Too hard">Too hard</button><button type="button" data-t="Too easy">Too easy</button><button type="button" data-t="Mistake/error">Mistake / error</button><button type="button" data-t="Tool problem">Tool problem</button><button type="button" data-t="Wording">Wording</button><button type="button" data-t="Other">Other</button></div>
+  <h3>💬 Feedback</h3>
+  <div class="fbscope" id="fbScope" role="tablist" aria-label="What is this feedback about?"><button type="button" data-s="problem">This problem</button><button type="button" data-s="tool">This tool</button><button type="button" data-s="slide">This slide</button><button type="button" data-s="general">General</button></div>
+  <div class="where" id="fbWhere"></div>
+  <div id="fbOn"><div class="fbon"><span>Feedback on: <b id="fbOnLabel"></b></span></div><div id="fbOnText"></div><div id="fbOnTool"></div></div>
+  <div class="fbtags" id="fbTags" role="group" aria-label="What kind?"></div>
   <label>Your note<textarea id="fbText" placeholder="What should change? Be as specific as you can."></textarea></label>
   <label id="fbNameRow">Your name<input id="fbName" placeholder="So we can ask you about it"></label>
+  <div class="fbwait" id="fbWait"></div>
   <div class="row"><button id="fbCancel">Cancel</button><button class="go" id="fbSend">Send</button></div><div class="msg" id="fbMsg"></div>
 </div></div>
 <div id="toast"></div>
@@ -520,12 +523,14 @@
   }
   function renderPieces() {
     manip.innerHTML = '';
+    const chipFor = new Set();                // 💬 ✕ chip: always on the first piece of each tool's set, on hover on the rest
     (pieces[cur] || []).forEach((pc, i) => {
       const d = buildPiece(pc);
       d.style.left = pc.x + 'px'; d.style.top = pc.y + 'px';
       d.style.transform = 'scale(' + (pc.s || 1) + ')';
       d.title = PIECE_TIPS[pc.k === 'pvchart' && pc.cols ? 'pvx' : pc.k] || 'Drag to move. Drag the corner to resize. Double-click to remove. Counters: click to flip color.';
       const rz = document.createElement('b'); rz.className = 'rz'; rz.title = 'Drag to make bigger or smaller'; d.appendChild(rz);
+      try { const g = pc.src || PIECE_TOOL[pc.k] || pc.k; if (!chipFor.has(g)) { chipFor.add(g); d.classList.add('pcfirst'); } d.appendChild(pieceChip(pc)); } catch (e) { }
       let rs;
       rz.addEventListener('pointerdown', e => { e.stopPropagation(); rz.setPointerCapture(e.pointerId); const r = d.getBoundingClientRect(); rs = { x: e.clientX, w: r.width, s: pc.s || 1 }; });
       rz.addEventListener('pointermove', e => { if (!rs) return; e.stopPropagation();
@@ -555,6 +560,7 @@
      💬 on the title bar sends feedback about this tool and the problem it was opened for (lesson, slide, problem, tool, values). */
   let pz = 0;
   let toolCtx = null;                         // the tool being opened (key and set-up values), for its window's 💬
+  const LAST_TOOL = {};                       // tool key -> the last toolCtx it was opened with (for the 💬 on its pieces)
   const NAV_TOP = () => (window.AwsajNav && window.AwsajNav.top && !document.body.classList.contains('dock-zoom')) ? window.AwsajNav.top : 0;
   // the screen area a tool window may use: below the top bar, above the toolbar
   function panelArea() { return { l: 4, t: NAV_TOP() + 4, r: window.innerWidth - 4, b: window.innerHeight - 64 - 4 }; }
@@ -594,7 +600,7 @@
     prz.addEventListener('pointerup', rzEnd); prz.addEventListener('pointercancel', rzEnd);
     p.querySelector('.x').onclick = () => p.remove();
     p.querySelector('.sm').onclick = () => { body.style.display = body.style.display === 'none' ? '' : 'none'; keepIn(p); };
-    p.querySelector('.pfb').onclick = e => { e.stopPropagation(); openFb({ tool: p._tool || { k: p.dataset.tool || id.replace(/^p-/, '') }, title: p.querySelector('.pt').textContent }); };
+    p.querySelector('.pfb').onclick = e => { e.stopPropagation(); openFb({ type: 'tool', tool: p._tool || { k: p.dataset.tool || id.replace(/^p-/, '') }, title: p.querySelector('.pt').textContent }); };
     // move: drag the title bar, or the window's frame (its border and padding); the size never changes while moving
     let sx, sy, ox, oy, mv = null;
     const startMove = e => {
@@ -1016,7 +1022,7 @@
   // every tool remembers what opened it (its key and set-up values), so its window's 💬 can say which tool and problem
   Object.keys(TOOLS).forEach(k => {
     const f = TOOLS[k][1]; if (typeof f !== 'function' || f._ctx) return;
-    const w = function (cfg) { const prev = toolCtx; toolCtx = { k, cfg: cfgOf(cfg), q: currentProblem() }; try { return f.apply(this, arguments); } finally { toolCtx = prev; } };
+    const w = function (cfg) { const prev = toolCtx; toolCtx = LAST_TOOL[k] = { k, cfg: cfgOf(cfg), q: currentProblem() }; try { return f.apply(this, arguments); } finally { toolCtx = prev; } };
     w._ctx = true; TOOLS[k][1] = w;
   });
   const lt = $('lessonTools');
@@ -1051,7 +1057,7 @@
     i = Math.max(0, Math.min(sheetPages.length - 1, i));
     if (sheetPages[i]) sheetPages[i].el.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
-  function updateSheetCount() { if (mode === 'sheet' && sheetPages.length) $('count').textContent = 'Page ' + (visiblePage() + 1) + ' / ' + sheetPages.length; }
+  function updateSheetCount() { try { fbSheetMarks(); } catch (e) { } if (mode === 'sheet' && sheetPages.length) $('count').textContent = 'Page ' + (visiblePage() + 1) + ' / ' + sheetPages.length; }
   let followT;
   $('sheet').addEventListener('scroll', () => { updateSheetCount(); clearTimeout(followT);
     followT = setTimeout(() => { const b = $('sheet').getBoundingClientRect();
@@ -1297,7 +1303,7 @@
     const t = document.createElement('p'); t.textContent = m.why || 'This tool is planned and not built yet.'; p.appendChild(t);
     const fb = window.AwsajPlayer && window.AwsajPlayer.feedback;
     if (fb) { const f = document.createElement('button'); f.type = 'button'; f.className = 'gbfb'; f.textContent = '💬 We need this tool (feedback)';
-      f.onclick = () => fb({ tool: { k: cfg.k, cfg: Object.assign({}, cfg), q: currentProblem() }, title: (m.name || cfg.k) + ' (planned, not built yet)' }); p.appendChild(f); }
+      f.onclick = () => fb({ type: 'tool', planned: true, tool: { k: cfg.k, cfg: Object.assign({}, cfg), q: currentProblem() }, title: (m.name || cfg.k) + ' (planned, not built yet)' }); p.appendChild(f); }
     const x = document.createElement('button'); x.type = 'button'; x.className = 'gbx'; x.textContent = 'Close'; x.onclick = () => p.remove(); p.appendChild(x);
     el.appendChild(p);
   }
@@ -1399,6 +1405,7 @@
     $('guideBody').querySelectorAll('.gbest, .gstool').forEach(el => bestFill(el));   // best tools rows (bestTop puts one on top) + support card tools
     $('gWhole').onclick = () => { guideWhole = !guideWhole; renderGuide(); $('guideBody').scrollTop = 0; };
     applyGuidePick(false);
+    try { fbGuideMarks(); } catch (e) { }                 // 💬 on each problem's heading
     $('guideSrc').innerHTML = (L.guideSrc || '') + link;
   }
   function toggleGuide(on) {
@@ -1427,88 +1434,251 @@
   }
   $('xpBtn').onclick = extraPractice;
 
-  /* ---------- feedback ---------- */
-  const QKEY = 'awsaj_feedback_queue';
-  const queue = () => { try { return JSON.parse(localStorage.getItem(QKEY) || '[]'); } catch (e) { return []; } };
-  const setQueue = q => { try { localStorage.setItem(QKEY, JSON.stringify(q)); } catch (e) { } updateFbCount(); };
+  /* ---------- feedback (lessons/_kit/TRACKER_FEEDBACK.md) ----------
+     💬 everywhere sends one note to the tracker (POST TRACKER/api/feedback). The dialog's scope switch says what it is about:
+       problem  a problem (the guide card's 💬, the sheet's 💬 by each problem number, or the bottom bar's 💬)
+       tool     a tool: a tool window's 💬 (floating or side by side), the 💬 chip on pieces on the slide (counters, ten
+                frames, rods, cubes, place value), the 💬 shown while a magic pen is on, a planned tool's "We need this tool"
+       slide    this slide, or this page of the student sheet
+       general  the site and the lesson player overall
+     Each note: { type, lesson, grade, title, problem, problemLabel, problemText, tool, toolCfg, toolState, view, slide,
+       section, page, tags, text, note, kind, name, teacher, teacherId, at, url, ua, device, version, cid }.
+     kind / section / note keep the old meaning (tags joined, section · problem, note + context lines) so a tracker that
+     only stores the first columns still gets everything. A note that cannot be sent waits in this browser
+     (localStorage awsaj_feedback_queue) and is sent on the next load, every 3 minutes, and when the network comes back. */
+  const QKEY = 'awsaj_feedback_queue', Q_MAX = 500, FB_DATE = '2026-11-27';
+  const queue = () => { try { const q = JSON.parse(localStorage.getItem(QKEY) || '[]'); return Array.isArray(q) ? q : []; } catch (e) { return []; } };
+  const setQueue = q => { try { localStorage.setItem(QKEY, JSON.stringify(q.slice(-Q_MAX))); } catch (e) { } updateFbCount(); };
+  const qid = x => x.cid || (x.at + '|' + x.note);
   function trkAuth() { try { return JSON.parse(localStorage.getItem('awsaj_trk') || 'null') || {}; } catch (e) { return {}; } }
   function where() {
     if (mode === 'sheet') { const p = visiblePage(); return { view: 'sheet', page: p + 1, label: `Student sheet · page ${p + 1} of ${sheetPages.length || '?'}` }; }
     return { view: 'slide', slide: cur + 1, section: secOf(cur), label: `Slide ${cur + 1} of ${slides.length} · ${secOf(cur)}` };
   }
+  // the player's version: its date and a short hash of player.js (read once, from the browser cache)
+  let fbVer = 'player ' + FB_DATE;
+  const fbVerLoad = () => { if (fbVerLoad.done || !HERE) return; fbVerLoad.done = true;
+    fetch(HERE, { cache: 'force-cache' }).then(r => r.ok ? r.text() : '').then(t => { if (!t) return; let h = 0x811c9dc5;
+      for (let i = 0; i < t.length; i++) { h ^= t.charCodeAt(i); h = Math.imul(h, 16777619); } fbVer = 'player ' + FB_DATE + ' #' + (h >>> 0).toString(16).padStart(8, '0'); }).catch(() => { }); };
+  // browser, system and the kind of screen (board / laptop / tablet), short
+  function uaShort() {
+    const u = navigator.userAgent || '', b = u.match(/(Edg|OPR|Firefox|Chrome|Version)\/(\d+)/) || [];
+    const name = ({ Edg: 'Edge', OPR: 'Opera', Version: 'Safari' })[b[1]] || b[1] || 'browser';
+    const os = /Windows/.test(u) ? 'Windows' : /CrOS/.test(u) ? 'ChromeOS' : /Android/.test(u) ? 'Android' : /iPhone|iPad/.test(u) ? 'iOS' : /Mac/.test(u) ? 'Mac' : /Linux/.test(u) ? 'Linux' : '?';
+    const touch = (navigator.maxTouchPoints || 0) > 0, sw = screen.width, sh = screen.height, big = Math.max(sw, sh);
+    const device = touch && big >= 1800 ? 'board' : touch && big < 1100 ? 'tablet/phone' : touch ? 'touch laptop' : big >= 1800 ? 'desktop' : 'laptop';
+    return { ua: `${name} ${b[2] || ''} · ${os} · ${device} · screen ${sw}x${sh} · window ${innerWidth}x${innerHeight}`.replace(/\s+/g, ' '), device };
+  }
   async function sendOne(item) {
     const a = trkAuth(); const h = { 'content-type': 'application/json' };
     if (a.token) h.authorization = 'Bearer ' + a.token;
     const r = await fetch(TRACKER + '/api/feedback', { method: 'POST', headers: h, body: JSON.stringify(item) });
-    if (!r.ok) throw new Error('tracker ' + r.status);
+    if (!r.ok) { const e = new Error('tracker ' + r.status); e.status = r.status; throw e; }
   }
+  // send what is waiting, oldest first; stop at the first "not set up / not reachable" (404, 5xx, offline), so the tracker
+  // is asked once and not once per note. A note the tracker refuses (400) stays, and the rest still go.
+  let flushing = false;
   async function flush() {
-    const q = queue(); if (!q.length) return;
-    const left = [];
-    for (const it of q) { try { await sendOne(it); } catch (e) { left.push(it); } }
-    setQueue(left);
+    if (flushing) return; const q = queue(); if (!q.length) return;
+    flushing = true; const left = []; let stop = false;
+    try {
+      for (const it of q) {
+        if (stop) { left.push(it); continue; }
+        try { await sendOne(it); } catch (e) { left.push(it); if (!(e.status === 400 || e.status === 413 || e.status === 422)) stop = true; }
+      }
+    } finally {
+      const was = new Set(q.map(qid));
+      setQueue(left.concat(queue().filter(x => !was.has(qid(x)))));      // keep notes added while this ran
+      flushing = false;
+    }
   }
   function updateFbCount() {
-    const n = queue().filter(x => x.lesson === L.id).length;
-    $('fbCt').innerHTML = n ? `<span class="badge-ct" title="Notes waiting to be sent from this device">${n}</span>` : '';
+    const n = queue().length, ct = $('fbCt'); if (!ct) return;
+    ct.innerHTML = n ? `<span class="badge-ct" title="${n} feedback note${n === 1 ? '' : 's'} waiting on this device, to be sent when the tracker can take ${n === 1 ? 'it' : 'them'}">${n}</span>` : '';
+  }
+  const clip = (s, n) => { s = String(s || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(); n = n || 160; return s.length > n ? s.slice(0, n - 3) + '…' : s; };
+  // a problem by its data-q key (the sheet, the guide): { key, label, text }
+  function probOf(key) {
+    const nv = window.AwsajNav, toc = (nv && nv.toc) || [], g = GP[key] || {}; let it = null;
+    toc.forEach(pt => pt.items.forEach(x => { if (!it && x.key === key) it = x; }));
+    return { key, label: g.label || (it && it.label) || key, text: clip((it && it.text) || g.intro || '') };
   }
   // the problem on screen now: { key (data-q id), label ("You Do 3"), text (the problem's words) } or null
   function currentProblem() {
     const nv = window.AwsajNav, toc = (nv && nv.toc) || [];
-    const clip = s => { s = String(s || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(); return s.length > 160 ? s.slice(0, 157) + '…' : s; };
     if (mode === 'sheet') {
       if (!sheetQ) return null;
       const key = sheetQ.q, g = GP[key] || {}; let it = null;
       toc.forEach(pt => pt.items.forEach(x => { if (!it && (x.key === key || x.sheet === sheetQ)) it = x; }));
       return { key, label: g.label || (it && it.label) || key, text: clip((it && it.text) || g.intro || ''), page: sheetQ.p + 1 };
     }
-    const k = pop >= 0 ? pop : pick, part = toc.find(pt => pt.slides.includes(cur));
-    let it = part && (part.items.find(x => x.slide === cur && x.pick != null && x.pick === k) || (k < 0 || part.items.every(x => x.pick == null) ? part.items.find(x => x.slide === cur) : null));
+    return slideProblem(pop >= 0 ? pop : pick);
+  }
+  // problem k (its order on the slide; -1 = the slide's one problem) on the current slide
+  function slideProblem(k) {
+    const nv = window.AwsajNav, toc = (nv && nv.toc) || [];
+    const part = toc.find(pt => pt.slides.includes(cur));
+    const it = part && (part.items.find(x => x.slide === cur && x.pick != null && x.pick === k) || (k < 0 || part.items.every(x => x.pick == null) ? part.items.find(x => x.slide === cur) : null));
     if (!it && k >= 0) { const el = probs()[k]; return { key: '', label: secOf(cur) + ' ' + (k + 1), text: clip(el ? el.textContent : '') }; }
     if (!it) return null;
     return { key: it.key || '', label: it.label, text: clip(it.text || ((GP[it.key] || {}).intro) || '') };
   }
   const cfgText = c => { if (!c) return ''; const o = Object.assign({}, c); delete o.k; delete o.label;
     return Object.keys(o).map(k => k + ': ' + (typeof o[k] === 'object' ? JSON.stringify(o[k]) : o[k])).join(' · ').slice(0, 300); };
-  let fbWhere = null, fbProb = null, fbTool = null;
+  const toolName = (k, title) => { const T = TOOLS[k]; return T ? T[0].replace(/^[^A-Za-z0-9(]+/, '').trim() || T[0] : (title || k); };
+  // pieces on the slide -> the tool they come from
+  const PIECE_TOOL = { red: 'counters', yellow: 'counters', tenframe: 'tenframe', rod: 'rod', cube: 'cube', flat: 'flat',
+    p100: 'pv100', p10: 'pv10', p1: 'pv1', pvchart: 'pvchart', gridp: 'grid' };
+  function pieceTool(pc) {
+    const k = pc.src || PIECE_TOOL[pc.k] || pc.k, last = LAST_TOOL[k] || null;
+    const set = (pieces[cur] || []).filter(x => pc.src ? x.src === pc.src : !x.src && PIECE_TOOL[x.k] === PIECE_TOOL[pc.k]);
+    const state = { pieces: set.length };
+    if (pc.k === 'tenframe') state.filled = set.reduce((s, x) => s + (x.f || []).filter(Boolean).length, 0);
+    if (pc.k === 'red' || pc.k === 'yellow') { state.red = set.filter(x => x.k === 'red').length; state.yellow = set.filter(x => x.k === 'yellow').length; }
+    if (pc.k === 'pvchart' && pc.cols) state.counters = pc.cols.reduce((o, c, i) => (o[c] = (pc.n && pc.n[i]) || 0, o), {});
+    if (pc.k === 'gridp') state.shaded = (pc.sh || []).length;
+    return { k, cfg: pc.src && last ? last.cfg : null, q: (pc.src && last && last.q) || currentProblem(), state };
+  }
+  // the small 💬 ✕ chip on a piece: feedback on its tool, or take the whole set off the slide
+  function pieceChip(pc) {
+    const c = document.createElement('span'); c.className = 'pcchip';
+    c.innerHTML = '<button type="button" class="pcfb" title="Feedback on this tool">💬</button><button type="button" class="pcx" title="Take this tool off the slide">✕</button>';
+    ['pointerdown', 'pointerup', 'dblclick'].forEach(t => c.addEventListener(t, e => e.stopPropagation()));
+    c.querySelector('.pcfb').onclick = e => { e.stopPropagation(); const t = pieceTool(pc); openFb({ type: 'tool', tool: t, title: toolName(t.k) }); };
+    c.querySelector('.pcx').onclick = e => { e.stopPropagation();
+      pieces[cur] = (pieces[cur] || []).filter(x => pc.src ? x.src !== pc.src : x !== pc); store('pieces', pieces); renderPieces(); };
+    return c;
+  }
+  // the tool open now (for the bottom bar's 💬): a magic pen, the top tool window, or the last pieces on the slide
+  function openTool() {
+    const M = window.AwsajMagic, mm = M && M.mode && M.mode();
+    if (mm) return { tool: { k: 'magic-' + mm, cfg: mm === 'color' ? { color: M.color() } : null, q: currentProblem() }, title: mm === 'color' ? 'Magic colour pen' : 'Magic answer pen' };
+    const ps = [...document.querySelectorAll('.panel')].filter(p => p.isConnected && p.offsetParent !== null);
+    ps.sort((a, b) => (+b.style.zIndex || 0) - (+a.style.zIndex || 0));
+    const p = ps[0];
+    if (p) return { tool: p._tool || { k: p.dataset.tool || p.id.replace(/^p-/, '') }, title: (p.querySelector('.pt') || {}).textContent || '' };
+    const pl = mode === 'slides' && (pieces[cur] || []).slice(-1)[0];
+    if (pl) { const t = pieceTool(pl); return { tool: t, title: toolName(t.k) }; }
+    return null;
+  }
+  const FB_TAGS = {
+    problem: ['Too hard', 'Too easy', 'Wrong answer', 'Confusing wording', 'Picture problem', 'Layout problem', 'Love it'],
+    tool: ['Tool problem', 'Wrong numbers', 'Hard to use', 'Too small / too big', 'Need a feature', 'Love it'],
+    slide: ['Mistake/error', 'Confusing wording', 'Picture problem', 'Layout problem', 'Too much on it', 'Love it'],
+    general: ['Bug', 'Idea', 'Hard to find', 'Slow', 'Love it', 'Other'] };
+  let fb = null;                              // the open dialog: { where, prob, tool, scope, planned, title }
+  function fbScope(s, pre) {
+    if (!fb) return; fb.scope = s;
+    document.querySelectorAll('#fbScope button').forEach(b => b.classList.toggle('on', b.dataset.s === s));
+    const P = fb.prob, T = fb.tool, w = fb.where;
+    let lab = '', txt = '', tl = '';
+    if (s === 'problem') { lab = P ? P.label : ''; txt = P && P.text ? P.text : ''; }
+    else if (s === 'tool') {
+      lab = fb.title || (T ? toolName(T.k) : '');
+      tl = T ? 'Tool: ' + (TOOLS[T.k] ? toolName(T.k) : fb.title || T.k) + (T.cfg ? ' (' + cfgText(T.cfg) + ')' : '') : '';
+      txt = T && T.q ? 'Opened for: ' + T.q.label + (T.q.text ? ' · ' + T.q.text : '') : '';
+    } else if (s === 'slide') lab = w.label;
+    else { lab = 'The site and the lesson player overall'; txt = 'Ideas, bugs, or anything that is not about one problem or tool.'; }
+    $('fbOnLabel').textContent = lab; $('fbOnText').textContent = txt; $('fbOnTool').textContent = tl;
+    const keep = pre || [];
+    $('fbTags').innerHTML = FB_TAGS[s].map(t => `<button type="button" data-t="${esc(t)}"${keep.includes(t) ? ' class="on"' : ''}>${esc(t === 'Mistake/error' ? 'Mistake / error' : t)}</button>`).join('');
+  }
+  // opt: { type: 'problem' | 'tool' | 'slide' | 'general', problem: { key, label, text }, tool: { k, cfg, q, state }, title, planned }
   function openFb(opt) {
-    opt = opt && opt.tool ? opt : null;
-    fbWhere = where(); const a = trkAuth();
-    fbTool = opt ? opt.tool : null;
-    fbProb = (fbTool && fbTool.q) || currentProblem();
-    $('fbWhere').textContent = (L.gradeName || L.grade || '') + ' · ' + (L.title || '') + ' · ' + fbWhere.label;
-    $('fbOn').style.display = fbProb || fbTool ? '' : 'none';
-    $('fbOnChk').checked = true;
-    $('fbOnLabel').textContent = fbProb ? fbProb.label : (opt ? opt.title : '');
-    $('fbOnText').textContent = fbProb && fbProb.text ? fbProb.text : '';
-    const T = TOOLS[fbTool && fbTool.k];
-    $('fbOnTool').textContent = fbTool ? 'Tool: ' + (T ? T[0].replace(/^\W+\s*/, '') : (opt && opt.title) || fbTool.k) + (fbTool.cfg ? ' (' + cfgText(fbTool.cfg) + ')' : '') : '';
-    document.querySelectorAll('#fbTags button').forEach(b => b.classList.toggle('on', !!fbTool && b.dataset.t === 'Tool problem'));
-    $('fbNameRow').style.display = a.teacher ? 'none' : '';
+    opt = opt && typeof opt === 'object' && !(opt instanceof Event) ? opt : {};
+    fbVerLoad(); fb = { where: where(), planned: !!opt.planned, title: opt.title || '' };
+    const ot = opt.tool ? { tool: opt.tool, title: opt.title } : openTool();
+    fb.tool = ot ? ot.tool : null; if (!opt.tool && ot) fb.title = ot.title;
+    fb.prob = opt.problem || (opt.tool && opt.tool.q) || currentProblem();
+    const sheet = fb.where.view === 'sheet';
+    $('fbWhere').textContent = (L.gradeName || L.grade || '') + ' · ' + (L.title || '') + ' · ' + fb.where.label;
+    document.querySelectorAll('#fbScope button').forEach(b => {
+      const s = b.dataset.s; b.hidden = (s === 'problem' && !fb.prob) || (s === 'tool' && !fb.tool);
+      if (s === 'slide') b.textContent = sheet ? 'This page' : 'This slide';
+    });
+    let type = opt.type || (opt.tool ? 'tool' : fb.prob ? 'problem' : 'slide');
+    if ((type === 'tool' && !fb.tool) || (type === 'problem' && !fb.prob)) type = 'slide';
+    fbScope(type, type === 'tool' ? [fb.planned ? 'Need a feature' : 'Tool problem'] : []);
+    $('fbNameRow').style.display = trkAuth().teacher ? 'none' : '';
+    const n = queue().length;
+    $('fbWait').textContent = n ? `${n} note${n === 1 ? ' is' : 's are'} waiting on this device. They will be sent when the tracker can take them.` : '';
     $('fbMsg').textContent = ''; $('fbMsg').className = 'msg'; $('fbText').value = '';
     $('fbm').classList.add('open'); setTimeout(() => $('fbText').focus(), 50);
   }
+  $('fbScope').addEventListener('click', e => { const b = e.target.closest('button'); if (b && !b.hidden) fbScope(b.dataset.s,
+    [...document.querySelectorAll('#fbTags button.on')].map(x => x.dataset.t).filter(t => FB_TAGS[b.dataset.s].includes(t))); });
   $('fbTags').addEventListener('click', e => { const b = e.target.closest('button'); if (b) b.classList.toggle('on'); });
   $('fbBtn').onclick = () => openFb();
   $('fbCancel').onclick = () => $('fbm').classList.remove('open');
+  // one note, ready to send (the tracker's columns: TRACKER_FEEDBACK.md)
+  function fbItem(note, tags) {
+    const a = trkAuth(), s = fb.scope, w = fb.where, U = uaShort(), T = a.teacher || null;
+    const P = s === 'problem' ? fb.prob : s === 'tool' ? (fb.tool && fb.tool.q) || null : null;
+    const Tl = s === 'tool' ? fb.tool : null;
+    const ctx = [P ? 'Problem: ' + P.label + (P.key ? ' [' + P.key + ']' : '') + (P.text ? ' · ' + P.text : '') : '',
+      Tl ? 'Tool: ' + Tl.k + (fb.planned ? ' (planned)' : '') + (Tl.cfg ? ' · ' + JSON.stringify(Tl.cfg) : '') + (Tl.state ? ' · now ' + JSON.stringify(Tl.state) : '') : '',
+      s === 'general' ? 'General feedback (the site / player)' : ''].filter(Boolean).join('\n');
+    const item = Object.assign({ type: s, lesson: L.id || location.pathname, grade: L.grade || null, title: L.title || null,
+      kind: tags.join(', ') || 'Other', note: (note || '(no note)') + (ctx ? '\n\n' + ctx : ''),
+      name: T ? (T.name || T.email || '') : $('fbName').value.trim(), teacher: T ? (T.name || T.email || null) : null, teacherId: T ? (T.id || null) : null,
+      at: new Date().toISOString(), url: location.pathname + location.hash },
+      { view: w.view, slide: w.slide || null, section: w.section || null, page: (P && P.page) || w.page || null },
+      { tags, text: note, problem: P ? P.key || P.label : null, problemLabel: P ? P.label : null, problemText: P ? P.text : null,
+        tool: Tl ? Tl.k : null, toolCfg: Tl && Tl.cfg ? Tl.cfg : null, toolState: Tl && Tl.state ? Tl.state : null, planned: !!(fb.planned && Tl),
+        ua: U.ua, device: U.device, version: fbVer, cid: Date.now().toString(36) + Math.random().toString(36).slice(2, 8) });
+    if (P) item.section = (w.section ? w.section + ' · ' : '') + P.label;
+    return item;
+  }
   $('fbSend').onclick = async () => {
     const note = $('fbText').value.trim(), tags = [...document.querySelectorAll('#fbTags button.on')].map(b => b.dataset.t);
     if (!note && !tags.length) { $('fbMsg').textContent = 'Please pick a tag or write a note first.'; $('fbMsg').className = 'msg err'; return; }
-    const a = trkAuth(), on = $('fbOnChk').checked, P = on ? fbProb : null, Tl = on ? fbTool : null;
-    // the tracker keeps lesson, grade, title, view, slide, section, page, kind, note, name; the new fields (problem, tags,
-    // tool) are sent as their own keys AND written into kind / section / note, so nothing is lost before the tracker stores them
-    const ctx = [P ? 'Problem: ' + P.label + (P.key ? ' [' + P.key + ']' : '') + (P.text ? ' · ' + P.text : '') : '',
-      Tl ? 'Tool: ' + Tl.k + (Tl.cfg ? ' · ' + JSON.stringify(Tl.cfg) : '') : ''].filter(Boolean).join('\n');
-    const item = Object.assign({ lesson: L.id, grade: L.grade, title: L.title, kind: tags.join(', ') || 'Other',
-      note: (note || '(no note)') + (ctx ? '\n\n' + ctx : ''),
-      name: a.teacher ? (a.teacher.name || a.teacher.email || '') : $('fbName').value.trim(), at: new Date().toISOString(), url: location.pathname }, fbWhere,
-      { tags, problem: P ? P.key || P.label : null, problemLabel: P ? P.label : null, problemText: P ? P.text : null,
-        tool: Tl ? Tl.k : null, toolCfg: Tl && Tl.cfg ? Tl.cfg : null, text: note });
-    if (P) item.section = (fbWhere.section ? fbWhere.section + ' · ' : '') + P.label;
-    try { await sendOne(item); $('fbm').classList.remove('open'); toast('Thank you. Your feedback was sent.'); }
-    catch (e) { setQueue(queue().concat([item])); $('fbm').classList.remove('open'); toast('Saved on this device. It will be sent when the site can take it.'); }
+    const item = fbItem(note, tags);
+    $('fbm').classList.remove('open');
+    try { await sendOne(item); toast('Thank you. Your feedback was sent.'); flush().catch(() => { }); }
+    catch (e) { setQueue(queue().concat([item])); toast('Saved on this device. It will be sent when the tracker can take it.'); }
   };
+  // 💬 on each problem's heading in the guide (slides: "This problem", or each problem's own card; sheet: "This problem: ...")
+  function fbMark(host, getP, label) {
+    if (!host || host.querySelector(':scope > .gqfb')) return;
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'gqfb'; b.textContent = '💬';
+    b.title = 'Feedback on ' + (label || 'this problem');
+    b.onclick = e => { e.stopPropagation(); const P = getP(); openFb(P ? { type: 'problem', problem: P } : { type: 'slide' }); };
+    host.appendChild(b);
+  }
+  function fbGuideMarks() {
+    const th = document.querySelector('#guideBody .gthis'); if (!th) return;
+    const qs = [...th.querySelectorAll('.gq')];
+    if (mode === 'sheet') { const q = sheetQ; fbMark(th.querySelector('.gph'), () => q ? Object.assign(probOf(q.q), { page: q.p + 1 }) : null); }
+    else if (qs.length) qs.forEach((g, k) => { const h = g.querySelector('.gqh'), lab = ((h && h.textContent) || '').trim();
+      fbMark(h, () => { const P = slideProblem(k) || { key: '', label: lab, text: '' }; if (lab) P.label = lab; return P; }, lab); });
+    else fbMark(th.querySelector('.gph'), () => slideProblem(-1) || currentProblem());
+  }
+  // 💬 by each problem number on the student sheet (on screen only, never printed)
+  function fbSheetMarks() {
+    if (!SMAP.length) return;
+    const seen = new Set();
+    SMAP.forEach(m => {
+      const pg = sheetPages[m.p], id = m.p + '|' + m.q; if (!pg || !pg.el || seen.has(id)) return; seen.add(id);
+      if ([...pg.el.querySelectorAll('.sqfb')].some(x => x.dataset.id === id)) return;
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'sqfb'; b.dataset.id = id; b.dataset.q = m.q; b.textContent = '💬';
+      b.title = 'Feedback on ' + probOf(m.q).label;
+      b.style.top = (m.t * 100) + '%'; b.style.left = (m.l * 100) + '%';
+      ['pointerdown', 'pointerup'].forEach(t => b.addEventListener(t, e => e.stopPropagation()));
+      b.onclick = e => { e.stopPropagation(); openFb({ type: 'problem', problem: Object.assign(probOf(m.q), { page: m.p + 1 }) }); };
+      pg.el.appendChild(b);
+    });
+  }
+  // while a magic pen (🪄 colour, ✨ answer) is on: a 💬 for it, above the toolbar
+  const mgFb = document.createElement('button'); mgFb.type = 'button'; mgFb.id = 'mgFb'; mgFb.hidden = true;
+  mgFb.textContent = '💬 Magic pen'; mgFb.title = 'Feedback on the magic pen';
+  ['pointerdown', 'pointerup'].forEach(t => mgFb.addEventListener(t, e => e.stopPropagation()));
+  mgFb.onclick = e => { e.stopPropagation(); const t = openTool(); openFb(t && /^magic-/.test(t.tool.k) ? { type: 'tool', tool: t.tool, title: t.title } : {}); };
+  $('bar').appendChild(mgFb);                // in the toolbar (fixed above it), so the magic pens leave it alone
+  new MutationObserver(() => { mgFb.hidden = !document.body.classList.contains('mg-on'); }).observe(document.body, { attributes: true, attributeFilter: ['class'] });
   updateFbCount(); flush().catch(() => { });
+  setInterval(() => flush().catch(() => { }), 3 * 60 * 1000);
+  window.addEventListener('online', () => flush().catch(() => { }));
+  Object.assign(window.AwsajPlayer, { feedbackQueue: queue, feedbackFlush: flush });
 
   function fitSvgs(root) {
     root.querySelectorAll('section svg[width][height], #ydpop svg[width][height]').forEach(sv => {
