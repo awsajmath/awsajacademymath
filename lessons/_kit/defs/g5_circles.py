@@ -51,8 +51,9 @@ TAB2 = fixed(tab(["Radius", "Diameter"], [["3.5 km", None], [None, "9 mm"], [Non
 
 WARM4 = [
     calc("8 × 12 =", "96", "Multiplication", "fluency"),
-    Wm(wq("40 children. Half chose red. Find how many chose red.", pie([1, 1], None, r=70, shade=["#ef7f6c", "white"]), "{B}"), "20",
-       "Half of 40 children chose red. Find how many.", "Pie charts", "last week"),
+    # was a pie chart review: pie charts are now G5 enrichment (beyond CCSS), so last week's review is decimal sequences
+    Wm(wq("Count up in 0.25s. What comes after 0.75?", None, "{B}"), "1",
+       "0.25, 0.5, 0.75, ___", "Decimal sequences", "last week"),
     Wm(wq("Find 1/5 of 40.", None, "{B}"), "8", "1/5 of 40 = ___", "Fractions", "last month"),
     Wm(wq("Round 3.47 to 1 decimal place.", None, "{B}"), "3.5", "Round 3.47 to 1 decimal place.", "Decimals", "last term"),
 ]
@@ -130,7 +131,7 @@ L["guide"] = guide(
     dnm="a diameter must go THROUGH the center; a radius must START at the center. Not every line across a circle is a diameter.",
     model="One big circle: center dot, a red radius and a green diameter meeting at the center, circumference traced in blue.",
     avoid="π and working out the circumference (later); swapping the words radius and diameter.",
-    strands=["multiplication (fluency)", "pie charts (last week)", "fractions of amounts (last month)", "decimals (last term)"],
+    strands=["multiplication (fluency)", "decimal sequences (last week)", "fractions of amounts (last month)", "decimals (last term)"],
     checks=["Double 154 = 308.", "74 ÷ 2 = 37.", "2 times 5 km = 10 km."],
     gate="if double and half are not secure, practice them first (d = 2 × r rests on doubling).",
     vocab=[("radius", "center to the edge"), ("diameter", "edge to edge through the center"), ("circumference", "the distance around the edge")],
@@ -311,11 +312,11 @@ L["warm4_guides"] = [
         tools=[{"k": "multchart", "col": 12, "hit": [8, 12]}, {"k": "array", "rows": 8, "cols": 12, "split": 10, "showTotal": True}],
         support=_S(["Build 8 rows of 12 cubes.", "Split each row into 10 and 2: 80 and 16.", "96 cubes."], ["Draw an area model: 8 by 10 and 8 by 2.", "80 + 16 = 96."],
                    "“12 is 10 and 2.”", [{"k": "array", "rows": 8, "cols": 12, "split": 10, "showTotal": True}])),
-    _gd(intro="We read a pie chart.", steps=["Half the circle is red.", "Half of 40 is 20.", "Write 20."], point="The whole circle is all 40 children, so half the circle is half of 40.",
-        ell="Frame: “Half of 40 is ___.”", tier2="Share 40 counters into 2 groups.", watch="Writing 40. Response: “Is all of the circle red?”",
-        tools=[{"k": "barmodel", "mode": "share", "total": 40, "groups": 2, "each": "?", "answer": 20}],
-        support=_S(["Fold a paper circle in half. Color one half red.", "Share 40 counters onto the 2 halves: 20 on red."], ["Draw a bar of 40 split into 2 equal parts: 20 each."],
-                   "“The whole circle is 40 children.”", [{"k": "barmodel", "mode": "share", "total": 40, "groups": 2, "each": "?", "answer": 20}, {"k": "counters", "n": 40, "rows": 10}])),
+    _gd(intro="We continue a decimal sequence.", steps=["Each step adds 0.25.", "0.75 + 0.25 = 1.", "Write 1."], point="The numbers go up by 0.25 each time. 4 quarters make 1 whole, so after 0.75 comes 1.",
+        ell="Frame: “The next number is ___.”", tier2="Jump in quarters on a number line from 0 to 1.", watch="Writing 0.100 or 0.80. Response: “75 hundredths and 25 hundredths make 100 hundredths. That is 1.”",
+        tools=[{"k": "numberline", "from": 0, "to": 1, "den": 4, "labels": "all", "jumps": [[0, 0.25, "+ 0.25"], [0.25, 0.5, "+ 0.25"], [0.5, 0.75, "+ 0.25"], [0.75, 1, "+ 0.25"]]}],
+        support=_S(["Use 4 quarter coins (25 dh each) and count: 25, 50, 75, 100 dh.", "100 dh is QR 1, so the next number is 1."], ["Draw a number line 0 to 1 in quarters.", "Jump 0.25 each time: 0.25, 0.5, 0.75, 1."],
+                   "“Add 0.25 each time.”", [{"k": "numberline", "from": 0, "to": 1, "den": 4, "labels": "all"}, {"k": "decimalgrid", "shaded": 75}])),
     _gd(intro="We find a fraction of an amount.", steps=["1/5 means 1 of 5 equal parts.", "40 ÷ 5 = 8.", "Write 8."], point="To find 1/5 of 40, we share 40 into 5 equal parts.",
         ell="Frame: “1/5 of 40 is ___.”", tier2="Use a bar of 5 equal parts.", watch="Writing 200 or 35. Response: “Share 40 into 5 equal parts.”",
         tools=[{"k": "barmodel", "mode": "share", "total": 40, "groups": 5, "each": "?", "answer": 8}],

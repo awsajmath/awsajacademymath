@@ -261,6 +261,15 @@ def ensure_main():
 
 
 def index_entry(c, drafts_idx):
+    """main's index.json entry; L['enrichment'] (beyond CCSS) always comes from the def, so the site lists the lesson
+    under "Enrichment (beyond CCSS)" even when drafts' index.json is older than the def."""
+    e = dict(_index_entry(c, drafts_idx))
+    if c['L'].get('enrichment'): e['enrichment'] = True
+    else: e.pop('enrichment', None)
+    return e
+
+
+def _index_entry(c, drafts_idx):
     if c['id'] in drafts_idx: return drafts_idx[c['id']]
     L, s = c['L'], c['slug']
     t = open(os.path.join(c['dir'], 'index.html'), encoding='utf-8').read()
