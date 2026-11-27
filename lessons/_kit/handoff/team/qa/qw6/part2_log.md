@@ -127,6 +127,7 @@
 - [tools] bare multchart (prereq C, wedo[2]) -> multchart 4 × 5 + volume 4 by 5 by 3; volume 2 × 3 × 4 and 3 × 3 × 3; exits had no tools -> volume 5 by 4 by 6; column 72 × 7 + volume 9 by 8 by 7
 - [support] support cards on 19 problems (build 1 layer of cubes, stack the layers; layers of a given base for the missing height) + 4 warm4_guides; tools preloaded
 - answers recomputed (12; 24; 60; 24; 192; 4 m; 60; No 60; 3 cuboids; 30; 80; 60; 105; any 48; 4; T F T; 240; 120; 504): correct.
+- [support] all 20 lessons: warm4_guides also copied into warm4[i]['guide'] (renderer reads only that); re-rendered
 
 ## Needs shared fix
 - defs/_yb51.py tri(): the height label goes on the "wider side" of the dashed height; for a triangle whose height is outside (G5_Area_of_any_triangle youdo[7]) it lands inside the triangle next to the slanted side. Proposed: when foot is outside the base, put the label on the outer side of the dashed line.
