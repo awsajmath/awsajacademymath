@@ -83,3 +83,11 @@
 - [tools] wedo[0], wedo[1], youdo[1], youdo[2], youdo[4] loaded 1 number -> both numbers of the problem; youdo[5] and both exits had no tools -> pv charts with the problem's numbers
 - [support] support cards on 21 problems + 4 warm4_guides (48 ÷ 6, clock 7:15 to 7:50, 6 cm square bar, square right angles); tools preloaded
 - practice-level: warm-up 48 ÷ 6, elapsed time, square perimeter, right angles: G3 level, no change
+
+## Needs shared fix
+- render_site.py / render_sheet_weasy.py: L["warm4_guides"] (set in all 11 defs) is not emitted anywhere yet (no data-q hook / guide for warm-up boxes); player session (PLAYER.md item 9) owns it.
+- render_sheet_weasy.py fit search: a We Do problem can be moved off the main sheet and, when Extra Practice is full, end up on the slides only (G4_Order_fractions_less_than_1 We Do 4 before the fix). Proposal: never drop a We Do item from paper; drop a ★★★ You Do first.
+- render_sheet2 big(): a big line with no answer box renders at a smaller size than one with a box (G4_Partition_numbers_to_1000000 Extra You Do 3, "35,462 =" and "+ 60 + 2" look small). Proposal: size big lines the same with or without a box.
+- render (warm-up cell): wq(..., None, ...) in G4_Powers_of_10 warm box 2 (elapsed time) shows a stray horizontal line above the prompt; cosmetic.
+
+COUNTS reviewed=11 found=49 fixed=49 by type: math=1, picture-mismatch=0, count-mismatch=0, unanswerable=0, wording-sped-ell=8, teacher-notes=0, omission=2, fraction-slash=1, money=0, layout-overflow=1, layout-fill=0, layout-pages=0, work-area=0, ccss-test-type=0, spelling-style=0, repeat=0, other=0, practice-level=14, tools=11, support=11 (support cards on 227 problems + 44 warm4_guides)
