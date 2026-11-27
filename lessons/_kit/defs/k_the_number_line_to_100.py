@@ -305,3 +305,52 @@ L["warm4_guides"] = [
         ell="Frame: “After 60 comes ___.”", tier2="Count ten rods: 4, 5, 6, 7 rods.", watch="Circling 61. Response: “We add a ten, not a one.”", tools=[{"k": "hundred", "end": 100, "multiples": 10}],
         support=S(["Lay 6 ten rods: count 10, 20 ... 60.", "Add 1 rod: 70."], ["Draw 7 sticks.", "Write 10, 20 ... 70 under them."], "“60 and 1 more ten is 70.”", [{"k": "bundles", "tens": 7, "ones": 0}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Numbers on a number line to 100: the problem's piece of the line with its "?" boxes (the lesson's model) first; the
+# same numbers as number cards laid in a row on the floor, some face down (the concrete walk) second; that row of the
+# hundred square (the line cut into rows of 10) third. 0 to 100 with only 0, 50 and 100: the 100 bead string (a cone at
+# 50, the middle) and the hundred square, to say left or right of the middle.
+from lessons import set_best, set_support_tools  # noqa: E402
+SEG = lambda lo, hi, *q: {"k": "numberline", "from": lo, "to": hi, "step": 1, "labels": "all", "marks": [{"at": x, "show": "?", "answer": x} for x in q]}
+NC = lambda lo, hi, *q: {"k": "numcards", "from": lo, "to": hi, "hide": list(q)}
+HR = lambda lo, hi, *q: {"k": "hundred", "end": 100, "window": [lo - (lo - 1) % 10 if lo % 10 else lo - 9, ((hi + 9) // 10) * 10], "hide": list(q)}
+MISS = lambda lo, hi, *q: [SEG(lo, hi, *q), NC(lo, hi, *q), HR(lo, hi, *q)]
+TENS = lambda *q: [{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [{"at": x, "show": "?", "answer": x} for x in q]}, {"k": "rod", "n": 10}, {"k": "hundred", "end": 100, "multiples": 10, "hide": list(q)}]
+MID = lambda *m: [{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": [0, 50, 100], "marks": list(m)}, {"k": "rekenrek", "beads": 100, "show": max(x for x in m if x != 50) if any(x != 50 for x in m) else 50}, {"k": "hundred", "end": 100, "shade": list(m)}]
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 7, "frames": 1}, {"k": "partwhole", "whole": 10, "parts": [7, "?"], "answer": 3}, {"k": "fingers", "n": 7}],
+        [{"k": "compare", "a": 18, "b": 12}, {"k": "tenframe", "count": 18, "frames": 2}, {"k": "numbertrack", "from": 10, "to": 20, "marker": 18}],
+        [{"k": "storymat", "scene": "tree", "item": "bird", "start": 5, "change": 2, "action": "join", "answer": 7}, {"k": "tenframe", "count": 5, "count2": 2}, {"k": "fingers", "n": 7}],
+        [{"k": "hundred", "end": 100, "multiples": 10, "hide": [70]}, {"k": "bundles", "tens": 7, "ones": 0}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [40, 50, 60, {"at": 70, "show": "?", "answer": 70}]}],
+    ],
+    "prereq": [
+        [{"k": "numbertrack", "from": 67, "to": 71, "hide": [70], "marker": 69}, {"k": "rekenrek", "beads": 100, "show": 69}, HR(61, 70, 70)],
+        [{"k": "numbertrack", "from": 77, "to": 81, "hide": [80], "marker": 79}, {"k": "bundles", "tens": 7, "ones": 9}, HR(71, 80, 80)],
+        MISS(26, 29, 28),
+    ],
+    "ido": [MISS(80, 90, 84, 86, 87), MISS(53, 63, 54, 55, 62, 63),
+            [{"k": "numberline", "from": 0, "to": 50, "step": 10, "labels": "all", "marks": [{"at": x, "show": "?", "answer": x} for x in (10, 20, 30, 40)]}, {"k": "bundles", "tens": 5, "ones": 0}, {"k": "hundred", "end": 50, "multiples": 10}]],
+    "wedo": [MISS(72, 82, 73, 79, 81), TENS(20, 40, 60, 80), MID(21, 50), MID(94, 50)],
+    "youdo": [[SEG(0, 10, 2, 5, 9), {"k": "numbertrack", "from": 0, "to": 10, "hide": [2, 5, 9]}, NC(0, 10, 2, 5, 9)], MISS(50, 60, 52, 55, 59), MISS(90, 100, 92, 93, 95, 99),
+              MISS(63, 73, 67, 70, 72), TENS(30, 50, 70, 90), MISS(70, 80, 72, 77), MID(28, 65, 92), MID(50, 59)],
+    "exit": [MISS(70, 80, 75), MID(39, 50)],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 7, "count2": 3, "frames": 1}, {"k": "tenframe", "count": 7, "frames": 1}),
+        ({"k": "bundles", "tens": 1, "ones": 8}, {"k": "numbertrack", "from": 10, "to": 20, "marker": 12}),
+        ({"k": "counters", "n": 7, "rows": 5}, {"k": "dotcards", "n": 7, "layout": "line", "parts": [5, 2]}),
+        ({"k": "rod", "n": 7}, {"k": "numberline", "from": 0, "to": 70, "step": 10, "labels": "all"}),
+    ],
+    "prereq": [({"k": "rekenrek", "beads": 100, "show": 69}, {"k": "numbertrack", "from": 67, "to": 70, "hide": [70]}), ({"k": "bundles", "tens": 7, "ones": 9}, {"k": "bundles", "tens": 8, "ones": 0}),
+               (NC(26, 29, 28), SEG(26, 29, 28))],
+    "ido": [(NC(80, 90, 84, 86, 87), SEG(80, 90, 84, 86, 87)), (NC(53, 63, 54, 55, 62, 63), SEG(53, 63, 54, 55, 62, 63)),
+            ({"k": "rod", "n": 5}, {"k": "numberline", "from": 0, "to": 50, "step": 10, "labels": "all", "jumps": [[i, i + 10, "+10"] for i in range(0, 50, 10)]})],
+    "wedo": [(NC(72, 82, 73, 79, 81), SEG(72, 82, 73, 79, 81)), ({"k": "rod", "n": 10}, TENS(20, 40, 60, 80)[0]), ({"k": "rekenrek", "beads": 100, "show": 21}, MID(21, 50)[0]), ({"k": "rekenrek", "beads": 100, "show": 94}, MID(94, 50)[0])],
+    "youdo": [(NC(0, 10, 2, 5, 9), SEG(0, 10, 2, 5, 9)), (NC(50, 60, 52, 55, 59), SEG(50, 60, 52, 55, 59)), (NC(90, 100, 92, 93, 95, 99), SEG(90, 100, 92, 93, 95, 99)),
+              (NC(63, 73, 67, 70, 72), SEG(63, 73, 67, 70, 72)), ({"k": "rod", "n": 10}, TENS(30, 50, 70, 90)[0]), (NC(70, 80, 72, 77), SEG(70, 80, 72, 77)),
+              ({"k": "rekenrek", "beads": 100, "show": 50}, MID(28, 65, 92)[0]), ({"k": "rekenrek", "beads": 100, "show": 59}, MID(50, 59)[0])],
+    "exit": [(NC(70, 80, 75), SEG(70, 80, 75)), ({"k": "rekenrek", "beads": 100, "show": 39}, MID(39, 50)[0])],
+})

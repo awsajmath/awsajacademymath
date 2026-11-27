@@ -275,3 +275,54 @@ L["warm4_guides"] = [
        [{"k": "shapes2d", "shapes": ["circle", "rectangle", "triangle"], "hideNames": True}],
        S(["Hold a circle, rectangle and triangle block.", "Count the sides of each."], ["Draw a rectangle.", "Number its 4 sides."], "“4 sides, 4 corners: a rectangle.”", [{"k": "shapes2d", "shape": "rectangle", "show": ["sides"]}])),
 ]
+
+# ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# 10 as a full ten frame and as 1 ten: the ten frame (the lesson's model: no empty space is 10; the empty spaces are
+# what is missing) first; 10 cubes snapped into 1 rod / a bundle of 10 straws (10 ones are 1 ten) second; 10 fingers
+# (two hands of 5) or the part-whole of 10 third.
+from lessons import set_best, set_support_tools  # noqa: E402
+TF = lambda a, b=None: dict({"k": "tenframe", "count": a, "frames": 1}, **({"count2": b} if b else {}))
+TEN = {"k": "bundles", "tens": 1, "ones": 0}
+FG = {"k": "fingers", "n": 10}
+PW = lambda a: {"k": "partwhole", "whole": 10, "parts": [a, "?"], "answer": 10 - a}
+FILL = lambda a: [TF(a), PW(a), {"k": "rekenrek", "beads": 20, "show": a}]
+MAKE = lambda a: [TF(a, 10 - a), {"k": "partwhole", "whole": "?", "parts": [a, 10 - a], "answer": 10}, {"k": "cube", "towers": [a, 10 - a]}]
+set_best(L, {
+    "warm": [
+        [{"k": "dotcards", "n": 5, "layout": "domino", "parts": [4, 1]}, {"k": "fingers", "n": 5}, {"k": "tenframe", "count": 4, "count2": 1}],
+        [{"k": "compare", "a": 6, "b": 9}, {"k": "cube", "towers": [6, 9]}, {"k": "matchline", "a": 6, "b": 9, "kind_a": "counter", "kind_b": "counter", "spread": "even"}],
+        [{"k": "objects", "kind": "apple", "n": 6}, TF(6), {"k": "storymat", "scene": "plate", "item": "apple", "start": 6, "change": 2, "action": "leave", "answer": 4}],
+        [{"k": "shapes2d", "shapes": ["circle", "rectangle", "triangle"], "show": ["sides"], "hideNames": True}, {"k": "patternblocks", "pieces": ["square", "triangle"]}],
+    ],
+    "prereq": [
+        [{"k": "dice", "n": 1, "value": 5}, {"k": "flashdots", "n": 5, "style": "dice", "seconds": 2}, {"k": "dotcards", "n": 5, "layout": "dice"}],
+        [TF(8), {"k": "flashdots", "n": 8, "style": "tenframe", "seconds": 2}, {"k": "fingers", "n": 8}],
+        [{"k": "countmat", "n": 9, "kind": "star", "layout": "scatter"}, {"k": "objects", "kind": "star", "n": 9}, TF(9)],
+    ],
+    "ido": [[TF(10), TEN, FG], MAKE(4), [{"k": "countmat", "n": 10, "kind": "counter", "layout": "scatter"}, TF(10), {"k": "counters", "n": 10}]],
+    "wedo": [FILL(9), [TF(5, 5), FG, {"k": "cube", "towers": [5, 5]}], [TF(10), TEN, {"k": "rod", "n": 1}], FILL(6)],
+    "youdo": [
+        [{"k": "countmat", "n": 10, "kind": "apple", "layout": "array"}, {"k": "objects", "kind": "apple", "n": 10}, TF(10)],
+        FILL(8),
+        [TF(10), TF(7), {"k": "matchline", "a": 10, "b": 7, "kind_a": "counter", "kind_b": "counter", "spread": "even"}],
+        MAKE(3), FILL(7),
+        [TEN, {"k": "rod", "n": 1}, TF(10)],
+        [TF(10), {"k": "counters", "n": 10}, TF(9)],
+        [{"k": "dice", "n": 3, "values": [5, 3, 2]}, TF(10), {"k": "partwhole", "whole": "?", "parts": [5, 3, 2], "answer": 10}],
+    ],
+    "exit": [MAKE(2), FILL(1)],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "counters", "n": 5, "rows": 5}, {"k": "dotcards", "n": 5, "layout": "line", "parts": [4, 1]}),
+        ({"k": "cube", "towers": [6, 9]}, {"k": "matchline", "a": 6, "b": 9, "kind_a": "counter", "kind_b": "counter", "spread": "even"}),
+        (TF(6), {"k": "objects", "kind": "apple", "n": 6}),
+        ({"k": "patternblocks", "pieces": ["square", "triangle"]}, {"k": "shapes2d", "shape": "rectangle", "show": ["sides"]}),
+    ],
+    "prereq": [({"k": "counters", "n": 5, "rows": 3}, {"k": "dotcards", "n": 5, "layout": "dice"}), (TF(8), TF(8)), ({"k": "counters", "n": 9, "rows": 5}, {"k": "objects", "kind": "star", "n": 9})],
+    "ido": [([TF(10), {"k": "cube", "n": 10}], TF(10)), (TF(4, 6), TF(4, 6)), ({"k": "counters", "n": 10}, {"k": "countmat", "n": 10, "kind": "counter", "layout": "scatter"})],
+    "wedo": [(TF(9), TF(9, 1)), (FG, TF(5, 5)), ([TF(10), {"k": "cube", "n": 10}], TEN), (TF(6), TF(6, 4))],
+    "youdo": [({"k": "counters", "n": 10, "rows": 5}, {"k": "objects", "kind": "apple", "n": 10}), (TF(8), TF(8)), ([TF(10), TF(7)], [TF(10), TF(7)]), (TF(3), TF(3, 7)), (TF(7), TF(7, 3)),
+              ({"k": "cube", "n": 10}, TEN), ({"k": "counters", "n": 10}, [TF(10), TF(9)]), ({"k": "dice", "n": 3, "values": [5, 3, 2]}, TF(10))],
+    "exit": [(TF(2), TF(2, 8)), (TF(1), TF(1, 9))],
+})
