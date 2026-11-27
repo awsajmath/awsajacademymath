@@ -236,6 +236,9 @@ body.fillg[data-level="2"] .support svg[data-hs], div[data-level="2"] .support s
    the size of the boxes; boxes taller than before and as wide as the answer needs (sizes set per line by _answers) */
 body.fillg p.ans { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; column-gap: 0.8em; row-gap: 0.3em;
   line-height: 1.4; margin: 1.5mm 0; text-align: center; }
+/* a wrapping flex row inside a column-flex cell: without a definite width WeasyPrint sizes its height as if every
+   item wrapped onto its own line (the row then reserves 2x the height and starves the picture above it) */
+body.fillg p.ans { min-width: 100%; box-sizing: border-box; }
 body.fillg p.ans .u { white-space: nowrap; } body.fillg p.ans .u.wd { white-space: normal; max-width: 100%; } body.fillg p.ans .nw { white-space: nowrap; }
 body.fillg p.ans .box, body.fillg p.ans .box.sm { height: 1.35em; margin: 0 0.1em; vertical-align: middle; }
 body.fillg .cell > p.frame:not(.ans), body.fillg .cell > p.big:not(.ans), body.fillg .choices { text-align: center; }
@@ -901,7 +904,10 @@ def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=Fals
 
 
 FRAC_SHEET_CSS = (".sfrac.fbox > .fn .box, .sfrac.fbox > .fd .box { margin: 0.4mm 0; }"
-                  " p.ans .sfrac { vertical-align: middle; } .sfrac .box { display: inline-block; }")
+                  " p.ans .sfrac { vertical-align: middle; } .sfrac .box { display: inline-block; }"
+                  # the denominator's glyph box (Andika's tall ascent + descent) hangs about 0.28em below its 1.05 line:
+                  # pad it so the fraction's own box holds it and it never crosses the bottom edge of its cell
+                  " .cell:not(.calcA) .sfrac > .fd { padding-bottom: 0.2em; }")
 FULL = re.compile(r'<div (?:data-q="[^"]*" )?class="(?:hasgrid )?cell[^"]*\bfull\b')
 
 
