@@ -267,3 +267,84 @@ L["warm4_guides"] = [
        [{"k": "tenframe", "count": 8}, {"k": "fingers", "n": 8}],
        S(["Put 5 red and 3 yellow counters on a ten frame.", "Count all: 8."], ["Draw 5 dots and 3 dots.", "Count all: 8."], "“5 and 3 make 8 altogether.”", [{"k": "partwhole", "whole": "?", "parts": [5, 3], "answer": 8}])),
 ]
+
+# ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
+# this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "hideNames": True}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "vertices"]}, {"k": "patternblocks", "pieces": ["triangle"]}],
+        [{"k": "tenframe", "count": 7}, {"k": "dotcards", "n": 7, "layout": "frame"}, {"k": "rekenrek", "beads": 20, "show": 7}],
+        [{"k": "numbertrack", "from": 3, "to": 10, "hide": [7], "marker": 6}, {"k": "cube", "towers": [6, 7]}, {"k": "tenframe", "count": 6}],
+        [{"k": "tenframe", "count": 8}, {"k": "dotcards", "n": 8, "layout": "frame"}, {"k": "rekenrek", "beads": 20, "show": 8}],
+    ],
+    "prereq": [
+        [{"k": "numberline", "from": 0, "to": 10, "labels": "all"}, {"k": "estimateline", "from": 0, "to": 10, "half": True, "ticks": "none", "n": 7}, {"k": "rekenrek", "beads": 20, "show": 7}],
+        [{"k": "numberline", "from": 0, "to": 10, "labels": "ends"}, {"k": "estimateline", "from": 0, "to": 10, "half": True, "ticks": "none", "n": 5}, {"k": "numbertrack", "from": 0, "to": 10}],
+        [{"k": "numberline", "from": 0, "to": 10, "labels": "ends"}, {"k": "estimateline", "from": 0, "to": 10, "half": True, "ticks": "none", "n": 2}, {"k": "rekenrek", "beads": 20, "show": 2}],
+    ],
+    "ido": [
+        [{"k": "numberline", "from": 10, "to": 20, "labels": "all"}, {"k": "estimateline", "from": 10, "to": 20, "half": True, "ticks": "none", "n": 20}, {"k": "rekenrek", "beads": 20, "show": 20}],
+        [{"k": "numberline", "from": 10, "to": 20, "labels": "ends"}, {"k": "estimateline", "from": 10, "to": 20, "half": True, "ticks": "none", "n": 13}, {"k": "rekenrek", "beads": 20, "show": 13}],
+        [{"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [15]}, {"k": "estimateline", "from": 10, "to": 20, "half": True, "ticks": "none", "n": 17}, {"k": "rekenrek", "beads": 20, "show": 17}],
+    ],
+    "wedo": [
+        [{"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [15]}, {"k": "estimateline", "from": 10, "to": 20, "half": True, "ticks": "none", "n": 12}, {"k": "rekenrek", "beads": 20, "show": 12}],
+        [{"k": "numbertrack", "from": 10, "to": 15}, {"k": "numberline", "from": 10, "to": 15, "labels": "all"}, {"k": "numcards", "from": 10, "to": 15}],
+        [{"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [15]}, {"k": "estimateline", "from": 10, "to": 20, "half": True, "ticks": "none", "n": 15}, {"k": "rekenrek", "beads": 20, "show": 15}],
+        [{"k": "numberline", "from": 10, "to": 20, "labels": "ends"}, {"k": "estimateline", "from": 10, "to": 20, "half": True, "ticks": "none", "n": "?", "at": 20}, {"k": "rekenrek", "beads": 20, "show": 20}],
+    ],
+    "youdo": [
+        [{"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [15, 19]}, {"k": "estimateline", "from": 10, "to": 20, "half": True, "ticks": "none", "n": 19}, {"k": "rekenrek", "beads": 20, "show": 19}],
+        [{"k": "numbertrack", "from": 15, "to": 20}, {"k": "numberline", "from": 15, "to": 20, "labels": "all"}, {"k": "numcards", "from": 15, "to": 20}],
+        [{"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [12, 15]}, {"k": "estimateline", "from": 10, "to": 20, "half": True, "ticks": "none", "n": 12}, {"k": "rekenrek", "beads": 20, "show": 12}],
+        [{"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [15]}, {"k": "estimateline", "from": 10, "to": 20, "half": True, "ticks": "none", "n": 16}, {"k": "rekenrek", "beads": 20, "show": 16}],
+        [{"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [15]}, {"k": "estimateline", "from": 10, "to": 20, "half": True, "ticks": "none", "n": 18}, {"k": "rekenrek", "beads": 20, "show": 18}],
+        [{"k": "numberline", "from": 10, "to": 20, "labels": "ends"}, {"k": "estimateline", "from": 10, "to": 20, "half": True, "ticks": "none", "n": "?", "at": 11}, {"k": "rekenrek", "beads": 20, "show": 11}],
+        [{"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [15]}, {"k": "estimateline", "from": 10, "to": 20, "half": True, "ticks": "none", "n": 16}, {"k": "rekenrek", "beads": 20, "show": 16}],
+        [{"k": "numberline", "from": 0, "to": 20, "labels": "ends"}, {"k": "estimateline", "from": 0, "to": 20, "half": True, "ticks": "none", "n": 0}, {"k": "rekenrek", "beads": 20, "show": 0}],
+    ],
+    "exit": [
+        [{"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [15]}, {"k": "estimateline", "from": 10, "to": 20, "half": True, "ticks": "none", "n": 14}, {"k": "rekenrek", "beads": 20, "show": 14}],
+        [{"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [15]}, {"k": "estimateline", "from": 10, "to": 20, "half": True, "ticks": "none", "n": 18}, {"k": "rekenrek", "beads": 20, "show": 18}],
+    ],
+})
+# support card: (concrete_tool = the virtual twin of the hands-on materials, visual_tool = the picture way)
+set_support_tools(L, {
+    "warm": [
+        ({"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "hideNames": True}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "vertices"]}),
+        ({"k": "tenframe", "count": 7}, {"k": "dotcards", "n": 7, "layout": "frame"}),
+        ({"k": "cube", "n": 6}, {"k": "dotcards", "n": 6, "layout": "line"}),
+        ({"k": "tenframe", "count": 5, "count2": 3}, {"k": "dotcards", "n": 5, "layout": "line", "parts": [5, 3]}),
+    ],
+    "prereq": [
+        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "numberline", "from": 0, "to": 10, "labels": "all"}),
+        ({"k": "estimateline", "from": 0, "to": 10, "half": True, "ticks": "none", "n": 5}, {"k": "numberline", "from": 0, "to": 10, "labels": "ends"}),
+        ({"k": "numbertrack", "from": 0, "to": 10}, {"k": "numbertrack", "from": 0, "to": 10, "marker": 2}),
+    ],
+    "ido": [
+        ({"k": "numcards", "from": 9, "to": 21}, {"k": "numberline", "from": 10, "to": 20, "labels": "all"}),
+        ({"k": "estimateline", "from": 10, "to": 20, "half": True, "ticks": "none", "n": 13}, {"k": "numberline", "from": 10, "to": 20, "labels": "ends"}),
+        ({"k": "countmat", "n": 10, "kind": "counter", "layout": "scatter"}, {"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [15]}),
+    ],
+    "wedo": [
+        ({"k": "rekenrek", "beads": 20, "show": 12}, {"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [15]}),
+        ({"k": "numcards", "from": 10, "to": 15}, {"k": "numbertrack", "from": 10, "to": 15}),
+        ({"k": "countmat", "n": 10, "kind": "counter", "layout": "line"}, {"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [15]}),
+        ({"k": "rekenrek", "beads": 20, "show": 20}, {"k": "numberline", "from": 10, "to": 20, "labels": "ends"}),
+    ],
+    "youdo": [
+        ({"k": "numbertrack", "from": 10, "to": 20}, {"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [15, 19]}),
+        ({"k": "numcards", "from": 15, "to": 20}, {"k": "numbertrack", "from": 15, "to": 20}),
+        ({"k": "numbertrack", "from": 10, "to": 20}, {"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [12, 15]}),
+        ({"k": "countmat", "n": 10, "kind": "counter", "layout": "scatter"}, {"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [15]}),
+        ({"k": "rekenrek", "beads": 20, "show": 18}, {"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [15]}),
+        ({"k": "rekenrek", "beads": 20, "show": 11}, {"k": "numberline", "from": 10, "to": 20, "labels": "ends"}),
+        ({"k": "estimateline", "from": 10, "to": 20, "half": True, "ticks": "none", "n": 16}, {"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [15]}),
+        ({"k": "estimateline", "from": 0, "to": 20, "half": True, "ticks": "none", "n": 0}, {"k": "numberline", "from": 0, "to": 20, "labels": "ends"}),
+    ],
+    "exit": [
+        ({"k": "countmat", "n": 10, "kind": "counter", "layout": "scatter"}, {"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [15]}),
+        ({"k": "rekenrek", "beads": 20, "show": 18}, {"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [15]}),
+    ],
+})

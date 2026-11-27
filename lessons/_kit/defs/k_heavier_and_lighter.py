@@ -283,3 +283,84 @@ L["warm4_guides"] = [
        S(["Build towers of 7 and 4 cubes.", "Stand them side by side.", "Count the cubes sticking up: 3."], ["Draw 7 dots and 4 dots in 2 rows.", "Match them with lines.", "Count the dots left over: 3."],
          "“7 is 3 more than 4.”", [{"k": "compare", "a": 7, "b": 4}, {"k": "counters", "n": 11}])),
 ]
+
+# ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
+# this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "dotcards", "n": 4, "layout": "domino", "parts": [2, 2]}, {"k": "flashdots", "n": 4, "style": "tenframe", "seconds": 2, "parts": [2, 2]}, {"k": "tenframe", "count": 4}],
+        [{"k": "hundred", "window": [41, 50], "hide": [50]}, {"k": "numberline", "from": 41, "to": 50, "labels": "all"}],
+        [{"k": "tenframe", "count": 6, "frames": 1}, {"k": "numberline", "from": 3, "to": 7, "labels": "all", "marks": [6], "jumps": [[6, 5, "-1"]]}, {"k": "storymat", "scene": "beach", "item": "ball", "start": 6, "change": 1, "action": "leave"}],
+        [{"k": "compare", "a": 7, "b": 4}, {"k": "matchline", "a": 7, "b": 4, "kind_a": "apple", "kind_b": "apple", "mode": "objects"}, {"k": "cube", "towers": [7, 4]}],
+    ],
+    "prereq": [
+        [{"k": "scale", "mode": "balance", "left": ["apple"], "right": ["cube"]}, {"k": "sorter", "items": ["melon", "paper clip"], "groups": ["heavy", "light"]}, {"k": "scale", "mode": "dial", "value": 6, "max": 10, "step": 1, "unit": "cubes"}],
+        [{"k": "counters", "n": 8}, {"k": "countmat", "n": 8, "kind": "counter", "layout": "line"}, {"k": "tenframe", "count": 8}],
+        [{"k": "scale", "mode": "balance", "left": ["cube"], "right": ["apple"]}, {"k": "sorter", "items": ["book", "pencil"], "groups": ["heavy", "light"]}, {"k": "scale", "mode": "dial", "value": 6, "max": 10, "step": 1, "unit": "cubes"}],
+    ],
+    "ido": [
+        [{"k": "scale", "mode": "balance", "left": ["apple"], "right": ["cube"]}, {"k": "sorter", "items": ["apple", "feather"], "groups": ["heavy", "light"]}, {"k": "scale", "mode": "dial", "value": 6, "max": 10, "step": 1, "unit": "cubes"}],
+        [{"k": "scale", "mode": "balance", "left": ["cube", "cube"], "right": ["cube"]}, {"k": "sorter", "items": ["pencil", "feather"], "groups": ["heavy", "light"]}, {"k": "scale", "mode": "dial", "value": 6, "max": 10, "step": 1, "unit": "cubes"}],
+        [{"k": "scale", "mode": "balance", "left": ["cube", "cube"], "right": ["cube", "cube"]}, {"k": "sorter", "items": ["heavy", "light", "large", "small"], "groups": ["fits", "does not fit"]}, {"k": "cube", "towers": [2, 2]}],
+    ],
+    "wedo": [
+        [{"k": "scale", "mode": "balance", "left": ["cube"], "right": ["apple"]}, {"k": "sorter", "items": ["melon", "feather"], "groups": ["heavy", "light"]}, {"k": "scale", "mode": "dial", "value": 6, "max": 10, "step": 1, "unit": "cubes"}],
+        [{"k": "scale", "mode": "balance", "left": ["cube"], "right": ["apple"]}, {"k": "sorter", "items": ["balloon", "can", "ball"], "groups": ["heavy", "light"]}, {"k": "scale", "mode": "dial", "value": 6, "max": 10, "step": 1, "unit": "cubes"}],
+        [{"k": "scale", "mode": "balance", "left": ["apple"], "right": ["ball"]}, {"k": "sorter", "items": ["ball", "feather"], "groups": ["heavy", "light"]}, {"k": "scale", "mode": "dial", "value": 6, "max": 10, "step": 1, "unit": "cubes"}],
+        [{"k": "scale", "mode": "balance", "left": ["car"], "right": ["ball"]}, {"k": "sorter", "items": ["heavy", "light", "large", "small"], "groups": ["fits", "does not fit"]}, {"k": "scale", "mode": "dial", "value": 6, "max": 10, "step": 1, "unit": "cubes"}],
+    ],
+    "youdo": [
+        [{"k": "scale", "mode": "balance", "left": ["apple"], "right": ["cube"]}, {"k": "sorter", "items": ["book", "feather"], "groups": ["heavy", "light"]}, {"k": "scale", "mode": "dial", "value": 6, "max": 10, "step": 1, "unit": "cubes"}],
+        [{"k": "scale", "mode": "balance", "left": ["apple"], "right": ["cube"]}, {"k": "sorter", "items": ["spoon", "feather"], "groups": ["heavy", "light"]}, {"k": "scale", "mode": "dial", "value": 6, "max": 10, "step": 1, "unit": "cubes"}],
+        [{"k": "scale", "mode": "balance", "left": ["cube", "cube", "cube"], "right": ["cube", "cube", "cube"]}, {"k": "sorter", "items": ["heavy", "light", "large", "small"], "groups": ["fits", "does not fit"]}, {"k": "cube", "towers": [3, 3]}],
+        [{"k": "scale", "mode": "balance", "left": ["car"], "right": ["ball"]}, {"k": "sorter", "items": ["book", "pencil"], "groups": ["heavy", "light"]}, {"k": "scale", "mode": "dial", "value": 6, "max": 10, "step": 1, "unit": "cubes"}],
+        [{"k": "scale", "mode": "balance", "left": ["ball"], "right": ["apple"]}, {"k": "sorter", "items": ["ball", "bottle"], "groups": ["heavy", "light"]}, {"k": "scale", "mode": "dial", "value": 6, "max": 10, "step": 1, "unit": "cubes"}],
+        [{"k": "scale", "mode": "balance", "left": ["cube"], "right": ["apple"]}, {"k": "sorter", "items": ["can", "bag"], "groups": ["heavy", "light"]}, {"k": "scale", "mode": "dial", "value": 6, "max": 10, "step": 1, "unit": "cubes"}],
+        [{"k": "scale", "mode": "balance", "left": ["cube"], "right": ["apple"]}, {"k": "sorter", "items": ["heavy", "light", "large", "small"], "groups": ["fits", "does not fit"]}, {"k": "scale", "mode": "dial", "value": 6, "max": 10, "step": 1, "unit": "cubes"}],
+        [{"k": "scale", "mode": "balance", "left": ["apple"], "right": ["cube"]}, {"k": "sorter", "items": ["book", "pencil"], "groups": ["heavy", "light"]}, {"k": "scale", "mode": "dial", "value": 6, "max": 10, "step": 1, "unit": "cubes"}],
+    ],
+    "exit": [
+        [{"k": "scale", "mode": "balance", "left": ["cup", "cup"], "right": ["ball"]}, {"k": "sorter", "items": ["bucket", "feather"], "groups": ["heavy", "light"]}, {"k": "scale", "mode": "dial", "value": 6, "max": 10, "step": 1, "unit": "cubes"}],
+        [{"k": "scale", "mode": "balance", "left": ["apple", "apple"], "right": ["leaf"]}, {"k": "sorter", "items": ["heavy", "light", "large", "small"], "groups": ["fits", "does not fit"]}, {"k": "scale", "mode": "dial", "value": 6, "max": 10, "step": 1, "unit": "cubes"}],
+    ],
+})
+# support card: (concrete_tool = the virtual twin of the hands-on materials, visual_tool = the picture way)
+set_support_tools(L, {
+    "warm": [
+        ({"k": "cube", "n": 2}, {"k": "dotcards", "n": 2, "layout": "line", "parts": [2, 2]}),
+        ({"k": "numbertrack", "from": 45, "to": 50, "hide": [50], "marker": 49}, {"k": "hundred", "window": [41, 50], "hide": [50]}),
+        ({"k": "countmat", "n": 6, "kind": "counter", "layout": "scatter"}, {"k": "dotcards", "n": 6, "layout": "line"}),
+        ({"k": "cube", "towers": [7, 4]}, {"k": "compare", "a": 7, "b": 4}),
+    ],
+    "prereq": [
+        ({"k": "scale", "mode": "balance", "left": ["apple"], "right": ["cube"]}, {"k": "sorter", "items": ["melon", "paper clip"], "groups": ["heavy", "light"]}),
+        ({"k": "compare", "a": 5, "b": 3}, {"k": "counters", "n": 8}),
+        ({"k": "scale", "mode": "balance", "left": ["cube"], "right": ["apple"]}, {"k": "sorter", "items": ["book", "pencil"], "groups": ["heavy", "light"]}),
+    ],
+    "ido": [
+        ({"k": "scale", "mode": "balance", "left": ["apple"], "right": ["cube"]}, {"k": "sorter", "items": ["apple", "feather"], "groups": ["heavy", "light"]}),
+        ({"k": "scale", "mode": "balance", "left": ["cube", "cube"], "right": ["cube"]}, {"k": "sorter", "items": ["pencil", "feather"], "groups": ["heavy", "light"]}),
+        ({"k": "scale", "mode": "balance", "left": ["cube", "cube"], "right": ["cube", "cube"]}, {"k": "sorter", "items": ["heavy", "light", "large", "small"], "groups": ["fits", "does not fit"]}),
+    ],
+    "wedo": [
+        ({"k": "scale", "mode": "balance", "left": ["cube"], "right": ["apple"]}, {"k": "sorter", "items": ["melon", "feather"], "groups": ["heavy", "light"]}),
+        ({"k": "scale", "mode": "balance", "left": ["cube"], "right": ["apple"]}, {"k": "sorter", "items": ["balloon", "can", "ball"], "groups": ["heavy", "light"]}),
+        ({"k": "scale", "mode": "balance", "left": ["apple"], "right": ["ball"]}, {"k": "sorter", "items": ["ball", "feather"], "groups": ["heavy", "light"]}),
+        ({"k": "fingers", "n": 5}, {"k": "scale", "mode": "balance", "left": ["car"], "right": ["ball"]}),
+    ],
+    "youdo": [
+        ({"k": "scale", "mode": "balance", "left": ["apple"], "right": ["cube"]}, {"k": "sorter", "items": ["book", "feather"], "groups": ["heavy", "light"]}),
+        ({"k": "scale", "mode": "balance", "left": ["apple"], "right": ["cube"]}, {"k": "sorter", "items": ["spoon", "feather"], "groups": ["heavy", "light"]}),
+        ({"k": "scale", "mode": "balance", "left": ["cube", "cube", "cube"], "right": ["cube", "cube", "cube"]}, {"k": "sorter", "items": ["heavy", "light", "large", "small"], "groups": ["fits", "does not fit"]}),
+        ({"k": "scale", "mode": "balance", "left": ["car"], "right": ["ball"]}, {"k": "sorter", "items": ["book", "pencil"], "groups": ["heavy", "light"]}),
+        ({"k": "scale", "mode": "balance", "left": ["ball"], "right": ["apple"]}, {"k": "jug", "scale": False, "jugs": [0.8, 0.3]}),
+        ({"k": "scale", "mode": "balance", "left": ["cube"], "right": ["apple"]}, {"k": "sorter", "items": ["can", "bag"], "groups": ["heavy", "light"]}),
+        ({"k": "fingers", "n": 5}, {"k": "scale", "mode": "balance", "left": ["cube"], "right": ["apple"]}),
+        ({"k": "scale", "mode": "balance", "left": ["apple"], "right": ["cube"]}, {"k": "sorter", "items": ["book", "pencil"], "groups": ["heavy", "light"]}),
+    ],
+    "exit": [
+        ({"k": "scale", "mode": "balance", "left": ["cup", "cup"], "right": ["ball"]}, {"k": "sorter", "items": ["bucket", "feather"], "groups": ["heavy", "light"]}),
+        ({"k": "fingers", "n": 5}, {"k": "scale", "mode": "balance", "left": ["apple", "apple"], "right": ["leaf"]}),
+    ],
+})

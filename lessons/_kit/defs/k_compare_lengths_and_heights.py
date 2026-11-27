@@ -311,3 +311,82 @@ L["warm4_guides"] = [
        S(["Hold a circle, triangle and square block.", "Run a finger along the sides. Count."], ["Draw a square.", "Number its 4 sides."], "“4 sides, all the same: a square.”",
          [{"k": "shapes2d", "shape": "square", "show": ["sides"]}])),
 ]
+
+# ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
+# this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "objects", "kind": "ball", "n": 9}, {"k": "countmat", "n": 9, "kind": "ball", "layout": "scatter"}, {"k": "tenframe", "count": 9}],
+        [{"k": "fingers", "n": 5}, {"k": "tenframe", "count": 5}, {"k": "flashdots", "n": 5, "style": "fingers", "seconds": 2}],
+        [{"k": "cube", "towers": [8, 5, 8]}, {"k": "numberline", "from": 0, "to": 10, "labels": "all", "marks": [8, 5, 8]}, {"k": "compare", "a": 8, "b": 5}],
+        [{"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "hideNames": True}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "patternblocks", "pieces": ["square"]}],
+    ],
+    "prereq": [
+        [{"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 3, "color": "red"}, {"name": "B", "len": 7, "color": "blue"}]}, {"k": "matchline", "a": 3, "b": 7, "kind_a": "apple", "kind_b": "apple", "mode": "lengths"}, {"k": "cube", "towers": [3, 7]}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "A", "len": 3, "color": "red"}, {"name": "B", "len": 7, "color": "blue"}]}, {"k": "matchline", "a": 3, "b": 7, "kind_a": "apple", "kind_b": "apple", "mode": "lengths"}, {"k": "cube", "towers": [3, 7]}],
+        [{"k": "unitmeasure", "mode": "height", "items": [{"name": "bottle", "len": 7, "color": "red"}, {"name": "pencil", "len": 3, "color": "blue"}]}, {"k": "matchline", "a": 7, "b": 3, "kind_a": "apple", "kind_b": "apple", "mode": "lengths"}, {"k": "cube", "towers": [7, 3]}],
+    ],
+    "ido": [
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "pen", "len": 8, "color": "red"}, {"name": "pencil", "len": 6, "color": "blue"}]}, {"k": "matchline", "a": 8, "b": 6, "kind_a": "apple", "kind_b": "apple", "mode": "lengths"}, {"k": "cube", "towers": [8, 6]}],
+        [{"k": "unitmeasure", "mode": "height", "items": [{"name": "Sara", "len": 8, "color": "red"}, {"name": "Mo", "len": 6, "color": "blue"}]}, {"k": "matchline", "a": 8, "b": 6, "kind_a": "apple", "kind_b": "apple", "mode": "lengths"}, {"k": "cube", "towers": [8, 6]}],
+    ],
+    "wedo": [
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "A", "len": 7, "color": "red"}, {"name": "B", "len": 4, "color": "blue"}], "unit": "cubes", "units": True}, {"k": "matchline", "a": 7, "b": 4, "kind_a": "apple", "kind_b": "apple", "mode": "lengths"}, {"k": "cube", "towers": [7, 4]}],
+        [{"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 4, "color": "red"}, {"name": "B", "len": 6, "color": "blue"}], "unit": "cubes", "units": True}, {"k": "matchline", "a": 4, "b": 6, "kind_a": "apple", "kind_b": "apple", "mode": "lengths"}, {"k": "cube", "towers": [4, 6]}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "A", "len": 4, "color": "red"}, {"name": "B", "len": 5, "color": "blue"}], "aligned": False}, {"k": "matchline", "a": 4, "b": 5, "kind_a": "apple", "kind_b": "apple", "mode": "lengths"}, {"k": "cube", "towers": [4, 5]}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "A", "len": 6, "color": "red"}, {"name": "B", "len": 4, "color": "blue"}], "unit": "cubes", "units": True}, {"k": "matchline", "a": 6, "b": 4, "kind_a": "apple", "kind_b": "apple", "mode": "lengths"}, {"k": "cube", "towers": [6, 4]}],
+    ],
+    "youdo": [
+        [{"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 4, "color": "red"}, {"name": "B", "len": 6, "color": "blue"}]}, {"k": "matchline", "a": 4, "b": 6, "kind_a": "apple", "kind_b": "apple", "mode": "lengths"}, {"k": "cube", "towers": [4, 6]}],
+        [{"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 6, "color": "red"}, {"name": "B", "len": 4, "color": "blue"}]}, {"k": "matchline", "a": 6, "b": 4, "kind_a": "apple", "kind_b": "apple", "mode": "lengths"}, {"k": "cube", "towers": [6, 4]}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "A", "len": 5, "color": "red"}, {"name": "B", "len": 8, "color": "blue"}]}, {"k": "matchline", "a": 5, "b": 8, "kind_a": "apple", "kind_b": "apple", "mode": "lengths"}, {"k": "cube", "towers": [5, 8]}],
+        [{"k": "sorter", "items": ["heavy", "light", "large", "small", "long", "short"], "groups": ["fits", "does not fit"]}, {"k": "balance", "left": ["teddy"], "right": ["leaf"]}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "elephant", "len": 10, "color": "red"}, {"name": "butterfly", "len": 2, "color": "blue"}], "unit": "cubes"}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "A", "len": 3, "color": "red"}, {"name": "B", "len": 5, "color": "blue"}], "unit": "cubes", "units": True}, {"k": "matchline", "a": 3, "b": 5, "kind_a": "apple", "kind_b": "apple", "mode": "lengths"}, {"k": "cube", "towers": [3, 5]}],
+        [{"k": "unitmeasure", "mode": "height", "items": [{"name": "Ali", "len": 4, "color": "red"}, {"name": "tree", "len": 6, "color": "blue"}]}, {"k": "matchline", "a": 4, "b": 6, "kind_a": "apple", "kind_b": "apple", "mode": "lengths"}, {"k": "cube", "towers": [4, 6]}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "A", "len": 6, "color": "red"}, {"name": "B", "len": 5, "color": "blue"}], "aligned": False}, {"k": "matchline", "a": 6, "b": 5, "kind_a": "apple", "kind_b": "apple", "mode": "lengths"}, {"k": "cube", "towers": [6, 5]}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "ribbon", "len": 5, "color": "red"}, {"name": "my ribbon", "len": 7, "color": "blue"}]}, {"k": "matchline", "a": 5, "b": 7, "kind_a": "apple", "kind_b": "apple", "mode": "lengths"}, {"k": "cube", "towers": [5, 7]}],
+    ],
+    "exit": [
+        [{"k": "sorter", "items": ["heavy", "light", "large", "small", "long", "short"], "groups": ["fits", "does not fit"]}, {"k": "balance", "left": ["leaf"], "right": ["teddy"]}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "elephant", "len": 10, "color": "red"}, {"name": "butterfly", "len": 2, "color": "blue"}], "unit": "cubes"}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "crayon", "len": 4, "color": "red"}, {"name": "pencil", "len": 7, "color": "blue"}]}, {"k": "matchline", "a": 4, "b": 7, "kind_a": "apple", "kind_b": "apple", "mode": "lengths"}, {"k": "cube", "towers": [4, 7]}],
+    ],
+})
+# support card: (concrete_tool = the virtual twin of the hands-on materials, visual_tool = the picture way)
+set_support_tools(L, {
+    "warm": [
+        ({"k": "countmat", "n": 9, "kind": "counter", "layout": "line"}, {"k": "tenframe", "count": 9}),
+        ({"k": "partmat", "whole": 5, "parts": [3, 2], "start": "parts"}, {"k": "dotcards", "n": 3, "layout": "line", "parts": [3, 2]}),
+        ({"k": "cube", "towers": [8, 5]}, {"k": "compare", "a": 8, "b": 5}),
+        ({"k": "shapes2d", "shapes": ["circle", "triangle", "square"], "hideNames": True}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}),
+    ],
+    "prereq": [
+        ({"k": "cube", "towers": [3, 7]}, {"k": "cube", "n": 3}),
+        ({"k": "unitmeasure", "mode": "length", "items": [{"name": "A", "len": 3, "color": "red"}, {"name": "B", "len": 7, "color": "blue"}]}, {"k": "matchline", "a": 3, "b": 7, "kind_a": "apple", "kind_b": "apple", "mode": "lengths"}),
+        ({"k": "jug", "scale": False, "jugs": [0.8, 0.3]}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "bottle", "len": 7, "color": "red"}, {"name": "pencil", "len": 3, "color": "blue"}]}),
+    ],
+    "ido": [
+        ({"k": "unitmeasure", "mode": "length", "items": [{"name": "pen", "len": 8, "color": "red"}, {"name": "pencil", "len": 6, "color": "blue"}]}, {"k": "matchline", "a": 8, "b": 6, "kind_a": "apple", "kind_b": "apple", "mode": "lengths"}),
+        ({"k": "unitmeasure", "mode": "height", "items": [{"name": "Sara", "len": 8, "color": "red"}, {"name": "Mo", "len": 6, "color": "blue"}]}, {"k": "matchline", "a": 8, "b": 6, "kind_a": "apple", "kind_b": "apple", "mode": "lengths"}),
+    ],
+    "wedo": [
+        ({"k": "cube", "towers": [7, 4]}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "A", "len": 7, "color": "red"}, {"name": "B", "len": 4, "color": "blue"}], "unit": "cubes", "units": True}),
+        ({"k": "cube", "towers": [4, 6]}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 4, "color": "red"}, {"name": "B", "len": 6, "color": "blue"}], "unit": "cubes", "units": True}),
+        ({"k": "unitmeasure", "mode": "length", "items": [{"name": "A", "len": 4, "color": "red"}, {"name": "B", "len": 5, "color": "blue"}], "aligned": False}, {"k": "matchline", "a": 4, "b": 5, "kind_a": "apple", "kind_b": "apple", "mode": "lengths"}),
+        ({"k": "cube", "towers": [6, 4]}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "A", "len": 6, "color": "red"}, {"name": "B", "len": 4, "color": "blue"}], "unit": "cubes", "units": True}),
+    ],
+    "youdo": [
+        ({"k": "cube", "towers": [2, 4, 6]}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 4, "color": "red"}, {"name": "B", "len": 6, "color": "blue"}]}),
+        ({"k": "cube", "towers": [2, 6, 4]}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 6, "color": "red"}, {"name": "B", "len": 4, "color": "blue"}]}),
+        ({"k": "unitmeasure", "mode": "length", "items": [{"name": "A", "len": 5, "color": "red"}, {"name": "B", "len": 8, "color": "blue"}]}, {"k": "matchline", "a": 5, "b": 8, "kind_a": "apple", "kind_b": "apple", "mode": "lengths"}),
+        ({"k": "balance", "left": ["teddy"], "right": ["leaf"]}, {"k": "sorter", "items": ["heavy", "light", "large", "small", "long", "short"], "groups": ["fits", "does not fit"]}),
+        ({"k": "cube", "towers": [3, 5]}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "A", "len": 3, "color": "red"}, {"name": "B", "len": 5, "color": "blue"}], "unit": "cubes", "units": True}),
+        ({"k": "jug", "scale": False, "jugs": [0.8, 0.3]}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "Ali", "len": 4, "color": "red"}, {"name": "tree", "len": 6, "color": "blue"}]}),
+        ({"k": "unitmeasure", "mode": "length", "items": [{"name": "A", "len": 6, "color": "red"}, {"name": "B", "len": 5, "color": "blue"}], "aligned": False}, {"k": "matchline", "a": 6, "b": 5, "kind_a": "apple", "kind_b": "apple", "mode": "lengths"}),
+        ({"k": "unitmeasure", "mode": "length", "items": [{"name": "ribbon", "len": 5, "color": "red"}, {"name": "my ribbon", "len": 7, "color": "blue"}]}, {"k": "matchline", "a": 5, "b": 7, "kind_a": "apple", "kind_b": "apple", "mode": "lengths"}),
+    ],
+    "exit": [
+        ({"k": "balance", "left": ["leaf"], "right": ["teddy"]}, {"k": "sorter", "items": ["heavy", "light", "large", "small", "long", "short"], "groups": ["fits", "does not fit"]}),
+        ({"k": "unitmeasure", "mode": "length", "items": [{"name": "crayon", "len": 4, "color": "red"}, {"name": "pencil", "len": 7, "color": "blue"}]}, {"k": "matchline", "a": 4, "b": 7, "kind_a": "apple", "kind_b": "apple", "mode": "lengths"}),
+    ],
+})

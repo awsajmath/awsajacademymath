@@ -254,3 +254,82 @@ L["warm4_guides"] = [
          support=_S(["Put 6 red counters on a ten frame.", "Add 3 yellow counters.", "Count all: 9."], ["Draw 6 dots and 3 dots. Ring them all and count."],
                     "“6 and 3 more make 9. We count on from 6: 7, 8, 9.”", [{"k": "tenframe", "count": 6, "count2": 3}, {"k": "fingers", "n": 9}])),
 ]
+
+# ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
+# this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "objects", "kind": "star", "n": 8}, {"k": "countmat", "n": 8, "kind": "star", "layout": "scatter"}, {"k": "tenframe", "count": 8}],
+        [{"k": "jug", "value": 3, "max": 5, "step": 1, "unit": "cups"}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 8, "color": "blue"}, {"name": "B", "len": 3, "color": "red"}]}],
+        [{"k": "numbertrack", "from": 25, "to": 32, "marker": 29}, {"k": "numberline", "from": 25, "to": 32, "labels": "all", "marks": [29]}, {"k": "numcards", "from": 25, "to": 32}],
+        [{"k": "tenframe", "count": 6, "count2": 3}, {"k": "dotcards", "n": 9, "layout": "frame", "parts": [6, 3]}, {"k": "rekenrek", "beads": 20, "show": 9}],
+    ],
+    "prereq": [
+        [{"k": "sequencecards", "cards": ["wake up", "bed"], "order": [0, 1], "slots": ["First", "Then"], "mode": "order"}, {"k": "numcards", "from": 1, "to": 2, "order": "shuffle", "label": "Order cards 1 to 2"}, {"k": "numbertrack", "from": 1, "to": 2}],
+        [{"k": "numbertrack", "from": 1, "to": 10, "marker": 6}, {"k": "numberline", "from": 1, "to": 10, "labels": "all", "marks": [6]}, {"k": "numcards", "from": 1, "to": 10}],
+        [{"k": "numbertrack", "from": 1, "to": 10, "marker": 9}, {"k": "numberline", "from": 1, "to": 10, "labels": "all", "marks": [9]}, {"k": "numcards", "from": 1, "to": 10}],
+    ],
+    "ido": [
+        [{"k": "sequencecards", "cards": ["breakfast", "school"], "order": [0, 1], "slots": ["First", "Then"], "mode": "order"}, {"k": "numcards", "from": 1, "to": 2, "order": "shuffle", "label": "Order cards 1 to 2"}, {"k": "numbertrack", "from": 1, "to": 2}],
+        [{"k": "sequencecards", "cards": ["wake up", "breakfast", "school"], "order": [0, 1, 2], "slots": ["First", "Then", "Finally"], "mode": "order"}, {"k": "numcards", "from": 1, "to": 3, "order": "shuffle", "label": "Order cards 1 to 3"}, {"k": "numbertrack", "from": 1, "to": 3}],
+    ],
+    "wedo": [
+        [{"k": "sequencecards", "cards": ["breakfast", "school"], "order": [0, 1], "slots": ["First", "Then"], "mode": "order"}, {"k": "numcards", "from": 1, "to": 2, "order": "shuffle", "label": "Order cards 1 to 2"}, {"k": "numbertrack", "from": 1, "to": 2}],
+        [{"k": "sequencecards", "cards": ["breakfast", "school", "bed"], "order": [0, 1, 2], "slots": ["First", "Then", "Finally"], "mode": "order"}, {"k": "numcards", "from": 1, "to": 3, "order": "shuffle", "label": "Order cards 1 to 3"}, {"k": "numbertrack", "from": 1, "to": 3}],
+        [{"k": "sequencecards", "cards": ["breakfast", "school", "bed"], "mode": "sort", "groups": ["morning", "afternoon", "evening"]}, {"k": "clock", "time": "8:00"}, {"k": "numcards", "from": 1, "to": 3, "order": "shuffle", "label": "Order cards 1 to 3"}],
+        [{"k": "sequencecards", "cards": ["brush my teeth", "bed"], "order": [0, 1], "slots": ["First", "Then"], "mode": "order"}, {"k": "numcards", "from": 1, "to": 2, "order": "shuffle", "label": "Order cards 1 to 2"}, {"k": "numbertrack", "from": 1, "to": 2}],
+    ],
+    "youdo": [
+        [{"k": "sequencecards", "cards": ["wake up", "school"], "order": [0, 1], "slots": ["First", "Then"], "mode": "order"}, {"k": "numcards", "from": 1, "to": 2, "order": "shuffle", "label": "Order cards 1 to 2"}, {"k": "numbertrack", "from": 1, "to": 2}],
+        [{"k": "sequencecards", "cards": ["breakfast", "school"], "order": [0, 1], "slots": ["First", "Then"], "mode": "order"}, {"k": "numcards", "from": 1, "to": 2, "order": "shuffle", "label": "Order cards 1 to 2"}, {"k": "numbertrack", "from": 1, "to": 2}],
+        [{"k": "sequencecards", "cards": ["breakfast", "school", "bed"], "mode": "sort", "groups": ["morning", "afternoon", "evening"]}, {"k": "clock", "time": "7:00"}, {"k": "numcards", "from": 1, "to": 3, "order": "shuffle", "label": "Order cards 1 to 3"}],
+        [{"k": "sequencecards", "cards": ["wake up", "breakfast", "school"], "order": [0, 1, 2], "slots": ["First", "Then", "Finally"], "mode": "order"}, {"k": "numcards", "from": 1, "to": 3, "order": "shuffle", "label": "Order cards 1 to 3"}, {"k": "numbertrack", "from": 1, "to": 3}],
+        [{"k": "sequencecards", "cards": ["wake up", "school"], "order": [0, 1], "slots": ["First", "Then"], "mode": "order"}, {"k": "numcards", "from": 1, "to": 2, "order": "shuffle", "label": "Order cards 1 to 2"}, {"k": "numbertrack", "from": 1, "to": 2}],
+        [{"k": "sequencecards", "cards": ["wake up", "breakfast", "school"], "mode": "sort", "groups": ["morning", "afternoon", "evening"]}, {"k": "clock", "time": "7:00"}, {"k": "numcards", "from": 1, "to": 4, "order": "shuffle", "label": "Order cards 1 to 4"}],
+        [{"k": "sequencecards", "cards": ["wake up", "play", "bed"], "order": [0, 1, 2], "slots": ["First", "Then", "Finally"], "mode": "order"}, {"k": "numcards", "from": 1, "to": 3, "order": "shuffle", "label": "Order cards 1 to 3"}, {"k": "numbertrack", "from": 1, "to": 3}],
+        [{"k": "sequencecards", "cards": ["school", "play", "dinner"], "order": [0, 1, 2], "slots": ["First", "Then", "Finally"], "mode": "order"}, {"k": "numcards", "from": 1, "to": 2, "order": "shuffle", "label": "Order cards 1 to 2"}, {"k": "numbertrack", "from": 1, "to": 3}],
+    ],
+    "exit": [
+        [{"k": "sequencecards", "cards": ["wake up", "school"], "order": [0, 1], "slots": ["First", "Then"], "mode": "order"}, {"k": "numcards", "from": 1, "to": 2, "order": "shuffle", "label": "Order cards 1 to 2"}, {"k": "numbertrack", "from": 1, "to": 2}],
+        [{"k": "sequencecards", "cards": ["wake up", "breakfast", "bed"], "order": [0, 1, 2], "slots": ["First", "Then", "Finally"], "mode": "order"}, {"k": "numcards", "from": 1, "to": 3, "order": "shuffle", "label": "Order cards 1 to 3"}, {"k": "numbertrack", "from": 1, "to": 3}],
+    ],
+})
+# support card: (concrete_tool = the virtual twin of the hands-on materials, visual_tool = the picture way)
+set_support_tools(L, {
+    "warm": [
+        ({"k": "countmat", "n": 8, "kind": "star", "layout": "scatter"}, {"k": "dotcards", "n": 4, "layout": "line"}),
+        ({"k": "jug", "value": 3, "max": 5, "step": 1, "unit": "cups"}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 8, "color": "blue"}, {"name": "B", "len": 3, "color": "red"}]}),
+        ({"k": "bundles", "tens": 2, "ones": 9}, {"k": "numbertrack", "from": 27, "to": 30}),
+        ({"k": "tenframe", "count": 6}, {"k": "dotcards", "n": 6, "layout": "line", "parts": [6, 3]}),
+    ],
+    "prereq": [
+        ({"k": "sequencecards", "cards": ["wake up", "bed"], "order": [0, 1], "slots": ["First", "Then"], "mode": "order"}, {"k": "numcards", "from": 1, "to": 2, "order": "shuffle", "label": "Order cards 1 to 2"}),
+        ({"k": "numcards", "from": 1, "to": 10}, {"k": "numbertrack", "from": 1, "to": 10, "marker": 6}),
+        ({"k": "numcards", "from": 1, "to": 10}, {"k": "numbertrack", "from": 1, "to": 9}),
+    ],
+    "ido": [
+        ({"k": "sequencecards", "cards": ["breakfast", "school"], "order": [0, 1], "slots": ["First", "Then"], "mode": "order"}, {"k": "numcards", "from": 1, "to": 2, "order": "shuffle", "label": "Order cards 1 to 2"}),
+        ({"k": "sequencecards", "cards": ["wake up", "breakfast", "school"], "order": [0, 1, 2], "slots": ["First", "Then", "Finally"], "mode": "order"}, {"k": "numcards", "from": 1, "to": 3, "order": "shuffle", "label": "Order cards 1 to 3"}),
+    ],
+    "wedo": [
+        ({"k": "sequencecards", "cards": ["breakfast", "school"], "order": [0, 1], "slots": ["First", "Then"], "mode": "order"}, {"k": "numcards", "from": 1, "to": 2, "order": "shuffle", "label": "Order cards 1 to 2"}),
+        ({"k": "sequencecards", "cards": ["breakfast", "school", "bed"], "order": [0, 1, 2], "slots": ["First", "Then", "Finally"], "mode": "order"}, {"k": "numcards", "from": 1, "to": 3, "order": "shuffle", "label": "Order cards 1 to 3"}),
+        ({"k": "sequencecards", "cards": ["breakfast", "school", "bed"], "order": [0, 1, 2], "slots": ["First", "Then", "Finally"], "mode": "order"}, {"k": "sequencecards", "cards": ["breakfast", "school", "bed"], "mode": "sort", "groups": ["morning", "afternoon", "evening"]}),
+        ({"k": "sequencecards", "cards": ["brush my teeth", "bed"], "order": [0, 1], "slots": ["First", "Then"], "mode": "order"}, {"k": "numcards", "from": 1, "to": 2, "order": "shuffle", "label": "Order cards 1 to 2"}),
+    ],
+    "youdo": [
+        ({"k": "sequencecards", "cards": ["wake up", "school"], "order": [0, 1], "slots": ["First", "Then"], "mode": "order"}, {"k": "numcards", "from": 1, "to": 2, "order": "shuffle", "label": "Order cards 1 to 2"}),
+        ({"k": "sequencecards", "cards": ["breakfast", "school"], "order": [0, 1], "slots": ["First", "Then"], "mode": "order"}, {"k": "numcards", "from": 1, "to": 2, "order": "shuffle", "label": "Order cards 1 to 2"}),
+        ({"k": "sequencecards", "cards": ["breakfast", "school", "bed"], "order": [0, 1, 2], "slots": ["First", "Then", "Finally"], "mode": "order"}, {"k": "sequencecards", "cards": ["breakfast", "school", "bed"], "mode": "sort", "groups": ["morning", "afternoon", "evening"]}),
+        ({"k": "sequencecards", "cards": ["wake up", "breakfast", "school"], "order": [0, 1, 2], "slots": ["First", "Then", "Finally"], "mode": "order"}, {"k": "numcards", "from": 1, "to": 3, "order": "shuffle", "label": "Order cards 1 to 3"}),
+        ({"k": "sequencecards", "cards": ["wake up", "school"], "order": [0, 1], "slots": ["First", "Then"], "mode": "order"}, {"k": "numcards", "from": 1, "to": 2, "order": "shuffle", "label": "Order cards 1 to 2"}),
+        ({"k": "sequencecards", "cards": ["wake up", "breakfast", "school"], "order": [0, 1, 2], "slots": ["First", "Then", "Finally"], "mode": "order"}, {"k": "sequencecards", "cards": ["wake up", "breakfast", "school"], "mode": "sort", "groups": ["morning", "afternoon", "evening"]}),
+        ({"k": "sequencecards", "cards": ["wake up", "play", "bed"], "order": [0, 1, 2], "slots": ["First", "Then", "Finally"], "mode": "order"}, {"k": "numcards", "from": 1, "to": 3, "order": "shuffle", "label": "Order cards 1 to 3"}),
+        ({"k": "sequencecards", "cards": ["school", "play", "dinner"], "order": [0, 1, 2], "slots": ["First", "Then", "Finally"], "mode": "order"}, {"k": "numcards", "from": 1, "to": 2, "order": "shuffle", "label": "Order cards 1 to 2"}),
+    ],
+    "exit": [
+        ({"k": "sequencecards", "cards": ["wake up", "school"], "order": [0, 1], "slots": ["First", "Then"], "mode": "order"}, {"k": "numcards", "from": 1, "to": 2, "order": "shuffle", "label": "Order cards 1 to 2"}),
+        ({"k": "sequencecards", "cards": ["wake up", "breakfast", "bed"], "order": [0, 1, 2], "slots": ["First", "Then", "Finally"], "mode": "order"}, {"k": "numcards", "from": 1, "to": 3, "order": "shuffle", "label": "Order cards 1 to 3"}),
+    ],
+})

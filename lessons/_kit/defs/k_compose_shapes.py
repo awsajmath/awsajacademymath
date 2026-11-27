@@ -293,3 +293,82 @@ L["warm4_guides"] = [
         support=S(["Fill 1 ten frame and put 9 on the next.", "Say 10, then count on: 11 to 19."], ["Draw a full frame and 9 dots.", "Write 10 under the full frame. Count on."],
                   "“1 ten and 9 ones is 19.”", [{"k": "tenframe", "count": 19, "frames": 2}, {"k": "bundles", "tens": 1, "ones": 9}])),
 ]
+
+# ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
+# this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "column", "op": "-", "a": 5, "b": 1}, {"k": "tenframe", "count": 5}, {"k": "numberline", "from": 2, "to": 6, "labels": "all", "marks": [5], "jumps": [[5, 4, "-1"]]}],
+        [{"k": "cube", "towers": [19, 14, 19]}, {"k": "numberline", "from": 0, "to": 20, "labels": "all", "marks": [19, 14, 19]}, {"k": "compare", "a": 19, "b": 14}],
+        [{"k": "unitmeasure", "items": [{"name": "top", "len": 5, "color": "red"}, {"name": "bottom", "len": 9, "color": "blue"}]}, {"k": "matchline", "a": 5, "b": 9, "kind_a": "apple", "kind_b": "apple", "mode": "lengths"}, {"k": "cube", "towers": [5, 9]}],
+        [{"k": "tenframe", "count": 19, "frames": 2}, {"k": "rekenrek", "beads": 20, "show": 19}, {"k": "cube", "n": 19}],
+    ],
+    "prereq": [
+        [{"k": "shapes2d", "shapes": ["square", "triangle", "rectangle"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "vertices"]}, {"k": "patternblocks", "pieces": ["triangle"]}],
+        [{"k": "shapes2d", "shapes": ["rectangle"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides", "vertices"]}],
+        [{"k": "shapes2d", "shapes": ["triangle", "square"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "vertices"]}, {"k": "patternblocks", "pieces": ["triangle"]}],
+    ],
+    "ido": [
+        [{"k": "patternblocks", "pieces": ["big triangle", "big triangle 2"], "outline": "square", "set": "tangram"}, {"k": "shapes2d", "shapes": ["right triangle", "right triangle", "square"]}, {"k": "partition", "shape": "square", "parts": 2}],
+        [{"k": "patternblocks", "pieces": ["triangle"], "outline": "hexagon"}, {"k": "shapes2d", "shapes": ["hexagon", "equilateral triangle"]}, {"k": "partition", "shape": "hexagon", "parts": 2}],
+    ],
+    "wedo": [
+        [{"k": "patternblocks", "pieces": ["square", "square"], "outline": "rectangle"}, {"k": "shapes2d", "shapes": ["square", "square", "rectangle"]}, {"k": "partition", "shape": "rectangle", "parts": 2}],
+        [{"k": "grid", "cols": 3, "rows": 1}, {"k": "areatiles", "cols": 3, "rows": 1}, {"k": "patternblocks", "pieces": ["square"], "outline": "rectangle"}],
+        [{"k": "patternblocks", "pieces": ["big triangle", "big triangle 2"], "outline": "triangle", "set": "tangram"}, {"k": "shapes2d", "shapes": ["right triangle", "right triangle", "triangle"]}, {"k": "partition", "shape": "triangle", "parts": 2}],
+        [{"k": "partition", "shape": "square", "parts": 2, "cut": "triangle"}, {"k": "shapes2d", "shapes": ["square", "right triangle"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}],
+    ],
+    "youdo": [
+        [{"k": "partition", "shape": "square", "parts": 2}, {"k": "shapes2d", "shapes": ["rectangle", "square"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}],
+        [{"k": "patternblocks", "pieces": ["big triangle", "big triangle 2"], "outline": "square", "set": "tangram"}, {"k": "shapes2d", "shapes": ["square", "right triangle"]}, {"k": "partition", "shape": "square", "parts": 2}],
+        [{"k": "grid", "cols": 2, "rows": 2}, {"k": "areatiles", "cols": 2, "rows": 2}, {"k": "patternblocks", "pieces": ["square"], "outline": "square"}],
+        [{"k": "patternblocks", "pieces": ["big triangle", "big triangle 2"], "outline": "triangle", "set": "tangram"}, {"k": "shapes2d", "shapes": ["triangle", "right triangle"]}, {"k": "partition", "shape": "triangle", "parts": 2}],
+        [{"k": "partition", "shape": "square", "parts": 2, "cut": "line"}, {"k": "shapes2d", "shapes": ["square", "rectangle"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}],
+        [{"k": "grid", "cols": 3, "rows": 2}, {"k": "areatiles", "cols": 3, "rows": 2}, {"k": "patternblocks", "pieces": ["square"], "outline": "rectangle"}],
+        [{"k": "patternblocks", "pieces": ["square"], "outline": "rectangle"}, {"k": "shapes2d", "shapes": ["square", "rectangle"]}, {"k": "partition", "shape": "rectangle", "parts": 2}],
+        [{"k": "patternblocks", "pieces": ["big triangle", "big triangle 2"], "outline": "square", "set": "tangram"}, {"k": "shapes2d", "shapes": ["rectangle", "right triangle"]}, {"k": "partition", "shape": "rectangle", "parts": 2}],
+    ],
+    "exit": [
+        [{"k": "patternblocks", "pieces": ["big triangle", "big triangle 2"], "outline": "square", "set": "tangram"}, {"k": "shapes2d", "shapes": ["right triangle", "rectangle"]}, {"k": "partition", "shape": "rectangle", "parts": 2}],
+        [{"k": "grid", "cols": 4, "rows": 1}, {"k": "areatiles", "cols": 4, "rows": 1}, {"k": "patternblocks", "pieces": ["square"], "outline": "rectangle"}],
+    ],
+})
+# support card: (concrete_tool = the virtual twin of the hands-on materials, visual_tool = the picture way)
+set_support_tools(L, {
+    "warm": [
+        ({"k": "cube", "n": 5}, {"k": "dotcards", "n": 5, "layout": "line"}),
+        ({"k": "bundles", "tens": 1, "ones": 9}, {"k": "numbertrack", "from": 10, "to": 20, "marker": 14}),
+        ({"k": "cube", "n": 2}, {"k": "unitmeasure", "items": [{"name": "top", "len": 5, "color": "red"}, {"name": "bottom", "len": 9, "color": "blue"}]}),
+        ({"k": "tenframe", "count": 1}, {"k": "dotcards", "n": 9, "layout": "line"}),
+    ],
+    "prereq": [
+        ({"k": "shapes2d", "shapes": ["square", "triangle", "rectangle"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "vertices"]}),
+        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides", "vertices"]}, {"k": "shapes2d", "shapes": ["rectangle"]}),
+        ({"k": "shapes2d", "shapes": ["triangle", "square"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "vertices"]}),
+    ],
+    "ido": [
+        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "patternblocks", "pieces": ["big triangle", "big triangle 2"], "outline": "square", "set": "tangram"}),
+        ({"k": "patternblocks", "pieces": ["triangle"], "outline": "hexagon"}, {"k": "shapes2d", "shapes": ["hexagon", "equilateral triangle"]}),
+    ],
+    "wedo": [
+        ({"k": "patternblocks", "pieces": ["square", "square"], "outline": "rectangle"}, {"k": "shapes2d", "shapes": ["square", "square", "rectangle"]}),
+        ({"k": "patternblocks", "pieces": ["square"], "outline": "rectangle"}, {"k": "grid", "cols": 3, "rows": 1}),
+        ({"k": "patternblocks", "pieces": ["big triangle", "big triangle 2"], "outline": "triangle", "set": "tangram"}, {"k": "shapes2d", "shapes": ["right triangle", "right triangle", "triangle"]}),
+        ({"k": "partition", "shape": "square", "parts": 2, "cut": "triangle"}, {"k": "shapes2d", "shapes": ["square", "right triangle"]}),
+    ],
+    "youdo": [
+        ({"k": "shapes2d", "shapes": ["rectangle", "square"]}, {"k": "partition", "shape": "square", "parts": 2}),
+        ({"k": "patternblocks", "pieces": ["big triangle", "big triangle 2"], "outline": "square", "set": "tangram"}, {"k": "shapes2d", "shapes": ["square", "right triangle"]}),
+        ({"k": "patternblocks", "pieces": ["square"], "outline": "square"}, {"k": "grid", "cols": 2, "rows": 2}),
+        ({"k": "patternblocks", "pieces": ["big triangle", "big triangle 2"], "outline": "triangle", "set": "tangram"}, {"k": "shapes2d", "shapes": ["triangle", "right triangle"]}),
+        ({"k": "partition", "shape": "square", "parts": 2, "cut": "line"}, {"k": "shapes2d", "shapes": ["square", "rectangle"]}),
+        ({"k": "patternblocks", "pieces": ["square"], "outline": "rectangle"}, {"k": "grid", "cols": 3, "rows": 2}),
+        ({"k": "patternblocks", "pieces": ["square"], "outline": "rectangle"}, {"k": "shapes2d", "shapes": ["square", "rectangle"]}),
+        ({"k": "patternblocks", "pieces": ["big triangle", "big triangle 2"], "outline": "square", "set": "tangram"}, {"k": "shapes2d", "shapes": ["rectangle", "right triangle"]}),
+    ],
+    "exit": [
+        ({"k": "partition", "shape": "rectangle", "parts": 2}, {"k": "patternblocks", "pieces": ["big triangle", "big triangle 2"], "outline": "square", "set": "tangram"}),
+        ({"k": "patternblocks", "pieces": ["square"], "outline": "rectangle"}, {"k": "grid", "cols": 4, "rows": 1}),
+    ],
+})

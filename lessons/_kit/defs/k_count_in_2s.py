@@ -286,3 +286,82 @@ L["warm4_guides"] = [
                    "“Each rod is 10. One more rod is 10 more.”", [{"k": "bundles", "tens": 4, "ones": 0}])),
 ]
 L["prereq"][0]["guide"] = L["prereq"][0]["guide"].replace("<li>Write 13.</li>", "<li>Circle 13.</li>")   # check A is now circle 1 of 2 (page 1 fit)
+
+# ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
+# this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "fingers", "n": 10}, {"k": "tenframe", "count": 10}, {"k": "flashdots", "n": 10, "style": "fingers", "seconds": 2}],
+        [{"k": "tenframe", "count": 10}, {"k": "dotcards", "n": 10, "layout": "frame"}, {"k": "rekenrek", "beads": 20, "show": 10}],
+        [{"k": "numberline", "from": 0, "to": 40, "labels": "all", "marks": [31, 13, 31]}, {"k": "compare", "a": 31, "b": 13}, {"k": "bundles", "tens": 3, "ones": 1}],
+        [{"k": "numberline", "from": 0, "to": 50, "step": 10, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"]]}, {"k": "hundred", "window": [1, 50]}],
+    ],
+    "prereq": [
+        [{"k": "numbertrack", "from": 10, "to": 15, "hide": [13]}, {"k": "numberline", "from": 10, "to": 15, "labels": "all", "marks": [{"at": 13, "show": "?", "answer": 13}]}, {"k": "numcards", "from": 10, "to": 15, "hide": [13]}],
+        [{"k": "numberline", "from": 0, "to": 10, "jumps": [[6, 8, "+2"]]}, {"k": "numbertrack", "from": 0, "to": 10}, {"k": "tenframe", "count": 10}],
+        [{"k": "equalgroups", "groups": 1, "each": 2, "total": "?", "answer": 2, "item": "socks"}, {"k": "objects", "kind": "sock", "n": 2}, {"k": "countingstick", "step": 2, "from": 0, "ask": [1]}],
+    ],
+    "ido": [
+        [{"k": "tenframe", "count": 10}, {"k": "countingstick", "step": 2, "from": 0, "ask": [1]}, {"k": "hundred", "window": [1, 20], "shade": [2, 4, 6, 8, 10]}],
+        [{"k": "equalgroups", "groups": 5, "each": 2, "total": "?", "answer": 10, "item": "gloves"}, {"k": "numberline", "from": 0, "to": 10, "labels": "all", "step": 2, "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"]]}, {"k": "countingstick", "step": 2, "from": 0, "ask": [5]}],
+    ],
+    "wedo": [
+        [{"k": "equalgroups", "groups": 6, "each": 2, "total": "?", "answer": 12, "item": "socks"}, {"k": "numberline", "from": 0, "to": 12, "labels": "all", "step": 2, "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"], [10, 12, "+2"]]}, {"k": "countingstick", "step": 2, "from": 0, "ask": [6]}],
+        [{"k": "hundred", "window": [1, 20], "multiples": 2}, {"k": "countingstick", "step": 2, "from": 0, "ask": [8]}, {"k": "numberline", "from": 0, "to": 20, "labels": "all", "step": 2, "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"], [10, 12, "+2"], [12, 14, "+2"], [14, 16, "+2"], [16, 18, "+2"], [18, 20, "+2"]]}],
+        [{"k": "numberline", "from": 0, "to": 20, "jumps": [[20, 18, "−2"], [18, 16, "−2"], [16, 14, "−2"], [14, 12, "−2"], [12, 10, "−2"]]}, {"k": "countingstick", "step": 2, "from": 0, "ask": [8]}, {"k": "hundred", "window": [1, 20], "shade": [2, 4, 6, 8, 10, 12, 14, 16]}],
+        [{"k": "numberline", "from": 0, "to": 20, "jumps": [[20, 18, "−2"], [18, 16, "−2"], [16, 14, "−2"], [14, 12, "−2"]]}, {"k": "countingstick", "step": 2, "from": 0}, {"k": "hundred", "window": [1, 20], "shade": [2, 4, 6, 8, 10, 12, 14]}],
+    ],
+    "youdo": [
+        [{"k": "equalgroups", "groups": 4, "each": 2, "total": "?", "answer": 8, "item": "eyes"}, {"k": "numberline", "from": 0, "to": 10, "labels": "all", "step": 2, "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"]]}, {"k": "countingstick", "step": 2, "from": 0, "ask": [4]}],
+        [{"k": "equalgroups", "groups": 5, "each": 2, "total": "?", "answer": 10, "item": "wheels"}, {"k": "numberline", "from": 0, "to": 10, "labels": "all", "step": 2, "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"]]}, {"k": "countingstick", "step": 2, "from": 0, "ask": [5]}],
+        [{"k": "numberline", "from": 0, "to": 10, "jumps": [[2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"]]}, {"k": "countingstick", "step": 2, "from": 0, "ask": [3]}, {"k": "hundred", "window": [1, 20], "shade": [2, 4, 6, 8, 10]}],
+        [{"k": "numberline", "from": 0, "to": 20, "jumps": [[10, 12, "+2"], [12, 14, "+2"], [14, 16, "+2"], [16, 18, "+2"], [18, 20, "+2"]]}, {"k": "countingstick", "step": 2, "from": 0, "ask": [7]}, {"k": "hundred", "window": [1, 20], "shade": [2, 4, 6, 8, 10, 12, 14, 16, 18]}],
+        [{"k": "equalgroups", "groups": 8, "each": 2, "total": "?", "answer": 16, "item": "shoes"}, {"k": "numberline", "from": 0, "to": 16, "labels": "all", "step": 2, "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"], [10, 12, "+2"], [12, 14, "+2"], [14, 16, "+2"]]}, {"k": "countingstick", "step": 2, "from": 0, "ask": [8]}],
+        [{"k": "numberline", "from": 0, "to": 20, "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"], [10, 12, "+2"], [12, 14, "+2"], [14, 16, "+2"], [16, 18, "+2"], [18, 20, "+2"]]}, {"k": "countingstick", "step": 2, "from": 0, "ask": [4]}, {"k": "hundred", "window": [1, 20], "shade": [2, 4, 6, 8, 10, 12, 14]}],
+        [{"k": "numberline", "from": 20, "to": 30, "jumps": [[30, 28, "−2"], [28, 26, "−2"], [26, 24, "−2"], [24, 22, "−2"]]}, {"k": "countingstick", "step": 2, "from": 0}, {"k": "hundred", "window": [1, 30], "shade": [2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24]}],
+        [{"k": "hundred", "window": [11, 30], "multiples": 2}, {"k": "countingstick", "step": 2, "from": 0}, {"k": "numberline", "from": 0, "to": 16, "labels": "all", "step": 2, "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"], [10, 12, "+2"], [12, 14, "+2"], [14, 16, "+2"]]}],
+    ],
+    "exit": [
+        [{"k": "numberline", "from": 0, "to": 20, "jumps": [[8, 10, "+2"], [10, 12, "+2"], [12, 14, "+2"], [14, 16, "+2"], [16, 18, "+2"]]}, {"k": "countingstick", "step": 2, "from": 0, "ask": [6]}, {"k": "hundred", "window": [1, 20], "shade": [2, 4, 6, 8, 10, 12, 14, 16, 18]}],
+        [{"k": "numberline", "from": 0, "to": 20, "jumps": [[20, 18, "−2"], [18, 16, "−2"], [16, 14, "−2"], [14, 12, "−2"]]}, {"k": "countingstick", "step": 2, "from": 0, "ask": [8]}, {"k": "hundred", "window": [1, 20], "shade": [2, 4, 6, 8, 10, 12, 14, 16]}],
+    ],
+})
+# support card: (concrete_tool = the virtual twin of the hands-on materials, visual_tool = the picture way)
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 5}, {"k": "fingers", "n": 10}),
+        ({"k": "tenframe", "count": 10}, {"k": "dotcards", "n": 10, "layout": "frame"}),
+        ({"k": "bundles", "tens": 3, "ones": 1}, {"k": "numberline", "from": 0, "to": 40, "labels": "all", "marks": [31, 13, 31]}),
+        ({"k": "bundles", "tens": 4, "ones": 0}, {"k": "numberline", "from": 0, "to": 50, "step": 10, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"]]}),
+    ],
+    "prereq": [
+        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "numbertrack", "from": 10, "to": 15}),
+        ({"k": "cube", "n": 6}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[6, 8, "+2"]]}),
+        ({"k": "fingers", "n": 2}, {"k": "matchline", "a": 2, "b": 1, "kind_a": "apple", "kind_b": "apple", "mode": "objects"}),
+    ],
+    "ido": [
+        ({"k": "tenframe", "count": 2}, {"k": "tenframe", "count": 10}),
+        ({"k": "cube", "towers": [5, 5, 2]}, {"k": "numberline", "from": 0, "to": 10, "labels": "all", "step": 2, "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"]]}),
+    ],
+    "wedo": [
+        ({"k": "cube", "towers": [6, 6, 2]}, {"k": "numberline", "from": 0, "to": 12, "labels": "all", "step": 2, "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"], [10, 12, "+2"]]}),
+        ({"k": "cube", "n": 1}, {"k": "hundred", "window": [1, 20], "multiples": 2}),
+        ({"k": "tenframe", "count": 20, "frames": 2}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[20, 18, "−2"], [18, 16, "−2"], [16, 14, "−2"], [14, 12, "−2"], [12, 10, "−2"]]}),
+        ({"k": "cube", "n": 20}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[20, 18, "−2"], [18, 16, "−2"], [16, 14, "−2"], [14, 12, "−2"]]}),
+    ],
+    "youdo": [
+        ({"k": "cube", "towers": [4, 4, 2]}, {"k": "numberline", "from": 0, "to": 10, "labels": "all", "step": 2, "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"]]}),
+        ({"k": "cube", "towers": [5, 5, 2]}, {"k": "numberline", "from": 0, "to": 10, "labels": "all", "step": 2, "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"]]}),
+        ({"k": "tenframe", "count": 2}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"]]}),
+        ({"k": "tenframe", "count": 10}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[10, 12, "+2"], [12, 14, "+2"], [14, 16, "+2"], [16, 18, "+2"], [18, 20, "+2"]]}),
+        ({"k": "cube", "towers": [8, 8, 2]}, {"k": "numberline", "from": 0, "to": 16, "labels": "all", "step": 2, "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"], [10, 12, "+2"], [12, 14, "+2"], [14, 16, "+2"]]}),
+        ({"k": "numbertrack", "from": 0, "to": 20}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"], [10, 12, "+2"], [12, 14, "+2"], [14, 16, "+2"], [16, 18, "+2"], [18, 20, "+2"]]}),
+        ({"k": "tenframe", "count": 30, "frames": 3}, {"k": "numberline", "from": 20, "to": 30, "jumps": [[30, 28, "−2"], [28, 26, "−2"], [26, 24, "−2"], [24, 22, "−2"]]}),
+        ({"k": "cube", "n": 11}, {"k": "hundred", "window": [11, 30], "multiples": 2}),
+    ],
+    "exit": [
+        ({"k": "tenframe", "count": 8}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[8, 10, "+2"], [10, 12, "+2"], [12, 14, "+2"], [14, 16, "+2"], [16, 18, "+2"]]}),
+        ({"k": "tenframe", "count": 20, "frames": 2}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[20, 18, "−2"], [18, 16, "−2"], [16, 14, "−2"], [14, 12, "−2"]]}),
+    ],
+})

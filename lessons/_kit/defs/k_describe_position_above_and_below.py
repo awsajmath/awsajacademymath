@@ -306,3 +306,82 @@ L["warm4_guides"] = [
         support=dict(concrete=["Hold up 10 fingers.", "Fold down 3.", "Count the fingers up: 7."], visual=["Draw 10 dots in a ten frame.", "Cross out 3.", "Count the rest: 7."],
                      say="“10 take away 3 is 7. We have fewer now.”", tools=[{"k": "tenframe", "count": 10}, {"k": "fingers", "n": 7}])),
 ]
+
+# ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
+# this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "dotcards", "n": 8, "layout": "line"}, {"k": "flashdots", "n": 8, "style": "tenframe", "seconds": 2}, {"k": "tenframe", "count": 8}],
+        [{"k": "tenframe", "count": 10}, {"k": "dotcards", "n": 10, "layout": "frame"}, {"k": "rekenrek", "beads": 20, "show": 10}],
+        [{"k": "tenframe", "count": 10, "count2": 2, "frames": 2}, {"k": "rekenrek", "beads": 20, "show": 12}, {"k": "cube", "towers": [10, 2]}],
+        [{"k": "fingers", "n": 10}, {"k": "tenframe", "count": 10}, {"k": "numberline", "from": 5, "to": 11, "labels": "all", "marks": [10], "jumps": [[10, 7, "-3"]]}],
+    ],
+    "prereq": [
+        [{"k": "position", "obj": "ball"}, {"k": "gridmap", "cols": 1, "rows": 3, "mode": "arrows", "char": "none", "items": [[0, 1, "balloon"], [0, 0, "star"]]}, {"k": "cube", "n": 3}],
+        [{"k": "position", "obj": "teddy"}, {"k": "gridmap", "cols": 1, "rows": 3, "mode": "arrows", "char": "none", "items": [[0, 1, "cat"], [0, 0, "table"]]}, {"k": "cube", "n": 3}],
+        [{"k": "position", "obj": "ball"}, {"k": "gridmap", "cols": 1, "rows": 3, "mode": "arrows", "char": "none", "items": [[0, 1, "circle"], [0, 0, "square"]]}, {"k": "cube", "n": 3}],
+    ],
+    "ido": [
+        [{"k": "position", "obj": "teddy"}, {"k": "gridmap", "cols": 1, "rows": 3, "mode": "arrows", "char": "none", "items": [[0, 0, "star"], [0, 1, "square"]]}, {"k": "cube", "n": 3}],
+        [{"k": "position", "obj": "teddy"}, {"k": "gridmap", "cols": 1, "rows": 3, "mode": "arrows", "char": "none", "items": [[0, 1, "circle"], [0, 0, "heart"]]}, {"k": "cube", "n": 3}],
+    ],
+    "wedo": [
+        [{"k": "objects", "items": [{"kind": "cube", "n": 1, "color": "red"}, {"kind": "cube", "n": 1, "color": "blue"}, {"kind": "cube", "n": 1, "color": "green"}]}, {"k": "position", "obj": "teddy"}, {"k": "gridmap", "cols": 1, "rows": 3, "mode": "arrows", "char": "none", "items": [[0, 1, "cube"], [0, 0, "cube"]]}],
+        [{"k": "position", "obj": "cup"}, {"k": "gridmap", "cols": 1, "rows": 3, "mode": "arrows", "char": "none", "items": [[0, 1, "cup"], [0, 0, "book"]]}, {"k": "cube", "n": 3}],
+        [{"k": "position", "obj": "teddy"}, {"k": "gridmap", "cols": 1, "rows": 3, "mode": "arrows", "char": "none", "items": [[0, 1, "cat"], [0, 0, "circle"]]}, {"k": "cube", "n": 3}],
+        [{"k": "position", "obj": "teddy"}, {"k": "gridmap", "cols": 1, "rows": 3, "mode": "arrows", "char": "none", "items": [[0, 1, "circle"], [0, 0, "square"]]}, {"k": "cube", "n": 3}],
+    ],
+    "youdo": [
+        [{"k": "position", "obj": "teddy"}, {"k": "gridmap", "cols": 1, "rows": 3, "mode": "arrows", "char": "none", "items": [[0, 0, "triangle"], [0, 1, "star"]]}, {"k": "cube", "n": 3}],
+        [{"k": "position", "obj": "apple"}, {"k": "gridmap", "cols": 1, "rows": 3, "mode": "arrows", "char": "none", "items": [[0, 1, "apple"], [0, 0, "cup"]]}, {"k": "cube", "n": 3}],
+        [{"k": "objects", "items": [{"kind": "cube", "n": 1, "color": "yellow"}, {"kind": "cube", "n": 1, "color": "green"}]}, {"k": "position", "obj": "teddy"}, {"k": "gridmap", "cols": 1, "rows": 3, "mode": "arrows", "char": "none", "items": [[0, 0, "cube"], [0, 1, "cube"]]}],
+        [{"k": "objects", "kind": "cube", "n": 4}, {"k": "position", "obj": "teddy"}, {"k": "gridmap", "cols": 1, "rows": 3, "mode": "arrows", "char": "none", "items": [[0, 1, "cube"], [0, 0, "cube"]]}],
+        [{"k": "position", "obj": "teddy"}, {"k": "gridmap", "cols": 1, "rows": 3, "mode": "arrows", "char": "none", "items": [[0, 1, "star"], [0, 0, "circle"]]}, {"k": "cube", "n": 3}],
+        [{"k": "position", "obj": "teddy"}, {"k": "gridmap", "cols": 1, "rows": 3, "mode": "arrows", "char": "none", "items": [[0, 0, "heart"], [0, 1, "circle"]]}, {"k": "cube", "n": 3}],
+        [{"k": "objects", "items": [{"kind": "cube", "n": 1, "color": "red"}, {"kind": "cube", "n": 1, "color": "green"}, {"kind": "cube", "n": 1, "color": "yellow"}]}, {"k": "position", "obj": "teddy"}, {"k": "gridmap", "cols": 1, "rows": 3, "mode": "arrows", "char": "none", "items": [[0, 1, "cube"], [0, 0, "cube"]]}],
+        [{"k": "gridmap", "size": 3, "items": [[1, 1, "star"]], "char": "circle", "start": [0, 0], "mode": "arrows"}, {"k": "position", "obj": "teddy"}, {"k": "cube", "n": 3}],
+    ],
+    "exit": [
+        [{"k": "position", "obj": "ball"}, {"k": "gridmap", "cols": 1, "rows": 3, "mode": "arrows", "char": "none", "items": [[0, 0, "heart"], [0, 1, "star"]]}, {"k": "cube", "n": 3}],
+        [{"k": "position", "obj": "teddy"}, {"k": "gridmap", "cols": 1, "rows": 3, "mode": "arrows", "char": "none", "items": [[0, 1, "square"], [0, 0, "triangle"]]}, {"k": "cube", "n": 3}],
+    ],
+})
+# support card: (concrete_tool = the virtual twin of the hands-on materials, visual_tool = the picture way)
+set_support_tools(L, {
+    "warm": [
+        ({"k": "countmat", "n": 8, "kind": "counter", "layout": "scatter"}, {"k": "dotcards", "n": 4, "layout": "line"}),
+        ({"k": "tenframe", "count": 6}, {"k": "partwhole", "whole": 10, "parts": [6, 4]}),
+        ({"k": "tenframe", "count": 10}, {"k": "dotcards", "n": 1, "layout": "line"}),
+        ({"k": "fingers", "n": 10}, {"k": "tenframe", "count": 10}),
+    ],
+    "prereq": [
+        ({"k": "countmat", "n": 2, "kind": "ball", "layout": "scatter"}, {"k": "position", "obj": "ball"}),
+        ({"k": "position", "obj": "teddy"}, {"k": "gridmap", "cols": 1, "rows": 3, "mode": "arrows", "char": "none", "items": [[0, 1, "cat"], [0, 0, "table"]]}),
+        ({"k": "shapes2d", "shapes": ["circle", "square"]}, {"k": "position", "obj": "ball"}),
+    ],
+    "ido": [
+        ({"k": "shapes2d", "shapes": ["square"]}, {"k": "position", "obj": "teddy"}),
+        ({"k": "shapes2d", "shapes": ["circle"]}, {"k": "position", "obj": "teddy"}),
+    ],
+    "wedo": [
+        ({"k": "position", "obj": "teddy"}, {"k": "objects", "items": [{"kind": "cube", "n": 1, "color": "red"}, {"kind": "cube", "n": 1, "color": "blue"}, {"kind": "cube", "n": 1, "color": "green"}]}),
+        ({"k": "jug", "scale": False, "jugs": [0.8, 0.3]}, {"k": "position", "obj": "cup"}),
+        ({"k": "position", "obj": "teddy"}, {"k": "gridmap", "cols": 1, "rows": 3, "mode": "arrows", "char": "none", "items": [[0, 1, "cat"], [0, 0, "circle"]]}),
+        ({"k": "shapes2d", "shapes": ["square", "circle"]}, {"k": "position", "obj": "teddy"}),
+    ],
+    "youdo": [
+        ({"k": "shapes2d", "shapes": ["triangle"]}, {"k": "position", "obj": "teddy"}),
+        ({"k": "jug", "scale": False, "jugs": [0.8, 0.3]}, {"k": "position", "obj": "apple"}),
+        ({"k": "position", "obj": "teddy"}, {"k": "objects", "items": [{"kind": "cube", "n": 1, "color": "yellow"}, {"kind": "cube", "n": 1, "color": "green"}]}),
+        ({"k": "cube", "n": 4}, {"k": "objects", "kind": "cube", "n": 4}),
+        ({"k": "shapes2d", "shapes": ["circle"]}, {"k": "position", "obj": "teddy"}),
+        ({"k": "shapes2d", "shapes": ["square"]}, {"k": "position", "obj": "teddy"}),
+        ({"k": "position", "obj": "teddy"}, {"k": "objects", "items": [{"kind": "cube", "n": 1, "color": "red"}, {"kind": "cube", "n": 1, "color": "green"}, {"kind": "cube", "n": 1, "color": "yellow"}]}),
+        ({"k": "gridmap", "size": 3, "items": [[1, 1, "star"]], "char": "circle", "start": [0, 0], "mode": "arrows"}, {"k": "shapes2d", "shapes": ["circle"]}),
+    ],
+    "exit": [
+        ({"k": "position", "obj": "ball"}, {"k": "gridmap", "cols": 1, "rows": 3, "mode": "arrows", "char": "none", "items": [[0, 0, "heart"], [0, 1, "star"]]}),
+        ({"k": "shapes2d", "shapes": ["triangle", "square"]}, {"k": "position", "obj": "teddy"}),
+    ],
+})

@@ -232,3 +232,84 @@ L["warm4_guides"] = [
        [{"k": "fingers", "n": 5}],
        S(["Put 5 counters next to cards two, five, four.", "Read each card. Match 5 counters to “five”."], ["Draw 5 dots under the word “five”."], "“five is the word for 5.”", [{"k": "fingers", "n": 5}, TF_T(5)])),
 ]
+
+# ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
+# this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 5}, {"k": "dotcards", "n": 5, "layout": "frame"}, {"k": "rekenrek", "beads": 20, "show": 5}],
+        [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "hideNames": True}, {"k": "sorter", "items": ["square", "triangle", "circle"], "groups": ["curved", "straight sides"]}],
+        [{"k": "cube", "towers": [9, 4, 9]}, {"k": "numberline", "from": 0, "to": 10, "labels": "all", "marks": [9, 4, 9]}, {"k": "compare", "a": 9, "b": 4}],
+        [{"k": "fingers", "n": 5}, {"k": "tenframe", "count": 5}, {"k": "flashdots", "n": 5, "style": "fingers", "seconds": 2}],
+    ],
+    "prereq": [
+        [{"k": "tenframe", "count": 3}, {"k": "dotcards", "n": 3, "layout": "frame"}, {"k": "rekenrek", "beads": 20, "show": 3}],
+        [{"k": "numbertrack", "from": 0, "to": 10}, {"k": "numberline", "from": 0, "to": 10, "labels": "all"}, {"k": "numcards", "from": 0, "to": 10}],
+        [{"k": "numbertrack", "from": 0, "to": 10, "marker": 7}, {"k": "numberline", "from": 0, "to": 10, "labels": "all", "marks": [7]}, {"k": "numcards", "from": 0, "to": 10}],
+    ],
+    "ido": [
+        [{"k": "numbertrack", "from": 0, "to": 10, "hide": [6], "marker": 5}, {"k": "numberline", "from": 0, "to": 10, "labels": "all", "marks": [5], "jumps": [[5, 6, "+1"]]}, {"k": "cube", "towers": [5, 1]}],
+        [{"k": "numbertrack", "from": 5, "to": 10}, {"k": "numberline", "from": 5, "to": 10, "labels": "all"}, {"k": "cube", "towers": [5, 6, 7, 8, 9, 10]}],
+        [{"k": "numbertrack", "from": 0, "to": 10, "hide": [7], "marker": 3}, {"k": "numberline", "from": 0, "to": 10, "labels": "all", "marks": [3], "jumps": [[3, 4, "+1"], [4, 5, "+1"], [5, 6, "+1"], [6, 7, "+1"]]}, {"k": "cube", "towers": [3, 4]}],
+    ],
+    "wedo": [
+        [{"k": "numbertrack", "from": 3, "to": 8}, {"k": "numberline", "from": 3, "to": 8, "labels": "all"}, {"k": "cube", "towers": [3, 4, 5, 6, 7, 8]}],
+        [{"k": "numbertrack", "from": 2, "to": 9, "hide": [4, 5, 6, 8, 9]}, {"k": "numberline", "from": 2, "to": 9, "labels": "all", "marks": [{"at": 4, "show": "?", "answer": 4}, {"at": 5, "show": "?", "answer": 5}, {"at": 6, "show": "?", "answer": 6}, {"at": 8, "show": "?", "answer": 8}, {"at": 9, "show": "?", "answer": 9}]}, {"k": "numcards", "from": 2, "to": 9, "hide": [4, 5, 6, 8, 9]}],
+        [{"k": "numbertrack", "from": 0, "to": 10, "hide": [9], "marker": 6}, {"k": "numberline", "from": 0, "to": 10, "labels": "all", "marks": [6], "jumps": [[6, 7, "+1"], [7, 8, "+1"], [8, 9, "+1"]]}, {"k": "cube", "towers": [6, 3]}],
+        [{"k": "numbertrack", "from": 3, "to": 7}, {"k": "numberline", "from": 3, "to": 7, "labels": "all"}, {"k": "cube", "towers": [3, 4, 5, 6, 7]}],
+    ],
+    "youdo": [
+        [{"k": "numbertrack", "from": 6, "to": 10}, {"k": "numberline", "from": 6, "to": 10, "labels": "all"}, {"k": "cube", "towers": [6, 7, 8, 9, 10]}],
+        [{"k": "tenframe", "count": 5}, {"k": "dotcards", "n": 5, "layout": "frame"}, {"k": "rekenrek", "beads": 20, "show": 5}],
+        [{"k": "numbertrack", "from": 7, "to": 10}, {"k": "numberline", "from": 7, "to": 10, "labels": "all"}, {"k": "cube", "towers": [7, 8, 9, 10]}],
+        [{"k": "numbertrack", "from": 4, "to": 10}, {"k": "numberline", "from": 4, "to": 10, "labels": "all"}, {"k": "numcards", "from": 4, "to": 10}],
+        [{"k": "numbertrack", "from": 0, "to": 10, "hide": [7], "marker": 2}, {"k": "numberline", "from": 0, "to": 10, "labels": "all", "marks": [2], "jumps": [[2, 3, "+1"], [3, 4, "+1"], [4, 5, "+1"], [5, 6, "+1"], [6, 7, "+1"]]}, {"k": "cube", "towers": [2, 5]}],
+        [{"k": "numbertrack", "from": 5, "to": 10}, {"k": "numberline", "from": 5, "to": 10, "labels": "all"}, {"k": "cube", "towers": [5, 6, 7, 8, 9, 10]}],
+        [{"k": "numbertrack", "from": 3, "to": 6}, {"k": "numberline", "from": 3, "to": 6, "labels": "all"}, {"k": "cube", "towers": [3, 4, 5, 6]}],
+        [{"k": "numbertrack", "from": 0, "to": 10, "hide": [10], "marker": 7}, {"k": "numberline", "from": 0, "to": 10, "labels": "all", "marks": [7], "jumps": [[7, 8, "+1"], [8, 9, "+1"], [9, 10, "+1"]]}, {"k": "cube", "towers": [7, 3]}],
+    ],
+    "exit": [
+        [{"k": "numbertrack", "from": 2, "to": 6, "hide": [3, 4, 5, 6]}, {"k": "numberline", "from": 2, "to": 6, "labels": "all", "marks": [{"at": 3, "show": "?", "answer": 3}, {"at": 4, "show": "?", "answer": 4}, {"at": 5, "show": "?", "answer": 5}, {"at": 6, "show": "?", "answer": 6}]}, {"k": "cube", "towers": [2, 3, 4, 5, 6]}],
+        [{"k": "numbertrack", "from": 0, "to": 10, "hide": [7], "marker": 4}, {"k": "numberline", "from": 0, "to": 10, "labels": "all", "marks": [4], "jumps": [[4, 5, "+1"], [5, 6, "+1"], [6, 7, "+1"]]}, {"k": "cube", "towers": [4, 3]}],
+    ],
+})
+# support card: (concrete_tool = the virtual twin of the hands-on materials, visual_tool = the picture way)
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 5}, {"k": "dotcards", "n": 5, "layout": "line"}),
+        ({"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "hideNames": True}, {"k": "sorter", "items": ["square", "triangle", "circle"], "groups": ["curved", "straight sides"]}),
+        ({"k": "cube", "towers": [9, 4]}, {"k": "compare", "a": 9, "b": 4}),
+        ({"k": "numcards", "from": 4, "to": 6}, {"k": "dotcards", "n": 5, "layout": "line"}),
+    ],
+    "prereq": [
+        ({"k": "tenframe", "count": 3}, {"k": "dotcards", "n": 3, "layout": "line"}),
+        ({"k": "cube", "towers": [1, 2, 3]}, {"k": "numbertrack", "from": 1, "to": 3}),
+        ({"k": "numcards", "from": 0, "to": 10}, {"k": "dotcards", "n": 7, "layout": "line"}),
+    ],
+    "ido": [
+        ({"k": "tenframe", "count": 5}, {"k": "dotcards", "n": 5, "layout": "line"}),
+        ({"k": "numbertrack", "from": 5, "to": 10}, {"k": "numberline", "from": 5, "to": 10, "labels": "all"}),
+        ({"k": "numbertrack", "from": 0, "to": 10, "hide": [7], "marker": 3}, {"k": "numbertrack", "from": 0, "to": 10}),
+    ],
+    "wedo": [
+        ({"k": "cube", "towers": [3, 4, 5]}, {"k": "numbertrack", "from": 3, "to": 8}),
+        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "numbertrack", "from": 2, "to": 9, "hide": [4, 5, 6, 8, 9]}),
+        ({"k": "numbertrack", "from": 0, "to": 10, "hide": [9], "marker": 6}, {"k": "numbertrack", "from": 3, "to": 6}),
+        ({"k": "cube", "towers": [3, 4, 5, 6, 7]}, {"k": "numbertrack", "from": 3, "to": 7}),
+    ],
+    "youdo": [
+        ({"k": "numbertrack", "from": 6, "to": 10}, {"k": "numberline", "from": 6, "to": 10, "labels": "all"}),
+        ({"k": "tenframe", "count": 4}, {"k": "dotcards", "n": 4, "layout": "line"}),
+        ({"k": "countmat", "n": 7, "kind": "counter", "layout": "scatter"}, {"k": "numbertrack", "from": 7, "to": 10}),
+        ({"k": "cube", "n": 4}, {"k": "numbertrack", "from": 4, "to": 10}),
+        ({"k": "numbertrack", "from": 0, "to": 10, "hide": [7], "marker": 2}, {"k": "numbertrack", "from": 1, "to": 5}),
+        ({"k": "cube", "towers": [5, 6, 7, 8]}, {"k": "numbertrack", "from": 5, "to": 9}),
+        ({"k": "numcards", "from": 0, "to": 7}, {"k": "dotcards", "n": 3, "layout": "line"}),
+        ({"k": "fingers", "n": 7}, {"k": "numbertrack", "from": 7, "to": 10}),
+    ],
+    "exit": [
+        ({"k": "countmat", "n": 2, "kind": "counter", "layout": "scatter"}, {"k": "numbertrack", "from": 2, "to": 6}),
+        ({"k": "numbertrack", "from": 0, "to": 10, "hide": [7], "marker": 4}, {"k": "numbertrack", "from": 3, "to": 4}),
+    ],
+})

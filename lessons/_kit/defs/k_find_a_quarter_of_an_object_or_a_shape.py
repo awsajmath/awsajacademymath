@@ -289,3 +289,82 @@ L["warm4_guides"] = [
         support=dict(concrete=["Stand on 18 on a floor track.", "Step back: 17, 16, 15."], visual=["Point to 18, 17, 16.", "The next box back: 15."],
                      say="“18, 17, 16, 15. 1 less each time.”", tools=[{"k": "numbertrack", "from": 18, "to": 15, "hide": [15]}])),
 ]
+
+# ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
+# this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 8}, {"k": "dotcards", "n": 8, "layout": "frame"}, {"k": "rekenrek", "beads": 20, "show": 8}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "top", "len": 8}, {"name": "bottom", "len": 5}]}, {"k": "matchline", "a": 8, "b": 5, "kind_a": "apple", "kind_b": "apple", "mode": "lengths"}, {"k": "cube", "towers": [8, 5]}],
+        [{"k": "cube", "towers": [12, 15, 12]}, {"k": "numberline", "from": 0, "to": 20, "labels": "all", "marks": [12, 15, 12]}, {"k": "compare", "a": 12, "b": 15}],
+        [{"k": "numbertrack", "from": 18, "to": 15, "hide": [15]}, {"k": "numberline", "from": 15, "to": 18, "labels": "all", "marks": [{"at": 15, "show": "?", "answer": 15}]}, {"k": "numcards", "from": 15, "to": 18, "hide": [15]}],
+    ],
+    "prereq": [
+        [{"k": "partition", "shape": "square", "parts": 4}, {"k": "shapes2d", "shape": "square", "show": ["symmetry"]}, {"k": "paperfold", "shape": "square", "parts": 4, "shade": 1}],
+        [{"k": "partition", "shape": "rectangle", "parts": 4, "unequal": True}, {"k": "shapes2d", "shape": "rectangle", "show": ["symmetry"]}, {"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}],
+        [{"k": "partition", "shape": "circle", "parts": 4, "shade": 1}, {"k": "shapes2d", "shape": "circle", "show": ["symmetry"]}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+    ],
+    "ido": [
+        [{"k": "partition", "shape": "circle", "parts": 4}, {"k": "shapes2d", "shape": "circle", "show": ["symmetry"]}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+        [{"k": "partition", "shape": "rectangle", "parts": 4, "shade": 1}, {"k": "shapes2d", "shape": "rectangle", "show": ["symmetry"]}, {"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}],
+    ],
+    "wedo": [
+        [{"k": "partition", "shape": "circle", "parts": 4}, {"k": "shapes2d", "shape": "circle", "show": ["symmetry"]}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+        [{"k": "partition", "shape": "square", "parts": 4, "shade": 1}, {"k": "shapes2d", "shape": "square", "show": ["symmetry"]}, {"k": "paperfold", "shape": "square", "parts": 4, "shade": 1}],
+        [{"k": "partition", "shape": "square", "parts": 4, "unequal": True, "shade": 1}, {"k": "shapes2d", "shape": "square", "show": ["symmetry"]}, {"k": "paperfold", "shape": "square", "parts": 4, "shade": 1}],
+        [{"k": "partition", "shape": "rectangle", "parts": 4, "unequal": True, "shade": 1}, {"k": "shapes2d", "shape": "rectangle", "show": ["symmetry"]}, {"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}],
+    ],
+    "youdo": [
+        [{"k": "partition", "shape": "circle", "parts": 4, "shade": 1}, {"k": "shapes2d", "shape": "circle", "show": ["symmetry"]}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+        [{"k": "partition", "shape": "square", "parts": 4, "shade": 1}, {"k": "shapes2d", "shape": "square", "show": ["symmetry"]}, {"k": "paperfold", "shape": "square", "parts": 4, "shade": 1}],
+        [{"k": "partition", "shape": "square", "parts": 4}, {"k": "shapes2d", "shape": "square", "show": ["symmetry"]}, {"k": "paperfold", "shape": "square", "parts": 4, "shade": 1}],
+        [{"k": "partition", "shape": "square", "parts": 4}, {"k": "shapes2d", "shape": "square", "show": ["symmetry"]}, {"k": "paperfold", "shape": "square", "parts": 4, "shade": 1}],
+        [{"k": "partition", "shape": "rectangle", "parts": 4, "ways": 2}, {"k": "shapes2d", "shape": "rectangle", "show": ["symmetry"]}, {"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}],
+        [{"k": "partition", "shape": "triangle", "parts": 4, "shade": 1}, {"k": "shapes2d", "shape": "triangle", "show": ["symmetry"]}, {"k": "fractionbar", "den": 4, "shaded": 1}],
+        [{"k": "partition", "shape": "square", "parts": 4, "ways": 2, "shade": 1}, {"k": "shapes2d", "shape": "square", "show": ["symmetry"]}, {"k": "paperfold", "shape": "square", "parts": 4, "shade": 1}],
+        [{"k": "partition", "shape": "circle", "parts": 4, "unequal": True, "shade": 1}, {"k": "shapes2d", "shape": "circle", "show": ["symmetry"]}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+    ],
+    "exit": [
+        [{"k": "partition", "shape": "rectangle", "parts": 4, "shade": 1}, {"k": "shapes2d", "shape": "rectangle", "show": ["symmetry"]}, {"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}],
+        [{"k": "partition", "shape": "square", "parts": 4, "shade": 1}, {"k": "shapes2d", "shape": "square", "show": ["symmetry"]}, {"k": "paperfold", "shape": "square", "parts": 4, "shade": 1}],
+    ],
+})
+# support card: (concrete_tool = the virtual twin of the hands-on materials, visual_tool = the picture way)
+set_support_tools(L, {
+    "warm": [
+        ({"k": "countmat", "n": 4, "kind": "counter", "layout": "line"}, {"k": "dotcards", "n": 4, "layout": "line", "parts": [4, 4]}),
+        ({"k": "bundles", "tens": 0, "ones": 2}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "top", "len": 8}, {"name": "bottom", "len": 5}]}),
+        ({"k": "tenframe", "count": 12, "frames": 2}, {"k": "numbertrack", "from": 12, "to": 15, "marker": 12}),
+        ({"k": "numbertrack", "from": 18, "to": 15, "hide": [15]}, {"k": "numberline", "from": 15, "to": 18, "labels": "all", "marks": [{"at": 15, "show": "?", "answer": 15}]}),
+    ],
+    "prereq": [
+        ({"k": "partition", "shape": "square", "parts": 4}, {"k": "shapes2d", "shape": "square", "show": ["symmetry"]}),
+        ({"k": "partition", "shape": "rectangle", "parts": 4, "unequal": True}, {"k": "shapes2d", "shape": "rectangle", "show": ["symmetry"]}),
+        ({"k": "partition", "shape": "circle", "parts": 4, "shade": 1}, {"k": "shapes2d", "shape": "circle", "show": ["symmetry"]}),
+    ],
+    "ido": [
+        ({"k": "partition", "shape": "circle", "parts": 4}, {"k": "shapes2d", "shape": "circle", "show": ["symmetry"]}),
+        ({"k": "partition", "shape": "rectangle", "parts": 4, "shade": 1}, {"k": "shapes2d", "shape": "rectangle", "show": ["symmetry"]}),
+    ],
+    "wedo": [
+        ({"k": "partition", "shape": "circle", "parts": 4}, {"k": "shapes2d", "shape": "circle", "show": ["symmetry"]}),
+        ({"k": "partition", "shape": "square", "parts": 4, "shade": 1}, {"k": "shapes2d", "shape": "square", "show": ["symmetry"]}),
+        ({"k": "partition", "shape": "square", "parts": 4, "unequal": True, "shade": 1}, {"k": "shapes2d", "shape": "square", "show": ["symmetry"]}),
+        ({"k": "partition", "shape": "rectangle", "parts": 4, "unequal": True, "shade": 1}, {"k": "shapes2d", "shape": "rectangle", "show": ["symmetry"]}),
+    ],
+    "youdo": [
+        ({"k": "partition", "shape": "circle", "parts": 4, "shade": 1}, {"k": "shapes2d", "shape": "circle", "show": ["symmetry"]}),
+        ({"k": "partition", "shape": "square", "parts": 4, "shade": 1}, {"k": "shapes2d", "shape": "square", "show": ["symmetry"]}),
+        ({"k": "jug", "scale": False, "jugs": [0.8, 0.3]}, {"k": "partition", "shape": "square", "parts": 4}),
+        ({"k": "shapes2d", "shape": "square", "show": ["symmetry"]}, {"k": "partition", "shape": "square", "parts": 4}),
+        ({"k": "partition", "shape": "rectangle", "parts": 4, "ways": 2}, {"k": "shapes2d", "shape": "rectangle", "show": ["symmetry"]}),
+        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "shapes2d", "shape": "triangle", "show": ["symmetry"]}),
+        ({"k": "partition", "shape": "square", "parts": 4, "ways": 2, "shade": 1}, {"k": "shapes2d", "shape": "square", "show": ["symmetry"]}),
+        ({"k": "partition", "shape": "circle", "parts": 4, "unequal": True, "shade": 1}, {"k": "shapes2d", "shape": "circle", "show": ["symmetry"]}),
+    ],
+    "exit": [
+        ({"k": "partition", "shape": "rectangle", "parts": 4, "shade": 1}, {"k": "shapes2d", "shape": "rectangle", "show": ["symmetry"]}),
+        ({"k": "partition", "shape": "square", "parts": 4, "shade": 1}, {"k": "shapes2d", "shape": "square", "show": ["symmetry"]}),
+    ],
+})

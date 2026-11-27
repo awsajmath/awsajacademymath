@@ -373,3 +373,82 @@ L["warm4_guides"] = [
         support=S(["Make 7 bundles of 10 straws and 9 ones.", "Add 1 more one: 10 ones make a new bundle.", "Now 8 bundles: 80."], ["Point along the hundred square row: 78, 79.", "Go to the next row: 80."],
                   "“10 ones make a new ten. 79 and 1 more is 80.”", [{"k": "bundles", "tens": 7, "ones": 9}, {"k": "hundred", "shade": [79, 80], "window": [71, 90]}])),
 ]
+
+# ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------
+# this problem's numbers), then the concrete or picture bridge, then another view. Planned keys show as "coming soon".
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "counters", "n": 6, "rows": 3}, {"k": "countmat", "n": 6, "kind": "counter", "layout": "line"}, {"k": "tenframe", "count": 6}],
+        [{"k": "shapes2d", "shapes": ["triangle", "square", "circle"], "hideNames": True}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "patternblocks", "pieces": ["square"]}],
+        [{"k": "tenframe", "count": 6}, {"k": "dotcards", "n": 6, "layout": "frame"}, {"k": "rekenrek", "beads": 20, "show": 6}],
+        [{"k": "hundred", "shade": [78, 79], "window": [71, 90]}, {"k": "numberline", "from": 70, "to": 90, "labels": "all", "step": 1, "marks": [78, 79]}, {"k": "bundles", "tens": 7, "ones": 8}],
+    ],
+    "prereq": [
+        [{"k": "partwhole", "whole": 8, "parts": [7, 1]}, {"k": "factfamily", "whole": 8, "parts": [7, 1], "facts": 8}, {"k": "tenframe", "count": 7, "count2": 1}],
+        [{"k": "partwhole", "whole": 10, "parts": [8, 2]}, {"k": "factfamily", "whole": 10, "parts": [8, 2], "facts": 8}, {"k": "tenframe", "count": 8, "count2": 2}],
+        [{"k": "counters", "n": 7}, {"k": "countmat", "n": 7, "kind": "counter", "layout": "line"}, {"k": "tenframe", "count": 7}],
+    ],
+    "ido": [
+        [{"k": "partwhole", "whole": 5, "parts": [2, 3]}, {"k": "factfamily", "whole": 5, "parts": [2, 3], "facts": 8}, {"k": "tenframe", "count": 2, "count2": 3}],
+        [{"k": "partwhole", "whole": 9, "parts": [5, 4]}, {"k": "factfamily", "whole": 9, "parts": [5, 4], "facts": 8}, {"k": "tenframe", "count": 5, "count2": 4}],
+    ],
+    "wedo": [
+        [{"k": "partwhole", "whole": 10, "parts": [3, 7]}, {"k": "factfamily", "whole": 10, "parts": [3, 7], "facts": 8}, {"k": "tenframe", "count": 3, "count2": 7}],
+        [{"k": "partwhole", "whole": 5, "parts": [4, 1]}, {"k": "factfamily", "whole": 5, "parts": [4, 1], "facts": 8}, {"k": "tenframe", "count": 4, "count2": 1}],
+        [{"k": "partwhole", "whole": 7, "parts": [4, 3]}, {"k": "factfamily", "whole": 7, "parts": [4, 3], "facts": 8}, {"k": "tenframe", "count": 4, "count2": 3}],
+        [{"k": "partwhole", "whole": 9, "parts": [1, 8]}, {"k": "factfamily", "whole": 9, "parts": [1, 8], "facts": 8}, {"k": "tenframe", "count": 1, "count2": 8}],
+    ],
+    "youdo": [
+        [{"k": "partwhole", "whole": 3, "parts": [2, 1]}, {"k": "factfamily", "whole": 3, "parts": [2, 1], "facts": 8}, {"k": "tenframe", "count": 2, "count2": 1}],
+        [{"k": "partwhole", "whole": 8, "parts": [6, 2]}, {"k": "factfamily", "whole": 8, "parts": [6, 2], "facts": 8}, {"k": "tenframe", "count": 6, "count2": 2}],
+        [{"k": "partwhole", "whole": 8, "parts": [3, 5]}, {"k": "factfamily", "whole": 8, "parts": [3, 5], "facts": 8}, {"k": "tenframe", "count": 3, "count2": 5}],
+        [{"k": "partwhole", "whole": 9, "parts": [2, 7]}, {"k": "factfamily", "whole": 9, "parts": [2, 7], "facts": 8}, {"k": "tenframe", "count": 2, "count2": 7}],
+        [{"k": "partwhole", "whole": 9, "parts": [6, 3]}, {"k": "factfamily", "whole": 9, "parts": [6, 3], "facts": 8}, {"k": "tenframe", "count": 6, "count2": 3}],
+        [{"k": "partwhole", "whole": 6, "parts": [1, 5]}, {"k": "factfamily", "whole": 6, "parts": [1, 5], "facts": 8}, {"k": "tenframe", "count": 1, "count2": 5}],
+        [{"k": "partwhole", "whole": 10, "parts": [4, 6]}, {"k": "factfamily", "whole": 10, "parts": [4, 6], "facts": 8}, {"k": "tenframe", "count": 4, "count2": 6}],
+        [{"k": "partwhole", "whole": 4, "parts": [1, 3]}, {"k": "factfamily", "whole": 4, "parts": [1, 3], "facts": 8}, {"k": "tenframe", "count": 1, "count2": 3}],
+    ],
+    "exit": [
+        [{"k": "partwhole", "whole": 7, "parts": [2, 5]}, {"k": "factfamily", "whole": 7, "parts": [2, 5], "facts": 8}, {"k": "tenframe", "count": 2, "count2": 5}],
+        [{"k": "partwhole", "whole": 8, "parts": [3, 5]}, {"k": "factfamily", "whole": 8, "parts": [3, 5], "facts": 8}, {"k": "tenframe", "count": 3, "count2": 5}],
+    ],
+})
+# support card: (concrete_tool = the virtual twin of the hands-on materials, visual_tool = the picture way)
+set_support_tools(L, {
+    "warm": [
+        ({"k": "countmat", "n": 6, "kind": "counter", "layout": "line"}, {"k": "dotcards", "n": 6, "layout": "line"}),
+        ({"k": "shapes2d", "shapes": ["triangle", "square", "circle"], "hideNames": True}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}),
+        ({"k": "tenframe", "count": 6}, {"k": "numbertrack", "from": 0, "to": 10, "marker": 6}),
+        ({"k": "bundles", "tens": 7, "ones": 8}, {"k": "hundred", "shade": [78, 79], "window": [71, 90]}),
+    ],
+    "prereq": [
+        ({"k": "partmat", "whole": 8, "parts": [7, 1], "start": "whole"}, {"k": "partwhole", "whole": 8, "parts": [7, 1]}),
+        ({"k": "partmat", "whole": 10, "parts": [8, 2], "start": "whole"}, {"k": "tenframe", "count": 8}),
+        ({"k": "countmat", "n": 7, "kind": "counter", "layout": "line"}, {"k": "dotcards", "n": 7, "layout": "line"}),
+    ],
+    "ido": [
+        ({"k": "partmat", "whole": 5, "parts": [2, 3], "start": "whole"}, {"k": "dotcards", "n": 5, "layout": "line"}),
+        ({"k": "partmat", "whole": 9, "parts": [5, 4], "start": "whole"}, {"k": "partwhole", "whole": 9, "parts": [5, 4]}),
+    ],
+    "wedo": [
+        ({"k": "countmat", "n": 10, "kind": "counter", "layout": "scatter"}, {"k": "partwhole", "whole": 10, "parts": [3, 7]}),
+        ({"k": "partmat", "whole": 5, "parts": [4, 1], "start": "whole"}, {"k": "partwhole", "whole": 5, "parts": [4, 1]}),
+        ({"k": "partmat", "whole": 7, "parts": [4, 3], "start": "parts"}, {"k": "dotcards", "n": 7, "layout": "line"}),
+        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "partwhole", "whole": 9, "parts": [1, 8]}),
+    ],
+    "youdo": [
+        ({"k": "countmat", "n": 2, "kind": "counter", "layout": "scatter"}, {"k": "partwhole", "whole": 3, "parts": [2, 1]}),
+        ({"k": "countmat", "n": 8, "kind": "counter", "layout": "scatter"}, {"k": "dotcards", "n": 8, "layout": "line"}),
+        ({"k": "countmat", "n": 3, "kind": "counter", "layout": "scatter"}, {"k": "partwhole", "whole": 8, "parts": [3, 5]}),
+        ({"k": "countmat", "n": 9, "kind": "counter", "layout": "scatter"}, {"k": "partwhole", "whole": 9, "parts": [2, 7]}),
+        ({"k": "countmat", "n": 9, "kind": "counter", "layout": "scatter"}, {"k": "partwhole", "whole": 9, "parts": [6, 3]}),
+        ({"k": "countmat", "n": 1, "kind": "star", "layout": "scatter"}, {"k": "partwhole", "whole": 6, "parts": [1, 5]}),
+        ({"k": "numcards", "from": 3, "to": 11}, {"k": "numcards", "from": 2, "to": 11}),
+        ({"k": "partmat", "whole": 4, "parts": [1, 3], "start": "parts"}, {"k": "partwhole", "whole": 4, "parts": [1, 3]}),
+    ],
+    "exit": [
+        ({"k": "countmat", "n": 7, "kind": "counter", "layout": "scatter"}, {"k": "dotcards", "n": 7, "layout": "line"}),
+        ({"k": "countmat", "n": 3, "kind": "star", "layout": "scatter"}, {"k": "partwhole", "whole": 8, "parts": [3, 5]}),
+    ],
+})
