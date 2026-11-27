@@ -102,3 +102,20 @@
 - answers rechecked against the pictures (no; 6; yes; A regular B irregular; irregular; regular; acute A C D, parallel A D; regular A C, irregular B D; False; irregular; regular; irregular; b; A and C; irregular; 8 sides 32 cm; drawings; equal equal; irregular): correct
 - check_layout after: the same 1 FAIL (not worse), 4 WARN
 - audit 0 missing, check_layout 1 FAIL (pre-existing r7 picture size, unchanged)
+
+## G4_Round_to_check_answers
+- check_layout before edit: 0 FAIL (7 WARN)
+- [repeat] You Do 3 "best estimate for 6,789 + 2,870" repeated exit 1 (same sum) -> "Circle the best estimate for 6,489 + 3,320." (b) 9,000); note updated
+- [practice-level] warm4 box 3: 4,616 + 2,375 (4-digit, G4; also the I Do number) -> 538 + 274 = 812 (G3)
+- [wording-sped-ell] "Is it reasonable?", "Is Mo / Annie correct?", "Is it true or false?", "Whose estimate is closer?", "3. Is it close?" (no command verb) -> "Circle Yes or No." / "Circle True or False." / "Circle whose estimate is closer." / "3. Check that it is close." (I Do 2, We Do 1, 2, 3, You Do 4, 5, 7, 8, exit 2)
+- [tools] Check C pvchart used a wrong key {"n": 12000} (opened empty) -> digits "12,000" with TTh to O columns; both exit items had no tools -> number lines with the numbers to round
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (number lines from multiple to multiple with halfway and the number marked, estimate vs actual lines, column methods 2,937 + 1,870 / 31,207 + 6,529 / 6,821 + 1,245 / 2,348 + 3,519 / 538 + 274, bar graph of the shop estimates, part-whole 34 + 44, array 9 × 6, 100 square multiples of 3, clock 3:50 to 4:05)
+- answers recomputed (4,000; 3,800; b; 12,000; yes; 12,100; 5,000 / 4,807; 37,000 no; False 1,000; C; 6,000; 5,000; b 9,000; True; 8,000 no; 5,867 / 6,000; No 78; Whitney; 10,000 yes; 9,000 no): correct
+- audit 0 missing, check_layout 0 FAIL
+
+## Needs shared fix
+- defs/_yb13.py eqs() / calc cells print a/b fractions with a slash (G4_Problem_solving_with_coordinates warm box 3 had "7/10 − 3/10"; G4_Regular_and_irregular_polygons calc "45/100 + 3/10"): fixed in the defs by replacing the items; a stacking pass in eqs / calc (as _yb35 fin() does with stack_fracs) would stop new ones.
+- Layout left to round 7 (r7 ids, not changed by me): G4_Numbers_to_100000 I Do 2 answer boxes run past the right edge of the cell; G4_Points_lines_line_segments_and_rays You Do 4 "line segment [box]" box runs past the right edge; G4_Problem_solving_with_coordinates p5 Exit 1 picture off center (pre-existing FAIL) and many small sketches; G4_Regular_and_irregular_polygons p3 We Do 1 picture 46% of the cell (pre-existing FAIL). check_layout does not flag the 2 overflowing boxes (it may not measure frame boxes inside a cell).
+- Environment: weasyprint was not installed in this container (render_site.py crashed); installed with pip install weasyprint (70.0) so renders work.
+
+COUNTS reviewed=11 found=55 fixed=53 by type: math=0, picture-mismatch=0, count-mismatch=0, unanswerable=0, wording-sped-ell=9, teacher-notes=0, omission=0, fraction-slash=2, money=0, layout-overflow=2 (not fixed, r7), layout-fill=0, layout-pages=0, work-area=0, ccss-test-type=0, spelling-style=0, repeat=12, other=2, support=11, practice-level=7, tools=10
