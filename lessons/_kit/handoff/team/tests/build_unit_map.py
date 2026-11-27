@@ -44,6 +44,11 @@ PREREQ = {
 }
 SUB_PREREQ = {'area_perimeter_volume': ['mult_div', 'length'], 'conversion': ['mult_div', 'decimals', 'length', 'mass_capacity']}
 
+# supplement units whose nearest core unit is the wrong test (off-grade audit, 27 Nov): G3 Addition and Subtraction
+# was all 4-digit (4.NBT.B.4) and is now Enrichment, so the 3-digit word-problem supplement (3.NBT.A.2, W17) is not
+# tested with the W11-W14 rounding unit (G3.NBT.1); it waits for a G3 add/sub unit test (qa/OFFGRADE_27nov.md).
+TEST_WITH_OVERRIDE = {'G3.NBT.90': None}
+
 # (grade, domain code, unit name regex) -> (strand, sub, secondary strands). First match wins.
 RULES = [
     ('PK', 'CC', r'^Match', ('counting', None, ['data'])),
@@ -219,7 +224,9 @@ def main():
         if u['kind'] != 'supplement': continue
         cands = [v for v in units if v['kind'] == 'core' and v['grade'] == u['grade'] and v['domain'] == u['domain']]
         same = [v for v in cands if v['strand'] == u['strand']] or cands
-        if same:
+        if u['id'] in TEST_WITH_OVERRIDE:
+            u['test_with'] = TEST_WITH_OVERRIDE[u['id']]
+        elif same:
             key = lambda v: abs(GN_w(v) - GN_w(u))
             u['test_with'] = min(same, key=key)['id']
         else:

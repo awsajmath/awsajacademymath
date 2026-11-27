@@ -41,6 +41,19 @@ def check(units, item_gate):
             F.append(dict(level='WARN', where=f'ladder {uid}', rule='ladder', msg=f'rung left out: {LADDER["skip"][uid]}')); continue
         if uid not in have:
             F.append(dict(level='FAIL', where=f'ladder {uid}', rule='ladder', msg='no rung (needs 3 Form C items in U["diag"])'))
+    # CCSS progression (alignment rule, 27 Nov): rungs climb the grades in order and no rung item uses a standard above its
+    # rung's grade (a rung never assumes a later step of the progression)
+    prev = -2
+    for i, r in enumerate(rungs(units), 1):
+        rg = GORD[r['unit'].split('.')[0]]
+        if rg < prev:
+            F.append(dict(level='FAIL', where=f'ladder rung {i}', rule='progression', msg=f'{r["unit"]} comes after a higher grade rung'))
+        prev = max(prev, rg)
+        for it in r['items']:
+            for c in (it.get('ccss') or next((k.get('ccss') for k in r['U']['skills'] if k['id'] == it['skill']), '') or '').split():
+                cgr = 0 if c.startswith('K.') else int(c[0]) if c[:1].isdigit() else None
+                if cgr is not None and cgr > rg:
+                    F.append(dict(level='FAIL', where=f'ladder rung {i}', rule='progression', msg=f'{c} is above the rung grade ({r["unit"]})'))
     for i, r in enumerate(rungs(units), 1):
         for it in r['items']:
             if it.get('form', 'C') != 'C':
