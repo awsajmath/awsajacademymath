@@ -41,3 +41,21 @@
 - [support] support cards on 18 problems + 4 warm4_guides; tools preloaded (compare bar model with both amounts, numbertrack from the smaller to the bigger number, cube towers (unitmeasure height) for the tower problems; warm: cubes 6, shapes2d, compare 17 and 12, numbertrack 56 to 61, bundles 5 tens 9 ones)
 - practice level checked: warm-up within K (count 6, circle, 17 or 12, after 59): no change
 - audit 0 missing, check_layout 0 FAIL (same as before: r7 lesson, no layout change)
+
+## K_Subtraction_on_a_number_line
+- [layout-overflow] page 1: check B and C ran 12.6 mm below the page body (5 FAIL before any edit; the renderer could not keep page 1 on its page) -> warm-up box 1 picture: 10 counters on a ten frame (width-scaled, 35 mm tall) -> 10 counters in rows of 7 and 3 (same count, flatter picture); page 1 now fits
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (numberline 0 to 10 with the start marked and the problem's jumps back, counters, numbertrack counting back; ★★★ missing start: number line with 4 marked, 5 jumps forwards, 9 as a "?" mark; warm: counters 10 in rows of 7, unitmeasure 3 lines, numbertrack 26 to 31, bundles 2 tens 9 ones, numberline 0 to 100 in tens)
+- practice level checked: warm-up within K (count 10, longest line, 27 to 30, arrow on 30): no change
+- audit 0 missing, check_layout 0 FAIL
+
+## K_Subtraction_take_away_How_many_left
+- [tools] You Do ★ 2 (5 cubes − 4 cubes) had a bare {"k": "cube"} -> picture counters: 5 blue cubes (with the partwhole 5, 4, ?)
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (tenframe or counters with the whole, partwhole whole / taken away / "?" left, bar model for the 2-step stories; warm: counters 8, compare 16 and 13, numbertrack 38 to 41, bundles 3 tens 9 ones, partwhole 9 = 5 + ?)
+- practice level checked: warm-up within K (count 8, 16 or 13, 38 to 41, 9 = 5 + ?): no change
+- audit 0 missing, check_layout 0 FAIL
+
+## K_Subtraction_take_away_cross_out
+- [tools] I Do 1 (birds), We Do 1 (children), You Do ★ 1 (frogs): the picture-counter kind fell back to counters, so the tools row was the same counters twice -> counters + partwhole (whole, taken away, "?"); exit 1 and 2 counters only -> + partwhole 6, 4, ? and 5, 3, ?
+- [support] support cards on 18 problems + 4 warm4_guides; tools preloaded (tenframe with the whole, partwhole whole / taken away / "?", cubes 5 for the 5 − 4 test item; warm: stars 7, shapes2d, numbertrack 0 to 20 + compare, bundles 7 tens, hundred square tens)
+- practice level checked: warm-up within K (count 7, triangle, 13 / 20 / 8, 7 tens): no change
+- audit 0 missing, check_layout 0 FAIL

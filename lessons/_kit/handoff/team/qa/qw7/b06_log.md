@@ -90,3 +90,38 @@
 - [support] support cards on 20 problems + 4 warm4_guides; the problems' own tools kept (share bars total/groups/each, fraction bars, column ÷ / ×); warm-up tools: multchart 56 ÷ 8 + share bar, convert kg-g, mixed numbers 11 quarters + fraction bar, clock 2:45 to 3:30
 - answers recomputed (300; 4; 6; 5; 25; QR 66; 24; 240; 343 g; QR 45; 7; 21; 18; 60; a) 27; 7; 150; True False; 120; 200 m): correct; fractions render stacked
 - audit 0 missing, check_layout 0 FAIL
+
+## G5_Generate_two_sequences
+- mode r7-additions-only; check_layout before edit: 1 FAIL (p1 Warm-up 3 calc cell 43% not grid paper; round 7 owns layout, no layout changes made)
+- [practice-level] warm4 box 2: coordinates of B (5.G.A.1, G5) -> round 5,349 to the nearest hundred = 5,300 (G4 place value); guide warm-up line and warm ell updated
+- [wording-sped-ell] check B "What is the rule?" -> "Write the rule."; ido 3 "What do you notice?" -> "Complete the sentence."; wedo 4 had no command -> "... Fill in the table."; youdo "Is Tiny correct?" -> "Circle Yes or No."; youdo "What is the corresponding term ...?" -> "Find the corresponding term ..."
+- [tools] no problem had a Tools row -> sequence tables (data table, rows A and B, the terms to find tap-to-show), number lines with the rule's jumps, rule tables × n (rule hidden) for the column link, equal groups wheels, coins QR 8, bar 2 × 35
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (datatable sequences, numberline jumps, hundred square multiples, ruletable × n, multchart; warm-up multchart 6 × 9, number line 5,300 to 5,400, share bar 35 ÷ 5, column 4,750 + 3,080)
+- answers recomputed (16; add 5; 3; 9 12; 3 6 9 12 / 6 12 18 24; × 2; × 2; × 5; 2 times, half; × 3; 15 20; × 3; × 2; add 6 add 12 × 2; No × 3; 3 4 / 8 12 16, 4; 70; add 8; 0 4 8 12 / 0 8 16 24; 2): correct
+- audit 0 missing, check_layout 1 FAIL (same item as before the edit, round 7: Warm-up 3 calc cell, now 39%)
+
+## G5_Introduction_to_the_ratio_symbol
+- mode r7-additions-only; check_layout before edit: 1 FAIL (p2 I Do 1 picture 42% of the free height; round 7 owns layout, no layout changes made)
+- [practice-level] warm4 box 2: "For every 1 red, there are 3 blue" (ratio = today's skill, G6) -> ⅗ + ⅕ = ⅘ (G4 fractions)
+- [practice-level] warm4 box 3: area of a triangle (G6) -> 5 km = 5,000 m (G4 measurement); strands, guide Rotate line and warm tier2 updated
+- [repeat] exit 2 "True or False: 2 : 3 is the same as 3 : 2. Explain." repeated We Do 3 -> "4 : 1 is the same as 1 : 4" (guide exit line updated)
+- [wording-sped-ell] check A "For every 1 yellow, how many red?" -> "... find the number of red."; youdo 8 "1. How many groups of 3? 2. How many blue pens?" -> "1. Find the number of groups of 3. 2. Find the number of blue pens."
+- [tools] barmodel mode "parts" (not a tool mode) on 6 problems and generic counters n (one color, the ratio cannot show) on 10 -> picture counters with the problem's two colors and counts, part-whole bars with each part, double-number-line data tables with the blanks tap-to-show, rule tables × 4 / × 5 / × 2, grouping bar 15 ÷ 3 + equal bar 5 × 5, factor pairs 6 and 9
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (objects two colors, partwhole bars, datatable, ruletable, factorpairs; warm-up multchart 9 × 8, fraction bar fifths, convert km-m, column 4,826 + 3,597)
+- answers recomputed (2; 2; 3; 3 : 2 2 : 3; 3 : 5 : 2; 4 : 5; 10 15; False; b) 2 : 6; 5 : 3; 2 : 7; 1 : 4; 2 : 4 : 1; boats 9 12 cars 8 16; a c; T F T; 5 groups 25; 4 : 5 5 : 4; False): correct
+- audit 0 missing, check_layout 1 FAIL (same as before the edit, round 7)
+
+## G5_Mental_calculations_and_estimation
+- mode r7-additions-only; check_layout before edit: 0 FAIL (no layout changes made)
+- [repeat] warm4 box 3: round 46,280 to the nearest 1,000 (4.NBT.A.3 is in today's CCSS line: estimating by rounding) -> 3 hours = 180 minutes (time); guide Rotate line and warm tier2 updated
+- [fraction-slash] warm4 box 4: "3/8 + 4/8 =" and answer "7/8" (slash in the box, slide and answer) -> ⅕ + ⅗ = ⅘ (stacked, G4)
+- [tools] check B (double 18) had a place value chart of 18 only and youdo 1 a chart of the answer 73 -> bundles + equal bar 2 × 18; bundles 25 and 48 + number line 25 → 65 → 73; check A number line now marks 39; wedo 4 array 7 × 30; prices: number line in thousands to 93,000
+- [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (number lines with each strategy's jumps, bundles, arrays, coins QR 128, place value chart 93,000; warm-up multchart 9 × 7, factor pairs 51 + array 3 × 17, convert h-min, fraction bar fifths)
+- answers recomputed (40; 36; 53; 52; 5; 180; 59; 2; 300; 210; 60 13 73; QR 130 QR 128; T F T; QR 4.01; b) 400; QR 93,000; 460; less; 92; 600): correct
+- audit 0 missing, check_layout 0 FAIL
+
+## Needs shared fix
+- Scratchpad dir is shared by all qw7 reviewers of this session (same session id): another reviewer's scratch head.py overwrote mine mid-run and was appended into g5_form_ordered_pairs.py (caught by the import check and repaired). Proposed: give each reviewer its own scratch subfolder in BRIEF.md (e.g. $SCRATCH/bNN/).
+- player tools: barmodel has no "parts" mode (defs/_yb63.py-style BAR helpers in G5_Introduction_to_the_ratio_symbol used it; fixed in the def); ruletable rules like "5 −", "12 − 3 ×", "× b + b" do not parse (G5_Find_pairs_of_values; fixed in the def). Other defs may use these: grep defs for '"mode": "parts"' and ruletable rules that start with a number.
+
+COUNTS reviewed=12 found=60 fixed=60 by type: math=0, picture-mismatch=0, count-mismatch=0, unanswerable=0, wording-sped-ell=5, teacher-notes=1, omission=1, fraction-slash=3, money=0, layout-overflow=1, layout-fill=0, layout-pages=0, work-area=1, ccss-test-type=0, spelling-style=1, repeat=6, other=0, support=12, practice-level=18, tools=11

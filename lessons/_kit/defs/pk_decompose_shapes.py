@@ -217,3 +217,86 @@ L["learn_guide"] = _gd(intro="In this lesson we will cut shapes into smaller sha
                        student="“I can make a ___ using ___.” Rehearse: choral, partner, on your own.",
                        tier2="Real paper shapes and scissors; keep all the pieces on the table.")
 set_warm(L, "decompose")
+
+
+# ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    """cards: {section: [(intro, tools, support), ...]}; adds an intro and tools at the top (if the note has none) and the card."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (intro, tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(intro=intro if "<h4>Introduce</h4>" not in g else None,
+                         tools=tools if "gtools" not in g.split("gsupport")[0] else None)
+            p["guide"] = head + g + _gd26(support=sup)
+
+_add26(L, {
+    "prereq": [
+        (None, None, _S(["Hold a square, a triangle and a circle block.", "Run a finger along each side and count.", "The one with 3 sides is the triangle."],
+                        ["Point to each shape.", "Count its sides. Circle the one with 3."], "“3 sides, 3 corners: a triangle.”", S(shapes=["square", {"name": "triangle", "rotate": 180}, "circle"], show=["sides"]))),
+        (None, None, _S(["Cut a paper square corner to corner.", "Pull the 2 pieces apart. Count them: 1, 2."], ["Point to each piece and count.", "Circle 2."],
+                        "“The square is cut into 2 pieces.”", S(shapes=["right triangle", "right triangle"]))),
+    ],
+    "ido": [
+        (None, None, _S(["Cut a paper rectangle corner to corner.", "Hold up the 2 pieces. Count their sides: 3.", "Say: “2 triangles.”"],
+                        ["Point to the line on the rectangle.", "Point to each piece: 3 sides, a triangle."], "“A cut from corner to corner makes 2 triangles.”", S(shapes=["rectangle", "right triangle", "right triangle"], show=["sides"]))),
+        (None, None, _S(["Use the 2 paper triangles.", "Put 2 short sides together so the pieces make one big shape.", "Count its sides: 3."],
+                        ["Draw the big shape.", "Count its sides: 1, 2, 3. A triangle."], "“2 triangles can make a bigger triangle.”", S(shapes=["right triangle", "right triangle", "triangle"], show=["sides"]))),
+    ],
+    "wedo": [
+        (None, None, _S(["Use the 2 paper triangles again.", "Join 2 long sides another way.", "Count the sides of the new shape: 4."],
+                        ["Draw the new shape.", "Count its sides: 4."], "“The same 2 pieces can make a new shape with 4 sides.”", S(shapes=["right triangle", "right triangle", "parallelogram"], show=["sides"]))),
+        (None, None, _S(["Fold a paper square corner to corner.", "Open it. Run a finger along the fold.", "Count the shapes on each side: 2 triangles."],
+                        ["Draw a line corner to corner on a square.", "Color each triangle a different color."], "“Corner to corner splits the square into 2 triangles.”", S(shapes=["square", "right triangle", "right triangle"]))),
+        (None, None, _S(["Cut a paper square down the middle, side to side.", "Hold up the 2 pieces: long, with 4 sides."],
+                        ["Point to the line on the square.", "Color each piece. Count its sides: 4."], "“A cut down the middle makes 2 rectangles.”", S(shapes=["square", "rectangle", "rectangle"], show=["sides"]))),
+        (None, [{"k": "grid", "cols": 2, "rows": 2}], _S(["Fold a paper square in half, then in half again.", "Open it. Cut on the folds.", "Count the small squares: 4."],
+                        ["Draw 2 lines across a square: one down, one across.", "Count the small squares: 1, 2, 3, 4."], "“2 cuts make 4 small squares.”", [{"k": "grid", "cols": 2, "rows": 2}])),
+    ],
+    "youdo": [
+        (None, None, _S(["Cut a paper copy on the line, corner to corner.", "Count the sides of each piece: 3."], ["Trace the line with a finger.", "Circle the 2 triangles."],
+                        "“Corner to corner makes triangles.”", S(shapes=["rectangle", "right triangle", "right triangle"], show=["sides"]))),
+        (None, None, _S(["Cut a paper square on the line down the middle.", "Count the sides of each piece: 4, long."], ["Trace the line with a finger.", "Circle the 2 rectangles."],
+                        "“A cut down the middle makes 2 rectangles.”", S(shapes=["square", "rectangle", "rectangle"], show=["sides"]))),
+        (None, None, _S(["Join 2 paper triangles to make a big shape.", "Count its sides: 3."], ["Point to each choice.", "Count the sides. Circle the one with 3."],
+                        "“2 triangles join to make a bigger triangle.”", S(shapes=["right triangle", "right triangle", "triangle"], show=["sides"]))),
+        (None, None, _S(["Fold a paper square corner to corner.", "Open it: the fold is the line.", "Count the triangles: 2."], ["Put your pencil on a corner.", "Draw to the corner across."],
+                        "“A line from corner to corner makes 2 triangles.”", S(shapes=["square", "right triangle", "right triangle"]))),
+    ],
+    "exit": [
+        (None, None, _S(["Cut a paper rectangle on the line.", "Count the sides of each piece: 3.", "Join them again to make a new shape."], ["Trace the line.", "Circle the 2 triangles."],
+                        "“I cut the rectangle and made 2 triangles.”", S(shapes=["rectangle", "right triangle", "right triangle"], show=["sides"]))),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 3."],
+          point="The last number we say tells how many: 3.", ell="Frame: “There are 3 dots.”", tier2="Put a counter on each dot.",
+          watch="Counting a dot twice. Response: “Touch each dot once.”", tools=[{"k": "dice", "n": 1, "value": 3}],
+          support=_S(["Put a counter on each dot.", "Count: 1, 2, 3."], ["Draw 3 dots.", "Tick each dot as you count."], "“The last number tells how many: 3.”",
+                     [{"k": "dotcards", "n": 3}, {"k": "fingers", "n": 3}])),
+    _gd26(intro="In this box we find the missing number.", steps=["Count along: 15, 16 ...", "Say the next number: 17.", "Check: 17, 18, 19."],
+          point="Counting goes up 1 each time. After 16 comes 17.", ell="Frame: “The missing number is 17.”", tier2="Walk along a floor number track and count aloud.",
+          watch="Saying 18. Response: “Count again: 15, 16, ... what comes after 16?”", tools=[{"k": "numbertrack", "from": 15, "to": 19, "hide": [17]}],
+          support=_S(["Walk along a floor track: 15, 16 ...", "Stop on the gap. Say the number: 17."], ["Point to each number on the track and say it.", "Say the gap: 17."],
+                     "“After 16 comes 17: 1 more.”", [{"k": "numbertrack", "from": 15, "to": 19, "hide": [17]}, {"k": "tenframe", "count": 10, "count2": 7}])),
+    _gd26(intro="In this box we count the empty boxes.", steps=["Find the boxes with no counter.", "Touch each empty box and count.", "There are 3 empty boxes."],
+          point="7 boxes are full, so 3 are empty: 7 and 3 make 10.", ell="Frame: “There are 3 empty boxes.”", tier2="Put a finger in each empty box.",
+          watch="Counting the counters: 7. Response: “Count only the boxes with nothing in them.”", tools=[{"k": "tenframe", "count": 7, "frames": 1}],
+          support=_S(["Put 7 counters on a ten frame.", "Put a different counter in each empty box: 1, 2, 3."], ["Point to each empty box.", "Count them: 3."],
+                     "“7 full and 3 empty make 10.”", [{"k": "tenframe", "count": 7, "frames": 1}, {"k": "partwhole", "whole": 10, "parts": [7, "?"], "answer": 3}])),
+    _gd26(intro="In this box we find the night picture.", steps=["Look at both pictures.", "Find the moon and stars.", "Circle the dark picture."],
+          point="At night it is dark and we see the moon and stars.", ell="Frame: “It is night. I see the moon.”", tier2="Talk about day and night: sun, moon.",
+          watch="Circling the sunny picture. Response: “Do we see the sun at night?”", tools=[{"k": "clock", "time": "8:00"}],
+          support=_S(["Hold up a sun card and a moon card.", "Act: wake up (sun), sleep (moon)."], ["Point to the sun: day.", "Point to the moon: night. Circle it."],
+                     "“Night is dark. We see the moon.”", [{"k": "clock", "time": "8:00"}])),
+]

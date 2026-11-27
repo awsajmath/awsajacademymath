@@ -136,44 +136,44 @@ L["learn_guide"] = _gd(intro="In this lesson we will find the big one and the sm
                        watch="Mixing up big and tall. Response: “Tall is how high. Big is all of it.”")
 for p, g in zip(L["ido"], [
     _gd(intro="Look at the 2 bears.", steps=["Put the bears side by side.", "Say: “This bear is small.”", "Say: “This bear is big.”"],
-        tools=[{"k": "objects"}], point="Big and small: we compare them side by side. One bear takes up more space, so it is big.", say="“This bear is small. This bear is big. How can we tell?”", student="“The big bear is bigger than the small bear.”",
+        tools=[{"k": "objects", "items": [{"kind": "teddy", "n": 1, "color": "brown", "size": "small"}, {"kind": "teddy", "n": 1, "color": "brown"}], "label": "Picture counters: small bear, big bear"}], point="Big and small: we compare them side by side. One bear takes up more space, so it is big.", say="“This bear is small. This bear is big. How can we tell?”", student="“The big bear is bigger than the small bear.”",
         ell="Gesture big and small with each word.", tier2="Use real teddies.", watch="Calling the big bear “tall” only. Response: “Yes, tall, and big all round: it takes more space.”"),
     _gd(intro="The bears have a picnic. Which plate is for the big bear?", steps=["Look at the 2 plates.", "Find the big plate.", "Give it to the big bear."],
-        tools=[{"k": "objects"}], point="Match by size: the big bear needs the big plate, because it is big enough for him.", say="“The big bear needs the big plate. Why?”", student="“The big bear needs the big plate.”",
+        tools=[{"k": "objects", "items": [{"kind": "teddy", "n": 1, "color": "brown", "size": "small"}, {"kind": "teddy", "n": 1, "color": "brown"}, {"kind": "cup", "n": 1, "color": "blue"}, {"kind": "cup", "n": 1, "color": "blue", "size": "small"}], "label": "Picture counters: bears and plates"}], point="Match by size: the big bear needs the big plate, because it is big enough for him.", say="“The big bear needs the big plate. Why?”", student="“The big bear needs the big plate.”",
         ell="Frame: “The big bear needs the big ___.”", tier2="Use real plates.", watch="Giving the small plate. Response: “Is it big enough for the big bear? Put them side by side.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="Which cup is for the small bear?", steps=["Look at the 2 cups.", "Find the small cup.", "Give it to the small bear."],
-        tools=[{"k": "objects"}], point="Match small to small: the small cup fits the small bear.", say="“Which cup does the small bear need? Why?”", student="“The small bear needs the small cup.”",
+        tools=[{"k": "objects", "items": [{"kind": "teddy", "n": 1, "color": "brown", "size": "small"}, {"kind": "teddy", "n": 1, "color": "brown"}, {"kind": "cup", "n": 1, "color": "red"}, {"kind": "cup", "n": 1, "color": "red", "size": "small"}], "label": "Picture counters: bears and cups"}], point="Match small to small: the small cup fits the small bear.", say="“Which cup does the small bear need? Why?”", student="“The small bear needs the small cup.”",
         ell="Frame: “The small bear needs the small ___.”", tier2="Use real cups.", watch="Choosing the big cup. Response: “Is it small? Put the cups side by side. Which is small?”"),
     _gd(intro="Which spoon is for the big bear?", steps=["Put the spoons side by side.", "Find the big spoon.", "Say: “The big spoon is bigger.”"],
-        tools=[{"k": "objects"}], point="Compare two spoons side by side: the one that takes more space is bigger.", say="“Which spoon is bigger? How do you know?”", student="“The big spoon is bigger than the small spoon.”",
+        tools=[{"k": "objects", "items": [{"kind": "spoon", "n": 1, "color": "purple", "size": "small"}, {"kind": "spoon", "n": 1, "color": "purple"}], "label": "Picture counters: small spoon, big spoon"}], point="Compare two spoons side by side: the one that takes more space is bigger.", say="“Which spoon is bigger? How do you know?”", student="“The big spoon is bigger than the small spoon.”",
         ell="Frame: “The ___ is bigger than the ___.”", tier2="Use real spoons.", watch="Pointing to the left spoon first. Response: “Look at both, side by side. Which is bigger?”"),
     _gd(intro="Look at the 2 towers.", steps=["Stand them side by side.", "Look at the tops.", "Say: “The red tower is taller.”"],
-        tools=[{"k": "unitmeasure"}], point="For height we say taller and shorter. Stand both on the floor; the higher top is taller.", say="“Which tower is taller? How do you know?”", student="“The red tower is taller than the blue tower.”",
+        tools=[{"k": "unitmeasure", "mode": "height", "unit": "cubes", "units": True, "items": [{"name": "red tower", "len": 6, "color": "red"}, {"name": "blue tower", "len": 3, "color": "blue"}]}], point="For height we say taller and shorter. Stand both on the floor; the higher top is taller.", say="“Which tower is taller? How do you know?”", student="“The red tower is taller than the blue tower.”",
         ell="Gesture: hand high for tall, low for short.", tier2="Build real cube towers.", watch="Saying “bigger”. Response: “Yes. For height we say taller: it reaches up higher.”"),
     _gd(intro="Look at the 2 ribbons.", steps=["Line up the ends.", "Look at the other ends.", "Say: “The red ribbon is longer.”"],
-        tools=[{"k": "unitmeasure"}], point="For length we say longer and shorter. Start at the same place; the one that goes further is longer.", say="“Which ribbon is longer? How do you know?”", student="“The red ribbon is longer than the blue ribbon.”",
+        tools=[{"k": "unitmeasure", "mode": "length", "items": [{"name": "red ribbon", "len": 10, "color": "red"}, {"name": "blue ribbon", "len": 5, "color": "blue"}]}], point="For length we say longer and shorter. Start at the same place; the one that goes further is longer.", say="“Which ribbon is longer? How do you know?”", student="“The red ribbon is longer than the blue ribbon.”",
         ell="Gesture: hands apart for long.", tier2="Use real ribbons on the floor.", watch="Ends not lined up. Response: “Start at the same place, so it is fair. Then look at the other end.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="Look at the 2 balls. Find the big ball.", steps=["Look at both balls.", "Find the big one.", "Circle it."],
-        tools=[{"k": "objects"}], point="★ The big ball takes up more space.", ell="Frame: “This ball is big.”", tier2="Hold a real big ball.",
+        tools=[{"k": "objects", "items": [{"kind": "ball", "n": 1, "color": "red", "size": "small"}, {"kind": "ball", "n": 1, "color": "red"}], "label": "Picture counters: small ball, big ball"}], point="★ The big ball takes up more space.", ell="Frame: “This ball is big.”", tier2="Hold a real big ball.",
         tell="“Big like this (arms wide).”", watch="Circling the small ball. Response: “Big or small? Which takes up more space?”"),
     _gd(intro="Look at the 2 camels. Find the small camel.", steps=["Look at both camels.", "Find the small one.", "Circle it."],
-        tools=[{"k": "objects"}], point="★ The small camel takes up less space.", ell="Frame: “This camel is small.”", tier2="Use toy animals in 2 sizes.",
+        tools=[{"k": "objects", "items": [{"kind": "teddy", "n": 1, "color": "brown"}, {"kind": "teddy", "n": 1, "color": "brown", "size": "small"}], "label": "Picture counters: big and small (the camels)"}], point="★ The small camel takes up less space.", ell="Frame: “This camel is small.”", tier2="Use toy animals in 2 sizes.",
         tell="“Small like this (fingers close).”", watch="Circling the big camel. Response: “Small or big? Which takes up less space?”"),
     _gd(intro="Each bear needs a cup.", steps=["Find the big bear.", "Draw a line to the big cup.", "Do the small bear."],
-        tools=[{"k": "objects"}], point="★★ Match by size: a big bear needs a big cup; a small bear needs a small cup.", ell="Frame: “The big bear needs the big cup.”", tier2="Use real teddies and cups.",
+        tools=[{"k": "objects", "items": [{"kind": "teddy", "n": 1, "color": "brown"}, {"kind": "teddy", "n": 1, "color": "brown", "size": "small"}, {"kind": "cup", "n": 1, "color": "red", "size": "small"}, {"kind": "cup", "n": 1, "color": "red"}], "label": "Picture counters: bears and cups"}], point="★★ Match by size: a big bear needs a big cup; a small bear needs a small cup.", ell="Frame: “The big bear needs the big cup.”", tier2="Use real teddies and cups.",
         tell="“Big with big. Small with small.”", watch="Crossing the lines wrong. Response: “Is that cup big? Does it go with the big bear?”"),
     _gd(intro="Look at the 3 towers. Find the tall tower.", steps=["Look at the tops.", "Find the highest one.", "Circle it."],
-        tools=[{"k": "unitmeasure"}], point="★★★ The tallest of 3 reaches up highest. Compare the tops.", ell="Frame: “This tower is tall.”", tier2="Build the 3 towers with cubes.",
+        tools=[{"k": "unitmeasure", "mode": "height", "unit": "cubes", "units": True, "items": [{"name": "green tower", "len": 2, "color": "green"}, {"name": "yellow tower", "len": 6, "color": "yellow"}, {"name": "red tower", "len": 3, "color": "red"}]}], point="★★★ The tallest of 3 reaches up highest. Compare the tops.", ell="Frame: “This tower is tall.”", tier2="Build the 3 towers with cubes.",
         tell="“Tall goes up high.”", watch="Circling the middle-sized red tower. Response: “Look at the tops. Which goes highest?”",
         reveals="Compares height. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="Look at the 2 apples.", steps=["Show the bigger apple.", "Show the smaller apple.", "Say: “The big apple is bigger than the small apple.”"],
-        tools=[{"k": "objects"}], point="Compare size side by side and say the stem; if one is bigger, the other is smaller.", reveals="Points to bigger and smaller and says the stem.",
+        tools=[{"k": "objects", "items": [{"kind": "apple", "n": 1, "color": "red"}, {"kind": "apple", "n": 1, "color": "red", "size": "small"}], "label": "Picture counters: big apple, small apple"}], point="Compare size side by side and say the stem; if one is bigger, the other is smaller.", reveals="Points to bigger and smaller and says the stem.",
         ell="Frame: “The ___ is bigger than the ___.”", tier2="Allow real apples.",
         watch="Mixing up bigger and smaller. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
@@ -182,3 +182,98 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.fingers(2), w.same("star", ["star", "balloon", "fish"]), _E[0], _E[1]])
+
+
+# ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    """cards: {section: [(tools, support), ...]}; adds tools at the top (if the note has none) and the support card."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(tools=tools) if tools and "gtools" not in g else ""
+            p["guide"] = head + g + _gd26(support=sup)
+
+
+import re as _re, json as _json, html as _html
+
+
+def _tl(sec, i):
+    """the tools already on this problem's note (pre-loaded above), reused for its support card."""
+    m = _re.search(r'class="gtools" data-tools="([^"]*)"', str(L[sec][i]["guide"]))
+    return _json.loads(_html.unescape(m.group(1))) if m else []
+
+
+OBJ = lambda *its: {"k": "objects", "items": [dict(kind=k, n=1, color=c, **({"size": "small"} if sz == "s" else {})) for k, c, sz in its]}
+SIDE = "Put them side by side."
+_add26(L, {
+    "prereq": [
+        ([OBJ(("ball", "red", "b"), ("ball", "red", "b"))],
+         _S(["Hold 2 balls that match.", "Check: same size, same color, same shape."], ["Draw round one ball.", "Put the other ball in the drawing: it fits."],
+            "“Same size, same color, same shape: the same.”", [OBJ(("ball", "red", "b"), ("ball", "red", "b"))])),
+        ([OBJ(("ball", "red", "s"), ("ball", "red", "b"))],
+         _S(["Hold a small ball and a big ball.", SIDE, "Touch the one that takes more space."], ["Draw round both balls.", "Point to the bigger drawing."],
+            "“The big ball takes up more space.”", [OBJ(("ball", "red", "s"), ("ball", "red", "b"))])),
+    ],
+    "ido": [
+        (None, _S(["Stand a small and a big teddy " + "side by side.", "Hold your arms wide for big, hands close for small."], ["Draw round both teddies.", "Point to the bigger drawing."],
+                  "“This bear is small. This bear is big.”", _tl("ido", 0))),
+        (None, _S(["Put a big and a small plate in front of the bears.", "Put the big plate next to the big bear: it fits."], ["Draw a line from the big bear to the big plate.", "Draw a line from the small bear to the small plate."],
+                  "“Big with big. The big bear needs the big plate.”", _tl("ido", 1))),
+    ],
+    "wedo": [
+        (None, _S(["Put a big and a small cup in front of the bears.", "Give the small cup to the small bear."], ["Draw a line from the small bear to the small cup."],
+                  "“Small with small. The small bear needs the small cup.”", _tl("wedo", 0))),
+        (None, _S(["Lay 2 spoons " + "side by side.", "Find the one that takes more space. Give it to the big bear."], ["Draw round both spoons.", "Circle the bigger drawing."],
+                  "“The big spoon is bigger than the small spoon.”", _tl("wedo", 1))),
+        (None, _S(["Build towers of 6 and 3 cubes.", "Stand them on the table. Look at the tops."], ["Draw both towers.", "Count the cubes: 6 and 3."],
+                  "“6 cubes reaches higher. The red tower is taller.”", _tl("wedo", 2))),
+        (None, _S(["Lay 2 ribbons on the floor.", "Line up the ends. Look at the other ends."], ["Draw a start line.", "Draw both ribbons from it. Circle the longer one."],
+                  "“Same start. The red ribbon goes further: longer.”", _tl("wedo", 3))),
+    ],
+    "youdo": [
+        (None, _S(["Hold a small ball and a big ball.", SIDE], ["Draw round both balls.", "Circle the bigger drawing."], "“The big ball takes up more space.”", _tl("youdo", 0))),
+        (None, _S(["Stand a big and a small toy animal " + "side by side.", "Touch the one that takes less space."], ["Draw round both.", "Circle the smaller drawing."],
+                  "“The small camel takes up less space.”", _tl("youdo", 1))),
+        (None, _S(["Give a big and a small teddy a cup each.", "Big cup to the big bear, small cup to the small bear."], ["Draw a line big to big.", "Draw a line small to small."],
+                  "“Big with big. Small with small.”", _tl("youdo", 2))),
+        (None, _S(["Build towers of 2, 6 and 3 cubes.", "Lay a book on each top. The highest book is the tall tower."], ["Draw a line across the highest top.", "Circle the tower that touches it."],
+                  "“6 cubes reaches highest. The yellow tower is tall.”", _tl("youdo", 3))),
+    ],
+    "exit": [
+        (None, _S(["Give the child a big and a small apple.", SIDE, "Point to the bigger, then the smaller."], ["Draw round both apples.", "Point to the bigger drawing."],
+                  "“The big apple is bigger than the small apple.”", _tl("exit", 0))),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the fingers.", steps=["Touch each finger.", "Count: 1, 2.", "Say 2."],
+          point="One number for each finger. The last number is how many: 2.", ell="Frame: “There are 2 fingers.”", tier2="Show 2 fingers and count them together.",
+          watch="Saying 3. Response: “Touch each finger once.”", tools=[{"k": "fingers", "n": 2, "hide": True}],
+          support=_S(["Hold up 2 fingers.", "Touch each one and count: 1, 2."], ["Draw 2 dots.", "Tick each dot as you count."],
+                     "“The last number tells how many: 2.”", [{"k": "fingers", "n": 2}, {"k": "dotcards", "n": 2}])),
+    _gd26(intro="In this box we find the one that is the same.", steps=["Look at the star at the top.", "Look at the 3 pictures.", "Circle the star."],
+          point="The same means it looks just like it: same shape, same kind.", ell="Frame: “This is the same. It is a star.”", tier2="Hold up a real star shape to match.",
+          watch="Circling the fish. Response: “Is it a star? Look at its points.”", tools=[OBJ(("star", "yellow", "b"), ("fish", "orange", "b"), ("star", "yellow", "b"))],
+          support=_S(["Put a star card next to a star, a balloon and a fish.", "Find the one that looks just like it."], ["Draw a line from the star to the same star.", "Cross out the others."],
+                     "“Same shape, same kind: it matches.”", [OBJ(("star", "yellow", "b"), ("fish", "orange", "b"), ("star", "yellow", "b"))])),
+    _gd26(intro="In this box we find the set with more.", steps=["Count each set: 4 and 1.", "Find the set with a lot.", "Circle the 4 stars."],
+          point="More means a bigger number. Match the stars one to one: the set with some left over has more.", ell="Frame: “4 is more than 1.”", tier2="Line up counters for each set.",
+          watch="Circling the 1 star. Response: “Which set has a lot?”", tools=[{"k": "compare", "a": 4, "b": 1}],
+          support=_S(["Put 4 counters in one row and 1 under it.", "Match one to one: 3 are left over."], ["Draw lines from each star to a star.", "The set with stars left over has more."],
+                     "“4 is more than 1.”", [{"k": "compare", "a": 4, "b": 1}, OBJ(("star", "yellow", "b"), ("star", "yellow", "b"), ("star", "yellow", "b"), ("star", "yellow", "b"))])),
+    _gd26(intro="In this box we find the odd one out.", steps=["Say each picture: apple, apple, car, apple.", "Find the one that is not like the others.", "Circle the car."],
+          point="The odd one out does not belong: 3 are apples, 1 is a car.", ell="Frame: “The car is the odd one out.”", tier2="Sort real apples and a toy car.",
+          watch="Circling an apple. Response: “Are the others apples? Which one is not?”", tools=[OBJ(("apple", "red", "b"), ("apple", "red", "b"), ("car", "blue", "b"), ("apple", "red", "b"))],
+          support=_S(["Put 3 apples and 1 toy car on a tray.", "Sort: apples in a hoop. The car is left out."], ["Draw a ring round the apples.", "The one outside is the odd one out."],
+                     "“3 apples and a car. The car does not belong.”", [OBJ(("apple", "red", "b"), ("apple", "red", "b"), ("car", "blue", "b"), ("apple", "red", "b"))])),
+]

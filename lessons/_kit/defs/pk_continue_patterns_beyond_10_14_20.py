@@ -156,7 +156,7 @@ attach(L,
             watch="Saying 10 before 12. Response: “Before is just 1 less. Step back just 1: 11.”"),
         _gd(intro="In this problem we put 4 towers in order.",
             steps=["Find the shortest tower.", "Put it first.", "Put the next one: 1 more.", "Count along: 14, 15, 16, 17."],
-            tools=[BU(14), BU(17)],
+            tools=[{"k": "cube", "towers": [16, 14, 17, 15]}, NT(14, 17)],
             point="Order the towers so each is 1 more cube than the one before.", say="“Which one comes next? How do you know?”", student="“15 comes after 14.”",
             ell="Point and say each number.", tier2="Order 2 towers, then 3.",
             watch="Ordering by color. Response: “Color does not matter. Count the cubes. Which is 1 more?”"),
@@ -204,3 +204,83 @@ attach(L,
 for _b in L.get("warm4", []):
     if _b.get("a") == "the second picture (the ball is on the table)":
         _b["a"] = "the right picture"
+
+
+# ---- qw7 b13 (26 Nov additions): Visual / concrete support card on every problem (tools pre-loaded); warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd26(support=sup)
+
+
+def _gap(m, a, b, what="tower"):
+    """the missing number m in a run a..b, found by counting along."""
+    if what == "tower":
+        c = [f"Build cube towers {a} to {b}: 10 yellow and the rest blue.", f"Take the {m} tower away.", f"Count along the towers: {m - 1}, then the gap, then {m + 1}.", f"Build the {m} tower again: 10 and {m - 10}."]
+    else:
+        c = [f"Peg number cards {a} to {b} on a washing line.", f"Take the {m} card away.", f"Count along to the gap: {m - 1}, then {m}. Peg it back."]
+    return _S(c, [f"Point along the number track: {m - 1}, the gap, {m + 1}.", f"The gap is {m}."],
+              f"“{m} comes after {m - 1} and before {m + 1}.” We count in order to find it, not by size.",
+              [NT(a, b, hide=[m]), BU(m), {"k": "cube", "towers": list(range(a, b + 1))}] if what == "tower" else [NT(a, b, hide=[m]), {"k": "numcards", "from": a, "to": b, "hide": [m]}])
+
+
+def _ab(n, a, b):
+    return _S([f"Stand on {n} on a floor number track.", f"Step back 1: {n - 1} is before.", f"Step on 1: {n + 1} is after."],
+              [f"Ring {n} on the number track.", f"Point left: {n - 1}. Point right: {n + 1}."],
+              f"“{n} comes after {n - 1} and before {n + 1}.”", [NT(a, b, marker=n), {"k": "numcards", "from": a, "to": b}])
+
+
+_add26(L, {
+    "prereq": [_S(["Build a tower of 10 yellow cubes and 5 blue cubes.", "Say “10” for the yellow part. Count on the blue: 11, 12, 13, 14, 15."],
+                  ["Point to the 10 yellow cubes: 10.", "Count on the blue ones: 15. Circle 15."], "“10 and 5 is 15.”", [BU(15), {"k": "cube", "towers": [15]}]),
+               _S(["Build a tower of 14 cubes.", "Add 1 more cube. Count on: 15."], ["Point to 14 on the number track.", "Step 1 box on: 15."],
+                  "“1 more than 14 is 15.”", [NT(12, 16, marker=14, hide=[15]), BU(15)])],
+    "ido": [_gap(15, 10, 20), _gap(18, 10, 20)],
+    "wedo": [_ab(16, 14, 18), _ab(12, 10, 14),
+             _S(["Build towers of 16, 14, 17 and 15 cubes.", "Stand them side by side, shortest first.", "Count each one: 14, 15, 16, 17. Each is 1 more."],
+                ["Draw the 4 towers like a staircase.", "Write 14, 15, 16, 17 under them."], "“14, 15, 16, 17. Each tower is 1 more than the one before.”",
+                [{"k": "cube", "towers": [16, 14, 17, 15]}, NT(14, 17)]),
+             _gap(16, 14, 18, what="cards")],
+    "youdo": [_gap(14, 12, 16),
+              _S(["Walk along a floor number track to 19.", "Step 1 more: 20."], ["Point to 19 on the track.", "Step 1 box on: 20. Circle 20."],
+                 "“20 comes after 19.”", [NT(15, 20, hide=[20], marker=19), {"k": "tenframe", "count": 10, "count2": 10, "frames": 2}]),
+              _S(["Stand on 20 on a floor number track.", "Step back 1: 19."], ["Point to 20 on the track.", "Step back 1 box: 19. Circle 19."],
+                 "“19 comes before 20.”", [NT(15, 20, hide=[19], marker=20), BU(19)]),
+              _S(["Build towers 15, 16, 18 and 19.", "Find the gap: after 16, before 18.", "Build 17: 10 yellow and 7 blue."],
+                 ["Color 10 cubes yellow and 7 blue in the missing tower.", "Count on from 10: 17."],
+                 "“17 comes after 16 and before 18.”", [BU(17), NT(15, 19, hide=[17]), {"k": "cube", "towers": [15, 16, 17, 18, 19]}])],
+    "exit": [_gap(13, 11, 15)],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we find the ball on the table.", steps=["Look at both pictures.", "Find the ball on top of the table.", "Circle it."],
+          point="On means on top of. Under means below.", ell="Frame: “The ball is on the table.”", tier2="Put a real ball on and under a table.",
+          watch="Circling the ball under the table. Response: “Is the ball on top or below?”", tools=[{"k": "position", "obj": "ball"}],
+          support=_S(["Put a ball on a table. Say “on”.", "Put it under the table. Say “under”."], ["Point to the table top in each picture.", "Circle the ball on top."],
+                     "“On is on top. Under is below.”", [{"k": "position", "obj": "ball"}])),
+    _gd26(intro="In this box we find the cylinder.", steps=["Look at the 3 shapes.", "Find the shape like a tin: 2 flat circles and a curved side.", "Circle it."],
+          point="A cylinder has 2 flat circle faces and a curved surface. It can roll and stack.", ell="Frame: “This is a cylinder. It is like a tin.”", tier2="Hold a real tin, cone and cube.",
+          watch="Circling the cone. Response: “A cone has a point. A cylinder has 2 flat circles.”", tools=[{"k": "shapes3d", "shapes": ["cylinder", "cone", "cube"]}],
+          support=_S(["Hold a real tin, a cone and a cube.", "Feel the 2 flat circles on the tin."], ["Point to the 2 circles on each shape.", "Circle the cylinder."],
+                     "“A cylinder has 2 flat circles and a curved side.”", [{"k": "shapes3d", "shapes": ["cylinder", "cone", "cube"], "show": ["faces2d"]}])),
+    _gd26(intro="In this box we count 10 and 3.", steps=["Say “10” for the full ten frame.", "Count on the 3: 11, 12, 13.", "Circle 13."],
+          point="A full ten frame is 10. 10 and 3 is 13.", ell="Frame: “10 and 3 is 13.”", tier2="Build it with counters on 2 ten frames.",
+          watch="Circling 3. Response: “3 is only the extra. Count the 10 too.”", tools=[{"k": "tenframe", "count": 10, "count2": 3, "frames": 2}],
+          support=_S(["Fill a ten frame with 10 counters.", "Put 3 in the next frame.", "Say “10”, then count on: 11, 12, 13."], ["Point to the full frame: 10.", "Count on the 3: 13."],
+                     "“10 and 3 is 13.”", [{"k": "tenframe", "count": 10, "count2": 3, "frames": 2}, {"k": "bundles", "tens": 1, "ones": 3}])),
+    _gd26(intro="In this box we count the empty boxes.", steps=["Count the counters: 7.", "Count the empty boxes: 3.", "Circle 3."],
+          point="A ten frame has 10 boxes. 7 are full, so 3 are empty: 7 and 3 make 10.", ell="Frame: “7 and 3 make 10.”", tier2="Fill the empty boxes with counters and count them.",
+          watch="Circling 7. Response: “7 are full. How many are empty?”", tools=[{"k": "tenframe", "count": 7}, {"k": "partwhole", "whole": 10, "parts": [7, "?"], "answer": 3}],
+          support=_S(["Put 7 counters in a ten frame.", "Fill the empty boxes with yellow counters: 3."], ["Point to each empty box: 1, 2, 3.", "Circle 3."],
+                     "“7 and 3 make 10.”", [{"k": "tenframe", "count": 7}, {"k": "partwhole", "whole": 10, "parts": [7, "?"], "answer": 3}])),
+]

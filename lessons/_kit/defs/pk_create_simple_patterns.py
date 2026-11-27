@@ -108,19 +108,21 @@ L["learn_guide"] = _gd(intro="In this lesson we will make our own pattern and fi
                        ell="Pre-teach 3 words: make (build with hands), pattern (point along), mistake (shake head: wrong).",
                        student="“I have used ___ and ___ to make my pattern.” Rehearse: choral, partner, on your own.",
                        tier2="Give only 2 objects in a tray. Start the pattern for them.")
+PMk = lambda pat, rep, blanks, items, **k: {"k": "patternmaker", "pattern": pat, "repeats": rep, "blanks": blanks, "items": items, **k}
+CUB = lambda **c: {"k": "objects", "items": [{"kind": "cube", "n": n, "color": col} for col, n in c.items()]}
 attach(L, {
     "prereq": [
         _gd(intro="Look at the star and ball. What comes next?", steps=["Read it: star, ball ...", "The last one is star.", "Circle the ball."],
             point="The part star, ball repeats. After star comes ball.", ell="Frame: “The ball comes next.”", tier2="Point to each picture with them.",
             watch="Circling the star. Response: “After star comes ...? Ball, every time.”", say="“What comes next? How do you know?”"),
         _gd(intro="We copy the cubes.", steps=["Look at the first cube: red.", "Color your first cube red.", "Keep going: yellow, red, yellow."],
-            tools=[{"k": "cube"}], point="Copy an AB pattern item under item: same color, same order.", ell="Say the colors as you color.", tier2="Build it with real cubes first.",
+            tools=[CUB(red=2, yellow=2), PMk("AB", 2, 0, "colors")], point="Copy an AB pattern item under item: same color, same order.", ell="Say the colors as you color.", tier2="Build it with real cubes first.",
             watch="Colors out of order. Response: “Look at mine. Check each one. Same?”",
             stuck="Gate: if a child cannot copy, go back to copying with real objects before making a pattern.", say="“Is your pattern the same as mine? How do you know?”"),
     ],
     "ido": [
         _gd(intro="I make a fruit pattern. I choose 2 fruits.", steps=["Choose 2 fruits: strawberry, banana.", "Put strawberry, then banana.", "Again and again.", "Say: “I have used strawberry and banana.”"],
-            tools=[{"k": "objects"}], point="Choose 2 things, then repeat them in the same order again and again.", say="“What are you going to use? What comes after the banana? Why?”",
+            tools=[{"k": "objects", "items": [{"kind": "cube", "n": 3, "color": "red"}, {"kind": "cube", "n": 3, "color": "yellow"}]}, PMk("AB", 3, 0, "objects")], point="Choose 2 things, then repeat them in the same order again and again.", say="“What are you going to use? What comes after the banana? Why?”",
             student="“I have used strawberry and banana to make my pattern.”", ell="Hold up each fruit as you name it.",
             tier2="Use real fruit pieces on a stick.", watch="Adding a third fruit. Response: “Only 2 fruits in this pattern, so it can repeat.”"),
         _gd(intro="My pattern has a mistake. Find it.", steps=["Read it aloud: ball, car, ball, car ...", "Stop at car, car.", "Take the extra car away.", "Read it again."],
@@ -138,13 +140,13 @@ attach(L, {
             ell="Frame: “I need ___.”", tier2="Use real flowers and stars to fix it.",
             watch="Taking a flower away. Response: “That works too! Or put a star. Read it again: does it repeat?”"),
         _gd(intro="Choose 2 colors. Make a cube pattern.", steps=["Choose 2 colors.", "Build A, B, A, B, A, B.", "Read it to a partner."],
-            tools=[{"k": "cube"}], point="Make your own cube pattern, then read it to check it repeats.", say="“What pattern have you made? How do you know it is a pattern?”",
+            tools=[CUB(red=3, green=3), PMk("AB", 3, 0, "colors")], point="Make your own cube pattern, then read it to check it repeats.", say="“What pattern have you made? How do you know it is a pattern?”",
             student="“I have used red and green to make my pattern.”", ell="Partners say the pattern together.",
             tier2="Give 3 red and 3 green cubes only.", watch="Building all red, then all green. Response: “That does not repeat. Red, then green, then red ...”"),
     ],
     "youdo": [
         _gd(intro="Use 2 colors. Color a pattern.", steps=["Choose 2 colors.", "Color the first cube.", "Color the next cube the other color.", "Again and again."],
-            tools=[{"k": "cube"}], point="An AB pattern uses 2 colors again and again in the same order.", ell="Frame: “I have used ___ and ___.”", tier2="Give only 2 crayons.",
+            tools=[CUB(red=3, blue=3), PMk("AB", 3, 0, "colors")], point="An AB pattern uses 2 colors again and again in the same order.", ell="Frame: “I have used ___ and ___.”", tier2="Give only 2 crayons.",
             tell="“2 colors only. Again and again.”", watch="Using 3 colors. Response: “Only 2 colors in this pattern, so the same part repeats.”"),
         _gd(intro="This pattern has a mistake. Find it.", steps=["Read it: apple, banana ...", "Stop at banana, banana.", "Circle the extra banana."],
             point="The part apple, banana repeats. Two bananas together is the mistake.", ell="Frame: “The banana is in the wrong place.”", tier2="Touch each picture as you read.",
@@ -159,7 +161,7 @@ attach(L, {
     ],
     "exit": [
         _gd(intro="Make a pattern with red and yellow.", steps=["Choose red and yellow counters.", "Put red, yellow, red, yellow.", "Say: “I have used red and yellow.”"],
-            tools=[{"k": "counters", "n": 6, "color": "red"}],
+            tools=[{"k": "counters", "n": 6, "color": "red"}, PMk("AB", 3, 0, "colors")],
             point="Make your own AB pattern and say the part that repeats.", reveals="Makes A, B, A, B and names the 2 things. Note who puts A, A, B.",
             ell="Frame: “I have used ___ to make my pattern.”", tier2="Allow real counters.",
             watch="Putting the colors at random. Note it; do not correct during the exit ticket."),
@@ -170,3 +172,87 @@ attach(L, {
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.dots(2), _E[0], w.big("ball", when="last week"), _E[1]])
+
+
+# ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    """cards: {section: [(intro, tools, support), ...]}; adds an intro and tools at the top (if the note has none) and the card."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (intro, tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(intro=intro if "<h4>Introduce</h4>" not in g else None,
+                         tools=tools if "gtools" not in g.split("gsupport")[0] else None)
+            p["guide"] = head + g + _gd26(support=sup)
+
+_add26(L, {
+    "prereq": [
+        (None, [PMk("AB", 2, 2, "shapes")], _S(["Lay real things: a star, a ball, a star.", "Say it. Put the next one: a ball."], ["Point to each picture and say it.", "Say the next word: ball."],
+                        "“Star, ball, star ... after star comes ball.”", [PMk("AB", 2, 2, "shapes")])),
+        (None, None, _S(["Build red, yellow, red, yellow with cubes.", "Build a second train under it, cube under cube."], ["Point to a cube on top, then the box under it.", "Color it the same."],
+                        "“Copy means the same color in the same place.”", [CUB(red=2, yellow=2), PMk("AB", 2, 0, "colors")])),
+    ],
+    "ido": [
+        (None, None, _S(["Put only a strawberry and a banana in a tray.", "Thread strawberry, banana on a stick, again and again."], ["Draw a red dot, a yellow line, again and again.", "Read it to the end."],
+                        "“2 things, the same order, again and again.”", [PMk("AB", 3, 0, "objects")])),
+        (None, [PMk("AB", 3, 0, "objects", mistake=5)], _S(["Lay toy balls and cars: ball, car, ball, car, car, ball, car.", "Read it, touching each one.", "Take the extra car away."],
+                        ["Point and read along the row.", "Cross out the second car of car, car."], "“After car comes ball. Car, car breaks the pattern.”",
+                        [PMk("AB", 3, 0, "objects", mistake=5)])),
+    ],
+    "wedo": [
+        (None, [PMk("AB", 2, 2, "shapes")], _S(["Lay 2 action cards: clap, jump.", "Lay them again: clap, jump.", "Act it out."], ["Draw a hand, a leg, a hand, a leg.", "Point and act each one."],
+                        "“Clap, jump, clap, jump: 2 actions again and again.”", [PMk("AB", 2, 2, "shapes")])),
+        (None, [PMk("AB", 3, 0, "shapes", mistake=4)], _S(["Lay flower and star cards with a star missing.", "Read along. Stop at flower, flower.", "Put a star between them."],
+                        ["Point and read along the row.", "Draw a star between the 2 flowers."], "“After flower comes star. A star is missing.”",
+                        [PMk("AB", 3, 0, "shapes", mistake=4)])),
+        (None, None, _S(["Give 3 red and 3 green cubes.", "Build red, green, red, green, red, green."], ["Color 6 squares: red, green, again and again.", "Read it to a partner."],
+                        "“2 colors, the same order, again and again.”", [CUB(red=3, green=3), PMk("AB", 3, 0, "colors")])),
+    ],
+    "youdo": [
+        (None, None, _S(["Build a cube train in 2 colors first: red, blue, red, blue.", "Then color the same."], ["Color the first cube.", "Color the next the other color. Keep going."],
+                        "“2 colors, again and again.”", [CUB(red=3, blue=3), PMk("AB", 3, 0, "colors")])),
+        (None, [PMk("AB", 3, 0, "objects", mistake=5)], _S(["Lay apple and banana cards like the picture.", "Read along. Stop at banana, banana."], ["Touch each picture and say it.", "Circle the second banana."],
+                        "“After banana comes apple. Banana, banana is the mistake.”", [PMk("AB", 3, 0, "objects", mistake=5)])),
+        (None, [PMk("AB", 3, 0, "colors")], _S(["Thread 6 real beads in 2 colors, again and again.", "Then color the beads the same."], ["Color bead 1, then bead 2 the other color.", "Keep going."],
+                        "“2 colors, the same order, again and again.”", [PMk("AB", 3, 0, "colors"), CUB(red=3, yellow=3)])),
+        (None, [PMk("AB", 3, 0, "shapes")], _S(["Make the pattern with 2 kinds of blocks first.", "Then draw it."], ["Draw a dot, a line, a dot, a line.", "Keep going to the end."],
+                        "“2 easy pictures, again and again.”", [PMk("AB", 3, 0, "shapes")])),
+    ],
+    "exit": [
+        (None, None, _S(["Put red and yellow counters in a line: red, yellow, red, yellow."], ["Color the boxes red, yellow, again and again."],
+                        "“Red, yellow, red, yellow: 2 colors, again and again.”", [{"k": "counters", "n": 6, "color": "red"}, PMk("AB", 3, 0, "colors")])),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 2."],
+          point="The last number we say tells how many: 2.", ell="Frame: “There are 2 dots.”", tier2="Put a counter on each dot.",
+          watch="Saying 1, 2, 3. Response: “Touch each dot once.”", tools=[{"k": "dice", "n": 1, "value": 2}],
+          support=_S(["Put a counter on each dot.", "Count: 1, 2."], ["Draw 2 dots.", "Tick each dot as you count."], "“The last number tells how many: 2.”",
+                     [{"k": "dotcards", "n": 2}, {"k": "fingers", "n": 2}])),
+    _gd26(intro="In this box we find the one that is different.", steps=["Look at each picture.", "3 are teddies.", "Circle the ball: it is different."],
+          point="Things that are the same go together; the ball is not a teddy, so it is different.", ell="Frame: “The ball is different.”", tier2="Use 3 real teddies and a ball.",
+          watch="Circling a teddy. Response: “Is it the same as the others?”", tools=[{"k": "objects", "items": [{"kind": "teddy", "n": 3}, {"kind": "ball", "n": 1}]}],
+          support=_S(["Put 3 teddies and 1 ball in a line.", "Move the ones that are the same together.", "The one left is different."], ["Point to each picture: teddy, teddy, ball, teddy.", "Circle the ball."],
+                     "“The same go together. The ball is different.”", [{"k": "objects", "items": [{"kind": "teddy", "n": 3}, {"kind": "ball", "n": 1}]}])),
+    _gd26(intro="In this box we find the big ball.", steps=["Look at the 2 balls.", "Which one takes up more space?", "Circle the big ball."],
+          point="Big means it takes up more space.", ell="Frame: “This ball is big.” Open arms wide for big.", tier2="Hold a big and a small real ball.",
+          watch="Circling the small ball. Response: “Which one is bigger? Show me with your arms.”", tools=[{"k": "objects", "items": [{"kind": "ball", "n": 1}, {"kind": "ball", "n": 1, "size": "small"}]}],
+          support=_S(["Hold a big ball and a small ball.", "Put them side by side. Which is bigger?"], ["Point to each ball.", "Circle the one that is bigger."],
+                     "“Big takes up more space.”", [{"k": "objects", "items": [{"kind": "ball", "n": 1}, {"kind": "ball", "n": 1, "size": "small"}]}])),
+    _gd26(intro="In this box we find the heavier one.", steps=["Look at the balance.", "Find the side that is down.", "Circle the brick."],
+          point="The heavier one pushes its side of the balance down.", ell="Frame: “The brick is heavier.” Push a hand down for “heavier”.",
+          tier2="Hold a feather in one hand and a brick in the other.", watch="Circling the feather, the side that is up. Response: “Heavy goes down.”",
+          tools=[{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube", "cube", "cube"]}],
+          support=_S(["Put a feather and a brick on a balance.", "Watch which side goes down: the brick."], ["Point to the low side of the balance.", "Circle what is on it."],
+                     "“The heavier side goes down.”", [{"k": "scale", "mode": "balance", "left": ["leaf"], "right": ["cube", "cube", "cube"]}])),
+]

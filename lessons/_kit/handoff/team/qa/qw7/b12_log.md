@@ -28,3 +28,38 @@
 - answers rechecked (blue, ends; blue, blue pencil; pink, red, same length, pink-green-blue; pink worm, purple pencil, red and green, own longer worm; exit ribbon): no errors
 - practice level checked: warm-up dots 6, full cup, count 7, in (PK): no change
 - audit 0 missing, check_layout 0 FAIL
+
+## PK_Compare_mass
+- [tools] all 11 problem tools were a bare {"k": "scale"} (opens teddy vs ball, not the problem) -> balance pre-loaded with each problem's heavy and light sides (tool kinds stand in: apples for the bucket, leaf for feather / letter / balloon, cubes for key / book / small heavy box, car for suitcase) and a label naming the real objects; check A/B got objects (small and big teddy) and a suitcase-feather balance
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (balance per problem; warm: dice 2, picture counters to match, big/small ball, compare 4 and 2)
+- answers rechecked (big teddy, suitcase heavy / feather light; bucket, bucket; letter, bottle, balloon, small box; melon, feather, key, own heavy drawing; exit book): no errors
+- practice level checked: warm-up dots 2, same, big, fewer (PK): no change
+- audit 0 missing, check_layout 0 FAIL
+
+## PK_Compare_mass_spring
+- [tools] 11 problem tools were a bare {"k": "cube"} and 2 were plain counters (2, 3) -> balance scale pre-loaded with each problem's two sides (apple vs strawberry, bricks vs feather, button vs teddy, 5 cubes vs pencil, feather vs shell, 2 apples vs 1 apple, bucket, teddy vs brick, shell, brick vs ball; tool kinds stand in, label names the real objects); check B -> big and small ball picture counters
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (balance per problem; warm: fish 4, empty ten frame + track at 0, clock, shapes2d)
+- answers rechecked (brick, big ball; apple, feather; teddy, pencil, shell, 2 apples; bucket, teddy, shell, own drawing; exit brick): no errors
+- practice level checked: warm-up count 4, 0, night, triangle (PK): no change
+- audit 0 missing, check_layout 0 FAIL
+
+## PK_Compare_numbers_to_10
+- [tools] We Do 3 (book vote) used a G-level bar model + bare cube -> cube towers 6 and 8 (unitmeasure height); exit had only counters 8 -> compare 6 and 8, compare 5 and 5; check A got compare 5 and 2
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (compare mats, ten frames with both counts, cube towers, domino dot cards 6+3 / 2+5 / 3+4, numbertrack marker 9 / 8; warm: fingers 5, jug containers, shapes2d, towers 3/2/5)
+- answers rechecked (5 apples, 9; apples 10 > 8, 9 dots; dominoes 9/10/6/9 sorted, 10, Book B 8, same 7; balls, 7, 2+5 and 3+4, 9 or 10 dots; exit cookies 8, stars same): no errors
+- practice level checked: warm-up fingers 5, empty, circle, tallest (PK): no change
+- audit 0 missing, check_layout 0 FAIL
+
+## PK_Compare_size
+- [tools] 8 problem tools were a bare {"k": "objects"} and 3 a bare {"k": "unitmeasure"} (open default sets, not the problem) -> picture counters with the problem's big and small things in picture order (bears, cups, spoons, balls, apples; teddies stand in for plates' bears and the camels, label says so), towers 6 and 3, ribbons 10 and 5, towers 2/6/3; check A/B got matching / big-small balls
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (the same pre-loaded sets; warm: fingers 2, stars to match, compare 4 and 1, apples and a car)
+- answers rechecked (same, big ball right; bears, big plate; small cup, big spoon right, red taller, red longer; big ball right, small camel right, bear-cup match, yellow tower; exit left apple bigger): no errors
+- practice level checked: warm-up fingers 2, same, more (4 vs 1), odd one out (PK): no change
+- audit 0 missing, check_layout 0 FAIL
+
+## PK_Compose_shapes
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (pattern blocks with each build's own pieces and the big triangle / hexagon outline to fill: trapezoid + triangle, triangle + rhombus + triangle, 4 triangles, hexagon + 3 triangles, 2 trapezoids, 3 rhombuses, 6 triangles; shapes2d with sides for check B; warm: dice 6, five frame 4 + track hide 5, compare 7 and 9, position)
+- existing problem tools (shapes2d with each build's piece names) already pre-loaded: kept
+- answers rechecked (3, triangle; 2 pieces, 3 pieces; 4, bigger triangle 4 pieces, 2 trapezoids, 3 or 6; 3, 6, trapezoid + triangle, 4 small triangles; exit any build): no errors
+- practice level checked: warm-up dots 6, 4 and 1 more = 5, more of 7 and 9, under (PK): no change
+- audit 0 missing, check_layout 0 FAIL

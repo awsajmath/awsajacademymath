@@ -122,7 +122,7 @@ L["warm_guide"] = _gd(intro="We look back at full and empty, and at the tallest 
 for p, g in zip(L["prereq"], [
     _gd(intro="Two groups of apples. Which has more?",
         steps=["Look at both groups.", "Count each: 5 and 2.", "Circle the group with more."],
-        tools=[CT(5)],
+        tools=[{"k": "compare", "a": 5, "b": 2}, CT(5)],
         point="Compare small groups: match them one to one. The group with some left over has more.", say="“Which has more? How do you know?”", ell="Gesture: arms wide for more.",
         tier2="Real counters in two rows.", watch="Circling the group of 2. Response: “Count them. 5 and 2. Which has some left over when we match?”"),
     _gd(intro="Count the counters.",
@@ -162,7 +162,7 @@ for p, g in zip(L["wedo"], [
         ell="Frame: “___ is more than ___.”", tier2="Lay one frame above the other.", watch="Saying they are the same. Response: “Is there a gap? 1 gap means 1 fewer.”"),
     _gd(intro="Which book has more votes?",
         steps=["Stand the towers side by side.", "Find the taller tower.", "Count: 6 and 8.", "Say: “8 is more than 6.”"],
-        tools=[{"k": "barmodel", "mode": "compare", "bars": [{"label": "Book A", "value": 6}, {"label": "Book B", "value": 8}], "unit": "votes"}, {"k": "cube"}],
+        tools=[{"k": "unitmeasure", "mode": "height", "unit": "cubes", "units": True, "items": [{"name": "Book A", "len": 6, "color": "blue"}, {"name": "Book B", "len": 8, "color": "red"}]}],
         point="Cube towers compare two numbers. Each cube is one vote: the taller tower has more votes.", say="“Which book has more votes? How do you know?”", student="“Book B has more votes.”",
         ell="Frame: “Book ___ has more.”", tier2="Each child adds their own cube.", watch="Choosing by color. Response: “Color does not matter. Which tower is taller? Count them.”"),
     _gd(intro="Sara and Ali took buttons. Who has more?",
@@ -197,7 +197,7 @@ for p, g in zip(L["youdo"], [
 for p, g in zip(L["exit"], [
     _gd(intro="Which has more? Are the stars the same?",
         steps=["Match the strawberries and cookies.", "2 cookies are left over: 8 is more.", "Match the stars: none left over.", "Say: “They are the same.”"],
-        tools=[CT(8)],
+        tools=[{"k": "compare", "a": 6, "b": 8}, {"k": "compare", "a": 5, "b": 5}],
         point="Compare 6 and 8 by matching or counting: the group with some left over has more; equal sets have none left over.", reveals="Says 8 has more and matched sets are the same. Note who judges by length.",
         ell="Frames: “___ has more.” “They are the same.”", tier2="Allow counters to match.",
         watch="Judging by length. Note it; do not correct during the exit ticket."),
@@ -207,3 +207,93 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.fingers(5), _E[0], w.shape_pick("circle", ["triangle", "circle", "square"], "circle", when="last term"), _E[1]])
+
+
+# ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    """cards: {section: [(tools, support), ...]}; adds tools at the top (if the note has none) and the support card."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(tools=tools) if tools and "gtools" not in g else ""
+            p["guide"] = head + g + _gd26(support=sup)
+
+
+CMP = lambda a, b: {"k": "compare", "a": a, "b": b}
+TOW = lambda a, b, na, nb: {"k": "unitmeasure", "mode": "height", "unit": "cubes", "units": True,
+                            "items": [{"name": na, "len": a, "color": "red"}, {"name": nb, "len": b, "color": "blue"}]}
+MATCH = lambda a, b: f"Make a row of {a} counters and a row of {b} under it."
+_add26(L, {
+    "prereq": [
+        (None, _S([MATCH(5, 2), "Match one to one. 3 are left over in the top row."], ["Draw 5 dots and 2 dots under them.", "Draw a line for each pair."],
+                  "“The 5 apples have some left over. 5 is more than 2.”", [CMP(5, 2), TOW(5, 2, "apples (top)", "apples (bottom)")])),
+        (None, _S(["Put 9 counters on a ten frame.", "Count: 5 on the top row, then 6, 7, 8, 9.", "1 box is empty."], ["Draw a ten frame with 1 empty box.", "Count the dots: 9."],
+                  "“1 gap: it is 1 fewer than 10. It is 9.”", [TF(9), {"k": "numbertrack", "from": 1, "to": 10, "marker": 9}])),
+    ],
+    "ido": [
+        (None, _S([MATCH(10, 8), "Match one apple to one pear.", "2 apples have no partner."], ["Draw a cube tower of 10 and a tower of 8.", "The taller tower shows more."],
+                  "“10 apples, 8 pears. The apples have more. The pears have fewer.”", [CMP(10, 8), TOW(10, 8, "apples", "pears")])),
+        (None, _S(["Put 6 red and 3 yellow counters on a ten frame.", "Count all: 9."], ["Draw the domino.", "Ring the 6, ring the 3. Count all: 9."],
+                  "“6 here and 3 here. 9 altogether.”", [TF(6, 3), {"k": "dotcards", "n": 9, "layout": "domino", "parts": [6, 3]}])),
+    ],
+    "wedo": [
+        (None, _S(["Make each domino with counters on a ten frame.", "Count: 9, 10, 6, 9.", "Put each on the floor track: before 9, on 9, or after 9."],
+                  ["Point to 9 on the track.", "Before 9 is fewer. After 9 is more."], "“6 is fewer than 9. 10 is more than 9.”",
+                  [{"k": "numbertrack", "from": 1, "to": 10, "marker": 9}, TF(9)])),
+        (None, _S(["Fill one ten frame. Put 9 on the other.", "Match the rows: 1 box has no partner."], ["Draw both frames.", "Ring the empty box."],
+                  "“The full frame has 10. 10 is more than 9.”", [TF(10, 9), CMP(10, 9)])),
+        (None, _S(["Build 2 cube towers: 6 and 8.", "Stand them side by side."], ["Draw both towers.", "Count the cubes: 6 and 8."],
+                  "“Each cube is one vote. Book B has more votes: 8.”", [TOW(6, 8, "Book A", "Book B"), CMP(6, 8)])),
+        (None, _S(["Put 7 buttons on each ten frame.", "Match the rows one to one: none left over."], ["Draw 7 dots and 7 dots.", "Draw a line for each pair."],
+                  "“None left over. Sara and Ali have the same.”", [TF(7, 7), CMP(7, 7)])),
+    ],
+    "youdo": [
+        (None, _S([MATCH(9, 6), "Match one to one: 3 balls are left over."], ["Draw lines from each ball to a car.", "Circle the row with some left over."],
+                  "“9 balls, 6 cars. 9 is more than 6.”", [CMP(9, 6), TOW(9, 6, "balls", "cars")])),
+        (None, _S(["Put 10 counters on one frame and 7 on the other.", "Count the empty boxes: 0 and 3."], ["Draw both frames.", "Ring the empty boxes."],
+                  "“7 has 3 empty boxes. 7 is fewer than 10.”", [TF(10, 7), CMP(10, 7)])),
+        (None, _S(["Put counters on each domino.", "Count each: 7, 8, 7.", "Find the two 7s."], ["Write the number under each domino.", "Circle the two that match."],
+                  "“2 and 5 is 7. 3 and 4 is 7. The same number.”", [{"k": "dotcards", "n": 7, "layout": "domino", "parts": [2, 5]}, {"k": "dotcards", "n": 7, "layout": "domino", "parts": [3, 4]}])),
+        (None, _S(["Put 8 counters on a ten frame.", "Add 1 more: 9. That is more than 8."], ["Draw 8 dots.", "Draw 1 more dot: 9."],
+                  "“More than 8 is 9 or 10.”", [TF(8), {"k": "numbertrack", "from": 1, "to": 10, "marker": 8}])),
+    ],
+    "exit": [
+        (None, _S([MATCH(8, 6), "Match: 2 cookies are left over.", "Make 2 rows of 5 stars: none left over."], ["Draw lines to match.", "Circle the row with some left over."],
+                  "“8 cookies is more than 6. The stars are the same: 5 and 5.”", [CMP(6, 8), CMP(5, 5)])),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the fingers.", steps=["Touch each finger.", "Count: 1 to 5.", "Say 5."],
+          point="One hand is 5 fingers. The last number is how many.", ell="Frame: “There are 5 fingers.”", tier2="Show 5 fingers and count them together.",
+          watch="Counting the thumb twice. Response: “Touch each finger once.”", tools=[{"k": "fingers", "n": 5, "hide": True}],
+          support=_S(["Hold up 1 hand.", "Touch each finger and count: 1 to 5."], ["Draw 5 dots.", "Tick each dot as you count."],
+                     "“1 hand is 5.”", [{"k": "fingers", "n": 5}, {"k": "tenframe", "count": 5, "frames": 1}])),
+    _gd26(intro="In this box we find the empty cup.", steps=["Look at the 3 cups.", "Find the cup with no water.", "Circle it."],
+          point="Empty means nothing inside.", ell="Frame: “This cup is empty.”", tier2="Show a real empty cup and a full cup.",
+          watch="Circling the cup with a little water. Response: “Is there any water? Empty has none.”", tools=[{"k": "jug", "scale": False, "jugs": [0.6, 1, 0]}],
+          support=_S(["Pour all the water out of a cup.", "Look inside: nothing. Empty."], ["Draw 3 cups.", "Color water in 2. Leave 1 empty."],
+                     "“Nothing inside: empty.”", [{"k": "jug", "scale": False, "jugs": [0.6, 1, 0]}])),
+    _gd26(intro="In this box we find the circle.", steps=["Look at the 3 shapes.", "Find the round one.", "Circle it."],
+          point="A circle is round. It has no corners and no straight sides.", ell="Frame: “This is a circle. It is round.”", tier2="Trace each shape with a finger.",
+          watch="Circling the square. Response: “Does it have corners? A circle has none.”", tools=[{"k": "shapes2d", "shapes": ["triangle", "circle", "square"], "hideNames": True}],
+          support=_S(["Hold a triangle, a circle and a square tile.", "Run a finger round each edge. Find the round one."], ["Draw a circle.", "Show it has no corners."],
+                     "“Round, no corners: a circle.”", [{"k": "shapes2d", "shapes": ["triangle", "circle", "square"], "show": ["vertices"]}])),
+    _gd26(intro="In this box we find the tallest tower.", steps=["Look at the 3 tops.", "Find the highest top.", "Circle the orange tower."],
+          point="The tallest reaches up highest. The towers stand on the same line.", ell="Frame: “The orange tower is the tallest.”", tier2="Build the towers: 3, 2 and 5 cubes.",
+          watch="Circling the green tower. Response: “Look at the tops. Which is highest?”",
+          tools=[{"k": "unitmeasure", "mode": "height", "unit": "cubes", "units": True, "items": [{"name": "green", "len": 3, "color": "green"}, {"name": "purple", "len": 2, "color": "purple"}, {"name": "orange", "len": 5, "color": "orange"}]}],
+          support=_S(["Build towers of 3, 2 and 5 cubes.", "Lay a book on each top. The highest is the tallest."], ["Draw a line across the highest top.", "Circle the tower that touches it."],
+                     "“5 cubes reaches highest. Orange is the tallest.”",
+                     [{"k": "unitmeasure", "mode": "height", "unit": "cubes", "units": True, "items": [{"name": "green", "len": 3, "color": "green"}, {"name": "purple", "len": 2, "color": "purple"}, {"name": "orange", "len": 5, "color": "orange"}]}])),
+]

@@ -132,77 +132,175 @@ L["learn_guide"] = _gd(intro="In this lesson we will make our own pattern.", poi
                        ell="Pre-teach 3 words: rule (loop one repeat with your hands), choose (point and pick), finish (sweep to the end of the line).",
                        student="“My rule is ___. I have made a ___ pattern.” Rehearse: choral, partner, on your own.",
                        tier2="Give 2 colors of beads only. Say the rule as each bead goes on.")
-CUBE, CNT, OBJ, PM = {"k": "cube"}, {"k": "counters", "n": 8, "color": "red"}, {"k": "objects"}, {"k": "patternmaker"}
+PMk = lambda pat, rep, blanks, items: {"k": "patternmaker", "pattern": pat, "repeats": rep, "blanks": blanks, "items": items}
+CUB = lambda **c: {"k": "objects", "items": [{"kind": "cube", "n": n, "color": col} for col, n in c.items()]}
 attach(L, {
     "prereq": [
         _gd(intro="In this problem we find the repeat: red, red, blue.",
             steps=["Say: red, red, blue, red, red, blue.", "Look at the 2 cards.", "Circle the card that matches."],
-            tools=[CNT, PM], point="The repeat is the smallest part that goes again and again: red, red, blue.", ell="Frame: “The repeat is red, red, blue.”",
+            tools=[PMk("AAB", 2, 0, "colors"), CUB(red=4, blue=2)], point="The repeat is the smallest part that goes again and again: red, red, blue.", ell="Frame: “The repeat is red, red, blue.”",
             tier2="Build it with real counters and pull out one repeat.", watch="Circling red, blue. Response: “Count the reds in the pattern: 1, 2. The repeat needs 2 reds.”",
             stuck="Gate: if a child cannot find the repeat, go back to pulling out repeats with cubes.", say="“Which card shows the repeat? How do you know?”"),
         _gd(intro="In this problem we find what comes next. Stone, stick.",
             steps=["Say: stone, stick, stone, stick, stone.", "Say what comes after stone.", "Circle the stick."],
-            tools=[OBJ], point="The pattern repeats stone, stick. After stone comes stick.", ell="Frame: “The stick comes next.”", tier2="Real stones and sticks to continue.",
+            tools=[PMk("AB", 2, 2, "objects")], point="The pattern repeats stone, stick. After stone comes stick.", ell="Frame: “The stick comes next.”", tier2="Real stones and sticks to continue.",
             watch="Circling the stone. Response: “Say it with me. After stone comes ...? Stick, every time.”", say="“What comes next? How do you know?”"),
     ],
     "ido": [
         _gd(intro="In this problem we find the puppet's rule.",
             steps=["Chant: green, blue, red ...", "Find where green comes again.", "Loop green, blue, red.", "Say: “The rule is green, blue, red.”"],
-            tools=[PM, OBJ], point="A rule is the part the maker chose to repeat: green, blue, red. We find it by seeing what goes again.", say="“What is the puppet's rule? How do you know?”",
+            tools=[PMk("ABC", 3, 0, "colors"), CUB(green=3, blue=3, red=3)], point="A rule is the part the maker chose to repeat: green, blue, red. We find it by seeing what goes again.", say="“What is the puppet's rule? How do you know?”",
             student="“The rule is green, blue, red.”", ell="Point to each diamond as you say its color.",
             tier2="Real colored tiles; move one repeat to a tray.", watch="Saying green, blue. Response: “What comes after blue? Red. Then green again. So red is in the rule.”"),
         _gd(intro="In this problem I make my own rule: stick, stone, stone.",
             steps=["Choose: 1 stick, 2 stones.", "Build it and say it: stick, stone, stone.", "Do it again and again.", "Say: “My rule is stick, stone, stone.”"],
-            tools=[OBJ, PM], point="Choose a rule, say it, then repeat it the same way each time: stick, stone, stone.", say="“I choose a stick and 2 stones. Is my pattern the same each time? How do you know?”",
+            tools=[PMk("ABB", 3, 0, "objects")], point="Choose a rule, say it, then repeat it the same way each time: stick, stone, stone.", say="“I choose a stick and 2 stones. Is my pattern the same each time? How do you know?”",
             student="“My rule is stick, stone, stone. I have made a stick, stone, stone pattern.”", ell="Touch each object as you say it.",
             tier2="Real sticks and stones in a tray.", watch="Putting stick, stone, stick. Response: “My rule has 2 stones. Say it with me: stick, stone, stone.”"),
     ],
     "wedo": [
         _gd(intro="In this problem we finish the bracelet. The rule is red, red, blue.",
             steps=["Say the beads: red, red, blue ...", "Find what comes next: red.", "Finish: red, red, blue.", "Say: “I need red, red, blue to finish my pattern.”"],
-            tools=[PM, CNT], point="The rule tells us what comes next: red, red, blue, so the last part is red, red, blue.", say="“What do we need to finish my bracelet? How do you know?”",
+            tools=[PMk("AAB", 2, 3, "colors"), CUB(red=6, blue=3)], point="The rule tells us what comes next: red, red, blue, so the last part is red, red, blue.", say="“What do we need to finish my bracelet? How do you know?”",
             student="“I need red, red, blue to finish my pattern.”", ell="Frame: “I need ___ to finish my pattern.”",
             tier2="Real beads on a string; say each bead.", watch="Adding blue next. Response: “Read it: red, red, blue, red, red, blue. The rule starts again with red.”"),
         _gd(intro="In this problem the puppet stopped after 1 go.",
             steps=["Read it: cup, cup, spoon.", "Ask: is it a pattern?", "Do the rule again: cup, cup, spoon.", "And again."],
-            tools=[OBJ, PM], point="A pattern repeats the rule more than once. One cup, cup, spoon is just the rule, not yet a pattern.", say="“Is it a pattern? Why not yet? What do we need?”",
+            tools=[{"k": "objects", "items": [{"kind": "cup", "n": 4, "color": "blue"}, {"kind": "spoon", "n": 2}]}, PMk("AAB", 1, 3, "objects")], point="A pattern repeats the rule more than once. One cup, cup, spoon is just the rule, not yet a pattern.", say="“Is it a pattern? Why not yet? What do we need?”",
             student="“Do the rule again.”", ell="Roll your hands: again and again.", tier2="Real cups and spoons.",
             watch="Saying yes, it is a pattern. Response: “A pattern goes again and again. Does the rule go again?”"),
         _gd(intro="In this problem the pattern goes around a plate.",
             steps=["Start at the top: red, yellow.", "Go around: red, yellow ...", "Say the rule.", "Start at a yellow: yellow, red. It works too."],
-            tools=[CNT, PM], point="A pattern around a circle has no end, so it can start anywhere: red, yellow or yellow, red.", say="“What is the rule? Can we start somewhere else?”",
+            tools=[{"k": "counters", "n": 8, "color": "red"}, PMk("AB", 4, 0, "colors")], point="A pattern around a circle has no end, so it can start anywhere: red, yellow or yellow, red.", say="“What is the rule? Can we start somewhere else?”",
             student="“The rule is red, yellow.”", ell="Trace around the plate with a finger as you say it.", tier2="A real paper plate and counters.",
             watch="Thinking it is wrong to start at yellow. Response: “Go around: yellow, red, yellow, red. It still repeats, so it is a pattern.”"),
         _gd(intro="In this problem we guess the rule.",
             steps=["Read it: palm, palm, camel ...", "Find where palm comes again.", "Say the rule.", "Say how you know."],
-            tools=[OBJ, PM], point="Work out someone's rule: find the part that goes again and again. Palm, palm, camel.", say="“What is my rule? How do you know?”",
+            tools=[PMk("AAB", 3, 0, "objects")], point="Work out someone's rule: find the part that goes again and again. Palm, palm, camel.", say="“What is my rule? How do you know?”",
             student="“The rule is palm, palm, camel. It goes again.”", ell="Frame: “The rule is ___. I know because ___.”",
             tier2="Picture cards to move into one repeat.", watch="Saying palm, camel. Response: “Count the palms before each camel: 1, 2.”"),
     ],
     "youdo": [
         _gd(intro="In this problem we finish the plate. The rule is blue, yellow.",
             steps=["Start at the top: blue, yellow.", "Color the next circle blue.", "Then yellow. Go around."],
-            tools=[{"k": "counters", "n": 8, "color": "blue"}, PM], point="Follow the rule blue, yellow all the way around, so it repeats.", ell="Frame: “My rule is blue, yellow.”", tier2="Put real counters on first, then color.",
+            tools=[CUB(blue=4, yellow=4), PMk("AB", 1, 6, "colors")], point="Follow the rule blue, yellow all the way around, so it repeats.", ell="Frame: “My rule is blue, yellow.”", tier2="Put real counters on first, then color.",
             tell="“Go around. Blue, then yellow.”", watch="Two blues together. Response: “The rule is blue, yellow. What comes after blue?”"),
         _gd(intro="In this problem we find the pattern with the rule star, flower.",
             steps=["Say the rule: star, flower.", "Read each line.", "Circle the line that goes star, flower, star, flower."],
-            tools=[PM], point="Match a pattern to its rule: the rule star, flower repeats again and again.", ell="Frame: “This one has the rule star, flower.”", tier2="Cover all but one line with a card.",
+            tools=[PMk("AB", 2, 0, "shapes"), PMk("AABB", 1, 0, "shapes")], point="Match a pattern to its rule: the rule star, flower repeats again and again.", ell="Frame: “This one has the rule star, flower.”", tier2="Cover all but one line with a card.",
             tell="“Read each line aloud.”", watch="Circling star, star, flower, flower. Response: “Read it. Its rule is star, star, flower, flower. Is it star, flower?”"),
         _gd(intro="In this problem you choose your own rule with 2 colors.",
             steps=["Choose 2 colors.", "Color the first box. Say your rule.", "Color the next 2 boxes the same."],
-            tools=[CUBE, PM], point="★★ Make your own rule and repeat it the same each time, so it is a pattern.", ell="Frame: “My rule is ___.”", tier2="Give only 2 crayons.",
+            tools=[CUB(green=3, yellow=3), PMk("AB", 3, 0, "colors")], point="★★ Make your own rule and repeat it the same each time, so it is a pattern.", ell="Frame: “My rule is ___.”", tier2="Give only 2 crayons.",
             tell="“All 3 boxes are the same.”", watch="Different colors in each box. Response: “Say your rule. Is box 2 the same? A pattern repeats the same rule.”"),
         _gd(intro="In this problem you choose a rule with 3 colors.",
             steps=["Choose 3 colors.", "Color the first box. Say your rule.", "Color the next box the same."],
-            tools=[CUBE, PM], point="★★★ A rule can have 3 parts. Repeat all 3 in the same order.", ell="Frame: “My rule is ___, ___, ___.”", tier2="Build it with 3 colors of cubes first.",
+            tools=[CUB(red=2, blue=2, yellow=2), PMk("ABC", 2, 0, "colors")], point="★★★ A rule can have 3 parts. Repeat all 3 in the same order.", ell="Frame: “My rule is ___, ___, ___.”", tier2="Build it with 3 colors of cubes first.",
             tell="“Say your rule before you color.”", watch="Changing the order. Response: “Look at box 1. What is first? The rule stays the same.”",
             reveals="Can hold a 3-part rule. Skip if overloaded."),
     ],
     "exit": [
         _gd(intro="In this problem you make your own pattern and say your rule.",
             steps=["Choose your colors.", "Color or thread your rule.", "Do it again and again.", "Say: “My rule is ___.”"],
-            tools=[CUBE, PM], point="Make a pattern from your own rule and say it; it repeats the same each time.",
+            tools=[CUB(red=8, blue=4), PMk("AAB", 4, 0, "colors")], point="Make a pattern from your own rule and say it; it repeats the same each time.",
             reveals="Makes and repeats a rule and says it. Note who makes a random line or stops after one go.",
             ell="Frame: “My rule is ___.”", tier2="Allow real beads or cubes.", watch="A random line. Note it; do not correct during the exit ticket."),
     ],
 })
+
+
+# ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    """cards: {section: [(intro, tools, support), ...]}; adds an intro and tools at the top (if the note has none) and the card."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (intro, tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(intro=intro if "<h4>Introduce</h4>" not in g else None,
+                         tools=tools if "gtools" not in g.split("gsupport")[0] else None)
+            p["guide"] = head + g + _gd26(support=sup)
+
+_add26(L, {
+    "prereq": [
+        (None, None, _S(["Build it with cubes: red, red, blue, red, red, blue.", "Break off the first red, red, blue.", "Put it under the next part. Same? Yes: that is the repeat."],
+                        ["Loop red, red, blue on the line.", "Point to each card. Which card is the same as the loop?"],
+                        "“The repeat is the part that goes again: red, red, blue.”", [PMk("AAB", 2, 0, "colors"), CUB(red=4, blue=2)])),
+        (None, None, _S(["Lay real stones and sticks in a line: stone, stick, stone, stick, stone.", "Say it. Put the next one: a stick."],
+                        ["Point to each picture and say it.", "Say the next word: stick."],
+                        "“Stone, stick, stone, stick: after stone comes stick.”", [PMk("AB", 2, 2, "objects")])),
+    ],
+    "ido": [
+        (None, None, _S(["Make the diamonds with green, blue and red cubes.", "Pull off the first green, blue, red.", "Hold it next to the next 3. Same? That is the rule."],
+                        ["Loop the first green, blue, red.", "Find green again: the rule starts again."],
+                        "“The rule is the part the puppet chose to repeat: green, blue, red.”", [PMk("ABC", 3, 0, "colors"), CUB(green=3, blue=3, red=3)])),
+        (None, None, _S(["Put 1 stick and 2 stones on a tray: the rule.", "Make it again and again, saying it."],
+                        ["Draw a line, a dot, a dot. Draw it 3 times.", "Loop each stick, stone, stone."],
+                        "“I choose my rule. Then I make it the same every time.”", [PMk("ABB", 3, 0, "objects")])),
+    ],
+    "wedo": [
+        (None, None, _S(["Thread beads: red, red, blue, red, red, blue.", "Say what comes next. Thread red, red, blue."],
+                        ["Point to each bead and say it.", "Color the last 3: red, red, blue."],
+                        "“The rule tells us what comes next: red, red, blue.”", [PMk("AAB", 2, 3, "colors"), CUB(red=6, blue=3)])),
+        (None, None, _S(["Put 2 cups and 1 spoon in a line.", "Ask: does it go again? No.", "Put cup, cup, spoon again. Now it is a pattern."],
+                        ["Draw cup, cup, spoon.", "Draw it again next to it."],
+                        "“A pattern goes again and again. One go is only the rule.”", [{"k": "objects", "items": [{"kind": "cup", "n": 4, "color": "blue"}, {"kind": "spoon", "n": 2}]}, PMk("AAB", 1, 3, "objects")])),
+        (None, None, _S(["Put red and yellow counters around a paper plate.", "Start at the top and say: red, yellow ...", "Start at a yellow: yellow, red ... still a pattern."],
+                        ["Trace around the plate with a finger.", "Say the colors as you go."],
+                        "“A circle has no end, so we can start anywhere.”", [{"k": "counters", "n": 8, "color": "red"}, PMk("AB", 4, 0, "colors")])),
+        (None, None, _S(["Lay picture cards: palm, palm, camel, palm, palm, camel.", "Move the first 3 cards down. Same as the next 3?"],
+                        ["Count the palms before each camel: 1, 2.", "Loop palm, palm, camel."],
+                        "“The rule is the part that goes again: palm, palm, camel.”", [PMk("AAB", 3, 0, "objects")])),
+    ],
+    "youdo": [
+        (None, None, _S(["Put blue and yellow counters around a real paper plate: blue, yellow ...", "Then color the same way."],
+                        ["Point to each circle and say blue, yellow.", "Color as you say it."],
+                        "“Blue, yellow, blue, yellow, all the way around.”", [CUB(blue=4, yellow=4), PMk("AB", 1, 6, "colors")])),
+        (None, None, _S(["Make star, flower, star, flower with picture cards.", "Lay it on each line. Which one matches?"],
+                        ["Read each line aloud.", "Circle the line that says star, flower, star, flower."],
+                        "“The rule star, flower goes star, flower, again and again.”", [PMk("AB", 2, 0, "shapes"), PMk("AABB", 1, 0, "shapes")])),
+        (None, None, _S(["Choose 2 colors of cubes. Make your rule.", "Make it 2 more times. Then color."],
+                        ["Color the first box.", "Color box 2 and box 3 the same."],
+                        "“Your rule is the same in every box.”", [CUB(green=3, yellow=3), PMk("AB", 3, 0, "colors")])),
+        (None, None, _S(["Choose 3 colors of cubes. Make your rule.", "Make it again. Then color."],
+                        ["Color the first box: 3 colors.", "Color box 2 in the same order."],
+                        "“3 colors, the same order every time.”", [CUB(red=2, blue=2, yellow=2), PMk("ABC", 2, 0, "colors")])),
+    ],
+    "exit": [
+        (None, None, _S(["Thread real beads with your rule, again and again.", "Say: “My rule is ___.”"],
+                        ["Color the beads with your rule.", "Loop each repeat."],
+                        "“Your rule goes again and again: that makes a pattern.”", [CUB(red=8, blue=4), PMk("AAB", 4, 0, "colors")])),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the stars.", steps=["Touch each star.", "Say one number for each star.", "The last number is how many: 6."],
+          point="The last number we say tells how many: 6 stars, 2 rows of 3.", ell="Frame: “There are 6 stars.”", tier2="Put a counter on each star.",
+          watch="Counting a star twice. Response: “Touch each star once.”", tools=[{"k": "objects", "kind": "star", "n": 6}],
+          support=_S(["Put a counter on each star.", "Move each one as you count: 1 to 6."], ["Draw 6 dots.", "Tick each dot as you count."],
+                     "“The last number tells how many: 6.”", [{"k": "objects", "kind": "star", "n": 6}, {"k": "dotcards", "n": 6}])),
+    _gd26(intro="In this box we find the double.", steps=["Count the spots on one wing.", "Count the spots on the other wing.", "Same? Circle it."],
+          point="A double has the same number on each side: 3 and 3.", ell="Frame: “3 and 3. It is a double.”", tier2="Put counters on each wing.",
+          watch="Circling 3 and 2. Response: “Are both sides the same?”", tools=[{"k": "dotcards", "n": 6, "layout": "domino", "parts": [3, 3]}],
+          support=_S(["Put 3 counters on each wing of a paper ladybug.", "Are both sides the same? Yes: a double."], ["Draw 3 dots on each side of a line.", "Same on both sides."],
+                     "“Same on both sides: a double.”", [{"k": "dotcards", "n": 6, "layout": "domino", "parts": [3, 3]}, {"k": "dice", "n": 2, "values": [3, 3]}])),
+    _gd26(intro="In this box we find the ball under the table.", steps=["Look at each picture.", "Find the ball below the table.", "Circle that picture."],
+          point="Under means below something: the table is over the ball.", ell="Frame: “The ball is under the table.”", tier2="Put a real ball on, then under, a table.",
+          watch="Circling the ball on the table. Response: “Is the ball below the table?”", tools=[{"k": "position", "obj": "ball", "hide": True}],
+          support=_S(["Put a ball on a table. Say “on”.", "Put it under the table. Say “under”."], ["Point to the table in each picture.", "Is the ball below it?"],
+                     "“Under means below.”", [{"k": "position", "obj": "ball", "hide": True}])),
+    _gd26(intro="In this box we find the heavier one.", steps=["Look at the balance.", "Find the side that is down.", "Circle the melon."],
+          point="The heavier one pushes its side of the balance down.", ell="Frame: “The melon is heavier.” Push a hand down for “heavier”.",
+          tier2="Hold an apple in one hand and a melon in the other.", watch="Circling the apple, the side that is up. Response: “Heavy goes down.”",
+          tools=[{"k": "scale", "mode": "balance", "left": ["apple"], "right": ["ball"]}],
+          support=_S(["Put an apple and a melon on a balance.", "Watch which side goes down: the melon."], ["Point to the low side of the balance.", "Circle what is on it."],
+                     "“The heavier side goes down.”", [{"k": "scale", "mode": "balance", "left": ["apple"], "right": ["ball"]}])),
+]
