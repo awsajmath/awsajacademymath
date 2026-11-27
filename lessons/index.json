@@ -610,6 +610,28 @@
    "ccss": "3.OA.A.1"
   },
   {
+   "id": "G1_Introduction_to_parts_and_whole",
+   "grade": "G1",
+   "title": "Introduction to parts and whole",
+   "path": "lessons/g1-introduction-to-parts-and-whole/",
+   "sheet": "lessons/g1-introduction-to-parts-and-whole/sheet.pdf",
+   "extra": "lessons/g1-introduction-to-parts-and-whole/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 2 · Summer Block 1 · Step 1",
+   "ccss": "1.G.A.3"
+  },
+  {
+   "id": "G1_Language_of_position",
+   "grade": "G1",
+   "title": "Language of position",
+   "path": "lessons/g1-language-of-position/",
+   "sheet": "lessons/g1-language-of-position/sheet.pdf",
+   "extra": "lessons/g1-language-of-position/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 2 · Summer Block 4 · Step 1",
+   "ccss": "K.G.A.1"
+  },
+  {
    "id": "G1_Lines_of_symmetry_on_shapes",
    "grade": "G1",
    "title": "Lines of symmetry on shapes",
@@ -631,14 +653,80 @@
    "ccss": "2.MD.C.8"
   },
   {
+   "id": "G1_Make_patterns_with_2D_and_3D_shapes",
+   "grade": "G1",
+   "title": "Make patterns with 2D and 3D shapes",
+   "path": "lessons/g1-make-patterns-with-2d-and-3d-shapes/",
+   "sheet": "lessons/g1-make-patterns-with-2d-and-3d-shapes/sheet.pdf",
+   "extra": "lessons/g1-make-patterns-with-2d-and-3d-shapes/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 2 · Autumn Block 3 · Step 12",
+   "ccss": "K.G.A.2"
+  },
+  {
+   "id": "G1_Make_tally_charts",
+   "grade": "G1",
+   "title": "Make tally charts",
+   "path": "lessons/g1-make-tally-charts/",
+   "sheet": "lessons/g1-make-tally-charts/sheet.pdf",
+   "extra": "lessons/g1-make-tally-charts/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 2 · Summer Block 3 · Step 1",
+   "ccss": "1.MD.C.4"
+  },
+  {
+   "id": "G1_Make_the_same_amount",
+   "grade": "G1",
+   "title": "Make the same amount (riyals and dirhams)",
+   "path": "lessons/g1-make-the-same-amount-us-dollars-cents/",
+   "sheet": "lessons/g1-make-the-same-amount-us-dollars-cents/sheet.pdf",
+   "extra": "lessons/g1-make-the-same-amount-us-dollars-cents/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 2 · Spring Block 1 · Step 5",
+   "ccss": "2.MD.C.8"
+  },
+  {
    "id": "G1_Measure_in_centimetres",
    "grade": "G1",
    "title": "Measure in centimetres",
    "path": "lessons/g1-measure-in-centimetres/",
    "sheet": "lessons/g1-measure-in-centimetres/sheet.pdf",
    "extra": "lessons/g1-measure-in-centimetres/extra.pdf",
-   "slides": 19,
+   "slides": 21,
    "wrm": "WRM Year 2 · Spring Block 3 · Step 1",
+   "ccss": "1.MD.A.2, 2.MD.A.1"
+  },
+  {
+   "id": "G1_Measure_in_kilograms",
+   "grade": "G1",
+   "title": "Measure in kilograms",
+   "path": "lessons/g1-measure-in-kilograms/",
+   "sheet": "lessons/g1-measure-in-kilograms/sheet.pdf",
+   "extra": "lessons/g1-measure-in-kilograms/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 2 · Spring Block 4 · Step 3",
+   "ccss": "K.MD.A.2, 2.MD.A.1 (readiness)"
+  },
+  {
+   "id": "G1_Measure_in_litres",
+   "grade": "G1",
+   "title": "Measure in litres",
+   "path": "lessons/g1-measure-in-litres/",
+   "sheet": "lessons/g1-measure-in-litres/sheet.pdf",
+   "extra": "lessons/g1-measure-in-litres/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 2 · Spring Block 4 · Step 7",
+   "ccss": "3.MD.A.2"
+  },
+  {
+   "id": "G1_Measure_in_metres",
+   "grade": "G1",
+   "title": "Measure in meters",
+   "path": "lessons/g1-measure-in-metres/",
+   "sheet": "lessons/g1-measure-in-metres/sheet.pdf",
+   "extra": null,
+   "slides": 15,
+   "wrm": "WRM Year 2 · Spring Block 3 · Step 2",
    "ccss": "1.MD.A.2, 2.MD.A.1"
   },
   {
@@ -651,6 +739,17 @@
    "slides": 17,
    "wrm": "WRM Year 2 · Spring Block 4 · Step 6",
    "ccss": "K.MD.A.2, 3.MD.A.2 (readiness)"
+  },
+  {
+   "id": "G1_Missing_number_problems",
+   "grade": "G1",
+   "title": "Missing number problems",
+   "path": "lessons/g1-missing-number-problems/",
+   "sheet": "lessons/g1-missing-number-problems/sheet.pdf",
+   "extra": "lessons/g1-missing-number-problems/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 2 · Autumn Block 2 · Step 21",
+   "ccss": "1.OA.D.8"
   },
   {
    "id": "G1_Mixed_addition_and_subtraction",
@@ -674,6 +773,61 @@
    "ccss": "3.OA.A.1"
   },
   {
+   "id": "G1_Non_unit_fractions",
+   "grade": "G1",
+   "title": "Non-unit fractions",
+   "path": "lessons/g1-non-unit-fractions/",
+   "sheet": "lessons/g1-non-unit-fractions/sheet.pdf",
+   "extra": "lessons/g1-non-unit-fractions/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 2 · Summer Block 1 · Step 11",
+   "ccss": "1.G.A.3, 3.NF.A.1"
+  },
+  {
+   "id": "G1_Numbers_to_20",
+   "grade": "G1",
+   "title": "Numbers to 20",
+   "path": "lessons/g1-numbers-to-20/",
+   "sheet": "lessons/g1-numbers-to-20/sheet.pdf",
+   "extra": "lessons/g1-numbers-to-20/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 2 · Autumn Block 1 · Step 1",
+   "ccss": "1.NBT.B.2"
+  },
+  {
+   "id": "G1_Oclock_and_half_past",
+   "grade": "G1",
+   "title": "O'clock and half past",
+   "path": "lessons/g1-o-clock-and-half-past/",
+   "sheet": "lessons/g1-o-clock-and-half-past/sheet.pdf",
+   "extra": "lessons/g1-o-clock-and-half-past/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 2 · Summer Block 2 · Step 1",
+   "ccss": "1.MD.B.3"
+  },
+  {
+   "id": "G1_Odd_and_even_numbers",
+   "grade": "G1",
+   "title": "Odd and even numbers",
+   "path": "lessons/g1-odd-and-even-numbers/",
+   "sheet": "lessons/g1-odd-and-even-numbers/sheet.pdf",
+   "extra": "lessons/g1-odd-and-even-numbers/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 2 · Spring Block 2 · Step 12",
+   "ccss": "2.OA.C.3"
+  },
+  {
+   "id": "G1_Order_lengths_and_heights",
+   "grade": "G1",
+   "title": "Order lengths and heights",
+   "path": "lessons/g1-order-lengths-and-heights/",
+   "sheet": "lessons/g1-order-lengths-and-heights/sheet.pdf",
+   "extra": "lessons/g1-order-lengths-and-heights/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 2 · Spring Block 3 · Step 4",
+   "ccss": "1.MD.A.1"
+  },
+  {
    "id": "G1_Order_objects_and_numbers",
    "grade": "G1",
    "title": "Order objects and numbers",
@@ -682,6 +836,17 @@
    "slides": 17,
    "wrm": "WRM Year 2 · Autumn Block 1 · Step 14",
    "ccss": "1.NBT.B.3"
+  },
+  {
+   "id": "G1_Partition_numbers_to_100",
+   "grade": "G1",
+   "title": "Partition numbers to 100",
+   "path": "lessons/g1-partition-numbers-to-100/",
+   "sheet": "lessons/g1-partition-numbers-to-100/sheet.pdf",
+   "extra": "lessons/g1-partition-numbers-to-100/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 2 · Autumn Block 1 · Step 5",
+   "ccss": "1.NBT.B.2"
   },
   {
    "id": "G1_Quarter_past_and_quarter_to",
@@ -693,6 +858,17 @@
    "slides": 20,
    "wrm": "WRM Year 2 · Summer Block 2 · Step 2",
    "ccss": "2.MD.C.7"
+  },
+  {
+   "id": "G1_Recognise_2D_and_3D_shapes",
+   "grade": "G1",
+   "title": "Recognise 2D and 3D shapes",
+   "path": "lessons/g1-recognise-2d-and-3d-shapes/",
+   "sheet": "lessons/g1-recognise-2d-and-3d-shapes/sheet.pdf",
+   "extra": "lessons/g1-recognise-2d-and-3d-shapes/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 2 · Autumn Block 3 · Step 1",
+   "ccss": "1.G.A.1"
   },
   {
    "id": "G1_Recognise_a_third",

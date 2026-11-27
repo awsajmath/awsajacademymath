@@ -1,0 +1,172 @@
+"""Grade 1 · Measure in kilograms (support block).
+Sources: WRM Y2 Spring Block 4 (Mass, capacity and temperature) Step 3 teaching slides, worksheet, answers and its
+Guide D teaching guide (Curriculum Hub). Heavy things need too many gram weights, so we use a bigger unit: the
+kilogram (kg). A kilogram is heavier than a gram. Total kilogram weights that balance an object, fill number line
+intervals (2s, 10s) and read a dial scale on a mark, between marks and by estimating. Whole kilograms only; no
+1,000 g = 1 kg yet. Pictures are our own: balances with kg weights, dial scales. Test formats: multiple choice, true or
+false, "Explain why". Year build yb46 (24 Nov)."""
+from defs._yb46 import (N, attach, finish_warm, guide, gd, wq, Wm, calc, fr, frs, big, choices, TF, mc, labeled,
+                        balance, wbal, dial2, weights)
+from defs._k_w09 import trk
+
+K20 = lambda v, r=120: dial2(v, maxv=20, major=2, minor=1, label_every=2, unit="kg", r=r)
+K50 = lambda v, r=120: dial2(v, maxv=50, major=10, minor=2, label_every=10, unit="kg", r=r)
+MASS = fr("{B} kg")
+DL = lambda v, m=20, st=2: {"k": "scale", "mode": "dial", "value": v, "max": m, "step": st, "minor": 1, "unit": "kg"}
+SC = lambda l, r: {"k": "scale", "mode": "balance", "left": l, "right": r}
+
+WARM4 = [
+    calc("14 − 6 =", "8", "Subtract within 20", "fluency"),
+    Wm(wq("Read the scale.", dial2(30, maxv=100, major=10, minor=2, label_every=10, r=110), "{B} g"), "30 g", "Read the scale in grams.",
+       "Mass", "last week"),
+    Wm(wq("Count in 10s.", trk([20, 30, 40, None], cell=64, h=60, fs=30)), "50", "Count in 10s: 20, 30, 40, ___", "Counting", "last month"),
+    dict(q='<p class="big">47 − 25</p>', a="22", slide="47 − 25 = ___ (column method)", strand="Subtract 2-digit numbers", when="last term", calc=True),
+]
+
+L = dict(
+    id="G1_Measure_in_kilograms", warm_h=30, check_h=46,
+    tools=["scale", "numberline", "compare"],
+    grade="Grade 1",
+    title="Measure in kilograms",
+    ican="I can measure mass in kilograms. I can read a scale in kilograms.",
+    ccss="K.MD.A.2, 2.MD.A.1 (readiness)",
+    wrm="WRM Year 2 · Spring Block 4 · Step 3",
+    prereq=[
+        dict(q=wq("Read the scale.", dial2(60, maxv=100, major=10, minor=2, label_every=10, r=100), "{B} g"), a="60 g",
+             slide="Where does the pointer point?"),
+        dict(q=big("10 + 5 = {B}"), a="15", slide="10 + 5 = ___"),
+        dict(q=wq("Count in 2s.", None, "12, 14, 16, {B}"), a="18", slide="Count in 2s: 12, 14, 16, ___"),
+    ],
+    intro=dict(
+        vocab=[("mass", "how heavy something is"), ("kilogram", "a big unit of mass. We write kg."), ("interval", "the gap between 2 marks")],
+        svg=weights(["1 g", "1 kg"]),
+        rule="Heavy things are measured in kilograms (kg). A kilogram is much heavier than a gram.",
+        stem="The pointer points to ___, so the mass is ___ kg.",
+    ),
+    ido=[
+        dict(prompt="Add the weights. Write the mass.", svg=wbal("bag", ["10 kg", "5 kg", "2 kg", "1 kg"]),
+             work=frs("10 + 5 + 2 + 1 = {B}", "{B} kg"), a="18; 18 kg", multistep=False,
+             notes="The scale is level. 10 + 5 = 15, then 2 more is 17, then 1 more is 18. The bag is 18 kg."),
+        dict(prompt="Read the scale.", svg=K20(12), work=MASS, a="12 kg",
+             notes="The numbers go up in 2. Each mark is 1 kg. The pointer is on 12."),
+        dict(prompt="Read the scale.", svg=K20(15), work=MASS, a="15 kg",
+             notes="The pointer is between 14 and 16. Halfway between 14 and 16 is 15. The dog is 15 kg."),
+    ],
+    wedo=[
+        dict(prompt="Add the weights. Write the mass.", svg=wbal("chair", ["5 kg", "2 kg", "1 kg"]), work=MASS, a="8 kg", multistep=False),
+        dict(prompt="Complete the number line.", svg=None, work=big("20, 30, {B}, 50, {B}"), a="40; 60"),
+        dict(prompt="Read the scale.", svg=K50(30), work=MASS, a="30 kg"),
+        dict(prompt="Tiny says: “1 g is heavier than 1 kg.” Circle True or False.", svg=weights(["1 g", "1 kg"]), work=TF, a="False. 1 kg is heavier."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Add the weights. Write the mass.", svg=wbal("bucket", ["10 kg", "2 kg"]), work=MASS, a="12 kg", multistep=False),
+        dict(stars=1, prompt="Read the scale.", svg=K20(8), work=MASS, a="8 kg"),
+        dict(stars=1, prompt="Circle the thing we measure in kilograms.", svg=None, work=mc(["a paper clip", "a pencil", "a child"]), a="c) a child"),
+        dict(stars=2, prompt="Read the scale.", svg=K20(17), work=MASS, a="17 kg"),
+        dict(stars=2, prompt="Complete the number line.", svg=None, work=big("10, 12, {B}, 16, {B}"), a="14; 18"),
+        dict(stars=2, prompt="Read the scale. Circle the mass.", svg=K50(40), work=mc(["4 kg", "40 kg", "14 kg", "45 kg"]), a="b) 40 kg"),
+        dict(stars=3, prompt="Show 9 kg 2 ways. Use 5 kg, 2 kg and 1 kg weights.", svg=None,
+             work=frs("{B} + {B} + {B} = 9", "{B} + {B} + {B} + {B} = 9"), a="5 + 2 + 2 = 9; 5 + 2 + 1 + 1 = 9 (and other ways)"),
+        dict(stars=3, wide=True, prompt="Explain why we use kilograms for a dog, not grams.", svg=None,
+             work=frs("A dog is very {B}.", "We need too many {B} weights."), a="heavy; gram"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Read the scale.", svg=K20(6), work=MASS, a="6 kg"),
+        dict(wide=True, prompt="Add the weights. Write the mass.", svg=wbal("melon", ["2 kg", "1 kg"]), work=MASS, a="3 kg", multistep=False),
+    ],
+)
+L["student_intro"] = "In this lesson we will measure heavy things in kilograms. We add weights and read a scale."
+finish_warm(L, WARM4, "Give cubes for box 1, a gram scale for box 2, a number line for box 3 and base ten for box 4.")
+
+L["guide_src"] = "Guide D · WRM Y2 · Spring · Block 4 · Step 3 · Measure in kilograms"
+L["guide_url"] = "https://drive.google.com/file/d/17SLxNeUEKNwvt6eTaStcC1HKGpJRknmO/view"
+L["guide"] = guide(
+    one="Heavy things are measured in kilograms (kg), a bigger unit than grams: total the kilogram weights, or read the pointer: “The pointer points to ___, so the mass is ___ kg.”",
+    dnm="a kilogram is much heavier than a gram. Find the interval first: on a scale that counts in 2s, the mark between 14 and 16 is 15.",
+    model="kg weights (1, 2, 5, 10, 20, 50) on a balance, then number lines in 2s and 10s, then a round dial scale.",
+    avoid="1,000 g = 1 kg (later); mixing g and kg; writing the number with no unit.",
+    strands=["subtract within 20 (fluency)", "mass in grams (last week)", "counting in 10s (last month)", "subtract 2-digit numbers (last term)"],
+    checks=["Read a gram scale.", "10 + 5 + 2 = 17.", "Count in 2s."],
+    gate="if reading a gram scale is not secure, repeat the gram dial with the pointer on a number first.",
+    vocab=[("mass", "how heavy something is"), ("kilogram", "a big unit of mass. We write kg."), ("interval", "the gap between 2 marks")],
+    words=["“Would we need many gram weights for a dog? What could we use instead?”", "“Which is heavier: 1 g or 1 kg?”",
+           "“What is each mark worth?”"],
+    routine="Find 0. Find the interval. Read the pointer. Say the unit: kg.",
+    route=["Heavy things need too many gram weights.", "Meet the kilogram: a melon is about 1 kg, a dog about 15 kg.",
+           "kg is heavier than g.", "Add kg weights on a level balance.", "Number lines in 2s and 10s: start in the middle.",
+           "Read a dial: on a mark, between marks, halfway."],
+    ido_watch=["<b>Writes 14 for 15:</b> “The pointer is between 14 and 16. What is halfway?”",
+               "<b>Writes g:</b> “Is this a heavy thing? Which unit?”"],
+    talk="Partner A says the interval. Partner B reads the pointer: “The pointer points to ___, so the mass is ___ kg.” Swap.",
+    wedo_watch=["<b>Agrees with Tiny:</b> “Hold a clip and a bag of rice. Which is heavier?”", "<b>Counts in 1s on a 10s line:</b> “What is each jump?”"],
+    stuck="Give a number line strip that matches the dial. Count the marks aloud first.",
+    indep="Check every student's first ★ problem within 2 minutes. A balance and kg weights (or 1 kg bags of rice) at a station.",
+    skip="Protect: add the weights and read a pointer on a mark. Leave 2 ways and Explain why until reading is secure.",
+    exits=["6 kg: reads a mark on a 2s scale.", "3 kg: totals 2 kg + 1 kg."],
+    show="Show the dial at 15 kg. “Is it 14 or 16? How do you know?”",
+    stems="“The pointer points to ___, so the mass is ___ kg.” “Each mark is worth ___.” “1 kg is heavier than 1 g.”",
+    support="A balance, kg weights or 1 kg bags of rice, a bathroom scale, number line strips in 2s and 10s.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: mass, kilogram, interval.",
+                      point="A kilogram is a big unit, so heavy things need only a few kg weights; the interval tells us what each mark is worth.",
+                      ell="Hold a 1 kg bag of rice: “1 kilogram, kg”. Hold a clip: “1 gram”. Students echo and feel both.",
+                      student="“1 kg is heavier than 1 g.” Rehearse: choral, partner, on your own.",
+                      tier2="Students hold a clip and a 1 kg bag, then sort picture cards: grams or kilograms.",
+                      watch="Students who think 1 g is more because g and kg look alike. Response: “Feel them. Which is heavier?”")
+
+attach(L, {
+    "prereq": [
+        N("In this problem we read a gram scale.", "The pointer is on 60.", ["Find the pointer.", "Write 60 g."], "Frame: “The mass is 60 g.”",
+          "Trace the pointer.", "Writing 6. Response: “Read the whole number.”", tools=[{"k": "scale", "mode": "dial", "value": 60, "max": 100, "step": 10, "minor": 4, "unit": "g"}]),
+        N("In this problem we add 2 numbers.", "Start with the bigger number, 10, and count on 5: 15.", ["Start at 10.", "Count on 5.", "Write 15."],
+          "Frame: “10 and 5 is 15.”", "Use a number line.", "Answer 14. Response: “Count on 5 jumps.”", tools=[{"k": "numberline", "from": 0, "to": 20}]),
+        N("In this problem we count in 2s.", "Each jump is 2, like a scale that counts in 2s.", ["Say 12, 14, 16.", "Jump 2: 18."],
+          "Choral count.", "Use a number line.", "Writing 17. Response: “Jump 2.”", tools=[{"k": "numberline", "from": 10, "to": 20}]),
+    ],
+    "ido": [
+        N("In this problem we add kg weights.", "The scale is level, so the bag has the same mass as the weights: 18 kg.", ["Start with 10.", "Add 5, then 2, then 1.", "Write 18 kg."],
+          "Frame: “The bag is 18 kg.”", "Use 1 kg bags of rice.", "Missing a weight. Response: “Touch each weight.”",
+          say="“The scale is level. What does that tell us?”", tools=[SC(["teddy"], ["cube", "cube"])]),
+        N("In this problem we find the interval.", "The numbers go up in 2, and there is 1 mark between, so each mark is 1 kg.", ["Find 10 and 12.", "Each mark is 1.", "Write 12 kg."],
+          "Frame: “Each mark is 1 kg.”", "Trace the marks.", "Writing 6 (counting numbers). Response: “Read the number at the pointer.”",
+          say="“What is each mark worth?”", tools=[DL(12)]),
+        N("In this problem the pointer is between numbers.", "Halfway between 14 and 16 is 15.", ["Find 14 and 16.", "The pointer is halfway.", "Write 15 kg."],
+          "Frame: “Halfway between 14 and 16 is 15.”", "Use a number line from 14 to 16.", "Writing 14. Response: “Is it on 14 or past it?”", tools=[DL(15)]),
+    ],
+    "wedo": [
+        N("In this problem we add 3 kg weights.", "5 + 2 + 1 = 8.", ["Add 5 + 2.", "Add 1.", "Write 8 kg."], "Partner touches each weight.",
+          "Use cubes for kilograms.", "Writing 7. Response: “Did you add the 1 kg?”", tools=[SC(["teddy"], ["cube"])]),
+        N("In this problem we count in 10s.", "The jumps are 10: 20, 30, 40, 50, 60.", ["Find the jump: 10.", "Write 40.", "Write 60."],
+          "Choral count in 10s.", "Use ten rods.", "Writing 31. Response: “Each jump is 10.”", tools=[{"k": "numberline", "from": 0, "to": 60}]),
+        N("In this problem the scale counts in 10s.", "The pointer is on 30.", ["Find 0.", "Count 10, 20, 30.", "Write 30 kg."],
+          "Frame: “The mass is 30 kg.”", "Trace the numbers.", "Writing 3. Response: “Read the number.”", tools=[DL(30, 50, 10)]),
+        N("In this problem we check Tiny.", "A kilogram is much heavier than a gram.", ["Think of a clip and a bag of rice.", "Circle False."],
+          "Frame: “False. 1 kg is heavier.”", "Hold a clip and a 1 kg bag.", "Agreeing with Tiny. Response: “Feel them both.”", tools=[{"k": "compare", "a": 1, "b": 1000}]),
+    ],
+    "youdo": [
+        N("In this problem we add 2 weights.", "10 + 2 = 12.", ["Add the weights.", "Write 12 kg."], "Frame: “The bucket is 12 kg.”",
+          "Use a ten rod and 2 cubes.", "Writing 10. Response: “Add every weight.”", tell="“Add every weight. Write kg.”", tools=[SC(["cup"], ["cube"])]),
+        N("In this problem the pointer is on a number.", "The pointer is on 8.", ["Find the pointer.", "Write 8 kg."], "Frame: “The mass is 8 kg.”",
+          "Trace the pointer.", "Writing 4 (count of numbers). Response: “Read the number.”", tell="“Read the number the pointer is on.”", tools=[DL(8)]),
+        N("In this problem we choose the unit.", "A child is heavy, so we use kilograms. A clip and a pencil are light: grams.", ["Think: heavy or light?", "Heavy: kilograms.", "Circle c."],
+          "Frame: “A child is heavy.”", "Show the 3 real things or pictures.", "Circling the pencil. Response: “Is a pencil heavy?”", tell="“Heavy things: kilograms.”"),
+        N("In this problem we count the marks.", "Past 16, 1 mark: 17.", ["Find 16.", "Count 1 mark.", "Write 17 kg."], "Frame: “Each mark is 1 kg.”",
+          "Cover the rest of the dial.", "Writing 18. Response: “Is it on 18?”", tell="“Each mark is 1 kg.”", tools=[DL(17)]),
+        N("In this problem we count in 2s.", "10, 12, 14, 16, 18.", ["Find the jump: 2.", "Write 14.", "Write 18."], "Choral count in 2s.",
+          "Use a number line.", "Writing 13. Response: “Jump 2.”", tell="“Find the jump first.”", tools=[{"k": "numberline", "from": 10, "to": 20}]),
+        N("In this problem the scale counts in 10s.", "The pointer is on 40, so 40 kg.", ["Count 10, 20, 30, 40.", "Circle b."], "Frame: “The mass is 40 kg.”",
+          "Trace the numbers.", "Circling 4 kg. Response: “Read the whole number.”", tell="“Read the number on the scale.”", tools=[DL(40, 50, 10)]),
+        N("In this problem we make 9 kg 2 ways.", "Different weights can make the same mass: 5 + 2 + 2 or 5 + 2 + 1 + 1.", ["Start with 5.", "Add weights to make 9.", "Try another way."],
+          "Frame: “5 and 2 and 2 make 9.”", "Give cubes: 5, 2 and 1 sticks.", "Using 3 + 6. Response: “Use only 5, 2 and 1.”",
+          tell="“Start with 5 kg.”", reveals="Totals in different ways. Skip if overloaded.", tools=[SC(["teddy"], ["cube"])]),
+        N("In this problem we explain why.", "A dog is heavy, so we would need too many gram weights. Kilograms are bigger.", ["Think: heavy.", "Write heavy.", "Write gram."],
+          "Frame: “A dog is very heavy.”", "Show a pile of gram weights.", "Writing “dog”. Response: “Is a dog heavy or light?”",
+          tell="“Think: heavy or light?”", reveals="Explains why a bigger unit. Skip if overloaded."),
+    ],
+    "exit": [
+        N("In this problem we read a dial.", "The pointer is on 6.", ["Find the pointer.", "Write 6 kg."], "Read the question aloud.",
+          "Read aloud; no prompting.", "Writing 3. Note it.", reveals="Reads a kg scale."),
+        N("In this problem we add 2 weights.", "2 + 1 = 3.", ["Add.", "Write 3 kg."], "Read the question aloud.",
+          "Read aloud.", "Writing 2. Note it.", reveals="Totals kg weights."),
+    ],
+})

@@ -25,10 +25,10 @@ L = dict(
     ican="I can count tens and ones and write the number.",
     ccss="1.NBT.B.2",
     wrm="WRM Year 2 · Autumn Block 1 · Step 3",
-    warm_domains=["Add", "Length", "Place value", "Add"],
+    warm_domains=["Add", "Length", "Place value", "Counting"],
     warm=[],
     prereq=[
-        dict(q=f'How many?<div class="vis">{svg.ten_frame(10)}</div>' + eq("{S}"), a="10 (one ten)", slide="How many? Is it one ten?"),
+        dict(q=f'Count the counters.<div class="vis">{svg.ten_frame(10)}</div>' + eq("{S}"), a="10 (one ten)", slide="How many? Is it one ten?"),
         dict(q='Count in tens.' + eq("10, 20, 30, {S}, {S}"), a="40, 50", slide="10, 20, 30, ___, ___"),
         dict(q=f'Circle the ten.<div class="vis">{svg.side_by_side(svg.cube(s=26), svg.rod(10, 14), gap=40)}</div>', a="the rod", slide="Circle the ten: the rod or the cube?"),
     ],
@@ -39,36 +39,36 @@ L = dict(
         stem="There are ___ tens and ___ ones. The number is ___.",
     ),
     ido=[
-        dict(prompt="What number is shown?", svg=tfn(32, cell=30, per=4), work=TO, a="3 tens 2 ones · 32",
+        dict(prompt="Write the number.", svg=tfn(32, cell=30, per=4), work=TO, a="3 tens 2 ones · 32",
              notes="DO: Point to each full ten frame. SAY: 'A full ten frame is one ten. 10, 20, 30.' Then count on the ones: 31, 32. SAY: 'There are 3 tens and 2 ones. The number is 32.'"),
-        dict(prompt="What number is shown?", svg=B10(4, 7), work=TO, a="4 tens 7 ones · 47",
+        dict(prompt="Write the number.", svg=B10(4, 7), work=TO, a="4 tens 7 ones · 47",
              notes="DO: Touch each rod: 10, 20, 30, 40. Then the cubes: 41 ... 47. SAY: 'Tens first, then ones.' Write 47, tens digit first. Watch for 74."),
     ],
     wedo=[
-        dict(prompt="What number is shown?", svg=tfn(37, cell=30, per=4), work=TO, a="3 tens 7 ones · 37",
+        dict(prompt="Write the number.", svg=tfn(37, cell=30, per=4), work=TO, a="3 tens 7 ones · 37",
              notes="ASK: 'How many full ten frames?' Choral: 10, 20, 30. Then count on the ones. Partners say the stem together."),
-        dict(prompt="What number is shown?", svg=B10(4, 8), work=TO, a="4 tens 8 ones · 48",
+        dict(prompt="Write the number.", svg=B10(4, 8), work=TO, a="4 tens 8 ones · 48",
              notes="ASK: 'Where can you see a ten?' Students point to a rod. Count rods in tens, then cubes in ones."),
-        dict(prompt="How many straws?", svg=bundles(3, loose=6, s=0.85), work=TO, a="3 tens 6 ones · 36",
+        dict(prompt="Count the straws.", svg=bundles(3, loose=6, s=0.85), work=TO, a="3 tens 6 ones · 36",
              notes="SAY: 'Each bundle has 10 straws. We do not untie it.' Count 10, 20, 30, then 31 ... 36. Watch for counting each bundle as 1."),
-        dict(prompt="How many straws?", svg=bundles(5, loose=2, s=0.8), work=TO, a="5 tens 2 ones · 52",
+        dict(prompt="Count the straws.", svg=bundles(5, loose=2, s=0.8), work=TO, a="5 tens 2 ones · 52",
              notes="ASK: 'Do we count each straw? Or count in tens?' Cold call one student to say the stem."),
     ],
     youdo=[
-        dict(stars=1, prompt="How many straws?", svg=bundles(6, loose=0, s=0.8, per=6), work=TO, a="6 tens 0 ones · 60"),
-        dict(stars=1, prompt="What number is shown?", svg=B10(7, 2), work=TO, a="7 tens 2 ones · 72"),
-        dict(stars=1, prompt="What number is shown?", svg=B10(3, 4), work=TO, a="3 tens 4 ones · 34"),
-        dict(stars=2, prompt="What number is shown?", svg=B10(8, 3), work=TO, a="8 tens 3 ones · 83"),
-        dict(stars=2, prompt="How many straws?", svg=bundles(9, loose=4, s=0.7, per=5), work=TO, a="9 tens 4 ones · 94"),
+        dict(stars=1, prompt="Count the straws.", svg=bundles(6, loose=0, s=0.8, per=6), work=TO, a="6 tens 0 ones · 60"),
+        dict(stars=1, prompt="Write the number.", svg=B10(7, 2), work=TO, a="7 tens 2 ones · 72"),
+        dict(stars=1, prompt="Write the number.", svg=B10(3, 4), work=TO, a="3 tens 4 ones · 34"),
+        dict(stars=2, prompt="Write the number.", svg=B10(8, 3), work=TO, a="8 tens 3 ones · 83"),
+        dict(stars=2, prompt="Count the straws.", svg=bundles(9, loose=4, s=0.7, per=5), work=TO, a="9 tens 4 ones · 94"),
         dict(stars=2, prompt="Draw tens and ones to show 42.", work=DRAW, a="4 rods and 2 cubes"),
-        dict(stars=3, prompt="Tiny says there are 70 straws. Is Tiny right?", svg=bundles(2, loose=5, s=0.85), work=yes_no() + eq("The number is {B}."),
+        dict(stars=3, prompt="Tiny says there are 70 straws. Is Tiny right? Circle.", svg=bundles(2, loose=5, s=0.85), work=yes_no() + eq("The number is {B}."),
              a="No. 2 tens and 5 ones = 25 straws"),
         dict(stars=3, wide=True, work_grid=True, prompt="Jo needs 68 candles. Jo has 4 boxes of 10 candles. How many more candles does Jo need?",
              svg=bundles(4, loose=0, s=0.8), work=eq("Jo needs {B} more candles."),
              a="2 more tens and 8 more ones = 28 candles"),
     ],
     exit=[
-        dict(wide=True, prompt="What number is shown?", svg=B10(4, 5), work=TO, a="4 tens 5 ones · 45"),
+        dict(wide=True, prompt="Write the number.", svg=B10(4, 5), work=TO, a="4 tens 5 ones · 45"),
         dict(wide=True, prompt="Tiny says the number is 14. Find the number.", svg=B10(8, 6), work=eq("The number is {B}."), a="86 (8 tens and 6 ones)"),
     ],
 )
@@ -78,14 +78,14 @@ L["student_intro"] = "In this lesson we will count tens and ones. We will write 
 L["warm4"] = [
     W(calc("7 + 3"), "10", "7 + 3 = ___", "Add", "fluency", calc=True),
     W(f'Circle the <b>longer</b> line.<div class="vis">{svg.two_lines(True)}</div>', "the top line", "Circle the longer line.", "Length", "last term"),
-    W(f'Count on. What comes after 49?{picks(410, 50, 40)}', "50", "47, 48, 49 ... What comes after 49?", "Place value", "last month"),
-    W(calc("36 + 10"), "46", "36 + 10 = ___", "Add", "last week", calc=True),
+    W(f'Circle the number after 49.{picks(410, 50, 40)}', "50", "47, 48, 49 ... What comes after 49?", "Place value", "last month"),
+    W('Count in 5s.' + eq("10, 15, {S}"), "20", "Count in 5s: 10, 15, ___", "Counting", "last week"),
 ]
 
 L["guide_src"] = "Guide D · WRM Y2 · Autumn · Block 1 · Step 3 · Recognise tens and ones"
 L["guide_url"] = "https://drive.google.com/file/d/1jux8bvrBt2vrl4-GgAJuokyju-T1PfZC/view"
 L["guide"] = dict(_ls.G1["guide"])
-L["guide"]["Warm-up"] = """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add (fluency), length, count on, add 10.</p>"""
+L["guide"]["Warm-up"] = """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add (fluency), length (last term), count on (last month), count in 5s (last week).</p>"""
 L["guide"]["Check"] = """<h4>Prerequisite check</h4><ul><li>A full ten frame is one ten: “How many? How do you know it is ten?”</li><li>Count in tens.</li><li>Find a ten: the rod, not the cube.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot see a full ten frame or a rod as one ten, stop. Compare a ten frame (counters lift out) with a rod (cannot be split) so “ten” becomes one unit.</div>"""
 L["guide"]["Learn"] = """<h4>Teach 3 words only</h4><ul><li><b>ten</b> = 10 ones together</li><li><b>ones</b> = single ones</li><li><b>digit</b> = 0 to 9, one symbol in a number</li></ul>
@@ -181,3 +181,71 @@ guides(L, "exit", [
     _gd(intro="In this problem we check Tiny's number.", steps=["Count the rods: 80.", "Count on: 86."], point="Value, not the number of pieces.",
         reveals="86. Students who write 14 count pieces.", ell="Read aloud.", tier2="Read aloud.", watch="Writing 14. Note it for tomorrow."),
 ])
+
+
+# ---------------------------------------------------------------- 26 Nov: support cards, warm-up guides
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def S_to(t, o, kind="rods"):
+    """support card: build t tens and o ones, count the tens in 10s, then count on the ones."""
+    n = 10 * t + o
+    thing = {"rods": ("ten rods", "one cubes"), "frames": ("full ten frames", "counters on the last frame"), "straws": ("bundles of 10 straws", "loose straws")}[kind]
+    tens = ", ".join(str(10 * i) for i in range(1, t + 1))
+    on = f"Count on the ones: {n - o + 1} ... {n}." if o > 1 else (f"Count on the one: {n}." if o == 1 else "There are no ones: 0 ones.")
+    return S([f"Build {n}: {t} {thing[0]} and {o} {thing[1]}.", f"Touch each ten and count in tens: {tens}.", on, f"Put the tens under T and the ones under O on a chart."],
+             [f"Draw {t} long sticks and {o} small squares.", f"Write {10 * t} under the sticks and {o} under the squares.", f"Write {n}: tens digit {t}, ones digit {o}."],
+             f"“Each ten is worth 10, so we count them in 10s. {t} tens and {o} ones is {n}.”",
+             [BU(t, o), {"k": "pvchart", "cols": ["T", "O"], "digits": n}, {"k": "tenframe", "count": min(n, 10)} if n <= 20 else HS(n)])
+
+
+SUPPORT = {
+    "prereq": [
+        S(["Fill a ten frame with counters.", "Count them: 10.", "No gaps: a full frame is 1 ten."], ["Draw a ten frame.", "Draw a dot in every square.", "Write 10."],
+          "“A full frame always holds 10, so we can say ten at once.”", [{"k": "tenframe", "count": 10}]),
+        S(["Lay out bundles of 10 straws one at a time.", "Count 10, 20, 30, 40, 50."], ["Draw a number line 0 to 60.", "Draw jumps of 10.", "Write 40 and 50."],
+          "“Each bundle adds 1 ten.”", [{"k": "hundred", "end": 100, "multiples": 10}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "jumps": [[30, 40, "+10"], [40, 50, "+10"]]}]),
+        S(["Lay 10 cubes next to a rod.", "Same length: the rod is 10 cubes.", "Hold up the rod: “one ten”."], ["Draw a rod with 10 squares.", "Draw 1 cube.", "Circle the rod."],
+          "“The rod is 10 cubes joined, so it is worth 10.”", [{"k": "rod"}, {"k": "cube"}, BU(1, 0)]),
+    ],
+    "ido": [S_to(3, 2, "frames"), S_to(4, 7)],
+    "wedo": [S_to(3, 7, "frames"), S_to(4, 8), S_to(3, 6, "straws"), S_to(5, 2, "straws")],
+    "youdo": [S_to(6, 0, "straws"), S_to(7, 2), S_to(3, 4), S_to(8, 3), S_to(9, 4, "straws"), S_to(4, 2),
+              S(["Build Tiny's picture: 2 bundles and 5 straws.", "Count the bundles in tens: 10, 20.", "Count on: 21 ... 25.", "25 is not 70."],
+                ["Draw 2 sticks and 5 dots.", "Write 20 + 5 = 25."], "“Each bundle is worth 10. 2 tens and 5 ones is 25.”", [BU(2, 5), {"k": "pvchart", "cols": ["T", "O"], "digits": 25}]),
+              S(["Build 68: 6 rods and 8 cubes.", "Cover 4 rods: Jo has these.", "Count what is left: 2 rods and 8 cubes, 28."],
+                ["Draw a bar of 68.", "Split it: 40 and ?.", "Count on from 40 to 68: 2 tens and 8 ones."], "“Jo has 4 tens. 68 needs 6 tens and 8 ones. 2 tens and 8 ones more.”",
+                [BU(6, 8), {"k": "barmodel", "mode": "partwhole", "whole": 68, "parts": [40, "?"], "answer": 28}, {"k": "numberline", "from": 40, "to": 70, "jumps": [[40, 60, "+20"], [60, 68, "+8"]]}])],
+    "exit": [S_to(4, 5), S_to(8, 6)],
+}
+for _sec, _lst in SUPPORT.items():
+    assert len(_lst) == len(L[_sec]), (_sec, len(_lst), len(L[_sec]))
+    for _p, _s in zip(L[_sec], _lst):
+        _p["guide"] = _p["guide"] + _gd(support=_s)
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 7 and 3.", steps=["Start at 7.", "Count on 3: 8, 9, 10.", "Write 10."],
+        point="7 and 3 is a number bond to 10: they fill a ten frame.", ell="Frame: “7 and 3 is ___.”", tier2="Fill a ten frame: 7 red, 3 yellow.",
+        watch="Writing 9. Response: “Count on from 7.”", tools=[{"k": "tenframe", "count": 10}, {"k": "partwhole", "whole": 10, "parts": [7, 3]}],
+        support=S(["Put 7 red counters on a ten frame.", "Add 3 yellow counters.", "The frame is full: 10."], ["Draw a ten frame.", "Draw 7 dots and 3 crosses.", "Write 7 + 3 = 10."],
+                  "“7 and 3 fill the frame, so they make 10.”", [{"k": "tenframe", "count": 10}])),
+    _gd(intro="In this box we find the longer line.", steps=["Look where the lines start.", "Look where they end.", "Circle the longer line."],
+        point="Lines that start together: the one that goes further is longer.", ell="Frame: “The ___ line is longer.”", tier2="Lay 2 paper strips on the lines.",
+        watch="Circling the bottom line. Response: “Which one goes further?”",
+        tools=[{"k": "unitmeasure", "items": [{"name": "top", "len": 8, "color": "red"}, {"name": "bottom", "len": 5, "color": "blue"}]}],
+        support=S(["Lay 2 paper strips on the lines.", "Line up the starts.", "The strip that sticks out is longer."], ["Count squares along each line.", "More squares: longer."],
+                  "“Line up the starts, then look at the ends.”", [{"k": "unitmeasure", "items": [{"name": "top", "len": 8, "color": "red"}, {"name": "bottom", "len": 5, "color": "blue"}], "units": True}])),
+    _gd(intro="In this box we find the number after 49.", steps=["Say 47, 48, 49.", "The next number is 50.", "Circle 50."],
+        point="After 49 the ones are full: 9 ones and 1 more make a new ten, 50.", ell="Frame: “After 49 comes ___.”", tier2="Point along a hundred square.",
+        watch="Circling 410. Response: “Say it: forty-nine, then fifty.”", tools=[{"k": "numbertrack", "from": 46, "to": 51, "hide": [50]}],
+        support=S(["Build 49: 4 rods and 9 cubes.", "Add 1 cube: 10 cubes make a new rod.", "5 rods: 50."], ["Draw a number line 45 to 52.", "Jump 1 from 49.", "Write 50."],
+                  "“9 ones and 1 more is a new ten: 50.”", [BU(4, 9), {"k": "hundred", "end": 100, "shade": [49, 50]}])),
+    _gd(intro="In this box we count in 5s.", steps=["Say 5, 10, 15.", "5 more is 20.", "Write 20."],
+        point="Counting in 5s adds 5 each time: 15 and 5 more is 20.", ell="Frame: “After 15 comes ___ in 5s.”", tier2="Count hands of 5 fingers.",
+        watch="Writing 16. Response: “We jump 5 each time.”", tools=[{"k": "hundred", "multiples": 5, "window": [1, 30]}],
+        support=S(["Hold up 4 hands of 5 fingers (2 children).", "Count each hand: 5, 10, 15, 20."], ["Draw 4 rows of 5 dots.", "Count each row: 5, 10, 15, 20."],
+                  "“Each group is 5. 4 groups of 5 is 20.”", [{"k": "counters", "n": 20, "rows": 5}, {"k": "numberline", "from": 0, "to": 25, "jumps": [[15, 20, "+5"]]}])),
+]

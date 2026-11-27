@@ -48,7 +48,7 @@ WARM4 = [
     Wm(wq("Count in 10s.", trk([10, 20, 30, None, None], cell=64, h=60, fs=30)), "40, 50", "Count in 10s: 10, 20, 30, ___, ___", "Count in 10s", "last month"),
     Wm(wq("What part is shaded?", rect_parts([1, 1, 1, 1], shaded=(0, 1, 2), w=260, h=90)) + choices(["1 quarter", "3 quarters"]), "3 quarters",
        "What part is shaded: 1 quarter or 3 quarters?", "Fractions", "last week"),
-    calc("24 + 10 =", "34", "Add 10", "last term"),
+    calc("20 + 10 =", "30", "Add tens", "last term"),
 ]
 
 L = dict(
@@ -102,13 +102,13 @@ L = dict(
              multistep=True, work=True, a="60 dh (30 + 25 + 5)"),
     ],
     exit=[
-        dict(wide=True, prompt="How much money?", svg=C(10, 5, 10, 1, 10), work=big("{B} dh"), a="36 dh"),
+        dict(wide=True, prompt="How much money?", svg=C(10, 5, 25, 1, 10), work=big("{B} dh"), a="51 dh"),
         dict(wide=True, prompt="Circle the coin worth more. Explain.", svg=C(25, 5), work=choices(["5 dh", "25 dh"]) + fr("I know because ___."),
              a="25 dh: its value is more, size does not matter."),
     ],
 )
 L["student_intro"] = "In this lesson we will count coins. We count the value of each coin."
-finish_warm(L, WARM4, "Give cubes for box 1, a hundred square for box 2, a paper strip to fold for box 3 and base 10 for box 4.")
+finish_warm(L, WARM4, "Give cubes for box 1, a hundred square for box 2, a paper strip to fold for box 3 and ten rods for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y2 · Spring · Block 1 · Step 1 · Count money (pence, taught in dirhams)"
 L["guide_url"] = "https://drive.google.com/file/d/1_Qwlh2dPY9lkRC8W7NL_5rzbwiUJRfBB/view"
@@ -117,7 +117,7 @@ L["guide"] = guide(
     dnm="count the VALUE, not the number of coins. Order the coins, the most first, then count on.",
     model="Plain coins (1, 5, 10, 25, 50 dh) on a number track; count in 5s and 10s along it.",
     avoid="Riyal notes and mixed riyals and dirhams (next steps). Real coin designs.",
-    strands=["add within 20 (fluency)", "count in 10s (last month)", "fractions (last week)", "add 10 (last term)"],
+    strands=["add within 20 (fluency)", "count in 10s (last month)", "fractions (last week)", "add tens (last term)"],
     checks=["5, 10, 15, 20.", "A 10 dh coin is worth 10 dh.", "2, 4, 6, 8."],
     gate="if coin values are not secure, stop: run the TA pre-teach (name each coin and its value; how many 1 dh coins make 5 dh, 10 dh).",
     vocab=[("coin", "a round piece of money"), ("value", "how much it is worth"), ("dirham (dh)", "the coins we count")],
@@ -131,8 +131,8 @@ L["guide"] = guide(
     stuck="Give a number track: jump along it for each coin's value.",
     indep="Check every student's first ★ problem within 2 minutes. Keep coins and number tracks on the tables. Read each question aloud.",
     skip="Protect: same coins and mixed coins, the most first. Leave the column sum and the 2-step problem until counting is secure.",
-    exits=["36 dh: orders by value and counts on.", "25 dh: value, not size."],
-    show="Show 10, 5, 10, 1, 10 dh. “Tiny says 5 dh. Is Tiny right? How do you know?” (No: 36 dh, count the value.)",
+    exits=["51 dh: orders by value and counts on.", "25 dh: value, not size."],
+    show="Show 10, 10, 5, 1, 1 dh. “Tiny says 5 dh. Is Tiny right? How do you know?” (No: 27 dh, count the value.)",
     stems="“There are ___ coins of ___ dh.” “The total is ___ dh.” “I start with the coin worth the most.”",
     support="Plain coins, coin value cards, number tracks in 5s and 10s, a hundred square.",
 )
@@ -185,7 +185,7 @@ attach(L, {
           "Move coins into order first.", "Writing 4. Response: “Count the value.”", tell="“Start with the coin worth the most.”", tools=[CO(25, 10, 10, 1)]),
         N("In this problem the coins are written.", "50 + 25 = 75, then 85, 90, 95, 96.", ["50, 75.", "85, 90, 95.", "96."], "Read the list aloud.",
           "Tick each coin as you count.", "Missing a 5. Response: “Tick each one.”", tell="“Tick each coin as you count it.”", tools=[CO(50, 25, 10, 5, 5, 1)]),
-        N("In this problem we add in columns.", "Ones first: 5 + 6 = 11, write 1, carry 1 ten; tens: 2 + 3 + 1 = 6.", ["Ones: 5 + 6 = 11.", "Write 1, carry 1.", "Tens: 2 + 3 + 1 = 6.", "61 dh."],
+        N("In this problem we add in columns.", "Ones first: 5 + 6 = 11 ones = 1 ten and 1 one; write 1, exchange 10 ones for 1 ten; tens: 2 + 3 + 1 = 6.", ["Ones: 5 + 6 = 11.", "Write 1. Exchange 10 ones for 1 ten.", "Tens: 2 + 3 + 1 = 6.", "61 dh."],
           "Say “ones, tens”.", "Build with base 10.", "Writing 511. Response: “11 ones: 1 ten and 1 one.”", tell="“Start with the ones.”", tools=[{"k": "column", "op": "+", "a": 25, "b": 36}]),
         N("In this problem we compare 2 amounts.", "Sara 40 dh, Omar 41 dh: Omar has more, with the same number of coins.", ["Sara: 10, 20, 30, 40.", "Omar: 25, 35, 40, 41.", "Omar."],
           "Frame: “Omar has more because ___.”", "Count each row with real coins.", "Saying the same (4 coins each). Response: “Count the value.”",
@@ -195,10 +195,97 @@ attach(L, {
           tell="“Step 1: count. Step 2: add the new coin.”", reveals="Plans 2 steps. Skip if overloaded.", tools=[CO(10, 10, 10, 25, 5)]),
     ],
     "exit": [
-        N("In this problem we count mixed coins.", "36 dh.", ["Order the coins.", "Count on: 10, 20, 30, 35, 36."], "Read the question aloud.", "Read aloud; no prompting.",
+        N("In this problem we count mixed coins.", "Most first: 25, then 10s, 5, 1: 51 dh.", ["Order the coins: 25, 10, 10, 5, 1.", "Count on: 25, 35, 45, 50, 51."], "Read the question aloud.", "Read aloud; no prompting.",
           "Writing 5 (coins). Note it.", reveals="Orders by value and counts on."),
         N("In this problem we compare 2 coins.", "25 dh: its value is more.", ["Read the values.", "Circle 25 dh."], "Read the choices aloud.", "Read aloud.",
           "Circling 5 dh. Note it for tomorrow.", reveals="Value, not size."),
     ],
 })
 finish(L)
+
+# ---- 26 Nov: visual / concrete support card on every problem, warm-up guides, tools pre-loaded (def-only) ----
+from lessons import _gd  # noqa: E402
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, sups):
+    """rebuild each remembered note (defs._yb18.G) with its support card; give tools to notes that had none."""
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            kw = dict(p["guide"].kw)
+            kw["support"] = s
+            if not kw.get("tools"): kw["tools"] = s["tools"]
+            p["guide"] = gd(**kw)
+
+
+def JL(vals, top=None):
+    """a number line with one jump for each coin value, in order."""
+    js, a = [], 0
+    for v in vals:
+        js.append([a, a + v, f"+{v}"]); a += v
+    return {"k": "numberline", "from": 0, "to": top or (a + 9) // 10 * 10, "step": 5 if a > 20 else 1, "jumps": js}
+
+
+ORD = "Put the coins in a line, the coin worth the most first."
+add_support(L, {
+    "prereq": [
+        S(["Put out 4 coins of 5 dh.", "Touch each coin: 5, 10, 15, 20."], ["Draw jumps of 5 on a number line."], "“Each coin is 5 more. 20.”", [JL([5, 5, 5, 5])]),
+        S(["Put 10 coins of 1 dh next to a 10 dh coin.", "Count the 1 dh coins: 10."], ["Draw 1 coin and a bar of 10 ones beside it."], "“This coin is worth the same as 10 coins of 1 dh.”", [CO(10), CO(*[1] * 10)]),
+        S(["Put cubes in pairs.", "Touch each pair: 2, 4, 6, 8."], ["Draw jumps of 2 on a number line."], "“2 more each time: 8.”", [TR(0, 10, 2)]),
+    ],
+    "ido": [
+        S(["Put out 4 coins of 10 dh.", "Swap each coin for a ten rod.", "Count in 10s: 40."], ["Draw 4 jumps of 10 on a number line."], "“4 coins, but 40 dirhams.”", [CO(10, 10, 10, 10), JL([10] * 4)]),
+        S([ORD, "Count on: 10, 20, 30, 35, 36."], ["Draw jumps 10, 10, 10, 5, 1 on a number line."], "“Most first, then count on. 36 dh.”", [CO(10, 10, 10, 5, 1), JL([10, 10, 10, 5, 1])]),
+    ],
+    "wedo": [
+        S(["Put out 6 coins of 5 dh.", "Pair them: 2 coins of 5 make 10.", "3 pairs: 30."], ["Draw 6 jumps of 5 on a number line."], "“6 coins, but 30 dirhams.”", [CO(5, 5, 5, 5, 5, 5), JL([5] * 6)]),
+        S([ORD, "Count on: 50, 75, 85, 86."], ["Draw jumps 50, 25, 10, 1 on a number line to 90."], "“Start with 50. 86 dh.”", [CO(50, 25, 10, 1), JL([50, 25, 10, 1])]),
+        S(["Lay out real coins for the list.", ORD, "Count on: 25, 50, 60, 65, 66."], ["Draw jumps for each coin on a number line."], "“25 and 25 make 50. Then 60, 65, 66.”", [CO(25, 25, 10, 5, 1), JL([25, 25, 10, 5, 1])]),
+        S(["Lay out box A and box B.", "Count A: 10, 20, 30. Count B: 25, 35.", "Line up the totals with cubes: 35 is longer."], ["Draw a bar for A (30) and a bar for B (35)."],
+          "“More coins is not more money. B has 35 dh.”", [{"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 30}, {"label": "B", "value": 35}], "diff": "?", "unit": "dh"}, CO(10, 10, 10), CO(25, 10)]),
+    ],
+    "youdo": [
+        S(["Put out 5 coins of 10 dh.", "Count in 10s: 50."], ["Draw 5 jumps of 10."], "“5 coins of 10 dh: 50 dh.”", [CO(10, 10, 10, 10, 10), JL([10] * 5)]),
+        S(["Put out 4 coins of 5 dh.", "Count in 5s: 20."], ["Draw 4 jumps of 5."], "“4 coins of 5 dh: 20 dh.”", [CO(5, 5, 5, 5), JL([5] * 4)]),
+        S(["Match each coin to that many cubes: 5, 1, 25, 10.", "The tallest tower is 25."], ["Draw a bar for each value.", "Circle the longest bar."], "“Read the number. 25 dh is worth the most.”",
+          [CO(5, 1, 25, 10), {"k": "barmodel", "mode": "compare", "bars": [{"label": "25 dh", "value": 25}, {"label": "10 dh", "value": 10}], "unit": "dh"}]),
+        S([ORD, "Count on: 25, 35, 45, 46."], ["Draw jumps 25, 10, 10, 1."], "“Start with 25. 46 dh.”", [CO(25, 10, 10, 1), JL([25, 10, 10, 1])]),
+        S(["Lay out coins for the list.", "Tick each one as you count.", "50, 75, 85, 90, 95, 96."], ["Draw jumps for each coin."], "“96 dh.”", [CO(50, 25, 10, 5, 5, 1), JL([50, 25, 10, 5, 5, 1], 100)]),
+        S(["Build 25 and 36 with ten rods and cubes.", "Put the ones together: 11.", "Exchange 10 ones for 1 ten.", "Count: 6 tens and 1 one."], ["Draw tens as sticks and ones as dots.", "Ring 10 ones: 1 new ten."],
+          "“11 ones is 1 ten and 1 one. 61 dh.”", [{"k": "column", "op": "+", "a": 25, "b": 36}, {"k": "bundles", "tens": 5, "ones": 11}]),
+        S(["Count Sara's coins: 40. Count Omar's: 25, 35, 40, 41.", "Build both with cubes and compare."], ["Draw a bar for 40 and a bar for 41."], "“Same number of coins. Omar has 1 dh more.”",
+          [CO(10, 10, 10, 10), CO(25, 10, 5, 1), {"k": "barmodel", "mode": "compare", "bars": [{"label": "Sara", "value": 40}, {"label": "Omar", "value": 41}], "diff": "?", "unit": "dh"}]),
+        S(["Lay 3 coins of 10 dh and 1 of 25 dh: 55.", "Add the 5 dh coin.", "Count: 60."], ["Draw jumps 10, 10, 10, 25, then 5."], "“Step 1: 55 dh. Step 2: 55 and 5 is 60 dh.”", [CO(10, 10, 10, 25, 5), JL([10, 10, 10, 25, 5])]),
+    ],
+    "exit": [
+        S([ORD, "Count on: 25, 35, 45, 50, 51."], ["Draw jumps 25, 10, 10, 5, 1."], "“Start with 25. 51 dh.”", [CO(25, 10, 10, 5, 1), JL([25, 10, 10, 5, 1])]),
+        S(["Match 5 dh to 5 cubes and 25 dh to 25 cubes.", "Compare the towers."], ["Draw a bar of 5 and a bar of 25."], "“25 dh is worth more. Size does not matter.”", [CO(25, 5)]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we add 7 and 8.", steps=["Start at 8.", "Make 10: 8 + 2.", "Add the 5 left: 15."],
+        point="8 needs 2 to make 10, so we split 7 into 2 and 5: 10 + 5 = 15.", ell="Frame: “7 + 8 = 15.”", tier2="Give 2 ten frames and counters.",
+        watch="Writing 14. Response: “Make 10 first.”", tools=[{"k": "tenframe", "count": 8, "count2": 7}],
+        support=S(["Put 8 counters in a ten frame.", "Add 7: 2 fill the frame, 5 go in the next."], ["Draw 2 ten frames with 8 and 7 dots."], "“8 and 2 make 10. 10 and 5 make 15.”",
+                  [{"k": "tenframe", "count": 8, "count2": 7}])),
+    _gd(intro="In this box we count in 10s.", steps=["Read 10, 20, 30.", "Add 10: 40.", "Add 10: 50."],
+        point="Each ten rod is 10 more, so the tens digit goes up by 1 and the ones stay 0.", ell="Choral: “forty, fifty”.", tier2="Give ten rods.",
+        watch="Writing 31. Response: “Add 10, not 1.”", tools=[{"k": "numberline", "from": 0, "to": 50, "step": 10, "jumps": [[30, 40, "+10"], [40, 50, "+10"]]}],
+        support=S(["Lay 5 ten rods in a row.", "Count in 10s: 10, 20, 30, 40, 50."], ["Draw 5 long sticks."], "“30, then 40, then 50.”", [{"k": "bundles", "tens": 5, "ones": 0}])),
+    _gd(intro="In this box we name the shaded part.", steps=["Count the equal parts: 4.", "Count the shaded parts: 3.", "Circle 3 quarters."],
+        point="The whole has 4 equal parts, so each is a quarter; 3 are shaded, so 3 quarters.", ell="Frame: “3 quarters are shaded.”", tier2="Fold a paper strip into 4.",
+        watch="Circling 1 quarter. Response: “How many parts are shaded?”", tools=[{"k": "fractionbar", "den": 4, "shaded": 3}],
+        support=S(["Fold a paper strip in half, then in half again: 4 parts.", "Color 3 parts."], ["Draw a bar of 4 equal parts.", "Shade 3."], "“4 equal parts. 3 are shaded: 3 quarters.”",
+                  [{"k": "fractionbar", "den": 4, "shaded": 3}])),
+    _gd(intro="In this box we add tens: 20 + 10.", steps=["Show 2 tens.", "Add 1 ten.", "3 tens is 30."],
+        point="2 tens and 1 ten make 3 tens, like 2 + 1 = 3, so 20 + 10 = 30.", ell="Frame: “2 tens and 1 ten make 3 tens.”", tier2="Give 3 ten rods.",
+        watch="Writing 21. Response: “We add a whole ten.”", tools=[{"k": "bundles", "tens": 2, "ones": 0}],
+        support=S(["Put out 2 ten rods.", "Add 1 ten rod.", "Count in tens: 30."], ["Draw 2 sticks and 1 stick."], "“2 tens and 1 ten: 30.”", [{"k": "bundles", "tens": 3, "ones": 0}])),
+]

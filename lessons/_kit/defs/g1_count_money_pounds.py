@@ -35,7 +35,7 @@ WARM4 = [
     Wm(wq("Circle the shape with 3 quarters shaded.", labeled([square_grid(2, 2, shaded=(0, 1, 2), s=100), square_grid(2, 2, shaded=(0,), s=100)], gap=40))
        + choices(["A", "B"]), "A", "Which shape has 3 quarters shaded?", "Fractions", "last week"),
     Wm(wq("Count in 10s.", trk([40, 50, 60, None, None], cell=64, h=60, fs=30)), "70, 80", "Count in 10s: 40, 50, 60, ___, ___", "Count in 10s", "last month"),
-    calc("47 + 10 =", "57", "Add 10", "last term"),
+    calc("40 + 10 =", "50", "Add tens", "last term"),
 ]
 
 L = dict(
@@ -88,13 +88,13 @@ L = dict(
              multistep=True, work=True, a="QR 85 (20 + 15 + 50)"),
     ],
     exit=[
-        dict(wide=True, prompt="How much money?", svg=Q(10, 1, 10, 5, 10), work=big("QR {B}"), a="QR 36"),
-        dict(wide=True, prompt="Who has more money? Explain.", svg=named_rows([("A", Q(5, 5, 5, 1)), ("B", Q(10, 1))], fs=30, lw=50, gap=24),
-             work=choices(["A", "B"]) + fr("I know because ___."), a="A (QR 16). B has QR 11."),
+        dict(wide=True, prompt="How much money?", svg=Q(10, 5, 10, 1, 5), work=big("QR {B}"), a="QR 31"),
+        dict(wide=True, prompt="Who has more money? Explain.", svg=named_rows([("A", Q(5, 5, 1, 1)), ("B", Q(10, 1))], fs=30, lw=50, gap=24),
+             work=choices(["A", "B"]) + fr("I know because ___."), a="A (QR 12). B has QR 11."),
     ],
 )
 L["student_intro"] = "In this lesson we will count riyal notes. We count the value of each note."
-finish_warm(L, WARM4, "Give cubes for box 1, a paper square to fold for box 2, a hundred square for box 3 and base 10 for box 4.")
+finish_warm(L, WARM4, "Give cubes for box 1, a paper square to fold for box 2, a hundred square for box 3 and ten rods for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y2 · Spring · Block 1 · Step 2 · Count money (pounds, taught in riyals)"
 L["guide_url"] = "https://drive.google.com/file/d/1-EzOv34a_VZ8azZKojnBSsNgOwB2BIPs/view"
@@ -103,7 +103,7 @@ L["guide"] = guide(
     dnm="count the VALUE, not the number of notes, and always write QR. Riyals are notes; dirhams are coins.",
     model="Plain riyal notes (QR 1, 5, 10, 50) on a number track; count in 1s, 5s and 10s along it.",
     avoid="Mixing riyals and dirhams in one total (next step). Totals over QR 100. Real note designs.",
-    strands=["subtract within 20 (fluency)", "fractions (last week)", "count in 10s (last month)", "add 10 (last term)"],
+    strands=["subtract within 20 (fluency)", "fractions (last week)", "count in 10s (last month)", "add tens (last term)"],
     checks=["10, 20, 30, 40.", "A QR 5 note is worth 5 riyals.", "5, 10, 15, 20."],
     gate="if students cannot name each note and its value, or count in 5s and 10s, stop: run the TA pre-teach (build number tracks, name each note).",
     vocab=[("note", "paper money"), ("riyal (QR)", "QR 5 means 5 riyals"), ("total", "all the money together")],
@@ -117,8 +117,8 @@ L["guide"] = guide(
     stuck="Give a number track: jump along it for each note's value.",
     indep="Check every student's first ★ problem within 2 minutes. Keep plain notes and number tracks on the tables. Read each question aloud.",
     skip="Protect: same notes and mixed notes, the most first. Leave the column sum and the 2-step problem until counting is secure.",
-    exits=["QR 36: orders by value, counts on, writes QR.", "A: QR 16 is more than QR 11; value, not the type of note."],
-    show="Show QR 10, 1, 10, 5, 10. “Tiny says 36 dh. Is Tiny right?” (The number is right, but notes are riyals: QR 36.)",
+    exits=["QR 31: orders by value, counts on, writes QR.", "A: QR 12 is more than QR 11; value, not the type of note."],
+    show="Show QR 10, 5, 1, 1. “Tiny says 17 dh. Is Tiny right?” (The number is right, but notes are riyals: QR 17.)",
     stems="“There are ___ notes of QR ___.” “The total is QR ___.” “I start with the note worth the most.”",
     support="Plain riyal notes, value cards, number tracks in 5s and 10s, a hundred square.",
 )
@@ -171,7 +171,7 @@ attach(L, {
           "Frame: “I start with QR 10.”", "Move notes into order first.", "Writing QR 5 (5 notes). Response: “Count the value.”", tell="“Start with the note worth the most.”", tools=[CO(10, 10, 5, 1, 1)]),
         N("In this problem the notes are written.", "50, 60, 70, 80, 85.", ["Start at 50.", "60, 70, 80.", "85."], "Read the list aloud.",
           "Tick each note as you count.", "Missing a QR 10. Response: “Tick each one.”", tell="“Tick each note as you count it.”", tools=[CO(50, 10, 10, 10, 5)]),
-        N("In this problem we add in columns.", "Ones: 5 + 8 = 13, write 3, carry 1 ten; tens: 4 + 3 + 1 = 8.", ["Ones: 5 + 8 = 13.", "Write 3, carry 1.", "Tens: 4 + 3 + 1 = 8.", "QR 83."],
+        N("In this problem we add in columns.", "Ones: 5 + 8 = 13 ones = 1 ten and 3 ones; write 3, exchange 10 ones for 1 ten; tens: 4 + 3 + 1 = 8.", ["Ones: 5 + 8 = 13.", "Write 3. Exchange 10 ones for 1 ten.", "Tens: 4 + 3 + 1 = 8.", "QR 83."],
           "Say “ones, tens”.", "Build with base 10.", "Writing 713. Response: “13 ones: 1 ten and 3 ones.”", tell="“Start with the ones.”", tools=[{"k": "column", "op": "+", "a": 45, "b": 38}]),
         N("In this problem we compare 2 amounts.", "Sara QR 16, Omar QR 15: Sara has more, though Omar has a QR 10 note.", ["Sara: 5, 10, 15, 16.", "Omar: 10, 15.", "Sara."],
           "Frame: “Sara has more because ___.”", "Count each row with real notes.", "Saying Omar (biggest note). Response: “Count all the notes.”",
@@ -181,10 +181,98 @@ attach(L, {
           tell="“Step 1: count. Step 2: add QR 50.”", reveals="Plans 2 steps. Skip if overloaded.", tools=[CO(10, 10, 5, 5, 5, 50)]),
     ],
     "exit": [
-        N("In this problem we count mixed notes.", "QR 36.", ["Order the notes.", "Count on: 10, 20, 30, 35, 36."], "Read the question aloud.", "Read aloud; no prompting.",
+        N("In this problem we count mixed notes.", "Most first: 10, 20, 25, 30, 31. QR 31.", ["Order the notes: 10, 10, 5, 5, 1.", "Count on: 10, 20, 25, 30, 31."], "Read the question aloud.", "Read aloud; no prompting.",
           "Writing 5 (notes) or dh. Note it.", reveals="Orders by value, counts on, writes QR."),
-        N("In this problem we compare 2 sets.", "A is QR 16, B is QR 11: A.", ["Count A, count B.", "Circle A."], "Read the choices aloud.", "Read aloud.",
+        N("In this problem we compare 2 sets.", "A is QR 12, B is QR 11: A.", ["Count A, count B.", "Circle A."], "Read the choices aloud.", "Read aloud.",
           "Circling B (has a QR 10). Note it for tomorrow.", reveals="Value, not the type of note."),
     ],
 })
 finish(L)
+
+# ---- 26 Nov: visual / concrete support card on every problem, warm-up guides, tools pre-loaded (def-only) ----
+from lessons import _gd  # noqa: E402
+
+
+def S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def add_support(L, sups):
+    """rebuild each remembered note (defs._yb18.G) with its support card; give tools to notes that had none."""
+    for sec, lst in sups.items():
+        assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+        for p, s in zip(L[sec], lst):
+            kw = dict(p["guide"].kw)
+            kw["support"] = s
+            if not kw.get("tools"): kw["tools"] = s["tools"]
+            p["guide"] = gd(**kw)
+
+
+def JL(vals, top=None):
+    """a number line with one jump for each note value, in order."""
+    js, a = [], 0
+    for v in vals:
+        js.append([a, a + v, f"+{v}"]); a += v
+    return {"k": "numberline", "from": 0, "to": top or (a + 9) // 10 * 10, "step": 5 if a > 20 else 1, "jumps": js}
+
+
+ORD = "Put the notes in a line, the note worth the most first."
+BM = lambda *bars: {"k": "barmodel", "mode": "compare", "bars": [{"label": a, "value": b} for a, b in bars], "diff": "?", "unit": "riyals"}
+add_support(L, {
+    "prereq": [
+        S(["Lay 4 ten rods in a row.", "Count in 10s: 10, 20, 30, 40."], ["Draw 4 jumps of 10."], "“30 and 10 more is 40.”", [JL([10] * 4)]),
+        S(["Lay 5 notes of QR 1 on a QR 5 note.", "Count them: 5."], ["Draw a QR 5 note and 5 small QR 1 notes under it."], "“QR 5 is worth 5 riyals.”", [CO(5), CO(1, 1, 1, 1, 1)]),
+        S(["Put out 4 groups of 5 cubes.", "Count in 5s: 5, 10, 15, 20."], ["Draw 4 jumps of 5."], "“15 and 5 more is 20.”", [JL([5] * 4)]),
+    ],
+    "ido": [
+        S(["Put out 4 notes of QR 5.", "Put 5 cubes on each note.", "Count in 5s: 20."], ["Draw 4 jumps of 5 on a number line."], "“4 notes, but 20 riyals.”", [CO(5, 5, 5, 5), JL([5] * 4)]),
+        S([ORD, "Count on: 10, 20, 30, 35, 36."], ["Draw jumps 10, 10, 10, 5, 1."], "“Most first, then count on. QR 36.”", [CO(10, 10, 10, 5, 1), JL([10, 10, 10, 5, 1])]),
+    ],
+    "wedo": [
+        S(["Put out 3 notes of QR 10.", "Swap each note for a ten rod.", "Count in 10s: 30."], ["Draw 3 jumps of 10."], "“3 notes of QR 10: QR 30.”", [CO(10, 10, 10), JL([10] * 3)]),
+        S([ORD, "Count on: 50, 60, 70, 75, 76, 77."], ["Draw jumps 50, 10, 10, 5, 1, 1."], "“Start with 50. QR 77.”", [CO(50, 10, 10, 5, 1, 1), JL([50, 10, 10, 5, 1, 1], 80)]),
+        S(["Lay out notes for the list.", "Tick each one: 50, 60, 65, 70, 71."], ["Draw a jump for each note."], "“QR 71.”", [CO(50, 10, 5, 5, 1), JL([50, 10, 5, 5, 1], 80)]),
+        S(["Lay out A and B.", "Swap 2 notes of QR 5 for 1 note of QR 10.", "A becomes 2 notes of QR 10, like B."], ["Draw a bar for A (20) and a bar for B (20)."], "“2 fives make 10. Both are QR 20.”",
+          [CO(5, 5, 5, 5), CO(10, 10), BM(("A", 20), ("B", 20))]),
+    ],
+    "youdo": [
+        S(["Put out 5 notes of QR 10.", "Count in 10s: 50."], ["Draw 5 jumps of 10."], "“QR 50.”", [CO(10, 10, 10, 10, 10), JL([10] * 5)]),
+        S(["Put out 3 notes of QR 5.", "Count in 5s: 15."], ["Draw 3 jumps of 5."], "“QR 15.”", [CO(5, 5, 5), JL([5] * 3)]),
+        S(["Match each note to a value card.", "Put the cards in order.", "The last card is 50."], ["Draw a bar for each value.", "Circle the longest bar."], "“QR 50 is worth the most.”", [CO(5, 50, 10, 1)]),
+        S([ORD, "Count on: 10, 20, 25, 26, 27."], ["Draw jumps 10, 10, 5, 1, 1."], "“QR 27.”", [CO(10, 10, 5, 1, 1), JL([10, 10, 5, 1, 1])]),
+        S(["Lay out notes for the list.", "Tick each one: 50, 60, 70, 80, 85."], ["Draw a jump for each note."], "“QR 85.”", [CO(50, 10, 10, 10, 5), JL([50, 10, 10, 10, 5], 90)]),
+        S(["Build 45 and 38 with ten rods and cubes.", "Put the ones together: 13.", "Exchange 10 ones for 1 ten.", "Count: 8 tens and 3 ones."], ["Draw tens as sticks and ones as dots.", "Ring 10 ones: 1 new ten."],
+          "“13 ones is 1 ten and 3 ones. QR 83.”", [{"k": "column", "op": "+", "a": 45, "b": 38}, {"k": "bundles", "tens": 7, "ones": 13}]),
+        S(["Count Sara's notes: 5, 10, 15, 16.", "Count Omar's notes: 10, 15.", "Compare: 16 is more."], ["Draw a bar for 16 and a bar for 15."], "“Omar has the QR 10 note, but Sara has more money.”",
+          [CO(5, 5, 5, 1), CO(10, 5), BM(("Sara", 16), ("Omar", 15))]),
+        S(["Lay 2 notes of QR 10 and 3 notes of QR 5: QR 35.", "Add the QR 50 note.", "Count: 50, 85."], ["Draw a bar: 35 and 50.", "Count on from 50: 60, 70, 80, 85."],
+          "“Step 1: QR 35. Step 2: QR 35 + QR 50 = QR 85.”", [CO(10, 10, 5, 5, 5, 50), {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [35, 50], "unit": "riyals", "answer": 85}]),
+    ],
+    "exit": [
+        S([ORD, "Count on: 10, 20, 25, 30, 31."], ["Draw jumps 10, 10, 5, 5, 1."], "“QR 31.”", [CO(10, 10, 5, 5, 1), JL([10, 10, 5, 5, 1])]),
+        S(["Count A: 5, 10, 11, 12.", "Count B: 10, 11.", "Compare: 12 is more."], ["Draw a bar for 12 and a bar for 11."], "“A has QR 12. B has QR 11.”", [CO(5, 5, 1, 1), CO(10, 1), BM(("A", 12), ("B", 11))]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we take 5 from 13.", steps=["Start at 13.", "Take away 3 to get to 10.", "Take away 2 more: 8."],
+        point="We split 5 into 3 and 2: 13 − 3 = 10, then 10 − 2 = 8.", ell="Frame: “13 − 5 = 8.”", tier2="Give 2 ten frames and counters.",
+        watch="Writing 18. Response: “Take away makes it smaller.”", tools=[{"k": "tenframe", "count": 10, "count2": 3}, {"k": "numberline", "from": 0, "to": 15, "jumps": [[13, 10, "−3"], [10, 8, "−2"]]}],
+        support=S(["Show 13: a full ten frame and 3.", "Take away the 3, then 2 from the full frame.", "Count what is left: 8."], ["Draw 13 dots in 2 ten frames.", "Cross out 5."],
+                  "“13 take away 3 is 10. 10 take away 2 is 8.”", [{"k": "tenframe", "count": 10, "count2": 3}])),
+    _gd(intro="In this box we find 3 quarters shaded.", steps=["Count the equal parts: 4.", "Count the shaded parts in A: 3.", "Circle A."],
+        point="Each shape has 4 equal parts (quarters); A has 3 shaded, so 3 quarters.", ell="Frame: “A has 3 quarters shaded.”", tier2="Fold a paper square into 4.",
+        watch="Circling B. Response: “How many parts are shaded?”", tools=[{"k": "fractionbar", "den": 4, "shaded": 3}],
+        support=S(["Fold a paper square into 4 equal parts.", "Color 3 parts."], ["Draw a square split into 4.", "Shade 3."], "“4 equal parts, 3 shaded: 3 quarters.”",
+                  [{"k": "fractionbar", "den": 4, "shaded": 3}])),
+    _gd(intro="In this box we count in 10s from 40.", steps=["Read 40, 50, 60.", "Add 10: 70.", "Add 10: 80."],
+        point="Each step adds 1 ten, so the tens digit goes up by 1 and the ones stay 0.", ell="Choral: “seventy, eighty”.", tier2="Give ten rods.",
+        watch="Writing 61. Response: “Add 10, not 1.”", tools=[{"k": "numberline", "from": 0, "to": 80, "step": 10, "jumps": [[60, 70, "+10"], [70, 80, "+10"]]}],
+        support=S(["Lay 6 ten rods.", "Add 1 rod: 70. Add 1 more: 80."], ["Draw 8 long sticks."], "“60, then 70, then 80.”", [{"k": "bundles", "tens": 6, "ones": 0}])),
+    _gd(intro="In this box we add tens: 40 + 10.", steps=["Show 4 tens.", "Add 1 ten.", "5 tens is 50."],
+        point="4 tens and 1 ten make 5 tens, like 4 + 1 = 5, so 40 + 10 = 50.", ell="Frame: “4 tens and 1 ten make 5 tens.”", tier2="Give 5 ten rods.",
+        watch="Writing 41. Response: “We add a whole ten.”", tools=[{"k": "bundles", "tens": 4, "ones": 0}],
+        support=S(["Put out 4 ten rods.", "Add 1 ten rod.", "Count in tens: 50."], ["Draw 4 sticks and 1 stick."], "“4 tens and 1 ten: 50.”", [{"k": "bundles", "tens": 5, "ones": 0}])),
+]
