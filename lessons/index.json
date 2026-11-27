@@ -28,7 +28,7 @@
    "path": "lessons/g1-10s-on-the-number-line-to-100/",
    "sheet": "lessons/g1-10s-on-the-number-line-to-100/sheet.pdf",
    "extra": "lessons/g1-10s-on-the-number-line-to-100/extra.pdf",
-   "slides": 22,
+   "slides": 24,
    "wrm": "WRM Year 2 · Autumn Block 1 · Step 9",
    "ccss": "1.NBT.A.1, 2.MD.B.6"
   },
@@ -88,6 +88,17 @@
    "ccss": "2.OA.C.4, 3.OA.A.1"
   },
   {
+   "id": "G1_Add_three_1digit_numbers",
+   "grade": "G1",
+   "title": "Add three 1-digit numbers",
+   "path": "lessons/g1-add-three-1-digit-numbers/",
+   "sheet": "lessons/g1-add-three-1-digit-numbers/sheet.pdf",
+   "extra": "lessons/g1-add-three-1-digit-numbers/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 2 · Autumn Block 2 · Step 7",
+   "ccss": "1.OA.A.2, 1.OA.B.3"
+  },
+  {
    "id": "G1_Add_to_the_next_10",
    "grade": "G1",
    "title": "Add to the next 10",
@@ -120,6 +131,28 @@
    "ccss": "1.NBT.C.4"
   },
   {
+   "id": "G1_Block_diagrams",
+   "grade": "G1",
+   "title": "Block diagrams",
+   "path": "lessons/g1-block-diagrams/",
+   "sheet": "lessons/g1-block-diagrams/sheet.pdf",
+   "extra": "lessons/g1-block-diagrams/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 2 · Summer Block 3 · Step 3",
+   "ccss": "1.MD.C.4, 2.MD.D.10"
+  },
+  {
+   "id": "G1_Bonds_to_10",
+   "grade": "G1",
+   "title": "Bonds to 10",
+   "path": "lessons/g1-bonds-to-10/",
+   "sheet": "lessons/g1-bonds-to-10/sheet.pdf",
+   "extra": "lessons/g1-bonds-to-10/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 2 · Autumn Block 2 · Step 1",
+   "ccss": "1.OA.C.6, K.OA.A.4"
+  },
+  {
    "id": "G1_Bonds_to_100_tens",
    "grade": "G1",
    "title": "Bonds to 100 (tens)",
@@ -129,6 +162,28 @@
    "slides": 24,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 4",
    "ccss": "1.NBT.B.2, 1.NBT.C.4, K.OA.A.4"
+  },
+  {
+   "id": "G1_Compare_amounts_of_money",
+   "grade": "G1",
+   "title": "Compare amounts of money",
+   "path": "lessons/g1-compare-amounts-of-money/",
+   "sheet": "lessons/g1-compare-amounts-of-money/sheet.pdf",
+   "extra": "lessons/g1-compare-amounts-of-money/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 2 · Spring Block 1 · Step 6",
+   "ccss": ""
+  },
+  {
+   "id": "G1_Compare_lengths_and_heights",
+   "grade": "G1",
+   "title": "Compare lengths and heights",
+   "path": "lessons/g1-compare-lengths-and-heights/",
+   "sheet": "lessons/g1-compare-lengths-and-heights/sheet.pdf",
+   "extra": "lessons/g1-compare-lengths-and-heights/extra.pdf",
+   "slides": 24,
+   "wrm": "WRM Year 2 · Spring Block 3 · Step 3",
+   "ccss": "1.MD.A.1, 2.MD.A.4"
   },
   {
    "id": "G1_Compare_mass",
@@ -172,6 +227,17 @@
    "slides": 20,
    "wrm": "WRM Year 2 · Spring Block 4 · Step 5",
    "ccss": "K.MD.A.2, 1.MD.A.1 (readiness)"
+  },
+  {
+   "id": "G1_Compose_and_recompose_shapes",
+   "grade": "G1",
+   "title": "Compose and recompose shapes",
+   "path": "lessons/g1-compose-and-recompose-shapes/",
+   "sheet": "lessons/g1-compose-and-recompose-shapes/sheet.pdf",
+   "extra": "lessons/g1-compose-and-recompose-shapes/extra.pdf",
+   "slides": 21,
+   "wrm": "Custom CCSS lesson · #7",
+   "ccss": "1.G.A.2"
   },
   {
    "id": "G1_Count_faces_on_3D_shapes",
@@ -3923,6 +3989,17 @@
    "ccss": ""
   },
   {
+   "id": "K_Subtract_ones_using_number_bonds",
+   "grade": "K",
+   "title": "Subtract ones using number bonds",
+   "path": "lessons/k-subtract-ones-using-number-bonds/",
+   "sheet": "lessons/k-subtract-ones-using-number-bonds/sheet.pdf",
+   "extra": "lessons/k-subtract-ones-using-number-bonds/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 1 · Spring Block 2 · Step 6",
+   "ccss": "K.OA.A.1, 1.OA.C.6"
+  },
+  {
    "id": "K_Subtraction_find_a_part",
    "grade": "K",
    "title": "Subtraction - find a part",
@@ -3931,6 +4008,28 @@
    "extra": "lessons/k-subtraction-find-a-part/extra.pdf",
    "slides": 23,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 12",
+   "ccss": "K.OA.A.1"
+  },
+  {
+   "id": "K_Subtraction_take_away_How_many_left",
+   "grade": "K",
+   "title": "Subtraction - take away (How many left )",
+   "path": "lessons/k-subtraction-take-away-how-many-left/",
+   "sheet": "lessons/k-subtraction-take-away-how-many-left/sheet.pdf",
+   "extra": "lessons/k-subtraction-take-away-how-many-left/extra.pdf",
+   "slides": 24,
+   "wrm": "WRM Year 1 · Autumn Block 2 · Step 15",
+   "ccss": "K.OA.A.2"
+  },
+  {
+   "id": "K_Subtraction_take_away_cross_out",
+   "grade": "K",
+   "title": "Subtraction - take away cross out (How many left )",
+   "path": "lessons/k-subtraction-take-away-cross-out-how-many-left/",
+   "sheet": "lessons/k-subtraction-take-away-cross-out-how-many-left/sheet.pdf",
+   "extra": "lessons/k-subtraction-take-away-cross-out-how-many-left/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 1 · Autumn Block 2 · Step 14",
    "ccss": "K.OA.A.1"
   },
   {
@@ -3954,6 +4053,28 @@
    "slides": 19,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 6",
    "ccss": "K.OA.A.3"
+  },
+  {
+   "id": "K_Tell_the_time_to_the_half_hour",
+   "grade": "K",
+   "title": "Tell the time to the half hour",
+   "path": "lessons/k-tell-the-time-to-the-half-hour/",
+   "sheet": "lessons/k-tell-the-time-to-the-half-hour/sheet.pdf",
+   "extra": "lessons/k-tell-the-time-to-the-half-hour/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 1 · Summer Block 6 · Step 6",
+   "ccss": "1.MD.B.3"
+  },
+  {
+   "id": "K_Tell_the_time_to_the_hour",
+   "grade": "K",
+   "title": "Tell the time to the hour",
+   "path": "lessons/k-tell-the-time-to-the-hour/",
+   "sheet": "lessons/k-tell-the-time-to-the-hour/sheet.pdf",
+   "extra": "lessons/k-tell-the-time-to-the-hour/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 1 · Summer Block 6 · Step 5",
+   "ccss": "1.MD.B.3"
   },
   {
    "id": "K_Tens_to_100",
@@ -4019,6 +4140,39 @@
    "ccss": "K.NBT.A.1"
   },
   {
+   "id": "K_Understand_11_12_and_13",
+   "grade": "K",
+   "title": "Understand 11, 12 and 13",
+   "path": "lessons/k-understand-11-12-and-13/",
+   "sheet": "lessons/k-understand-11-12-and-13/sheet.pdf",
+   "extra": "lessons/k-understand-11-12-and-13/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 1 · Spring Block 1 · Step 3",
+   "ccss": "K.NBT.A.1"
+  },
+  {
+   "id": "K_Understand_14_15_and_16",
+   "grade": "K",
+   "title": "Understand 14, 15 and 16",
+   "path": "lessons/k-understand-14-15-and-16/",
+   "sheet": "lessons/k-understand-14-15-and-16/sheet.pdf",
+   "extra": "lessons/k-understand-14-15-and-16/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 1 · Spring Block 1 · Step 4",
+   "ccss": "K.NBT.A.1"
+  },
+  {
+   "id": "K_Understand_17_18_and_19",
+   "grade": "K",
+   "title": "Understand 17, 18 and 19",
+   "path": "lessons/k-understand-17-18-and-19/",
+   "sheet": "lessons/k-understand-17-18-and-19/sheet.pdf",
+   "extra": "lessons/k-understand-17-18-and-19/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 1 · Spring Block 1 · Step 5",
+   "ccss": "K.NBT.A.1"
+  },
+  {
    "id": "K_Understand_20",
    "grade": "K",
    "title": "Understand 20",
@@ -4028,6 +4182,28 @@
    "slides": 21,
    "wrm": "WRM Year 1 · Spring Block 1 · Step 6",
    "ccss": "K.CC.A.3, K.NBT.A.1"
+  },
+  {
+   "id": "K_Unitising",
+   "grade": "K",
+   "title": "Unitising",
+   "path": "lessons/k-unitising/",
+   "sheet": "lessons/k-unitising/sheet.pdf",
+   "extra": "lessons/k-unitising/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 1 · Summer Block 5 · Step 1",
+   "ccss": "K.CC.A.1, 2.MD.C.8 (readiness)"
+  },
+  {
+   "id": "K_Use_a_number_line_to_20",
+   "grade": "K",
+   "title": "Use a number line to 20",
+   "path": "lessons/k-use-a-number-line-to-20/",
+   "sheet": "lessons/k-use-a-number-line-to-20/sheet.pdf",
+   "extra": "lessons/k-use-a-number-line-to-20/extra.pdf",
+   "slides": 24,
+   "wrm": "WRM Year 1 · Spring Block 1 · Step 9",
+   "ccss": "K.CC.A.3"
   },
   {
    "id": "K_Write_number_sentences",

@@ -1,0 +1,173 @@
+"""Kindergarten · Understand 11, 12 and 13.
+Sources: WRM Y1 Spring Block 1 (Place value within 20) Step 3 teaching slides, worksheet, answers, TA pre-teach and its
+Guide D teaching guide (Curriculum Hub). 11, 12 and 13 are 1 full ten and some ones: two ten frames, bead strings, a ten
+rod and cubes, number words. CCSS test type added (gaps_by_lesson.md, NBT Q1): a ten rod and cubes written as
+"__ ten __ ones". Pictures are our own. Year build yb38 (24 Nov)."""
+from defs._yb38 import (N, attach, finish_warm, guide, gd, vis, big, fr, choices, TF, wq, Wm, nc, labeled, towers, pw,
+                        tf1, teen, beadstring, rod_cubes, numword, lettered_v, teen_v, domino, group, svg, RED, YEL)
+from defs._k_w09 import trk
+
+HAS = lambda n: fr(f"{n} has {{B}} ten and {{B}} ones.")
+
+WARM4 = [
+    Wm(wq("Subtract.", towers(5, s=40), "5 − 2 = {B}"), "3", "5 cubes. Take away 2. 5 − 2 = ___", "Subtract within 5", "fluency"),
+    Wm(wq("What comes next?", trk([15, 16, 17, None], cell=64, h=60, fs=30)), "18", "15, 16, 17, ___", "Count to 20", "last term"),
+    Wm(wq("Find the missing part.", pw(7, [5, None], r=40)), "2", "The whole is 7. One part is 5. The other part is ___.", "Number bonds", "last month"),
+    Wm(wq("Find the difference.", towers(6, 4, s=30, nums=True), "{B}"), "2", "6 cubes and 4 cubes. The difference is ___.", "Difference", "last week"),
+]
+
+L = dict(
+    id="K_Understand_11_12_and_13", warm_h=30, check_h=48,
+    tools=["tenframe", "rekenrek", "bundles", "numcards"],
+    grade="Kindergarten",
+    title="Understand 11, 12 and 13",
+    ican="I can show 11, 12 and 13 as 1 ten and some ones.",
+    ccss="K.NBT.A.1",
+    wrm="WRM Year 1 · Spring Block 1 · Step 3",
+    prereq=[
+        dict(q=wq("How many?", tf1(10, cell=40), "{B}"), a="10", slide="Is the ten frame full? How many?"),
+        dict(q=wq("Count the cubes.", towers(9, s=24), "{B}"), a="9", slide="Count the cubes."),
+        dict(q=wq("Write the number.", numword("ten"), "{B}"), a="10", slide="Write the number ten."),
+    ],
+    intro=dict(
+        vocab=[("ten", "a full ten frame: 10 ones"), ("ones", "the extra counters"), ("eleven", "1 ten and 1 one")],
+        svg=teen(11, cell=48),
+        rule="11, 12 and 13 are 1 full ten and some ones. Write the 1 for the ten, then the ones.",
+        stem="___ has 1 ten and ___ ones.",
+    ),
+    ido=[
+        dict(prompt="Complete the sentence.", svg=teen(11, cell=58), work=fr("11 has {B} ten and {B} one."), a="1 ten and 1 one",
+             notes="1 full frame is the ten. 1 more counter is the one."),
+        dict(prompt="Write the number.", svg=teen(12, cell=58), work=fr("1 ten and 2 ones is {B}."), a="12",
+             notes="Write 1 for the ten, then 2 for the ones: 12, not 102."),
+    ],
+    wedo=[
+        dict(prompt="Complete the sentence.", svg=teen(13, cell=58), work=HAS(13), a="1 ten and 3 ones"),
+        dict(prompt="How many beads?", svg=beadstring(12), work=fr("1 ten and {B} ones. There are {B}."), a="2 ones. There are 12."),
+        dict(prompt="Circle the number for twelve.", svg=None, work=choices(["21", "12", "102"]), a="12"),
+        dict(prompt="Tiny says: “1 ten and 3 ones is 103.” Circle True or False.", svg=teen(13, cell=50),
+             work=TF + fr("It is {B}."), a="False. It is 13."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Write the number.", svg=teen(11, cell=56), work=big("{B}"), a="11"),
+        dict(stars=1, prompt="Complete the sentence.", svg=teen(12, cell=56), work=HAS(12), a="1 ten and 2 ones"),
+        dict(stars=1, prompt="How many tens? How many ones?", svg=rod_cubes(13, s=26), work=fr("{B} ten {B} ones"), a="1 ten 3 ones"),
+        dict(stars=2, prompt="Circle the number for thirteen.", svg=None, work=choices(["31", "13", "103"]), a="13"),
+        dict(stars=2, prompt="Draw counters to show 12.", svg=teen(12, cell=56, write=True), work=fr("12 has 1 ten and {B} ones."),
+             a="2 counters in the second frame. 2 ones."),
+        dict(stars=2, prompt="How many beads?", svg=beadstring(11), work=big("{B}"), a="11"),
+        dict(stars=3, prompt="Complete the sentence.", svg=teen(12, cell=50), work=fr("1 more than 12 is {B}."), a="13"),
+        dict(stars=3, wide=True, prompt="Circle all the pictures that show 13.",
+             svg=labeled([teen_v(13), rod_cubes(13, s=17, gap=20), pw(12, [10, 2], r=40)], gap=40),
+             work=choices(["A", "B", "C"]), a="A and B (C shows 12)"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Complete the sentence.", svg=teen(12, cell=52), work=HAS(12), a="1 ten and 2 ones"),
+        dict(wide=True, prompt="Write the number.", svg=None, work=fr("1 ten and 3 ones is {B}."), a="13"),
+    ],
+)
+L["student_intro"] = "In this lesson we will make 11, 12 and 13. Each one is 1 full ten and some ones."
+finish_warm(L, WARM4, "Give cubes for boxes 1 and 4 and a number track for box 2.")
+
+L["guide_src"] = "Guide D · WRM Y1 · Spring · Block 1 · Step 3 · Understand 11, 12 and 13"
+L["guide_url"] = "https://drive.google.com/file/d/1n25qyA_0cSFFr4rQufACWDZqaSrXT9pZ/view"
+L["guide"] = guide(
+    one="11, 12 and 13 are 1 full ten and some ones: “12 has 1 ten and 2 ones.”",
+    dnm="the ten is written as the single digit 1: 1 ten and 3 ones is 13, not 103. “Twelve” hides the 2.",
+    model="Two ten frames: one full (the ten), the second with the ones. Then a bead string: 10 red, then white.",
+    avoid="Numbers past 13; tens and ones columns.",
+    strands=["subtract within 5 (fluency)", "count to 20 (last term)", "number bonds (last month)", "difference (last week)"],
+    checks=["A full ten frame is 10.", "Count 9 cubes.", "Write ten as 10."],
+    gate="if a full frame is not yet 10, re-teach Understand 10: fill a frame, count to 10, “The ten frame is full.”",
+    vocab=[("ten", "a full ten frame: 10 ones"), ("ones", "the extra counters"), ("eleven", "1 ten and 1 one")],
+    words=["“The frame is full: that is 1 ten. How many more?”", "“How many tens? How many ones?”",
+           "“Which digit shows the ten? Which shows the ones?”"],
+    routine="See it, touch it, say it, write it.",
+    route=["Fill one ten frame: that is the ten.", "1 more in a second frame: 11.", "Say “11 has 1 ten and 1 one.”",
+           "1 more each time: 12, then 13.", "Write the number: the 1 for the ten, then the ones.", "Bead string: see the 10 red beads."],
+    ido_watch=["<b>Writes 102 for 12:</b> “The ten is the 1. The ones are the 2. It is 12.”",
+               "<b>Says only the ones (2):</b> “Do not forget the full ten.”"],
+    talk="Partner A builds a number on two frames. Partner B says “___ has 1 ten and ___ ones.” Swap.",
+    wedo_watch=["<b>Picks 21 for twelve:</b> “Ten digit first: 1, then 2.”", "<b>Counts every bead:</b> “10 red beads is 1 ten. How many white?”"],
+    stuck="Hand two ten frames and 13 cubes: fill one frame first, then put the ones in the second frame.",
+    indep="Check every student's first ★ problem within 2 minutes. Two ten frames and cubes on the tables. Read each question aloud.",
+    skip="Protect: 1 ten and some ones, and writing 11, 12, 13. Leave the bead strings and ★★★ until the frames are secure.",
+    exits=["1 ten and 2 ones: a teen is 1 ten and ones.", "13: writes the ten digit first, not 103."],
+    show="Show a full ten frame and 3 loose ones. “How many? How do you know? Which digit is the ten?”",
+    stems="“___ has 1 ten and ___ ones.” “I can see 1 full ten, so I do not count them all.”",
+    support="Two ten frames, cubes, a bead string, a ten rod, number cards 10 to 13.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: ten, ones, eleven.",
+                      point="A full frame is 1 ten. The extra counters are ones. Eleven is 1 ten and 1 one.",
+                      ell="Point to the full frame: “ten”. Point to the extra counter: “one”. Say “eleven: 1 ten, 1 one.” Students echo.",
+                      student="“11 has 1 ten and 1 one.” Rehearse: choral, partner, on your own.",
+                      tier2="Students fill one frame with cubes, then put 1 cube in a second frame.",
+                      watch="Students who count all 11 from 1. Response: “The frame is full: start at 10.”")
+
+TF2 = lambda n: {"k": "tenframe", "count": 10, "frames": 2, "count2": n - 10}
+RK = lambda n: {"k": "rekenrek", "beads": 20, "show": n}
+BU = lambda n: {"k": "bundles", "tens": 1, "ones": n - 10}
+attach(L, {
+    "prereq": [
+        N("In this problem we look at a full frame.", "A full ten frame is 10.", ["Is it full?", "Write 10."], "Frame: “It is full: 10.”",
+          "Fill a real frame.", "Counting from 1. Response: “Full means 10.”", tools=[{"k": "tenframe", "count": 10}]),
+        N("In this problem we count 9 cubes.", "Touch each cube once.", ["Touch and count.", "Write 9."], "Frame: “There are 9.”",
+          "Touch each cube.", "Writing 10. Response: “Count again slowly.”", tools=[{"k": "counters", "n": 9}]),
+        N("In this problem we write ten.", "Ten is written 1 then 0.", ["Say ten.", "Write 1, then 0."], "Model the digits in the air.",
+          "Trace 10 first.", "Writing 01. Response: “1 first, then 0.”", tools=[{"k": "numcards", "from": 1, "to": 10}]),
+    ],
+    "ido": [
+        N("In this problem the first frame is full and 1 more is in the second.", "The full frame is the ten; the extra counter is 1 one.",
+          ["Point to the full frame: 1 ten.", "Point to the extra: 1 one.", "Say “11 has 1 ten and 1 one.”"], "Frame: “11 has 1 ten and 1 one.”",
+          "Build it with cubes on two frames.", "Writing 11 ones. Response: “The full frame is 1 ten.”",
+          say="“The frame is full: that is 1 ten. How many more?”", tools=[TF2(11)]),
+        N("In this problem we write the number.", "1 ten and 2 ones is written 12: the 1 is the ten.",
+          ["Say “1 ten and 2 ones.”", "Write 1 for the ten.", "Write 2 for the ones."], "Frame: “1 ten and 2 ones is 12.”",
+          "Use number cards 10 and 2, then lay the 2 over the 0.", "Writing 102. Response: “The ten is the 1. It is 12.”", tools=[TF2(12), BU(12)]),
+    ],
+    "wedo": [
+        N("In this problem we build 13.", "1 full ten and 3 ones.", ["Full frame: 1 ten.", "Extra: 3 ones.", "Write 1 and 3."],
+          "Partner says the stem.", "Build on two frames.", "Writing 3 tens. Response: “How many full frames?”", tools=[TF2(13)]),
+        N("In this problem we count beads.", "10 red beads are 1 ten; 2 white beads are 2 ones: 12.",
+          ["See 10 red: 1 ten.", "Count the white: 2.", "Write 2 and 12."], "Frame: “I see 1 ten and 2 ones. There are 12.”",
+          "Use a real bead string.", "Counting all from 1. Response: “10 red is 1 ten.”", tools=[RK(12)]),
+        N("In this problem we match the word twelve.", "Twelve is 1 ten and 2 ones: 12.", ["Say twelve.", "1 ten, 2 ones.", "Circle 12."],
+          "Say the word, then point to each number.", "Show 12 on two frames.", "Circling 21. Response: “Ten digit first.”",
+          tools=[{"k": "numcards", "from": 10, "to": 13}]),
+        N("In this problem we check Tiny's idea.", "1 ten and 3 ones is written 13; 103 is a much bigger number.",
+          ["Say 1 ten and 3 ones.", "Write 1, then 3.", "Circle False."], "Frame: “False. It is 13.”",
+          "Lay card 3 over the 0 of card 10.", "Circling True. Response: “The ten is the 1.”", tools=[TF2(13)]),
+    ],
+    "youdo": [
+        N("In this problem we write 11.", "1 ten and 1 one is 11.", ["Full frame: 1 ten.", "1 one.", "Write 11."], "Frame: “It is 11.”",
+          "Build it with cubes.", "Writing 101. Response: “Write 1, then 1.”", tell="“Write the 1 for the ten first.”", tools=[TF2(11)]),
+        N("In this problem we say 12.", "12 is 1 ten and 2 ones.", ["Count the full frames: 1.", "Count the ones: 2.", "Write 1 and 2."],
+          "Frame: “12 has 1 ten and 2 ones.”", "Point to each part.", "Writing 12 and 12. Response: “How many full frames?”",
+          tell="“A full frame is 1 ten.”", tools=[TF2(12)]),
+        N("In this problem we read a ten rod and cubes.", "The rod is 1 ten; the single cubes are ones.", ["Count rods: 1 ten.", "Count cubes: 3 ones.", "Write 1 and 3."],
+          "Frame: “1 ten 3 ones.”", "Snap 10 cubes into a rod.", "Writing 13 tens. Response: “The rod is 1 ten.”",
+          tell="“The long rod is 1 ten.”", tools=[BU(13)]),
+        N("In this problem we match the word thirteen.", "Thirteen is 1 ten and 3 ones: 13.", ["Say thirteen.", "Circle 13."],
+          "Say the word and point.", "Show 13 on two frames.", "Circling 31. Response: “Ten digit first.”",
+          tell="“The 1 comes first.”", tools=[{"k": "numcards", "from": 10, "to": 13}]),
+        N("In this problem we draw 12.", "The full frame is 10; draw 2 more for 12.", ["The frame is full: 10.", "Draw 2 in the second frame.", "Write 2."],
+          "Frame: “12 has 1 ten and 2 ones.”", "Use cubes first.", "Drawing 12 counters. Response: “10 are there. Draw only the ones.”",
+          tell="“10 are already there.”", tools=[TF2(12)]),
+        N("In this problem we count beads.", "10 red and 1 white: 11.", ["See 10 red.", "Count on 1: 11.", "Write 11."],
+          "Frame: “There are 11.”", "Use a real bead string.", "Counting all from 1. Response: “Start at 10.”",
+          tell="“10 red beads are 1 ten.”", tools=[RK(11)]),
+        N("In this problem we find 1 more.", "12 and 1 more is 13: 1 ten and 3 ones.", ["Start at 12.", "1 more: 13.", "Write 13."],
+          "Frame: “1 more than 12 is 13.”", "Add 1 cube to the frame.", "Writing 11 (1 less). Response: “More means add 1.”",
+          tell="“1 more: add 1 counter.”", reveals="Links the teens in order. Skip if overloaded.", tools=[TF2(13)]),
+        N("In this problem we find every picture of 13.", "A: 10 and 3. B: 1 ten and 3 ones. C: 10 and 2 is 12.",
+          ["Check A: 13.", "Check B: 13.", "Check C: 12.", "Circle A and B."], "Frame: “A and B show 13.”",
+          "Build each one with cubes.", "Circling only A. Response: “Check every picture.”",
+          tell="“There can be more than 1 answer.”", reveals="Sees 13 in 3 models. Skip if overloaded.", tools=[TF2(13), BU(13)]),
+    ],
+    "exit": [
+        N("In this problem we say 12 in tens and ones.", "12 is 1 ten and 2 ones.", ["Count tens.", "Count ones."], "Read the question aloud.",
+          "Read aloud; no prompting.", "Writing 2 tens. Note it.", reveals="A teen is 1 ten and ones."),
+        N("In this problem we write 1 ten and 3 ones.", "It is 13.", ["Write 1.", "Write 3."], "Read the question aloud.",
+          "Read aloud.", "Writing 103. Note it for tomorrow.", reveals="Writes the ten digit first."),
+    ],
+})

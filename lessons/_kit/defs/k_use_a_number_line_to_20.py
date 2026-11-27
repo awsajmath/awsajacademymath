@@ -1,0 +1,201 @@
+"""Kindergarten · Use a number line to 20.
+Sources: WRM Y1 Spring Block 1 (Place value within 20) Step 9 teaching slides, worksheet and its Guide D teaching
+guide (Curriculum Hub). Read what an arrow points to (count on from the start or back from the end, 1 mark = 1);
+1 more is 1 jump forward, 1 less is 1 jump back; find hidden numbers. Pictures are our own: big number lines 0 to 10
+and 10 to 20, number tracks, crayons to count. CCSS test item (K.CC.A.3): count a picture set and WRITE the numeral.
+Test formats: write the number, circle 1 answer, True / False. K rules: at most 2 frame lines a problem, 4-page
+sheet. Year build yb72."""
+import svg
+from defs._yb72 import N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, nline, nc, choices, INK
+from defs._k_w09 import trk, tfn
+from defs._yb01 import group
+
+TRK = lambda vals, cell=70, **k: trk(vals, cell=cell, h=66, fs=34, **k)
+NT = lambda a, b, **k: dict({"k": "numberline", "from": a, "to": b, "step": 1}, **k)
+CR = ["#d62828", "#2f6fd1", "#3f9b3a", "#f2b705", "#8e5cc4", "#e07b00"]
+
+
+def NL(lo, hi, w=None, fs=34, **k):
+    w = w or (900 if k.get("boxes") else 680)
+    return nline(lo, hi, 1, w=w, fs=fs, **k)
+
+
+def crayons(n, per=5, w=34, h=130, gap=22):
+    """n crayons standing up in rows of `per` (to count)."""
+    b = ""
+    for i in range(n):
+        r, c = divmod(i, per)
+        x = 6 + c * (w + gap)
+        y = 6 + r * (h + 26)
+        col = CR[i % len(CR)]
+        b += (f'<polygon points="{x},{y + 30} {x + w / 2},{y} {x + w},{y + 30}" fill="{col}" stroke="{INK}" stroke-width="2"/>'
+              f'<rect x="{x}" y="{y + 30}" width="{w}" height="{h - 30}" rx="4" fill="{col}" stroke="{INK}" stroke-width="2"/>'
+              f'<rect x="{x}" y="{y + 52}" width="{w}" height="14" fill="white" opacity="0.55"/>')
+    rows = (n + per - 1) // per
+    return nc(svg._svg(12 + min(n, per) * (w + gap) - gap, 12 + rows * (h + 26) - 26, b))
+
+
+WARM4 = [
+    Wm(wq("Count the counters.", nc(tfn(9, cell=52)), "{B}"), "9", "Count the counters.", "Counting", "fluency"),
+    Wm(wq("What comes next?", TRK([11, 12, 13, None])), "14", "11, 12, 13, ___", "Count to 20", "last week"),
+    Wm(wq("Circle the greater number.") + '<p class="choices"><span class="ch">8</span><span class="ch">5</span></p>', "8",
+       "Circle the greater number: 8 or 5.", "Compare", "last month"),
+    Wm(wq("Count them all.", nc(group("apple", 7, s=46, per=4)), "{B}"), "7", "How many apples?", "Counting", "last term"),
+]
+
+L = dict(
+    id="K_Use_a_number_line_to_20", warm_h=30, check_h=48,
+    tools=["numberline", "numbertrack", "tenframe", "counters"],
+    grade="Kindergarten",
+    title="Use a number line to 20",
+    ican="I can use a number line to 20.",
+    ccss="K.CC.A.3",
+    wrm="WRM Year 1 · Spring Block 1 · Step 9",
+    prereq=[
+        dict(q=wq("Write the missing numbers.", TRK([10, 11, None, 13, None])), a="12, 14", slide="10, 11, ___, 13, ___"),
+        dict(q=wq("1 more than 15?", TRK([15, None])), a="16", slide="1 more than 15 is ___"),
+        dict(q=wq("1 less than 15?", TRK([None, 15])), a="14", slide="1 less than 15 is ___"),
+    ],
+    intro=dict(
+        vocab=[("number line", "numbers in order on a line; each mark is 1 more"), ("1 more", "the next number along"),
+               ("1 less", "the number before")],
+        svg=NL(10, 20, jumps=(12, 1, 1)),
+        rule="1 jump forward is 1 more. 1 jump back is 1 less.",
+        stem="1 more than ___ is ___. 1 less than ___ is ___.",
+    ),
+    ido=[
+        dict(wide=True, prompt="What number is the arrow pointing to?", svg=NL(0, 10, arrows=[(8, "")], ends_only=True),
+             work=fr("The arrow points to {B}."), a="8",
+             notes="Start at 0. Count each mark: 1, 2, 3 ... 8. Or count back from 10: 9, 8."),
+        dict(wide=True, prompt="What is 1 more than 12?", svg=NL(10, 20, jumps=(12, 1, 1)), work=fr("1 more than 12 is {B}."), a="13",
+             notes="Find 12. Make 1 jump forward. Say: “1 more than 12 is 13.”"),
+        dict(wide=True, prompt="Some numbers are hidden. Write them.", svg=NL(10, 20, boxes=(15, 16, 17)), a="15, 16, 17",
+             notes="Count on from 14: 15, 16, 17. Check: the next number is 18."),
+    ],
+    wedo=[
+        dict(wide=True, prompt="What is 1 less than 12?", svg=NL(10, 20, jumps=(12, -1, 1)), work=fr("1 less than 12 is {B}."), a="11"),
+        dict(wide=True, prompt="What number is the arrow pointing to?", svg=NL(10, 20, arrows=[(18, "")], ends_only=True),
+             work=fr("The arrow points to {B}."), a="18"),
+        dict(wide=True, prompt="Write the missing numbers.", svg=NL(10, 20, boxes=(12, 15, 18)), a="12, 15, 18"),
+        dict(wide=True, prompt="Tiny says the arrow points to 7. Circle True or False.", svg=NL(0, 10, arrows=[(9, "")], ends_only=True),
+             work=TF, a="False. It points to 9."),
+    ],
+    youdo=[
+        dict(stars=1, wide=True, prompt="Write the missing numbers.", svg=NL(0, 10, boxes=(3, 6, 8)), a="3, 6, 8"),
+        dict(stars=1, wide=True, prompt="What is 1 more than 16?", svg=NL(10, 20, arrows=[(16, "")]), work=fr("1 more than 16 is {B}."), a="17"),
+        dict(stars=1, prompt="Count the crayons. Write the number.", svg=crayons(8, per=4), work=fr("{B} crayons"), a="8"),
+        dict(stars=2, wide=True, prompt="What number is the arrow pointing to?", svg=NL(10, 20, arrows=[(13, "")], ends_only=True),
+             work=fr("The arrow points to {B}."), a="13"),
+        dict(stars=2, prompt="Count the crayons. Write the number.", svg=crayons(14, per=5), work=fr("{B} crayons"), a="14"),
+        dict(stars=2, wide=True, prompt="What is 1 less than 19?", svg=NL(10, 20, arrows=[(19, "")]), work=fr("1 less than 19 is {B}."), a="18"),
+        dict(stars=3, wide=True, prompt="Is 13 closer to 10 or to 20? Circle.", svg=NL(10, 20, arrows=[(13, "")]), work=choices([10, 20]), a="10"),
+        dict(stars=3, wide=True, prompt="Tiny says the arrow points to 16. Circle True or False.",
+             svg=NL(10, 20, arrows=[(17, "")], label_list=[10, 15, 20]), work=TF, a="False. It points to 17."),
+    ],
+    exit=[
+        dict(wide=True, prompt="Count the crayons. Write the number.", svg=crayons(9, per=5), work=fr("{B} crayons"), a="9"),
+        dict(wide=True, prompt="The arrow points to 14. Write 1 more and 1 less.", svg=NL(10, 20, arrows=[(14, "")]),
+             work=frs("1 more is {B}.", "1 less is {B}."), a="15; 13"),
+    ],
+)
+L["student_intro"] = "In this lesson we will use a number line to 20. We find numbers, 1 more and 1 less."
+finish_warm(L, WARM4, "Give a ten frame and counters for box 1, a number track for box 2, cubes for box 3 and apples to touch for box 4.")
+
+L["guide_src"] = "Guide D · WRM Y1 · Spring · Block 1 · Step 9 · Use a number line to 20"
+L["guide_url"] = "https://drive.google.com/file/d/1R-snOkvl4l-vHduVTNUPoQvsPDjXZOA-/view"
+L["guide"] = guide(
+    one="We use a number line to 20: read what an arrow points to, find 1 more (1 jump forward) and 1 less (1 jump back), and find hidden numbers.",
+    dnm="each mark is 1. Count the marks (jumps), not the gaps you skip. 1 more is the next number along; 1 less is the number before.",
+    model="A big number line 10 to 20 with every number shown, then lines with only the ends labeled; jumps drawn as arcs.",
+    avoid="Counting the start mark as a jump; reading the number line from the wrong end; long words.",
+    strands=["counting (fluency)", "count to 20 (last week)", "compare (last month)", "counting (last term)"],
+    checks=["10, 11, 12, 13, 14.", "1 more than 15 is 16.", "1 less than 15 is 14."],
+    gate="if students cannot say the number after or before within 20, stop. Count forward and back on a number track first.",
+    vocab=[("number line", "numbers in order on a line; each mark is 1 more"), ("1 more", "the next number along"),
+           ("1 less", "the number before")],
+    words=["“Which mark is it on?”", "“1 jump forward is 1 more.”", "“1 jump back is 1 less.”", "“How do you know?”"],
+    routine="Find the number, put a finger on it, jump 1 forward (1 more) or 1 back (1 less), say the sentence.",
+    route=["Count along a number track 10 to 20.", "The same numbers on a number line: each mark is 1.",
+           "Arrow on a mark: count on from the start.", "1 more: 1 jump forward. 1 less: 1 jump back.", "Hidden numbers: count on from the number before."],
+    ido_watch=["<b>Counts the start mark as 1:</b> “Put your finger on 0. Jump, then say 1.”",
+               "<b>1 less goes forward:</b> “Less is smaller. Jump back.”"],
+    talk="Partner A points to the number. Partner B jumps 1 forward or 1 back and says the sentence.",
+    wedo_watch=["<b>Agrees with Tiny:</b> “Count the marks from 0 with me.”", "<b>Skips a missing number:</b> “Say every number. Touch every mark.”"],
+    stuck="Use a number track with the same numbers. Put a counter on the number and move it.",
+    indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud.",
+    skip="Protect: 1 more, 1 less, reading an arrow, writing how many. Leave the ★★★ problems until these are secure.",
+    exits=["9 crayons.", "1 more is 15; 1 less is 13."],
+    show="Show the hidden numbers line (10 to 14, three boxes, 18 to 20). “Which numbers are hidden? How do you know?”",
+    stems="“1 more than ___ is ___.” “1 less than ___ is ___.” “The arrow points to ___.” “There are ___ crayons.”",
+    support="Number track and number line 0 to 20, counters, a ten frame, crayons to touch and count.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: number line, 1 more and 1 less.",
+                      point="The numbers on a number line go in order, 1 more each mark. So 1 jump forward is 1 more, and 1 jump back is 1 less.",
+                      ell="Point to the line: “number line”. Jump forward with your hand: “1 more”. Jump back: “1 less”. Students echo.",
+                      student="“1 more than 12 is 13.” Choral, partner, alone.",
+                      tier2="Walk on a floor number line 10 to 20. Step 1 forward for 1 more.",
+                      watch="Students who jump 2 marks. Response: “1 more is 1 jump only.”")
+
+attach(L, {
+    "prereq": [
+        N("In this problem we fill a number track.", "The numbers go up 1 each box: 10, 11, 12, 13, 14.", ["Say the numbers.", "Write 12 and 14."],
+          "Frame: “After 11 comes ___.”", "Point and say each number aloud.", "Writing 21 for 12. Response: “1 ten and 2 ones: 1, 2.”",
+          tools=[{"k": "numbertrack", "from": 10, "to": 14}]),
+        N("In this problem we find 1 more.", "1 more is the next number we say: 15, 16.", ["Say 15.", "Say the next number: 16."],
+          "Frame: “1 more than 15 is ___.”", "Hold up 15 on a track, move 1 forward.", "Writing 14. Response: “More is the next number.”"),
+        N("In this problem we find 1 less.", "1 less is the number before: 14, 15.", ["Say 15.", "Say the number before: 14."],
+          "Frame: “1 less than 15 is ___.”", "Move 1 back on a track.", "Writing 16. Response: “Less is the number before.”"),
+    ],
+    "ido": [
+        N("In this problem we read an arrow.", "Each mark is 1. From 0, count the marks to the arrow: 8. Or count back from 10: 9, 8.",
+          ["Finger on 0.", "Count each mark.", "Stop at the arrow: 8."], "Frame: “The arrow points to ___.”", "Number line with every number for a peek.",
+          "Counting 0 as 1. Response: “0 is the start. The first jump is 1.”", say="“Which mark is it on?”", tools=[NT(0, 10, marks=[8])]),
+        N("In this problem we find 1 more.", "Find 12. 1 jump forward lands on 13, so 1 more than 12 is 13.", ["Find 12.", "Jump 1 forward.", "Say 13."],
+          "Frame: “1 more than 12 is ___.”", "Hop a counter 1 forward.", "Jumping back. Response: “More goes forward.”", tools=[NT(10, 20, marks=[12])]),
+        N("In this problem we find hidden numbers.", "After 14 come 15, 16, 17. The next number, 18, checks it.", ["Say the number before the boxes.", "Count on.", "Check with 18."],
+          "Frame: “The hidden numbers are ___.”", "Number track under the line.", "Writing 15, 17, 19. Response: “1 more each time.”",
+          tools=[NT(10, 20)]),
+    ],
+    "wedo": [
+        N("In this problem we find 1 less.", "Find 12. 1 jump back lands on 11, so 1 less than 12 is 11.", ["Find 12.", "Jump 1 back.", "Say 11."],
+          "Frame: “1 less than 12 is ___.”", "Hop a counter back.", "Writing 13. Response: “Less goes back.”", tools=[NT(10, 20, marks=[12])]),
+        N("In this problem we read an arrow.", "Only 10 and 20 are shown. Count back from 20: 19, 18. The arrow is on 18.", ["Finger on 20.", "Count back 2 marks.", "18."],
+          "Frame: “The arrow points to ___.”", "Write the numbers on the marks.", "Counting on from 10 and losing count. Response: “It is near 20. Count back.”",
+          tools=[NT(10, 20, marks=[18])]),
+        N("In this problem we write missing numbers.", "Count on along the line: 10, 11, 12 ... Write each number in its box.", ["Count on.", "Write 12, 15, 18."],
+          "Frame: “After ___ comes ___.”", "Number track to copy from.", "Writing 21 for 12. Response: “1 ten 2 ones: 12.”", tools=[NT(10, 20)]),
+        N("In this problem we test Tiny.", "Count from 0: the arrow is on 9, not 7. 9 is 1 less than 10.", ["Count from 0.", "Or 1 back from 10.", "Circle False."],
+          "Frame: “Tiny is wrong. It points to ___.”", "Touch each mark.", "Circling True. Response: “Count the marks with me.”",
+          tools=[NT(0, 10, marks=[9])]),
+    ],
+    "youdo": [
+        N("In this problem we write missing numbers.", "Count from 0: 3, 6 and 8 are missing.", ["Count from 0.", "Write each missing number."],
+          "Frame: “After ___ comes ___.”", "Number track 0 to 10.", "Writing 4 for 3. Response: “Say every number.”",
+          tell="“Say every number as you touch it.”", tools=[NT(0, 10)]),
+        N("In this problem we find 1 more.", "16, then 1 jump forward: 17.", ["Find 16.", "Jump forward 1.", "Write 17."], "Frame: “1 more than 16 is ___.”",
+          "Counter on 16, hop forward.", "Writing 15. Response: “More goes forward.”", tell="“More goes forward.”", tools=[NT(10, 20, marks=[16])]),
+        N("In this problem we count crayons.", "Touch each crayon once and say the numbers. The last number is how many: 8.",
+          ["Touch and count.", "Say the last number.", "Write 8."], "Frame: “There are ___ crayons.”", "Cross out each crayon as you count.",
+          "Counting a crayon twice. Response: “Touch each one once.”", tell="“Touch each crayon once.”", tools=[{"k": "counters", "n": 8}]),
+        N("In this problem we read an arrow.", "From 10, count the marks: 11, 12, 13.", ["Finger on 10.", "Count 3 marks.", "13."],
+          "Frame: “The arrow points to ___.”", "Write the numbers on the marks.", "Writing 12. Response: “Count the marks, not the gaps.”",
+          tell="“Start at 10.”", tools=[NT(10, 20, marks=[13])]),
+        N("In this problem we count more crayons.", "Count the first row: 10. Then 11, 12, 13, 14.", ["Count the row of 10.", "Count on: 14.", "Write 14."],
+          "Frame: “There are ___ crayons.”", "Cross out each crayon as you count.", "Writing 41. Response: “1 ten and 4 ones: 14.”",
+          tell="“Count on from 10.”", tools=[{"k": "counters", "n": 14}]),
+        N("In this problem we find 1 less.", "19, then 1 jump back: 18.", ["Find 19.", "Jump back 1.", "Write 18."], "Frame: “1 less than 19 is ___.”",
+          "Counter on 19, hop back.", "Writing 20. Response: “Less goes back.”", tell="“Less goes back.”", tools=[NT(10, 20, marks=[19])]),
+        N("In this problem we find which is closer.", "13 is 3 jumps from 10 and 7 jumps from 20, so 13 is closer to 10.", ["Count jumps to 10: 3.", "Count jumps to 20: 7.", "Circle 10."],
+          "Frame: “13 is closer to ___.”", "Count the jumps with a finger.", "Circling 20. Response: “Count the jumps both ways.”",
+          tell="“Fewer jumps is closer.”", tools=[NT(10, 20, marks=[13])]),
+        N("In this problem we test Tiny.", "15 is the middle mark. The arrow is 2 marks after 15: 16, 17.", ["Find 15.", "Count on 2 marks.", "Circle False."],
+          "Frame: “Tiny is wrong. It points to ___.”", "Write the numbers on the marks.", "Circling True. Response: “Count on from 15.”",
+          tell="“Start at 15.”", tools=[NT(10, 20, marks=[17])]),
+    ],
+    "exit": [
+        N("In this problem we count crayons.", "Touch and count: 9 crayons.", ["Count.", "Write 9."], "Read the question aloud.",
+          "Read aloud; no prompting.", "Writing 10 (a crayon counted twice). Note it.", reveals="Counts a set and writes the numeral."),
+        N("In this problem we find 1 more and 1 less.", "1 jump forward from 14 is 15. 1 jump back is 13.", ["1 more: 15.", "1 less: 13."],
+          "Read the question aloud.", "Read aloud.", "15 and 13 swapped. Note it.", reveals="1 more forward, 1 less back."),
+    ],
+})

@@ -1,0 +1,175 @@
+"""Grade 1 · Compare lengths and heights.
+Sources: WRM Y2 Spring Block 3 (Length and height) Step 3 teaching slides, worksheet, answers and its Guide D teaching
+guide (Curriculum Hub). To compare 2 lengths or heights, measure both in the SAME unit from 0, then compare the numbers
+with <, > or =: “The ___ is longer / shorter / taller than the ___.” Compare tens first (41 cm > 19 cm). Different
+units: 3 m is longer than 3 cm. No adding or subtracting lengths yet. Also practiced (CCSS test formats, 1.MD.A.1):
+order 3 lengths A, B, C and "circle all". Pictures are our own: objects on centimeter rulers, strips, things standing on
+one base line. Test formats: multiple choice, circle all, true or false, "Explain why". Year build yb46 (24 Nov)."""
+from defs._yb46 import (N, attach, finish_warm, guide, gd, wq, Wm, calc, fr, frs, big, choices, pick, TF, mc, labeled,
+                        ruler_cm, rulers, strips, heights, RED, BLU, GRN, YEL)
+
+SYM = lambda a, b: big(f"{a} {{B}} {b}")
+WORD = lambda a, b, w=("longer", "shorter"): f'<p class="frame">{a} is {pick(*w)} than {b}.</p>'
+RU = lambda c, s=0, o="pencil": {"k": "ruler", "unit": "cm", "length": 15, "start": s, "end": s + c, "object": o}
+CMP = lambda a, b: {"k": "compare", "a": a, "b": b, "towers": False}
+
+WARM4 = [
+    calc("6 + 7 =", "13", "Add within 20", "fluency"),
+    Wm(wq("How long is the pencil?", ruler_cm("pencil", 6, n=8), "{B} cm"), "6 cm", "How long is the pencil?", "Length", "last week"),
+    Wm(wq("Write &lt;, &gt; or =.", None, "41 {B} 19"), ">", "41 ___ 19", "Compare numbers", "last month"),
+    dict(q='<p class="big">65 − 23</p>', a="42", slide="65 − 23 = ___ (column method)", strand="Subtract 2-digit numbers", when="last term", calc=True),
+]
+
+L = dict(
+    id="G1_Compare_lengths_and_heights", warm_h=30, check_h=46,
+    tools=["ruler", "compare", "numberline"],
+    grade="Grade 1",
+    title="Compare lengths and heights",
+    ican="I can measure 2 things. I can compare their lengths and heights with <, > and =.",
+    ccss="1.MD.A.1, 2.MD.A.4",
+    wrm="WRM Year 2 · Spring Block 3 · Step 3",
+    prereq=[
+        dict(q=wq("How long is the crayon?", ruler_cm("crayon", 5, n=7), "{B} cm"), a="5 cm", slide="Where does the crayon start? Where does it end?"),
+        dict(q=wq("Write &lt;, &gt; or =.", None, "9 {B} 6"), a=">", slide="9 ___ 6"),
+        dict(q=wq("Circle the taller one.", heights([("bottle", 30, None), ("plant", 45, None)], H=150, w=70)) + choices(["A", "B"]), a="B",
+             slide="Which is taller?"),
+    ],
+    intro=dict(
+        vocab=[("longer", "has more length"), ("shorter", "has less length or height"), ("taller", "has more height")],
+        svg=rulers([("ribbon", 7), ("pencil", 10)]),
+        rule="Measure both in the same unit. Start at 0. Then compare the numbers.",
+        stem="The ___ is longer / shorter / taller than the ___.",
+    ),
+    ido=[
+        dict(wide=True, prompt="Measure both. Write &lt;, &gt; or =.", svg=rulers([("ribbon", 7), ("pencil", 10)]),
+             work=SYM("7 cm", "10 cm"), a="<",
+             notes="Both start at 0. The ribbon ends at 7, the pencil at 10. 7 is less than 10, so the ribbon is shorter: 7 cm < 10 cm."),
+        dict(wide=True, prompt="Circle the word.", svg=heights([("plant", 41, "41 cm"), ("bottle", 19, "19 cm")], H=170, w=80),
+             work=WORD("The plant", "the bottle", ("taller", "shorter")), a="taller",
+             notes="Compare the tens first: 4 tens is more than 1 ten. 41 > 19, so the plant is taller."),
+        dict(prompt="Write &lt;, &gt; or =.", svg=None, work=SYM("3 m", "3 cm"), a=">",
+             notes="Same number, different units. A meter is much longer than a centimeter, so 3 m > 3 cm."),
+    ],
+    wedo=[
+        dict(wide=True, prompt="Measure both. Write &lt;, &gt; or =.", svg=rulers([("crayon", 8), ("straw", 5)]), work=SYM("8 cm", "5 cm"), a=">"),
+        dict(prompt="Circle the word.", svg=strips([("A", 12, RED), ("B", 9, BLU)], u=26), work=WORD("A", "B"), a="longer"),
+        dict(prompt="Order the lengths. Start with the shortest.", svg=strips([("A", 9, RED), ("B", 4, BLU), ("C", 12, GRN)], u=26),
+             work=fr("{B} {B} {B}"), a="B, A, C"),
+        dict(prompt="Tiny says: “The tree is 2 m. The pencil is 15 cm. The pencil is longer because 15 > 2.” Circle True or False.",
+             svg=None, work=TF, a="False. 2 m is longer than 15 cm."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Circle the word.", svg=strips([("A", 6, YEL), ("B", 11, GRN)], u=26), work=WORD("A", "B"), a="shorter"),
+        dict(stars=1, prompt="Write &lt;, &gt; or =.", svg=None, work=SYM("14 cm", "17 cm"), a="<"),
+        dict(stars=1, prompt="Measure both. Write &lt;, &gt; or =.", svg=rulers([("pencil", 9), ("ribbon", 6)]), work=SYM("9 cm", "6 cm"), a=">"),
+        dict(stars=2, prompt="Write &lt;, &gt; or =.", svg=heights([("door", 60, "60 cm"), ("tower", 60, "60 cm")], H=150, w=70),
+             work=SYM("60 cm", "60 cm"), a="="),
+        dict(stars=2, prompt="Write &lt;, &gt; or =.", svg=None, work=SYM("52 m", "25 m"), a=">"),
+        dict(stars=2, prompt="Circle all the lengths longer than 10 cm.", svg=None, work=choices(["8 cm", "12 cm", "10 cm", "21 cm"]), a="12 cm and 21 cm"),
+        dict(stars=3, wide=True, prompt="Order the heights. Start with the tallest.", svg=heights([("tree", 50, "50 m"), ("building", 70, "70 m"), ("door", 20, "20 m")], H=170, w=80),
+             work=fr("{B} {B} {B}"), a="B, A, C"),
+        dict(stars=3, wide=True, prompt="Tiny says: “8 m is shorter than 10 cm because 8 < 10.” Explain why Tiny is wrong.", svg=None,
+             work=frs("A meter is {B} than a centimeter.", "So 8 m is {B} than 10 cm."), a="longer; longer"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Measure both. Write &lt;, &gt; or =.", svg=rulers([("straw", 11), ("crayon", 7)]), work=SYM("11 cm", "7 cm"), a=">"),
+        dict(wide=True, prompt="Order the lengths. Start with the shortest.", svg=strips([("A", 10, RED), ("B", 13, BLU), ("C", 6, GRN)], u=26),
+             work=fr("{B} {B} {B}"), a="C, A, B"),
+    ],
+)
+L["student_intro"] = "In this lesson we will measure 2 things and compare them. We use longer, shorter and taller."
+finish_warm(L, WARM4, "Give cubes for box 1, a ruler for box 2, a hundred square for box 3 and base ten for box 4.")
+
+L["guide_src"] = "Guide D · WRM Y2 · Spring · Block 3 · Step 3 · Compare lengths and heights"
+L["guide_url"] = "https://drive.google.com/file/d/1Zj66oiG6psJ7RluYTCG3XlbHLtGUVMRs/view"
+L["guide"] = guide(
+    one="To compare 2 lengths or heights, measure both in the same unit from 0, then compare the numbers: “The ___ is longer / shorter / taller than the ___.”",
+    dnm="measure both before you decide, and check the units: 3 m is longer than 3 cm. Compare the tens first: 41 > 19.",
+    model="Rulers (cm) and a meter stick with each object lined up at 0; things standing on one base line.",
+    avoid="Comparing by look only; adding or subtracting lengths (later).",
+    strands=["add within 20 (fluency)", "length (last week)", "compare numbers (last month)", "subtract 2-digit numbers (last term)"],
+    checks=["Measure from 0.", "9 > 6.", "Taller."],
+    gate="if a student cannot line up an object with 0 and read the number, re-teach measuring before comparing.",
+    vocab=[("longer", "has more length"), ("shorter", "has less length or height"), ("taller", "has more height")],
+    words=["“Which do you think is longer? Let's measure both.”", "“Where does the object start on the ruler?”",
+           "“Are the units the same?”"],
+    routine="Estimate. Measure A from 0. Measure B from 0. Check the units. Compare the numbers. Say the sentence.",
+    route=["Estimate: which is longer?", "Measure A: line up with 0, read the number.", "Measure B the same way.",
+           "Compare the numbers with < > =.", "Say: “The ___ is longer than the ___.”", "Check the units: m and cm. Order 3 lengths."],
+    ido_watch=["<b>Says 19 cm is taller (9 > 1):</b> “Compare the tens first.”",
+               "<b>Says 3 m = 3 cm:</b> “Is a meter the same as a centimeter?”"],
+    talk="Partner A measures. Partner B checks it starts at 0. Both say “The ___ is longer than the ___.” Swap.",
+    wedo_watch=["<b>Agrees with Tiny:</b> “Look at the units. A meter is longer than a ruler.”", "<b>Orders tallest first:</b> “Start with the shortest.”"],
+    stuck="Lay real strips side by side from one line. Then measure each and say the numbers.",
+    indep="Check every student's first ★ problem within 2 minutes. Rulers and strips at a station. Read each question aloud.",
+    skip="Protect: same unit, then compare the numbers. Leave ordering 3 and Explain why until < > = is secure.",
+    exits=["11 cm > 7 cm: measures and compares.", "C, A, B: orders 3 lengths."],
+    show="Show 8 m and 10 cm. “Tiny says 8 m is shorter. Who is right? Why?”",
+    stems="“The ___ is longer / shorter / taller than the ___.” “___ cm is less than ___ cm.” “A meter is longer than a centimeter.”",
+    support="Centimeter rulers, a meter stick, paper strips, cubes, real classroom objects.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: longer, shorter, taller.",
+                      point="When both are measured in the same unit from 0, the bigger number is the longer (or taller) one.",
+                      ell="Hold 2 pencils: “longer”, “shorter”. Stand 2 students: “taller”. Students echo with gestures.",
+                      student="“The pencil is longer than the ribbon.” Rehearse: choral, partner, on your own.",
+                      tier2="Students line up 2 real objects at 0 on a ruler and point to where each ends.",
+                      watch="Students who start the object at 1. Response: “Start at 0.”")
+
+attach(L, {
+    "prereq": [
+        N("In this problem we measure from 0.", "The crayon starts at 0 and ends at 5.", ["Start at 0.", "Find the end: 5.", "Write 5 cm."],
+          "Frame: “The crayon is 5 cm.”", "Use a real ruler.", "Writing 6 (counts the marks). Response: “Read the number at the end.”", tools=[RU(5, 0, "crayon")]),
+        N("In this problem we compare numbers.", "9 is greater than 6.", ["Compare 9 and 6.", "Write >."], "Frame: “9 is greater than 6.”",
+          "Use cube towers.", "Writing <. Response: “The open side faces the greater number.”", tools=[CMP(9, 6)]),
+        N("In this problem we find taller.", "B goes higher from the same line.", ["Look at the tops.", "Circle B."], "Frame: “B is taller.”",
+          "Stand 2 objects on a table.", "Circling A. Response: “Which goes higher?”"),
+    ],
+    "ido": [
+        N("In this problem we measure 2 things.", "7 < 10, so the ribbon is shorter.", ["Measure A: 7.", "Measure B: 10.", "Compare: 7 < 10."],
+          "Frame: “The ribbon is shorter than the pencil.”", "Measure real objects.", "Comparing by look. Response: “Measure both first.”",
+          say="“Where does the object start on the ruler?”", tools=[RU(7, 0, "ribbon"), RU(10)]),
+        N("In this problem we compare heights.", "Tens first: 4 tens > 1 ten, so 41 > 19.", ["Read 41 and 19.", "Compare the tens.", "Circle taller."],
+          "Frame: “The plant is taller than the bottle.”", "Use base ten for 41 and 19.", "Says 19 is bigger (9 > 1). Response: “Compare the tens first.”",
+          tools=[CMP(41, 19)]),
+        N("In this problem the units are different.", "1 meter is much longer than 1 centimeter, so 3 m > 3 cm.", ["Same number.", "Check the units.", "Write >."],
+          "Frame: “3 m is longer than 3 cm.”", "Show a meter stick and a 1 cm cube.", "Writing =. Response: “Are the units the same?”",
+          say="“Are the units the same?”", tools=[CMP(300, 3)]),
+    ],
+    "wedo": [
+        N("In this problem we measure 2 things.", "8 > 5.", ["Measure A: 8.", "Measure B: 5.", "Write >."], "Partner checks 0.",
+          "Measure real objects.", "Writing <. Response: “The open side faces the greater.”", tools=[RU(8, 0, "crayon"), RU(5, 0, "stick")]),
+        N("In this problem we compare strips.", "12 cm > 9 cm, so A is longer.", ["Read A: 12.", "Read B: 9.", "Circle longer."],
+          "Frame: “A is longer than B.”", "Use paper strips.", "Circling shorter. Response: “Which number is greater?”", tools=[CMP(12, 9)]),
+        N("In this problem we order 3 lengths.", "4 < 9 < 12: B, A, C.", ["Find the shortest: B.", "Then A.", "Then C."],
+          "Frame: “B is the shortest.”", "Order 3 real strips.", "Starting with the longest. Response: “Start with the shortest.”", tools=[CMP(4, 9)]),
+        N("In this problem we check Tiny.", "2 m is much longer than 15 cm: check the units.", ["Look at the units.", "m is longer.", "Circle False."],
+          "Frame: “False. The tree is longer.”", "Meter stick and a pencil.", "Agreeing with Tiny. Response: “Check the units first.”", tools=[CMP(200, 15)]),
+    ],
+    "youdo": [
+        N("In this problem we compare strips.", "6 < 11, so A is shorter.", ["Read A and B.", "Circle shorter."], "Frame: “A is shorter than B.”",
+          "Use paper strips.", "Circling longer. Response: “Which number is less?”", tell="“Compare the numbers.”", tools=[CMP(6, 11)]),
+        N("In this problem the units are the same.", "14 < 17.", ["Compare tens: same.", "Compare ones: 4 < 7.", "Write <."],
+          "Frame: “14 cm is shorter than 17 cm.”", "Use a number line.", "Writing >. Response: “Which is greater?”", tell="“Same unit: compare the numbers.”", tools=[CMP(14, 17)]),
+        N("In this problem we measure 2 things.", "9 > 6.", ["Measure A.", "Measure B.", "Write >."], "Frame: “The pencil is longer.”",
+          "Measure real objects.", "Starting at 1. Response: “Start at 0.”", tell="“Start at 0.”", tools=[RU(9), RU(6, 0, "ribbon")]),
+        N("In this problem the heights are equal.", "60 cm and 60 cm are the same: =.", ["Read both.", "Same: write =."], "Frame: “They are the same height.”",
+          "Stand 2 equal towers.", "Writing >. Response: “Are the numbers the same?”", tell="“Same number and unit: =.”", tools=[CMP(60, 60)]),
+        N("In this problem we compare tens first.", "5 tens > 2 tens, so 52 > 25.", ["Compare tens: 5 and 2.", "Write >."], "Frame: “52 m is longer than 25 m.”",
+          "Use base ten.", "Writing <. Response: “Look at the tens.”", tell="“Tens first.”", tools=[CMP(52, 25)]),
+        N("In this problem we circle all.", "12 and 21 are more than 10. 10 is not longer than 10.", ["Check each number.", "Circle 12 cm and 21 cm."],
+          "Frame: “12 cm is longer than 10 cm.”", "Use a number line.", "Circling 10 cm. Response: “Is 10 longer than 10?”",
+          tell="“There can be more than 1 answer.”", tools=[CMP(12, 10)]),
+        N("In this problem we order 3 heights.", "70 > 50 > 20: B, A, C.", ["Tallest: B.", "Then A.", "Then C."], "Frame: “The building is the tallest.”",
+          "Write each height on a card.", "Starting with the shortest. Response: “Start with the tallest.”",
+          tell="“Read the start word: tallest.”", reveals="Orders by height. Skip if overloaded.", tools=[CMP(70, 50)]),
+        N("In this problem Tiny is wrong.", "A meter is much longer than a centimeter, so 8 m is longer than 10 cm.", ["Check the units.", "Write longer.", "Write longer."],
+          "Frame: “A meter is longer than a centimeter.”", "Meter stick and a 1 cm cube.", "Agreeing with Tiny. Response: “Check the units.”",
+          tell="“Look at the units.”", reveals="Explains units. Skip if overloaded.", tools=[CMP(800, 10)]),
+    ],
+    "exit": [
+        N("In this problem we measure 2 things.", "11 > 7.", ["Measure both.", "Write >."], "Read the question aloud.",
+          "Read aloud; no prompting.", "Writing <. Note it.", reveals="Measures and compares."),
+        N("In this problem we order 3 lengths.", "C (6), A (10), B (13).", ["Shortest first."], "Read the question aloud.",
+          "Read aloud.", "Longest first. Note it.", reveals="Orders 3 lengths."),
+    ],
+})
