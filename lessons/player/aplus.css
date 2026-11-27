@@ -277,7 +277,7 @@ html.aplus .ap-host>.panel>.pb2{flex:1 1 auto;min-height:0;overflow:auto;max-hei
 html.aplus .ap-host>.panel>.rz{display:none}
 html.aplus .panel{border-radius:14px}
 html.aplus .panel .ph{background:var(--c-tool-h);color:var(--c-tool-ht);min-height:52px;padding:2px 6px 2px 12px;border-radius:12px 12px 0 0;gap:4px}
-html.aplus .panel .ph .pt{flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:16px}
+html.aplus .panel .ph .pt{flex:1 1 auto;min-width:36px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:16px}
 html.aplus .panel .ph .pbtns{display:flex;align-items:center;gap:2px;flex:none}
 html.aplus .panel .ph button{min-width:44px;height:44px;margin:0!important;border-radius:10px;font-size:19px;display:inline-flex;align-items:center;justify-content:center;padding:0 6px;color:var(--c-tool-ht)}
 html.aplus .panel .ph button:hover{background:rgba(255,255,255,.12)}
@@ -297,7 +297,7 @@ html.aplus #apStage.band{border-top-width:1px;transform:translateY(24px)}
 html.aplus #apStage.band.e-top{border-top-width:0;border-bottom-width:1px;transform:translateY(-24px)}
 html.aplus #apStage.split{border-left-width:1px;transform:translateX(24px)}
 html.aplus #apStage.split.e-left{border-left-width:0;border-right-width:1px;transform:translateX(-24px)}
-html.aplus #apStage.on{opacity:1;pointer-events:auto;transform:none}
+html.aplus #apStage.on,html.aplus #apStage.on.band.e-top,html.aplus #apStage.on.split.e-left{opacity:1;pointer-events:auto;transform:none}
 html.aplus #apStage.resizing{transition:none}
 html.aplus #apStage .st-in{position:relative;flex:1;min-height:0}
 html.aplus #apStage .st-edge{position:absolute;z-index:3;touch-action:none;display:flex;align-items:center;justify-content:center}

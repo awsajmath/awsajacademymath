@@ -399,6 +399,9 @@
         const pdf = await pdfjsLib.getDocument(src).promise;
         pdfCam.innerHTML = '';
         const ro = window.ResizeObserver ? new ResizeObserver(es => es.forEach(en => { const i = pdfPages.findIndex(p => p && p.cv === en.target); if (i >= 0) pdfRedraw(i); })) : null;
+        // every page first (its real size, white), so the problem in focus has its place at once and nothing jumps;
+        // then the pictures are drawn into them one by one
+        const pages = [];
         for (let n = 1; n <= pdf.numPages; n++) {
           const page = await pdf.getPage(n);
           const vp = page.getViewport({ scale: 1240 / page.getViewport({ scale: 1 }).width });
@@ -410,12 +413,12 @@
           P.inkApi.bind(cv, () => pdfInk[i] || [], l => { pdfInk[i] = l; }, () => pdfRedraw(i), 1240 / 1600 * 1.1, pdfStore);
           cv.addEventListener('pointerdown', () => { pdfLast = i; });
           if (ro) ro.observe(cv);
-          await page.render({ canvasContext: base.getContext('2d'), viewport: vp }).promise;
-          pdfRedraw(i);
-          const q = N.sheetQ();
-          if (view === 'pdf' && (!q || q.p === i || i === 0)) { mirrorPdfFocus(); if (!pdfC.free) pdfC.fit(false); camHTML(); }
+          pages.push([page, base, vp, i]);
         }
-        mirrorPdfFocus(); if (view === 'pdf') { pdfC.fit(false); camHTML(); }
+        mirrorPdfFocus(); if (view === 'pdf' && !pdfC.free) { pdfC.fit(false); camHTML(); }
+        const qp = (N.sheetQ() || {}).p;
+        pages.sort((a, b) => (b[3] === qp) - (a[3] === qp));          // the page in focus is drawn first
+        for (const [page, base, vp, i] of pages) { await page.render({ canvasContext: base.getContext('2d'), viewport: vp }).promise; pdfRedraw(i); }
       } catch (e) { pdfCam.innerHTML = `<div class="sheetmsg">The PDF could not be shown here (${esc(e.message)}). <a href="${esc(src)}" target="_blank">Open it</a></div>`; }
     }
     // the sheet problem in focus, on the PDF page (the same map: L.sheetMap)
@@ -519,7 +522,9 @@
       return el;
     }
     function order() { S.tabs.sort((a, b) => (PINNED.includes(b.id) ? 1 : 0) - (PINNED.includes(a.id) ? 1 : 0) || (PINNED.includes(a.id) ? PINNED.indexOf(a.id) - PINNED.indexOf(b.id) : 0)); }
-    function fixActive() { if (!tab(S.active)) S.active = 'guide'; }
+    // a tool that is out (on the stage, floating, on the problem) is seen there: its tab is a shadow, and the deck shows
+    // the guide (tap the shadow tab to bring the tool in)
+    function fixActive() { if (!tab(S.active) || tabOut(S.active)) S.active = 'guide'; }
     function render() {
       order(); fixActive();
       const live = new Map($$('.ap-tab', tabsEl).filter(e => !e.classList.contains('closing')).map(e => [e.dataset.id, e]));
@@ -779,7 +784,7 @@
       if (fresh) capTools(id);
       if (!quiet && !restoring) {
         if (w.where === 'tab') activate('tool:' + id);
-        else { S.active = 'tool:' + id; render(); el.classList.remove('ap-pulse'); void el.offsetWidth; el.classList.add('ap-pulse'); }
+        else { if (S.active === 'tool:' + id) S.active = 'guide'; render(); el.classList.remove('ap-pulse'); void el.offsetWidth; el.classList.add('ap-pulse'); }
       } else render();
       if (!fresh && quiet) noteUpdated(w);
       schedule(); save();
@@ -830,7 +835,7 @@
         if (prev && prev !== id && W[prev] && W[prev].where === 'stage') { W[prev].where = 'tab'; W[prev].tucked = true; LS.set('out:' + W[prev].k, { kind: 'stage', edge: edgeOf(W[prev].k) }); mount(W[prev]); }
         w.where = 'stage'; S.stage = id;
       }
-      w.tucked = false; w.used = Date.now(); S.active = 'tool:' + id;
+      w.tucked = false; w.used = Date.now(); if (S.active === 'tool:' + id) S.active = 'guide';   // it is on the stage now: the deck shows the guide again
       mount(w, { from }); render(); schedule(); save();
       setTimeout(fitHosted, DUR + 60);
     }
@@ -1052,7 +1057,12 @@
       const c = cfg && typeof cfg === 'object' ? cfg : null;
       // already open with no set-up: show it (the player would close it)
       const open = Object.values(W).find(w => w.k === k && w.el.isConnected);
-      if (open && !c) { if (isOut(open)) { open.el.classList.remove('ap-pulse'); void open.el.offsetWidth; open.el.classList.add('ap-pulse'); } else activate('tool:' + open.id); return; }
+      if (open && !c) {
+        if (isOut(open)) { open.el.classList.remove('ap-pulse'); void open.el.offsetWidth; open.el.classList.add('ap-pulse'); }
+        else if (open.tucked) sendOut(open.id);           // it came in from its place: back out there
+        else activate('tool:' + open.id);
+        return;
+      }
       try { t[1](c || undefined); } catch (e) { console.error(e); }
     }
     A.openTool = openTool;
