@@ -359,3 +359,6 @@ L["warm4_guides"] = [
         watch="Writing 3:20. Response: “Short hand: the hour. Long hand: the minutes.”", tools=[{"k": "clock", "time": "4:15"}],
         support=_S(["Set a clock to 4:00. Move the long hand to the 3, counting 5, 10, 15."], ["Draw the clock. Write 5, 10, 15 by the 1, 2, 3."], "“A quarter past 4 is 4:15.”", {"k": "clock", "time": "4:15"})),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Fraction notation, numerator and denominator are Grade 3 (3.NF.A.1); Grade 2 uses the words halves, thirds, fourths (2.G.A.3)."

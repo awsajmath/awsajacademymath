@@ -239,3 +239,6 @@ L["warm4_guides"] = [
        support=_S(["Lay out the coins, biggest first.", "Count on: 25, 50, 60, 65."], ["Draw a number line. Jump +25, +25, +10, +5."], "“We count the value: 65 dh.”",
                   {"k": "numberline", "from": 0, "to": 65, "step": 5, "labels": "ends", "jumps": [[0, 25, "+25"], [25, 50, "+25"], [50, 60, "+10"], [60, 65, "+5"]]})),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Times tables are Grade 3 (3.OA.B.5, 3.OA.C.7)."

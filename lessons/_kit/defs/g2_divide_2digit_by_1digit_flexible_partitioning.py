@@ -276,3 +276,6 @@ _add_support(L, {
              _S(["Show 87 with rods and cubes.", "Share 60 into 3 groups: 20 each. Share 27: 9 each.", "No cubes left over."], ["Draw 87 into 60 and 27.", "Ring both in the 3 times table."],
                 "“Multiples of 3 share into 3 with none left.”", [MC(3), PW(87, [60, 27])])],
 })
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: 2-digit ÷ 1-digit with partitioning is Grade 4 (4.NBT.B.6)."

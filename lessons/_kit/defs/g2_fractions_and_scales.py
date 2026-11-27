@@ -274,3 +274,6 @@ L["warm4_guides"] = [
        support=_S(["Build 68: 6 rods, 8 cubes.", "Take away 2 rods and 3 cubes. Count what is left."], ["Draw 6 sticks and 8 dots.", "Cross out 2 sticks and 3 dots."],
                   "“Ones from ones, tens from tens.”", {"k": "bundles", "tens": 6, "ones": 8})),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Reading a scale as a fraction (3/4) uses fraction notation and fractions on a number line, Grade 3 (3.NF.A.1-2); Grade 2 uses halves, thirds, fourths of shapes (2.G.A.3)."

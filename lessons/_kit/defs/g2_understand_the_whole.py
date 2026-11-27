@@ -289,3 +289,6 @@ warm(L, [
       [SH2(["pentagon"])],
       S(["Make a pentagon with 5 straws. Count the straws."], ["Draw a pentagon. Tick each side."], "“5 sides: a pentagon.”", [SH2(["pentagon"])])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Fractions that make 1 whole (4/9 + 5/9 = 1) are Grade 3 (3.NF.A.1, 3.NF.A.3c) and Grade 4 (4.NF.B.3)."

@@ -266,3 +266,6 @@ L["warm4_guides"] = [
 from defs._yb20 import no_slash, fwords  # noqa: E402
 no_slash(L)
 L["warm4_guides"] = [fwords(g) for g in L["warm4_guides"]]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Fractions on a number line are Grade 3 (3.NF.A.2)."

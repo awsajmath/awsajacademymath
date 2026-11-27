@@ -357,3 +357,6 @@ close_gaps(L, {
          ell="Frame: “It is half past ___.”", tier2="Move the hands on a clock.", watch="Writing 8:30. Response: “The short hand has not reached 8.”", tools=[CLK("7:30")],
          support=S(["Set a clock to 7:00. Move the long hand to 6."], ["Draw the clock. Shade the half."], "“Half way round: 30 minutes.”", [CLK("7:30")])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Multiplication problems (how many ways) are Grade 3 (3.OA.A.3)."

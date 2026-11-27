@@ -248,3 +248,6 @@ L["warm4_guides"] = [
 ]
 
 finish36(L)
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Division is Grade 3 (3.OA.A.2, 3.OA.C.7)."

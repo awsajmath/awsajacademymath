@@ -272,3 +272,6 @@ warm_guides(L, [
          support=S(["Share 4 rods into 2 groups.", "Each group has 2 rods: 20."], ["Draw a bar of 40. Split it into 2 equal parts.", "Write 20 in each part."],
                    "“Half: 2 equal parts.”", [{"k": "barmodel", "mode": "share", "total": 40, "groups": 2, "each": 20}])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Perimeter is Grade 3 (3.MD.D.8)."

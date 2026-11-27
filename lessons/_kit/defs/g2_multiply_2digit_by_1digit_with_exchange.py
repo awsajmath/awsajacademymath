@@ -276,3 +276,6 @@ warm(L, [
       S(["Set a toy clock to 2 o’clock.", "Move the long hand half way round, to 6."], ["Draw a clock. Shade the half from 12 to 6."],
         "“Half way round is half past.”", [CLK("2:30", digital=False, hands=True)])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: 2-digit x 1-digit multiplication is Grade 4 (4.NBT.B.5)."

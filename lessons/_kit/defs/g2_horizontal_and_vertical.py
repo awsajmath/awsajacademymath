@@ -269,3 +269,6 @@ for _k in ("prereq", "ido", "wedo", "youdo", "exit"):
 # ---- 27 Nov (player QA gaps): each warm-up box shows its own wording, tools and support card (L['warm4_guides'])
 from defs._g2gap import close_gaps  # noqa: E402
 close_gaps(L)
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Horizontal and vertical lines are not named in the K-5 CCSS; the lesson names lines of symmetry (4.G.A.3) and acute angles (4.G.A.1), Grade 4."

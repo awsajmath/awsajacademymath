@@ -262,3 +262,6 @@ L["warm4_guides"] = [
        support=_S(["Build 3 flats, 4 rods and 6 cubes on a chart.", "Write the digit under each column."], ["Draw squares, sticks and dots in H, T, O.", "Read the number."],
                   "“3 hundreds, 4 tens and 6 ones is 346.”", {"k": "pvchart", "digits": 346})),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: 2-digit ÷ 1-digit is Grade 3-4 (3.OA.C.7, 4.NBT.B.6)."

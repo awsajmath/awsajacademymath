@@ -237,3 +237,6 @@ L["warm4_guides"] = [
        support=S(["Build 72 with 7 rods and 2 cubes.", "Swap 1 rod for 10 cubes. Take away 4 rods and 8 cubes.", "Count: 24."],
                  ["Number line: jump from 48 to 50, 70, 72. Add the jumps."], "“A ten can be split into 10 ones.”", [{"k": "column", "op": "-", "a": 72, "b": 48, "mode": "steps"}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: 2-digit x 1-digit multiplication is Grade 4 (4.NBT.B.5)."

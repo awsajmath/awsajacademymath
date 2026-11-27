@@ -328,3 +328,6 @@ close_gaps(L, {
          ell="Frame: “A hexagon has ___ sides.”", tier2="Make it with 6 straws.", watch="Counting a side twice. Response: “Start at the dot.”", tools=[SHAPE("hexagon")],
          support=S(["Make a hexagon with 6 straws."], ["Number each side 1 to 6."], "“6 sides.”", [SHAPE("hexagon")])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Equivalent fractions are Grade 3 (3.NF.A.3a)."

@@ -248,8 +248,8 @@ HUN = lambda *ns: {"k": "hundred", "shade": list(ns)}
 WARM4 = [
     wcalc("5 × 2 =", "10", "Multiply", "fluency"),
     Wm('<p class="frame">1 hour = ' + BOX + ' minutes</p>', "60", "1 hour = ___ minutes", "Time", "last month"),
-    Wm(wq("Circle the greater fraction.", None, None) + '<p class="frame"><span class="pick">1/3</span> <span class="pick">1/5</span></p>',
-       "1/3", "Circle the greater fraction: 1/3 or 1/5", "Fractions", "last week"),
+    Wm(wq("A cake is cut into 3 equal parts. Circle the name of each part.", None, None) + '<p class="frame"><span class="pick">a half</span> <span class="pick">a third</span> <span class="pick">a fourth</span></p>',
+       "a third", "3 equal parts: each part is a half, a third or a fourth?", "Fractions", "last week"),   # off-grade audit 27 Nov: was comparing 1/3 and 1/5 (3.NF.A.3d)
     Wm(wq("Circle the unit. A bus is 12 ___ long.", None, None) + '<p class="frame"><span class="pick">cm</span> <span class="pick">m</span></p>',
        "m", "Circle the unit. A bus is 12 ___ long. cm or m?", "Length", "last term"),
 ]
@@ -315,7 +315,7 @@ upgrade(L, {
         dict(intro="In this problem we find a 10 in the ones.", steps=["Circle 9 and 1.", "Tens: 50.", "Ones: 10 + 6 = 16.", "50 + 16 = 66."], tools=[BUN(19), BUN(11), BUN(36)]),
     ],
 }, WARM4, "In this lesson we will add up to four 2-digit numbers. We add the tens, then the ones, and look for a 10.",
-   "Read every box aloud. Have a multiplication chart, a clock, fraction strips and a ruler ready.",
+   "Read every box aloud. Have a multiplication chart, a clock, paper strips to fold and a ruler ready.",
    learn=dict(intro="In this part we learn 3 words: tens, ones, make 10.",
               point="Tens join tens and ones join ones. 10 ones make 1 new ten, so when the ones make 10 or more, the tens grow by 1."))
 finish(L)
@@ -382,12 +382,12 @@ L["warm4_guides"] = [
         tools=[{"k": "clock", "time": "8:00", "to": "9:00"}],
         support=dict(concrete=["Turn the minute hand of a clock once around.", "Count in 5s as it passes each number: 60."], visual=["Draw a clock.", "Write 5, 10, 15 ... 60 around it."],
                      say="“1 hour is 60 minutes.”", tools=[{"k": "clock", "time": "8:00", "to": "9:00"}])),
-    _gdl(intro="In this box we circle the greater fraction: 1 third or 1 fifth.", steps=["Show 2 bars the same size.", "Split one into 3 equal parts, one into 5.", "Compare 1 part of each. Circle 1 third."],
-        point="The whole is the same. 3 parts are bigger than 5 parts, so 1 third is greater than 1 fifth.", ell="Frame: “1 third is greater than 1 fifth.”",
-        tier2="Fold 2 paper strips into 3 and 5 equal parts.", watch="Circling 1 fifth because 5 > 3. Response: “More parts means smaller parts.”",
-        tools=[{"k": "fractionlines", "dens": [3, 5], "marks": ["1/3", "1/5"]}],
-        support=dict(concrete=["Fold one paper strip into 3 equal parts, one into 5.", "Hold 1 part of each side by side."], visual=["Draw 2 bars the same length.", "Split them into 3 and 5. Shade 1 part of each."],
-                     say="“Fewer parts, bigger parts.”", tools=[{"k": "fractionbar", "den": 3, "shaded": 1}, {"k": "fractionbar", "den": 5, "shaded": 1}])),
+    _gdl(intro="In this box we name the parts of a cake cut into 3 equal parts.", steps=["Count the equal parts: 3.", "3 equal parts are thirds.", "Each part is a third. Circle a third."],
+        point="2 equal parts are halves, 3 equal parts are thirds, 4 equal parts are fourths (2.G.A.3).", ell="Frame: “Each part is a third.”",
+        tier2="Fold a paper strip into 3 equal parts.", watch="Circling a half. Response: “How many equal parts? 3.”",
+        tools=[{"k": "fractionbar", "den": 3, "shaded": 1}],
+        support=dict(concrete=["Fold a paper strip into 3 equal parts.", "Point to each part: a third, a third, a third."], visual=["Draw a bar split into 3 equal parts.", "Write 'a third' in each part."],
+                     say="“3 equal parts: thirds.”", tools=[{"k": "fractionbar", "den": 3, "shaded": 1}])),
     _gdl(intro="In this box we choose cm or m for a bus.", steps=["Think: a bus is very long.", "A meter is about 1 big step.", "12 big steps fits a bus. Circle m."],
         point="We use meters for long things and centimeters for small things. 12 cm is the size of a pencil.", ell="Frame: “A bus is 12 ___ long.”",
         tier2="Show a 12 cm pencil and a meter stick.", watch="Circling cm. Response: “Is a bus as long as a pencil?”",

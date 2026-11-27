@@ -265,3 +265,6 @@ L["warm4_guides"] = [
         support=dict(concrete=["Set a clock to 3:25.", "Move the long hand from 12, counting in 5s to 5: 25."], visual=["Draw a clock.", "Write 5, 10, 15, 20, 25 to the 5."],
                      say="“25 minutes past 3: 3:25.”", tools=[{"k": "clock", "time": "3:25"}])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Non-unit fractions in fraction notation are Grade 3 (3.NF.A.1)."

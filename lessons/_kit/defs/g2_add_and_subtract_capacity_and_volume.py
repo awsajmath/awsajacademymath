@@ -275,3 +275,6 @@ L["warm4_guides"] = [
          support=dict(concrete=["Make 65: 6 rods, 5 cubes.", "Take away 2 rods and 1 cube.", "Count: 44."], visual=["Draw a number line from 65.", "Jump back 20, then 1."],
                       say="“Take away the tens. Then the ones.”", tools=[NLT(40, 70, 1, [[65, 45, "−20"], [45, 44, "−1"]])])),
 ]
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Liquid volume word problems are Grade 3 (3.MD.A.2)."

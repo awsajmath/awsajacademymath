@@ -276,3 +276,6 @@ warm(L, [
        S(["Lay out 50, 25, 10 and 5 dh.", "Count on: 50, 75, 85, 90."], ["Draw the coins. Jump on a number line: 50, 75, 85, 90."],
          "“Big coins first. Count on.”", [MONEY(coins=[50, 25, 10, 5]), NL(0, 90, 5, labels=[0, 50, 75, 85, 90], marks=[50, 75, 85, 90])])),
 ])
+
+# Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 2 CCSS: Fractions of a set of objects are beyond Grade 2 (3.NF.A.1, 4.NF.B.4)."
