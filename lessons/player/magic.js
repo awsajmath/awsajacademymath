@@ -1,0 +1,671 @@
+/* Magic pen tools for the lesson player (Tim, 27 Nov): two extra pen modes, in the Slides and the Student sheet views,
+   with a finger, a stylus (Promethean board) or a mouse.
+   🪄 Magic colour: tap a part of a picture (a rod, a cube, a square of a hundred flat, a counter, a fraction part, a bar
+      segment, a shape) and it fills with the chosen colour (6 colours). Tap it again with the same colour to clear it.
+      Only the smallest shape under the finger is coloured, never text or the page.
+   ✨ Magic answer: tap an empty answer box (a write-in box, a number-track box, a choice) and its answer appears in it;
+      tap it again to hide it. Choices: the correct one(s) get a ring.
+   Both are overlays on the page on screen (the lesson files never change). Clear (🗑) removes them from the slide or
+   sheet page, Undo (↶) takes back the last one. Nothing is saved.
+   Answers come from the page itself: the sheet's data-an on its boxes (render_sheet2.annotate_answers), otherwise the
+   problem's answer on the slides (the "Answer:" line, the answer slides, LESSON.warm4), matched to the problem's boxes
+   in order (the same rule as annotate_answers). Loaded by player.js; window.AwsajMagic.audit() counts the coverage. */
+(function () {
+  'use strict';
+  const P = window.AwsajPlayer;
+  if (!P || window.AwsajMagic) return;
+  const L = window.LESSON || {};
+  const $ = id => document.getElementById(id);
+  const COLORS = [['#E53935', 'Red'], ['#FB8C00', 'Orange'], ['#FDD835', 'Yellow'], ['#43A047', 'Green'], ['#1E88E5', 'Blue'], ['#D81B60', 'Pink']];
+  const ANS = '#6A1B9A';                     // the answers' colour: not a pen colour, not a magic colour
+  const PROB_SEL = '.wcell, .acell, .ccell, .ylist > li, .ecell';
+  const SHAPES = 'rect,circle,ellipse,polygon,path';
+  let mode = null;                           // null, 'color' or 'answer'
+  let col = (() => { try { const c = localStorage.getItem('awsajPlayer:magicColor'); return COLORS.some(x => x[0] === c) ? c : COLORS[0][0]; } catch (e) { return COLORS[0][0]; } })();
+  const toast = t => { try { P.nav.toast(t); } catch (e) { } };
+  const pmode = () => { try { return P.nav.mode(); } catch (e) { return document.body.classList.contains('sheetmode') ? 'sheet' : 'slides'; } };
+  const slides = [...document.querySelectorAll('#stage section')];
+
+  /* ---------- marks (the same CSS on the page and inside each sheet page's frame) ---------- */
+  const MARK_CSS = `.mg-host{position:relative!important}
+.mg-a{position:absolute;left:0;top:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;font-family:Andika,'Comic Sans MS',sans-serif;font-weight:700;color:${ANS};white-space:nowrap;pointer-events:none;line-height:1;z-index:3;overflow:visible}
+.mg-a.inl{position:static;display:inline-block;margin-left:.25em;font-size:1em}
+.mg-a.blank{background:rgba(255,255,255,.85);border-radius:4px}
+.mg-circ{position:relative!important}
+.mg-circ::after{content:'';position:absolute;left:-12px;top:-10px;right:-12px;bottom:-10px;border:4px solid ${ANS};border-radius:50%;pointer-events:none;z-index:3}
+.mg-blank{display:inline-block;position:relative}`;
+  function addCss(doc) {
+    if (!doc || doc.getElementById('mgMarkCss')) return;
+    const s = doc.createElement('style'); s.id = 'mgMarkCss'; s.textContent = MARK_CSS; (doc.head || doc.documentElement).appendChild(s);
+  }
+  addCss(document);
+
+  /* ---------- toolbar: 🪄 and ✨ after Clear, the same two on the big touch palette, colours above the 🪄 ---------- */
+  const bar = $('bar'), clr = $('clear');
+  const bc = document.createElement('button'); bc.id = 'mgColor'; bc.className = 'mgb'; bc.title = 'Magic colour: tap part of a picture to colour it (M)';
+  bc.innerHTML = '🪄<i class="mgdot"></i>';
+  const ba = document.createElement('button'); ba.id = 'mgAns'; ba.className = 'mgb'; ba.title = 'Magic answer: tap an empty answer box to show its answer';
+  ba.textContent = '✨';
+  if (clr && clr.parentNode) { clr.after(bc); bc.after(ba); } else if (bar) { bar.appendChild(bc); bar.appendChild(ba); }
+  const palBox = document.createElement('div'); palBox.id = 'mgPal';
+  palBox.innerHTML = COLORS.map(([c, n]) => `<button data-mgc="${c}" title="${n}" style="--c:${c}"><i></i></button>`).join('');
+  document.body.appendChild(palBox);
+  const pen = $('penpal');
+  if (pen) pen.insertAdjacentHTML('beforeend', `<button data-mg="color" title="Magic colour (M)">🪄</button><button data-mg="answer" title="Magic answer">✨</button>` +
+    COLORS.map(([c, n]) => `<button class="mgsw" data-mgc="${c}" title="${n}" style="--c:${c}"><i></i></button>`).join(''));
+
+  function sync() {
+    document.body.classList.toggle('mg-on', !!mode);
+    document.body.classList.toggle('mg-color', mode === 'color');
+    document.body.classList.toggle('mg-answer', mode === 'answer');
+    bc.classList.toggle('on', mode === 'color'); ba.classList.toggle('on', mode === 'answer');
+    bc.style.setProperty('--c', col);
+    document.querySelectorAll('[data-mg]').forEach(b => { if (b.tagName === 'BUTTON') b.classList.toggle('on', b.dataset.mg === mode); });
+    document.querySelectorAll('[data-mgc]').forEach(b => b.classList.toggle('on', b.dataset.mgc === col));
+    // while a magic tool is on, the pointer button is not the one lit
+    document.querySelectorAll('#bar [data-tool="point"], #penpal [data-p="point"]').forEach(b => { if (mode) b.classList.remove('on'); });
+    if (mode === 'color') placePal();
+  }
+  function placePal() {
+    const r = bc.getBoundingClientRect();
+    palBox.style.left = Math.max(4, Math.min(window.innerWidth - palBox.offsetWidth - 4, r.left + r.width / 2 - palBox.offsetWidth / 2)) + 'px';
+  }
+  function setMagic(m) {
+    if (m === mode) m = null;
+    if (m) { try { if (P.tool && P.tool() !== 'point') P.setTool('point'); } catch (e) { } }
+    mode = m; sync();
+    if (m === 'color') toast('Magic colour: tap part of a picture. Tap it again to clear it.');
+    if (m === 'answer') toast('Magic answer: tap an empty box to show its answer. Tap again to hide it.');
+  }
+  function off() { if (mode) { mode = null; sync(); try { if (P.setTool && P.tool && P.tool() === 'point') P.setTool('point'); } catch (e) { } } }
+  bc.onclick = () => setMagic('color');
+  ba.onclick = () => setMagic('answer');
+  const pickCol = c => { col = c; try { localStorage.setItem('awsajPlayer:magicColor', c); } catch (e) { } if (mode !== 'color') setMagic('color'); else sync(); };
+  palBox.addEventListener('click', e => { const b = e.target.closest('[data-mgc]'); if (b) pickCol(b.dataset.mgc); });
+  if (pen) pen.addEventListener('click', e => {               // before the palette's own handler (it would set a pen tool)
+    const b = e.target.closest('[data-mg], [data-mgc]'); if (!b) return;
+    e.stopPropagation();
+    if (b.dataset.mgc) pickCol(b.dataset.mgc); else setMagic(b.dataset.mg);
+  }, true);
+  // any pen tool, or the pointer, turns the magic off
+  new MutationObserver(() => { if (mode && document.body.classList.contains('inking')) off(); }).observe(document.body, { attributes: true, attributeFilter: ['class'] });
+  document.addEventListener('click', e => { if (mode && e.target.closest && e.target.closest('#bar [data-tool="point"], #penpal [data-p="point"]')) setTimeout(off, 0); }, true);
+  document.addEventListener('keydown', e => {
+    if (e.target && /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
+    if (e.key === 'Escape' && mode) { off(); }
+    else if ((e.key === 'm' || e.key === 'M') && !e.ctrlKey && !e.metaKey && !e.altKey) setMagic(e.shiftKey ? 'answer' : 'color');
+  }, true);
+  window.addEventListener('resize', () => { if (mode === 'color') placePal(); });
+
+  /* ---------- where a tap lands: the slide, the You Do pop-up, or a sheet page (inside its frame) ---------- */
+  function locate(x, y) {
+    const el = document.elementFromPoint(x, y); if (!el) return null;
+    if (el.closest('#bar, #penpal, #mgPal, #guide, .panel, #ydhead, #fbm, #more, #notes, #toast, #manip')) return null;
+    if (pmode() === 'sheet') {
+      const pg = el.closest('#sheet .spage'); if (!pg) return null;
+      const fr = pg.querySelector('iframe.hframe'); if (!fr || !fr.contentDocument) return null;
+      const r = fr.getBoundingClientRect(); if (!r.width) return null;
+      const lx = (x - r.left) * fr.offsetWidth / r.width, ly = (y - r.top) * fr.offsetHeight / r.height;
+      const d = fr.contentDocument, t = d.elementFromPoint(lx, ly); if (!t) return null;
+      addCss(d);
+      return { doc: d, x: lx, y: ly, el: t, kind: 'sheet', page: [...document.querySelectorAll('#sheet .spage')].indexOf(pg), root: d.body };
+    }
+    const pop = el.closest('#ydpop');
+    if (pop && !pop.hidden) return { doc: document, x, y, el, kind: 'pop', root: pop.querySelector('.ypi') || pop };
+    const sec = el.closest('#stage section'); if (!sec || !sec.classList.contains('on')) return null;
+    return { doc: document, x, y, el, kind: 'slide', root: sec };
+  }
+  const cur = () => { try { return P.nav.cur(); } catch (e) { return slides.findIndex(s => s.classList.contains('on')); } };
+  const popIdx = () => { const m = (($('ydhead') || {}).textContent || '').match(/You Do (\d+) of/); return m ? +m[1] - 1 : -1; };
+  function scopeOf(ctx) { return ctx.kind === 'sheet' ? 'sheet' : ctx.kind === 'pop' ? 's' + cur() + ':p' + popIdx() : 's' + cur(); }
+  function scopeNow() {
+    if (pmode() === 'sheet') return 'sheet';
+    const pop = $('ydpop'); return pop && !pop.hidden ? 's' + cur() + ':p' + popIdx() : 's' + cur();
+  }
+
+  /* ---------- taps: act on pointerup of a short, still press (a drag still scrolls the sheet) ---------- */
+  let down = null, swallow = 0;
+  window.addEventListener('pointerdown', e => {
+    if (!mode || !e.isPrimary || e.button > 0) { down = null; return; }
+    if (e.target.closest && e.target.closest('#bar, #penpal, #mgPal')) { down = null; return; }
+    down = { id: e.pointerId, x: e.clientX, y: e.clientY, t: performance.now() };
+  }, true);
+  window.addEventListener('pointerup', e => {
+    if (!mode || !down || e.pointerId !== down.id) return;
+    const d = down; down = null;
+    if (Math.hypot(e.clientX - d.x, e.clientY - d.y) > 16 || performance.now() - d.t > 1200) return;
+    const ctx = locate(e.clientX, e.clientY); if (!ctx) return;
+    let done = false;
+    try { done = mode === 'color' ? colorAt(ctx) : answerAt(ctx); } catch (err) { console.warn('magic', err); }
+    if (done) swallow = performance.now();
+  }, true);
+  // the click after a handled tap does not also pick a problem or open the pop-up
+  window.addEventListener('click', e => { if (mode && performance.now() - swallow < 700 && !(e.target.closest && e.target.closest('#bar, #penpal, #mgPal'))) { e.stopPropagation(); e.preventDefault(); } }, true);
+
+  /* ---------- history (Undo) ---------- */
+  const hist = [];                           // { scope, t, undo }
+  const inkT = {};                           // last pen stroke time per scope: Undo takes back whichever came last
+  function push(ctx, undo) { hist.push({ scope: scopeOf(ctx), t: performance.now(), undo }); }
+  window.addEventListener('pointerdown', e => {
+    if (document.body.classList.contains('inking') && e.target && e.target.matches && e.target.matches('#ink, canvas.sink')) inkT[scopeNow()] = performance.now();
+  }, true);
+  const isUndo = e => e.target && e.target.closest && e.target.closest('#undo');
+  const isClear = e => e.target && e.target.closest && e.target.closest('#clear');
+  window.addEventListener('click', e => {
+    if (!isUndo(e)) return;
+    const sc = scopeNow();
+    for (let i = hist.length - 1; i >= 0; i--) {
+      const h = hist[i]; if (h.scope !== sc) continue;
+      if ((inkT[sc] || 0) > h.t) return;     // the pen stroke is newer: the player undoes it
+      hist.splice(i, 1); e.stopPropagation(); e.preventDefault(); h.undo(); return;
+    }
+  }, true);
+  // Clear: the player asks first on a sheet page; the marks go only if it was a yes
+  let asked = null, realConfirm = null;
+  window.addEventListener('click', e => {
+    if (!isClear(e)) return;
+    asked = null; realConfirm = window.confirm;
+    window.confirm = m => { const r = realConfirm.call(window, m); asked = r; return r; };
+  }, true);
+  window.addEventListener('click', e => {
+    if (!isClear(e)) return;
+    if (realConfirm) { window.confirm = realConfirm; realConfirm = null; }
+    if (asked === false) return;
+    clearHere();
+  }, false);
+  function visiblePage() {
+    const pages = [...document.querySelectorAll('#sheet .spage')], box = $('sheet').getBoundingClientRect(), mid = box.top + box.height / 3;
+    let best = 0, bd = 1e9;
+    pages.forEach((pg, i) => { const r = pg.getBoundingClientRect(); const d = r.top <= mid && r.bottom >= mid ? 0 : Math.min(Math.abs(r.top - mid), Math.abs(r.bottom - mid)); if (d < bd) { bd = d; best = i; } });
+    return pages[best];
+  }
+  function clearHere() {
+    let root;
+    if (pmode() === 'sheet') { const pg = visiblePage(), fr = pg && pg.querySelector('iframe.hframe'); root = fr && fr.contentDocument && fr.contentDocument.body; }
+    else { const pop = $('ydpop'); root = pop && !pop.hidden ? pop : slides[cur()]; }
+    if (!root) return;
+    clearMarks(root);
+    const sc = scopeNow();
+    for (let i = hist.length - 1; i >= 0; i--) if (hist[i].scope === sc || (sc === 'sheet' && !hist[i].undo.live())) hist.splice(i, 1);
+  }
+  function clearMarks(root) {
+    root.querySelectorAll('[data-mg-fill]').forEach(unfill);
+    root.querySelectorAll('[data-mg="cell"], [data-mg="txt"]').forEach(x => x.remove());
+    root.querySelectorAll('[data-mg-on]').forEach(hideSlot);
+    root.querySelectorAll('.mg-circ').forEach(x => x.classList.remove('mg-circ'));
+    root.querySelectorAll('.mg-tok').forEach(unwrap);
+  }
+  const act = (live, fn) => Object.assign(fn, { live });
+
+  /* ---------- 🪄 magic colour ---------- */
+  function outerSvg(el) {
+    let s = el.closest && el.closest('svg'); if (!s) return null;
+    for (let p = s.parentElement && s.parentElement.closest('svg'); p; p = p.parentElement && p.parentElement.closest('svg')) s = p;
+    return s;
+  }
+  const inDefs = el => !!el.closest('defs, clipPath, mask, pattern, marker, symbol');
+  function userPt(el, x, y) { const m = el.getScreenCTM(); if (!m) return null; const p = new DOMPoint(x, y).matrixTransform(m.inverse()); return { x: p.x, y: p.y }; }
+  function hits(el, x, y) {
+    const p = userPt(el, x, y); if (!p) return false;
+    try { return el.isPointInFill(p) || el.isPointInStroke(p); } catch (e) { return false; }
+  }
+  function colorAt(ctx) {
+    const svg = outerSvg(ctx.el); if (!svg) return false;
+    if (!svg.closest('#stage section, #ydpop, .page')) return false;
+    const sr = svg.getBoundingClientRect(), sa = sr.width * sr.height || 1;
+    const all = [...svg.querySelectorAll(SHAPES)].filter(s => !inDefs(s));
+    const real = all.filter(s => !s.dataset.mg);
+    // every shape under the tap; the smallest one wins (a counter over its ten-frame square, a part under an outline)
+    let best = null;
+    for (let i = all.length - 1; i >= 0; i--) {
+      const s = all[i];
+      const r = s.getBoundingClientRect(), ar = r.width * r.height; if (!r.width && !r.height) continue;
+      if (!hits(s, ctx.x, ctx.y)) continue;
+      if (s.dataset.mg === 'cell') { toggleCell(ctx, s); return true; }
+      if (real.length >= 3 && ar >= 0.9 * sa) continue;      // a background panel behind the picture
+      if (!best || ar < best.ar * 0.98) best = { s, ar };
+    }
+    if (!best) return false;
+    const s = best.s;
+    if (s.tagName.toLowerCase() === 'rect') { const c = cellOf(svg, s, ctx.x, ctx.y); if (c) { addCell(ctx, s, c); return true; } }
+    toggleFill(ctx, s); return true;
+  }
+  function fill(s, c) {
+    if (!s.hasAttribute('data-mg-fill')) s.setAttribute('data-mg-fill', s.getAttribute('style') || '');
+    s.style.setProperty('fill', c, 'important'); s.style.setProperty('fill-opacity', '1', 'important');
+    s.setAttribute('data-mg-c', c);
+  }
+  function unfill(s) {
+    const o = s.getAttribute('data-mg-fill'); if (o === null) return;
+    if (o) s.setAttribute('style', o); else s.removeAttribute('style');
+    s.removeAttribute('data-mg-fill'); s.removeAttribute('data-mg-c');
+  }
+  function toggleFill(ctx, s) {
+    const was = s.getAttribute('data-mg-c');
+    if (was === col) unfill(s); else fill(s, col);
+    push(ctx, act(() => s.isConnected, () => { if (was) fill(s, was); else unfill(s); }));
+  }
+  // a rect cut by lines into squares (a hundred flat, a ten frame) or parts (a fraction bar): the cell under the tap.
+  // A long thin rect cut into squares is a rod: the whole rod is coloured.
+  function cellOf(svg, rect, x, y) {
+    const R = { x: rect.x.baseVal.value, y: rect.y.baseVal.value, w: rect.width.baseVal.value, h: rect.height.baseVal.value };
+    if (!(R.w > 0 && R.h > 0)) return null;
+    const M = rect.getScreenCTM(); if (!M) return null; const Mi = M.inverse();
+    const xs = [], ys = [], tol = Math.min(R.w, R.h) * 0.1;
+    svg.querySelectorAll('line').forEach(l => {
+      const m = l.getScreenCTM(); if (!m) return;
+      const a = new DOMPoint(l.x1.baseVal.value, l.y1.baseVal.value).matrixTransform(m).matrixTransform(Mi);
+      const b = new DOMPoint(l.x2.baseVal.value, l.y2.baseVal.value).matrixTransform(m).matrixTransform(Mi);
+      if (Math.abs(a.x - b.x) < 0.5 && a.x > R.x + 0.5 && a.x < R.x + R.w - 0.5 && Math.min(a.y, b.y) <= R.y + tol && Math.max(a.y, b.y) >= R.y + R.h - tol) xs.push(a.x);
+      else if (Math.abs(a.y - b.y) < 0.5 && a.y > R.y + 0.5 && a.y < R.y + R.h - 0.5 && Math.min(a.x, b.x) <= R.x + tol && Math.max(a.x, b.x) >= R.x + R.w - tol) ys.push(a.y);
+    });
+    const u = v => [...new Set(v.map(q => Math.round(q * 100) / 100))].sort((p, q) => p - q);
+    const X = [R.x, ...u(xs), R.x + R.w], Y = [R.y, ...u(ys), R.y + R.h];
+    if (X.length === 2 && Y.length === 2) return null;
+    if (X.length === 2 || Y.length === 2) {                  // cut one way only: a rod of squares stays whole
+      const n = Math.max(X.length, Y.length) - 1, cw = (X[X.length - 1] - X[0]) / (X.length - 1), ch = (Y[Y.length - 1] - Y[0]) / (Y.length - 1);
+      if (n >= 5 && cw / ch > 0.75 && cw / ch < 1.33) return null;
+    }
+    const p = new DOMPoint(x, y).matrixTransform(Mi);
+    let i = X.findIndex((v, k) => k < X.length - 1 && p.x >= v && p.x <= X[k + 1]), j = Y.findIndex((v, k) => k < Y.length - 1 && p.y >= v && p.y <= Y[k + 1]);
+    if (i < 0 || j < 0) return null;
+    return { x: X[i], y: Y[j], w: X[i + 1] - X[i], h: Y[j + 1] - Y[j], key: i + ',' + j };
+  }
+  function addCell(ctx, rect, c) {
+    const ex = [...rect.parentNode.children].find(n => n.dataset && n.dataset.mg === 'cell' && n._base === rect && n.dataset.mgk === c.key);
+    if (ex) return toggleCell(ctx, ex);
+    const o = rect.ownerDocument.createElementNS('http://www.w3.org/2000/svg', 'rect');
+    ['x', 'y', 'w', 'h'].forEach(k => o.setAttribute({ w: 'width', h: 'height' }[k] || k, c[k]));
+    if (rect.getAttribute('transform')) o.setAttribute('transform', rect.getAttribute('transform'));
+    o.setAttribute('fill', col); o.setAttribute('stroke', 'none'); o.dataset.mg = 'cell'; o.dataset.mgk = c.key; o._base = rect;
+    o.style.pointerEvents = 'none';
+    rect.after(o);
+    push(ctx, act(() => o.isConnected, () => o.remove()));
+  }
+  function toggleCell(ctx, o) {
+    const was = o.getAttribute('fill'), par = o.parentNode, next = o.nextSibling;
+    if (was === col) o.remove(); else o.setAttribute('fill', col);
+    push(ctx, act(() => par.isConnected, () => { o.setAttribute('fill', was); if (!o.isConnected) par.insertBefore(o, next); }));
+  }
+
+  /* ---------- ✨ magic answer ---------- */
+  // a problem's words: stacked fractions read "3/4", no pictures, no answers
+  function textOf(el) {
+    if (!el) return '';
+    const c = el.cloneNode(true);
+    c.querySelectorAll('svg, img, .answer, .aval, .a, .badge, .num, .dtag, .mg-a, style, template').forEach(x => x.remove());
+    c.querySelectorAll('.sfrac').forEach(f => { const n = f.querySelector('.fn'), d = f.querySelector('.fd'); f.replaceWith(' ' + (n ? n.textContent : '') + '/' + (d ? d.textContent : '') + ' '); });
+    c.querySelectorAll('br, p, div, li').forEach(x => x.after(' '));
+    return c.textContent.replace(/\s+/g, ' ').trim();
+  }
+  const norm = s => String(s || '').toLowerCase().replace(/[’‘`]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, ' ').replace(/^[\s.]+|[\s.]+$/g, '').trim();
+  const key20 = s => norm(s).replace(/[^a-z0-9]/g, '').slice(0, 24);
+  const clean = s => String(s || '').replace(/^\s*Answers?:\s*/i, '').replace(/^\s*=\s*/, '').trim();
+
+  // ----- the problem's answer, from the slides -----
+  const prompt = el => { const p = el.querySelector('.prompt, .cpr, .qtxt, .wtxt, .ctxt, .etxt, .atxt, .q, .cq'); return textOf(p || el).replace(/^★+\s*/, ''); };
+  function cellAns(si, k, cls) {             // the answer of the k-th problem box on slide si (its own, or the answer slide's)
+    const sl = slides[si]; if (!sl) return '';
+    const cells = [...sl.querySelectorAll(PROB_SEL)], c = cells[k];
+    if (c && c.matches('.wcell') && Array.isArray(L.warm4) && L.warm4[k] && L.warm4[k].a != null) return String(L.warm4[k].a);
+    if (c && c.matches('.ecell')) {
+      const a = clean(textOf(sl.querySelector('.answer'))), parts = a.split(/\s+\|\s+/);
+      return parts.length === cells.length ? parts[k] : cells.length === 1 ? a : '';
+    }
+    const own = c && c.querySelector('.aval, .a'); if (own) return clean(textOf(own));
+    for (let j = si + 1; j < slides.length && j <= si + 2; j++) {
+      if (slides[j].dataset.sec !== sl.dataset.sec) break;
+      const cs = [...slides[j].querySelectorAll(PROB_SEL)];
+      if (cs.length === cells.length && cs[k]) { const a = cs[k].querySelector('.aval, .a'); if (a) return clean(textOf(a)); }
+    }
+    return '';
+  }
+  function slideAns(ctx, prob) {
+    if (ctx.kind === 'pop') {
+      const si = cur(), k = popIdx();
+      for (let j = si + 1; j < slides.length && j <= si + 2; j++) { const li = slides[j].querySelectorAll('.ylist.ans > li')[k]; if (li) { const a = li.querySelector('.a'); return a ? clean(textOf(a)) : ''; } }
+      return '';
+    }
+    const sec = prob.closest('section'), si = slides.indexOf(sec);
+    if (prob !== sec) { const k = [...sec.querySelectorAll(PROB_SEL)].indexOf(prob); return k >= 0 ? cellAns(si, k) : ''; }
+    return clean(textOf(sec.querySelector('.answer')));
+  }
+  function slideProblemText(si, k) {
+    const sl = slides[si]; if (!sl) return '';
+    if (k == null) return prompt(sl);
+    const c = sl.querySelectorAll(PROB_SEL)[k]; return c ? prompt(c) : '';
+  }
+  let textIdx = null;                        // every slide problem by its words (for a sheet problem the map cannot place)
+  function byText(t) {
+    if (!textIdx) {
+      textIdx = new Map();
+      const add = (t, a) => { const k = key20(t); if (!k || !a) return; textIdx.set(k, textIdx.has(k) && textIdx.get(k) !== a ? null : a); };
+      slides.forEach((sl, si) => {
+        const cells = [...sl.querySelectorAll(PROB_SEL)];
+        if (cells.length) cells.forEach((c, k) => add(prompt(c), cellAns(si, k)));
+        else if (sl.querySelector('.answer')) add(prompt(sl), clean(textOf(sl.querySelector('.answer'))));
+        sl.querySelectorAll('.ylist.ans > li').forEach(li => add(textOf(li.querySelector('.q')), clean(textOf(li.querySelector('.a')))));
+      });
+    }
+    const k = key20(t); return k ? textIdx.get(k) || '' : '';
+  }
+  const sameText = (a, b) => { a = key20(a); b = key20(b); if (!a || !b) return true; const n = Math.min(a.length, b.length, 16); return a.slice(0, n) === b.slice(0, n); };
+  function sheetAns(prob) {
+    const q = prob.getAttribute('data-q') || '', m = q.match(/^([a-z]+)-(\d+)$/), toc = (window.AwsajNav && window.AwsajNav.toc) || [];
+    const words = prompt(prob);
+    if (m && m[1] === 'warm' && Array.isArray(L.warm4) && L.warm4[+m[2]]) return String(L.warm4[+m[2]].a || '');
+    let it = null;
+    toc.forEach(pt => pt.items.forEach(x => { if (!it && x.key && x.key === q) it = x; }));
+    if (!it && !m) {                         // older sheets: one data-q for the whole part ("warm"): the n-th box
+      const same = [...prob.ownerDocument.querySelectorAll(`[data-q="${q}"]`)], n = same.indexOf(prob);
+      const items = []; toc.forEach(pt => pt.items.forEach(x => { if (x.key === q) items.push(x); }));
+      it = items[n] || null;
+      if (q === 'warm' && Array.isArray(L.warm4) && L.warm4[n]) return String(L.warm4[n].a || '');
+    }
+    if (it && it.slide != null) {
+      const a = it.pick != null ? cellAns(it.slide, it.pick) : clean(textOf(slides[it.slide] && slides[it.slide].querySelector('.answer')));
+      if (a && (m && m[1] === 'pre' || sameText(words, slideProblemText(it.slide, it.pick)))) return a;   // a check's slide words differ from the sheet's
+    }
+    return byText(words);
+  }
+
+  // ----- the answer spaces of a problem, in reading order -----
+  function wrapBlanks(prob) {                 // older slides print "___": a span over it holds the answer
+    if (prob.dataset.mgWrapped) return; prob.dataset.mgWrapped = '1';
+    const w = prob.ownerDocument.createTreeWalker(prob, NodeFilter.SHOW_TEXT, { acceptNode: n => /_{3,}/.test(n.data) && !n.parentNode.closest('svg, .answer, template, style') ? 1 : 3 });
+    const ns = []; while (w.nextNode()) ns.push(w.currentNode);
+    ns.forEach(n => {
+      const f = prob.ownerDocument.createDocumentFragment();
+      n.data.split(/(_{3,})/).forEach(part => { if (!part) return; if (/^_{3,}$/.test(part)) { const s = prob.ownerDocument.createElement('span'); s.className = 'mg-blank'; s.textContent = part; f.appendChild(s); } else f.appendChild(prob.ownerDocument.createTextNode(part)); });
+      n.replaceWith(f);
+    });
+  }
+  const WHITE = /^(white|#fff|#ffffff)$/i;
+  function svgCells(svg) {                   // write-in cells of a picture students write on (number tracks, part-whole)
+    const marked = !!svg.querySelector('[data-cell="1"]');
+    if (!marked && !svg.hasAttribute('data-write')) return [];
+    const cells = [...svg.querySelectorAll('rect, circle')].filter(c => {
+      if (inDefs(c) || c.dataset.mg) return false;
+      const dc = c.getAttribute('data-cell'); if (dc === '0' || (marked && dc !== '1')) return false;
+      if (!marked) {
+        if (!WHITE.test(c.getAttribute('fill') || '') || !c.hasAttribute('stroke')) return false;
+        if (c.tagName.toLowerCase() === 'rect') { const w = +c.getAttribute('width'), h = +c.getAttribute('height'); if (!(h >= 18 && h <= 160 && w >= 18 && w <= 180 && w / h >= 0.4 && w / h <= 2.6)) return false; }
+        else { const r = +c.getAttribute('r'); if (!(r >= 12 && r <= 90)) return false; }
+      }
+      return true;
+    });
+    const texts = [...svg.querySelectorAll('text')].filter(t => !t.dataset.mg && t.textContent.trim() && t.textContent.trim() !== '?').map(t => t.getBoundingClientRect());
+    const empty = cells.map(c => ({ c, r: c.getBoundingClientRect() })).filter(({ r }) => r.width &&
+      !texts.some(t => { const cx = t.left + t.width / 2, cy = t.top + t.height / 2; return cx > r.left && cx < r.right && cy > r.top && cy < r.bottom; }));
+    if (empty.length > 30) return [];          // a grid to shade or draw on, not answer boxes
+    // reading order: rows top to bottom, each row left to right
+    empty.sort((a, b) => Math.abs(a.r.top - b.r.top) > Math.min(a.r.height, b.r.height) / 2 ? a.r.top - b.r.top : a.r.left - b.r.left);
+    return empty.map(e => e.c);
+  }
+  // the words printed right before and after an answer space on its line ("100 = [ ] tens": "100 =" and "tens")
+  function around(slot) {
+    if (slot.matches('.cq')) return { before: textOf(slot), after: '' };
+    const line = slot.parentNode.closest('p, .frame, .u, li, .cband, .atxt, .ctxt, .wtxt, .etxt, .say') || slot.parentNode;
+    const d = slot.ownerDocument, r = d.createRange();
+    const part = (a, b) => { const c = d.createElement('div'); c.appendChild(a); c.querySelectorAll('.box, .sbox, .mg-blank').forEach(x => x.replaceWith(' \u25a1 ')); return textOf(c); };
+    r.setStart(line, 0); r.setEndBefore(slot); const bf = part(r.cloneContents());
+    r.setStartAfter(slot); r.setEnd(line, line.childNodes.length); const af = part(r.cloneContents());
+    return { before: bf.split('\u25a1').pop().trim(), after: af.split('\u25a1')[0].trim(), full: bf.trim() };
+  }
+  const esc = t => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const flat = t => String(t).replace(/[−–]/g, '-').replace(/\u00a0/g, ' ').replace(/\s+/g, ' ').trim();
+  const VAL = '(\\d[\\d,]*(?:\\.\\d+)?(?:\\s*\\/\\s*\\d+)?)(?![\\d.])(?!\\s*[×x+\\-÷*]\\s*\\d)';   // a value, not the start of a sum
+  // an answer space in a stacked fraction ("2/4 = [ ]/8"): the answer's fraction with the same printed part
+  function byFraction(slot, ans) {
+    const f = slot.closest('.sfrac'); if (!f) return undefined;
+    const fn = f.querySelector('.fn'), fd = f.querySelector('.fd'); if (!fn || !fd) return null;
+    const isBox = e => !!e.querySelector('.box, .sbox, .mg-blank');
+    const part = e => isBox(e) ? '(\\d+)' : esc(textOf(e).replace(/\s+/g, ''));
+    const re = new RegExp('(?:^|[^\\d/])' + part(fn) + '\\s*/\\s*' + part(fd) + '(?![\\d])', 'g'), a = flat(ans), found = new Set();
+    const which = fn.contains(slot) ? 1 : isBox(fn) ? 2 : 1; let m;
+    while ((m = re.exec(a))) if (m[which]) found.add(m[which]);
+    if (found.size > 1) {                       // several: the one after the same words ("3/4 = [ ]/8")
+      const bf = flat(around(f).before).split(/\s+/).slice(-3).join(' ');
+      if (!/\d/.test(bf)) return null;
+      const re2 = new RegExp(esc(bf).replace(/ /g, '\\s*') + '\\s*' + re.source.replace('(?:^|[^\\d/])', ''), 'g'), f2 = new Set();
+      while ((m = re2.exec(a))) if (m[which]) f2.add(m[which]);
+      return f2.size === 1 ? [...f2][0] : null;
+    }
+    return found.size === 1 ? [...found][0] : null;
+  }
+  function byContext(slot, ans) {
+    const fv = byFraction(slot, ans); if (fv !== undefined) return fv;
+    const { before, after, full } = around(slot), a = flat(ans);
+    // the words before it on the line (an earlier space on the line stands for any number: "17 ÷ 3 = [ ] r [ ]")
+    for (const bx of [full, before]) {
+      const b = flat(bx).slice(-24).replace(/^\S*\s/, s => bx.length > 24 ? '' : s), found = new Set();
+      if (!/[a-z0-9]/i.test(b.replace(/\u25a1/g, '')) || b.replace(/\u25a1/g, '').trim().length < 2) continue;
+      const re = new RegExp(esc(b).replace(/ /g, '\\s*').replace(/\u25a1/g, '\\d[\\d,.]*') + '\\s*' + VAL, 'gi'); let m;
+      while ((m = re.exec(a))) found.add(m[1].replace(/,$/, '').replace(/\s+/g, ''));
+      if (found.size === 1) return [...found][0];
+      if (found.size > 1) return null;
+    }
+    const found = new Set();
+    const w = (flat(after).match(/^[a-z]{3,}/i) || [])[0];
+    if (w) {
+      const re = new RegExp('(?:^|[^\\d/.])' + VAL + '\\s*' + esc(w) + '\\b', 'gi'); let m;
+      while ((m = re.exec(a))) found.add(m[1].replace(/,$/, '').replace(/\s+/g, ''));
+      if (found.size === 1) return [...found][0];
+    }
+    return null;
+  }
+  function slotsOf(prob, sheet) {
+    if (!sheet) wrapBlanks(prob);
+    const boxes = [...prob.querySelectorAll(sheet ? '.box, .calcA .cq' : '.sbox, .mg-blank, .box')].filter(b => !b.parentNode.closest('.box, .sbox, .answer, template'));
+    const cells = []; prob.querySelectorAll('svg').forEach(s => { if (s.parentElement.closest('svg')) return; cells.push(...svgCells(s)); });
+    return { boxes, cells };
+  }
+  // ----- tokens: numbers (as render_sheet2.annotate_answers), fractions as two numbers, or a short word answer -----
+  const NUM = /(^|[^\d/])(\d[\d,]*(?:\.\d+)?(?::\d\d)?)(?![\d/])/g;
+  const nums = s => { const o = []; let m; NUM.lastIndex = 0; while ((m = NUM.exec(s))) o.push(m[2].replace(/,$/, '')); return o; };
+  const fracNums = s => { const o = []; String(s).replace(/(\d[\d,]*(?:\.\d+)?)(?:\s*\/\s*(\d+))?/g, (x, a, b) => { o.push(a.replace(/,$/, '')); if (b) o.push(b); }); return o; };
+  const noParen = s => String(s).replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' ').trim();
+  const words = t => (String(t).match(/[a-z]{2,}/gi) || []).length;
+  function assign(n, ans, seen) {
+    if (!n || !ans) return null;
+    const main = noParen(ans);
+    for (const src of [main, ans]) {
+      const fr = /\d\s*\/\s*\d/.test(src);    // fractions in the answer: only an exact count of numbers maps
+      for (const tk of fr ? [fracNums] : [nums]) {
+        const toks = tk(src); if (!toks.length) continue;
+        const nw = toks.slice();
+        if (!fr) for (const s of seen) { if (nw.length <= n) break; const i = nw.indexOf(s); if (i >= 0) nw.splice(i, 1); }
+        if (n === 1 && (!fr || nw.length === 1)) return [nw[nw.length - 1]];
+        if (nw.length === n && words(src) <= n + 3) return nw;   // a list of answers, not an explanation full of numbers
+      }
+    }
+    const tm = main.match(/^\D*?(\d{1,2}):(\d\d)\b(?!.*\d)/);   // a time in two boxes ("[ ] : [ ]")
+    if (n === 2 && tm) return [tm[1], tm[2]];
+    const w = main.replace(/[.!]$/, '').trim();
+    if (!nums(w).length) {                       // words ("hexagon", "half past 7"), a sign ("<"), a list of words
+      if (n === 1 && w.length <= 28) return [w];
+      const parts = w.split(/\s*(?:,|·|;|\|)\s*/).filter(Boolean);
+      if (parts.length === n && parts.every(p => p.length <= 20)) return parts;
+    }
+    return null;
+  }
+  const cache = new WeakMap();
+  function solve(prob, ans, sheet) {
+    if (cache.has(prob)) return cache.get(prob);
+    const S = slotsOf(prob, sheet), vals = new Map();
+    const seen = nums(textOf(prob));
+    const pre = b => b.getAttribute && b.getAttribute('data-an');
+    S.boxes.forEach(b => { if (pre(b)) vals.set(b, pre(b)); });
+    // a space in a stacked fraction takes the answer's fraction with the same printed part ("2/4 = [ ]/8")
+    S.boxes.forEach(b => { if (!vals.has(b) && b.closest('.sfrac')) { const v = byFraction(b, ans || ''); vals.set(b, v || ''); } });
+    const all = [...S.cells, ...S.boxes].filter(b => !b.closest || !b.closest('.sfrac'));   // the picture comes first on the page
+    const tryMap = (list, a) => { const v = assign(list.length, a, seen); if (v) list.forEach((s, i) => { if (!vals.has(s)) vals.set(s, v[i]); }); return !!v; };
+    if (ans && all.length && !all.every(s => vals.has(s))) {
+      if (!tryMap(all, ans)) {
+        const rest = S.boxes.filter(b => !vals.has(b) && !b.closest('.sfrac'));
+        let a2 = noParen(ans); S.boxes.forEach(b => { if (pre(b)) a2 = a2.replace(new RegExp('(^|[^\\d])' + pre(b).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![\\d])'), '$1 '); });
+        if (S.cells.length && !tryMap(S.cells, ans)) tryMap(S.cells, a2);
+        if (rest.length) tryMap(rest, S.cells.length ? ans : a2) || tryMap(rest, a2);
+      }
+    }
+    if (ans) {
+      S.boxes.forEach(b => { if (!vals.has(b)) { const v = byContext(b, ans); if (v) vals.set(b, v); } });
+      const free = S.cells.filter(c => !vals.has(c));
+      if (free.length >= 2 && free.length === S.cells.length && !/\d\s*\/\s*\d/.test(ans)) {      // one number, one digit per cell (a column method)
+        const t = nums(noParen(ans)).filter(x => !seen.includes(x)), dg = t.join('').replace(/\D/g, '');
+        if (dg.length === free.length && t.length <= 3 && words(noParen(ans)) <= 3) free.forEach((c, i) => vals.set(c, dg[i]));
+      }
+    }
+    const ch = choicesOf(prob, sheet, ans);
+    const r = { vals, boxes: S.boxes, cells: S.cells, choices: ch.all, right: ch.right, ans: ans || '' };
+    cache.set(prob, r); return r;
+  }
+  // ----- choices: the sheet's choice boxes; on the slides, the words of a "Circle ..." problem's frame -----
+  function items(ans) {
+    const o = noParen(ans).split(/\s*(?:,(?!\d{3})|·|;|\||\band\b|\bor\b|\.(?=\s|$))\s*/i).map(norm).map(s => s.replace(/^(circle|tick|choose)\s+/, '')).filter(Boolean);
+    return o.concat(o.map(s => s.replace(/^(the|a|an)\s+/, '')).filter(s => !o.includes(s)));   // "the pear" is the choice "pear"
+  }
+  function choicesOf(prob, sheet, ans) {
+    const it = ans ? items(ans) : [], whole = norm(noParen(ans || ''));
+    if (sheet) {
+      const all = [...prob.querySelectorAll('.choices .ch, .pick')];
+      if (!all.length || !ans) return { all, right: [] };
+      const txt = c => norm(textOf(c)), bare = t => t.replace(/^\(?[a-d]\)\s*/, ''), letter = t => (t.match(/^\(?([a-d])\)/) || [])[1];
+      let right = all.filter(c => { const t = txt(c); return it.includes(t) || it.includes(bare(t)) || (letter(t) && it.includes(letter(t))); });
+      if (!right.length) {
+        const starts = all.filter(c => { const t = bare(txt(c)); return t && new RegExp('^' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![a-z0-9])').test(whole); });
+        if (starts.length === 1) right = starts;
+      }
+      return { all, right };
+    }
+    if (!ans || !/\b(circle|choose|tick|which|pick|true or false|yes or no|odd one)\b/i.test(prompt(prob))) return { all: [], right: [] };
+    const frames = [...prob.querySelectorAll('.frame')].filter(f => !f.querySelector('.sbox, .mg-blank'));
+    return { all: frames, right: frames.length ? it : [] };
+  }
+
+  // ----- show / hide -----
+  function fitText(host, span) {
+    const h = host.clientHeight || 30;
+    const around = parseFloat(host.ownerDocument.defaultView.getComputedStyle(host.parentNode).fontSize) || 0;   // the line's own type size
+    let fs = Math.max(10, h * 0.78, Math.min(around * 0.8, h * 1.3)); span.style.fontSize = fs + 'px';
+    // shrink a long answer to the box's width (measured on screen: the text's own width, not its box's)
+    const r = span.ownerDocument.createRange(); r.selectNodeContents(span);
+    const W = host.getBoundingClientRect().width;
+    for (let n = 0; n < 6 && W; n++) { const tw = r.getBoundingClientRect().width; if (tw <= W * 1.1) break; fs *= Math.max(0.5, W * 1.05 / tw); span.style.fontSize = fs + 'px'; }
+  }
+  function showSlot(slot, v) {
+    const d = slot.ownerDocument;
+    slot.setAttribute('data-mg-on', '1');
+    if (slot instanceof d.defaultView.SVGElement) {
+      const t = d.createElementNS('http://www.w3.org/2000/svg', 'text'), bb = slot.getBBox();
+      const cx = bb.x + bb.width / 2, cy = bb.y + bb.height / 2;
+      t.setAttribute('x', cx); t.setAttribute('y', cy); t.setAttribute('text-anchor', 'middle'); t.setAttribute('dominant-baseline', 'central');
+      t.setAttribute('font-family', 'Andika, sans-serif'); t.setAttribute('font-weight', '700'); t.setAttribute('fill', ANS);
+      if (slot.getAttribute('transform')) t.setAttribute('transform', slot.getAttribute('transform'));
+      let fs = Math.min(bb.height * 0.62, bb.width * 0.62); t.setAttribute('font-size', fs);
+      t.textContent = v; t.dataset.mg = 'txt'; t.style.pointerEvents = 'none'; slot.after(t); slot._mg = t;
+      const tw = t.getBBox().width; if (tw > bb.width * 0.9) t.setAttribute('font-size', fs * bb.width * 0.88 / tw);
+      return;
+    }
+    if (slot.matches('.cq')) { const s = d.createElement('span'); s.className = 'mg-a inl'; s.textContent = v; slot.appendChild(s); slot._mg = s; return; }
+    const dcs = slot.matches('.dstrip') ? [...slot.querySelectorAll('.dc')] : [];
+    const digits = String(v).replace(/[^\d]/g, '').split('');
+    if (dcs.length && digits.length === dcs.length) {
+      slot._mg = dcs.map((c, i) => { c.classList.add('mg-host'); const s = d.createElement('span'); s.className = 'mg-a'; s.textContent = digits[i]; c.appendChild(s); fitText(c, s); return s; });
+      return;
+    }
+    slot.classList.add('mg-host');
+    const s = d.createElement('span'); s.className = 'mg-a' + (slot.matches('.mg-blank') ? ' blank' : ''); s.textContent = v; slot.appendChild(s); fitText(slot, s); slot._mg = s;
+  }
+  function hideSlot(slot) {
+    slot.removeAttribute('data-mg-on');
+    [].concat(slot._mg || []).forEach(x => x.remove()); slot._mg = null;
+    slot.querySelectorAll && slot.querySelectorAll('.mg-a').forEach(x => x.remove());
+    if (slot.nextSibling && slot.nextSibling.dataset && slot.nextSibling.dataset.mg === 'txt') slot.nextSibling.remove();
+  }
+  function unwrap(s) { const p = s.parentNode; if (!p) return; s.replaceWith(s.ownerDocument.createTextNode(s.textContent)); p.normalize(); }
+  function ringWords(frames, words) {        // slides: a ring round each right word in the frame
+    const made = [];
+    frames.forEach(f => {
+      const w = f.ownerDocument.createTreeWalker(f, NodeFilter.SHOW_TEXT); const ns = []; while (w.nextNode()) ns.push(w.currentNode);
+      ns.forEach(n => {
+        const t = n.data.replace(/[’‘]/g, "'"); let best = null;
+        words.forEach(x => { if (!x) return; const re = new RegExp('(^|[^\\w,])(' + x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/'/g, "['’‘]") + ')(?![\\w]|,\\d)', 'gi');
+          let m; while ((m = re.exec(t))) { const at = m.index + m[1].length; if (!best || at < best.at) best = { at, len: m[2].length }; } });
+        let node = n;
+        while (best) {
+          const mid = node.splitText(best.at), rest = mid.splitText(best.len);
+          const s = f.ownerDocument.createElement('span'); s.className = 'mg-tok mg-circ'; mid.replaceWith(s); s.appendChild(mid); made.push(s);
+          node = rest; const t2 = node.data.replace(/[’‘]/g, "'"); best = null;
+          words.forEach(x => { if (!x) return; const re = new RegExp('(^|[^\\w,])(' + x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/'/g, "['’‘]") + ')(?![\\w]|,\\d)', 'gi');
+            const m = re.exec(t2); if (m) { const at = m.index + m[1].length; if (!best || at < best.at) best = { at, len: m[2].length }; } });
+        }
+      });
+    });
+    return made;
+  }
+  function answerAt(ctx) {
+    const el = ctx.el, sheet = ctx.kind === 'sheet';
+    const prob = sheet ? el.closest('[data-q]') : (el.closest(PROB_SEL) || (ctx.kind === 'pop' ? ctx.root : el.closest('section')));
+    if (!prob) return false;
+    const ans = sheet ? sheetAns(prob) : slideAns(ctx, prob);
+    const R = solve(prob, ans, sheet);
+    // which space was tapped: a box, a cell of the picture, a choice
+    let slot = R.boxes.find(b => b === el || b.contains(el)) || (sheet && el.closest('.calcA .cband') ? R.boxes.find(b => b.matches('.cq') && el.closest('.cband').contains(b)) : null);
+    if (!slot && el.closest('svg')) slot = R.cells.find(c => hits(c, ctx.x, ctx.y));
+    if (slot) {
+      if (slot.hasAttribute('data-mg-on')) { const v = R.vals.get(slot); hideSlot(slot); push(ctx, act(() => slot.isConnected, () => showSlot(slot, v))); return true; }
+      const v = R.vals.get(slot);
+      if (v == null || v === '') { toast(R.ans ? 'No magic answer for this box. The answer: ' + R.ans : 'No answer is stored for this problem.'); return true; }
+      showSlot(slot, v); push(ctx, act(() => slot.isConnected, () => hideSlot(slot))); return true;
+    }
+    const tapCh = sheet ? R.choices.find(c => c === el || c.contains(el)) || (el.closest('.choices') && R.choices.length ? el : null) : R.choices.find(f => f.contains(el));
+    if (tapCh) {
+      if (sheet) {
+        if (!R.right.length) { toast(R.ans ? 'The answer: ' + R.ans : 'No answer is stored for this problem.'); return true; }
+        const on = R.right.some(c => c.classList.contains('mg-circ'));
+        R.right.forEach(c => c.classList.toggle('mg-circ', !on));
+        push(ctx, act(() => prob.isConnected, () => R.right.forEach(c => c.classList.toggle('mg-circ', on))));
+        return true;
+      }
+      const old = [...prob.querySelectorAll('.mg-tok')];
+      if (old.length) { old.forEach(unwrap); push(ctx, act(() => prob.isConnected, () => ringWords(R.choices, R.right))); return true; }
+      const made = ringWords(R.choices, R.right);
+      if (!made.length) { toast('The answer: ' + R.ans); return true; }
+      push(ctx, act(() => prob.isConnected, () => prob.querySelectorAll('.mg-tok').forEach(unwrap))); return true;
+    }
+    return false;
+  }
+
+  /* ---------- coverage (for testing): every answer space on the sheet and the slides, and how many get an answer ---------- */
+  function audit() {
+    const out = { sheet: { boxes: 0, ok: 0, choices: 0, chOk: 0, html: 0, htmlOk: 0 }, slides: { boxes: 0, ok: 0, choices: 0, chOk: 0 }, miss: [] };
+    document.querySelectorAll('#sheet iframe.hframe').forEach((fr, pi) => {
+      const d = fr.contentDocument; if (!d) return;
+      d.querySelectorAll('[data-q]').forEach(prob => {
+        const R = solve(prob, sheetAns(prob), true), n = R.boxes.length + R.cells.length;
+        const ok = [...R.boxes, ...R.cells].filter(s => R.vals.get(s) != null && R.vals.get(s) !== '').length;
+        out.sheet.boxes += n; out.sheet.ok += ok;
+        out.sheet.html += R.boxes.length; out.sheet.htmlOk += R.boxes.filter(s => R.vals.get(s) != null && R.vals.get(s) !== '').length;
+        if (R.choices.length) { out.sheet.choices++; if (R.right.length) out.sheet.chOk++; }
+        if (ok < n || (R.choices.length && !R.right.length)) out.miss.push({ p: pi + 1, q: prob.getAttribute('data-q'), n, ok, ch: R.choices.length, chOk: R.right.length, ans: R.ans.slice(0, 80), text: prompt(prob).slice(0, 60) });
+      });
+    });
+    return out;
+  }
+  function auditSlide(i) {                   // the current slide (the caller shows each in turn)
+    const sl = slides[i], o = { boxes: 0, ok: 0, choices: 0, chOk: 0 };
+    if (!sl || /^(Title|Learn)$/.test(sl.dataset.sec) || /answers/i.test((sl.querySelector('.bar span') || {}).textContent || '')) return o;
+    const cells = [...sl.querySelectorAll(PROB_SEL)].filter(c => !c.matches('.ylist > li'));
+    const probs = cells.length ? cells : [sl];
+    probs.forEach(pr => {
+      const R = solve(pr, slideAns({ kind: 'slide' }, pr), false), n = R.boxes.length + R.cells.length;
+      o.boxes += n; o.ok += [...R.boxes, ...R.cells].filter(s => R.vals.get(s) != null && R.vals.get(s) !== '').length;
+      if (R.choices.length) { o.choices++; if (R.right.length && ringWords(R.choices, R.right).length) { o.chOk++; pr.querySelectorAll('.mg-tok').forEach(unwrap); } }
+    });
+    return o;
+  }
+
+  window.AwsajMagic = { set: setMagic, off, mode: () => mode, color: () => col, setColor: pickCol, audit, auditSlide, solve, sheetAns, slideAns, clear: clearHere };
+  sync();
+})();
