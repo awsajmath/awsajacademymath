@@ -1856,6 +1856,17 @@
    "ccss": "2.NBT.B.7, 3.NBT.A.2"
   },
   {
+   "id": "G2_Link_multiplication_and_division",
+   "grade": "G2",
+   "title": "Link multiplication and division",
+   "path": "lessons/g2-link-multiplication-and-division/",
+   "sheet": "lessons/g2-link-multiplication-and-division/sheet.pdf",
+   "extra": "lessons/g2-link-multiplication-and-division/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 3 · Spring Block 1 · Step 6",
+   "ccss": "3.OA.B.6, 3.OA.C.7"
+  },
+  {
    "id": "G2_Make_decisions",
    "grade": "G2",
    "title": "Make decisions",
@@ -2111,7 +2122,7 @@
    "path": "lessons/g2-partition-numbers-to-100/",
    "sheet": "lessons/g2-partition-numbers-to-100/sheet.pdf",
    "extra": "lessons/g2-partition-numbers-to-100/extra.pdf",
-   "slides": 18,
+   "slides": 20,
    "wrm": "WRM Year 3 · Autumn Block 1 · Step 2",
    "ccss": "2.NBT.A.1, 2.NBT.A.3"
   },
