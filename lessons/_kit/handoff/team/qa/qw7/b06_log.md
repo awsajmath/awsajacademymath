@@ -82,3 +82,11 @@
 - [support] support cards on 20 problems + 4 warm4_guides; tools preloaded (lineplot data, numberline den/marks, fractionbar, equal groups 4 ÷ 8; warm-up multchart 7 × 8, volume 4 × 2 × 2 layers, share bar 12 ÷ 3, number line 6,000 to 7,000)
 - answers recomputed (¾; ¾; 4; 3; ¼ 1 ½ 2 ¾ 3 1 1; 1½; 3; ½ 1 1 2 1½ 3 2 1; 1; 1; 3; 7; ½ 2 1 1 1½ 3; 1; 2; 2; 3; ½ (total 4); 3; 1½): correct
 - audit 0 missing, check_layout 0 FAIL
+
+## G5_Fraction_of_an_amount
+- mode r7-additions-only; check_layout before edit: 0 FAIL (no layout changes made)
+- [practice-level] warm4 box 2: 4.2 × 10 (decimal × power of 10, 5.NBT.A.2, G5) -> 3 kg = 3,000 g (G4 measurement)
+- [practice-level] warm4 box 4: round 3.468 to 1 decimal place (thousandths, G5) -> minutes from 2:45 to 3:30 = 45 (G3/G4 time); guide Rotate line, warm strands and tier2 updated
+- [support] support cards on 20 problems + 4 warm4_guides; the problems' own tools kept (share bars total/groups/each, fraction bars, column ÷ / ×); warm-up tools: multchart 56 ÷ 8 + share bar, convert kg-g, mixed numbers 11 quarters + fraction bar, clock 2:45 to 3:30
+- answers recomputed (300; 4; 6; 5; 25; QR 66; 24; 240; 343 g; QR 45; 7; 21; 18; 60; a) 27; 7; 150; True False; 120; 200 m): correct; fractions render stacked
+- audit 0 missing, check_layout 0 FAIL

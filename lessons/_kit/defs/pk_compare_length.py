@@ -7,11 +7,17 @@ from lessons import _gd
 from defs._pk_b5 import (V, finish, lengths, measured, heights, container, choose, numcards, line_of, side, stack, frame, one,
                          wbox, RED, BLU, GRN, YEL, PNK, PUR, ORG, _w)
 
-BARS = lambda a, b, la, lb: {"k": "barmodel", "mode": "compare", "bars": [{"label": la, "value": a}, {"label": lb, "value": b}], "unit": "cubes"}
+_UC = ["red", "blue", "yellow", "green", "orange", "purple", "pink"]
+
+
+def RIB(*its, **kw):
+    """Measure with units (length): one strip per thing [(name, cubes), ...], left ends lined up unless aligned=False."""
+    return {"k": "unitmeasure", "mode": "length", "unit": "cubes", "units": True,
+            "items": [{"name": n, "len": v, "color": next((c for c in _UC if c in n), _UC[i])} for i, (n, v) in enumerate(its)], **kw}
 
 L = dict(
     id="PK_Compare_length", warm_h=30, check_h=46,
-    tools=["cube", "barmodel", "counters"],
+    tools=["cube", "unitmeasure", "counters"],
     grade="PK4",
     title="Compare length",
     ican="I can say which is longer and which is shorter.",
@@ -118,13 +124,13 @@ L["warm_guide"] = _gd(intro="We look back at full and empty, and counting to 8."
 for p, g in zip(L["prereq"], [
     _gd(intro="Which ribbon is long?",
         steps=["Look at both ribbons.", "Find the one that goes far.", "Circle the long ribbon."],
-        tools=[BARS(3, 7, "red", "blue")],
+        tools=[RIB(("red ribbon", 3), ("blue ribbon", 7))],
         point="Long goes a long way from end to end. Short stops soon.", say="“Which ribbon is long? How do you know?”", ell="Gesture: hands wide apart for long, close for short.",
         tier2="Give two real ribbons, one very long and one very short.",
         watch="Circling the short one. Response: “Run your finger along it, end to end. Which one goes a long way?”"),
     _gd(intro="A worm has two ends. Find them.",
         steps=["Put a finger on one end.", "Run your finger to the other end.", "Circle both ends."],
-        tools=[{"k": "cube"}],
+        tools=[RIB(("green worm", 8))],
         point="Length goes from one end to the other end. To compare length we look at the ends.", say="“Show me both ends. Where does the worm start and stop?”", ell="Point and say: “end ... end.”",
         tier2="Hold a real piece of wool straight; touch each end.",
         watch="Circling the middle. Response: “The end is where it stops. Follow it to the end.”",
@@ -138,13 +144,13 @@ L["learn_guide"] = _gd(intro="In this lesson we will find longer and shorter.",
 for p, g in zip(L["ido"], [
     _gd(intro="Two ribbons start at the same line. Which is longer?",
         steps=["Point to the start line.", "Run a finger along each ribbon.", "Find the one that goes further.", "Say: “The blue ribbon is longer than the green ribbon.”"],
-        tools=[BARS(9, 6, "blue", "green")],
+        tools=[RIB(("green ribbon", 6), ("blue ribbon", 10))],
         point="With the ends lined up, the one that goes further is longer: the blue ribbon goes further.", say="“Both start here. Which goes further? So which is longer?”",
         student="“The blue ribbon is longer than the green ribbon.”", ell="Point to the end that goes further, then say the stem.",
         tier2="Lay two real ribbons on a tape line.", watch="Saying “bigger”. Response: “Bigger can mean many things. It goes further. It is longer.”"),
     _gd(intro="The pencils do not start at the same place.",
         steps=["Look at the left ends: they do not match.", "Slide the red pencil back to the start.", "Look which goes further.", "Say: “The blue pencil is longer.”"],
-        tools=[BARS(8, 5, "blue", "red")],
+        tools=[RIB(("blue pencil", 8), ("red pencil", 6), aligned=False)],
         point="We line up the ends before we compare. If one starts further along, it can look longer when it is not.", say="“Is it fair? Why do we line up the ends first?”",
         student="“Line up the ends.”", ell="Gesture: two flat hands meeting at one line.",
         tier2="Use real pencils and push both against a book.", watch="Choosing the red pencil because it reaches further right. Response: “It started further along. Start both here first. Now look.”"),
@@ -152,25 +158,25 @@ for p, g in zip(L["ido"], [
 for p, g in zip(L["wedo"], [
     _gd(intro="Which ribbon is shorter?",
         steps=["Check the ends are lined up.", "Find the one that does not go as far.", "Say: “The pink ribbon is shorter than the green ribbon.”", "Say it the other way: green is longer."],
-        tools=[BARS(5, 9, "pink", "green")],
+        tools=[RIB(("pink ribbon", 5), ("green ribbon", 9))],
         point="Shorter does not go as far. If pink is shorter, green is longer: say it both ways.", say="“Which is shorter? How do you know? So the green ribbon is ...?”", student="“The pink ribbon is shorter than the green ribbon.”",
         ell="Frame: “The ___ is shorter than the ___.”", tier2="Forced choice: “Is it this one or this one?”",
         watch="Only saying “longer”. Response: “If green is longer, pink is ...? Shorter.”"),
     _gd(intro="Which pencil is longer?",
         steps=["Line up the ends on the table edge.", "Look which goes further.", "Say: “The red pencil is longer than the blue pencil.”"],
-        tools=[BARS(5, 8, "blue", "red")],
+        tools=[RIB(("blue pencil", 5), ("red pencil", 8))],
         point="Line up the ends, then the pencil that goes further is longer: the red pencil.", say="“Which goes further? How do you know?”", student="“The red pencil is longer than the blue pencil.”",
         ell="Choral, then partner: say the stem.", tier2="Hold the two real pencils side by side for the child.",
         watch="Looking at color, not length. Response: “Color does not change length. Look at the ends.”"),
     _gd(intro="What do you notice about these two ribbons?",
         steps=["Line up one end.", "Run a finger to the other end.", "Both ends match.", "Say: “They are the same length.”"],
-        tools=[BARS(7, 7, "yellow", "purple")],
+        tools=[RIB(("yellow ribbon", 7), ("purple ribbon", 7))],
         point="When both ends match, they are the same length: neither goes further.", say="“What do you notice? How do you know they are the same?”", student="“They are the same length.”",
         ell="Gesture: two hands level.", tier2="Lay one real ribbon on top of the other.",
         watch="Saying one is longer because of its color. Response: “Look, both ends match. Neither goes further.”"),
     _gd(intro="Put the three ribbons in order, longest to shortest.",
         steps=["Line up the ends.", "Find the longest: pink.", "Find the shortest: blue.", "Put green in the middle."],
-        tools=[{"k": "barmodel", "mode": "compare", "bars": [{"label": "pink", "value": 9}, {"label": "green", "value": 6}, {"label": "blue", "value": 4}], "unit": "cubes"}],
+        tools=[RIB(("green ribbon", 7), ("pink ribbon", 10), ("blue ribbon", 4))],
         point="Order three: compare two at a time with the ends lined up. The one that goes furthest is the longest.", say="“Which is the longest? Which is the shortest? How do you know?”", student="“The pink ribbon is the longest.”",
         ell="Point and say: longest, shortest.", tier2="Compare two first, then add the third.",
         watch="Ordering by color or by where they lie. Response: “Line up the ends, then look at the other ends.”"),
@@ -178,25 +184,25 @@ for p, g in zip(L["wedo"], [
 for p, g in zip(L["youdo"], [
     _gd(intro="Two worms start at the line. Which is longer?",
         steps=["Check the start line.", "Find the worm that goes further.", "Circle it."],
-        tools=[BARS(9, 5, "pink", "orange"), {"k": "cube"}],
+        tools=[RIB(("pink worm", 10), ("orange worm", 5))],
         point="The longer worm goes further from end to end.", ell="Frame: “The pink worm is longer.”", tier2="Give two real wool worms to lay on a line.",
         tell="“Look at the ends. Which goes further?”",
         watch="Circling the shorter one. Response: “Run your finger along each. Which goes further?”"),
     _gd(intro="Which pencil is shorter?",
         steps=["Check the start line.", "Find the pencil that does not go as far.", "Circle it."],
-        tools=[BARS(8, 4, "green", "purple")],
+        tools=[RIB(("green pencil", 9), ("purple pencil", 5))],
         point="The shorter pencil stops first: it does not go as far.", ell="Frame: “The purple pencil is shorter.”", tier2="Forced choice with two real pencils.",
         tell="“Shorter does not go as far.”",
         watch="Circling the longer one (it is the first word they know). Response: “Shorter. Which one stops first?”"),
     _gd(intro="Three ribbons. Two are the same length.",
         steps=["Look at the ends of all three.", "Find two whose ends match.", "Circle those two."],
-        tools=[{"k": "barmodel", "mode": "compare", "bars": [{"label": "red", "value": 7}, {"label": "blue", "value": 5}, {"label": "green", "value": 7}], "unit": "cubes"}],
+        tools=[RIB(("red ribbon", 8), ("blue ribbon", 5), ("green ribbon", 8))],
         point="★★ Two ribbons are the same length when both ends match.", ell="Frame: “The red and the green are the same length.”", tier2="Cover the blue ribbon; compare the other two.",
         tell="“Both ends match.”",
         watch="Circling two next to each other. Response: “Do the ends match? Look at both ends.”"),
     _gd(intro="Draw a worm longer than the yellow worm.",
         steps=["Start at the line.", "Draw past the end of the yellow worm.", "Say: “My worm is longer.”"],
-        tools=[BARS(4, 8, "yellow", "my worm"), {"k": "cube"}],
+        tools=[RIB(("yellow worm", 4), ("my worm", 7))],
         point="★★★ A longer worm starts at the same line and goes further.", ell="Frame: “My worm is longer than the yellow worm.”", tier2="Cut a real piece of wool longer than a yellow strip.",
         tell="“Start at the line. Go further.”",
         watch="Starting the worm somewhere else. Response: “Start at the line, like the yellow worm, so it is fair.”", reveals="Can make a length longer than a given one. Skip if overloaded."),
@@ -204,7 +210,7 @@ for p, g in zip(L["youdo"], [
 for p, g in zip(L["exit"], [
     _gd(intro="Line up the ends. Which is longer?",
         steps=["Line up the ends.", "Look which goes further.", "Circle it.", "Say: “The ribbon is longer than the pencil.”"],
-        tools=[BARS(5, 8, "pencil", "ribbon")],
+        tools=[RIB(("orange pencil", 6), ("purple ribbon", 9))],
         point="Line up the ends, then compare: the one that goes further is longer.", reveals="Lines up the ends and says the stem; spots two equal ribbons. Note who compares without lining up.",
         ell="Frame: “The ___ is longer than the ___.”", tier2="Allow real objects on a start line.",
         watch="Comparing without lining up. Note it; do not correct during the exit ticket."),
@@ -214,3 +220,88 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.dots(6), _E[0], _E[1], w.position("cat", "in", "box", "front", when="last term")])
+
+
+# ---- qw7 (26 Nov additions): intro + pre-loaded tools + Visual / concrete support card on every problem; warm4_guides
+from lessons import _gd as _gd26
+
+
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    """cards: {section: [(tools, support), ...]}; adds tools at the top (if the note has none) and the support card."""
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (tools, sup) in zip(L[sec], lst):
+            g = str(p.get("guide", ""))
+            head = _gd26(tools=tools) if tools and "gtools" not in g else ""
+            p["guide"] = head + g + _gd26(support=sup)
+
+
+LINE = "Line up the left ends on a table edge."
+_add26(L, {
+    "prereq": [
+        (None, _S(["Lay a short and a long ribbon on the table.", "Run a finger along each one, end to end."], ["Draw 2 lines: 3 cubes long and 7 cubes long.", "Circle the long line."],
+                  "“The blue ribbon goes a long way. It is long.”", [RIB(("red ribbon", 3), ("blue ribbon", 7))])),
+        (None, _S(["Pull a piece of wool straight.", "Put a cube on each end."], ["Draw a worm.", "Put a dot on each end."],
+                  "“A worm has 2 ends: where it starts and where it stops.”", [RIB(("green worm", 8))])),
+    ],
+    "ido": [
+        (None, _S([LINE, "Run a finger along each ribbon.", "Point to the end that goes further: blue."], ["Draw a start line.", "Draw a strip of 6 cubes and a strip of 10 cubes from it."],
+                  "“Same start. The blue ribbon goes further. It is longer.”", [RIB(("green ribbon", 6), ("blue ribbon", 10))])),
+        (None, _S(["Put 2 pencils on the table, not lined up.", "Push both against a book.", "Now look: the blue pencil goes further."],
+                  ["Draw a start line.", "Draw both pencils from the line.", "Compare the other ends."], "“Line up the ends first. Then it is fair.”",
+                  [RIB(("blue pencil", 8), ("red pencil", 6), aligned=False)])),
+    ],
+    "wedo": [
+        (None, _S([LINE, "Find the ribbon that stops first: pink."], ["Draw strips of 5 and 9 cubes from one line.", "Circle the strip that stops first."],
+                  "“Pink does not go as far. Pink is shorter. Green is longer.”", [RIB(("pink ribbon", 5), ("green ribbon", 9))])),
+        (None, _S([LINE, "Look at the other ends: red goes further."], ["Draw strips of 5 and 8 cubes from one line.", "Circle the longer strip."],
+                  "“Same start. The red pencil goes further. It is longer.”", [RIB(("blue pencil", 5), ("red pencil", 8))])),
+        (None, _S(["Lay one ribbon on top of the other.", "Line up one end. Look at the other end: they match."], ["Draw 2 strips of 7 cubes from one line.", "Draw a line down at the ends: they meet it."],
+                  "“Both ends match. They are the same length.”", [RIB(("yellow ribbon", 7), ("purple ribbon", 7))])),
+        (None, _S([LINE, "Find the longest: pink. Find the shortest: blue.", "Lay them in order: pink, green, blue."], ["Draw strips of 10, 7 and 4 cubes from one line.", "Number them 1, 2, 3 from longest."],
+                  "“Pink goes furthest. Blue stops first. Longest to shortest: pink, green, blue.”", [RIB(("green ribbon", 7), ("pink ribbon", 10), ("blue ribbon", 4))])),
+    ],
+    "youdo": [
+        (None, _S(["Cut 2 wool worms like the picture.", LINE, "Find the one that goes further: pink."], ["Draw strips of 10 and 5 cubes from one line.", "Circle the longer strip."],
+                  "“The pink worm goes further. It is longer.”", [RIB(("pink worm", 10), ("orange worm", 5))])),
+        (None, _S(["Lay 2 pencils on the table.", LINE, "Find the one that stops first: purple."], ["Draw strips of 9 and 5 cubes from one line.", "Circle the shorter strip."],
+                  "“The purple pencil stops first. It is shorter.”", [RIB(("green pencil", 9), ("purple pencil", 5))])),
+        (None, _S(["Lay 3 strips of paper like the ribbons.", LINE, "Find 2 whose other ends match: red and green."], ["Draw a line down at the end of the red ribbon.", "Which other ribbon meets the line? Green."],
+                  "“Red and green: both ends match. Same length.”", [RIB(("red ribbon", 8), ("blue ribbon", 5), ("green ribbon", 8))])),
+        (None, _S(["Lay a yellow strip of 4 cubes.", "Make a cube worm from the same line. Go past the end: for example 7 cubes."], ["Start your worm at the line.", "Draw past the end of the yellow worm."],
+                  "“Same start, goes further: your worm is longer.”", [RIB(("yellow worm", 4), ("my worm", 7))])),
+    ],
+    "exit": [
+        (None, _S(["Give the child a real pencil and a ribbon.", LINE, "Point to the one that goes further: the ribbon."], ["Draw strips of 6 and 9 cubes from one line.", "Circle the longer strip."],
+                  "“Same start. The ribbon goes further. The ribbon is longer than the pencil.”", [RIB(("orange pencil", 6), ("purple ribbon", 9))])),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd26(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 6."],
+          point="6 is 5 and 1 more. One number for each dot; the last number is how many.", ell="Frame: “There are 6 dots.”", tier2="Put a counter on each dot.",
+          watch="Counting a dot twice. Response: “Touch each dot once.”", tools=[{"k": "dotcards", "n": 6}],
+          support=_S(["Put a counter on each dot.", "Move each one as you count: 1 to 6."], ["Draw 6 dots: 5 and 1.", "Tick each dot as you count."],
+                     "“5 and 1 more is 6.”", [{"k": "dotcards", "n": 6, "layout": "frame"}, {"k": "fingers", "n": 6}])),
+    _gd26(intro="In this box we find the full cup.", steps=["Look at the 3 cups.", "Find the cup with water to the top.", "Circle it."],
+          point="Full means it cannot hold any more: the water is at the top.", ell="Frame: “This cup is full.” Hand flat at the top for “full”.", tier2="Show a real full cup and an empty cup.",
+          watch="Circling the nearly empty cup. Response: “Is the water at the top?”", tools=[{"k": "jug", "scale": False, "jugs": [0.2, 1, 0]}],
+          support=_S(["Fill a real cup to the top.", "Pour some out. Is it still full?"], ["Draw 3 cups.", "Color water to the top of one: full."],
+                     "“Full: the water is at the top.”", [{"k": "jug", "scale": False, "jugs": [1, 0.2, 0]}])),
+    _gd26(intro="In this box we count the apples.", steps=["Touch each apple.", "Count: 1 to 7.", "Circle 7."],
+          point="One number for each apple. The last number is how many: 7.", ell="Frame: “There are 7 apples.”", tier2="Put a counter on each apple.",
+          watch="Skipping an apple. Response: “Touch each apple once, left to right.”", tools=[{"k": "objects", "kind": "apple", "n": 7, "color": "red"}],
+          support=_S(["Put a counter on each apple.", "Put the counters on a ten frame: 5 and 2."], ["Draw 7 dots.", "Tick each dot as you count."],
+                     "“5 and 2 more is 7.”", [{"k": "tenframe", "count": 7, "frames": 1}, {"k": "numcards", "from": 6, "to": 8}])),
+    _gd26(intro="In this box we find the cat in the box.", steps=["Look at each picture.", "Find the cat inside the box.", "Circle that picture."],
+          point="In means inside: the box is all around the cat.", ell="Frame: “The cat is in the box.”", tier2="Put a toy in, then in front of, a box.",
+          watch="Circling the cat in front of the box. Response: “Is the cat inside?”", tools=[{"k": "position", "obj": "teddy", "hide": True}],
+          support=_S(["Put a toy cat in a box. Say “in”.", "Put it in front of the box. Say “in front of”."], ["Point to the box in each picture.", "Is the cat inside it?"],
+                     "“In means inside.”", [{"k": "position", "obj": "teddy", "hide": True}])),
+]

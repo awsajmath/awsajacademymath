@@ -72,3 +72,16 @@
 - answers rechecked (3, 2 groups; red, beanbags; strawberries, same, blue, add 1 spoon; 6 apples, 1 fish, mugs, 3 balls; exit 5 more / 2 fewer): no errors
 - practice level checked: warm-up red ball, 2 dots, odd one out, leaves (PK): no change
 - audit 0 missing, check_layout 0 FAIL
+
+## PK_Compare_capacity
+- [tools] 11 problems had bare {"k": "jug"} / {"k": "objects"} tools (nothing pre-loaded); the 2 checks had no tools -> plain containers with each problem's levels (jugs [1, 0], [1, 1] + [0.5, 1], [0.3, 1], [1, 0.5, 0], [0, 1, 0.4], ...) and picture counters with the toys of the problem (teddy, small ball, car, spoon, cup; small and big cube for the bigger box)
+- [other] warm-up boxes 2 and 3 were "Circle the small camel" (size) and "Circle the heavier one" (mass): the same PK area as today (comparing size, mass and capacity, Block 2) -> "Circle the one that is the same" (ball; matching) and "Circle the blue sock" (colors), both Block 1; Rotate line and warm note rebuilt by w4
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (jug containers with the levels, picture counters; warm: fingers 2, objects balls + teddy, socks blue/red/yellow, compare 4/2)
+- answers rechecked (full/empty, big box; frog, car/pencil/bottle; big bottle, bucket, full/half/empty, pour; bucket, middle cup, teddy-big/ball-small, any; exit big cup): no errors
+- audit 0 missing, check_layout 0 FAIL
+
+## Needs shared fix
+- player/nav.js line 399 (step splitter `t.split(/(?:^|\s)\d+[.)]\s+/)`): a "How to do it" written as one string "1. Count the balloons: 3. 2. Cross out 1. 3. ..." is also split at every number that ends a sentence ("3.", "1."), so the step loses its number ("Count the balloons:", "2. Cross out"). Fixed in my defs by writing steps as lists; other PK defs still use the string form: pk_describe_position.py, pk_find_4_and_5.py, pk_represent_4_and_5.py, pk_shapes_in_the_environment.py (convert to lists, or split only on the expected next step number 1, 2, 3 in order).
+- PK_3_D_shapes_in_the_environment: check_layout 2 FAIL (3/2 pages, renderer could not keep the cap): round 7 owns layout; not changed.
+
+COUNTS reviewed=12 found=7 fixed=7 by type: math=0, picture-mismatch=0, count-mismatch=0, unanswerable=0, wording-sped-ell=1, teacher-notes=1, omission=0, fraction-slash=0, money=0, layout-overflow=0, layout-fill=0, layout-pages=0, work-area=0, ccss-test-type=0, spelling-style=0, repeat=0, other=1, support=12, practice-level=1, tools=3

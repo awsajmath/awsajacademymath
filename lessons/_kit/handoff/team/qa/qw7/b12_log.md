@@ -21,3 +21,10 @@
 - [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (cube towers with each picture's heights; warm: numbertrack marker 7 hide 8, shapes2d with sides, balance leaf vs bricks, dot cards 3 and 2)
 - answers rechecked (blue tower, pink flower; giraffe, green; Ms Noor, building, green/pink, 4 cubes; tree, blue, yellow, own shorter tower; exit the girl): no errors
 - audit 0 missing, check_layout 0 FAIL
+
+## PK_Compare_length
+- [tools] every tool was a G-level bar model ("barmodel" compare) and check B / You Do had a bare "cube" -> cube-strip ribbons (unitmeasure length, units shown) with each picture's lengths; I Do 2 opens with the ends not lined up (aligned false) as in the picture
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (unitmeasure strips per problem; warm: dot cards 6, jug containers full/part/empty, apples 7 + ten frame 7, position)
+- answers rechecked (blue, ends; blue, blue pencil; pink, red, same length, pink-green-blue; pink worm, purple pencil, red and green, own longer worm; exit ribbon): no errors
+- practice level checked: warm-up dots 6, full cup, count 7, in (PK): no change
+- audit 0 missing, check_layout 0 FAIL

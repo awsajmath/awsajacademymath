@@ -19,9 +19,9 @@ L = dict(
     student_intro="In this lesson we will find fractions of amounts, like 5/6 of 30. We find one part, then the parts we need.",
     warm4=[
         C("56 ÷ 8 =", "7", "Divide", "fluency"),
-        C("4.2 × 10 =", "42", "Decimals", "last month"),
+        Wb(f'Convert to grams.{big(f"3 kg = {BOX} g")}', "3,000", "3 kg = ___ g", "Measurement", "last month"),
         Wb(f'Write 11/4 as a mixed number.{big(f"11/4 = {BOX} {SFB}")}', "2 3/4", "Write 11/4 as a mixed number.", "Fractions", "last month"),
-        Wb(f'Round 3.468 to 1 decimal place.{big(BOX)}', "3.5", "Round 3.468 to 1 decimal place.", "Rounding", "last term"),
+        Wb(f'How many minutes from 2:45 to 3:30?{big(f"{BOX} minutes")}', "45", "How many minutes from 2:45 to 3:30?", "Time", "last term"),
     ],
     prereq=[
         dict(q=f'2,100 ÷ 7 = ? Circle.{choices(["30", "300", "3,000"])}', a="300", slide="2,100 ÷ 7 = ? 30, 300 or 3,000?"),
@@ -78,7 +78,7 @@ L["guide"] = guide(
     dnm="Divide by the DENOMINATOR (the parts in the whole), multiply by the NUMERATOR (the parts we need). In 2-step problems, the second fraction is of what is LEFT.",
     model="A bar model split into the denominator's equal parts, the whole above, each part labeled, the parts we need shaded.",
     avoid="A rule with no bar. Dividing by the numerator. Stopping at one part. Using the original whole in step 2.",
-    rotate="division facts (fluency), × 10 with decimals (last month), mixed numbers (last month), rounding decimals (last term)",
+    rotate="division facts (fluency), measurement (last month), mixed numbers (last month), time (last term)",
     checks=["2,100 ÷ 7 = 300.", "1/3 of 12 = 4.", "The denominator of 5/6 is 6."],
     gate="if dividing by the denominator is shaky, students cannot find one part: secure the division facts first (TA pre-teach: 1/3 of 12, 1/5 of 10 with an array).",
     vocab=[("denominator", "the parts in the whole"), ("numerator", "the parts we need"), ("equal parts", "parts the same size")],
@@ -168,11 +168,93 @@ for p, g in zip(L["exit"], [
          tier2="No prompting.", watch="48 (÷ 5) or 40. Note it.", reveals="Uses the bar with a measure.", tools=[BAR_T(240, 6, 40)]),
 ]): p["g"] = g
 
-done(L, ["division facts", "decimals × 10", "mixed numbers", "rounding decimals"],
-     "Read the boxes aloud. Have a multiplication chart, a place value chart and fraction strips.",
+done(L, ["division facts", "measurement", "mixed numbers", "time"],
+     "Read the boxes aloud. Have a multiplication chart, a conversion table, fraction strips and a clock.",
      dict(intro="In this lesson we will find fractions of amounts, like 5/6 of 30. We find one part, then the parts we need.",
           point="The denominator tells how many equal parts make the whole, so dividing by it gives one part. The numerator tells how many parts we need, so we multiply.",
           ell="Pre-teach 3 words with the bar: denominator (count all the parts), numerator (count the shaded parts), equal parts.",
           student="“The whole is divided into ___ equal parts. Each part is worth ___.” Choral, partner, alone.",
           tier2="Draw the bar for every problem. Give a multiplication chart so division facts do not block the method.",
           watch="Students who divide by the numerator. Response: “Which number is the parts in the whole? Divide by that.”"))
+
+
+# ---------- qw7 (27 Nov): every problem's tools pre-loaded + a visual / concrete support card; warm-up guides ----------
+import json as _json, html as _html, re as _re
+
+
+def _sup(L, S):
+    """S: {part: [(tools, concrete, visual, say), ...]} one per problem. tools None keeps the problem's own pre-loaded
+    tools row. Tools row first, support card last (def-only)."""
+    for sec, lst in S.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, (tools, conc, vis, say) in zip(L[sec], lst):
+            g0 = p.get("guide", "")
+            m = _re.match(r'^<div class="gtools" data-tools="([^"]*)"></div>', str(g0))
+            if tools is None:
+                tools = _json.loads(_html.unescape(m.group(1)))
+            g = str(g0)[m.end():] if m else str(g0)
+            g = (f'<div class="gtools" data-tools="{_html.escape(_json.dumps(tools))}"></div>' + g
+                 + _gd(support=dict(concrete=conc, visual=vis, say=say, tools=tools)))
+            ng = type(g0)(g) if isinstance(g0, str) else g
+            if hasattr(g0, "kw"): ng.kw = dict(g0.kw, tools=tools, support=dict(concrete=conc, visual=vis, say=say, tools=tools))
+            p["guide"] = ng
+
+
+_W = lambda intro, steps, point, ell, tier2, watch, tools, sup: _gd(intro=intro, steps=steps, point=point, ell=ell, tier2=tier2, watch=watch,
+                                                                     tools=tools, support=dict(zip(("concrete", "visual", "say"), sup), tools=tools))
+from lessons import _gd
+_sup(L, {
+    "prereq": [
+        (None, ["Show 21 hundreds with place value counters.", "Share them into 7 groups: 3 hundreds each."], ["Write 21 ÷ 7 = 3.", "Hundreds stay hundreds: 300."], "“21 hundreds shared into 7 is 3 hundreds.”"),
+        (None, ["Share 12 counters into 3 equal groups.", "Count one group: 4."], ["Draw a bar of 12 in 3 equal parts.", "Write 4 in each part."], "“One third is one of 3 equal parts.”"),
+        (None, ["Cut a strip into 6 equal parts.", "Shade 5. The 6 parts are the denominator."], ["Draw a bar in 6 parts. Shade 5.", "Label: 6 parts in the whole, 5 we need."], "“The denominator counts the equal parts in the whole.”"),
+    ],
+    "ido": [
+        (None, ["Share 30 counters into 6 equal groups.", "Count one group: 5."], ["Bar of 30 in 6 equal parts.", "Write 5 in one part."], "“Dividing by 6 gives one sixth.”"),
+        (None, ["Share 30 counters into 6 groups of 5.", "Push 5 groups together.", "Count: 25."], ["Bar of 30 in 6 parts of 5.", "Shade 5 parts: 5, 10, 15, 20, 25."], "“One part is 5. We need 5 parts.”"),
+        (None, ["Share QR 176 in play notes into 8 piles (exchange notes as needed): QR 22 each.", "Take 3 piles: QR 66."], ["Bar of 176 in 8 parts of 22.", "Shade 3 parts: 22 + 22 + 22."], "“Find one eighth first, then take 3 of them.”"),
+    ],
+    "wedo": [
+        (None, ["Share 36 counters into 3 groups: 12 each.", "Take 2 groups: 24."], ["Bar of 36 in 3 parts.", "Write 12 in each. Shade 2."], "“Divide by the denominator, then take the numerator's parts.”"),
+        (None, ["Show 300 with 3 hundred flats.", "Exchange for 30 tens. Share into 5 groups: 6 tens = 60.", "Take 4 groups: 240."], ["Bar of 300 in 5 parts of 60.", "Shade 4: 240. Check: 1 part left is 60."], "“One fifth of 300 is 60. Four fifths is 4 lots of 60.”"),
+        (None, ["Show 490 g as 49 tens.", "Share into 10 groups: 49 each.", "Take 7 groups: 49 × 7."], ["Bar of 490 in 10 parts of 49.", "Shade 7. Work out 49 × 7 = 343."], "“One tenth is 49 g. Seven tenths is 7 lots of 49.”"),
+        (None, ["Use QR 120 in play notes.", "Spend half: QR 60 is left.", "Share the 60 into 4 piles: spend 1 pile (15). QR 45 is left."], ["Draw a bar of 120 cut in 2.", "Draw a NEW bar of 60 cut in 4. Cross out 1 part."], "“The second fraction is of what is left, so we draw a new bar.”"),
+    ],
+    "youdo": [
+        (None, ["Share 28 counters into 4 groups.", "Count one group: 7."], ["Bar of 28 in 4 parts.", "Write 7 in each."], "“One quarter is one of 4 equal parts.”"),
+        (None, ["Make 4 groups of 7 counters.", "Push 3 groups together: 21."], ["Shade 3 parts of the bar: 7 + 7 + 7."], "“One part is 7. We need 3 parts.”"),
+        (None, ["Share 45 counters into 5 groups: 9 each.", "Take 2 groups: 18."], ["Bar of 45 in 5 parts of 9.", "Shade 2 parts."], "“Divide by 5, then multiply by 2.”"),
+        (None, ["Show 96 as 9 tens and 6 ones. Share into 8 groups: exchange to get 12 each.", "Take 5 groups: 60."], ["Bar of 96 in 8 parts of 12.", "Shade 5 parts: 60."], "“One eighth of 96 is 12.”"),
+        (None, ["Share 63 counters into 7 groups: 9 each.", "Take 3 groups: 27."], ["Bar of 63 in 7 parts of 9.", "Shade 3 parts."], "“Find one seventh, then 3 of them.”"),
+        (None, ["Make a bar of 960 in 12 parts: 80 each.", "Count parts of 80 until you reach 560: 7."], ["Bar of 960 in 12 parts of 80.", "Shade parts: 80, 160 ... 560. Count them."], "“One part is 80. How many 80s make 560?”"),
+        (None, ["Use a bar of 540 in 9 parts of 60.", "Shade 4 parts: 240 girls. The other 5 parts: 300 boys.", "Cut the boys' bar in half: 150."], ["Bar of 540 in 9 parts.", "A NEW bar of 300 boys cut in 2."], "“Half of the boys, not half of all the students.”"),
+        (None, ["Share 18 counters into 3: 6 each. 2 groups: 12. True.", "Share 20 counters into 4: 5 each. 3 groups: 15, not 16."], ["Bar of 20 in 4 parts of 5.", "Shade 3: 15."], "“Work it out, then compare with the number given.”"),
+    ],
+    "exit": [
+        (None, ["Show 200 as 20 tens. Share into 5 groups: 4 tens each (40).", "Take 3 groups: 120."], ["Bar of 200 in 5 parts of 40.", "Shade 3 parts."], "“One fifth is 40. Three fifths is 120.”"),
+        (None, ["Share 240 m (24 tens) into 6 groups: 40 each.", "Take 5 groups: 200 m."], ["Bar of 240 m in 6 parts of 40.", "Shade 5 parts."], "“One sixth is 40 m. Five sixths is 200 m.”"),
+    ],
+})
+
+L["warm4_guides"] = [
+    _W("In this box we divide 56 by 8.", ["Think: 8 times what is 56?", "8 × 7 = 56.", "Write 7."],
+       "Division undoes multiplication: 56 shared into 8 equal groups is 7 in each.", "Frame: “56 divided by 8 is ___.”", "Multiplication chart: column 8, find 56.",
+       "Writing 6 or 8. Response: “Count in 8s to 56. How many 8s?”", [{"k": "multchart", "col": 8, "hit": [7, 8]}, {"k": "barmodel", "mode": "share", "total": 56, "groups": 8, "each": "?", "answer": 7}],
+       (["Share 56 counters into 8 equal groups.", "Count one group: 7."], ["Draw a bar of 56 in 8 equal parts.", "Count in 8s: 7 jumps."], "“How many 8s make 56?”")),
+    _W("In this box we change 3 kg to grams.", ["1 kg = 1,000 g.", "3 kg = 3 × 1,000.", "Write 3,000."],
+       "A kilogram is 1,000 grams, so 3 kilograms is 3 groups of 1,000 grams.", "Frame: “3 kilograms is ___ grams.”", "Conversion table kg to g.",
+       "Writing 300 or 30. Response: “1 kg is 1,000 g. How many thousands?”",
+       [{"k": "convert", "pair": "kg-g", "rows": [1, 2, 3]}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 1000, "total": "?", "answer": 3000, "unit": "g"}],
+       (["Hold three 1 kg bags.", "Count in thousands: 1,000, 2,000, 3,000 g."], ["Bar of 3 equal parts, each 1,000 g."], "“Each kilogram is 1,000 grams.”")),
+    _W("In this box we write 11 quarters as a mixed number.", ["4 quarters make 1 whole.", "8 quarters make 2 wholes. 3 quarters are left.", "Write 2 and 3 quarters."],
+       "Every 4 quarters make 1 whole, so we group the quarters into wholes.", "Frame: “11 quarters is ___ wholes and ___ quarters.”", "Fraction strips in quarters.",
+       "Writing 2 and 3 elevenths, or 11 and 4. Response: “How many quarters make a whole? Group them.”",
+       [{"k": "mixedfrac", "num": 11, "den": 4}, {"k": "fractionbar", "den": 4, "shaded": 11, "bars": 3}],
+       (["Take 11 quarter pieces.", "Make wholes of 4 pieces: 2 wholes.", "3 pieces are left: 2 and 3 quarters."], ["Draw 3 bars in quarters. Shade 11 parts.", "2 full bars and 3 parts."], "“4 quarters make a whole.”")),
+    _W("In this box we find the time from 2:45 to 3:30.", ["Count on from 2:45 to 3:00: 15 minutes.", "Count on from 3:00 to 3:30: 30 minutes.", "Add: 45 minutes."],
+       "We bridge to the hour because an hour has 60 minutes, not 100.", "Frame: “From 2:45 to 3:30 is ___ minutes.”", "A clock and a time number line.",
+       "Writing 85 (3:30 − 2:45 as numbers). Response: “Stop at 3:00 first.”",
+       [{"k": "clock", "time": "2:45", "to": "3:30"}, {"k": "numberline", "from": 0, "to": 50, "step": 5, "jumps": [[0, 15, "to 3:00"], [15, 45, "to 3:30"]]}],
+       (["Set a clock to 2:45.", "Move the minute hand to 3:00: 15 minutes.", "Move on to 3:30: 30 more. 45 in all."], ["Draw a time line 2:45, 3:00, 3:30.", "Label the jumps 15 and 30."], "“Jump to the hour first, then on.”")),
+]
+for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
