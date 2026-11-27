@@ -10,6 +10,8 @@ Tim (27 Nov): "all off grade level material must be moved into enrichment and ca
 
 ## Counts
 
+Before the restore (section 0 has the counts after it: 8 restored, 242 still in Enrichment).
+
 | Grade | Moved to Enrichment | Mixed lessons fixed | Uncertain (kept, for Tim) |
 |---|---|---|---|
 | PK | 0 | 0 | 0 |
@@ -21,45 +23,186 @@ Tim (27 Nov): "all off grade level material must be moved into enrichment and ca
 | G5 | 33 | 6 | 5 |
 | **All** | **250** (+4 G5 already: pie charts x3, Circles) | **44** | **41** |
 
+## 0. Restored and adapted (Tim, 27 Nov)
+
+Tim: "OK lets do that as long as it does not add to our CCSS gaps". Where a moved lesson's core idea is on-grade, the lesson is back on the calendar and only its above-grade items are replaced (numbers, units, notation), keeping each problem's type; truly above-grade lessons stay in Enrichment. No new lessons were built.
+
+Method: the 98 moved lessons tagged with an on-grade CCSS code (K 14, G1 15, G2 22, G3 31, G4 5, G5 11) were each checked against the content (decision and reason below). A restored lesson loses `L["enrichment"]`; `patch_site_enrich.py --rebuild` takes the site data (PACING, CURRICULUM, ASSESS, ENRICH and pacing.json) back to drafts-w09 before the move (BASE_REV 48b50235), applies `RETITLE` (titles that named above-grade content; the slug is kept so the URL does not change) and does the move again from the defs, so a restored lesson is back in all its slots, Units tab and support pills and its review fills are gone (the other review fills were re-derived too: the slot column of section 1 is refreshed from that run). `coverage_check.py` is the hard check: per grade, the on-grade CCSS codes taught by non-enrichment lessons on the calendar must include every code taught on drafts-w09 before the move. White Rose paper notes (ASSESS) are unchanged: they describe the papers, whose questions are still 4-digit / cm / notation.
+
+### Counts
+
+| Grade | Moved to Enrichment (27 Nov) | Tagged with an on-grade code | Restored and adapted | Still in Enrichment |
+|---|---|---|---|---|
+| K | 33 | 14 | 2 | 31 |
+| G1 | 54 | 15 | 1 | 53 |
+| G2 | 56 | 22 | 1 | 55 |
+| G3 | 54 | 31 | 4 | 50 |
+| G4 | 20 | 5 | 0 | 20 |
+| G5 | 33 | 11 | 0 | 33 |
+| **All** | **250** | **98** | **8** | **242** (+4 G5 already: pie charts x3, Circles) |
+
+### Restored and adapted
+
+| Grade | Lesson | CCSS now | What changed |
+|---|---|---|---|
+| K | Add by counting on within 20 -> **Add by counting on within 10** `K_Add_by_counting_on_within_20` | K.OA.A.2, K.OA.A.1, K.CC.A.2 | Every problem within 10 (7 + 6, 13 + 5, 9 + 6 ... -> 4 + 3, 6 + 3, 3 + 4 ...); same types (First-Then-Now ten frames, bar, number line, start at the greater number, Ali's error, missing number). Number lines, tools, best tools, support cards, guide (0 to 10 line) and checks to the new numbers. Retitled, slug kept. |
+| K | Subtraction - counting back `K_Subtraction_counting_back` | K.OA.A.2, K.OA.A.1 | Every problem within 10 (15 - 4, 13 - 5, 20 - 7 ... -> 9 - 4, 8 - 5, 10 - 6 ...); same types (stories, draw the jumps, Tiny counts the start, count the jumps for a missing part, "Where do you end?"). Checks, guides, support cards, best / support tools to the new numbers. |
+| G1 | Measure in centimetres -> **Measure length with cubes** `G1_Measure_in_centimetres` | 1.MD.A.2, 1.MD.A.1 | The cm ruler is replaced by same-size cubes laid end to end (no gaps, no overlaps); the length is the number of cubes. Same objects and numbers (pencil 8, tower 5, crayon 6, plant 7, draw a line 5 / 7, A 3 and B 7, the straw / stick / crayon / line that does not start at the first cube: count only the cubes under it). Pictures redrawn in the def, check 3 (ruler number) -> count on 1 to 7, guides and support cards without rulers or cm. Restores 1.MD.A.2 to the G1 calendar. Retitled, slug kept. |
+| G2 | Understand the whole `G2_Understand_the_whole` | 2.G.A.3 | Fraction notation and ninths / fifths / sixths / sevenths / tenths (4/9 + 5/9 = 1) -> halves, thirds and quarters of shapes in words ("3 thirds = 1 whole", "1 quarter and 3 quarters make 1 whole"); same types (all parts shaded, shade more to make the whole, which are 1 whole, the parts left, same amount true / false, Tiny's claim). Warm-up 10 x 7 -> 7 tens. Restores 2.G.A.3 to the G2 calendar. |
+| G3 | Add two 4-digit numbers - more than one exchange -> **Add two 3-digit numbers - more than one exchange** `G3_Add_two_4digit_numbers_more_than_one_exchange` | 3.NBT.A.2 | 3-digit numbers (and a 2-digit number) within 1,000, 2 exchanges in the ones and the tens (3-exchange items -> 2 exchanges; "exchanges not next to each other" -> ones and tens; the 4-digit + 3-digit item -> 3-digit + 2-digit). All answers, steps, wrong answers in Watch for, support cards to the new numbers. Retitled, slug kept. |
+| G3 | Add two 4-digit numbers - one exchange -> **Add two 3-digit numbers - one exchange** `G3_Add_two_4digit_numbers_one_exchange` | 3.NBT.A.2 | Every 4-digit number -> 3-digit (2,151 + 4,352 -> 151 + 352 ...), totals within 1,000; the hundreds-exchange items (4,825 + 3,641; "which sum needs an exchange in the hundreds"; exit 4,652 + 1,734) -> tens exchanges; check 1,000 = 10 hundreds -> 10 tens = 1 hundred, check sum 355 + 137 -> 55 + 37. H T O chart and column method (defs/_g3_3dig.py), guides / support cards without thousands. Retitled, slug kept. |
+| G3 | Subtract two 4-digit numbers - more than one exchange -> **Subtract two 3-digit numbers - more than one exchange** `G3_Subtract_two_4_digit_numbers_more_than_one_exchange` | 3.NBT.A.2 | 3-digit numbers within 1,000, 2 exchanges and exchanging across a 0 (5,000 - 1,745 -> 500 - 174; 3-exchange items -> 2; jug 1,500 ml -> 900 ml); Tiny's and Mo's wrong answers recomputed; warm-up 1 thousand = 10 hundreds -> the value of the 4 in 347. Retitled, slug kept. |
+| G3 | Subtract two 4-digit numbers - one exchange -> **Subtract two 3-digit numbers - one exchange** `G3_Subtract_two_4digit_numbers_one_exchange` | 3.NBT.A.2 | 3-digit numbers within 1,000, one exchange in the tens or ones (exchanges from the thousands -> from the hundreds; 4-digit - 3-digit -> 3-digit - 2-digit; Sam's 1,364 - 630 -> 364 - 82; eggs 4,352 ... -> 852 - 226 - 315); checks to 2-digit; 1 thousand = 10 hundreds -> 1 hundred = 10 tens. Retitled, slug kept. |
+
+Calendar: K W15 S / W17 P / W17 I (counting on) and K W16 S / W18 P / W18 I (counting back); their G1 W02 copies (all tracks) and the G1 support pills are now the within-10 lessons, a review for Grade 1. G1 W20 S/P/I (cubes; the G2 support pills that named Measure in centimetres now name the cubes lesson). G2 W27 S / W28 P / W28 I (Fractions A unit back), G3 W15-W16 all tracks (Addition and Subtraction unit back). `unit_map.json` rebuilt: G2.G.1 Fractions A and G3.NBT.2 Addition and Subtraction are units again; the G3 3-digit word-problem supplement (G3.NBT.90) is tested with G3.NBT.2 again (build_unit_map.py TEST_WITH_OVERRIDE cleared).
+
+### Decisions for the other 90 (kept in Enrichment)
+
+| Grade | Lesson | On-grade tag | Decision and reason |
+|---|---|---|---|
+| K | Add equal groups `K_Add_equal_groups` | K.OA.A.1 | Core is repeated addition of equal groups (2.OA.C.4); the K tag (K.OA.A.1) is incidental. |
+| K | Add ones using number bonds `K_Add_ones_using_number_bonds` | K.OA.A.1 | Core is adding ones to a teen number through the bond to the next 10 (16 + 2 = 18), Grade 1 (1.OA.C.6); within 10 the method disappears. |
+| K | Find a quarter of a quantity `K_Find_a_quarter_of_a_quantity` | K.OA.A.3 (readiness) | Core is a quarter of a set (3.NF); quarters of shapes are Grade 1. |
+| K | Find and make number bonds to 20 `K_Find_and_make_number_bonds_to_20` | K.OA.A.1 | Core is bonds to 20 (1.OA.C.6); bonds to 10 are already taught (Number bonds to 10). |
+| K | Make arrays `K_Make_arrays` | K.CC.B.5 | Core is arrays (2.OA.C.4). |
+| K | Measure length in centimetres `K_Measure_length_in_centimetres` | K.MD.A.1 | Core is measuring with a cm ruler (2.MD.A.1). |
+| K | Measure length using objects `K_Measure_length_using_objects` | K.MD.A.1 | Core is measuring with length units (1.MD.A.2, Grade 1); K compares lengths directly (K.MD.A.2, taught in its own lessons). |
+| K | Near doubles `K_Near_doubles` | K.OA.A.1 | Core is the near-doubles strategy for facts like 5 + 6, 7 + 8 (1.OA.C.6); within 10 only 4 facts are left. Candidate if Tim wants a within-10 version. |
+| K | Recognise equal groups `K_Recognise_equal_groups` | K.OA.A.1 | Core is equal groups, the start of multiplication (2.OA.C.4). |
+| K | Related facts `K_Related_facts` | K.OA.A.3 | Core is the add / subtract relationship with teen numbers (1.OA.B.4). |
+| K | Subtract ones using number bonds `K_Subtract_ones_using_number_bonds` | K.OA.A.1 | Core is subtracting ones from a teen number (1.OA.C.6). |
+| K | Unitising `K_Unitising` | K.CC.A.1 | Core is coin values (money, 2.MD.C.8). |
+| G1 | Draw pictograms (2, 5 and 10) `G1_Draw_pictograms_2_5_and_10` | 1.MD.C.4 | Core is the scale (1 symbol = 2, 5, 10: 3.MD.B.3); the 1-1 pictogram lessons stay on the calendar. |
+| G1 | Four operations with lengths and heights `G1_Four_operations_with_lengths_and_heights` | 1.MD.A.1 | Core is word problems with lengths in cm and m (2.MD.B.5) incl. x and ÷. |
+| G1 | Interpret pictograms (2, 5 and 10) `G1_Interpret_pictograms_2_5_and_10` | 1.MD.C.4 | Core is the scale (3.MD.B.3); the 1-1 pictogram lessons stay on the calendar. |
+| G1 | Lines of symmetry on shapes `G1_Lines_of_symmetry_on_shapes` | 1.G.A.1 | Core is lines of symmetry (4.G.A.3). |
+| G1 | Measure in meters `G1_Measure_in_metres` | 1.MD.A.2 | Core is the metre (2.MD.A.1); 1.MD.A.2 is restored by Measure length with cubes. |
+| G1 | Non-unit fractions `G1_Non_unit_fractions` | 1.G.A.3 | Core is non-unit fractions (3.NF.A.1). |
+| G1 | Recognize the equivalence of a half and two quarters `G1_Recognise_the_equivalence_of_a_half_and_two_quarters` | 1.G.A.3 | Core is fraction equivalence (3.NF.A.3b). |
+| G1 | Subtract a 1-digit number from a 2-digit number (across a 10) `G1_Subtract_1digit_from_2digit_across_10` | 1.OA.C.6 | Core is 2-digit - 1-digit within 100 (45 - 8, 2.NBT.B.5); within 20 it is the same as G1 Subtract across 10 (on the calendar). |
+| G1 | Subtract from a 10 `G1_Subtract_from_a_10` | 1.OA.C.6 | Core is subtracting from any multiple of 10 (80 - 4, 2.NBT.B.5); only 10 - and 20 - are Grade 1. |
+| G1 | Subtract two 2-digit numbers (across a 10) `G1_Subtract_two_2digit_across_10` | 1.NBT.C.6 | Core is 2-digit - 2-digit with an exchange (2.NBT.B.5); impossible within 20. |
+| G1 | Subtract two 2-digit numbers (not across a 10) `G1_Subtract_two_2digit_not_across_10` | 1.NBT.C.6 | Core is 2-digit - 2-digit by partitioning tens and ones (57 - 25, 2.NBT.B.5). |
+| G1 | Tell time to the hour `G1_Tell_time_to_the_hour` | 1.MD.B.3 | Core is minutes TO the hour (20 minutes to 7, 2.MD.C.7); o'clock is taught in O'clock and half past. |
+| G1 | Use arrays `G1_Use_arrays` | 1.OA.C.5 | Core is arrays (2.OA.C.4). |
+| G1 | Use lines of symmetry to complete shapes `G1_Use_lines_of_symmetry_to_complete_shapes` | 1.G.A.1 | Core is lines of symmetry (4.G.A.3). |
+| G2 | Calculate perimeter `G2_Calculate_perimeter` | 2.MD.B.5 | Core is perimeter (3.MD.D.8). |
+| G2 | Compare angles `G2_Compare_angles` | 2.G.A.1 | Core is acute / obtuse angles (4.G.A.1, 4.MD.C.5). |
+| G2 | Compare capacity and volume `G2_Compare_capacity_and_volume` | 2.NBT.A.4 | Core is liquid volume in mL and L (3.MD.A.2, 4.MD.A.1). |
+| G2 | Compare mass `G2_Compare_mass` | 2.NBT.A.4 | Core is mass in g and kg (3.MD.A.2, 4.MD.A.1). |
+| G2 | Equivalent capacities and volumes (litres and millilitres) `G2_Equivalent_capacities_and_volumes_litres_and_millilitres` | 2.NBT.B.7 | Core is unit conversion (4.MD.A.1). |
+| G2 | Equivalent lengths (centimetres and millimetres) `G2_Equivalent_lengths_cm_and_mm` | 2.MD.A.1 | Core is unit conversion (4.MD.A.1, 5.MD.A.1). |
+| G2 | Equivalent lengths (metres and centimetres) `G2_Equivalent_lengths_m_and_cm` | 2.MD.A.1 | Core is unit conversion (4.MD.A.1). |
+| G2 | Equivalent masses (kilograms and grams) `G2_Equivalent_masses_kilograms_and_grams` | 2.NBT.B.7 | Core is unit conversion (4.MD.A.1). |
+| G2 | Hours and minutes - use durations `G2_Hours_and_minutes_use_durations` | 2.MD.C.7 | Core is time intervals (3.MD.A.1). |
+| G2 | Hours and minutes - use start and end times `G2_Hours_and_minutes_use_start_and_end_times` | 2.MD.C.7 | Core is elapsed time (3.MD.A.1). |
+| G2 | Measure capacity and volume in litres and millilitres `G2_Measure_capacity_and_volume_in_litres_and_millilitres` | 2.MD.B.6 | Core is liquid volume (3.MD.A.2). |
+| G2 | Measure capacity and volume in millilitres `G2_Measure_capacity_and_volume_in_millilitres` | 2.MD.B.6 | Core is liquid volume (3.MD.A.2). |
+| G2 | Measure mass in kilograms and grams `G2_Measure_mass_in_kilograms_and_grams` | 2.MD.B.6 | Core is mass (3.MD.A.2). |
+| G2 | Measure perimeter `G2_Measure_perimeter` | 2.MD.A.1 | Core is perimeter (3.MD.D.8). |
+| G2 | Parallel and perpendicular `G2_Parallel_and_perpendicular` | 2.G.A.1 | Core is parallel and perpendicular lines (4.G.A.1). |
+| G2 | Solve problems with time `G2_Solve_problems_with_time` | 2.MD.C.7 | Core is elapsed-time word problems (3.MD.A.1). |
+| G2 | Tell the time to the minute `G2_Tell_the_time_to_the_minute` | 2.MD.C.7 | Core is time to the minute (3.MD.A.1); time to 5 minutes is taught on the calendar. |
+| G2 | Understand the denominators of unit fractions `G2_Understand_the_denominators_of_unit_fractions` | 2.G.A.3 | Core is the denominator (fraction notation, 3.NF.A.1); 2.G.A.3 is restored by Understand the whole. |
+| G2 | Understand the numerators of non-unit fractions `G2_Understand_the_numerators_of_non_unit_fractions` | 2.G.A.3 | Core is non-unit fractions in notation (3.NF.A.1). |
+| G2 | Use scales `G2_Use_scales` | 2.MD.B.6 | Core is reading mass scales (3.MD.A.2). |
+| G2 | What is perimeter? `G2_What_is_perimeter` | 2.MD.A.1 | Core is perimeter (3.MD.D.8). |
+| G3 | Add and subtract 1s, 10s, 100s and 1,000s `G3_Add_and_subtract_1s_10s_100s_and_1000s` | 3.NBT.A.2 | **On-grade core in part, not adapted**: adding 1s, 10s, 100s within 1,000 is 3.NBT.A.2 but the lesson's point is the 1,000s column (6,347 + 2,000); a 3-digit version would drop a quarter of the lesson. For Tim. |
+| G3 | Add fractions and mixed numbers `G3_Add_fractions_and_mixed_numbers` | 3.NF.A.1 | Core is adding fractions and mixed numbers (4.NF.B.3). |
+| G3 | Add two or more fractions `G3_Add_two_or_more_fractions` | 3.NF.A.1 | Core is adding fractions (4.NF.B.3a). |
+| G3 | Add up to two 4-digit numbers - no exchange `G3_Add_up_to_two_4_digit_numbers_no_exchange` | 3.NBT.A.2 | **On-grade core, not adapted in this pass**: 3-digit no-exchange addition is 3.NBT.A.2, but the def draws its own hard-coded 4-column charts (shared with Efficient subtraction) and every item and guide step has a thousands column. For Tim: adapt next (same method as the exchange lessons). |
+| G3 | Checking strategies `G3_Checking_strategies` | 3.NBT.A.2 | **On-grade core, not adapted in this pass**: checking with the inverse is 3.NBT.A.2 / 3.OA.D.8, but nearly every item is 4-digit (3,215 + 1,432). For Tim. |
+| G3 | Compare and order mixed numbers `G3_Compare_and_order_mixed_numbers` | 3.NF.A.3 | Core is mixed numbers (4.NF.B.3c). |
+| G3 | Complete a symmetric figure `G3_Complete_a_symmetric_figure` | 3.G.A.1 | Core is symmetry (4.G.A.3). |
+| G3 | Convert improper fractions to mixed numbers `G3_Convert_improper_fractions_to_mixed_numbers` | 3.NF.A.1 | Core is converting to mixed numbers (4.NF.B.3b-c). |
+| G3 | Convert mixed numbers to improper fractions `G3_Convert_mixed_numbers_to_improper_fractions` | 3.NF.A.1 | Core is converting mixed numbers (4.NF.B.3b-c). |
+| G3 | Count beyond 1 `G3_Count_beyond_1` | 3.NF.A.1 | Core is counting past 1 in mixed numbers (1 1/4, 4.NF.B.3c); fractions greater than 1 as fractions are taught in Understand improper fractions. |
+| G3 | Divide a 2-digit number by a 1-digit number (2) `G3_Divide_2digit_by_1digit_2` | 3.OA.B.5 | Core is division with remainders (4.NBT.B.6, 4.OA.A.3). |
+| G3 | Efficient subtraction `G3_Efficient_subtraction` | 3.NBT.A.2 | **On-grade core, not adapted in this pass**: most items are 4-digit (3,008 - 2,990); pictures from the 4-column no-exchange lesson. For Tim. |
+| G3 | Estimate answers `G3_Estimate_answers` | 3.NBT.A.1, 3.NBT.A.2 | Core is estimating by rounding to the nearest 1,000 (4.NBT.A.3) for 4-digit sums; rounding to 10 / 100 is taught in Round to the nearest 10 / 100. |
+| G3 | Estimate on a number line to 10,000 `G3_Estimate_on_a_number_line_to_10000` | 3.NBT.A.1 | Core is numbers to 10,000 (4.NBT.A.2); the 1,000 number line lessons are on the calendar. |
+| G3 | Identify angles `G3_Identify_angles` | 3.G.A.1 | Core is acute / obtuse angles (4.G.A.1, 4.MD.C.5). |
+| G3 | Informal written methods for multiplication `G3_Informal_written_methods_for_multiplication` | 3.OA.B.5 | Core is 2-digit x 1-digit written methods with products over 100 (34 x 6, 4.NBT.B.5). Candidate (products within 100, 3.OA.C.7) if Tim wants it; not adapted. |
+| G3 | Lines of symmetry `G3_Lines_of_symmetry` | 3.G.A.1 | Core is lines of symmetry (4.G.A.3). |
+| G3 | Multiply a 2-digit number by a 1-digit number `G3_Multiply_2digit_by_1digit` | 3.NBT.A.3 | Core is 2-digit x 1-digit with products over 100 (6 x 28, 4.NBT.B.5). Candidate (within 100) if Tim wants it; not adapted. |
+| G3 | Multiply by 100 `G3_Multiply_by_100` | 3.NBT.A.3 | Core is x 100 (36 x 100 = 3,600, 4.NBT.A.1); Grade 3 multiplies by multiples of 10 (Multiply by 10 is on the calendar). |
+| G3 | Number line to 10,000 `G3_Number_line_to_10000` | 3.NBT.A.1 | Core is numbers to 10,000 (4.NBT.A.2); Number line to 1,000 is on the calendar. |
+| G3 | Number lines with mixed numbers `G3_Number_lines_with_mixed_numbers` | 3.NF.A.2 | Core is mixed numbers on a number line (4.NF.B.3c). |
+| G3 | Partition a mixed number `G3_Partition_a_mixed_number` | 3.NF.A.1 | Core is mixed numbers (4.NF.B.3b-c). |
+| G3 | Round to the nearest 1,000 `G3_Round_to_the_nearest_1000` | 3.NBT.A.1 | Core is rounding to 1,000 (4.NBT.A.3). |
+| G3 | Subtract from mixed numbers `G3_Subtract_from_mixed_numbers` | 3.NF.A.1 | Core is mixed numbers (4.NF.B.3c). |
+| G3 | Subtract from whole amounts `G3_Subtract_from_whole_amounts` | 3.NF.A.1 | Core is subtracting fractions from wholes (4.NF.B.3a). |
+| G3 | Subtract two 4-digit numbers - no exchange `G3_Subtract_two_4_digit_numbers_no_exchange` | 3.NBT.A.2 | **On-grade core, not adapted in this pass**: as Add up to two 4-digit numbers - no exchange (hard-coded 4-column pictures). |
+| G3 | Subtract two fractions `G3_Subtract_two_fractions` | 3.NF.A.1 | Core is subtracting fractions (4.NF.B.3a). |
+| G4 | Problem solving with coordinates `G4_Problem_solving_with_coordinates` | 4.G.A.1 | Core is coordinates (5.G.A.1); the 4.G.A.1 tag (lines, angles) does not fit the content. |
+| G4 | Read and plot coordinates `G4_Read_and_plot_coordinates` | 4.G.A.1 | Core is coordinates (5.G.A.1); 4.G.A.1 tag does not fit. |
+| G4 | Reflection in horizontal and vertical lines `G4_Reflection_in_horizontal_and_vertical_lines` | 4.G.A.1 | Core is reflections on a coordinate grid (8.G.A.1, 5.G.A.1). |
+| G4 | Translation `G4_Translation` | 4.G.A.1 | Core is translations on a coordinate grid (8.G.A.1). |
+| G4 | Translation with coordinates `G4_Translation_with_coordinates` | 4.G.A.1 | Core is translations with coordinates (5.G.A.1, 8.G.A.1). |
+| G5 | Angles in polygons `G5_Angles_in_polygons` | 5.G.B.3 | Core is angle sums of polygons (8.G.A.5). |
+| G5 | Angles in quadrilaterals `G5_Angles_in_quadrilaterals` | 5.G.B.3 | Core is the angle sum of a quadrilateral (7.G.B.5, 8.G.A.5). |
+| G5 | Draw pie charts `G5_Draw_pie_charts` | 5.NF.B.4 | Core is pie charts (not in the K-5 CCSS). |
+| G5 | Formulae `G5_Formulae` | 5.OA.A.2 | Core is formulae with letters (6.EE.A.2c). |
+| G5 | Read and interpret pie charts `G5_Read_and_interpret_pie_charts` | 5.NF.B.4 | Core is pie charts (not in the K-5 CCSS). |
+| G5 | Read and plot points in four quadrants `G5_Read_and_plot_points_in_four_quadrants` | 5.G.A.1 | Core is the four quadrants (6.NS.C.6); The first quadrant is on the calendar. |
+| G5 | Reflections `G5_Reflections` | 5.G.A.1 | Core is reflections in the axes (6.NS.C.6b, 8.G.A.3). |
+| G5 | Solve problems with coordinates `G5_Solve_problems_with_coordinates` | 5.G.A.2 | **On-grade core in part, not adapted**: finding missing vertices / lines is 5.G.A.2, but every item, picture and guide is built on negative coordinates and counting across 0. 5.G.A.2 stays covered by The first quadrant. For Tim. |
+| G5 | Substitution `G5_Substitution` | 5.OA.A.2 | Core is substitution into expressions (6.EE.A.2c). |
+| G5 | Translations `G5_Translations` | 5.G.A.1 | Core is translations in four quadrants (8.G.A.1). |
+| G5 | Use scale factors `G5_Use_scale_factors` | 5.NF.B.5 | Core is enlargement by a scale factor (7.G.A.1). |
+
+For Tim: the lessons marked **On-grade core, not adapted in this pass** (G3 the two no-exchange lessons, Add and subtract 1s/10s/100s/1,000s, Checking strategies, Efficient subtraction; G5 Solve problems with coordinates) and the "Candidate" notes (K Near doubles within 10; G3 2-digit x 1-digit within 100) can be restored the same way; none of them is needed for coverage (no code is lost).
+
+### Coverage check (`cd lessons/_kit && python3 coverage_check.py`)
+
+```
+CCSS coverage (on-grade codes taught by non-enrichment calendar lessons), base 48b50235 -> working tree
+K: base 22 codes, now 22; lost 0
+G1: base 21 codes, now 21; lost 0
+G2: base 26 codes, now 26; lost 0
+G3: base 23 codes, now 23; lost 0
+G4: base 27 codes, now 27; lost 0
+G5: base 26 codes, now 26; lost 0
+TOTAL LOST: 0
+```
+
 ## 1. Lessons moved to Enrichment
 
-Slot column: the week and track (S standard, P priority, I intervention) each calendar slot was in, and the review lesson that now fills it.
+Slot column: the week and track (S standard, P priority, I intervention) each calendar slot was in, and the review lesson that now fills it (refreshed from the `--rebuild` run after the restore, 27 Nov). The 8 restored lessons are no longer listed here (section 0).
 
 ### Kindergarten
 
 | Lesson | Real standard | Why | Calendar slot -> review lesson |
 |---|---|---|---|
-| Count in 2s `K_Count_in_2s` | 2.OA.C.3 | Counting in 2s is Grade 2 (even numbers, 2.OA.C.3); Kindergarten counts by 1s and 10s only (K.CC.A.1). | W31 S: Addition - add more<br>W30 P: Addition - add more |
+| Count in 2s `K_Count_in_2s` | 2.OA.C.3 | Counting in 2s is Grade 2 (even numbers, 2.OA.C.3); Kindergarten counts by 1s and 10s only (K.CC.A.1). | W30 P: Systematic number bonds within 10<br>W31 S: Systematic number bonds within 10 |
 | Count in 5s `K_Count_in_5s` | 2.NBT.A.2 | Skip-counting by 5s is Grade 2 (2.NBT.A.2); Kindergarten counts by 1s and 10s only (K.CC.A.1). | W32 S: Understand 10<br>W32 P: Understand 10 |
-| Recognise equal groups `K_Recognise_equal_groups` | 3.OA.A.1 | Equal groups are the start of multiplication (2.OA.C.4, 3.OA.A.1); not in the Kindergarten CCSS. | W32 S: Addition problems<br>W32 P: Addition problems<br>W35 I: Addition - add together |
-| Add equal groups `K_Add_equal_groups` | 2.OA.C.4 | Adding equal groups (repeated addition) is Grade 2 (2.OA.C.4). | W32 S: Find a part |
-| Make arrays `K_Make_arrays` | 2.OA.C.4 | Arrays are Grade 2 (2.OA.C.4). | W32 S: Subtraction - find a part |
-| Make equal groups - grouping `K_Make_equal_groups_grouping` | 3.OA.A.2 | Grouping into equal groups is division (3.OA.A.2). | W33 S: Subtraction - take away (How many left ) |
-| Make equal groups - sharing `K_Make_equal_groups_sharing` | 3.OA.A.2 | Sharing equally is division (3.OA.A.2). | W33 S: Subtraction - take away cross out (How many left ) |
+| Recognise equal groups `K_Recognise_equal_groups` | 3.OA.A.1 | Equal groups are the start of multiplication (2.OA.C.4, 3.OA.A.1); not in the Kindergarten CCSS. | W32 S: Addition - add together<br>W32 P: Addition - add together<br>W35 I: Write number sentences |
+| Add equal groups `K_Add_equal_groups` | 2.OA.C.4 | Adding equal groups (repeated addition) is Grade 2 (2.OA.C.4). | W32 S: Number bonds to 10 |
+| Make arrays `K_Make_arrays` | 2.OA.C.4 | Arrays are Grade 2 (2.OA.C.4). | W32 S: Addition problems |
+| Make equal groups - grouping `K_Make_equal_groups_grouping` | 3.OA.A.2 | Grouping into equal groups is division (3.OA.A.2). | W33 S: Find a part |
+| Make equal groups - sharing `K_Make_equal_groups_sharing` | 3.OA.A.2 | Sharing equally is division (3.OA.A.2). | W33 S: Subtraction - find a part |
 | Recognize a half of an object or a shape `K_Recognise_a_half_of_an_object_or_a_shape` | 1.G.A.3 | Halves of shapes are Grade 1 (1.G.A.3). | W33 S: Describe position - above and below<br>W33 P: Describe position - above and below |
 | Find a half of an object or a shape `K_Find_a_half_of_an_object_or_a_shape` | 1.G.A.3 | Halves of shapes are Grade 1 (1.G.A.3). | W33 S: Describe position - forwards and backwards<br>W33 P: Describe position - forwards and backwards |
 | Recognise a half of a quantity `K_Recognise_a_half_of_a_quantity` | 1.G.A.3 | Halves are Grade 1 (1.G.A.3, shapes only); a half of a set of objects is later still (3.NF). | W34 S: Describe position - left and right |
 | Find a half of a quantity `K_Find_a_half_of_a_quantity` | 1.G.A.3 | Halves are Grade 1 (1.G.A.3, shapes only); a half of a set of objects is later still (3.NF). | W34 S: Sort 3D shapes |
 | Recognise a quarter of an object or a shape `K_Recognise_a_quarter_of_an_object_or_a_shape` | 1.G.A.3 | Quarters of shapes are Grade 1 (1.G.A.3). | W34 S: Recognise and name 3D shapes<br>W34 P: Describe position - left and right |
-| Find a quarter of an object or a shape `K_Find_a_quarter_of_an_object_or_a_shape` | 1.G.A.3 | Quarters of shapes are Grade 1 (1.G.A.3). | W35 S: Patterns with 2D and 3D shapes<br>W34 P: Recognise and name 3D shapes |
+| Find a quarter of an object or a shape `K_Find_a_quarter_of_an_object_or_a_shape` | 1.G.A.3 | Quarters of shapes are Grade 1 (1.G.A.3). | W34 P: Recognise and name 3D shapes<br>W35 S: Patterns with 2D and 3D shapes |
 | Recognise a quarter of a quantity `K_Recognise_a_quarter_of_a_quantity` | 1.G.A.3 | Quarters are Grade 1 (1.G.A.3, shapes only); a quarter of a set of objects is later still (3.NF). | W35 S: Sort 2D shapes |
 | Find a quarter of a quantity `K_Find_a_quarter_of_a_quantity` | 1.G.A.3 | Quarters are Grade 1 (1.G.A.3, shapes only); a quarter of a set of objects is later still (3.NF). | W35 S: Count objects from a larger group |
 | Compare numbers with the same number of tens `K_Compare_numbers_with_the_same_number_of_tens` | 1.NBT.B.3 | Comparing 2-digit numbers by tens and ones is Grade 1 (1.NBT.B.3); Kindergarten compares numbers to 10 (K.CC.C.7). | W35 S: Understand 11, 12 and 13<br>W35 P: Understand 11, 12 and 13 |
-| Compare any two numbers `K_Compare_any_two_numbers` | 1.NBT.B.3 | Comparing 2-digit numbers is Grade 1 (1.NBT.B.3); Kindergarten compares numbers to 10 (K.CC.C.7). | W36 S: Understand 14, 15 and 16<br>W35 P: Understand 14, 15 and 16 |
+| Compare any two numbers `K_Compare_any_two_numbers` | 1.NBT.B.3 | Comparing 2-digit numbers is Grade 1 (1.NBT.B.3); Kindergarten compares numbers to 10 (K.CC.C.7). | W35 P: Understand 14, 15 and 16<br>W36 S: Understand 14, 15 and 16 |
 | Unitising `K_Unitising` | 2.MD.C.8 | Coin values and counting in their value are money, Grade 2 (2.MD.C.8). | W36 S: Heavier and lighter<br>W36 P: Heavier and lighter |
 | Recognize coins (dirhams) `K_Recognise_coins` | 2.MD.C.8 | Money is Grade 2 (2.MD.C.8); not in the Kindergarten CCSS. | W36 S: Measure mass<br>W36 P: Measure mass |
-| Recognise notes (QR riyals) `K_Recognise_notes` | 2.MD.C.8 | Money is Grade 2 (2.MD.C.8); not in the Kindergarten CCSS. | W36 S: Compare mass |
-| Count in coins (dirhams) `K_Count_in_coins` | 2.MD.C.8 | Counting money in 5s and 10s is Grade 2 (2.MD.C.8, 2.NBT.A.2). | W37 S: Represent objects<br>W37 P: Count objects from a larger group<br>W36 I: Count objects from a larger group |
-| Hours, minutes and seconds `K_Hours_minutes_and_seconds` | 1.MD.B.3 | Telling and measuring time is Grade 1 (1.MD.B.3); minutes and seconds as units are later (3.MD.A.1, 4.MD.A.1). | W38 S: Full and empty |
-| Tell the time to the hour `K_Tell_the_time_to_the_hour` | 1.MD.B.3 | Telling time to the hour is Grade 1 (1.MD.B.3). | W38 S: Measure capacity<br>W38 P: Compare mass |
-| Tell the time to the half hour `K_Tell_the_time_to_the_half_hour` | 1.MD.B.3 | Telling time to the half hour is Grade 1 (1.MD.B.3). | W38 S: Compare capacity |
-| Add by counting on within 20 `K_Add_by_counting_on_within_20` | 1.OA.C.5 | Adding within 20 by counting on is Grade 1 (1.OA.C.5, 1.OA.C.6); Kindergarten adds within 10 (K.OA.A.2). | W15 S: Introduce parts and wholes<br>W17 P: Introduce parts and wholes<br>W17 I: Part-whole model |
-| Add ones using number bonds `K_Add_ones_using_number_bonds` | 1.OA.C.6 | Adding to a teen number (16 + 2) is Grade 1 (1.OA.C.6); Kindergarten adds within 10. | W30 S: Write number sentences<br>W30 P: Write number sentences<br>W30 I: Systematic number bonds within 10 |
-| Subtract ones using number bonds `K_Subtract_ones_using_number_bonds` | 1.OA.C.6 | Subtracting from a teen number is Grade 1 (1.OA.C.6); Kindergarten subtracts within 10. | W31 S: Number bonds to 10<br>W31 P: Number bonds to 10<br>W33 I: Addition - add more |
-| Find and make number bonds to 20 `K_Find_and_make_number_bonds_to_20` | 1.OA.C.6 | Number bonds to 20 are Grade 1 (1.OA.C.6); Kindergarten makes 10 (K.OA.A.4). | W31 S: Addition - add together<br>W31 P: Addition - add together<br>W32 I: Write number sentences |
-| Related facts `K_Related_facts` | 1.OA.B.4 | Related facts with teen numbers (10 + 4 = 14, 14 - 10 = 4) are Grade 1 (1.OA.B.3, 1.OA.B.4, 1.OA.C.6). | W17 S: Systematic number bonds within 10<br>W18 P: Systematic number bonds within 10 |
-| Near doubles `K_Near_doubles` | 1.OA.C.6 | Near doubles (5 + 6, 7 + 8) is a Grade 1 strategy within 20 (1.OA.C.6); Kindergarten adds within 10. | W16 S: Part-whole model<br>W17 P: Part-whole model |
-| Subtraction - counting back `K_Subtraction_counting_back` | 1.OA.C.5 | Subtracting by counting back, within 20 (15 - 4), is Grade 1 (1.OA.C.5, 1.OA.C.6); Kindergarten subtracts within 10. | W16 S: Number bonds within 10<br>W18 P: Number bonds within 10<br>W18 I: Number bonds within 10 |
+| Recognise notes (QR riyals) `K_Recognise_notes` | 2.MD.C.8 | Money is Grade 2 (2.MD.C.8); not in the Kindergarten CCSS. | W36 S: Full and empty |
+| Count in coins (dirhams) `K_Count_in_coins` | 2.MD.C.8 | Counting money in 5s and 10s is Grade 2 (2.MD.C.8, 2.NBT.A.2). | W36 I: Count objects from a larger group<br>W37 S: Represent objects<br>W37 P: Count objects from a larger group |
+| Hours, minutes and seconds `K_Hours_minutes_and_seconds` | 1.MD.B.3 | Telling and measuring time is Grade 1 (1.MD.B.3); minutes and seconds as units are later (3.MD.A.1, 4.MD.A.1). | W38 S: Measure capacity |
+| Tell the time to the hour `K_Tell_the_time_to_the_hour` | 1.MD.B.3 | Telling time to the hour is Grade 1 (1.MD.B.3). | W38 S: Compare capacity<br>W38 P: Measure capacity |
+| Tell the time to the half hour `K_Tell_the_time_to_the_half_hour` | 1.MD.B.3 | Telling time to the half hour is Grade 1 (1.MD.B.3). | W38 S: 1 more |
+| Add ones using number bonds `K_Add_ones_using_number_bonds` | 1.OA.C.6 | Adding to a teen number (16 + 2) is Grade 1 (1.OA.C.6); Kindergarten adds within 10. | W30 S: Number bonds within 10<br>W30 P: Number bonds within 10<br>W30 I: Part-whole model |
+| Subtract ones using number bonds `K_Subtract_ones_using_number_bonds` | 1.OA.C.6 | Subtracting from a teen number is Grade 1 (1.OA.C.6); Kindergarten subtracts within 10. | W31 S: Addition - add more<br>W31 P: Addition - add more<br>W33 I: Systematic number bonds within 10 |
+| Find and make number bonds to 20 `K_Find_and_make_number_bonds_to_20` | 1.OA.C.6 | Number bonds to 20 are Grade 1 (1.OA.C.6); Kindergarten makes 10 (K.OA.A.4). | W31 S: Write number sentences<br>W31 P: Write number sentences<br>W32 I: Number bonds within 10 |
+| Related facts `K_Related_facts` | 1.OA.B.4 | Related facts with teen numbers (10 + 4 = 14, 14 - 10 = 4) are Grade 1 (1.OA.B.3, 1.OA.B.4, 1.OA.C.6). | W17 S: Part-whole model<br>W18 P: Part-whole model |
+| Near doubles `K_Near_doubles` | 1.OA.C.6 | Near doubles (5 + 6, 7 + 8) is a Grade 1 strategy within 20 (1.OA.C.6); Kindergarten adds within 10. | W16 S: Introduce parts and wholes<br>W17 P: Introduce parts and wholes |
 | Measure length in centimetres `K_Measure_length_in_centimetres` | 2.MD.A.1 | Measuring with a ruler in centimetres is Grade 2 (2.MD.A.1); Kindergarten describes and directly compares lengths (K.MD.A.1-2). | W22 S: Count objects<br>W22 P: Count objects |
 | Measure length using objects `K_Measure_length_using_objects` | 1.MD.A.2 | Measuring with length units (cubes, clips) is Grade 1 (1.MD.A.2); Kindergarten compares lengths directly (K.MD.A.2). | W22 S: Sort objects<br>W22 P: Sort objects<br>W22 I: Count objects |
 
@@ -67,18 +210,18 @@ Slot column: the week and track (S standard, P priority, I intervention) each ca
 
 | Lesson | Real standard | Why | Calendar slot -> review lesson |
 |---|---|---|---|
-| Count money - dirhams `G1_Count_money_pence` | 2.MD.C.8 | Money is Grade 2 (2.MD.C.8); not in the Grade 1 CCSS. | W26 S: Compare mass<br>W26 P: Compare mass |
-| Count money - riyals (notes and coins) `G1_Count_money_pounds` | 2.MD.C.8 | Money is Grade 2 (2.MD.C.8); not in the Grade 1 CCSS. | W26 S: O'clock and half past |
-| Count money - riyals and dirhams `G1_Count_money_pounds_and_pence` | 2.MD.C.8 | Money is Grade 2 (2.MD.C.8); not in the Grade 1 CCSS. | W26 S: Make tally charts<br>W26 P: O'clock and half past |
-| Make the same amount (riyals and dirhams) `G1_Make_the_same_amount` | 2.MD.C.8 | Money is Grade 2 (2.MD.C.8); not in the Grade 1 CCSS. | W26 S: Tables<br>W26 P: Make tally charts |
-| Calculate with money `G1_Calculate_with_money` | 2.MD.C.8 | Money word problems are Grade 2 (2.MD.C.8). | W27 S: Add by making 10<br>W27 P: Tables |
+| Count money - dirhams `G1_Count_money_pence` | 2.MD.C.8 | Money is Grade 2 (2.MD.C.8); not in the Grade 1 CCSS. | W26 S: O'clock and half past<br>W26 P: O'clock and half past |
+| Count money - riyals (notes and coins) `G1_Count_money_pounds` | 2.MD.C.8 | Money is Grade 2 (2.MD.C.8); not in the Grade 1 CCSS. | W26 S: Make tally charts |
+| Count money - riyals and dirhams `G1_Count_money_pounds_and_pence` | 2.MD.C.8 | Money is Grade 2 (2.MD.C.8); not in the Grade 1 CCSS. | W26 S: Tables<br>W26 P: Make tally charts |
+| Make the same amount (riyals and dirhams) `G1_Make_the_same_amount` | 2.MD.C.8 | Money is Grade 2 (2.MD.C.8); not in the Grade 1 CCSS. | W26 S: Make patterns with 2D and 3D shapes<br>W26 P: Tables |
+| Calculate with money `G1_Calculate_with_money` | 2.MD.C.8 | Money word problems are Grade 2 (2.MD.C.8). | W27 S: Add by making 10<br>W27 P: Fact families - addition and subtraction bonds within 20 |
 | Choose notes and coins `G1_Choose_notes_and_coins` | 2.MD.C.8 | Money is Grade 2 (2.MD.C.8); not in the Grade 1 CCSS. | W27 S: Use a place value chart |
 | Count money - notes and coins (riyals and dirhams) `G1_Count_money_notes_and_coins` | 2.MD.C.8 | Money is Grade 2 (2.MD.C.8); not in the Grade 1 CCSS. | W28 S: Recognise 2D and 3D shapes |
 | Make a riyal `G1_Make_a_pound` | 2.MD.C.8 | Money is Grade 2 (2.MD.C.8); not in the Grade 1 CCSS. | W28 S: Add three 1-digit numbers |
-| Two-step problems (riyals and dirhams) `G1_Two_step_problems` | 2.OA.A.1 | Two-step word problems are Grade 2 (2.OA.A.1), here with money (2.MD.C.8). | W29 S: Subtract across 10<br>W28 P: Add three 1-digit numbers |
-| Compare amounts of money `G1_Compare_amounts_of_money` | 2.MD.C.8 | Money is Grade 2 (2.MD.C.8); not in the Grade 1 CCSS. | W28 S: Flexibly partition numbers to 100<br>W27 P: Use a place value chart<br>W29 I: Compare mass |
-| Find change (riyals and dirhams) `G1_Find_change` | 2.MD.C.8 | Giving change is money, Grade 2 (2.MD.C.8). | W28 S: Compare number sentences<br>W28 P: Add by making 10<br>W35 I: O'clock and half past |
-| Recognise equal groups `G1_Recognise_equal_groups` | 2.OA.C.4 | Equal groups are the start of multiplication (2.OA.C.4, 3.OA.A.1); not in the Grade 1 CCSS. | W29 S: Add across a 10<br>W28 P: Compare number sentences |
+| Two-step problems (riyals and dirhams) `G1_Two_step_problems` | 2.OA.A.1 | Two-step word problems are Grade 2 (2.OA.A.1), here with money (2.MD.C.8). | W28 P: Add three 1-digit numbers<br>W29 S: Subtract across 10 |
+| Compare amounts of money `G1_Compare_amounts_of_money` | 2.MD.C.8 | Money is Grade 2 (2.MD.C.8); not in the Grade 1 CCSS. | W27 P: Use a place value chart<br>W28 S: Flexibly partition numbers to 100<br>W29 I: O'clock and half past |
+| Find change (riyals and dirhams) `G1_Find_change` | 2.MD.C.8 | Giving change is money, Grade 2 (2.MD.C.8). | W28 S: Compare number sentences<br>W28 P: Add by making 10<br>W35 I: Make tally charts |
+| Recognise equal groups `G1_Recognise_equal_groups` | 2.OA.C.4 | Equal groups are the start of multiplication (2.OA.C.4, 3.OA.A.1); not in the Grade 1 CCSS. | W28 P: Compare number sentences<br>W29 S: Add across a 10 |
 | Make equal groups `G1_Make_equal_groups` | 2.OA.C.4 | Equal groups are the start of multiplication (2.OA.C.4, 3.OA.A.1); not in the Grade 1 CCSS. | W29 S: Add to the next 10<br>W29 P: Subtract across 10 |
 | Add equal groups `G1_Add_equal_groups` | 2.OA.C.4 | Repeated addition of equal groups is Grade 2 (2.OA.C.4). | W29 S: Bonds to 100 (tens)<br>W29 P: Add across a 10 |
 | Introduce the multiplication symbol `G1_Introduce_the_multiplication_symbol` | 3.OA.A.1 | The multiplication sign and products are Grade 3 (3.OA.A.1). | W30 S: Mixed addition and subtraction<br>W30 P: Add to the next 10 |
@@ -95,8 +238,7 @@ Slot column: the week and track (S standard, P priority, I intervention) each ca
 | Divide by 10 `G1_Divide_by_10` | 3.OA.A.2 | Division is Grade 3 (3.OA.A.2, 3.OA.C.7). | W33 S: Find the whole<br>W34 P: Recognise a half |
 | Odd and even numbers `G1_Odd_and_even_numbers` | 2.OA.C.3 | Odd and even numbers are Grade 2 (2.OA.C.3). | W33 S: Find a quarter<br>W34 P: Introduction to parts and whole |
 | Four operations with lengths and heights `G1_Four_operations_with_lengths_and_heights` | 2.MD.B.5 | Word problems with lengths in standard units are Grade 2 (2.MD.B.5). | W33 S: Language of position<br>W35 P: Find a quarter |
-| Measure in centimetres `G1_Measure_in_centimetres` | 2.MD.A.1 | Measuring with a ruler in centimetres is Grade 2 (2.MD.A.1); Grade 1 measures with non-standard units laid end to end (1.MD.A.2). | W20 S: Fact families - addition and subtraction bonds within 20<br>W20 P: Sort 3D shapes<br>W20 I: Fact families - addition and subtraction bonds within 20 |
-| Measure in meters `G1_Measure_in_metres` | 2.MD.A.1 | Measuring in metres is Grade 2 (2.MD.A.1); Grade 1 measures with non-standard units (1.MD.A.2). | W21 S: Make patterns with 2D and 3D shapes<br>W21 P: Fact families - addition and subtraction bonds within 20<br>W21 I: Partition numbers to 100 |
+| Measure in meters `G1_Measure_in_metres` | 2.MD.A.1 | Measuring in metres is Grade 2 (2.MD.A.1); Grade 1 measures with non-standard units (1.MD.A.2). | W21 S: Fact families - addition and subtraction bonds within 20<br>W21 P: Sort 3D shapes<br>W21 I: Fact families - addition and subtraction bonds within 20 |
 | Measure in grams `G1_Measure_in_grams` | 3.MD.A.2 | Measuring mass in grams is Grade 3 (3.MD.A.2). | W34 S: Recognise three quarters<br>W35 P: Find the whole |
 | Measure in kilograms `G1_Measure_in_kilograms` | 3.MD.A.2 | Measuring mass in kilograms is Grade 3 (3.MD.A.2). | W34 S: Add and subtract 10s |
 | Four operations with mass `G1_Four_operations_with_mass` | 3.MD.A.2 | Word problems with masses are Grade 3 (3.MD.A.2). | W34 S: Describe movement |
@@ -107,19 +249,19 @@ Slot column: the week and track (S standard, P priority, I intervention) each ca
 | Find a third `G1_Find_a_third` | 2.G.A.3 | Thirds are Grade 2 (2.G.A.3); Grade 1 has halves and fourths (1.G.A.3). | W36 S: Sort 2D shapes (repeat)<br>W36 P: Recognise three quarters |
 | Non-unit fractions `G1_Non_unit_fractions` | 3.NF.A.1 | Non-unit fractions are Grade 3 (3.NF.A.1). | W36 S: Add and subtract 1s (repeat)<br>W36 P: 10 more, 10 less |
 | Find three-quarters `G1_Find_three_quarters` | 3.NF.A.1 | Three quarters (a non-unit fraction) is Grade 3 (3.NF.A.1); Grade 1 names halves and quarters of shapes (1.G.A.3). | W36 S: Count objects to 100 by making 10s (repeat)<br>W37 P: Add and subtract 10s |
-| Count in fractions up to a whole `G1_Count_in_fractions_up_to_a_whole` | 3.NF.A.1 | Counting in fractions is Grade 3 (3.NF.A.1, 3.NF.A.2). | W37 S: Compare mass (repeat)<br>W37 P: Describe movement |
+| Count in fractions up to a whole `G1_Count_in_fractions_up_to_a_whole` | 3.NF.A.1 | Counting in fractions is Grade 3 (3.NF.A.1, 3.NF.A.2). | W37 S: O'clock and half past (repeat)<br>W37 P: Describe movement |
 | Recognize the equivalence of a half and two quarters `G1_Recognise_the_equivalence_of_a_half_and_two_quarters` | 3.NF.A.3 | Equivalent fractions (1 half = 2 quarters) are Grade 3 (3.NF.A.3b). | W18 S: Sort 3D shapes<br>W19 P: Sort 2D shapes<br>W19 I: Sort 2D shapes |
-| Quarter past and quarter to `G1_Quarter_past_and_quarter_to` | 2.MD.C.7 | Quarter past and quarter to are Grade 2 (2.MD.C.7); Grade 1 tells time to the hour and half hour (1.MD.B.3). | W37 S: O'clock and half past (repeat)<br>W37 P: Add two 2-digit numbers (across a 10) |
-| Tell time past the hour `G1_Tell_time_past_the_hour` | 2.MD.C.7 | Time to 5 minutes past the hour is Grade 2 (2.MD.C.7). | W37 S: Make tally charts (repeat)<br>W38 P: Add two 2-digit numbers (not across a 10) |
-| Tell time to the hour `G1_Tell_time_to_the_hour` | 2.MD.C.7 | Minutes to the hour (20 minutes to 7) is Grade 2 (2.MD.C.7). | W37 S: Tables (repeat)<br>W38 P: Compare objects |
-| Tell the time to 5 minutes `G1_Tell_the_time_to_5_minutes` | 2.MD.C.7 | Time to 5 minutes is Grade 2 (2.MD.C.7). | W38 S: Bonds to 10 (repeat)<br>W38 P: Describe movement and turns |
-| Draw pictograms (2, 5 and 10) `G1_Draw_pictograms_2_5_and_10` | 3.MD.B.3 | Scaled picture graphs (1 symbol = 2, 5 or 10) are Grade 3 (3.MD.B.3). | W38 S: Sort 3D shapes (repeat) |
-| Interpret pictograms (2, 5 and 10) `G1_Interpret_pictograms_2_5_and_10` | 3.MD.B.3 | Scaled picture graphs (1 symbol = 2, 5 or 10) are Grade 3 (3.MD.B.3). | W38 S: Fact families - addition and subtraction bonds within 20 (repeat) |
+| Quarter past and quarter to `G1_Quarter_past_and_quarter_to` | 2.MD.C.7 | Quarter past and quarter to are Grade 2 (2.MD.C.7); Grade 1 tells time to the hour and half hour (1.MD.B.3). | W37 S: Make tally charts (repeat)<br>W37 P: Add two 2-digit numbers (across a 10) |
+| Tell time past the hour `G1_Tell_time_past_the_hour` | 2.MD.C.7 | Time to 5 minutes past the hour is Grade 2 (2.MD.C.7). | W37 S: Tables (repeat)<br>W38 P: Add two 2-digit numbers (not across a 10) |
+| Tell time to the hour `G1_Tell_time_to_the_hour` | 2.MD.C.7 | Minutes to the hour (20 minutes to 7) is Grade 2 (2.MD.C.7). | W37 S: Bonds to 10 (repeat)<br>W38 P: Compare objects |
+| Tell the time to 5 minutes `G1_Tell_the_time_to_5_minutes` | 2.MD.C.7 | Time to 5 minutes is Grade 2 (2.MD.C.7). | W38 S: Numbers to 20 (repeat)<br>W38 P: Describe movement and turns |
+| Draw pictograms (2, 5 and 10) `G1_Draw_pictograms_2_5_and_10` | 3.MD.B.3 | Scaled picture graphs (1 symbol = 2, 5 or 10) are Grade 3 (3.MD.B.3). | W38 S: Fact families - addition and subtraction bonds within 20 (repeat) |
+| Interpret pictograms (2, 5 and 10) `G1_Interpret_pictograms_2_5_and_10` | 3.MD.B.3 | Scaled picture graphs (1 symbol = 2, 5 or 10) are Grade 3 (3.MD.B.3). | W38 S: Partition numbers to 100 (repeat) |
 | Lines of symmetry on shapes `G1_Lines_of_symmetry_on_shapes` | 4.G.A.3 | Lines of symmetry are Grade 4 (4.G.A.3). | W13 S: Bonds to 10<br>W13 P: Bonds to 10<br>W13 I: Bonds to 10 |
 | Use lines of symmetry to complete shapes `G1_Use_lines_of_symmetry_to_complete_shapes` | 4.G.A.3 | Lines of symmetry are Grade 4 (4.G.A.3). | W15 S: Sort 2D shapes |
 | Subtract from a 10 `G1_Subtract_from_a_10` | 2.NBT.B.5 | Subtracting a 1-digit number from 30, 50, 80 (80 - 4) is subtraction within 100, Grade 2 (2.NBT.B.5); Grade 1 subtracts within 20 and multiples of 10 (1.OA.C.6, 1.NBT.C.6). | W10 S: Add and subtract 1s<br>W10 P: Add and subtract 1s |
 | Subtract a 1-digit number from a 2-digit number (across a 10) `G1_Subtract_1digit_from_2digit_across_10` | 2.NBT.B.5 | Subtracting a 1-digit number from a 2-digit number (45 - 8) is Grade 2 (2.NBT.B.5). | W10 S: Count objects to 100 by making 10s<br>W10 P: Count objects to 100 by making 10s |
-| Subtract two 2-digit numbers (not across a 10) `G1_Subtract_two_2digit_not_across_10` | 2.NBT.B.5 | Subtracting two 2-digit numbers is Grade 2 (2.NBT.B.5); Grade 1 subtracts multiples of 10 only (1.NBT.C.6). | W11 S: Numbers to 20<br>W12 P: Numbers to 20<br>W11 I: Count objects to 100 by making 10s |
+| Subtract two 2-digit numbers (not across a 10) `G1_Subtract_two_2digit_not_across_10` | 2.NBT.B.5 | Subtracting two 2-digit numbers is Grade 2 (2.NBT.B.5); Grade 1 subtracts multiples of 10 only (1.NBT.C.6). | W11 S: Numbers to 20<br>W11 I: Count objects to 100 by making 10s<br>W12 P: Numbers to 20 |
 | Subtract two 2-digit numbers (across a 10) `G1_Subtract_two_2digit_across_10` | 2.NBT.B.5 | Subtracting two 2-digit numbers is Grade 2 (2.NBT.B.5); Grade 1 subtracts multiples of 10 only (1.NBT.C.6). | W11 S: Partition numbers to 100<br>W12 P: Partition numbers to 100<br>W12 I: Numbers to 20 |
 
 ### Grade 2
@@ -127,59 +269,58 @@ Slot column: the week and track (S standard, P priority, I intervention) each ca
 | Lesson | Real standard | Why | Calendar slot -> review lesson |
 |---|---|---|---|
 | Sharing and grouping `G2_Sharing_and_grouping` | 3.OA.A.2 | Division (sharing and grouping) is Grade 3 (3.OA.A.2). | W30 S: Multiples of 5 and 10<br>W30 P: Multiples of 2 |
-| Divide by 3 `G2_Divide_by_3` | 3.OA.A.2 | Division is Grade 3 (3.OA.A.2, 3.OA.C.7). | W31 S: Draw polygons<br>W30 P: Multiples of 5 and 10 |
-| Divide by 4 `G2_Divide_by_4` | 3.OA.A.2 | Division is Grade 3 (3.OA.A.2, 3.OA.C.7). | W31 S: Find 1, 10 or 100 more or less |
-| Divide by 8 `G2_Divide_by_8` | 3.OA.A.2 | Division is Grade 3 (3.OA.A.2, 3.OA.C.7). | W31 S: Hundreds, tens and ones |
-| Multiply by 8 `G2_Multiply_by_8` | 3.OA.C.7 | The 8 times table is Grade 3 (3.OA.C.7). | W31 S: Flexible partitioning of numbers to 1,000<br>W31 P: Represent numbers to 1,000 |
-| The 8 times-table `G2_The_8_times_table` | 3.OA.C.7 | The 8 times table is Grade 3 (3.OA.C.7). | W31 S: Partition numbers to 1,000<br>W31 P: Recognise and describe 3D shapes |
-| The 2, 4 and 8 times-tables `G2_The_2_4_and_8_times_tables` | 3.OA.C.7 | Times tables are Grade 3 (3.OA.B.5, 3.OA.C.7). | W32 S: Compare numbers to 1,000 |
-| Related calculations `G2_Related_calculations` | 3.NBT.A.3 | Multiplying by multiples of 10 (3 x 40) is Grade 3 (3.NBT.A.3). | W32 S: Count in 50s<br>W31 P: Represent numbers to 100 |
-| Multiply a 2-digit number by a 1-digit number - no exchange `G2_Multiply_a_2digit_number_by_a_1digit_number_no_exchange` | 4.NBT.B.5 | 2-digit x 1-digit multiplication is Grade 4 (4.NBT.B.5). | W32 S: Order numbers to 1,000<br>W32 P: Find 1, 10 or 100 more or less |
-| Multiply a 2-digit number by a 1-digit number - with exchange `G2_Multiply_a_2digit_number_by_a_1digit_number_with_exchange` | 4.NBT.B.5 | 2-digit x 1-digit multiplication is Grade 4 (4.NBT.B.5). | W32 S: Add and subtract 100s<br>W32 P: Flexible partitioning of numbers to 1,000 |
-| Link multiplication and division `G2_Link_multiplication_and_division` | 3.OA.B.6 | Division as an unknown-factor problem is Grade 3 (3.OA.B.6). | W33 S: Add money (riyals and dirhams)<br>W32 P: Draw polygons |
-| Divide a 2-digit number by a 1-digit number - no exchange `G2_Divide_2digit_by_1digit_no_exchange` | 4.NBT.B.6 | 2-digit ÷ 1-digit is Grade 3-4 (3.OA.C.7, 4.NBT.B.6). | W33 S: Add and subtract 10s<br>W33 P: Hundreds, tens and ones |
-| Divide a 2-digit number by a 1-digit number - flexible partitioning `G2_Divide_2digit_by_1digit_flexible_partitioning` | 4.NBT.B.6 | 2-digit ÷ 1-digit with partitioning is Grade 4 (4.NBT.B.6). | W33 S: Add and subtract 1s<br>W33 P: Partition numbers to 1,000 |
-| Divide a 2-digit number by a 1-digit number - with remainders `G2_Divide_2digit_by_1digit_with_remainders` | 4.NBT.B.6 | Division with remainders is Grade 4 (4.NBT.B.6, 4.OA.A.3). | W33 S: Spot the pattern<br>W33 P: Compare numbers to 1,000 |
-| Scaling `G2_Scaling` | 4.OA.A.1 | Multiplicative comparison (times as many) is Grade 4 (4.OA.A.1). | W33 S: Convert riyals and dirhams<br>W34 P: Add money (riyals and dirhams) |
-| How many ways? `G2_How_many_ways` | 3.OA.A.3 | Multiplication problems (how many ways) are Grade 3 (3.OA.A.3). | W34 S: Riyals and dirhams<br>W34 P: Count in 50s |
-| Compare and order unit fractions `G2_Compare_and_order_unit_fractions` | 3.NF.A.3 | Comparing fractions is Grade 3 (3.NF.A.3d). | W34 S: Subtract money (riyals and dirhams)<br>W34 P: Convert riyals and dirhams |
-| Compare and order non-unit fractions `G2_Compare_and_order_non_unit_fractions` | 3.NF.A.3 | Comparing fractions is Grade 3 (3.NF.A.3d). | W34 S: Read time on a digital clock<br>W35 P: Order numbers to 1,000 |
-| Count in fractions on a number line `G2_Count_in_fractions_on_a_number_line` | 3.NF.A.2 | Fractions on a number line are Grade 3 (3.NF.A.2). | W35 S: Years, months and days |
-| Fractions on a number line `G2_Fractions_on_a_number_line` | 3.NF.A.2 | Fractions on a number line are Grade 3 (3.NF.A.2). | W34 S: Use am and pm<br>W35 P: Riyals and dirhams<br>W34 I: Add lengths |
-| Equivalent fractions on a number line `G2_Equivalent_fractions_on_a_number_line` | 3.NF.A.3 | Equivalent fractions are Grade 3 (3.NF.A.3a). | W35 S: Add 10s across a 100 |
-| Equivalent fractions as bar models `G2_Equivalent_fractions_as_bar_models` | 3.NF.A.3 | Equivalent fractions are Grade 3 (3.NF.A.3b). | W35 S: Days and hours<br>W35 P: Add and subtract 100s |
-| Add fractions `G2_Add_fractions` | 4.NF.B.3 | Adding fractions is Grade 4 (4.NF.B.3a). | W37 S: Subtract 1s across a 10<br>W37 P: Add and subtract 10s |
-| Subtract fractions `G2_Subtract_fractions` | 4.NF.B.3 | Subtracting fractions is Grade 4 (4.NF.B.3a). | W37 S: Add two numbers (across a 10)<br>W38 P: Add and subtract 1s |
-| Partition the whole `G2_Partition_the_whole` | 4.NF.B.3 | Decomposing a fraction into a sum of fractions is Grade 4 (4.NF.B.3b). | W38 S: Add two numbers (no exchange)<br>W38 P: Spot the pattern |
-| Unit fractions of a set of objects `G2_Unit_fractions_of_a_set_of_objects` | 4.NF.B.4 | Fractions of a set of objects use fraction notation (3.NF.A.1) and fraction x whole number (4.NF.B.4); Grade 2 partitions shapes into halves, thirds, fourths (2.G.A.3). | W38 S: Make connections<br>W38 P: Add 1s across a 10 |
-| Non-unit fractions of a set of objects `G2_Non_unit_fractions_of_a_set_of_objects` | 4.NF.B.4 | Fractions of a set of objects are beyond Grade 2 (3.NF.A.1, 4.NF.B.4). | W38 S: Subtract two numbers (no exchange) |
-| Reasoning with fractions of an amount `G2_Reasoning_with_fractions_of_an_amount` | 4.NF.B.4 | Fractions of an amount are beyond Grade 2 (3.NF.A.1, 4.NF.B.4). | W38 S: Add 2-digit and 3-digit numbers |
+| Divide by 3 `G2_Divide_by_3` | 3.OA.A.2 | Division is Grade 3 (3.OA.A.2, 3.OA.C.7). | W30 P: Multiples of 5 and 10<br>W31 S: Represent numbers to 100 |
+| Divide by 4 `G2_Divide_by_4` | 3.OA.A.2 | Division is Grade 3 (3.OA.A.2, 3.OA.C.7). | W31 S: Draw polygons |
+| Divide by 8 `G2_Divide_by_8` | 3.OA.A.2 | Division is Grade 3 (3.OA.A.2, 3.OA.C.7). | W31 S: Flexible partitioning of numbers to 1,000 |
+| Multiply by 8 `G2_Multiply_by_8` | 3.OA.C.7 | The 8 times table is Grade 3 (3.OA.C.7). | W31 S: Find 1, 10 or 100 more or less<br>W31 P: Partition numbers to 100 |
+| The 8 times-table `G2_The_8_times_table` | 3.OA.C.7 | The 8 times table is Grade 3 (3.OA.C.7). | W31 S: Hundreds, tens and ones<br>W31 P: Represent numbers to 1,000 |
+| The 2, 4 and 8 times-tables `G2_The_2_4_and_8_times_tables` | 3.OA.C.7 | Times tables are Grade 3 (3.OA.B.5, 3.OA.C.7). | W32 S: Partition numbers to 1,000 |
+| Related calculations `G2_Related_calculations` | 3.NBT.A.3 | Multiplying by multiples of 10 (3 x 40) is Grade 3 (3.NBT.A.3). | W31 P: Represent numbers to 100<br>W32 S: Compare numbers to 1,000 |
+| Multiply a 2-digit number by a 1-digit number - no exchange `G2_Multiply_a_2digit_number_by_a_1digit_number_no_exchange` | 4.NBT.B.5 | 2-digit x 1-digit multiplication is Grade 4 (4.NBT.B.5). | W32 S: Count in 50s<br>W32 P: Find 1, 10 or 100 more or less |
+| Multiply a 2-digit number by a 1-digit number - with exchange `G2_Multiply_a_2digit_number_by_a_1digit_number_with_exchange` | 4.NBT.B.5 | 2-digit x 1-digit multiplication is Grade 4 (4.NBT.B.5). | W32 S: Order numbers to 1,000<br>W32 P: Flexible partitioning of numbers to 1,000 |
+| Link multiplication and division `G2_Link_multiplication_and_division` | 3.OA.B.6 | Division as an unknown-factor problem is Grade 3 (3.OA.B.6). | W32 P: Recognise and describe 3D shapes<br>W33 S: Read time on a digital clock |
+| Divide a 2-digit number by a 1-digit number - no exchange `G2_Divide_2digit_by_1digit_no_exchange` | 4.NBT.B.6 | 2-digit ÷ 1-digit is Grade 3-4 (3.OA.C.7, 4.NBT.B.6). | W33 S: Add and subtract 100s<br>W33 P: Hundreds, tens and ones |
+| Divide a 2-digit number by a 1-digit number - flexible partitioning `G2_Divide_2digit_by_1digit_flexible_partitioning` | 4.NBT.B.6 | 2-digit ÷ 1-digit with partitioning is Grade 4 (4.NBT.B.6). | W33 S: Add and subtract 10s<br>W33 P: Partition numbers to 1,000 |
+| Divide a 2-digit number by a 1-digit number - with remainders `G2_Divide_2digit_by_1digit_with_remainders` | 4.NBT.B.6 | Division with remainders is Grade 4 (4.NBT.B.6, 4.OA.A.3). | W33 S: Add and subtract 1s<br>W33 P: Compare numbers to 1,000 |
+| Scaling `G2_Scaling` | 4.OA.A.1 | Multiplicative comparison (times as many) is Grade 4 (4.OA.A.1). | W33 S: Use am and pm<br>W34 P: Draw polygons |
+| How many ways? `G2_How_many_ways` | 3.OA.A.3 | Multiplication problems (how many ways) are Grade 3 (3.OA.A.3). | W34 S: Years, months and days<br>W34 P: Add money (riyals and dirhams) |
+| Compare and order unit fractions `G2_Compare_and_order_unit_fractions` | 3.NF.A.3 | Comparing fractions is Grade 3 (3.NF.A.3d). | W34 S: Days and hours<br>W34 P: Convert riyals and dirhams |
+| Compare and order non-unit fractions `G2_Compare_and_order_non_unit_fractions` | 3.NF.A.3 | Comparing fractions is Grade 3 (3.NF.A.3d). | W34 S: Spot the pattern<br>W35 P: Riyals and dirhams |
+| Count in fractions on a number line `G2_Count_in_fractions_on_a_number_line` | 3.NF.A.2 | Fractions on a number line are Grade 3 (3.NF.A.2). | W35 S: Add 10s across a 100 |
+| Fractions on a number line `G2_Fractions_on_a_number_line` | 3.NF.A.2 | Fractions on a number line are Grade 3 (3.NF.A.2). | W34 S: Minutes and seconds<br>W34 I: Add lengths<br>W35 P: Subtract money (riyals and dirhams) |
+| Equivalent fractions on a number line `G2_Equivalent_fractions_on_a_number_line` | 3.NF.A.3 | Equivalent fractions are Grade 3 (3.NF.A.3a). | W35 S: Units of time |
+| Equivalent fractions as bar models `G2_Equivalent_fractions_as_bar_models` | 3.NF.A.3 | Equivalent fractions are Grade 3 (3.NF.A.3b). | W35 S: Add 1s across a 10<br>W35 P: Count in 50s |
+| Add fractions `G2_Add_fractions` | 4.NF.B.3 | Adding fractions is Grade 4 (4.NF.B.3a). | W37 S: Make connections<br>W37 P: Order numbers to 1,000 |
+| Subtract fractions `G2_Subtract_fractions` | 4.NF.B.3 | Subtracting fractions is Grade 4 (4.NF.B.3a). | W37 S: Subtract two numbers (no exchange)<br>W38 P: Add and subtract 100s |
+| Partition the whole `G2_Partition_the_whole` | 4.NF.B.3 | Decomposing a fraction into a sum of fractions is Grade 4 (4.NF.B.3b). | W38 S: Add 2-digit and 3-digit numbers<br>W38 P: Add and subtract 10s |
+| Unit fractions of a set of objects `G2_Unit_fractions_of_a_set_of_objects` | 4.NF.B.4 | Fractions of a set of objects use fraction notation (3.NF.A.1) and fraction x whole number (4.NF.B.4); Grade 2 partitions shapes into halves, thirds, fourths (2.G.A.3). | W38 S: Add two numbers (across a 100)<br>W38 P: Add and subtract 1s |
+| Non-unit fractions of a set of objects `G2_Non_unit_fractions_of_a_set_of_objects` | 4.NF.B.4 | Fractions of a set of objects are beyond Grade 2 (3.NF.A.1, 4.NF.B.4). | W38 S: Subtract two numbers (across a 10) |
+| Reasoning with fractions of an amount `G2_Reasoning_with_fractions_of_an_amount` | 4.NF.B.4 | Fractions of an amount are beyond Grade 2 (3.NF.A.1, 4.NF.B.4). | W38 S: Subtract two numbers (across a 100) |
 | Understand the denominators of unit fractions `G2_Understand_the_denominators_of_unit_fractions` | 3.NF.A.1 | Fraction notation, numerator and denominator are Grade 3 (3.NF.A.1); Grade 2 uses the words halves, thirds, fourths (2.G.A.3). | W26 S: Partition numbers to 100<br>W27 P: Hundreds<br>W27 I: Hundreds |
 | Understand the numerators of non-unit fractions `G2_Understand_the_numerators_of_non_unit_fractions` | 3.NF.A.1 | Non-unit fractions in fraction notation are Grade 3 (3.NF.A.1). | W27 S: Multiples of 2<br>W28 P: Apply number bonds within 10<br>W28 I: Apply number bonds within 10 |
-| Understand the whole `G2_Understand_the_whole` | 3.NF.A.1 | Fractions that make 1 whole (4/9 + 5/9 = 1) are Grade 3 (3.NF.A.1, 3.NF.A.3c) and Grade 4 (4.NF.B.3). | W27 S: Represent numbers to 1,000<br>W28 P: Partition numbers to 100<br>W28 I: Partition numbers to 100 |
-| Use scales `G2_Use_scales` | 3.MD.A.2 | Reading scales for mass is Grade 3 (3.MD.A.2). | W35 S: Minutes and seconds<br>W36 P: Subtract money (riyals and dirhams) |
-| Measure mass in grams `G2_Measure_mass_in_grams` | 3.MD.A.2 | Mass in grams is Grade 3 (3.MD.A.2). | W35 S: Units of time<br>W36 P: Read time on a digital clock |
-| Measure mass in kilograms and grams `G2_Measure_mass_in_kilograms_and_grams` | 3.MD.A.2 | Mass in kilograms and grams is Grade 3 (3.MD.A.2). | W36 S: Draw pictograms<br>W36 P: Use am and pm |
-| Equivalent masses (kilograms and grams) `G2_Equivalent_masses_kilograms_and_grams` | 4.MD.A.1 | Converting kilograms and grams is Grade 4 (4.MD.A.1). | W36 S: Interpret pictograms |
-| Add and subtract mass `G2_Add_and_subtract_mass` | 3.MD.A.2 | Mass word problems are Grade 3 (3.MD.A.2). | W36 S: Interpret bar charts |
-| Measure capacity and volume in millilitres `G2_Measure_capacity_and_volume_in_millilitres` | 3.MD.A.2 | Liquid volume in millilitres is Grade 3 (3.MD.A.2). | W36 S: Collect and represent data<br>W37 P: Draw pictograms |
-| Measure capacity and volume in litres and millilitres `G2_Measure_capacity_and_volume_in_litres_and_millilitres` | 3.MD.A.2 | Liquid volume in litres and millilitres is Grade 3 (3.MD.A.2). | W37 S: Draw bar charts<br>W37 P: Interpret pictograms |
-| Equivalent capacities and volumes (litres and millilitres) `G2_Equivalent_capacities_and_volumes_litres_and_millilitres` | 4.MD.A.1 | Converting litres and millilitres is Grade 4 (4.MD.A.1). | W37 S: Add 1s across a 10 |
-| Add and subtract capacity and volume `G2_Add_and_subtract_capacity_and_volume` | 3.MD.A.2 | Liquid volume word problems are Grade 3 (3.MD.A.2). | W37 S: Subtract 10s across a 100 |
+| Use scales `G2_Use_scales` | 3.MD.A.2 | Reading scales for mass is Grade 3 (3.MD.A.2). | W35 S: Draw pictograms<br>W36 P: Read time on a digital clock |
+| Measure mass in grams `G2_Measure_mass_in_grams` | 3.MD.A.2 | Mass in grams is Grade 3 (3.MD.A.2). | W35 S: Interpret pictograms<br>W36 P: Use am and pm |
+| Measure mass in kilograms and grams `G2_Measure_mass_in_kilograms_and_grams` | 3.MD.A.2 | Mass in kilograms and grams is Grade 3 (3.MD.A.2). | W36 S: Interpret bar charts<br>W36 P: Draw pictograms |
+| Equivalent masses (kilograms and grams) `G2_Equivalent_masses_kilograms_and_grams` | 4.MD.A.1 | Converting kilograms and grams is Grade 4 (4.MD.A.1). | W36 S: Collect and represent data |
+| Add and subtract mass `G2_Add_and_subtract_mass` | 3.MD.A.2 | Mass word problems are Grade 3 (3.MD.A.2). | W36 S: Draw bar charts |
+| Measure capacity and volume in millilitres `G2_Measure_capacity_and_volume_in_millilitres` | 3.MD.A.2 | Liquid volume in millilitres is Grade 3 (3.MD.A.2). | W36 S: Subtract 10s across a 100<br>W37 P: Interpret pictograms |
+| Measure capacity and volume in litres and millilitres `G2_Measure_capacity_and_volume_in_litres_and_millilitres` | 3.MD.A.2 | Liquid volume in litres and millilitres is Grade 3 (3.MD.A.2). | W37 S: Subtract 1s across a 10<br>W37 P: Interpret bar charts |
+| Equivalent capacities and volumes (litres and millilitres) `G2_Equivalent_capacities_and_volumes_litres_and_millilitres` | 4.MD.A.1 | Converting litres and millilitres is Grade 4 (4.MD.A.1). | W37 S: Add two numbers (across a 10) |
+| Add and subtract capacity and volume `G2_Add_and_subtract_capacity_and_volume` | 3.MD.A.2 | Liquid volume word problems are Grade 3 (3.MD.A.2). | W37 S: Add two numbers (no exchange) |
 | Equivalent lengths (metres and centimetres) `G2_Equivalent_lengths_m_and_cm` | 4.MD.A.1 | Converting metres and centimetres (1 m = 100 cm) is Grade 4 (4.MD.A.1). | W15 S: Estimate on a number line to 1,000<br>W15 P: Estimate on a number line to 1,000<br>W15 I: Estimate on a number line to 1,000 |
 | Equivalent lengths (centimetres and millimetres) `G2_Equivalent_lengths_cm_and_mm` | 5.MD.A.1 | Converting centimetres and millimetres is Grade 4-5 (4.MD.A.1, 5.MD.A.1); millimetres are not a Grade 2 unit. | W15 S: Number line to 1,000 |
 | What is perimeter? `G2_What_is_perimeter` | 3.MD.D.8 | Perimeter is Grade 3 (3.MD.D.8). | W16 S: Number line to 100<br>W16 P: Number line to 1,000<br>W17 I: Number line to 1,000 |
 | Measure perimeter `G2_Measure_perimeter` | 3.MD.D.8 | Perimeter is Grade 3 (3.MD.D.8). | W16 S: Compare lengths |
 | Calculate perimeter `G2_Calculate_perimeter` | 3.MD.D.8 | Perimeter is Grade 3 (3.MD.D.8). | W16 S: Hundreds<br>W17 P: Number line to 100 |
-| Tell the time to the minute `G2_Tell_the_time_to_the_minute` | 3.MD.A.1 | Time to the nearest minute is Grade 3 (3.MD.A.1); Grade 2 tells time to 5 minutes (2.MD.C.7). | W21 S: Add lengths<br>W22 P: Compare lengths<br>W22 I: Compare lengths |
-| Hours and minutes - use start and end times `G2_Hours_and_minutes_use_start_and_end_times` | 3.MD.A.1 | Elapsed time is Grade 3 (3.MD.A.1). | G1 calendar W38 S: Numbers to 20 (repeat)<br>W22 S: Subtract lengths<br>W23 P: Add lengths |
-| Hours and minutes - use durations `G2_Hours_and_minutes_use_durations` | 3.MD.A.1 | Time intervals (durations) are Grade 3 (3.MD.A.1). | W22 S: Compare capacity and volume<br>W23 P: Subtract lengths |
-| Solve problems with time `G2_Solve_problems_with_time` | 3.MD.A.1 | Time word problems with elapsed time are Grade 3 (3.MD.A.1). | W23 S: Compare mass |
+| Tell the time to the minute `G2_Tell_the_time_to_the_minute` | 3.MD.A.1 | Time to the nearest minute is Grade 3 (3.MD.A.1); Grade 2 tells time to 5 minutes (2.MD.C.7). | W21 S: Add money (riyals and dirhams)<br>W22 P: Compare lengths<br>W22 I: Compare lengths |
+| Hours and minutes - use start and end times `G2_Hours_and_minutes_use_start_and_end_times` | 3.MD.A.1 | Elapsed time is Grade 3 (3.MD.A.1). | W22 S: Convert riyals and dirhams<br>W23 P: Add lengths |
+| Hours and minutes - use durations `G2_Hours_and_minutes_use_durations` | 3.MD.A.1 | Time intervals (durations) are Grade 3 (3.MD.A.1). | W22 S: Riyals and dirhams<br>W23 P: Subtract lengths |
+| Solve problems with time `G2_Solve_problems_with_time` | 3.MD.A.1 | Time word problems with elapsed time are Grade 3 (3.MD.A.1). | W23 S: Subtract money (riyals and dirhams) |
 | Parallel and perpendicular `G2_Parallel_and_perpendicular` | 4.G.A.1 | Parallel and perpendicular lines are Grade 4 (4.G.A.1). | W29 S: Recognise and describe 3D shapes<br>W30 P: Recognise and describe 2D shapes |
-| Fractions and scales `G2_Fractions_and_scales` | 3.NF.A.2 | Reading a scale as a fraction (3/4) uses fraction notation and fractions on a number line, Grade 3 (3.NF.A.1-2); Grade 2 uses halves, thirds, fourths of shapes (2.G.A.3). | W27 S: Represent numbers to 100 |
+| Fractions and scales `G2_Fractions_and_scales` | 3.NF.A.2 | Reading a scale as a fraction (3/4) uses fraction notation and fractions on a number line, Grade 3 (3.NF.A.1-2); Grade 2 uses halves, thirds, fourths of shapes (2.G.A.3). | W27 S: Represent numbers to 1,000 |
 | Horizontal and vertical `G2_Horizontal_and_vertical` | 4.G.A.3 | Horizontal and vertical lines are not named in the K-5 CCSS; the lesson names lines of symmetry (4.G.A.3) and acute angles (4.G.A.1), Grade 4. | W29 S: Recognise and describe 2D shapes |
-| Compare mass `G2_Compare_mass` | 3.MD.A.2 | Masses in grams and kilograms on scales (750 g < 50 kg, 900 g < 1 kg) are Grade 3 (3.MD.A.2) with kg/g conversion Grade 4 (4.MD.A.1); Grade 2 measures length only (2.MD.A). | W18 S: Subtract two numbers (across a 10) |
-| Compare capacity and volume `G2_Compare_capacity_and_volume` | 3.MD.A.2 | Liquid volume in mL and L (3 L > 300 mL, half a liter = 500 mL) is Grade 3 (3.MD.A.2) with L/mL conversion Grade 4 (4.MD.A.1). | W18 S: Add two numbers (across a 100) |
+| Compare mass `G2_Compare_mass` | 3.MD.A.2 | Masses in grams and kilograms on scales (750 g < 50 kg, 900 g < 1 kg) are Grade 3 (3.MD.A.2) with kg/g conversion Grade 4 (4.MD.A.1); Grade 2 measures length only (2.MD.A). | W18 S: Subtract lengths |
+| Compare capacity and volume `G2_Compare_capacity_and_volume` | 3.MD.A.2 | Liquid volume in mL and L (3 L > 300 mL, half a liter = 500 mL) is Grade 3 (3.MD.A.2) with L/mL conversion Grade 4 (4.MD.A.1). | W18 S: Add lengths |
 | Roman numerals to 12 `G2_Roman_numerals_to_12` | not in CCSS | Roman numerals are not in the Common Core (K-8). | W20 S: Apply number bonds within 10 |
 | Compare angles `G2_Compare_angles` | 4.G.A.1 | Acute and obtuse angles are Grade 4 (4.G.A.1, 4.MD.C.5). | W29 S: Make 3D shapes |
 
@@ -189,25 +330,21 @@ Slot column: the week and track (S standard, P priority, I intervention) each ca
 |---|---|---|---|
 | Thousands `G3_Thousands` | 4.NBT.A.2 | Numbers to 10,000 are Grade 4 (4.NBT.A.2); Grade 3 place value is within 1,000 (3.NBT). | W12 S: Represent numbers to 1,000<br>W12 P: Represent numbers to 1,000 |
 | Represent numbers to 10,000 `G3_Represent_numbers_to_10000` | 4.NBT.A.2 | Numbers to 10,000 are Grade 4 (4.NBT.A.2). | W12 S: Multiply by 1 and 0<br>W12 P: Number line to 1,000 |
-| Partition numbers to 10,000 `G3_Partition_numbers_to_10000` | 4.NBT.A.2 | Numbers to 10,000 are Grade 4 (4.NBT.A.2). | W31 S: Perimeter of rectilinear shapes<br>W30 P: Calculate the perimeter of rectilinear shapes |
-| Flexible partitioning of numbers to 10,000 `G3_Flexible_partitioning_of_numbers_to_10000` | 4.NBT.A.2 | Numbers to 10,000 are Grade 4 (4.NBT.A.2). | W31 S: Perimeter of regular polygons<br>W30 P: Perimeter of a rectangle |
-| Compare numbers to 10,000 `G3_Compare_numbers_to_10000` | 4.NBT.A.2 | Comparing 4-digit numbers is Grade 4 (4.NBT.A.2). | W31 S: Perimeter of polygons<br>W31 P: Years, months, weeks and days |
-| Order numbers to 10,000 `G3_Order_numbers_to_10000` | 4.NBT.A.2 | Ordering 4-digit numbers is Grade 4 (4.NBT.A.2). | W31 S: Years, months, weeks and days<br>W31 P: Convert between analogue and digital times |
-| Find 1, 10, 100, 1,000 more or less `G3_Find_1_10_100_1000_more_or_less` | 4.NBT.A.1 | 1,000 more or less with 4-digit numbers is Grade 4 (4.NBT.A.1-2); Grade 3 place value is within 1,000. | W13 S: Number line to 1,000<br>W12 P: Partition numbers to 1,000<br>W12 I: Represent numbers to 1,000 |
+| Partition numbers to 10,000 `G3_Partition_numbers_to_10000` | 4.NBT.A.2 | Numbers to 10,000 are Grade 4 (4.NBT.A.2). | W30 P: Count squares<br>W31 S: Perimeter on a grid |
+| Flexible partitioning of numbers to 10,000 `G3_Flexible_partitioning_of_numbers_to_10000` | 4.NBT.A.2 | Numbers to 10,000 are Grade 4 (4.NBT.A.2). | W30 P: Make shapes<br>W31 S: Calculate the perimeter of rectilinear shapes |
+| Compare numbers to 10,000 `G3_Compare_numbers_to_10000` | 4.NBT.A.2 | Comparing 4-digit numbers is Grade 4 (4.NBT.A.2). | W31 S: Find missing lengths in rectilinear shapes<br>W31 P: What is area? |
+| Order numbers to 10,000 `G3_Order_numbers_to_10000` | 4.NBT.A.2 | Ordering 4-digit numbers is Grade 4 (4.NBT.A.2). | W31 S: Perimeter of a rectangle<br>W31 P: Perimeter on a grid |
+| Find 1, 10, 100, 1,000 more or less `G3_Find_1_10_100_1000_more_or_less` | 4.NBT.A.1 | 1,000 more or less with 4-digit numbers is Grade 4 (4.NBT.A.1-2); Grade 3 place value is within 1,000. | W12 P: Partition numbers to 1,000<br>W12 I: Represent numbers to 1,000<br>W13 S: Number line to 1,000 |
 | Round to the nearest 1,000 `G3_Round_to_the_nearest_1000` | 4.NBT.A.3 | Rounding to the nearest 1,000 is Grade 4 (4.NBT.A.3); Grade 3 rounds to 10 or 100 (3.NBT.A.1). | W14 S: Efficient multiplication<br>W14 P: Round to the nearest 10 |
-| Add up to two 4-digit numbers - no exchange `G3_Add_up_to_two_4_digit_numbers_no_exchange` | 4.NBT.B.4 | Adding 4-digit numbers is Grade 4 (4.NBT.B.4); Grade 3 adds within 1,000 (3.NBT.A.2). | W15 S: Round to the nearest 10<br>W15 P: Add two numbers (across a 100)<br>W14 I: Round to the nearest 100 |
-| Add two 4-digit numbers - one exchange `G3_Add_two_4digit_numbers_one_exchange` | 4.NBT.B.4 | Adding 4-digit numbers is Grade 4 (4.NBT.B.4). | W15 S: Round to the nearest 100<br>W15 P: Subtract two numbers (across a 100)<br>W15 I: 9 times-table and division facts |
-| Add two 4-digit numbers - more than one exchange `G3_Add_two_4digit_numbers_more_than_one_exchange` | 4.NBT.B.4 | Adding 4-digit numbers is Grade 4 (4.NBT.B.4). | W15 S: Subtract two numbers (across a 100)<br>W15 P: Add 2-digit and 3-digit numbers<br>W15 I: Multiply and divide by 7 |
-| Subtract two 4-digit numbers - no exchange `G3_Subtract_two_4_digit_numbers_no_exchange` | 4.NBT.B.4 | Subtracting 4-digit numbers is Grade 4 (4.NBT.B.4); Grade 3 subtracts within 1,000 (3.NBT.A.2). | W15 S: Add 2-digit and 3-digit numbers<br>W16 P: Subtract a 2-digit number from a 3-digit number<br>W16 I: 12 times-table and division facts |
-| Subtract two 4-digit numbers - one exchange `G3_Subtract_two_4digit_numbers_one_exchange` | 4.NBT.B.4 | Subtracting 4-digit numbers is Grade 4 (4.NBT.B.4). | W16 S: Subtract a 2-digit number from a 3-digit number<br>W16 P: Add two numbers (across a 10)<br>W16 I: Add two numbers (across a 100) |
-| Subtract two 4-digit numbers - more than one exchange `G3_Subtract_two_4_digit_numbers_more_than_one_exchange` | 4.NBT.B.4 | Subtracting 4-digit numbers is Grade 4 (4.NBT.B.4). | W16 S: Add two numbers (across a 10)<br>W16 P: Subtract two numbers (across a 10)<br>W16 I: Subtract two numbers (across a 100) |
-| Divide by 10 `G3_Divide_by_10` | 4.NBT.A.1 | Dividing 3-digit numbers by 10 with place value (350 ÷ 10) is Grade 4-5 (4.NBT.A.1, 5.NBT.A.2); Grade 3 divides within 100 (3.OA.C.7). | W32 S: Convert between analogue and digital times<br>W31 P: Convert to the 24 hour clock |
-| Divide by 100 `G3_Divide_by_100` | 4.NBT.A.1 | Dividing by 100 with place value is Grade 4-5 (4.NBT.A.1, 5.NBT.A.2). | W32 S: Convert from the 24 hour clock<br>W32 P: Comparison, sum and difference |
-| Multiply a 2-digit number by a 1-digit number `G3_Multiply_2digit_by_1digit` | 4.NBT.B.5 | 2-digit x 1-digit with products over 100 (6 x 28) is Grade 4 (4.NBT.B.5); Grade 3 multiplies within 100 and 1-digit x multiples of 10 (3.OA.C.7, 3.NBT.A.3). | W18 S: Triangles<br>W19 P: Triangles<br>W19 I: Subtract two numbers (across a 10) |
-| Informal written methods for multiplication `G3_Informal_written_methods_for_multiplication` | 4.NBT.B.5 | 2-digit x 1-digit written methods (34 x 6) are Grade 4 (4.NBT.B.5). | W18 S: Compare areas<br>W18 P: Compare areas<br>W18 I: Add two numbers (across a 10) |
-| Multiply a 3-digit number by a 1-digit number `G3_Multiply_a_3_digit_number_by_a_1_digit_number` | 4.NBT.B.5 | 3-digit x 1-digit is Grade 4 (4.NBT.B.5). | W32 S: Convert to the 24 hour clock<br>W32 P: Interpret charts |
-| Divide a 2-digit number by a 1-digit number (2) `G3_Divide_2digit_by_1digit_2` | 4.NBT.B.6 | Division with remainders is Grade 4 (4.NBT.B.6, 4.OA.A.3). | W18 S: Count squares<br>W19 P: Perimeter on a grid |
-| Divide a 3-digit number by a 1-digit number `G3_Divide_a_3_digit_number_by_a_1_digit_number` | 4.NBT.B.6 | 3-digit ÷ 1-digit is Grade 4 (4.NBT.B.6). | W32 S: Comparison, sum and difference<br>W32 P: Find missing lengths in rectilinear shapes |
+| Add up to two 4-digit numbers - no exchange `G3_Add_up_to_two_4_digit_numbers_no_exchange` | 4.NBT.B.4 | Adding 4-digit numbers is Grade 4 (4.NBT.B.4); Grade 3 adds within 1,000 (3.NBT.A.2). | W14 I: Round to the nearest 100<br>W15 S: Round to the nearest 10<br>W15 P: Add two numbers (across a 100) |
+| Subtract two 4-digit numbers - no exchange `G3_Subtract_two_4_digit_numbers_no_exchange` | 4.NBT.B.4 | Subtracting 4-digit numbers is Grade 4 (4.NBT.B.4); Grade 3 subtracts within 1,000 (3.NBT.A.2). | W15 S: Round to the nearest 100<br>W16 P: Subtract two numbers (across a 100)<br>W16 I: 9 times-table and division facts |
+| Divide by 10 `G3_Divide_by_10` | 4.NBT.A.1 | Dividing 3-digit numbers by 10 with place value (350 ÷ 10) is Grade 4-5 (4.NBT.A.1, 5.NBT.A.2); Grade 3 divides within 100 (3.OA.C.7). | W31 P: Calculate the perimeter of rectilinear shapes<br>W32 S: Perimeter of rectilinear shapes |
+| Divide by 100 `G3_Divide_by_100` | 4.NBT.A.1 | Dividing by 100 with place value is Grade 4-5 (4.NBT.A.1, 5.NBT.A.2). | W32 S: Perimeter of regular polygons<br>W32 P: Perimeter of a rectangle |
+| Multiply a 2-digit number by a 1-digit number `G3_Multiply_2digit_by_1digit` | 4.NBT.B.5 | 2-digit x 1-digit with products over 100 (6 x 28) is Grade 4 (4.NBT.B.5); Grade 3 multiplies within 100 and 1-digit x multiples of 10 (3.OA.C.7, 3.NBT.A.3). | W18 S: Add 10s across a 100<br>W19 P: Add 10s across a 100<br>W19 I: Subtract two numbers (across a 100) |
+| Informal written methods for multiplication `G3_Informal_written_methods_for_multiplication` | 4.NBT.B.5 | 2-digit x 1-digit written methods (34 x 6) are Grade 4 (4.NBT.B.5). | W18 S: Subtract two numbers (across a 10)<br>W18 P: Subtract two numbers (across a 10)<br>W18 I: Add two numbers (across a 100) |
+| Multiply a 3-digit number by a 1-digit number `G3_Multiply_a_3_digit_number_by_a_1_digit_number` | 4.NBT.B.5 | 3-digit x 1-digit is Grade 4 (4.NBT.B.5). | W32 S: Perimeter of polygons<br>W32 P: Years, months, weeks and days |
+| Divide a 2-digit number by a 1-digit number (2) `G3_Divide_2digit_by_1digit_2` | 4.NBT.B.6 | Division with remainders is Grade 4 (4.NBT.B.6, 4.OA.A.3). | W18 S: Subtract 10s across a 100<br>W19 P: Subtract 10s across a 100 |
+| Divide a 3-digit number by a 1-digit number `G3_Divide_a_3_digit_number_by_a_1_digit_number` | 4.NBT.B.6 | 3-digit ÷ 1-digit is Grade 4 (4.NBT.B.6). | W32 S: Years, months, weeks and days<br>W32 P: Convert between analogue and digital times |
 | Partition a mixed number `G3_Partition_a_mixed_number` | 4.NF.B.3 | Mixed numbers are Grade 4 (4.NF.B.3b-c). | W08 S: Multiply and divide by 6<br>W08 P: Multiply and divide by 6<br>W08 I: 6 times-table and division facts |
 | Compare and order mixed numbers `G3_Compare_and_order_mixed_numbers` | 4.NF.B.3 | Mixed numbers are Grade 4 (4.NF.B.3c). | W09 S: 11 times-table and division facts<br>W09 P: 11 times-table and division facts |
 | Convert mixed numbers to improper fractions `G3_Convert_mixed_numbers_to_improper_fractions` | 4.NF.B.3 | Converting mixed numbers is Grade 4 (4.NF.B.3b-c). | W09 S: 7 times-table and division facts<br>W09 P: 7 times-table and division facts<br>W10 I: Understand improper fractions |
@@ -217,30 +354,30 @@ Slot column: the week and track (S standard, P priority, I intervention) each ca
 | Subtract two fractions `G3_Subtract_two_fractions` | 4.NF.B.3 | Subtracting fractions is Grade 4 (4.NF.B.3a). | W10 S: The 3, 6 and 9 times-tables<br>W11 P: The 3, 6 and 9 times-tables<br>W11 I: 11 times-table and division facts |
 | Subtract from whole amounts `G3_Subtract_from_whole_amounts` | 4.NF.B.3 | Subtracting fractions from wholes is Grade 4 (4.NF.B.3a). | W11 S: 12 times-table and division facts<br>W11 P: 12 times-table and division facts<br>W11 I: 7 times-table and division facts |
 | Subtract from mixed numbers `G3_Subtract_from_mixed_numbers` | 4.NF.B.3 | Subtracting from mixed numbers is Grade 4 (4.NF.B.3c). | W11 S: Divide a number by 1 and itself<br>W11 P: Multiply by 1 and 0 |
-| Measure in kilometres and metres `G3_Measure_in_kilometres_and_metres` | 4.MD.A.1 | Kilometres and metres (1 km = 1,000 m) are Grade 4 (4.MD.A.1). | W32 S: Interpret charts<br>W33 P: Divide a number by 1 and itself |
-| Equivalent lengths (kilometres and metres) `G3_Equivalent_lengths_kilometres_and_metres` | 4.MD.A.1 | Converting kilometres and metres is Grade 4 (4.MD.A.1). | W33 S: Number line to 1,000 (repeat) |
-| Understand angles as turns `G3_Understand_angles_as_turns` | 4.MD.C.5 | Angles as turns are Grade 4 (4.MD.C.5). | W28 S: Make shapes<br>W28 P: Count squares |
-| Identify angles `G3_Identify_angles` | 4.G.A.1 | Acute, right and obtuse angles are Grade 4 (4.G.A.1, 4.MD.C.5). | W29 S: What is area?<br>W29 P: Make shapes<br>W28 I: Compare areas |
-| Compare and order angles `G3_Compare_and_order_angles` | 4.MD.C.5 | Comparing angle size is Grade 4 (4.MD.C.5). | W29 S: Perimeter on a grid |
-| Lines of symmetry `G3_Lines_of_symmetry` | 4.G.A.3 | Lines of symmetry are Grade 4 (4.G.A.3). | W29 S: Calculate the perimeter of rectilinear shapes<br>W30 P: What is area?<br>W30 I: Triangles |
-| Complete a symmetric figure `G3_Complete_a_symmetric_figure` | 4.G.A.3 | Symmetric figures are Grade 4 (4.G.A.3). | W30 S: Find missing lengths in rectilinear shapes |
-| Interpret line graphs `G3_Interpret_line_graphs` | 5.G.A.2 | Line graphs are not in the K-5 CCSS (nearest: graphing points, 5.G.A.2). | W37 S: Polygons (repeat)<br>W38 P: Perimeter of rectilinear shapes |
-| Draw line graphs `G3_Draw_line_graphs` | 5.G.A.2 | Line graphs are not in the K-5 CCSS (nearest: graphing points, 5.G.A.2). | W37 S: Triangles (repeat) |
-| Describe position using coordinates `G3_Describe_position_using_coordinates` | 5.G.A.1 | Coordinates are Grade 5 (5.G.A.1). | W38 S: Count squares (repeat)<br>W38 P: Perimeter of regular polygons |
-| Plot coordinates `G3_Plot_coordinates` | 5.G.A.1 | Plotting coordinates is Grade 5 (5.G.A.1-2). | W38 S: Understand improper fractions (repeat)<br>W38 P: Multiply three numbers |
-| Translate on a grid `G3_Translate_on_a_grid` | 5.G.A.1 | Translation on a coordinate grid is Grade 5 (5.G.A.1) and transformations Grade 8 (8.G.A.1). | W38 S: Represent numbers to 1,000 (repeat) |
-| Describe translation on a grid `G3_Describe_translation_on_a_grid` | 5.G.A.1 | Translation on a coordinate grid is Grade 5 (5.G.A.1) and transformations Grade 8 (8.G.A.1). | W38 S: Multiply and divide by 6 (repeat) |
-| Draw 2-D shapes on a grid `G3_Draw_2_D_shapes_on_a_grid` | 5.G.A.1 | Plotting vertices with coordinates (2, 3) is Grade 5 (5.G.A.1). | W38 S: 6 times-table and division facts (repeat) |
-| Count beyond 1 `G3_Count_beyond_1` | 4.NF.B.3 | Counting past 1 in mixed numbers (1 1/4, 1 2/4) is Grade 4 (4.NF.B.3c); Grade 3 writes fractions greater than 1 as fractions (3.NF.A.2-3). | W08 S: 6 times-table and division facts<br>W07 P: 6 times-table and division facts |
+| Measure in kilometres and metres `G3_Measure_in_kilometres_and_metres` | 4.MD.A.1 | Kilometres and metres (1 km = 1,000 m) are Grade 4 (4.MD.A.1). | W32 S: Convert between analogue and digital times<br>W33 P: Convert to the 24 hour clock |
+| Equivalent lengths (kilometres and metres) `G3_Equivalent_lengths_kilometres_and_metres` | 4.MD.A.1 | Converting kilometres and metres is Grade 4 (4.MD.A.1). | W33 S: Convert from the 24 hour clock |
+| Understand angles as turns `G3_Understand_angles_as_turns` | 4.MD.C.5 | Angles as turns are Grade 4 (4.MD.C.5). | W28 S: Compare areas<br>W28 P: Compare areas |
+| Identify angles `G3_Identify_angles` | 4.G.A.1 | Acute, right and obtuse angles are Grade 4 (4.G.A.1, 4.MD.C.5). | W28 I: Compare areas<br>W29 S: Polygons<br>W29 P: Polygons |
+| Compare and order angles `G3_Compare_and_order_angles` | 4.MD.C.5 | Comparing angle size is Grade 4 (4.MD.C.5). | W29 S: Count squares |
+| Lines of symmetry `G3_Lines_of_symmetry` | 4.G.A.3 | Lines of symmetry are Grade 4 (4.G.A.3). | W29 S: Make shapes<br>W30 P: Triangles<br>W30 I: Triangles |
+| Complete a symmetric figure `G3_Complete_a_symmetric_figure` | 4.G.A.3 | Symmetric figures are Grade 4 (4.G.A.3). | W30 S: Triangles |
+| Interpret line graphs `G3_Interpret_line_graphs` | 5.G.A.2 | Line graphs are not in the K-5 CCSS (nearest: graphing points, 5.G.A.2). | W37 S: Convert to the 24 hour clock<br>W38 P: Comparison, sum and difference |
+| Draw line graphs `G3_Draw_line_graphs` | 5.G.A.2 | Line graphs are not in the K-5 CCSS (nearest: graphing points, 5.G.A.2). | W37 S: Interpret charts |
+| Describe position using coordinates `G3_Describe_position_using_coordinates` | 5.G.A.1 | Coordinates are Grade 5 (5.G.A.1). | W38 S: Comparison, sum and difference<br>W38 P: Interpret charts |
+| Plot coordinates `G3_Plot_coordinates` | 5.G.A.1 | Plotting coordinates is Grade 5 (5.G.A.1-2). | W38 S: Triangles (repeat)<br>W38 P: Find missing lengths in rectilinear shapes |
+| Translate on a grid `G3_Translate_on_a_grid` | 5.G.A.1 | Translation on a coordinate grid is Grade 5 (5.G.A.1) and transformations Grade 8 (8.G.A.1). | W38 S: Count squares (repeat) |
+| Describe translation on a grid `G3_Describe_translation_on_a_grid` | 5.G.A.1 | Translation on a coordinate grid is Grade 5 (5.G.A.1) and transformations Grade 8 (8.G.A.1). | W38 S: 6 times-table and division facts (repeat) |
+| Draw 2-D shapes on a grid `G3_Draw_2_D_shapes_on_a_grid` | 5.G.A.1 | Plotting vertices with coordinates (2, 3) is Grade 5 (5.G.A.1). | W38 S: Polygons (repeat) |
+| Count beyond 1 `G3_Count_beyond_1` | 4.NF.B.3 | Counting past 1 in mixed numbers (1 1/4, 1 2/4) is Grade 4 (4.NF.B.3c); Grade 3 writes fractions greater than 1 as fractions (3.NF.A.2-3). | W07 P: 6 times-table and division facts<br>W08 S: 6 times-table and division facts |
 | Number lines with mixed numbers `G3_Number_lines_with_mixed_numbers` | 4.NF.B.3 | Mixed numbers (3 1/4) are Grade 4 (4.NF.B.3c); Grade 3 places fractions on a number line (3.NF.A.2). | W08 S: Multiply and divide by 9<br>W08 P: Multiply and divide by 9<br>W08 I: Multiply and divide by 6 |
-| Checking strategies `G3_Checking_strategies` | 4.NBT.B.4 | Most items check 4-digit sums and differences (3,215 + 1,432): 4-digit addition and subtraction is Grade 4 (4.NBT.B.4). | W17 S: Subtract 10s across a 100 |
-| Efficient subtraction `G3_Efficient_subtraction` | 4.NBT.B.4 | Most items are 4-digit subtractions (3,008 - 2,990): Grade 4 (4.NBT.B.4). | W16 S: Subtract two numbers (across a 10)<br>W17 P: Add 10s across a 100 |
-| Estimate answers `G3_Estimate_answers` | 4.NBT.A.3 | Most items estimate 4-digit sums by rounding to the nearest 1,000: Grade 4 (4.NBT.A.3, 4.NBT.B.4). | W16 S: Add 10s across a 100<br>W17 P: Subtract 10s across a 100<br>W17 I: Add 2-digit and 3-digit numbers |
+| Checking strategies `G3_Checking_strategies` | 4.NBT.B.4 | Most items check 4-digit sums and differences (3,215 + 1,432): 4-digit addition and subtraction is Grade 4 (4.NBT.B.4). | W17 S: Subtract a 2-digit number from a 3-digit number |
+| Efficient subtraction `G3_Efficient_subtraction` | 4.NBT.B.4 | Most items are 4-digit subtractions (3,008 - 2,990): Grade 4 (4.NBT.B.4). | W16 S: Subtract two numbers (across a 100)<br>W17 P: Add 2-digit and 3-digit numbers |
+| Estimate answers `G3_Estimate_answers` | 4.NBT.A.3 | Most items estimate 4-digit sums by rounding to the nearest 1,000: Grade 4 (4.NBT.A.3, 4.NBT.B.4). | W16 S: Add 2-digit and 3-digit numbers<br>W17 P: Subtract a 2-digit number from a 3-digit number<br>W17 I: Multiply and divide by 7 |
 | Roman numerals `G3_Roman_numerals` | not in CCSS | Roman numerals are not in the Common Core (K-8). | W13 S: Partition numbers to 1,000 |
 | Add and subtract 1s, 10s, 100s and 1,000s `G3_Add_and_subtract_1s_10s_100s_and_1000s` | 4.NBT.B.4 | Adding and subtracting 1,000s with 4-digit numbers (6,347 + 2,000) is Grade 4 (4.NBT.A.2, 4.NBT.B.4). | W14 S: Add two numbers (across a 100)<br>W14 P: Round to the nearest 100<br>W14 I: Round to the nearest 10 |
 | Estimate on a number line to 10,000 `G3_Estimate_on_a_number_line_to_10000` | 4.NBT.A.2 | Numbers to 10,000 are Grade 4 (4.NBT.A.2). | W13 S: Correspondence problems |
-| Number line to 10,000 `G3_Number_line_to_10000` | 4.NBT.A.2 | Numbers to 10,000 are Grade 4 (4.NBT.A.2). | W13 S: Multiply three numbers<br>W13 P: Correspondence problems<br>W12 I: Partition numbers to 1,000 |
-| Multiply by 100 `G3_Multiply_by_100` | 4.NBT.A.1 | Multiplying 2-digit numbers by 100 (36 x 100 = 3,600) is Grade 4 (4.NBT.A.1, 4.NBT.B.5); Grade 3 multiplies 1-digit numbers by multiples of 10 (3.NBT.A.3). | W17 S: Polygons<br>W18 P: Polygons<br>W18 I: Subtract a 2-digit number from a 3-digit number |
+| Number line to 10,000 `G3_Number_line_to_10000` | 4.NBT.A.2 | Numbers to 10,000 are Grade 4 (4.NBT.A.2). | W12 I: Partition numbers to 1,000<br>W13 S: Multiply three numbers<br>W13 P: Correspondence problems |
+| Multiply by 100 `G3_Multiply_by_100` | 4.NBT.A.1 | Multiplying 2-digit numbers by 100 (36 x 100 = 3,600) is Grade 4 (4.NBT.A.1, 4.NBT.B.5); Grade 3 multiplies 1-digit numbers by multiples of 10 (3.NBT.A.3). | W17 S: Add two numbers (across a 10)<br>W18 P: Add two numbers (across a 10)<br>W18 I: 12 times-table and division facts |
 
 ### Grade 4
 
@@ -248,7 +385,7 @@ Slot column: the week and track (S standard, P priority, I intervention) each ca
 |---|---|---|---|
 | Square numbers `G4_Square_numbers` | 6.EE.A.1 | Square numbers (exponents) are Grade 6 (6.EE.A.1). | W32 S: Understand and use degrees |
 | Cube numbers `G4_Cube_numbers` | 6.EE.A.1 | Cube numbers (exponents) are Grade 6 (6.EE.A.1). | W33 S: Numbers to 10,000 |
-| Multiply a 3-digit number by a 2-digit number `G4_Multiply_a_3_digit_number_by_a_2_digit_number` | 5.NBT.B.5 | 3-digit x 2-digit is Grade 5 (5.NBT.B.5); Grade 4 multiplies up to 4-digit x 1-digit and 2-digit x 2-digit (4.NBT.B.5). | W33 S: Numbers to 100,000<br>W32 P: Numbers to 10,000 |
+| Multiply a 3-digit number by a 2-digit number `G4_Multiply_a_3_digit_number_by_a_2_digit_number` | 5.NBT.B.5 | 3-digit x 2-digit is Grade 5 (5.NBT.B.5); Grade 4 multiplies up to 4-digit x 1-digit and 2-digit x 2-digit (4.NBT.B.5). | W32 P: Numbers to 10,000<br>W33 S: Numbers to 100,000 |
 | Multiply a 4-digit number by a 2-digit number `G4_Multiply_4digit_by_2digit` | 5.NBT.B.5 | 4-digit x 2-digit is Grade 5 (5.NBT.B.5). | W33 S: 10 / 100 / 1,000 / 10,000 / 100,000 more or less<br>W33 P: Numbers to 100,000 |
 | Draw line graphs `G4_Draw_line_graphs` | 5.G.A.2 | Line graphs are not in the K-5 CCSS (nearest: graphing points, 5.G.A.2). | W34 S: Lengths and angles in shapes |
 | Read and interpret line graphs `G4_Read_and_interpret_line_graphs` | 5.G.A.2 | Line graphs are not in the K-5 CCSS (nearest: graphing points, 5.G.A.2). | W34 S: Multiples<br>W34 P: Lengths and angles in shapes |
@@ -278,8 +415,8 @@ Slot column: the week and track (S standard, P priority, I intervention) each ca
 | Solve 1-step equations `G5_Solve_1_step_equations` | 6.EE.B.7 | Solving equations is Grade 6 (6.EE.B.7). | W34 S: Number line to 10,000,000<br>W34 P: Read and write numbers to 10,000,000 |
 | Solve 2-step equations `G5_Solve_2_step_equations` | 7.EE.B.4 | Two-step equations (3x + 3 = 21) are Grade 7 (7.EE.B.4). | W34 S: 2-step function machines<br>W34 P: Solve multi-step problems |
 | Solve problems with two unknowns `G5_Solve_problems_with_two_unknowns` | 6.EE.B.7 | Equations with two letters are Grade 6+ (6.EE.B.6-7). | W34 S: Division using factors |
-| Find pairs of values `G5_Find_pairs_of_values` | 6.EE.B.6 | Equations with two unknown letters (a + b = 8) are Grade 6 (6.EE.B.6). | W34 S: Solve problems with multiplication<br>W35 P: 1-step function machines<br>W32 I: Primes to 100 |
-| Negative numbers `G5_Negative_numbers` | 6.NS.C.6 | Negative numbers are Grade 6 (6.NS.C.5-7). Also out of the Grade 3 and Grade 4 calendars (copied in). | G3 calendar W30 S: Perimeter of a rectangle<br>G4 calendar W38 S: Area of compound shapes<br>W31 S: Compare and order (denominator)<br>W31 P: Mental calculations and estimation |
+| Find pairs of values `G5_Find_pairs_of_values` | 6.EE.B.6 | Equations with two unknown letters (a + b = 8) are Grade 6 (6.EE.B.6). | W32 I: Primes to 100<br>W34 S: Solve problems with multiplication<br>W35 P: 1-step function machines |
+| Negative numbers `G5_Negative_numbers` | 6.NS.C.6 | Negative numbers are Grade 6 (6.NS.C.5-7). Also out of the Grade 3 and Grade 4 calendars (copied in). | W31 S: Compare and order (denominator)<br>W31 P: Mental calculations and estimation |
 | Square and cube numbers `G5_Square_and_cube_numbers` | 6.EE.A.1 | Square and cube numbers (exponents) are Grade 6 (6.EE.A.1); Grade 5 uses exponents only for powers of 10 (5.NBT.A.2). | W31 S: Powers of 10<br>W31 P: Numbers to 10,000,000 |
 | Use ratio language `G5_Use_ratio_language` | 6.RP.A.1 | Ratio is Grade 6 (6.RP.A.1). | W31 S: Rules of divisibility<br>W31 P: Primes to 100 |
 | Introduction to the ratio symbol `G5_Introduction_to_the_ratio_symbol` | 6.RP.A.1 | Ratio is Grade 6 (6.RP.A.1). | W31 S: Compare and order (numerator)<br>W32 P: Compare and order (denominator) |
@@ -292,7 +429,7 @@ Slot column: the week and track (S standard, P priority, I intervention) each ca
 | Use scale factors `G5_Use_scale_factors` | 7.G.A.1 | Enlarging shapes by a scale factor is Grade 7 (7.G.A.1); Grade 5 scaling (5.NF.B.5) is about the size of a product, not enlarging shapes. | W19 S: Add and subtract simple fractions<br>W19 P: Add and subtract simple fractions<br>W19 I: Add and subtract simple fractions |
 | Nets of 3D shapes `G5_Nets_of_3D_shapes` | 6.G.A.4 | Nets of 3-D shapes are Grade 6 (6.G.A.4). | W37 S: Subtract mixed numbers<br>W38 P: Equivalent fractions and simplifying |
 | Area of a right-angled triangle `G5_Area_of_a_right_angled_triangle` | 6.G.A.1 | Area of triangles (base x height ÷ 2) is Grade 6 (6.G.A.1). | W22 S: Calculate with metric measures<br>W22 P: Calculate with metric measures<br>W22 I: Calculate with metric measures |
-| Area of any triangle `G5_Area_of_any_triangle` | 6.G.A.1 | Area of triangles (base x height ÷ 2) is Grade 6 (6.G.A.1). | W22 S: Convert metric measures<br>W23 P: Convert metric measures<br>W22 I: Convert metric measures |
+| Area of any triangle `G5_Area_of_any_triangle` | 6.G.A.1 | Area of triangles (base x height ÷ 2) is Grade 6 (6.G.A.1). | W22 S: Convert metric measures<br>W22 I: Convert metric measures<br>W23 P: Convert metric measures |
 | Area of a parallelogram `G5_Area_of_a_parallelogram` | 6.G.A.1 | Area of parallelograms is Grade 6 (6.G.A.1). | W23 S: Metric measures<br>W23 P: Metric measures<br>W23 I: Imperial measures |
 | Angles in a triangle `G5_Angles_in_a_triangle` | 8.G.A.5 | The angle sum of a triangle (180°) is Grade 7-8 (7.G.B.5, 8.G.A.5); Grade 5 angle work is Grade 4 review (4.MD.C.7). | W26 S: Shapes - same area<br>W28 P: Imperial measures<br>W28 I: Fraction line plots |
 | Angles in a triangle - missing angles `G5_Angles_in_a_triangle_missing_angles` | 8.G.A.5 | Missing angles from the triangle sum (180°) are Grade 7-8 (7.G.B.5, 8.G.A.5). | W26 S: Area and perimeter<br>W28 P: Area and perimeter |
@@ -425,3 +562,4 @@ Also for Tim:
   - moved (enrichment) lessons: G2 Fractions and scales, G2 Partition the whole, G3 Checking strategies, G3 Describe position using coordinates, G3 Roman numerals, G3 Thousands, G3 Add and subtract 1s/10s/100s/1,000s, G3 Number line to 10,000, G3 Subtract two 4-digit numbers (no exchange), G3 Informal written methods, G3 Multiply 2-digit by 1-digit, G3 Number lines with mixed numbers, G4 Cube numbers, G4 Find the difference, G4 Cubic centimetres, G4 Multiply 4-digit by 2-digit, G4 Translation, G5 Angles in a triangle, G5 Nets of 3D shapes.
 - Not changed this pass (see section 2 list): G1 cm-ruler items, G3 Round to the nearest 10, 100 or 1,000 (1,000 items), G3 Related facts (4.NBT items).
 - Unit tests: `render_test.py` place value pilot 0 FAIL, 19 WARN; all 7 units and the ladder PASS; decimals check clean.
+- **Restore and adapt (section 0):** the 8 restored lessons re-rendered (render_site.py; lessons/index.json not committed) and gated: `P.check(x) + P.fractions(x)` empty for all 8; `P.warnings` empty for the 2 K lessons; besttools_test.js 0 failed (K pilots 222 passed; G1/G2 82; G3 102); `render_test.py --check-only` all 7 units and the ladder PASS (alignment gate, unit_map.json rebuilt); `coverage_check.py` 0 codes lost in every grade (1.MD.A.2 and 2.G.A.3 back on the calendar). The arithmetic of every restored lesson was checked by script (every "a + b = c" / "a − b = c" in every string; the only mismatches are the deliberate wrong claims of Tiny, Sam, Filip and the false true-or-false row).

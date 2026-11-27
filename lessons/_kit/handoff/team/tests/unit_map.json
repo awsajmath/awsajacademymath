@@ -1057,14 +1057,16 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W16",
+    "W15",
     "W17"
    ],
    "other_weeks": [],
-   "steps": 3,
-   "built": 2,
+   "steps": 5,
+   "built": 4,
    "step_titles": [
+    "Add by counting on within 10",
     "Doubles",
+    "Subtraction - counting back",
     "Subtraction - finding the difference",
     "Missing number problems"
    ],
@@ -1822,20 +1824,23 @@
    "sub": "length",
    "also": [],
    "weeks": [
-    "W21",
+    "W20",
     "W21"
    ],
    "other_weeks": [],
-   "steps": 2,
-   "built": 2,
+   "steps": 3,
+   "built": 3,
    "step_titles": [
+    "Measure length with cubes",
     "Compare lengths and heights",
     "Order lengths and heights"
    ],
    "ccss_grade": [
-    "1.MD.A.1"
+    "1.MD.A.1",
+    "1.MD.A.2"
    ],
    "ccss_other": [
+    "2.MD.A.1",
     "2.MD.A.4"
    ],
    "pacing_unit": "Measurement & Data (W20-W25)",
@@ -1843,7 +1848,9 @@
    "exam_items": [
     "MD Q1: Order three lines (dotted segments) by length smallest to largest, letters A/B/C [write letter order]",
     "MD Q2: Order three bars by length smallest to largest [write letter order]",
-    "MD Q3: Order three lines largest to smallest (reversed direction) [write letter order]"
+    "MD Q3: Order three lines largest to smallest (reversed direction) [write letter order]",
+    "MD Q4: Measure a picture (bus) with linking cubes drawn underneath/next to it: write how many cubes long [write number]",
+    "MD Q5: Measure a long object (crayon) with linking cubes [write number]"
    ],
    "comes_from": [
     "K.MD.1",
@@ -2079,7 +2086,7 @@
     "K.OA.3"
    ],
    "flows_into": [
-    "G3.NF.1"
+    "G2.G.1"
    ]
   },
   {
@@ -2208,7 +2215,8 @@
     "G2.NBT.1"
    ],
    "flows_into": [
-    "G3.OA.1"
+    "G3.OA.1",
+    "G2.G.1"
    ]
   },
   {
@@ -2434,15 +2442,13 @@
     "G2.NBT.1"
    ],
    "flows_into": [
-    "G4.NBT.2",
+    "G3.NBT.2",
     "G2.OA.1",
     "G2.OA.2",
     "G2.MD.3",
     "G2.MD.5",
     "G3.OA.1",
-    "G3.OA.2",
-    "G3.MD.3",
-    "G3.MD.5"
+    "G3.OA.2"
    ]
   },
   {
@@ -2769,6 +2775,48 @@
    "exam_items": []
   },
   {
+   "id": "G2.G.1",
+   "grade": "G2",
+   "domain": "G",
+   "domain_name": "Geometry",
+   "num": 1,
+   "name": "Fractions A",
+   "kind": "core",
+   "strand": "fractions",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W27",
+    "W27"
+   ],
+   "other_weeks": [],
+   "steps": 1,
+   "built": 1,
+   "step_titles": [
+    "Understand the whole"
+   ],
+   "ccss_grade": [
+    "2.G.A.3"
+   ],
+   "ccss_other": [
+    "3.NF.A.1"
+   ],
+   "pacing_unit": "Geometry (W26-W30)",
+   "domain_exam": "Geometry test, W30",
+   "exam_items": [
+    "G Q5: Name the partition: is the shape split into halves, thirds, or fourths? [write word]",
+    "G Q6: Draw a circle and split it into equal fourths [draw]",
+    "G Q7: True/false: each shaded amount is equal (same-size wholes partitioned differently) [write True/False]"
+   ],
+   "comes_from": [
+    "G1.G.2",
+    "G2.OA.1"
+   ],
+   "flows_into": [
+    "G3.NF.1"
+   ]
+  },
+  {
    "id": "G2.G.2",
    "grade": "G2",
    "domain": "G",
@@ -2849,7 +2897,7 @@
    "ccss_other": [],
    "pacing_unit": "Geometry (W26-W30)",
    "domain_exam": "Geometry test, W30",
-   "test_with": "G2.G.2",
+   "test_with": "G2.G.1",
    "exam_items": [
     "G Q3: Count unit squares in a partitioned rectangle (3 x 5) [write number]",
     "G Q4: Draw a rectangle partitioned into 4 rows and 2 columns of equal squares and count them [draw + count]"
@@ -3091,10 +3139,59 @@
    ],
    "flows_into": [
     "G4.NBT.1",
+    "G3.NBT.2",
     "G3.MD.1",
     "G3.MD.2",
     "G3.MD.3",
     "G3.MD.4"
+   ]
+  },
+  {
+   "id": "G3.NBT.2",
+   "grade": "G3",
+   "domain": "NBT",
+   "domain_name": "Number & Operations in Base Ten",
+   "num": 2,
+   "name": "Addition and Subtraction",
+   "kind": "core",
+   "strand": "add_sub",
+   "sub": null,
+   "also": [],
+   "weeks": [
+    "W15",
+    "W16"
+   ],
+   "other_weeks": [],
+   "steps": 4,
+   "built": 4,
+   "step_titles": [
+    "Add two 3-digit numbers - one exchange",
+    "Add two 3-digit numbers - more than one exchange",
+    "Subtract two 3-digit numbers - one exchange",
+    "Subtract two 3-digit numbers - more than one exchange"
+   ],
+   "ccss_grade": [
+    "3.NBT.A.2"
+   ],
+   "ccss_other": [
+    "4.NBT.B.4"
+   ],
+   "pacing_unit": "Number & Operations in Base Ten (W11-W19)",
+   "domain_exam": "Number & Operations in Base Ten test, W19",
+   "exam_items": [
+    "NBT Q5: Vertical column 3-digit add and subtract with regrouping (486+163; 837-659 with exchanges across) [write under bar]",
+    "NBT Q6: Horizontal 3-digit add and subtract (216+458; 504-397 subtract across zero) [fill blank]",
+    "NBT Q7: Addition word problem with 3-digit numbers (274+359 students) [answer + label]",
+    "NBT Q8: Comparison subtraction word problem 'how many more' (603-485) [answer + label]"
+   ],
+   "comes_from": [
+    "G2.NBT.2",
+    "G3.NBT.1"
+   ],
+   "flows_into": [
+    "G4.NBT.2",
+    "G3.MD.3",
+    "G3.MD.5"
    ]
   },
   {
@@ -3127,13 +3224,8 @@
    "ccss_other": [],
    "pacing_unit": "Number & Operations in Base Ten (W11-W19)",
    "domain_exam": "Number & Operations in Base Ten test, W19",
-   "test_with": null,
-   "exam_items": [
-    "NBT Q5: Vertical column 3-digit add and subtract with regrouping (486+163; 837-659 with exchanges across) [write under bar]",
-    "NBT Q6: Horizontal 3-digit add and subtract (216+458; 504-397 subtract across zero) [fill blank]",
-    "NBT Q7: Addition word problem with 3-digit numbers (274+359 students) [answer + label]",
-    "NBT Q8: Comparison subtraction word problem 'how many more' (603-485) [answer + label]"
-   ]
+   "test_with": "G3.NBT.2",
+   "exam_items": []
   },
   {
    "id": "G3.NF.1",
@@ -3181,7 +3273,7 @@
     "NF Q6: Which letter shows 1/6 on a number line with points A, B, C [write letter]"
    ],
    "comes_from": [
-    "G1.G.2",
+    "G2.G.1",
     "G3.OA.2"
    ],
    "flows_into": [
@@ -3320,7 +3412,7 @@
    "exam_items": [],
    "comes_from": [
     "G2.MD.3",
-    "G2.NBT.2",
+    "G3.NBT.2",
     "G3.NBT.1"
    ],
    "flows_into": []
@@ -3402,7 +3494,7 @@
    ],
    "comes_from": [
     "G2.MD.5",
-    "G2.NBT.2"
+    "G3.NBT.2"
    ],
    "flows_into": [
     "G4.MD.2"
@@ -3746,7 +3838,7 @@
     "OA Q7: Multi-step word problem interpreting remainder (round up): 386 students + 27 teachers, 72 per bus -> 6 buses (answer key misprinted) [answer + label]"
    ],
    "comes_from": [
-    "G2.NBT.2",
+    "G3.NBT.2",
     "G4.NBT.1"
    ],
    "flows_into": [

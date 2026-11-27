@@ -46,8 +46,9 @@ SUB_PREREQ = {'area_perimeter_volume': ['mult_div', 'length'], 'conversion': ['m
 
 # supplement units whose nearest core unit is the wrong test (off-grade audit, 27 Nov): G3 Addition and Subtraction
 # was all 4-digit (4.NBT.B.4) and is now Enrichment, so the 3-digit word-problem supplement (3.NBT.A.2, W17) is not
-# tested with the W11-W14 rounding unit (G3.NBT.1); it waits for a G3 add/sub unit test (qa/OFFGRADE_27nov.md).
-TEST_WITH_OVERRIDE = {'G3.NBT.90': None}
+# tested with the W11-W14 rounding unit (G3.NBT.1). Restored and adapted (27 Nov): G3 Addition and Subtraction is back
+# with 3-digit lessons (G3.NBT.2, W15-W16), so the supplement is tested with it again (nearest same-strand unit).
+TEST_WITH_OVERRIDE = {}
 
 # (grade, domain code, unit name regex) -> (strand, sub, secondary strands). First match wins.
 RULES = [

@@ -8,12 +8,12 @@ Made by `build_unit_map.py` from the site (index.html Units tab + pacing), `sche
 |---|---|---|---|---|---|---|---|
 | **Counting & cardinality** | Match, Sort & Compare (W01)<br>Numbers 1, 2 & 3 (W04)<br>Numbers 4 & 5 (W07)<br>Numbers 0 to 5 (W10)<br>Numbers 6, 7 & 8; Doubles (W13)<br>Numbers 9 & 10; Bonds to 10 (W20)<br>Numbers Beyond 10 (to 20 & Beyond) (W27) | Place Value within 10 (W01)<br>Place Value within 20 (W05) | · | · | · | · | · |
 | **Place value (incl. compare, round, negative numbers)** | · | Place Value within 50 (W19)<br>Place Value within 100 (W20)<br>_also: Place Value within 20_ | Place Value (W04) | Place Value (W01) | Place Value (W11) | Place Value (W01) | Place Value (W01) |
-| **Addition & subtraction** | Addition & Subtraction (W29)<br>_also: Numbers 6, 7 & 8; Doubles_<br>_also: Numbers 9 & 10; Bonds to 10_<br>_also: Sharing & Grouping; Doubles_ | Addition and Subtraction within 10 (W10)<br>Addition and Subtraction within 20 (W16) | Addition and Subtraction (W01) | Addition and Subtraction (W04) | · | Addition and Subtraction (W03) | _also: Four Operations_ |
+| **Addition & subtraction** | Addition & Subtraction (W29)<br>_also: Numbers 6, 7 & 8; Doubles_<br>_also: Numbers 9 & 10; Bonds to 10_<br>_also: Sharing & Grouping; Doubles_ | Addition and Subtraction within 10 (W10)<br>Addition and Subtraction within 20 (W15) | Addition and Subtraction (W01) | Addition and Subtraction (W04) | Addition and Subtraction (W15) | Addition and Subtraction (W03) | _also: Four Operations_ |
 | **Multiplication & division** | Sharing & Grouping; Doubles (W32) | Multiplication and Division (W08) | Multiplication and Division (W32) | Multiplication and Division B (W09)<br>Multiplication and Division A (W10) | Multiplication and Division A (W02)<br>Multiplication and Division B (W04) | Multiplication and Division A (W06)<br>Multiplication and Division B (W06) | Four Operations (W02)<br>_also: Ratio_ |
-| **Fractions** | · | · | Fractions (W16) | · | Fractions (W07) | Fractions A (W11)<br>Fractions B (W16) | Fractions A (W14)<br>Fractions B (W16)<br>Fractions and Decimals (W19) |
+| **Fractions** | · | · | Fractions (W16) | Fractions A (W27) | Fractions (W07) | Fractions A (W11)<br>Fractions B (W16) | Fractions A (W14)<br>Fractions B (W16)<br>Fractions and Decimals (W19) |
 | **Decimals & percentages** | · | · | · | · | · | Decimals (tenths and hundredths) (W17) | Decimals (W05)<br>_also: Fractions and Decimals_ |
 | **Patterns, algebra & ratio** | Consolidation: Patterns & Relationships (W39)<br>_also: Compare Size, Mass & Capacity; Patterns_<br>_also: 3-D Shapes & Patterns_<br>_also: Patterns, Position & Maps_ | · | · | · | · | · | Algebra (W12)<br>Ratio (W18)<br>Projects & Taskmaster (W38) |
-| **Measurement: length** | Length, Height & Time (W18) | Length and Height (W21) | Length and Height (W21) | Length and Perimeter (W14) | Length and Perimeter (W20) | · | · |
+| **Measurement: length** | Length, Height & Time (W18) | Length and Height (W21) | Length and Height (W20) | Length and Perimeter (W14) | Length and Perimeter (W20) | · | · |
 | **Measurement: mass capacity** | Compare Size, Mass & Capacity; Patterns (W03)<br>Mass & Capacity (W12) | Mass and Volume (W22) | Mass, Capacity and Temperature (W22) | · | · | · | · |
 | **Measurement: area perimeter volume** | · | · | · | · | Area (W19) | Perimeter and Area (W26)<br>Volume (W32) | Area, Perimeter and Volume (W21) |
 | **Measurement: conversion** | · | · | · | · | · | Converting Units (W29) | Converting Units (W20) |
@@ -49,8 +49,8 @@ Made by `build_unit_map.py` from the site (index.html Units tab + pacing), `sche
 | K.CC.2 | Place Value within 20 | counting (+place_value) | W05-W07 | 12 (7) | K.CC.A.3, K.CC.B.4, K.CC.B.5, K.CC.C.7, K.NBT.A.1 | K.CC.1 | K.OA.1, K.OA.2, K.NBT.1, K.NBT.2, K.MD.4, G1.OA.1, G1.NBT.1, G1.MD.4, G1.MD.5 | 0 |
 | K.OA.3 | Multiplication and Division | mult_div | W08-W17 | 2 (1) | K.CC.A.1, K.OA.A.1 | PK.CC.8, PK.OA.1 | G1.OA.2, G1.G.2 | 0 |
 | K.OA.1 | Addition and Subtraction within 10 | add_sub | W10-W15 | 17 (15) | K.OA.A.1, K.OA.A.2, K.OA.A.3, K.OA.A.4, K.OA.A.5 | PK.OA.1, K.CC.2 | K.OA.2 | 8 |
+| K.OA.2 | Addition and Subtraction within 20 | add_sub | W15-W17 | 5 (4) | K.OA.A.1 | K.OA.1, K.CC.2 | G1.OA.1 | 0 |
 | K.OA.90 | Awsaj supplement lessons (domain tests) _(tested with K.OA.2)_ | add_sub | W15-W15 | 1 (1) | K.OA.A.5 | | | 0 |
-| K.OA.2 | Addition and Subtraction within 20 | add_sub | W16-W17 | 3 (2) | K.OA.A.1 | K.OA.1, K.CC.2 | G1.OA.1 | 0 |
 | K.NBT.1 | Place Value within 50 | place_value | W19-W20 | 9 (8) | K.CC.A.1, K.CC.A.2, K.CC.B.4, K.NBT.A.1 | K.CC.2 | K.NBT.2 | 3 |
 | K.NBT.2 | Place Value within 100 | place_value | W20-W20 | 6 (5) | K.CC.A.1, K.CC.A.2, K.CC.B.4, K.NBT.A.1 | K.NBT.1, K.CC.2 | G1.NBT.1, K.MD.1, K.MD.2, K.MD.4, G1.OA.1 | 0 |
 | K.MD.1 | Length and Height | measurement/length | W21-W21 | 1 (0) | K.MD.A.1, K.MD.A.2 | PK.MD.2, K.NBT.2 | G1.MD.2 | 4 |
@@ -65,20 +65,20 @@ Made by `build_unit_map.py` from the site (index.html Units tab + pacing), `sche
 | G1.NBT.1 | Place Value | place_value | W04-W08 | 16 (10) | 1.NBT.A.1, 1.NBT.B.2, 1.NBT.B.3 | K.NBT.2, K.CC.2 | G2.NBT.1, G1.OA.2, G1.MD.2, G1.MD.3, G1.MD.4 | 6 |
 | G1.NBT.2 | Awsaj supplement lessons _(tested with G1.NBT.1)_ | place_value | W09-W09 | 1 (1) | 1.NBT.A.1 | | | 0 |
 | G1.G.1 | Shape | geometry/shape | W12-W15 | 10 (10) | 1.G.A.1 | K.G.1 | G2.G.2 | 3 |
-| G1.G.2 | Fractions | fractions | W16-W18 | 9 (7) | 1.G.A.3 | K.OA.3 | G3.NF.1 | 3 |
+| G1.G.2 | Fractions | fractions | W16-W18 | 9 (7) | 1.G.A.3 | K.OA.3 | G2.G.1 | 3 |
 | G1.G.4 | Awsaj supplement lessons _(tested with G1.G.3)_ | geometry/shape | W16-W16 | 1 (1) | 1.G.A.2 | | | 2 |
 | G1.G.3 | Position and Direction | geometry/position | W18-W20 | 5 (5) | 1.G.A.1 | K.G.3 | G4.G.2 | 0 |
-| G1.MD.2 | Length and Height | measurement/length | W21-W21 | 2 (2) | 1.MD.A.1 | K.MD.1, G1.NBT.1 | G2.MD.1 | 3 |
+| G1.MD.2 | Length and Height | measurement/length | W20-W21 | 3 (3) | 1.MD.A.1, 1.MD.A.2 | K.MD.1, G1.NBT.1 | G2.MD.1 | 5 |
 | G1.MD.3 | Mass, Capacity and Temperature | measurement/mass_capacity | W22-W22 | 3 (3) |  | K.MD.2, G1.NBT.1 | · | 0 |
 | G1.MD.4 | Time | time | W22-W23 | 3 (2) | 1.MD.B.3 | K.MD.4, K.CC.2, G1.NBT.1 | G2.MD.4 | 2 |
 | G1.MD.5 | Statistics | data | W23-W25 | 5 (3) | 1.MD.C.4 | K.CC.2, G1.OA.1 | G2.MD.5 | 1 |
 | G1.OA.2 | Multiplication and Division | mult_div | W32-W32 | 1 (1) |  | K.OA.3, G1.OA.1, G1.NBT.1 | G2.OA.2 | 0 |
 | G2.NBT.1 | Place Value | place_value | W01-W03 | 14 (9) | 2.MD.B.6, 2.NBT.A.1, 2.NBT.A.2, 2.NBT.A.3, 2.NBT.A.4, 2.NBT.B.8 | G1.NBT.1 | G3.NBT.1, G2.OA.1, G2.OA.2, G2.NBT.2, G2.MD.1, G2.MD.3, G2.MD.4, G3.OA.1, G3.OA.2 | 9 |
 | G2.NBT.90 | Awsaj supplement lessons (domain tests) _(tested with G2.NBT.1)_ | place_value | W02-W02 | 1 (1) | 2.NBT.A.3 | | | 0 |
-| G2.NBT.2 | Addition and Subtraction | add_sub | W04-W09 | 22 (18) | 2.NBT.B.5, 2.NBT.B.7, 2.NBT.B.8, 2.NBT.B.9, 2.OA.B.2 | G1.OA.1, G2.NBT.1 | G4.NBT.2, G2.OA.1, G2.OA.2, G2.MD.3, G2.MD.5, G3.OA.1, G3.OA.2, G3.MD.3, G3.MD.5 | 5 |
+| G2.NBT.2 | Addition and Subtraction | add_sub | W04-W09 | 22 (18) | 2.NBT.B.5, 2.NBT.B.7, 2.NBT.B.8, 2.NBT.B.9, 2.OA.B.2 | G1.OA.1, G2.NBT.1 | G3.NBT.2, G2.OA.1, G2.OA.2, G2.MD.3, G2.MD.5, G3.OA.1, G3.OA.2 | 5 |
 | G2.NBT.3 | Awsaj supplement lessons _(tested with G2.NBT.2)_ | add_sub | W09-W09 | 1 (1) | 2.NBT.B.6 | | | 1 |
 | G2.OA.2 | Multiplication and Division B | mult_div | W09-W12 | 2 (2) | 2.NBT.A.2, 2.OA.C.4 | G1.OA.2, G2.NBT.2, G2.NBT.1 | G2.OA.1 | 0 |
-| G2.OA.1 | Multiplication and Division A | mult_div | W10-W12 | 8 (8) | 2.NBT.A.2, 2.OA.C.3, 2.OA.C.4 | G2.OA.2, G2.NBT.2, G2.NBT.1 | G3.OA.1 | 5 |
+| G2.OA.1 | Multiplication and Division A | mult_div | W10-W12 | 8 (8) | 2.NBT.A.2, 2.OA.C.3, 2.OA.C.4 | G2.OA.2, G2.NBT.2, G2.NBT.1 | G3.OA.1, G2.G.1 | 5 |
 | G2.OA.3 | Awsaj supplement lessons _(tested with G2.OA.1)_ | add_sub (+mult_div) | W10-W12 | 3 (3) | 2.OA.A.1, 2.OA.C.3 | | | 3 |
 | G2.MD.1 | Length and Perimeter | measurement/length | W14-W16 | 7 (0) | 2.MD.A.1, 2.MD.A.2, 2.MD.A.4, 2.MD.B.5 | G1.MD.2, G2.NBT.1 | G3.MD.2, G3.MD.1 | 5 |
 | G2.MD.90 | Awsaj supplement lessons (domain tests) _(tested with G2.MD.1)_ | measurement/length (+add_sub) | W14-W14 | 2 (2) | 2.MD.A.2, 2.MD.A.3, 2.MD.B.6, 2.NBT.B.5 | | | 0 |
@@ -86,24 +86,26 @@ Made by `build_unit_map.py` from the site (index.html Units tab + pacing), `sche
 | G2.MD.3 | Money | money | W19-W20 | 5 (5) | 2.MD.C.8 | G2.NBT.2, G2.NBT.1 | G3.MD.3 | 1 |
 | G2.MD.4 | Time | time | W20-W22 | 7 (3) | 2.MD.C.7 | G1.MD.4, G2.NBT.1 | G3.MD.4 | 1 |
 | G2.MD.5 | Statistics | data | W23-W25 | 6 (4) | 2.MD.D.10 | G1.MD.5, G2.NBT.2 | G3.MD.5 | 1 |
-| G2.G.90 | Awsaj supplement lessons (domain tests) _(tested with G2.G.2)_ | measurement/area_perimeter_volume | W26-W26 | 1 (1) | 2.G.A.2 | | | 2 |
+| G2.G.90 | Awsaj supplement lessons (domain tests) _(tested with G2.G.1)_ | measurement/area_perimeter_volume | W26-W26 | 1 (1) | 2.G.A.2 | | | 2 |
+| G2.G.1 | Fractions A | fractions | W27-W27 | 1 (1) | 2.G.A.3 | G1.G.2, G2.OA.1 | G3.NF.1 | 3 |
 | G2.G.2 | Shape | geometry/shape | W28-W29 | 7 (5) | 2.G.A.1, 2.MD.A.1 | G1.G.1 | G3.G.1 | 2 |
 | G3.OA.1 | Multiplication and Division A | mult_div | W02-W05 | 12 (3) | 3.OA.B.5, 3.OA.B.6, 3.OA.C.7, 3.OA.D.9 | G2.OA.1, G2.NBT.2, G2.NBT.1 | G3.OA.2 | 5 |
 | G3.OA.2 | Multiplication and Division B | mult_div | W04-W07 | 9 (3) | 3.NBT.A.3, 3.OA.A.3, 3.OA.A.4, 3.OA.B.5, 3.OA.B.6, 3.OA.D.8 | G3.OA.1, G2.NBT.2, G2.NBT.1 | G4.OA.1, G3.NF.1, G3.MD.1 | 7 |
 | G3.OA.90 | Awsaj supplement lessons (domain tests) _(tested with G3.OA.2)_ | mult_div | W05-W05 | 2 (2) | 3.OA.B.5, 3.OA.D.9 | | | 0 |
 | G3.OA.3 | Awsaj supplement lessons _(tested with G3.OA.2)_ | mult_div | W06-W06 | 1 (1) | 3.OA.D.8 | | | 0 |
-| G3.NF.1 | Fractions | fractions | W07-W10 | 5 (5) | 3.NF.A.1, 3.NF.A.2, 3.NF.A.3.A, 3.NF.A.3.B, 3.NF.A.3.C | G1.G.2, G3.OA.2 | G4.NF.1 | 6 |
-| G3.NBT.1 | Place Value | place_value | W11-W14 | 6 (6) | 3.NBT.A.1 | G2.NBT.1 | G4.NBT.1, G3.MD.1, G3.MD.2, G3.MD.3, G3.MD.4 | 4 |
-| G3.NBT.90 | Awsaj supplement lessons (domain tests) _(tested with None)_ | add_sub (+mult_div) | W17-W17 | 1 (1) | 3.NBT.A.2, 3.OA.D.8 | | | 4 |
+| G3.NF.1 | Fractions | fractions | W07-W10 | 5 (5) | 3.NF.A.1, 3.NF.A.2, 3.NF.A.3.A, 3.NF.A.3.B, 3.NF.A.3.C | G2.G.1, G3.OA.2 | G4.NF.1 | 6 |
+| G3.NBT.1 | Place Value | place_value | W11-W14 | 6 (6) | 3.NBT.A.1 | G2.NBT.1 | G4.NBT.1, G3.NBT.2, G3.MD.1, G3.MD.2, G3.MD.3, G3.MD.4 | 4 |
+| G3.NBT.2 | Addition and Subtraction | add_sub | W15-W16 | 4 (4) | 3.NBT.A.2 | G2.NBT.2, G3.NBT.1 | G4.NBT.2, G3.MD.3, G3.MD.5 | 4 |
+| G3.NBT.90 | Awsaj supplement lessons (domain tests) _(tested with G3.NBT.2)_ | add_sub (+mult_div) | W17-W17 | 1 (1) | 3.NBT.A.2, 3.OA.D.8 | | | 0 |
 | G3.MD.1 | Area | measurement/area_perimeter_volume | W19-W19 | 4 (0) | 3.MD.C.5, 3.MD.C.6 | G3.NBT.1, G3.OA.2, G2.MD.1 | G4.MD.1 | 2 |
 | G3.MD.2 | Length and Perimeter | measurement/length | W20-W22 | 7 (7) | 3.MD.D.8 | G2.MD.1, G3.NBT.1 | G4.MD.1, G4.MD.3, G4.MD.4 | 1 |
 | G3.MD.6 | Awsaj supplement lessons _(tested with G3.MD.2)_ | measurement/area_perimeter_volume (+data, fractions) | W20-W28 | 6 (6) | 3.G.A.2, 3.MD.A.2, 3.MD.B.4, 3.MD.C.7, 3.MD.C.7.A, 3.MD.C.7.B, 3.MD.C.7.C, 3.MD.C.7.D | | | 7 |
-| G3.MD.3 | Money | money | W22-W23 | 6 (0) | 3.NBT.A.1, 3.OA.D.8 | G2.MD.3, G2.NBT.2, G3.NBT.1 | · | 0 |
+| G3.MD.3 | Money | money | W22-W23 | 6 (0) | 3.NBT.A.1, 3.OA.D.8 | G2.MD.3, G3.NBT.2, G3.NBT.1 | · | 0 |
 | G3.MD.4 | Time | time | W24-W26 | 6 (5) | 3.MD.A.1 | G2.MD.4, G3.NBT.1 | · | 1 |
-| G3.MD.5 | Statistics | data | W26-W27 | 5 (2) | 3.MD.B.3 | G2.MD.5, G2.NBT.2 | G4.MD.2 | 1 |
+| G3.MD.5 | Statistics | data | W26-W27 | 5 (2) | 3.MD.B.3 | G2.MD.5, G3.NBT.2 | G4.MD.2 | 1 |
 | G3.G.1 | Shape | geometry/shape | W28-W29 | 3 (2) | 3.G.A.1 | G2.G.2 | G4.G.1 | 4 |
 | G4.NBT.1 | Place Value | place_value | W01-W03 | 13 (0) | 4.NBT.A.1, 4.NBT.A.2, 4.NBT.A.3 | G3.NBT.1 | G5.NBT.1, G4.OA.1, G4.NBT.2, G4.NBT.3, G4.NF.3, G4.MD.1, G4.MD.3, G4.MD.4 | 5 |
-| G4.NBT.2 | Addition and Subtraction | add_sub | W03-W10 | 8 (3) | 4.NBT.A.3, 4.NBT.B.4, 4.OA.A.3 | G2.NBT.2, G4.NBT.1 | G4.OA.1, G4.NBT.3, G4.MD.2, G5.NBT.2, G5.MD.3 | 4 |
+| G4.NBT.2 | Addition and Subtraction | add_sub | W03-W10 | 8 (3) | 4.NBT.A.3, 4.NBT.B.4, 4.OA.A.3 | G3.NBT.2, G4.NBT.1 | G4.OA.1, G4.NBT.3, G4.MD.2, G5.NBT.2, G5.MD.3 | 4 |
 | G4.NBT.90 | Awsaj supplement lessons (domain tests) _(tested with G4.NBT.1)_ | place_value (+mult_div) | W05-W06 | 2 (2) | 4.NBT.A.1, 4.NBT.B.5, 4.NBT.B.6 | | | 0 |
 | G4.NBT.3 | Multiplication and Division B | mult_div | W06-W10 | 9 (8) | 4.NBT.B.5, 4.NBT.B.6, 4.OA.A.2, 4.OA.A.3 | G4.OA.1, G4.NBT.2, G4.NBT.1 | G5.NBT.2, G4.NF.1, G4.NF.2, G4.MD.1, G4.MD.3, G4.MD.4 | 7 |
 | G4.OA.1 | Multiplication and Division A | mult_div | W06-W09 | 8 (6) | 4.NBT.A.1, 4.OA.B.4 | G3.OA.2, G4.NBT.2, G4.NBT.1 | G4.NBT.3 | 3 |
