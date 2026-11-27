@@ -26,11 +26,7 @@ L = dict(
         W(f'Write the number.<p>3 thousands, 0 hundreds,<br>4 tens, 6 ones</p>{fr(BOX)}', "3,046",
           "Write the number: 3 thousands, 0 hundreds, 4 tens, 6 ones.", "Place value", "last week"),
         W(f'Round 47 to the nearest 10.{fr(BOX)}', "50", "Round 47 to the nearest 10.", "Rounding", "last month"),
-<<<<<<< HEAD
         W(f'Find the total.{vis(coins_svg([25, 25, 10], grade="Grade 3"))}{fr(BOX + " dh")}', "60 dh",
-=======
-        W(f'Find the total.{vis(coins_svg([25, 25, 10], grade="Grade 2"))}{fr(BOX + " dh")}', "60 dh",
->>>>>>> origin/qw4
           "Find the total: 25 dh, 25 dh and 10 dh.", "Money", "last term"),
     ],
     prereq=[

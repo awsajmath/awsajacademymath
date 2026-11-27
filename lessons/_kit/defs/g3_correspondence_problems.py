@@ -25,11 +25,7 @@ W4, WARM = w4([
     dict(q=big("6 × 7 = {B}"), a="42", slide="6 × 7 = ___", strand="Times tables", when="last month", calc=True),
     dict(q=f'Circle the time.{vis(svg.clock(2, 25, r=58))}{choices(["2:25", "5:10"])}', a="2:25",
          slide="Circle the time: 2:25 or 5:10?", strand="Time", when="last term"),
-<<<<<<< HEAD
-    dict(q=f'How much money?{vis(money_svg([1], [50, 25], grade="Grade 3"))}<p class="big">QR {SBOX} and {SBOX} dh</p>', a="QR 1 and 75 dh",
-=======
     dict(q=f'How much money?{vis(money_svg([1], [50, 25]))}<p class="big">QR 1 and {SBOX} dh</p>', a="QR 1 and 75 dh",
->>>>>>> origin/qw4
          slide="A QR 1 note, a 50 dh coin and a 25 dh coin. How much money?", strand="Money", when="last term"),
     dict(q=big("2 × 3 × 5 = {B}"), a="30", slide="2 × 3 × 5 = ___", strand="Multiply", when="last week", calc=True),
 ])

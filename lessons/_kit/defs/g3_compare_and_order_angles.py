@@ -15,13 +15,8 @@ ABCD = choices(["A", "B", "C", "D"])
 
 WARM4 = [
     calc("8 × 6 =", "48", "Multiplication facts", "fluency"),
-<<<<<<< HEAD
-    Wm(big("300 dh + 250 dh = {B} dh"), "550", "300 dh + 250 dh = ___ dh", "Money", "last week", calc=True),
-    Wm(wq("Find the area. Count the squares.", rect(4, 3, labels="none", grid=True)) + big("{B} squares"), "12", "Count the squares.",
-=======
     calc("QR 3 + QR 2 and 50 dh =", "QR 5 and 50 dh", "Money", "last week"),
     Wm(wq("Find the area. Count the squares.", rect(4, 3, labels="none", grid=True, fill="none")) + big("{B} squares"), "12", "Count the squares.",
->>>>>>> origin/qw4
        "Area", "last month"),
     calc("500 − 125 =", "375", "Subtract 3-digit numbers", "last term"),
 ]

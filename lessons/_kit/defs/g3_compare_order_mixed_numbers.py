@@ -253,15 +253,9 @@ L["youdo"][3] = dict(stars=2, prompt="Circle all the numbers greater than 3 2/4.
 WARM4 = [
     wcalc("7 × 6 =", "42", "Multiplication facts", "fluency"),
     Wm(wq("Write the time.", SV.clock(4, 45, r=70), "{B}"), "4:45", "Write the time: the hour hand is near 5, the minute hand on 9.", "Time", "last term"),
-<<<<<<< HEAD
-    Wm(wq("Count the money.", coins_svg([100, 25, 25], grade="Grade 3"), "QR {B} and {B} dh"), "QR 1 and 50 dh",
-       "Count the money: QR 1 note, 25 dh, 25 dh. QR ___ and ___ dh", "Money", "last month"),
-    wcalc("2,456 + 1,378 =", "3,834", "Addition (4-digit)", "last week"),
-=======
     Wm(wq("Count the money.", coins_svg([100, 25, 25]), "QR {B} and {B} dh"), "QR 1 and 50 dh",
        "Count the money: a QR 1 note, 25 dh, 25 dh. QR ___ and ___ dh", "Money", "last month"),
     wcalc("345 + 278 =", "623", "Addition", "last week"),
->>>>>>> origin/qw4
 ]
 upgrade(L, {
     "prereq": [

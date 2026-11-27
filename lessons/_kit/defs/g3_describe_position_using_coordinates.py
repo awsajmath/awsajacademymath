@@ -35,13 +35,8 @@ L = dict(
     student_intro="In this lesson we will use 2 numbers to say where a point is on a grid.",
     warm4=[
         dict(q='<p class="big">9 × 3 =</p>', a="27", slide="9 × 3 = ___", strand="Multiply", when="fluency", calc=True),
-<<<<<<< HEAD
-        dict(q=f'Complete.<div class="vis">{eqs("42 ÷ 6 = {B}", fs=40)}</div>', a="7", slide="42 ÷ 6 = ___", strand="Divide", when="last week"),
-        dict(q=f'Write &lt;, &gt; or =.<div class="vis">{eqs("1/3 {B} 1/5", fs=44)}</div>', a="&gt; (1/3 &gt; 1/5)", slide="Write <, > or =: 1/3 ___ 1/5", strand="Fractions", when="last month"),
-=======
         dict(q='<p class="big">62 − 28 =</p>', a="34", slide="62 − 28 = ___", strand="Subtract", when="last week", calc=True),
         dict(q=f'Write &lt;, &gt; or =.<p class="big">{frac_html(1, 3)} {BOX} {frac_html(1, 5)}</p>', a="> (1/3 > 1/5: thirds are bigger parts)", slide="Write <, > or =: 1/3 ___ 1/5", strand="Fractions", when="last month"),
->>>>>>> origin/qw4
         dict(q=f'Find the perimeter. The rectangle is 6 cm by 4 cm.<div class="vis">{eqs("{B} cm", fs=40)}</div>', a="20 cm",
              slide="Find the perimeter: a rectangle 6 cm by 4 cm.", strand="Measurement", when="last term"),
     ],
@@ -113,11 +108,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the order matters: (2, 3) and (3, 2) are different points. A point on an axis has a 0: (2, 0).</div>
 <h4>Key model</h4><p>A grid with blue x numbers and red y numbers; an orange arrow across, then a green arrow up.</p>
 <h4>Avoid</h4><p>Plotting points (next step). Numbers in the spaces: we count the lines.</p>""",
-<<<<<<< HEAD
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply facts, divide facts, fractions, perimeter.</p>""",
-=======
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply facts, subtract, fractions, perimeter.</p>""",
->>>>>>> origin/qw4
     "Check": """<h4>Prerequisite check</h4><ul><li>Horizontal line.</li><li>Vertical line.</li><li>Read a number line.</li></ul>
 <div class="dnm"><b>Gate:</b> if horizontal and vertical are not secure, use the TA pre-teach: arms out flat (horizontal), arms up (vertical).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>coordinates</b> = 2 numbers that tell where a point is</li><li><b>x-axis</b> = the number line across the bottom</li><li><b>y-axis</b> = the number line up the side</li></ul>
@@ -134,11 +125,7 @@ L["guide"] = {
 <h4>Show call</h4><p>Show A (4, 2) and B (2, 4). “Same numbers. Why are they different points?”</p>""",
     "Sheet": sheet_guide("“The coordinates of the ___ are (___, ___).” “Across first, then up.”", "Grids with colored axes, a ruler to slide across and up, a finger card with an arrow."),
 }
-<<<<<<< HEAD
-L["warm_guide"] = warm_guide(["multiply facts", "divide facts", "fractions", "perimeter"], "Give a multiplication chart for boxes 1 and 2 and fraction strips for box 3.")
-=======
 L["warm_guide"] = warm_guide(["multiply facts", "subtract", "fractions", "perimeter"], "Give a multiplication chart for box 1, base 10 for box 2 and fraction strips for box 3.")
->>>>>>> origin/qw4
 L["learn_guide"] = _gd(
     intro="In this lesson we will use 2 numbers to say where a point is on a grid.",
     point="Coordinates say across first, then up: (4, 1) is 4 across and 1 up. The order matters because (1, 4) is a different place.",
