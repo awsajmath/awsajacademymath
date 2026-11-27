@@ -28,7 +28,7 @@ L = dict(
     prereq=[
         dict(q=wq("Round 46 to the nearest 10.", None, "{B}"), a="50", slide="Round 46 to the nearest 10."),
         dict(q=wq("What is halfway between QR 6 and QR 7?", None, "QR {B} and {B} dh"), a="QR 6 and 50 dh", slide="What is halfway between QR 6 and QR 7?"),
-        dict(q=wq("Write QR 3 and 40 dh in dirhams.", None, "{B} dh"), a="340", slide="QR 3 and 40 dh = ___ dh"),
+        dict(q=big("QR 3 + 40 dh =") + big("{B} dh"), a="340", slide="QR 3 and 40 dh = ___ dh"),
     ],
     intro=dict(
         vocab=[("estimate", "a close answer, not exact"), ("round", "change to the nearest riyal or 10 dh"), ("halfway", "the middle of 2 numbers")],
