@@ -28,3 +28,9 @@
 - [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (warm: dice 3, big / small ball, shapes2d triangle/square/circle, 2 cars + apple)
 - practice level checked: warm-up count 3, big, circle, match (PK): no change
 - audit 0 missing, check_layout 0 FAIL
+
+## PK_Find_6_7_and_8
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (tenframe / fingers / dice / number cards 6 to 8 with each problem's count; warm: dice 4, two-color dot card 3 + 2 flash, clock 8:00 for night, position teddy)
+- answers rechecked (4, 5, night, cat under; 5 ducks, card 5; 8, 6 = 6, 7 fingers, 8 pencils, 7 / 6 / 8, 6 buttons; You Do 6, bottom frame 8, 7 of 10 circles, dice-6 / fingers-7 / fish-8; exit 6 dots): no errors; problem tools already pre-loaded
+- practice level checked: warm-up count 4, subitize 5, night, under (PK): no change
+- audit 0 missing, check_layout 0 FAIL

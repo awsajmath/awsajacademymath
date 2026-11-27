@@ -194,3 +194,82 @@ attach(L,
             watch="Losing the start on the ring of dots. Note it; do not correct during the exit ticket."),
     ],
 )
+
+
+# ---- qw7 (26 Nov additions): Visual / concrete support card on every problem; warm4_guides
+def _S(concrete, visual, say, tools, ideas=None):
+    d = dict(concrete=concrete, visual=visual, say=say, tools=tools)
+    if ideas: d["ideas"] = ideas
+    return d
+
+
+def _add26(L, cards):
+    for sec, lst in cards.items():
+        assert len(lst) == len(L[sec]), (L["id"], sec, len(lst), len(L[sec]))
+        for p, sup in zip(L[sec], lst):
+            p["guide"] = str(p.get("guide", "")) + _gd(support=sup)
+
+
+_TF = lambda n: {"k": "tenframe", "count": n}
+_NC = {"k": "numcards", "from": 6, "to": 8}
+_add26(L, {
+    "prereq": [
+        _S(["Line up 5 toy ducks or counters.", "Touch and move each one: 1 to 5."], ["Put a counter on each duck.", "Say the last number: 5."],
+           "“The last number tells how many: 5.”", [_TF(5), {"k": "fingers", "n": 5}]),
+        _S(["Lay number cards 4, 5 and 2.", "Hold up 5 fingers. Find the card that says 5."], ["Point along a number track: 1, 2, 3, 4, 5.", "Find 5. Circle the card with 5."],
+           "“This is 5. 5 is one hand.”", [{"k": "numcards", "from": 1, "to": 5}, {"k": "fingers", "n": 5}]),
+    ],
+    "ido": [
+        _S(["Put 8 counters in a real ten frame: 5 on top, 3 below.", "Count: 5, then 6, 7, 8."], ["Point to the full top row: 5.", "Count on: 6, 7, 8."],
+           "“5 and 3 more: 8. The last number is 8.”", [_TF(8), {"k": "fingers", "n": 8}]),
+        _S(["Put a counter on each chick, then on each dot.", "Line up the 2 rows side by side: they match."], ["Draw a line from each chick to a dot.", "None left over: both 6."],
+           "“They look different. Both are 6.”", [{"k": "dice", "n": 1, "value": 6}, _TF(6)]),
+    ],
+    "wedo": [
+        _S(["Hold up 5 fingers on one hand and 2 on the other.", "Count each finger: 1 to 7."], ["Put a counter in a ten frame for each finger.", "5 on top, 2 below: 7."],
+           "“5 and 2 more: 7 fingers.”", [{"k": "fingers", "n": 7}, _TF(7)]),
+        _S(["Take the 8 pencils out of the pot.", "Lay them in a line and count: 1 to 8."], ["Put a counter on each pencil.", "Move the counters to a ten frame: 8."],
+           "“There are 8 pencils altogether.”", [_TF(8), {"k": "counters", "n": 8, "color": "red"}]),
+        _S(["Put 3 hoops with the cards 6, 7 and 8.", "Put a counter on each thing on a card and count.", "Put the card in its hoop."], ["Point to each card and count.", "Point to the number you said last."],
+           "“Count it, then sort it: 7, 6, 8.”", [_TF(7), {"k": "dice", "n": 1, "value": 6}, _NC]),
+        _S(["Put a pile of 10 real buttons on a tray.", "Move 1 button at a time into a ten frame.", "Stop when you say 6."], ["Put 6 counters in a ten frame: 5 and 1 more.", "Stop at 6."],
+           "“We need 6. Stop when you say 6.”", [_TF(6), {"k": "counters", "n": 10, "color": "red"}]),
+    ],
+    "youdo": [
+        _S(["Put a counter on each strawberry.", "Move them to a ten frame: 5 and 1 more."], ["Cross off each strawberry as you count.", "Circle the last number you say."],
+           "“The last number tells how many: 6.”", [_TF(6), _NC]),
+        _S(["Fill 2 real ten frames: 7 and 8 counters.", "Count each one."], ["Look at the full top row: 5.", "Count on: 6, 7, 8. Circle the frame with 8."],
+           "“5 and 3 more: 8.”", [_TF(8), _TF(7)]),
+        _S(["Count out 7 counters.", "Put 1 counter on a circle, then the next, to 7.", "Color the circles with counters."], ["Color a circle and say 1.", "Go on to 7. Stop."],
+           "“We need 7. Stop when you say 7.”", [{"k": "counters", "n": 7, "color": "red"}, _TF(7)]),
+        _S(["Put cards 6, 7 and 8 on the table.", "Count each picture with counters.", "Put the picture by its number."], ["Count one card. Cover the others.", "Draw a line to the number you said last."],
+           "“Count first. Then find that number.”", [{"k": "dice", "n": 1, "value": 6}, {"k": "fingers", "n": 7}, _NC]),
+    ],
+    "exit": [
+        _S(["Put a counter on each dot.", "Count: 1 to 6. Find the 6 card.", "Then count out 8 cubes from a pile."], ["Touch each dot once.", "Point to the number you said last."],
+           "“One touch, one number. 6.”", [{"k": "dotcards", "n": 6, "layout": "scatter"}, _NC]),
+    ],
+})
+
+L["warm4_guides"] = [
+    _gd(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 4."],
+        point="The last number we say tells how many: 4.", ell="Frame: “There are 4 dots.”", tier2="Put a counter on each dot.",
+        watch="Counting a dot twice. Response: “One touch, one number.”", tools=[{"k": "dice", "n": 1, "value": 4}],
+        support=_S(["Put a counter on each dot.", "Count: 1, 2, 3, 4."], ["Draw 4 dots like the dice.", "Tick each dot as you count."], "“The last number tells how many: 4.”",
+                   [{"k": "dotcards", "n": 4}, {"k": "fingers", "n": 4}])),
+    _gd(intro="In this box we see how many without counting.", steps=["Look at the 2 groups.", "See 3 and see 2.", "Say: “5.”"],
+        point="We know small groups by sight: 3 and 2 make 5.", ell="Frame: “I see 3 and 2. That is 5.”", tier2="Flash 3 fingers and 2 fingers.",
+        watch="Counting from 1. Response: “Look: 3 here, 2 here. 3 and 2 is 5.”", tools=[{"k": "dotcards", "n": 5, "parts": [3, 2], "flash": 2}],
+        support=_S(["Show 3 red and 2 blue counters for 2 seconds.", "Cover them. Ask: “How many?”", "Uncover and check: 5."], ["Look at the 3 dots, then the 2 dots.", "Say 3, then 4, 5."],
+                   "“3 and 2 make 5.”", [{"k": "dotcards", "n": 5, "parts": [3, 2], "flash": 2}, {"k": "fingers", "n": 5}])),
+    _gd(intro="In this box we find the night picture.", steps=["Look at the 2 skies.", "Find the moon and the dark sky.", "Circle the night picture."],
+        point="At night the sky is dark and we see the moon.", ell="Frame: “It is night. I see the moon.”", tier2="Show a day photo and a night photo.",
+        watch="Circling the sunny picture. Response: “Do we see the sun at night?”", tools=[{"k": "clock", "time": "8:00"}],
+        support=_S(["Act day: wake up, play. Act night: sleep.", "Hold up a sun card and a moon card."], ["Point to the sun and the moon.", "Circle the dark sky with the moon."],
+                   "“Dark sky, moon: night.”", [{"k": "clock", "time": "8:00"}])),
+    _gd(intro="In this box we find the cat under the table.", steps=["Look at the 2 pictures.", "Find the cat below the table.", "Circle it."],
+        point="Under means below something.", ell="Frame: “The cat is under the table.” Point down.", tier2="Put a toy under a real table.",
+        watch="Circling the cat on the table. Response: “Is it on top or below?”", tools=[{"k": "position", "obj": "teddy"}],
+        support=_S(["Put a teddy on a table, then under it.", "Say: “on”, then “under”."], ["Point to each cat.", "Circle the one below the table."],
+                   "“Under: below the table.”", [{"k": "position", "obj": "teddy"}])),
+]

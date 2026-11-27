@@ -77,3 +77,16 @@
 - answers rechecked (3, 2; 1 and 1, 2 and 1; 3 and 0, 1 and 2, 1 red 2 yellow, 1-1-1; any split of 3, 3, own colors, a new split; exit any split): no errors
 - practice level checked: warm-up fingers 3, small, chicks 3, more of 3 and 1 (PK): no change
 - audit 0 missing, check_layout 0 FAIL
+
+## PK_Composition_of_1_5
+- [tools] check A tool was a ten frame of 5 (the picture shows 3 red and 2 yellow, asks for the red part) -> two-color dot card 3 and 2 in a five frame
+- [support] support cards on 13 problems + 4 warm4_guides; tools preloaded (part-whole with each hoop split: 5 = 3 + 2, 4 + 1, 4 = 2 + 2, 3 = 1 + 2, 5 + 0, 4 = 3 + 1, 4 = 1 + 3; missing part "?" for the hidden teddies (2), 5 = 2 + ? (3) and the exit 5 = 1 + ? (4); dot cards with the parts; warm: numbertrack hide 5, balls 4, shapes2d vertices, balance leaf vs bricks)
+- existing problem tools (part-whole + ten frame with each split) already pre-loaded: kept
+- answers rechecked (3, 4; 3 and 2, 4 and 1; 2 and 2, 1 and 2, 5 and 0, 2 hiding; 1, 3, any 2 parts of 4, 3 outside; exit 4): no errors
+- practice level checked: warm-up next after 4, count 4, no corners, heavier (PK): no change
+- audit 0 missing, check_layout 0 FAIL
+
+## Needs shared fix
+- none (all fixes in the lesson defs). Note: the "objects" and "scale" tools have no kinds for several PK pictures (duck, camel, plate, feather, brick, bucket, suitcase, book in the spec); the defs use the nearest kind with a label naming the real object. A few more kinds (feather, brick, duck) in tools2.js would let the tools match the pictures exactly.
+
+COUNTS reviewed=12 found=24 fixed=24 by type: math=0, picture-mismatch=0, count-mismatch=0, unanswerable=0, wording-sped-ell=0, teacher-notes=0, omission=0, fraction-slash=0, money=0, layout-overflow=0, layout-fill=0, layout-pages=0, work-area=0, ccss-test-type=0, spelling-style=0, repeat=0, other=0, support=12, practice-level=1, tools=11
