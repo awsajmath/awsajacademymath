@@ -412,3 +412,82 @@ L["warm4_guides"] = [
         support=dict(concrete=["Build 92: 9 rods, 2 cubes.", "Take away 4 rods. Exchange 1 rod for 10 cubes.", "Take away 5 cubes: 4 rods and 7 cubes."], visual=["Open number line.", "Jump back 40 to 52, 2 to 50, 3 to 47."],
                      say="“92 take away 45 is 47.”", tools=[{"k": "bundles", "tens": 9, "ones": 2}])),
 ]
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The array first, then equal groups of 4, then the multiplication chart.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 8, "count2": 9}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "jumps": [[8, 10, "+2"], [10, 17, "+7"]]}, {"k": "partwhole", "whole": "?", "parts": [8, 9], "answer": 17}],
+        [{"k": "shapes2d", "shape": "pentagon", "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[2, 0], [4, 1], [3, 3], [1, 3], [0, 1]]], "show": ["sides"]}, {"k": "dots"}],
+        [{"k": "coins", "coins": [25, 10, 10, 5], "grade": "Grade 2"}, {"k": "numberline", "from": 25, "to": 50, "step": 5, "labels": [25, 35, 45, 50], "jumps": [[25, 35, "+10"], [35, 45, "+10"], [45, 50, "+5"]]}],
+        [{"k": "numberline", "from": 40, "to": 100, "step": 10, "labels": "all", "open": True, "jumps": [[92, 52, "−40"], [52, 50, "−2"], [50, 47, "−3"]]}, {"k": "column", "op": "-", "a": 92, "b": 45}, {"k": "bundles", "tens": 9, "ones": 2}],
+    ],
+    "prereq": [
+        [{"k": "array", "rows": 4, "cols": 4}, {"k": "equalgroups", "groups": 4, "each": 4, "total": "?", "answer": 16}, {"k": "countingstick", "step": 4, "ask": [4]}],
+        [{"k": "array", "rows": 6, "cols": 2}, {"k": "equalgroups", "groups": 6, "each": 2, "total": 12}, {"k": "countingstick", "step": 2, "ask": [6]}],
+        [{"k": "array", "rows": 3, "cols": 4, "showTotal": True}, {"k": "equalgroups", "groups": 3, "each": 4, "total": "?", "answer": 12}, {"k": "countingstick", "step": 4, "ask": [3]}],
+    ],
+    "ido": [
+        [{"k": "array", "rows": 4, "cols": 8, "showTotal": True}, {"k": "equalgroups", "groups": 4, "each": 8, "total": "?", "answer": 32}, {"k": "multchart", "col": 4, "upTo": 12}],
+        [{"k": "array", "rows": 2, "cols": 6, "label": "6 × 2"}, {"k": "equalgroups", "groups": 2, "each": 6, "total": "?", "answer": 12}, {"k": "multchart", "col": 4, "upTo": 12}],
+    ],
+    "wedo": [
+        [{"k": "array", "rows": 12, "cols": 4}, {"k": "equalgroups", "groups": 12, "each": 4, "total": "?", "answer": 48}, {"k": "countingstick", "step": 4, "ask": [12]}],
+        [{"k": "array", "rows": 7, "cols": 4}, {"k": "equalgroups", "groups": 7, "each": 4, "total": 28}, {"k": "countingstick", "step": 4, "ask": [7]}],
+        [{"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "equalgroups", "groups": 4, "each": 6, "total": "?", "answer": 24}, {"k": "multchart", "col": 4, "upTo": 12}],
+        [{"k": "array", "rows": 4, "cols": 11}, {"k": "equalgroups", "groups": 4, "each": 11, "total": "?", "answer": 44}, {"k": "multchart", "col": 4, "upTo": 12}],
+    ],
+    "youdo": [
+        [{"k": "array", "rows": 5, "cols": 4}, {"k": "equalgroups", "groups": 5, "each": 4, "total": 20}, {"k": "countingstick", "step": 4, "ask": [5]}],
+        [{"k": "array", "rows": 7, "cols": 4}, {"k": "equalgroups", "groups": 7, "each": 4, "total": "?", "answer": 28}, {"k": "countingstick", "step": 4, "ask": [7]}],
+        [{"k": "array", "rows": 10, "cols": 4}, {"k": "equalgroups", "groups": 10, "each": 4, "total": 40}, {"k": "multchart", "col": 4, "upTo": 12}],
+        [{"k": "array", "rows": 4, "cols": 5, "showTotal": True}, {"k": "equalgroups", "groups": 4, "each": 5, "total": "?", "answer": 20}, {"k": "multchart", "col": 4, "upTo": 12}],
+        [{"k": "array", "rows": 2, "cols": 9, "label": "9 × 2"}, {"k": "equalgroups", "groups": 2, "each": 9, "total": "?", "answer": 18}, {"k": "multchart", "col": 4, "upTo": 12}],
+        [{"k": "array", "rows": 12, "cols": 4}, {"k": "equalgroups", "groups": 7, "each": 4, "total": 28}, {"k": "multchart", "col": 4, "upTo": 12}],
+        [{"k": "array", "rows": 4, "cols": 5, "showTotal": True}, {"k": "equalgroups", "groups": 3, "each": 4, "total": 12}, {"k": "multchart", "col": 4, "upTo": 12}],
+        [{"k": "array", "rows": 2, "cols": 3, "label": "3 × 2"}, {"k": "equalgroups", "groups": 3, "each": 4, "total": 12}, {"k": "multchart", "col": 4, "upTo": 12}],
+    ],
+    "exit": [
+        [{"k": "array", "rows": 4, "cols": 7, "showTotal": True}, {"k": "equalgroups", "groups": 4, "each": 7, "total": "?", "answer": 28}, {"k": "multchart", "col": 4, "upTo": 12}],
+        [{"k": "array", "rows": 2, "cols": 8, "label": "8 × 2"}, {"k": "equalgroups", "groups": 2, "each": 8, "total": "?", "answer": 16}, {"k": "multchart", "col": 4, "upTo": 12}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 8, "count2": 9}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "jumps": [[8, 10, "+2"], [10, 17, "+7"]]}),
+        ([{"k": "geoboard", "size": 5, "shapes": [[[2, 0], [4, 1], [3, 3], [1, 3], [0, 1]]], "show": ["sides"]}, {"k": "dots"}], {"k": "shapes2d", "shape": "pentagon", "show": ["sides"]}),
+        ({"k": "coins", "coins": [25, 10, 10, 5], "grade": "Grade 2"}, {"k": "numberline", "from": 25, "to": 50, "step": 5, "labels": [25, 35, 45, 50], "jumps": [[25, 35, "+10"], [35, 45, "+10"], [45, 50, "+5"]]}),
+        ([{"k": "base10", "a": 92, "b": 45, "op": "-"}, {"k": "bundles", "tens": 9, "ones": 2}], {"k": "numberline", "from": 40, "to": 100, "step": 10, "labels": "all", "open": True, "jumps": [[92, 52, "−40"], [52, 50, "−2"], [50, 47, "−3"]]}),
+    ],
+    "prereq": [
+        ({"k": "equalgroups", "groups": 4, "each": 4, "total": "?", "answer": 16}, {"k": "numberline", "from": 0, "to": 16, "step": 1, "labels": [0, 4, 8, 12, 16], "jumps": [[0, 4, "+4"], [4, 8, "+4"], [8, 12, "+4"], [12, 16, "+4"]]}),
+        ({"k": "equalgroups", "groups": 6, "each": 2, "total": 12}, {"k": "array", "rows": 6, "cols": 2}),
+        ({"k": "array", "rows": 3, "cols": 4, "showTotal": True}, {"k": "equalgroups", "groups": 3, "each": 4, "total": "?", "answer": 12}),
+    ],
+    "ido": [
+        ({"k": "array", "rows": 4, "cols": 8, "showTotal": True}, {"k": "equalgroups", "groups": 4, "each": 8, "total": "?", "answer": 32}),
+        ({"k": "equalgroups", "groups": 2, "each": 6, "total": "?", "answer": 12}, {"k": "numberline", "from": 0, "to": 32, "step": 2, "labels": "all", "marks": [12, 24]}),
+    ],
+    "wedo": [
+        ({"k": "equalgroups", "groups": 12, "each": 4, "total": "?", "answer": 48}, {"k": "numberline", "from": 0, "to": 48, "step": 1, "labels": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48], "jumps": [[0, 4, "+4"], [4, 8, "+4"], [8, 12, "+4"], [12, 16, "+4"], [16, 20, "+4"], [20, 24, "+4"], [24, 28, "+4"], [28, 32, "+4"], [32, 36, "+4"], [36, 40, "+4"], [40, 44, "+4"], [44, 48, "+4"]]}),
+        ({"k": "equalgroups", "groups": 7, "each": 4, "total": 28}, {"k": "array", "rows": 7, "cols": 4}),
+        ({"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "equalgroups", "groups": 4, "each": 6, "total": "?", "answer": 24}),
+        ({"k": "equalgroups", "groups": 4, "each": 11, "total": "?", "answer": 44}, {"k": "array", "rows": 4, "cols": 11}),
+    ],
+    "youdo": [
+        ({"k": "equalgroups", "groups": 5, "each": 4, "total": 20}, {"k": "array", "rows": 5, "cols": 4}),
+        ({"k": "equalgroups", "groups": 7, "each": 4, "total": "?", "answer": 28}, {"k": "numberline", "from": 0, "to": 28, "step": 1, "labels": [0, 4, 8, 12, 16, 20, 24, 28], "jumps": [[0, 4, "+4"], [4, 8, "+4"], [8, 12, "+4"], [12, 16, "+4"], [16, 20, "+4"], [20, 24, "+4"], [24, 28, "+4"]]}),
+        ({"k": "equalgroups", "groups": 10, "each": 4, "total": 40}, {"k": "multchart", "col": 4, "upTo": 12}),
+        ({"k": "array", "rows": 4, "cols": 5, "showTotal": True}, {"k": "equalgroups", "groups": 4, "each": 5, "total": "?", "answer": 20}),
+        ({"k": "equalgroups", "groups": 2, "each": 9, "total": "?", "answer": 18}, {"k": "array", "rows": 2, "cols": 9, "label": "9 × 2"}),
+        ({"k": "equalgroups", "groups": 7, "each": 4, "total": 28}, {"k": "multchart", "col": 4, "upTo": 12}),
+        ({"k": "array", "rows": 4, "cols": 5, "showTotal": True}, {"k": "equalgroups", "groups": 3, "each": 4, "total": 12}),
+        ({"k": "equalgroups", "groups": 3, "each": 4, "total": 12}, {"k": "array", "rows": 2, "cols": 3, "label": "3 × 2"}),
+    ],
+    "exit": [
+        ({"k": "array", "rows": 4, "cols": 7, "showTotal": True}, {"k": "equalgroups", "groups": 4, "each": 7, "total": "?", "answer": 28}),
+        ({"k": "equalgroups", "groups": 2, "each": 8, "total": "?", "answer": 16}, {"k": "array", "rows": 2, "cols": 8, "label": "8 × 2"}),
+    ],
+})

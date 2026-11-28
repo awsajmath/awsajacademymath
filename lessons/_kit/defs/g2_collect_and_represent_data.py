@@ -245,3 +245,82 @@ close_gaps(L, {
          watch="Writing 63. Response: “Add the exchanged ten.”", tools=[COL("+", 46, 27)],
          support=S(["Build 46 and 27. 13 cubes: swap 10 for a rod.", "7 rods, 3 cubes: 73."], ["Draw sticks and dots. Ring 10 dots."], "“10 ones make 1 ten.”", [BUN(73), COL("+", 46, 27)])),
 ])
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The tally chart first, then the bar graph of the same counts, then a pictogram.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 8, "count2": 7, "frames": 2}, {"k": "partwhole", "whole": "?", "parts": [8, 7], "answer": 15}, {"k": "rekenrek", "beads": 20, "show": 15}],
+        [{"k": "barchart", "mode": "picture", "cats": ["Red", "Blue"], "vals": [6, 4], "key": 1, "unit": "child"}, {"k": "pictogram", "cats": ["Red", "Blue"], "vals": [6, 4], "key": 1}, {"k": "tally", "cats": ["Red", "Blue"], "counts": [6, 4]}],
+        [{"k": "coins", "coins": [50, 25]}, {"k": "numberline", "from": 50, "to": 75, "step": 5, "labels": [50, 75], "jumps": [[50, 75, "+25"]]}],
+        [{"k": "column", "op": "+", "a": 46, "b": 27, "mode": "steps"}, {"k": "bundles", "tens": 7, "ones": 3}, {"k": "base10", "a": 46, "b": 27, "op": "+"}],
+    ],
+    "prereq": [
+        [{"k": "tally", "n": 11, "hide": True}, {"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all"}],
+        [{"k": "numberline", "from": 0, "to": 20, "step": 5, "labels": "all"}, {"k": "hundred", "multiples": 5, "window": [1, 20]}],
+        [{"k": "pictogram", "cats": ["Red", "Blue"], "vals": [4, 6], "key": 1}, {"k": "tally", "cats": ["Red", "Blue"], "counts": [4, 6]}, {"k": "barchart", "mode": "picture", "cats": ["Red", "Blue"], "vals": [4, 6], "key": 1, "unit": "child"}],
+    ],
+    "ido": [
+        [{"k": "tally", "cats": ["square", "circle", "triangle"], "counts": [0, 0, 0]}, {"k": "barchart", "cats": ["square", "circle", "triangle"], "vals": [0, 0, 0], "step": 1}, {"k": "pictogram", "cats": ["square", "circle", "triangle"], "vals": [0, 0, 0], "key": 1}],
+        [{"k": "pictogram", "cats": ["A", "B", "C"], "vals": [4, 2, 3], "key": 1}, {"k": "tally", "cats": ["A", "B", "C"], "counts": [4, 2, 3]}, {"k": "barchart", "mode": "picture", "cats": ["A", "B", "C"], "vals": [4, 2, 3], "key": 1, "unit": "child"}],
+    ],
+    "wedo": [
+        [{"k": "tally", "cats": ["Cat", "Dog", "Fish", "Bird"], "counts": [7, 5, 0, 3], "hide": True}, {"k": "barchart", "cats": ["Cat", "Dog", "Fish", "Bird"], "vals": [7, 5, 0, 3], "step": 1}, {"k": "pictogram", "cats": ["Cat", "Dog", "Fish", "Bird"], "vals": [7, 5, 0, 3], "key": 1}],
+        [{"k": "pictogram", "cats": ["A", "B", "C"], "vals": [5, 3, 6], "key": 1}, {"k": "tally", "cats": ["A", "B", "C"], "counts": [5, 3, 6]}, {"k": "barchart", "mode": "picture", "cats": ["A", "B", "C"], "vals": [5, 3, 6], "key": 1, "unit": "child"}],
+        [{"k": "pictogram", "cats": ["Swim", "Run", "Jump"], "vals": [5, 3, 6], "key": 1}, {"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all"}, {"k": "tally", "cats": ["Swim", "Run", "Jump"], "counts": [5, 3, 6]}],
+        [{"k": "tally", "cats": ["Bus", "Car"], "counts": [3, 5]}, {"k": "barchart", "mode": "picture", "cats": ["Bus", "Car"], "vals": [3, 5], "key": 1, "unit": "child"}, {"k": "pictogram", "cats": ["Bus", "Car"], "vals": [3, 5], "key": 1}],
+    ],
+    "youdo": [
+        [{"k": "tally", "n": 0}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all"}],
+        [{"k": "tally", "cats": ["Apple", "Pear"], "counts": [6, 9], "hide": True}, {"k": "barchart", "cats": ["Apple", "Pear"], "vals": [6, 9], "step": 1}, {"k": "pictogram", "cats": ["Apple", "Pear"], "vals": [6, 9], "key": 1}],
+        [{"k": "tally", "cats": ["Red", "Blue", "Green"], "counts": [3, 5, 2]}, {"k": "barchart", "mode": "picture", "cats": ["Red", "Blue", "Green"], "vals": [3, 5, 2], "key": 1, "unit": "child"}, {"k": "pictogram", "cats": ["Red", "Blue", "Green"], "vals": [3, 5, 2], "key": 1}],
+        [{"k": "pictogram", "cats": ["A", "B", "C"], "vals": [4, 6, 2], "key": 1}, {"k": "tally", "cats": ["A", "B", "C"], "counts": [4, 6, 2]}, {"k": "barchart", "mode": "picture", "cats": ["A", "B", "C"], "vals": [4, 6, 2], "key": 1, "unit": "child"}],
+        [{"k": "tally", "cats": ["circle", "star"], "counts": [0, 0]}, {"k": "barchart", "cats": ["circle", "star"], "vals": [0, 0], "step": 1}, {"k": "pictogram", "cats": ["circle", "star"], "vals": [0, 0], "key": 1}],
+        [{"k": "tally", "cats": ["Cat", "Dog", "Fish"], "counts": [4, 7, 2]}, {"k": "barchart", "mode": "picture", "cats": ["Cat", "Dog", "Fish"], "vals": [4, 7, 2], "key": 1, "unit": "child"}, {"k": "pictogram", "cats": ["Cat", "Dog", "Fish"], "vals": [4, 7, 2], "key": 1}],
+        [{"k": "pictogram", "cats": ["Blue", "Yellow", "Green", "Red"], "vals": [6, 7, 5, 2], "key": 1}, {"k": "tally", "cats": ["Blue", "Yellow", "Green", "Red"], "counts": [6, 7, 5, 2]}, {"k": "barchart", "mode": "picture", "cats": ["Blue", "Yellow", "Green", "Red"], "vals": [6, 7, 5, 2], "key": 1, "unit": "vote"}],
+        [{"k": "tally", "cats": ["Blue", "Yellow", "Green", "Red"], "counts": [6, 7, 5, 2]}, {"k": "barchart", "mode": "picture", "cats": ["Blue", "Yellow", "Green", "Red"], "vals": [6, 7, 5, 2], "key": 1, "unit": "vote"}, {"k": "pictogram", "cats": ["Blue", "Yellow", "Green", "Red"], "vals": [6, 7, 5, 2], "key": 1}],
+    ],
+    "exit": [
+        [{"k": "tally", "n": 0}, {"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": [0, 5, 10, 15], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 13, "+3"]]}],
+        [{"k": "pictogram", "cats": ["Children"], "vals": [5], "key": 1}, {"k": "tally", "cats": ["Children"], "counts": [5]}, {"k": "barchart", "mode": "picture", "cats": ["Children"], "vals": [5], "key": 1, "unit": "child"}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 8, "count2": 7, "frames": 2}, {"k": "partwhole", "whole": "?", "parts": [8, 7], "answer": 15}),
+        ({"k": "barchart", "mode": "picture", "cats": ["Red", "Blue"], "vals": [6, 4], "key": 1, "unit": "child"}, {"k": "pictogram", "cats": ["Red", "Blue"], "vals": [6, 4], "key": 1}),
+        ({"k": "coins", "coins": [50, 25]}, {"k": "numberline", "from": 50, "to": 75, "step": 5, "labels": [50, 75], "jumps": [[50, 75, "+25"]]}),
+        ([{"k": "base10", "a": 46, "b": 27, "op": "+"}, {"k": "pvchart", "digits": 46}], {"k": "bundles", "tens": 7, "ones": 3}),
+    ],
+    "prereq": [
+        ({"k": "tally", "n": 11, "hide": True}, {"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all"}),
+        ({"k": "numberline", "from": 0, "to": 20, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"]]}, {"k": "numberline", "from": 0, "to": 20, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"]]}),
+        ({"k": "counters", "n": 6, "rows": 5}, {"k": "barchart", "mode": "picture", "cats": ["Red", "Blue"], "vals": [4, 6], "key": 1, "unit": "child"}),
+    ],
+    "ido": [
+        ({"k": "tally", "cats": ["square", "circle", "triangle"], "counts": [5, 3, 4], "hide": True}, {"k": "objects"}),
+        ({"k": "barchart", "mode": "picture", "cats": ["A", "B", "C"], "vals": [4, 2, 3], "key": 1, "unit": "child"}, {"k": "grid", "cols": 8, "rows": 4}),
+    ],
+    "wedo": [
+        ({"k": "tally", "cats": ["Cat", "Dog", "Fish", "Bird"], "counts": [7, 5, 0, 3], "hide": True}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all"}),
+        ({"k": "grid", "cols": 8, "rows": 4}, {"k": "barchart", "mode": "picture", "cats": ["A", "B", "C"], "vals": [5, 3, 6], "key": 1, "unit": "child"}),
+        ({"k": "barchart", "mode": "picture", "cats": ["Swim", "Run", "Jump"], "vals": [5, 3, 6], "key": 1, "unit": "child"}, {"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all"}),
+        ({"k": "barchart", "mode": "picture", "cats": ["Bus", "Car"], "vals": [3, 5], "key": 1, "unit": "child"}, {"k": "pictogram", "cats": ["Bus", "Car"], "vals": [3, 5], "key": 1}),
+    ],
+    "youdo": [
+        ({"k": "tally", "n": 8, "hide": True}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all"}),
+        ({"k": "tally", "cats": ["Apple", "Pear"], "counts": [6, 9], "hide": True}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all"}),
+        ({"k": "counters", "n": 5, "rows": 5}, {"k": "barchart", "mode": "picture", "cats": ["Red", "Blue", "Green"], "vals": [3, 5, 2], "key": 1, "unit": "child"}),
+        ({"k": "grid", "cols": 8, "rows": 4}, {"k": "barchart", "mode": "picture", "cats": ["A", "B", "C"], "vals": [4, 6, 2], "key": 1, "unit": "child"}),
+        ({"k": "tally", "cats": ["circle", "star"], "counts": [6, 4], "hide": True}, {"k": "counters", "n": 10, "rows": 5}),
+        ({"k": "barchart", "mode": "picture", "cats": ["Cat", "Dog", "Fish"], "vals": [4, 7, 2], "key": 1, "unit": "child"}, {"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all"}),
+        ({"k": "grid", "cols": 10, "rows": 5}, {"k": "barchart", "mode": "picture", "cats": ["Blue", "Yellow", "Green", "Red"], "vals": [6, 7, 5, 2], "key": 1, "unit": "vote"}),
+        ({"k": "barchart", "mode": "picture", "cats": ["Blue", "Yellow", "Green", "Red"], "vals": [6, 7, 5, 2], "key": 1, "unit": "vote"}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all"}),
+    ],
+    "exit": [
+        ({"k": "tally", "n": 13, "hide": True}, {"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": [0, 5, 10, 15], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 13, "+3"]]}),
+        ({"k": "barchart", "mode": "picture", "cats": ["Children"], "vals": [5], "key": 1, "unit": "child"}, {"k": "pictogram", "cats": ["Children"], "vals": [5], "key": 1}),
+    ],
+})

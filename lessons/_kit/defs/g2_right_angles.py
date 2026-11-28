@@ -258,3 +258,82 @@ L["warm4_guides"] = [
        watch="Writing 87 (swapped). Response: “Tens on the left.”", tools=[{"k": "column", "op": "+", "a": 36, "b": 42}],
        support=_S(["Build 36 and 42.", "Push the cubes together, then the rods."], ["Draw sticks and dots for both. Count."], "“7 tens and 8 ones is 78.”", {"k": "bundles", "tens": 7, "ones": 8})),
 ]
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The angle maker (a square corner) first, then a quarter turn, then shapes with right angles.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "array", "rows": 6, "cols": 5, "showTotal": True}, {"k": "equalgroups", "groups": 6, "each": 5, "total": 30}, {"k": "grid", "cols": 5, "rows": 6}],
+        [{"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "around": ["N", "E", "S", "W"]}, {"k": "angle", "deg": 90}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+        [{"k": "column", "op": "-", "a": 54, "b": 23}, {"k": "bundles", "tens": 5, "ones": 4}, {"k": "base10", "a": 54, "b": 23, "op": "-"}],
+        [{"k": "column", "op": "+", "a": 36, "b": 42}, {"k": "bundles", "tens": 7, "ones": 8}, {"k": "base10", "a": 36, "b": 42, "op": "+"}],
+    ],
+    "prereq": [
+        [{"k": "turns", "start": "up", "turn": 4, "dir": "clockwise"}, {"k": "fractioncircles", "den": 4, "shaded": 4}, {"k": "fractionbar", "den": 4, "shaded": 4, "bars": 1}],
+        [{"k": "shapes2d", "shape": "rectangle", "show": ["angles"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides"]}],
+        [{"k": "turns", "start": "up", "turn": 2, "dir": "clockwise"}, {"k": "fractioncircles", "den": 4, "shaded": 2}, {"k": "fractionbar", "den": 4, "shaded": 2, "bars": 1}],
+    ],
+    "ido": [
+        [{"k": "angle", "deg": 90, "hideDeg": True}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "shapes2d", "shapes": ["square", "rectangle"], "show": ["angles"]}],
+        [{"k": "turns", "start": "up", "turn": 4, "dir": "clockwise"}, {"k": "fractioncircles", "den": 4, "shaded": 4}, {"k": "fractionbar", "den": 4, "shaded": 4, "bars": 1}],
+        [{"k": "shapes2d", "shape": "rectangle", "show": ["angles"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides"]}],
+    ],
+    "wedo": [
+        [{"k": "angle", "deg": 90, "hideDeg": True}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "shapes2d", "shapes": ["square", "rectangle"], "show": ["angles"]}],
+        [{"k": "shapes2d", "shape": "pentagon", "show": ["angles"]}, {"k": "geoboard", "size": 5, "shapes": [[[2, 0], [4, 1], [3, 3], [1, 3], [0, 1]]], "show": ["sides"]}],
+        [{"k": "angle", "deg": 90, "hideDeg": True}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "shapes2d", "shapes": ["square", "rectangle"], "show": ["angles"]}],
+    ],
+    "youdo": [
+        [{"k": "angle", "deg": 90, "hideDeg": True}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "shapes2d", "shapes": ["square", "rectangle"], "show": ["angles"]}],
+        [{"k": "angle", "deg": 50, "hideDeg": True}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "shapes2d", "shapes": ["square", "rectangle"], "show": ["angles"]}],
+        [{"k": "angle", "deg": 90, "hideDeg": True}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "shapes2d", "shapes": ["square", "rectangle"], "show": ["angles"]}],
+        [{"k": "shapes2d", "shape": "square", "show": ["angles"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides"]}],
+        [{"k": "shapes2d", "shape": "right triangle", "show": ["angles"]}, {"k": "dots"}],
+        [{"k": "angle", "deg": 180}, {"k": "turns", "start": "up", "turn": 2, "dir": "clockwise"}, {"k": "fractioncircles", "den": 4, "shaded": 2}],
+        [{"k": "geoboard"}, {"k": "grid", "cols": 10, "rows": 6}],
+        [{"k": "turns", "start": "up", "turn": 3, "dir": "clockwise"}, {"k": "fractioncircles", "den": 4, "shaded": 3}, {"k": "fractionbar", "den": 4, "shaded": 3, "bars": 1}],
+    ],
+    "exit": [
+        [{"k": "turns", "start": "up", "turn": 4, "dir": "clockwise"}, {"k": "fractioncircles", "den": 4, "shaded": 4}, {"k": "fractionbar", "den": 4, "shaded": 4, "bars": 1}],
+        [{"k": "angle", "deg": 90, "hideDeg": True}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "shapes2d", "shapes": ["square", "rectangle"], "show": ["angles"]}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "equalgroups", "groups": 6, "each": 5, "total": 30}, {"k": "array", "rows": 6, "cols": 5, "showTotal": True}),
+        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "around": ["N", "E", "S", "W"]}, {"k": "angle", "deg": 90}),
+        ([{"k": "base10", "a": 54, "b": 23, "op": "-"}, {"k": "pvchart", "digits": 54}], {"k": "bundles", "tens": 5, "ones": 4}),
+        ([{"k": "base10", "a": 36, "b": 42, "op": "+"}, {"k": "pvchart", "digits": 36}], {"k": "bundles", "tens": 7, "ones": 8}),
+    ],
+    "prereq": [
+        ({"k": "turns", "start": "up", "turn": 4, "dir": "clockwise"}, {"k": "fractionbar", "den": 4, "shaded": 4, "bars": 1}),
+        ({"k": "shapes2d", "shape": "rectangle", "show": ["angles"]}, [{"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides"]}, {"k": "shapes2d", "shape": "rectangle", "show": ["angles"]}]),
+        ({"k": "turns", "start": "up", "turn": 2, "dir": "clockwise"}, {"k": "fractionbar", "den": 4, "shaded": 2, "bars": 1}),
+    ],
+    "ido": [
+        ({"k": "angle", "deg": 90, "hideDeg": True}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}),
+        ({"k": "turns", "start": "up", "turn": 4, "dir": "clockwise"}, {"k": "fractionbar", "den": 4, "shaded": 4, "bars": 1}),
+        ({"k": "shapes2d", "shape": "rectangle", "show": ["angles"]}, [{"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides"]}, {"k": "shapes2d", "shape": "rectangle", "show": ["angles"]}]),
+    ],
+    "wedo": [
+        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "angle", "deg": 90, "hideDeg": True}),
+        ({"k": "shapes2d", "shape": "pentagon", "show": ["angles"]}, [{"k": "geoboard", "size": 5, "shapes": [[[2, 0], [4, 1], [3, 3], [1, 3], [0, 1]]], "show": ["sides"]}, {"k": "shapes2d", "shape": "pentagon", "show": ["angles"]}]),
+        ({"k": "angle", "deg": 90, "hideDeg": True}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}),
+    ],
+    "youdo": [
+        ({"k": "angle", "deg": 90, "hideDeg": True}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}),
+        ({"k": "angle", "deg": 50, "hideDeg": True}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}),
+        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "angle", "deg": 90, "hideDeg": True}),
+        ({"k": "shapes2d", "shape": "square", "show": ["angles"]}, [{"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides"]}, {"k": "shapes2d", "shape": "square", "show": ["angles"]}]),
+        ({"k": "shapes2d", "shape": "right triangle", "show": ["angles"]}, {"k": "shapes2d", "shape": "right triangle", "show": ["angles"]}),
+        ({"k": "turns", "start": "up", "turn": 2, "dir": "clockwise"}, {"k": "fractionbar", "den": 4, "shaded": 2, "bars": 1}),
+        ([{"k": "geoboard"}, {"k": "grid", "cols": 10, "rows": 6}], {"k": "grid", "cols": 10, "rows": 6}),
+        ({"k": "turns", "start": "up", "turn": 3, "dir": "clockwise"}, {"k": "fractionbar", "den": 4, "shaded": 3, "bars": 1}),
+    ],
+    "exit": [
+        ({"k": "turns", "start": "up", "turn": 4, "dir": "clockwise"}, {"k": "fractionbar", "den": 4, "shaded": 4, "bars": 1}),
+        ({"k": "angle", "deg": 90, "hideDeg": True}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}),
+    ],
+})

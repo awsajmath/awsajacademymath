@@ -275,3 +275,82 @@ L["warm4_guides"] = [
          support=_S(["Share 18 counters onto 2 plates, 1 at a time.", "Count 1 plate: 9."], ["Draw a bar of 18 split into 2 equal parts: 9 each."], "“Double 9 is 18, so half of 18 is 9.”",
                     [{"k": "barmodel", "mode": "share", "total": 18, "groups": 2, "each": "?", "answer": 9}])),
 ]
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The clock first, then the minutes counted in 5s on a line.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "equalgroups", "groups": 8, "each": 5, "total": 40}, {"k": "array", "rows": 8, "cols": 5}, {"k": "numberline", "from": 0, "to": 40, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"], [30, 35, "+5"], [35, 40, "+5"]]}],
+        [{"k": "coins", "coins": [50, 25, 10]}, {"k": "numberline", "from": 50, "to": 85, "step": 5, "labels": [50, 75, 85], "jumps": [[50, 75, "+25"], [75, 85, "+10"]]}],
+        [{"k": "column", "op": "+", "a": 34, "b": 25}, {"k": "numberline", "from": 30, "to": 60, "step": 2, "labels": [30, 34, 54, 59, 60], "jumps": [[34, 54, "+20"], [54, 59, "+5"]]}, {"k": "base10", "a": 34, "b": 25, "op": "+"}],
+        [{"k": "barmodel", "mode": "share", "total": 18, "groups": 2, "each": "?", "answer": 9}, {"k": "barbuilder", "story": "18 ÷ 2 = ___", "target": {"mode": "share", "total": 18, "groups": 2, "each": "?", "answer": 9}}],
+    ],
+    "prereq": [
+        [{"k": "clock", "time": "3:00", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "marks": [3]}],
+        [{"k": "numberline", "from": 0, "to": 40, "step": 1, "labels": "all"}, {"k": "numbertrack", "from": 0, "to": 40}, {"k": "equalgroups", "groups": 7, "each": 5, "total": 35}],
+        [{"k": "clock", "time": "3:15", "digital": False, "hands": True}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+    ],
+    "ido": [
+        [{"k": "clock", "time": "2:10", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [10], "jumps": [[0, 5, "+5"], [5, 10, "+5"]]}, {"k": "numbertrack", "from": 0, "to": 60, "label": "Count in 5s"}],
+        [{"k": "clock", "time": "4:35", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [35], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"], [30, 35, "+5"]]}, {"k": "numbertrack", "from": 0, "to": 60, "label": "Count in 5s"}],
+    ],
+    "wedo": [
+        [{"k": "clock", "time": "8:50", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [50], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"], [30, 35, "+5"], [35, 40, "+5"], [40, 45, "+5"], [45, 50, "+5"]]}, {"k": "numbertrack", "from": 0, "to": 60, "label": "Count in 5s"}],
+        [{"k": "clock", "time": "10:40", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [40], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"], [30, 35, "+5"], [35, 40, "+5"]]}],
+        [{"k": "clock", "time": "3:25", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [25], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"]]}, {"k": "numbertrack", "from": 0, "to": 60, "label": "Count in 5s"}],
+        [{"k": "clock", "time": "8:45", "digital": False, "hands": True}, {"k": "fractioncircles", "den": 4, "shaded": 3}],
+    ],
+    "youdo": [
+        [{"k": "clock", "time": "5:20", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [20], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"]]}, {"k": "numbertrack", "from": 0, "to": 60, "label": "Count in 5s"}],
+        [{"k": "clock", "time": "11:05", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [5], "jumps": [[0, 5, "+5"]]}, {"k": "numbertrack", "from": 0, "to": 60, "label": "Count in 5s"}],
+        [{"k": "clock", "time": "7:35", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [35], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"], [30, 35, "+5"]]}],
+        [{"k": "clock", "time": "1:45", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 1, "labels": "all"}, {"k": "numbertrack", "from": 0, "to": 60, "label": "Count in 5s"}],
+        [{"k": "clock", "time": "5:10", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [10], "jumps": [[0, 5, "+5"], [5, 10, "+5"]]}, {"k": "numbertrack", "from": 0, "to": 60, "label": "Count in 5s"}],
+        [{"k": "clock", "time": "3:40", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [40], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"], [30, 35, "+5"], [35, 40, "+5"]]}],
+        [{"k": "clock", "time": "5:50", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [50], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"], [30, 35, "+5"], [35, 40, "+5"], [40, 45, "+5"], [45, 50, "+5"]]}],
+        [{"k": "clock", "time": "9:10", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [10], "jumps": [[0, 5, "+5"], [5, 10, "+5"]]}, {"k": "timeline", "start": "9:10", "end": "9:40", "ticks": 5}],
+    ],
+    "exit": [
+        [{"k": "clock", "time": "10:40", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [40], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"], [30, 35, "+5"], [35, 40, "+5"]]}],
+        [{"k": "clock", "time": "5:20", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [20], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"]]}, {"k": "numbertrack", "from": 0, "to": 60, "label": "Count in 5s"}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "equalgroups", "groups": 8, "each": 5, "total": 40}, {"k": "numberline", "from": 0, "to": 40, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"], [30, 35, "+5"], [35, 40, "+5"]]}),
+        ({"k": "coins", "coins": [50, 25, 10]}, {"k": "numberline", "from": 50, "to": 85, "step": 5, "labels": [50, 75, 85], "jumps": [[50, 75, "+25"], [75, 85, "+10"]]}),
+        ([{"k": "base10", "a": 34, "b": 25, "op": "+"}, {"k": "bundles", "tens": 3, "ones": 4}], {"k": "numberline", "from": 30, "to": 60, "step": 2, "labels": [30, 34, 54, 59, 60], "jumps": [[34, 54, "+20"], [54, 59, "+5"]]}),
+        ({"k": "barmodel", "mode": "share", "total": 18, "groups": 2, "each": "?", "answer": 9}, [{"k": "barbuilder", "story": "18 ÷ 2 = ___", "target": {"mode": "share", "total": 18, "groups": 2, "each": "?", "answer": 9}}, {"k": "barmodel", "mode": "share", "total": 18, "groups": 2, "each": "?", "answer": 9}]),
+    ],
+    "prereq": [
+        ({"k": "clock", "time": "3:00", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "marks": [3]}),
+        ({"k": "equalgroups", "groups": 7, "each": 5, "total": 35}, {"k": "numberline", "from": 0, "to": 40, "step": 1, "labels": "all"}),
+        ({"k": "clock", "time": "3:15", "digital": False, "hands": True}, {"k": "clock", "time": "3:15", "digital": False, "hands": True}),
+    ],
+    "ido": [
+        ({"k": "clock", "time": "2:10", "digital": False, "hands": True}, {"k": "numbertrack", "from": 0, "to": 60, "label": "Count in 5s"}),
+        ({"k": "clock", "time": "4:35", "digital": False, "hands": True}, {"k": "numbertrack", "from": 0, "to": 60, "label": "Count in 5s"}),
+    ],
+    "wedo": [
+        ({"k": "clock", "time": "8:50", "digital": False, "hands": True}, {"k": "numbertrack", "from": 0, "to": 60, "label": "Count in 5s"}),
+        ({"k": "clock", "time": "10:40", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [40], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"], [30, 35, "+5"], [35, 40, "+5"]]}),
+        ({"k": "clock", "time": "3:25", "digital": False, "hands": True}, {"k": "numbertrack", "from": 0, "to": 60, "label": "Count in 5s"}),
+        ({"k": "clock", "time": "8:45", "digital": False, "hands": True}, {"k": "clock", "time": "8:45", "digital": False, "hands": True}),
+    ],
+    "youdo": [
+        ({"k": "clock", "time": "5:20", "digital": False, "hands": True}, {"k": "numbertrack", "from": 0, "to": 60, "label": "Count in 5s"}),
+        ({"k": "clock", "time": "11:05", "digital": False, "hands": True}, {"k": "numbertrack", "from": 0, "to": 60, "label": "Count in 5s"}),
+        ({"k": "clock", "time": "7:35", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [35], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"], [30, 35, "+5"]]}),
+        ({"k": "clock", "time": "1:45", "digital": False, "hands": True}, {"k": "numbertrack", "from": 0, "to": 60, "label": "Count in 5s"}),
+        ({"k": "clock", "time": "5:10", "digital": False, "hands": True}, {"k": "numbertrack", "from": 0, "to": 60, "label": "Count in 5s"}),
+        ({"k": "clock", "time": "3:40", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [40], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"], [30, 35, "+5"], [35, 40, "+5"]]}),
+        ({"k": "clock", "time": "5:50", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [50], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"], [30, 35, "+5"], [35, 40, "+5"], [40, 45, "+5"], [45, 50, "+5"]]}),
+        ({"k": "clock", "time": "9:10", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [10], "jumps": [[0, 5, "+5"], [5, 10, "+5"]]}),
+    ],
+    "exit": [
+        ({"k": "clock", "time": "10:40", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [40], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"], [30, 35, "+5"], [35, 40, "+5"]]}),
+        ({"k": "clock", "time": "5:20", "digital": False, "hands": True}, {"k": "numbertrack", "from": 0, "to": 60, "label": "Count in 5s"}),
+    ],
+})

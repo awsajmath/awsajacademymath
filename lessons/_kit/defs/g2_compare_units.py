@@ -288,3 +288,84 @@ close_gaps(L, {
          ell="Frame: “46 + 27 = ___.”", tier2="Build with base 10.", watch="Writing 63. Response: “Add the exchanged ten.”", tools=[COL("+", 46, 27)],
          support=S(["Build 46 and 27. Swap 10 cubes for a rod: 73."], ["Draw sticks and dots. Ring 10 dots."], "“10 ones make 1 ten.”", [BUN(73), COL("+", 46, 27)])),
 ])
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The ruler first, then the unit table, then a double number line of the two units.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], "show": ["sides"]}, {"k": "dots"}],
+        [{"k": "array", "rows": 4, "cols": 5, "showTotal": True}, {"k": "equalgroups", "groups": 4, "each": 5, "total": "?", "answer": 20}, {"k": "grid", "cols": 5, "rows": 4}],
+        [{"k": "pvchart", "digits": 346}, {"k": "base10", "a": 346, "op": "show"}, {"k": "arrowcards", "n": 346, "split": True}],
+        [{"k": "column", "op": "+", "a": 46, "b": 27, "mode": "steps"}, {"k": "bundles", "tens": 7, "ones": 3}, {"k": "base10", "a": 46, "b": 27, "op": "+"}],
+    ],
+    "prereq": [
+        [{"k": "ruler", "unit": "cm", "start": 0, "end": 4, "length": 10, "object": "crayon"}, {"k": "numberline", "from": 0, "to": 5, "step": 1, "labels": "all", "marks": [4]}],
+        [{"k": "ruler", "unit": "in", "start": 0, "end": 5, "length": 12, "object": "pencil"}, {"k": "numberline", "from": 0, "to": 7, "step": 1, "labels": "all", "marks": [5]}],
+        [{"k": "convert", "pair": "ft-in", "rows": [1, 2]}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "ft"}, "bottom": {"from": 0, "to": 24, "step": 12, "label": "in"}, "pairs": [[1, 12], [2, 24]]}],
+    ],
+    "ido": [
+        [{"k": "cube"}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "ribbon", "len": 8, "color": "red"}], "unit": "cubes", "units": True}],
+        [{"k": "ruler", "unit": "in", "start": 0, "end": 4, "length": 12, "object": "pencil"}, {"k": "cube"}, {"k": "numberline", "from": 0, "to": 5, "step": 1, "labels": "all", "marks": [4]}],
+        [{"k": "ruler", "unit": "cm", "start": 0, "end": 1, "length": 10, "object": "ribbon"}, {"k": "convert", "pair": "yd-ft", "rows": [1]}, {"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "yd"}, "bottom": {"from": 0, "to": 3, "step": 3, "label": "ft"}, "pairs": [[1, 3]]}],
+    ],
+    "wedo": [
+        [{"k": "cube"}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "ribbon", "len": 10, "color": "red"}], "unit": "cubes", "units": True}],
+        [{"k": "ruler", "unit": "in", "start": 0, "end": 6, "length": 12, "object": "crayon"}, {"k": "cube"}, {"k": "numberline", "from": 0, "to": 7, "step": 1, "labels": "all", "marks": [6]}],
+        [{"k": "convert", "pair": "yd-ft", "rows": [1, 2, 3]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "yd"}, "bottom": {"from": 0, "to": 9, "step": 3, "label": "ft"}, "pairs": [[1, 3], [2, 6], [3, 9]]}],
+        [{"k": "ruler", "unit": "in", "start": 0, "end": 10, "length": 12, "object": "stick"}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "jumps": [[0, 10, "10 in"]]}],
+    ],
+    "youdo": [
+        [{"k": "ruler", "unit": "in", "start": 0, "end": 2, "length": 12, "object": "crayon"}, {"k": "cube"}, {"k": "numberline", "from": 0, "to": 3, "step": 1, "labels": "all", "marks": [2]}],
+        [{"k": "cube"}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "ribbon", "len": 6, "color": "red"}], "unit": "cubes", "units": True}],
+        [{"k": "ruler", "unit": "in", "start": 0, "end": 12, "length": 12, "object": "stick"}, {"k": "convert", "pair": "ft-in", "rows": [1]}, {"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "ft"}, "bottom": {"from": 0, "to": 12, "step": 12, "label": "in"}, "pairs": [[1, 12]]}],
+        [{"k": "ruler", "unit": "in", "start": 0, "end": 3, "length": 12, "object": "stick"}, {"k": "cube"}, {"k": "numberline", "from": 0, "to": 4, "step": 1, "labels": "all", "marks": [3]}],
+        [{"k": "convert", "pair": "ft-in", "rows": [1, 2]}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "ft"}, "bottom": {"from": 0, "to": 24, "step": 12, "label": "in"}, "pairs": [[1, 12], [2, 24]]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 12], "unit": "inches", "answer": 24}],
+        [{"k": "convert", "pair": "yd-ft", "rows": [1, 2]}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "yd"}, "bottom": {"from": 0, "to": 6, "step": 3, "label": "ft"}, "pairs": [[1, 3], [2, 6]]}],
+        [{"k": "ruler", "unit": "in", "start": 0, "end": 12, "length": 12, "object": "ribbon"}, {"k": "convert", "pair": "ft-in", "rows": [1]}, {"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "ft"}, "bottom": {"from": 0, "to": 12, "step": 12, "label": "in"}, "pairs": [[1, 12]]}],
+        [{"k": "convert", "pair": "yd-ft", "rows": [1]}, {"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "yd"}, "bottom": {"from": 0, "to": 3, "step": 3, "label": "ft"}, "pairs": [[1, 3]]}],
+    ],
+    "exit": [
+        [{"k": "ruler", "unit": "in", "start": 0, "end": 5, "length": 12, "object": "stick"}, {"k": "cube"}, {"k": "numberline", "from": 0, "to": 6, "step": 1, "labels": "all", "marks": [5]}],
+        [{"k": "ruler", "unit": "in", "start": 0, "end": 6, "length": 12, "object": "pencil"}, {"k": "numberline", "from": 0, "to": 6, "step": 1, "labels": "all", "jumps": [[0, 6, "6 in"]]}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}, {"k": "dots"}),
+        ({"k": "equalgroups", "groups": 4, "each": 5, "total": "?", "answer": 20}, {"k": "array", "rows": 4, "cols": 5, "showTotal": True}),
+        ([{"k": "base10", "a": 346, "op": "show"}, {"k": "pvchart", "digits": 346}], {"k": "pvchart", "digits": 346}),
+        ([{"k": "base10", "a": 46, "b": 27, "op": "+"}, {"k": "pvchart", "digits": 46}], {"k": "bundles", "tens": 7, "ones": 3}),
+    ],
+    "prereq": [
+        ({"k": "ruler", "unit": "cm", "start": 0, "end": 4, "length": 10, "object": "crayon"}, {"k": "numberline", "from": 0, "to": 5, "step": 1, "labels": "all", "marks": [4]}),
+        ({"k": "ruler", "unit": "in", "start": 0, "end": 5, "length": 12, "object": "pencil"}, {"k": "numberline", "from": 0, "to": 7, "step": 1, "labels": "all", "marks": [5]}),
+        ({"k": "convert", "pair": "ft-in", "rows": [1, 2]}, [{"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "ft"}, "bottom": {"from": 0, "to": 24, "step": 12, "label": "in"}, "pairs": [[1, 12], [2, 24]]}, {"k": "convert", "pair": "ft-in", "rows": [1, 2]}]),
+    ],
+    "ido": [
+        ({"k": "unitmeasure", "mode": "length", "items": [{"name": "ribbon", "len": 8, "color": "red"}], "unit": "cubes", "units": True}, {"k": "cube"}),
+        ({"k": "ruler", "unit": "in", "start": 0, "end": 4, "length": 12, "object": "pencil"}, {"k": "numberline", "from": 0, "to": 5, "step": 1, "labels": "all", "marks": [4]}),
+        ({"k": "ruler", "unit": "cm", "start": 0, "end": 1, "length": 10, "object": "ribbon"}, {"k": "convert", "pair": "yd-ft", "rows": [1]}),
+    ],
+    "wedo": [
+        ({"k": "unitmeasure", "mode": "length", "items": [{"name": "ribbon", "len": 10, "color": "red"}], "unit": "cubes", "units": True}, {"k": "cube"}),
+        ({"k": "ruler", "unit": "in", "start": 0, "end": 6, "length": 12, "object": "crayon"}, {"k": "numberline", "from": 0, "to": 7, "step": 1, "labels": "all", "marks": [6]}),
+        ({"k": "convert", "pair": "yd-ft", "rows": [1, 2, 3]}, [{"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "yd"}, "bottom": {"from": 0, "to": 9, "step": 3, "label": "ft"}, "pairs": [[1, 3], [2, 6], [3, 9]]}, {"k": "convert", "pair": "yd-ft", "rows": [1, 2, 3]}]),
+        ({"k": "ruler", "unit": "in", "start": 0, "end": 10, "length": 12, "object": "stick"}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "jumps": [[0, 10, "10 in"]]}),
+    ],
+    "youdo": [
+        ({"k": "ruler", "unit": "in", "start": 0, "end": 2, "length": 12, "object": "crayon"}, {"k": "numberline", "from": 0, "to": 3, "step": 1, "labels": "all", "marks": [2]}),
+        ({"k": "unitmeasure", "mode": "length", "items": [{"name": "ribbon", "len": 6, "color": "red"}], "unit": "cubes", "units": True}, {"k": "cube"}),
+        ({"k": "ruler", "unit": "in", "start": 0, "end": 12, "length": 12, "object": "stick"}, {"k": "convert", "pair": "ft-in", "rows": [1]}),
+        ({"k": "ruler", "unit": "in", "start": 0, "end": 3, "length": 12, "object": "stick"}, {"k": "numberline", "from": 0, "to": 4, "step": 1, "labels": "all", "marks": [3]}),
+        ({"k": "convert", "pair": "ft-in", "rows": [1, 2]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 12], "unit": "inches", "answer": 24}),
+        ({"k": "convert", "pair": "yd-ft", "rows": [1, 2]}, [{"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "yd"}, "bottom": {"from": 0, "to": 6, "step": 3, "label": "ft"}, "pairs": [[1, 3], [2, 6]]}, {"k": "convert", "pair": "yd-ft", "rows": [1, 2]}]),
+        ({"k": "ruler", "unit": "in", "start": 0, "end": 12, "length": 12, "object": "ribbon"}, {"k": "convert", "pair": "ft-in", "rows": [1]}),
+        ({"k": "convert", "pair": "yd-ft", "rows": [1]}, [{"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "yd"}, "bottom": {"from": 0, "to": 3, "step": 3, "label": "ft"}, "pairs": [[1, 3]]}, {"k": "convert", "pair": "yd-ft", "rows": [1]}]),
+    ],
+    "exit": [
+        ({"k": "ruler", "unit": "in", "start": 0, "end": 5, "length": 12, "object": "stick"}, {"k": "numberline", "from": 0, "to": 6, "step": 1, "labels": "all", "marks": [5]}),
+        ({"k": "ruler", "unit": "in", "start": 0, "end": 6, "length": 12, "object": "pencil"}, {"k": "numberline", "from": 0, "to": 6, "step": 1, "labels": "all", "jumps": [[0, 6, "6 in"]]}),
+    ],
+})

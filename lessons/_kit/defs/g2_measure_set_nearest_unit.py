@@ -294,3 +294,84 @@ warm(L, [
         ["Draw 5 sticks and 2 dots.", "Cross out 1 stick, draw 10 dots. Cross out 2 sticks and 8 dots."], "“Not enough ones: exchange a ten.”",
         [BUN(52), COL("-", 52, 28)])),
 ])
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The ruler first, then the number line (nearest whole unit), then units laid end to end.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "coins", "coins": [10, 10, 5, 5]}, {"k": "numberline", "from": 0, "to": 30, "step": 5, "labels": "all", "marks": [10, 20, 25, 30]}],
+        [{"k": "shapes2d", "shapes": ["pentagon"], "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[2, 0], [4, 1], [3, 3], [1, 3], [0, 1]]], "show": ["sides"]}, {"k": "dots"}],
+        [{"k": "equalgroups", "groups": 6, "each": 5, "total": "?", "answer": 30}, {"k": "array", "rows": 6, "cols": 5, "showTotal": True}, {"k": "numberline", "from": 0, "to": 30, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"]]}],
+        [{"k": "column", "op": "-", "a": 52, "b": 28}, {"k": "bundles", "tens": 5, "ones": 2}, {"k": "base10", "a": 52, "b": 28, "op": "-"}],
+    ],
+    "prereq": [
+        [{"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 4, "object": "pencil"}, {"k": "numberline", "from": 0, "to": 5, "step": 1, "labels": "all", "marks": [4]}, {"k": "estimateline", "from": 0, "to": 5, "n": 4, "half": True, "ticks": "none"}],
+        [{"k": "numberline", "from": 3, "to": 4, "step": 1, "labels": "all", "marks": []}, {"k": "estimateline", "from": 3, "to": 4, "n": 3, "half": True, "ticks": "none"}],
+        [{"k": "ruler", "unit": "in", "length": 10, "start": 0, "end": 8, "object": "ribbon"}, {"k": "numberline", "from": 0, "to": 8, "step": 1, "labels": "all", "marks": [5, 8]}, {"k": "estimateline", "from": 0, "to": 8, "n": 5, "half": True, "ticks": "none"}],
+    ],
+    "ido": [
+        [{"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 5.25, "object": "pencil"}, {"k": "numberline", "from": 0, "to": 7, "step": 1, "labels": "all", "marks": [5]}, {"k": "estimateline", "from": 0, "to": 7, "n": 5, "half": True, "ticks": "none"}],
+        [{"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 7.8, "object": "crayon"}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [8]}, {"k": "estimateline", "from": 0, "to": 10, "n": 8, "half": True, "ticks": "none"}],
+        [{"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 3.0, "object": "ribbon"}, {"k": "numberline", "from": 0, "to": 7, "step": 1, "labels": "all", "marks": [3, 6, 2]}, {"k": "estimateline", "from": 0, "to": 7, "n": 3, "half": True, "ticks": "none"}],
+    ],
+    "wedo": [
+        [{"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 4.75, "object": "marker"}, {"k": "numberline", "from": 0, "to": 6, "step": 1, "labels": "all", "marks": [5]}, {"k": "estimateline", "from": 0, "to": 6, "n": 5, "half": True, "ticks": "none"}],
+        [{"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 9.2, "object": "ribbon"}, {"k": "numberline", "from": 0, "to": 11, "step": 1, "labels": "all", "marks": [9]}, {"k": "estimateline", "from": 0, "to": 11, "n": 9, "half": True, "ticks": "none"}],
+        [{"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 4.1, "object": "ribbon"}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [4, 7, 8]}, {"k": "estimateline", "from": 0, "to": 10, "n": 4, "half": True, "ticks": "none"}],
+        [{"k": "ruler", "unit": "in", "length": 7, "start": 0, "end": 5.25, "object": "pencil"}, {"k": "numberline", "from": 5, "to": 6, "step": 1, "labels": "all", "marks": [5]}, {"k": "estimateline", "from": 5, "to": 6, "n": 5, "half": True, "ticks": "none"}],
+    ],
+    "youdo": [
+        [{"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 3.0, "object": "crayon"}, {"k": "numberline", "from": 0, "to": 5, "step": 1, "labels": "all", "marks": [3]}, {"k": "estimateline", "from": 0, "to": 5, "n": 3, "half": True, "ticks": "none"}],
+        [{"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 6.2, "object": "stick"}, {"k": "numberline", "from": 0, "to": 8, "step": 1, "labels": "all", "marks": [6]}, {"k": "estimateline", "from": 0, "to": 8, "n": 6, "half": True, "ticks": "none"}],
+        [{"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 5.0, "object": "straw"}, {"k": "numberline", "from": 0, "to": 6, "step": 1, "labels": "all", "marks": [5]}, {"k": "estimateline", "from": 0, "to": 6, "n": 5, "half": True, "ticks": "none"}],
+        [{"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 2.75, "object": "ribbon"}, {"k": "numberline", "from": 0, "to": 6, "step": 1, "labels": "all", "marks": [3, 5, 4]}, {"k": "estimateline", "from": 0, "to": 6, "n": 3, "half": True, "ticks": "none"}],
+        [{"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 7.2, "object": "stick"}, {"k": "numberline", "from": 0, "to": 9, "step": 1, "labels": "all", "marks": [7]}, {"k": "estimateline", "from": 0, "to": 9, "n": 7, "half": True, "ticks": "none"}],
+        [{"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 3.2, "object": "ribbon"}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [3, 9, 7]}, {"k": "estimateline", "from": 0, "to": 10, "n": 3, "half": True, "ticks": "none"}],
+        [{"k": "ruler", "unit": "in", "length": 12, "start": 2, "end": 6.0, "object": "pencil"}, {"k": "numberline", "from": 0, "to": 7, "step": 1, "labels": "all", "jumps": [[2, 3, ""], [3, 4, ""], [4, 5, ""], [5, 6, ""]]}, {"k": "estimateline", "from": 6, "to": 7, "n": 6, "half": True, "ticks": "none"}],
+        [{"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 4.75, "object": "ribbon"}, {"k": "numberline", "from": 0, "to": 6, "step": 1, "labels": "all", "marks": [4, 5]}, {"k": "estimateline", "from": 0, "to": 6, "n": 4, "half": True, "ticks": "none"}],
+    ],
+    "exit": [
+        [{"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 6.25, "object": "ribbon"}, {"k": "numberline", "from": 0, "to": 8, "step": 1, "labels": "all", "marks": [6]}, {"k": "estimateline", "from": 0, "to": 8, "n": 6, "half": True, "ticks": "none"}],
+        [{"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 8.8, "object": "crayon"}, {"k": "numberline", "from": 0, "to": 11, "step": 1, "labels": "all", "marks": [9]}, {"k": "estimateline", "from": 0, "to": 11, "n": 9, "half": True, "ticks": "none"}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "coins", "coins": [10, 10, 5, 5]}, {"k": "numberline", "from": 0, "to": 30, "step": 5, "labels": "all", "marks": [10, 20, 25, 30]}),
+        ({"k": "shapes2d", "shapes": ["pentagon"], "show": ["sides"]}, {"k": "dots"}),
+        ({"k": "equalgroups", "groups": 6, "each": 5, "total": "?", "answer": 30}, {"k": "array", "rows": 6, "cols": 5, "showTotal": True}),
+        ([{"k": "base10", "a": 52, "b": 28, "op": "-"}, {"k": "pvchart", "digits": 52}], {"k": "bundles", "tens": 5, "ones": 2}),
+    ],
+    "prereq": [
+        ({"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 4, "object": "pencil"}, {"k": "numberline", "from": 0, "to": 5, "step": 1, "labels": "all", "marks": [4]}),
+        ({"k": "numberline", "from": 3, "to": 4, "step": 1, "labels": "all", "marks": []}, [{"k": "estimateline", "from": 3, "to": 4, "n": 3, "half": True, "ticks": "none"}, {"k": "numberline", "from": 3, "to": 4, "step": 1, "labels": "all", "marks": []}]),
+        ({"k": "ruler", "unit": "in", "length": 10, "start": 0, "end": 8, "object": "ribbon"}, {"k": "numberline", "from": 0, "to": 8, "step": 1, "labels": "all", "marks": [5, 8]}),
+    ],
+    "ido": [
+        ({"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 5.25, "object": "pencil"}, {"k": "numberline", "from": 0, "to": 7, "step": 1, "labels": "all", "marks": [5]}),
+        ({"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 7.8, "object": "crayon"}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [8]}),
+        ({"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 3.0, "object": "ribbon"}, {"k": "numberline", "from": 0, "to": 7, "step": 1, "labels": "all", "marks": [3, 6, 2]}),
+    ],
+    "wedo": [
+        ({"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 4.75, "object": "marker"}, {"k": "numberline", "from": 0, "to": 6, "step": 1, "labels": "all", "marks": [5]}),
+        ({"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 9.2, "object": "ribbon"}, {"k": "numberline", "from": 0, "to": 11, "step": 1, "labels": "all", "marks": [9]}),
+        ({"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 4.1, "object": "ribbon"}, {"k": "numberline", "from": 0, "to": 9, "step": 1, "labels": "all", "marks": [4, 7, 8]}),
+        ({"k": "ruler", "unit": "in", "length": 7, "start": 0, "end": 5.25, "object": "pencil"}, {"k": "numberline", "from": 5, "to": 6, "step": 1, "labels": "all", "marks": [5]}),
+    ],
+    "youdo": [
+        ({"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 3.0, "object": "crayon"}, {"k": "numberline", "from": 0, "to": 5, "step": 1, "labels": "all", "marks": [3]}),
+        ({"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 6.2, "object": "stick"}, {"k": "numberline", "from": 0, "to": 8, "step": 1, "labels": "all", "marks": [6]}),
+        ({"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 5.0, "object": "straw"}, {"k": "numberline", "from": 0, "to": 6, "step": 1, "labels": "all", "marks": [5]}),
+        ({"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 2.75, "object": "ribbon"}, {"k": "numberline", "from": 0, "to": 6, "step": 1, "labels": "all", "marks": [3, 5, 4]}),
+        ({"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 7.2, "object": "stick"}, {"k": "numberline", "from": 0, "to": 9, "step": 1, "labels": "all", "marks": [7]}),
+        ({"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 3.2, "object": "ribbon"}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [3, 9, 7]}),
+        ({"k": "ruler", "unit": "in", "length": 12, "start": 2, "end": 6.0, "object": "pencil"}, {"k": "numberline", "from": 0, "to": 7, "step": 1, "labels": "all", "jumps": [[2, 3, ""], [3, 4, ""], [4, 5, ""], [5, 6, ""]]}),
+        ({"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 4.75, "object": "ribbon"}, {"k": "numberline", "from": 0, "to": 6, "step": 1, "labels": "all", "marks": [4, 5]}),
+    ],
+    "exit": [
+        ({"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 6.25, "object": "ribbon"}, {"k": "numberline", "from": 0, "to": 8, "step": 1, "labels": "all", "marks": [6]}),
+        ({"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 8.8, "object": "crayon"}, {"k": "numberline", "from": 0, "to": 11, "step": 1, "labels": "all", "marks": [9]}),
+    ],
+})

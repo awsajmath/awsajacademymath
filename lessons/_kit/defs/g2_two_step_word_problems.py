@@ -463,3 +463,78 @@ L["warm4_guides"] = [
          support=_S(["Fold a paper rectangle in half, then in half again.", "Open it: 4 equal parts."], ["Draw a rectangle. Split it into 4 equal parts."], "“4 equal parts are quarters.”",
                     [{"k": "fractionbar", "den": 4, "shaded": 0}, {"k": "fractionbar", "den": 3, "shaded": 0}])),
 ]
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The bar model of both steps first, then the bar builder, then the column method.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "equalgroups", "groups": 6, "each": 2, "total": 12}, {"k": "array", "rows": 6, "cols": 2}, {"k": "numberline", "from": 0, "to": 12, "step": 2, "labels": "all", "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"], [10, 12, "+2"]]}],
+        [{"k": "hundred", "shade": [46, 56]}, {"k": "bundles", "tens": 5, "ones": 6}, {"k": "numberline", "from": 40, "to": 60, "step": 1, "labels": [46, 56], "jumps": [[46, 56, "+10"]]}],
+        [{"k": "coins", "coins": [50, 10, 10, 5]}, {"k": "numberline", "from": 50, "to": 75, "step": 5, "labels": [50, 60, 70, 75], "jumps": [[50, 60, "+10"], [60, 70, "+10"], [70, 75, "+5"]]}],
+        [{"k": "fractionbar", "den": 4, "shaded": 0}, {"k": "partition", "shape": "rectangle", "parts": 4, "shade": 0}, {"k": "fractioncircles", "den": 4, "shaded": 0}],
+    ],
+    "prereq": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [40, 25], "unit": ""}, {"k": "barbuilder", "story": "The parts are 40 and 25. What is the whole?", "target": {"mode": "partwhole", "whole": "?", "parts": [40, 25], "unit": ""}}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}, {"k": "barbuilder", "story": "How many are left? Add or subtract?", "target": {"mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}}],
+        [{"k": "numberline", "from": 30, "to": 80, "step": 10, "labels": "all", "jumps": [[70, 60, "−10"], [60, 50, "−10"], [50, 40, "−10"]]}, {"k": "pvchart", "digits": 70}],
+    ],
+    "ido": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [28, 15], "unit": "children"}, {"k": "barbuilder", "story": "28 children are on a bus. 15 get on. Then 9 get off. How many are on the bus now?", "target": {"mode": "partwhole", "whole": "?", "parts": [28, 15], "unit": "children"}}, {"k": "column", "op": "+", "a": 28, "b": 15, "mode": "steps"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [15, 20], "unit": "dirhams"}, {"k": "barbuilder", "story": "Mia has 50 dirhams. Mia buys a pencil for 15 dirhams and an eraser for 20 dirhams. How many dirhams are left?", "target": {"mode": "partwhole", "whole": "?", "parts": [15, 20], "unit": "dirhams"}}, {"k": "numberline", "from": 25, "to": 50, "step": 5, "labels": [25, 50], "jumps": [[25, 50, "+25"]]}],
+    ],
+    "wedo": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": 45, "parts": [18, 12, "?"], "unit": "apples"}, {"k": "barbuilder", "story": "A shop has 45 apples. It sells 18 in the morning and 12 in the afternoon. How many are left?", "target": {"mode": "partwhole", "whole": 45, "parts": [18, 12, "?"], "unit": "apples"}}, {"k": "column", "op": "-", "a": 45, "b": 18, "mode": "steps"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [32, 26], "unit": "beads"}, {"k": "barbuilder", "story": "There are 32 red and 26 blue beads. Kim uses 20 beads. How many beads are left?", "target": {"mode": "partwhole", "whole": "?", "parts": [32, 26], "unit": "beads"}}, {"k": "column", "op": "+", "a": 32, "b": 26, "mode": "steps"}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Ben", "value": 24}, {"label": "Sam", "value": 37}], "diff": "?", "unit": "cards"}, {"k": "barbuilder", "story": "Ben has 24 cards. Sam has 13 more than Ben. How many cards do they have altogether? Use the bars.", "target": {"mode": "compare", "bars": [{"label": "Ben", "value": 24}, {"label": "Sam", "value": 37}], "diff": "?", "unit": "cards"}}, {"k": "column", "op": "+", "a": 24, "b": 37, "mode": "steps"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [36, 17], "answer": 53}, {"k": "column", "op": "+", "a": 36, "b": 17, "mode": "steps"}, {"k": "numberline", "from": 36, "to": 53, "step": 1, "labels": [36, 46, 53], "jumps": [[36, 46, "+10"], [46, 53, "+7"]]}],
+    ],
+    "youdo": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [21, 14], "unit": "children"}, {"k": "barbuilder", "story": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?", "target": {"mode": "partwhole", "whole": "?", "parts": [21, 14], "unit": "children"}}, {"k": "column", "op": "+", "a": 21, "b": 14, "mode": "steps"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [30, 20], "unit": "hats"}, {"k": "barbuilder", "story": "A shop has 30 hats. It gets 20 more. Then it sells 15. Circle the operations for step 1 and step 2.", "target": {"mode": "partwhole", "whole": "?", "parts": [30, 20], "unit": "hats"}}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Tom", "value": 18}, {"label": "Kim", "value": 27}], "diff": "?", "unit": "marbles"}, {"k": "barbuilder", "story": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?", "target": {"mode": "compare", "bars": [{"label": "Tom", "value": 18}, {"label": "Kim", "value": 27}], "diff": "?", "unit": "marbles"}}, {"k": "column", "op": "+", "a": 18, "b": 27, "mode": "steps"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 62, "parts": [25, "?"], "answer": 37}, {"k": "column", "op": "-", "a": 62, "b": 25, "mode": "steps"}, {"k": "numberline", "from": 37, "to": 62, "step": 1, "labels": [37, 42, 62], "jumps": [[62, 42, "−20"], [42, 37, "−5"]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [38, 27, "?"], "unit": "seats"}, {"k": "barbuilder", "story": "A hall has 90 seats. 38 children and 27 adults sit down. How many seats are empty?", "target": {"mode": "partwhole", "whole": 90, "parts": [38, 27, "?"], "unit": "seats"}}, {"k": "column", "op": "+", "a": 38, "b": 27, "mode": "steps"}],
+        [{"k": "numberline", "from": 40, "to": 65, "step": 1, "labels": "ends", "open": True, "jumps": [[41, 61, "+20"], [61, 45, "−16"]]}, {"k": "pvchart", "digits": 41}],
+    ],
+    "exit": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": 46, "parts": [18, "?"], "answer": 28}, {"k": "column", "op": "-", "a": 46, "b": 18, "mode": "steps"}, {"k": "numberline", "from": 28, "to": 46, "step": 1, "labels": [28, 36, 46], "jumps": [[46, 36, "−10"], [36, 28, "−8"]]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Sara", "value": 34}, {"label": "Amy", "value": 49}], "diff": "?", "unit": "beads"}, {"k": "barbuilder", "story": "Sara has 34 beads. Amy has 15 more than Sara. How many beads do they have altogether?", "target": {"mode": "compare", "bars": [{"label": "Sara", "value": 34}, {"label": "Amy", "value": 49}], "diff": "?", "unit": "beads"}}, {"k": "column", "op": "+", "a": 34, "b": 49, "mode": "steps"}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "equalgroups", "groups": 6, "each": 2, "total": 12}, {"k": "array", "rows": 6, "cols": 2}),
+        ([{"k": "base10", "a": 56, "op": "show"}, {"k": "bundles", "tens": 5, "ones": 6}], {"k": "hundred", "shade": [46, 56]}),
+        ({"k": "coins", "coins": [50, 10, 10, 5]}, {"k": "numberline", "from": 50, "to": 75, "step": 5, "labels": [50, 60, 70, 75], "jumps": [[50, 60, "+10"], [60, 70, "+10"], [70, 75, "+5"]]}),
+        ([{"k": "paperfold", "shape": "strip", "parts": 4, "shade": 0, "line": True}, {"k": "fractioncircles", "den": 4, "shaded": 0}], {"k": "fractionbar", "den": 4, "shaded": 0}),
+    ],
+    "prereq": [
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [40, 25], "unit": ""}, [{"k": "barbuilder", "story": "The parts are 40 and 25. What is the whole?", "target": {"mode": "partwhole", "whole": "?", "parts": [40, 25], "unit": ""}}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [40, 25], "unit": ""}]),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}, [{"k": "barbuilder", "story": "How many are left? Add or subtract?", "target": {"mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}}, {"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}]),
+        ({"k": "numberline", "from": 30, "to": 80, "step": 10, "labels": "all", "jumps": [[70, 60, "−10"], [60, 50, "−10"], [50, 40, "−10"]]}, {"k": "numberline", "from": 30, "to": 80, "step": 10, "labels": "all", "jumps": [[70, 60, "−10"], [60, 50, "−10"], [50, 40, "−10"]]}),
+    ],
+    "ido": [
+        ({"k": "column", "op": "+", "a": 28, "b": 15, "mode": "steps"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [28, 15], "unit": "children"}),
+        ({"k": "coins", "coins": [25, 25], "price": "50 dh"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [15, 20], "unit": "dirhams"}),
+    ],
+    "wedo": [
+        ({"k": "column", "op": "-", "a": 45, "b": 18, "mode": "steps"}, {"k": "barmodel", "mode": "partwhole", "whole": 45, "parts": [18, 12, "?"], "unit": "apples"}),
+        ({"k": "column", "op": "+", "a": 32, "b": 26, "mode": "steps"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [32, 26], "unit": "beads"}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Ben", "value": 24}, {"label": "Sam", "value": 37}], "diff": "?", "unit": "cards"}, {"k": "column", "op": "+", "a": 24, "b": 37, "mode": "steps"}),
+        ({"k": "column", "op": "+", "a": 36, "b": 17, "mode": "steps"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [36, 17], "answer": 53}),
+    ],
+    "youdo": [
+        ({"k": "column", "op": "+", "a": 21, "b": 14, "mode": "steps"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [21, 14], "unit": "children"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [30, 20], "unit": "hats"}, [{"k": "barbuilder", "story": "A shop has 30 hats. It gets 20 more. Then it sells 15. Circle the operations for step 1 and step 2.", "target": {"mode": "partwhole", "whole": "?", "parts": [30, 20], "unit": "hats"}}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [30, 20], "unit": "hats"}]),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Tom", "value": 18}, {"label": "Kim", "value": 27}], "diff": "?", "unit": "marbles"}, {"k": "column", "op": "+", "a": 18, "b": 27, "mode": "steps"}),
+        ({"k": "column", "op": "-", "a": 62, "b": 25, "mode": "steps"}, {"k": "barmodel", "mode": "partwhole", "whole": 62, "parts": [25, "?"], "answer": 37}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [38, 27, "?"], "unit": "seats"}, {"k": "column", "op": "+", "a": 38, "b": 27, "mode": "steps"}),
+        ({"k": "numberline", "from": 40, "to": 65, "step": 1, "labels": "ends", "open": True, "jumps": [[41, 61, "+20"], [61, 45, "−16"]]}, {"k": "numberline", "from": 40, "to": 65, "step": 1, "labels": "ends", "open": True, "jumps": [[41, 61, "+20"], [61, 45, "−16"]]}),
+    ],
+    "exit": [
+        ({"k": "column", "op": "-", "a": 46, "b": 18, "mode": "steps"}, {"k": "barmodel", "mode": "partwhole", "whole": 46, "parts": [18, "?"], "answer": 28}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Sara", "value": 34}, {"label": "Amy", "value": 49}], "diff": "?", "unit": "beads"}, {"k": "column", "op": "+", "a": 34, "b": 49, "mode": "steps"}),
+    ],
+})

@@ -249,3 +249,80 @@ L["warm4_guides"] = [
          support=dict(concrete=["Make 28 and 46 with base 10.", "Join the cubes: 14. Swap 10 for 1 rod.", "Count: 74."], visual=["Draw a number line from 28.", "Jump 40, then 2, then 4."], say="“Tens first. Then make the next ten.”",
                       tools=[{"k": "numberline", "from": 25, "to": 80, "step": 5, "labels": "all", "jumps": [[28, 68, "+40"], [68, 70, "+2"], [70, 74, "+4"]]}])),
 ]
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Turns first, then the angle maker, then the clock hand turning.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "equalgroups", "groups": 4, "each": 5}, {"k": "numberline", "from": 0, "to": 25, "step": 5, "labels": "all", "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"]]}, {"k": "array", "rows": 4, "cols": 5}],
+        [{"k": "clock", "time": "3:00"}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "marks": [3]}],
+        [{"k": "numberline", "from": 30, "to": 70, "step": 5, "labels": "all", "jumps": [[70, 40, "−30"], [40, 35, "−5"]]}, {"k": "bundles", "tens": 7, "ones": 0}, {"k": "base10", "a": 70, "b": 35, "op": "-"}],
+        [{"k": "column", "op": "+", "a": 28, "b": 46}, {"k": "numberline", "from": 25, "to": 80, "step": 5, "labels": "all", "jumps": [[28, 68, "+40"], [68, 70, "+2"], [70, 74, "+4"]]}, {"k": "base10", "a": 28, "b": 46, "op": "+"}],
+    ],
+    "prereq": [
+        [{"k": "numberline", "from": 0, "to": 60, "step": 5}, {"k": "hundred", "multiples": 5}],
+        [{"k": "counters", "n": 8}, {"k": "barmodel", "mode": "share", "total": 8, "groups": 2, "each": "?"}],
+        [{"k": "fractioncircles", "den": 4, "shaded": 4}, {"k": "fractionbar", "den": 4, "shaded": 4}],
+    ],
+    "ido": [
+        [{"k": "turns", "start": "up", "turn": 1, "dir": "clockwise"}, {"k": "angle", "deg": 90}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+        [{"k": "turns", "start": "up", "turn": 1, "dir": "counterclockwise"}, {"k": "angle", "deg": 90}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+    ],
+    "wedo": [
+        [{"k": "turns", "start": "up", "turn": 2, "dir": "clockwise"}, {"k": "angle", "deg": 180}, {"k": "fractioncircles", "den": 4, "shaded": 2}],
+        [{"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "angle", "deg": 90}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+        [{"k": "turns", "start": "up", "turn": 2, "dir": "clockwise"}, {"k": "angle", "deg": 180}, {"k": "fractioncircles", "den": 4, "shaded": 2}],
+    ],
+    "youdo": [
+        [{"k": "turns", "start": "up", "turn": 1, "dir": "clockwise"}, {"k": "angle", "deg": 90}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+        [{"k": "turns", "start": "right", "turn": 2, "dir": "clockwise"}, {"k": "angle", "deg": 180}, {"k": "fractioncircles", "den": 4, "shaded": 2}],
+        [{"k": "turns", "start": "right", "turn": 1, "dir": "clockwise"}, {"k": "angle", "deg": 90}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+        [{"k": "turns", "start": "up", "turn": 3, "dir": "counterclockwise"}, {"k": "fractioncircles", "den": 4, "shaded": 3}],
+        [{"k": "turns", "start": "up", "turn": "half", "dir": "clockwise"}, {"k": "angle", "deg": 180}, {"k": "fractioncircles", "den": 4, "shaded": 2}],
+        [{"k": "turns", "start": "up", "turn": 4, "dir": "clockwise"}, {"k": "angle", "deg": 180}, {"k": "fractioncircles", "den": 4, "shaded": 4}],
+        [{"k": "turns", "start": "left", "turn": 1, "dir": "clockwise"}, {"k": "angle", "deg": 90}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+        [{"k": "turns", "start": "up", "turn": 3, "dir": "clockwise"}, {"k": "fractioncircles", "den": 4, "shaded": 3}],
+    ],
+    "exit": [
+        [{"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "end": True, "around": ["N", "E", "S", "W"]}, {"k": "angle", "deg": 90}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+        [{"k": "angle", "deg": 270}, {"k": "fractioncircles", "den": 4, "shaded": 3}, {"k": "clock", "time": "12:45"}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "equalgroups", "groups": 4, "each": 5}, {"k": "numberline", "from": 0, "to": 25, "step": 5, "labels": "all", "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"]]}),
+        ({"k": "clock", "time": "3:00"}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "marks": [3]}),
+        ([{"k": "base10", "a": 70, "b": 35, "op": "-"}, {"k": "bundles", "tens": 7, "ones": 0}], {"k": "numberline", "from": 30, "to": 70, "step": 5, "labels": "all", "jumps": [[70, 40, "−30"], [40, 35, "−5"]]}),
+        ([{"k": "base10", "a": 28, "b": 46, "op": "+"}, {"k": "bundles", "tens": 2, "ones": 8}], {"k": "numberline", "from": 25, "to": 80, "step": 5, "labels": "all", "jumps": [[28, 68, "+40"], [68, 70, "+2"], [70, 74, "+4"]]}),
+    ],
+    "prereq": [
+        ({"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "jumps": [[15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"]]}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "jumps": [[15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"]]}),
+        ([{"k": "sharemat", "total": 8, "groups": 2, "mode": "share", "pairs": True}, {"k": "counters", "n": 8}], {"k": "barmodel", "mode": "share", "total": 8, "groups": 2, "each": "?"}),
+        ([{"k": "paperfold", "shape": "strip", "parts": 4, "shade": 4, "line": True}, {"k": "fractioncircles", "den": 4, "shaded": 4}], {"k": "fractionbar", "den": 4, "shaded": 4}),
+    ],
+    "ido": [
+        ({"k": "turns", "start": "up", "turn": 1, "dir": "clockwise"}, {"k": "angle", "deg": 90}),
+        ({"k": "turns", "start": "up", "turn": 1, "dir": "counterclockwise"}, {"k": "angle", "deg": 90}),
+    ],
+    "wedo": [
+        ({"k": "turns", "start": "up", "turn": 2, "dir": "clockwise"}, {"k": "angle", "deg": 180}),
+        ({"k": "clock", "time": "12:15"}, {"k": "angle", "deg": 90}),
+        ({"k": "turns", "start": "up", "turn": 2, "dir": "clockwise"}, {"k": "angle", "deg": 180}),
+    ],
+    "youdo": [
+        ({"k": "turns", "start": "up", "turn": 1, "dir": "clockwise"}, {"k": "angle", "deg": 90}),
+        ({"k": "turns", "start": "right", "turn": 2, "dir": "clockwise"}, {"k": "angle", "deg": 180}),
+        ({"k": "turns", "start": "right", "turn": 1, "dir": "clockwise"}, {"k": "angle", "deg": 90}),
+        ({"k": "turns", "start": "up", "turn": 3, "dir": "counterclockwise"}, {"k": "fractioncircles", "den": 4, "shaded": 3}),
+        ({"k": "clock", "time": "12:30"}, {"k": "angle", "deg": 180}),
+        ({"k": "turns", "start": "up", "turn": 4, "dir": "clockwise"}, {"k": "angle", "deg": 180}),
+        ({"k": "turns", "start": "left", "turn": 1, "dir": "clockwise"}, {"k": "angle", "deg": 90}),
+        ({"k": "turns", "start": "up", "turn": 3, "dir": "clockwise"}, {"k": "fractioncircles", "den": 4, "shaded": 3}),
+    ],
+    "exit": [
+        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "end": True, "around": ["N", "E", "S", "W"]}, {"k": "angle", "deg": 90}),
+        ({"k": "clock", "time": "12:45"}, {"k": "angle", "deg": 270}),
+    ],
+})

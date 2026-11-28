@@ -272,3 +272,84 @@ L["warm4_guides"] = [
 ]
 
 finish(L)
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The unit table first, then a double number line (days and hours), then the clock or bar.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "equalgroups", "groups": 4, "each": 5, "total": 20}, {"k": "array", "rows": 4, "cols": 5}, {"k": "numberline", "from": 0, "to": 20, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"]]}],
+        [{"k": "clock", "time": "4:25"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [25], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"]]}],
+        [{"k": "column", "op": "+", "a": 63, "b": 28}, {"k": "numberline", "from": 60, "to": 100, "step": 5, "labels": "all", "jumps": [[63, 83, "+20"], [83, 91, "+8"]]}, {"k": "base10", "a": 63, "b": 28, "op": "+"}],
+        [{"k": "ruler", "unit": "cm", "length": 30}, {"k": "convert", "pair": "m-cm", "rows": [1, 2]}],
+    ],
+    "prereq": [
+        [{"k": "convert", "pair": "wk-d", "rows": [1]}, {"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "weeks"}, "bottom": {"from": 0, "to": 7, "step": 7, "label": "days"}, "pairs": [[1, 7]]}, {"k": "calendar", "month": "November", "highlight": [1, 2, 3, 4, 5, 6, 7]}],
+        [{"k": "clock", "time": "12:00"}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "marks": [12]}],
+        [{"k": "numberline", "from": 0, "to": 50, "step": 2, "labels": "all", "jumps": [[24, 44, "+20"], [44, 48, "+4"]]}, {"k": "grid", "cols": 10, "rows": 6}, {"k": "bundles", "tens": 4, "ones": 8}],
+    ],
+    "ido": [
+        [{"k": "convert", "pair": "d-h", "rows": [1]}, {"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "days"}, "bottom": {"from": 0, "to": 24, "step": 24, "label": "hours"}, "pairs": [[1, 24]]}, {"k": "clock", "time": "12:00"}],
+        [{"k": "convert", "pair": "d-h", "rows": [1, 2]}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "days"}, "bottom": {"from": 0, "to": 48, "step": 24, "label": "hours"}, "pairs": [[1, 24], [2, 48]]}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 24, "total": "?", "unit": "hours", "answer": 48}],
+        [{"k": "convert", "pair": "d-h", "rows": [1, 2]}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "days"}, "bottom": {"from": 0, "to": 48, "step": 24, "label": "hours"}, "pairs": [[1, 24], [2, 48]]}, {"k": "numberline", "from": 0, "to": 48, "step": 4, "labels": "all", "jumps": [[0, 24, "1 day"], [24, 48, "1 day"]]}],
+    ],
+    "wedo": [
+        [{"k": "convert", "pair": "d-h", "rows": [1, 2, 3]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "days"}, "bottom": {"from": 0, "to": 72, "step": 24, "label": "hours"}, "pairs": [[1, 24], [2, 48], [3, 72]]}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 24, "total": "?", "unit": "hours", "answer": 72}],
+        [{"k": "clock", "time": "12:00"}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "marks": [12]}],
+        [{"k": "convert", "pair": "d-h", "rows": [1]}, {"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "days"}, "bottom": {"from": 0, "to": 24, "step": 24, "label": "hours"}, "pairs": [[1, 24]]}, {"k": "clock", "time": "12:00"}],
+        [{"k": "clock", "time": "11:00"}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "marks": [11]}],
+    ],
+    "youdo": [
+        [{"k": "convert", "pair": "d-h", "rows": [1]}, {"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "days"}, "bottom": {"from": 0, "to": 24, "step": 24, "label": "hours"}, "pairs": [[1, 24]]}, {"k": "clock", "time": "12:00"}],
+        [{"k": "convert", "pair": "d-h", "rows": [1]}, {"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "days"}, "bottom": {"from": 0, "to": 24, "step": 24, "label": "hours"}, "pairs": [[1, 24]]}],
+        [{"k": "convert", "pair": "d-h", "rows": [1, 2]}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "days"}, "bottom": {"from": 0, "to": 48, "step": 24, "label": "hours"}, "pairs": [[1, 24], [2, 48]]}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 24, "total": "?", "unit": "hours", "answer": 48}],
+        [{"k": "convert", "pair": "d-h", "rows": [1, 2, 3]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "days"}, "bottom": {"from": 0, "to": 72, "step": 24, "label": "hours"}, "pairs": [[1, 24], [2, 48], [3, 72]]}, {"k": "numberline", "from": 0, "to": 72, "step": 4, "labels": "all", "jumps": [[0, 24, "1 day"], [24, 48, "1 day"], [48, 72, "1 day"]]}],
+        [{"k": "convert", "pair": "d-h", "rows": [1]}, {"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "days"}, "bottom": {"from": 0, "to": 24, "step": 24, "label": "hours"}, "pairs": [[1, 24]]}, {"k": "numberline", "from": 20, "to": 40, "step": 10, "labels": "ends", "marks": [30, 24]}],
+        [{"k": "convert", "pair": "d-h", "rows": [1]}, {"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "days"}, "bottom": {"from": 0, "to": 24, "step": 24, "label": "hours"}, "pairs": [[1, 24]]}],
+        [{"k": "convert", "pair": "d-h", "rows": [1, 2, 3, 4]}, {"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "days"}, "bottom": {"from": 0, "to": 96, "step": 24, "label": "hours"}, "pairs": [[1, 24], [2, 48], [3, 72], [4, 96]]}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 6, "total": "?", "unit": "hours", "answer": 24}],
+        [{"k": "convert", "pair": "d-h", "rows": [1, 2]}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "days"}, "bottom": {"from": 0, "to": 48, "step": 24, "label": "hours"}, "pairs": [[1, 24], [2, 48]]}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 24, "total": "?", "unit": "hours", "answer": 48}],
+    ],
+    "exit": [
+        [{"k": "convert", "pair": "d-h", "rows": [1]}, {"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "days"}, "bottom": {"from": 0, "to": 24, "step": 24, "label": "hours"}, "pairs": [[1, 24]]}],
+        [{"k": "convert", "pair": "d-h", "rows": [1, 2, 3, 4]}, {"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "days"}, "bottom": {"from": 0, "to": 96, "step": 24, "label": "hours"}, "pairs": [[1, 24], [2, 48], [3, 72], [4, 96]]}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 24, "total": "?", "unit": "hours", "answer": 96}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "equalgroups", "groups": 4, "each": 5, "total": 20}, {"k": "array", "rows": 4, "cols": 5}),
+        ({"k": "clock", "time": "4:25"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [25], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"]]}),
+        ([{"k": "base10", "a": 63, "b": 28, "op": "+"}, {"k": "bundles", "tens": 6, "ones": 3}], {"k": "numberline", "from": 60, "to": 100, "step": 5, "labels": "all", "jumps": [[63, 83, "+20"], [83, 91, "+8"]]}),
+        ({"k": "ruler", "unit": "cm", "length": 30}, {"k": "convert", "pair": "m-cm", "rows": [1, 2]}),
+    ],
+    "prereq": [
+        ({"k": "calendar", "month": "November", "highlight": [1, 2, 3, 4, 5, 6, 7]}, {"k": "convert", "pair": "wk-d", "rows": [1]}),
+        ({"k": "clock", "time": "12:00"}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "marks": [12]}),
+        ({"k": "bundles", "tens": 4, "ones": 8}, {"k": "numberline", "from": 0, "to": 50, "step": 2, "labels": "all", "jumps": [[24, 44, "+20"], [44, 48, "+4"]]}),
+    ],
+    "ido": [
+        ({"k": "clock", "time": "12:00"}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "marks": [12]}),
+        ({"k": "barmodel", "mode": "equal", "groups": 2, "each": 24, "total": "?", "unit": "hours", "answer": 48}, {"k": "convert", "pair": "d-h", "rows": [1, 2]}),
+        ({"k": "numberline", "from": 0, "to": 48, "step": 4, "labels": "all", "jumps": [[0, 24, "1 day"], [24, 48, "1 day"]]}, [{"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "days"}, "bottom": {"from": 0, "to": 48, "step": 24, "label": "hours"}, "pairs": [[1, 24], [2, 48]]}, {"k": "convert", "pair": "d-h", "rows": [1, 2]}]),
+    ],
+    "wedo": [
+        ({"k": "barmodel", "mode": "equal", "groups": 3, "each": 24, "total": "?", "unit": "hours", "answer": 72}, {"k": "convert", "pair": "d-h", "rows": [1, 2, 3]}),
+        ({"k": "clock", "time": "12:00"}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "marks": [12]}),
+        ({"k": "clock", "time": "12:00"}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "marks": [12]}),
+        ({"k": "clock", "time": "11:00"}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "marks": [11]}),
+    ],
+    "youdo": [
+        ({"k": "clock", "time": "12:00"}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "marks": [12]}),
+        ({"k": "convert", "pair": "d-h", "rows": [1]}, [{"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "days"}, "bottom": {"from": 0, "to": 24, "step": 24, "label": "hours"}, "pairs": [[1, 24]]}, {"k": "convert", "pair": "d-h", "rows": [1]}]),
+        ({"k": "barmodel", "mode": "equal", "groups": 2, "each": 24, "total": "?", "unit": "hours", "answer": 48}, {"k": "convert", "pair": "d-h", "rows": [1, 2]}),
+        ({"k": "numberline", "from": 0, "to": 72, "step": 4, "labels": "all", "jumps": [[0, 24, "1 day"], [24, 48, "1 day"], [48, 72, "1 day"]]}, [{"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "days"}, "bottom": {"from": 0, "to": 72, "step": 24, "label": "hours"}, "pairs": [[1, 24], [2, 48], [3, 72]]}, {"k": "convert", "pair": "d-h", "rows": [1, 2, 3]}]),
+        ({"k": "compare", "a": 30, "b": 24}, {"k": "convert", "pair": "d-h", "rows": [1]}),
+        ({"k": "convert", "pair": "d-h", "rows": [1]}, [{"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "days"}, "bottom": {"from": 0, "to": 24, "step": 24, "label": "hours"}, "pairs": [[1, 24]]}, {"k": "convert", "pair": "d-h", "rows": [1]}]),
+        ({"k": "barmodel", "mode": "equal", "groups": 4, "each": 6, "total": "?", "unit": "hours", "answer": 24}, {"k": "convert", "pair": "d-h", "rows": [1, 2, 3, 4]}),
+        ({"k": "barmodel", "mode": "equal", "groups": 2, "each": 24, "total": "?", "unit": "hours", "answer": 48}, {"k": "convert", "pair": "d-h", "rows": [1, 2]}),
+    ],
+    "exit": [
+        ({"k": "convert", "pair": "d-h", "rows": [1]}, [{"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "days"}, "bottom": {"from": 0, "to": 24, "step": 24, "label": "hours"}, "pairs": [[1, 24]]}, {"k": "convert", "pair": "d-h", "rows": [1]}]),
+        ({"k": "barmodel", "mode": "equal", "groups": 4, "each": 24, "total": "?", "unit": "hours", "answer": 96}, {"k": "convert", "pair": "d-h", "rows": [1, 2, 3, 4]}),
+    ],
+})

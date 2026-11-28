@@ -480,3 +480,82 @@ close_gaps(L, {
          ell="Frame: “10 more than 295 is ___.”", tier2="Build 295 and add 1 rod.", watch="Writing 2105 or 205. Response: “10 tens: swap for 1 hundred.”", tools=[PV(295), NLJ(290, 310, 1, [[295, 305, "+10"]], labels=[290, 295, 300, 305, 310])],
          support=S(["Build 295. Add 1 rod: 10 rods.", "Swap 10 rods for 1 flat: 305."], ["Draw a line. Jump 10 from 295."], "“10 tens make 1 hundred.”", [PV(295)])),
 ])
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Jumps of 50 on a number line first, then the counting stick, then 50 dh notes.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 9, "count2": 6, "frames": 2}, {"k": "partwhole", "whole": "?", "parts": [6, 9], "answer": 15}, {"k": "rekenrek", "beads": 20, "show": 15}],
+        [{"k": "clock", "time": "4:30"}, {"k": "fractioncircles", "den": 4, "shaded": 2}],
+        [{"k": "pvchart", "digits": 307}, {"k": "base10", "a": 307, "op": "show"}, {"k": "arrowcards", "n": 307, "split": True}],
+        [{"k": "pvchart", "digits": 295}, {"k": "numberline", "from": 290, "to": 310, "step": 1, "labels": [290, 295, 300, 305, 310], "jumps": [[295, 305, "+10"]]}, {"k": "base10", "a": 295, "op": "show"}],
+    ],
+    "prereq": [
+        [{"k": "numberline", "from": 0, "to": 30, "step": 5, "labels": [15, 20], "marks": [{"at": 25, "show": "?"}], "answer": 25}, {"k": "countingstick", "step": 5, "from": 0}, {"k": "hundred", "shade": [25]}],
+        [{"k": "numberline", "from": 0, "to": 100, "step": 50, "labels": "all", "jumps": [[0, 50, "+50"], [50, 100, "+50"]]}, {"k": "countingstick", "step": 50, "ask": [2]}, {"k": "coins", "coins": [50, 50], "total": False}],
+        [{"k": "numberline", "from": 0, "to": 500, "step": 50, "labels": [300, 400], "marks": [{"at": 500, "show": "?"}], "answer": 500}, {"k": "countingstick", "step": 50, "from": 0}, {"k": "coins", "coins": [50, 50, 50, 50, 50, 50, 50, 50, 50, 50]}],
+    ],
+    "ido": [
+        [{"k": "numberline", "from": 0, "to": 350, "step": 50, "labels": "all", "jumps": [[0, 50, "+50"], [50, 100, "+50"], [100, 150, "+50"], [150, 200, "+50"], [200, 250, "+50"], [250, 300, "+50"], [300, 350, "+50"]]}, {"k": "countingstick", "step": 50, "ask": [7]}, {"k": "coins", "coins": [50, 50, 50, 50, 50, 50, 50]}],
+        [{"k": "numberline", "from": 0, "to": 300, "step": 50, "labels": "all"}, {"k": "countingstick", "step": 5}, {"k": "coins", "coins": [50]}],
+    ],
+    "wedo": [
+        [{"k": "numberline", "from": 0, "to": 350, "step": 50, "labels": [0, 50, 150, 300], "marks": [{"at": 100, "show": "?"}, {"at": 200, "show": "?"}, {"at": 250, "show": "?"}, {"at": 350, "show": "?"}]}, {"k": "countingstick", "step": 50, "from": 0}, {"k": "coins", "coins": [50, 50, 50, 50, 50, 50, 50]}],
+        [{"k": "coins", "coins": [50, 50, 50, 50, 50, 50]}, {"k": "numberline", "from": 0, "to": 300, "step": 50, "labels": "all", "jumps": [[0, 50, "+50"], [50, 100, "+50"], [100, 150, "+50"], [150, 200, "+50"], [200, 250, "+50"], [250, 300, "+50"]]}, {"k": "countingstick", "step": 50, "ask": [6]}],
+        [{"k": "numberline", "from": 600, "to": 900, "step": 50, "labels": [900, 850, 750, 600], "marks": [{"at": 800, "show": "?"}, {"at": 700, "show": "?"}, {"at": 650, "show": "?"}]}, {"k": "countingstick", "step": 50, "from": 600}, {"k": "coins", "coins": [50]}],
+        [{"k": "numberline", "from": 200, "to": 700, "step": 50, "labels": [200, 250, 650, 700], "marks": [{"at": 400, "show": "?"}, {"at": 550, "show": "?"}]}, {"k": "countingstick", "step": 50, "from": 200}, {"k": "coins", "coins": [50, 50, 50, 50, 50, 50, 50, 50]}],
+    ],
+    "youdo": [
+        [{"k": "numberline", "from": 0, "to": 200, "step": 50, "labels": "all", "jumps": [[0, 50, "+50"], [50, 100, "+50"], [100, 150, "+50"], [150, 200, "+50"]]}, {"k": "countingstick", "step": 50, "ask": [4]}, {"k": "coins", "coins": [50, 50, 50, 50]}],
+        [{"k": "numberline", "from": 200, "to": 550, "step": 50, "labels": [200, 250, 300, 550], "marks": [{"at": 350, "show": "?"}, {"at": 400, "show": "?"}, {"at": 450, "show": "?"}, {"at": 500, "show": "?"}]}, {"k": "countingstick", "step": 50, "from": 200}, {"k": "coins", "coins": [50, 50, 50, 50, 50, 50, 50, 50, 50, 50]}],
+        [{"k": "numberline", "from": 100, "to": 650, "step": 50, "labels": "all"}, {"k": "countingstick", "step": 50, "from": 100}, {"k": "coins", "coins": [50, 50, 50, 50, 50, 50, 50, 50]}],
+        [{"k": "numberline", "from": 300, "to": 650, "step": 50, "labels": [600, 550, 450, 300], "marks": [{"at": 650, "show": "?"}, {"at": 500, "show": "?"}, {"at": 400, "show": "?"}, {"at": 350, "show": "?"}]}, {"k": "countingstick", "step": 50, "from": 300}, {"k": "coins", "coins": [50, 50, 50, 50, 50, 50, 50, 50, 50, 50]}],
+        [{"k": "numberline", "from": 0, "to": 1000, "step": 50, "labels": [0, 500, 1000]}, {"k": "countingstick", "step": 50, "from": 0}, {"k": "coins", "coins": [50, 50, 50, 50, 50, 50, 50]}],
+        [{"k": "numberline", "from": 500, "to": 1000, "step": 50, "labels": [500, 550, 950, 1000], "marks": [{"at": 700, "show": "?"}, {"at": 850, "show": "?"}]}, {"k": "countingstick", "step": 50, "from": 500}],
+        [{"k": "coins", "coins": [50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50]}, {"k": "numberline", "from": 0, "to": 550, "step": 50, "labels": "all", "jumps": [[0, 50, "+50"], [50, 100, "+50"], [100, 150, "+50"], [150, 200, "+50"], [200, 250, "+50"], [250, 300, "+50"], [300, 350, "+50"], [350, 400, "+50"], [400, 450, "+50"], [450, 500, "+50"], [500, 550, "+50"]]}, {"k": "countingstick", "step": 50, "ask": [11]}],
+        [{"k": "numberline", "from": 800, "to": 1000, "step": 50, "labels": [850, 900, 950], "marks": [{"at": 1000, "show": "?"}], "jumps": [[850, 900, "+50"], [900, 950, "+50"], [950, 1000, "+50"]]}, {"k": "coins", "coins": [50]}],
+    ],
+    "exit": [
+        [{"k": "numberline", "from": 0, "to": 450, "step": 50, "labels": [50, 150, 200, 350, 450], "marks": [{"at": 100, "show": "?"}, {"at": 250, "show": "?"}, {"at": 300, "show": "?"}, {"at": 400, "show": "?"}]}, {"k": "countingstick", "step": 50, "from": 0}, {"k": "coins", "coins": [50, 50, 50, 50, 50, 50, 50, 50]}],
+        [{"k": "numberline", "from": 0, "to": 1000, "step": 50, "labels": [0, 500, 1000]}, {"k": "countingstick", "step": 50, "from": 0}, {"k": "coins", "coins": [50, 50, 50]}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 9, "count2": 6, "frames": 2}, {"k": "partwhole", "whole": "?", "parts": [6, 9], "answer": 15}),
+        ({"k": "clock", "time": "4:30"}, {"k": "fractioncircles", "den": 4, "shaded": 2}),
+        ([{"k": "base10", "a": 307, "op": "show"}, {"k": "pvchart", "digits": 307}], {"k": "pvchart", "digits": 307}),
+        ([{"k": "base10", "a": 295, "op": "show"}, {"k": "pvchart", "digits": 295}], {"k": "numberline", "from": 290, "to": 310, "step": 1, "labels": [290, 295, 300, 305, 310], "jumps": [[295, 305, "+10"]]}),
+    ],
+    "prereq": [
+        ({"k": "multchart", "col": 5}, {"k": "numberline", "from": 0, "to": 30, "step": 5, "labels": [15, 20], "marks": [{"at": 25, "show": "?"}], "answer": 25}),
+        ({"k": "coins", "coins": [50, 50], "total": False}, {"k": "numberline", "from": 0, "to": 100, "step": 50, "labels": "all", "jumps": [[0, 50, "+50"], [50, 100, "+50"]]}),
+        ({"k": "pvchart", "digits": 500}, {"k": "numberline", "from": 0, "to": 500, "step": 50, "labels": [300, 400], "marks": [{"at": 500, "show": "?"}], "answer": 500}),
+    ],
+    "ido": [
+        ({"k": "coins", "coins": [50, 50, 50, 50, 50, 50, 50]}, {"k": "numberline", "from": 0, "to": 350, "step": 50, "labels": "all", "jumps": [[0, 50, "+50"], [50, 100, "+50"], [100, 150, "+50"], [150, 200, "+50"], [200, 250, "+50"], [250, 300, "+50"], [300, 350, "+50"]]}),
+        ({"k": "multchart", "col": 5}, {"k": "numberline", "from": 0, "to": 300, "step": 50, "labels": "all"}),
+    ],
+    "wedo": [
+        ({"k": "coins", "coins": [50, 50, 50, 50, 50, 50, 50]}, {"k": "numberline", "from": 0, "to": 350, "step": 50, "labels": [0, 50, 150, 300], "marks": [{"at": 100, "show": "?"}, {"at": 200, "show": "?"}, {"at": 250, "show": "?"}, {"at": 350, "show": "?"}]}),
+        ({"k": "coins", "coins": [50, 50, 50, 50, 50, 50]}, {"k": "numberline", "from": 0, "to": 300, "step": 50, "labels": "all", "jumps": [[0, 50, "+50"], [50, 100, "+50"], [100, 150, "+50"], [150, 200, "+50"], [200, 250, "+50"], [250, 300, "+50"]]}),
+        ({"k": "numberline", "from": 600, "to": 900, "step": 50, "labels": "all", "jumps": [[900, 850, "−50"], [850, 800, "−50"], [800, 750, "−50"], [750, 700, "−50"], [700, 650, "−50"], [650, 600, "−50"]]}, {"k": "coins", "coins": [50]}),
+        ({"k": "numberline", "from": 200, "to": 700, "step": 50, "labels": [200, 250, 650, 700], "marks": [{"at": 400, "show": "?"}, {"at": 550, "show": "?"}]}, {"k": "coins", "coins": [50, 50, 50, 50, 50, 50, 50, 50]}),
+    ],
+    "youdo": [
+        ({"k": "coins", "coins": [50, 50, 50, 50]}, {"k": "numberline", "from": 0, "to": 200, "step": 50, "labels": "all", "jumps": [[0, 50, "+50"], [50, 100, "+50"], [100, 150, "+50"], [150, 200, "+50"]]}),
+        ({"k": "coins", "coins": [50, 50, 50, 50, 50, 50, 50, 50, 50, 50]}, {"k": "numberline", "from": 200, "to": 550, "step": 50, "labels": [200, 250, 300, 550], "marks": [{"at": 350, "show": "?"}, {"at": 400, "show": "?"}, {"at": 450, "show": "?"}, {"at": 500, "show": "?"}]}),
+        ({"k": "coins", "coins": [50, 50, 50, 50, 50, 50, 50, 50]}, {"k": "numberline", "from": 100, "to": 650, "step": 50, "labels": "all"}),
+        ({"k": "numberline", "from": 300, "to": 650, "step": 50, "labels": "all", "jumps": [[650, 600, "−50"], [600, 550, "−50"], [550, 500, "−50"], [500, 450, "−50"], [450, 400, "−50"], [400, 350, "−50"], [350, 300, "−50"]]}, {"k": "coins", "coins": [50, 50, 50, 50, 50, 50, 50, 50, 50, 50]}),
+        ({"k": "numberline", "from": 0, "to": 1000, "step": 50, "labels": "all"}, {"k": "coins", "coins": [50, 50, 50, 50, 50, 50, 50]}),
+        ({"k": "numberline", "from": 500, "to": 1000, "step": 50, "labels": [500, 550, 950, 1000], "marks": [{"at": 700, "show": "?"}, {"at": 850, "show": "?"}]}, [{"k": "countingstick", "step": 50, "from": 500}, {"k": "numberline", "from": 500, "to": 1000, "step": 50, "labels": [500, 550, 950, 1000], "marks": [{"at": 700, "show": "?"}, {"at": 850, "show": "?"}]}]),
+        ({"k": "coins", "coins": [50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50]}, {"k": "numberline", "from": 0, "to": 550, "step": 50, "labels": "all", "jumps": [[0, 50, "+50"], [50, 100, "+50"], [100, 150, "+50"], [150, 200, "+50"], [200, 250, "+50"], [250, 300, "+50"], [300, 350, "+50"], [350, 400, "+50"], [400, 450, "+50"], [450, 500, "+50"], [500, 550, "+50"]]}),
+        ({"k": "coins", "coins": [50]}, {"k": "numberline", "from": 800, "to": 1000, "step": 50, "labels": [850, 900, 950], "marks": [{"at": 1000, "show": "?"}], "jumps": [[850, 900, "+50"], [900, 950, "+50"], [950, 1000, "+50"]]}),
+    ],
+    "exit": [
+        ({"k": "coins", "coins": [50, 50, 50, 50, 50, 50, 50, 50]}, {"k": "numberline", "from": 0, "to": 450, "step": 50, "labels": "all", "jumps": [[0, 50, "+50"], [50, 100, "+50"], [100, 150, "+50"], [150, 200, "+50"], [200, 250, "+50"], [250, 300, "+50"], [300, 350, "+50"], [350, 400, "+50"], [400, 450, "+50"]]}),
+        ({"k": "coins", "coins": [50, 50, 50]}, {"k": "numberline", "from": 0, "to": 1000, "step": 50, "labels": [0, 500, 1000]}),
+    ],
+})

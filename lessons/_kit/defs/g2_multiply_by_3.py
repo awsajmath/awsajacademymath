@@ -346,3 +346,82 @@ L["warm4_guides"] = [
          support=dict(concrete=["Set a geared clock to 5:00.", "Turn the long hand half way round to 6.", "The short hand moves past 5."], visual=["Shade half of a clock face.", "The long hand ends on 6."],
                       say="“Half way round is half past.”", tools=[{"k": "clock", "time": "5:00", "to": "5:30"}])),
 ]
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Equal groups of 3 first, then the array, then jumps of 3.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "bundles", "tens": 5, "ones": 0}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "labels": "all", "jumps": [[50, 40, "−10"], [40, 30, "−10"]]}, {"k": "base10", "a": 50, "b": 20, "op": "-"}],
+        [{"k": "pvchart", "digits": 149}, {"k": "base10", "a": 149, "op": "show"}, {"k": "arrowcards", "n": 149, "split": True}],
+        [{"k": "coins", "coins": [25, 10, 10, 10]}, {"k": "numberline", "from": 20, "to": 60, "step": 5, "labels": "all", "jumps": [[25, 35, "+10"], [35, 45, "+10"], [45, 55, "+10"]]}, {"k": "base10", "a": 25, "b": 30, "op": "+"}],
+        [{"k": "clock", "time": "5:30"}, {"k": "fractioncircles", "den": 4, "shaded": 2}, {"k": "timeline", "start": "5:00", "end": "5:30", "ticks": 5}],
+    ],
+    "prereq": [
+        [{"k": "equalgroups", "groups": 3, "each": 3, "total": "?", "answer": 9}, {"k": "array", "rows": 3, "cols": 3}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": [0, 3, 6, 9], "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"]], "marks": [{"at": 12, "show": "?"}], "answer": 12}],
+        [{"k": "equalgroups", "groups": 4, "each": 3}, {"k": "array", "rows": 4, "cols": 3}, {"k": "numberline", "from": 0, "to": 12, "step": 3, "labels": "all", "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"]]}],
+        [{"k": "equalgroups", "groups": 3, "each": 3, "total": "?", "answer": 9}, {"k": "array", "rows": 3, "cols": 3}, {"k": "numberline", "from": 0, "to": 9, "step": 3, "labels": "all", "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"]]}],
+    ],
+    "ido": [
+        [{"k": "equalgroups", "groups": 5, "each": 3, "total": "?", "answer": 15}, {"k": "array", "rows": 5, "cols": 3}, {"k": "numberline", "from": 0, "to": 15, "step": 3, "labels": "all", "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"], [12, 15, "+3"]]}],
+        [{"k": "equalgroups", "groups": 3, "each": 3, "total": "?", "answer": 9}, {"k": "array", "rows": 3, "cols": 3, "showTotal": True}, {"k": "numberline", "from": 0, "to": 9, "step": 1, "labels": [0, 3, 6, 9], "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"]]}],
+    ],
+    "wedo": [
+        [{"k": "equalgroups", "groups": 8, "each": 3, "total": "?", "answer": 24}, {"k": "array", "rows": 8, "cols": 3}, {"k": "numberline", "from": 0, "to": 24, "step": 3, "labels": "all", "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"], [12, 15, "+3"], [15, 18, "+3"], [18, 21, "+3"], [21, 24, "+3"]]}],
+        [{"k": "array", "rows": 5, "cols": 3, "showTotal": True}, {"k": "equalgroups", "groups": 5, "each": 3, "total": "?", "answer": 15}, {"k": "numberline", "from": 0, "to": 15, "step": 3, "labels": "all", "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"], [12, 15, "+3"]]}],
+        [{"k": "numberline", "from": 0, "to": 27, "step": 3, "labels": [0, 3, 6, 9, 12]}, {"k": "equalgroups", "groups": 9, "each": 3, "total": "?", "answer": 27}, {"k": "array", "rows": 9, "cols": 3}],
+        [{"k": "equalgroups", "groups": 6, "each": 3, "total": "?", "answer": 18}, {"k": "array", "rows": 3, "cols": 6, "split": 5}, {"k": "numberline", "from": 0, "to": 18, "step": 6, "labels": "all", "jumps": [[0, 6, "+6"], [6, 12, "+6"], [12, 18, "+6"]]}],
+    ],
+    "youdo": [
+        [{"k": "equalgroups", "groups": 2, "each": 3, "total": "?", "answer": 6}, {"k": "array", "rows": 2, "cols": 3}, {"k": "numberline", "from": 0, "to": 6, "step": 3, "labels": "all", "jumps": [[0, 3, "+3"], [3, 6, "+3"]]}],
+        [{"k": "equalgroups", "groups": 8, "each": 3, "total": "?", "answer": 24}, {"k": "array", "rows": 8, "cols": 3}, {"k": "numberline", "from": 0, "to": 24, "step": 3, "labels": [3, 6, 12, 21]}],
+        [{"k": "equalgroups", "groups": 3, "each": 3, "total": "?", "answer": 9}, {"k": "array", "rows": 3, "cols": 3}, {"k": "numberline", "from": 0, "to": 9, "step": 3, "labels": "all", "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"]]}],
+        [{"k": "barmodel", "mode": "equal", "groups": 7, "each": 3, "total": "?", "answer": 21}, {"k": "equalgroups", "groups": 7, "each": 3, "total": "?", "answer": 21}, {"k": "array", "rows": 7, "cols": 3}],
+        [{"k": "numberline", "from": 0, "to": 30, "step": 3, "labels": [0, 3, 6, 12, 18, 24, 27]}, {"k": "equalgroups", "groups": 10, "each": 3, "total": "?", "answer": 30}, {"k": "array", "rows": 10, "cols": 3}],
+        [{"k": "equalgroups", "groups": 6, "each": 3, "total": 18}, {"k": "array", "rows": 6, "cols": 3}, {"k": "numberline", "from": 0, "to": 18, "step": 3, "labels": "all", "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"], [12, 15, "+3"], [15, 18, "+3"]]}],
+        [{"k": "equalgroups", "groups": 3, "each": 6, "total": "?", "answer": 18}, {"k": "array", "rows": 3, "cols": 6, "split": 5}, {"k": "numberline", "from": 0, "to": 18, "step": 6, "labels": "all", "jumps": [[0, 6, "+6"], [6, 12, "+6"], [12, 18, "+6"]]}],
+        [{"k": "equalgroups", "groups": 3, "each": 12, "total": "?", "answer": 36}, {"k": "array", "rows": 3, "cols": 12, "split": 10}, {"k": "numberline", "from": 0, "to": 36, "step": 12, "labels": "all", "jumps": [[0, 12, "+12"], [12, 24, "+12"], [24, 36, "+12"]]}],
+    ],
+    "exit": [
+        [{"k": "equalgroups", "groups": 4, "each": 3, "total": "?", "answer": 12}, {"k": "array", "rows": 4, "cols": 3}, {"k": "numberline", "from": 0, "to": 12, "step": 3, "labels": "all", "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"]]}],
+        [{"k": "equalgroups", "groups": 6, "each": 3, "total": "?", "answer": 18}, {"k": "array", "rows": 6, "cols": 3}, {"k": "numberline", "from": 0, "to": 18, "step": 3, "labels": [0, 3, 6]}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ([{"k": "base10", "a": 50, "b": 20, "op": "-"}, {"k": "bundles", "tens": 5, "ones": 0}], {"k": "numberline", "from": 0, "to": 60, "step": 10, "labels": "all", "jumps": [[50, 40, "−10"], [40, 30, "−10"]]}),
+        ([{"k": "base10", "a": 149, "op": "show"}, {"k": "pvchart", "digits": 149}], {"k": "pvchart", "digits": 149}),
+        ({"k": "coins", "coins": [25, 10, 10, 10]}, {"k": "numberline", "from": 20, "to": 60, "step": 5, "labels": "all", "jumps": [[25, 35, "+10"], [35, 45, "+10"], [45, 55, "+10"]]}),
+        ({"k": "clock", "time": "5:30"}, {"k": "fractioncircles", "den": 4, "shaded": 2}),
+    ],
+    "prereq": [
+        ({"k": "equalgroups", "groups": 3, "each": 3, "total": "?", "answer": 9}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": [0, 3, 6, 9], "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"]], "marks": [{"at": 12, "show": "?"}], "answer": 12}),
+        ({"k": "equalgroups", "groups": 4, "each": 3}, {"k": "array", "rows": 4, "cols": 3}),
+        ({"k": "equalgroups", "groups": 3, "each": 3, "total": "?", "answer": 9}, {"k": "numberline", "from": 0, "to": 9, "step": 3, "labels": "all", "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"]]}),
+    ],
+    "ido": [
+        ({"k": "equalgroups", "groups": 5, "each": 3, "total": "?", "answer": 15}, {"k": "numberline", "from": 0, "to": 15, "step": 3, "labels": "all", "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"], [12, 15, "+3"]]}),
+        ({"k": "array", "rows": 3, "cols": 3, "showTotal": True}, {"k": "numberline", "from": 0, "to": 9, "step": 1, "labels": [0, 3, 6, 9], "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"]]}),
+    ],
+    "wedo": [
+        ({"k": "equalgroups", "groups": 8, "each": 3, "total": "?", "answer": 24}, {"k": "numberline", "from": 0, "to": 24, "step": 3, "labels": "all", "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"], [12, 15, "+3"], [15, 18, "+3"], [18, 21, "+3"], [21, 24, "+3"]]}),
+        ({"k": "array", "rows": 5, "cols": 3, "showTotal": True}, {"k": "equalgroups", "groups": 5, "each": 3, "total": "?", "answer": 15}),
+        ({"k": "equalgroups", "groups": 9, "each": 3, "total": "?", "answer": 27}, {"k": "numberline", "from": 0, "to": 27, "step": 3, "labels": [0, 3, 6, 9, 12]}),
+        ({"k": "equalgroups", "groups": 6, "each": 3, "total": "?", "answer": 18}, {"k": "array", "rows": 3, "cols": 6, "split": 5}),
+    ],
+    "youdo": [
+        ({"k": "equalgroups", "groups": 2, "each": 3, "total": "?", "answer": 6}, {"k": "numberline", "from": 0, "to": 6, "step": 3, "labels": "all", "jumps": [[0, 3, "+3"], [3, 6, "+3"]]}),
+        ({"k": "equalgroups", "groups": 8, "each": 3, "total": "?", "answer": 24}, {"k": "numberline", "from": 0, "to": 24, "step": 3, "labels": [3, 6, 12, 21]}),
+        ({"k": "equalgroups", "groups": 3, "each": 3, "total": "?", "answer": 9}, {"k": "numberline", "from": 0, "to": 9, "step": 3, "labels": "all", "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"]]}),
+        ({"k": "equalgroups", "groups": 7, "each": 3, "total": "?", "answer": 21}, {"k": "barmodel", "mode": "equal", "groups": 7, "each": 3, "total": "?", "answer": 21}),
+        ({"k": "equalgroups", "groups": 10, "each": 3, "total": "?", "answer": 30}, {"k": "numberline", "from": 0, "to": 30, "step": 3, "labels": [0, 3, 6, 12, 18, 24, 27]}),
+        ({"k": "equalgroups", "groups": 6, "each": 3, "total": 18}, {"k": "array", "rows": 6, "cols": 3}),
+        ({"k": "array", "rows": 3, "cols": 6, "split": 5}, {"k": "equalgroups", "groups": 3, "each": 6, "total": "?", "answer": 18}),
+        ({"k": "equalgroups", "groups": 3, "each": 12, "total": "?", "answer": 36}, {"k": "barmodel", "mode": "equal", "groups": 12, "each": 3, "total": "?", "answer": 36}),
+    ],
+    "exit": [
+        ({"k": "equalgroups", "groups": 4, "each": 3, "total": "?", "answer": 12}, {"k": "numberline", "from": 0, "to": 12, "step": 3, "labels": "all", "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"]]}),
+        ({"k": "numberline", "from": 0, "to": 18, "step": 3, "labels": [0, 3, 6]}, {"k": "equalgroups", "groups": 6, "each": 3, "total": "?", "answer": 18}),
+    ],
+})

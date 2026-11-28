@@ -399,3 +399,82 @@ L["warm4_guides"] = [
           support=S(["Take 7 cubes. Make pairs.", "1 cube has no partner: odd."], ["Draw 7 dots in 2 rows.", "Ring the pairs. 1 is left."],
                     "“If one is left over, the number is odd.”", [{"k": "counters", "n": 7, "rows": 2}])),
 ]
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The part-whole model first, then base-ten blocks (3 + 4 = 7, so 3 tens + 4 tens = 7 tens), then the place value chart.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "equalgroups", "groups": 3, "each": 5, "total": 15}, {"k": "array", "rows": 3, "cols": 5}, {"k": "numberline", "from": 0, "to": 15, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"]]}],
+        [{"k": "coins", "coins": [10, 10, 5, 1]}, {"k": "numberline", "from": 0, "to": 30, "step": 1, "labels": [0, 10, 20, 25, 26, 30], "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 25, "+5"], [25, 26, "+1"]]}, {"k": "hundred", "shade": [10, 20, 25, 26], "window": [1, 30]}],
+        [{"k": "fractionbar", "den": 4, "shaded": 1}, {"k": "partition", "shape": "rectangle", "parts": 4, "shade": 1}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+        [{"k": "counters", "n": 7, "rows": 2}, {"k": "tenframe", "count": 7}, {"k": "cube", "towers": [4, 3]}],
+    ],
+    "prereq": [
+        [{"k": "partwhole", "whole": 10, "parts": [7, "?"]}, {"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [7, "?"]}, {"k": "tenframe", "count": 10}],
+        [{"k": "partwhole", "whole": 8, "parts": [5, "?"]}, {"k": "barmodel", "mode": "partwhole", "whole": 8, "parts": [5, "?"]}, {"k": "tenframe", "count": 8}],
+        [{"k": "base10", "a": 40, "op": "show"}, {"k": "pvchart", "cols": ["T", "O"], "digits": 40}, {"k": "bundles", "tens": 4, "ones": 0}],
+    ],
+    "ido": [
+        [{"k": "partwhole", "whole": 70, "parts": [50, 20]}, {"k": "base10", "a": 7, "op": "show"}, {"k": "pvchart", "cols": ["T", "O"], "digits": 7}],
+        [{"k": "partwhole", "whole": "?", "parts": [20, 40], "answer": 60}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [20, 40], "answer": 60}],
+    ],
+    "wedo": [
+        [{"k": "partwhole", "whole": "?", "parts": [300, 100], "answer": 400}, {"k": "base10", "a": 400, "op": "show"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 400}],
+        [{"k": "partwhole", "whole": 90, "parts": [20, "?"], "answer": 70}, {"k": "base10", "a": 90, "op": "show"}, {"k": "pvchart", "cols": ["T", "O"], "digits": 90}],
+        [{"k": "partwhole", "whole": "?", "parts": [400, 500], "answer": 900}, {"k": "base10", "a": 900, "op": "show"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 900}],
+        [{"k": "partwhole", "whole": 100, "parts": [70, "?"], "answer": 30}, {"k": "base10", "a": 70, "op": "show"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 70}],
+    ],
+    "youdo": [
+        [{"k": "partwhole", "whole": 70, "parts": [40, 30]}, {"k": "base10", "a": 70, "op": "show"}, {"k": "pvchart", "cols": ["T", "O"], "digits": 70}],
+        [{"k": "partwhole", "whole": 700, "parts": [200, 500]}, {"k": "base10", "a": 200, "b": 500, "op": "+"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 700}],
+        [{"k": "partwhole", "whole": 800, "parts": [500, "?"], "answer": 300}, {"k": "base10", "a": 800, "op": "show"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 800}],
+        [{"k": "partwhole", "whole": 100, "parts": [60, "?"], "answer": 40}, {"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [60, "?"], "answer": 40}],
+        [{"k": "partwhole", "whole": 60, "parts": [20, 40]}, {"k": "barmodel", "mode": "partwhole", "whole": 60, "parts": [20, 40]}],
+        [{"k": "partwhole", "whole": 700, "parts": ["?", 300], "answer": 400}, {"k": "barmodel", "mode": "partwhole", "whole": 700, "parts": ["?", 300], "answer": 400}],
+        [{"k": "partwhole", "whole": 70, "parts": ["?", "?"]}, {"k": "base10", "a": 70, "op": "show"}, {"k": "pvchart", "cols": ["T", "O"], "digits": 70}],
+        [{"k": "partwhole", "whole": "?", "parts": [400, 500], "answer": 900}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "girls", "value": 400}, {"label": "boys", "value": 500}], "diff": 100}],
+    ],
+    "exit": [
+        [{"k": "partwhole", "whole": 900, "parts": [700, 200]}, {"k": "base10", "a": 900, "op": "show"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 900}],
+        [{"k": "base10", "a": 30, "b": 5, "op": "+"}, {"k": "pvchart", "cols": ["T", "O"], "digits": 35}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "equalgroups", "groups": 3, "each": 5, "total": 15}, {"k": "array", "rows": 3, "cols": 5}),
+        ({"k": "coins", "coins": [10, 10, 5, 1]}, {"k": "numberline", "from": 0, "to": 30, "step": 1, "labels": [0, 10, 20, 25, 26, 30], "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 25, "+5"], [25, 26, "+1"]]}),
+        ([{"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1, "line": True}, {"k": "fractioncircles", "den": 4, "shaded": 1}], {"k": "fractionbar", "den": 4, "shaded": 1}),
+        ({"k": "cube", "towers": [4, 3]}, {"k": "counters", "n": 7, "rows": 2}),
+    ],
+    "prereq": [
+        ({"k": "tenframe", "count": 10}, {"k": "partwhole", "whole": 10, "parts": [7, "?"]}),
+        ({"k": "counters", "n": 8}, {"k": "partwhole", "whole": 8, "parts": [5, "?"], "answer": 3}),
+        ({"k": "bundles", "tens": 4, "ones": 0}, {"k": "pvchart", "cols": ["T", "O"], "digits": 40}),
+    ],
+    "ido": [
+        ([{"k": "base10", "a": 7, "op": "show"}, {"k": "bundles", "tens": 0, "ones": 7}], {"k": "partwhole", "whole": 70, "parts": [50, 20]}),
+        ({"k": "partwhole", "whole": "?", "parts": [20, 40], "answer": 60}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [20, 40], "answer": 60}),
+    ],
+    "wedo": [
+        ([{"k": "base10", "a": 400, "op": "show"}, {"k": "pvchart", "digits": 400}], {"k": "partwhole", "whole": "?", "parts": [300, 100], "answer": 400}),
+        ([{"k": "base10", "a": 90, "op": "show"}, {"k": "bundles", "tens": 9, "ones": 0}], {"k": "partwhole", "whole": 90, "parts": [20, "?"], "answer": 70}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": 900}, {"k": "partwhole", "whole": "?", "parts": [400, 500], "answer": 900}),
+        ({"k": "tenframe", "count": 7}, {"k": "partwhole", "whole": 100, "parts": [70, "?"], "answer": 30}),
+    ],
+    "youdo": [
+        ([{"k": "base10", "a": 70, "op": "show"}, {"k": "bundles", "tens": 7, "ones": 0}], {"k": "partwhole", "whole": 70, "parts": [40, 30]}),
+        ([{"k": "base10", "a": 200, "b": 500, "op": "+"}, {"k": "pvchart", "digits": 200}], {"k": "partwhole", "whole": 700, "parts": [200, 500]}),
+        ([{"k": "base10", "a": 800, "op": "show"}, {"k": "pvchart", "digits": 800}], {"k": "partwhole", "whole": 800, "parts": [500, "?"], "answer": 300}),
+        ({"k": "partwhole", "whole": 100, "parts": [60, "?"], "answer": 40}, {"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [60, "?"], "answer": 40}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 60, "parts": [20, 40]}, {"k": "partwhole", "whole": 60, "parts": [20, 40]}),
+        ({"k": "partwhole", "whole": 700, "parts": ["?", 300], "answer": 400}, {"k": "barmodel", "mode": "partwhole", "whole": 700, "parts": ["?", 300], "answer": 400}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": 70}, {"k": "partwhole", "whole": 70, "parts": ["?", "?"]}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "girls", "value": 400}, {"label": "boys", "value": 500}], "diff": 100}, {"k": "partwhole", "whole": "?", "parts": [400, 500], "answer": 900}),
+    ],
+    "exit": [
+        ([{"k": "base10", "a": 900, "op": "show"}, {"k": "pvchart", "digits": 900}], {"k": "partwhole", "whole": 900, "parts": [700, 200]}),
+        ([{"k": "base10", "a": 30, "b": 5, "op": "+"}, {"k": "bundles", "tens": 3, "ones": 0}], {"k": "pvchart", "cols": ["T", "O"], "digits": 35}),
+    ],
+})
