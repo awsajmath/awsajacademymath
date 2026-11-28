@@ -165,7 +165,18 @@ K generator rules (on top of "Generator rules" above):
   "Move the star 3 squares" → "Move a counter 3 squares to the right."; "Draw counters to ..." → "Put counters to ...".
 - About 15 hand overrides (shape drawing, number line estimates, a wrong fact to fix, "before or after the middle").
 
-K result: see "K counts" below.
+K result (2682 problems, 119 lessons): hold_up 1480, point 475 (238 with tap zones or choices, 237 adult-checked),
+say 320, tap 241, build 145, sort 16, match 5. Cards: fingers 866, number 472, yes/no 256, word 124 (all with a
+picture where wordpics.py has one), picture 3.
+Gate (28 Nov): publish_main check + fractions + warnings empty for all 119 K lessons.
+Tests (28 Nov): nopencil_test.js 261 passed / 4 failed on 12 K lessons (A+ and classic, 1366x768 and 1920x1080), plus
+an earlier run of 10 more lessons; the 4 fails are k-addition-problems wedo-2, a guide / slide mismatch that predates
+the No-pencil way (see below). pl1_player all pass; aplus_test --quick 4682 / 0; besttools 246 / 4 (the same 4 as at
+the base commit). No player code changed. Renders need `pip install weasyprint` (README) in a fresh container.
+
+**For Tim / the lead**: k-addition-problems marks We Do 2 `extra` (moved to Extra Practice). render_site.py builds
+the per-slide guides from every We Do problem in order, so the We Do slide that shows problem 3 carries problem 2's
+guide (and its No-pencil strip). Not changed here (render_site.py); this is the only K def with an `extra` We Do.
 
 ## For Tim to decide before K-G2 (decided 28 Nov: see "Grade K")
 - **Adult-checked points** (362 PK problems: "Find the cone", "Circle the heavier one" where the answer gives no position):
