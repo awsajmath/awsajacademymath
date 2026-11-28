@@ -128,3 +128,40 @@ Write the results as a table in a Google Doc "Tool check <date>" (tool name, pas
 Open https://timjmills.github.io/awsajacademymath/, choose Grade <G>, and open 5 lessons from different units. For each lesson check: the student sheet prints on the expected pages with nothing cut off; pictures are clear (better than clip art); every fraction is written stacked, not with a slash; numbers in problems and answers match; the exit ticket matches the lesson; the teacher Guide's best tools open with the problem's own numbers.
 Write findings in a Google Doc "Lesson check Grade <G> <date>" with the lesson name, slide or page, and a screenshot. Do not change anything on the site.
 ```
+
+---
+
+## Bigger jobs moved to Claude Duet (Tim, 28 Nov: "give more than 3% to Claude Duet")
+These replace Claude Code work. Task D3 is replaced by D13, which writes AND deploys the Apps Script.
+
+## Task D13: Write, deploy and test the whole Apps Script (Phase 6), in the TEST record
+Run it in parts (one message per part); each part ends with a test.
+```
+You are building Google Apps Script for a school maths record, as the curriculum lead, in Google Drive. Read the spec first: https://github.com/timjmills/awsajacademymath/blob/drafts-w09/lessons/_kit/handoff/streams/HANDOFF_STREAMS.md (sections 0, 5, 6, 7, 8, 12 Phase 6, 13, 14) and section 2 of https://github.com/timjmills/awsajacademymath/blob/drafts-w09/lessons/_kit/handoff/STREAMS_PLAN.md (result printouts).
+Work ONLY in "Elementary Math Strand Record TEST 2026-27" inside "Curriculum hub (TEST)" (made in task D1). Never touch the original template or any real record. Use only SAMPLE students (SAMPLE-0001 style, "SAMPLE Student A" style names). Never type a real name, school ID or Qatar ID. Share nothing; change no sharing settings.
+Open Extensions > Apps Script on the TEST record and build these files, one part at a time, testing each before moving on:
+Part 1: Normalize.gs (section 5.5 normalizers) and a test function testNormalize() covering every kind (number, text, choice, money, time, fraction, measure). Run it; show me the log.
+Part 2: Router.gs (section 7.2): an installable onFormSubmit handler that scores and writes ONE row to Strand Tests or Lesson Tests at the first empty row (never appendRow), matches by School ID through All Students, never drops a row (unknown IDs go to ID Check and the Router log), sets Required/Extra (lower grade). Also add two columns at the end of Strand Tests and Lesson Tests: "Response row" (link to the central response) and "Printout" (filled by Part 4). Test with SAMPLE-0003, SAMPLE-0001 (Teacher entered paper copy) and the mistyped SAMPLE-0030.
+Part 3: StartUnit.gs (section 7.3): menu "Math record" > "Start a unit", onEdit on grade tabs O to Q keeping Stream Decisions in step; running twice adds nothing. Test with SAMPLE Teacher 5A, G5.NBT.2.
+Part 4: Printout.gs (STREAMS_PLAN section 2): menu "Math record" > "Print a result": from a Strand Tests or Lesson Tests row, build a 1 to 2 page PDF of that real attempt (student, grade, unit, test, form, pre or post, date, how taken; every question with the answer typed, the accepted answers, right or wrong and the CCSS code; section scores and placement, or score, percent and band). Save it in Curriculum hub (TEST)/Results/<school year>/<grade>/<School ID>/ and put its link in the row's Printout column. Add a setting to auto-print every post-test. Test on the SAMPLE-0003 row.
+Part 5: Archive.gs (7.4), Rollover.gs (7.5), History.gs (7.6), ReplaceId.gs (7.7, test with the sample ID 00000000001 replaced by SAMPLE-0040). Test each on the TEST record only.
+Part 6: Forms.gs (7.1): generate the pilot Forms only (strand "Multiplication, Division, Operations" pre and post; Grade 5 lesson test) from items JSON at a URL I will give you later; until then make them from 3 placeholder items per grade. One Form per assessment, no sign-in, no email collection, first question "How is this being taken?".
+After each part: copy every .gs file's full text into a Google Doc "Apps Script source <date>" in Curriculum hub (TEST) (I will copy it into the repo), and report what passed and failed with screenshots.
+Rules for anything a teacher sees: no em dashes; words "curriculum lead", "instructional assistant", "grade band teacher leaders"; never "Intervention" for a pacing (Standard, Priority, Essential pacing).
+```
+Claude Code then copies the source from the Doc into `apps-script/` in the repo, adds the Node tests for the pure functions, and keeps `config.json` out of git.
+
+## Task D14: Draft the strand-test questions in a Google Sheet (Phase 3 content)
+One strand per run (7 runs). Claude Code imports the Sheet, checks every answer and renders the paper tests, keys and read-aloud scripts.
+```
+Create a Google Sheet "Strand test items (draft)" in "Math Delivery Strategy (ELL and SPED)" (or add a tab to it if it exists). One tab per strand; this run: <STRAND NAME>.
+Strand map (which units the questions come from, per grade): https://github.com/timjmills/awsajacademymath/blob/drafts-w09/lessons/_kit/strands/strand_map.json and unit names: https://github.com/timjmills/awsajacademymath/blob/drafts-w09/lessons/_kit/strands/units.json. Lessons are at https://timjmills.github.io/awsajacademymath/ (open the units for the grade to see what is taught).
+For each grade PK, K, G1, G2, G3, G4, G5 that this strand has, write 3 questions for Form A (pre) and 3 different questions on the same skills for Form B (post): 42 rows per strand. Columns: Strand | Grade | Form (A/B) | Item (1-3) | Unit ID | CCSS | Prompt | Answer | Accept (every correct way a child might write it, separated by " ; ") | Kind (number, text, choice, money, time, fraction, measure) | Choices (if choice) | Picture or model needed (describe it) | Read-aloud line.
+Rules: each grade's 3 items are different problem types; one item at the prerequisite step, two from the core of that grade's units. One short sentence per prompt, one command verb, a picture or model wherever possible, reading must not be the barrier. No em dashes. No pig-related words. US spelling. Money is QR and dirhams (dh). No decimals before G4. No percentages at all (K to 5). Fractions written like 3/4 in this sheet (the site draws them stacked). Use the lesson's own models (ten frames, base ten, number lines, bar models). Never copy a lesson problem exactly.
+Tell me the link when the tab is done.
+```
+
+## Task D15: Pre-review the prerequisite chains (after Claude Code writes Phase 2)
+```
+Open https://github.com/timjmills/awsajacademymath/blob/drafts-w09/lessons/_kit/strands/prereq_review.md. For the strand <STRAND NAME>, check each inferred link "B needs A": open both lessons on https://timjmills.github.io/awsajacademymath/ and judge whether A really comes before B and is the nearest step in that grade. Make a Google Doc "Prereq review <strand> <date>" with a table: link, OK / change, suggested step, reason. Do not change the repo.
+```

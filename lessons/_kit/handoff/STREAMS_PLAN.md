@@ -75,6 +75,17 @@ Total for Phases 1–6: **about 15.7%**, with Phase 4 already in the budget. Tha
 - **Menu A (pathway switch).** Updated with the final 7 strands and slugs, the "Grade level pathway / Intervention pathway" labels, the banner text and the wording rules.
 - **Pacing relabel.** This is Phase 5, done in one place to avoid clashes in `index.html`.
 
+## 5b. Work moved to Claude Duet (Tim: more than 3%)
+| Moved | Saves here (≈ %) | Duet task |
+|---|---|---|
+| Phase 6 Apps Script: write, deploy and test in the TEST record | 2.5 (Claude Code only imports the source into `apps-script/` and adds Node tests: 0.5) | D13 |
+| Phase 3 strand-test question drafting, 7 strands × 42 items | 1.2 (Claude Code imports, checks answers and renders: 1.3) | D14 |
+| Phase 2 chain pre-review | 0.3 | D15 |
+| PD guides, report comment bank, sample Form, feedback export, tool and lesson checks | about 0.5, plus new work that was not budgeted | D7 to D12 |
+| **Total** | **about 4.5%** | |
+
+The new Claude Code total for Phases 1–6 is about 11%, which fits before 88% alongside the work already committed.
+
 ## 6. Decisions Tim still owes (from the handoff's section 14, plus new ones)
 1. Accept the assumptions A1–A16 as written? (The defaults are reasonable. The ones to look at are A2, where the strand test starts, A8, no percentages in K–5 items, and A16, the Qatar ID pattern.)
 2. Printouts: add the two columns to Strand Tests and Lesson Tests? Auto-print post-tests?
