@@ -2086,5 +2086,5 @@
     // balance: the scale as a balance; left, right (lists of things: cube, apple, teddy, ...)
     balance: ['⚖ Balance', c => { const g = c && c.k ? c : null; open('p-scale', 'Balance', Object.assign({ k: 'balance' }, g || {}, { mode: 'balance' }), scale, 110, 60); }],
   });
-  window.AwsajTools2 = { keys: Object.keys(X), parseRule, applyRule, dotPos, parseRoute, pairs, ICON, KIND_COL, charSVG, PIC, quarters, dirOf, turnName, wayWord, PIPS, niceStep, listOf };   // ICON, KIND_COL: the kit picture counters (tk/objects.js)
+  window.AwsajTools2 = { keys: Object.keys(X), parseRule, applyRule, dotPos, parseRoute, pairs, ICON, KIND_COL, charSVG, PIC, quarters, dirOf, turnName, wayWord, PIPS, niceStep, listOf, CONV, OBJ, BLOCKS, TANGRAM, PSETS, pshape };   // the kit tools reuse these (tk/*.js); ICON, KIND_COL: the kit picture counters (tk/objects.js)
 })();

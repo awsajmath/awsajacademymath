@@ -1208,5 +1208,7 @@
     if (me) ['tk/p1.js', 'tk/base10.js', 'tk/fractionstrips.js', 'tk/countmat.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
     // wave 4: the data, rule and classroom tools (tk/w4.js: shared helpers and styles for these tools)
     if (me) ['tk/w4.js', 'tk/dice.js', 'tk/position.js', 'tk/tally.js', 'tk/lineplot.js', 'tk/ruletable.js', 'tk/functionmachine.js', 'tk/factorpairs.js', 'tk/sorter.js', 'tk/barchart.js', 'tk/turns.js', 'tk/volume.js', 'tk/timer.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
+    // wave 3: the measures, shapes and fractions tools (tk/w3.js: shared helpers and styles for these tools)
+    if (me) ['tk/w3.js', 'tk/convert.js', 'tk/jug.js', 'tk/angle.js', 'tk/ruler.js', 'tk/scale.js', 'tk/unitmeasure.js', 'tk/numcards.js', 'tk/datatable.js', 'tk/rekenrek.js', 'tk/patternmaker.js', 'tk/mixedfrac.js', 'tk/fractionlines.js', 'tk/patternblocks.js', 'tk/gridmap.js', 'tk/shapes3d.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
   }
 })();
