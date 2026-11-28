@@ -296,3 +296,83 @@ L["warm4_guides"] = [
                  "Color the hour hand red.", [{"k": "clock", "time": "4:25"}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "base10", "a": 62, "b": 29, "op": "+", "cols": ["T", "O"]}, {"k": "column", "op": "+", "a": 62, "b": 29}, {"k": "numberline", "from": 60, "to": 95, "step": 5, "jumps": [[62, 82, "+20"], [82, 91, "+9"]]}],
+        [{"k": "base10", "a": 485, "b": 142, "op": "-", "cols": ["H", "T", "O"]}, {"k": "column", "op": "-", "a": 485, "b": 142}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 485}],
+        [{"k": "compare", "a": 468, "b": 486}, {"k": "numberline", "from": 460, "to": 490, "step": 10, "labels": "ends", "marks": [468, 486]}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 468}],
+        [{"k": "clock", "time": "4:25"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 25, "show": "?", "answer": 25}], "label": "Minutes past the hour"}, {"k": "countingstick", "step": 5, "ask": [5]}],
+    ],
+    "prereq": [
+        [{"k": "countingstick", "step": 3}, {"k": "numberline", "from": 0, "to": 15, "step": 3, "labels": "all"}, {"k": "hundred", "end": 100, "multiples": 3}],
+        [{"k": "equalgroups", "groups": 4, "each": 3}, {"k": "array", "rows": 4, "cols": 3, "showTotal": True}, {"k": "countingstick", "step": 3}],
+        [{"k": "barmodel", "mode": "group", "total": 12, "groups": 4, "each": 3}, {"k": "array", "rows": 4, "cols": 3, "showTotal": True}, {"k": "multchart", "col": 3, "hit": [4, 3]}],
+    ],
+    "ido": [
+        [{"k": "equalgroups", "groups": 4, "each": 3, "total": 12}, {"k": "array", "rows": 4, "cols": 3, "showTotal": True}, {"k": "countingstick", "step": 3}],
+        [{"k": "array", "rows": 19, "cols": 3, "split": 10}, {"k": "countingstick", "step": 3}, {"k": "equalgroups", "groups": 19, "each": 3, "total": "?", "answer": 57}],
+    ],
+    "wedo": [
+        [{"k": "countingstick", "step": 3}, {"k": "numberline", "from": 0, "to": 24, "step": 3, "labels": "all"}, {"k": "hundred", "end": 100, "multiples": 3}],
+        [{"k": "countingstick", "step": 3}, {"k": "hundred", "multiples": 3, "window": [1, 30]}],
+        [{"k": "barmodel", "mode": "group", "total": 33, "each": 3, "groups": "?", "answer": 11}, {"k": "barbuilder", "story": "Eva rolls a number. She multiplies it by 3. She gets 33. Find her number.", "target": {"mode": "group", "total": 33, "each": 3, "groups": "?", "answer": 11}}, {"k": "array", "rows": 11, "cols": 3, "showTotal": True}],
+        [{"k": "barmodel", "mode": "equal", "groups": 5, "each": 3, "total": "?", "unit": "QR", "answer": 15}, {"k": "barbuilder", "story": "Hamad gets QR 3 each week. Find the total for 5 weeks.", "target": {"mode": "equal", "groups": 5, "each": 3, "total": "?", "unit": "QR", "answer": 15}}, {"k": "array", "rows": 5, "cols": 3, "showTotal": True}],
+    ],
+    "youdo": [
+        [{"k": "countingstick", "step": 3}, {"k": "numberline", "from": 0, "to": 21, "step": 3, "labels": "all"}, {"k": "hundred", "end": 100, "multiples": 3}],
+        [{"k": "numberline", "from": 21, "to": 36, "step": 3, "labels": "all"}, {"k": "hundred", "end": 100, "multiples": 3}, {"k": "countingstick", "step": 3}],
+        [{"k": "countingstick", "step": 3}, {"k": "hundred", "multiples": 3, "window": [1, 30]}],
+        [{"k": "equalgroups", "groups": 6, "each": 3, "total": 18}, {"k": "array", "rows": 6, "cols": 3, "showTotal": True}, {"k": "countingstick", "step": 3}],
+        [{"k": "array", "rows": 15, "cols": 3, "split": 10}, {"k": "countingstick", "step": 3}, {"k": "equalgroups", "groups": 15, "each": 3, "total": "?", "answer": 45}],
+        [{"k": "array", "rows": 21, "cols": 3, "split": 20}, {"k": "countingstick", "step": 3}, {"k": "multchart", "col": 3, "row": 8}],
+        [{"k": "equalgroups", "groups": 5, "each": 3, "total": 16}, {"k": "array", "rows": 5, "cols": 3, "showTotal": True}, {"k": "countingstick", "step": 3}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Omar", "value": 7}, {"label": "Mariam", "value": 21}], "diff": "?", "unit": "cm", "answer": 14}, {"k": "barbuilder", "story": "Omar builds a tower 7 cm tall. Mariam's tower is 3 times as tall. How much taller is Mariam's tower?", "target": {"mode": "compare", "bars": [{"label": "Omar", "value": 7}, {"label": "Mariam", "value": 21}], "diff": "?", "unit": "cm", "answer": 14}}, {"k": "column", "op": "-", "a": 21, "b": 7, "mode": "steps"}],
+    ],
+    "exit": [
+        [{"k": "countingstick", "step": 3}, {"k": "numberline", "from": 0, "to": 18, "step": 3, "labels": "all"}, {"k": "hundred", "end": 100, "multiples": 3}],
+        [{"k": "equalgroups", "groups": 9, "each": 3, "total": 27}, {"k": "array", "rows": 9, "cols": 3, "showTotal": True}, {"k": "countingstick", "step": 3}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "column", "op": "+", "a": 62, "b": 29}, {"k": "numberline", "from": 60, "to": 95, "step": 5, "jumps": [[62, 82, "+20"], [82, 91, "+9"]]}),
+        ({"k": "column", "op": "-", "a": 485, "b": 142}, {"k": "base10", "a": 485, "b": 142, "op": "-", "cols": ["H", "T", "O"]}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": 486}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 486}),
+        ({"k": "clock", "time": "4:25"}, {"k": "clock", "time": "4:25"}),
+    ],
+    "prereq": [
+        ({"k": "numberline", "from": 0, "to": 15, "step": 3, "labels": "all"}, {"k": "numberline", "from": 0, "to": 15, "step": 3, "labels": "all"}),
+        ({"k": "equalgroups", "groups": 4, "each": 3, "total": 12}, {"k": "equalgroups", "groups": 4, "each": 3}),
+        ({"k": "equalgroups", "groups": 4, "each": 3, "total": 12}, {"k": "equalgroups", "groups": 4, "each": 3, "total": 12}),
+    ],
+    "ido": [
+        ({"k": "equalgroups", "groups": 4, "each": 3, "total": 12}, {"k": "equalgroups", "groups": 4, "each": 3, "total": 12}),
+        ({"k": "array", "rows": 19, "cols": 3, "split": 10}, {"k": "array", "rows": 19, "cols": 3, "split": 10}),
+    ],
+    "wedo": [
+        ({"k": "numberline", "from": 0, "to": 24, "step": 3, "labels": "all"}, {"k": "countingstick", "step": 3}),
+        ({"k": "hundred", "multiples": 3, "window": [1, 30]}, {"k": "countingstick", "step": 3}),
+        ({"k": "equalgroups", "groups": 11, "each": 3, "total": 33}, {"k": "barmodel", "mode": "group", "total": 33, "each": 3, "groups": "?", "answer": 11}),
+        ({"k": "coins", "bills": [1, 1, 1], "price": "QR 3"}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 3, "total": "?", "unit": "QR", "answer": 15}),
+    ],
+    "youdo": [
+        ({"k": "equalgroups", "groups": 7, "each": 3, "total": 21}, {"k": "equalgroups", "groups": 7, "each": 3, "total": 21}),
+        ({"k": "numberline", "from": 21, "to": 36, "step": 3, "labels": "all"}, {"k": "hundred", "end": 100, "multiples": 3}),
+        ({"k": "hundred", "multiples": 3, "window": [1, 30]}, {"k": "countingstick", "step": 3}),
+        ({"k": "equalgroups", "groups": 6, "each": 3, "total": 18}, {"k": "equalgroups", "groups": 6, "each": 3, "total": 18}),
+        ({"k": "array", "rows": 15, "cols": 3, "split": 10}, {"k": "array", "rows": 15, "cols": 3, "split": 10}),
+        ({"k": "multchart", "col": 3, "row": 8}, {"k": "array", "rows": 21, "cols": 3, "split": 20}),
+        ({"k": "equalgroups", "groups": 5, "each": 3, "total": 16}, {"k": "numberline", "from": 0, "to": 18, "step": 3, "labels": "all"}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Omar", "value": 7}, {"label": "Mariam", "value": 21}], "diff": "?", "unit": "cm", "answer": 14}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Omar", "value": 7}, {"label": "Mariam", "value": 21}], "diff": "?", "unit": "cm", "answer": 14}),
+    ],
+    "exit": [
+        ({"k": "equalgroups", "groups": 5, "each": 3, "total": 15}, {"k": "equalgroups", "groups": 5, "each": 3, "total": 15}),
+        ({"k": "equalgroups", "groups": 9, "each": 3, "total": 27}, {"k": "array", "rows": 9, "cols": 3, "showTotal": True}),
+    ],
+})

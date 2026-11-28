@@ -271,3 +271,81 @@ L["warm4_guides"] = [
                      tools=[{"k": "pvchart", "cols": ["O", "t"], "digits": 5.2}, {"k": "numberline", "from": 1, "to": 6, "step": 0.5, "decimals": 1, "marks": [1.7, 5.2]}])),
 ]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# percentgrid decimalgrid pvchart fractionbar numberline (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 6}, {"k": "array", "rows": 8, "cols": 6, "showTotal": True}, {"k": "areamodel", "mode": "divide", "a": "?", "b": 6, "area": 48, "answer": 8}],
+        [{"k": "barmodel", "mode": "share", "total": 36, "groups": 2, "each": "?", "answer": 18}, {"k": "decimalgrid", "grid": 100, "shaded": 50}, {"k": "barbuilder", "story": "50% of 36 =", "target": {"mode": "share", "total": 36, "groups": 2, "each": "?", "answer": 18, "k": "barmodel"}}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [26, 9], "answer": 35}, {"k": "numberline", "from": 20, "to": 40, "step": 1, "marks": [26, 35], "jumps": [[26, 35, "+ 9"]]}, {"k": "barbuilder", "story": "Solve: c − 9 = 26 c =", "target": {"mode": "partwhole", "whole": "?", "parts": [26, 9], "answer": 35, "k": "barmodel"}}],
+        [{"k": "column", "op": "-", "a": 5.2, "b": 1.7}, {"k": "pvchart", "cols": ["O", "t"], "digits": 5.2}, {"k": "base10", "a": 5.2, "b": 1.7, "op": "-", "whole": "flat"}],
+    ],
+    "prereq": [
+        [{"k": "percentgrid", "shaded": 31}, {"k": "decimalgrid", "grid": 100, "shaded": 31}, {"k": "thousandgrid", "shaded": 310}],
+        [{"k": "percentgrid", "shaded": 80}, {"k": "decimalgrid", "grid": 100, "shaded": 80}, {"k": "pvchart", "digits": "0.80", "cols": ["O", "t", "h"]}],
+        [{"k": "percentgrid", "shaded": 10}, {"k": "decimalgrid", "grid": 100, "shaded": 10}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.1"}],
+    ],
+    "ido": [
+        [{"k": "percentgrid", "shaded": 56}, {"k": "decimalgrid", "grid": 100, "shaded": 56}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.56"}],
+        [{"k": "percentgrid", "shaded": 80}, {"k": "decimalgrid", "grid": 100, "shaded": 80}, {"k": "fractionbar", "den": 5, "shaded": 4}],
+    ],
+    "wedo": [
+        [{"k": "percentgrid", "shaded": 9}, {"k": "decimalgrid", "grid": 100, "shaded": 9}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.09"}],
+        [{"k": "percentgrid", "shaded": 70}, {"k": "decimalgrid", "grid": 100, "shaded": 70}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.7"}],
+        [{"k": "percentgrid", "shaded": 40}, {"k": "decimalgrid", "grid": 100, "shaded": 40}, {"k": "thousandgrid", "shaded": 400}],
+        [{"k": "percentgrid", "shaded": 75}, {"k": "decimalgrid", "grid": 100, "shaded": 75}, {"k": "fractionbar", "den": 4, "shaded": 3}],
+    ],
+    "youdo": [
+        [{"k": "percentgrid", "shaded": 31}, {"k": "decimalgrid", "grid": 100, "shaded": 31}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.31"}],
+        [{"k": "percentgrid", "shaded": 45}, {"k": "decimalgrid", "grid": 100, "shaded": 45}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.45"}],
+        [{"k": "percentgrid", "shaded": 27}, {"k": "decimalgrid", "grid": 100, "shaded": 27}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.27"}],
+        [{"k": "percentgrid", "shaded": 50}, {"k": "decimalgrid", "grid": 100, "shaded": 50}, {"k": "thousandgrid", "shaded": 500}],
+        [{"k": "percentgrid", "shaded": 3}, {"k": "decimalgrid", "grid": 100, "shaded": 3}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.03"}],
+        [{"k": "percentgrid", "shaded": 75}, {"k": "decimalgrid", "grid": 100, "shaded": 75}, {"k": "fractionbar", "den": 4, "shaded": 3}],
+        [{"k": "percentgrid", "shaded": 85}, {"k": "decimalgrid", "grid": 100, "shaded": 85}, {"k": "numberline", "from": 75, "to": 90, "step": 1, "labels": [75, 80, 85, 90], "marks": [80, 84, 85]}],
+        [{"k": "percentgrid", "shaded": 44}, {"k": "decimalgrid", "grid": 100, "shaded": 44}, {"k": "thousandgrid", "shaded": 440}],
+    ],
+    "exit": [
+        [{"k": "percentgrid", "shaded": 36}, {"k": "decimalgrid", "grid": 100, "shaded": 36}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.36"}],
+        [{"k": "percentgrid", "shaded": 60}, {"k": "decimalgrid", "grid": 100, "shaded": 60}, {"k": "thousandgrid", "shaded": 600}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 48, "rows": 6}, {"k": "array", "rows": 8, "cols": 6, "showTotal": True}),
+        ({"k": "sharemat", "total": 36, "groups": 2, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 36, "groups": 2, "each": "?", "answer": 18}),
+        ({"k": "numberline", "from": 20, "to": 40, "step": 1, "marks": [26, 35], "jumps": [[26, 35, "+ 9"]]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [26, 9], "answer": 35}),
+        ({"k": "pvchart", "cols": ["O", "t"], "digits": 5.2}, {"k": "numberline", "from": 1, "to": 6, "step": 0.5, "decimals": 1, "marks": [1.7, 5.2]}),
+    ],
+    "prereq": [
+        ({"k": "decimalgrid", "grid": 100, "shaded": 31}, {"k": "percentgrid", "shaded": 31}),
+        ({"k": "decimalgrid", "grid": 100, "shaded": 80}, {"k": "fractionbar", "den": 5, "shaded": 4}),
+        ({"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.1"}, {"k": "decimalgrid", "grid": 100, "shaded": 10}),
+    ],
+    "ido": [
+        ({"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.56"}, {"k": "decimalgrid", "grid": 100, "shaded": 56}),
+        ({"k": "decimalgrid", "grid": 100, "shaded": 80}, {"k": "numberline", "from": 0, "to": 1, "step": 0.2, "decimals": 1, "marks": [0.8]}),
+    ],
+    "wedo": [
+        ({"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.09"}, {"k": "decimalgrid", "grid": 100, "shaded": 9}),
+        ({"k": "decimalgrid", "grid": 100, "shaded": 70}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.7"}),
+        ({"k": "decimalgrid", "grid": 100, "shaded": 40}, {"k": "decimalgrid", "grid": 100, "shaded": 14}),
+        ({"k": "decimalgrid", "grid": 100, "shaded": 75}, {"k": "fractionbar", "den": 4, "shaded": 3}),
+    ],
+    "youdo": [
+        ({"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.31"}, {"k": "decimalgrid", "grid": 100, "shaded": 31}),
+        ({"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.45"}, {"k": "decimalgrid", "grid": 100, "shaded": 45}),
+        ({"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.27"}, {"k": "decimalgrid", "grid": 100, "shaded": 27}),
+        ({"k": "decimalgrid", "grid": 100, "shaded": 50}, {"k": "decimalgrid", "grid": 100, "shaded": 30}),
+        ({"k": "decimalgrid", "grid": 100, "shaded": 3}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.03"}),
+        ({"k": "decimalgrid", "grid": 100, "shaded": 75}, {"k": "fractionbar", "den": 4, "shaded": 3}),
+        ({"k": "decimalgrid", "grid": 100, "shaded": 85}, {"k": "numberline", "from": 75, "to": 90, "step": 1, "labels": [75, 80, 85, 90], "marks": [80, 84, 85]}),
+        ({"k": "decimalgrid", "grid": 100, "shaded": 44}, {"k": "multchart", "col": 4}),
+    ],
+    "exit": [
+        ({"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.36"}, {"k": "decimalgrid", "grid": 100, "shaded": 36}),
+        ({"k": "decimalgrid", "grid": 100, "shaded": 60}, {"k": "decimalgrid", "grid": 100, "shaded": 35}),
+    ],
+})

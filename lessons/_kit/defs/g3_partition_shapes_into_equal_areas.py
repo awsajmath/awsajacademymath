@@ -343,3 +343,85 @@ L["warm4_guides"] = [
                   "“Count the minutes in 5s.”", "Ask: “Has the hour hand reached 7?”", [{"k": "clock", "time": "6:40"}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "array", "rows": 4, "cols": 9, "showTotal": True}, {"k": "countingstick", "step": 9}, {"k": "multchart", "hit": [4, 9]}],
+        [{"k": "pvchart", "digits": 503}, {"k": "base10", "a": 503, "op": "show", "cols": ["H", "T", "O"]}, {"k": "arrowcards", "n": 503, "split": True}],
+        [{"k": "coins", "bills": [1], "coins": [50, 25, 10], "grade": "Grade 2"}, {"k": "numberline", "from": 0, "to": 190, "step": 10, "labels": "ends", "jumps": [[0, 100, "+100"], [100, 150, "+50"], [150, 175, "+25"], [175, 185, "+10"]], "label": "dh"}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 200, "step": 100, "label": "dh"}, "pairs": [["QR 1 and 85 dh", "?"]], "answers": [185]}],
+        [{"k": "clock", "time": "6:40"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 40, "show": "?", "answer": 40}], "label": "Minutes past the hour"}, {"k": "countingstick", "step": 5, "ask": [8]}],
+    ],
+    "prereq": [
+        [{"k": "partition", "shape": "rectangle", "parts": 2, "ways": 2}, {"k": "grid", "rows": 2, "cols": 4}, {"k": "areatiles", "cols": 4, "rows": 2}],
+        [{"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1, "bars": 1}, {"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}],
+        [{"k": "partition", "shape": "circle", "parts": 4, "shade": 1}, {"k": "fractionbar", "den": 4, "shaded": 1, "labelParts": True}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+    ],
+    "ido": [
+        [{"k": "partition", "shape": "rectangle", "parts": 4, "shade": 1}, {"k": "fractionbar", "den": 4, "shaded": 1, "bars": 1}, {"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}],
+        [{"k": "partition", "shape": "rectangle", "parts": 4, "ways": 2}, {"k": "grid", "rows": 4, "cols": 4}, {"k": "areatiles", "cols": 4, "rows": 4}],
+        [{"k": "partition", "shape": "rectangle", "parts": 2, "ways": 2}, {"k": "grid", "rows": 2, "cols": 4}, {"k": "areatiles", "cols": 4, "rows": 2}],
+    ],
+    "wedo": [
+        [{"k": "partition", "shape": "rectangle", "parts": 3, "ways": 2}, {"k": "grid", "rows": 3, "cols": 6}, {"k": "areatiles", "cols": 6, "rows": 3}],
+        [{"k": "patternblocks", "outline": "hexagon", "pieces": ["triangle", "triangle", "triangle", "triangle", "triangle", "triangle"]}, {"k": "partition", "shape": "hexagon", "parts": 6, "shade": 1}, {"k": "fractionbar", "den": 6, "shaded": 1, "labelParts": True}],
+        [{"k": "partition", "shape": "rectangle", "parts": 4, "ways": 2}, {"k": "grid", "rows": 4, "cols": 4}, {"k": "areatiles", "cols": 4, "rows": 4}],
+        [{"k": "partition", "shape": "circle", "parts": 4, "shade": 1}, {"k": "fractionbar", "den": 4, "shaded": 1, "labelParts": True}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+    ],
+    "youdo": [
+        [{"k": "partition", "shape": "rectangle", "parts": 6, "shade": 1}, {"k": "fractionbar", "den": 6, "shaded": 1, "bars": 1}, {"k": "paperfold", "shape": "strip", "parts": 6, "shade": 1}],
+        [{"k": "partition", "shape": "circle", "parts": 8, "shade": 1}, {"k": "fractionbar", "den": 8, "shaded": 1, "labelParts": True}, {"k": "fractioncircles", "den": 8, "shaded": 1}],
+        [{"k": "partition", "shape": "circle", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1, "labelParts": True}, {"k": "fractioncircles", "den": 2, "shaded": 1}],
+        [{"k": "partition", "shape": "rectangle", "parts": 2, "ways": 2}, {"k": "grid", "rows": 3, "cols": 4}, {"k": "areatiles", "cols": 4, "rows": 3}],
+        [{"k": "partition", "shape": "rectangle", "parts": 4, "ways": 2}, {"k": "grid", "rows": 2, "cols": 8}, {"k": "areatiles", "cols": 8, "rows": 2}],
+        [{"k": "partition", "shape": "rectangle", "parts": 2, "ways": 2}, {"k": "grid", "rows": 2, "cols": 4}, {"k": "areatiles", "cols": 4, "rows": 2}],
+        [{"k": "partition", "shape": "rectangle", "parts": 2, "ways": 2}, {"k": "grid", "rows": 4, "cols": 4}, {"k": "fractionbar", "den": 4, "shaded": 1, "bars": 1}],
+        [{"k": "partition", "shape": "rectangle", "parts": 3, "ways": 2}, {"k": "grid", "rows": 2, "cols": 6}, {"k": "areatiles", "cols": 6, "rows": 2}],
+    ],
+    "exit": [
+        [{"k": "partition", "shape": "rectangle", "parts": 3, "shade": 1}, {"k": "fractionbar", "den": 3, "shaded": 1, "bars": 1}, {"k": "paperfold", "shape": "strip", "parts": 3, "shade": 1}],
+        [{"k": "partition", "shape": "rectangle", "parts": 3, "ways": 2}, {"k": "grid", "rows": 3, "cols": 3}, {"k": "areatiles", "cols": 3, "rows": 3}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "equalgroups", "groups": 4, "each": 9, "total": 36}, {"k": "array", "rows": 4, "cols": 9, "showTotal": True}),
+        ({"k": "base10", "a": 503, "op": "show", "cols": ["H", "T", "O"]}, {"k": "numberline", "from": 490, "to": 510, "step": 1, "labels": [490, 500, 510], "marks": [503], "jumps": [[503, 493, "−10"]]}),
+        ({"k": "coins", "bills": [1], "coins": [50, 25, 10], "grade": "Grade 2"}, {"k": "numberline", "from": 0, "to": 190, "step": 10, "labels": "ends", "jumps": [[0, 100, "+100"], [100, 150, "+50"], [150, 175, "+25"], [175, 185, "+10"]], "label": "dh"}),
+        ({"k": "clock", "time": "6:40"}, {"k": "clock", "time": "6:40"}),
+    ],
+    "prereq": [
+        ({"k": "areatiles", "cols": 4, "rows": 2}, {"k": "partition", "shape": "rectangle", "parts": 2, "ways": 2}),
+        ({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}, {"k": "partition", "shape": "circle", "parts": 4, "shade": 1}),
+    ],
+    "ido": [
+        ({"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}, {"k": "partition", "shape": "rectangle", "parts": 4, "shade": 1}),
+        ({"k": "areatiles", "cols": 4, "rows": 4}, {"k": "grid", "rows": 4, "cols": 4}),
+        ({"k": "areatiles", "cols": 4, "rows": 2}, {"k": "grid", "rows": 2, "cols": 4}),
+    ],
+    "wedo": [
+        ({"k": "areatiles", "cols": 6, "rows": 3}, {"k": "grid", "rows": 3, "cols": 6}),
+        ({"k": "patternblocks", "set": "blocks"}, {"k": "partition", "shape": "hexagon", "parts": 6, "shade": 1}),
+        ({"k": "areatiles", "cols": 4, "rows": 4}, {"k": "grid", "rows": 4, "cols": 4}),
+        ({"k": "fractioncircles", "den": 4, "shaded": 1}, {"k": "partition", "shape": "circle", "parts": 4, "shade": 1}),
+    ],
+    "youdo": [
+        ({"k": "paperfold", "shape": "strip", "parts": 6, "shade": 1}, {"k": "partition", "shape": "rectangle", "parts": 6, "shade": 1}),
+        ({"k": "paperfold", "shape": "strip", "parts": 8, "shade": 1}, {"k": "partition", "shape": "circle", "parts": 8, "shade": 1}),
+        ({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "partition", "shape": "circle", "parts": 2, "shade": 1}),
+        ({"k": "areatiles", "cols": 4, "rows": 3}, {"k": "grid", "rows": 3, "cols": 4}),
+        ({"k": "areatiles", "cols": 8, "rows": 2}, {"k": "grid", "rows": 2, "cols": 8}),
+        ({"k": "areatiles", "cols": 4, "rows": 2}, {"k": "grid", "rows": 2, "cols": 4}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}, {"k": "grid", "rows": 4, "cols": 4}),
+        ({"k": "areatiles", "cols": 6, "rows": 2}, {"k": "grid", "rows": 2, "cols": 6}),
+    ],
+    "exit": [
+        ({"k": "paperfold", "shape": "strip", "parts": 3, "shade": 1}, {"k": "partition", "shape": "rectangle", "parts": 3, "shade": 1}),
+        ({"k": "areatiles", "cols": 3, "rows": 3}, {"k": "grid", "rows": 3, "cols": 3}),
+    ],
+})

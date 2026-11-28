@@ -258,3 +258,83 @@ L["warm4_guides"] = [
        (["Set a clock to 2:45.", "Move the minute hand to 3:00: 15 minutes.", "Move on to 3:30: 30 more. 45 in all."], ["Draw a time line 2:45, 3:00, 3:30.", "Label the jumps 15 and 30."], "“Jump to the hour first, then on.”")),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# fractionofset barmodel equalgroups column fractionbar (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 8, "hit": [7, 8]}, {"k": "barmodel", "mode": "share", "total": 56, "groups": 8, "each": "?", "answer": 7}, {"k": "array", "rows": 7, "cols": 8, "showTotal": True}],
+        [{"k": "convert", "pair": "kg-g", "rows": [1, 2, 3]}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 1000, "total": "?", "answer": 3000, "unit": "g"}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "kg"}, "bottom": {"from": 0, "to": 3000, "step": 1000, "label": "g"}, "pairs": [[1, 1000], [2, 2000], [3, 3000]]}],
+        [{"k": "mixedfrac", "num": 11, "den": 4}, {"k": "fractionbar", "den": 4, "shaded": 11, "bars": 3}, {"k": "numberline", "from": 0, "to": 3, "den": 4, "labels": "ends", "marks": [{"at": "11/4", "show": "?", "answer": "11/4"}]}],
+        [{"k": "clock", "time": "2:45", "to": "3:30"}, {"k": "numberline", "from": 0, "to": 50, "step": 5, "jumps": [[0, 15, "to 3:00"], [15, 45, "to 3:30"]]}, {"k": "timeline", "start": "2:45", "end": "3:30", "ticks": 5}],
+    ],
+    "prereq": [
+        [{"k": "column", "op": "÷", "a": "2100", "b": "7", "mode": "steps"}, {"k": "pvchart", "digits": "2100", "cols": ["Th", "H", "T", "O"]}, {"k": "areamodel", "mode": "divide", "a": "?", "b": 7, "area": 2100, "answer": 300}],
+        [{"k": "fractionofset", "total": 12, "num": 1, "den": 3, "answer": 4}, {"k": "barmodel", "mode": "share", "total": 12, "groups": 3, "each": 4}, {"k": "equalgroups", "groups": 3, "each": 4, "total": 12}],
+        [{"k": "fractionbar", "den": 6, "shaded": 5}, {"k": "fractionstrips", "dens": [1, 6], "shade": {"6": 5}}, {"k": "numberline", "from": 0, "to": 1, "den": 6, "labels": "ends", "marks": [{"at": "5/6", "show": "?", "answer": "5/6"}]}],
+    ],
+    "ido": [
+        [{"k": "fractionofset", "total": 30, "num": 1, "den": 6, "answer": 5}, {"k": "barmodel", "mode": "share", "total": 30, "groups": 6, "each": 5}, {"k": "equalgroups", "groups": 6, "each": 5, "total": 30}],
+        [{"k": "fractionofset", "total": 30, "num": 5, "den": 6, "answer": 25}, {"k": "barmodel", "mode": "share", "total": 30, "groups": 6, "each": 5}, {"k": "equalgroups", "groups": 6, "each": 5, "total": 30}],
+        [{"k": "fractionofset", "total": 176, "num": 3, "den": 8, "answer": 66}, {"k": "barmodel", "mode": "share", "total": 176, "groups": 8, "each": 22}, {"k": "column", "op": "÷", "a": "176", "b": "8", "mode": "steps"}],
+    ],
+    "wedo": [
+        [{"k": "fractionofset", "total": 36, "num": 2, "den": 3, "answer": 24}, {"k": "barmodel", "mode": "share", "total": 36, "groups": 3, "each": 12}, {"k": "equalgroups", "groups": 3, "each": 12, "total": 36}],
+        [{"k": "fractionofset", "total": 300, "num": 4, "den": 5, "answer": 240}, {"k": "barmodel", "mode": "share", "total": 300, "groups": 5, "each": 60}, {"k": "fractionbar", "den": 5, "shaded": 4, "bars": 1}],
+        [{"k": "fractionofset", "total": 490, "num": 7, "den": 10, "answer": 343}, {"k": "column", "op": "×", "a": "49", "b": "7", "mode": "steps"}, {"k": "pvchart", "digits": "49", "cols": ["T", "O"]}],
+        [{"k": "fractionofset", "total": 120, "num": 1, "den": 2}, {"k": "barmodel", "mode": "share", "total": 120, "groups": 2, "each": 60}, {"k": "fractionbar", "den": 2, "shaded": 1, "bars": 1}],
+    ],
+    "youdo": [
+        [{"k": "fractionofset", "total": 28, "num": 1, "den": 4, "answer": 7}, {"k": "barmodel", "mode": "share", "total": 28, "groups": 4, "each": 7}, {"k": "equalgroups", "groups": 4, "each": 7, "total": 28}],
+        [{"k": "fractionofset", "total": 28, "num": 3, "den": 4, "answer": 21}, {"k": "barmodel", "mode": "share", "total": 28, "groups": 4, "each": 7}, {"k": "equalgroups", "groups": 4, "each": 7, "total": 28}],
+        [{"k": "fractionofset", "total": 45, "num": 2, "den": 5, "answer": 18}, {"k": "barmodel", "mode": "share", "total": 45, "groups": 5, "each": 9}, {"k": "equalgroups", "groups": 5, "each": 9, "total": 45}],
+        [{"k": "fractionofset", "total": 96, "num": 5, "den": 8, "answer": 60}, {"k": "barmodel", "mode": "share", "total": 96, "groups": 8, "each": 12}, {"k": "equalgroups", "groups": 8, "each": 12, "total": 96}],
+        [{"k": "fractionofset", "total": 63, "num": 3, "den": 7, "answer": 27}, {"k": "barmodel", "mode": "share", "total": 63, "groups": 7, "each": 9}, {"k": "equalgroups", "groups": 7, "each": 9, "total": 63}],
+        [{"k": "barmodel", "mode": "share", "total": 960, "groups": 12, "each": 80}, {"k": "barbuilder", "story": "Find the missing numerator.", "target": {"mode": "share", "total": 960, "groups": 12, "each": 80, "k": "barmodel"}}],
+        [{"k": "fractionofset", "total": 540, "num": 4, "den": 9}, {"k": "barmodel", "mode": "share", "total": 540, "groups": 9, "each": 60}, {"k": "fractionbar", "den": 9, "shaded": 4, "bars": 1}],
+        [{"k": "fractionofset", "total": 18, "num": 2, "den": 3, "answer": 12}, {"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": 5}, {"k": "equalgroups", "groups": 4, "each": 5, "total": 20}],
+    ],
+    "exit": [
+        [{"k": "fractionofset", "total": 200, "num": 3, "den": 5, "answer": 120}, {"k": "barmodel", "mode": "share", "total": 200, "groups": 5, "each": 40}, {"k": "fractionbar", "den": 5, "shaded": 3, "bars": 1}],
+        [{"k": "fractionofset", "total": 240, "num": 5, "den": 6, "answer": 200}, {"k": "barmodel", "mode": "share", "total": 240, "groups": 6, "each": 40}, {"k": "fractionbar", "den": 6, "shaded": 5, "bars": 1}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "sharemat", "total": 56, "groups": 8, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 56, "groups": 8, "each": "?", "answer": 7}),
+        ({"k": "barmodel", "mode": "equal", "groups": 3, "each": 1000, "total": "?", "answer": 3000, "unit": "g"}, {"k": "convert", "pair": "kg-g", "rows": [1, 2, 3]}),
+        ({"k": "fractionbar", "den": 4, "shaded": 11, "bars": 3}, {"k": "mixedfrac", "num": 11, "den": 4}),
+        ({"k": "clock", "time": "2:45", "to": "3:30"}, {"k": "numberline", "from": 0, "to": 50, "step": 5, "jumps": [[0, 15, "to 3:00"], [15, 45, "to 3:30"]]}),
+    ],
+    "prereq": [
+        ({"k": "pvchart", "digits": "2100", "cols": ["Th", "H", "T", "O"]}, {"k": "column", "op": "÷", "a": "2100", "b": "7", "mode": "steps"}),
+        ({"k": "sharemat", "total": 12, "groups": 3, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 12, "groups": 3, "each": 4}),
+        ({"k": "fractionbar", "den": 6, "shaded": 5}, {"k": "numberline", "from": 0, "to": 1, "den": 6, "labels": "ends", "marks": [{"at": "5/6", "show": "?", "answer": "5/6"}]}),
+    ],
+    "ido": [
+        ({"k": "sharemat", "total": 30, "groups": 6, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 30, "groups": 6, "each": 5}),
+        ({"k": "sharemat", "total": 30, "groups": 6, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 30, "groups": 6, "each": 5}),
+        ({"k": "fractionofset", "total": 176, "num": 3, "den": 8, "answer": 66}, {"k": "barmodel", "mode": "share", "total": 176, "groups": 8, "each": 22}),
+    ],
+    "wedo": [
+        ({"k": "sharemat", "total": 36, "groups": 3, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 36, "groups": 3, "each": 12}),
+        ({"k": "fractionofset", "total": 300, "num": 4, "den": 5, "answer": 240}, {"k": "barmodel", "mode": "share", "total": 300, "groups": 5, "each": 60}),
+        ({"k": "fractionofset", "total": 490, "num": 7, "den": 10, "answer": 343}, {"k": "column", "op": "×", "a": "49", "b": "7", "mode": "steps"}),
+        ({"k": "fractionofset", "total": 120, "num": 1, "den": 2}, {"k": "barmodel", "mode": "share", "total": 120, "groups": 2, "each": 60}),
+    ],
+    "youdo": [
+        ({"k": "sharemat", "total": 28, "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 28, "groups": 4, "each": 7}),
+        ({"k": "sharemat", "total": 28, "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 28, "groups": 4, "each": 7}),
+        ({"k": "sharemat", "total": 45, "groups": 5, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 45, "groups": 5, "each": 9}),
+        ({"k": "equalgroups", "groups": 8, "each": 12, "total": 96}, {"k": "barmodel", "mode": "share", "total": 96, "groups": 8, "each": 12}),
+        ({"k": "equalgroups", "groups": 7, "each": 9, "total": 63}, {"k": "barmodel", "mode": "share", "total": 63, "groups": 7, "each": 9}),
+        ({"k": "barmodel", "mode": "share", "total": 960, "groups": 12, "each": 80}, {"k": "barbuilder", "story": "Find the missing numerator.", "target": {"mode": "share", "total": 960, "groups": 12, "each": 80, "k": "barmodel"}}),
+        ({"k": "fractionbar", "den": 9, "shaded": 4, "bars": 1}, {"k": "barmodel", "mode": "share", "total": 540, "groups": 9, "each": 60}),
+        ({"k": "sharemat", "total": 20, "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": 5}),
+    ],
+    "exit": [
+        ({"k": "fractionofset", "total": 200, "num": 3, "den": 5, "answer": 120}, {"k": "barmodel", "mode": "share", "total": 200, "groups": 5, "each": 40}),
+        ({"k": "fractionofset", "total": 240, "num": 5, "den": 6, "answer": 200}, {"k": "barmodel", "mode": "share", "total": 240, "groups": 6, "each": 40}),
+    ],
+})

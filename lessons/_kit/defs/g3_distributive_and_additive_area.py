@@ -263,3 +263,85 @@ L["warm4_guides"] = [
                      say="“Split a hard fact into 2 easy facts.”", ideas="Count in 7s on fingers.", tools=[AR(8, 7, 5)])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "base10", "a": 56, "b": 27, "op": "+", "cols": ["T", "O"]}, {"k": "column", "op": "+", "a": 56, "b": 27}, {"k": "numberline", "from": 50, "to": 90, "step": 1, "labels": [50, 56, 76, 83, 90], "jumps": [[56, 76, "+20"], [76, 83, "+7"]]}],
+        [{"k": "numberline", "from": 300, "to": 400, "step": 10, "marks": [347, 350]}, {"k": "compare", "a": 347, "b": 350, "towers": True}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 347}],
+        [{"k": "clock", "time": "7:15"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 15, "show": "?", "answer": 15}], "label": "Minutes past the hour"}, {"k": "countingstick", "step": 5, "ask": [3]}],
+        [{"k": "array", "rows": 8, "cols": 7, "showTotal": True, "split": 5}, {"k": "countingstick", "step": 7, "ask": [8]}, {"k": "multchart", "hit": [8, 7]}],
+    ],
+    "prereq": [
+        [{"k": "areamodel", "a": 6, "b": 3, "units": True}, {"k": "array", "rows": 6, "cols": 3, "showTotal": True}, {"k": "grid", "cols": 3, "rows": 6}],
+        [{"k": "areamodel", "a": 2, "b": 4, "units": True}, {"k": "array", "rows": 2, "cols": 4, "showTotal": True}, {"k": "grid", "cols": 4, "rows": 2}],
+        [{"k": "numberline", "from": 20, "to": 45, "jumps": [[24, 34, "+10"], [34, 42, "+8"]]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [24, 18], "answer": 42}, {"k": "column", "op": "+", "a": 24, "b": 18, "mode": "steps"}],
+    ],
+    "ido": [
+        [{"k": "areamodel", "a": 4, "b": 7, "units": True, "split": [[4], [4, 3]]}, {"k": "array", "rows": 4, "cols": 7, "showTotal": True, "split": 4}, {"k": "grid", "cols": 7, "rows": 4}],
+        [{"k": "areamodel", "a": 3, "b": 8, "units": True, "split": [[3], [5, 3]]}, {"k": "array", "rows": 3, "cols": 8, "showTotal": True, "split": 5}, {"k": "grid", "cols": 8, "rows": 3}],
+        [{"k": "areamodel", "a": 5, "b": 6, "units": True}, {"k": "array", "rows": 2, "cols": 6, "showTotal": True}, {"k": "grid", "rows": 5, "cols": 6}],
+    ],
+    "wedo": [
+        [{"k": "areamodel", "a": 6, "b": 9, "units": True, "split": [[6], [5, 4]]}, {"k": "array", "rows": 6, "cols": 9, "showTotal": True, "split": 5}, {"k": "grid", "cols": 9, "rows": 6}],
+        [{"k": "areamodel", "a": 2, "b": 5, "units": True}, {"k": "array", "rows": 2, "cols": 5, "showTotal": True}, {"k": "grid", "cols": 5, "rows": 2}],
+        [{"k": "areamodel", "a": 3, "b": 7, "units": True}, {"k": "array", "rows": 3, "cols": 7, "showTotal": True}, {"k": "grid", "cols": 7, "rows": 3}],
+        [{"k": "areamodel", "a": 4, "b": 6, "units": True, "split": [[4], [4, 2]]}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True, "split": 4}, {"k": "grid", "cols": 6, "rows": 4}],
+    ],
+    "youdo": [
+        [{"k": "areamodel", "a": 3, "b": 6, "units": True, "split": [[3], [4, 2]]}, {"k": "array", "rows": 3, "cols": 6, "showTotal": True, "split": 4}, {"k": "grid", "cols": 6, "rows": 3}],
+        [{"k": "areamodel", "a": 2, "b": 4, "units": True}, {"k": "array", "rows": 2, "cols": 4, "showTotal": True}, {"k": "grid", "cols": 4, "rows": 2}],
+        [{"k": "areamodel", "a": 2, "b": 9, "units": True, "split": [[2], [5, 4]]}, {"k": "array", "rows": 2, "cols": 9, "showTotal": True, "split": 5}, {"k": "grid", "cols": 9, "rows": 2}],
+        [{"k": "areamodel", "a": 3, "b": 6, "units": True}, {"k": "array", "rows": 3, "cols": 6, "showTotal": True}, {"k": "grid", "cols": 6, "rows": 3}],
+        [{"k": "areamodel", "a": 7, "b": 8, "units": True, "split": [[7], [5, 3]]}, {"k": "array", "rows": 7, "cols": 8, "showTotal": True, "split": 5}, {"k": "grid", "cols": 8, "rows": 7}],
+        [{"k": "areamodel", "a": 2, "b": 8, "units": True}, {"k": "array", "rows": 2, "cols": 8, "showTotal": True}, {"k": "grid", "cols": 8, "rows": 2}],
+        [{"k": "areamodel", "a": 5, "b": 5, "units": True}, {"k": "array", "rows": 3, "cols": 5, "showTotal": True}, {"k": "grid", "rows": 5, "cols": 5}],
+        [{"k": "areamodel", "a": 4, "b": 9, "units": True}, {"k": "array", "rows": 4, "cols": 9, "showTotal": True}, {"k": "grid", "cols": 9, "rows": 4}],
+    ],
+    "exit": [
+        [{"k": "areamodel", "a": 4, "b": 8, "units": True, "split": [[4], [5, 3]]}, {"k": "array", "rows": 4, "cols": 8, "showTotal": True, "split": 5}, {"k": "grid", "cols": 8, "rows": 4}],
+        [{"k": "areamodel", "a": 2, "b": 6, "units": True}, {"k": "array", "rows": 2, "cols": 6, "showTotal": True}, {"k": "grid", "cols": 6, "rows": 2}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "base10", "a": 56, "b": 27, "op": "+", "cols": ["T", "O"]}, {"k": "numberline", "from": 50, "to": 90, "step": 1, "labels": [50, 56, 76, 83, 90], "jumps": [[56, 76, "+20"], [76, 83, "+7"]]}),
+        ({"k": "base10", "a": 347, "op": "show", "cols": ["H", "T", "O"]}, {"k": "numberline", "from": 300, "to": 400, "step": 10, "marks": [347, 350]}),
+        ({"k": "clock", "time": "7:15"}, {"k": "clock", "time": "7:15"}),
+        ({"k": "array", "rows": 8, "cols": 7, "showTotal": True, "split": 5}, {"k": "array", "rows": 8, "cols": 7, "showTotal": True, "split": 5}),
+    ],
+    "prereq": [
+        ({"k": "equalgroups", "groups": 6, "each": 3, "total": "?", "answer": 18}, {"k": "array", "rows": 6, "cols": 3, "showTotal": True}),
+        ({"k": "areatiles", "cols": 4, "rows": 2}, {"k": "grid", "cols": 4, "rows": 2}),
+        ({"k": "base10", "a": 24, "b": 18, "op": "+", "cols": ["T", "O"]}, {"k": "numberline", "from": 20, "to": 45, "jumps": [[24, 34, "+10"], [34, 42, "+8"]]}),
+    ],
+    "ido": [
+        ({"k": "areatiles", "cols": 7, "rows": 4}, {"k": "grid", "cols": 7, "rows": 4}),
+        ({"k": "areatiles", "cols": 8, "rows": 3}, {"k": "grid", "cols": 8, "rows": 3}),
+        ({"k": "areatiles", "cols": 6, "rows": 5}, {"k": "grid", "rows": 5, "cols": 6}),
+    ],
+    "wedo": [
+        ({"k": "areatiles", "cols": 9, "rows": 6}, {"k": "areamodel", "a": 6, "b": 9, "units": True, "split": [[6], [5, 4]]}),
+        ({"k": "areatiles", "cols": 5, "rows": 2}, {"k": "grid", "cols": 5, "rows": 2}),
+        ({"k": "areatiles", "cols": 7, "rows": 3}, {"k": "grid", "cols": 7, "rows": 3}),
+        ({"k": "areatiles", "cols": 6, "rows": 4}, {"k": "grid", "cols": 6, "rows": 4}),
+    ],
+    "youdo": [
+        ({"k": "areatiles", "cols": 6, "rows": 3}, {"k": "areamodel", "a": 3, "b": 6, "units": True, "split": [[3], [4, 2]]}),
+        ({"k": "areatiles", "cols": 4, "rows": 2}, {"k": "grid", "cols": 4, "rows": 2}),
+        ({"k": "areatiles", "cols": 9, "rows": 2}, {"k": "areamodel", "a": 2, "b": 9, "units": True, "split": [[2], [5, 4]]}),
+        ({"k": "areatiles", "cols": 6, "rows": 3}, {"k": "grid", "cols": 6, "rows": 3}),
+        ({"k": "areatiles", "cols": 8, "rows": 7}, {"k": "areamodel", "a": 7, "b": 8, "units": True, "split": [[7], [5, 3]]}),
+        ({"k": "areatiles", "cols": 8, "rows": 2}, {"k": "grid", "cols": 8, "rows": 2}),
+        ({"k": "areatiles", "cols": 5, "rows": 5}, {"k": "grid", "rows": 5, "cols": 5}),
+        ({"k": "areatiles", "cols": 9, "rows": 4}, {"k": "grid", "cols": 9, "rows": 4}),
+    ],
+    "exit": [
+        ({"k": "areatiles", "cols": 8, "rows": 4}, {"k": "areamodel", "a": 4, "b": 8, "units": True, "split": [[4], [5, 3]]}),
+        ({"k": "areatiles", "cols": 6, "rows": 2}, {"k": "grid", "cols": 6, "rows": 2}),
+    ],
+})

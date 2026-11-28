@@ -306,3 +306,81 @@ L["warm4_guides"] = [
                      [{"k": "column", "op": "×", "a": 34, "b": 26}, {"k": "array", "rows": 6, "cols": 34, "showTotal": True}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# convert doublenumberline jug scale ruler datatable numberline (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 9, "hit": [8, 9]}, {"k": "array", "rows": 8, "cols": 9}, {"k": "areamodel", "a": 8, "b": 9, "split": [[8], [5, 4]]}],
+        [{"k": "barmodel", "mode": "share", "total": 8, "groups": 2, "each": "?", "answer": 4}, {"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "barbuilder", "story": "1 2 × 8 =", "target": {"mode": "share", "total": 8, "groups": 2, "each": "?", "answer": 4, "k": "barmodel"}}],
+        [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4500}, {"k": "arrowcards", "n": "4500"}, {"k": "numberline", "from": 4000, "to": 5000, "step": 100, "labels": "ends", "marks": [4500]}],
+        [{"k": "column", "op": "×", "a": 34, "b": 26}, {"k": "grid", "cols": 34, "rows": 26}, {"k": "pvchart", "digits": "34", "cols": ["T", "O"]}],
+    ],
+    "prereq": [
+        [{"k": "convert", "pair": "l-ml", "rows": [1, 2, 3, 4]}, {"k": "scale", "mode": "dial", "value": 500, "max": 1000, "step": 100, "unit": "g"}, {"k": "datatable", "title": "Metric units", "cols": ["Length", "Mass", "Capacity"], "rows": ["small", "", "", "big"], "data": [["mm", "g", "mL"], ["cm", "kg", "L"], ["m", "t", ""], ["km", "", ""]]}],
+        [{"k": "convert", "pair": "km-m", "rows": [1]}, {"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "km"}, "bottom": {"from": 0, "to": 1000, "step": 1000, "label": "m"}, "pairs": [[1, 1000]]}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "marks": [1, 1000]}],
+        [{"k": "convert", "pair": "m-cm", "rows": [1, 2, 3, 4]}, {"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 7, "object": "ribbon"}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[0, 7, "7 cm"]]}],
+    ],
+    "ido": [
+        [{"k": "convert", "pair": "km-m", "rows": [1, 2, 3, 4]}, {"k": "ruler", "unit": "cm", "mm": True}, {"k": "datatable", "title": "Metric units", "cols": ["Length", "Mass", "Capacity"], "rows": ["small", "", "", "big"], "data": [["mm", "g", "mL"], ["cm", "kg", "L"], ["m", "t", ""], ["km", "", ""]]}],
+        [{"k": "convert", "from": "t", "to": "kg", "factor": 1000, "rows": [1, 2]}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "t"}, "bottom": {"from": 0, "to": 2000, "step": 1000, "label": "kg"}, "pairs": [[1, 1000], [2, 2000]]}, {"k": "scale", "mode": "dial", "value": 150, "max": 1000, "step": 100, "unit": "g"}],
+    ],
+    "wedo": [
+        [{"k": "convert", "pair": "l-ml", "rows": [1]}, {"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "L"}, "bottom": {"from": 0, "to": 1000, "step": 1000, "label": "ml"}, "pairs": [[1, 1000]]}, {"k": "jug", "value": 200, "max": 1000, "step": 100, "unit": "mL"}],
+        [{"k": "convert", "pair": "m-cm", "rows": [1, 2]}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "m"}, "bottom": {"from": 0, "to": 200, "step": 100, "label": "cm"}, "pairs": [[1, 100], [2, 200]]}, {"k": "numberline", "from": 0, "to": 3, "step": 1, "marks": [2]}],
+        [{"k": "convert", "pair": "km-m", "rows": [1]}, {"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "km"}, "bottom": {"from": 0, "to": 1000, "step": 1000, "label": "m"}, "pairs": [[1, 1000]]}, {"k": "ratiotable", "rows": ["km", "m"], "pairs": [[1, 1000]], "moves": True}],
+        [{"k": "convert", "pair": "l-ml", "rows": [1, 2, 3, 4]}, {"k": "jug", "value": 150, "max": 1000, "step": 100, "unit": "mL"}],
+    ],
+    "youdo": [
+        [{"k": "convert", "pair": "km-m", "rows": [1, 2, 3, 4]}, {"k": "ruler", "unit": "cm", "mm": True}, {"k": "datatable", "title": "Metric units", "cols": ["Length", "Mass", "Capacity"], "rows": ["small", "", "", "big"], "data": [["mm", "g", "mL"], ["cm", "kg", "L"], ["m", "t", ""], ["km", "", ""]]}],
+        [{"k": "convert", "pair": "km-m", "rows": [1, 2, 3, 4]}, {"k": "ruler", "unit": "cm", "length": 20, "start": 0, "end": 15, "object": "pencil"}],
+        [{"k": "convert", "pair": "l-ml", "rows": [1, 8]}, {"k": "doublenumberline", "top": {"from": 0, "to": 8, "step": 1, "label": "L"}, "bottom": {"from": 0, "to": 8000, "step": 1000, "label": "ml"}, "pairs": [[1, 1000], [8, 8000]]}, {"k": "jug", "value": 800, "max": 1000, "step": 100, "unit": "mL"}],
+        [{"k": "convert", "pair": "kg-g", "rows": [1]}, {"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "kg"}, "bottom": {"from": 0, "to": 1000, "step": 1000, "label": "g"}, "pairs": [[1, 1000]]}, {"k": "scale", "mode": "dial", "value": 150, "max": 1000, "step": 100, "unit": "g"}],
+        [{"k": "convert", "pair": "m-cm", "rows": [2]}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "m"}, "bottom": {"from": 0, "to": 200, "step": 100, "label": "cm"}, "pairs": [[2, 200]]}, {"k": "jug", "value": 5, "max": 50, "step": 10, "unit": "mL"}],
+        [{"k": "convert", "pair": "km-m", "rows": [1, 2, 3]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "km"}, "bottom": {"from": 0, "to": 3000, "step": 1000, "label": "m"}, "pairs": [[1, 1000], [2, 2000], [3, 3000]]}, {"k": "datatable", "title": "Metric units", "cols": ["Length", "Mass", "Capacity"], "rows": ["small", "", "", "big"], "data": [["mm", "g", "mL"], ["cm", "kg", "L"], ["m", "t", ""], ["km", "", ""]]}],
+        [{"k": "convert", "pair": "km-m", "rows": [1, 100]}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "marks": [100]}, {"k": "ratiotable", "rows": ["km", "m"], "pairs": [[1, 1000], [100, "100,000"]], "moves": True}],
+        [{"k": "convert", "from": "t", "to": "kg", "factor": 1000, "rows": [1, 2]}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "t"}, "bottom": {"from": 0, "to": 2000, "step": 1000, "label": "kg"}, "pairs": [[1, 1000], [2, 2000]]}, {"k": "ratiotable", "rows": ["t", "kg"], "pairs": [[1, 1000], [2, 2000]], "moves": True}],
+    ],
+    "exit": [
+        [{"k": "convert", "pair": "l-ml", "rows": [1, 2, 3, 4]}, {"k": "jug", "value": 200, "max": 1000, "step": 100, "unit": "mL"}],
+        [{"k": "convert", "pair": "km-m", "rows": [1]}, {"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "km"}, "bottom": {"from": 0, "to": 1000, "step": 1000, "label": "m"}, "pairs": [[1, 1000]]}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "marks": [100]}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 72, "rows": 9}, {"k": "array", "rows": 8, "cols": 9, "showTotal": True}),
+        ({"k": "sharemat", "total": 8, "groups": 2, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 8, "groups": 2, "each": "?", "answer": 4}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4500}, {"k": "barmodel", "mode": "group", "total": 4500, "each": 100, "groups": "?", "answer": 45}),
+        ({"k": "pvchart", "digits": "34", "cols": ["T", "O"]}, {"k": "areamodel", "a": 34, "b": 26, "split": "place"}),
+    ],
+    "prereq": [
+        ({"k": "scale", "mode": "dial", "value": 1000, "max": 1000, "step": 100, "unit": "g"}, {"k": "datatable", "title": "Metric units", "cols": ["Length", "Mass", "Capacity"], "rows": ["small", "", "", "big"], "data": [["mm", "g", "mL"], ["cm", "kg", "L"], ["m", "t", ""], ["km", "", ""]]}),
+        ({"k": "convert", "pair": "km-m", "rows": [1]}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "marks": [1, 1000]}),
+        ({"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 7, "object": "ribbon"}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[0, 7, "7 cm"]]}),
+    ],
+    "ido": [
+        ({"k": "ruler", "unit": "cm", "mm": True}, {"k": "datatable", "title": "Metric units", "cols": ["Length", "Mass", "Capacity"], "rows": ["small", "", "", "big"], "data": [["mm", "g", "mL"], ["cm", "kg", "L"], ["m", "t", ""], ["km", "", ""]]}),
+        ({"k": "scale", "mode": "dial", "value": 150, "max": 1000, "step": 100, "unit": "g"}, {"k": "convert", "from": "t", "to": "kg", "factor": 1000, "rows": [1, 2]}),
+    ],
+    "wedo": [
+        ({"k": "jug", "value": 200, "max": 1000, "step": 100, "unit": "mL"}, {"k": "convert", "pair": "l-ml", "rows": [1]}),
+        ({"k": "convert", "pair": "m-cm", "rows": [1, 2]}, {"k": "numberline", "from": 0, "to": 3, "step": 1, "marks": [2]}),
+        ({"k": "convert", "pair": "m-cm", "rows": [1, 2]}, {"k": "convert", "pair": "km-m", "rows": [1]}),
+        ({"k": "jug", "value": 150, "max": 300, "step": 50, "unit": "mL"}, {"k": "convert", "pair": "l-ml", "rows": [1, 2, 3, 4]}),
+    ],
+    "youdo": [
+        ({"k": "ruler", "unit": "cm", "mm": True}, {"k": "datatable", "title": "Metric units", "cols": ["Length", "Mass", "Capacity"], "rows": ["small", "", "", "big"], "data": [["mm", "g", "mL"], ["cm", "kg", "L"], ["m", "t", ""], ["km", "", ""]]}),
+        ({"k": "ruler", "unit": "cm", "length": 20, "start": 0, "end": 15, "object": "pencil"}, {"k": "convert", "pair": "km-m", "rows": [1, 2, 3, 4]}),
+        ({"k": "jug", "value": 1000, "max": 1000, "step": 100, "unit": "mL"}, {"k": "convert", "pair": "l-ml", "rows": [1, 8]}),
+        ({"k": "scale", "mode": "dial", "value": 150, "max": 1000, "step": 100, "unit": "g"}, {"k": "convert", "pair": "kg-g", "rows": [1]}),
+        ({"k": "convert", "pair": "m-cm", "rows": [2]}, {"k": "jug", "value": 5, "max": 50, "step": 10, "unit": "mL"}),
+        ({"k": "datatable", "title": "Metric units", "cols": ["Length", "Mass", "Capacity"], "rows": ["small", "", "", "big"], "data": [["mm", "g", "mL"], ["cm", "kg", "L"], ["m", "t", ""], ["km", "", ""]]}, {"k": "sorter", "items": ["road", "child", "bath", "classroom"], "groups": ["m", "km", "kg", "L"]}),
+        ({"k": "convert", "pair": "km-m", "rows": [1, 100]}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "marks": [100]}),
+        ({"k": "convert", "from": "t", "to": "kg", "factor": 1000, "rows": [1, 2]}, {"k": "convert", "pair": "kg-g", "rows": [1, 1000]}),
+    ],
+    "exit": [
+        ({"k": "jug", "value": 200, "max": 1000, "step": 100, "unit": "mL"}, {"k": "convert", "pair": "l-ml", "rows": [1, 2, 3, 4]}),
+        ({"k": "convert", "pair": "km-m", "rows": [1]}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "marks": [100]}),
+    ],
+})

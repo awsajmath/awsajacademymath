@@ -291,3 +291,85 @@ L["warm4_guides"] = [
                  "“Not enough ones: exchange a ten.”", "Do 54 − 20 first.", [{"k": "bundles", "tens": 5, "ones": 4}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "array", "rows": 6, "cols": 7, "split": 5, "showTotal": True}, {"k": "countingstick", "step": 7, "ask": [6]}, {"k": "multchart", "col": 7, "hit": [6, 7]}],
+        [{"k": "scale", "mode": "dial", "value": 750, "max": 1000, "step": 100, "minor": 2, "unit": "g"}, {"k": "numberline", "from": 0, "to": 1000, "step": 50, "labels": [0, 100, 200, 300, 400, 500, 600, 700, 800, 900, 1000], "marks": [{"at": 750, "show": "?", "answer": 750}], "label": "g"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [450, 300], "answer": 750}],
+        [{"k": "areatiles", "cols": 8, "rows": 5}, {"k": "grid", "cols": 8, "rows": 5}, {"k": "array", "rows": 5, "cols": 8, "showTotal": True}],
+        [{"k": "base10", "a": 54, "b": 28, "op": "-", "cols": ["T", "O"]}, {"k": "column", "op": "-", "a": 54, "b": 28}, {"k": "numberline", "from": 20, "to": 55, "step": 5, "marks": [54], "jumps": [[54, 34, "−20"], [34, 26, "−8"]]}],
+    ],
+    "prereq": [
+        [{"k": "calendar", "mode": "year"}, {"k": "seqcards", "set": "months", "ring": True, "hide": ["March"]}],
+        [{"k": "calendar", "month": "February", "start": "Sunday", "days": 28, "from": 1, "to": 7}, {"k": "seqcards", "set": "days", "count": True}, {"k": "numberline", "from": 0, "to": 7, "step": 1, "labels": "all"}],
+        [{"k": "multchart", "col": 7}, {"k": "countingstick", "step": 7}, {"k": "hundred", "end": 100, "multiples": 7}],
+    ],
+    "ido": [
+        [{"k": "convert", "pair": "wk-d", "rows": [1, 2, 3]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "weeks"}, "bottom": {"from": 0, "to": 21, "step": 7, "label": "days"}}, {"k": "countingstick", "step": 7}],
+        [{"k": "convert", "from": "years", "to": "months", "factor": 12, "rows": [1, 2]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "years"}, "bottom": {"from": 0, "to": 36, "step": 12, "label": "months"}}, {"k": "countingstick", "step": 12}],
+        [{"k": "numberline", "from": 2020, "to": 2032, "step": 4, "labels": "all", "jumps": [[2020, 2024, "+4"], [2024, 2028, "+4"], [2028, 2032, "+4"]]}, {"k": "countingstick", "step": 4}, {"k": "barmodel", "mode": "partwhole", "whole": 2032, "parts": [2020, "?"], "answer": 12}],
+    ],
+    "wedo": [
+        [{"k": "convert", "pair": "wk-d", "rows": [1]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "weeks"}, "bottom": {"from": 0, "to": 21, "step": 7, "label": "days"}}, {"k": "numberline", "from": 7, "to": 8, "step": 1, "labels": "ends", "marks": [7, 8]}],
+        [{"k": "calendar", "month": "September", "start": "Monday", "days": 30, "highlight": [5, 12, 19]}, {"k": "numberline", "from": 5, "to": 19, "step": 1, "labels": [5, 12, 19], "jumps": [[5, 12, "+7"], [12, 19, "+7"]]}, {"k": "countingstick", "step": 7}],
+        [{"k": "calendar", "mode": "year"}, {"k": "seqcards", "set": "months", "ring": True, "hide": ["May", "July"]}],
+        [{"k": "numberline", "from": 0, "to": 14, "step": 7, "labels": "all", "jumps": [[0, 7, "+7"], [7, 14, "+7"]]}, {"k": "countingstick", "step": 7}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [7, 7], "answer": 14}],
+    ],
+    "youdo": [
+        [{"k": "convert", "pair": "wk-d", "rows": [5]}, {"k": "doublenumberline", "top": {"from": 0, "to": 5, "step": 1, "label": "weeks"}, "bottom": {"from": 0, "to": 35, "step": 7, "label": "days"}}, {"k": "countingstick", "step": 7}],
+        [{"k": "datatable", "cols": ["Days"], "rows": ["January", "March", "June", "November"], "data": [[31], [""], [30], [""]], "corner": "Month"}, {"k": "calendar", "mode": "year"}, {"k": "seqcards", "set": "months", "ring": True}],
+        [{"k": "calendar", "month": "July", "start": "Sunday", "days": 31}, {"k": "convert", "pair": "wk-d", "rows": [4]}, {"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "weeks"}, "bottom": {"from": 0, "to": 28, "step": 7, "label": "days"}}],
+        [{"k": "convert", "pair": "wk-d", "rows": [2, 4, 6]}, {"k": "doublenumberline", "top": {"from": 0, "to": 6, "step": 1, "label": "weeks"}, "bottom": {"from": 0, "to": 42, "step": 7, "label": "days"}}, {"k": "countingstick", "step": 7}],
+        [{"k": "numberline", "from": 0, "to": 56, "step": 7, "labels": "all", "jumps": [[0, 7, "+7"], [7, 14, "+7"], [14, 21, "+7"], [21, 28, "+7"], [28, 35, "+7"], [35, 42, "+7"], [42, 49, "+7"], [49, 56, "+7"]]}, {"k": "countingstick", "step": 7}, {"k": "hundred", "end": 100, "multiples": 7}],
+        [{"k": "convert", "pair": "wk-d", "rows": [2]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "weeks"}, "bottom": {"from": 0, "to": 21, "step": 7, "label": "days"}}, {"k": "numberline", "from": 14, "to": 15, "step": 1, "labels": "ends", "marks": [15, 14]}],
+        [{"k": "numberline", "from": 2020, "to": 2032, "step": 4, "labels": "all", "jumps": [[2020, 2024, "+4"], [2024, 2028, "+4"], [2028, 2032, "+4"]]}, {"k": "countingstick", "step": 4}, {"k": "barmodel", "mode": "partwhole", "whole": 2032, "parts": [2020, "?"], "answer": 12}],
+        [{"k": "calendar", "mode": "year"}, {"k": "seqcards", "set": "months", "ring": True, "hide": ["March", "April"]}],
+    ],
+    "exit": [
+        [{"k": "convert", "pair": "wk-d", "rows": [6]}, {"k": "doublenumberline", "top": {"from": 0, "to": 6, "step": 1, "label": "weeks"}, "bottom": {"from": 0, "to": 42, "step": 7, "label": "days"}}, {"k": "array", "rows": 5, "cols": 12, "showTotal": True}],
+        [{"k": "numberline", "from": 2016, "to": 2040, "step": 4, "labels": "all", "jumps": [[2016, 2020, "+4"], [2020, 2024, "+4"], [2024, 2028, "+4"], [2028, 2032, "+4"], [2032, 2036, "+4"], [2036, 2040, "+4"]]}, {"k": "countingstick", "step": 4}, {"k": "barmodel", "mode": "partwhole", "whole": 2040, "parts": [2016, "?"], "answer": 24}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "array", "rows": 6, "cols": 7, "split": 5, "showTotal": True}, {"k": "array", "rows": 6, "cols": 7, "split": 5, "showTotal": True}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": 450}, {"k": "numberline", "from": 400, "to": 800, "step": 50, "labels": "all", "marks": [450], "jumps": [[450, 750, "+300"]]}),
+        ({"k": "areatiles", "w": 6, "h": 3}, {"k": "grid", "cols": 8, "rows": 5}),
+        ({"k": "base10", "a": 54, "b": 28, "op": "-", "cols": ["T", "O"]}, {"k": "column", "op": "-", "a": 54, "b": 28}),
+    ],
+    "prereq": [
+        ({"k": "calendar", "mode": "year"}, {"k": "seqcards", "set": "months", "ring": True, "hide": ["March"]}),
+        ({"k": "numberline", "from": 0, "to": 7, "step": 1, "labels": "all", "jumps": []}, {"k": "calendar", "month": "February", "start": "Sunday", "days": 28, "from": 1, "to": 7}),
+        ({"k": "multchart", "col": 7}, {"k": "countingstick", "step": 7}),
+    ],
+    "ido": [
+        ({"k": "numberline", "from": 0, "to": 21, "step": 7, "labels": "all", "jumps": [[0, 7, "+7"], [7, 14, "+7"], [14, 21, "+7"]]}, {"k": "convert", "pair": "wk-d", "rows": [1, 2, 3]}),
+        ({"k": "multchart", "col": 12}, {"k": "convert", "from": "years", "to": "months", "factor": 12, "rows": [1, 2]}),
+        ({"k": "numberline", "from": 2020, "to": 2032, "step": 4, "labels": "all", "jumps": [[2020, 2024, "+4"], [2024, 2028, "+4"], [2028, 2032, "+4"]]}, {"k": "numberline", "from": 2020, "to": 2032, "step": 4, "labels": "all", "jumps": [[2020, 2024, "+4"], [2024, 2028, "+4"], [2028, 2032, "+4"]]}),
+    ],
+    "wedo": [
+        ({"k": "convert", "pair": "wk-d", "rows": [1]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "weeks"}, "bottom": {"from": 0, "to": 21, "step": 7, "label": "days"}}),
+        ({"k": "calendar", "month": "September", "start": "Monday", "days": 30, "highlight": [5, 12, 19]}, {"k": "numberline", "from": 5, "to": 19, "step": 1, "labels": [5, 12, 19], "jumps": [[5, 12, "+7"], [12, 19, "+7"]]}),
+        ({"k": "calendar", "mode": "year"}, {"k": "seqcards", "set": "months", "ring": True, "hide": ["May", "July"]}),
+        ({"k": "numberline", "from": 0, "to": 14, "step": 7, "labels": "all", "jumps": [[0, 7, "+7"], [7, 14, "+7"]]}, {"k": "countingstick", "step": 7}),
+    ],
+    "youdo": [
+        ({"k": "numberline", "from": 0, "to": 35, "step": 7, "labels": "all", "jumps": [[0, 7, "+7"], [7, 14, "+7"], [14, 21, "+7"], [21, 28, "+7"], [28, 35, "+7"]]}, {"k": "convert", "pair": "wk-d", "rows": [5]}),
+        ({"k": "calendar", "mode": "year"}, {"k": "datatable", "cols": ["Days"], "rows": ["January", "March", "June", "November"], "data": [[31], [""], [30], [""]], "corner": "Month"}),
+        ({"k": "calendar", "month": "July", "start": "Sunday", "days": 31}, {"k": "convert", "pair": "wk-d", "rows": [4]}),
+        ({"k": "convert", "pair": "wk-d", "rows": [2, 4, 6]}, {"k": "doublenumberline", "top": {"from": 0, "to": 6, "step": 1, "label": "weeks"}, "bottom": {"from": 0, "to": 42, "step": 7, "label": "days"}}),
+        ({"k": "equalgroups", "groups": "?", "each": 7, "total": 56, "answer": 8}, {"k": "numberline", "from": 0, "to": 56, "step": 7, "labels": "all", "jumps": [[0, 7, "+7"], [7, 14, "+7"], [14, 21, "+7"], [21, 28, "+7"], [28, 35, "+7"], [35, 42, "+7"], [42, 49, "+7"], [49, 56, "+7"]]}),
+        ({"k": "compare", "a": 15, "b": 14}, {"k": "convert", "pair": "wk-d", "rows": [2]}),
+        ({"k": "numberline", "from": 2020, "to": 2032, "step": 4, "labels": "all", "jumps": [[2020, 2024, "+4"], [2024, 2028, "+4"], [2028, 2032, "+4"]]}, {"k": "countingstick", "step": 4}),
+        ({"k": "calendar", "mode": "year"}, {"k": "seqcards", "set": "months", "ring": True, "hide": ["March", "April"]}),
+    ],
+    "exit": [
+        ({"k": "sharemat", "total": 60, "each": 12, "mode": "group", "answer": 5}, {"k": "convert", "pair": "wk-d", "rows": [6]}),
+        ({"k": "numberline", "from": 2016, "to": 2040, "step": 4, "labels": "all", "jumps": [[2016, 2020, "+4"], [2020, 2024, "+4"], [2024, 2028, "+4"], [2028, 2032, "+4"], [2032, 2036, "+4"], [2036, 2040, "+4"]]}, {"k": "countingstick", "step": 4}),
+    ],
+})

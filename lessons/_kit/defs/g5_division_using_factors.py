@@ -356,3 +356,83 @@ L["warm4_guides"] = [
 
 # the renderer reads each warm-up box guide from L["warm4"][i]["guide"]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# array column barmodel areamodel multchart (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 7, "upTo": 12}, {"k": "array", "rows": 8, "cols": 7, "showTotal": True}, {"k": "areamodel", "a": 7, "b": 8, "split": [[7], [5, 3]]}],
+        [{"k": "grid", "cols": 11, "rows": 8}, {"k": "ruler", "unit": "cm", "length": 30, "start": 0, "end": 30}, {"k": "array", "rows": 8, "cols": 11, "showTotal": True}],
+        [{"k": "shapes2d", "shape": "square", "show": ["symmetry"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "angles"]}, {"k": "venn", "type": "carroll", "rules": ["4 right angles", "4 equal sides"], "items": ["square", "rectangle", "rhombus", "parallelogram", "trapezoid", "kite"]}],
+        [{"k": "numberline", "from": 3400000, "to": 3500000, "step": 10000, "labels": [3400000, 3450000, 3500000], "marks": [3456789]}, {"k": "pvchart", "cols": ["M", "HTh", "TTh", "Th", "H", "T", "O"], "digits": 3456789}, {"k": "zoomline", "n": "3,456,789", "round": "100000"}],
+    ],
+    "prereq": [
+        [{"k": "array", "rows": 3, "cols": 10, "showTotal": True}, {"k": "areamodel", "a": 3, "b": 10, "split": [[3], [5, 5]]}, {"k": "multchart", "col": 10, "hit": [3, 10]}],
+        [{"k": "column", "op": "÷", "a": "390", "b": "10", "mode": "steps"}, {"k": "areamodel", "mode": "divide", "a": "?", "b": 10, "area": 390, "answer": 39}, {"k": "multchart", "col": 10}],
+        [{"k": "column", "op": "÷", "a": "840", "b": "2", "mode": "steps"}, {"k": "barmodel", "mode": "share", "total": 840, "groups": 4, "each": "?", "answer": 210}, {"k": "areamodel", "mode": "divide", "a": "?", "b": 2, "area": 840, "answer": 420}],
+    ],
+    "ido": [
+        [{"k": "array", "rows": 3, "cols": 10, "showTotal": True}, {"k": "areamodel", "a": 3, "b": 10, "split": [[3], [5, 5]]}, {"k": "multchart", "col": 10, "hit": [3, 10]}],
+        [{"k": "array", "rows": 10, "cols": 3, "showTotal": True}, {"k": "column", "op": "÷", "a": 39, "b": 3, "mode": "steps", "layout": "short"}, {"k": "barmodel", "mode": "share", "total": 390, "groups": 10, "each": "?", "answer": 39}],
+        [{"k": "array", "rows": 6, "cols": 4, "showTotal": True}, {"k": "column", "op": "÷", "a": 120, "b": 4, "mode": "steps", "layout": "short"}, {"k": "barmodel", "mode": "share", "total": 720, "groups": 6, "each": "?", "answer": 120}],
+    ],
+    "wedo": [
+        [{"k": "array", "rows": 10, "cols": 2, "showTotal": True}, {"k": "column", "op": "÷", "a": 26, "b": 2, "mode": "steps", "layout": "short"}, {"k": "barmodel", "mode": "share", "total": 260, "groups": 10, "each": "?", "answer": 26}],
+        [{"k": "barbuilder", "story": "Tiny says: “To find 2,100 ÷ 14, I divide by 10, then by 4.” Circle True or False. Explain.", "target": {"mode": "share", "total": 2100, "groups": 2, "each": "?", "answer": 1050, "k": "barmodel"}}, {"k": "barmodel", "mode": "share", "total": 2100, "groups": 2, "each": "?", "answer": 1050}, {"k": "array", "rows": 2, "cols": 7, "showTotal": True}],
+        [{"k": "array", "rows": 4, "cols": 8, "showTotal": True}, {"k": "column", "op": "÷", "a": "5,440", "b": "32", "mode": "steps"}, {"k": "areamodel", "a": 4, "b": 8, "split": [[4], [5, 3]]}],
+        [{"k": "array", "rows": 10, "cols": 4, "showTotal": True}, {"k": "column", "op": "÷", "a": 36, "b": 4, "mode": "steps", "layout": "short"}, {"k": "barmodel", "mode": "share", "total": 360, "groups": 10, "each": "?", "answer": 36}],
+    ],
+    "youdo": [
+        [{"k": "array", "rows": 10, "cols": 3, "showTotal": True}, {"k": "column", "op": "÷", "a": 36, "b": 3, "mode": "steps", "layout": "short"}, {"k": "barmodel", "mode": "share", "total": 360, "groups": 10, "each": "?", "answer": 36}],
+        [{"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "column", "op": "÷", "a": 480, "b": 4, "mode": "steps", "layout": "short"}, {"k": "barmodel", "mode": "share", "total": 480, "groups": 4, "each": "?", "answer": 120}],
+        [{"k": "array", "rows": 10, "cols": 6, "showTotal": True}, {"k": "column", "op": "÷", "a": 24, "b": 6, "mode": "steps", "layout": "short"}, {"k": "barmodel", "mode": "share", "total": 240, "groups": 10, "each": "?", "answer": 24}],
+        [{"k": "array", "rows": 5, "cols": 5, "showTotal": True}, {"k": "column", "op": "÷", "a": 625, "b": 5, "mode": "steps", "layout": "short"}, {"k": "barmodel", "mode": "share", "total": 625, "groups": 5, "each": "?", "answer": 125}],
+        [{"k": "array", "rows": 5, "cols": 3, "showTotal": True}, {"k": "column", "op": "÷", "a": 1275, "b": 5, "mode": "steps", "layout": "short"}, {"k": "barmodel", "mode": "share", "total": 1275, "groups": 5, "each": "?", "answer": 255}],
+        [{"k": "array", "rows": 6, "cols": 6, "showTotal": True}, {"k": "column", "op": "÷", "a": "3,024", "b": "36", "mode": "steps"}, {"k": "areamodel", "a": 6, "b": 6, "split": [[6], [5, 1]]}],
+        [{"k": "barbuilder", "story": "A school pays QR 7,200 for 18 laptops. Each laptop costs the same. Find the cost of 1 laptop. Then find the cost of 3 laptops.", "target": {"mode": "share", "total": 7200, "groups": 18, "each": "?", "unit": "QR", "answer": 400, "k": "barmodel"}}, {"k": "barmodel", "mode": "share", "total": 7200, "groups": 18, "each": "?", "unit": "QR", "answer": 400}, {"k": "column", "op": "÷", "a": 3600, "b": 9, "mode": "steps", "layout": "short"}],
+        [{"k": "array", "rows": 4, "cols": 4, "showTotal": True}, {"k": "column", "op": "÷", "a": 640, "b": 4, "mode": "steps", "layout": "short"}, {"k": "areamodel", "mode": "divide", "a": "?", "b": 4, "area": 640, "answer": 160}],
+    ],
+    "exit": [
+        [{"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "column", "op": "÷", "a": 216, "b": 6, "mode": "steps", "layout": "short"}, {"k": "barmodel", "mode": "share", "total": 864, "groups": 4, "each": "?", "answer": 216}],
+        [{"k": "array", "rows": 3, "cols": 5, "showTotal": True}, {"k": "column", "op": "÷", "a": 4320, "b": 5, "mode": "steps", "layout": "short"}, {"k": "areamodel", "mode": "divide", "a": "?", "b": 5, "area": 4320, "answer": 864}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 56, "rows": 7}, {"k": "array", "rows": 8, "cols": 7, "showTotal": True}),
+        ({"k": "areatiles", "cols": 11, "rows": 8}, {"k": "grid", "cols": 11, "rows": 8}),
+        ({"k": "shapes2d", "shape": "square", "show": ["symmetry"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "angles"]}),
+        ({"k": "pvchart", "cols": ["M", "HTh", "TTh", "Th", "H", "T", "O"], "digits": 3456789}, {"k": "numberline", "from": 3400000, "to": 3500000, "step": 10000, "labels": [3400000, 3450000, 3500000], "marks": [3456789]}),
+    ],
+    "prereq": [
+        ({"k": "counters", "n": 30, "rows": 15}, {"k": "array", "rows": 2, "cols": 15, "showTotal": True}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": 390}, {"k": "column", "op": "÷", "a": "390", "b": "10", "mode": "steps"}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": 840}, {"k": "barmodel", "mode": "share", "total": 840, "groups": 4, "each": "?", "answer": 210}),
+    ],
+    "ido": [
+        ({"k": "counters", "n": 30, "rows": 10}, {"k": "array", "rows": 3, "cols": 10, "showTotal": True}),
+        ({"k": "pvchart", "digits": "39", "cols": ["T", "O"]}, {"k": "barmodel", "mode": "share", "total": 390, "groups": 10, "each": "?", "answer": 39}),
+        ({"k": "pvchart", "digits": "120", "cols": ["H", "T", "O"]}, {"k": "barmodel", "mode": "share", "total": 720, "groups": 6, "each": "?", "answer": 120}),
+    ],
+    "wedo": [
+        ({"k": "pvchart", "digits": "26", "cols": ["T", "O"]}, {"k": "barmodel", "mode": "share", "total": 260, "groups": 10, "each": "?", "answer": 26}),
+        ({"k": "barmodel", "mode": "share", "total": 2100, "groups": 2, "each": "?", "answer": 1050}, {"k": "array", "rows": 2, "cols": 7, "showTotal": True}),
+        ({"k": "counters", "n": 32, "rows": 8}, {"k": "array", "rows": 4, "cols": 8, "showTotal": True}),
+        ({"k": "pvchart", "digits": "36", "cols": ["T", "O"]}, {"k": "barmodel", "mode": "share", "total": 360, "groups": 10, "each": "?", "answer": 36}),
+    ],
+    "youdo": [
+        ({"k": "pvchart", "digits": "36", "cols": ["T", "O"]}, {"k": "barmodel", "mode": "share", "total": 360, "groups": 10, "each": "?", "answer": 36}),
+        ({"k": "pvchart", "digits": "120", "cols": ["H", "T", "O"]}, {"k": "barmodel", "mode": "share", "total": 480, "groups": 4, "each": "?", "answer": 120}),
+        ({"k": "pvchart", "digits": "24", "cols": ["T", "O"]}, {"k": "barmodel", "mode": "share", "total": 240, "groups": 10, "each": "?", "answer": 24}),
+        ({"k": "pvchart", "digits": "125", "cols": ["H", "T", "O"]}, {"k": "barmodel", "mode": "share", "total": 625, "groups": 5, "each": "?", "answer": 125}),
+        ({"k": "pvchart", "digits": "255", "cols": ["H", "T", "O"]}, {"k": "barmodel", "mode": "share", "total": 1275, "groups": 5, "each": "?", "answer": 255}),
+        ({"k": "pvchart", "digits": "3,024", "cols": ["Th", "H", "T", "O"]}, {"k": "array", "rows": 6, "cols": 6, "showTotal": True}),
+        ({"k": "coins", "bills": [100, 100, 100, 100], "price": "QR 400"}, {"k": "barmodel", "mode": "share", "total": 7200, "groups": 18, "each": "?", "unit": "QR", "answer": 400}),
+        ({"k": "counters", "n": 16, "rows": 4}, {"k": "array", "rows": 4, "cols": 4, "showTotal": True}),
+    ],
+    "exit": [
+        ({"k": "pvchart", "digits": "216", "cols": ["H", "T", "O"]}, {"k": "barmodel", "mode": "share", "total": 864, "groups": 4, "each": "?", "answer": 216}),
+        ({"k": "counters", "n": 15, "rows": 5}, {"k": "array", "rows": 3, "cols": 5, "showTotal": True}),
+    ],
+})

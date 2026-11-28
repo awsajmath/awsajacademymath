@@ -267,3 +267,81 @@ _support(L, {
 
 # R7 (page cap: answer-sized boxes made the sheet longer; the last I Do is taught on the slides only)
 L["ido"][-1]["sheet"] = False
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# barmodel column areamodel pvchart array (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "array", "rows": 7, "cols": 6, "split": 5, "showTotal": True}, {"k": "multchart", "col": 6, "hit": [7, 6]}, {"k": "areamodel", "a": 6, "b": 7, "split": [[6], [5, 2]]}],
+        [{"k": "column", "op": "+", "a": "4,508", "b": "2,795"}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "4,508"}, {"k": "base10", "a": 4508, "b": 2795, "op": "+"}],
+        [{"k": "numberline", "from": 3700000, "to": 3800000, "step": 10000, "labels": [3700000, 3750000, 3800000], "marks": [3748215]}, {"k": "zoomline", "n": "3,748,215", "round": "100000"}, {"k": "pvchart", "digits": "3,748,215", "cols": ["M", "HTh", "TTh", "Th", "H", "T", "O"]}],
+        [{"k": "decimalgrid", "shaded": 70}, {"k": "pvchart", "digits": "0.70", "cols": ["O", "t", "h"]}, {"k": "thousandgrid", "shaded": 700}],
+    ],
+    "prereq": [
+        [{"k": "column", "op": "x", "a": "34", "b": "10", "mode": "steps"}, {"k": "areamodel", "a": 34, "b": 10, "split": "place"}, {"k": "pvchart", "digits": 340, "cols": ["H", "T", "O"]}],
+        [{"k": "column", "op": "x", "a": "6", "b": "100", "mode": "steps"}, {"k": "areamodel", "a": 6, "b": 100, "split": "place"}, {"k": "pvchart", "digits": 600, "cols": ["H", "T", "O"]}],
+        [{"k": "areamodel", "a": 4, "b": 7, "split": [[4], [5, 2]]}, {"k": "array", "rows": 4, "cols": 7, "showTotal": True}, {"k": "multchart", "col": 4}],
+    ],
+    "ido": [
+        [{"k": "barmodel", "mode": "equal", "groups": 12, "each": 342, "total": "?"}, {"k": "column", "op": "×", "a": "342", "b": "12", "mode": "steps"}, {"k": "areamodel", "a": 342, "b": 12, "split": "place"}],
+        [{"k": "barmodel", "mode": "equal", "groups": 99, "each": 63, "total": "?"}, {"k": "column", "op": "×", "a": "63", "b": "99", "mode": "steps"}, {"k": "areamodel", "a": 63, "b": 99, "split": "place"}],
+        [{"k": "column", "op": "×", "a": "628", "b": "5", "mode": "steps"}, {"k": "areamodel", "a": 628, "b": 5, "split": "place"}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 6280}],
+    ],
+    "wedo": [
+        [{"k": "column", "op": "x", "a": 16, "b": 6}, {"k": "areamodel", "a": 16, "b": 6, "split": "place"}, {"k": "pvchart", "digits": "16", "cols": ["T", "O"]}],
+        [{"k": "barbuilder", "story": "19 children go on a trip. A ticket costs QR 24. Find the total cost. Use 24 × 20, then adjust.", "target": {"mode": "equal", "groups": 19, "each": 24, "total": "?", "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 19, "each": 24, "total": "?"}, {"k": "column", "op": "×", "a": "24", "b": "19", "mode": "steps"}],
+        [{"k": "column", "op": "×", "a": "45", "b": "99", "mode": "steps"}, {"k": "areamodel", "a": 45, "b": 99, "split": "place"}, {"k": "pvchart", "digits": "45", "cols": ["T", "O"]}],
+    ],
+    "youdo": [
+        [{"k": "barmodel", "mode": "equal", "groups": 21, "each": 514, "total": "?"}, {"k": "column", "op": "×", "a": "514", "b": "21", "mode": "steps"}, {"k": "areamodel", "a": 514, "b": 21, "split": "place"}],
+        [{"k": "column", "op": "×", "a": "86", "b": "5", "mode": "steps"}, {"k": "areamodel", "a": 86, "b": 5, "split": "place"}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 860}],
+        [{"k": "column", "op": "×", "a": "126", "b": "5", "mode": "steps"}, {"k": "areamodel", "a": 126, "b": 5, "split": "place"}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 1260}],
+        [{"k": "column", "op": "x", "a": 36, "b": 4}, {"k": "areamodel", "a": 36, "b": 4, "split": "place"}, {"k": "pvchart", "digits": "36", "cols": ["T", "O"]}],
+        [{"k": "barmodel", "mode": "equal", "groups": 99, "each": 37, "total": "?"}, {"k": "column", "op": "×", "a": "37", "b": "99", "mode": "steps"}, {"k": "areamodel", "a": 37, "b": 99, "split": "place"}],
+        [{"k": "barbuilder", "story": "A bus has 44 seats. There are 6 buses. How many seats in all?", "target": {"mode": "equal", "groups": 6, "each": 44, "total": "?", "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 6, "each": 44, "total": "?"}, {"k": "column", "op": "×", "a": "44", "b": "6", "mode": "steps"}],
+        [{"k": "barbuilder", "story": "A laptop costs QR 1,999. A school buys 3 laptops. Find the total cost.", "target": {"mode": "equal", "groups": 3, "each": 1999, "total": "?", "unit": "QR", "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 1999, "total": "?", "unit": "QR"}, {"k": "column", "op": "×", "a": "1999", "b": "3", "mode": "steps"}],
+        [{"k": "column", "op": "x", "a": 32, "b": 25}, {"k": "areamodel", "a": 32, "b": 25, "split": "place"}, {"k": "pvchart", "digits": "32", "cols": ["T", "O"]}],
+    ],
+    "exit": [
+        [{"k": "barmodel", "mode": "equal", "groups": 99, "each": 53, "total": "?"}, {"k": "column", "op": "x", "a": 53, "b": 99}, {"k": "areamodel", "a": 53, "b": 99, "split": "place"}],
+        [{"k": "barbuilder", "story": "A machine packs 1,010 boxes in 1 day. There are 32 machines. How many boxes in 1 day?", "target": {"mode": "equal", "groups": 1010, "each": 32, "total": "?", "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 1010, "each": 32, "total": "?"}, {"k": "column", "op": "x", "a": 32, "b": 1010}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 42, "rows": 6}, {"k": "array", "rows": 7, "cols": 6, "showTotal": True}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "4,508"}, {"k": "column", "op": "+", "a": "4,508", "b": "2,795"}),
+        ({"k": "pvchart", "digits": "3,748,215", "cols": ["M", "HTh", "TTh", "Th", "H", "T", "O"]}, {"k": "numberline", "from": 3700000, "to": 3800000, "step": 10000, "labels": [3700000, 3750000, 3800000], "marks": [3748215]}),
+        ({"k": "decimalgrid", "shaded": 70}, {"k": "numberline", "from": 0.6, "to": 0.8, "step": 0.01, "labels": "ends", "marks": [0.65, 0.7]}),
+    ],
+    "prereq": [
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": 340}, {"k": "column", "op": "x", "a": "34", "b": "10", "mode": "steps"}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": 600}, {"k": "column", "op": "x", "a": "6", "b": "100", "mode": "steps"}),
+        ({"k": "counters", "n": 28, "rows": 7}, {"k": "array", "rows": 4, "cols": 7, "showTotal": True}),
+    ],
+    "ido": [
+        ({"k": "pvchart", "digits": "342", "cols": ["H", "T", "O"]}, {"k": "areamodel", "a": 342, "b": 12, "split": "place"}),
+        ({"k": "pvchart", "digits": "63", "cols": ["T", "O"]}, {"k": "barmodel", "mode": "equal", "groups": 99, "each": 63, "total": "?"}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 6280}, {"k": "column", "op": "x", "a": 628, "b": 5}),
+    ],
+    "wedo": [
+        ({"k": "counters", "n": 96, "rows": 12}, {"k": "array", "rows": 8, "cols": 12, "showTotal": True}),
+        ({"k": "pvchart", "digits": "24", "cols": ["T", "O"]}, {"k": "barmodel", "mode": "equal", "groups": 19, "each": 24, "total": "?"}),
+        ({"k": "array", "rows": 12, "cols": 12, "showTotal": True}, {"k": "column", "op": "x", "a": 64, "b": 5}),
+    ],
+    "youdo": [
+        ({"k": "pvchart", "digits": "514", "cols": ["H", "T", "O"]}, {"k": "areamodel", "a": 514, "b": 21, "split": "place"}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 860}, {"k": "column", "op": "x", "a": 86, "b": 5}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 1260}, {"k": "column", "op": "x", "a": 126, "b": 5}),
+        ({"k": "array", "rows": 12, "cols": 12, "showTotal": True}, {"k": "column", "op": "x", "a": 36, "b": 4}),
+        ({"k": "pvchart", "digits": "37", "cols": ["T", "O"]}, {"k": "barmodel", "mode": "equal", "groups": 99, "each": 37, "total": "?"}),
+        ({"k": "pvchart", "digits": "44", "cols": ["T", "O"]}, {"k": "barmodel", "mode": "equal", "groups": 6, "each": 44, "total": "?"}),
+        ({"k": "pvchart", "digits": "1999", "cols": ["Th", "H", "T", "O"]}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 1999, "total": "?", "unit": "QR"}),
+        ({"k": "counters", "n": 100, "rows": 25}, {"k": "array", "rows": 4, "cols": 25, "showTotal": True}),
+    ],
+    "exit": [
+        ({"k": "pvchart", "digits": "53", "cols": ["T", "O"]}, {"k": "barmodel", "mode": "equal", "groups": 99, "each": 53, "total": "?"}),
+        ({"k": "pvchart", "digits": "32", "cols": ["T", "O"]}, {"k": "areamodel", "a": 32, "b": 1010, "split": "place"}),
+    ],
+})

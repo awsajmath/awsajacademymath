@@ -271,3 +271,83 @@ L["warm4_guides"] = [
 
 # the renderer reads each warm-up box guide from L["warm4"][i]["guide"]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# barmodel doublenumberline percentgrid decimalgrid column (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "column", "op": "÷", "a": "480", "b": "4"}, {"k": "barmodel", "mode": "share", "total": 480, "groups": 4, "each": 120.0}, {"k": "pvchart", "digits": "480", "cols": ["H", "T", "O"]}],
+        [{"k": "convert", "pair": "l-ml", "rows": [1, 2, 3, 4]}, {"k": "jug", "value": 1000, "max": 1000, "step": 100}, {"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "L"}, "bottom": {"from": 0, "to": 4000, "step": 1000, "label": "ml"}, "pairs": [[1, 1000], [2, 2000], [3, 3000], [4, 4000]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 40, "parts": ["?", 15], "answer": 25}, {"k": "numberline", "from": 0, "to": 40, "step": 5, "jumps": [[25, 40, "+ 15"]]}, {"k": "barbuilder", "story": "Solve. x + 15 = 40 x =", "target": {"mode": "partwhole", "whole": 40, "parts": ["?", 15], "answer": 25, "k": "barmodel"}}],
+        [{"k": "shapes3d", "shape": "cube", "show": ["vertices"]}, {"k": "nets", "shape": "cube", "fold": 0.5}],
+    ],
+    "prereq": [
+        [{"k": "barmodel", "mode": "share", "total": 624, "groups": 2, "each": 312.0}, {"k": "column", "op": "÷", "a": "624", "b": "2"}, {"k": "barbuilder", "story": "624 ÷ 2 =", "target": {"mode": "share", "total": 624, "groups": 2, "each": 312.0, "k": "barmodel"}}],
+        [{"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": 5.0}, {"k": "equalgroups", "groups": 4, "each": 5}, {"k": "barbuilder", "story": "1 4 of 20 =", "target": {"mode": "share", "total": 20, "groups": 4, "each": 5.0, "k": "barmodel"}}],
+        [{"k": "percentgrid", "shaded": 10}, {"k": "decimalgrid", "grid": 100, "shaded": 10}, {"k": "thousandgrid", "shaded": 100}],
+    ],
+    "ido": [
+        [{"k": "barmodel", "mode": "share", "total": 120, "groups": 2, "each": 60.0}, {"k": "doublenumberline", "top": {"from": 0, "to": 100, "step": 10, "label": "%"}, "bottom": {"from": 0, "to": 120, "step": 12, "label": "amount"}, "pairs": [[100, 120], [50, "?"]], "answers": [60]}, {"k": "percentgrid", "shaded": 50}],
+        [{"k": "barmodel", "mode": "share", "total": 120, "groups": 4, "each": 30.0}, {"k": "doublenumberline", "top": {"from": 0, "to": 100, "step": 10, "label": "%"}, "bottom": {"from": 0, "to": 120, "step": 12, "label": "amount"}, "pairs": [[100, 120], [25, "?"]], "answers": [30]}, {"k": "percentgrid", "shaded": 25}],
+        [{"k": "barmodel", "mode": "share", "total": 120, "groups": 10, "each": 12.0}, {"k": "doublenumberline", "top": {"from": 0, "to": 100, "step": 10, "label": "%"}, "bottom": {"from": 0, "to": 120, "step": 12, "label": "amount"}, "pairs": [[100, 120], [10, "?"]], "answers": [12]}, {"k": "percentgrid", "shaded": 20}],
+    ],
+    "wedo": [
+        [{"k": "barmodel", "mode": "share", "total": 380, "groups": 10, "each": 38.0, "unit": "QR"}, {"k": "doublenumberline", "top": {"from": 0, "to": 100, "step": 10, "label": "%"}, "bottom": {"from": 0, "to": 380, "step": 38, "label": "amount"}, "pairs": [[100, 380], [10, "?"]], "answers": [38]}, {"k": "percentgrid", "shaded": 10}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 100, "step": 10, "label": "%"}, "bottom": {"from": 0, "to": 4000, "step": 400, "label": "amount"}, "pairs": [[100, 4000], [1, "?"]], "answers": [40]}, {"k": "percentgrid", "shaded": 1}, {"k": "decimalgrid", "grid": 100, "shaded": 1}],
+        [{"k": "barmodel", "mode": "share", "total": 100, "groups": 2, "each": 50.0}, {"k": "percentgrid", "shaded": 50}, {"k": "decimalgrid", "grid": 100, "shaded": 50}],
+        [{"k": "barmodel", "mode": "share", "total": 640, "groups": 4, "each": 160.0}, {"k": "doublenumberline", "top": {"from": 0, "to": 100, "step": 10, "label": "%"}, "bottom": {"from": 0, "to": 640, "step": 64, "label": "amount"}, "pairs": [[100, 640], [25, "?"]], "answers": [160]}, {"k": "percentgrid", "shaded": 25}],
+    ],
+    "youdo": [
+        [{"k": "barmodel", "mode": "share", "total": 624, "groups": 2, "each": 312.0}, {"k": "doublenumberline", "top": {"from": 0, "to": 100, "step": 10, "label": "%"}, "bottom": {"from": 0, "to": 624, "step": 62.4, "label": "amount"}, "pairs": [[100, 624], [50, "?"]], "answers": [312]}, {"k": "percentgrid", "shaded": 50}],
+        [{"k": "barmodel", "mode": "share", "total": 624, "groups": 4, "each": 156.0}, {"k": "doublenumberline", "top": {"from": 0, "to": 100, "step": 10, "label": "%"}, "bottom": {"from": 0, "to": 624, "step": 62.4, "label": "amount"}, "pairs": [[100, 624], [25, "?"]], "answers": [156]}, {"k": "percentgrid", "shaded": 25}],
+        [{"k": "barmodel", "mode": "share", "total": 3420, "groups": 10, "each": 342.0}, {"k": "doublenumberline", "top": {"from": 0, "to": 100, "step": 10, "label": "%"}, "bottom": {"from": 0, "to": 3420, "step": 342, "label": "amount"}, "pairs": [[100, 3420], [10, "?"]], "answers": [342]}, {"k": "percentgrid", "shaded": 10}],
+        [{"k": "barmodel", "mode": "share", "total": 3000, "groups": 2, "each": 1500.0}, {"k": "doublenumberline", "top": {"from": 0, "to": 100, "step": 10, "label": "%"}, "bottom": {"from": 0, "to": 3000, "step": 300, "label": "amount"}, "pairs": [[100, 3000], [50, "?"]], "answers": [1500]}, {"k": "percentgrid", "shaded": 50}],
+        [{"k": "barmodel", "mode": "share", "total": 250, "groups": 10, "each": 25.0}, {"k": "doublenumberline", "top": {"from": 0, "to": 100, "step": 10, "label": "%"}, "bottom": {"from": 0, "to": 250, "step": 25, "label": "amount"}, "pairs": [[100, 250], [10, "?"]], "answers": [25]}, {"k": "percentgrid", "shaded": 10}],
+        [{"k": "barmodel", "mode": "share", "total": 80, "groups": 4, "each": 20.0}, {"k": "doublenumberline", "top": {"from": 0, "to": 100, "step": 10, "label": "%"}, "bottom": {"from": 0, "to": 600, "step": 60, "label": "amount"}, "pairs": [[100, 600], [1, "?"]], "answers": [6]}, {"k": "percentgrid", "shaded": 1}],
+        [{"k": "barmodel", "mode": "share", "total": 2560, "groups": 10, "each": 256.0}, {"k": "doublenumberline", "top": {"from": 0, "to": 100, "step": 10, "label": "%"}, "bottom": {"from": 0, "to": 2560, "step": 256, "label": "amount"}, "pairs": [[100, 2560], [50, "?"]], "answers": [1280]}, {"k": "percentgrid", "shaded": 50}],
+        [{"k": "barmodel", "mode": "share", "total": 150, "groups": 10, "each": 15.0}, {"k": "doublenumberline", "top": {"from": 0, "to": 100, "step": 10, "label": "%"}, "bottom": {"from": 0, "to": 150, "step": 15, "label": "amount"}, "pairs": [[100, 150], [20, "?"]], "answers": [30]}, {"k": "percentgrid", "shaded": 20}],
+    ],
+    "exit": [
+        [{"k": "barmodel", "mode": "share", "total": 240, "groups": 4, "each": 60.0}, {"k": "doublenumberline", "top": {"from": 0, "to": 100, "step": 10, "label": "%"}, "bottom": {"from": 0, "to": 240, "step": 24, "label": "amount"}, "pairs": [[100, 240], [10, "?"]], "answers": [24]}, {"k": "percentgrid", "shaded": 25}],
+        [{"k": "barmodel", "mode": "share", "total": 380, "groups": 10, "each": 38.0}, {"k": "doublenumberline", "top": {"from": 0, "to": 100, "step": 10, "label": "%"}, "bottom": {"from": 0, "to": 380, "step": 38, "label": "amount"}, "pairs": [[100, 380], [20, "?"]], "answers": [76]}, {"k": "percentgrid", "shaded": 20}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "pvchart", "digits": "480", "cols": ["H", "T", "O"]}, {"k": "barmodel", "mode": "share", "total": 480, "groups": 4, "each": 120.0}),
+        ({"k": "jug", "value": 1000, "max": 1000, "step": 100}, {"k": "convert", "pair": "l-ml", "rows": [1, 2, 3, 4]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 40, "parts": ["?", 15], "answer": 25}, {"k": "numberline", "from": 0, "to": 40, "step": 5, "jumps": [[25, 40, "+ 15"]]}),
+        ({"k": "shapes3d", "shape": "cube", "show": ["vertices"]}, {"k": "nets", "shape": "cube", "fold": 0.5}),
+    ],
+    "prereq": [
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": 624}, {"k": "barmodel", "mode": "share", "total": 624, "groups": 2, "each": 312.0}),
+        ({"k": "sharemat", "total": 20, "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": 5.0}),
+        ({"k": "decimalgrid", "grid": 100, "shaded": 10}, {"k": "fractionbar", "den": 10, "shaded": 1}),
+    ],
+    "ido": [
+        ({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "barmodel", "mode": "share", "total": 120, "groups": 2, "each": 60.0}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}, {"k": "barmodel", "mode": "share", "total": 120, "groups": 4, "each": 30.0}),
+        ({"k": "paperfold", "shape": "strip", "parts": 10, "shade": 1}, {"k": "barmodel", "mode": "share", "total": 120, "groups": 10, "each": 12.0}),
+    ],
+    "wedo": [
+        ({"k": "paperfold", "shape": "strip", "parts": 10, "shade": 1}, {"k": "barmodel", "mode": "share", "total": 380, "groups": 10, "each": 38.0, "unit": "QR"}),
+        ({"k": "decimalgrid", "grid": 100, "shaded": 1}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4000}),
+        ({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "barmodel", "mode": "share", "total": 100, "groups": 2, "each": 50.0}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}, {"k": "barmodel", "mode": "share", "total": 640, "groups": 4, "each": 160.0}),
+    ],
+    "youdo": [
+        ({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "barmodel", "mode": "share", "total": 624, "groups": 2, "each": 312.0}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}, {"k": "barmodel", "mode": "share", "total": 624, "groups": 4, "each": 156.0}),
+        ({"k": "paperfold", "shape": "strip", "parts": 10, "shade": 1}, {"k": "barmodel", "mode": "share", "total": 3420, "groups": 10, "each": 342.0}),
+        ({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "barmodel", "mode": "share", "total": 3000, "groups": 2, "each": 1500.0}),
+        ({"k": "paperfold", "shape": "strip", "parts": 10, "shade": 1}, {"k": "barmodel", "mode": "share", "total": 250, "groups": 10, "each": 25.0}),
+        ({"k": "barmodel", "mode": "share", "total": 80, "groups": 4, "each": 20.0}, {"k": "barmodel", "mode": "share", "total": 90, "groups": 10, "each": 9.0}),
+        ({"k": "barmodel", "mode": "share", "total": 2560, "groups": 10, "each": 256.0}, {"k": "doublenumberline", "top": {"from": 0, "to": 100, "step": 10, "label": "%"}, "bottom": {"from": 0, "to": 2560, "step": 256, "label": "amount"}, "pairs": [[100, 2560], [50, "?"]], "answers": [1280]}),
+        ({"k": "paperfold", "shape": "strip", "parts": 10, "shade": 2}, {"k": "barmodel", "mode": "share", "total": 150, "groups": 10, "each": 15.0}),
+    ],
+    "exit": [
+        ({"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}, {"k": "barmodel", "mode": "share", "total": 240, "groups": 4, "each": 60.0}),
+        ({"k": "paperfold", "shape": "strip", "parts": 10, "shade": 2}, {"k": "barmodel", "mode": "share", "total": 380, "groups": 10, "each": 38.0}),
+    ],
+})

@@ -254,3 +254,79 @@ _support(L, {
          support=SC(["Play money: QR 5 note; pay QR 1.75.", "Count on with coins: 25 dirhams to QR 2, then QR 3: change QR 3.25."], ["Number line 1.75 to 5: jumps + 0.25 and + 3."],
                     "“Counting on finds the difference.”", [{"k": "coins", "bills": [5], "price": "QR 1.75"}, {"k": "numberline", "from": 1.5, "to": 5, "step": 0.25, "labels": "ends", "open": True, "jumps": [[1.75, 2, "+0.25"], [2, 5, "+3"]]}])),
 ])
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# barmodel array multchart areamodel numberline column (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "array", "rows": 6, "cols": 7, "showTotal": True}, {"k": "multchart", "col": 7, "hit": [6, 7]}, {"k": "areamodel", "a": 6, "b": 7, "split": [[6], [5, 2]]}],
+        [{"k": "column", "op": "÷", "a": "2,436", "b": 6}, {"k": "pvchart", "digits": "2,436", "cols": ["Th", "H", "T", "O"]}, {"k": "areamodel", "mode": "divide", "a": "?", "b": 6, "area": 2436, "answer": 406}],
+        [{"k": "column", "op": "x", "a": "4,213", "b": "3"}, {"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "4,213"}, {"k": "base10", "a": 4213, "op": "show"}],
+        [{"k": "coins", "bills": [5], "price": "QR 1.75"}, {"k": "numberline", "from": 1.5, "to": 5, "step": 0.25, "labels": "ends", "open": True, "jumps": [[1.75, 2, "+0.25"], [2, 5, "+3"]]}],
+    ],
+    "prereq": [
+        [{"k": "array", "rows": 3, "cols": 4, "showTotal": True}, {"k": "multchart", "col": 4}, {"k": "column", "op": "x", "a": "3", "b": "4", "mode": "steps"}],
+        [{"k": "array", "rows": 4, "cols": 3, "showTotal": True}, {"k": "multchart", "col": 4}, {"k": "areamodel", "a": 30, "b": 4, "split": "place"}],
+        [{"k": "array", "rows": 4, "cols": 3, "showTotal": True}, {"k": "multchart", "col": 4}, {"k": "column", "op": "÷", "a": "12", "b": "4", "mode": "steps"}],
+    ],
+    "ido": [
+        [{"k": "array", "rows": 3, "cols": 4, "showTotal": True}, {"k": "multchart", "col": 4, "hit": [3, 4]}, {"k": "numberline", "from": 100, "to": 200, "step": 10, "labels": "ends", "marks": [120]}],
+        [{"k": "barmodel", "mode": "equal", "groups": 6, "each": 45, "total": 270}, {"k": "areamodel", "a": 45, "b": 5, "split": "place"}, {"k": "column", "op": "x", "a": "45", "b": "5", "mode": "steps"}],
+    ],
+    "wedo": [
+        [{"k": "array", "rows": 6, "cols": 8, "showTotal": True}, {"k": "multchart", "col": 8}, {"k": "areamodel", "mode": "divide", "a": "?", "b": 8, "area": 480, "answer": 60}],
+        [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 64, "total": 256}, {"k": "areamodel", "a": 64, "b": 5, "split": "place"}, {"k": "column", "op": "x", "a": "64", "b": "5", "mode": "steps"}],
+        [{"k": "numberline", "from": 1990, "to": 6010, "step": 1000}, {"k": "column", "op": "-", "a": "5,999", "b": "1,999", "mode": "steps"}, {"k": "pvchart", "digits": "5,999", "cols": ["Th", "H", "T", "O"]}],
+    ],
+    "youdo": [
+        [{"k": "array", "rows": 7, "cols": 6, "showTotal": True}, {"k": "multchart", "col": 6}, {"k": "areamodel", "a": 6, "b": 7, "split": [[6], [5, 2]]}],
+        [{"k": "array", "rows": 9, "cols": 4, "showTotal": True}, {"k": "multchart", "col": 9}, {"k": "areamodel", "mode": "divide", "a": "?", "b": 4, "area": 360, "answer": 90}],
+        [{"k": "barmodel", "mode": "equal", "groups": 5, "each": 25, "total": 125}, {"k": "areamodel", "a": 25, "b": 4, "split": "place"}, {"k": "column", "op": "x", "a": "25", "b": "4", "mode": "steps"}],
+        [{"k": "barmodel", "mode": "equal", "groups": 10, "each": 48, "total": 480}, {"k": "areamodel", "a": 48, "b": 10, "split": "place"}, {"k": "column", "op": "x", "a": "48", "b": "10", "mode": "steps"}],
+        [{"k": "barmodel", "mode": "equal", "groups": 16, "each": 12, "total": 192}, {"k": "areamodel", "a": 12, "b": 15, "split": "place"}, {"k": "column", "op": "x", "a": "12", "b": "15", "mode": "steps"}],
+        [{"k": "numberline", "from": 1990, "to": 6010, "step": 1000}, {"k": "column", "op": "-", "a": "6,000", "b": "2,000", "mode": "steps"}, {"k": "pvchart", "digits": "6,000", "cols": ["Th", "H", "T", "O"]}],
+        [{"k": "numberline", "open": True, "from": 7.92, "to": 8.0, "jumps": [[8.0, 7.92, "−0.08"]]}, {"k": "column", "op": "-", "a": "8.00", "b": "0.08"}, {"k": "pvchart", "digits": "8.00", "cols": ["O", "t", "h"]}],
+        [{"k": "numberline", "from": 200, "to": 900, "step": 100}, {"k": "column", "op": "-", "a": "834", "b": "309", "mode": "steps"}, {"k": "pvchart", "digits": "834", "cols": ["H", "T", "O"]}],
+    ],
+    "exit": [
+        [{"k": "array", "rows": 8, "cols": 9, "showTotal": True}, {"k": "multchart", "col": 9, "hit": [8, 9]}, {"k": "areamodel", "mode": "divide", "a": "?", "b": 9, "area": 720, "answer": 80}],
+        [{"k": "barmodel", "mode": "equal", "groups": 6, "each": 85, "total": 510}, {"k": "areamodel", "a": 85, "b": 5, "split": "place"}, {"k": "column", "op": "x", "a": "85", "b": "5", "mode": "steps"}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 42, "rows": 7}, {"k": "array", "rows": 6, "cols": 7, "showTotal": True}),
+        ({"k": "pvchart", "digits": "2,436", "cols": ["Th", "H", "T", "O"]}, {"k": "column", "op": "÷", "a": "2,436", "b": 6}),
+        ({"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "4,213"}, {"k": "areamodel", "a": 4213, "b": 3, "split": "place"}),
+        ({"k": "coins", "bills": [5], "price": "QR 1.75"}, {"k": "numberline", "from": 1.5, "to": 5, "step": 0.25, "labels": "ends", "open": True, "jumps": [[1.75, 2, "+0.25"], [2, 5, "+3"]]}),
+    ],
+    "prereq": [
+        ({"k": "counters", "n": 12, "rows": 4}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}),
+        ({"k": "counters", "n": 12, "rows": 3}, {"k": "array", "rows": 4, "cols": 3, "showTotal": True}),
+        ({"k": "counters", "n": 12, "rows": 3}, {"k": "array", "rows": 4, "cols": 3, "showTotal": True}),
+    ],
+    "ido": [
+        ({"k": "counters", "n": 12, "rows": 4}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}),
+        ({"k": "pvchart", "digits": "45", "cols": ["T", "O"]}, {"k": "barmodel", "mode": "equal", "groups": 6, "each": 45, "total": 270}),
+    ],
+    "wedo": [
+        ({"k": "counters", "n": 48, "rows": 8}, {"k": "array", "rows": 6, "cols": 8, "showTotal": True}),
+        ({"k": "pvchart", "digits": "64", "cols": ["T", "O"]}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 64, "total": 256}),
+        ({"k": "pvchart", "digits": "5,999", "cols": ["Th", "H", "T", "O"]}, {"k": "numberline", "from": 1000, "to": 7000, "step": 1000, "labels": "all", "open": True, "jumps": [[1999, 2000, "+1"], [2000, 6000, "+4,000"]]}),
+    ],
+    "youdo": [
+        ({"k": "counters", "n": 42, "rows": 6}, {"k": "array", "rows": 7, "cols": 6, "showTotal": True}),
+        ({"k": "counters", "n": 36, "rows": 4}, {"k": "array", "rows": 9, "cols": 4, "showTotal": True}),
+        ({"k": "pvchart", "digits": "25", "cols": ["T", "O"]}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 25, "total": 125}),
+        ({"k": "barmodel", "mode": "equal", "groups": 9, "each": 48, "total": 432}, {"k": "column", "op": "x", "a": "48", "b": "10", "mode": "steps"}),
+        ({"k": "pvchart", "digits": "12", "cols": ["T", "O"]}, {"k": "barmodel", "mode": "equal", "groups": 16, "each": 12, "total": 192}),
+        ({"k": "pvchart", "digits": "6,000", "cols": ["Th", "H", "T", "O"]}, {"k": "numberline", "from": 1000, "to": 7000, "step": 1000, "labels": "all", "marks": [1999, 2000, 2001, 5999, 6000, 6001]}),
+        ({"k": "coins", "bills": [1, 1, 1, 1, 1, 1, 1, 1], "price": "QR 7.92"}, {"k": "column", "op": "-", "a": "8.00", "b": "0.08"}),
+        ({"k": "pvchart", "digits": "834", "cols": ["H", "T", "O"]}, {"k": "numberline", "from": 300, "to": 850, "step": 50, "labels": "all", "marks": [300, 309, 825, 834]}),
+    ],
+    "exit": [
+        ({"k": "counters", "n": 72, "rows": 9}, {"k": "array", "rows": 8, "cols": 9, "showTotal": True}),
+        ({"k": "pvchart", "digits": "85", "cols": ["T", "O"]}, {"k": "barmodel", "mode": "equal", "groups": 6, "each": 85, "total": 510}),
+    ],
+})

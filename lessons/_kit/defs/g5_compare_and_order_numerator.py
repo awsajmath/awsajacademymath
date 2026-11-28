@@ -338,3 +338,83 @@ L["warm4_guides"] = [
 
 # the renderer shows a warm-up box note from L["warm4"][i]["guide"]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# fractionstrips fractionlines fractionbar numberline multchart (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 8, "hit": [12, 8]}, {"k": "barmodel", "mode": "share", "total": 96, "groups": 8, "each": "?", "answer": 12}, {"k": "array", "rows": 12, "cols": 8, "showTotal": True}],
+        [{"k": "ruletable", "rule": "× 3 + 2", "inputs": [5], "outputs": ["?"]}, {"k": "functionmachine", "input": 5, "rules": ["× 3", "+ 2"], "output": "?"}],
+        [{"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all", "marks": [2, 5, 8, 11], "jumps": [[2, 5, "+ 3"], [5, 8, "+ 3"], [8, 11, "+ 3"], [11, 14, "+ 3"]]}, {"k": "hundred", "start": 1, "end": 100, "shade": [2, 5, 8], "hide": [11]}],
+        [{"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.36"}, {"k": "decimalgrid", "shaded": 36}, {"k": "numberline", "from": 0.3, "to": 0.4, "step": 0.01, "decimals": 2, "labels": "ends", "marks": [0.36]}],
+    ],
+    "prereq": [
+        [{"k": "fractionstrips", "dens": [1, 7], "line": "3/7"}, {"k": "fractionlines", "dens": [7], "to": 1, "marks": ["3/7", "5/7"]}, {"k": "fractionbar", "den": 7, "shaded": 3, "bars": 1, "labelParts": True}],
+        [{"k": "fractionstrips", "dens": [1, 7, 14], "line": "3/7"}, {"k": "fractionlines", "dens": [7, 14], "to": 1, "marks": ["3/7"]}, {"k": "fractionbar", "den": 7, "shaded": 3, "bars": 1, "labelParts": True}],
+        [{"k": "fractionstrips", "dens": [1, 2, 12], "line": "7/12"}, {"k": "fractionlines", "dens": [2, 12], "to": 1, "marks": ["7/12"]}, {"k": "fractionbar", "den": 12, "shaded": 7, "bars": 1, "labelParts": True}],
+    ],
+    "ido": [
+        [{"k": "fractionstrips", "dens": [1, 5, 9], "line": "4/9"}, {"k": "fractionlines", "dens": [5, 9], "to": 1, "marks": ["4/9", "4/5"]}, {"k": "fractionbar", "den": 9, "shaded": 4, "bars": 1, "labelParts": True}],
+        [{"k": "fractionstrips", "dens": [1, 3, 7], "line": "2/3"}, {"k": "fractionlines", "dens": [3, 7], "to": 1, "marks": ["2/3", "2/7"]}, {"k": "fractionbar", "den": 3, "shaded": 2, "bars": 1, "labelParts": True}],
+        [{"k": "fractionstrips", "dens": [1, 7, 11], "line": "3/7"}, {"k": "fractionlines", "dens": [7, 11], "to": 1, "marks": ["3/7", "6/11"]}, {"k": "multchart", "col": 3}],
+    ],
+    "wedo": [
+        [{"k": "fractionstrips", "dens": [1, 5, 8], "line": "3/5"}, {"k": "fractionlines", "dens": [5, 8], "to": 1, "marks": ["3/5", "3/8"]}, {"k": "fractionbar", "den": 5, "shaded": 3, "bars": 1, "labelParts": True}],
+        [{"k": "fractionstrips", "dens": [1, 3, 5, 9], "line": "2/3"}, {"k": "fractionlines", "dens": [3, 5, 9], "to": 1, "marks": ["2/3", "2/9", "2/5"]}],
+        [{"k": "fractionstrips", "dens": [1, 5, 9], "line": "2/5"}, {"k": "fractionlines", "dens": [5, 9], "to": 1, "marks": ["2/5", "4/9"]}, {"k": "multchart", "col": 2}],
+        [{"k": "fractionstrips", "dens": [1, 4, 5], "line": "1/4"}, {"k": "fractionlines", "dens": [4, 5], "to": 1, "marks": ["1/4", "1/5"]}, {"k": "fractionbar", "den": 4, "shaded": 1, "bars": 1, "labelParts": True}],
+    ],
+    "youdo": [
+        [{"k": "fractionstrips", "dens": [1, 6, 8], "line": "5/6"}, {"k": "fractionlines", "dens": [6, 8], "to": 1, "marks": ["5/6", "5/8"]}, {"k": "fractionbar", "den": 6, "shaded": 5, "bars": 1, "labelParts": True}],
+        [{"k": "fractionstrips", "dens": [1, 4, 10], "line": "3/10"}, {"k": "fractionlines", "dens": [4, 10], "to": 1, "marks": ["3/10", "3/4"]}, {"k": "fractionbar", "den": 10, "shaded": 3, "bars": 1, "labelParts": True}],
+        [{"k": "fractionstrips", "dens": [1, 3, 7], "line": "1/7"}, {"k": "fractionlines", "dens": [3, 7], "to": 1, "marks": ["1/7", "1/3"]}, {"k": "fractionbar", "den": 7, "shaded": 1, "bars": 1, "labelParts": True}],
+        [{"k": "fractionstrips", "dens": [1, 5, 7, 11], "line": "4/5"}, {"k": "fractionlines", "dens": [5, 7, 11], "to": 1, "marks": ["4/5", "4/11", "4/7"]}, {"k": "fractionbar", "den": 5, "shaded": 4, "bars": 1}],
+        [{"k": "fractionstrips", "dens": [1, 3, 7], "line": "2/3"}, {"k": "fractionlines", "dens": [3, 7], "to": 1, "marks": ["2/3", "4/7"]}, {"k": "multchart", "col": 2}],
+        [{"k": "fractionstrips", "dens": [1, 8, 13], "line": "3/8"}, {"k": "fractionlines", "dens": [8, 13], "to": 1, "marks": ["3/8", "6/13"]}, {"k": "multchart", "col": 3}],
+        [{"k": "fractionstrips", "dens": [1, 2, 7, 8], "line": "5/7"}, {"k": "fractionlines", "dens": [2, 7, 8], "to": 1, "marks": ["5/7", "3/8"]}, {"k": "fractionbar", "den": 7, "shaded": 5, "bars": 1, "labelParts": True}],
+        [{"k": "fractionstrips", "dens": [1, 5, 8], "line": "3/8"}, {"k": "fractionlines", "dens": [5, 8], "to": 1, "marks": ["3/8", "1/5"]}, {"k": "fractionbar", "den": 8, "shaded": 19, "bars": 3}],
+    ],
+    "exit": [
+        [{"k": "fractionstrips", "dens": [1, 5, 7], "line": "4/7"}, {"k": "fractionlines", "dens": [5, 7], "to": 1, "marks": ["4/7", "4/5"]}],
+        [{"k": "fractionstrips", "dens": [1, 5, 8, 11], "line": "3/8"}, {"k": "fractionlines", "dens": [5, 8, 11], "to": 1, "marks": ["3/8", "3/11", "3/5"]}, {"k": "fractionbar", "den": 8, "shaded": 3, "bars": 1}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "barmodel", "mode": "group", "total": 96, "each": 8, "groups": "?", "answer": 12}, {"k": "multchart", "col": 8, "hit": [12, 8]}),
+        ({"k": "pvchart", "digits": "5,", "cols": ["O"]}, {"k": "ruletable", "rule": "× 3 + 2", "inputs": [1, 2, 5], "outputs": ["?", "?", "?"]}),
+        ({"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all", "jumps": [[2, 5, "+ 3"], [5, 8, "+ 3"], [8, 11, "+ 3"], [11, 14, "+ 3"]]}, {"k": "hundred", "start": 1, "end": 100, "shade": [2, 5, 8], "hide": [11]}),
+        ({"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.36"}, {"k": "decimalgrid", "shaded": 36}),
+    ],
+    "prereq": [
+        ({"k": "fractionbar", "den": 7, "shaded": 3, "bars": 1, "labelParts": True}, {"k": "fractionlines", "dens": [7], "to": 1, "marks": ["3/7", "5/7"]}),
+        ({"k": "fractionbar", "den": 7, "shaded": 3, "bars": 1, "labelParts": True}, {"k": "fractionlines", "dens": [7, 14], "to": 1, "marks": ["3/7", "6/14"]}),
+        ({"k": "paperfold", "shape": "strip", "parts": 12, "shade": 7}, {"k": "fractionbar", "den": 12, "shaded": 7, "bars": 1, "labelParts": True}),
+    ],
+    "ido": [
+        ({"k": "fractionstrips", "dens": [1, 5, 9], "line": "4/9"}, {"k": "fractionbar", "den": 9, "shaded": 4, "bars": 1, "labelParts": True}),
+        ({"k": "fractionstrips", "dens": [1, 3, 7], "line": "2/3"}, {"k": "fractionbar", "den": 3, "shaded": 2, "bars": 1, "labelParts": True}),
+        ({"k": "fractionstrips", "dens": [1, 7, 11, 14], "line": "3/7"}, {"k": "fractionlines", "dens": [7, 11, 14], "to": 1, "marks": ["3/7", "6/11"]}),
+    ],
+    "wedo": [
+        ({"k": "fractionstrips", "dens": [1, 5, 8], "line": "3/5"}, {"k": "fractionbar", "den": 5, "shaded": 3, "bars": 1, "labelParts": True}),
+        ({"k": "fractionstrips", "dens": [1, 3, 5, 9], "line": "2/3"}, {"k": "fractionlines", "dens": [3, 5, 9], "to": 1, "marks": ["2/3", "2/9", "2/5"]}),
+        ({"k": "fractionstrips", "dens": [1, 5, 9, 10], "line": "2/5"}, {"k": "fractionlines", "dens": [5, 9, 10], "to": 1, "marks": ["2/5", "4/9"]}),
+        ({"k": "fractionstrips", "dens": [1, 4, 5], "line": "1/4"}, {"k": "fractionbar", "den": 4, "shaded": 1, "bars": 1, "labelParts": True}),
+    ],
+    "youdo": [
+        ({"k": "fractionstrips", "dens": [1, 6, 8], "line": "5/6"}, {"k": "fractionbar", "den": 6, "shaded": 5, "bars": 1, "labelParts": True}),
+        ({"k": "fractionstrips", "dens": [1, 4, 10], "line": "3/10"}, {"k": "fractionbar", "den": 10, "shaded": 3, "bars": 1, "labelParts": True}),
+        ({"k": "fractionstrips", "dens": [1, 3, 7], "line": "1/7"}, {"k": "fractionbar", "den": 7, "shaded": 1, "bars": 1, "labelParts": True}),
+        ({"k": "fractionstrips", "dens": [1, 5, 7, 11], "line": "4/5"}, {"k": "fractionbar", "den": 5, "shaded": 4, "bars": 1}),
+        ({"k": "fractionstrips", "dens": [1, 3, 6, 7], "line": "2/3"}, {"k": "fractionlines", "dens": [3, 6, 7], "to": 1, "marks": ["2/3", "4/7"]}),
+        ({"k": "fractionstrips", "dens": [1, 8, 13, 16], "line": "3/8"}, {"k": "fractionlines", "dens": [8, 13, 16], "to": 1, "marks": ["3/8", "6/13"]}),
+        ({"k": "paperfold", "shape": "strip", "parts": 7, "shade": 5}, {"k": "fractionbar", "den": 7, "shaded": 5, "bars": 1, "labelParts": True}),
+        ({"k": "fractionstrips", "dens": [1, 5, 8, 15], "line": "3/8"}, {"k": "fractionbar", "den": 8, "shaded": 19, "bars": 3}),
+    ],
+    "exit": [
+        ({"k": "fractionlines", "dens": [5, 7], "to": 1, "marks": ["4/7", "4/5"]}, {"k": "fractionlines", "dens": [10, 11], "to": 1, "marks": ["3/10", "3/11"]}),
+        ({"k": "fractionstrips", "dens": [1, 5, 8, 11], "line": "3/8"}, {"k": "fractionbar", "den": 8, "shaded": 3, "bars": 1}),
+    ],
+})

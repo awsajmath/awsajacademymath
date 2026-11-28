@@ -401,3 +401,83 @@ L["warm4_guides"] = [
                      "“Each hour is 60 minutes.”", [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 60, "total": "?", "unit": "minutes", "answer": 120}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# pvchart column base10 barmodel numberline (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 7, "hit": [7, 7]}, {"k": "array", "rows": 7, "cols": 7}, {"k": "areamodel", "a": 7, "b": 7, "split": [[7], [5, 2]]}],
+        [{"k": "numberline", "from": 3700, "to": 3800, "step": 10, "labels": [3700, 3750, 3800], "marks": [3762]}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 3762}, {"k": "zoomline", "n": "3,762", "round": "100"}],
+        [{"k": "column", "op": "×", "a": 47, "b": 36}, {"k": "pvchart", "digits": "47", "cols": ["T", "O"]}, {"k": "areamodel", "a": 47, "b": 36, "split": "place"}],
+        [{"k": "convert", "pair": "h-min", "rows": [1, 2]}, {"k": "clock", "time": "1:00", "to": "3:00"}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "h"}, "bottom": {"from": 0, "to": 120, "step": 60, "label": "min"}, "pairs": [[1, 60], [2, 120]]}],
+    ],
+    "prereq": [
+        [{"k": "pvchart", "digits": "28", "cols": ["T", "O"]}, {"k": "column", "op": "×", "a": 28, "b": 3}, {"k": "areamodel", "a": 28, "b": 3, "split": "place"}],
+        [{"k": "pvchart", "cols": ["O", "t"], "digits": "1.0"}, {"k": "base10", "a": "1.0", "op": "show", "whole": "flat"}, {"k": "numberline", "from": 0, "to": 1, "den": 10, "labels": "ends", "marks": [{"at": "10/10", "show": "?", "answer": "10/10"}]}],
+        [{"k": "pvchart", "cols": ["O", "t"], "digits": "0.4"}, {"k": "base10", "a": "0.4", "op": "show", "whole": "flat"}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [0.4]}],
+    ],
+    "ido": [
+        [{"k": "pvchart", "cols": ["O", "t"], "digits": "0.6"}, {"k": "base10", "a": "0.6", "op": "show", "whole": "flat"}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 0.6, "total": "?", "answer": 2.4}],
+        [{"k": "pvchart", "cols": ["O", "t"], "digits": "2.4"}, {"k": "column", "op": "×", "a": "2.4", "b": 3}, {"k": "base10", "a": "2.4", "op": "show", "whole": "flat"}],
+        [{"k": "pvchart", "cols": ["O", "t", "h"], "digits": "2.83"}, {"k": "column", "op": "×", "a": "2.83", "b": 3}, {"k": "base10", "a": "2.83", "op": "show", "whole": "flat"}],
+    ],
+    "wedo": [
+        [{"k": "pvchart", "cols": ["O", "t", "h"], "digits": "4.2"}, {"k": "column", "op": "x", "a": "7", "b": "6", "mode": "steps"}, {"k": "base10", "a": "4.2", "op": "show", "whole": "flat"}],
+        [{"k": "barbuilder", "story": "Alex runs 3.3 km every day for 3 days. How far does Alex run in all?", "target": {"mode": "equal", "groups": 3, "each": 3.3, "total": "?", "answer": 9.9, "unit": "km", "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 3.3, "total": "?", "answer": 9.9, "unit": "km"}, {"k": "pvchart", "cols": ["O", "t"], "digits": "3.3"}],
+        [{"k": "pvchart", "cols": ["O", "t", "h"], "digits": "4.01"}, {"k": "column", "op": "×", "a": "4.01", "b": 6}, {"k": "base10", "a": "4.01", "op": "show", "whole": "flat"}],
+        [{"k": "pvchart", "cols": ["T", "O", "t"], "digits": "85.2"}, {"k": "column", "op": "×", "a": "21.3", "b": 4}, {"k": "numberline", "from": 85, "to": 86, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [85.2]}],
+    ],
+    "youdo": [
+        [{"k": "pvchart", "cols": ["O", "t"], "digits": "0.7"}, {"k": "base10", "a": "0.7", "op": "show", "whole": "flat"}, {"k": "numberline", "from": 0, "to": 2, "step": 0.1, "decimals": 1, "labels": [0, 1, 2], "jumps": [[0, 0.7, "0.7"], [0.7, 1.4, "0.7"]]}],
+        [{"k": "pvchart", "cols": ["O", "t"], "digits": "3.2"}, {"k": "base10", "a": "3.2", "op": "show", "whole": "flat"}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 3.2, "total": "?", "answer": 9.6}],
+        [{"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.24"}, {"k": "base10", "a": "0.24", "op": "show", "whole": "flat"}, {"k": "numberline", "from": 0.2, "to": 0.3, "step": 0.01, "decimals": 2, "labels": "ends", "marks": [0.24]}],
+        [{"k": "pvchart", "cols": ["O", "t", "h"], "digits": "4.86"}, {"k": "column", "op": "×", "a": "4.86", "b": 4}, {"k": "base10", "a": "4.86", "op": "show", "whole": "flat"}],
+        [{"k": "pvchart", "cols": ["O", "t", "h"], "digits": "2.09"}, {"k": "column", "op": "×", "a": "2.09", "b": 6}, {"k": "base10", "a": "2.09", "op": "show", "whole": "flat"}],
+        [{"k": "pvchart", "cols": ["O", "t"], "digits": "5.2"}, {"k": "column", "op": "×", "a": "5.2", "b": 4}, {"k": "base10", "a": "5.2", "op": "show", "whole": "flat"}],
+        [{"k": "pvchart", "cols": ["T", "O", "t"], "digits": "13.6"}, {"k": "column", "op": "×", "a": "3.4", "b": 4}, {"k": "numberline", "from": 12, "to": 16, "step": 0.5, "labels": "all", "marks": [13.6]}],
+        [{"k": "barbuilder", "story": "A jar of dates has a mass of 3.25 kg. A shop has 4 jars and 1 bag of rice of 2.5 kg. Find the total mass.", "target": {"mode": "equal", "groups": 4, "each": 3.25, "total": "?", "answer": 13, "unit": "kg", "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 3.25, "total": "?", "answer": 13, "unit": "kg"}, {"k": "pvchart", "digits": "3.25", "cols": ["O", "t", "h"]}],
+    ],
+    "exit": [
+        [{"k": "pvchart", "cols": ["O", "t"], "digits": "4.3"}, {"k": "column", "op": "×", "a": "4.3", "b": 4}, {"k": "base10", "a": "4.3", "op": "show", "whole": "flat"}],
+        [{"k": "pvchart", "cols": ["O", "t", "h"], "digits": "1.5"}, {"k": "column", "op": "x", "a": "5", "b": "3", "mode": "steps"}, {"k": "base10", "a": "1.5", "op": "show", "whole": "flat"}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 49, "rows": 7}, {"k": "array", "rows": 7, "cols": 7, "showTotal": True}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 3762}, {"k": "numberline", "from": 3700, "to": 3800, "step": 10, "labels": [3700, 3750, 3800], "marks": [3762]}),
+        ({"k": "pvchart", "digits": "47", "cols": ["T", "O"]}, {"k": "areamodel", "a": 47, "b": 36, "split": "place"}),
+        ({"k": "barmodel", "mode": "equal", "groups": 2, "each": 60, "total": "?", "unit": "minutes", "answer": 120}, {"k": "convert", "pair": "h-min", "rows": [1, 2]}),
+    ],
+    "prereq": [
+        ({"k": "pvchart", "digits": "28", "cols": ["T", "O"]}, {"k": "areamodel", "a": 28, "b": 3, "split": "place"}),
+        ({"k": "base10", "a": "1.0", "op": "show", "whole": "flat"}, {"k": "fractionbar", "den": 10, "shaded": 10}),
+        ({"k": "pvchart", "cols": ["O", "t"], "digits": "0.4"}, {"k": "decimalgrid", "shaded": 40}),
+    ],
+    "ido": [
+        ({"k": "pvchart", "cols": ["O", "t"], "digits": "0.6"}, {"k": "numberline", "from": 0, "to": 3, "step": 0.1, "decimals": 1, "labels": [0, 1, 2, 3], "jumps": [[0, 0.6, "0.6"], [0.6, 1.2, "0.6"], [1.2, 1.8, "0.6"], [1.8, 2.4, "0.6"]]}),
+        ({"k": "pvchart", "cols": ["O", "t"], "digits": "2.4"}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 2.4, "total": "?", "answer": 7.2}),
+        ({"k": "pvchart", "cols": ["O", "t", "h"], "digits": "2.83"}, {"k": "column", "op": "×", "a": "2.83", "b": 3}),
+    ],
+    "wedo": [
+        ({"k": "pvchart", "cols": ["O", "t", "h"], "digits": "4.2"}, {"k": "column", "op": "x", "a": "7", "b": "6", "mode": "steps"}),
+        ({"k": "pvchart", "cols": ["O", "t"], "digits": "3.3"}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 3.3, "total": "?", "answer": 9.9, "unit": "km"}),
+        ({"k": "pvchart", "cols": ["O", "t", "h"], "digits": "4.01"}, {"k": "column", "op": "×", "a": "4.01", "b": 6}),
+        ({"k": "pvchart", "cols": ["T", "O", "t"], "digits": "85.2"}, {"k": "column", "op": "×", "a": "21.3", "b": 4}),
+    ],
+    "youdo": [
+        ({"k": "pvchart", "cols": ["O", "t"], "digits": "0.7"}, {"k": "numberline", "from": 0, "to": 2, "step": 0.1, "decimals": 1, "labels": [0, 1, 2], "jumps": [[0, 0.7, "0.7"], [0.7, 1.4, "0.7"]]}),
+        ({"k": "pvchart", "cols": ["O", "t"], "digits": "3.2"}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 3.2, "total": "?", "answer": 9.6}),
+        ({"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.24"}, {"k": "numberline", "from": 0.2, "to": 0.3, "step": 0.01, "decimals": 2, "labels": "ends", "marks": [0.24]}),
+        ({"k": "pvchart", "cols": ["O", "t", "h"], "digits": "4.86"}, {"k": "column", "op": "×", "a": "4.86", "b": 4}),
+        ({"k": "pvchart", "cols": ["O", "t", "h"], "digits": "2.09"}, {"k": "column", "op": "×", "a": "2.09", "b": 6}),
+        ({"k": "pvchart", "cols": ["O", "t"], "digits": "5.2"}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 5.2, "total": "?", "answer": 20.8}),
+        ({"k": "pvchart", "cols": ["T", "O", "t"], "digits": "13.6"}, {"k": "numberline", "from": 12, "to": 16, "step": 0.5, "labels": "all", "marks": [13.6]}),
+        ({"k": "pvchart", "digits": "3.25", "cols": ["O", "t", "h"]}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 3.25, "total": "?", "answer": 13, "unit": "kg"}),
+    ],
+    "exit": [
+        ({"k": "pvchart", "cols": ["O", "t"], "digits": "4.3"}, {"k": "column", "op": "×", "a": "4.3", "b": 4}),
+        ({"k": "pvchart", "cols": ["O", "t", "h"], "digits": "1.5"}, {"k": "column", "op": "x", "a": "5", "b": "3", "mode": "steps"}),
+    ],
+})

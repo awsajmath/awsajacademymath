@@ -346,3 +346,85 @@ L["warm4_guides"] = [
                    "“Area is how many squares cover the shape.”", [{"k": "grid", "cols": 8, "rows": 3}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# barmodel fractionbar numberline counters array (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 7, "hit": [9, 7]}, {"k": "array", "rows": 9, "cols": 7}, {"k": "areamodel", "a": 7, "b": 9, "split": [[7], [5, 4]]}],
+        [{"k": "fractionbar", "den": 8, "shaded": 5}, {"k": "numberline", "from": 0, "to": 1, "den": 8, "jumps": [[0.375, 0.625, "+ 2/8"]]}, {"k": "fractionstrips", "dens": [1, 8], "shade": {"8": 5}}],
+        [{"k": "column", "op": "-", "a": "5,204", "b": "1,368"}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 5204}, {"k": "base10", "a": 5204, "b": 1368, "op": "-"}],
+        [{"k": "array", "rows": 3, "cols": 8, "showTotal": True}, {"k": "grid", "cols": 8, "rows": 3}, {"k": "multchart", "col": 8, "hit": [3, 8]}],
+    ],
+    "prereq": [
+        [{"k": "barmodel", "mode": "share", "total": 6, "groups": 2, "each": "?", "answer": 3}, {"k": "fractionbar", "den": 2, "shaded": 1, "bars": 1}, {"k": "counters", "n": 6}],
+        [{"k": "fractionbar", "den": 8, "shaded": 3}, {"k": "numberline", "from": 0, "to": 1, "den": 8, "labels": "ends", "marks": [{"at": "3/8", "show": "?", "answer": "3/8"}]}, {"k": "counters", "n": 8, "rows": 4}],
+        [{"k": "fractionbar", "den": 4, "shaded": 5}, {"k": "numberline", "from": 0, "to": 2, "den": 4, "marks": ["5/4"]}, {"k": "fractionstrips", "dens": [1, 4]}],
+    ],
+    "ido": [
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "start", "value": 6}, {"label": "2 × 6", "value": 12}], "diff": "?", "unit": ""}, {"k": "counters", "n": 12, "rows": 6}, {"k": "array", "rows": 2, "cols": 6}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "start", "value": 6}, {"label": "1/2 × 6", "value": 3}], "diff": "?", "unit": ""}, {"k": "fractionbar", "den": 2, "shaded": 1, "bars": 1}, {"k": "counters", "n": 6}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "start", "value": 8}, {"label": "3/4 × 8", "value": 6}], "diff": "?", "unit": ""}, {"k": "fractionbar", "den": 4, "shaded": 3}, {"k": "numberline", "from": 0, "to": 1, "den": 4, "labels": "ends", "marks": [{"at": "3/4", "show": "?", "answer": "3/4"}]}],
+    ],
+    "wedo": [
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "start", "value": 10}, {"label": "5/4 × 10", "value": 12.5}], "diff": "?", "unit": ""}, {"k": "fractionbar", "den": 4, "shaded": 5}, {"k": "numberline", "from": 0, "to": 2, "den": 4, "labels": "ends", "marks": [{"at": "5/4", "show": "?", "answer": "5/4"}]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "start", "value": 9}, {"label": "2/3 × 9", "value": 6}], "diff": "?", "unit": ""}, {"k": "fractionbar", "den": 3, "shaded": 2}, {"k": "numberline", "from": 0, "to": 1, "den": 3, "labels": "ends", "marks": [{"at": "2/3", "show": "?", "answer": "2/3"}]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "start", "value": 12}, {"label": "4/4 × 12", "value": 12}], "diff": "?", "unit": ""}, {"k": "fractionbar", "den": 4, "shaded": 4}, {"k": "numberline", "from": 0, "to": 1, "den": 4, "labels": "ends", "marks": [{"at": "4/4", "show": "?", "answer": "4/4"}]}],
+        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 8, "total": "?", "unit": "m", "answer": 24}, {"k": "barbuilder", "story": "A red rope is 8 m long. A blue rope is 3 times as long. Find the length of the blue rope.", "target": {"mode": "equal", "groups": 3, "each": 8, "total": "?", "unit": "m", "answer": 24, "k": "barmodel"}}, {"k": "equalgroups", "groups": 3, "each": 8, "total": "?"}],
+    ],
+    "youdo": [
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "start", "value": 4}, {"label": "3 × 4", "value": 12}], "diff": "?", "unit": ""}, {"k": "counters", "n": 12, "rows": 4}, {"k": "array", "rows": 3, "cols": 4}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "start", "value": 10}, {"label": "1/2 × 10", "value": 5}], "diff": "?", "unit": ""}, {"k": "fractionbar", "den": 2, "shaded": 1, "bars": 1}, {"k": "counters", "n": 10}],
+        [{"k": "fractionbar", "den": 3, "shaded": 1}, {"k": "numberline", "from": 0, "to": 7, "marks": [7], "jumps": [[0, 2.33, "1/3 of 7"]]}, {"k": "fractionstrips", "dens": [1, 3], "shade": {"3": 1}}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "start", "value": 20}, {"label": "6/5 × 20", "value": 24}], "diff": "?", "unit": ""}, {"k": "fractionbar", "den": 5, "shaded": 6}, {"k": "numberline", "from": 0, "to": 2, "den": 5, "labels": "ends", "marks": [{"at": "6/5", "show": "?", "answer": "6/5"}]}],
+        [{"k": "fractionbar", "den": 3, "shaded": 5}, {"k": "numberline", "from": 0, "to": 2, "den": 3, "labels": "ends", "marks": [{"at": "5/3", "show": "?", "answer": "5/3"}]}, {"k": "fractionstrips", "dens": [1, 3, 4, 10], "line": "5/3"}],
+        [{"k": "fractionbar", "den": 5, "shaded": 4}, {"k": "numberline", "from": 0, "to": 1, "den": 5, "labels": "ends", "marks": [{"at": "4/5", "show": "?", "answer": "4/5"}]}, {"k": "fractionstrips", "dens": [1, 2, 4, 5], "shade": {"5": 4, "2": 1, "4": 1}}],
+        [{"k": "fractionbar", "den": 8, "shaded": 3}, {"k": "numberline", "from": 0, "to": 1, "den": 8, "labels": "ends", "marks": [{"at": "3/8", "show": "?", "answer": "3/8"}]}, {"k": "fractionstrips", "dens": [1, 2, 3, 8], "shade": {"8": 3, "2": 1, "3": 1}}],
+        [{"k": "barmodel", "mode": "share", "total": 30, "groups": 3, "each": "?", "unit": "cm", "answer": 10}, {"k": "fractionbar", "den": 3, "shaded": 2, "bars": 1}, {"k": "barbuilder", "target": {"mode": "share", "total": 30, "groups": 3, "each": "?", "unit": "cm", "answer": 10, "k": "barmodel"}}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "start", "value": 8}, {"label": "8 × 1/2", "value": 4}], "diff": "?", "unit": ""}, {"k": "fractionbar", "den": 2, "shaded": 1, "bars": 1}, {"k": "counters", "n": 8}],
+    ],
+    "exit": [
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "start", "value": 40}, {"label": "3/5 × 40", "value": 24}], "diff": "?", "unit": ""}, {"k": "fractionbar", "den": 5, "shaded": 3}, {"k": "numberline", "from": 0, "to": 1, "den": 5, "labels": "ends", "marks": [{"at": "3/5", "show": "?", "answer": "3/5"}]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "start", "value": 40}, {"label": "9/4 × 40", "value": 90}], "diff": "?", "unit": ""}, {"k": "fractionbar", "den": 4, "shaded": 9}, {"k": "numberline", "from": 0, "to": 3, "den": 4, "labels": "ends", "marks": [{"at": "9/4", "show": "?", "answer": "9/4"}]}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 63, "rows": 7}, {"k": "array", "rows": 9, "cols": 7, "showTotal": True}),
+        ({"k": "fractionstrips", "dens": [1, 8], "shade": {"8": 5}}, {"k": "fractionbar", "den": 8, "shaded": 5}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 5204}, {"k": "numberline", "open": True, "from": 3836, "to": 5204, "jumps": [[5204, 3836, "−1,368"]]}),
+        ({"k": "areatiles", "cols": 8, "rows": 3}, {"k": "grid", "cols": 8, "rows": 3}),
+    ],
+    "prereq": [
+        ({"k": "sharemat", "total": 6, "groups": 2, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 6, "groups": 2, "each": "?", "answer": 3}),
+        ({"k": "paperfold", "shape": "strip", "parts": 8, "shade": 3}, {"k": "areamodel", "mode": "fraction", "a": "3/4", "b": "1/2"}),
+        ({"k": "fractionstrips", "dens": [1, 4]}, {"k": "fractionbar", "den": 4, "shaded": 5}),
+    ],
+    "ido": [
+        ({"k": "pvchart", "digits": "2", "cols": ["O"]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "start", "value": 6}, {"label": "2 × 6", "value": 12}], "diff": "?", "unit": ""}),
+        ({"k": "pvchart", "digits": "2", "cols": ["O"]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "start", "value": 6}, {"label": "1/2 × 6", "value": 3}], "diff": "?", "unit": ""}),
+        ({"k": "pvchart", "digits": "4", "cols": ["O"]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "start", "value": 8}, {"label": "3/4 × 8", "value": 6}], "diff": "?", "unit": ""}),
+    ],
+    "wedo": [
+        ({"k": "pvchart", "digits": "4", "cols": ["O"]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "start", "value": 10}, {"label": "5/4 × 10", "value": 12.5}], "diff": "?", "unit": ""}),
+        ({"k": "pvchart", "digits": "3", "cols": ["O"]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "start", "value": 9}, {"label": "2/3 × 9", "value": 6}], "diff": "?", "unit": ""}),
+        ({"k": "pvchart", "digits": "4", "cols": ["O"]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "start", "value": 12}, {"label": "4/4 × 12", "value": 12}], "diff": "?", "unit": ""}),
+        ({"k": "paperfold", "shape": "strip", "parts": 3, "shade": 1}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 8, "total": "?", "unit": "m", "answer": 24}),
+    ],
+    "youdo": [
+        ({"k": "pvchart", "digits": "3", "cols": ["O"]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "start", "value": 4}, {"label": "3 × 4", "value": 12}], "diff": "?", "unit": ""}),
+        ({"k": "pvchart", "digits": "2", "cols": ["O"]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "start", "value": 10}, {"label": "1/2 × 10", "value": 5}], "diff": "?", "unit": ""}),
+        ({"k": "pvchart", "digits": "3", "cols": ["O"]}, {"k": "fractionbar", "den": 3, "shaded": 1}),
+        ({"k": "fractionstrips", "dens": [1, 5]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "start", "value": 20}, {"label": "6/5 × 20", "value": 24}], "diff": "?", "unit": ""}),
+        ({"k": "fractionstrips", "dens": [1, 3, 4, 10], "line": "5/3"}, {"k": "numberline", "from": 0, "to": 2, "den": 3, "labels": "ends", "marks": [{"at": "5/3", "show": "?", "answer": "5/3"}]}),
+        ({"k": "paperfold", "shape": "strip", "parts": 5, "shade": 4}, {"k": "fractionbar", "den": 5, "shaded": 4}),
+        ({"k": "paperfold", "shape": "strip", "parts": 8, "shade": 3}, {"k": "fractionbar", "den": 8, "shaded": 3}),
+        ({"k": "paperfold", "shape": "strip", "parts": 3, "shade": 1}, {"k": "barmodel", "mode": "share", "total": 30, "groups": 3, "each": "?", "unit": "cm", "answer": 10}),
+        ({"k": "counters", "n": 8}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "start", "value": 8}, {"label": "8 × 1/2", "value": 4}], "diff": "?", "unit": ""}),
+    ],
+    "exit": [
+        ({"k": "pvchart", "digits": "5", "cols": ["O"]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "start", "value": 40}, {"label": "3/5 × 40", "value": 24}], "diff": "?", "unit": ""}),
+        ({"k": "fractionstrips", "dens": [1, 4]}, {"k": "numberline", "from": 0, "to": 3, "den": 4, "labels": "ends", "marks": [{"at": "9/4", "show": "?", "answer": "9/4"}]}),
+    ],
+})

@@ -281,3 +281,85 @@ L["warm4_guides"] = [
                      say="“The rule does the same thing to every number.”", ideas="Try + 6: 2 + 6 = 8, but 3 + 6 = 9, not 12.", tools=[{"k": "ruletable", "rule": "× 4", "inputs": [2, 3, 4], "outputs": [8, 12, "?"]}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "numberline", "from": 70, "to": 80, "step": 1, "marks": [74]}, {"k": "zoomline", "n": 74, "from": 70, "to": 80, "showHalf": True}, {"k": "pvchart", "cols": ["T", "O"], "digits": 74}],
+        [{"k": "array", "rows": 7, "cols": 8, "split": 4, "showTotal": True}, {"k": "countingstick", "step": 8, "ask": [7]}, {"k": "multchart", "col": 8, "hit": [7, 8]}],
+        [{"k": "numberline", "from": 0, "to": 1000, "step": 100, "marks": [398, 205]}, {"k": "compare", "a": 398, "b": 205, "towers": True}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 398}],
+        [{"k": "ruletable", "rule": "× 4", "inputs": [2, 3, 4], "outputs": [8, 12, "?"]}, {"k": "functionmachine", "input": 4, "rules": ["× 4"], "output": "?"}],
+    ],
+    "prereq": [
+        [{"k": "base10", "a": 345, "op": "show", "cols": ["H", "T", "O"]}, {"k": "pvchart", "digits": 345}, {"k": "arrowcards", "n": 345, "split": True}],
+        [{"k": "numberline", "from": 300, "to": 600, "step": 50, "jumps": [[600, 400, "−200"], [400, 350, "−50"]]}, {"k": "barmodel", "mode": "partwhole", "whole": 600, "parts": [250, "?"], "answer": 350}, {"k": "column", "op": "-", "a": 600, "b": 250, "mode": "steps"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [30, 40], "answer": 70}, {"k": "numberline", "from": 0, "to": 70, "step": 10, "labels": "ends", "jumps": [[0, 30, "+30"], [30, 70, "+40"]]}, {"k": "column", "op": "+", "a": 30, "b": 40, "mode": "steps"}],
+    ],
+    "ido": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [268, 245], "answer": 513}, {"k": "barbuilder", "story": "A school has 268 boys and 245 girls. Find how many children there are.", "target": {"mode": "partwhole", "whole": "?", "parts": [268, 245], "answer": 513}}, {"k": "numberline", "from": 0, "to": 550, "step": 50, "labels": "ends", "jumps": [[0, 268, "+268"], [268, 513, "+245"]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 520, "parts": [185, "?"], "answer": 335}, {"k": "barbuilder", "story": "A shop has 520 bottles of water. It sells 185. Find how many are left.", "target": {"mode": "partwhole", "whole": 520, "parts": [185, "?"], "answer": 335}}, {"k": "numberline", "from": 0, "to": 550, "step": 50, "labels": "ends", "jumps": [[0, 185, "+185"], [185, 520, "+335"]]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Amal", "value": 450}, {"label": "Sara", "value": 280}], "diff": "?", "answer": 170}, {"k": "barbuilder", "story": "Amal reads 450 pages. Sara reads 280 pages. Find how many more pages Amal reads.", "target": {"mode": "compare", "bars": [{"label": "Amal", "value": 450}, {"label": "Sara", "value": 280}], "diff": "?", "answer": 170}}, {"k": "column", "op": "-", "a": 450, "b": 280}],
+    ],
+    "wedo": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [376, 158], "answer": 534}, {"k": "barbuilder", "story": "The library has 376 books. It gets 158 more. Find how many books it has now.", "target": {"mode": "partwhole", "whole": "?", "parts": [376, 158], "answer": 534}}, {"k": "numberline", "from": 0, "to": 550, "step": 50, "labels": "ends", "jumps": [[0, 376, "+376"], [376, 534, "+158"]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 800, "parts": [345, "?"], "answer": 455}, {"k": "barbuilder", "story": "A farm has 800 chickens. 345 are brown. The rest are white. Find how many are white.", "target": {"mode": "partwhole", "whole": 800, "parts": [345, "?"], "answer": 455}}, {"k": "numberline", "from": 0, "to": 800, "step": 50, "labels": "ends", "jumps": [[0, 345, "+345"], [345, 800, "+455"]]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "red", "value": 625}, {"label": "blue", "value": 390}], "diff": "?", "answer": 235}, {"k": "barbuilder", "story": "A red rope is 625 cm long. A blue rope is 390 cm long. Find the difference.", "target": {"mode": "compare", "bars": [{"label": "red", "value": 625}, {"label": "blue", "value": 390}], "diff": "?", "answer": 235}}, {"k": "column", "op": "-", "a": 625, "b": 390}],
+        [{"k": "base10", "a": 412, "b": 297, "op": "+", "cols": ["H", "T", "O"]}, {"k": "column", "op": "+", "a": 412, "b": 297}, {"k": "numberline", "from": 400, "to": 800, "step": 100, "marks": [609, 709]}],
+    ],
+    "youdo": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [135, 242], "answer": 377}, {"k": "barbuilder", "story": "A parking lot has 135 red cars and 242 blue cars. Find how many cars there are.", "target": {"mode": "partwhole", "whole": "?", "parts": [135, 242], "answer": 377}}, {"k": "numberline", "from": 0, "to": 400, "step": 50, "labels": "ends", "jumps": [[0, 135, "+135"], [135, 377, "+242"]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 690, "parts": [250, "?"], "answer": 440}, {"k": "barbuilder", "story": "A hall has 690 seats. 250 seats are full. Find how many are empty.", "target": {"mode": "partwhole", "whole": 690, "parts": [250, "?"], "answer": 440}}, {"k": "numberline", "from": 0, "to": 700, "step": 50, "labels": "ends", "jumps": [[0, 250, "+250"], [250, 690, "+440"]]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Huda", "value": 560}, {"label": "Noor", "value": 340}], "diff": "?", "answer": 220}, {"k": "barbuilder", "story": "Huda has 560 stickers. Noor has 340. Find how many more Huda has.", "target": {"mode": "compare", "bars": [{"label": "Huda", "value": 560}, {"label": "Noor", "value": 340}], "diff": "?", "answer": 220}}, {"k": "column", "op": "-", "a": 560, "b": 340, "mode": "steps"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 304, "parts": [178, "?"], "answer": 126}, {"k": "barbuilder", "story": "A plane has 304 seats. 178 people sit down. Find how many seats are empty.", "target": {"mode": "partwhole", "whole": 304, "parts": [178, "?"], "answer": 126}}, {"k": "numberline", "from": 0, "to": 350, "step": 50, "labels": "ends", "jumps": [[0, 178, "+178"], [178, 304, "+126"]]}],
+        [{"k": "base10", "a": 837, "b": 659, "op": "-", "cols": ["H", "T", "O"]}, {"k": "column", "op": "-", "a": 837, "b": 659}, {"k": "pvchart", "digits": 837}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Khalid", "value": "?"}, {"label": "Ali", "value": 386}], "diff": 147, "answer": 533}, {"k": "barbuilder", "story": "Ali has 386 marbles. Khalid has 147 more than Ali. Find how many Khalid has.", "target": {"mode": "compare", "bars": [{"label": "Khalid", "value": "?"}, {"label": "Ali", "value": 386}], "diff": 147, "answer": 533}}, {"k": "column", "op": "+", "a": 386, "b": 147}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 450, "parts": [128, 135, "?"], "answer": 187}, {"k": "barbuilder", "story": "A shop has 450 pens. It sells 128 on Monday and 135 on Tuesday. Find how many are left.", "target": {"mode": "partwhole", "whole": 450, "parts": [128, 135, "?"], "answer": 187}}, {"k": "column", "op": "+", "a": 128, "b": 135}],
+        [{"k": "base10", "a": 703, "b": 348, "op": "-", "cols": ["H", "T", "O"]}, {"k": "column", "op": "-", "a": 703, "b": 348}, {"k": "numberline", "from": 300, "to": 500, "step": 50, "marks": [355, 455]}],
+    ],
+    "exit": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [425, 238], "answer": 663}, {"k": "barbuilder", "story": "A school has 425 books. It buys 238 more. Find how many books it has now.", "target": {"mode": "partwhole", "whole": "?", "parts": [425, 238], "answer": 663}}, {"k": "numberline", "from": 0, "to": 700, "step": 50, "labels": "ends", "jumps": [[0, 425, "+425"], [425, 663, "+238"]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 760, "parts": [385, "?"], "answer": 375}, {"k": "barbuilder", "story": "760 people are at a show. 385 are adults. Find how many are children.", "target": {"mode": "partwhole", "whole": 760, "parts": [385, "?"], "answer": 375}}, {"k": "numberline", "from": 0, "to": 800, "step": 50, "labels": "ends", "jumps": [[0, 385, "+385"], [385, 760, "+375"]]}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "numberline", "from": 70, "to": 80, "step": 1, "marks": [74]}, {"k": "numberline", "from": 70, "to": 80, "step": 1, "marks": [74]}),
+        ({"k": "array", "rows": 7, "cols": 8, "split": 4, "showTotal": True}, {"k": "array", "rows": 7, "cols": 8, "split": 4, "showTotal": True}),
+        ({"k": "base10", "a": 398, "op": "show", "cols": ["H", "T", "O"]}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "marks": [398, 205]}),
+        ({"k": "ruletable", "rule": "× 4", "inputs": [2, 3, 4], "outputs": [8, 12, "?"]}, {"k": "ruletable", "rule": "× 4", "inputs": [2, 3, 4], "outputs": [8, 12, "?"]}),
+    ],
+    "prereq": [
+        ({"k": "base10", "a": 345, "op": "show", "cols": ["H", "T", "O"]}, {"k": "pvchart", "digits": 345}),
+        ({"k": "base10", "a": 600, "b": 250, "op": "-", "cols": ["H", "T", "O"]}, {"k": "numberline", "from": 300, "to": 600, "step": 50, "jumps": [[600, 400, "−200"], [400, 350, "−50"]]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [30, 40], "answer": 70}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [30, 40], "answer": 70}),
+    ],
+    "ido": [
+        ({"k": "base10", "a": 268, "b": 245, "op": "+", "cols": ["H", "T", "O"]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [268, 245], "answer": 513}),
+        ({"k": "base10", "a": 520, "b": 185, "op": "-", "cols": ["H", "T", "O"]}, {"k": "barmodel", "mode": "partwhole", "whole": 520, "parts": [185, "?"], "answer": 335}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Amal", "value": 450}, {"label": "Sara", "value": 280}], "diff": "?", "answer": 170}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Amal", "value": 450}, {"label": "Sara", "value": 280}], "diff": "?", "answer": 170}),
+    ],
+    "wedo": [
+        ({"k": "base10", "a": 376, "b": 158, "op": "+", "cols": ["H", "T", "O"]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [376, 158], "answer": 534}),
+        ({"k": "base10", "a": 800, "b": 345, "op": "-", "cols": ["H", "T", "O"]}, {"k": "barmodel", "mode": "partwhole", "whole": 800, "parts": [345, "?"], "answer": 455}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "red", "value": 625}, {"label": "blue", "value": 390}], "diff": "?", "answer": 235}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "red", "value": 625}, {"label": "blue", "value": 390}], "diff": "?", "answer": 235}),
+        ({"k": "base10", "a": 412, "b": 297, "op": "+", "cols": ["H", "T", "O"]}, {"k": "numberline", "from": 400, "to": 800, "step": 100, "marks": [609, 709]}),
+    ],
+    "youdo": [
+        ({"k": "base10", "a": 135, "b": 242, "op": "+", "cols": ["H", "T", "O"]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [135, 242], "answer": 377}),
+        ({"k": "base10", "a": 690, "b": 250, "op": "-", "cols": ["H", "T", "O"]}, {"k": "barmodel", "mode": "partwhole", "whole": 690, "parts": [250, "?"], "answer": 440}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Huda", "value": 560}, {"label": "Noor", "value": 340}], "diff": "?", "answer": 220}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Huda", "value": 560}, {"label": "Noor", "value": 340}], "diff": "?", "answer": 220}),
+        ({"k": "base10", "a": 304, "b": 178, "op": "-", "cols": ["H", "T", "O"]}, {"k": "barmodel", "mode": "partwhole", "whole": 304, "parts": [178, "?"], "answer": 126}),
+        ({"k": "base10", "a": 837, "b": 659, "op": "-", "cols": ["H", "T", "O"]}, {"k": "pvchart", "digits": 837}),
+        ({"k": "base10", "a": 386, "b": 147, "op": "+", "cols": ["H", "T", "O"]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Khalid", "value": "?"}, {"label": "Ali", "value": 386}], "diff": 147, "answer": 533}),
+        ({"k": "base10", "a": 128, "b": 135, "op": "+", "cols": ["H", "T", "O"]}, {"k": "barmodel", "mode": "partwhole", "whole": 450, "parts": [128, 135, "?"], "answer": 187}),
+        ({"k": "base10", "a": 703, "b": 348, "op": "-", "cols": ["H", "T", "O"]}, {"k": "numberline", "from": 300, "to": 500, "step": 50, "marks": [355, 455]}),
+    ],
+    "exit": [
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [425, 238], "answer": 663}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [425, 238], "answer": 663}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 760, "parts": [385, "?"], "answer": 375}, {"k": "barmodel", "mode": "partwhole", "whole": 760, "parts": [385, "?"], "answer": 375}),
+    ],
+})

@@ -259,3 +259,85 @@ L["warm4_guides"] = [
                   "Do 11:30 first.", [{"k": "clock", "time": "11:35"}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "array", "rows": 6, "cols": 8, "showTotal": True}, {"k": "countingstick", "step": 8, "ask": [6]}, {"k": "multchart", "col": 8, "hit": [6, 8]}],
+        [{"k": "base10", "a": 472, "b": 156, "op": "+", "cols": ["H", "T", "O"]}, {"k": "column", "op": "+", "a": 472, "b": 156}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 472}],
+        [{"k": "coins", "bills": [5, 1], "coins": [50, 10], "total": True}, {"k": "numberline", "from": 0, "to": 700, "step": 100, "labels": "ends", "jumps": [[0, 500, "+500"], [500, 600, "+100"], [600, 650, "+50"], [650, 660, "+10"]], "label": "dh"}, {"k": "doublenumberline", "top": {"from": 0, "to": 7, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 700, "step": 100, "label": "dh"}, "pairs": [["QR 6 and 60 dh", "?"]], "answers": [660]}],
+        [{"k": "clock", "time": "11:35"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 35, "show": "?", "answer": 35}], "label": "Minutes past the hour"}, {"k": "countingstick", "step": 5, "ask": [7]}],
+    ],
+    "prereq": [
+        [{"k": "base10", "a": 50, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 5, "ones": 0}],
+        [{"k": "countingstick", "step": 10}, {"k": "hundred", "multiples": 10}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "marks": [40, 50]}],
+        [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "142"}, {"k": "base10", "a": 142, "op": "show", "cols": ["H", "T", "O"]}, {"k": "arrowcards", "n": 142, "split": True}],
+    ],
+    "ido": [
+        [{"k": "countingstick", "step": 10}, {"k": "multchart", "col": 10}, {"k": "hundred", "end": 100, "multiples": 10}],
+        [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "23"}, {"k": "pvslide", "n": 23, "op": "×", "by": 10}, {"k": "base10", "a": 23, "op": "show", "cols": ["T", "O"]}],
+        [{"k": "equalgroups", "groups": 3, "each": 40, "total": "?", "answer": 120}, {"k": "column", "op": "x", "a": "40", "b": "3", "mode": "steps"}, {"k": "areamodel", "a": 40, "b": 3, "split": "place"}],
+    ],
+    "wedo": [
+        [{"k": "countingstick", "step": 10}, {"k": "multchart", "col": 10}, {"k": "hundred", "end": 100, "multiples": 10}],
+        [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "35"}, {"k": "pvslide", "n": "35", "op": "×", "by": 10}, {"k": "base10", "a": 35, "op": "show", "cols": ["T", "O"]}],
+        [{"k": "equalgroups", "groups": 6, "each": 70, "total": "?", "answer": 420}, {"k": "column", "op": "x", "a": "70", "b": "6", "mode": "steps"}, {"k": "areamodel", "a": 70, "b": 6, "split": "place"}],
+        [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "45"}, {"k": "pvslide", "n": 45, "op": "×", "by": 10}, {"k": "base10", "a": 45, "op": "show", "cols": ["T", "O"]}],
+    ],
+    "youdo": [
+        [{"k": "countingstick", "step": 10}, {"k": "multchart", "col": 10}, {"k": "hundred", "end": 100, "multiples": 10}],
+        [{"k": "countingstick", "step": 2}, {"k": "multchart", "col": 2}, {"k": "hundred", "end": 100, "multiples": 2}],
+        [{"k": "equalgroups", "groups": 7, "each": 40, "total": "?", "answer": 280}, {"k": "column", "op": "x", "a": "40", "b": "7", "mode": "steps"}, {"k": "areamodel", "a": 40, "b": 7, "split": "place"}],
+        [{"k": "equalgroups", "groups": 5, "each": 60, "total": "?", "answer": 300}, {"k": "column", "op": "x", "a": "60", "b": "5", "mode": "steps"}, {"k": "areamodel", "a": 60, "b": 5, "split": "place"}],
+        [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "31"}, {"k": "pvslide", "n": 31, "op": "×", "by": 10}, {"k": "base10", "a": 31, "op": "show", "cols": ["T", "O"]}],
+        [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "140"}, {"k": "base10", "a": 140, "op": "show", "cols": ["H", "T", "O"]}, {"k": "arrowcards", "n": 140, "split": True}],
+        [{"k": "equalgroups", "groups": 6, "each": 30, "total": "?", "answer": 180}, {"k": "column", "op": "x", "a": "30", "b": "6", "mode": "steps"}, {"k": "areamodel", "a": 30, "b": 6, "split": "place"}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Ben", "value": 600}, {"label": "Eva", "value": 60}], "diff": "?", "answer": 540, "unit": "m"}, {"k": "barbuilder", "story": "Eva walks 60 m to school. Ben walks 10 times as far. How much farther does Ben walk than Eva?", "target": {"mode": "compare", "bars": [{"label": "Ben", "value": 600}, {"label": "Eva", "value": 60}], "diff": "?", "answer": 540, "unit": "m"}}, {"k": "column", "op": "-", "a": 600, "b": 60, "mode": "steps"}],
+    ],
+    "exit": [
+        [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "26"}, {"k": "pvslide", "n": 26, "op": "×", "by": 10}, {"k": "base10", "a": 26, "op": "show", "cols": ["T", "O"]}],
+        [{"k": "equalgroups", "groups": 4, "each": 50, "total": "?", "answer": 200}, {"k": "column", "op": "x", "a": "50", "b": "4", "mode": "steps"}, {"k": "areamodel", "a": 50, "b": 4, "split": "place"}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "array", "rows": 6, "cols": 8, "showTotal": True}, {"k": "array", "rows": 6, "cols": 8, "showTotal": True}),
+        ({"k": "column", "op": "+", "a": 472, "b": 156}, {"k": "base10", "a": 472, "b": 156, "op": "+", "cols": ["H", "T", "O"]}),
+        ({"k": "coins", "bills": [5, 1], "coins": [50, 10], "total": True}, {"k": "numberline", "from": 0, "to": 700, "step": 100, "labels": "ends", "jumps": [[0, 500, "+500"], [500, 600, "+100"], [600, 650, "+50"], [650, 660, "+10"]], "label": "dh"}),
+        ({"k": "clock", "time": "11:35"}, {"k": "clock", "time": "11:35"}),
+    ],
+    "prereq": [
+        ({"k": "base10", "a": 50, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 5, "ones": 0}),
+        ({"k": "numberline", "from": 0, "to": 100, "step": 10, "jumps": [[40, 50, "+10"], [50, 60, "+10"]]}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "marks": [40, 50]}),
+        ({"k": "base10", "a": 142, "op": "show", "cols": ["H", "T", "O"]}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "142"}),
+    ],
+    "ido": [
+        ({"k": "base10", "a": 50, "op": "show", "cols": ["T", "O"]}, {"k": "countingstick", "step": 10}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "23"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "23"}),
+        ({"k": "equalgroups", "groups": 3, "each": 40, "total": "?", "answer": 120}, {"k": "column", "op": "x", "a": "40", "b": "3", "mode": "steps"}),
+    ],
+    "wedo": [
+        ({"k": "base10", "a": 70, "op": "show", "cols": ["T", "O"]}, {"k": "countingstick", "step": 10}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "35"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "35"}),
+        ({"k": "equalgroups", "groups": 6, "each": 70, "total": "?", "answer": 420}, {"k": "column", "op": "x", "a": "70", "b": "6", "mode": "steps"}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "45"}, {"k": "pvslide", "n": 45, "op": "×", "by": 10}),
+    ],
+    "youdo": [
+        ({"k": "base10", "a": 40, "op": "show", "cols": ["T", "O"]}, {"k": "countingstick", "step": 10}),
+        ({"k": "column", "op": "x", "a": "40", "b": "7", "mode": "steps"}, {"k": "countingstick", "step": 2}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "140"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "140"}),
+        ({"k": "equalgroups", "groups": 5, "each": 60, "total": "?", "answer": 300}, {"k": "column", "op": "x", "a": "60", "b": "5", "mode": "steps"}),
+        ({"k": "base10", "a": 31, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "31"}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "140"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "140"}),
+        ({"k": "equalgroups", "groups": 6, "each": 30, "total": "?", "answer": 180}, {"k": "barmodel", "mode": "equal", "total": "?", "groups": 6, "each": 30, "answer": 180}),
+        ({"k": "base10", "a": 600, "b": 60, "op": "-", "cols": ["H", "T", "O"]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Ben", "value": 600}, {"label": "Eva", "value": 60}], "diff": "?", "answer": 540, "unit": "m"}),
+    ],
+    "exit": [
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "26"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "26"}),
+        ({"k": "equalgroups", "groups": 4, "each": 50, "total": "?", "answer": 200}, {"k": "column", "op": "x", "a": "50", "b": "4", "mode": "steps"}),
+    ],
+})

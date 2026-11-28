@@ -326,3 +326,85 @@ done(L, warm=[
         read(1, 2, 4, ["1 1/4", "1 3/4", "1 3/4", 2, "1 1/2"], "1 3/4", 2),
     ],
 })
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "array", "rows": 6, "cols": 8, "showTotal": True}, {"k": "countingstick", "step": 8, "ask": [6]}, {"k": "multchart", "col": 8, "hit": [6, 8]}],
+        [{"k": "fractionbar", "den": 8, "shaded": 3}, {"k": "fractionstrips", "dens": [1, 8], "shade": {"8": 5}}, {"k": "numberline", "from": 0, "to": 1, "den": 8, "labels": "ends", "marks": [{"at": "3/8", "show": "?"}]}],
+        [{"k": "base10", "a": 805, "b": 368, "op": "-", "cols": ["H", "T", "O"]}, {"k": "column", "op": "-", "a": 805, "b": 368, "mode": "steps"}, {"k": "pvchart", "digits": 805}],
+        [{"k": "clock", "time": "9:15", "to": "9:50"}, {"k": "timeline", "start": "9:15", "end": "9:50", "ticks": 5, "clock": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 15, "show": "?", "answer": 15}], "label": "Minutes past the hour"}],
+    ],
+    "prereq": [
+        [{"k": "numberline", "from": 0, "to": 2, "step": 1, "den": 2, "labels": "all", "marks": ["3/2"]}, {"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "1 1/2", "marks": 2, "object": "crayon"}, {"k": "fractionbar", "den": 2, "shaded": 0, "labelParts": True}],
+        [{"k": "lineplot", "from": 1, "to": 4, "den": 1, "data": [1, 2, 2, 3, 3, 3, 4]}, {"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 1, "marks": 1, "object": "pencil"}, {"k": "numberline", "from": 1, "to": 4, "den": 1, "labels": "ends"}],
+        [{"k": "numberline", "from": 2, "to": 3, "step": 1, "den": 4, "labels": "all", "marks": ["9/4", "11/4"]}, {"k": "fractionbar", "den": 4, "shaded": 0, "labelParts": True}],
+    ],
+    "ido": [
+        [{"k": "numberline", "from": 0, "to": 4, "step": 1, "den": 2, "labels": "all", "marks": ["5/2", "3"]}, {"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "2 1/2", "marks": 2, "object": "crayon"}, {"k": "fractionbar", "den": 2, "shaded": 0, "labelParts": True}],
+        [{"k": "lineplot"}, {"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 2, "marks": 2, "object": "pencil"}, {"k": "numberline", "from": 2, "to": 4, "den": 2, "labels": "ends"}],
+        [{"k": "numberline", "from": 1, "to": 2, "step": 1, "den": 4, "labels": "all", "marks": ["7/4"]}, {"k": "lineplot", "from": 1, "to": 2, "den": 4, "data": ["1 1/4", "1 1/2", "1 3/4", "1 3/4", 2, "1 3/4", "1 1/4"]}, {"k": "fractionbar", "den": 4, "shaded": 0, "labelParts": True}],
+    ],
+    "wedo": [
+        [{"k": "numberline", "from": 2, "to": 4, "step": 1, "den": 4, "labels": "all", "marks": ["13/4", "11/4", "7/2"]}, {"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "3 1/4", "marks": 4, "object": "pencil"}, {"k": "fractionbar", "den": 4, "shaded": 0, "labelParts": True}],
+        [{"k": "lineplot"}, {"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 1, "marks": 2, "object": "pencil"}, {"k": "numberline", "from": 1, "to": 3, "den": 2, "labels": "ends"}],
+        [{"k": "numberline", "from": 2, "to": 3, "step": 1, "den": 4, "labels": "all", "marks": ["5/2"]}, {"k": "lineplot", "from": 2, "to": 3, "den": 4, "data": [2, "2 1/4", "2 1/2", "2 1/2", "2 1/2", "2 3/4", 3, "2 1/4"]}, {"k": "fractionbar", "den": 4, "shaded": 0, "labelParts": True}],
+        [{"k": "lineplot", "from": 2, "to": 4, "den": 2, "data": [2, "2 1/2", 3, 3, 3, "3 1/2", 4]}, {"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 2, "marks": 2, "object": "pencil"}, {"k": "numberline", "from": 2, "to": 4, "den": 2, "labels": "ends"}],
+    ],
+    "youdo": [
+        [{"k": "lineplot", "from": 2, "to": 4, "den": 2, "data": ["2 1/2", 3, 3, 3, 3, "3 1/2", 4, "2 1/2"]}, {"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "2 1/2", "marks": 2, "object": "pencil"}, {"k": "numberline", "from": 2, "to": 4, "den": 2, "labels": "ends"}],
+        [{"k": "numberline", "from": 0, "to": 4, "step": 1, "den": 2, "labels": "all", "marks": ["7/2"]}, {"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "3 1/2", "marks": 2, "object": "ribbon"}, {"k": "fractionbar", "den": 2, "shaded": 0, "labelParts": True}],
+        [{"k": "lineplot"}, {"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 3, "marks": 2, "object": "pencil"}, {"k": "numberline", "from": 3, "to": 5, "den": 2, "labels": "ends"}],
+        [{"k": "numberline", "from": 0, "to": 4, "step": 1, "den": 4, "labels": "all", "marks": ["11/4"]}, {"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "2 3/4", "marks": 4, "object": "pencil"}, {"k": "fractionbar", "den": 4, "shaded": 0, "labelParts": True}],
+        [{"k": "lineplot"}, {"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "1 1/4", "marks": 4, "object": "pencil"}, {"k": "numberline", "from": 1, "to": 2, "den": 4, "labels": "ends"}],
+        [{"k": "lineplot", "from": 1, "to": 3, "den": 4, "data": ["1 3/4", 2, "2 1/4", "2 1/4", "2 1/2", 2, "2 3/4"]}, {"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "1 3/4", "marks": 4, "object": "pencil"}, {"k": "numberline", "from": 1, "to": 3, "den": 4, "labels": "ends"}],
+        [{"k": "numberline", "from": 2, "to": 3, "step": 1, "den": 4, "labels": "all", "marks": []}, {"k": "lineplot", "from": 2, "to": 3, "den": 4, "data": ["2 1/4", "2 1/2", "2 1/4", "2 3/4"]}, {"k": "fractionbar", "den": 4, "shaded": 0, "labelParts": True}],
+        [{"k": "lineplot", "from": 4, "to": 6, "den": 2, "data": [4, "4 1/2", "4 1/2", 5, 5, 5, "5 1/2", 6]}, {"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 4, "marks": 2, "object": "pencil"}, {"k": "numberline", "from": 4, "to": 6, "den": 2, "labels": "ends"}],
+    ],
+    "exit": [
+        [{"k": "lineplot"}, {"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 2, "marks": 2, "object": "pencil"}, {"k": "numberline", "from": 2, "to": 3, "den": 2, "labels": "ends"}],
+        [{"k": "numberline", "from": 1, "to": 2, "step": 1, "den": 4, "labels": "all", "marks": ["7/4"]}, {"k": "lineplot", "from": 1, "to": 2, "den": 4, "data": ["1 1/4", "1 3/4", "1 3/4", 2, "1 1/2"]}, {"k": "fractionbar", "den": 4, "shaded": 0, "labelParts": True}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "array", "rows": 6, "cols": 8, "showTotal": True}, {"k": "array", "rows": 6, "cols": 8, "showTotal": True}),
+        ({"k": "paperfold", "shape": "strip", "parts": 8, "shade": 3}, {"k": "fractionbar", "den": 8, "shaded": 3}),
+        ({"k": "base10", "a": 805, "b": 368, "op": "-", "cols": ["H", "T", "O"]}, {"k": "pvchart", "digits": 805}),
+        ({"k": "clock", "time": "9:15", "to": "9:50"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 15, "show": "?", "answer": 15}], "label": "Minutes past the hour"}),
+    ],
+    "prereq": [
+        ({"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "1 1/2", "marks": 2, "object": "crayon"}, {"k": "numberline", "from": 0, "to": 2, "step": 1, "den": 2, "labels": "all", "marks": ["3/2"]}),
+        ({"k": "numberline", "from": 1, "to": 4, "den": 1, "labels": "ends"}, {"k": "lineplot", "from": 1, "to": 4, "den": 1, "data": [1, 2, 2, 3, 3, 3, 4]}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4}, {"k": "numberline", "from": 2, "to": 3, "step": 1, "den": 4, "labels": "all", "marks": ["9/4", "11/4"]}),
+    ],
+    "ido": [
+        ({"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "2 1/2", "marks": 2, "object": "crayon"}, {"k": "numberline", "from": 0, "to": 4, "step": 1, "den": 2, "labels": "all", "marks": ["5/2", "3"]}),
+        ({"k": "numberline", "from": 2, "to": 4, "step": 1, "den": 2, "labels": "all", "marks": []}, {"k": "numberline", "from": 2, "to": 4, "step": 1, "den": 2, "labels": "all", "marks": []}),
+        ({"k": "numberline", "from": 1, "to": 2, "step": 1, "den": 4, "labels": "all", "marks": ["7/4"]}, {"k": "lineplot", "from": 1, "to": 2, "den": 4, "data": ["1 1/4", "1 1/2", "1 3/4", "1 3/4", 2, "1 3/4", "1 1/4"]}),
+    ],
+    "wedo": [
+        ({"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "3 1/4", "marks": 4, "object": "pencil"}, {"k": "numberline", "from": 2, "to": 4, "step": 1, "den": 4, "labels": "all", "marks": ["13/4", "11/4", "7/2"]}),
+        ({"k": "numberline", "from": 1, "to": 3, "step": 1, "den": 2, "labels": "all", "marks": []}, {"k": "numberline", "from": 1, "to": 3, "step": 1, "den": 2, "labels": "all", "marks": []}),
+        ({"k": "numberline", "from": 2, "to": 3, "step": 1, "den": 4, "labels": "all", "marks": ["5/2"]}, {"k": "lineplot", "from": 2, "to": 3, "den": 4, "data": [2, "2 1/4", "2 1/2", "2 1/2", "2 1/2", "2 3/4", 3, "2 1/4"]}),
+        ({"k": "numberline", "from": 2, "to": 4, "den": 2, "labels": "ends"}, {"k": "lineplot", "from": 2, "to": 4, "den": 2, "data": [2, "2 1/2", 3, 3, 3, "3 1/2", 4]}),
+    ],
+    "youdo": [
+        ({"k": "numberline", "from": 2, "to": 4, "den": 2, "labels": "ends"}, {"k": "lineplot", "from": 2, "to": 4, "den": 2, "data": ["2 1/2", 3, 3, 3, 3, "3 1/2", 4, "2 1/2"]}),
+        ({"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "3 1/2", "marks": 2, "object": "ribbon"}, {"k": "numberline", "from": 0, "to": 4, "step": 1, "den": 2, "labels": "all", "marks": ["7/2"]}),
+        ({"k": "numberline", "from": 3, "to": 5, "den": 2, "labels": "ends"}, {"k": "numberline", "from": 3, "to": 5, "den": 2, "labels": "ends"}),
+        ({"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "2 3/4", "marks": 4, "object": "pencil"}, {"k": "numberline", "from": 0, "to": 4, "step": 1, "den": 4, "labels": "all", "marks": ["11/4"]}),
+        ({"k": "numberline", "from": 1, "to": 2, "step": 1, "den": 4, "labels": "all", "marks": []}, {"k": "numberline", "from": 1, "to": 2, "step": 1, "den": 4, "labels": "all", "marks": []}),
+        ({"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "1 3/4", "marks": 4, "object": "pencil"}, {"k": "numberline", "from": 1, "to": 3, "den": 4, "labels": "ends"}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4}, {"k": "numberline", "from": 2, "to": 3, "step": 1, "den": 4, "labels": "all", "marks": []}),
+        ({"k": "lineplot", "from": 4, "to": 6, "den": 2, "data": [4, "4 1/2", "4 1/2", 5, 5, 5, "5 1/2", 6]}, {"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 4, "marks": 2, "object": "pencil"}),
+    ],
+    "exit": [
+        ({"k": "numberline", "from": 2, "to": 3, "den": 2, "labels": "ends"}, {"k": "numberline", "from": 2, "to": 3, "den": 2, "labels": "ends"}),
+        ({"k": "numberline", "from": 1, "to": 2, "step": 1, "den": 4, "labels": "all", "marks": ["7/4"]}, {"k": "lineplot", "from": 1, "to": 2, "den": 4, "data": ["1 1/4", "1 3/4", "1 3/4", 2, "1 1/2"]}),
+    ],
+})

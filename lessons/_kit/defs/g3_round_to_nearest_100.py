@@ -294,3 +294,85 @@ done(L, warm=[
     ],
     "exit": [r100(713), many([44, 250])],
 })
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "barmodel", "mode": "group", "total": 36, "groups": 4, "each": 9}, {"k": "array", "rows": 9, "cols": 4, "showTotal": True}, {"k": "multchart", "col": 4, "hit": [9, 4]}],
+        [{"k": "barmodel", "mode": "compare", "diff": "?", "bars": [{"label": "A", "value": 14}, {"label": "B", "value": 9}]}, {"k": "column", "op": "-", "a": 14, "b": 9, "mode": "steps"}],
+        [{"k": "fractionbar", "den": 10, "shaded": 7}, {"k": "fractionstrips", "dens": [1, 10], "shade": {"10": 7}}, {"k": "numberline", "from": 0, "to": 1, "den": 10, "labels": "ends", "marks": [{"at": "7/10", "show": "?"}]}],
+        [{"k": "numberline", "from": 40, "to": 80, "step": 2, "labels": [40, 48, 50, 60, 70, 76, 80], "jumps": [[48, 50, "+2"], [50, 76, "+26"]]}, {"k": "barmodel", "mode": "partwhole", "whole": 76, "parts": [48, "?"], "answer": 28}, {"k": "column", "op": "-", "a": 76, "b": 48, "mode": "steps"}],
+    ],
+    "prereq": [
+        [{"k": "numberline", "from": 200, "to": 300, "step": 10, "labels": [200, 250, 300], "marks": [270]}, {"k": "zoomline", "n": 270, "from": 200, "to": 300, "showHalf": True, "round": "100"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 270}],
+        [{"k": "pvchart", "digits": 384}, {"k": "base10", "a": 384, "op": "show", "cols": ["H", "T", "O"]}, {"k": "arrowcards", "n": 384, "split": True}],
+        [{"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all"}, {"k": "estimateline", "from": 0, "to": 1000, "half": True, "ticks": "none"}],
+    ],
+    "ido": [
+        [{"k": "numberline", "from": 100, "to": 200, "step": 10, "labels": [100, 150, 200], "marks": [130]}, {"k": "zoomline", "n": 130, "from": 100, "to": 200, "showHalf": True, "round": "100"}, {"k": "pvchart", "digits": 130, "cols": ["H", "T", "O"]}],
+        [{"k": "numberline", "from": 200, "to": 300, "step": 10, "labels": [200, 250, 300], "marks": [270]}, {"k": "zoomline", "n": 270, "from": 200, "to": 300, "showHalf": True, "round": "100"}, {"k": "pvchart", "digits": 270, "cols": ["H", "T", "O"]}],
+        [{"k": "numberline", "from": 100, "to": 200, "step": 10, "labels": [100, 150, 200], "marks": [138]}, {"k": "zoomline", "n": 138, "from": 100, "to": 200, "showHalf": True, "round": "100"}, {"k": "pvchart", "digits": 138}],
+    ],
+    "wedo": [
+        [{"k": "numberline", "from": 300, "to": 400, "step": 10, "labels": [300, 350, 400], "marks": [384]}, {"k": "zoomline", "n": 384, "from": 300, "to": 400, "showHalf": True, "round": "100"}, {"k": "pvchart", "digits": 384, "cols": ["H", "T", "O"]}],
+        [{"k": "numberline", "from": 600, "to": 700, "step": 10, "labels": [600, 650, 700], "marks": [650]}, {"k": "zoomline", "n": 650, "from": 600, "to": 700, "showHalf": True, "round": "100"}, {"k": "pvchart", "digits": 650, "cols": ["H", "T", "O"]}],
+        [{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": [0, 50, 100], "marks": [31]}, {"k": "zoomline", "n": 31, "from": 0, "to": 100, "showHalf": True, "round": "100"}, {"k": "pvchart", "digits": 31, "cols": ["H", "T", "O"]}],
+        [{"k": "numberline", "from": 500, "to": 600, "step": 10, "labels": [500, 550, 600], "marks": [523]}, {"k": "zoomline", "n": 523, "from": 500, "to": 600, "showHalf": True, "round": "100"}, {"k": "pvchart", "digits": 523, "cols": ["H", "T", "O"]}],
+    ],
+    "youdo": [
+        [{"k": "numberline", "from": 200, "to": 300, "step": 10, "labels": [200, 250, 300], "marks": [230]}, {"k": "zoomline", "n": 230, "from": 200, "to": 300, "showHalf": True, "round": "100"}, {"k": "pvchart", "digits": 230, "cols": ["H", "T", "O"]}],
+        [{"k": "numberline", "from": 500, "to": 600, "step": 10, "labels": [500, 550, 600], "marks": [580]}, {"k": "zoomline", "n": 580, "from": 500, "to": 600, "showHalf": True, "round": "100"}, {"k": "pvchart", "digits": 580, "cols": ["H", "T", "O"]}],
+        [{"k": "numberline", "from": 700, "to": 800, "step": 10, "labels": [700, 750, 800], "marks": [750]}, {"k": "zoomline", "n": 750, "from": 700, "to": 800, "showHalf": True, "round": "100"}, {"k": "pvchart", "digits": 750, "cols": ["H", "T", "O"]}],
+        [{"k": "numberline", "from": 100, "to": 200, "step": 10, "labels": [100, 150, 200], "marks": [167]}, {"k": "zoomline", "n": 167, "from": 100, "to": 200, "showHalf": True, "round": "100"}, {"k": "pvchart", "digits": 432}],
+        [{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": [0, 50, 100], "marks": [95]}, {"k": "zoomline", "n": 95, "from": 0, "to": 100, "showHalf": True, "round": "100"}, {"k": "pvchart", "digits": 909}],
+        [{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": [0, 50, 100], "marks": [63]}, {"k": "zoomline", "n": 63, "from": 0, "to": 100, "showHalf": True, "round": "100"}, {"k": "pvchart", "cols": ["T", "O"], "digits": 63}],
+        [{"k": "numberline", "from": 300, "to": 500, "step": 50, "labels": "all", "marks": [350, 449]}, {"k": "zoomline", "n": 350, "from": 300, "to": 500, "showHalf": True, "round": "100"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 350}],
+        [{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": [0, 50, 100], "marks": [40]}, {"k": "zoomline", "n": 40, "from": 0, "to": 100, "showHalf": True, "round": "100"}, {"k": "pvchart", "digits": 40, "cols": ["H", "T", "O"]}],
+    ],
+    "exit": [
+        [{"k": "numberline", "from": 700, "to": 800, "step": 10, "labels": [700, 750, 800], "marks": [713]}, {"k": "zoomline", "n": 713, "from": 700, "to": 800, "showHalf": True, "round": "100"}, {"k": "pvchart", "digits": 713, "cols": ["H", "T", "O"]}],
+        [{"k": "numberline", "from": 200, "to": 300, "step": 10, "labels": [200, 250, 300], "marks": [250]}, {"k": "zoomline", "n": 250, "from": 200, "to": 300, "showHalf": True, "round": "100"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 250}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "equalgroups", "groups": 4, "each": 9, "total": 36}, {"k": "equalgroups", "groups": 4, "each": 9, "total": 36}),
+        ({"k": "barmodel", "mode": "compare", "diff": "?", "bars": [{"label": "A", "value": 14}, {"label": "B", "value": 9}]}, {"k": "barmodel", "mode": "compare", "diff": "?", "bars": [{"label": "A", "value": 14}, {"label": "B", "value": 9}]}),
+        ({"k": "paperfold", "shape": "strip", "parts": 10, "shade": 7}, {"k": "fractionbar", "den": 10, "shaded": 7}),
+        ({"k": "barmodel", "mode": "compare", "diff": "?", "unit": "cm", "bars": [{"label": "A", "value": 76}, {"label": "B", "value": 48}]}, {"k": "numberline", "from": 40, "to": 80, "step": 2, "labels": [40, 48, 50, 60, 70, 76, 80], "jumps": [[48, 50, "+2"], [50, 76, "+26"]]}),
+    ],
+    "prereq": [
+        ({"k": "numberline", "from": 200, "to": 300, "step": 10, "labels": [200, 250, 300], "marks": [270]}, {"k": "numberline", "from": 200, "to": 300, "step": 10, "labels": [200, 250, 300], "marks": [270]}),
+        ({"k": "base10", "a": 384, "op": "show", "cols": ["H", "T", "O"]}, {"k": "pvchart", "digits": 384}),
+        ({"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all"}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all"}),
+    ],
+    "ido": [
+        ({"k": "numberline", "from": 100, "to": 200, "step": 10, "labels": [100, 150, 200], "marks": [130]}, {"k": "numberline", "from": 100, "to": 200, "step": 10, "labels": [100, 150, 200], "marks": [130]}),
+        ({"k": "numberline", "from": 200, "to": 300, "step": 10, "labels": [200, 250, 300], "marks": [270]}, {"k": "numberline", "from": 200, "to": 300, "step": 10, "labels": [200, 250, 300], "marks": [270]}),
+        ({"k": "numberline", "from": 100, "to": 200, "step": 10, "labels": [100, 150, 200], "marks": [138]}, {"k": "numberline", "from": 100, "to": 200, "step": 10, "labels": [100, 150, 200], "marks": [138]}),
+    ],
+    "wedo": [
+        ({"k": "numberline", "from": 300, "to": 400, "step": 10, "labels": [300, 350, 400], "marks": [384]}, {"k": "numberline", "from": 300, "to": 400, "step": 10, "labels": [300, 350, 400], "marks": [384]}),
+        ({"k": "numberline", "from": 600, "to": 700, "step": 10, "labels": [600, 650, 700], "marks": [650]}, {"k": "numberline", "from": 600, "to": 700, "step": 10, "labels": [600, 650, 700], "marks": [650]}),
+        ({"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": [0, 50, 100], "marks": [31]}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": [0, 50, 100], "marks": [31]}),
+        ({"k": "numberline", "from": 500, "to": 600, "step": 10, "labels": [500, 550, 600], "marks": [523]}, {"k": "numberline", "from": 500, "to": 600, "step": 10, "labels": [500, 550, 600], "marks": [523]}),
+    ],
+    "youdo": [
+        ({"k": "numberline", "from": 200, "to": 300, "step": 10, "labels": [200, 250, 300], "marks": [230]}, {"k": "numberline", "from": 200, "to": 300, "step": 10, "labels": [200, 250, 300], "marks": [230]}),
+        ({"k": "numberline", "from": 500, "to": 600, "step": 10, "labels": [500, 550, 600], "marks": [580]}, {"k": "numberline", "from": 500, "to": 600, "step": 10, "labels": [500, 550, 600], "marks": [580]}),
+        ({"k": "numberline", "from": 700, "to": 800, "step": 10, "labels": [700, 750, 800], "marks": [750]}, {"k": "numberline", "from": 700, "to": 800, "step": 10, "labels": [700, 750, 800], "marks": [750]}),
+        ({"k": "numberline", "from": 100, "to": 200, "step": 10, "labels": [100, 150, 200], "marks": [167]}, {"k": "zoomline", "n": 167, "from": 100, "to": 200, "showHalf": True, "round": "100"}),
+        ({"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": [0, 50, 100], "marks": [95]}, {"k": "zoomline", "n": 95, "from": 0, "to": 100, "showHalf": True, "round": "100"}),
+        ({"k": "base10", "a": 63, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": [0, 50, 100], "marks": [63]}),
+        ({"k": "numberline", "from": 300, "to": 500, "step": 50, "labels": "all", "marks": [350, 449]}, {"k": "numberline", "from": 300, "to": 500, "step": 50, "labels": "all", "marks": [350, 449]}),
+        ({"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": [0, 50, 100], "marks": [40]}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": [0, 50, 100], "marks": [40]}),
+    ],
+    "exit": [
+        ({"k": "numberline", "from": 700, "to": 800, "step": 10, "labels": [700, 750, 800], "marks": [713]}, {"k": "numberline", "from": 700, "to": 800, "step": 10, "labels": [700, 750, 800], "marks": [713]}),
+        ({"k": "numberline", "from": 200, "to": 300, "step": 10, "labels": [200, 250, 300], "marks": [250]}, {"k": "zoomline", "n": 250, "from": 200, "to": 300, "showHalf": True, "round": "100"}),
+    ],
+})

@@ -252,3 +252,85 @@ done(L, warm=[
         S(["Fold a strip into 10 parts. Shade all 10.", "10 tenths fill the strip: 1 whole."], ["Draw an O t chart. Exchange 10 tenths for 1 one.", "Write 1."], "“10 tenths make 1 whole.”", [DG(10, grid=10)]),
     ],
 })
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "array", "rows": 7, "cols": 4, "showTotal": True}, {"k": "countingstick", "step": 4, "ask": [7]}, {"k": "multchart", "col": 4, "hit": [7, 4]}],
+        [{"k": "base10", "a": 2346, "b": 1528, "op": "+", "cols": ["Th", "H", "T", "O"]}, {"k": "column", "op": "+", "a": 2346, "b": 1528, "mode": "steps"}, {"k": "pvchart", "digits": 3874}],
+        [{"k": "fractionbar", "den": 7, "shaded": 4}, {"k": "fractionstrips", "dens": [1, 7, 9], "shade": {"7": 4, "9": 4}}, {"k": "numberline", "from": 0, "to": 1, "den": 7, "labels": "ends", "marks": [{"at": "4/7", "show": "?"}]}],
+        [{"k": "clock", "time": "3:00", "to": "3:30"}, {"k": "timeline", "start": "3:00", "end": "3:30", "ticks": 5, "clock": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 0, "show": "?", "answer": 0}], "label": "Minutes past the hour"}],
+    ],
+    "prereq": [
+        [{"k": "decimalgrid", "grid": 10, "shaded": 3}, {"k": "fractionbar", "den": 10, "shaded": 3}, {"k": "numberline", "from": 0, "to": 1, "decimals": 1, "labels": "ends", "marks": [{"at": 0.3, "show": "?", "answer": "0.3"}]}],
+        [{"k": "pvchart", "cols": ["O", "t"], "digits": 10}, {"k": "arrowcards", "n": 10, "split": True}, {"k": "base10", "a": 10, "op": "show", "cols": ["T", "O"]}],
+        [{"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "labels": "ends"}, {"k": "fractionbar", "den": 10, "shaded": 1, "labelParts": True}, {"k": "decimalgrid", "grid": 10, "shaded": 1}],
+    ],
+    "ido": [
+        [{"k": "decimalgrid", "grid": 10, "shaded": 1}, {"k": "fractionbar", "den": 10, "shaded": 1, "labelParts": True}, {"k": "numberline", "from": 0, "to": 1, "decimals": 1, "labels": "ends", "marks": [{"at": 0.1, "show": "?", "answer": "0.1"}]}],
+        [{"k": "decimalgrid", "grid": 10, "shaded": 8}, {"k": "fractionbar", "den": 10, "shaded": 8, "labelParts": True}, {"k": "numberline", "from": 0, "to": 1, "decimals": 1, "labels": "ends", "marks": [{"at": 0.8, "show": "?", "answer": "0.8"}]}],
+        [{"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "labels": "ends", "marks": ["0.3"]}, {"k": "zoomline", "n": 0.3, "from": 0, "to": 1, "levels": 1}, {"k": "decimalgrid", "grid": 10, "shaded": 3}],
+    ],
+    "wedo": [
+        [{"k": "pvchart", "cols": ["O", "t"], "digits": 0.4}, {"k": "decimalgrid", "shaded": 4, "grid": 10}, {"k": "numberline", "from": 0, "to": 1, "decimals": 1, "labels": "ends", "marks": [{"at": 0.4, "show": "?", "answer": "0.4"}]}],
+        [{"k": "decimalgrid", "grid": 10, "shaded": 6}, {"k": "fractionbar", "den": 10, "shaded": 6, "labelParts": True}, {"k": "numberline", "from": 0, "to": 1, "decimals": 1, "labels": "ends", "marks": [{"at": 0.6, "show": "?", "answer": "0.6"}]}],
+        [{"k": "pvchart", "cols": ["O", "t"], "digits": 1.0}, {"k": "decimalgrid", "grid": 10, "shaded": 10}, {"k": "numberline", "from": 0, "to": 1, "decimals": 1, "labels": "ends", "marks": [{"at": 1.0, "show": "?", "answer": "1.0"}]}],
+        [{"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "labels": "ends", "marks": ["0.7", "0.2"]}, {"k": "zoomline", "n": 0.7, "from": 0, "to": 1, "levels": 1}, {"k": "decimalgrid", "grid": 10, "shaded": 7}],
+    ],
+    "youdo": [
+        [{"k": "decimalgrid", "grid": 10, "shaded": 5}, {"k": "fractionbar", "den": 10, "shaded": 5, "labelParts": True}, {"k": "numberline", "from": 0, "to": 1, "decimals": 1, "labels": "ends", "marks": [{"at": 0.5, "show": "?", "answer": "0.5"}]}],
+        [{"k": "decimalgrid", "grid": 10, "shaded": 2}, {"k": "fractionbar", "den": 10, "shaded": 2, "labelParts": True}, {"k": "numberline", "from": 0, "to": 1, "decimals": 1, "labels": "ends", "marks": [{"at": 0.2, "show": "?", "answer": "0.2"}]}],
+        [{"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "labels": "ends", "marks": ["0.6"]}, {"k": "zoomline", "n": 0.6, "from": 0, "to": 1, "levels": 1}, {"k": "decimalgrid", "grid": 10, "shaded": 6}],
+        [{"k": "pvchart", "cols": ["O", "t"], "digits": 0.7}, {"k": "decimalgrid", "shaded": 7, "grid": 10}, {"k": "numberline", "from": 0, "to": 1, "decimals": 1, "labels": "ends", "marks": [{"at": 0.7, "show": "?", "answer": "0.7"}]}],
+        [{"k": "pvchart", "cols": ["O", "t"], "digits": 0.3}, {"k": "decimalgrid", "shaded": 3, "grid": 10}, {"k": "numberline", "from": 0, "to": 1, "decimals": 1, "labels": "ends", "marks": [{"at": 0.3, "show": "?", "answer": "0.3"}]}],
+        [{"k": "decimalgrid", "grid": 10, "shaded": 5}, {"k": "fractionbar", "den": 10, "shaded": 5, "labelParts": True}, {"k": "numberline", "from": 0, "to": 1, "decimals": 1, "labels": "ends", "marks": [{"at": 0.5, "show": "?", "answer": "0.5"}]}],
+        [{"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "labels": "ends", "marks": []}, {"k": "zoomline", "n": 0.4, "from": 0, "to": 1, "levels": 1}, {"k": "decimalgrid", "grid": 10, "shaded": 4}],
+        [{"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "labels": "ends", "marks": ["0.7", "0.2", "0.9", "0.4"]}, {"k": "zoomline", "n": 0.7, "from": 0, "to": 1, "levels": 1}, {"k": "decimalgrid", "grid": 10, "shaded": 7}],
+    ],
+    "exit": [
+        [{"k": "decimalgrid", "grid": 10, "shaded": 7}, {"k": "fractionbar", "den": 10, "shaded": 7, "labelParts": True}, {"k": "numberline", "from": 0, "to": 1, "decimals": 1, "labels": "ends", "marks": [{"at": 0.7, "show": "?", "answer": "0.7"}]}],
+        [{"k": "decimalgrid", "grid": 10, "shaded": 10}, {"k": "fractionbar", "den": 10, "shaded": 10, "labelParts": True}, {"k": "numberline", "from": 0, "to": 1, "decimals": 1, "labels": "ends", "marks": [{"at": 1.0, "show": "?", "answer": "1"}]}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "array", "rows": 7, "cols": 4, "showTotal": True}, {"k": "array", "rows": 7, "cols": 4, "showTotal": True}),
+        ({"k": "base10", "a": 2346, "b": 1528, "op": "+", "cols": ["Th", "H", "T", "O"]}, {"k": "pvchart", "digits": 3874}),
+        ({"k": "paperfold", "shape": "strip", "parts": 7, "shade": 4}, {"k": "fractionbar", "den": 7, "shaded": 4}),
+        ({"k": "clock", "time": "3:00", "to": "3:30"}, {"k": "clock", "time": "3:00", "to": "3:30"}),
+    ],
+    "prereq": [
+        ({"k": "paperfold", "shape": "strip", "parts": 10, "shade": 3}, {"k": "fractionbar", "den": 10, "shaded": 3}),
+        ({"k": "base10", "a": 10, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["O", "t"], "digits": 10}),
+        ({"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "labels": "ends", "marks": []}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "labels": "ends", "marks": []}),
+    ],
+    "ido": [
+        ({"k": "paperfold", "shape": "strip", "parts": 10, "shade": 1}, {"k": "pvchart", "cols": ["O", "t"], "digits": 0.1}),
+        ({"k": "paperfold", "shape": "strip", "parts": 10, "shade": 8}, {"k": "pvchart", "digits": "0.8", "cols": ["O", "t"]}),
+        ({"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "labels": "ends", "marks": ["0.3"]}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "labels": "ends", "marks": ["0.3"]}),
+    ],
+    "wedo": [
+        ({"k": "decimalgrid", "shaded": 4, "grid": 10}, {"k": "pvchart", "cols": ["O", "t"], "digits": 0.4}),
+        ({"k": "paperfold", "shape": "strip", "parts": 10, "shade": 6}, {"k": "pvchart", "digits": "0.6", "cols": ["O", "t"]}),
+        ({"k": "decimalgrid", "shaded": 10, "grid": 10}, {"k": "pvchart", "cols": ["O", "t"], "digits": 1.0}),
+        ({"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "labels": "ends", "marks": ["0.7", "0.2"]}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "labels": "ends", "marks": ["0.7", "0.2"]}),
+    ],
+    "youdo": [
+        ({"k": "paperfold", "shape": "strip", "parts": 10, "shade": 5}, {"k": "pvchart", "digits": "0.5", "cols": ["O", "t"]}),
+        ({"k": "paperfold", "shape": "strip", "parts": 10, "shade": 2}, {"k": "decimalgrid", "grid": 10, "shaded": 2}),
+        ({"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "labels": "ends", "marks": ["0.6"]}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "labels": "ends", "marks": ["0.6"]}),
+        ({"k": "decimalgrid", "shaded": 7, "grid": 10}, {"k": "pvchart", "cols": ["O", "t"], "digits": 0.7}),
+        ({"k": "decimalgrid", "shaded": 3, "grid": 10}, {"k": "pvchart", "cols": ["O", "t"], "digits": 0.3}),
+        ({"k": "paperfold", "shape": "strip", "parts": 10, "shade": 5}, {"k": "decimalgrid", "grid": 10, "shaded": 5}),
+        ({"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "labels": "ends", "marks": []}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "labels": "ends", "marks": []}),
+        ({"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "labels": "ends", "marks": ["0.7", "0.2", "0.9", "0.4"]}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "labels": "ends", "marks": ["0.7", "0.2", "0.9", "0.4"]}),
+    ],
+    "exit": [
+        ({"k": "paperfold", "shape": "strip", "parts": 10, "shade": 7}, {"k": "pvchart", "digits": "0.7", "cols": ["O", "t"]}),
+        ({"k": "paperfold", "shape": "strip", "parts": 10, "shade": 10}, {"k": "decimalgrid", "grid": 10, "shaded": 10}),
+    ],
+})

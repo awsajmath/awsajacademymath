@@ -233,3 +233,83 @@ L["warm4_guides"] = [
                  [{"k": "bundles", "tens": 7, "ones": 2}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "array", "rows": 6, "cols": 5, "showTotal": True}, {"k": "countingstick", "step": 5}, {"k": "multchart", "col": 5}],
+        [{"k": "clock", "time": "6:30", "to": "6:45"}, {"k": "timeline", "start": "6:30", "end": "6:45", "ticks": 5, "clock": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 30, "show": "?", "answer": 30}], "label": "Minutes past the hour"}],
+        [{"k": "barmodel", "mode": "share", "total": 18, "groups": 2, "each": "?", "answer": 9}, {"k": "array", "rows": 2, "cols": 9, "showTotal": True}, {"k": "sharemat", "total": 18, "groups": 2, "mode": "share", "answer": 9}],
+        [{"k": "numberline", "from": 40, "to": 75, "step": 5, "marks": [72], "jumps": [[72, 62, "−10"], [62, 52, "−10"], [52, 42, "−10"]]}, {"k": "barmodel", "mode": "partwhole", "whole": 72, "parts": [30, "?"], "answer": 42}, {"k": "column", "op": "-", "a": 72, "b": 30, "mode": "steps"}],
+    ],
+    "prereq": [
+        [{"k": "array", "rows": 4, "cols": 5, "showTotal": True}, {"k": "countingstick", "step": 5}, {"k": "multchart", "col": 5}],
+        [{"k": "array", "rows": 4, "cols": 2, "showTotal": True}, {"k": "countingstick", "step": 2}, {"k": "multchart", "col": 2}],
+        [{"k": "equalgroups", "groups": 3, "each": 5, "total": 15}, {"k": "array", "rows": 3, "cols": 5, "showTotal": True}, {"k": "countingstick", "step": 5}],
+    ],
+    "ido": [
+        [{"k": "array", "rows": 4, "cols": 7, "showTotal": True}, {"k": "countingstick", "step": 7, "ask": [4]}, {"k": "multchart", "col": 7, "hit": [4, 7]}],
+        [{"k": "array", "rows": 6, "cols": 7, "split": 5, "showTotal": True}, {"k": "countingstick", "step": 7, "ask": [6]}, {"k": "multchart", "col": 7, "hit": [6, 7]}],
+    ],
+    "wedo": [
+        [{"k": "equalgroups", "groups": 3, "each": 7, "total": 21}, {"k": "array", "rows": 3, "cols": 7, "showTotal": True}, {"k": "countingstick", "step": 7}],
+        [{"k": "array", "rows": 3, "cols": 7, "split": 5, "showTotal": True}, {"k": "countingstick", "step": 7, "ask": [3]}, {"k": "multchart", "col": 7, "hit": [3, 7]}],
+        [{"k": "barmodel", "mode": "share", "total": 42, "groups": 7, "each": 6}, {"k": "array", "rows": 6, "cols": 7, "showTotal": True}, {"k": "multchart", "col": 7, "hit": [6, 7]}],
+        [{"k": "array", "rows": 4, "cols": 7, "split": 5, "showTotal": True}, {"k": "countingstick", "step": 7, "ask": [4]}, {"k": "multchart", "col": 7, "hit": [4, 7]}],
+    ],
+    "youdo": [
+        [{"k": "array", "rows": 5, "cols": 7, "showTotal": True}, {"k": "countingstick", "step": 7, "ask": [5]}, {"k": "multchart", "col": 7, "hit": [5, 7]}],
+        [{"k": "array", "rows": 2, "cols": 7, "showTotal": True}, {"k": "countingstick", "step": 7, "ask": [2]}, {"k": "multchart", "col": 7, "hit": [2, 7]}],
+        [{"k": "countingstick", "step": 7}, {"k": "numberline", "from": 0, "to": 42, "step": 7}, {"k": "hundred", "end": 100, "multiples": 7}],
+        [{"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}, {"k": "countingstick", "step": 7, "ask": [8]}, {"k": "multchart", "col": 7, "hit": [8, 7]}],
+        [{"k": "array", "rows": 7, "cols": 2, "showTotal": True}, {"k": "equalgroups", "groups": 7, "each": 2, "total": 14}],
+        [{"k": "array", "rows": 9, "cols": 7, "split": 5, "showTotal": True}, {"k": "countingstick", "step": 7, "ask": [9]}, {"k": "multchart", "col": 7, "hit": [9, 7]}],
+        [{"k": "equalgroups", "groups": 6, "each": 7, "total": 42}, {"k": "array", "rows": 6, "cols": 7, "showTotal": True}, {"k": "countingstick", "step": 7}],
+        [{"k": "equalgroups", "groups": 4, "each": 7, "total": 28}, {"k": "array", "rows": 4, "cols": 7, "showTotal": True}, {"k": "countingstick", "step": 7}],
+    ],
+    "exit": [
+        [{"k": "array", "rows": 7, "cols": 7, "split": 5, "showTotal": True}, {"k": "countingstick", "step": 7, "ask": [7]}, {"k": "multchart", "col": 7, "hit": [7, 7]}],
+        [{"k": "array", "rows": 7, "cols": 3, "showTotal": True}, {"k": "countingstick", "step": 7}, {"k": "multchart", "col": 7}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "equalgroups", "groups": 6, "each": 5, "total": 30}, {"k": "array", "rows": 6, "cols": 5, "showTotal": True}),
+        ({"k": "clock", "time": "6:30", "to": "6:45"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 30, "show": "?", "answer": 30}], "label": "Minutes past the hour"}),
+        ({"k": "sharemat", "total": 18, "groups": 2, "mode": "share", "answer": 9}, {"k": "barmodel", "mode": "share", "total": 18, "groups": 2, "each": "?", "answer": 9}),
+        ({"k": "base10", "a": 72, "b": 30, "op": "-", "cols": ["T", "O"]}, {"k": "numberline", "from": 40, "to": 75, "step": 5, "marks": [72], "jumps": [[72, 62, "−10"], [62, 52, "−10"], [52, 42, "−10"]]}),
+    ],
+    "prereq": [
+        ({"k": "equalgroups", "groups": 4, "each": 5, "total": 20}, {"k": "array", "rows": 4, "cols": 5, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 4, "each": 2, "total": 8}, {"k": "array", "rows": 4, "cols": 2, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 3, "each": 5, "total": 15}, {"k": "equalgroups", "groups": 3, "each": 5, "total": 15}),
+    ],
+    "ido": [
+        ({"k": "array", "rows": 4, "cols": 7, "showTotal": True}, {"k": "equalgroups", "groups": 4, "each": 7, "total": 28}),
+        ({"k": "array", "rows": 6, "cols": 7, "split": 5, "showTotal": True}, {"k": "array", "rows": 6, "cols": 7, "split": 5, "showTotal": True}),
+    ],
+    "wedo": [
+        ({"k": "calendar", "month": "February", "start": "Sunday", "days": 28, "from": 1, "to": 21}, {"k": "barmodel", "mode": "group", "total": 21, "groups": 3, "each": 7}),
+        ({"k": "array", "rows": 3, "cols": 7, "split": 5, "showTotal": True}, {"k": "array", "rows": 3, "cols": 7, "split": 5, "showTotal": True}),
+        ({"k": "array", "rows": 6, "cols": 7, "showTotal": True}, {"k": "array", "rows": 6, "cols": 7, "showTotal": True}),
+        ({"k": "array", "rows": 4, "cols": 7, "split": 5, "showTotal": True}, {"k": "array", "rows": 4, "cols": 7, "split": 5, "showTotal": True}),
+    ],
+    "youdo": [
+        ({"k": "array", "rows": 5, "cols": 7, "showTotal": True}, {"k": "array", "rows": 5, "cols": 7, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 10, "each": 7, "total": 70}, {"k": "array", "rows": 2, "cols": 7, "showTotal": True}),
+        ({"k": "numberline", "from": 0, "to": 42, "step": 7}, {"k": "numberline", "from": 0, "to": 42, "step": 7}),
+        ({"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}, {"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 7, "each": 2, "total": 14}, {"k": "barmodel", "mode": "share", "total": 14, "groups": 7, "each": 2}),
+        ({"k": "array", "rows": 9, "cols": 7, "split": 5, "showTotal": True}, {"k": "array", "rows": 9, "cols": 7, "split": 5, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 6, "each": 7, "total": 42}, {"k": "equalgroups", "groups": 6, "each": 7, "total": 42}),
+        ({"k": "calendar", "month": "February", "start": "Sunday", "days": 28}, {"k": "barmodel", "mode": "group", "total": 28, "groups": 4, "each": 7}),
+    ],
+    "exit": [
+        ({"k": "array", "rows": 7, "cols": 7, "split": 5, "showTotal": True}, {"k": "countingstick", "step": 7, "ask": [7]}),
+        ({"k": "equalgroups", "groups": 7, "each": 3, "total": 21}, {"k": "array", "rows": 7, "cols": 3, "showTotal": True}),
+    ],
+})

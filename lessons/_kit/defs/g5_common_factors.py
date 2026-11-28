@@ -370,3 +370,83 @@ L["warm4_guides"] = [
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]):
     _w["guide"] = _g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# venn array factorpairs multchart (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "array", "rows": 6, "cols": 8, "showTotal": True}, {"k": "multchart", "col": 6, "hit": [8, 6]}, {"k": "areamodel", "a": 6, "b": 8, "split": [[6], [5, 3]]}],
+        [{"k": "numberline", "from": 7.4, "to": 7.5, "step": 0.01, "labels": "ends", "marks": [7.45, 7.46]}, {"k": "pvchart", "digits": "7.46", "cols": ["O", "t", "h"]}, {"k": "zoomline", "n": "7.45"}],
+        [{"k": "column", "op": "-", "a": "6,000", "b": "2,450"}, {"k": "numberline", "from": 2000, "to": 6000, "step": 500, "marks": [2450, 3000, 6000]}, {"k": "pvchart", "digits": "6,000", "cols": ["Th", "H", "T", "O"]}],
+        [{"k": "shapes2d", "shapes": ["square"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "angles"]}, {"k": "venn", "type": "carroll", "rules": ["4 right angles", "4 equal sides"], "items": ["square", "rectangle", "rhombus", "parallelogram", "trapezoid", "kite"]}],
+    ],
+    "prereq": [
+        [{"k": "array", "rows": 2, "cols": 8, "showTotal": True}, {"k": "factorpairs", "n": 16}, {"k": "multchart", "col": 4, "hit": [4, 4]}],
+        [{"k": "array", "rows": 3, "cols": 7, "showTotal": True}, {"k": "factorpairs", "n": 21}, {"k": "multchart", "col": 7, "hit": [3, 7]}],
+        [{"k": "array", "rows": 1, "cols": 11, "showTotal": True}, {"k": "factorpairs", "n": 11}, {"k": "multchart", "col": 11, "hit": [1, 11]}],
+    ],
+    "ido": [
+        [{"k": "venn", "rules": ["factor of 10", "factor of 20"], "items": [1, 2, 4, 5, 10, 20], "type": "venn"}, {"k": "array", "rows": 1, "cols": 10, "showTotal": True}, {"k": "factorpairs", "n": 10}],
+        [{"k": "venn", "rules": ["factor of 12", "factor of 8"], "items": [1, 2, 3, 4, 6, 8, 12], "type": "venn"}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}, {"k": "factorpairs", "n": 12}],
+        [{"k": "array", "rows": 3, "cols": 15, "showTotal": True}, {"k": "factorpairs", "n": 45}, {"k": "multchart", "col": 3}],
+    ],
+    "wedo": [
+        [{"k": "array", "rows": 3, "cols": 5, "showTotal": True}, {"k": "factorpairs", "n": 15}, {"k": "multchart", "col": 5, "hit": [3, 5]}],
+        [{"k": "venn", "rules": ["factor of 12", "factor of 20"], "items": [1, 2, 3, 4, 5, 6, 10, 12, 20], "type": "venn"}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}, {"k": "factorpairs", "n": 12}],
+        [{"k": "array", "rows": 5, "cols": 7, "showTotal": True}, {"k": "multchart", "col": 5}, {"k": "sharemat", "total": 35, "groups": 5, "mode": "share"}],
+        [{"k": "array", "rows": 1, "cols": 7, "showTotal": True}, {"k": "factorpairs", "n": 7}, {"k": "multchart", "col": 7, "hit": [1, 7]}],
+    ],
+    "youdo": [
+        [{"k": "venn", "rules": ["factor of 6", "factor of 9"], "items": [1, 2, 3, 6, 9], "type": "venn"}, {"k": "array", "rows": 2, "cols": 3, "showTotal": True}, {"k": "factorpairs", "n": 6}],
+        [{"k": "array", "rows": 2, "cols": 4, "showTotal": True}, {"k": "factorpairs", "n": 8}, {"k": "multchart", "col": 4, "hit": [2, 4]}],
+        [{"k": "array", "rows": 8, "cols": 4, "showTotal": True}, {"k": "factorpairs", "n": 32}, {"k": "multchart", "col": 4, "hit": [8, 4]}],
+        [{"k": "venn", "rules": ["factor of 20", "factor of 50"], "items": [1, 2, 4, 5, 10, 20, 25, 50], "type": "venn"}, {"k": "array", "rows": 4, "cols": 5, "showTotal": True}, {"k": "factorpairs", "n": 20}],
+        [{"k": "array", "rows": 4, "cols": 5, "showTotal": True}, {"k": "factorpairs", "n": 20}, {"k": "multchart", "col": 6}],
+        [{"k": "array", "rows": 3, "cols": 5, "showTotal": True}, {"k": "factorpairs", "n": 15}, {"k": "multchart", "col": 4}],
+        [{"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "factorpairs", "n": 24}, {"k": "multchart", "col": 6, "hit": [4, 6]}],
+        [{"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "factorpairs", "n": 24}, {"k": "multchart", "col": 6, "hit": [4, 6]}],
+    ],
+    "exit": [
+        [{"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "factorpairs", "n": 24}, {"k": "multchart", "col": 6}],
+        [{"k": "venn", "rules": ["factor of 24", "factor of 30"], "items": [1, 2, 3, 4, 5, 6, 8, 10, 12, 15, 24, 30], "type": "venn"}, {"k": "array", "rows": 5, "cols": 6, "showTotal": True}, {"k": "factorpairs", "n": 30}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 48, "rows": 8}, {"k": "array", "rows": 6, "cols": 8, "showTotal": True}),
+        ({"k": "pvchart", "digits": "7.46", "cols": ["O", "t", "h"]}, {"k": "numberline", "from": 7.4, "to": 7.5, "step": 0.01, "labels": "ends", "marks": [7.45, 7.46]}),
+        ({"k": "pvchart", "digits": "6,000", "cols": ["Th", "H", "T", "O"]}, {"k": "numberline", "from": 2000, "to": 6000, "step": 500, "marks": [2450, 3000, 6000]}),
+        ({"k": "shapes2d", "shapes": ["square"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "angles"]}),
+    ],
+    "prereq": [
+        ({"k": "counters", "n": 16, "rows": 8}, {"k": "array", "rows": 2, "cols": 8, "showTotal": True}),
+        ({"k": "counters", "n": 21, "rows": 7}, {"k": "numberline", "from": 0, "to": 21, "step": 7}),
+        ({"k": "counters", "n": 11, "rows": 11}, {"k": "array", "rows": 1, "cols": 11, "showTotal": True}),
+    ],
+    "ido": [
+        ({"k": "counters", "n": 10, "rows": 10}, {"k": "array", "rows": 1, "cols": 10, "showTotal": True}),
+        ({"k": "counters", "n": 12, "rows": 4}, {"k": "venn", "rules": ["factor of 12", "factor of 8"], "items": [1, 2, 3, 4, 6, 8, 12], "type": "venn"}),
+        ({"k": "counters", "n": 45, "rows": 15}, {"k": "array", "rows": 3, "cols": 15, "showTotal": True}),
+    ],
+    "wedo": [
+        ({"k": "counters", "n": 15, "rows": 5}, {"k": "array", "rows": 3, "cols": 5, "showTotal": True}),
+        ({"k": "counters", "n": 12, "rows": 12}, {"k": "array", "rows": 1, "cols": 12, "showTotal": True}),
+        ({"k": "sharemat", "total": 35, "groups": 5, "mode": "share"}, {"k": "equalgroups", "groups": 5, "each": 7, "total": 35, "item": "candies"}),
+        ({"k": "counters", "n": 7, "rows": 7}, {"k": "array", "rows": 1, "cols": 7, "showTotal": True}),
+    ],
+    "youdo": [
+        ({"k": "counters", "n": 6, "rows": 6}, {"k": "array", "rows": 1, "cols": 6, "showTotal": True}),
+        ({"k": "counters", "n": 8, "rows": 4}, {"k": "array", "rows": 2, "cols": 4, "showTotal": True}),
+        ({"k": "counters", "n": 32, "rows": 4}, {"k": "array", "rows": 8, "cols": 4, "showTotal": True}),
+        ({"k": "counters", "n": 20, "rows": 20}, {"k": "array", "rows": 1, "cols": 20, "showTotal": True}),
+        ({"k": "counters", "n": 20, "rows": 5}, {"k": "multchart", "col": 6}),
+        ({"k": "counters", "n": 15, "rows": 5}, {"k": "array", "rows": 3, "cols": 5, "showTotal": True}),
+        ({"k": "counters", "n": 24, "rows": 24}, {"k": "array", "rows": 1, "cols": 24, "showTotal": True}),
+        ({"k": "sharemat", "total": 24, "groups": 6, "mode": "share"}, {"k": "equalgroups", "groups": 6, "each": 4, "total": 24}),
+    ],
+    "exit": [
+        ({"k": "counters", "n": 24, "rows": 6}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}),
+        ({"k": "counters", "n": 24, "rows": 24}, {"k": "array", "rows": 1, "cols": 24, "showTotal": True}),
+    ],
+})

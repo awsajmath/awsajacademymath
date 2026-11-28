@@ -257,3 +257,85 @@ L["warm4_guides"] = [
                   [{"k": "array", "rows": 7, "cols": 9, "showTotal": True}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "base10", "a": 36, "b": 45, "op": "+", "cols": ["T", "O"]}, {"k": "column", "op": "+", "a": 36, "b": 45}, {"k": "numberline", "from": 30, "to": 90, "step": 5, "jumps": [[36, 76, "+40"], [76, 81, "+5"]]}],
+        [{"k": "array", "rows": 4, "cols": 5, "showTotal": True}, {"k": "countingstick", "step": 5, "ask": [4]}, {"k": "multchart", "col": 5, "hit": [4, 5]}],
+        [{"k": "grid", "cols": 6, "rows": 2}, {"k": "areatiles", "cols": 6, "rows": 2}, {"k": "geoboard", "size": 6}],
+        [{"k": "array", "rows": 7, "cols": 10, "split": 9, "showTotal": True}, {"k": "countingstick", "step": 9, "ask": [7]}, {"k": "multchart", "col": 9, "hit": [7, 9]}],
+    ],
+    "prereq": [
+        [{"k": "numberline", "from": 0, "to": 500, "step": 100, "labels": "all"}, {"k": "estimateline", "from": 0, "to": 500, "half": True, "ticks": "none"}],
+        [{"k": "numberline", "from": 0, "to": 300, "step": 50, "labels": "all"}, {"k": "estimateline", "from": 0, "to": 300, "half": True, "ticks": "none"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [100, 50], "answer": 150}],
+        [{"k": "scale", "mode": "dial", "value": 1, "max": 5, "step": 1, "minor": 2, "unit": "kg"}, {"k": "numberline", "from": 0, "to": 5, "step": 1, "labels": [0, 1, 2, 3, 4, 5], "marks": [{"at": 1, "show": "?", "answer": 1}], "label": "kg"}, {"k": "balance", "left": ["apple"], "right": ["ball"]}],
+    ],
+    "ido": [
+        [{"k": "scale", "mode": "dial", "value": 400, "max": 1000, "step": 100, "minor": 2, "unit": "g"}, {"k": "numberline", "from": 0, "to": 1000, "step": 50, "labels": [0, 100, 200, 300, 400, 500, 600, 700, 800, 900, 1000], "marks": [{"at": 400, "show": "?", "answer": 400}], "label": "g"}],
+        [{"k": "jug", "value": 600, "max": 1000, "step": 100, "minor": 2, "unit": "mL"}, {"k": "numberline", "from": 0, "to": 1000, "step": 50, "labels": [0, 100, 200, 300, 400, 500, 600, 700, 800, 900, 1000], "marks": [{"at": 600, "show": "?", "answer": 600}], "label": "mL"}],
+        [{"k": "jug", "value": 250, "max": 500, "step": 100, "minor": 2, "unit": "mL"}, {"k": "numberline", "from": 0, "to": 500, "step": 50, "labels": [0, 100, 200, 300, 400, 500], "marks": [{"at": 250, "show": "?", "answer": 250}], "label": "mL"}],
+    ],
+    "wedo": [
+        [{"k": "scale", "mode": "dial", "value": 3, "max": 5, "step": 1, "minor": 2, "unit": "kg"}, {"k": "numberline", "from": 0, "to": 5, "step": 1, "labels": [0, 1, 2, 3, 4, 5], "marks": [{"at": 3, "show": "?", "answer": 3}], "label": "kg"}],
+        [{"k": "jug", "value": 350, "max": 500, "step": 100, "minor": 2, "unit": "mL"}, {"k": "numberline", "from": 0, "to": 500, "step": 50, "labels": [0, 100, 200, 300, 400, 500], "marks": [{"at": 350, "show": "?", "answer": 350}], "label": "mL"}],
+        [{"k": "scale", "mode": "dial", "value": 1, "max": 1000, "step": 100, "minor": 2, "unit": "g"}, {"k": "numberline", "from": 0, "to": 1000, "step": 50, "labels": [0, 100, 200, 300, 400, 500, 600, 700, 800, 900, 1000], "marks": [{"at": 1, "show": "?", "answer": 1}], "label": "g"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [5, 3], "answer": 8, "unit": "kg"}, {"k": "barbuilder", "story": "A bag of rice is 5 kg. Another bag is 3 kg. Find the total mass.", "target": {"mode": "partwhole", "whole": "?", "parts": [5, 3], "answer": 8, "unit": "kg"}}, {"k": "numberline", "from": 0, "to": 8, "step": 1, "labels": "ends", "jumps": [[0, 5, "+5"], [5, 8, "+3"]], "label": "kg"}],
+    ],
+    "youdo": [
+        [{"k": "scale", "mode": "dial", "value": 200, "max": 500, "step": 100, "minor": 2, "unit": "g"}, {"k": "numberline", "from": 0, "to": 500, "step": 50, "labels": [0, 100, 200, 300, 400, 500], "marks": [{"at": 200, "show": "?", "answer": 200}], "label": "g"}],
+        [{"k": "jug", "value": 800, "max": 1000, "step": 100, "minor": 2, "unit": "mL"}, {"k": "numberline", "from": 0, "to": 1000, "step": 50, "labels": [0, 100, 200, 300, 400, 500, 600, 700, 800, 900, 1000], "marks": [{"at": 800, "show": "?", "answer": 800}], "label": "mL"}],
+        [{"k": "jug", "value": 1000, "max": 1000, "step": 100, "minor": 2, "unit": "mL"}, {"k": "numberline", "from": 0, "to": 1000, "step": 50, "labels": [0, 100, 200, 300, 400, 500, 600, 700, 800, 900, 1000], "marks": [{"at": 1000, "show": "?", "answer": 1000}], "label": "mL"}],
+        [{"k": "scale", "mode": "dial", "value": 750, "max": 1000, "step": 100, "minor": 2, "unit": "g"}, {"k": "numberline", "from": 0, "to": 1000, "step": 50, "labels": [0, 100, 200, 300, 400, 500, 600, 700, 800, 900, 1000], "marks": [{"at": 750, "show": "?", "answer": 750}], "label": "g"}],
+        [{"k": "scale", "mode": "dial", "value": 3, "max": 5, "step": 1, "minor": 2, "unit": "kg"}, {"k": "numberline", "from": 0, "to": 5, "step": 1, "labels": [0, 1, 2, 3, 4, 5], "marks": [{"at": 3, "show": "?", "answer": 3}], "label": "kg"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 900, "parts": [350, "?"], "answer": 550, "unit": "mL"}, {"k": "barbuilder", "story": "A jug has 900 mL of juice. Huda pours out 350 mL. Find how much is left.", "target": {"mode": "partwhole", "whole": 900, "parts": [350, "?"], "answer": 550, "unit": "mL"}}, {"k": "numberline", "from": 0, "to": 900, "step": 50, "labels": "ends", "jumps": [[0, 350, "+350"], [350, 900, "+550"]], "label": "mL"}],
+        [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 2, "total": "?", "answer": 8, "unit": "kg"}, {"k": "array", "rows": 4, "cols": 2, "showTotal": True}, {"k": "equalgroups", "groups": 4, "each": 2, "total": "?", "answer": 8}],
+        [{"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": "?", "answer": 5, "unit": "L"}, {"k": "array", "rows": 4, "cols": 5, "showTotal": True}, {"k": "sharemat", "total": 20, "groups": 4, "mode": "share", "answer": 5}],
+    ],
+    "exit": [
+        [{"k": "scale", "mode": "dial", "value": 450, "max": 500, "step": 100, "minor": 2, "unit": "g"}, {"k": "numberline", "from": 0, "to": 500, "step": 50, "labels": [0, 100, 200, 300, 400, 500], "marks": [{"at": 450, "show": "?", "answer": 450}], "label": "g"}],
+        [{"k": "scale", "mode": "dial", "value": 2, "max": 5, "step": 1, "minor": 2, "unit": "kg"}, {"k": "numberline", "from": 0, "to": 5, "step": 1, "labels": [0, 1, 2, 3, 4, 5], "marks": [{"at": 2, "show": "?", "answer": 2}], "label": "kg"}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "column", "op": "+", "a": 36, "b": 45}, {"k": "base10", "a": 36, "b": 45, "op": "+", "cols": ["T", "O"]}),
+        ({"k": "areatiles", "cols": 5, "rows": 4}, {"k": "grid", "cols": 5, "rows": 4}),
+        ({"k": "perimeter", "sides": [6, 2, 6, 2], "show": "perimeter", "units": "cm"}, {"k": "grid", "cols": 6, "rows": 2}),
+        ({"k": "array", "rows": 7, "cols": 10, "split": 9, "showTotal": True}, {"k": "array", "rows": 7, "cols": 10, "split": 9, "showTotal": True}),
+    ],
+    "prereq": [
+        ({"k": "numberline", "from": 0, "to": 500, "step": 100, "labels": "all"}, {"k": "numberline", "from": 0, "to": 500, "step": 100, "labels": "all"}),
+        ({"k": "numberline", "from": 0, "to": 300, "step": 50, "jumps": [[100, 150, "+50"]]}, {"k": "numberline", "from": 0, "to": 300, "step": 50, "labels": "all"}),
+        ({"k": "scale", "mode": "balance", "left": ["apple"], "right": ["ball"]}, {"k": "numberline", "from": 0, "to": 5, "step": 1, "labels": [0, 1, 2, 3, 4, 5], "marks": [{"at": 1, "show": "?", "answer": 1}], "label": "kg"}),
+    ],
+    "ido": [
+        ({"k": "scale", "mode": "dial", "value": 400, "max": 1000, "step": 100, "minor": 2, "unit": "g"}, {"k": "numberline", "from": 0, "to": 1000, "step": 50, "labels": [0, 100, 200, 300, 400, 500, 600, 700, 800, 900, 1000], "marks": [{"at": 400, "show": "?", "answer": 400}], "label": "g"}),
+        ({"k": "jug", "value": 600, "max": 1000, "step": 100, "minor": 2, "unit": "mL"}, {"k": "numberline", "from": 0, "to": 1000, "step": 50, "labels": [0, 100, 200, 300, 400, 500, 600, 700, 800, 900, 1000], "marks": [{"at": 600, "show": "?", "answer": 600}], "label": "mL"}),
+        ({"k": "jug", "value": 250, "max": 500, "step": 100, "minor": 2, "unit": "mL"}, {"k": "numberline", "from": 0, "to": 500, "step": 50, "labels": [0, 100, 200, 300, 400, 500], "marks": [{"at": 250, "show": "?", "answer": 250}], "label": "mL"}),
+    ],
+    "wedo": [
+        ({"k": "scale", "mode": "dial", "value": 3, "max": 5, "step": 1, "minor": 2, "unit": "kg"}, {"k": "numberline", "from": 0, "to": 5, "step": 1, "labels": [0, 1, 2, 3, 4, 5], "marks": [{"at": 3, "show": "?", "answer": 3}], "label": "kg"}),
+        ({"k": "jug", "value": 350, "max": 500, "step": 100, "minor": 2, "unit": "mL"}, {"k": "numberline", "from": 0, "to": 500, "step": 50, "labels": [0, 100, 200, 300, 400, 500], "marks": [{"at": 350, "show": "?", "answer": 350}], "label": "mL"}),
+        ({"k": "scale", "mode": "dial", "value": 1, "max": 1000, "step": 100, "minor": 2, "unit": "g"}, {"k": "numberline", "from": 0, "to": 1000, "step": 50, "labels": [0, 100, 200, 300, 400, 500, 600, 700, 800, 900, 1000], "marks": [{"at": 1, "show": "?", "answer": 1}], "label": "g"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [5, 3], "answer": 8, "unit": "kg"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [5, 3], "answer": 8, "unit": "kg"}),
+    ],
+    "youdo": [
+        ({"k": "scale", "mode": "dial", "value": 200, "max": 500, "step": 100, "minor": 2, "unit": "g"}, {"k": "numberline", "from": 0, "to": 500, "step": 50, "labels": [0, 100, 200, 300, 400, 500], "marks": [{"at": 200, "show": "?", "answer": 200}], "label": "g"}),
+        ({"k": "jug", "value": 800, "max": 1000, "step": 100, "minor": 2, "unit": "mL"}, {"k": "numberline", "from": 0, "to": 1000, "step": 50, "labels": [0, 100, 200, 300, 400, 500, 600, 700, 800, 900, 1000], "marks": [{"at": 800, "show": "?", "answer": 800}], "label": "mL"}),
+        ({"k": "jug", "value": 1000, "max": 1000, "step": 100, "minor": 2, "unit": "mL"}, {"k": "numberline", "from": 0, "to": 1000, "step": 50, "labels": [0, 100, 200, 300, 400, 500, 600, 700, 800, 900, 1000], "marks": [{"at": 1000, "show": "?", "answer": 1000}], "label": "mL"}),
+        ({"k": "scale", "mode": "dial", "value": 750, "max": 1000, "step": 100, "minor": 2, "unit": "g"}, {"k": "numberline", "from": 0, "to": 1000, "step": 50, "labels": [0, 100, 200, 300, 400, 500, 600, 700, 800, 900, 1000], "marks": [{"at": 750, "show": "?", "answer": 750}], "label": "g"}),
+        ({"k": "scale", "mode": "dial", "value": 3, "max": 5, "step": 1, "minor": 2, "unit": "kg"}, {"k": "numberline", "from": 0, "to": 5, "step": 1, "labels": [0, 1, 2, 3, 4, 5], "marks": [{"at": 3, "show": "?", "answer": 3}], "label": "kg"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 900, "parts": [350, "?"], "answer": 550, "unit": "mL"}, {"k": "barmodel", "mode": "partwhole", "whole": 900, "parts": [350, "?"], "answer": 550, "unit": "mL"}),
+        ({"k": "equalgroups", "groups": 4, "each": 2, "total": "?", "answer": 8}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 2, "total": "?", "answer": 8, "unit": "kg"}),
+        ({"k": "sharemat", "total": 20, "groups": 4, "mode": "share", "answer": 5}, {"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": "?", "answer": 5, "unit": "L"}),
+    ],
+    "exit": [
+        ({"k": "scale", "mode": "dial", "value": 450, "max": 500, "step": 100, "minor": 2, "unit": "g"}, {"k": "numberline", "from": 0, "to": 500, "step": 50, "labels": [0, 100, 200, 300, 400, 500], "marks": [{"at": 450, "show": "?", "answer": 450}], "label": "g"}),
+        ({"k": "scale", "mode": "dial", "value": 2, "max": 5, "step": 1, "minor": 2, "unit": "kg"}, {"k": "numberline", "from": 0, "to": 5, "step": 1, "labels": [0, 1, 2, 3, 4, 5], "marks": [{"at": 2, "show": "?", "answer": 2}], "label": "kg"}),
+    ],
+})
