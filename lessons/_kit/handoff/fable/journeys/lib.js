@@ -80,7 +80,7 @@ const TARGET_MIN = 44;
 const APLUS = process.env.APLUS === '1';
 const PANEL = APLUS ? '.panel' : 'body > .panel';
 const APMAP = [[/^#next$/, '#apNext'], [/^#prev$/, '#apPrev'], [/^#pkDn$/, '#apNext'], [/^#pkUp$/, '#apPrev'], [/^#modeSlides$/, '#apViews [data-v=slides]'],
-  [/^#modeSheet$/, '#apViews [data-v=sheet]'], [/^#navToc$/, '#aphdr [data-open=contents]'], [/^#guideBtn$/, '#aphdr [data-open=guide]'], [/^#guideX$/, '#aphdr [data-open=guide]'],
+  [/^#modeSheet$/, '#apViews [data-v=sheet]'], [/^#navToc$/, '#apTabs .ap-tab[data-id=contents]'], [/^#guideBtn$/, '#apTabs .ap-tab[data-id=guide]'], [/^#guideX$/, '#apTabs .ap-tab[data-id=guide]'],
   [/^#moreBtn$/, '#apAll'], [/^#fbBtn$/, '#apFbB'], [/^#bar \[data-tool="(\w+)"\]$/, '#apTeach [data-ink="$1"]'], [/^#undo$/, '#apUndo'], [/^#clear$/, '#apPen [data-clear]'],
   [/^#navPrint$/, '#apPrint'], [/^#xpBtn$/, '#apHdrXp'], [/^#bar \.sw\[data-col="([^"]+)"\]$/, '#apPen [data-col="$1"]']];
 const apSel = sel => { if (!APLUS) return sel; for (const [re, to] of APMAP) if (re.test(sel)) return sel.replace(re, to); return sel; };               // px, WCAG 2.5.5 / Tim's board: 56 wanted for the pen palette
@@ -296,7 +296,7 @@ class Teacher {
   /** Contents menu: go to a part ("I Do") or one of its problems ("I Do 1"), in the current view */
   async contents(part, item) {
     if (APLUS) {          // A+: ☰ Contents is a tab of the side deck; a tap goes there in the current view
-      await this.tapSel('#aphdr [data-open=contents]');
+      await this.tapSel('#apTabs .ap-tab[data-id=contents]');
       const pi = await this.page.evaluate(src => { const re = new RegExp(src, 'i'); return window.AwsajNav.toc.findIndex(p => re.test(p.title) || re.test(p.sec)); }, part);
       if (pi < 0) throw new Error('no part ' + part + ' in Contents');
       const sel = `.appane[data-id=contents] [data-cp="${pi}"]` + (item != null && await this.page.locator(`.appane[data-id=contents] [data-cp="${pi}"][data-ci="${item}"]`).count() ? `[data-ci="${item}"]` : '');
@@ -333,7 +333,7 @@ class Teacher {
   async guideOpen(on = true) {
     if (APLUS) {          // A+: the guide is the 📘 tab of the side deck (one guide); open = that tab shown, close = deck folded
       const is = await this.page.evaluate(() => { const s = window.AwsajAplus.state(); return s.active === 'guide' && !s.collapsed; });
-      if (is !== on) await this.tapSel('#aphdr [data-open=guide]');
+      if (is !== on) await this.tapSel('#apTabs .ap-tab[data-id=guide]');
       this.state.guide = on; return;
     }
     const is = await this.page.evaluate(() => document.body.classList.contains('guideopen'));
@@ -522,7 +522,7 @@ class Teacher {
   /** Visual / concrete support card of the current problem, then its concrete or visual tool */
   async supportCard() {
     if (APLUS) {          // A+: the support card is the 🧩 Support tab
-      await this.tapSel('#aphdr [data-open=support]');
+      await this.tapSel('#apTabs .ap-tab[data-id=support]');
       if (!(await this.page.locator('#apSupport .ap-sup').count())) return { skip: 'no support card for this problem (data not filled yet)' };
       return { note: 'Support tab opened' };
     }

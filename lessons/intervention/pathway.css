@@ -1,0 +1,29 @@
+/* the Intervention pathway pages (pathway.js) */
+:root{--bg:#F7F3EC;--paper:#fff;--ink:#1A1614;--ink2:#4F473F;--line:#E0D8CC;--note:#FFF4DC;--note-ink:#5A3D00;--acc:#1A1614}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12161B;--paper:#1C232B;--ink:#E8ECF0;--ink2:#AEB8C2;--line:#35404C;--note:#3A2F14;--note-ink:#F5DFA8;--acc:#E8ECF0}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 "Segoe UI",system-ui,sans-serif}
+#pw{max-width:1180px;margin:0 auto;padding:16px}
+h1{display:flex;align-items:center;gap:12px;font-size:32px;margin:14px 0 6px}
+.pw-top{display:flex;gap:8px;flex-wrap:wrap}
+.pw-btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:var(--paper);color:var(--ink);text-decoration:none;font-weight:600;font-size:16px}
+.pw-btn:hover{border-color:var(--ink)}
+.pw-banner{display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:12px;background:var(--note);color:var(--note-ink);border:1px solid #E8D2A8;font-size:17px;margin:12px 0}
+.pw-draft{font-size:15px;color:var(--ink2);margin:8px 0 14px}
+.pw-about{color:var(--ink2);margin:0 0 8px}
+.pw-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.pw-tile{display:flex;flex-direction:column;gap:6px;min-height:130px;padding:16px;border-radius:16px;border:1px solid var(--line);background:var(--paper);color:var(--ink);text-decoration:none}
+.pw-tile b{font-size:19px}.pw-tile span{color:var(--ink2);font-size:15px}
+.pw-tile:hover{border:2px solid var(--ink)}
+.pw-ladder,.pw-ladder ol{list-style:none;margin:0;padding:0}
+.pw-rung{border:1px solid var(--line);border-radius:16px;background:var(--paper);padding:12px 14px;margin:0 0 12px}
+.pw-rh{display:flex;align-items:center;gap:12px;margin-bottom:8px;flex-wrap:wrap}
+.pw-rh b{font-size:20px}.pw-rh span:last-child{color:var(--ink2);font-size:15px}
+.pw-g{min-width:48px;height:48px;border-radius:12px;display:grid;place-items:center;font-weight:800;font-size:20px;padding:0 6px}
+.pw-step{border-top:1px solid var(--line);padding:10px 0}
+.pw-sh{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.pw-code{font:600 14px ui-monospace,monospace;color:var(--ink2)}
+.pw-opt{font-size:13px;font-weight:700;border:1px solid var(--line);border-radius:8px;padding:1px 8px;color:var(--ink2)}
+.pw-step.optional .pw-sh>span:last-child{color:var(--ink2)}
+.pw-ls{display:flex;gap:8px;flex-wrap:wrap}
+.pw-nb{font-size:14px;color:var(--ink2)}

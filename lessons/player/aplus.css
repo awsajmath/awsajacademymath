@@ -321,8 +321,8 @@ html.aplus #apZones .zghost.on{opacity:1}
 /* ---------- the bottom bar: Navigate · Teach · ★ Best tools */
 html.aplus #apbar{position:fixed;left:0;right:0;bottom:0;height:var(--ap-bar);display:flex;align-items:center;gap:8px;padding:0 8px;background:var(--c-panel);border-top:1px solid var(--c-line);z-index:40}
 html.aplus .ap-cl{display:flex;align-items:center;gap:4px;padding:6px;border-radius:18px;background:var(--c-cl);position:relative;height:78px;flex:none}
-html.aplus .ap-cl>i{position:absolute;top:0;left:14px;font:700 10px Lexend,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--c-lbl);font-style:normal;white-space:nowrap}
-html.aplus .ap-cl>.ap-ib,html.aplus .ap-cl>.ap-seg,html.aplus .ap-cl>.ap-pos,html.aplus .ap-cl>#apBest{margin-top:9px}
+html.aplus .ap-cl>i{position:absolute;top:1px;left:12px;font:700 13px/1 Lexend,sans-serif;letter-spacing:.02em;color:var(--c-lbl);font-style:normal;white-space:nowrap}
+html.aplus .ap-cl>.ap-ib,html.aplus .ap-cl>.ap-seg,html.aplus .ap-cl>.ap-pos,html.aplus .ap-cl>#apBest{margin-top:12px}
 html.aplus .ap-cl .ap-ib{color:var(--c-ink)}
 html.aplus .ap-pos{min-width:120px;max-width:170px;text-align:center;font-weight:700;font-size:16px;line-height:1.1;overflow:hidden}
 html.aplus .ap-pos span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -364,21 +364,11 @@ html.aplus #apTools .ap-tb{width:100%}
 html.aplus #apTools .ap-tb .pl{margin-left:auto;font-size:13px;font-weight:700;color:var(--c-mute)}
 html.aplus #apTools .ap-tb .tn{max-width:none}
 /* the lesson menu (drawer) and Settings */
-html.aplus #apDrawer{position:fixed;left:0;top:0;bottom:0;width:min(420px,90vw);z-index:62;background:var(--c-panel);box-shadow:var(--shadow);transform:translateX(-102%);transition:transform .24s var(--ease);display:flex;flex-direction:column}
-html.aplus #apDrawer.on{transform:none}
-html.aplus #apDrawer .dh{display:flex;align-items:center;justify-content:space-between;padding:8px 8px 8px 20px;font-size:21px;font-weight:700;border-bottom:1px solid var(--c-line)}
-html.aplus #apDrawer .db{flex:1;overflow:auto;padding:12px;display:flex;flex-direction:column;gap:6px}
+
 html.aplus #apScrim{position:fixed;inset:0;background:var(--c-scrim);z-index:61;opacity:0;pointer-events:none;transition:opacity .24s}
 html.aplus #apScrim.on{opacity:1;pointer-events:auto}
 html.aplus #apSet{position:fixed;inset:0;z-index:75;background:var(--c-scrim);display:none;align-items:center;justify-content:center}
 html.aplus #apSet.on{display:flex}
-html.aplus #apSet .box{background:var(--c-panel);color:var(--c-ink);border-radius:18px;width:min(560px,94vw);max-height:90vh;overflow:auto;box-shadow:var(--shadow);padding:16px 20px;display:flex;flex-direction:column;gap:12px}
-html.aplus #apSet h3{margin:0;font-size:21px;display:flex;align-items:center;justify-content:space-between}
-html.aplus #apSet .grp{display:flex;flex-direction:column;gap:8px;padding-bottom:12px;border-bottom:1px solid var(--c-line)}
-html.aplus #apSet .grp>b{font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--c-lbl)}
-html.aplus #apSet label{display:flex;gap:12px;align-items:flex-start;font-size:17px;min-height:44px;cursor:pointer}
-html.aplus #apSet label input{width:26px;height:26px;flex:none;margin-top:2px}
-html.aplus #apSet label small{display:block;color:var(--c-mute);font-size:14px}
 /* the old panels the new layout still uses, in its colors */
 html.aplus .navpop{top:calc(var(--ap-hdr) + 6px)!important;z-index:70}
 html.aplus #notes{bottom:calc(var(--ap-bar) + 8px);z-index:45}
@@ -427,13 +417,13 @@ html.aplus body.inking .appage .sqfb{pointer-events:none;opacity:.2}
 /* laptop widths */
 @media (max-width:1500px){
   html.aplus #aphdr .ttl span{display:none}
-  html.aplus #aphdr .ap-btn .bl{display:none}
   html.aplus #aphdr .ap-btn{padding:0 10px}
-  html.aplus #apbar .ap-tb .tn{display:none}
+  html.aplus #apbar .ap-tb{flex-direction:column;gap:2px;min-height:62px;position:relative}
+  html.aplus #apbar .ap-tb .tn{font-size:13px;max-width:92px;text-align:center}
+  html.aplus #apbar .ap-tb .tn small{display:none}
+  html.aplus #apbar .ap-tb .rk{position:absolute;top:-3px;left:-3px;font-size:11px;padding:0 4px}
   html.aplus #apbar .ap-tb{padding:4px 6px}
   html.aplus .ap-pos{min-width:96px;max-width:120px;font-size:15px}
-  html.aplus .ap-cl .ap-seg button{padding:0 10px;font-size:20px;min-width:56px}
-  html.aplus .ap-cl .ap-seg .vl{display:none}
   html.aplus #apbar{gap:6px;padding:0 6px}
   html.aplus #guide .tws-say{font-size:21px!important}html.aplus #guide .tws{font-size:16px!important}
 }
@@ -442,6 +432,83 @@ html.aplus body.inking .appage .sqfb{pointer-events:none;opacity:.2}
   html.aplus .ap-cl>i{left:10px}
   html.aplus .ap-pos{min-width:80px;max-width:96px;font-size:14px}
   html.aplus #apbar .ap-tb .rk{display:none}
+}
+/* menus, option A "One tidy sheet" (lessons/_kit/handoff/fable/mockups/menus/a.html): ONE line-icon set, a word on every
+   button, one grouped Lesson ▾ menu, one two-column Settings sheet that fits 1366 x 768 */
+html.aplus .ap-ic{width:24px;height:24px;flex:none;display:block}
+html.aplus .ap-btn .ap-ic{width:22px;height:22px}
+html.aplus #aphdr .ap-btn{gap:8px;padding:0 14px}
+html.aplus #aphdr .ap-btn.on{background:var(--c-acc-soft);border-color:var(--c-acc)}
+html.aplus #apLesson .ap-ic:last-child{width:18px;height:18px;margin-left:-2px}
+html.aplus #apLesson[data-more]:not([data-more=""])::after{content:attr(data-more);font-size:13px;font-weight:700;color:#fff;background:var(--c-acc);border-radius:9px;padding:1px 6px}
+html.aplus[data-theme=dark] #apLesson[data-more]:not([data-more=""])::after{color:#0B0F13}
+html.aplus .ap-vb{width:auto;min-width:60px;height:62px;padding:4px 6px 3px;flex-direction:column;gap:2px;font-size:13px;font-weight:700;color:var(--c-ink)}
+html.aplus .ap-vb .vw{font-size:13px;line-height:1.1;white-space:nowrap;color:var(--c-ink)}
+html.aplus .ap-vb[hidden]{display:none}
+html.aplus .ap-cl>.ap-vb{margin-top:12px}
+html.aplus .ap-cl .ap-seg button{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:13px;padding:0 10px;min-width:60px;min-height:56px}
+html.aplus .ap-cl .ap-seg .vl{font-size:13px;line-height:1.1}
+html.aplus #apTeach .ap-mgc .ap-ic{color:#B4237A}
+html.aplus #apTeach .ap-mga .ap-ic{color:#A86A00}
+html.aplus[data-theme=dark] #apTeach .ap-mgc .ap-ic{color:#FF8CC6}
+html.aplus[data-theme=dark] #apTeach .ap-mga .ap-ic{color:#F0C060}
+html.aplus .ap-tab .ti .ap-ic{width:24px;height:24px;margin:0 auto}
+html.aplus .ap-tb .ti .ap-ic{width:26px;height:26px;margin:0 auto}
+html.aplus .ap-cl1{padding-right:6px}
+html.aplus #apFbB .ct{top:0;right:0}
+html.aplus .ap-pop .hint.mgk{display:inline-flex;align-items:center;gap:6px;color:var(--c-ink);font-size:16px}
+/* Lesson ▾ */
+html.aplus #apLessonMenu{position:fixed;top:calc(var(--ap-hdr) + 6px);right:10px;z-index:72;width:min(780px,calc(100vw - 20px));max-height:calc(100vh - var(--ap-hdr) - 16px);overflow:auto;
+  background:var(--c-panel);border-radius:18px;box-shadow:var(--shadow);border:1px solid var(--c-line);padding:10px 12px 12px;display:grid;grid-template-columns:1fr 1fr;gap:0 12px;
+  opacity:0;transform:translateY(-6px);pointer-events:none;transition:opacity .18s var(--ease),transform .18s var(--ease)}
+html.aplus #apLessonMenu.on{opacity:1;transform:none;pointer-events:auto}
+html.aplus #apLessonMenu h6{margin:8px 8px 2px;font-size:14px;font-weight:700;color:var(--c-lbl)}
+html.aplus #apLessonMenu .lm-c{display:flex;flex-direction:column;gap:2px;min-width:0}
+html.aplus #apLessonMenu .ap-mm{width:100%;gap:12px;font-size:17px}
+html.aplus #apLessonMenu .ap-mm>span{flex:1;min-width:0;display:flex;flex-direction:column}
+html.aplus #apLessonMenu .ap-mm small{margin:0;font-size:13px;font-weight:400;color:var(--c-mute)}
+html.aplus #apLessonMenu .ap-mm.sel{background:var(--c-acc-soft)}
+html.aplus #apLessonMenu .ap-mm[disabled]{opacity:.45}
+html.aplus .ap-mm kbd,html.aplus #apSet kbd{font:600 13px Lexend,sans-serif;color:var(--c-mute);border:1px solid var(--c-line);border-radius:6px;padding:1px 6px;white-space:nowrap}
+html.aplus #apLessonMenu .lm-f{grid-column:1/-1;display:flex;gap:10px;border-top:1px solid var(--c-line);padding-top:10px;margin-top:6px}
+html.aplus #apLessonMenu .lm-f .ap-btn{flex:1}
+/* a 56 px switch */
+html.aplus .ap-tg{position:relative;flex:none;width:76px;height:44px;border-radius:22px;border:0;background:#8A94A0;cursor:pointer;transition:background .15s;display:inline-block;margin:6px 0}
+html.aplus .ap-tg::after{content:"";position:absolute;top:4px;left:4px;width:36px;height:36px;border-radius:18px;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.3);transition:left .15s var(--ease)}
+html.aplus .ap-tg.on{background:var(--c-acc)}
+html.aplus .ap-tg.on::after{left:36px}
+html.aplus button.ap-tg{min-height:56px;height:56px;width:84px;border-radius:28px;margin:0;background-clip:content-box;padding:6px 0;border:0}
+html.aplus button.ap-tg::after{top:10px;left:4px}
+html.aplus button.ap-tg.on::after{left:44px}
+/* Settings: one sheet, two columns */
+html.aplus #apSet .box{background:var(--c-panel);color:var(--c-ink);border-radius:20px;width:min(940px,calc(100vw - 32px));max-height:calc(100vh - 24px);overflow:auto;box-shadow:var(--shadow);padding:0;display:flex;flex-direction:column}
+html.aplus #apSet .sh-h{display:flex;align-items:center;gap:12px;padding:8px 10px 8px 22px;border-bottom:1px solid var(--c-line)}
+html.aplus #apSet h3{margin:0;font-size:22px;display:flex;align-items:center;gap:10px;flex:1}
+html.aplus #apSet .hint{font-size:14px;color:var(--c-mute)}
+html.aplus #apSet .cols{display:grid;grid-template-columns:1fr 1fr;gap:0 32px;padding:6px 24px 4px}
+html.aplus #apSet .sec{padding:8px 0 12px;border-bottom:1px solid var(--c-line)}
+html.aplus #apSet .cols>div>.sec:last-child{border-bottom:0}
+html.aplus #apSet h4{margin:0 0 8px;font-size:14px;font-weight:700;color:var(--c-lbl)}
+html.aplus #apSet .ap-seg.full{display:flex;width:100%}
+html.aplus #apSet .ap-seg.full button{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:56px}
+html.aplus #apSet .ap-seg .dot{display:block;border-radius:50%;background:currentColor}
+html.aplus #apSet .ap-sw-row{display:flex;align-items:center;gap:14px;min-height:64px;padding-top:6px}
+html.aplus #apSet .ap-sw-row>span{flex:1;min-width:0}
+html.aplus #apSet .ap-sw-row b{display:block;font-size:17px}
+html.aplus #apSet .ap-sw-row small{display:block;font-size:14px;color:var(--c-mute);line-height:1.35}
+html.aplus #apSet .ap-badge{font-style:normal;font-size:12px;font-weight:700;color:#fff;background:var(--c-acc);border-radius:8px;padding:1px 7px;vertical-align:2px}
+html.aplus[data-theme=dark] #apSet .ap-badge{color:#0B0F13}
+html.aplus #apSet p.hint{margin:8px 0 0;line-height:1.4}
+html.aplus #apSet .ap-btn.wide{width:100%;margin-top:10px;justify-content:flex-start}
+html.aplus #apSet .ap-btn.wide.done{border-color:var(--c-sup-line);background:var(--c-sup)}
+html.aplus #apSet .sh-f{display:flex;align-items:center;gap:10px;padding:10px 12px 10px 22px;border-top:1px solid var(--c-line);background:var(--c-panel2);border-radius:0 0 20px 20px}
+html.aplus #apSet .sh-f>.hint{flex:1;min-width:0}
+html.aplus #apSet .sh-f b{color:var(--c-ink)}
+html.aplus .ap-btn.quiet{border-color:transparent;background:transparent;color:var(--c-ink);text-decoration:underline;text-underline-offset:3px}
+html.aplus .ap-btn.quiet:hover{background:var(--c-hover)}
+@media (max-width:1250px){
+  html.aplus .ap-vb{min-width:54px;padding:4px 3px 3px}
+  html.aplus .ap-cl .ap-seg button{min-width:54px;padding:0 6px}
 }
 @media print{html.aplus #aphdr,html.aplus #apbar,html.aplus #apdeck,html.aplus #apStage,html.aplus #apCam,html.aplus .ap-pop,html.aplus #appdf{display:none!important}
   html.aplus #sheet{position:static!important;overflow:visible!important}html.aplus .apcam{transform:none!important;position:static!important}}
