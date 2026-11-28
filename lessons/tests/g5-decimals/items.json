@@ -161,7 +161,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 10,
     "findings": [
      {
       "level": "WARN",
@@ -171,9 +171,21 @@
      },
      {
       "level": "WARN",
+      "where": "G5.NBT.3 Standard pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Round_decimals as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G5.NBT.3 Standard post 2",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G5_Place_value_integers_and_decimals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NBT.3 Standard post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G5_Round_decimals as the lesson has it"
      },
      {
       "level": "WARN",
@@ -329,16 +341,16 @@
        "ccss": [
         "5.NBT.A.4"
        ],
-       "prompt": "Round 7.63 to the nearest tenth.",
+       "prompt": "Round 3.3 to the nearest whole number.",
        "kind": "number",
        "choices": [],
-       "answer": "7.6",
-       "answer_full": "7.6",
+       "answer": "3",
+       "answer_full": "3",
        "accept": [
-        "7.6"
+        "3"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Round 7.63 to the nearest tenth.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 3.3 to the nearest whole number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-4.png",
@@ -347,14 +359,11 @@
         "title": "Round decimals",
         "url": "/lessons/g5-round-decimals/",
         "week": "W06",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "line"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5.63": "7.63",
-        "5.6": "7.6"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G5_NBT_3-standard-pre-5",
@@ -610,16 +619,16 @@
        "ccss": [
         "5.NBT.A.4"
        ],
-       "prompt": "Round 3.63 to the nearest tenth.",
+       "prompt": "Round 5.63 to the nearest tenth.",
        "kind": "number",
        "choices": [],
-       "answer": "3.6",
-       "answer_full": "3.6",
+       "answer": "5.6",
+       "answer_full": "5.6",
        "accept": [
-        "3.6"
+        "5.6"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Round 3.63 to the nearest tenth.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 5.63 to the nearest tenth.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-4.png",
@@ -631,11 +640,8 @@
         "problem": "You Do 2",
         "helper": "line"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5.63": "3.63",
-        "5.6": "3.6"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G5_NBT_3-standard-post-5",
@@ -914,7 +920,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 10,
     "findings": [
      {
       "level": "WARN",
@@ -924,9 +930,21 @@
      },
      {
       "level": "WARN",
+      "where": "G5.NBT.3 Priority pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Round_decimals as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G5.NBT.3 Priority post 2",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G5_Place_value_integers_and_decimals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NBT.3 Priority post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G5_Round_decimals as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1082,16 +1100,16 @@
        "ccss": [
         "5.NBT.A.4"
        ],
-       "prompt": "Round 7.63 to the nearest tenth.",
+       "prompt": "Round 3.3 to the nearest whole number.",
        "kind": "number",
        "choices": [],
-       "answer": "7.6",
-       "answer_full": "7.6",
+       "answer": "3",
+       "answer_full": "3",
        "accept": [
-        "7.6"
+        "3"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Round 7.63 to the nearest tenth.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 3.3 to the nearest whole number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-pre-4.png",
@@ -1100,14 +1118,11 @@
         "title": "Round decimals",
         "url": "/lessons/g5-round-decimals/",
         "week": "W07",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "line"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5.63": "7.63",
-        "5.6": "7.6"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G5_NBT_3-priority-pre-5",
@@ -1363,16 +1378,16 @@
        "ccss": [
         "5.NBT.A.4"
        ],
-       "prompt": "Round 3.63 to the nearest tenth.",
+       "prompt": "Round 5.63 to the nearest tenth.",
        "kind": "number",
        "choices": [],
-       "answer": "3.6",
-       "answer_full": "3.6",
+       "answer": "5.6",
+       "answer_full": "5.6",
        "accept": [
-        "3.6"
+        "5.6"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Round 3.63 to the nearest tenth.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 5.63 to the nearest tenth.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-post-4.png",
@@ -1384,11 +1399,8 @@
         "problem": "You Do 2",
         "helper": "line"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5.63": "3.63",
-        "5.6": "3.6"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G5_NBT_3-priority-post-5",

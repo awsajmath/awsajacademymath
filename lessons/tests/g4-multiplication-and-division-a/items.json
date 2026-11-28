@@ -398,32 +398,33 @@
        "ccss": [
         "4.OA.A.1"
        ],
-       "prompt": "Write two sentences for 40 = 8 × 3.",
+       "prompt": "Mia has 6 stickers. Leo has 5 times as many. Shade the bars. Write the equation.",
        "kind": "text",
        "choices": [],
-       "answer": "40 is 8 times as many as 3",
-       "answer_full": "40 is 8 times as many as 3. 40 is 3 times as many as 8.",
+       "answer": "Mia: shade 1 box",
+       "answer_full": "Mia: shade 1 box (6). Leo: shade 5 boxes (6 each). l = 5 × 6 = 30 stickers.",
        "accept": [
-        "40 is 8 times as many as 3"
+        "Mia: shade 1 box",
+        "mia: shade 1 box"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Write two sentences for 40 = 8 × 3.\" Read the answer line: \"40 is blank times as many as 3. 40 is blank times as many as 8.\". Do not read out numbers that are only in the picture.",
-       "answer_line": "40 is ___ times as many as 3. 40 is ___ times as many as 8.",
-       "picture": false,
-       "image": null,
+       "read_aloud": "Say: \"Mia has 6 stickers. Leo has 5 times as many. Shade the bars. Write the equation.\" Point to the picture. Read the answer line: \"l = blank × blank = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "l = ___ × ___ = ___",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-pre-6.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
         "week": "W10",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 6",
+        "helper": "cmp_bars"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "5": "3",
-        "6": "8",
-        "30": "40"
+        "3": "5",
+        "7": "6",
+        "21": "30"
        }
       },
       {
@@ -665,32 +666,33 @@
        "ccss": [
         "4.OA.A.1"
        ],
-       "prompt": "Write two sentences for 10 = 5 × 3.",
+       "prompt": "Mia has 8 stickers. Leo has 5 times as many. Shade the bars. Write the equation.",
        "kind": "text",
        "choices": [],
-       "answer": "10 is 5 times as many as 3",
-       "answer_full": "10 is 5 times as many as 3. 10 is 3 times as many as 5.",
+       "answer": "Mia: shade 1 box",
+       "answer_full": "Mia: shade 1 box (8). Leo: shade 5 boxes (8 each). l = 5 × 8 = 40 stickers.",
        "accept": [
-        "10 is 5 times as many as 3"
+        "Mia: shade 1 box",
+        "mia: shade 1 box"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Write two sentences for 10 = 5 × 3.\" Read the answer line: \"10 is blank times as many as 3. 10 is blank times as many as 5.\". Do not read out numbers that are only in the picture.",
-       "answer_line": "10 is ___ times as many as 3. 10 is ___ times as many as 5.",
-       "picture": false,
-       "image": null,
+       "read_aloud": "Say: \"Mia has 8 stickers. Leo has 5 times as many. Shade the bars. Write the equation.\" Point to the picture. Read the answer line: \"l = blank × blank = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "l = ___ × ___ = ___",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-post-6.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
         "week": "W10",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 6",
+        "helper": "cmp_bars"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "5": "3",
-        "6": "5",
-        "30": "10"
+        "3": "5",
+        "7": "8",
+        "21": "40"
        }
       },
       {
@@ -1135,32 +1137,33 @@
        "ccss": [
         "4.OA.A.1"
        ],
-       "prompt": "Write two sentences for 40 = 8 × 3.",
+       "prompt": "Mia has 6 stickers. Leo has 5 times as many. Shade the bars. Write the equation.",
        "kind": "text",
        "choices": [],
-       "answer": "40 is 8 times as many as 3",
-       "answer_full": "40 is 8 times as many as 3. 40 is 3 times as many as 8.",
+       "answer": "Mia: shade 1 box",
+       "answer_full": "Mia: shade 1 box (6). Leo: shade 5 boxes (6 each). l = 5 × 6 = 30 stickers.",
        "accept": [
-        "40 is 8 times as many as 3"
+        "Mia: shade 1 box",
+        "mia: shade 1 box"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Write two sentences for 40 = 8 × 3.\" Read the answer line: \"40 is blank times as many as 3. 40 is blank times as many as 8.\". Do not read out numbers that are only in the picture.",
-       "answer_line": "40 is ___ times as many as 3. 40 is ___ times as many as 8.",
-       "picture": false,
-       "image": null,
+       "read_aloud": "Say: \"Mia has 6 stickers. Leo has 5 times as many. Shade the bars. Write the equation.\" Point to the picture. Read the answer line: \"l = blank × blank = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "l = ___ × ___ = ___",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-pre-6.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
         "week": "W10",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 6",
+        "helper": "cmp_bars"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "5": "3",
-        "6": "8",
-        "30": "40"
+        "3": "5",
+        "7": "6",
+        "21": "30"
        }
       },
       {
@@ -1402,32 +1405,33 @@
        "ccss": [
         "4.OA.A.1"
        ],
-       "prompt": "Write two sentences for 10 = 5 × 3.",
+       "prompt": "Mia has 8 stickers. Leo has 5 times as many. Shade the bars. Write the equation.",
        "kind": "text",
        "choices": [],
-       "answer": "10 is 5 times as many as 3",
-       "answer_full": "10 is 5 times as many as 3. 10 is 3 times as many as 5.",
+       "answer": "Mia: shade 1 box",
+       "answer_full": "Mia: shade 1 box (8). Leo: shade 5 boxes (8 each). l = 5 × 8 = 40 stickers.",
        "accept": [
-        "10 is 5 times as many as 3"
+        "Mia: shade 1 box",
+        "mia: shade 1 box"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Write two sentences for 10 = 5 × 3.\" Read the answer line: \"10 is blank times as many as 3. 10 is blank times as many as 5.\". Do not read out numbers that are only in the picture.",
-       "answer_line": "10 is ___ times as many as 3. 10 is ___ times as many as 5.",
-       "picture": false,
-       "image": null,
+       "read_aloud": "Say: \"Mia has 8 stickers. Leo has 5 times as many. Shade the bars. Write the equation.\" Point to the picture. Read the answer line: \"l = blank × blank = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "l = ___ × ___ = ___",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-post-6.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
         "week": "W10",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 6",
+        "helper": "cmp_bars"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "5": "3",
-        "6": "5",
-        "30": "10"
+        "3": "5",
+        "7": "8",
+        "21": "40"
        }
       },
       {
@@ -1848,32 +1852,33 @@
        "ccss": [
         "4.OA.A.1"
        ],
-       "prompt": "Write two sentences for 40 = 8 × 3.",
+       "prompt": "Mia has 6 stickers. Leo has 5 times as many. Shade the bars. Write the equation.",
        "kind": "text",
        "choices": [],
-       "answer": "40 is 8 times as many as 3",
-       "answer_full": "40 is 8 times as many as 3. 40 is 3 times as many as 8.",
+       "answer": "Mia: shade 1 box",
+       "answer_full": "Mia: shade 1 box (6). Leo: shade 5 boxes (6 each). l = 5 × 6 = 30 stickers.",
        "accept": [
-        "40 is 8 times as many as 3"
+        "Mia: shade 1 box",
+        "mia: shade 1 box"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Write two sentences for 40 = 8 × 3.\" Read the answer line: \"40 is blank times as many as 3. 40 is blank times as many as 8.\". Do not read out numbers that are only in the picture.",
-       "answer_line": "40 is ___ times as many as 3. 40 is ___ times as many as 8.",
-       "picture": false,
-       "image": null,
+       "read_aloud": "Say: \"Mia has 6 stickers. Leo has 5 times as many. Shade the bars. Write the equation.\" Point to the picture. Read the answer line: \"l = blank × blank = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "l = ___ × ___ = ___",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-pre-6.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
         "week": "W10",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 6",
+        "helper": "cmp_bars"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "5": "3",
-        "6": "8",
-        "30": "40"
+        "3": "5",
+        "7": "6",
+        "21": "30"
        }
       },
       {
@@ -2119,32 +2124,33 @@
        "ccss": [
         "4.OA.A.1"
        ],
-       "prompt": "Write two sentences for 10 = 5 × 3.",
+       "prompt": "Mia has 8 stickers. Leo has 5 times as many. Shade the bars. Write the equation.",
        "kind": "text",
        "choices": [],
-       "answer": "10 is 5 times as many as 3",
-       "answer_full": "10 is 5 times as many as 3. 10 is 3 times as many as 5.",
+       "answer": "Mia: shade 1 box",
+       "answer_full": "Mia: shade 1 box (8). Leo: shade 5 boxes (8 each). l = 5 × 8 = 40 stickers.",
        "accept": [
-        "10 is 5 times as many as 3"
+        "Mia: shade 1 box",
+        "mia: shade 1 box"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Write two sentences for 10 = 5 × 3.\" Read the answer line: \"10 is blank times as many as 3. 10 is blank times as many as 5.\". Do not read out numbers that are only in the picture.",
-       "answer_line": "10 is ___ times as many as 3. 10 is ___ times as many as 5.",
-       "picture": false,
-       "image": null,
+       "read_aloud": "Say: \"Mia has 8 stickers. Leo has 5 times as many. Shade the bars. Write the equation.\" Point to the picture. Read the answer line: \"l = blank × blank = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "l = ___ × ___ = ___",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-post-6.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
         "week": "W10",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 6",
+        "helper": "cmp_bars"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "5": "3",
-        "6": "5",
-        "30": "10"
+        "3": "5",
+        "7": "8",
+        "21": "40"
        }
       },
       {

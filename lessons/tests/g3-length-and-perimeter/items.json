@@ -438,11 +438,11 @@
        "prompt": "Read the mass.",
        "kind": "measure",
        "choices": [],
-       "answer": "100 g",
-       "answer_full": "100 g",
+       "answer": "350 g",
+       "answer_full": "350 g",
        "accept": [
-        "100 g",
-        "100"
+        "350 g",
+        "350"
        ],
        "points": 1,
        "read_aloud": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
@@ -454,12 +454,13 @@
         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
         "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
         "week": "W22",
-        "problem": "You Do 1",
+        "problem": "Exit ticket 1",
         "helper": "dial"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "200": "100"
+        "450": "350",
+        "500": "400"
        }
       },
       {
@@ -707,11 +708,11 @@
        "prompt": "Read the mass.",
        "kind": "measure",
        "choices": [],
-       "answer": "300 g",
-       "answer_full": "300 g",
+       "answer": "650 g",
+       "answer_full": "650 g",
        "accept": [
-        "300 g",
-        "300"
+        "650 g",
+        "650"
        ],
        "points": 1,
        "read_aloud": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
@@ -723,12 +724,13 @@
         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
         "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
         "week": "W22",
-        "problem": "You Do 1",
+        "problem": "Exit ticket 1",
         "helper": "dial"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "200": "300"
+        "450": "650",
+        "500": "700"
        }
       },
       {
@@ -1123,11 +1125,11 @@
        "prompt": "Read the mass.",
        "kind": "measure",
        "choices": [],
-       "answer": "100 g",
-       "answer_full": "100 g",
+       "answer": "350 g",
+       "answer_full": "350 g",
        "accept": [
-        "100 g",
-        "100"
+        "350 g",
+        "350"
        ],
        "points": 1,
        "read_aloud": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
@@ -1139,12 +1141,13 @@
         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
         "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
         "week": "W22",
-        "problem": "You Do 1",
+        "problem": "Exit ticket 1",
         "helper": "dial"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "200": "100"
+        "450": "350",
+        "500": "400"
        }
       },
       {
@@ -1397,11 +1400,11 @@
        "prompt": "Read the mass.",
        "kind": "measure",
        "choices": [],
-       "answer": "300 g",
-       "answer_full": "300 g",
+       "answer": "650 g",
+       "answer_full": "650 g",
        "accept": [
-        "300 g",
-        "300"
+        "650 g",
+        "650"
        ],
        "points": 1,
        "read_aloud": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
@@ -1413,12 +1416,13 @@
         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
         "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
         "week": "W22",
-        "problem": "You Do 1",
+        "problem": "Exit ticket 1",
         "helper": "dial"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "200": "300"
+        "450": "650",
+        "500": "700"
        }
       },
       {
@@ -1813,11 +1817,11 @@
        "prompt": "Read the mass.",
        "kind": "measure",
        "choices": [],
-       "answer": "100 g",
-       "answer_full": "100 g",
+       "answer": "350 g",
+       "answer_full": "350 g",
        "accept": [
-        "100 g",
-        "100"
+        "350 g",
+        "350"
        ],
        "points": 1,
        "read_aloud": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
@@ -1829,12 +1833,13 @@
         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
         "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
         "week": "W23",
-        "problem": "You Do 1",
+        "problem": "Exit ticket 1",
         "helper": "dial"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "200": "100"
+        "450": "350",
+        "500": "400"
        }
       },
       {
@@ -2087,11 +2092,11 @@
        "prompt": "Read the mass.",
        "kind": "measure",
        "choices": [],
-       "answer": "300 g",
-       "answer_full": "300 g",
+       "answer": "650 g",
+       "answer_full": "650 g",
        "accept": [
-        "300 g",
-        "300"
+        "650 g",
+        "650"
        ],
        "points": 1,
        "read_aloud": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
@@ -2103,12 +2108,13 @@
         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
         "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
         "week": "W23",
-        "problem": "You Do 1",
+        "problem": "Exit ticket 1",
         "helper": "dial"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "200": "300"
+        "450": "650",
+        "500": "700"
        }
       },
       {

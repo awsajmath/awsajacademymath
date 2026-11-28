@@ -8,8 +8,8 @@ Built by `lessons/_kit/render_unit_test.py` (Tim, 28 Nov: one lesson-focused tes
 |---|---|---|---|---|---|
 | G2 | 10 | 60 | 398 | 202 (50%) | 0 |
 | G3 | 11 | 62 | 394 | 134 (34%) | 0 |
-| G4 | 13 | 74 | 496 | 210 (42%) | 0 |
-| G5 | 14 | 76 | 460 | 240 (52%) | 0 |
+| G4 | 13 | 74 | 496 | 208 (41%) | 0 |
+| G5 | 14 | 76 | 460 | 236 (51%) | 0 |
 
 No test (no lessons of their own on the calendar): PK.CC.1 Match, Sort & Compare, PK.G.1 Compare Size, Mass & Capacity; Patterns, PK.CC.2 Numbers 1, 2 & 3, PK.G.2 Circles & Triangles; Position, PK.CC.3 Numbers 4 & 5, PK.G.3 Shapes with 4 Sides; Day & Night, PK.CC.4 Numbers 0 to 5, PK.MD.1 Mass & Capacity, PK.CC.5 Numbers 6, 7 & 8; Doubles, PK.MD.2 Length, Height & Time, PK.CC.6 Numbers 9 & 10; Bonds to 10, PK.G.4 3-D Shapes & Patterns, PK.CC.7 Numbers Beyond 10 (to 20 & Beyond), PK.OA.1 Addition & Subtraction, PK.G.5 Compose & Decompose Shapes, PK.CC.8 Sharing & Grouping; Doubles, PK.G.6 Patterns, Position & Maps, PK.G.7 Consolidation: Patterns & Relationships, K.CC.1 Place Value within 10, K.CC.2 Place Value within 20, K.OA.3 Multiplication and Division, K.OA.1 Addition and Subtraction within 10, K.OA.2 Addition and Subtraction within 20, K.NBT.1 Place Value within 50, K.NBT.2 Place Value within 100, K.MD.1 Length and Height, K.MD.2 Mass and Volume, K.G.3 Position and Direction, K.G.1 Shape, K.G.2 Fractions, K.MD.3 Money, K.MD.4 Time, G1.OA.1 Addition and Subtraction, G1.NBT.1 Place Value, G1.G.1 Shape, G1.G.2 Fractions, G1.G.3 Position and Direction, G1.MD.2 Length and Height, G1.MD.3 Mass, Capacity and Temperature, G1.MD.4 Time, G1.MD.5 Statistics, G1.MD.1 Money, G1.OA.2 Multiplication and Division, G2.MD.2 Mass and Capacity, G2.NF.1 Fractions B, G3.G.2 Position and Direction, G4.NBT.5 Negative Numbers.
 
@@ -780,7 +780,7 @@ No test (no lessons of their own on the calendar): PK.CC.1 Match, Sort & Compare
 | Calculate the perimeter of rectilinear shapes | `G3_Calculate_the_perimeter_of_rectilinear_shapes` | W21 | 3.MD.D.8 | 5 (3.MD.D.8; Exit ticket 2; numbers changed) | 5 (Exit ticket 2) |
 | Perimeter of regular polygons | `G3_Perimeter_of_regular_polygons` | W21 | 3.MD.D.8 | sampled | sampled |
 | Perimeter of polygons | `G3_Perimeter_of_polygons` | W22 | 3.MD.D.8 | 6 (3.MD.D.8; Exit ticket 1; numbers changed) | 6 (Exit ticket 1) |
-| Measure and estimate mass and liquid volume (g, kg, ml, l) | `G3_Measure_and_estimate_mass_and_liquid_volume` | W22 | 3.MD.A.2 | 7 (3.MD.A.2; You Do 1; numbers changed) | 7 (You Do 1) |
+| Measure and estimate mass and liquid volume (g, kg, ml, l) | `G3_Measure_and_estimate_mass_and_liquid_volume` | W22 | 3.MD.A.2 | 7 (3.MD.A.2; Exit ticket 1; numbers changed) | 7 (Exit ticket 1) |
 | Measure to the half and quarter inch | `G3_Measure_to_the_half_and_quarter_inch` | W27 | 3.MD.B.4 | 8 (3.MD.B.4; Exit ticket 1; as in the lesson, no number to change) | 8 (Exit ticket 2) |
 | Build a line plot from inch measurements | `G3_Build_a_line_plot_from_inch_measurements` | W28 | 3.MD.B.4 | sampled | sampled |
 
@@ -794,7 +794,7 @@ No test (no lessons of their own on the calendar): PK.CC.1 Match, Sort & Compare
 | Perimeter on a grid | `G3_Perimeter_on_a_grid` | W21 | 3.MD.D.8 | 4 (3.MD.D.8; You Do 3; numbers changed) | 4 (You Do 3) |
 | Perimeter of a rectangle | `G3_Perimeter_of_a_rectangle` | W22 | 3.MD.D.8 | 5 (3.MD.D.8; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
 | Calculate the perimeter of rectilinear shapes | `G3_Calculate_the_perimeter_of_rectilinear_shapes` | W22 | 3.MD.D.8 | 6 (3.MD.D.8; Exit ticket 2; numbers changed) | 6 (Exit ticket 2) |
-| Measure and estimate mass and liquid volume (g, kg, ml, l) | `G3_Measure_and_estimate_mass_and_liquid_volume` | W22 | 3.MD.A.2 | 7 (3.MD.A.2; You Do 1; numbers changed) | 7 (You Do 1) |
+| Measure and estimate mass and liquid volume (g, kg, ml, l) | `G3_Measure_and_estimate_mass_and_liquid_volume` | W22 | 3.MD.A.2 | 7 (3.MD.A.2; Exit ticket 1; numbers changed) | 7 (Exit ticket 1) |
 | Measure to the half and quarter inch | `G3_Measure_to_the_half_and_quarter_inch` | W28 | 3.MD.B.4 | 8 (3.MD.B.4; Exit ticket 1; as in the lesson, no number to change) | 8 (Exit ticket 2) |
 | Build a line plot from inch measurements | `G3_Build_a_line_plot_from_inch_measurements` | W28 | 3.MD.B.4 | sampled | sampled |
 
@@ -808,7 +808,7 @@ No test (no lessons of their own on the calendar): PK.CC.1 Match, Sort & Compare
 | Perimeter on a grid | `G3_Perimeter_on_a_grid` | W21 | 3.MD.D.8 | 4 (3.MD.D.8; You Do 3; numbers changed) | 4 (You Do 3) |
 | Perimeter of a rectangle | `G3_Perimeter_of_a_rectangle` | W22 | 3.MD.D.8 | 5 (3.MD.D.8; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
 | Calculate the perimeter of rectilinear shapes | `G3_Calculate_the_perimeter_of_rectilinear_shapes` | W22 | 3.MD.D.8 | 6 (3.MD.D.8; Exit ticket 2; numbers changed) | 6 (Exit ticket 2) |
-| Measure and estimate mass and liquid volume (g, kg, ml, l) | `G3_Measure_and_estimate_mass_and_liquid_volume` | W23 | 3.MD.A.2 | 7 (3.MD.A.2; You Do 1; numbers changed) | 7 (You Do 1) |
+| Measure and estimate mass and liquid volume (g, kg, ml, l) | `G3_Measure_and_estimate_mass_and_liquid_volume` | W23 | 3.MD.A.2 | 7 (3.MD.A.2; Exit ticket 1; numbers changed) | 7 (Exit ticket 1) |
 | Measure to the half and quarter inch | `G3_Measure_to_the_half_and_quarter_inch` | W28 | 3.MD.B.4 | 8 (3.MD.B.4; Exit ticket 1; as in the lesson, no number to change) | 8 (Exit ticket 2) |
 | Build a line plot from inch measurements | `G3_Build_a_line_plot_from_inch_measurements` | W28 | 3.MD.B.4 | sampled | sampled |
 
@@ -936,9 +936,9 @@ No test (no lessons of their own on the calendar): PK.CC.1 Match, Sort & Compare
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Numbers to 10,000 | `G4_Numbers_to_10000` | W01 | 4.NBT.A.2 | sampled | sampled |
+| Numbers to 10,000 | `G4_Numbers_to_10000` | W01 | 4.NBT.A.2 | 1 (4.NBT.A.2; Exit ticket 1; numbers changed) | 1 (Exit ticket 1) |
 | Numbers to 100,000 | `G4_Numbers_to_100000` | W01 | 4.NBT.A.2 | sampled | sampled |
-| Numbers to 1,000,000 | `G4_Numbers_to_1000000` | W01 | 4.NBT.A.2 | 1 (4.NBT.A.2; You Do 6; numbers changed) | 1 (You Do 6) |
+| Numbers to 1,000,000 | `G4_Numbers_to_1000000` | W01 | 4.NBT.A.2 | sampled | sampled |
 | Read and write numbers to 1,000,000 | `G4_Read_and_write_numbers_to_1000000` | W01 | 4.NBT.A.2 | sampled | sampled |
 | Powers of 10 | `G4_Powers_of_10` | W01 | 4.NBT.A.1, 5.NBT.A.2 | sampled | sampled |
 | 10 / 100 / 1,000 / 10,000 / 100,000 more or less | `G4_10_100_1000_10000_100000_more_or_less` | W02 | 4.NBT.A.1 | 2 (4.NBT.A.1; Exit ticket 1; numbers changed) | 2 (Exit ticket 1) |
@@ -956,9 +956,9 @@ No test (no lessons of their own on the calendar): PK.CC.1 Match, Sort & Compare
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Numbers to 10,000 | `G4_Numbers_to_10000` | W01 | 4.NBT.A.2 | sampled | sampled |
+| Numbers to 10,000 | `G4_Numbers_to_10000` | W01 | 4.NBT.A.2 | 1 (4.NBT.A.2; Exit ticket 1; numbers changed) | 1 (Exit ticket 1) |
 | Numbers to 100,000 | `G4_Numbers_to_100000` | W01 | 4.NBT.A.2 | sampled | sampled |
-| Numbers to 1,000,000 | `G4_Numbers_to_1000000` | W01 | 4.NBT.A.2 | 1 (4.NBT.A.2; You Do 6; numbers changed) | 1 (You Do 6) |
+| Numbers to 1,000,000 | `G4_Numbers_to_1000000` | W01 | 4.NBT.A.2 | sampled | sampled |
 | Read and write numbers to 1,000,000 | `G4_Read_and_write_numbers_to_1000000` | W01 | 4.NBT.A.2 | sampled | sampled |
 | Powers of 10 | `G4_Powers_of_10` | W02 | 4.NBT.A.1, 5.NBT.A.2 | sampled | sampled |
 | 10 / 100 / 1,000 / 10,000 / 100,000 more or less | `G4_10_100_1000_10000_100000_more_or_less` | W02 | 4.NBT.A.1 | 2 (4.NBT.A.1; Exit ticket 1; numbers changed) | 2 (Exit ticket 1) |
@@ -979,8 +979,8 @@ No test (no lessons of their own on the calendar): PK.CC.1 Match, Sort & Compare
 | Numbers to 10,000 | `G4_Numbers_to_10000` | W01 | 4.NBT.A.2 | 1 (4.NBT.A.2; Exit ticket 1; numbers changed) | 1 (Exit ticket 1) |
 | Numbers to 100,000 | `G4_Numbers_to_100000` | W01 | 4.NBT.A.2 | sampled | sampled |
 | Numbers to 1,000,000 | `G4_Numbers_to_1000000` | W01 | 4.NBT.A.2 | sampled | sampled |
-| Powers of 10 | `G4_Powers_of_10` | W02 | 4.NBT.A.1, 5.NBT.A.2 | 2 (4.NBT.A.1; You Do 1; numbers changed) | 2 (You Do 1) |
-| 10 / 100 / 1,000 / 10,000 / 100,000 more or less | `G4_10_100_1000_10000_100000_more_or_less` | W02 | 4.NBT.A.1 | sampled | sampled |
+| Powers of 10 | `G4_Powers_of_10` | W02 | 4.NBT.A.1, 5.NBT.A.2 | sampled | sampled |
+| 10 / 100 / 1,000 / 10,000 / 100,000 more or less | `G4_10_100_1000_10000_100000_more_or_less` | W02 | 4.NBT.A.1 | 2 (4.NBT.A.1; Exit ticket 1; numbers changed) | 2 (Exit ticket 1) |
 | Partition numbers to 1,000,000 | `G4_Partition_numbers_to_1000000` | W02 | 4.NBT.A.2 | 3 (4.NBT.A.2; Exit ticket 2; numbers changed) | 3 (Exit ticket 2) |
 | Number line to 1,000,000 | `G4_Number_line_to_1000000` | W02 | 4.NBT.A.2 | 4 (4.NBT.A.2; Exit ticket 1; numbers changed) | 4 (Exit ticket 1) |
 | Compare and order numbers to 1,000,000 | `G4_Compare_and_order_numbers_to_1000000` | W03 | 4.NBT.A.2 | 5 (4.NBT.A.2; Exit ticket 2; numbers changed) | 5 (Exit ticket 2) |
@@ -1096,7 +1096,7 @@ No test (no lessons of their own on the calendar): PK.CC.1 Match, Sort & Compare
 | Follow a given rule to extend a number pattern | `G4_Follow_a_given_rule_to_extend_a_number_pattern` | W09 | 4.OA.C.5 | 4 (4.OA.C.5; Exit ticket 2; numbers changed) | 4 (Exit ticket 2) |
 | Find emergent features (e.g., units digit cycle) | `G4_Find_emergent_features` | W09 | 4.OA.C.5 | 5 (4.OA.C.5; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
 | Extend growing shape patterns | `G4_Extend_growing_shape_patterns` | W10 | 4.OA.C.5 | sampled | sampled |
-| Multiplicative comparison: times as many | `G4_Multiplicative_comparison_times_as_many` | W10 | 4.OA.A.1 | 6 (4.OA.A.1; Exit ticket 1; numbers changed) | 6 (Exit ticket 1) |
+| Multiplicative comparison: times as many | `G4_Multiplicative_comparison_times_as_many` | W10 | 4.OA.A.1 | 6 (4.OA.A.1; You Do 6; numbers changed) | 6 (You Do 6) |
 | Multiplicative comparison word problems: how many times as many? (unknown multiplier) | `G4_Multiplicative_comparison_word_problems` | W10 | 4.OA.A.2 | 7 (4.OA.A.2; You Do 1; numbers changed) | 7 (You Do 1) |
 | Multi-step word problems: divide and interpret the remainder | `G4_Divide_and_interpret_the_remainder` | W11 | 4.OA.A.3, 5.NBT.B.6 | 8 (4.OA.A.3; You Do 1; as in the lesson, no number to change) | 8 (You Do 2) |
 
@@ -1113,7 +1113,7 @@ No test (no lessons of their own on the calendar): PK.CC.1 Match, Sort & Compare
 | Follow a given rule to extend a number pattern | `G4_Follow_a_given_rule_to_extend_a_number_pattern` | W09 | 4.OA.C.5 | 4 (4.OA.C.5; Exit ticket 2; numbers changed) | 4 (Exit ticket 2) |
 | Find emergent features (e.g., units digit cycle) | `G4_Find_emergent_features` | W09 | 4.OA.C.5 | 5 (4.OA.C.5; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
 | Extend growing shape patterns | `G4_Extend_growing_shape_patterns` | W10 | 4.OA.C.5 | sampled | sampled |
-| Multiplicative comparison: times as many | `G4_Multiplicative_comparison_times_as_many` | W10 | 4.OA.A.1 | 6 (4.OA.A.1; Exit ticket 1; numbers changed) | 6 (Exit ticket 1) |
+| Multiplicative comparison: times as many | `G4_Multiplicative_comparison_times_as_many` | W10 | 4.OA.A.1 | 6 (4.OA.A.1; You Do 6; numbers changed) | 6 (You Do 6) |
 | Multiplicative comparison word problems: how many times as many? (unknown multiplier) | `G4_Multiplicative_comparison_word_problems` | W10 | 4.OA.A.2 | 7 (4.OA.A.2; You Do 1; numbers changed) | 7 (You Do 1) |
 | Multi-step word problems: divide and interpret the remainder | `G4_Divide_and_interpret_the_remainder` | W11 | 4.OA.A.3, 5.NBT.B.6 | 8 (4.OA.A.3; You Do 1; as in the lesson, no number to change) | 8 (You Do 2) |
 
@@ -1129,7 +1129,7 @@ No test (no lessons of their own on the calendar): PK.CC.1 Match, Sort & Compare
 | Follow a given rule to extend a number pattern | `G4_Follow_a_given_rule_to_extend_a_number_pattern` | W09 | 4.OA.C.5 | 4 (4.OA.C.5; Exit ticket 2; numbers changed) | 4 (Exit ticket 2) |
 | Find emergent features (e.g., units digit cycle) | `G4_Find_emergent_features` | W09 | 4.OA.C.5 | 5 (4.OA.C.5; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
 | Extend growing shape patterns | `G4_Extend_growing_shape_patterns` | W09 | 4.OA.C.5 | sampled | sampled |
-| Multiplicative comparison: times as many | `G4_Multiplicative_comparison_times_as_many` | W10 | 4.OA.A.1 | 6 (4.OA.A.1; Exit ticket 1; numbers changed) | 6 (Exit ticket 1) |
+| Multiplicative comparison: times as many | `G4_Multiplicative_comparison_times_as_many` | W10 | 4.OA.A.1 | 6 (4.OA.A.1; You Do 6; numbers changed) | 6 (You Do 6) |
 | Multiplicative comparison word problems: how many times as many? (unknown multiplier) | `G4_Multiplicative_comparison_word_problems` | W10 | 4.OA.A.2 | 7 (4.OA.A.2; You Do 1; numbers changed) | 7 (You Do 1) |
 | Multi-step word problems: divide and interpret the remainder | `G4_Divide_and_interpret_the_remainder` | W11 | 4.OA.A.3, 5.NBT.B.6 | 8 (4.OA.A.3; You Do 1; as in the lesson, no number to change) | 8 (You Do 2) |
 
@@ -1474,13 +1474,13 @@ No test (no lessons of their own on the calendar): PK.CC.1 Match, Sort & Compare
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 1 | 1 | 3 / 3 | 6 of 6 | W32 | 0 FAIL, 6 WARN |
+| Standard pacing | 1 | 1 | 3 / 3 | 4 of 6 | W32 | 0 FAIL, 8 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Estimate capacity | `G4_Estimate_capacity` | W32 | 3.MD.A.2 | 1 (3.MD.A.2; You Do 1; numbers changed); 2 (3.MD.A.2; You Do 2; numbers changed); 3 (3.MD.A.2; Exit ticket 1; numbers changed) | 1 (You Do 1); 2 (You Do 2); 3 (Exit ticket 1) |
+| Estimate capacity | `G4_Estimate_capacity` | W32 | 3.MD.A.2 | 1 (3.MD.A.2; You Do 1; numbers changed); 2 (3.MD.A.2; You Do 2; numbers changed); 3 (3.MD.A.2; Exit ticket 2; as in the lesson, no number to change) | 1 (You Do 1); 2 (You Do 2); 3 (Exit ticket 1) |
 
 - WARN ccss: G4.MD.4 Standard pre 1: 3.MD.A.2 is below G4 (the lesson has no G4 code)
 - WARN ccss: G4.MD.4 Standard pre 2: 3.MD.A.2 is below G4 (the lesson has no G4 code)
@@ -1608,8 +1608,8 @@ No test (no lessons of their own on the calendar): PK.CC.1 Match, Sort & Compare
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 14 | 8 | 8 / 8 | 14 of 16 | W09 | 0 FAIL, 8 WARN |
-| Priority pacing | 14 | 8 | 8 / 8 | 14 of 16 | W09 | 0 FAIL, 8 WARN |
+| Standard pacing | 14 | 8 | 8 / 8 | 12 of 16 | W09 | 0 FAIL, 10 WARN |
+| Priority pacing | 14 | 8 | 8 / 8 | 12 of 16 | W09 | 0 FAIL, 10 WARN |
 | Essential pacing | 12 | 8 | 8 / 8 | 14 of 16 | W09 | 0 FAIL, 6 WARN |
 
 ### Standard pacing
@@ -1620,7 +1620,7 @@ No test (no lessons of their own on the calendar): PK.CC.1 Match, Sort & Compare
 | Place value - integers and decimals | `G5_Place_value_integers_and_decimals` | W05 | 5.NBT.A.1, 5.NBT.A.3 | 2 (5.NBT.A.1, 5.NBT.A.3; You Do 1; as in the lesson, no number to change) | 2 (Exit ticket 1) |
 | Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left | `G5_Compare_digit_values` | W06 | 5.NBT.A.1 | sampled | sampled |
 | Read and write decimals to thousandths in word form and expanded form | `G5_Read_write_decimals_thousandths` | W06 | 5.NBT.A.3.A | 3 (5.NBT.A.3.A; You Do 1; numbers changed) | 3 (You Do 1) |
-| Round decimals | `G5_Round_decimals` | W06 | 5.NBT.A.4 | 4 (5.NBT.A.4; You Do 2; numbers changed) | 4 (You Do 2) |
+| Round decimals | `G5_Round_decimals` | W06 | 5.NBT.A.4 | 4 (5.NBT.A.4; You Do 1; as in the lesson, no number to change) | 4 (You Do 2) |
 | Add and subtract decimals | `G5_Add_and_subtract_decimals` | W07 | 5.NBT.B.7 | sampled | sampled |
 | Multiply by 10, 100 and 1,000 | `G5_Multiply_by_10_100_and_1000` | W07 | 5.NBT.A.2 | 5 (5.NBT.A.2; You Do 1; numbers changed) | 5 (You Do 1) |
 | Divide by 10, 100 and 1,000 | `G5_Divide_by_10_100_and_1000` | W07 | 5.NBT.A.2, 5.NBT.B.7 | 6 (5.NBT.A.2, 5.NBT.B.7; You Do 1; numbers changed) | 6 (You Do 1) |
@@ -1639,7 +1639,7 @@ No test (no lessons of their own on the calendar): PK.CC.1 Match, Sort & Compare
 | Place value - integers and decimals | `G5_Place_value_integers_and_decimals` | W06 | 5.NBT.A.1, 5.NBT.A.3 | 2 (5.NBT.A.1, 5.NBT.A.3; You Do 1; as in the lesson, no number to change) | 2 (Exit ticket 1) |
 | Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left | `G5_Compare_digit_values` | W06 | 5.NBT.A.1 | sampled | sampled |
 | Read and write decimals to thousandths in word form and expanded form | `G5_Read_write_decimals_thousandths` | W06 | 5.NBT.A.3.A | 3 (5.NBT.A.3.A; You Do 1; numbers changed) | 3 (You Do 1) |
-| Round decimals | `G5_Round_decimals` | W07 | 5.NBT.A.4 | 4 (5.NBT.A.4; You Do 2; numbers changed) | 4 (You Do 2) |
+| Round decimals | `G5_Round_decimals` | W07 | 5.NBT.A.4 | 4 (5.NBT.A.4; You Do 1; as in the lesson, no number to change) | 4 (You Do 2) |
 | Add and subtract decimals | `G5_Add_and_subtract_decimals` | W07 | 5.NBT.B.7 | sampled | sampled |
 | Multiply by 10, 100 and 1,000 | `G5_Multiply_by_10_100_and_1000` | W07 | 5.NBT.A.2 | 5 (5.NBT.A.2; You Do 1; numbers changed) | 5 (You Do 1) |
 | Divide by 10, 100 and 1,000 | `G5_Divide_by_10_100_and_1000` | W08 | 5.NBT.A.2, 5.NBT.B.7 | 6 (5.NBT.A.2, 5.NBT.B.7; You Do 1; numbers changed) | 6 (You Do 1) |
