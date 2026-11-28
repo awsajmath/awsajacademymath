@@ -1,0 +1,1906 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "G5.G.1",
+ "name": "Shape",
+ "grade": "G5",
+ "strand": "Geometry",
+ "slug": "g5-shape",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W29",
+   "lessons": [
+    {
+     "id": "G5_Measure_and_classify_angles",
+     "title": "Measure and classify angles",
+     "week": "W25",
+     "codes": [
+      "4.MD.C.5",
+      "4.MD.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_Calculate_angles",
+     "title": "Calculate angles",
+     "week": "W26",
+     "codes": [
+      "4.MD.C.7"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_Draw_shapes_accurately",
+     "title": "Draw shapes accurately",
+     "week": "W28",
+     "codes": [
+      "4.G.A.1",
+      "4.MD.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+     "title": "Classify two-dimensional figures in a hierarchy",
+     "week": "W29",
+     "codes": [
+      "5.G.B.3",
+      "5.G.B.4"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 26,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Standard pre 1",
+      "rule": "ccss",
+      "msg": "4.MD.C.5 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Standard pre 1",
+      "rule": "ccss",
+      "msg": "4.MD.C.6 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Standard pre 2",
+      "rule": "ccss",
+      "msg": "4.MD.C.5 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Standard pre 2",
+      "rule": "ccss",
+      "msg": "4.MD.C.6 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Standard pre 3",
+      "rule": "ccss",
+      "msg": "4.MD.C.7 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Standard pre 4",
+      "rule": "ccss",
+      "msg": "4.MD.C.7 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Standard pre 5",
+      "rule": "ccss",
+      "msg": "4.G.A.1 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Standard pre 5",
+      "rule": "ccss",
+      "msg": "4.MD.C.6 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Standard pre 6",
+      "rule": "ccss",
+      "msg": "4.G.A.1 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Standard pre 6",
+      "rule": "ccss",
+      "msg": "4.MD.C.6 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Standard pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G5_Draw_shapes_accurately as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Standard pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Standard pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Standard post 1",
+      "rule": "ccss",
+      "msg": "4.MD.C.5 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Standard post 1",
+      "rule": "ccss",
+      "msg": "4.MD.C.6 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Standard post 2",
+      "rule": "ccss",
+      "msg": "4.MD.C.5 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Standard post 2",
+      "rule": "ccss",
+      "msg": "4.MD.C.6 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Standard post 3",
+      "rule": "ccss",
+      "msg": "4.MD.C.7 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Standard post 4",
+      "rule": "ccss",
+      "msg": "4.MD.C.7 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Standard post 5",
+      "rule": "ccss",
+      "msg": "4.G.A.1 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Standard post 5",
+      "rule": "ccss",
+      "msg": "4.MD.C.6 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Standard post 6",
+      "rule": "ccss",
+      "msg": "4.G.A.1 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Standard post 6",
+      "rule": "ccss",
+      "msg": "4.MD.C.6 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Standard post 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G5_Draw_shapes_accurately as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Standard post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Standard post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g5-shape/standard-pre.pdf",
+     "key": "g5-shape/standard-pre-key.pdf",
+     "pages": 3,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "G5_G_1-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "4.MD.C.5",
+        "4.MD.C.6"
+       ],
+       "prompt": "Measure the angle.",
+       "kind": "number",
+       "choices": [],
+       "answer": "50",
+       "answer_full": "50",
+       "accept": [
+        "50"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Measure_and_classify_angles",
+        "title": "Measure and classify angles",
+        "url": "/lessons/g5-measure-and-classify-angles/",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "big_pic"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "5",
+        "40": "50"
+       },
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-pre-1.png"
+      },
+      {
+       "id": "G5_G_1-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "4.MD.C.5",
+        "4.MD.C.6"
+       ],
+       "prompt": "Measure the angle.",
+       "kind": "number",
+       "choices": [],
+       "answer": "40",
+       "answer_full": "40",
+       "accept": [
+        "40"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Measure_and_classify_angles",
+        "title": "Measure and classify angles",
+        "url": "/lessons/g5-measure-and-classify-angles/",
+        "week": "W25",
+        "problem": "You Do 2",
+        "helper": "big_pic"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "60": "40"
+       },
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-pre-2.png"
+      },
+      {
+       "id": "G5_G_1-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "4.MD.C.7"
+       ],
+       "prompt": "Find a.",
+       "kind": "text",
+       "choices": [],
+       "answer": "a = 180° − 38° = 142°",
+       "answer_full": "a = 180° − 38° = 142°",
+       "accept": [
+        "a = 180° − 38° = 142°"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Calculate_angles",
+        "title": "Calculate angles",
+        "url": "/lessons/g5-calculate-angles/",
+        "week": "W26",
+        "problem": "Exit ticket 1",
+        "helper": "on_line"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "58": "38",
+        "122": "142"
+       },
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-pre-3.png"
+      },
+      {
+       "id": "G5_G_1-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "4.MD.C.7"
+       ],
+       "prompt": "Find a.",
+       "kind": "text",
+       "choices": [],
+       "answer": "170 + 105 = 275; a = 360° − 275° = 85°",
+       "answer_full": "170 + 105 = 275; a = 360° − 275° = 85°",
+       "accept": [
+        "170 + 105 = 275; a = 360° − 275° = 85°",
+        "170 + 105 = 275, a = 360° − 275° = 85°"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Calculate_angles",
+        "title": "Calculate angles",
+        "url": "/lessons/g5-calculate-angles/",
+        "week": "W26",
+        "problem": "Exit ticket 2",
+        "helper": "at_point"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "115": "105",
+        "150": "170",
+        "265": "275",
+        "95": "85"
+       },
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-pre-4.png"
+      },
+      {
+       "id": "G5_G_1-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "4.G.A.1",
+        "4.MD.C.6"
+       ],
+       "prompt": "Draw a line 9 cm long. Draw an angle of 90° at one end.",
+       "kind": "text",
+       "choices": [],
+       "answer": "A 9 cm line with a 90° angle at one end",
+       "answer_full": "A 9 cm line with a 90° angle at one end.",
+       "accept": [
+        "A 9 cm line with a 90° angle at one end",
+        "a 9 cm line with a 90° angle at one end"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Draw a line 9 cm long. Draw an angle of 90° at one end.\" Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "source_lesson": {
+        "id": "G5_Draw_shapes_accurately",
+        "title": "Draw shapes accurately",
+        "url": "/lessons/g5-draw-shapes-accurately/",
+        "week": "W28",
+        "problem": "You Do 3",
+        "helper": "Constant"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "9",
+        "70": "90"
+       },
+       "image": null
+      },
+      {
+       "id": "G5_G_1-standard-pre-6",
+       "n": 6,
+       "ccss": [
+        "4.G.A.1",
+        "4.MD.C.6"
+       ],
+       "prompt": "Draw a triangle. The base is 5 cm. The angles at the base are 45° and 70°.",
+       "kind": "number",
+       "choices": [],
+       "answer": "65",
+       "answer_full": "65",
+       "accept": [
+        "65"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Draw a triangle. The base is 5 cm. The angles at the base are 45° and 70°.\" Read the answer line: \"The 3rd angle is blank °.\". Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "source_lesson": {
+        "id": "G5_Draw_shapes_accurately",
+        "title": "Draw shapes accurately",
+        "url": "/lessons/g5-draw-shapes-accurately/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "image": null
+      },
+      {
+       "id": "G5_G_1-standard-pre-7",
+       "n": 7,
+       "ccss": [
+        "5.G.B.3",
+        "5.G.B.4"
+       ],
+       "prompt": "Circle True or False. All squares are rhombuses.",
+       "kind": "text",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "answer": "True: a square has 4 equal sides",
+       "answer_full": "True: a square has 4 equal sides.",
+       "accept": [
+        "True: a square has 4 equal sides",
+        "true: a square has 4 equal sides"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Circle True or False. All squares are rhombuses.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+        "title": "Classify two-dimensional figures in a hierarchy",
+        "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
+        "week": "W29",
+        "problem": "Exit ticket 2",
+        "helper": "quads_row"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-pre-7.png"
+      },
+      {
+       "id": "G5_G_1-standard-pre-8",
+       "n": 8,
+       "ccss": [
+        "5.G.B.3",
+        "5.G.B.4"
+       ],
+       "prompt": "Circle every name for this rhombus.",
+       "kind": "text",
+       "choices": [
+        "quadrilateral",
+        "parallelogram",
+        "rectangle",
+        "rhombus",
+        "square"
+       ],
+       "answer": "quadrilateral, parallelogram, rhombus",
+       "answer_full": "quadrilateral, parallelogram, rhombus",
+       "accept": [
+        "quadrilateral, parallelogram, rhombus"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+        "title": "Classify two-dimensional figures in a hierarchy",
+        "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "quad"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-pre-8.png"
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g5-shape/standard-post.pdf",
+     "key": "g5-shape/standard-post-key.pdf",
+     "pages": 3,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "G5_G_1-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "4.MD.C.5",
+        "4.MD.C.6"
+       ],
+       "prompt": "Measure the angle.",
+       "kind": "number",
+       "choices": [],
+       "answer": "60",
+       "answer_full": "60",
+       "accept": [
+        "60"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Measure_and_classify_angles",
+        "title": "Measure and classify angles",
+        "url": "/lessons/g5-measure-and-classify-angles/",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "big_pic"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "6",
+        "40": "60"
+       },
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-post-1.png"
+      },
+      {
+       "id": "G5_G_1-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "4.MD.C.5",
+        "4.MD.C.6"
+       ],
+       "prompt": "Measure the angle.",
+       "kind": "number",
+       "choices": [],
+       "answer": "80",
+       "answer_full": "80",
+       "accept": [
+        "80"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Measure_and_classify_angles",
+        "title": "Measure and classify angles",
+        "url": "/lessons/g5-measure-and-classify-angles/",
+        "week": "W25",
+        "problem": "You Do 2",
+        "helper": "big_pic"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "60": "80"
+       },
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-post-2.png"
+      },
+      {
+       "id": "G5_G_1-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "4.MD.C.7"
+       ],
+       "prompt": "Find a.",
+       "kind": "text",
+       "choices": [],
+       "answer": "a = 180° − 28° = 152°",
+       "answer_full": "a = 180° − 28° = 152°",
+       "accept": [
+        "a = 180° − 28° = 152°"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Calculate_angles",
+        "title": "Calculate angles",
+        "url": "/lessons/g5-calculate-angles/",
+        "week": "W26",
+        "problem": "Exit ticket 1",
+        "helper": "on_line"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "58": "28",
+        "122": "152"
+       },
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-post-3.png"
+      },
+      {
+       "id": "G5_G_1-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "4.MD.C.7"
+       ],
+       "prompt": "Find a.",
+       "kind": "text",
+       "choices": [],
+       "answer": "180 + 105 = 285; a = 360° − 285° = 75°",
+       "answer_full": "180 + 105 = 285; a = 360° − 285° = 75°",
+       "accept": [
+        "180 + 105 = 285; a = 360° − 285° = 75°",
+        "180 + 105 = 285, a = 360° − 285° = 75°"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Calculate_angles",
+        "title": "Calculate angles",
+        "url": "/lessons/g5-calculate-angles/",
+        "week": "W26",
+        "problem": "Exit ticket 2",
+        "helper": "at_point"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "115": "105",
+        "150": "180",
+        "265": "285",
+        "95": "75"
+       },
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-post-4.png"
+      },
+      {
+       "id": "G5_G_1-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "4.G.A.1",
+        "4.MD.C.6"
+       ],
+       "prompt": "Draw a line 8 cm long. Draw an angle of 80° at one end.",
+       "kind": "text",
+       "choices": [],
+       "answer": "A 8 cm line with a 80° angle at one end",
+       "answer_full": "A 8 cm line with a 80° angle at one end.",
+       "accept": [
+        "A 8 cm line with a 80° angle at one end",
+        "a 8 cm line with a 80° angle at one end"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Draw a line 8 cm long. Draw an angle of 80° at one end.\" Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "source_lesson": {
+        "id": "G5_Draw_shapes_accurately",
+        "title": "Draw shapes accurately",
+        "url": "/lessons/g5-draw-shapes-accurately/",
+        "week": "W28",
+        "problem": "You Do 3",
+        "helper": "Constant"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "8",
+        "70": "80"
+       },
+       "image": null
+      },
+      {
+       "id": "G5_G_1-standard-post-6",
+       "n": 6,
+       "ccss": [
+        "4.G.A.1",
+        "4.MD.C.6"
+       ],
+       "prompt": "Which tool do you use to draw a 45° angle? Circle.",
+       "kind": "choice",
+       "choices": [
+        "a) a ruler",
+        "b) a protractor",
+        "c) squared paper"
+       ],
+       "answer": "b) a protractor",
+       "answer_full": "b) a protractor",
+       "accept": [
+        "b) a protractor",
+        "b",
+        "a protractor"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Which tool do you use to draw a 45° angle? Circle.\" Read the choices: \"a) a ruler\", \"b) a protractor\", \"c) squared paper\". Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "source_lesson": {
+        "id": "G5_Draw_shapes_accurately",
+        "title": "Draw shapes accurately",
+        "url": "/lessons/g5-draw-shapes-accurately/",
+        "week": "W28",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "image": null
+      },
+      {
+       "id": "G5_G_1-standard-post-7",
+       "n": 7,
+       "ccss": [
+        "5.G.B.3",
+        "5.G.B.4"
+       ],
+       "prompt": "Circle every name for this rhombus.",
+       "kind": "text",
+       "choices": [
+        "quadrilateral",
+        "parallelogram",
+        "rectangle",
+        "rhombus",
+        "square"
+       ],
+       "answer": "quadrilateral, parallelogram, rhombus",
+       "answer_full": "quadrilateral, parallelogram, rhombus",
+       "accept": [
+        "quadrilateral, parallelogram, rhombus"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+        "title": "Classify two-dimensional figures in a hierarchy",
+        "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "quad"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-post-7.png"
+      },
+      {
+       "id": "G5_G_1-standard-post-8",
+       "n": 8,
+       "ccss": [
+        "5.G.B.3",
+        "5.G.B.4"
+       ],
+       "prompt": "Count the right angles in the rectangle.",
+       "kind": "text",
+       "choices": [],
+       "answer": "4 right angles",
+       "answer_full": "4 right angles",
+       "accept": [
+        "4 right angles"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Count the right angles in the rectangle.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+        "title": "Classify two-dimensional figures in a hierarchy",
+        "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
+        "week": "W29",
+        "problem": "You Do 3",
+        "helper": "quad"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-post-8.png"
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W29",
+   "lessons": [
+    {
+     "id": "G5_Measure_and_classify_angles",
+     "title": "Measure and classify angles",
+     "week": "W27",
+     "codes": [
+      "4.MD.C.5",
+      "4.MD.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_Calculate_angles",
+     "title": "Calculate angles",
+     "week": "W27",
+     "codes": [
+      "4.MD.C.7"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+     "title": "Classify two-dimensional figures in a hierarchy",
+     "week": "W29",
+     "codes": [
+      "5.G.B.3",
+      "5.G.B.4"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 16,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Priority pre 1",
+      "rule": "ccss",
+      "msg": "4.MD.C.5 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Priority pre 1",
+      "rule": "ccss",
+      "msg": "4.MD.C.6 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Priority pre 2",
+      "rule": "ccss",
+      "msg": "4.MD.C.5 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Priority pre 2",
+      "rule": "ccss",
+      "msg": "4.MD.C.6 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Priority pre 3",
+      "rule": "ccss",
+      "msg": "4.MD.C.7 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Priority pre 4",
+      "rule": "ccss",
+      "msg": "4.MD.C.7 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Priority pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Priority pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Priority post 1",
+      "rule": "ccss",
+      "msg": "4.MD.C.5 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Priority post 1",
+      "rule": "ccss",
+      "msg": "4.MD.C.6 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Priority post 2",
+      "rule": "ccss",
+      "msg": "4.MD.C.5 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Priority post 2",
+      "rule": "ccss",
+      "msg": "4.MD.C.6 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Priority post 3",
+      "rule": "ccss",
+      "msg": "4.MD.C.7 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Priority post 4",
+      "rule": "ccss",
+      "msg": "4.MD.C.7 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Priority post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Priority post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g5-shape/priority-pre.pdf",
+     "key": "g5-shape/priority-pre-key.pdf",
+     "pages": 3,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G5_G_1-priority-pre-1",
+       "n": 1,
+       "ccss": [
+        "4.MD.C.5",
+        "4.MD.C.6"
+       ],
+       "prompt": "Measure the angle.",
+       "kind": "number",
+       "choices": [],
+       "answer": "50",
+       "answer_full": "50",
+       "accept": [
+        "50"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Measure_and_classify_angles",
+        "title": "Measure and classify angles",
+        "url": "/lessons/g5-measure-and-classify-angles/",
+        "week": "W27",
+        "problem": "Exit ticket 2",
+        "helper": "big_pic"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "5",
+        "40": "50"
+       },
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-pre-1.png"
+      },
+      {
+       "id": "G5_G_1-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "4.MD.C.5",
+        "4.MD.C.6"
+       ],
+       "prompt": "Measure the angle.",
+       "kind": "number",
+       "choices": [],
+       "answer": "40",
+       "answer_full": "40",
+       "accept": [
+        "40"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Measure_and_classify_angles",
+        "title": "Measure and classify angles",
+        "url": "/lessons/g5-measure-and-classify-angles/",
+        "week": "W27",
+        "problem": "You Do 2",
+        "helper": "big_pic"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "60": "40"
+       },
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-pre-2.png"
+      },
+      {
+       "id": "G5_G_1-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "4.MD.C.7"
+       ],
+       "prompt": "Find a.",
+       "kind": "text",
+       "choices": [],
+       "answer": "a = 180° − 38° = 142°",
+       "answer_full": "a = 180° − 38° = 142°",
+       "accept": [
+        "a = 180° − 38° = 142°"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Calculate_angles",
+        "title": "Calculate angles",
+        "url": "/lessons/g5-calculate-angles/",
+        "week": "W27",
+        "problem": "Exit ticket 1",
+        "helper": "on_line"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "58": "38",
+        "122": "142"
+       },
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-pre-3.png"
+      },
+      {
+       "id": "G5_G_1-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "4.MD.C.7"
+       ],
+       "prompt": "Find a.",
+       "kind": "text",
+       "choices": [],
+       "answer": "170 + 105 = 275; a = 360° − 275° = 85°",
+       "answer_full": "170 + 105 = 275; a = 360° − 275° = 85°",
+       "accept": [
+        "170 + 105 = 275; a = 360° − 275° = 85°",
+        "170 + 105 = 275, a = 360° − 275° = 85°"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Calculate_angles",
+        "title": "Calculate angles",
+        "url": "/lessons/g5-calculate-angles/",
+        "week": "W27",
+        "problem": "Exit ticket 2",
+        "helper": "at_point"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "115": "105",
+        "150": "170",
+        "265": "275",
+        "95": "85"
+       },
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-pre-4.png"
+      },
+      {
+       "id": "G5_G_1-priority-pre-5",
+       "n": 5,
+       "ccss": [
+        "5.G.B.3",
+        "5.G.B.4"
+       ],
+       "prompt": "Circle True or False. All squares are rhombuses.",
+       "kind": "text",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "answer": "True: a square has 4 equal sides",
+       "answer_full": "True: a square has 4 equal sides.",
+       "accept": [
+        "True: a square has 4 equal sides",
+        "true: a square has 4 equal sides"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Circle True or False. All squares are rhombuses.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+        "title": "Classify two-dimensional figures in a hierarchy",
+        "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
+        "week": "W29",
+        "problem": "Exit ticket 2",
+        "helper": "quads_row"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-pre-5.png"
+      },
+      {
+       "id": "G5_G_1-priority-pre-6",
+       "n": 6,
+       "ccss": [
+        "5.G.B.3",
+        "5.G.B.4"
+       ],
+       "prompt": "Circle every name for this rhombus.",
+       "kind": "text",
+       "choices": [
+        "quadrilateral",
+        "parallelogram",
+        "rectangle",
+        "rhombus",
+        "square"
+       ],
+       "answer": "quadrilateral, parallelogram, rhombus",
+       "answer_full": "quadrilateral, parallelogram, rhombus",
+       "accept": [
+        "quadrilateral, parallelogram, rhombus"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+        "title": "Classify two-dimensional figures in a hierarchy",
+        "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "quad"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-pre-6.png"
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g5-shape/priority-post.pdf",
+     "key": "g5-shape/priority-post-key.pdf",
+     "pages": 3,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G5_G_1-priority-post-1",
+       "n": 1,
+       "ccss": [
+        "4.MD.C.5",
+        "4.MD.C.6"
+       ],
+       "prompt": "Measure the angle.",
+       "kind": "number",
+       "choices": [],
+       "answer": "60",
+       "answer_full": "60",
+       "accept": [
+        "60"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Measure_and_classify_angles",
+        "title": "Measure and classify angles",
+        "url": "/lessons/g5-measure-and-classify-angles/",
+        "week": "W27",
+        "problem": "Exit ticket 2",
+        "helper": "big_pic"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "6",
+        "40": "60"
+       },
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-post-1.png"
+      },
+      {
+       "id": "G5_G_1-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "4.MD.C.5",
+        "4.MD.C.6"
+       ],
+       "prompt": "Measure the angle.",
+       "kind": "number",
+       "choices": [],
+       "answer": "80",
+       "answer_full": "80",
+       "accept": [
+        "80"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Measure_and_classify_angles",
+        "title": "Measure and classify angles",
+        "url": "/lessons/g5-measure-and-classify-angles/",
+        "week": "W27",
+        "problem": "You Do 2",
+        "helper": "big_pic"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "60": "80"
+       },
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-post-2.png"
+      },
+      {
+       "id": "G5_G_1-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "4.MD.C.7"
+       ],
+       "prompt": "Find a.",
+       "kind": "text",
+       "choices": [],
+       "answer": "a = 180° − 28° = 152°",
+       "answer_full": "a = 180° − 28° = 152°",
+       "accept": [
+        "a = 180° − 28° = 152°"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Calculate_angles",
+        "title": "Calculate angles",
+        "url": "/lessons/g5-calculate-angles/",
+        "week": "W27",
+        "problem": "Exit ticket 1",
+        "helper": "on_line"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "58": "28",
+        "122": "152"
+       },
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-post-3.png"
+      },
+      {
+       "id": "G5_G_1-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "4.MD.C.7"
+       ],
+       "prompt": "Find a.",
+       "kind": "text",
+       "choices": [],
+       "answer": "180 + 105 = 285; a = 360° − 285° = 75°",
+       "answer_full": "180 + 105 = 285; a = 360° − 285° = 75°",
+       "accept": [
+        "180 + 105 = 285; a = 360° − 285° = 75°",
+        "180 + 105 = 285, a = 360° − 285° = 75°"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Calculate_angles",
+        "title": "Calculate angles",
+        "url": "/lessons/g5-calculate-angles/",
+        "week": "W27",
+        "problem": "Exit ticket 2",
+        "helper": "at_point"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "115": "105",
+        "150": "180",
+        "265": "285",
+        "95": "75"
+       },
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-post-4.png"
+      },
+      {
+       "id": "G5_G_1-priority-post-5",
+       "n": 5,
+       "ccss": [
+        "5.G.B.3",
+        "5.G.B.4"
+       ],
+       "prompt": "Circle every name for this rhombus.",
+       "kind": "text",
+       "choices": [
+        "quadrilateral",
+        "parallelogram",
+        "rectangle",
+        "rhombus",
+        "square"
+       ],
+       "answer": "quadrilateral, parallelogram, rhombus",
+       "answer_full": "quadrilateral, parallelogram, rhombus",
+       "accept": [
+        "quadrilateral, parallelogram, rhombus"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+        "title": "Classify two-dimensional figures in a hierarchy",
+        "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "quad"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-post-5.png"
+      },
+      {
+       "id": "G5_G_1-priority-post-6",
+       "n": 6,
+       "ccss": [
+        "5.G.B.3",
+        "5.G.B.4"
+       ],
+       "prompt": "Count the right angles in the rectangle.",
+       "kind": "text",
+       "choices": [],
+       "answer": "4 right angles",
+       "answer_full": "4 right angles",
+       "accept": [
+        "4 right angles"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Count the right angles in the rectangle.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+        "title": "Classify two-dimensional figures in a hierarchy",
+        "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
+        "week": "W29",
+        "problem": "You Do 3",
+        "helper": "quad"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-post-6.png"
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W29",
+   "lessons": [
+    {
+     "id": "G5_Measure_and_classify_angles",
+     "title": "Measure and classify angles",
+     "week": "W27",
+     "codes": [
+      "4.MD.C.5",
+      "4.MD.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_Calculate_angles",
+     "title": "Calculate angles",
+     "week": "W27",
+     "codes": [
+      "4.MD.C.7"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+     "title": "Classify two-dimensional figures in a hierarchy",
+     "week": "W29",
+     "codes": [
+      "5.G.B.3",
+      "5.G.B.4"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 16,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Essential pre 1",
+      "rule": "ccss",
+      "msg": "4.MD.C.5 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Essential pre 1",
+      "rule": "ccss",
+      "msg": "4.MD.C.6 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Essential pre 2",
+      "rule": "ccss",
+      "msg": "4.MD.C.5 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Essential pre 2",
+      "rule": "ccss",
+      "msg": "4.MD.C.6 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Essential pre 3",
+      "rule": "ccss",
+      "msg": "4.MD.C.7 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Essential pre 4",
+      "rule": "ccss",
+      "msg": "4.MD.C.7 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Essential pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Essential pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Essential post 1",
+      "rule": "ccss",
+      "msg": "4.MD.C.5 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Essential post 1",
+      "rule": "ccss",
+      "msg": "4.MD.C.6 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Essential post 2",
+      "rule": "ccss",
+      "msg": "4.MD.C.5 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Essential post 2",
+      "rule": "ccss",
+      "msg": "4.MD.C.6 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Essential post 3",
+      "rule": "ccss",
+      "msg": "4.MD.C.7 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Essential post 4",
+      "rule": "ccss",
+      "msg": "4.MD.C.7 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Essential post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.1 Essential post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g5-shape/essential-pre.pdf",
+     "key": "g5-shape/essential-pre-key.pdf",
+     "pages": 3,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G5_G_1-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "4.MD.C.5",
+        "4.MD.C.6"
+       ],
+       "prompt": "Measure the angle.",
+       "kind": "number",
+       "choices": [],
+       "answer": "50",
+       "answer_full": "50",
+       "accept": [
+        "50"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Measure_and_classify_angles",
+        "title": "Measure and classify angles",
+        "url": "/lessons/g5-measure-and-classify-angles/",
+        "week": "W27",
+        "problem": "Exit ticket 2",
+        "helper": "big_pic"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "5",
+        "40": "50"
+       },
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-pre-1.png"
+      },
+      {
+       "id": "G5_G_1-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "4.MD.C.5",
+        "4.MD.C.6"
+       ],
+       "prompt": "Measure the angle.",
+       "kind": "number",
+       "choices": [],
+       "answer": "40",
+       "answer_full": "40",
+       "accept": [
+        "40"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Measure_and_classify_angles",
+        "title": "Measure and classify angles",
+        "url": "/lessons/g5-measure-and-classify-angles/",
+        "week": "W27",
+        "problem": "You Do 2",
+        "helper": "big_pic"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "60": "40"
+       },
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-pre-2.png"
+      },
+      {
+       "id": "G5_G_1-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "4.MD.C.7"
+       ],
+       "prompt": "Find a.",
+       "kind": "text",
+       "choices": [],
+       "answer": "a = 180° − 38° = 142°",
+       "answer_full": "a = 180° − 38° = 142°",
+       "accept": [
+        "a = 180° − 38° = 142°"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Calculate_angles",
+        "title": "Calculate angles",
+        "url": "/lessons/g5-calculate-angles/",
+        "week": "W27",
+        "problem": "Exit ticket 1",
+        "helper": "on_line"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "58": "38",
+        "122": "142"
+       },
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-pre-3.png"
+      },
+      {
+       "id": "G5_G_1-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "4.MD.C.7"
+       ],
+       "prompt": "Find a.",
+       "kind": "text",
+       "choices": [],
+       "answer": "170 + 105 = 275; a = 360° − 275° = 85°",
+       "answer_full": "170 + 105 = 275; a = 360° − 275° = 85°",
+       "accept": [
+        "170 + 105 = 275; a = 360° − 275° = 85°",
+        "170 + 105 = 275, a = 360° − 275° = 85°"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Calculate_angles",
+        "title": "Calculate angles",
+        "url": "/lessons/g5-calculate-angles/",
+        "week": "W27",
+        "problem": "Exit ticket 2",
+        "helper": "at_point"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "115": "105",
+        "150": "170",
+        "265": "275",
+        "95": "85"
+       },
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-pre-4.png"
+      },
+      {
+       "id": "G5_G_1-essential-pre-5",
+       "n": 5,
+       "ccss": [
+        "5.G.B.3",
+        "5.G.B.4"
+       ],
+       "prompt": "Circle True or False. All squares are rhombuses.",
+       "kind": "text",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "answer": "True: a square has 4 equal sides",
+       "answer_full": "True: a square has 4 equal sides.",
+       "accept": [
+        "True: a square has 4 equal sides",
+        "true: a square has 4 equal sides"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Circle True or False. All squares are rhombuses.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+        "title": "Classify two-dimensional figures in a hierarchy",
+        "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
+        "week": "W29",
+        "problem": "Exit ticket 2",
+        "helper": "quads_row"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-pre-5.png"
+      },
+      {
+       "id": "G5_G_1-essential-pre-6",
+       "n": 6,
+       "ccss": [
+        "5.G.B.3",
+        "5.G.B.4"
+       ],
+       "prompt": "Circle every name for this rhombus.",
+       "kind": "text",
+       "choices": [
+        "quadrilateral",
+        "parallelogram",
+        "rectangle",
+        "rhombus",
+        "square"
+       ],
+       "answer": "quadrilateral, parallelogram, rhombus",
+       "answer_full": "quadrilateral, parallelogram, rhombus",
+       "accept": [
+        "quadrilateral, parallelogram, rhombus"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+        "title": "Classify two-dimensional figures in a hierarchy",
+        "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "quad"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-pre-6.png"
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g5-shape/essential-post.pdf",
+     "key": "g5-shape/essential-post-key.pdf",
+     "pages": 3,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G5_G_1-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "4.MD.C.5",
+        "4.MD.C.6"
+       ],
+       "prompt": "Measure the angle.",
+       "kind": "number",
+       "choices": [],
+       "answer": "60",
+       "answer_full": "60",
+       "accept": [
+        "60"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Measure_and_classify_angles",
+        "title": "Measure and classify angles",
+        "url": "/lessons/g5-measure-and-classify-angles/",
+        "week": "W27",
+        "problem": "Exit ticket 2",
+        "helper": "big_pic"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "6",
+        "40": "60"
+       },
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-post-1.png"
+      },
+      {
+       "id": "G5_G_1-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "4.MD.C.5",
+        "4.MD.C.6"
+       ],
+       "prompt": "Measure the angle.",
+       "kind": "number",
+       "choices": [],
+       "answer": "80",
+       "answer_full": "80",
+       "accept": [
+        "80"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Measure_and_classify_angles",
+        "title": "Measure and classify angles",
+        "url": "/lessons/g5-measure-and-classify-angles/",
+        "week": "W27",
+        "problem": "You Do 2",
+        "helper": "big_pic"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "60": "80"
+       },
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-post-2.png"
+      },
+      {
+       "id": "G5_G_1-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "4.MD.C.7"
+       ],
+       "prompt": "Find a.",
+       "kind": "text",
+       "choices": [],
+       "answer": "a = 180° − 28° = 152°",
+       "answer_full": "a = 180° − 28° = 152°",
+       "accept": [
+        "a = 180° − 28° = 152°"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Calculate_angles",
+        "title": "Calculate angles",
+        "url": "/lessons/g5-calculate-angles/",
+        "week": "W27",
+        "problem": "Exit ticket 1",
+        "helper": "on_line"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "58": "28",
+        "122": "152"
+       },
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-post-3.png"
+      },
+      {
+       "id": "G5_G_1-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "4.MD.C.7"
+       ],
+       "prompt": "Find a.",
+       "kind": "text",
+       "choices": [],
+       "answer": "180 + 105 = 285; a = 360° − 285° = 75°",
+       "answer_full": "180 + 105 = 285; a = 360° − 285° = 75°",
+       "accept": [
+        "180 + 105 = 285; a = 360° − 285° = 75°",
+        "180 + 105 = 285, a = 360° − 285° = 75°"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Calculate_angles",
+        "title": "Calculate angles",
+        "url": "/lessons/g5-calculate-angles/",
+        "week": "W27",
+        "problem": "Exit ticket 2",
+        "helper": "at_point"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "115": "105",
+        "150": "180",
+        "265": "285",
+        "95": "75"
+       },
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-post-4.png"
+      },
+      {
+       "id": "G5_G_1-essential-post-5",
+       "n": 5,
+       "ccss": [
+        "5.G.B.3",
+        "5.G.B.4"
+       ],
+       "prompt": "Circle every name for this rhombus.",
+       "kind": "text",
+       "choices": [
+        "quadrilateral",
+        "parallelogram",
+        "rectangle",
+        "rhombus",
+        "square"
+       ],
+       "answer": "quadrilateral, parallelogram, rhombus",
+       "answer_full": "quadrilateral, parallelogram, rhombus",
+       "accept": [
+        "quadrilateral, parallelogram, rhombus"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+        "title": "Classify two-dimensional figures in a hierarchy",
+        "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "quad"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-post-5.png"
+      },
+      {
+       "id": "G5_G_1-essential-post-6",
+       "n": 6,
+       "ccss": [
+        "5.G.B.3",
+        "5.G.B.4"
+       ],
+       "prompt": "Count the right angles in the rectangle.",
+       "kind": "text",
+       "choices": [],
+       "answer": "4 right angles",
+       "answer_full": "4 right angles",
+       "accept": [
+        "4 right angles"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Count the right angles in the rectangle.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+        "title": "Classify two-dimensional figures in a hierarchy",
+        "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
+        "week": "W29",
+        "problem": "You Do 3",
+        "helper": "quad"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-post-6.png"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

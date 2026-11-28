@@ -517,6 +517,72 @@ def build_test(uid, tr, form, its, by, tw, untested, fc, report):
     return rep['pages']
 
 
+
+# ------------------------------------------------------------------ pictures for the Google Form (one PNG per item)
+IMG_W = 800
+
+
+def picture_svg(it):
+    """the item's picture: its svg, else the pictures in its answer line (none: a text-only question)."""
+    sv = str(it.get('svg') or '')
+    if '<svg' in sv: return sv
+    ws = re.findall(r'<svg\b.*?</svg>', str(it.get('work') or ''), flags=re.S)
+    return ''.join(ws) if ws else None
+
+
+def export_images(uid, items_by_id, fc=None):
+    """lessons/tests/<unit>/img/<item id>.png for every item with a picture: white background, cropped to the picture,
+    about 800 px wide. Returns {item id: site-relative path or None}."""
+    import subprocess, tempfile
+    from PIL import Image, ImageChops
+    from weasyprint import HTML
+    d = os.path.join(OUT, slug(uid), 'img'); os.makedirs(d, exist_ok=True)
+    ids, pages = [], []
+    out = {}
+    for iid, it in items_by_id.items():
+        sv = picture_svg(it)
+        if not sv: out[iid] = None; continue
+        ids.append(iid)
+        pages.append(f'<div class="pg">{RH.stack_fracs(sv)}</div>')
+    if not ids: return out
+    css = ('@page { size: 200mm 200mm; margin: 4mm; } body { margin: 0; background: #fff; font-family: Andika, sans-serif; } '
+           '.pg { page-break-after: always; width: 192mm; height: 190mm; display: flex; flex-wrap: wrap; align-items: flex-start; } '
+           '.pg svg { max-width: 190mm !important; max-height: 186mm !important; width: 190mm !important; height: auto !important; } '
+           '.pg svg + svg { width: 92mm !important; }')
+    doc = f'<!doctype html><html><head><meta charset="utf-8"><style>{RT._font_faces()}{css}</style></head><body>{"".join(pages)}</body></html>'
+    with tempfile.TemporaryDirectory() as tmp:
+        pdf = os.path.join(tmp, 'p.pdf')
+        HTML(string=doc, base_url=B).write_pdf(pdf, **({'font_config': fc} if fc else {}))
+        subprocess.run(['pdftoppm', '-r', '110', '-png', pdf, os.path.join(tmp, 'q')], check=True)
+        pngs = sorted(glob.glob(os.path.join(tmp, 'q-*.png')), key=lambda f: int(re.search(r'-(\d+)\.png$', f).group(1)))
+        for iid, f in zip(ids, pngs):
+            im = Image.open(f).convert('RGB')
+            bg = Image.new('RGB', im.size, (255, 255, 255))
+            box = ImageChops.difference(im, bg).convert('L').point(lambda v: 255 if v > 12 else 0).getbbox()
+            if not box: out[iid] = None; continue
+            pad = 14
+            im = im.crop((max(0, box[0] - pad), max(0, box[1] - pad), min(im.width, box[2] + pad), min(im.height, box[3] + pad)))
+            sc = IMG_W / im.width
+            if im.height * sc > 1100: sc = 1100 / im.height
+            im = im.resize((max(1, round(im.width * sc)), max(1, round(im.height * sc))), Image.LANCZOS)
+            canvas = Image.new('RGB', (max(IMG_W, im.width), im.height), (255, 255, 255))
+            canvas.paste(im, ((canvas.width - im.width) // 2, 0))
+            canvas.save(os.path.join(d, f'{iid}.png'), optimize=True)
+            out[iid] = f'/lessons/tests/{slug(uid)}/img/{iid}.png'
+    return out
+
+
+def add_images(uid, plans, fc=None):
+    """export the pictures of every item of a unit and put each item's path on it (it['image'])."""
+    byid = {it['id']: it for P in plans.values() for f in ('pre', 'post') for it in P['forms'][f]}
+    d = os.path.join(OUT, slug(uid), 'img')
+    if os.path.isdir(d):
+        for f in glob.glob(os.path.join(d, '*.png')): os.remove(f)
+    paths = export_images(uid, byid, fc)
+    for iid, it in byid.items(): it['image'] = paths.get(iid)
+    return sum(1 for v in paths.values() if v)
+
+
 # ------------------------------------------------------------------ items.json (for the Forms generator)
 def forms_json(uid, plans):
     u = unit_info(uid)
@@ -540,7 +606,7 @@ def forms_json(uid, plans):
                                     items=[dict(id=it['id'], n=it['n'], ccss=it['ccss'], prompt=plain(it['prompt']), kind=it['kind'],
                                                 choices=it['choices'], answer=it['answer'], answer_full=it['answer_full'],
                                                 accept=it['accept'], points=1, read_aloud=it['read_aloud'],
-                                                picture=bool(it.get('svg') or '<svg' in str(it.get('work') or '')),
+                                                picture=bool(picture_svg(it)), image=it.get('image'),
                                                 source_lesson=dict(id=it['lesson'], title=it['lesson_title'], url=f'/lessons/{it["lesson_slug"]}/',
                                                                    week=f'W{it["week"]:02d}', problem=it['source'], helper=it['helper']),
                                                 how=it['how'], numbers_changed=it['mapping'])
@@ -591,6 +657,8 @@ def run_unit(uid, check_only, fc, report):
             for form, _n, _x in FORMS:
                 P['pages'][form] = build_test(uid, tr, form, P['forms'][form], by, tw, P['untested'], fc, report)
     if not check_only:
+        nimg = add_images(uid, {tr: P for tr, P in plans.items() if not (P.get('gate') or {}).get('fail')}, fc)
+        print(f'  {nimg} pictures exported for the Form', flush=True)
         d = os.path.join(OUT, slug(uid)); os.makedirs(d, exist_ok=True)
         for old in OLD_PILOT_FILES:                 # the superseded pilot versions (intervention / normal / priority)
             for ext in ('.pdf', '.html', '-key.pdf', '-key.html'):
@@ -737,6 +805,33 @@ def plan_print(uid):
         for l in P['untested']: print('   sampled:', l.L['id'])
 
 
+def images_only(uids, args):
+    """pictures for units already built: the plans are made again (the same seeds, the same items), checked against the
+    built items.json item by item, then the PNGs are written and items.json gets the image paths."""
+    if '--grade' in args:
+        g = args[args.index('--grade') + 1]
+        uids = uids + [u['unit'] for u in units_list() if u['grade'] == g and u['unit'] != g]
+    load_lessons()
+    from weasyprint.text.fonts import FontConfiguration
+    fc = FontConfiguration()
+    bad = 0
+    for uid in uids:
+        p = os.path.join(OUT, slug(uid) if uid in T.unit_map() else '_none_', 'items.json')
+        if not os.path.isfile(p): print('not built:', uid); continue
+        data = json.load(open(p, encoding='utf-8'))
+        plans, why = plan_unit(uid)
+        built_items = {it['id']: it for v in data['versions'].values() for f in v['forms'].values() for it in f['items']}
+        new = {it['id']: it for P in plans.values() for f in ('pre', 'post') for it in P['forms'][f]}
+        diff = [i for i in built_items if i not in new or plain(new[i]['prompt']) != built_items[i]['prompt'] or new[i]['answer'] != built_items[i]['answer']]
+        if diff: print(f'MISMATCH {uid}: {len(diff)} items differ from the built test (rebuild it)'); bad += 1; continue
+        n = add_images(uid, {tr: plans[tr] for tr in data['versions']}, fc)
+        for iid, it in built_items.items():
+            it['image'] = new[iid].get('image'); it['picture'] = bool(picture_svg(new[iid]))
+        json.dump(data, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        print(f'{uid}: {n} pictures', flush=True)
+    return 1 if bad else 0
+
+
 def main(argv):
     args = list(argv)
     if '--page' in args:
@@ -745,6 +840,8 @@ def main(argv):
         for u in args[args.index('--plan') + 1:]: plan_print(u)
         return 0
     check_only = '--check-only' in args
+    if '--images-only' in args:
+        return images_only([a for a in args if not a.startswith('--')], args)
     want, gs = [], []
     while '--grade' in args:
         i = args.index('--grade'); g = args[i + 1]; gs.append(g)

@@ -1,0 +1,997 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "G5.NF.3",
+ "name": "Fractions and Decimals",
+ "grade": "G5",
+ "strand": "Fractions, Decimals and Percentages",
+ "slug": "g5-fractions-and-decimals",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W19",
+   "lessons": [
+    {
+     "id": "G5_Decimal_and_fraction_equivalents",
+     "title": "Decimal and fraction equivalents",
+     "week": "W19",
+     "codes": [
+      "5.NF.B.3",
+      "4.NF.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_Fractions_as_division",
+     "title": "Fractions as division",
+     "week": "W19",
+     "codes": [
+      "5.NF.B.3"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 4,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G5.NF.3 Standard pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G5_Decimal_and_fraction_equivalents as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NF.3 Standard pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G5_Decimal_and_fraction_equivalents as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NF.3 Standard post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G5_Decimal_and_fraction_equivalents as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NF.3 Standard post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G5_Decimal_and_fraction_equivalents as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g5-fractions-and-decimals/standard-pre.pdf",
+     "key": "g5-fractions-and-decimals/standard-pre-key.pdf",
+     "pages": 2,
+     "minutes": 4,
+     "items": [
+      {
+       "id": "G5_NF_3-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "5.NF.B.3"
+       ],
+       "prompt": "Write 17/20 as a decimal.",
+       "kind": "text",
+       "choices": [],
+       "answer": "85/100 = 0.85",
+       "answer_full": "85/100 = 0.85",
+       "accept": [
+        "85/100 = 0.85"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Write 17/20 as a decimal.\" Read the answer line: \"17 20 = blank 100 = blank\". Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "source_lesson": {
+        "id": "G5_Decimal_and_fraction_equivalents",
+        "title": "Decimal and fraction equivalents",
+        "url": "/lessons/g5-decimal-and-fraction-equivalents/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "image": null
+      },
+      {
+       "id": "G5_NF_3-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "5.NF.B.3"
+       ],
+       "prompt": "Write 137/500 as a decimal.",
+       "kind": "text",
+       "choices": [],
+       "answer": "274/1,000 = 0.274",
+       "answer_full": "274/1,000 = 0.274",
+       "accept": [
+        "274/1,000 = 0.274",
+        "274/1000 = 0.274"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Write 137/500 as a decimal.\" Read the answer line: \"137 500 = blank 1,000 = blank\". Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "source_lesson": {
+        "id": "G5_Decimal_and_fraction_equivalents",
+        "title": "Decimal and fraction equivalents",
+        "url": "/lessons/g5-decimal-and-fraction-equivalents/",
+        "week": "W19",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "image": null
+      },
+      {
+       "id": "G5_NF_3-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "5.NF.B.3"
+       ],
+       "prompt": "Write each fraction as a division.",
+       "kind": "text",
+       "choices": [],
+       "answer": "1 ÷ 2",
+       "answer_full": "1 ÷ 2. 6 ÷ 8.",
+       "accept": [
+        "1 ÷ 2"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Write each fraction as a division.\" Read the answer line: \"1 2 = blank ÷ blank 6 8 = blank ÷ blank\". Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "source_lesson": {
+        "id": "G5_Fractions_as_division",
+        "title": "Fractions as division",
+        "url": "/lessons/g5-fractions-as-division/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "5": "6"
+       },
+       "image": null
+      },
+      {
+       "id": "G5_NF_3-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "5.NF.B.3"
+       ],
+       "prompt": "Write each division as a fraction.",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "3/9",
+       "answer_full": "3/9. 6/10.",
+       "accept": [
+        "3/9"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Write each division as a fraction.\" Read the answer line: \"3 ÷ 9 = blank blank 6 ÷ 10 = blank blank\". Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "source_lesson": {
+        "id": "G5_Fractions_as_division",
+        "title": "Fractions as division",
+        "url": "/lessons/g5-fractions-as-division/",
+        "week": "W19",
+        "problem": "You Do 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "3",
+        "7": "6"
+       },
+       "image": null
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g5-fractions-and-decimals/standard-post.pdf",
+     "key": "g5-fractions-and-decimals/standard-post-key.pdf",
+     "pages": 2,
+     "minutes": 4,
+     "items": [
+      {
+       "id": "G5_NF_3-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "5.NF.B.3"
+       ],
+       "prompt": "Write 137/500 as a decimal.",
+       "kind": "text",
+       "choices": [],
+       "answer": "274/1,000 = 0.274",
+       "answer_full": "274/1,000 = 0.274",
+       "accept": [
+        "274/1,000 = 0.274",
+        "274/1000 = 0.274"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Write 137/500 as a decimal.\" Read the answer line: \"137 500 = blank 1,000 = blank\". Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "source_lesson": {
+        "id": "G5_Decimal_and_fraction_equivalents",
+        "title": "Decimal and fraction equivalents",
+        "url": "/lessons/g5-decimal-and-fraction-equivalents/",
+        "week": "W19",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "image": null
+      },
+      {
+       "id": "G5_NF_3-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "5.NF.B.3"
+       ],
+       "prompt": "Write 17/20 as a decimal.",
+       "kind": "text",
+       "choices": [],
+       "answer": "85/100 = 0.85",
+       "answer_full": "85/100 = 0.85",
+       "accept": [
+        "85/100 = 0.85"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Write 17/20 as a decimal.\" Read the answer line: \"17 20 = blank 100 = blank\". Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "source_lesson": {
+        "id": "G5_Decimal_and_fraction_equivalents",
+        "title": "Decimal and fraction equivalents",
+        "url": "/lessons/g5-decimal-and-fraction-equivalents/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "image": null
+      },
+      {
+       "id": "G5_NF_3-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "5.NF.B.3"
+       ],
+       "prompt": "Write each fraction as a division.",
+       "kind": "text",
+       "choices": [],
+       "answer": "1 ÷ 2",
+       "answer_full": "1 ÷ 2. 7 ÷ 9.",
+       "accept": [
+        "1 ÷ 2"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Write each fraction as a division.\" Read the answer line: \"1 2 = blank ÷ blank 7 9 = blank ÷ blank\". Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "source_lesson": {
+        "id": "G5_Fractions_as_division",
+        "title": "Fractions as division",
+        "url": "/lessons/g5-fractions-as-division/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "5": "7",
+        "8": "9"
+       },
+       "image": null
+      },
+      {
+       "id": "G5_NF_3-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "5.NF.B.3"
+       ],
+       "prompt": "Write each division as a fraction.",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "4/9",
+       "answer_full": "4/9. 8/10.",
+       "accept": [
+        "4/9"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Write each division as a fraction.\" Read the answer line: \"4 ÷ 9 = blank blank 8 ÷ 10 = blank blank\". Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "source_lesson": {
+        "id": "G5_Fractions_as_division",
+        "title": "Fractions as division",
+        "url": "/lessons/g5-fractions-as-division/",
+        "week": "W19",
+        "problem": "You Do 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "4",
+        "7": "8"
+       },
+       "image": null
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W19",
+   "lessons": [
+    {
+     "id": "G5_Decimal_and_fraction_equivalents",
+     "title": "Decimal and fraction equivalents",
+     "week": "W19",
+     "codes": [
+      "5.NF.B.3",
+      "4.NF.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_Fractions_as_division",
+     "title": "Fractions as division",
+     "week": "W19",
+     "codes": [
+      "5.NF.B.3"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 4,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G5.NF.3 Priority pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G5_Decimal_and_fraction_equivalents as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NF.3 Priority pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G5_Decimal_and_fraction_equivalents as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NF.3 Priority post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G5_Decimal_and_fraction_equivalents as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NF.3 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G5_Decimal_and_fraction_equivalents as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g5-fractions-and-decimals/priority-pre.pdf",
+     "key": "g5-fractions-and-decimals/priority-pre-key.pdf",
+     "pages": 2,
+     "minutes": 4,
+     "items": [
+      {
+       "id": "G5_NF_3-priority-pre-1",
+       "n": 1,
+       "ccss": [
+        "5.NF.B.3"
+       ],
+       "prompt": "Write 17/20 as a decimal.",
+       "kind": "text",
+       "choices": [],
+       "answer": "85/100 = 0.85",
+       "answer_full": "85/100 = 0.85",
+       "accept": [
+        "85/100 = 0.85"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Write 17/20 as a decimal.\" Read the answer line: \"17 20 = blank 100 = blank\". Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "source_lesson": {
+        "id": "G5_Decimal_and_fraction_equivalents",
+        "title": "Decimal and fraction equivalents",
+        "url": "/lessons/g5-decimal-and-fraction-equivalents/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "image": null
+      },
+      {
+       "id": "G5_NF_3-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "5.NF.B.3"
+       ],
+       "prompt": "Write 137/500 as a decimal.",
+       "kind": "text",
+       "choices": [],
+       "answer": "274/1,000 = 0.274",
+       "answer_full": "274/1,000 = 0.274",
+       "accept": [
+        "274/1,000 = 0.274",
+        "274/1000 = 0.274"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Write 137/500 as a decimal.\" Read the answer line: \"137 500 = blank 1,000 = blank\". Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "source_lesson": {
+        "id": "G5_Decimal_and_fraction_equivalents",
+        "title": "Decimal and fraction equivalents",
+        "url": "/lessons/g5-decimal-and-fraction-equivalents/",
+        "week": "W19",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "image": null
+      },
+      {
+       "id": "G5_NF_3-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "5.NF.B.3"
+       ],
+       "prompt": "Write each fraction as a division.",
+       "kind": "text",
+       "choices": [],
+       "answer": "1 ÷ 2",
+       "answer_full": "1 ÷ 2. 6 ÷ 8.",
+       "accept": [
+        "1 ÷ 2"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Write each fraction as a division.\" Read the answer line: \"1 2 = blank ÷ blank 6 8 = blank ÷ blank\". Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "source_lesson": {
+        "id": "G5_Fractions_as_division",
+        "title": "Fractions as division",
+        "url": "/lessons/g5-fractions-as-division/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "5": "6"
+       },
+       "image": null
+      },
+      {
+       "id": "G5_NF_3-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "5.NF.B.3"
+       ],
+       "prompt": "Write each division as a fraction.",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "3/9",
+       "answer_full": "3/9. 6/10.",
+       "accept": [
+        "3/9"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Write each division as a fraction.\" Read the answer line: \"3 ÷ 9 = blank blank 6 ÷ 10 = blank blank\". Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "source_lesson": {
+        "id": "G5_Fractions_as_division",
+        "title": "Fractions as division",
+        "url": "/lessons/g5-fractions-as-division/",
+        "week": "W19",
+        "problem": "You Do 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "3",
+        "7": "6"
+       },
+       "image": null
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g5-fractions-and-decimals/priority-post.pdf",
+     "key": "g5-fractions-and-decimals/priority-post-key.pdf",
+     "pages": 2,
+     "minutes": 4,
+     "items": [
+      {
+       "id": "G5_NF_3-priority-post-1",
+       "n": 1,
+       "ccss": [
+        "5.NF.B.3"
+       ],
+       "prompt": "Write 137/500 as a decimal.",
+       "kind": "text",
+       "choices": [],
+       "answer": "274/1,000 = 0.274",
+       "answer_full": "274/1,000 = 0.274",
+       "accept": [
+        "274/1,000 = 0.274",
+        "274/1000 = 0.274"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Write 137/500 as a decimal.\" Read the answer line: \"137 500 = blank 1,000 = blank\". Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "source_lesson": {
+        "id": "G5_Decimal_and_fraction_equivalents",
+        "title": "Decimal and fraction equivalents",
+        "url": "/lessons/g5-decimal-and-fraction-equivalents/",
+        "week": "W19",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "image": null
+      },
+      {
+       "id": "G5_NF_3-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "5.NF.B.3"
+       ],
+       "prompt": "Write 17/20 as a decimal.",
+       "kind": "text",
+       "choices": [],
+       "answer": "85/100 = 0.85",
+       "answer_full": "85/100 = 0.85",
+       "accept": [
+        "85/100 = 0.85"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Write 17/20 as a decimal.\" Read the answer line: \"17 20 = blank 100 = blank\". Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "source_lesson": {
+        "id": "G5_Decimal_and_fraction_equivalents",
+        "title": "Decimal and fraction equivalents",
+        "url": "/lessons/g5-decimal-and-fraction-equivalents/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "image": null
+      },
+      {
+       "id": "G5_NF_3-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "5.NF.B.3"
+       ],
+       "prompt": "Write each fraction as a division.",
+       "kind": "text",
+       "choices": [],
+       "answer": "1 ÷ 2",
+       "answer_full": "1 ÷ 2. 7 ÷ 9.",
+       "accept": [
+        "1 ÷ 2"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Write each fraction as a division.\" Read the answer line: \"1 2 = blank ÷ blank 7 9 = blank ÷ blank\". Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "source_lesson": {
+        "id": "G5_Fractions_as_division",
+        "title": "Fractions as division",
+        "url": "/lessons/g5-fractions-as-division/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "5": "7",
+        "8": "9"
+       },
+       "image": null
+      },
+      {
+       "id": "G5_NF_3-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "5.NF.B.3"
+       ],
+       "prompt": "Write each division as a fraction.",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "4/9",
+       "answer_full": "4/9. 8/10.",
+       "accept": [
+        "4/9"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Write each division as a fraction.\" Read the answer line: \"4 ÷ 9 = blank blank 8 ÷ 10 = blank blank\". Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "source_lesson": {
+        "id": "G5_Fractions_as_division",
+        "title": "Fractions as division",
+        "url": "/lessons/g5-fractions-as-division/",
+        "week": "W19",
+        "problem": "You Do 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "4",
+        "7": "8"
+       },
+       "image": null
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W19",
+   "lessons": [
+    {
+     "id": "G5_Decimal_and_fraction_equivalents",
+     "title": "Decimal and fraction equivalents",
+     "week": "W19",
+     "codes": [
+      "5.NF.B.3",
+      "4.NF.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_Fractions_as_division",
+     "title": "Fractions as division",
+     "week": "W19",
+     "codes": [
+      "5.NF.B.3"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 4,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G5.NF.3 Essential pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G5_Decimal_and_fraction_equivalents as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NF.3 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G5_Decimal_and_fraction_equivalents as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NF.3 Essential post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G5_Decimal_and_fraction_equivalents as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NF.3 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G5_Decimal_and_fraction_equivalents as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g5-fractions-and-decimals/essential-pre.pdf",
+     "key": "g5-fractions-and-decimals/essential-pre-key.pdf",
+     "pages": 2,
+     "minutes": 4,
+     "items": [
+      {
+       "id": "G5_NF_3-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "5.NF.B.3"
+       ],
+       "prompt": "Write 17/20 as a decimal.",
+       "kind": "text",
+       "choices": [],
+       "answer": "85/100 = 0.85",
+       "answer_full": "85/100 = 0.85",
+       "accept": [
+        "85/100 = 0.85"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Write 17/20 as a decimal.\" Read the answer line: \"17 20 = blank 100 = blank\". Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "source_lesson": {
+        "id": "G5_Decimal_and_fraction_equivalents",
+        "title": "Decimal and fraction equivalents",
+        "url": "/lessons/g5-decimal-and-fraction-equivalents/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "image": null
+      },
+      {
+       "id": "G5_NF_3-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "5.NF.B.3"
+       ],
+       "prompt": "Write 137/500 as a decimal.",
+       "kind": "text",
+       "choices": [],
+       "answer": "274/1,000 = 0.274",
+       "answer_full": "274/1,000 = 0.274",
+       "accept": [
+        "274/1,000 = 0.274",
+        "274/1000 = 0.274"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Write 137/500 as a decimal.\" Read the answer line: \"137 500 = blank 1,000 = blank\". Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "source_lesson": {
+        "id": "G5_Decimal_and_fraction_equivalents",
+        "title": "Decimal and fraction equivalents",
+        "url": "/lessons/g5-decimal-and-fraction-equivalents/",
+        "week": "W19",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "image": null
+      },
+      {
+       "id": "G5_NF_3-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "5.NF.B.3"
+       ],
+       "prompt": "Write each fraction as a division.",
+       "kind": "text",
+       "choices": [],
+       "answer": "1 ÷ 2",
+       "answer_full": "1 ÷ 2. 6 ÷ 8.",
+       "accept": [
+        "1 ÷ 2"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Write each fraction as a division.\" Read the answer line: \"1 2 = blank ÷ blank 6 8 = blank ÷ blank\". Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "source_lesson": {
+        "id": "G5_Fractions_as_division",
+        "title": "Fractions as division",
+        "url": "/lessons/g5-fractions-as-division/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "5": "6"
+       },
+       "image": null
+      },
+      {
+       "id": "G5_NF_3-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "5.NF.B.3"
+       ],
+       "prompt": "Write each division as a fraction.",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "3/9",
+       "answer_full": "3/9. 6/10.",
+       "accept": [
+        "3/9"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Write each division as a fraction.\" Read the answer line: \"3 ÷ 9 = blank blank 6 ÷ 10 = blank blank\". Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "source_lesson": {
+        "id": "G5_Fractions_as_division",
+        "title": "Fractions as division",
+        "url": "/lessons/g5-fractions-as-division/",
+        "week": "W19",
+        "problem": "You Do 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "3",
+        "7": "6"
+       },
+       "image": null
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g5-fractions-and-decimals/essential-post.pdf",
+     "key": "g5-fractions-and-decimals/essential-post-key.pdf",
+     "pages": 2,
+     "minutes": 4,
+     "items": [
+      {
+       "id": "G5_NF_3-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "5.NF.B.3"
+       ],
+       "prompt": "Write 137/500 as a decimal.",
+       "kind": "text",
+       "choices": [],
+       "answer": "274/1,000 = 0.274",
+       "answer_full": "274/1,000 = 0.274",
+       "accept": [
+        "274/1,000 = 0.274",
+        "274/1000 = 0.274"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Write 137/500 as a decimal.\" Read the answer line: \"137 500 = blank 1,000 = blank\". Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "source_lesson": {
+        "id": "G5_Decimal_and_fraction_equivalents",
+        "title": "Decimal and fraction equivalents",
+        "url": "/lessons/g5-decimal-and-fraction-equivalents/",
+        "week": "W19",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "image": null
+      },
+      {
+       "id": "G5_NF_3-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "5.NF.B.3"
+       ],
+       "prompt": "Write 17/20 as a decimal.",
+       "kind": "text",
+       "choices": [],
+       "answer": "85/100 = 0.85",
+       "answer_full": "85/100 = 0.85",
+       "accept": [
+        "85/100 = 0.85"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Write 17/20 as a decimal.\" Read the answer line: \"17 20 = blank 100 = blank\". Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "source_lesson": {
+        "id": "G5_Decimal_and_fraction_equivalents",
+        "title": "Decimal and fraction equivalents",
+        "url": "/lessons/g5-decimal-and-fraction-equivalents/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "image": null
+      },
+      {
+       "id": "G5_NF_3-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "5.NF.B.3"
+       ],
+       "prompt": "Write each fraction as a division.",
+       "kind": "text",
+       "choices": [],
+       "answer": "1 ÷ 2",
+       "answer_full": "1 ÷ 2. 7 ÷ 9.",
+       "accept": [
+        "1 ÷ 2"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Write each fraction as a division.\" Read the answer line: \"1 2 = blank ÷ blank 7 9 = blank ÷ blank\". Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "source_lesson": {
+        "id": "G5_Fractions_as_division",
+        "title": "Fractions as division",
+        "url": "/lessons/g5-fractions-as-division/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "5": "7",
+        "8": "9"
+       },
+       "image": null
+      },
+      {
+       "id": "G5_NF_3-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "5.NF.B.3"
+       ],
+       "prompt": "Write each division as a fraction.",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "4/9",
+       "answer_full": "4/9. 8/10.",
+       "accept": [
+        "4/9"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Write each division as a fraction.\" Read the answer line: \"4 ÷ 9 = blank blank 8 ÷ 10 = blank blank\". Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "source_lesson": {
+        "id": "G5_Fractions_as_division",
+        "title": "Fractions as division",
+        "url": "/lessons/g5-fractions-as-division/",
+        "week": "W19",
+        "problem": "You Do 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "4",
+        "7": "8"
+       },
+       "image": null
+      }
+     ]
+    }
+   }
+  }
+ }
+}

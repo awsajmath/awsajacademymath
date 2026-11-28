@@ -2135,6 +2135,1090 @@
       }
      }
     }
+   },
+   {
+    "unit": "G5.NBT.1",
+    "name": "Place Value",
+    "grade": "G5",
+    "strand": "Counting and Place Value",
+    "items": "g5-place-value/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W02",
+      "lessons": [
+       "G5_Numbers_to_1000000",
+       "G5_Numbers_to_10000000",
+       "G5_Read_and_write_numbers_to_10000000",
+       "G5_Powers_of_10",
+       "G5_Number_line_to_10000000",
+       "G5_Compare_and_order_any_integers",
+       "G5_Round_any_integer"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-place-value/standard-pre.pdf",
+        "key": "g5-place-value/standard-pre-key.pdf",
+        "items": 7,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g5-place-value/standard-post.pdf",
+        "key": "g5-place-value/standard-post-key.pdf",
+        "items": 7,
+        "pages": 2
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W02",
+      "lessons": [
+       "G5_Numbers_to_1000000",
+       "G5_Numbers_to_10000000",
+       "G5_Read_and_write_numbers_to_10000000",
+       "G5_Powers_of_10",
+       "G5_Number_line_to_10000000",
+       "G5_Compare_and_order_any_integers",
+       "G5_Round_any_integer"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-place-value/priority-pre.pdf",
+        "key": "g5-place-value/priority-pre-key.pdf",
+        "items": 7,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g5-place-value/priority-post.pdf",
+        "key": "g5-place-value/priority-post-key.pdf",
+        "items": 7,
+        "pages": 2
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W03",
+      "lessons": [
+       "G5_Numbers_to_1000000",
+       "G5_Numbers_to_10000000",
+       "G5_Read_and_write_numbers_to_10000000",
+       "G5_Powers_of_10",
+       "G5_Number_line_to_10000000",
+       "G5_Compare_and_order_any_integers",
+       "G5_Round_any_integer"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-place-value/essential-pre.pdf",
+        "key": "g5-place-value/essential-pre-key.pdf",
+        "items": 7,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g5-place-value/essential-post.pdf",
+        "key": "g5-place-value/essential-post-key.pdf",
+        "items": 7,
+        "pages": 2
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "G5.NBT.2",
+    "name": "Four Operations",
+    "grade": "G5",
+    "strand": "Multiplication, Division, Operations",
+    "items": "g5-four-operations/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W11",
+      "lessons": [
+       "G5_Add_and_subtract_integers",
+       "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
+       "G5_Solve_problems_with_multiplication",
+       "G5_Short_division",
+       "G5_Division_using_factors",
+       "G5_Introduction_to_long_division",
+       "G5_Long_division_with_remainders",
+       "G5_Solve_problems_with_division",
+       "G5_Reason_from_known_facts",
+       "G5_Multiply_by_10_100_and_1000",
+       "G5_Divide_by_10_100_and_1000",
+       "G5_Mental_calculations_and_estimation",
+       "G5_Rules_of_divisibility",
+       "G5_Primes_to_100",
+       "G5_Solve_multi_step_problems",
+       "G5_Order_of_operations"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-four-operations/standard-pre.pdf",
+        "key": "g5-four-operations/standard-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g5-four-operations/standard-post.pdf",
+        "key": "g5-four-operations/standard-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W11",
+      "lessons": [
+       "G5_Add_and_subtract_integers",
+       "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
+       "G5_Solve_problems_with_multiplication",
+       "G5_Short_division",
+       "G5_Division_using_factors",
+       "G5_Introduction_to_long_division",
+       "G5_Long_division_with_remainders",
+       "G5_Solve_problems_with_division",
+       "G5_Reason_from_known_facts",
+       "G5_Multiply_by_10_100_and_1000",
+       "G5_Divide_by_10_100_and_1000",
+       "G5_Mental_calculations_and_estimation",
+       "G5_Rules_of_divisibility",
+       "G5_Primes_to_100",
+       "G5_Solve_multi_step_problems",
+       "G5_Order_of_operations"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-four-operations/priority-pre.pdf",
+        "key": "g5-four-operations/priority-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g5-four-operations/priority-post.pdf",
+        "key": "g5-four-operations/priority-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W11",
+      "lessons": [
+       "G5_Add_and_subtract_integers",
+       "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
+       "G5_Solve_problems_with_multiplication",
+       "G5_Short_division",
+       "G5_Introduction_to_long_division",
+       "G5_Long_division_with_remainders",
+       "G5_Solve_problems_with_division",
+       "G5_Multiply_by_10_100_and_1000",
+       "G5_Divide_by_10_100_and_1000",
+       "G5_Primes_to_100",
+       "G5_Order_of_operations"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-four-operations/essential-pre.pdf",
+        "key": "g5-four-operations/essential-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g5-four-operations/essential-post.pdf",
+        "key": "g5-four-operations/essential-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "G5.NBT.3",
+    "name": "Decimals",
+    "grade": "G5",
+    "strand": "Fractions, Decimals and Percentages",
+    "items": "g5-decimals/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W09",
+      "lessons": [
+       "G5_Place_value_within_1",
+       "G5_Place_value_integers_and_decimals",
+       "G5_Compare_digit_values",
+       "G5_Read_write_decimals_thousandths",
+       "G5_Round_decimals",
+       "G5_Add_and_subtract_decimals",
+       "G5_Multiply_by_10_100_and_1000",
+       "G5_Divide_by_10_100_and_1000",
+       "G5_Powers_of_10_with_exponents",
+       "G5_Multiply_decimals_by_integers",
+       "G5_Multiply_decimals_by_decimals",
+       "G5_Divide_decimals_by_integers",
+       "G5_Divide_by_a_decimal",
+       "G5_Multiply_and_divide_decimals_in_context"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-decimals/standard-pre.pdf",
+        "key": "g5-decimals/standard-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g5-decimals/standard-post.pdf",
+        "key": "g5-decimals/standard-post-key.pdf",
+        "items": 8,
+        "pages": 2
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W09",
+      "lessons": [
+       "G5_Place_value_within_1",
+       "G5_Place_value_integers_and_decimals",
+       "G5_Compare_digit_values",
+       "G5_Read_write_decimals_thousandths",
+       "G5_Round_decimals",
+       "G5_Add_and_subtract_decimals",
+       "G5_Multiply_by_10_100_and_1000",
+       "G5_Divide_by_10_100_and_1000",
+       "G5_Powers_of_10_with_exponents",
+       "G5_Multiply_decimals_by_integers",
+       "G5_Multiply_decimals_by_decimals",
+       "G5_Divide_decimals_by_integers",
+       "G5_Divide_by_a_decimal",
+       "G5_Multiply_and_divide_decimals_in_context"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-decimals/priority-pre.pdf",
+        "key": "g5-decimals/priority-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g5-decimals/priority-post.pdf",
+        "key": "g5-decimals/priority-post-key.pdf",
+        "items": 8,
+        "pages": 2
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W09",
+      "lessons": [
+       "G5_Place_value_within_1",
+       "G5_Place_value_integers_and_decimals",
+       "G5_Compare_digit_values",
+       "G5_Read_write_decimals_thousandths",
+       "G5_Add_and_subtract_decimals",
+       "G5_Multiply_by_10_100_and_1000",
+       "G5_Divide_by_10_100_and_1000",
+       "G5_Powers_of_10_with_exponents",
+       "G5_Multiply_decimals_by_integers",
+       "G5_Multiply_decimals_by_decimals",
+       "G5_Divide_decimals_by_integers",
+       "G5_Divide_by_a_decimal"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-decimals/essential-pre.pdf",
+        "key": "g5-decimals/essential-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g5-decimals/essential-post.pdf",
+        "key": "g5-decimals/essential-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "G5.OA.2",
+    "name": "Algebra",
+    "grade": "G5",
+    "strand": "Multiplication, Division, Operations",
+    "items": "g5-algebra/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W13",
+      "lessons": [
+       "G5_Evaluate_expressions_with_brackets",
+       "G5_Write_and_interpret_numerical_expressions",
+       "G5_1_step_function_machines",
+       "G5_2_step_function_machines",
+       "G5_Generate_two_sequences",
+       "G5_Form_ordered_pairs"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-algebra/standard-pre.pdf",
+        "key": "g5-algebra/standard-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g5-algebra/standard-post.pdf",
+        "key": "g5-algebra/standard-post-key.pdf",
+        "items": 6,
+        "pages": 3
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W13",
+      "lessons": [
+       "G5_Evaluate_expressions_with_brackets",
+       "G5_Write_and_interpret_numerical_expressions",
+       "G5_1_step_function_machines",
+       "G5_Generate_two_sequences",
+       "G5_Form_ordered_pairs"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-algebra/priority-pre.pdf",
+        "key": "g5-algebra/priority-pre-key.pdf",
+        "items": 5,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g5-algebra/priority-post.pdf",
+        "key": "g5-algebra/priority-post-key.pdf",
+        "items": 5,
+        "pages": 2
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W13",
+      "lessons": [
+       "G5_Evaluate_expressions_with_brackets",
+       "G5_Write_and_interpret_numerical_expressions",
+       "G5_1_step_function_machines",
+       "G5_Generate_two_sequences",
+       "G5_Form_ordered_pairs"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-algebra/essential-pre.pdf",
+        "key": "g5-algebra/essential-pre-key.pdf",
+        "items": 5,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g5-algebra/essential-post.pdf",
+        "key": "g5-algebra/essential-post-key.pdf",
+        "items": 5,
+        "pages": 2
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "G5.NF.1",
+    "name": "Fractions A",
+    "grade": "G5",
+    "strand": "Fractions, Decimals and Percentages",
+    "items": "g5-fractions-a/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W16",
+      "lessons": [
+       "G5_Equivalent_fractions_and_simplifying",
+       "G5_Equivalent_fractions_on_a_number_line",
+       "G5_Compare_and_order_denominator",
+       "G5_Compare_and_order_numerator",
+       "G5_Add_and_subtract_simple_fractions",
+       "G5_Add_and_subtract_any_two_fractions",
+       "G5_Add_mixed_numbers",
+       "G5_Subtract_mixed_numbers",
+       "G5_Multi_step_problems"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-fractions-a/standard-pre.pdf",
+        "key": "g5-fractions-a/standard-pre-key.pdf",
+        "items": 7,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g5-fractions-a/standard-post.pdf",
+        "key": "g5-fractions-a/standard-post-key.pdf",
+        "items": 7,
+        "pages": 2
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W16",
+      "lessons": [
+       "G5_Equivalent_fractions_and_simplifying",
+       "G5_Equivalent_fractions_on_a_number_line",
+       "G5_Compare_and_order_denominator",
+       "G5_Compare_and_order_numerator",
+       "G5_Add_and_subtract_simple_fractions",
+       "G5_Add_and_subtract_any_two_fractions",
+       "G5_Add_mixed_numbers",
+       "G5_Subtract_mixed_numbers"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-fractions-a/priority-pre.pdf",
+        "key": "g5-fractions-a/priority-pre-key.pdf",
+        "items": 6,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g5-fractions-a/priority-post.pdf",
+        "key": "g5-fractions-a/priority-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W16",
+      "lessons": [
+       "G5_Equivalent_fractions_and_simplifying",
+       "G5_Equivalent_fractions_on_a_number_line",
+       "G5_Compare_and_order_denominator",
+       "G5_Add_and_subtract_simple_fractions",
+       "G5_Add_and_subtract_any_two_fractions",
+       "G5_Add_mixed_numbers",
+       "G5_Subtract_mixed_numbers"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-fractions-a/essential-pre.pdf",
+        "key": "g5-fractions-a/essential-pre-key.pdf",
+        "items": 5,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g5-fractions-a/essential-post.pdf",
+        "key": "g5-fractions-a/essential-post-key.pdf",
+        "items": 5,
+        "pages": 2
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "G5.NF.2",
+    "name": "Fractions B",
+    "grade": "G5",
+    "strand": "Fractions, Decimals and Percentages",
+    "items": "g5-fractions-b/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W18",
+      "lessons": [
+       "G5_Multiply_fractions_by_integers",
+       "G5_Multiply_fractions_by_fractions",
+       "G5_Multiplication_as_scaling",
+       "G5_Area_rectangle_fractional_sides",
+       "G5_Divide_a_fraction_by_an_integer",
+       "G5_Divide_any_fraction_by_an_integer",
+       "G5_Mixed_questions_with_fractions",
+       "G5_Fraction_of_an_amount",
+       "G5_Fraction_of_an_amount_find_the_whole",
+       "G5_Divide_whole_by_unit_fraction"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-fractions-b/standard-pre.pdf",
+        "key": "g5-fractions-b/standard-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g5-fractions-b/standard-post.pdf",
+        "key": "g5-fractions-b/standard-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W19",
+      "lessons": [
+       "G5_Multiply_fractions_by_integers",
+       "G5_Multiply_fractions_by_fractions",
+       "G5_Multiplication_as_scaling",
+       "G5_Area_rectangle_fractional_sides",
+       "G5_Divide_a_fraction_by_an_integer",
+       "G5_Divide_any_fraction_by_an_integer",
+       "G5_Mixed_questions_with_fractions",
+       "G5_Fraction_of_an_amount",
+       "G5_Fraction_of_an_amount_find_the_whole",
+       "G5_Divide_whole_by_unit_fraction"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-fractions-b/priority-pre.pdf",
+        "key": "g5-fractions-b/priority-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g5-fractions-b/priority-post.pdf",
+        "key": "g5-fractions-b/priority-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W18",
+      "lessons": [
+       "G5_Multiply_fractions_by_integers",
+       "G5_Multiply_fractions_by_fractions",
+       "G5_Multiplication_as_scaling",
+       "G5_Area_rectangle_fractional_sides",
+       "G5_Divide_a_fraction_by_an_integer",
+       "G5_Fraction_of_an_amount",
+       "G5_Fraction_of_an_amount_find_the_whole",
+       "G5_Divide_whole_by_unit_fraction"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-fractions-b/essential-pre.pdf",
+        "key": "g5-fractions-b/essential-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g5-fractions-b/essential-post.pdf",
+        "key": "g5-fractions-b/essential-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "G5.NF.3",
+    "name": "Fractions and Decimals",
+    "grade": "G5",
+    "strand": "Fractions, Decimals and Percentages",
+    "items": "g5-fractions-and-decimals/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W19",
+      "lessons": [
+       "G5_Decimal_and_fraction_equivalents",
+       "G5_Fractions_as_division"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-fractions-and-decimals/standard-pre.pdf",
+        "key": "g5-fractions-and-decimals/standard-pre-key.pdf",
+        "items": 4,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g5-fractions-and-decimals/standard-post.pdf",
+        "key": "g5-fractions-and-decimals/standard-post-key.pdf",
+        "items": 4,
+        "pages": 2
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W19",
+      "lessons": [
+       "G5_Decimal_and_fraction_equivalents",
+       "G5_Fractions_as_division"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-fractions-and-decimals/priority-pre.pdf",
+        "key": "g5-fractions-and-decimals/priority-pre-key.pdf",
+        "items": 4,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g5-fractions-and-decimals/priority-post.pdf",
+        "key": "g5-fractions-and-decimals/priority-post-key.pdf",
+        "items": 4,
+        "pages": 2
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W19",
+      "lessons": [
+       "G5_Decimal_and_fraction_equivalents",
+       "G5_Fractions_as_division"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-fractions-and-decimals/essential-pre.pdf",
+        "key": "g5-fractions-and-decimals/essential-pre-key.pdf",
+        "items": 4,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g5-fractions-and-decimals/essential-post.pdf",
+        "key": "g5-fractions-and-decimals/essential-post-key.pdf",
+        "items": 4,
+        "pages": 2
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "G5.MD.1",
+    "name": "Converting Units",
+    "grade": "G5",
+    "strand": "Measurement",
+    "items": "g5-converting-units/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W21",
+      "lessons": [
+       "G5_Metric_measures",
+       "G5_Convert_metric_measures",
+       "G5_Calculate_with_metric_measures",
+       "G5_Miles_and_kilometres",
+       "G5_Imperial_measures"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-converting-units/standard-pre.pdf",
+        "key": "g5-converting-units/standard-pre-key.pdf",
+        "items": 5,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g5-converting-units/standard-post.pdf",
+        "key": "g5-converting-units/standard-post-key.pdf",
+        "items": 5,
+        "pages": 1
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W21",
+      "lessons": [
+       "G5_Metric_measures",
+       "G5_Convert_metric_measures",
+       "G5_Calculate_with_metric_measures",
+       "G5_Imperial_measures"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-converting-units/priority-pre.pdf",
+        "key": "g5-converting-units/priority-pre-key.pdf",
+        "items": 7,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g5-converting-units/priority-post.pdf",
+        "key": "g5-converting-units/priority-post-key.pdf",
+        "items": 7,
+        "pages": 2
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W21",
+      "lessons": [
+       "G5_Convert_metric_measures",
+       "G5_Calculate_with_metric_measures",
+       "G5_Imperial_measures"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-converting-units/essential-pre.pdf",
+        "key": "g5-converting-units/essential-pre-key.pdf",
+        "items": 5,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g5-converting-units/essential-post.pdf",
+        "key": "g5-converting-units/essential-post-key.pdf",
+        "items": 5,
+        "pages": 1
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "G5.MD.2",
+    "name": "Area, Perimeter and Volume",
+    "grade": "G5",
+    "strand": "Measurement",
+    "items": "g5-area-perimeter-and-volume/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W25",
+      "lessons": [
+       "G5_Convert_customary_units_of_length",
+       "G5_Shapes_same_area",
+       "G5_Area_and_perimeter",
+       "G5_Area_of_a_triangle_counting_squares",
+       "G5_Volume_counting_cubes",
+       "G5_Volume_of_a_cuboid",
+       "G5_Volume_of_composite_solids",
+       "G5_Fraction_line_plots"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-area-perimeter-and-volume/standard-pre.pdf",
+        "key": "g5-area-perimeter-and-volume/standard-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g5-area-perimeter-and-volume/standard-post.pdf",
+        "key": "g5-area-perimeter-and-volume/standard-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W26",
+      "lessons": [
+       "G5_Convert_customary_units_of_length",
+       "G5_Area_and_perimeter",
+       "G5_Area_of_a_triangle_counting_squares",
+       "G5_Volume_counting_cubes",
+       "G5_Volume_of_a_cuboid",
+       "G5_Volume_of_composite_solids",
+       "G5_Fraction_line_plots"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-area-perimeter-and-volume/priority-pre.pdf",
+        "key": "g5-area-perimeter-and-volume/priority-pre-key.pdf",
+        "items": 7,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g5-area-perimeter-and-volume/priority-post.pdf",
+        "key": "g5-area-perimeter-and-volume/priority-post-key.pdf",
+        "items": 7,
+        "pages": 3
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W26",
+      "lessons": [
+       "G5_Convert_customary_units_of_length",
+       "G5_Area_and_perimeter",
+       "G5_Volume_counting_cubes",
+       "G5_Volume_of_a_cuboid",
+       "G5_Volume_of_composite_solids",
+       "G5_Fraction_line_plots"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-area-perimeter-and-volume/essential-pre.pdf",
+        "key": "g5-area-perimeter-and-volume/essential-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g5-area-perimeter-and-volume/essential-post.pdf",
+        "key": "g5-area-perimeter-and-volume/essential-post-key.pdf",
+        "items": 6,
+        "pages": 3
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "G5.MD.3",
+    "name": "Statistics",
+    "grade": "G5",
+    "strand": "Statistics and Data",
+    "items": "g5-statistics/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W28",
+      "lessons": [
+       "G5_Dual_bar_charts",
+       "G5_The_mean",
+       "G5_Line_graphs"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-statistics/standard-pre.pdf",
+        "key": "g5-statistics/standard-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g5-statistics/standard-post.pdf",
+        "key": "g5-statistics/standard-post-key.pdf",
+        "items": 6,
+        "pages": 3
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W28",
+      "lessons": [
+       "G5_The_mean",
+       "G5_Line_graphs"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-statistics/priority-pre.pdf",
+        "key": "g5-statistics/priority-pre-key.pdf",
+        "items": 4,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g5-statistics/priority-post.pdf",
+        "key": "g5-statistics/priority-post-key.pdf",
+        "items": 4,
+        "pages": 2
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W28",
+      "lessons": [
+       "G5_The_mean",
+       "G5_Line_graphs"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-statistics/essential-pre.pdf",
+        "key": "g5-statistics/essential-pre-key.pdf",
+        "items": 4,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g5-statistics/essential-post.pdf",
+        "key": "g5-statistics/essential-post-key.pdf",
+        "items": 4,
+        "pages": 2
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "G5.G.1",
+    "name": "Shape",
+    "grade": "G5",
+    "strand": "Geometry",
+    "items": "g5-shape/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W29",
+      "lessons": [
+       "G5_Measure_and_classify_angles",
+       "G5_Calculate_angles",
+       "G5_Draw_shapes_accurately",
+       "G5_Classify_two_dimensional_figures_in_a_hierarchy"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-shape/standard-pre.pdf",
+        "key": "g5-shape/standard-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g5-shape/standard-post.pdf",
+        "key": "g5-shape/standard-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W29",
+      "lessons": [
+       "G5_Measure_and_classify_angles",
+       "G5_Calculate_angles",
+       "G5_Classify_two_dimensional_figures_in_a_hierarchy"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-shape/priority-pre.pdf",
+        "key": "g5-shape/priority-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g5-shape/priority-post.pdf",
+        "key": "g5-shape/priority-post-key.pdf",
+        "items": 6,
+        "pages": 3
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W29",
+      "lessons": [
+       "G5_Measure_and_classify_angles",
+       "G5_Calculate_angles",
+       "G5_Classify_two_dimensional_figures_in_a_hierarchy"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-shape/essential-pre.pdf",
+        "key": "g5-shape/essential-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g5-shape/essential-post.pdf",
+        "key": "g5-shape/essential-post-key.pdf",
+        "items": 6,
+        "pages": 3
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "G5.G.2",
+    "name": "Position and Direction",
+    "grade": "G5",
+    "strand": "Geometry",
+    "items": "g5-position-and-direction/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W37",
+      "lessons": [
+       "G5_The_first_quadrant"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-position-and-direction/standard-pre.pdf",
+        "key": "g5-position-and-direction/standard-pre-key.pdf",
+        "items": 3,
+        "pages": 1
+       },
+       "post": {
+        "paper": "g5-position-and-direction/standard-post.pdf",
+        "key": "g5-position-and-direction/standard-post-key.pdf",
+        "items": 3,
+        "pages": 1
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W37",
+      "lessons": [
+       "G5_The_first_quadrant"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-position-and-direction/priority-pre.pdf",
+        "key": "g5-position-and-direction/priority-pre-key.pdf",
+        "items": 3,
+        "pages": 1
+       },
+       "post": {
+        "paper": "g5-position-and-direction/priority-post.pdf",
+        "key": "g5-position-and-direction/priority-post-key.pdf",
+        "items": 3,
+        "pages": 1
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W37",
+      "lessons": [
+       "G5_The_first_quadrant"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-position-and-direction/essential-pre.pdf",
+        "key": "g5-position-and-direction/essential-pre-key.pdf",
+        "items": 3,
+        "pages": 1
+       },
+       "post": {
+        "paper": "g5-position-and-direction/essential-post.pdf",
+        "key": "g5-position-and-direction/essential-post-key.pdf",
+        "items": 3,
+        "pages": 1
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "G5.OA.1",
+    "name": "Ratio",
+    "grade": "G5",
+    "strand": "Multiplication, Division, Operations",
+    "items": "g5-ratio/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W18",
+      "lessons": [
+       "G5_Add_or_multiply"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-ratio/standard-pre.pdf",
+        "key": "g5-ratio/standard-pre-key.pdf",
+        "items": 3,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g5-ratio/standard-post.pdf",
+        "key": "g5-ratio/standard-post-key.pdf",
+        "items": 3,
+        "pages": 1
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "G5.OA.3",
+    "name": "Projects & Taskmaster",
+    "grade": "G5",
+    "strand": "Multiplication, Division, Operations",
+    "items": "g5-projects-taskmaster/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W38",
+      "lessons": [
+       "G5_Consolidation_of_arithmetic",
+       "G5_Problem_solving_across_strands",
+       "G5_Endofyear_investigation_projects",
+       "G5_Reasoning_tasks"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g5-projects-taskmaster/standard-pre.pdf",
+        "key": "g5-projects-taskmaster/standard-pre-key.pdf",
+        "items": 7,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g5-projects-taskmaster/standard-post.pdf",
+        "key": "g5-projects-taskmaster/standard-post-key.pdf",
+        "items": 7,
+        "pages": 2
+       }
+      }
+     }
+    }
    }
   ],
   "no_test": [
@@ -2421,76 +3505,6 @@
    {
     "unit": "G4.NBT.5",
     "name": "Negative Numbers",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G5.NBT.1",
-    "name": "Place Value",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G5.NBT.2",
-    "name": "Four Operations",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G5.NBT.3",
-    "name": "Decimals",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G5.OA.2",
-    "name": "Algebra",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G5.NF.1",
-    "name": "Fractions A",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G5.NF.2",
-    "name": "Fractions B",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G5.NF.3",
-    "name": "Fractions and Decimals",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G5.MD.1",
-    "name": "Converting Units",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G5.MD.2",
-    "name": "Area, Perimeter and Volume",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G5.MD.3",
-    "name": "Statistics",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G5.G.1",
-    "name": "Shape",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G5.G.2",
-    "name": "Position and Direction",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G5.OA.1",
-    "name": "Ratio",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G5.OA.3",
-    "name": "Projects & Taskmaster",
     "why": "no lessons of its own on the calendar"
    }
   ]
