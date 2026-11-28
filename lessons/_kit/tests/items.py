@@ -72,8 +72,17 @@ def lines_(*ls):
     return ''.join(frame(x) for x in ls)
 
 
+FRK_RE = re.compile(r'⟦f:(.*?)⟧')          # ⟦f:3/4⟧ after a stacked pair of boxes: the fraction it answers
+
+
+def FB(n, d, whole=None):
+    """a stacked fraction answer: a numerator box over a denominator box (a mixed number: a box for the whole first)."""
+    w = B(whole) if whole is not None else ''
+    return f'{w}{RH.frac_html(B(n), B(d))}⟦f:{(str(whole) + " ") if whole is not None else ""}{n}/{d}⟧'
+
+
 def strip_keys(html):
-    return CHO_RE.sub('', KEY_RE.sub('', html or ''))
+    return FRK_RE.sub('', CHO_RE.sub('', KEY_RE.sub('', html or '')))
 
 
 def keys_of(html):
@@ -100,6 +109,10 @@ def I(skill, part, prompt, work='', svg=None, a=None, stars=1, **kw):
     rc = right_choices(work)
     it['keys'] = ks
     it['circle'] = rc
+    fr = FRK_RE.findall(work + (prompt or ''))
+    it['fracs'] = fr
+    if a is None and fr and len(fr) * 2 >= len(ks) - sum(' ' in f for f in fr):
+        a = ', '.join(fr + [f'circle {c}' for c in rc])
     if a is None:
         a = ', '.join(ks + [f'circle {c}' for c in rc]) if (ks or rc) else ''
     it['a'] = a
@@ -297,3 +310,112 @@ def numbers_row(nums, fs=40, gap=46):
         b += f'<text x="{x + w / 2:.1f}" y="{fs + 6}" {F} font-size="{fs}" font-weight="700" text-anchor="middle">{t}</text>'
         x += w + gap
     return _svg(x - gap + 6, fs * 1.5 + 8, b)
+
+
+# ------------------------------------------------------------------ lesson test pictures (Phase 4, 28 Nov)
+def fbar(d, shaded, W=360, H=54, color="#7fb3e6"):
+    """a bar split into d equal parts, the first `shaded` filled (fractions of a whole)."""
+    w = W / d
+    body = ''.join(f'<rect x="{4 + i * w:.1f}" y="4" width="{w:.1f}" height="{H}" fill="{color if i < shaded else "#fff"}" '
+                   f'stroke="{INK}" stroke-width="2.5"/>' for i in range(d))
+    return _svg(W + 8, H + 8, body)
+
+
+def fbars(*bars, gap=14, W=360, H=46):
+    """bars under each other: fbars((4, 3), (8, 6)) = 3 of 4 parts, then 6 of 8 parts, same length."""
+    out, y = [], 4
+    for d, s in bars:
+        w = W / d
+        out += [f'<rect x="{4 + i * w:.1f}" y="{y}" width="{w:.1f}" height="{H}" fill="{"#7fb3e6" if i < s else "#fff"}" '
+                f'stroke="{INK}" stroke-width="2.5"/>' for i in range(d)]
+        y += H + gap
+    return _svg(W + 8, y - gap + 4, ''.join(out))
+
+
+def fline(d, wholes=1, arrow=None, W=520, fs=26, label_parts=False):
+    """a number line 0..wholes cut into 1/d steps; whole numbers labeled; arrow above tick number `arrow` (in d-ths)."""
+    n = d * wholes; x0, y = 24, 52; step = (W - 48) / n
+    body = [f'<line x1="{x0}" y1="{y}" x2="{x0 + n * step:.1f}" y2="{y}" stroke="{INK}" stroke-width="3"/>']
+    for i in range(n + 1):
+        x = x0 + i * step; big_ = i % d == 0
+        body.append(f'<line x1="{x:.1f}" y1="{y - (14 if big_ else 9)}" x2="{x:.1f}" y2="{y + (14 if big_ else 9)}" stroke="{INK}" stroke-width="{3 if big_ else 2}"/>')
+        if big_: body.append(f'<text x="{x:.1f}" y="{y + 16 + fs}" font-size="{fs}" text-anchor="middle" {F}>{i // d}</text>')
+    if arrow is not None:
+        x = x0 + arrow * step
+        body.append(f'<path d="M{x:.1f},{y - 18} l-9,-16 h18 z" fill="{ORANGE}"/>')
+    return _svg(W, y + fs + 24, ''.join(body))
+
+
+def grid_rect(cols, rows, cell=34, shade=True):
+    """a rectangle of unit squares (area by counting)."""
+    body = ''.join(f'<rect x="{4 + c * cell}" y="{4 + r * cell}" width="{cell}" height="{cell}" fill="{"#cfe3f7" if shade else "#fff"}" '
+                   f'stroke="{INK}" stroke-width="2"/>' for r in range(rows) for c in range(cols))
+    return _svg(cols * cell + 8, rows * cell + 8, body)
+
+
+def shape_cells(cells, cell=34):
+    """a shape made of unit squares: cells = [(col, row), ...]."""
+    mc = max(c for c, r in cells) + 1; mr = max(r for c, r in cells) + 1
+    body = ''.join(f'<rect x="{4 + c * cell}" y="{4 + r * cell}" width="{cell}" height="{cell}" fill="#cfe3f7" stroke="{INK}" stroke-width="2"/>'
+                   for c, r in cells)
+    return _svg(mc * cell + 8, mr * cell + 8, body)
+
+
+def rect_lab(w, h, top, side, scale=None, fs=26, fill="#e8f1e4"):
+    """a rectangle with its side lengths written on the top and the left side (labels are text, e.g. '6 cm')."""
+    sc = scale or min(300 / w, 150 / h)
+    W, Hh = w * sc, h * sc
+    x0, y0 = 70, 40
+    body = (f'<rect x="{x0}" y="{y0}" width="{W:.0f}" height="{Hh:.0f}" fill="{fill}" stroke="{INK}" stroke-width="3"/>'
+            f'<text x="{x0 + W / 2:.0f}" y="{y0 - 10}" font-size="{fs}" text-anchor="middle" {F}>{top}</text>'
+            f'<text x="{x0 - 8}" y="{y0 + Hh / 2 + fs / 3:.0f}" font-size="{fs}" text-anchor="end" {F}>{side}</text>')
+    return _svg(x0 + W + 20, y0 + Hh + 14, body)
+
+
+def poly_lab(pts, labels, fs=24, fill="#e8f1e4"):
+    """a polygon (points in px) with a label at the middle of each side, pushed outwards."""
+    cx = sum(p[0] for p in pts) / len(pts); cy = sum(p[1] for p in pts) / len(pts)
+    body = [f'<polygon points="{" ".join(f"{x},{y}" for x, y in pts)}" fill="{fill}" stroke="{INK}" stroke-width="3"/>']
+    for i, lab in enumerate(labels):
+        if not lab: continue
+        (x1, y1), (x2, y2) = pts[i], pts[(i + 1) % len(pts)]
+        mx, my = (x1 + x2) / 2, (y1 + y2) / 2
+        dx, dy = mx - cx, my - cy; L = max(1, (dx * dx + dy * dy) ** .5)
+        tx, ty = mx + dx / L * 30, my + dy / L * 30 + fs / 3
+        body.append(f'<text x="{tx:.0f}" y="{ty:.0f}" font-size="{fs}" text-anchor="middle" {F}>{lab}</text>')
+    xs = [p[0] for p in pts]; ys = [p[1] for p in pts]
+    return _svg(max(xs) + 70, max(ys) + 50, ''.join(body))
+
+
+def bar_chart(labels, values, step=2, top=None, W=440, H=220, fs=20, color="#7fb3e6"):
+    """a vertical bar chart with a scale (gridlines every `step`)."""
+    top = top or (max(values) + step - 1) // step * step
+    x0, y0 = 50, 14; ph = H - 50; bw = (W - x0 - 10) / len(values)
+    body = []
+    for v in range(0, top + 1, step):
+        y = y0 + ph - v / top * ph
+        body.append(f'<line x1="{x0}" y1="{y:.1f}" x2="{W - 6}" y2="{y:.1f}" stroke="#bbb" stroke-width="1"/>'
+                    f'<text x="{x0 - 6}" y="{y + 6:.1f}" font-size="{fs}" text-anchor="end" {F}>{v}</text>')
+    for i, (lab, v) in enumerate(zip(labels, values)):
+        x = x0 + i * bw + bw * .18; h = v / top * ph
+        body.append(f'<rect x="{x:.1f}" y="{y0 + ph - h:.1f}" width="{bw * .64:.1f}" height="{h:.1f}" fill="{color}" stroke="{INK}" stroke-width="2"/>'
+                    f'<text x="{x + bw * .32:.1f}" y="{y0 + ph + fs + 6}" font-size="{fs}" text-anchor="middle" {F}>{lab}</text>')
+    body.append(f'<line x1="{x0}" y1="{y0}" x2="{x0}" y2="{y0 + ph}" stroke="{INK}" stroke-width="2.5"/>'
+                f'<line x1="{x0}" y1="{y0 + ph}" x2="{W - 6}" y2="{y0 + ph}" stroke="{INK}" stroke-width="2.5"/>')
+    return _svg(W, H, ''.join(body))
+
+
+def table_svg(rows, cw=110, rh=44, fs=24, head=True):
+    """a small table (list of rows of strings); first row shaded as a header."""
+    nc = max(len(r) for r in rows)
+    body = []
+    for i, r in enumerate(rows):
+        for j, t in enumerate(r):
+            body.append(f'<rect x="{4 + j * cw}" y="{4 + i * rh}" width="{cw}" height="{rh}" fill="{"#eef2f7" if head and i == 0 else "#fff"}" '
+                        f'stroke="{INK}" stroke-width="2"/><text x="{4 + j * cw + cw / 2}" y="{4 + i * rh + rh / 2 + fs / 3}" '
+                        f'font-size="{fs}" text-anchor="middle" {F}>{t}</text>')
+    return _svg(nc * cw + 8, len(rows) * rh + 8, ''.join(body))
+
+
+def clock(h, m, r=62):
+    return SV.clock(h, m, r=r)

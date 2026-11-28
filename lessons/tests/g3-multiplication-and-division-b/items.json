@@ -1,0 +1,1645 @@
+{
+ "unit": "G3.OA.2",
+ "name": "Multiplication and Division B",
+ "grade": "G3",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "essential": {
+   "name": "Essential pacing",
+   "test_week": "W07",
+   "lessons": [
+    "G3_Properties_of_multiplication",
+    "G3_Find_the_rule_in_an_input_output_table",
+    "G3_Two_step_word_problems_with_the_four_operations",
+    "G3_Factor_pairs"
+   ],
+   "pre": {
+    "paper": "essential-pre.pdf",
+    "key": "essential-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_OA_2_L03a",
+      "ccss": "3.OA.B.5",
+      "lesson": "G3_Properties_of_multiplication",
+      "week": "W06",
+      "prompt": "Fill in.",
+      "stem": "6 × 4 = (5 × 4) + (1 × 4) = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "24",
+      "accept": [
+       "24"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"6 times 4 equals (5 times 4) plus (1 times 4) equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G3_OA_2_L04a",
+      "ccss": "3.OA.D.9",
+      "lesson": "G3_Find_the_rule_in_an_input_output_table",
+      "week": "W07",
+      "prompt": "Find the rule. Write the missing output.",
+      "stem": "Rule: add ___ . Output: ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "3, 9",
+      "accept": [
+       "3, 9",
+       "3 9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "3",
+        "kind": "number",
+        "accept": [
+         "3"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "9",
+        "kind": "number",
+        "accept": [
+         "9"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Find the rule. Write the missing output.\" Point to the picture. Read: \"Rule: add blank. Output: blank\""
+     },
+     {
+      "n": 3,
+      "id": "G3_OA_2_L05a",
+      "ccss": "3.OA.D.8",
+      "lesson": "G3_Two_step_word_problems_with_the_four_operations",
+      "week": "W07",
+      "prompt": "Find how many eggs are left.",
+      "stem": "4 boxes of 6 eggs. 5 eggs break. ___ eggs",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "19",
+      "accept": [
+       "19"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find how many eggs are left.\" Read: \"4 boxes of 6 eggs. 5 eggs break. blank eggs\""
+     },
+     {
+      "n": 4,
+      "id": "G3_OA_2_L06a",
+      "ccss": "3.OA.A.4",
+      "lesson": "G3_Factor_pairs",
+      "week": "W07",
+      "prompt": "Find the missing number.",
+      "stem": "4 × ___ = 36",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "9",
+      "accept": [
+       "9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the missing number.\" Read: \"4 times blank equals 36\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "essential-post.pdf",
+    "key": "essential-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_OA_2_L03b",
+      "ccss": "3.OA.B.5",
+      "lesson": "G3_Properties_of_multiplication",
+      "week": "W06",
+      "prompt": "Fill in.",
+      "stem": "8 × 5 = (5 × 5) + (3 × 5) = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "40",
+      "accept": [
+       "40"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"8 times 5 equals (5 times 5) plus (3 times 5) equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G3_OA_2_L04b",
+      "ccss": "3.OA.D.9",
+      "lesson": "G3_Find_the_rule_in_an_input_output_table",
+      "week": "W07",
+      "prompt": "Find the rule. Write the missing output.",
+      "stem": "Rule: add ___ . Output: ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "6, 11",
+      "accept": [
+       "6, 11",
+       "6 11"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "6",
+        "kind": "number",
+        "accept": [
+         "6"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "11",
+        "kind": "number",
+        "accept": [
+         "11"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Find the rule. Write the missing output.\" Point to the picture. Read: \"Rule: add blank. Output: blank\""
+     },
+     {
+      "n": 3,
+      "id": "G3_OA_2_L05b",
+      "ccss": "3.OA.D.8",
+      "lesson": "G3_Two_step_word_problems_with_the_four_operations",
+      "week": "W07",
+      "prompt": "Find how many dates are left.",
+      "stem": "3 bags of 9 dates. 5 dates are eaten. ___ dates",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "22",
+      "accept": [
+       "22"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find how many dates are left.\" Read: \"3 bags of 9 dates. 5 dates are eaten. blank dates\""
+     },
+     {
+      "n": 4,
+      "id": "G3_OA_2_L06b",
+      "ccss": "3.OA.A.4",
+      "lesson": "G3_Factor_pairs",
+      "week": "W07",
+      "prompt": "Find the missing number.",
+      "stem": "7 × ___ = 42",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the missing number.\" Read: \"7 times blank equals 42\""
+     }
+    ]
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "test_week": "W07",
+   "lessons": [
+    "G3_Multiply_by_1_and_0",
+    "G3_Properties_of_multiplication",
+    "G3_Find_the_rule_in_an_input_output_table",
+    "G3_Two_step_word_problems_with_the_four_operations",
+    "G3_Factor_pairs",
+    "G3_Use_factor_pairs",
+    "G3_Correspondence_problems"
+   ],
+   "pre": {
+    "paper": "priority-pre.pdf",
+    "key": "priority-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_OA_2_L01a",
+      "ccss": "3.OA.B.5",
+      "lesson": "G3_Multiply_by_1_and_0",
+      "week": "W05",
+      "prompt": "Fill in.",
+      "stem": "8 × 1 = ___ 8 × 0 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "8, 0",
+      "accept": [
+       "8, 0",
+       "8 0"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "8",
+        "kind": "number",
+        "accept": [
+         "8"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "0",
+        "kind": "number",
+        "accept": [
+         "0"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"8 times 1 equals blank 8 times 0 equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G3_OA_2_L03a",
+      "ccss": "3.OA.B.5",
+      "lesson": "G3_Properties_of_multiplication",
+      "week": "W06",
+      "prompt": "Fill in.",
+      "stem": "6 × 4 = (5 × 4) + (1 × 4) = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "24",
+      "accept": [
+       "24"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"6 times 4 equals (5 times 4) plus (1 times 4) equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G3_OA_2_L04a",
+      "ccss": "3.OA.D.9",
+      "lesson": "G3_Find_the_rule_in_an_input_output_table",
+      "week": "W06",
+      "prompt": "Find the rule. Write the missing output.",
+      "stem": "Rule: add ___ . Output: ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "3, 9",
+      "accept": [
+       "3, 9",
+       "3 9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "3",
+        "kind": "number",
+        "accept": [
+         "3"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "9",
+        "kind": "number",
+        "accept": [
+         "9"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Find the rule. Write the missing output.\" Point to the picture. Read: \"Rule: add blank. Output: blank\""
+     },
+     {
+      "n": 4,
+      "id": "G3_OA_2_L05a",
+      "ccss": "3.OA.D.8",
+      "lesson": "G3_Two_step_word_problems_with_the_four_operations",
+      "week": "W06",
+      "prompt": "Find how many eggs are left.",
+      "stem": "4 boxes of 6 eggs. 5 eggs break. ___ eggs",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "19",
+      "accept": [
+       "19"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find how many eggs are left.\" Read: \"4 boxes of 6 eggs. 5 eggs break. blank eggs\""
+     },
+     {
+      "n": 5,
+      "id": "G3_OA_2_L06a",
+      "ccss": "3.OA.A.4",
+      "lesson": "G3_Factor_pairs",
+      "week": "W07",
+      "prompt": "Find the missing number.",
+      "stem": "4 × ___ = 36",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "9",
+      "accept": [
+       "9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the missing number.\" Read: \"4 times blank equals 36\""
+     },
+     {
+      "n": 6,
+      "id": "G3_OA_2_L07a",
+      "ccss": "3.OA.B.5",
+      "lesson": "G3_Use_factor_pairs",
+      "week": "W07",
+      "prompt": "Fill in. Split 6 into 3 × 2.",
+      "stem": "5 × 6 = 5 × 3 × 2 = ___ × 2 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "15, 30",
+      "accept": [
+       "15, 30",
+       "15 30"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "15",
+        "kind": "number",
+        "accept": [
+         "15"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "30",
+        "kind": "number",
+        "accept": [
+         "30"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in. Split 6 into 3 times 2.\" Read: \"5 times 6 equals 5 times 3 times 2 equals blank times 2 equals blank\""
+     },
+     {
+      "n": 7,
+      "id": "G3_OA_2_L08a",
+      "ccss": "3.OA.A.3",
+      "lesson": "G3_Correspondence_problems",
+      "week": "W07",
+      "prompt": "How many different meals?",
+      "stem": "5 drinks and 4 snacks: ___ meals",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "20",
+      "accept": [
+       "20"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many different meals?\" Read: \"5 drinks and 4 snacks: blank meals\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "priority-post.pdf",
+    "key": "priority-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_OA_2_L01b",
+      "ccss": "3.OA.B.5",
+      "lesson": "G3_Multiply_by_1_and_0",
+      "week": "W05",
+      "prompt": "Fill in.",
+      "stem": "6 × 1 = ___ 6 × 0 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6, 0",
+      "accept": [
+       "6, 0",
+       "6 0"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "6",
+        "kind": "number",
+        "accept": [
+         "6"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "0",
+        "kind": "number",
+        "accept": [
+         "0"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"6 times 1 equals blank 6 times 0 equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G3_OA_2_L03b",
+      "ccss": "3.OA.B.5",
+      "lesson": "G3_Properties_of_multiplication",
+      "week": "W06",
+      "prompt": "Fill in.",
+      "stem": "8 × 5 = (5 × 5) + (3 × 5) = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "40",
+      "accept": [
+       "40"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"8 times 5 equals (5 times 5) plus (3 times 5) equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G3_OA_2_L04b",
+      "ccss": "3.OA.D.9",
+      "lesson": "G3_Find_the_rule_in_an_input_output_table",
+      "week": "W06",
+      "prompt": "Find the rule. Write the missing output.",
+      "stem": "Rule: add ___ . Output: ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "6, 11",
+      "accept": [
+       "6, 11",
+       "6 11"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "6",
+        "kind": "number",
+        "accept": [
+         "6"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "11",
+        "kind": "number",
+        "accept": [
+         "11"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Find the rule. Write the missing output.\" Point to the picture. Read: \"Rule: add blank. Output: blank\""
+     },
+     {
+      "n": 4,
+      "id": "G3_OA_2_L05b",
+      "ccss": "3.OA.D.8",
+      "lesson": "G3_Two_step_word_problems_with_the_four_operations",
+      "week": "W06",
+      "prompt": "Find how many dates are left.",
+      "stem": "3 bags of 9 dates. 5 dates are eaten. ___ dates",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "22",
+      "accept": [
+       "22"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find how many dates are left.\" Read: \"3 bags of 9 dates. 5 dates are eaten. blank dates\""
+     },
+     {
+      "n": 5,
+      "id": "G3_OA_2_L06b",
+      "ccss": "3.OA.A.4",
+      "lesson": "G3_Factor_pairs",
+      "week": "W07",
+      "prompt": "Find the missing number.",
+      "stem": "7 × ___ = 42",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the missing number.\" Read: \"7 times blank equals 42\""
+     },
+     {
+      "n": 6,
+      "id": "G3_OA_2_L07b",
+      "ccss": "3.OA.B.5",
+      "lesson": "G3_Use_factor_pairs",
+      "week": "W07",
+      "prompt": "Fill in. Split 4 into 2 × 2.",
+      "stem": "9 × 4 = 9 × 2 × 2 = ___ × 2 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "18, 36",
+      "accept": [
+       "18, 36",
+       "18 36"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "18",
+        "kind": "number",
+        "accept": [
+         "18"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "36",
+        "kind": "number",
+        "accept": [
+         "36"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in. Split 4 into 2 times 2.\" Read: \"9 times 4 equals 9 times 2 times 2 equals blank times 2 equals blank\""
+     },
+     {
+      "n": 7,
+      "id": "G3_OA_2_L08b",
+      "ccss": "3.OA.A.3",
+      "lesson": "G3_Correspondence_problems",
+      "week": "W07",
+      "prompt": "How many different outfits?",
+      "stem": "4 hats and 6 scarves: ___ outfits",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "24",
+      "accept": [
+       "24"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many different outfits?\" Read: \"4 hats and 6 scarves: blank outfits\""
+     }
+    ]
+   }
+  },
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W07",
+   "lessons": [
+    "G3_Multiply_by_1_and_0",
+    "G3_Divide_a_number_by_1_and_itself",
+    "G3_Properties_of_multiplication",
+    "G3_Find_the_rule_in_an_input_output_table",
+    "G3_Two_step_word_problems_with_the_four_operations",
+    "G3_Factor_pairs",
+    "G3_Use_factor_pairs",
+    "G3_Correspondence_problems",
+    "G3_Efficient_multiplication"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_OA_2_L01a",
+      "ccss": "3.OA.B.5",
+      "lesson": "G3_Multiply_by_1_and_0",
+      "week": "W04",
+      "prompt": "Fill in.",
+      "stem": "8 × 1 = ___ 8 × 0 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "8, 0",
+      "accept": [
+       "8, 0",
+       "8 0"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "8",
+        "kind": "number",
+        "accept": [
+         "8"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "0",
+        "kind": "number",
+        "accept": [
+         "0"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"8 times 1 equals blank 8 times 0 equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G3_OA_2_L02a",
+      "ccss": "3.OA.B.6",
+      "lesson": "G3_Divide_a_number_by_1_and_itself",
+      "week": "W04",
+      "prompt": "Fill in.",
+      "stem": "14 ÷ 1 = ___ 14 ÷ 14 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "14, 1",
+      "accept": [
+       "14, 1",
+       "14 1"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "14",
+        "kind": "number",
+        "accept": [
+         "14"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "1",
+        "kind": "number",
+        "accept": [
+         "1"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"14 divided by 1 equals blank 14 divided by 14 equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G3_OA_2_L03a",
+      "ccss": "3.OA.B.5",
+      "lesson": "G3_Properties_of_multiplication",
+      "week": "W05",
+      "prompt": "Fill in.",
+      "stem": "6 × 4 = (5 × 4) + (1 × 4) = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "24",
+      "accept": [
+       "24"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"6 times 4 equals (5 times 4) plus (1 times 4) equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G3_OA_2_L04a",
+      "ccss": "3.OA.D.9",
+      "lesson": "G3_Find_the_rule_in_an_input_output_table",
+      "week": "W05",
+      "prompt": "Find the rule. Write the missing output.",
+      "stem": "Rule: add ___ . Output: ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "3, 9",
+      "accept": [
+       "3, 9",
+       "3 9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "3",
+        "kind": "number",
+        "accept": [
+         "3"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "9",
+        "kind": "number",
+        "accept": [
+         "9"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Find the rule. Write the missing output.\" Point to the picture. Read: \"Rule: add blank. Output: blank\""
+     },
+     {
+      "n": 5,
+      "id": "G3_OA_2_L05a",
+      "ccss": "3.OA.D.8",
+      "lesson": "G3_Two_step_word_problems_with_the_four_operations",
+      "week": "W06",
+      "prompt": "Find how many eggs are left.",
+      "stem": "4 boxes of 6 eggs. 5 eggs break. ___ eggs",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "19",
+      "accept": [
+       "19"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find how many eggs are left.\" Read: \"4 boxes of 6 eggs. 5 eggs break. blank eggs\""
+     },
+     {
+      "n": 6,
+      "id": "G3_OA_2_L06a",
+      "ccss": "3.OA.A.4",
+      "lesson": "G3_Factor_pairs",
+      "week": "W06",
+      "prompt": "Find the missing number.",
+      "stem": "4 × ___ = 36",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "9",
+      "accept": [
+       "9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the missing number.\" Read: \"4 times blank equals 36\""
+     },
+     {
+      "n": 7,
+      "id": "G3_OA_2_L07a",
+      "ccss": "3.OA.B.5",
+      "lesson": "G3_Use_factor_pairs",
+      "week": "W06",
+      "prompt": "Fill in. Split 6 into 3 × 2.",
+      "stem": "5 × 6 = 5 × 3 × 2 = ___ × 2 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "15, 30",
+      "accept": [
+       "15, 30",
+       "15 30"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "15",
+        "kind": "number",
+        "accept": [
+         "15"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "30",
+        "kind": "number",
+        "accept": [
+         "30"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in. Split 6 into 3 times 2.\" Read: \"5 times 6 equals 5 times 3 times 2 equals blank times 2 equals blank\""
+     },
+     {
+      "n": 8,
+      "id": "G3_OA_2_L08a",
+      "ccss": "3.OA.A.3",
+      "lesson": "G3_Correspondence_problems",
+      "week": "W06",
+      "prompt": "How many different meals?",
+      "stem": "5 drinks and 4 snacks: ___ meals",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "20",
+      "accept": [
+       "20"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many different meals?\" Read: \"5 drinks and 4 snacks: blank meals\""
+     },
+     {
+      "n": 9,
+      "id": "G3_OA_2_L09a",
+      "ccss": "3.OA.B.5",
+      "lesson": "G3_Efficient_multiplication",
+      "week": "W07",
+      "prompt": "Partition 16 into 10 and 6.",
+      "stem": "16 × 4 = 40 + ___ = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "24, 64",
+      "accept": [
+       "24, 64",
+       "24 64"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "24",
+        "kind": "number",
+        "accept": [
+         "24"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "64",
+        "kind": "number",
+        "accept": [
+         "64"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Partition 16 into 10 and 6.\" Read: \"16 times 4 equals 40 plus blank equals blank\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_OA_2_L01b",
+      "ccss": "3.OA.B.5",
+      "lesson": "G3_Multiply_by_1_and_0",
+      "week": "W04",
+      "prompt": "Fill in.",
+      "stem": "6 × 1 = ___ 6 × 0 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6, 0",
+      "accept": [
+       "6, 0",
+       "6 0"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "6",
+        "kind": "number",
+        "accept": [
+         "6"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "0",
+        "kind": "number",
+        "accept": [
+         "0"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"6 times 1 equals blank 6 times 0 equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G3_OA_2_L02b",
+      "ccss": "3.OA.B.6",
+      "lesson": "G3_Divide_a_number_by_1_and_itself",
+      "week": "W04",
+      "prompt": "Fill in.",
+      "stem": "8 ÷ 1 = ___ 8 ÷ 8 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "8, 1",
+      "accept": [
+       "8, 1",
+       "8 1"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "8",
+        "kind": "number",
+        "accept": [
+         "8"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "1",
+        "kind": "number",
+        "accept": [
+         "1"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"8 divided by 1 equals blank 8 divided by 8 equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G3_OA_2_L03b",
+      "ccss": "3.OA.B.5",
+      "lesson": "G3_Properties_of_multiplication",
+      "week": "W05",
+      "prompt": "Fill in.",
+      "stem": "8 × 5 = (5 × 5) + (3 × 5) = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "40",
+      "accept": [
+       "40"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"8 times 5 equals (5 times 5) plus (3 times 5) equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G3_OA_2_L04b",
+      "ccss": "3.OA.D.9",
+      "lesson": "G3_Find_the_rule_in_an_input_output_table",
+      "week": "W05",
+      "prompt": "Find the rule. Write the missing output.",
+      "stem": "Rule: add ___ . Output: ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "6, 11",
+      "accept": [
+       "6, 11",
+       "6 11"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "6",
+        "kind": "number",
+        "accept": [
+         "6"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "11",
+        "kind": "number",
+        "accept": [
+         "11"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Find the rule. Write the missing output.\" Point to the picture. Read: \"Rule: add blank. Output: blank\""
+     },
+     {
+      "n": 5,
+      "id": "G3_OA_2_L05b",
+      "ccss": "3.OA.D.8",
+      "lesson": "G3_Two_step_word_problems_with_the_four_operations",
+      "week": "W06",
+      "prompt": "Find how many dates are left.",
+      "stem": "3 bags of 9 dates. 5 dates are eaten. ___ dates",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "22",
+      "accept": [
+       "22"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find how many dates are left.\" Read: \"3 bags of 9 dates. 5 dates are eaten. blank dates\""
+     },
+     {
+      "n": 6,
+      "id": "G3_OA_2_L06b",
+      "ccss": "3.OA.A.4",
+      "lesson": "G3_Factor_pairs",
+      "week": "W06",
+      "prompt": "Find the missing number.",
+      "stem": "7 × ___ = 42",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the missing number.\" Read: \"7 times blank equals 42\""
+     },
+     {
+      "n": 7,
+      "id": "G3_OA_2_L07b",
+      "ccss": "3.OA.B.5",
+      "lesson": "G3_Use_factor_pairs",
+      "week": "W06",
+      "prompt": "Fill in. Split 4 into 2 × 2.",
+      "stem": "9 × 4 = 9 × 2 × 2 = ___ × 2 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "18, 36",
+      "accept": [
+       "18, 36",
+       "18 36"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "18",
+        "kind": "number",
+        "accept": [
+         "18"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "36",
+        "kind": "number",
+        "accept": [
+         "36"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in. Split 4 into 2 times 2.\" Read: \"9 times 4 equals 9 times 2 times 2 equals blank times 2 equals blank\""
+     },
+     {
+      "n": 8,
+      "id": "G3_OA_2_L08b",
+      "ccss": "3.OA.A.3",
+      "lesson": "G3_Correspondence_problems",
+      "week": "W06",
+      "prompt": "How many different outfits?",
+      "stem": "4 hats and 6 scarves: ___ outfits",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "24",
+      "accept": [
+       "24"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many different outfits?\" Read: \"4 hats and 6 scarves: blank outfits\""
+     },
+     {
+      "n": 9,
+      "id": "G3_OA_2_L09b",
+      "ccss": "3.OA.B.5",
+      "lesson": "G3_Efficient_multiplication",
+      "week": "W07",
+      "prompt": "Partition 13 into 10 and 3.",
+      "stem": "13 × 5 = 50 + ___ = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "15, 65",
+      "accept": [
+       "15, 65",
+       "15 65"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "15",
+        "kind": "number",
+        "accept": [
+         "15"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "65",
+        "kind": "number",
+        "accept": [
+         "65"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Partition 13 into 10 and 3.\" Read: \"13 times 5 equals 50 plus blank equals blank\""
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,1405 @@
+{
+ "unit": "K.NBT.1",
+ "name": "Place Value within 50",
+ "grade": "K",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "essential": {
+   "name": "Essential pacing",
+   "test_week": "W21",
+   "lessons": [
+    "K_1_more_and_1_less",
+    "K_Count_from_20_to_50",
+    "K_20_30_40_and_50",
+    "K_1_more_1_less",
+    "K_Count_by_making_groups_of_tens",
+    "K_Groups_of_tens_and_ones",
+    "K_Partition_into_tens_and_ones"
+   ],
+   "pre": {
+    "paper": "essential-pre.pdf",
+    "key": "essential-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "K_NBT_1_L01a",
+      "ccss": "K.CC.B.4",
+      "lesson": "K_1_more_and_1_less",
+      "week": "W06",
+      "prompt": "Fill in.",
+      "stem": "1 more than 16 is ___ .",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "17",
+      "accept": [
+       "17"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Point to the picture. Read: \"1 more than 16 is blank .\""
+     },
+     {
+      "n": 2,
+      "id": "K_NBT_1_L02a",
+      "ccss": "K.CC.A.1",
+      "lesson": "K_Count_from_20_to_50",
+      "week": "W08",
+      "prompt": "Write the missing numbers.",
+      "stem": "26, 27, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "28, 29",
+      "accept": [
+       "28, 29",
+       "28 29"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "28",
+        "kind": "number",
+        "accept": [
+         "28"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "29",
+        "kind": "number",
+        "accept": [
+         "29"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the missing numbers.\" Read: \"26, 27, blank , blank\""
+     },
+     {
+      "n": 3,
+      "id": "K_NBT_1_L03a",
+      "ccss": "K.CC.A.1",
+      "lesson": "K_20_30_40_and_50",
+      "week": "W08",
+      "prompt": "Count in tens.",
+      "stem": "20, 30, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "40, 50",
+      "accept": [
+       "40, 50",
+       "40 50"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "40",
+        "kind": "number",
+        "accept": [
+         "40"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "50",
+        "kind": "number",
+        "accept": [
+         "50"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Count in tens.\" Read: \"20, 30, blank , blank\""
+     },
+     {
+      "n": 4,
+      "id": "K_NBT_1_L07a",
+      "ccss": "K.NBT.A.1",
+      "lesson": "K_Count_by_making_groups_of_tens",
+      "week": "W20",
+      "prompt": "Circle 10. How many in all?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "14",
+      "accept": [
+       "14"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle 10. How many in all?\" Point to the picture."
+     },
+     {
+      "n": 5,
+      "id": "K_NBT_1_L08a",
+      "ccss": "K.NBT.A.1",
+      "lesson": "K_Groups_of_tens_and_ones",
+      "week": "W20",
+      "prompt": "How many tens? How many ones?",
+      "stem": "___ ten ___ ones",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "1, 7",
+      "accept": [
+       "1, 7",
+       "1 7"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "1",
+        "kind": "number",
+        "accept": [
+         "1"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "7",
+        "kind": "number",
+        "accept": [
+         "7"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"How many tens? How many ones?\" Point to the picture. Read: \"blank ten blank ones\""
+     },
+     {
+      "n": 6,
+      "id": "K_NBT_1_L09a",
+      "ccss": "K.NBT.A.1",
+      "lesson": "K_Partition_into_tens_and_ones",
+      "week": "W21",
+      "prompt": "Fill in.",
+      "stem": "10 + 8 = ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "18",
+      "accept": [
+       "18"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Point to the picture. Read: \"10 plus 8 equals blank\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "essential-post.pdf",
+    "key": "essential-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "K_NBT_1_L01b",
+      "ccss": "K.CC.B.4",
+      "lesson": "K_1_more_and_1_less",
+      "week": "W06",
+      "prompt": "Fill in.",
+      "stem": "1 more than 13 is ___ .",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "14",
+      "accept": [
+       "14"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Point to the picture. Read: \"1 more than 13 is blank .\""
+     },
+     {
+      "n": 2,
+      "id": "K_NBT_1_L02b",
+      "ccss": "K.CC.A.1",
+      "lesson": "K_Count_from_20_to_50",
+      "week": "W08",
+      "prompt": "Write the missing numbers.",
+      "stem": "37, 38, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "39, 40",
+      "accept": [
+       "39, 40",
+       "39 40"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "39",
+        "kind": "number",
+        "accept": [
+         "39"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "40",
+        "kind": "number",
+        "accept": [
+         "40"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the missing numbers.\" Read: \"37, 38, blank , blank\""
+     },
+     {
+      "n": 3,
+      "id": "K_NBT_1_L06b",
+      "ccss": "K.CC.B.4",
+      "lesson": "K_1_more_1_less",
+      "week": "W09",
+      "prompt": "Fill in.",
+      "stem": "1 more than 45 is ___ .",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "46",
+      "accept": [
+       "46"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"1 more than 45 is blank .\""
+     },
+     {
+      "n": 4,
+      "id": "K_NBT_1_L07b",
+      "ccss": "K.NBT.A.1",
+      "lesson": "K_Count_by_making_groups_of_tens",
+      "week": "W20",
+      "prompt": "Circle 10. How many in all?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "17",
+      "accept": [
+       "17"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle 10. How many in all?\" Point to the picture."
+     },
+     {
+      "n": 5,
+      "id": "K_NBT_1_L08b",
+      "ccss": "K.NBT.A.1",
+      "lesson": "K_Groups_of_tens_and_ones",
+      "week": "W20",
+      "prompt": "How many tens? How many ones?",
+      "stem": "___ ten ___ ones",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "1, 5",
+      "accept": [
+       "1, 5",
+       "1 5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "1",
+        "kind": "number",
+        "accept": [
+         "1"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "5",
+        "kind": "number",
+        "accept": [
+         "5"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"How many tens? How many ones?\" Point to the picture. Read: \"blank ten blank ones\""
+     },
+     {
+      "n": 6,
+      "id": "K_NBT_1_L09b",
+      "ccss": "K.NBT.A.1",
+      "lesson": "K_Partition_into_tens_and_ones",
+      "week": "W21",
+      "prompt": "Fill in.",
+      "stem": "10 + 3 = ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "13",
+      "accept": [
+       "13"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Point to the picture. Read: \"10 plus 3 equals blank\""
+     }
+    ]
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "test_week": "W21",
+   "lessons": [
+    "K_1_more_and_1_less",
+    "K_Count_from_20_to_50",
+    "K_20_30_40_and_50",
+    "K_The_number_line_to_50",
+    "K_Estimate_on_a_number_line_to_50",
+    "K_1_more_1_less",
+    "K_Count_by_making_groups_of_tens",
+    "K_Groups_of_tens_and_ones",
+    "K_Partition_into_tens_and_ones"
+   ],
+   "pre": {
+    "paper": "priority-pre.pdf",
+    "key": "priority-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "K_NBT_1_L01a",
+      "ccss": "K.CC.B.4",
+      "lesson": "K_1_more_and_1_less",
+      "week": "W06",
+      "prompt": "Fill in.",
+      "stem": "1 more than 16 is ___ .",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "17",
+      "accept": [
+       "17"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Point to the picture. Read: \"1 more than 16 is blank .\""
+     },
+     {
+      "n": 2,
+      "id": "K_NBT_1_L03a",
+      "ccss": "K.CC.A.1",
+      "lesson": "K_20_30_40_and_50",
+      "week": "W08",
+      "prompt": "Count in tens.",
+      "stem": "20, 30, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "40, 50",
+      "accept": [
+       "40, 50",
+       "40 50"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "40",
+        "kind": "number",
+        "accept": [
+         "40"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "50",
+        "kind": "number",
+        "accept": [
+         "50"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Count in tens.\" Read: \"20, 30, blank , blank\""
+     },
+     {
+      "n": 3,
+      "id": "K_NBT_1_L05a",
+      "ccss": "K.CC.A.2",
+      "lesson": "K_Estimate_on_a_number_line_to_50",
+      "week": "W08",
+      "prompt": "Circle the number at the arrow.",
+      "stem": "",
+      "choices": [
+       "21",
+       "29"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle 29",
+      "accept": [
+       "29"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the number at the arrow.\" Point to the picture. Read the choices: \"21\"; \"29\"."
+     },
+     {
+      "n": 4,
+      "id": "K_NBT_1_L07a",
+      "ccss": "K.NBT.A.1",
+      "lesson": "K_Count_by_making_groups_of_tens",
+      "week": "W20",
+      "prompt": "Circle 10. How many in all?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "14",
+      "accept": [
+       "14"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle 10. How many in all?\" Point to the picture."
+     },
+     {
+      "n": 5,
+      "id": "K_NBT_1_L08a",
+      "ccss": "K.NBT.A.1",
+      "lesson": "K_Groups_of_tens_and_ones",
+      "week": "W20",
+      "prompt": "How many tens? How many ones?",
+      "stem": "___ ten ___ ones",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "1, 7",
+      "accept": [
+       "1, 7",
+       "1 7"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "1",
+        "kind": "number",
+        "accept": [
+         "1"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "7",
+        "kind": "number",
+        "accept": [
+         "7"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"How many tens? How many ones?\" Point to the picture. Read: \"blank ten blank ones\""
+     },
+     {
+      "n": 6,
+      "id": "K_NBT_1_L09a",
+      "ccss": "K.NBT.A.1",
+      "lesson": "K_Partition_into_tens_and_ones",
+      "week": "W21",
+      "prompt": "Fill in.",
+      "stem": "10 + 8 = ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "18",
+      "accept": [
+       "18"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Point to the picture. Read: \"10 plus 8 equals blank\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "priority-post.pdf",
+    "key": "priority-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "K_NBT_1_L02b",
+      "ccss": "K.CC.A.1",
+      "lesson": "K_Count_from_20_to_50",
+      "week": "W08",
+      "prompt": "Write the missing numbers.",
+      "stem": "37, 38, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "39, 40",
+      "accept": [
+       "39, 40",
+       "39 40"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "39",
+        "kind": "number",
+        "accept": [
+         "39"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "40",
+        "kind": "number",
+        "accept": [
+         "40"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the missing numbers.\" Read: \"37, 38, blank , blank\""
+     },
+     {
+      "n": 2,
+      "id": "K_NBT_1_L04b",
+      "ccss": "K.CC.A.2",
+      "lesson": "K_The_number_line_to_50",
+      "week": "W08",
+      "prompt": "What number is the arrow on?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "36",
+      "accept": [
+       "36"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"What number is the arrow on?\" Point to the picture."
+     },
+     {
+      "n": 3,
+      "id": "K_NBT_1_L06b",
+      "ccss": "K.CC.B.4",
+      "lesson": "K_1_more_1_less",
+      "week": "W09",
+      "prompt": "Fill in.",
+      "stem": "1 more than 45 is ___ .",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "46",
+      "accept": [
+       "46"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"1 more than 45 is blank .\""
+     },
+     {
+      "n": 4,
+      "id": "K_NBT_1_L07b",
+      "ccss": "K.NBT.A.1",
+      "lesson": "K_Count_by_making_groups_of_tens",
+      "week": "W20",
+      "prompt": "Circle 10. How many in all?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "17",
+      "accept": [
+       "17"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle 10. How many in all?\" Point to the picture."
+     },
+     {
+      "n": 5,
+      "id": "K_NBT_1_L08b",
+      "ccss": "K.NBT.A.1",
+      "lesson": "K_Groups_of_tens_and_ones",
+      "week": "W20",
+      "prompt": "How many tens? How many ones?",
+      "stem": "___ ten ___ ones",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "1, 5",
+      "accept": [
+       "1, 5",
+       "1 5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "1",
+        "kind": "number",
+        "accept": [
+         "1"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "5",
+        "kind": "number",
+        "accept": [
+         "5"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"How many tens? How many ones?\" Point to the picture. Read: \"blank ten blank ones\""
+     },
+     {
+      "n": 6,
+      "id": "K_NBT_1_L09b",
+      "ccss": "K.NBT.A.1",
+      "lesson": "K_Partition_into_tens_and_ones",
+      "week": "W21",
+      "prompt": "Fill in.",
+      "stem": "10 + 3 = ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "13",
+      "accept": [
+       "13"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Point to the picture. Read: \"10 plus 3 equals blank\""
+     }
+    ]
+   }
+  },
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W20",
+   "lessons": [
+    "K_1_more_and_1_less",
+    "K_Count_from_20_to_50",
+    "K_20_30_40_and_50",
+    "K_The_number_line_to_50",
+    "K_Estimate_on_a_number_line_to_50",
+    "K_1_more_1_less",
+    "K_Count_by_making_groups_of_tens",
+    "K_Groups_of_tens_and_ones",
+    "K_Partition_into_tens_and_ones"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "K_NBT_1_L01a",
+      "ccss": "K.CC.B.4",
+      "lesson": "K_1_more_and_1_less",
+      "week": "W05",
+      "prompt": "Fill in.",
+      "stem": "1 more than 16 is ___ .",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "17",
+      "accept": [
+       "17"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Point to the picture. Read: \"1 more than 16 is blank .\""
+     },
+     {
+      "n": 2,
+      "id": "K_NBT_1_L03a",
+      "ccss": "K.CC.A.1",
+      "lesson": "K_20_30_40_and_50",
+      "week": "W07",
+      "prompt": "Count in tens.",
+      "stem": "20, 30, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "40, 50",
+      "accept": [
+       "40, 50",
+       "40 50"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "40",
+        "kind": "number",
+        "accept": [
+         "40"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "50",
+        "kind": "number",
+        "accept": [
+         "50"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Count in tens.\" Read: \"20, 30, blank , blank\""
+     },
+     {
+      "n": 3,
+      "id": "K_NBT_1_L05a",
+      "ccss": "K.CC.A.2",
+      "lesson": "K_Estimate_on_a_number_line_to_50",
+      "week": "W08",
+      "prompt": "Circle the number at the arrow.",
+      "stem": "",
+      "choices": [
+       "21",
+       "29"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle 29",
+      "accept": [
+       "29"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the number at the arrow.\" Point to the picture. Read the choices: \"21\"; \"29\"."
+     },
+     {
+      "n": 4,
+      "id": "K_NBT_1_L07a",
+      "ccss": "K.NBT.A.1",
+      "lesson": "K_Count_by_making_groups_of_tens",
+      "week": "W19",
+      "prompt": "Circle 10. How many in all?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "14",
+      "accept": [
+       "14"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle 10. How many in all?\" Point to the picture."
+     },
+     {
+      "n": 5,
+      "id": "K_NBT_1_L08a",
+      "ccss": "K.NBT.A.1",
+      "lesson": "K_Groups_of_tens_and_ones",
+      "week": "W20",
+      "prompt": "How many tens? How many ones?",
+      "stem": "___ ten ___ ones",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "1, 7",
+      "accept": [
+       "1, 7",
+       "1 7"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "1",
+        "kind": "number",
+        "accept": [
+         "1"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "7",
+        "kind": "number",
+        "accept": [
+         "7"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"How many tens? How many ones?\" Point to the picture. Read: \"blank ten blank ones\""
+     },
+     {
+      "n": 6,
+      "id": "K_NBT_1_L09a",
+      "ccss": "K.NBT.A.1",
+      "lesson": "K_Partition_into_tens_and_ones",
+      "week": "W20",
+      "prompt": "Fill in.",
+      "stem": "10 + 8 = ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "18",
+      "accept": [
+       "18"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Point to the picture. Read: \"10 plus 8 equals blank\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "K_NBT_1_L02b",
+      "ccss": "K.CC.A.1",
+      "lesson": "K_Count_from_20_to_50",
+      "week": "W07",
+      "prompt": "Write the missing numbers.",
+      "stem": "37, 38, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "39, 40",
+      "accept": [
+       "39, 40",
+       "39 40"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "39",
+        "kind": "number",
+        "accept": [
+         "39"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "40",
+        "kind": "number",
+        "accept": [
+         "40"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the missing numbers.\" Read: \"37, 38, blank , blank\""
+     },
+     {
+      "n": 2,
+      "id": "K_NBT_1_L04b",
+      "ccss": "K.CC.A.2",
+      "lesson": "K_The_number_line_to_50",
+      "week": "W08",
+      "prompt": "What number is the arrow on?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "36",
+      "accept": [
+       "36"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"What number is the arrow on?\" Point to the picture."
+     },
+     {
+      "n": 3,
+      "id": "K_NBT_1_L06b",
+      "ccss": "K.CC.B.4",
+      "lesson": "K_1_more_1_less",
+      "week": "W08",
+      "prompt": "Fill in.",
+      "stem": "1 more than 45 is ___ .",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "46",
+      "accept": [
+       "46"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"1 more than 45 is blank .\""
+     },
+     {
+      "n": 4,
+      "id": "K_NBT_1_L07b",
+      "ccss": "K.NBT.A.1",
+      "lesson": "K_Count_by_making_groups_of_tens",
+      "week": "W19",
+      "prompt": "Circle 10. How many in all?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "17",
+      "accept": [
+       "17"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle 10. How many in all?\" Point to the picture."
+     },
+     {
+      "n": 5,
+      "id": "K_NBT_1_L08b",
+      "ccss": "K.NBT.A.1",
+      "lesson": "K_Groups_of_tens_and_ones",
+      "week": "W20",
+      "prompt": "How many tens? How many ones?",
+      "stem": "___ ten ___ ones",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "1, 5",
+      "accept": [
+       "1, 5",
+       "1 5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "1",
+        "kind": "number",
+        "accept": [
+         "1"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "5",
+        "kind": "number",
+        "accept": [
+         "5"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"How many tens? How many ones?\" Point to the picture. Read: \"blank ten blank ones\""
+     },
+     {
+      "n": 6,
+      "id": "K_NBT_1_L09b",
+      "ccss": "K.NBT.A.1",
+      "lesson": "K_Partition_into_tens_and_ones",
+      "week": "W20",
+      "prompt": "Fill in.",
+      "stem": "10 + 3 = ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "13",
+      "accept": [
+       "13"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Point to the picture. Read: \"10 plus 3 equals blank\""
+     }
+    ]
+   }
+  }
+ }
+}

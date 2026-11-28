@@ -1,0 +1,1828 @@
+{
+ "unit": "G2.NBT.1",
+ "name": "Place Value",
+ "grade": "G2",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "essential": {
+   "name": "Essential pacing",
+   "test_week": "W04",
+   "lessons": [
+    "G2_Represent_numbers_to_100",
+    "G2_Partition_numbers_to_100",
+    "G2_Hundreds",
+    "G2_Represent_numbers_to_1000",
+    "G2_Partition_numbers_to_1000",
+    "G2_Read_write_numbers_to_1000",
+    "G2_Hundreds_tens_and_ones",
+    "G2_Find_1_10_or_100_more_or_less",
+    "G2_Compare_numbers_to_1000"
+   ],
+   "pre": {
+    "paper": "essential-pre.pdf",
+    "key": "essential-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G2_NBT_1_L01a",
+      "ccss": "2.NBT.A.1",
+      "lesson": "G2_Represent_numbers_to_100",
+      "week": "W01",
+      "prompt": "What number is shown?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "63",
+      "accept": [
+       "63"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"What number is shown?\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G2_NBT_1_L02a",
+      "ccss": "2.NBT.A.3",
+      "lesson": "G2_Partition_numbers_to_100",
+      "week": "W01",
+      "prompt": "Fill in.",
+      "stem": "85 = ___ + ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "80, 5",
+      "accept": [
+       "80, 5",
+       "80 5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "80",
+        "kind": "number",
+        "accept": [
+         "80"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "5",
+        "kind": "number",
+        "accept": [
+         "5"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"85 equals blank plus blank\""
+     },
+     {
+      "n": 3,
+      "id": "G2_NBT_1_L03a",
+      "ccss": "2.NBT.A.1",
+      "lesson": "G2_Hundreds",
+      "week": "W01",
+      "prompt": "How many hundreds?",
+      "stem": "___ hundreds",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many hundreds?\" Point to the picture. Read: \"blank hundreds\""
+     },
+     {
+      "n": 4,
+      "id": "G2_NBT_1_L04a",
+      "ccss": "2.NBT.A.1",
+      "lesson": "G2_Represent_numbers_to_1000",
+      "week": "W02",
+      "prompt": "What number is shown?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "346",
+      "accept": [
+       "346"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"What number is shown?\" Point to the picture."
+     },
+     {
+      "n": 5,
+      "id": "G2_NBT_1_L05a",
+      "ccss": "2.NBT.A.3",
+      "lesson": "G2_Partition_numbers_to_1000",
+      "week": "W02",
+      "prompt": "Partition 361.",
+      "stem": "361 = ___ + ___ + ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "300, 60, 1",
+      "accept": [
+       "300, 60, 1",
+       "300 60 1"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "300",
+        "kind": "number",
+        "accept": [
+         "300"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "60",
+        "kind": "number",
+        "accept": [
+         "60"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "1",
+        "kind": "number",
+        "accept": [
+         "1"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Partition 361.\" Read: \"361 equals blank plus blank plus blank\""
+     },
+     {
+      "n": 6,
+      "id": "G2_NBT_1_L07a",
+      "ccss": "2.NBT.A.3",
+      "lesson": "G2_Read_write_numbers_to_1000",
+      "week": "W02",
+      "prompt": "Write the number.",
+      "stem": "five hundred forty = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "540",
+      "accept": [
+       "540"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Read: \"five hundred forty equals blank\""
+     },
+     {
+      "n": 7,
+      "id": "G2_NBT_1_L08a",
+      "ccss": "2.NBT.A.1",
+      "lesson": "G2_Hundreds_tens_and_ones",
+      "week": "W03",
+      "prompt": "Write the number.",
+      "stem": "4 hundreds, 2 tens, 9 ones = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "429",
+      "accept": [
+       "429"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Read: \"4 hundreds, 2 tens, 9 ones equals blank\""
+     },
+     {
+      "n": 8,
+      "id": "G2_NBT_1_L09a",
+      "ccss": "2.NBT.B.8",
+      "lesson": "G2_Find_1_10_or_100_more_or_less",
+      "week": "W03",
+      "prompt": "Fill in.",
+      "stem": "10 more than 296 is ___ .",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "306",
+      "accept": [
+       "306"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"10 more than 296 is blank .\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "essential-post.pdf",
+    "key": "essential-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G2_NBT_1_L01b",
+      "ccss": "2.NBT.A.1",
+      "lesson": "G2_Represent_numbers_to_100",
+      "week": "W01",
+      "prompt": "What number is shown?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "47",
+      "accept": [
+       "47"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"What number is shown?\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G2_NBT_1_L02b",
+      "ccss": "2.NBT.A.3",
+      "lesson": "G2_Partition_numbers_to_100",
+      "week": "W01",
+      "prompt": "Fill in.",
+      "stem": "69 = ___ + ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "60, 9",
+      "accept": [
+       "60, 9",
+       "60 9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "60",
+        "kind": "number",
+        "accept": [
+         "60"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "9",
+        "kind": "number",
+        "accept": [
+         "9"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"69 equals blank plus blank\""
+     },
+     {
+      "n": 3,
+      "id": "G2_NBT_1_L03b",
+      "ccss": "2.NBT.A.1",
+      "lesson": "G2_Hundreds",
+      "week": "W01",
+      "prompt": "How many hundreds?",
+      "stem": "___ hundreds",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "4",
+      "accept": [
+       "4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many hundreds?\" Point to the picture. Read: \"blank hundreds\""
+     },
+     {
+      "n": 4,
+      "id": "G2_NBT_1_L04b",
+      "ccss": "2.NBT.A.1",
+      "lesson": "G2_Represent_numbers_to_1000",
+      "week": "W02",
+      "prompt": "What number is shown?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "257",
+      "accept": [
+       "257"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"What number is shown?\" Point to the picture."
+     },
+     {
+      "n": 5,
+      "id": "G2_NBT_1_L05b",
+      "ccss": "2.NBT.A.3",
+      "lesson": "G2_Partition_numbers_to_1000",
+      "week": "W02",
+      "prompt": "Partition 428.",
+      "stem": "428 = ___ + ___ + ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "400, 20, 8",
+      "accept": [
+       "400, 20, 8",
+       "400 20 8"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "400",
+        "kind": "number",
+        "accept": [
+         "400"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "20",
+        "kind": "number",
+        "accept": [
+         "20"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "8",
+        "kind": "number",
+        "accept": [
+         "8"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Partition 428.\" Read: \"428 equals blank plus blank plus blank\""
+     },
+     {
+      "n": 6,
+      "id": "G2_NBT_1_L07b",
+      "ccss": "2.NBT.A.3",
+      "lesson": "G2_Read_write_numbers_to_1000",
+      "week": "W02",
+      "prompt": "Write the number.",
+      "stem": "three hundred seventy = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "370",
+      "accept": [
+       "370"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Read: \"three hundred seventy equals blank\""
+     },
+     {
+      "n": 7,
+      "id": "G2_NBT_1_L08b",
+      "ccss": "2.NBT.A.1",
+      "lesson": "G2_Hundreds_tens_and_ones",
+      "week": "W03",
+      "prompt": "Write the number.",
+      "stem": "7 hundreds, 6 tens, 2 ones = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "762",
+      "accept": [
+       "762"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Read: \"7 hundreds, 6 tens, 2 ones equals blank\""
+     },
+     {
+      "n": 8,
+      "id": "G2_NBT_1_L10b",
+      "ccss": "2.NBT.A.4",
+      "lesson": "G2_Compare_numbers_to_1000",
+      "week": "W04",
+      "prompt": "Write <, > or =.",
+      "stem": "381 ___ 318",
+      "choices": [],
+      "picture": false,
+      "kind": "text",
+      "answer": ">",
+      "accept": [
+       ">"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Read: \"381 blank 318\""
+     }
+    ]
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "test_week": "W04",
+   "lessons": [
+    "G2_Represent_numbers_to_100",
+    "G2_Partition_numbers_to_100",
+    "G2_Hundreds",
+    "G2_Represent_numbers_to_1000",
+    "G2_Partition_numbers_to_1000",
+    "G2_Flexible_partitioning_of_numbers_to_1000",
+    "G2_Read_write_numbers_to_1000",
+    "G2_Hundreds_tens_and_ones",
+    "G2_Find_1_10_or_100_more_or_less",
+    "G2_Compare_numbers_to_1000",
+    "G2_Order_numbers_to_1000",
+    "G2_Count_in_50s"
+   ],
+   "pre": {
+    "paper": "priority-pre.pdf",
+    "key": "priority-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G2_NBT_1_L01a",
+      "ccss": "2.NBT.A.1",
+      "lesson": "G2_Represent_numbers_to_100",
+      "week": "W01",
+      "prompt": "What number is shown?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "63",
+      "accept": [
+       "63"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"What number is shown?\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G2_NBT_1_L02a",
+      "ccss": "2.NBT.A.3",
+      "lesson": "G2_Partition_numbers_to_100",
+      "week": "W01",
+      "prompt": "Fill in.",
+      "stem": "85 = ___ + ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "80, 5",
+      "accept": [
+       "80, 5",
+       "80 5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "80",
+        "kind": "number",
+        "accept": [
+         "80"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "5",
+        "kind": "number",
+        "accept": [
+         "5"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"85 equals blank plus blank\""
+     },
+     {
+      "n": 3,
+      "id": "G2_NBT_1_L03a",
+      "ccss": "2.NBT.A.1",
+      "lesson": "G2_Hundreds",
+      "week": "W01",
+      "prompt": "How many hundreds?",
+      "stem": "___ hundreds",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many hundreds?\" Point to the picture. Read: \"blank hundreds\""
+     },
+     {
+      "n": 4,
+      "id": "G2_NBT_1_L04a",
+      "ccss": "2.NBT.A.1",
+      "lesson": "G2_Represent_numbers_to_1000",
+      "week": "W01",
+      "prompt": "What number is shown?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "346",
+      "accept": [
+       "346"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"What number is shown?\" Point to the picture."
+     },
+     {
+      "n": 5,
+      "id": "G2_NBT_1_L05a",
+      "ccss": "2.NBT.A.3",
+      "lesson": "G2_Partition_numbers_to_1000",
+      "week": "W02",
+      "prompt": "Partition 361.",
+      "stem": "361 = ___ + ___ + ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "300, 60, 1",
+      "accept": [
+       "300, 60, 1",
+       "300 60 1"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "300",
+        "kind": "number",
+        "accept": [
+         "300"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "60",
+        "kind": "number",
+        "accept": [
+         "60"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "1",
+        "kind": "number",
+        "accept": [
+         "1"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Partition 361.\" Read: \"361 equals blank plus blank plus blank\""
+     },
+     {
+      "n": 6,
+      "id": "G2_NBT_1_L07a",
+      "ccss": "2.NBT.A.3",
+      "lesson": "G2_Read_write_numbers_to_1000",
+      "week": "W02",
+      "prompt": "Write the number.",
+      "stem": "five hundred forty = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "540",
+      "accept": [
+       "540"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Read: \"five hundred forty equals blank\""
+     },
+     {
+      "n": 7,
+      "id": "G2_NBT_1_L09a",
+      "ccss": "2.NBT.B.8",
+      "lesson": "G2_Find_1_10_or_100_more_or_less",
+      "week": "W03",
+      "prompt": "Fill in.",
+      "stem": "10 more than 296 is ___ .",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "306",
+      "accept": [
+       "306"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"10 more than 296 is blank .\""
+     },
+     {
+      "n": 8,
+      "id": "G2_NBT_1_L11a",
+      "ccss": "2.NBT.A.4",
+      "lesson": "G2_Order_numbers_to_1000",
+      "week": "W03",
+      "prompt": "Write in order. Start with the smallest.",
+      "stem": "___ , ___ , ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "158, 518, 581",
+      "accept": [
+       "158, 518, 581",
+       "158 518 581"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "158",
+        "kind": "number",
+        "accept": [
+         "158"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "518",
+        "kind": "number",
+        "accept": [
+         "518"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "581",
+        "kind": "number",
+        "accept": [
+         "581"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write in order. Start with the smallest.\" Point to the picture. Read: \"blank , blank , blank\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "priority-post.pdf",
+    "key": "priority-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G2_NBT_1_L01b",
+      "ccss": "2.NBT.A.1",
+      "lesson": "G2_Represent_numbers_to_100",
+      "week": "W01",
+      "prompt": "What number is shown?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "47",
+      "accept": [
+       "47"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"What number is shown?\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G2_NBT_1_L02b",
+      "ccss": "2.NBT.A.3",
+      "lesson": "G2_Partition_numbers_to_100",
+      "week": "W01",
+      "prompt": "Fill in.",
+      "stem": "69 = ___ + ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "60, 9",
+      "accept": [
+       "60, 9",
+       "60 9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "60",
+        "kind": "number",
+        "accept": [
+         "60"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "9",
+        "kind": "number",
+        "accept": [
+         "9"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"69 equals blank plus blank\""
+     },
+     {
+      "n": 3,
+      "id": "G2_NBT_1_L03b",
+      "ccss": "2.NBT.A.1",
+      "lesson": "G2_Hundreds",
+      "week": "W01",
+      "prompt": "How many hundreds?",
+      "stem": "___ hundreds",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "4",
+      "accept": [
+       "4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many hundreds?\" Point to the picture. Read: \"blank hundreds\""
+     },
+     {
+      "n": 4,
+      "id": "G2_NBT_1_L04b",
+      "ccss": "2.NBT.A.1",
+      "lesson": "G2_Represent_numbers_to_1000",
+      "week": "W01",
+      "prompt": "What number is shown?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "257",
+      "accept": [
+       "257"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"What number is shown?\" Point to the picture."
+     },
+     {
+      "n": 5,
+      "id": "G2_NBT_1_L06b",
+      "ccss": "2.NBT.A.3",
+      "lesson": "G2_Flexible_partitioning_of_numbers_to_1000",
+      "week": "W02",
+      "prompt": "Fill in.",
+      "stem": "563 = 500 + ___ + 13",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "50",
+      "accept": [
+       "50"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"563 equals 500 plus blank plus 13\""
+     },
+     {
+      "n": 6,
+      "id": "G2_NBT_1_L08b",
+      "ccss": "2.NBT.A.1",
+      "lesson": "G2_Hundreds_tens_and_ones",
+      "week": "W03",
+      "prompt": "Write the number.",
+      "stem": "7 hundreds, 6 tens, 2 ones = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "762",
+      "accept": [
+       "762"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Read: \"7 hundreds, 6 tens, 2 ones equals blank\""
+     },
+     {
+      "n": 7,
+      "id": "G2_NBT_1_L10b",
+      "ccss": "2.NBT.A.4",
+      "lesson": "G2_Compare_numbers_to_1000",
+      "week": "W03",
+      "prompt": "Write <, > or =.",
+      "stem": "381 ___ 318",
+      "choices": [],
+      "picture": false,
+      "kind": "text",
+      "answer": ">",
+      "accept": [
+       ">"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Read: \"381 blank 318\""
+     },
+     {
+      "n": 8,
+      "id": "G2_NBT_1_L12b",
+      "ccss": "2.NBT.A.2",
+      "lesson": "G2_Count_in_50s",
+      "week": "W04",
+      "prompt": "Count in 50s.",
+      "stem": "300, 350, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "400, 450",
+      "accept": [
+       "400, 450",
+       "400 450"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "400",
+        "kind": "number",
+        "accept": [
+         "400"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "450",
+        "kind": "number",
+        "accept": [
+         "450"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Count in 50s.\" Read: \"300, 350, blank , blank\""
+     }
+    ]
+   }
+  },
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W03",
+   "lessons": [
+    "G2_Represent_numbers_to_100",
+    "G2_Partition_numbers_to_100",
+    "G2_Hundreds",
+    "G2_Represent_numbers_to_1000",
+    "G2_Partition_numbers_to_1000",
+    "G2_Flexible_partitioning_of_numbers_to_1000",
+    "G2_Read_write_numbers_to_1000",
+    "G2_Hundreds_tens_and_ones",
+    "G2_Find_1_10_or_100_more_or_less",
+    "G2_Compare_numbers_to_1000",
+    "G2_Order_numbers_to_1000",
+    "G2_Count_in_50s"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G2_NBT_1_L01a",
+      "ccss": "2.NBT.A.1",
+      "lesson": "G2_Represent_numbers_to_100",
+      "week": "W01",
+      "prompt": "What number is shown?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "63",
+      "accept": [
+       "63"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"What number is shown?\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G2_NBT_1_L02a",
+      "ccss": "2.NBT.A.3",
+      "lesson": "G2_Partition_numbers_to_100",
+      "week": "W01",
+      "prompt": "Fill in.",
+      "stem": "85 = ___ + ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "80, 5",
+      "accept": [
+       "80, 5",
+       "80 5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "80",
+        "kind": "number",
+        "accept": [
+         "80"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "5",
+        "kind": "number",
+        "accept": [
+         "5"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"85 equals blank plus blank\""
+     },
+     {
+      "n": 3,
+      "id": "G2_NBT_1_L03a",
+      "ccss": "2.NBT.A.1",
+      "lesson": "G2_Hundreds",
+      "week": "W01",
+      "prompt": "How many hundreds?",
+      "stem": "___ hundreds",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many hundreds?\" Point to the picture. Read: \"blank hundreds\""
+     },
+     {
+      "n": 4,
+      "id": "G2_NBT_1_L04a",
+      "ccss": "2.NBT.A.1",
+      "lesson": "G2_Represent_numbers_to_1000",
+      "week": "W01",
+      "prompt": "What number is shown?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "346",
+      "accept": [
+       "346"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"What number is shown?\" Point to the picture."
+     },
+     {
+      "n": 5,
+      "id": "G2_NBT_1_L05a",
+      "ccss": "2.NBT.A.3",
+      "lesson": "G2_Partition_numbers_to_1000",
+      "week": "W02",
+      "prompt": "Partition 361.",
+      "stem": "361 = ___ + ___ + ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "300, 60, 1",
+      "accept": [
+       "300, 60, 1",
+       "300 60 1"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "300",
+        "kind": "number",
+        "accept": [
+         "300"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "60",
+        "kind": "number",
+        "accept": [
+         "60"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "1",
+        "kind": "number",
+        "accept": [
+         "1"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Partition 361.\" Read: \"361 equals blank plus blank plus blank\""
+     },
+     {
+      "n": 6,
+      "id": "G2_NBT_1_L07a",
+      "ccss": "2.NBT.A.3",
+      "lesson": "G2_Read_write_numbers_to_1000",
+      "week": "W02",
+      "prompt": "Write the number.",
+      "stem": "five hundred forty = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "540",
+      "accept": [
+       "540"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Read: \"five hundred forty equals blank\""
+     },
+     {
+      "n": 7,
+      "id": "G2_NBT_1_L09a",
+      "ccss": "2.NBT.B.8",
+      "lesson": "G2_Find_1_10_or_100_more_or_less",
+      "week": "W02",
+      "prompt": "Fill in.",
+      "stem": "10 more than 296 is ___ .",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "306",
+      "accept": [
+       "306"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"10 more than 296 is blank .\""
+     },
+     {
+      "n": 8,
+      "id": "G2_NBT_1_L11a",
+      "ccss": "2.NBT.A.4",
+      "lesson": "G2_Order_numbers_to_1000",
+      "week": "W03",
+      "prompt": "Write in order. Start with the smallest.",
+      "stem": "___ , ___ , ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "158, 518, 581",
+      "accept": [
+       "158, 518, 581",
+       "158 518 581"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "158",
+        "kind": "number",
+        "accept": [
+         "158"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "518",
+        "kind": "number",
+        "accept": [
+         "518"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "581",
+        "kind": "number",
+        "accept": [
+         "581"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write in order. Start with the smallest.\" Point to the picture. Read: \"blank , blank , blank\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G2_NBT_1_L01b",
+      "ccss": "2.NBT.A.1",
+      "lesson": "G2_Represent_numbers_to_100",
+      "week": "W01",
+      "prompt": "What number is shown?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "47",
+      "accept": [
+       "47"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"What number is shown?\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G2_NBT_1_L02b",
+      "ccss": "2.NBT.A.3",
+      "lesson": "G2_Partition_numbers_to_100",
+      "week": "W01",
+      "prompt": "Fill in.",
+      "stem": "69 = ___ + ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "60, 9",
+      "accept": [
+       "60, 9",
+       "60 9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "60",
+        "kind": "number",
+        "accept": [
+         "60"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "9",
+        "kind": "number",
+        "accept": [
+         "9"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"69 equals blank plus blank\""
+     },
+     {
+      "n": 3,
+      "id": "G2_NBT_1_L03b",
+      "ccss": "2.NBT.A.1",
+      "lesson": "G2_Hundreds",
+      "week": "W01",
+      "prompt": "How many hundreds?",
+      "stem": "___ hundreds",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "4",
+      "accept": [
+       "4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many hundreds?\" Point to the picture. Read: \"blank hundreds\""
+     },
+     {
+      "n": 4,
+      "id": "G2_NBT_1_L04b",
+      "ccss": "2.NBT.A.1",
+      "lesson": "G2_Represent_numbers_to_1000",
+      "week": "W01",
+      "prompt": "What number is shown?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "257",
+      "accept": [
+       "257"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"What number is shown?\" Point to the picture."
+     },
+     {
+      "n": 5,
+      "id": "G2_NBT_1_L06b",
+      "ccss": "2.NBT.A.3",
+      "lesson": "G2_Flexible_partitioning_of_numbers_to_1000",
+      "week": "W02",
+      "prompt": "Fill in.",
+      "stem": "563 = 500 + ___ + 13",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "50",
+      "accept": [
+       "50"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"563 equals 500 plus blank plus 13\""
+     },
+     {
+      "n": 6,
+      "id": "G2_NBT_1_L08b",
+      "ccss": "2.NBT.A.1",
+      "lesson": "G2_Hundreds_tens_and_ones",
+      "week": "W02",
+      "prompt": "Write the number.",
+      "stem": "7 hundreds, 6 tens, 2 ones = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "762",
+      "accept": [
+       "762"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Read: \"7 hundreds, 6 tens, 2 ones equals blank\""
+     },
+     {
+      "n": 7,
+      "id": "G2_NBT_1_L10b",
+      "ccss": "2.NBT.A.4",
+      "lesson": "G2_Compare_numbers_to_1000",
+      "week": "W03",
+      "prompt": "Write <, > or =.",
+      "stem": "381 ___ 318",
+      "choices": [],
+      "picture": false,
+      "kind": "text",
+      "answer": ">",
+      "accept": [
+       ">"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Read: \"381 blank 318\""
+     },
+     {
+      "n": 8,
+      "id": "G2_NBT_1_L12b",
+      "ccss": "2.NBT.A.2",
+      "lesson": "G2_Count_in_50s",
+      "week": "W03",
+      "prompt": "Count in 50s.",
+      "stem": "300, 350, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "400, 450",
+      "accept": [
+       "400, 450",
+       "400 450"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "400",
+        "kind": "number",
+        "accept": [
+         "400"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "450",
+        "kind": "number",
+        "accept": [
+         "450"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Count in 50s.\" Read: \"300, 350, blank , blank\""
+     }
+    ]
+   }
+  }
+ }
+}

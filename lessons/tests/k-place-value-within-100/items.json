@@ -1,0 +1,1312 @@
+{
+ "unit": "K.NBT.2",
+ "name": "Place Value within 100",
+ "grade": "K",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "essential": {
+   "name": "Essential pacing",
+   "test_week": "W21",
+   "lessons": [
+    "K_1_more_and_1_less",
+    "K_1_more_1_less",
+    "K_Count_from_50_to_100",
+    "K_Tens_to_100",
+    "K_Partition_into_tens_and_ones"
+   ],
+   "pre": {
+    "paper": "essential-pre.pdf",
+    "key": "essential-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "K_NBT_2_L01a",
+      "ccss": "K.CC.B.4",
+      "lesson": "K_1_more_and_1_less",
+      "week": "W06",
+      "prompt": "Fill in.",
+      "stem": "1 more than 12 is ___ .",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "13",
+      "accept": [
+       "13"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Point to the picture. Read: \"1 more than 12 is blank .\""
+     },
+     {
+      "n": 2,
+      "id": "K_NBT_2_L02a",
+      "ccss": "K.CC.B.4",
+      "lesson": "K_1_more_1_less",
+      "week": "W09",
+      "prompt": "Fill in.",
+      "stem": "1 more than 79 is ___ .",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "80",
+      "accept": [
+       "80"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"1 more than 79 is blank .\""
+     },
+     {
+      "n": 3,
+      "id": "K_NBT_2_L03a",
+      "ccss": "K.CC.A.1",
+      "lesson": "K_Count_from_50_to_100",
+      "week": "W09",
+      "prompt": "Write the missing numbers.",
+      "stem": "57, 58, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "59, 60",
+      "accept": [
+       "59, 60",
+       "59 60"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "59",
+        "kind": "number",
+        "accept": [
+         "59"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "60",
+        "kind": "number",
+        "accept": [
+         "60"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the missing numbers.\" Read: \"57, 58, blank , blank\""
+     },
+     {
+      "n": 4,
+      "id": "K_NBT_2_L04a",
+      "ccss": "K.CC.A.1",
+      "lesson": "K_Tens_to_100",
+      "week": "W10",
+      "prompt": "Count in tens.",
+      "stem": "50, 60, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "70, 80",
+      "accept": [
+       "70, 80",
+       "70 80"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "70",
+        "kind": "number",
+        "accept": [
+         "70"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "80",
+        "kind": "number",
+        "accept": [
+         "80"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Count in tens.\" Read: \"50, 60, blank , blank\""
+     },
+     {
+      "n": 5,
+      "id": "K_NBT_2_L06a",
+      "ccss": "K.NBT.A.1",
+      "lesson": "K_Partition_into_tens_and_ones",
+      "week": "W21",
+      "prompt": "Fill in.",
+      "stem": "16 = 10 + ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Point to the picture. Read: \"16 equals 10 plus blank\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "essential-post.pdf",
+    "key": "essential-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "K_NBT_2_L01b",
+      "ccss": "K.CC.B.4",
+      "lesson": "K_1_more_and_1_less",
+      "week": "W06",
+      "prompt": "Fill in.",
+      "stem": "1 more than 18 is ___ .",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "19",
+      "accept": [
+       "19"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Point to the picture. Read: \"1 more than 18 is blank .\""
+     },
+     {
+      "n": 2,
+      "id": "K_NBT_2_L02b",
+      "ccss": "K.CC.B.4",
+      "lesson": "K_1_more_1_less",
+      "week": "W09",
+      "prompt": "Fill in.",
+      "stem": "1 more than 59 is ___ .",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "60",
+      "accept": [
+       "60"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"1 more than 59 is blank .\""
+     },
+     {
+      "n": 3,
+      "id": "K_NBT_2_L03b",
+      "ccss": "K.CC.A.1",
+      "lesson": "K_Count_from_50_to_100",
+      "week": "W09",
+      "prompt": "Write the missing numbers.",
+      "stem": "86, 87, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "88, 89",
+      "accept": [
+       "88, 89",
+       "88 89"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "88",
+        "kind": "number",
+        "accept": [
+         "88"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "89",
+        "kind": "number",
+        "accept": [
+         "89"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the missing numbers.\" Read: \"86, 87, blank , blank\""
+     },
+     {
+      "n": 4,
+      "id": "K_NBT_2_L04b",
+      "ccss": "K.CC.A.1",
+      "lesson": "K_Tens_to_100",
+      "week": "W10",
+      "prompt": "Count in tens.",
+      "stem": "60, 70, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "80, 90",
+      "accept": [
+       "80, 90",
+       "80 90"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "80",
+        "kind": "number",
+        "accept": [
+         "80"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "90",
+        "kind": "number",
+        "accept": [
+         "90"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Count in tens.\" Read: \"60, 70, blank , blank\""
+     },
+     {
+      "n": 5,
+      "id": "K_NBT_2_L06b",
+      "ccss": "K.NBT.A.1",
+      "lesson": "K_Partition_into_tens_and_ones",
+      "week": "W21",
+      "prompt": "Fill in.",
+      "stem": "19 = 10 + ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "9",
+      "accept": [
+       "9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Point to the picture. Read: \"19 equals 10 plus blank\""
+     }
+    ]
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "test_week": "W21",
+   "lessons": [
+    "K_1_more_and_1_less",
+    "K_1_more_1_less",
+    "K_Count_from_50_to_100",
+    "K_Tens_to_100",
+    "K_The_number_line_to_100",
+    "K_Partition_into_tens_and_ones"
+   ],
+   "pre": {
+    "paper": "priority-pre.pdf",
+    "key": "priority-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "K_NBT_2_L01a",
+      "ccss": "K.CC.B.4",
+      "lesson": "K_1_more_and_1_less",
+      "week": "W06",
+      "prompt": "Fill in.",
+      "stem": "1 more than 12 is ___ .",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "13",
+      "accept": [
+       "13"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Point to the picture. Read: \"1 more than 12 is blank .\""
+     },
+     {
+      "n": 2,
+      "id": "K_NBT_2_L02a",
+      "ccss": "K.CC.B.4",
+      "lesson": "K_1_more_1_less",
+      "week": "W09",
+      "prompt": "Fill in.",
+      "stem": "1 more than 79 is ___ .",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "80",
+      "accept": [
+       "80"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"1 more than 79 is blank .\""
+     },
+     {
+      "n": 3,
+      "id": "K_NBT_2_L03a",
+      "ccss": "K.CC.A.1",
+      "lesson": "K_Count_from_50_to_100",
+      "week": "W09",
+      "prompt": "Write the missing numbers.",
+      "stem": "57, 58, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "59, 60",
+      "accept": [
+       "59, 60",
+       "59 60"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "59",
+        "kind": "number",
+        "accept": [
+         "59"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "60",
+        "kind": "number",
+        "accept": [
+         "60"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the missing numbers.\" Read: \"57, 58, blank , blank\""
+     },
+     {
+      "n": 4,
+      "id": "K_NBT_2_L04a",
+      "ccss": "K.CC.A.1",
+      "lesson": "K_Tens_to_100",
+      "week": "W10",
+      "prompt": "Count in tens.",
+      "stem": "50, 60, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "70, 80",
+      "accept": [
+       "70, 80",
+       "70 80"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "70",
+        "kind": "number",
+        "accept": [
+         "70"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "80",
+        "kind": "number",
+        "accept": [
+         "80"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Count in tens.\" Read: \"50, 60, blank , blank\""
+     },
+     {
+      "n": 5,
+      "id": "K_NBT_2_L05a",
+      "ccss": "K.CC.A.2",
+      "lesson": "K_The_number_line_to_100",
+      "week": "W10",
+      "prompt": "What number is the arrow on?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "74",
+      "accept": [
+       "74"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"What number is the arrow on?\" Point to the picture."
+     },
+     {
+      "n": 6,
+      "id": "K_NBT_2_L06a",
+      "ccss": "K.NBT.A.1",
+      "lesson": "K_Partition_into_tens_and_ones",
+      "week": "W21",
+      "prompt": "Fill in.",
+      "stem": "16 = 10 + ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Point to the picture. Read: \"16 equals 10 plus blank\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "priority-post.pdf",
+    "key": "priority-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "K_NBT_2_L01b",
+      "ccss": "K.CC.B.4",
+      "lesson": "K_1_more_and_1_less",
+      "week": "W06",
+      "prompt": "Fill in.",
+      "stem": "1 more than 18 is ___ .",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "19",
+      "accept": [
+       "19"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Point to the picture. Read: \"1 more than 18 is blank .\""
+     },
+     {
+      "n": 2,
+      "id": "K_NBT_2_L02b",
+      "ccss": "K.CC.B.4",
+      "lesson": "K_1_more_1_less",
+      "week": "W09",
+      "prompt": "Fill in.",
+      "stem": "1 more than 59 is ___ .",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "60",
+      "accept": [
+       "60"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"1 more than 59 is blank .\""
+     },
+     {
+      "n": 3,
+      "id": "K_NBT_2_L03b",
+      "ccss": "K.CC.A.1",
+      "lesson": "K_Count_from_50_to_100",
+      "week": "W09",
+      "prompt": "Write the missing numbers.",
+      "stem": "86, 87, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "88, 89",
+      "accept": [
+       "88, 89",
+       "88 89"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "88",
+        "kind": "number",
+        "accept": [
+         "88"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "89",
+        "kind": "number",
+        "accept": [
+         "89"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the missing numbers.\" Read: \"86, 87, blank , blank\""
+     },
+     {
+      "n": 4,
+      "id": "K_NBT_2_L04b",
+      "ccss": "K.CC.A.1",
+      "lesson": "K_Tens_to_100",
+      "week": "W10",
+      "prompt": "Count in tens.",
+      "stem": "60, 70, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "80, 90",
+      "accept": [
+       "80, 90",
+       "80 90"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "80",
+        "kind": "number",
+        "accept": [
+         "80"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "90",
+        "kind": "number",
+        "accept": [
+         "90"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Count in tens.\" Read: \"60, 70, blank , blank\""
+     },
+     {
+      "n": 5,
+      "id": "K_NBT_2_L05b",
+      "ccss": "K.CC.A.2",
+      "lesson": "K_The_number_line_to_100",
+      "week": "W10",
+      "prompt": "What number is the arrow on?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "67",
+      "accept": [
+       "67"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"What number is the arrow on?\" Point to the picture."
+     },
+     {
+      "n": 6,
+      "id": "K_NBT_2_L06b",
+      "ccss": "K.NBT.A.1",
+      "lesson": "K_Partition_into_tens_and_ones",
+      "week": "W21",
+      "prompt": "Fill in.",
+      "stem": "19 = 10 + ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "9",
+      "accept": [
+       "9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Point to the picture. Read: \"19 equals 10 plus blank\""
+     }
+    ]
+   }
+  },
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W20",
+   "lessons": [
+    "K_1_more_and_1_less",
+    "K_1_more_1_less",
+    "K_Count_from_50_to_100",
+    "K_Tens_to_100",
+    "K_The_number_line_to_100",
+    "K_Partition_into_tens_and_ones"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "K_NBT_2_L01a",
+      "ccss": "K.CC.B.4",
+      "lesson": "K_1_more_and_1_less",
+      "week": "W05",
+      "prompt": "Fill in.",
+      "stem": "1 more than 12 is ___ .",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "13",
+      "accept": [
+       "13"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Point to the picture. Read: \"1 more than 12 is blank .\""
+     },
+     {
+      "n": 2,
+      "id": "K_NBT_2_L02a",
+      "ccss": "K.CC.B.4",
+      "lesson": "K_1_more_1_less",
+      "week": "W08",
+      "prompt": "Fill in.",
+      "stem": "1 more than 79 is ___ .",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "80",
+      "accept": [
+       "80"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"1 more than 79 is blank .\""
+     },
+     {
+      "n": 3,
+      "id": "K_NBT_2_L03a",
+      "ccss": "K.CC.A.1",
+      "lesson": "K_Count_from_50_to_100",
+      "week": "W09",
+      "prompt": "Write the missing numbers.",
+      "stem": "57, 58, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "59, 60",
+      "accept": [
+       "59, 60",
+       "59 60"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "59",
+        "kind": "number",
+        "accept": [
+         "59"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "60",
+        "kind": "number",
+        "accept": [
+         "60"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the missing numbers.\" Read: \"57, 58, blank , blank\""
+     },
+     {
+      "n": 4,
+      "id": "K_NBT_2_L04a",
+      "ccss": "K.CC.A.1",
+      "lesson": "K_Tens_to_100",
+      "week": "W09",
+      "prompt": "Count in tens.",
+      "stem": "50, 60, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "70, 80",
+      "accept": [
+       "70, 80",
+       "70 80"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "70",
+        "kind": "number",
+        "accept": [
+         "70"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "80",
+        "kind": "number",
+        "accept": [
+         "80"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Count in tens.\" Read: \"50, 60, blank , blank\""
+     },
+     {
+      "n": 5,
+      "id": "K_NBT_2_L05a",
+      "ccss": "K.CC.A.2",
+      "lesson": "K_The_number_line_to_100",
+      "week": "W09",
+      "prompt": "What number is the arrow on?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "74",
+      "accept": [
+       "74"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"What number is the arrow on?\" Point to the picture."
+     },
+     {
+      "n": 6,
+      "id": "K_NBT_2_L06a",
+      "ccss": "K.NBT.A.1",
+      "lesson": "K_Partition_into_tens_and_ones",
+      "week": "W20",
+      "prompt": "Fill in.",
+      "stem": "16 = 10 + ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Point to the picture. Read: \"16 equals 10 plus blank\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "K_NBT_2_L01b",
+      "ccss": "K.CC.B.4",
+      "lesson": "K_1_more_and_1_less",
+      "week": "W05",
+      "prompt": "Fill in.",
+      "stem": "1 more than 18 is ___ .",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "19",
+      "accept": [
+       "19"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Point to the picture. Read: \"1 more than 18 is blank .\""
+     },
+     {
+      "n": 2,
+      "id": "K_NBT_2_L02b",
+      "ccss": "K.CC.B.4",
+      "lesson": "K_1_more_1_less",
+      "week": "W08",
+      "prompt": "Fill in.",
+      "stem": "1 more than 59 is ___ .",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "60",
+      "accept": [
+       "60"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"1 more than 59 is blank .\""
+     },
+     {
+      "n": 3,
+      "id": "K_NBT_2_L03b",
+      "ccss": "K.CC.A.1",
+      "lesson": "K_Count_from_50_to_100",
+      "week": "W09",
+      "prompt": "Write the missing numbers.",
+      "stem": "86, 87, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "88, 89",
+      "accept": [
+       "88, 89",
+       "88 89"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "88",
+        "kind": "number",
+        "accept": [
+         "88"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "89",
+        "kind": "number",
+        "accept": [
+         "89"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the missing numbers.\" Read: \"86, 87, blank , blank\""
+     },
+     {
+      "n": 4,
+      "id": "K_NBT_2_L04b",
+      "ccss": "K.CC.A.1",
+      "lesson": "K_Tens_to_100",
+      "week": "W09",
+      "prompt": "Count in tens.",
+      "stem": "60, 70, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "80, 90",
+      "accept": [
+       "80, 90",
+       "80 90"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "80",
+        "kind": "number",
+        "accept": [
+         "80"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "90",
+        "kind": "number",
+        "accept": [
+         "90"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Count in tens.\" Read: \"60, 70, blank , blank\""
+     },
+     {
+      "n": 5,
+      "id": "K_NBT_2_L05b",
+      "ccss": "K.CC.A.2",
+      "lesson": "K_The_number_line_to_100",
+      "week": "W09",
+      "prompt": "What number is the arrow on?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "67",
+      "accept": [
+       "67"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"What number is the arrow on?\" Point to the picture."
+     },
+     {
+      "n": 6,
+      "id": "K_NBT_2_L06b",
+      "ccss": "K.NBT.A.1",
+      "lesson": "K_Partition_into_tens_and_ones",
+      "week": "W20",
+      "prompt": "Fill in.",
+      "stem": "19 = 10 + ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "9",
+      "accept": [
+       "9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Point to the picture. Read: \"19 equals 10 plus blank\""
+     }
+    ]
+   }
+  }
+ }
+}
