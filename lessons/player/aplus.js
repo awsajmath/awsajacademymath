@@ -588,7 +588,7 @@
     /* ================================================================ the deck: tabs and panes */
     function meta(id) {
       if (id === 'guide') return { icon: '📘', name: 'Guide', full: 'Guide (teacher wording)' };
-      if (id === 'support') return { icon: '🧩', name: 'Support', full: 'Support (visual / concrete)' };
+      if (id === 'support') return { icon: '🧩', name: 'Additional supports', full: 'Additional supports (No-pencil, ELL, SPED / Tier 2, visual / concrete, if stuck)' };
       if (id === 'contents') return { icon: '☰', name: 'Contents', full: 'Contents (parts and problems)' };
       const w = W[kOf(id)], t = w && TOOLS[w.k];
       const full = w ? ((w.el.querySelector('.ph .pt') || {}).textContent || (t ? t[0] : w.k)).trim() : id;
@@ -665,7 +665,7 @@
       $$('[data-tidy]').forEach(b => { b.hidden = !Object.values(W).some(isOut); });      // Tidy shows when a tool is out of its tab
       $('#apCollapse').title = folded() ? 'Open the deck' : 'Fold the deck to a thin rail'; $('#apCollapse').setAttribute('aria-label', $('#apCollapse').title);
       $$('[data-open]').forEach(b => b.classList.toggle('primary', S.active === b.dataset.open && !folded()));
-      Object.values(W).forEach(chromeBtns);
+      Object.values(W).forEach(chromeBtns); supName(); supBadge(hostNote());
       requestAnimationFrame(overflow);
     }
     function overflow() {
@@ -720,27 +720,68 @@
     }
     function swap(el) { el.classList.add('swap'); requestAnimationFrame(() => requestAnimationFrame(() => el.classList.remove('swap'))); }
     let supKey = '';
+    // Additional supports (Tim, 28 Nov): the Guide tab is Teach; this tab holds the SAME problem's supports, in order
+    // ✋ No-pencil way, ELL, SPED / Tier 2, Visual / concrete (the support card, its tools), If stuck. nav.js puts them in
+    // the problem's .gsplit section (hidden in the A+ guide); a chip of the guide's strip opens this tab at that item.
+    function supItems(host) {
+      if (!host) return [];
+      const body = $('.gsplit .gsup-body', host);
+      const items = body ? [...body.children].filter(x => x.matches('.gsi')) : [];
+      const late = [...host.querySelectorAll('.gnopencil')].filter(x => !x.closest('.gsplit'));   // a No-pencil way added after the guide was drawn
+      if (late.length && !items.some(x => x.dataset.si === 'np')) { const d = h('div', 'gsi gsi-np', '<div class="gsih">✋ No-pencil way</div>'); d.dataset.si = 'np';
+        late.forEach(n => d.appendChild(n.cloneNode(true))); items.unshift(d); }
+      if (!body) { const sup = [...host.querySelectorAll('details.gsupport')][0];
+        if (sup) { const d = h('div', 'gsi gsi-cv', '<div class="gsih">🧩 Visual / concrete</div>'); d.dataset.si = 'cv'; d.appendChild(sup.cloneNode(true)); items.push(d); } }
+      return items;
+    }
+    function supCount(host) { const n = host && +host.dataset.sups; return n || (host ? $$('.gss-c', host).length : 0) || (supItems(host).length); }
+    function supBadge(host) {
+      const t = tabEl('support'); if (!t) return;
+      const n = host ? supCount(host) : 0;
+      let b = $('.tbadge', t); if (!b) { b = h('span', 'tbadge'); b.setAttribute('aria-hidden', 'true'); t.appendChild(b); }
+      b.textContent = n || ''; b.hidden = !n; t.classList.toggle('has-sup', !!n);
+      t.setAttribute('aria-label', 'Additional supports' + (n ? `: ${n} for this problem` : ''));
+    }
     function renderSupport(force) {
       const p = pane('support', false), doc = p && $('.doc', p); if (!doc) return;
-      const host = hostNote(), sup = host && [...host.querySelectorAll('details.gsupport')][0];
-      const lab = curLabel(), key = lab + '|' + (sup ? sup.innerHTML.length : 0) + '|' + view;
+      const host = hostNote(), items = supItems(host);
+      supBadge(host);
+      const lab = curLabel(), key = lab + '|' + items.map(x => x.dataset.si + x.innerHTML.length).join(',') + '|' + view;
       if (key === supKey && !force) return; supKey = key;
-      let html = `<div class="ap-gtop"><span class="ap-pp" style="background:${partColor()}">${esc(lab)}</span><span class="ap-stu">Concrete first, then the picture</span></div>`;
-      if (!sup) html += `<p class="ap-none">${host ? 'This problem has no visual / concrete support card yet.' : 'Focus a problem (tap it, or ◀ ▶) to see its support card.'}</p>`;
-      else html += '<div class="ap-sup"></div>';
+      let html = `<div class="ap-gtop"><span class="ap-pp" style="background:${partColor()}">${esc(lab)}</span><span class="ap-stu">Additional supports</span></div>`;
+      if (!items.length) html += `<p class="ap-none">${host ? 'This problem has no additional supports yet.' : 'Focus a problem (tap it, or ◀ ▶) to see its additional supports.'}</p>`;
+      else html += '<div class="ap-sups"></div>';
       html += '<p class="ap-key">Tools open where they work best: in a tab, as a band or a split of the stage, or on the problem. ⤢ makes a tool bigger, ⤡ puts it back in its tab. Drag a tool\'s title bar to an edge of the stage to dock it there. While a tool is out, tap its tab to bring it in, and again to send it back out.</p>';
       doc.innerHTML = html;
-      if (sup) {
-        const box = $('.ap-sup', doc), c = sup.cloneNode(true);
-        const sm = c.querySelector('summary'); if (sm) sm.remove();
-        box.innerHTML = c.innerHTML;
-        box.querySelectorAll('.gstool').forEach(el => { try { P.bestFill(el); } catch (e) { } });
-        box.querySelectorAll('.gtools').forEach(gt => { let list = []; try { list = JSON.parse(gt.dataset.tools || '[]'); } catch (e) { }
-          gt.innerHTML = '<span class="gtl">Tools:</span>'; list.forEach(cfg => { const t = TOOLS[cfg.k], b = h('button', 'gtb'); b.type = 'button'; b.textContent = cfg.label || (t ? t[0] : cfg.k);
-            if (t) b.onclick = () => openTool(cfg); else { b.disabled = true; b.title = 'Coming soon'; } gt.appendChild(b); }); });
-      }
+      const box = $('.ap-sups', doc);
+      items.forEach(it => {
+        const c = it.cloneNode(true);
+        const card = $('details.gsupport', c);
+        if (card) {                                   // the support card: its parts, open, with live tool buttons (.ap-sup)
+          const s = h('div', 'ap-sup'), sm = card.querySelector('summary'); if (sm) sm.remove();
+          s.innerHTML = card.innerHTML; card.replaceWith(s);
+          s.querySelectorAll('.gstool').forEach(el => { try { P.bestFill(el); } catch (e) { } });
+          s.querySelectorAll('.gtools').forEach(gt => { let list = []; try { list = JSON.parse(gt.dataset.tools || '[]'); } catch (e) { }
+            gt.innerHTML = '<span class="gtl">Tools:</span>'; list.forEach(cfg => { const t = TOOLS[cfg.k], b = h('button', 'gtb'); b.type = 'button'; b.textContent = cfg.label || (t ? t[0] : cfg.k);
+              if (t) b.onclick = () => openTool(cfg); else { b.disabled = true; b.title = 'Coming soon'; } gt.appendChild(b); }); });
+        }
+        box.appendChild(c);
+      });
       swap(p.querySelector('.apdoc'));
     }
+    // a chip of the guide's "Additional supports" strip (or the ✋ chip on the best-tools row): this tab, at that support
+    A.supports = (k, host) => {
+      const qs = $$('#guideBody .gthis .gq');
+      if (host && host.matches('.gq') && !host.classList.contains('gpick') && view === 'slides' && qs.includes(host)) N.go(N.cur(), qs.indexOf(host));
+      activate('support'); renderSupport(true);
+      const doc = $('#apSupport .doc'), t = doc && k && NAV.supportTarget ? NAV.supportTarget(doc, k) : null;
+      if (t) { t.scrollIntoView({ block: 'start', behavior: 'smooth' }); t.classList.add('gsi-flash'); setTimeout(() => t.classList.remove('gsi-flash'), 1200); }
+    };
+    // the tab's name: "Additional supports", "Supports" when the deck is narrow
+    function supName() { const t = tabEl('support'), tn = t && $('.tn', t); if (!tn) return;
+      tn.textContent = 'Additional supports';
+      if (folded() || deck.getBoundingClientRect().width < 420 || tn.scrollWidth > tn.clientWidth + 1) tn.textContent = 'Supports'; }
+    if (window.ResizeObserver) new ResizeObserver(() => supName()).observe(deck);
     /* ---------------- Contents: every part and problem; a tap goes there in the current view */
     function renderContents() {
       const p = pane('contents', false), doc = p && $('.doc', p); if (!doc) return;
@@ -1188,7 +1229,7 @@
       const m = lmenu;
       if (show) {
         const row = (cmd, icon, label, key, extra = '') => `<button class="ap-mm" role="menuitem" data-cmd="${esc(cmd)}"${extra}>${ic(icon)}<span>${label}</span>${key ? `<kbd>${esc(key)}</kbd>` : ''}</button>`;
-        const tabRow = t => { const mm = meta(t.id), w = isTool(t.id) ? W[kOf(t.id)] : null, st = w ? (isOut(w) ? whereName(w) : w.tucked ? 'in its tab, back out with a tap' : '') : ({ guide: 'teacher wording', support: 'visual / concrete', contents: 'parts and problems' })[t.id] || '';
+        const tabRow = t => { const mm = meta(t.id), w = isTool(t.id) ? W[kOf(t.id)] : null, st = w ? (isOut(w) ? whereName(w) : w.tucked ? 'in its tab, back out with a tap' : '') : ({ guide: 'teacher wording', support: 'ELL, SPED, visual / concrete', contents: 'parts and problems' })[t.id] || '';
           const icon = t.id === 'guide' ? 'guide' : t.id === 'support' ? 'support' : t.id === 'contents' ? 'list' : toolIc(w ? w.k : t.id, mm.full);
           const on = t.id === S.active && !folded();
           return `<button class="ap-mm${on ? ' sel' : ''}" role="menuitemradio" aria-checked="${on}" data-cmd="go:${esc(t.id)}">${ic(icon)}<span>${esc(PINNED.includes(t.id) ? mm.name : mm.full)}${st ? `<small>${esc(st)}</small>` : ''}</span>${on ? ic('check') : t.id === 'contents' ? '<kbd>C</kbd>' : t.id === 'guide' ? '<kbd>G</kbd>' : ''}</button>`; };

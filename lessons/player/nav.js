@@ -430,49 +430,127 @@ ${main}${tw}</body></html>`;
   const unq = h => h.replace(/<b class="kw">“([\s\S]*?)”<\/b>/g, '“$1”');   // the Say line is bold already
   const watchHtml = h => h.replace(/\s*Response:\s*/i, '<br><b class="rs">Say:</b> ');
 
-  /* ---------- on screen: the guide panel as a teacher script (Tim: Option B) ---------- */
-  // Student line first, the Do steps numbered, the Say line biggest, "Students say", then chips (Watch for, ELL, Tier 2,
-  // Point ...) that open on a tap; "Expand all" opens every chip (remembered in this browser).
+  /* ---------- on screen: the guide panel as a teacher script (Tim: Option B), split Teach | Additional supports ----------
+     Tim, 28 Nov ("it's become too much ... organize it for ease of use during a lesson"): each problem's card is TEACH
+     first, in this order: Point (one line), Say (biggest) and Students say, Do (numbered; a long list folds under "More
+     steps", remembered), Watch for, For the class; other notes stay as chips ("Expand all" opens them). Then a coloured
+     strip "Additional supports:" with a chip per support the problem has (✋ No-pencil, ELL, SPED / Tier 2, Concrete,
+     Visual, If stuck). The supports themselves sit in one section after it (.gsplit): in classic it is folded (open /
+     closed remembered); in A+ it is hidden and the deck's "Additional supports" tab shows the focused problem's section.
+     Every heading of the note is in exactly one of the two. Print (teacherDoc) is not touched: it prints everything. */
   let expandAll = lsGet('twExpand', '0') === '1';
-  const CHIPS = [['watch', '⚠ Watch for'], ['ell', 'ELL'], ['tier2', 'Tier 2'], ['point', 'Point']];
+  let moreSteps = lsGet('twMore', '0') === '1';
+  let supOpen = lsGet('gSupOpen', '0') === '1';
+  const SUPT = 'Additional supports';
+  const isStuck = o => /^if stuck/i.test(o.label), isNP = o => /no.?pencil/i.test(o.label);
+  const STEPS_SHOWN = 3;
   function scriptHtml(P) {
     let h = '';
-    P.stu.forEach(s => { h += `<div class="tws-stu">${s}</div>`; });
-    P.steps.forEach((s, i) => { h += `<div class="tws-line"><span class="tws-ic tws-do">${i + 1}</span><span class="tws-step">${s}</span></div>`; });
+    if (P.point.length) h += `<div class="tws-pt"><b class="tws-pl">Point:</b> ${P.point.join(' ')}</div>`;
     P.say.forEach(s => { h += `<div class="tws-line"><span class="tws-ic tws-sayic">💬</span><span class="tws-say">${unq(s)}</span></div>`; });
     P.student.forEach(s => { h += `<div class="tws-line"><span class="tws-ic tws-stic">🙋</span><span class="tws-st">Students say: <b>${unq(s)}</b></span></div>`; });
-    const chips = CHIPS.filter(c => P[c[0]].length).map(c => ({ k: c[0], label: c[1], html: P[c[0]].map(c[0] === 'watch' ? watchHtml : x => x).join('<br>') }))
-      .concat(P.other.map((o, i) => ({ k: 'oth' + i, cls: 'oth', label: o.label, html: o.html })));
+    const fold = P.steps.length > STEPS_SHOWN + 1;
+    P.steps.forEach((s, i) => {
+      if (fold && i === STEPS_SHOWN) h += `<div class="tws-more"${moreSteps ? '' : ' hidden'}>`;
+      h += `<div class="tws-line"><span class="tws-ic tws-do">${i + 1}</span><span class="tws-step">${s}</span></div>`;
+    });
+    if (fold) h += `</div><button type="button" class="tws-moreb" aria-expanded="${moreSteps}">${moreSteps ? '▴ Fewer steps' : `▾ More steps (${P.steps.length - STEPS_SHOWN})`}</button>`;
+    P.watch.forEach(w => { h += `<div class="tws-line tws-wl"><span class="tws-ic tws-wic">⚠</span><span class="tws-wt"><b class="tws-wh">Watch for:</b> ${watchHtml(w)}</span></div>`; });
+    P.stu.forEach(s => { h += `<div class="tws-stu"><span class="tws-stuh">For the class</span>${s}</div>`; });
+    const chips = P.other.filter(o => !isStuck(o) && !isNP(o)).map((o, i) => ({ k: 'oth' + i, cls: 'oth', label: o.label, html: o.html }));
     if (chips.length) {
       h += '<div class="tws-chips">' + chips.map(c => `<button class="tws-chip c-${c.cls || c.k}${expandAll ? ' on' : ''}" data-k="${c.k}" aria-expanded="${expandAll}">${esc(c.label)} <span class="car">▾</span></button>`).join('') + '</div>';
       h += chips.map(c => `<div class="tws-pan c-${c.cls || c.k}" data-k="${c.k}"${expandAll ? '' : ' hidden'}><b class="tws-pl">${esc(c.label.replace(/^⚠ /, ''))}:</b> ${c.html}</div>`).join('');
     }
     return h;
   }
+  // the supports of one problem, in Tim's order; Concrete / Visual are parts of the support card (.gsupport)
+  function supportItems(P, host, teach) {
+    const out = [], item = (k, label, html) => { const d = document.createElement('div'); d.className = 'gsi gsi-' + k; d.dataset.si = k;
+      d.innerHTML = `<div class="gsih">${label}</div>` + (html || ''); return d; };
+    const np = [...host.querySelectorAll('.gnopencil')].concat(teach ? [...teach.querySelectorAll('.gnopencil')] : []);
+    const npo = P.other.filter(isNP);
+    if (np.length || npo.length) { const d = item('np', '✋ No-pencil way'); np.forEach(n => d.appendChild(n)); npo.forEach(o => d.insertAdjacentHTML('beforeend', `<div class="gsit">${o.html}</div>`)); out.push(d); }
+    if (P.ell.length) out.push(item('ell', 'ELL', P.ell.map(x => `<div class="gsit">${x}</div>`).join('')));
+    if (P.tier2.length) out.push(item('tier2', 'SPED / Tier 2', P.tier2.map(x => `<div class="gsit">${/^<b>SPED:/.test(x) ? x : '<b>Tier 2:</b> ' + x}</div>`).join('')));
+    if (P.support) { const d = item('cv', '🧩 Visual / concrete'); P.support.open = true; d.appendChild(P.support); out.push(d); }
+    const st = P.other.filter(isStuck);
+    if (st.length) out.push(item('stuck', 'If stuck', st.map(o => `<div class="gsit">${o.html}</div>`).join('')));
+    return out;
+  }
+  // the chips of the strip: one per support (the card gives Concrete and Visual when it has them)
+  function supportChips(items) {
+    const c = [];
+    items.forEach(d => {
+      const k = d.dataset.si;
+      if (k === 'np') c.push(['np', '✋ No-pencil']); else if (k === 'ell') c.push(['ell', 'ELL']); else if (k === 'tier2') c.push(['tier2', 'SPED / Tier 2']);
+      else if (k === 'stuck') c.push(['stuck', 'If stuck']);
+      else if (k === 'cv') { const h5 = [...d.querySelectorAll('h5')].map(x => x.textContent);
+        if (h5.some(t => /concrete|hands/i.test(t))) c.push(['concrete', 'Concrete']);
+        if (h5.some(t => /visual|picture|draw/i.test(t))) c.push(['visual', 'Visual']);
+        if (!h5.some(t => /concrete|hands|visual|picture|draw/i.test(t))) c.push(['cv', 'Visual / concrete']); }
+    });
+    return c;
+  }
+  // the place of one support in a supports section (Concrete / Visual: its heading in the card)
+  function supportTarget(root, k) {
+    if (k === 'concrete' || k === 'visual') { const re = k === 'concrete' ? /concrete|hands/i : /visual|picture|draw/i;
+      return [...root.querySelectorAll('.gsi-cv h5')].find(x => re.test(x.textContent)) || root.querySelector('.gsi-cv'); }
+    return root.querySelector(`.gsi[data-si="${k}"]`);
+  }
   function scriptGuide() {
     const gb = $('guideBody'); if (!gb) return;
     const hosts = [...gb.querySelectorAll('.gthis, .gthis *')].filter(e => !e.dataset.tws && [...e.children].some(c => c.matches('.gblk')));
     hosts.forEach(host => {
-      const P = parts(host); if (!hasParts(P) || (!P.steps.length && !P.say.length && !P.student.length)) return;
+      const P = parts(host); if (!hasParts(P)) return;
       host.dataset.tws = '1';
-      const keep = [...host.children].filter(c => !c.matches('.gblk, .gtools, .gsupport'));   // headings (.gph, .gqh) stay on top
-      const tools = P.tools, sup = P.support;
+      const keep = [...host.children].filter(c => !c.matches('.gblk, .gtools, .gsupport, .gnopencil'));   // headings (.gph, .gqh) stay on top
+      const tools = P.tools;
+      const d = document.createElement('div'); d.className = 'tws gteach'; d.innerHTML = scriptHtml(P);
+      const items = supportItems(P, host, d);
       host.textContent = '';
       keep.forEach(n => host.appendChild(n));
-      const d = document.createElement('div'); d.className = 'tws'; d.innerHTML = scriptHtml(P); host.appendChild(d);
+      host.appendChild(d);
       if (tools) host.appendChild(tools);                                         // the same buttons, still wired to the tools
-      if (sup) host.appendChild(sup);                                             // Visual / concrete support card (closed until tapped)
+      if (!items.length) return;
+      const chips = supportChips(items);
+      host.dataset.sups = chips.length;
+      const strip = document.createElement('div'); strip.className = 'gsupstrip'; strip.setAttribute('role', 'group'); strip.setAttribute('aria-label', SUPT + ' for this problem');
+      strip.innerHTML = `<span class="gss-l">${SUPT}:</span>` + chips.map(c => `<button type="button" class="gss-c" data-si="${c[0]}" title="Open ${esc(c[1])} in ${SUPT}">${esc(c[1])}</button>`).join('');
+      host.appendChild(strip);
+      const sec = document.createElement('details'); sec.className = 'gsplit'; if (supOpen) sec.open = true;
+      sec.innerHTML = `<summary><span class="gsp-t">🧩 ${SUPT}</span><span class="gsp-n" aria-label="${chips.length} supports">${chips.length}</span></summary><div class="gsup-body"></div>`;
+      items.forEach(n => sec.lastElementChild.appendChild(n));
+      sec.addEventListener('toggle', () => { if (sec.dataset.auto) { delete sec.dataset.auto; return; } supOpen = sec.open; lsSet('gSupOpen', supOpen ? '1' : '0'); });
+      host.appendChild(sec);
     });
-    if (gb.querySelector('[data-tws]') && !gb.querySelector('.tws-all')) {
+    if (gb.querySelector('.tws-chip') && !gb.querySelector('.tws-all')) {
       const b = document.createElement('button'); b.className = 'tws-all' + (expandAll ? ' on' : '');
-      b.textContent = expandAll ? '▴ Close all' : '▾ Expand all'; b.title = 'Open or close every Watch for, ELL, Tier 2 and Point note';
+      b.textContent = expandAll ? '▴ Close all' : '▾ Expand all'; b.title = 'Open or close every other note';
       const w = gb.querySelector('#gWhole'); if (w) w.insertAdjacentElement('afterend', b); else gb.insertBefore(b, gb.firstChild);
     }
+  }
+  // a chip of the strip: A+ shows the focused problem's supports in its deck tab; classic opens the section below
+  function openSupport(host, k) {
+    const A = window.AwsajAplus;
+    if (A && A.supports) return A.supports(k, host);
+    const sec = host && host.querySelector('.gsplit'); if (!sec) return;
+    if (!sec.open) { sec.dataset.auto = '1'; sec.open = true; }
+    const t = supportTarget(sec, k) || sec;
+    t.scrollIntoView({ block: 'start', behavior: 'smooth' });
+    t.classList.add('gsi-flash'); setTimeout(() => t.classList.remove('gsi-flash'), 1200);
   }
   if ($('guideBody')) {
     const gb = $('guideBody');
     new MutationObserver(() => { scriptGuide(); updateWhere(); }).observe(gb, { childList: true });
     gb.addEventListener('click', e => {
+      const sc = e.target.closest('.gss-c');
+      if (sc) { e.stopPropagation(); openSupport(sc.closest('[data-tws]'), sc.dataset.si); return; }
+      const mb = e.target.closest('.tws-moreb');
+      if (mb) { moreSteps = !moreSteps; lsSet('twMore', moreSteps ? '1' : '0');
+        gb.querySelectorAll('.tws-more').forEach(m => { m.hidden = !moreSteps; });
+        gb.querySelectorAll('.tws-moreb').forEach(b => { const n = b.previousElementSibling ? b.previousElementSibling.querySelectorAll('.tws-line').length : 0;
+          b.setAttribute('aria-expanded', moreSteps); b.textContent = moreSteps ? '▴ Fewer steps' : `▾ More steps (${n})`; }); return; }
       const all = e.target.closest('.tws-all');
       if (all) { expandAll = !expandAll; lsSet('twExpand', expandAll ? '1' : '0');
         all.classList.toggle('on', expandAll); all.textContent = expandAll ? '▴ Close all' : '▾ Expand all';
@@ -484,6 +562,7 @@ ${main}${tw}</body></html>`;
     });
     scriptGuide();
   }
+  Object.assign(window.AwsajNav, { supportTarget, openSupport, SUPT });
 
   /* ---------- teacher wording to print (Tim: "Cards" 2 per row, portrait, or "Table" a row per problem, landscape) ---------- */
   const vocab = () => (L.vocab || L.keyWords || []).map(v => {
@@ -548,10 +627,10 @@ ${main}${tw}</body></html>`;
     P.other.forEach(o => { h += `<h5 class="do">${esc(o.label)}</h5><p>${o.html}</p>`; });
     if (P.say.length || P.student.length) h += `<h5 class="say">Say</h5><p>${P.say.map(s => `<b>${unq(s)}</b>`).join(' ')}${P.student.length ? (P.say.length ? '<br>' : '') + 'Students: ' + P.student.map(unq).join(' ') : ''}</p>`;
     if (P.watch.length) h += `<h5 class="watch">Watch for</h5><p>${P.watch.map(watchHtml).join('<br>')}</p>`;
-    if (P.ell.length || P.tier2.length) h += `<h5 class="ell">ELL / Tier 2</h5><p>${P.ell.map(x => '<b>ELL:</b> ' + x).concat(P.tier2.map(x => '<b>Tier 2:</b> ' + x)).join('<br>')}</p>`;
+    if (P.ell.length || P.tier2.length) h += `<h5 class="ell">Additional supports: ELL / Tier 2</h5><p>${P.ell.map(x => '<b>ELL:</b> ' + x).concat(P.tier2.map(x => '<b>Tier 2:</b> ' + x)).join('<br>')}</p>`;
     const bt = bestText(P); if (bt) h += `<div class="tl bt"><b>Best tools:</b> ${bt}</div>`;
     const t = toolsText(P); if (t) h += `<div class="tl"><b>Tools:</b> ${t}</div>`;
-    const s = supportHtml(P); if (s) h += `<div class="sup"><h5>🧩 Visual / concrete support</h5>${s}</div>`;
+    const s = supportHtml(P); if (s) h += `<div class="sup"><h5>🧩 Additional supports: visual / concrete</h5>${s}</div>`;
     return h + '</div>';
   }
   function row(e) {
@@ -565,7 +644,7 @@ ${main}${tw}</body></html>`;
     const c4 = P.watch.map(watchHtml).join('<br>');
     const c5 = P.ell.map(x => '<b>ELL:</b> ' + x).concat(P.tier2.map(x => '<b>Tier 2:</b> ' + x)).join('<br>');
     const s = supportHtml(P);
-    return `<tr><td>${c1}</td><td>${c2}</td><td>${c3}</td><td>${c4}</td><td>${c5}</td></tr>` + (s ? `<tr class="suprow"><td class="suph">🧩 Visual / concrete support</td><td colspan="4" class="sup">${s}</td></tr>` : '');
+    return `<tr><td>${c1}</td><td>${c2}</td><td>${c3}</td><td>${c4}</td><td>${c5}</td></tr>` + (s ? `<tr class="suprow"><td class="suph">🧩 Additional supports: visual / concrete</td><td colspan="4" class="sup">${s}</td></tr>` : '');
   }
   function teacherDoc(which, layout, opt) { const T = teacherParts(which, layout, opt); return T.doc; }
   // the teacher wording as parts: { css, body, doc (a whole A4 document), portrait }; opt.warm === false leaves out the
