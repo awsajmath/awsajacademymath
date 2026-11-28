@@ -240,6 +240,7 @@ def _apply(op, x, y):
     if op == '+': return x + y
     if op == '*': return x * y
     if op == '-': return x - y
+    if op == 'h': return (x + y) / 2
     if op == '/': return x / y if y else Fraction(-1)
     return _round(x, y, op[1])
 
@@ -509,6 +510,7 @@ class Plan:
                 for z in V:
                     if x + y == z and z not in (x, y): plain.append(('+', x, y, z))
                     if x > 1 and y > 1 and x * y == z: plain.append(('*', x, y, z))
+                    if x < z < y and x + y == 2 * z: plain.append(('h', x, y, z))          # halfway between x and y
         # an answer worked out from three of the numbers (a volume l x w x h, a perimeter 2 x (l + w) or a + b + c)
         explained = {r[3] for r in plain} | {v for c in C for v in c[3]}
         for z in sorted((ans_only | (A & fixed)) - explained):
@@ -603,7 +605,7 @@ class Plan:
         if loose:                                  # "Circle the shapes with 4 sides": 4 is not drawn or worked with
             for v in loose: self.free.remove(v); self.content.discard(v); self.present_fixed.add(v)
             if not self.free and self.reason is None: self.reason = None
-        self.order = sorted(content | (self.present_fixed & (T | A)) | {F(0), F(1)} | ({F(90), F(180), F(360)} if self.angle else set()))
+        self.order = sorted(content | (self.present_fixed & (T | A | S)) | {F(0), F(1)} | ({F(90), F(180), F(360)} if self.angle else set()))
         self.vmax = max(allv) if allv else F(0)
         self.truth = [_holds(c, {}) for c in self.C]
         self.parity = bool(re.search(r'\b(odd|even)\b', ctx, re.I))
