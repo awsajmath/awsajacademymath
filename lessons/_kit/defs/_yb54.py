@@ -237,7 +237,7 @@ def bar_chart(cats, vals, step, top, w=520, h=300, title=None, ylab=None, xlab=N
             b += T(L0 + slot * i + slot / 2, B0 + fs + 8, c, fs)
         b += f'<path d="M{L0},{T0 - 6} V{B0} H{R0}" fill="none" stroke="{INK}" stroke-width="2.6"/>'
         if ylab:
-            b += f'<text transform="translate(22,{(T0 + B0) / 2:.0f}) rotate(-90)" {F} font-size="{fs}" font-weight="700" text-anchor="middle">{ylab}</text>'
+            b += f'<text transform="translate({max(22, round(0.8 * fs + 3))},{(T0 + B0) / 2:.0f}) rotate(-90)" {F} font-size="{fs}" font-weight="700" text-anchor="middle">{ylab}</text>'
         if xlab:
             b += T((L0 + R0) / 2, h - 10, xlab, fs)
         if title:

@@ -10,6 +10,7 @@ Re-exports the yb64 / yb66 note and sheet helpers and adds big, plain pictures:
   hop      a number line with labeled hops from a start (count on / back, add or subtract 1s)
   b10t     base 10 for a 2-digit number with ones added (yellow) or crossed out
 Every picture uses svg._svg."""
+from model_colors import PV as _PV, PV_TINT as _PVT, DEC as _DEC, DEC_TINT as _DECT  # one scheme with the tools
 import svg
 from lessons import BOX, SBOX  # noqa: F401
 from defs._yb64 import (N, attach, finish_warm, guide, gd, big, fr, frs, pick, TF, wq, Wm, calc, mc, choices,  # noqa: F401
@@ -20,7 +21,7 @@ from defs._k_w09 import trk, tfn, lmt, b10  # noqa: F401
 from defs._yb18 import towers, dice  # noqa: F401
 
 CA, CB = "#d62828", "#2f6fd1"
-HEADC = {"HTh": "#f3d7e6", "TTh": "#e3d7f3", "Th": "#d6ecd0", "H": "#fdeebd", "T": "#f8cfca", "O": "#cfe6fa"}
+HEADC = {k: _PVT[k] for k in ("HTh", "TTh", "Th", "H", "T", "O")}
 HUND_T = lambda m: {"k": "hundred", "multiples": m}
 NT_T = lambda a, b, **k: dict({"k": "numbertrack", "from": a, "to": b}, **k)
 B10_T = lambda n: {"k": "bundles", "tens": n // 10, "ones": n % 10}

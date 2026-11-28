@@ -41,7 +41,7 @@ def dots(n, per_row=5, r=11, gap=30):
     for i in range(n):
         x = 16 + (i % per_row) * gap
         y = 16 + (i // per_row) * gap
-        body += f'<circle cx="{x}" cy="{y}" r="{r}" fill="#222"/>'
+        body += f'<circle cx="{x}" cy="{y}" r="{r}" fill="#e63946" stroke="#222" stroke-width="1.3"/>'  # red counters, as the player\'s
     return _svg(16 + per_row * gap - 8, 16 + rows * gap - 8, body)
 
 def ten_frame(filled=10, cell=30):
@@ -152,7 +152,7 @@ def frames(full, extra, cell=24):
             cx, cy = x + c * cell, 4 + r * cell
             body += f'<rect x="{cx}" y="{cy}" width="{cell}" height="{cell}" fill="white" stroke="#222" stroke-width="1.8"/>'
             if i < n:
-                body += f'<circle cx="{cx+cell/2}" cy="{cy+cell/2}" r="{cell*0.37}" fill="#222"/>'
+                body += f'<circle cx="{cx+cell/2}" cy="{cy+cell/2}" r="{cell*0.37}" fill="#e63946" stroke="#222" stroke-width="1.3"/>'  # red counters, as the player's
         x += 2 * cell + 14
     return _svg(x, 5 * cell + 8, body)
 
@@ -172,9 +172,9 @@ def packs(tens, ones, loose="stick", per_row=5):
         if loose == "stick":
             body += f'<rect x="{x}" y="{y+4}" width="7" height="38" rx="2" fill="white" stroke="#222" stroke-width="1.8"/>'
         elif loose == "block":
-            body += f'<rect x="{x}" y="{y+20}" width="15" height="15" fill="white" stroke="#222" stroke-width="1.8"/>'
+            body += f'<rect x="{x}" y="{y + (8 if ones > 5 else 20)}" width="15" height="15" fill="white" stroke="#222" stroke-width="1.8"/>'
         else:
-            body += f'<circle cx="{x+6}" cy="{y+26}" r="6.5" fill="white" stroke="#222" stroke-width="1.8"/>'
+            body += f'<circle cx="{x+6}" cy="{y + (14 if ones > 5 else 26)}" r="6.5" fill="white" stroke="#222" stroke-width="1.8"/>'  # 2 rows fit the pack's height
     w = max(lx + min(ones, 5) * 16 + 6, 4 + min(tens, per_row) * (W + g))
     return _svg(w, rows * (H + g) + 2, body)
 

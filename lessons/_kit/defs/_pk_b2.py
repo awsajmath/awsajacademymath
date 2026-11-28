@@ -75,13 +75,9 @@ def train(cols, s=60, blanks=0, vertical=False, q=False, write=False):
 
 
 def _clap(cx, cy, h):
-    """two hands meeting (clap) with little motion lines."""
-    out = ""
-    for sgn in (-1, 1):
-        x = cx + sgn * h * 0.22
-        out += (f'<ellipse cx="{x}" cy="{cy+h*0.1}" rx="{h*0.26}" ry="{h*0.5}" fill="#f2c9a0" {K} transform="rotate({sgn*-18} {x} {cy})"/>')
-        out += "".join(f'<line x1="{cx+sgn*h*0.62}" y1="{cy-h*0.5+i*h*0.32}" x2="{cx+sgn*h*0.9}" y2="{cy-h*0.6+i*h*0.32}" stroke="{INK}" stroke-width="3" stroke-linecap="round"/>' for i in range(3))
-    return out
+    """two hands clapping with motion lines (redrawn in pictures2: palms, fingers and thumbs)."""
+    import drawn
+    return drawn.clap(cx, cy, h)
 
 
 def _jump(cx, cy, h):

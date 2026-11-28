@@ -6,6 +6,7 @@ Re-exports the yb64 / yb48 note and sheet helpers and adds big, plain pictures:
   dig5    a place value chart of one number with the rounding column shaded blue and the digit to its right ringed red
   rtable  a rounding table: numbers across the top, "nearest 10 / 100 / 1,000 / 10,000" down the side, blank cells
 Every picture uses svg._svg."""
+from model_colors import PV as _PV, PV_TINT as _PVT, DEC as _DEC, DEC_TINT as _DECT  # one scheme with the tools
 import svg
 from lessons import BOX, SBOX  # noqa: F401
 from defs._yb64 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, tf_rows,  # noqa: F401
@@ -13,7 +14,7 @@ from defs._yb64 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq,
                         GRID_T)
 from defs._g3_rounding import rline  # noqa: F401
 
-CHEAD = {"HTh": "#d9e8f6", "TTh": "#f3d7e6", "Th": "#e3d7f3", "H": "#d6ecd0", "T": "#fdeebd", "O": "#f8cfca"}
+CHEAD = {k: _PVT[k] for k in ("HTh", "TTh", "Th", "H", "T", "O")}
 KEYS = ["HTh", "TTh", "Th", "H", "T", "O"]
 
 

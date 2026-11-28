@@ -129,7 +129,7 @@ def rod_cubes(n, s=34, gap=40):
     for j in range(ones):
         x = 6 + s + gap + (j % 2) * (s + 10)
         y = 6 + 10 * s - (j // 2 + 1) * (s + 10) + 10
-        b += f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="#7cc16b" stroke="{INK}" stroke-width="2" data-cell="0"/>'
+        b += f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="#d62828" stroke="{INK}" stroke-width="2" data-cell="0"/>'   # a one: red, as the player's cubes
     wide = 12 + s + (gap + 2 * s + 10 if ones > 1 else gap + s if ones else 0)
     return nc(svg._svg(wide, 12 + 10 * s, b))
 
