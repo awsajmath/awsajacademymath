@@ -673,7 +673,8 @@
  "strand_tests": {
   "layout_by_strand": {
    "measurement": "1 PASS, 1 WARN only, 0 FAIL of 2 printed tests and rungs",
-   "counting-place-value": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs"
+   "counting-place-value": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs",
+   "addition-subtraction": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs"
   },
   "about": "Strand tests (placement), one per strand, Forms A (pre) and B (post), PK4 to Grade 5, 3 items per grade. Built by lessons/_kit/render_strand_test.py from lessons/_kit/tests/strand_items.json.",
   "generated": "2026-11-28",
@@ -695,6 +696,25 @@
      "images": "strand-counting-place-value/img/",
      "image_count": 40,
      "items": "strand-counting-place-value/items.json"
+    }
+   },
+   {
+    "slug": "addition-subtraction",
+    "strand": "Addition and Subtraction",
+    "files": {
+     "A": "strand-addition-subtraction/A.pdf",
+     "A_key": "strand-addition-subtraction/A-key.pdf",
+     "A_html": "strand-addition-subtraction/A.html",
+     "A_key_html": "strand-addition-subtraction/A-key.html",
+     "A_pages": 6,
+     "B": "strand-addition-subtraction/B.pdf",
+     "B_key": "strand-addition-subtraction/B-key.pdf",
+     "B_html": "strand-addition-subtraction/B.html",
+     "B_key_html": "strand-addition-subtraction/B-key.html",
+     "B_pages": 6,
+     "images": "strand-addition-subtraction/img/",
+     "image_count": 34,
+     "items": "strand-addition-subtraction/items.json"
     }
    },
    {
