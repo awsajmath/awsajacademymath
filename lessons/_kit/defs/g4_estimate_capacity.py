@@ -260,3 +260,80 @@ L["warm4_guides"] = [
                     [{"k": "grid", "cols": 6, "rows": 4}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 6, "hit": [9, 6]}, {"k": "array", "rows": 9, "cols": 6, "split": 5, "showTotal": True}, {"k": "countingstick", "step": 6}],
+        [{"k": "convert", "pair": "gal-qt", "rows": [1, 2, 3]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "gal"}, "bottom": {"from": 0, "to": 12, "step": 4, "label": "qt"}}, {"k": "ratiotable", "rows": ["gal", "qt"], "pairs": [[1, 4], [2, 8], [3, 12]]}],
+        [{"k": "convert", "pair": "km-m", "rows": [1, 2]}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "km"}, "bottom": {"from": 0, "to": 2000, "step": 1000, "label": "m"}}, {"k": "ratiotable", "rows": ["km", "m"], "pairs": [[1, 1000], [2, 2000]]}],
+        [{"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "multchart", "col": 6, "hit": [4, 6]}, {"k": "grid", "cols": 6, "rows": 4}],
+    ],
+    "prereq": [
+        [{"k": "convert", "pair": "l-ml", "rows": [1, 2, 3]}, {"k": "jug", "value": 1000, "max": 1000, "step": 100, "unit": "ml"}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "l"}, "bottom": {"from": 0, "to": 3000, "step": 1000, "label": "ml"}}],
+        [{"k": "barmodel", "mode": "share", "total": 1000, "groups": 2, "each": 500}, {"k": "barbuilder", "story": "1,000 ÷ 2 =", "target": {"mode": "share", "total": 1000, "groups": 2, "each": 500}}, {"k": "column", "op": "÷", "a": "1,000", "b": "2", "layout": "short"}],
+        [{"k": "barmodel", "mode": "share", "total": 1000, "groups": 4, "each": 250}, {"k": "jug", "value": 1000, "max": 1000, "step": 250, "unit": "ml"}, {"k": "barbuilder", "story": "250 × 4 =", "target": {"mode": "share", "total": 1000, "groups": 4, "each": 250}}],
+    ],
+    "ido": [
+        [{"k": "jug", "value": 200, "max": 400, "step": 50, "unit": "ml"}, {"k": "barmodel", "mode": "share", "total": 400, "groups": 2, "each": 200}, {"k": "numberline", "from": 0, "to": 400, "step": 50, "labels": "all", "marks": [200]}],
+        [{"k": "jug", "value": 1000, "max": 1000, "step": 100, "unit": "ml"}, {"k": "barmodel", "mode": "share", "total": 1000, "groups": 4, "each": 250}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all", "marks": [1000]}],
+    ],
+    "wedo": [
+        [{"k": "jug", "value": 100, "max": 400, "step": 50, "unit": "ml"}, {"k": "barmodel", "mode": "share", "total": 400, "groups": 4, "each": 100}, {"k": "numberline", "from": 0, "to": 400, "step": 50, "labels": "all", "marks": [100]}],
+        [{"k": "jug", "value": 300, "max": 1000, "step": 100, "unit": "ml"}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all", "marks": [300]}],
+        [{"k": "jug", "value": 5, "max": 100, "step": 10, "unit": "ml"}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [5]}],
+    ],
+    "youdo": [
+        [{"k": "jug", "value": 300, "max": 600, "step": 100, "unit": "ml"}, {"k": "barmodel", "mode": "share", "total": 600, "groups": 2, "each": 300}, {"k": "numberline", "from": 0, "to": 600, "step": 100, "labels": "all", "marks": [300]}],
+        [{"k": "jug", "value": 600, "max": 1000, "step": 100, "unit": "ml"}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all", "marks": [600]}],
+        [{"k": "jug", "value": 1000, "max": 1000, "step": 100, "unit": "ml"}, {"k": "convert", "pair": "l-ml", "rows": [1, 10]}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all", "marks": [1000]}],
+        [{"k": "jug", "value": 250, "max": 1000, "step": 100, "unit": "ml"}, {"k": "barmodel", "mode": "share", "total": 1000, "groups": 4, "each": 250}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all", "marks": [250]}],
+        [{"k": "jug", "value": 1000, "max": 1000, "step": 100, "unit": "ml"}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all", "marks": [1000]}],
+        [{"k": "jug", "value": 250, "max": 1000, "step": 100, "unit": "ml"}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all", "marks": [250]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 1000, "parts": [600, "?"], "unit": "mL"}, {"k": "barbuilder", "story": "A bottle holds 1 L. Sara pours 3 glasses of 200 mL. How much water is left in the bottle?", "target": {"mode": "partwhole", "whole": 1000, "parts": [600, "?"], "unit": "mL"}}],
+        [{"k": "jug", "value": 200, "max": 400, "step": 50, "unit": "ml"}, {"k": "barmodel", "mode": "share", "total": 400, "groups": 2, "each": 200}, {"k": "numberline", "from": 0, "to": 400, "step": 50, "labels": "all", "marks": [200]}],
+    ],
+    "exit": [
+        [{"k": "jug", "value": 500, "max": 1000, "step": 100, "unit": "ml"}, {"k": "barmodel", "mode": "share", "total": 1000, "groups": 2, "each": 500}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all", "marks": [500]}],
+        [{"k": "jug", "value": 150, "max": 600, "step": 50, "unit": "ml"}, {"k": "barmodel", "mode": "share", "total": 600, "groups": 4, "each": 150}, {"k": "numberline", "from": 0, "to": 600, "step": 50, "labels": "all", "marks": [150]}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 9, "cols": 6, "split": 5, "showTotal": True}, {"k": "array", "rows": 9, "cols": 6, "split": 5, "showTotal": True}),
+        ({"k": "barmodel", "mode": "equal", "groups": 3, "each": 4, "total": "?", "unit": "quarts", "answer": 12}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 4, "total": "?", "unit": "quarts", "answer": 12}),
+        ({"k": "barmodel", "mode": "equal", "groups": 2, "each": 1000, "total": "?", "unit": "m", "answer": 2000}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 1000, "total": "?", "unit": "m", "answer": 2000}),
+        ({"k": "grid", "cols": 6, "rows": 4}, {"k": "grid", "cols": 6, "rows": 4}),
+    ],
+    "prereq": [
+        ({"k": "jug", "value": 1000, "max": 1000, "step": 100, "unit": "ml"}, {"k": "convert", "pair": "l-ml", "rows": [1, 2, 3]}),
+        ({"k": "barmodel", "mode": "share", "total": 1000, "groups": 2, "each": 500}, {"k": "barmodel", "mode": "share", "total": 1000, "groups": 2, "each": 500}),
+        ({"k": "jug", "value": 1000, "max": 1000, "step": 250, "unit": "ml"}, {"k": "barmodel", "mode": "share", "total": 1000, "groups": 4, "each": 250}),
+    ],
+    "ido": [
+        ({"k": "jug", "value": 200, "max": 400, "step": 50, "unit": "ml"}, {"k": "barmodel", "mode": "share", "total": 400, "groups": 2, "each": 200}),
+        ({"k": "jug", "value": 1000, "max": 1000, "step": 250, "unit": "ml"}, {"k": "barmodel", "mode": "share", "total": 1000, "groups": 4, "each": 250}),
+    ],
+    "wedo": [
+        ({"k": "jug", "value": 100, "max": 400, "step": 50, "unit": "ml"}, {"k": "barmodel", "mode": "share", "total": 400, "groups": 4, "each": 100}),
+        ({"k": "jug", "value": 300, "max": 1000, "step": 100, "unit": "ml"}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all", "marks": [300]}),
+        ({"k": "jug", "value": 5, "max": 100, "step": 10, "unit": "ml"}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [5]}),
+    ],
+    "youdo": [
+        ({"k": "jug", "value": 300, "max": 600, "step": 50, "unit": "ml"}, {"k": "barmodel", "mode": "share", "total": 600, "groups": 2, "each": 300}),
+        ({"k": "jug", "value": 600, "max": 1000, "step": 100, "unit": "ml"}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all", "marks": [600]}),
+        ({"k": "jug", "value": 1000, "max": 1000, "step": 100, "unit": "ml"}, {"k": "convert", "pair": "l-ml", "rows": [1, 10]}),
+        ({"k": "jug", "value": 250, "max": 1000, "step": 100, "unit": "ml"}, {"k": "barmodel", "mode": "share", "total": 1000, "groups": 4, "each": 250}),
+        ({"k": "jug", "value": 1000, "max": 1000, "step": 100, "unit": "ml"}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all", "marks": [1000]}),
+        ({"k": "jug", "value": 250, "max": 1000, "step": 100, "unit": "ml"}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all", "marks": [250]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 1000, "parts": [200, 200, 200, "?"], "unit": "mL", "answer": 400}, {"k": "barmodel", "mode": "partwhole", "whole": 1000, "parts": [200, 200, 200, "?"], "unit": "mL", "answer": 400}),
+        ({"k": "jug", "value": 200, "max": 400, "step": 50, "unit": "ml"}, {"k": "barmodel", "mode": "share", "total": 400, "groups": 2, "each": 200}),
+    ],
+    "exit": [
+        ({"k": "jug", "value": 500, "max": 1000, "step": 100, "unit": "ml"}, {"k": "barmodel", "mode": "share", "total": 1000, "groups": 2, "each": 500}),
+        ({"k": "jug", "value": 150, "max": 600, "step": 50, "unit": "ml"}, {"k": "barmodel", "mode": "share", "total": 600, "groups": 4, "each": 150}),
+    ],
+})
+# ---- end best tools ----

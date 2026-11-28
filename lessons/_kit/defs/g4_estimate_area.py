@@ -311,3 +311,82 @@ for w, g in zip(L["warm4"], L["warm4_guides"]):
     w["guide"] = g
 big_boxes(L)
 finish(L)
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 8, "hit": [7, 8]}, {"k": "array", "rows": 7, "cols": 8, "showTotal": True, "split": 4}, {"k": "countingstick", "step": 8}],
+        [{"k": "column", "op": "+", "a": 456, "b": 278}, {"k": "base10", "a": 456, "b": 278, "op": "+"}, {"k": "pvchart", "digits": 456}],
+        [{"k": "numberline", "from": 340, "to": 350, "step": 1, "labels": [340, 345, 350], "marks": [347]}, {"k": "pvchart", "digits": 347}],
+        [{"k": "fractionlines", "dens": [3, 6], "marks": ["2/3", "4/6"]}, {"k": "fractionstrips", "dens": [1, 3, 6], "line": "2/3"}, {"k": "fractionbar", "den": 6, "shaded": 4}],
+    ],
+    "prereq": [
+        [{"k": "grid", "cols": 5, "rows": 3}, {"k": "areatiles", "cols": 5, "rows": 3}, {"k": "array", "rows": 2, "cols": 3, "showTotal": True}],
+        [{"k": "grid", "cols": 3, "rows": 2}, {"k": "areatiles", "cols": 3, "rows": 2}, {"k": "array", "rows": 2, "cols": 3, "showTotal": True}],
+        [{"k": "grid", "cols": 4, "rows": 3}, {"k": "areatiles", "cols": 4, "rows": 3}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}],
+    ],
+    "ido": [
+        [{"k": "grid", "cols": 7, "rows": 5}, {"k": "areatiles", "cols": 7, "rows": 5}, {"k": "array", "rows": 5, "cols": 7, "showTotal": True}],
+        [{"k": "grid", "cols": 6, "rows": 6}, {"k": "areatiles", "cols": 6, "rows": 6}, {"k": "array", "rows": 6, "cols": 6, "showTotal": True}],
+        [{"k": "grid", "cols": 8, "rows": 6}, {"k": "areatiles", "cols": 8, "rows": 6}, {"k": "array", "rows": 6, "cols": 8, "showTotal": True}],
+    ],
+    "wedo": [
+        [{"k": "grid", "cols": 7, "rows": 5}, {"k": "areatiles", "cols": 7, "rows": 5}, {"k": "array", "rows": 5, "cols": 7, "showTotal": True}],
+        [{"k": "grid", "cols": 4, "rows": 4}, {"k": "areatiles", "cols": 4, "rows": 4}, {"k": "array", "rows": 4, "cols": 4, "showTotal": True}],
+        [{"k": "grid", "cols": 5, "rows": 4}, {"k": "areatiles", "cols": 5, "rows": 4}, {"k": "array", "rows": 4, "cols": 5, "showTotal": True}],
+    ],
+    "youdo": [
+        [{"k": "grid", "cols": 5, "rows": 4}, {"k": "areatiles", "cols": 5, "rows": 4}, {"k": "array", "rows": 4, "cols": 5, "showTotal": True}],
+        [{"k": "grid", "cols": 5, "rows": 5}, {"k": "areatiles", "cols": 5, "rows": 5}, {"k": "array", "rows": 5, "cols": 5, "showTotal": True}],
+        [{"k": "grid", "cols": 5, "rows": 4}, {"k": "areatiles", "cols": 5, "rows": 4}, {"k": "array", "rows": 4, "cols": 5, "showTotal": True}],
+        [{"k": "grid", "cols": 8, "rows": 6}, {"k": "areatiles", "cols": 8, "rows": 6}, {"k": "array", "rows": 6, "cols": 8, "showTotal": True}],
+        [{"k": "grid", "cols": 6, "rows": 5}, {"k": "areatiles", "cols": 6, "rows": 5}, {"k": "array", "rows": 5, "cols": 6, "showTotal": True}],
+        [{"k": "grid", "cols": 4, "rows": 4}, {"k": "areatiles", "cols": 4, "rows": 4}, {"k": "array", "rows": 4, "cols": 4, "showTotal": True}],
+        [{"k": "grid", "cols": 8, "rows": 5}, {"k": "areatiles", "cols": 8, "rows": 5}, {"k": "array", "rows": 5, "cols": 8, "showTotal": True}],
+        [{"k": "grid", "cols": 10, "rows": 8}, {"k": "areatiles", "cols": 10, "rows": 8}, {"k": "array", "rows": 8, "cols": 10, "showTotal": True}],
+    ],
+    "exit": [
+        [{"k": "grid", "cols": 5, "rows": 4}, {"k": "areatiles", "cols": 5, "rows": 4}, {"k": "array", "rows": 4, "cols": 5, "showTotal": True}],
+        [{"k": "grid", "cols": 7, "rows": 5}, {"k": "areatiles", "cols": 7, "rows": 5}, {"k": "array", "rows": 5, "cols": 7, "showTotal": True}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 7, "cols": 8, "split": 4}, {"k": "array", "rows": 7, "cols": 8, "split": 4}),
+        ({"k": "pvchart", "digits": 734}, {"k": "numberline", "from": 456, "to": 734, "open": True, "jumps": [[456, 656, "+200"], [656, 726, "+70"], [726, 734, "+8"]]}),
+        ({"k": "numberline", "from": 340, "to": 350, "step": 1, "labels": "all", "marks": [347]}, {"k": "pvchart", "digits": 347}),
+        ([{"k": "fractionstrips", "dens": [1, 3, 6], "line": "2/3"}, {"k": "fractionbar", "den": 6, "shaded": 4}], {"k": "fractionbar", "den": 6, "shaded": 4}),
+    ],
+    "prereq": [
+        ({"k": "grid", "cols": 5, "rows": 3}, {"k": "grid", "cols": 5, "rows": 3}),
+        ({"k": "fractionbar", "den": 2, "shaded": 2}, {"k": "grid", "cols": 3, "rows": 2}),
+        ({"k": "array", "rows": 3, "cols": 4, "showTotal": True}, {"k": "grid", "cols": 4, "rows": 3}),
+    ],
+    "ido": [
+        ({"k": "grid", "cols": 7, "rows": 5}, {"k": "grid", "cols": 7, "rows": 5}),
+        ({"k": "grid", "cols": 6, "rows": 6}, {"k": "grid", "cols": 6, "rows": 6}),
+        ({"k": "grid", "cols": 8, "rows": 6}, {"k": "grid", "cols": 8, "rows": 6}),
+    ],
+    "wedo": [
+        ({"k": "grid", "cols": 7, "rows": 5}, {"k": "grid", "cols": 7, "rows": 5}),
+        ({"k": "array", "rows": 4, "cols": 4, "showTotal": True}, {"k": "grid", "cols": 4, "rows": 4}),
+        ({"k": "grid", "cols": 5, "rows": 4}, {"k": "grid", "cols": 5, "rows": 4}),
+    ],
+    "youdo": [
+        ({"k": "grid", "cols": 5, "rows": 4}, {"k": "grid", "cols": 5, "rows": 4}),
+        ({"k": "grid", "cols": 5, "rows": 5}, {"k": "areatiles", "cols": 5, "rows": 5}),
+        ({"k": "grid", "cols": 5, "rows": 4}, {"k": "grid", "cols": 5, "rows": 4}),
+        ({"k": "grid", "cols": 8, "rows": 6}, {"k": "grid", "cols": 8, "rows": 6}),
+        ({"k": "grid", "cols": 5, "rows": 5}, {"k": "grid", "cols": 5, "rows": 5}),
+        ({"k": "grid", "cols": 4, "rows": 4}, {"k": "grid", "cols": 4, "rows": 4}),
+        ({"k": "grid", "cols": 8, "rows": 5}, {"k": "areatiles", "cols": 8, "rows": 5}),
+        ({"k": "equalgroups", "groups": 14, "each": 100, "total": 1400}, {"k": "grid", "cols": 10, "rows": 8}),
+    ],
+    "exit": [
+        ({"k": "grid", "cols": 5, "rows": 4}, {"k": "grid", "cols": 5, "rows": 4}),
+        ({"k": "grid", "cols": 7, "rows": 5}, {"k": "grid", "cols": 7, "rows": 5}),
+    ],
+})
+# ---- end best tools ----

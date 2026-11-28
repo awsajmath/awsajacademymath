@@ -357,3 +357,84 @@ L["warm4_guides"] = [
                      [{"k": "equalgroups", "groups": 4, "each": 9, "total": 36}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 8, "hit": [7, 8]}, {"k": "array", "rows": 7, "cols": 8, "split": 5, "showTotal": True}, {"k": "countingstick", "step": 8}],
+        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 4, "total": "?", "unit": "pens", "answer": 12}, {"k": "barbuilder", "story": "Ali has 4 pens. Sara has 3 times as many. Sara has pens.", "target": {"mode": "equal", "groups": 3, "each": 4, "total": "?", "unit": "pens", "answer": 12}}],
+        [{"k": "grid", "cols": 15, "rows": 8}, {"k": "array", "rows": 8, "cols": 15, "showTotal": True}, {"k": "areatiles", "cols": 15, "rows": 8}],
+        [{"k": "multchart", "col": 4, "hit": [9, 4]}, {"k": "array", "rows": 9, "cols": 4, "showTotal": True}, {"k": "equalgroups", "groups": 4, "each": 9, "total": 36}],
+    ],
+    "prereq": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": 120, "parts": [80, "?"], "answer": 40}, {"k": "barbuilder", "story": "Use 80 + 40 = 120. 120 − 80 =", "target": {"mode": "partwhole", "whole": 120, "parts": [80, "?"], "answer": 40}}, {"k": "column", "op": "+", "a": "80", "b": "40"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 50, "parts": [30, "?"], "answer": 20}, {"k": "barbuilder", "story": "50 − 30 =", "target": {"mode": "partwhole", "whole": 50, "parts": [30, "?"], "answer": 20}}, {"k": "column", "op": "-", "a": "50", "b": "30"}],
+        [{"k": "column", "op": "-", "a": 1000, "b": 473}, {"k": "partwhole", "whole": 1000, "parts": [473, "?"], "answer": 527}, {"k": "numberline", "from": 470, "to": 1000, "open": True, "jumps": [[473, 500, "+27"], [500, 1000, "+500"]]}],
+    ],
+    "ido": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": 5587, "parts": [2431, 3156]}, {"k": "barbuilder", "story": "2,431 + 3,156 = 5,587. Use it to find the missing numbers.", "target": {"mode": "partwhole", "whole": 5587, "parts": [2431, 3156]}}, {"k": "column", "op": "+", "a": "2,431", "b": "3,156"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 121, "parts": [46, "?"], "answer": 75}, {"k": "barbuilder", "story": "47 + 74 = 46 + □", "target": {"mode": "partwhole", "whole": 121, "parts": [46, "?"], "answer": 75}}, {"k": "column", "op": "+", "a": "47", "b": "74"}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "68", "value": 68}, {"label": "54", "value": 54}], "diff": "?", "answer": 14}, {"k": "barbuilder", "story": "68 − 54 = 67 − □", "target": {"mode": "compare", "bars": [{"label": "68", "value": 68}, {"label": "54", "value": 54}], "diff": "?", "answer": 14}}, {"k": "column", "op": "-", "a": "68", "b": "54"}],
+    ],
+    "wedo": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": 121, "parts": [42, "?"], "answer": 79}, {"k": "barbuilder", "story": "47 + 74 = 42 + □", "target": {"mode": "partwhole", "whole": 121, "parts": [42, "?"], "answer": 79}}, {"k": "column", "op": "+", "a": "47", "b": "74"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 170, "parts": [100, "?"], "answer": 70}, {"k": "barbuilder", "story": "98 + 72 = 100 + □", "target": {"mode": "partwhole", "whole": 170, "parts": [100, "?"], "answer": 70}}, {"k": "column", "op": "+", "a": "98", "b": "72"}],
+        [{"k": "numberline", "from": 97, "to": 566, "open": True, "jumps": [[99, 100, "+1"], [563, 564, "+1"]], "marks": [99, 563]}, {"k": "barbuilder", "story": "563 − 99 = □ − 100", "target": {"mode": "compare", "bars": [{"label": "563", "value": 563}, {"label": "99", "value": 99}], "diff": "?", "answer": 464}}, {"k": "column", "op": "-", "a": "563", "b": "99"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 121, "parts": [46, "?"], "answer": 75}, {"k": "barbuilder", "story": "Tiny says: “47 + 74 = 46 + 73.” Is Tiny right?", "target": {"mode": "partwhole", "whole": 121, "parts": [46, "?"], "answer": 75}}, {"k": "column", "op": "+", "a": "47", "b": "74"}],
+    ],
+    "youdo": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": 81, "parts": [35, "?"], "answer": 46}, {"k": "barbuilder", "story": "36 + 45 = 35 + □", "target": {"mode": "partwhole", "whole": 81, "parts": [35, "?"], "answer": 46}}, {"k": "column", "op": "+", "a": "36", "b": "45"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 81, "parts": [50, "?"], "answer": 31}, {"k": "barbuilder", "story": "53 + 28 = 50 + □", "target": {"mode": "partwhole", "whole": 81, "parts": [50, "?"], "answer": 31}}, {"k": "column", "op": "+", "a": "53", "b": "28"}],
+        [{"k": "numberline", "from": 37, "to": 78, "open": True, "jumps": [[39, 40, "+1"], [75, 76, "+1"]], "marks": [39, 75]}, {"k": "barbuilder", "story": "75 − 39 = 76 − □", "target": {"mode": "compare", "bars": [{"label": "75", "value": 75}, {"label": "39", "value": 39}], "diff": "?", "answer": 36}}, {"k": "column", "op": "-", "a": "75", "b": "39"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 888, "parts": [100, "?"], "answer": 788}, {"k": "barbuilder", "story": "105 + 783 = 100 + □", "target": {"mode": "partwhole", "whole": 888, "parts": [100, "?"], "answer": 788}}, {"k": "column", "op": "+", "a": "105", "b": "783"}],
+        [{"k": "numberline", "from": 600, "to": 2600, "open": True, "jumps": [[676, 876, "+200"], [2342, 2542, "+200"]], "marks": [676, 2342]}, {"k": "barbuilder", "story": "2,342 − 676 = 2,542 − □", "target": {"mode": "compare", "bars": [{"label": "2,342", "value": 2342}, {"label": "676", "value": 676}], "diff": "?", "answer": 1666}}, {"k": "column", "op": "-", "a": "2,342", "b": "676"}],
+        [{"k": "numberline", "from": 5000, "to": 10010, "open": True, "jumps": [[5016, 5020, "+4"], [9996, 10000, "+4"]], "marks": [5016, 9996]}, {"k": "barbuilder", "story": "9,996 − 5,016 = 10,000 − □", "target": {"mode": "compare", "bars": [{"label": "9,996", "value": 9996}, {"label": "5,016", "value": 5016}], "diff": "?", "answer": 4980}}, {"k": "column", "op": "-", "a": "9,996", "b": "5,016"}],
+        [{"k": "numberline", "from": 190, "to": 5250, "open": True, "jumps": [[199, 200, "+1"], [5238, 5237, "−1"]], "marks": [199, 5238]}, {"k": "column", "op": "-", "a": "5,238", "b": "199"}, {"k": "partwhole", "whole": 5238, "parts": [199, "?"], "answer": 5039}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 71, "parts": [25, "?"], "answer": 46}, {"k": "barbuilder", "story": "23 + 48 = 25 + △. What is △?", "target": {"mode": "partwhole", "whole": 71, "parts": [25, "?"], "answer": 46}}, {"k": "column", "op": "+", "a": "23", "b": "48"}],
+    ],
+    "exit": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": 811, "parts": [540, "?"], "answer": 271}, {"k": "barbuilder", "story": "536 + 275 = 540 + □", "target": {"mode": "partwhole", "whole": 811, "parts": [540, "?"], "answer": 271}}, {"k": "column", "op": "+", "a": "536", "b": "275"}],
+        [{"k": "numberline", "from": 500, "to": 3010, "open": True, "jumps": [[513, 512, "−1"], [3000, 2999, "−1"]], "marks": [513, 3000]}, {"k": "barbuilder", "story": "3,000 − 513 = 2,999 − □", "target": {"mode": "compare", "bars": [{"label": "3,000", "value": 3000}, {"label": "513", "value": 513}], "diff": "?", "answer": 2487}}, {"k": "column", "op": "-", "a": "3,000", "b": "513"}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 7, "cols": 8, "split": 5, "showTotal": True}, {"k": "array", "rows": 7, "cols": 8, "split": 5, "showTotal": True}),
+        ({"k": "barmodel", "mode": "equal", "groups": 3, "each": 4, "total": "?", "unit": "pens", "answer": 12}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 4, "total": "?", "unit": "pens", "answer": 12}),
+        ({"k": "grid", "cols": 15, "rows": 8}, {"k": "grid", "cols": 15, "rows": 8}),
+        ([{"k": "sharemat", "total": 36, "groups": 4, "mode": "share", "answer": 9}, {"k": "equalgroups", "groups": 4, "each": 9, "total": 36}], {"k": "array", "rows": 9, "cols": 4, "showTotal": True}),
+    ],
+    "prereq": [
+        ([{"k": "base10", "a": 80, "b": 40, "op": "+"}, {"k": "pvchart", "digits": "80"}], {"k": "barmodel", "mode": "partwhole", "whole": 120, "parts": [80, "?"], "answer": 40}),
+        ([{"k": "base10", "a": 50, "b": 30, "op": "-"}, {"k": "pvchart", "digits": "50"}], {"k": "barmodel", "mode": "partwhole", "whole": 50, "parts": [30, "?"], "answer": 20}),
+        ([{"k": "base10", "a": 1000, "b": 473, "op": "-"}, {"k": "pvchart", "digits": "1000"}], {"k": "numberline", "from": 470, "to": 1000, "open": True, "jumps": [[473, 500, "+27"], [500, 1000, "+500"]]}),
+    ],
+    "ido": [
+        ({"k": "barmodel", "mode": "partwhole", "whole": 5587, "parts": [2431, 3156]}, {"k": "barmodel", "mode": "partwhole", "whole": 5587, "parts": [2431, 3156]}),
+        ([{"k": "base10", "a": 47, "b": 74, "op": "+"}, {"k": "pvchart", "digits": "47"}], {"k": "barmodel", "mode": "partwhole", "whole": 121, "parts": [46, "?"], "answer": 75}),
+        ({"k": "numberline", "from": 51, "to": 70, "open": True, "jumps": [[54, 53, "− 1"], [68, 67, "− 1"]], "marks": [68, 54]}, {"k": "numberline", "from": 51, "to": 70, "open": True, "jumps": [[54, 53, "− 1"], [68, 67, "− 1"]], "marks": [68, 54]}),
+    ],
+    "wedo": [
+        ([{"k": "base10", "a": 47, "b": 74, "op": "+"}, {"k": "pvchart", "digits": "47"}], {"k": "barmodel", "mode": "partwhole", "whole": 121, "parts": [42, "?"], "answer": 79}),
+        ([{"k": "base10", "a": 98, "b": 72, "op": "+"}, {"k": "pvchart", "digits": "98"}], {"k": "barmodel", "mode": "partwhole", "whole": 170, "parts": [100, "?"], "answer": 70}),
+        ({"k": "numberline", "from": 97, "to": 566, "open": True, "jumps": [[99, 100, "+ 1"], [563, 564, "+ 1"]], "marks": [563, 99]}, {"k": "numberline", "from": 97, "to": 566, "open": True, "jumps": [[99, 100, "+ 1"], [563, 564, "+ 1"]], "marks": [563, 99]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 121, "parts": [46, "?"], "answer": 75}, {"k": "barmodel", "mode": "partwhole", "whole": 121, "parts": [46, "?"], "answer": 75}),
+    ],
+    "youdo": [
+        ([{"k": "base10", "a": 36, "b": 45, "op": "+"}, {"k": "pvchart", "digits": "36"}], {"k": "barmodel", "mode": "partwhole", "whole": 81, "parts": [35, "?"], "answer": 46}),
+        ([{"k": "base10", "a": 53, "b": 28, "op": "+"}, {"k": "pvchart", "digits": "53"}], {"k": "barmodel", "mode": "partwhole", "whole": 81, "parts": [50, "?"], "answer": 31}),
+        ({"k": "numberline", "from": 37, "to": 78, "open": True, "jumps": [[39, 40, "+ 1"], [75, 76, "+ 1"]], "marks": [75, 39]}, {"k": "numberline", "from": 37, "to": 78, "open": True, "jumps": [[39, 40, "+ 1"], [75, 76, "+ 1"]], "marks": [75, 39]}),
+        ([{"k": "base10", "a": 105, "b": 783, "op": "+"}, {"k": "pvchart", "digits": "105"}], {"k": "barmodel", "mode": "partwhole", "whole": 888, "parts": [100, "?"], "answer": 788}),
+        ({"k": "numberline", "from": 674, "to": 2544, "open": True, "jumps": [[676, 876, "+ 200"], [2342, 2542, "+ 200"]], "marks": [2342, 676]}, {"k": "numberline", "from": 674, "to": 2544, "open": True, "jumps": [[676, 876, "+ 200"], [2342, 2542, "+ 200"]], "marks": [2342, 676]}),
+        ({"k": "numberline", "from": 5014, "to": 10002, "open": True, "jumps": [[5016, 5020, "+ 4"], [9996, 10000, "+ 4"]], "marks": [9996, 5016]}, {"k": "numberline", "from": 5014, "to": 10002, "open": True, "jumps": [[5016, 5020, "+ 4"], [9996, 10000, "+ 4"]], "marks": [9996, 5016]}),
+        ({"k": "numberline", "from": 190, "to": 5250, "open": True, "jumps": [[199, 200, "+1"], [5238, 5237, "−1"]], "marks": [199, 5238]}, {"k": "numberline", "from": 190, "to": 5250, "open": True, "jumps": [[199, 200, "+1"], [5238, 5237, "−1"]], "marks": [199, 5238]}),
+        ([{"k": "base10", "a": 23, "b": 48, "op": "+"}, {"k": "pvchart", "digits": "23"}], {"k": "barmodel", "mode": "partwhole", "whole": 71, "parts": [25, "?"], "answer": 46}),
+    ],
+    "exit": [
+        ([{"k": "base10", "a": 536, "b": 275, "op": "+"}, {"k": "pvchart", "digits": "536"}], {"k": "barmodel", "mode": "partwhole", "whole": 811, "parts": [540, "?"], "answer": 271}),
+        ({"k": "numberline", "from": 510, "to": 3002, "open": True, "jumps": [[513, 512, "− 1"], [3000, 2999, "− 1"]], "marks": [3000, 513]}, {"k": "numberline", "from": 510, "to": 3002, "open": True, "jumps": [[513, 512, "− 1"], [3000, 2999, "− 1"]], "marks": [3000, 513]}),
+    ],
+})
+# ---- end best tools ----

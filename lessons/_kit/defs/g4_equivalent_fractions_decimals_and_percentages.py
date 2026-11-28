@@ -325,3 +325,78 @@ L["warm4_guides"] = [
                      "“Count up from 178 to 452: 274.”", [{"k": "numberline", "from": 170, "to": 460, "open": True, "jumps": [[178, 200, "+22"], [200, 452, "+252"]]}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 8, "hit": [7, 8]}, {"k": "array", "rows": 7, "cols": 8, "split": 5, "showTotal": True}, {"k": "countingstick", "step": 8}],
+        [{"k": "grid", "cols": 7, "rows": 7}, {"k": "array", "rows": 7, "cols": 7, "showTotal": True}, {"k": "areatiles", "cols": 7, "rows": 7}],
+        [{"k": "decimalgrid", "shaded": 37}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.37"}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 2, "labels": "ends", "marks": ["0.37"]}],
+        [{"k": "column", "op": "-", "a": 452, "b": 178}, {"k": "base10", "a": 452, "b": 178, "op": "-"}, {"k": "pvchart", "digits": "452"}],
+    ],
+    "prereq": [
+        [{"k": "decimalgrid", "grid": 100, "shaded": 30}, {"k": "percentgrid", "shaded": 30}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.3"}],
+        [{"k": "fractionbar", "den": 5, "shaded": 1}, {"k": "numberline", "from": 0, "to": 1, "den": 5, "labels": "ends", "marks": [{"at": "1/5"}]}, {"k": "fractionstrips", "dens": [1, 5], "shade": {"5": 1}}],
+        [{"k": "decimalgrid", "grid": 100, "shaded": 30}, {"k": "percentgrid", "shaded": 30}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.3"}],
+    ],
+    "ido": [
+        [{"k": "decimalgrid", "grid": 100, "shaded": 16}, {"k": "percentgrid", "shaded": 16}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.16"}],
+        [{"k": "fractionbar", "den": 5, "shaded": 3}, {"k": "percentgrid", "shaded": 60}, {"k": "decimalgrid", "grid": 100, "shaded": 60}],
+    ],
+    "wedo": [
+        [{"k": "fractionbar", "den": 4, "shaded": 3}, {"k": "percentgrid", "shaded": 75}, {"k": "decimalgrid", "grid": 100, "shaded": 75}],
+        [{"k": "decimalgrid", "grid": 100, "shaded": 20}, {"k": "percentgrid", "shaded": 20}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.2"}],
+    ],
+    "youdo": [
+        [{"k": "decimalgrid", "grid": 100, "shaded": 45}, {"k": "percentgrid", "shaded": 45}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.45"}],
+        [{"k": "decimalgrid", "grid": 100, "shaded": 70}, {"k": "percentgrid", "shaded": 70}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.7"}],
+        [{"k": "fractionbar", "den": 5, "shaded": 2}, {"k": "numberline", "from": 0, "to": 1, "den": 5, "labels": "ends", "marks": [{"at": "2/5"}]}, {"k": "fractionstrips", "dens": [1, 2, 4, 5], "shade": {"5": 2}}],
+        [{"k": "fractionbar", "den": 5, "shaded": 4}, {"k": "percentgrid", "shaded": 80}, {"k": "decimalgrid", "grid": 100, "shaded": 80}],
+        [{"k": "decimalgrid", "grid": 100, "shaded": 75}, {"k": "percentgrid", "shaded": 75}, {"k": "fractionbar", "den": 4, "shaded": 3}],
+        [{"k": "fractionbar", "den": 5, "shaded": 1}, {"k": "percentgrid", "shaded": 20}, {"k": "decimalgrid", "grid": 100, "shaded": 20}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "100%", "parts": ["40%", "50%", "?"]}, {"k": "fractionbar", "den": 5, "shaded": 2}, {"k": "numberline", "from": 0, "to": 1, "den": 5, "labels": "ends", "marks": [{"at": "2/5"}]}],
+        [{"k": "decimalgrid", "grid": 100, "shaded": 25}, {"k": "percentgrid", "shaded": 25}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.25"}],
+    ],
+    "exit": [
+        [{"k": "fractionbar", "den": 4, "shaded": 1}, {"k": "percentgrid", "shaded": 90}, {"k": "decimalgrid", "grid": 100, "shaded": 90}],
+        [{"k": "decimalgrid", "grid": 100, "shaded": 30}, {"k": "percentgrid", "shaded": 30}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.3"}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 7, "cols": 8, "split": 5, "showTotal": True}, {"k": "array", "rows": 7, "cols": 8, "split": 5, "showTotal": True}),
+        ({"k": "grid", "cols": 7, "rows": 7}, {"k": "grid", "cols": 7, "rows": 7}),
+        ({"k": "decimalgrid", "shaded": 37}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.37"}),
+        ([{"k": "base10", "a": 452, "b": 178, "op": "-"}, {"k": "pvchart", "digits": "452"}], {"k": "numberline", "from": 170, "to": 460, "open": True, "jumps": [[178, 200, "+22"], [200, 452, "+252"]]}),
+    ],
+    "prereq": [
+        ({"k": "decimalgrid", "grid": 100, "shaded": 30}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.3"}),
+        ({"k": "fractionbar", "den": 5, "shaded": 1}, {"k": "barmodel", "mode": "share", "total": 100, "groups": 5, "each": "?", "answer": 20}),
+        ({"k": "decimalgrid", "grid": 100, "shaded": 30}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.3"}),
+    ],
+    "ido": [
+        ({"k": "decimalgrid", "grid": 100, "shaded": 16}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.16"}),
+        ({"k": "fractionbar", "den": 5, "shaded": 3}, {"k": "fractionbar", "den": 5, "shaded": 3}),
+    ],
+    "wedo": [
+        ({"k": "fractionbar", "den": 4, "shaded": 3}, {"k": "fractionbar", "den": 4, "shaded": 3}),
+        ({"k": "decimalgrid", "grid": 100, "shaded": 20}, {"k": "decimalgrid", "grid": 100, "shaded": 25}),
+    ],
+    "youdo": [
+        ({"k": "decimalgrid", "grid": 100, "shaded": 45}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.45"}),
+        ({"k": "decimalgrid", "grid": 100, "shaded": 50}, {"k": "decimalgrid", "grid": 100, "shaded": 70}),
+        ({"k": "fractionbar", "den": 4, "shaded": 1}, {"k": "fractionbar", "den": 4, "shaded": 1}),
+        ({"k": "fractionbar", "den": 5, "shaded": 4}, {"k": "fractionbar", "den": 5, "shaded": 4}),
+        ({"k": "decimalgrid", "grid": 100, "shaded": 75}, {"k": "fractionbar", "den": 4, "shaded": 3}),
+        ({"k": "decimalgrid", "grid": 100, "shaded": 20}, {"k": "fractionbar", "den": 5, "shaded": 2}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [40, 50, "?"], "unit": "%", "answer": 10}, {"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [40, 50, "?"], "unit": "%", "answer": 10}),
+        ({"k": "decimalgrid", "grid": 100, "shaded": 25}, {"k": "decimalgrid", "grid": 100, "shaded": 40}),
+    ],
+    "exit": [
+        ({"k": "decimalgrid", "grid": 100, "shaded": 90}, {"k": "fractionbar", "den": 4, "shaded": 1}),
+        ({"k": "decimalgrid", "grid": 100, "shaded": 30}, {"k": "decimalgrid", "grid": 100, "shaded": 25}),
+    ],
+})
+# ---- end best tools ----
