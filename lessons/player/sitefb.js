@@ -23,9 +23,13 @@
     const device = touch && big >= 1800 ? 'board' : touch && big < 1100 ? 'tablet/phone' : touch ? 'touch laptop' : big >= 1800 ? 'desktop' : 'laptop';
     return { ua: `${name} ${b[2] || ''} · ${os} · ${device} · screen ${sw}x${sh} · window ${innerWidth}x${innerHeight}`.replace(/\s+/g, ' '), device };
   }
+// the tracker refuses any field named student, name, id or score (HANDOFF_STREAMS 4.5): the typed name travels as
+  // 'teacher', and tool values as JSON text
+  const wire = it => { const o = Object.assign({}, it); if (o.name && !o.teacher) o.teacher = o.name; delete o.name;
+    ['toolCfg', 'toolState'].forEach(k => { if (o[k] != null && typeof o[k] !== 'string') o[k] = JSON.stringify(o[k]); }); return o; };
   async function sendOne(item) {
     const a = auth(), h = { 'content-type': 'application/json' }; if (a.token) h.authorization = 'Bearer ' + a.token;
-    const r = await fetch(TRACKER + '/api/feedback', { method: 'POST', headers: h, body: JSON.stringify(item) });
+    const r = await fetch(TRACKER + '/api/feedback', { method: 'POST', headers: h, body: JSON.stringify(wire(item)) });
     if (!r.ok) { const e = new Error('tracker ' + r.status); e.status = r.status; throw e; }
   }
   let flushing = false;
@@ -59,7 +63,7 @@
   m.innerHTML = `<div class="box" role="dialog" aria-label="Feedback"><h3>💬 Feedback</h3><div class="sub">About the site and the lesson player overall. (For one problem or tool, use the 💬 inside a lesson.)</div>
 <div class="tags">${TAGS.map(t => `<button type="button" data-t="${t}">${t}</button>`).join('')}</div>
 <label>Your note<textarea id="sfbText" placeholder="What should change? Be as specific as you can."></textarea></label>
-<label id="sfbNameRow">Your name<input id="sfbName" placeholder="So we can ask you about it"></label><div class="wait" id="sfbWait"></div>
+<label id="sfbNameRow">Teacher name (optional)<input id="sfbName" placeholder="So we can ask you about it"></label><div class="wait" id="sfbWait"></div>
 <div class="row"><span></span><button type="button" id="sfbCancel">Cancel</button><button type="button" class="go" id="sfbSend">Send</button></div><div class="msg" id="sfbMsg"></div></div>`;
   const toastEl = document.createElement('div'); toastEl.id = 'sfbToast';
   const toast = t => { toastEl.textContent = t; toastEl.style.display = 'block'; clearTimeout(toast.t); toast.t = setTimeout(() => toastEl.style.display = 'none', 3200); };
