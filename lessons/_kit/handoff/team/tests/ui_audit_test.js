@@ -106,6 +106,8 @@ const AUDIT = sel => {
       await pg.evaluate(() => { window.AwsajTK.closePops(); document.querySelectorAll('.panel').forEach(p => { const x = p.querySelector('.ph .x'); if (x) x.click(); else p.remove(); }); });
       await pg.evaluate(k => { const A = window.AwsajAplus; if (A && A.openTool) A.openTool({ k }); else window.AwsajPlayer.TOOLS[k][1]({ k }); }, k);
       await pg.waitForTimeout(350);
+      // a tool that opens only with a set-up (grid on this lesson): open it with one
+      if (!(await pg.$(`.panel.wyp[data-tk="${k}"]`))) { await pg.evaluate(k => { const A = window.AwsajAplus; const c = Object.assign({ k }, { grid: { cols: 8, rows: 5 } }[k] || { n: 5 }); if (A && A.openTool) A.openTool(c); else window.AwsajPlayer.TOOLS[k][1](c); }, k); await pg.waitForTimeout(350); }
       if (mode !== 'classic') {
         // tab: bring the tool into its deck tab (a band / split tool too); float: pop it out
         await pg.evaluate(([k, mode]) => { const A = window.AwsajAplus, w = Object.values(A.W).find(w => w.k === k); if (!w) return; if (mode === 'float') A.popOut(w.id); else if (w.where !== 'tab') A.toTab(w.id); }, [k, mode]);

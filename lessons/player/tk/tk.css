@@ -75,6 +75,16 @@ body.dock-on .panel.wyp[data-docked="1"] .wyrz { display: none; }
 body.dock-on .panel.wyp[data-docked="1"] .ph .pbtns { flex: 0 1 auto; gap: 0; justify-content: flex-end; }
 body.dock-on .panel.wyp[data-docked="1"] .ph .wybtns { margin-left: auto; gap: 0; }
 body.dock-on .panel.wyp[data-docked="1"] .ph { padding-left: 12px; }
+/* UI audit: a docked column (classic, ~400 px): 44 px title-bar chips in two tidy rows (title + ? ✎, then the window buttons) */
+body.dock-on .panel.wyp[data-docked="1"] .ph { flex-wrap: wrap; row-gap: 2px; }
+body.dock-on .panel.wyp[data-docked="1"] .ph .pt { flex: 1 1 auto; min-width: 0; }
+body.dock-on .panel.wyp[data-docked="1"] .ph .pbtns { margin-left: auto; }
+body.dock-on .panel.wyp[data-docked="1"] .ph .wybtns, body.dock-on .panel.wyp[data-docked="1"] .ph .pbtns { gap: 3px; flex-wrap: nowrap; }
+body.dock-on .panel.wyp[data-docked="1"] .ph .wybtns { margin-left: 0; }
+body.dock-on .panel.wyp[data-docked="1"] .ph button { min-width: 44px; height: 46px; padding: 0 4px; border-radius: 12px; }
+body.dock-on .panel.wyp[data-docked="1"] .ph button.wyhelp { width: 46px; }
+body.dock-on .panel.wyp[data-docked="1"] .ph button .ic { width: 23px; height: 23px; }
+body .panel.wyp .ph button.dk.on, body .panel.wyp .ph button.dz.on { border-color: transparent; }
 /* narrow window (docked tab, < 600 px): heading words and button labels hide */
 .wyt.narrow .wy-colh span, .wyt.narrow .wy-inkhint { display: none; }
 /* UI audit: Undo, Start again, Show answer and the ink bar keep their words; under 600 px the word sits under the icon

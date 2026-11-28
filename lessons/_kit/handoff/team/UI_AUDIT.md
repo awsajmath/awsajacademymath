@@ -39,6 +39,7 @@ Contact sheets: `qa/ui_audit/` (before_*.jpg / after_*.jpg). Automated check: `t
 | Undo / Start again / ink bar | outline-only (white on white, 1 px grey line) and wordless under 1700 px (`.compact`) and in every A+ tab (R3 R5) | filled chips; words always; in a narrow window the word sits under the icon at 13 px |
 | Show answer in a narrow tab | a blue circle with no word (R5) | "Show answer" under the eye; "Hide answer" state = chip with an accent edge |
 | Resize handle | ⇲ text (R6) | `grip` icon |
+| Classic dock column (~400 px) | the title bar wrapped onto 3 rows | 44 px title-bar chips in two rows (title + ? ✎, then the window buttons); the yellow "on" ring of Side by side replaced by the accent fill |
 | A+ deck tab bar | ⊟ ▾ ⟩ and the tab's ⤢ ✕ as text glyphs (R6) | `two down fwd grow close` icons |
 | A+ bottom bar | ↶ Undo, ⇲ Tidy, 💬 Feedback as text / emoji; "Tidy" at 10 px (R6 R7) | `undo popin chat` icons; "Tidy" 12 px (the 13 px rule needs a taller bar: left) |
 | Objects (Picture counters) | "Tray" drawn at 20 of 840 units = ~10 px in a tab; "◯ ◯ Hoops" text glyphs (R6 R7) | "Tray" 30 units, bold; `hoops` icon + word |
