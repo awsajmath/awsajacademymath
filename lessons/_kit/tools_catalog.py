@@ -244,6 +244,24 @@ T('functionmachine', 'Function machine', T2, 'Input → rules → output; any "?
   'input, rules (["× 6"] or ["+ 2", "× 3"]), output, answer / answers', {'input': 7, 'rules': ['× 6'], 'output': '?', 'answer': 42})
 
 
+# --- planned tools, batch C (built on the Touch + Context kit: lessons/player/tk/)
+T('geoboard', 'Geoboard', 'tk/geoboard.js', 'A peg board (3 × 3 to 11 × 11): stretch bands peg to peg, drag corners; sides, vertices, right angles, area and perimeter tap-to-show.',
+  'drawing and describing 2D shapes, sides and vertices, right angles, area as squares inside, perimeter as units around', 'K.G.B.5, 1.G.A.1-2, 2.G.A.1, 3.G.A.1, 3.MD.C-D, 4.G.A.1-2', 'K-5',
+  'size (pegs per side), shapes [[[col, row], ...], ...] (row 0 is the top), show ["sides","vertices","area","perimeter","angles"], copy (true: shapes beside an empty board)',
+  {'size': 5, 'shapes': [[[0, 0], [3, 0], [3, 2], [0, 2]]], 'show': ['area', 'perimeter']})
+T('partition', 'Partition shapes (equal parts)', 'tk/partition.js', 'Rectangle, square, circle, triangle, pentagon or hexagon cut into parts; drag cut lines (snap to equal), Equal? check with a part-size bar, non-examples beside examples.',
+  'equal parts, halves, thirds and quarters, the same shape cut different ways, why unequal parts are not fractions', '1.G.A.3, 2.G.A.3, 3.G.A.2, 3.NF.A.1', 'K-3',
+  'shape, parts (2 to 12), shade, ways (copies cut different ways), unequal (true: a non-example beside), cut ("line"|"triangle"), free (true: no snapping)',
+  {'shape': 'rectangle', 'parts': 4, 'ways': 2})
+T('paperfold', 'Paper folding (strips and squares)', 'tk/paperfold.js', 'A paper strip or square that folds exactly (animated), opens to creases, shades parts, lies on a 0 to 1 line; square folds both ways for a fraction of a fraction.',
+  'unit fractions from folding, halving again (equivalence), creases vs parts, fractions on a number line, fraction × fraction', '1.G.A.3, 2.G.A.3, 3.NF.A.1-3, 4.NF.A.1, 5.NF.B.4', '1-5',
+  'shape ("strip"|"square"), parts or folds (["half","half"]: flat paper, 👁 plays the folds), shade, line (true), cols, rows, shadeCols, shadeRows (square)',
+  {'shape': 'strip', 'parts': 4, 'shade': 3, 'line': True})
+T('matchline', 'Match and compare (one-to-one lines)', 'tk/matchline.js', 'Two rows of pictures matched one to one by dragged lines (leftovers glow), or two cube towers / two lengths lined up; more, fewer, the same.',
+  'one-to-one matching, more / fewer / the same, the longer row is not always more, taller / longer', 'K.CC.C.6, K.CC.C.7, K.MD.A.2', 'PK-K',
+  'a, b ("?" = build the bottom row), kind_a, kind_b, spread ("even"|"tricky"), mode ("objects"|"towers"|"lengths")',
+  {'a': 5, 'b': 7, 'kind_a': 'cup', 'kind_b': 'saucer', 'spread': 'tricky'})
+
 # ======================================================================= PLANNED (not built yet; ranked by build priority)
 # est = estimated problems where it would be a top-3 best tool (title-keyword count of the 935 lessons × the share of their
 # problems it fits; a rough guide until best_tools_report.py gives real counts).
@@ -333,24 +351,6 @@ P('pvslide', 'Place value slider (× and ÷ by 10, 100, 1,000)', 8, 500, '3-5', 
   {'n': 3.7, 'op': '×', 'by': 100},
   'Exchange 10 counters for 1 in the next place → digits sliding → x/÷ by powers of 10 as a calculation.',
   near='pvchart')
-P('geoboard', 'Geoboard', 9, 450, 'K-5', 'K.G.B.5, 1.G.A.1-2, 2.G.A.1, 3.G.A.1, 3.MD.C-D, 4.G.A.1-2',
-  'Stretch bands on a peg grid to make shapes; count sides, vertices, area and perimeter.',
-  'A 5 × 5 (up to 11 × 11) peg board. Students drag a band from peg to peg to make a shape; the tool counts sides and '
-  'vertices, marks right angles and parallel sides, and shows area (squares inside) and perimeter (units around) on '
-  'tap. Pre-load a shape to copy, to finish, or to change ("make it a rectangle with area 6").',
-  'size, shapes [[[0, 0], [3, 0], [3, 2]]], show ["sides","area","perimeter","angles"], copy (true: shape shown beside, empty board)',
-  {'size': 5, 'shapes': [[[0, 0], [3, 0], [3, 2], [0, 2]]], 'show': ['area', 'perimeter']},
-  'Real geoboard and bands → the same on screen → the shape\'s properties named and counted.',
-  near='shapes2d, grid, dots')
-P('partition', 'Partition shapes (equal parts)', 10, 450, 'K-3', '1.G.A.3, 2.G.A.3, 3.G.A.2, 3.NF.A.1',
-  'Cut a shape into equal parts (or see why parts are not equal) and name the parts.',
-  'A rectangle, circle, square or other shape; students draw cut lines (snap to make equal parts) or choose "into 4". '
-  'The tool checks the parts are equal (same area), shows one part as 1/4 and the whole as 4/4, and shows non-examples '
-  '(unequal parts) side by side. Halves, thirds, quarters, and the same shape cut in different ways (all halves).',
-  'shape ("rectangle"|"circle"|"square"|...), parts (2|3|4|...), ways (number of different cuts shown), unequal (true: a non-example), shade',
-  {'shape': 'rectangle', 'parts': 4, 'ways': 2},
-  'Fold paper shapes → cut lines on screen with an "equal?" check → fraction words and symbols.',
-  near='fractionbar, shapes2d, patternblocks')
 P('equationbalance', 'Number balance (equations)', 11, 400, 'K-5', 'K.OA.A.3, 1.OA.D.7-8, 2.OA.B.2, 3.OA.A.4, 4.OA.A.3, 5.OA.A.2',
   'A balance with numbers (or cubes) on each side: = means "the same as"; find the missing number.',
   'A pan balance with the left and right sides of an equation (8 + 4 = ? + 5). Each side can show cubes or number '
@@ -475,17 +475,6 @@ P('percentgrid', 'Percent grid', 24, 50, '5', '5.NBT (readiness), 6.RP.A.3c (rea
 
 # Virtual versions of the hands-on materials the Visual / concrete support cards ask for (Tim, 27 Nov: "for the visual
 # concrete portion try to have a tool that is made to correspond to each of these as well").
-P('paperfold', 'Paper folding (strips and squares)', 25, 700, '1-5', '1.G.A.3, 2.G.A.3, 3.NF.A.1-3, 4.NF.A.1, 5.NF.B.4',
-  'Fold a paper strip (or square) into equal parts on screen, unfold, shade: the virtual twin of the paper-strip activity.',
-  'A paper strip (or a square) that folds in half, in thirds or in n equal parts with an animated fold, then unfolds to '
-  'show the crease lines. Students tap parts to shade (two colors), lay the strip on a 0 to 1 number line (strip mode: '
-  'the creases become the tick marks), count the folds (n - 1) and the parts (n). Square mode folds columns one way and '
-  'rows the other way and shades each in its own color, so the double-shaded overlap is a fraction of a fraction '
-  '(2/3 x 4/5 = 8/15). The same moves the class did with real paper, slowed down and kept on the board.',
-  'shape ("strip"|"square"|"rectangle"), parts (n) or folds (["half", "half"]; "diagonal" folds corner to corner), cut (true: cut on the folds into loose pieces), shade (parts), cols, rows, shadeCols, shadeRows (square mode), line (true: lay the strip on a 0 to 1 number line)',
-  {'shape': 'strip', 'parts': 4, 'shade': 3, 'line': True},
-  'Real paper folded in class -> the same fold on screen (creases -> ticks, overlap -> product) -> the fraction written.',
-  near='fractionbar, numberline (den), grid')
 P('partmat', 'Part-whole mat with counters', 26, 500, 'PK-2', 'K.OA.A.1-5, 1.OA.B.3-4, 1.OA.C.6, 2.OA.B.2',
   'A part-whole mat: counters start in the whole and are dragged out into the two parts and back again.',
   'Three circles joined by lines (whole on top, left, right or bottom). The whole holds the counters (or pictures: bugs, '
@@ -526,14 +515,6 @@ P('storymat', 'Number story mat', 29, 350, 'PK-1', 'K.OA.A.1, K.OA.A.2, 1.OA.A.1
   {'scene': 'pond', 'item': 'duck', 'start': 4, 'change': 2, 'action': 'join'},
   'Acting out with toys -> moving pictures in a scene -> the number sentence.',
   near='objects, partwhole, balance')
-P('matchline', 'Match and compare (one-to-one lines)', 30, 200, 'PK-K', 'K.CC.C.6, K.CC.C.7, K.MD.A.2',
-  'Two rows of objects; drag lines (or tap pairs) to match one to one and see which group has more, fewer or the same.',
-  'Rows can start spread out so the longer row is not always the bigger number. Unmatched objects glow: "3 more cups". '
-  'A height mode lines up two cube towers or two lengths side by side for taller/shorter and longer/shorter.',
-  'a, b, kind_a, kind_b, spread ("even"|"tricky"), mode ("objects"|"towers"|"lengths")',
-  {'a': 5, 'b': 7, 'kind_a': 'cup', 'kind_b': 'saucer', 'spread': 'tricky'},
-  'Pairing real objects -> matching lines on screen -> "more / fewer / the same" and > < = later.',
-  near='compare, cubes, unitmeasure')
 P('numeralwrite', 'Write the number (formation)', 31, 150, 'PK-K', 'K.CC.A.3',
   'Animated stroke order for 0-20 with a start dot and arrows; students trace with finger or pen, then write it free.',
   'Shows the numeral next to its amount (dots or a ten frame) and the number word, so writing is linked to meaning. '
@@ -705,9 +686,9 @@ P('estimateline', 'Estimate on a number line (place it, then check)', 34, 150, '
 # only. Pieces tools (counters, ten frame, rods, cubes ...) drop pieces on the slide and keep doing so.
 PLACE = {
     'band': ['numberline', 'barmodel', 'bar', 'fractionbar', 'fractionlines', 'numbertrack', 'rekenrek', 'numcards',
-             'lineplot', 'mixedfrac'],
+             'lineplot', 'mixedfrac', 'paperfold'],
     'split': ['bundles', 'pvchart', 'areatiles', 'array', 'hundred', 'multchart', 'decimalgrid', 'column', 'grid',
-              'coordgrid', 'gridmap', 'patternblocks', 'tangram', 'volume', 'shapes3d', 'equalgroups'],
+              'coordgrid', 'gridmap', 'patternblocks', 'tangram', 'volume', 'shapes3d', 'equalgroups', 'geoboard', 'partition'],
     'overlay': ['ruler', 'protractor', 'angle'],
 }
 for _pl, _keys in PLACE.items():
@@ -849,7 +830,8 @@ def audit_support(L):
 def player_keys():
     """Every tool key the player registers: the TOOLS object in player.js and each LESSON_TOOLS_EXTRA block."""
     keys = {}
-    for f in ('player.js', 'tools.js', 'tools2.js', 'tools3d.js', 'toolscol.js'):
+    tk = sorted(os.path.join('tk', f) for f in os.listdir(os.path.join(PLAYER, 'tk')) if f.endswith('.js'))   # kit tools with new keys
+    for f in ('player.js', 'tools.js', 'tools2.js', 'tools3d.js', 'toolscol.js', *tk):
         src = open(os.path.join(PLAYER, f), encoding='utf-8').read()
         starts = [m.end() for m in re.finditer(r'const TOOLS = \{|LESSON_TOOLS_EXTRA = Object\.assign\(window\.LESSON_TOOLS_EXTRA \|\| \{\}, \{', src)]
         for s in starts:
