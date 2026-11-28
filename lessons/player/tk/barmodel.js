@@ -124,26 +124,27 @@
     extras(ctx) { const s = ctx.s, l = MODES.find(m => m[0] === s.mode)[1]; return `<span class="wy-set">Model <button type="button" data-f="mode" title="Which bar model" aria-label="Which bar model: ${l}">${l}</button></span>`; },
     summary: ctx => { const s = ctx.s; return { mode: s.mode, values: solve(s).map(x => [x.k, x.v]), unit: s.unit, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
-      const { s, v } = ctx, L = layout(s), sel = ctx.sel || {};
+      // text grows with A− / A+ (tz); the kit keeps the numbers readable (minFs: the bar numbers' own size)
+      const { s, v } = ctx, L = layout(s), sel = ctx.sel || {}, tz = ctx.z || 1;
       let g = '', grips = '';
       const cell = (k, r, cls, val, showT) => {
         const hid = this.hidden(ctx, k), t = hid ? '?' : txt(s, val), c = s.col[k] || s.col[k.replace(/\d+$/, '') + '*'];
         return `<g data-p="${k}"><rect class="bm-p ${hid ? 'q' : cls}${sel.k === k ? ' hi' : ''}" x="${r[0]}" y="${r[1]}" width="${r[2]}" height="${r[3]}"${c && !hid ? ` style="fill:${c}"` : ''}/>` +
-          (showT === false ? '' : W1.textSVG(r[0] + r[2] / 2, r[1] + r[3] / 2 + 2, t, hid ? 40 : W1.fitSize(t, r[2], 36), hid ? 'qtxt' : 'bm-lab')) + '</g>';
+          (showT === false ? '' : W1.textSVG(r[0] + r[2] / 2, r[1] + r[3] / 2 + 2, t, hid ? 40 * tz : W1.fitSize(t, r[2], Math.min(r[3] * 0.62, 36 * tz)), hid ? 'qtxt' : 'bm-lab')) + '</g>';
       };
       const grip = (k, r) => `<rect class="bm-end" data-end="${k}" x="${r[0] + r[2] - 16}" y="${r[1] - 6}" width="32" height="${r[3] + 12}" rx="8"/><line class="bm-grip" x1="${r[0] + r[2] - 4}" x2="${r[0] + r[2] - 4}" y1="${r[1] + 26}" y2="${r[1] + r[3] - 26}"/><line class="bm-grip" x1="${r[0] + r[2] + 4}" x2="${r[0] + r[2] + 4}" y1="${r[1] + 26}" y2="${r[1] + r[3] - 26}"/>`;
       if (s.mode === 'partwhole') {
         g += cell('w', L.R.w, 'w', L.it[0].v);
         L.it.slice(1).forEach((p, i) => { g += cell(p.k, L.R[p.k], 'c' + (i % 4), p.v); });
         L.it.slice(1).forEach(p => { if (!p.q) grips += grip(p.k, L.R[p.k]); });
-        if (Array.isArray(s.m.labels)) L.it.slice(1).forEach((p, i) => { if (s.m.labels[i] != null) { const r = L.R[p.k]; g += W1.textSVG(r[0] + r[2] / 2, 250, String(s.m.labels[i]), W1.fitSize(s.m.labels[i], r[2], 24), 't-muted'); } });
+        if (Array.isArray(s.m.labels)) L.it.slice(1).forEach((p, i) => { if (s.m.labels[i] != null) { const r = L.R[p.k]; g += W1.textSVG(r[0] + r[2] / 2, 250, String(s.m.labels[i]), W1.fitSize(s.m.labels[i], r[2], 30 * tz), 't-muted'); } });
       } else if (s.mode === 'compare') {
         const bs = L.it.filter(x => x.k[0] === 'b');
-        bs.forEach((b, j) => { const r = L.R[b.k]; g += W1.textSVG(LW / 2, r[1] + r[3] / 2, b.label, W1.fitSize(b.label, LW - 24, 30), 'bm-lab'); g += cell(b.k, r, 'c' + (j % 4), b.v); if (!b.q) grips += grip(b.k, r); });
+        bs.forEach((b, j) => { const r = L.R[b.k]; g += W1.textSVG(LW / 2, r[1] + r[3] / 2, b.label, W1.fitSize(b.label, LW - 24, 32 * tz), 'bm-lab'); g += cell(b.k, r, 'c' + (j % 4), b.v); if (!b.q) grips += grip(b.k, r); });
         if (L.R.d) {
           const r = L.R.d, d = L.it.find(x => x.k === 'd'), hid = this.hidden(ctx, 'd'), t = hid ? '?' : txt(s, d.v), lg = L.extra.long;
           g += `<line class="bm-dash" x1="${lg[0] + lg[2]}" x2="${lg[0] + lg[2]}" y1="16" y2="${L.H - 12}"/>`;
-          g += `<g data-p="d"><rect class="bm-gap${hid ? ' q' : ''}${sel.k === 'd' ? ' hi' : ''}" x="${r[0]}" y="${r[1]}" width="${r[2]}" height="${r[3]}"${s.col.d && !hid ? ` style="fill:${s.col.d};fill-opacity:.5"` : ''}/>` + W1.textSVG(r[0] + r[2] / 2, r[1] + r[3] / 2 + 2, t, hid ? 40 : W1.fitSize(t, r[2], 34), hid ? 'qtxt' : 'atxt') + '</g>';
+          g += `<g data-p="d"><rect class="bm-gap${hid ? ' q' : ''}${sel.k === 'd' ? ' hi' : ''}" x="${r[0]}" y="${r[1]}" width="${r[2]}" height="${r[3]}"${s.col.d && !hid ? ` style="fill:${s.col.d};fill-opacity:.5"` : ''}/>` + W1.textSVG(r[0] + r[2] / 2, r[1] + r[3] / 2 + 2, t, hid ? 40 * tz : W1.fitSize(t, r[2], 34 * tz), hid ? 'qtxt' : 'atxt') + '</g>';
         }
       } else {
         const t = L.it.find(x => x.k === 't'), gi = L.it.find(x => x.k === 'g'), e = L.it.find(x => x.k === 'e');
@@ -153,13 +154,13 @@
         // the brace under the equal parts, and "n groups"
         g += `<path class="bm-br" d="M${X} 236 v12 Q${X} 256 ${X + 10} 256 H${X + BW / 2 - 12} Q${X + BW / 2} 256 ${X + BW / 2} 268 Q${X + BW / 2} 256 ${X + BW / 2 + 12} 256 H${X + BW - 10} Q${X + BW} 256 ${X + BW} 248 v-12"/>`;
         const hid = this.hidden(ctx, 'g'), n = num(gi.v), wd = s.mode === 'share' ? (n === 1 ? 'share' : 'shares') : (n === 1 ? 'group' : 'groups');
-        g += `<g data-p="g">` + (hid ? `<rect class="qbox" x="${W / 2 - 140}" y="278" width="80" height="44" rx="10"/>` + W1.textSVG(W / 2 - 100, 300, '?', 30, 'qtxt') : W1.textSVG(W / 2 - 100, 300, txt(s, gi.v), 30, 'bm-lab')) +
-          `<text x="${W / 2 - 50}" y="301" font-size="28" dominant-baseline="middle" class="t-muted" pointer-events="none">${wd}</text></g>`;
+        g += `<g data-p="g">` + (hid ? `<rect class="qbox" x="${W / 2 - 140}" y="278" width="80" height="44" rx="10"/>` + W1.textSVG(W / 2 - 100, 300, '?', 32 * tz, 'qtxt') : W1.textSVG(W / 2 - 100, 300, txt(s, gi.v), 32 * tz, 'bm-lab')) +
+          `<text x="${W / 2 - 50 + 8 * (tz - 1)}" y="301" font-size="${30 * tz}" dominant-baseline="middle" class="t-muted" pointer-events="none">${wd}</text></g>`;
       }
       g += grips;      // the resize handles on top (the compare gap starts where a bar ends)
-      const uw = W1.unitWord(s.unit) && !L.it.some(x => typeof x.v === 'string' && /[a-z]/i.test(x.v)) ? W1.unitWord(s.unit) : ''; if (uw) g += `<text x="${W / 2}" y="${L.H - 22}" font-size="26" text-anchor="middle" dominant-baseline="middle" class="t-muted">${esc(uw)}</text>`;
+      const uw = W1.unitWord(s.unit) && !L.it.some(x => typeof x.v === 'string' && /[a-z]/i.test(x.v)) ? W1.unitWord(s.unit) : ''; if (uw) g += `<text x="${W / 2}" y="${L.H - 22}" font-size="${30 * tz}" text-anchor="middle" dominant-baseline="middle" class="t-muted">${esc(uw)}</text>`;
       v.box.innerHTML = `<svg viewBox="0 0 ${W} ${L.H}" xmlns="${NS}" role="img" aria-label="Bar model">${g}</svg>`;
-      size(ctx, W, L.H);
+      ctx.minFs = 32 * tz; size(ctx, W, L.H);
     },
     parts: '[data-p]',
     partLabel: (ctx, el) => { const k = el.dataset.p, x = item(ctx.s, k.replace(/^e\d+$/, 'e')); return x ? x.label : 'Part'; },

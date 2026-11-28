@@ -12,7 +12,8 @@
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2, PB = window.AwsajPB; if (!TK || !W1 || !W2 || !PB) return;
   const { esc, clamp, fmt, NS, P2S, R2S, elC, HELPBTN, size, parseNum } = TK.util;
-  const W = 1100, X0 = 90, X1 = 1010, SY = 190, SH = 58;
+  // W / X1: the stick is laid out for its room so the numbers show at the kit's readable size (tool_read; draw sets them)
+  let W = 1100, X1 = 1010; const X0 = 90, SY = 190, SH = 58, FS = 36;
   // a number as a / b (b a power of 10 for decimals); null when it cannot be read
   function rat(v) {
     if (typeof v === 'number' && isFinite(v)) { const t = String(v), k = t.includes('.') ? t.split('.')[1].length : 0; return { a: Math.round(v * 10 ** k), b: 10 ** k, dec: k }; }
@@ -33,13 +34,15 @@
   const shownM = (ctx, i) => ctx.s.all || ctx.s.m[i] === 'on';
   function layoutLabels(s) {      // one row, or two alternating rows when a label would be too small
     const sp = (X1 - X0) / s.N; let two = false;
-    for (let i = 0; i <= s.N; i++) if (W1.fitSize(valText(s, i), sp - 6, 36) < 26) two = true;
-    return { two, w: two ? 2 * sp - 10 : sp - 6 };
+    for (let i = 0; i <= s.N; i++) if (W1.fitSize(valText(s, i), sp - 6, FS) < FS - 2) two = true;
+    // the jump labels (+10) too: in two rows when one is wider than its section
+    const jt = '+' + stepText(s), jtwo = W1.fitSize(jt, sp - 4, FS) < FS - 2;
+    return { two, w: two ? 2 * sp - 10 : sp - 6, jtwo, jw: jtwo ? 2 * sp - 12 : sp - 4 };
   }
   const H = s => SY + SH + (layoutLabels(s).two ? 190 : 140) + (s.mid ? 70 : 0);
   const labY = (s, i, L) => SY + SH + 46 + (L.two && i % 2 ? 56 : 0);
   const def = {
-    key: 'countingstick', title: 'Counting stick', icon: '📏', place: 'tab', kit: 'Number', headH: 0, winId: 'p-countingstick',
+    key: 'countingstick', title: 'Counting stick', icon: '📏', place: 'tab', kit: 'Number', headH: 0, winId: 'p-countingstick', fluid: 'both', short: 'Stick',
     winW: (ctx, AW) => Math.min(AW * 0.7, 1150),
     init(cfg) {
       const st = rat(cfg.step != null ? cfg.step : 1) || rat(1), fr = rat(cfg.from != null ? cfg.from : 0) || rat(0);
@@ -65,21 +68,26 @@
     count(ctx, n) { const s = ctx.s; s.cnt = clamp(n, 0, s.N); for (let i = 1; i <= s.cnt; i++) if (s.m[i] === 'off') s.m[i] = 'on'; },
     summary: ctx => { const s = ctx.s; return { step: stepText(s), from: valText(s, 0), N: s.N, cnt: s.cnt, shown: s.m.map((x, i) => x === 'on' ? i : -1).filter(i => i >= 0), ask: s.m.map((x, i) => x === 'q' ? i : -1).filter(i => i >= 0), vals: s.m.map((x, i) => valText(s, i)), mid: s.mid, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
+      // the numbers at the readable size (txtPx), bigger (up to 1.5 x) when the panel has the height for it
+      const rm = ctx.room(), T0 = ctx.txtPx(), lay = t => { W = rm.w > 60 ? clamp(Math.round(rm.w * FS / t), 640, 2600) : 1100; X1 = W - X0; };
+      lay(T0); if (rm.w > 60 && rm.h > 60) lay(clamp(rm.h * FS / H(ctx.s), T0, T0 * 1.5));
       const s = ctx.s, sel = ctx.sel || {}, L = layoutLabels(s), sp = (X1 - X0) / s.N, hh = H(s);
+      let mf = FS;
       let g = `<rect class="w2-hit" data-bg="1" x="0" y="0" width="${W}" height="${hh}"/>`;
       // jumps above the stick: the arrow head's tip is the mark it lands on
       for (let i = 0; i < s.cnt; i++) {
         const a = xOf(s, i), b = xOf(s, i + 1), mid = W2.arrowMid(a, SY - 8, b, SY - 8, -sp * 0.8);
         g += W2.arrow(a, SY - 8, b, SY - 8, { bend: -sp * 0.8, head: Math.min(22, sp * 0.26), w: 4, cls: 'cs-j', attrs: ` data-j="${i}"` });
-        g += PB.textSVG(mid[0], mid[1] - (s.frac ? 34 : 24), '+' + stepText(s), W1.fitSize('+' + stepText(s), sp - 4, 26), 'cs-jl');
+        const jf = W1.fitSize('+' + stepText(s), L.jw, FS); mf = Math.min(mf, jf);
+        g += PB.textSVG(mid[0], mid[1] - (s.frac ? 34 : 24) - (L.jtwo && i % 2 ? FS + 6 : 0), '+' + stepText(s), jf, 'cs-jl');
       }
       for (let i = 0; i < s.N; i++) g += `<rect class="cs-sec ${i % 2 ? 'b' : 'a'}${sel.sec === i ? ' sel' : ''}" data-sec="${i}" x="${xOf(s, i)}" y="${SY}" width="${sp}" height="${SH}" rx="${i === 0 || i === s.N - 1 ? 8 : 0}"${s.col['s' + i] ? ` style="fill:${esc(s.col['s' + i])}"` : ''}/>`;
       for (let i = 0; i <= s.N; i++) {
-        const x = xOf(s, i), y = labY(s, i, L), t = valText(s, i), fs = W1.fitSize(t, L.w, 36), q = s.m[i] === 'q' && !s.all;
+        const x = xOf(s, i), y = labY(s, i, L), t = valText(s, i), fs = W1.fitSize(t, L.w, FS), q = s.m[i] === 'q' && !s.all;
         g += `<line class="cs-tick" x1="${x}" x2="${x}" y1="${SY - 4}" y2="${SY + SH + 12}"/>`;
         g += `<g class="cs-mk${sel.mk === i ? ' sel' : ''}" data-mk="${i}"><rect class="w2-hit" x="${x - Math.min(L.w, sp) / 2}" y="${SY + SH + 14}" width="${Math.min(L.w, sp)}" height="${y - SY - SH + 30}" rx="10"/>`;
         if (q) g += W2.qbox(x, y, Math.min(L.w, sp) - 8, 50, 'm' + i, false, '?', 30);
-        else if (shownM(ctx, i)) g += PB.textSVG(x, y, t, fs, 't-ink');
+        else if (shownM(ctx, i)) { g += PB.textSVG(x, y, t, fs, 't-ink'); mf = Math.min(mf, fs); }
         else g += `<rect class="cs-blank" x="${x - Math.min(L.w, sp) / 2 + 8}" y="${y - 22}" width="${Math.min(L.w, sp) - 16}" height="44" rx="10"/>`;
         g += '</g>';
       }
@@ -93,7 +101,7 @@
         });
       }
       ctx.v.box.innerHTML = `<svg viewBox="0 0 ${W} ${hh}" xmlns="${NS}" role="img" aria-label="Counting stick, count in ${esc(stepText(s))}">${g}</svg>`;
-      size(ctx, W, hh);
+      ctx.minFs = mf; size(ctx, W, hh);
     },
     answer() { /* 👁: every mark shows (draw reads s.all) */ },
     parts: '[data-mk], [data-sec]',
