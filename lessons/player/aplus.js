@@ -123,7 +123,7 @@
 
     const bar = h('footer', 'ap-ui'); bar.id = 'apbar';
     // every bar button: a line icon and its word (the menus mockup, option A)
-    const vb = (attrs, icon, word, title) => `<button class="ap-ib ap-vb" ${attrs} aria-label="${esc(title.split(':')[0].split(' (')[0])}" title="${esc(title)}">${ic(icon)}<span class="vw">${esc(word)}</span></button>`;
+    const vb = (attrs, icon, word, title, cls = '') => `<button class="ap-ib ap-vb${cls}" ${attrs} aria-label="${esc(title.split(':')[0].split(' (')[0])}" title="${esc(title)}">${ic(icon)}<span class="vw">${esc(word)}</span></button>`;
     bar.innerHTML = `<div class="ap-cl" id="apNav"><i>Navigate</i>
         <button class="ap-ib" id="apPrev" aria-label="Previous problem" title="Previous problem (←)">${ic('prev')}</button>
         <div class="ap-pos" id="apPos"></div>
@@ -135,8 +135,8 @@
         ${vb('data-ink="pen"', 'pen', 'Pen', 'Pen (P). Two fingers move the page')}
         ${vb('data-ink="hl"', 'hl', 'Highlight', 'Highlighter (H)')}
         ${vb('data-ink="eraser"', 'eraser', 'Eraser', 'Eraser (E)')}
-        ${vb('data-ink="color" class="mg-c"', 'wand', 'Colour', 'Magic colour: tap part of a picture to colour it in (M)')}
-        ${vb('data-ink="answer" class="mg-a"', 'spark', 'Reveal', 'Magic answer: tap an answer box to reveal its answer')}
+        ${vb('data-ink="color"', 'wand', 'Colour', 'Magic colour: tap part of a picture to colour it in (M)', ' mg-c')}
+        ${vb('data-ink="answer"', 'spark', 'Reveal', 'Magic answer: tap an answer box to reveal its answer', ' mg-a')}
         ${vb('id="apUndo"', 'undo', 'Undo', 'Undo (Ctrl+Z)')}
         ${vb('data-tidy hidden', 'tidy', 'Tidy', 'Tidy: bring every tool back into its tab')}
       </div>
@@ -855,7 +855,11 @@
       el.style.setProperty('transform', `translate(${dx}px,${dy}px) scale(${from.width / to.width},${from.height / to.height})`, 'important');
       void el.offsetWidth;
       el.classList.add('ap-fly'); el.style.removeProperty('transform');
-      clearTimeout(el._apfly); el._apfly = setTimeout(() => { el.classList.remove('ap-fly'); el.style.transformOrigin = ''; }, DUR + 40);
+      // a keep-on-screen check during the flight measures the moving (transformed) box and may nudge the window: put a
+      // floating window back where it was placed, if that place is on screen
+      const L0 = el.style.left, T0 = el.style.top;
+      clearTimeout(el._apfly); el._apfly = setTimeout(() => { el.classList.remove('ap-fly'); el.style.transformOrigin = '';
+        if (L0 && el.parentNode === body && (el.style.left !== L0 || el.style.top !== T0) && parseFloat(L0) >= 0 && parseFloat(L0) + el.offsetWidth <= innerWidth && parseFloat(T0) + el.offsetHeight <= innerHeight - BAR) { el.style.left = L0; el.style.top = T0; } }, DUR + 40);
     }
     // fit each hosted tool to its box: the whole tool shows, the main controls at the top, no scroll if it can be helped
     function fitTool(w) {
@@ -1169,7 +1173,7 @@
     $('#apOut').addEventListener('click', e => { if (e.target.closest('[data-bring]') && isTool(S.active)) bringIn(kOf(S.active)); });
     $$('[data-open]').forEach(b => { b.onclick = () => { if (S.active === b.dataset.open && !folded()) { S.collapsed = true; render(); schedule(); save(); } else activate(b.dataset.open); }; });
     // fold, resize, ▾ menu
-    $('#apCollapse').onclick = () => { if (folded()) unfold(); else S.collapsed = true; moreMenu(false); render(); schedule(); save(); };
+    $('#apCollapse').onclick = () => { if (folded()) unfold(); else S.collapsed = true; lessonMenu(false); render(); schedule(); save(); };
     (function () {
       const edge = $('#apEdge'); let d = null, raf = 0;
       edge.addEventListener('pointerdown', e => { d = { sx: e.clientX, w0: deckW() }; if (folded()) { unfold(); S.width = RAIL + 300; d.w0 = RAIL; } edge.setPointerCapture(e.pointerId); deck.classList.add('resizing'); e.stopPropagation(); });

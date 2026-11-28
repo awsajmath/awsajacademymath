@@ -524,7 +524,7 @@ async function features(browser, slug, W, H, theme) {
     await p.click('#apSet .sh-h [data-x]'); await settle(p);
     // every bar button: a line icon and a word; 🪄 Colour and ✨ Reveal look different; captions >= 13 px
     const bb = await p.evaluate(() => {
-      const btns = [...document.querySelectorAll('#apbar button')].filter(b => !b.hidden && b.getBoundingClientRect().width);
+      const btns = [...document.querySelectorAll('#apbar button')].filter(b => !b.hidden && b.getBoundingClientRect().width && !/^ap(Prev|Next)$/.test(b.id));   // ◀ ▶ frame the problem's name
       const cap = [...document.querySelectorAll('#apbar .ap-cl > i')].map(i => parseFloat(getComputedStyle(i).fontSize));
       const c = document.querySelector('#apTeach [data-ink=color]'), a = document.querySelector('#apTeach [data-ink=answer]');
       return { bad: btns.filter(b => !b.querySelector('svg.ap-ic') || !/[A-Za-z]{2}/.test(b.textContent) || /[\u{1F300}-\u{1FAFF}\u2600-\u27BF]/u.test(b.textContent)).map(b => b.id || b.dataset.ink || b.textContent.trim().slice(0, 12)),
