@@ -33,6 +33,7 @@
   const HERE = (document.currentScript && document.currentScript.src) || '';
   const DIR = HERE.slice(0, HERE.lastIndexOf('/') + 1);
   const A = window.AwsajAplus = { ready: false };
+  const IC = (n, g) => (window.AwsajTK && window.AwsajTK.icon) ? window.AwsajTK.icon(n) : g;   // the kit's icon set (UI_AUDIT.md)
   const L = window.LESSON || {};
   const LID = L.id || location.pathname;
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -611,7 +612,7 @@
     function makeTab(id) {
       const m = meta(id), pin = PINNED.includes(id);
       const el = h('div', 'ap-tab' + (pin ? ' pinned' : ''), `<span class="ti" aria-hidden="true">${ic(id === 'guide' ? 'guide' : id === 'support' ? 'support' : id === 'contents' ? 'list' : toolIc(W[kOf(id)] ? W[kOf(id)].k : id, m.name))}</span><span class="tn">${esc(m.name)}</span><span class="tst" title="Tap to send it back out">↗</span>` +
-        (isTool(id) ? '<button class="tpl" data-pl="1" type="button">⤢</button>' : '') + (pin ? '' : `<button class="tx" type="button" aria-label="Close ${esc(m.name)}" title="Close">✕</button>`));
+        (isTool(id) ? '<button class="tpl" data-pl="1" type="button">' + IC('grow', '⤢') + '</button>' : '') + (pin ? '' : `<button class="tx" type="button" aria-label="Close ${esc(m.name)}" title="Close">${IC('close', '✕')}</button>`));
       el.dataset.id = id; el.setAttribute('role', 'tab'); el.tabIndex = 0;
       return el;
     }
@@ -652,7 +653,7 @@
         el.title = out ? `${m.full}: ${whereName(w)}. Tap to bring it into the tab` : w && w.tucked ? `${m.full}: tap to send it back out` : m.full;
         const pl = $('.tpl', el);
         if (pl) { const st = !!w && w.where === 'stage'; pl.hidden = !on || (w && (w.where === 'float' || w.where === 'overlay'));
-          pl.textContent = st ? '⤡' : '⤢'; pl.title = st ? 'Back into its tab' : `Bigger: ${catPlace(w.k) === 'overlay' ? 'on the problem' : EDGE_NAME[edgeOf(w.k)]}`; pl.setAttribute('aria-label', pl.title); }
+          pl.innerHTML = st ? IC('shrink', '⤡') : IC('grow', '⤢'); pl.title = st ? 'Back into its tab' : `Bigger: ${catPlace(w.k) === 'overlay' ? 'on the problem' : EDGE_NAME[edgeOf(w.k)]}`; pl.setAttribute('aria-label', pl.title); }
       });
       const act = tab(S.active), actOut = act && tabOut(act.id);
       $$('.appane', deckBody).forEach(p => { const a = p.dataset.id === S.active && !actOut, b = !!S.two && p.dataset.id === S.two;
@@ -787,9 +788,9 @@
         const x = grp.querySelector('.x'); grp.insertBefore(fl, x); grp.insertBefore(pl, fl);
       }
       const st = w.where === 'stage' || w.where === 'overlay';
-      pl.textContent = st ? '⤡' : '⤢'; pl.title = st ? 'Back into its tab' : `Bigger: ${catPlace(w.k) === 'overlay' ? 'on the problem' : EDGE_NAME[edgeOf(w.k)]}`; pl.setAttribute('aria-label', pl.title);
+      pl.innerHTML = st ? IC('shrink', '⤡') : IC('grow', '⤢'); pl.title = st ? 'Back into its tab' : `Bigger: ${catPlace(w.k) === 'overlay' ? 'on the problem' : EDGE_NAME[edgeOf(w.k)]}`; pl.setAttribute('aria-label', pl.title);
       pl.hidden = w.where === 'float';
-      fl.textContent = w.where === 'float' ? '⇲' : '⇱'; fl.title = w.where === 'float' ? 'Put it back in its tab' : 'Float this tool (or drag its title bar to an edge)'; fl.setAttribute('aria-label', fl.title);
+      fl.innerHTML = w.where === 'float' ? IC('popin', '⇲') : IC('popout', '⇱'); fl.title = w.where === 'float' ? 'Put it back in its tab' : 'Float this tool (or drag its title bar to an edge)'; fl.setAttribute('aria-label', fl.title);
     }
     function hostOf(w) {
       if (w.where === 'tab') return $('.appane-tool', pane('tool:' + w.id));

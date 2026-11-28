@@ -77,6 +77,17 @@
     trash: '<path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/>', back: '<path d="M15 6l-6 6 6 6"/>', fwd: '<path d="M9 6l6 6-6 6"/>',
     palette: '<path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 2-2s-1-1.5-1-2.5S14 15 15 15h2a4 4 0 0 0 4-4c0-4.4-4-8-9-8z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10" cy="7" r="1.2"/><circle cx="15" cy="7.5" r="1.2"/>',
     none: '<circle cx="12" cy="12" r="8"/><path d="M6.5 17.5l11-11"/>', fill: '<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 14l6-6 10 10"/>',
+    // window chrome (UI_AUDIT.md: one icon set; these replace the text glyphs 💬 A− A+ ⤢ ⤡ ⇱ ⇲ ◫ ⧉ 🔍 ⇆ ⊟ ▾)
+    textsm: '<path d="M2.5 19l5-13 5 13M4.4 14h6.2"/><path d="M15 12.5h7"/>',
+    textlg: '<path d="M2.5 19l5-13 5 13M4.4 14h6.2"/><path d="M15 12.5h7M18.5 9v7"/>',
+    grow: '<path d="M14 4h6v6M10 20H4v-6M20 4l-6.5 6.5M4 20l6.5-6.5"/>', shrink: '<path d="M20 10h-6V4M4 14h6v6M14 10l6.5-6.5M10 14l-6.5 6.5"/>',
+    popout: '<rect x="3" y="8" width="13" height="13" rx="2"/><path d="M13 3h8v8M21 3l-8.5 8.5"/>',
+    popin: '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8.5 8.5l7 7M16 9.5v6.5H9.5"/>',
+    grip: '<path d="M20 9L9 20M20 14.5L14.5 20"/>', zoom: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21M10.5 7.5v6M7.5 10.5h6"/>',
+    side: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M14 4v16"/>',
+    float: '<rect x="3" y="9" width="12" height="11" rx="2"/><path d="M8 9V6a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-4"/>',
+    swap: '<path d="M4 8h15M15 4l4 4-4 4M20 16H5M9 12l-4 4 4 4"/>', two: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M12 4v16"/>',
+    down: '<path d="M6 9l6 6 6-6"/>', play: '<path d="M7 4.5v15l13-7.5z"/>', towers: '<rect x="4" y="9" width="6" height="11" rx="1"/><rect x="14" y="4" width="6" height="16" rx="1"/><path d="M4 14.5h6M14 9.5h6M14 15h6"/>', hoops: '<circle cx="7.5" cy="12" r="5"/><circle cx="16.5" cy="12" r="5"/>',
   };
   const icon = n => `<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${P[n] || ''}</svg>`;
   const HAND = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" stroke="#1f4f9f" stroke-width="1.6" stroke-linejoin="round" d="M9 11V5a2 2 0 0 1 4 0v4a2 2 0 0 1 4 .5 2 2 0 0 1 4 .5v4a7 7 0 0 1-7 7h-1a6 6 0 0 1-5-3l-3-5a2 2 0 0 1 3-2l1 1z"/></svg>';
@@ -120,7 +131,7 @@
     const keys = ['1', '2', '3', '4', '5', '6', '7', '8', '9', dot ? '.' : neg ? '−' : 'C', '0', '⌫'];
     const el = popup(`<div class="kp-title">${esc(title)}</div><div class="kp-disp" aria-live="polite"></div><div class="kp-keys">` +
       keys.map(k => `<button type="button" data-k="${k}" aria-label="${k === '⌫' ? 'Delete' : k === 'C' ? 'Clear' : k}">${k}</button>`).join('') +
-      `<button type="button" class="cx" data-k="x">Cancel</button><button type="button" class="ok" data-k="ok" style="grid-column:span 2">OK ✓</button></div>`, r, 'wy-kp', pref);
+      `<button type="button" class="cx" data-k="x">Cancel</button><button type="button" class="ok" data-k="ok" style="grid-column:span 2">OK ${icon('check')}</button></div>`, r, 'wy-kp', pref);
     el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', title);
     const disp = el.querySelector('.kp-disp'), show = () => { disp.textContent = v || ' '; };
     let fresh = true; show();
@@ -182,8 +193,8 @@
     root.className = 'wy wyt' + (opts.win ? '' : ' mounted'); root.dataset.tool = def.key;
     root.innerHTML = (opts.chrome ? `<div class="wy-mbar"><button type="button" class="wyhelp" title="How to use this tool" aria-label="How to use this tool">?</button>` +
       `<button type="button" class="wyink" title="Draw on this tool" aria-label="Draw on this tool" aria-pressed="false">${icon('pencil')}</button>` +
-      `<button type="button" class="wyfb" title="Tell us about this tool" aria-label="Tell us about this tool">💬</button>` +
-      `<button type="button" class="wyzo" title="Smaller writing" aria-label="Smaller writing">A−</button><button type="button" class="wyzi" title="Bigger writing" aria-label="Bigger writing">A+</button></div>` : '') +
+      `<button type="button" class="wyfb" title="Tell us about this tool" aria-label="Tell us about this tool">${icon('chat')}</button>` +
+      `<button type="button" class="wyzo" title="Smaller writing" aria-label="Smaller writing">${icon('textsm')}</button><button type="button" class="wyzi" title="Bigger writing" aria-label="Bigger writing">${icon('textlg')}</button></div>` : '') +
       `<div class="wy-top"><div class="wy-vals"></div><div class="wy-inkbar" hidden></div></div><div class="wy-note" aria-live="polite"></div>` +
       `<div class="wy-main"><div class="wy-host"><div class="wy-pic"><div class="wy-head" style="height:${def.headH || 0}px"></div>` +
       `<div class="wy-psvg"><div class="wy-svg"></div><div class="wy-pen" hidden></div></div></div></div></div>`;
@@ -633,14 +644,16 @@
     extra.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; e.stopPropagation();
       if (b.classList.contains('wyhelp')) help(ctx, 0, 'use', b); if (b.classList.contains('wyink')) setInk(ctx, !ctx.ink.on); });
     const lab = (sel, t) => { const b = p.querySelector(sel); if (b) { b.title = t; b.setAttribute('aria-label', t); } return b; };
-    lab('.ph .pfb', 'Tell us about this tool').onclick = e => { e.stopPropagation(); feedback(ctx, e.currentTarget); };
-    lab('.ph .zm', 'Smaller writing').onclick = e => { e.stopPropagation(); ctx.setZoom(ctx.z - 0.15); };
-    lab('.ph .zp', 'Bigger writing').onclick = e => { e.stopPropagation(); ctx.setZoom(ctx.z + 0.15); };
+    const fbB = lab('.ph .pfb', 'Tell us about this tool'), zmB = lab('.ph .zm', 'Smaller writing'), zpB = lab('.ph .zp', 'Bigger writing');
+    fbB.innerHTML = icon('chat'); zmB.innerHTML = icon('textsm'); zpB.innerHTML = icon('textlg');     // one icon set (UI_AUDIT.md)
+    fbB.onclick = e => { e.stopPropagation(); feedback(ctx, e.currentTarget); };
+    zmB.onclick = e => { e.stopPropagation(); ctx.setZoom(ctx.z - 0.15); };
+    zpB.onclick = e => { e.stopPropagation(); ctx.setZoom(ctx.z + 0.15); };
     const x = lab('.ph .x', 'Close');
     x.innerHTML = icon('close');
     x.onclick = e => { e.stopPropagation(); closeWin(p, true); };
     // resize: the round ⇲ handle sets the window's size (the tool is redrawn to fit, never scaled)
-    const rz = document.createElement('b'); rz.className = 'wyrz'; rz.title = 'Drag to make the tool bigger or smaller'; rz.textContent = '⇲'; p.appendChild(rz);
+    const rz = document.createElement('b'); rz.className = 'wyrz'; rz.title = 'Drag to make the tool bigger or smaller'; rz.innerHTML = icon('grip'); p.appendChild(rz);
     let r0 = null;
     rz.addEventListener('pointerdown', e => { e.stopPropagation(); e.preventDefault(); rz.setPointerCapture(e.pointerId); if (p.dataset.docked === '1' && window.AwsajDock) window.AwsajDock.undock(p); r0 = { x: e.clientX, y: e.clientY, w: p.offsetWidth, h: p.offsetHeight }; });
     rz.addEventListener('pointermove', e => { if (!r0) return; e.stopPropagation(); const A = area();
@@ -725,7 +738,7 @@
   (function waitMenu() { let n = 0; const iv = setInterval(() => { if (addSettings() || ++n > 120) clearInterval(iv); }, 250); })();
 
   window.AwsajTK = {
-    define: AwsajTool.define, defs: DEFS, open: openWin, mount, wants, beta, setBeta: on => LS.set(K_BETA, on ? 1 : 0),
+    define: AwsajTool.define, defs: DEFS, open: openWin, mount, wants, beta, setBeta: on => LS.set(K_BETA, on ? 1 : 0), icon,
     live: () => [...LIVE], closePops, popup, resetCoach, theme, place: k => (DEFS[k] || {}).place || null,
     // for tool defs
     util: { esc, clamp, fmt, num, int, parseNum, norm, grade, fracHTML, fracText, T, icon, NS, COLORS, P2S, R2S, elC, elR, ellipse, HELPBTN, svgPt, hitAt, pt, rectAt, size: ctxSize, LS },

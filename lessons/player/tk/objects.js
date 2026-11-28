@@ -40,7 +40,7 @@
     },
     edit: { n: ctx => ({ title: `How many? (0 to ${MAX})`, value: ctx.s.it.length, ok: v => Number.isInteger(v) && v >= 0 && v <= MAX ? def.setN(ctx, v) : false }) },
     setN(ctx, v) { const s = ctx.s, t = s.it.length ? s.it[s.it.length - 1] : { k: s.tray[0].k, c: s.tray[0].c, z: BIG }; while (s.it.length > v) delete s.col[s.it.pop().id]; while (s.it.length < v) this.add(ctx, t.k, t.c, t.z); },
-    extras(ctx) { return `<div class="wy-seg" role="group" aria-label="Sorting hoops"><button type="button" data-hoops="1" aria-pressed="${!!ctx.s.hoops}" title="Sorting hoops" aria-label="Sorting hoops">◯ ◯ Hoops</button></div>`; },
+    extras(ctx) { return `<div class="wy-seg" role="group" aria-label="Sorting hoops"><button type="button" data-hoops="1" aria-pressed="${!!ctx.s.hoops}" title="Sorting hoops" aria-label="Sorting hoops">${TK.util.icon('hoops')}<span>Hoops</span></button></div>`; },
     headClick(ctx, b) { if (b.dataset.hoops) ctx.act(() => { ctx.s.hoops = !ctx.s.hoops; }); },
     summary: ctx => { const s = ctx.s; return { n: s.it.length, kinds: s.it.map(x => x.k), hoops: s.hoops, inHoops: s.it.map(x => inHoop(s, x)), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
@@ -51,7 +51,7 @@
       if (s.tray.length < 7) { const x = 24 + s.tray.length * 118; g += `<g data-trayadd="1" class="ob-add"><rect class="w2-hit" x="${x - 6}" y="14" width="${BIG + 12}" height="${BIG + 12}" rx="14"/>` +
         `<rect x="${x}" y="20" width="${BIG}" height="${BIG}" rx="14" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="8 6" opacity=".6"/>` +
         `<path d="M${x + BIG / 2} ${20 + 24}v${BIG - 48}M${x + 24} ${20 + BIG / 2}h${BIG - 48}" stroke="currentColor" stroke-width="7" stroke-linecap="round"/></g>`; }
-      if (s.tray.length < 7) g += `<text class="w2-lab" x="${W - 24}" y="34" font-size="20" text-anchor="end">Tray</text>`;
+      if (s.tray.length < 7) g += `<text class="w2-lab w2-tag" x="${W - 24}" y="40" font-size="30" text-anchor="end">Tray</text>`;
       if (s.hoops) HOOPS.forEach(([hx, h]) => { g += `<ellipse class="ob-hoop h${h}" cx="${hx}" cy="${TRAY + 190}" rx="${HRX}" ry="150"/>`; });
       s.it.forEach(it => {
         g += `<g class="ob-it${sel.has(it.id) ? ' sel' : ''}" data-it="${it.id}"><rect class="w2-hit" x="${it.x - it.z / 2 - 4}" y="${it.y - it.z / 2 - 4}" width="${it.z + 8}" height="${it.z + 8}" rx="14"/>${W2.pic(it.k, s.col[it.id] || it.c, it.x - it.z / 2, it.y - it.z / 2, it.z)}</g>`;

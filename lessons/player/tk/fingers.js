@@ -9,25 +9,53 @@
   const W = 840, H = 450;
   const N = s => s.up.filter(Boolean).length;
   const setN = (s, n) => { n = clamp(n, 0, 10); s.up = s.up.map((x, i) => i < n); };
-  const F = [[28, 104, 38], [74, 132, 42], [122, 146, 42], [170, 132, 42]];
+  // the hand, drawn in its own 300 x 450 frame with the thumb on the right (the right hand is the same hand mirrored).
+  // Fingers: [centre x, top y when up, width at the base, tilt]; up fingers sit behind the palm, curled ones fold over
+  // its top edge. Each finger is tapered with a rounded tip, a nail, two joint creases and a soft highlight.
+  const F = [[58, 100, 37, -10], [102, 58, 42, -3], [148, 40, 44, 1], [194, 62, 42, 7]];
+  const PALM = 'M46 220 C29 220 24 238 25 258 L29 322 C33 372 50 400 72 416 L190 416 C203 403 212 386 220 364 C236 342 248 312 246 286 C244 258 238 226 212 220 Z';
+  const fing = (cx, top, w, bot) => { const t = w * 0.88, r = t / 2; return `M${cx - w / 2} ${bot} L${cx - t / 2} ${top + r} A${r} ${r} 0 0 1 ${cx + t / 2} ${top + r} L${cx + w / 2} ${bot} Z`; };
   function hand(ctx, ox, mirror, base) {
-    const s = ctx.s, px = x => mirror ? ox + 300 - x : ox + x, order = mirror ? [4, 3, 2, 1, 0] : [0, 1, 2, 3, 4], sel = ctx.sel || {};
-    let g = `<rect class="fg-palm${sel.hand === (mirror ? 1 : 0) ? ' hi' : ''}" data-hand="${mirror ? 1 : 0}" x="${px(mirror ? 206 : 6)}" y="230" width="200" height="190" rx="54"${sel.hand === (mirror ? 1 : 0) ? ' style="stroke:var(--accent);stroke-width:6"' : ''}/>`;
-    order.forEach((fi, pos) => {
-      const k = base + pos, on = s.up[k], c = s.col[k], st = c ? ` style="fill:${c}"` : '';
+    const s = ctx.s, sel = ctx.sel || {}, hi = sel.hand === (mirror ? 1 : 0), back = [], front = [];
+    const st = k => s.col[k] ? ` style="fill:${s.col[k]}"` : '';
+    for (let fi = 0; fi < 5; fi++) {
+      const k = base + (mirror ? 4 - fi : fi), on = s.up[k];
       if (fi < 4) {
-        const [cx, h, w] = F[fi], x = px(cx + 6) - w / 2, HH = on ? h : 34, y = 250 - HH;
-        g += `<g class="fg-finger" data-f="${k}"><rect class="w2-hit" x="${x - 8}" y="${Math.min(y - 10, 250 - 56)}" width="${w + 16}" height="${Math.max(HH + 40, 66)}" rx="18"/>` +
-          `<rect class="fg-f ${on ? 'up' : 'dn'}" x="${x}" y="${y}" width="${w}" height="${HH + 30}" rx="${w / 2}"${st}/>` + (on ? `<path class="fg-crease" d="M${x + 9} ${y + 22} q${w / 2 - 9} -10 ${w - 18} 0"/>` : '') + '</g>';
+        const [cx, top, w, t] = F[fi], x = cx - w / 2;
+        if (on) {
+          const bot = 266, h = bot - top, c1 = top + h * 0.40, c2 = top + h * 0.66;
+          back.push(`<g class="fg-finger" data-f="${k}" transform="rotate(${t} ${cx} 250)"><rect class="w2-hit" x="${x - 6}" y="${top - 8}" width="${w + 12}" height="${h - 24}" rx="18"/>` +
+            `<path class="fg-f up" d="${fing(cx, top, w, bot)}"${st(k)}/>` +
+            `<rect class="fg-shine" x="${cx - w * 0.3}" y="${top + w * 0.7}" width="${w * 0.15}" height="${h * 0.5}" rx="${w * 0.075}"/>` +
+            `<path class="fg-nail" d="M${cx - w * 0.25} ${top + w * 0.62} L${cx - w * 0.25} ${top + w * 0.36} A${w * 0.25} ${w * 0.25} 0 0 1 ${cx + w * 0.25} ${top + w * 0.36} L${cx + w * 0.25} ${top + w * 0.62} Q${cx} ${top + w * 0.72} ${cx - w * 0.25} ${top + w * 0.62} Z"/>` +
+            `<path class="fg-crease" d="M${cx - w * 0.28} ${c1} q${w * 0.28} 5 ${w * 0.56} 0M${cx - w * 0.3} ${c2} q${w * 0.3} 6 ${w * 0.6} 0"/></g>`);
+        } else {
+          // curled: the first bone folds forward over the palm, the knuckle on top, the middle joint as a crease
+          front.push(`<g class="fg-finger" data-f="${k}"><rect class="w2-hit" x="${x - 4}" y="184" width="${w + 8}" height="84" rx="18"/>` +
+            `<rect class="fg-f dn" x="${x + 1}" y="192" width="${w - 2}" height="70" rx="${(w - 2) / 2}"${st(k)}/>` +
+            `<rect class="fg-shine" x="${x + w * 0.18}" y="200" width="${w * 0.14}" height="24" rx="${w * 0.07}"/>` +
+            `<path class="fg-crease" d="M${x + 7} 232 q${w / 2 - 7} 7 ${w - 14} 0"/></g>`);
+        }
       } else if (on) {
-        const tr = `rotate(${mirror ? 38 : -38} ${px(196)} 330)`, bx = mirror ? ox + 300 - 214 - 56 : ox + 204;
-        g += `<g class="fg-finger" data-f="${k}" transform="${tr}"><rect class="w2-hit" x="${bx - 8}" y="246" width="66" height="114" rx="20"/><rect class="fg-f up" x="${bx}" y="250" width="50" height="104" rx="25"${st}/></g>`;
+        // the thumb grows out of the palm's thumb mound (its base is hidden under the palm)
+        back.push(`<g class="fg-finger" data-f="${k}" transform="rotate(36 214 326)"><rect class="w2-hit" x="184" y="190" width="62" height="130" rx="22"/>` +
+          `<path class="fg-f up" d="${fing(214, 196, 54, 350)}"${st(k)}/><rect class="fg-shine" x="198" y="238" width="8" height="70" rx="4"/>` +
+          `<path class="fg-nail" d="M202 238 L202 218 A12 12 0 0 1 226 218 L226 238 Q214 244 202 238 Z"/>` +
+          `<path class="fg-crease" d="M199 280 q15 7 30 0"/></g>`);
       } else {
-        const bx = mirror ? ox + 100 : ox + 80;
-        g += `<g class="fg-finger" data-f="${k}"><rect class="w2-hit" x="${bx - 4}" y="280" width="128" height="64" rx="24"/><rect class="fg-f dn" x="${bx}" y="292" width="120" height="48" rx="24"${st}/></g>`;
+        // folded across the palm: tip and nail on the left, the root tucked into the thumb mound on the right
+        front.push(`<g class="fg-finger" data-f="${k}"><rect class="w2-hit" x="96" y="286" width="150" height="70" rx="28"/>` +
+          `<path class="fg-f dn" d="M232 292 C206 296 160 298 122 300 C108 301 102 311 102 321 C102 332 109 340 122 340 C160 340 200 340 228 336 C240 332 242 298 232 292 Z"${st(k)}/>` +
+          `<path class="fg-nail" d="M110 310 L126 309 A12 12 0 0 1 126 333 L110 334 Q105 322 110 310 Z"/>` +
+          `<rect class="fg-shine" x="140" y="306" width="60" height="6" rx="3"/><path class="fg-crease" d="M150 305 q-6 15 0 32"/></g>`);
       }
-    });
-    return g;
+    }
+    const palm = `<ellipse class="fg-shadow" cx="134" cy="444" rx="112" ry="7"/>` +
+      `<path class="fg-palm${hi ? ' hi' : ''}" data-hand="${mirror ? 1 : 0}" d="${PALM}"${hi ? ' style="stroke:var(--accent);stroke-width:6"' : ''}/>` +
+      `<path class="fg-line" d="M40 292 C90 270 150 266 214 278M50 330 C90 318 130 318 170 330M206 404 C182 360 180 318 222 284"/>` +
+      `<path class="fg-cuff" d="M66 404 L198 404 Q206 404 206 412 L206 436 Q206 446 196 446 L68 446 Q58 446 58 436 L58 412 Q58 404 66 404 Z"/><path class="fg-cuffl" d="M60 418 L204 418"/>`;
+    const tr = mirror ? `translate(${ox + 300} 0) scale(-1 1)` : `translate(${ox} 0)`;
+    return `<g class="fg-hand" transform="${tr}">${back.join('')}${palm}${front.join('')}</g>`;
   }
   const def = {
     key: 'fingers', title: 'Fingers', icon: '✋', place: 'tab', kit: 'Counting', headH: 70, winId: 'p-fingers',

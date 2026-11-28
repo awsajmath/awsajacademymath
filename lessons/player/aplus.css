@@ -27,7 +27,8 @@ html.aplus .dk-dim{display:none!important}
 html.aplus.theming body,html.aplus.theming body *{transition:background-color .2s ease,color .2s ease,border-color .2s ease!important}
 html.aplus[data-dim] #stage,html.aplus[data-dim] .spage{filter:brightness(.8)}
 html.aplus .ap-ui{font-family:Lexend,'Segoe UI',sans-serif;color:var(--c-ink);-webkit-tap-highlight-color:transparent}
-html.aplus .ap-ui button{font-family:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+/* :where() so a tool's own button colours (Show answer, a pressed segment) win inside the deck (UI audit: they were ink on blue) */
+:where(html.aplus .ap-ui) button{font-family:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
 html.aplus .ap-ui button:focus-visible{outline:3px solid #F2B705;outline-offset:2px}
 html.aplus .ap-ui button[disabled]{opacity:.38;cursor:default}
 @media (prefers-reduced-motion:reduce){html.aplus *{transition-duration:0ms!important;animation-duration:0ms!important}}
@@ -130,6 +131,9 @@ html.aplus .ap-tab:not(.on) .tx,html.aplus .ap-tab:not(.on) .tpl{display:none}
 html.aplus .ap-tab .tx,html.aplus .ap-tab .tpl{flex:none;width:44px;height:44px;border:0;border-radius:10px;background:transparent;font-size:18px;font-weight:700;color:inherit;display:inline-flex;align-items:center;justify-content:center;padding:0}
 html.aplus .ap-tab .tx:hover{background:var(--c-x-hover);color:var(--c-x-ink)}
 html.aplus .ap-tab .tpl:hover{background:var(--c-acc-soft)}
+html.aplus .ap-tab .tx .ic,html.aplus .ap-tab .tpl .ic{width:22px;height:22px;stroke-width:2.6}
+html.aplus .ap-ib>.ic{width:28px;height:28px;stroke-width:2.4}
+html.aplus .ap-ib small{font-size:12px}
 html.aplus .ap-tab .tpl[hidden]{display:none}
 html.aplus .ap-tab .tst{display:none;position:absolute;top:2px;right:4px;font-size:13px;font-weight:700;color:var(--c-acc)}
 html.aplus .ap-tab.on .tst{position:static}
@@ -383,12 +387,13 @@ html.aplus .ap-host>.panel.wyp{container-type:inline-size;overflow:hidden;border
 html.aplus .ap-host>.panel.wyp .wyrz{display:none}
 html.aplus .panel.wyp .wyrz{right:2px;bottom:2px;width:44px;height:44px}   /* inside the window: never under the bottom bar */
 html.aplus .panel.wyp .ph{min-height:52px;padding:2px 4px 2px 10px;border-radius:13px 13px 0 0;background:var(--win);color:var(--ink)}
-html.aplus body .panel.wyp .ph button{min-width:44px;height:44px;border-radius:12px;padding:0 6px;font-size:17px;color:var(--muted)}
-html.aplus body .panel.wyp .ph button.wyhelp{width:44px;font-size:22px;border-width:2px;color:var(--accent)}
-html.aplus body .panel.wyp .ph button.zm,html.aplus body .panel.wyp .ph button.zp{border:1px solid var(--line)}
-html.aplus body .panel.wyp .ph button:hover{background:var(--win2);color:var(--ink)}
+html.aplus body .panel.wyp .ph button{min-width:44px;height:44px;border-radius:12px;padding:0 6px;font-size:17px;color:var(--ink);background:var(--btn)}
+html.aplus body .panel.wyp .ph button .ic{width:24px;height:24px}
+html.aplus body .panel.wyp .ph button.wyhelp{width:44px;font-size:22px;border-width:2px;color:var(--accent);background:var(--accent-soft)}
+html.aplus body .panel.wyp .ph button:hover{background:var(--btn-hover);color:var(--ink)}
 html.aplus body .panel.wyp .ph button.x:hover{background:var(--bad);color:#fff}
-html.aplus .panel.wyp .ph .pbtns,html.aplus .panel.wyp .ph .wybtns{gap:0}
+html.aplus .panel.wyp .ph .pbtns,html.aplus .panel.wyp .ph .wybtns{gap:3px}
+html.aplus .panel.wyp .ph .wybtns{margin-right:3px}
 html.aplus .panel.wyp .ph .wyico{margin-right:4px}
 html.aplus .panel.wyp .wyt{border-radius:0 0 13px 13px}
 @container (max-width:560px){html.aplus .panel.wyp .ph .pt{font-size:0!important}html.aplus .panel.wyp .ph{padding-left:6px}}

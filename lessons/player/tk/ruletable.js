@@ -36,7 +36,7 @@
     read(ctx) { const s = ctx.s, C = cells(s), hid = C.filter((c, i) => (c.iq && !ctx.shown('i' + i)) || (c.oq && !ctx.shown('o' + i))).length;
       return [{ k: 'rule', label: 'Rule', val: ruleTxt(s), big: true }, { k: 'left', label: 'Still ?', val: String(hid), small: true }]; },
     edit: { rule: ctx => ({ title: 'Choose the rule', value: ctx.s.rule, choice: W4.RULES.concat(W4.RULES.includes(ctx.s.rule) ? [] : [ctx.s.rule]).map(r => [r, r]), ok: v => { ctx.s.rule = v; ctx.s.answer = null; ctx.s.answers = null; ctx.s.rev = { rule: true, left: true }; } }) },
-    extras: () => `<button type="button" class="wy-tb w4-next" data-next="1" title="Show the next Out" aria-label="Next: show the next Out">Next ▶</button>`,
+    extras: () => `<button type="button" class="wy-tb w4-next" data-next="1" title="Show the next Out" aria-label="Next: show the next Out"><span>Next</span>${TK.util.icon('next')}</button>`,
     headClick(ctx, b) { if (b.dataset.next) def.next(ctx); },
     next(ctx) {
       const s = ctx.s, C = cells(s), i = C.findIndex((c, j) => (c.oq && !ctx.shown('o' + j)) || (c.iq && !ctx.shown('i' + j)));
