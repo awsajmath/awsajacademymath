@@ -82,3 +82,7 @@ html.aplus .np-strip .np-sb button,html.aplus .np-strip .np-sb a{color:#3d2a7a}h
 .np-banner.np-done{border-color:#2e9a4a;background:#effaf1}
 .np-banner .np-x{border:0;background:#eee;color:#333}
 @media print{.np-ov,.np-banner,#npBtn,#npCardsBtn{display:none!important}}
+/* Lucide icons (vendor/lucide.js) */
+.np-sb .lu,.np-adultrow .lu,.np-banner .lu,#npCardsBtn .lu{width:20px;height:20px;vertical-align:-4px;flex:none}
+.np-top .np-x .lu{width:24px;height:24px;vertical-align:middle}
+.np-sb button,.np-sb a,.np-yes,.np-x{gap:6px}

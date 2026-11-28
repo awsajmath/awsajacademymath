@@ -59,3 +59,8 @@ body.dock-on .panel[data-docked="1"] .ph .pbtns{flex:1 1 100%;flex-wrap:wrap;jus
 #dockStrip .dsr.k-watch{background:#fdeceb}
 #dockStrip .dsr.k-acc{background:#fff1e1}
 #dockStrip .gbest{margin:2px 0 6px;padding:5px 8px 7px}#dockStrip .gbest .gbb{min-height:48px;font-size:15px}
+/* Lucide icons (vendor/lucide.js) */
+.panel .ph button.dk .lu,.panel .ph button.dks .lu,.panel .ph button.dz .lu{width:20px;height:20px;vertical-align:middle}
+#dockCfg .lu{width:22px;height:22px}
+#dockMenu .lu{width:18px;height:18px;vertical-align:-4px}
+#dockMenu h3 .lu{width:20px;height:20px}

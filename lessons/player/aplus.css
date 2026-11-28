@@ -29,7 +29,7 @@ html.aplus[data-dim] #stage,html.aplus[data-dim] .spage{filter:brightness(.8)}
 html.aplus .ap-ui{font-family:Lexend,'Segoe UI',sans-serif;color:var(--c-ink);-webkit-tap-highlight-color:transparent}
 html.aplus .ap-ui button{font-family:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
 html.aplus .ap-ui button:focus-visible{outline:3px solid #F2B705;outline-offset:2px}
-html.aplus .ap-ui button[disabled]{opacity:.38;cursor:default}
+html.aplus .ap-ui button[disabled]{opacity:.45;cursor:default}
 @media (prefers-reduced-motion:reduce){html.aplus *{transition-duration:0ms!important;animation-duration:0ms!important}}
 
 /* ---------- generic touch buttons */
@@ -88,7 +88,9 @@ html.aplus #wrap,html.aplus #sheet{transition:opacity .2s var(--ease)}
 html.aplus #apCam{position:fixed;left:0;top:var(--ap-hdr);bottom:var(--ap-bar);width:80px;z-index:24;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;
   background:var(--c-panel);border-right:1px solid var(--c-line);transform:translateX(-100%);opacity:0;pointer-events:none;transition:transform .22s var(--ease),opacity .2s var(--ease)}
 html.aplus #apCam.on{transform:none;opacity:1;pointer-events:auto}
-html.aplus #apCam .ap-ib{width:64px;height:58px;font-size:24px}
+html.aplus #apCam .ap-ib{width:70px;height:60px;font-size:24px;padding-bottom:13px}
+html.aplus #apCam .ap-ib .ap-ic{width:26px;height:26px}
+html.aplus #apCam .ap-ib small{font-size:11px;bottom:3px;color:var(--c-ink);white-space:nowrap;letter-spacing:0}
 html.aplus #apCam .ap-ib.on{border-color:var(--c-acc);background:var(--c-acc-soft)}
 html.aplus #apCam .cellb{font-size:20px;font-weight:700}
 html.aplus #apCam .pg{font-size:13px;color:var(--c-mute);font-weight:700;text-align:center;line-height:1.2}
@@ -123,6 +125,8 @@ html.aplus .ap-tab.on .tn{font-size:15px;max-width:120px}
 html.aplus #apPins .ap-tab:not(.on){min-width:58px;padding:0 3px}
 html.aplus #apTabbar [data-tidy][disabled]{display:none}
 html.aplus .ap-tab:not(.on) .tx,html.aplus .ap-tab:not(.on) .tpl{display:none}
+html.aplus .ap-tab .tx .ap-ic,html.aplus .ap-tab .tpl .ap-ic{width:22px;height:22px}
+html.aplus .ap-tab .tst .ap-ic{width:16px;height:16px;stroke-width:2.5}
 html.aplus .ap-tab .tx,html.aplus .ap-tab .tpl{flex:none;width:44px;height:44px;border:0;border-radius:10px;background:transparent;font-size:18px;font-weight:700;color:inherit;display:inline-flex;align-items:center;justify-content:center;padding:0}
 html.aplus .ap-tab .tx:hover{background:var(--c-x-hover);color:var(--c-x-ink)}
 html.aplus .ap-tab .tpl:hover{background:var(--c-acc-soft)}
@@ -309,7 +313,7 @@ html.aplus .panel .pnew button{min-height:44px}
 html.aplus #apZones{position:fixed;inset:var(--ap-hdr) 0 var(--ap-bar) 0;z-index:44;pointer-events:none;opacity:0;transition:opacity .15s}
 html.aplus #apZones.on{opacity:1}
 html.aplus #apZones .zn{position:absolute;border:3px dashed var(--c-acc);border-radius:16px;background:color-mix(in srgb,var(--c-acc) 10%,transparent);display:flex;align-items:center;justify-content:center;transition:background .12s}
-html.aplus #apZones .zn span{background:var(--c-panel);color:var(--c-ink);font-weight:700;font-size:16px;padding:8px 14px;border-radius:12px;box-shadow:var(--shadow)}
+html.aplus #apZones .zn span{display:inline-flex;align-items:center;gap:8px;background:var(--c-panel);color:var(--c-ink);font-weight:700;font-size:16px;padding:8px 14px;border-radius:12px;box-shadow:var(--shadow)}
 html.aplus #apZones .zn.hot{background:color-mix(in srgb,var(--c-acc) 28%,transparent);border-style:solid}
 html.aplus #apZones .zghost{position:absolute;border-radius:14px;background:color-mix(in srgb,var(--c-acc) 22%,transparent);border:3px solid var(--c-acc);opacity:0;transition:opacity .12s}
 html.aplus #apZones .zghost.on{opacity:1}
@@ -381,7 +385,7 @@ html.aplus .panel.wyp .wyrz{right:2px;bottom:2px;width:44px;height:44px}   /* in
 html.aplus .panel.wyp .ph{min-height:52px;padding:2px 4px 2px 10px;border-radius:13px 13px 0 0;background:var(--win);color:var(--ink)}
 html.aplus body .panel.wyp .ph button{min-width:44px;height:44px;border-radius:12px;padding:0 6px;font-size:17px;color:var(--muted)}
 html.aplus body .panel.wyp .ph button.wyhelp{width:44px;font-size:22px;border-width:2px;color:var(--accent)}
-html.aplus body .panel.wyp .ph button.zm,html.aplus body .panel.wyp .ph button.zp{border:1px solid var(--line)}
+html.aplus body .panel.wyp .ph button.zm,html.aplus body .panel.wyp .ph button.zp{border:0}
 html.aplus body .panel.wyp .ph button:hover{background:var(--win2);color:var(--ink)}
 html.aplus body .panel.wyp .ph button.x:hover{background:var(--bad);color:#fff}
 html.aplus .panel.wyp .ph .pbtns,html.aplus .panel.wyp .ph .wybtns{gap:0}
@@ -391,6 +395,7 @@ html.aplus .panel.wyp .wyt{border-radius:0 0 13px 13px}
 @container (max-width:470px){html.aplus body .panel.wyp .ph button.zm,html.aplus body .panel.wyp .ph button.zp{display:none}}
 /* an overlay tool (ruler, protractor, angle) turns: the round handle at its bottom-left corner (double-tap: straight again) */
 html.aplus .panel .ap-rot{display:none}
+html.aplus .panel.ap-ovl .ap-rot .ap-ic{width:24px;height:24px}
 html.aplus .panel.ap-ovl .ap-rot{display:grid;place-items:center;position:absolute;left:-14px;bottom:-14px;width:46px;height:46px;border-radius:50%;background:var(--c-acc);color:#fff;
   border:3px solid var(--c-panel);box-shadow:0 2px 8px rgba(0,0,0,.35);font:700 22px/1 Lexend,sans-serif;cursor:grab;touch-action:none;z-index:4;user-select:none}
 html.aplus .panel.ap-ovl.ap-turning,html.aplus .panel.ap-ovl.ap-turning>.pb2{transition:none!important}

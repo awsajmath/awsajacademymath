@@ -41,31 +41,22 @@
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const h = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
-  // ONE line-icon set for the header, the bar and the menus (24 px grid, stroke 2; the menus mockup, option A)
+  // ONE line-icon set for the header, the bar, the deck, the rails and the menus: Lucide (vendor/lucide.js, ISC), 24 px grid,
+  // stroke 2, currentColor, round caps. The keys callers use -> the Lucide icon (table: lessons/_kit/handoff/ICONS.md)
   const ICP = {
-    menu: 'M4 6h16M4 12h16M4 18h16', x: 'M6 6l12 12M18 6L6 18', check: 'M5 12l5 5 9-10', down: 'M6 9l6 6 6-6', prev: 'M15 5l-7 7 7 7', next: 'M9 5l7 7-7 7',
-    guide: 'M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 19V5M8 7h7', support: 'M9 3h6v4a2 2 0 1 0 0 4v4h-4a2 2 0 1 0-4 0H3V9h4a2 2 0 1 0 0-4V3z',
-    list: 'M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01', sun: 'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4',
-    moon: 'M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z', auto: 'M12 3a9 9 0 1 0 0 18zM12 3a9 9 0 0 1 0 18', print: 'M6 9V3h12v6M6 18H4v-7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v7h-2M7 14h10v7H7z',
-    gear: 'M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.7 1.7 0 0 0 3 14H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.2-2.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.7 1.7 0 0 0 10 3V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 2.9 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1A1.7 1.7 0 0 0 21 10h.1a2 2 0 1 1 0 4H21a1.7 1.7 0 0 0-1.6 1z',
-    slides: 'M3 4h18v12H3zM8 20h8M12 16v4', sheet: 'M6 2h9l5 5v15H6zM14 2v6h6M9 13h7M9 17h7', pdf: 'M6 2h9l5 5v15H6zM14 2v6h6M9 15l3 3 3-3M12 11v7',
-    point: 'M9 11V5a2 2 0 1 1 4 0v5l4.5 1a2 2 0 0 1 1.5 2.3L18 19a3 3 0 0 1-3 2.5h-3.5a3 3 0 0 1-2.4-1.2L5.5 15a1.6 1.6 0 0 1 2.4-2l1.1 1',
-    pen: 'M4 20l4-1 11-11a2.1 2.1 0 0 0-3-3L5 16zM14 7l3 3', hl: 'M9 14l-4 4v2h5l3-3M9 14l7-9 4 3-7 9zM9 14l4 3', eraser: 'M20 20H9l-5-5a2 2 0 0 1 0-3L13 3a2 2 0 0 1 3 0l5 5a2 2 0 0 1 0 3l-9 9M7 10l7 7',
-    wand: 'M4 20L16 8M14 4l1 2 2 1-2 1-1 2-1-2-2-1 2-1zM19 11l.7 1.3L21 13l-1.3.7L19 15l-.7-1.3L17 13l1.3-.7z', spark: 'M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z',
-    eye: 'M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z', hide: 'M3 3l18 18M10.6 6.1A10 10 0 0 1 12 6c6.5 0 10 6 10 6a17 17 0 0 1-3.3 3.9M6.6 6.6C3.7 8.4 2 12 2 12s3.5 6 10 6a9.6 9.6 0 0 0 4.4-1M9.9 9.9a3 3 0 0 0 4.2 4.2',
-    undo: 'M9 14L4 9l5-5M4 9h10a6 6 0 0 1 0 12h-3', tidy: 'M4 4l7 7M11 5v6H5M20 14v6h-6M14 14h6v6',
-    tools: 'M3 9h18v11H3zM8 9V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v3M3 14h18', chat: 'M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z', plus: 'M12 5v14M5 12h14',
-    notes: 'M5 3h14v18H5zM9 8h6M9 12h6M9 16h4', big: 'M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7', fs: 'M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5', book: 'M2 4h7a3 3 0 0 1 3 3v14a2 2 0 0 0-2-2H2zM22 4h-7a3 3 0 0 0-3 3v14a2 2 0 0 1 2-2h8z',
-    two: 'M3 4h18v16H3zM12 4v16', reset: 'M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5', layout: 'M3 4h18v16H3zM3 9h18M15 9v11', trash: 'M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13',
-    float: 'M14 4h6v6M20 4l-8 8M18 14v6H4V6h6', path: 'M5 19h4v-4h4v-4h4V7h3M3 21h2',
-    bars: 'M4 6h16v4H4zM4 14h7v4H4zM13 14h7v4h-7z', line: 'M2 12h20M6 9v6M12 9v6M18 9v6', grid: 'M4 4h16v16H4zM4 10h16M4 15h16M10 4v16M15 4v16', clock: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l3 2',
-    coin: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM14.5 9.5A3 3 0 0 0 12 8.5c-1.7 0-2.5.9-2.5 1.8 0 2.4 5 1.2 5 3.6 0 .9-.9 1.8-2.5 1.8a3 3 0 0 1-2.5-1M12 6.5v2M12 15.5v2',
-    shape: 'M12 3l9 16H3z', dots: 'M6 6h.01M12 6h.01M18 6h.01M6 12h.01M12 12h.01M18 12h.01M6 18h.01M12 18h.01M18 18h.01', ruler: 'M3 17L17 3l4 4L7 21zM7 13l2 2M10 10l2 2M13 7l2 2'
+    menu: 'menu', x: 'x', check: 'check', down: 'chevron-down', up: 'chevron-up', prev: 'chevron-left', next: 'chevron-right',
+    guide: 'notebook-text', support: 'puzzle', list: 'list', sun: 'sun', moon: 'moon', auto: 'sun-moon', print: 'printer', gear: 'settings',
+    slides: 'presentation', sheet: 'file-text', pdf: 'file-down', point: 'pointer', pen: 'pen-line', hl: 'highlighter', eraser: 'eraser',
+    wand: 'paintbrush', spark: 'scan-eye', eye: 'eye', hide: 'eye-off', undo: 'undo-2', tidy: 'shrink', tools: 'toolbox', chat: 'message-square',
+    plus: 'plus', notes: 'notepad-text', big: 'maximize-2', small: 'minimize-2', fs: 'maximize', book: 'book-open', two: 'columns-2',
+    reset: 'rotate-ccw', layout: 'layout-dashboard', trash: 'trash-2', float: 'square-arrow-out-up-right', dockin: 'square-arrow-down-left',
+    out: 'arrow-up-right', path: 'house', ptop: 'panel-top', pbottom: 'panel-bottom', pleft: 'panel-left', pright: 'panel-right', rot: 'rotate-cw', zin: 'zoom-in', zout: 'zoom-out', focus: 'focus', page: 'file', slide: 'maximize',
+    base: 'boxes', bars: 'rows-3', line: 'move-horizontal', grid: 'grid-3x3', clock: 'clock', coin: 'coins', shape: 'shapes', dots: 'grip', ruler: 'ruler'
   };
-  const ic = n => `<svg class="ap-ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${ICP[n] || ICP.tools}"/></svg>`;
+  const ic = n => `<svg class="ap-ic" data-lu="${ICP[n] || 'toolbox'}" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${window.AwsajIcons ? window.AwsajIcons.inner(ICP[n] || 'toolbox') : ''}</svg>`;
   // a tool's line icon (the catalogue has emoji; the bar keeps to the one icon set): by its key and name
   const toolIc = (k, nm) => { const t = (k + ' ' + (nm || '')).toLowerCase();
-    return /frac|bar model|strip|wall/.test(t) ? 'bars' : /clock|time/.test(t) ? 'clock' : /coin|money|cash|riyal|dollar/.test(t) ? 'coin' : /ruler|measur|scale|jug|thermo/.test(t) ? 'ruler'
+    return /times|mult/.test(t) ? 'grid' : /flat|rod|bundle|base.?ten|hundreds, tens/.test(t) ? 'base' : /frac|bar model|strip|wall/.test(t) ? 'bars' : /clock|time/.test(t) ? 'clock' : /coin|money|cash|riyal|dollar/.test(t) ? 'coin' : /ruler|measur|scale|jug|thermo/.test(t) ? 'ruler'
       : /line|jump/.test(t) ? 'line' : /shape|geo|angle|3d|cube|solid|tangram|pattern/.test(t) ? 'shape' : /count|bead|rack|dot|dice|domino|tally/.test(t) ? 'dots'
       : /grid|square|array|frame|place|base|dien|block|chart|table|area/.test(t) ? 'grid' : 'tools'; };
   A.ic = ic;
@@ -158,7 +149,7 @@
     deck.innerHTML = `<div id="apEdge" title="Drag to make the deck wider or narrower" aria-label="Resize the side deck"><i></i></div>
       <div id="apTabbar"><div id="apTabs" role="tablist" aria-label="Open tabs"><div id="apPins"></div><div id="apScroll"></div></div>
         <button class="ap-ib" id="apCollapse" title="Fold the deck to a thin rail" aria-label="Fold the deck">${ic('next')}</button></div>
-      <div id="apBody"><div id="apOut"><p class="on-t"></p><p>Tap the tab to bring it into the deck. Tap it again to send it back out.</p><button class="ap-btn" data-bring>⇲ Bring it in</button></div></div>`;
+      <div id="apBody"><div id="apOut"><p class="on-t"></p><p>Tap the tab to bring it into the deck. Tap it again to send it back out.</p><button class="ap-btn" data-bring>${ic('dockin')}<span>Bring it in</span></button></div></div>`;
     body.appendChild(deck);
     const tabsEl = $('#apTabs'), pinsEl = $('#apPins'), scrollEl = $('#apScroll'), deckBody = $('#apBody');
 
@@ -167,8 +158,8 @@
     body.appendChild(stHost);
     const stIn = $('.st-in', stHost);
     const camEl = h('div', 'ap-ui'); camEl.id = 'apCam'; camEl.setAttribute('aria-label', 'Focus and move the page'); body.appendChild(camEl);
-    const zonesEl = h('div', 'ap-ui', `<div class="zn" data-z="top"><span>⬆ Band at the top</span></div><div class="zn" data-z="bottom"><span>⬇ Band at the bottom</span></div>
-      <div class="zn" data-z="left"><span>⬅ Split left</span></div><div class="zn" data-z="right"><span>➡ Split right</span></div><div class="zn" data-z="tab"><span>📑 Into its tab</span></div><div class="zghost"></div>`);
+    const zonesEl = h('div', 'ap-ui', `<div class="zn" data-z="top"><span>${ic('ptop')}Band at the top</span></div><div class="zn" data-z="bottom"><span>${ic('pbottom')}Band at the bottom</span></div>
+      <div class="zn" data-z="left"><span>${ic('pleft')}Split left</span></div><div class="zn" data-z="right"><span>${ic('pright')}Split right</span></div><div class="zn" data-z="tab"><span>${ic('dockin')}Into its tab</span></div><div class="zghost"></div>`);
     zonesEl.id = 'apZones'; body.appendChild(zonesEl);
     // the ONE Lesson ▾ menu (it replaces the old ≡ drawer and the deck's ▾): grouped, filled when it opens
     const lmenu = h('div', 'ap-ui'); lmenu.id = 'apLessonMenu'; lmenu.setAttribute('role', 'menu'); lmenu.setAttribute('aria-label', 'Lesson');
@@ -509,8 +500,8 @@
     const tabEl = id => $$('.ap-tab', tabsEl).find(e => e.dataset.id === id && !e.classList.contains('closing'));
     function makeTab(id) {
       const m = meta(id), pin = PINNED.includes(id);
-      const el = h('div', 'ap-tab' + (pin ? ' pinned' : ''), `<span class="ti" aria-hidden="true">${ic(id === 'guide' ? 'guide' : id === 'support' ? 'support' : id === 'contents' ? 'list' : toolIc(W[kOf(id)] ? W[kOf(id)].k : id, m.name))}</span><span class="tn">${esc(m.name)}</span><span class="tst" title="Tap to send it back out">↗</span>` +
-        (isTool(id) ? '<button class="tpl" data-pl="1" type="button">⤢</button>' : '') + (pin ? '' : `<button class="tx" type="button" aria-label="Close ${esc(m.name)}" title="Close">✕</button>`));
+      const el = h('div', 'ap-tab' + (pin ? ' pinned' : ''), `<span class="ti" aria-hidden="true">${ic(id === 'guide' ? 'guide' : id === 'support' ? 'support' : id === 'contents' ? 'list' : toolIc(W[kOf(id)] ? W[kOf(id)].k : id, m.name))}</span><span class="tn">${esc(m.name)}</span><span class="tst" title="Tap to send it back out">${ic('out')}</span>` +
+        (isTool(id) ? `<button class="tpl" data-pl="1" type="button">${ic('big')}</button>` : '') + (pin ? '' : `<button class="tx" type="button" aria-label="Close ${esc(m.name)}" title="Close">${ic('x')}</button>`));
       el.dataset.id = id; el.setAttribute('role', 'tab'); el.tabIndex = 0;
       return el;
     }
@@ -551,7 +542,7 @@
         el.title = out ? `${m.full}: ${whereName(w)}. Tap to bring it into the tab` : w && w.tucked ? `${m.full}: tap to send it back out` : m.full;
         const pl = $('.tpl', el);
         if (pl) { const st = !!w && w.where === 'stage'; pl.hidden = !on || (w && (w.where === 'float' || w.where === 'overlay'));
-          pl.textContent = st ? '⤡' : '⤢'; pl.title = st ? 'Back into its tab' : `Bigger: ${catPlace(w.k) === 'overlay' ? 'on the problem' : EDGE_NAME[edgeOf(w.k)]}`; pl.setAttribute('aria-label', pl.title); }
+          pl.innerHTML = ic(st ? 'small' : 'big'); pl.title = st ? 'Back into its tab' : `Bigger: ${catPlace(w.k) === 'overlay' ? 'on the problem' : EDGE_NAME[edgeOf(w.k)]}`; pl.setAttribute('aria-label', pl.title); }
       });
       const act = tab(S.active), actOut = act && tabOut(act.id);
       $$('.appane', deckBody).forEach(p => { const a = p.dataset.id === S.active && !actOut, b = !!S.two && p.dataset.id === S.two;
@@ -727,9 +718,9 @@
         const x = grp.querySelector('.x'); grp.insertBefore(fl, x); grp.insertBefore(pl, fl);
       }
       const st = w.where === 'stage' || w.where === 'overlay';
-      pl.textContent = st ? '⤡' : '⤢'; pl.title = st ? 'Back into its tab' : `Bigger: ${catPlace(w.k) === 'overlay' ? 'on the problem' : EDGE_NAME[edgeOf(w.k)]}`; pl.setAttribute('aria-label', pl.title);
+      pl.innerHTML = ic(st ? 'small' : 'big'); pl.title = st ? 'Back into its tab' : `Bigger: ${catPlace(w.k) === 'overlay' ? 'on the problem' : EDGE_NAME[edgeOf(w.k)]}`; pl.setAttribute('aria-label', pl.title);
       pl.hidden = w.where === 'float';
-      fl.textContent = w.where === 'float' ? '⇲' : '⇱'; fl.title = w.where === 'float' ? 'Put it back in its tab' : 'Float this tool (or drag its title bar to an edge)'; fl.setAttribute('aria-label', fl.title);
+      fl.innerHTML = ic(w.where === 'float' ? 'dockin' : 'float'); fl.title = w.where === 'float' ? 'Put it back in its tab' : 'Float this tool (or drag its title bar to an edge)'; fl.setAttribute('aria-label', fl.title);
     }
     function hostOf(w) {
       if (w.where === 'tab') return $('.appane-tool', pane('tool:' + w.id));
@@ -943,7 +934,7 @@
       if (!on) { tb.style.rotate = ''; return; }
       tb.style.rotate = (LS.get('rot:' + w.k, 0) || 0) + 'deg';
       if (hd) return;
-      hd = h('b', 'ap-rot', '⟳'); hd.title = 'Turn: drag round. Double tap: straight again'; hd.setAttribute('aria-label', 'Turn the tool'); hd.setAttribute('role', 'button');
+      hd = h('b', 'ap-rot', ic('rot')); hd.title = 'Turn: drag round. Double tap: straight again'; hd.setAttribute('aria-label', 'Turn the tool'); hd.setAttribute('role', 'button');
       el.appendChild(hd);
       let d = null;
       const ang = e => { const r = tb.getBoundingClientRect(); return Math.atan2(e.clientY - (r.top + r.height / 2), e.clientX - (r.left + r.width / 2)) * 180 / Math.PI; };
@@ -1370,16 +1361,16 @@
       if (view === 'slides') {
         if (slideCells()) {
           const ps = P.probs(), k = released ? -1 : P.pick();
-          html = `<button class="ap-ib${k < 0 ? ' on' : ''}" data-cam="slide" title="Whole slide" aria-label="Whole slide">⤢<small>Slide</small></button><hr>` +
+          html = `<button class="ap-ib${k < 0 ? ' on' : ''}" data-cam="slide" title="Whole slide" aria-label="Whole slide">${ic('slide')}<small>Slide</small></button><hr>` +
             ps.map((el, i) => { const b = ((el.querySelector('.badge') || {}).textContent || String(i + 1)).trim().slice(0, 3); return `<button class="ap-ib cellb${k === i ? ' on' : ''}" data-cell="${i}" title="Focus box ${esc(b)}" aria-label="Focus box ${esc(b)}">${esc(b)}</button>`; }).join('');
         }
       } else {
         const C = camFor(view), pi = C.pageAt();
-        html = `<button class="ap-ib" data-cam="in" title="Zoom in" aria-label="Zoom in">＋</button><button class="ap-ib" data-cam="out" title="Zoom out" aria-label="Zoom out">−</button><hr>
-          <button class="ap-ib${C.free ? '' : ' on'}" data-cam="focus" title="Focus the problem" aria-label="Focus the problem">⊙<small>Focus</small></button>
-          <button class="ap-ib" data-cam="page" title="Whole page (then move it freely)" aria-label="Whole page">⤢<small>Page</small></button><hr>
-          <button class="ap-ib" data-cam="up" title="Page up" aria-label="Page up" ${pi.pg === 0 ? 'disabled' : ''}>⇞</button><div class="pg">p. ${pi.pg + 1}/${pi.n || 1}</div>
-          <button class="ap-ib" data-cam="down" title="Page down" aria-label="Page down" ${pi.pg >= pi.n - 1 ? 'disabled' : ''}>⇟</button>`;
+        html = `<button class="ap-ib" data-cam="in" title="Zoom in" aria-label="Zoom in">${ic('zin')}<small>Zoom in</small></button><button class="ap-ib" data-cam="out" title="Zoom out" aria-label="Zoom out">${ic('zout')}<small>Zoom out</small></button><hr>
+          <button class="ap-ib${C.free ? '' : ' on'}" data-cam="focus" title="Focus the problem" aria-label="Focus the problem">${ic('focus')}<small>Focus</small></button>
+          <button class="ap-ib" data-cam="page" title="Whole page (then move it freely)" aria-label="Whole page">${ic('page')}<small>Page</small></button><hr>
+          <button class="ap-ib" data-cam="up" title="Page up" aria-label="Page up" ${pi.pg === 0 ? 'disabled' : ''}>${ic('up')}<small>Page up</small></button><div class="pg">p. ${pi.pg + 1}/${pi.n || 1}</div>
+          <button class="ap-ib" data-cam="down" title="Page down" aria-label="Page down" ${pi.pg >= pi.n - 1 ? 'disabled' : ''}>${ic('down')}<small>Page down</small></button>`;
       }
       if (camEl.innerHTML !== html) camEl.innerHTML = html;
     }

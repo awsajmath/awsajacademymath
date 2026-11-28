@@ -83,13 +83,14 @@
 
   /* ---------- furniture ---------- */
   document.body.classList.add('hasnav');
+  const LU = (n, cls) => window.AwsajIcons ? window.AwsajIcons.svg(n, { cls: 'lu' + (cls ? ' ' + cls : '') }) : '';   // Lucide (vendor/lucide.js)
   const extraUrl = L.extra || '';
   document.body.insertAdjacentHTML('beforeend', `
 <div id="navbar">
-  <button id="navToc" class="nb nb-toc" title="Contents: go to any part or problem (C)" aria-haspopup="true"><span class="ni">☰</span> Contents</button>
+  <button id="navToc" class="nb nb-toc" title="Contents: go to any part or problem (C)" aria-haspopup="true"><span class="ni">${LU('list')}</span> Contents</button>
   <div id="navWhere" aria-live="polite"></div>
   <div id="navTitle">${esc(L.title || document.title)}${L.gradeName || L.grade ? ' <small>· ' + esc(L.gradeName || L.grade) + '</small>' : ''}</div>
-  <button id="navPrint" class="nb nb-print" title="Print the student sheet, Extra Practice or the teacher wording (Shift+P)" aria-haspopup="true"><span class="ni">🖨</span> Print</button>
+  <button id="navPrint" class="nb nb-print" title="Print the student sheet, Extra Practice or the teacher wording (Shift+P)" aria-haspopup="true"><span class="ni">${LU('printer')}</span> Print</button>
 </div>
 <div id="navTocBox" class="navpop" role="dialog" aria-label="Contents"></div>
 <div id="navPrintBox" class="navpop" role="menu" aria-label="Print"></div>`);
@@ -111,9 +112,9 @@
   }
   function renderToc() {
     const v = tocView || mode(), h = hereKey();
-    let html = `<div class="nph"><b>☰ Contents</b><span class="seg" role="group" aria-label="Go to it in">
-      <button data-v="slides" class="${v === 'slides' ? 'on' : ''}">🖥 Slides</button><button data-v="sheet" class="${v === 'sheet' ? 'on' : ''}">📄 Student sheet</button></span>
-      <button class="npx" data-x="1" title="Close (Esc)">✕</button></div><div class="npb"><div class="npnote">${v === 'slides'
+    let html = `<div class="nph"><b>${LU('list')} Contents</b><span class="seg" role="group" aria-label="Go to it in">
+      <button data-v="slides" class="${v === 'slides' ? 'on' : ''}">${LU('presentation')} Slides</button><button data-v="sheet" class="${v === 'sheet' ? 'on' : ''}">${LU('file-text')} Student sheet</button></span>
+      <button class="npx" data-x="1" title="Close (Esc)" aria-label="Close">${LU('x')}</button></div><div class="npb"><div class="npnote">${v === 'slides'
         ? 'Tap a part or a problem to go to its slide.' : 'Tap a part or a problem to go to it on the student sheet.' + (extraUrl ? ' Extra Practice opens its own PDF.' : '')}</div>`;
     TOC.forEach((p, pi) => {
       const can = v === 'slides' ? p.slide != null : (p.xp ? !!extraUrl : !!p.sheet || p.items.some(it => it.sheet));
@@ -158,28 +159,28 @@
      as a PDF from that tab. Parts: Warm-up / prerequisites, Lesson (student sheet), Extra Practice, Teacher wording
      (lesson / Extra Practice; Cards or Table). Presets: Lesson only (no warm-up, no Extra Practice), Everything.
      Sources: sheet.html / extra.html (the PDFs' HTML twins); a lesson with only PDFs gets its pages as pictures. */
-  const PPARTS = [['warm', '🔥', 'Warm-up / prerequisites', 'The warm-up and the "what do I already know?" check'],
-    ['lesson', '📄', 'Lesson (student sheet)', 'I Do, We Do, You Do and the exit ticket'],
-    ['extra', '➕', 'Extra Practice', 'More problems for early finishers or another day'],
-    ['twl', '🗣', 'Teacher wording: Lesson', 'Every problem, with the Visual / concrete support cards'],
-    ['twx', '🗣', 'Teacher wording: Extra Practice', 'The Extra Practice problems']];
+  const PPARTS = [['warm', 'flame', 'Warm-up / prerequisites', 'The warm-up and the "what do I already know?" check'],
+    ['lesson', 'file-text', 'Lesson (student sheet)', 'I Do, We Do, You Do and the exit ticket'],
+    ['extra', 'plus', 'Extra Practice', 'More problems for early finishers or another day'],
+    ['twl', 'speech', 'Teacher wording: Lesson', 'Every problem, with the Visual / concrete support cards'],
+    ['twx', 'speech', 'Teacher wording: Extra Practice', 'The Extra Practice problems']];
   const hasStudent = !!(L.sheet || L.sheetHtml);
   const canPart = k => k === 'warm' || k === 'lesson' ? hasStudent : k === 'extra' ? !!(extraUrl || L.extraHtml) : k === 'twx' ? hasXpWords : true;
   let pick = (() => { try { const v = JSON.parse(lsGet('printPick', 'null')); if (v && typeof v === 'object') return v; } catch (e) { } return { warm: true, lesson: true, extra: false, twl: false, twx: false }; })();
   const savePick = () => lsSet('printPick', JSON.stringify(pick));
   function renderPrint() {
     const sheetMode = mode() === 'sheet';
-    const open = (url, t) => url ? `<a class="npo" href="${esc(url)}" target="_blank" rel="noopener">${t} ↗</a>` : '';
-    let h = `<div class="nph"><b>🖨 Print</b><button class="npx" data-x="1" title="Close (Esc)">✕</button></div><div class="npb">`;
+    const open = (url, t) => url ? `<a class="npo" href="${esc(url)}" target="_blank" rel="noopener">${t} ${LU('external-link', 'lu-s')}</a>` : '';
+    let h = `<div class="nph"><b>${LU('printer')} Print</b><button class="npx" data-x="1" title="Close (Esc)" aria-label="Close">${LU('x')}</button></div><div class="npb">`;
     h += `<div class="pp-pre" role="group" aria-label="Presets"><button data-pre="lesson">Lesson only</button><button data-pre="all">Everything</button><button data-pre="none">Clear</button></div>`;
     h += '<div class="pp-list">' + PPARTS.map(([k, ic, tt, sub]) => { const ok = canPart(k);
-      return `<label class="pp-row${ok ? '' : ' off'}"><input type="checkbox" data-k="${k}" ${pick[k] && ok ? 'checked' : ''} ${ok ? '' : 'disabled'}><span class="ic">${ic}</span><span><b>${tt}</b><small>${ok ? sub : 'Not in this lesson'}</small></span></label>`; }).join('') + '</div>';
-    h += `<div class="twlay" role="group" aria-label="Teacher wording layout"><button data-l="cards" class="${twLayout === 'cards' ? 'on' : ''}"><b>▦ Cards</b><small>2 per row · portrait</small></button>` +
-      `<button data-l="table" class="${twLayout === 'table' ? 'on' : ''}"><b>☰ Table</b><small>a row per problem · landscape</small></button></div>`;
+      return `<label class="pp-row${ok ? '' : ' off'}"><input type="checkbox" data-k="${k}" ${pick[k] && ok ? 'checked' : ''} ${ok ? '' : 'disabled'}><span class="ic">${LU(ic)}</span><span><b>${tt}</b><small>${ok ? sub : 'Not in this lesson'}</small></span></label>`; }).join('') + '</div>';
+    h += `<div class="twlay" role="group" aria-label="Teacher wording layout"><button data-l="cards" class="${twLayout === 'cards' ? 'on' : ''}"><b>${LU('layout-grid')} Cards</b><small>2 per row · portrait</small></button>` +
+      `<button data-l="table" class="${twLayout === 'table' ? 'on' : ''}"><b>${LU('table-2')} Table</b><small>a row per problem · landscape</small></button></div>`;
     const n = PPARTS.filter(([k]) => pick[k] && canPart(k)).length;
-    h += `<button class="pp-go" data-go="1" ${n ? '' : 'disabled'}>Open in new tab ↗<small>${n ? n + ' part' + (n > 1 ? 's' : '') + ' in one document: print or save as PDF there' : 'Tick at least one part'}</small></button>`;
+    h += `<button class="pp-go" data-go="1" ${n ? '' : 'disabled'}>${LU('external-link')} Open in new tab<small>${n ? n + ' part' + (n > 1 ? 's' : '') + ' in one document: print or save as PDF there' : 'Tick at least one part'}</small></button>`;
     h += `<div class="pp-more">Open the PDF: ${open(L.sheet, 'Student sheet')}${extraUrl ? ' · ' + open(extraUrl, 'Extra Practice') : ''}</div>`;
-    if (sheetMode && document.getElementById('printBtn')) h += `<div class="npi-row"><button class="npi" data-a="marked" role="menuitem"><span class="ic">✏️</span><span><b>Student sheet with my writing</b><small>What is drawn on the sheet here, printed or saved as a PDF</small></span></button></div>`;
+    if (sheetMode && document.getElementById('printBtn')) h += `<div class="npi-row"><button class="npi" data-a="marked" role="menuitem"><span class="ic">${LU('pen-line')}</span><span><b>Student sheet with my writing</b><small>What is drawn on the sheet here, printed or saved as a PDF</small></span></button></div>`;
     printBox.innerHTML = h + '</div>';
   }
   printBox.addEventListener('change', e => { const c = e.target.closest('input[data-k]'); if (!c) return; pick[c.dataset.k] = c.checked; savePick(); renderPrint(); });
@@ -306,7 +307,7 @@
 #ppbar small{color:#ccc}
 @media screen{body{background:#666}#pages .page,#xpages .page,.imgpage{margin:14px auto;box-shadow:0 4px 18px rgba(0,0,0,.4);background:#fff}.twdoc{background:#fff;margin:14px auto;padding:12mm;max-width:${which && layout === 'table' ? '297mm' : '210mm'}}}
 @media print{#ppbar{display:none}body{background:#fff}}
-</style></head><body class="${esc(bodyClass)}"><div id="ppbar"><button onclick="print()">🖨 Print / Save as PDF</button><span><b>${esc(head)}</b> · ${esc(parts)}</span>${notes.length ? '<small>' + esc(notes.join(' ')) + '</small>' : ''}</div>
+</style></head><body class="${esc(bodyClass)}"><div id="ppbar"><button onclick="print()">${LU('printer').replace('class="lu"', 'class="lu" width="20" height="20" style="vertical-align:-4px;margin-right:6px"')}Print / Save as PDF</button><span><b>${esc(head)}</b> · ${esc(parts)}</span>${notes.length ? '<small>' + esc(notes.join(' ')) + '</small>' : ''}</div>
 ${main}${tw}</body></html>`;
     try { w.document.open(); w.document.write(html); w.document.close(); }
     catch (e) { toast('The print document could not open: ' + e.message); }
@@ -455,12 +456,12 @@ ${main}${tw}</body></html>`;
       if (fold && i === STEPS_SHOWN) h += `<div class="tws-more"${moreSteps ? '' : ' hidden'}>`;
       h += `<div class="tws-line"><span class="tws-ic tws-do">${i + 1}</span><span class="tws-step">${s}</span></div>`;
     });
-    if (fold) h += `</div><button type="button" class="tws-moreb" aria-expanded="${moreSteps}">${moreSteps ? '▴ Fewer steps' : `▾ More steps (${P.steps.length - STEPS_SHOWN})`}</button>`;
+    if (fold) h += `</div><button type="button" class="tws-moreb" aria-expanded="${moreSteps}">${moreSteps ? LU('chevron-up') + ' Fewer steps' : `${LU('chevron-down')} More steps (${P.steps.length - STEPS_SHOWN})`}</button>`;
     P.watch.forEach(w => { h += `<div class="tws-line tws-wl"><span class="tws-ic tws-wic">⚠</span><span class="tws-wt"><b class="tws-wh">Watch for:</b> ${watchHtml(w)}</span></div>`; });
     P.stu.forEach(s => { h += `<div class="tws-stu"><span class="tws-stuh">For the class</span>${s}</div>`; });
     const chips = P.other.filter(o => !isStuck(o) && !isNP(o)).map((o, i) => ({ k: 'oth' + i, cls: 'oth', label: o.label, html: o.html }));
     if (chips.length) {
-      h += '<div class="tws-chips">' + chips.map(c => `<button class="tws-chip c-${c.cls || c.k}${expandAll ? ' on' : ''}" data-k="${c.k}" aria-expanded="${expandAll}">${esc(c.label)} <span class="car">▾</span></button>`).join('') + '</div>';
+      h += '<div class="tws-chips">' + chips.map(c => `<button class="tws-chip c-${c.cls || c.k}${expandAll ? ' on' : ''}" data-k="${c.k}" aria-expanded="${expandAll}">${esc(c.label)} <span class="car">${LU('chevron-down')}</span></button>`).join('') + '</div>';
       h += chips.map(c => `<div class="tws-pan c-${c.cls || c.k}" data-k="${c.k}"${expandAll ? '' : ' hidden'}><b class="tws-pl">${esc(c.label.replace(/^⚠ /, ''))}:</b> ${c.html}</div>`).join('');
     }
     return h;
@@ -520,14 +521,14 @@ ${main}${tw}</body></html>`;
       strip.innerHTML = `<span class="gss-l">${SUPT}:</span>` + chips.map(c => `<button type="button" class="gss-c" data-si="${c[0]}" title="Open ${esc(c[1])} in ${SUPT}">${esc(c[1])}</button>`).join('');
       host.appendChild(strip);
       const sec = document.createElement('details'); sec.className = 'gsplit'; if (supOpen) sec.open = true;
-      sec.innerHTML = `<summary><span class="gsp-t">🧩 ${SUPT}</span><span class="gsp-n" aria-label="${chips.length} supports">${chips.length}</span></summary><div class="gsup-body"></div>`;
+      sec.innerHTML = `<summary><span class="gsp-t">${LU('puzzle')} ${SUPT}</span><span class="gsp-n" aria-label="${chips.length} supports">${chips.length}</span></summary><div class="gsup-body"></div>`;
       items.forEach(n => sec.lastElementChild.appendChild(n));
       sec.addEventListener('toggle', () => { if (sec.dataset.auto) { delete sec.dataset.auto; return; } supOpen = sec.open; lsSet('gSupOpen', supOpen ? '1' : '0'); });
       host.appendChild(sec);
     });
     if (gb.querySelector('.tws-chip') && !gb.querySelector('.tws-all')) {
       const b = document.createElement('button'); b.className = 'tws-all' + (expandAll ? ' on' : '');
-      b.textContent = expandAll ? '▴ Close all' : '▾ Expand all'; b.title = 'Open or close every other note';
+      b.innerHTML = expandAll ? LU('chevron-up') + ' Close all' : LU('chevron-down') + ' Expand all'; b.title = 'Open or close every other note';
       const w = gb.querySelector('#gWhole'); if (w) w.insertAdjacentElement('afterend', b); else gb.insertBefore(b, gb.firstChild);
     }
   }
@@ -551,10 +552,10 @@ ${main}${tw}</body></html>`;
       if (mb) { moreSteps = !moreSteps; lsSet('twMore', moreSteps ? '1' : '0');
         gb.querySelectorAll('.tws-more').forEach(m => { m.hidden = !moreSteps; });
         gb.querySelectorAll('.tws-moreb').forEach(b => { const n = b.previousElementSibling ? b.previousElementSibling.querySelectorAll('.tws-line').length : 0;
-          b.setAttribute('aria-expanded', moreSteps); b.textContent = moreSteps ? '▴ Fewer steps' : `▾ More steps (${n})`; }); return; }
+          b.setAttribute('aria-expanded', moreSteps); b.innerHTML = moreSteps ? LU('chevron-up') + ' Fewer steps' : `${LU('chevron-down')} More steps (${n})`; }); return; }
       const all = e.target.closest('.tws-all');
       if (all) { expandAll = !expandAll; lsSet('twExpand', expandAll ? '1' : '0');
-        all.classList.toggle('on', expandAll); all.textContent = expandAll ? '▴ Close all' : '▾ Expand all';
+        all.classList.toggle('on', expandAll); all.innerHTML = expandAll ? LU('chevron-up') + ' Close all' : LU('chevron-down') + ' Expand all';
         gb.querySelectorAll('.tws-chip').forEach(c => { c.classList.toggle('on', expandAll); c.setAttribute('aria-expanded', expandAll); });
         gb.querySelectorAll('.tws-pan').forEach(p => { p.hidden = !expandAll; }); return; }
       const c = e.target.closest('.tws-chip'); if (!c) return;

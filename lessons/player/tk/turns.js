@@ -31,7 +31,7 @@
     },
     read(ctx) { const s = ctx.s; return [{ k: 's', label: 'Start', val: word(s, s.start), small: true }, { k: 'f', label: 'It faces', val: word(s, head(s)), small: true }, { k: 't', label: 'The turn', val: turnTxt(s), big: true }]; },
     edit: { s: ctx => ({ title: 'Start facing', value: String(ctx.s.start), choice: DIRS.map((d, i) => [String(i), d]), ok: v => { const s = ctx.s; s.start = +v; s.ang = s.start * 90; s.last = null; } }) },
-    extras(ctx) { return ctx.s.q ? `<button type="button" class="wy-tb w4-next" data-play="1" title="Show the turn" aria-label="Show the turn">▶ Show the turn</button>` : ''; },
+    extras(ctx) { return ctx.s.q ? `<button type="button" class="wy-tb w4-next" data-play="1" title="Show the turn" aria-label="Show the turn">${TK.util.icon('play')}<span>Show the turn</span></button>` : ''; },
     headClick(ctx, b) { if (b.dataset.play) ctx.act(() => { const s = ctx.s; s.ang = s.start * 90; def.turn(ctx, s.q, s.cw); }); },
     note(ctx) { const s = ctx.s; if (!s.last || !ctx.shown('f')) return ''; const n = ((Math.round((s.ang - s.start * 90) / 90) % 4) + 4) % 4; return `<span>From the start: <b>${n === 0 ? 'back where it started' : 'a ' + esc(tName(n)) + ' clockwise'}</b></span>`; },
     summary: ctx => { const s = ctx.s; return { start: s.start, ang: s.ang, faces: DIRS[head(s)], last: s.last ? { q: s.last.q, cw: s.last.cw } : null, coloured: Object.keys(s.col).length, ink: s.ink.length }; },

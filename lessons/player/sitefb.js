@@ -53,10 +53,11 @@
 #sfbToast{position:fixed;left:50%;bottom:60px;transform:translateX(-50%);background:#222;color:#fff;padding:9px 16px;border-radius:10px;font:14px system-ui,sans-serif;z-index:9995;display:none}
 @media print{#sfbBtn,#sfbM,#sfbToast{display:none!important}}`;
   document.head.appendChild(css);
+  const FBI = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-4px;margin-right:6px;flex:none"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/></svg>';   // Lucide message-square (ISC, lessons/player/vendor/LUCIDE_LICENSE.txt)
   const btn = document.createElement('button'); btn.type = 'button'; btn.id = 'sfbBtn'; btn.title = 'Feedback on the site: ideas, bugs, anything';
-  btn.innerHTML = '💬 Feedback<span class="ct" hidden></span>';
+  btn.innerHTML = FBI + 'Feedback<span class="ct" hidden></span>';
   const m = document.createElement('div'); m.id = 'sfbM';
-  m.innerHTML = `<div class="box" role="dialog" aria-label="Feedback"><h3>💬 Feedback</h3><div class="sub">About the site and the lesson player overall. (For one problem or tool, use the 💬 inside a lesson.)</div>
+  m.innerHTML = `<div class="box" role="dialog" aria-label="Feedback"><h3>${FBI}Feedback</h3><div class="sub">About the site and the lesson player overall. (For one problem or tool, use the 💬 inside a lesson.)</div>
 <div class="tags">${TAGS.map(t => `<button type="button" data-t="${t}">${t}</button>`).join('')}</div>
 <label>Your note<textarea id="sfbText" placeholder="What should change? Be as specific as you can."></textarea></label>
 <label id="sfbNameRow">Your name<input id="sfbName" placeholder="So we can ask you about it"></label><div class="wait" id="sfbWait"></div>

@@ -30,6 +30,7 @@
   const $ = (s, r = document) => r.querySelector(s);
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const P = () => window.AwsajPlayer || {};
+  const LU = n => window.AwsajIcons ? window.AwsajIcons.svg(n, { cls: 'lu' }) : '';   // Lucide (vendor/lucide.js); ✋ stays: it names the feature
   const MODES = { point: ['👉', 'Point'], tap: ['👆', 'Tap'], hold_up: ['✋', 'Hold up'], build: ['🧱', 'Build'], sort: ['🗂', 'Sort'], match: ['🔗', 'Match'], say: ['💬', 'Say'] };
   const CARDS = L.cards || null;
   const COLORS = { red: '#d33', blue: '#2f6fd1', yellow: '#f2c300', green: '#3f9b3a', orange: '#f08a24', purple: '#7b4bb7', pink: '#e85d9a' };
@@ -50,7 +51,7 @@
     d.innerHTML = `<div class="np-sh"><b>✋ No-pencil way</b><span class="np-m">${ic} ${esc(word)}</span></div>
       <p class="np-sp">“${esc(e.prompt)}”${ch}</p>${e.frame ? `<p class="np-fr">Frame: “${esc(e.frame)}”</p>` : ''}
       <p class="np-cw"><b>Correct when:</b> ${esc(e.correct_when)}</p>
-      <div class="np-sb">${e.tool ? `<button class="np-open" type="button">Open ${esc(toolName(e.tool.k))}</button>` : ''}<button class="np-board" type="button">✋ On the board</button>${CARDS ? `<a class="np-cards" href="${esc(CARDS)}" target="_blank" rel="noopener">🖨 Answer cards</a>` : ''}</div>`;
+      <div class="np-sb">${e.tool ? `<button class="np-open" type="button">${LU('toolbox')} Open ${esc(toolName(e.tool.k))}</button>` : ''}<button class="np-board" type="button">✋ On the board</button>${CARDS ? `<a class="np-cards" href="${esc(CARDS)}" target="_blank" rel="noopener">${LU('printer')} Answer cards</a>` : ''}</div>`;
     const ob = d.querySelector('.np-open'); if (ob) ob.onclick = () => openTool(e.tool);
     d.querySelector('.np-board').onclick = () => openBoard(e.key);
     return d;
@@ -108,7 +109,7 @@
       b.onclick = () => openBoard(); const g = $('#slideBtns'); bar.insertBefore(b, g || null);
       if (CARDS && !$('#npCardsBtn')) {
         const a = document.createElement('a'); a.id = 'npCardsBtn'; a.href = CARDS; a.target = '_blank'; a.rel = 'noopener'; a.title = 'No-pencil answer cards to print';
-        a.innerHTML = '<button type="button">✋🖨 Cards</button>'; const xp = $('#xpBtn'); bar.insertBefore(a, xp ? xp.nextSibling : null);
+        a.innerHTML = `<button type="button">✋${LU('printer')} Cards</button>`; const xp = $('#xpBtn'); bar.insertBefore(a, xp ? xp.nextSibling : null);
       }
     }
     const hdr = $('#aphdr');
@@ -149,7 +150,7 @@
     ov = document.createElement('div'); ov.id = 'npOv'; ov.className = 'np-ov'; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-label', 'No-pencil way');
     const tabs = items.length > 1 ? items.map((it, i) => `<button type="button" class="np-tab${it.key === key ? ' on' : ''}" data-k="${esc(it.key)}" title="${esc(NP[it.key].label)}">${i + 1}</button>`).join('') : '';
     const [ic] = MODES[e.mode] || ['✋'];
-    ov.innerHTML = `<div class="np-box"><div class="np-top"><b>✋ No-pencil way</b><span class="np-lbl">${esc(e.label || '')}</span><span class="np-tabs">${tabs}</span><button type="button" class="np-x" aria-label="Close" title="Close (Esc)">✕</button></div>
+    ov.innerHTML = `<div class="np-box"><div class="np-top"><b>✋ No-pencil way</b><span class="np-lbl">${esc(e.label || '')}</span><span class="np-tabs">${tabs}</span><button type="button" class="np-x" aria-label="Close" title="Close (Esc)">${LU('x')}</button></div>
       <div class="np-q"><span class="np-ic">${ic}</span>${esc(e.prompt)}</div><div class="np-body"></div>
       <div class="np-ok" aria-live="polite"></div>
       <details class="np-adult"><summary>For the adult</summary><p><b>Correct when:</b> ${esc(e.correct_when)}</p></details></div>`;
@@ -194,7 +195,7 @@
   }
   function adultCheck(body, word) {
     const r = document.createElement('div'); r.className = 'np-adultrow';
-    r.innerHTML = `<span>The child ${word}. Adult:</span><button type="button" class="np-yes">✓ Right</button><button type="button" class="np-again">Try again</button>`;
+    r.innerHTML = `<span>The child ${word}. Adult:</span><button type="button" class="np-yes">${LU('check')} Right</button><button type="button" class="np-again">Try again</button>`;
     r.querySelector('.np-yes').onclick = () => good(); r.querySelector('.np-again').onclick = () => { const ok = ov.querySelector('.np-ok'); ok.innerHTML = ''; ok.classList.remove('show'); };
     body.appendChild(r);
   }
@@ -253,10 +254,10 @@
     const ok = e.tool && openTool(e.tool);
     if (banner) banner.remove();
     banner = document.createElement('div'); banner.id = 'npBanner'; banner.className = 'np-banner';
-    banner.innerHTML = `<span class="np-ic">🧱</span><b>${esc(e.prompt)}</b>${ok ? '' : '<small>Use real counters or cubes.</small>'}<button type="button" class="np-yes" title="Adult: it is right">✓</button><button type="button" class="np-x" aria-label="Close">✕</button>`;
+    banner.innerHTML = `<span class="np-ic">🧱</span><b>${esc(e.prompt)}</b>${ok ? '' : '<small>Use real counters or cubes.</small>'}<button type="button" class="np-yes" title="Adult: it is right" aria-label="Adult: it is right">${LU('check')}</button><button type="button" class="np-x" aria-label="Close">${LU('x')}</button>`;
     document.body.appendChild(banner);
     banner.querySelector('.np-x').onclick = () => { banner.remove(); banner = null; };
-    banner.querySelector('.np-yes').onclick = () => { banner.classList.add('np-done'); banner.querySelector('.np-yes').textContent = '✓ Yes!'; };
+    banner.querySelector('.np-yes').onclick = () => { banner.classList.add('np-done'); banner.querySelector('.np-yes').innerHTML = LU('check') + ' Yes!'; };
   }
   // match / sort: drag each card to its place (or tap a card, then tap its place)
   function dragMode(e, body) {

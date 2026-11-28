@@ -41,17 +41,18 @@
   addCss(document);
 
   /* ---------- toolbar: 🪄 and ✨ after Clear, the same two on the big touch palette, colours above the 🪄 ---------- */
+  const LU = n => window.AwsajIcons ? window.AwsajIcons.svg(n, { cls: 'lu' }) : '';     // Lucide (vendor/lucide.js)
   const bar = $('bar'), clr = $('clear');
   const bc = document.createElement('button'); bc.id = 'mgColor'; bc.className = 'mgb'; bc.title = 'Magic color: tap part of a picture to color it (M)';
-  bc.innerHTML = '🪄<i class="mgdot"></i>';
+  bc.innerHTML = LU('paintbrush') + '<i class="mgdot"></i>';
   const ba = document.createElement('button'); ba.id = 'mgAns'; ba.className = 'mgb'; ba.title = 'Magic answer: tap an empty answer box to show its answer';
-  ba.textContent = '✨';
+  ba.innerHTML = LU('scan-eye');
   if (clr && clr.parentNode) { clr.after(bc); bc.after(ba); } else if (bar) { bar.appendChild(bc); bar.appendChild(ba); }
   const palBox = document.createElement('div'); palBox.id = 'mgPal';
   palBox.innerHTML = COLORS.map(([c, n]) => `<button data-mgc="${c}" title="${n}" style="--c:${c}"><i></i></button>`).join('');
   document.body.appendChild(palBox);
   const pen = $('penpal');
-  if (pen) pen.insertAdjacentHTML('beforeend', `<button data-mg="color" title="Magic color (M)">🪄</button><button data-mg="answer" title="Magic answer">✨</button>` +
+  if (pen) pen.insertAdjacentHTML('beforeend', `<button data-mg="color" title="Magic color (M)">${LU('paintbrush')}</button><button data-mg="answer" title="Magic answer">${LU('scan-eye')}</button>` +
     COLORS.map(([c, n]) => `<button class="mgsw" data-mgc="${c}" title="${n}" style="--c:${c}"><i></i></button>`).join(''));
 
   function sync() {

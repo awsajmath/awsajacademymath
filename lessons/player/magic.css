@@ -20,3 +20,7 @@ body.mg-on #penpal.show ~ #mgPal{display:none}
 /* a magic wand cursor over the slide and the sheet */
 body.mg-on #stage,body.mg-on #sheet,body.mg-on #ydpop{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Cpath d='M4 28 L20 12' stroke='%23333' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M4 28 L20 12' stroke='%23fff' stroke-width='2' stroke-linecap='round'/%3E%3Cpath d='M24 2 L26 7 L31 8 L27 11 L28 16 L24 13 L20 16 L21 11 L17 8 L22 7 Z' fill='%23FFD23F' stroke='%23333' stroke-width='1.2'/%3E%3C/svg%3E") 24 8,pointer}
 @media print{#mgPal{display:none!important}}
+/* Lucide icons (vendor/lucide.js): Color = paintbrush (pink), Reveal = scan-eye (gold), as in the A+ bar */
+#bar #mgColor .lu,#penpal button[data-mg=color] .lu{color:#FF8CC6}
+#bar #mgAns .lu,#penpal button[data-mg=answer] .lu{color:#F0C060}
+#bar button.mgb.on .lu,#penpal button[data-mg].on .lu{color:#fff}
