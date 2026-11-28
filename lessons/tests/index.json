@@ -680,7 +680,7 @@
    "geometry": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs",
    "statistics-data": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs"
   },
-  "about": "Strand tests (placement), one per strand, Forms A (pre) and B (post), PK4 to Grade 5, 3 items per grade. Built by lessons/_kit/render_strand_test.py from lessons/_kit/tests/strand_items.json. units: the Strand Map units of each strand by grade (units.json), for the unit test links on the Intervention strand pages.",
+  "about": "Strand tests (placement), one per strand, Forms A and B (alternate them from unit to unit), PK4 to Grade 5, 3 items per grade. Built by lessons/_kit/render_strand_test.py from lessons/_kit/tests/strand_items.json. units: the Strand Map units of each strand by grade (units.json), for the unit test links on the Intervention strand pages.",
   "generated": "2026-11-28",
   "units": {
    "counting-place-value": {

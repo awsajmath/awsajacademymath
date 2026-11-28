@@ -42,7 +42,7 @@ PAGE_CAP = 10
 DESIGN_PAGES = 8
 WIDE_AR = 3.0                     # a picture this much wider than tall takes the full width (it would be tiny in a half cell)
 GNAME = {'PK': 'PK4', 'K': 'Kindergarten', 'G1': 'Grade 1', 'G2': 'Grade 2', 'G3': 'Grade 3', 'G4': 'Grade 4', 'G5': 'Grade 5'}
-FORM_NAME = {'A': 'Form A (pre)', 'B': 'Form B (post)'}
+FORM_NAME = {'A': 'Form A', 'B': 'Form B'}   # students alternate Form A and Form B from unit to unit (curriculum lead, 28 Nov)
 CSS4 = """
 .bar.sec-grade { color: #111; border-width: 0; }
 .bar .gdot { display: inline-block; font: 700 9pt Lexend, sans-serif; margin-left: 3mm; color: #333; }
@@ -154,7 +154,8 @@ def notes_html(strand, form, ladder):
     head = ('<tr><th style="width:7mm">#</th><th style="width:9mm">Grade</th><th style="width:26mm">Answer</th>'
             '<th style="width:50mm">Counts as right (every form)</th><th style="width:20mm">CCSS</th>'
             '<th style="width:52mm">Source lesson (problem)</th><th>Read-aloud script</th></tr>')
-    lead = (f'<p class="lead"><b>{FORM_NAME[form]}.</b> Every student starts at PK4 and climbs. A grade is passed with '
+    lead = (f'<p class="lead"><b>{FORM_NAME[form]}.</b> Give the strand test on Day 1 of each unit; alternate Form A and '
+            f'Form B from unit to unit. Every student starts at PK4 and climbs. A grade is passed with '
             f'<b>2 of 3</b> right. <b>Stop rule:</b> the scorer (the Google Form, the record Sheet or you) stops after the first '
             f'grade with 0 or 1 right; the paper shows every grade, and a student may stop when it gets hard. '
             f'<b>Secure at</b> = the highest grade passed from PK4 up; <b>Start at</b> = the next grade. Enter every paper '
@@ -223,7 +224,12 @@ def export_pngs(slug, items, d, fc):
 
 def forms_json(slug, strand, items, images=None):
     out = dict(about='Strand test items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One '
-                     'section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer.',
+                     'section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer. Students '
+                     'alternate Form A and Form B from unit to unit. Per item: form_prompt = the Form question title (a Draw / '
+                     'Shade item or a paper sentence frame is a real question with one typed answer); help = the read-aloud '
+                     'line (the Form help text); image = the item picture as a PNG (path from the repository root; null when '
+                     'the item has no picture); answer / accept = the key for the Form question. paper = paths relative to '
+                     'lessons/tests.',
                strand=strand, slug=slug, pass_mark=P.PASS, grades=SL.GRADES, normalize=['strip', 'lowercase', 'collapse_spaces',
                'remove_commas_in_numbers', 'unicode_fractions', 'units_long_or_short', 'money_QR_either_side'],
                paper={f: f'strand-{slug}/{f}.pdf' for f in 'AB'}, forms={})
@@ -231,7 +237,8 @@ def forms_json(slug, strand, items, images=None):
         secs = []
         for r in SL.rungs(items, slug, f):
             secs.append(dict(grade=r['grade'], title=GNAME[r['grade']], items=[
-                dict(id=it['id'], n=it['item'], ccss=it['ccss'], prompt=it['prompt'], kind=it['kind'], choices=it['choices'],
+                dict(id=it['id'], n=it['item'], ccss=it['ccss'], prompt=it['prompt'], form_prompt=it['gform']['prompt'],
+                     help=it['gform']['help'], kind=it['kind'], choices=it['choices'],
                      answer=it['answer'], accept=it['accept'], read_aloud=it['read_aloud'], picture=it['picture'],
                      image=(images or {}).get(it['id']), source_lesson=it['source_lesson']) for it in r['items']]))
         out['forms'][f] = dict(name=FORM_NAME[f], sections=secs)
@@ -284,7 +291,7 @@ def write_index(done, summary):
     units = {}                                     # strand -> grade -> unit ids (the site links each rung's unit tests)
     for u in U['units']: units.setdefault(u['strand_slug'], {}).setdefault(u['grade'], []).append(u['unit'])
     done = {s_: (old[s_]['strand'], old[s_]['files']) for s_ in order if s_ in old}
-    data['strand_tests'] = dict(layout_by_strand=lay,about='Strand tests (placement), one per strand, Forms A (pre) and B (post), PK4 to Grade 5, 3 items '
+    data['strand_tests'] = dict(layout_by_strand=lay,about='Strand tests (placement), one per strand, Forms A and B (alternate them from unit to unit), PK4 to Grade 5, 3 items '
                                       'per grade. Built by lessons/_kit/render_strand_test.py from lessons/_kit/tests/strand_items.json. units: '
                                       'the Strand Map units of each strand by grade (units.json), for the unit test links on '
                                       'the Intervention strand pages.',

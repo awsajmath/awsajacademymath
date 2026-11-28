@@ -1,5 +1,5 @@
 {
- "about": "Strand test items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer.",
+ "about": "Strand test items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer. Students alternate Form A and Form B from unit to unit. Per item: form_prompt = the Form question title (a Draw / Shade item or a paper sentence frame is a real question with one typed answer); help = the read-aloud line (the Form help text); image = the item picture as a PNG (path from the repository root; null when the item has no picture); answer / accept = the key for the Form question. paper = paths relative to lessons/tests.",
  "strand": "Geometry",
  "slug": "geometry",
  "pass_mark": 2,
@@ -27,7 +27,7 @@
  },
  "forms": {
   "A": {
-   "name": "Form A (pre)",
+   "name": "Form A",
    "sections": [
     {
      "grade": "PK",
@@ -40,6 +40,8 @@
         "K.G.A.2"
        ],
        "prompt": "Choose the shape that is the same.",
+       "form_prompt": "Choose the shape that is the same.",
+       "help": "Look at the shape at the top. Find the shape that is the same. Square, hexagon or circle?",
        "kind": "choice",
        "choices": [
         "square",
@@ -64,6 +66,8 @@
         "K.G.B.4"
        ],
        "prompt": "Count the sides of the triangle.",
+       "form_prompt": "Count the sides of the triangle.",
+       "help": "Look at the triangle. Count its sides. How many sides does it have?",
        "kind": "number",
        "choices": [],
        "answer": "3",
@@ -83,6 +87,8 @@
         "K.G.A.1"
        ],
        "prompt": "Choose where the teddy is.",
+       "form_prompt": "Choose where the teddy is.",
+       "help": "Look at the teddy and the table. Is the teddy on the table, under the table, or next to the table?",
        "kind": "choice",
        "choices": [
         "on the table",
@@ -116,6 +122,8 @@
         "K.G.A.3"
        ],
        "prompt": "Choose the name of this shape.",
+       "form_prompt": "Choose the name of this shape.",
+       "help": "Look at the shape. What is its name? Circle, triangle or square?",
        "kind": "choice",
        "choices": [
         "circle",
@@ -140,6 +148,8 @@
         "K.G.A.3"
        ],
        "prompt": "Choose the solid shape.",
+       "form_prompt": "Choose the solid shape.",
+       "help": "Look at the 2 shapes. Which one is solid, A or B?",
        "kind": "choice",
        "choices": [
         "A",
@@ -164,6 +174,8 @@
         "K.G.A.1"
        ],
        "prompt": "Choose the word: the triangle is ___ the circle.",
+       "form_prompt": "Choose the word: the triangle is ___ the circle.",
+       "help": "Look at the triangle and the circle. Is the triangle above or below the circle?",
        "kind": "choice",
        "choices": [
         "above",
@@ -193,6 +205,8 @@
         "1.G.A.1"
        ],
        "prompt": "Count the sides of the shape.",
+       "form_prompt": "Count the sides of the shape.",
+       "help": "Look at the shape. Count its sides. How many sides?",
        "kind": "number",
        "choices": [],
        "answer": "5",
@@ -212,6 +226,8 @@
         "1.G.A.1"
        ],
        "prompt": "Choose the shape with 6 sides.",
+       "form_prompt": "Choose the shape with 6 sides.",
+       "help": "Look at the 6 shapes. Which shape has 6 sides? Choose its letter.",
        "kind": "choice",
        "choices": [
         "A",
@@ -239,6 +255,8 @@
         "K.G.A.1"
        ],
        "prompt": "Choose the turn the arrow makes.",
+       "form_prompt": "Choose the turn the arrow makes.",
+       "help": "Before, the arrow points left. After, it points up. Is that a quarter turn, a half turn or a full turn?",
        "kind": "choice",
        "choices": [
         "quarter turn",
@@ -270,6 +288,8 @@
         "1.G.A.1"
        ],
        "prompt": "Count the vertices of the shape.",
+       "form_prompt": "Count the vertices of the shape.",
+       "help": "Look at the shape. Count the vertices, the corners. How many vertices?",
        "kind": "number",
        "choices": [],
        "answer": "7",
@@ -289,6 +309,8 @@
         "2.G.A.1"
        ],
        "prompt": "Count the cubes in this shape.",
+       "form_prompt": "Count the cubes in this shape.",
+       "help": "Look at the shape made of cubes. Count the cubes. How many cubes?",
        "kind": "number",
        "choices": [],
        "answer": "9",
@@ -308,6 +330,8 @@
         "2.G.A.1"
        ],
        "prompt": "Choose how the angle compares to a right angle.",
+       "form_prompt": "Choose how the angle compares to a right angle.",
+       "help": "Look at the angle. Use your right angle checker. Is the angle smaller than a right angle, a right angle, or greater than a right angle?",
        "kind": "choice",
        "choices": [
         "smaller than a right angle",
@@ -339,6 +363,8 @@
         "3.G.A.1"
        ],
        "prompt": "Count the right angles in the shape.",
+       "form_prompt": "Count the right angles in the shape.",
+       "help": "Look at the shape. Count the right angles. How many right angles are there?",
        "kind": "number",
        "choices": [],
        "answer": "2",
@@ -358,6 +384,8 @@
         "3.G.A.1"
        ],
        "prompt": "Choose the name of this quadrilateral.",
+       "form_prompt": "Choose the name of this quadrilateral.",
+       "help": "Look at the sides and the angles. Is this shape a square, a rectangle or a rhombus?",
        "kind": "choice",
        "choices": [
         "square",
@@ -381,6 +409,8 @@
         "3.G.A.1"
        ],
        "prompt": "Choose the name of this triangle.",
+       "form_prompt": "Choose the name of this triangle.",
+       "help": "Look at the sides. They are 8 cm, 6 cm and 5 cm. Is this triangle equilateral, isosceles or scalene?",
        "kind": "choice",
        "choices": [
         "equilateral",
@@ -411,6 +441,8 @@
         "4.G.A.1"
        ],
        "prompt": "Choose the type of angle.",
+       "form_prompt": "Choose the type of angle.",
+       "help": "Look at the angle. Is it acute, right or obtuse?",
        "kind": "choice",
        "choices": [
         "acute",
@@ -434,6 +466,8 @@
         "4.MD.C.7"
        ],
        "prompt": "Find the missing angle.",
+       "form_prompt": "Find the missing angle.",
+       "help": "The whole angle is 120 degrees. One part is 45 degrees. How many degrees is the other part?",
        "kind": "measure",
        "choices": [],
        "answer": "75°",
@@ -458,6 +492,8 @@
         "4.G.A.3"
        ],
        "prompt": "Count the lines of symmetry of the rhombus.",
+       "form_prompt": "Count the lines of symmetry of the rhombus.",
+       "help": "Look at the rhombus. How many lines of symmetry does it have?",
        "kind": "number",
        "choices": [],
        "answer": "2",
@@ -484,6 +520,8 @@
         "5.G.B.4"
        ],
        "prompt": "Choose the shape with 2 pairs of parallel sides.",
+       "form_prompt": "Choose the shape with 2 pairs of parallel sides.",
+       "help": "Look at the arrows on the sides. Which shape has 2 pairs of parallel sides, A or B?",
        "kind": "choice",
        "choices": [
         "A",
@@ -509,6 +547,8 @@
         "5.G.B.4"
        ],
        "prompt": "Find the missing angle in the triangle.",
+       "form_prompt": "Find the missing angle in the triangle.",
+       "help": "A triangle has angles of 48 degrees and 72 degrees. How many degrees is the missing angle?",
        "kind": "measure",
        "choices": [],
        "answer": "60°",
@@ -533,6 +573,8 @@
         "5.G.A.2"
        ],
        "prompt": "Write the coordinates of the missing corner of the rectangle.",
+       "form_prompt": "Write the coordinates of the missing corner of the rectangle.",
+       "help": "Three corners of a rectangle are plotted. Find the fourth corner. Write its coordinates.",
        "kind": "text",
        "choices": [],
        "answer": "(1, 4)",
@@ -553,7 +595,7 @@
    ]
   },
   "B": {
-   "name": "Form B (post)",
+   "name": "Form B",
    "sections": [
     {
      "grade": "PK",
@@ -566,6 +608,8 @@
         "K.G.A.2"
        ],
        "prompt": "Choose the shape that is the same.",
+       "form_prompt": "Choose the shape that is the same.",
+       "help": "Look at the shape at the top. Find the shape that is the same. Square, hexagon or circle?",
        "kind": "choice",
        "choices": [
         "square",
@@ -590,6 +634,8 @@
         "K.G.A.2"
        ],
        "prompt": "Count the sides of the turned square.",
+       "form_prompt": "Count the sides of the turned square.",
+       "help": "Look at the 2 squares. One square is turned. Count the sides of the turned square. How many sides?",
        "kind": "number",
        "choices": [],
        "answer": "4",
@@ -609,6 +655,8 @@
         "K.G.A.1"
        ],
        "prompt": "Choose where the teddy is.",
+       "form_prompt": "Choose where the teddy is.",
+       "help": "Look at the teddy and the table. Is the teddy on the table, under the table, or next to the table?",
        "kind": "choice",
        "choices": [
         "on the table",
@@ -642,6 +690,8 @@
         "K.G.A.3"
        ],
        "prompt": "Choose the name of this shape.",
+       "form_prompt": "Choose the name of this shape.",
+       "help": "Look at the shape. It is turned a little. What is its name? Triangle, circle or square?",
        "kind": "choice",
        "choices": [
         "triangle",
@@ -666,6 +716,8 @@
         "K.G.A.3"
        ],
        "prompt": "Choose the flat shape.",
+       "form_prompt": "Choose the flat shape.",
+       "help": "Look at the 2 shapes. Which one is flat, A or B?",
        "kind": "choice",
        "choices": [
         "A",
@@ -690,6 +742,8 @@
         "K.G.A.1"
        ],
        "prompt": "Choose the word: the heart is ___ the star.",
+       "form_prompt": "Choose the word: the heart is ___ the star.",
+       "help": "Look at the star and the heart. Is the heart above or below the star?",
        "kind": "choice",
        "choices": [
         "above",
@@ -719,6 +773,8 @@
         "1.G.A.1"
        ],
        "prompt": "Count the sides of the shape.",
+       "form_prompt": "Count the sides of the shape.",
+       "help": "Look at the shape. Count its sides. How many sides?",
        "kind": "number",
        "choices": [],
        "answer": "6",
@@ -738,6 +794,8 @@
         "1.G.A.1"
        ],
        "prompt": "Choose the shape with 5 sides.",
+       "form_prompt": "Choose the shape with 5 sides.",
+       "help": "Look at the 6 shapes. Which shape has 5 sides? Choose its letter.",
        "kind": "choice",
        "choices": [
         "A",
@@ -767,6 +825,8 @@
         "K.G.A.1"
        ],
        "prompt": "Choose the turn the arrow makes.",
+       "form_prompt": "Choose the turn the arrow makes.",
+       "help": "Before, the arrow points right. After, it points left. Is that a quarter turn, a half turn or a full turn?",
        "kind": "choice",
        "choices": [
         "quarter turn",
@@ -797,6 +857,8 @@
         "1.G.A.1"
        ],
        "prompt": "Count the vertices of the shape.",
+       "form_prompt": "Count the vertices of the shape.",
+       "help": "Look at the shape. Count the vertices, the corners. How many vertices?",
        "kind": "number",
        "choices": [],
        "answer": "8",
@@ -816,6 +878,8 @@
         "2.G.A.1"
        ],
        "prompt": "Count the cubes in this shape.",
+       "form_prompt": "Count the cubes in this shape.",
+       "help": "Look at the shape made of cubes. Count the cubes. How many cubes?",
        "kind": "number",
        "choices": [],
        "answer": "10",
@@ -835,6 +899,8 @@
         "2.G.A.1"
        ],
        "prompt": "Choose how the angle compares to a right angle.",
+       "form_prompt": "Choose how the angle compares to a right angle.",
+       "help": "Look at the angle. Use your right angle checker. Is the angle smaller than a right angle, a right angle, or greater than a right angle?",
        "kind": "choice",
        "choices": [
         "smaller than a right angle",
@@ -866,6 +932,8 @@
         "3.G.A.1"
        ],
        "prompt": "Count the right angles in the shape.",
+       "form_prompt": "Count the right angles in the shape.",
+       "help": "Look at the shape. Count the right angles. How many right angles are there?",
        "kind": "number",
        "choices": [],
        "answer": "4",
@@ -885,6 +953,8 @@
         "3.G.A.1"
        ],
        "prompt": "Choose the name of this quadrilateral.",
+       "form_prompt": "Choose the name of this quadrilateral.",
+       "help": "Look at the sides and the angles. Is this shape a square, a rectangle or a rhombus?",
        "kind": "choice",
        "choices": [
         "square",
@@ -908,6 +978,8 @@
         "3.G.A.1"
        ],
        "prompt": "Choose the name of this triangle.",
+       "form_prompt": "Choose the name of this triangle.",
+       "help": "Look at the sides. They are 9 cm, 6 cm and 4 cm. Is this triangle equilateral, isosceles or scalene?",
        "kind": "choice",
        "choices": [
         "equilateral",
@@ -938,6 +1010,8 @@
         "4.G.A.1"
        ],
        "prompt": "Choose the type of angle.",
+       "form_prompt": "Choose the type of angle.",
+       "help": "Look at the angle. Is it acute, right or obtuse?",
        "kind": "choice",
        "choices": [
         "acute",
@@ -961,6 +1035,8 @@
         "4.MD.C.7"
        ],
        "prompt": "Find the missing angle.",
+       "form_prompt": "Find the missing angle.",
+       "help": "The whole angle is 135 degrees. One part is 50 degrees. How many degrees is the other part?",
        "kind": "measure",
        "choices": [],
        "answer": "85°",
@@ -985,6 +1061,8 @@
         "4.G.A.3"
        ],
        "prompt": "Count the lines of symmetry of the trapezoid.",
+       "form_prompt": "Count the lines of symmetry of the trapezoid.",
+       "help": "Look at the trapezoid. Its 2 slanted sides are the same length. How many lines of symmetry does it have?",
        "kind": "number",
        "choices": [],
        "answer": "1",
@@ -1011,6 +1089,8 @@
         "5.G.B.4"
        ],
        "prompt": "Choose the shape with 2 pairs of parallel sides.",
+       "form_prompt": "Choose the shape with 2 pairs of parallel sides.",
+       "help": "Look at the arrows on the sides. Which shape has 2 pairs of parallel sides, A or B?",
        "kind": "choice",
        "choices": [
         "A",
@@ -1036,6 +1116,8 @@
         "5.G.B.4"
        ],
        "prompt": "Find the missing angle in the triangle.",
+       "form_prompt": "Find the missing angle in the triangle.",
+       "help": "A triangle has angles of 35 degrees and 80 degrees. How many degrees is the missing angle?",
        "kind": "measure",
        "choices": [],
        "answer": "65°",
@@ -1061,6 +1143,8 @@
         "5.G.A.2"
        ],
        "prompt": "Write the coordinates of the missing corner of the rectangle.",
+       "form_prompt": "Write the coordinates of the missing corner of the rectangle.",
+       "help": "Three corners of a rectangle are plotted. Find the fourth corner. Write its coordinates.",
        "kind": "text",
        "choices": [],
        "answer": "(2, 5)",

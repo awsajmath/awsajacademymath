@@ -144,7 +144,8 @@ async function site(b, W, H) {
   });
   const GO = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'];
   ok(sv.rungs.length >= 4 && sv.rungs.every((r, i) => !i || GO.indexOf(r.g) > GO.indexOf(sv.rungs[i - 1].g)), `${L}: rungs by grade, low to high (${sv.rungs.map(r => r.g).join(' ')})`);
-  ok(sv.rungs.every(r => r.steps.every(([n, k], i) => n === i + 1 && (!i || !(k === 'core' && r.steps[i - 1][1] === 'optional')))), `${L}: each rung: steps 1..n, core first then optional`);
+  // steps are in prerequisite order on purpose (a step follows the steps it requires; critical first is NOT required): pathways.json is checked below
+  ok(sv.rungs.every(r => r.steps.every(([n], i) => !i || n > r.steps[i - 1][0])), `${L}: each rung: steps in order (the Critical path view shows a subset of 1..n)`);
   ok(!sv.draft && sv.page === 'lessons/intervention/fractions-decimals-percentages/', `${L}: built from the chains (no draft note) and the ladder's own page (${sv.page})`);
   const missing = sv.links.filter(h => !fs.existsSync(path.join(ROOT, h.split('#')[0], 'index.html')));
   ok(sv.links.length > 10 && !missing.length, `${L}: every strand lesson link is a real lesson (${sv.links.length}, missing ${missing.slice(0, 3).join(', ')})`);
@@ -155,13 +156,15 @@ async function site(b, W, H) {
   const bad = [];
   pw.strands.forEach(s => s.rungs.forEach((r, ri) => {
     if (ri && GO.indexOf(r.grade) <= GO.indexOf(s.rungs[ri - 1].grade)) bad.push(s.id + ' rung order ' + r.grade);
+    const at = {}; r.steps.forEach((st, i) => { at[st.step] = i; });
     r.steps.forEach((st, i) => {
       if (st.level !== i + 1) bad.push(s.id + ' level ' + st.level);
-      if (i && st.kind === 'core' && r.steps[i - 1].kind === 'optional') bad.push(s.id + ' core after optional ' + st.ccss);
+      // prerequisite order (build_pathways.py, on purpose): every step it requires on this rung comes before it
+      (st.requires || []).forEach(q => { if (q in at && at[q] > i) bad.push(s.id + ' ' + st.step + ' before its prerequisite ' + q); });
       st.lessons.forEach(id => { if (!ix[id]) { if (st.built !== false) bad.push('no lesson ' + id); } else if (ix[id].grade !== r.grade) bad.push('other grade ' + id); });
     });
   }));
-  ok(!bad.length, `${L}: pathways.json rungs in order with real lessons of their grade (${bad.slice(0, 4).join(', ')})`);
+  ok(!bad.length, `${L}: pathways.json rungs in order, steps in prerequisite order, real lessons of their grade (${bad.slice(0, 4).join(', ')})`);
   ok(await p.evaluate(() => { const t = document.querySelector('#maLessons').innerText; return !/\u2014/.test(t) && !/\bTA\b|teaching assistant/i.test(t); }), `${L}: wording in the lesson navigation: no em dashes, no "TA"`);
   await inv(p, `${L} strand`);
   await shot(p, `site-strand-fractions-${W}`);

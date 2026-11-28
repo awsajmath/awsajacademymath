@@ -1,5 +1,5 @@
 {
- "about": "Strand test items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer.",
+ "about": "Strand test items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer. Students alternate Form A and Form B from unit to unit. Per item: form_prompt = the Form question title (a Draw / Shade item or a paper sentence frame is a real question with one typed answer); help = the read-aloud line (the Form help text); image = the item picture as a PNG (path from the repository root; null when the item has no picture); answer / accept = the key for the Form question. paper = paths relative to lessons/tests.",
  "strand": "Statistics and Data",
  "slug": "statistics-data",
  "pass_mark": 2,
@@ -27,7 +27,7 @@
  },
  "forms": {
   "A": {
-   "name": "Form A (pre)",
+   "name": "Form A",
    "sections": [
     {
      "grade": "PK",
@@ -40,6 +40,8 @@
         "K.MD.B.3"
        ],
        "prompt": "Choose the one that matches.",
+       "form_prompt": "Choose the one that matches.",
+       "help": "Look at the red apple on top. Choose the one that is the same. Red ball, red apple or green apple?",
        "kind": "choice",
        "choices": [
         "red ball",
@@ -64,6 +66,8 @@
         "K.MD.B.3"
        ],
        "prompt": "Choose the one that is not a fruit.",
+       "form_prompt": "Choose the one that is not a fruit.",
+       "help": "Look at the pictures. Which one is not a fruit? Pear, car, apple or orange?",
        "kind": "choice",
        "choices": [
         "pear",
@@ -89,6 +93,8 @@
         "K.CC.C.6"
        ],
        "prompt": "Choose the set with more.",
+       "form_prompt": "Choose the set with more.",
+       "help": "Look at the balls and the beanbags. Which set has more? Balls or beanbags?",
        "kind": "choice",
        "choices": [
         "balls",
@@ -118,6 +124,8 @@
         "K.MD.B.3"
        ],
        "prompt": "Choose how the cubes are sorted.",
+       "form_prompt": "Choose how the cubes are sorted.",
+       "help": "Look at the cubes and the two hoops. How are the cubes sorted? By color or by shape?",
        "kind": "choice",
        "choices": [
         "by color",
@@ -141,6 +149,8 @@
         "K.CC.B.5"
        ],
        "prompt": "Count only the red cubes.",
+       "form_prompt": "Count only the red cubes.",
+       "help": "Look at the cubes. Count only the red cubes. How many red cubes are there?",
        "kind": "number",
        "choices": [],
        "answer": "6",
@@ -162,6 +172,8 @@
         "K.CC.C.6"
        ],
        "prompt": "Choose the box with more balls.",
+       "form_prompt": "Choose the box with more balls.",
+       "help": "Look at box A and box B. Count the balls. Which box has more balls? A or B?",
        "kind": "choice",
        "choices": [
         "A",
@@ -191,6 +203,8 @@
         "1.MD.C.4"
        ],
        "prompt": "Count the circles.",
+       "form_prompt": "Count the circles.",
+       "help": "Look at the shapes. Count only the circles. How many circles are there?",
        "kind": "number",
        "choices": [],
        "answer": "6",
@@ -211,6 +225,8 @@
         "1.MD.C.4"
        ],
        "prompt": "Write the total for apple.",
+       "form_prompt": "Write the total for apple.",
+       "help": "Look at the tally chart. Count the tally marks for apple. What is the total?",
        "kind": "number",
        "choices": [],
        "answer": "8",
@@ -230,6 +246,8 @@
         "1.MD.C.4"
        ],
        "prompt": "Find how many more children chose cats than dogs.",
+       "form_prompt": "Find how many more children chose cats than dogs.",
+       "help": "Look at the block diagram. How many more children chose cats than dogs?",
        "kind": "number",
        "choices": [],
        "answer": "3",
@@ -257,6 +275,8 @@
         "1.MD.C.4"
        ],
        "prompt": "Write the number the tally marks show.",
+       "form_prompt": "Write the number the tally marks show.",
+       "help": "Look at the tally marks. Each group is 5. What number do the tally marks show?",
        "kind": "number",
        "choices": [],
        "answer": "17",
@@ -276,6 +296,8 @@
         "2.MD.D.10"
        ],
        "prompt": "Find how many books Omar read.",
+       "form_prompt": "Find how many books Omar read.",
+       "help": "Look at the bar chart. The numbers go up in 2s. How many books did Omar read?",
        "kind": "number",
        "choices": [],
        "answer": "11",
@@ -296,6 +318,8 @@
         "2.MD.D.10"
        ],
        "prompt": "Find how many children chose Swim.",
+       "form_prompt": "Find how many children chose Swim.",
+       "help": "Look at the table. How many children chose Swim? Add the boys and the girls.",
        "kind": "number",
        "choices": [],
        "answer": "14",
@@ -322,6 +346,8 @@
         "3.MD.B.3"
        ],
        "prompt": "Read the bar.",
+       "form_prompt": "Read the bar.",
+       "help": "Look at the bar. The numbers go up in 2s. What number does the bar reach?",
        "kind": "number",
        "choices": [],
        "answer": "10",
@@ -341,6 +367,8 @@
         "3.MD.B.3"
        ],
        "prompt": "Find how many books Sara read.",
+       "form_prompt": "Find how many books Sara read.",
+       "help": "Look at the picture graph and the key. One circle means 2 books. Half a circle means 1 book. How many books did Sara read?",
        "kind": "number",
        "choices": [],
        "answer": "11",
@@ -361,6 +389,8 @@
         "3.MD.B.3"
        ],
        "prompt": "Find how many more children chose banana than orange.",
+       "form_prompt": "Find how many more children chose banana than orange.",
+       "help": "Look at the bar chart. Each line is 2. How many more children chose banana than orange?",
        "kind": "number",
        "choices": [],
        "answer": "11",
@@ -388,6 +418,8 @@
         "4.OA.A.3"
        ],
        "prompt": "Find how many blue pencils there are.",
+       "form_prompt": "Find how many blue pencils there are.",
+       "help": "Look at the table. Find the Pencils row and the Blue column. How many blue pencils are there?",
        "kind": "number",
        "choices": [],
        "answer": "13",
@@ -409,6 +441,8 @@
         "4.OA.A.3"
        ],
        "prompt": "Find the cost of 3 sandwiches and 2 juices.",
+       "form_prompt": "Find the cost of 3 sandwiches and 2 juices.",
+       "help": "Look at the price table. A sandwich costs 8 riyals. A juice costs 5 riyals. What is the cost of 3 sandwiches and 2 juices?",
        "kind": "money",
        "choices": [],
        "answer": "QR 34",
@@ -435,6 +469,8 @@
         "4.MD.A.2"
        ],
        "prompt": "Find how long the 07:45 train takes from Al Bahar to City Center.",
+       "form_prompt": "Find how long the 07:45 train takes from Al Bahar to City Center.",
+       "help": "Look at the timetable. Read down the 07:45 column. The train leaves Al Bahar at 07:45 and gets to City Center at 09:20. How long does the trip take?",
        "kind": "time",
        "choices": [],
        "answer": "1 hour 35 minutes",
@@ -467,6 +503,8 @@
         "5.G.A.2"
        ],
        "prompt": "Write the coordinates of P.",
+       "form_prompt": "Write the coordinates of P.",
+       "help": "Look at the grid. Find point P. Go across first, then up. What are the coordinates of P?",
        "kind": "text",
        "choices": [],
        "answer": "(4, 3)",
@@ -489,6 +527,8 @@
         "5.G.A.2"
        ],
        "prompt": "Find how much the plant grew from week 2 to week 5.",
+       "form_prompt": "Find how much the plant grew from week 2 to week 5.",
+       "help": "Look at the line graph. Find the height at week 2 and at week 5. How much did the plant grow?",
        "kind": "measure",
        "choices": [],
        "answer": "9 cm",
@@ -512,6 +552,8 @@
         "5.MD.B.2"
        ],
        "prompt": "Find the mean of 8, 3 and 7.",
+       "form_prompt": "Find the mean of 8, 3 and 7.",
+       "help": "Look at the cube towers. Level the towers, or add and share. What is the mean of 8, 3 and 7?",
        "kind": "number",
        "choices": [],
        "answer": "6",
@@ -529,7 +571,7 @@
    ]
   },
   "B": {
-   "name": "Form B (post)",
+   "name": "Form B",
    "sections": [
     {
      "grade": "PK",
@@ -542,6 +584,8 @@
         "K.MD.B.3"
        ],
        "prompt": "Choose the one that matches.",
+       "form_prompt": "Choose the one that matches.",
+       "help": "Look at the duck on top. Choose the one that is the same. Flower, fish or duck?",
        "kind": "choice",
        "choices": [
         "flower",
@@ -566,6 +610,8 @@
         "K.MD.B.3"
        ],
        "prompt": "Choose the one that is not a duck.",
+       "form_prompt": "Choose the one that is not a duck.",
+       "help": "Look at the pictures. Which one is not a duck? Duck or ball?",
        "kind": "choice",
        "choices": [
         "duck",
@@ -589,6 +635,8 @@
         "K.CC.C.6"
        ],
        "prompt": "Choose the set with more.",
+       "form_prompt": "Choose the set with more.",
+       "help": "Look at the mugs and the spoons. Which set has more? Mugs or spoons?",
        "kind": "choice",
        "choices": [
         "mugs",
@@ -618,6 +666,8 @@
         "K.MD.B.3"
        ],
        "prompt": "Choose how the balls are sorted.",
+       "form_prompt": "Choose how the balls are sorted.",
+       "help": "Look at the two hoops. How are the balls sorted? By color or by size?",
        "kind": "choice",
        "choices": [
         "by color",
@@ -641,6 +691,8 @@
         "K.CC.B.5"
        ],
        "prompt": "Count only the yellow cubes.",
+       "form_prompt": "Count only the yellow cubes.",
+       "help": "Look at the cubes. Count only the yellow cubes. How many yellow cubes are there?",
        "kind": "number",
        "choices": [],
        "answer": "7",
@@ -662,6 +714,8 @@
         "K.CC.C.6"
        ],
        "prompt": "Choose the box with more stars.",
+       "form_prompt": "Choose the box with more stars.",
+       "help": "Look at box A and box B. Count the stars. Which box has more stars? A or B?",
        "kind": "choice",
        "choices": [
         "A",
@@ -691,6 +745,8 @@
         "1.MD.C.4"
        ],
        "prompt": "Count the circles.",
+       "form_prompt": "Count the circles.",
+       "help": "Look at the shapes. Count only the circles. How many circles are there?",
        "kind": "number",
        "choices": [],
        "answer": "8",
@@ -711,6 +767,8 @@
         "1.MD.C.4"
        ],
        "prompt": "Write the total for red.",
+       "form_prompt": "Write the total for red.",
+       "help": "Look at the tally chart. Count the tally marks for red. What is the total?",
        "kind": "number",
        "choices": [],
        "answer": "12",
@@ -730,6 +788,8 @@
         "1.MD.C.4"
        ],
        "prompt": "Find how many more like yellow than red.",
+       "form_prompt": "Find how many more like yellow than red.",
+       "help": "Look at the block diagram. How many more children like yellow than red?",
        "kind": "number",
        "choices": [],
        "answer": "5",
@@ -757,6 +817,8 @@
         "1.MD.C.4"
        ],
        "prompt": "Write the number the tally marks show.",
+       "form_prompt": "Write the number the tally marks show.",
+       "help": "Look at the tally marks. Each group is 5. What number do the tally marks show?",
        "kind": "number",
        "choices": [],
        "answer": "14",
@@ -776,6 +838,8 @@
         "2.MD.D.10"
        ],
        "prompt": "Find how many books Ali read.",
+       "form_prompt": "Find how many books Ali read.",
+       "help": "Look at the bar chart. The numbers go up in 2s. How many books did Ali read?",
        "kind": "number",
        "choices": [],
        "answer": "7",
@@ -796,6 +860,8 @@
         "2.MD.D.10"
        ],
        "prompt": "Find the total for Apple.",
+       "form_prompt": "Find the total for Apple.",
+       "help": "Look at the table. Add Class 1 and Class 2 for Apple. What is the total?",
        "kind": "number",
        "choices": [],
        "answer": "15",
@@ -822,6 +888,8 @@
         "3.MD.B.3"
        ],
        "prompt": "Read the bar.",
+       "form_prompt": "Read the bar.",
+       "help": "Look at the bar. The numbers go up in 2s. What number does the bar reach?",
        "kind": "number",
        "choices": [],
        "answer": "8",
@@ -841,6 +909,8 @@
         "3.MD.B.3"
        ],
        "prompt": "Find how many children chose apples.",
+       "form_prompt": "Find how many children chose apples.",
+       "help": "Look at the picture graph and the key. One circle means 2 children. Half a circle means 1 child. How many children chose apples?",
        "kind": "number",
        "choices": [],
        "answer": "5",
@@ -861,6 +931,8 @@
         "3.MD.B.3"
        ],
        "prompt": "Find how many more votes Green got than Yellow.",
+       "form_prompt": "Find how many more votes Green got than Yellow.",
+       "help": "Look at the bar chart. Each line is 2. How many more votes did Green get than Yellow?",
        "kind": "number",
        "choices": [],
        "answer": "7",
@@ -888,6 +960,8 @@
         "4.OA.A.3"
        ],
        "prompt": "Find how many red pencils there are.",
+       "form_prompt": "Find how many red pencils there are.",
+       "help": "Look at the table. Find the Pencils row and the Red column. How many red pencils are there?",
        "kind": "number",
        "choices": [],
        "answer": "8",
@@ -909,6 +983,8 @@
         "4.OA.A.3"
        ],
        "prompt": "Find the cost of 2 sandwiches and 3 fruit cups.",
+       "form_prompt": "Find the cost of 2 sandwiches and 3 fruit cups.",
+       "help": "Look at the price table. A sandwich costs 7 riyals. A fruit cup costs 6 riyals. What is the cost of 2 sandwiches and 3 fruit cups?",
        "kind": "money",
        "choices": [],
        "answer": "QR 32",
@@ -935,6 +1011,8 @@
         "4.MD.A.2"
        ],
        "prompt": "Find how long the 09:50 train takes from Al Bahar to City Center.",
+       "form_prompt": "Find how long the 09:50 train takes from Al Bahar to City Center.",
+       "help": "Look at the timetable. Read down the 09:50 column. The train leaves Al Bahar at 09:50 and gets to City Center at 11:15. How long does the trip take?",
        "kind": "time",
        "choices": [],
        "answer": "1 hour 25 minutes",
@@ -967,6 +1045,8 @@
         "5.G.A.2"
        ],
        "prompt": "Write the coordinates of P.",
+       "form_prompt": "Write the coordinates of P.",
+       "help": "Look at the grid. Find point P. Go across first, then up. What are the coordinates of P?",
        "kind": "text",
        "choices": [],
        "answer": "(5, 4)",
@@ -989,6 +1069,8 @@
         "5.G.A.2"
        ],
        "prompt": "Find how much the plant grew from week 1 to week 4.",
+       "form_prompt": "Find how much the plant grew from week 1 to week 4.",
+       "help": "Look at the line graph. Find the height at week 1 and at week 4. How much did the plant grow?",
        "kind": "measure",
        "choices": [],
        "answer": "7 cm",
@@ -1012,6 +1094,8 @@
         "5.MD.B.2"
        ],
        "prompt": "Find the mean of 5, 9 and 7.",
+       "form_prompt": "Find the mean of 5, 9 and 7.",
+       "help": "Look at the cube towers. Level the towers, or add and share. What is the mean of 5, 9 and 7?",
        "kind": "number",
        "choices": [],
        "answer": "7",

@@ -1,5 +1,5 @@
 {
- "about": "Strand test items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer.",
+ "about": "Strand test items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer. Students alternate Form A and Form B from unit to unit. Per item: form_prompt = the Form question title (a Draw / Shade item or a paper sentence frame is a real question with one typed answer); help = the read-aloud line (the Form help text); image = the item picture as a PNG (path from the repository root; null when the item has no picture); answer / accept = the key for the Form question. paper = paths relative to lessons/tests.",
  "strand": "Measurement",
  "slug": "measurement",
  "pass_mark": 2,
@@ -27,7 +27,7 @@
  },
  "forms": {
   "A": {
-   "name": "Form A (pre)",
+   "name": "Form A",
    "sections": [
     {
      "grade": "PK",
@@ -40,6 +40,8 @@
         "K.MD.A.2"
        ],
        "prompt": "Choose the bigger ball.",
+       "form_prompt": "Choose the bigger ball.",
+       "help": "Look at the balls. Which ball is bigger? A or B?",
        "kind": "choice",
        "choices": [
         "A",
@@ -62,6 +64,8 @@
         "K.MD.A.2"
        ],
        "prompt": "Choose the heavier fruit.",
+       "form_prompt": "Choose the heavier fruit.",
+       "help": "Look at the balance. Which is heavier, the strawberry or the melon?",
        "kind": "choice",
        "choices": [
         "Strawberry",
@@ -84,6 +88,8 @@
         "K.MD.A.2"
        ],
        "prompt": "Choose the longest ribbon.",
+       "form_prompt": "Choose the longest ribbon.",
+       "help": "Look at the ribbons. They start at the same line. Which ribbon is the longest? A, B or C?",
        "kind": "choice",
        "choices": [
         "A",
@@ -113,6 +119,8 @@
         "K.MD.A.2"
        ],
        "prompt": "How many cubes balance the apple?",
+       "form_prompt": "How many cubes balance the apple?",
+       "help": "The apple and the cubes balance. How many cubes balance the apple?",
        "kind": "measure",
        "choices": [],
        "answer": "4",
@@ -136,6 +144,8 @@
         "K.MD.A.2"
        ],
        "prompt": "Choose the longer cube train.",
+       "form_prompt": "Choose the longer cube train.",
+       "help": "Both trains start at the line. Which train is longer, A or B?",
        "kind": "choice",
        "choices": [
         "A",
@@ -158,6 +168,8 @@
         "K.MD.A.2"
        ],
        "prompt": "Circle the container with the greater capacity.",
+       "form_prompt": "Choose the container with the greater capacity.",
+       "help": "Look at A and B. Count the cups each one holds. Circle the container with the greater capacity.",
        "kind": "choice",
        "choices": [
         "A",
@@ -188,6 +200,8 @@
         "1.MD.A.2"
        ],
        "prompt": "How long is the crayon?",
+       "form_prompt": "How long is the crayon?",
+       "help": "Look at the ruler. How long is the crayon in centimeters?",
        "kind": "measure",
        "choices": [],
        "answer": "9 cm",
@@ -211,6 +225,8 @@
         "1.MD.B.3"
        ],
        "prompt": "Write the time on the clock.",
+       "form_prompt": "Write the time on the clock.",
+       "help": "Look at the clock. What time is it?",
        "kind": "time",
        "choices": [],
        "answer": "4:30",
@@ -233,6 +249,8 @@
         "1.MD.A.1"
        ],
        "prompt": "Order the towers, starting with the tallest.",
+       "form_prompt": "Order the towers, starting with the tallest.",
+       "help": "Look at towers A, B and C. Write the letters in order. Start with the tallest.",
        "kind": "text",
        "choices": [],
        "answer": "B, C, A",
@@ -263,6 +281,8 @@
         "2.MD.A.1"
        ],
        "prompt": "Measure the crayon to the nearest centimeter.",
+       "form_prompt": "Measure the crayon to the nearest centimeter.",
+       "help": "The crayon starts at 0. Which centimeter mark is the end closest to?",
        "kind": "measure",
        "choices": [],
        "answer": "6 cm",
@@ -288,6 +308,8 @@
         "2.MD.B.5"
        ],
        "prompt": "How many cm longer is the red ribbon than the blue ribbon?",
+       "form_prompt": "How many cm longer is the red ribbon than the blue ribbon?",
+       "help": "The red ribbon is 63 centimeters. The blue ribbon is 38 centimeters. How many centimeters longer is the red ribbon?",
        "kind": "measure",
        "choices": [],
        "answer": "25 cm",
@@ -313,6 +335,8 @@
         "2.MD.C.8"
        ],
        "prompt": "How much money is there?",
+       "form_prompt": "How much money is there?",
+       "help": "Here are 2 notes and 3 coins. How much money is there altogether, in riyals and dirhams?",
        "kind": "money",
        "choices": [],
        "answer": "6 QR 85 dh",
@@ -344,6 +368,8 @@
         "3.MD.A.1"
        ],
        "prompt": "Write the time on the clock.",
+       "form_prompt": "Write the time on the clock.",
+       "help": "Look at the clock. What time is it?",
        "kind": "time",
        "choices": [],
        "answer": "8:35",
@@ -367,6 +393,8 @@
         "3.MD.A.1"
        ],
        "prompt": "Find the time 35 minutes after 2:45 p.m.",
+       "form_prompt": "Find the time 35 minutes after 2:45 p.m.",
+       "help": "It is 2:45 in the afternoon. What time is it 35 minutes later?",
        "kind": "time",
        "choices": [],
        "answer": "3:20 p.m.",
@@ -392,6 +420,8 @@
         "3.MD.D.8"
        ],
        "prompt": "Find the perimeter of the rectangle.",
+       "form_prompt": "Find the perimeter of the rectangle.",
+       "help": "The rectangle is 8 centimeters long and 5 centimeters wide. What is the perimeter?",
        "kind": "measure",
        "choices": [],
        "answer": "26 cm",
@@ -423,6 +453,8 @@
         "4.MD.A.3"
        ],
        "prompt": "Find the area of the shaded rectangle.",
+       "form_prompt": "Find the area of the shaded rectangle.",
+       "help": "Each square is 1 square centimeter. What is the area of the shaded rectangle?",
        "kind": "measure",
        "choices": [],
        "answer": "20 cm²",
@@ -451,6 +483,8 @@
         "4.MD.A.1"
        ],
        "prompt": "Convert 3 kg 450 g to grams.",
+       "form_prompt": "Convert 3 kg 450 g to grams.",
+       "help": "1 kilogram is 1,000 grams. Write 3 kilograms 450 grams in grams.",
        "kind": "measure",
        "choices": [],
        "answer": "3,450 g",
@@ -478,6 +512,8 @@
         "4.MD.A.3"
        ],
        "prompt": "Find the area of the shape.",
+       "form_prompt": "Find the area of the shape.",
+       "help": "The dashed line splits the shape into rectangle A and rectangle B. What is the area of the whole shape?",
        "kind": "measure",
        "choices": [],
        "answer": "39 cm²",
@@ -513,6 +549,8 @@
         "5.MD.C.4"
        ],
        "prompt": "Count the cubes in the prism.",
+       "form_prompt": "Count the cubes in the prism.",
+       "help": "Look at the prism and its layers. How many cubes make the prism?",
        "kind": "number",
        "choices": [],
        "answer": "16",
@@ -540,6 +578,8 @@
         "5.MD.C.5.B"
        ],
        "prompt": "Find the volume of the prism.",
+       "form_prompt": "Find the volume of the prism.",
+       "help": "The prism is 7 centimeters long, 2 centimeters wide and 3 centimeters high. What is the volume?",
        "kind": "measure",
        "choices": [],
        "answer": "42 cm³",
@@ -567,6 +607,8 @@
         "5.MD.A.1"
        ],
        "prompt": "Convert 3,600 m to kilometers.",
+       "form_prompt": "Convert 3,600 m to kilometers.",
+       "help": "1 kilometer is 1,000 meters. Write 3,600 meters in kilometers.",
        "kind": "measure",
        "choices": [],
        "answer": "3.6 km",
@@ -590,7 +632,7 @@
    ]
   },
   "B": {
-   "name": "Form B (post)",
+   "name": "Form B",
    "sections": [
     {
      "grade": "PK",
@@ -603,6 +645,8 @@
         "K.MD.A.2"
        ],
        "prompt": "Choose the smaller camel.",
+       "form_prompt": "Choose the smaller camel.",
+       "help": "Look at the camels. Which camel is smaller? A or B?",
        "kind": "choice",
        "choices": [
         "A",
@@ -625,6 +669,8 @@
         "K.MD.A.2"
        ],
        "prompt": "Choose the lighter one.",
+       "form_prompt": "Choose the lighter one.",
+       "help": "Look at the balance. Which is lighter, the feather or the book?",
        "kind": "choice",
        "choices": [
         "Feather",
@@ -647,6 +693,8 @@
         "K.MD.A.2"
        ],
        "prompt": "Choose the tallest tower.",
+       "form_prompt": "Choose the tallest tower.",
+       "help": "Look at the towers. Which tower is the tallest? A, B or C?",
        "kind": "choice",
        "choices": [
         "A",
@@ -676,6 +724,8 @@
         "K.MD.A.2"
        ],
        "prompt": "How many cubes balance the car?",
+       "form_prompt": "How many cubes balance the car?",
+       "help": "The car and the cubes balance. How many cubes balance the car?",
        "kind": "measure",
        "choices": [],
        "answer": "9",
@@ -699,6 +749,8 @@
         "K.MD.A.2"
        ],
        "prompt": "Choose the longer cube train.",
+       "form_prompt": "Choose the longer cube train.",
+       "help": "Both trains start at the line. Which train is longer, A or B?",
        "kind": "choice",
        "choices": [
         "A",
@@ -721,6 +773,8 @@
         "K.MD.A.2"
        ],
        "prompt": "Circle the container with the greater capacity.",
+       "form_prompt": "Choose the container with the greater capacity.",
+       "help": "Look at A and B. Count the cups each one holds. Circle the container with the greater capacity.",
        "kind": "choice",
        "choices": [
         "A",
@@ -751,6 +805,8 @@
         "1.MD.A.2"
        ],
        "prompt": "How long is the crayon?",
+       "form_prompt": "How long is the crayon?",
+       "help": "Look at the ruler. How long is the crayon in centimeters?",
        "kind": "measure",
        "choices": [],
        "answer": "8 cm",
@@ -774,6 +830,8 @@
         "1.MD.B.3"
        ],
        "prompt": "Write the time on the clock.",
+       "form_prompt": "Write the time on the clock.",
+       "help": "Look at the clock. What time is it?",
        "kind": "time",
        "choices": [],
        "answer": "7:30",
@@ -796,6 +854,8 @@
         "1.MD.A.1"
        ],
        "prompt": "Order the towers, starting with the tallest.",
+       "form_prompt": "Order the towers, starting with the tallest.",
+       "help": "Look at towers A, B and C. Write the letters in order. Start with the tallest.",
        "kind": "text",
        "choices": [],
        "answer": "A, C, B",
@@ -826,6 +886,8 @@
         "2.MD.A.1"
        ],
        "prompt": "Measure the crayon to the nearest centimeter.",
+       "form_prompt": "Measure the crayon to the nearest centimeter.",
+       "help": "The crayon starts at 0. Which centimeter mark is the end closest to?",
        "kind": "measure",
        "choices": [],
        "answer": "8 cm",
@@ -851,6 +913,8 @@
         "2.MD.B.5"
        ],
        "prompt": "How many cm shorter is Hamad's ribbon than Mariam's ribbon?",
+       "form_prompt": "How many cm shorter is Hamad's ribbon than Mariam's ribbon?",
+       "help": "Hamad's ribbon is 45 centimeters. Mariam's ribbon is 82 centimeters. How many centimeters shorter is Hamad's ribbon?",
        "kind": "measure",
        "choices": [],
        "answer": "37 cm",
@@ -876,6 +940,8 @@
         "2.MD.C.8"
        ],
        "prompt": "How much money is there?",
+       "form_prompt": "How much money is there?",
+       "help": "Here are 3 notes and 3 coins. How much money is there altogether, in riyals and dirhams?",
        "kind": "money",
        "choices": [],
        "answer": "12 QR 55 dh",
@@ -907,6 +973,8 @@
         "3.MD.A.1"
        ],
        "prompt": "Write the time on the clock.",
+       "form_prompt": "Write the time on the clock.",
+       "help": "Look at the clock. What time is it?",
        "kind": "time",
        "choices": [],
        "answer": "11:50",
@@ -929,6 +997,8 @@
         "3.MD.A.1"
        ],
        "prompt": "Find the time 40 minutes after 4:35 p.m.",
+       "form_prompt": "Find the time 40 minutes after 4:35 p.m.",
+       "help": "It is 4:35 in the afternoon. What time is it 40 minutes later?",
        "kind": "time",
        "choices": [],
        "answer": "5:15 p.m.",
@@ -954,6 +1024,8 @@
         "3.MD.D.8"
        ],
        "prompt": "Find the perimeter of the rectangle.",
+       "form_prompt": "Find the perimeter of the rectangle.",
+       "help": "The rectangle is 12 centimeters long and 5 centimeters wide. What is the perimeter?",
        "kind": "measure",
        "choices": [],
        "answer": "34 cm",
@@ -985,6 +1057,8 @@
         "4.MD.A.3"
        ],
        "prompt": "Find the area of the shaded rectangle.",
+       "form_prompt": "Find the area of the shaded rectangle.",
+       "help": "Each square is 1 square centimeter. What is the area of the shaded rectangle?",
        "kind": "measure",
        "choices": [],
        "answer": "21 cm²",
@@ -1014,6 +1088,8 @@
         "4.MD.A.1"
        ],
        "prompt": "Convert 2 L 650 mL to milliliters.",
+       "form_prompt": "Convert 2 L 650 mL to milliliters.",
+       "help": "1 liter is 1,000 milliliters. Write 2 liters 650 milliliters in milliliters.",
        "kind": "measure",
        "choices": [],
        "answer": "2,650 mL",
@@ -1043,6 +1119,8 @@
         "4.MD.A.3"
        ],
        "prompt": "Find the area of the shape.",
+       "form_prompt": "Find the area of the shape.",
+       "help": "The dashed line splits the shape into rectangle A and rectangle B. What is the area of the whole shape?",
        "kind": "measure",
        "choices": [],
        "answer": "44 cm²",
@@ -1078,6 +1156,8 @@
         "5.MD.C.4"
        ],
        "prompt": "Count the cubes in the prism.",
+       "form_prompt": "Count the cubes in the prism.",
+       "help": "Look at the prism and its layers. How many cubes make the prism?",
        "kind": "number",
        "choices": [],
        "answer": "24",
@@ -1105,6 +1185,8 @@
         "5.MD.C.5.B"
        ],
        "prompt": "Find the volume of the prism.",
+       "form_prompt": "Find the volume of the prism.",
+       "help": "The prism is 6 meters long, 2 meters wide and 4 meters high. What is the volume?",
        "kind": "measure",
        "choices": [],
        "answer": "48 m³",
@@ -1132,6 +1214,8 @@
         "5.MD.A.1"
        ],
        "prompt": "Convert 5,200 m to kilometers.",
+       "form_prompt": "Convert 5,200 m to kilometers.",
+       "help": "1 kilometer is 1,000 meters. Write 5,200 meters in kilometers.",
        "kind": "measure",
        "choices": [],
        "answer": "5.2 km",

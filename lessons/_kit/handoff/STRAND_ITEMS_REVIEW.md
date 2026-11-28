@@ -27,6 +27,36 @@ WARN by rule: answer 40, ccss 84, parallel 7. The answer WARNs are the no-number
 - Large SPED format kept; 7 pages per form is fine (students stop early).
 - 3 questions per grade from PK4, pass 2 of 3, stop after a failed grade.
 
+## Curriculum lead decisions, second round (28 Nov, applied)
+
+1. **Forms A and B alternate unit by unit.** Booklets and keys say "Form A" / "Form B" (no "pre" / "post"). The key's first paragraph and the site's "When to give the assessments" panels say: give the strand test on Day 1 of each unit, and alternate Form A and Form B from unit to unit.
+2. **8 pages kept** for Fractions, Decimals and Percentages and for Statistics and Data (readable charts).
+3. **One answer place, below the picture.** No blank answer box inside a lesson picture: the unknown is part of the model, shown as "?" (number tracks, part-whole, bar model whole, the two-step chain, the number line, the fraction bar label, the time line end, the tally and two-way table totals), or the answer row of a written method is left as plain columns (column addition and subtraction, short multiplication, short division without the "r" box, the long multiplication grid, the place value shift chart). The pictures with a box to write in (halving, "I shade ___ more", symmetry) lost the box. Keys unchanged: the answer is written in the box under the picture. Items whose prompt named "the empty box" now say "the missing number" / "the question mark" (CPV G1 item 1, FDP G3 item 3, A and B). Pictures the packer then drew too small have a minimum height (render `minh`): MDO G1 items 2 and 3, G4 items 2 and 3, G5 items 1 and 2; ADD G2 items 2 and 3, G3 item 2, G4 item 2. Pages now: CPV 6, ADD 6, MDO 7, FDP 8, MEA 7, GEO 7, STA 8.
+4. **Google Form questions.** Each item in a strand's `items.json` has `form_prompt` (the Form question title) and `help` (the read-aloud line). A "Draw" / "Shade" / "Use" prompt or a paper sentence frame is rephrased as a real question with one typed answer that tests the same skill with the item's own numbers (table below; checked by hand: the answer key in `items.json` is the answer to the rephrased question, and it equals the paper key in every case). A "Circle" prompt on a choice item reads "Choose" on the Form. The paper keeps the drawing and the frame.
+
+| Item | Paper prompt | Form question (`form_prompt`) | Key |
+|---|---|---|---|
+| MDO-PK-A2 | Share 6 cookies between 2 plates. | There are 6 cookies and 2 plates. How many cookies go on each plate? | 3 |
+| MDO-PK-B2 | Share 4 strawberries between 2 children. | There are 4 strawberries and 2 children. How many strawberries does each child get? | 2 |
+| MDO-K-A3 | Draw the same on the empty ten frame to make double 6. | There are 6 counters. How many counters will there be after you draw 6 more? | 12 |
+| MDO-K-B3 | Draw the same on the empty ten frame to make double 3. | There are 3 counters. How many counters will there be after you draw 3 more? | 6 |
+| MDO-G2-A3 | Use the ten frames to find 13 × 10. | Each counter is worth 10. There are 13 counters. What is 13 × 10? | 130 |
+| MDO-G2-B3 | Use the ten frames to find 21 × 10. | Each counter is worth 10. There are 21 counters. What is 21 × 10? | 210 |
+| ADD-K-A3 | Draw the jumps back to find 8 − 6. | Start at 8 on the number line. Jump back 6. What number do you land on? | 2 |
+| ADD-K-B3 | Draw the jumps back to find 9 − 6. | Start at 9 on the number line. Jump back 6. What number do you land on? | 3 |
+| ADD-G1-A2 | Use base 10 to find 39 + 25. | The picture shows 39 and 25 in tens and ones. What is 39 + 25? | 64 |
+| ADD-G1-B2 | Use base 10 to find 47 + 36. | The picture shows 47 and 36 in tens and ones. What is 47 + 36? | 83 |
+| ADD-G3-A3 | Check Omar's answer 487 + 312 = 699 by rounding to the nearest 100. | Omar says 487 + 312 = 699. Round each number to the nearest 100. Does his answer make sense? | does not make sense |
+| ADD-G3-B3 | Check Omar's answer 296 + 405 = 601 by rounding to the nearest 100. | Omar says 296 + 405 = 601. Round each number to the nearest 100. Does his answer make sense? | does not make sense |
+| FDP-PK-A2 | How many buttons does each teddy get? | Share 12 buttons equally between 2 teddies. How many buttons does each teddy get? | 6 |
+| FDP-PK-A3 | Circle yes if the plates are fair. | Look at the 2 plates. Are they fair (the same on each plate)? | No |
+| FDP-PK-B2 | How many cookies does each teddy get? | Share 12 cookies equally between 3 teddies. How many cookies does each teddy get? | 4 |
+| FDP-PK-B3 | Circle yes if the plates are fair. | Look at the 2 plates. Are they fair (the same on each plate)? | Yes |
+| FDP-K-A2 | Share 10 cookies into 2 groups. | Share 10 cookies into 2 equal groups. How many cookies are in each group? | 5 |
+| FDP-K-B2 | Share 8 cookies into 2 groups. | Share 8 cookies into 2 equal groups. How many cookies are in each group? | 4 |
+| FDP-G2-A2 | Shade more parts to make 1 whole. | The bar has 3 equal parts and 2 are shaded. How many more thirds do you shade to make 1 whole? | 1 |
+| FDP-G2-B2 | Shade more parts to make 1 whole. | The bar has 4 equal parts and 3 are shaded. How many more quarters do you shade to make 1 whole? | 1 |
+
 ## Every change from Duet's Sheet, with its reason
 
 One row per item changed. "Fields" lists the Sheet fields the change replaced (old value, then new). An item replaced by another lesson's problem changes several fields at once.
@@ -196,11 +226,7 @@ Kept as they are unless you say otherwise.
 - **MEA-K-B3**: parallel to Form A (capacity replaces days of the week)
 - **MEA-G1-A3**: the temperature lesson has no CCSS; replaced by the G1 order-lengths lesson (1.MD.A.1)
 - **MEA-G1-B3**: parallel to Form A (temperature replaced)
-- **Page counts:** Fractions, Decimals and Percentages and Statistics and Data print 8 pages per form (the others 6 or 7). Fractions: its fraction bars and place value charts are wide pictures. Statistics: 8 after the charts were made readable (6 before; 7 with the G2 bar chart and the G5 line graph back in half cells, where they are small). Accept 8, or put those two charts back in half cells for 7.
-- **Two answer places:** column additions and subtractions, short multiplication, the bus stop, the count-in-tens track and the halving picture have answer boxes inside the lesson picture and the answer box below it. The key fills the box below; a child who writes only in the picture is still right. Keep both (it is the lesson's own picture), or drop the box below for these items.
-- **Google Form wording:** the Form shows the prompt and the picture only. Answer frames on paper ("I shade ___ more thirds", "Double 6 is ___", "Half of 10 is ___") and "Draw" / "Shade" prompts become a typed number in the Form. The read-aloud line on each item says what to do; check that the Forms generator uses it (or the frame) as the help text.
-- **Strand test at the start of each unit:** the site now says to give the strand test on Day 1 of every unit. Which form then? The booklets and keys still say "Form A (pre)" and "Form B (post)" (headers, footers, the key's first paragraph), which fits a once-a-year pre and post, not one test per unit. One option is Form A and Form B in turn, so a student does not see the same questions twice in a row. If the labels should change, it is `FORM_NAME` in `render_strand_test.py` and one re-render per strand.
-- **"Intervention" on the Weekly Pacing page:** an earlier rule kept the word off the pacing guide (Essential pacing is not called Intervention). The new "When to give the assessments" panel under each domain bar names the Intervention pathway on purpose; the site test now checks the rule everywhere except inside those panels.
+- **"Intervention" on the Weekly Pacing page** (for information): an earlier rule kept the word off the pacing guide (Essential pacing is not called Intervention). The new "When to give the assessments" panel under each domain bar names the Intervention pathway on purpose; the site test now checks the rule everywhere except inside those panels.
 
 ## On the site
 

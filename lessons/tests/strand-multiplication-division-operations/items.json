@@ -1,5 +1,5 @@
 {
- "about": "Strand test items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer.",
+ "about": "Strand test items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer. Students alternate Form A and Form B from unit to unit. Per item: form_prompt = the Form question title (a Draw / Shade item or a paper sentence frame is a real question with one typed answer); help = the read-aloud line (the Form help text); image = the item picture as a PNG (path from the repository root; null when the item has no picture); answer / accept = the key for the Form question. paper = paths relative to lessons/tests.",
  "strand": "Multiplication, Division, Operations",
  "slug": "multiplication-division-operations",
  "pass_mark": 2,
@@ -27,7 +27,7 @@
  },
  "forms": {
   "A": {
-   "name": "Form A (pre)",
+   "name": "Form A",
    "sections": [
     {
      "grade": "PK",
@@ -40,6 +40,8 @@
         "K.CC.B.5"
        ],
        "prompt": "Count the strawberries.",
+       "form_prompt": "Count the strawberries.",
+       "help": "Count the strawberries. How many strawberries are there?",
        "kind": "number",
        "choices": [],
        "answer": "4",
@@ -59,6 +61,8 @@
         "K.CC.B.5"
        ],
        "prompt": "Share 6 cookies between 2 plates.",
+       "form_prompt": "There are 6 cookies and 2 plates. How many cookies go on each plate?",
+       "help": "Share 6 cookies between 2 plates. How many cookies are on each plate?",
        "kind": "number",
        "choices": [],
        "answer": "3",
@@ -78,6 +82,8 @@
         "K.OA.A.1"
        ],
        "prompt": "Count all the spots on the ladybug.",
+       "form_prompt": "Count all the spots on the ladybug.",
+       "help": "Here is a double. Count all the spots. Double 2 is what?",
        "kind": "number",
        "choices": [],
        "answer": "4",
@@ -103,6 +109,8 @@
         "K.CC.A.1"
        ],
        "prompt": "Count in 10s: 20, 30, 40, what comes next?",
+       "form_prompt": "Count in 10s: 20, 30, 40, what comes next?",
+       "help": "Count in 10s with me. 20, 30, 40. What comes next?",
        "kind": "number",
        "choices": [],
        "answer": "50",
@@ -122,6 +130,8 @@
         "K.CC.A.1"
        ],
        "prompt": "How many apples are on the trays?",
+       "form_prompt": "How many apples are on the trays?",
+       "help": "Each tray has 10 apples. Count in 10s. How many apples are there?",
        "kind": "number",
        "choices": [],
        "answer": "40",
@@ -141,6 +151,8 @@
         "K.OA.A.1"
        ],
        "prompt": "Draw the same on the empty ten frame to make double 6.",
+       "form_prompt": "There are 6 counters. How many counters will there be after you draw 6 more?",
+       "help": "There are 6 counters. Draw 6 on the empty ten frame. Double 6 is what?",
        "kind": "number",
        "choices": [],
        "answer": "12",
@@ -168,6 +180,8 @@
         "1.OA.C.6"
        ],
        "prompt": "Are the 2 parts equal?",
+       "form_prompt": "Are the 2 parts equal?",
+       "help": "Look at the 2 parts. Are they equal? Yes or no?",
        "kind": "choice",
        "choices": [
         "Yes",
@@ -191,6 +205,8 @@
         "1.OA.C.6"
        ],
        "prompt": "Find double 8.",
+       "form_prompt": "Find double 8.",
+       "help": "Here are 8 counters. Double them. Double 8 is what?",
        "kind": "number",
        "choices": [],
        "answer": "16",
@@ -214,6 +230,8 @@
         "1.OA.C.6"
        ],
        "prompt": "Find half of 12.",
+       "form_prompt": "Find half of 12.",
+       "help": "Here are 12 counters. Share them into the 2 boxes. Half of 12 is what?",
        "kind": "number",
        "choices": [],
        "answer": "6",
@@ -241,6 +259,8 @@
         "2.OA.C.3"
        ],
        "prompt": "Is 14 odd or even?",
+       "form_prompt": "Is 14 odd or even?",
+       "help": "Is 14 odd or even?",
        "kind": "choice",
        "choices": [
         "Odd",
@@ -264,6 +284,8 @@
         "2.OA.C.4"
        ],
        "prompt": "How many oranges are in 3 bags with 4 oranges in each bag?",
+       "form_prompt": "How many oranges are in 3 bags with 4 oranges in each bag?",
+       "help": "There are 3 bags. Each bag has 4 oranges. How many oranges are there altogether?",
        "kind": "number",
        "choices": [],
        "answer": "12",
@@ -287,6 +309,8 @@
         "2.NBT.A.2"
        ],
        "prompt": "Use the ten frames to find 13 × 10.",
+       "form_prompt": "Each counter is worth 10. There are 13 counters. What is 13 × 10?",
+       "help": "Each counter is 10. Use the ten frames. 13 times 10 equals what?",
        "kind": "number",
        "choices": [],
        "answer": "130",
@@ -315,6 +339,8 @@
         "3.OA.C.7"
        ],
        "prompt": "Choose the multiple of 3.",
+       "form_prompt": "Choose the multiple of 3.",
+       "help": "Which number is a multiple of 3? 10, 24 or 28?",
        "kind": "choice",
        "choices": [
         "10",
@@ -340,6 +366,8 @@
         "3.OA.C.7"
        ],
        "prompt": "Divide 49 by 7.",
+       "form_prompt": "Divide 49 by 7.",
+       "help": "49 divided by 7 equals what?",
        "kind": "number",
        "choices": [],
        "answer": "7",
@@ -359,6 +387,8 @@
         "3.OA.D.8"
        ],
        "prompt": "Find how many eggs are left after 5 are used.",
+       "form_prompt": "Find how many eggs are left after 5 are used.",
+       "help": "There are 4 boxes. Each box has 7 eggs. 5 eggs are used. How many eggs are left?",
        "kind": "number",
        "choices": [],
        "answer": "23",
@@ -385,6 +415,8 @@
         "4.OA.B.4"
        ],
        "prompt": "Find 4 × 30 in 2 steps.",
+       "form_prompt": "Find 4 × 30 in 2 steps.",
+       "help": "4 times 30. First times 3, then times 10. What is the answer?",
        "kind": "number",
        "choices": [],
        "answer": "120",
@@ -407,6 +439,8 @@
         "4.NBT.B.5"
        ],
        "prompt": "Multiply 2,316 × 3.",
+       "form_prompt": "Multiply 2,316 × 3.",
+       "help": "2,316 times 3 equals what? Use the column method.",
        "kind": "number",
        "choices": [],
        "answer": "6948",
@@ -427,6 +461,8 @@
         "4.NBT.B.6"
        ],
        "prompt": "Divide 437 by 3 and write the remainder.",
+       "form_prompt": "Divide 437 by 3 and write the remainder.",
+       "help": "437 divided by 3. Use short division. Write the answer and the remainder.",
        "kind": "text",
        "choices": [],
        "answer": "145 r 2",
@@ -457,6 +493,8 @@
         "5.NBT.B.5"
        ],
        "prompt": "Multiply 24 × 15.",
+       "form_prompt": "Multiply 24 × 15.",
+       "help": "24 times 15 equals what? Use the column method.",
        "kind": "number",
        "choices": [],
        "answer": "360",
@@ -477,6 +515,8 @@
         "5.NBT.B.6"
        ],
        "prompt": "Divide 864 by 12.",
+       "form_prompt": "Divide 864 by 12.",
+       "help": "864 divided by 12 equals what? Use long division.",
        "kind": "number",
        "choices": [],
        "answer": "72",
@@ -497,6 +537,8 @@
         "5.OA.A.1"
        ],
        "prompt": "Work out 3 + 4 × (6 − 2).",
+       "form_prompt": "Work out 3 + 4 × (6 − 2).",
+       "help": "3 plus 4 times, open parentheses, 6 minus 2, close parentheses. What is the answer?",
        "kind": "number",
        "choices": [],
        "answer": "19",
@@ -514,7 +556,7 @@
    ]
   },
   "B": {
-   "name": "Form B (post)",
+   "name": "Form B",
    "sections": [
     {
      "grade": "PK",
@@ -527,6 +569,8 @@
         "K.CC.B.5"
        ],
        "prompt": "Count the strawberries.",
+       "form_prompt": "Count the strawberries.",
+       "help": "Count the strawberries. How many strawberries are there?",
        "kind": "number",
        "choices": [],
        "answer": "6",
@@ -546,6 +590,8 @@
         "K.CC.B.5"
        ],
        "prompt": "Share 4 strawberries between 2 children.",
+       "form_prompt": "There are 4 strawberries and 2 children. How many strawberries does each child get?",
+       "help": "Share 4 strawberries between 2 children. How many strawberries does each child get?",
        "kind": "number",
        "choices": [],
        "answer": "2",
@@ -565,6 +611,8 @@
         "K.OA.A.1"
        ],
        "prompt": "Count all the spots on the ladybug.",
+       "form_prompt": "Count all the spots on the ladybug.",
+       "help": "Here is a double. Count all the spots. Double 4 is what?",
        "kind": "number",
        "choices": [],
        "answer": "8",
@@ -590,6 +638,8 @@
         "K.CC.A.1"
        ],
        "prompt": "Count in 10s: 0, 10, 20, what comes next?",
+       "form_prompt": "Count in 10s: 0, 10, 20, what comes next?",
+       "help": "Count in 10s with me. 0, 10, 20. What comes next?",
        "kind": "number",
        "choices": [],
        "answer": "30",
@@ -609,6 +659,8 @@
         "K.CC.A.1"
        ],
        "prompt": "How many muffins are on the trays?",
+       "form_prompt": "How many muffins are on the trays?",
+       "help": "Each tray has 10 muffins. Count in 10s. How many muffins are there?",
        "kind": "number",
        "choices": [],
        "answer": "50",
@@ -628,6 +680,8 @@
         "K.OA.A.1"
        ],
        "prompt": "Draw the same on the empty ten frame to make double 3.",
+       "form_prompt": "There are 3 counters. How many counters will there be after you draw 3 more?",
+       "help": "There are 3 counters. Draw 3 on the empty ten frame. Double 3 is what?",
        "kind": "number",
        "choices": [],
        "answer": "6",
@@ -655,6 +709,8 @@
         "1.OA.C.6"
        ],
        "prompt": "Are the 2 parts equal?",
+       "form_prompt": "Are the 2 parts equal?",
+       "help": "Look at the 2 parts. Are they equal? Yes or no?",
        "kind": "choice",
        "choices": [
         "Yes",
@@ -678,6 +734,8 @@
         "1.OA.C.6"
        ],
        "prompt": "Find double 7.",
+       "form_prompt": "Find double 7.",
+       "help": "Here are 7 counters. Double them. Double 7 is what?",
        "kind": "number",
        "choices": [],
        "answer": "14",
@@ -701,6 +759,8 @@
         "1.OA.C.6"
        ],
        "prompt": "Find half of 18.",
+       "form_prompt": "Find half of 18.",
+       "help": "Here are 18 counters. Share them into the 2 boxes. Half of 18 is what?",
        "kind": "number",
        "choices": [],
        "answer": "9",
@@ -728,6 +788,8 @@
         "2.OA.C.3"
        ],
        "prompt": "Is 13 odd or even?",
+       "form_prompt": "Is 13 odd or even?",
+       "help": "Is 13 odd or even?",
        "kind": "choice",
        "choices": [
         "Odd",
@@ -751,6 +813,8 @@
         "2.OA.C.4"
        ],
        "prompt": "How many lemons are in 5 bags with 4 lemons in each bag?",
+       "form_prompt": "How many lemons are in 5 bags with 4 lemons in each bag?",
+       "help": "There are 5 bags. Each bag has 4 lemons. How many lemons are there altogether?",
        "kind": "number",
        "choices": [],
        "answer": "20",
@@ -774,6 +838,8 @@
         "2.NBT.A.2"
        ],
        "prompt": "Use the ten frames to find 21 × 10.",
+       "form_prompt": "Each counter is worth 10. There are 21 counters. What is 21 × 10?",
+       "help": "Each counter is 10. Use the ten frames. 21 times 10 equals what?",
        "kind": "number",
        "choices": [],
        "answer": "210",
@@ -802,6 +868,8 @@
         "3.OA.C.7"
        ],
        "prompt": "Choose the multiple of 3.",
+       "form_prompt": "Choose the multiple of 3.",
+       "help": "Which number is a multiple of 3? 16, 21 or 25?",
        "kind": "choice",
        "choices": [
         "16",
@@ -827,6 +895,8 @@
         "3.OA.C.7"
        ],
        "prompt": "Divide 54 by 9.",
+       "form_prompt": "Divide 54 by 9.",
+       "help": "54 divided by 9 equals what?",
        "kind": "number",
        "choices": [],
        "answer": "6",
@@ -846,6 +916,8 @@
         "3.OA.D.8"
        ],
        "prompt": "Find how many apples are left after 6 are eaten.",
+       "form_prompt": "Find how many apples are left after 6 are eaten.",
+       "help": "There are 3 bags. Each bag has 8 apples. 6 apples are eaten. How many apples are left?",
        "kind": "number",
        "choices": [],
        "answer": "18",
@@ -871,6 +943,8 @@
         "4.OA.B.4"
        ],
        "prompt": "Find 6 × 50 in 2 steps.",
+       "form_prompt": "Find 6 × 50 in 2 steps.",
+       "help": "6 times 50. First times 5, then times 10. What is the answer?",
        "kind": "number",
        "choices": [],
        "answer": "300",
@@ -892,6 +966,8 @@
         "4.NBT.B.5"
        ],
        "prompt": "Multiply 1,427 × 4.",
+       "form_prompt": "Multiply 1,427 × 4.",
+       "help": "1,427 times 4 equals what? Use the column method.",
        "kind": "number",
        "choices": [],
        "answer": "5708",
@@ -912,6 +988,8 @@
         "4.NBT.B.6"
        ],
        "prompt": "Divide 586 by 4 and write the remainder.",
+       "form_prompt": "Divide 586 by 4 and write the remainder.",
+       "help": "586 divided by 4. Use short division. Write the answer and the remainder.",
        "kind": "text",
        "choices": [],
        "answer": "146 r 2",
@@ -942,6 +1020,8 @@
         "5.NBT.B.5"
        ],
        "prompt": "Multiply 32 × 14.",
+       "form_prompt": "Multiply 32 × 14.",
+       "help": "32 times 14 equals what? Use the column method.",
        "kind": "number",
        "choices": [],
        "answer": "448",
@@ -963,6 +1043,8 @@
         "5.NBT.B.6"
        ],
        "prompt": "Divide 756 by 18.",
+       "form_prompt": "Divide 756 by 18.",
+       "help": "756 divided by 18 equals what? Use long division.",
        "kind": "number",
        "choices": [],
        "answer": "42",
@@ -983,6 +1065,8 @@
         "5.OA.A.1"
        ],
        "prompt": "Work out (5 + 3) × 2 − 4.",
+       "form_prompt": "Work out (5 + 3) × 2 − 4.",
+       "help": "Open parentheses, 5 plus 3, close parentheses, times 2, minus 4. What is the answer?",
        "kind": "number",
        "choices": [],
        "answer": "12",

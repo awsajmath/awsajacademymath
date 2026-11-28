@@ -1,5 +1,5 @@
 {
- "about": "Strand-test items (Phase 3, HANDOFF_STREAMS 5.1-5.2): 7 strands x PK..G5 x Forms A (pre) and B (post) x 3 items. Imported from the Google Sheet \"Strand test items (draft)\" (Claude Duet, 28 Nov; verbatim export in strand_items_sheet.json) with the fixes in strand_items_build.py FIX (listed in STRAND_ITEMS_REVIEW.md). Every item is a real lesson problem with that lesson's picture (render: the helper call, evaluated in the source def module). Blank items and keys only: no student data.",
+ "about": "Strand-test items (Phase 3, HANDOFF_STREAMS 5.1-5.2): 7 strands x PK..G5 x Forms A and B (alternated unit by unit) x 3 items. Imported from the Google Sheet \"Strand test items (draft)\" (Claude Duet, 28 Nov; verbatim export in strand_items_sheet.json) with the fixes in strand_items_build.py FIX (listed in STRAND_ITEMS_REVIEW.md). Every item is a real lesson problem with that lesson's picture (render: the helper call, evaluated in the source def module). Blank items and keys only: no student data.",
  "generated": "2026-11-28",
  "count": 294,
  "gate": "0 FAIL, 131 WARN",
@@ -43,6 +43,11 @@
    "changed_in_rework": "Apples changed to the lesson's strawberries, 4 instead of 5; Visual matched to lesson",
    "render": {
     "svg": "line_of('strawberry', 4, s=64, gap=16)"
+   },
+   "gform": {
+    "prompt": "Count the strawberries.",
+    "help": "Count the strawberries. How many strawberries are there?",
+    "rephrased": false
    }
   },
   {
@@ -78,6 +83,11 @@
    "changed_in_rework": "Wording matched to the lesson (between); CCSS from the lesson; 6 cookies instead of 4; Visual matched to lesson",
    "render": {
     "svg": "to_share(6, 2, 'cookie', s=54, ws=96, w=200)"
+   },
+   "gform": {
+    "prompt": "There are 6 cookies and 2 plates. How many cookies go on each plate?",
+    "help": "Share 6 cookies between 2 plates. How many cookies are on each plate?",
+    "rephrased": true
    }
   },
   {
@@ -113,6 +123,11 @@
    "changed_in_rework": "New item: the domino had no lesson source; now the lesson's ladybug with 2 and 2; Visual matched to lesson",
    "render": {
     "svg": "_lb(2, 2, s=240)"
+   },
+   "gform": {
+    "prompt": "Count all the spots on the ladybug.",
+    "help": "Here is a double. Count all the spots. Double 2 is what?",
+    "rephrased": false
    },
    "review": [
     {
@@ -155,6 +170,11 @@
    "changed_in_rework": "5 stars changed to the lesson's strawberries, 6 instead of 5; Visual matched to lesson",
    "render": {
     "svg": "line_of('strawberry', 6, s=64, gap=16)"
+   },
+   "gform": {
+    "prompt": "Count the strawberries.",
+    "help": "Count the strawberries. How many strawberries are there?",
+    "rephrased": false
    }
   },
   {
@@ -190,6 +210,11 @@
    "changed_in_rework": "Balls changed to the lesson's strawberries, 4 instead of 6; wording (between) and CCSS from the lesson; Visual matched to lesson",
    "render": {
     "svg": "to_share(4, 2, 'strawberry', who='child', s=50, ws=110, w=190)"
+   },
+   "gform": {
+    "prompt": "There are 4 strawberries and 2 children. How many strawberries does each child get?",
+    "help": "Share 4 strawberries between 2 children. How many strawberries does each child get?",
+    "rephrased": true
    }
   },
   {
@@ -225,6 +250,11 @@
    "changed_in_rework": "New item: the domino had no lesson source; now the lesson's ladybug with 4 and 4; Visual matched to lesson",
    "render": {
     "svg": "_lb(4, 4, s=240)"
+   },
+   "gform": {
+    "prompt": "Count all the spots on the ladybug.",
+    "help": "Here is a double. Count all the spots. Double 4 is what?",
+    "rephrased": false
    }
   },
   {
@@ -259,7 +289,12 @@
    "lesson_visual": "k-count-in-10s, Prereq 3; defs/k_count_in_10s.py, trk([10, 20, 30, None], cell=50, h=48, fs=24): number track, last box empty",
    "changed_in_rework": "New item: counting in 2s has no K lesson in this strand; now counting in 10s on the lesson's track; Visual matched to lesson",
    "render": {
-    "svg": "trk([20, 30, 40, None], cell=50, h=48, fs=24)"
+    "svg": "trk([20, 30, 40, '?'], cell=50, h=48, fs=24)"
+   },
+   "gform": {
+    "prompt": "Count in 10s: 20, 30, 40, what comes next?",
+    "help": "Count in 10s with me. 20, 30, 40. What comes next?",
+    "rephrased": false
    },
    "review": [
     {
@@ -301,6 +336,11 @@
    "changed_in_rework": "New item: the equal-groups choice had no lesson source; now the lesson's trays, 4 instead of 2; Visual matched to lesson",
    "render": {
     "svg": "trays(4, 'apple', s=30)"
+   },
+   "gform": {
+    "prompt": "How many apples are on the trays?",
+    "help": "Each tray has 10 apples. Count in 10s. How many apples are there?",
+    "rephrased": false
    },
    "review": [
     {
@@ -346,6 +386,11 @@
     "svg": "TF2(6, cell=44)",
     "work": "frame('Double 6 is ', B(A), '.')"
    },
+   "gform": {
+    "prompt": "There are 6 counters. How many counters will there be after you draw 6 more?",
+    "help": "There are 6 counters. Draw 6 on the empty ten frame. Double 6 is what?",
+    "rephrased": true
+   },
    "review": [
     {
      "change": "dropped the code(s) above the grade (1.OA.C.6)",
@@ -385,7 +430,12 @@
    "lesson_visual": "k-count-in-10s, Prereq 3; defs/k_count_in_10s.py, trk([10, 20, 30, None], cell=50, h=48, fs=24): number track, last box empty",
    "changed_in_rework": "New item: counting in 5s has no K lesson in this strand; now counting in 10s on the lesson's track; Visual matched to lesson",
    "render": {
-    "svg": "trk([0, 10, 20, None], cell=50, h=48, fs=24)"
+    "svg": "trk([0, 10, 20, '?'], cell=50, h=48, fs=24)"
+   },
+   "gform": {
+    "prompt": "Count in 10s: 0, 10, 20, what comes next?",
+    "help": "Count in 10s with me. 0, 10, 20. What comes next?",
+    "rephrased": false
    },
    "review": [
     {
@@ -427,6 +477,11 @@
    "changed_in_rework": "New item: the are-the-groups-equal check had no core lesson source; now the lesson's trays, 5 instead of 3; Visual matched to lesson",
    "render": {
     "svg": "trays(5, 'muffin', s=30, per=2)"
+   },
+   "gform": {
+    "prompt": "How many muffins are on the trays?",
+    "help": "Each tray has 10 muffins. Count in 10s. How many muffins are there?",
+    "rephrased": false
    },
    "review": [
     {
@@ -471,6 +526,11 @@
    "render": {
     "svg": "TF2(3, cell=52)",
     "work": "frame('Double 3 is ', B(A), '.')"
+   },
+   "gform": {
+    "prompt": "There are 3 counters. How many counters will there be after you draw 3 more?",
+    "help": "There are 3 counters. Draw 3 on the empty ten frame. Double 3 is what?",
+    "rephrased": true
    },
    "review": [
     {
@@ -518,6 +578,11 @@
     "svg": "two_groups(5, 2)"
    },
    "ccss_note": "nearest G1 code (the Sheet's codes were all above G1)",
+   "gform": {
+    "prompt": "Are the 2 parts equal?",
+    "help": "Look at the 2 parts. Are they equal? Yes or no?",
+    "rephrased": false
+   },
    "review": [
     {
      "change": "all three Sheet codes (2.OA.C.3, 3.OA.A.1, 3.OA.A.2) are above G1 and the G1.OA.2 unit has no code; 1.OA.C.6 (add and subtract within 20, doubles): decided by the curriculum lead",
@@ -561,9 +626,15 @@
    "lesson_visual": "g1-doubling-and-halving, You Do 2; defs/g1_doubling_and_halving.py, pair(tframes(6), tframes(6, 6), 'double', v=True): ten frames before and after an arrow labeled double",
    "changed_in_rework": "New item: arrays are not in this G1 lesson; now doubling on the lesson's ten frames, 8 instead of 6; Visual matched to lesson",
    "render": {
-    "svg": "pair(tframes(8), tframes(8, 8), 'double', v=True)"
+    "svg": "pair(tframes(8), tframes(8, 8), 'double', v=True)",
+    "minh": 55
    },
    "ccss_note": "nearest G1 code (the Sheet's codes were all above G1)",
+   "gform": {
+    "prompt": "Find double 8.",
+    "help": "Here are 8 counters. Double them. Double 8 is what?",
+    "rephrased": false
+   },
    "review": [
     {
      "change": "all three Sheet codes (2.OA.C.3, 3.OA.A.1, 3.OA.A.2) are above G1 and the G1.OA.2 unit has no code; 1.OA.C.6 (add and subtract within 20, doubles): decided by the curriculum lead",
@@ -605,9 +676,15 @@
    "lesson_visual": "g1-doubling-and-halving, You Do 3; defs/g1_doubling_and_halving.py, pair(tframes(8), halves(8, show=False), 'halve', write=True, v=True): ten frames, arrow labeled halve, 2 empty equal boxes",
    "changed_in_rework": "New item: apples on plates are not the lesson's picture; now the lesson's halving model, 12 instead of 8; Visual matched to lesson",
    "render": {
-    "svg": "pair(tframes(12), halves(12, show=False), 'halve', write=True, v=True)"
+    "svg": "pair(tframes(12), halves(12, show=False), 'halve', v=True)",
+    "minh": 60
    },
    "ccss_note": "nearest G1 code (the Sheet's codes were all above G1)",
+   "gform": {
+    "prompt": "Find half of 12.",
+    "help": "Here are 12 counters. Share them into the 2 boxes. Half of 12 is what?",
+    "rephrased": false
+   },
    "review": [
     {
      "change": "all three Sheet codes (2.OA.C.3, 3.OA.A.1, 3.OA.A.2) are above G1 and the G1.OA.2 unit has no code; 1.OA.C.6 (add and subtract within 20, doubles): decided by the curriculum lead",
@@ -654,6 +731,11 @@
     "svg": "two_groups(3, 3)"
    },
    "ccss_note": "nearest G1 code (the Sheet's codes were all above G1)",
+   "gform": {
+    "prompt": "Are the 2 parts equal?",
+    "help": "Look at the 2 parts. Are they equal? Yes or no?",
+    "rephrased": false
+   },
    "review": [
     {
      "change": "all three Sheet codes (2.OA.C.3, 3.OA.A.1, 3.OA.A.2) are above G1 and the G1.OA.2 unit has no code; 1.OA.C.6 (add and subtract within 20, doubles): decided by the curriculum lead",
@@ -697,9 +779,15 @@
    "lesson_visual": "g1-doubling-and-halving, Exit 1; defs/g1_doubling_and_halving.py, pair(tframes(9), tframes(9, 9), 'double'): ten frames before and after an arrow labeled double",
    "changed_in_rework": "New item: the 3 by 10 array is not in this G1 lesson; now doubling on the lesson's ten frames, 7 instead of 9; Visual matched to lesson",
    "render": {
-    "svg": "pair(tframes(7), tframes(7, 7), 'double', v=True)"
+    "svg": "pair(tframes(7), tframes(7, 7), 'double', v=True)",
+    "minh": 55
    },
    "ccss_note": "nearest G1 code (the Sheet's codes were all above G1)",
+   "gform": {
+    "prompt": "Find double 7.",
+    "help": "Here are 7 counters. Double them. Double 7 is what?",
+    "rephrased": false
+   },
    "review": [
     {
      "change": "all three Sheet codes (2.OA.C.3, 3.OA.A.1, 3.OA.A.2) are above G1 and the G1.OA.2 unit has no code; 1.OA.C.6 (add and subtract within 20, doubles): decided by the curriculum lead",
@@ -741,9 +829,15 @@
    "lesson_visual": "g1-doubling-and-halving, Exit 2; defs/g1_doubling_and_halving.py, pair(tframes(14), halves(14, r=11, gap=28, show=False), 'halve', write=True): ten frames, arrow labeled halve, 2 empty equal boxes",
    "changed_in_rework": "New item: dividing by 5 is not in this G1 lesson; now the lesson's halving model, 18 instead of 14; Visual matched to lesson",
    "render": {
-    "svg": "pair(tframes(18), halves(18, r=11, gap=28, show=False), 'halve', write=True, v=True)"
+    "svg": "pair(tframes(18), halves(18, r=11, gap=28, show=False), 'halve', v=True)",
+    "minh": 60
    },
    "ccss_note": "nearest G1 code (the Sheet's codes were all above G1)",
+   "gform": {
+    "prompt": "Find half of 18.",
+    "help": "Here are 18 counters. Share them into the 2 boxes. Half of 18 is what?",
+    "rephrased": false
+   },
    "review": [
     {
      "change": "all three Sheet codes (2.OA.C.3, 3.OA.A.1, 3.OA.A.2) are above G1 and the G1.OA.2 unit has no code; 1.OA.C.6 (add and subtract within 20, doubles): decided by the curriculum lead",
@@ -788,6 +882,11 @@
    "changed_in_rework": "Counters changed to the lesson's apples, 14 instead of 7; Visual matched to lesson",
    "render": {
     "svg": "pairs(14, per_row=8, kind='apple')"
+   },
+   "gform": {
+    "prompt": "Is 14 odd or even?",
+    "help": "Is 14 odd or even?",
+    "rephrased": false
    }
   },
   {
@@ -826,7 +925,12 @@
    "lesson_visual": "g2-multiply-by-4, We Do 3; defs/g2_multiply_by_4.py, bar(4, 9, None, w=330): bar of equal parts each labeled 4, box for the whole",
    "changed_in_rework": "Picture is the lesson's bar only (no bags drawn), 3 parts instead of 9; CCSS from the lesson; Visual matched to lesson",
    "render": {
-    "svg": "bar(4, 3, None, w=330)"
+    "svg": "bar(4, 3, '?', w=330)"
+   },
+   "gform": {
+    "prompt": "How many oranges are in 3 bags with 4 oranges in each bag?",
+    "help": "There are 3 bags. Each bag has 4 oranges. How many oranges are there altogether?",
+    "rephrased": false
    },
    "review": [
     {
@@ -872,6 +976,11 @@
    "render": {
     "svg": "tf10(13, cell=34)"
    },
+   "gform": {
+    "prompt": "Each counter is worth 10. There are 13 counters. What is 13 × 10?",
+    "help": "Each counter is 10. Use the ten frames. 13 times 10 equals what?",
+    "rephrased": true
+   },
    "review": [
     {
      "change": "dropped the code(s) above the grade (3.NBT.A.3)",
@@ -916,6 +1025,11 @@
    "changed_in_rework": "9 was the lesson's own number (I Do 1); now 13 counters; Visual matched to lesson",
    "render": {
     "svg": "pairs(13, per_row=8)"
+   },
+   "gform": {
+    "prompt": "Is 13 odd or even?",
+    "help": "Is 13 odd or even?",
+    "rephrased": false
    }
   },
   {
@@ -954,7 +1068,12 @@
    "lesson_visual": "g2-multiply-by-4, We Do 3; defs/g2_multiply_by_4.py, bar(4, 9, None, w=330): bar of equal parts each labeled 4, box for the whole",
    "changed_in_rework": "Now × 4 like Form A (the 3s lesson has no bar-model word problem); 5 parts instead of 9; Visual matched to lesson",
    "render": {
-    "svg": "bar(4, 5, None, w=330)"
+    "svg": "bar(4, 5, '?', w=330)"
+   },
+   "gform": {
+    "prompt": "How many lemons are in 5 bags with 4 lemons in each bag?",
+    "help": "There are 5 bags. Each bag has 4 lemons. How many lemons are there altogether?",
+    "rephrased": false
    },
    "review": [
     {
@@ -999,6 +1118,11 @@
    "changed_in_rework": "New item: the missing-factor number line had no G2 lesson source; now the lesson's tens counters, 21 instead of 27; Visual matched to lesson",
    "render": {
     "svg": "tf10(21, cell=30)"
+   },
+   "gform": {
+    "prompt": "Each counter is worth 10. There are 21 counters. What is 21 × 10?",
+    "help": "Each counter is 10. Use the ten frames. 21 times 10 equals what?",
+    "rephrased": true
    },
    "review": [
     {
@@ -1046,6 +1170,11 @@
    "render": {
     "svg": null
    },
+   "gform": {
+    "prompt": "Choose the multiple of 3.",
+    "help": "Which number is a multiple of 3? 10, 24 or 28?",
+    "rephrased": false
+   },
    "review": [
     {
      "change": "dropped the code(s) above the grade (4.OA.B.4)",
@@ -1088,6 +1217,11 @@
    "render": {
     "svg": null,
     "work": "big('49 ÷ 7 = ', B(A))"
+   },
+   "gform": {
+    "prompt": "Divide 49 by 7.",
+    "help": "49 divided by 7 equals what?",
+    "rephrased": false
    }
   },
   {
@@ -1124,6 +1258,11 @@
    "changed_in_rework": "4 × 6 − 5 matched the lesson's We Do 1; now 4 × 7 − 5 on the lesson's bar; Visual matched to lesson",
    "render": {
     "svg": "bar([(23, 'n'), (5, '5', G)], whole='4 × 7', w=230, h=60)"
+   },
+   "gform": {
+    "prompt": "Find how many eggs are left after 5 are used.",
+    "help": "There are 4 boxes. Each box has 7 eggs. 5 eggs are used. How many eggs are left?",
+    "rephrased": false
    },
    "review": [
     {
@@ -1171,6 +1310,11 @@
    "render": {
     "svg": null
    },
+   "gform": {
+    "prompt": "Choose the multiple of 3.",
+    "help": "Which number is a multiple of 3? 16, 21 or 25?",
+    "rephrased": false
+   },
    "review": [
     {
      "change": "dropped the code(s) above the grade (4.OA.B.4)",
@@ -1213,6 +1357,11 @@
    "render": {
     "svg": null,
     "work": "big('54 ÷ 9 = ', B(A))"
+   },
+   "gform": {
+    "prompt": "Divide 54 by 9.",
+    "help": "54 divided by 9 equals what?",
+    "rephrased": false
    }
   },
   {
@@ -1248,6 +1397,11 @@
    "changed_in_rework": "Picture is the lesson's bar, 3 × 8 and 6 instead of 5 × 4 and 6; Visual matched to lesson",
    "render": {
     "svg": "bar([(18, 'n'), (6, '6', G)], whole='3 × 8', w=230, h=60)"
+   },
+   "gform": {
+    "prompt": "Find how many apples are left after 6 are eaten.",
+    "help": "There are 3 bags. Each bag has 8 apples. 6 apples are eaten. How many apples are left?",
+    "rephrased": false
    },
    "review": [
     {
@@ -1291,7 +1445,12 @@
    "lesson_visual": "g4-multiples-of-10-100-and-1000, You Do 1; defs/g4_multiples_of_10_100_1000.py, C(['7', None, None], ['× 2', '× 10']): chain of boxes with arrows",
    "changed_in_rework": "Base ten picture had no lesson source; now the lesson's 2-step chain; CCSS from the lesson; Visual matched to lesson",
    "render": {
-    "svg": "C(['4', None, None], ['× 3', '× 10'])"
+    "svg": "C(['4', '?', '?'], ['× 3', '× 10'])"
+   },
+   "gform": {
+    "prompt": "Find 4 × 30 in 2 steps.",
+    "help": "4 times 30. First times 3, then times 10. What is the answer?",
+    "rephrased": false
    }
   },
   {
@@ -1327,8 +1486,14 @@
    "lesson_visual": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number, You Do 1; defs/g4_multiply_up_to_4digit_by_1digit.py, shortmult(3126, 3, ans='blank'): headed place value columns, empty answer squares",
    "changed_in_rework": "Picture is the lesson's column grid; numbers already differ (lesson 3,126 × 3); Visual matched to lesson",
    "render": {
-    "svg": "shortmult(2316, 3, ans='blank')",
-    "work": "frame(B(A))"
+    "svg": "shortmult(2316, 3, ans='')",
+    "work": "frame(B(A))",
+    "minh": 45
+   },
+   "gform": {
+    "prompt": "Multiply 2,316 × 3.",
+    "help": "2,316 times 3 equals what? Use the column method.",
+    "rephrased": false
    }
   },
   {
@@ -1368,8 +1533,14 @@
    "lesson_visual": "g4-divide-with-remainders, Exit 1; defs/g4_divide_with_remainders.py, B('8407', 4) = bus(..., rbox=True): short division bus stop with a remainder box",
    "changed_in_rework": "New item: the lesson has no 2-digit bus-stop division with a remainder; now 4-digit like the lesson; Visual matched to lesson",
    "render": {
-    "svg": "B('437', 3)",
-    "work": "frame(B('145'), ' r ', B('2'))"
+    "svg": "bus('437', 3)",
+    "work": "frame(B('145'), ' r ', B('2'))",
+    "minh": 40
+   },
+   "gform": {
+    "prompt": "Divide 437 by 3 and write the remainder.",
+    "help": "437 divided by 3. Use short division. Write the answer and the remainder.",
+    "rephrased": false
    },
    "review": [
     {
@@ -1417,7 +1588,12 @@
    "lesson_visual": "g4-multiples-of-10-100-and-1000, We Do 1; defs/g4_multiples_of_10_100_1000.py, C(['12', None, None], ['× 2', '× 10']): chain of boxes with arrows",
    "changed_in_rework": "Base ten picture had no lesson source; now the lesson's 2-step chain; CCSS from the lesson; Visual matched to lesson",
    "render": {
-    "svg": "C(['6', None, None], ['× 5', '× 10'])"
+    "svg": "C(['6', '?', '?'], ['× 5', '× 10'])"
+   },
+   "gform": {
+    "prompt": "Find 6 × 50 in 2 steps.",
+    "help": "6 times 50. First times 5, then times 10. What is the answer?",
+    "rephrased": false
    }
   },
   {
@@ -1453,8 +1629,14 @@
    "lesson_visual": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number, We Do 1; defs/g4_multiply_up_to_4digit_by_1digit.py, shortmult(2420, 4, ans='blank'): headed place value columns, empty answer squares",
    "changed_in_rework": "Picture is the lesson's column grid; numbers already differ (lesson 2,420 × 4); Visual matched to lesson",
    "render": {
-    "svg": "shortmult(1427, 4, ans='blank')",
-    "work": "frame(B(A))"
+    "svg": "shortmult(1427, 4, ans='')",
+    "work": "frame(B(A))",
+    "minh": 45
+   },
+   "gform": {
+    "prompt": "Multiply 1,427 × 4.",
+    "help": "1,427 times 4 equals what? Use the column method.",
+    "rephrased": false
    }
   },
   {
@@ -1494,8 +1676,14 @@
    "lesson_visual": "g4-divide-with-remainders, You Do 2; defs/g4_divide_with_remainders.py, B('3947', 3) = bus(..., rbox=True): short division bus stop with a remainder box",
    "changed_in_rework": "New item: the lesson has no 2-digit bus-stop division with a remainder; now 4-digit like the lesson; Visual matched to lesson",
    "render": {
-    "svg": "B('586', 4)",
-    "work": "frame(B('146'), ' r ', B('2'))"
+    "svg": "bus('586', 4)",
+    "work": "frame(B('146'), ' r ', B('2'))",
+    "minh": 40
+   },
+   "gform": {
+    "prompt": "Divide 586 by 4 and write the remainder.",
+    "help": "586 divided by 4. Use short division. Write the answer and the remainder.",
+    "rephrased": false
    },
    "review": [
     {
@@ -1542,7 +1730,13 @@
    "lesson_visual": "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number, Exit 1; defs/g5_multiply_up_to_a_4_digit_number_by_a_2_digit_number.py, G(312, 23, n=5): long multiplication grid, ones row, tens row with 0 placeholder, total",
    "changed_in_rework": "Area model was only a lesson support; now the lesson's long multiplication grid; CCSS from the lesson; Visual matched to lesson",
    "render": {
-    "svg": "G(24, 15, n=5)"
+    "svg": "LM(24, 15, n=5)",
+    "minh": 60
+   },
+   "gform": {
+    "prompt": "Multiply 24 × 15.",
+    "help": "24 times 15 equals what? Use the column method.",
+    "rephrased": false
    }
   },
   {
@@ -1578,7 +1772,13 @@
    "lesson_visual": "g5-introduction-to-long-division, You Do 1; defs/g5_introduction_to_long_division.py, ldiv(273, 13, show='none'): long division frame with empty rows",
    "changed_in_rework": "Picture is the lesson's frame; numbers already differ (lesson 273 ÷ 13); Visual matched to lesson",
    "render": {
-    "svg": "ldiv(864, 12, show='none')"
+    "svg": "ldiv(864, 12, show='none')",
+    "minh": 65
+   },
+   "gform": {
+    "prompt": "Divide 864 by 12.",
+    "help": "864 divided by 12 equals what? Use long division.",
+    "rephrased": false
    }
   },
   {
@@ -1616,6 +1816,11 @@
     "svg": null,
     "calc": true,
     "work": "big('3 + 4 × (6 − 2) =')"
+   },
+   "gform": {
+    "prompt": "Work out 3 + 4 × (6 − 2).",
+    "help": "3 plus 4 times, open parentheses, 6 minus 2, close parentheses. What is the answer?",
+    "rephrased": false
    }
   },
   {
@@ -1652,7 +1857,13 @@
    "lesson_visual": "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number, Exit 1; defs/g5_multiply_up_to_a_4_digit_number_by_a_2_digit_number.py, G(312, 23, n=5): long multiplication grid, ones row, tens row with 0 placeholder, total",
    "changed_in_rework": "Area model was only a lesson support; now the lesson's long multiplication grid; CCSS from the lesson; Visual matched to lesson",
    "render": {
-    "svg": "G(32, 14, n=5)"
+    "svg": "LM(32, 14, n=5)",
+    "minh": 60
+   },
+   "gform": {
+    "prompt": "Multiply 32 × 14.",
+    "help": "32 times 14 equals what? Use the column method.",
+    "rephrased": false
    }
   },
   {
@@ -1688,7 +1899,13 @@
    "lesson_visual": "g5-introduction-to-long-division, We Do 2; defs/g5_introduction_to_long_division.py, ldiv(578, 34, show='none'): long division frame with empty rows",
    "changed_in_rework": "Picture is the lesson's frame; numbers already differ (lesson 578 ÷ 34); Visual matched to lesson",
    "render": {
-    "svg": "ldiv(756, 18, show='none')"
+    "svg": "ldiv(756, 18, show='none')",
+    "minh": 65
+   },
+   "gform": {
+    "prompt": "Divide 756 by 18.",
+    "help": "756 divided by 18 equals what? Use long division.",
+    "rephrased": false
    }
   },
   {
@@ -1726,6 +1943,11 @@
     "svg": null,
     "calc": true,
     "work": "big('(5 + 3) × 2 − 4 =')"
+   },
+   "gform": {
+    "prompt": "Work out (5 + 3) × 2 − 4.",
+    "help": "Open parentheses, 5 plus 3, close parentheses, times 2, minus 4. What is the answer?",
+    "rephrased": false
    }
   },
   {
@@ -1767,6 +1989,11 @@
    "changed_in_rework": "Prompt, picture and choices changed to the lesson's two boxed rows of apples (was plates of cookies); new numbers; Visual matched to lesson",
    "render": {
     "svg": "_w(rows2(('apple', 2), ('apple', 5)))"
+   },
+   "gform": {
+    "prompt": "Choose the set with more.",
+    "help": "Look at the two sets of apples. Circle the set with more.",
+    "rephrased": false
    }
   },
   {
@@ -1808,6 +2035,11 @@
    "changed_in_rework": "Prompt, picture and choices changed to the lesson's two boxed rows of apples (was plates of cookies); new numbers; Visual matched to lesson",
    "render": {
     "svg": "_w(rows2(('apple', 5), ('apple', 1)))"
+   },
+   "gform": {
+    "prompt": "Choose the set with more.",
+    "help": "Look at the two sets of apples. Circle the set with more.",
+    "rephrased": false
    }
   },
   {
@@ -1849,6 +2081,11 @@
    "render": {
     "svg": "_w(side(tenframe(7, s=56), _nums(6, 7, 8), gap=40))",
     "incircle": true
+   },
+   "gform": {
+    "prompt": "Choose the number of counters.",
+    "help": "Look at the ten frame. How many counters? Circle the number.",
+    "rephrased": false
    }
   },
   {
@@ -1890,6 +2127,11 @@
    "render": {
     "svg": "_w(side(tenframe(8, s=56), _nums(6, 7, 8), gap=40))",
     "incircle": true
+   },
+   "gform": {
+    "prompt": "Choose the number of counters.",
+    "help": "Look at the ten frame. How many counters? Circle the number.",
+    "rephrased": false
    }
   },
   {
@@ -1932,6 +2174,11 @@
    "render": {
     "svg": "_w(stack(side(line_of('ball', 4, s=78, gap=20), one('ball', 78, '#3f9b3a'), gap=40), track(1, 5, s=72), gap=24))",
     "incircle": true
+   },
+   "gform": {
+    "prompt": "Choose how many balls in all.",
+    "help": "Here are 4 balls. Here is 1 more ball. How many balls now? Circle the number on the track.",
+    "rephrased": false
    }
   },
   {
@@ -1974,6 +2221,11 @@
    "render": {
     "svg": "_w(stack(side(line_of('ball', 3, s=78, gap=20), one('ball', 78, '#3f9b3a'), gap=40), track(1, 5, s=72), gap=24))",
     "incircle": true
+   },
+   "gform": {
+    "prompt": "Choose how many balls in all.",
+    "help": "Here are 3 balls. Here is 1 more ball. How many balls now? Circle the number on the track.",
+    "rephrased": false
    }
   },
   {
@@ -2009,6 +2261,11 @@
    "changed_in_rework": "Prompt and picture now match the lesson track (6 boxes, start number circled); new number (the lesson uses 1 less than 8); Visual matched to lesson",
    "render": {
     "svg": "TRK([4, 5, 6, 7, 8, 9], ring=(7,))"
+   },
+   "gform": {
+    "prompt": "Find 1 less than 7 on the track.",
+    "help": "Look at the number track. Find 7. What number is 1 less than 7?",
+    "rephrased": false
    }
   },
   {
@@ -2044,6 +2301,11 @@
    "changed_in_rework": "Prompt and picture now match the lesson track (6 boxes, start number circled); same number, picture changed; Visual matched to lesson",
    "render": {
     "svg": "TRK([3, 4, 5, 6, 7, 8], ring=(6,))"
+   },
+   "gform": {
+    "prompt": "Find 1 less than 6 on the track.",
+    "help": "Look at the number track. Find 6. What number is 1 less than 6?",
+    "rephrased": false
    }
   },
   {
@@ -2079,6 +2341,11 @@
    "changed_in_rework": "Prompt changed to the lesson's 'Write the number.'; new number (15); picture now red ten and yellow ones; Visual matched to lesson",
    "render": {
     "svg": "teen(15, cell=56)"
+   },
+   "gform": {
+    "prompt": "Write the number.",
+    "help": "One ten frame is full. That is 10. The other has 5. Write the number.",
+    "rephrased": false
    }
   },
   {
@@ -2114,6 +2381,11 @@
    "changed_in_rework": "Prompt changed to the lesson's 'Write the number.'; new number (13); picture now red ten and yellow ones; Visual matched to lesson",
    "render": {
     "svg": "teen(13, cell=56)"
+   },
+   "gform": {
+    "prompt": "Write the number.",
+    "help": "One ten frame is full. That is 10. The other has 3. Write the number.",
+    "rephrased": false
    }
   },
   {
@@ -2152,6 +2424,11 @@
    "changed_in_rework": "Now asks for the smaller number, as the lesson problem does (was greater); same numbers, picture matches the lesson panels; Visual matched to lesson",
    "render": {
     "svg": "nc(named([('14', 14), ('19', 19)], cell=22))"
+   },
+   "gform": {
+    "prompt": "Choose the smaller number.",
+    "help": "Look at 14 and 19. Which number is smaller? Circle it.",
+    "rephrased": false
    },
    "review": [
     {
@@ -2197,6 +2474,11 @@
    "render": {
     "svg": "nc(named([('17', 17), ('12', 12)], cell=22))"
    },
+   "gform": {
+    "prompt": "Choose the smaller number.",
+    "help": "Look at 17 and 12. Which number is smaller? Circle it.",
+    "rephrased": false
+   },
    "review": [
     {
      "change": "dropped the code(s) above the grade (1.NBT.B.3)",
@@ -2216,7 +2498,7 @@
    "ccss": [
     "1.NBT.A.1"
    ],
-   "prompt": "Count in 10s to fill the empty box.",
+   "prompt": "Count in 10s to find the missing number.",
    "answer": "50",
    "accept": [
     "50",
@@ -2225,7 +2507,7 @@
    "kind": "number",
    "choices": [],
    "picture": "A big number track of 4 boxes: 20, 30, 40, then an empty box",
-   "read_aloud": "Count in 10s with me. 20, 30, 40. What number goes in the empty box?",
+   "read_aloud": "Count in 10s with me. 20, 30, 40. What number goes where the question mark is?",
    "role": "Prerequisite step: count in 10s",
    "source_lesson": "g1-10s-on-the-number-line-to-100",
    "source_title": "10s on the number line to 100",
@@ -2236,11 +2518,16 @@
    "lesson_visual": "g1-10s-on-the-number-line-to-100, Prereq 1; defs/g1_10s_on_the_number_line_to_100.py, trk([10, 20, 30, None], cell=60, h=50, fs=24); a big 4-box number track, 3 numbers then an empty box; item: same, new numbers",
    "changed_in_rework": "Picture changed to the lesson's number track (was tens rods); new numbers (the lesson uses 10, 20, 30); CCSS set to the lesson's; Visual matched to lesson",
    "render": {
-    "svg": "trk([20, 30, 40, None], cell=60, h=50, fs=24)"
+    "svg": "trk([20, 30, 40, '?'], cell=60, h=50, fs=24)"
+   },
+   "gform": {
+    "prompt": "Count in 10s to find the missing number.",
+    "help": "Count in 10s with me. 20, 30, 40. What number goes where the question mark is?",
+    "rephrased": false
    },
    "review": [
     {
-     "change": "dropped the code(s) above the grade (2.MD.B.6)",
+     "change": "dropped the code(s) above the grade (2.MD.B.6); the empty box in the track is now a \"?\" (no answer box inside a picture: the curriculum lead, 28 Nov), so the prompt and the read-aloud line say \"missing number\" / \"question mark\"",
      "flag": false
     }
    ]
@@ -2257,7 +2544,7 @@
    "ccss": [
     "1.NBT.A.1"
    ],
-   "prompt": "Count in 10s to fill the empty box.",
+   "prompt": "Count in 10s to find the missing number.",
    "answer": "80",
    "accept": [
     "80",
@@ -2266,7 +2553,7 @@
    "kind": "number",
    "choices": [],
    "picture": "A big number track of 4 boxes: 50, 60, 70, then an empty box",
-   "read_aloud": "Count in 10s with me. 50, 60, 70. What number goes in the empty box?",
+   "read_aloud": "Count in 10s with me. 50, 60, 70. What number goes where the question mark is?",
    "role": "Prerequisite step: count in 10s",
    "source_lesson": "g1-10s-on-the-number-line-to-100",
    "source_title": "10s on the number line to 100",
@@ -2277,11 +2564,16 @@
    "lesson_visual": "g1-10s-on-the-number-line-to-100, Prereq 1; defs/g1_10s_on_the_number_line_to_100.py, trk([10, 20, 30, None], cell=60, h=50, fs=24); a big 4-box number track, 3 numbers then an empty box; item: same, new numbers",
    "changed_in_rework": "Picture changed to the lesson's number track (was tens rods); same numbers; CCSS set to the lesson's; Visual matched to lesson",
    "render": {
-    "svg": "trk([50, 60, 70, None], cell=60, h=50, fs=24)"
+    "svg": "trk([50, 60, 70, '?'], cell=60, h=50, fs=24)"
+   },
+   "gform": {
+    "prompt": "Count in 10s to find the missing number.",
+    "help": "Count in 10s with me. 50, 60, 70. What number goes where the question mark is?",
+    "rephrased": false
    },
    "review": [
     {
-     "change": "dropped the code(s) above the grade (2.MD.B.6)",
+     "change": "dropped the code(s) above the grade (2.MD.B.6); the empty box in the track is now a \"?\" (as Form A)",
      "flag": false
     }
    ]
@@ -2320,6 +2612,11 @@
    "changed_in_rework": "New numbers (4 tens 7 ones is the lesson's I Do 2); prompt changed to the lesson's 'Write the number.'; picture has no chart, as in the lesson; Visual matched to lesson",
    "render": {
     "svg": "B10(5, 6)"
+   },
+   "gform": {
+    "prompt": "Write the number.",
+    "help": "Here are 5 tens and 6 ones. Write the number.",
+    "rephrased": false
    }
   },
   {
@@ -2356,6 +2653,11 @@
    "changed_in_rework": "Prompt changed to the lesson's 'Write the number.'; picture has no chart, as in the lesson; Visual matched to lesson",
    "render": {
     "svg": "B10(6, 2)"
+   },
+   "gform": {
+    "prompt": "Write the number.",
+    "help": "Here are 6 tens and 2 ones. Write the number.",
+    "rephrased": false
    }
   },
   {
@@ -2398,6 +2700,11 @@
    "render": {
     "svg": "tabs(63, 36)",
     "work": "big('63 ', BS(A), ' 36')"
+   },
+   "gform": {
+    "prompt": "Write <, > or = for 63 □ 36.",
+    "help": "Is 63 less than, greater than, or equal to 36? Choose the sign.",
+    "rephrased": false
    }
   },
   {
@@ -2440,6 +2747,11 @@
    "render": {
     "svg": "tabs(29, 41)",
     "work": "big('29 ', BS(A), ' 41')"
+   },
+   "gform": {
+    "prompt": "Write <, > or = for 29 □ 41.",
+    "help": "Is 29 less than, greater than, or equal to 41? Choose the sign.",
+    "rephrased": false
    }
   },
   {
@@ -2475,7 +2787,12 @@
    "lesson_visual": "g2-partition-numbers-to-100, You Do 2; defs/g2_partition_numbers_to_100.py, pwb(91, [90, None], r=56); a big part-whole model of circles, whole on top, one part empty; item: same, new numbers",
    "changed_in_rework": "Prompt changed to the lesson's 'Find the missing part.'; base 10 removed so the picture matches the lesson; Visual matched to lesson",
    "render": {
-    "svg": "pwb(36, [30, None], r=56)"
+    "svg": "pwb(36, [30, '?'], r=56)"
+   },
+   "gform": {
+    "prompt": "Find the missing part.",
+    "help": "The whole is 36. One part is 30. Find the missing part.",
+    "rephrased": false
    }
   },
   {
@@ -2511,7 +2828,12 @@
    "lesson_visual": "g2-partition-numbers-to-100, You Do 2; defs/g2_partition_numbers_to_100.py, pwb(91, [90, None], r=56); a big part-whole model of circles, whole on top, one part empty; item: same, new numbers",
    "changed_in_rework": "Prompt changed to the lesson's 'Find the missing part.'; base 10 removed so the picture matches the lesson; Visual matched to lesson",
    "render": {
-    "svg": "pwb(54, [50, None], r=56)"
+    "svg": "pwb(54, [50, '?'], r=56)"
+   },
+   "gform": {
+    "prompt": "Find the missing part.",
+    "help": "The whole is 54. One part is 50. Find the missing part.",
+    "rephrased": false
    }
   },
   {
@@ -2548,6 +2870,11 @@
    "changed_in_rework": "New number: 3 hundreds 0 tens 5 ones copied the lesson's We Do 2; picture changed to place value counters in a chart, as in the lesson (was base 10); Visual matched to lesson",
    "render": {
     "svg": "pv3(7, 0, 4)"
+   },
+   "gform": {
+    "prompt": "Write the number shown.",
+    "help": "Look at the place value chart. 7 hundreds, 0 tens and 4 ones. Write the number.",
+    "rephrased": false
    }
   },
   {
@@ -2584,6 +2911,11 @@
    "changed_in_rework": "Picture changed to place value counters in a chart, as in the lesson (was base 10); Visual matched to lesson",
    "render": {
     "svg": "pv3(6, 4, 0)"
+   },
+   "gform": {
+    "prompt": "Write the number shown.",
+    "help": "Look at the place value chart. 6 hundreds, 4 tens and 0 ones. Write the number.",
+    "rephrased": false
    }
   },
   {
@@ -2621,6 +2953,11 @@
    "changed_in_rework": "Prompt verb now 'Find' and picture is the lesson's base 10 (was a place value chart); Visual matched to lesson",
    "render": {
     "svg": "svg.base10_hto(4, 5, 2, s=6)"
+   },
+   "gform": {
+    "prompt": "Find 100 more than 452.",
+    "help": "Look at the base 10. Find 100 more than 452.",
+    "rephrased": false
    }
   },
   {
@@ -2658,6 +2995,11 @@
    "changed_in_rework": "New number: 100 more than 718 copied the lesson's You Do 6; prompt verb now 'Find' and picture is the lesson's base 10 (was a place value chart); Visual matched to lesson",
    "render": {
     "svg": "svg.base10_hto(6, 2, 7, s=6)"
+   },
+   "gform": {
+    "prompt": "Find 100 more than 627.",
+    "help": "Look at the base 10. Find 100 more than 627.",
+    "rephrased": false
    }
   },
   {
@@ -2696,6 +3038,11 @@
    "changed_in_rework": "New item: comparing 3-digit numbers has no G3 lesson in this strand; now the lesson's place value counters; Visual matched to lesson",
    "render": {
     "svg": "svg.pv_counters(3, 5, 2, r=19)"
+   },
+   "gform": {
+    "prompt": "Write the number shown.",
+    "help": "Look at the counters. Write the number shown.",
+    "rephrased": false
    },
    "review": [
     {
@@ -2741,6 +3088,11 @@
    "changed_in_rework": "New item: comparing 3-digit numbers has no G3 lesson in this strand; now the lesson's place value counters; Visual matched to lesson",
    "render": {
     "svg": "svg.pv_counters(6, 2, 8, r=19)"
+   },
+   "gform": {
+    "prompt": "Write the number shown.",
+    "help": "Look at the counters. Write the number shown.",
+    "rephrased": false
    }
   },
   {
@@ -2776,6 +3128,11 @@
    "changed_in_rework": "New item: rounding to the nearest 100 moved here so items 2 and 3 are different types (was round to the nearest 10); Visual matched to lesson",
    "render": {
     "svg": "half(600, 700, 640)"
+   },
+   "gform": {
+    "prompt": "Round 640 to the nearest 100.",
+    "help": "Round 640 to the nearest 100. Is it closer to 600 or 700?",
+    "rephrased": false
    }
   },
   {
@@ -2811,6 +3168,11 @@
    "changed_in_rework": "New item: rounding to the nearest 100 moved here so items 2 and 3 are different types (was round to the nearest 10); Visual matched to lesson",
    "render": {
     "svg": "half(300, 400, 370)"
+   },
+   "gform": {
+    "prompt": "Round 370 to the nearest 100.",
+    "help": "Round 370 to the nearest 100. Is it closer to 300 or 400?",
+    "rephrased": false
    }
   },
   {
@@ -2852,6 +3214,11 @@
    "changed_in_rework": "New item: nearest 100 reasoning had no lesson problem of this type; now the lesson's 'circle the numbers that round to', nearest 10, one correct card (halfway case); Visual matched to lesson",
    "render": {
     "svg": null
+   },
+   "gform": {
+    "prompt": "Choose the number that rounds to 560.",
+    "help": "Which number rounds to 560 when you round to the nearest 10? 554, 555, or 566?",
+    "rephrased": false
    }
   },
   {
@@ -2893,6 +3260,11 @@
    "changed_in_rework": "New item: nearest 100 reasoning had no lesson problem of this type; now the lesson's 'circle the numbers that round to', nearest 10, one correct card (halfway case); Visual matched to lesson",
    "render": {
     "svg": null
+   },
+   "gform": {
+    "prompt": "Choose the number that rounds to 430.",
+    "help": "Which number rounds to 430 when you round to the nearest 10? 424, 425, or 436?",
+    "rephrased": false
    }
   },
   {
@@ -2931,6 +3303,11 @@
    "changed_in_rework": "New item: the 300 to 400 line was below the G4 lessons; now the lesson's 10,000-wide line marked in 1,000s; Visual matched to lesson",
    "render": {
     "svg": "nline(70000, 80000, 1000, at=73000)"
+   },
+   "gform": {
+    "prompt": "Write the number the arrow points to.",
+    "help": "Look at the number line from 70,000 to 80,000. What number is the arrow pointing to?",
+    "rephrased": false
    }
   },
   {
@@ -2969,6 +3346,11 @@
    "changed_in_rework": "New item: the 300 to 400 line was below the G4 lessons; now the lesson's 10,000-wide line marked in 1,000s; Visual matched to lesson",
    "render": {
     "svg": "nline(20000, 30000, 1000, at=26000)"
+   },
+   "gform": {
+    "prompt": "Write the number the arrow points to.",
+    "help": "Look at the number line from 20,000 to 30,000. What number is the arrow pointing to?",
+    "rephrased": false
    }
   },
   {
@@ -3006,6 +3388,11 @@
    "changed_in_rework": "Visual matched to lesson",
    "render": {
     "svg": "rline(6000, 7000, 6712, step=100)"
+   },
+   "gform": {
+    "prompt": "Round 6,712 to the nearest 1,000.",
+    "help": "Round 6,712 to the nearest 1,000. Is it closer to 6,000 or 7,000?",
+    "rephrased": false
    }
   },
   {
@@ -3043,6 +3430,11 @@
    "changed_in_rework": "Visual matched to lesson",
    "render": {
     "svg": "rline(3000, 4000, 3481, step=100)"
+   },
+   "gform": {
+    "prompt": "Round 3,481 to the nearest 1,000.",
+    "help": "Round 3,481 to the nearest 1,000. Is it closer to 3,000 or 4,000?",
+    "rephrased": false
    }
   },
   {
@@ -3081,6 +3473,11 @@
    "changed_in_rework": "New item: count back through zero (G4.NBT.5) has no lesson in this strand; now 10,000 more on the lesson's place value chart; Visual matched to lesson",
    "render": {
     "svg": "pvchart([53742], cols=COLS5, hot='TTh')"
+   },
+   "gform": {
+    "prompt": "Find 10,000 more than 53,742.",
+    "help": "Look at the place value chart. Find 10,000 more than 53,742.",
+    "rephrased": false
    }
   },
   {
@@ -3119,6 +3516,11 @@
    "changed_in_rework": "New item: count back through zero (G4.NBT.5) has no lesson in this strand; now 10,000 more on the lesson's place value chart; Visual matched to lesson",
    "render": {
     "svg": "pvchart([46219], cols=COLS5, hot='TTh')"
+   },
+   "gform": {
+    "prompt": "Find 10,000 more than 46,219.",
+    "help": "Look at the place value chart. Find 10,000 more than 46,219.",
+    "rephrased": false
    }
   },
   {
@@ -3157,6 +3559,11 @@
    "changed_in_rework": "New numbers and the lesson's grouped 7-digit chart (was a 5-digit chart with the digit highlighted); Visual matched to lesson",
    "render": {
     "svg": "pvc(2573104, C7, group=True, mode='digits')"
+   },
+   "gform": {
+    "prompt": "Write the value of the 7 in 2,573,104.",
+    "help": "Look at the number 2,573,104. What is the value of the 7?",
+    "rephrased": false
    }
   },
   {
@@ -3195,6 +3602,11 @@
    "changed_in_rework": "New numbers and the lesson's grouped 7-digit chart (was a 5-digit chart with the digit highlighted); Visual matched to lesson",
    "render": {
     "svg": "pvc(3268450, C7, group=True, mode='digits')"
+   },
+   "gform": {
+    "prompt": "Write the value of the 6 in 3,268,450.",
+    "help": "Look at the number 3,268,450. What is the value of the 6?",
+    "rephrased": false
    }
   },
   {
@@ -3237,6 +3649,11 @@
    "render": {
     "svg": "pvchart([385214, 385124], cols=COLS6, hot='H')",
     "work": "big('385,214 ', BS(A), ' 385,124')"
+   },
+   "gform": {
+    "prompt": "Write <, > or = for 385,214 □ 385,124.",
+    "help": "Is 385,214 less than, greater than, or equal to 385,124? Choose the sign.",
+    "rephrased": false
    }
   },
   {
@@ -3279,6 +3696,11 @@
    "render": {
     "svg": "pvchart([602731, 620371], cols=COLS6, hot='TTh')",
     "work": "big('602,731 ', BS(A), ' 620,371')"
+   },
+   "gform": {
+    "prompt": "Write <, > or = for 602,731 □ 620,371.",
+    "help": "Is 602,731 less than, greater than, or equal to 620,371? Choose the sign.",
+    "rephrased": false
    }
   },
   {
@@ -3316,7 +3738,12 @@
    "lesson_visual": "g5-powers-of-10, I Do 1; defs/g5_powers_of_10.py, shift(256, C6, 2, lab=\"× 100\"); two rows of a digit chart, arrows move each digit left, write-in boxes below; item: same, new number",
    "changed_in_rework": "New item: decimals × powers of 10 have no lesson in this strand; now a whole number × 100 on the lesson's digit-shift chart; Visual matched to lesson",
    "render": {
-    "svg": "shift(163, C6, 2, lab='× 100')"
+    "svg": "shift(163, C6, 2, lab='× 100', b_='')"
+   },
+   "gform": {
+    "prompt": "Find 163 × 100.",
+    "help": "Find 163 times 100.",
+    "rephrased": false
    }
   },
   {
@@ -3354,7 +3781,12 @@
    "lesson_visual": "g5-powers-of-10, You Do 1; defs/g5_powers_of_10.py, shift(47, C6, 3, lab=\"× 1,000\"); two rows of a digit chart, arrows move each digit left, write-in boxes below; item: same, new number",
    "changed_in_rework": "New item: decimals × powers of 10 have no lesson in this strand; now a whole number × 1,000 on the lesson's digit-shift chart; Visual matched to lesson",
    "render": {
-    "svg": "shift(52, C6, 3, lab='× 1,000')"
+    "svg": "shift(52, C6, 3, lab='× 1,000', b_='')"
+   },
+   "gform": {
+    "prompt": "Find 52 × 1,000.",
+    "help": "Find 52 times 1,000.",
+    "rephrased": false
    }
   },
   {
@@ -3395,6 +3827,11 @@
    "render": {
     "svg": "stack(tf(5, s=64), cards([4, 5, 6]))",
     "incircle": true
+   },
+   "gform": {
+    "prompt": "Choose how many counters there are.",
+    "help": "Look at the ten frame. Count the counters. Circle how many.",
+    "rephrased": false
    }
   },
   {
@@ -3435,6 +3872,11 @@
    "render": {
     "svg": "stack(side(group('ball', 6, s=52, per=4), group('ball', 2, s=52, per=3, cols=['#3fae5a']), gap=50), cards([2, 8, 6], w=90, h=104, fs=62, gap=40), gap=36, write=True)",
     "incircle": true
+   },
+   "gform": {
+    "prompt": "Choose how many balls there are now.",
+    "help": "There are 6 balls. Then 2 more come. Circle how many balls there are now.",
+    "rephrased": false
    }
   },
   {
@@ -3475,6 +3917,11 @@
    "render": {
     "svg": "side(plate(7, 'bun', per=4, cross=2), cards([2, 5, 7]))",
     "incircle": true
+   },
+   "gform": {
+    "prompt": "Choose how many buns are left.",
+    "help": "There were 7 buns. 2 buns were taken away. Circle how many buns are left.",
+    "rephrased": false
    }
   },
   {
@@ -3515,6 +3962,11 @@
    "render": {
     "svg": "stack(tf(8, s=64), cards([7, 8, 9]))",
     "incircle": true
+   },
+   "gform": {
+    "prompt": "Choose how many counters there are.",
+    "help": "Look at the ten frame. Count the counters. Circle how many.",
+    "rephrased": false
    }
   },
   {
@@ -3555,6 +4007,11 @@
    "render": {
     "svg": "stack(side(group('ball', 3, s=52, per=4), group('ball', 4, s=52, per=3, cols=['#3fae5a']), gap=50), cards([4, 7, 3], w=90, h=104, fs=62, gap=40), gap=36, write=True)",
     "incircle": true
+   },
+   "gform": {
+    "prompt": "Choose how many balls there are now.",
+    "help": "There are 3 balls. Then 4 more come. Circle how many balls there are now.",
+    "rephrased": false
    }
   },
   {
@@ -3595,6 +4052,11 @@
    "render": {
     "svg": "side(plate(9, 'bun', per=4, cross=3), cards([3, 6, 9]))",
     "incircle": true
+   },
+   "gform": {
+    "prompt": "Choose how many buns are left.",
+    "help": "There were 9 buns. 3 buns were taken away. Circle how many buns are left.",
+    "rephrased": false
    }
   },
   {
@@ -3630,6 +4092,11 @@
    "changed_in_rework": "Kept skill, picture and numbers changed: loose cubes became the lesson's bear ten frame; 3 + 2 (not the lesson's 4 + 3); Visual matched to lesson",
    "render": {
     "svg": "two('bear', 3, 'bear', 2, WB, BRN)"
+   },
+   "gform": {
+    "prompt": "Count how many bears there are altogether.",
+    "help": "Here are 3 white bears and 2 brown bears. How many bears are there altogether?",
+    "rephrased": false
    }
   },
   {
@@ -3666,6 +4133,11 @@
    "render": {
     "svg": "_tf(3, cell=40)",
     "work": "big('3 + ', B(A), ' = 10')"
+   },
+   "gform": {
+    "prompt": "Find the missing number in 3 + □ = 10.",
+    "help": "3 plus what makes 10? Look at the ten frame.",
+    "rephrased": false
    }
   },
   {
@@ -3702,6 +4174,11 @@
    "render": {
     "svg": "line(1, 9, 8, 0, rings=())",
     "work": "big('8 − 6 = ', B(A))"
+   },
+   "gform": {
+    "prompt": "Start at 8 on the number line. Jump back 6. What number do you land on?",
+    "help": "Find 8 on the number line. Draw 6 jumps back. Where do you land?",
+    "rephrased": true
    }
   },
   {
@@ -3737,6 +4214,11 @@
    "changed_in_rework": "Kept skill, picture and numbers changed: loose cubes became the lesson's bear ten frame; 5 + 2 (3 + 4 matched the lesson's 4 + 3); Visual matched to lesson",
    "render": {
     "svg": "two('bear', 5, 'bear', 2, WB, BRN)"
+   },
+   "gform": {
+    "prompt": "Count how many bears there are altogether.",
+    "help": "Here are 5 white bears and 2 brown bears. How many bears are there altogether?",
+    "rephrased": false
    }
   },
   {
@@ -3773,6 +4255,11 @@
    "render": {
     "svg": "_tf(6, cell=40)",
     "work": "big('6 + ', B(A), ' = 10')"
+   },
+   "gform": {
+    "prompt": "Find the missing number in 6 + □ = 10.",
+    "help": "6 plus what makes 10? Look at the ten frame.",
+    "rephrased": false
    }
   },
   {
@@ -3809,6 +4296,11 @@
    "render": {
     "svg": "line(2, 10, 9, 0, rings=())",
     "work": "big('9 − 6 = ', B(A))"
+   },
+   "gform": {
+    "prompt": "Start at 9 on the number line. Jump back 6. What number do you land on?",
+    "help": "Find 9 on the number line. Draw 6 jumps back. Where do you land?",
+    "rephrased": true
    }
   },
   {
@@ -3845,6 +4337,11 @@
    "render": {
     "svg": null,
     "work": "big('9 − 4 = ', B(A))"
+   },
+   "gform": {
+    "prompt": "Find 9 − 4.",
+    "help": "Take away. 9 take away 4. What is left?",
+    "rephrased": false
    }
   },
   {
@@ -3881,6 +4378,11 @@
    "changed_in_rework": "Numbers changed: 38 + 25 was almost the lesson's 38 + 24; now 39 + 25; Visual matched to lesson",
    "render": {
     "svg": "TC([(3, 9), (2, 5)], s=16, cs=24)"
+   },
+   "gform": {
+    "prompt": "The picture shows 39 and 25 in tens and ones. What is 39 + 25?",
+    "help": "Use the base 10. Add 39 and 25. What is the total?",
+    "rephrased": true
    }
   },
   {
@@ -3917,6 +4419,11 @@
    "render": {
     "svg": "bm(16, [9, '?'], W=BW)",
     "work": "big('9 + ', B(A), ' = 16')"
+   },
+   "gform": {
+    "prompt": "Find the missing number in 9 + □ = 16.",
+    "help": "9 plus what makes 16? Look at the bar model.",
+    "rephrased": false
    }
   },
   {
@@ -3953,6 +4460,11 @@
    "render": {
     "svg": null,
     "work": "big('10 − 6 = ', B(A))"
+   },
+   "gform": {
+    "prompt": "Find 10 − 6.",
+    "help": "Take away. 10 take away 6. What is left?",
+    "rephrased": false
    }
   },
   {
@@ -3989,6 +4501,11 @@
    "changed_in_rework": "Prompt worded as in the lesson (Use base 10); numbers kept; Visual matched to lesson",
    "render": {
     "svg": "TC([(4, 7), (3, 6)], s=16, cs=24)"
+   },
+   "gform": {
+    "prompt": "The picture shows 47 and 36 in tens and ones. What is 47 + 36?",
+    "help": "Use the base 10. Add 47 and 36. What is the total?",
+    "rephrased": true
    }
   },
   {
@@ -4025,6 +4542,11 @@
    "render": {
     "svg": "bm(14, [6, '?'], W=BW)",
     "work": "big('6 + ', B(A), ' = 14')"
+   },
+   "gform": {
+    "prompt": "Find the missing number in 6 + □ = 14.",
+    "help": "6 plus what makes 14? Look at the bar model.",
+    "rephrased": false
    }
   },
   {
@@ -4060,6 +4582,11 @@
    "changed_in_rework": "Rewritten: adding three 1-digit numbers is a G1 lesson, not G2; now the G2 lesson's add-the-tens step; Visual matched to lesson",
    "render": {
     "svg": "plus(b10(20, 7), b10(50, 7), b10(10, 7), fs=24)"
+   },
+   "gform": {
+    "prompt": "Add the tens: 20 + 50 + 10.",
+    "help": "Add the tens. 20 plus 50 plus 10. What is the total?",
+    "rephrased": false
    }
   },
   {
@@ -4096,8 +4623,14 @@
    "lesson_visual": "g2-add-two-numbers-across-a-10, We Do 2; defs/g2_add_two_numbers_across_a_10.py, cm(\"225\", \"147\"): a column addition grid, H T O headings, answer row empty",
    "changed_in_rework": "Picture note only: the lesson shows the column grid alone; numbers kept; Visual matched to lesson",
    "render": {
-    "svg": "cm('256', '137')",
-    "work": "frame(B(A))"
+    "svg": "cm('256', '137', ans='   ')",
+    "work": "frame(B(A))",
+    "minh": 45
+   },
+   "gform": {
+    "prompt": "Add 256 and 137.",
+    "help": "Add 256 and 137. Use the column method. What is the total?",
+    "rephrased": false
    }
   },
   {
@@ -4134,8 +4667,14 @@
    "lesson_visual": "g2-subtract-a-2-digit-number-from-a-3-digit-number, We Do 1; defs/g2_subtract_2digit_from_3digit.py, colm(\"253\", \"27\", \"−\"): a column subtraction grid, H T O, the 2-digit number under the tens and ones",
    "changed_in_rework": "Numbers changed: 352 − 27 was almost the lesson's 351 − 26 (same answer 325); now 374 − 46; Visual matched to lesson",
    "render": {
-    "svg": "colm('374', '46', '−')",
-    "work": "frame(B(A))"
+    "svg": "colm('374', '46', '−', ans='   ')",
+    "work": "frame(B(A))",
+    "minh": 45
+   },
+   "gform": {
+    "prompt": "Subtract 46 from 374.",
+    "help": "Start with 374. Subtract 46. Use the column method. What is the answer?",
+    "rephrased": false
    }
   },
   {
@@ -4171,6 +4710,11 @@
    "changed_in_rework": "Rewritten: adding three 1-digit numbers is a G1 lesson, not G2; now the G2 lesson's add-the-tens step; Visual matched to lesson",
    "render": {
     "svg": "plus(b10(60, 7), b10(10, 7), b10(20, 7), fs=24)"
+   },
+   "gform": {
+    "prompt": "Add the tens: 60 + 10 + 20.",
+    "help": "Add the tens. 60 plus 10 plus 20. What is the total?",
+    "rephrased": false
    }
   },
   {
@@ -4207,8 +4751,14 @@
    "lesson_visual": "g2-add-two-numbers-across-a-10, We Do 2; defs/g2_add_two_numbers_across_a_10.py, cm(\"225\", \"147\"): a column addition grid, H T O headings, answer row empty",
    "changed_in_rework": "Picture note only: the lesson shows the column grid alone; numbers kept; Visual matched to lesson",
    "render": {
-    "svg": "cm('418', '265')",
-    "work": "frame(B(A))"
+    "svg": "cm('418', '265', ans='   ')",
+    "work": "frame(B(A))",
+    "minh": 45
+   },
+   "gform": {
+    "prompt": "Add 418 and 265.",
+    "help": "Add 418 and 265. Use the column method. What is the total?",
+    "rephrased": false
    }
   },
   {
@@ -4245,8 +4795,14 @@
    "lesson_visual": "g2-subtract-a-2-digit-number-from-a-3-digit-number, We Do 1; defs/g2_subtract_2digit_from_3digit.py, colm(\"253\", \"27\", \"−\"): a column subtraction grid, H T O, the 2-digit number under the tens and ones",
    "changed_in_rework": "Picture note only: column grid as in the lesson (no base 10 chart); numbers kept; Visual matched to lesson",
    "render": {
-    "svg": "colm('471', '38', '−')",
-    "work": "frame(B(A))"
+    "svg": "colm('471', '38', '−', ans='   ')",
+    "work": "frame(B(A))",
+    "minh": 45
+   },
+   "gform": {
+    "prompt": "Subtract 38 from 471.",
+    "help": "Start with 471. Subtract 38. Use the column method. What is the answer?",
+    "rephrased": false
    }
   },
   {
@@ -4282,6 +4838,11 @@
    "changed_in_rework": "Rewritten: no G3 lesson in this strand has complements to 100; now the bar model whole step; Visual matched to lesson",
    "render": {
     "svg": "bar([(50, '50'), (30, '30')], whole='?', w=170, h=56)"
+   },
+   "gform": {
+    "prompt": "Find the whole of the bar model.",
+    "help": "The parts are 50 and 30. Find the whole.",
+    "rephrased": false
    }
   },
   {
@@ -4318,8 +4879,14 @@
    "lesson_visual": "g3-subtract-two-4-digit-numbers-more-than-one-exchange, I Do 2; defs/g3_subtract_4digit_more_than_one_exchange.py, colm(\"402\", \"119\", \"−\"): a column subtraction grid, H T O, a zero in the tens",
    "changed_in_rework": "Picture note only: the lesson shows the column grid alone; numbers kept; Visual matched to lesson",
    "render": {
-    "svg": "colm('704', '358', '−')",
-    "work": "frame(B(A))"
+    "svg": "colm('704', '358', '−', ans='   ')",
+    "work": "frame(B(A))",
+    "minh": 45
+   },
+   "gform": {
+    "prompt": "Subtract 358 from 704.",
+    "help": "Start with 704. Subtract 358. Use the column method. What is the answer?",
+    "rephrased": false
    }
   },
   {
@@ -4361,6 +4928,11 @@
    "render": {
     "svg": "PW([(487, '487'), (312, '312')], '?')",
     "work": "frame('About ', B('800')) + ch('makes sense', 'does not make sense', right=1)"
+   },
+   "gform": {
+    "prompt": "Omar says 487 + 312 = 699. Round each number to the nearest 100. Does his answer make sense?",
+    "help": "Omar says 487 plus 312 is 699. Round each number to the nearest 100. Write about how much. Circle makes sense or does not make sense.",
+    "rephrased": true
    }
   },
   {
@@ -4396,6 +4968,11 @@
    "changed_in_rework": "Rewritten: no G3 lesson in this strand has complements to 100; now the bar model whole step; Visual matched to lesson",
    "render": {
     "svg": "bar([(40, '40'), (50, '50')], whole='?', w=170, h=56)"
+   },
+   "gform": {
+    "prompt": "Find the whole of the bar model.",
+    "help": "The parts are 40 and 50. Find the whole.",
+    "rephrased": false
    }
   },
   {
@@ -4432,8 +5009,14 @@
    "lesson_visual": "g3-subtract-two-4-digit-numbers-more-than-one-exchange, I Do 2; defs/g3_subtract_4digit_more_than_one_exchange.py, colm(\"402\", \"119\", \"−\"): a column subtraction grid, H T O, a zero in the tens",
    "changed_in_rework": "Picture note only: the lesson shows the column grid alone; numbers kept (lesson You Do 6 is 803 − 447, a different problem); Visual matched to lesson",
    "render": {
-    "svg": "colm('803', '476', '−')",
-    "work": "frame(B(A))"
+    "svg": "colm('803', '476', '−', ans='   ')",
+    "work": "frame(B(A))",
+    "minh": 45
+   },
+   "gform": {
+    "prompt": "Subtract 476 from 803.",
+    "help": "Start with 803. Subtract 476. Use the column method. What is the answer?",
+    "rephrased": false
    }
   },
   {
@@ -4475,6 +5058,11 @@
    "render": {
     "svg": "PW([(296, '296'), (405, '405')], '?')",
     "work": "frame('About ', B('700')) + ch('makes sense', 'does not make sense', right=1)"
+   },
+   "gform": {
+    "prompt": "Omar says 296 + 405 = 601. Round each number to the nearest 100. Does his answer make sense?",
+    "help": "Omar says 296 plus 405 is 601. Round each number to the nearest 100. Write about how much. Circle makes sense or does not make sense.",
+    "rephrased": true
    }
   },
   {
@@ -4514,6 +5102,11 @@
     "svg": null,
     "calc": true,
     "work": "big('476 + 358 =')"
+   },
+   "gform": {
+    "prompt": "Add 476 and 358.",
+    "help": "Add 476 and 358. Use the column method. What is the total?",
+    "rephrased": false
    }
   },
   {
@@ -4552,8 +5145,14 @@
    "lesson_visual": "g4-subtract-whole-numbers-with-more-than-four-digits, We Do 1; defs/g4_subtract_whole_numbers_more_than_four_digits.py, S(4214, 2539) = colpic(op=\"−\"): headed place value columns, top number over bottom, an empty box in each answer column",
    "changed_in_rework": "Visual matched to lesson",
    "render": {
-    "svg": "S(6203, 2748)",
-    "work": "frame(B(A))"
+    "svg": "S(6203, 2748, blanks=False)",
+    "work": "frame(B(A))",
+    "minh": 45
+   },
+   "gform": {
+    "prompt": "Subtract 2,748 from 6,203.",
+    "help": "Start with 6,203. Subtract 2,748. Use the column method. What is the answer?",
+    "rephrased": false
    }
   },
   {
@@ -4591,6 +5190,11 @@
    "changed_in_rework": "Rewritten: add-then-take-off bar had no lesson match; now the lesson's total minus two parts bar; Visual matched to lesson",
    "render": {
     "svg": "bars([('', [(380, '380', BL), (415, '415', GR), (455, '?', 'white')])], 0.26, total=True, total_lab='1,250')"
+   },
+   "gform": {
+    "prompt": "Find the books left: 1,250 books, 380 lent, then 415 lent.",
+    "help": "A school has 1,250 books. It lends 380 books on Monday. It lends 415 books on Tuesday. How many books are left?",
+    "rephrased": false
    },
    "review": [
     {
@@ -4636,6 +5240,11 @@
     "svg": null,
     "calc": true,
     "work": "big('587 + 265 =')"
+   },
+   "gform": {
+    "prompt": "Add 587 and 265.",
+    "help": "Add 587 and 265. Use the column method. What is the total?",
+    "rephrased": false
    }
   },
   {
@@ -4674,8 +5283,14 @@
    "lesson_visual": "g4-subtract-whole-numbers-with-more-than-four-digits, We Do 1; defs/g4_subtract_whole_numbers_more_than_four_digits.py, S(4214, 2539) = colpic(op=\"−\"): headed place value columns, top number over bottom, an empty box in each answer column",
    "changed_in_rework": "Visual matched to lesson",
    "render": {
-    "svg": "S(7042, 3586)",
-    "work": "frame(B(A))"
+    "svg": "S(7042, 3586, blanks=False)",
+    "work": "frame(B(A))",
+    "minh": 45
+   },
+   "gform": {
+    "prompt": "Subtract 3,586 from 7,042.",
+    "help": "Start with 7,042. Subtract 3,586. Use the column method. What is the answer?",
+    "rephrased": false
    }
   },
   {
@@ -4713,6 +5328,11 @@
    "changed_in_rework": "Rewritten: take-off-then-add bar had no lesson match; now the lesson's total minus two parts bar; Visual matched to lesson",
    "render": {
     "svg": "bars([('', [(1125, '1,125', BL), (460, '460', GR), (755, '?', 'white')])], 0.14, total=True, total_lab='2,340')"
+   },
+   "gform": {
+    "prompt": "Find the eggs left: 2,340 eggs, 1,125 sold, then 460 sold.",
+    "help": "A farm has 2,340 eggs. It sells 1,125 eggs on Monday. It sells 460 eggs on Tuesday. How many eggs are left?",
+    "rephrased": false
    },
    "review": [
     {
@@ -4762,6 +5382,11 @@
     "work": "big('3,648 + 2,795 =')"
    },
    "ccss_note": "G5 has no whole-number add and subtract standard (Strand Map note)",
+   "gform": {
+    "prompt": "Add 3,648 and 2,795.",
+    "help": "Add 3,648 and 2,795. Use the column method. What is the total?",
+    "rephrased": false
+   },
    "review": [
     {
      "change": "G5 has no whole-number add/subtract standard: coded 4.NBT.B.4 (the source lesson's code), as the Strand Map note says",
@@ -4815,6 +5440,11 @@
     "wide": true
    },
    "ccss_note": "G5 has no whole-number add and subtract standard (Strand Map note)",
+   "gform": {
+    "prompt": "Find the money left: get QR 14,375 and QR 8,650, spend QR 16,000.",
+    "help": "A club gets QR 14,375 in May. It gets QR 8,650 in June. Then it spends QR 16,000. How much money is left?",
+    "rephrased": false
+   },
    "review": [
     {
      "change": "prompt was 19 words; kind money (a QR answer); accept adds \"7,025 QR\" and \"7025 QR\" (the word forms are kept)",
@@ -4861,6 +5491,11 @@
    "render": {
     "svg": "pv_calc('4.5', '1.275', '−')",
     "work": "frame(B(A))"
+   },
+   "gform": {
+    "prompt": "Subtract 1.275 from 4.5.",
+    "help": "Start with 4 point 5. Subtract 1 point 2 7 5. Line up the decimal points. What is the answer?",
+    "rephrased": false
    }
   },
   {
@@ -4903,7 +5538,12 @@
     "calc": true,
     "work": "big('5,476 + 1,858 =')"
    },
-   "ccss_note": "G5 has no whole-number add and subtract standard (Strand Map note)"
+   "ccss_note": "G5 has no whole-number add and subtract standard (Strand Map note)",
+   "gform": {
+    "prompt": "Add 5,476 and 1,858.",
+    "help": "Add 5,476 and 1,858. Use the column method. What is the total?",
+    "rephrased": false
+   }
   },
   {
    "id": "ADD-G5-B2",
@@ -4949,6 +5589,11 @@
     "wide": true
    },
    "ccss_note": "G5 has no whole-number add and subtract standard (Strand Map note)",
+   "gform": {
+    "prompt": "Find the money left: get QR 11,860 and QR 9,540, spend QR 13,500.",
+    "help": "A shop gets QR 11,860 in May. It gets QR 9,540 in June. Then it spends QR 13,500. How much money is left?",
+    "rephrased": false
+   },
    "review": [
     {
      "change": "prompt was 19 words; kind money (a QR answer); accept adds \"7,900 QR\" and \"7900 QR\" (the word form is kept)",
@@ -4990,6 +5635,11 @@
    "render": {
     "svg": "pv_calc('7.3', '2.648', '−')",
     "work": "frame(B(A))"
+   },
+   "gform": {
+    "prompt": "Subtract 2.648 from 7.3.",
+    "help": "Start with 7 point 3. Subtract 2 point 6 4 8. Line up the decimal points. What is the answer?",
+    "rephrased": false
    }
   },
   {
@@ -5025,6 +5675,11 @@
    "changed_in_rework": "Picture tweak: strawberries in a row as in the lesson (the lesson pictures have no oranges); 6, not the lesson's 5",
    "render": {
     "svg": "line_of('strawberry', 6, s=64, gap=16)"
+   },
+   "gform": {
+    "prompt": "Count the strawberries.",
+    "help": "Count the strawberries. How many strawberries are there?",
+    "rephrased": false
    }
   },
   {
@@ -5063,6 +5718,11 @@
    "render": {
     "svg": "to_share(12, 2, 'button', s=46, ws=100, w=200, per=5)",
     "work": "frame('Each teddy gets ', B(A), '.')"
+   },
+   "gform": {
+    "prompt": "Share 12 buttons equally between 2 teddies. How many buttons does each teddy get?",
+    "help": "Share 12 buttons between 2 teddies. How many buttons does each teddy get?",
+    "rephrased": true
    }
   },
   {
@@ -5104,6 +5764,11 @@
    "render": {
     "svg": "stack(PAIR(4, 1, 'apple'), thumbs(80), gap=24)",
     "incircle": true
+   },
+   "gform": {
+    "prompt": "Look at the 2 plates. Are they fair (the same on each plate)?",
+    "help": "Look at the 2 plates. Is it fair? Circle yes or no.",
+    "rephrased": true
    }
   },
   {
@@ -5139,6 +5804,11 @@
    "changed_in_rework": "Visual matched to lesson: strawberries, as in the source problem (was cookies); 7, not the lesson's 5",
    "render": {
     "svg": "line_of('strawberry', 7, s=64, gap=16)"
+   },
+   "gform": {
+    "prompt": "Count the strawberries.",
+    "help": "Count the strawberries. How many strawberries are there?",
+    "rephrased": false
    }
   },
   {
@@ -5177,6 +5847,11 @@
    "render": {
     "svg": "to_share(12, 3, 'cookie', s=46, ws=96, w=170, per=5)",
     "work": "frame('Each teddy gets ', B(A), '.')"
+   },
+   "gform": {
+    "prompt": "Share 12 cookies equally between 3 teddies. How many cookies does each teddy get?",
+    "help": "Share 12 cookies between 3 teddies. How many cookies does each teddy get?",
+    "rephrased": true
    }
   },
   {
@@ -5218,6 +5893,11 @@
    "render": {
     "svg": "stack(PAIR(4, 4, 'apple'), thumbs(80), gap=24)",
     "incircle": true
+   },
+   "gform": {
+    "prompt": "Look at the 2 plates. Are they fair (the same on each plate)?",
+    "help": "Look at the 2 plates. Is it fair? Circle yes or no.",
+    "rephrased": true
    }
   },
   {
@@ -5259,6 +5939,11 @@
     "incircle": true
    },
    "ccss_note": "readiness for 1.G.A.3: no K standard covers halves",
+   "gform": {
+    "prompt": "Choose the circle that shows a half.",
+    "help": "Look at the 2 circles. Which circle shows a half? Circle A or B.",
+    "rephrased": false
+   },
    "review": [
     {
      "change": "1.G.A.3 is above K and CCSS has no K fractions; K.G.B.6 (compose shapes: two halves make the whole) with the note \"readiness for 1.G.A.3\": decided by the curriculum lead (K fractions kept)",
@@ -5304,6 +5989,11 @@
     "work": "frame('Half of 10 is ', B(A), '.')"
    },
    "ccss_note": "readiness for 1.G.A.3: no K standard covers halves",
+   "gform": {
+    "prompt": "Share 10 cookies into 2 equal groups. How many cookies are in each group?",
+    "help": "Here are 10 cookies. Share them into 2 equal groups. Half of 10 is how many?",
+    "rephrased": true
+   },
    "review": [
     {
      "change": "the Sheet had no CCSS (\"None in CCSS\"); K.OA.A.3 (decompose 10 into pairs) fits half of 10, with the note \"readiness for 1.G.A.3\": decided by the curriculum lead",
@@ -5351,6 +6041,11 @@
     "svg": "one('square', size=140, cut=(H, 0), fill='#cdeac0')"
    },
    "ccss_note": "readiness for 1.G.A.3: no K standard covers halves",
+   "gform": {
+    "prompt": "Choose yes or no: is the square split in half?",
+    "help": "Look at the square. Is it split in half? Circle yes or no. Then circle equal or not equal.",
+    "rephrased": false
+   },
    "review": [
     {
      "change": "1.G.A.3 is above K and CCSS has no K fractions; K.G.B.6 (compose shapes: two halves make the whole) with the note \"readiness for 1.G.A.3\": decided by the curriculum lead (K fractions kept)",
@@ -5397,6 +6092,11 @@
     "incircle": true
    },
    "ccss_note": "readiness for 1.G.A.3: no K standard covers halves",
+   "gform": {
+    "prompt": "Choose the circle that shows a half.",
+    "help": "Look at the 2 circles. Which circle shows a half? Circle A or B.",
+    "rephrased": false
+   },
    "review": [
     {
      "change": "1.G.A.3 is above K and CCSS has no K fractions; K.G.B.6 (compose shapes: two halves make the whole) with the note \"readiness for 1.G.A.3\": decided by the curriculum lead (K fractions kept)",
@@ -5442,6 +6142,11 @@
     "work": "frame('Half of 8 is ', B(A), '.')"
    },
    "ccss_note": "readiness for 1.G.A.3: no K standard covers halves",
+   "gform": {
+    "prompt": "Share 8 cookies into 2 equal groups. How many cookies are in each group?",
+    "help": "Here are 8 cookies. Share them into 2 equal groups. Half of 8 is how many?",
+    "rephrased": true
+   },
    "review": [
     {
      "change": "no CCSS on the Sheet; K.OA.A.3 is within 10, so 12 cookies became 8 (Form A has 10); code decided by the curriculum lead",
@@ -5489,6 +6194,11 @@
     "svg": "one('square', size=140, cut=(H, 0.5), fill='#cdeac0')"
    },
    "ccss_note": "readiness for 1.G.A.3: no K standard covers halves",
+   "gform": {
+    "prompt": "Choose yes or no: is the square split in half?",
+    "help": "Look at the square. Is it split in half? Circle yes or no. Then circle equal or not equal.",
+    "rephrased": false
+   },
    "review": [
     {
      "change": "1.G.A.3 is above K and CCSS has no K fractions; K.G.B.6 (compose shapes: two halves make the whole) with the note \"readiness for 1.G.A.3\": decided by the curriculum lead (K fractions kept)",
@@ -5533,6 +6243,11 @@
    "changed_in_rework": "Picture tweak: a rectangle with 4 unequal strips (the lesson's rect_parts look) instead of a square; strip sizes differ from the lesson",
    "render": {
     "svg": "rect_parts([3, 1, 2, 1], w=220, h=80)"
+   },
+   "gform": {
+    "prompt": "Choose yes or no: are the 4 parts equal?",
+    "help": "Look at the rectangle. It has 4 parts. Are the parts equal? Circle yes or no.",
+    "rephrased": false
    },
    "review": [
     {
@@ -5581,6 +6296,11 @@
    "render": {
     "svg": "rect_parts([1, 1, 1, 1], shaded=(0,), w=260, h=80)",
     "work": "frame(frac(B('1'), B('4')))"
+   },
+   "gform": {
+    "prompt": "Write the fraction that is shaded.",
+    "help": "Look at the rectangle. It has 4 equal parts. 1 part is shaded. Write the fraction that is shaded.",
+    "rephrased": false
    }
   },
   {
@@ -5616,6 +6336,11 @@
    "changed_in_rework": "New numbers: old item (1/4 is 5, whole 20) copied g1-find-the-whole I Do 3 exactly; story words dropped to match the lesson's bar",
    "render": {
     "svg": "cbar(4, num=[4, None, None, None], whole='?')"
+   },
+   "gform": {
+    "prompt": "Find the whole when 1/4 is 4.",
+    "help": "Look at the bar. It has 4 equal parts. One quarter is 4. Find the whole.",
+    "rephrased": false
    }
   },
   {
@@ -5655,6 +6380,11 @@
    "changed_in_rework": "Picture tweak: a rectangle in 4 equal strips (the lesson's rect_parts look) instead of a circle",
    "render": {
     "svg": "rect_parts([1, 1, 1, 1], w=220, h=80)"
+   },
+   "gform": {
+    "prompt": "Choose yes or no: are the 4 parts equal?",
+    "help": "Look at the rectangle. It has 4 parts. Are the parts equal? Circle yes or no.",
+    "rephrased": false
    },
    "review": [
     {
@@ -5701,6 +6431,11 @@
    "render": {
     "svg": "rect_parts([1, 1, 1], shaded=(0,), w=260, h=80)",
     "work": "frame(frac(B('1'), B('3')))"
+   },
+   "gform": {
+    "prompt": "Write the fraction that is shaded.",
+    "help": "Look at the rectangle. It has 3 equal parts. 1 part is shaded. Write the fraction that is shaded.",
+    "rephrased": false
    }
   },
   {
@@ -5737,6 +6472,11 @@
    "changed_in_rework": "Prompt and picture tweak: same numbers, story words dropped to match the lesson's bar with a number in the box",
    "render": {
     "svg": "cbar(4, num=[6, None, None, None], whole='?')"
+   },
+   "gform": {
+    "prompt": "Find the whole when 1/4 is 6.",
+    "help": "Look at the bar. It has 4 equal parts. One quarter is 6. Find the whole.",
+    "rephrased": false
    }
   },
   {
@@ -5777,6 +6517,11 @@
    "changed_in_rework": "New item: old pick-the-shape item had no lesson source; now the lesson's shaded bar with words to circle",
    "render": {
     "svg": "BAR(3, 1, w=230, h=60)"
+   },
+   "gform": {
+    "prompt": "Choose the word for the shaded part.",
+    "help": "Look at the bar. 1 of 3 equal parts is shaded. Circle the word: a half or a third?",
+    "rephrased": false
    }
   },
   {
@@ -5814,8 +6559,13 @@
    "lesson_visual": "g2-understand-the-whole, You Do 2; defs/g2_understand_the_whole.py, BAR(3, 1, write=True): one bar in thirds with 1 part shaded, the rest blank to shade; frame I shade ___ more thirds",
    "changed_in_rework": "New item: old compare-unit-fractions item came from Grade 3 (no Grade 2 lesson in this strand); now the lesson's make-1-whole bar",
    "render": {
-    "svg": "BAR(3, 2, write=True)",
+    "svg": "BAR(3, 2)",
     "work": "frame('I shade ', B(A), ' more thirds.')"
+   },
+   "gform": {
+    "prompt": "The bar has 3 equal parts and 2 are shaded. How many more thirds do you shade to make 1 whole?",
+    "help": "Look at the bar. 2 thirds are shaded. Shade more parts to make 1 whole. How many more thirds do you shade?",
+    "rephrased": true
    }
   },
   {
@@ -5853,6 +6603,11 @@
    "changed_in_rework": "New item: old number-line item came from Grade 3 (no Grade 2 lesson in this strand); now the lesson's rows-of-squares rectangle",
    "render": {
     "svg": "rect_grid(4, 5, cell=44)"
+   },
+   "gform": {
+    "prompt": "Count all the squares in the rectangle.",
+    "help": "Look at the rectangle. Count the rows. Count the squares in one row. How many squares are there in all?",
+    "rephrased": false
    }
   },
   {
@@ -5895,6 +6650,11 @@
    "changed_in_rework": "New item: old pick-the-shape item had no lesson source; now the lesson's shaded bar with words to circle",
    "render": {
     "svg": "BAR(4, 1, w=230, h=60)"
+   },
+   "gform": {
+    "prompt": "Choose the word for the shaded part.",
+    "help": "Look at the bar. 1 of 4 equal parts is shaded. Circle the word: a third or a quarter?",
+    "rephrased": false
    }
   },
   {
@@ -5933,8 +6693,13 @@
    "lesson_visual": "g2-understand-the-whole, You Do 2; defs/g2_understand_the_whole.py, BAR(3, 1, write=True): one bar in thirds with 1 part shaded, the rest blank to shade; frame I shade ___ more thirds",
    "changed_in_rework": "New item: old compare-unit-fractions item came from Grade 3 (no Grade 2 lesson in this strand); now the lesson's make-1-whole bar",
    "render": {
-    "svg": "BAR(4, 3, write=True)",
+    "svg": "BAR(4, 3)",
     "work": "frame('I shade ', B(A), ' more quarters.')"
+   },
+   "gform": {
+    "prompt": "The bar has 4 equal parts and 3 are shaded. How many more quarters do you shade to make 1 whole?",
+    "help": "Look at the bar. 3 quarters are shaded. Shade more parts to make 1 whole. How many more quarters do you shade?",
+    "rephrased": true
    }
   },
   {
@@ -5972,6 +6737,11 @@
    "changed_in_rework": "New item: old number-line item came from Grade 3 (no Grade 2 lesson in this strand); now the lesson's rows-of-squares rectangle",
    "render": {
     "svg": "rect_grid(3, 6, cell=44)"
+   },
+   "gform": {
+    "prompt": "Count all the squares in the rectangle.",
+    "help": "Look at the rectangle. Count the rows. Count the squares in one row. How many squares are there in all?",
+    "rephrased": false
    }
   },
   {
@@ -6009,6 +6779,11 @@
    "changed_in_rework": "Picture tweak: plain bar with no 1/5 labels, as in the lesson (the labels gave the answer away)",
    "render": {
     "svg": "BAR(5, 0)"
+   },
+   "gform": {
+    "prompt": "How many fifths make 1 whole?",
+    "help": "Look at the bar. It is 1 whole. How many fifths make 1 whole?",
+    "rephrased": false
    }
   },
   {
@@ -6047,6 +6822,11 @@
     "svg": "split_bars(2, 1, 5, w=330, shade_bottom=False)",
     "work": "big(frac('1', '2'), ' = ', frac(B(A), '10'))"
    },
+   "gform": {
+    "prompt": "Find the missing number in 1/2 = ___/10.",
+    "help": "One half equals how many tenths? Find the missing number.",
+    "rephrased": false
+   },
    "review": [
     {
      "change": "dropped the code(s) above the grade (4.NF.A.1)",
@@ -6067,7 +6847,7 @@
     "3.NF.A.1",
     "3.NF.A.3.C"
    ],
-   "prompt": "Write the missing fraction in the box.",
+   "prompt": "Write the missing fraction at the question mark.",
    "answer": "5/3",
    "accept": [
     "5/3",
@@ -6084,7 +6864,7 @@
    "kind": "fraction",
    "choices": [],
    "picture": "A number line from 0 to 2 with each whole split into thirds; 1 and 2 written above the line; 1/3, 2/3 and 4/3 written under their marks; an empty box under the mark for 5/3",
-   "read_aloud": "The number line goes from 0 to 2. Each whole is split into thirds. Write the missing fraction in the box.",
+   "read_aloud": "The number line goes from 0 to 2. Each whole is split into thirds. Write the missing fraction at the question mark.",
    "role": "Core of the grade's units: fractions greater than 1 on a number line",
    "source_lesson": "g3-understand-improper-fractions",
    "source_title": "Understand improper fractions",
@@ -6095,9 +6875,20 @@
    "lesson_visual": "g3-understand-improper-fractions, You Do 5; defs/g3_understand_improper_fractions.py, nl(3, 0, 3, top={3: \"1\", 6: \"2\", 9: \"3\"}, marks={1: 1/3, 2: 2/3, 5: 5/3}, boxes={3, 4, 6, 9}): a number line in thirds, wholes above, some fractions below, write-in boxes",
    "changed_in_rework": "Picture tweak: write-in box on the lesson's labeled number line instead of an arrow; 0 to 2 with one box, numbers differ from the lesson",
    "render": {
-    "svg": "nl(3, 0, 2, w=600, fs=30, top={3: '1', 6: '2'}, marks={1: (1, 3), 2: (2, 3), 4: (4, 3)}, boxes={5})",
+    "svg": "nl(3, 0, 2, w=600, fs=30, top={3: '1', 6: '2'}, marks={1: (1, 3), 2: (2, 3), 4: (4, 3), 5: '?'})",
     "work": "frame(frac(B('5'), B('3')))"
-   }
+   },
+   "gform": {
+    "prompt": "Write the missing fraction at the question mark.",
+    "help": "The number line goes from 0 to 2. Each whole is split into thirds. Write the missing fraction at the question mark.",
+    "rephrased": false
+   },
+   "review": [
+    {
+     "change": "the write-in box on the number line is now a \"?\" (no answer box inside a picture); the answer box is under the picture",
+     "flag": false
+    }
+   ]
   },
   {
    "id": "FDP-G3-B1",
@@ -6134,6 +6925,11 @@
    "changed_in_rework": "Picture tweak: plain bar with no 1/8 labels, as in the lesson (the labels gave the answer away)",
    "render": {
     "svg": "BAR(8, 0)"
+   },
+   "gform": {
+    "prompt": "How many eighths make 1 whole?",
+    "help": "Look at the bar. It is 1 whole. How many eighths make 1 whole?",
+    "rephrased": false
    }
   },
   {
@@ -6172,6 +6968,11 @@
     "svg": "split_bars(3, 2, 5, w=330)",
     "work": "big(frac('2', '3'), ' = ', frac(B(A), '15'))"
    },
+   "gform": {
+    "prompt": "Find the missing number in 2/3 = ___/15.",
+    "help": "Two thirds equals how many fifteenths? Find the missing number.",
+    "rephrased": false
+   },
    "review": [
     {
      "change": "dropped the code(s) above the grade (4.NF.A.1)",
@@ -6192,7 +6993,7 @@
     "3.NF.A.1",
     "3.NF.A.3.C"
    ],
-   "prompt": "Write the missing fraction in the box.",
+   "prompt": "Write the missing fraction at the question mark.",
    "answer": "7/4",
    "accept": [
     "7/4",
@@ -6211,7 +7012,7 @@
    "kind": "fraction",
    "choices": [],
    "picture": "A number line from 0 to 2 with each whole split into quarters; 1 and 2 written above the line; 1/4, 2/4, 3/4 and 5/4 written under their marks; an empty box under the mark for 7/4",
-   "read_aloud": "The number line goes from 0 to 2. Each whole is split into quarters. Write the missing fraction in the box.",
+   "read_aloud": "The number line goes from 0 to 2. Each whole is split into quarters. Write the missing fraction at the question mark.",
    "role": "Core of the grade's units: fractions greater than 1 on a number line",
    "source_lesson": "g3-understand-improper-fractions",
    "source_title": "Understand improper fractions",
@@ -6222,9 +7023,20 @@
    "lesson_visual": "g3-understand-improper-fractions, You Do 5; defs/g3_understand_improper_fractions.py, nl(3, 0, 3, top={3: \"1\", 6: \"2\", 9: \"3\"}, marks={1: 1/3, 2: 2/3, 5: 5/3}, boxes={3, 4, 6, 9}): a number line in thirds, wholes above, some fractions below, write-in boxes",
    "changed_in_rework": "Picture tweak: write-in box on the lesson's labeled number line instead of an arrow",
    "render": {
-    "svg": "nl(4, 0, 2, w=600, fs=30, top={4: '1', 8: '2'}, marks={1: (1, 4), 2: (2, 4), 3: (3, 4), 5: (5, 4)}, boxes={7})",
+    "svg": "nl(4, 0, 2, w=600, fs=30, top={4: '1', 8: '2'}, marks={1: (1, 4), 2: (2, 4), 3: (3, 4), 5: (5, 4), 7: '?'})",
     "work": "frame(frac(B('7'), B('4')))"
-   }
+   },
+   "gform": {
+    "prompt": "Write the missing fraction at the question mark.",
+    "help": "The number line goes from 0 to 2. Each whole is split into quarters. Write the missing fraction at the question mark.",
+    "rephrased": false
+   },
+   "review": [
+    {
+     "change": "as Form A (the box on the number line is now a \"?\")",
+     "flag": false
+    }
+   ]
   },
   {
    "id": "FDP-G4-A1",
@@ -6261,6 +7073,11 @@
    "render": {
     "svg": "split_bars(5, 4, 3, w=360)",
     "work": "big(frac('4', '5'), ' = ', frac(B(A), '15'))"
+   },
+   "gform": {
+    "prompt": "Find the missing number in 4/5 = ___/15.",
+    "help": "Four fifths equals how many fifteenths? Find the missing number.",
+    "rephrased": false
    }
   },
   {
@@ -6303,6 +7120,11 @@
    "render": {
     "svg": "addbar(8, [5, 6], unit=220, h=46)",
     "work": "big(frac('5', '8'), ' + ', frac('6', '8'), ' = ', frac(B('11'), B('8')))"
+   },
+   "gform": {
+    "prompt": "Add 5/8 and 6/8.",
+    "help": "Add five eighths and six eighths. What is the total?",
+    "rephrased": false
    }
   },
   {
@@ -6342,6 +7164,11 @@
    "changed_in_rework": "New picture: old item used 3 hundredths grids, which no lesson uses for comparing; now the lesson's place value chart with 2 numbers",
    "render": {
     "svg": "pvrows(['0.6', '0.58'], zeros={0: ['h']}, cols=('O', 't', 'h'))"
+   },
+   "gform": {
+    "prompt": "Choose the greater number.",
+    "help": "Look at the place value chart. Which number is greater, 0.6 or 0.58? Circle it.",
+    "rephrased": false
    },
    "review": [
     {
@@ -6385,6 +7212,11 @@
    "render": {
     "svg": "split_bars(7, 3, 3, w=360)",
     "work": "big(frac('3', '7'), ' = ', frac(B(A), '21'))"
+   },
+   "gform": {
+    "prompt": "Find the missing number in 3/7 = ___/21.",
+    "help": "Three sevenths equals how many twenty-firsts? Find the missing number.",
+    "rephrased": false
    }
   },
   {
@@ -6427,6 +7259,11 @@
    "render": {
     "svg": "addbar(7, [5, 6], unit=220, h=46)",
     "work": "big(frac('5', '7'), ' + ', frac('6', '7'), ' = ', frac(B('11'), B('7')))"
+   },
+   "gform": {
+    "prompt": "Add 5/7 and 6/7.",
+    "help": "Add five sevenths and six sevenths. What is the total?",
+    "rephrased": false
    }
   },
   {
@@ -6465,6 +7302,11 @@
    "changed_in_rework": "New picture: old item used 3 hundredths grids, which no lesson uses for comparing; now the lesson's place value chart with 2 numbers",
    "render": {
     "svg": "pvrows(['0.73', '0.7'], zeros={1: ['h']}, cols=('O', 't', 'h'))"
+   },
+   "gform": {
+    "prompt": "Choose the greater number.",
+    "help": "Look at the place value chart. Which number is greater, 0.73 or 0.7? Circle it.",
+    "rephrased": false
    },
    "review": [
     {
@@ -6507,8 +7349,13 @@
    "lesson_visual": "g5-equivalent-fractions-and-simplifying, I Do 3; defs/g5_equivalent_fractions_and_simplifying.py, bars2((5, 10), (1, 2)) with 5/10 = ___/___: two same-length fraction bars, the same amount shaded, the equation below",
    "changed_in_rework": "Visual matched to lesson: the lesson's labeled bars2 picture with its equation line (was described as a fraction wall). Answer label replaced with ?",
    "render": {
-    "svg": "fbars([R(8, 6, fill=C1, lab=(6, 8)), R(4, 3, fill=C2, lab='box')], unit=300, h=44, fs=30)",
+    "svg": "fbars([R(8, 6, fill=C1, lab=(6, 8)), R(4, 3, fill=C2, lab=('?', '?'))], unit=300, h=44, fs=30)",
     "work": "big(frac('6', '8'), ' = ', frac(B('3'), B('4')))"
+   },
+   "gform": {
+    "prompt": "Simplify 6/8.",
+    "help": "Simplify six eighths. Write it in its simplest form.",
+    "rephrased": false
    }
   },
   {
@@ -6548,6 +7395,11 @@
    "render": {
     "svg": "mults(3, 5, ring=15)",
     "work": "big(frac('1', '3'), ' + ', frac('1', '5'), ' = ', frac(B('8'), B('15')))"
+   },
+   "gform": {
+    "prompt": "Add 1/3 and 1/5.",
+    "help": "Add one third and one fifth. What is the total?",
+    "rephrased": false
    }
   },
   {
@@ -6584,6 +7436,11 @@
    "render": {
     "svg": "pv_shift('36.5', -2, op='÷ 10²', show=False)",
     "work": "frame(B(A))"
+   },
+   "gform": {
+    "prompt": "Work out 36.5 ÷ 10².",
+    "help": "Work out 36.5 divided by 10 squared. 10 squared is 100.",
+    "rephrased": false
    }
   },
   {
@@ -6619,8 +7476,13 @@
    "lesson_visual": "g5-equivalent-fractions-and-simplifying, You Do 1; defs/g5_equivalent_fractions_and_simplifying.py, bars2((2, 4), (1, 2)) with 2/4 = ___/___: two same-length fraction bars, the same amount shaded, the equation below",
    "changed_in_rework": "New numbers: old 10/15 copied this lesson's You Do 4 exactly. Visual matched to lesson: bar labels added, as in the source problem. Answer label replaced with ?",
    "render": {
-    "svg": "fbars([R(6, 4, fill=C1, lab=(4, 6)), R(3, 2, fill=C2, lab='box')], unit=300, h=44, fs=30)",
+    "svg": "fbars([R(6, 4, fill=C1, lab=(4, 6)), R(3, 2, fill=C2, lab=('?', '?'))], unit=300, h=44, fs=30)",
     "work": "big(frac('4', '6'), ' = ', frac(B('2'), B('3')))"
+   },
+   "gform": {
+    "prompt": "Simplify 4/6.",
+    "help": "Simplify four sixths. Write it in its simplest form.",
+    "rephrased": false
    }
   },
   {
@@ -6660,6 +7522,11 @@
    "render": {
     "svg": "mults(3, 4, ring=12)",
     "work": "big(frac('2', '3'), ' + ', frac('1', '4'), ' = ', frac(B('11'), B('12')))"
+   },
+   "gform": {
+    "prompt": "Add 2/3 and 1/4.",
+    "help": "Add two thirds and one quarter. What is the total?",
+    "rephrased": false
    }
   },
   {
@@ -6696,6 +7563,11 @@
    "render": {
     "svg": "pv_shift('82.4', -2, op='÷ 10²', show=False)",
     "work": "frame(B(A))"
+   },
+   "gform": {
+    "prompt": "Work out 82.4 ÷ 10².",
+    "help": "Work out 82.4 divided by 10 squared. 10 squared is 100.",
+    "rephrased": false
    }
   },
   {
@@ -6735,6 +7607,11 @@
    "render": {
     "svg": "lettered(one('ball', 60), one('ball', 140), gap=60)",
     "pre": "from tests.strand_pics import lettered, letters_left"
+   },
+   "gform": {
+    "prompt": "Choose the bigger ball.",
+    "help": "Look at the balls. Which ball is bigger? A or B?",
+    "rephrased": false
    }
   },
   {
@@ -6773,6 +7650,11 @@
    "changed_in_rework": "Apple changed to the lesson's strawberry; pans swapped, since a balance has no number to change; Visual matched to lesson",
    "render": {
     "svg": "_w(bal('strawberry', 'melon', heavy='right', s=100))"
+   },
+   "gform": {
+    "prompt": "Choose the heavier fruit.",
+    "help": "Look at the balance. Which is heavier, the strawberry or the melon?",
+    "rephrased": false
    },
    "review": [
     {
@@ -6819,6 +7701,11 @@
    "render": {
     "svg": "letters_left(lengths([('ribbon', 280, GRN, 0), ('ribbon', 360, PNK, 0), ('ribbon', 200, BLU, 0)]), [36, 106, 176])",
     "pre": "from tests.strand_pics import lettered, letters_left"
+   },
+   "gform": {
+    "prompt": "Choose the longest ribbon.",
+    "help": "Look at the ribbons. They start at the same line. Which ribbon is the longest? A, B or C?",
+    "rephrased": false
    }
   },
   {
@@ -6858,6 +7745,11 @@
    "render": {
     "svg": "lettered(one('camel', 140), one('camel', 60), gap=60)",
     "pre": "from tests.strand_pics import lettered, letters_left"
+   },
+   "gform": {
+    "prompt": "Choose the smaller camel.",
+    "help": "Look at the camels. Which camel is smaller? A or B?",
+    "rephrased": false
    }
   },
   {
@@ -6896,6 +7788,11 @@
    "changed_in_rework": "Bucket and key changed back to the lesson's book and feather; pans swapped, since a balance has no number to change; Visual matched to lesson",
    "render": {
     "svg": "_w(bal('feather', 'book', heavy='right', s=100))"
+   },
+   "gform": {
+    "prompt": "Choose the lighter one.",
+    "help": "Look at the balance. Which is lighter, the feather or the book?",
+    "rephrased": false
    },
    "review": [
     {
@@ -6941,6 +7838,11 @@
    "changed_in_rework": "No",
    "render": {
     "svg": "heights([('tower', 5, PUR), ('tower', 3, GRN), ('tower', 8, ORG)], gap=60, labels=['A', 'B', 'C'])"
+   },
+   "gform": {
+    "prompt": "Choose the tallest tower.",
+    "help": "Look at the towers. Which tower is the tallest? A, B or C?",
+    "rephrased": false
    }
   },
   {
@@ -6980,6 +7882,11 @@
    "render": {
     "svg": "cube_scale('apple', 4, s=80, lab=False, cube=26, W_=280)",
     "work": "frame(B(A), ' cubes')"
+   },
+   "gform": {
+    "prompt": "How many cubes balance the apple?",
+    "help": "The apple and the cubes balance. How many cubes balance the apple?",
+    "rephrased": false
    }
   },
   {
@@ -7019,6 +7926,11 @@
    "changed_in_rework": "New item: K has no coin lessons in this strand (no K.MD.3 unit); rewritten from the K length lesson",
    "render": {
     "svg": "lens([('A', 5), ('B', 8)], kind='cubes', fs=34, h=40)"
+   },
+   "gform": {
+    "prompt": "Choose the longer cube train.",
+    "help": "Both trains start at the line. Which train is longer, A or B?",
+    "rephrased": false
    }
   },
   {
@@ -7060,6 +7972,11 @@
    "render": {
     "svg": "holds_row([('mug', 3, 'A'), ('bucket', 6, 'B')])",
     "mod": "k_compare_capacity"
+   },
+   "gform": {
+    "prompt": "Choose the container with the greater capacity.",
+    "help": "Look at A and B. Count the cups each one holds. Circle the container with the greater capacity.",
+    "rephrased": false
    },
    "review": [
     {
@@ -7105,6 +8022,11 @@
    "render": {
     "svg": "cube_scale('car', 9, lab=False)",
     "work": "frame(B(A), ' cubes')"
+   },
+   "gform": {
+    "prompt": "How many cubes balance the car?",
+    "help": "The car and the cubes balance. How many cubes balance the car?",
+    "rephrased": false
    }
   },
   {
@@ -7144,6 +8066,11 @@
    "changed_in_rework": "New item: K has no coin lessons in this strand (no K.MD.3 unit); rewritten from the K length lesson",
    "render": {
     "svg": "lens([('A', 9), ('B', 6)], kind='cubes', fs=34, h=40)"
+   },
+   "gform": {
+    "prompt": "Choose the longer cube train.",
+    "help": "Both trains start at the line. Which train is longer, A or B?",
+    "rephrased": false
    }
   },
   {
@@ -7185,6 +8112,11 @@
    "render": {
     "svg": "holds_row([('pot', 5, 'A'), ('glass', 2, 'B')])",
     "mod": "k_compare_capacity"
+   },
+   "gform": {
+    "prompt": "Choose the container with the greater capacity.",
+    "help": "Look at A and B. Count the cups each one holds. Circle the container with the greater capacity.",
+    "rephrased": false
    },
    "review": [
     {
@@ -7232,6 +8164,11 @@
     "svg": "ruler_cm('crayon', 9, n=10)",
     "work": "frame(B('9'), ' cm')"
    },
+   "gform": {
+    "prompt": "How long is the crayon?",
+    "help": "Look at the ruler. How long is the crayon in centimeters?",
+    "rephrased": false
+   },
    "review": [
     {
      "change": "1.MD.A.1 is ordering and 2.MD.A.4 is above G1; length as a count of units is 1.MD.A.2",
@@ -7275,6 +8212,11 @@
    "changed_in_rework": "No",
    "render": {
     "svg": "clk(4, 30)"
+   },
+   "gform": {
+    "prompt": "Write the time on the clock.",
+    "help": "Look at the clock. What time is it?",
+    "rephrased": false
    }
   },
   {
@@ -7317,6 +8259,11 @@
     "svg": "towers([5, 9, 7])",
     "mod": "g1_order_lengths_and_heights",
     "work": "LET()"
+   },
+   "gform": {
+    "prompt": "Order the towers, starting with the tallest.",
+    "help": "Look at towers A, B and C. Write the letters in order. Start with the tallest.",
+    "rephrased": false
    },
    "review": [
     {
@@ -7364,6 +8311,11 @@
     "svg": "ruler_cm('crayon', 8, n=10)",
     "work": "frame(B('8'), ' cm')"
    },
+   "gform": {
+    "prompt": "How long is the crayon?",
+    "help": "Look at the ruler. How long is the crayon in centimeters?",
+    "rephrased": false
+   },
    "review": [
     {
      "change": "1.MD.A.1 is ordering and 2.MD.A.4 is above G1; length as a count of units is 1.MD.A.2",
@@ -7407,6 +8359,11 @@
    "changed_in_rework": "No",
    "render": {
     "svg": "clk(7, 30)"
+   },
+   "gform": {
+    "prompt": "Write the time on the clock.",
+    "help": "Look at the clock. What time is it?",
+    "rephrased": false
    }
   },
   {
@@ -7449,6 +8406,11 @@
     "svg": "towers([8, 4, 6])",
     "mod": "g1_order_lengths_and_heights",
     "work": "LET()"
+   },
+   "gform": {
+    "prompt": "Order the towers, starting with the tallest.",
+    "help": "Look at towers A, B and C. Write the letters in order. Start with the tallest.",
+    "rephrased": false
    },
    "review": [
     {
@@ -7498,6 +8460,11 @@
     "svg": "measure('crayon', 5.8, 'cm', n=8)",
     "work": "frame(B('6'), ' cm')"
    },
+   "gform": {
+    "prompt": "Measure the crayon to the nearest centimeter.",
+    "help": "The crayon starts at 0. Which centimeter mark is the end closest to?",
+    "rephrased": false
+   },
    "review": [
     {
      "change": "2.MD.D.9 is line plots; measuring with a ruler is 2.MD.A.1 (a G2 Measurement unit code)",
@@ -7545,6 +8512,11 @@
    "render": {
     "svg": "cmp('blue', 38, 'red', 63)",
     "work": "frame(B('25'), ' cm')"
+   },
+   "gform": {
+    "prompt": "How many cm longer is the red ribbon than the blue ribbon?",
+    "help": "The red ribbon is 63 centimeters. The blue ribbon is 38 centimeters. How many centimeters longer is the red ribbon?",
+    "rephrased": false
    }
   },
   {
@@ -7587,6 +8559,11 @@
    "render": {
     "svg": "M([5, 1], [50, 25, 10])",
     "work": "frame(B('6'), ' QR ', B('85'), ' dh')"
+   },
+   "gform": {
+    "prompt": "How much money is there?",
+    "help": "Here are 2 notes and 3 coins. How much money is there altogether, in riyals and dirhams?",
+    "rephrased": false
    }
   },
   {
@@ -7629,6 +8606,11 @@
    "render": {
     "svg": "measure('crayon', 8.3, 'cm', n=10)",
     "work": "frame(B('8'), ' cm')"
+   },
+   "gform": {
+    "prompt": "Measure the crayon to the nearest centimeter.",
+    "help": "The crayon starts at 0. Which centimeter mark is the end closest to?",
+    "rephrased": false
    },
    "review": [
     {
@@ -7677,6 +8659,11 @@
    "render": {
     "svg": "cmp('Hamad', 45, 'Mariam', 82)",
     "work": "frame(B('37'), ' cm')"
+   },
+   "gform": {
+    "prompt": "How many cm shorter is Hamad's ribbon than Mariam's ribbon?",
+    "help": "Hamad's ribbon is 45 centimeters. Mariam's ribbon is 82 centimeters. How many centimeters shorter is Hamad's ribbon?",
+    "rephrased": false
    }
   },
   {
@@ -7719,6 +8706,11 @@
    "render": {
     "svg": "M([10, 1, 1], [25, 25, 5])",
     "work": "frame(B('12'), ' QR ', B('55'), ' dh')"
+   },
+   "gform": {
+    "prompt": "How much money is there?",
+    "help": "Here are 3 notes and 3 coins. How much money is there altogether, in riyals and dirhams?",
+    "rephrased": false
    }
   },
   {
@@ -7758,6 +8750,11 @@
    "changed_in_rework": "CCSS was 2.MD.C.7",
    "render": {
     "svg": "clock(8, 35, r=96)"
+   },
+   "gform": {
+    "prompt": "Write the time on the clock.",
+    "help": "Look at the clock. What time is it?",
+    "rephrased": false
    }
   },
   {
@@ -7798,8 +8795,13 @@
    "lesson_visual": "g3-convert-between-analogue-and-digital-times, I Do 3; defs/g3_convert_between_analogue_and_digital_times.py, tline([(0, \"1:40\"), (.57, \"2:00\"), (1, \"\")], [(0, 1, \"+20 min\"), (1, 2, \"+15 min\")]): time number line, a jump to the next o'clock, then the rest, end left blank. Item: tline([(0, \"2:45\"), (.43, \"3:00\"), (1, \"\")], [(0, 1, \"+15 min\"), (1, 2, \"+20 min\")])",
    "changed_in_rework": "New item: no G3 lesson asks for the minutes between two times; rewritten as the lesson's time-later problem",
    "render": {
-    "svg": "tline([(0, '2:45'), (.43, '3:00'), (1, '')], [(0, 1, '+15 min'), (1, 2, '+20 min')])",
+    "svg": "tline([(0, '2:45'), (.43, '3:00'), (1, '?')], [(0, 1, '+15 min'), (1, 2, '+20 min')])",
     "work": "frame(B('3:20'), ' p.m.')"
+   },
+   "gform": {
+    "prompt": "Find the time 35 minutes after 2:45 p.m.",
+    "help": "It is 2:45 in the afternoon. What time is it 35 minutes later?",
+    "rephrased": false
    }
   },
   {
@@ -7842,6 +8844,11 @@
    "render": {
     "svg": "rect(8, 5)",
     "work": "frame(B('26'), ' cm')"
+   },
+   "gform": {
+    "prompt": "Find the perimeter of the rectangle.",
+    "help": "The rectangle is 8 centimeters long and 5 centimeters wide. What is the perimeter?",
+    "rephrased": false
    }
   },
   {
@@ -7880,6 +8887,11 @@
    "changed_in_rework": "CCSS was 2.MD.C.7",
    "render": {
     "svg": "clock(11, 50, r=96)"
+   },
+   "gform": {
+    "prompt": "Write the time on the clock.",
+    "help": "Look at the clock. What time is it?",
+    "rephrased": false
    }
   },
   {
@@ -7920,8 +8932,13 @@
    "lesson_visual": "g3-convert-between-analogue-and-digital-times, I Do 3; defs/g3_convert_between_analogue_and_digital_times.py, tline([(0, \"1:40\"), (.57, \"2:00\"), (1, \"\")], [(0, 1, \"+20 min\"), (1, 2, \"+15 min\")]): time number line, a jump to the next o'clock, then the rest, end left blank. Item: tline([(0, \"4:35\"), (.63, \"5:00\"), (1, \"\")], [(0, 1, \"+25 min\"), (1, 2, \"+15 min\")])",
    "changed_in_rework": "New item: no G3 lesson asks for the minutes between two times; rewritten as the lesson's time-later problem",
    "render": {
-    "svg": "tline([(0, '4:35'), (.63, '5:00'), (1, '')], [(0, 1, '+25 min'), (1, 2, '+15 min')])",
+    "svg": "tline([(0, '4:35'), (.63, '5:00'), (1, '?')], [(0, 1, '+25 min'), (1, 2, '+15 min')])",
     "work": "frame(B('5:15'), ' p.m.')"
+   },
+   "gform": {
+    "prompt": "Find the time 40 minutes after 4:35 p.m.",
+    "help": "It is 4:35 in the afternoon. What time is it 40 minutes later?",
+    "rephrased": false
    }
   },
   {
@@ -7964,6 +8981,11 @@
    "render": {
     "svg": "rect(12, 5)",
     "work": "frame(B('34'), ' cm')"
+   },
+   "gform": {
+    "prompt": "Find the perimeter of the rectangle.",
+    "help": "The rectangle is 12 centimeters long and 5 centimeters wide. What is the perimeter?",
+    "rephrased": false
    }
   },
   {
@@ -8009,6 +9031,11 @@
    "render": {
     "svg": "area(7, 6, rect_cells(1, 1, 5, 4), s=40)",
     "work": "frame(B('20'), ' cm²')"
+   },
+   "gform": {
+    "prompt": "Find the area of the shaded rectangle.",
+    "help": "Each square is 1 square centimeter. What is the area of the shaded rectangle?",
+    "rephrased": false
    },
    "review": [
     {
@@ -8059,6 +9086,11 @@
    "render": {
     "svg": "bar_parts('3 kg 450 g', ['1,000 g', '1,000 g', '1,000 g', '450 g'])",
     "work": "frame(B('3,450'), ' g')"
+   },
+   "gform": {
+    "prompt": "Convert 3 kg 450 g to grams.",
+    "help": "1 kilogram is 1,000 grams. Write 3 kilograms 450 grams in grams.",
+    "rephrased": false
    }
   },
   {
@@ -8104,6 +9136,11 @@
    "render": {
     "svg": "tri([(0, 0), (3, 0), (3, 4), (9, 4), (9, 7), (0, 7)], s=40, fs=34, labels=['3 cm', '4 cm', '6 cm', '3 cm', '9 cm', '7 cm'], dash=[((3, 4), (3, 7))], marks=[(1.5, 3.5, 'A'), (6, 5.5, 'B')])",
     "work": "frame(B('39'), ' cm²')"
+   },
+   "gform": {
+    "prompt": "Find the area of the shape.",
+    "help": "The dashed line splits the shape into rectangle A and rectangle B. What is the area of the whole shape?",
+    "rephrased": false
    }
   },
   {
@@ -8150,6 +9187,11 @@
    "render": {
     "svg": "area(9, 5, rect_cells(1, 1, 7, 3), s=40)",
     "work": "frame(B('21'), ' cm²')"
+   },
+   "gform": {
+    "prompt": "Find the area of the shaded rectangle.",
+    "help": "Each square is 1 square centimeter. What is the area of the shaded rectangle?",
+    "rephrased": false
    },
    "review": [
     {
@@ -8202,6 +9244,11 @@
    "render": {
     "svg": "bar_parts('2 L 650 mL', ['1,000 mL', '1,000 mL', '650 mL'])",
     "work": "frame(B('2,650'), ' mL')"
+   },
+   "gform": {
+    "prompt": "Convert 2 L 650 mL to milliliters.",
+    "help": "1 liter is 1,000 milliliters. Write 2 liters 650 milliliters in milliliters.",
+    "rephrased": false
    }
   },
   {
@@ -8247,6 +9294,11 @@
    "render": {
     "svg": "tri([(0, 0), (4, 0), (4, 2), (9, 2), (9, 6), (0, 6)], s=44, fs=30, labels=['4 cm', '2 cm', '5 cm', '4 cm', '9 cm', '6 cm'], dash=[((4, 2), (4, 6))], marks=[(2, 3, 'A'), (6.5, 4, 'B')])",
     "work": "frame(B('44'), ' cm²')"
+   },
+   "gform": {
+    "prompt": "Find the area of the shape.",
+    "help": "The dashed line splits the shape into rectangle A and rectangle B. What is the area of the whole shape?",
+    "rephrased": false
    }
   },
   {
@@ -8289,6 +9341,11 @@
    "changed_in_rework": "New numbers: 3 by 2 by 2 (12 cubes) was Prereq 1 of Volume of a cuboid; CCSS was 5.MD.C.4",
    "render": {
     "svg": "layers(4, 2, 2, s=30, gap=30, across=True)"
+   },
+   "gform": {
+    "prompt": "Count the cubes in the prism.",
+    "help": "Look at the prism and its layers. How many cubes make the prism?",
+    "rephrased": false
    }
   },
   {
@@ -8335,6 +9392,11 @@
    "render": {
     "svg": "box(7, 2, 3, s=20)",
     "work": "frame(B('42'), ' cm³')"
+   },
+   "gform": {
+    "prompt": "Find the volume of the prism.",
+    "help": "The prism is 7 centimeters long, 2 centimeters wide and 3 centimeters high. What is the volume?",
+    "rephrased": false
    }
   },
   {
@@ -8377,6 +9439,11 @@
    "render": {
     "svg": "LEN(w=620)",
     "work": "frame(B('3.6'), ' km')"
+   },
+   "gform": {
+    "prompt": "Convert 3,600 m to kilometers.",
+    "help": "1 kilometer is 1,000 meters. Write 3,600 meters in kilometers.",
+    "rephrased": false
    },
    "review": [
     {
@@ -8425,6 +9492,11 @@
    "changed_in_rework": "CCSS was 5.MD.C.4",
    "render": {
     "svg": "layers(4, 2, 3, s=30, gap=30, across=True)"
+   },
+   "gform": {
+    "prompt": "Count the cubes in the prism.",
+    "help": "Look at the prism and its layers. How many cubes make the prism?",
+    "rephrased": false
    }
   },
   {
@@ -8471,6 +9543,11 @@
    "render": {
     "svg": "box(6, 2, 4, unit='m', s=20)",
     "work": "frame(B('48'), ' m³')"
+   },
+   "gform": {
+    "prompt": "Find the volume of the prism.",
+    "help": "The prism is 6 meters long, 2 meters wide and 4 meters high. What is the volume?",
+    "rephrased": false
    }
   },
   {
@@ -8513,6 +9590,11 @@
    "render": {
     "svg": "LEN(w=620)",
     "work": "frame(B('5.2'), ' km')"
+   },
+   "gform": {
+    "prompt": "Convert 5,200 m to kilometers.",
+    "help": "1 kilometer is 1,000 meters. Write 5,200 meters in kilometers.",
+    "rephrased": false
    },
    "review": [
     {
@@ -8560,6 +9642,11 @@
    "render": {
     "svg": "stack(frame(shp('circle', 100), pad=10, fill='#fff7d6'), opts(shp('square', 80), shp('hex', 90), shp('circle', 84)), gap=24)"
    },
+   "gform": {
+    "prompt": "Choose the shape that is the same.",
+    "help": "Look at the shape at the top. Find the shape that is the same. Square, hexagon or circle?",
+    "rephrased": false
+   },
    "review": [
     {
      "change": "PK item with no number to change: match the shape: new framed target",
@@ -8600,6 +9687,11 @@
    "changed_in_rework": "Picture now a lesson triangle in place of a triangle with a different color on each side; Visual matched to lesson (source moved from I Do 2, which shows 2 triangles, to Exit 1; a triangle always has 3 sides, so the picture is reused unchanged with a new question)",
    "render": {
     "svg": "shp('tri_right', 220, '#8e5cc0', 90)"
+   },
+   "gform": {
+    "prompt": "Count the sides of the triangle.",
+    "help": "Look at the triangle. Count its sides. How many sides does it have?",
+    "rephrased": false
    },
    "review": [
     {
@@ -8649,6 +9741,11 @@
    "render": {
     "svg": "pos('teddy', 'on', 'table', W=420, H=300)"
    },
+   "gform": {
+    "prompt": "Choose where the teddy is.",
+    "help": "Look at the teddy and the table. Is the teddy on the table, under the table, or next to the table?",
+    "rephrased": false
+   },
    "review": [
     {
      "change": "PK item with no number to change: position: on in place of under",
@@ -8695,6 +9792,11 @@
    "render": {
     "svg": "stack(frame(shp('square', 100), pad=10, fill='#fff7d6'), opts(shp('square', 80), shp('hex', 90), shp('circle', 84)), gap=24)"
    },
+   "gform": {
+    "prompt": "Choose the shape that is the same.",
+    "help": "Look at the shape at the top. Find the shape that is the same. Square, hexagon or circle?",
+    "rephrased": false
+   },
    "review": [
     {
      "change": "PK item with no number to change: match the shape: new framed target",
@@ -8735,6 +9837,11 @@
    "changed_in_rework": "Square shown turned as in the lesson's We Do 3; Visual matched to lesson (now both squares of the lesson picture; a square always has 4 sides, so only the question changed: count the turned one)",
    "render": {
     "svg": "side(shape('square', 120), shape('square', 110, rot=45), gap=60)"
+   },
+   "gform": {
+    "prompt": "Count the sides of the turned square.",
+    "help": "Look at the 2 squares. One square is turned. Count the sides of the turned square. How many sides?",
+    "rephrased": false
    },
    "review": [
     {
@@ -8784,6 +9891,11 @@
    "render": {
     "svg": "pos('teddy', 'next', 'table', W=420, H=300)"
    },
+   "gform": {
+    "prompt": "Choose where the teddy is.",
+    "help": "Look at the teddy and the table. Is the teddy on the table, under the table, or next to the table?",
+    "rephrased": false
+   },
    "review": [
     {
      "change": "PK item with no number to change: position: next to in place of under",
@@ -8830,6 +9942,11 @@
    "render": {
     "svg": "one((TRI, 'blue'), 150)",
     "pre": "from defs._g1_shapes import TRI"
+   },
+   "gform": {
+    "prompt": "Choose the name of this shape.",
+    "help": "Look at the shape. What is its name? Circle, triangle or square?",
+    "rephrased": false
    }
   },
   {
@@ -8871,6 +9988,11 @@
    "changed_in_rework": "Picture now drawn lesson shapes in place of a photo of a number cube; Visual matched to lesson (source moved from We Do 4 to Prereq 2, a 1-flat, 1-solid pair; shapes changed: cylinder and circle in place of cube and square); CCSS was K.G.A.3",
    "render": {
     "svg": "mixrow([('cylinder', 'blue'), ('flat', 'circle')], size=80)"
+   },
+   "gform": {
+    "prompt": "Choose the solid shape.",
+    "help": "Look at the 2 shapes. Which one is solid, A or B?",
+    "rephrased": false
    }
   },
   {
@@ -8910,6 +10032,11 @@
    "changed_in_rework": "New item: the bird and tree picture is not in the lessons; now the lesson's 2 shapes in a column",
    "render": {
     "svg": "stack_v(['triangle', 'circle'])"
+   },
+   "gform": {
+    "prompt": "Choose the word: the triangle is ___ the circle.",
+    "help": "Look at the triangle and the circle. Is the triangle above or below the circle?",
+    "rephrased": false
    }
   },
   {
@@ -8950,6 +10077,11 @@
    "changed_in_rework": "Picture now the lesson's one-shape layout; Visual matched to lesson (same blue color and size as the lesson, only the shape changed: a square turned a little in place of rectangle); CCSS was K.G.A.2",
    "render": {
     "svg": "one((SQ_T, 'blue'), 150)"
+   },
+   "gform": {
+    "prompt": "Choose the name of this shape.",
+    "help": "Look at the shape. It is turned a little. What is its name? Triangle, circle or square?",
+    "rephrased": false
    }
   },
   {
@@ -8991,6 +10123,11 @@
    "changed_in_rework": "Picture now drawn lesson shapes in place of a photo of a paper triangle; Visual matched to lesson (source moved from We Do 4 to Prereq 2, a 1-flat, 1-solid pair; shapes changed: cone and triangle in place of cube and square); CCSS was K.G.A.3",
    "render": {
     "svg": "mixrow([('cone', 'blue'), ('flat', 'triangle')], size=80)"
+   },
+   "gform": {
+    "prompt": "Choose the flat shape.",
+    "help": "Look at the 2 shapes. Which one is flat, A or B?",
+    "rephrased": false
    }
   },
   {
@@ -9030,6 +10167,11 @@
    "changed_in_rework": "New item: the ball and table picture is not in this lesson; now the lesson's 2 shapes in a column",
    "render": {
     "svg": "stack_v(['star', 'heart'])"
+   },
+   "gform": {
+    "prompt": "Choose the word: the heart is ___ the star.",
+    "help": "Look at the star and the heart. Is the heart above or below the star?",
+    "rephrased": false
    }
   },
   {
@@ -9065,6 +10207,11 @@
    "changed_in_rework": "Shape now the lesson's house pentagon (HOUSE) drawn plainly; CCSS now 1.G.A.1 as in the lesson; Visual matched to lesson (same helper, size and orange color; only the polygon changed: 5 sides in place of 6)",
    "render": {
     "svg": "shape(HOUSE, 230, 'orange')"
+   },
+   "gform": {
+    "prompt": "Count the sides of the shape.",
+    "help": "Look at the shape. Count its sides. How many sides?",
+    "rephrased": false
    }
   },
   {
@@ -9108,6 +10255,11 @@
    "changed_in_rework": "Choices now the lesson's lettered shapes; Visual matched to lesson (the lesson's own 6-shape grid, only the number changed: find 6 sides in place of 4 sides)",
    "render": {
     "svg": "tick_grid([(SCALENE, 'pink'), (THIN, 'orange'), (ARROW, 'purple'), (L_SHAPE, 'green'), (TRI_R, 'yellow'), (SQUARE, 'pink')], box=False)"
+   },
+   "gform": {
+    "prompt": "Choose the shape with 6 sides.",
+    "help": "Look at the 6 shapes. Which shape has 6 sides? Choose its letter.",
+    "rephrased": false
    }
   },
   {
@@ -9151,6 +10303,11 @@
     "svg": "before_after('arrow', 'left', 'up', s=110)"
    },
    "ccss_note": "no G1 code for turns",
+   "gform": {
+    "prompt": "Choose the turn the arrow makes.",
+    "help": "Before, the arrow points left. After, it points up. Is that a quarter turn, a half turn or a full turn?",
+    "rephrased": false
+   },
    "review": [
     {
      "change": "turns are coded K.G.A.1 (the lesson's own code); there is no G1 code for turns, and the G1.G.3 unit has none in units.json",
@@ -9192,6 +10349,11 @@
    "changed_in_rework": "Shape now the lesson's C-shaped hexagon (C_HEX) drawn plainly; CCSS now 1.G.A.1 as in the lesson; Visual matched to lesson (same helper, size and purple color; only the polygon changed: 6 sides in place of 12)",
    "render": {
     "svg": "shape(C_HEX, 230, 'purple')"
+   },
+   "gform": {
+    "prompt": "Count the sides of the shape.",
+    "help": "Look at the shape. Count its sides. How many sides?",
+    "rephrased": false
    }
   },
   {
@@ -9237,6 +10399,11 @@
    "changed_in_rework": "Choices now the lesson's lettered shapes; Visual matched to lesson (the lesson's own 6-shape grid from You Do 6, only the number changed: find 5 sides in place of 6 sides)",
    "render": {
     "svg": "tick_grid([(HEX, 'orange'), (HOUSE, 'purple'), (C_HEX, 'pink'), (L_SHAPE, 'blue'), (star(6), 'green'), (NOTCH8, 'yellow')], box=False)"
+   },
+   "gform": {
+    "prompt": "Choose the shape with 5 sides.",
+    "help": "Look at the 6 shapes. Which shape has 5 sides? Choose its letter.",
+    "rephrased": false
    }
   },
   {
@@ -9278,7 +10445,12 @@
    "render": {
     "svg": "before_after('arrow', 'right', 'left', s=110)"
    },
-   "ccss_note": "no G1 code for turns"
+   "ccss_note": "no G1 code for turns",
+   "gform": {
+    "prompt": "Choose the turn the arrow makes.",
+    "help": "Before, the arrow points right. After, it points left. Is that a quarter turn, a half turn or a full turn?",
+    "rephrased": false
+   }
   },
   {
    "id": "GEO-G2-A1",
@@ -9313,6 +10485,11 @@
    "changed_in_rework": "Shape now in the lesson's pshape style (no dots); Visual matched to lesson (same helper and size 110, only the polygon changed: 7 vertices in place of 6)",
    "render": {
     "svg": "pshape('heptagon', 110)"
+   },
+   "gform": {
+    "prompt": "Count the vertices of the shape.",
+    "help": "Look at the shape. Count the vertices, the corners. How many vertices?",
+    "rephrased": false
    }
   },
   {
@@ -9348,6 +10525,11 @@
    "changed_in_rework": "New item: faces of a cube (6) is the lesson's own Prereq 2 and the lessons have no nets; now the lesson's count-the-cubes model; Visual matched to lesson (picture text fixed: the lesson's \"B\" cubes are yellow, not blue; only the height changed, 3 in place of 2)",
    "render": {
     "svg": "cubes([(0, 0, 0, 3, 1, 3, 'B')], s=50)"
+   },
+   "gform": {
+    "prompt": "Count the cubes in this shape.",
+    "help": "Look at the shape made of cubes. Count the cubes. How many cubes?",
+    "rephrased": false
    }
   },
   {
@@ -9389,6 +10571,11 @@
    "changed_in_rework": "Picture now the lesson's plain angle; the checker is held by the child, not drawn on the angle",
    "render": {
     "svg": "angle(120, rot=10, L=140, arc=False, right_mark=False)"
+   },
+   "gform": {
+    "prompt": "Choose how the angle compares to a right angle.",
+    "help": "Look at the angle. Use your right angle checker. Is the angle smaller than a right angle, a right angle, or greater than a right angle?",
+    "rephrased": false
    }
   },
   {
@@ -9424,6 +10611,11 @@
    "changed_in_rework": "Shape now the lesson's uneven octagon (oct_irr), no dots; Visual matched to lesson (same helper and size 110, only the polygon changed: 8 vertices in place of 6)",
    "render": {
     "svg": "pshape('oct_irr', 110)"
+   },
+   "gform": {
+    "prompt": "Count the vertices of the shape.",
+    "help": "Look at the shape. Count the vertices, the corners. How many vertices?",
+    "rephrased": false
    }
   },
   {
@@ -9459,6 +10651,11 @@
    "changed_in_rework": "New item: the pyramid and net picture is not in the lessons; now the lesson's count-the-cubes model; Visual matched to lesson (picture text fixed: the lesson's \"B\" cubes are yellow, not blue; only the width changed, 5 in place of 3)",
    "render": {
     "svg": "cubes([(0, 0, 0, 5, 1, 2, 'B')], s=50)"
+   },
+   "gform": {
+    "prompt": "Count the cubes in this shape.",
+    "help": "Look at the shape made of cubes. Count the cubes. How many cubes?",
+    "rephrased": false
    }
   },
   {
@@ -9500,6 +10697,11 @@
    "changed_in_rework": "Picture now the lesson's plain angle; the checker is held by the child, not drawn on the angle",
    "render": {
     "svg": "angle(45, rot=10, L=140, arc=False, right_mark=False)"
+   },
+   "gform": {
+    "prompt": "Choose how the angle compares to a right angle.",
+    "help": "Look at the angle. Use your right angle checker. Is the angle smaller than a right angle, a right angle, or greater than a right angle?",
+    "rephrased": false
    }
   },
   {
@@ -9535,6 +10737,11 @@
    "changed_in_rework": "CCSS now 3.G.A.1 as in the lesson; Visual matched to lesson (source moved from You Do 3 to Prereq 2: same helper, size and no marks, only the shape changed: 2 right angles in place of 4; no checker drawn)",
    "render": {
     "svg": "qshape('dtrap', 90, marks=False)"
+   },
+   "gform": {
+    "prompt": "Count the right angles in the shape.",
+    "help": "Look at the shape. Count the right angles. How many right angles are there?",
+    "rephrased": false
    }
   },
   {
@@ -9574,6 +10781,11 @@
    "changed_in_rework": "Picture now the lesson's ticks and right-angle squares (no cm lengths); a tall rectangle in place of the lesson's wide one",
    "render": {
     "svg": "qshape('tallrect', 120)"
+   },
+   "gform": {
+    "prompt": "Choose the name of this quadrilateral.",
+    "help": "Look at the sides and the angles. Is this shape a square, a rectangle or a rhombus?",
+    "rephrased": false
    }
   },
   {
@@ -9614,6 +10826,11 @@
    "changed_in_rework": "New item: coordinates are in no Grade 3 lesson of this strand (there is no G3.G.2 unit); now the lesson's name-the-triangle problem",
    "render": {
     "svg": "tri(SCA, s=55, labels=['8 cm', '6 cm', '5 cm'])"
+   },
+   "gform": {
+    "prompt": "Choose the name of this triangle.",
+    "help": "Look at the sides. They are 8 cm, 6 cm and 5 cm. Is this triangle equilateral, isosceles or scalene?",
+    "rephrased": false
    }
   },
   {
@@ -9649,6 +10866,11 @@
    "changed_in_rework": "New item: the house-shaped pentagon is not in the lessons; Visual matched to lesson (same helper, size and no marks, a tall rectangle in place of the wide one; the earlier turned square and drawn checker removed)",
    "render": {
     "svg": "qshape('tallrect', 90, marks=False)"
+   },
+   "gform": {
+    "prompt": "Count the right angles in the shape.",
+    "help": "Look at the shape. Count the right angles. How many right angles are there?",
+    "rephrased": false
    }
   },
   {
@@ -9688,6 +10910,11 @@
    "changed_in_rework": "Picture now the lesson's ticks (no cm or degree labels); the rhombus is turned so it is not the lesson's own picture",
    "render": {
     "svg": "qshape('rhombus', 130, rot=90)"
+   },
+   "gform": {
+    "prompt": "Choose the name of this quadrilateral.",
+    "help": "Look at the sides and the angles. Is this shape a square, a rectangle or a rhombus?",
+    "rephrased": false
    }
   },
   {
@@ -9728,6 +10955,11 @@
    "changed_in_rework": "New item: coordinates are in no Grade 3 lesson of this strand; Visual matched to lesson (now the I Do 3 triangle with new side lengths, so the answer is scalene; the earlier isosceles picture mixed I Do 2's shape with I Do 3's labels)",
    "render": {
     "svg": "tri(SCA, s=55, labels=['9 cm', '6 cm', '4 cm'])"
+   },
+   "gform": {
+    "prompt": "Choose the name of this triangle.",
+    "help": "Look at the sides. They are 9 cm, 6 cm and 4 cm. Is this triangle equilateral, isosceles or scalene?",
+    "rephrased": false
    }
   },
   {
@@ -9767,6 +10999,11 @@
    "changed_in_rework": "Angle now 115° (130° is the lesson's own I Do 2); CCSS now 4.G.A.1 as in the lesson",
    "render": {
     "svg": "angle(115, 20, r1=130)"
+   },
+   "gform": {
+    "prompt": "Choose the type of angle.",
+    "help": "Look at the angle. Is it acute, right or obtuse?",
+    "rephrased": false
    }
   },
   {
@@ -9808,6 +11045,11 @@
    "render": {
     "svg": "angle_split([45, 75], unknown=1, whole='120°', R=190)",
     "work": "frame(B('75'), '°')"
+   },
+   "gform": {
+    "prompt": "Find the missing angle.",
+    "help": "The whole angle is 120 degrees. One part is 45 degrees. How many degrees is the other part?",
+    "rephrased": false
    }
   },
   {
@@ -9842,7 +11084,12 @@
    "lesson_visual": "g4-lines-of-symmetry, I Do 1; defs/g4_lines_of_symmetry.py, sshape(\"rectangle\", s=110, write=True): one big shape, pale fill, nothing drawn on it, to draw the lines on",
    "changed_in_rework": "Shape now a rhombus (the rectangle is the lesson's own I Do 1)",
    "render": {
-    "svg": "sshape('rhombus', s=110, write=True)"
+    "svg": "sshape('rhombus', s=110)"
+   },
+   "gform": {
+    "prompt": "Count the lines of symmetry of the rhombus.",
+    "help": "Look at the rhombus. How many lines of symmetry does it have?",
+    "rephrased": false
    }
   },
   {
@@ -9882,6 +11129,11 @@
    "changed_in_rework": "Angle now 65° (70° is in the lesson's You Do 1); CCSS now 4.G.A.1 as in the lesson",
    "render": {
     "svg": "angle(65, 15, r1=130)"
+   },
+   "gform": {
+    "prompt": "Choose the type of angle.",
+    "help": "Look at the angle. Is it acute, right or obtuse?",
+    "rephrased": false
    }
   },
   {
@@ -9923,6 +11175,11 @@
    "render": {
     "svg": "angle_split([50, 85], unknown=1, whole='135°', R=190)",
     "work": "frame(B('85'), '°')"
+   },
+   "gform": {
+    "prompt": "Find the missing angle.",
+    "help": "The whole angle is 135 degrees. One part is 50 degrees. How many degrees is the other part?",
+    "rephrased": false
    }
   },
   {
@@ -9957,7 +11214,12 @@
    "lesson_visual": "g4-lines-of-symmetry, I Do 3; defs/g4_lines_of_symmetry.py, sshape(\"square\", s=110, write=True): one big shape, pale fill, nothing drawn on it, to draw the lines on",
    "changed_in_rework": "Shape now an isosceles trapezoid: the equilateral triangle is not in this lesson",
    "render": {
-    "svg": "sshape('trapezoid', s=110, write=True)"
+    "svg": "sshape('trapezoid', s=110)"
+   },
+   "gform": {
+    "prompt": "Count the lines of symmetry of the trapezoid.",
+    "help": "Look at the trapezoid. Its 2 slanted sides are the same length. How many lines of symmetry does it have?",
+    "rephrased": false
    }
   },
   {
@@ -9999,6 +11261,11 @@
    "changed_in_rework": "New item: no Grade 5 lesson in this strand asks about parallel or perpendicular lines; now the lesson's parallel-sides prerequisite; CCSS was 5.G.B.3",
    "render": {
     "svg": "quads_row(['rhombus', 'trapezoid'], marks=['arrows'], gap=14)"
+   },
+   "gform": {
+    "prompt": "Choose the shape with 2 pairs of parallel sides.",
+    "help": "Look at the arrows on the sides. Which shape has 2 pairs of parallel sides, A or B?",
+    "rephrased": false
    }
   },
   {
@@ -10040,6 +11307,11 @@
    "render": {
     "svg": "triangle_angles(48, 72)",
     "work": "frame(B('60'), '°')"
+   },
+   "gform": {
+    "prompt": "Find the missing angle in the triangle.",
+    "help": "A triangle has angles of 48 degrees and 72 degrees. How many degrees is the missing angle?",
+    "rephrased": false
    }
   },
   {
@@ -10080,6 +11352,11 @@
    "render": {
     "svg": "RG([(1, 1, ''), (5, 1, ''), (5, 4, '')], lines=[([(1, 1), (5, 1), (5, 4)], False, '#888')], write=True)",
     "work": "frame('(', B('1'), ', ', B('4'), ')')"
+   },
+   "gform": {
+    "prompt": "Write the coordinates of the missing corner of the rectangle.",
+    "help": "Three corners of a rectangle are plotted. Find the fourth corner. Write its coordinates.",
+    "rephrased": false
    }
   },
   {
@@ -10122,6 +11399,11 @@
    "render": {
     "svg": "quads_row(['kite', 'rectangle'], marks=['arrows'], gap=14)",
     "wide": true
+   },
+   "gform": {
+    "prompt": "Choose the shape with 2 pairs of parallel sides.",
+    "help": "Look at the arrows on the sides. Which shape has 2 pairs of parallel sides, A or B?",
+    "rephrased": false
    }
   },
   {
@@ -10164,6 +11446,11 @@
    "render": {
     "svg": "triangle_angles(35, 80)",
     "work": "frame(B('65'), '°')"
+   },
+   "gform": {
+    "prompt": "Find the missing angle in the triangle.",
+    "help": "A triangle has angles of 35 degrees and 80 degrees. How many degrees is the missing angle?",
+    "rephrased": false
    }
   },
   {
@@ -10204,6 +11491,11 @@
    "render": {
     "svg": "RG([(2, 2, ''), (6, 2, ''), (6, 5, '')], lines=[([(2, 2), (6, 2), (6, 5)], False, '#888')], write=True)",
     "work": "frame('(', B('2'), ', ', B('5'), ')')"
+   },
+   "gform": {
+    "prompt": "Write the coordinates of the missing corner of the rectangle.",
+    "help": "Three corners of a rectangle are plotted. Find the fourth corner. Write its coordinates.",
+    "rephrased": false
    }
   },
   {
@@ -10244,6 +11536,11 @@
    "changed_in_rework": "Rewritten earlier: lesson match row. Visual matched to lesson: back to the lesson's apples and ball; a match row has no count to change, so only the order is new",
    "render": {
     "svg": "find_row('apple', ['ball', 'apple', 'apple'], s=90, ts=100, tcol=RED, cols=[RED, RED, '#9ccc4a'])"
+   },
+   "gform": {
+    "prompt": "Choose the one that matches.",
+    "help": "Look at the red apple on top. Choose the one that is the same. Red ball, red apple or green apple?",
+    "rephrased": false
    },
    "review": [
     {
@@ -10292,6 +11589,11 @@
    "render": {
     "svg": "choose(['pear', 'car', 'apple', 'orange'], s=90)"
    },
+   "gform": {
+    "prompt": "Choose the one that is not a fruit.",
+    "help": "Look at the pictures. Which one is not a fruit? Pear, car, apple or orange?",
+    "rephrased": false
+   },
    "review": [
     {
      "change": "PK item with no number to change: odd one out: new order",
@@ -10336,6 +11638,11 @@
    "changed_in_rework": "Visual matched to lesson: the lesson's balls and beanbags, 3 and 5 (old: red and blue cups)",
    "render": {
     "svg": "lined(('ball', 3), ('beanbag', 5), s=76)"
+   },
+   "gform": {
+    "prompt": "Choose the set with more.",
+    "help": "Look at the balls and the beanbags. Which set has more? Balls or beanbags?",
+    "rephrased": false
    }
   },
   {
@@ -10376,6 +11683,11 @@
    "changed_in_rework": "Rewritten earlier: lesson match row. Visual matched to lesson: the lesson's duck, fish and flower (old: a yellow duck I chose); a match row has no count to change, so only the order is new",
    "render": {
     "svg": "find_row('duck', ['flower', 'fish', 'duck'], s=90, ts=100)"
+   },
+   "gform": {
+    "prompt": "Choose the one that matches.",
+    "help": "Look at the duck on top. Choose the one that is the same. Flower, fish or duck?",
+    "rephrased": false
    },
    "review": [
     {
@@ -10422,6 +11734,11 @@
    "render": {
     "svg": "choose_grid(['duck', 'duck', 'duck', 'ball', 'duck', 'duck'], per=3, s=90)"
    },
+   "gform": {
+    "prompt": "Choose the one that is not a duck.",
+    "help": "Look at the pictures. Which one is not a duck? Duck or ball?",
+    "rephrased": false
+   },
    "review": [
     {
      "change": "PK item with no number to change: odd one out: 5 ducks and a ball",
@@ -10466,6 +11783,11 @@
    "changed_in_rework": "Visual matched to lesson: the lesson's red mugs and spoons, 5 and 3 (old: yellow and green balls)",
    "render": {
     "svg": "lined(('mug', 5, RED), ('spoon', 3), s=80, gap=34)"
+   },
+   "gform": {
+    "prompt": "Choose the set with more.",
+    "help": "Look at the mugs and the spoons. Which set has more? Mugs or spoons?",
+    "rephrased": false
    }
   },
   {
@@ -10508,6 +11830,11 @@
     "incircle": true,
     "minh": 55,
     "wide": true
+   },
+   "gform": {
+    "prompt": "Choose how the cubes are sorted.",
+    "help": "Look at the cubes and the two hoops. How are the cubes sorted? By color or by shape?",
+    "rephrased": false
    }
   },
   {
@@ -10545,6 +11872,11 @@
    "changed_in_rework": "Rewritten in the lesson's model: a mixed row of cubes, count one color (old: squares and circles in a box)",
    "render": {
     "svg": "mixcubes([R, Y, R, R, Y, R, Y, R, R, Y], s=56)"
+   },
+   "gform": {
+    "prompt": "Count only the red cubes.",
+    "help": "Look at the cubes. Count only the red cubes. How many red cubes are there?",
+    "rephrased": false
    }
   },
   {
@@ -10584,6 +11916,11 @@
    "changed_in_rework": "Rewritten: 3 sorted rows and \"the most\" is not a lesson model; now the lesson's two boxes to compare",
    "render": {
     "svg": "kboxes(('ball', 7), ('ball', 4))"
+   },
+   "gform": {
+    "prompt": "Choose the box with more balls.",
+    "help": "Look at box A and box B. Count the balls. Which box has more balls? A or B?",
+    "rephrased": false
    }
   },
   {
@@ -10626,6 +11963,11 @@
     "incircle": true,
     "minh": 55,
     "wide": true
+   },
+   "gform": {
+    "prompt": "Choose how the balls are sorted.",
+    "help": "Look at the two hoops. How are the balls sorted? By color or by size?",
+    "rephrased": false
    }
   },
   {
@@ -10663,6 +12005,11 @@
    "changed_in_rework": "Rewritten in the lesson's model: a mixed row of cubes, count one color (old: red and blue buttons in a box)",
    "render": {
     "svg": "mixcubes([Y, R, Y, Y, Y, R, Y, Y, R, Y], s=56)"
+   },
+   "gform": {
+    "prompt": "Count only the yellow cubes.",
+    "help": "Look at the cubes. Count only the yellow cubes. How many yellow cubes are there?",
+    "rephrased": false
    }
   },
   {
@@ -10702,6 +12049,11 @@
    "changed_in_rework": "Rewritten: 3 sorted rows and \"the most\" is not a lesson model; now the lesson's two boxes to compare",
    "render": {
     "svg": "kboxes(('star', 3), ('star', 6))"
+   },
+   "gform": {
+    "prompt": "Choose the box with more stars.",
+    "help": "Look at box A and box B. Count the stars. Which box has more stars? A or B?",
+    "rephrased": false
    }
   },
   {
@@ -10738,6 +12090,11 @@
    "changed_in_rework": "New item: old one (count all the counters in 2 sorted rows) had no lesson source",
    "render": {
     "svg": "mixed([('circle', 6), ('square', 4)], per=5, s=40)"
+   },
+   "gform": {
+    "prompt": "Count the circles.",
+    "help": "Look at the shapes. Count only the circles. How many circles are there?",
+    "rephrased": false
    }
   },
   {
@@ -10772,7 +12129,12 @@
    "lesson_visual": "g1-make-tally-charts, You Do 4; defs/g1_make_tally_charts.py, dtable([\"Fruit\", \"Tally\", \"Total\"], [[\"apple\", (\"t\", 11), None], [\"banana\", None, 8], [\"pear\", (\"t\", 6), None]], widths=TW): a Fruit | Tally | Total table, tally marks in five-bar gates, empty boxes to fill",
    "changed_in_rework": "Visual matched to lesson: now the lesson's apple, banana, pear tally chart with new counts (old: apples, bananas, grapes, Our Favorite Fruit)",
    "render": {
-    "svg": "dtable(['Fruit', 'Tally', 'Total'], [['apple', ('t', 8), None], ['banana', None, 5], ['pear', ('t', 4), None]], widths=TW)"
+    "svg": "dtable(['Fruit', 'Tally', 'Total'], [['apple', ('t', 8), '?'], ['banana', ('t', 5), 5], ['pear', ('t', 4), 4]], widths=TW)"
+   },
+   "gform": {
+    "prompt": "Write the total for apple.",
+    "help": "Look at the tally chart. Count the tally marks for apple. What is the total?",
+    "rephrased": false
    }
   },
   {
@@ -10811,6 +12173,11 @@
    "render": {
     "svg": "blocks(['cat', 'dog', 'fish', 'bird'], [7, 4, 3, 6], top=10, cw=84)",
     "minh": 70
+   },
+   "gform": {
+    "prompt": "Find how many more children chose cats than dogs.",
+    "help": "Look at the block diagram. How many more children chose cats than dogs?",
+    "rephrased": false
    }
   },
   {
@@ -10847,6 +12214,11 @@
    "changed_in_rework": "New item: old one (count all the counters in 2 sorted rows) had no lesson source",
    "render": {
     "svg": "mixed([('circle', 8), ('square', 5)], per=5, s=40)"
+   },
+   "gform": {
+    "prompt": "Count the circles.",
+    "help": "Look at the shapes. Count only the circles. How many circles are there?",
+    "rephrased": false
    }
   },
   {
@@ -10881,7 +12253,12 @@
    "lesson_visual": "g1-tables, You Do 6; defs/g1_tables.py, dtable([\"Color\", \"Tally\", \"Total\"], [[\"red\", (\"t\", 6), None], [\"blue\", (\"t\", 11), None], [\"green\", (\"t\", 3), None]], widths=[150, 200, 110]): a Color | Tally | Total table, tally marks in five-bar gates, empty Total boxes",
    "changed_in_rework": "Numbers and picture tweak: red 12, blue 7, green 4; drawn as the lesson's Tally and Total table. Visual matched to lesson: prompt now asks for the total, as the lesson does",
    "render": {
-    "svg": "dtable(['Color', 'Tally', 'Total'], [['red', ('t', 12), None], ['blue', ('t', 7), None], ['green', ('t', 4), None]], widths=[150, 200, 110])"
+    "svg": "dtable(['Color', 'Tally', 'Total'], [['red', ('t', 12), '?'], ['blue', ('t', 7), 7], ['green', ('t', 4), 4]], widths=[150, 200, 110])"
+   },
+   "gform": {
+    "prompt": "Write the total for red.",
+    "help": "Look at the tally chart. Count the tally marks for red. What is the total?",
+    "rephrased": false
    }
   },
   {
@@ -10920,6 +12297,11 @@
    "render": {
     "svg": "blocks(['yellow', 'red'], [9, 4], top=12, cw=110, bh=20, cols=['#ffd84d', '#ef7f6c'])",
     "minh": 60
+   },
+   "gform": {
+    "prompt": "Find how many more like yellow than red.",
+    "help": "Look at the block diagram. How many more children like yellow than red?",
+    "rephrased": false
    }
   },
   {
@@ -10955,6 +12337,11 @@
    "changed_in_rework": "No",
    "render": {
     "svg": "tally(17, h=60, step=16, gx=26)"
+   },
+   "gform": {
+    "prompt": "Write the number the tally marks show.",
+    "help": "Look at the tally marks. Each group is 5. What number do the tally marks show?",
+    "rephrased": false
    }
   },
   {
@@ -10993,6 +12380,11 @@
     "svg": "_ch((['Ali', 'Sara', 'Omar', 'Mona'], [8, 4, 11, 6]), 2, 12, ylab='books', title='Books we read', half=True)",
     "minh": 75,
     "wide": true
+   },
+   "gform": {
+    "prompt": "Find how many books Omar read.",
+    "help": "Look at the bar chart. The numbers go up in 2s. How many books did Omar read?",
+    "rephrased": false
    }
   },
   {
@@ -11029,6 +12421,11 @@
    "changed_in_rework": "Visual matched to lesson: the lesson's Swim and Run table with new numbers (old: walk and bus)",
    "render": {
     "svg": "ttable(['', 'Boys', 'Girls'], [['Swim', 9, 5], ['Run', 4, 7]])"
+   },
+   "gform": {
+    "prompt": "Find how many children chose Swim.",
+    "help": "Look at the table. How many children chose Swim? Add the boys and the girls.",
+    "rephrased": false
    }
   },
   {
@@ -11064,6 +12461,11 @@
    "changed_in_rework": "No",
    "render": {
     "svg": "tally(14, h=60, step=16, gx=26)"
+   },
+   "gform": {
+    "prompt": "Write the number the tally marks show.",
+    "help": "Look at the tally marks. Each group is 5. What number do the tally marks show?",
+    "rephrased": false
    }
   },
   {
@@ -11102,6 +12504,11 @@
     "svg": "_ch((['Ali', 'Sara', 'Omar', 'Mona'], [7, 12, 6, 10]), 2, 12, ylab='books', title='Books we read', half=True)",
     "minh": 75,
     "wide": true
+   },
+   "gform": {
+    "prompt": "Find how many books Ali read.",
+    "help": "Look at the bar chart. The numbers go up in 2s. How many books did Ali read?",
+    "rephrased": false
    }
   },
   {
@@ -11137,7 +12544,12 @@
    "lesson_visual": "g2-two-way-tables, You Do 3; defs/g2_two_way_tables.py, ttable([\"\", \"Class 1\", \"Class 2\", \"Total\"], [[\"Apple\", 7, 5, None], [\"Banana\", 3, 8, 11]], w0=140, w=110): a two-way table with a Total column and an empty box for the Apple total",
    "changed_in_rework": "Visual matched to lesson: the lesson's Apple and Banana table with a Total column, new numbers (old: sandwich and salad)",
    "render": {
-    "svg": "ttable(['', 'Class 1', 'Class 2', 'Total'], [['Apple', 6, 9, None], ['Banana', 4, 5, 9]], w0=140, w=110)"
+    "svg": "ttable(['', 'Class 1', 'Class 2', 'Total'], [['Apple', 6, 9, '?'], ['Banana', 4, 5, 9]], w0=140, w=110)"
+   },
+   "gform": {
+    "prompt": "Find the total for Apple.",
+    "help": "Look at the table. Add Class 1 and Class 2 for Apple. What is the total?",
+    "rephrased": false
    }
   },
   {
@@ -11174,6 +12586,11 @@
    "render": {
     "svg": "bar_graph(['A'], [10], 12, step=2, cw=70, gap=30, fs=34)",
     "minh": 60
+   },
+   "gform": {
+    "prompt": "Read the bar.",
+    "help": "Look at the bar. The numbers go up in 2s. What number does the bar reach?",
+    "rephrased": false
    }
   },
   {
@@ -11211,6 +12628,11 @@
    "render": {
     "svg": "picgraph(['Sara', 'Omar', 'Huda'], [11, 6, 8], key=2, what='book', col='#c59be6')",
     "minh": 45
+   },
+   "gform": {
+    "prompt": "Find how many books Sara read.",
+    "help": "Look at the picture graph and the key. One circle means 2 books. Half a circle means 1 book. How many books did Sara read?",
+    "rephrased": false
    }
   },
   {
@@ -11249,6 +12671,11 @@
    "render": {
     "svg": "bar_graph(['Apple', 'Banana', 'Grape', 'Orange'], [10, 18, 14, 7], 20, step=2, every=4, cw=96, gap=24, ylab='Children', fs=34, H=380)",
     "minh": 80
+   },
+   "gform": {
+    "prompt": "Find how many more children chose banana than orange.",
+    "help": "Look at the bar chart. Each line is 2. How many more children chose banana than orange?",
+    "rephrased": false
    }
   },
   {
@@ -11285,6 +12712,11 @@
    "render": {
     "svg": "bar_graph(['A'], [8], 10, step=2, cw=70, gap=30, fs=34)",
     "minh": 60
+   },
+   "gform": {
+    "prompt": "Read the bar.",
+    "help": "Look at the bar. The numbers go up in 2s. What number does the bar reach?",
+    "rephrased": false
    }
   },
   {
@@ -11322,6 +12754,11 @@
    "render": {
     "svg": "picgraph(['Apples', 'Pears', 'Dates'], [5, 10, 8], key=2, col='#8fd18a')",
     "minh": 45
+   },
+   "gform": {
+    "prompt": "Find how many children chose apples.",
+    "help": "Look at the picture graph and the key. One circle means 2 children. Half a circle means 1 child. How many children chose apples?",
+    "rephrased": false
    }
   },
   {
@@ -11360,6 +12797,11 @@
    "render": {
     "svg": "bar_graph(['Blue', 'Yellow', 'Green', 'Red'], [6, 9, 16, 11], 20, step=2, every=4, cw=110, gap=30, ylab='Votes', fs=34, H=380)",
     "minh": 80
+   },
+   "gform": {
+    "prompt": "Find how many more votes Green got than Yellow.",
+    "help": "Look at the bar chart. Each line is 2. How many more votes did Green get than Yellow?",
+    "rephrased": false
    }
   },
   {
@@ -11397,6 +12839,11 @@
    "changed_in_rework": "New item: old one (read a line graph) had no G4 lesson in this strand; line graphs are taught in G5",
    "render": {
     "svg": "ttable(['', 'Red', 'Blue'], [['Pens', 10, 7], ['Pencils', 6, 13]], cw=[150, 100, 100])"
+   },
+   "gform": {
+    "prompt": "Find how many blue pencils there are.",
+    "help": "Look at the table. Find the Pencils row and the Blue column. How many blue pencils are there?",
+    "rephrased": false
    }
   },
   {
@@ -11441,6 +12888,11 @@
     "svg": "tab(['Food', 'Price'], [['sandwich', 'QR 8'], ['juice', 'QR 5'], ['fruit cup', 'QR 4']], cw=[190, 120], rh=56, fs=34)",
     "pre": "from defs._yb59_tab import tab",
     "work": "frame('QR ', B('34'))"
+   },
+   "gform": {
+    "prompt": "Find the cost of 3 sandwiches and 2 juices.",
+    "help": "Look at the price table. A sandwich costs 8 riyals. A juice costs 5 riyals. What is the cost of 3 sandwiches and 2 juices?",
+    "rephrased": false
    }
   },
   {
@@ -11486,6 +12938,11 @@
     "pre": "from defs._yb59_tab import tab",
     "work": "frame(B('1'), ' hour ', B('35'), ' minutes')",
     "minh": 60
+   },
+   "gform": {
+    "prompt": "Find how long the 07:45 train takes from Al Bahar to City Center.",
+    "help": "Look at the timetable. Read down the 07:45 column. The train leaves Al Bahar at 07:45 and gets to City Center at 09:20. How long does the trip take?",
+    "rephrased": false
    }
   },
   {
@@ -11523,6 +12980,11 @@
    "changed_in_rework": "New item: old one (read a line graph) had no G4 lesson in this strand; line graphs are taught in G5",
    "render": {
     "svg": "ttable(['', 'Red', 'Blue'], [['Pens', 15, 4], ['Pencils', 8, 11]], cw=[150, 100, 100])"
+   },
+   "gform": {
+    "prompt": "Find how many red pencils there are.",
+    "help": "Look at the table. Find the Pencils row and the Red column. How many red pencils are there?",
+    "rephrased": false
    }
   },
   {
@@ -11567,6 +13029,11 @@
     "svg": "tab(['Food', 'Price'], [['sandwich', 'QR 7'], ['juice', 'QR 4'], ['fruit cup', 'QR 6']], cw=[190, 120], rh=56, fs=34)",
     "pre": "from defs._yb59_tab import tab",
     "work": "frame('QR ', B('32'))"
+   },
+   "gform": {
+    "prompt": "Find the cost of 2 sandwiches and 3 fruit cups.",
+    "help": "Look at the price table. A sandwich costs 7 riyals. A fruit cup costs 6 riyals. What is the cost of 2 sandwiches and 3 fruit cups?",
+    "rephrased": false
    }
   },
   {
@@ -11612,6 +13079,11 @@
     "pre": "from defs._yb59_tab import tab",
     "work": "frame(B('1'), ' hour ', B('25'), ' minutes')",
     "minh": 60
+   },
+   "gform": {
+    "prompt": "Find how long the 09:50 train takes from Al Bahar to City Center.",
+    "help": "Look at the timetable. Read down the 09:50 column. The train leaves Al Bahar at 09:50 and gets to City Center at 11:15. How long does the trip take?",
+    "rephrased": false
    }
   },
   {
@@ -11652,6 +13124,11 @@
     "svg": "qgrid1(6, cell=40, pts={'P': (4, 3)}, fs=26)",
     "work": "frame('(', B('4'), ', ', B('3'), ')')",
     "minh": 60
+   },
+   "gform": {
+    "prompt": "Write the coordinates of P.",
+    "help": "Look at the grid. Find point P. Go across first, then up. What are the coordinates of P?",
+    "rephrased": false
    }
   },
   {
@@ -11694,6 +13171,11 @@
     "work": "frame(B('9'), ' cm')",
     "minh": 60,
     "wide": true
+   },
+   "gform": {
+    "prompt": "Find how much the plant grew from week 2 to week 5.",
+    "help": "Look at the line graph. Find the height at week 2 and at week 5. How much did the plant grow?",
+    "rephrased": false
    }
   },
   {
@@ -11729,6 +13211,11 @@
    "changed_in_rework": "Rewritten in the lesson's model: cube towers to level (old: a bar chart of 5 players, not a lesson model)",
    "render": {
     "svg": "towers([8, 3, 7], s=34)"
+   },
+   "gform": {
+    "prompt": "Find the mean of 8, 3 and 7.",
+    "help": "Look at the cube towers. Level the towers, or add and share. What is the mean of 8, 3 and 7?",
+    "rephrased": false
    }
   },
   {
@@ -11769,6 +13256,11 @@
     "svg": "qgrid1(6, cell=40, pts={'P': (5, 4)}, fs=26)",
     "work": "frame('(', B('5'), ', ', B('4'), ')')",
     "minh": 60
+   },
+   "gform": {
+    "prompt": "Write the coordinates of P.",
+    "help": "Look at the grid. Find point P. Go across first, then up. What are the coordinates of P?",
+    "rephrased": false
    }
   },
   {
@@ -11811,6 +13303,11 @@
     "work": "frame(B('7'), ' cm')",
     "minh": 60,
     "wide": true
+   },
+   "gform": {
+    "prompt": "Find how much the plant grew from week 1 to week 4.",
+    "help": "Look at the line graph. Find the height at week 1 and at week 4. How much did the plant grow?",
+    "rephrased": false
    }
   },
   {
@@ -11846,6 +13343,11 @@
    "changed_in_rework": "Rewritten in the lesson's model: cube towers to level (old: a bar chart of 5 teams, not a lesson model)",
    "render": {
     "svg": "towers([5, 9, 7], s=34)"
+   },
+   "gform": {
+    "prompt": "Find the mean of 5, 9 and 7.",
+    "help": "Look at the cube towers. Level the towers, or add and share. What is the mean of 5, 9 and 7?",
+    "rephrased": false
    }
   }
  ]

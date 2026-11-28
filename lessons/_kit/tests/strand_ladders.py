@@ -6,7 +6,7 @@ unit (tests/ladders.py, kept for the pilot place value diagnostic).
     pass      2 of 3 right (placement.PASS, the Sheet's Lists!S2)
     stop      after the first grade with 0 or 1 right; applied by the scorer (score() here, the Router and the Sheet),
               never on the paper
-Forms: A (pre) and B (post, parallel: the same lesson and kind per item, new numbers).
+Forms: A and B (alternated unit by unit; parallel: the same lesson and kind per item, new numbers).
 
 The pilot's gate checks are kept: every rung has exactly 3 items, rungs climb the grades in order, and no rung item
 uses a standard above its rung's grade (an item never assumes a later step of the progression).

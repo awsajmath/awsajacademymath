@@ -101,7 +101,7 @@
   const WHEN = {
     grade: ['Day 1: the lesson pre-test for the unit, in the version that matches the student\'s pacing (Standard, Priority or Essential).',
             'Last day: the lesson post-test, in the same version.'],
-    intervention: ['Day 1: the strand test for this unit\'s strand, then the rung pre-test at the grade where the strand test places the student.',
+    intervention: ['Day 1: the strand test for this unit\'s strand (alternate Form A and Form B from unit to unit), then the rung pre-test at the grade where the strand test places the student.',
                    'Last day: the rung post-test.']
   };
 

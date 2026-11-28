@@ -57,7 +57,19 @@ FIX = {
                     why="parallel to Form A: 3-digit by 1-digit with a remainder on the lesson's bus stop (was 5,243 ÷ 3)"),
     # Counting and Place Value
     'CPVKA3': dict(ccss='K.CC.C.7', why=ABOVE + ' (1.NBT.B.3)'), 'CPVKB3': dict(ccss='K.CC.C.7', why=ABOVE + ' (1.NBT.B.3)'),
-    'CPVG1A1': dict(ccss='1.NBT.A.1', why=ABOVE + ' (2.MD.B.6)'), 'CPVG1B1': dict(ccss='1.NBT.A.1', why=ABOVE + ' (2.MD.B.6)'),
+    'CPVG1A1': dict(ccss='1.NBT.A.1', prompt='Count in 10s to find the missing number.',
+                    read_aloud='Count in 10s with me. 20, 30, 40. What number goes where the question mark is?',
+                    why=ABOVE + ' (2.MD.B.6); the empty box in the track is now a "?" (no answer box inside a picture: the '
+                        'curriculum lead, 28 Nov), so the prompt and the read-aloud line say "missing number" / "question mark"'),
+    'CPVG1B1': dict(ccss='1.NBT.A.1', prompt='Count in 10s to find the missing number.',
+                    read_aloud='Count in 10s with me. 50, 60, 70. What number goes where the question mark is?',
+                    why=ABOVE + ' (2.MD.B.6); the empty box in the track is now a "?" (as Form A)'),
+    'FDPG3A3': dict(prompt='Write the missing fraction at the question mark.',
+                    read_aloud='The number line goes from 0 to 2. Each whole is split into thirds. Write the missing fraction at the question mark.',
+                    why='the write-in box on the number line is now a "?" (no answer box inside a picture); the answer box is under the picture'),
+    'FDPG3B3': dict(prompt='Write the missing fraction at the question mark.',
+                    read_aloud='The number line goes from 0 to 2. Each whole is split into quarters. Write the missing fraction at the question mark.',
+                    why='as Form A (the box on the number line is now a "?")'),
     # Addition and Subtraction
     'ADDG4A3': dict(prompt='Find the books left: 1,250 books, 380 lent, then 415 lent.', why='prompt was 17 words in one long sentence'),
     'ADDG4B3': dict(prompt='Find the eggs left: 2,340 eggs, 1,125 sold, then 460 sold.', why='prompt was 17 words in one long sentence'),
@@ -150,6 +162,34 @@ NO_NUMBER = {   # PK items with no number to change (Tim: a reordered or re-pict
 }
 
 
+# The Google Form version (curriculum lead, 28 Nov): a "Draw" / "Shade" / "Use" prompt or a paper sentence frame
+# becomes a real question with one typed answer that tests the same skill with the item's own numbers. key -> dict(
+# form_prompt, and kind / choices / answer / accept only when the Form question needs them). The picture stays the Form
+# image; help = the read-aloud line. A "Circle" prompt on a choice item reads "Choose" on the Form.
+FORM = {
+    'MDOPKA2': dict(form_prompt='There are 6 cookies and 2 plates. How many cookies go on each plate?'),
+    'MDOPKB2': dict(form_prompt='There are 4 strawberries and 2 children. How many strawberries does each child get?'),
+    'MDOKA3': dict(form_prompt='There are 6 counters. How many counters will there be after you draw 6 more?'),
+    'MDOKB3': dict(form_prompt='There are 3 counters. How many counters will there be after you draw 3 more?'),
+    'MDOG2A3': dict(form_prompt='Each counter is worth 10. There are 13 counters. What is 13 × 10?'),
+    'MDOG2B3': dict(form_prompt='Each counter is worth 10. There are 21 counters. What is 21 × 10?'),
+    'ADDKA3': dict(form_prompt='Start at 8 on the number line. Jump back 6. What number do you land on?'),
+    'ADDKB3': dict(form_prompt='Start at 9 on the number line. Jump back 6. What number do you land on?'),
+    'ADDG1A2': dict(form_prompt='The picture shows 39 and 25 in tens and ones. What is 39 + 25?'),
+    'ADDG1B2': dict(form_prompt='The picture shows 47 and 36 in tens and ones. What is 47 + 36?'),
+    'ADDG3A3': dict(form_prompt='Omar says 487 + 312 = 699. Round each number to the nearest 100. Does his answer make sense?'),
+    'ADDG3B3': dict(form_prompt='Omar says 296 + 405 = 601. Round each number to the nearest 100. Does his answer make sense?'),
+    'FDPPKA2': dict(form_prompt='Share 12 buttons equally between 2 teddies. How many buttons does each teddy get?'),
+    'FDPPKB2': dict(form_prompt='Share 12 cookies equally between 3 teddies. How many cookies does each teddy get?'),
+    'FDPPKA3': dict(form_prompt='Look at the 2 plates. Are they fair (the same on each plate)?'),
+    'FDPPKB3': dict(form_prompt='Look at the 2 plates. Are they fair (the same on each plate)?'),
+    'FDPKA2': dict(form_prompt='Share 10 cookies into 2 equal groups. How many cookies are in each group?'),
+    'FDPKB2': dict(form_prompt='Share 8 cookies into 2 equal groups. How many cookies are in each group?'),
+    'FDPG2A2': dict(form_prompt='The bar has 3 equal parts and 2 are shaded. How many more thirds do you shade to make 1 whole?'),
+    'FDPG2B2': dict(form_prompt='The bar has 4 equal parts and 3 are shaded. How many more quarters do you shade to make 1 whole?'),
+}
+
+
 def split(s, sep=r'\s*;\s*'):
     return [x for x in re.split(sep, s.strip()) if x] if s else []
 
@@ -186,6 +226,10 @@ def build():
                       lesson_id=M.L.get('id'), lesson_url=f'../../{T.lesson_slug(M.L)}/', lesson_visual=r['lesson_visual'],
                       changed_in_rework=r['changed_in_rework'], render=RENDER[key])
             if fx.get('ccss_note'): it['ccss_note'] = fx['ccss_note']
+            fm = FORM.get(key, {})
+            fp = fm.get('form_prompt') or it['prompt']
+            if 'form_prompt' not in fm and it['kind'] == 'choice': fp = re.sub(r'^Circle\b', 'Choose', fp)
+            it['gform'] = dict(prompt=fp, help=it['read_aloud'], rephrased='form_prompt' in fm)
             rv = []
             if fx.get('why'): rv.append(dict(change=fx['why'], flag=bool(fx.get('flag'))))
             if key in NOTE: rv.append(dict(change=NOTE[key], flag=True, note=True))
@@ -221,7 +265,7 @@ def main():
         if it['render'].get('mod'): it['def_module'] = it['render']['mod']
     pics = picture_check(items)
     F = CK.check(items, picture_ok=pics)
-    data = dict(about='Strand-test items (Phase 3, HANDOFF_STREAMS 5.1-5.2): 7 strands x PK..G5 x Forms A (pre) and B (post) x 3 '
+    data = dict(about='Strand-test items (Phase 3, HANDOFF_STREAMS 5.1-5.2): 7 strands x PK..G5 x Forms A and B (alternated unit by unit) x 3 '
                       'items. Imported from the Google Sheet "Strand test items (draft)" (Claude Duet, 28 Nov; verbatim export in '
                       'strand_items_sheet.json) with the fixes in strand_items_build.py FIX (listed in STRAND_ITEMS_REVIEW.md). '
                       'Every item is a real lesson problem with that lesson\'s picture (render: the helper call, evaluated in the '

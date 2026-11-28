@@ -1,5 +1,5 @@
 {
- "about": "Strand test items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer.",
+ "about": "Strand test items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer. Students alternate Form A and Form B from unit to unit. Per item: form_prompt = the Form question title (a Draw / Shade item or a paper sentence frame is a real question with one typed answer); help = the read-aloud line (the Form help text); image = the item picture as a PNG (path from the repository root; null when the item has no picture); answer / accept = the key for the Form question. paper = paths relative to lessons/tests.",
  "strand": "Fractions, Decimals and Percentages",
  "slug": "fractions-decimals-percentages",
  "pass_mark": 2,
@@ -27,7 +27,7 @@
  },
  "forms": {
   "A": {
-   "name": "Form A (pre)",
+   "name": "Form A",
    "sections": [
     {
      "grade": "PK",
@@ -40,6 +40,8 @@
         "K.CC.B.5"
        ],
        "prompt": "Count the strawberries.",
+       "form_prompt": "Count the strawberries.",
+       "help": "Count the strawberries. How many strawberries are there?",
        "kind": "number",
        "choices": [],
        "answer": "6",
@@ -59,6 +61,8 @@
         "K.CC.B.5"
        ],
        "prompt": "How many buttons does each teddy get?",
+       "form_prompt": "Share 12 buttons equally between 2 teddies. How many buttons does each teddy get?",
+       "help": "Share 12 buttons between 2 teddies. How many buttons does each teddy get?",
        "kind": "number",
        "choices": [],
        "answer": "6",
@@ -80,6 +84,8 @@
         "K.CC.B.5"
        ],
        "prompt": "Circle yes if the plates are fair.",
+       "form_prompt": "Look at the 2 plates. Are they fair (the same on each plate)?",
+       "help": "Look at the 2 plates. Is it fair? Circle yes or no.",
        "kind": "choice",
        "choices": [
         "Yes",
@@ -110,6 +116,8 @@
         "K.G.B.6"
        ],
        "prompt": "Circle the circle that shows a half.",
+       "form_prompt": "Choose the circle that shows a half.",
+       "help": "Look at the 2 circles. Which circle shows a half? Circle A or B.",
        "kind": "choice",
        "choices": [
         "A",
@@ -132,6 +140,8 @@
         "K.OA.A.3"
        ],
        "prompt": "Share 10 cookies into 2 groups.",
+       "form_prompt": "Share 10 cookies into 2 equal groups. How many cookies are in each group?",
+       "help": "Here are 10 cookies. Share them into 2 equal groups. Half of 10 is how many?",
        "kind": "number",
        "choices": [],
        "answer": "5",
@@ -153,6 +163,8 @@
         "K.G.B.6"
        ],
        "prompt": "Circle yes or no: is the square split in half?",
+       "form_prompt": "Choose yes or no: is the square split in half?",
+       "help": "Look at the square. Is it split in half? Circle yes or no. Then circle equal or not equal.",
        "kind": "choice",
        "choices": [
         "Yes",
@@ -183,6 +195,8 @@
         "1.G.A.3"
        ],
        "prompt": "Circle yes or no: are the 4 parts equal?",
+       "form_prompt": "Choose yes or no: are the 4 parts equal?",
+       "help": "Look at the rectangle. It has 4 parts. Are the parts equal? Circle yes or no.",
        "kind": "choice",
        "choices": [
         "Yes",
@@ -206,6 +220,8 @@
         "1.G.A.3"
        ],
        "prompt": "Write the fraction that is shaded.",
+       "form_prompt": "Write the fraction that is shaded.",
+       "help": "Look at the rectangle. It has 4 equal parts. 1 part is shaded. Write the fraction that is shaded.",
        "kind": "fraction",
        "choices": [],
        "answer": "1/4",
@@ -231,6 +247,8 @@
         "1.G.A.3"
        ],
        "prompt": "Find the whole when 1/4 is 4.",
+       "form_prompt": "Find the whole when 1/4 is 4.",
+       "help": "Look at the bar. It has 4 equal parts. One quarter is 4. Find the whole.",
        "kind": "number",
        "choices": [],
        "answer": "16",
@@ -256,6 +274,8 @@
         "2.G.A.3"
        ],
        "prompt": "Circle the word for the shaded part.",
+       "form_prompt": "Choose the word for the shaded part.",
+       "help": "Look at the bar. 1 of 3 equal parts is shaded. Circle the word: a half or a third?",
        "kind": "choice",
        "choices": [
         "a half",
@@ -280,6 +300,8 @@
         "2.G.A.3"
        ],
        "prompt": "Shade more parts to make 1 whole.",
+       "form_prompt": "The bar has 3 equal parts and 2 are shaded. How many more thirds do you shade to make 1 whole?",
+       "help": "Look at the bar. 2 thirds are shaded. Shade more parts to make 1 whole. How many more thirds do you shade?",
        "kind": "number",
        "choices": [],
        "answer": "1",
@@ -302,6 +324,8 @@
         "2.G.A.2"
        ],
        "prompt": "Count all the squares in the rectangle.",
+       "form_prompt": "Count all the squares in the rectangle.",
+       "help": "Look at the rectangle. Count the rows. Count the squares in one row. How many squares are there in all?",
        "kind": "number",
        "choices": [],
        "answer": "20",
@@ -329,6 +353,8 @@
         "3.NF.A.1"
        ],
        "prompt": "How many fifths make 1 whole?",
+       "form_prompt": "How many fifths make 1 whole?",
+       "help": "Look at the bar. It is 1 whole. How many fifths make 1 whole?",
        "kind": "number",
        "choices": [],
        "answer": "5",
@@ -350,6 +376,8 @@
         "3.NF.A.3.B"
        ],
        "prompt": "Find the missing number in 1/2 = ___/10.",
+       "form_prompt": "Find the missing number in 1/2 = ___/10.",
+       "help": "One half equals how many tenths? Find the missing number.",
        "kind": "number",
        "choices": [],
        "answer": "5",
@@ -370,7 +398,9 @@
         "3.NF.A.1",
         "3.NF.A.3.C"
        ],
-       "prompt": "Write the missing fraction in the box.",
+       "prompt": "Write the missing fraction at the question mark.",
+       "form_prompt": "Write the missing fraction at the question mark.",
+       "help": "The number line goes from 0 to 2. Each whole is split into thirds. Write the missing fraction at the question mark.",
        "kind": "fraction",
        "choices": [],
        "answer": "5/3",
@@ -386,7 +416,7 @@
         "one and two thirds",
         "five thirds"
        ],
-       "read_aloud": "The number line goes from 0 to 2. Each whole is split into thirds. Write the missing fraction in the box.",
+       "read_aloud": "The number line goes from 0 to 2. Each whole is split into thirds. Write the missing fraction at the question mark.",
        "picture": "A number line from 0 to 2 with each whole split into thirds; 1 and 2 written above the line; 1/3, 2/3 and 4/3 written under their marks; an empty box under the mark for 5/3",
        "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-G3-A3.png",
        "source_lesson": "g3-understand-improper-fractions"
@@ -404,6 +434,8 @@
         "4.NF.A.1"
        ],
        "prompt": "Find the missing number in 4/5 = ___/15.",
+       "form_prompt": "Find the missing number in 4/5 = ___/15.",
+       "help": "Four fifths equals how many fifteenths? Find the missing number.",
        "kind": "number",
        "choices": [],
        "answer": "12",
@@ -424,6 +456,8 @@
         "4.NF.B.3"
        ],
        "prompt": "Add 5/8 and 6/8.",
+       "form_prompt": "Add 5/8 and 6/8.",
+       "help": "Add five eighths and six eighths. What is the total?",
        "kind": "fraction",
        "choices": [],
        "answer": "11/8",
@@ -449,6 +483,8 @@
         "4.NF.C.7"
        ],
        "prompt": "Circle the greater number.",
+       "form_prompt": "Choose the greater number.",
+       "help": "Look at the place value chart. Which number is greater, 0.6 or 0.58? Circle it.",
        "kind": "choice",
        "choices": [
         "0.6",
@@ -478,6 +514,8 @@
         "4.NF.A.1"
        ],
        "prompt": "Simplify 6/8.",
+       "form_prompt": "Simplify 6/8.",
+       "help": "Simplify six eighths. Write it in its simplest form.",
        "kind": "fraction",
        "choices": [],
        "answer": "3/4",
@@ -499,6 +537,8 @@
         "5.NF.A.1"
        ],
        "prompt": "Add 1/3 and 1/5.",
+       "form_prompt": "Add 1/3 and 1/5.",
+       "help": "Add one third and one fifth. What is the total?",
        "kind": "fraction",
        "choices": [],
        "answer": "8/15",
@@ -521,6 +561,8 @@
         "5.NBT.A.2"
        ],
        "prompt": "Work out 36.5 ÷ 10².",
+       "form_prompt": "Work out 36.5 ÷ 10².",
+       "help": "Work out 36.5 divided by 10 squared. 10 squared is 100.",
        "kind": "number",
        "choices": [],
        "answer": "0.365",
@@ -538,7 +580,7 @@
    ]
   },
   "B": {
-   "name": "Form B (post)",
+   "name": "Form B",
    "sections": [
     {
      "grade": "PK",
@@ -551,6 +593,8 @@
         "K.CC.B.5"
        ],
        "prompt": "Count the strawberries.",
+       "form_prompt": "Count the strawberries.",
+       "help": "Count the strawberries. How many strawberries are there?",
        "kind": "number",
        "choices": [],
        "answer": "7",
@@ -570,6 +614,8 @@
         "K.CC.B.5"
        ],
        "prompt": "How many cookies does each teddy get?",
+       "form_prompt": "Share 12 cookies equally between 3 teddies. How many cookies does each teddy get?",
+       "help": "Share 12 cookies between 3 teddies. How many cookies does each teddy get?",
        "kind": "number",
        "choices": [],
        "answer": "4",
@@ -591,6 +637,8 @@
         "K.CC.B.5"
        ],
        "prompt": "Circle yes if the plates are fair.",
+       "form_prompt": "Look at the 2 plates. Are they fair (the same on each plate)?",
+       "help": "Look at the 2 plates. Is it fair? Circle yes or no.",
        "kind": "choice",
        "choices": [
         "Yes",
@@ -621,6 +669,8 @@
         "K.G.B.6"
        ],
        "prompt": "Circle the circle that shows a half.",
+       "form_prompt": "Choose the circle that shows a half.",
+       "help": "Look at the 2 circles. Which circle shows a half? Circle A or B.",
        "kind": "choice",
        "choices": [
         "A",
@@ -643,6 +693,8 @@
         "K.OA.A.3"
        ],
        "prompt": "Share 8 cookies into 2 groups.",
+       "form_prompt": "Share 8 cookies into 2 equal groups. How many cookies are in each group?",
+       "help": "Here are 8 cookies. Share them into 2 equal groups. Half of 8 is how many?",
        "kind": "number",
        "choices": [],
        "answer": "4",
@@ -664,6 +716,8 @@
         "K.G.B.6"
        ],
        "prompt": "Circle yes or no: is the square split in half?",
+       "form_prompt": "Choose yes or no: is the square split in half?",
+       "help": "Look at the square. Is it split in half? Circle yes or no. Then circle equal or not equal.",
        "kind": "choice",
        "choices": [
         "Yes",
@@ -694,6 +748,8 @@
         "1.G.A.3"
        ],
        "prompt": "Circle yes or no: are the 4 parts equal?",
+       "form_prompt": "Choose yes or no: are the 4 parts equal?",
+       "help": "Look at the rectangle. It has 4 parts. Are the parts equal? Circle yes or no.",
        "kind": "choice",
        "choices": [
         "Yes",
@@ -717,6 +773,8 @@
         "1.G.A.3"
        ],
        "prompt": "Write the fraction that is shaded.",
+       "form_prompt": "Write the fraction that is shaded.",
+       "help": "Look at the rectangle. It has 3 equal parts. 1 part is shaded. Write the fraction that is shaded.",
        "kind": "fraction",
        "choices": [],
        "answer": "1/3",
@@ -740,6 +798,8 @@
         "1.G.A.3"
        ],
        "prompt": "Find the whole when 1/4 is 6.",
+       "form_prompt": "Find the whole when 1/4 is 6.",
+       "help": "Look at the bar. It has 4 equal parts. One quarter is 6. Find the whole.",
        "kind": "number",
        "choices": [],
        "answer": "24",
@@ -766,6 +826,8 @@
         "2.G.A.3"
        ],
        "prompt": "Circle the word for the shaded part.",
+       "form_prompt": "Choose the word for the shaded part.",
+       "help": "Look at the bar. 1 of 4 equal parts is shaded. Circle the word: a third or a quarter?",
        "kind": "choice",
        "choices": [
         "a third",
@@ -792,6 +854,8 @@
         "2.G.A.3"
        ],
        "prompt": "Shade more parts to make 1 whole.",
+       "form_prompt": "The bar has 4 equal parts and 3 are shaded. How many more quarters do you shade to make 1 whole?",
+       "help": "Look at the bar. 3 quarters are shaded. Shade more parts to make 1 whole. How many more quarters do you shade?",
        "kind": "number",
        "choices": [],
        "answer": "1",
@@ -815,6 +879,8 @@
         "2.G.A.2"
        ],
        "prompt": "Count all the squares in the rectangle.",
+       "form_prompt": "Count all the squares in the rectangle.",
+       "help": "Look at the rectangle. Count the rows. Count the squares in one row. How many squares are there in all?",
        "kind": "number",
        "choices": [],
        "answer": "18",
@@ -842,6 +908,8 @@
         "3.NF.A.1"
        ],
        "prompt": "How many eighths make 1 whole?",
+       "form_prompt": "How many eighths make 1 whole?",
+       "help": "Look at the bar. It is 1 whole. How many eighths make 1 whole?",
        "kind": "number",
        "choices": [],
        "answer": "8",
@@ -863,6 +931,8 @@
         "3.NF.A.3.B"
        ],
        "prompt": "Find the missing number in 2/3 = ___/15.",
+       "form_prompt": "Find the missing number in 2/3 = ___/15.",
+       "help": "Two thirds equals how many fifteenths? Find the missing number.",
        "kind": "number",
        "choices": [],
        "answer": "10",
@@ -883,7 +953,9 @@
         "3.NF.A.1",
         "3.NF.A.3.C"
        ],
-       "prompt": "Write the missing fraction in the box.",
+       "prompt": "Write the missing fraction at the question mark.",
+       "form_prompt": "Write the missing fraction at the question mark.",
+       "help": "The number line goes from 0 to 2. Each whole is split into quarters. Write the missing fraction at the question mark.",
        "kind": "fraction",
        "choices": [],
        "answer": "7/4",
@@ -901,7 +973,7 @@
         "seven quarters",
         "seven fourths"
        ],
-       "read_aloud": "The number line goes from 0 to 2. Each whole is split into quarters. Write the missing fraction in the box.",
+       "read_aloud": "The number line goes from 0 to 2. Each whole is split into quarters. Write the missing fraction at the question mark.",
        "picture": "A number line from 0 to 2 with each whole split into quarters; 1 and 2 written above the line; 1/4, 2/4, 3/4 and 5/4 written under their marks; an empty box under the mark for 7/4",
        "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-G3-B3.png",
        "source_lesson": "g3-understand-improper-fractions"
@@ -919,6 +991,8 @@
         "4.NF.A.1"
        ],
        "prompt": "Find the missing number in 3/7 = ___/21.",
+       "form_prompt": "Find the missing number in 3/7 = ___/21.",
+       "help": "Three sevenths equals how many twenty-firsts? Find the missing number.",
        "kind": "number",
        "choices": [],
        "answer": "9",
@@ -939,6 +1013,8 @@
         "4.NF.B.3"
        ],
        "prompt": "Add 5/7 and 6/7.",
+       "form_prompt": "Add 5/7 and 6/7.",
+       "help": "Add five sevenths and six sevenths. What is the total?",
        "kind": "fraction",
        "choices": [],
        "answer": "11/7",
@@ -964,6 +1040,8 @@
         "4.NF.C.7"
        ],
        "prompt": "Circle the greater number.",
+       "form_prompt": "Choose the greater number.",
+       "help": "Look at the place value chart. Which number is greater, 0.73 or 0.7? Circle it.",
        "kind": "choice",
        "choices": [
         "0.73",
@@ -992,6 +1070,8 @@
         "4.NF.A.1"
        ],
        "prompt": "Simplify 4/6.",
+       "form_prompt": "Simplify 4/6.",
+       "help": "Simplify four sixths. Write it in its simplest form.",
        "kind": "fraction",
        "choices": [],
        "answer": "2/3",
@@ -1012,6 +1092,8 @@
         "5.NF.A.1"
        ],
        "prompt": "Add 2/3 and 1/4.",
+       "form_prompt": "Add 2/3 and 1/4.",
+       "help": "Add two thirds and one quarter. What is the total?",
        "kind": "fraction",
        "choices": [],
        "answer": "11/12",
@@ -1034,6 +1116,8 @@
         "5.NBT.A.2"
        ],
        "prompt": "Work out 82.4 ÷ 10².",
+       "form_prompt": "Work out 82.4 ÷ 10².",
+       "help": "Work out 82.4 divided by 10 squared. 10 squared is 100.",
        "kind": "number",
        "choices": [],
        "answer": "0.824",
