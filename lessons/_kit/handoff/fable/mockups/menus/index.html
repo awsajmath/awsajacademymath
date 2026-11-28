@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menu mockups</title>
+<link rel="stylesheet" href="shared/menus.css">
+<style>
+  body { display: grid; grid-template-rows: auto minmax(0, 1fr); }
+  .top { display: flex; align-items: center; gap: 14px; padding: 10px 16px; border-bottom: 1px solid var(--line); background: var(--win); }
+  .top h1 { margin: 0; font-size: 19px; white-space: nowrap; }
+  .top h1 small { display: block; font-size: 13px; font-weight: 400; color: var(--muted); }
+  .pick { display: flex; gap: 6px; margin: 0 auto; flex-wrap: wrap; justify-content: center; }
+  .pick button { display: flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 16px 0 8px; border-radius: 14px; border: 1px solid var(--line); background: var(--win2); font-size: 15px; }
+  .pick button b { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 10px; background: var(--win); font-size: 18px; border: 1px solid var(--line); }
+  .pick button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 700; }
+  .pick button[aria-pressed="true"] b { color: var(--accent); }
+  .pick button.rec { border: 2px solid var(--good); }
+  .pick button.rec i { font-style: normal; font-size: 12px; font-weight: 700; color: #fff; background: var(--good); border-radius: 8px; padding: 2px 6px; }
+  .main { display: grid; grid-template-columns: minmax(0, 1fr) 360px; min-height: 0; }
+  .view { min-width: 0; min-height: 0; }
+  .view iframe { border: 0; width: 100%; height: 100%; display: block; background: var(--bg); }
+  .now { height: 100%; overflow: auto; padding: 16px; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-content: start; }
+  .now figure { margin: 0; } .now img { width: 100%; border-radius: 10px; box-shadow: var(--shadow); display: block; }
+  .now figcaption { margin-top: 6px; color: var(--muted); font-size: 14px; }
+  aside { border-left: 1px solid var(--line); background: var(--win); overflow-y: auto; padding: 18px 20px 28px; font-size: 15px; }
+  aside h2 { margin: 0 0 4px; font-size: 24px; }
+  aside .idea { margin: 0 0 14px; color: var(--muted); }
+  aside h3 { margin: 18px 0 6px; font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+  aside ul { margin: 0; padding-left: 0; list-style: none; display: grid; gap: 6px; }
+  aside li { display: grid; grid-template-columns: 22px 1fr; gap: 6px; }
+  aside li::before { content: "•"; color: var(--muted); text-align: center; }
+  .fix li::before { content: "✓"; color: var(--good); font-weight: 700; }
+  .pro li::before { content: "+"; color: var(--good); font-weight: 700; }
+  .con li::before { content: "−"; color: var(--bad); font-weight: 700; }
+  .fix b { display: block; font-size: 13px; color: var(--muted); font-weight: 400; }
+  .try { background: var(--accent-soft); border-radius: 12px; padding: 10px 12px; }
+  .recbox { margin: 0 0 12px; padding: 10px 12px; border-radius: 12px; background: color-mix(in srgb, var(--good) 14%, transparent); border-left: 4px solid var(--good); }
+  @media (max-width: 1500px) { .main { grid-template-columns: minmax(0, 1fr) 300px; } .pick button span { display: none; } .pick button { padding: 0 8px; } aside { padding: 14px 14px 24px; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>Menus<small>Settings · toolbar · lesson lists · My Teaching</small></h1>
+  <nav class="pick" aria-label="Option">
+    <button data-o="a" class="rec"><b>A</b><span>One tidy sheet</span><i>Pick</i></button>
+    <button data-o="b"><b>B</b><span>Find anything</span></button>
+    <button data-o="c"><b>C</b><span>Tabs by role</span></button>
+    <button data-o="now"><b>⌂</b><span>Today</span></button>
+  </nav>
+  <button class="pg-theme" data-theme-btn></button>
+</header>
+<div class="main">
+  <section class="view" id="view"></section>
+  <aside id="info" aria-live="polite"></aside>
+</div>
+<script src="shared/menus.js"></script>
+<script>
+(function () {
+  'use strict';
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+  const li = a => a.map(x => `<li><span>${esc(x)}</span></li>`).join('');
+  const TODAY = {
+    'Settings (⚙, A+)': ['Taller than a 1366×768 screen: the Tools part is cut off and must be scrolled', 'Small native checkboxes (about 26 px) on a touch board, not 56 px switches', 'The first choice is "New layout (A+)": one tap swaps the whole player', '"Forget where I put each tool" is an action dressed up as a checkbox', 'Theme is in three places (☾ in the header, Theme and Dim here); pen size in two'],
+    'Header, ▾ menu and toolbar': ['At 1366 the header shows 7 icon-only squares (➕ 📘 🧩 ☰ ☾ 🖨 ⚙); ☰ Contents looks like ≡ Lesson menu', 'Three menus overlap: ≡ Lesson menu (11 flat rows), ▾ (tabs + tools) and ⚙; Contents is in all of them', '▾ repeats "Two tabs at once", which is also the ⊟ button beside it', 'Teach tools are emoji with no words (👆 ✏️ 🖍️ 🧽 🪄 ✨); 🪄 Magic colour and ✨ Magic answer look alike', 'Group captions (NAVIGATE, TEACH, ★ BEST TOOLS) are about 10 px; Tidy is faint grey', 'Emoji draw differently on each computer and mix with text glyphs (≡ ⊟ ▾ ⟩ ⇲)', 'Classic bar: about 25 controls in one 36 px row; ⚙ is a small square near the end'],
+    'Lesson lists (site)': ['14 coloured pills in mono capitals at about 11 px; grades are "G1…G5" chips about 34 px tall', 'A lesson is 4 steps away: grade, Units tab, unit card, then the lesson', 'A grade page opens on paragraphs of pacing text, not on lessons', 'No dark mode; A− / A+ are tiny in the corner', 'MY TEACHING, the page a teacher needs most, is the last pill'],
+    'My Teaching': ['WHOLE-SCHOOL VIEW, 💬 FEEDBACK, OPENS ON MY WEEK · ON and SIGN OUT look the same: a setting looks like a badge, Sign out sits next to everyday buttons', 'Two different 💬 Feedback buttons on one screen (the inbox and "send feedback")', 'Catch-up is a wall of 11 tiny chips (W01 · 4 SHORT …)', 'WHOLE LESSON / PART are pale 24 px bars; "▶ READY" is the only way to open a lesson and looks like a label'],
+  };
+  const O = {
+    a: { name: 'One tidy sheet', rec: true,
+      idea: 'Keep every menu where it is, but tidy it: one grouped Settings sheet with big switches; ONE "Lesson ▾" menu replaces both ≡ and ▾; every toolbar button carries a word; the site gets big grade tiles and a two-pane unit → lesson list; My Teaching moves rare things into "My settings".',
+      fix: [['Settings fit on a 1366 screen', 'Two columns, 56 px switches and segments; resetting tools is a button; the layout switch is a quiet link in the footer.'], ['One menu instead of three', '≡ and ▾ merge into Lesson ▾, grouped This slide · Side deck · Tools · Whole lesson, with keys shown.'], ['Words on every button', 'Pointer, Pen, Highlight, Eraser, Colour, Reveal, Undo; one line-icon family instead of emoji.'], ['Lessons one tap from the grade', 'Units on the left, the lessons with Open and Sheet on the right.'], ['My Teaching is calm', 'Week, catch-up line, then lessons with Whole / Part / Open; Whole-school, Feedback inbox, start page and Sign out live in My settings.']],
+      pro: ['Smallest change: teachers find things where they were', 'Works the same with a finger, the board pen and a mouse', 'Everything is visible: no typing, no hidden modes', 'Easy to build on the existing aplus.js markup'],
+      con: ['The header still has 4 buttons and the bar 3 groups', 'The Lesson ▾ menu is wide (two columns)', 'Tools still need the deck for their tabs'],
+      try: ['Settings: switch the theme, then try the pen sizes', 'Menus and toolbar: find Two tabs side by side', 'Lesson lists: D3 Fractions, then Open lesson 4', 'My Teaching: where did Sign out go?'] },
+    b: { name: 'Find anything',
+      idea: 'One "Find anything" box holds every lesson, tool, setting and command, filtered by Teach · Tools · Lessons · Settings. The bars keep only the buttons used every few minutes; settings are rows with their switch right in the list. On the site the search is the home page.',
+      fix: [['No menus to learn', 'Tap Find (or press /) and type "dark", "pen", "fraction" or "W14".'], ['Settings without a dialog', 'Theme, Dim, Whole page, Pen size, New tools are switches inside the results.'], ['Lessons across grades', '"add fractions" lists G5, G4 and G3 lessons together, with Open and Sheet.'], ['Rare account things are commands', 'Whole-school view, Feedback inbox, Catch me up and Sign out are just results.']],
+      pro: ['Fastest on the laptop when planning', 'Scales to every new tool and lesson without new buttons', 'The calmest bars of the three options', 'Chips (Always here) keep the top commands one tap away'],
+      con: ['Typing on the Promethean board needs the on-screen keyboard', 'Hidden until you search: a substitute may not know what exists', 'Needs good synonyms ("answer", "reveal", "eye")'],
+      try: ['Menus and toolbar: the results for "frac"', 'Settings: the Settings chip with live switches', 'Lesson lists: search across grades', 'My Teaching: the commands list'] },
+    c: { name: 'Tabs by role',
+      idea: 'One Menu with four tabs by job: Teach · Display · Tools · Account. It replaces ≡, ⚙ and ▾. The bottom bar uses the same names and colours (Teach blue, Tools green). The site uses the same idea: Teach · Plan · Routines · Lead, with Lead only for the maths lead.',
+      fix: [['One map for every menu', 'Settings are not a separate place: Display holds theme and layout, Tools holds the tool settings.'], ['Colour + word groups', 'The bar groups match the tabs, with readable labels.'], ['Site sorted by job', 'Teach: My week, Lessons (grade rail + units); Plan: units, pacing, standards; Lead: whole-school and inbox.'], ['Admin out of the way', 'Whole-school view and the Feedback inbox sit in Lead, which other teachers never see.']],
+      pro: ['Easy to explain: "Display things are in Display"', 'Big 84 px tabs, good for the board', 'Grows well: a new setting has an obvious home', 'Role tabs hide the lead-only things from other teachers'],
+      con: ['Some things could live in two tabs (pen: Teach or Tools?)', 'A big panel covers half the slide while open', 'The most change for teachers who know today\'s menus'],
+      try: ['Settings: the Display tab', 'Menus and toolbar: the Tools tab, then tap Teach', 'Lesson lists: the grade rail', 'My Teaching: Account, then Lead'] },
+  };
+  const view = document.getElementById('view'), info = document.getElementById('info');
+  let cur = 'a';
+  function show(o) {
+    cur = o;
+    document.querySelectorAll('[data-o]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.o === o)));
+    try { history.replaceState(null, '', '#' + o); } catch (e) { /* file: */ }
+    if (o === 'now') {
+      const f = (n, c) => `<figure><img src="shots/today-${n}-1366-light.jpg" alt="${esc(c)}"><figcaption>${esc(c)}</figcaption></figure>`;
+      view.innerHTML = `<div class="now">${f('aplus-settings', '⚙ Settings (A+) at 1366×768: cut off at the bottom')}${f('aplus-more', '▾ menu, header icons and bottom toolbar')}${f('site-units', 'Grade 5 → Units: the lesson list is still a click away')}${f('site-myteaching', 'My Teaching (signed in as the lead)')}</div>`;
+      info.innerHTML = '<h2>Today</h2><p class="idea">Captured from drafts-w09 (shots/today-*). Problems found:</p>' + Object.entries(TODAY).map(([h, a]) => `<h3>${esc(h)}</h3><ul class="con">${li(a)}</ul>`).join('');
+      return;
+    }
+    const d = O[o];
+    view.innerHTML = `<iframe title="Option ${o.toUpperCase()}: ${esc(d.name)}" src="${o}.html?embed=1&theme=${document.documentElement.dataset.theme}"></iframe>`;
+    info.innerHTML = `<h2>${o.toUpperCase()} · ${esc(d.name)}</h2>` + (d.rec ? '<p class="recbox"><b>Recommended.</b> The safest change for a board and a laptop: every choice stays visible and big. Borrow B\'s search for the site\'s lesson lists later.</p>' : '') +
+      `<p class="idea">${esc(d.idea)}</p><h3>Fixes</h3><ul class="fix">${d.fix.map(([a, b]) => `<li><span>${esc(a)}<b>${esc(b)}</b></span></li>`).join('')}</ul>` +
+      `<h3>Good</h3><ul class="pro">${li(d.pro)}</ul><h3>Watch out</h3><ul class="con">${li(d.con)}</ul><h3>Try this</h3><ul class="try">${li(d.try)}</ul>`;
+  }
+  document.querySelector('.pick').addEventListener('click', e => { const b = e.target.closest('[data-o]'); if (b) show(b.dataset.o); });
+  document.querySelector('[data-theme-btn]').addEventListener('click', () => setTimeout(() => { const f = view.querySelector('iframe'); if (f) f.contentWindow.postMessage({ theme: document.documentElement.dataset.theme }, '*'); }));
+  const fromHash = () => { const h = location.hash.slice(1); if (h !== cur || !view.firstChild) show(O[h] || h === 'now' ? h : 'a'); };
+  window.addEventListener('hashchange', fromHash);
+  fromHash();
+})();
+</script>
+</body>
+</html>

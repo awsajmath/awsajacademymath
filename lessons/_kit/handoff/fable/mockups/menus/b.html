@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menus B · Find anything</title>
+<link rel="stylesheet" href="shared/menus.css">
+<style>
+  /* B: one "Find anything" box (tap it, or type / on the laptop) holds every lesson, tool, setting and command.
+     The bars keep only the handful of buttons used every few minutes. */
+  .pal .row { min-height: 60px; }
+  .pal .row .seg button { min-height: 44px; padding: 0 12px; font-size: 15px; }
+  .home { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 24px; height: 100%; }
+  .hero-in { display: flex; align-items: center; gap: 14px; min-height: 80px; padding: 0 20px; border-radius: 22px; border: 2px solid var(--accent); background: var(--win); font-size: 24px; box-shadow: var(--shadow); }
+  .hero-in .q { flex: 1; }
+  .gtile { display: flex; align-items: center; gap: 12px; min-height: 60px; padding: 4px 12px 4px 4px; border-radius: 16px; border: 1px solid var(--line); background: var(--win); }
+  .gtile .gr { height: 52px; min-width: 52px; }
+  .gtile small { color: var(--muted); font-size: 13px; display: block; }
+  @media (max-width: 1500px) { .pl-b .vb { min-width: 58px; font-size: 12px; } .bmore { display: none !important; } .home { grid-template-columns: minmax(0, 1fr) 290px; } }
+</style>
+</head>
+<body>
+<header class="pg">
+  <div class="pg-name">B · Find anything<small>One search for lessons, tools, settings</small></div>
+  <nav class="pg-tabs" aria-label="Menu">
+    <button data-go="settings"><i data-i="gear"></i>Settings</button>
+    <button data-go="toolbar"><i data-i="menu"></i>Menus and toolbar</button>
+    <button data-go="lessons"><i data-i="book"></i>Lesson lists</button>
+    <button data-go="teaching"><i data-i="user"></i>My Teaching</button>
+  </nav>
+  <button class="pg-theme" data-theme-btn></button>
+</header>
+
+<section class="scene" data-scene="settings">
+  <div class="pl">
+    <div class="pl-h" data-copy="#bh"></div>
+    <div class="pl-s"><div class="slide"></div></div>
+    <aside class="pl-d" data-deck><div class="dk-tabs"><button class="dk-tab on"><i data-i="guide"></i>Guide</button><button class="dk-tab"><i data-i="support"></i>Support</button><button class="dk-tab"><i data-i="list"></i>Contents</button></div></aside>
+    <footer class="pl-b" data-copy="#bb"></footer>
+  </div>
+  <div class="scrim"></div>
+  <div class="sheet pal" role="dialog" aria-label="Find anything">
+    <div class="pal-in"><i data-i="search"></i><span class="q"><i>Find a lesson, tool or setting</i><span class="caret"></span></span><kbd>Esc</kbd></div>
+    <div class="pal-chips"><button>All</button><button><i data-i="teach"></i>Teach</button><button><i data-i="tools"></i>Tools</button><button><i data-i="book"></i>Lessons</button><button class="on"><i data-i="gear"></i>Settings</button></div>
+    <div class="pal-res">
+      <p class="mh">Settings · remembered on this device</p>
+      <div class="row sel"><i data-i="moon"></i><span>Theme<small>Slides, sheet and PDF stay white</small></span><div class="seg"><button class="on">Auto</button><button>Light</button><button>Dark</button></div></div>
+      <div class="row"><i data-i="dim"></i><span>Dim the slides in dark mode<small>for a dark room</small></span><button class="tg" aria-label="Dim the slides"></button></div>
+      <div class="row"><i data-i="sheet"></i><span>Show the whole sheet page<small>Off: zoom in on the problem in focus</small></span><button class="tg" aria-label="Whole page"></button></div>
+      <div class="row"><i data-i="pen"></i><span>Pen size<small><kbd>[</kbd> <kbd>]</kbd> also change it</small></span><div class="seg"><button>Thin</button><button class="on">Medium</button><button>Thick</button></div></div>
+      <div class="row"><i data-i="spark"></i><span>New tools <span class="badge blue">beta</span><small>Touch + Context tools</small></span><button class="tg on" aria-label="New tools"></button></div>
+      <div class="row"><i data-i="reset"></i><span>Put every tool back in its usual place</span><button class="btn">Reset</button></div>
+      <div class="row"><i data-i="layout"></i><span>Player layout<small>A+ now; the classic player has one long bar</small></span><button class="btn">Use classic</button></div>
+    </div>
+    <div class="pal-f"><span>Type to narrow: <b>dark</b>, <b>pen</b>, <b>PDF</b>…</span><span class="sp"></span><span><kbd>↑</kbd> <kbd>↓</kbd> move</span><span><kbd>Enter</kbd> choose</span></div>
+  </div>
+</section>
+
+<section class="scene" data-scene="toolbar">
+  <div class="pl">
+    <div class="pl-h" id="bh"><div class="ttl">Add and subtract any two fractions<small>Grade 5 · 5.NF.A.1</small></div>
+      <button class="btn findb"><i data-i="search"></i>Find anything<kbd>/</kbd></button><button class="btn"><i data-i="eye"></i>Answer</button><button class="btn sq" aria-label="Settings"><i data-i="gear"></i></button></div>
+    <div class="pl-s"><div class="slide"></div></div>
+    <aside class="pl-d" data-deck><div class="dk-tabs"><button class="dk-tab on"><i data-i="guide"></i>Guide</button><button class="dk-tab"><i data-i="support"></i>Support</button><button class="dk-tab"><i data-i="list"></i>Contents</button></div></aside>
+    <footer class="pl-b" id="bb">
+      <div class="grp"><button class="btn sq quiet" aria-label="Previous"><i data-i="prev"></i></button><div class="pos"><b>Title</b>Slide 1 of 21</div><button class="btn sq quiet" aria-label="Next"><i data-i="next"></i></button>
+        <div class="seg" style="margin-left:6px"><button class="on"><i data-i="slides"></i>Slides</button><button><i data-i="sheet"></i>Sheet</button></div></div>
+      <div class="grp"><button class="vb on"><i data-i="point"></i>Pointer</button><button class="vb"><i data-i="pen"></i>Pen</button><button class="vb"><i data-i="hl"></i>Highlight</button><button class="vb"><i data-i="eraser"></i>Eraser</button><button class="vb"><i data-i="undo"></i>Undo</button></div>
+      <span class="sp"></span>
+      <div class="grp"><button class="vb"><i data-i="bars"></i>Fraction lines</button><button class="vb bmore"><i data-i="tools"></i>All tools</button><button class="vb"><i data-i="chat"></i>Feedback</button></div>
+    </footer>
+  </div>
+  <div class="scrim"></div>
+  <div class="sheet pal" role="dialog" aria-label="Find anything">
+    <div class="pal-in"><i data-i="search"></i><span class="q">frac<span class="caret"></span></span><kbd>Esc</kbd></div>
+    <div class="pal-chips"><button class="on">All</button><button><i data-i="teach"></i>Teach</button><button><i data-i="tools"></i>Tools</button><button><i data-i="book"></i>Lessons</button><button><i data-i="gear"></i>Settings</button></div>
+    <div class="pal-res">
+      <p class="mh">Tools for this problem</p>
+      <button class="row sel"><i data-i="bars"></i><span>Compare <mark>frac</mark>tion lines <span class="badge">★ best here</span><small>opens with 1/3 and 1/12</small></span><kbd>Enter</kbd></button>
+      <button class="row"><i data-i="bars"></i><span><mark>Frac</mark>tion bars</span></button>
+      <p class="mh">Other lessons</p>
+      <button class="row"><i data-i="book"></i><span>Add and subtract simple <mark>frac</mark>tions<small>Grade 5 · Fractions unit</small></span><span class="chip">G5</span></button>
+      <button class="row"><i data-i="book"></i><span>Equivalent <mark>frac</mark>tions on a number line<small>Grade 5 · Fractions unit</small></span><span class="chip">G5</span></button>
+      <p class="mh">Always here (no typing)</p>
+      <div class="pal-chips" style="border:0;padding:4px 8px"><button><i data-i="eye"></i>Answer <kbd>A</kbd></button><button><i data-i="plus"></i>Extra Practice <kbd>X</kbd></button><button><i data-i="notes"></i>Teacher notes <kbd>N</kbd></button><button><i data-i="fs"></i>Full screen <kbd>F</kbd></button></div>
+    </div>
+    <div class="pal-f"><span>Also opens with <kbd>/</kbd> or <kbd>Ctrl K</kbd></span><span class="sp"></span><span><kbd>↑</kbd> <kbd>↓</kbd> move</span><span><kbd>Enter</kbd> open</span></div>
+  </div>
+</section>
+
+<section class="scene" data-scene="lessons">
+  <div class="site">
+    <div class="s-top" id="bs">
+      <div class="logo"><i>A</i>Awsaj Math</div><span class="sp"></span>
+      <button class="btn sq quiet" aria-label="Text size"><i data-i="aa"></i></button>
+      <button class="btn pri"><i data-i="user"></i>My Teaching</button>
+    </div>
+    <div class="s-main home">
+      <div style="display:grid;gap:10px;align-content:start;min-width:0">
+        <div class="hero-in"><i data-i="search"></i><span class="q">add fractions<span class="caret"></span></span><span class="hint">5 lessons</span></div>
+        <div class="pal-chips" style="border:0;padding:4px 0"><button class="on">All grades</button><button>Grade 3</button><button>Grade 4</button><button>Grade 5</button><button><i data-i="flag"></i>Standards</button></div>
+        <p class="lbl" style="margin-top:4px">Grade 5</p>
+        <div class="lesson"><span class="gr g-5" style="height:44px;min-width:44px">5</span><span><b><mark>Add</mark> and subtract any two <mark>fractions</mark></b><small>Fractions unit · W14–W19</small></span><button class="btn"><i data-i="sheet"></i>Sheet</button><button class="btn pri"><i data-i="play"></i>Open</button></div>
+        <div class="lesson"><span class="gr g-5" style="height:44px;min-width:44px">5</span><span><b><mark>Add</mark> and subtract simple <mark>fractions</mark></b><small>Fractions unit · W14–W19</small></span><button class="btn"><i data-i="sheet"></i>Sheet</button><button class="btn pri"><i data-i="play"></i>Open</button></div>
+        <p class="lbl" style="margin-top:4px">Grade 4</p>
+        <div class="lesson"><span class="gr g-4" style="height:44px;min-width:44px">4</span><span><b><mark>Add fractions</mark> within 1</b></span><button class="btn"><i data-i="sheet"></i>Sheet</button><button class="btn pri"><i data-i="play"></i>Open</button></div>
+        <div class="lesson"><span class="gr g-4" style="height:44px;min-width:44px">4</span><span><b><mark>Add fractions</mark> with total greater than 1</b></span><button class="btn"><i data-i="sheet"></i>Sheet</button><button class="btn pri"><i data-i="play"></i>Open</button></div>
+        <p class="lbl" style="margin-top:4px">Grade 3</p>
+        <div class="lesson"><span class="gr g-3" style="height:44px;min-width:44px">3</span><span><b><mark>Add</mark> two or more <mark>fractions</mark></b></span><button class="btn"><i data-i="sheet"></i>Sheet</button><button class="btn pri"><i data-i="play"></i>Open</button></div>
+      </div>
+      <div style="display:grid;gap:8px;align-content:start">
+        <p class="lbl">Or open a grade</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+        <div class="gtile"><span class="gr g-pk">P</span><span><b>PK4</b><small>107</small></span></div>
+        <div class="gtile"><span class="gr g-k">K</span><span><b>K</b><small>123</small></span></div>
+        <div class="gtile"><span class="gr g-1">1</span><span><b>Grade 1</b><small>132</small></span></div>
+        <div class="gtile"><span class="gr g-2">2</span><span><b>Grade 2</b><small>153</small></span></div>
+        <div class="gtile"><span class="gr g-3">3</span><span><b>Grade 3</b><small>155</small></span></div>
+        <div class="gtile"><span class="gr g-4">4</span><span><b>Grade 4</b><small>160</small></span></div>
+        <div class="gtile ring" style="grid-column:1/-1"><span class="gr g-5">5</span><span><b>Grade 5</b><small>138 lessons · your grade</small></span></div></div>
+        <p class="lbl" style="margin-top:6px">Whole school</p>
+        <div class="pal-chips" style="border:0;padding:0"><button>How we teach</button><button>Standards</button><button>Assessments</button><button>Fluency Up!</button><button>Power Up!</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="scene" data-scene="teaching">
+  <div class="site">
+    <div class="s-top"><div class="logo"><i>A</i>Awsaj Math</div><button class="btn findb" style="min-width:320px"><i data-i="search"></i>Find a lesson<kbd>/</kbd></button><span class="sp"></span><button class="btn sq quiet" aria-label="Text size"><i data-i="aa"></i></button><button class="btn pri"><i data-i="user"></i>My Teaching</button></div>
+    <div class="s-main"><div style="max-width:820px;margin:0 auto;display:grid;gap:12px">
+      <div style="display:flex;align-items:center;gap:12px"><span class="av">T</span><div style="flex:1"><b style="font-size:24px">Tim</b><span class="hint">Grade 5</span></div></div>
+      <div class="week"><button class="btn"><i data-i="prev"></i>W11</button><div><b>W12</b> <span class="badge">This week</span><small>Q2 · 29 Nov – 3 Dec 2026</small></div><button class="btn">W13<i data-i="next"></i></button></div>
+      <div class="tl"><span><b>Numbers to 1,000,000</b><small>W12 · ready</small></span><button class="btn"><i data-i="check"></i>Whole</button><button class="btn"><i data-i="half"></i>Part</button><button class="btn pri"><i data-i="play"></i>Open</button></div>
+      <div class="tl"><span><b>1-step function machines</b><small>B7 · S1</small></span><button class="btn"><i data-i="check"></i>Whole</button><button class="btn"><i data-i="half"></i>Part</button><button class="btn pri"><i data-i="play"></i>Open</button></div>
+    </div></div>
+    <div class="scrim"></div>
+    <div class="sheet pal" role="dialog" aria-label="Find anything" style="top:96px">
+      <div class="pal-in"><i data-i="search"></i><span class="q"><i>Type a lesson, a week, or a command</i><span class="caret"></span></span><kbd>Esc</kbd></div>
+      <div class="pal-res">
+        <p class="mh">My Teaching</p>
+        <button class="row sel"><i data-i="cal"></i><span>Go to this week<small>W12 · 0 of 4 planned lessons marked</small></span><kbd>Enter</kbd></button>
+        <button class="row"><i data-i="check"></i><span>Catch me up<small>start fresh from this week · W01–W11 have gaps</small></span></button>
+        <div class="row"><i data-i="home"></i><span>Open the site on my week<small>when I arrive signed in</small></span><button class="tg on" aria-label="Open on my week"></button></div>
+        <p class="mh">Whole school (lead)</p>
+        <button class="row"><i data-i="school"></i><span>Whole-school view<small>every class, every week</small></span></button>
+        <button class="row"><i data-i="inbox"></i><span>Feedback inbox<small>read it, mark it done, or Copy for Claude</small></span><span class="badge">3 new</span></button>
+        <p class="mh">Account</p>
+        <button class="row"><i data-i="out"></i><span>Sign out<small>Tim · Grade 5</small></span></button>
+      </div>
+      <div class="pal-f"><span>Try: <b>W14</b>, <b>function machines</b>, <b>sign out</b></span></div>
+    </div>
+  </div>
+</section>
+<script src="shared/menus.js"></script>
+</body>
+</html>
