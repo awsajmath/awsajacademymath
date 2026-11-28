@@ -273,3 +273,85 @@ L["warm4_guides"] = [
                  "“+ 100 is 1 more hundred.”", "Do 62 + 100 first.", [{"k": "numberline", "from": 500, "to": 700, "step": 10, "labels": [500, 600, 700], "marks": [562], "jumps": [[562, 662, "+100"]]}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "array", "rows": 7, "cols": 3, "showTotal": True}, {"k": "countingstick", "step": 3}, {"k": "multchart", "hit": [7, 3]}],
+        [{"k": "clock", "time": "10:22"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 22, "show": "?", "answer": 22}], "label": "Minutes past the hour"}],
+        [{"k": "base10", "a": 468, "b": 357, "op": "+", "cols": ["H", "T", "O"]}, {"k": "column", "op": "+", "a": 468, "b": 357}, {"k": "pvchart", "digits": 468}],
+        [{"k": "pvchart", "digits": 562}, {"k": "base10", "a": 562, "op": "show", "cols": ["H", "T", "O"]}, {"k": "arrowcards", "n": 562, "split": True}],
+    ],
+    "prereq": [
+        [{"k": "perimeter", "sides": [12, 8, 12, 8], "show": "perimeter", "units": "cm"}, {"k": "grid", "cols": 12, "rows": 8}, {"k": "numberline", "from": 0, "to": 30, "step": 1, "labels": [0, 10, 20, 30], "jumps": [[0, 8, "+8"], [8, 13, "+5"], [13, 21, "+8"], [21, 26, "+5"]]}],
+        [{"k": "shapes2d", "shape": "rectangle", "show": ["sides"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides", "angles"]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [7, "?"], "unit": "cm"}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "ends", "jumps": [[0, 7, "+7"], [7, 10, "+3"]], "label": "cm"}, {"k": "column", "op": "-", "a": 10, "b": 7, "mode": "steps"}],
+    ],
+    "ido": [
+        [{"k": "perimeter", "sides": [8, 5, 8, 5], "show": "perimeter", "units": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [8, 5, 8, 5], "unit": "cm", "answer": 26}, {"k": "grid", "cols": 12, "rows": 8}],
+        [{"k": "perimeter", "sides": [7, 3, 3, 6, 10, 9], "show": "perimeter", "units": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [7, 3, 3, 6, 10, 9], "unit": "cm", "answer": 38}, {"k": "grid", "cols": 12, "rows": 8}],
+        [{"k": "perimeter", "sides": [5, 2, 3, 4, 8, 6], "show": "perimeter", "units": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [5, 2, 3, 4, 8, 6], "unit": "cm", "answer": 28}, {"k": "grid", "cols": 12, "rows": 8}],
+    ],
+    "wedo": [
+        [{"k": "perimeter", "sides": [6, 3, 4, 5, 10, 8], "show": "perimeter", "units": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [6, 3, 4, 5, 10, 8], "unit": "cm", "answer": 36}, {"k": "grid", "cols": 12, "rows": 8}],
+        [{"k": "perimeter", "sides": [15, 12, 15, 12], "show": "perimeter", "units": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [15, 12, 15, 12], "unit": "cm", "answer": 54}, {"k": "grid", "cols": 12, "rows": 8}],
+        [{"k": "perimeter", "sides": [9, 6, 9, 6], "show": "perimeter", "units": "m"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [9, 6, 9, 6], "unit": "m", "answer": 30}, {"k": "grid", "cols": 12, "rows": 8}],
+        [{"k": "perimeter", "sides": [5, 3, 5, 3], "show": "perimeter", "units": "cm"}, {"k": "grid", "cols": 5, "rows": 3}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [5, 0], [5, 3], [0, 3]]], "show": ["area", "perimeter"]}],
+    ],
+    "youdo": [
+        [{"k": "perimeter", "sides": [6, 4, 6, 4], "show": "perimeter", "units": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [6, 4, 6, 4], "unit": "cm", "answer": 20}, {"k": "grid", "cols": 12, "rows": 8}],
+        [{"k": "perimeter", "sides": [5, 5, 5, 5], "show": "perimeter", "units": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [5, 5, 5, 5], "unit": "cm", "answer": 20}, {"k": "grid", "cols": 12, "rows": 8}],
+        [{"k": "perimeter", "sides": [4, 3, 5, 4, 9, 7], "show": "perimeter", "units": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [4, 3, 5, 4, 9, 7], "unit": "cm", "answer": 32}, {"k": "grid", "cols": 12, "rows": 8}],
+        [{"k": "perimeter", "sides": [7, 5, 5, 3, 12, 8], "show": "perimeter", "units": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [7, 5, 5, 3, 12, 8], "unit": "cm", "answer": 40}, {"k": "grid", "cols": 12, "rows": 8}],
+        [{"k": "perimeter", "sides": [5, 4, 6, 6, 11, 10], "show": "perimeter", "units": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [5, 4, 6, 6, 11, 10], "unit": "cm", "answer": 42}, {"k": "grid", "cols": 12, "rows": 8}],
+        [{"k": "perimeter", "sides": [10, 4, 10, 4], "show": "perimeter", "units": "feet"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [10, 4, 10, 4], "unit": "feet", "answer": 28}, {"k": "grid", "cols": 12, "rows": 8}],
+        [{"k": "perimeter", "sides": [3, 4, 3, 4, 3, 7, 9, 7], "show": "perimeter", "units": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [3, 4, 3, 4, 3, 7, 9, 7], "unit": "cm", "answer": 40}, {"k": "grid", "cols": 12, "rows": 8}],
+        [{"k": "perimeter", "sides": [4, 4, 4, 4, 4, 4, 4, 4], "show": "perimeter", "units": "inches"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [4, 4, 4, 4, 4, 4, 4, 4], "unit": "inches", "answer": 32}, {"k": "grid", "cols": 12, "rows": 8}],
+    ],
+    "exit": [
+        [{"k": "perimeter", "sides": [7, 2, 4, 6, 11, 8], "show": "perimeter", "units": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [7, 2, 4, 6, 11, 8], "unit": "cm", "answer": 38}, {"k": "grid", "cols": 12, "rows": 8}],
+        [{"k": "perimeter", "sides": [7, 5, 7, 5], "show": "perimeter", "units": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [7, 5, 7, 5], "unit": "cm", "answer": 24}, {"k": "grid", "cols": 12, "rows": 8}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "equalgroups", "groups": 7, "each": 3, "total": 21}, {"k": "array", "rows": 7, "cols": 3, "showTotal": True}),
+        ({"k": "clock", "time": "10:22"}, {"k": "clock", "time": "10:22"}),
+        ({"k": "pvchart", "digits": 468}, {"k": "pvchart", "digits": 468}),
+        ({"k": "base10", "a": 562, "op": "show", "cols": ["H", "T", "O"]}, {"k": "numberline", "from": 500, "to": 700, "step": 10, "labels": [500, 600, 700], "marks": [562], "jumps": [[562, 662, "+100"]]}),
+    ],
+    "prereq": [
+        ({"k": "numberline", "from": 0, "to": 30, "step": 1, "labels": [0, 10, 20, 30], "jumps": [[0, 8, "+8"], [8, 13, "+5"], [13, 21, "+8"], [21, 26, "+5"]]}, {"k": "numberline", "from": 0, "to": 30, "step": 1, "labels": [0, 10, 20, 30], "jumps": [[0, 8, "+8"], [8, 13, "+5"], [13, 21, "+8"], [21, 26, "+5"]]}),
+        ({"k": "shapes2d", "shape": "rectangle", "show": ["sides"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides", "angles"]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [7, "?"], "unit": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [7, "?"], "unit": "cm"}),
+    ],
+    "ido": [
+        ({"k": "perimeter", "sides": [12, 8, 12, 8], "show": "perimeter", "units": "cm"}, {"k": "grid", "cols": 12, "rows": 8}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [7, 3, 3, 6, 10, 9], "unit": "cm", "answer": 38}, {"k": "perimeter", "sides": [7, 3, 3, 6, 10, 9], "show": "perimeter", "units": "cm"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [5, 2, 3, 4, 8, 6], "unit": "cm", "answer": 28}, {"k": "perimeter", "sides": [5, 2, 3, 4, 8, 6], "show": "perimeter", "units": "cm"}),
+    ],
+    "wedo": [
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [6, 3, 4, 5, 10, 8], "unit": "cm", "answer": 36}, {"k": "perimeter", "sides": [6, 3, 4, 5, 10, 8], "show": "perimeter", "units": "cm"}),
+        ({"k": "perimeter", "sides": [12, 8, 12, 8], "show": "perimeter", "units": "cm"}, {"k": "grid", "cols": 12, "rows": 8}),
+        ({"k": "perimeter", "sides": [12, 8, 12, 8], "show": "perimeter", "units": "m"}, {"k": "grid", "cols": 12, "rows": 8}),
+        ({"k": "areatiles", "cols": 5, "rows": 3}, {"k": "grid", "cols": 5, "rows": 3}),
+    ],
+    "youdo": [
+        ({"k": "perimeter", "sides": [12, 8, 12, 8], "show": "perimeter", "units": "cm"}, {"k": "grid", "cols": 12, "rows": 8}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [5, 5, 5, 5], "unit": "cm", "answer": 20}, {"k": "perimeter", "sides": [5, 5, 5, 5], "show": "perimeter", "units": "cm"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [4, 3, 5, 4, 9, 7], "unit": "cm", "answer": 32}, {"k": "perimeter", "sides": [4, 3, 5, 4, 9, 7], "show": "perimeter", "units": "cm"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [7, 5, 5, 3, 12, 8], "unit": "cm", "answer": 40}, {"k": "perimeter", "sides": [7, 5, 5, 3, 12, 8], "show": "perimeter", "units": "cm"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [5, 4, 6, 6, 11, 10], "unit": "cm", "answer": 42}, {"k": "perimeter", "sides": [5, 4, 6, 6, 11, 10], "show": "perimeter", "units": "cm"}),
+        ({"k": "perimeter", "sides": [12, 8, 12, 8], "show": "perimeter", "units": "cm"}, {"k": "grid", "cols": 12, "rows": 8}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [3, 4, 3, 4, 3, 7, 9, 7], "unit": "cm", "answer": 40}, {"k": "perimeter", "sides": [3, 4, 3, 4, 3, 7, 9, 7], "show": "perimeter", "units": "cm"}),
+        ({"k": "shapes2d", "shape": "octagon", "show": ["sides"]}, {"k": "shapes2d", "shape": "octagon", "show": ["sides"]}),
+    ],
+    "exit": [
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [7, 2, 4, 6, 11, 8], "unit": "cm", "answer": 38}, {"k": "perimeter", "sides": [7, 2, 4, 6, 11, 8], "show": "perimeter", "units": "cm"}),
+        ({"k": "perimeter", "sides": [12, 8, 12, 8], "show": "perimeter", "units": "cm"}, {"k": "grid", "cols": 12, "rows": 8}),
+    ],
+})

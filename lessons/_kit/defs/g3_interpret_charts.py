@@ -245,3 +245,79 @@ L["warm4_guides"] = [
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 finish(L)
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "array", "rows": 7, "cols": 8, "split": 4, "showTotal": True}, {"k": "countingstick", "step": 8, "ask": [7]}, {"k": "multchart", "hit": [7, 8]}],
+        [{"k": "clock", "time": "15:00"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 0, "show": "?", "answer": 0}], "label": "Minutes past the hour"}, {"k": "barmodel", "mode": "partwhole", "whole": 15, "parts": [12, "?"], "answer": 3}],
+        [{"k": "grid", "cols": 7, "rows": 7}, {"k": "areatiles", "cols": 7, "rows": 7}, {"k": "geoboard", "size": 6}],
+        [{"k": "base10", "a": 346, "b": 278, "op": "+", "cols": ["H", "T", "O"]}, {"k": "column", "op": "+", "a": 346, "b": 278}, {"k": "pvchart", "digits": 346}],
+    ],
+    "prereq": [
+        [{"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "counters", "n": 4, "rows": 2}, {"k": "fractionstrips", "dens": [1, 2], "shade": {"2": 1}}],
+        [{"k": "fractionbar", "den": 4, "shaded": 3}, {"k": "fractionstrips", "dens": [1, 4], "shade": {"4": 3}}, {"k": "numberline", "from": 0, "to": 1, "den": 4, "labels": "ends", "marks": [{"at": "3/4", "show": "?"}]}],
+        [{"k": "tally", "n": 13, "hide": True}, {"k": "countingstick", "step": 5}, {"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": [0, 5, 10, 15], "marks": [{"at": 13, "show": "?", "answer": 13}]}],
+    ],
+    "ido": [
+        [{"k": "barchart", "mode": "picture", "cats": ["Mon", "Tue", "Wed"], "vals": [12, 10, 7], "key": 4, "title": "T-shirts sold"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Mon", "value": 12}, {"label": "Tue", "value": 10}], "diff": "?", "answer": 2}, {"k": "datatable", "cols": ["Total"], "rows": ["Mon", "Tue", "Wed"], "data": [[12], [10], [7]], "title": "T-shirts sold"}],
+        [{"k": "barchart", "cats": ["Art", "Music", "PE", "Math"], "vals": [6, 3, 8, 5], "step": 2, "max": 10, "axis": "Children"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "PE", "value": 8}, {"label": "Art", "value": 6}], "diff": "?", "answer": 2}, {"k": "datatable", "cols": ["Total"], "rows": ["Art", "Music", "PE", "Math"], "data": [[6], [3], [8], [5]]}],
+    ],
+    "wedo": [
+        [{"k": "barchart", "mode": "picture", "cats": ["Class A", "Class B"], "vals": [6, 8], "key": 2}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Class B", "value": 8}, {"label": "Class A", "value": 6}], "diff": "?", "answer": 2}, {"k": "datatable", "cols": ["Total"], "rows": ["Class A", "Class B"], "data": [[6], [8]]}],
+        [{"k": "barchart", "cats": ["Blue", "Yellow", "Green", "Red"], "vals": [0, 0, 0, 0], "step": 2, "max": 16, "axis": "Votes"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Blue", "value": 8}, {"label": "Yellow", "value": 5}], "diff": "?", "answer": 3}, {"k": "datatable", "cols": ["Total"], "rows": ["Blue", "Yellow", "Green", "Red"], "data": [[8], [5], [13], [12]]}],
+    ],
+    "youdo": [
+        [{"k": "barchart", "mode": "picture", "cats": ["Apples", "Pears", "Dates"], "vals": [8, 4, 6], "key": 2}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Apples", "value": 8}, {"label": "Dates", "value": 6}], "diff": "?", "answer": 2}, {"k": "datatable", "cols": ["Total"], "rows": ["Apples", "Pears", "Dates"], "data": [[8], [4], [6]]}],
+        [{"k": "barchart", "cats": ["Walk", "Car", "Bus"], "vals": [15, 25, 10], "step": 5, "max": 30, "axis": "Children"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Car", "value": 25}, {"label": "Walk", "value": 15}], "diff": "?", "answer": 10}, {"k": "datatable", "cols": ["Total"], "rows": ["Walk", "Car", "Bus"], "data": [[15], [25], [10]]}],
+        [{"k": "barchart", "mode": "picture", "cats": ["Red", "Blue"], "vals": [30, 20], "key": 10}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Red", "value": 30}, {"label": "Blue", "value": 20}], "diff": "?", "answer": 10}, {"k": "datatable", "cols": ["Total"], "rows": ["Red", "Blue"], "data": [[30], [20]]}],
+        [{"k": "barchart", "mode": "picture", "cats": ["Sara", "Omar", "Huda"], "vals": [7, 4, 9], "key": 2}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Huda", "value": 9}, {"label": "Sara", "value": 7}], "diff": "?", "answer": 2}, {"k": "datatable", "cols": ["Total"], "rows": ["Sara", "Omar", "Huda"], "data": [[7], [4], [9]]}],
+        [{"k": "barchart", "cats": ["Team A", "Team B", "Team C"], "vals": [6, 9, 4], "step": 2, "max": 12, "axis": "Goals"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Team B", "value": 9}, {"label": "Team A", "value": 6}], "diff": "?", "answer": 3}, {"k": "datatable", "cols": ["Total"], "rows": ["Team A", "Team B", "Team C"], "data": [[6], [9], [4]]}],
+        [{"k": "barchart", "mode": "picture", "cats": ["Apples", "Pears", "Dates"], "vals": [8, 4, 6], "key": 2}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Pears", "value": 4}, {"label": "Dates", "value": 6}], "diff": "?", "answer": 2}, {"k": "datatable", "cols": ["Total"], "rows": ["Apples", "Pears", "Dates"], "data": [[8], [4], [6]]}],
+        [{"k": "barchart", "cats": ["Cats", "Dogs", "Fish", "Birds"], "vals": [0, 0, 0, 0], "step": 2, "max": 12, "axis": "Children"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Cats", "value": 6}, {"label": "Dogs", "value": 11}], "diff": "?", "answer": 5}, {"k": "datatable", "cols": ["Total"], "rows": ["Cats", "Dogs", "Fish", "Birds"], "data": [[6], [11], [3], [9]]}],
+        [{"k": "datatable", "cols": ["Children"], "rows": ["Cats", "Dogs", "Fish", "Birds"], "data": [[6], [11], [3], [9]], "corner": "Pet"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [20, 9], "answer": 29}, {"k": "base10", "a": 20, "b": 9, "op": "+", "cols": ["T", "O"]}],
+    ],
+    "exit": [
+        [{"k": "barchart", "mode": "picture", "cats": ["Swim"], "vals": [8], "key": 2}, {"k": "datatable", "cols": ["Total"], "rows": ["Swim"], "data": [[8]]}],
+        [{"k": "barchart", "mode": "picture", "cats": ["Run", "Jump"], "vals": [6, 4], "key": 2}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Run", "value": 6}, {"label": "Jump", "value": 4}], "diff": "?", "answer": 2}, {"k": "datatable", "cols": ["Total"], "rows": ["Run", "Jump"], "data": [[6], [4]]}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "array", "rows": 7, "cols": 8, "split": 4, "showTotal": True}, {"k": "array", "rows": 7, "cols": 8, "split": 4, "showTotal": True}),
+        ({"k": "clock", "time": "15:00"}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "marks": [12, 15], "jumps": [[12, 15, "+3"]]}),
+        ({"k": "geoboard", "size": 6}, {"k": "grid", "cols": 7, "rows": 7}),
+        ({"k": "base10", "a": 346, "b": 278, "op": "+", "cols": ["H", "T", "O"]}, {"k": "pvchart", "digits": 346}),
+    ],
+    "prereq": [
+        ({"k": "counters", "n": 4, "rows": 2}, {"k": "fractionbar", "den": 2, "shaded": 1}),
+        ({"k": "fractionbar", "den": 4, "shaded": 3}, {"k": "fractionbar", "den": 4, "shaded": 3}),
+        ({"k": "tally", "n": 13, "hide": True}, {"k": "countingstick", "step": 5}),
+    ],
+    "ido": [
+        ({"k": "barchart", "mode": "picture", "cats": ["Mon", "Tue", "Wed"], "vals": [12, 10, 7], "key": 4}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Mon", "value": 12}, {"label": "Tue", "value": 10}], "diff": "?", "answer": 2}),
+        ({"k": "barchart", "cats": ["Art", "Music", "PE", "Math"], "vals": [6, 3, 8, 5], "step": 2, "max": 10}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "PE", "value": 8}, {"label": "Art", "value": 6}], "diff": "?", "answer": 2}),
+    ],
+    "wedo": [
+        ({"k": "barchart", "mode": "picture", "cats": ["Class A", "Class B"], "vals": [6, 8], "key": 2}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Class B", "value": 8}, {"label": "Class A", "value": 6}], "diff": "?", "answer": 2}),
+        ({"k": "barchart", "cats": ["Blue", "Yellow", "Green", "Red"], "vals": [8, 5, 13, 12], "step": 2, "max": 16}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Blue", "value": 8}, {"label": "Yellow", "value": 5}], "diff": "?", "answer": 3}),
+    ],
+    "youdo": [
+        ({"k": "barchart", "mode": "picture", "cats": ["Apples", "Pears", "Dates"], "vals": [8, 4, 6], "key": 2}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Apples", "value": 8}, {"label": "Dates", "value": 6}], "diff": "?", "answer": 2}),
+        ({"k": "barchart", "cats": ["Walk", "Car", "Bus"], "vals": [15, 25, 10], "step": 5, "max": 30}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Car", "value": 25}, {"label": "Walk", "value": 15}], "diff": "?", "answer": 10}),
+        ({"k": "barchart", "mode": "picture", "cats": ["Red", "Blue"], "vals": [30, 20], "key": 10}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Red", "value": 30}, {"label": "Blue", "value": 20}], "diff": "?", "answer": 10}),
+        ({"k": "barchart", "mode": "picture", "cats": ["Sara", "Omar", "Huda"], "vals": [7, 4, 9], "key": 2}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Huda", "value": 9}, {"label": "Sara", "value": 7}], "diff": "?", "answer": 2}),
+        ({"k": "barchart", "cats": ["Team A", "Team B", "Team C"], "vals": [6, 9, 4], "step": 2, "max": 12}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Team B", "value": 9}, {"label": "Team A", "value": 6}], "diff": "?", "answer": 3}),
+        ({"k": "barchart", "mode": "picture", "cats": ["Apples", "Pears", "Dates"], "vals": [8, 4, 6], "key": 2}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Pears", "value": 4}, {"label": "Dates", "value": 6}], "diff": "?", "answer": 2}),
+        ({"k": "barchart", "cats": ["Cats", "Dogs", "Fish", "Birds"], "vals": [6, 11, 3, 9], "step": 2, "max": 12}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Cats", "value": 6}, {"label": "Dogs", "value": 11}], "diff": "?", "answer": 5}),
+        ({"k": "datatable", "cols": ["Children"], "rows": ["Cats", "Dogs", "Fish", "Birds"], "data": [[6], [11], [3], [9]], "corner": "Pet", "totals": "cols", "hideTotals": True}, {"k": "column", "op": "+", "a": 20, "b": 9}),
+    ],
+    "exit": [
+        ({"k": "barchart", "mode": "picture", "cats": ["Swim"], "vals": [8], "key": 2}, {"k": "datatable", "cols": ["Total"], "rows": ["Swim"], "data": [[8]]}),
+        ({"k": "barchart", "mode": "picture", "cats": ["Run", "Jump"], "vals": [6, 4], "key": 2}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Run", "value": 6}, {"label": "Jump", "value": 4}], "diff": "?", "answer": 2}),
+    ],
+})

@@ -237,3 +237,85 @@ done(L, warm=[
           "“5 to 8 is 55 minutes past 7.”", [CLK("7:55")]),
     ],
 })
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "array", "rows": 8, "cols": 6, "showTotal": True}, {"k": "countingstick", "step": 6, "ask": [8]}, {"k": "multchart", "col": 6, "hit": [8, 6]}],
+        [{"k": "calendar", "days": 30, "start": 0, "highlight": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]}, {"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "weeks"}, "bottom": {"from": 0, "to": 28, "step": 7, "label": "days"}}],
+        [{"k": "base10", "a": 250, "b": 125, "op": "+", "cols": ["H", "T", "O"]}, {"k": "column", "op": "+", "a": 250, "b": 125, "mode": "steps"}, {"k": "pvchart", "digits": 375}],
+        [{"k": "base10", "a": 706, "b": 348, "op": "-", "cols": ["H", "T", "O"]}, {"k": "column", "op": "-", "a": 706, "b": 348, "mode": "steps"}, {"k": "pvchart", "digits": 706}],
+    ],
+    "prereq": [
+        [{"k": "clock", "time": "2:25"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 25, "show": "?", "answer": 25}], "label": "Minutes past the hour"}, {"k": "countingstick", "step": 5, "ask": [5]}],
+        [{"k": "clock", "time": "12:30"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 30, "show": "?", "answer": 30}], "label": "Minutes past the hour"}, {"k": "countingstick", "step": 5, "ask": [6]}],
+        [{"k": "clock", "time": "4:15"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 15, "show": "?", "answer": 15}], "label": "Minutes past the hour"}, {"k": "countingstick", "step": 5, "ask": [3]}],
+    ],
+    "ido": [
+        [{"k": "clock", "time": "6:10"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 10, "show": "?", "answer": 10}], "label": "Minutes past the hour"}, {"k": "countingstick", "step": 5, "ask": [2]}],
+        [{"k": "clock", "time": "7:55"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 55, "show": "?", "answer": 55}], "label": "Minutes past the hour"}, {"k": "countingstick", "step": 5}],
+        [{"k": "clock", "time": "1:40", "to": "2:15"}, {"k": "timeline", "start": "1:40", "end": "2:15", "ticks": 5, "clock": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "none", "jumps": [[0, 20, "+20"], [20, 35, "+15"]]}],
+    ],
+    "wedo": [
+        [{"k": "clock", "time": "11:40"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 40, "show": "?", "answer": 40}], "label": "Minutes past the hour"}, {"k": "countingstick", "step": 5, "ask": [8]}],
+        [{"k": "clock", "time": "5:15"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 15, "show": "?", "answer": 15}], "label": "Minutes past the hour"}, {"k": "countingstick", "step": 5, "ask": [3]}],
+        [{"k": "clock", "time": "10:40"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 40, "show": "?", "answer": 40}], "label": "Minutes past the hour"}, {"k": "countingstick", "step": 5, "ask": [8]}],
+        [{"k": "clock", "time": "9:40", "to": "10:50"}, {"k": "timeline", "start": "9:40", "end": "10:50", "ticks": 5, "clock": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "none", "jumps": [[0, 20, "+20"], [20, 70, "+50"]]}],
+    ],
+    "youdo": [
+        [{"k": "clock", "time": "3:20"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 20, "show": "?", "answer": 20}], "label": "Minutes past the hour"}, {"k": "countingstick", "step": 5, "ask": [4]}],
+        [{"k": "clock", "time": "8:45"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 45, "show": "?", "answer": 45}], "label": "Minutes past the hour"}, {"k": "countingstick", "step": 5, "ask": [9]}],
+        [{"k": "clock", "time": "4:30"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 30, "show": "?", "answer": 30}], "label": "Minutes past the hour"}, {"k": "countingstick", "step": 5, "ask": [6]}],
+        [{"k": "clock", "time": "2:40"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 40, "show": "?", "answer": 40}], "label": "Minutes past the hour"}, {"k": "countingstick", "step": 5, "ask": [8]}],
+        [{"k": "clock", "time": "9:15"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 15, "show": "?", "answer": 15}], "label": "Minutes past the hour"}, {"k": "countingstick", "step": 5, "ask": [3]}],
+        [{"k": "clock", "time": "12:05"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 5, "show": "?", "answer": 5}], "label": "Minutes past the hour"}, {"k": "countingstick", "step": 5, "ask": [1]}],
+        [{"k": "clock", "time": "2:50", "to": "3:15"}, {"k": "timeline", "start": "2:50", "end": "3:15", "ticks": 5, "clock": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "none", "jumps": [[0, 10, "+10"], [10, 25, "+15"]]}],
+        [{"k": "clock", "time": "7:00"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 0, "show": "?", "answer": 0}], "label": "Minutes past the hour"}],
+    ],
+    "exit": [
+        [{"k": "clock", "time": "5:15"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 15, "show": "?", "answer": 15}], "label": "Minutes past the hour"}, {"k": "countingstick", "step": 5, "ask": [3]}],
+        [{"k": "clock", "time": "7:55"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 55, "show": "?", "answer": 55}], "label": "Minutes past the hour"}, {"k": "countingstick", "step": 5}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "array", "rows": 8, "cols": 6, "showTotal": True}, {"k": "array", "rows": 8, "cols": 6, "showTotal": True}),
+        ({"k": "calendar", "days": 30, "start": 0, "highlight": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]}, {"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "weeks"}, "bottom": {"from": 0, "to": 28, "step": 7, "label": "days"}}),
+        ({"k": "base10", "a": 250, "b": 125, "op": "+", "cols": ["H", "T", "O"]}, {"k": "pvchart", "digits": 375}),
+        ({"k": "base10", "a": 706, "b": 348, "op": "-", "cols": ["H", "T", "O"]}, {"k": "pvchart", "digits": 706}),
+    ],
+    "prereq": [
+        ({"k": "clock", "time": "2:25"}, {"k": "clock", "time": "2:25"}),
+        ({"k": "clock", "time": "12:30"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 30, "show": "?", "answer": 30}], "label": "Minutes past the hour"}),
+        ({"k": "clock", "time": "4:15"}, {"k": "clock", "time": "4:15"}),
+    ],
+    "ido": [
+        ({"k": "clock", "time": "6:10"}, {"k": "clock", "time": "6:10"}),
+        ({"k": "clock", "time": "7:55"}, {"k": "clock", "time": "7:55"}),
+        ({"k": "clock", "time": "1:40", "to": "2:15"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "none", "jumps": [[0, 20, "+20"], [20, 35, "+15"]]}),
+    ],
+    "wedo": [
+        ({"k": "clock", "time": "11:40"}, {"k": "clock", "time": "11:40"}),
+        ({"k": "clock", "time": "5:15"}, {"k": "clock", "time": "5:15"}),
+        ({"k": "clock", "time": "10:40"}, {"k": "clock", "time": "10:40"}),
+        ({"k": "clock", "time": "9:40", "to": "10:50"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "none", "jumps": [[0, 20, "+20"], [20, 70, "+50"]]}),
+    ],
+    "youdo": [
+        ({"k": "clock", "time": "3:20"}, {"k": "clock", "time": "3:20"}),
+        ({"k": "clock", "time": "8:45"}, {"k": "clock", "time": "8:45"}),
+        ({"k": "clock", "time": "4:30"}, {"k": "clock", "time": "4:30"}),
+        ({"k": "clock", "time": "2:40"}, {"k": "clock", "time": "2:40"}),
+        ({"k": "clock", "time": "9:15"}, {"k": "clock", "time": "9:15"}),
+        ({"k": "clock", "time": "12:05"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 5, "show": "?", "answer": 5}], "label": "Minutes past the hour"}),
+        ({"k": "clock", "time": "2:50", "to": "3:15"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "none", "jumps": [[0, 10, "+10"], [10, 25, "+15"]]}),
+        ({"k": "clock", "time": "7:00"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 0, "show": "?", "answer": 0}], "label": "Minutes past the hour"}),
+    ],
+    "exit": [
+        ({"k": "clock", "time": "5:15"}, {"k": "clock", "time": "5:15"}),
+        ({"k": "clock", "time": "7:55"}, {"k": "clock", "time": "7:55"}),
+    ],
+})

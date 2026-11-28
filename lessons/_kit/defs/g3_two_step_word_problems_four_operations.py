@@ -292,3 +292,75 @@ L["warm4_guides"] = [
                   [{"k": "column", "op": "+", "a": 58, "b": 36}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "ruletable", "rule": "+ 3", "inputs": [1, 2, 3], "outputs": [4, 5, "?"]}, {"k": "functionmachine", "input": 3, "rules": ["+ 3"], "output": "?"}],
+        [{"k": "array", "rows": 6, "cols": 7, "split": 5, "showTotal": True}, {"k": "countingstick", "step": 7, "ask": [6]}, {"k": "multchart", "col": 7, "hit": [6, 7]}],
+        [{"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "fractionstrips", "dens": [1, 2], "shade": {"2": 1}}, {"k": "numberline", "from": 0, "to": 1, "den": 2, "labels": "ends", "marks": [{"at": "1/2", "show": "?"}]}],
+        [{"k": "base10", "a": 58, "b": 36, "op": "+", "cols": ["T", "O"]}, {"k": "column", "op": "+", "a": 58, "b": 36}, {"k": "pvchart", "cols": ["T", "O"], "digits": 58}],
+    ],
+    "prereq": [
+        [{"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "countingstick", "step": 6, "ask": [4]}, {"k": "multchart", "col": 6, "row": 4, "hit": [4, 6]}],
+        [{"k": "numberline", "from": 20, "to": 36, "jumps": [[35, 25, "−10"], [25, 23, "−2"]]}, {"k": "barmodel", "mode": "partwhole", "whole": 35, "parts": [12, "?"], "answer": 23}, {"k": "column", "op": "-", "a": 35, "b": 12, "mode": "steps"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 20, "parts": [12, "?"], "answer": 8}, {"k": "barbuilder", "story": "Bar model: whole 20, one part 12. Find the missing part.", "target": {"mode": "partwhole", "whole": 20, "parts": [12, "?"], "answer": 8}}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "ends", "jumps": [[0, 12, "+12"], [12, 20, "+8"]]}],
+    ],
+    "ido": [
+        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 5, "total": "?", "answer": 15, "unit": "dates"}, {"k": "barbuilder", "story": "Sara has 3 bags of 5 dates. She eats 4. Find how many dates are left.", "target": {"mode": "equal", "groups": 3, "each": 5, "total": "?", "answer": 15, "unit": "dates"}}, {"k": "array", "rows": 3, "cols": 5, "showTotal": True}],
+    ],
+    "wedo": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": 24, "parts": ["?", 5], "answer": 19}, {"k": "barbuilder", "story": "There are 4 rows of 6 chairs. 5 chairs are empty. Find how many chairs have a student.", "target": {"mode": "partwhole", "whole": 24, "parts": ["?", 5], "answer": 19}}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}],
+        [{"k": "barmodel", "mode": "group", "total": 21, "each": 3, "groups": "?", "answer": 7}, {"k": "barbuilder", "story": "18 students go on a trip. 3 more come. 3 sit in each car. Find how many cars.", "target": {"mode": "group", "total": 21, "each": 3, "groups": "?", "answer": 7}}, {"k": "array", "rows": 7, "cols": 3, "showTotal": True}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 50, "parts": [15, 15, "?"], "answer": 20, "unit": "QR"}, {"k": "barbuilder", "story": "Omar has QR 50. He buys 2 books at QR 15 each. Find the money left.", "target": {"mode": "partwhole", "whole": 50, "parts": [15, 15, "?"], "answer": 20, "unit": "QR"}}],
+        [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 8, "total": "?", "answer": 32}, {"k": "barbuilder", "story": "4 boxes have 8 crayons each. 7 crayons break. Ali says, “39 crayons are left.” Circle: does it make sense?", "target": {"mode": "equal", "groups": 4, "each": 8, "total": "?", "answer": 32}}, {"k": "array", "rows": 4, "cols": 8, "showTotal": True}],
+    ],
+    "youdo": [
+        [{"k": "barmodel", "mode": "equal", "groups": 5, "each": 4, "total": "?", "answer": 20}, {"k": "barbuilder", "story": "5 bags of 4 oranges. 6 are eaten. Find how many are left.", "target": {"mode": "equal", "groups": 5, "each": 4, "total": "?", "answer": 20}}, {"k": "array", "rows": 5, "cols": 4, "showTotal": True}],
+        [{"k": "barmodel", "mode": "group", "total": 28, "each": 4, "groups": "?", "answer": 7}, {"k": "barbuilder", "story": "16 boys and 12 girls make teams of 4. Find how many teams there are.", "target": {"mode": "group", "total": 28, "each": 4, "groups": "?", "answer": 7}}, {"k": "array", "rows": 7, "cols": 4, "showTotal": True}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 40, "parts": [8, 8, 8, "?"], "answer": 16, "unit": "QR"}, {"k": "barbuilder", "story": "Noor has QR 40. She buys 3 toys at QR 8 each. Find the money left.", "target": {"mode": "partwhole", "whole": 40, "parts": [8, 8, 8, "?"], "answer": 16, "unit": "QR"}}],
+        [{"k": "barmodel", "mode": "share", "total": 27, "groups": 3, "each": "?", "answer": 9}, {"k": "barbuilder", "story": "Mona puts 27 books equally on 3 shelves. Then Mona adds 2 books to each shelf. Find the books on each shelf.", "target": {"mode": "share", "total": 27, "groups": 3, "each": "?", "answer": 9}}, {"k": "array", "rows": 3, "cols": 9, "showTotal": True}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [6, 6, 6, 5], "answer": 23}, {"k": "barbuilder", "story": "Fatima has 3 packs of 6 stickers. She gets 5 more. 1. Circle the bar model that matches. 2. Solve.", "target": {"mode": "partwhole", "whole": "?", "parts": [6, 6, 6, 5], "answer": 23}}],
+    ],
+    "exit": [
+        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 7, "total": "?", "answer": 21}, {"k": "barbuilder", "story": "3 plates have 7 dates each. 4 dates are eaten. Find how many dates are left.", "target": {"mode": "equal", "groups": 3, "each": 7, "total": "?", "answer": 21}}, {"k": "array", "rows": 3, "cols": 7, "showTotal": True}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 30, "parts": [7, 7, "?"], "answer": 16, "unit": "QR"}, {"k": "barbuilder", "story": "Huda has QR 30. She buys 2 pens. Each pen costs QR 7. Find how much money is left.", "target": {"mode": "partwhole", "whole": 30, "parts": [7, 7, "?"], "answer": 16, "unit": "QR"}}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "ruletable", "rule": "+ 3", "inputs": [1, 2, 3], "outputs": [4, 5, "?"]}, {"k": "functionmachine", "input": 3, "rules": ["+ 3"], "output": "?"}),
+        ({"k": "array", "rows": 6, "cols": 7, "split": 5, "showTotal": True}, {"k": "array", "rows": 6, "cols": 7, "split": 5, "showTotal": True}),
+        ({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}),
+        ({"k": "column", "op": "+", "a": 58, "b": 36}, {"k": "base10", "a": 58, "b": 36, "op": "+", "cols": ["T", "O"]}),
+    ],
+    "prereq": [
+        ({"k": "equalgroups", "groups": 6, "each": 4, "total": 24}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}),
+        ({"k": "numberline", "from": 20, "to": 36, "jumps": [[35, 25, "−10"], [25, 23, "−2"]]}, {"k": "numberline", "from": 20, "to": 36, "jumps": [[35, 25, "−10"], [25, 23, "−2"]]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 20, "parts": [12, "?"], "answer": 8}, {"k": "barmodel", "mode": "partwhole", "whole": 20, "parts": [12, "?"], "answer": 8}),
+    ],
+    "ido": [
+        ({"k": "equalgroups", "groups": 3, "each": 5, "total": 15, "item": "dates"}, {"k": "equalgroups", "groups": 3, "each": 5, "total": 15, "item": "dates"}),
+    ],
+    "wedo": [
+        ({"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}),
+        ({"k": "barmodel", "mode": "group", "total": 21, "each": 3, "groups": "?", "answer": 7}, {"k": "equalgroups", "groups": "?", "each": 3, "total": 21, "answer": 7}),
+        ({"k": "coins", "currency": "QR", "bills": [10, 10, 10, 10, 10]}, {"k": "barmodel", "mode": "partwhole", "whole": 50, "parts": [15, 15, "?"], "answer": 20, "unit": "QR"}),
+        ({"k": "barmodel", "mode": "equal", "groups": 4, "each": 8, "total": "?", "answer": 32}, {"k": "equalgroups", "groups": 4, "each": 8, "total": "?", "answer": 32}),
+    ],
+    "youdo": [
+        ({"k": "equalgroups", "groups": 5, "each": 4, "total": 20}, {"k": "equalgroups", "groups": 5, "each": 4, "total": 20}),
+        ({"k": "barmodel", "mode": "group", "total": 28, "each": 4, "groups": "?", "answer": 7}, {"k": "equalgroups", "groups": "?", "each": 4, "total": 28, "answer": 7}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 40, "parts": [8, 8, 8, "?"], "answer": 16, "unit": "QR"}, {"k": "barmodel", "mode": "partwhole", "whole": 40, "parts": [8, 8, 8, "?"], "answer": 16, "unit": "QR"}),
+        ({"k": "sharemat", "total": 27, "groups": 3, "mode": "share", "answer": 9}, {"k": "barmodel", "mode": "share", "total": 27, "groups": 3, "each": "?", "answer": 9}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [6, 6, 6, 5], "answer": 23}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [6, 6, 6, 5], "answer": 23}),
+    ],
+    "exit": [
+        ({"k": "equalgroups", "groups": 3, "each": 7, "total": "?", "answer": 21}, {"k": "equalgroups", "groups": 3, "each": 7, "total": "?", "answer": 21}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 30, "parts": [7, 7, "?"], "answer": 16, "unit": "QR"}, {"k": "barmodel", "mode": "partwhole", "whole": 30, "parts": [7, 7, "?"], "answer": 16, "unit": "QR"}),
+    ],
+})

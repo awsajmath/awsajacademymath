@@ -259,3 +259,85 @@ done(L, warm=[
         nm("rhombus", "4 equal sides, no right angles"),
     ],
 })
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "array", "rows": 9, "cols": 4, "showTotal": True}, {"k": "countingstick", "step": 4, "ask": [9]}, {"k": "multchart", "col": 4, "hit": [9, 4]}],
+        [{"k": "numberline", "from": 600, "to": 1000, "step": 50, "labels": "all", "jumps": [[650, 700, "+50"], [700, 1000, "+300"]]}, {"k": "barmodel", "mode": "partwhole", "whole": 1000, "parts": [650, "?"], "answer": 350}, {"k": "column", "op": "-", "a": 1000, "b": 650, "mode": "steps"}],
+        [{"k": "grid", "cols": 5, "rows": 5}, {"k": "areatiles", "cols": 5, "rows": 5}, {"k": "geoboard", "size": 6}],
+        [{"k": "numberline", "from": 4300, "to": 4400, "step": 10, "labels": [4300, 4350, 4400], "marks": [4385]}, {"k": "zoomline", "n": 4385, "from": 4300, "to": 4400, "showHalf": True}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4385}],
+    ],
+    "prereq": [
+        [{"k": "shapes2d", "shapes": ["pentagon"], "show": ["sides"]}, {"k": "geoboard", "size": 6, "shapes": [[[1, 0], [3, 0], [4, 2], [2, 4], [0, 2]]], "show": ["sides", "angles"]}],
+        [{"k": "shapes2d", "shapes": ["rectangle"], "show": ["angles"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides", "angles"]}],
+        [{"k": "shapes2d", "shapes": ["triangle"], "show": ["sides"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "angles"]}],
+    ],
+    "ido": [
+        [{"k": "shapes2d", "shapes": ["pentagon", "square"], "show": ["sides", "vertices"]}, {"k": "geoboard", "size": 9, "shapes": [[[1, 0], [3, 0], [4, 2], [2, 4], [0, 2]], [[5, 0], [8, 0], [8, 3], [5, 3]]], "show": ["sides", "angles"]}],
+        [{"k": "shapes2d", "shapes": ["rectangle"], "show": ["sides", "angles"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides", "angles"]}],
+        [{"k": "shapes2d", "shapes": ["rhombus"], "show": ["sides", "angles"]}, {"k": "geoboard", "size": 6, "shapes": [[[2, 0], [4, 2], [2, 4], [0, 2]]], "show": ["sides", "angles"]}],
+    ],
+    "wedo": [
+        [{"k": "shapes2d", "shapes": ["square", "kite", "hexagon", "trapezoid"], "show": ["sides"]}, {"k": "geoboard", "size": 9, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]], [[6, 0], [8, 2], [6, 5], [4, 2]]], "show": ["sides", "angles"]}],
+        [{"k": "shapes2d", "shapes": ["trapezoid"], "show": ["sides", "angles"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [5, 0], [4, 2], [1, 2]]], "show": ["sides", "angles"]}],
+        [{"k": "shapes2d", "shapes": ["square", "rectangle"], "show": ["sides", "angles"]}, {"k": "geoboard", "size": 9, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]], [[4, 0], [8, 0], [8, 2], [4, 2]]], "show": ["sides", "angles"]}],
+        [{"k": "shapes2d", "shapes": ["rectangle"], "show": ["sides", "angles"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides", "angles"]}],
+    ],
+    "youdo": [
+        [{"k": "shapes2d", "shapes": ["square"], "show": ["sides", "angles"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "angles"]}],
+        [{"k": "shapes2d", "shapes": ["parallelogram"], "show": ["sides", "angles"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [3, 0], [4, 2], [1, 2]]], "show": ["sides", "angles"]}],
+        [{"k": "shapes2d", "shapes": ["trapezoid"], "show": ["angles"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [5, 0], [4, 2], [1, 2]]], "show": ["sides", "angles"]}],
+        [{"k": "shapes2d", "shapes": ["rectangle", "rhombus", "square", "kite"], "show": ["sides", "angles"]}, {"k": "geoboard", "size": 10, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]], [[7, 0], [9, 2], [7, 4], [5, 2]]], "show": ["sides", "angles"]}],
+        [{"k": "shapes2d", "shapes": ["trapezoid"], "show": ["sides", "angles"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [5, 0], [4, 2], [1, 2]]], "show": ["sides", "angles"]}],
+        [{"k": "shapes2d", "shapes": ["rhombus", "square"], "show": ["sides", "angles"]}, {"k": "geoboard", "size": 9, "shapes": [[[2, 0], [4, 2], [2, 4], [0, 2]], [[5, 0], [8, 0], [8, 3], [5, 3]]], "show": ["sides", "angles"]}],
+        [{"k": "geoboard", "size": 6}, {"k": "dots"}],
+        [{"k": "shapes2d", "shapes": ["square", "rectangle", "rhombus"], "show": ["sides", "angles"]}, {"k": "geoboard", "size": 9, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]], [[4, 0], [8, 0], [8, 2], [4, 2]]], "show": ["sides", "angles"]}],
+    ],
+    "exit": [
+        [{"k": "shapes2d", "shapes": ["square", "trapezoid", "rhombus", "kite"], "show": ["sides", "angles"]}, {"k": "geoboard", "size": 10, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]], [[4, 0], [9, 0], [8, 2], [5, 2]]], "show": ["sides", "angles"]}],
+        [{"k": "shapes2d", "shapes": ["rhombus"], "show": ["sides", "angles"]}, {"k": "geoboard", "size": 6, "shapes": [[[2, 0], [4, 2], [2, 4], [0, 2]]], "show": ["sides", "angles"]}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "array", "rows": 9, "cols": 4, "showTotal": True}, {"k": "array", "rows": 9, "cols": 4, "showTotal": True}),
+        ({"k": "numberline", "from": 600, "to": 1000, "step": 50, "labels": "all", "jumps": [[650, 700, "+50"], [700, 1000, "+300"]]}, {"k": "numberline", "from": 600, "to": 1000, "step": 50, "labels": "all", "jumps": [[650, 700, "+50"], [700, 1000, "+300"]]}),
+        ({"k": "geoboard", "size": 6}, {"k": "grid", "cols": 5, "rows": 5}),
+        ({"k": "numberline", "from": 4300, "to": 4400, "step": 10, "labels": [4300, 4350, 4400], "marks": [4385]}, {"k": "numberline", "from": 4300, "to": 4400, "step": 10, "labels": [4300, 4350, 4400], "marks": [4385]}),
+    ],
+    "prereq": [
+        ({"k": "geoboard", "size": 6, "shapes": [[[1, 0], [3, 0], [4, 2], [2, 4], [0, 2]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["pentagon"], "show": ["sides"]}),
+        ({"k": "shapes2d", "shapes": ["rectangle"], "show": ["sides", "angles"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides", "angles"]}),
+        ({"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["triangle"], "show": ["sides"]}),
+    ],
+    "ido": [
+        ({"k": "geoboard", "size": 9, "shapes": [[[1, 0], [3, 0], [4, 2], [2, 4], [0, 2]], [[5, 0], [8, 0], [8, 3], [5, 3]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["pentagon", "square"], "show": ["sides", "vertices"]}),
+        ({"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["rectangle"], "show": ["sides", "angles"]}),
+        ({"k": "geoboard", "size": 6, "shapes": [[[2, 0], [4, 2], [2, 4], [0, 2]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["rhombus"], "show": ["sides", "angles"]}),
+    ],
+    "wedo": [
+        ({"k": "geoboard", "size": 9, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]], [[6, 0], [8, 2], [6, 5], [4, 2]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["square", "kite", "hexagon", "trapezoid"], "show": ["sides"]}),
+        ({"k": "geoboard", "size": 6, "shapes": [[[0, 0], [5, 0], [4, 2], [1, 2]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["trapezoid"], "show": ["sides", "angles"]}),
+        ({"k": "geoboard", "size": 9, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]], [[4, 0], [8, 0], [8, 2], [4, 2]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["square", "rectangle"], "show": ["sides", "angles"]}),
+        ({"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["rectangle"], "show": ["sides", "angles"]}),
+    ],
+    "youdo": [
+        ({"k": "geoboard", "size": 6, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["square"], "show": ["sides", "angles"]}),
+        ({"k": "geoboard", "size": 6, "shapes": [[[0, 0], [3, 0], [4, 2], [1, 2]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["parallelogram"], "show": ["sides", "angles"]}),
+        ({"k": "geoboard", "size": 6, "shapes": [[[0, 0], [5, 0], [4, 2], [1, 2]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["trapezoid"], "show": ["angles"]}),
+        ({"k": "geoboard", "size": 10, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]], [[7, 0], [9, 2], [7, 4], [5, 2]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["rectangle", "rhombus", "square", "kite"], "show": ["sides", "angles"]}),
+        ({"k": "geoboard", "size": 6, "shapes": [[[0, 0], [5, 0], [4, 2], [1, 2]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["trapezoid"], "show": ["sides", "angles"]}),
+        ({"k": "geoboard", "size": 9, "shapes": [[[2, 0], [4, 2], [2, 4], [0, 2]], [[5, 0], [8, 0], [8, 3], [5, 3]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["rhombus", "square"], "show": ["sides", "angles"]}),
+        ({"k": "geoboard", "size": 6}, {"k": "dots"}),
+        ({"k": "shapes2d", "shapes": ["square", "rectangle", "rhombus"], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["square", "rectangle", "rhombus"], "show": ["sides", "angles"]}),
+    ],
+    "exit": [
+        ({"k": "geoboard", "size": 10, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]], [[4, 0], [9, 0], [8, 2], [5, 2]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["square", "trapezoid", "rhombus", "kite"], "show": ["sides", "angles"]}),
+        ({"k": "geoboard", "size": 6, "shapes": [[[2, 0], [4, 2], [2, 4], [0, 2]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["rhombus"], "show": ["sides", "angles"]}),
+    ],
+})

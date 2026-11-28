@@ -240,3 +240,85 @@ L["warm4_guides"] = [
                   [{"k": "areatiles", "cols": 8, "rows": 3}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "barmodel", "mode": "share", "total": 63, "groups": 7, "each": "?", "answer": 9}, {"k": "array", "rows": 7, "cols": 9, "showTotal": True}, {"k": "multchart", "col": 7}],
+        [{"k": "money", "notes": [5, 1], "coins": [50], "total": True}, {"k": "numberline", "from": 0, "to": 700, "step": 100, "labels": "ends", "jumps": [[0, 500, "+500"], [500, 600, "+100"], [600, 650, "+50"]], "label": "dh"}, {"k": "doublenumberline", "top": {"from": 0, "to": 7, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 700, "step": 100, "label": "dh"}, "pairs": [["QR 6 and 50 dh", "?"]], "answers": [650]}],
+        [{"k": "clock", "time": "7:30", "to": "9:30"}, {"k": "timeline", "start": "7:30", "end": "9:30", "ticks": 5, "clock": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 30, "show": "?", "answer": 30}], "label": "Minutes past the hour"}],
+        [{"k": "areatiles", "cols": 8, "rows": 3}, {"k": "array", "rows": 3, "cols": 8, "showTotal": True}, {"k": "grid", "cols": 8, "rows": 3}],
+    ],
+    "prereq": [
+        [{"k": "fractionbar", "den": 4, "shaded": 4, "bars": 1, "labelParts": True}, {"k": "fractionstrips", "dens": [1, 4], "shade": {"4": 4}}, {"k": "numberline", "from": 0, "to": 1, "den": 4, "labels": "ends", "marks": [{"at": "4/4", "show": "?"}]}],
+        [{"k": "fractionbar", "den": 4, "shaded": 3, "bars": 1}, {"k": "fractionstrips", "dens": [1, 4], "shade": {"4": 3}}, {"k": "numberline", "from": 0, "to": 1, "den": 4, "labels": "ends", "marks": [{"at": "3/4", "show": "?"}]}],
+        [{"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 3, "marks": 2, "object": "pencil"}, {"k": "numberline", "from": 0, "to": 6, "den": 2, "labels": [0, 1, 2, 3, 4, 5, 6], "marks": [{"at": 3, "show": "?", "answer": 3}]}],
+    ],
+    "ido": [
+        [{"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "3 1/2", "marks": 2, "object": "pencil"}, {"k": "numberline", "from": 0, "to": 6, "den": 2, "labels": [0, 1, 2, 3, 4, 5, 6], "marks": [{"at": "3 1/2", "show": "?", "answer": "3 1/2"}]}, {"k": "fractionbar", "den": 4, "shaded": 0, "labelParts": True}],
+        [{"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "2 1/4", "marks": 4, "object": "pencil"}, {"k": "numberline", "from": 0, "to": 6, "den": 4, "labels": [0, 1, 2, 3, 4, 5, 6], "marks": [{"at": "2 1/4", "show": "?", "answer": "2 1/4"}]}, {"k": "fractionbar", "den": 4, "shaded": 0, "labelParts": True}],
+        [{"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "4 3/4", "marks": 4, "object": "crayon"}, {"k": "numberline", "from": 0, "to": 6, "den": 4, "labels": [0, 1, 2, 3, 4, 5, 6], "marks": [{"at": "4 3/4", "show": "?", "answer": "4 3/4"}]}, {"k": "fractionbar", "den": 4, "shaded": 0, "labelParts": True}],
+    ],
+    "wedo": [
+        [{"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "1 1/2", "marks": 2, "object": "pencil"}, {"k": "numberline", "from": 0, "to": 6, "den": 2, "labels": [0, 1, 2, 3, 4, 5, 6], "marks": [{"at": "1 1/2", "show": "?", "answer": "1 1/2"}]}, {"k": "fractionbar", "den": 4, "shaded": 0, "labelParts": True}],
+        [{"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "3 1/4", "marks": 4, "object": "pencil"}, {"k": "numberline", "from": 0, "to": 6, "den": 4, "labels": [0, 1, 2, 3, 4, 5, 6], "marks": [{"at": "3 1/4", "show": "?", "answer": "3 1/4"}]}, {"k": "fractionbar", "den": 4, "shaded": 0, "labelParts": True}],
+        [{"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 3, "marks": 2, "object": "pencil"}, {"k": "numberline", "from": 0, "to": 6, "den": 2, "labels": [0, 1, 2, 3, 4, 5, 6], "marks": [{"at": 3, "show": "?", "answer": 3}]}],
+        [{"k": "numberline", "from": 0, "to": 4, "den": 4, "marks": ["2 3/4"]}, {"k": "fractionbar", "den": 4, "shaded": 0, "labelParts": True}],
+    ],
+    "youdo": [
+        [{"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "4 1/2", "marks": 2, "object": "pencil"}, {"k": "numberline", "from": 0, "to": 6, "den": 2, "labels": [0, 1, 2, 3, 4, 5, 6], "marks": [{"at": "4 1/2", "show": "?", "answer": "4 1/2"}]}, {"k": "fractionbar", "den": 4, "shaded": 0, "labelParts": True}],
+        [{"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "2 1/2", "marks": 4, "object": "pencil"}, {"k": "numberline", "from": 0, "to": 6, "den": 4, "labels": [0, 1, 2, 3, 4, 5, 6], "marks": [{"at": "2 1/2", "show": "?", "answer": "2 1/2"}]}, {"k": "fractionbar", "den": 4, "shaded": 0, "labelParts": True}],
+        [{"k": "numberline", "from": 0, "to": 3, "den": 4, "marks": ["1 1/2"]}, {"k": "fractionbar", "den": 4, "shaded": 0, "labelParts": True}],
+        [{"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "3 3/4", "marks": 4, "object": "crayon"}, {"k": "numberline", "from": 0, "to": 6, "den": 4, "labels": [0, 1, 2, 3, 4, 5, 6], "marks": [{"at": "3 3/4", "show": "?", "answer": "3 3/4"}]}, {"k": "fractionbar", "den": 4, "shaded": 0, "labelParts": True}],
+        [{"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "5 1/4", "marks": 4, "object": "pencil"}, {"k": "numberline", "from": 0, "to": 6, "den": 4, "labels": [0, 1, 2, 3, 4, 5, 6], "marks": [{"at": "5 1/4", "show": "?", "answer": "5 1/4"}]}, {"k": "fractionbar", "den": 4, "shaded": 0, "labelParts": True}],
+        [{"k": "numberline", "from": 0, "to": 4, "den": 4, "marks": ["3 1/4"]}, {"k": "fractionbar", "den": 4, "shaded": 0, "labelParts": True}],
+        [{"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "2 1/2", "marks": 2, "object": "crayon"}, {"k": "numberline", "from": 0, "to": 6, "den": 2, "labels": [0, 1, 2, 3, 4, 5, 6], "marks": [{"at": "2 1/2", "show": "?", "answer": "2 1/2"}]}],
+        [{"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "4 1/2", "marks": 2, "object": "pencil"}, {"k": "numberline", "from": 0, "to": 6, "den": 2, "labels": [0, 1, 2, 3, 4, 5, 6], "marks": [{"at": "4 1/2", "show": "?", "answer": "4 1/2"}]}],
+    ],
+    "exit": [
+        [{"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "5 1/2", "marks": 2, "object": "pencil"}, {"k": "numberline", "from": 0, "to": 6, "den": 2, "labels": [0, 1, 2, 3, 4, 5, 6], "marks": [{"at": "5 1/2", "show": "?", "answer": "5 1/2"}]}],
+        [{"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "1 3/4", "marks": 4, "object": "crayon"}, {"k": "numberline", "from": 0, "to": 6, "den": 4, "labels": [0, 1, 2, 3, 4, 5, 6], "marks": [{"at": "1 3/4", "show": "?", "answer": "1 3/4"}]}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "equalgroups", "groups": 7, "each": "?", "total": 63, "answer": 9}, {"k": "barmodel", "mode": "share", "total": 63, "groups": 7, "each": "?", "answer": 9}),
+        ({"k": "money", "notes": [5, 1], "coins": [50], "total": True}, {"k": "numberline", "from": 0, "to": 700, "step": 100, "labels": "ends", "jumps": [[0, 500, "+500"], [500, 600, "+100"], [600, 650, "+50"]], "label": "dh"}),
+        ({"k": "clock", "time": "7:30", "to": "9:30"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 30, "show": "?", "answer": 30}], "label": "Minutes past the hour"}),
+        ({"k": "areatiles", "cols": 8, "rows": 3}, {"k": "array", "rows": 3, "cols": 8, "showTotal": True}),
+    ],
+    "prereq": [
+        ({"k": "paperfold", "shape": "strip", "parts": 4, "shade": 4}, {"k": "fractionbar", "den": 4, "shaded": 4, "bars": 1, "labelParts": True}),
+        ({"k": "fractionbar", "den": 4, "shaded": 3, "bars": 1}, {"k": "fractionbar", "den": 4, "shaded": 3, "bars": 1}),
+        ({"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 3, "marks": 2, "object": "pencil"}, {"k": "numberline", "from": 0, "to": 6, "den": 2, "labels": [0, 1, 2, 3, 4, 5, 6], "marks": [{"at": 3, "show": "?", "answer": 3}]}),
+    ],
+    "ido": [
+        ({"k": "paperfold", "shape": "strip", "parts": 4}, {"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "3 1/2", "marks": 2, "object": "pencil"}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4}, {"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "2 1/4", "marks": 4, "object": "pencil"}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4}, {"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "4 3/4", "marks": 4, "object": "crayon"}),
+    ],
+    "wedo": [
+        ({"k": "paperfold", "shape": "strip", "parts": 4}, {"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "1 1/2", "marks": 2, "object": "pencil"}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4}, {"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "3 1/4", "marks": 4, "object": "pencil"}),
+        ({"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 3, "marks": 2, "object": "pencil"}, {"k": "numberline", "from": 0, "to": 6, "den": 2, "labels": [0, 1, 2, 3, 4, 5, 6], "marks": [{"at": 3, "show": "?", "answer": 3}]}),
+        ({"k": "numberline", "from": 0, "to": 4, "den": 4, "marks": ["2 3/4"]}, {"k": "fractionbar", "den": 4, "shaded": 0, "labelParts": True}),
+    ],
+    "youdo": [
+        ({"k": "paperfold", "shape": "strip", "parts": 4}, {"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "4 1/2", "marks": 2, "object": "pencil"}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4}, {"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "2 1/2", "marks": 4, "object": "pencil"}),
+        ({"k": "numberline", "from": 0, "to": 3, "den": 4, "marks": ["1 1/2"]}, {"k": "fractionbar", "den": 4, "shaded": 0, "labelParts": True}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4}, {"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "3 3/4", "marks": 4, "object": "crayon"}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4}, {"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "5 1/4", "marks": 4, "object": "pencil"}),
+        ({"k": "numberline", "from": 0, "to": 4, "den": 4, "marks": ["3 1/4"]}, {"k": "fractionbar", "den": 4, "shaded": 0, "labelParts": True}),
+        ({"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "2 1/2", "marks": 2, "object": "crayon"}, {"k": "numberline", "from": 0, "to": 6, "den": 2, "labels": [0, 1, 2, 3, 4, 5, 6], "marks": [{"at": "2 1/2", "show": "?", "answer": "2 1/2"}]}),
+        ({"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "4 1/2", "marks": 2, "object": "pencil"}, {"k": "fractionbar", "den": 2, "shaded": 0, "labelParts": True}),
+    ],
+    "exit": [
+        ({"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "5 1/2", "marks": 2, "object": "pencil"}, {"k": "numberline", "from": 0, "to": 6, "den": 2, "labels": [0, 1, 2, 3, 4, 5, 6], "marks": [{"at": "5 1/2", "show": "?", "answer": "5 1/2"}]}),
+        ({"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": "1 3/4", "marks": 4, "object": "crayon"}, {"k": "numberline", "from": 0, "to": 6, "den": 4, "labels": [0, 1, 2, 3, 4, 5, 6], "marks": [{"at": "1 3/4", "show": "?", "answer": "1 3/4"}]}),
+    ],
+})

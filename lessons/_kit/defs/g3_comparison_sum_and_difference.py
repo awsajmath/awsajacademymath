@@ -281,3 +281,83 @@ L["warm4_guides"] = [
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 finish(L)
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "array", "rows": 9, "cols": 6, "showTotal": True}, {"k": "countingstick", "step": 6, "ask": [9]}, {"k": "multchart", "col": 6, "hit": [9, 6]}],
+        [{"k": "clock", "time": "6:00", "digital": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 0, "show": "?", "answer": 0}], "label": "Minutes past the hour"}],
+        [{"k": "areatiles", "cols": 6, "rows": 6}, {"k": "grid", "cols": 6, "rows": 6}, {"k": "array", "rows": 6, "cols": 6, "showTotal": True}],
+        [{"k": "base10", "a": 503, "b": 276, "op": "-", "cols": ["H", "T", "O"]}, {"k": "column", "op": "-", "a": 503, "b": 276}, {"k": "numberline", "from": 220, "to": 510, "step": 10, "labels": "ends", "marks": [503], "jumps": [[503, 303, "−200"], [303, 233, "−70"], [233, 227, "−6"]]}],
+    ],
+    "prereq": [
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "9", "value": 9}, {"label": "4", "value": 4}], "diff": "?"}, {"k": "column", "op": "-", "a": 9, "b": 4, "mode": "steps"}],
+        [{"k": "bargraph", "cats": ["A"], "vals": [6], "step": 2}, {"k": "datatable", "cols": ["Total"], "rows": ["A"], "data": [[6]]}],
+        [{"k": "compare", "a": 13, "b": 6}, {"k": "numberline", "from": 6, "to": 13, "step": 1, "labels": "ends", "marks": [13, 6]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 13}],
+    ],
+    "ido": [
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Mon", "value": 7}, {"label": "Fri", "value": 3}], "diff": "?"}, {"k": "bargraph", "cats": ["Mon", "Tue", "Wed", "Thu", "Fri"], "vals": [7, 4, 5, 0, 3], "step": 2}, {"k": "column", "op": "-", "a": 7, "b": 3, "mode": "steps"}],
+        [{"k": "bargraph", "cats": ["Mon", "Tue", "Wed", "Thu", "Fri"], "vals": [7, 4, 5, 0, 3], "step": 2}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [7, 5], "labels": ["Mon", "Wed"], "answer": 12}, {"k": "datatable", "cols": ["Total"], "rows": ["Mon", "Tue", "Wed", "Thu", "Fri"], "data": [[7], [4], [5], [0], [3]]}],
+    ],
+    "wedo": [
+        [{"k": "picturegraph", "mode": "picture", "cats": ["Team A", "Team B", "Team C", "Team D"], "vals": [6, 6, 13, 7], "key": 4, "unit": "points"}, {"k": "barchart", "cats": ["Team A", "Team B", "Team C", "Team D"], "vals": [6, 6, 13, 7], "step": 2}, {"k": "datatable", "cols": ["Total"], "rows": ["Team A", "Team B", "Team C", "Team D"], "data": [[6], [6], [13], [7]]}],
+        [{"k": "picturegraph", "mode": "picture", "cats": ["Team A", "Team B", "Team C", "Team D"], "vals": [6, 6, 13, 7], "key": 4, "unit": "points"}, {"k": "barchart", "cats": ["Team A", "Team B", "Team C", "Team D"], "vals": [6, 6, 13, 7], "step": 2}, {"k": "datatable", "cols": ["Total"], "rows": ["Team A", "Team B", "Team C", "Team D"], "data": [[6], [6], [13], [7]]}],
+        [{"k": "picturegraph", "mode": "picture", "cats": ["Team A", "Team B", "Team C", "Team D"], "vals": [6, 6, 13, 7], "key": 4, "unit": "points"}, {"k": "barchart", "cats": ["Team A", "Team B", "Team C", "Team D"], "vals": [6, 6, 13, 7], "step": 2}, {"k": "datatable", "cols": ["Total"], "rows": ["Team A", "Team B", "Team C", "Team D"], "data": [[6], [6], [13], [7]]}],
+        [{"k": "bargraph", "cats": ["Blue", "Yellow", "Green", "Red"], "vals": [8, 5, 13, 12], "step": 2}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Blue", "value": 8}, {"label": "Green", "value": 13}], "diff": "?", "answer": 5}, {"k": "datatable", "cols": ["Total"], "rows": ["Blue", "Yellow", "Green", "Red"], "data": [[8], [5], [13], [12]]}],
+    ],
+    "youdo": [
+        [{"k": "bargraph", "cats": ["Apple", "Banana", "Grape", "Orange"], "vals": [12, 20, 6, 8], "step": 2}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Banana", "value": 20}, {"label": "Apple", "value": 12}], "diff": "?", "answer": 8}, {"k": "datatable", "cols": ["Total"], "rows": ["Apple", "Banana", "Grape", "Orange"], "data": [[12], [20], [6], [8]]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Banana", "value": 20}, {"label": "Apple", "value": 12}], "diff": "?"}, {"k": "column", "op": "-", "a": 20, "b": 12, "mode": "steps"}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Orange", "value": 8}, {"label": "Grape", "value": 6}], "diff": "?"}, {"k": "column", "op": "-", "a": 8, "b": 6, "mode": "steps"}],
+        [{"k": "bargraph", "cats": ["Apple", "Banana", "Grape", "Orange"], "vals": [12, 20, 6, 8], "step": 2}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [20, 12], "labels": ["Banana", "Apple"], "answer": 32}, {"k": "datatable", "cols": ["Total"], "rows": ["Apple", "Banana", "Grape", "Orange"], "data": [[12], [20], [6], [8]]}],
+        [{"k": "bargraph", "cats": ["Apple", "Banana", "Grape", "Orange"], "vals": [12, 20, 6, 8], "step": 2}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Apple", "value": 12}, {"label": "Orange", "value": 8}], "diff": "?", "answer": 4}, {"k": "datatable", "cols": ["Total"], "rows": ["Apple", "Banana", "Grape", "Orange"], "data": [[12], [20], [6], [8]]}],
+        [{"k": "bargraph", "cats": ["Apple", "Banana", "Grape", "Orange"], "vals": [12, 20, 6, 8], "step": 2}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Banana", "value": 20}, {"label": "Apple", "value": 12}], "diff": "?", "answer": 8}, {"k": "datatable", "cols": ["Total"], "rows": ["Apple", "Banana", "Grape", "Orange"], "data": [[12], [20], [6], [8]]}],
+        [{"k": "bargraph", "cats": ["Apple", "Banana", "Grape", "Orange"], "vals": [12, 20, 6, 8], "step": 2}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Banana", "value": 20}, {"label": "Apple", "value": 12}], "diff": "?", "answer": 8}, {"k": "datatable", "cols": ["Total"], "rows": ["Apple", "Banana", "Grape", "Orange"], "data": [[12], [20], [6], [8]]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Apple and grape", "value": 18}, {"label": "Orange", "value": 8}], "diff": "?"}, {"k": "column", "op": "-", "a": 18, "b": 8, "mode": "steps"}],
+    ],
+    "exit": [
+        [{"k": "bargraph", "cats": ["Mon", "Tue", "Wed", "Thu", "Fri"], "vals": [7, 4, 5, 0, 3], "step": 2}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Wed", "value": 5}, {"label": "Fri", "value": 3}], "diff": "?", "answer": 2}, {"k": "datatable", "cols": ["Total"], "rows": ["Mon", "Tue", "Wed", "Thu", "Fri"], "data": [[7], [4], [5], [0], [3]]}],
+        [{"k": "bargraph", "cats": ["Mon", "Tue", "Wed", "Thu", "Fri"], "vals": [7, 4, 5, 0, 3], "step": 2}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [7, 4], "labels": ["Mon", "Tue"], "answer": 11}, {"k": "datatable", "cols": ["Total"], "rows": ["Mon", "Tue", "Wed", "Thu", "Fri"], "data": [[7], [4], [5], [0], [3]]}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "array", "rows": 9, "cols": 6, "showTotal": True}, {"k": "array", "rows": 9, "cols": 6, "showTotal": True}),
+        ({"k": "clock", "time": "6:00", "digital": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 0, "show": "?", "answer": 0}], "label": "Minutes past the hour"}),
+        ({"k": "perimeter", "sides": [6, 6, 6, 6], "show": "perimeter", "units": "cm"}, {"k": "grid", "cols": 6, "rows": 6}),
+        ({"k": "pvchart", "digits": 503}, {"k": "numberline", "from": 220, "to": 510, "step": 10, "labels": "ends", "marks": [503], "jumps": [[503, 303, "−200"], [303, 233, "−70"], [233, 227, "−6"]]}),
+    ],
+    "prereq": [
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "9", "value": 9}, {"label": "4", "value": 4}], "diff": "?"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "9", "value": 9}, {"label": "4", "value": 4}], "diff": "?"}),
+        ({"k": "bargraph", "cats": ["A"], "vals": [6], "step": 2}, {"k": "datatable", "cols": ["Total"], "rows": ["A"], "data": [[6]]}),
+        ({"k": "compare", "a": 13, "b": 6}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "marks": [6, 13]}),
+    ],
+    "ido": [
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Mon", "value": 7}, {"label": "Fri", "value": 3}], "diff": "?"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Mon", "value": 7}, {"label": "Fri", "value": 3}], "diff": "?"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [7, 4, 5, 0, 3], "answer": 19}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [7, 4, 5, 0, 3], "answer": 19}),
+    ],
+    "wedo": [
+        ({"k": "picturegraph", "mode": "picture", "cats": ["Team A", "Team B", "Team C", "Team D"], "vals": [6, 6, 13, 7], "key": 4, "unit": "points"}, {"k": "barchart", "cats": ["Team A", "Team B", "Team C", "Team D"], "vals": [6, 6, 13, 7], "step": 2}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 6}, {"label": "C", "value": 13}], "diff": "?"}, {"k": "picturegraph", "mode": "picture", "cats": ["Team A", "Team B", "Team C", "Team D"], "vals": [6, 6, 13, 7], "key": 4, "unit": "points"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [6, 6, 13, 7], "answer": 32}, {"k": "picturegraph", "mode": "picture", "cats": ["Team A", "Team B", "Team C", "Team D"], "vals": [6, 6, 13, 7], "key": 4, "unit": "points"}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Green", "value": 13}, {"label": "Blue", "value": 8}], "diff": "?"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Green", "value": 13}, {"label": "Blue", "value": 8}], "diff": "?"}),
+    ],
+    "youdo": [
+        ({"k": "bargraph", "cats": ["Apple", "Banana", "Grape", "Orange"], "vals": [12, 20, 6, 8], "step": 2}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Banana", "value": 20}, {"label": "Apple", "value": 12}], "diff": "?", "answer": 8}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Banana", "value": 20}, {"label": "Apple", "value": 12}], "diff": "?"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Banana", "value": 20}, {"label": "Apple", "value": 12}], "diff": "?"}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Orange", "value": 8}, {"label": "Grape", "value": 6}], "diff": "?"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Orange", "value": 8}, {"label": "Grape", "value": 6}], "diff": "?"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 20, 6, 8], "answer": 46}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 20, 6, 8], "answer": 46}),
+        ({"k": "compare", "a": 12, "b": 8}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Apple", "value": 12}, {"label": "Orange", "value": 8}], "diff": "?", "answer": 4}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 8], "answer": 20}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 8], "answer": 20}),
+        ({"k": "sharemat", "total": 46, "groups": 2, "mode": "share", "answer": 23}, {"k": "barmodel", "mode": "share", "total": 46, "groups": 2, "each": "?", "answer": 23}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Apple and grape", "value": 18}, {"label": "Orange", "value": 8}], "diff": "?"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Apple and grape", "value": 18}, {"label": "Orange", "value": 8}], "diff": "?"}),
+    ],
+    "exit": [
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Wed", "value": 5}, {"label": "Fri", "value": 3}], "diff": "?"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Wed", "value": 5}, {"label": "Fri", "value": 3}], "diff": "?"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [7, 4], "answer": 11}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [7, 4], "answer": 11}),
+    ],
+})

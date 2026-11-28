@@ -241,3 +241,83 @@ L["warm4_guides"] = [
                  [{"k": "bundles", "tens": 4, "ones": 5}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "base10", "a": 70, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 7, "ones": 0}, {"k": "countingstick", "step": 10}],
+        [{"k": "base10", "a": 62, "b": 28, "op": "-", "cols": ["T", "O"]}, {"k": "column", "op": "-", "a": 62, "b": 28}, {"k": "numberline", "from": 30, "to": 65, "step": 5}],
+        [{"k": "coins", "bills": [1], "coins": [25, 10], "grade": "Grade 2"}, {"k": "numberline", "from": 0, "to": 140, "step": 10, "labels": "ends", "jumps": [[0, 100, "+100"], [100, 125, "+25"], [125, 135, "+10"]], "label": "dh"}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 200, "step": 100, "label": "dh"}, "pairs": [["QR 1 and 35 dh", "?"]], "answers": [135]}],
+        [{"k": "numberline", "from": 40, "to": 80, "step": 5}, {"k": "base10", "a": 45, "op": "show", "cols": ["T", "O"]}, {"k": "countingstick", "step": 5}],
+    ],
+    "prereq": [
+        [{"k": "array", "rows": 5, "cols": 3, "showTotal": True}, {"k": "countingstick", "step": 3}, {"k": "multchart", "col": 3}],
+        [{"k": "equalgroups", "groups": 2, "each": 12, "total": 24}, {"k": "array", "rows": 2, "cols": 12, "showTotal": True}, {"k": "countingstick", "step": 12}],
+        [{"k": "countingstick", "step": 3}, {"k": "hundred", "multiples": 3}],
+    ],
+    "ido": [
+        [{"k": "array", "rows": 4, "cols": 3, "showTotal": True}, {"k": "countingstick", "step": 6}, {"k": "multchart", "col": 6}],
+        [{"k": "array", "rows": 4, "cols": 9, "showTotal": True}, {"k": "countingstick", "step": 9, "ask": [4]}, {"k": "multchart", "col": 9, "hit": [4, 9]}],
+    ],
+    "wedo": [
+        [{"k": "array", "rows": 5, "cols": 3, "showTotal": True}, {"k": "countingstick", "step": 9}, {"k": "multchart", "col": 9}],
+        [{"k": "array", "rows": 8, "cols": 6, "showTotal": True}, {"k": "countingstick", "step": 6}, {"k": "multchart", "col": 6}],
+        [{"k": "countingstick", "step": 6}, {"k": "hundred", "multiples": 6}],
+        [{"k": "countingstick", "step": 3}, {"k": "hundred", "multiples": 3}],
+    ],
+    "youdo": [
+        [{"k": "array", "rows": 2, "cols": 3, "showTotal": True}, {"k": "countingstick", "step": 6}, {"k": "multchart", "col": 6}],
+        [{"k": "countingstick", "step": 6}, {"k": "multchart", "col": 6}, {"k": "hundred", "end": 100, "multiples": 6}],
+        [{"k": "array", "rows": 10, "cols": 3, "showTotal": True}, {"k": "countingstick", "step": 9}, {"k": "multchart", "col": 9}],
+        [{"k": "array", "rows": 6, "cols": 6, "showTotal": True}, {"k": "countingstick", "step": 6}, {"k": "multchart", "col": 6}],
+        [{"k": "array", "rows": 6, "cols": 6, "showTotal": True}, {"k": "countingstick", "step": 6, "ask": [6]}, {"k": "multchart", "col": 6, "hit": [6, 6]}],
+        [{"k": "countingstick", "step": 9}, {"k": "multchart", "col": 9}, {"k": "hundred", "end": 100, "multiples": 9}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 42, "parts": [12, "?"], "answer": 30}, {"k": "barbuilder", "story": "Muffins come in boxes of 6. Mona buys 7 boxes. She gives away 12 muffins. How many are left?", "target": {"mode": "partwhole", "whole": 42, "parts": [12, "?"], "answer": 30}}, {"k": "array", "rows": 7, "cols": 6, "showTotal": True}],
+        [{"k": "array", "rows": 8, "cols": 6, "showTotal": True}, {"k": "countingstick", "step": 6}, {"k": "multchart", "col": 6}],
+    ],
+    "exit": [
+        [{"k": "array", "rows": 9, "cols": 3, "showTotal": True}, {"k": "countingstick", "step": 6}, {"k": "multchart", "col": 6}],
+        [{"k": "countingstick", "step": 6}, {"k": "multchart", "col": 6}, {"k": "hundred", "end": 100, "multiples": 6}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "base10", "a": 70, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 7, "ones": 0}),
+        ({"k": "numberline", "from": 30, "to": 65, "step": 5}, {"k": "numberline", "from": 30, "to": 65, "step": 5}),
+        ({"k": "coins", "bills": [1], "coins": [25, 10], "grade": "Grade 2"}, {"k": "numberline", "from": 0, "to": 140, "step": 10, "labels": "ends", "jumps": [[0, 100, "+100"], [100, 125, "+25"], [125, 135, "+10"]], "label": "dh"}),
+        ({"k": "base10", "a": 45, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 40, "to": 80, "step": 5}),
+    ],
+    "prereq": [
+        ({"k": "equalgroups", "groups": 5, "each": 3, "total": 15}, {"k": "array", "rows": 5, "cols": 3, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 2, "each": 12, "total": 24}, {"k": "barmodel", "mode": "group", "total": 24, "groups": 2, "each": 12}),
+        ({"k": "hundred", "multiples": 3}, {"k": "countingstick", "step": 3}),
+    ],
+    "ido": [
+        ({"k": "equalgroups", "groups": 4, "each": 3, "total": 12}, {"k": "array", "rows": 4, "cols": 3, "showTotal": True}),
+        ({"k": "array", "rows": 4, "cols": 9, "showTotal": True}, {"k": "array", "rows": 4, "cols": 9, "showTotal": True}),
+    ],
+    "wedo": [
+        ({"k": "equalgroups", "groups": 5, "each": 3, "total": 15}, {"k": "array", "rows": 5, "cols": 3, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 8, "each": 6, "total": 48}, {"k": "array", "rows": 8, "cols": 6, "showTotal": True}),
+        ({"k": "hundred", "multiples": 6}, {"k": "countingstick", "step": 6}),
+        ({"k": "hundred", "multiples": 3}, {"k": "countingstick", "step": 3}),
+    ],
+    "youdo": [
+        ({"k": "equalgroups", "groups": 2, "each": 3, "total": 6}, {"k": "array", "rows": 2, "cols": 3, "showTotal": True}),
+        ({"k": "multchart", "col": 6}, {"k": "countingstick", "step": 6}),
+        ({"k": "equalgroups", "groups": 10, "each": 3, "total": 30}, {"k": "array", "rows": 10, "cols": 3, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 6, "each": 6, "total": 36}, {"k": "array", "rows": 6, "cols": 6, "showTotal": True}),
+        ({"k": "array", "rows": 6, "cols": 6, "showTotal": True}, {"k": "array", "rows": 6, "cols": 6, "showTotal": True}),
+        ({"k": "multchart", "col": 9}, {"k": "countingstick", "step": 9}),
+        ({"k": "equalgroups", "groups": 7, "each": 6, "total": 42}, {"k": "barmodel", "mode": "partwhole", "whole": 42, "parts": [12, "?"], "answer": 30}),
+        ({"k": "equalgroups", "groups": 8, "each": 6, "total": "?", "answer": 48}, {"k": "array", "rows": 8, "cols": 6, "showTotal": True}),
+    ],
+    "exit": [
+        ({"k": "equalgroups", "groups": 9, "each": 3, "total": 27}, {"k": "array", "rows": 9, "cols": 3, "showTotal": True}),
+        ({"k": "multchart", "col": 6}, {"k": "countingstick", "step": 6}),
+    ],
+})
