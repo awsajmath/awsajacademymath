@@ -225,6 +225,14 @@ def slots_of(node):
 
 
 # ------------------------------------------------------------------ relations
+def _prime(n):
+    return n > 1 and all(n % d for d in range(2, int(n ** 0.5) + 1))
+
+
+def _square(n):
+    r = int(round(n ** 0.5)); return r * r == n
+
+
 def _apply(op, x, y):
     if op == '+': return x + y
     if op == '*': return x * y
@@ -416,7 +424,7 @@ class Plan:
         if TIME_CTX.search(ctx) or any(s.clock for s in self.slots) or re.search(r'\b(day|week|month|year|second)s?\b', ctx, re.I):
             fixed |= {F(x) for x in (60, 24, 12, 30, 15, 45, 7, 28, 29, 31, 52, 365, 366)}
         if re.search(r'\b(inch|inches|foot|feet|yard)s?\b', ctx, re.I): fixed |= {F(12), F(3), F(36)}
-        if re.search(r'triangle|square|rectangle|pentagon|hexagon|heptagon|octagon|quadrilateral|cube|cuboid|pyramid|prism|sides?|vertices|vertex|faces?|edges?', ctx, re.I):
+        if re.search(r'\b(sides?|vertices|vertex|faces?|edges?|corners?|lines? of symmetry|right angles)\b', ctx, re.I):
             fixed |= {F(x) for x in (3, 4, 5, 6, 7, 8, 12)}
         if ANGLE_CTX.search(ctx): fixed |= {F(90), F(180), F(360), F(45), F(270)}
         fixed |= {F(x) for x in re.findall(r'(?<![\d.])\d+(?![\d.])', title.replace(',', ''))}
@@ -472,6 +480,20 @@ class Plan:
                 for z in V:
                     if x + y == z and z not in (x, y): plain.append(('+', x, y, z))
                     if x > 1 and y > 1 and x * y == z: plain.append(('*', x, y, z))
+        # an answer worked out from three of the numbers (a volume l x w x h, a perimeter 2 x (l + w) or a + b + c)
+        explained = {r[3] for r in plain} | {v for c in C for v in c[3]}
+        for z in sorted(ans_only - explained):
+            src = sorted((T | S) - optv - {z} - {F(0), F(1)})
+            hit = None
+            for i, x in enumerate(src):
+                for j, y in enumerate(src[i:], i):
+                    if x + y > 0 and 2 * (x + y) == z and x != y: hit = ('eq', '2 * ({0} + {1})', (x, y), (z,)); break
+                    for w in src[j:]:
+                        if x * y * w == z and min(x, y, w) > 1: hit = ('eq', '{0} * {1} * {2}', (x, y, w), (z,)); break
+                        if x + y + w == z: hit = ('eq', '{0} + {1} + {2}', (x, y, w), (z,)); break
+                    if hit: break
+                if hit: break
+            if hit: C.append(hit)
         # which numbers may change: the ones the child reads (not answer options), and picture numbers tied to them
         data = (T | S) - optv
         given = (T - optv) | ans_only | {v for v in A if v in data}
@@ -554,6 +576,9 @@ class Plan:
         self.order = sorted(content | (self.present_fixed & (T | A)) | {F(0), F(1)})
         self.truth = [_holds(c, {}) for c in self.C]
         self.parity = bool(re.search(r'\b(odd|even)\b', ctx, re.I))
+        self.mods = []
+        if re.search(r'divisib|multiple|factor|prime|composite|÷\s*\d+\s*\?|remainder|times.table|square number|cube number', ctx, re.I):
+            self.mods = sorted({int(v) for v in allv if v.denominator == 1 and 2 <= v <= 12} | {2, 3, 5})
         exs = [c for c in self.C if c[0] == 'ex']
         self.exs = exs
         vis = sorted((content | self.present_fixed) & (T | A))
@@ -629,6 +654,12 @@ class Plan:
         if self.parity:
             for v in self.content:
                 if v.denominator == 1 and m[v] % 2 != v % 2: return False
+        for k in self.mods:
+            for v in self.content:
+                if v.denominator == 1 and v > 12 and (m[v] % k == 0) != (v % k == 0): return False
+        if self.mods:
+            for v in self.content:                  # prime stays prime, square stays square
+                if v.denominator == 1 and (_prime(int(v)) != _prime(int(m[v])) or _square(int(v)) != _square(int(m[v]))): return False
         for v in self.content:
             n = m[v]
             if n <= 0: return False

@@ -506,8 +506,14 @@ def build_test(uid, tr, form, its, by, tw, untested, fc, report):
     os.replace(os.path.join(d, f'{f}-key-answers.html'), os.path.join(d, f'{f}-key.html'))
     RT.append_notes_to_html(os.path.join(d, f'{f}-key.html'), ndoc)
     os.remove(kpdf); os.remove(npdf)
-    report.append(dict(unit=uid, test=f, pdf=pdf, html=sh, pages=rep['pages'], cap=PAGE_CAP[g], design=DESIGN_PAGES[g], rep=rep,
-                       doc=doc, kdoc=kdoc, items=len(its), grade=GNAME[g], its=its))
+    import check_test_layout as CL
+    r = CL.check_one(dict(unit=uid, test=f, pdf=pdf, html=sh, pages=rep['pages'], cap=PAGE_CAP[g], design=DESIGN_PAGES[g], rep=rep,
+                          doc=doc, kdoc=kdoc, items=len(its), grade=GNAME[g], its=its))
+    for x in r['findings']:            # the lesson rule "a calculation cell is mostly grid paper" is advice on a test
+        if x['rule'] == 'calc' and x['level'] == 'FAIL': x['level'] = 'WARN'; x['msg'] += ' (test: WARN)'
+    report.append(r)                   # layout result only: the printed documents are freed (memory)
+    del doc, kdoc
+    import gc; gc.collect()
     return rep['pages']
 
 
@@ -759,10 +765,7 @@ def main(argv):
     print(f'Gate: {sum(1 for r in res if r["test"])} units with a test, {sum(1 for r in res if not r["test"])} with none; {nfail} FAIL findings')
     if not check_only:
         import check_test_layout as CL
-        lr = CL.check_all(report)
-        for r in lr:                    # the lesson rule "a calculation cell is mostly grid paper" is advice on a test
-            for f in r['findings']:
-                if f['rule'] == 'calc' and f['level'] == 'FAIL': f['level'] = 'WARN'; f['msg'] += ' (test: WARN)'
+        lr = report
         print(CL.report_text(lr))
         lay = {r['name']: dict(pages=r['pages'], fail=sum(f['level'] == 'FAIL' for f in r['findings']),
                                warn=sum(f['level'] == 'WARN' for f in r['findings']),
