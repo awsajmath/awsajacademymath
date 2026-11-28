@@ -361,3 +361,84 @@ _add_support(L, {
 })
 # the sheet places the full-width check first: keep the letters in order (A = 7 tens)
 L["prereq"].insert(0, L["prereq"].pop(2))
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Jumps of 10 first, then tens bundles, then the 100 square column.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "bundles", "tens": 6, "ones": 3}, {"k": "numberline", "from": 60, "to": 90, "step": 1, "jumps": [[63, 73, "+10"], [73, 83, "+10"]]}, {"k": "base10", "a": 63, "b": 20, "op": "+"}],
+        [{"k": "array", "rows": 6, "cols": 2}, {"k": "equalgroups", "groups": 6, "each": 2, "total": 12}, {"k": "grid", "cols": 2, "rows": 6}],
+        [{"k": "shapes2d", "shape": "octagon", "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 1], [4, 3], [3, 4], [1, 4], [0, 3], [0, 1]]], "show": ["sides"]}, {"k": "dots"}],
+        [{"k": "clock", "time": "7:30"}, {"k": "fractioncircles", "den": 4, "shaded": 2}],
+    ],
+    "prereq": [
+        [{"k": "bundles", "tens": 7, "ones": 0}, {"k": "pvchart", "digits": 70}],
+        [{"k": "numberline", "from": 0, "to": 60, "step": 10, "labels": "all"}, {"k": "hundred", "multiples": 10}, {"k": "countingstick", "step": 10, "from": 0}],
+        [{"k": "bundles", "tens": 1, "ones": 0}, {"k": "pvchart", "digits": 10}],
+    ],
+    "ido": [
+        [{"k": "numberline", "from": 0, "to": 30, "step": 10, "labels": "all", "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"]]}, {"k": "countingstick", "step": 10, "ask": [3]}, {"k": "equalgroups", "groups": 3, "each": 10, "item": "eggs"}],
+        [{"k": "bundles", "tens": 16, "ones": 0}, {"k": "countingstick", "step": 10}, {"k": "multchart", "col": 10}],
+        [{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"], [40, 50, "+10"], [50, 60, "+10"], [60, 70, "+10"], [70, 80, "+10"], [80, 90, "+10"], [90, 100, "+10"]]}, {"k": "hundred", "multiples": 10}, {"k": "countingstick", "step": 10}],
+    ],
+    "wedo": [
+        [{"k": "numberline", "from": 50, "to": 120, "step": 10, "labels": "all"}, {"k": "hundred", "multiples": 10}, {"k": "countingstick", "step": 10, "from": 50}],
+        [{"k": "numberline", "from": 90, "to": 150, "step": 10, "labels": "all"}, {"k": "hundred", "multiples": 10}, {"k": "countingstick", "step": 10, "from": 90}],
+        [{"k": "bundles", "tens": 18, "ones": 0}, {"k": "countingstick", "step": 10}, {"k": "multchart", "col": 10}],
+        [{"k": "numberline", "from": 0, "to": 40, "step": 10, "labels": "all", "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"]]}, {"k": "bundles", "tens": 4, "ones": 0}, {"k": "countingstick", "step": 10, "ask": [4]}],
+    ],
+    "youdo": [
+        [{"k": "numberline", "from": 200, "to": 260, "step": 10, "labels": "all"}, {"k": "hundred", "multiples": 10}, {"k": "countingstick", "step": 10, "from": 200}],
+        [{"k": "coins", "coins": [10, 10, 10, 10, 10, 10]}, {"k": "numberline", "from": 10, "to": 60, "step": 5, "labels": [10, 20, 30, 40, 50, 60], "jumps": [[10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"], [40, 50, "+10"], [50, 60, "+10"]]}],
+        [{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"], [40, 50, "+10"], [50, 60, "+10"], [60, 70, "+10"], [70, 80, "+10"], [80, 90, "+10"], [90, 100, "+10"]]}, {"k": "hundred", "multiples": 10}, {"k": "countingstick", "step": 10}],
+        [{"k": "bundles", "tens": 27, "ones": 0}, {"k": "countingstick", "step": 10}, {"k": "multchart", "col": 10}],
+        [{"k": "numberline", "from": 300, "to": 400, "step": 10, "labels": "all"}, {"k": "hundred", "multiples": 10}, {"k": "countingstick", "step": 10, "from": 300}],
+        [{"k": "bundles", "tens": 42, "ones": 0}, {"k": "countingstick", "step": 10}, {"k": "multchart", "col": 10}],
+        [{"k": "bundles", "tens": 23, "ones": 0}, {"k": "countingstick", "step": 10}, {"k": "multchart", "col": 10}],
+        [{"k": "numberline", "from": 0, "to": 120, "step": 10, "labels": "all"}, {"k": "countingstick", "step": 10, "from": 0}, {"k": "multchart", "col": 10}],
+    ],
+    "exit": [
+        [{"k": "bundles", "tens": 24, "ones": 0}, {"k": "countingstick", "step": 10}, {"k": "multchart", "col": 10}],
+        [{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"], [40, 50, "+10"], [50, 60, "+10"], [60, 70, "+10"], [70, 80, "+10"], [80, 90, "+10"], [90, 100, "+10"]]}, {"k": "hundred", "multiples": 10}, {"k": "countingstick", "step": 10}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ([{"k": "base10", "a": 63, "b": 20, "op": "+"}, {"k": "bundles", "tens": 6, "ones": 3}], {"k": "numberline", "from": 60, "to": 90, "step": 1, "jumps": [[63, 73, "+10"], [73, 83, "+10"]]}),
+        ({"k": "equalgroups", "groups": 6, "each": 2, "total": 12}, {"k": "array", "rows": 6, "cols": 2}),
+        ({"k": "shapes2d", "shape": "octagon", "show": ["vertices"]}, {"k": "dots"}),
+        ({"k": "clock", "time": "7:30"}, {"k": "fractioncircles", "den": 4, "shaded": 2}),
+    ],
+    "prereq": [
+        ({"k": "bundles", "tens": 7, "ones": 0}, {"k": "bundles", "tens": 7, "ones": 0}),
+        ({"k": "numberline", "from": 0, "to": 50, "step": 10, "labels": "all"}, {"k": "hundred", "multiples": 10}),
+        ({"k": "bundles", "tens": 1, "ones": 0}, {"k": "bundles", "tens": 1, "ones": 0}),
+    ],
+    "ido": [
+        ({"k": "equalgroups", "groups": 3, "each": 10, "item": "eggs"}, {"k": "multchart", "col": 10}),
+        ({"k": "bundles", "tens": 16, "ones": 0}, {"k": "multchart", "col": 10}),
+        ({"k": "hundred", "multiples": 10, "shade": [30, 90]}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"], [40, 50, "+10"], [50, 60, "+10"], [60, 70, "+10"], [70, 80, "+10"], [80, 90, "+10"], [90, 100, "+10"]]}),
+    ],
+    "wedo": [
+        ({"k": "numberline", "from": 50, "to": 110, "step": 10, "labels": "all"}, {"k": "hundred", "multiples": 10}),
+        ({"k": "numberline", "from": 90, "to": 150, "step": 10, "labels": "all"}, {"k": "hundred", "multiples": 10}),
+        ({"k": "bundles", "tens": 18, "ones": 0}, {"k": "multchart", "col": 10}),
+        ({"k": "bundles", "tens": 4, "ones": 0}, {"k": "equalgroups", "groups": 4, "each": 10, "item": "pencils"}),
+    ],
+    "youdo": [
+        ({"k": "numberline", "from": 200, "to": 260, "step": 10, "labels": "all"}, {"k": "hundred", "multiples": 10}),
+        ({"k": "coins", "coins": [10, 10, 10, 10, 10, 10]}, {"k": "numberline", "from": 10, "to": 60, "step": 5, "labels": [10, 20, 30, 40, 50, 60], "jumps": [[10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"], [40, 50, "+10"], [50, 60, "+10"]]}),
+        ({"k": "hundred", "multiples": 10, "shade": [50, 120]}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"], [40, 50, "+10"], [50, 60, "+10"], [60, 70, "+10"], [70, 80, "+10"], [80, 90, "+10"], [90, 100, "+10"]]}),
+        ({"k": "bundles", "tens": 27, "ones": 0}, {"k": "multchart", "col": 10}),
+        ({"k": "numberline", "from": 300, "to": 400, "step": 10, "labels": "all"}, {"k": "hundred", "multiples": 10}),
+        ({"k": "bundles", "tens": 42, "ones": 0}, {"k": "multchart", "col": 10}),
+        ({"k": "bundles", "tens": 23, "ones": 0}, {"k": "multchart", "col": 10}),
+        ({"k": "coins", "coins": [10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10]}, {"k": "numberline", "from": 0, "to": 120, "step": 10, "labels": "all"}),
+    ],
+    "exit": [
+        ({"k": "bundles", "tens": 24, "ones": 0}, {"k": "multchart", "col": 10}),
+        ({"k": "hundred", "multiples": 10, "shade": [70]}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"], [40, 50, "+10"], [50, 60, "+10"], [60, 70, "+10"], [70, 80, "+10"], [80, 90, "+10"], [90, 100, "+10"]]}),
+    ],
+})

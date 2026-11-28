@@ -393,3 +393,76 @@ _add_support(L, {
     "exit": [_pw(45, 32, 13, "“Whole take away a part gives the other part.”", steps=["Build 45.", "Take away 32: 13. Put it back.", "Take away 13: 32."]),
              _pw(50, 22, 28, "“22 and 28 make 50, so Lee is right.”", steps=["Build 22 and 28.", "Join them: 50.", "50 is the whole: correct."])],
 })
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The part-whole model (fact family) first, then the bar model, then the number line.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 10, "count2": 4}, {"k": "numberline", "from": 6, "to": 14, "step": 1, "jumps": [[14, 10, "−4"], [10, 8, "−2"]]}, {"k": "partwhole", "whole": 14, "parts": [6, "?"], "answer": 8}],
+        [{"k": "numberline", "from": 60, "to": 100, "step": 10, "jumps": [[64, 70, "+6"], [70, 100, "+30"]]}, {"k": "hundred", "shade": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64]}, {"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [64, "?"]}],
+        [{"k": "pvchart", "digits": 407}, {"k": "base10", "a": 407, "op": "show"}, {"k": "arrowcards", "n": 407, "split": True}],
+        [{"k": "coins", "coins": [25, 25, 10]}, {"k": "numberline", "from": 25, "to": 60, "step": 5, "labels": [25, 50, 60], "jumps": [[25, 50, "+25"], [50, 60, "+10"]]}],
+    ],
+    "prereq": [
+        [{"k": "partwhole", "whole": 53, "parts": [50, 3]}, {"k": "barmodel", "mode": "partwhole", "whole": 53, "parts": [50, 3]}, {"k": "factfamily", "whole": 53, "parts": [50, 3]}],
+        [{"k": "partwhole", "whole": 13, "parts": [5, 8]}, {"k": "barmodel", "mode": "partwhole", "whole": 13, "parts": [5, 8]}, {"k": "factfamily", "whole": 13, "parts": [5, 8]}],
+        [{"k": "numberline", "from": 40, "to": 60, "jumps": [[45, 55, "+10"], [55, 45, "−10"]]}, {"k": "bundles", "tens": 4, "ones": 5}],
+    ],
+    "ido": [
+        [{"k": "partwhole", "whole": 13, "parts": [5, 8]}, {"k": "barmodel", "mode": "partwhole", "whole": 13, "parts": [5, 8]}, {"k": "factfamily", "whole": 13, "parts": [5, 8]}],
+        [{"k": "partwhole", "whole": 82, "parts": [39, 43]}, {"k": "barmodel", "mode": "partwhole", "whole": 82, "parts": [39, 43]}, {"k": "factfamily", "whole": 82, "parts": [39, 43]}],
+    ],
+    "wedo": [
+        [{"k": "partwhole", "whole": 58, "parts": [33, 25]}, {"k": "barmodel", "mode": "partwhole", "whole": 58, "parts": [33, 25]}, {"k": "factfamily", "whole": 58, "parts": [33, 25]}],
+        [{"k": "partwhole", "whole": 110, "parts": [75, 35]}, {"k": "barmodel", "mode": "partwhole", "whole": 110, "parts": [75, 35]}, {"k": "numberline", "from": 70, "to": 110, "step": 5, "jumps": [[75, 100, "+25"]]}],
+    ],
+    "youdo": [
+        [{"k": "partwhole", "whole": 17, "parts": [9, 8]}, {"k": "barmodel", "mode": "partwhole", "whole": 17, "parts": [9, 8]}, {"k": "factfamily", "whole": 17, "parts": [9, 8]}],
+        [{"k": "numberline", "from": 20, "to": 40, "jumps": [[26, 36, "+10"], [36, 26, "−10"]]}, {"k": "bundles", "tens": 2, "ones": 6}],
+        [{"k": "partwhole", "whole": 85, "parts": [32, 53]}, {"k": "barmodel", "mode": "partwhole", "whole": 85, "parts": [32, 53]}, {"k": "factfamily", "whole": 85, "parts": [32, 53]}],
+        [{"k": "partwhole", "whole": 75, "parts": [24, 51]}, {"k": "barmodel", "mode": "partwhole", "whole": 75, "parts": [24, 51]}, {"k": "factfamily", "whole": 75, "parts": [24, 51]}],
+        [{"k": "partwhole", "whole": 56, "parts": [23, 33]}, {"k": "barmodel", "mode": "partwhole", "whole": 56, "parts": [23, 33]}, {"k": "factfamily", "whole": 56, "parts": [23, 33]}],
+        [{"k": "partwhole", "whole": 84, "parts": [46, 38]}, {"k": "barmodel", "mode": "partwhole", "whole": 84, "parts": [46, 38]}, {"k": "factfamily", "whole": 84, "parts": [46, 38]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [35, 25, 30]}, {"k": "barbuilder", "story": "Kim's book has 90 pages. Kim reads 35 pages, then 25 pages. How many pages are left? Check your answer.", "target": {"mode": "partwhole", "whole": 90, "parts": [35, 25, 30]}}],
+    ],
+    "exit": [
+        [{"k": "partwhole", "whole": 45, "parts": [32, 13]}, {"k": "barmodel", "mode": "partwhole", "whole": 45, "parts": [32, 13]}, {"k": "factfamily", "whole": 45, "parts": [32, 13]}],
+        [{"k": "partwhole", "whole": 50, "parts": [22, 28]}, {"k": "barmodel", "mode": "partwhole", "whole": 50, "parts": [22, 28]}, {"k": "factfamily", "whole": 50, "parts": [22, 28]}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 10, "count2": 4}, {"k": "numberline", "from": 6, "to": 14, "step": 1, "jumps": [[14, 10, "−4"], [10, 8, "−2"]]}),
+        ([{"k": "base10", "a": 64, "b": 36, "op": "+"}, {"k": "bundles", "tens": 6, "ones": 4}], {"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [64, "?"]}),
+        ([{"k": "base10", "a": 407, "op": "show"}, {"k": "pvchart", "digits": 407}], {"k": "pvchart", "digits": 407}),
+        ({"k": "coins", "coins": [25, 25, 10]}, {"k": "numberline", "from": 25, "to": 60, "step": 5, "labels": [25, 50, 60], "jumps": [[25, 50, "+25"], [50, 60, "+10"]]}),
+    ],
+    "prereq": [
+        ({"k": "barmodel", "mode": "partwhole", "whole": 53, "parts": [50, 3]}, {"k": "partwhole", "whole": 53, "parts": [50, 3]}),
+        ([{"k": "partmat", "whole": 13, "parts": [5, 8], "start": "whole"}, {"k": "partwhole", "whole": 13, "parts": [5, 8]}], {"k": "barmodel", "mode": "partwhole", "whole": 13, "parts": [5, 8]}),
+        ({"k": "bundles", "tens": 4, "ones": 5}, {"k": "numberline", "from": 40, "to": 60, "jumps": [[45, 55, "+10"], [55, 45, "−10"]]}),
+    ],
+    "ido": [
+        ([{"k": "partmat", "whole": 13, "parts": [5, 8], "start": "whole"}, {"k": "partwhole", "whole": 13, "parts": [5, 8]}], {"k": "barmodel", "mode": "partwhole", "whole": 13, "parts": [5, 8]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 82, "parts": [39, 43]}, {"k": "partwhole", "whole": 82, "parts": [39, 43]}),
+    ],
+    "wedo": [
+        ({"k": "barmodel", "mode": "partwhole", "whole": 58, "parts": [33, 25]}, {"k": "partwhole", "whole": 58, "parts": [33, 25]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [75, "?"]}, {"k": "numberline", "from": 70, "to": 110, "step": 5, "jumps": [[75, 100, "+25"]]}),
+    ],
+    "youdo": [
+        ([{"k": "partmat", "whole": 17, "parts": [9, 8], "start": "whole"}, {"k": "partwhole", "whole": 17, "parts": [9, 8]}], {"k": "barmodel", "mode": "partwhole", "whole": 17, "parts": [9, 8]}),
+        ({"k": "bundles", "tens": 2, "ones": 6}, {"k": "numberline", "from": 20, "to": 40, "jumps": [[26, 36, "+10"], [36, 26, "−10"]]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 85, "parts": [32, 53]}, {"k": "partwhole", "whole": 85, "parts": [32, 53]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 75, "parts": [24, 51]}, {"k": "partwhole", "whole": 75, "parts": [24, 51]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 56, "parts": [23, 33]}, {"k": "partwhole", "whole": 56, "parts": [23, 33]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 84, "parts": [46, 38]}, {"k": "partwhole", "whole": 84, "parts": [46, 38]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [35, 25, "?"]}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [35, 25, "?"]}),
+    ],
+    "exit": [
+        ({"k": "barmodel", "mode": "partwhole", "whole": 45, "parts": [32, 13]}, {"k": "partwhole", "whole": 45, "parts": [32, 13]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 50, "parts": [22, 28]}, {"k": "partwhole", "whole": 50, "parts": [22, 28]}),
+    ],
+})

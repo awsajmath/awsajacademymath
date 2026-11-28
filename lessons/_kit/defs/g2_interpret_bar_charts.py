@@ -273,3 +273,80 @@ L["warm4_guides"] = [
          support=dict(concrete=["Make 45 and 38 with base 10.", "Join the cubes: 13. Swap 10 cubes for 1 rod.", "Count: 83."], visual=["Draw a number line from 45.", "Jump 30, then 5, then 3."],
                       say="“Tens first. Then make the next ten.”", tools=[{"k": "numberline", "from": 40, "to": 90, "step": 5, "labels": "all", "jumps": [[45, 75, "+30"], [75, 80, "+5"], [80, 83, "+3"]]}])),
 ]
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The bar graph first, then a bar model to compare, then the scale as a number line.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "equalgroups", "groups": 3, "each": 5}, {"k": "array", "rows": 3, "cols": 5, "showTotal": True}, {"k": "numberline", "from": 0, "to": 15, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"]]}],
+        [{"k": "tally", "n": 8}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": [0, 5, 10], "jumps": [[0, 5, "+5"], [5, 8, "+3"]]}, {"k": "tenframe", "count": 8, "frames": 2}],
+        [{"k": "numberline", "from": 30, "to": 60, "step": 2, "labels": "all"}, {"k": "base10", "a": 60, "b": 24, "op": "-"}, {"k": "hundred", "multiples": 2}],
+        [{"k": "column", "op": "+", "a": 45, "b": 38}, {"k": "numberline", "from": 40, "to": 90, "step": 5, "labels": "all", "jumps": [[45, 75, "+30"], [75, 80, "+5"], [80, 83, "+3"]]}, {"k": "base10", "a": 45, "b": 38, "op": "+"}],
+    ],
+    "prereq": [
+        [{"k": "numberline", "from": 0, "to": 60, "step": 10, "labels": "all"}, {"k": "hundred", "multiples": 10}],
+        [{"k": "numberline", "from": 0, "to": 60, "step": 10, "labels": "all"}, {"k": "bundles", "tens": 5, "ones": 0}],
+        [{"k": "tally", "n": 7}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": [0, 5, 10], "jumps": [[0, 5, "+5"], [5, 7, "+2"]]}, {"k": "counters", "n": 7}],
+    ],
+    "ido": [
+        [{"k": "barchart", "cats": ["apple", "banana", "grapes", "orange"], "vals": [8, 6, 4, 3], "step": 1, "max": 10, "title": "Our favorite fruit", "axis": "children"}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all"}, {"k": "tally", "cats": ["apple", "banana", "grapes", "orange"], "counts": [8, 6, 4, 3]}],
+        [{"k": "barchart", "cats": ["apple", "banana", "grapes", "orange"], "vals": [8, 6, 4, 3], "step": 1, "max": 10, "title": "Our favorite fruit", "axis": "children"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "apple", "value": 8}, {"label": "grapes", "value": 4}], "diff": "?", "unit": "children"}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all"}],
+    ],
+    "wedo": [
+        [{"k": "barchart", "cats": ["Mon", "Tue", "Wed", "Thu"], "vals": [40, 30, 50, 45], "step": 10, "max": 60, "title": "After-school club", "axis": "children"}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "labels": "all"}, {"k": "tally", "cats": ["Mon", "Tue", "Wed", "Thu"], "counts": [40, 30, 50, 45]}],
+        [{"k": "barchart", "cats": ["Mon", "Tue", "Wed", "Thu"], "vals": [40, 30, 50, 45], "step": 10, "max": 60, "title": "After-school club", "axis": "children"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Wednesday", "value": 50}, {"label": "Tuesday", "value": 30}], "diff": "?", "unit": "children"}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "labels": "all"}],
+        [{"k": "barchart", "cats": ["soccer", "basketball", "swimming", "running"], "vals": [8, 4, 6, 7], "step": 2, "max": 10, "title": "Our favorite sport", "xlabel": "children"}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all"}, {"k": "tally", "cats": ["soccer", "basketball", "swimming", "running"], "counts": [8, 4, 6, 7]}],
+    ],
+    "youdo": [
+        [{"k": "barchart", "cats": ["cat", "dog", "fish", "bird"], "vals": [5, 7, 3, 2], "step": 1, "max": 8, "title": "Our pets", "axis": "children"}, {"k": "numberline", "from": 0, "to": 8, "step": 1, "labels": "all"}, {"k": "tally", "cats": ["cat", "dog", "fish", "bird"], "counts": [5, 7, 3, 2]}],
+        [{"k": "barchart", "cats": ["cat", "dog", "fish", "bird"], "vals": [5, 7, 3, 2], "step": 1, "max": 8, "title": "Our pets", "axis": "children"}, {"k": "numberline", "from": 0, "to": 8, "step": 1, "labels": "all"}, {"k": "tally", "cats": ["cat", "dog", "fish", "bird"], "counts": [5, 7, 3, 2]}],
+        [{"k": "barchart", "cats": ["cat", "dog", "fish", "bird"], "vals": [5, 7, 3, 2], "step": 1, "max": 8, "title": "Our pets", "axis": "children"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "cat", "value": 5}, {"label": "fish", "value": 3}], "diff": "?", "unit": "children"}, {"k": "numberline", "from": 0, "to": 8, "step": 1, "labels": "all"}],
+        [{"k": "barchart", "cats": ["Ali", "Sara", "Omar", "Mona"], "vals": [6, 10, 9, 4], "step": 2, "max": 12, "title": "Books we read", "axis": "books"}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all"}, {"k": "tally", "cats": ["Ali", "Sara", "Omar", "Mona"], "counts": [6, 10, 9, 4]}],
+        [{"k": "barchart", "cats": ["Ali", "Sara", "Omar", "Mona"], "vals": [6, 10, 9, 4], "step": 2, "max": 12, "title": "Books we read", "axis": "books"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Sara", "value": 10}, {"label": "Mona", "value": 4}], "diff": "?", "unit": "books"}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all"}],
+        [{"k": "barchart", "cats": ["Ali", "Sara", "Omar", "Mona"], "vals": [6, 10, 9, 4], "step": 2, "max": 12, "title": "Books we read", "axis": "books"}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all"}, {"k": "tally", "cats": ["Ali", "Sara", "Omar", "Mona"], "counts": [6, 10, 9, 4]}],
+        [{"k": "barchart", "cats": ["Mon", "Tue", "Wed", "Thu"], "vals": [40, 30, 50, 45], "step": 10, "max": 60, "title": "After-school club", "axis": "children"}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "labels": "all"}, {"k": "tally", "cats": ["Mon", "Tue", "Wed", "Thu"], "counts": [40, 30, 50, 45]}],
+        [{"k": "barchart", "cats": ["apple", "banana", "grapes", "orange"], "vals": [8, 6, 4, 3], "step": 1, "max": 10, "title": "Our favorite fruit", "axis": "children"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [8, 6, 4, 3], "unit": "children", "answer": 21}, {"k": "numberline", "from": 0, "to": 25, "step": 1, "labels": "all"}],
+    ],
+    "exit": [
+        [{"k": "barchart", "cats": ["Sam", "Ali", "Teddy"], "vals": [70, 45, 40], "step": 10, "max": 80, "title": "Points in a game", "axis": "points"}, {"k": "numberline", "from": 0, "to": 55, "step": 10, "labels": "all"}, {"k": "tally", "cats": ["Sam", "Ali", "Teddy"], "counts": [70, 45, 40]}],
+        [{"k": "barchart", "cats": ["Sam", "Ali", "Teddy"], "vals": [70, 45, 40], "step": 10, "max": 80, "title": "Points in a game", "axis": "points"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Sam", "value": 70}, {"label": "Teddy", "value": 40}], "diff": "?", "unit": "points"}, {"k": "tally", "cats": ["Sam", "Ali", "Teddy"], "counts": [70, 45, 40]}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "equalgroups", "groups": 3, "each": 5}, {"k": "numberline", "from": 0, "to": 15, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"]]}),
+        ({"k": "tally", "n": 8, "hide": True}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": [0, 5, 10], "jumps": [[0, 5, "+5"], [5, 8, "+3"]]}),
+        ([{"k": "base10", "a": 60, "b": 24, "op": "-"}, {"k": "bundles", "tens": 6, "ones": 0}], {"k": "numberline", "from": 30, "to": 60, "step": 2, "labels": "all"}),
+        ([{"k": "base10", "a": 45, "b": 38, "op": "+"}, {"k": "bundles", "tens": 4, "ones": 5}], {"k": "numberline", "from": 40, "to": 90, "step": 5, "labels": "all", "jumps": [[45, 75, "+30"], [75, 80, "+5"], [80, 83, "+3"]]}),
+    ],
+    "prereq": [
+        ({"k": "numberline", "from": 0, "to": 60, "step": 10, "labels": "all"}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "labels": "all"}),
+        ({"k": "bundles", "tens": 5, "ones": 0}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "labels": "all"}),
+        ({"k": "tally", "n": 7}, {"k": "counters", "n": 7}),
+    ],
+    "ido": [
+        ({"k": "barchart", "cats": ["apple", "banana", "grapes", "orange"], "vals": [8, 6, 4, 3], "step": 1, "max": 10, "title": "Our favorite fruit", "axis": "children"}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all"}),
+        ({"k": "barchart", "cats": ["apple", "banana", "grapes", "orange"], "vals": [8, 6, 4, 3], "step": 1, "max": 10, "title": "Our favorite fruit", "axis": "children"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "apple", "value": 8}, {"label": "grapes", "value": 4}], "diff": "?", "unit": "children"}),
+    ],
+    "wedo": [
+        ({"k": "barchart", "cats": ["Mon", "Tue", "Wed", "Thu"], "vals": [40, 30, 50, 45], "step": 10, "max": 60, "title": "After-school club", "axis": "children"}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "labels": "all"}),
+        ({"k": "barchart", "cats": ["Mon", "Tue", "Wed", "Thu"], "vals": [40, 30, 50, 45], "step": 10, "max": 60, "title": "After-school club", "axis": "children"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Wednesday", "value": 50}, {"label": "Tuesday", "value": 30}], "diff": "?", "unit": "children"}),
+        ({"k": "barchart", "cats": ["soccer", "basketball", "swimming", "running"], "vals": [8, 4, 6, 7], "step": 2, "max": 10, "title": "Our favorite sport", "xlabel": "children"}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all"}),
+    ],
+    "youdo": [
+        ({"k": "barchart", "cats": ["cat", "dog", "fish", "bird"], "vals": [5, 7, 3, 2], "step": 1, "max": 8, "title": "Our pets", "axis": "children"}, {"k": "numberline", "from": 0, "to": 8, "step": 1, "labels": "all"}),
+        ({"k": "barchart", "cats": ["cat", "dog", "fish", "bird"], "vals": [5, 7, 3, 2], "step": 1, "max": 8, "title": "Our pets", "axis": "children"}, {"k": "numberline", "from": 0, "to": 8, "step": 1, "labels": "all"}),
+        ({"k": "barchart", "cats": ["cat", "dog", "fish", "bird"], "vals": [5, 7, 3, 2], "step": 1, "max": 8, "title": "Our pets", "axis": "children"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "cat", "value": 5}, {"label": "fish", "value": 3}], "diff": "?", "unit": "children"}),
+        ({"k": "barchart", "cats": ["Ali", "Sara", "Omar", "Mona"], "vals": [6, 10, 9, 4], "step": 2, "max": 12, "title": "Books we read", "axis": "books"}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all"}),
+        ({"k": "barchart", "cats": ["Ali", "Sara", "Omar", "Mona"], "vals": [6, 10, 9, 4], "step": 2, "max": 12, "title": "Books we read", "axis": "books"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Sara", "value": 10}, {"label": "Mona", "value": 4}], "diff": "?", "unit": "books"}),
+        ({"k": "barchart", "cats": ["Ali", "Sara", "Omar", "Mona"], "vals": [6, 10, 9, 4], "step": 2, "max": 12, "title": "Books we read", "axis": "books"}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all"}),
+        ({"k": "barchart", "cats": ["Mon", "Tue", "Wed", "Thu"], "vals": [40, 30, 50, 45], "step": 10, "max": 60, "title": "After-school club", "axis": "children"}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "labels": "all"}),
+        ({"k": "barchart", "cats": ["apple", "banana", "grapes", "orange"], "vals": [8, 6, 4, 3], "step": 1, "max": 10, "title": "Our favorite fruit", "axis": "children"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [8, 6, 4, 3], "unit": "children", "answer": 21}),
+    ],
+    "exit": [
+        ({"k": "barchart", "cats": ["Sam", "Ali", "Teddy"], "vals": [70, 45, 40], "step": 10, "max": 80, "title": "Points in a game", "axis": "points"}, {"k": "numberline", "from": 0, "to": 55, "step": 10, "labels": "all"}),
+        ({"k": "barchart", "cats": ["Sam", "Ali", "Teddy"], "vals": [70, 45, 40], "step": 10, "max": 80, "title": "Points in a game", "axis": "points"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Sam", "value": 70}, {"label": "Teddy", "value": 40}], "diff": "?", "unit": "points"}),
+    ],
+})
