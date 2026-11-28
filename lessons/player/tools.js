@@ -1204,5 +1204,7 @@
     if (me) ['tk/multchart.js', 'tk/array.js', 'tk/equalgroups.js', 'tk/shapes2d.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
     // wave 2: the early-years, money and time tools (tk/w2.js: shared helpers and styles for these tools)
     if (me) ['tk/w2.js', 'tk/counters.js', 'tk/numbertrack.js', 'tk/grid.js', 'tk/coins.js', 'tk/clock.js', 'tk/cube.js', 'tk/objects.js', 'tk/dotcards.js', 'tk/hundred.js', 'tk/compare.js', 'tk/fingers.js', 'tk/calendar.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
+    // wave 4: the data, rule and classroom tools (tk/w4.js: shared helpers and styles for these tools)
+    if (me) ['tk/w4.js', 'tk/dice.js', 'tk/position.js', 'tk/tally.js', 'tk/lineplot.js', 'tk/ruletable.js', 'tk/functionmachine.js', 'tk/factorpairs.js', 'tk/sorter.js', 'tk/barchart.js', 'tk/turns.js', 'tk/volume.js', 'tk/timer.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
   }
 })();
