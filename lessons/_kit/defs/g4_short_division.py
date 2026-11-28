@@ -420,3 +420,84 @@ L["warm4_guides"] = [
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]):   # render_site.py reads each warm-up box's note from warm4[i]["guide"]
     _w["guide"] = _g
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 8, "row": 7, "hit": [7, 8]}, {"k": "array", "rows": 7, "cols": 8, "split": 5, "showTotal": True}, {"k": "countingstick", "step": 8}],
+        [{"k": "pvchart", "digits": "4,682", "cols": ["Th", "H", "T", "O"]}, {"k": "arrowcards", "n": 4682, "split": True}, {"k": "numberline", "from": 4000, "to": 5000, "step": 100, "labels": "ends", "marks": [4682]}],
+        [{"k": "equalgroups", "groups": 6, "each": 40, "total": 240}, {"k": "barmodel", "mode": "equal", "groups": 6, "each": 40, "total": 240}, {"k": "column", "op": "x", "a": "6", "b": "40"}],
+        [{"k": "coins", "coins": [0.5, 0.25, 0.25, 0.1], "grade": "Grade 4"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": ["QR 0.50", "QR 0.25", "QR 0.25", "QR 0.10"]}, {"k": "numberline", "from": 0, "to": 2, "step": 0.1, "decimals": 2}],
+    ],
+    "prereq": [
+        [{"k": "equalgroups", "groups": 3, "each": 8, "total": 24}, {"k": "pvchart", "digits": "24"}, {"k": "column", "op": "÷", "a": "24", "b": "3", "layout": "short"}],
+        [{"k": "pvchart", "digits": 100, "cols": ["H", "T", "O"]}, {"k": "arrowcards", "n": 100, "split": True}, {"k": "numberline", "from": 100, "to": 200, "step": 10, "labels": "ends", "marks": [100]}],
+        [{"k": "pvchart", "digits": 93, "cols": ["T", "O"]}, {"k": "column", "op": "÷", "a": 93, "b": 3, "layout": "short"}, {"k": "areamodel", "mode": "divide", "area": 93, "b": 3, "a": "?", "answer": 31}],
+    ],
+    "ido": [
+        [{"k": "pvchart", "digits": 69, "cols": ["T", "O"]}, {"k": "column", "op": "÷", "a": 69, "b": 3, "layout": "short"}, {"k": "areamodel", "mode": "divide", "area": 69, "b": 3, "a": "?", "answer": 23}],
+        [{"k": "pvchart", "digits": 742}, {"k": "column", "op": "÷", "a": 742, "b": 2, "layout": "short"}, {"k": "areamodel", "mode": "divide", "area": 742, "b": 2, "a": "?", "answer": 371}],
+        [{"k": "pvchart", "digits": 624}, {"k": "column", "op": "÷", "a": 624, "b": 6, "layout": "short"}, {"k": "areamodel", "mode": "divide", "area": 624, "b": 6, "a": "?", "answer": 104}],
+    ],
+    "wedo": [
+        [{"k": "pvchart", "digits": 963}, {"k": "column", "op": "÷", "a": 963, "b": 3, "layout": "short"}, {"k": "areamodel", "mode": "divide", "area": 963, "b": 3, "a": "?", "answer": 321}],
+        [{"k": "pvchart", "digits": 756}, {"k": "column", "op": "÷", "a": 756, "b": 6, "layout": "short"}, {"k": "areamodel", "mode": "divide", "area": 756, "b": 6, "a": "?", "answer": 126}],
+        [{"k": "pvchart", "digits": 296}, {"k": "column", "op": "÷", "a": 296, "b": 4, "layout": "short"}, {"k": "areamodel", "mode": "divide", "area": 296, "b": 4, "a": "?", "answer": 74}],
+        [{"k": "column", "op": "÷", "a": 952, "b": 4, "layout": "short"}, {"k": "pvchart", "digits": "952"}, {"k": "areamodel", "mode": "divide", "area": 952, "b": 4, "a": "?", "answer": 238}],
+    ],
+    "youdo": [
+        [{"k": "pvchart", "digits": 648}, {"k": "column", "op": "÷", "a": 648, "b": 2, "layout": "short"}, {"k": "areamodel", "mode": "divide", "area": 648, "b": 2, "a": "?", "answer": 324}],
+        [{"k": "pvchart", "digits": 78, "cols": ["T", "O"]}, {"k": "column", "op": "÷", "a": 78, "b": 3, "layout": "short"}, {"k": "areamodel", "mode": "divide", "area": 78, "b": 3, "a": "?", "answer": 26}],
+        [{"k": "pvchart", "digits": 484}, {"k": "column", "op": "÷", "a": 484, "b": 4, "layout": "short"}, {"k": "areamodel", "mode": "divide", "area": 484, "b": 4, "a": "?", "answer": 121}],
+        [{"k": "pvchart", "digits": 672}, {"k": "column", "op": "÷", "a": 672, "b": 4, "layout": "short"}, {"k": "areamodel", "mode": "divide", "area": 672, "b": 4, "a": "?", "answer": 168}],
+        [{"k": "pvchart", "digits": 927}, {"k": "column", "op": "÷", "a": 927, "b": 9, "layout": "short"}, {"k": "areamodel", "mode": "divide", "area": 927, "b": 9, "a": "?", "answer": 103}],
+        [{"k": "column", "op": "÷", "a": 624, "b": 6, "layout": "short"}, {"k": "pvchart", "digits": "624"}, {"k": "areamodel", "mode": "divide", "area": 624, "b": 6, "a": "?", "answer": 104}],
+        [{"k": "pvchart", "digits": 618}, {"k": "column", "op": "÷", "a": 618, "b": 3, "layout": "short"}, {"k": "areamodel", "mode": "divide", "area": 618, "b": 3, "a": "?", "answer": 206}],
+        [{"k": "barmodel", "mode": "share", "total": 145, "groups": 5, "each": "?", "answer": 29}, {"k": "pvchart", "digits": "145"}, {"k": "column", "op": "÷", "a": 145, "b": 5, "layout": "short"}],
+    ],
+    "exit": [
+        [{"k": "barmodel", "mode": "share", "total": 236, "groups": 4, "each": "?", "answer": 59}, {"k": "pvchart", "digits": "236"}, {"k": "column", "op": "÷", "a": 236, "b": 4, "layout": "short"}],
+        [{"k": "pvchart", "digits": 552}, {"k": "column", "op": "÷", "a": 552, "b": 6, "layout": "short"}, {"k": "areamodel", "mode": "divide", "area": 552, "b": 6, "a": "?", "answer": 92}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 7, "cols": 8, "split": 5, "showTotal": True}, {"k": "array", "rows": 7, "cols": 8, "split": 5, "showTotal": True}),
+        ({"k": "pvchart", "digits": "4,682", "cols": ["Th", "H", "T", "O"]}, {"k": "pvchart", "digits": "4,682", "cols": ["Th", "H", "T", "O"]}),
+        ({"k": "equalgroups", "groups": 6, "each": 40, "total": 240}, {"k": "pvchart", "digits": 240, "cols": ["H", "T", "O"]}),
+        ({"k": "coins", "coins": [0.5, 0.25, 0.25, 0.1], "price": "QR 1.10", "grade": "Grade 4"}, {"k": "coins", "coins": [0.5, 0.25, 0.25, 0.1], "grade": "Grade 4"}),
+    ],
+    "prereq": [
+        ([{"k": "sharemat", "total": 24, "groups": 3, "mode": "share", "answer": 8}, {"k": "equalgroups", "groups": 3, "each": 8, "total": 24}], {"k": "array", "rows": 3, "cols": 8, "showTotal": True}),
+        ({"k": "pvchart", "digits": 100, "cols": ["H", "T", "O"]}, {"k": "pvchart", "digits": 100, "cols": ["H", "T", "O"]}),
+        ({"k": "barmodel", "mode": "share", "total": 93, "groups": 3, "each": "?", "answer": 31}, {"k": "barmodel", "mode": "share", "total": 93, "groups": 3, "each": "?", "answer": 31}),
+    ],
+    "ido": [
+        ({"k": "barmodel", "mode": "share", "total": 69, "groups": 3, "each": "?", "answer": 23}, {"k": "pvchart", "digits": 69, "cols": ["T", "O"]}),
+        ({"k": "barmodel", "mode": "share", "total": 742, "groups": 2, "each": "?", "answer": 371}, {"k": "barmodel", "mode": "share", "total": 742, "groups": 2, "each": "?", "answer": 371}),
+        ({"k": "barmodel", "mode": "share", "total": 624, "groups": 6, "each": "?", "answer": 104}, {"k": "pvchart", "digits": 624}),
+    ],
+    "wedo": [
+        ({"k": "barmodel", "mode": "share", "total": 963, "groups": 3, "each": "?", "answer": 321}, {"k": "column", "op": "÷", "a": 963, "b": 3, "layout": "short"}),
+        ({"k": "barmodel", "mode": "share", "total": 756, "groups": 6, "each": "?", "answer": 126}, {"k": "barmodel", "mode": "share", "total": 756, "groups": 6, "each": "?", "answer": 126}),
+        ({"k": "barmodel", "mode": "share", "total": 296, "groups": 4, "each": "?", "answer": 74}, {"k": "barmodel", "mode": "share", "total": 296, "groups": 4, "each": "?", "answer": 74}),
+        ({"k": "equalgroups", "groups": 4, "each": 210, "total": 840}, {"k": "equalgroups", "groups": 4, "each": 210, "total": 840}),
+    ],
+    "youdo": [
+        ({"k": "barmodel", "mode": "share", "total": 648, "groups": 2, "each": "?", "answer": 324}, {"k": "barmodel", "mode": "share", "total": 648, "groups": 2, "each": "?", "answer": 324}),
+        ({"k": "barmodel", "mode": "share", "total": 78, "groups": 3, "each": "?", "answer": 26}, {"k": "barmodel", "mode": "share", "total": 78, "groups": 3, "each": "?", "answer": 26}),
+        ({"k": "barmodel", "mode": "share", "total": 484, "groups": 4, "each": "?", "answer": 121}, {"k": "barmodel", "mode": "share", "total": 484, "groups": 4, "each": "?", "answer": 121}),
+        ({"k": "pvchart", "digits": 672}, {"k": "barmodel", "mode": "share", "total": 672, "groups": 4, "each": "?", "answer": 168}),
+        ({"k": "barmodel", "mode": "share", "total": 927, "groups": 9, "each": "?", "answer": 103}, {"k": "pvchart", "digits": 927}),
+        ({"k": "barmodel", "mode": "share", "total": 624, "groups": 6, "each": "?", "answer": 104}, {"k": "column", "op": "÷", "a": 624, "b": 6, "layout": "short"}),
+        ({"k": "barmodel", "mode": "share", "total": 618, "groups": 3, "each": "?", "answer": 206}, {"k": "barmodel", "mode": "share", "total": 618, "groups": 3, "each": "?", "answer": 206}),
+        ({"k": "barmodel", "mode": "share", "total": 145, "groups": 5, "each": "?", "answer": 29}, {"k": "barmodel", "mode": "share", "total": 145, "groups": 5, "each": "?", "answer": 29}),
+    ],
+    "exit": [
+        ({"k": "barmodel", "mode": "share", "total": 236, "groups": 4, "each": "?", "answer": 59}, {"k": "barmodel", "mode": "share", "total": 236, "groups": 4, "each": "?", "answer": 59}),
+        ({"k": "barmodel", "mode": "share", "total": 552, "groups": 6, "each": "?", "answer": 92}, {"k": "pvchart", "digits": 552}),
+    ],
+})
+# ---- end best tools ----

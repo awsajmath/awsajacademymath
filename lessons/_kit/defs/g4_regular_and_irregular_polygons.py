@@ -291,3 +291,84 @@ L["warm4_guides"] = [
                  "“Closer to 4,700.”", [{"k": "numberline", "from": 4600, "to": 4700, "step": 10, "labels": "ends", "marks": [4650, 4672]}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 8, "hit": [9, 8]}, {"k": "array", "rows": 8, "cols": 9, "showTotal": True}, {"k": "countingstick", "step": 8}],
+        [{"k": "clock", "time": "3:00", "to": "4:00"}, {"k": "timeline", "start": "3:00", "end": "4:00", "ticks": 5}],
+        [{"k": "fractionlines", "dens": [2, 4, 3], "marks": ["1/2", "2/4"]}, {"k": "fractionstrips", "dens": [1, 2, 3, 4], "line": "1/2"}, {"k": "fractionbar", "den": 2, "shaded": 1}],
+        [{"k": "numberline", "from": 4600, "to": 4700, "step": 10, "labels": "ends", "marks": [4650, 4672]}, {"k": "pvchart", "digits": 4650}],
+    ],
+    "prereq": [
+        [{"k": "shapes2d", "shapes": ["circle"]}, {"k": "geoboard", "size": 5}],
+        [{"k": "shapes2d", "shapes": ["hexagon"]}, {"k": "geoboard", "size": 5}],
+        [{"k": "angle", "deg": 60}, {"k": "protractor", "deg": 60}],
+    ],
+    "ido": [
+        [{"k": "shapes2d", "shapes": ["square", "rectangle"]}, {"k": "geoboard", "size": 5}],
+        [{"k": "shapes2d", "shapes": ["rhombus"]}, {"k": "geoboard", "size": 5}, {"k": "angle", "deg": 60}],
+        [{"k": "shapes2d", "shapes": ["regular pentagon"]}, {"k": "geoboard", "size": 5}, {"k": "angle", "deg": 108}],
+    ],
+    "wedo": [
+        [{"k": "shapes2d", "shapes": ["trapezoid", "regular pentagon", "equilateral triangle", "parallelogram"]}, {"k": "geoboard", "size": 5}],
+        [{"k": "shapes2d", "shapes": ["regular hexagon", {"name": "hexagon", "regular": False}, "equilateral triangle", "rectangle"]}, {"k": "geoboard", "size": 5}],
+        [{"k": "shapes2d", "shapes": ["equilateral triangle", "isosceles triangle", "scalene triangle"]}, {"k": "geoboard", "size": 5}],
+        [{"k": "patternblocks", "set": "blocks", "pieces": ["square", "triangle"]}, {"k": "angle", "deg": 150}, {"k": "protractor", "deg": 150}],
+    ],
+    "youdo": [
+        [{"k": "shapes2d", "shapes": ["regular hexagon"]}, {"k": "geoboard", "size": 5}],
+        [{"k": "shapes2d", "shapes": ["rectangle"]}, {"k": "geoboard", "size": 5}],
+        [{"k": "shapes2d", "shapes": ["rhombus", "rectangle", "square"]}, {"k": "geoboard", "size": 5}],
+        [{"k": "shapes2d", "shapes": ["square", "rhombus", "regular octagon"]}, {"k": "geoboard", "size": 5}],
+        [{"k": "shapes2d", "shapes": [{"name": "pentagon", "regular": False}]}, {"k": "geoboard", "size": 5}],
+        [{"k": "shapes2d", "shapes": ["regular octagon"]}, {"k": "geoboard", "size": 5}, {"k": "barmodel", "mode": "equal", "groups": 8, "each": 4, "total": "?", "unit": "cm", "answer": 32}],
+        [{"k": "grid", "cols": 10, "rows": 6}, {"k": "array", "rows": 6, "cols": 10, "showTotal": True}, {"k": "areatiles", "cols": 10, "rows": 6}],
+        [{"k": "patternblocks", "set": "blocks", "pieces": ["blue rhombus"]}, {"k": "geoboard", "size": 5}, {"k": "shapes2d", "shapes": ["rhombus"], "show": ["sides", "angles"]}],
+    ],
+    "exit": [
+        [{"k": "shapes2d", "shapes": ["regular hexagon", "rhombus"]}, {"k": "geoboard", "size": 5}],
+        [{"k": "shapes2d", "shapes": [{"name": "pentagon", "regular": False}]}, {"k": "geoboard", "size": 5}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 8, "cols": 9, "split": 4, "showTotal": True}, {"k": "array", "rows": 8, "cols": 9, "split": 4, "showTotal": True}),
+        ({"k": "clock", "time": "3:00", "to": "4:00"}, {"k": "clock", "time": "3:00", "to": "4:00"}),
+        ([{"k": "fractionstrips", "dens": [1, 2, 3, 4], "line": "1/2"}, {"k": "fractionbar", "den": 2, "shaded": 1}], {"k": "fractionbar", "den": 2, "shaded": 1}),
+        ({"k": "pvchart", "digits": 4650}, {"k": "numberline", "from": 4600, "to": 4700, "step": 10, "labels": "ends", "marks": [4650, 4672]}),
+    ],
+    "prereq": [
+        ({"k": "shapes2d", "shapes": ["circle", "square"]}, {"k": "shapes2d", "shapes": ["circle", "square"]}),
+        ({"k": "shapes2d", "shapes": ["hexagon"], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["hexagon"], "show": ["sides", "angles"]}),
+        ({"k": "angle", "deg": 60}, {"k": "angle", "deg": 60}),
+    ],
+    "ido": [
+        ({"k": "shapes2d", "shapes": ["square", "rectangle"], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["square", "rectangle"], "show": ["sides", "angles"]}),
+        ({"k": "shapes2d", "shapes": ["rhombus"], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["rhombus"], "show": ["sides", "angles"]}),
+        ([{"k": "symmetry", "shape": "regular pentagon", "line": "vertical"}, {"k": "shapes2d", "shapes": ["regular pentagon"]}], {"k": "shapes2d", "shapes": ["regular pentagon"], "show": ["sides", "angles"]}),
+    ],
+    "wedo": [
+        ({"k": "shapes2d", "shapes": ["trapezoid", "regular pentagon", "equilateral triangle", "parallelogram"], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["trapezoid", "regular pentagon", "equilateral triangle", "parallelogram"], "show": ["sides", "angles"]}),
+        ({"k": "shapes2d", "shapes": ["regular hexagon", {"name": "hexagon", "regular": False}, "equilateral triangle", "rectangle"], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["regular hexagon", {"name": "hexagon", "regular": False}, "equilateral triangle", "rectangle"], "show": ["sides", "angles"]}),
+        ({"k": "shapes2d", "shapes": ["equilateral triangle", "isosceles triangle", {"name": "triangle", "regular": False}], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["equilateral triangle", "isosceles triangle", {"name": "triangle", "regular": False}], "show": ["sides", "angles"]}),
+        ({"k": "patternblocks", "set": "blocks", "pieces": ["square", "triangle"]}, {"k": "protractor", "deg": 150}),
+    ],
+    "youdo": [
+        ({"k": "shapes2d", "shapes": ["regular hexagon"], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["regular hexagon"], "show": ["sides", "angles"]}),
+        ({"k": "shapes2d", "shapes": ["rectangle"], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["rectangle"], "show": ["sides", "angles"]}),
+        ({"k": "shapes2d", "shapes": ["rhombus", "rectangle", "square"], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["rhombus", "rectangle", "square"], "show": ["sides", "angles"]}),
+        ({"k": "shapes2d", "shapes": ["square", "rhombus", "regular octagon", {"name": "pentagon", "regular": False}], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["square", "rhombus", "regular octagon", {"name": "pentagon", "regular": False}], "show": ["sides", "angles"]}),
+        ({"k": "shapes2d", "shapes": [{"name": "pentagon", "regular": False}], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": [{"name": "pentagon", "regular": False}]}),
+        ({"k": "shapes2d", "shapes": ["regular octagon"], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["regular octagon"], "show": ["sides", "angles"]}),
+        ({"k": "grid", "cols": 10, "rows": 6}, {"k": "grid", "cols": 10, "rows": 6}),
+        ({"k": "patternblocks", "set": "blocks", "pieces": ["blue rhombus"]}, {"k": "shapes2d", "shapes": ["rhombus"], "show": ["sides", "angles"]}),
+    ],
+    "exit": [
+        ({"k": "shapes2d", "shapes": ["square", "rhombus"], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["square", "rhombus"], "show": ["sides", "angles"]}),
+        ({"k": "shapes2d", "shapes": [{"name": "pentagon", "regular": False}], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": [{"name": "pentagon", "regular": False}]}),
+    ],
+})
+# ---- end best tools ----
