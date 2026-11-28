@@ -677,7 +677,8 @@
    "addition-subtraction": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs",
    "multiplication-division-operations": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs",
    "fractions-decimals-percentages": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs",
-   "geometry": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs"
+   "geometry": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs",
+   "statistics-data": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs"
   },
   "about": "Strand tests (placement), one per strand, Forms A (pre) and B (post), PK4 to Grade 5, 3 items per grade. Built by lessons/_kit/render_strand_test.py from lessons/_kit/tests/strand_items.json.",
   "generated": "2026-11-28",
@@ -794,6 +795,25 @@
      "images": "strand-geometry/img/",
      "image_count": 42,
      "items": "strand-geometry/items.json"
+    }
+   },
+   {
+    "slug": "statistics-data",
+    "strand": "Statistics and Data",
+    "files": {
+     "A": "strand-statistics-data/A.pdf",
+     "A_key": "strand-statistics-data/A-key.pdf",
+     "A_html": "strand-statistics-data/A.html",
+     "A_key_html": "strand-statistics-data/A-key.html",
+     "A_pages": 8,
+     "B": "strand-statistics-data/B.pdf",
+     "B_key": "strand-statistics-data/B-key.pdf",
+     "B_html": "strand-statistics-data/B.html",
+     "B_key_html": "strand-statistics-data/B-key.html",
+     "B_pages": 8,
+     "images": "strand-statistics-data/img/",
+     "image_count": 42,
+     "items": "strand-statistics-data/items.json"
     }
    }
   ]
