@@ -1,0 +1,371 @@
+"""Prerequisite chains for every small step (HANDOFF_STREAMS section 3).
+
+    python3 lessons/_kit/strands/build_prereq.py      # writes prereq.json and prereq_review.md; exit 1 if a check fails
+
+Edges ("requires", direct prerequisites only):
+  wrm-order     the step before it in the same Sheet unit (calendar week, then WRM step number): read from the pacing
+  cross-grade   the best match in the grade below, among the units the Strand Map gives that strand and grade
+                (borrowed cells included). Scored on shared CCSS codes, same domain and standard number one grade down,
+                title words, and unit_map.json comes_from (unit level). The step choice is inferred, so every
+                cross-grade edge is listed in prereq_review.md. HAND (below) overrides the choice; hand-checked edges
+                are marked so.
+"chain" is computed, never hand-edited: for each lower grade of the strand, the nearest step (fewest edges) reachable
+through "requires", preferring steps of that strand and grade's Strand Map units. A grade whose Strand Map units have no
+published step yet gets {"grade", "step": null, "to_build": "<unit ids>"} and is listed under "To build".
+Checks (exit 1): no cycles; every chain reaches PK (the lowest grade of every strand on the Strand Map); every chain step
+is a published step or a to-build entry.
+"""
+import json, os, re, sys
+from collections import Counter, defaultdict, deque
+import strandlib as S
+import coverage_check as CC
+
+STOP = set('a an and the of to by in on with from up for using use find any numbers number objects more less within'.split())
+SYN = {'division': 'divide', 'dividing': 'divide', 'multiplication': 'multiply', 'multiplying': 'multiply', 'times': 'multiply',
+       'subtraction': 'subtract', 'subtracting': 'subtract', 'addition': 'add', 'adding': 'add', 'sharing': 'share',
+       'grouping': 'group', 'groups': 'group', 'fractions': 'fraction', 'decimals': 'decimal', 'percentages': 'percent',
+       'percentage': 'percent', 'multiples': 'multiple', 'factors': 'factor', 'doubling': 'double', 'doubles': 'double',
+       'halving': 'half', 'halves': 'half', 'shapes': 'shape', 'lengths': 'length', 'tables': 'table', 'arrays': 'array'}
+# Pilot strand Multiplication, Division, Operations: every cross-grade edge hand-checked (28 Nov). Values are real slugs.
+# topic classes: a lower step in the same class as the step scores 2 more (keeps money with money, time with time ...)
+CLASSES = {
+    'money': 'money coin coins note notes riyal riyals dirham dirhams dollar dollars cent cents pence pound pounds change price',
+    'time': 'time clock minute minutes hour hours day days week weeks month months year o clock past quarter am pm 24 timetable timetables second seconds before after morning',
+    'length': 'length lengths height heights long longer short tall taller cm metre metres m km inch inches feet foot yard ruler perimeter distance',
+    'mass': 'mass heavy heavier light lighter kg gram grams kilogram weigh weight balance',
+    'capacity': 'capacity volume litre litres ml millilitre full empty jug cup',
+    'area': 'area square squares rectilinear cover',
+    'angle': 'angle angles turn turns degree degrees protractor right acute obtuse',
+    'fraction': 'fraction fractions half halves quarter quarters third thirds whole part parts equal unequal numerator denominator share sharing',
+    'decimal': 'decimal decimals tenth tenths hundredth hundredths thousandth thousandths percent percentage percentages',
+    'data': 'data tally chart charts table tables pictogram pictograms bar graph graphs plot mean sort categories',
+    'shape': 'shape shapes 2d 3d 2 d 3 d triangle triangles circle square rectangle polygon polygons cube cuboid sphere cone cylinder pyramid prism sides vertices faces symmetry quadrilateral quadrilaterals',
+    'position': 'position direction left right above below forward turn coordinates coordinate grid translation map maps',
+    'pattern': 'pattern patterns rule rules sequence sequences repeating',
+}
+CLASSW = {k: set(v.split()) for k, v in CLASSES.items()}
+
+
+def classes(t):
+    w = set(re.findall(r'[a-z0-9]+', S.norm(t)))
+    return {k for k, v in CLASSW.items() if w & v}
+
+
+HAND = {
+    # K (K.OA.3) <- PK (PK.CC.8)
+    'k-count-in-10s': ['pk-grouping'],
+    'k-make-doubles': ['pk-play-with-and-build-doubles'],
+    # G1 (G1.OA.2) <- K
+    'g1-doubling-and-halving': ['k-make-doubles'],
+    # G2 (G2.OA.1, G2.OA.2) <- G1. The G1 equal-groups lessons are enrichment, so counting in steps and doubling carry the rung.
+    'g2-solve-one-step-word-problems-using-bar-models': ['g1-solve-one-step-word-problems-within-20-using-bar-models'],
+    'g2-solve-two-step-word-problems-identifying-both-operations': ['g1-solve-one-step-word-problems-within-20-using-bar-models'],
+    'g2-multiples-of-10': ['g1-count-in-2s-5s-and-10s'],
+    'g2-multiplication-equal-groups': ['g1-doubling-and-halving'],
+    'g2-use-arrays': ['g1-count-in-2s-5s-and-10s'],
+    'g2-multiples-of-2': ['g1-count-in-2s-5s-and-10s'],
+    'g2-multiples-of-5-and-10': ['g1-count-in-2s-5s-and-10s'],
+    'g2-multiply-by-3': ['g1-count-in-3s'],
+    'g2-the-3-times-table': ['g1-count-in-3s'],
+    'g2-multiply-by-4': ['g1-doubling-and-halving'],
+    'g2-the-4-times-table': ['g1-doubling-and-halving'],
+    'g2-odd-and-even-numbers': ['g1-count-in-2s-5s-and-10s'],
+    'g2-reasoning-about-multiplication': ['g1-doubling-and-halving'],
+    'g2-doubling-and-halving': ['g1-doubling-and-halving'],
+    # G3 (G3.OA.1, G3.OA.2) <- G2
+    'g3-multiples-of-3': ['g2-the-3-times-table'],
+    'g3-multiply-and-divide-by-6': ['g2-the-3-times-table'],
+    'g3-6-times-table-and-division-facts': ['g2-the-3-times-table'],
+    'g3-multiply-and-divide-by-9': ['g2-the-3-times-table'],
+    'g3-9-times-table-and-division-facts': ['g2-the-3-times-table'],
+    'g3-the-3-6-and-9-times-tables': ['g2-the-3-times-table'],
+    'g3-multiply-and-divide-by-7': ['g2-reasoning-about-multiplication'],
+    'g3-7-times-table-and-division-facts': ['g2-reasoning-about-multiplication'],
+    'g3-11-times-table-and-division-facts': ['g2-multiples-of-10'],
+    'g3-12-times-table-and-division-facts': ['g2-the-4-times-table'],
+    'g3-multiply-by-1-and-0': ['g2-multiplication-equal-groups'],
+    'g3-divide-a-number-by-1-and-itself': ['g2-reasoning-about-multiplication'],
+    'g3-find-the-rule-in-an-input-output-table': ['g2-reasoning-about-multiplication'],
+    'g3-patterns-on-the-multiplication-table': ['g2-odd-and-even-numbers'],
+    'g3-properties-of-multiplication-commutative-identity-and-distributive': ['g2-reasoning-about-multiplication'],
+    'g3-multiply-three-numbers': ['g2-reasoning-about-multiplication'],
+    'g3-two-step-word-problems-with-the-four-operations': ['g2-solve-two-step-word-problems-identifying-both-operations'],
+    'g3-factor-pairs': ['g2-use-arrays'],
+    'g3-use-factor-pairs': ['g2-use-arrays'],
+    'g3-correspondence-problems': ['g2-multiplication-equal-groups'],
+    'g3-efficient-multiplication': ['g2-reasoning-about-multiplication'],
+    'g3-multiply-by-10': ['g2-multiples-of-10'],
+    'g3-related-facts-multiplication-and-division': ['g2-reasoning-about-multiplication'],
+    'g3-divide-a-2-digit-number-by-a-1-digit-number-1': ['g2-multiplication-equal-groups'],
+    # G4 (G4.OA.1, G4.NBT.3) <- G3. G3 has no written multiplication step (CCSS starts it at 4.NBT.B.5).
+    'g4-multiply-by-10-100-and-1000': ['g3-multiply-by-10'],
+    'g4-divide-by-10-100-and-1000': ['g3-multiply-by-10'],
+    'g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number': ['g3-properties-of-multiplication-commutative-identity-and-distributive'],
+    'g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model': ['g3-properties-of-multiplication-commutative-identity-and-distributive'],
+    'g4-multiply-a-2-digit-number-by-a-2-digit-number': ['g3-multiply-by-10'],
+    'g4-short-division': ['g3-divide-a-2-digit-number-by-a-1-digit-number-1'],
+    'g4-divide-a-4-digit-number-by-a-1-digit-number': ['g3-divide-a-2-digit-number-by-a-1-digit-number-1'],
+    'g4-divide-with-remainders': ['g3-divide-a-2-digit-number-by-a-1-digit-number-1'],
+    'g4-efficient-division': ['g3-divide-a-2-digit-number-by-a-1-digit-number-1'],
+    'g4-multiples': ['g3-multiples-of-3'],
+    'g4-common-multiples': ['g3-multiples-of-3'],
+    'g4-factors': ['g3-factor-pairs'],
+    'g4-common-factors': ['g3-use-factor-pairs'],
+    'g4-prime-numbers': ['g3-use-factor-pairs'],
+    'g4-extend-growing-shape-patterns': ['g3-find-the-rule-in-an-input-output-table'],
+    'g4-find-emergent-features-e-g-units-digit-cycle': ['g3-patterns-on-the-multiplication-table'],
+    'g4-follow-a-given-rule-to-extend-a-number-pattern': ['g3-find-the-rule-in-an-input-output-table'],
+    'g4-multiples-of-10-100-and-1000': ['g3-multiply-by-10'],
+    'g4-multiplicative-comparison-times-as-many': ['g3-correspondence-problems'],
+    'g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier': ['g3-correspondence-problems'],
+    'g4-solve-problems-with-multiplication': ['g3-two-step-word-problems-with-the-four-operations'],
+    'g4-multi-step-word-problems-divide-and-interpret-the-remainder': ['g3-two-step-word-problems-with-the-four-operations'],
+    'g4-solve-problems-with-multiplication-and-division': ['g3-two-step-word-problems-with-the-four-operations'],
+    # G5 (G5.NBT.2 Four Operations, G5.OA.1-3) <- G4. Two edges leave the strand (marked "other strand" in the review).
+    'g5-add-and-subtract-integers': ['g4-add-whole-numbers-with-more-than-four-digits', 'g4-subtract-whole-numbers-with-more-than-four-digits'],
+    'g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number': ['g4-multiply-a-2-digit-number-by-a-2-digit-number'],
+    'g5-solve-problems-with-multiplication': ['g4-solve-problems-with-multiplication'],
+    'g5-short-division': ['g4-short-division'],
+    'g5-division-using-factors': ['g4-factors'],
+    'g5-introduction-to-long-division': ['g4-divide-a-4-digit-number-by-a-1-digit-number'],
+    'g5-long-division-with-remainders': ['g4-divide-with-remainders'],
+    'g5-solve-problems-with-division': ['g4-multi-step-word-problems-divide-and-interpret-the-remainder'],
+    'g5-reason-from-known-facts': ['g4-solve-problems-with-multiplication-and-division'],
+    'g5-multiply-by-10-100-and-1000': ['g4-multiply-by-10-100-and-1000'],
+    'g5-divide-by-10-100-and-1000': ['g4-divide-by-10-100-and-1000'],
+    'g5-common-factors': ['g4-common-factors'],
+    'g5-common-multiples': ['g4-common-multiples'],
+    'g5-factors': ['g4-factors'],
+    'g5-mental-calculations-and-estimation': ['g4-round-to-check-answers'],
+    'g5-rules-of-divisibility': ['g4-multiples'],
+    'g5-primes-to-100': ['g4-prime-numbers'],
+    'g5-solve-multi-step-problems': ['g4-solve-problems-with-multiplication-and-division'],
+    'g5-order-of-operations': ['g4-solve-problems-with-multiplication-and-division'],
+    'g5-evaluate-expressions-with-parentheses-brackets-and-braces': ['g4-solve-problems-with-multiplication-and-division'],
+    'g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words': ['g4-multiplicative-comparison-times-as-many'],
+    'g5-1-step-function-machines': ['g4-follow-a-given-rule-to-extend-a-number-pattern'],
+    'g5-2-step-function-machines': ['g4-follow-a-given-rule-to-extend-a-number-pattern'],
+    'g5-form-ordered-pairs-from-corresponding-terms': ['g4-follow-a-given-rule-to-extend-a-number-pattern'],
+    'g5-generate-two-sequences-using-two-different-rules': ['g4-follow-a-given-rule-to-extend-a-number-pattern'],
+    'g5-add-or-multiply': ['g4-multiplicative-comparison-times-as-many'],
+    'g5-consolidation-of-arithmetic': ['g4-solve-problems-with-multiplication-and-division'],
+    'g5-end-of-year-investigation-projects': ['g4-solve-problems-with-multiplication-and-division'],
+    'g5-problem-solving-across-strands': ['g4-multi-step-word-problems-divide-and-interpret-the-remainder'],
+    'g5-reasoning-tasks': ['g4-solve-problems-with-multiplication-and-division'],
+}
+
+
+def words(t):
+    out = set()
+    for w in re.findall(r'[a-z0-9]+', S.norm(t)):
+        w = SYN.get(w, w)
+        if w.endswith('s') and len(w) > 4 and w not in ('less', 'plus', 'minus'): w = w[:-1]
+        if w not in STOP: out.add(w)
+    return out
+
+
+def code_parts(c):
+    m = re.match(r'^(K|\d)\.([A-Z]+)\.([A-D?])\.(\d+)', c)
+    return m.groups() if m else None
+
+
+def score(x, y, comes):
+    """How well lower-grade step y fits as the direct prerequisite of x."""
+    sx = {S.std_of(c) for c in x['ccss']}; sy = {S.std_of(c) for c in y['ccss']}
+    s = min(4.0, 2.0 * len(sx & sy))
+    s += 2.0 * bool(classes(x['title']) & classes(y['title']))
+    px = [code_parts(c) for c in sx if code_parts(c)]; py = [code_parts(c) for c in sy if code_parts(c)]
+    s += 1.0 * any(a[1] == b[1] for a in px for b in py)                                    # same domain
+    s += 1.5 * any(a[1] == b[1] and a[2] == b[2] and a[3] == b[3] for a in px for b in py)  # same cluster and number
+    wx, wy = words(x['title']), words(y['title'])
+    s += 4.0 * len(wx & wy) / max(1, len(wx | wy))                                        # title words (Jaccard)
+    s += 1.0 * (y['unit'] in comes)
+    return s
+
+
+def main():
+    steps = CC.analyse()[3]
+    for r in steps.values():
+        if not r['strand']: r['strand'] = CC.proposed_strand(r, CC.ccss()[1]) or r.get('proposed_strand')
+    # fill missing proposed strands the same way coverage_check does (block siblings)
+    for r in steps.values():
+        if not r['strand'] and r['block']:
+            v = Counter(x['strand'] for x in steps.values() if x['block'] == r['block'] and x['grade'] == r['grade'] and x['strand'])
+            r['strand'] = v.most_common(1)[0][0] if v else None
+    U = {u['unit']: u for u in S.units()['units']}
+    cells = {(c['strand'], c['grade']): c for c in S.jload(os.path.join(S.HERE, 'strand_map.json'))['cells']}
+    UM = {x['id']: x for x in S.unit_map()['units']}
+    comes = defaultdict(set)
+    for x in UM.values():
+        for y in x.get('comes_from') or []: comes[x.get('test_with') or x['id']].add(y)
+    order = {}
+    for r in steps.values():
+        order[r['slug']] = (min(r['weeks']) if r['weeks'] else 99, r['block'] or ('', '', 0), r['wstep'] or 0, r['slug'])
+    # pools: published steps of the Strand Map units for (strand, grade); no-unit steps are not chain targets
+    pool = {}
+    for (sn, g), c in cells.items():
+        pool[(sn, g)] = sorted([r for r in steps.values() if r['unit'] in c['units']], key=lambda r: order[r['slug']])
+    req = defaultdict(list)     # slug -> [(prereq slug, kind, note)]
+    # 1. WRM order inside a unit (no-unit steps: inside their WRM block)
+    groups = defaultdict(list)
+    for r in steps.values():
+        groups[r['unit'] or ('block', r['grade'], r['block'])].append(r)
+    for k, rs in groups.items():
+        rs.sort(key=lambda r: order[r['slug']])
+        for a, b in zip(rs, rs[1:]):
+            req[b['slug']].append((a['slug'], 'wrm-order', f'previous step in {k if isinstance(k, str) else "its WRM block"}'))
+    # 2. cross-grade
+    inferred = []
+    for r in steps.values():
+        gi = S.GN[r['grade']]
+        if gi == 0 or not r['strand']: continue
+        P = []
+        for below in reversed(S.GRADES[:gi]):       # the grade below; skip down past a cell with no published step
+            P = pool.get((r['strand'], below)) or []
+            if P: break
+        if r['slug'] in HAND:
+            for t in HAND[r['slug']]:
+                req[r['slug']].append((t, 'cross-grade', 'hand-checked'))
+                inferred.append((r, steps[t], None, 'hand-checked' + ('; other strand' if steps[t]['strand'] != r['strand'] else '')))
+            continue
+        if not P: continue
+        cf = comes.get(r['unit'], set())
+        best = max(P, key=lambda y: (score(r, y, cf), order[y['slug']]))
+        sc, flag = score(r, best, cf), ''
+        if sc < 2:      # weak match in the strand's own units: try every step of that grade, 1.5 penalty for leaving the strand
+            allg = [y for y in steps.values() if y['grade'] == best['grade'] and y['unit'] and y['strand'] != r['strand']]
+            alt = max(allg, key=lambda y: (score(r, y, cf), order[y['slug']]), default=None)
+            if alt and score(r, alt, cf) - 1.5 > sc: best, sc, flag = alt, score(r, alt, cf) - 1.5, 'other strand'
+        req[r['slug']].append((best['slug'], 'cross-grade', f'score {sc:.1f}'))
+        inferred.append((r, best, sc, ('weak match' if sc < 2 else flag)))
+    # graph checks
+    G = {s: [p for p, _, _ in req.get(s, [])] for s in steps}
+    bad = [p for s in G for p in G[s] if p not in steps]
+    state, cyc = {}, []
+    def dfs(u, path):
+        state[u] = 1
+        for v in G.get(u, []):
+            if state.get(v) == 1: cyc.append(path + [v])
+            elif not state.get(v): dfs(v, path + [v])
+        state[u] = 2
+    sys.setrecursionlimit(10000)
+    for s in G:
+        if not state.get(s): dfs(s, [s])
+    # chains
+    out, to_build, fail, bridges = [], {}, [], []
+    badhand = [k for k, v in HAND.items() if k not in steps or any(t not in steps for t in v)]
+    for r in sorted(steps.values(), key=lambda r: (S.GN[r['grade']], r['strand'] or '', order[r['slug']])):
+        def bfs(src, d0, dist):
+            q = deque([src]); dist.setdefault(src, d0)
+            while q:
+                u = q.popleft()
+                for v in G.get(u, []):
+                    if v not in dist: dist[v] = dist[u] + 1; q.append(v)
+        dist = {}; bfs(r['slug'], 0, dist)
+        chain = []
+        for g in reversed(S.GRADES[:S.GN[r['grade']]]):
+            pu = set(cells.get((r['strand'], g), {}).get('units', []))
+            reach = [s for s in dist if steps[s]['grade'] == g]
+            inpool = [s for s in reach if steps[s]['unit'] in pu]
+            pick = min(inpool or reach, key=lambda s: (dist[s], order[s]), default=None)
+            if not pool.get((r['strand'], g)): pick = None      # the cell has no published step: to build, never another strand
+            if pick: chain.append({'grade': g, 'step': pick})
+            elif pool.get((r['strand'], g)) and r['grade'] != g:
+                # the edges left the strand and skip this grade: bridge to the best step of the strand's units here
+                pick = max(pool[(r['strand'], g)], key=lambda y: (score(r, y, set()), order[y['slug']]))['slug']
+                chain.append({'grade': g, 'step': pick, 'bridge': True}); bridges.append((r['slug'], g, pick))
+                bfs(pick, max(dist.values()) + 1, dist)
+            else:
+                tb = ', '.join(sorted(pu)); to_build.setdefault(tb, (r['strand'], g)); chain.append({'grade': g, 'step': None, 'to_build': tb})
+        if r['grade'] != 'PK' and (not chain or chain[-1]['grade'] != 'PK' or any(c['step'] is None and 'to_build' not in c for c in chain)):
+            fail.append(r['slug'])
+        out.append({'step': r['slug'], 'title': r['title'], 'unit': r['unit'], 'strand': r['strand'], 'grade': r['grade'],
+                    'ccss': r['ccss'], 'requires': [p for p, _, _ in req.get(r['slug'], [])],
+                    'requires_kind': {p: k for p, k, _ in req.get(r['slug'], [])}, 'chain': chain})
+    json.dump({'about': 'Prerequisite chains, one entry per published small step (HANDOFF_STREAMS section 3). Built by build_prereq.py: '
+                        'do not hand-edit chain. requires = direct prerequisites; requires_kind says where each edge came from. '
+                        'A step with unit null is on no pacing (see coverage.md Leftovers); its strand is the proposed one.',
+               'count': len(out), 'to_build': [{'units': k, 'strand': v[0], 'grade': v[1]} for k, v in sorted(to_build.items())],
+               'steps': out}, open(os.path.join(S.HERE, 'prereq.json'), 'w'), indent=1, ensure_ascii=False)
+    review(out, steps, inferred, to_build, cells, pool, bridges)
+    print(f'prereq.json: {len(out)} steps; edges {sum(len(e["requires"]) for e in out)} '
+          f'({sum(1 for e in out for k in e["requires_kind"].values() if k == "cross-grade")} cross-grade); '
+          f'cycles {len(cyc)}; missing targets {len(bad)}; bad HAND entries {len(badhand)}; chains failing {len(fail)}; '
+          f'bridges {len(bridges)}; to build {len(to_build)}')
+    for b in badhand: print('  HAND entry not a published step:', b)
+    for f in fail[:20]: print('  chain fails:', f)
+    for c in cyc[:5]: print('  cycle:', ' -> '.join(c))
+    return 1 if (cyc or bad or fail or badhand) else 0
+
+
+def review(out, steps, inferred, to_build, cells, pool, bridges):
+    o = ['# Prerequisite edges for review', '',
+         'Built by `build_prereq.py`. Every edge below was inferred (chosen by the script or by hand), not read from a source. '
+         'The only edges read from a source are the "previous step in the same unit" edges (WRM order on the pacing calendar); '
+         'they are not listed. Please mark any edge you want changed; the fix goes into `HAND` in `build_prereq.py`.', '',
+         'Score: shared CCSS codes (2 each, up to 4), same topic class such as money, time or angles (2), same domain (1), '
+         'same cluster and standard number (1.5), title words (Jaccard, up to 4), '
+         'the lower unit is in the unit\'s `comes_from` in unit_map.json (1). Under 2 is a weak match.', '',
+         f'Pilot strand Multiplication, Division, Operations: hand-checked (see the notes at the top of its section). Other strands: '
+         'drafted by script and spot-checked (about 10 chains each).', '']
+    o += ['## To build', '', 'Strand Map cells with no published step yet. Chains show these as `to_build`:', '']
+    o += [f'- {v[0]} {v[1]}: {k}' for k, v in sorted(to_build.items(), key=lambda kv: (kv[1][0], S.GN[kv[1][1]]))] or ['- none']
+    o.append('')
+    o += ['## Chain bridges', '', 'A chain whose edges leave the strand and skip a grade takes the best step of the strand\'s units in that grade '
+          '(marked `"bridge": true` in prereq.json). Also inferred:', '']
+    o += [f'- {a} ({steps[a]["strand"]}): {g} {b}' for a, g, b in bridges] or ['- none']
+    o.append('')
+    by = defaultdict(list)
+    for r, y, sc, flag in inferred: by[r['strand']].append((r, y, sc, flag))
+    for sn in CC.STRAND_ORDER:
+        rows = sorted(by.get(sn, []), key=lambda t: (S.GN[t[0]['grade']], t[0]['unit'] or 'zz', t[0]['slug']))
+        o += [f'## {sn} ({len(rows)} edges, {sum(1 for t in rows if t[3] == "weak match")} weak)', '']
+        if sn in NOTES: o += NOTES[sn] + ['']
+        es = [e for e in out if e['strand'] == sn]
+        o += [f"Steps {len(es)}; chain length (grades below) average {sum(len(e['chain']) for e in es) / max(1, len(es)):.1f}; "
+              f"chains with a to-build rung {sum(1 for e in es if any('to_build' in c for c in e['chain']))}.", '']
+        o += ['| Grade | Step | Requires (grade below) | Score | Flag |', '|---|---|---|---|---|']
+        o += [f"| {r['grade']} | {r['slug']} | {y['slug']} | {'' if sc is None else f'{sc:.1f}'} | {flag} |" for r, y, sc, flag in rows]
+        o.append('')
+    open(os.path.join(S.HERE, 'prereq_review.md'), 'w', encoding='utf-8').write('\n'.join(o).replace('—', ',') + '\n')
+
+
+NOTES = {
+    'Multiplication, Division, Operations': [
+        'Hand check (pilot strand, every cross-grade edge read and set in `HAND`):',
+        '- The rungs below G2 are thin. G1 has one step on its Strand Map unit (G1.OA.2: Doubling and halving) and K has two '
+        '(K.OA.3: Count in 10s, Make doubles). The G1 equal-groups, sharing and grouping lessons exist but are enrichment, so they '
+        'are not chain steps. G2 counting-in-steps edges go to G1 Count in 2s, 5s and 10s and Count in 3s (Counting and Place Value).',
+        '- G3 has no written multiplication step (2-digit x 1-digit); CCSS starts it at 4.NBT.B.5, so the G4 multiplication steps '
+        'go back to G3 properties of multiplication (distributive) and Multiply by 10.',
+        '- G5 Add and subtract integers sits in Four Operations (G5.NBT.2) but is addition and subtraction; its edges go to the G4 '
+        'addition and subtraction steps, and its chain follows the Addition and Subtraction strand.',
+        '- G5.NBT.2 pilot chains (Four Operations) were read in full; each reaches PK through division (sharing, grouping) or '
+        'multiplication (doubles).',
+    ],
+    'Measurement': [
+        'Spot check (10 chains): length and perimeter chains are good. Weak where the grade below has no lesson of that kind: '
+        'G3 has no mass or capacity lessons (Sheet unit G2.MD.2 Mass and Capacity has no published step either), so G4 capacity and '
+        'conversion edges fall back to G3 money conversions. Some lessons carry next-grade codes (G3 money steps carry 4.MD.A.2), '
+        'which pulls G4 steps toward them.',
+    ],
+    'Fractions, Decimals and Percentages': [
+        'Spot check (10 chains): fraction chains are good from G5 to G1. K has no published fraction step (K.G.2 Fractions: to '
+        'build), so G1 fraction steps go straight to PK sharing (PK.CC.8, borrowed cell). The G3 and G4 decimals lessons that '
+        'are on no pacing (coverage.md Leftovers) have weak edges: G3 has no decimals unit.',
+    ],
+    'Statistics and Data': [
+        'Spot check (10 chains): good. Note: "Angles are additive" (4.MD.C.7) sits in the site\'s G4 Statistics unit (G4.MD.2); '
+        'it looks misfiled and probably belongs in G4 Shape (Geometry).',
+    ],
+    'Geometry': [
+        'Spot check (10 chains): shape chains are good. G4 and G5 angle steps go back to G3 Quadrilaterals, because G3 has no '
+        'angle lesson on its Strand Map unit.',
+    ],
+    'Counting and Place Value': ['Spot check (10 chains): good. Number line and rounding chains run G5 to PK.'],
+    'Addition and Subtraction': ['Spot check (10 chains): good. Written methods chain G4 to G1 by digits; problem-solving steps '
+                                 'chain through Inverse operations and Mixed addition and subtraction.'],
+}
+
+if __name__ == '__main__':
+    sys.exit(main())
