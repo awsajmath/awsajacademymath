@@ -5510,7 +5510,7 @@
    "path": "lessons/g4-fraction-of-an-amount/",
    "sheet": "lessons/g4-fraction-of-an-amount/sheet.pdf",
    "extra": "lessons/g4-fraction-of-an-amount/extra.pdf",
-   "slides": 20,
+   "slides": 21,
    "wrm": "WRM Year 5 · Spring Block 2 · Step 5",
    "ccss": "4.NF.B.4"
   },
@@ -5794,7 +5794,7 @@
    "path": "lessons/g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number/",
    "sheet": "lessons/g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number/sheet.pdf",
    "extra": "lessons/g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number/extra.pdf",
-   "slides": 21,
+   "slides": 20,
    "wrm": "WRM Year 5 · Spring Block 1 · Step 1",
    "ccss": "4.NBT.B.5"
   },
@@ -5816,7 +5816,7 @@
    "path": "lessons/g4-numbers-to-1000000/",
    "sheet": "lessons/g4-numbers-to-1000000/sheet.pdf",
    "extra": "lessons/g4-numbers-to-1000000/extra.pdf",
-   "slides": 18,
+   "slides": 16,
    "wrm": "WRM Year 5 · Autumn Block 1 · Step 4",
    "ccss": "4.NBT.A.2"
   },
@@ -5903,7 +5903,7 @@
    "path": "lessons/g4-percentages-as-fractions/",
    "sheet": "lessons/g4-percentages-as-fractions/sheet.pdf",
    "extra": "lessons/g4-percentages-as-fractions/extra.pdf",
-   "slides": 22,
+   "slides": 21,
    "wrm": "WRM Year 5 · Spring Block 3 · Step 13",
    "ccss": "4.NF.C.6, 6.RP.A.3"
   },
@@ -5969,7 +5969,7 @@
    "path": "lessons/g4-powers-of-10/",
    "sheet": "lessons/g4-powers-of-10/sheet.pdf",
    "extra": "lessons/g4-powers-of-10/extra.pdf",
-   "slides": 15,
+   "slides": 16,
    "wrm": "WRM Year 5 · Autumn Block 1 · Step 6",
    "ccss": "4.NBT.A.1, 5.NBT.A.2"
   },
@@ -6025,7 +6025,7 @@
    "path": "lessons/g4-read-and-interpret-timetables/",
    "sheet": "lessons/g4-read-and-interpret-timetables/sheet.pdf",
    "extra": "lessons/g4-read-and-interpret-timetables/extra.pdf",
-   "slides": 22,
+   "slides": 21,
    "wrm": "WRM Year 5 · Spring Block 5 · Step 5",
    "ccss": "4.MD.A.2"
   },
@@ -6127,7 +6127,7 @@
    "path": "lessons/g4-round-to-the-nearest-10-100-or-1000/",
    "sheet": "lessons/g4-round-to-the-nearest-10-100-or-1000/sheet.pdf",
    "extra": "lessons/g4-round-to-the-nearest-10-100-or-1000/extra.pdf",
-   "slides": 22,
+   "slides": 21,
    "wrm": "WRM Year 5 · Autumn Block 1 · Step 12",
    "ccss": "4.NBT.A.3"
   },
@@ -6149,7 +6149,7 @@
    "path": "lessons/g4-round-within-1000000/",
    "sheet": "lessons/g4-round-within-1000000/sheet.pdf",
    "extra": "lessons/g4-round-within-1000000/extra.pdf",
-   "slides": 22,
+   "slides": 20,
    "wrm": "WRM Year 5 · Autumn Block 1 · Step 14",
    "ccss": "4.NBT.A.3"
   },
@@ -6257,7 +6257,7 @@
    "path": "lessons/g4-subtract-from-a-mixed-number-breaking-the-whole/",
    "sheet": "lessons/g4-subtract-from-a-mixed-number-breaking-the-whole/sheet.pdf",
    "extra": "lessons/g4-subtract-from-a-mixed-number-breaking-the-whole/extra.pdf",
-   "slides": 22,
+   "slides": 21,
    "wrm": "WRM Year 5 · Autumn Block 4 · Step 16",
    "ccss": "4.NF.B.3"
   },
@@ -6268,7 +6268,7 @@
    "path": "lessons/g4-subtract-two-mixed-numbers/",
    "sheet": "lessons/g4-subtract-two-mixed-numbers/sheet.pdf",
    "extra": "lessons/g4-subtract-two-mixed-numbers/extra.pdf",
-   "slides": 23,
+   "slides": 21,
    "wrm": "WRM Year 5 · Autumn Block 4 · Step 17",
    "ccss": "4.NF.B.3"
   },

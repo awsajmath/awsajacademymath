@@ -5,6 +5,7 @@ Not a lesson (name starts with _). Big, simple, uncluttered pictures for 4-year-
 paper, the same scene as a model on a tray, road maps with landmarks in order, story maps, number rods, foil boats
 with marbles, ten frames to color. All drawings are our own."""
 import svg
+import pictures
 from defs._w07_k import _place, _size, _w
 from defs._pk_a import (pkpic, one, frame, side, stack, caption, numcard, numcards, line_of, track, drawbox,
                         INK, BLU, RED, YEL, GRN, PUR, ORG, K, _F)
@@ -157,10 +158,22 @@ LAND = {"house": _house, "school": _school, "shop": _shop, "tree": _tree, "palm"
 
 
 def draw(kind, cx, cy, s, col=None):
+    _p = pictures.draw(kind, cx, cy, s, col)        # a clearer picture from assets/pictures, if there is one
+    if _p:
+        return _p
     if kind == "gap":                        # a dashed box: draw something here
         return f'<rect x="{cx-s/2}" y="{cy-s/2}" width="{s}" height="{s}" rx="10" fill="#f4f9ff" stroke="{BLU}" stroke-width="3" stroke-dasharray="8 6"/>'
     if kind == "egg":
-        return f'<ellipse cx="{cx}" cy="{cy}" rx="{s*0.32}" ry="{s*0.42}" fill="#fff8ec" stroke="{INK}" stroke-width="2.6"/>'
+        # an egg: narrower at the top, a shine and a soft shadow, so it is not read as a plain oval
+        rx, ry = s * 0.32, s * 0.42
+        d = (f'M{cx:.1f},{cy - ry:.1f} C{cx + rx * 0.78:.1f},{cy - ry:.1f} {cx + rx * 1.06:.1f},{cy + ry * 0.2:.1f} {cx + rx * 0.98:.1f},{cy + ry * 0.36:.1f} '
+             f'C{cx + rx * 0.86:.1f},{cy + ry * 0.86:.1f} {cx + rx * 0.4:.1f},{cy + ry:.1f} {cx:.1f},{cy + ry:.1f} '
+             f'C{cx - rx * 0.4:.1f},{cy + ry:.1f} {cx - rx * 0.86:.1f},{cy + ry * 0.86:.1f} {cx - rx * 0.98:.1f},{cy + ry * 0.36:.1f} '
+             f'C{cx - rx * 1.06:.1f},{cy + ry * 0.2:.1f} {cx - rx * 0.78:.1f},{cy - ry:.1f} {cx:.1f},{cy - ry:.1f} Z')
+        return (f'<path d="{d}" fill="#fbeedd" stroke="{INK}" stroke-width="2.6"/>'
+                f'<path d="M{cx + rx * 0.55:.1f},{cy + ry * 0.1:.1f} Q{cx + rx * 0.5:.1f},{cy + ry * 0.75:.1f} {cx - rx * 0.2:.1f},{cy + ry * 0.85:.1f}" '
+                f'fill="none" stroke="#e3cdb0" stroke-width="{s * 0.06:.1f}" stroke-linecap="round"/>'
+                f'<ellipse cx="{cx - rx * 0.4:.1f}" cy="{cy - ry * 0.4:.1f}" rx="{rx * 0.16:.1f}" ry="{ry * 0.22:.1f}" transform="rotate(20 {cx - rx * 0.4:.1f} {cy - ry * 0.4:.1f})" fill="white"/>')
     if kind in LAND:
         return LAND[kind](cx, cy, s)
     return pkpic(kind, cx, cy, s, col)

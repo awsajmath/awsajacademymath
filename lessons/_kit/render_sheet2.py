@@ -117,6 +117,35 @@ function paginate(){
     p.innerHTML = '<div class="phead">' + HEAD + '</div><div class="pbody"></div><div class="pfoot">' + FOOT + '<span class="pn"></span></div>';
     pages.appendChild(p); return p.querySelector('.pbody'); }
   const blocks = [...pool.children];
+  // drawn pictures: when something in a picture reaches past the edge of its drawing (a label, the end of a bar,
+  // an axis), grow the drawing's view box to take it in, so nothing is cut off (the picture shrinks a little instead).
+  // Things clipped on purpose (clip-path, mask) are left alone. Runs on pictures that are on screen.
+  function unclipSvgs(root) {
+    root.querySelectorAll('svg').forEach(sv => {
+      if (sv.dataset.unclip || sv.parentElement.closest('svg') || !sv.getBoundingClientRect().width) return;
+      sv.dataset.unclip = '1';
+      const W = +sv.getAttribute('width') || 0, H = +sv.getAttribute('height') || 0;
+      const v = sv.viewBox && sv.viewBox.baseVal && sv.viewBox.baseVal.width ? sv.viewBox.baseVal : { x: 0, y: 0, width: W, height: H };
+      if (!v.width || !v.height) return;
+      const C = sv.getScreenCTM(); if (!C) return;
+      const inv = C.inverse(); let x0 = v.x, y0 = v.y, x1 = v.x + v.width, y1 = v.y + v.height, grow = false;
+      sv.querySelectorAll('rect, circle, ellipse, line, polyline, polygon, path, text, image, svg').forEach(el => {
+        if (el.closest('defs, clipPath, mask, pattern, marker, symbol, [clip-path], [mask]')) return;
+        if (el.parentElement.closest('svg') !== sv) return;      // inside a nested picture: the nested picture's box counts
+        const r = el.getBoundingClientRect(); if (!r.width && !r.height) return;
+        const sw = el.tagName === 'text' ? 0 : 1;
+        [[r.left, r.top], [r.right, r.bottom]].forEach(([px, py], k) => {
+          const p = new DOMPoint(px, py).matrixTransform(inv);
+          if (k === 0) { if (p.x < x0 - 1) { x0 = p.x - 3 - sw; grow = true; } if (p.y < y0 - 1) { y0 = p.y - 3 - sw; grow = true; } }
+          else { if (p.x > x1 + 1) { x1 = p.x + 3 + sw; grow = true; } if (p.y > y1 + 1) { y1 = p.y + 3 + sw; grow = true; } }
+        });
+      });
+      if (!grow) return;
+      sv.setAttribute('viewBox', `${x0.toFixed(1)} ${y0.toFixed(1)} ${(x1 - x0).toFixed(1)} ${(y1 - y0).toFixed(1)}`);
+      if (W && H) { sv.setAttribute('width', (W * (x1 - x0) / v.width).toFixed(1)); sv.setAttribute('height', (H * (y1 - y0) / v.height).toFixed(1)); }
+    });
+  }
+  unclipSvgs(document);
   // Pack with the roomiest minimum sizes first; if that needs more than 4 pages, try tighter minimums
   // (level 1, then 2). Writing boxes never shrink. Keep the level that gives the fewest pages.
   function pack(level) {
@@ -239,9 +268,12 @@ body.fillg p.ans { display: flex; flex-wrap: wrap; justify-content: center; alig
 /* a wrapping flex row inside a column-flex cell: without a definite width WeasyPrint sizes its height as if every
    item wrapped onto its own line (the row then reserves 2x the height and starves the picture above it) */
 body.fillg p.ans { min-width: 100%; box-sizing: border-box; }
+/* but not in a .pwork column beside a picture (a flex: 1 1 0 item): there WeasyPrint resolves the 100% against half
+   the row (89 mm in a 77 mm column), so the frame stuck out of the cell and its lines sat off center */
+body.fillg .pwork > p.ans { min-width: 0; }
 /* a wrapped number sentence's last line in a warm-up box (fixed height): its glyph box (Andika's tall descent) hangs below the line; hold it in the unit */
 body.fillg .warmrow p.ans .u.wd.ns { padding-bottom: 0.1em; }
-body.fillg p.ans .u { white-space: nowrap; } body.fillg p.ans .u.wd { white-space: normal; max-width: 100%; } body.fillg p.ans .nw { white-space: nowrap; }
+body.fillg p.ans .u { white-space: nowrap; } body.fillg p.ans.tight { column-gap: 0.5em; } body.fillg p.ans.tight .u:not(.wd) { word-spacing: -0.12em; } body.fillg p.ans .u.wd { white-space: normal; max-width: 100%; } body.fillg p.ans .nw { white-space: nowrap; }
 body.fillg p.ans .box, body.fillg p.ans .box.sm { height: 1.35em; margin: 0 0.1em; vertical-align: middle; }
 body.fillg .cell > p.frame:not(.ans), body.fillg .cell > p.big:not(.ans), body.fillg .choices { text-align: center; }
 body.fillg .cell .vis { text-align: center; }
@@ -1313,6 +1345,10 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
         if need(f) > av:
             while need(f) > av and f > lo: f = max(lo, f * .97)
             if need(f) > av * 1.02: fits[0] = False
+        # a number line (or number unit) held at its digit floor that still needs more than the cell (a long sequence
+        # "2, 4, 6, 8, [ ]" in a half cell): its digits and boxes keep their size, its spaces close up a little so it
+        # stays inside the cell (since R8 the row is exactly the cell's width and can no longer grow past it)
+        tight = ' tight' if need(f) > av and (digits or any(o.startswith('<span class="u nu"') for o in out)) else ''
         html = "".join(out)
         if wordy:                                                      # box height stays the grade's answer height
             sc = min(F / f, 1.6)
@@ -1346,7 +1382,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
                 out2.append(x)                                         # words and numbers in a sentence stay the sentence's size
             html = ''.join(out2)
         fsz = f'{f:.2f}mm' if digits else f'calc({f:.2f}mm * var(--k))'   # lines with digits never shrink below their size
-        return f'<p class="ans {kind}{extra}" style="font-size:{fsz}">{html}</p>'
+        return f'<p class="ans {kind}{extra}{tight}" style="font-size:{fsz}">{html}</p>'
     return _ANS.sub(one, cell), fits[0]
 
 def _split_top(inner):

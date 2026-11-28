@@ -340,7 +340,7 @@ def clock(h, m, r=90, fs=22):
     b += f'<line x1="{c}" y1="{c}" x2="{c + (r - 30) * math.cos(am):.1f}" y2="{c - (r - 30) * math.sin(am):.1f}" stroke="{BLU}" stroke-width="6" stroke-linecap="round"/>'
     b += f'<line x1="{c}" y1="{c}" x2="{c + (r - 50) * math.cos(ah):.1f}" y2="{c - (r - 50) * math.sin(ah):.1f}" stroke="{RED}" stroke-width="8" stroke-linecap="round"/>'
     b += f'<circle cx="{c}" cy="{c}" r="6" fill="{INK}"/>'
-    return nc(svg._svg(2 * c, 2 * c, b))
+    return nc(svg._svg(2 * c, 2 * c, svg.lift_numbers(b)))
 
 
 def shape_angles(kind, s=150):

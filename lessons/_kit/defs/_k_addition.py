@@ -1,6 +1,7 @@
 """Shared drawings for the Kindergarten addition lessons (add together, add more).
 Not a lesson (name starts with _). Big, simple, uncluttered pictures for SPED/ELL Kindergarten."""
 import svg
+import pictures
 from defs.k_number_bonds_to_10 import tf2, pw, square, RED, YEL, GRN  # noqa: F401
 from lessons import BOX, SBOX
 
@@ -11,6 +12,9 @@ K = 'stroke="#222" stroke-width="1.8"'
 
 def icon(kind, cx, cy, s=34, col=None):
     """one simple picture, centered at (cx, cy), about s wide."""
+    _p = pictures.draw(kind, cx, cy, s, col)        # a clearer picture from assets/pictures, if there is one
+    if _p:
+        return _p
     h = s / 2
     if kind == "bear":
         c = col or BRN

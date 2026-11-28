@@ -194,7 +194,7 @@ def clock_roman(hour, minute=0, r=96):
     b += (f'<line x1="{cx}" y1="{cy}" x2="{cx+r*0.48*math.cos(ah):.1f}" y2="{cy+r*0.48*math.sin(ah):.1f}" stroke="#222" stroke-width="7" stroke-linecap="round"/>'
           f'<line x1="{cx}" y1="{cy}" x2="{cx+r*0.78*math.cos(am):.1f}" y2="{cy+r*0.78*math.sin(am):.1f}" stroke="#1f5fa8" stroke-width="4.5" stroke-linecap="round"/>'
           f'<circle cx="{cx}" cy="{cy}" r="6" fill="#222"/>')
-    return _svg(2 * cx, 2 * cy, b)
+    return _svg(2 * cx, 2 * cy, svg.lift_numbers(b))
 
 
 def ml_vtable(heads, hw=150, bw=130, rh=46):
