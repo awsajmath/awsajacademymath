@@ -81,3 +81,6 @@
 .np-banner.np-done{border-color:#2e9a4a;background:#effaf1}
 .np-banner .np-x{border:0;background:#eee;color:#333}
 @media print{.np-ov,.np-banner,#npBtn,#npCardsBtn{display:none!important}}
+/* A+ dark theme: the strip's buttons keep a dark face (aplus_test low-contrast check, G2 28 Nov) */
+html.aplus[data-theme=dark] .np-strip .np-sb :is(button,a){background:#2a2340;color:#e6dcff;border-color:#9b82e0}
+html.aplus[data-theme=dark] .np-strip .np-sb .np-board{background:#7a5cc4;color:#fff}

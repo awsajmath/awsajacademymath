@@ -141,6 +141,17 @@ shared master set `lessons/cards/master.html` (made by the Grade K session) in i
   `pics` beside the word.
 - Result (3484 problems): hold_up 2179, say 481, tap 471, point 202 (194 adult-checked), build 151. Cards: number 1403,
   word 517 (money, times, signs, true / false, units, shape words), fingers 504, yes / no 121, picture (fractions) 105.
+- Player change (one CSS rule pair, `nopencil.css`): in the A+ dark theme the strip's Open / Answer cards buttons kept a
+  white face with light text (aplus_test "low contrast np-open", 1.20 on g2-tell-the-time-to-5-minutes); they now get a
+  dark face. No JS changed. `nopencil_test.js`: a number above 20 counts as covered by the digit cards.
+- Tests (28 Nov): nopencil_test.js 286 passed / 0 failed on 13 G2 lessons; besttools 246 / 4 (the same 4 as at the base);
+  pl1_player all pass; aplus_test --quick 4679 / 3 before the CSS fix (all 3 that contrast case; 317 / 0 on that lesson
+  in dark after it); fb2_feedback 266 / 0. Gate: check + fractions for all 149: 2 failures, both also at HEAD (slash
+  fractions in the slides of G2_Fractions_and_scales and G2_Partition_the_whole, not from the No-pencil data); warnings
+  identical to HEAD for all 149.
+- For Tim: 194 G2 points stay adult-checked ("Circle all ...", "Circle the heavier parcel"); word cards for units and
+  words like cm / m, odd / even, acute / obtuse have no picture yet (only clocks, fractions, money, true / false do);
+  number lessons print 2 digit-card sets + arrow cards per lesson, which the master set could replace.
 
 ## For Tim to decide before K-G2
 - **Adult-checked points** (362 PK problems: "Find the cone", "Circle the heavier one" where the answer gives no position):
