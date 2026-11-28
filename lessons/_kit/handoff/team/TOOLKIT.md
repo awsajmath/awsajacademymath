@@ -189,3 +189,27 @@ These are the three model tools from `../fable/TOOL_SPECS.md` (sections 3.1 to 3
 | `aplus_test.js --quick` | 4,598 | 0 |
 
 Screenshots are in `qa/planned1/`.
+## 11. Wave 4: data, rule and classroom tools (branch `tools-w4`)
+
+Tools (TOOL_AUDIT.md section 7, wave 4; `calendar` was done in wave 2): `dice`, `position`, `tally`, `lineplot`, `ruletable`, `functionmachine`, `factorpairs`, `sorter`, `barchart` (+ `bargraph`, `pictogram`, `picturegraph` as aliases: the picture keys open in Pictures mode, titled Picture graph), `turns`, `volume`, `timer`. One file each in `lessons/player/tk/`, shared helpers in `tk/w4.js` + `tk/w4.css` (an arc arrow whose head tip is exactly the arc's end, text that fits a width with stacked fractions, the rule parser / inverse of tools2.js). Loaded by the wave 4 line in tools.js. `volume` lives in tools3d.js (loaded after the kit) and `timer` in player.js, so both call `AwsajTK.open` themselves when ⚙ "New tools (beta)" is on. tools2.js now also exports `charSVG, PIC, quarters, dirOf, turnName, wayWord, PIPS, niceStep, listOf` (additive).
+
+| Tool | Direct touch | Bubble (tap a part) | Header |
+|---|---|---|---|
+| dice | flick a dice = roll | dice: roll, one more, dots / numbers, colour; mat: roll both, doubles, add / take a dice | each dice · total (?) ; 1 dice / 2 dice, sides |
+| position | drag the picture to a place (settles on the nearest) | picture: on / under / next to, colour; place: put it here, say it, hide the word; table: colour | the position word (? with `hide`) ; picture |
+| tally | tap a row = add a mark (the tally move); drag a mark off = take 1 | row: add, take 1, hide the count, colour | total (one row: how many) ; Tally marks / Numbers |
+| lineplot | tap above a number = add an X; drag an X off = take 1 | column: take 1, add, show the count, colour | from · to · parts in 1 · X marks · the most (?, stacked) |
+| ruletable | drag an In number into the rule = show its Out | cell: hide, next, add a column, colour; rule: show / hide, next, colour | rule (? with `hideRule`; choice list) ; Next ▶ |
+| functionmachine | drag In into a machine (Out shows); drag Out back = run it backwards | In / Out: put it in, change it, colour; machine: hide the rule, change it, add / take a machine, colour | In · each rule · Out (?) |
+| factorpairs | drag the array's corner = more / fewer rows (equal rows show their pair) | pair: build, turn, hide, colour; array: 1 more / less row, turn, colour | number · rows · pairs (?) |
+| sorter | drag a card into a box (or back to the pile) | card: move to …, back to the pile, colour; box: count, empty, colour | sorted · right (?: marks each card) ; 👁 sorts them all |
+| barchart | drag a bar's top (a picture row's end) | bar: compare (2 bars: difference in the header), show its number / hide a ? bar, colour; graph: show numbers, all to 0, bars / pictures | total (?) · how many more (?) · scale step / key ; Bars / Pictures |
+| turns | drag the picture round (settles on a quarter turn; the turn animates) | dot on the circle: turn clockwise / counterclockwise to face it; picture: quarter, half, quarter back, back to start | start · it faces · the turn (? with `hide`) ; ▶ Show the turn |
+| volume | drag up / down on the cubes = build / take off a layer; sideways = turn | layer: count, take off, build, colour; edge: 1 more / less, hide; cuboid: turn, build all, take all off | length · width · height · volume (?) · cubes so far |
+| timer | drag the dial's handle = set the time | start / pause, back to the start time, 1 more minute, colour | minutes · seconds · time left |
+
+- Every set-up key the lessons use still works (checked by `tools_w4_test.js` part K against real set-ups from `lessons/_kit/defs`), including `"?"` In / Out / rules / bars / edges worked out (`answer`, `answers`, the inverse rule, `volume` ÷ the other edges). New optional keys: `timer` `minutes` / `seconds` (a `label` "Timer: 2 minutes" sets 2).
+- Picture checks in the tests: arrow heads at the end of their lines (line plot axis, rule table and machine arrows, the turn arc), dice / tally pictures / picture-graph pictures / the position picture at least 40 px, every svg label inside the picture and at least 11 px tall (graph scale, names, axis titles; part K on every set-up).
+- Not done: volume's `capacity` jug (no lesson uses it; the old tool keeps it with beta off); 3 dice (the old tool had at most 2). Left to wave 3 (branch `tools-w3`): convert, fractionlines, shapes3d, ruler, mixedfrac (+fractioncircles), angle (+protractor), jug, numcards, rekenrek, patternmaker, unitmeasure, datatable, scale (+balance), gridmap (+coordgrid), patternblocks (+tangram). `base10`, `fractionstrips`, `countmat`: branch `planned-1`.
+
+`tools_w4_test.js` (28 Nov 2026, after merging `drafts-w09` e8084b2e): 2,631 passed / 0 failed (A real lessons at 1920 light, 1366 dark, 1160 light; K 52 real set-ups; B every tool at 1920 light and 1366 dark; C beta off, tips, mount, 1160 dark). Re-run with ONLY=A: `tools_w0` 434 / 0, `tools_w1a` 524 / 0, `tools_w1b` 538 / 0, `tools_w2` 681 / 0; `pl1_player_test` all pass; `aplus_test --quick` 4,598 / 0. `besttools_test` 80 passed and then crashes on `#guide` being null: drafts-w09 e8084b2e made A+ the default layout and that test does not ask for the classic layout yet (not a wave 4 change). Screenshots: `qa/tools_w4/` (bubbles at both sizes, Pictures mode, first-time tips, 1160 light / dark).
