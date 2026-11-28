@@ -289,3 +289,84 @@ L["warm4_guides"] = [
        watch="Writing 97 (took 3 ones). Response: “30 is 3 tens.”", tools=[{"k": "numberline", "from": 60, "to": 100, "step": 10, "labels": "all", "jumps": [[100, 70, "−30"]]}],
        support=_S(["Lay 10 rods (100). Take away 3 rods.", "Count the rods left in 10s."], ["Draw 10 sticks. Cross out 3."], "“10 tens take away 3 tens is 7 tens.”", {"k": "bundles", "tens": 10, "ones": 0})),
 ]
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Notes and coins first, then counting on along a number line, then the bar model.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "array", "rows": 2, "cols": 8, "showTotal": True}, {"k": "equalgroups", "groups": 8, "each": 2, "total": 16}, {"k": "grid", "cols": 8, "rows": 2}],
+        [{"k": "hundred", "shade": [50, 60]}, {"k": "bundles", "tens": 6, "ones": 0}, {"k": "base10", "a": 50, "b": 10, "op": "+"}],
+        [{"k": "numberline", "from": 70, "to": 100, "step": 5, "labels": "all", "jumps": [[75, 80, "+5"], [80, 100, "+20"]]}, {"k": "bundles", "tens": 7, "ones": 5}, {"k": "base10", "a": 75, "b": 25, "op": "+"}],
+        [{"k": "numberline", "from": 60, "to": 100, "step": 10, "labels": "all", "jumps": [[100, 70, "−30"]]}, {"k": "bundles", "tens": 10, "ones": 0}, {"k": "base10", "a": 100, "b": 30, "op": "-"}],
+    ],
+    "prereq": [
+        [{"k": "coins", "coins": [25], "bills": [], "grade": "Grade 2"}, {"k": "numberline", "from": 0, "to": 25, "step": 5, "labels": "ends", "jumps": [[0, 25, "+25"]]}],
+        [{"k": "coins", "coins": [10, 10, 10, 5], "bills": [], "grade": "Grade 2"}, {"k": "numberline", "from": 0, "to": 35, "step": 5, "labels": "ends", "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 35, "+5"]]}],
+        [{"k": "coins", "coins": [5, 50], "bills": [], "grade": "Grade 2"}, {"k": "numberline", "from": 5, "to": 55, "step": 5, "labels": [5, 55], "jumps": [[5, 55, "+50"]]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "5 dh", "value": 5}, {"label": "50 dh", "value": 50}], "diff": "?", "unit": "dh"}],
+    ],
+    "ido": [
+        [{"k": "coins", "coins": [50], "bills": [5], "grade": "Grade 2"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "QR 5", "value": 500}, {"label": "50 dh", "value": 50}], "diff": "?", "unit": "dh"}],
+        [{"k": "coins", "coins": [50, 25, 10, 5, 1], "bills": [], "grade": "Grade 2"}, {"k": "numberline", "from": 0, "to": 91, "step": 1, "labels": "ends", "jumps": [[0, 50, "+50"], [50, 75, "+25"], [75, 85, "+10"], [85, 90, "+5"], [90, 91, "+1"]]}],
+        [{"k": "coins", "coins": [50, 10, 5, 1], "bills": [5, 1], "grade": "Grade 2"}, {"k": "numberline", "from": 0, "to": 66, "step": 1, "labels": [0, 50, 60, 65, 66], "jumps": [[0, 50, "+50"], [50, 60, "+10"], [60, 65, "+5"], [65, 66, "+1"]], "label": "dirhams"}],
+    ],
+    "wedo": [
+        [{"k": "coins", "coins": [25, 25, 10, 10, 5], "bills": [], "grade": "Grade 2"}, {"k": "numberline", "from": 0, "to": 75, "step": 5, "labels": "ends", "jumps": [[0, 25, "+25"], [25, 50, "+25"], [50, 60, "+10"], [60, 70, "+10"], [70, 75, "+5"]]}],
+        [{"k": "coins", "coins": [25, 25, 10, 5, 1], "bills": [1, 1], "grade": "Grade 2"}, {"k": "numberline", "from": 0, "to": 66, "step": 1, "labels": [0, 25, 50, 60, 65, 66], "jumps": [[0, 25, "+25"], [25, 50, "+25"], [50, 60, "+10"], [60, 65, "+5"], [65, 66, "+1"]], "label": "dirhams"}],
+        [{"k": "coins", "coins": [50, 50, 50], "bills": [], "grade": "Grade 2"}, {"k": "numberline", "from": 50, "to": 150, "step": 5, "labels": [50, 100, 150], "jumps": [[50, 100, "+50"], [100, 150, "+50"]]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Mo", "value": 150}, {"label": "Jo", "value": 45}], "diff": "?", "answer": 105, "unit": "dh"}],
+        [{"k": "coins", "coins": [50, 25, 10, 5], "bills": [], "grade": "Grade 2"}, {"k": "numberline", "from": 0, "to": 75, "step": 25, "labels": "all", "jumps": [[0, 50, "+50"], [50, 75, "+25"]]}],
+    ],
+    "youdo": [
+        [{"k": "coins", "coins": [10, 10, 5, 1, 1], "bills": [], "grade": "Grade 2"}, {"k": "numberline", "from": 0, "to": 27, "step": 1, "labels": "ends", "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 25, "+5"], [25, 26, "+1"], [26, 27, "+1"]]}],
+        [{"k": "coins", "coins": [50], "bills": [1], "grade": "Grade 2"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "QR 1", "value": 100}, {"label": "50 dh", "value": 50}], "diff": "?", "unit": "dh"}],
+        [{"k": "coins", "coins": [], "bills": [5, 1, 1], "grade": "Grade 2"}, {"k": "numberline", "from": 0, "to": 7, "step": 1, "labels": [0, 5, 6, 7], "jumps": [[0, 5, "+5"], [5, 6, "+1"], [6, 7, "+1"]], "label": "riyals (QR)"}],
+        [{"k": "coins", "coins": [25, 10, 1], "bills": [10, 5], "grade": "Grade 2"}, {"k": "numberline", "from": 0, "to": 36, "step": 1, "labels": [0, 25, 35, 36], "jumps": [[0, 25, "+25"], [25, 35, "+10"], [35, 36, "+1"]], "label": "dirhams"}],
+        [{"k": "coins", "coins": [50, 25, 10, 5, 1], "bills": [], "grade": "Grade 2"}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "labels": "all", "jumps": [[0, 50, "+50"], [50, 60, "+10"]]}],
+        [{"k": "coins", "coins": [25, 10], "bills": [1, 1], "grade": "Grade 2"}, {"k": "numberline", "from": 0, "to": 35, "step": 5, "labels": [0, 25, 35], "jumps": [[0, 25, "+25"], [25, 35, "+10"]], "label": "dirhams"}],
+        [{"k": "coins", "coins": [50, 25, 25, 10], "bills": [], "grade": "Grade 2"}, {"k": "numberline", "from": 50, "to": 110, "step": 5, "labels": [50, 75, 100, 110], "jumps": [[50, 75, "+25"], [75, 100, "+25"], [100, 110, "+10"]]}, {"k": "barmodel", "mode": "partwhole", "whole": 110, "parts": [100, 10]}],
+        [{"k": "coins", "coins": [1, 1, 1, 1, 1, 1], "bills": [], "grade": "Grade 2"}, {"k": "numberline", "from": 1, "to": 6, "step": 1, "labels": [1, 2, 3, 4, 5, 6], "jumps": [[1, 2, "+1"], [2, 3, "+1"], [3, 4, "+1"], [4, 5, "+1"], [5, 6, "+1"]]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "6 coins", "value": 6}, {"label": "3 coins", "value": 75}], "diff": "?", "answer": 69, "unit": "dh"}],
+    ],
+    "exit": [
+        [{"k": "coins", "coins": [50, 10, 5], "bills": [5, 1, 1], "grade": "Grade 2"}, {"k": "numberline", "from": 0, "to": 65, "step": 5, "labels": [0, 50, 60, 65], "jumps": [[0, 50, "+50"], [50, 60, "+10"], [60, 65, "+5"]], "label": "dirhams"}],
+        [{"k": "coins", "coins": [25, 25, 25, 25], "bills": [], "grade": "Grade 2"}, {"k": "numberline", "from": 25, "to": 100, "step": 5, "labels": [25, 50, 75, 100], "jumps": [[25, 50, "+25"], [50, 75, "+25"], [75, 100, "+25"]]}, {"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [25, 25, 25, 25]}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "equalgroups", "groups": 8, "each": 2, "total": 16}, {"k": "array", "rows": 2, "cols": 8, "showTotal": True}),
+        ([{"k": "base10", "a": 50, "b": 10, "op": "+"}, {"k": "pvchart", "digits": 50}], {"k": "bundles", "tens": 6, "ones": 0}),
+        ([{"k": "base10", "a": 75, "b": 25, "op": "+"}, {"k": "bundles", "tens": 7, "ones": 5}], {"k": "numberline", "from": 70, "to": 100, "step": 5, "labels": "all", "jumps": [[75, 80, "+5"], [80, 100, "+20"]]}),
+        ([{"k": "base10", "a": 100, "b": 30, "op": "-"}, {"k": "pvchart", "digits": 100}], {"k": "bundles", "tens": 10, "ones": 0}),
+    ],
+    "prereq": [
+        ({"k": "coins", "coins": [25], "bills": [], "grade": "Grade 2"}, {"k": "numberline", "from": 0, "to": 25, "step": 5, "labels": "ends", "jumps": [[0, 25, "+25"]]}),
+        ({"k": "coins", "coins": [10, 10, 10, 5], "bills": [], "grade": "Grade 2"}, {"k": "numberline", "from": 0, "to": 35, "step": 5, "labels": "ends", "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 35, "+5"]]}),
+        ({"k": "coins", "coins": [5, 50], "bills": [], "grade": "Grade 2"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "5 dh", "value": 5}, {"label": "50 dh", "value": 50}], "diff": "?", "unit": "dh"}),
+    ],
+    "ido": [
+        ({"k": "coins", "coins": [50], "bills": [5], "grade": "Grade 2"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "QR 5", "value": 500}, {"label": "50 dh", "value": 50}], "diff": "?", "unit": "dh"}),
+        ({"k": "coins", "coins": [50, 25, 10, 5, 1], "bills": [], "grade": "Grade 2"}, {"k": "numberline", "from": 0, "to": 91, "step": 1, "labels": "ends", "jumps": [[0, 50, "+50"], [50, 75, "+25"], [75, 85, "+10"], [85, 90, "+5"], [90, 91, "+1"]]}),
+        ({"k": "coins", "coins": [50, 10, 5, 1], "bills": [5, 1], "grade": "Grade 2"}, {"k": "numberline", "from": 0, "to": 66, "step": 1, "labels": [0, 50, 60, 65, 66], "jumps": [[0, 50, "+50"], [50, 60, "+10"], [60, 65, "+5"], [65, 66, "+1"]], "label": "dirhams"}),
+    ],
+    "wedo": [
+        ({"k": "coins", "coins": [25, 25, 10, 10, 5], "bills": [], "grade": "Grade 2"}, {"k": "numberline", "from": 0, "to": 75, "step": 5, "labels": "ends", "jumps": [[0, 25, "+25"], [25, 50, "+25"], [50, 60, "+10"], [60, 70, "+10"], [70, 75, "+5"]]}),
+        ({"k": "coins", "coins": [25, 25, 10, 5, 1], "bills": [1, 1], "grade": "Grade 2"}, {"k": "numberline", "from": 0, "to": 66, "step": 1, "labels": [0, 25, 50, 60, 65, 66], "jumps": [[0, 25, "+25"], [25, 50, "+25"], [50, 60, "+10"], [60, 65, "+5"], [65, 66, "+1"]], "label": "dirhams"}),
+        ({"k": "coins", "coins": [50, 50, 50], "bills": [], "grade": "Grade 2"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Mo", "value": 150}, {"label": "Jo", "value": 45}], "diff": "?", "answer": 105, "unit": "dh"}),
+        ({"k": "coins", "coins": [50, 25, 10, 5], "bills": [], "grade": "Grade 2"}, {"k": "numberline", "from": 0, "to": 75, "step": 25, "labels": "all", "jumps": [[0, 50, "+50"], [50, 75, "+25"]]}),
+    ],
+    "youdo": [
+        ({"k": "coins", "coins": [10, 10, 5, 1, 1], "bills": [], "grade": "Grade 2"}, {"k": "numberline", "from": 0, "to": 27, "step": 1, "labels": "ends", "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 25, "+5"], [25, 26, "+1"], [26, 27, "+1"]]}),
+        ({"k": "coins", "coins": [50], "bills": [1], "grade": "Grade 2"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "QR 1", "value": 100}, {"label": "50 dh", "value": 50}], "diff": "?", "unit": "dh"}),
+        ({"k": "coins", "coins": [], "bills": [5, 1, 1], "grade": "Grade 2"}, {"k": "numberline", "from": 0, "to": 7, "step": 1, "labels": [0, 5, 6, 7], "jumps": [[0, 5, "+5"], [5, 6, "+1"], [6, 7, "+1"]], "label": "riyals (QR)"}),
+        ({"k": "coins", "coins": [25, 10, 1], "bills": [10, 5], "grade": "Grade 2"}, {"k": "numberline", "from": 0, "to": 36, "step": 1, "labels": [0, 25, 35, 36], "jumps": [[0, 25, "+25"], [25, 35, "+10"], [35, 36, "+1"]], "label": "dirhams"}),
+        ({"k": "coins", "coins": [50, 25, 10, 5, 1], "bills": [], "grade": "Grade 2"}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "labels": "all", "jumps": [[0, 50, "+50"], [50, 60, "+10"]]}),
+        ({"k": "coins", "coins": [25, 10], "bills": [1, 1], "grade": "Grade 2"}, {"k": "numberline", "from": 0, "to": 35, "step": 5, "labels": [0, 25, 35], "jumps": [[0, 25, "+25"], [25, 35, "+10"]], "label": "dirhams"}),
+        ({"k": "coins", "coins": [50, 25, 25, 10], "bills": [], "grade": "Grade 2"}, {"k": "barmodel", "mode": "partwhole", "whole": 110, "parts": [100, 10]}),
+        ({"k": "coins", "coins": [1, 1, 1, 1, 1, 1], "bills": [], "grade": "Grade 2"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "6 coins", "value": 6}, {"label": "3 coins", "value": 75}], "diff": "?", "answer": 69, "unit": "dh"}),
+    ],
+    "exit": [
+        ({"k": "coins", "coins": [50, 10, 5], "bills": [5, 1, 1], "grade": "Grade 2"}, {"k": "numberline", "from": 0, "to": 65, "step": 5, "labels": [0, 50, 60, 65], "jumps": [[0, 50, "+50"], [50, 60, "+10"], [60, 65, "+5"]], "label": "dirhams"}),
+        ({"k": "coins", "coins": [25, 25, 25, 25], "bills": [], "grade": "Grade 2"}, {"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [25, 25, 25, 25]}),
+    ],
+})

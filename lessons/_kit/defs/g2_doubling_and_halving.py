@@ -493,3 +493,82 @@ for sec, rows in plan.items():
     assert len(rows) == len(L[sec]), (sec, len(rows), len(L[sec]))
     for p, (intro, tools, sup) in zip(L[sec], rows):
         p["guide"] = _gd(intro=intro, tools=tools) + p.get("guide", "") + _gd(support=sup)
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Two equal groups first (double), sharing into 2 (half), then ten frames.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 9, "count2": 6}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "jumps": [[9, 10, "+1"], [10, 15, "+5"]]}, {"k": "partwhole", "whole": "?", "parts": [9, 6], "answer": 15}],
+        [{"k": "bundles", "tens": 5, "ones": 6}, {"k": "pvchart", "cols": ["T", "O"], "digits": 56}, {"k": "base10", "a": 56, "op": "show"}],
+        [{"k": "coins", "coins": [10, 10, 5, 1], "grade": "Grade 2"}, {"k": "numberline", "from": 0, "to": 30, "step": 1, "labels": "all", "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 25, "+5"], [25, 26, "+1"]]}, {"k": "hundred", "shade": [10, 20, 25, 26], "window": [1, 30]}],
+        [{"k": "clock", "time": "7:30"}, {"k": "fractioncircles", "den": 4, "shaded": 2}],
+    ],
+    "prereq": [
+        [{"k": "equalgroups", "groups": 2, "each": 8, "total": 16}, {"k": "sharemat", "total": 16, "groups": 2, "mode": "share", "answer": 8}, {"k": "tenframe", "count": 16, "count2": 0, "frames": 2}],
+        [{"k": "equalgroups", "groups": 2, "each": 6, "total": 12}, {"k": "sharemat", "total": 12, "groups": 2, "mode": "share", "answer": 6}, {"k": "tenframe", "count": 6, "count2": 6, "frames": 2}],
+        [{"k": "tenframe", "count": 4, "count2": 3}, {"k": "counters", "red": 4, "yellow": 3}],
+    ],
+    "ido": [
+        [{"k": "equalgroups", "groups": 2, "each": 4, "total": 8}, {"k": "sharemat", "total": 8, "groups": 2, "mode": "share", "answer": 4}, {"k": "tenframe", "count": 4, "count2": 4}],
+        [{"k": "equalgroups", "groups": 2, "each": 4, "total": 8}, {"k": "sharemat", "total": 8, "groups": 2, "mode": "share", "answer": 4}, {"k": "tenframe", "count": 8, "count2": 0}],
+    ],
+    "wedo": [
+        [{"k": "equalgroups", "groups": 2, "each": 6, "total": 12}, {"k": "sharemat", "total": 12, "groups": 2, "mode": "share", "answer": 6}, {"k": "tenframe", "count": 6, "count2": 6, "frames": 2}],
+        [{"k": "equalgroups", "groups": 2, "each": 6, "total": 12}, {"k": "sharemat", "total": 12, "groups": 2, "mode": "share", "answer": 6}, {"k": "tenframe", "count": 12, "count2": 0, "frames": 2}],
+        [{"k": "bundles", "tens": 8, "ones": 0}, {"k": "pvchart", "digits": 80}],
+        [{"k": "tenframe", "count": 3, "count2": 3}, {"k": "rekenrek", "beads": 20, "show": 6}],
+    ],
+    "youdo": [
+        [{"k": "equalgroups", "groups": 2, "each": 5, "total": 10}, {"k": "sharemat", "total": 10, "groups": 2, "mode": "share", "answer": 5}, {"k": "tenframe", "count": 5, "count2": 5}],
+        [{"k": "equalgroups", "groups": 2, "each": 7, "total": 14}, {"k": "sharemat", "total": 14, "groups": 2, "mode": "share", "answer": 7}, {"k": "tenframe", "count": 7, "count2": 7, "frames": 2}],
+        [{"k": "equalgroups", "groups": 2, "each": 3, "total": 6}, {"k": "sharemat", "total": 6, "groups": 2, "mode": "share", "answer": 3}, {"k": "tenframe", "count": 6, "count2": 0}],
+        [{"k": "equalgroups", "groups": 2, "each": 9, "total": 18}, {"k": "sharemat", "total": 18, "groups": 2, "mode": "share", "answer": 9}, {"k": "tenframe", "count": 18, "count2": 0, "frames": 2}],
+        [{"k": "equalgroups", "groups": 2, "each": 7, "total": 14}, {"k": "sharemat", "total": 14, "groups": 2, "mode": "share", "answer": 7}, {"k": "tenframe", "count": 14, "count2": 0, "frames": 2}],
+        [{"k": "bundles", "tens": 4, "ones": 0}, {"k": "pvchart", "digits": 40}],
+        [{"k": "equalgroups", "groups": 2, "each": 4, "total": 8}, {"k": "sharemat", "total": 8, "groups": 2, "mode": "share", "answer": 4}, {"k": "tenframe", "count": 8, "count2": 0}],
+        [{"k": "equalgroups", "groups": 2, "each": 5, "total": 10}, {"k": "sharemat", "total": 10, "groups": 2, "mode": "share", "answer": 5}, {"k": "array", "rows": 2, "cols": 5}],
+    ],
+    "exit": [
+        [{"k": "equalgroups", "groups": 2, "each": 8, "total": 16}, {"k": "sharemat", "total": 16, "groups": 2, "mode": "share", "answer": 8}, {"k": "tenframe", "count": 8, "count2": 8, "frames": 2}],
+        [{"k": "equalgroups", "groups": 2, "each": 5, "total": 10}, {"k": "sharemat", "total": 10, "groups": 2, "mode": "share", "answer": 5}, {"k": "tenframe", "count": 10, "count2": 0}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 9, "count2": 6}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "jumps": [[9, 10, "+1"], [10, 15, "+5"]]}),
+        ([{"k": "base10", "a": 56, "op": "show"}, {"k": "bundles", "tens": 5, "ones": 6}], {"k": "pvchart", "cols": ["T", "O"], "digits": 56}),
+        ({"k": "coins", "coins": [10, 10, 5, 1], "grade": "Grade 2"}, {"k": "numberline", "from": 0, "to": 30, "step": 1, "labels": "all", "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 25, "+5"], [25, 26, "+1"]]}),
+        ({"k": "clock", "time": "7:30"}, {"k": "fractioncircles", "den": 4, "shaded": 2}),
+    ],
+    "prereq": [
+        ({"k": "equalgroups", "groups": 2, "each": 8, "total": 16}, {"k": "numberline", "from": 0, "to": 16, "step": 8, "labels": "all", "jumps": [[0, 8, "+8"], [8, 16, "+8"]]}),
+        ({"k": "tenframe", "count": 6, "count2": 6, "frames": 2}, {"k": "array", "rows": 2, "cols": 6}),
+        ({"k": "counters", "red": 4, "yellow": 3}, {"k": "cube", "towers": [4, 3]}),
+    ],
+    "ido": [
+        ({"k": "tenframe", "count": 4, "count2": 4}, {"k": "array", "rows": 2, "cols": 4}),
+        ({"k": "equalgroups", "groups": 2, "each": 4, "total": 8}, {"k": "numberline", "from": 0, "to": 8, "step": 4, "labels": "all", "jumps": [[0, 4, "+4"], [4, 8, "+4"]]}),
+    ],
+    "wedo": [
+        ({"k": "tenframe", "count": 6, "count2": 6, "frames": 2}, {"k": "array", "rows": 2, "cols": 6}),
+        ({"k": "equalgroups", "groups": 2, "each": 6, "total": 12}, {"k": "numberline", "from": 0, "to": 12, "step": 6, "labels": "all", "jumps": [[0, 6, "+6"], [6, 12, "+6"]]}),
+        ({"k": "bundles", "tens": 8, "ones": 0}, {"k": "bundles", "tens": 8, "ones": 0}),
+        ({"k": "tenframe", "count": 3, "count2": 3}, {"k": "tenframe", "count": 3, "count2": 3}),
+    ],
+    "youdo": [
+        ({"k": "tenframe", "count": 5, "count2": 5}, {"k": "array", "rows": 2, "cols": 5}),
+        ({"k": "tenframe", "count": 7, "count2": 7, "frames": 2}, {"k": "array", "rows": 2, "cols": 7}),
+        ({"k": "equalgroups", "groups": 2, "each": 3, "total": 6}, {"k": "numberline", "from": 0, "to": 6, "step": 3, "labels": "all", "jumps": [[0, 3, "+3"], [3, 6, "+3"]]}),
+        ({"k": "equalgroups", "groups": 2, "each": 9, "total": 18}, {"k": "numberline", "from": 0, "to": 18, "step": 9, "labels": "all", "jumps": [[0, 9, "+9"], [9, 18, "+9"]]}),
+        ({"k": "equalgroups", "groups": 2, "each": 7, "total": 14}, {"k": "numberline", "from": 0, "to": 14, "step": 7, "labels": "all", "jumps": [[0, 7, "+7"], [7, 14, "+7"]]}),
+        ({"k": "bundles", "tens": 4, "ones": 0}, {"k": "bundles", "tens": 4, "ones": 0}),
+        ({"k": "equalgroups", "groups": 2, "each": 4, "total": 8}, {"k": "numberline", "from": 0, "to": 8, "step": 4, "labels": "all", "jumps": [[0, 4, "+4"], [4, 8, "+4"]]}),
+        ({"k": "equalgroups", "groups": 2, "each": 5, "total": 10}, {"k": "array", "rows": 2, "cols": 5}),
+    ],
+    "exit": [
+        ({"k": "tenframe", "count": 8, "count2": 8, "frames": 2}, {"k": "array", "rows": 2, "cols": 8}),
+        ({"k": "equalgroups", "groups": 2, "each": 5, "total": 10}, {"k": "numberline", "from": 0, "to": 10, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"]]}),
+    ],
+})

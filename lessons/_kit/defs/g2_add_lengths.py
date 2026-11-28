@@ -261,3 +261,82 @@ warm_guides(L, [
          support=S(["Lay a 90 cm string by a meter stick.", "The stick is longer."], ["Draw a bar of 100 cm and a bar of 90 cm.", "The 1 m bar is longer."],
                    "“Change to the same unit, then compare.”", [BAR_CMP("1 m", 100, "90 cm", 90, unit="cm")])),
 ])
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The bar model of the lengths first, then the ruler (real lengths), then the column method or conversion.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "convert", "pair": "m-cm", "rows": [1, 2]}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "m"}, "bottom": {"from": 0, "to": 200, "step": 100, "label": "cm"}, "pairs": [[1, 100], [2, 200]]}],
+        [{"k": "tenframe", "count": 8, "count2": 8, "frames": 2}, {"k": "partwhole", "whole": "?", "parts": [8, 8], "answer": 16}, {"k": "rekenrek", "beads": 20, "show": 16}],
+        [{"k": "bundles", "tens": 4, "ones": 7}, {"k": "hundred", "shade": [47, 57, 67, 77]}, {"k": "base10", "a": 47, "b": 30, "op": "+"}],
+        [{"k": "convert", "pair": "m-cm", "rows": [1]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "1 m", "value": 100}, {"label": "90 cm", "value": 90}], "diff": "?", "unit": "cm"}],
+    ],
+    "prereq": [
+        [{"k": "ruler", "unit": "cm", "start": 0, "end": 1, "object": "ribbon", "length": 5, "mm": True}, {"k": "convert", "pair": "cm-mm", "rows": [1, 2, 3]}],
+        [{"k": "convert", "pair": "m-cm", "rows": [1, 2]}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "m"}, "bottom": {"from": 0, "to": 200, "step": 100, "label": "cm"}, "pairs": [[1, 100], [2, 200]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [53, 18], "answer": 71}, {"k": "column", "op": "+", "a": 53, "b": 18, "mode": "steps"}, {"k": "numberline", "from": 53, "to": 71, "step": 1, "labels": [53, 63, 71], "jumps": [[53, 63, "+10"], [63, 71, "+8"]]}],
+    ],
+    "ido": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [53, 18], "unit": "cm"}, {"k": "column", "op": "+", "a": 53, "b": 18, "mode": "steps"}, {"k": "numberline", "from": 53, "to": 71, "step": 1, "labels": [53, 63, 71], "jumps": [[53, 63, "+10"], [63, 71, "+8"]]}],
+        [{"k": "ruler", "unit": "cm", "start": 0, "end": 12, "object": "ribbon", "length": 15, "mm": True}, {"k": "convert", "pair": "cm-mm", "rows": [1, 2]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [45, 63], "unit": "cm"}, {"k": "convert", "pair": "m-cm", "rows": [1]}, {"k": "barbuilder", "story": "A mat is 45&nbsp;cm long. A rug is 63&nbsp;cm long. Find the total length.", "target": {"mode": "partwhole", "whole": "?", "parts": [45, 63], "unit": "cm"}}],
+    ],
+    "wedo": [
+        [{"k": "column", "op": "+", "a": 36, "b": 47, "mode": "steps"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [36, 47], "answer": 83}, {"k": "numberline", "from": 30, "to": 90, "step": 10, "labels": [30, 36, 76, 83, 90], "jumps": [[36, 76, "+40"], [76, 83, "+7"]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [23, 17, 12], "unit": "cm"}, {"k": "barbuilder", "story": "Find the total length. Add 2 numbers that make 10 first.", "target": {"mode": "partwhole", "whole": "?", "parts": [23, 17, 12], "unit": "cm"}}],
+        [{"k": "convert", "pair": "m-cm", "rows": [1, 2]}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "m"}, "bottom": {"from": 0, "to": 200, "step": 100, "label": "cm"}, "pairs": [[1, 100], [2, 200]]}],
+    ],
+    "youdo": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [34, 25], "answer": 59}, {"k": "column", "op": "+", "a": 34, "b": 25, "mode": "steps"}, {"k": "numberline", "from": 34, "to": 59, "step": 1, "labels": [34, 54, 59], "jumps": [[34, 54, "+20"], [54, 59, "+5"]]}],
+        [{"k": "column", "op": "+", "a": 48, "b": 35, "mode": "steps"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [48, 35], "answer": 83}, {"k": "numberline", "from": 40, "to": 90, "step": 10, "labels": [40, 48, 78, 83, 90], "jumps": [[48, 78, "+30"], [78, 83, "+5"]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [26, 14], "unit": "cm"}, {"k": "barbuilder", "story": "A red ribbon is 26&nbsp;cm. A blue ribbon is 14&nbsp;cm. Find the total length.", "target": {"mode": "partwhole", "whole": "?", "parts": [26, 14], "unit": "cm"}}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [85, 47], "unit": "cm"}, {"k": "column", "op": "+", "a": 85, "b": 47, "mode": "steps"}, {"k": "numberline", "from": 80, "to": 140, "step": 10, "labels": [80, 85, 125, 132, 140], "jumps": [[85, 125, "+40"], [125, 132, "+7"]]}],
+        [{"k": "ruler", "unit": "cm", "start": 0, "end": 9, "object": "ribbon", "length": 12, "mm": True}, {"k": "convert", "pair": "cm-mm", "rows": [1, 2, 3, 4]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [60, 50], "unit": "cm"}, {"k": "convert", "pair": "m-cm", "rows": [1]}, {"k": "barbuilder", "story": "Find the total of 60&nbsp;cm and 50&nbsp;cm. Circle it.", "target": {"mode": "partwhole", "whole": "?", "parts": [60, 50], "unit": "cm"}}],
+        [{"k": "ruler", "unit": "cm", "start": 0, "end": 9, "object": "ribbon", "length": 12, "mm": True}, {"k": "convert", "pair": "cm-mm", "rows": [1, 2, 3]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [9, 9, 9, 12, 12], "unit": "cm"}, {"k": "barbuilder", "story": "A pattern has 3 red sticks. Each is 9&nbsp;cm. It has 2 blue sticks. Each is 12&nbsp;cm. Find the total length.", "target": {"mode": "partwhole", "whole": "?", "parts": [9, 9, 9, 12, 12], "unit": "cm"}}],
+    ],
+    "exit": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [54, 72], "unit": "cm"}, {"k": "convert", "pair": "m-cm", "rows": [1]}, {"k": "barbuilder", "story": "A shelf is 54&nbsp;cm long. A box is 72&nbsp;cm long. Find the total length. Write it in m and cm.", "target": {"mode": "partwhole", "whole": "?", "parts": [54, 72], "unit": "cm"}}],
+        [{"k": "ruler", "unit": "cm", "start": 0, "end": 13, "object": "ribbon", "length": 15, "mm": True}, {"k": "convert", "pair": "cm-mm", "rows": [1, 5]}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "convert", "pair": "m-cm", "rows": [1, 2]}, [{"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "m"}, "bottom": {"from": 0, "to": 200, "step": 100, "label": "cm"}, "pairs": [[1, 100], [2, 200]]}, {"k": "convert", "pair": "m-cm", "rows": [1, 2]}]),
+        ({"k": "tenframe", "count": 8, "count2": 8, "frames": 2}, {"k": "partwhole", "whole": "?", "parts": [8, 8], "answer": 16}),
+        ([{"k": "base10", "a": 47, "b": 30, "op": "+"}, {"k": "bundles", "tens": 4, "ones": 7}], {"k": "numberline", "from": 40, "to": 80, "step": 1, "labels": [47, 57, 67, 77], "jumps": [[47, 57, "+10"], [57, 67, "+10"], [67, 77, "+10"]]}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "1 m", "value": 100}, {"label": "90 cm", "value": 90}], "diff": "?", "unit": "cm"}, {"k": "convert", "pair": "m-cm", "rows": [1]}),
+    ],
+    "prereq": [
+        ({"k": "ruler", "unit": "cm", "start": 0, "end": 1, "object": "ribbon", "length": 5, "mm": True}, {"k": "convert", "pair": "cm-mm", "rows": [1, 2, 3]}),
+        ({"k": "convert", "pair": "m-cm", "rows": [1, 2]}, {"k": "convert", "pair": "m-cm", "rows": [1, 2]}),
+        ({"k": "bundles", "tens": 7, "ones": 1}, {"k": "column", "op": "+", "a": 53, "b": 18, "mode": "steps"}),
+    ],
+    "ido": [
+        ({"k": "bundles", "tens": 7, "ones": 1}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [53, 18], "unit": "cm"}),
+        ({"k": "ruler", "unit": "cm", "start": 0, "end": 12, "object": "ribbon", "length": 15, "mm": True}, {"k": "convert", "pair": "cm-mm", "rows": [1, 2]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [45, 63], "unit": "cm"}, {"k": "convert", "pair": "m-cm", "rows": [1]}),
+    ],
+    "wedo": [
+        ({"k": "bundles", "tens": 8, "ones": 3}, {"k": "column", "op": "+", "a": 36, "b": 47, "mode": "steps"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [23, 17, 12], "unit": "cm"}, [{"k": "barbuilder", "story": "Find the total length. Add 2 numbers that make 10 first.", "target": {"mode": "partwhole", "whole": "?", "parts": [23, 17, 12], "unit": "cm"}}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [23, 17, 12], "unit": "cm"}]),
+        ({"k": "convert", "pair": "cm-mm", "rows": [1, 2]}, {"k": "convert", "pair": "cm-mm", "rows": [1, 2]}),
+    ],
+    "youdo": [
+        ({"k": "bundles", "tens": 5, "ones": 9}, {"k": "column", "op": "+", "a": 34, "b": 25, "mode": "steps"}),
+        ({"k": "bundles", "tens": 8, "ones": 3}, {"k": "column", "op": "+", "a": 48, "b": 35, "mode": "steps"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [26, 14], "unit": "cm"}, [{"k": "barbuilder", "story": "A red ribbon is 26&nbsp;cm. A blue ribbon is 14&nbsp;cm. Find the total length.", "target": {"mode": "partwhole", "whole": "?", "parts": [26, 14], "unit": "cm"}}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [26, 14], "unit": "cm"}]),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [85, 47], "unit": "cm"}, {"k": "column", "op": "+", "a": 85, "b": 47, "mode": "steps"}),
+        ({"k": "ruler", "unit": "cm", "start": 0, "end": 9, "object": "ribbon", "length": 12, "mm": True}, {"k": "convert", "pair": "cm-mm", "rows": [1, 2, 3, 4]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [60, 50], "unit": "cm"}, {"k": "convert", "pair": "m-cm", "rows": [1]}),
+        ({"k": "ruler", "unit": "cm", "start": 0, "end": 9, "object": "ribbon", "length": 12, "mm": True}, {"k": "convert", "pair": "cm-mm", "rows": [1, 2, 3]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [9, 9, 9, 12, 12], "unit": "cm"}, [{"k": "barbuilder", "story": "A pattern has 3 red sticks. Each is 9&nbsp;cm. It has 2 blue sticks. Each is 12&nbsp;cm. Find the total length.", "target": {"mode": "partwhole", "whole": "?", "parts": [9, 9, 9, 12, 12], "unit": "cm"}}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [9, 9, 9, 12, 12], "unit": "cm"}]),
+    ],
+    "exit": [
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [54, 72], "unit": "cm"}, {"k": "convert", "pair": "m-cm", "rows": [1]}),
+        ({"k": "ruler", "unit": "cm", "start": 0, "end": 13, "object": "ribbon", "length": 15, "mm": True}, {"k": "convert", "pair": "cm-mm", "rows": [1, 5]}),
+    ],
+})

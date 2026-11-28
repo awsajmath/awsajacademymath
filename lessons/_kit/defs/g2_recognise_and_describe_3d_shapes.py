@@ -255,3 +255,82 @@ L["warm4_guides"] = [
          support=dict(concrete=["Make 45 and 38 with base 10.", "Join the cubes: 13. Swap 10 cubes for 1 rod.", "Count: 83."], visual=["Draw a number line from 45.", "Jump 30, then 5, then 3."],
                       say="“Tens first. Then make the next ten.”", tools=[{"k": "numberline", "from": 40, "to": 90, "step": 5, "labels": "all", "jumps": [[45, 75, "+30"], [75, 80, "+5"], [80, 83, "+3"]]}])),
 ]
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The 3D shape to turn first, then its net, then its faces as 2D shapes.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "equalgroups", "groups": 4, "each": 5}, {"k": "numberline", "from": 0, "to": 25, "step": 5, "labels": "all", "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"]]}, {"k": "array", "rows": 4, "cols": 5}],
+        [{"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "jumps": [[0, 4, "+4"], [4, 8, "+4"], [8, 12, "+4"], [12, 16, "+4"]]}, {"k": "hundred", "multiples": 4, "window": [1, 20]}, {"k": "equalgroups", "groups": 4, "each": 4, "total": "?", "answer": 16}],
+        [{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}, {"k": "patternblocks", "pieces": ["hexagon"]}, {"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], "show": ["sides"]}],
+        [{"k": "column", "op": "+", "a": 45, "b": 38}, {"k": "numberline", "from": 40, "to": 90, "step": 5, "labels": "all", "jumps": [[45, 75, "+30"], [75, 80, "+5"], [80, 83, "+3"]]}, {"k": "base10", "a": 45, "b": 38, "op": "+"}],
+    ],
+    "prereq": [
+        [{"k": "shapes3d", "shapes": ["cube"]}, {"k": "nets", "shape": "cube"}, {"k": "shapes2d", "shapes": ["square", "circle"]}],
+        [{"k": "shapes3d", "shapes": ["cube"]}, {"k": "nets", "shape": "cube"}, {"k": "shapes2d", "shape": "square", "show": ["sides"]}],
+        [{"k": "shapes2d", "shapes": ["rectangle"]}, {"k": "dots"}],
+    ],
+    "ido": [
+        [{"k": "shapes3d", "shapes": ["cube"]}, {"k": "nets", "shape": "cube"}, {"k": "shapes2d", "shapes": ["square"], "show": ["sides"]}],
+        [{"k": "shapes3d", "shapes": ["cuboid"]}, {"k": "nets", "shape": "cuboid"}, {"k": "shapes2d", "shapes": ["rectangle", "square"], "show": ["sides"]}],
+    ],
+    "wedo": [
+        [{"k": "shapes3d", "shapes": ["cube", "sphere", "cylinder"]}, {"k": "nets", "shape": "cube"}, {"k": "shapes2d", "shapes": ["square"], "show": ["sides"]}],
+        [{"k": "shapes3d", "shapes": ["square pyramid"]}, {"k": "nets", "shape": "square pyramid"}, {"k": "shapes2d", "shapes": ["square", "triangle"], "show": ["sides"]}],
+        [{"k": "shapes3d", "shapes": ["cone", "sphere", "cylinder"]}, {"k": "shapes2d", "shapes": ["circle"], "show": ["sides"]}],
+        [{"k": "shapes3d", "shapes": ["cube"]}, {"k": "nets", "shape": "cube"}, {"k": "shapes2d", "shapes": ["square"], "show": ["sides"]}],
+    ],
+    "youdo": [
+        [{"k": "shapes3d", "shapes": ["sphere"]}, {"k": "shapes2d", "shapes": ["circle"]}],
+        [{"k": "shapes3d", "shapes": ["cylinder"]}, {"k": "shapes2d", "shapes": ["circle"], "show": ["sides"]}],
+        [{"k": "shapes3d", "shapes": ["cylinder", "cone"]}, {"k": "shapes2d", "shapes": ["circle"], "show": ["sides"]}],
+        [{"k": "shapes3d", "shapes": ["triangular prism"]}, {"k": "nets", "shape": "triangular prism"}, {"k": "shapes2d", "shapes": ["triangle", "rectangle"], "show": ["sides"]}],
+        [{"k": "shapes3d", "shapes": ["cuboid", "square pyramid"]}, {"k": "nets", "shape": "cuboid"}, {"k": "shapes2d", "shapes": ["rectangle", "square"], "show": ["sides"]}],
+        [{"k": "shapes3d", "shapes": ["cube", "square pyramid", "cone"]}, {"k": "nets", "shape": "cube"}, {"k": "shapes2d", "shapes": ["square"], "show": ["sides"]}],
+        [{"k": "shapes3d", "shapes": ["cube"]}, {"k": "nets", "shape": "cube"}, {"k": "shapes2d", "shapes": ["square"], "show": ["sides"]}],
+        [{"k": "shapes3d", "shapes": ["cube"]}, {"k": "nets", "shape": "cube"}, {"k": "shapes2d", "shapes": ["square"], "show": ["sides"]}],
+    ],
+    "exit": [
+        [{"k": "shapes3d", "shape": "cuboid", "show": ["faces", "edges", "vertices", "faces2d"]}, {"k": "nets", "shape": "cuboid"}, {"k": "shapes2d", "shapes": ["rectangle", "square"], "show": ["sides"]}],
+        [{"k": "shapes3d", "shapes": ["cone"]}, {"k": "shapes2d", "shapes": ["circle"], "show": ["sides"]}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "equalgroups", "groups": 4, "each": 5}, {"k": "numberline", "from": 0, "to": 25, "step": 5, "labels": "all", "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"]]}),
+        ({"k": "equalgroups", "groups": 4, "each": 4, "total": "?", "answer": 16}, {"k": "hundred", "multiples": 4, "window": [1, 20]}),
+        ({"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}, {"k": "patternblocks", "pieces": ["hexagon"]}),
+        ([{"k": "base10", "a": 45, "b": 38, "op": "+"}, {"k": "bundles", "tens": 4, "ones": 5}], {"k": "numberline", "from": 40, "to": 90, "step": 5, "labels": "all", "jumps": [[45, 75, "+30"], [75, 80, "+5"], [80, 83, "+3"]]}),
+    ],
+    "prereq": [
+        ({"k": "shapes3d", "shape": "cube"}, {"k": "shapes2d", "shapes": ["square", "circle"]}),
+        ({"k": "shapes2d", "shape": "square", "show": ["sides"]}, {"k": "shapes3d", "shapes": ["cube"]}),
+        ({"k": "shapes2d", "shape": "rectangle", "show": ["sides"]}, [{"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides"]}, {"k": "shapes2d", "shapes": ["rectangle"]}]),
+    ],
+    "ido": [
+        ({"k": "shapes3d", "shape": "cube", "show": ["faces", "edges", "vertices", "faces2d"]}, {"k": "shapes2d", "shapes": ["square"], "show": ["sides"]}),
+        ({"k": "shapes3d", "shape": "cuboid", "show": ["faces", "edges", "vertices", "faces2d"]}, {"k": "shapes2d", "shapes": ["rectangle", "square"], "show": ["sides"]}),
+    ],
+    "wedo": [
+        ({"k": "shapes3d", "shapes": ["cube", "sphere", "cylinder"]}, {"k": "shapes2d", "shapes": ["square"], "show": ["sides"]}),
+        ({"k": "shapes3d", "shape": "square pyramid", "show": ["faces", "edges", "vertices", "faces2d"]}, {"k": "shapes2d", "shapes": ["square", "triangle"], "show": ["sides"]}),
+        ({"k": "shapes3d", "shapes": ["cone", "sphere", "cylinder"]}, {"k": "shapes2d", "shapes": ["circle"], "show": ["sides"]}),
+        ({"k": "shapes3d", "shape": "cube", "show": ["faces", "edges", "vertices", "faces2d"]}, {"k": "shapes2d", "shapes": ["square"], "show": ["sides"]}),
+    ],
+    "youdo": [
+        ({"k": "shapes3d", "shapes": ["sphere"]}, {"k": "shapes2d", "shapes": ["circle"]}),
+        ({"k": "shapes3d", "shape": "cylinder", "show": ["faces", "edges", "vertices", "faces2d"]}, {"k": "shapes2d", "shapes": ["circle"], "show": ["sides"]}),
+        ({"k": "shapes3d", "shapes": ["cylinder", "cone"]}, {"k": "shapes2d", "shapes": ["circle"], "show": ["sides"]}),
+        ({"k": "shapes3d", "shape": "triangular prism", "show": ["faces", "edges", "vertices", "faces2d"]}, {"k": "shapes2d", "shapes": ["triangle", "rectangle"], "show": ["sides"]}),
+        ({"k": "shapes3d", "shape": "cuboid", "show": ["faces", "edges", "vertices", "faces2d"]}, {"k": "shapes2d", "shapes": ["rectangle", "square"], "show": ["sides"]}),
+        ({"k": "shapes3d", "shapes": ["cube", "square pyramid", "cone"]}, {"k": "shapes2d", "shapes": ["square"], "show": ["sides"]}),
+        ({"k": "shapes3d", "shape": "cube", "show": ["faces", "edges", "vertices", "faces2d"]}, {"k": "shapes2d", "shapes": ["square"], "show": ["sides"]}),
+        ({"k": "shapes3d", "shapes": ["cube"]}, {"k": "shapes2d", "shapes": ["square"], "show": ["sides"]}),
+    ],
+    "exit": [
+        ({"k": "shapes3d", "shape": "cuboid", "show": ["faces", "edges", "vertices", "faces2d"]}, {"k": "shapes2d", "shapes": ["rectangle", "square"], "show": ["sides"]}),
+        ({"k": "shapes3d", "shapes": ["cone"]}, {"k": "shapes2d", "shapes": ["circle"], "show": ["sides"]}),
+    ],
+})

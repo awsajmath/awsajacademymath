@@ -280,3 +280,84 @@ _add_support(L, {
                 [BM(40, 20)]),
              _miss(12, 7)],
 })
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The two-way table first, then the part-whole model of a row, then the bar model.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 8, "count2": 7}, {"k": "partwhole", "whole": "?", "parts": [7, 8], "answer": 15}, {"k": "rekenrek", "beads": 20, "show": 15}],
+        [{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], "show": ["sides"]}, {"k": "dots"}],
+        [{"k": "coins", "coins": [10, 10, 10, 10, 10, 10, 10, 10, 10, 10]}, {"k": "numberline", "from": 10, "to": 100, "step": 5, "labels": [10, 20, 30, 40, 50, 60, 70, 80, 90, 100], "jumps": [[10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"], [40, 50, "+10"], [50, 60, "+10"], [60, 70, "+10"], [70, 80, "+10"], [80, 90, "+10"], [90, 100, "+10"]]}],
+        [{"k": "bundles", "tens": 6, "ones": 5}, {"k": "numberline", "from": 30, "to": 70, "step": 5, "jumps": [[65, 35, "−30"]]}, {"k": "base10", "a": 65, "b": 30, "op": "-"}],
+    ],
+    "prereq": [
+        [{"k": "datatable", "cols": ["Children"], "rows": ["Apple", "Pear"], "data": [[6], [4]], "corner": "Fruit"}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "ends"}],
+        [{"k": "partwhole", "whole": "?", "parts": [12, 7], "answer": 19}, {"k": "numberline", "from": 10, "to": 20, "step": 1, "labels": "ends"}],
+        [{"k": "partwhole", "whole": 10, "parts": [5, None]}, {"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [5, None]}],
+    ],
+    "ido": [
+        [{"k": "datatable", "cols": ["Boys", "Girls"], "rows": ["Swim", "Run"], "data": [[5, 4], [3, 6]]}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "ends"}],
+        [{"k": "datatable", "cols": ["Boys", "Girls"], "rows": ["Swim", "Run"], "data": [[5, 4], [3, 6]], "totals": "rows", "hideTotals": True}, {"k": "partwhole", "whole": 9, "parts": [5, None]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [5, 4], "answer": 9}],
+        [{"k": "datatable", "cols": ["Class A", "Class B"], "rows": ["Car"], "data": [[5, ""]], "totals": "rows"}, {"k": "partwhole", "whole": 10, "parts": [5, None]}, {"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [5, None]}],
+    ],
+    "wedo": [
+        [{"k": "datatable", "cols": ["Boys", "Girls"], "rows": ["Football", "Tennis"], "data": [[12, 8], [5, 9]]}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "ends"}],
+        [{"k": "datatable", "cols": ["Boys", "Girls"], "rows": ["Football", "Tennis"], "data": [[12, 8], [5, 9]], "totals": "rows", "hideTotals": True}, {"k": "partwhole", "whole": "?", "parts": [12, 8], "answer": 20}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 8], "answer": 20}],
+        [{"k": "datatable", "cols": ["Adults", "Children"], "rows": ["Saturday", "Sunday"], "data": [[42, 13], [30, 20]]}, {"k": "numberline", "from": 40, "to": 60, "step": 1, "labels": "ends"}],
+        [{"k": "datatable", "cols": ["Boys", "Girls"], "rows": ["Football", "Tennis"], "data": [[12, 8], [5, 9]], "totals": "rows"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 20}, {"label": "B", "value": 14}], "diff": "?"}],
+    ],
+    "youdo": [
+        [{"k": "datatable", "cols": ["Boys", "Girls"], "rows": ["Red", "Blue"], "data": [[4, 3], [2, 6]]}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "ends"}],
+        [{"k": "datatable", "cols": ["Class 1", "Class 2"], "rows": ["Apple", "Banana"], "data": [[7, 5], [3, 8]]}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "ends"}],
+        [{"k": "datatable", "cols": ["Class 1", "Class 2"], "rows": ["Apple", "Banana"], "data": [[7, 5], [3, 8]], "totals": "rows", "hideTotals": True}, {"k": "partwhole", "whole": "?", "parts": [7, 5], "answer": 12}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [7, 5], "answer": 12}],
+        [{"k": "datatable", "cols": ["Class A", "Class B"], "rows": ["Walk", "Bus"], "data": [[6, 4], ["", 5]], "totals": "rows", "hideTotals": True}, {"k": "partwhole", "whole": 8, "parts": [5, None]}, {"k": "barmodel", "mode": "partwhole", "whole": 8, "parts": [5, None]}],
+        [{"k": "datatable", "cols": ["Class 1", "Class 2"], "rows": ["Bike"], "data": [["", 3]], "totals": "rows"}, {"k": "partwhole", "whole": 7, "parts": [3, None]}, {"k": "barmodel", "mode": "partwhole", "whole": 7, "parts": [3, None]}],
+        [{"k": "datatable", "cols": ["Boys", "Girls"], "rows": ["Swim", "Run"], "data": [[8, 7], [3, 6]]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 15}, {"label": "B", "value": 9}], "diff": "?"}],
+        [{"k": "datatable", "cols": ["Boys", "Girls"], "rows": ["Cats", "Dogs"], "data": [[4, ""], ["", 4]], "totals": "both", "hideTotals": True}, {"k": "partwhole", "whole": 9, "parts": [4, None]}, {"k": "barmodel", "mode": "partwhole", "whole": 9, "parts": [4, None]}],
+        [{"k": "datatable", "cols": ["Boys", "Girls"], "rows": ["Red", "Blue"], "data": [[4, 3], [2, 6]]}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "ends"}],
+    ],
+    "exit": [
+        [{"k": "datatable", "cols": ["Class 3", "Class 4"], "rows": ["Football", "Rugby"], "data": [[22, 18], [12, 8]], "totals": "rows"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 40}, {"label": "B", "value": 20}], "diff": "?"}],
+        [{"k": "partwhole", "whole": 12, "parts": [7, None]}, {"k": "barmodel", "mode": "partwhole", "whole": 12, "parts": [7, None]}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 8, "count2": 7}, {"k": "partwhole", "whole": "?", "parts": [7, 8], "answer": 15}),
+        ({"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}, {"k": "dots"}),
+        ({"k": "coins", "coins": [10, 10, 10, 10, 10, 10, 10, 10, 10, 10]}, {"k": "numberline", "from": 10, "to": 100, "step": 5, "labels": [10, 20, 30, 40, 50, 60, 70, 80, 90, 100], "jumps": [[10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"], [40, 50, "+10"], [50, 60, "+10"], [60, 70, "+10"], [70, 80, "+10"], [80, 90, "+10"], [90, 100, "+10"]]}),
+        ([{"k": "base10", "a": 65, "b": 30, "op": "-"}, {"k": "bundles", "tens": 6, "ones": 5}], {"k": "numberline", "from": 30, "to": 70, "step": 5, "jumps": [[65, 35, "−30"]]}),
+    ],
+    "prereq": [
+        ({"k": "datatable", "cols": ["Children"], "rows": ["Apple", "Pear"], "data": [[6], [4]], "highlight": [[0, 0]]}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "ends"}),
+        ({"k": "numberline", "from": 10, "to": 20, "step": 1, "labels": "ends"}, {"k": "partwhole", "whole": "?", "parts": [12, 7], "answer": 19}),
+        ({"k": "cube", "towers": [10, 5]}, {"k": "partwhole", "whole": 10, "parts": [5, None]}),
+    ],
+    "ido": [
+        ({"k": "datatable", "cols": ["Boys", "Girls"], "rows": ["Swim", "Run"], "data": [[5, 4], [3, 6]], "highlight": [[1, 1]]}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "ends"}),
+        ({"k": "cube", "towers": [9, 5]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [5, 4], "answer": 9}),
+        ({"k": "cube", "towers": [10, 5]}, {"k": "partwhole", "whole": 10, "parts": [5, None]}),
+    ],
+    "wedo": [
+        ({"k": "datatable", "cols": ["Boys", "Girls"], "rows": ["Football", "Tennis"], "data": [[12, 8], [5, 9]], "highlight": [[0, 0]]}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "ends"}),
+        ({"k": "datatable", "cols": ["Boys", "Girls"], "rows": ["Football", "Tennis"], "data": [[12, 8], [5, 9]], "totals": "rows", "hideTotals": True}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 8], "answer": 20}),
+        ({"k": "datatable", "cols": ["Adults", "Children"], "rows": ["Saturday", "Sunday"], "data": [[42, 13], [30, 20]], "highlight": [[0, 0], [0, 1]]}, {"k": "numberline", "from": 40, "to": 60, "step": 1, "labels": "ends"}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 20}, {"label": "B", "value": 14}], "diff": "?"}, {"k": "datatable", "cols": ["Boys", "Girls"], "rows": ["Football", "Tennis"], "data": [[12, 8], [5, 9]], "totals": "rows"}),
+    ],
+    "youdo": [
+        ({"k": "datatable", "cols": ["Boys", "Girls"], "rows": ["Red", "Blue"], "data": [[4, 3], [2, 6]], "highlight": [[1, 1]]}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "ends"}),
+        ({"k": "datatable", "cols": ["Class 1", "Class 2"], "rows": ["Apple", "Banana"], "data": [[7, 5], [3, 8]], "highlight": [[1, 1]]}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "ends"}),
+        ({"k": "datatable", "cols": ["Class 1", "Class 2"], "rows": ["Apple", "Banana"], "data": [[7, 5], [3, 8]], "totals": "rows", "hideTotals": True}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [7, 5], "answer": 12}),
+        ({"k": "cube", "towers": [8, 5]}, {"k": "partwhole", "whole": 8, "parts": [5, None]}),
+        ({"k": "cube", "towers": [7, 3]}, {"k": "partwhole", "whole": 7, "parts": [3, None]}),
+        ({"k": "datatable", "cols": ["Boys", "Girls"], "rows": ["Swim", "Run"], "data": [[8, 7], [3, 6]], "totals": "rows", "hideTotals": True}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 15}, {"label": "B", "value": 9}], "diff": "?"}),
+        ({"k": "cube", "towers": [9, 4]}, {"k": "partwhole", "whole": 9, "parts": [4, None]}),
+        ({"k": "datatable", "cols": ["Boys", "Girls"], "rows": ["Red", "Blue"], "data": [[4, 3], [2, 6]], "totals": "cols", "hideTotals": True}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "ends"}),
+    ],
+    "exit": [
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 40}, {"label": "B", "value": 20}], "diff": "?"}, {"k": "datatable", "cols": ["Class 3", "Class 4"], "rows": ["Football", "Rugby"], "data": [[22, 18], [12, 8]], "totals": "rows"}),
+        ({"k": "cube", "towers": [12, 7]}, {"k": "partwhole", "whole": 12, "parts": [7, None]}),
+    ],
+})

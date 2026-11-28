@@ -324,3 +324,82 @@ warm(L, [
        "Count in 5s on fingers.", "Writing 11 (6 + 5). Response: “× means groups.”", [EQ(6, 5), ARR(6, 5)],
        S(["Make 6 groups of 5 counters. Count in 5s."], ["Draw 6 rows of 5 dots."], "“6 fives is 30.”", [ARR(6, 5)])),
 ])
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Coins first, then the bar model, then counting back or up on a number line.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "bundles", "tens": 9, "ones": 0}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[90, 60, "−30"]]}, {"k": "base10", "a": 90, "b": 30, "op": "-"}],
+        [{"k": "coins", "coins": [50, 10], "bills": [1, 1]}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": [0, 50, 60], "jumps": [[0, 50, "+50"], [50, 60, "+10"]], "label": "dirhams"}, {"k": "convert", "from": "QR", "to": "dh", "factor": 100, "rows": [1, 2]}],
+        [{"k": "numberline", "from": 30, "to": 100, "step": 5, "labels": "all", "jumps": [[35, 40, "+5"], [40, 100, "+60"]]}, {"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [35, "?"], "answer": 65}, {"k": "base10", "a": 100, "b": 35, "op": "-"}],
+        [{"k": "equalgroups", "groups": 6, "each": 5, "total": "?", "answer": 30}, {"k": "array", "rows": 6, "cols": 5, "showTotal": True}, {"k": "numberline", "from": 0, "to": 30, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"]]}],
+    ],
+    "prereq": [
+        [{"k": "numberline", "from": 0, "to": 100, "step": 1, "labels": "ends", "jumps": [[100, 60, "−40"]]}, {"k": "bundles", "tens": 10, "ones": 0}],
+        [{"k": "coins", "bills": [1], "coins": [50, 50]}, {"k": "numberline", "from": 0, "to": 100, "step": 5, "labels": [0, 50, 100], "jumps": [[0, 50, "+50"], [50, 100, "+50"]], "label": "dirhams"}],
+        [{"k": "coins", "bills": [1, 1, 1, 1, 1, 1, 1], "coins": []}, {"k": "numberline", "from": 0, "to": 7, "step": 1, "labels": [0, 1, 2, 3, 4, 5, 6, 7], "jumps": [[0, 1, "+1"], [1, 2, "+1"], [2, 3, "+1"], [3, 4, "+1"], [4, 5, "+1"], [5, 6, "+1"], [6, 7, "+1"]], "label": "riyals (QR)"}],
+    ],
+    "ido": [
+        [{"k": "coins", "bills": [5], "coins": [50]}, {"k": "barmodel", "mode": "partwhole", "whole": "QR 5 and 50 dh", "parts": ["QR 2 and 10 dh", "?"], "unit": "QR"}, {"k": "numberline", "from": 0, "to": 5, "step": 1, "labels": [0, 1, 2, 3, 4, 5], "jumps": [[0, 1, "+1"], [1, 2, "+1"], [2, 3, "+1"], [3, 4, "+1"], [4, 5, "+1"]], "label": "riyals (QR)"}],
+        [{"k": "coins", "bills": [5, 1], "coins": [10, 10]}, {"k": "barmodel", "mode": "partwhole", "whole": "QR 6 and 20 dh", "parts": ["QR 2 and 50 dh", "?"], "unit": "QR", "answer": "QR 3 and 70 dh"}, {"k": "numberline", "from": 0, "to": 20, "step": 5, "labels": [0, 10, 20], "jumps": [[0, 10, "+10"], [10, 20, "+10"]], "label": "dirhams"}],
+        [{"k": "coins", "coins": [50, 10, 5], "bills": [1, 1, 1]}, {"k": "numberline", "from": 3, "to": 5, "step": 1, "labels": "ends", "jumps": [[3.65, 4, "+35 dh"], [4, 5, "+QR 1"]]}],
+    ],
+    "wedo": [
+        [{"k": "numberline", "from": 2, "to": 8, "step": 1, "labels": "ends", "jumps": [[8, 3, "−QR 5"], [3, 2.25, "−75 dh"]]}, {"k": "coins", "bills": [1, 1, 1, 1, 1, 1, 1, 1]}],
+        [{"k": "coins", "bills": [1, 1, 1, 1], "coins": [50, 25, 5]}, {"k": "barmodel", "mode": "partwhole", "whole": "QR 4 and 80 dh", "parts": ["QR 2 and 65 dh", "?"], "unit": "QR"}, {"k": "numberline", "from": 0, "to": 80, "step": 5, "labels": [0, 50, 75, 80], "jumps": [[0, 50, "+50"], [50, 75, "+25"], [75, 80, "+5"]], "label": "dirhams"}],
+        [{"k": "coins", "bills": [1, 1, 1], "coins": [50]}, {"k": "barmodel", "mode": "partwhole", "whole": "QR 3 and 50 dh", "parts": ["QR 1 and 60 dh", "?"], "unit": "QR", "answer": "QR 1 and 90 dh"}, {"k": "numberline", "from": 0, "to": 3, "step": 1, "labels": [0, 1, 2, 3], "jumps": [[0, 1, "+1"], [1, 2, "+1"], [2, 3, "+1"]], "label": "riyals (QR)"}],
+    ],
+    "youdo": [
+        [{"k": "coins", "coins": [50, 25, 10, 5], "bills": [1, 1, 1, 1, 1, 1, 1]}, {"k": "barmodel", "mode": "partwhole", "whole": "QR 7 and 90 dh", "parts": ["QR 4 and 40 dh", "?"], "unit": "QR"}, {"k": "numberline", "from": 0, "to": 90, "step": 5, "labels": [0, 50, 75, 85, 90], "jumps": [[0, 50, "+50"], [50, 75, "+25"], [75, 85, "+10"], [85, 90, "+5"]], "label": "dirhams"}],
+        [{"k": "coins", "bills": [1, 1, 1, 1, 1], "coins": [50, 25]}, {"k": "barmodel", "mode": "partwhole", "whole": "QR 5 and 75 dh", "parts": ["QR 2 and 50 dh", "?"], "unit": "QR", "answer": "QR 3 and 25 dh"}, {"k": "numberline", "from": 0, "to": 75, "step": 5, "labels": [0, 50, 75], "jumps": [[0, 50, "+50"], [50, 75, "+25"]], "label": "dirhams"}],
+        [{"k": "column", "op": "-", "a": 85, "b": 37}, {"k": "coins", "coins": [50, 25, 10]}, {"k": "barmodel", "mode": "partwhole", "whole": 85, "parts": [37, "?"], "answer": 48}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "QR 8 and 86 dh", "parts": ["QR 7 and 96 dh", "?"], "unit": "QR"}, {"k": "coins", "coins": [50, 25, 10, 1], "bills": [1, 1, 1, 1, 1, 1, 1, 1]}, {"k": "numberline", "from": 0, "to": 86, "step": 1, "labels": [0, 50, 75, 85, 86], "jumps": [[0, 50, "+50"], [50, 75, "+25"], [75, 85, "+10"], [85, 86, "+1"]], "label": "dirhams"}],
+        [{"k": "coins", "bills": [1, 1, 1], "coins": [50]}, {"k": "barmodel", "mode": "partwhole", "whole": "QR 3 and 50 dh", "parts": ["QR 1 and 60 dh", "?"], "unit": "QR", "answer": "QR 1 and 90 dh"}, {"k": "numberline", "from": 0, "to": 3, "step": 1, "labels": [0, 1, 2, 3], "jumps": [[0, 1, "+1"], [1, 2, "+1"], [2, 3, "+1"]], "label": "riyals (QR)"}],
+        [{"k": "coins", "bills": [1, 1, 1, 1, 1, 1], "coins": []}, {"k": "barmodel", "mode": "partwhole", "whole": "QR 6", "parts": ["QR 2 and 40 dh", "?"], "unit": "QR", "answer": "QR 3 and 60 dh"}, {"k": "numberline", "from": 0, "to": 6, "step": 1, "labels": [0, 1, 2, 3, 4, 5, 6], "jumps": [[0, 1, "+1"], [1, 2, "+1"], [2, 3, "+1"], [3, 4, "+1"], [4, 5, "+1"], [5, 6, "+1"]], "label": "riyals (QR)"}],
+        [{"k": "coins", "bills": [10]}, {"k": "barmodel", "mode": "partwhole", "whole": "QR 10", "parts": ["QR 6 and 75 dh", "?"], "unit": "QR"}, {"k": "barbuilder", "story": "Huda has QR&nbsp;10. She buys a book for QR&nbsp;4&nbsp;and&nbsp;50&nbsp;dh. She buys juice for QR&nbsp;2&nbsp;and&nbsp;25&nbsp;dh. How much money is left?", "target": {"mode": "partwhole", "whole": "QR 10", "parts": ["QR 6 and 75 dh", "?"], "unit": "QR"}}],
+        [{"k": "coins", "coins": [50, 25, 10], "bills": [1, 1, 1, 1]}, {"k": "numberline", "from": 4, "to": 5, "step": 1, "labels": "ends", "jumps": [[4.85, 5, "+15 dh"]]}],
+    ],
+    "exit": [
+        [{"k": "coins", "coins": [50, 25], "bills": [1, 1, 1, 1, 1, 1]}, {"k": "barmodel", "mode": "partwhole", "whole": "QR 6 and 75 dh", "parts": ["QR 2 and 40 dh", "?"], "unit": "QR", "answer": "QR 4 and 35 dh"}, {"k": "numberline", "from": 0, "to": 75, "step": 5, "labels": [0, 50, 75], "jumps": [[0, 50, "+50"], [50, 75, "+25"]], "label": "dirhams"}],
+        [{"k": "coins", "coins": [50, 25, 5], "bills": [1, 1, 1, 1]}, {"k": "barmodel", "mode": "partwhole", "whole": "QR 4 and 80 dh", "parts": ["QR 1 and 90 dh", "?"], "unit": "QR", "answer": "QR 2 and 90 dh"}, {"k": "numberline", "from": 0, "to": 80, "step": 5, "labels": [0, 50, 75, 80], "jumps": [[0, 50, "+50"], [50, 75, "+25"], [75, 80, "+5"]], "label": "dirhams"}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ([{"k": "base10", "a": 90, "b": 30, "op": "-"}, {"k": "bundles", "tens": 9, "ones": 0}], {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[90, 60, "−30"]]}),
+        ({"k": "coins", "coins": [50, 10], "bills": [1, 1]}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": [0, 50, 60], "jumps": [[0, 50, "+50"], [50, 60, "+10"]], "label": "dirhams"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [35, "?"], "answer": 65}, {"k": "numberline", "from": 30, "to": 100, "step": 5, "labels": "all", "jumps": [[35, 40, "+5"], [40, 100, "+60"]]}),
+        ({"k": "equalgroups", "groups": 6, "each": 5, "total": "?", "answer": 30}, {"k": "array", "rows": 6, "cols": 5, "showTotal": True}),
+    ],
+    "prereq": [
+        ({"k": "bundles", "tens": 10, "ones": 0}, {"k": "numberline", "from": 0, "to": 100, "step": 1, "labels": "ends", "jumps": [[100, 60, "−40"]]}),
+        ({"k": "coins", "bills": [1], "coins": [50, 50]}, {"k": "numberline", "from": 0, "to": 100, "step": 5, "labels": [0, 50, 100], "jumps": [[0, 50, "+50"], [50, 100, "+50"]], "label": "dirhams"}),
+        ({"k": "coins", "bills": [1, 1, 1, 1, 1, 1, 1], "coins": []}, {"k": "numberline", "from": 0, "to": 7, "step": 1, "labels": [0, 1, 2, 3, 4, 5, 6, 7], "jumps": [[0, 1, "+1"], [1, 2, "+1"], [2, 3, "+1"], [3, 4, "+1"], [4, 5, "+1"], [5, 6, "+1"], [6, 7, "+1"]], "label": "riyals (QR)"}),
+    ],
+    "ido": [
+        ({"k": "coins", "bills": [5], "coins": [50]}, {"k": "barmodel", "mode": "partwhole", "whole": "QR 5 and 50 dh", "parts": ["QR 2 and 10 dh", "?"], "unit": "QR"}),
+        ({"k": "coins", "bills": [5, 1], "coins": [10, 10]}, {"k": "barmodel", "mode": "partwhole", "whole": "QR 6 and 20 dh", "parts": ["QR 2 and 50 dh", "?"], "unit": "QR", "answer": "QR 3 and 70 dh"}),
+        ({"k": "coins", "coins": [50, 10, 5], "bills": [1, 1, 1]}, {"k": "numberline", "from": 3, "to": 5, "step": 1, "labels": "ends", "jumps": [[3.65, 4, "+35 dh"], [4, 5, "+QR 1"]]}),
+    ],
+    "wedo": [
+        ({"k": "coins", "bills": [1, 1, 1, 1, 1, 1, 1, 1]}, {"k": "numberline", "from": 2, "to": 8, "step": 1, "labels": "ends", "jumps": [[8, 3, "−QR 5"], [3, 2.25, "−75 dh"]]}),
+        ({"k": "coins", "bills": [1, 1, 1, 1], "coins": [50, 25, 5]}, {"k": "barmodel", "mode": "partwhole", "whole": "QR 4 and 80 dh", "parts": ["QR 2 and 65 dh", "?"], "unit": "QR"}),
+        ({"k": "coins", "bills": [1, 1, 1], "coins": [50]}, {"k": "barmodel", "mode": "partwhole", "whole": "QR 3 and 50 dh", "parts": ["QR 1 and 60 dh", "?"], "unit": "QR", "answer": "QR 1 and 90 dh"}),
+    ],
+    "youdo": [
+        ({"k": "coins", "coins": [50, 25, 10, 5], "bills": [1, 1, 1, 1, 1, 1, 1]}, {"k": "barmodel", "mode": "partwhole", "whole": "QR 7 and 90 dh", "parts": ["QR 4 and 40 dh", "?"], "unit": "QR"}),
+        ({"k": "coins", "bills": [1, 1, 1, 1, 1], "coins": [50, 25]}, {"k": "barmodel", "mode": "partwhole", "whole": "QR 5 and 75 dh", "parts": ["QR 2 and 50 dh", "?"], "unit": "QR", "answer": "QR 3 and 25 dh"}),
+        ({"k": "coins", "coins": [50, 25, 10]}, {"k": "column", "op": "-", "a": 85, "b": 37}),
+        ({"k": "coins", "coins": [50, 25, 10, 1], "bills": [1, 1, 1, 1, 1, 1, 1, 1]}, {"k": "barmodel", "mode": "partwhole", "whole": "QR 8 and 86 dh", "parts": ["QR 7 and 96 dh", "?"], "unit": "QR"}),
+        ({"k": "coins", "bills": [1, 1, 1], "coins": [50]}, {"k": "barmodel", "mode": "partwhole", "whole": "QR 3 and 50 dh", "parts": ["QR 1 and 60 dh", "?"], "unit": "QR", "answer": "QR 1 and 90 dh"}),
+        ({"k": "coins", "bills": [1, 1, 1, 1, 1, 1], "coins": []}, {"k": "barmodel", "mode": "partwhole", "whole": "QR 6", "parts": ["QR 2 and 40 dh", "?"], "unit": "QR", "answer": "QR 3 and 60 dh"}),
+        ({"k": "coins", "bills": [10]}, {"k": "barmodel", "mode": "partwhole", "whole": "QR 10", "parts": ["QR 6 and 75 dh", "?"], "unit": "QR"}),
+        ({"k": "coins", "coins": [50, 25, 10], "bills": [1, 1, 1, 1]}, {"k": "numberline", "from": 4, "to": 5, "step": 1, "labels": "ends", "jumps": [[4.85, 5, "+15 dh"]]}),
+    ],
+    "exit": [
+        ({"k": "coins", "coins": [50, 25], "bills": [1, 1, 1, 1, 1, 1]}, {"k": "barmodel", "mode": "partwhole", "whole": "QR 6 and 75 dh", "parts": ["QR 2 and 40 dh", "?"], "unit": "QR", "answer": "QR 4 and 35 dh"}),
+        ({"k": "coins", "coins": [50, 25, 5], "bills": [1, 1, 1, 1]}, {"k": "barmodel", "mode": "partwhole", "whole": "QR 4 and 80 dh", "parts": ["QR 1 and 90 dh", "?"], "unit": "QR", "answer": "QR 2 and 90 dh"}),
+    ],
+})

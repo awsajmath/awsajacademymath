@@ -301,3 +301,84 @@ warm(L, [
       S(["Build 65. Take away 4 rods.", "Count: 2 rods and 5 cubes, 25."], ["Draw 6 sticks and 5 dots. Cross out 4 sticks."], "“Only the tens change.”",
         [BUN(65), COL("-", 65, 40)])),
 ])
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The table first, then the tally, then the ruler or number line.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "coins", "coins": [25, 5, 1]}, {"k": "numberline", "from": 20, "to": 35, "step": 1, "labels": [20, 25, 30, 35], "marks": [25, 30, 31]}, {"k": "pvchart", "digits": 25}],
+        [{"k": "numberline", "from": 20, "to": 45, "step": 5, "labels": "all", "marks": [40]}, {"k": "pvchart", "digits": 40}, {"k": "hundred", "shade": [40]}],
+        [{"k": "equalgroups", "groups": 7, "each": 5, "total": "?", "answer": 35}, {"k": "array", "rows": 7, "cols": 5, "showTotal": True}, {"k": "numberline", "from": 0, "to": 35, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"], [30, 35, "+5"]]}],
+        [{"k": "bundles", "tens": 6, "ones": 5}, {"k": "column", "op": "-", "a": 65, "b": 40}, {"k": "base10", "a": 65, "b": 40, "op": "-"}],
+    ],
+    "prereq": [
+        [{"k": "datatable", "cols": ["Toys"], "rows": ["Ali", "Noor"], "data": [[4], [6]], "corner": "Name"}, {"k": "tally", "cats": ["Ali", "Noor"], "counts": [4, 6]}],
+        [{"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 3, "object": "crayon"}, {"k": "numberline", "from": 0, "to": 4, "step": 1, "labels": "all", "marks": [3]}],
+        [{"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 3.75, "object": "stick"}, {"k": "numberline", "from": 0, "to": 4, "step": 1, "labels": "all", "marks": [4]}],
+    ],
+    "ido": [
+        [{"k": "datatable", "cols": ["Length (in)"], "rows": ["A pencil", "B crayon", "C eraser"], "data": [[""], [""], [""]], "corner": "Object"}, {"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 6, "object": "ribbon"}, {"k": "numberline", "from": 0, "to": 7, "step": 1, "labels": "all", "marks": [6, 3, 2]}],
+        [{"k": "datatable", "cols": ["Length (in)"], "rows": ["pencil", "crayon", "eraser"], "data": [[6], [3], [2]], "corner": "Object"}, {"k": "tally", "cats": ["pencil", "crayon", "eraser"], "counts": [6, 3, 2]}, {"k": "numberline", "from": 0, "to": 7, "step": 1, "labels": "all", "marks": [6, 3, 2]}],
+        [{"k": "datatable", "cols": ["Length (in)"], "rows": ["Omar", "Sara", "Ali", "Noor"], "data": [[9], [9], [10], [9]], "corner": "Name"}, {"k": "tally", "cats": ["9 inches", "10 inches"], "counts": [3, 1]}],
+    ],
+    "wedo": [
+        [{"k": "datatable", "cols": ["Length (cm)"], "rows": ["A ribbon", "B stick", "C glue"], "data": [[""], [""], [""]], "corner": "Object"}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 8, "object": "ribbon"}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [8, 5, 7]}],
+        [{"k": "datatable", "cols": ["Length (in)"], "rows": ["Omar", "Sara", "Ali", "Noor"], "data": [[5], [7], [4], [7]], "corner": "Name"}, {"k": "tally", "cats": ["Omar", "Sara", "Ali", "Noor"], "counts": [5, 7, 4, 7]}, {"k": "numberline", "from": 0, "to": 8, "step": 1, "labels": "all", "marks": [5, 7, 4, 7]}],
+        [{"k": "datatable", "cols": ["Length (in)"], "rows": ["Omar", "Sara", "Ali", "Noor"], "data": [[5], [7], [4], [7]], "corner": "Name"}, {"k": "tally", "cats": ["Omar", "Sara", "Ali", "Noor"], "counts": [5, 7, 4, 7]}],
+        [{"k": "datatable", "cols": ["How many"], "rows": ["4", "5", "6"], "data": [[""], [""], [""]], "corner": "Length (in)"}, {"k": "tally", "cats": ["4 in", "5 in", "6 in"], "counts": [1, 1, 3]}],
+    ],
+    "youdo": [
+        [{"k": "datatable", "cols": ["Length (in)"], "rows": ["A straw", "B crayon"], "data": [[""], [""]], "corner": "Object"}, {"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 4, "object": "ribbon"}, {"k": "numberline", "from": 0, "to": 5, "step": 1, "labels": "all", "marks": [4, 3]}],
+        [{"k": "datatable", "cols": ["Length (cm)"], "rows": ["eraser", "glue", "ribbon"], "data": [[4], [8], [10]], "corner": "Object"}, {"k": "tally", "cats": ["eraser", "glue", "ribbon"], "counts": [4, 8, 10]}, {"k": "numberline", "from": 0, "to": 11, "step": 1, "labels": "all", "marks": [4, 8, 10]}],
+        [{"k": "datatable", "cols": ["Length (in)"], "rows": ["brush", "marker", "straw"], "data": [[7], [5], [6]], "corner": "Object"}, {"k": "tally", "cats": ["brush", "marker", "straw"], "counts": [7, 5, 6]}],
+        [{"k": "datatable", "cols": ["Length (cm)"], "rows": ["A eraser", "B crayon", "C stick"], "data": [[""], [""], [""]], "corner": "Object"}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 4, "object": "ribbon"}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [4, 7, 9]}],
+        [{"k": "datatable", "cols": ["How many"], "rows": ["3", "4", "5"], "data": [[""], [""], [""]], "corner": "Length (in)"}, {"k": "tally", "cats": ["3 in", "4 in", "5 in"], "counts": [3, 1, 1]}],
+        [{"k": "datatable", "cols": ["Length (in)"], "rows": ["Mariam", "Hamad"], "data": [[8], [6]], "corner": "Name"}, {"k": "tally", "cats": ["Mariam", "Hamad"], "counts": [8, 6]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Hamad", "value": 6}, {"label": "Mariam", "value": 8}], "diff": "?", "unit": "inches", "answer": 2}],
+        [{"k": "datatable", "cols": ["Length (in)"], "rows": ["Yusuf", "Fatima", "Hamad", "Sara", "Ali"], "data": [[24], [25], [24], [24], [23]], "corner": "Name"}, {"k": "tally", "cats": ["23", "24", "25"], "counts": [1, 3, 1]}],
+        [{"k": "datatable", "cols": ["Length (in)"], "rows": ["pencil", "crayon"], "data": [[7], [4]], "corner": "Object"}, {"k": "tally", "cats": ["pencil", "crayon"], "counts": [7, 4]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "crayon", "value": 4}, {"label": "pencil", "value": 7}], "diff": "?", "unit": "inches", "answer": 3}],
+    ],
+    "exit": [
+        [{"k": "datatable", "cols": ["Length (in)"], "rows": ["A pencil", "B crayon"], "data": [[""], [""]], "corner": "Object"}, {"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 5, "object": "ribbon"}, {"k": "numberline", "from": 0, "to": 6, "step": 1, "labels": "all", "marks": [5, 4]}],
+        [{"k": "datatable", "cols": ["Length (in)"], "rows": ["key", "spoon", "brush"], "data": [[3], [6], [7]], "corner": "Object"}, {"k": "tally", "cats": ["key", "spoon", "brush"], "counts": [3, 6, 7]}, {"k": "numberline", "from": 0, "to": 8, "step": 1, "labels": "all", "marks": [3, 6, 7]}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "coins", "coins": [25, 5, 1]}, {"k": "numberline", "from": 20, "to": 35, "step": 1, "labels": [20, 25, 30, 35], "marks": [25, 30, 31]}),
+        ({"k": "numberline", "from": 20, "to": 45, "step": 5, "labels": "all", "marks": [25, 30, 35, 40]}, {"k": "pvchart", "digits": 40}),
+        ({"k": "equalgroups", "groups": 7, "each": 5, "total": "?", "answer": 35}, {"k": "array", "rows": 7, "cols": 5, "showTotal": True}),
+        ([{"k": "base10", "a": 65, "b": 40, "op": "-"}, {"k": "pvchart", "digits": 65}], {"k": "bundles", "tens": 6, "ones": 5}),
+    ],
+    "prereq": [
+        ({"k": "datatable", "cols": ["Toys"], "rows": ["Ali", "Noor"], "data": [[4], [6]], "corner": "Name"}, {"k": "tally", "cats": ["Ali", "Noor"], "counts": [4, 6]}),
+        ({"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 3, "object": "crayon"}, {"k": "numberline", "from": 0, "to": 4, "step": 1, "labels": "all", "marks": [3]}),
+        ({"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 3.75, "object": "stick"}, {"k": "numberline", "from": 3, "to": 4, "step": 1, "labels": "all", "marks": [4]}),
+    ],
+    "ido": [
+        ({"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 6, "object": "ribbon"}, {"k": "datatable", "cols": ["Length (in)"], "rows": ["A pencil", "B crayon", "C eraser"], "data": [[""], [""], [""]], "corner": "Object"}),
+        ({"k": "datatable", "cols": ["Length (in)"], "rows": ["pencil", "crayon", "eraser"], "data": [[6], [3], [2]], "corner": "Object"}, {"k": "numberline", "from": 0, "to": 7, "step": 1, "labels": "all", "marks": [6, 3, 2]}),
+        ({"k": "datatable", "cols": ["Length (in)"], "rows": ["Omar", "Sara", "Ali", "Noor"], "data": [[9], [9], [10], [9]], "corner": "Name"}, {"k": "tally", "cats": ["9 inches", "10 inches"], "counts": [3, 1]}),
+    ],
+    "wedo": [
+        ({"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 8, "object": "ribbon"}, {"k": "datatable", "cols": ["Length (cm)"], "rows": ["A ribbon", "B stick", "C glue"], "data": [[""], [""], [""]], "corner": "Object"}),
+        ({"k": "datatable", "cols": ["Length (in)"], "rows": ["Omar", "Sara", "Ali", "Noor"], "data": [[5], [7], [4], [7]], "corner": "Name"}, {"k": "numberline", "from": 0, "to": 8, "step": 1, "labels": "all", "marks": [5, 7, 4, 7]}),
+        ({"k": "datatable", "cols": ["Length (in)"], "rows": ["Omar", "Sara", "Ali", "Noor"], "data": [[5], [7], [4], [7]], "corner": "Name"}, {"k": "tally", "cats": ["Omar", "Sara", "Ali", "Noor"], "counts": [5, 7, 4, 7]}),
+        ({"k": "tally", "cats": ["4 in", "5 in", "6 in"], "counts": [1, 1, 3]}, {"k": "datatable", "cols": ["How many"], "rows": ["4", "5", "6"], "data": [["?"], ["?"], ["?"]], "corner": "Length (in)", "answers": [1, 1, 3]}),
+    ],
+    "youdo": [
+        ({"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 4, "object": "ribbon"}, {"k": "datatable", "cols": ["Length (in)"], "rows": ["A straw", "B crayon"], "data": [[""], [""]], "corner": "Object"}),
+        ({"k": "datatable", "cols": ["Length (cm)"], "rows": ["eraser", "glue", "ribbon"], "data": [[4], [8], [10]], "corner": "Object"}, {"k": "numberline", "from": 0, "to": 11, "step": 1, "labels": "all", "marks": [4, 8, 10]}),
+        ({"k": "datatable", "cols": ["Length (in)"], "rows": ["brush", "marker", "straw"], "data": [[7], [5], [6]], "corner": "Object"}, {"k": "tally", "cats": ["brush", "marker", "straw"], "counts": [7, 5, 6]}),
+        ({"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 4, "object": "ribbon"}, {"k": "datatable", "cols": ["Length (cm)"], "rows": ["A eraser", "B crayon", "C stick"], "data": [[""], [""], [""]], "corner": "Object"}),
+        ({"k": "tally", "cats": ["3 in", "4 in", "5 in"], "counts": [3, 1, 1]}, {"k": "datatable", "cols": ["How many"], "rows": ["3", "4", "5"], "data": [["?"], ["?"], ["?"]], "corner": "Length (in)", "answers": [3, 1, 1]}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Hamad", "value": 6}, {"label": "Mariam", "value": 8}], "diff": "?", "unit": "inches", "answer": 2}, {"k": "datatable", "cols": ["Length (in)"], "rows": ["Mariam", "Hamad"], "data": [[8], [6]], "corner": "Name"}),
+        ({"k": "tally", "cats": ["23", "24", "25"], "counts": [1, 3, 1]}, {"k": "datatable", "cols": ["Length (in)"], "rows": ["Yusuf", "Fatima", "Hamad", "Sara", "Ali"], "data": [[24], [25], [24], [24], [23]], "corner": "Name"}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "crayon", "value": 4}, {"label": "pencil", "value": 7}], "diff": "?", "unit": "inches", "answer": 3}, {"k": "datatable", "cols": ["Length (in)"], "rows": ["pencil", "crayon"], "data": [[7], [4]], "corner": "Object"}),
+    ],
+    "exit": [
+        ({"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 5, "object": "ribbon"}, {"k": "datatable", "cols": ["Length (in)"], "rows": ["A pencil", "B crayon"], "data": [[""], [""]], "corner": "Object"}),
+        ({"k": "datatable", "cols": ["Length (in)"], "rows": ["key", "spoon", "brush"], "data": [[3], [6], [7]], "corner": "Object"}, {"k": "numberline", "from": 0, "to": 8, "step": 1, "labels": "all", "marks": [3, 6, 7]}),
+    ],
+})

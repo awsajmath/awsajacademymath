@@ -312,3 +312,82 @@ close_gaps(L, {
          ell="Frame: “After 250 comes ___.”", tier2="Count in 50s on a 0 to 500 number line.", watch="Writing 260 (added 10). Response: “Each jump is 50.”", tools=[NLJ(0, 500, 50, [[150, 200, "+50"], [200, 250, "+50"], [250, 300, "+50"]])],
          support=S(["Lay 50 dh coins in a row: 150, 200, 250.", "Add one more 50: 300."], ["Draw a line 0 to 500 in 50s.", "Jump 50 from 250."], "“250 and 50 more is 300.”", [NLJ(0, 500, 50, [[150, 200, "+50"], [200, 250, "+50"], [250, 300, "+50"]])])),
 ])
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The estimate line (place it, then check) first, then the labelled number line, then the place value chart.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 10, "count2": 5}, {"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all", "jumps": [[15, 10, "−5"], [10, 9, "−1"]]}, {"k": "partwhole", "whole": 15, "parts": [6, "?"], "answer": 9}],
+        [{"k": "coins", "coins": [25, 25]}, {"k": "numberline", "from": 25, "to": 50, "step": 5, "labels": [25, 50], "jumps": [[25, 50, "+25"]]}],
+        [{"k": "array", "rows": 3, "cols": 4, "showTotal": True}, {"k": "equalgroups", "groups": 3, "each": 4, "total": "?", "answer": 12}, {"k": "grid", "cols": 4, "rows": 3}],
+        [{"k": "numberline", "from": 0, "to": 500, "step": 50, "labels": "all", "jumps": [[150, 200, "+50"], [200, 250, "+50"], [250, 300, "+50"]]}, {"k": "countingstick", "step": 50, "ask": [6]}, {"k": "coins", "coins": [50, 50, 50, 50, 50, 50]}],
+    ],
+    "prereq": [
+        [{"k": "estimateline", "from": 0, "to": 10, "n": 5, "half": True, "ticks": "none"}, {"k": "numberline", "from": 0, "to": 10, "labels": "all", "marks": [5]}, {"k": "barmodel", "mode": "share", "total": 10, "groups": 2, "each": "?", "answer": 5}],
+        [{"k": "estimateline", "from": 0, "to": 100, "n": 50, "half": True, "ticks": "none"}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "ends", "marks": [{"at": 50, "show": "?"}], "answer": 50}],
+        [{"k": "estimateline", "from": 0, "to": 1000, "n": 500, "half": True, "ticks": "none"}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "ends", "marks": [{"at": 500, "show": "?"}], "answer": 500}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 1000}],
+    ],
+    "ido": [
+        [{"k": "estimateline", "from": 0, "to": 1000, "n": 450, "half": True, "ticks": "none"}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": [0, 100, 200, 500, 800, 900, 1000], "marks": [{"at": 450, "show": "?"}, {"at": 850, "show": "?"}], "answers": [450, 850]}, {"k": "flat"}],
+        [{"k": "estimateline", "from": 0, "to": 50, "n": 25, "half": True, "ticks": "none"}, {"k": "numberline", "from": 0, "to": 50, "step": 5, "labels": [0, 25, 50], "marks": [25, {"at": 30, "show": "?"}], "answer": 30}],
+    ],
+    "wedo": [
+        [{"k": "estimateline", "from": 100, "to": 200, "n": 120, "half": True, "ticks": "none"}, {"k": "numberline", "from": 100, "to": 200, "step": 10, "labels": [100, 110, 150, 200], "marks": [{"at": 120, "show": "?"}, {"at": 185, "show": "?"}], "answers": [120, 185]}],
+        [{"k": "estimateline", "from": 200, "to": 300, "n": 250, "half": True, "ticks": "none"}, {"k": "numberline", "from": 200, "to": 300, "step": 25, "labels": "all", "marks": [250]}],
+        [{"k": "estimateline", "from": 0, "to": 1000, "n": 50, "half": True, "ticks": "none"}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": [0, 500, 1000], "marks": [{"at": 50, "show": "?"}, {"at": 350, "show": "?"}, {"at": 750, "show": "?"}], "answers": [50, 350, 750]}],
+        [{"k": "estimateline", "from": 0, "to": 1000, "n": 300, "half": True, "ticks": "none"}, {"k": "numberline", "from": 0, "to": 1000, "step": 500, "labels": "all", "marks": [300, 500, 800]}],
+    ],
+    "youdo": [
+        [{"k": "estimateline", "from": 600, "to": 800, "n": 700, "half": True, "ticks": "none"}, {"k": "numberline", "from": 600, "to": 800, "step": 100, "labels": "ends", "marks": [{"at": 700, "show": "?"}], "answer": 700}],
+        [{"k": "estimateline", "from": 300, "to": 400, "n": 320, "half": True, "ticks": "none"}, {"k": "numberline", "from": 300, "to": 400, "step": 10, "labels": [300, 350, 400], "marks": [320]}],
+        [{"k": "estimateline", "from": 0, "to": 1000, "n": 99, "half": True, "ticks": "none"}, {"k": "numberline", "from": 0, "to": 1000, "step": 500, "labels": "all", "marks": [99, 500, 501]}],
+        [{"k": "estimateline", "from": 300, "to": 400, "n": 315, "half": True, "ticks": "none"}, {"k": "numberline", "from": 300, "to": 400, "step": 10, "labels": [300, 350, 400], "marks": [{"at": 315, "show": "?"}, {"at": 355, "show": "?"}, {"at": 385, "show": "?"}], "answers": [315, 355, 385]}],
+        [{"k": "estimateline", "from": 0, "to": 1000, "n": 250, "half": True, "ticks": "none"}, {"k": "numberline", "from": 0, "to": 1000, "step": 250, "labels": [0, 500, 1000], "marks": [{"at": 250, "show": "?"}, {"at": 750, "show": "?"}], "answers": [250, 750]}],
+        [{"k": "estimateline", "from": 500, "to": 600, "n": 550, "half": True, "ticks": "none"}, {"k": "numberline", "from": 500, "to": 600, "step": 50, "labels": "all", "marks": [550]}],
+        [{"k": "estimateline", "from": 100, "to": 200, "n": 109, "half": True, "ticks": "none"}, {"k": "numberline", "from": 100, "to": 200, "step": 10, "labels": [100, 150, 200], "marks": [{"at": 109, "show": "?"}], "answer": 109}],
+        [{"k": "estimateline", "from": 0, "to": 1000, "n": 400, "half": True, "ticks": "none"}, {"k": "numberline", "from": 0, "to": 1000, "step": 500, "labels": "all", "marks": [400]}],
+    ],
+    "exit": [
+        [{"k": "estimateline", "from": 900, "to": 1000, "n": 934, "half": True, "ticks": "none"}, {"k": "numberline", "from": 900, "to": 1000, "step": 10, "labels": [900, 950, 1000], "marks": [934, 950]}],
+        [{"k": "estimateline", "from": 0, "to": 1000, "n": 250, "half": True, "ticks": "none"}, {"k": "numberline", "from": 0, "to": 1000, "step": 250, "labels": "all", "marks": [250, 500]}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 10, "count2": 5}, {"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all", "jumps": [[15, 10, "−5"], [10, 9, "−1"]]}),
+        ({"k": "coins", "coins": [25, 25]}, {"k": "numberline", "from": 25, "to": 50, "step": 5, "labels": [25, 50], "jumps": [[25, 50, "+25"]]}),
+        ({"k": "array", "rows": 3, "cols": 4, "showTotal": True}, {"k": "equalgroups", "groups": 3, "each": 4, "total": "?", "answer": 12}),
+        ({"k": "coins", "coins": [50, 50, 50, 50, 50, 50]}, {"k": "numberline", "from": 0, "to": 500, "step": 50, "labels": "all", "jumps": [[150, 200, "+50"], [200, 250, "+50"], [250, 300, "+50"]]}),
+    ],
+    "prereq": [
+        ({"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [5]}, [{"k": "estimateline", "from": 0, "to": 10, "n": 5, "half": True, "ticks": "none"}, {"k": "barmodel", "mode": "share", "total": 10, "groups": 2, "each": "?", "answer": 5}]),
+        ({"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "ends", "marks": [50]}, [{"k": "estimateline", "from": 0, "to": 100, "n": 50, "half": True, "ticks": "none"}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "ends", "marks": [{"at": 50, "show": "?"}], "answer": 50}]),
+        ([{"k": "base10", "a": 1000, "op": "show"}, {"k": "pvchart", "digits": 1000}], {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "ends", "marks": [{"at": 500, "show": "?"}], "answer": 500}),
+    ],
+    "ido": [
+        ({"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": [0, 100, 200, 500, 800, 900, 1000], "marks": [{"at": 450, "show": "?"}, {"at": 850, "show": "?"}], "answers": [450, 850]}, [{"k": "estimateline", "from": 0, "to": 1000, "n": 450, "half": True, "ticks": "none"}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": [0, 100, 200, 500, 800, 900, 1000], "marks": [{"at": 450, "show": "?"}, {"at": 850, "show": "?"}], "answers": [450, 850]}]),
+        ({"k": "numberline", "from": 0, "to": 50, "step": 5, "labels": [0, 25, 50], "marks": [25, 30]}, [{"k": "estimateline", "from": 0, "to": 50, "n": 25, "half": True, "ticks": "none"}, {"k": "numberline", "from": 0, "to": 50, "step": 5, "labels": [0, 25, 50], "marks": [25, {"at": 30, "show": "?"}], "answer": 30}]),
+    ],
+    "wedo": [
+        ({"k": "numberline", "from": 100, "to": 200, "step": 10, "labels": [100, 110, 150, 200], "marks": [{"at": 120, "show": "?"}, {"at": 185, "show": "?"}], "answers": [120, 185]}, [{"k": "estimateline", "from": 100, "to": 200, "n": 120, "half": True, "ticks": "none"}, {"k": "numberline", "from": 100, "to": 200, "step": 10, "labels": [100, 110, 150, 200], "marks": [{"at": 120, "show": "?"}, {"at": 185, "show": "?"}], "answers": [120, 185]}]),
+        ({"k": "numberline", "from": 200, "to": 300, "step": 25, "labels": "all", "marks": [250]}, [{"k": "estimateline", "from": 200, "to": 300, "n": 250, "half": True, "ticks": "none"}, {"k": "numberline", "from": 200, "to": 300, "step": 25, "labels": "all", "marks": [250]}]),
+        ({"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": [0, 500, 1000], "marks": [{"at": 50, "show": "?"}, {"at": 350, "show": "?"}, {"at": 750, "show": "?"}], "answers": [50, 350, 750]}, [{"k": "estimateline", "from": 0, "to": 1000, "n": 50, "half": True, "ticks": "none"}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": [0, 500, 1000], "marks": [{"at": 50, "show": "?"}, {"at": 350, "show": "?"}, {"at": 750, "show": "?"}], "answers": [50, 350, 750]}]),
+        ({"k": "numberline", "from": 0, "to": 1000, "step": 500, "labels": "all", "marks": [300, 500, 800]}, [{"k": "estimateline", "from": 0, "to": 1000, "n": 300, "half": True, "ticks": "none"}, {"k": "numberline", "from": 0, "to": 1000, "step": 500, "labels": "all", "marks": [300, 500, 800]}]),
+    ],
+    "youdo": [
+        ({"k": "numberline", "from": 600, "to": 800, "step": 100, "labels": "ends", "marks": [700]}, [{"k": "estimateline", "from": 600, "to": 800, "n": 700, "half": True, "ticks": "none"}, {"k": "numberline", "from": 600, "to": 800, "step": 100, "labels": "ends", "marks": [{"at": 700, "show": "?"}], "answer": 700}]),
+        ({"k": "numberline", "from": 300, "to": 400, "step": 10, "labels": [300, 350, 400], "marks": [320]}, [{"k": "estimateline", "from": 300, "to": 400, "n": 320, "half": True, "ticks": "none"}, {"k": "numberline", "from": 300, "to": 400, "step": 10, "labels": [300, 350, 400], "marks": [320]}]),
+        ({"k": "numberline", "from": 0, "to": 1000, "step": 500, "labels": "all", "marks": [99, 500, 501]}, [{"k": "estimateline", "from": 0, "to": 1000, "n": 99, "half": True, "ticks": "none"}, {"k": "numberline", "from": 0, "to": 1000, "step": 500, "labels": "all", "marks": [99, 500, 501]}]),
+        ({"k": "numberline", "from": 300, "to": 400, "step": 10, "labels": [300, 350, 400], "marks": [{"at": 315, "show": "?"}, {"at": 355, "show": "?"}, {"at": 385, "show": "?"}], "answers": [315, 355, 385]}, [{"k": "estimateline", "from": 300, "to": 400, "n": 315, "half": True, "ticks": "none"}, {"k": "numberline", "from": 300, "to": 400, "step": 10, "labels": [300, 350, 400], "marks": [{"at": 315, "show": "?"}, {"at": 355, "show": "?"}, {"at": 385, "show": "?"}], "answers": [315, 355, 385]}]),
+        ({"k": "numberline", "from": 0, "to": 1000, "step": 250, "labels": "all", "marks": [200, 400, 900]}, [{"k": "estimateline", "from": 0, "to": 1000, "n": 250, "half": True, "ticks": "none"}, {"k": "numberline", "from": 0, "to": 1000, "step": 250, "labels": [0, 500, 1000], "marks": [{"at": 250, "show": "?"}, {"at": 750, "show": "?"}], "answers": [250, 750]}]),
+        ({"k": "numberline", "from": 500, "to": 600, "step": 50, "labels": "all", "marks": [550]}, [{"k": "estimateline", "from": 500, "to": 600, "n": 550, "half": True, "ticks": "none"}, {"k": "numberline", "from": 500, "to": 600, "step": 50, "labels": "all", "marks": [550]}]),
+        ({"k": "numberline", "from": 100, "to": 200, "step": 10, "labels": [100, 150, 200], "marks": [{"at": 109, "show": "?"}], "answer": 109}, [{"k": "estimateline", "from": 100, "to": 200, "n": 109, "half": True, "ticks": "none"}, {"k": "numberline", "from": 100, "to": 200, "step": 10, "labels": [100, 150, 200], "marks": [{"at": 109, "show": "?"}], "answer": 109}]),
+        ({"k": "numberline", "from": 0, "to": 1000, "step": 500, "labels": "all", "marks": [400]}, [{"k": "estimateline", "from": 0, "to": 1000, "n": 400, "half": True, "ticks": "none"}, {"k": "numberline", "from": 0, "to": 1000, "step": 500, "labels": "all", "marks": [400]}]),
+    ],
+    "exit": [
+        ({"k": "numberline", "from": 900, "to": 1000, "step": 10, "labels": [900, 950, 1000], "marks": [934, 950]}, [{"k": "estimateline", "from": 900, "to": 1000, "n": 934, "half": True, "ticks": "none"}, {"k": "numberline", "from": 900, "to": 1000, "step": 10, "labels": [900, 950, 1000], "marks": [934, 950]}]),
+        ({"k": "numberline", "from": 0, "to": 1000, "step": 250, "labels": "all", "marks": [250, 500]}, [{"k": "estimateline", "from": 0, "to": 1000, "n": 250, "half": True, "ticks": "none"}, {"k": "numberline", "from": 0, "to": 1000, "step": 250, "labels": "all", "marks": [250, 500]}]),
+    ],
+})

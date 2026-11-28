@@ -492,3 +492,82 @@ warm(L, [
       S(["Build 47 and 38 with rods and cubes.", "Put the ones together: 15. Swap 10 for 1 rod.", "Count: 8 tens and 5 ones."],
         ["Draw sticks and dots. Circle 10 dots: 1 new ten. 85."], "“10 ones make 1 ten.”", [BUN(85), COL("+", 47, 38)])),
 ])
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Cubes in pairs first (one left over is odd), then sharing into 2, then the 100 square pattern.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "equalgroups", "groups": 3, "each": 5, "total": "?", "answer": 15}, {"k": "array", "rows": 3, "cols": 5, "showTotal": True}, {"k": "numberline", "from": 0, "to": 15, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [60, "?"], "answer": 40}, {"k": "bundles", "tens": 10, "ones": 0}, {"k": "partwhole", "whole": 100, "parts": [60, "?"], "answer": 40}],
+        [{"k": "shapes2d", "shapes": ["square", "rectangle"], "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]], [[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides"]}, {"k": "dots"}],
+        [{"k": "column", "op": "+", "a": 47, "b": 38}, {"k": "bundles", "tens": 8, "ones": 5}, {"k": "base10", "a": 47, "b": 38, "op": "+"}],
+    ],
+    "prereq": [
+        [{"k": "cube", "towers": [4, 4]}, {"k": "sharemat", "total": 8, "groups": 2, "mode": "share", "pairs": True}, {"k": "counters", "n": 8, "rows": 2}],
+        [{"k": "tenframe", "count": 5, "count2": 5, "frames": 2}, {"k": "partwhole", "whole": "?", "parts": [5, 5], "answer": 10}],
+        [{"k": "cubes", "towers": [3, 3]}, {"k": "sharemat", "total": 6, "groups": 2, "mode": "share", "pairs": True}, {"k": "counters", "n": 6, "rows": 2}],
+    ],
+    "ido": [
+        [{"k": "cubes", "towers": [5, 4]}, {"k": "sharemat", "total": 9, "groups": 2, "mode": "share", "pairs": True}, {"k": "counters", "n": 9, "rows": 2}],
+        [{"k": "cubes", "towers": [6, 6]}, {"k": "sharemat", "total": 12, "groups": 2, "mode": "share", "pairs": True}, {"k": "counters", "n": 12, "rows": 2}],
+    ],
+    "wedo": [
+        [{"k": "cubes", "towers": [6, 5]}, {"k": "sharemat", "total": 11, "groups": 2, "mode": "share", "pairs": True}, {"k": "counters", "n": 11, "rows": 2}],
+        [{"k": "hundred", "window": [1, 20], "multiples": 2}, {"k": "numberline", "from": 0, "to": 20, "step": 2, "labels": "all"}],
+        [{"k": "cubes", "towers": [7, 7]}, {"k": "barmodel", "mode": "partwhole", "whole": 14, "parts": [7, 7]}],
+        [{"k": "cubes", "towers": [8, 8]}, {"k": "barmodel", "mode": "partwhole", "whole": 16, "parts": [8, 8]}],
+    ],
+    "youdo": [
+        [{"k": "cubes", "towers": [4, 3]}, {"k": "sharemat", "total": 7, "groups": 2, "mode": "share", "pairs": True}, {"k": "counters", "n": 7, "rows": 2}],
+        [{"k": "cubes", "towers": [4, 4]}, {"k": "barmodel", "mode": "partwhole", "whole": 8, "parts": [4, 4]}],
+        [{"k": "cubes", "towers": [2, 2]}, {"k": "sharemat", "total": 9, "groups": 2, "mode": "share", "pairs": True}, {"k": "counters", "n": 9, "rows": 2}],
+        [{"k": "cubes", "towers": [3, 3]}, {"k": "barmodel", "mode": "partwhole", "whole": 20, "parts": [10, 10]}],
+        [{"k": "cube", "towers": [8, 7]}, {"k": "sharemat", "total": 15, "groups": 2, "mode": "share", "pairs": True}, {"k": "counters", "n": 15, "rows": 2}],
+        [{"k": "cubes", "towers": [5, 5]}, {"k": "sharemat", "total": 10, "groups": 2, "mode": "share", "answer": 5}, {"k": "numberline", "from": 0, "to": 10, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"]]}],
+        [{"k": "cubes", "towers": [7, 6]}, {"k": "sharemat", "total": 13, "groups": 2, "mode": "share", "pairs": True}, {"k": "counters", "n": 13, "rows": 2}],
+        [{"k": "cubes", "towers": [7, 7]}, {"k": "hundred", "shade": [14]}, {"k": "numberline", "from": 10, "to": 16, "step": 1, "labels": "all", "marks": [14]}],
+    ],
+    "exit": [
+        [{"k": "cubes", "towers": [8, 7]}, {"k": "sharemat", "total": 15, "groups": 2, "mode": "share", "pairs": True}, {"k": "counters", "n": 15, "rows": 2}],
+        [{"k": "cubes", "towers": [9, 9]}, {"k": "barmodel", "mode": "partwhole", "whole": 18, "parts": [9, 9]}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "equalgroups", "groups": 3, "each": 5, "total": "?", "answer": 15}, {"k": "array", "rows": 3, "cols": 5, "showTotal": True}),
+        ([{"k": "base10", "a": 100, "op": "show"}, {"k": "pvchart", "digits": 100}], {"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [60, "?"], "answer": 40}),
+        ({"k": "shapes2d", "shapes": ["square", "rectangle"], "show": ["vertices"]}, [{"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]], [[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides"]}, {"k": "shapes2d", "shapes": ["square", "rectangle"], "show": ["vertices"]}]),
+        ([{"k": "base10", "a": 47, "b": 38, "op": "+"}, {"k": "pvchart", "digits": 47}], {"k": "bundles", "tens": 8, "ones": 5}),
+    ],
+    "prereq": [
+        ({"k": "counters", "n": 8, "rows": 2}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"]]}),
+        ({"k": "tenframe", "count": 5, "count2": 5, "frames": 2}, {"k": "tenframe", "count": 5, "count2": 5, "frames": 2}),
+        ({"k": "cubes", "towers": [3, 3]}, {"k": "counters", "n": 6, "rows": 2}),
+    ],
+    "ido": [
+        ({"k": "cubes", "towers": [5, 4]}, {"k": "counters", "n": 9, "rows": 2}),
+        ({"k": "cubes", "towers": [6, 6]}, {"k": "counters", "n": 12, "rows": 2}),
+    ],
+    "wedo": [
+        ({"k": "cubes", "towers": [6, 5]}, {"k": "counters", "n": 11, "rows": 2}),
+        ({"k": "numberline", "from": 0, "to": 20, "step": 2, "labels": "all"}, {"k": "hundred", "window": [1, 20], "multiples": 2}),
+        ({"k": "cubes", "towers": [7, 7]}, {"k": "barmodel", "mode": "partwhole", "whole": 14, "parts": [7, 7]}),
+        ({"k": "cubes", "towers": [8, 8]}, {"k": "barmodel", "mode": "partwhole", "whole": 16, "parts": [8, 8]}),
+    ],
+    "youdo": [
+        ({"k": "cubes", "towers": [4, 3]}, {"k": "counters", "n": 7, "rows": 2}),
+        ({"k": "cubes", "towers": [4, 4]}, {"k": "barmodel", "mode": "partwhole", "whole": 8, "parts": [4, 4]}),
+        ({"k": "cubes", "towers": [2, 2]}, {"k": "counters", "n": 9, "rows": 2}),
+        ({"k": "cubes", "towers": [3, 3]}, {"k": "barmodel", "mode": "partwhole", "whole": 20, "parts": [10, 10]}),
+        ({"k": "cube", "towers": [8, 7]}, {"k": "hundred", "shade": [3, 8, 12, 14, 15, 17, 19, 20], "window": [1, 20]}),
+        ({"k": "cubes", "towers": [5, 5]}, {"k": "equalgroups", "groups": 2, "each": 5, "total": "?", "answer": 10}),
+        ({"k": "cubes", "towers": [7, 6]}, {"k": "counters", "n": 13, "rows": 2}),
+        ({"k": "cubes", "towers": [7, 7]}, {"k": "numberline", "from": 10, "to": 16, "step": 1, "labels": "all", "marks": [14]}),
+    ],
+    "exit": [
+        ({"k": "cubes", "towers": [8, 7]}, {"k": "counters", "n": 15, "rows": 2}),
+        ({"k": "cubes", "towers": [9, 9]}, {"k": "barmodel", "mode": "partwhole", "whole": 18, "parts": [9, 9]}),
+    ],
+})
