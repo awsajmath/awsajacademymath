@@ -1,0 +1,1761 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "G3.MD.1",
+ "name": "Area",
+ "grade": "G3",
+ "strand": "Measurement",
+ "slug": "g3-area",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W19",
+   "lessons": [
+    {
+     "id": "G3_What_is_area",
+     "title": "What is area?",
+     "week": "W19",
+     "codes": [
+      "3.MD.C.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Count_squares",
+     "title": "Count squares",
+     "week": "W19",
+     "codes": [
+      "3.MD.C.6",
+      "2.G.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Make_shapes",
+     "title": "Make shapes",
+     "week": "W19",
+     "codes": [
+      "3.MD.C.5",
+      "3.MD.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Compare_areas",
+     "title": "Compare areas",
+     "week": "W19",
+     "codes": [
+      "3.MD.C.6"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 16,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Standard pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_What_is_area as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Standard pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_What_is_area as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Standard pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Count_squares as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Standard pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Count_squares as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Standard pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Make_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Standard pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Make_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Standard pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Compare_areas as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Standard pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Compare_areas as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Standard post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_What_is_area as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Standard post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_What_is_area as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Standard post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Count_squares as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Standard post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Count_squares as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Standard post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Make_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Standard post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G3_Make_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Standard post 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Compare_areas as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Standard post 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Compare_areas as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g3-area/standard-pre.pdf",
+     "key": "g3-area/standard-pre-key.pdf",
+     "pages": 3,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "G3_MD_1-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "3.MD.C.5"
+       ],
+       "prompt": "Each square is 1 square unit. Find the area.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "8 square units",
+       "answer_full": "8 square units",
+       "accept": [
+        "8 square units",
+        "8"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Each square is 1 square unit. Find the area.\" Point to the picture. Read the answer line: \"The area is blank square units.\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_What_is_area",
+        "title": "What is area?",
+        "url": "/lessons/g3-what-is-area/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": "gmap"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "3.MD.C.5"
+       ],
+       "prompt": "Circle the shape with the greater area.",
+       "kind": "text",
+       "choices": [],
+       "answer": "A",
+       "answer_full": "A (10 squares; B has 9)",
+       "accept": [
+        "A",
+        "a"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Circle the shape with the greater area.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_What_is_area",
+        "title": "What is area?",
+        "url": "/lessons/g3-what-is-area/",
+        "week": "W19",
+        "problem": "Exit ticket 2",
+        "helper": "shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "3.MD.C.6"
+       ],
+       "prompt": "Find the area of the shape.",
+       "kind": "text",
+       "choices": [],
+       "answer": "11 squares",
+       "answer_full": "11 squares",
+       "accept": [
+        "11 squares"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the area of the shape.\" Point to the picture. Read the answer line: \"The area is blank squares.\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_Count_squares",
+        "title": "Count squares",
+        "url": "/lessons/g3-count-squares/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": "area"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "3.MD.C.6"
+       ],
+       "prompt": "Find the area of the rectangle.",
+       "kind": "text",
+       "choices": [],
+       "answer": "12 squares",
+       "answer_full": "12 squares",
+       "accept": [
+        "12 squares"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"The area is blank squares.\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_Count_squares",
+        "title": "Count squares",
+        "url": "/lessons/g3-count-squares/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "area"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "3.MD.C.5",
+        "3.MD.C.6"
+       ],
+       "prompt": "Draw a shape with an area of 5 square units.",
+       "kind": "text",
+       "choices": [],
+       "answer": "Any 5 whole squares joined side to side",
+       "answer_full": "Any 5 whole squares joined side to side.",
+       "accept": [
+        "Any 5 whole squares joined side to side",
+        "any 5 whole squares joined side to side"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Draw a shape with an area of 5 square units.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_Make_shapes",
+        "title": "Make shapes",
+        "url": "/lessons/g3-make-shapes/",
+        "week": "W19",
+        "problem": "Exit ticket 2",
+        "helper": "blank"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-standard-pre-6",
+       "n": 6,
+       "ccss": [
+        "3.MD.C.5",
+        "3.MD.C.6"
+       ],
+       "prompt": "Draw a shape with an area of 6 square units.",
+       "kind": "text",
+       "choices": [],
+       "answer": "Any 6 whole squares joined side to side",
+       "answer_full": "Any 6 whole squares joined side to side.",
+       "accept": [
+        "Any 6 whole squares joined side to side",
+        "any 6 whole squares joined side to side"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Draw a shape with an area of 6 square units.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_Make_shapes",
+        "title": "Make shapes",
+        "url": "/lessons/g3-make-shapes/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "blank"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-standard-pre-7",
+       "n": 7,
+       "ccss": [
+        "3.MD.C.6"
+       ],
+       "prompt": "Find each area. Then write <, > or =.",
+       "kind": "text",
+       "choices": [],
+       "answer": "9 and 7",
+       "answer_full": "9 and 7. A > B.",
+       "accept": [
+        "9 and 7"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find each area. Then write <, > or =.\" Point to the picture. Read the answer line: \"A = blank B = blank A blank B\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_Compare_areas",
+        "title": "Compare areas",
+        "url": "/lessons/g3-compare-areas/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": "shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-standard-pre-8",
+       "n": 8,
+       "ccss": [
+        "3.MD.C.6"
+       ],
+       "prompt": "Circle the shape with the greater area.",
+       "kind": "text",
+       "choices": [],
+       "answer": "B",
+       "answer_full": "B (9 squares; A has 8)",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Circle the shape with the greater area.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_Compare_areas",
+        "title": "Compare areas",
+        "url": "/lessons/g3-compare-areas/",
+        "week": "W19",
+        "problem": "Exit ticket 2",
+        "helper": "shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g3-area/standard-post.pdf",
+     "key": "g3-area/standard-post-key.pdf",
+     "pages": 3,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "G3_MD_1-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "3.MD.C.5"
+       ],
+       "prompt": "Circle the shape with the greater area.",
+       "kind": "text",
+       "choices": [],
+       "answer": "A",
+       "answer_full": "A (10 squares; B has 9)",
+       "accept": [
+        "A",
+        "a"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Circle the shape with the greater area.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_What_is_area",
+        "title": "What is area?",
+        "url": "/lessons/g3-what-is-area/",
+        "week": "W19",
+        "problem": "Exit ticket 2",
+        "helper": "shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "3.MD.C.5"
+       ],
+       "prompt": "Each square is 1 square unit. Find the area.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "8 square units",
+       "answer_full": "8 square units",
+       "accept": [
+        "8 square units",
+        "8"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Each square is 1 square unit. Find the area.\" Point to the picture. Read the answer line: \"The area is blank square units.\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_What_is_area",
+        "title": "What is area?",
+        "url": "/lessons/g3-what-is-area/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": "gmap"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "3.MD.C.6"
+       ],
+       "prompt": "Find the area of the rectangle.",
+       "kind": "text",
+       "choices": [],
+       "answer": "12 squares",
+       "answer_full": "12 squares",
+       "accept": [
+        "12 squares"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"The area is blank squares.\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_Count_squares",
+        "title": "Count squares",
+        "url": "/lessons/g3-count-squares/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "area"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "3.MD.C.6"
+       ],
+       "prompt": "Number each square. Find the area.",
+       "kind": "text",
+       "choices": [],
+       "answer": "10 squares",
+       "answer_full": "10 squares",
+       "accept": [
+        "10 squares"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Number each square. Find the area.\" Point to the picture. Read the answer line: \"The area is blank squares.\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_Count_squares",
+        "title": "Count squares",
+        "url": "/lessons/g3-count-squares/",
+        "week": "W19",
+        "problem": "You Do 2",
+        "helper": "area"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "3.MD.C.5",
+        "3.MD.C.6"
+       ],
+       "prompt": "Draw a shape with an area of 6 square units.",
+       "kind": "text",
+       "choices": [],
+       "answer": "Any 6 whole squares joined side to side",
+       "answer_full": "Any 6 whole squares joined side to side.",
+       "accept": [
+        "Any 6 whole squares joined side to side",
+        "any 6 whole squares joined side to side"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Draw a shape with an area of 6 square units.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_Make_shapes",
+        "title": "Make shapes",
+        "url": "/lessons/g3-make-shapes/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "blank"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-standard-post-6",
+       "n": 6,
+       "ccss": [
+        "3.MD.C.5",
+        "3.MD.C.6"
+       ],
+       "prompt": "Draw 2 different rectangles. Each has an area of 12 square units.",
+       "kind": "text",
+       "choices": [],
+       "answer": "Two of: 2 rows of 6, 3 rows of 4, 1 row of 12",
+       "answer_full": "Two of: 2 rows of 6, 3 rows of 4, 1 row of 12 (or turned: 6 rows of 2, 4 rows of 3).",
+       "accept": [
+        "Two of: 2 rows of 6, 3 rows of 4, 1 row of 12",
+        "two of: 2 rows of 6, 3 rows of 4, 1 row of 12"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Draw 2 different rectangles. Each has an area of 12 square units.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_Make_shapes",
+        "title": "Make shapes",
+        "url": "/lessons/g3-make-shapes/",
+        "week": "W19",
+        "problem": "You Do 5",
+        "helper": "blank"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-standard-post-7",
+       "n": 7,
+       "ccss": [
+        "3.MD.C.6"
+       ],
+       "prompt": "Circle the shape with the greater area.",
+       "kind": "text",
+       "choices": [],
+       "answer": "B",
+       "answer_full": "B (9 squares; A has 8)",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Circle the shape with the greater area.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_Compare_areas",
+        "title": "Compare areas",
+        "url": "/lessons/g3-compare-areas/",
+        "week": "W19",
+        "problem": "Exit ticket 2",
+        "helper": "shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-standard-post-8",
+       "n": 8,
+       "ccss": [
+        "3.MD.C.6"
+       ],
+       "prompt": "Find each area. Then write <, > or =.",
+       "kind": "text",
+       "choices": [],
+       "answer": "9 and 7",
+       "answer_full": "9 and 7. A > B.",
+       "accept": [
+        "9 and 7"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find each area. Then write <, > or =.\" Point to the picture. Read the answer line: \"A = blank B = blank A blank B\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_Compare_areas",
+        "title": "Compare areas",
+        "url": "/lessons/g3-compare-areas/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": "shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W20",
+   "lessons": [
+    {
+     "id": "G3_What_is_area",
+     "title": "What is area?",
+     "week": "W19",
+     "codes": [
+      "3.MD.C.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Count_squares",
+     "title": "Count squares",
+     "week": "W19",
+     "codes": [
+      "3.MD.C.6",
+      "2.G.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Make_shapes",
+     "title": "Make shapes",
+     "week": "W19",
+     "codes": [
+      "3.MD.C.5",
+      "3.MD.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Compare_areas",
+     "title": "Compare areas",
+     "week": "W20",
+     "codes": [
+      "3.MD.C.6"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 16,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Priority pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_What_is_area as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Priority pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_What_is_area as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Priority pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Count_squares as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Priority pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Count_squares as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Priority pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Make_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Priority pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Make_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Priority pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Compare_areas as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Priority pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Compare_areas as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Priority post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_What_is_area as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_What_is_area as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Priority post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Count_squares as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Priority post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Count_squares as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Priority post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Make_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Priority post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G3_Make_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Priority post 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Compare_areas as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Priority post 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Compare_areas as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g3-area/priority-pre.pdf",
+     "key": "g3-area/priority-pre-key.pdf",
+     "pages": 3,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "G3_MD_1-priority-pre-1",
+       "n": 1,
+       "ccss": [
+        "3.MD.C.5"
+       ],
+       "prompt": "Each square is 1 square unit. Find the area.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "8 square units",
+       "answer_full": "8 square units",
+       "accept": [
+        "8 square units",
+        "8"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Each square is 1 square unit. Find the area.\" Point to the picture. Read the answer line: \"The area is blank square units.\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_What_is_area",
+        "title": "What is area?",
+        "url": "/lessons/g3-what-is-area/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": "gmap"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "3.MD.C.5"
+       ],
+       "prompt": "Circle the shape with the greater area.",
+       "kind": "text",
+       "choices": [],
+       "answer": "A",
+       "answer_full": "A (10 squares; B has 9)",
+       "accept": [
+        "A",
+        "a"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Circle the shape with the greater area.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_What_is_area",
+        "title": "What is area?",
+        "url": "/lessons/g3-what-is-area/",
+        "week": "W19",
+        "problem": "Exit ticket 2",
+        "helper": "shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "3.MD.C.6"
+       ],
+       "prompt": "Find the area of the shape.",
+       "kind": "text",
+       "choices": [],
+       "answer": "11 squares",
+       "answer_full": "11 squares",
+       "accept": [
+        "11 squares"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the area of the shape.\" Point to the picture. Read the answer line: \"The area is blank squares.\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_Count_squares",
+        "title": "Count squares",
+        "url": "/lessons/g3-count-squares/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": "area"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "3.MD.C.6"
+       ],
+       "prompt": "Find the area of the rectangle.",
+       "kind": "text",
+       "choices": [],
+       "answer": "12 squares",
+       "answer_full": "12 squares",
+       "accept": [
+        "12 squares"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"The area is blank squares.\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_Count_squares",
+        "title": "Count squares",
+        "url": "/lessons/g3-count-squares/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "area"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-priority-pre-5",
+       "n": 5,
+       "ccss": [
+        "3.MD.C.5",
+        "3.MD.C.6"
+       ],
+       "prompt": "Draw a shape with an area of 5 square units.",
+       "kind": "text",
+       "choices": [],
+       "answer": "Any 5 whole squares joined side to side",
+       "answer_full": "Any 5 whole squares joined side to side.",
+       "accept": [
+        "Any 5 whole squares joined side to side",
+        "any 5 whole squares joined side to side"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Draw a shape with an area of 5 square units.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_Make_shapes",
+        "title": "Make shapes",
+        "url": "/lessons/g3-make-shapes/",
+        "week": "W19",
+        "problem": "Exit ticket 2",
+        "helper": "blank"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-priority-pre-6",
+       "n": 6,
+       "ccss": [
+        "3.MD.C.5",
+        "3.MD.C.6"
+       ],
+       "prompt": "Draw a shape with an area of 6 square units.",
+       "kind": "text",
+       "choices": [],
+       "answer": "Any 6 whole squares joined side to side",
+       "answer_full": "Any 6 whole squares joined side to side.",
+       "accept": [
+        "Any 6 whole squares joined side to side",
+        "any 6 whole squares joined side to side"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Draw a shape with an area of 6 square units.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_Make_shapes",
+        "title": "Make shapes",
+        "url": "/lessons/g3-make-shapes/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "blank"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-priority-pre-7",
+       "n": 7,
+       "ccss": [
+        "3.MD.C.6"
+       ],
+       "prompt": "Find each area. Then write <, > or =.",
+       "kind": "text",
+       "choices": [],
+       "answer": "9 and 7",
+       "answer_full": "9 and 7. A > B.",
+       "accept": [
+        "9 and 7"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find each area. Then write <, > or =.\" Point to the picture. Read the answer line: \"A = blank B = blank A blank B\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_Compare_areas",
+        "title": "Compare areas",
+        "url": "/lessons/g3-compare-areas/",
+        "week": "W20",
+        "problem": "Exit ticket 1",
+        "helper": "shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-priority-pre-8",
+       "n": 8,
+       "ccss": [
+        "3.MD.C.6"
+       ],
+       "prompt": "Circle the shape with the greater area.",
+       "kind": "text",
+       "choices": [],
+       "answer": "B",
+       "answer_full": "B (9 squares; A has 8)",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Circle the shape with the greater area.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_Compare_areas",
+        "title": "Compare areas",
+        "url": "/lessons/g3-compare-areas/",
+        "week": "W20",
+        "problem": "Exit ticket 2",
+        "helper": "shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g3-area/priority-post.pdf",
+     "key": "g3-area/priority-post-key.pdf",
+     "pages": 3,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "G3_MD_1-priority-post-1",
+       "n": 1,
+       "ccss": [
+        "3.MD.C.5"
+       ],
+       "prompt": "Circle the shape with the greater area.",
+       "kind": "text",
+       "choices": [],
+       "answer": "A",
+       "answer_full": "A (10 squares; B has 9)",
+       "accept": [
+        "A",
+        "a"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Circle the shape with the greater area.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_What_is_area",
+        "title": "What is area?",
+        "url": "/lessons/g3-what-is-area/",
+        "week": "W19",
+        "problem": "Exit ticket 2",
+        "helper": "shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "3.MD.C.5"
+       ],
+       "prompt": "Each square is 1 square unit. Find the area.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "8 square units",
+       "answer_full": "8 square units",
+       "accept": [
+        "8 square units",
+        "8"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Each square is 1 square unit. Find the area.\" Point to the picture. Read the answer line: \"The area is blank square units.\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_What_is_area",
+        "title": "What is area?",
+        "url": "/lessons/g3-what-is-area/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": "gmap"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "3.MD.C.6"
+       ],
+       "prompt": "Find the area of the rectangle.",
+       "kind": "text",
+       "choices": [],
+       "answer": "12 squares",
+       "answer_full": "12 squares",
+       "accept": [
+        "12 squares"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"The area is blank squares.\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_Count_squares",
+        "title": "Count squares",
+        "url": "/lessons/g3-count-squares/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "area"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "3.MD.C.6"
+       ],
+       "prompt": "Number each square. Find the area.",
+       "kind": "text",
+       "choices": [],
+       "answer": "10 squares",
+       "answer_full": "10 squares",
+       "accept": [
+        "10 squares"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Number each square. Find the area.\" Point to the picture. Read the answer line: \"The area is blank squares.\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_Count_squares",
+        "title": "Count squares",
+        "url": "/lessons/g3-count-squares/",
+        "week": "W19",
+        "problem": "You Do 2",
+        "helper": "area"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-priority-post-5",
+       "n": 5,
+       "ccss": [
+        "3.MD.C.5",
+        "3.MD.C.6"
+       ],
+       "prompt": "Draw a shape with an area of 6 square units.",
+       "kind": "text",
+       "choices": [],
+       "answer": "Any 6 whole squares joined side to side",
+       "answer_full": "Any 6 whole squares joined side to side.",
+       "accept": [
+        "Any 6 whole squares joined side to side",
+        "any 6 whole squares joined side to side"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Draw a shape with an area of 6 square units.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_Make_shapes",
+        "title": "Make shapes",
+        "url": "/lessons/g3-make-shapes/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "blank"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-priority-post-6",
+       "n": 6,
+       "ccss": [
+        "3.MD.C.5",
+        "3.MD.C.6"
+       ],
+       "prompt": "Draw 2 different rectangles. Each has an area of 12 square units.",
+       "kind": "text",
+       "choices": [],
+       "answer": "Two of: 2 rows of 6, 3 rows of 4, 1 row of 12",
+       "answer_full": "Two of: 2 rows of 6, 3 rows of 4, 1 row of 12 (or turned: 6 rows of 2, 4 rows of 3).",
+       "accept": [
+        "Two of: 2 rows of 6, 3 rows of 4, 1 row of 12",
+        "two of: 2 rows of 6, 3 rows of 4, 1 row of 12"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Draw 2 different rectangles. Each has an area of 12 square units.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_Make_shapes",
+        "title": "Make shapes",
+        "url": "/lessons/g3-make-shapes/",
+        "week": "W19",
+        "problem": "You Do 5",
+        "helper": "blank"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-priority-post-7",
+       "n": 7,
+       "ccss": [
+        "3.MD.C.6"
+       ],
+       "prompt": "Circle the shape with the greater area.",
+       "kind": "text",
+       "choices": [],
+       "answer": "B",
+       "answer_full": "B (9 squares; A has 8)",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Circle the shape with the greater area.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_Compare_areas",
+        "title": "Compare areas",
+        "url": "/lessons/g3-compare-areas/",
+        "week": "W20",
+        "problem": "Exit ticket 2",
+        "helper": "shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-priority-post-8",
+       "n": 8,
+       "ccss": [
+        "3.MD.C.6"
+       ],
+       "prompt": "Find each area. Then write <, > or =.",
+       "kind": "text",
+       "choices": [],
+       "answer": "9 and 7",
+       "answer_full": "9 and 7. A > B.",
+       "accept": [
+        "9 and 7"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find each area. Then write <, > or =.\" Point to the picture. Read the answer line: \"A = blank B = blank A blank B\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_Compare_areas",
+        "title": "Compare areas",
+        "url": "/lessons/g3-compare-areas/",
+        "week": "W20",
+        "problem": "Exit ticket 1",
+        "helper": "shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W20",
+   "lessons": [
+    {
+     "id": "G3_What_is_area",
+     "title": "What is area?",
+     "week": "W19",
+     "codes": [
+      "3.MD.C.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Count_squares",
+     "title": "Count squares",
+     "week": "W19",
+     "codes": [
+      "3.MD.C.6",
+      "2.G.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Compare_areas",
+     "title": "Compare areas",
+     "week": "W20",
+     "codes": [
+      "3.MD.C.6"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 12,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Essential pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_What_is_area as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_What_is_area as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Essential pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Count_squares as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Essential pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Count_squares as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Essential pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Compare_areas as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Essential pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Compare_areas as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Essential post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_What_is_area as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_What_is_area as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Essential post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Count_squares as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Count_squares as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Essential post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Compare_areas as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.1 Essential post 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Compare_areas as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g3-area/essential-pre.pdf",
+     "key": "g3-area/essential-pre-key.pdf",
+     "pages": 3,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G3_MD_1-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "3.MD.C.5"
+       ],
+       "prompt": "Each square is 1 square unit. Find the area.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "8 square units",
+       "answer_full": "8 square units",
+       "accept": [
+        "8 square units",
+        "8"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Each square is 1 square unit. Find the area.\" Point to the picture. Read the answer line: \"The area is blank square units.\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_What_is_area",
+        "title": "What is area?",
+        "url": "/lessons/g3-what-is-area/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": "gmap"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "3.MD.C.5"
+       ],
+       "prompt": "Circle the shape with the greater area.",
+       "kind": "text",
+       "choices": [],
+       "answer": "A",
+       "answer_full": "A (10 squares; B has 9)",
+       "accept": [
+        "A",
+        "a"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Circle the shape with the greater area.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_What_is_area",
+        "title": "What is area?",
+        "url": "/lessons/g3-what-is-area/",
+        "week": "W19",
+        "problem": "Exit ticket 2",
+        "helper": "shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "3.MD.C.6"
+       ],
+       "prompt": "Find the area of the shape.",
+       "kind": "text",
+       "choices": [],
+       "answer": "11 squares",
+       "answer_full": "11 squares",
+       "accept": [
+        "11 squares"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the area of the shape.\" Point to the picture. Read the answer line: \"The area is blank squares.\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_Count_squares",
+        "title": "Count squares",
+        "url": "/lessons/g3-count-squares/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": "area"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "3.MD.C.6"
+       ],
+       "prompt": "Find the area of the rectangle.",
+       "kind": "text",
+       "choices": [],
+       "answer": "12 squares",
+       "answer_full": "12 squares",
+       "accept": [
+        "12 squares"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"The area is blank squares.\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_Count_squares",
+        "title": "Count squares",
+        "url": "/lessons/g3-count-squares/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "area"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-essential-pre-5",
+       "n": 5,
+       "ccss": [
+        "3.MD.C.6"
+       ],
+       "prompt": "Find each area. Then write <, > or =.",
+       "kind": "text",
+       "choices": [],
+       "answer": "9 and 7",
+       "answer_full": "9 and 7. A > B.",
+       "accept": [
+        "9 and 7"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find each area. Then write <, > or =.\" Point to the picture. Read the answer line: \"A = blank B = blank A blank B\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_Compare_areas",
+        "title": "Compare areas",
+        "url": "/lessons/g3-compare-areas/",
+        "week": "W20",
+        "problem": "Exit ticket 1",
+        "helper": "shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-essential-pre-6",
+       "n": 6,
+       "ccss": [
+        "3.MD.C.6"
+       ],
+       "prompt": "Circle the shape with the greater area.",
+       "kind": "text",
+       "choices": [],
+       "answer": "B",
+       "answer_full": "B (9 squares; A has 8)",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Circle the shape with the greater area.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_Compare_areas",
+        "title": "Compare areas",
+        "url": "/lessons/g3-compare-areas/",
+        "week": "W20",
+        "problem": "Exit ticket 2",
+        "helper": "shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g3-area/essential-post.pdf",
+     "key": "g3-area/essential-post-key.pdf",
+     "pages": 3,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G3_MD_1-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "3.MD.C.5"
+       ],
+       "prompt": "Circle the shape with the greater area.",
+       "kind": "text",
+       "choices": [],
+       "answer": "A",
+       "answer_full": "A (10 squares; B has 9)",
+       "accept": [
+        "A",
+        "a"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Circle the shape with the greater area.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_What_is_area",
+        "title": "What is area?",
+        "url": "/lessons/g3-what-is-area/",
+        "week": "W19",
+        "problem": "Exit ticket 2",
+        "helper": "shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "3.MD.C.5"
+       ],
+       "prompt": "Each square is 1 square unit. Find the area.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "8 square units",
+       "answer_full": "8 square units",
+       "accept": [
+        "8 square units",
+        "8"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Each square is 1 square unit. Find the area.\" Point to the picture. Read the answer line: \"The area is blank square units.\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_What_is_area",
+        "title": "What is area?",
+        "url": "/lessons/g3-what-is-area/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": "gmap"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "3.MD.C.6"
+       ],
+       "prompt": "Find the area of the rectangle.",
+       "kind": "text",
+       "choices": [],
+       "answer": "12 squares",
+       "answer_full": "12 squares",
+       "accept": [
+        "12 squares"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"The area is blank squares.\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_Count_squares",
+        "title": "Count squares",
+        "url": "/lessons/g3-count-squares/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "area"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "3.MD.C.6"
+       ],
+       "prompt": "Number each square. Find the area.",
+       "kind": "text",
+       "choices": [],
+       "answer": "10 squares",
+       "answer_full": "10 squares",
+       "accept": [
+        "10 squares"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Number each square. Find the area.\" Point to the picture. Read the answer line: \"The area is blank squares.\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_Count_squares",
+        "title": "Count squares",
+        "url": "/lessons/g3-count-squares/",
+        "week": "W19",
+        "problem": "You Do 2",
+        "helper": "area"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-essential-post-5",
+       "n": 5,
+       "ccss": [
+        "3.MD.C.6"
+       ],
+       "prompt": "Circle the shape with the greater area.",
+       "kind": "text",
+       "choices": [],
+       "answer": "B",
+       "answer_full": "B (9 squares; A has 8)",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Circle the shape with the greater area.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_Compare_areas",
+        "title": "Compare areas",
+        "url": "/lessons/g3-compare-areas/",
+        "week": "W20",
+        "problem": "Exit ticket 2",
+        "helper": "shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_1-essential-post-6",
+       "n": 6,
+       "ccss": [
+        "3.MD.C.6"
+       ],
+       "prompt": "Find each area. Then write <, > or =.",
+       "kind": "text",
+       "choices": [],
+       "answer": "9 and 7",
+       "answer_full": "9 and 7. A > B.",
+       "accept": [
+        "9 and 7"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find each area. Then write <, > or =.\" Point to the picture. Read the answer line: \"A = blank B = blank A blank B\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G3_Compare_areas",
+        "title": "Compare areas",
+        "url": "/lessons/g3-compare-areas/",
+        "week": "W20",
+        "problem": "Exit ticket 1",
+        "helper": "shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}
