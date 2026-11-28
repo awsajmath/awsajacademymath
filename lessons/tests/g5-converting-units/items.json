@@ -1,0 +1,1421 @@
+{
+ "unit": "G5.MD.1",
+ "name": "Converting Units",
+ "grade": "G5",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "essential": {
+   "name": "Essential pacing",
+   "test_week": "W21",
+   "lessons": [
+    "G5_Convert_metric_measures",
+    "G5_Calculate_with_metric_measures",
+    "G5_Imperial_measures"
+   ],
+   "pre": {
+    "paper": "essential-pre.pdf",
+    "key": "essential-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_MD_1_L02a",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Convert_metric_measures",
+      "week": "W20",
+      "prompt": "Convert.",
+      "stem": "3 km = ___ m",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "3,000",
+      "accept": [
+       "3,000",
+       "3000",
+       "3,000 m"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"3 km equals blank m\""
+     },
+     {
+      "n": 2,
+      "id": "G5_MD_1_L02c",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Convert_metric_measures",
+      "week": "W20",
+      "prompt": "Convert.",
+      "stem": "4,500 g = ___ kg",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "4.5",
+      "accept": [
+       "4.5",
+       "4.5 kg"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"4,500 g equals blank kg\""
+     },
+     {
+      "n": 3,
+      "id": "G5_MD_1_L03a",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Calculate_with_metric_measures",
+      "week": "W20",
+      "prompt": "Find the rice left in grams.",
+      "stem": "A bag has 2 kg of rice. 750 g is used. ___ g",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "1,250",
+      "accept": [
+       "1,250",
+       "1250",
+       "1,250 g",
+       "1250 g"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the rice left in grams.\" Read: \"A bag has 2 kg of rice. 750 g is used. blank g\""
+     },
+     {
+      "n": 4,
+      "id": "G5_MD_1_L03c",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Calculate_with_metric_measures",
+      "week": "W20",
+      "prompt": "Find the total in mL.",
+      "stem": "4 bottles each hold 1.5 L. ___ mL",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6,000",
+      "accept": [
+       "6,000",
+       "6000",
+       "6,000 mL",
+       "6000 mL"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the total in mL.\" Read: \"4 bottles each hold 1.5 L. blank mL\""
+     },
+     {
+      "n": 5,
+      "id": "G5_MD_1_L05a",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Imperial_measures",
+      "week": "W21",
+      "prompt": "Convert.",
+      "stem": "2 pounds = ___ ounces",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "32",
+      "accept": [
+       "32",
+       "32 ounces"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"2 pounds equals blank ounces\""
+     },
+     {
+      "n": 6,
+      "id": "G5_MD_1_L05c",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Imperial_measures",
+      "week": "W21",
+      "prompt": "Convert.",
+      "stem": "2 yards = ___ feet",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6",
+       "6 feet"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"2 yards equals blank feet\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "essential-post.pdf",
+    "key": "essential-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_MD_1_L02b",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Convert_metric_measures",
+      "week": "W20",
+      "prompt": "Convert.",
+      "stem": "6 km = ___ m",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6,000",
+      "accept": [
+       "6,000",
+       "6000",
+       "6,000 m"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"6 km equals blank m\""
+     },
+     {
+      "n": 2,
+      "id": "G5_MD_1_L02d",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Convert_metric_measures",
+      "week": "W20",
+      "prompt": "Convert.",
+      "stem": "2,500 mL = ___ L",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "2.5",
+      "accept": [
+       "2.5",
+       "2.5 L"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"2,500 mL equals blank L\""
+     },
+     {
+      "n": 3,
+      "id": "G5_MD_1_L03b",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Calculate_with_metric_measures",
+      "week": "W20",
+      "prompt": "Find the water left in mL.",
+      "stem": "A jug has 3 L of water. 400 mL is poured out. ___ mL",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "2,600",
+      "accept": [
+       "2,600",
+       "2600",
+       "2,600 mL",
+       "2600 mL"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the water left in mL.\" Read: \"A jug has 3 L of water. 400 mL is poured out. blank mL\""
+     },
+     {
+      "n": 4,
+      "id": "G5_MD_1_L03d",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Calculate_with_metric_measures",
+      "week": "W20",
+      "prompt": "Find the total in mL.",
+      "stem": "3 jugs each hold 2.5 L. ___ mL",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "7,500",
+      "accept": [
+       "7,500",
+       "7500",
+       "7,500 mL",
+       "7500 mL"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the total in mL.\" Read: \"3 jugs each hold 2.5 L. blank mL\""
+     },
+     {
+      "n": 5,
+      "id": "G5_MD_1_L05b",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Imperial_measures",
+      "week": "W21",
+      "prompt": "Convert.",
+      "stem": "3 pounds = ___ ounces",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "48",
+      "accept": [
+       "48",
+       "48 ounces"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"3 pounds equals blank ounces\""
+     },
+     {
+      "n": 6,
+      "id": "G5_MD_1_L05d",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Imperial_measures",
+      "week": "W21",
+      "prompt": "Convert.",
+      "stem": "4 yards = ___ feet",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "12",
+      "accept": [
+       "12",
+       "12 feet"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"4 yards equals blank feet\""
+     }
+    ]
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "test_week": "W21",
+   "lessons": [
+    "G5_Metric_measures",
+    "G5_Convert_metric_measures",
+    "G5_Calculate_with_metric_measures",
+    "G5_Imperial_measures"
+   ],
+   "pre": {
+    "paper": "priority-pre.pdf",
+    "key": "priority-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_MD_1_L01a",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Metric_measures",
+      "week": "W20",
+      "prompt": "Circle the best unit for the length of a car.",
+      "stem": "",
+      "choices": [
+       "mm",
+       "cm",
+       "m",
+       "km"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle m",
+      "accept": [
+       "m"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the best unit for the length of a car.\" Read the choices: \"mm\"; \"cm\"; \"m\"; \"km\"."
+     },
+     {
+      "n": 2,
+      "id": "G5_MD_1_L01c",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Metric_measures",
+      "week": "W20",
+      "prompt": "Circle the unit of mass.",
+      "stem": "",
+      "choices": [
+       "cm",
+       "kg",
+       "mL"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle kg",
+      "accept": [
+       "kg"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the unit of mass.\" Read the choices: \"cm\"; \"kg\"; \"mL\"."
+     },
+     {
+      "n": 3,
+      "id": "G5_MD_1_L02a",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Convert_metric_measures",
+      "week": "W20",
+      "prompt": "Convert.",
+      "stem": "3 km = ___ m",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "3,000",
+      "accept": [
+       "3,000",
+       "3000",
+       "3,000 m"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"3 km equals blank m\""
+     },
+     {
+      "n": 4,
+      "id": "G5_MD_1_L02c",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Convert_metric_measures",
+      "week": "W20",
+      "prompt": "Convert.",
+      "stem": "4,500 g = ___ kg",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "4.5",
+      "accept": [
+       "4.5",
+       "4.5 kg"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"4,500 g equals blank kg\""
+     },
+     {
+      "n": 5,
+      "id": "G5_MD_1_L03a",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Calculate_with_metric_measures",
+      "week": "W21",
+      "prompt": "Find the rice left in grams.",
+      "stem": "A bag has 2 kg of rice. 750 g is used. ___ g",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "1,250",
+      "accept": [
+       "1,250",
+       "1250",
+       "1,250 g",
+       "1250 g"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the rice left in grams.\" Read: \"A bag has 2 kg of rice. 750 g is used. blank g\""
+     },
+     {
+      "n": 6,
+      "id": "G5_MD_1_L03c",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Calculate_with_metric_measures",
+      "week": "W21",
+      "prompt": "Find the total in mL.",
+      "stem": "4 bottles each hold 1.5 L. ___ mL",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6,000",
+      "accept": [
+       "6,000",
+       "6000",
+       "6,000 mL",
+       "6000 mL"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the total in mL.\" Read: \"4 bottles each hold 1.5 L. blank mL\""
+     },
+     {
+      "n": 7,
+      "id": "G5_MD_1_L05a",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Imperial_measures",
+      "week": "W21",
+      "prompt": "Convert.",
+      "stem": "2 pounds = ___ ounces",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "32",
+      "accept": [
+       "32",
+       "32 ounces"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"2 pounds equals blank ounces\""
+     },
+     {
+      "n": 8,
+      "id": "G5_MD_1_L05c",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Imperial_measures",
+      "week": "W21",
+      "prompt": "Convert.",
+      "stem": "2 yards = ___ feet",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6",
+       "6 feet"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"2 yards equals blank feet\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "priority-post.pdf",
+    "key": "priority-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_MD_1_L01b",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Metric_measures",
+      "week": "W20",
+      "prompt": "Circle the best unit for the distance between two cities.",
+      "stem": "",
+      "choices": [
+       "mm",
+       "cm",
+       "m",
+       "km"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle km",
+      "accept": [
+       "km"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the best unit for the distance between two cities.\" Read the choices: \"mm\"; \"cm\"; \"m\"; \"km\"."
+     },
+     {
+      "n": 2,
+      "id": "G5_MD_1_L01d",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Metric_measures",
+      "week": "W20",
+      "prompt": "Circle the unit of capacity.",
+      "stem": "",
+      "choices": [
+       "km",
+       "g",
+       "L"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle L",
+      "accept": [
+       "L"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the unit of capacity.\" Read the choices: \"km\"; \"g\"; \"L\"."
+     },
+     {
+      "n": 3,
+      "id": "G5_MD_1_L02b",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Convert_metric_measures",
+      "week": "W20",
+      "prompt": "Convert.",
+      "stem": "6 km = ___ m",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6,000",
+      "accept": [
+       "6,000",
+       "6000",
+       "6,000 m"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"6 km equals blank m\""
+     },
+     {
+      "n": 4,
+      "id": "G5_MD_1_L02d",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Convert_metric_measures",
+      "week": "W20",
+      "prompt": "Convert.",
+      "stem": "2,500 mL = ___ L",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "2.5",
+      "accept": [
+       "2.5",
+       "2.5 L"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"2,500 mL equals blank L\""
+     },
+     {
+      "n": 5,
+      "id": "G5_MD_1_L03b",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Calculate_with_metric_measures",
+      "week": "W21",
+      "prompt": "Find the water left in mL.",
+      "stem": "A jug has 3 L of water. 400 mL is poured out. ___ mL",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "2,600",
+      "accept": [
+       "2,600",
+       "2600",
+       "2,600 mL",
+       "2600 mL"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the water left in mL.\" Read: \"A jug has 3 L of water. 400 mL is poured out. blank mL\""
+     },
+     {
+      "n": 6,
+      "id": "G5_MD_1_L03d",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Calculate_with_metric_measures",
+      "week": "W21",
+      "prompt": "Find the total in mL.",
+      "stem": "3 jugs each hold 2.5 L. ___ mL",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "7,500",
+      "accept": [
+       "7,500",
+       "7500",
+       "7,500 mL",
+       "7500 mL"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the total in mL.\" Read: \"3 jugs each hold 2.5 L. blank mL\""
+     },
+     {
+      "n": 7,
+      "id": "G5_MD_1_L05b",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Imperial_measures",
+      "week": "W21",
+      "prompt": "Convert.",
+      "stem": "3 pounds = ___ ounces",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "48",
+      "accept": [
+       "48",
+       "48 ounces"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"3 pounds equals blank ounces\""
+     },
+     {
+      "n": 8,
+      "id": "G5_MD_1_L05d",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Imperial_measures",
+      "week": "W21",
+      "prompt": "Convert.",
+      "stem": "4 yards = ___ feet",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "12",
+      "accept": [
+       "12",
+       "12 feet"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"4 yards equals blank feet\""
+     }
+    ]
+   }
+  },
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W21",
+   "lessons": [
+    "G5_Metric_measures",
+    "G5_Convert_metric_measures",
+    "G5_Calculate_with_metric_measures",
+    "G5_Miles_and_kilometres",
+    "G5_Imperial_measures"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_MD_1_L01a",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Metric_measures",
+      "week": "W20",
+      "prompt": "Circle the best unit for the length of a car.",
+      "stem": "",
+      "choices": [
+       "mm",
+       "cm",
+       "m",
+       "km"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle m",
+      "accept": [
+       "m"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the best unit for the length of a car.\" Read the choices: \"mm\"; \"cm\"; \"m\"; \"km\"."
+     },
+     {
+      "n": 2,
+      "id": "G5_MD_1_L01c",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Metric_measures",
+      "week": "W20",
+      "prompt": "Circle the unit of mass.",
+      "stem": "",
+      "choices": [
+       "cm",
+       "kg",
+       "mL"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle kg",
+      "accept": [
+       "kg"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the unit of mass.\" Read the choices: \"cm\"; \"kg\"; \"mL\"."
+     },
+     {
+      "n": 3,
+      "id": "G5_MD_1_L02a",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Convert_metric_measures",
+      "week": "W20",
+      "prompt": "Convert.",
+      "stem": "3 km = ___ m",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "3,000",
+      "accept": [
+       "3,000",
+       "3000",
+       "3,000 m"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"3 km equals blank m\""
+     },
+     {
+      "n": 4,
+      "id": "G5_MD_1_L02c",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Convert_metric_measures",
+      "week": "W20",
+      "prompt": "Convert.",
+      "stem": "4,500 g = ___ kg",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "4.5",
+      "accept": [
+       "4.5",
+       "4.5 kg"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"4,500 g equals blank kg\""
+     },
+     {
+      "n": 5,
+      "id": "G5_MD_1_L03a",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Calculate_with_metric_measures",
+      "week": "W20",
+      "prompt": "Find the rice left in grams.",
+      "stem": "A bag has 2 kg of rice. 750 g is used. ___ g",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "1,250",
+      "accept": [
+       "1,250",
+       "1250",
+       "1,250 g",
+       "1250 g"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the rice left in grams.\" Read: \"A bag has 2 kg of rice. 750 g is used. blank g\""
+     },
+     {
+      "n": 6,
+      "id": "G5_MD_1_L03c",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Calculate_with_metric_measures",
+      "week": "W20",
+      "prompt": "Find the total in mL.",
+      "stem": "4 bottles each hold 1.5 L. ___ mL",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6,000",
+      "accept": [
+       "6,000",
+       "6000",
+       "6,000 mL",
+       "6000 mL"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the total in mL.\" Read: \"4 bottles each hold 1.5 L. blank mL\""
+     },
+     {
+      "n": 7,
+      "id": "G5_MD_1_L04a",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Miles_and_kilometres",
+      "week": "W21",
+      "prompt": "Use 5 miles ≈ 8 km. Fill in.",
+      "stem": "10 miles ≈ ___ km",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "16",
+      "accept": [
+       "16",
+       "16 km"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Use 5 miles ≈ 8 km. Fill in.\" Read: \"10 miles ≈ blank km\""
+     },
+     {
+      "n": 8,
+      "id": "G5_MD_1_L04c",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Miles_and_kilometres",
+      "week": "W21",
+      "prompt": "Use 5 miles ≈ 8 km. Fill in.",
+      "stem": "40 km ≈ ___ miles",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "25",
+      "accept": [
+       "25",
+       "25 miles"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Use 5 miles ≈ 8 km. Fill in.\" Read: \"40 km ≈ blank miles\""
+     },
+     {
+      "n": 9,
+      "id": "G5_MD_1_L05a",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Imperial_measures",
+      "week": "W21",
+      "prompt": "Convert.",
+      "stem": "2 pounds = ___ ounces",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "32",
+      "accept": [
+       "32",
+       "32 ounces"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"2 pounds equals blank ounces\""
+     },
+     {
+      "n": 10,
+      "id": "G5_MD_1_L05c",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Imperial_measures",
+      "week": "W21",
+      "prompt": "Convert.",
+      "stem": "2 yards = ___ feet",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6",
+       "6 feet"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"2 yards equals blank feet\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_MD_1_L01b",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Metric_measures",
+      "week": "W20",
+      "prompt": "Circle the best unit for the distance between two cities.",
+      "stem": "",
+      "choices": [
+       "mm",
+       "cm",
+       "m",
+       "km"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle km",
+      "accept": [
+       "km"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the best unit for the distance between two cities.\" Read the choices: \"mm\"; \"cm\"; \"m\"; \"km\"."
+     },
+     {
+      "n": 2,
+      "id": "G5_MD_1_L01d",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Metric_measures",
+      "week": "W20",
+      "prompt": "Circle the unit of capacity.",
+      "stem": "",
+      "choices": [
+       "km",
+       "g",
+       "L"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle L",
+      "accept": [
+       "L"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the unit of capacity.\" Read the choices: \"km\"; \"g\"; \"L\"."
+     },
+     {
+      "n": 3,
+      "id": "G5_MD_1_L02b",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Convert_metric_measures",
+      "week": "W20",
+      "prompt": "Convert.",
+      "stem": "6 km = ___ m",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6,000",
+      "accept": [
+       "6,000",
+       "6000",
+       "6,000 m"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"6 km equals blank m\""
+     },
+     {
+      "n": 4,
+      "id": "G5_MD_1_L02d",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Convert_metric_measures",
+      "week": "W20",
+      "prompt": "Convert.",
+      "stem": "2,500 mL = ___ L",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "2.5",
+      "accept": [
+       "2.5",
+       "2.5 L"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"2,500 mL equals blank L\""
+     },
+     {
+      "n": 5,
+      "id": "G5_MD_1_L03b",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Calculate_with_metric_measures",
+      "week": "W20",
+      "prompt": "Find the water left in mL.",
+      "stem": "A jug has 3 L of water. 400 mL is poured out. ___ mL",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "2,600",
+      "accept": [
+       "2,600",
+       "2600",
+       "2,600 mL",
+       "2600 mL"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the water left in mL.\" Read: \"A jug has 3 L of water. 400 mL is poured out. blank mL\""
+     },
+     {
+      "n": 6,
+      "id": "G5_MD_1_L03d",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Calculate_with_metric_measures",
+      "week": "W20",
+      "prompt": "Find the total in mL.",
+      "stem": "3 jugs each hold 2.5 L. ___ mL",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "7,500",
+      "accept": [
+       "7,500",
+       "7500",
+       "7,500 mL",
+       "7500 mL"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the total in mL.\" Read: \"3 jugs each hold 2.5 L. blank mL\""
+     },
+     {
+      "n": 7,
+      "id": "G5_MD_1_L04b",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Miles_and_kilometres",
+      "week": "W21",
+      "prompt": "Use 5 miles ≈ 8 km. Fill in.",
+      "stem": "15 miles ≈ ___ km",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "24",
+      "accept": [
+       "24",
+       "24 km"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Use 5 miles ≈ 8 km. Fill in.\" Read: \"15 miles ≈ blank km\""
+     },
+     {
+      "n": 8,
+      "id": "G5_MD_1_L04d",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Miles_and_kilometres",
+      "week": "W21",
+      "prompt": "Use 5 miles ≈ 8 km. Fill in.",
+      "stem": "32 km ≈ ___ miles",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "20",
+      "accept": [
+       "20",
+       "20 miles"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Use 5 miles ≈ 8 km. Fill in.\" Read: \"32 km ≈ blank miles\""
+     },
+     {
+      "n": 9,
+      "id": "G5_MD_1_L05b",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Imperial_measures",
+      "week": "W21",
+      "prompt": "Convert.",
+      "stem": "3 pounds = ___ ounces",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "48",
+      "accept": [
+       "48",
+       "48 ounces"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"3 pounds equals blank ounces\""
+     },
+     {
+      "n": 10,
+      "id": "G5_MD_1_L05d",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Imperial_measures",
+      "week": "W21",
+      "prompt": "Convert.",
+      "stem": "4 yards = ___ feet",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "12",
+      "accept": [
+       "12",
+       "12 feet"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"4 yards equals blank feet\""
+     }
+    ]
+   }
+  }
+ }
+}

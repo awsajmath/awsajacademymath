@@ -1,0 +1,186 @@
+{
+ "unit": "G5.OA.1",
+ "name": "Ratio",
+ "grade": "G5",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W18",
+   "lessons": [
+    "G5_Add_or_multiply"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_OA_1_L01a",
+      "ccss": "4.OA.A.2",
+      "lesson": "G5_Add_or_multiply",
+      "week": "W18",
+      "prompt": "Link 4 and 12 by multiplying.",
+      "stem": "4 × ___ = 12",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "3",
+      "accept": [
+       "3"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Link 4 and 12 by multiplying.\" Read: \"4 times blank equals 12\""
+     },
+     {
+      "n": 2,
+      "id": "G5_OA_1_L01c",
+      "ccss": "4.OA.A.2",
+      "lesson": "G5_Add_or_multiply",
+      "week": "W18",
+      "prompt": "Link 4 and 12 by adding.",
+      "stem": "4 + ___ = 12",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "8",
+      "accept": [
+       "8"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Link 4 and 12 by adding.\" Read: \"4 plus blank equals 12\""
+     },
+     {
+      "n": 3,
+      "id": "G5_OA_1_L01e",
+      "ccss": "4.OA.A.2",
+      "lesson": "G5_Add_or_multiply",
+      "week": "W18",
+      "prompt": "Find the height of the tower.",
+      "stem": "A tree is 2 m tall. The tower is 5 times as tall. ___ m",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "10",
+      "accept": [
+       "10",
+       "10 m"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the height of the tower.\" Read: \"A tree is 2 m tall. The tower is 5 times as tall. blank m\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_OA_1_L01b",
+      "ccss": "4.OA.A.2",
+      "lesson": "G5_Add_or_multiply",
+      "week": "W18",
+      "prompt": "Link 6 and 30 by multiplying.",
+      "stem": "6 × ___ = 30",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "5",
+      "accept": [
+       "5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Link 6 and 30 by multiplying.\" Read: \"6 times blank equals 30\""
+     },
+     {
+      "n": 2,
+      "id": "G5_OA_1_L01d",
+      "ccss": "4.OA.A.2",
+      "lesson": "G5_Add_or_multiply",
+      "week": "W18",
+      "prompt": "Link 6 and 30 by adding.",
+      "stem": "6 + ___ = 30",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "24",
+      "accept": [
+       "24"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Link 6 and 30 by adding.\" Read: \"6 plus blank equals 30\""
+     },
+     {
+      "n": 3,
+      "id": "G5_OA_1_L01f",
+      "ccss": "4.OA.A.2",
+      "lesson": "G5_Add_or_multiply",
+      "week": "W18",
+      "prompt": "Find the length of the ruler.",
+      "stem": "A pen is 7 cm long. The ruler is 3 times as long. ___ cm",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "21",
+      "accept": [
+       "21",
+       "21 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the length of the ruler.\" Read: \"A pen is 7 cm long. The ruler is 3 times as long. blank cm\""
+     }
+    ]
+   }
+  }
+ }
+}

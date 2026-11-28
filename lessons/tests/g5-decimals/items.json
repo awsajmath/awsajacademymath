@@ -1,0 +1,1778 @@
+{
+ "unit": "G5.NBT.3",
+ "name": "Decimals",
+ "grade": "G5",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "essential": {
+   "name": "Essential pacing",
+   "test_week": "W09",
+   "lessons": [
+    "G5_Place_value_within_1",
+    "G5_Place_value_integers_and_decimals",
+    "G5_Compare_digit_values",
+    "G5_Read_write_decimals_thousandths",
+    "G5_Add_and_subtract_decimals",
+    "G5_Multiply_by_10_100_and_1000",
+    "G5_Divide_by_10_100_and_1000",
+    "G5_Powers_of_10_with_exponents",
+    "G5_Multiply_decimals_by_integers",
+    "G5_Multiply_decimals_by_decimals",
+    "G5_Divide_decimals_by_integers",
+    "G5_Divide_by_a_decimal"
+   ],
+   "pre": {
+    "paper": "essential-pre.pdf",
+    "key": "essential-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_NBT_3_L01a",
+      "ccss": "5.NBT.A.1",
+      "lesson": "G5_Place_value_within_1",
+      "week": "W06",
+      "prompt": "Write the number.",
+      "stem": "3 tenths, 6 hundredths, 2 thousandths = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.362",
+      "accept": [
+       "0.362",
+       ".362"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Read: \"3 tenths, 6 hundredths, 2 thousandths equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G5_NBT_3_L02a",
+      "ccss": "5.NBT.A.3",
+      "lesson": "G5_Place_value_integers_and_decimals",
+      "week": "W06",
+      "prompt": "Write the number.",
+      "stem": "4 tens, 7 ones, 2 tenths, 5 hundredths = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "47.25",
+      "accept": [
+       "47.25"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Read: \"4 tens, 7 ones, 2 tenths, 5 hundredths equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G5_NBT_3_L03a",
+      "ccss": "5.NBT.A.1",
+      "lesson": "G5_Compare_digit_values",
+      "week": "W06",
+      "prompt": "Fill in.",
+      "stem": "10 × 0.06 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.6",
+      "accept": [
+       "0.6",
+       ".6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"10 times 0.06 equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G5_NBT_3_L06a",
+      "ccss": "5.NBT.B.7",
+      "lesson": "G5_Add_and_subtract_decimals",
+      "week": "W07",
+      "prompt": "Add.",
+      "stem": "23.46 + 5.31 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "28.77",
+      "accept": [
+       "28.77"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add.\" Read: \"23.46 plus 5.31 equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G5_NBT_3_L07a",
+      "ccss": "5.NBT.A.2",
+      "lesson": "G5_Multiply_by_10_100_and_1000",
+      "week": "W07",
+      "prompt": "Multiply.",
+      "stem": "0.38 × 100 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "38",
+      "accept": [
+       "38"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"0.38 times 100 equals blank\""
+     },
+     {
+      "n": 6,
+      "id": "G5_NBT_3_L08a",
+      "ccss": "5.NBT.A.2",
+      "lesson": "G5_Divide_by_10_100_and_1000",
+      "week": "W08",
+      "prompt": "Divide.",
+      "stem": "9.2 ÷ 10 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.92",
+      "accept": [
+       "0.92",
+       ".92"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"9.2 divided by 10 equals blank\""
+     },
+     {
+      "n": 7,
+      "id": "G5_NBT_3_L10a",
+      "ccss": "5.NBT.B.7",
+      "lesson": "G5_Multiply_decimals_by_integers",
+      "week": "W08",
+      "prompt": "Multiply.",
+      "stem": "0.8 × 3 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "2.4",
+      "accept": [
+       "2.4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"0.8 times 3 equals blank\""
+     },
+     {
+      "n": 8,
+      "id": "G5_NBT_3_L11a",
+      "ccss": "5.NBT.B.7",
+      "lesson": "G5_Multiply_decimals_by_decimals",
+      "week": "W09",
+      "prompt": "Multiply.",
+      "stem": "0.4 × 0.2 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.08",
+      "accept": [
+       "0.08",
+       ".08"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"0.4 times 0.2 equals blank\""
+     },
+     {
+      "n": 9,
+      "id": "G5_NBT_3_L12a",
+      "ccss": "5.NBT.B.7",
+      "lesson": "G5_Divide_decimals_by_integers",
+      "week": "W09",
+      "prompt": "Divide.",
+      "stem": "4.8 ÷ 4 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "1.2",
+      "accept": [
+       "1.2"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"4.8 divided by 4 equals blank\""
+     },
+     {
+      "n": 10,
+      "id": "G5_NBT_3_L13a",
+      "ccss": "5.NBT.B.7",
+      "lesson": "G5_Divide_by_a_decimal",
+      "week": "W09",
+      "prompt": "How many 0.5s are in 3?",
+      "stem": "3 ÷ 0.5 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many 0.5s are in 3?\" Read: \"3 divided by 0.5 equals blank\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "essential-post.pdf",
+    "key": "essential-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_NBT_3_L01b",
+      "ccss": "5.NBT.A.1",
+      "lesson": "G5_Place_value_within_1",
+      "week": "W06",
+      "prompt": "Write the number.",
+      "stem": "5 tenths, 0 hundredths, 9 thousandths = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.509",
+      "accept": [
+       "0.509",
+       ".509"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Read: \"5 tenths, 0 hundredths, 9 thousandths equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G5_NBT_3_L02b",
+      "ccss": "5.NBT.A.3",
+      "lesson": "G5_Place_value_integers_and_decimals",
+      "week": "W06",
+      "prompt": "Write the number.",
+      "stem": "6 tens, 0 ones, 8 tenths, 3 hundredths = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "60.83",
+      "accept": [
+       "60.83"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Read: \"6 tens, 0 ones, 8 tenths, 3 hundredths equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G5_NBT_3_L04b",
+      "ccss": "5.NBT.A.3.a",
+      "lesson": "G5_Read_write_decimals_thousandths",
+      "week": "W06",
+      "prompt": "Write in expanded form.",
+      "stem": "0.83 = ___ + ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.8, 0.03",
+      "accept": [
+       "0.8, 0.03",
+       "0.8 0.03"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "0.8",
+        "kind": "number",
+        "accept": [
+         "0.8",
+         ".8"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "0.03",
+        "kind": "number",
+        "accept": [
+         "0.03",
+         ".03"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write in expanded form.\" Read: \"0.83 equals blank plus blank\""
+     },
+     {
+      "n": 4,
+      "id": "G5_NBT_3_L06b",
+      "ccss": "5.NBT.B.7",
+      "lesson": "G5_Add_and_subtract_decimals",
+      "week": "W07",
+      "prompt": "Add.",
+      "stem": "14.27 + 3.62 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "17.89",
+      "accept": [
+       "17.89"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add.\" Read: \"14.27 plus 3.62 equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G5_NBT_3_L08b",
+      "ccss": "5.NBT.A.2",
+      "lesson": "G5_Divide_by_10_100_and_1000",
+      "week": "W08",
+      "prompt": "Divide.",
+      "stem": "4.5 ÷ 10 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.45",
+      "accept": [
+       "0.45",
+       ".45"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"4.5 divided by 10 equals blank\""
+     },
+     {
+      "n": 6,
+      "id": "G5_NBT_3_L09b",
+      "ccss": "5.NBT.A.2",
+      "lesson": "G5_Powers_of_10_with_exponents",
+      "week": "W08",
+      "prompt": "Multiply.",
+      "stem": "5.3 × 103 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "5,300",
+      "accept": [
+       "5,300",
+       "5300"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"5.3 times 10 to the power of 3 equals blank\""
+     },
+     {
+      "n": 7,
+      "id": "G5_NBT_3_L10b",
+      "ccss": "5.NBT.B.7",
+      "lesson": "G5_Multiply_decimals_by_integers",
+      "week": "W08",
+      "prompt": "Multiply.",
+      "stem": "2.3 × 4 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "9.2",
+      "accept": [
+       "9.2"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"2.3 times 4 equals blank\""
+     },
+     {
+      "n": 8,
+      "id": "G5_NBT_3_L11b",
+      "ccss": "5.NBT.B.7",
+      "lesson": "G5_Multiply_decimals_by_decimals",
+      "week": "W09",
+      "prompt": "Multiply.",
+      "stem": "0.3 × 0.5 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.15",
+      "accept": [
+       "0.15",
+       ".15"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"0.3 times 0.5 equals blank\""
+     },
+     {
+      "n": 9,
+      "id": "G5_NBT_3_L12b",
+      "ccss": "5.NBT.B.7",
+      "lesson": "G5_Divide_decimals_by_integers",
+      "week": "W09",
+      "prompt": "Divide.",
+      "stem": "6.3 ÷ 3 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "2.1",
+      "accept": [
+       "2.1"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"6.3 divided by 3 equals blank\""
+     },
+     {
+      "n": 10,
+      "id": "G5_NBT_3_L13b",
+      "ccss": "5.NBT.B.7",
+      "lesson": "G5_Divide_by_a_decimal",
+      "week": "W09",
+      "prompt": "How many 0.3s are in 1.2?",
+      "stem": "1.2 ÷ 0.3 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "4",
+      "accept": [
+       "4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many 0.3s are in 1.2?\" Read: \"1.2 divided by 0.3 equals blank\""
+     }
+    ]
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "test_week": "W09",
+   "lessons": [
+    "G5_Place_value_within_1",
+    "G5_Place_value_integers_and_decimals",
+    "G5_Compare_digit_values",
+    "G5_Read_write_decimals_thousandths",
+    "G5_Round_decimals",
+    "G5_Add_and_subtract_decimals",
+    "G5_Multiply_by_10_100_and_1000",
+    "G5_Divide_by_10_100_and_1000",
+    "G5_Powers_of_10_with_exponents",
+    "G5_Multiply_decimals_by_integers",
+    "G5_Multiply_decimals_by_decimals",
+    "G5_Divide_decimals_by_integers",
+    "G5_Divide_by_a_decimal",
+    "G5_Multiply_and_divide_decimals_in_context"
+   ],
+   "pre": {
+    "paper": "priority-pre.pdf",
+    "key": "priority-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_NBT_3_L01a",
+      "ccss": "5.NBT.A.1",
+      "lesson": "G5_Place_value_within_1",
+      "week": "W05",
+      "prompt": "Write the number.",
+      "stem": "3 tenths, 6 hundredths, 2 thousandths = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.362",
+      "accept": [
+       "0.362",
+       ".362"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Read: \"3 tenths, 6 hundredths, 2 thousandths equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G5_NBT_3_L03a",
+      "ccss": "5.NBT.A.1",
+      "lesson": "G5_Compare_digit_values",
+      "week": "W06",
+      "prompt": "Fill in.",
+      "stem": "10 × 0.06 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.6",
+      "accept": [
+       "0.6",
+       ".6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"10 times 0.06 equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G5_NBT_3_L05a",
+      "ccss": "5.NBT.A.4",
+      "lesson": "G5_Round_decimals",
+      "week": "W07",
+      "prompt": "Round 6.48 to the nearest tenth.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6.5",
+      "accept": [
+       "6.5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 6.48 to the nearest tenth.\""
+     },
+     {
+      "n": 4,
+      "id": "G5_NBT_3_L06a",
+      "ccss": "5.NBT.B.7",
+      "lesson": "G5_Add_and_subtract_decimals",
+      "week": "W07",
+      "prompt": "Add.",
+      "stem": "23.46 + 5.31 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "28.77",
+      "accept": [
+       "28.77"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add.\" Read: \"23.46 plus 5.31 equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G5_NBT_3_L08a",
+      "ccss": "5.NBT.A.2",
+      "lesson": "G5_Divide_by_10_100_and_1000",
+      "week": "W08",
+      "prompt": "Divide.",
+      "stem": "9.2 ÷ 10 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.92",
+      "accept": [
+       "0.92",
+       ".92"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"9.2 divided by 10 equals blank\""
+     },
+     {
+      "n": 6,
+      "id": "G5_NBT_3_L09a",
+      "ccss": "5.NBT.A.2",
+      "lesson": "G5_Powers_of_10_with_exponents",
+      "week": "W08",
+      "prompt": "Multiply.",
+      "stem": "2.7 × 102 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "270",
+      "accept": [
+       "270"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"2.7 times 10 to the power of 2 equals blank\""
+     },
+     {
+      "n": 7,
+      "id": "G5_NBT_3_L10a",
+      "ccss": "5.NBT.B.7",
+      "lesson": "G5_Multiply_decimals_by_integers",
+      "week": "W08",
+      "prompt": "Multiply.",
+      "stem": "0.8 × 3 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "2.4",
+      "accept": [
+       "2.4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"0.8 times 3 equals blank\""
+     },
+     {
+      "n": 8,
+      "id": "G5_NBT_3_L11a",
+      "ccss": "5.NBT.B.7",
+      "lesson": "G5_Multiply_decimals_by_decimals",
+      "week": "W09",
+      "prompt": "Multiply.",
+      "stem": "0.4 × 0.2 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.08",
+      "accept": [
+       "0.08",
+       ".08"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"0.4 times 0.2 equals blank\""
+     },
+     {
+      "n": 9,
+      "id": "G5_NBT_3_L12a",
+      "ccss": "5.NBT.B.7",
+      "lesson": "G5_Divide_decimals_by_integers",
+      "week": "W09",
+      "prompt": "Divide.",
+      "stem": "4.8 ÷ 4 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "1.2",
+      "accept": [
+       "1.2"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"4.8 divided by 4 equals blank\""
+     },
+     {
+      "n": 10,
+      "id": "G5_NBT_3_L13a",
+      "ccss": "5.NBT.B.7",
+      "lesson": "G5_Divide_by_a_decimal",
+      "week": "W09",
+      "prompt": "How many 0.5s are in 3?",
+      "stem": "3 ÷ 0.5 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many 0.5s are in 3?\" Read: \"3 divided by 0.5 equals blank\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "priority-post.pdf",
+    "key": "priority-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_NBT_3_L02b",
+      "ccss": "5.NBT.A.3",
+      "lesson": "G5_Place_value_integers_and_decimals",
+      "week": "W06",
+      "prompt": "Write the number.",
+      "stem": "6 tens, 0 ones, 8 tenths, 3 hundredths = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "60.83",
+      "accept": [
+       "60.83"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Read: \"6 tens, 0 ones, 8 tenths, 3 hundredths equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G5_NBT_3_L04b",
+      "ccss": "5.NBT.A.3.a",
+      "lesson": "G5_Read_write_decimals_thousandths",
+      "week": "W06",
+      "prompt": "Write in expanded form.",
+      "stem": "0.83 = ___ + ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.8, 0.03",
+      "accept": [
+       "0.8, 0.03",
+       "0.8 0.03"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "0.8",
+        "kind": "number",
+        "accept": [
+         "0.8",
+         ".8"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "0.03",
+        "kind": "number",
+        "accept": [
+         "0.03",
+         ".03"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write in expanded form.\" Read: \"0.83 equals blank plus blank\""
+     },
+     {
+      "n": 3,
+      "id": "G5_NBT_3_L06b",
+      "ccss": "5.NBT.B.7",
+      "lesson": "G5_Add_and_subtract_decimals",
+      "week": "W07",
+      "prompt": "Add.",
+      "stem": "14.27 + 3.62 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "17.89",
+      "accept": [
+       "17.89"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add.\" Read: \"14.27 plus 3.62 equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G5_NBT_3_L07b",
+      "ccss": "5.NBT.A.2",
+      "lesson": "G5_Multiply_by_10_100_and_1000",
+      "week": "W07",
+      "prompt": "Multiply.",
+      "stem": "0.65 × 100 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "65",
+      "accept": [
+       "65"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"0.65 times 100 equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G5_NBT_3_L08b",
+      "ccss": "5.NBT.A.2",
+      "lesson": "G5_Divide_by_10_100_and_1000",
+      "week": "W08",
+      "prompt": "Divide.",
+      "stem": "4.5 ÷ 10 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.45",
+      "accept": [
+       "0.45",
+       ".45"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"4.5 divided by 10 equals blank\""
+     },
+     {
+      "n": 6,
+      "id": "G5_NBT_3_L10b",
+      "ccss": "5.NBT.B.7",
+      "lesson": "G5_Multiply_decimals_by_integers",
+      "week": "W08",
+      "prompt": "Multiply.",
+      "stem": "2.3 × 4 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "9.2",
+      "accept": [
+       "9.2"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"2.3 times 4 equals blank\""
+     },
+     {
+      "n": 7,
+      "id": "G5_NBT_3_L11b",
+      "ccss": "5.NBT.B.7",
+      "lesson": "G5_Multiply_decimals_by_decimals",
+      "week": "W09",
+      "prompt": "Multiply.",
+      "stem": "0.3 × 0.5 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.15",
+      "accept": [
+       "0.15",
+       ".15"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"0.3 times 0.5 equals blank\""
+     },
+     {
+      "n": 8,
+      "id": "G5_NBT_3_L12b",
+      "ccss": "5.NBT.B.7",
+      "lesson": "G5_Divide_decimals_by_integers",
+      "week": "W09",
+      "prompt": "Divide.",
+      "stem": "6.3 ÷ 3 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "2.1",
+      "accept": [
+       "2.1"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"6.3 divided by 3 equals blank\""
+     },
+     {
+      "n": 9,
+      "id": "G5_NBT_3_L13b",
+      "ccss": "5.NBT.B.7",
+      "lesson": "G5_Divide_by_a_decimal",
+      "week": "W09",
+      "prompt": "How many 0.3s are in 1.2?",
+      "stem": "1.2 ÷ 0.3 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "4",
+      "accept": [
+       "4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many 0.3s are in 1.2?\" Read: \"1.2 divided by 0.3 equals blank\""
+     },
+     {
+      "n": 10,
+      "id": "G5_NBT_3_L14b",
+      "ccss": "5.NBT.B.7",
+      "lesson": "G5_Multiply_and_divide_decimals_in_context",
+      "week": "W09",
+      "prompt": "Find how much 5 jars hold.",
+      "stem": "1 jar holds 0.7 L. ___ L",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "3.5",
+      "accept": [
+       "3.5",
+       "3.5 L"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find how much 5 jars hold.\" Read: \"1 jar holds 0.7 L. blank L\""
+     }
+    ]
+   }
+  },
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W09",
+   "lessons": [
+    "G5_Place_value_within_1",
+    "G5_Place_value_integers_and_decimals",
+    "G5_Compare_digit_values",
+    "G5_Read_write_decimals_thousandths",
+    "G5_Round_decimals",
+    "G5_Add_and_subtract_decimals",
+    "G5_Multiply_by_10_100_and_1000",
+    "G5_Divide_by_10_100_and_1000",
+    "G5_Powers_of_10_with_exponents",
+    "G5_Multiply_decimals_by_integers",
+    "G5_Multiply_decimals_by_decimals",
+    "G5_Divide_decimals_by_integers",
+    "G5_Divide_by_a_decimal",
+    "G5_Multiply_and_divide_decimals_in_context"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_NBT_3_L01a",
+      "ccss": "5.NBT.A.1",
+      "lesson": "G5_Place_value_within_1",
+      "week": "W05",
+      "prompt": "Write the number.",
+      "stem": "3 tenths, 6 hundredths, 2 thousandths = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.362",
+      "accept": [
+       "0.362",
+       ".362"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Read: \"3 tenths, 6 hundredths, 2 thousandths equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G5_NBT_3_L03a",
+      "ccss": "5.NBT.A.1",
+      "lesson": "G5_Compare_digit_values",
+      "week": "W06",
+      "prompt": "Fill in.",
+      "stem": "10 × 0.06 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.6",
+      "accept": [
+       "0.6",
+       ".6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"10 times 0.06 equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G5_NBT_3_L05a",
+      "ccss": "5.NBT.A.4",
+      "lesson": "G5_Round_decimals",
+      "week": "W06",
+      "prompt": "Round 6.48 to the nearest tenth.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6.5",
+      "accept": [
+       "6.5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 6.48 to the nearest tenth.\""
+     },
+     {
+      "n": 4,
+      "id": "G5_NBT_3_L06a",
+      "ccss": "5.NBT.B.7",
+      "lesson": "G5_Add_and_subtract_decimals",
+      "week": "W07",
+      "prompt": "Add.",
+      "stem": "23.46 + 5.31 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "28.77",
+      "accept": [
+       "28.77"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add.\" Read: \"23.46 plus 5.31 equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G5_NBT_3_L08a",
+      "ccss": "5.NBT.A.2",
+      "lesson": "G5_Divide_by_10_100_and_1000",
+      "week": "W07",
+      "prompt": "Divide.",
+      "stem": "9.2 ÷ 10 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.92",
+      "accept": [
+       "0.92",
+       ".92"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"9.2 divided by 10 equals blank\""
+     },
+     {
+      "n": 6,
+      "id": "G5_NBT_3_L09a",
+      "ccss": "5.NBT.A.2",
+      "lesson": "G5_Powers_of_10_with_exponents",
+      "week": "W07",
+      "prompt": "Multiply.",
+      "stem": "2.7 × 102 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "270",
+      "accept": [
+       "270"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"2.7 times 10 to the power of 2 equals blank\""
+     },
+     {
+      "n": 7,
+      "id": "G5_NBT_3_L10a",
+      "ccss": "5.NBT.B.7",
+      "lesson": "G5_Multiply_decimals_by_integers",
+      "week": "W08",
+      "prompt": "Multiply.",
+      "stem": "0.8 × 3 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "2.4",
+      "accept": [
+       "2.4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"0.8 times 3 equals blank\""
+     },
+     {
+      "n": 8,
+      "id": "G5_NBT_3_L11a",
+      "ccss": "5.NBT.B.7",
+      "lesson": "G5_Multiply_decimals_by_decimals",
+      "week": "W08",
+      "prompt": "Multiply.",
+      "stem": "0.4 × 0.2 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.08",
+      "accept": [
+       "0.08",
+       ".08"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"0.4 times 0.2 equals blank\""
+     },
+     {
+      "n": 9,
+      "id": "G5_NBT_3_L12a",
+      "ccss": "5.NBT.B.7",
+      "lesson": "G5_Divide_decimals_by_integers",
+      "week": "W08",
+      "prompt": "Divide.",
+      "stem": "4.8 ÷ 4 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "1.2",
+      "accept": [
+       "1.2"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"4.8 divided by 4 equals blank\""
+     },
+     {
+      "n": 10,
+      "id": "G5_NBT_3_L13a",
+      "ccss": "5.NBT.B.7",
+      "lesson": "G5_Divide_by_a_decimal",
+      "week": "W08",
+      "prompt": "How many 0.5s are in 3?",
+      "stem": "3 ÷ 0.5 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many 0.5s are in 3?\" Read: \"3 divided by 0.5 equals blank\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_NBT_3_L02b",
+      "ccss": "5.NBT.A.3",
+      "lesson": "G5_Place_value_integers_and_decimals",
+      "week": "W05",
+      "prompt": "Write the number.",
+      "stem": "6 tens, 0 ones, 8 tenths, 3 hundredths = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "60.83",
+      "accept": [
+       "60.83"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Read: \"6 tens, 0 ones, 8 tenths, 3 hundredths equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G5_NBT_3_L04b",
+      "ccss": "5.NBT.A.3.a",
+      "lesson": "G5_Read_write_decimals_thousandths",
+      "week": "W06",
+      "prompt": "Write in expanded form.",
+      "stem": "0.83 = ___ + ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.8, 0.03",
+      "accept": [
+       "0.8, 0.03",
+       "0.8 0.03"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "0.8",
+        "kind": "number",
+        "accept": [
+         "0.8",
+         ".8"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "0.03",
+        "kind": "number",
+        "accept": [
+         "0.03",
+         ".03"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write in expanded form.\" Read: \"0.83 equals blank plus blank\""
+     },
+     {
+      "n": 3,
+      "id": "G5_NBT_3_L06b",
+      "ccss": "5.NBT.B.7",
+      "lesson": "G5_Add_and_subtract_decimals",
+      "week": "W07",
+      "prompt": "Add.",
+      "stem": "14.27 + 3.62 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "17.89",
+      "accept": [
+       "17.89"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add.\" Read: \"14.27 plus 3.62 equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G5_NBT_3_L07b",
+      "ccss": "5.NBT.A.2",
+      "lesson": "G5_Multiply_by_10_100_and_1000",
+      "week": "W07",
+      "prompt": "Multiply.",
+      "stem": "0.65 × 100 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "65",
+      "accept": [
+       "65"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"0.65 times 100 equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G5_NBT_3_L08b",
+      "ccss": "5.NBT.A.2",
+      "lesson": "G5_Divide_by_10_100_and_1000",
+      "week": "W07",
+      "prompt": "Divide.",
+      "stem": "4.5 ÷ 10 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.45",
+      "accept": [
+       "0.45",
+       ".45"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"4.5 divided by 10 equals blank\""
+     },
+     {
+      "n": 6,
+      "id": "G5_NBT_3_L10b",
+      "ccss": "5.NBT.B.7",
+      "lesson": "G5_Multiply_decimals_by_integers",
+      "week": "W08",
+      "prompt": "Multiply.",
+      "stem": "2.3 × 4 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "9.2",
+      "accept": [
+       "9.2"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"2.3 times 4 equals blank\""
+     },
+     {
+      "n": 7,
+      "id": "G5_NBT_3_L11b",
+      "ccss": "5.NBT.B.7",
+      "lesson": "G5_Multiply_decimals_by_decimals",
+      "week": "W08",
+      "prompt": "Multiply.",
+      "stem": "0.3 × 0.5 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.15",
+      "accept": [
+       "0.15",
+       ".15"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"0.3 times 0.5 equals blank\""
+     },
+     {
+      "n": 8,
+      "id": "G5_NBT_3_L12b",
+      "ccss": "5.NBT.B.7",
+      "lesson": "G5_Divide_decimals_by_integers",
+      "week": "W08",
+      "prompt": "Divide.",
+      "stem": "6.3 ÷ 3 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "2.1",
+      "accept": [
+       "2.1"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"6.3 divided by 3 equals blank\""
+     },
+     {
+      "n": 9,
+      "id": "G5_NBT_3_L13b",
+      "ccss": "5.NBT.B.7",
+      "lesson": "G5_Divide_by_a_decimal",
+      "week": "W08",
+      "prompt": "How many 0.3s are in 1.2?",
+      "stem": "1.2 ÷ 0.3 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "4",
+      "accept": [
+       "4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many 0.3s are in 1.2?\" Read: \"1.2 divided by 0.3 equals blank\""
+     },
+     {
+      "n": 10,
+      "id": "G5_NBT_3_L14b",
+      "ccss": "5.NBT.B.7",
+      "lesson": "G5_Multiply_and_divide_decimals_in_context",
+      "week": "W09",
+      "prompt": "Find how much 5 jars hold.",
+      "stem": "1 jar holds 0.7 L. ___ L",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "3.5",
+      "accept": [
+       "3.5",
+       "3.5 L"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find how much 5 jars hold.\" Read: \"1 jar holds 0.7 L. blank L\""
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,2024 @@
+{
+ "unit": "G1.NBT.1",
+ "name": "Place Value",
+ "grade": "G1",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "essential": {
+   "name": "Essential pacing",
+   "test_week": "W09",
+   "lessons": [
+    "G1_Numbers_to_20",
+    "G1_Count_objects_to_100_by_making_10s",
+    "G1_Recognise_tens_and_ones",
+    "G1_Use_a_place_value_chart",
+    "G1_Partition_numbers_to_100",
+    "G1_Flexibly_partition_numbers_to_100",
+    "G1_10s_on_the_number_line_to_100",
+    "G1_10s_and_1s_on_the_number_line_to_100",
+    "G1_Compare_numbers",
+    "G1_Order_objects_and_numbers",
+    "G1_Count_in_2s_5s_and_10s",
+    "G1_Count_on_to_120"
+   ],
+   "pre": {
+    "paper": "essential-pre.pdf",
+    "key": "essential-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G1_NBT_1_L01a",
+      "ccss": "1.NBT.B.2",
+      "lesson": "G1_Numbers_to_20",
+      "week": "W04",
+      "prompt": "How many tens? How many ones?",
+      "stem": "___ ten ___ ones",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "1, 6",
+      "accept": [
+       "1, 6",
+       "1 6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "1",
+        "kind": "number",
+        "accept": [
+         "1"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "6",
+        "kind": "number",
+        "accept": [
+         "6"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"How many tens? How many ones?\" Point to the picture. Read: \"blank ten blank ones\""
+     },
+     {
+      "n": 2,
+      "id": "G1_NBT_1_L03a",
+      "ccss": "1.NBT.B.2",
+      "lesson": "G1_Recognise_tens_and_ones",
+      "week": "W05",
+      "prompt": "How many tens? How many ones?",
+      "stem": "___ tens ___ ones",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "3, 5",
+      "accept": [
+       "3, 5",
+       "3 5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "3",
+        "kind": "number",
+        "accept": [
+         "3"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "5",
+        "kind": "number",
+        "accept": [
+         "5"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"How many tens? How many ones?\" Point to the picture. Read: \"blank tens blank ones\""
+     },
+     {
+      "n": 3,
+      "id": "G1_NBT_1_L05a",
+      "ccss": "1.NBT.B.2",
+      "lesson": "G1_Partition_numbers_to_100",
+      "week": "W06",
+      "prompt": "Fill in.",
+      "stem": "64 = ___ + ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "60, 4",
+      "accept": [
+       "60, 4",
+       "60 4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "60",
+        "kind": "number",
+        "accept": [
+         "60"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "4",
+        "kind": "number",
+        "accept": [
+         "4"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"64 equals blank plus blank\""
+     },
+     {
+      "n": 4,
+      "id": "G1_NBT_1_L09a",
+      "ccss": "1.NBT.A.1",
+      "lesson": "G1_10s_on_the_number_line_to_100",
+      "week": "W06",
+      "prompt": "What number is the arrow on?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "70",
+      "accept": [
+       "70"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"What number is the arrow on?\" Point to the picture."
+     },
+     {
+      "n": 5,
+      "id": "G1_NBT_1_L13a",
+      "ccss": "1.NBT.B.3",
+      "lesson": "G1_Compare_numbers",
+      "week": "W07",
+      "prompt": "Write <, > or =.",
+      "stem": "39 ___ 93",
+      "choices": [],
+      "picture": false,
+      "kind": "text",
+      "answer": "<",
+      "accept": [
+       "<"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Read: \"39 blank 93\""
+     },
+     {
+      "n": 6,
+      "id": "G1_NBT_1_L15a",
+      "ccss": "1.NBT.A.1",
+      "lesson": "G1_Count_in_2s_5s_and_10s",
+      "week": "W08",
+      "prompt": "Count in 5s.",
+      "stem": "15, 20, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "25, 30",
+      "accept": [
+       "25, 30",
+       "25 30"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "25",
+        "kind": "number",
+        "accept": [
+         "25"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "30",
+        "kind": "number",
+        "accept": [
+         "30"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Count in 5s.\" Read: \"15, 20, blank, blank\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "essential-post.pdf",
+    "key": "essential-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G1_NBT_1_L02b",
+      "ccss": "1.NBT.A.1",
+      "lesson": "G1_Count_objects_to_100_by_making_10s",
+      "week": "W04",
+      "prompt": "Count the cubes. How many?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "52",
+      "accept": [
+       "52"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Count the cubes. How many?\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G1_NBT_1_L04b",
+      "ccss": "1.NBT.B.2",
+      "lesson": "G1_Use_a_place_value_chart",
+      "week": "W05",
+      "prompt": "What number is shown?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "38",
+      "accept": [
+       "38"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"What number is shown?\" Point to the picture."
+     },
+     {
+      "n": 3,
+      "id": "G1_NBT_1_L07b",
+      "ccss": "1.NBT.B.2",
+      "lesson": "G1_Flexibly_partition_numbers_to_100",
+      "week": "W06",
+      "prompt": "Fill in.",
+      "stem": "85 = 70 + ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "15",
+      "accept": [
+       "15"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"85 equals 70 plus blank\""
+     },
+     {
+      "n": 4,
+      "id": "G1_NBT_1_L10b",
+      "ccss": "1.NBT.A.1",
+      "lesson": "G1_10s_and_1s_on_the_number_line_to_100",
+      "week": "W07",
+      "prompt": "What number is the arrow on?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "64",
+      "accept": [
+       "64"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"What number is the arrow on?\" Point to the picture."
+     },
+     {
+      "n": 5,
+      "id": "G1_NBT_1_L14b",
+      "ccss": "1.NBT.B.3",
+      "lesson": "G1_Order_objects_and_numbers",
+      "week": "W08",
+      "prompt": "Write in order. Start with the smallest.",
+      "stem": "___ , ___ , ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "36, 61, 63",
+      "accept": [
+       "36, 61, 63",
+       "36 61 63"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "36",
+        "kind": "number",
+        "accept": [
+         "36"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "61",
+        "kind": "number",
+        "accept": [
+         "61"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "63",
+        "kind": "number",
+        "accept": [
+         "63"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write in order. Start with the smallest.\" Point to the picture. Read: \"blank, blank, blank\""
+     },
+     {
+      "n": 6,
+      "id": "G1_NBT_1_L17b",
+      "ccss": "1.NBT.A.1",
+      "lesson": "G1_Count_on_to_120",
+      "week": "W08",
+      "prompt": "Write the next 3 numbers.",
+      "stem": "102, 103, ___ , ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "104, 105, 106",
+      "accept": [
+       "104, 105, 106",
+       "104 105 106"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "104",
+        "kind": "number",
+        "accept": [
+         "104"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "105",
+        "kind": "number",
+        "accept": [
+         "105"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "106",
+        "kind": "number",
+        "accept": [
+         "106"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the next 3 numbers.\" Read: \"102, 103, blank, blank, blank\""
+     }
+    ]
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "test_week": "W09",
+   "lessons": [
+    "G1_Numbers_to_20",
+    "G1_Count_objects_to_100_by_making_10s",
+    "G1_Recognise_tens_and_ones",
+    "G1_Use_a_place_value_chart",
+    "G1_Partition_numbers_to_100",
+    "G1_Write_numbers_to_100_in_words",
+    "G1_Flexibly_partition_numbers_to_100",
+    "G1_Write_numbers_to_100_in_expanded_form",
+    "G1_10s_on_the_number_line_to_100",
+    "G1_10s_and_1s_on_the_number_line_to_100",
+    "G1_Estimate_numbers_on_a_number_line",
+    "G1_Compare_numbers",
+    "G1_Order_objects_and_numbers",
+    "G1_Count_in_2s_5s_and_10s",
+    "G1_Count_in_3s",
+    "G1_Count_on_to_120"
+   ],
+   "pre": {
+    "paper": "priority-pre.pdf",
+    "key": "priority-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G1_NBT_1_L01a",
+      "ccss": "1.NBT.B.2",
+      "lesson": "G1_Numbers_to_20",
+      "week": "W04",
+      "prompt": "How many tens? How many ones?",
+      "stem": "___ ten ___ ones",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "1, 6",
+      "accept": [
+       "1, 6",
+       "1 6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "1",
+        "kind": "number",
+        "accept": [
+         "1"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "6",
+        "kind": "number",
+        "accept": [
+         "6"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"How many tens? How many ones?\" Point to the picture. Read: \"blank ten blank ones\""
+     },
+     {
+      "n": 2,
+      "id": "G1_NBT_1_L03a",
+      "ccss": "1.NBT.B.2",
+      "lesson": "G1_Recognise_tens_and_ones",
+      "week": "W04",
+      "prompt": "How many tens? How many ones?",
+      "stem": "___ tens ___ ones",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "3, 5",
+      "accept": [
+       "3, 5",
+       "3 5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "3",
+        "kind": "number",
+        "accept": [
+         "3"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "5",
+        "kind": "number",
+        "accept": [
+         "5"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"How many tens? How many ones?\" Point to the picture. Read: \"blank tens blank ones\""
+     },
+     {
+      "n": 3,
+      "id": "G1_NBT_1_L05a",
+      "ccss": "1.NBT.B.2",
+      "lesson": "G1_Partition_numbers_to_100",
+      "week": "W05",
+      "prompt": "Fill in.",
+      "stem": "64 = ___ + ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "60, 4",
+      "accept": [
+       "60, 4",
+       "60 4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "60",
+        "kind": "number",
+        "accept": [
+         "60"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "4",
+        "kind": "number",
+        "accept": [
+         "4"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"64 equals blank plus blank\""
+     },
+     {
+      "n": 4,
+      "id": "G1_NBT_1_L07a",
+      "ccss": "1.NBT.B.2",
+      "lesson": "G1_Flexibly_partition_numbers_to_100",
+      "week": "W06",
+      "prompt": "Fill in.",
+      "stem": "73 = 60 + ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "13",
+      "accept": [
+       "13"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"73 equals 60 plus blank\""
+     },
+     {
+      "n": 5,
+      "id": "G1_NBT_1_L09a",
+      "ccss": "1.NBT.A.1",
+      "lesson": "G1_10s_on_the_number_line_to_100",
+      "week": "W06",
+      "prompt": "What number is the arrow on?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "70",
+      "accept": [
+       "70"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"What number is the arrow on?\" Point to the picture."
+     },
+     {
+      "n": 6,
+      "id": "G1_NBT_1_L11a",
+      "ccss": "1.NBT.A.1",
+      "lesson": "G1_Estimate_numbers_on_a_number_line",
+      "week": "W07",
+      "prompt": "Circle the number at the arrow.",
+      "stem": "",
+      "choices": [
+       "18",
+       "48",
+       "88"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle 48",
+      "accept": [
+       "48"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the number at the arrow.\" Point to the picture. Read the choices: \"18\"; \"48\"; \"88\"."
+     },
+     {
+      "n": 7,
+      "id": "G1_NBT_1_L14a",
+      "ccss": "1.NBT.B.3",
+      "lesson": "G1_Order_objects_and_numbers",
+      "week": "W08",
+      "prompt": "Write in order. Start with the smallest.",
+      "stem": "___ , ___ , ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "41, 45, 54",
+      "accept": [
+       "41, 45, 54",
+       "41 45 54"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "41",
+        "kind": "number",
+        "accept": [
+         "41"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "45",
+        "kind": "number",
+        "accept": [
+         "45"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "54",
+        "kind": "number",
+        "accept": [
+         "54"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write in order. Start with the smallest.\" Point to the picture. Read: \"blank, blank, blank\""
+     },
+     {
+      "n": 8,
+      "id": "G1_NBT_1_L16a",
+      "ccss": "1.NBT.A.1",
+      "lesson": "G1_Count_in_3s",
+      "week": "W08",
+      "prompt": "Count in 3s.",
+      "stem": "12, 15, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "18, 21",
+      "accept": [
+       "18, 21",
+       "18 21"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "18",
+        "kind": "number",
+        "accept": [
+         "18"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "21",
+        "kind": "number",
+        "accept": [
+         "21"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Count in 3s.\" Read: \"12, 15, blank, blank\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "priority-post.pdf",
+    "key": "priority-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G1_NBT_1_L02b",
+      "ccss": "1.NBT.A.1",
+      "lesson": "G1_Count_objects_to_100_by_making_10s",
+      "week": "W04",
+      "prompt": "Count the cubes. How many?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "52",
+      "accept": [
+       "52"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Count the cubes. How many?\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G1_NBT_1_L04b",
+      "ccss": "1.NBT.B.2",
+      "lesson": "G1_Use_a_place_value_chart",
+      "week": "W05",
+      "prompt": "What number is shown?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "38",
+      "accept": [
+       "38"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"What number is shown?\" Point to the picture."
+     },
+     {
+      "n": 3,
+      "id": "G1_NBT_1_L06b",
+      "ccss": "1.NBT.A.1",
+      "lesson": "G1_Write_numbers_to_100_in_words",
+      "week": "W06",
+      "prompt": "Write the number.",
+      "stem": "sixty-five = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "65",
+      "accept": [
+       "65"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Read: \"sixty-five equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G1_NBT_1_L08b",
+      "ccss": "1.NBT.B.2",
+      "lesson": "G1_Write_numbers_to_100_in_expanded_form",
+      "week": "W06",
+      "prompt": "Fill in.",
+      "stem": "46 = ___ + ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "40, 6",
+      "accept": [
+       "40, 6",
+       "40 6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "40",
+        "kind": "number",
+        "accept": [
+         "40"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "6",
+        "kind": "number",
+        "accept": [
+         "6"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"46 equals blank plus blank\""
+     },
+     {
+      "n": 5,
+      "id": "G1_NBT_1_L10b",
+      "ccss": "1.NBT.A.1",
+      "lesson": "G1_10s_and_1s_on_the_number_line_to_100",
+      "week": "W07",
+      "prompt": "What number is the arrow on?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "64",
+      "accept": [
+       "64"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"What number is the arrow on?\" Point to the picture."
+     },
+     {
+      "n": 6,
+      "id": "G1_NBT_1_L13b",
+      "ccss": "1.NBT.B.3",
+      "lesson": "G1_Compare_numbers",
+      "week": "W07",
+      "prompt": "Write <, > or =.",
+      "stem": "74 ___ 47",
+      "choices": [],
+      "picture": false,
+      "kind": "text",
+      "answer": ">",
+      "accept": [
+       ">"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Read: \"74 blank 47\""
+     },
+     {
+      "n": 7,
+      "id": "G1_NBT_1_L15b",
+      "ccss": "1.NBT.A.1",
+      "lesson": "G1_Count_in_2s_5s_and_10s",
+      "week": "W08",
+      "prompt": "Count in 10s.",
+      "stem": "40, 50, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "60, 70",
+      "accept": [
+       "60, 70",
+       "60 70"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "60",
+        "kind": "number",
+        "accept": [
+         "60"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "70",
+        "kind": "number",
+        "accept": [
+         "70"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Count in 10s.\" Read: \"40, 50, blank, blank\""
+     },
+     {
+      "n": 8,
+      "id": "G1_NBT_1_L17b",
+      "ccss": "1.NBT.A.1",
+      "lesson": "G1_Count_on_to_120",
+      "week": "W09",
+      "prompt": "Write the next 3 numbers.",
+      "stem": "102, 103, ___ , ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "104, 105, 106",
+      "accept": [
+       "104, 105, 106",
+       "104 105 106"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "104",
+        "kind": "number",
+        "accept": [
+         "104"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "105",
+        "kind": "number",
+        "accept": [
+         "105"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "106",
+        "kind": "number",
+        "accept": [
+         "106"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the next 3 numbers.\" Read: \"102, 103, blank, blank, blank\""
+     }
+    ]
+   }
+  },
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W09",
+   "lessons": [
+    "G1_Numbers_to_20",
+    "G1_Count_objects_to_100_by_making_10s",
+    "G1_Recognise_tens_and_ones",
+    "G1_Use_a_place_value_chart",
+    "G1_Partition_numbers_to_100",
+    "G1_Write_numbers_to_100_in_words",
+    "G1_Flexibly_partition_numbers_to_100",
+    "G1_Write_numbers_to_100_in_expanded_form",
+    "G1_10s_on_the_number_line_to_100",
+    "G1_10s_and_1s_on_the_number_line_to_100",
+    "G1_Estimate_numbers_on_a_number_line",
+    "G1_Compare_objects",
+    "G1_Compare_numbers",
+    "G1_Order_objects_and_numbers",
+    "G1_Count_in_2s_5s_and_10s",
+    "G1_Count_in_3s",
+    "G1_Count_on_to_120"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G1_NBT_1_L01a",
+      "ccss": "1.NBT.B.2",
+      "lesson": "G1_Numbers_to_20",
+      "week": "W04",
+      "prompt": "How many tens? How many ones?",
+      "stem": "___ ten ___ ones",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "1, 6",
+      "accept": [
+       "1, 6",
+       "1 6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "1",
+        "kind": "number",
+        "accept": [
+         "1"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "6",
+        "kind": "number",
+        "accept": [
+         "6"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"How many tens? How many ones?\" Point to the picture. Read: \"blank ten blank ones\""
+     },
+     {
+      "n": 2,
+      "id": "G1_NBT_1_L02a",
+      "ccss": "1.NBT.A.1",
+      "lesson": "G1_Count_objects_to_100_by_making_10s",
+      "week": "W04",
+      "prompt": "Count the cubes. How many?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "47",
+      "accept": [
+       "47"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Count the cubes. How many?\" Point to the picture."
+     },
+     {
+      "n": 3,
+      "id": "G1_NBT_1_L04a",
+      "ccss": "1.NBT.B.2",
+      "lesson": "G1_Use_a_place_value_chart",
+      "week": "W05",
+      "prompt": "What number is shown?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "72",
+      "accept": [
+       "72"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"What number is shown?\" Point to the picture."
+     },
+     {
+      "n": 4,
+      "id": "G1_NBT_1_L06a",
+      "ccss": "1.NBT.A.1",
+      "lesson": "G1_Write_numbers_to_100_in_words",
+      "week": "W06",
+      "prompt": "Write the number.",
+      "stem": "eighty-three = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "83",
+      "accept": [
+       "83"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Read: \"eighty-three equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G1_NBT_1_L08a",
+      "ccss": "1.NBT.B.2",
+      "lesson": "G1_Write_numbers_to_100_in_expanded_form",
+      "week": "W06",
+      "prompt": "Fill in.",
+      "stem": "91 = ___ + ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "90, 1",
+      "accept": [
+       "90, 1",
+       "90 1"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "90",
+        "kind": "number",
+        "accept": [
+         "90"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "1",
+        "kind": "number",
+        "accept": [
+         "1"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"91 equals blank plus blank\""
+     },
+     {
+      "n": 6,
+      "id": "G1_NBT_1_L10a",
+      "ccss": "1.NBT.A.1",
+      "lesson": "G1_10s_and_1s_on_the_number_line_to_100",
+      "week": "W07",
+      "prompt": "What number is the arrow on?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "37",
+      "accept": [
+       "37"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"What number is the arrow on?\" Point to the picture."
+     },
+     {
+      "n": 7,
+      "id": "G1_NBT_1_L12a",
+      "ccss": "1.NBT.B.3",
+      "lesson": "G1_Compare_objects",
+      "week": "W07",
+      "prompt": "Write <, > or =.",
+      "stem": "A ___ B",
+      "choices": [],
+      "picture": true,
+      "kind": "text",
+      "answer": "<",
+      "accept": [
+       "<"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Point to the picture. Read: \"A blank B\""
+     },
+     {
+      "n": 8,
+      "id": "G1_NBT_1_L14a",
+      "ccss": "1.NBT.B.3",
+      "lesson": "G1_Order_objects_and_numbers",
+      "week": "W08",
+      "prompt": "Write in order. Start with the smallest.",
+      "stem": "___ , ___ , ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "41, 45, 54",
+      "accept": [
+       "41, 45, 54",
+       "41 45 54"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "41",
+        "kind": "number",
+        "accept": [
+         "41"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "45",
+        "kind": "number",
+        "accept": [
+         "45"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "54",
+        "kind": "number",
+        "accept": [
+         "54"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write in order. Start with the smallest.\" Point to the picture. Read: \"blank, blank, blank\""
+     },
+     {
+      "n": 9,
+      "id": "G1_NBT_1_L16a",
+      "ccss": "1.NBT.A.1",
+      "lesson": "G1_Count_in_3s",
+      "week": "W08",
+      "prompt": "Count in 3s.",
+      "stem": "12, 15, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "18, 21",
+      "accept": [
+       "18, 21",
+       "18 21"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "18",
+        "kind": "number",
+        "accept": [
+         "18"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "21",
+        "kind": "number",
+        "accept": [
+         "21"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Count in 3s.\" Read: \"12, 15, blank, blank\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G1_NBT_1_L02b",
+      "ccss": "1.NBT.A.1",
+      "lesson": "G1_Count_objects_to_100_by_making_10s",
+      "week": "W04",
+      "prompt": "Count the cubes. How many?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "52",
+      "accept": [
+       "52"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Count the cubes. How many?\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G1_NBT_1_L03b",
+      "ccss": "1.NBT.B.2",
+      "lesson": "G1_Recognise_tens_and_ones",
+      "week": "W05",
+      "prompt": "How many tens? How many ones?",
+      "stem": "___ tens ___ ones",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "4, 2",
+      "accept": [
+       "4, 2",
+       "4 2"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "4",
+        "kind": "number",
+        "accept": [
+         "4"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "2",
+        "kind": "number",
+        "accept": [
+         "2"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"How many tens? How many ones?\" Point to the picture. Read: \"blank tens blank ones\""
+     },
+     {
+      "n": 3,
+      "id": "G1_NBT_1_L05b",
+      "ccss": "1.NBT.B.2",
+      "lesson": "G1_Partition_numbers_to_100",
+      "week": "W05",
+      "prompt": "Fill in.",
+      "stem": "57 = ___ + ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "50, 7",
+      "accept": [
+       "50, 7",
+       "50 7"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "50",
+        "kind": "number",
+        "accept": [
+         "50"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "7",
+        "kind": "number",
+        "accept": [
+         "7"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"57 equals blank plus blank\""
+     },
+     {
+      "n": 4,
+      "id": "G1_NBT_1_L07b",
+      "ccss": "1.NBT.B.2",
+      "lesson": "G1_Flexibly_partition_numbers_to_100",
+      "week": "W06",
+      "prompt": "Fill in.",
+      "stem": "85 = 70 + ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "15",
+      "accept": [
+       "15"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"85 equals 70 plus blank\""
+     },
+     {
+      "n": 5,
+      "id": "G1_NBT_1_L09b",
+      "ccss": "1.NBT.A.1",
+      "lesson": "G1_10s_on_the_number_line_to_100",
+      "week": "W06",
+      "prompt": "What number is the arrow on?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "30",
+      "accept": [
+       "30"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"What number is the arrow on?\" Point to the picture."
+     },
+     {
+      "n": 6,
+      "id": "G1_NBT_1_L11b",
+      "ccss": "1.NBT.A.1",
+      "lesson": "G1_Estimate_numbers_on_a_number_line",
+      "week": "W07",
+      "prompt": "Circle the number at the arrow.",
+      "stem": "",
+      "choices": [
+       "21",
+       "51",
+       "81"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle 81",
+      "accept": [
+       "81"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the number at the arrow.\" Point to the picture. Read the choices: \"21\"; \"51\"; \"81\"."
+     },
+     {
+      "n": 7,
+      "id": "G1_NBT_1_L13b",
+      "ccss": "1.NBT.B.3",
+      "lesson": "G1_Compare_numbers",
+      "week": "W07",
+      "prompt": "Write <, > or =.",
+      "stem": "74 ___ 47",
+      "choices": [],
+      "picture": false,
+      "kind": "text",
+      "answer": ">",
+      "accept": [
+       ">"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Read: \"74 blank 47\""
+     },
+     {
+      "n": 8,
+      "id": "G1_NBT_1_L15b",
+      "ccss": "1.NBT.A.1",
+      "lesson": "G1_Count_in_2s_5s_and_10s",
+      "week": "W08",
+      "prompt": "Count in 10s.",
+      "stem": "40, 50, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "60, 70",
+      "accept": [
+       "60, 70",
+       "60 70"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "60",
+        "kind": "number",
+        "accept": [
+         "60"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "70",
+        "kind": "number",
+        "accept": [
+         "70"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Count in 10s.\" Read: \"40, 50, blank, blank\""
+     },
+     {
+      "n": 9,
+      "id": "G1_NBT_1_L17b",
+      "ccss": "1.NBT.A.1",
+      "lesson": "G1_Count_on_to_120",
+      "week": "W09",
+      "prompt": "Write the next 3 numbers.",
+      "stem": "102, 103, ___ , ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "104, 105, 106",
+      "accept": [
+       "104, 105, 106",
+       "104 105 106"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "104",
+        "kind": "number",
+        "accept": [
+         "104"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "105",
+        "kind": "number",
+        "accept": [
+         "105"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "106",
+        "kind": "number",
+        "accept": [
+         "106"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the next 3 numbers.\" Read: \"102, 103, blank, blank, blank\""
+     }
+    ]
+   }
+  }
+ }
+}

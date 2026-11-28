@@ -198,29 +198,42 @@
   "summary": "3 PASS, 19 WARN only, 0 FAIL of 22 printed tests and rungs"
  },
  "unit_tests": {
-  "about": "Curriculum unit tests, one per unit in three versions (Tim, 28 Nov). Built by lessons/_kit/render_unit_test.py.",
+  "about": "Lesson tests: one per unit and pacing (Standard, Priority, Essential), each a pre-test and a parallel post-test of about 8 minutes (Tim, 28 Nov; Phase 4). Built by lessons/_kit/render_unit_test.py. items.json per unit holds the blank items and keys for the Google Forms generator.",
   "generated": "2026-11-28",
-  "layout": "1 PASS, 20 WARN only, 0 FAIL of 21 printed tests and rungs",
+  "layout": "37 PASS, 193 WARN only, 0 FAIL of 230 printed tests and rungs",
   "units": [
    {
     "unit": "K.NBT.1",
     "name": "Place Value within 50",
     "files": {
-     "intervention": "k-place-value-within-50/intervention.pdf",
-     "intervention_html": "k-place-value-within-50/intervention.html",
-     "intervention_key": "k-place-value-within-50/intervention-key.pdf",
-     "intervention_key_html": "k-place-value-within-50/intervention-key.html",
-     "priority": "k-place-value-within-50/priority.pdf",
-     "priority_html": "k-place-value-within-50/priority.html",
-     "priority_key": "k-place-value-within-50/priority-key.pdf",
-     "priority_key_html": "k-place-value-within-50/priority-key.html",
-     "normal": "k-place-value-within-50/normal.pdf",
-     "normal_html": "k-place-value-within-50/normal.html",
-     "normal_key": "k-place-value-within-50/normal-key.pdf",
-     "normal_key_html": "k-place-value-within-50/normal-key.html"
+     "essential-pre": "k-place-value-within-50/essential-pre.pdf",
+     "essential-pre_html": "k-place-value-within-50/essential-pre.html",
+     "essential-pre_key": "k-place-value-within-50/essential-pre-key.pdf",
+     "essential-pre_key_html": "k-place-value-within-50/essential-pre-key.html",
+     "essential-post": "k-place-value-within-50/essential-post.pdf",
+     "essential-post_html": "k-place-value-within-50/essential-post.html",
+     "essential-post_key": "k-place-value-within-50/essential-post-key.pdf",
+     "essential-post_key_html": "k-place-value-within-50/essential-post-key.html",
+     "priority-pre": "k-place-value-within-50/priority-pre.pdf",
+     "priority-pre_html": "k-place-value-within-50/priority-pre.html",
+     "priority-pre_key": "k-place-value-within-50/priority-pre-key.pdf",
+     "priority-pre_key_html": "k-place-value-within-50/priority-pre-key.html",
+     "priority-post": "k-place-value-within-50/priority-post.pdf",
+     "priority-post_html": "k-place-value-within-50/priority-post.html",
+     "priority-post_key": "k-place-value-within-50/priority-post-key.pdf",
+     "priority-post_key_html": "k-place-value-within-50/priority-post-key.html",
+     "standard-pre": "k-place-value-within-50/standard-pre.pdf",
+     "standard-pre_html": "k-place-value-within-50/standard-pre.html",
+     "standard-pre_key": "k-place-value-within-50/standard-pre-key.pdf",
+     "standard-pre_key_html": "k-place-value-within-50/standard-pre-key.html",
+     "standard-post": "k-place-value-within-50/standard-post.pdf",
+     "standard-post_html": "k-place-value-within-50/standard-post.html",
+     "standard-post_key": "k-place-value-within-50/standard-post-key.pdf",
+     "standard-post_key_html": "k-place-value-within-50/standard-post-key.html"
     },
+    "items_json": "k-place-value-within-50/items.json",
     "tracks": {
-     "intervention": {
+     "essential": {
       "lessons": [
        "K_1_more_and_1_less",
        "K_Count_from_20_to_50",
@@ -230,7 +243,8 @@
        "K_Groups_of_tens_and_ones",
        "K_Partition_into_tens_and_ones"
       ],
-      "items": 7,
+      "pre": 6,
+      "post": 6,
       "test_week": "W21"
      },
      "priority": {
@@ -245,10 +259,11 @@
        "K_Groups_of_tens_and_ones",
        "K_Partition_into_tens_and_ones"
       ],
-      "items": 9,
+      "pre": 6,
+      "post": 6,
       "test_week": "W21"
      },
-     "normal": {
+     "standard": {
       "lessons": [
        "K_1_more_and_1_less",
        "K_Count_from_20_to_50",
@@ -260,7 +275,8 @@
        "K_Groups_of_tens_and_ones",
        "K_Partition_into_tens_and_ones"
       ],
-      "items": 9,
+      "pre": 6,
+      "post": 6,
       "test_week": "W20"
      }
     }
@@ -269,21 +285,34 @@
     "unit": "K.NBT.2",
     "name": "Place Value within 100",
     "files": {
-     "intervention": "k-place-value-within-100/intervention.pdf",
-     "intervention_html": "k-place-value-within-100/intervention.html",
-     "intervention_key": "k-place-value-within-100/intervention-key.pdf",
-     "intervention_key_html": "k-place-value-within-100/intervention-key.html",
-     "priority": "k-place-value-within-100/priority.pdf",
-     "priority_html": "k-place-value-within-100/priority.html",
-     "priority_key": "k-place-value-within-100/priority-key.pdf",
-     "priority_key_html": "k-place-value-within-100/priority-key.html",
-     "normal": "k-place-value-within-100/normal.pdf",
-     "normal_html": "k-place-value-within-100/normal.html",
-     "normal_key": "k-place-value-within-100/normal-key.pdf",
-     "normal_key_html": "k-place-value-within-100/normal-key.html"
+     "essential-pre": "k-place-value-within-100/essential-pre.pdf",
+     "essential-pre_html": "k-place-value-within-100/essential-pre.html",
+     "essential-pre_key": "k-place-value-within-100/essential-pre-key.pdf",
+     "essential-pre_key_html": "k-place-value-within-100/essential-pre-key.html",
+     "essential-post": "k-place-value-within-100/essential-post.pdf",
+     "essential-post_html": "k-place-value-within-100/essential-post.html",
+     "essential-post_key": "k-place-value-within-100/essential-post-key.pdf",
+     "essential-post_key_html": "k-place-value-within-100/essential-post-key.html",
+     "priority-pre": "k-place-value-within-100/priority-pre.pdf",
+     "priority-pre_html": "k-place-value-within-100/priority-pre.html",
+     "priority-pre_key": "k-place-value-within-100/priority-pre-key.pdf",
+     "priority-pre_key_html": "k-place-value-within-100/priority-pre-key.html",
+     "priority-post": "k-place-value-within-100/priority-post.pdf",
+     "priority-post_html": "k-place-value-within-100/priority-post.html",
+     "priority-post_key": "k-place-value-within-100/priority-post-key.pdf",
+     "priority-post_key_html": "k-place-value-within-100/priority-post-key.html",
+     "standard-pre": "k-place-value-within-100/standard-pre.pdf",
+     "standard-pre_html": "k-place-value-within-100/standard-pre.html",
+     "standard-pre_key": "k-place-value-within-100/standard-pre-key.pdf",
+     "standard-pre_key_html": "k-place-value-within-100/standard-pre-key.html",
+     "standard-post": "k-place-value-within-100/standard-post.pdf",
+     "standard-post_html": "k-place-value-within-100/standard-post.html",
+     "standard-post_key": "k-place-value-within-100/standard-post-key.pdf",
+     "standard-post_key_html": "k-place-value-within-100/standard-post-key.html"
     },
+    "items_json": "k-place-value-within-100/items.json",
     "tracks": {
-     "intervention": {
+     "essential": {
       "lessons": [
        "K_1_more_and_1_less",
        "K_1_more_1_less",
@@ -291,7 +320,8 @@
        "K_Tens_to_100",
        "K_Partition_into_tens_and_ones"
       ],
-      "items": 5,
+      "pre": 5,
+      "post": 5,
       "test_week": "W21"
      },
      "priority": {
@@ -303,10 +333,11 @@
        "K_The_number_line_to_100",
        "K_Partition_into_tens_and_ones"
       ],
-      "items": 6,
+      "pre": 6,
+      "post": 6,
       "test_week": "W21"
      },
-     "normal": {
+     "standard": {
       "lessons": [
        "K_1_more_and_1_less",
        "K_1_more_1_less",
@@ -315,7 +346,8 @@
        "K_The_number_line_to_100",
        "K_Partition_into_tens_and_ones"
       ],
-      "items": 6,
+      "pre": 6,
+      "post": 6,
       "test_week": "W20"
      }
     }
@@ -324,21 +356,34 @@
     "unit": "G1.NBT.1",
     "name": "Place Value",
     "files": {
-     "intervention": "g1-place-value/intervention.pdf",
-     "intervention_html": "g1-place-value/intervention.html",
-     "intervention_key": "g1-place-value/intervention-key.pdf",
-     "intervention_key_html": "g1-place-value/intervention-key.html",
-     "priority": "g1-place-value/priority.pdf",
-     "priority_html": "g1-place-value/priority.html",
-     "priority_key": "g1-place-value/priority-key.pdf",
-     "priority_key_html": "g1-place-value/priority-key.html",
-     "normal": "g1-place-value/normal.pdf",
-     "normal_html": "g1-place-value/normal.html",
-     "normal_key": "g1-place-value/normal-key.pdf",
-     "normal_key_html": "g1-place-value/normal-key.html"
+     "essential-pre": "g1-place-value/essential-pre.pdf",
+     "essential-pre_html": "g1-place-value/essential-pre.html",
+     "essential-pre_key": "g1-place-value/essential-pre-key.pdf",
+     "essential-pre_key_html": "g1-place-value/essential-pre-key.html",
+     "essential-post": "g1-place-value/essential-post.pdf",
+     "essential-post_html": "g1-place-value/essential-post.html",
+     "essential-post_key": "g1-place-value/essential-post-key.pdf",
+     "essential-post_key_html": "g1-place-value/essential-post-key.html",
+     "priority-pre": "g1-place-value/priority-pre.pdf",
+     "priority-pre_html": "g1-place-value/priority-pre.html",
+     "priority-pre_key": "g1-place-value/priority-pre-key.pdf",
+     "priority-pre_key_html": "g1-place-value/priority-pre-key.html",
+     "priority-post": "g1-place-value/priority-post.pdf",
+     "priority-post_html": "g1-place-value/priority-post.html",
+     "priority-post_key": "g1-place-value/priority-post-key.pdf",
+     "priority-post_key_html": "g1-place-value/priority-post-key.html",
+     "standard-pre": "g1-place-value/standard-pre.pdf",
+     "standard-pre_html": "g1-place-value/standard-pre.html",
+     "standard-pre_key": "g1-place-value/standard-pre-key.pdf",
+     "standard-pre_key_html": "g1-place-value/standard-pre-key.html",
+     "standard-post": "g1-place-value/standard-post.pdf",
+     "standard-post_html": "g1-place-value/standard-post.html",
+     "standard-post_key": "g1-place-value/standard-post-key.pdf",
+     "standard-post_key_html": "g1-place-value/standard-post-key.html"
     },
+    "items_json": "g1-place-value/items.json",
     "tracks": {
-     "intervention": {
+     "essential": {
       "lessons": [
        "G1_Numbers_to_20",
        "G1_Count_objects_to_100_by_making_10s",
@@ -353,7 +398,8 @@
        "G1_Count_in_2s_5s_and_10s",
        "G1_Count_on_to_120"
       ],
-      "items": 12,
+      "pre": 6,
+      "post": 6,
       "test_week": "W09"
      },
      "priority": {
@@ -375,10 +421,11 @@
        "G1_Count_in_3s",
        "G1_Count_on_to_120"
       ],
-      "items": 16,
+      "pre": 8,
+      "post": 8,
       "test_week": "W09"
      },
-     "normal": {
+     "standard": {
       "lessons": [
        "G1_Numbers_to_20",
        "G1_Count_objects_to_100_by_making_10s",
@@ -398,7 +445,8 @@
        "G1_Count_in_3s",
        "G1_Count_on_to_120"
       ],
-      "items": 17,
+      "pre": 9,
+      "post": 9,
       "test_week": "W09"
      }
     }
@@ -407,21 +455,34 @@
     "unit": "G2.NBT.1",
     "name": "Place Value",
     "files": {
-     "intervention": "g2-place-value/intervention.pdf",
-     "intervention_html": "g2-place-value/intervention.html",
-     "intervention_key": "g2-place-value/intervention-key.pdf",
-     "intervention_key_html": "g2-place-value/intervention-key.html",
-     "priority": "g2-place-value/priority.pdf",
-     "priority_html": "g2-place-value/priority.html",
-     "priority_key": "g2-place-value/priority-key.pdf",
-     "priority_key_html": "g2-place-value/priority-key.html",
-     "normal": "g2-place-value/normal.pdf",
-     "normal_html": "g2-place-value/normal.html",
-     "normal_key": "g2-place-value/normal-key.pdf",
-     "normal_key_html": "g2-place-value/normal-key.html"
+     "essential-pre": "g2-place-value/essential-pre.pdf",
+     "essential-pre_html": "g2-place-value/essential-pre.html",
+     "essential-pre_key": "g2-place-value/essential-pre-key.pdf",
+     "essential-pre_key_html": "g2-place-value/essential-pre-key.html",
+     "essential-post": "g2-place-value/essential-post.pdf",
+     "essential-post_html": "g2-place-value/essential-post.html",
+     "essential-post_key": "g2-place-value/essential-post-key.pdf",
+     "essential-post_key_html": "g2-place-value/essential-post-key.html",
+     "priority-pre": "g2-place-value/priority-pre.pdf",
+     "priority-pre_html": "g2-place-value/priority-pre.html",
+     "priority-pre_key": "g2-place-value/priority-pre-key.pdf",
+     "priority-pre_key_html": "g2-place-value/priority-pre-key.html",
+     "priority-post": "g2-place-value/priority-post.pdf",
+     "priority-post_html": "g2-place-value/priority-post.html",
+     "priority-post_key": "g2-place-value/priority-post-key.pdf",
+     "priority-post_key_html": "g2-place-value/priority-post-key.html",
+     "standard-pre": "g2-place-value/standard-pre.pdf",
+     "standard-pre_html": "g2-place-value/standard-pre.html",
+     "standard-pre_key": "g2-place-value/standard-pre-key.pdf",
+     "standard-pre_key_html": "g2-place-value/standard-pre-key.html",
+     "standard-post": "g2-place-value/standard-post.pdf",
+     "standard-post_html": "g2-place-value/standard-post.html",
+     "standard-post_key": "g2-place-value/standard-post-key.pdf",
+     "standard-post_key_html": "g2-place-value/standard-post-key.html"
     },
+    "items_json": "g2-place-value/items.json",
     "tracks": {
-     "intervention": {
+     "essential": {
       "lessons": [
        "G2_Represent_numbers_to_100",
        "G2_Partition_numbers_to_100",
@@ -433,7 +494,8 @@
        "G2_Find_1_10_or_100_more_or_less",
        "G2_Compare_numbers_to_1000"
       ],
-      "items": 9,
+      "pre": 8,
+      "post": 8,
       "test_week": "W04"
      },
      "priority": {
@@ -451,10 +513,11 @@
        "G2_Order_numbers_to_1000",
        "G2_Count_in_50s"
       ],
-      "items": 12,
+      "pre": 8,
+      "post": 8,
       "test_week": "W04"
      },
-     "normal": {
+     "standard": {
       "lessons": [
        "G2_Represent_numbers_to_100",
        "G2_Partition_numbers_to_100",
@@ -469,8 +532,370 @@
        "G2_Order_numbers_to_1000",
        "G2_Count_in_50s"
       ],
-      "items": 12,
+      "pre": 8,
+      "post": 8,
       "test_week": "W03"
+     }
+    }
+   },
+   {
+    "unit": "G3.G.1",
+    "name": "Shape",
+    "files": {
+     "essential-pre": "g3-shape/essential-pre.pdf",
+     "essential-pre_html": "g3-shape/essential-pre.html",
+     "essential-pre_key": "g3-shape/essential-pre-key.pdf",
+     "essential-pre_key_html": "g3-shape/essential-pre-key.html",
+     "essential-post": "g3-shape/essential-post.pdf",
+     "essential-post_html": "g3-shape/essential-post.html",
+     "essential-post_key": "g3-shape/essential-post-key.pdf",
+     "essential-post_key_html": "g3-shape/essential-post-key.html",
+     "priority-pre": "g3-shape/priority-pre.pdf",
+     "priority-pre_html": "g3-shape/priority-pre.html",
+     "priority-pre_key": "g3-shape/priority-pre-key.pdf",
+     "priority-pre_key_html": "g3-shape/priority-pre-key.html",
+     "priority-post": "g3-shape/priority-post.pdf",
+     "priority-post_html": "g3-shape/priority-post.html",
+     "priority-post_key": "g3-shape/priority-post-key.pdf",
+     "priority-post_key_html": "g3-shape/priority-post-key.html",
+     "standard-pre": "g3-shape/standard-pre.pdf",
+     "standard-pre_html": "g3-shape/standard-pre.html",
+     "standard-pre_key": "g3-shape/standard-pre-key.pdf",
+     "standard-pre_key_html": "g3-shape/standard-pre-key.html",
+     "standard-post": "g3-shape/standard-post.pdf",
+     "standard-post_html": "g3-shape/standard-post.html",
+     "standard-post_key": "g3-shape/standard-post-key.pdf",
+     "standard-post_key_html": "g3-shape/standard-post-key.html"
+    },
+    "items_json": "g3-shape/items.json",
+    "tracks": {
+     "essential": {
+      "lessons": [
+       "G3_Triangles"
+      ],
+      "pre": 3,
+      "post": 3,
+      "test_week": "W29"
+     },
+     "priority": {
+      "lessons": [
+       "G3_Polygons",
+       "G3_Triangles",
+       "G3_Quadrilaterals"
+      ],
+      "pre": 8,
+      "post": 8,
+      "test_week": "W30"
+     },
+     "standard": {
+      "lessons": [
+       "G3_Polygons",
+       "G3_Triangles",
+       "G3_Quadrilaterals"
+      ],
+      "pre": 8,
+      "post": 8,
+      "test_week": "W29"
+     }
+    }
+   },
+   {
+    "unit": "G3.MD.1",
+    "name": "Area",
+    "files": {
+     "essential-pre": "g3-area/essential-pre.pdf",
+     "essential-pre_html": "g3-area/essential-pre.html",
+     "essential-pre_key": "g3-area/essential-pre-key.pdf",
+     "essential-pre_key_html": "g3-area/essential-pre-key.html",
+     "essential-post": "g3-area/essential-post.pdf",
+     "essential-post_html": "g3-area/essential-post.html",
+     "essential-post_key": "g3-area/essential-post-key.pdf",
+     "essential-post_key_html": "g3-area/essential-post-key.html",
+     "priority-pre": "g3-area/priority-pre.pdf",
+     "priority-pre_html": "g3-area/priority-pre.html",
+     "priority-pre_key": "g3-area/priority-pre-key.pdf",
+     "priority-pre_key_html": "g3-area/priority-pre-key.html",
+     "priority-post": "g3-area/priority-post.pdf",
+     "priority-post_html": "g3-area/priority-post.html",
+     "priority-post_key": "g3-area/priority-post-key.pdf",
+     "priority-post_key_html": "g3-area/priority-post-key.html",
+     "standard-pre": "g3-area/standard-pre.pdf",
+     "standard-pre_html": "g3-area/standard-pre.html",
+     "standard-pre_key": "g3-area/standard-pre-key.pdf",
+     "standard-pre_key_html": "g3-area/standard-pre-key.html",
+     "standard-post": "g3-area/standard-post.pdf",
+     "standard-post_html": "g3-area/standard-post.html",
+     "standard-post_key": "g3-area/standard-post-key.pdf",
+     "standard-post_key_html": "g3-area/standard-post-key.html"
+    },
+    "items_json": "g3-area/items.json",
+    "tracks": {
+     "essential": {
+      "lessons": [
+       "G3_What_is_area",
+       "G3_Count_squares",
+       "G3_Compare_areas"
+      ],
+      "pre": 6,
+      "post": 6,
+      "test_week": "W20"
+     },
+     "priority": {
+      "lessons": [
+       "G3_What_is_area",
+       "G3_Count_squares",
+       "G3_Make_shapes",
+       "G3_Compare_areas"
+      ],
+      "pre": 8,
+      "post": 8,
+      "test_week": "W20"
+     },
+     "standard": {
+      "lessons": [
+       "G3_What_is_area",
+       "G3_Count_squares",
+       "G3_Make_shapes",
+       "G3_Compare_areas"
+      ],
+      "pre": 8,
+      "post": 8,
+      "test_week": "W19"
+     }
+    }
+   },
+   {
+    "unit": "G3.MD.2",
+    "name": "Length and Perimeter",
+    "files": {
+     "essential-pre": "g3-length-and-perimeter/essential-pre.pdf",
+     "essential-pre_html": "g3-length-and-perimeter/essential-pre.html",
+     "essential-pre_key": "g3-length-and-perimeter/essential-pre-key.pdf",
+     "essential-pre_key_html": "g3-length-and-perimeter/essential-pre-key.html",
+     "essential-post": "g3-length-and-perimeter/essential-post.pdf",
+     "essential-post_html": "g3-length-and-perimeter/essential-post.html",
+     "essential-post_key": "g3-length-and-perimeter/essential-post-key.pdf",
+     "essential-post_key_html": "g3-length-and-perimeter/essential-post-key.html",
+     "priority-pre": "g3-length-and-perimeter/priority-pre.pdf",
+     "priority-pre_html": "g3-length-and-perimeter/priority-pre.html",
+     "priority-pre_key": "g3-length-and-perimeter/priority-pre-key.pdf",
+     "priority-pre_key_html": "g3-length-and-perimeter/priority-pre-key.html",
+     "priority-post": "g3-length-and-perimeter/priority-post.pdf",
+     "priority-post_html": "g3-length-and-perimeter/priority-post.html",
+     "priority-post_key": "g3-length-and-perimeter/priority-post-key.pdf",
+     "priority-post_key_html": "g3-length-and-perimeter/priority-post-key.html",
+     "standard-pre": "g3-length-and-perimeter/standard-pre.pdf",
+     "standard-pre_html": "g3-length-and-perimeter/standard-pre.html",
+     "standard-pre_key": "g3-length-and-perimeter/standard-pre-key.pdf",
+     "standard-pre_key_html": "g3-length-and-perimeter/standard-pre-key.html",
+     "standard-post": "g3-length-and-perimeter/standard-post.pdf",
+     "standard-post_html": "g3-length-and-perimeter/standard-post.html",
+     "standard-post_key": "g3-length-and-perimeter/standard-post-key.pdf",
+     "standard-post_key_html": "g3-length-and-perimeter/standard-post-key.html"
+    },
+    "items_json": "g3-length-and-perimeter/items.json",
+    "tracks": {
+     "essential": {
+      "lessons": [
+       "G3_Partition_shapes_into_equal_areas",
+       "G3_Area_as_multiplication",
+       "G3_Distributive_and_additive_area",
+       "G3_Perimeter_on_a_grid",
+       "G3_Perimeter_of_a_rectangle",
+       "G3_Calculate_the_perimeter_of_rectilinear_shapes",
+       "G3_Measure_and_estimate_mass_and_liquid_volume",
+       "G3_Measure_to_the_half_and_quarter_inch",
+       "G3_Build_a_line_plot_from_inch_measurements"
+      ],
+      "pre": 9,
+      "post": 9,
+      "test_week": "W28"
+     },
+     "priority": {
+      "lessons": [
+       "G3_Partition_shapes_into_equal_areas",
+       "G3_Area_as_multiplication",
+       "G3_Distributive_and_additive_area",
+       "G3_Perimeter_on_a_grid",
+       "G3_Perimeter_of_a_rectangle",
+       "G3_Calculate_the_perimeter_of_rectilinear_shapes",
+       "G3_Measure_and_estimate_mass_and_liquid_volume",
+       "G3_Measure_to_the_half_and_quarter_inch",
+       "G3_Build_a_line_plot_from_inch_measurements"
+      ],
+      "pre": 9,
+      "post": 9,
+      "test_week": "W28"
+     },
+     "standard": {
+      "lessons": [
+       "G3_Partition_shapes_into_equal_areas",
+       "G3_Area_as_multiplication",
+       "G3_Distributive_and_additive_area",
+       "G3_Perimeter_on_a_grid",
+       "G3_Perimeter_of_a_rectangle",
+       "G3_Perimeter_of_rectilinear_shapes",
+       "G3_Find_missing_lengths_in_rectilinear_shapes",
+       "G3_Calculate_the_perimeter_of_rectilinear_shapes",
+       "G3_Perimeter_of_regular_polygons",
+       "G3_Perimeter_of_polygons",
+       "G3_Measure_and_estimate_mass_and_liquid_volume",
+       "G3_Measure_to_the_half_and_quarter_inch",
+       "G3_Build_a_line_plot_from_inch_measurements"
+      ],
+      "pre": 10,
+      "post": 10,
+      "test_week": "W28"
+     }
+    }
+   },
+   {
+    "unit": "G3.MD.3",
+    "name": "Money",
+    "files": {
+     "standard-pre": "g3-money/standard-pre.pdf",
+     "standard-pre_html": "g3-money/standard-pre.html",
+     "standard-pre_key": "g3-money/standard-pre-key.pdf",
+     "standard-pre_key_html": "g3-money/standard-pre-key.html",
+     "standard-post": "g3-money/standard-post.pdf",
+     "standard-post_html": "g3-money/standard-post.html",
+     "standard-post_key": "g3-money/standard-post-key.pdf",
+     "standard-post_key_html": "g3-money/standard-post-key.html"
+    },
+    "items_json": "g3-money/items.json",
+    "tracks": {
+     "standard": {
+      "lessons": [
+       "G3_Compare_amounts_of_money"
+      ],
+      "pre": 3,
+      "post": 3,
+      "test_week": "W23"
+     }
+    }
+   },
+   {
+    "unit": "G3.MD.4",
+    "name": "Time",
+    "files": {
+     "essential-pre": "g3-time/essential-pre.pdf",
+     "essential-pre_html": "g3-time/essential-pre.html",
+     "essential-pre_key": "g3-time/essential-pre-key.pdf",
+     "essential-pre_key_html": "g3-time/essential-pre-key.html",
+     "essential-post": "g3-time/essential-post.pdf",
+     "essential-post_html": "g3-time/essential-post.html",
+     "essential-post_key": "g3-time/essential-post-key.pdf",
+     "essential-post_key_html": "g3-time/essential-post-key.html",
+     "priority-pre": "g3-time/priority-pre.pdf",
+     "priority-pre_html": "g3-time/priority-pre.html",
+     "priority-pre_key": "g3-time/priority-pre-key.pdf",
+     "priority-pre_key_html": "g3-time/priority-pre-key.html",
+     "priority-post": "g3-time/priority-post.pdf",
+     "priority-post_html": "g3-time/priority-post.html",
+     "priority-post_key": "g3-time/priority-post-key.pdf",
+     "priority-post_key_html": "g3-time/priority-post-key.html",
+     "standard-pre": "g3-time/standard-pre.pdf",
+     "standard-pre_html": "g3-time/standard-pre.html",
+     "standard-pre_key": "g3-time/standard-pre-key.pdf",
+     "standard-pre_key_html": "g3-time/standard-pre-key.html",
+     "standard-post": "g3-time/standard-post.pdf",
+     "standard-post_html": "g3-time/standard-post.html",
+     "standard-post_key": "g3-time/standard-post-key.pdf",
+     "standard-post_key_html": "g3-time/standard-post-key.html"
+    },
+    "items_json": "g3-time/items.json",
+    "tracks": {
+     "essential": {
+      "lessons": [
+       "G3_Years_months_weeks_and_days",
+       "G3_Hours_minutes_and_seconds",
+       "G3_Convert_between_analogue_and_digital_times"
+      ],
+      "pre": 6,
+      "post": 6,
+      "test_week": "W26"
+     },
+     "priority": {
+      "lessons": [
+       "G3_Years_months_weeks_and_days",
+       "G3_Hours_minutes_and_seconds",
+       "G3_Convert_between_analogue_and_digital_times",
+       "G3_Convert_to_the_24_hour_clock"
+      ],
+      "pre": 8,
+      "post": 8,
+      "test_week": "W26"
+     },
+     "standard": {
+      "lessons": [
+       "G3_Years_months_weeks_and_days",
+       "G3_Hours_minutes_and_seconds",
+       "G3_Convert_between_analogue_and_digital_times",
+       "G3_Convert_to_the_24_hour_clock",
+       "G3_Convert_from_the_24_hour_clock"
+      ],
+      "pre": 10,
+      "post": 10,
+      "test_week": "W26"
+     }
+    }
+   },
+   {
+    "unit": "G3.MD.5",
+    "name": "Statistics",
+    "files": {
+     "essential-pre": "g3-statistics/essential-pre.pdf",
+     "essential-pre_html": "g3-statistics/essential-pre.html",
+     "essential-pre_key": "g3-statistics/essential-pre-key.pdf",
+     "essential-pre_key_html": "g3-statistics/essential-pre-key.html",
+     "essential-post": "g3-statistics/essential-post.pdf",
+     "essential-post_html": "g3-statistics/essential-post.html",
+     "essential-post_key": "g3-statistics/essential-post-key.pdf",
+     "essential-post_key_html": "g3-statistics/essential-post-key.html",
+     "priority-pre": "g3-statistics/priority-pre.pdf",
+     "priority-pre_html": "g3-statistics/priority-pre.html",
+     "priority-pre_key": "g3-statistics/priority-pre-key.pdf",
+     "priority-pre_key_html": "g3-statistics/priority-pre-key.html",
+     "priority-post": "g3-statistics/priority-post.pdf",
+     "priority-post_html": "g3-statistics/priority-post.html",
+     "priority-post_key": "g3-statistics/priority-post-key.pdf",
+     "priority-post_key_html": "g3-statistics/priority-post-key.html",
+     "standard-pre": "g3-statistics/standard-pre.pdf",
+     "standard-pre_html": "g3-statistics/standard-pre.html",
+     "standard-pre_key": "g3-statistics/standard-pre-key.pdf",
+     "standard-pre_key_html": "g3-statistics/standard-pre-key.html",
+     "standard-post": "g3-statistics/standard-post.pdf",
+     "standard-post_html": "g3-statistics/standard-post.html",
+     "standard-post_key": "g3-statistics/standard-post-key.pdf",
+     "standard-post_key_html": "g3-statistics/standard-post-key.html"
+    },
+    "items_json": "g3-statistics/items.json",
+    "tracks": {
+     "essential": {
+      "lessons": [
+       "G3_Interpret_charts"
+      ],
+      "pre": 3,
+      "post": 3,
+      "test_week": "W27"
+     },
+     "priority": {
+      "lessons": [
+       "G3_Interpret_charts",
+       "G3_Comparison_sum_and_difference"
+      ],
+      "pre": 6,
+      "post": 6,
+      "test_week": "W27"
+     },
+     "standard": {
+      "lessons": [
+       "G3_Interpret_charts",
+       "G3_Comparison_sum_and_difference"
+      ],
+      "pre": 6,
+      "post": 6,
+      "test_week": "W27"
      }
     }
    },
@@ -478,21 +903,34 @@
     "unit": "G3.NBT.1",
     "name": "Place Value",
     "files": {
-     "intervention": "g3-place-value/intervention.pdf",
-     "intervention_html": "g3-place-value/intervention.html",
-     "intervention_key": "g3-place-value/intervention-key.pdf",
-     "intervention_key_html": "g3-place-value/intervention-key.html",
-     "priority": "g3-place-value/priority.pdf",
-     "priority_html": "g3-place-value/priority.html",
-     "priority_key": "g3-place-value/priority-key.pdf",
-     "priority_key_html": "g3-place-value/priority-key.html",
-     "normal": "g3-place-value/normal.pdf",
-     "normal_html": "g3-place-value/normal.html",
-     "normal_key": "g3-place-value/normal-key.pdf",
-     "normal_key_html": "g3-place-value/normal-key.html"
+     "essential-pre": "g3-place-value/essential-pre.pdf",
+     "essential-pre_html": "g3-place-value/essential-pre.html",
+     "essential-pre_key": "g3-place-value/essential-pre-key.pdf",
+     "essential-pre_key_html": "g3-place-value/essential-pre-key.html",
+     "essential-post": "g3-place-value/essential-post.pdf",
+     "essential-post_html": "g3-place-value/essential-post.html",
+     "essential-post_key": "g3-place-value/essential-post-key.pdf",
+     "essential-post_key_html": "g3-place-value/essential-post-key.html",
+     "priority-pre": "g3-place-value/priority-pre.pdf",
+     "priority-pre_html": "g3-place-value/priority-pre.html",
+     "priority-pre_key": "g3-place-value/priority-pre-key.pdf",
+     "priority-pre_key_html": "g3-place-value/priority-pre-key.html",
+     "priority-post": "g3-place-value/priority-post.pdf",
+     "priority-post_html": "g3-place-value/priority-post.html",
+     "priority-post_key": "g3-place-value/priority-post-key.pdf",
+     "priority-post_key_html": "g3-place-value/priority-post-key.html",
+     "standard-pre": "g3-place-value/standard-pre.pdf",
+     "standard-pre_html": "g3-place-value/standard-pre.html",
+     "standard-pre_key": "g3-place-value/standard-pre-key.pdf",
+     "standard-pre_key_html": "g3-place-value/standard-pre-key.html",
+     "standard-post": "g3-place-value/standard-post.pdf",
+     "standard-post_html": "g3-place-value/standard-post.html",
+     "standard-post_key": "g3-place-value/standard-post-key.pdf",
+     "standard-post_key_html": "g3-place-value/standard-post-key.html"
     },
+    "items_json": "g3-place-value/items.json",
     "tracks": {
-     "intervention": {
+     "essential": {
       "lessons": [
        "G3_Represent_numbers_to_1000",
        "G3_Partition_numbers_to_1000",
@@ -500,7 +938,8 @@
        "G3_Round_to_the_nearest_100",
        "G3_Round_to_nearest_10_100_or_1000"
       ],
-      "items": 10,
+      "pre": 10,
+      "post": 10,
       "test_week": "W14"
      },
      "priority": {
@@ -512,10 +951,11 @@
        "G3_Round_to_the_nearest_100",
        "G3_Round_to_nearest_10_100_or_1000"
       ],
-      "items": 12,
+      "pre": 6,
+      "post": 6,
       "test_week": "W14"
      },
-     "normal": {
+     "standard": {
       "lessons": [
        "G3_Represent_numbers_to_1000",
        "G3_Partition_numbers_to_1000",
@@ -524,8 +964,601 @@
        "G3_Round_to_the_nearest_100",
        "G3_Round_to_nearest_10_100_or_1000"
       ],
-      "items": 12,
+      "pre": 6,
+      "post": 6,
       "test_week": "W14"
+     }
+    }
+   },
+   {
+    "unit": "G3.NF.1",
+    "name": "Fractions",
+    "files": {
+     "essential-pre": "g3-fractions/essential-pre.pdf",
+     "essential-pre_html": "g3-fractions/essential-pre.html",
+     "essential-pre_key": "g3-fractions/essential-pre-key.pdf",
+     "essential-pre_key_html": "g3-fractions/essential-pre-key.html",
+     "essential-post": "g3-fractions/essential-post.pdf",
+     "essential-post_html": "g3-fractions/essential-post.html",
+     "essential-post_key": "g3-fractions/essential-post-key.pdf",
+     "essential-post_key_html": "g3-fractions/essential-post-key.html",
+     "priority-pre": "g3-fractions/priority-pre.pdf",
+     "priority-pre_html": "g3-fractions/priority-pre.html",
+     "priority-pre_key": "g3-fractions/priority-pre-key.pdf",
+     "priority-pre_key_html": "g3-fractions/priority-pre-key.html",
+     "priority-post": "g3-fractions/priority-post.pdf",
+     "priority-post_html": "g3-fractions/priority-post.html",
+     "priority-post_key": "g3-fractions/priority-post-key.pdf",
+     "priority-post_key_html": "g3-fractions/priority-post-key.html",
+     "standard-pre": "g3-fractions/standard-pre.pdf",
+     "standard-pre_html": "g3-fractions/standard-pre.html",
+     "standard-pre_key": "g3-fractions/standard-pre-key.pdf",
+     "standard-pre_key_html": "g3-fractions/standard-pre-key.html",
+     "standard-post": "g3-fractions/standard-post.pdf",
+     "standard-post_html": "g3-fractions/standard-post.html",
+     "standard-post_key": "g3-fractions/standard-post-key.pdf",
+     "standard-post_key_html": "g3-fractions/standard-post-key.html"
+    },
+    "items_json": "g3-fractions/items.json",
+    "tracks": {
+     "essential": {
+      "lessons": [
+       "G3_Understand_the_whole",
+       "G3_Understand_improper_fractions",
+       "G3_Equivalent_fractions_on_a_number_line",
+       "G3_Equivalent_fraction_families"
+      ],
+      "pre": 8,
+      "post": 8,
+      "test_week": "W10"
+     },
+     "priority": {
+      "lessons": [
+       "G3_Understand_the_whole",
+       "G3_Understand_improper_fractions",
+       "G3_Equivalent_fractions_on_a_number_line",
+       "G3_Equivalent_fraction_families"
+      ],
+      "pre": 8,
+      "post": 8,
+      "test_week": "W10"
+     },
+     "standard": {
+      "lessons": [
+       "G3_Understand_the_whole",
+       "G3_Understand_improper_fractions",
+       "G3_Equivalent_fractions_on_a_number_line",
+       "G3_Equivalent_fraction_families"
+      ],
+      "pre": 8,
+      "post": 8,
+      "test_week": "W10"
+     }
+    }
+   },
+   {
+    "unit": "G3.OA.1",
+    "name": "Multiplication and Division A",
+    "files": {
+     "essential-pre": "g3-multiplication-and-division-a/essential-pre.pdf",
+     "essential-pre_html": "g3-multiplication-and-division-a/essential-pre.html",
+     "essential-pre_key": "g3-multiplication-and-division-a/essential-pre-key.pdf",
+     "essential-pre_key_html": "g3-multiplication-and-division-a/essential-pre-key.html",
+     "essential-post": "g3-multiplication-and-division-a/essential-post.pdf",
+     "essential-post_html": "g3-multiplication-and-division-a/essential-post.html",
+     "essential-post_key": "g3-multiplication-and-division-a/essential-post-key.pdf",
+     "essential-post_key_html": "g3-multiplication-and-division-a/essential-post-key.html",
+     "priority-pre": "g3-multiplication-and-division-a/priority-pre.pdf",
+     "priority-pre_html": "g3-multiplication-and-division-a/priority-pre.html",
+     "priority-pre_key": "g3-multiplication-and-division-a/priority-pre-key.pdf",
+     "priority-pre_key_html": "g3-multiplication-and-division-a/priority-pre-key.html",
+     "priority-post": "g3-multiplication-and-division-a/priority-post.pdf",
+     "priority-post_html": "g3-multiplication-and-division-a/priority-post.html",
+     "priority-post_key": "g3-multiplication-and-division-a/priority-post-key.pdf",
+     "priority-post_key_html": "g3-multiplication-and-division-a/priority-post-key.html",
+     "standard-pre": "g3-multiplication-and-division-a/standard-pre.pdf",
+     "standard-pre_html": "g3-multiplication-and-division-a/standard-pre.html",
+     "standard-pre_key": "g3-multiplication-and-division-a/standard-pre-key.pdf",
+     "standard-pre_key_html": "g3-multiplication-and-division-a/standard-pre-key.html",
+     "standard-post": "g3-multiplication-and-division-a/standard-post.pdf",
+     "standard-post_html": "g3-multiplication-and-division-a/standard-post.html",
+     "standard-post_key": "g3-multiplication-and-division-a/standard-post-key.pdf",
+     "standard-post_key_html": "g3-multiplication-and-division-a/standard-post-key.html"
+    },
+    "items_json": "g3-multiplication-and-division-a/items.json",
+    "tracks": {
+     "essential": {
+      "lessons": [
+       "G3_Multiples_of_3",
+       "G3_Multiply_and_divide_by_6",
+       "G3_6_times_table_and_division_facts",
+       "G3_Multiply_and_divide_by_9",
+       "G3_9_times_table_and_division_facts",
+       "G3_Multiply_and_divide_by_7",
+       "G3_7_times_table_and_division_facts",
+       "G3_11_times_table_and_division_facts",
+       "G3_12_times_table_and_division_facts",
+       "G3_Patterns_on_the_multiplication_table"
+      ],
+      "pre": 10,
+      "post": 10,
+      "test_week": "W06"
+     },
+     "priority": {
+      "lessons": [
+       "G3_Multiples_of_3",
+       "G3_Multiply_and_divide_by_6",
+       "G3_6_times_table_and_division_facts",
+       "G3_Multiply_and_divide_by_9",
+       "G3_9_times_table_and_division_facts",
+       "G3_The_3_6_and_9_times_tables",
+       "G3_Multiply_and_divide_by_7",
+       "G3_7_times_table_and_division_facts",
+       "G3_11_times_table_and_division_facts",
+       "G3_12_times_table_and_division_facts",
+       "G3_Patterns_on_the_multiplication_table"
+      ],
+      "pre": 10,
+      "post": 10,
+      "test_week": "W06"
+     },
+     "standard": {
+      "lessons": [
+       "G3_Multiples_of_3",
+       "G3_Multiply_and_divide_by_6",
+       "G3_6_times_table_and_division_facts",
+       "G3_Multiply_and_divide_by_9",
+       "G3_9_times_table_and_division_facts",
+       "G3_The_3_6_and_9_times_tables",
+       "G3_Multiply_and_divide_by_7",
+       "G3_7_times_table_and_division_facts",
+       "G3_11_times_table_and_division_facts",
+       "G3_12_times_table_and_division_facts",
+       "G3_Multiply_three_numbers",
+       "G3_Patterns_on_the_multiplication_table"
+      ],
+      "pre": 10,
+      "post": 10,
+      "test_week": "W05"
+     }
+    }
+   },
+   {
+    "unit": "G3.OA.2",
+    "name": "Multiplication and Division B",
+    "files": {
+     "essential-pre": "g3-multiplication-and-division-b/essential-pre.pdf",
+     "essential-pre_html": "g3-multiplication-and-division-b/essential-pre.html",
+     "essential-pre_key": "g3-multiplication-and-division-b/essential-pre-key.pdf",
+     "essential-pre_key_html": "g3-multiplication-and-division-b/essential-pre-key.html",
+     "essential-post": "g3-multiplication-and-division-b/essential-post.pdf",
+     "essential-post_html": "g3-multiplication-and-division-b/essential-post.html",
+     "essential-post_key": "g3-multiplication-and-division-b/essential-post-key.pdf",
+     "essential-post_key_html": "g3-multiplication-and-division-b/essential-post-key.html",
+     "priority-pre": "g3-multiplication-and-division-b/priority-pre.pdf",
+     "priority-pre_html": "g3-multiplication-and-division-b/priority-pre.html",
+     "priority-pre_key": "g3-multiplication-and-division-b/priority-pre-key.pdf",
+     "priority-pre_key_html": "g3-multiplication-and-division-b/priority-pre-key.html",
+     "priority-post": "g3-multiplication-and-division-b/priority-post.pdf",
+     "priority-post_html": "g3-multiplication-and-division-b/priority-post.html",
+     "priority-post_key": "g3-multiplication-and-division-b/priority-post-key.pdf",
+     "priority-post_key_html": "g3-multiplication-and-division-b/priority-post-key.html",
+     "standard-pre": "g3-multiplication-and-division-b/standard-pre.pdf",
+     "standard-pre_html": "g3-multiplication-and-division-b/standard-pre.html",
+     "standard-pre_key": "g3-multiplication-and-division-b/standard-pre-key.pdf",
+     "standard-pre_key_html": "g3-multiplication-and-division-b/standard-pre-key.html",
+     "standard-post": "g3-multiplication-and-division-b/standard-post.pdf",
+     "standard-post_html": "g3-multiplication-and-division-b/standard-post.html",
+     "standard-post_key": "g3-multiplication-and-division-b/standard-post-key.pdf",
+     "standard-post_key_html": "g3-multiplication-and-division-b/standard-post-key.html"
+    },
+    "items_json": "g3-multiplication-and-division-b/items.json",
+    "tracks": {
+     "essential": {
+      "lessons": [
+       "G3_Properties_of_multiplication",
+       "G3_Find_the_rule_in_an_input_output_table",
+       "G3_Two_step_word_problems_with_the_four_operations",
+       "G3_Factor_pairs"
+      ],
+      "pre": 4,
+      "post": 4,
+      "test_week": "W07"
+     },
+     "priority": {
+      "lessons": [
+       "G3_Multiply_by_1_and_0",
+       "G3_Properties_of_multiplication",
+       "G3_Find_the_rule_in_an_input_output_table",
+       "G3_Two_step_word_problems_with_the_four_operations",
+       "G3_Factor_pairs",
+       "G3_Use_factor_pairs",
+       "G3_Correspondence_problems"
+      ],
+      "pre": 7,
+      "post": 7,
+      "test_week": "W07"
+     },
+     "standard": {
+      "lessons": [
+       "G3_Multiply_by_1_and_0",
+       "G3_Divide_a_number_by_1_and_itself",
+       "G3_Properties_of_multiplication",
+       "G3_Find_the_rule_in_an_input_output_table",
+       "G3_Two_step_word_problems_with_the_four_operations",
+       "G3_Factor_pairs",
+       "G3_Use_factor_pairs",
+       "G3_Correspondence_problems",
+       "G3_Efficient_multiplication"
+      ],
+      "pre": 9,
+      "post": 9,
+      "test_week": "W07"
+     }
+    }
+   },
+   {
+    "unit": "G4.G.1",
+    "name": "Shape",
+    "files": {
+     "essential-pre": "g4-shape/essential-pre.pdf",
+     "essential-pre_html": "g4-shape/essential-pre.html",
+     "essential-pre_key": "g4-shape/essential-pre-key.pdf",
+     "essential-pre_key_html": "g4-shape/essential-pre-key.html",
+     "essential-post": "g4-shape/essential-post.pdf",
+     "essential-post_html": "g4-shape/essential-post.html",
+     "essential-post_key": "g4-shape/essential-post-key.pdf",
+     "essential-post_key_html": "g4-shape/essential-post-key.html",
+     "priority-pre": "g4-shape/priority-pre.pdf",
+     "priority-pre_html": "g4-shape/priority-pre.html",
+     "priority-pre_key": "g4-shape/priority-pre-key.pdf",
+     "priority-pre_key_html": "g4-shape/priority-pre-key.html",
+     "priority-post": "g4-shape/priority-post.pdf",
+     "priority-post_html": "g4-shape/priority-post.html",
+     "priority-post_key": "g4-shape/priority-post-key.pdf",
+     "priority-post_key_html": "g4-shape/priority-post-key.html",
+     "standard-pre": "g4-shape/standard-pre.pdf",
+     "standard-pre_html": "g4-shape/standard-pre.html",
+     "standard-pre_key": "g4-shape/standard-pre-key.pdf",
+     "standard-pre_key_html": "g4-shape/standard-pre-key.html",
+     "standard-post": "g4-shape/standard-post.pdf",
+     "standard-post_html": "g4-shape/standard-post.html",
+     "standard-post_key": "g4-shape/standard-post-key.pdf",
+     "standard-post_key_html": "g4-shape/standard-post-key.html"
+    },
+    "items_json": "g4-shape/items.json",
+    "tracks": {
+     "essential": {
+      "lessons": [
+       "G4_Points_lines_line_segments_and_rays",
+       "G4_Understand_and_use_degrees",
+       "G4_Measure_angles_up_to_180",
+       "G4_Classify_angles",
+       "G4_Draw_lines_and_angles_accurately",
+       "G4_Regular_and_irregular_polygons"
+      ],
+      "pre": 6,
+      "post": 6,
+      "test_week": "W23"
+     },
+     "priority": {
+      "lessons": [
+       "G4_Points_lines_line_segments_and_rays",
+       "G4_Understand_and_use_degrees",
+       "G4_Measure_angles_up_to_180",
+       "G4_Classify_angles",
+       "G4_Draw_lines_and_angles_accurately",
+       "G4_Regular_and_irregular_polygons"
+      ],
+      "pre": 6,
+      "post": 6,
+      "test_week": "W23"
+     },
+     "standard": {
+      "lessons": [
+       "G4_Points_lines_line_segments_and_rays",
+       "G4_Understand_and_use_degrees",
+       "G4_Measure_angles_up_to_180",
+       "G4_Classify_angles",
+       "G4_Draw_lines_and_angles_accurately",
+       "G4_3D_shapes",
+       "G4_Regular_and_irregular_polygons"
+      ],
+      "pre": 7,
+      "post": 7,
+      "test_week": "W23"
+     }
+    }
+   },
+   {
+    "unit": "G4.G.2",
+    "name": "Position and Direction",
+    "files": {
+     "essential-pre": "g4-position-and-direction/essential-pre.pdf",
+     "essential-pre_html": "g4-position-and-direction/essential-pre.html",
+     "essential-pre_key": "g4-position-and-direction/essential-pre-key.pdf",
+     "essential-pre_key_html": "g4-position-and-direction/essential-pre-key.html",
+     "essential-post": "g4-position-and-direction/essential-post.pdf",
+     "essential-post_html": "g4-position-and-direction/essential-post.html",
+     "essential-post_key": "g4-position-and-direction/essential-post-key.pdf",
+     "essential-post_key_html": "g4-position-and-direction/essential-post-key.html",
+     "priority-pre": "g4-position-and-direction/priority-pre.pdf",
+     "priority-pre_html": "g4-position-and-direction/priority-pre.html",
+     "priority-pre_key": "g4-position-and-direction/priority-pre-key.pdf",
+     "priority-pre_key_html": "g4-position-and-direction/priority-pre-key.html",
+     "priority-post": "g4-position-and-direction/priority-post.pdf",
+     "priority-post_html": "g4-position-and-direction/priority-post.html",
+     "priority-post_key": "g4-position-and-direction/priority-post-key.pdf",
+     "priority-post_key_html": "g4-position-and-direction/priority-post-key.html",
+     "standard-pre": "g4-position-and-direction/standard-pre.pdf",
+     "standard-pre_html": "g4-position-and-direction/standard-pre.html",
+     "standard-pre_key": "g4-position-and-direction/standard-pre-key.pdf",
+     "standard-pre_key_html": "g4-position-and-direction/standard-pre-key.html",
+     "standard-post": "g4-position-and-direction/standard-post.pdf",
+     "standard-post_html": "g4-position-and-direction/standard-post.html",
+     "standard-post_key": "g4-position-and-direction/standard-post-key.pdf",
+     "standard-post_key_html": "g4-position-and-direction/standard-post-key.html"
+    },
+    "items_json": "g4-position-and-direction/items.json",
+    "tracks": {
+     "essential": {
+      "lessons": [
+       "G4_Lines_of_symmetry"
+      ],
+      "pre": 3,
+      "post": 3,
+      "test_week": "W25"
+     },
+     "priority": {
+      "lessons": [
+       "G4_Lines_of_symmetry"
+      ],
+      "pre": 3,
+      "post": 3,
+      "test_week": "W25"
+     },
+     "standard": {
+      "lessons": [
+       "G4_Lines_of_symmetry"
+      ],
+      "pre": 3,
+      "post": 3,
+      "test_week": "W25"
+     }
+    }
+   },
+   {
+    "unit": "G4.MD.1",
+    "name": "Perimeter and Area",
+    "files": {
+     "essential-pre": "g4-perimeter-and-area/essential-pre.pdf",
+     "essential-pre_html": "g4-perimeter-and-area/essential-pre.html",
+     "essential-pre_key": "g4-perimeter-and-area/essential-pre-key.pdf",
+     "essential-pre_key_html": "g4-perimeter-and-area/essential-pre-key.html",
+     "essential-post": "g4-perimeter-and-area/essential-post.pdf",
+     "essential-post_html": "g4-perimeter-and-area/essential-post.html",
+     "essential-post_key": "g4-perimeter-and-area/essential-post-key.pdf",
+     "essential-post_key_html": "g4-perimeter-and-area/essential-post-key.html",
+     "priority-pre": "g4-perimeter-and-area/priority-pre.pdf",
+     "priority-pre_html": "g4-perimeter-and-area/priority-pre.html",
+     "priority-pre_key": "g4-perimeter-and-area/priority-pre-key.pdf",
+     "priority-pre_key_html": "g4-perimeter-and-area/priority-pre-key.html",
+     "priority-post": "g4-perimeter-and-area/priority-post.pdf",
+     "priority-post_html": "g4-perimeter-and-area/priority-post.html",
+     "priority-post_key": "g4-perimeter-and-area/priority-post-key.pdf",
+     "priority-post_key_html": "g4-perimeter-and-area/priority-post-key.html",
+     "standard-pre": "g4-perimeter-and-area/standard-pre.pdf",
+     "standard-pre_html": "g4-perimeter-and-area/standard-pre.html",
+     "standard-pre_key": "g4-perimeter-and-area/standard-pre-key.pdf",
+     "standard-pre_key_html": "g4-perimeter-and-area/standard-pre-key.html",
+     "standard-post": "g4-perimeter-and-area/standard-post.pdf",
+     "standard-post_html": "g4-perimeter-and-area/standard-post.html",
+     "standard-post_key": "g4-perimeter-and-area/standard-post-key.pdf",
+     "standard-post_key_html": "g4-perimeter-and-area/standard-post-key.html"
+    },
+    "items_json": "g4-perimeter-and-area/items.json",
+    "tracks": {
+     "essential": {
+      "lessons": [
+       "G4_Perimeter_of_rectangles",
+       "G4_Area_of_rectangles",
+       "G4_Area_of_compound_shapes"
+      ],
+      "pre": 5,
+      "post": 5,
+      "test_week": "W27"
+     },
+     "priority": {
+      "lessons": [
+       "G4_Perimeter_of_rectangles",
+       "G4_Area_of_rectangles",
+       "G4_Area_of_compound_shapes"
+      ],
+      "pre": 5,
+      "post": 5,
+      "test_week": "W27"
+     },
+     "standard": {
+      "lessons": [
+       "G4_Perimeter_of_rectangles",
+       "G4_Perimeter_of_rectilinear_shapes",
+       "G4_Perimeter_of_polygons",
+       "G4_Area_of_rectangles",
+       "G4_Area_of_compound_shapes",
+       "G4_Estimate_area"
+      ],
+      "pre": 6,
+      "post": 6,
+      "test_week": "W27"
+     }
+    }
+   },
+   {
+    "unit": "G4.MD.2",
+    "name": "Statistics",
+    "files": {
+     "essential-pre": "g4-statistics/essential-pre.pdf",
+     "essential-pre_html": "g4-statistics/essential-pre.html",
+     "essential-pre_key": "g4-statistics/essential-pre-key.pdf",
+     "essential-pre_key_html": "g4-statistics/essential-pre-key.html",
+     "essential-post": "g4-statistics/essential-post.pdf",
+     "essential-post_html": "g4-statistics/essential-post.html",
+     "essential-post_key": "g4-statistics/essential-post-key.pdf",
+     "essential-post_key_html": "g4-statistics/essential-post-key.html",
+     "priority-pre": "g4-statistics/priority-pre.pdf",
+     "priority-pre_html": "g4-statistics/priority-pre.html",
+     "priority-pre_key": "g4-statistics/priority-pre-key.pdf",
+     "priority-pre_key_html": "g4-statistics/priority-pre-key.html",
+     "priority-post": "g4-statistics/priority-post.pdf",
+     "priority-post_html": "g4-statistics/priority-post.html",
+     "priority-post_key": "g4-statistics/priority-post-key.pdf",
+     "priority-post_key_html": "g4-statistics/priority-post-key.html",
+     "standard-pre": "g4-statistics/standard-pre.pdf",
+     "standard-pre_html": "g4-statistics/standard-pre.html",
+     "standard-pre_key": "g4-statistics/standard-pre-key.pdf",
+     "standard-pre_key_html": "g4-statistics/standard-pre-key.html",
+     "standard-post": "g4-statistics/standard-post.pdf",
+     "standard-post_html": "g4-statistics/standard-post.html",
+     "standard-post_key": "g4-statistics/standard-post-key.pdf",
+     "standard-post_key_html": "g4-statistics/standard-post-key.html"
+    },
+    "items_json": "g4-statistics/items.json",
+    "tracks": {
+     "essential": {
+      "lessons": [
+       "G4_Read_and_interpret_timetables",
+       "G4_Angles_are_additive"
+      ],
+      "pre": 4,
+      "post": 4,
+      "test_week": "W28"
+     },
+     "priority": {
+      "lessons": [
+       "G4_Read_and_interpret_timetables",
+       "G4_Angles_are_additive"
+      ],
+      "pre": 4,
+      "post": 4,
+      "test_week": "W28"
+     },
+     "standard": {
+      "lessons": [
+       "G4_Read_and_interpret_tables",
+       "G4_Read_and_interpret_timetables",
+       "G4_Two_way_tables",
+       "G4_Angles_are_additive"
+      ],
+      "pre": 8,
+      "post": 8,
+      "test_week": "W28"
+     }
+    }
+   },
+   {
+    "unit": "G4.MD.3",
+    "name": "Converting Units",
+    "files": {
+     "essential-pre": "g4-converting-units/essential-pre.pdf",
+     "essential-pre_html": "g4-converting-units/essential-pre.html",
+     "essential-pre_key": "g4-converting-units/essential-pre-key.pdf",
+     "essential-pre_key_html": "g4-converting-units/essential-pre-key.html",
+     "essential-post": "g4-converting-units/essential-post.pdf",
+     "essential-post_html": "g4-converting-units/essential-post.html",
+     "essential-post_key": "g4-converting-units/essential-post-key.pdf",
+     "essential-post_key_html": "g4-converting-units/essential-post-key.html",
+     "priority-pre": "g4-converting-units/priority-pre.pdf",
+     "priority-pre_html": "g4-converting-units/priority-pre.html",
+     "priority-pre_key": "g4-converting-units/priority-pre-key.pdf",
+     "priority-pre_key_html": "g4-converting-units/priority-pre-key.html",
+     "priority-post": "g4-converting-units/priority-post.pdf",
+     "priority-post_html": "g4-converting-units/priority-post.html",
+     "priority-post_key": "g4-converting-units/priority-post-key.pdf",
+     "priority-post_key_html": "g4-converting-units/priority-post-key.html",
+     "standard-pre": "g4-converting-units/standard-pre.pdf",
+     "standard-pre_html": "g4-converting-units/standard-pre.html",
+     "standard-pre_key": "g4-converting-units/standard-pre-key.pdf",
+     "standard-pre_key_html": "g4-converting-units/standard-pre-key.html",
+     "standard-post": "g4-converting-units/standard-post.pdf",
+     "standard-post_html": "g4-converting-units/standard-post.html",
+     "standard-post_key": "g4-converting-units/standard-post-key.pdf",
+     "standard-post_key_html": "g4-converting-units/standard-post-key.html"
+    },
+    "items_json": "g4-converting-units/items.json",
+    "tracks": {
+     "essential": {
+      "lessons": [
+       "G4_Line_plots_with_fractions",
+       "G4_Kilograms_and_kilometres",
+       "G4_Convert_units_of_length",
+       "G4_Convert_units_of_time",
+       "G4_Customary_capacity",
+       "G4_Customary_length_and_weight",
+       "G4_Measurement_word_problems",
+       "G4_Calculate_with_timetables"
+      ],
+      "pre": 8,
+      "post": 8,
+      "test_week": "W32"
+     },
+     "priority": {
+      "lessons": [
+       "G4_Line_plots_with_fractions",
+       "G4_Kilograms_and_kilometres",
+       "G4_Millimetres_and_millilitres",
+       "G4_Convert_units_of_length",
+       "G4_Convert_units_of_time",
+       "G4_Customary_capacity",
+       "G4_Customary_length_and_weight",
+       "G4_Convert_between_metric_and_imperial_units",
+       "G4_Measurement_word_problems",
+       "G4_Calculate_with_timetables"
+      ],
+      "pre": 10,
+      "post": 10,
+      "test_week": "W32"
+     },
+     "standard": {
+      "lessons": [
+       "G4_Line_plots_with_fractions",
+       "G4_Kilograms_and_kilometres",
+       "G4_Millimetres_and_millilitres",
+       "G4_Convert_units_of_length",
+       "G4_Convert_units_of_time",
+       "G4_Customary_capacity",
+       "G4_Customary_length_and_weight",
+       "G4_Convert_between_metric_and_imperial_units",
+       "G4_Measurement_word_problems",
+       "G4_Calculate_with_timetables"
+      ],
+      "pre": 10,
+      "post": 10,
+      "test_week": "W31"
+     }
+    }
+   },
+   {
+    "unit": "G4.MD.4",
+    "name": "Volume",
+    "files": {
+     "standard-pre": "g4-volume/standard-pre.pdf",
+     "standard-pre_html": "g4-volume/standard-pre.html",
+     "standard-pre_key": "g4-volume/standard-pre-key.pdf",
+     "standard-pre_key_html": "g4-volume/standard-pre-key.html",
+     "standard-post": "g4-volume/standard-post.pdf",
+     "standard-post_html": "g4-volume/standard-post.html",
+     "standard-post_key": "g4-volume/standard-post-key.pdf",
+     "standard-post_key_html": "g4-volume/standard-post-key.html"
+    },
+    "items_json": "g4-volume/items.json",
+    "tracks": {
+     "standard": {
+      "lessons": [
+       "G4_Estimate_capacity"
+      ],
+      "pre": 3,
+      "post": 3,
+      "test_week": "W32"
      }
     }
    },
@@ -533,21 +1566,34 @@
     "unit": "G4.NBT.1",
     "name": "Place Value",
     "files": {
-     "intervention": "g4-place-value/intervention.pdf",
-     "intervention_html": "g4-place-value/intervention.html",
-     "intervention_key": "g4-place-value/intervention-key.pdf",
-     "intervention_key_html": "g4-place-value/intervention-key.html",
-     "priority": "g4-place-value/priority.pdf",
-     "priority_html": "g4-place-value/priority.html",
-     "priority_key": "g4-place-value/priority-key.pdf",
-     "priority_key_html": "g4-place-value/priority-key.html",
-     "normal": "g4-place-value/normal.pdf",
-     "normal_html": "g4-place-value/normal.html",
-     "normal_key": "g4-place-value/normal-key.pdf",
-     "normal_key_html": "g4-place-value/normal-key.html"
+     "essential-pre": "g4-place-value/essential-pre.pdf",
+     "essential-pre_html": "g4-place-value/essential-pre.html",
+     "essential-pre_key": "g4-place-value/essential-pre-key.pdf",
+     "essential-pre_key_html": "g4-place-value/essential-pre-key.html",
+     "essential-post": "g4-place-value/essential-post.pdf",
+     "essential-post_html": "g4-place-value/essential-post.html",
+     "essential-post_key": "g4-place-value/essential-post-key.pdf",
+     "essential-post_key_html": "g4-place-value/essential-post-key.html",
+     "priority-pre": "g4-place-value/priority-pre.pdf",
+     "priority-pre_html": "g4-place-value/priority-pre.html",
+     "priority-pre_key": "g4-place-value/priority-pre-key.pdf",
+     "priority-pre_key_html": "g4-place-value/priority-pre-key.html",
+     "priority-post": "g4-place-value/priority-post.pdf",
+     "priority-post_html": "g4-place-value/priority-post.html",
+     "priority-post_key": "g4-place-value/priority-post-key.pdf",
+     "priority-post_key_html": "g4-place-value/priority-post-key.html",
+     "standard-pre": "g4-place-value/standard-pre.pdf",
+     "standard-pre_html": "g4-place-value/standard-pre.html",
+     "standard-pre_key": "g4-place-value/standard-pre-key.pdf",
+     "standard-pre_key_html": "g4-place-value/standard-pre-key.html",
+     "standard-post": "g4-place-value/standard-post.pdf",
+     "standard-post_html": "g4-place-value/standard-post.html",
+     "standard-post_key": "g4-place-value/standard-post-key.pdf",
+     "standard-post_key_html": "g4-place-value/standard-post-key.html"
     },
+    "items_json": "g4-place-value/items.json",
     "tracks": {
-     "intervention": {
+     "essential": {
       "lessons": [
        "G4_Numbers_to_10000",
        "G4_Numbers_to_100000",
@@ -562,7 +1608,8 @@
        "G4_Place_value_10_times_and_one_tenth",
        "G4_Multiply_divide_multiples_of_10_basic_facts"
       ],
-      "items": 12,
+      "pre": 10,
+      "post": 10,
       "test_week": "W07"
      },
      "priority": {
@@ -583,10 +1630,11 @@
        "G4_Place_value_10_times_and_one_tenth",
        "G4_Multiply_divide_multiples_of_10_basic_facts"
       ],
-      "items": 15,
+      "pre": 10,
+      "post": 10,
       "test_week": "W07"
      },
-     "normal": {
+     "standard": {
       "lessons": [
        "G4_Numbers_to_10000",
        "G4_Numbers_to_100000",
@@ -604,8 +1652,811 @@
        "G4_Place_value_10_times_and_one_tenth",
        "G4_Multiply_divide_multiples_of_10_basic_facts"
       ],
-      "items": 15,
+      "pre": 10,
+      "post": 10,
       "test_week": "W06"
+     }
+    }
+   },
+   {
+    "unit": "G4.NBT.2",
+    "name": "Addition and Subtraction",
+    "files": {
+     "essential-pre": "g4-addition-and-subtraction/essential-pre.pdf",
+     "essential-pre_html": "g4-addition-and-subtraction/essential-pre.html",
+     "essential-pre_key": "g4-addition-and-subtraction/essential-pre-key.pdf",
+     "essential-pre_key_html": "g4-addition-and-subtraction/essential-pre-key.html",
+     "essential-post": "g4-addition-and-subtraction/essential-post.pdf",
+     "essential-post_html": "g4-addition-and-subtraction/essential-post.html",
+     "essential-post_key": "g4-addition-and-subtraction/essential-post-key.pdf",
+     "essential-post_key_html": "g4-addition-and-subtraction/essential-post-key.html",
+     "priority-pre": "g4-addition-and-subtraction/priority-pre.pdf",
+     "priority-pre_html": "g4-addition-and-subtraction/priority-pre.html",
+     "priority-pre_key": "g4-addition-and-subtraction/priority-pre-key.pdf",
+     "priority-pre_key_html": "g4-addition-and-subtraction/priority-pre-key.html",
+     "priority-post": "g4-addition-and-subtraction/priority-post.pdf",
+     "priority-post_html": "g4-addition-and-subtraction/priority-post.html",
+     "priority-post_key": "g4-addition-and-subtraction/priority-post-key.pdf",
+     "priority-post_key_html": "g4-addition-and-subtraction/priority-post-key.html",
+     "standard-pre": "g4-addition-and-subtraction/standard-pre.pdf",
+     "standard-pre_html": "g4-addition-and-subtraction/standard-pre.html",
+     "standard-pre_key": "g4-addition-and-subtraction/standard-pre-key.pdf",
+     "standard-pre_key_html": "g4-addition-and-subtraction/standard-pre-key.html",
+     "standard-post": "g4-addition-and-subtraction/standard-post.pdf",
+     "standard-post_html": "g4-addition-and-subtraction/standard-post.html",
+     "standard-post_key": "g4-addition-and-subtraction/standard-post-key.pdf",
+     "standard-post_key_html": "g4-addition-and-subtraction/standard-post-key.html"
+    },
+    "items_json": "g4-addition-and-subtraction/items.json",
+    "tracks": {
+     "essential": {
+      "lessons": [
+       "G4_Mental_strategies",
+       "G4_Add_whole_numbers_more_than_four_digits",
+       "G4_Subtract_whole_numbers_more_than_four_digits",
+       "G4_Round_to_check_answers",
+       "G4_Multi_step_addition_and_subtraction_problems"
+      ],
+      "pre": 10,
+      "post": 10,
+      "test_week": "W10"
+     },
+     "priority": {
+      "lessons": [
+       "G4_Mental_strategies",
+       "G4_Add_whole_numbers_more_than_four_digits",
+       "G4_Subtract_whole_numbers_more_than_four_digits",
+       "G4_Round_to_check_answers",
+       "G4_Inverse_operations_add_sub",
+       "G4_Multi_step_addition_and_subtraction_problems",
+       "G4_Compare_calculations"
+      ],
+      "pre": 7,
+      "post": 7,
+      "test_week": "W10"
+     },
+     "standard": {
+      "lessons": [
+       "G4_Mental_strategies",
+       "G4_Add_whole_numbers_more_than_four_digits",
+       "G4_Subtract_whole_numbers_more_than_four_digits",
+       "G4_Round_to_check_answers",
+       "G4_Inverse_operations_add_sub",
+       "G4_Multi_step_addition_and_subtraction_problems",
+       "G4_Compare_calculations",
+       "G4_Find_missing_numbers"
+      ],
+      "pre": 8,
+      "post": 8,
+      "test_week": "W10"
+     }
+    }
+   },
+   {
+    "unit": "G4.NBT.3",
+    "name": "Multiplication and Division B",
+    "files": {
+     "essential-pre": "g4-multiplication-and-division-b/essential-pre.pdf",
+     "essential-pre_html": "g4-multiplication-and-division-b/essential-pre.html",
+     "essential-pre_key": "g4-multiplication-and-division-b/essential-pre-key.pdf",
+     "essential-pre_key_html": "g4-multiplication-and-division-b/essential-pre-key.html",
+     "essential-post": "g4-multiplication-and-division-b/essential-post.pdf",
+     "essential-post_html": "g4-multiplication-and-division-b/essential-post.html",
+     "essential-post_key": "g4-multiplication-and-division-b/essential-post-key.pdf",
+     "essential-post_key_html": "g4-multiplication-and-division-b/essential-post-key.html",
+     "priority-pre": "g4-multiplication-and-division-b/priority-pre.pdf",
+     "priority-pre_html": "g4-multiplication-and-division-b/priority-pre.html",
+     "priority-pre_key": "g4-multiplication-and-division-b/priority-pre-key.pdf",
+     "priority-pre_key_html": "g4-multiplication-and-division-b/priority-pre-key.html",
+     "priority-post": "g4-multiplication-and-division-b/priority-post.pdf",
+     "priority-post_html": "g4-multiplication-and-division-b/priority-post.html",
+     "priority-post_key": "g4-multiplication-and-division-b/priority-post-key.pdf",
+     "priority-post_key_html": "g4-multiplication-and-division-b/priority-post-key.html",
+     "standard-pre": "g4-multiplication-and-division-b/standard-pre.pdf",
+     "standard-pre_html": "g4-multiplication-and-division-b/standard-pre.html",
+     "standard-pre_key": "g4-multiplication-and-division-b/standard-pre-key.pdf",
+     "standard-pre_key_html": "g4-multiplication-and-division-b/standard-pre-key.html",
+     "standard-post": "g4-multiplication-and-division-b/standard-post.pdf",
+     "standard-post_html": "g4-multiplication-and-division-b/standard-post.html",
+     "standard-post_key": "g4-multiplication-and-division-b/standard-post-key.pdf",
+     "standard-post_key_html": "g4-multiplication-and-division-b/standard-post-key.html"
+    },
+    "items_json": "g4-multiplication-and-division-b/items.json",
+    "tracks": {
+     "essential": {
+      "lessons": [
+       "G4_Multiply_up_to_4digit_by_1digit",
+       "G4_Multiply_2digit_by_2digit_area_model",
+       "G4_Multiply_2digit_by_2digit",
+       "G4_Short_division",
+       "G4_Divide_4digit_by_1digit",
+       "G4_Divide_with_remainders"
+      ],
+      "pre": 6,
+      "post": 6,
+      "test_week": "W10"
+     },
+     "priority": {
+      "lessons": [
+       "G4_Multiply_up_to_4digit_by_1digit",
+       "G4_Multiply_2digit_by_2digit_area_model",
+       "G4_Multiply_2digit_by_2digit",
+       "G4_Short_division",
+       "G4_Divide_4digit_by_1digit",
+       "G4_Divide_with_remainders"
+      ],
+      "pre": 6,
+      "post": 6,
+      "test_week": "W10"
+     },
+     "standard": {
+      "lessons": [
+       "G4_Multiply_up_to_4digit_by_1digit",
+       "G4_Multiply_2digit_by_2digit_area_model",
+       "G4_Multiply_2digit_by_2digit",
+       "G4_Short_division",
+       "G4_Divide_4digit_by_1digit",
+       "G4_Divide_with_remainders",
+       "G4_Efficient_division",
+       "G4_Solve_problems_with_multiplication"
+      ],
+      "pre": 8,
+      "post": 8,
+      "test_week": "W10"
+     }
+    }
+   },
+   {
+    "unit": "G4.NF.1",
+    "name": "Fractions A",
+    "files": {
+     "essential-pre": "g4-fractions-a/essential-pre.pdf",
+     "essential-pre_html": "g4-fractions-a/essential-pre.html",
+     "essential-pre_key": "g4-fractions-a/essential-pre-key.pdf",
+     "essential-pre_key_html": "g4-fractions-a/essential-pre-key.html",
+     "essential-post": "g4-fractions-a/essential-post.pdf",
+     "essential-post_html": "g4-fractions-a/essential-post.html",
+     "essential-post_key": "g4-fractions-a/essential-post-key.pdf",
+     "essential-post_key_html": "g4-fractions-a/essential-post-key.html",
+     "priority-pre": "g4-fractions-a/priority-pre.pdf",
+     "priority-pre_html": "g4-fractions-a/priority-pre.html",
+     "priority-pre_key": "g4-fractions-a/priority-pre-key.pdf",
+     "priority-pre_key_html": "g4-fractions-a/priority-pre-key.html",
+     "priority-post": "g4-fractions-a/priority-post.pdf",
+     "priority-post_html": "g4-fractions-a/priority-post.html",
+     "priority-post_key": "g4-fractions-a/priority-post-key.pdf",
+     "priority-post_key_html": "g4-fractions-a/priority-post-key.html",
+     "standard-pre": "g4-fractions-a/standard-pre.pdf",
+     "standard-pre_html": "g4-fractions-a/standard-pre.html",
+     "standard-pre_key": "g4-fractions-a/standard-pre-key.pdf",
+     "standard-pre_key_html": "g4-fractions-a/standard-pre-key.html",
+     "standard-post": "g4-fractions-a/standard-post.pdf",
+     "standard-post_html": "g4-fractions-a/standard-post.html",
+     "standard-post_key": "g4-fractions-a/standard-post-key.pdf",
+     "standard-post_key_html": "g4-fractions-a/standard-post-key.html"
+    },
+    "items_json": "g4-fractions-a/items.json",
+    "tracks": {
+     "essential": {
+      "lessons": [
+       "G4_Equivalent_to_a_unit_fraction",
+       "G4_Equivalent_to_a_non_unit_fraction",
+       "G4_Convert_improper_fractions_to_mixed_numbers",
+       "G4_Convert_mixed_numbers_to_improper_fractions",
+       "G4_Compare_fractions_less_than_1",
+       "G4_Order_fractions_less_than_1",
+       "G4_Decompose_a_fraction",
+       "G4_Add_subtract_fractions_same_denominator",
+       "G4_Add_fractions_within_1",
+       "G4_Add_fractions_with_total_greater_than_1",
+       "G4_Subtract_fractions",
+       "G4_Subtract_from_a_mixed_number",
+       "G4_Add_tenths_and_hundredths"
+      ],
+      "pre": 10,
+      "post": 10,
+      "test_week": "W19"
+     },
+     "priority": {
+      "lessons": [
+       "G4_Equivalent_to_a_unit_fraction",
+       "G4_Equivalent_to_a_non_unit_fraction",
+       "G4_Recognise_equivalent_fractions",
+       "G4_Convert_improper_fractions_to_mixed_numbers",
+       "G4_Convert_mixed_numbers_to_improper_fractions",
+       "G4_Compare_fractions_less_than_1",
+       "G4_Order_fractions_less_than_1",
+       "G4_Compare_and_order_fractions_greater_than_1",
+       "G4_Decompose_a_fraction",
+       "G4_Add_subtract_fractions_same_denominator",
+       "G4_Add_fractions_within_1",
+       "G4_Add_fractions_with_total_greater_than_1",
+       "G4_Add_to_a_mixed_number",
+       "G4_Add_two_mixed_numbers",
+       "G4_Subtract_fractions",
+       "G4_Subtract_two_mixed_numbers",
+       "G4_Subtract_from_a_mixed_number",
+       "G4_Add_tenths_and_hundredths"
+      ],
+      "pre": 10,
+      "post": 10,
+      "test_week": "W19"
+     },
+     "standard": {
+      "lessons": [
+       "G4_Equivalent_to_a_unit_fraction",
+       "G4_Equivalent_to_a_non_unit_fraction",
+       "G4_Recognise_equivalent_fractions",
+       "G4_Convert_improper_fractions_to_mixed_numbers",
+       "G4_Convert_mixed_numbers_to_improper_fractions",
+       "G4_Compare_fractions_less_than_1",
+       "G4_Order_fractions_less_than_1",
+       "G4_Compare_and_order_fractions_greater_than_1",
+       "G4_Decompose_a_fraction",
+       "G4_Add_subtract_fractions_same_denominator",
+       "G4_Add_fractions_within_1",
+       "G4_Add_fractions_with_total_greater_than_1",
+       "G4_Add_to_a_mixed_number",
+       "G4_Add_two_mixed_numbers",
+       "G4_Subtract_fractions",
+       "G4_Subtract_two_mixed_numbers",
+       "G4_Subtract_from_a_mixed_number_breaking_the_whole",
+       "G4_Subtract_from_a_mixed_number",
+       "G4_Add_tenths_and_hundredths"
+      ],
+      "pre": 10,
+      "post": 10,
+      "test_week": "W19"
+     }
+    }
+   },
+   {
+    "unit": "G4.NF.2",
+    "name": "Fractions B",
+    "files": {
+     "essential-pre": "g4-fractions-b/essential-pre.pdf",
+     "essential-pre_html": "g4-fractions-b/essential-pre.html",
+     "essential-pre_key": "g4-fractions-b/essential-pre-key.pdf",
+     "essential-pre_key_html": "g4-fractions-b/essential-pre-key.html",
+     "essential-post": "g4-fractions-b/essential-post.pdf",
+     "essential-post_html": "g4-fractions-b/essential-post.html",
+     "essential-post_key": "g4-fractions-b/essential-post-key.pdf",
+     "essential-post_key_html": "g4-fractions-b/essential-post-key.html",
+     "priority-pre": "g4-fractions-b/priority-pre.pdf",
+     "priority-pre_html": "g4-fractions-b/priority-pre.html",
+     "priority-pre_key": "g4-fractions-b/priority-pre-key.pdf",
+     "priority-pre_key_html": "g4-fractions-b/priority-pre-key.html",
+     "priority-post": "g4-fractions-b/priority-post.pdf",
+     "priority-post_html": "g4-fractions-b/priority-post.html",
+     "priority-post_key": "g4-fractions-b/priority-post-key.pdf",
+     "priority-post_key_html": "g4-fractions-b/priority-post-key.html",
+     "standard-pre": "g4-fractions-b/standard-pre.pdf",
+     "standard-pre_html": "g4-fractions-b/standard-pre.html",
+     "standard-pre_key": "g4-fractions-b/standard-pre-key.pdf",
+     "standard-pre_key_html": "g4-fractions-b/standard-pre-key.html",
+     "standard-post": "g4-fractions-b/standard-post.pdf",
+     "standard-post_html": "g4-fractions-b/standard-post.html",
+     "standard-post_key": "g4-fractions-b/standard-post-key.pdf",
+     "standard-post_key_html": "g4-fractions-b/standard-post-key.html"
+    },
+    "items_json": "g4-fractions-b/items.json",
+    "tracks": {
+     "essential": {
+      "lessons": [
+       "G4_Multiply_a_unit_fraction_by_an_integer",
+       "G4_Multiply_a_non_unit_fraction_by_an_integer",
+       "G4_Calculate_a_fraction_of_a_quantity",
+       "G4_Fraction_of_an_amount"
+      ],
+      "pre": 7,
+      "post": 7,
+      "test_week": "W17"
+     },
+     "priority": {
+      "lessons": [
+       "G4_Multiply_a_unit_fraction_by_an_integer",
+       "G4_Multiply_a_non_unit_fraction_by_an_integer",
+       "G4_Calculate_a_fraction_of_a_quantity",
+       "G4_Fraction_of_an_amount"
+      ],
+      "pre": 7,
+      "post": 7,
+      "test_week": "W17"
+     },
+     "standard": {
+      "lessons": [
+       "G4_Multiply_a_unit_fraction_by_an_integer",
+       "G4_Multiply_a_non_unit_fraction_by_an_integer",
+       "G4_Multiply_a_mixed_number_by_an_integer",
+       "G4_Calculate_a_fraction_of_a_quantity",
+       "G4_Fraction_of_an_amount",
+       "G4_Find_the_whole",
+       "G4_Use_fractions_as_operators"
+      ],
+      "pre": 7,
+      "post": 7,
+      "test_week": "W17"
+     }
+    }
+   },
+   {
+    "unit": "G4.NF.3",
+    "name": "Decimals (tenths and hundredths)",
+    "files": {
+     "essential-pre": "g4-decimals-tenths-and-hundredths/essential-pre.pdf",
+     "essential-pre_html": "g4-decimals-tenths-and-hundredths/essential-pre.html",
+     "essential-pre_key": "g4-decimals-tenths-and-hundredths/essential-pre-key.pdf",
+     "essential-pre_key_html": "g4-decimals-tenths-and-hundredths/essential-pre-key.html",
+     "essential-post": "g4-decimals-tenths-and-hundredths/essential-post.pdf",
+     "essential-post_html": "g4-decimals-tenths-and-hundredths/essential-post.html",
+     "essential-post_key": "g4-decimals-tenths-and-hundredths/essential-post-key.pdf",
+     "essential-post_key_html": "g4-decimals-tenths-and-hundredths/essential-post-key.html",
+     "priority-pre": "g4-decimals-tenths-and-hundredths/priority-pre.pdf",
+     "priority-pre_html": "g4-decimals-tenths-and-hundredths/priority-pre.html",
+     "priority-pre_key": "g4-decimals-tenths-and-hundredths/priority-pre-key.pdf",
+     "priority-pre_key_html": "g4-decimals-tenths-and-hundredths/priority-pre-key.html",
+     "priority-post": "g4-decimals-tenths-and-hundredths/priority-post.pdf",
+     "priority-post_html": "g4-decimals-tenths-and-hundredths/priority-post.html",
+     "priority-post_key": "g4-decimals-tenths-and-hundredths/priority-post-key.pdf",
+     "priority-post_key_html": "g4-decimals-tenths-and-hundredths/priority-post-key.html",
+     "standard-pre": "g4-decimals-tenths-and-hundredths/standard-pre.pdf",
+     "standard-pre_html": "g4-decimals-tenths-and-hundredths/standard-pre.html",
+     "standard-pre_key": "g4-decimals-tenths-and-hundredths/standard-pre-key.pdf",
+     "standard-pre_key_html": "g4-decimals-tenths-and-hundredths/standard-pre-key.html",
+     "standard-post": "g4-decimals-tenths-and-hundredths/standard-post.pdf",
+     "standard-post_html": "g4-decimals-tenths-and-hundredths/standard-post.html",
+     "standard-post_key": "g4-decimals-tenths-and-hundredths/standard-post-key.pdf",
+     "standard-post_key_html": "g4-decimals-tenths-and-hundredths/standard-post-key.html"
+    },
+    "items_json": "g4-decimals-tenths-and-hundredths/items.json",
+    "tracks": {
+     "essential": {
+      "lessons": [
+       "G4_Decimals_up_to_2_decimal_places",
+       "G4_Equivalent_fractions_and_decimals_tenths",
+       "G4_Equivalent_fractions_and_decimals_hundredths",
+       "G4_Equivalent_fractions_and_decimals"
+      ],
+      "pre": 8,
+      "post": 8,
+      "test_week": "W20"
+     },
+     "priority": {
+      "lessons": [
+       "G4_Decimals_up_to_2_decimal_places",
+       "G4_Equivalent_fractions_and_decimals_tenths",
+       "G4_Equivalent_fractions_and_decimals_hundredths",
+       "G4_Equivalent_fractions_and_decimals"
+      ],
+      "pre": 8,
+      "post": 8,
+      "test_week": "W20"
+     },
+     "standard": {
+      "lessons": [
+       "G4_Decimals_up_to_2_decimal_places",
+       "G4_Equivalent_fractions_and_decimals_tenths",
+       "G4_Equivalent_fractions_and_decimals_hundredths",
+       "G4_Equivalent_fractions_and_decimals"
+      ],
+      "pre": 8,
+      "post": 8,
+      "test_week": "W20"
+     }
+    }
+   },
+   {
+    "unit": "G4.OA.1",
+    "name": "Multiplication and Division A",
+    "files": {
+     "essential-pre": "g4-multiplication-and-division-a/essential-pre.pdf",
+     "essential-pre_html": "g4-multiplication-and-division-a/essential-pre.html",
+     "essential-pre_key": "g4-multiplication-and-division-a/essential-pre-key.pdf",
+     "essential-pre_key_html": "g4-multiplication-and-division-a/essential-pre-key.html",
+     "essential-post": "g4-multiplication-and-division-a/essential-post.pdf",
+     "essential-post_html": "g4-multiplication-and-division-a/essential-post.html",
+     "essential-post_key": "g4-multiplication-and-division-a/essential-post-key.pdf",
+     "essential-post_key_html": "g4-multiplication-and-division-a/essential-post-key.html",
+     "priority-pre": "g4-multiplication-and-division-a/priority-pre.pdf",
+     "priority-pre_html": "g4-multiplication-and-division-a/priority-pre.html",
+     "priority-pre_key": "g4-multiplication-and-division-a/priority-pre-key.pdf",
+     "priority-pre_key_html": "g4-multiplication-and-division-a/priority-pre-key.html",
+     "priority-post": "g4-multiplication-and-division-a/priority-post.pdf",
+     "priority-post_html": "g4-multiplication-and-division-a/priority-post.html",
+     "priority-post_key": "g4-multiplication-and-division-a/priority-post-key.pdf",
+     "priority-post_key_html": "g4-multiplication-and-division-a/priority-post-key.html",
+     "standard-pre": "g4-multiplication-and-division-a/standard-pre.pdf",
+     "standard-pre_html": "g4-multiplication-and-division-a/standard-pre.html",
+     "standard-pre_key": "g4-multiplication-and-division-a/standard-pre-key.pdf",
+     "standard-pre_key_html": "g4-multiplication-and-division-a/standard-pre-key.html",
+     "standard-post": "g4-multiplication-and-division-a/standard-post.pdf",
+     "standard-post_html": "g4-multiplication-and-division-a/standard-post.html",
+     "standard-post_key": "g4-multiplication-and-division-a/standard-post-key.pdf",
+     "standard-post_key_html": "g4-multiplication-and-division-a/standard-post-key.html"
+    },
+    "items_json": "g4-multiplication-and-division-a/items.json",
+    "tracks": {
+     "essential": {
+      "lessons": [
+       "G4_Multiply_by_10_100_and_1000",
+       "G4_Divide_by_10_100_and_1000",
+       "G4_Multiples",
+       "G4_Factors",
+       "G4_Prime_numbers",
+       "G4_Follow_a_given_rule_to_extend_a_number_pattern",
+       "G4_Find_emergent_features",
+       "G4_Extend_growing_shape_patterns",
+       "G4_Multiplicative_comparison_times_as_many",
+       "G4_Multiplicative_comparison_word_problems",
+       "G4_Divide_and_interpret_the_remainder"
+      ],
+      "pre": 10,
+      "post": 10,
+      "test_week": "W11"
+     },
+     "priority": {
+      "lessons": [
+       "G4_Multiply_by_10_100_and_1000",
+       "G4_Divide_by_10_100_and_1000",
+       "G4_Multiples",
+       "G4_Common_multiples",
+       "G4_Factors",
+       "G4_Prime_numbers",
+       "G4_Multiples_of_10_100_and_1000",
+       "G4_Follow_a_given_rule_to_extend_a_number_pattern",
+       "G4_Find_emergent_features",
+       "G4_Extend_growing_shape_patterns",
+       "G4_Multiplicative_comparison_times_as_many",
+       "G4_Multiplicative_comparison_word_problems",
+       "G4_Divide_and_interpret_the_remainder"
+      ],
+      "pre": 10,
+      "post": 10,
+      "test_week": "W11"
+     },
+     "standard": {
+      "lessons": [
+       "G4_Multiply_by_10_100_and_1000",
+       "G4_Divide_by_10_100_and_1000",
+       "G4_Multiples",
+       "G4_Common_multiples",
+       "G4_Factors",
+       "G4_Common_factors",
+       "G4_Prime_numbers",
+       "G4_Multiples_of_10_100_and_1000",
+       "G4_Follow_a_given_rule_to_extend_a_number_pattern",
+       "G4_Find_emergent_features",
+       "G4_Extend_growing_shape_patterns",
+       "G4_Multiplicative_comparison_times_as_many",
+       "G4_Multiplicative_comparison_word_problems",
+       "G4_Divide_and_interpret_the_remainder"
+      ],
+      "pre": 10,
+      "post": 10,
+      "test_week": "W11"
+     }
+    }
+   },
+   {
+    "unit": "G5.G.1",
+    "name": "Shape",
+    "files": {
+     "essential-pre": "g5-shape/essential-pre.pdf",
+     "essential-pre_html": "g5-shape/essential-pre.html",
+     "essential-pre_key": "g5-shape/essential-pre-key.pdf",
+     "essential-pre_key_html": "g5-shape/essential-pre-key.html",
+     "essential-post": "g5-shape/essential-post.pdf",
+     "essential-post_html": "g5-shape/essential-post.html",
+     "essential-post_key": "g5-shape/essential-post-key.pdf",
+     "essential-post_key_html": "g5-shape/essential-post-key.html",
+     "priority-pre": "g5-shape/priority-pre.pdf",
+     "priority-pre_html": "g5-shape/priority-pre.html",
+     "priority-pre_key": "g5-shape/priority-pre-key.pdf",
+     "priority-pre_key_html": "g5-shape/priority-pre-key.html",
+     "priority-post": "g5-shape/priority-post.pdf",
+     "priority-post_html": "g5-shape/priority-post.html",
+     "priority-post_key": "g5-shape/priority-post-key.pdf",
+     "priority-post_key_html": "g5-shape/priority-post-key.html",
+     "standard-pre": "g5-shape/standard-pre.pdf",
+     "standard-pre_html": "g5-shape/standard-pre.html",
+     "standard-pre_key": "g5-shape/standard-pre-key.pdf",
+     "standard-pre_key_html": "g5-shape/standard-pre-key.html",
+     "standard-post": "g5-shape/standard-post.pdf",
+     "standard-post_html": "g5-shape/standard-post.html",
+     "standard-post_key": "g5-shape/standard-post-key.pdf",
+     "standard-post_key_html": "g5-shape/standard-post-key.html"
+    },
+    "items_json": "g5-shape/items.json",
+    "tracks": {
+     "essential": {
+      "lessons": [
+       "G5_Measure_and_classify_angles",
+       "G5_Calculate_angles",
+       "G5_Classify_two_dimensional_figures_in_a_hierarchy"
+      ],
+      "pre": 6,
+      "post": 6,
+      "test_week": "W29"
+     },
+     "priority": {
+      "lessons": [
+       "G5_Measure_and_classify_angles",
+       "G5_Calculate_angles",
+       "G5_Classify_two_dimensional_figures_in_a_hierarchy"
+      ],
+      "pre": 6,
+      "post": 6,
+      "test_week": "W29"
+     },
+     "standard": {
+      "lessons": [
+       "G5_Measure_and_classify_angles",
+       "G5_Calculate_angles",
+       "G5_Draw_shapes_accurately",
+       "G5_Classify_two_dimensional_figures_in_a_hierarchy"
+      ],
+      "pre": 8,
+      "post": 8,
+      "test_week": "W29"
+     }
+    }
+   },
+   {
+    "unit": "G5.G.2",
+    "name": "Position and Direction",
+    "files": {
+     "essential-pre": "g5-position-and-direction/essential-pre.pdf",
+     "essential-pre_html": "g5-position-and-direction/essential-pre.html",
+     "essential-pre_key": "g5-position-and-direction/essential-pre-key.pdf",
+     "essential-pre_key_html": "g5-position-and-direction/essential-pre-key.html",
+     "essential-post": "g5-position-and-direction/essential-post.pdf",
+     "essential-post_html": "g5-position-and-direction/essential-post.html",
+     "essential-post_key": "g5-position-and-direction/essential-post-key.pdf",
+     "essential-post_key_html": "g5-position-and-direction/essential-post-key.html",
+     "priority-pre": "g5-position-and-direction/priority-pre.pdf",
+     "priority-pre_html": "g5-position-and-direction/priority-pre.html",
+     "priority-pre_key": "g5-position-and-direction/priority-pre-key.pdf",
+     "priority-pre_key_html": "g5-position-and-direction/priority-pre-key.html",
+     "priority-post": "g5-position-and-direction/priority-post.pdf",
+     "priority-post_html": "g5-position-and-direction/priority-post.html",
+     "priority-post_key": "g5-position-and-direction/priority-post-key.pdf",
+     "priority-post_key_html": "g5-position-and-direction/priority-post-key.html",
+     "standard-pre": "g5-position-and-direction/standard-pre.pdf",
+     "standard-pre_html": "g5-position-and-direction/standard-pre.html",
+     "standard-pre_key": "g5-position-and-direction/standard-pre-key.pdf",
+     "standard-pre_key_html": "g5-position-and-direction/standard-pre-key.html",
+     "standard-post": "g5-position-and-direction/standard-post.pdf",
+     "standard-post_html": "g5-position-and-direction/standard-post.html",
+     "standard-post_key": "g5-position-and-direction/standard-post-key.pdf",
+     "standard-post_key_html": "g5-position-and-direction/standard-post-key.html"
+    },
+    "items_json": "g5-position-and-direction/items.json",
+    "tracks": {
+     "essential": {
+      "lessons": [
+       "G5_The_first_quadrant"
+      ],
+      "pre": 3,
+      "post": 3,
+      "test_week": "W37"
+     },
+     "priority": {
+      "lessons": [
+       "G5_The_first_quadrant"
+      ],
+      "pre": 3,
+      "post": 3,
+      "test_week": "W37"
+     },
+     "standard": {
+      "lessons": [
+       "G5_The_first_quadrant"
+      ],
+      "pre": 3,
+      "post": 3,
+      "test_week": "W37"
+     }
+    }
+   },
+   {
+    "unit": "G5.MD.1",
+    "name": "Converting Units",
+    "files": {
+     "essential-pre": "g5-converting-units/essential-pre.pdf",
+     "essential-pre_html": "g5-converting-units/essential-pre.html",
+     "essential-pre_key": "g5-converting-units/essential-pre-key.pdf",
+     "essential-pre_key_html": "g5-converting-units/essential-pre-key.html",
+     "essential-post": "g5-converting-units/essential-post.pdf",
+     "essential-post_html": "g5-converting-units/essential-post.html",
+     "essential-post_key": "g5-converting-units/essential-post-key.pdf",
+     "essential-post_key_html": "g5-converting-units/essential-post-key.html",
+     "priority-pre": "g5-converting-units/priority-pre.pdf",
+     "priority-pre_html": "g5-converting-units/priority-pre.html",
+     "priority-pre_key": "g5-converting-units/priority-pre-key.pdf",
+     "priority-pre_key_html": "g5-converting-units/priority-pre-key.html",
+     "priority-post": "g5-converting-units/priority-post.pdf",
+     "priority-post_html": "g5-converting-units/priority-post.html",
+     "priority-post_key": "g5-converting-units/priority-post-key.pdf",
+     "priority-post_key_html": "g5-converting-units/priority-post-key.html",
+     "standard-pre": "g5-converting-units/standard-pre.pdf",
+     "standard-pre_html": "g5-converting-units/standard-pre.html",
+     "standard-pre_key": "g5-converting-units/standard-pre-key.pdf",
+     "standard-pre_key_html": "g5-converting-units/standard-pre-key.html",
+     "standard-post": "g5-converting-units/standard-post.pdf",
+     "standard-post_html": "g5-converting-units/standard-post.html",
+     "standard-post_key": "g5-converting-units/standard-post-key.pdf",
+     "standard-post_key_html": "g5-converting-units/standard-post-key.html"
+    },
+    "items_json": "g5-converting-units/items.json",
+    "tracks": {
+     "essential": {
+      "lessons": [
+       "G5_Convert_metric_measures",
+       "G5_Calculate_with_metric_measures",
+       "G5_Imperial_measures"
+      ],
+      "pre": 6,
+      "post": 6,
+      "test_week": "W21"
+     },
+     "priority": {
+      "lessons": [
+       "G5_Metric_measures",
+       "G5_Convert_metric_measures",
+       "G5_Calculate_with_metric_measures",
+       "G5_Imperial_measures"
+      ],
+      "pre": 8,
+      "post": 8,
+      "test_week": "W21"
+     },
+     "standard": {
+      "lessons": [
+       "G5_Metric_measures",
+       "G5_Convert_metric_measures",
+       "G5_Calculate_with_metric_measures",
+       "G5_Miles_and_kilometres",
+       "G5_Imperial_measures"
+      ],
+      "pre": 10,
+      "post": 10,
+      "test_week": "W21"
+     }
+    }
+   },
+   {
+    "unit": "G5.MD.2",
+    "name": "Area, Perimeter and Volume",
+    "files": {
+     "essential-pre": "g5-area-perimeter-and-volume/essential-pre.pdf",
+     "essential-pre_html": "g5-area-perimeter-and-volume/essential-pre.html",
+     "essential-pre_key": "g5-area-perimeter-and-volume/essential-pre-key.pdf",
+     "essential-pre_key_html": "g5-area-perimeter-and-volume/essential-pre-key.html",
+     "essential-post": "g5-area-perimeter-and-volume/essential-post.pdf",
+     "essential-post_html": "g5-area-perimeter-and-volume/essential-post.html",
+     "essential-post_key": "g5-area-perimeter-and-volume/essential-post-key.pdf",
+     "essential-post_key_html": "g5-area-perimeter-and-volume/essential-post-key.html",
+     "priority-pre": "g5-area-perimeter-and-volume/priority-pre.pdf",
+     "priority-pre_html": "g5-area-perimeter-and-volume/priority-pre.html",
+     "priority-pre_key": "g5-area-perimeter-and-volume/priority-pre-key.pdf",
+     "priority-pre_key_html": "g5-area-perimeter-and-volume/priority-pre-key.html",
+     "priority-post": "g5-area-perimeter-and-volume/priority-post.pdf",
+     "priority-post_html": "g5-area-perimeter-and-volume/priority-post.html",
+     "priority-post_key": "g5-area-perimeter-and-volume/priority-post-key.pdf",
+     "priority-post_key_html": "g5-area-perimeter-and-volume/priority-post-key.html",
+     "standard-pre": "g5-area-perimeter-and-volume/standard-pre.pdf",
+     "standard-pre_html": "g5-area-perimeter-and-volume/standard-pre.html",
+     "standard-pre_key": "g5-area-perimeter-and-volume/standard-pre-key.pdf",
+     "standard-pre_key_html": "g5-area-perimeter-and-volume/standard-pre-key.html",
+     "standard-post": "g5-area-perimeter-and-volume/standard-post.pdf",
+     "standard-post_html": "g5-area-perimeter-and-volume/standard-post.html",
+     "standard-post_key": "g5-area-perimeter-and-volume/standard-post-key.pdf",
+     "standard-post_key_html": "g5-area-perimeter-and-volume/standard-post-key.html"
+    },
+    "items_json": "g5-area-perimeter-and-volume/items.json",
+    "tracks": {
+     "essential": {
+      "lessons": [
+       "G5_Convert_customary_units_of_length",
+       "G5_Area_and_perimeter",
+       "G5_Volume_counting_cubes",
+       "G5_Volume_of_a_cuboid",
+       "G5_Volume_of_composite_solids",
+       "G5_Fraction_line_plots"
+      ],
+      "pre": 6,
+      "post": 6,
+      "test_week": "W26"
+     },
+     "priority": {
+      "lessons": [
+       "G5_Convert_customary_units_of_length",
+       "G5_Area_and_perimeter",
+       "G5_Area_of_a_triangle_counting_squares",
+       "G5_Volume_counting_cubes",
+       "G5_Volume_of_a_cuboid",
+       "G5_Volume_of_composite_solids",
+       "G5_Fraction_line_plots"
+      ],
+      "pre": 7,
+      "post": 7,
+      "test_week": "W26"
+     },
+     "standard": {
+      "lessons": [
+       "G5_Convert_customary_units_of_length",
+       "G5_Shapes_same_area",
+       "G5_Area_and_perimeter",
+       "G5_Area_of_a_triangle_counting_squares",
+       "G5_Volume_counting_cubes",
+       "G5_Volume_of_a_cuboid",
+       "G5_Volume_of_composite_solids",
+       "G5_Fraction_line_plots"
+      ],
+      "pre": 8,
+      "post": 8,
+      "test_week": "W25"
+     }
+    }
+   },
+   {
+    "unit": "G5.MD.3",
+    "name": "Statistics",
+    "files": {
+     "essential-pre": "g5-statistics/essential-pre.pdf",
+     "essential-pre_html": "g5-statistics/essential-pre.html",
+     "essential-pre_key": "g5-statistics/essential-pre-key.pdf",
+     "essential-pre_key_html": "g5-statistics/essential-pre-key.html",
+     "essential-post": "g5-statistics/essential-post.pdf",
+     "essential-post_html": "g5-statistics/essential-post.html",
+     "essential-post_key": "g5-statistics/essential-post-key.pdf",
+     "essential-post_key_html": "g5-statistics/essential-post-key.html",
+     "priority-pre": "g5-statistics/priority-pre.pdf",
+     "priority-pre_html": "g5-statistics/priority-pre.html",
+     "priority-pre_key": "g5-statistics/priority-pre-key.pdf",
+     "priority-pre_key_html": "g5-statistics/priority-pre-key.html",
+     "priority-post": "g5-statistics/priority-post.pdf",
+     "priority-post_html": "g5-statistics/priority-post.html",
+     "priority-post_key": "g5-statistics/priority-post-key.pdf",
+     "priority-post_key_html": "g5-statistics/priority-post-key.html",
+     "standard-pre": "g5-statistics/standard-pre.pdf",
+     "standard-pre_html": "g5-statistics/standard-pre.html",
+     "standard-pre_key": "g5-statistics/standard-pre-key.pdf",
+     "standard-pre_key_html": "g5-statistics/standard-pre-key.html",
+     "standard-post": "g5-statistics/standard-post.pdf",
+     "standard-post_html": "g5-statistics/standard-post.html",
+     "standard-post_key": "g5-statistics/standard-post-key.pdf",
+     "standard-post_key_html": "g5-statistics/standard-post-key.html"
+    },
+    "items_json": "g5-statistics/items.json",
+    "tracks": {
+     "essential": {
+      "lessons": [
+       "G5_The_mean",
+       "G5_Line_graphs"
+      ],
+      "pre": 4,
+      "post": 4,
+      "test_week": "W28"
+     },
+     "priority": {
+      "lessons": [
+       "G5_The_mean",
+       "G5_Line_graphs"
+      ],
+      "pre": 4,
+      "post": 4,
+      "test_week": "W28"
+     },
+     "standard": {
+      "lessons": [
+       "G5_Dual_bar_charts",
+       "G5_The_mean",
+       "G5_Line_graphs"
+      ],
+      "pre": 6,
+      "post": 6,
+      "test_week": "W28"
      }
     }
    },
@@ -613,21 +2464,34 @@
     "unit": "G5.NBT.1",
     "name": "Place Value",
     "files": {
-     "intervention": "g5-place-value/intervention.pdf",
-     "intervention_html": "g5-place-value/intervention.html",
-     "intervention_key": "g5-place-value/intervention-key.pdf",
-     "intervention_key_html": "g5-place-value/intervention-key.html",
-     "priority": "g5-place-value/priority.pdf",
-     "priority_html": "g5-place-value/priority.html",
-     "priority_key": "g5-place-value/priority-key.pdf",
-     "priority_key_html": "g5-place-value/priority-key.html",
-     "normal": "g5-place-value/normal.pdf",
-     "normal_html": "g5-place-value/normal.html",
-     "normal_key": "g5-place-value/normal-key.pdf",
-     "normal_key_html": "g5-place-value/normal-key.html"
+     "essential-pre": "g5-place-value/essential-pre.pdf",
+     "essential-pre_html": "g5-place-value/essential-pre.html",
+     "essential-pre_key": "g5-place-value/essential-pre-key.pdf",
+     "essential-pre_key_html": "g5-place-value/essential-pre-key.html",
+     "essential-post": "g5-place-value/essential-post.pdf",
+     "essential-post_html": "g5-place-value/essential-post.html",
+     "essential-post_key": "g5-place-value/essential-post-key.pdf",
+     "essential-post_key_html": "g5-place-value/essential-post-key.html",
+     "priority-pre": "g5-place-value/priority-pre.pdf",
+     "priority-pre_html": "g5-place-value/priority-pre.html",
+     "priority-pre_key": "g5-place-value/priority-pre-key.pdf",
+     "priority-pre_key_html": "g5-place-value/priority-pre-key.html",
+     "priority-post": "g5-place-value/priority-post.pdf",
+     "priority-post_html": "g5-place-value/priority-post.html",
+     "priority-post_key": "g5-place-value/priority-post-key.pdf",
+     "priority-post_key_html": "g5-place-value/priority-post-key.html",
+     "standard-pre": "g5-place-value/standard-pre.pdf",
+     "standard-pre_html": "g5-place-value/standard-pre.html",
+     "standard-pre_key": "g5-place-value/standard-pre-key.pdf",
+     "standard-pre_key_html": "g5-place-value/standard-pre-key.html",
+     "standard-post": "g5-place-value/standard-post.pdf",
+     "standard-post_html": "g5-place-value/standard-post.html",
+     "standard-post_key": "g5-place-value/standard-post-key.pdf",
+     "standard-post_key_html": "g5-place-value/standard-post-key.html"
     },
+    "items_json": "g5-place-value/items.json",
     "tracks": {
-     "intervention": {
+     "essential": {
       "lessons": [
        "G5_Numbers_to_1000000",
        "G5_Numbers_to_10000000",
@@ -637,7 +2501,8 @@
        "G5_Compare_and_order_any_integers",
        "G5_Round_any_integer"
       ],
-      "items": 14,
+      "pre": 7,
+      "post": 7,
       "test_week": "W03"
      },
      "priority": {
@@ -650,10 +2515,11 @@
        "G5_Compare_and_order_any_integers",
        "G5_Round_any_integer"
       ],
-      "items": 14,
+      "pre": 7,
+      "post": 7,
       "test_week": "W02"
      },
-     "normal": {
+     "standard": {
       "lessons": [
        "G5_Numbers_to_1000000",
        "G5_Numbers_to_10000000",
@@ -663,8 +2529,549 @@
        "G5_Compare_and_order_any_integers",
        "G5_Round_any_integer"
       ],
-      "items": 14,
+      "pre": 7,
+      "post": 7,
       "test_week": "W02"
+     }
+    }
+   },
+   {
+    "unit": "G5.NBT.2",
+    "name": "Four Operations",
+    "files": {
+     "essential-pre": "g5-four-operations/essential-pre.pdf",
+     "essential-pre_html": "g5-four-operations/essential-pre.html",
+     "essential-pre_key": "g5-four-operations/essential-pre-key.pdf",
+     "essential-pre_key_html": "g5-four-operations/essential-pre-key.html",
+     "essential-post": "g5-four-operations/essential-post.pdf",
+     "essential-post_html": "g5-four-operations/essential-post.html",
+     "essential-post_key": "g5-four-operations/essential-post-key.pdf",
+     "essential-post_key_html": "g5-four-operations/essential-post-key.html",
+     "priority-pre": "g5-four-operations/priority-pre.pdf",
+     "priority-pre_html": "g5-four-operations/priority-pre.html",
+     "priority-pre_key": "g5-four-operations/priority-pre-key.pdf",
+     "priority-pre_key_html": "g5-four-operations/priority-pre-key.html",
+     "priority-post": "g5-four-operations/priority-post.pdf",
+     "priority-post_html": "g5-four-operations/priority-post.html",
+     "priority-post_key": "g5-four-operations/priority-post-key.pdf",
+     "priority-post_key_html": "g5-four-operations/priority-post-key.html",
+     "standard-pre": "g5-four-operations/standard-pre.pdf",
+     "standard-pre_html": "g5-four-operations/standard-pre.html",
+     "standard-pre_key": "g5-four-operations/standard-pre-key.pdf",
+     "standard-pre_key_html": "g5-four-operations/standard-pre-key.html",
+     "standard-post": "g5-four-operations/standard-post.pdf",
+     "standard-post_html": "g5-four-operations/standard-post.html",
+     "standard-post_key": "g5-four-operations/standard-post-key.pdf",
+     "standard-post_key_html": "g5-four-operations/standard-post-key.html"
+    },
+    "items_json": "g5-four-operations/items.json",
+    "tracks": {
+     "essential": {
+      "lessons": [
+       "G5_Add_and_subtract_integers",
+       "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
+       "G5_Solve_problems_with_multiplication",
+       "G5_Short_division",
+       "G5_Introduction_to_long_division",
+       "G5_Long_division_with_remainders",
+       "G5_Solve_problems_with_division",
+       "G5_Multiply_by_10_100_and_1000",
+       "G5_Divide_by_10_100_and_1000",
+       "G5_Common_factors",
+       "G5_Common_multiples",
+       "G5_Primes_to_100",
+       "G5_Order_of_operations"
+      ],
+      "pre": 10,
+      "post": 10,
+      "test_week": "W11"
+     },
+     "priority": {
+      "lessons": [
+       "G5_Add_and_subtract_integers",
+       "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
+       "G5_Solve_problems_with_multiplication",
+       "G5_Short_division",
+       "G5_Division_using_factors",
+       "G5_Introduction_to_long_division",
+       "G5_Long_division_with_remainders",
+       "G5_Solve_problems_with_division",
+       "G5_Reason_from_known_facts",
+       "G5_Multiply_by_10_100_and_1000",
+       "G5_Divide_by_10_100_and_1000",
+       "G5_Common_factors",
+       "G5_Common_multiples",
+       "G5_Mental_calculations_and_estimation",
+       "G5_Rules_of_divisibility",
+       "G5_Primes_to_100",
+       "G5_Solve_multi_step_problems",
+       "G5_Order_of_operations"
+      ],
+      "pre": 10,
+      "post": 10,
+      "test_week": "W11"
+     },
+     "standard": {
+      "lessons": [
+       "G5_Add_and_subtract_integers",
+       "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
+       "G5_Solve_problems_with_multiplication",
+       "G5_Short_division",
+       "G5_Division_using_factors",
+       "G5_Introduction_to_long_division",
+       "G5_Long_division_with_remainders",
+       "G5_Solve_problems_with_division",
+       "G5_Reason_from_known_facts",
+       "G5_Multiply_by_10_100_and_1000",
+       "G5_Divide_by_10_100_and_1000",
+       "G5_Common_factors",
+       "G5_Common_multiples",
+       "G5_Mental_calculations_and_estimation",
+       "G5_Rules_of_divisibility",
+       "G5_Primes_to_100",
+       "G5_Solve_multi_step_problems",
+       "G5_Order_of_operations"
+      ],
+      "pre": 10,
+      "post": 10,
+      "test_week": "W11"
+     }
+    }
+   },
+   {
+    "unit": "G5.NBT.3",
+    "name": "Decimals",
+    "files": {
+     "essential-pre": "g5-decimals/essential-pre.pdf",
+     "essential-pre_html": "g5-decimals/essential-pre.html",
+     "essential-pre_key": "g5-decimals/essential-pre-key.pdf",
+     "essential-pre_key_html": "g5-decimals/essential-pre-key.html",
+     "essential-post": "g5-decimals/essential-post.pdf",
+     "essential-post_html": "g5-decimals/essential-post.html",
+     "essential-post_key": "g5-decimals/essential-post-key.pdf",
+     "essential-post_key_html": "g5-decimals/essential-post-key.html",
+     "priority-pre": "g5-decimals/priority-pre.pdf",
+     "priority-pre_html": "g5-decimals/priority-pre.html",
+     "priority-pre_key": "g5-decimals/priority-pre-key.pdf",
+     "priority-pre_key_html": "g5-decimals/priority-pre-key.html",
+     "priority-post": "g5-decimals/priority-post.pdf",
+     "priority-post_html": "g5-decimals/priority-post.html",
+     "priority-post_key": "g5-decimals/priority-post-key.pdf",
+     "priority-post_key_html": "g5-decimals/priority-post-key.html",
+     "standard-pre": "g5-decimals/standard-pre.pdf",
+     "standard-pre_html": "g5-decimals/standard-pre.html",
+     "standard-pre_key": "g5-decimals/standard-pre-key.pdf",
+     "standard-pre_key_html": "g5-decimals/standard-pre-key.html",
+     "standard-post": "g5-decimals/standard-post.pdf",
+     "standard-post_html": "g5-decimals/standard-post.html",
+     "standard-post_key": "g5-decimals/standard-post-key.pdf",
+     "standard-post_key_html": "g5-decimals/standard-post-key.html"
+    },
+    "items_json": "g5-decimals/items.json",
+    "tracks": {
+     "essential": {
+      "lessons": [
+       "G5_Place_value_within_1",
+       "G5_Place_value_integers_and_decimals",
+       "G5_Compare_digit_values",
+       "G5_Read_write_decimals_thousandths",
+       "G5_Add_and_subtract_decimals",
+       "G5_Multiply_by_10_100_and_1000",
+       "G5_Divide_by_10_100_and_1000",
+       "G5_Powers_of_10_with_exponents",
+       "G5_Multiply_decimals_by_integers",
+       "G5_Multiply_decimals_by_decimals",
+       "G5_Divide_decimals_by_integers",
+       "G5_Divide_by_a_decimal"
+      ],
+      "pre": 10,
+      "post": 10,
+      "test_week": "W09"
+     },
+     "priority": {
+      "lessons": [
+       "G5_Place_value_within_1",
+       "G5_Place_value_integers_and_decimals",
+       "G5_Compare_digit_values",
+       "G5_Read_write_decimals_thousandths",
+       "G5_Round_decimals",
+       "G5_Add_and_subtract_decimals",
+       "G5_Multiply_by_10_100_and_1000",
+       "G5_Divide_by_10_100_and_1000",
+       "G5_Powers_of_10_with_exponents",
+       "G5_Multiply_decimals_by_integers",
+       "G5_Multiply_decimals_by_decimals",
+       "G5_Divide_decimals_by_integers",
+       "G5_Divide_by_a_decimal",
+       "G5_Multiply_and_divide_decimals_in_context"
+      ],
+      "pre": 10,
+      "post": 10,
+      "test_week": "W09"
+     },
+     "standard": {
+      "lessons": [
+       "G5_Place_value_within_1",
+       "G5_Place_value_integers_and_decimals",
+       "G5_Compare_digit_values",
+       "G5_Read_write_decimals_thousandths",
+       "G5_Round_decimals",
+       "G5_Add_and_subtract_decimals",
+       "G5_Multiply_by_10_100_and_1000",
+       "G5_Divide_by_10_100_and_1000",
+       "G5_Powers_of_10_with_exponents",
+       "G5_Multiply_decimals_by_integers",
+       "G5_Multiply_decimals_by_decimals",
+       "G5_Divide_decimals_by_integers",
+       "G5_Divide_by_a_decimal",
+       "G5_Multiply_and_divide_decimals_in_context"
+      ],
+      "pre": 10,
+      "post": 10,
+      "test_week": "W09"
+     }
+    }
+   },
+   {
+    "unit": "G5.NF.1",
+    "name": "Fractions A",
+    "files": {
+     "essential-pre": "g5-fractions-a/essential-pre.pdf",
+     "essential-pre_html": "g5-fractions-a/essential-pre.html",
+     "essential-pre_key": "g5-fractions-a/essential-pre-key.pdf",
+     "essential-pre_key_html": "g5-fractions-a/essential-pre-key.html",
+     "essential-post": "g5-fractions-a/essential-post.pdf",
+     "essential-post_html": "g5-fractions-a/essential-post.html",
+     "essential-post_key": "g5-fractions-a/essential-post-key.pdf",
+     "essential-post_key_html": "g5-fractions-a/essential-post-key.html",
+     "priority-pre": "g5-fractions-a/priority-pre.pdf",
+     "priority-pre_html": "g5-fractions-a/priority-pre.html",
+     "priority-pre_key": "g5-fractions-a/priority-pre-key.pdf",
+     "priority-pre_key_html": "g5-fractions-a/priority-pre-key.html",
+     "priority-post": "g5-fractions-a/priority-post.pdf",
+     "priority-post_html": "g5-fractions-a/priority-post.html",
+     "priority-post_key": "g5-fractions-a/priority-post-key.pdf",
+     "priority-post_key_html": "g5-fractions-a/priority-post-key.html",
+     "standard-pre": "g5-fractions-a/standard-pre.pdf",
+     "standard-pre_html": "g5-fractions-a/standard-pre.html",
+     "standard-pre_key": "g5-fractions-a/standard-pre-key.pdf",
+     "standard-pre_key_html": "g5-fractions-a/standard-pre-key.html",
+     "standard-post": "g5-fractions-a/standard-post.pdf",
+     "standard-post_html": "g5-fractions-a/standard-post.html",
+     "standard-post_key": "g5-fractions-a/standard-post-key.pdf",
+     "standard-post_key_html": "g5-fractions-a/standard-post-key.html"
+    },
+    "items_json": "g5-fractions-a/items.json",
+    "tracks": {
+     "essential": {
+      "lessons": [
+       "G5_Equivalent_fractions_and_simplifying",
+       "G5_Equivalent_fractions_on_a_number_line",
+       "G5_Compare_and_order_denominator",
+       "G5_Add_and_subtract_simple_fractions",
+       "G5_Add_and_subtract_any_two_fractions",
+       "G5_Add_mixed_numbers",
+       "G5_Subtract_mixed_numbers"
+      ],
+      "pre": 7,
+      "post": 7,
+      "test_week": "W16"
+     },
+     "priority": {
+      "lessons": [
+       "G5_Equivalent_fractions_and_simplifying",
+       "G5_Equivalent_fractions_on_a_number_line",
+       "G5_Compare_and_order_denominator",
+       "G5_Compare_and_order_numerator",
+       "G5_Add_and_subtract_simple_fractions",
+       "G5_Add_and_subtract_any_two_fractions",
+       "G5_Add_mixed_numbers",
+       "G5_Subtract_mixed_numbers"
+      ],
+      "pre": 8,
+      "post": 8,
+      "test_week": "W16"
+     },
+     "standard": {
+      "lessons": [
+       "G5_Equivalent_fractions_and_simplifying",
+       "G5_Equivalent_fractions_on_a_number_line",
+       "G5_Compare_and_order_denominator",
+       "G5_Compare_and_order_numerator",
+       "G5_Add_and_subtract_simple_fractions",
+       "G5_Add_and_subtract_any_two_fractions",
+       "G5_Add_mixed_numbers",
+       "G5_Subtract_mixed_numbers",
+       "G5_Multi_step_problems"
+      ],
+      "pre": 9,
+      "post": 9,
+      "test_week": "W16"
+     }
+    }
+   },
+   {
+    "unit": "G5.NF.2",
+    "name": "Fractions B",
+    "files": {
+     "essential-pre": "g5-fractions-b/essential-pre.pdf",
+     "essential-pre_html": "g5-fractions-b/essential-pre.html",
+     "essential-pre_key": "g5-fractions-b/essential-pre-key.pdf",
+     "essential-pre_key_html": "g5-fractions-b/essential-pre-key.html",
+     "essential-post": "g5-fractions-b/essential-post.pdf",
+     "essential-post_html": "g5-fractions-b/essential-post.html",
+     "essential-post_key": "g5-fractions-b/essential-post-key.pdf",
+     "essential-post_key_html": "g5-fractions-b/essential-post-key.html",
+     "priority-pre": "g5-fractions-b/priority-pre.pdf",
+     "priority-pre_html": "g5-fractions-b/priority-pre.html",
+     "priority-pre_key": "g5-fractions-b/priority-pre-key.pdf",
+     "priority-pre_key_html": "g5-fractions-b/priority-pre-key.html",
+     "priority-post": "g5-fractions-b/priority-post.pdf",
+     "priority-post_html": "g5-fractions-b/priority-post.html",
+     "priority-post_key": "g5-fractions-b/priority-post-key.pdf",
+     "priority-post_key_html": "g5-fractions-b/priority-post-key.html",
+     "standard-pre": "g5-fractions-b/standard-pre.pdf",
+     "standard-pre_html": "g5-fractions-b/standard-pre.html",
+     "standard-pre_key": "g5-fractions-b/standard-pre-key.pdf",
+     "standard-pre_key_html": "g5-fractions-b/standard-pre-key.html",
+     "standard-post": "g5-fractions-b/standard-post.pdf",
+     "standard-post_html": "g5-fractions-b/standard-post.html",
+     "standard-post_key": "g5-fractions-b/standard-post-key.pdf",
+     "standard-post_key_html": "g5-fractions-b/standard-post-key.html"
+    },
+    "items_json": "g5-fractions-b/items.json",
+    "tracks": {
+     "essential": {
+      "lessons": [
+       "G5_Multiply_fractions_by_integers",
+       "G5_Multiply_fractions_by_fractions",
+       "G5_Multiplication_as_scaling",
+       "G5_Area_rectangle_fractional_sides",
+       "G5_Divide_a_fraction_by_an_integer",
+       "G5_Fraction_of_an_amount",
+       "G5_Fraction_of_an_amount_find_the_whole",
+       "G5_Divide_whole_by_unit_fraction"
+      ],
+      "pre": 8,
+      "post": 8,
+      "test_week": "W18"
+     },
+     "priority": {
+      "lessons": [
+       "G5_Multiply_fractions_by_integers",
+       "G5_Multiply_fractions_by_fractions",
+       "G5_Multiplication_as_scaling",
+       "G5_Area_rectangle_fractional_sides",
+       "G5_Divide_a_fraction_by_an_integer",
+       "G5_Divide_any_fraction_by_an_integer",
+       "G5_Mixed_questions_with_fractions",
+       "G5_Fraction_of_an_amount",
+       "G5_Fraction_of_an_amount_find_the_whole",
+       "G5_Divide_whole_by_unit_fraction"
+      ],
+      "pre": 10,
+      "post": 10,
+      "test_week": "W19"
+     },
+     "standard": {
+      "lessons": [
+       "G5_Multiply_fractions_by_integers",
+       "G5_Multiply_fractions_by_fractions",
+       "G5_Multiplication_as_scaling",
+       "G5_Area_rectangle_fractional_sides",
+       "G5_Divide_a_fraction_by_an_integer",
+       "G5_Divide_any_fraction_by_an_integer",
+       "G5_Mixed_questions_with_fractions",
+       "G5_Fraction_of_an_amount",
+       "G5_Fraction_of_an_amount_find_the_whole",
+       "G5_Divide_whole_by_unit_fraction"
+      ],
+      "pre": 10,
+      "post": 10,
+      "test_week": "W18"
+     }
+    }
+   },
+   {
+    "unit": "G5.NF.3",
+    "name": "Fractions and Decimals",
+    "files": {
+     "essential-pre": "g5-fractions-and-decimals/essential-pre.pdf",
+     "essential-pre_html": "g5-fractions-and-decimals/essential-pre.html",
+     "essential-pre_key": "g5-fractions-and-decimals/essential-pre-key.pdf",
+     "essential-pre_key_html": "g5-fractions-and-decimals/essential-pre-key.html",
+     "essential-post": "g5-fractions-and-decimals/essential-post.pdf",
+     "essential-post_html": "g5-fractions-and-decimals/essential-post.html",
+     "essential-post_key": "g5-fractions-and-decimals/essential-post-key.pdf",
+     "essential-post_key_html": "g5-fractions-and-decimals/essential-post-key.html",
+     "priority-pre": "g5-fractions-and-decimals/priority-pre.pdf",
+     "priority-pre_html": "g5-fractions-and-decimals/priority-pre.html",
+     "priority-pre_key": "g5-fractions-and-decimals/priority-pre-key.pdf",
+     "priority-pre_key_html": "g5-fractions-and-decimals/priority-pre-key.html",
+     "priority-post": "g5-fractions-and-decimals/priority-post.pdf",
+     "priority-post_html": "g5-fractions-and-decimals/priority-post.html",
+     "priority-post_key": "g5-fractions-and-decimals/priority-post-key.pdf",
+     "priority-post_key_html": "g5-fractions-and-decimals/priority-post-key.html",
+     "standard-pre": "g5-fractions-and-decimals/standard-pre.pdf",
+     "standard-pre_html": "g5-fractions-and-decimals/standard-pre.html",
+     "standard-pre_key": "g5-fractions-and-decimals/standard-pre-key.pdf",
+     "standard-pre_key_html": "g5-fractions-and-decimals/standard-pre-key.html",
+     "standard-post": "g5-fractions-and-decimals/standard-post.pdf",
+     "standard-post_html": "g5-fractions-and-decimals/standard-post.html",
+     "standard-post_key": "g5-fractions-and-decimals/standard-post-key.pdf",
+     "standard-post_key_html": "g5-fractions-and-decimals/standard-post-key.html"
+    },
+    "items_json": "g5-fractions-and-decimals/items.json",
+    "tracks": {
+     "essential": {
+      "lessons": [
+       "G5_Decimal_and_fraction_equivalents",
+       "G5_Fractions_as_division"
+      ],
+      "pre": 6,
+      "post": 6,
+      "test_week": "W19"
+     },
+     "priority": {
+      "lessons": [
+       "G5_Decimal_and_fraction_equivalents",
+       "G5_Fractions_as_division"
+      ],
+      "pre": 6,
+      "post": 6,
+      "test_week": "W19"
+     },
+     "standard": {
+      "lessons": [
+       "G5_Decimal_and_fraction_equivalents",
+       "G5_Fractions_as_division"
+      ],
+      "pre": 6,
+      "post": 6,
+      "test_week": "W19"
+     }
+    }
+   },
+   {
+    "unit": "G5.OA.1",
+    "name": "Ratio",
+    "files": {
+     "standard-pre": "g5-ratio/standard-pre.pdf",
+     "standard-pre_html": "g5-ratio/standard-pre.html",
+     "standard-pre_key": "g5-ratio/standard-pre-key.pdf",
+     "standard-pre_key_html": "g5-ratio/standard-pre-key.html",
+     "standard-post": "g5-ratio/standard-post.pdf",
+     "standard-post_html": "g5-ratio/standard-post.html",
+     "standard-post_key": "g5-ratio/standard-post-key.pdf",
+     "standard-post_key_html": "g5-ratio/standard-post-key.html"
+    },
+    "items_json": "g5-ratio/items.json",
+    "tracks": {
+     "standard": {
+      "lessons": [
+       "G5_Add_or_multiply"
+      ],
+      "pre": 3,
+      "post": 3,
+      "test_week": "W18"
+     }
+    }
+   },
+   {
+    "unit": "G5.OA.2",
+    "name": "Algebra",
+    "files": {
+     "essential-pre": "g5-algebra/essential-pre.pdf",
+     "essential-pre_html": "g5-algebra/essential-pre.html",
+     "essential-pre_key": "g5-algebra/essential-pre-key.pdf",
+     "essential-pre_key_html": "g5-algebra/essential-pre-key.html",
+     "essential-post": "g5-algebra/essential-post.pdf",
+     "essential-post_html": "g5-algebra/essential-post.html",
+     "essential-post_key": "g5-algebra/essential-post-key.pdf",
+     "essential-post_key_html": "g5-algebra/essential-post-key.html",
+     "priority-pre": "g5-algebra/priority-pre.pdf",
+     "priority-pre_html": "g5-algebra/priority-pre.html",
+     "priority-pre_key": "g5-algebra/priority-pre-key.pdf",
+     "priority-pre_key_html": "g5-algebra/priority-pre-key.html",
+     "priority-post": "g5-algebra/priority-post.pdf",
+     "priority-post_html": "g5-algebra/priority-post.html",
+     "priority-post_key": "g5-algebra/priority-post-key.pdf",
+     "priority-post_key_html": "g5-algebra/priority-post-key.html",
+     "standard-pre": "g5-algebra/standard-pre.pdf",
+     "standard-pre_html": "g5-algebra/standard-pre.html",
+     "standard-pre_key": "g5-algebra/standard-pre-key.pdf",
+     "standard-pre_key_html": "g5-algebra/standard-pre-key.html",
+     "standard-post": "g5-algebra/standard-post.pdf",
+     "standard-post_html": "g5-algebra/standard-post.html",
+     "standard-post_key": "g5-algebra/standard-post-key.pdf",
+     "standard-post_key_html": "g5-algebra/standard-post-key.html"
+    },
+    "items_json": "g5-algebra/items.json",
+    "tracks": {
+     "essential": {
+      "lessons": [
+       "G5_Evaluate_expressions_with_brackets",
+       "G5_Write_and_interpret_numerical_expressions",
+       "G5_1_step_function_machines",
+       "G5_Generate_two_sequences",
+       "G5_Form_ordered_pairs"
+      ],
+      "pre": 10,
+      "post": 10,
+      "test_week": "W13"
+     },
+     "priority": {
+      "lessons": [
+       "G5_Evaluate_expressions_with_brackets",
+       "G5_Write_and_interpret_numerical_expressions",
+       "G5_1_step_function_machines",
+       "G5_Generate_two_sequences",
+       "G5_Form_ordered_pairs"
+      ],
+      "pre": 10,
+      "post": 10,
+      "test_week": "W13"
+     },
+     "standard": {
+      "lessons": [
+       "G5_Evaluate_expressions_with_brackets",
+       "G5_Write_and_interpret_numerical_expressions",
+       "G5_1_step_function_machines",
+       "G5_2_step_function_machines",
+       "G5_Generate_two_sequences",
+       "G5_Form_ordered_pairs"
+      ],
+      "pre": 6,
+      "post": 6,
+      "test_week": "W13"
+     }
+    }
+   },
+   {
+    "unit": "G5.OA.3",
+    "name": "Projects & Taskmaster",
+    "files": {
+     "standard-pre": "g5-projects-taskmaster/standard-pre.pdf",
+     "standard-pre_html": "g5-projects-taskmaster/standard-pre.html",
+     "standard-pre_key": "g5-projects-taskmaster/standard-pre-key.pdf",
+     "standard-pre_key_html": "g5-projects-taskmaster/standard-pre-key.html",
+     "standard-post": "g5-projects-taskmaster/standard-post.pdf",
+     "standard-post_html": "g5-projects-taskmaster/standard-post.html",
+     "standard-post_key": "g5-projects-taskmaster/standard-post-key.pdf",
+     "standard-post_key_html": "g5-projects-taskmaster/standard-post-key.html"
+    },
+    "items_json": "g5-projects-taskmaster/items.json",
+    "tracks": {
+     "standard": {
+      "lessons": [
+       "G5_Consolidation_of_arithmetic",
+       "G5_Problem_solving_across_strands",
+       "G5_Endofyear_investigation_projects",
+       "G5_Reasoning_tasks"
+      ],
+      "pre": 8,
+      "post": 8,
+      "test_week": "W38"
      }
     }
    }

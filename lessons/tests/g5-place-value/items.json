@@ -1,0 +1,1200 @@
+{
+ "unit": "G5.NBT.1",
+ "name": "Place Value",
+ "grade": "G5",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "essential": {
+   "name": "Essential pacing",
+   "test_week": "W03",
+   "lessons": [
+    "G5_Numbers_to_1000000",
+    "G5_Numbers_to_10000000",
+    "G5_Read_and_write_numbers_to_10000000",
+    "G5_Powers_of_10",
+    "G5_Number_line_to_10000000",
+    "G5_Compare_and_order_any_integers",
+    "G5_Round_any_integer"
+   ],
+   "pre": {
+    "paper": "essential-pre.pdf",
+    "key": "essential-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_NBT_1_L01a",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G5_Numbers_to_1000000",
+      "week": "W01",
+      "prompt": "Write the number.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "905,162",
+      "accept": [
+       "905,162",
+       "905162"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G5_NBT_1_L02a",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G5_Numbers_to_10000000",
+      "week": "W01",
+      "prompt": "Write the number.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "4,206,318",
+      "accept": [
+       "4,206,318",
+       "4206318"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Point to the picture."
+     },
+     {
+      "n": 3,
+      "id": "G5_NBT_1_L03a",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G5_Read_and_write_numbers_to_10000000",
+      "week": "W01",
+      "prompt": "Write the number: two million, forty thousand, nine.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "2,040,009",
+      "accept": [
+       "2,040,009",
+       "2040009"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number: two million, forty thousand, nine.\""
+     },
+     {
+      "n": 4,
+      "id": "G5_NBT_1_L04a",
+      "ccss": "5.NBT.A.2",
+      "lesson": "G5_Powers_of_10",
+      "week": "W02",
+      "prompt": "Fill in.",
+      "stem": "36 × 100 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "3,600",
+      "accept": [
+       "3,600",
+       "3600"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"36 times 100 equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G5_NBT_1_L05a",
+      "ccss": "5.NBT.A.1",
+      "lesson": "G5_Number_line_to_10000000",
+      "week": "W02",
+      "prompt": "Write the number at the arrow.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "6,000,000",
+      "accept": [
+       "6,000,000",
+       "6000000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture."
+     },
+     {
+      "n": 6,
+      "id": "G5_NBT_1_L06a",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G5_Compare_and_order_any_integers",
+      "week": "W02",
+      "prompt": "Write <, > or =.",
+      "stem": "4,605,210 ___ 4,650,210",
+      "choices": [],
+      "picture": false,
+      "kind": "text",
+      "answer": "<",
+      "accept": [
+       "<"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Read: \"4,605,210 blank 4,650,210\""
+     },
+     {
+      "n": 7,
+      "id": "G5_NBT_1_L07a",
+      "ccss": "4.NBT.A.3",
+      "lesson": "G5_Round_any_integer",
+      "week": "W03",
+      "prompt": "Round 3,428,614 to the nearest 100,000.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "3,400,000",
+      "accept": [
+       "3,400,000",
+       "3400000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 3,428,614 to the nearest 100,000.\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "essential-post.pdf",
+    "key": "essential-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_NBT_1_L01b",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G5_Numbers_to_1000000",
+      "week": "W01",
+      "prompt": "Write the number.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "640,073",
+      "accept": [
+       "640,073",
+       "640073"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G5_NBT_1_L02b",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G5_Numbers_to_10000000",
+      "week": "W01",
+      "prompt": "Write the number.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "7,051,432",
+      "accept": [
+       "7,051,432",
+       "7051432"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Point to the picture."
+     },
+     {
+      "n": 3,
+      "id": "G5_NBT_1_L03b",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G5_Read_and_write_numbers_to_10000000",
+      "week": "W01",
+      "prompt": "Write the number: five million, sixty thousand, three.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "5,060,003",
+      "accept": [
+       "5,060,003",
+       "5060003"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number: five million, sixty thousand, three.\""
+     },
+     {
+      "n": 4,
+      "id": "G5_NBT_1_L04b",
+      "ccss": "5.NBT.A.2",
+      "lesson": "G5_Powers_of_10",
+      "week": "W02",
+      "prompt": "Fill in.",
+      "stem": "54 × 100 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "5,400",
+      "accept": [
+       "5,400",
+       "5400"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"54 times 100 equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G5_NBT_1_L05b",
+      "ccss": "5.NBT.A.1",
+      "lesson": "G5_Number_line_to_10000000",
+      "week": "W02",
+      "prompt": "Write the number at the arrow.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "3,000,000",
+      "accept": [
+       "3,000,000",
+       "3000000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture."
+     },
+     {
+      "n": 6,
+      "id": "G5_NBT_1_L06b",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G5_Compare_and_order_any_integers",
+      "week": "W02",
+      "prompt": "Write <, > or =.",
+      "stem": "7,380,145 ___ 7,308,145",
+      "choices": [],
+      "picture": false,
+      "kind": "text",
+      "answer": ">",
+      "accept": [
+       ">"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Read: \"7,380,145 blank 7,308,145\""
+     },
+     {
+      "n": 7,
+      "id": "G5_NBT_1_L07b",
+      "ccss": "4.NBT.A.3",
+      "lesson": "G5_Round_any_integer",
+      "week": "W03",
+      "prompt": "Round 6,271,940 to the nearest 100,000.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6,300,000",
+      "accept": [
+       "6,300,000",
+       "6300000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 6,271,940 to the nearest 100,000.\""
+     }
+    ]
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "test_week": "W02",
+   "lessons": [
+    "G5_Numbers_to_1000000",
+    "G5_Numbers_to_10000000",
+    "G5_Read_and_write_numbers_to_10000000",
+    "G5_Powers_of_10",
+    "G5_Number_line_to_10000000",
+    "G5_Compare_and_order_any_integers",
+    "G5_Round_any_integer"
+   ],
+   "pre": {
+    "paper": "priority-pre.pdf",
+    "key": "priority-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_NBT_1_L01a",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G5_Numbers_to_1000000",
+      "week": "W01",
+      "prompt": "Write the number.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "905,162",
+      "accept": [
+       "905,162",
+       "905162"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G5_NBT_1_L02a",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G5_Numbers_to_10000000",
+      "week": "W01",
+      "prompt": "Write the number.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "4,206,318",
+      "accept": [
+       "4,206,318",
+       "4206318"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Point to the picture."
+     },
+     {
+      "n": 3,
+      "id": "G5_NBT_1_L03a",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G5_Read_and_write_numbers_to_10000000",
+      "week": "W01",
+      "prompt": "Write the number: two million, forty thousand, nine.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "2,040,009",
+      "accept": [
+       "2,040,009",
+       "2040009"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number: two million, forty thousand, nine.\""
+     },
+     {
+      "n": 4,
+      "id": "G5_NBT_1_L04a",
+      "ccss": "5.NBT.A.2",
+      "lesson": "G5_Powers_of_10",
+      "week": "W01",
+      "prompt": "Fill in.",
+      "stem": "36 × 100 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "3,600",
+      "accept": [
+       "3,600",
+       "3600"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"36 times 100 equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G5_NBT_1_L05a",
+      "ccss": "5.NBT.A.1",
+      "lesson": "G5_Number_line_to_10000000",
+      "week": "W02",
+      "prompt": "Write the number at the arrow.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "6,000,000",
+      "accept": [
+       "6,000,000",
+       "6000000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture."
+     },
+     {
+      "n": 6,
+      "id": "G5_NBT_1_L06a",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G5_Compare_and_order_any_integers",
+      "week": "W02",
+      "prompt": "Write <, > or =.",
+      "stem": "4,605,210 ___ 4,650,210",
+      "choices": [],
+      "picture": false,
+      "kind": "text",
+      "answer": "<",
+      "accept": [
+       "<"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Read: \"4,605,210 blank 4,650,210\""
+     },
+     {
+      "n": 7,
+      "id": "G5_NBT_1_L07a",
+      "ccss": "4.NBT.A.3",
+      "lesson": "G5_Round_any_integer",
+      "week": "W02",
+      "prompt": "Round 3,428,614 to the nearest 100,000.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "3,400,000",
+      "accept": [
+       "3,400,000",
+       "3400000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 3,428,614 to the nearest 100,000.\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "priority-post.pdf",
+    "key": "priority-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_NBT_1_L01b",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G5_Numbers_to_1000000",
+      "week": "W01",
+      "prompt": "Write the number.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "640,073",
+      "accept": [
+       "640,073",
+       "640073"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G5_NBT_1_L02b",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G5_Numbers_to_10000000",
+      "week": "W01",
+      "prompt": "Write the number.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "7,051,432",
+      "accept": [
+       "7,051,432",
+       "7051432"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Point to the picture."
+     },
+     {
+      "n": 3,
+      "id": "G5_NBT_1_L03b",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G5_Read_and_write_numbers_to_10000000",
+      "week": "W01",
+      "prompt": "Write the number: five million, sixty thousand, three.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "5,060,003",
+      "accept": [
+       "5,060,003",
+       "5060003"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number: five million, sixty thousand, three.\""
+     },
+     {
+      "n": 4,
+      "id": "G5_NBT_1_L04b",
+      "ccss": "5.NBT.A.2",
+      "lesson": "G5_Powers_of_10",
+      "week": "W01",
+      "prompt": "Fill in.",
+      "stem": "54 × 100 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "5,400",
+      "accept": [
+       "5,400",
+       "5400"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"54 times 100 equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G5_NBT_1_L05b",
+      "ccss": "5.NBT.A.1",
+      "lesson": "G5_Number_line_to_10000000",
+      "week": "W02",
+      "prompt": "Write the number at the arrow.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "3,000,000",
+      "accept": [
+       "3,000,000",
+       "3000000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture."
+     },
+     {
+      "n": 6,
+      "id": "G5_NBT_1_L06b",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G5_Compare_and_order_any_integers",
+      "week": "W02",
+      "prompt": "Write <, > or =.",
+      "stem": "7,380,145 ___ 7,308,145",
+      "choices": [],
+      "picture": false,
+      "kind": "text",
+      "answer": ">",
+      "accept": [
+       ">"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Read: \"7,380,145 blank 7,308,145\""
+     },
+     {
+      "n": 7,
+      "id": "G5_NBT_1_L07b",
+      "ccss": "4.NBT.A.3",
+      "lesson": "G5_Round_any_integer",
+      "week": "W02",
+      "prompt": "Round 6,271,940 to the nearest 100,000.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6,300,000",
+      "accept": [
+       "6,300,000",
+       "6300000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 6,271,940 to the nearest 100,000.\""
+     }
+    ]
+   }
+  },
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W02",
+   "lessons": [
+    "G5_Numbers_to_1000000",
+    "G5_Numbers_to_10000000",
+    "G5_Read_and_write_numbers_to_10000000",
+    "G5_Powers_of_10",
+    "G5_Number_line_to_10000000",
+    "G5_Compare_and_order_any_integers",
+    "G5_Round_any_integer"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_NBT_1_L01a",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G5_Numbers_to_1000000",
+      "week": "W01",
+      "prompt": "Write the number.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "905,162",
+      "accept": [
+       "905,162",
+       "905162"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G5_NBT_1_L02a",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G5_Numbers_to_10000000",
+      "week": "W01",
+      "prompt": "Write the number.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "4,206,318",
+      "accept": [
+       "4,206,318",
+       "4206318"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Point to the picture."
+     },
+     {
+      "n": 3,
+      "id": "G5_NBT_1_L03a",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G5_Read_and_write_numbers_to_10000000",
+      "week": "W01",
+      "prompt": "Write the number: two million, forty thousand, nine.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "2,040,009",
+      "accept": [
+       "2,040,009",
+       "2040009"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number: two million, forty thousand, nine.\""
+     },
+     {
+      "n": 4,
+      "id": "G5_NBT_1_L04a",
+      "ccss": "5.NBT.A.2",
+      "lesson": "G5_Powers_of_10",
+      "week": "W01",
+      "prompt": "Fill in.",
+      "stem": "36 × 100 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "3,600",
+      "accept": [
+       "3,600",
+       "3600"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"36 times 100 equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G5_NBT_1_L05a",
+      "ccss": "5.NBT.A.1",
+      "lesson": "G5_Number_line_to_10000000",
+      "week": "W02",
+      "prompt": "Write the number at the arrow.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "6,000,000",
+      "accept": [
+       "6,000,000",
+       "6000000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture."
+     },
+     {
+      "n": 6,
+      "id": "G5_NBT_1_L06a",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G5_Compare_and_order_any_integers",
+      "week": "W02",
+      "prompt": "Write <, > or =.",
+      "stem": "4,605,210 ___ 4,650,210",
+      "choices": [],
+      "picture": false,
+      "kind": "text",
+      "answer": "<",
+      "accept": [
+       "<"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Read: \"4,605,210 blank 4,650,210\""
+     },
+     {
+      "n": 7,
+      "id": "G5_NBT_1_L07a",
+      "ccss": "4.NBT.A.3",
+      "lesson": "G5_Round_any_integer",
+      "week": "W02",
+      "prompt": "Round 3,428,614 to the nearest 100,000.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "3,400,000",
+      "accept": [
+       "3,400,000",
+       "3400000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 3,428,614 to the nearest 100,000.\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_NBT_1_L01b",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G5_Numbers_to_1000000",
+      "week": "W01",
+      "prompt": "Write the number.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "640,073",
+      "accept": [
+       "640,073",
+       "640073"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G5_NBT_1_L02b",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G5_Numbers_to_10000000",
+      "week": "W01",
+      "prompt": "Write the number.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "7,051,432",
+      "accept": [
+       "7,051,432",
+       "7051432"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Point to the picture."
+     },
+     {
+      "n": 3,
+      "id": "G5_NBT_1_L03b",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G5_Read_and_write_numbers_to_10000000",
+      "week": "W01",
+      "prompt": "Write the number: five million, sixty thousand, three.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "5,060,003",
+      "accept": [
+       "5,060,003",
+       "5060003"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number: five million, sixty thousand, three.\""
+     },
+     {
+      "n": 4,
+      "id": "G5_NBT_1_L04b",
+      "ccss": "5.NBT.A.2",
+      "lesson": "G5_Powers_of_10",
+      "week": "W01",
+      "prompt": "Fill in.",
+      "stem": "54 × 100 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "5,400",
+      "accept": [
+       "5,400",
+       "5400"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"54 times 100 equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G5_NBT_1_L05b",
+      "ccss": "5.NBT.A.1",
+      "lesson": "G5_Number_line_to_10000000",
+      "week": "W02",
+      "prompt": "Write the number at the arrow.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "3,000,000",
+      "accept": [
+       "3,000,000",
+       "3000000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture."
+     },
+     {
+      "n": 6,
+      "id": "G5_NBT_1_L06b",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G5_Compare_and_order_any_integers",
+      "week": "W02",
+      "prompt": "Write <, > or =.",
+      "stem": "7,380,145 ___ 7,308,145",
+      "choices": [],
+      "picture": false,
+      "kind": "text",
+      "answer": ">",
+      "accept": [
+       ">"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Read: \"7,380,145 blank 7,308,145\""
+     },
+     {
+      "n": 7,
+      "id": "G5_NBT_1_L07b",
+      "ccss": "4.NBT.A.3",
+      "lesson": "G5_Round_any_integer",
+      "week": "W02",
+      "prompt": "Round 6,271,940 to the nearest 100,000.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6,300,000",
+      "accept": [
+       "6,300,000",
+       "6300000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 6,271,940 to the nearest 100,000.\""
+     }
+    ]
+   }
+  }
+ }
+}

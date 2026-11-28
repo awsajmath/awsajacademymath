@@ -1,0 +1,2140 @@
+{
+ "unit": "G5.NBT.2",
+ "name": "Four Operations",
+ "grade": "G5",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "essential": {
+   "name": "Essential pacing",
+   "test_week": "W11",
+   "lessons": [
+    "G5_Add_and_subtract_integers",
+    "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
+    "G5_Solve_problems_with_multiplication",
+    "G5_Short_division",
+    "G5_Introduction_to_long_division",
+    "G5_Long_division_with_remainders",
+    "G5_Solve_problems_with_division",
+    "G5_Multiply_by_10_100_and_1000",
+    "G5_Divide_by_10_100_and_1000",
+    "G5_Common_factors",
+    "G5_Common_multiples",
+    "G5_Primes_to_100",
+    "G5_Order_of_operations"
+   ],
+   "pre": {
+    "paper": "essential-pre.pdf",
+    "key": "essential-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_NBT_2_L01a",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G5_Add_and_subtract_integers",
+      "week": "W03",
+      "prompt": "Add.",
+      "stem": "7,256 + 4,879 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "12,135",
+      "accept": [
+       "12,135",
+       "12135"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add.\" Read: \"7,256 plus 4,879 equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G5_NBT_2_L02a",
+      "ccss": "5.NBT.B.5",
+      "lesson": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
+      "week": "W03",
+      "prompt": "Multiply.",
+      "stem": "3,124 × 32 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "99,968",
+      "accept": [
+       "99,968",
+       "99968"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"3,124 times 32 equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G5_NBT_2_L03a",
+      "ccss": "5.NBT.B.5",
+      "lesson": "G5_Solve_problems_with_multiplication",
+      "week": "W04",
+      "prompt": "Find 46 × 5. Multiply by 10, then halve.",
+      "stem": "46 × 10 = ___ 460 ÷ 2 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "460, 230",
+      "accept": [
+       "460, 230",
+       "460 230"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "460",
+        "kind": "number",
+        "accept": [
+         "460"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "230",
+        "kind": "number",
+        "accept": [
+         "230"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Find 46 times 5. Multiply by 10, then halve.\" Read: \"46 times 10 equals blank 460 divided by 2 equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G5_NBT_2_L04a",
+      "ccss": "5.NBT.B.6",
+      "lesson": "G5_Short_division",
+      "week": "W04",
+      "prompt": "Divide.",
+      "stem": "9,636 ÷ 3 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "3,212",
+      "accept": [
+       "3,212",
+       "3212"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"9,636 divided by 3 equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G5_NBT_2_L06a",
+      "ccss": "5.NBT.B.6",
+      "lesson": "G5_Introduction_to_long_division",
+      "week": "W04",
+      "prompt": "Divide.",
+      "stem": "312 ÷ 12 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "26",
+      "accept": [
+       "26"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"312 divided by 12 equals blank\""
+     },
+     {
+      "n": 6,
+      "id": "G5_NBT_2_L07a",
+      "ccss": "5.NBT.B.6",
+      "lesson": "G5_Long_division_with_remainders",
+      "week": "W05",
+      "prompt": "Divide. Write the remainder.",
+      "stem": "850 ÷ 14 = ___ r ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "60, 10",
+      "accept": [
+       "60, 10",
+       "60 10",
+       "60 r 10",
+       "60r10",
+       "60 remainder 10"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "60",
+        "kind": "number",
+        "accept": [
+         "60"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "10",
+        "kind": "number",
+        "accept": [
+         "10"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Divide. Write the remainder.\" Read: \"850 divided by 14 equals blank r blank\""
+     },
+     {
+      "n": 7,
+      "id": "G5_NBT_2_L08a",
+      "ccss": "5.NBT.B.6",
+      "lesson": "G5_Solve_problems_with_division",
+      "week": "W05",
+      "prompt": "Use 900 ÷ 6 and 54 ÷ 6. Divide.",
+      "stem": "954 ÷ 6 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "159",
+      "accept": [
+       "159"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Use 900 divided by 6 and 54 divided by 6. Divide.\" Read: \"954 divided by 6 equals blank\""
+     },
+     {
+      "n": 8,
+      "id": "G5_NBT_2_L10a",
+      "ccss": "5.NBT.A.2",
+      "lesson": "G5_Multiply_by_10_100_and_1000",
+      "week": "W07",
+      "prompt": "Multiply.",
+      "stem": "4.6 × 100 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "460",
+      "accept": [
+       "460"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"4.6 times 100 equals blank\""
+     },
+     {
+      "n": 9,
+      "id": "G5_NBT_2_L12a",
+      "ccss": "4.OA.B.4",
+      "lesson": "G5_Common_factors",
+      "week": "W09",
+      "prompt": "Write the common factors of 8 and 12.",
+      "stem": "___ , ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "1, 2, 4",
+      "accept": [
+       "1, 2, 4",
+       "1 2 4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "1",
+        "kind": "number",
+        "accept": [
+         "1"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "2",
+        "kind": "number",
+        "accept": [
+         "2"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "4",
+        "kind": "number",
+        "accept": [
+         "4"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the common factors of 8 and 12.\" Read: \"blank, blank, blank\""
+     },
+     {
+      "n": 10,
+      "id": "G5_NBT_2_L16a",
+      "ccss": "4.OA.B.4",
+      "lesson": "G5_Primes_to_100",
+      "week": "W10",
+      "prompt": "Circle the prime numbers.",
+      "stem": "",
+      "choices": [
+       "21",
+       "29",
+       "33",
+       "37",
+       "39"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle 29, circle 37",
+      "accept": [
+       "29, 37",
+       "29 37"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the prime numbers.\" Read the choices: \"21\"; \"29\"; \"33\"; \"37\"; \"39\"."
+     }
+    ]
+   },
+   "post": {
+    "paper": "essential-post.pdf",
+    "key": "essential-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_NBT_2_L02b",
+      "ccss": "5.NBT.B.5",
+      "lesson": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
+      "week": "W03",
+      "prompt": "Multiply.",
+      "stem": "2,315 × 41 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "94,915",
+      "accept": [
+       "94,915",
+       "94915"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"2,315 times 41 equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G5_NBT_2_L03b",
+      "ccss": "5.NBT.B.5",
+      "lesson": "G5_Solve_problems_with_multiplication",
+      "week": "W04",
+      "prompt": "Find 74 × 5. Multiply by 10, then halve.",
+      "stem": "74 × 10 = ___ 740 ÷ 2 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "740, 370",
+      "accept": [
+       "740, 370",
+       "740 370"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "740",
+        "kind": "number",
+        "accept": [
+         "740"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "370",
+        "kind": "number",
+        "accept": [
+         "370"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Find 74 times 5. Multiply by 10, then halve.\" Read: \"74 times 10 equals blank 740 divided by 2 equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G5_NBT_2_L04b",
+      "ccss": "5.NBT.B.6",
+      "lesson": "G5_Short_division",
+      "week": "W04",
+      "prompt": "Divide.",
+      "stem": "7,248 ÷ 6 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "1,208",
+      "accept": [
+       "1,208",
+       "1208"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"7,248 divided by 6 equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G5_NBT_2_L06b",
+      "ccss": "5.NBT.B.6",
+      "lesson": "G5_Introduction_to_long_division",
+      "week": "W04",
+      "prompt": "Divide.",
+      "stem": "391 ÷ 17 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "23",
+      "accept": [
+       "23"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"391 divided by 17 equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G5_NBT_2_L07b",
+      "ccss": "5.NBT.B.6",
+      "lesson": "G5_Long_division_with_remainders",
+      "week": "W05",
+      "prompt": "Divide. Write the remainder.",
+      "stem": "537 ÷ 16 = ___ r ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "33, 9",
+      "accept": [
+       "33, 9",
+       "33 9",
+       "33 r 9",
+       "33r9",
+       "33 remainder 9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "33",
+        "kind": "number",
+        "accept": [
+         "33"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "9",
+        "kind": "number",
+        "accept": [
+         "9"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Divide. Write the remainder.\" Read: \"537 divided by 16 equals blank r blank\""
+     },
+     {
+      "n": 6,
+      "id": "G5_NBT_2_L08b",
+      "ccss": "5.NBT.B.6",
+      "lesson": "G5_Solve_problems_with_division",
+      "week": "W05",
+      "prompt": "Use 700 ÷ 7 and 28 ÷ 7. Divide.",
+      "stem": "728 ÷ 7 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "104",
+      "accept": [
+       "104"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Use 700 divided by 7 and 28 divided by 7. Divide.\" Read: \"728 divided by 7 equals blank\""
+     },
+     {
+      "n": 7,
+      "id": "G5_NBT_2_L10b",
+      "ccss": "5.NBT.A.2",
+      "lesson": "G5_Multiply_by_10_100_and_1000",
+      "week": "W07",
+      "prompt": "Multiply.",
+      "stem": "2.8 × 100 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "280",
+      "accept": [
+       "280"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"2.8 times 100 equals blank\""
+     },
+     {
+      "n": 8,
+      "id": "G5_NBT_2_L11b",
+      "ccss": "5.NBT.A.2",
+      "lesson": "G5_Divide_by_10_100_and_1000",
+      "week": "W08",
+      "prompt": "Divide.",
+      "stem": "36 ÷ 100 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.36",
+      "accept": [
+       "0.36",
+       ".36"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"36 divided by 100 equals blank\""
+     },
+     {
+      "n": 9,
+      "id": "G5_NBT_2_L13b",
+      "ccss": "4.OA.B.4",
+      "lesson": "G5_Common_multiples",
+      "week": "W09",
+      "prompt": "Circle the common multiples of 2 and 5.",
+      "stem": "",
+      "choices": [
+       "4",
+       "10",
+       "15",
+       "20"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle 10, circle 20",
+      "accept": [
+       "10, 20",
+       "10 20"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the common multiples of 2 and 5.\" Read the choices: \"4\"; \"10\"; \"15\"; \"20\"."
+     },
+     {
+      "n": 10,
+      "id": "G5_NBT_2_L18b",
+      "ccss": "5.OA.A.1",
+      "lesson": "G5_Order_of_operations",
+      "week": "W10",
+      "prompt": "Work it out. Multiply or divide first.",
+      "stem": "30 − 18 ÷ 3 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "24",
+      "accept": [
+       "24"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Work it out. Multiply or divide first.\" Read: \"30 minus 18 divided by 3 equals blank\""
+     }
+    ]
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "test_week": "W11",
+   "lessons": [
+    "G5_Add_and_subtract_integers",
+    "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
+    "G5_Solve_problems_with_multiplication",
+    "G5_Short_division",
+    "G5_Division_using_factors",
+    "G5_Introduction_to_long_division",
+    "G5_Long_division_with_remainders",
+    "G5_Solve_problems_with_division",
+    "G5_Reason_from_known_facts",
+    "G5_Multiply_by_10_100_and_1000",
+    "G5_Divide_by_10_100_and_1000",
+    "G5_Common_factors",
+    "G5_Common_multiples",
+    "G5_Mental_calculations_and_estimation",
+    "G5_Rules_of_divisibility",
+    "G5_Primes_to_100",
+    "G5_Solve_multi_step_problems",
+    "G5_Order_of_operations"
+   ],
+   "pre": {
+    "paper": "priority-pre.pdf",
+    "key": "priority-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_NBT_2_L01a",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G5_Add_and_subtract_integers",
+      "week": "W03",
+      "prompt": "Add.",
+      "stem": "7,256 + 4,879 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "12,135",
+      "accept": [
+       "12,135",
+       "12135"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add.\" Read: \"7,256 plus 4,879 equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G5_NBT_2_L03a",
+      "ccss": "5.NBT.B.5",
+      "lesson": "G5_Solve_problems_with_multiplication",
+      "week": "W03",
+      "prompt": "Find 46 × 5. Multiply by 10, then halve.",
+      "stem": "46 × 10 = ___ 460 ÷ 2 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "460, 230",
+      "accept": [
+       "460, 230",
+       "460 230"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "460",
+        "kind": "number",
+        "accept": [
+         "460"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "230",
+        "kind": "number",
+        "accept": [
+         "230"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Find 46 times 5. Multiply by 10, then halve.\" Read: \"46 times 10 equals blank 460 divided by 2 equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G5_NBT_2_L04a",
+      "ccss": "5.NBT.B.6",
+      "lesson": "G5_Short_division",
+      "week": "W03",
+      "prompt": "Divide.",
+      "stem": "9,636 ÷ 3 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "3,212",
+      "accept": [
+       "3,212",
+       "3212"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"9,636 divided by 3 equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G5_NBT_2_L05a",
+      "ccss": "5.NBT.B.6",
+      "lesson": "G5_Division_using_factors",
+      "week": "W04",
+      "prompt": "Use 20 = 10 × 2. Divide.",
+      "stem": "840 ÷ 20 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "42",
+      "accept": [
+       "42"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Use 20 equals 10 times 2. Divide.\" Read: \"840 divided by 20 equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G5_NBT_2_L07a",
+      "ccss": "5.NBT.B.6",
+      "lesson": "G5_Long_division_with_remainders",
+      "week": "W04",
+      "prompt": "Divide. Write the remainder.",
+      "stem": "850 ÷ 14 = ___ r ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "60, 10",
+      "accept": [
+       "60, 10",
+       "60 10",
+       "60 r 10",
+       "60r10",
+       "60 remainder 10"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "60",
+        "kind": "number",
+        "accept": [
+         "60"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "10",
+        "kind": "number",
+        "accept": [
+         "10"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Divide. Write the remainder.\" Read: \"850 divided by 14 equals blank r blank\""
+     },
+     {
+      "n": 6,
+      "id": "G5_NBT_2_L09a",
+      "ccss": "5.NBT.B.5",
+      "lesson": "G5_Reason_from_known_facts",
+      "week": "W05",
+      "prompt": "Use 8 × 7 = 56. Fill in.",
+      "stem": "80 × 7 = ___ 8 × 700 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "560, 5,600",
+      "accept": [
+       "560, 5,600",
+       "560 5,600",
+       "560, 5600"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "560",
+        "kind": "number",
+        "accept": [
+         "560"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "5,600",
+        "kind": "number",
+        "accept": [
+         "5,600",
+         "5600"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Use 8 times 7 equals 56. Fill in.\" Read: \"80 times 7 equals blank 8 times 700 equals blank\""
+     },
+     {
+      "n": 7,
+      "id": "G5_NBT_2_L11a",
+      "ccss": "5.NBT.A.2",
+      "lesson": "G5_Divide_by_10_100_and_1000",
+      "week": "W08",
+      "prompt": "Divide.",
+      "stem": "57 ÷ 100 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.57",
+      "accept": [
+       "0.57",
+       ".57"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"57 divided by 100 equals blank\""
+     },
+     {
+      "n": 8,
+      "id": "G5_NBT_2_L13a",
+      "ccss": "4.OA.B.4",
+      "lesson": "G5_Common_multiples",
+      "week": "W09",
+      "prompt": "Circle the common multiples of 3 and 4.",
+      "stem": "",
+      "choices": [
+       "8",
+       "12",
+       "18",
+       "24"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle 12, circle 24",
+      "accept": [
+       "12, 24",
+       "12 24"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the common multiples of 3 and 4.\" Read the choices: \"8\"; \"12\"; \"18\"; \"24\"."
+     },
+     {
+      "n": 9,
+      "id": "G5_NBT_2_L15a",
+      "ccss": "4.OA.B.4",
+      "lesson": "G5_Rules_of_divisibility",
+      "week": "W10",
+      "prompt": "Circle the numbers divisible by 5.",
+      "stem": "",
+      "choices": [
+       "45",
+       "52",
+       "80",
+       "93",
+       "115"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle 45, circle 80, circle 115",
+      "accept": [
+       "45, 80, 115",
+       "45 80 115"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the numbers divisible by 5.\" Read the choices: \"45\"; \"52\"; \"80\"; \"93\"; \"115\"."
+     },
+     {
+      "n": 10,
+      "id": "G5_NBT_2_L17a",
+      "ccss": "4.OA.A.3",
+      "lesson": "G5_Solve_multi_step_problems",
+      "week": "W10",
+      "prompt": "Find how many pens are left.",
+      "stem": "5 packs of 9 pens. 17 pens are given out. ___ pens",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "28",
+      "accept": [
+       "28"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find how many pens are left.\" Read: \"5 packs of 9 pens. 17 pens are given out. blank pens\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "priority-post.pdf",
+    "key": "priority-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_NBT_2_L02b",
+      "ccss": "5.NBT.B.5",
+      "lesson": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
+      "week": "W03",
+      "prompt": "Multiply.",
+      "stem": "2,315 × 41 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "94,915",
+      "accept": [
+       "94,915",
+       "94915"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"2,315 times 41 equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G5_NBT_2_L04b",
+      "ccss": "5.NBT.B.6",
+      "lesson": "G5_Short_division",
+      "week": "W03",
+      "prompt": "Divide.",
+      "stem": "7,248 ÷ 6 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "1,208",
+      "accept": [
+       "1,208",
+       "1208"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"7,248 divided by 6 equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G5_NBT_2_L05b",
+      "ccss": "5.NBT.B.6",
+      "lesson": "G5_Division_using_factors",
+      "week": "W04",
+      "prompt": "Use 30 = 10 × 3. Divide.",
+      "stem": "750 ÷ 30 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "25",
+      "accept": [
+       "25"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Use 30 equals 10 times 3. Divide.\" Read: \"750 divided by 30 equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G5_NBT_2_L06b",
+      "ccss": "5.NBT.B.6",
+      "lesson": "G5_Introduction_to_long_division",
+      "week": "W04",
+      "prompt": "Divide.",
+      "stem": "391 ÷ 17 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "23",
+      "accept": [
+       "23"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"391 divided by 17 equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G5_NBT_2_L08b",
+      "ccss": "5.NBT.B.6",
+      "lesson": "G5_Solve_problems_with_division",
+      "week": "W05",
+      "prompt": "Use 700 ÷ 7 and 28 ÷ 7. Divide.",
+      "stem": "728 ÷ 7 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "104",
+      "accept": [
+       "104"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Use 700 divided by 7 and 28 divided by 7. Divide.\" Read: \"728 divided by 7 equals blank\""
+     },
+     {
+      "n": 6,
+      "id": "G5_NBT_2_L10b",
+      "ccss": "5.NBT.A.2",
+      "lesson": "G5_Multiply_by_10_100_and_1000",
+      "week": "W07",
+      "prompt": "Multiply.",
+      "stem": "2.8 × 100 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "280",
+      "accept": [
+       "280"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"2.8 times 100 equals blank\""
+     },
+     {
+      "n": 7,
+      "id": "G5_NBT_2_L12b",
+      "ccss": "4.OA.B.4",
+      "lesson": "G5_Common_factors",
+      "week": "W09",
+      "prompt": "Write the common factors of 9 and 15.",
+      "stem": "___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "1, 3",
+      "accept": [
+       "1, 3",
+       "1 3"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "1",
+        "kind": "number",
+        "accept": [
+         "1"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "3",
+        "kind": "number",
+        "accept": [
+         "3"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the common factors of 9 and 15.\" Read: \"blank, blank\""
+     },
+     {
+      "n": 8,
+      "id": "G5_NBT_2_L14b",
+      "ccss": "4.NBT.A.3",
+      "lesson": "G5_Mental_calculations_and_estimation",
+      "week": "W09",
+      "prompt": "Round and adjust.",
+      "stem": "68 + 29 = 70 + 30 − 3 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "97",
+      "accept": [
+       "97"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round and adjust.\" Read: \"68 plus 29 equals 70 plus 30 minus 3 equals blank\""
+     },
+     {
+      "n": 9,
+      "id": "G5_NBT_2_L16b",
+      "ccss": "4.OA.B.4",
+      "lesson": "G5_Primes_to_100",
+      "week": "W10",
+      "prompt": "Circle the prime numbers.",
+      "stem": "",
+      "choices": [
+       "41",
+       "49",
+       "51",
+       "53",
+       "57"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle 41, circle 53",
+      "accept": [
+       "41, 53",
+       "41 53"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the prime numbers.\" Read the choices: \"41\"; \"49\"; \"51\"; \"53\"; \"57\"."
+     },
+     {
+      "n": 10,
+      "id": "G5_NBT_2_L18b",
+      "ccss": "5.OA.A.1",
+      "lesson": "G5_Order_of_operations",
+      "week": "W11",
+      "prompt": "Work it out. Multiply or divide first.",
+      "stem": "30 − 18 ÷ 3 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "24",
+      "accept": [
+       "24"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Work it out. Multiply or divide first.\" Read: \"30 minus 18 divided by 3 equals blank\""
+     }
+    ]
+   }
+  },
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W11",
+   "lessons": [
+    "G5_Add_and_subtract_integers",
+    "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
+    "G5_Solve_problems_with_multiplication",
+    "G5_Short_division",
+    "G5_Division_using_factors",
+    "G5_Introduction_to_long_division",
+    "G5_Long_division_with_remainders",
+    "G5_Solve_problems_with_division",
+    "G5_Reason_from_known_facts",
+    "G5_Multiply_by_10_100_and_1000",
+    "G5_Divide_by_10_100_and_1000",
+    "G5_Common_factors",
+    "G5_Common_multiples",
+    "G5_Mental_calculations_and_estimation",
+    "G5_Rules_of_divisibility",
+    "G5_Primes_to_100",
+    "G5_Solve_multi_step_problems",
+    "G5_Order_of_operations"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_NBT_2_L01a",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G5_Add_and_subtract_integers",
+      "week": "W02",
+      "prompt": "Add.",
+      "stem": "7,256 + 4,879 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "12,135",
+      "accept": [
+       "12,135",
+       "12135"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add.\" Read: \"7,256 plus 4,879 equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G5_NBT_2_L03a",
+      "ccss": "5.NBT.B.5",
+      "lesson": "G5_Solve_problems_with_multiplication",
+      "week": "W03",
+      "prompt": "Find 46 × 5. Multiply by 10, then halve.",
+      "stem": "46 × 10 = ___ 460 ÷ 2 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "460, 230",
+      "accept": [
+       "460, 230",
+       "460 230"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "460",
+        "kind": "number",
+        "accept": [
+         "460"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "230",
+        "kind": "number",
+        "accept": [
+         "230"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Find 46 times 5. Multiply by 10, then halve.\" Read: \"46 times 10 equals blank 460 divided by 2 equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G5_NBT_2_L04a",
+      "ccss": "5.NBT.B.6",
+      "lesson": "G5_Short_division",
+      "week": "W03",
+      "prompt": "Divide.",
+      "stem": "9,636 ÷ 3 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "3,212",
+      "accept": [
+       "3,212",
+       "3212"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"9,636 divided by 3 equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G5_NBT_2_L05a",
+      "ccss": "5.NBT.B.6",
+      "lesson": "G5_Division_using_factors",
+      "week": "W04",
+      "prompt": "Use 20 = 10 × 2. Divide.",
+      "stem": "840 ÷ 20 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "42",
+      "accept": [
+       "42"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Use 20 equals 10 times 2. Divide.\" Read: \"840 divided by 20 equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G5_NBT_2_L07a",
+      "ccss": "5.NBT.B.6",
+      "lesson": "G5_Long_division_with_remainders",
+      "week": "W04",
+      "prompt": "Divide. Write the remainder.",
+      "stem": "850 ÷ 14 = ___ r ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "60, 10",
+      "accept": [
+       "60, 10",
+       "60 10",
+       "60 r 10",
+       "60r10",
+       "60 remainder 10"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "60",
+        "kind": "number",
+        "accept": [
+         "60"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "10",
+        "kind": "number",
+        "accept": [
+         "10"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Divide. Write the remainder.\" Read: \"850 divided by 14 equals blank r blank\""
+     },
+     {
+      "n": 6,
+      "id": "G5_NBT_2_L09a",
+      "ccss": "5.NBT.B.5",
+      "lesson": "G5_Reason_from_known_facts",
+      "week": "W05",
+      "prompt": "Use 8 × 7 = 56. Fill in.",
+      "stem": "80 × 7 = ___ 8 × 700 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "560, 5,600",
+      "accept": [
+       "560, 5,600",
+       "560 5,600",
+       "560, 5600"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "560",
+        "kind": "number",
+        "accept": [
+         "560"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "5,600",
+        "kind": "number",
+        "accept": [
+         "5,600",
+         "5600"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Use 8 times 7 equals 56. Fill in.\" Read: \"80 times 7 equals blank 8 times 700 equals blank\""
+     },
+     {
+      "n": 7,
+      "id": "G5_NBT_2_L11a",
+      "ccss": "5.NBT.A.2",
+      "lesson": "G5_Divide_by_10_100_and_1000",
+      "week": "W07",
+      "prompt": "Divide.",
+      "stem": "57 ÷ 100 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.57",
+      "accept": [
+       "0.57",
+       ".57"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"57 divided by 100 equals blank\""
+     },
+     {
+      "n": 8,
+      "id": "G5_NBT_2_L13a",
+      "ccss": "4.OA.B.4",
+      "lesson": "G5_Common_multiples",
+      "week": "W10",
+      "prompt": "Circle the common multiples of 3 and 4.",
+      "stem": "",
+      "choices": [
+       "8",
+       "12",
+       "18",
+       "24"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle 12, circle 24",
+      "accept": [
+       "12, 24",
+       "12 24"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the common multiples of 3 and 4.\" Read the choices: \"8\"; \"12\"; \"18\"; \"24\"."
+     },
+     {
+      "n": 9,
+      "id": "G5_NBT_2_L15a",
+      "ccss": "4.OA.B.4",
+      "lesson": "G5_Rules_of_divisibility",
+      "week": "W10",
+      "prompt": "Circle the numbers divisible by 5.",
+      "stem": "",
+      "choices": [
+       "45",
+       "52",
+       "80",
+       "93",
+       "115"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle 45, circle 80, circle 115",
+      "accept": [
+       "45, 80, 115",
+       "45 80 115"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the numbers divisible by 5.\" Read the choices: \"45\"; \"52\"; \"80\"; \"93\"; \"115\"."
+     },
+     {
+      "n": 10,
+      "id": "G5_NBT_2_L17a",
+      "ccss": "4.OA.A.3",
+      "lesson": "G5_Solve_multi_step_problems",
+      "week": "W11",
+      "prompt": "Find how many pens are left.",
+      "stem": "5 packs of 9 pens. 17 pens are given out. ___ pens",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "28",
+      "accept": [
+       "28"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find how many pens are left.\" Read: \"5 packs of 9 pens. 17 pens are given out. blank pens\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_NBT_2_L02b",
+      "ccss": "5.NBT.B.5",
+      "lesson": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
+      "week": "W03",
+      "prompt": "Multiply.",
+      "stem": "2,315 × 41 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "94,915",
+      "accept": [
+       "94,915",
+       "94915"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"2,315 times 41 equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G5_NBT_2_L04b",
+      "ccss": "5.NBT.B.6",
+      "lesson": "G5_Short_division",
+      "week": "W03",
+      "prompt": "Divide.",
+      "stem": "7,248 ÷ 6 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "1,208",
+      "accept": [
+       "1,208",
+       "1208"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"7,248 divided by 6 equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G5_NBT_2_L05b",
+      "ccss": "5.NBT.B.6",
+      "lesson": "G5_Division_using_factors",
+      "week": "W04",
+      "prompt": "Use 30 = 10 × 3. Divide.",
+      "stem": "750 ÷ 30 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "25",
+      "accept": [
+       "25"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Use 30 equals 10 times 3. Divide.\" Read: \"750 divided by 30 equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G5_NBT_2_L06b",
+      "ccss": "5.NBT.B.6",
+      "lesson": "G5_Introduction_to_long_division",
+      "week": "W04",
+      "prompt": "Divide.",
+      "stem": "391 ÷ 17 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "23",
+      "accept": [
+       "23"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"391 divided by 17 equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G5_NBT_2_L08b",
+      "ccss": "5.NBT.B.6",
+      "lesson": "G5_Solve_problems_with_division",
+      "week": "W05",
+      "prompt": "Use 700 ÷ 7 and 28 ÷ 7. Divide.",
+      "stem": "728 ÷ 7 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "104",
+      "accept": [
+       "104"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Use 700 divided by 7 and 28 divided by 7. Divide.\" Read: \"728 divided by 7 equals blank\""
+     },
+     {
+      "n": 6,
+      "id": "G5_NBT_2_L10b",
+      "ccss": "5.NBT.A.2",
+      "lesson": "G5_Multiply_by_10_100_and_1000",
+      "week": "W07",
+      "prompt": "Multiply.",
+      "stem": "2.8 × 100 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "280",
+      "accept": [
+       "280"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"2.8 times 100 equals blank\""
+     },
+     {
+      "n": 7,
+      "id": "G5_NBT_2_L12b",
+      "ccss": "4.OA.B.4",
+      "lesson": "G5_Common_factors",
+      "week": "W09",
+      "prompt": "Write the common factors of 9 and 15.",
+      "stem": "___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "1, 3",
+      "accept": [
+       "1, 3",
+       "1 3"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "1",
+        "kind": "number",
+        "accept": [
+         "1"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "3",
+        "kind": "number",
+        "accept": [
+         "3"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the common factors of 9 and 15.\" Read: \"blank, blank\""
+     },
+     {
+      "n": 8,
+      "id": "G5_NBT_2_L14b",
+      "ccss": "4.NBT.A.3",
+      "lesson": "G5_Mental_calculations_and_estimation",
+      "week": "W10",
+      "prompt": "Round and adjust.",
+      "stem": "68 + 29 = 70 + 30 − 3 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "97",
+      "accept": [
+       "97"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round and adjust.\" Read: \"68 plus 29 equals 70 plus 30 minus 3 equals blank\""
+     },
+     {
+      "n": 9,
+      "id": "G5_NBT_2_L16b",
+      "ccss": "4.OA.B.4",
+      "lesson": "G5_Primes_to_100",
+      "week": "W10",
+      "prompt": "Circle the prime numbers.",
+      "stem": "",
+      "choices": [
+       "41",
+       "49",
+       "51",
+       "53",
+       "57"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle 41, circle 53",
+      "accept": [
+       "41, 53",
+       "41 53"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the prime numbers.\" Read the choices: \"41\"; \"49\"; \"51\"; \"53\"; \"57\"."
+     },
+     {
+      "n": 10,
+      "id": "G5_NBT_2_L18b",
+      "ccss": "5.OA.A.1",
+      "lesson": "G5_Order_of_operations",
+      "week": "W11",
+      "prompt": "Work it out. Multiply or divide first.",
+      "stem": "30 − 18 ÷ 3 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "24",
+      "accept": [
+       "24"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Work it out. Multiply or divide first.\" Read: \"30 minus 18 divided by 3 equals blank\""
+     }
+    ]
+   }
+  }
+ }
+}

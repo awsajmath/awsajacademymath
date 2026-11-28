@@ -1,0 +1,810 @@
+{
+ "unit": "G5.MD.3",
+ "name": "Statistics",
+ "grade": "G5",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "essential": {
+   "name": "Essential pacing",
+   "test_week": "W28",
+   "lessons": [
+    "G5_The_mean",
+    "G5_Line_graphs"
+   ],
+   "pre": {
+    "paper": "essential-pre.pdf",
+    "key": "essential-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_MD_3_L02a",
+      "ccss": "5.MD.B.2",
+      "lesson": "G5_The_mean",
+      "week": "W26",
+      "prompt": "Find the mean of 3, 5 and 7.",
+      "stem": "Mean = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "5",
+      "accept": [
+       "5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the mean of 3, 5 and 7.\" Read: \"Mean equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G5_MD_3_L02c",
+      "ccss": "5.MD.B.2",
+      "lesson": "G5_The_mean",
+      "week": "W26",
+      "prompt": "Find the mean of 10, 12, 14 and 16.",
+      "stem": "Mean = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "13",
+      "accept": [
+       "13"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the mean of 10, 12, 14 and 16.\" Read: \"Mean equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G5_MD_3_L03a",
+      "ccss": "5.G.A.2",
+      "lesson": "G5_Line_graphs",
+      "week": "W28",
+      "prompt": "Find the height of the plant after 3 weeks.",
+      "stem": "___ cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "9",
+      "accept": [
+       "9",
+       "9 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the height of the plant after 3 weeks.\" Point to the picture. Read: \"blank cm\""
+     },
+     {
+      "n": 4,
+      "id": "G5_MD_3_L03c",
+      "ccss": "5.G.A.2",
+      "lesson": "G5_Line_graphs",
+      "week": "W28",
+      "prompt": "Find how much it grew from week 1 to week 4.",
+      "stem": "___ cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "7",
+      "accept": [
+       "7",
+       "7 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find how much it grew from week 1 to week 4.\" Point to the picture. Read: \"blank cm\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "essential-post.pdf",
+    "key": "essential-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_MD_3_L02b",
+      "ccss": "5.MD.B.2",
+      "lesson": "G5_The_mean",
+      "week": "W26",
+      "prompt": "Find the mean of 4, 8 and 9.",
+      "stem": "Mean = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "7",
+      "accept": [
+       "7"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the mean of 4, 8 and 9.\" Read: \"Mean equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G5_MD_3_L02d",
+      "ccss": "5.MD.B.2",
+      "lesson": "G5_The_mean",
+      "week": "W26",
+      "prompt": "Find the mean of 5, 9, 11 and 15.",
+      "stem": "Mean = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "10",
+      "accept": [
+       "10"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the mean of 5, 9, 11 and 15.\" Read: \"Mean equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G5_MD_3_L03b",
+      "ccss": "5.G.A.2",
+      "lesson": "G5_Line_graphs",
+      "week": "W28",
+      "prompt": "Find the height of the plant after 4 weeks.",
+      "stem": "___ cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "10",
+      "accept": [
+       "10",
+       "10 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the height of the plant after 4 weeks.\" Point to the picture. Read: \"blank cm\""
+     },
+     {
+      "n": 4,
+      "id": "G5_MD_3_L03d",
+      "ccss": "5.G.A.2",
+      "lesson": "G5_Line_graphs",
+      "week": "W28",
+      "prompt": "Find how much it grew from week 2 to week 5.",
+      "stem": "___ cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "7",
+      "accept": [
+       "7",
+       "7 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find how much it grew from week 2 to week 5.\" Point to the picture. Read: \"blank cm\""
+     }
+    ]
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "test_week": "W28",
+   "lessons": [
+    "G5_The_mean",
+    "G5_Line_graphs"
+   ],
+   "pre": {
+    "paper": "priority-pre.pdf",
+    "key": "priority-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_MD_3_L02a",
+      "ccss": "5.MD.B.2",
+      "lesson": "G5_The_mean",
+      "week": "W26",
+      "prompt": "Find the mean of 3, 5 and 7.",
+      "stem": "Mean = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "5",
+      "accept": [
+       "5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the mean of 3, 5 and 7.\" Read: \"Mean equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G5_MD_3_L02c",
+      "ccss": "5.MD.B.2",
+      "lesson": "G5_The_mean",
+      "week": "W26",
+      "prompt": "Find the mean of 10, 12, 14 and 16.",
+      "stem": "Mean = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "13",
+      "accept": [
+       "13"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the mean of 10, 12, 14 and 16.\" Read: \"Mean equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G5_MD_3_L03a",
+      "ccss": "5.G.A.2",
+      "lesson": "G5_Line_graphs",
+      "week": "W28",
+      "prompt": "Find the height of the plant after 3 weeks.",
+      "stem": "___ cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "9",
+      "accept": [
+       "9",
+       "9 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the height of the plant after 3 weeks.\" Point to the picture. Read: \"blank cm\""
+     },
+     {
+      "n": 4,
+      "id": "G5_MD_3_L03c",
+      "ccss": "5.G.A.2",
+      "lesson": "G5_Line_graphs",
+      "week": "W28",
+      "prompt": "Find how much it grew from week 1 to week 4.",
+      "stem": "___ cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "7",
+      "accept": [
+       "7",
+       "7 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find how much it grew from week 1 to week 4.\" Point to the picture. Read: \"blank cm\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "priority-post.pdf",
+    "key": "priority-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_MD_3_L02b",
+      "ccss": "5.MD.B.2",
+      "lesson": "G5_The_mean",
+      "week": "W26",
+      "prompt": "Find the mean of 4, 8 and 9.",
+      "stem": "Mean = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "7",
+      "accept": [
+       "7"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the mean of 4, 8 and 9.\" Read: \"Mean equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G5_MD_3_L02d",
+      "ccss": "5.MD.B.2",
+      "lesson": "G5_The_mean",
+      "week": "W26",
+      "prompt": "Find the mean of 5, 9, 11 and 15.",
+      "stem": "Mean = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "10",
+      "accept": [
+       "10"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the mean of 5, 9, 11 and 15.\" Read: \"Mean equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G5_MD_3_L03b",
+      "ccss": "5.G.A.2",
+      "lesson": "G5_Line_graphs",
+      "week": "W28",
+      "prompt": "Find the height of the plant after 4 weeks.",
+      "stem": "___ cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "10",
+      "accept": [
+       "10",
+       "10 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the height of the plant after 4 weeks.\" Point to the picture. Read: \"blank cm\""
+     },
+     {
+      "n": 4,
+      "id": "G5_MD_3_L03d",
+      "ccss": "5.G.A.2",
+      "lesson": "G5_Line_graphs",
+      "week": "W28",
+      "prompt": "Find how much it grew from week 2 to week 5.",
+      "stem": "___ cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "7",
+      "accept": [
+       "7",
+       "7 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find how much it grew from week 2 to week 5.\" Point to the picture. Read: \"blank cm\""
+     }
+    ]
+   }
+  },
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W28",
+   "lessons": [
+    "G5_Dual_bar_charts",
+    "G5_The_mean",
+    "G5_Line_graphs"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_MD_3_L01a",
+      "ccss": "3.MD.B.3",
+      "lesson": "G5_Dual_bar_charts",
+      "week": "W25",
+      "prompt": "How many Grade 5 students chose basketball?",
+      "stem": "___ students",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "14",
+      "accept": [
+       "14"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many Grade 5 students chose basketball?\" Point to the picture. Read: \"blank students\""
+     },
+     {
+      "n": 2,
+      "id": "G5_MD_3_L01c",
+      "ccss": "3.MD.B.3",
+      "lesson": "G5_Dual_bar_charts",
+      "week": "W25",
+      "prompt": "How many more Grade 4 than Grade 5 chose football?",
+      "stem": "___ more",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "2",
+      "accept": [
+       "2"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many more Grade 4 than Grade 5 chose football?\" Point to the picture. Read: \"blank more\""
+     },
+     {
+      "n": 3,
+      "id": "G5_MD_3_L02a",
+      "ccss": "5.MD.B.2",
+      "lesson": "G5_The_mean",
+      "week": "W25",
+      "prompt": "Find the mean of 3, 5 and 7.",
+      "stem": "Mean = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "5",
+      "accept": [
+       "5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the mean of 3, 5 and 7.\" Read: \"Mean equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G5_MD_3_L02c",
+      "ccss": "5.MD.B.2",
+      "lesson": "G5_The_mean",
+      "week": "W25",
+      "prompt": "Find the mean of 10, 12, 14 and 16.",
+      "stem": "Mean = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "13",
+      "accept": [
+       "13"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the mean of 10, 12, 14 and 16.\" Read: \"Mean equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G5_MD_3_L03a",
+      "ccss": "5.G.A.2",
+      "lesson": "G5_Line_graphs",
+      "week": "W28",
+      "prompt": "Find the height of the plant after 3 weeks.",
+      "stem": "___ cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "9",
+      "accept": [
+       "9",
+       "9 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the height of the plant after 3 weeks.\" Point to the picture. Read: \"blank cm\""
+     },
+     {
+      "n": 6,
+      "id": "G5_MD_3_L03c",
+      "ccss": "5.G.A.2",
+      "lesson": "G5_Line_graphs",
+      "week": "W28",
+      "prompt": "Find how much it grew from week 1 to week 4.",
+      "stem": "___ cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "7",
+      "accept": [
+       "7",
+       "7 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find how much it grew from week 1 to week 4.\" Point to the picture. Read: \"blank cm\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_MD_3_L01b",
+      "ccss": "3.MD.B.3",
+      "lesson": "G5_Dual_bar_charts",
+      "week": "W25",
+      "prompt": "How many Grade 4 students chose tennis?",
+      "stem": "___ students",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "8",
+      "accept": [
+       "8"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many Grade 4 students chose tennis?\" Point to the picture. Read: \"blank students\""
+     },
+     {
+      "n": 2,
+      "id": "G5_MD_3_L01d",
+      "ccss": "3.MD.B.3",
+      "lesson": "G5_Dual_bar_charts",
+      "week": "W25",
+      "prompt": "How many more Grade 5 than Grade 4 chose football?",
+      "stem": "___ more",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "4",
+      "accept": [
+       "4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many more Grade 5 than Grade 4 chose football?\" Point to the picture. Read: \"blank more\""
+     },
+     {
+      "n": 3,
+      "id": "G5_MD_3_L02b",
+      "ccss": "5.MD.B.2",
+      "lesson": "G5_The_mean",
+      "week": "W25",
+      "prompt": "Find the mean of 4, 8 and 9.",
+      "stem": "Mean = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "7",
+      "accept": [
+       "7"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the mean of 4, 8 and 9.\" Read: \"Mean equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G5_MD_3_L02d",
+      "ccss": "5.MD.B.2",
+      "lesson": "G5_The_mean",
+      "week": "W25",
+      "prompt": "Find the mean of 5, 9, 11 and 15.",
+      "stem": "Mean = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "10",
+      "accept": [
+       "10"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the mean of 5, 9, 11 and 15.\" Read: \"Mean equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G5_MD_3_L03b",
+      "ccss": "5.G.A.2",
+      "lesson": "G5_Line_graphs",
+      "week": "W28",
+      "prompt": "Find the height of the plant after 4 weeks.",
+      "stem": "___ cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "10",
+      "accept": [
+       "10",
+       "10 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the height of the plant after 4 weeks.\" Point to the picture. Read: \"blank cm\""
+     },
+     {
+      "n": 6,
+      "id": "G5_MD_3_L03d",
+      "ccss": "5.G.A.2",
+      "lesson": "G5_Line_graphs",
+      "week": "W28",
+      "prompt": "Find how much it grew from week 2 to week 5.",
+      "stem": "___ cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "7",
+      "accept": [
+       "7",
+       "7 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find how much it grew from week 2 to week 5.\" Point to the picture. Read: \"blank cm\""
+     }
+    ]
+   }
+  }
+ }
+}

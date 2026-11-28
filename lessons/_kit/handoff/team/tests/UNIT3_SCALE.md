@@ -1,3 +1,29 @@
+# Lesson tests, Phase 4 (28 Nov, branch streams-p4): read this first
+
+The three-version recipe below still holds, with these Phase 4 changes (handoff/streams/HANDOFF_STREAMS.md 5.3-5.6,
+Phase 4 and "Tim's additions"):
+
+- Versions are **Standard, Priority, Essential** pacing (the calendar key `intervention` is read as Essential;
+  "Intervention" never names a pacing). Files: `lessons/tests/<slug>/{standard,priority,essential}-{pre,post}.pdf`
+  (+ `.html`, `-key.pdf`, `-key.html`) and `items.json` (blank items + keys for the Google Forms generator).
+- Each version is a **pre-test and a parallel post-test**, about 8 minutes: cap per form K-G1 6, G2 8, G3-G5 10 items.
+- Bank entries are pairs: `[pre, post, (pre 2, post 2, ...)]`, each pair the same skill with new numbers.
+  n lessons <= cap: every lesson on both forms, `k = min(3, cap // n)` pairs per lesson. n > cap: the `2 x cap - n`
+  most central lessons on both forms, the rest alternate pre / post (every taught lesson assessed once; n > 2 x cap
+  raises the cap to n / 2 and says so). Optional `CORE = [titles]` in a bank sets the most central lessons.
+- Every item has `kind`, `accept`, `normalize` (derived from the boxes; `accept=[...]` adds forms; `kind="time"` etc.)
+  and a read-aloud script (`say=` overrides). Rules and tests: `tests/normalize.py`, `tests/test_normalize.py`
+  (`python3 -m unittest tests.test_normalize`).
+- Gate adds: pre and post share no item, every taught lesson is in pre or post, item cap, every item's answer matches
+  its own accept list. Prompt verbs now include Add, Subtract, Multiply, Divide, Estimate, Convert, Solve, Name,
+  Measure, Compare, Read, Shade, Plot, Start, Work, Simplify, Link.
+- New picture helpers in `tests/items.py`: `FB` (stacked fraction answer), `mixed`, `fbar`, `fbars`, `fline`,
+  `grid_rect`, `rows_shape`, `rect_lab`, `poly_lab`, `bar_chart`, `dual_bar`, `line_graph`, `table_svg`, `lineplot`,
+  `hgrid`, `clock`, `lineray`, `angle_pic`, `sym_pic`, `reg_pts`, `cuboid`, `coord_grid`. Clock numerals and chart
+  axis numbers are marked `data-fixed` so the exam-repeat check ignores them.
+- `--stub` writes `from tests.items import *` and the pair layout; `--plan` shows which lessons go to pre / post.
+- K-G2 banks from branch `unit3-k2`: convert with `P4_CONVERT_K2.md`.
+
 # Unit tests in three versions: how to build every unit (scale plan)
 
 Tim, 28 Nov (UNIT_TEST_DESIGN.md, "Tim's decisions, 28 Nov"): one curriculum unit test per unit, in three versions,

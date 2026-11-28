@@ -1,0 +1,2257 @@
+{
+ "unit": "G4.NBT.1",
+ "name": "Place Value",
+ "grade": "G4",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "essential": {
+   "name": "Essential pacing",
+   "test_week": "W07",
+   "lessons": [
+    "G4_Numbers_to_10000",
+    "G4_Numbers_to_100000",
+    "G4_Numbers_to_1000000",
+    "G4_Powers_of_10",
+    "G4_10_100_1000_10000_100000_more_or_less",
+    "G4_Partition_numbers_to_1000000",
+    "G4_Number_line_to_1000000",
+    "G4_Compare_and_order_numbers_to_1000000",
+    "G4_Round_to_nearest_10_100_or_1000",
+    "G4_Round_within_1000000",
+    "G4_Place_value_10_times_and_one_tenth",
+    "G4_Multiply_divide_multiples_of_10_basic_facts"
+   ],
+   "pre": {
+    "paper": "essential-pre.pdf",
+    "key": "essential-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_NBT_1_L01a",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Numbers_to_10000",
+      "week": "W01",
+      "prompt": "Write the number.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "7,038",
+      "accept": [
+       "7,038",
+       "7038"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G4_NBT_1_L02a",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Numbers_to_100000",
+      "week": "W01",
+      "prompt": "Write the number.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "64,205",
+      "accept": [
+       "64,205",
+       "64205"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Point to the picture."
+     },
+     {
+      "n": 3,
+      "id": "G4_NBT_1_L03a",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Numbers_to_1000000",
+      "week": "W01",
+      "prompt": "Write the number.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "304,519",
+      "accept": [
+       "304,519",
+       "304519"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Point to the picture."
+     },
+     {
+      "n": 4,
+      "id": "G4_NBT_1_L05a",
+      "ccss": "4.NBT.A.1",
+      "lesson": "G4_Powers_of_10",
+      "week": "W02",
+      "prompt": "Fill in.",
+      "stem": "10,000 = 10 × ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "1,000",
+      "accept": [
+       "1,000",
+       "1000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"10,000 equals 10 times blank\""
+     },
+     {
+      "n": 5,
+      "id": "G4_NBT_1_L06a",
+      "ccss": "4.NBT.A.1",
+      "lesson": "G4_10_100_1000_10000_100000_more_or_less",
+      "week": "W02",
+      "prompt": "Find 10,000 more than 245,300.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "255,300",
+      "accept": [
+       "255,300",
+       "255300"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find 10,000 more than 245,300.\""
+     },
+     {
+      "n": 6,
+      "id": "G4_NBT_1_L07a",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Partition_numbers_to_1000000",
+      "week": "W02",
+      "prompt": "Fill in the expanded form of 251,846.",
+      "stem": "200,000 + ___ + 1,000 + ___ + 40 + 6",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "50,000, 800",
+      "accept": [
+       "50,000, 800",
+       "50,000 800",
+       "50000, 800"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "50,000",
+        "kind": "number",
+        "accept": [
+         "50,000",
+         "50000"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "800",
+        "kind": "number",
+        "accept": [
+         "800"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in the expanded form of 251,846.\" Read: \"200,000 plus blank plus 1,000 plus blank plus 40 plus 6\""
+     },
+     {
+      "n": 7,
+      "id": "G4_NBT_1_L08a",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Number_line_to_1000000",
+      "week": "W02",
+      "prompt": "Write the number at the arrow.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "700,000",
+      "accept": [
+       "700,000",
+       "700000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture."
+     },
+     {
+      "n": 8,
+      "id": "G4_NBT_1_L10a",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Compare_and_order_numbers_to_1000000",
+      "week": "W03",
+      "prompt": "Write in order. Start with the greatest.",
+      "stem": "___ ___ ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "450,312, 405,312, 45,312",
+      "accept": [
+       "450,312, 405,312, 45,312",
+       "450,312 405,312 45,312",
+       "450312, 405312, 45312"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "450,312",
+        "kind": "number",
+        "accept": [
+         "450,312",
+         "450312"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "405,312",
+        "kind": "number",
+        "accept": [
+         "405,312",
+         "405312"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "45,312",
+        "kind": "number",
+        "accept": [
+         "45,312",
+         "45312"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write in order. Start with the greatest.\" Point to the picture. Read: \"blank blank blank\""
+     },
+     {
+      "n": 9,
+      "id": "G4_NBT_1_L11a",
+      "ccss": "4.NBT.A.3",
+      "lesson": "G4_Round_to_nearest_10_100_or_1000",
+      "week": "W03",
+      "prompt": "Round 7,846 to the nearest 100.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "7,800",
+      "accept": [
+       "7,800",
+       "7800"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 7,846 to the nearest 100.\""
+     },
+     {
+      "n": 10,
+      "id": "G4_NBT_1_L14a",
+      "ccss": "4.NBT.A.1",
+      "lesson": "G4_Place_value_10_times_and_one_tenth",
+      "week": "W06",
+      "prompt": "Fill in.",
+      "stem": "10 times 40 is ___ .One tenth of 400 is ___ .",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "400, 40",
+      "accept": [
+       "400, 40",
+       "400 40"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "400",
+        "kind": "number",
+        "accept": [
+         "400"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "40",
+        "kind": "number",
+        "accept": [
+         "40"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"10 times 40 is blank. One tenth of 400 is blank.\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "essential-post.pdf",
+    "key": "essential-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_NBT_1_L01b",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Numbers_to_10000",
+      "week": "W01",
+      "prompt": "Write the number.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "5,602",
+      "accept": [
+       "5,602",
+       "5602"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G4_NBT_1_L02b",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Numbers_to_100000",
+      "week": "W01",
+      "prompt": "Write the number.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "38,047",
+      "accept": [
+       "38,047",
+       "38047"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Point to the picture."
+     },
+     {
+      "n": 3,
+      "id": "G4_NBT_1_L03b",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Numbers_to_1000000",
+      "week": "W01",
+      "prompt": "Write the number.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "520,316",
+      "accept": [
+       "520,316",
+       "520316"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Point to the picture."
+     },
+     {
+      "n": 4,
+      "id": "G4_NBT_1_L05b",
+      "ccss": "4.NBT.A.1",
+      "lesson": "G4_Powers_of_10",
+      "week": "W02",
+      "prompt": "Fill in.",
+      "stem": "100,000 = 10 × ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "10,000",
+      "accept": [
+       "10,000",
+       "10000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"100,000 equals 10 times blank\""
+     },
+     {
+      "n": 5,
+      "id": "G4_NBT_1_L06b",
+      "ccss": "4.NBT.A.1",
+      "lesson": "G4_10_100_1000_10000_100000_more_or_less",
+      "week": "W02",
+      "prompt": "Find 10,000 more than 563,140.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "573,140",
+      "accept": [
+       "573,140",
+       "573140"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find 10,000 more than 563,140.\""
+     },
+     {
+      "n": 6,
+      "id": "G4_NBT_1_L07b",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Partition_numbers_to_1000000",
+      "week": "W02",
+      "prompt": "Fill in the expanded form of 368,527.",
+      "stem": "300,000 + ___ + 8,000 + ___ + 20 + 7",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "60,000, 500",
+      "accept": [
+       "60,000, 500",
+       "60,000 500",
+       "60000, 500"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "60,000",
+        "kind": "number",
+        "accept": [
+         "60,000",
+         "60000"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "500",
+        "kind": "number",
+        "accept": [
+         "500"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in the expanded form of 368,527.\" Read: \"300,000 plus blank plus 8,000 plus blank plus 20 plus 7\""
+     },
+     {
+      "n": 7,
+      "id": "G4_NBT_1_L08b",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Number_line_to_1000000",
+      "week": "W02",
+      "prompt": "Write the number at the arrow.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "300,000",
+      "accept": [
+       "300,000",
+       "300000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture."
+     },
+     {
+      "n": 8,
+      "id": "G4_NBT_1_L10b",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Compare_and_order_numbers_to_1000000",
+      "week": "W03",
+      "prompt": "Write in order. Start with the greatest.",
+      "stem": "___ ___ ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "610,245, 601,245, 61,245",
+      "accept": [
+       "610,245, 601,245, 61,245",
+       "610,245 601,245 61,245",
+       "610245, 601245, 61245"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "610,245",
+        "kind": "number",
+        "accept": [
+         "610,245",
+         "610245"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "601,245",
+        "kind": "number",
+        "accept": [
+         "601,245",
+         "601245"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "61,245",
+        "kind": "number",
+        "accept": [
+         "61,245",
+         "61245"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write in order. Start with the greatest.\" Point to the picture. Read: \"blank blank blank\""
+     },
+     {
+      "n": 9,
+      "id": "G4_NBT_1_L13b",
+      "ccss": "4.NBT.A.3",
+      "lesson": "G4_Round_within_1000000",
+      "week": "W03",
+      "prompt": "Round 246,712 to the nearest 10,000.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "250,000",
+      "accept": [
+       "250,000",
+       "250000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 246,712 to the nearest 10,000.\""
+     },
+     {
+      "n": 10,
+      "id": "G4_NBT_1_L15b",
+      "ccss": "4.NBT.B.5 4.NBT.B.6",
+      "lesson": "G4_Multiply_divide_multiples_of_10_basic_facts",
+      "week": "W07",
+      "prompt": "Fill in.",
+      "stem": "40 × 30 = ___ 350 ÷ 7 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "1,200, 50",
+      "accept": [
+       "1,200, 50",
+       "1,200 50",
+       "1200, 50"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "1,200",
+        "kind": "number",
+        "accept": [
+         "1,200",
+         "1200"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "50",
+        "kind": "number",
+        "accept": [
+         "50"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"40 times 30 equals blank 350 divided by 7 equals blank\""
+     }
+    ]
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "test_week": "W07",
+   "lessons": [
+    "G4_Numbers_to_10000",
+    "G4_Numbers_to_100000",
+    "G4_Numbers_to_1000000",
+    "G4_Read_and_write_numbers_to_1000000",
+    "G4_Powers_of_10",
+    "G4_10_100_1000_10000_100000_more_or_less",
+    "G4_Partition_numbers_to_1000000",
+    "G4_Number_line_to_1000000",
+    "G4_Compare_and_order_numbers_to_100000",
+    "G4_Compare_and_order_numbers_to_1000000",
+    "G4_Round_to_nearest_10_100_or_1000",
+    "G4_Round_within_100000",
+    "G4_Round_within_1000000",
+    "G4_Place_value_10_times_and_one_tenth",
+    "G4_Multiply_divide_multiples_of_10_basic_facts"
+   ],
+   "pre": {
+    "paper": "priority-pre.pdf",
+    "key": "priority-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_NBT_1_L01a",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Numbers_to_10000",
+      "week": "W01",
+      "prompt": "Write the number.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "7,038",
+      "accept": [
+       "7,038",
+       "7038"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G4_NBT_1_L02a",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Numbers_to_100000",
+      "week": "W01",
+      "prompt": "Write the number.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "64,205",
+      "accept": [
+       "64,205",
+       "64205"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Point to the picture."
+     },
+     {
+      "n": 3,
+      "id": "G4_NBT_1_L03a",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Numbers_to_1000000",
+      "week": "W01",
+      "prompt": "Write the number.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "304,519",
+      "accept": [
+       "304,519",
+       "304519"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Point to the picture."
+     },
+     {
+      "n": 4,
+      "id": "G4_NBT_1_L04a",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Read_and_write_numbers_to_1000000",
+      "week": "W01",
+      "prompt": "Write the number: forty-two thousand, six hundred five.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "42,605",
+      "accept": [
+       "42,605",
+       "42605"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number: forty-two thousand, six hundred five.\""
+     },
+     {
+      "n": 5,
+      "id": "G4_NBT_1_L05a",
+      "ccss": "4.NBT.A.1",
+      "lesson": "G4_Powers_of_10",
+      "week": "W02",
+      "prompt": "Fill in.",
+      "stem": "10,000 = 10 × ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "1,000",
+      "accept": [
+       "1,000",
+       "1000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"10,000 equals 10 times blank\""
+     },
+     {
+      "n": 6,
+      "id": "G4_NBT_1_L07a",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Partition_numbers_to_1000000",
+      "week": "W02",
+      "prompt": "Fill in the expanded form of 251,846.",
+      "stem": "200,000 + ___ + 1,000 + ___ + 40 + 6",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "50,000, 800",
+      "accept": [
+       "50,000, 800",
+       "50,000 800",
+       "50000, 800"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "50,000",
+        "kind": "number",
+        "accept": [
+         "50,000",
+         "50000"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "800",
+        "kind": "number",
+        "accept": [
+         "800"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in the expanded form of 251,846.\" Read: \"200,000 plus blank plus 1,000 plus blank plus 40 plus 6\""
+     },
+     {
+      "n": 7,
+      "id": "G4_NBT_1_L08a",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Number_line_to_1000000",
+      "week": "W02",
+      "prompt": "Write the number at the arrow.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "700,000",
+      "accept": [
+       "700,000",
+       "700000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture."
+     },
+     {
+      "n": 8,
+      "id": "G4_NBT_1_L10a",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Compare_and_order_numbers_to_1000000",
+      "week": "W03",
+      "prompt": "Write in order. Start with the greatest.",
+      "stem": "___ ___ ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "450,312, 405,312, 45,312",
+      "accept": [
+       "450,312, 405,312, 45,312",
+       "450,312 405,312 45,312",
+       "450312, 405312, 45312"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "450,312",
+        "kind": "number",
+        "accept": [
+         "450,312",
+         "450312"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "405,312",
+        "kind": "number",
+        "accept": [
+         "405,312",
+         "405312"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "45,312",
+        "kind": "number",
+        "accept": [
+         "45,312",
+         "45312"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write in order. Start with the greatest.\" Point to the picture. Read: \"blank blank blank\""
+     },
+     {
+      "n": 9,
+      "id": "G4_NBT_1_L12a",
+      "ccss": "4.NBT.A.3",
+      "lesson": "G4_Round_within_100000",
+      "week": "W03",
+      "prompt": "Round 46,519 to the nearest 10,000.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "50,000",
+      "accept": [
+       "50,000",
+       "50000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 46,519 to the nearest 10,000.\""
+     },
+     {
+      "n": 10,
+      "id": "G4_NBT_1_L14a",
+      "ccss": "4.NBT.A.1",
+      "lesson": "G4_Place_value_10_times_and_one_tenth",
+      "week": "W06",
+      "prompt": "Fill in.",
+      "stem": "10 times 40 is ___ .One tenth of 400 is ___ .",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "400, 40",
+      "accept": [
+       "400, 40",
+       "400 40"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "400",
+        "kind": "number",
+        "accept": [
+         "400"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "40",
+        "kind": "number",
+        "accept": [
+         "40"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"10 times 40 is blank. One tenth of 400 is blank.\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "priority-post.pdf",
+    "key": "priority-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_NBT_1_L01b",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Numbers_to_10000",
+      "week": "W01",
+      "prompt": "Write the number.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "5,602",
+      "accept": [
+       "5,602",
+       "5602"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G4_NBT_1_L02b",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Numbers_to_100000",
+      "week": "W01",
+      "prompt": "Write the number.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "38,047",
+      "accept": [
+       "38,047",
+       "38047"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Point to the picture."
+     },
+     {
+      "n": 3,
+      "id": "G4_NBT_1_L03b",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Numbers_to_1000000",
+      "week": "W01",
+      "prompt": "Write the number.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "520,316",
+      "accept": [
+       "520,316",
+       "520316"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Point to the picture."
+     },
+     {
+      "n": 4,
+      "id": "G4_NBT_1_L04b",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Read_and_write_numbers_to_1000000",
+      "week": "W01",
+      "prompt": "Write the number: sixty-one thousand, three hundred eight.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "61,308",
+      "accept": [
+       "61,308",
+       "61308"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number: sixty-one thousand, three hundred eight.\""
+     },
+     {
+      "n": 5,
+      "id": "G4_NBT_1_L06b",
+      "ccss": "4.NBT.A.1",
+      "lesson": "G4_10_100_1000_10000_100000_more_or_less",
+      "week": "W02",
+      "prompt": "Find 10,000 more than 563,140.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "573,140",
+      "accept": [
+       "573,140",
+       "573140"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find 10,000 more than 563,140.\""
+     },
+     {
+      "n": 6,
+      "id": "G4_NBT_1_L07b",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Partition_numbers_to_1000000",
+      "week": "W02",
+      "prompt": "Fill in the expanded form of 368,527.",
+      "stem": "300,000 + ___ + 8,000 + ___ + 20 + 7",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "60,000, 500",
+      "accept": [
+       "60,000, 500",
+       "60,000 500",
+       "60000, 500"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "60,000",
+        "kind": "number",
+        "accept": [
+         "60,000",
+         "60000"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "500",
+        "kind": "number",
+        "accept": [
+         "500"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in the expanded form of 368,527.\" Read: \"300,000 plus blank plus 8,000 plus blank plus 20 plus 7\""
+     },
+     {
+      "n": 7,
+      "id": "G4_NBT_1_L09b",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Compare_and_order_numbers_to_100000",
+      "week": "W03",
+      "prompt": "Write <, > or =.",
+      "stem": "57,439 ___ 57,394",
+      "choices": [],
+      "picture": false,
+      "kind": "text",
+      "answer": ">",
+      "accept": [
+       ">"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Read: \"57,439 blank 57,394\""
+     },
+     {
+      "n": 8,
+      "id": "G4_NBT_1_L11b",
+      "ccss": "4.NBT.A.3",
+      "lesson": "G4_Round_to_nearest_10_100_or_1000",
+      "week": "W03",
+      "prompt": "Round 3,251 to the nearest 100.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "3,300",
+      "accept": [
+       "3,300",
+       "3300"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 3,251 to the nearest 100.\""
+     },
+     {
+      "n": 9,
+      "id": "G4_NBT_1_L13b",
+      "ccss": "4.NBT.A.3",
+      "lesson": "G4_Round_within_1000000",
+      "week": "W04",
+      "prompt": "Round 246,712 to the nearest 10,000.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "250,000",
+      "accept": [
+       "250,000",
+       "250000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 246,712 to the nearest 10,000.\""
+     },
+     {
+      "n": 10,
+      "id": "G4_NBT_1_L15b",
+      "ccss": "4.NBT.B.5 4.NBT.B.6",
+      "lesson": "G4_Multiply_divide_multiples_of_10_basic_facts",
+      "week": "W07",
+      "prompt": "Fill in.",
+      "stem": "40 × 30 = ___ 350 ÷ 7 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "1,200, 50",
+      "accept": [
+       "1,200, 50",
+       "1,200 50",
+       "1200, 50"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "1,200",
+        "kind": "number",
+        "accept": [
+         "1,200",
+         "1200"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "50",
+        "kind": "number",
+        "accept": [
+         "50"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"40 times 30 equals blank 350 divided by 7 equals blank\""
+     }
+    ]
+   }
+  },
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W06",
+   "lessons": [
+    "G4_Numbers_to_10000",
+    "G4_Numbers_to_100000",
+    "G4_Numbers_to_1000000",
+    "G4_Read_and_write_numbers_to_1000000",
+    "G4_Powers_of_10",
+    "G4_10_100_1000_10000_100000_more_or_less",
+    "G4_Partition_numbers_to_1000000",
+    "G4_Number_line_to_1000000",
+    "G4_Compare_and_order_numbers_to_100000",
+    "G4_Compare_and_order_numbers_to_1000000",
+    "G4_Round_to_nearest_10_100_or_1000",
+    "G4_Round_within_100000",
+    "G4_Round_within_1000000",
+    "G4_Place_value_10_times_and_one_tenth",
+    "G4_Multiply_divide_multiples_of_10_basic_facts"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_NBT_1_L01a",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Numbers_to_10000",
+      "week": "W01",
+      "prompt": "Write the number.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "7,038",
+      "accept": [
+       "7,038",
+       "7038"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G4_NBT_1_L02a",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Numbers_to_100000",
+      "week": "W01",
+      "prompt": "Write the number.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "64,205",
+      "accept": [
+       "64,205",
+       "64205"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Point to the picture."
+     },
+     {
+      "n": 3,
+      "id": "G4_NBT_1_L03a",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Numbers_to_1000000",
+      "week": "W01",
+      "prompt": "Write the number.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "304,519",
+      "accept": [
+       "304,519",
+       "304519"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Point to the picture."
+     },
+     {
+      "n": 4,
+      "id": "G4_NBT_1_L04a",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Read_and_write_numbers_to_1000000",
+      "week": "W01",
+      "prompt": "Write the number: forty-two thousand, six hundred five.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "42,605",
+      "accept": [
+       "42,605",
+       "42605"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number: forty-two thousand, six hundred five.\""
+     },
+     {
+      "n": 5,
+      "id": "G4_NBT_1_L05a",
+      "ccss": "4.NBT.A.1",
+      "lesson": "G4_Powers_of_10",
+      "week": "W01",
+      "prompt": "Fill in.",
+      "stem": "10,000 = 10 × ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "1,000",
+      "accept": [
+       "1,000",
+       "1000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"10,000 equals 10 times blank\""
+     },
+     {
+      "n": 6,
+      "id": "G4_NBT_1_L07a",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Partition_numbers_to_1000000",
+      "week": "W02",
+      "prompt": "Fill in the expanded form of 251,846.",
+      "stem": "200,000 + ___ + 1,000 + ___ + 40 + 6",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "50,000, 800",
+      "accept": [
+       "50,000, 800",
+       "50,000 800",
+       "50000, 800"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "50,000",
+        "kind": "number",
+        "accept": [
+         "50,000",
+         "50000"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "800",
+        "kind": "number",
+        "accept": [
+         "800"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in the expanded form of 251,846.\" Read: \"200,000 plus blank plus 1,000 plus blank plus 40 plus 6\""
+     },
+     {
+      "n": 7,
+      "id": "G4_NBT_1_L08a",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Number_line_to_1000000",
+      "week": "W02",
+      "prompt": "Write the number at the arrow.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "700,000",
+      "accept": [
+       "700,000",
+       "700000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture."
+     },
+     {
+      "n": 8,
+      "id": "G4_NBT_1_L10a",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Compare_and_order_numbers_to_1000000",
+      "week": "W03",
+      "prompt": "Write in order. Start with the greatest.",
+      "stem": "___ ___ ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "450,312, 405,312, 45,312",
+      "accept": [
+       "450,312, 405,312, 45,312",
+       "450,312 405,312 45,312",
+       "450312, 405312, 45312"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "450,312",
+        "kind": "number",
+        "accept": [
+         "450,312",
+         "450312"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "405,312",
+        "kind": "number",
+        "accept": [
+         "405,312",
+         "405312"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "45,312",
+        "kind": "number",
+        "accept": [
+         "45,312",
+         "45312"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write in order. Start with the greatest.\" Point to the picture. Read: \"blank blank blank\""
+     },
+     {
+      "n": 9,
+      "id": "G4_NBT_1_L12a",
+      "ccss": "4.NBT.A.3",
+      "lesson": "G4_Round_within_100000",
+      "week": "W03",
+      "prompt": "Round 46,519 to the nearest 10,000.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "50,000",
+      "accept": [
+       "50,000",
+       "50000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 46,519 to the nearest 10,000.\""
+     },
+     {
+      "n": 10,
+      "id": "G4_NBT_1_L14a",
+      "ccss": "4.NBT.A.1",
+      "lesson": "G4_Place_value_10_times_and_one_tenth",
+      "week": "W05",
+      "prompt": "Fill in.",
+      "stem": "10 times 40 is ___ .One tenth of 400 is ___ .",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "400, 40",
+      "accept": [
+       "400, 40",
+       "400 40"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "400",
+        "kind": "number",
+        "accept": [
+         "400"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "40",
+        "kind": "number",
+        "accept": [
+         "40"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"10 times 40 is blank. One tenth of 400 is blank.\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_NBT_1_L01b",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Numbers_to_10000",
+      "week": "W01",
+      "prompt": "Write the number.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "5,602",
+      "accept": [
+       "5,602",
+       "5602"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G4_NBT_1_L02b",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Numbers_to_100000",
+      "week": "W01",
+      "prompt": "Write the number.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "38,047",
+      "accept": [
+       "38,047",
+       "38047"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Point to the picture."
+     },
+     {
+      "n": 3,
+      "id": "G4_NBT_1_L03b",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Numbers_to_1000000",
+      "week": "W01",
+      "prompt": "Write the number.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "520,316",
+      "accept": [
+       "520,316",
+       "520316"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Point to the picture."
+     },
+     {
+      "n": 4,
+      "id": "G4_NBT_1_L04b",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Read_and_write_numbers_to_1000000",
+      "week": "W01",
+      "prompt": "Write the number: sixty-one thousand, three hundred eight.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "61,308",
+      "accept": [
+       "61,308",
+       "61308"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number: sixty-one thousand, three hundred eight.\""
+     },
+     {
+      "n": 5,
+      "id": "G4_NBT_1_L06b",
+      "ccss": "4.NBT.A.1",
+      "lesson": "G4_10_100_1000_10000_100000_more_or_less",
+      "week": "W02",
+      "prompt": "Find 10,000 more than 563,140.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "573,140",
+      "accept": [
+       "573,140",
+       "573140"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find 10,000 more than 563,140.\""
+     },
+     {
+      "n": 6,
+      "id": "G4_NBT_1_L07b",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Partition_numbers_to_1000000",
+      "week": "W02",
+      "prompt": "Fill in the expanded form of 368,527.",
+      "stem": "300,000 + ___ + 8,000 + ___ + 20 + 7",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "60,000, 500",
+      "accept": [
+       "60,000, 500",
+       "60,000 500",
+       "60000, 500"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "60,000",
+        "kind": "number",
+        "accept": [
+         "60,000",
+         "60000"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "500",
+        "kind": "number",
+        "accept": [
+         "500"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in the expanded form of 368,527.\" Read: \"300,000 plus blank plus 8,000 plus blank plus 20 plus 7\""
+     },
+     {
+      "n": 7,
+      "id": "G4_NBT_1_L09b",
+      "ccss": "4.NBT.A.2",
+      "lesson": "G4_Compare_and_order_numbers_to_100000",
+      "week": "W02",
+      "prompt": "Write <, > or =.",
+      "stem": "57,439 ___ 57,394",
+      "choices": [],
+      "picture": false,
+      "kind": "text",
+      "answer": ">",
+      "accept": [
+       ">"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Read: \"57,439 blank 57,394\""
+     },
+     {
+      "n": 8,
+      "id": "G4_NBT_1_L11b",
+      "ccss": "4.NBT.A.3",
+      "lesson": "G4_Round_to_nearest_10_100_or_1000",
+      "week": "W03",
+      "prompt": "Round 3,251 to the nearest 100.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "3,300",
+      "accept": [
+       "3,300",
+       "3300"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 3,251 to the nearest 100.\""
+     },
+     {
+      "n": 9,
+      "id": "G4_NBT_1_L13b",
+      "ccss": "4.NBT.A.3",
+      "lesson": "G4_Round_within_1000000",
+      "week": "W03",
+      "prompt": "Round 246,712 to the nearest 10,000.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "250,000",
+      "accept": [
+       "250,000",
+       "250000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 246,712 to the nearest 10,000.\""
+     },
+     {
+      "n": 10,
+      "id": "G4_NBT_1_L15b",
+      "ccss": "4.NBT.B.5 4.NBT.B.6",
+      "lesson": "G4_Multiply_divide_multiples_of_10_basic_facts",
+      "week": "W06",
+      "prompt": "Fill in.",
+      "stem": "40 × 30 = ___ 350 ÷ 7 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "1,200, 50",
+      "accept": [
+       "1,200, 50",
+       "1,200 50",
+       "1200, 50"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "1,200",
+        "kind": "number",
+        "accept": [
+         "1,200",
+         "1200"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "50",
+        "kind": "number",
+        "accept": [
+         "50"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"40 times 30 equals blank 350 divided by 7 equals blank\""
+     }
+    ]
+   }
+  }
+ }
+}

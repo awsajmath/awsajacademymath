@@ -199,7 +199,7 @@ def _nums(text):
 def item_text(it):
     """everything a student or the key sees: prompt, work, the words and numbers in the pictures, the answer."""
     t = ' '.join(str(it.get(k) or '') for k in ('prompt', 'work', 'svg'))
-    labels = ' '.join(re.findall(r'<(?:text|tspan)\b[^>]*>([^<]*)', t))
+    labels = ' '.join(re.findall(r'<(?:text|tspan)\b(?![^>]*data-fixed)[^>]*>([^<]*)', t))   # data-fixed: clock dial numerals
     t = re.sub(r'<svg\b.*?</svg>', ' ', t, flags=re.S)
     t = re.sub(r'<[^>]+>', ' ', t) + ' ' + labels
     t = IT.strip_keys(t)
@@ -266,7 +266,8 @@ GKEY = {0: 'K', 1: 'G1', 2: 'G2', 3: 'G3', 4: 'G4', 5: 'G5'}
 
 # ------------------------------------------------------------------ the content gate
 CCSS_RE = re.compile(r'^(K|[1-8])\.(CC|OA|NBT|NF|MD|G|NS|RP)\.[A-D]\.\d+(\.[a-z])?$')
-VERBS = {'write', 'circle', 'draw', 'count', 'match', 'color', 'find', 'fill', 'round', 'explain', 'partition', 'use', 'look', 'order'}
+VERBS = {'write', 'circle', 'draw', 'count', 'match', 'color', 'find', 'fill', 'round', 'explain', 'partition', 'use', 'look', 'order',
+         'add', 'subtract', 'multiply', 'divide', 'estimate', 'convert', 'solve', 'name', 'measure', 'compare', 'read', 'shade', 'plot', 'start', 'work', 'simplify', 'link'}
 MONEY_US = re.compile(r'[$¢]|\b(?:cents?|dollars?|penny|pennies|nickels?|dimes?)\b', re.I)
 
 

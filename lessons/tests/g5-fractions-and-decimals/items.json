@@ -1,0 +1,1203 @@
+{
+ "unit": "G5.NF.3",
+ "name": "Fractions and Decimals",
+ "grade": "G5",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "essential": {
+   "name": "Essential pacing",
+   "test_week": "W19",
+   "lessons": [
+    "G5_Decimal_and_fraction_equivalents",
+    "G5_Fractions_as_division"
+   ],
+   "pre": {
+    "paper": "essential-pre.pdf",
+    "key": "essential-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_NF_3_L01a",
+      "ccss": "4.NF.C.6",
+      "lesson": "G5_Decimal_and_fraction_equivalents",
+      "week": "W19",
+      "prompt": "Write the shaded part as a decimal.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "0.47",
+      "accept": [
+       "0.47",
+       ".47"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the shaded part as a decimal.\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G5_NF_3_L01c",
+      "ccss": "4.NF.C.6",
+      "lesson": "G5_Decimal_and_fraction_equivalents",
+      "week": "W19",
+      "prompt": "Write as a decimal.",
+      "stem": "7/100 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.07",
+      "accept": [
+       "0.07",
+       ".07"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write as a decimal.\" Read: \"7 hundredths equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G5_NF_3_L01e",
+      "ccss": "4.NF.C.6",
+      "lesson": "G5_Decimal_and_fraction_equivalents",
+      "week": "W19",
+      "prompt": "Write as a decimal.",
+      "stem": "3/5 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.6",
+      "accept": [
+       "0.6",
+       ".6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write as a decimal.\" Read: \"3 fifths equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G5_NF_3_L02a",
+      "ccss": "5.NF.B.3",
+      "lesson": "G5_Fractions_as_division",
+      "week": "W19",
+      "prompt": "Write the fraction as a division.",
+      "stem": "3/7 = ___ ÷ ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "3, 7",
+      "accept": [
+       "3, 7",
+       "3 7",
+       "3 ÷ 7"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "3",
+        "kind": "number",
+        "accept": [
+         "3"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "7",
+        "kind": "number",
+        "accept": [
+         "7"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the fraction as a division.\" Read: \"3 sevenths equals blank divided by blank\""
+     },
+     {
+      "n": 5,
+      "id": "G5_NF_3_L02c",
+      "ccss": "5.NF.B.3",
+      "lesson": "G5_Fractions_as_division",
+      "week": "W19",
+      "prompt": "Write the division as a fraction.",
+      "stem": "4 ÷ 9 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "4/9",
+      "accept": [
+       "4/9",
+       "4 / 9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the division as a fraction.\" Read: \"4 divided by 9 equals blank over blank\""
+     },
+     {
+      "n": 6,
+      "id": "G5_NF_3_L02e",
+      "ccss": "5.NF.B.3",
+      "lesson": "G5_Fractions_as_division",
+      "week": "W19",
+      "prompt": "Find how much each child gets.",
+      "stem": "3 pizzas are shared by 4 children.___/___ of a pizza",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "3/4",
+      "accept": [
+       "3/4",
+       "3 / 4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find how much each child gets.\" Read: \"3 pizzas are shared by 4 children. blank over blank of a pizza\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "essential-post.pdf",
+    "key": "essential-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_NF_3_L01b",
+      "ccss": "4.NF.C.6",
+      "lesson": "G5_Decimal_and_fraction_equivalents",
+      "week": "W19",
+      "prompt": "Write the shaded part as a decimal.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "0.71",
+      "accept": [
+       "0.71",
+       ".71"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the shaded part as a decimal.\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G5_NF_3_L01d",
+      "ccss": "4.NF.C.6",
+      "lesson": "G5_Decimal_and_fraction_equivalents",
+      "week": "W19",
+      "prompt": "Write as a decimal.",
+      "stem": "3/100 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.03",
+      "accept": [
+       "0.03",
+       ".03"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write as a decimal.\" Read: \"3 hundredths equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G5_NF_3_L01f",
+      "ccss": "4.NF.C.6",
+      "lesson": "G5_Decimal_and_fraction_equivalents",
+      "week": "W19",
+      "prompt": "Write as a decimal.",
+      "stem": "2/5 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.4",
+      "accept": [
+       "0.4",
+       ".4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write as a decimal.\" Read: \"2 fifths equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G5_NF_3_L02b",
+      "ccss": "5.NF.B.3",
+      "lesson": "G5_Fractions_as_division",
+      "week": "W19",
+      "prompt": "Write the fraction as a division.",
+      "stem": "5/9 = ___ ÷ ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "5, 9",
+      "accept": [
+       "5, 9",
+       "5 9",
+       "5 ÷ 9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "5",
+        "kind": "number",
+        "accept": [
+         "5"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "9",
+        "kind": "number",
+        "accept": [
+         "9"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the fraction as a division.\" Read: \"5 ninths equals blank divided by blank\""
+     },
+     {
+      "n": 5,
+      "id": "G5_NF_3_L02d",
+      "ccss": "5.NF.B.3",
+      "lesson": "G5_Fractions_as_division",
+      "week": "W19",
+      "prompt": "Write the division as a fraction.",
+      "stem": "6 ÷ 11 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "6/11",
+      "accept": [
+       "6/11",
+       "6 / 11"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the division as a fraction.\" Read: \"6 divided by 11 equals blank over blank\""
+     },
+     {
+      "n": 6,
+      "id": "G5_NF_3_L02f",
+      "ccss": "5.NF.B.3",
+      "lesson": "G5_Fractions_as_division",
+      "week": "W19",
+      "prompt": "Find how much each child gets.",
+      "stem": "2 cakes are shared by 5 children.___/___ of a cake",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "2/5",
+      "accept": [
+       "2/5",
+       "2 / 5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find how much each child gets.\" Read: \"2 cakes are shared by 5 children. blank over blank of a cake\""
+     }
+    ]
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "test_week": "W19",
+   "lessons": [
+    "G5_Decimal_and_fraction_equivalents",
+    "G5_Fractions_as_division"
+   ],
+   "pre": {
+    "paper": "priority-pre.pdf",
+    "key": "priority-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_NF_3_L01a",
+      "ccss": "4.NF.C.6",
+      "lesson": "G5_Decimal_and_fraction_equivalents",
+      "week": "W19",
+      "prompt": "Write the shaded part as a decimal.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "0.47",
+      "accept": [
+       "0.47",
+       ".47"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the shaded part as a decimal.\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G5_NF_3_L01c",
+      "ccss": "4.NF.C.6",
+      "lesson": "G5_Decimal_and_fraction_equivalents",
+      "week": "W19",
+      "prompt": "Write as a decimal.",
+      "stem": "7/100 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.07",
+      "accept": [
+       "0.07",
+       ".07"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write as a decimal.\" Read: \"7 hundredths equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G5_NF_3_L01e",
+      "ccss": "4.NF.C.6",
+      "lesson": "G5_Decimal_and_fraction_equivalents",
+      "week": "W19",
+      "prompt": "Write as a decimal.",
+      "stem": "3/5 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.6",
+      "accept": [
+       "0.6",
+       ".6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write as a decimal.\" Read: \"3 fifths equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G5_NF_3_L02a",
+      "ccss": "5.NF.B.3",
+      "lesson": "G5_Fractions_as_division",
+      "week": "W19",
+      "prompt": "Write the fraction as a division.",
+      "stem": "3/7 = ___ ÷ ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "3, 7",
+      "accept": [
+       "3, 7",
+       "3 7",
+       "3 ÷ 7"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "3",
+        "kind": "number",
+        "accept": [
+         "3"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "7",
+        "kind": "number",
+        "accept": [
+         "7"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the fraction as a division.\" Read: \"3 sevenths equals blank divided by blank\""
+     },
+     {
+      "n": 5,
+      "id": "G5_NF_3_L02c",
+      "ccss": "5.NF.B.3",
+      "lesson": "G5_Fractions_as_division",
+      "week": "W19",
+      "prompt": "Write the division as a fraction.",
+      "stem": "4 ÷ 9 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "4/9",
+      "accept": [
+       "4/9",
+       "4 / 9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the division as a fraction.\" Read: \"4 divided by 9 equals blank over blank\""
+     },
+     {
+      "n": 6,
+      "id": "G5_NF_3_L02e",
+      "ccss": "5.NF.B.3",
+      "lesson": "G5_Fractions_as_division",
+      "week": "W19",
+      "prompt": "Find how much each child gets.",
+      "stem": "3 pizzas are shared by 4 children.___/___ of a pizza",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "3/4",
+      "accept": [
+       "3/4",
+       "3 / 4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find how much each child gets.\" Read: \"3 pizzas are shared by 4 children. blank over blank of a pizza\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "priority-post.pdf",
+    "key": "priority-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_NF_3_L01b",
+      "ccss": "4.NF.C.6",
+      "lesson": "G5_Decimal_and_fraction_equivalents",
+      "week": "W19",
+      "prompt": "Write the shaded part as a decimal.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "0.71",
+      "accept": [
+       "0.71",
+       ".71"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the shaded part as a decimal.\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G5_NF_3_L01d",
+      "ccss": "4.NF.C.6",
+      "lesson": "G5_Decimal_and_fraction_equivalents",
+      "week": "W19",
+      "prompt": "Write as a decimal.",
+      "stem": "3/100 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.03",
+      "accept": [
+       "0.03",
+       ".03"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write as a decimal.\" Read: \"3 hundredths equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G5_NF_3_L01f",
+      "ccss": "4.NF.C.6",
+      "lesson": "G5_Decimal_and_fraction_equivalents",
+      "week": "W19",
+      "prompt": "Write as a decimal.",
+      "stem": "2/5 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.4",
+      "accept": [
+       "0.4",
+       ".4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write as a decimal.\" Read: \"2 fifths equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G5_NF_3_L02b",
+      "ccss": "5.NF.B.3",
+      "lesson": "G5_Fractions_as_division",
+      "week": "W19",
+      "prompt": "Write the fraction as a division.",
+      "stem": "5/9 = ___ ÷ ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "5, 9",
+      "accept": [
+       "5, 9",
+       "5 9",
+       "5 ÷ 9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "5",
+        "kind": "number",
+        "accept": [
+         "5"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "9",
+        "kind": "number",
+        "accept": [
+         "9"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the fraction as a division.\" Read: \"5 ninths equals blank divided by blank\""
+     },
+     {
+      "n": 5,
+      "id": "G5_NF_3_L02d",
+      "ccss": "5.NF.B.3",
+      "lesson": "G5_Fractions_as_division",
+      "week": "W19",
+      "prompt": "Write the division as a fraction.",
+      "stem": "6 ÷ 11 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "6/11",
+      "accept": [
+       "6/11",
+       "6 / 11"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the division as a fraction.\" Read: \"6 divided by 11 equals blank over blank\""
+     },
+     {
+      "n": 6,
+      "id": "G5_NF_3_L02f",
+      "ccss": "5.NF.B.3",
+      "lesson": "G5_Fractions_as_division",
+      "week": "W19",
+      "prompt": "Find how much each child gets.",
+      "stem": "2 cakes are shared by 5 children.___/___ of a cake",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "2/5",
+      "accept": [
+       "2/5",
+       "2 / 5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find how much each child gets.\" Read: \"2 cakes are shared by 5 children. blank over blank of a cake\""
+     }
+    ]
+   }
+  },
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W19",
+   "lessons": [
+    "G5_Decimal_and_fraction_equivalents",
+    "G5_Fractions_as_division"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_NF_3_L01a",
+      "ccss": "4.NF.C.6",
+      "lesson": "G5_Decimal_and_fraction_equivalents",
+      "week": "W19",
+      "prompt": "Write the shaded part as a decimal.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "0.47",
+      "accept": [
+       "0.47",
+       ".47"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the shaded part as a decimal.\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G5_NF_3_L01c",
+      "ccss": "4.NF.C.6",
+      "lesson": "G5_Decimal_and_fraction_equivalents",
+      "week": "W19",
+      "prompt": "Write as a decimal.",
+      "stem": "7/100 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.07",
+      "accept": [
+       "0.07",
+       ".07"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write as a decimal.\" Read: \"7 hundredths equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G5_NF_3_L01e",
+      "ccss": "4.NF.C.6",
+      "lesson": "G5_Decimal_and_fraction_equivalents",
+      "week": "W19",
+      "prompt": "Write as a decimal.",
+      "stem": "3/5 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.6",
+      "accept": [
+       "0.6",
+       ".6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write as a decimal.\" Read: \"3 fifths equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G5_NF_3_L02a",
+      "ccss": "5.NF.B.3",
+      "lesson": "G5_Fractions_as_division",
+      "week": "W19",
+      "prompt": "Write the fraction as a division.",
+      "stem": "3/7 = ___ ÷ ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "3, 7",
+      "accept": [
+       "3, 7",
+       "3 7",
+       "3 ÷ 7"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "3",
+        "kind": "number",
+        "accept": [
+         "3"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "7",
+        "kind": "number",
+        "accept": [
+         "7"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the fraction as a division.\" Read: \"3 sevenths equals blank divided by blank\""
+     },
+     {
+      "n": 5,
+      "id": "G5_NF_3_L02c",
+      "ccss": "5.NF.B.3",
+      "lesson": "G5_Fractions_as_division",
+      "week": "W19",
+      "prompt": "Write the division as a fraction.",
+      "stem": "4 ÷ 9 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "4/9",
+      "accept": [
+       "4/9",
+       "4 / 9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the division as a fraction.\" Read: \"4 divided by 9 equals blank over blank\""
+     },
+     {
+      "n": 6,
+      "id": "G5_NF_3_L02e",
+      "ccss": "5.NF.B.3",
+      "lesson": "G5_Fractions_as_division",
+      "week": "W19",
+      "prompt": "Find how much each child gets.",
+      "stem": "3 pizzas are shared by 4 children.___/___ of a pizza",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "3/4",
+      "accept": [
+       "3/4",
+       "3 / 4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find how much each child gets.\" Read: \"3 pizzas are shared by 4 children. blank over blank of a pizza\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_NF_3_L01b",
+      "ccss": "4.NF.C.6",
+      "lesson": "G5_Decimal_and_fraction_equivalents",
+      "week": "W19",
+      "prompt": "Write the shaded part as a decimal.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "0.71",
+      "accept": [
+       "0.71",
+       ".71"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the shaded part as a decimal.\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G5_NF_3_L01d",
+      "ccss": "4.NF.C.6",
+      "lesson": "G5_Decimal_and_fraction_equivalents",
+      "week": "W19",
+      "prompt": "Write as a decimal.",
+      "stem": "3/100 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.03",
+      "accept": [
+       "0.03",
+       ".03"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write as a decimal.\" Read: \"3 hundredths equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G5_NF_3_L01f",
+      "ccss": "4.NF.C.6",
+      "lesson": "G5_Decimal_and_fraction_equivalents",
+      "week": "W19",
+      "prompt": "Write as a decimal.",
+      "stem": "2/5 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "0.4",
+      "accept": [
+       "0.4",
+       ".4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write as a decimal.\" Read: \"2 fifths equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G5_NF_3_L02b",
+      "ccss": "5.NF.B.3",
+      "lesson": "G5_Fractions_as_division",
+      "week": "W19",
+      "prompt": "Write the fraction as a division.",
+      "stem": "5/9 = ___ ÷ ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "5, 9",
+      "accept": [
+       "5, 9",
+       "5 9",
+       "5 ÷ 9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "5",
+        "kind": "number",
+        "accept": [
+         "5"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "9",
+        "kind": "number",
+        "accept": [
+         "9"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the fraction as a division.\" Read: \"5 ninths equals blank divided by blank\""
+     },
+     {
+      "n": 5,
+      "id": "G5_NF_3_L02d",
+      "ccss": "5.NF.B.3",
+      "lesson": "G5_Fractions_as_division",
+      "week": "W19",
+      "prompt": "Write the division as a fraction.",
+      "stem": "6 ÷ 11 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "6/11",
+      "accept": [
+       "6/11",
+       "6 / 11"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the division as a fraction.\" Read: \"6 divided by 11 equals blank over blank\""
+     },
+     {
+      "n": 6,
+      "id": "G5_NF_3_L02f",
+      "ccss": "5.NF.B.3",
+      "lesson": "G5_Fractions_as_division",
+      "week": "W19",
+      "prompt": "Find how much each child gets.",
+      "stem": "2 cakes are shared by 5 children.___/___ of a cake",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "2/5",
+      "accept": [
+       "2/5",
+       "2 / 5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find how much each child gets.\" Read: \"2 cakes are shared by 5 children. blank over blank of a cake\""
+     }
+    ]
+   }
+  }
+ }
+}

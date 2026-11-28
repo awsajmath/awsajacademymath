@@ -1,0 +1,462 @@
+{
+ "unit": "G5.OA.3",
+ "name": "Projects & Taskmaster",
+ "grade": "G5",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W38",
+   "lessons": [
+    "G5_Consolidation_of_arithmetic",
+    "G5_Problem_solving_across_strands",
+    "G5_Endofyear_investigation_projects",
+    "G5_Reasoning_tasks"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_OA_3_L01a",
+      "ccss": "5.OA.A.1",
+      "lesson": "G5_Consolidation_of_arithmetic",
+      "week": "W38",
+      "prompt": "Find the value.",
+      "stem": "4 × (6 + 3) = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "36",
+      "accept": [
+       "36"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the value.\" Read: \"4 times (6 plus 3) equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G5_OA_3_L01c",
+      "ccss": "5.OA.A.1",
+      "lesson": "G5_Consolidation_of_arithmetic",
+      "week": "W38",
+      "prompt": "Find the value.",
+      "stem": "20 − 3 × 4 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "8",
+      "accept": [
+       "8"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the value.\" Read: \"20 minus 3 times 4 equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G5_OA_3_L02a",
+      "ccss": "5.NBT.B.7",
+      "lesson": "G5_Problem_solving_across_strands",
+      "week": "W38",
+      "prompt": "Find the change.",
+      "stem": "Sara has QR 20. She buys a book for QR 7.50.QR ___",
+      "choices": [],
+      "picture": false,
+      "kind": "money",
+      "answer": "12.50",
+      "accept": [
+       "12.50",
+       "QR 12.50",
+       "12.50 QR",
+       "12.5 QR"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "money",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the change.\" Read: \"Sara has QR 20. She buys a book for QR 7.50. QR blank\""
+     },
+     {
+      "n": 4,
+      "id": "G5_OA_3_L02c",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Problem_solving_across_strands",
+      "week": "W38",
+      "prompt": "Find the length of each piece in cm.",
+      "stem": "A 4 m rope is cut into 5 equal pieces. ___ cm",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "80",
+      "accept": [
+       "80",
+       "80 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the length of each piece in cm.\" Read: \"A 4 m rope is cut into 5 equal pieces. blank cm\""
+     },
+     {
+      "n": 5,
+      "id": "G5_OA_3_L03a",
+      "ccss": "5.MD.C.5",
+      "lesson": "G5_Endofyear_investigation_projects",
+      "week": "W38",
+      "prompt": "Find the volume.",
+      "stem": "A box is 5 cm long, 4 cm wide and 3 cm high. ___ cubic cm",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "60",
+      "accept": [
+       "60",
+       "60 cubic cm",
+       "60 cm³"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the volume.\" Read: \"A box is 5 cm long, 4 cm wide and 3 cm high. blank cubic cm\""
+     },
+     {
+      "n": 6,
+      "id": "G5_OA_3_L03c",
+      "ccss": "5.MD.B.2",
+      "lesson": "G5_Endofyear_investigation_projects",
+      "week": "W38",
+      "prompt": "Find the mean.",
+      "stem": "Rain: 4 mm, 7 mm, 10 mmMean = ___ mm",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "7",
+      "accept": [
+       "7",
+       "7 mm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the mean.\" Read: \"Rain: 4 mm, 7 mm, 10 mm Mean equals blank mm\""
+     },
+     {
+      "n": 7,
+      "id": "G5_OA_3_L04a",
+      "ccss": "5.NBT.A.3.b",
+      "lesson": "G5_Reasoning_tasks",
+      "week": "W38",
+      "prompt": "Write <, > or =.",
+      "stem": "0.45 ___ 0.5",
+      "choices": [],
+      "picture": false,
+      "kind": "text",
+      "answer": "<",
+      "accept": [
+       "<"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Read: \"0.45 blank 0.5\""
+     },
+     {
+      "n": 8,
+      "id": "G5_OA_3_L04c",
+      "ccss": "5.G.B.3",
+      "lesson": "G5_Reasoning_tasks",
+      "week": "W38",
+      "prompt": "Circle one: a square is a rectangle.",
+      "stem": "",
+      "choices": [
+       "always",
+       "sometimes",
+       "never"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle always",
+      "accept": [
+       "always"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle one: a square is a rectangle.\" Read the choices: \"always\"; \"sometimes\"; \"never\"."
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_OA_3_L01b",
+      "ccss": "5.OA.A.1",
+      "lesson": "G5_Consolidation_of_arithmetic",
+      "week": "W38",
+      "prompt": "Find the value.",
+      "stem": "(12 − 5) × 3 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "21",
+      "accept": [
+       "21"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the value.\" Read: \"(12 minus 5) times 3 equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G5_OA_3_L01d",
+      "ccss": "5.OA.A.1",
+      "lesson": "G5_Consolidation_of_arithmetic",
+      "week": "W38",
+      "prompt": "Find the value.",
+      "stem": "18 + 12 ÷ 4 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "21",
+      "accept": [
+       "21"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the value.\" Read: \"18 plus 12 divided by 4 equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G5_OA_3_L02b",
+      "ccss": "5.NBT.B.7",
+      "lesson": "G5_Problem_solving_across_strands",
+      "week": "W38",
+      "prompt": "Find the change.",
+      "stem": "Omar has QR 50. He buys shoes for QR 36.25.QR ___",
+      "choices": [],
+      "picture": false,
+      "kind": "money",
+      "answer": "13.75",
+      "accept": [
+       "13.75",
+       "QR 13.75",
+       "13.75 QR"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "money",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the change.\" Read: \"Omar has QR 50. He buys shoes for QR 36.25. QR blank\""
+     },
+     {
+      "n": 4,
+      "id": "G5_OA_3_L02d",
+      "ccss": "5.MD.A.1",
+      "lesson": "G5_Problem_solving_across_strands",
+      "week": "W38",
+      "prompt": "Find the length of each piece in cm.",
+      "stem": "A 2 m ribbon is cut into 8 equal pieces. ___ cm",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "25",
+      "accept": [
+       "25",
+       "25 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the length of each piece in cm.\" Read: \"A 2 m ribbon is cut into 8 equal pieces. blank cm\""
+     },
+     {
+      "n": 5,
+      "id": "G5_OA_3_L03b",
+      "ccss": "5.MD.C.5",
+      "lesson": "G5_Endofyear_investigation_projects",
+      "week": "W38",
+      "prompt": "Find the volume.",
+      "stem": "A box is 6 cm long, 3 cm wide and 2 cm high. ___ cubic cm",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "36",
+      "accept": [
+       "36",
+       "36 cubic cm",
+       "36 cm³"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the volume.\" Read: \"A box is 6 cm long, 3 cm wide and 2 cm high. blank cubic cm\""
+     },
+     {
+      "n": 6,
+      "id": "G5_OA_3_L03d",
+      "ccss": "5.MD.B.2",
+      "lesson": "G5_Endofyear_investigation_projects",
+      "week": "W38",
+      "prompt": "Find the mean.",
+      "stem": "Temperatures: 21°, 24°, 27°Mean = ___ °",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "24",
+      "accept": [
+       "24",
+       "24°"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the mean.\" Read: \"Temperatures: 21°, 24°, 27° Mean equals blank°\""
+     },
+     {
+      "n": 7,
+      "id": "G5_OA_3_L04b",
+      "ccss": "5.NBT.A.3.b",
+      "lesson": "G5_Reasoning_tasks",
+      "week": "W38",
+      "prompt": "Write <, > or =.",
+      "stem": "0.7 ___ 0.68",
+      "choices": [],
+      "picture": false,
+      "kind": "text",
+      "answer": ">",
+      "accept": [
+       ">"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Read: \"0.7 blank 0.68\""
+     },
+     {
+      "n": 8,
+      "id": "G5_OA_3_L04d",
+      "ccss": "5.G.B.3",
+      "lesson": "G5_Reasoning_tasks",
+      "week": "W38",
+      "prompt": "Circle one: a rectangle is a square.",
+      "stem": "",
+      "choices": [
+       "always",
+       "sometimes",
+       "never"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle sometimes",
+      "accept": [
+       "sometimes"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle one: a rectangle is a square.\" Read the choices: \"always\"; \"sometimes\"; \"never\"."
+     }
+    ]
+   }
+  }
+ }
+}

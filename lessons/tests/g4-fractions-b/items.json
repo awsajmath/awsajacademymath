@@ -1,0 +1,1178 @@
+{
+ "unit": "G4.NF.2",
+ "name": "Fractions B",
+ "grade": "G4",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "essential": {
+   "name": "Essential pacing",
+   "test_week": "W17",
+   "lessons": [
+    "G4_Multiply_a_unit_fraction_by_an_integer",
+    "G4_Multiply_a_non_unit_fraction_by_an_integer",
+    "G4_Calculate_a_fraction_of_a_quantity",
+    "G4_Fraction_of_an_amount"
+   ],
+   "pre": {
+    "paper": "essential-pre.pdf",
+    "key": "essential-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_NF_2_L01a",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Multiply_a_unit_fraction_by_an_integer",
+      "week": "W16",
+      "prompt": "Multiply.",
+      "stem": "1/5 × 3 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "3/5",
+      "accept": [
+       "3/5",
+       "3 / 5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"1 fifth times 3 equals blank over blank\""
+     },
+     {
+      "n": 2,
+      "id": "G4_NF_2_L01c",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Multiply_a_unit_fraction_by_an_integer",
+      "week": "W16",
+      "prompt": "Multiply.",
+      "stem": "1/6 × 4 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "4/6",
+      "accept": [
+       "4/6",
+       "4 / 6",
+       "2/3"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"1 sixth times 4 equals blank over blank\""
+     },
+     {
+      "n": 3,
+      "id": "G4_NF_2_L02a",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Multiply_a_non_unit_fraction_by_an_integer",
+      "week": "W16",
+      "prompt": "Multiply.",
+      "stem": "2/9 × 4 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "8/9",
+      "accept": [
+       "8/9",
+       "8 / 9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"2 ninths times 4 equals blank over blank\""
+     },
+     {
+      "n": 4,
+      "id": "G4_NF_2_L02c",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Multiply_a_non_unit_fraction_by_an_integer",
+      "week": "W16",
+      "prompt": "Multiply.",
+      "stem": "3/5 × 2 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "6/5",
+      "accept": [
+       "6/5",
+       "6 / 5",
+       "1 1/5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"3 fifths times 2 equals blank over blank\""
+     },
+     {
+      "n": 5,
+      "id": "G4_NF_2_L04a",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Calculate_a_fraction_of_a_quantity",
+      "week": "W17",
+      "prompt": "Find 1/5 of 30.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find 1 fifth of 30.\""
+     },
+     {
+      "n": 6,
+      "id": "G4_NF_2_L04c",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Calculate_a_fraction_of_a_quantity",
+      "week": "W17",
+      "prompt": "Find 2/5 of 20.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "8",
+      "accept": [
+       "8"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find 2 fifths of 20.\""
+     },
+     {
+      "n": 7,
+      "id": "G4_NF_2_L05a",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Fraction_of_an_amount",
+      "week": "W17",
+      "prompt": "Find 2/3 of 27.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "18",
+      "accept": [
+       "18"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find 2 thirds of 27.\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "essential-post.pdf",
+    "key": "essential-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_NF_2_L01b",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Multiply_a_unit_fraction_by_an_integer",
+      "week": "W16",
+      "prompt": "Multiply.",
+      "stem": "1/8 × 5 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "5/8",
+      "accept": [
+       "5/8",
+       "5 / 8"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"1 eighth times 5 equals blank over blank\""
+     },
+     {
+      "n": 2,
+      "id": "G4_NF_2_L01d",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Multiply_a_unit_fraction_by_an_integer",
+      "week": "W16",
+      "prompt": "Multiply.",
+      "stem": "1/9 × 2 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "2/9",
+      "accept": [
+       "2/9",
+       "2 / 9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"1 ninth times 2 equals blank over blank\""
+     },
+     {
+      "n": 3,
+      "id": "G4_NF_2_L02b",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Multiply_a_non_unit_fraction_by_an_integer",
+      "week": "W16",
+      "prompt": "Multiply.",
+      "stem": "3/10 × 3 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "9/10",
+      "accept": [
+       "9/10",
+       "9 / 10"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"3 tenths times 3 equals blank over blank\""
+     },
+     {
+      "n": 4,
+      "id": "G4_NF_2_L02d",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Multiply_a_non_unit_fraction_by_an_integer",
+      "week": "W16",
+      "prompt": "Multiply.",
+      "stem": "3/4 × 3 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "9/4",
+      "accept": [
+       "9/4",
+       "9 / 4",
+       "2 1/4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"3 fourths times 3 equals blank over blank\""
+     },
+     {
+      "n": 5,
+      "id": "G4_NF_2_L04b",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Calculate_a_fraction_of_a_quantity",
+      "week": "W17",
+      "prompt": "Find 1/6 of 42.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "7",
+      "accept": [
+       "7"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find 1 sixth of 42.\""
+     },
+     {
+      "n": 6,
+      "id": "G4_NF_2_L04d",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Calculate_a_fraction_of_a_quantity",
+      "week": "W17",
+      "prompt": "Find 3/4 of 16.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "12",
+      "accept": [
+       "12"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find 3 fourths of 16.\""
+     },
+     {
+      "n": 7,
+      "id": "G4_NF_2_L05b",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Fraction_of_an_amount",
+      "week": "W17",
+      "prompt": "Find 3/4 of 20.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "15",
+      "accept": [
+       "15"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find 3 fourths of 20.\""
+     }
+    ]
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "test_week": "W17",
+   "lessons": [
+    "G4_Multiply_a_unit_fraction_by_an_integer",
+    "G4_Multiply_a_non_unit_fraction_by_an_integer",
+    "G4_Calculate_a_fraction_of_a_quantity",
+    "G4_Fraction_of_an_amount"
+   ],
+   "pre": {
+    "paper": "priority-pre.pdf",
+    "key": "priority-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_NF_2_L01a",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Multiply_a_unit_fraction_by_an_integer",
+      "week": "W16",
+      "prompt": "Multiply.",
+      "stem": "1/5 × 3 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "3/5",
+      "accept": [
+       "3/5",
+       "3 / 5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"1 fifth times 3 equals blank over blank\""
+     },
+     {
+      "n": 2,
+      "id": "G4_NF_2_L01c",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Multiply_a_unit_fraction_by_an_integer",
+      "week": "W16",
+      "prompt": "Multiply.",
+      "stem": "1/6 × 4 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "4/6",
+      "accept": [
+       "4/6",
+       "4 / 6",
+       "2/3"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"1 sixth times 4 equals blank over blank\""
+     },
+     {
+      "n": 3,
+      "id": "G4_NF_2_L02a",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Multiply_a_non_unit_fraction_by_an_integer",
+      "week": "W17",
+      "prompt": "Multiply.",
+      "stem": "2/9 × 4 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "8/9",
+      "accept": [
+       "8/9",
+       "8 / 9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"2 ninths times 4 equals blank over blank\""
+     },
+     {
+      "n": 4,
+      "id": "G4_NF_2_L02c",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Multiply_a_non_unit_fraction_by_an_integer",
+      "week": "W17",
+      "prompt": "Multiply.",
+      "stem": "3/5 × 2 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "6/5",
+      "accept": [
+       "6/5",
+       "6 / 5",
+       "1 1/5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"3 fifths times 2 equals blank over blank\""
+     },
+     {
+      "n": 5,
+      "id": "G4_NF_2_L04a",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Calculate_a_fraction_of_a_quantity",
+      "week": "W17",
+      "prompt": "Find 1/5 of 30.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find 1 fifth of 30.\""
+     },
+     {
+      "n": 6,
+      "id": "G4_NF_2_L04c",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Calculate_a_fraction_of_a_quantity",
+      "week": "W17",
+      "prompt": "Find 2/5 of 20.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "8",
+      "accept": [
+       "8"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find 2 fifths of 20.\""
+     },
+     {
+      "n": 7,
+      "id": "G4_NF_2_L05a",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Fraction_of_an_amount",
+      "week": "W17",
+      "prompt": "Find 2/3 of 27.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "18",
+      "accept": [
+       "18"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find 2 thirds of 27.\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "priority-post.pdf",
+    "key": "priority-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_NF_2_L01b",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Multiply_a_unit_fraction_by_an_integer",
+      "week": "W16",
+      "prompt": "Multiply.",
+      "stem": "1/8 × 5 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "5/8",
+      "accept": [
+       "5/8",
+       "5 / 8"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"1 eighth times 5 equals blank over blank\""
+     },
+     {
+      "n": 2,
+      "id": "G4_NF_2_L01d",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Multiply_a_unit_fraction_by_an_integer",
+      "week": "W16",
+      "prompt": "Multiply.",
+      "stem": "1/9 × 2 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "2/9",
+      "accept": [
+       "2/9",
+       "2 / 9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"1 ninth times 2 equals blank over blank\""
+     },
+     {
+      "n": 3,
+      "id": "G4_NF_2_L02b",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Multiply_a_non_unit_fraction_by_an_integer",
+      "week": "W17",
+      "prompt": "Multiply.",
+      "stem": "3/10 × 3 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "9/10",
+      "accept": [
+       "9/10",
+       "9 / 10"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"3 tenths times 3 equals blank over blank\""
+     },
+     {
+      "n": 4,
+      "id": "G4_NF_2_L02d",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Multiply_a_non_unit_fraction_by_an_integer",
+      "week": "W17",
+      "prompt": "Multiply.",
+      "stem": "3/4 × 3 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "9/4",
+      "accept": [
+       "9/4",
+       "9 / 4",
+       "2 1/4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"3 fourths times 3 equals blank over blank\""
+     },
+     {
+      "n": 5,
+      "id": "G4_NF_2_L04b",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Calculate_a_fraction_of_a_quantity",
+      "week": "W17",
+      "prompt": "Find 1/6 of 42.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "7",
+      "accept": [
+       "7"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find 1 sixth of 42.\""
+     },
+     {
+      "n": 6,
+      "id": "G4_NF_2_L04d",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Calculate_a_fraction_of_a_quantity",
+      "week": "W17",
+      "prompt": "Find 3/4 of 16.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "12",
+      "accept": [
+       "12"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find 3 fourths of 16.\""
+     },
+     {
+      "n": 7,
+      "id": "G4_NF_2_L05b",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Fraction_of_an_amount",
+      "week": "W17",
+      "prompt": "Find 3/4 of 20.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "15",
+      "accept": [
+       "15"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find 3 fourths of 20.\""
+     }
+    ]
+   }
+  },
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W17",
+   "lessons": [
+    "G4_Multiply_a_unit_fraction_by_an_integer",
+    "G4_Multiply_a_non_unit_fraction_by_an_integer",
+    "G4_Multiply_a_mixed_number_by_an_integer",
+    "G4_Calculate_a_fraction_of_a_quantity",
+    "G4_Fraction_of_an_amount",
+    "G4_Find_the_whole",
+    "G4_Use_fractions_as_operators"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_NF_2_L01a",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Multiply_a_unit_fraction_by_an_integer",
+      "week": "W16",
+      "prompt": "Multiply.",
+      "stem": "1/5 × 3 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "3/5",
+      "accept": [
+       "3/5",
+       "3 / 5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"1 fifth times 3 equals blank over blank\""
+     },
+     {
+      "n": 2,
+      "id": "G4_NF_2_L02a",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Multiply_a_non_unit_fraction_by_an_integer",
+      "week": "W16",
+      "prompt": "Multiply.",
+      "stem": "2/9 × 4 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "8/9",
+      "accept": [
+       "8/9",
+       "8 / 9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"2 ninths times 4 equals blank over blank\""
+     },
+     {
+      "n": 3,
+      "id": "G4_NF_2_L03a",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Multiply_a_mixed_number_by_an_integer",
+      "week": "W16",
+      "prompt": "Multiply.",
+      "stem": "11/5 × 3 = ___ ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "3 3/5",
+      "accept": [
+       "3 3/5",
+       "3 3 / 5",
+       "18/5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"1 1 fifth times 3 equals blank blank over blank\""
+     },
+     {
+      "n": 4,
+      "id": "G4_NF_2_L04a",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Calculate_a_fraction_of_a_quantity",
+      "week": "W16",
+      "prompt": "Find 1/5 of 30.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find 1 fifth of 30.\""
+     },
+     {
+      "n": 5,
+      "id": "G4_NF_2_L05a",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Fraction_of_an_amount",
+      "week": "W17",
+      "prompt": "Find 2/3 of 27.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "18",
+      "accept": [
+       "18"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find 2 thirds of 27.\""
+     },
+     {
+      "n": 6,
+      "id": "G4_NF_2_L06a",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Find_the_whole",
+      "week": "W17",
+      "prompt": "Find the whole number.",
+      "stem": "1/4 of a number is 6.The number is ___ .",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "24",
+      "accept": [
+       "24"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the whole number.\" Read: \"1 fourth of a number is 6. The number is blank.\""
+     },
+     {
+      "n": 7,
+      "id": "G4_NF_2_L07a",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Use_fractions_as_operators",
+      "week": "W17",
+      "prompt": "Fill in.",
+      "stem": "2/3 × 15 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "10",
+      "accept": [
+       "10"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"2 thirds times 15 equals blank\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_NF_2_L01b",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Multiply_a_unit_fraction_by_an_integer",
+      "week": "W16",
+      "prompt": "Multiply.",
+      "stem": "1/8 × 5 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "5/8",
+      "accept": [
+       "5/8",
+       "5 / 8"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"1 eighth times 5 equals blank over blank\""
+     },
+     {
+      "n": 2,
+      "id": "G4_NF_2_L02b",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Multiply_a_non_unit_fraction_by_an_integer",
+      "week": "W16",
+      "prompt": "Multiply.",
+      "stem": "3/10 × 3 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "9/10",
+      "accept": [
+       "9/10",
+       "9 / 10"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"3 tenths times 3 equals blank over blank\""
+     },
+     {
+      "n": 3,
+      "id": "G4_NF_2_L03b",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Multiply_a_mixed_number_by_an_integer",
+      "week": "W16",
+      "prompt": "Multiply.",
+      "stem": "21/8 × 3 = ___ ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "6 3/8",
+      "accept": [
+       "6 3/8",
+       "6 3 / 8",
+       "51/8"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"2 1 eighth times 3 equals blank blank over blank\""
+     },
+     {
+      "n": 4,
+      "id": "G4_NF_2_L04b",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Calculate_a_fraction_of_a_quantity",
+      "week": "W16",
+      "prompt": "Find 1/6 of 42.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "7",
+      "accept": [
+       "7"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find 1 sixth of 42.\""
+     },
+     {
+      "n": 5,
+      "id": "G4_NF_2_L05b",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Fraction_of_an_amount",
+      "week": "W17",
+      "prompt": "Find 3/4 of 20.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "15",
+      "accept": [
+       "15"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find 3 fourths of 20.\""
+     },
+     {
+      "n": 6,
+      "id": "G4_NF_2_L06b",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Find_the_whole",
+      "week": "W17",
+      "prompt": "Find the whole number.",
+      "stem": "1/5 of a number is 7.The number is ___ .",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "35",
+      "accept": [
+       "35"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the whole number.\" Read: \"1 fifth of a number is 7. The number is blank.\""
+     },
+     {
+      "n": 7,
+      "id": "G4_NF_2_L07b",
+      "ccss": "4.NF.B.4",
+      "lesson": "G4_Use_fractions_as_operators",
+      "week": "W17",
+      "prompt": "Fill in.",
+      "stem": "3/4 × 24 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "18",
+      "accept": [
+       "18"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"3 fourths times 24 equals blank\""
+     }
+    ]
+   }
+  }
+ }
+}

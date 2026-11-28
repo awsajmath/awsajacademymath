@@ -539,3 +539,10 @@ A coverage report per unit lists: standard → lessons that teach it → test it
 - Pre-tests (`pre.*`) and the diagnostic are unchanged; the single post-tests (`post.*`) are superseded by the three
   versions and kept until Tim confirms.
 - Page cap: K-G2 5 pages (G1 normal has 17 lessons: 5 pages at the big type; Tim may prefer two sittings), G3-G5 4.
+
+### Phase 4 (28 Nov, branch streams-p4): lesson tests, pre and post per pacing
+- Standard / Priority / Essential pacing, each a pre-test and a parallel post-test of about 8 minutes (cap K-G1 6,
+  G2 8, G3-G5 10 items), only the lessons that pacing taught; CCSS on every problem; `accept` / `kind` / `normalize`
+  per item (`tests/normalize.py`, tested); read-aloud script in the key; `items.json` per unit for the Forms generator.
+- Built: the 7 place value pilot units reworked, and every G3-G5 unit (G3.NBT.2 skipped: its lesson names, ids and
+  codes disagree, for Tim). Recipe: UNIT3_SCALE.md (Phase 4 block at the top); K-G2 conversion: P4_CONVERT_K2.md.

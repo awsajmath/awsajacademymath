@@ -1,0 +1,2186 @@
+{
+ "unit": "G3.OA.1",
+ "name": "Multiplication and Division A",
+ "grade": "G3",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "essential": {
+   "name": "Essential pacing",
+   "test_week": "W06",
+   "lessons": [
+    "G3_Multiples_of_3",
+    "G3_Multiply_and_divide_by_6",
+    "G3_6_times_table_and_division_facts",
+    "G3_Multiply_and_divide_by_9",
+    "G3_9_times_table_and_division_facts",
+    "G3_Multiply_and_divide_by_7",
+    "G3_7_times_table_and_division_facts",
+    "G3_11_times_table_and_division_facts",
+    "G3_12_times_table_and_division_facts",
+    "G3_Patterns_on_the_multiplication_table"
+   ],
+   "pre": {
+    "paper": "essential-pre.pdf",
+    "key": "essential-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_OA_1_L01a",
+      "ccss": "3.OA.C.7",
+      "lesson": "G3_Multiples_of_3",
+      "week": "W02",
+      "prompt": "Count in 3s.",
+      "stem": "15, 18, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "21, 24",
+      "accept": [
+       "21, 24",
+       "21 24"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "21",
+        "kind": "number",
+        "accept": [
+         "21"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "24",
+        "kind": "number",
+        "accept": [
+         "24"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Count in 3s.\" Read: \"15, 18, blank, blank\""
+     },
+     {
+      "n": 2,
+      "id": "G3_OA_1_L02a",
+      "ccss": "3.OA.B.5",
+      "lesson": "G3_Multiply_and_divide_by_6",
+      "week": "W03",
+      "prompt": "Fill in.",
+      "stem": "___ × 6 = ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "4, 24",
+      "accept": [
+       "4, 24",
+       "4 24"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "4",
+        "kind": "number",
+        "accept": [
+         "4"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "24",
+        "kind": "number",
+        "accept": [
+         "24"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Point to the picture. Read: \"blank times 6 equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G3_OA_1_L03a",
+      "ccss": "3.OA.B.6",
+      "lesson": "G3_6_times_table_and_division_facts",
+      "week": "W03",
+      "prompt": "Fill in.",
+      "stem": "6 × 7 = 42, so 42 ÷ 6 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "7",
+      "accept": [
+       "7"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"6 times 7 equals 42, so 42 divided by 6 equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G3_OA_1_L04a",
+      "ccss": "3.OA.C.7",
+      "lesson": "G3_Multiply_and_divide_by_9",
+      "week": "W03",
+      "prompt": "Fill in.",
+      "stem": "4 × 9 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "36",
+      "accept": [
+       "36"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"4 times 9 equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G3_OA_1_L05a",
+      "ccss": "3.OA.C.7",
+      "lesson": "G3_9_times_table_and_division_facts",
+      "week": "W04",
+      "prompt": "Fill in.",
+      "stem": "63 ÷ 9 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "7",
+      "accept": [
+       "7"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"63 divided by 9 equals blank\""
+     },
+     {
+      "n": 6,
+      "id": "G3_OA_1_L07a",
+      "ccss": "3.OA.B.5",
+      "lesson": "G3_Multiply_and_divide_by_7",
+      "week": "W04",
+      "prompt": "Fill in.",
+      "stem": "___ × 7 = ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "6, 42",
+      "accept": [
+       "6, 42",
+       "6 42"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "6",
+        "kind": "number",
+        "accept": [
+         "6"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "42",
+        "kind": "number",
+        "accept": [
+         "42"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Point to the picture. Read: \"blank times 7 equals blank\""
+     },
+     {
+      "n": 7,
+      "id": "G3_OA_1_L08a",
+      "ccss": "3.OA.C.7",
+      "lesson": "G3_7_times_table_and_division_facts",
+      "week": "W05",
+      "prompt": "Fill in.",
+      "stem": "49 ÷ 7 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "7",
+      "accept": [
+       "7"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"49 divided by 7 equals blank\""
+     },
+     {
+      "n": 8,
+      "id": "G3_OA_1_L09a",
+      "ccss": "3.OA.C.7",
+      "lesson": "G3_11_times_table_and_division_facts",
+      "week": "W05",
+      "prompt": "Fill in.",
+      "stem": "7 × 11 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "77",
+      "accept": [
+       "77"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"7 times 11 equals blank\""
+     },
+     {
+      "n": 9,
+      "id": "G3_OA_1_L10a",
+      "ccss": "3.OA.C.7",
+      "lesson": "G3_12_times_table_and_division_facts",
+      "week": "W06",
+      "prompt": "Fill in.",
+      "stem": "4 × 12 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "48",
+      "accept": [
+       "48"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"4 times 12 equals blank\""
+     },
+     {
+      "n": 10,
+      "id": "G3_OA_1_L12a",
+      "ccss": "3.OA.D.9",
+      "lesson": "G3_Patterns_on_the_multiplication_table",
+      "week": "W06",
+      "prompt": "Is 6 × 7 even or odd? Circle.",
+      "stem": "",
+      "choices": [
+       "even",
+       "odd"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle even",
+      "accept": [
+       "even"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Is 6 times 7 even or odd? Circle.\" Read the choices: \"even\"; \"odd\"."
+     }
+    ]
+   },
+   "post": {
+    "paper": "essential-post.pdf",
+    "key": "essential-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_OA_1_L01b",
+      "ccss": "3.OA.C.7",
+      "lesson": "G3_Multiples_of_3",
+      "week": "W02",
+      "prompt": "Count in 3s.",
+      "stem": "21, 24, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "27, 30",
+      "accept": [
+       "27, 30",
+       "27 30"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "27",
+        "kind": "number",
+        "accept": [
+         "27"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "30",
+        "kind": "number",
+        "accept": [
+         "30"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Count in 3s.\" Read: \"21, 24, blank, blank\""
+     },
+     {
+      "n": 2,
+      "id": "G3_OA_1_L02b",
+      "ccss": "3.OA.B.5",
+      "lesson": "G3_Multiply_and_divide_by_6",
+      "week": "W03",
+      "prompt": "Fill in.",
+      "stem": "___ × 6 = ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "2, 12",
+      "accept": [
+       "2, 12",
+       "2 12"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "2",
+        "kind": "number",
+        "accept": [
+         "2"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "12",
+        "kind": "number",
+        "accept": [
+         "12"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Point to the picture. Read: \"blank times 6 equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G3_OA_1_L03b",
+      "ccss": "3.OA.B.6",
+      "lesson": "G3_6_times_table_and_division_facts",
+      "week": "W03",
+      "prompt": "Fill in.",
+      "stem": "6 × 4 = 24, so 24 ÷ 6 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "4",
+      "accept": [
+       "4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"6 times 4 equals 24, so 24 divided by 6 equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G3_OA_1_L04b",
+      "ccss": "3.OA.C.7",
+      "lesson": "G3_Multiply_and_divide_by_9",
+      "week": "W03",
+      "prompt": "Fill in.",
+      "stem": "9 × 9 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "81",
+      "accept": [
+       "81"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"9 times 9 equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G3_OA_1_L05b",
+      "ccss": "3.OA.C.7",
+      "lesson": "G3_9_times_table_and_division_facts",
+      "week": "W04",
+      "prompt": "Fill in.",
+      "stem": "27 ÷ 9 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "3",
+      "accept": [
+       "3"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"27 divided by 9 equals blank\""
+     },
+     {
+      "n": 6,
+      "id": "G3_OA_1_L07b",
+      "ccss": "3.OA.B.5",
+      "lesson": "G3_Multiply_and_divide_by_7",
+      "week": "W04",
+      "prompt": "Fill in.",
+      "stem": "___ × 7 = ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "8, 56",
+      "accept": [
+       "8, 56",
+       "8 56"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "8",
+        "kind": "number",
+        "accept": [
+         "8"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "56",
+        "kind": "number",
+        "accept": [
+         "56"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Point to the picture. Read: \"blank times 7 equals blank\""
+     },
+     {
+      "n": 7,
+      "id": "G3_OA_1_L08b",
+      "ccss": "3.OA.C.7",
+      "lesson": "G3_7_times_table_and_division_facts",
+      "week": "W05",
+      "prompt": "Fill in.",
+      "stem": "63 ÷ 7 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "9",
+      "accept": [
+       "9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"63 divided by 7 equals blank\""
+     },
+     {
+      "n": 8,
+      "id": "G3_OA_1_L09b",
+      "ccss": "3.OA.C.7",
+      "lesson": "G3_11_times_table_and_division_facts",
+      "week": "W05",
+      "prompt": "Fill in.",
+      "stem": "8 × 11 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "88",
+      "accept": [
+       "88"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"8 times 11 equals blank\""
+     },
+     {
+      "n": 9,
+      "id": "G3_OA_1_L10b",
+      "ccss": "3.OA.C.7",
+      "lesson": "G3_12_times_table_and_division_facts",
+      "week": "W06",
+      "prompt": "Fill in.",
+      "stem": "6 × 12 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "72",
+      "accept": [
+       "72"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"6 times 12 equals blank\""
+     },
+     {
+      "n": 10,
+      "id": "G3_OA_1_L12b",
+      "ccss": "3.OA.D.9",
+      "lesson": "G3_Patterns_on_the_multiplication_table",
+      "week": "W06",
+      "prompt": "Is 3 × 5 even or odd? Circle.",
+      "stem": "",
+      "choices": [
+       "even",
+       "odd"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle odd",
+      "accept": [
+       "odd"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Is 3 times 5 even or odd? Circle.\" Read the choices: \"even\"; \"odd\"."
+     }
+    ]
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "test_week": "W06",
+   "lessons": [
+    "G3_Multiples_of_3",
+    "G3_Multiply_and_divide_by_6",
+    "G3_6_times_table_and_division_facts",
+    "G3_Multiply_and_divide_by_9",
+    "G3_9_times_table_and_division_facts",
+    "G3_The_3_6_and_9_times_tables",
+    "G3_Multiply_and_divide_by_7",
+    "G3_7_times_table_and_division_facts",
+    "G3_11_times_table_and_division_facts",
+    "G3_12_times_table_and_division_facts",
+    "G3_Patterns_on_the_multiplication_table"
+   ],
+   "pre": {
+    "paper": "priority-pre.pdf",
+    "key": "priority-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_OA_1_L01a",
+      "ccss": "3.OA.C.7",
+      "lesson": "G3_Multiples_of_3",
+      "week": "W02",
+      "prompt": "Count in 3s.",
+      "stem": "15, 18, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "21, 24",
+      "accept": [
+       "21, 24",
+       "21 24"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "21",
+        "kind": "number",
+        "accept": [
+         "21"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "24",
+        "kind": "number",
+        "accept": [
+         "24"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Count in 3s.\" Read: \"15, 18, blank, blank\""
+     },
+     {
+      "n": 2,
+      "id": "G3_OA_1_L02a",
+      "ccss": "3.OA.B.5",
+      "lesson": "G3_Multiply_and_divide_by_6",
+      "week": "W02",
+      "prompt": "Fill in.",
+      "stem": "___ × 6 = ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "4, 24",
+      "accept": [
+       "4, 24",
+       "4 24"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "4",
+        "kind": "number",
+        "accept": [
+         "4"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "24",
+        "kind": "number",
+        "accept": [
+         "24"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Point to the picture. Read: \"blank times 6 equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G3_OA_1_L03a",
+      "ccss": "3.OA.B.6",
+      "lesson": "G3_6_times_table_and_division_facts",
+      "week": "W03",
+      "prompt": "Fill in.",
+      "stem": "6 × 7 = 42, so 42 ÷ 6 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "7",
+      "accept": [
+       "7"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"6 times 7 equals 42, so 42 divided by 6 equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G3_OA_1_L04a",
+      "ccss": "3.OA.C.7",
+      "lesson": "G3_Multiply_and_divide_by_9",
+      "week": "W03",
+      "prompt": "Fill in.",
+      "stem": "4 × 9 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "36",
+      "accept": [
+       "36"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"4 times 9 equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G3_OA_1_L05a",
+      "ccss": "3.OA.C.7",
+      "lesson": "G3_9_times_table_and_division_facts",
+      "week": "W03",
+      "prompt": "Fill in.",
+      "stem": "63 ÷ 9 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "7",
+      "accept": [
+       "7"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"63 divided by 9 equals blank\""
+     },
+     {
+      "n": 6,
+      "id": "G3_OA_1_L06a",
+      "ccss": "3.OA.D.9",
+      "lesson": "G3_The_3_6_and_9_times_tables",
+      "week": "W04",
+      "prompt": "Use 8 × 3 = 24 to find 8 × 6.",
+      "stem": "8 × 6 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "48",
+      "accept": [
+       "48"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Use 8 times 3 equals 24 to find 8 times 6.\" Read: \"8 times 6 equals blank\""
+     },
+     {
+      "n": 7,
+      "id": "G3_OA_1_L07a",
+      "ccss": "3.OA.B.5",
+      "lesson": "G3_Multiply_and_divide_by_7",
+      "week": "W04",
+      "prompt": "Fill in.",
+      "stem": "___ × 7 = ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "6, 42",
+      "accept": [
+       "6, 42",
+       "6 42"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "6",
+        "kind": "number",
+        "accept": [
+         "6"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "42",
+        "kind": "number",
+        "accept": [
+         "42"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Point to the picture. Read: \"blank times 7 equals blank\""
+     },
+     {
+      "n": 8,
+      "id": "G3_OA_1_L08a",
+      "ccss": "3.OA.C.7",
+      "lesson": "G3_7_times_table_and_division_facts",
+      "week": "W04",
+      "prompt": "Fill in.",
+      "stem": "49 ÷ 7 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "7",
+      "accept": [
+       "7"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"49 divided by 7 equals blank\""
+     },
+     {
+      "n": 9,
+      "id": "G3_OA_1_L09a",
+      "ccss": "3.OA.C.7",
+      "lesson": "G3_11_times_table_and_division_facts",
+      "week": "W05",
+      "prompt": "Fill in.",
+      "stem": "7 × 11 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "77",
+      "accept": [
+       "77"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"7 times 11 equals blank\""
+     },
+     {
+      "n": 10,
+      "id": "G3_OA_1_L10a",
+      "ccss": "3.OA.C.7",
+      "lesson": "G3_12_times_table_and_division_facts",
+      "week": "W05",
+      "prompt": "Fill in.",
+      "stem": "4 × 12 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "48",
+      "accept": [
+       "48"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"4 times 12 equals blank\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "priority-post.pdf",
+    "key": "priority-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_OA_1_L01b",
+      "ccss": "3.OA.C.7",
+      "lesson": "G3_Multiples_of_3",
+      "week": "W02",
+      "prompt": "Count in 3s.",
+      "stem": "21, 24, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "27, 30",
+      "accept": [
+       "27, 30",
+       "27 30"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "27",
+        "kind": "number",
+        "accept": [
+         "27"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "30",
+        "kind": "number",
+        "accept": [
+         "30"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Count in 3s.\" Read: \"21, 24, blank, blank\""
+     },
+     {
+      "n": 2,
+      "id": "G3_OA_1_L02b",
+      "ccss": "3.OA.B.5",
+      "lesson": "G3_Multiply_and_divide_by_6",
+      "week": "W02",
+      "prompt": "Fill in.",
+      "stem": "___ × 6 = ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "2, 12",
+      "accept": [
+       "2, 12",
+       "2 12"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "2",
+        "kind": "number",
+        "accept": [
+         "2"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "12",
+        "kind": "number",
+        "accept": [
+         "12"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Point to the picture. Read: \"blank times 6 equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G3_OA_1_L03b",
+      "ccss": "3.OA.B.6",
+      "lesson": "G3_6_times_table_and_division_facts",
+      "week": "W03",
+      "prompt": "Fill in.",
+      "stem": "6 × 4 = 24, so 24 ÷ 6 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "4",
+      "accept": [
+       "4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"6 times 4 equals 24, so 24 divided by 6 equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G3_OA_1_L04b",
+      "ccss": "3.OA.C.7",
+      "lesson": "G3_Multiply_and_divide_by_9",
+      "week": "W03",
+      "prompt": "Fill in.",
+      "stem": "9 × 9 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "81",
+      "accept": [
+       "81"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"9 times 9 equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G3_OA_1_L05b",
+      "ccss": "3.OA.C.7",
+      "lesson": "G3_9_times_table_and_division_facts",
+      "week": "W03",
+      "prompt": "Fill in.",
+      "stem": "27 ÷ 9 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "3",
+      "accept": [
+       "3"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"27 divided by 9 equals blank\""
+     },
+     {
+      "n": 6,
+      "id": "G3_OA_1_L06b",
+      "ccss": "3.OA.D.9",
+      "lesson": "G3_The_3_6_and_9_times_tables",
+      "week": "W04",
+      "prompt": "Use 5 × 3 = 15 to find 5 × 6.",
+      "stem": "5 × 6 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "30",
+      "accept": [
+       "30"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Use 5 times 3 equals 15 to find 5 times 6.\" Read: \"5 times 6 equals blank\""
+     },
+     {
+      "n": 7,
+      "id": "G3_OA_1_L07b",
+      "ccss": "3.OA.B.5",
+      "lesson": "G3_Multiply_and_divide_by_7",
+      "week": "W04",
+      "prompt": "Fill in.",
+      "stem": "___ × 7 = ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "8, 56",
+      "accept": [
+       "8, 56",
+       "8 56"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "8",
+        "kind": "number",
+        "accept": [
+         "8"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "56",
+        "kind": "number",
+        "accept": [
+         "56"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Point to the picture. Read: \"blank times 7 equals blank\""
+     },
+     {
+      "n": 8,
+      "id": "G3_OA_1_L08b",
+      "ccss": "3.OA.C.7",
+      "lesson": "G3_7_times_table_and_division_facts",
+      "week": "W04",
+      "prompt": "Fill in.",
+      "stem": "63 ÷ 7 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "9",
+      "accept": [
+       "9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"63 divided by 7 equals blank\""
+     },
+     {
+      "n": 9,
+      "id": "G3_OA_1_L09b",
+      "ccss": "3.OA.C.7",
+      "lesson": "G3_11_times_table_and_division_facts",
+      "week": "W05",
+      "prompt": "Fill in.",
+      "stem": "8 × 11 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "88",
+      "accept": [
+       "88"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"8 times 11 equals blank\""
+     },
+     {
+      "n": 10,
+      "id": "G3_OA_1_L12b",
+      "ccss": "3.OA.D.9",
+      "lesson": "G3_Patterns_on_the_multiplication_table",
+      "week": "W06",
+      "prompt": "Is 3 × 5 even or odd? Circle.",
+      "stem": "",
+      "choices": [
+       "even",
+       "odd"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle odd",
+      "accept": [
+       "odd"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Is 3 times 5 even or odd? Circle.\" Read the choices: \"even\"; \"odd\"."
+     }
+    ]
+   }
+  },
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W05",
+   "lessons": [
+    "G3_Multiples_of_3",
+    "G3_Multiply_and_divide_by_6",
+    "G3_6_times_table_and_division_facts",
+    "G3_Multiply_and_divide_by_9",
+    "G3_9_times_table_and_division_facts",
+    "G3_The_3_6_and_9_times_tables",
+    "G3_Multiply_and_divide_by_7",
+    "G3_7_times_table_and_division_facts",
+    "G3_11_times_table_and_division_facts",
+    "G3_12_times_table_and_division_facts",
+    "G3_Multiply_three_numbers",
+    "G3_Patterns_on_the_multiplication_table"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_OA_1_L01a",
+      "ccss": "3.OA.C.7",
+      "lesson": "G3_Multiples_of_3",
+      "week": "W02",
+      "prompt": "Count in 3s.",
+      "stem": "15, 18, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "21, 24",
+      "accept": [
+       "21, 24",
+       "21 24"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "21",
+        "kind": "number",
+        "accept": [
+         "21"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "24",
+        "kind": "number",
+        "accept": [
+         "24"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Count in 3s.\" Read: \"15, 18, blank, blank\""
+     },
+     {
+      "n": 2,
+      "id": "G3_OA_1_L02a",
+      "ccss": "3.OA.B.5",
+      "lesson": "G3_Multiply_and_divide_by_6",
+      "week": "W02",
+      "prompt": "Fill in.",
+      "stem": "___ × 6 = ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "4, 24",
+      "accept": [
+       "4, 24",
+       "4 24"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "4",
+        "kind": "number",
+        "accept": [
+         "4"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "24",
+        "kind": "number",
+        "accept": [
+         "24"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Point to the picture. Read: \"blank times 6 equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G3_OA_1_L03a",
+      "ccss": "3.OA.B.6",
+      "lesson": "G3_6_times_table_and_division_facts",
+      "week": "W02",
+      "prompt": "Fill in.",
+      "stem": "6 × 7 = 42, so 42 ÷ 6 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "7",
+      "accept": [
+       "7"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"6 times 7 equals 42, so 42 divided by 6 equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G3_OA_1_L04a",
+      "ccss": "3.OA.C.7",
+      "lesson": "G3_Multiply_and_divide_by_9",
+      "week": "W02",
+      "prompt": "Fill in.",
+      "stem": "4 × 9 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "36",
+      "accept": [
+       "36"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"4 times 9 equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G3_OA_1_L05a",
+      "ccss": "3.OA.C.7",
+      "lesson": "G3_9_times_table_and_division_facts",
+      "week": "W03",
+      "prompt": "Fill in.",
+      "stem": "63 ÷ 9 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "7",
+      "accept": [
+       "7"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"63 divided by 9 equals blank\""
+     },
+     {
+      "n": 6,
+      "id": "G3_OA_1_L06a",
+      "ccss": "3.OA.D.9",
+      "lesson": "G3_The_3_6_and_9_times_tables",
+      "week": "W03",
+      "prompt": "Use 8 × 3 = 24 to find 8 × 6.",
+      "stem": "8 × 6 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "48",
+      "accept": [
+       "48"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Use 8 times 3 equals 24 to find 8 times 6.\" Read: \"8 times 6 equals blank\""
+     },
+     {
+      "n": 7,
+      "id": "G3_OA_1_L07a",
+      "ccss": "3.OA.B.5",
+      "lesson": "G3_Multiply_and_divide_by_7",
+      "week": "W03",
+      "prompt": "Fill in.",
+      "stem": "___ × 7 = ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "6, 42",
+      "accept": [
+       "6, 42",
+       "6 42"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "6",
+        "kind": "number",
+        "accept": [
+         "6"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "42",
+        "kind": "number",
+        "accept": [
+         "42"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Point to the picture. Read: \"blank times 7 equals blank\""
+     },
+     {
+      "n": 8,
+      "id": "G3_OA_1_L08a",
+      "ccss": "3.OA.C.7",
+      "lesson": "G3_7_times_table_and_division_facts",
+      "week": "W03",
+      "prompt": "Fill in.",
+      "stem": "49 ÷ 7 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "7",
+      "accept": [
+       "7"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"49 divided by 7 equals blank\""
+     },
+     {
+      "n": 9,
+      "id": "G3_OA_1_L09a",
+      "ccss": "3.OA.C.7",
+      "lesson": "G3_11_times_table_and_division_facts",
+      "week": "W03",
+      "prompt": "Fill in.",
+      "stem": "7 × 11 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "77",
+      "accept": [
+       "77"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"7 times 11 equals blank\""
+     },
+     {
+      "n": 10,
+      "id": "G3_OA_1_L11a",
+      "ccss": "3.OA.B.5",
+      "lesson": "G3_Multiply_three_numbers",
+      "week": "W05",
+      "prompt": "Fill in.",
+      "stem": "2 × 4 × 5 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "40",
+      "accept": [
+       "40"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"2 times 4 times 5 equals blank\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_OA_1_L01b",
+      "ccss": "3.OA.C.7",
+      "lesson": "G3_Multiples_of_3",
+      "week": "W02",
+      "prompt": "Count in 3s.",
+      "stem": "21, 24, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "27, 30",
+      "accept": [
+       "27, 30",
+       "27 30"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "27",
+        "kind": "number",
+        "accept": [
+         "27"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "30",
+        "kind": "number",
+        "accept": [
+         "30"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Count in 3s.\" Read: \"21, 24, blank, blank\""
+     },
+     {
+      "n": 2,
+      "id": "G3_OA_1_L02b",
+      "ccss": "3.OA.B.5",
+      "lesson": "G3_Multiply_and_divide_by_6",
+      "week": "W02",
+      "prompt": "Fill in.",
+      "stem": "___ × 6 = ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "2, 12",
+      "accept": [
+       "2, 12",
+       "2 12"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "2",
+        "kind": "number",
+        "accept": [
+         "2"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "12",
+        "kind": "number",
+        "accept": [
+         "12"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Point to the picture. Read: \"blank times 6 equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G3_OA_1_L03b",
+      "ccss": "3.OA.B.6",
+      "lesson": "G3_6_times_table_and_division_facts",
+      "week": "W02",
+      "prompt": "Fill in.",
+      "stem": "6 × 4 = 24, so 24 ÷ 6 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "4",
+      "accept": [
+       "4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"6 times 4 equals 24, so 24 divided by 6 equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G3_OA_1_L04b",
+      "ccss": "3.OA.C.7",
+      "lesson": "G3_Multiply_and_divide_by_9",
+      "week": "W02",
+      "prompt": "Fill in.",
+      "stem": "9 × 9 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "81",
+      "accept": [
+       "81"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"9 times 9 equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G3_OA_1_L05b",
+      "ccss": "3.OA.C.7",
+      "lesson": "G3_9_times_table_and_division_facts",
+      "week": "W03",
+      "prompt": "Fill in.",
+      "stem": "27 ÷ 9 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "3",
+      "accept": [
+       "3"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"27 divided by 9 equals blank\""
+     },
+     {
+      "n": 6,
+      "id": "G3_OA_1_L06b",
+      "ccss": "3.OA.D.9",
+      "lesson": "G3_The_3_6_and_9_times_tables",
+      "week": "W03",
+      "prompt": "Use 5 × 3 = 15 to find 5 × 6.",
+      "stem": "5 × 6 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "30",
+      "accept": [
+       "30"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Use 5 times 3 equals 15 to find 5 times 6.\" Read: \"5 times 6 equals blank\""
+     },
+     {
+      "n": 7,
+      "id": "G3_OA_1_L07b",
+      "ccss": "3.OA.B.5",
+      "lesson": "G3_Multiply_and_divide_by_7",
+      "week": "W03",
+      "prompt": "Fill in.",
+      "stem": "___ × 7 = ___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "8, 56",
+      "accept": [
+       "8, 56",
+       "8 56"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "8",
+        "kind": "number",
+        "accept": [
+         "8"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "56",
+        "kind": "number",
+        "accept": [
+         "56"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Point to the picture. Read: \"blank times 7 equals blank\""
+     },
+     {
+      "n": 8,
+      "id": "G3_OA_1_L08b",
+      "ccss": "3.OA.C.7",
+      "lesson": "G3_7_times_table_and_division_facts",
+      "week": "W03",
+      "prompt": "Fill in.",
+      "stem": "63 ÷ 7 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "9",
+      "accept": [
+       "9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"63 divided by 7 equals blank\""
+     },
+     {
+      "n": 9,
+      "id": "G3_OA_1_L10b",
+      "ccss": "3.OA.C.7",
+      "lesson": "G3_12_times_table_and_division_facts",
+      "week": "W04",
+      "prompt": "Fill in.",
+      "stem": "6 × 12 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "72",
+      "accept": [
+       "72"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"6 times 12 equals blank\""
+     },
+     {
+      "n": 10,
+      "id": "G3_OA_1_L12b",
+      "ccss": "3.OA.D.9",
+      "lesson": "G3_Patterns_on_the_multiplication_table",
+      "week": "W05",
+      "prompt": "Is 3 × 5 even or odd? Circle.",
+      "stem": "",
+      "choices": [
+       "even",
+       "odd"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle odd",
+      "accept": [
+       "odd"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Is 3 times 5 even or odd? Circle.\" Read the choices: \"even\"; \"odd\"."
+     }
+    ]
+   }
+  }
+ }
+}

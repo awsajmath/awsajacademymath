@@ -1,0 +1,963 @@
+{
+ "unit": "G4.MD.1",
+ "name": "Perimeter and Area",
+ "grade": "G4",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "essential": {
+   "name": "Essential pacing",
+   "test_week": "W27",
+   "lessons": [
+    "G4_Perimeter_of_rectangles",
+    "G4_Area_of_rectangles",
+    "G4_Area_of_compound_shapes"
+   ],
+   "pre": {
+    "paper": "essential-pre.pdf",
+    "key": "essential-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_MD_1_L01a",
+      "ccss": "4.MD.A.3",
+      "lesson": "G4_Perimeter_of_rectangles",
+      "week": "W26",
+      "prompt": "Find the perimeter.",
+      "stem": "___ cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "26",
+      "accept": [
+       "26",
+       "26 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read: \"blank cm\""
+     },
+     {
+      "n": 2,
+      "id": "G4_MD_1_L01c",
+      "ccss": "4.MD.A.3",
+      "lesson": "G4_Perimeter_of_rectangles",
+      "week": "W26",
+      "prompt": "Find the perimeter of the square.",
+      "stem": "___ cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "28",
+      "accept": [
+       "28",
+       "28 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the perimeter of the square.\" Point to the picture. Read: \"blank cm\""
+     },
+     {
+      "n": 3,
+      "id": "G4_MD_1_L04a",
+      "ccss": "4.MD.A.3",
+      "lesson": "G4_Area_of_rectangles",
+      "week": "W26",
+      "prompt": "Find the area.",
+      "stem": "___ square cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "21",
+      "accept": [
+       "21",
+       "21 square cm",
+       "21 sq cm",
+       "21 cm²"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area.\" Point to the picture. Read: \"blank square cm\""
+     },
+     {
+      "n": 4,
+      "id": "G4_MD_1_L04c",
+      "ccss": "4.MD.A.3",
+      "lesson": "G4_Area_of_rectangles",
+      "week": "W26",
+      "prompt": "Find the width.",
+      "stem": "Area = 40 square cm. Length = 8 cm.Width = ___ cm",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "5",
+      "accept": [
+       "5",
+       "5 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the width.\" Read: \"Area equals 40 square cm. Length equals 8 cm. Width equals blank cm\""
+     },
+     {
+      "n": 5,
+      "id": "G4_MD_1_L05a",
+      "ccss": "4.MD.A.3",
+      "lesson": "G4_Area_of_compound_shapes",
+      "week": "W27",
+      "prompt": "Find the area. Each square is 1 square cm.",
+      "stem": "___ square cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "22",
+      "accept": [
+       "22",
+       "22 square cm",
+       "22 sq cm",
+       "22 cm²"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area. Each square is 1 square cm.\" Point to the picture. Read: \"blank square cm\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "essential-post.pdf",
+    "key": "essential-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_MD_1_L01b",
+      "ccss": "4.MD.A.3",
+      "lesson": "G4_Perimeter_of_rectangles",
+      "week": "W26",
+      "prompt": "Find the perimeter.",
+      "stem": "___ cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "30",
+      "accept": [
+       "30",
+       "30 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read: \"blank cm\""
+     },
+     {
+      "n": 2,
+      "id": "G4_MD_1_L01d",
+      "ccss": "4.MD.A.3",
+      "lesson": "G4_Perimeter_of_rectangles",
+      "week": "W26",
+      "prompt": "Find the perimeter of the square.",
+      "stem": "___ cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "36",
+      "accept": [
+       "36",
+       "36 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the perimeter of the square.\" Point to the picture. Read: \"blank cm\""
+     },
+     {
+      "n": 3,
+      "id": "G4_MD_1_L04b",
+      "ccss": "4.MD.A.3",
+      "lesson": "G4_Area_of_rectangles",
+      "week": "W26",
+      "prompt": "Find the area.",
+      "stem": "___ square cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "36",
+      "accept": [
+       "36",
+       "36 square cm",
+       "36 sq cm",
+       "36 cm²"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area.\" Point to the picture. Read: \"blank square cm\""
+     },
+     {
+      "n": 4,
+      "id": "G4_MD_1_L04d",
+      "ccss": "4.MD.A.3",
+      "lesson": "G4_Area_of_rectangles",
+      "week": "W26",
+      "prompt": "Find the width.",
+      "stem": "Area = 42 square cm. Length = 7 cm.Width = ___ cm",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6",
+       "6 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the width.\" Read: \"Area equals 42 square cm. Length equals 7 cm. Width equals blank cm\""
+     },
+     {
+      "n": 5,
+      "id": "G4_MD_1_L05b",
+      "ccss": "4.MD.A.3",
+      "lesson": "G4_Area_of_compound_shapes",
+      "week": "W27",
+      "prompt": "Find the area. Each square is 1 square cm.",
+      "stem": "___ square cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "26",
+      "accept": [
+       "26",
+       "26 square cm",
+       "26 sq cm",
+       "26 cm²"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area. Each square is 1 square cm.\" Point to the picture. Read: \"blank square cm\""
+     }
+    ]
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "test_week": "W27",
+   "lessons": [
+    "G4_Perimeter_of_rectangles",
+    "G4_Area_of_rectangles",
+    "G4_Area_of_compound_shapes"
+   ],
+   "pre": {
+    "paper": "priority-pre.pdf",
+    "key": "priority-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_MD_1_L01a",
+      "ccss": "4.MD.A.3",
+      "lesson": "G4_Perimeter_of_rectangles",
+      "week": "W26",
+      "prompt": "Find the perimeter.",
+      "stem": "___ cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "26",
+      "accept": [
+       "26",
+       "26 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read: \"blank cm\""
+     },
+     {
+      "n": 2,
+      "id": "G4_MD_1_L01c",
+      "ccss": "4.MD.A.3",
+      "lesson": "G4_Perimeter_of_rectangles",
+      "week": "W26",
+      "prompt": "Find the perimeter of the square.",
+      "stem": "___ cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "28",
+      "accept": [
+       "28",
+       "28 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the perimeter of the square.\" Point to the picture. Read: \"blank cm\""
+     },
+     {
+      "n": 3,
+      "id": "G4_MD_1_L04a",
+      "ccss": "4.MD.A.3",
+      "lesson": "G4_Area_of_rectangles",
+      "week": "W26",
+      "prompt": "Find the area.",
+      "stem": "___ square cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "21",
+      "accept": [
+       "21",
+       "21 square cm",
+       "21 sq cm",
+       "21 cm²"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area.\" Point to the picture. Read: \"blank square cm\""
+     },
+     {
+      "n": 4,
+      "id": "G4_MD_1_L04c",
+      "ccss": "4.MD.A.3",
+      "lesson": "G4_Area_of_rectangles",
+      "week": "W26",
+      "prompt": "Find the width.",
+      "stem": "Area = 40 square cm. Length = 8 cm.Width = ___ cm",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "5",
+      "accept": [
+       "5",
+       "5 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the width.\" Read: \"Area equals 40 square cm. Length equals 8 cm. Width equals blank cm\""
+     },
+     {
+      "n": 5,
+      "id": "G4_MD_1_L05a",
+      "ccss": "4.MD.A.3",
+      "lesson": "G4_Area_of_compound_shapes",
+      "week": "W26",
+      "prompt": "Find the area. Each square is 1 square cm.",
+      "stem": "___ square cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "22",
+      "accept": [
+       "22",
+       "22 square cm",
+       "22 sq cm",
+       "22 cm²"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area. Each square is 1 square cm.\" Point to the picture. Read: \"blank square cm\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "priority-post.pdf",
+    "key": "priority-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_MD_1_L01b",
+      "ccss": "4.MD.A.3",
+      "lesson": "G4_Perimeter_of_rectangles",
+      "week": "W26",
+      "prompt": "Find the perimeter.",
+      "stem": "___ cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "30",
+      "accept": [
+       "30",
+       "30 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read: \"blank cm\""
+     },
+     {
+      "n": 2,
+      "id": "G4_MD_1_L01d",
+      "ccss": "4.MD.A.3",
+      "lesson": "G4_Perimeter_of_rectangles",
+      "week": "W26",
+      "prompt": "Find the perimeter of the square.",
+      "stem": "___ cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "36",
+      "accept": [
+       "36",
+       "36 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the perimeter of the square.\" Point to the picture. Read: \"blank cm\""
+     },
+     {
+      "n": 3,
+      "id": "G4_MD_1_L04b",
+      "ccss": "4.MD.A.3",
+      "lesson": "G4_Area_of_rectangles",
+      "week": "W26",
+      "prompt": "Find the area.",
+      "stem": "___ square cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "36",
+      "accept": [
+       "36",
+       "36 square cm",
+       "36 sq cm",
+       "36 cm²"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area.\" Point to the picture. Read: \"blank square cm\""
+     },
+     {
+      "n": 4,
+      "id": "G4_MD_1_L04d",
+      "ccss": "4.MD.A.3",
+      "lesson": "G4_Area_of_rectangles",
+      "week": "W26",
+      "prompt": "Find the width.",
+      "stem": "Area = 42 square cm. Length = 7 cm.Width = ___ cm",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6",
+       "6 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the width.\" Read: \"Area equals 42 square cm. Length equals 7 cm. Width equals blank cm\""
+     },
+     {
+      "n": 5,
+      "id": "G4_MD_1_L05b",
+      "ccss": "4.MD.A.3",
+      "lesson": "G4_Area_of_compound_shapes",
+      "week": "W26",
+      "prompt": "Find the area. Each square is 1 square cm.",
+      "stem": "___ square cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "26",
+      "accept": [
+       "26",
+       "26 square cm",
+       "26 sq cm",
+       "26 cm²"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area. Each square is 1 square cm.\" Point to the picture. Read: \"blank square cm\""
+     }
+    ]
+   }
+  },
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W27",
+   "lessons": [
+    "G4_Perimeter_of_rectangles",
+    "G4_Perimeter_of_rectilinear_shapes",
+    "G4_Perimeter_of_polygons",
+    "G4_Area_of_rectangles",
+    "G4_Area_of_compound_shapes",
+    "G4_Estimate_area"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_MD_1_L01a",
+      "ccss": "4.MD.A.3",
+      "lesson": "G4_Perimeter_of_rectangles",
+      "week": "W26",
+      "prompt": "Find the perimeter.",
+      "stem": "___ cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "26",
+      "accept": [
+       "26",
+       "26 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read: \"blank cm\""
+     },
+     {
+      "n": 2,
+      "id": "G4_MD_1_L02a",
+      "ccss": "3.MD.D.8",
+      "lesson": "G4_Perimeter_of_rectilinear_shapes",
+      "week": "W26",
+      "prompt": "Find the perimeter. Each square is 1 cm.",
+      "stem": "___ cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "16",
+      "accept": [
+       "16",
+       "16 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the perimeter. Each square is 1 cm.\" Point to the picture. Read: \"blank cm\""
+     },
+     {
+      "n": 3,
+      "id": "G4_MD_1_L03a",
+      "ccss": "3.MD.D.8",
+      "lesson": "G4_Perimeter_of_polygons",
+      "week": "W26",
+      "prompt": "Find the perimeter.",
+      "stem": "___ cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "23",
+      "accept": [
+       "23",
+       "23 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read: \"blank cm\""
+     },
+     {
+      "n": 4,
+      "id": "G4_MD_1_L04a",
+      "ccss": "4.MD.A.3",
+      "lesson": "G4_Area_of_rectangles",
+      "week": "W26",
+      "prompt": "Find the area.",
+      "stem": "___ square cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "21",
+      "accept": [
+       "21",
+       "21 square cm",
+       "21 sq cm",
+       "21 cm²"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area.\" Point to the picture. Read: \"blank square cm\""
+     },
+     {
+      "n": 5,
+      "id": "G4_MD_1_L05a",
+      "ccss": "4.MD.A.3",
+      "lesson": "G4_Area_of_compound_shapes",
+      "week": "W26",
+      "prompt": "Find the area. Each square is 1 square cm.",
+      "stem": "___ square cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "22",
+      "accept": [
+       "22",
+       "22 square cm",
+       "22 sq cm",
+       "22 cm²"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area. Each square is 1 square cm.\" Point to the picture. Read: \"blank square cm\""
+     },
+     {
+      "n": 6,
+      "id": "G4_MD_1_L06a",
+      "ccss": "3.MD.C.6",
+      "lesson": "G4_Estimate_area",
+      "week": "W27",
+      "prompt": "Find the area. 2 half squares make 1 square.",
+      "stem": "4 whole squares and 2 half squares ___ square cm",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "5",
+      "accept": [
+       "5",
+       "5 square cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area. 2 half squares make 1 square.\" Read: \"4 whole squares and 2 half squares blank square cm\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_MD_1_L01b",
+      "ccss": "4.MD.A.3",
+      "lesson": "G4_Perimeter_of_rectangles",
+      "week": "W26",
+      "prompt": "Find the perimeter.",
+      "stem": "___ cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "30",
+      "accept": [
+       "30",
+       "30 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read: \"blank cm\""
+     },
+     {
+      "n": 2,
+      "id": "G4_MD_1_L02b",
+      "ccss": "3.MD.D.8",
+      "lesson": "G4_Perimeter_of_rectilinear_shapes",
+      "week": "W26",
+      "prompt": "Find the perimeter. Each square is 1 cm.",
+      "stem": "___ cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "18",
+      "accept": [
+       "18",
+       "18 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the perimeter. Each square is 1 cm.\" Point to the picture. Read: \"blank cm\""
+     },
+     {
+      "n": 3,
+      "id": "G4_MD_1_L03b",
+      "ccss": "3.MD.D.8",
+      "lesson": "G4_Perimeter_of_polygons",
+      "week": "W26",
+      "prompt": "Find the perimeter.",
+      "stem": "___ cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "22",
+      "accept": [
+       "22",
+       "22 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read: \"blank cm\""
+     },
+     {
+      "n": 4,
+      "id": "G4_MD_1_L04b",
+      "ccss": "4.MD.A.3",
+      "lesson": "G4_Area_of_rectangles",
+      "week": "W26",
+      "prompt": "Find the area.",
+      "stem": "___ square cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "36",
+      "accept": [
+       "36",
+       "36 square cm",
+       "36 sq cm",
+       "36 cm²"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area.\" Point to the picture. Read: \"blank square cm\""
+     },
+     {
+      "n": 5,
+      "id": "G4_MD_1_L05b",
+      "ccss": "4.MD.A.3",
+      "lesson": "G4_Area_of_compound_shapes",
+      "week": "W26",
+      "prompt": "Find the area. Each square is 1 square cm.",
+      "stem": "___ square cm",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "26",
+      "accept": [
+       "26",
+       "26 square cm",
+       "26 sq cm",
+       "26 cm²"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area. Each square is 1 square cm.\" Point to the picture. Read: \"blank square cm\""
+     },
+     {
+      "n": 6,
+      "id": "G4_MD_1_L06b",
+      "ccss": "3.MD.C.6",
+      "lesson": "G4_Estimate_area",
+      "week": "W27",
+      "prompt": "Find the area. 2 half squares make 1 square.",
+      "stem": "6 whole squares and 4 half squares ___ square cm",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "8",
+      "accept": [
+       "8",
+       "8 square cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area. 2 half squares make 1 square.\" Read: \"6 whole squares and 4 half squares blank square cm\""
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,1452 @@
+{
+ "unit": "G4.NBT.3",
+ "name": "Multiplication and Division B",
+ "grade": "G4",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "essential": {
+   "name": "Essential pacing",
+   "test_week": "W10",
+   "lessons": [
+    "G4_Multiply_up_to_4digit_by_1digit",
+    "G4_Multiply_2digit_by_2digit_area_model",
+    "G4_Multiply_2digit_by_2digit",
+    "G4_Short_division",
+    "G4_Divide_4digit_by_1digit",
+    "G4_Divide_with_remainders"
+   ],
+   "pre": {
+    "paper": "essential-pre.pdf",
+    "key": "essential-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_NBT_3_L01a",
+      "ccss": "4.NBT.B.5",
+      "lesson": "G4_Multiply_up_to_4digit_by_1digit",
+      "week": "W07",
+      "prompt": "Multiply.",
+      "stem": "2,134 × 3 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6,402",
+      "accept": [
+       "6,402",
+       "6402"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"2,134 times 3 equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G4_NBT_3_L02a",
+      "ccss": "4.NBT.B.5",
+      "lesson": "G4_Multiply_2digit_by_2digit_area_model",
+      "week": "W07",
+      "prompt": "Use the area model. Fill in.",
+      "stem": "31 × 14 = 300 + 120 + 10 + 4 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "434",
+      "accept": [
+       "434"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Use the area model. Fill in.\" Read: \"31 times 14 equals 300 plus 120 plus 10 plus 4 equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G4_NBT_3_L03a",
+      "ccss": "4.NBT.B.5",
+      "lesson": "G4_Multiply_2digit_by_2digit",
+      "week": "W07",
+      "prompt": "Multiply.",
+      "stem": "37 × 24 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "888",
+      "accept": [
+       "888"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"37 times 24 equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G4_NBT_3_L04a",
+      "ccss": "4.NBT.B.6",
+      "lesson": "G4_Short_division",
+      "week": "W08",
+      "prompt": "Divide.",
+      "stem": "846 ÷ 2 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "423",
+      "accept": [
+       "423"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"846 divided by 2 equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G4_NBT_3_L05a",
+      "ccss": "4.NBT.B.6",
+      "lesson": "G4_Divide_4digit_by_1digit",
+      "week": "W08",
+      "prompt": "Divide.",
+      "stem": "8,642 ÷ 2 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "4,321",
+      "accept": [
+       "4,321",
+       "4321"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"8,642 divided by 2 equals blank\""
+     },
+     {
+      "n": 6,
+      "id": "G4_NBT_3_L06a",
+      "ccss": "4.NBT.B.6",
+      "lesson": "G4_Divide_with_remainders",
+      "week": "W08",
+      "prompt": "Divide. Write the remainder.",
+      "stem": "29 ÷ 4 = ___ r ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "7, 1",
+      "accept": [
+       "7, 1",
+       "7 1",
+       "7 r 1",
+       "7r1",
+       "7 remainder 1"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "7",
+        "kind": "number",
+        "accept": [
+         "7"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "1",
+        "kind": "number",
+        "accept": [
+         "1"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Divide. Write the remainder.\" Read: \"29 divided by 4 equals blank r blank\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "essential-post.pdf",
+    "key": "essential-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_NBT_3_L01b",
+      "ccss": "4.NBT.B.5",
+      "lesson": "G4_Multiply_up_to_4digit_by_1digit",
+      "week": "W07",
+      "prompt": "Multiply.",
+      "stem": "1,423 × 4 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "5,692",
+      "accept": [
+       "5,692",
+       "5692"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"1,423 times 4 equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G4_NBT_3_L02b",
+      "ccss": "4.NBT.B.5",
+      "lesson": "G4_Multiply_2digit_by_2digit_area_model",
+      "week": "W07",
+      "prompt": "Use the area model. Fill in.",
+      "stem": "41 × 13 = 400 + 120 + 10 + 3 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "533",
+      "accept": [
+       "533"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Use the area model. Fill in.\" Read: \"41 times 13 equals 400 plus 120 plus 10 plus 3 equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G4_NBT_3_L03b",
+      "ccss": "4.NBT.B.5",
+      "lesson": "G4_Multiply_2digit_by_2digit",
+      "week": "W07",
+      "prompt": "Multiply.",
+      "stem": "46 × 23 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "1,058",
+      "accept": [
+       "1,058",
+       "1058"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"46 times 23 equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G4_NBT_3_L04b",
+      "ccss": "4.NBT.B.6",
+      "lesson": "G4_Short_division",
+      "week": "W08",
+      "prompt": "Divide.",
+      "stem": "963 ÷ 3 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "321",
+      "accept": [
+       "321"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"963 divided by 3 equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G4_NBT_3_L05b",
+      "ccss": "4.NBT.B.6",
+      "lesson": "G4_Divide_4digit_by_1digit",
+      "week": "W08",
+      "prompt": "Divide.",
+      "stem": "6,939 ÷ 3 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "2,313",
+      "accept": [
+       "2,313",
+       "2313"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"6,939 divided by 3 equals blank\""
+     },
+     {
+      "n": 6,
+      "id": "G4_NBT_3_L06b",
+      "ccss": "4.NBT.B.6",
+      "lesson": "G4_Divide_with_remainders",
+      "week": "W08",
+      "prompt": "Divide. Write the remainder.",
+      "stem": "38 ÷ 5 = ___ r ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "7, 3",
+      "accept": [
+       "7, 3",
+       "7 3",
+       "7 r 3",
+       "7r3",
+       "7 remainder 3"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "7",
+        "kind": "number",
+        "accept": [
+         "7"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "3",
+        "kind": "number",
+        "accept": [
+         "3"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Divide. Write the remainder.\" Read: \"38 divided by 5 equals blank r blank\""
+     }
+    ]
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "test_week": "W10",
+   "lessons": [
+    "G4_Multiply_up_to_4digit_by_1digit",
+    "G4_Multiply_2digit_by_2digit_area_model",
+    "G4_Multiply_2digit_by_2digit",
+    "G4_Short_division",
+    "G4_Divide_4digit_by_1digit",
+    "G4_Divide_with_remainders"
+   ],
+   "pre": {
+    "paper": "priority-pre.pdf",
+    "key": "priority-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_NBT_3_L01a",
+      "ccss": "4.NBT.B.5",
+      "lesson": "G4_Multiply_up_to_4digit_by_1digit",
+      "week": "W07",
+      "prompt": "Multiply.",
+      "stem": "2,134 × 3 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6,402",
+      "accept": [
+       "6,402",
+       "6402"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"2,134 times 3 equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G4_NBT_3_L02a",
+      "ccss": "4.NBT.B.5",
+      "lesson": "G4_Multiply_2digit_by_2digit_area_model",
+      "week": "W07",
+      "prompt": "Use the area model. Fill in.",
+      "stem": "31 × 14 = 300 + 120 + 10 + 4 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "434",
+      "accept": [
+       "434"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Use the area model. Fill in.\" Read: \"31 times 14 equals 300 plus 120 plus 10 plus 4 equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G4_NBT_3_L03a",
+      "ccss": "4.NBT.B.5",
+      "lesson": "G4_Multiply_2digit_by_2digit",
+      "week": "W08",
+      "prompt": "Multiply.",
+      "stem": "37 × 24 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "888",
+      "accept": [
+       "888"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"37 times 24 equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G4_NBT_3_L04a",
+      "ccss": "4.NBT.B.6",
+      "lesson": "G4_Short_division",
+      "week": "W08",
+      "prompt": "Divide.",
+      "stem": "846 ÷ 2 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "423",
+      "accept": [
+       "423"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"846 divided by 2 equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G4_NBT_3_L05a",
+      "ccss": "4.NBT.B.6",
+      "lesson": "G4_Divide_4digit_by_1digit",
+      "week": "W08",
+      "prompt": "Divide.",
+      "stem": "8,642 ÷ 2 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "4,321",
+      "accept": [
+       "4,321",
+       "4321"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"8,642 divided by 2 equals blank\""
+     },
+     {
+      "n": 6,
+      "id": "G4_NBT_3_L06a",
+      "ccss": "4.NBT.B.6",
+      "lesson": "G4_Divide_with_remainders",
+      "week": "W08",
+      "prompt": "Divide. Write the remainder.",
+      "stem": "29 ÷ 4 = ___ r ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "7, 1",
+      "accept": [
+       "7, 1",
+       "7 1",
+       "7 r 1",
+       "7r1",
+       "7 remainder 1"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "7",
+        "kind": "number",
+        "accept": [
+         "7"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "1",
+        "kind": "number",
+        "accept": [
+         "1"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Divide. Write the remainder.\" Read: \"29 divided by 4 equals blank r blank\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "priority-post.pdf",
+    "key": "priority-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_NBT_3_L01b",
+      "ccss": "4.NBT.B.5",
+      "lesson": "G4_Multiply_up_to_4digit_by_1digit",
+      "week": "W07",
+      "prompt": "Multiply.",
+      "stem": "1,423 × 4 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "5,692",
+      "accept": [
+       "5,692",
+       "5692"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"1,423 times 4 equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G4_NBT_3_L02b",
+      "ccss": "4.NBT.B.5",
+      "lesson": "G4_Multiply_2digit_by_2digit_area_model",
+      "week": "W07",
+      "prompt": "Use the area model. Fill in.",
+      "stem": "41 × 13 = 400 + 120 + 10 + 3 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "533",
+      "accept": [
+       "533"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Use the area model. Fill in.\" Read: \"41 times 13 equals 400 plus 120 plus 10 plus 3 equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G4_NBT_3_L03b",
+      "ccss": "4.NBT.B.5",
+      "lesson": "G4_Multiply_2digit_by_2digit",
+      "week": "W08",
+      "prompt": "Multiply.",
+      "stem": "46 × 23 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "1,058",
+      "accept": [
+       "1,058",
+       "1058"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"46 times 23 equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G4_NBT_3_L04b",
+      "ccss": "4.NBT.B.6",
+      "lesson": "G4_Short_division",
+      "week": "W08",
+      "prompt": "Divide.",
+      "stem": "963 ÷ 3 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "321",
+      "accept": [
+       "321"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"963 divided by 3 equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G4_NBT_3_L05b",
+      "ccss": "4.NBT.B.6",
+      "lesson": "G4_Divide_4digit_by_1digit",
+      "week": "W08",
+      "prompt": "Divide.",
+      "stem": "6,939 ÷ 3 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "2,313",
+      "accept": [
+       "2,313",
+       "2313"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"6,939 divided by 3 equals blank\""
+     },
+     {
+      "n": 6,
+      "id": "G4_NBT_3_L06b",
+      "ccss": "4.NBT.B.6",
+      "lesson": "G4_Divide_with_remainders",
+      "week": "W08",
+      "prompt": "Divide. Write the remainder.",
+      "stem": "38 ÷ 5 = ___ r ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "7, 3",
+      "accept": [
+       "7, 3",
+       "7 3",
+       "7 r 3",
+       "7r3",
+       "7 remainder 3"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "7",
+        "kind": "number",
+        "accept": [
+         "7"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "3",
+        "kind": "number",
+        "accept": [
+         "3"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Divide. Write the remainder.\" Read: \"38 divided by 5 equals blank r blank\""
+     }
+    ]
+   }
+  },
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W10",
+   "lessons": [
+    "G4_Multiply_up_to_4digit_by_1digit",
+    "G4_Multiply_2digit_by_2digit_area_model",
+    "G4_Multiply_2digit_by_2digit",
+    "G4_Short_division",
+    "G4_Divide_4digit_by_1digit",
+    "G4_Divide_with_remainders",
+    "G4_Efficient_division",
+    "G4_Solve_problems_with_multiplication"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_NBT_3_L01a",
+      "ccss": "4.NBT.B.5",
+      "lesson": "G4_Multiply_up_to_4digit_by_1digit",
+      "week": "W06",
+      "prompt": "Multiply.",
+      "stem": "2,134 × 3 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6,402",
+      "accept": [
+       "6,402",
+       "6402"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"2,134 times 3 equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G4_NBT_3_L02a",
+      "ccss": "4.NBT.B.5",
+      "lesson": "G4_Multiply_2digit_by_2digit_area_model",
+      "week": "W06",
+      "prompt": "Use the area model. Fill in.",
+      "stem": "31 × 14 = 300 + 120 + 10 + 4 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "434",
+      "accept": [
+       "434"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Use the area model. Fill in.\" Read: \"31 times 14 equals 300 plus 120 plus 10 plus 4 equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G4_NBT_3_L03a",
+      "ccss": "4.NBT.B.5",
+      "lesson": "G4_Multiply_2digit_by_2digit",
+      "week": "W07",
+      "prompt": "Multiply.",
+      "stem": "37 × 24 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "888",
+      "accept": [
+       "888"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"37 times 24 equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G4_NBT_3_L04a",
+      "ccss": "4.NBT.B.6",
+      "lesson": "G4_Short_division",
+      "week": "W07",
+      "prompt": "Divide.",
+      "stem": "846 ÷ 2 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "423",
+      "accept": [
+       "423"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"846 divided by 2 equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G4_NBT_3_L05a",
+      "ccss": "4.NBT.B.6",
+      "lesson": "G4_Divide_4digit_by_1digit",
+      "week": "W07",
+      "prompt": "Divide.",
+      "stem": "8,642 ÷ 2 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "4,321",
+      "accept": [
+       "4,321",
+       "4321"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"8,642 divided by 2 equals blank\""
+     },
+     {
+      "n": 6,
+      "id": "G4_NBT_3_L06a",
+      "ccss": "4.NBT.B.6",
+      "lesson": "G4_Divide_with_remainders",
+      "week": "W07",
+      "prompt": "Divide. Write the remainder.",
+      "stem": "29 ÷ 4 = ___ r ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "7, 1",
+      "accept": [
+       "7, 1",
+       "7 1",
+       "7 r 1",
+       "7r1",
+       "7 remainder 1"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "7",
+        "kind": "number",
+        "accept": [
+         "7"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "1",
+        "kind": "number",
+        "accept": [
+         "1"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Divide. Write the remainder.\" Read: \"29 divided by 4 equals blank r blank\""
+     },
+     {
+      "n": 7,
+      "id": "G4_NBT_3_L07a",
+      "ccss": "4.NBT.B.6",
+      "lesson": "G4_Efficient_division",
+      "week": "W07",
+      "prompt": "Find 252 ÷ 6. Divide by 2, then by 3.",
+      "stem": "252 ÷ 2 = ___ 126 ÷ 3 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "126, 42",
+      "accept": [
+       "126, 42",
+       "126 42"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "126",
+        "kind": "number",
+        "accept": [
+         "126"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "42",
+        "kind": "number",
+        "accept": [
+         "42"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Find 252 divided by 6. Divide by 2, then by 3.\" Read: \"252 divided by 2 equals blank 126 divided by 3 equals blank\""
+     },
+     {
+      "n": 8,
+      "id": "G4_NBT_3_L08a",
+      "ccss": "4.OA.A.3",
+      "lesson": "G4_Solve_problems_with_multiplication",
+      "week": "W10",
+      "prompt": "Find 23 × 99. Use 23 × 100 first.",
+      "stem": "23 × 100 = ___ 23 × 99 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "2,300, 2,277",
+      "accept": [
+       "2,300, 2,277",
+       "2,300 2,277",
+       "2300, 2277"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "2,300",
+        "kind": "number",
+        "accept": [
+         "2,300",
+         "2300"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "2,277",
+        "kind": "number",
+        "accept": [
+         "2,277",
+         "2277"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Find 23 times 99. Use 23 times 100 first.\" Read: \"23 times 100 equals blank 23 times 99 equals blank\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_NBT_3_L01b",
+      "ccss": "4.NBT.B.5",
+      "lesson": "G4_Multiply_up_to_4digit_by_1digit",
+      "week": "W06",
+      "prompt": "Multiply.",
+      "stem": "1,423 × 4 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "5,692",
+      "accept": [
+       "5,692",
+       "5692"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"1,423 times 4 equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G4_NBT_3_L02b",
+      "ccss": "4.NBT.B.5",
+      "lesson": "G4_Multiply_2digit_by_2digit_area_model",
+      "week": "W06",
+      "prompt": "Use the area model. Fill in.",
+      "stem": "41 × 13 = 400 + 120 + 10 + 3 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "533",
+      "accept": [
+       "533"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Use the area model. Fill in.\" Read: \"41 times 13 equals 400 plus 120 plus 10 plus 3 equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G4_NBT_3_L03b",
+      "ccss": "4.NBT.B.5",
+      "lesson": "G4_Multiply_2digit_by_2digit",
+      "week": "W07",
+      "prompt": "Multiply.",
+      "stem": "46 × 23 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "1,058",
+      "accept": [
+       "1,058",
+       "1058"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"46 times 23 equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G4_NBT_3_L04b",
+      "ccss": "4.NBT.B.6",
+      "lesson": "G4_Short_division",
+      "week": "W07",
+      "prompt": "Divide.",
+      "stem": "963 ÷ 3 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "321",
+      "accept": [
+       "321"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"963 divided by 3 equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G4_NBT_3_L05b",
+      "ccss": "4.NBT.B.6",
+      "lesson": "G4_Divide_4digit_by_1digit",
+      "week": "W07",
+      "prompt": "Divide.",
+      "stem": "6,939 ÷ 3 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "2,313",
+      "accept": [
+       "2,313",
+       "2313"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"6,939 divided by 3 equals blank\""
+     },
+     {
+      "n": 6,
+      "id": "G4_NBT_3_L06b",
+      "ccss": "4.NBT.B.6",
+      "lesson": "G4_Divide_with_remainders",
+      "week": "W07",
+      "prompt": "Divide. Write the remainder.",
+      "stem": "38 ÷ 5 = ___ r ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "7, 3",
+      "accept": [
+       "7, 3",
+       "7 3",
+       "7 r 3",
+       "7r3",
+       "7 remainder 3"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "7",
+        "kind": "number",
+        "accept": [
+         "7"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "3",
+        "kind": "number",
+        "accept": [
+         "3"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Divide. Write the remainder.\" Read: \"38 divided by 5 equals blank r blank\""
+     },
+     {
+      "n": 7,
+      "id": "G4_NBT_3_L07b",
+      "ccss": "4.NBT.B.6",
+      "lesson": "G4_Efficient_division",
+      "week": "W07",
+      "prompt": "Find 408 ÷ 6. Divide by 2, then by 3.",
+      "stem": "408 ÷ 2 = ___ 204 ÷ 3 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "204, 68",
+      "accept": [
+       "204, 68",
+       "204 68"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "204",
+        "kind": "number",
+        "accept": [
+         "204"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "68",
+        "kind": "number",
+        "accept": [
+         "68"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Find 408 divided by 6. Divide by 2, then by 3.\" Read: \"408 divided by 2 equals blank 204 divided by 3 equals blank\""
+     },
+     {
+      "n": 8,
+      "id": "G4_NBT_3_L08b",
+      "ccss": "4.OA.A.3",
+      "lesson": "G4_Solve_problems_with_multiplication",
+      "week": "W10",
+      "prompt": "Find 46 × 99. Use 46 × 100 first.",
+      "stem": "46 × 100 = ___ 46 × 99 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "4,600, 4,554",
+      "accept": [
+       "4,600, 4,554",
+       "4,600 4,554",
+       "4600, 4554"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "4,600",
+        "kind": "number",
+        "accept": [
+         "4,600",
+         "4600"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "4,554",
+        "kind": "number",
+        "accept": [
+         "4,554",
+         "4554"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Find 46 times 99. Use 46 times 100 first.\" Read: \"46 times 100 equals blank 46 times 99 equals blank\""
+     }
+    ]
+   }
+  }
+ }
+}

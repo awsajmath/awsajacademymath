@@ -1,0 +1,1692 @@
+{
+ "unit": "G4.NF.1",
+ "name": "Fractions A",
+ "grade": "G4",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "essential": {
+   "name": "Essential pacing",
+   "test_week": "W19",
+   "lessons": [
+    "G4_Equivalent_to_a_unit_fraction",
+    "G4_Equivalent_to_a_non_unit_fraction",
+    "G4_Convert_improper_fractions_to_mixed_numbers",
+    "G4_Convert_mixed_numbers_to_improper_fractions",
+    "G4_Compare_fractions_less_than_1",
+    "G4_Order_fractions_less_than_1",
+    "G4_Decompose_a_fraction",
+    "G4_Add_subtract_fractions_same_denominator",
+    "G4_Add_fractions_within_1",
+    "G4_Add_fractions_with_total_greater_than_1",
+    "G4_Subtract_fractions",
+    "G4_Subtract_from_a_mixed_number",
+    "G4_Add_tenths_and_hundredths"
+   ],
+   "pre": {
+    "paper": "essential-pre.pdf",
+    "key": "essential-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_NF_1_L01a",
+      "ccss": "4.NF.A.1",
+      "lesson": "G4_Equivalent_to_a_unit_fraction",
+      "week": "W11",
+      "prompt": "Fill in.",
+      "stem": "1/3 = ___/12",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "4",
+      "accept": [
+       "4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"1 third equals blank over 12\""
+     },
+     {
+      "n": 2,
+      "id": "G4_NF_1_L04a",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Convert_improper_fractions_to_mixed_numbers",
+      "week": "W11",
+      "prompt": "Write as a mixed number.",
+      "stem": "11/4 = ___ ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "2 3/4",
+      "accept": [
+       "2 3/4",
+       "2 3 / 4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write as a mixed number.\" Read: \"11 fourths equals blank blank over blank\""
+     },
+     {
+      "n": 3,
+      "id": "G4_NF_1_L05a",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Convert_mixed_numbers_to_improper_fractions",
+      "week": "W12",
+      "prompt": "Write as an improper fraction.",
+      "stem": "31/3 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "10/3",
+      "accept": [
+       "10/3",
+       "10 / 3"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write as an improper fraction.\" Read: \"3 1 third equals blank over blank\""
+     },
+     {
+      "n": 4,
+      "id": "G4_NF_1_L06a",
+      "ccss": "4.NF.A.2",
+      "lesson": "G4_Compare_fractions_less_than_1",
+      "week": "W12",
+      "prompt": "Write <, > or =.",
+      "stem": "1/3 ___ 1/5",
+      "choices": [],
+      "picture": false,
+      "kind": "text",
+      "answer": ">",
+      "accept": [
+       ">"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Read: \"1 third blank 1 fifth\""
+     },
+     {
+      "n": 5,
+      "id": "G4_NF_1_L09a",
+      "ccss": "4.NF.B.3.b",
+      "lesson": "G4_Decompose_a_fraction",
+      "week": "W13",
+      "prompt": "Fill in.",
+      "stem": "7/8 = 3/8 + ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "4/8",
+      "accept": [
+       "4/8",
+       "4 / 8"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"7 eighths equals 3 eighths plus blank over blank\""
+     },
+     {
+      "n": 6,
+      "id": "G4_NF_1_L10a",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Add_subtract_fractions_same_denominator",
+      "week": "W14",
+      "prompt": "Add.",
+      "stem": "4/7 + 2/7 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "6/7",
+      "accept": [
+       "6/7",
+       "6 / 7"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add.\" Read: \"4 sevenths plus 2 sevenths equals blank over blank\""
+     },
+     {
+      "n": 7,
+      "id": "G4_NF_1_L11a",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Add_fractions_within_1",
+      "week": "W14",
+      "prompt": "Add.",
+      "stem": "1/3 + 1/6 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "3/6",
+      "accept": [
+       "3/6",
+       "3 / 6",
+       "1/2"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add.\" Read: \"1 third plus 1 sixth equals blank over blank\""
+     },
+     {
+      "n": 8,
+      "id": "G4_NF_1_L12a",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Add_fractions_with_total_greater_than_1",
+      "week": "W14",
+      "prompt": "Add. Write a mixed number.",
+      "stem": "3/4 + 1/2 = ___ ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "1 1/4",
+      "accept": [
+       "1 1/4",
+       "1 1 / 4",
+       "5/4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add. Write a mixed number.\" Read: \"3 fourths plus 1 half equals blank blank over blank\""
+     },
+     {
+      "n": 9,
+      "id": "G4_NF_1_L15a",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Subtract_fractions",
+      "week": "W15",
+      "prompt": "Subtract.",
+      "stem": "5/6 − 1/3 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "3/6",
+      "accept": [
+       "3/6",
+       "3 / 6",
+       "1/2"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Subtract.\" Read: \"5 sixths minus 1 third equals blank over blank\""
+     },
+     {
+      "n": 10,
+      "id": "G4_NF_1_L18a",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Subtract_from_a_mixed_number",
+      "week": "W15",
+      "prompt": "Subtract.",
+      "stem": "45/8 − 2/8 = ___ ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "4 3/8",
+      "accept": [
+       "4 3/8",
+       "4 3 / 8"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Subtract.\" Read: \"4 5 eighths minus 2 eighths equals blank blank over blank\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "essential-post.pdf",
+    "key": "essential-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_NF_1_L02b",
+      "ccss": "4.NF.A.1",
+      "lesson": "G4_Equivalent_to_a_non_unit_fraction",
+      "week": "W11",
+      "prompt": "Fill in.",
+      "stem": "2/5 = ___/15",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"2 fifths equals blank over 15\""
+     },
+     {
+      "n": 2,
+      "id": "G4_NF_1_L04b",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Convert_improper_fractions_to_mixed_numbers",
+      "week": "W11",
+      "prompt": "Write as a mixed number.",
+      "stem": "13/5 = ___ ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "2 3/5",
+      "accept": [
+       "2 3/5",
+       "2 3 / 5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write as a mixed number.\" Read: \"13 fifths equals blank blank over blank\""
+     },
+     {
+      "n": 3,
+      "id": "G4_NF_1_L05b",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Convert_mixed_numbers_to_improper_fractions",
+      "week": "W12",
+      "prompt": "Write as an improper fraction.",
+      "stem": "24/5 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "14/5",
+      "accept": [
+       "14/5",
+       "14 / 5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write as an improper fraction.\" Read: \"2 4 fifths equals blank over blank\""
+     },
+     {
+      "n": 4,
+      "id": "G4_NF_1_L07b",
+      "ccss": "4.NF.A.2",
+      "lesson": "G4_Order_fractions_less_than_1",
+      "week": "W13",
+      "prompt": "Circle the greatest fraction.",
+      "stem": "",
+      "choices": [
+       "3",
+       "3",
+       "3"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle 3",
+      "accept": [
+       "3"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the greatest fraction.\" Read the choices: \"3 eighths\"; \"3 fourths\"; \"3 tenths\"."
+     },
+     {
+      "n": 5,
+      "id": "G4_NF_1_L09b",
+      "ccss": "4.NF.B.3.b",
+      "lesson": "G4_Decompose_a_fraction",
+      "week": "W13",
+      "prompt": "Fill in.",
+      "stem": "5/6 = 1/6 + ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "4/6",
+      "accept": [
+       "4/6",
+       "4 / 6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"5 sixths equals 1 sixth plus blank over blank\""
+     },
+     {
+      "n": 6,
+      "id": "G4_NF_1_L10b",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Add_subtract_fractions_same_denominator",
+      "week": "W14",
+      "prompt": "Add.",
+      "stem": "3/8 + 4/8 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "7/8",
+      "accept": [
+       "7/8",
+       "7 / 8"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add.\" Read: \"3 eighths plus 4 eighths equals blank over blank\""
+     },
+     {
+      "n": 7,
+      "id": "G4_NF_1_L11b",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Add_fractions_within_1",
+      "week": "W14",
+      "prompt": "Add.",
+      "stem": "1/4 + 3/8 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "5/8",
+      "accept": [
+       "5/8",
+       "5 / 8"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add.\" Read: \"1 fourth plus 3 eighths equals blank over blank\""
+     },
+     {
+      "n": 8,
+      "id": "G4_NF_1_L12b",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Add_fractions_with_total_greater_than_1",
+      "week": "W14",
+      "prompt": "Add. Write a mixed number.",
+      "stem": "2/3 + 5/6 = ___ ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "1 3/6",
+      "accept": [
+       "1 3/6",
+       "1 3 / 6",
+       "1 1/2",
+       "9/6",
+       "3/2"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add. Write a mixed number.\" Read: \"2 thirds plus 5 sixths equals blank blank over blank\""
+     },
+     {
+      "n": 9,
+      "id": "G4_NF_1_L15b",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Subtract_fractions",
+      "week": "W15",
+      "prompt": "Subtract.",
+      "stem": "7/10 − 2/5 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "3/10",
+      "accept": [
+       "3/10",
+       "3 / 10"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Subtract.\" Read: \"7 tenths minus 2 fifths equals blank over blank\""
+     },
+     {
+      "n": 10,
+      "id": "G4_NF_1_L19b",
+      "ccss": "4.NF.C.5",
+      "lesson": "G4_Add_tenths_and_hundredths",
+      "week": "W19",
+      "prompt": "Add.",
+      "stem": "6/10 + 7/100 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "67/100",
+      "accept": [
+       "67/100",
+       "67 / 100"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add.\" Read: \"6 tenths plus 7 hundredths equals blank over blank\""
+     }
+    ]
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "test_week": "W19",
+   "lessons": [
+    "G4_Equivalent_to_a_unit_fraction",
+    "G4_Equivalent_to_a_non_unit_fraction",
+    "G4_Recognise_equivalent_fractions",
+    "G4_Convert_improper_fractions_to_mixed_numbers",
+    "G4_Convert_mixed_numbers_to_improper_fractions",
+    "G4_Compare_fractions_less_than_1",
+    "G4_Order_fractions_less_than_1",
+    "G4_Compare_and_order_fractions_greater_than_1",
+    "G4_Decompose_a_fraction",
+    "G4_Add_subtract_fractions_same_denominator",
+    "G4_Add_fractions_within_1",
+    "G4_Add_fractions_with_total_greater_than_1",
+    "G4_Add_to_a_mixed_number",
+    "G4_Add_two_mixed_numbers",
+    "G4_Subtract_fractions",
+    "G4_Subtract_two_mixed_numbers",
+    "G4_Subtract_from_a_mixed_number",
+    "G4_Add_tenths_and_hundredths"
+   ],
+   "pre": {
+    "paper": "priority-pre.pdf",
+    "key": "priority-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_NF_1_L01a",
+      "ccss": "4.NF.A.1",
+      "lesson": "G4_Equivalent_to_a_unit_fraction",
+      "week": "W11",
+      "prompt": "Fill in.",
+      "stem": "1/3 = ___/12",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "4",
+      "accept": [
+       "4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"1 third equals blank over 12\""
+     },
+     {
+      "n": 2,
+      "id": "G4_NF_1_L03a",
+      "ccss": "4.NF.A.1",
+      "lesson": "G4_Recognise_equivalent_fractions",
+      "week": "W11",
+      "prompt": "Circle the fraction equal to 2/3.",
+      "stem": "",
+      "choices": [
+       "4",
+       "3",
+       "2"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle 4",
+      "accept": [
+       "4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the fraction equal to 2 thirds .\" Read the choices: \"4 sixths\"; \"3 fourths\"; \"2 sixths\"."
+     },
+     {
+      "n": 3,
+      "id": "G4_NF_1_L04a",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Convert_improper_fractions_to_mixed_numbers",
+      "week": "W12",
+      "prompt": "Write as a mixed number.",
+      "stem": "11/4 = ___ ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "2 3/4",
+      "accept": [
+       "2 3/4",
+       "2 3 / 4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write as a mixed number.\" Read: \"11 fourths equals blank blank over blank\""
+     },
+     {
+      "n": 4,
+      "id": "G4_NF_1_L05a",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Convert_mixed_numbers_to_improper_fractions",
+      "week": "W12",
+      "prompt": "Write as an improper fraction.",
+      "stem": "31/3 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "10/3",
+      "accept": [
+       "10/3",
+       "10 / 3"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write as an improper fraction.\" Read: \"3 1 third equals blank over blank\""
+     },
+     {
+      "n": 5,
+      "id": "G4_NF_1_L07a",
+      "ccss": "4.NF.A.2",
+      "lesson": "G4_Order_fractions_less_than_1",
+      "week": "W13",
+      "prompt": "Circle the smallest fraction.",
+      "stem": "",
+      "choices": [
+       "2",
+       "2",
+       "2"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle 2",
+      "accept": [
+       "2"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the smallest fraction.\" Read the choices: \"2 thirds\"; \"2 ninths\"; \"2 fifths\"."
+     },
+     {
+      "n": 6,
+      "id": "G4_NF_1_L09a",
+      "ccss": "4.NF.B.3.b",
+      "lesson": "G4_Decompose_a_fraction",
+      "week": "W13",
+      "prompt": "Fill in.",
+      "stem": "7/8 = 3/8 + ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "4/8",
+      "accept": [
+       "4/8",
+       "4 / 8"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"7 eighths equals 3 eighths plus blank over blank\""
+     },
+     {
+      "n": 7,
+      "id": "G4_NF_1_L11a",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Add_fractions_within_1",
+      "week": "W14",
+      "prompt": "Add.",
+      "stem": "1/3 + 1/6 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "3/6",
+      "accept": [
+       "3/6",
+       "3 / 6",
+       "1/2"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add.\" Read: \"1 third plus 1 sixth equals blank over blank\""
+     },
+     {
+      "n": 8,
+      "id": "G4_NF_1_L13a",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Add_to_a_mixed_number",
+      "week": "W15",
+      "prompt": "Add.",
+      "stem": "31/5 + 2/5 = ___ ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "3 3/5",
+      "accept": [
+       "3 3/5",
+       "3 3 / 5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add.\" Read: \"3 1 fifth plus 2 fifths equals blank blank over blank\""
+     },
+     {
+      "n": 9,
+      "id": "G4_NF_1_L15a",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Subtract_fractions",
+      "week": "W15",
+      "prompt": "Subtract.",
+      "stem": "5/6 − 1/3 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "3/6",
+      "accept": [
+       "3/6",
+       "3 / 6",
+       "1/2"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Subtract.\" Read: \"5 sixths minus 1 third equals blank over blank\""
+     },
+     {
+      "n": 10,
+      "id": "G4_NF_1_L18a",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Subtract_from_a_mixed_number",
+      "week": "W16",
+      "prompt": "Subtract.",
+      "stem": "45/8 − 2/8 = ___ ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "4 3/8",
+      "accept": [
+       "4 3/8",
+       "4 3 / 8"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Subtract.\" Read: \"4 5 eighths minus 2 eighths equals blank blank over blank\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "priority-post.pdf",
+    "key": "priority-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_NF_1_L02b",
+      "ccss": "4.NF.A.1",
+      "lesson": "G4_Equivalent_to_a_non_unit_fraction",
+      "week": "W11",
+      "prompt": "Fill in.",
+      "stem": "2/5 = ___/15",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"2 fifths equals blank over 15\""
+     },
+     {
+      "n": 2,
+      "id": "G4_NF_1_L04b",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Convert_improper_fractions_to_mixed_numbers",
+      "week": "W12",
+      "prompt": "Write as a mixed number.",
+      "stem": "13/5 = ___ ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "2 3/5",
+      "accept": [
+       "2 3/5",
+       "2 3 / 5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write as a mixed number.\" Read: \"13 fifths equals blank blank over blank\""
+     },
+     {
+      "n": 3,
+      "id": "G4_NF_1_L05b",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Convert_mixed_numbers_to_improper_fractions",
+      "week": "W12",
+      "prompt": "Write as an improper fraction.",
+      "stem": "24/5 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "14/5",
+      "accept": [
+       "14/5",
+       "14 / 5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write as an improper fraction.\" Read: \"2 4 fifths equals blank over blank\""
+     },
+     {
+      "n": 4,
+      "id": "G4_NF_1_L06b",
+      "ccss": "4.NF.A.2",
+      "lesson": "G4_Compare_fractions_less_than_1",
+      "week": "W12",
+      "prompt": "Write <, > or =.",
+      "stem": "1/6 ___ 1/4",
+      "choices": [],
+      "picture": false,
+      "kind": "text",
+      "answer": "<",
+      "accept": [
+       "<"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Read: \"1 sixth blank 1 fourth\""
+     },
+     {
+      "n": 5,
+      "id": "G4_NF_1_L08b",
+      "ccss": "4.NF.A.2",
+      "lesson": "G4_Compare_and_order_fractions_greater_than_1",
+      "week": "W13",
+      "prompt": "Write <, > or =.",
+      "stem": "8/3 ___ 11/3",
+      "choices": [],
+      "picture": false,
+      "kind": "text",
+      "answer": "<",
+      "accept": [
+       "<"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Read: \"8 thirds blank 11 thirds\""
+     },
+     {
+      "n": 6,
+      "id": "G4_NF_1_L10b",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Add_subtract_fractions_same_denominator",
+      "week": "W14",
+      "prompt": "Add.",
+      "stem": "3/8 + 4/8 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "7/8",
+      "accept": [
+       "7/8",
+       "7 / 8"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add.\" Read: \"3 eighths plus 4 eighths equals blank over blank\""
+     },
+     {
+      "n": 7,
+      "id": "G4_NF_1_L12b",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Add_fractions_with_total_greater_than_1",
+      "week": "W14",
+      "prompt": "Add. Write a mixed number.",
+      "stem": "2/3 + 5/6 = ___ ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "1 3/6",
+      "accept": [
+       "1 3/6",
+       "1 3 / 6",
+       "1 1/2",
+       "9/6",
+       "3/2"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add. Write a mixed number.\" Read: \"2 thirds plus 5 sixths equals blank blank over blank\""
+     },
+     {
+      "n": 8,
+      "id": "G4_NF_1_L14b",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Add_two_mixed_numbers",
+      "week": "W15",
+      "prompt": "Add.",
+      "stem": "31/6 + 24/6 = ___ ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "5 5/6",
+      "accept": [
+       "5 5/6",
+       "5 5 / 6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add.\" Read: \"3 1 sixth plus 2 4 sixths equals blank blank over blank\""
+     },
+     {
+      "n": 9,
+      "id": "G4_NF_1_L16b",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Subtract_two_mixed_numbers",
+      "week": "W16",
+      "prompt": "Subtract.",
+      "stem": "57/9 − 34/9 = ___ ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "2 3/9",
+      "accept": [
+       "2 3/9",
+       "2 3 / 9",
+       "2 1/3"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Subtract.\" Read: \"5 7 ninths minus 3 4 ninths equals blank blank over blank\""
+     },
+     {
+      "n": 10,
+      "id": "G4_NF_1_L19b",
+      "ccss": "4.NF.C.5",
+      "lesson": "G4_Add_tenths_and_hundredths",
+      "week": "W19",
+      "prompt": "Add.",
+      "stem": "6/10 + 7/100 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "67/100",
+      "accept": [
+       "67/100",
+       "67 / 100"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add.\" Read: \"6 tenths plus 7 hundredths equals blank over blank\""
+     }
+    ]
+   }
+  },
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W19",
+   "lessons": [
+    "G4_Equivalent_to_a_unit_fraction",
+    "G4_Equivalent_to_a_non_unit_fraction",
+    "G4_Recognise_equivalent_fractions",
+    "G4_Convert_improper_fractions_to_mixed_numbers",
+    "G4_Convert_mixed_numbers_to_improper_fractions",
+    "G4_Compare_fractions_less_than_1",
+    "G4_Order_fractions_less_than_1",
+    "G4_Compare_and_order_fractions_greater_than_1",
+    "G4_Decompose_a_fraction",
+    "G4_Add_subtract_fractions_same_denominator",
+    "G4_Add_fractions_within_1",
+    "G4_Add_fractions_with_total_greater_than_1",
+    "G4_Add_to_a_mixed_number",
+    "G4_Add_two_mixed_numbers",
+    "G4_Subtract_fractions",
+    "G4_Subtract_two_mixed_numbers",
+    "G4_Subtract_from_a_mixed_number_breaking_the_whole",
+    "G4_Subtract_from_a_mixed_number",
+    "G4_Add_tenths_and_hundredths"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_NF_1_L01a",
+      "ccss": "4.NF.A.1",
+      "lesson": "G4_Equivalent_to_a_unit_fraction",
+      "week": "W11",
+      "prompt": "Fill in.",
+      "stem": "1/3 = ___/12",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "4",
+      "accept": [
+       "4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"1 third equals blank over 12\""
+     },
+     {
+      "n": 2,
+      "id": "G4_NF_1_L03a",
+      "ccss": "4.NF.A.1",
+      "lesson": "G4_Recognise_equivalent_fractions",
+      "week": "W12",
+      "prompt": "Circle the fraction equal to 2/3.",
+      "stem": "",
+      "choices": [
+       "4",
+       "3",
+       "2"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle 4",
+      "accept": [
+       "4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the fraction equal to 2 thirds .\" Read the choices: \"4 sixths\"; \"3 fourths\"; \"2 sixths\"."
+     },
+     {
+      "n": 3,
+      "id": "G4_NF_1_L04a",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Convert_improper_fractions_to_mixed_numbers",
+      "week": "W12",
+      "prompt": "Write as a mixed number.",
+      "stem": "11/4 = ___ ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "2 3/4",
+      "accept": [
+       "2 3/4",
+       "2 3 / 4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write as a mixed number.\" Read: \"11 fourths equals blank blank over blank\""
+     },
+     {
+      "n": 4,
+      "id": "G4_NF_1_L06a",
+      "ccss": "4.NF.A.2",
+      "lesson": "G4_Compare_fractions_less_than_1",
+      "week": "W13",
+      "prompt": "Write <, > or =.",
+      "stem": "1/3 ___ 1/5",
+      "choices": [],
+      "picture": false,
+      "kind": "text",
+      "answer": ">",
+      "accept": [
+       ">"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Read: \"1 third blank 1 fifth\""
+     },
+     {
+      "n": 5,
+      "id": "G4_NF_1_L08a",
+      "ccss": "4.NF.A.2",
+      "lesson": "G4_Compare_and_order_fractions_greater_than_1",
+      "week": "W13",
+      "prompt": "Write <, > or =.",
+      "stem": "7/4 ___ 5/4",
+      "choices": [],
+      "picture": false,
+      "kind": "text",
+      "answer": ">",
+      "accept": [
+       ">"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Read: \"7 fourths blank 5 fourths\""
+     },
+     {
+      "n": 6,
+      "id": "G4_NF_1_L10a",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Add_subtract_fractions_same_denominator",
+      "week": "W13",
+      "prompt": "Add.",
+      "stem": "4/7 + 2/7 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "6/7",
+      "accept": [
+       "6/7",
+       "6 / 7"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add.\" Read: \"4 sevenths plus 2 sevenths equals blank over blank\""
+     },
+     {
+      "n": 7,
+      "id": "G4_NF_1_L12a",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Add_fractions_with_total_greater_than_1",
+      "week": "W14",
+      "prompt": "Add. Write a mixed number.",
+      "stem": "3/4 + 1/2 = ___ ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "1 1/4",
+      "accept": [
+       "1 1/4",
+       "1 1 / 4",
+       "5/4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add. Write a mixed number.\" Read: \"3 fourths plus 1 half equals blank blank over blank\""
+     },
+     {
+      "n": 8,
+      "id": "G4_NF_1_L14a",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Add_two_mixed_numbers",
+      "week": "W14",
+      "prompt": "Add.",
+      "stem": "21/4 + 12/4 = ___ ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "3 3/4",
+      "accept": [
+       "3 3/4",
+       "3 3 / 4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add.\" Read: \"2 1 fourth plus 1 2 fourths equals blank blank over blank\""
+     },
+     {
+      "n": 9,
+      "id": "G4_NF_1_L16a",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Subtract_two_mixed_numbers",
+      "week": "W15",
+      "prompt": "Subtract.",
+      "stem": "45/6 − 12/6 = ___ ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "3 3/6",
+      "accept": [
+       "3 3/6",
+       "3 3 / 6",
+       "3 1/2"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Subtract.\" Read: \"4 5 sixths minus 1 2 sixths equals blank blank over blank\""
+     },
+     {
+      "n": 10,
+      "id": "G4_NF_1_L18a",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Subtract_from_a_mixed_number",
+      "week": "W15",
+      "prompt": "Subtract.",
+      "stem": "45/8 − 2/8 = ___ ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "4 3/8",
+      "accept": [
+       "4 3/8",
+       "4 3 / 8"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Subtract.\" Read: \"4 5 eighths minus 2 eighths equals blank blank over blank\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_NF_1_L02b",
+      "ccss": "4.NF.A.1",
+      "lesson": "G4_Equivalent_to_a_non_unit_fraction",
+      "week": "W11",
+      "prompt": "Fill in.",
+      "stem": "2/5 = ___/15",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"2 fifths equals blank over 15\""
+     },
+     {
+      "n": 2,
+      "id": "G4_NF_1_L04b",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Convert_improper_fractions_to_mixed_numbers",
+      "week": "W12",
+      "prompt": "Write as a mixed number.",
+      "stem": "13/5 = ___ ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "2 3/5",
+      "accept": [
+       "2 3/5",
+       "2 3 / 5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write as a mixed number.\" Read: \"13 fifths equals blank blank over blank\""
+     },
+     {
+      "n": 3,
+      "id": "G4_NF_1_L05b",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Convert_mixed_numbers_to_improper_fractions",
+      "week": "W12",
+      "prompt": "Write as an improper fraction.",
+      "stem": "24/5 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "14/5",
+      "accept": [
+       "14/5",
+       "14 / 5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write as an improper fraction.\" Read: \"2 4 fifths equals blank over blank\""
+     },
+     {
+      "n": 4,
+      "id": "G4_NF_1_L07b",
+      "ccss": "4.NF.A.2",
+      "lesson": "G4_Order_fractions_less_than_1",
+      "week": "W13",
+      "prompt": "Circle the greatest fraction.",
+      "stem": "",
+      "choices": [
+       "3",
+       "3",
+       "3"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle 3",
+      "accept": [
+       "3"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the greatest fraction.\" Read the choices: \"3 eighths\"; \"3 fourths\"; \"3 tenths\"."
+     },
+     {
+      "n": 5,
+      "id": "G4_NF_1_L09b",
+      "ccss": "4.NF.B.3.b",
+      "lesson": "G4_Decompose_a_fraction",
+      "week": "W13",
+      "prompt": "Fill in.",
+      "stem": "5/6 = 1/6 + ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "4/6",
+      "accept": [
+       "4/6",
+       "4 / 6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"5 sixths equals 1 sixth plus blank over blank\""
+     },
+     {
+      "n": 6,
+      "id": "G4_NF_1_L11b",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Add_fractions_within_1",
+      "week": "W14",
+      "prompt": "Add.",
+      "stem": "1/4 + 3/8 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "5/8",
+      "accept": [
+       "5/8",
+       "5 / 8"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add.\" Read: \"1 fourth plus 3 eighths equals blank over blank\""
+     },
+     {
+      "n": 7,
+      "id": "G4_NF_1_L13b",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Add_to_a_mixed_number",
+      "week": "W14",
+      "prompt": "Add.",
+      "stem": "12/7 + 3/7 = ___ ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "1 5/7",
+      "accept": [
+       "1 5/7",
+       "1 5 / 7"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add.\" Read: \"1 2 sevenths plus 3 sevenths equals blank blank over blank\""
+     },
+     {
+      "n": 8,
+      "id": "G4_NF_1_L15b",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Subtract_fractions",
+      "week": "W15",
+      "prompt": "Subtract.",
+      "stem": "7/10 − 2/5 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "3/10",
+      "accept": [
+       "3/10",
+       "3 / 10"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Subtract.\" Read: \"7 tenths minus 2 fifths equals blank over blank\""
+     },
+     {
+      "n": 9,
+      "id": "G4_NF_1_L17b",
+      "ccss": "4.NF.B.3",
+      "lesson": "G4_Subtract_from_a_mixed_number_breaking_the_whole",
+      "week": "W15",
+      "prompt": "Subtract.",
+      "stem": "42/7 − 5/7 = ___ ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "3 4/7",
+      "accept": [
+       "3 4/7",
+       "3 4 / 7"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Subtract.\" Read: \"4 2 sevenths minus 5 sevenths equals blank blank over blank\""
+     },
+     {
+      "n": 10,
+      "id": "G4_NF_1_L19b",
+      "ccss": "4.NF.C.5",
+      "lesson": "G4_Add_tenths_and_hundredths",
+      "week": "W19",
+      "prompt": "Add.",
+      "stem": "6/10 + 7/100 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "67/100",
+      "accept": [
+       "67/100",
+       "67 / 100"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add.\" Read: \"6 tenths plus 7 hundredths equals blank over blank\""
+     }
+    ]
+   }
+  }
+ }
+}

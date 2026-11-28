@@ -1,0 +1,924 @@
+{
+ "unit": "G5.G.2",
+ "name": "Position and Direction",
+ "grade": "G5",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "essential": {
+   "name": "Essential pacing",
+   "test_week": "W37",
+   "lessons": [
+    "G5_The_first_quadrant"
+   ],
+   "pre": {
+    "paper": "essential-pre.pdf",
+    "key": "essential-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_G_2_L01a",
+      "ccss": "5.G.A.1",
+      "lesson": "G5_The_first_quadrant",
+      "week": "W12",
+      "prompt": "Write the coordinates of A.",
+      "stem": "A ( ___ , ___ )",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "3, 5",
+      "accept": [
+       "3, 5",
+       "3 5",
+       "(3, 5)",
+       "(3,5)"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "3",
+        "kind": "number",
+        "accept": [
+         "3"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "5",
+        "kind": "number",
+        "accept": [
+         "5"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the coordinates of A.\" Point to the picture. Read: \"A (blank, blank)\""
+     },
+     {
+      "n": 2,
+      "id": "G5_G_2_L01c",
+      "ccss": "5.G.A.1",
+      "lesson": "G5_The_first_quadrant",
+      "week": "W12",
+      "prompt": "Write the coordinates of B.",
+      "stem": "B ( ___ , ___ )",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "7, 4",
+      "accept": [
+       "7, 4",
+       "7 4",
+       "(7, 4)",
+       "(7,4)"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "7",
+        "kind": "number",
+        "accept": [
+         "7"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "4",
+        "kind": "number",
+        "accept": [
+         "4"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the coordinates of B.\" Point to the picture. Read: \"B (blank, blank)\""
+     },
+     {
+      "n": 3,
+      "id": "G5_G_2_L01e",
+      "ccss": "5.G.A.1",
+      "lesson": "G5_The_first_quadrant",
+      "week": "W12",
+      "prompt": "Circle the point at (4, 1).",
+      "stem": "",
+      "choices": [
+       "A",
+       "B",
+       "C"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle B",
+      "accept": [
+       "B"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the point at (4, 1).\" Point to the picture. Read the choices: \"A\"; \"B\"; \"C\"."
+     }
+    ]
+   },
+   "post": {
+    "paper": "essential-post.pdf",
+    "key": "essential-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_G_2_L01b",
+      "ccss": "5.G.A.1",
+      "lesson": "G5_The_first_quadrant",
+      "week": "W12",
+      "prompt": "Write the coordinates of A.",
+      "stem": "A ( ___ , ___ )",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "6, 2",
+      "accept": [
+       "6, 2",
+       "6 2",
+       "(6, 2)",
+       "(6,2)"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "6",
+        "kind": "number",
+        "accept": [
+         "6"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "2",
+        "kind": "number",
+        "accept": [
+         "2"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the coordinates of A.\" Point to the picture. Read: \"A (blank, blank)\""
+     },
+     {
+      "n": 2,
+      "id": "G5_G_2_L01d",
+      "ccss": "5.G.A.1",
+      "lesson": "G5_The_first_quadrant",
+      "week": "W12",
+      "prompt": "Write the coordinates of B.",
+      "stem": "B ( ___ , ___ )",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "2, 7",
+      "accept": [
+       "2, 7",
+       "2 7",
+       "(2, 7)",
+       "(2,7)"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "2",
+        "kind": "number",
+        "accept": [
+         "2"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "7",
+        "kind": "number",
+        "accept": [
+         "7"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the coordinates of B.\" Point to the picture. Read: \"B (blank, blank)\""
+     },
+     {
+      "n": 3,
+      "id": "G5_G_2_L01f",
+      "ccss": "5.G.A.1",
+      "lesson": "G5_The_first_quadrant",
+      "week": "W12",
+      "prompt": "Circle the point at (2, 5).",
+      "stem": "",
+      "choices": [
+       "A",
+       "B",
+       "C"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle C",
+      "accept": [
+       "C"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the point at (2, 5).\" Point to the picture. Read the choices: \"A\"; \"B\"; \"C\"."
+     }
+    ]
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "test_week": "W37",
+   "lessons": [
+    "G5_The_first_quadrant"
+   ],
+   "pre": {
+    "paper": "priority-pre.pdf",
+    "key": "priority-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_G_2_L01a",
+      "ccss": "5.G.A.1",
+      "lesson": "G5_The_first_quadrant",
+      "week": "W13",
+      "prompt": "Write the coordinates of A.",
+      "stem": "A ( ___ , ___ )",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "3, 5",
+      "accept": [
+       "3, 5",
+       "3 5",
+       "(3, 5)",
+       "(3,5)"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "3",
+        "kind": "number",
+        "accept": [
+         "3"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "5",
+        "kind": "number",
+        "accept": [
+         "5"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the coordinates of A.\" Point to the picture. Read: \"A (blank, blank)\""
+     },
+     {
+      "n": 2,
+      "id": "G5_G_2_L01c",
+      "ccss": "5.G.A.1",
+      "lesson": "G5_The_first_quadrant",
+      "week": "W13",
+      "prompt": "Write the coordinates of B.",
+      "stem": "B ( ___ , ___ )",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "7, 4",
+      "accept": [
+       "7, 4",
+       "7 4",
+       "(7, 4)",
+       "(7,4)"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "7",
+        "kind": "number",
+        "accept": [
+         "7"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "4",
+        "kind": "number",
+        "accept": [
+         "4"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the coordinates of B.\" Point to the picture. Read: \"B (blank, blank)\""
+     },
+     {
+      "n": 3,
+      "id": "G5_G_2_L01e",
+      "ccss": "5.G.A.1",
+      "lesson": "G5_The_first_quadrant",
+      "week": "W13",
+      "prompt": "Circle the point at (4, 1).",
+      "stem": "",
+      "choices": [
+       "A",
+       "B",
+       "C"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle B",
+      "accept": [
+       "B"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the point at (4, 1).\" Point to the picture. Read the choices: \"A\"; \"B\"; \"C\"."
+     }
+    ]
+   },
+   "post": {
+    "paper": "priority-post.pdf",
+    "key": "priority-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_G_2_L01b",
+      "ccss": "5.G.A.1",
+      "lesson": "G5_The_first_quadrant",
+      "week": "W13",
+      "prompt": "Write the coordinates of A.",
+      "stem": "A ( ___ , ___ )",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "6, 2",
+      "accept": [
+       "6, 2",
+       "6 2",
+       "(6, 2)",
+       "(6,2)"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "6",
+        "kind": "number",
+        "accept": [
+         "6"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "2",
+        "kind": "number",
+        "accept": [
+         "2"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the coordinates of A.\" Point to the picture. Read: \"A (blank, blank)\""
+     },
+     {
+      "n": 2,
+      "id": "G5_G_2_L01d",
+      "ccss": "5.G.A.1",
+      "lesson": "G5_The_first_quadrant",
+      "week": "W13",
+      "prompt": "Write the coordinates of B.",
+      "stem": "B ( ___ , ___ )",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "2, 7",
+      "accept": [
+       "2, 7",
+       "2 7",
+       "(2, 7)",
+       "(2,7)"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "2",
+        "kind": "number",
+        "accept": [
+         "2"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "7",
+        "kind": "number",
+        "accept": [
+         "7"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the coordinates of B.\" Point to the picture. Read: \"B (blank, blank)\""
+     },
+     {
+      "n": 3,
+      "id": "G5_G_2_L01f",
+      "ccss": "5.G.A.1",
+      "lesson": "G5_The_first_quadrant",
+      "week": "W13",
+      "prompt": "Circle the point at (2, 5).",
+      "stem": "",
+      "choices": [
+       "A",
+       "B",
+       "C"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle C",
+      "accept": [
+       "C"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the point at (2, 5).\" Point to the picture. Read the choices: \"A\"; \"B\"; \"C\"."
+     }
+    ]
+   }
+  },
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W37",
+   "lessons": [
+    "G5_The_first_quadrant"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_G_2_L01a",
+      "ccss": "5.G.A.1",
+      "lesson": "G5_The_first_quadrant",
+      "week": "W13",
+      "prompt": "Write the coordinates of A.",
+      "stem": "A ( ___ , ___ )",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "3, 5",
+      "accept": [
+       "3, 5",
+       "3 5",
+       "(3, 5)",
+       "(3,5)"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "3",
+        "kind": "number",
+        "accept": [
+         "3"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "5",
+        "kind": "number",
+        "accept": [
+         "5"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the coordinates of A.\" Point to the picture. Read: \"A (blank, blank)\""
+     },
+     {
+      "n": 2,
+      "id": "G5_G_2_L01c",
+      "ccss": "5.G.A.1",
+      "lesson": "G5_The_first_quadrant",
+      "week": "W13",
+      "prompt": "Write the coordinates of B.",
+      "stem": "B ( ___ , ___ )",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "7, 4",
+      "accept": [
+       "7, 4",
+       "7 4",
+       "(7, 4)",
+       "(7,4)"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "7",
+        "kind": "number",
+        "accept": [
+         "7"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "4",
+        "kind": "number",
+        "accept": [
+         "4"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the coordinates of B.\" Point to the picture. Read: \"B (blank, blank)\""
+     },
+     {
+      "n": 3,
+      "id": "G5_G_2_L01e",
+      "ccss": "5.G.A.1",
+      "lesson": "G5_The_first_quadrant",
+      "week": "W13",
+      "prompt": "Circle the point at (4, 1).",
+      "stem": "",
+      "choices": [
+       "A",
+       "B",
+       "C"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle B",
+      "accept": [
+       "B"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the point at (4, 1).\" Point to the picture. Read the choices: \"A\"; \"B\"; \"C\"."
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_G_2_L01b",
+      "ccss": "5.G.A.1",
+      "lesson": "G5_The_first_quadrant",
+      "week": "W13",
+      "prompt": "Write the coordinates of A.",
+      "stem": "A ( ___ , ___ )",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "6, 2",
+      "accept": [
+       "6, 2",
+       "6 2",
+       "(6, 2)",
+       "(6,2)"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "6",
+        "kind": "number",
+        "accept": [
+         "6"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "2",
+        "kind": "number",
+        "accept": [
+         "2"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the coordinates of A.\" Point to the picture. Read: \"A (blank, blank)\""
+     },
+     {
+      "n": 2,
+      "id": "G5_G_2_L01d",
+      "ccss": "5.G.A.1",
+      "lesson": "G5_The_first_quadrant",
+      "week": "W13",
+      "prompt": "Write the coordinates of B.",
+      "stem": "B ( ___ , ___ )",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "2, 7",
+      "accept": [
+       "2, 7",
+       "2 7",
+       "(2, 7)",
+       "(2,7)"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "2",
+        "kind": "number",
+        "accept": [
+         "2"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "7",
+        "kind": "number",
+        "accept": [
+         "7"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the coordinates of B.\" Point to the picture. Read: \"B (blank, blank)\""
+     },
+     {
+      "n": 3,
+      "id": "G5_G_2_L01f",
+      "ccss": "5.G.A.1",
+      "lesson": "G5_The_first_quadrant",
+      "week": "W13",
+      "prompt": "Circle the point at (2, 5).",
+      "stem": "",
+      "choices": [
+       "A",
+       "B",
+       "C"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle C",
+      "accept": [
+       "C"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the point at (2, 5).\" Point to the picture. Read the choices: \"A\"; \"B\"; \"C\"."
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,1490 @@
+{
+ "unit": "G3.NBT.1",
+ "name": "Place Value",
+ "grade": "G3",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "essential": {
+   "name": "Essential pacing",
+   "test_week": "W14",
+   "lessons": [
+    "G3_Represent_numbers_to_1000",
+    "G3_Partition_numbers_to_1000",
+    "G3_Round_to_the_nearest_10",
+    "G3_Round_to_the_nearest_100",
+    "G3_Round_to_nearest_10_100_or_1000"
+   ],
+   "pre": {
+    "paper": "essential-pre.pdf",
+    "key": "essential-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_NBT_1_L01a",
+      "ccss": "2.NBT.A.1",
+      "lesson": "G3_Represent_numbers_to_1000",
+      "week": "W11",
+      "prompt": "What number is shown?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "328",
+      "accept": [
+       "328"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"What number is shown?\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G3_NBT_1_L01c",
+      "ccss": "2.NBT.A.1",
+      "lesson": "G3_Represent_numbers_to_1000",
+      "week": "W11",
+      "prompt": "Write the number.",
+      "stem": "5 hundreds, 0 tens, 9 ones = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "509",
+      "accept": [
+       "509"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Read: \"5 hundreds, 0 tens, 9 ones equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G3_NBT_1_L02a",
+      "ccss": "2.NBT.A.3",
+      "lesson": "G3_Partition_numbers_to_1000",
+      "week": "W11",
+      "prompt": "Partition 746.",
+      "stem": "746 = ___ + ___ + ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "700, 40, 6",
+      "accept": [
+       "700, 40, 6",
+       "700 40 6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "700",
+        "kind": "number",
+        "accept": [
+         "700"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "40",
+        "kind": "number",
+        "accept": [
+         "40"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "6",
+        "kind": "number",
+        "accept": [
+         "6"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Partition 746.\" Read: \"746 equals blank plus blank plus blank\""
+     },
+     {
+      "n": 4,
+      "id": "G3_NBT_1_L02c",
+      "ccss": "2.NBT.A.3",
+      "lesson": "G3_Partition_numbers_to_1000",
+      "week": "W11",
+      "prompt": "Fill in.",
+      "stem": "538 = 500 + ___ + 8",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "30",
+      "accept": [
+       "30"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"538 equals 500 plus blank plus 8\""
+     },
+     {
+      "n": 5,
+      "id": "G3_NBT_1_L04a",
+      "ccss": "3.NBT.A.1",
+      "lesson": "G3_Round_to_the_nearest_10",
+      "week": "W13",
+      "prompt": "Round 34 to the nearest 10.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "30",
+      "accept": [
+       "30"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 34 to the nearest 10.\" Point to the picture."
+     },
+     {
+      "n": 6,
+      "id": "G3_NBT_1_L04c",
+      "ccss": "3.NBT.A.1",
+      "lesson": "G3_Round_to_the_nearest_10",
+      "week": "W13",
+      "prompt": "Round 745 to the nearest 10.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "750",
+      "accept": [
+       "750"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 745 to the nearest 10.\""
+     },
+     {
+      "n": 7,
+      "id": "G3_NBT_1_L05a",
+      "ccss": "3.NBT.A.1",
+      "lesson": "G3_Round_to_the_nearest_100",
+      "week": "W13",
+      "prompt": "Round 640 to the nearest 100.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "600",
+      "accept": [
+       "600"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 640 to the nearest 100.\" Point to the picture."
+     },
+     {
+      "n": 8,
+      "id": "G3_NBT_1_L05c",
+      "ccss": "3.NBT.A.1",
+      "lesson": "G3_Round_to_the_nearest_100",
+      "week": "W13",
+      "prompt": "Round 819 to the nearest 100.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "800",
+      "accept": [
+       "800"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 819 to the nearest 100.\""
+     },
+     {
+      "n": 9,
+      "id": "G3_NBT_1_L06a",
+      "ccss": "3.NBT.A.1",
+      "lesson": "G3_Round_to_nearest_10_100_or_1000",
+      "week": "W13",
+      "prompt": "Round 4,237 to the nearest 10.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "4,240",
+      "accept": [
+       "4,240",
+       "4240"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 4,237 to the nearest 10.\""
+     },
+     {
+      "n": 10,
+      "id": "G3_NBT_1_L06c",
+      "ccss": "3.NBT.A.1",
+      "lesson": "G3_Round_to_nearest_10_100_or_1000",
+      "week": "W13",
+      "prompt": "Round 5,182 to the nearest 100.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "5,200",
+      "accept": [
+       "5,200",
+       "5200"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 5,182 to the nearest 100.\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "essential-post.pdf",
+    "key": "essential-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_NBT_1_L01b",
+      "ccss": "2.NBT.A.1",
+      "lesson": "G3_Represent_numbers_to_1000",
+      "week": "W11",
+      "prompt": "What number is shown?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "416",
+      "accept": [
+       "416"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"What number is shown?\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G3_NBT_1_L01d",
+      "ccss": "2.NBT.A.1",
+      "lesson": "G3_Represent_numbers_to_1000",
+      "week": "W11",
+      "prompt": "Write the number.",
+      "stem": "6 hundreds, 3 tens, 0 ones = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "630",
+      "accept": [
+       "630"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number.\" Read: \"6 hundreds, 3 tens, 0 ones equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G3_NBT_1_L02b",
+      "ccss": "2.NBT.A.3",
+      "lesson": "G3_Partition_numbers_to_1000",
+      "week": "W11",
+      "prompt": "Partition 285.",
+      "stem": "285 = ___ + ___ + ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "200, 80, 5",
+      "accept": [
+       "200, 80, 5",
+       "200 80 5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "200",
+        "kind": "number",
+        "accept": [
+         "200"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "80",
+        "kind": "number",
+        "accept": [
+         "80"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "5",
+        "kind": "number",
+        "accept": [
+         "5"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Partition 285.\" Read: \"285 equals blank plus blank plus blank\""
+     },
+     {
+      "n": 4,
+      "id": "G3_NBT_1_L02d",
+      "ccss": "2.NBT.A.3",
+      "lesson": "G3_Partition_numbers_to_1000",
+      "week": "W11",
+      "prompt": "Fill in.",
+      "stem": "917 = 900 + ___ + 7",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "10",
+      "accept": [
+       "10"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"917 equals 900 plus blank plus 7\""
+     },
+     {
+      "n": 5,
+      "id": "G3_NBT_1_L04b",
+      "ccss": "3.NBT.A.1",
+      "lesson": "G3_Round_to_the_nearest_10",
+      "week": "W13",
+      "prompt": "Round 67 to the nearest 10.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "70",
+      "accept": [
+       "70"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 67 to the nearest 10.\" Point to the picture."
+     },
+     {
+      "n": 6,
+      "id": "G3_NBT_1_L04d",
+      "ccss": "3.NBT.A.1",
+      "lesson": "G3_Round_to_the_nearest_10",
+      "week": "W13",
+      "prompt": "Round 285 to the nearest 10.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "290",
+      "accept": [
+       "290"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 285 to the nearest 10.\""
+     },
+     {
+      "n": 7,
+      "id": "G3_NBT_1_L05b",
+      "ccss": "3.NBT.A.1",
+      "lesson": "G3_Round_to_the_nearest_100",
+      "week": "W13",
+      "prompt": "Round 360 to the nearest 100.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "400",
+      "accept": [
+       "400"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 360 to the nearest 100.\" Point to the picture."
+     },
+     {
+      "n": 8,
+      "id": "G3_NBT_1_L05d",
+      "ccss": "3.NBT.A.1",
+      "lesson": "G3_Round_to_the_nearest_100",
+      "week": "W13",
+      "prompt": "Round 152 to the nearest 100.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "200",
+      "accept": [
+       "200"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 152 to the nearest 100.\""
+     },
+     {
+      "n": 9,
+      "id": "G3_NBT_1_L06b",
+      "ccss": "3.NBT.A.1",
+      "lesson": "G3_Round_to_nearest_10_100_or_1000",
+      "week": "W13",
+      "prompt": "Round 6,583 to the nearest 10.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6,580",
+      "accept": [
+       "6,580",
+       "6580"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 6,583 to the nearest 10.\""
+     },
+     {
+      "n": 10,
+      "id": "G3_NBT_1_L06d",
+      "ccss": "3.NBT.A.1",
+      "lesson": "G3_Round_to_nearest_10_100_or_1000",
+      "week": "W13",
+      "prompt": "Round 2,749 to the nearest 100.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "2,700",
+      "accept": [
+       "2,700",
+       "2700"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 2,749 to the nearest 100.\""
+     }
+    ]
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "test_week": "W14",
+   "lessons": [
+    "G3_Represent_numbers_to_1000",
+    "G3_Partition_numbers_to_1000",
+    "G3_Number_line_to_1000",
+    "G3_Round_to_the_nearest_10",
+    "G3_Round_to_the_nearest_100",
+    "G3_Round_to_nearest_10_100_or_1000"
+   ],
+   "pre": {
+    "paper": "priority-pre.pdf",
+    "key": "priority-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_NBT_1_L01a",
+      "ccss": "2.NBT.A.1",
+      "lesson": "G3_Represent_numbers_to_1000",
+      "week": "W11",
+      "prompt": "What number is shown?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "328",
+      "accept": [
+       "328"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"What number is shown?\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G3_NBT_1_L02a",
+      "ccss": "2.NBT.A.3",
+      "lesson": "G3_Partition_numbers_to_1000",
+      "week": "W11",
+      "prompt": "Partition 746.",
+      "stem": "746 = ___ + ___ + ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "700, 40, 6",
+      "accept": [
+       "700, 40, 6",
+       "700 40 6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "700",
+        "kind": "number",
+        "accept": [
+         "700"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "40",
+        "kind": "number",
+        "accept": [
+         "40"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "6",
+        "kind": "number",
+        "accept": [
+         "6"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Partition 746.\" Read: \"746 equals blank plus blank plus blank\""
+     },
+     {
+      "n": 3,
+      "id": "G3_NBT_1_L03a",
+      "ccss": "2.MD.B.6",
+      "lesson": "G3_Number_line_to_1000",
+      "week": "W11",
+      "prompt": "Write the number at the arrow.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "600",
+      "accept": [
+       "600"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture."
+     },
+     {
+      "n": 4,
+      "id": "G3_NBT_1_L04a",
+      "ccss": "3.NBT.A.1",
+      "lesson": "G3_Round_to_the_nearest_10",
+      "week": "W13",
+      "prompt": "Round 34 to the nearest 10.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "30",
+      "accept": [
+       "30"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 34 to the nearest 10.\" Point to the picture."
+     },
+     {
+      "n": 5,
+      "id": "G3_NBT_1_L05a",
+      "ccss": "3.NBT.A.1",
+      "lesson": "G3_Round_to_the_nearest_100",
+      "week": "W13",
+      "prompt": "Round 640 to the nearest 100.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "600",
+      "accept": [
+       "600"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 640 to the nearest 100.\" Point to the picture."
+     },
+     {
+      "n": 6,
+      "id": "G3_NBT_1_L06a",
+      "ccss": "3.NBT.A.1",
+      "lesson": "G3_Round_to_nearest_10_100_or_1000",
+      "week": "W14",
+      "prompt": "Round 4,237 to the nearest 10.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "4,240",
+      "accept": [
+       "4,240",
+       "4240"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 4,237 to the nearest 10.\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "priority-post.pdf",
+    "key": "priority-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_NBT_1_L01b",
+      "ccss": "2.NBT.A.1",
+      "lesson": "G3_Represent_numbers_to_1000",
+      "week": "W11",
+      "prompt": "What number is shown?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "416",
+      "accept": [
+       "416"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"What number is shown?\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G3_NBT_1_L02b",
+      "ccss": "2.NBT.A.3",
+      "lesson": "G3_Partition_numbers_to_1000",
+      "week": "W11",
+      "prompt": "Partition 285.",
+      "stem": "285 = ___ + ___ + ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "200, 80, 5",
+      "accept": [
+       "200, 80, 5",
+       "200 80 5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "200",
+        "kind": "number",
+        "accept": [
+         "200"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "80",
+        "kind": "number",
+        "accept": [
+         "80"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "5",
+        "kind": "number",
+        "accept": [
+         "5"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Partition 285.\" Read: \"285 equals blank plus blank plus blank\""
+     },
+     {
+      "n": 3,
+      "id": "G3_NBT_1_L03b",
+      "ccss": "2.MD.B.6",
+      "lesson": "G3_Number_line_to_1000",
+      "week": "W11",
+      "prompt": "Write the number at the arrow.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "800",
+      "accept": [
+       "800"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture."
+     },
+     {
+      "n": 4,
+      "id": "G3_NBT_1_L04b",
+      "ccss": "3.NBT.A.1",
+      "lesson": "G3_Round_to_the_nearest_10",
+      "week": "W13",
+      "prompt": "Round 67 to the nearest 10.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "70",
+      "accept": [
+       "70"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 67 to the nearest 10.\" Point to the picture."
+     },
+     {
+      "n": 5,
+      "id": "G3_NBT_1_L05b",
+      "ccss": "3.NBT.A.1",
+      "lesson": "G3_Round_to_the_nearest_100",
+      "week": "W13",
+      "prompt": "Round 360 to the nearest 100.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "400",
+      "accept": [
+       "400"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 360 to the nearest 100.\" Point to the picture."
+     },
+     {
+      "n": 6,
+      "id": "G3_NBT_1_L06b",
+      "ccss": "3.NBT.A.1",
+      "lesson": "G3_Round_to_nearest_10_100_or_1000",
+      "week": "W14",
+      "prompt": "Round 6,583 to the nearest 10.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6,580",
+      "accept": [
+       "6,580",
+       "6580"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 6,583 to the nearest 10.\""
+     }
+    ]
+   }
+  },
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W14",
+   "lessons": [
+    "G3_Represent_numbers_to_1000",
+    "G3_Partition_numbers_to_1000",
+    "G3_Number_line_to_1000",
+    "G3_Round_to_the_nearest_10",
+    "G3_Round_to_the_nearest_100",
+    "G3_Round_to_nearest_10_100_or_1000"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_NBT_1_L01a",
+      "ccss": "2.NBT.A.1",
+      "lesson": "G3_Represent_numbers_to_1000",
+      "week": "W11",
+      "prompt": "What number is shown?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "328",
+      "accept": [
+       "328"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"What number is shown?\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G3_NBT_1_L02a",
+      "ccss": "2.NBT.A.3",
+      "lesson": "G3_Partition_numbers_to_1000",
+      "week": "W12",
+      "prompt": "Partition 746.",
+      "stem": "746 = ___ + ___ + ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "700, 40, 6",
+      "accept": [
+       "700, 40, 6",
+       "700 40 6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "700",
+        "kind": "number",
+        "accept": [
+         "700"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "40",
+        "kind": "number",
+        "accept": [
+         "40"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "6",
+        "kind": "number",
+        "accept": [
+         "6"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Partition 746.\" Read: \"746 equals blank plus blank plus blank\""
+     },
+     {
+      "n": 3,
+      "id": "G3_NBT_1_L03a",
+      "ccss": "2.MD.B.6",
+      "lesson": "G3_Number_line_to_1000",
+      "week": "W12",
+      "prompt": "Write the number at the arrow.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "600",
+      "accept": [
+       "600"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture."
+     },
+     {
+      "n": 4,
+      "id": "G3_NBT_1_L04a",
+      "ccss": "3.NBT.A.1",
+      "lesson": "G3_Round_to_the_nearest_10",
+      "week": "W14",
+      "prompt": "Round 34 to the nearest 10.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "30",
+      "accept": [
+       "30"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 34 to the nearest 10.\" Point to the picture."
+     },
+     {
+      "n": 5,
+      "id": "G3_NBT_1_L05a",
+      "ccss": "3.NBT.A.1",
+      "lesson": "G3_Round_to_the_nearest_100",
+      "week": "W14",
+      "prompt": "Round 640 to the nearest 100.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "600",
+      "accept": [
+       "600"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 640 to the nearest 100.\" Point to the picture."
+     },
+     {
+      "n": 6,
+      "id": "G3_NBT_1_L06a",
+      "ccss": "3.NBT.A.1",
+      "lesson": "G3_Round_to_nearest_10_100_or_1000",
+      "week": "W14",
+      "prompt": "Round 4,237 to the nearest 10.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "4,240",
+      "accept": [
+       "4,240",
+       "4240"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 4,237 to the nearest 10.\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_NBT_1_L01b",
+      "ccss": "2.NBT.A.1",
+      "lesson": "G3_Represent_numbers_to_1000",
+      "week": "W11",
+      "prompt": "What number is shown?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "416",
+      "accept": [
+       "416"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"What number is shown?\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G3_NBT_1_L02b",
+      "ccss": "2.NBT.A.3",
+      "lesson": "G3_Partition_numbers_to_1000",
+      "week": "W12",
+      "prompt": "Partition 285.",
+      "stem": "285 = ___ + ___ + ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "200, 80, 5",
+      "accept": [
+       "200, 80, 5",
+       "200 80 5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "200",
+        "kind": "number",
+        "accept": [
+         "200"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "80",
+        "kind": "number",
+        "accept": [
+         "80"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "5",
+        "kind": "number",
+        "accept": [
+         "5"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Partition 285.\" Read: \"285 equals blank plus blank plus blank\""
+     },
+     {
+      "n": 3,
+      "id": "G3_NBT_1_L03b",
+      "ccss": "2.MD.B.6",
+      "lesson": "G3_Number_line_to_1000",
+      "week": "W12",
+      "prompt": "Write the number at the arrow.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "800",
+      "accept": [
+       "800"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture."
+     },
+     {
+      "n": 4,
+      "id": "G3_NBT_1_L04b",
+      "ccss": "3.NBT.A.1",
+      "lesson": "G3_Round_to_the_nearest_10",
+      "week": "W14",
+      "prompt": "Round 67 to the nearest 10.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "70",
+      "accept": [
+       "70"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 67 to the nearest 10.\" Point to the picture."
+     },
+     {
+      "n": 5,
+      "id": "G3_NBT_1_L05b",
+      "ccss": "3.NBT.A.1",
+      "lesson": "G3_Round_to_the_nearest_100",
+      "week": "W14",
+      "prompt": "Round 360 to the nearest 100.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "400",
+      "accept": [
+       "400"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 360 to the nearest 100.\" Point to the picture."
+     },
+     {
+      "n": 6,
+      "id": "G3_NBT_1_L06b",
+      "ccss": "3.NBT.A.1",
+      "lesson": "G3_Round_to_nearest_10_100_or_1000",
+      "week": "W14",
+      "prompt": "Round 6,583 to the nearest 10.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6,580",
+      "accept": [
+       "6,580",
+       "6580"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Round 6,583 to the nearest 10.\""
+     }
+    ]
+   }
+  }
+ }
+}

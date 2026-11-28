@@ -1,0 +1,1217 @@
+{
+ "unit": "G5.G.1",
+ "name": "Shape",
+ "grade": "G5",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "essential": {
+   "name": "Essential pacing",
+   "test_week": "W29",
+   "lessons": [
+    "G5_Measure_and_classify_angles",
+    "G5_Calculate_angles",
+    "G5_Classify_two_dimensional_figures_in_a_hierarchy"
+   ],
+   "pre": {
+    "paper": "essential-pre.pdf",
+    "key": "essential-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_G_1_L01a",
+      "ccss": "4.MD.C.5",
+      "lesson": "G5_Measure_and_classify_angles",
+      "week": "W27",
+      "prompt": "Circle the type of angle.",
+      "stem": "",
+      "choices": [
+       "acute",
+       "right",
+       "obtuse",
+       "reflex"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle reflex",
+      "accept": [
+       "reflex"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the type of angle.\" Point to the picture. Read the choices: \"acute\"; \"right\"; \"obtuse\"; \"reflex\"."
+     },
+     {
+      "n": 2,
+      "id": "G5_G_1_L01c",
+      "ccss": "4.MD.C.6",
+      "lesson": "G5_Measure_and_classify_angles",
+      "week": "W27",
+      "prompt": "Circle the best estimate for the angle.",
+      "stem": "",
+      "choices": [
+       "30°",
+       "90°",
+       "150°"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle 30°",
+      "accept": [
+       "30°"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the best estimate for the angle.\" Point to the picture. Read the choices: \"30°\"; \"90°\"; \"150°\"."
+     },
+     {
+      "n": 3,
+      "id": "G5_G_1_L02a",
+      "ccss": "4.MD.C.7",
+      "lesson": "G5_Calculate_angles",
+      "week": "W27",
+      "prompt": "Find a. The whole angle is 90°.",
+      "stem": "a = ___ °",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "33",
+      "accept": [
+       "33",
+       "33°"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find a. The whole angle is 90°.\" Point to the picture. Read: \"a equals blank°\""
+     },
+     {
+      "n": 4,
+      "id": "G5_G_1_L02c",
+      "ccss": "4.MD.C.7",
+      "lesson": "G5_Calculate_angles",
+      "week": "W27",
+      "prompt": "Find a. The angles are on a straight line.",
+      "stem": "a = ___ °",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "62",
+      "accept": [
+       "62",
+       "62°"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find a. The angles are on a straight line.\" Point to the picture. Read: \"a equals blank°\""
+     },
+     {
+      "n": 5,
+      "id": "G5_G_1_L04a",
+      "ccss": "5.G.B.3",
+      "lesson": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+      "week": "W29",
+      "prompt": "Circle True or False: all squares are rectangles.",
+      "stem": "",
+      "choices": [
+       "True",
+       "False"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle True",
+      "accept": [
+       "True"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle True or False: all squares are rectangles.\" Read the choices: \"True\"; \"False\"."
+     },
+     {
+      "n": 6,
+      "id": "G5_G_1_L04c",
+      "ccss": "5.G.B.3",
+      "lesson": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+      "week": "W29",
+      "prompt": "Circle every name for a square.",
+      "stem": "",
+      "choices": [
+       "quadrilateral",
+       "rectangle",
+       "rhombus",
+       "triangle"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle quadrilateral, circle rectangle, circle rhombus",
+      "accept": [
+       "quadrilateral, rectangle, rhombus",
+       "quadrilateral rectangle rhombus"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle every name for a square.\" Read the choices: \"quadrilateral\"; \"rectangle\"; \"rhombus\"; \"triangle\"."
+     }
+    ]
+   },
+   "post": {
+    "paper": "essential-post.pdf",
+    "key": "essential-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_G_1_L01b",
+      "ccss": "4.MD.C.5",
+      "lesson": "G5_Measure_and_classify_angles",
+      "week": "W27",
+      "prompt": "Circle the type of angle.",
+      "stem": "",
+      "choices": [
+       "acute",
+       "right",
+       "obtuse",
+       "reflex"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle obtuse",
+      "accept": [
+       "obtuse"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the type of angle.\" Point to the picture. Read the choices: \"acute\"; \"right\"; \"obtuse\"; \"reflex\"."
+     },
+     {
+      "n": 2,
+      "id": "G5_G_1_L01d",
+      "ccss": "4.MD.C.6",
+      "lesson": "G5_Measure_and_classify_angles",
+      "week": "W27",
+      "prompt": "Circle the best estimate for the angle.",
+      "stem": "",
+      "choices": [
+       "40°",
+       "90°",
+       "140°"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle 140°",
+      "accept": [
+       "140°"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the best estimate for the angle.\" Point to the picture. Read the choices: \"40°\"; \"90°\"; \"140°\"."
+     },
+     {
+      "n": 3,
+      "id": "G5_G_1_L02b",
+      "ccss": "4.MD.C.7",
+      "lesson": "G5_Calculate_angles",
+      "week": "W27",
+      "prompt": "Find a. The whole angle is 90°.",
+      "stem": "a = ___ °",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "66",
+      "accept": [
+       "66",
+       "66°"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find a. The whole angle is 90°.\" Point to the picture. Read: \"a equals blank°\""
+     },
+     {
+      "n": 4,
+      "id": "G5_G_1_L02d",
+      "ccss": "4.MD.C.7",
+      "lesson": "G5_Calculate_angles",
+      "week": "W27",
+      "prompt": "Find a. The angles are on a straight line.",
+      "stem": "a = ___ °",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "109",
+      "accept": [
+       "109",
+       "109°"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find a. The angles are on a straight line.\" Point to the picture. Read: \"a equals blank°\""
+     },
+     {
+      "n": 5,
+      "id": "G5_G_1_L04b",
+      "ccss": "5.G.B.3",
+      "lesson": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+      "week": "W29",
+      "prompt": "Circle True or False: all rectangles are squares.",
+      "stem": "",
+      "choices": [
+       "True",
+       "False"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle False",
+      "accept": [
+       "False"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle True or False: all rectangles are squares.\" Read the choices: \"True\"; \"False\"."
+     },
+     {
+      "n": 6,
+      "id": "G5_G_1_L04d",
+      "ccss": "5.G.B.3",
+      "lesson": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+      "week": "W29",
+      "prompt": "Circle every name for a rectangle.",
+      "stem": "",
+      "choices": [
+       "quadrilateral",
+       "parallelogram",
+       "rhombus",
+       "pentagon"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle quadrilateral, circle parallelogram",
+      "accept": [
+       "quadrilateral, parallelogram",
+       "quadrilateral parallelogram"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle every name for a rectangle.\" Read the choices: \"quadrilateral\"; \"parallelogram\"; \"rhombus\"; \"pentagon\"."
+     }
+    ]
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "test_week": "W29",
+   "lessons": [
+    "G5_Measure_and_classify_angles",
+    "G5_Calculate_angles",
+    "G5_Classify_two_dimensional_figures_in_a_hierarchy"
+   ],
+   "pre": {
+    "paper": "priority-pre.pdf",
+    "key": "priority-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_G_1_L01a",
+      "ccss": "4.MD.C.5",
+      "lesson": "G5_Measure_and_classify_angles",
+      "week": "W27",
+      "prompt": "Circle the type of angle.",
+      "stem": "",
+      "choices": [
+       "acute",
+       "right",
+       "obtuse",
+       "reflex"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle reflex",
+      "accept": [
+       "reflex"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the type of angle.\" Point to the picture. Read the choices: \"acute\"; \"right\"; \"obtuse\"; \"reflex\"."
+     },
+     {
+      "n": 2,
+      "id": "G5_G_1_L01c",
+      "ccss": "4.MD.C.6",
+      "lesson": "G5_Measure_and_classify_angles",
+      "week": "W27",
+      "prompt": "Circle the best estimate for the angle.",
+      "stem": "",
+      "choices": [
+       "30°",
+       "90°",
+       "150°"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle 30°",
+      "accept": [
+       "30°"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the best estimate for the angle.\" Point to the picture. Read the choices: \"30°\"; \"90°\"; \"150°\"."
+     },
+     {
+      "n": 3,
+      "id": "G5_G_1_L02a",
+      "ccss": "4.MD.C.7",
+      "lesson": "G5_Calculate_angles",
+      "week": "W27",
+      "prompt": "Find a. The whole angle is 90°.",
+      "stem": "a = ___ °",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "33",
+      "accept": [
+       "33",
+       "33°"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find a. The whole angle is 90°.\" Point to the picture. Read: \"a equals blank°\""
+     },
+     {
+      "n": 4,
+      "id": "G5_G_1_L02c",
+      "ccss": "4.MD.C.7",
+      "lesson": "G5_Calculate_angles",
+      "week": "W27",
+      "prompt": "Find a. The angles are on a straight line.",
+      "stem": "a = ___ °",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "62",
+      "accept": [
+       "62",
+       "62°"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find a. The angles are on a straight line.\" Point to the picture. Read: \"a equals blank°\""
+     },
+     {
+      "n": 5,
+      "id": "G5_G_1_L04a",
+      "ccss": "5.G.B.3",
+      "lesson": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+      "week": "W29",
+      "prompt": "Circle True or False: all squares are rectangles.",
+      "stem": "",
+      "choices": [
+       "True",
+       "False"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle True",
+      "accept": [
+       "True"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle True or False: all squares are rectangles.\" Read the choices: \"True\"; \"False\"."
+     },
+     {
+      "n": 6,
+      "id": "G5_G_1_L04c",
+      "ccss": "5.G.B.3",
+      "lesson": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+      "week": "W29",
+      "prompt": "Circle every name for a square.",
+      "stem": "",
+      "choices": [
+       "quadrilateral",
+       "rectangle",
+       "rhombus",
+       "triangle"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle quadrilateral, circle rectangle, circle rhombus",
+      "accept": [
+       "quadrilateral, rectangle, rhombus",
+       "quadrilateral rectangle rhombus"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle every name for a square.\" Read the choices: \"quadrilateral\"; \"rectangle\"; \"rhombus\"; \"triangle\"."
+     }
+    ]
+   },
+   "post": {
+    "paper": "priority-post.pdf",
+    "key": "priority-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_G_1_L01b",
+      "ccss": "4.MD.C.5",
+      "lesson": "G5_Measure_and_classify_angles",
+      "week": "W27",
+      "prompt": "Circle the type of angle.",
+      "stem": "",
+      "choices": [
+       "acute",
+       "right",
+       "obtuse",
+       "reflex"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle obtuse",
+      "accept": [
+       "obtuse"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the type of angle.\" Point to the picture. Read the choices: \"acute\"; \"right\"; \"obtuse\"; \"reflex\"."
+     },
+     {
+      "n": 2,
+      "id": "G5_G_1_L01d",
+      "ccss": "4.MD.C.6",
+      "lesson": "G5_Measure_and_classify_angles",
+      "week": "W27",
+      "prompt": "Circle the best estimate for the angle.",
+      "stem": "",
+      "choices": [
+       "40°",
+       "90°",
+       "140°"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle 140°",
+      "accept": [
+       "140°"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the best estimate for the angle.\" Point to the picture. Read the choices: \"40°\"; \"90°\"; \"140°\"."
+     },
+     {
+      "n": 3,
+      "id": "G5_G_1_L02b",
+      "ccss": "4.MD.C.7",
+      "lesson": "G5_Calculate_angles",
+      "week": "W27",
+      "prompt": "Find a. The whole angle is 90°.",
+      "stem": "a = ___ °",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "66",
+      "accept": [
+       "66",
+       "66°"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find a. The whole angle is 90°.\" Point to the picture. Read: \"a equals blank°\""
+     },
+     {
+      "n": 4,
+      "id": "G5_G_1_L02d",
+      "ccss": "4.MD.C.7",
+      "lesson": "G5_Calculate_angles",
+      "week": "W27",
+      "prompt": "Find a. The angles are on a straight line.",
+      "stem": "a = ___ °",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "109",
+      "accept": [
+       "109",
+       "109°"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find a. The angles are on a straight line.\" Point to the picture. Read: \"a equals blank°\""
+     },
+     {
+      "n": 5,
+      "id": "G5_G_1_L04b",
+      "ccss": "5.G.B.3",
+      "lesson": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+      "week": "W29",
+      "prompt": "Circle True or False: all rectangles are squares.",
+      "stem": "",
+      "choices": [
+       "True",
+       "False"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle False",
+      "accept": [
+       "False"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle True or False: all rectangles are squares.\" Read the choices: \"True\"; \"False\"."
+     },
+     {
+      "n": 6,
+      "id": "G5_G_1_L04d",
+      "ccss": "5.G.B.3",
+      "lesson": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+      "week": "W29",
+      "prompt": "Circle every name for a rectangle.",
+      "stem": "",
+      "choices": [
+       "quadrilateral",
+       "parallelogram",
+       "rhombus",
+       "pentagon"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle quadrilateral, circle parallelogram",
+      "accept": [
+       "quadrilateral, parallelogram",
+       "quadrilateral parallelogram"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle every name for a rectangle.\" Read the choices: \"quadrilateral\"; \"parallelogram\"; \"rhombus\"; \"pentagon\"."
+     }
+    ]
+   }
+  },
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W29",
+   "lessons": [
+    "G5_Measure_and_classify_angles",
+    "G5_Calculate_angles",
+    "G5_Draw_shapes_accurately",
+    "G5_Classify_two_dimensional_figures_in_a_hierarchy"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_G_1_L01a",
+      "ccss": "4.MD.C.5",
+      "lesson": "G5_Measure_and_classify_angles",
+      "week": "W25",
+      "prompt": "Circle the type of angle.",
+      "stem": "",
+      "choices": [
+       "acute",
+       "right",
+       "obtuse",
+       "reflex"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle reflex",
+      "accept": [
+       "reflex"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the type of angle.\" Point to the picture. Read the choices: \"acute\"; \"right\"; \"obtuse\"; \"reflex\"."
+     },
+     {
+      "n": 2,
+      "id": "G5_G_1_L01c",
+      "ccss": "4.MD.C.6",
+      "lesson": "G5_Measure_and_classify_angles",
+      "week": "W25",
+      "prompt": "Circle the best estimate for the angle.",
+      "stem": "",
+      "choices": [
+       "30°",
+       "90°",
+       "150°"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle 30°",
+      "accept": [
+       "30°"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the best estimate for the angle.\" Point to the picture. Read the choices: \"30°\"; \"90°\"; \"150°\"."
+     },
+     {
+      "n": 3,
+      "id": "G5_G_1_L02a",
+      "ccss": "4.MD.C.7",
+      "lesson": "G5_Calculate_angles",
+      "week": "W26",
+      "prompt": "Find a. The whole angle is 90°.",
+      "stem": "a = ___ °",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "33",
+      "accept": [
+       "33",
+       "33°"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find a. The whole angle is 90°.\" Point to the picture. Read: \"a equals blank°\""
+     },
+     {
+      "n": 4,
+      "id": "G5_G_1_L02c",
+      "ccss": "4.MD.C.7",
+      "lesson": "G5_Calculate_angles",
+      "week": "W26",
+      "prompt": "Find a. The angles are on a straight line.",
+      "stem": "a = ___ °",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "62",
+      "accept": [
+       "62",
+       "62°"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find a. The angles are on a straight line.\" Point to the picture. Read: \"a equals blank°\""
+     },
+     {
+      "n": 5,
+      "id": "G5_G_1_L03a",
+      "ccss": "4.G.A.1",
+      "lesson": "G5_Draw_shapes_accurately",
+      "week": "W28",
+      "prompt": "Circle the right-angled triangle.",
+      "stem": "",
+      "choices": [
+       "A",
+       "B"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle A",
+      "accept": [
+       "A"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the right-angled triangle.\" Point to the picture. Read the choices: \"A\"; \"B\"."
+     },
+     {
+      "n": 6,
+      "id": "G5_G_1_L03c",
+      "ccss": "4.G.A.1",
+      "lesson": "G5_Draw_shapes_accurately",
+      "week": "W28",
+      "prompt": "Circle the shape with 4 right angles.",
+      "stem": "",
+      "choices": [
+       "A",
+       "B"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle B",
+      "accept": [
+       "B"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the shape with 4 right angles.\" Point to the picture. Read the choices: \"A\"; \"B\"."
+     },
+     {
+      "n": 7,
+      "id": "G5_G_1_L04a",
+      "ccss": "5.G.B.3",
+      "lesson": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+      "week": "W29",
+      "prompt": "Circle True or False: all squares are rectangles.",
+      "stem": "",
+      "choices": [
+       "True",
+       "False"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle True",
+      "accept": [
+       "True"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle True or False: all squares are rectangles.\" Read the choices: \"True\"; \"False\"."
+     },
+     {
+      "n": 8,
+      "id": "G5_G_1_L04c",
+      "ccss": "5.G.B.3",
+      "lesson": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+      "week": "W29",
+      "prompt": "Circle every name for a square.",
+      "stem": "",
+      "choices": [
+       "quadrilateral",
+       "rectangle",
+       "rhombus",
+       "triangle"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle quadrilateral, circle rectangle, circle rhombus",
+      "accept": [
+       "quadrilateral, rectangle, rhombus",
+       "quadrilateral rectangle rhombus"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle every name for a square.\" Read the choices: \"quadrilateral\"; \"rectangle\"; \"rhombus\"; \"triangle\"."
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_G_1_L01b",
+      "ccss": "4.MD.C.5",
+      "lesson": "G5_Measure_and_classify_angles",
+      "week": "W25",
+      "prompt": "Circle the type of angle.",
+      "stem": "",
+      "choices": [
+       "acute",
+       "right",
+       "obtuse",
+       "reflex"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle obtuse",
+      "accept": [
+       "obtuse"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the type of angle.\" Point to the picture. Read the choices: \"acute\"; \"right\"; \"obtuse\"; \"reflex\"."
+     },
+     {
+      "n": 2,
+      "id": "G5_G_1_L01d",
+      "ccss": "4.MD.C.6",
+      "lesson": "G5_Measure_and_classify_angles",
+      "week": "W25",
+      "prompt": "Circle the best estimate for the angle.",
+      "stem": "",
+      "choices": [
+       "40°",
+       "90°",
+       "140°"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle 140°",
+      "accept": [
+       "140°"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the best estimate for the angle.\" Point to the picture. Read the choices: \"40°\"; \"90°\"; \"140°\"."
+     },
+     {
+      "n": 3,
+      "id": "G5_G_1_L02b",
+      "ccss": "4.MD.C.7",
+      "lesson": "G5_Calculate_angles",
+      "week": "W26",
+      "prompt": "Find a. The whole angle is 90°.",
+      "stem": "a = ___ °",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "66",
+      "accept": [
+       "66",
+       "66°"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find a. The whole angle is 90°.\" Point to the picture. Read: \"a equals blank°\""
+     },
+     {
+      "n": 4,
+      "id": "G5_G_1_L02d",
+      "ccss": "4.MD.C.7",
+      "lesson": "G5_Calculate_angles",
+      "week": "W26",
+      "prompt": "Find a. The angles are on a straight line.",
+      "stem": "a = ___ °",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "109",
+      "accept": [
+       "109",
+       "109°"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find a. The angles are on a straight line.\" Point to the picture. Read: \"a equals blank°\""
+     },
+     {
+      "n": 5,
+      "id": "G5_G_1_L03b",
+      "ccss": "4.G.A.1",
+      "lesson": "G5_Draw_shapes_accurately",
+      "week": "W28",
+      "prompt": "Circle the right-angled triangle.",
+      "stem": "",
+      "choices": [
+       "A",
+       "B"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle B",
+      "accept": [
+       "B"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the right-angled triangle.\" Point to the picture. Read the choices: \"A\"; \"B\"."
+     },
+     {
+      "n": 6,
+      "id": "G5_G_1_L03d",
+      "ccss": "4.G.A.1",
+      "lesson": "G5_Draw_shapes_accurately",
+      "week": "W28",
+      "prompt": "Circle the shape with 4 right angles.",
+      "stem": "",
+      "choices": [
+       "A",
+       "B"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle A",
+      "accept": [
+       "A"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the shape with 4 right angles.\" Point to the picture. Read the choices: \"A\"; \"B\"."
+     },
+     {
+      "n": 7,
+      "id": "G5_G_1_L04b",
+      "ccss": "5.G.B.3",
+      "lesson": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+      "week": "W29",
+      "prompt": "Circle True or False: all rectangles are squares.",
+      "stem": "",
+      "choices": [
+       "True",
+       "False"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle False",
+      "accept": [
+       "False"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle True or False: all rectangles are squares.\" Read the choices: \"True\"; \"False\"."
+     },
+     {
+      "n": 8,
+      "id": "G5_G_1_L04d",
+      "ccss": "5.G.B.3",
+      "lesson": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+      "week": "W29",
+      "prompt": "Circle every name for a rectangle.",
+      "stem": "",
+      "choices": [
+       "quadrilateral",
+       "parallelogram",
+       "rhombus",
+       "pentagon"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle quadrilateral, circle parallelogram",
+      "accept": [
+       "quadrilateral, parallelogram",
+       "quadrilateral parallelogram"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle every name for a rectangle.\" Read the choices: \"quadrilateral\"; \"parallelogram\"; \"rhombus\"; \"pentagon\"."
+     }
+    ]
+   }
+  }
+ }
+}
