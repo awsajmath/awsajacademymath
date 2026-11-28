@@ -84,8 +84,8 @@ def xobj(kind, cx, cy, s=44, col=None):
     if kind in ("kid", "kidhat"):
         body = pkpic("child", cx, cy + h * 0.15, s * 0.85, col or BLU)
         if kind == "kidhat":
-            body += (f'<polygon points="{cx-h*0.36},{cy-h*0.42} {cx+h*0.36},{cy-h*0.42} {cx},{cy-h*1.05}" fill="{YEL}" {st}/>'
-                     f'<circle cx="{cx}" cy="{cy-h*1.07}" r="{h*0.09}" fill="{RED}" {st}/>')
+            body += (f'<polygon points="{cx-h*0.36},{cy-h*0.42} {cx+h*0.36},{cy-h*0.42} {cx},{cy-h*0.9}" fill="{YEL}" {st}/>'   # hat lower:
+                     f'<circle cx="{cx}" cy="{cy-h*0.92}" r="{h*0.08}" fill="{RED}" {st}/>')     # the bobble was cut
         return body
     if kind in ("ice", "icesp"):
         body = (f'<polygon points="{cx-h*0.42},{cy-h*0.1} {cx+h*0.42},{cy-h*0.1} {cx},{cy+h*0.95}" fill="#e3b36b" {st}/>'
