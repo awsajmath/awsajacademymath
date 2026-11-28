@@ -42,7 +42,7 @@
 
   /* ---------- toolbar: 🪄 and ✨ after Clear, the same two on the big touch palette, colours above the 🪄 ---------- */
   const bar = $('bar'), clr = $('clear');
-  const bc = document.createElement('button'); bc.id = 'mgColor'; bc.className = 'mgb'; bc.title = 'Magic colour: tap part of a picture to colour it (M)';
+  const bc = document.createElement('button'); bc.id = 'mgColor'; bc.className = 'mgb'; bc.title = 'Magic color: tap part of a picture to color it (M)';
   bc.innerHTML = '🪄<i class="mgdot"></i>';
   const ba = document.createElement('button'); ba.id = 'mgAns'; ba.className = 'mgb'; ba.title = 'Magic answer: tap an empty answer box to show its answer';
   ba.textContent = '✨';
@@ -51,7 +51,7 @@
   palBox.innerHTML = COLORS.map(([c, n]) => `<button data-mgc="${c}" title="${n}" style="--c:${c}"><i></i></button>`).join('');
   document.body.appendChild(palBox);
   const pen = $('penpal');
-  if (pen) pen.insertAdjacentHTML('beforeend', `<button data-mg="color" title="Magic colour (M)">🪄</button><button data-mg="answer" title="Magic answer">✨</button>` +
+  if (pen) pen.insertAdjacentHTML('beforeend', `<button data-mg="color" title="Magic color (M)">🪄</button><button data-mg="answer" title="Magic answer">✨</button>` +
     COLORS.map(([c, n]) => `<button class="mgsw" data-mgc="${c}" title="${n}" style="--c:${c}"><i></i></button>`).join(''));
 
   function sync() {
@@ -77,7 +77,7 @@
     if (m && pdfOnlySheet()) { toast('Magic pens are off: this lesson\'s sheet is a PDF only.'); m = null; }
     if (m) { try { if (P.tool && P.tool() !== 'point') P.setTool('point'); } catch (e) { } }
     mode = m; sync();
-    if (m === 'color') toast('Magic colour: tap part of a picture. Tap it again to clear it.');
+    if (m === 'color') toast('Magic color: tap part of a picture. Tap it again to clear it.');
     if (m === 'answer') toast('Magic answer: tap an empty box to show its answer. Tap again to hide it.');
   }
   function off() { if (mode) { mode = null; sync(); try { if (P.setTool && P.tool && P.tool() === 'point') P.setTool('point'); } catch (e) { } } }

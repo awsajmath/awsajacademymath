@@ -78,7 +78,7 @@
         { id: 'add', ic: 'plus', label: 'Add a mark', hint: 'Or tap the row', pri: true, dis: s.cnt[i] >= MAX, why: `Up to ${MAX} marks in a row`, run: () => this.add(ctx, i, 1) },
         { id: 'sub', ic: 'minus', label: 'Take 1 away', hint: 'Or drag a mark off the row', dis: !s.cnt[i], why: 'This row has no marks', run: () => this.add(ctx, i, -1) },
         { id: 'hide', ic: on ? 'eyeoff' : 'eye', label: on ? 'Hide the count' : 'Show the count', hint: 'The total box shows ?', run: () => { s.rev['n' + i] = !on; if (on) s.all = false; } },
-        W2.colAct(() => s.col['r' + i] || null, c => this.setCol(ctx, 'r' + i, c), 'Colour the marks')] };
+        W2.colAct(() => s.col['r' + i] || null, c => this.setCol(ctx, 'r' + i, c), 'Color the marks')] };
     },
     tap(ctx, el, at) {
       TK.closePops(); const s = ctx.s;
@@ -100,7 +100,7 @@
     help: [
       { demo: 'tap', say: 'Tap a row to add a tally mark.', show: ctx => ({ tap: true, pts: [def.rowC(ctx, 0, 'add')] }) },
       { demo: 'drag', say: 'Drag a mark off the row to take it away.', show: ctx => { const p = def.rowC(ctx, 0, 'add'); return { pts: [p, [p[0], p[1] + 160]] }; } },
-      { demo: 'tap', say: 'Tap a name to add, take away, hide the count or colour.', show: ctx => ({ tap: true, pts: [def.rowC(ctx, 0, 'row')] }) },
+      { demo: 'tap', say: 'Tap a name to add, take away, hide the count or color.', show: ctx => ({ tap: true, pts: [def.rowC(ctx, 0, 'row')] }) },
       { demo: 'field', say: 'Count in 5s. Tap the ? to check.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f button')] }) },
     ],
     tips: ['Each gate of 5 is 4 marks and a slanted 5th: count the gates in 5s, then the ones.',

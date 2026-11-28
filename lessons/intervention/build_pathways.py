@@ -6,17 +6,15 @@
 Writes lessons/intervention/pathways.json and the static pages lessons/intervention/index.html (all 7 strands) and
 lessons/intervention/<strand-slug>/index.html (one ladder). The site's home page reads the same JSON.
 
-The 7 strands are final (Tim). Each strand is a ladder of rungs, one per grade PK..G5. A rung lists that grade's steps in
-the strand: core steps first (the grade's own Common Core standards, in CCSS order), then optional steps (lessons taught in
-that grade whose standard belongs to another grade). A step is one standard with the lessons that teach it (lesson ids from
-lessons/index.json). The step lists are a DRAFT: the prerequisite chains are built in a later phase.
-Schema: {draft, draft_note, about, schema, grades, strands: [{id, name, icon, about, rungs: [{grade, name, steps:
-[{level, kind: core|optional, title, ccss, lessons: [lesson id]}]}]}]}
+The 7 strands are final (Tim). Each strand is a ladder of rungs, one per grade PK..G5, built from the prerequisite
+chains (lessons/_kit/strands/prereq.json) and the Sheet units (strands/units.json): see build() for the rules.
+lessons/_kit/strands/build_intervention_units.py reads pathways.json to build intervention units.
 """
-import base64, gzip, json, os, re
+import json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
+SDIR = os.path.join(ROOT, 'lessons', '_kit', 'strands')
 GRADES = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5']
 GNAME = {'PK': 'PK4', 'K': 'Kindergarten', 'G1': 'Grade 1', 'G2': 'Grade 2', 'G3': 'Grade 3', 'G4': 'Grade 4', 'G5': 'Grade 5'}
 STRANDS = [
@@ -28,58 +26,6 @@ STRANDS = [
     ('geometry', 'Geometry', 'shape', 'Shapes, angles, position and the coordinate plane.'),
     ('statistics-data', 'Statistics and Data', 'chart', 'Sorting and classifying, tally charts, tables, pictograms, bar charts and line plots.'),
 ]
-CPV, ADD, MUL, FRA, MEA, GEO, DAT = [s[0] for s in STRANDS]
-
-
-def strand_of(g, d, c, n):
-    """g: K, 1..6; d: domain; c: cluster letter; n: standard number."""
-    if d == 'CC':
-        return CPV
-    if d in ('NF', 'RP'):
-        return FRA
-    if d == 'NS':
-        return CPV
-    if d == 'EE':
-        return MUL
-    if d == 'SP':
-        return DAT
-    if d == 'NBT':
-        if g in ('K', '1'):
-            return ADD if (g, c) == ('1', 'C') else CPV
-        if g == '2':
-            return CPV if c == 'A' else ADD
-        if g == '3':
-            return {1: CPV, 2: ADD}.get(n, MUL)
-        if g == '4':
-            return CPV if c == 'A' else ADD if n == 4 else MUL
-        if g == '5':
-            return CPV if (c, n) in (('A', 1), ('A', 2)) else FRA if (c, n) in (('A', 3), ('A', 4), ('B', 7)) else MUL
-    if d == 'OA':
-        return ADD if g in ('K', '1') or (g == '2' and c in 'AB') else MUL
-    if d == 'G':
-        return FRA if (g, c, n) in (('1', 'A', 3), ('2', 'A', 3), ('3', 'A', 2)) else GEO
-    if d == 'MD':
-        if (g, c) in {('K', 'B'), ('1', 'C'), ('2', 'D'), ('3', 'B'), ('4', 'B'), ('5', 'B')}:
-            return DAT
-        return GEO if (g, c) == ('4', 'C') else MEA
-    return None
-
-
-def wrm_key(w):
-    m = re.search(r'(Autumn|Spring|Summer)\s+Block\s+(\d+)\s*·\s*Step\s+(\d+)', w or '')
-    return ({'Autumn': 0, 'Spring': 1, 'Summer': 2}[m.group(1)], int(m.group(2)), int(m.group(3))) if m else (9, 0, 0)
-
-
-def code_key(code):
-    g, d, c, n = code.split('.')
-    return ('K123456'.index(g), d, c, int(n))
-
-
-def short(t, k=120):
-    t = re.sub(r'\s+', ' ', t or '').strip().replace('—', ', ')
-    return t if len(t) <= k else t[:k - 3].rsplit(' ', 1)[0] + '…'
-
-
 PAGE = '''<!doctype html>
 <html lang="en">
 <head>
@@ -96,46 +42,96 @@ PAGE = '''<!doctype html>
 '''
 
 
+def build():
+    """Rungs from the prerequisite chains (strands/prereq.json) and the Sheet units (strands/units.json).
+
+    Every published small step sits on the rung of its own grade in its unit's strand (a lesson with no CCSS code is
+    placed by its unit, like every other step). Core = the step is on the grade's Essential pacing (the steps a student
+    must have); optional = on Standard or Priority pacing only, or on no pacing (WRM block siblings, Leftovers).
+    Order in a rung: core first, then optional; within each, prerequisite (calendar then WRM) order.
+    """
+    sys.path.insert(0, SDIR)
+    import strandlib as S
+    pre = S.jload(os.path.join(SDIR, 'prereq.json'))['steps']
+    U = {u['unit']: u for u in S.units()['units']}
+    slug_of = {s['name']: s['slug'] for s in S.units()['strands']}
+    sl = {l['slug']: l for l in S.site_lessons()}
+    ix = {l['path'].strip('/').split('/')[-1] for l in json.load(open(os.path.join(ROOT, 'lessons', 'index.json')))['lessons']}
+    ct = S.calendar_tracks()
+    pw = S.power_steps()      # critical path (Tim, 28 Nov): the power standards highlighted on the pacing guide
+    pos = {x['step']: i for i, x in enumerate(pre)}          # prereq.json order = unit (calendar) then WRM order
+    by = {}
+    for x in pre:
+        l = sl.get(x['step'])
+        if x['grade'] not in GRADES or not x.get('strand'):
+            continue
+        tracks = sorted(ct.get(x['grade'], {}).get(S.norm(l['title'] if l else x['title']), set()))
+        u = U.get(x['unit']) if x['unit'] else None
+        by.setdefault((slug_of[x['strand']], x['grade']), []).append(dict(
+            step=x['step'], kind='core' if 'essential' in tracks else 'optional', title=us(TT.get(l['id'], l['title']) if l else x['title']),   # the site's published title (QR money), in US spelling
+            critical=S.norm(l['title'] if l else x['title']) in pw.get(x['grade'], set()),
+            ccss=', '.join(x['ccss']), unit=x['unit'], unit_name=u['name'] if u else None, pacings=tracks,
+            requires=x['requires'], chain=x['chain'], built=x['step'] in ix, lessons=[l['id']] if l else []))
+    rungs = {}
+    for k, st in by.items():   # prereq.json order is unit (calendar) then WRM step, so each step follows the steps it requires
+        st.sort(key=lambda s: pos[s['step']])     # prerequisite order: the critical path and the full chain read the same way
+        if not any(x['critical'] for x in st):   # no power standards marked for this grade (PK4): its Essential pacing steps
+            for x in st: x['critical'] = x['kind'] == 'core'; x['critical_from'] = 'essential'
+        for i, s in enumerate(st):
+            s['level'] = i + 1
+        rungs[k] = st
+    return rungs
+
+
+def us(t):
+    """US spelling for titles (Tim): meters, liters, recognize, color, gray."""
+    import re
+    t = re.sub(r'(centi|milli|kilo|)metre', r'\1meter', t); t = re.sub(r'(milli|)litre', r'\1liter', t)
+    t = re.sub(r'(centi|milli|kilo|)Metre', r'\1Meter', t); t = re.sub(r'(Milli|)Litre', r'\1Liter', t)
+    for a, b in (('Recognise', 'Recognize'), ('recognise', 'recognize'), ('Colour', 'Color'), ('colour', 'color'), ('grey', 'gray')): t = t.replace(a, b)
+    return t
+
+
+try:      # the titles the site shows (lessons/index.json): money in riyals and dirhams
+    _ix = json.load(open(os.path.join(HERE, '..', 'index.json'), encoding='utf-8'))
+    TT = {x['id']: x['title'] for x in (_ix['lessons'] if isinstance(_ix, dict) else _ix)}
+except Exception:
+    TT = {}
+
+
+def connect(rungs):
+    """Critical connections (Tim, 28 Nov): a step that a critical (power standard) step directly requires joins the critical
+    path as a connection, with the critical steps it is needed for; every critical step lists the steps it builds on
+    (any strand). Only direct prerequisites: following them all the way down would take in almost every step."""
+    step = {s['step']: (s, sid) for (sid, gr), st in rungs.items() for s in st}
+    crit = {k for k, (s, _) in step.items() if s['critical']}
+    for k in crit:
+        s, sid = step[k]
+        s['builds_on'] = [dict(step=r, title=step[r][0]['title'], strand=step[r][1], grade=step[r][0]['grade_of']) for r in s['requires'] if r in step]
+        for r in s['requires']:
+            if r in step and r not in crit:
+                c = step[r][0]; c['connection'] = True
+                c.setdefault('needed_for', []).append(dict(step=k, title=s['title'], strand=sid))
+
+
 def main():
-    lessons = json.load(open(os.path.join(ROOT, 'lessons', 'index.json')))['lessons']
-    html = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
-    blob = re.search(r'<script id="__data" type="application/octet-stream">(.*?)</script>', html, re.S).group(1)
-    data = json.loads(gzip.decompress(base64.b64decode(blob.strip())))
-    txt = {}
-    for g in data['CCSSMAP']['grades'].values():
-        for dm in g.get('domains', []):
-            for r in dm.get('rows', []):
-                txt[r['c']] = r.get('txt', '')
-    steps = {}
-    for l in lessons:
-        codes = re.findall(r'\b([K1-6])\.(CC|OA|NBT|NF|MD|G|NS|EE|RP|SP)\.([A-Z])\.(\d+)', l.get('ccss') or '')
-        if not codes or l['grade'] not in GRADES:
-            continue
-        g, d, c, n = codes[0]
-        s = strand_of(g, d, c, int(n))
-        if not s:
-            continue
-        own = 'K' if l['grade'] == 'PK' else l['grade'].replace('G', '')
-        kind = 'core' if g == own else 'optional'
-        steps.setdefault((s, l['grade'], kind, f'{g}.{d}.{c}.{n}'), []).append(l)
+    rungs = build()
+    for (sid, gr), st in rungs.items():
+        for x in st: x['grade_of'] = gr
+    connect(rungs)
     out = []
     for sid, name, icon, about in STRANDS:
-        rungs = []
-        for gr in GRADES:
-            keys = sorted([k for k in steps if k[0] == sid and k[1] == gr], key=lambda k: (k[2] != 'core', code_key(k[3])))
-            st = [{'level': i + 1, 'kind': k[2], 'title': short(txt.get(k[3], '')) or k[3], 'ccss': k[3],
-                   'lessons': [l['id'] for l in sorted(steps[k], key=lambda l: wrm_key(l.get('wrm')))]} for i, k in enumerate(keys)]
-            if st:
-                rungs.append({'grade': gr, 'name': GNAME[gr], 'steps': st})
-        out.append({'id': sid, 'name': name, 'icon': icon, 'about': about, 'rungs': rungs})
+        rr = [{'grade': gr, 'name': GNAME[gr], 'steps': rungs[(sid, gr)]} for gr in GRADES if rungs.get((sid, gr))]
+        out.append({'id': sid, 'name': name, 'icon': icon, 'about': about, 'rungs': rr})
     doc = {
-        'draft': True,
-        'draft_note': 'Chains being built: the step lists are a draft until the prerequisite chains are built in a later phase.',
-        'about': 'Intervention pathway: 7 strands (final). Each strand is a ladder of rungs by grade, PK to Grade 5; each rung lists '
-                 'that grade\'s steps in the strand, core steps first (the grade\'s own standards in CCSS order), then optional steps '
-                 '(lessons taught in that grade whose standard belongs to another grade). Lesson ids are from lessons/index.json. '
-                 'Built by lessons/intervention/build_pathways.py; safe to edit by hand.',
-        'schema': '{draft, draft_note, about, grades, strands: [{id, name, icon, about, rungs: [{grade, name, steps: [{level, kind: core|optional, title, ccss, lessons: [lesson id]}]}]}]}',
+        'draft': False,
+        'about': 'Intervention pathway: 7 strands (final). Each strand is a ladder of rungs by grade, PK to Grade 5. Every published '
+                 'small step sits on the rung of its own grade in its unit\'s strand (strands/units.json; steps with no CCSS code are '
+                 'placed by their unit). Core steps first (on the grade\'s Essential pacing), then optional steps (Standard or Priority '
+                 'pacing only, or on no pacing); within each, prerequisite order from strands/prereq.json. Lesson ids are from '
+                 'lessons/index.json. Built by lessons/intervention/build_pathways.py: do not hand-edit.',
+        'schema': '{draft, about, grades, strands: [{id, name, icon, about, rungs: [{grade, name, steps: [{level, step, kind: core|optional, critical (power standard), connection (a direct prerequisite of a critical step: needed_for), builds_on, '
+                  'title, ccss, unit, unit_name, pacings, requires, chain, built, lessons: [lesson id]}]}]}]}',
         'grades': GNAME,
         'strands': out,
     }

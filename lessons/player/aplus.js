@@ -140,7 +140,7 @@
         ${vb('data-ink="pen"', 'pen', 'Pen', 'Pen (P). Two fingers move the page')}
         ${vb('data-ink="hl"', 'hl', 'Highlight', 'Highlighter (H)')}
         ${vb('data-ink="eraser"', 'eraser', 'Eraser', 'Eraser (E)')}
-        ${vb('data-ink="color"', 'wand', 'Colour', 'Magic colour: tap part of a picture to colour it in (M)', ' ap-mgc')}
+        ${vb('data-ink="color"', 'wand', 'Color', 'Magic color: tap part of a picture to color it in (M)', ' ap-mgc')}
         ${vb('data-ink="answer"', 'spark', 'Reveal', 'Magic answer: tap an answer box to reveal its answer', ' ap-mga')}
         ${vb('id="apUndo"', 'undo', 'Undo', 'Undo (Ctrl+Z)')}
         ${vb('data-tidy hidden', 'tidy', 'Tidy', 'Tidy: bring every tool back into its tab')}
@@ -225,7 +225,9 @@
     function stageBox(k, e) {
       if (!k || !e) return null;
       const m = mainR(), mh = m.h - penOff, dw = deckW(), cw = camW(), sw = m.w - dw - cw, f = sizeOf(W[k] ? W[k].k : k, e);
-      if (bandE(e)) { const hh = Math.round(Math.min(mh * 0.6, Math.max(200, mh * f))); return { e, x: cw, w: sw, y: m.y + (e === 'top' ? 0 : mh - hh), h: hh }; }
+      // a band is at least as tall as its kit tool needs to show its drawing readable, without scrolling (tool_read)
+      const el = W[k] && W[k].el, pad = el && stHost.contains(el) && el.offsetHeight ? Math.max(0, stHost.offsetHeight - el.offsetHeight) : 18, want = el && el._tkWant ? (el._tkWant() || 0) + pad : 0;
+      if (bandE(e)) { const hh = Math.round(Math.min(mh * 0.62, Math.max(200, mh * f, want))); return { e, x: cw, w: sw, y: m.y + (e === 'top' ? 0 : mh - hh), h: hh }; }
       const ww = Math.round(Math.min(sw - 360, Math.max(320, sw * f)));
       return { e, y: m.y, h: mh, w: ww, x: e === 'left' ? cw : cw + sw - ww };
     }
@@ -312,7 +314,8 @@
 
     /* ================================================================ the sheet camera */
     function makeCam(box, content, kind) {
-      const C = { T: { s: 1, x: 0, y: 0 }, free: false, box, content, kind };
+      // overview: the sheet opens showing its whole page; a tap on a problem (or moving to the next one) zooms in to it
+      const C = { T: { s: 1, x: 0, y: 0 }, free: false, box, content, kind, overview: true };
       const liveT = () => { const m = getComputedStyle(content).transform, v = m && m !== 'none' ? m.match(/matrix\(([^)]+)\)/) : null; if (!v) return Object.assign({}, C.T); const a = v[1].split(',').map(Number); return { s: a[0], x: a[4], y: a[5] }; };
       const place = (T, anim) => { content.classList.toggle('ap-anim', !!anim && !!DUR); content.style.transform = `translate(${T.x.toFixed(1)}px,${T.y.toFixed(1)}px) scale(${T.s.toFixed(4)})`; C.T = T; };
       const origin = () => { const r = box.getBoundingClientRect(); return { x: r.left, y: r.top }; };
@@ -327,7 +330,7 @@
       C.fit = anim => {
         if (C.free) return;
         const r = C.target(); if (!r) return;
-        const o = origin(), wholePg = !!LS.get('wholePage', false);
+        const o = origin(), wholePg = C.overview || !!LS.get('wholePage', false);
         const rr = wholePg ? pageRect(C, r) : r;
         place(fitT(rr, 2.4, o.x, o.y), anim);
       };
@@ -407,6 +410,8 @@
       const kids = [...sheetEl.children].filter(c => c !== sheetCam && (c.classList.contains('spage') || c.classList.contains('sheetmsg')));
       if (kids.some(c => c.classList.contains('spage'))) $$('.sheetmsg', sheetCam).forEach(x => x.remove());   // "Loading…" is done
       kids.forEach(c => sheetCam.appendChild(c));
+      // a page drawn before it moved into the camera keeps the zoom it had in the old sheet box: fit each page's frame to the page again
+      if (kids.length) requestAnimationFrame(() => $$('.hpage', sheetCam).forEach(el => { const f = el.querySelector('.hframe'); if (f && f.offsetWidth) f.style.transform = `scale(${el.clientWidth / f.offsetWidth})`; }));
     }
     new MutationObserver(recs => {
       let pages = false, focus = false;
@@ -415,9 +420,13 @@
       if (focus) onSheetFocus();
     }).observe(sheetEl, { childList: true, subtree: true });
     adoptPages();
+    let sheetAct = 0;
+    sheetEl.addEventListener('pointerdown', () => { sheetAct = Date.now(); }, true);
+    document.addEventListener('keydown', () => { sheetAct = Date.now(); }, true);
     function onSheetFocus() {
       if (view === 'slides') return;
       const C = camFor(view); setFree(C, false);
+      if (Date.now() - sheetAct < 1500) C.overview = false;   // the teacher picked a problem: zoom in to it
       requestAnimationFrame(() => C.fit(true));
       setTimeout(() => { camHTML(); renderBits(); }, 30);
     }
@@ -449,7 +458,7 @@
           }
         } else {
           const m = (from === 'slides' ? sheetEntry(cp) : N.sheetQ()) || (P.sheetMap || [])[0] || null;
-          const C = camFor(v); setFree(C, false);
+          const C = camFor(v); setFree(C, false); C.overview = true;
           // the same problem in focus on the sheet (nav.sheet waits for the pages and draws its frame)
           if (m) N.sheet(m); else if (N.mode() !== 'sheet') P.setMode('sheet');
           waitSheet(() => { C.fit(false); camHTML(); });
@@ -483,7 +492,9 @@
       const w = W[kOf(id)], t = w && TOOLS[w.k];
       const full = w ? ((w.el.querySelector('.ph .pt') || {}).textContent || (t ? t[0] : w.k)).trim() : id;
       const lab = t ? t[0] : full, m = lab.match(/^([^\sA-Za-z0-9(]+)\s*(.*)$/);
-      return { icon: m ? m[1] : '🧰', name: (m ? m[2] : lab).replace(/\s*\(.*\)$/, '').trim() || full, full };
+      // a kit tool's short tab name (def.short: "Stick" for the counting stick), so two tools' tabs stay readable
+      const kd = w && window.AwsajTK && window.AwsajTK.defs[w.k], sh = kd && kd.short;
+      return { icon: m ? m[1] : '🧰', name: sh || (m ? m[2] : lab).replace(/\s*\(.*\)$/, '').trim() || full, full };
     }
     const iconOf = k => { const t = TOOLS[k], m = t && t[0].match(/^([^\sA-Za-z0-9(]+)/); return m ? m[1] : '🧰'; };
     const nameOf = k => { const t = TOOLS[k]; return t ? t[0].replace(/^[^\sA-Za-z0-9(]+\s*/, '').trim() : k; };
@@ -794,7 +805,10 @@
     }
     // fit each hosted tool to its box: the whole tool shows, the main controls at the top, no scroll if it can be helped
     function fitTool(w) {
-      const el = w.el; if (!el.isConnected || !el._setZ || (w.where !== 'tab' && w.where !== 'stage')) return;
+      const el = w.el;
+      // a band takes the height its kit tool asks for (tool_read): lay out again when the band is off by more than a little
+      if (el._tk && el.isConnected && w.where === 'stage' && stageW() === w.id && bandE(edgeOf(w.k))) { const b = curBox(), r = stHost.getBoundingClientRect(); if (b && Math.abs(b.h - r.height) > 3) layout(false); }
+      if (!el.isConnected || !el._setZ || (w.where !== 'tab' && w.where !== 'stage')) return;
       if (el._tk) return;                   // a kit tool is never scaled: it is redrawn to its box (tk.js, its ResizeObserver)
       const pb = el.querySelector('.pb2'); if (!pb || pb.style.display === 'none') return;
       if (w.where === 'tab' && !el.closest('.appane.on')) return;
@@ -1138,6 +1152,7 @@
           (isTool(S.active) && W[kOf(S.active)] && !isOut(W[kOf(S.active)]) ? row('pop', 'float', `Float “${esc(meta(S.active).name)}”`) : '') +
           (Object.keys(W).length ? row('closetools', 'x', 'Close all tools') : '') +
           `<h6>Whole lesson</h6>` + row('print', 'print', 'Print checklist', 'Shift P') + row('whole', 'book', 'Whole guide') +
+          row('group', 'print', 'Group view<small>one group, one page: opens a new tab</small>') +
           (pdfUrl ? row('pdf', 'pdf', 'Open the PDF<small>the student sheet PDF, in a new tab</small>') : '') + row('fs', 'fs', 'Full screen', 'F') +
           row('home', 'path', esc(back)) + `</div>` +
           `<div class="lm-f"><button class="ap-btn" data-cmd="settings">${ic('gear')}<span>Settings</span></button><button class="ap-btn" data-cmd="feedback">${ic('chat')}<span>Feedback</span></button></div>`;
@@ -1163,6 +1178,7 @@
       if (c === 'answer') { if (view === 'slides') $('#ansBtn').click(); else toast('The answer button is for the slides.'); renderPos(); }
       if (c === 'extra') { P.extraPractice(); setTimeout(renderBits, 60); }
       if (c === 'big') { if (view !== 'slides') setView('slides'); setTimeout(() => $('#pkBig').click(), 150); }
+      if (c === 'group') window.open(new URL('group.html', location.href).href, '_blank', 'noopener');
       if (c === 'pdf') { if (pdfUrl) window.open(pdfUrl, '_blank', 'noopener'); }
       if (c === 'fs') $('#fs').click();
       if (c === 'home') location.href = new URL('../../index.html', location.href).href;
@@ -1174,7 +1190,8 @@
     /* ================================================================ opening tools */
     function openTool(cfg, o = {}) {
       const k = typeof cfg === 'string' ? cfg : cfg && cfg.k; const t = TOOLS[k]; if (!t) return;
-      const c = cfg && typeof cfg === 'object' ? cfg : null;
+      const TKx = window.AwsajTK, blank = TKx && TKx.loadProblem && !TKx.loadProblem();
+      const c = cfg && typeof cfg === 'object' && !blank ? cfg : null;
       // already open with no set-up: show it (the player would close it)
       const open = Object.values(W).find(w => w.k === k && w.el.isConnected);
       if (open && !c) {
@@ -1216,7 +1233,9 @@
         const best = bestList(), host = hostNote();
         const sup = host ? [...host.querySelectorAll('details.gsupport .gstool')].map(el => { try { return P.bestParse(el).list[0]; } catch (e) { return null; } }).filter(Boolean) : [];
         const mine = (L.tools || []).filter(k => TOOLS[k]);
-        const btn = c => toolBtn(c, 0, `<span class="pl">${PLACE_LBL[catPlace(c.k)] || ''}</span>`);
+        // a tool this problem has a set-up for opens with it (tk.js setupFor: best tools, support card, the old .gtools row)
+        const TK = window.AwsajTK, su = k => { try { return (TK && TK.setupFor && TK.wants(k) && (!TK.loadProblem || TK.loadProblem()) && TK.setupFor(k)) || { k }; } catch (e) { return { k }; } };
+        const btn = c => toolBtn(Object.keys(c).length > 1 ? c : su(c.k), 0, `<span class="pl">${PLACE_LBL[catPlace(c.k)] || ''}</span>`);
         const used = new Set(best.concat(sup).map(c => c.k));
         toolsPop.innerHTML = `<h6>★ Best for ${esc(curLabel())}</h6>${best.length ? best.slice(0, 3).map((c, i) => toolBtn(c, i + 1, `<span class="pl">${PLACE_LBL[catPlace(c.k)] || ''}</span>`)).join('') : '<p class="ap-none">No best tools for this problem yet.</p>'}` +
           (sup.length ? `<h6>Support card</h6>${sup.map(btn).join('')}` : '') +
@@ -1276,11 +1295,11 @@
     function penPopRender() {
       const m = curInk(), cl = $('#apTeach').getBoundingClientRect();
       let html = '';
-      if (m === 'pen') html = [...document.querySelectorAll('#bar .sw')].map(b => `<button class="ap-sw${b.dataset.col === P.color() ? ' on' : ''}" type="button" data-col="${esc(b.dataset.col)}" style="background:${esc(b.dataset.col)}" aria-label="Pen colour"></button>`).join('');
+      if (m === 'pen') html = [...document.querySelectorAll('#bar .sw')].map(b => `<button class="ap-sw${b.dataset.col === P.color() ? ' on' : ''}" type="button" data-col="${esc(b.dataset.col)}" style="background:${esc(b.dataset.col)}" aria-label="Pen color"></button>`).join('');
       // pen size lives in ⚙ Settings (one place; [ and ] still change it)
       if (m === 'pen' || m === 'hl' || m === 'eraser') html += `<button class="ap-ib ap-vb" type="button" data-clear title="Clear the ink here" aria-label="Clear the ink">${ic('trash')}<span class="vw">Clear</span></button><span class="hint">${m === 'eraser' ? 'Rub out a line' : 'Two fingers move the page'} · size: ${['thin', 'medium', 'thick'][P.size()] || 'medium'} (Settings)</span>`;
       const fbm = `<button class="ap-ib ap-vb" type="button" data-fbm title="Feedback on the magic pen" aria-label="Feedback on the magic pen">${ic('chat')}<span class="vw">Feedback</span></button>`;
-      if (m === 'color') html = `<span class="hint mgk">${ic('wand')}<b>Magic colour</b></span>` + [...document.querySelectorAll('#mgPal [data-mgc]')].map(b => `<button class="ap-sw${b.dataset.mgc === MG.color() ? ' on' : ''}" type="button" data-mgc="${esc(b.dataset.mgc)}" style="background:${esc(b.dataset.mgc)}" aria-label="${esc(b.title)}"></button>`).join('') + fbm + '<span class="hint">Tap part of a picture to colour it in</span>';
+      if (m === 'color') html = `<span class="hint mgk">${ic('wand')}<b>Magic color</b></span>` + [...document.querySelectorAll('#mgPal [data-mgc]')].map(b => `<button class="ap-sw${b.dataset.mgc === MG.color() ? ' on' : ''}" type="button" data-mgc="${esc(b.dataset.mgc)}" style="background:${esc(b.dataset.mgc)}" aria-label="${esc(b.title)}"></button>`).join('') + fbm + '<span class="hint">Tap part of a picture to color it in</span>';
       if (m === 'answer') html = `<span class="hint mgk">${ic('spark')}<b>Magic answer</b></span><span class="hint" style="font-size:16px">Tap an answer box to reveal its answer. Tap again to hide it.</span>` + fbm;
       penPop.innerHTML = html;
       penPop.style.left = Math.max(8, cl.left) + 'px';
@@ -1317,11 +1336,12 @@
           <div class="cols"><div>
             <div class="sec"><h4>Screen</h4><div class="ap-seg full" role="group" aria-label="Theme"><button data-th="auto">${ic('auto')}<span>Auto</span></button><button data-th="light">${ic('sun')}<span>Light</span></button><button data-th="dark">${ic('moon')}<span>Dark</span></button></div>
               ${sw('dim', dimSlides, 'Dim the slides in dark mode', 'Off: slides, sheet and PDF stay white, easiest to read from the back.')}</div>
-            <div class="sec"><h4>Sheet</h4>${sw('whole', !!LS.get('wholePage', false), 'Show the whole page', 'Off: zoom in on the problem in focus (drag to see the rest).')}</div>
+            <div class="sec"><h4>Sheet</h4>${sw('whole', !!LS.get('wholePage', false), 'Always show the whole page', 'Off: the sheet opens on the whole page; tap a problem to zoom in to it.')}</div>
           </div><div>
             <div class="sec"><h4>Pen on the board</h4><div class="ap-seg full" role="group" aria-label="Pen size">${['Thin', 'Medium', 'Thick'].map((n, i) => `<button data-psz="${i}" class="${P.size() === i ? 'on' : ''}"><i class="dot" style="width:${[6, 11, 17][i]}px;height:${[6, 11, 17][i]}px"></i><span>${n}</span></button>`).join('')}</div>
               <p class="hint">Palm and sleeve touches are ignored; a stylus beats a finger; two fingers move the page. <kbd>[</kbd> <kbd>]</kbd> change the size.</p></div>
             <div class="sec"><h4>Tools</h4>${tk ? sw('tk', tk.beta(), 'New tools', 'The redesigned Touch + Context tools. Open a tool again to see it.', ' <em class="ap-badge">beta</em>') : ''}
+              ${tk && tk.loadProblem ? sw('loadp', tk.loadProblem(), 'Open tools with this problem\'s numbers', 'Off: a tool opens blank, ready for the class to build.') : ''}
               <button type="button" class="ap-btn wide" data-act="resetplaces">${ic('reset')}<span>Put every tool back in its usual place</span></button></div>
           </div></div>
           <div class="sh-f">${ic('layout')}<span class="hint">Layout: <b>A+ (calm stage with tabs)</b></span><button type="button" class="ap-btn quiet" data-act="classic">Use the classic player</button><button type="button" class="ap-btn primary" data-x>Done</button></div></div>`;
@@ -1339,6 +1359,7 @@
         s.setAttribute('aria-checked', on ? 'true' : 'false'); s.classList.toggle('on', on);
         if (k === 'dim') { dimSlides = on; LS.set('dim', dimSlides); applyTheme(true); }
         if (k === 'tk' && window.AwsajTK) { window.AwsajTK.setBeta(on); toast(on ? 'New tools on: open a tool again to see it' : 'Old tools on: open a tool again to see it'); }
+        if (k === 'loadp' && window.AwsajTK) { window.AwsajTK.setLoadProblem(on); toast(on ? 'Tools open with this problem\'s numbers' : 'Tools open blank'); }
         if (k === 'whole') { LS.set('wholePage', on); if (view !== 'slides') camFor(view).focus(); }
       }
       const a = e.target.closest('[data-act]'), act = a && a.dataset.act;
@@ -1373,7 +1394,7 @@
       const c = e.target.closest('[data-cell]'); if (c) { released = false; P.setPick(+c.dataset.cell); return; }
       const b = e.target.closest('[data-cam]'); if (!b) return;
       const C = camFor(view);
-      ({ in: () => C.zoomBy(1.25), out: () => C.zoomBy(0.8), focus: () => C.focus(), page: () => C.wholePage(), up: () => C.page(C.pageAt().pg - 1), down: () => C.page(C.pageAt().pg + 1),
+      ({ in: () => C.zoomBy(1.25), out: () => C.zoomBy(0.8), focus: () => { C.overview = false; C.focus(); }, page: () => { C.overview = true; C.wholePage(); }, up: () => C.page(C.pageAt().pg - 1), down: () => C.page(C.pageAt().pg + 1),
         slide: () => releaseSlide() })[b.dataset.cam]();
       setTimeout(camHTML, DUR + 20);
     });
@@ -1426,6 +1447,12 @@
       else if (e.key.startsWith('Arrow')) released = false;
     }, true);
     window.addEventListener('resize', () => { render(); layout(false); setTimeout(fitHosted, 60); });
+    // a band's kit tool asks for the height it needs (tk.js fit): lay out again (once per frame)
+    let wantQ = 0;
+    document.addEventListener('wy-want', e => {
+      const k = stageW(); if (!k || !W[k] || W[k].el !== e.target || !bandE(edgeOf(W[k].k))) return;
+      cancelAnimationFrame(wantQ); wantQ = requestAnimationFrame(() => { const b = curBox(), r = stHost.getBoundingClientRect(); if (b && Math.abs(b.h - r.height) > 3) layout(false); });
+    });
     // the page itself never scrolls (scrollIntoView on a problem frame could move it): the camera moves the pages
     window.addEventListener('scroll', () => { if (scrollX || scrollY) scrollTo(0, 0); });
     [document.documentElement, body, wrap].forEach(el => el.addEventListener('scroll', () => { if (el.scrollTop || el.scrollLeft) { el.scrollTop = 0; el.scrollLeft = 0; } }));

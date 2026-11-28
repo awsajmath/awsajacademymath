@@ -1,5 +1,5 @@
-"""Grade 1 · Measure in millilitres (support block; the site title keeps the WRM spelling, the text uses US
-"milliliters").
+"""Grade 1 · Measure in milliliters (support block; US spelling in the title and text, the WRM step is
+"Measure in millilitres").
 Sources: WRM Y2 Spring Block 4 (Mass, capacity and temperature) Step 6 teaching slides, worksheet, answers and its
 Guide D teaching guide (Curriculum Hub). Cups and glasses give different answers, so we use a standard unit: the
 milliliter (mL). Read the volume on the scale of a beaker: find what each line is worth (10 or 5), read on a line and
@@ -26,7 +26,8 @@ L = dict(
     id="G1_Measure_in_millilitres", warm_h=30, check_h=46,
     tools=["jug", "numberline", "counters"],
     grade="Grade 1",
-    title="Measure in millilitres",
+    title="Measure in milliliters",
+    slug="g1-measure-in-millilitres",  # old title "Measure in millilitres" (UK spelling): the slug keeps the live URL
     ican="I can measure volume in milliliters. I can read the scale on a beaker.",
     ccss="K.MD.A.2, 3.MD.A.2 (readiness)",
     wrm="WRM Year 2 · Spring Block 4 · Step 6",
@@ -244,4 +245,4 @@ L["warm4_guides"] = [
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
-L["enrichment"] = "Beyond the Grade 1 CCSS: Measuring volume in millilitres is Grade 3 (3.MD.A.2)."
+L["enrichment"] = "Beyond the Grade 1 CCSS: Measuring volume in milliliters is Grade 3 (3.MD.A.2)."

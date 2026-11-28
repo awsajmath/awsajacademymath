@@ -191,7 +191,7 @@
           : { id: 'pull', ic: 'split', label: 'Pull it out', hint: 'Or drag it out of the stack', pri: true, run: () => { this.pull(ctx, p, true); } },
         { id: 'more', ic: 'plus', label: 'One more ' + ONE[p], hint: d < 9 ? 'Makes it ' + valStr(p, d + 1) : '9 is the most', dis: d >= 9, why: 'A place holds 9 at most', run: () => { this.setD(ctx, p, d + 1); } },
         { id: 'less', ic: 'minus', label: 'One less ' + ONE[p], hint: d > 1 ? 'Makes it ' + valStr(p, d - 1) : 'Leaves 0 ' + ONE[p] + 's', close: d === 1, run: () => { this.setD(ctx, p, d - 1); } },
-        W2.colAct(() => s.col['c' + p] || null, c => this.setCol(ctx, 'c' + p, c), 'Colour this card')] };
+        W2.colAct(() => s.col['c' + p] || null, c => this.setCol(ctx, 'c' + p, c), 'Color this card')] };
     },
     slotActs(ctx, p) {
       const s = ctx.s; ctx.sel = { p };

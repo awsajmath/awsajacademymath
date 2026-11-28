@@ -170,7 +170,7 @@
       const on = I.p.on[j] === '1', W = ways(s.sh, s.n, s.cut);
       return { title: I.eq ? `1 ${PC.denWord(I.polys.length)}` : `Part ${j + 1} of ${I.polys.length}`, acts: [
         { id: 'shade', ic: 'tap', label: on ? 'Rub out this part' : 'Shade this part', hint: 'Or drag across parts to shade them', pri: true, run: () => this.shade(ctx, i, j) },
-        W2.colAct(() => s.col[id] || null, c => this.setCol(ctx, id, c), 'Shade it in a colour'),
+        W2.colAct(() => s.col[id] || null, c => this.setCol(ctx, id, c), 'Shade it in a color'),
         { id: 'way', ic: 'split', label: 'Cut it another way', hint: `Still ${s.n} equal parts`, dis: W.length < 2, why: 'This shape cuts only one way here', run: () => this.another(ctx, i) },
         { id: 'equal', ic: 'check', label: 'Make the parts equal', hint: 'Moves the cut lines to equal places', dis: I.eq, why: 'The parts are already equal', run: () => this.makeEqual(ctx, i) }] };
     },

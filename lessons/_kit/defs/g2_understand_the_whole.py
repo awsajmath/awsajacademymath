@@ -225,14 +225,14 @@ from defs._g2b import S, sup, W, warm, NL, BUN, FB, PWM, MONEY, COL, SH2  # noqa
 
 
 def _all(d):
-    return S([f"Fold a paper strip into {d} equal parts.", f"Colour every part: {d} out of {d}.", "The whole strip is coloured: 1 whole."],
+    return S([f"Fold a paper strip into {d} equal parts.", f"Color every part: {d} out of {d}.", "The whole strip is colored: 1 whole."],
              [f"Draw a bar in {d} equal parts. Shade them all."], f"“{d} {NM[d]} is 1 whole.”", [FB(d, d)])
 
 
 def _more(n, d):
     m = d - n
-    return S([f"Fold a strip into {d} equal parts. Colour {n}.", f"Count the parts still white: {m}.", f"{n} and {m} {NM[d]} make 1 whole."],
-             [f"Draw a bar in {d} parts. Shade {n}. Shade the rest in another colour: {m}."], f"“{n} and {m} make {d}: the whole.”", [FB(d, n), PWM(d, [n, "?"], answer=m)])
+    return S([f"Fold a strip into {d} equal parts. Color {n}.", f"Count the parts still white: {m}.", f"{n} and {m} {NM[d]} make 1 whole."],
+             [f"Draw a bar in {d} parts. Shade {n}. Shade the rest in another color: {m}."], f"“{n} and {m} make {d}: the whole.”", [FB(d, n), PWM(d, [n, "?"], answer=m)])
 
 
 sup(L, {
@@ -240,13 +240,13 @@ sup(L, {
         S(["Cut out the parts. Lay one on top of another.", "They do not match: not equal."], ["Draw the shape. Measure each part with a ruler."], "“Equal parts match exactly.”",
           [FB(3, 0)]),
         S(["Fold a strip into 4 equal parts.", "Count the parts: 4."], ["Draw a bar in 4 parts. Number them 1 to 4."], "“4 equal parts: quarters.”", [FB(4, 1)]),
-        S(["Fold a strip in 2. Colour 1 part.", "1 of 2 equal parts: a half."], ["Draw a bar in 2 parts. Shade 1."], "“2 equal parts are halves. 1 of them is a half.”", [FB(2, 1)]),
+        S(["Fold a strip in 2. Color 1 part.", "1 of 2 equal parts: a half."], ["Draw a bar in 2 parts. Shade 1."], "“2 equal parts are halves. 1 of them is a half.”", [FB(2, 1)]),
     ],
     "ido": [_all(3), _more(1, 4),
             S(["Fold strips into 2, 3 and 4 equal parts. Shade every part of each.", "2 halves, 3 thirds, 4 quarters: every part shaded."],
               ["Draw a bar for each card. Circle the bars that are full."], "“All the parts: 1 whole.”", [FB(2, 2), FB(4, 4), FB(3, 3)])],
     "wedo": [_more(2, 4),
-             S(["Fold a paper circle into 3 parts. Colour 1.", "The rest is 2 parts: 2 thirds."], ["Draw a circle in 3 parts. Shade 1. Count the white parts."], "“1 third and 2 thirds make 1 whole.”",
+             S(["Fold a paper circle into 3 parts. Color 1.", "The rest is 2 parts: 2 thirds."], ["Draw a circle in 3 parts. Shade 1. Count the white parts."], "“1 third and 2 thirds make 1 whole.”",
                [FB(3, 1), PWM(3, [1, "?"], answer=2)]),
              S(["Cut 2 same-size paper squares. Fold each into 4 equal parts a different way.", "Cut out 1 part of each. Lay them on top: the same amount."],
                ["Draw both squares. Shade 1 quarter of each."], "“Same-size wholes, 1 quarter each: the same amount.”", [FB(4, 1, bars=2), SH2(["square"])]),
@@ -255,7 +255,7 @@ sup(L, {
     "youdo": [_all(2), _more(1, 3),
               S(["Fold strips into 2, 3 and 4 equal parts. Shade the parts on each card.", "3 thirds, 2 halves, 4 quarters: every part shaded."],
                 ["Draw a bar for each card. Circle the bars that are full."], "“All the parts: 1 whole.”", [FB(3, 3), FB(2, 2), FB(4, 4)]),
-              S(["Fold a strip in 4. Colour 3. 1 part is white: 1 quarter.", "Fold a strip in 2. Colour 1. 1 part is white: 1 half."],
+              S(["Fold a strip in 4. Color 3. 1 part is white: 1 quarter.", "Fold a strip in 2. Color 1. 1 part is white: 1 half."],
                 ["Draw both bars. Shade the given parts. Count the white parts."], "“Count the parts left to make 1 whole.”", [FB(4, 3), FB(2, 1)]),
               S(["Fold one strip in 4 and one in 3.", "Count the parts: 4 quarters, 3 thirds."], ["Draw both bars. Number the parts."], "“4 quarters is 1 whole. 3 thirds is 1 whole.”",
                 [FB(4, 4), FB(3, 3)]),
@@ -263,7 +263,7 @@ sup(L, {
                 "“1 quarter and 1 third are not the same amount.”", [FB(4, 1), FB(3, 1)]),
               S(["Fold a paper pizza in 3. Put olives on 1 part.", "Count the parts with no olives: 2."], ["Draw a circle in 3 parts. Shade 1. Count the white parts."],
                 "“The whole is 3 thirds. 2 thirds have no olives.”", [FB(3, 1)]),
-              S(["Fold a strip into 4 parts. Colour all 4.", "The whole strip is coloured: 1 whole, not less."], ["Draw a bar in 4 parts. Shade all 4."], "“4 quarters is 1 whole.”",
+              S(["Fold a strip into 4 parts. Color all 4.", "The whole strip is colored: 1 whole, not less."], ["Draw a bar in 4 parts. Shade all 4."], "“4 quarters is 1 whole.”",
                 [FB(4, 4)])],
     "exit": [_all(3), _more(1, 2)],
 })
@@ -368,5 +368,48 @@ set_support_tools(L, {
     "exit": [
         ([{"k": "paperfold", "shape": "strip", "parts": 3, "shade": 3, "line": True}, {"k": "fractionbar", "den": 3, "shaded": 3}], {"k": "fractionbar", "den": 3, "shaded": 3}),
         ([{"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1, "line": True}, {"k": "cube", "towers": [2, 1]}], {"k": "fractionbar", "den": 2, "shaded": 1}),
+    ],
+})
+
+
+# ---------- No-pencil way (handoff/team/NOPENCIL.md, Tim 28 Nov): every problem can also be answered without writing:
+# point, tap, hold up fingers or a card, build, sort, match or say. Generated by rule from each problem, then checked by hand.
+from lessons import set_nopencil  # noqa: E402
+set_nopencil(L, {
+    "warm": [
+        dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[60, 70, 80], answer=70, correct_when='Shows 70 (the number cards): 70', tool={'k': 'bundles', 'tens': 7, 'ones': 0}),
+        dict(mode='hold_up', card='number', prompt='Show the answer to 83 − 35 with your number cards.', choices=[47, 48, 49], answer=48, correct_when='Shows 48 (the number cards): 48', tool={'k': 'bundles', 'tens': 8, 'ones': 3}),
+        dict(mode='tap', card='word', prompt='Point to how much money.', choices=['75 dirhams', '85 dirhams', '95 dirhams'], answer='85 dirhams', correct_when='Points to or taps 85 dirhams: 85 dirhams', tool={'k': 'coins', 'coins': [50, 25, 10]}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many sides on your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 sides (fingers or the 5 card): 5 sides', tool={'k': 'shapes2d', 'shapes': ['pentagon'], 'show': ['sides']}),
+    ],
+    "prereq": [
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: are the parts of the circle equal?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No', tool={'k': 'fractionbar', 'den': 3, 'shaded': 0}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many equal parts on your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4', tool={'k': 'fractionbar', 'den': 4, 'shaded': 1}),
+        dict(mode='hold_up', card='word', prompt='Show the card: half or a?', choices=['half', 'a'], answer='a', correct_when='Shows a: a half', tool={'k': 'fractionbar', 'den': 2, 'shaded': 1}),
+    ],
+    "ido": [
+        dict(mode='tap', card='picture', prompt='Point to the right fraction.', choices=['1 third', '2 thirds', '3 thirds'], answer='3 thirds', correct_when='Points to or taps 3 thirds: 3 thirds = 1 whole', tool={'k': 'fractionbar', 'den': 3, 'shaded': 3}),
+        dict(mode='build', prompt='Use the fraction bars to show more parts to make 1 whole.', correct_when='Builds it: Shade 3 more. 1 quarter and 3 quarters make 1 whole.', tool={'k': 'fractionbar', 'den': 4, 'shaded': 1}),
+        dict(mode='point', prompt='Point to all the ones that are 1 whole.', correct_when='Points to 2 halves, 4 quarters and 3 thirds', tool={'k': 'fractionbar', 'den': 2, 'shaded': 2}),
+    ],
+    "wedo": [
+        dict(mode='build', prompt='Use the fraction bars to show more parts to make 1 whole.', correct_when='Builds it: Shade 2 more. 2 quarters and 2 quarters make 1 whole.', tool={'k': 'fractionbar', 'den': 4, 'shaded': 2}),
+        dict(mode='tap', card='picture', prompt='Point to the right fraction.', choices=['1 third', '2 thirds', '3 thirds'], answer='2 thirds', correct_when='Points to or taps 2 thirds: 2 thirds', tool={'k': 'fractionbar', 'den': 3, 'shaded': 1}),
+        dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='true', correct_when='Shows true: True. Both squares are the same size. Each shows 1 quarter.', tool={'k': 'fractionbar', 'den': 4, 'shaded': 1, 'bars': 2}),
+        dict(mode='tap', card='picture', prompt='Point to the right fraction.', choices=['1 half', '2 halves'], answer='1 half', correct_when='Points to or taps 1 half: 1 half', tool={'k': 'fractionbar', 'den': 2, 'shaded': 1}),
+    ],
+    "youdo": [
+        dict(mode='tap', card='picture', prompt='Point to the right fraction.', choices=['1 half', '2 halves'], answer='2 halves', correct_when='Points to or taps 2 halves: 2 halves = 1 whole', tool={'k': 'fractionbar', 'den': 2, 'shaded': 2}),
+        dict(mode='build', prompt='Use the fraction bars to show more parts to make 1 whole.', correct_when='Builds it: Shade 2 more. 1 third and 2 thirds make 1 whole.', tool={'k': 'fractionbar', 'den': 3, 'shaded': 1}),
+        dict(mode='point', prompt='Point to all the ones that are 1 whole.', correct_when='Points to 3 thirds, 2 halves and 4 quarters', tool={'k': 'fractionbar', 'den': 3, 'shaded': 3}),
+        dict(mode='say', prompt='Tell me your answer.', frame='My answer is ___.', correct_when='Says it (or points while the adult says it): 1 and 1 (1 quarter; 1 half)', tool={'k': 'fractionbar', 'den': 4, 'shaded': 3}),
+        dict(mode='say', prompt='Tell me each answer.', frame='___ and ___.', correct_when='Says them (or holds up the number cards): 4 quarters; 3 thirds', tool={'k': 'fractionbar', 'den': 4, 'shaded': 4}),
+        dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. One is 1 quarter. One is 1 third.', tool={'k': 'fractionbar', 'den': 4, 'shaded': 1}),
+        dict(mode='tap', card='picture', prompt='Point to the right fraction.', choices=['1 third', '2 thirds', '3 thirds'], answer='2 thirds', correct_when='Points to or taps 2 thirds: 2 thirds', tool={'k': 'fractionbar', 'den': 3, 'shaded': 1}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 4 quarters = 1 whole.', tool={'k': 'fractionbar', 'den': 4, 'shaded': 4}),
+    ],
+    "exit": [
+        dict(mode='tap', card='picture', prompt='Point to the right fraction.', choices=['1 third', '2 thirds', '3 thirds'], answer='3 thirds', correct_when='Points to or taps 3 thirds: 3 thirds = 1 whole', tool={'k': 'fractionbar', 'den': 3, 'shaded': 3}),
+        dict(mode='tap', card='picture', prompt='Point to the right fraction.', choices=['1 half', '2 halves'], answer='1 half', correct_when='Points to or taps 1 half: 1 half', tool={'k': 'fractionbar', 'den': 2, 'shaded': 1}),
     ],
 })

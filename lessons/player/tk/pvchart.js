@@ -109,13 +109,14 @@
     summary: ctx => { const s = ctx.s; return { cols: s.cols.map(p => INFO(p)[1]), counts: s.cols.map(p => cnt(s, p)), number: valueTxt(s), mode: s.mode, coloured: Object.values(s.col.c).reduce((a, x) => a + x.filter(Boolean).length, 0) + Object.keys(s.col.d).length + Object.keys(s.col.k).length, ink: s.ink.length }; },
     draw(ctx) {
       const { s, v } = ctx; this.sync(s);
-      const G = geo(s), sel = ctx.sel || {}, selIds = new Set(sel.ids || []);
-      let g = '';
+      // text grows with A− / A+ (tz) up to what the heading and the counters hold; the kit keeps it readable (minFs)
+      const G = geo(s), sel = ctx.sel || {}, selIds = new Set(sel.ids || []), tz = ctx.z || 1;
+      let g = '', mf = 99;
       s.cols.forEach(p => {
-        const [, sh, name, lab, col] = INFO(p), x = G.X(p), c = cnt(s, p), kc = s.col.k[p];
+        const [, sh, name, lab, col] = INFO(p), x = G.X(p), c = cnt(s, p), kc = s.col.k[p], nf = Math.min(26, 22 * tz, (G.cw - 10) / (name.length * 0.54)); mf = Math.min(mf, nf);
         g += `<g class="pv-head" pointer-events="none"><rect class="pv-hbg" x="${x + 3}" y="4" width="${G.cw - 6}" height="80" rx="14" style="fill:${kc || col}"/>` +
-          `<text x="${x + G.cw / 2}" y="34" font-size="34" font-weight="700" text-anchor="middle" dominant-baseline="middle" class="t-ink">${sh}</text>` +
-          `<text x="${x + G.cw / 2}" y="66" font-size="${Math.min(17, (G.cw - 12) / (name.length * 0.52))}" text-anchor="middle" dominant-baseline="middle" class="t-muted">${name}</text></g>`;
+          `<text x="${x + G.cw / 2}" y="32" font-size="${Math.min(40, 34 * tz)}" font-weight="700" text-anchor="middle" dominant-baseline="middle" class="t-ink">${sh}</text>` +
+          `<text x="${x + G.cw / 2}" y="66" font-size="${nf}" text-anchor="middle" dominant-baseline="middle" class="t-muted">${name}</text></g>`;
         g += `<rect class="pv-col${sel.col === p ? ' hi' : ''}" data-col="${p}" x="${x + 3}" y="${G.by}" width="${G.cw - 6}" height="${G.bodyH}" rx="14"${kc ? ` style="fill:${kc};fill-opacity:.18"` : ''}/>`;
         if (s.mode === 'digits') {
           const on = ctx.shown('d' + p), dc = s.col.d[p];
@@ -123,7 +124,7 @@
             `<text x="${x + G.cw / 2}" y="${G.by + G.bodyH / 2 + 4}" font-size="${c > 9 ? 64 : 86}" font-weight="700" text-anchor="middle" dominant-baseline="middle" class="${on ? 't-ink' : 'qtxt'}"${on && dc ? ` style="fill:${dc}"` : ''}>${on ? c : '?'}</text></g>`;
         } else {
           for (let k = 0; k < c; k++) {
-            const [cx, cy] = G.at(p, k), cc = s.col.c[p][k], fs = Math.min(18, (2 * G.r - 8) / (lab.length * 0.58));
+            const [cx, cy] = G.at(p, k), cc = s.col.c[p][k], fs = Math.min(26, 23 * tz, (2 * G.r - 5) / (lab.length * 0.56)); mf = Math.min(mf, fs);
             g += `<g class="pv-ctr${selIds.has(p + '_' + k) ? ' sel' : ''}" data-ctr="${p}_${k}"><circle class="pv-ring" cx="${cx}" cy="${cy}" r="${G.r + 4}"/><circle cx="${cx}" cy="${cy}" r="${G.r}" class="pv-disc" style="fill:${cc || col}"/>` +
               `<circle cx="${cx}" cy="${cy}" r="${G.r - 4}" class="pv-in"/><text x="${cx}" y="${cy + 1}" font-size="${fs}" font-weight="700" text-anchor="middle" dominant-baseline="middle" class="${(cc || col) === '#f2b705' || cc === '#FDD835' ? 'pv-lab dk' : 'pv-lab'}" pointer-events="none">${lab}</text></g>`;
           }
@@ -134,17 +135,20 @@
       });
       if (G.hasPt) { const x = G.X(-1) - G.PT / 2; g += `<circle cx="${x}" cy="${G.by + G.bodyH - 18}" r="9" class="pv-pt"/>` + (s.mode === 'counters' ? `<circle cx="${x}" cy="${G.dy + 62}" r="7" class="pv-pt"/>` : ''); }
       v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="Place value chart">${g}</svg>`;
-      size(ctx, G.W, G.H);
       this.heads(ctx, G);
+      ctx.minFs = mf < 99 ? mf : 0; size(ctx, G.W, G.H);
     },
     heads(ctx, G) {        // + / − on each heading (hidden when a column is too narrow for them: the column bubble has Add / Take)
       const { v, s } = ctx; G = G || geo(s);
-      const px = (v.pic.clientWidth || 800) * G.cw / G.W, steps = px >= 124, key = s.cols.join(',') + ':' + steps;
+      // the coloured headings in the drawing name the columns, so this row has only the steppers (44 px when narrow);
+      // a column too narrow even for those: no row at all (the column bubble has Add / Take)
+      const px = Math.min(ctx.room().w || 9999, v.pic.clientWidth || 800) * G.cw / G.W, steps = px >= 96, tight = px < 124, key = s.cols.join(',') + ':' + steps + tight;
+      const h0 = ctx.headH; ctx.headH = steps ? null : 0; if (h0 !== ctx.headH && ctx.W > 1) requestAnimationFrame(() => size(ctx, ctx.W, ctx.H)); v.head.style.height = (steps ? def.headH : 0) + 'px'; v.head.classList.toggle('tight', steps && tight);
       if (v.head.dataset.cols === key) return; v.head.dataset.cols = key;
-      v.head.innerHTML = s.cols.map(p => {
-        const x = G.X(p), [, sh, name] = INFO(p);
-        return `<div class="wy-colh w1-colh" style="left:${x / G.W * 100}%;width:${G.cw / G.W * 100}%">` + (steps ? `<button type="button" class="wy-step" data-c="${p}" data-d="-1" title="Take away 1 ${one(p, 1)}" aria-label="Take away 1 ${one(p, 1)}">${icon('minus')}</button>` +
-          `<button type="button" class="wy-step" data-c="${p}" data-d="1" title="Add 1 ${one(p, 1)}" aria-label="Add 1 ${one(p, 1)}">${icon('plus')}</button>` : `<span title="${name}">${sh}</span>`) + '</div>';
+      v.head.innerHTML = !steps ? '' : s.cols.map(p => {
+        const x = G.X(p);
+        return `<div class="wy-colh w1-colh" style="left:${x / G.W * 100}%;width:${G.cw / G.W * 100}%"><button type="button" class="wy-step" data-c="${p}" data-d="-1" title="Take away 1 ${one(p, 1)}" aria-label="Take away 1 ${one(p, 1)}">${icon('minus')}</button>` +
+          `<button type="button" class="wy-step" data-c="${p}" data-d="1" title="Add 1 ${one(p, 1)}" aria-label="Add 1 ${one(p, 1)}">${icon('plus')}</button></div>`;
       }).join('');
     },
     step(ctx, p, d) {
@@ -198,7 +202,7 @@
       return { title: `1 ${one(p, 1)}`, acts: [
         { id: 'up', ic: 'make', label: `Exchange 10 for 1 ${p + 1 <= 6 ? one(p + 1, 1) : ''}`.trim(), hint: L ? `Or drag it to the ${L}` : 'No bigger place', pri: cnt(s, p) >= 10, dis: !this.canUp(s, p), why: this.why(s, 'up', p), run: () => this.up(ctx, p, [k]) },
         { id: 'down', ic: 'brk', label: p - 1 >= -3 ? `Break into 10 ${one(p - 1, 2)}` : 'Break into 10', hint: R ? `Or drag it to the ${R}` : 'No smaller place', pri: cnt(s, p) < 10, dis: !this.canDown(s, p), why: this.why(s, 'down', p), run: () => this.down(ctx, p, k) },
-        { id: 'col', ic: 'palette', label: 'Colour', hint: `Colour this ${one(p, 1)} to show a group`, colour: { get: () => s.col.c[p][ref.k] || null, set: x => { s.col.c[p][ref.k] = x; } } },
+        { id: 'col', ic: 'palette', label: 'Color', hint: `Color this ${one(p, 1)} to show a group`, colour: { get: () => s.col.c[p][ref.k] || null, set: x => { s.col.c[p][ref.k] = x; } } },
         { id: 'take', ic: 'minus', label: 'Take it away', hint: 'Or drag it out of the chart', run: () => this.take(ctx, p, [k]) }] };
     },
     colActs(ctx, p) {
@@ -208,7 +212,7 @@
         { id: 'add', ic: 'plus', label: `Add 1 ${one(p, 1)}`, hint: `Or tap + above ${name}`, pri: true, dis: cnt(s, p) >= MAX, why: `That column is full (${MAX})`, run: () => this.step(ctx, p, 1) },
         { id: 'sub', ic: 'minus', label: `Take 1 ${one(p, 1)}`, hint: `Or tap − above ${name}`, dis: !cnt(s, p), why: `There are no ${one(p, 2)} to take away`, run: () => this.step(ctx, p, -1) },
         { id: 'dig', ic: on ? 'eyeoff' : 'eye', label: on ? 'Hide this digit' : 'Show this digit', hint: on ? 'It shows ? until you tap it' : 'Or tap the ? under the column', run: () => { s.rev['d' + p] = !on; if (on) s.all = false; } },
-        { id: 'col', ic: 'palette', label: 'Colour this column', hint: `Every ${one(p, 1)} in this column`, colour: { get: () => s.col.k[p] || null, set: x => { if (x) s.col.k[p] = x; else delete s.col.k[p]; s.col.c[p] = (s.col.c[p] || []).map(() => x); } } }] };
+        { id: 'col', ic: 'palette', label: 'Color this column', hint: `Every ${one(p, 1)} in this column`, colour: { get: () => s.col.k[p] || null, set: x => { if (x) s.col.k[p] = x; else delete s.col.k[p]; s.col.c[p] = (s.col.c[p] || []).map(() => x); } } }] };
     },
     digActs(ctx, p) {
       const s = ctx.s; if (!s.cols.includes(p)) return null; ctx.sel = { col: p };
@@ -216,13 +220,13 @@
       return { title: `${name} digit`, acts: [
         { id: 'chg', ic: 'pencil', label: 'Change the digit', hint: 'Pick 0 to 9', pri: true, close: true, run: () => { setTimeout(() => { const el = ctx.v.box.querySelector(`[data-dg="${p}"]`); if (el) this.pickDigit(ctx, el, p); }, 0); return false; } },
         { id: 'dig', ic: 'eyeoff', label: 'Hide this digit (?)', hint: 'Tap the ? to show it again', run: () => { s.rev['d' + p] = false; s.all = false; } },
-        { id: 'col', ic: 'palette', label: 'Colour', hint: 'Colour the digit card', colour: { get: () => s.col.d[p] || null, set: x => { if (x) s.col.d[p] = x; else delete s.col.d[p]; } } }] };
+        { id: 'col', ic: 'palette', label: 'Color', hint: 'Color the digit card', colour: { get: () => s.col.d[p] || null, set: x => { if (x) s.col.d[p] = x; else delete s.col.d[p]; } } }] };
     },
     groupActs(ctx, p, ref) {
       const s = ctx.s; if (ref.gone || !ref.ids.length) return null;
       ctx.sel = { ids: ref.ids.map(k => p + '_' + k) }; const n = ref.ids.length;
       return { title: `${n} ${one(p, n)} circled`, acts: [
-        { id: 'col', ic: 'palette', label: 'Colour them', hint: 'Show this group in one colour', pri: true, colour: { get: () => s.col.c[p][ref.ids[0]] || null, set: x => { ref.ids.forEach(i => { s.col.c[p][i] = x; }); } } },
+        { id: 'col', ic: 'palette', label: 'Color them', hint: 'Show this group in one color', pri: true, colour: { get: () => s.col.c[p][ref.ids[0]] || null, set: x => { ref.ids.forEach(i => { s.col.c[p][i] = x; }); } } },
         { id: 'up', ic: 'make', label: 'Exchange 10 for 1', hint: `Circle 10 ${one(p, 2)} to exchange`, dis: true, why: `Circle 10 ${one(p, 2)} to exchange them` },
         { id: 'take', ic: 'minus', label: 'Take them away', hint: 'Takes away the circled counters', close: true, run: () => { this.take(ctx, p, ref.ids); ref.gone = true; } }] };
     },

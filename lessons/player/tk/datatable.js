@@ -88,8 +88,8 @@
         on ? { id: 'hide', ic: 'eyeoff', label: 'Hide it', hint: 'It shows ? until tapped', dis: v0 === '', why: 'The cell is empty', run: () => { if (v0 !== '?' && !s.hid.includes(id)) s.hid.push(id); s.rev['c' + id] = false; s.all = false; } }
           : { id: 'show', ic: 'eye', label: 'Show it', hint: 'Or tap the ?', pri: true, run: () => { s.rev['c' + id] = true; } },
         { id: 'cmp', ic: 'tap', label: s.pick ? 'Compare with this one' : 'Compare with another cell', hint: 'How many more? shows at the top', pri: on && !!s.pick, dis: !num0, why: 'Pick a cell with a number', run: () => this.compareWith(ctx, r, c) },
-        W3.colAct(() => s.col['c' + id] || null, col => this.setCol(ctx, 'c' + id, col), 'Colour this cell'),
-        W3.colAct(() => s.col['r' + r] || null, col => this.setCol(ctx, 'r' + r, col), 'Colour the row: ' + s.rows[r], 'Colour the row')].map((a, i) => i === 3 ? Object.assign(a, { id: 'rowcol' }) : a) };
+        W3.colAct(() => s.col['c' + id] || null, col => this.setCol(ctx, 'c' + id, col), 'Color this cell'),
+        W3.colAct(() => s.col['r' + r] || null, col => this.setCol(ctx, 'r' + r, col), 'Color the row: ' + s.rows[r], 'Color the row')].map((a, i) => i === 3 ? Object.assign(a, { id: 'rowcol' }) : a) };
     },
     tap(ctx, el, at) {
       TK.closePops();
@@ -106,7 +106,7 @@
     ],
     tips: ['Ask a question first ("How many more girls than boys swim?"), then compare the 2 cells: the answer is at the top.',
       'Hide a number (tap the cell) to turn the table into a missing-number problem.',
-      'Colour a row or a cell to point at it while you talk.'],
+      'Color a row or a cell to point at it while you talk.'],
     coach: [{ at: ctx => { const p = def.cellC(ctx, 0, 0); return p && { left: p[0] - 50, top: p[1] - 30, right: p[0] + 50, bottom: p[1] + 30, width: 100, height: 60 }; }, say: 'Tap a cell to see what you can do.', side: 'right' }, HELPBTN],
     cmp,
   };

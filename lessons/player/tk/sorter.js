@@ -31,7 +31,7 @@
     init(cfg) {
       const rule = RULES[cfg.sort] ? cfg.sort : (!Array.isArray(cfg.groups) || !cfg.groups.length ? 'ones' : null);
       const groups = Array.isArray(cfg.groups) && cfg.groups.length ? cfg.groups.slice(0, 4).map(String) : RULES[rule][0].slice();
-      const items = (Array.isArray(cfg.items) && cfg.items.length ? cfg.items : [15, 20, 35, 40, 52, 65, 70, 83]).slice(0, 16).map(String);
+      const items = (Array.isArray(cfg.items) && cfg.items.length ? cfg.items : [15, 20, 35, 40, 52, 65, 70, 83]).slice(0, 16).map(x => String(x).replace(/\bcuboid\b/gi, 'rectangular prism'));
       return { items, groups, rule, answers: Array.isArray(cfg.answers) ? cfg.answers : null, where: items.map(() => -1), rev: { n: true } };
     },
     read(ctx) {
@@ -68,14 +68,14 @@
       const dests = s.groups.map((g, k) => k).filter(k => k !== w).map(k => ({ id: 'to' + k, ic: 'next', label: 'Move to ' + s.groups[k], hint: 'Or drag the card into the box', close: true, run: () => this.move(ctx, i, k) }));
       if (w >= 0) dests.unshift({ id: 'pile', ic: 'back', label: 'Back to the pile', hint: 'Or drag it to the top', close: true, run: () => this.move(ctx, i, -1) });
       const acts = dests.slice(0, 3); if (acts[0]) acts[0].pri = true;
-      return { title: 'Card: ' + s.items[i], acts: acts.concat([W2.colAct(() => s.col['i' + i] || null, c => this.setCol(ctx, 'i' + i, c), 'Colour this card')]) };
+      return { title: 'Card: ' + s.items[i], acts: acts.concat([W2.colAct(() => s.col['i' + i] || null, c => this.setCol(ctx, 'i' + i, c), 'Color this card')]) };
     },
     boxActs(ctx, k) {
       const s = ctx.s, n = s.where.filter(x => x === k).length; ctx.sel = { box: k };
       return { title: s.groups[k] + ': ' + W2.plural(n, 'card'), acts: [
         { id: 'count', ic: 'check', label: 'Count them', hint: 'How many cards in this box', pri: true, run: () => { ctx.toast(`${s.groups[k]}: ${W2.plural(n, 'card')}`); return false; } },
         { id: 'empty', ic: 'back', label: 'Empty it', hint: 'Its cards go back to the pile', dis: !n, why: 'This box is empty', run: () => { s.where = s.where.map(x => x === k ? -1 : x); s.rev.ok = false; } },
-        W2.colAct(() => s.col['b' + k] || null, c => this.setCol(ctx, 'b' + k, c), 'Colour this box')] };
+        W2.colAct(() => s.col['b' + k] || null, c => this.setCol(ctx, 'b' + k, c), 'Color this box')] };
     },
     tap(ctx, el, at) {
       TK.closePops();
@@ -105,7 +105,7 @@
     tips: ['Ask "Why does it go there?" before each card goes in a box: the sorting rule in words.',
       'Show the ? at the top to mark each card right or not (when the problem has a rule).',
       'Show answer sorts every card; hide it to put them back.',
-      'Colour a box and its cards to talk about one group.'],
+      'Color a box and its cards to talk about one group.'],
     coach: [
       { at: ctx => { const p = def.cardC(ctx, 0); return p && { left: p[0] - 48, top: p[1] - 32, right: p[0] + 48, bottom: p[1] + 32, width: 96, height: 64 }; }, say: 'Drag a card into a box.', side: 'below' },
       { at: ctx => { const p = def.boxC(ctx, 0); return p && { left: p[0] - 60, top: p[1] - 28, right: p[0] + 60, bottom: p[1] + 28, width: 120, height: 56 }; }, say: 'Tap a box name to see what you can do.', side: 'right' },

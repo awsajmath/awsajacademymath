@@ -75,14 +75,14 @@
         { id: 'hide', ic: 'eyeoff', label: 'Hide it', hint: 'It shows ? again', pri: q, dis: !q, why: 'This number is given', run: () => { s.rev[key] = false; s.all = false; } },
         { id: 'next', ic: 'next', label: 'Next ▶', hint: 'Show the next ? box', pri: !q, run: () => { const j = C.findIndex((cc, k) => (cc.oq && !ctx.shown('o' + k)) || (cc.iq && !ctx.shown('i' + k))); if (j < 0) { ctx.toast('Every box is shown'); return false; } if (C[j].iq && !ctx.shown('i' + j)) s.rev['i' + j] = true; else s.rev['o' + j] = true; } },
         { id: 'add', ic: 'plus', label: 'Add a column', hint: 'The next In number', dis: s.ins.length >= 10, why: 'Up to 10 columns', run: () => this.addCol(ctx) },
-        W2.colAct(() => s.col['c' + i] || null, cc => this.setCol(ctx, 'c' + i, cc), 'Colour this column')] };
+        W2.colAct(() => s.col['c' + i] || null, cc => this.setCol(ctx, 'c' + i, cc), 'Color this column')] };
     },
     ruleActs(ctx) {
       const s = ctx.s, on = ctx.shown('rule'); ctx.sel = { rule: true };
       return { title: on ? 'Rule: ' + ruleTxt(s) : 'The rule', acts: [
         { id: 'show', ic: on ? 'eyeoff' : 'eye', label: on ? 'Hide the rule' : 'Show the rule', hint: on ? 'Find the rule from the numbers' : 'Check your rule', pri: !on, run: () => { s.rev.rule = !on; if (on) s.all = false; } },
         { id: 'next', ic: 'next', label: 'Next ▶', hint: 'Or drag an In number into the rule', pri: on, run: () => { def.next(ctx); return false; } },
-        W2.colAct(() => s.col.rule || null, c => this.setCol(ctx, 'rule', c), 'Colour the rule')] };
+        W2.colAct(() => s.col.rule || null, c => this.setCol(ctx, 'rule', c), 'Color the rule')] };
     },
     tap(ctx, el, at) {
       TK.closePops(); const s = ctx.s;

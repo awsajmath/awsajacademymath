@@ -46,7 +46,7 @@ OUT = os.path.join(RT.SITE, 'tests')
 PER_LESSON_2 = {'K': 4, 'G1': 6, 'G2': 6, 'G3': 8, 'G4': 8, 'G5': 8}   # 2 items per lesson when the track has this many or fewer
 PAGE_CAP = {'K': 5, 'G1': 5, 'G2': 5, 'G3': 4, 'G4': 4, 'G5': 4}   # K-G2 keep the big type (never shrink): a 16+ lesson unit runs to 5
 DESIGN_PAGES = {'K': 3, 'G1': 3, 'G2': 3, 'G3': 3, 'G4': 3, 'G5': 3}
-TRACK_COLOR = {'intervention': '#b5473a', 'priority': '#c98a12', 'standard': '#1f5fa8'}
+TRACK_COLOR = {'essential': '#b5473a', 'priority': '#c98a12', 'standard': '#1f5fa8'}
 
 CSS3 = """
 .qh > .ccss { float: right; font: 700 8.5pt Andika, sans-serif; color: #3d4752; background: #eef2f7; border: 0.8px solid #9aa6b2;
@@ -306,7 +306,7 @@ def plan(uid):
 def stub(uid):
     by, tw, _ = T.lessons_by_track(uid)
     seen, ls = set(), []
-    for tr in ('standard', 'priority', 'intervention'):
+    for tr in ('standard', 'priority', 'essential'):
         for l in by[tr]:
             if T.norm(l.title) not in seen: seen.add(T.norm(l.title)); ls.append(l)
     p = os.path.join(BANKS, uid.replace('.', '_') + '.py')

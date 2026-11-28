@@ -31,7 +31,7 @@ Read this whole document before building anything. **Build step 0 first and stop
 
 **In the repo (GitHub):**
 - **Full spec and Tim's decisions:** https://github.com/timjmills/awsajacademymath/blob/drafts-w09/lessons/_kit/handoff/streams/HANDOFF_STREAMS.md. Read the whole file, especially the end sections "Tim's additions" and "Tim's answers to the assumptions".
-- **Live site** (for real screenshots): https://timjmills.github.io/awsajacademymath/
+- **Live site** (for real screenshots): https://awsaj-math.tjm-my-worker.workers.dev/
   - Open any lesson.
   - The new player layout "A+" is the default.
 

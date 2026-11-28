@@ -23,7 +23,8 @@ L = dict(
     id="G4_Kilograms_and_kilometres", warm_h=30, check_h=46,
     tools=["convert", "pvchart", "scale", "barmodel"],
     grade="Grade 4",
-    title="Kilograms and kilometres",
+    title="Kilograms and kilometers",
+    slug="g4-kilograms-and-kilometres",  # old title "Kilograms and kilometres" (UK spelling): the slug keeps the live URL
     ican="I can convert kilograms and grams, and kilometers and meters. Kilo means 1,000.",
     ccss="4.MD.A.1",
     wrm="WRM Year 5 · Summer Block 5 · Step 1",

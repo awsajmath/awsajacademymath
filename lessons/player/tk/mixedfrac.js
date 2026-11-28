@@ -78,7 +78,7 @@
         { id: 'shade', ic: s.on[i] ? 'minus' : 'plus', label: s.on[i] ? 'Unshade this part' : 'Shade this part', hint: 'Or drag across the parts', pri: true, run: () => { s.on[i] = !s.on[i]; } },
         { id: 'fill', ic: 'plus', label: 'Fill this whole', hint: 'Every part of it shaded', dis: full, why: 'It is full', run: () => { for (let j = lo; j < hi; j++) s.on[j] = true; } },
         { id: 'empty', ic: 'minus', label: 'Empty this whole', hint: 'No part of it shaded', dis: none, why: 'It is empty', run: () => { for (let j = lo; j < hi; j++) s.on[j] = false; } },
-        W3.colAct(() => s.col['w' + k] || null, c => this.setCol(ctx, 'w' + k, c), 'Colour this whole')] };
+        W3.colAct(() => s.col['w' + k] || null, c => this.setCol(ctx, 'w' + k, c), 'Color this whole')] };
     },
     tap(ctx, el, at) {
       TK.closePops();

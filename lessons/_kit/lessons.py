@@ -491,15 +491,29 @@ def _np_pics(e):
     """the PK picture (defs/_pk_a.pkpic, assets/pictures) for each picture choice, match item and sort item that has one:
     e["pics"] = {name: svg}. The board's tap cards and cards.pdf draw them; names with no picture show as words."""
     names = []
-    if e.get('card') == 'picture': names += [str(x) for x in e.get('choices') or []]
+    if e.get('card') in ('picture', 'word'): names += [str(x) for x in e.get('choices') or []]
     for x, y in e.get('pairs') or []: names += [str(x), str(y)]
     for items in (e.get('groups') or {}).values(): names += [str(x) for x in items]
+    pics = {}
+    if e.get('card') in ('word', 'picture'):           # G2: clocks, fraction bars, coins, tick / cross (nopencil_pics.py)
+        import nopencil_pics as _npp
+        for w in [str(x) for x in e.get('choices') or []]:
+            svg = _npp.pic(w)
+            if svg: pics[w] = svg
+        names = [w for w in names if w not in pics]
     try:
         from defs._pk_a import pkpic
     except Exception:
+        if pics: e['pics'] = pics
         return e
-    pics = {}
+    if e.get('card') == 'word':                       # Tim (K-G2): word cards get a small picture beside the word
+        import wordpics
+        for w in names:
+            if w in pics: continue
+            p = wordpics.wordpic(w)
+            if p: pics[w] = f'<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">{p}</svg>'
     for w in names:
+        if w in pics or not str(w).strip(): continue
         for k in (w.split()[-1], w.split()[-1].rstrip('s'), w.replace(' ', '')):
             try:
                 svg = pkpic(k, 50, 50, 84)

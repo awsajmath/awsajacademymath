@@ -89,7 +89,7 @@
         { id: 'fill', ic: 'plus', label: 'Fill it', hint: 'Or drag the water to the top', pri: s.lv[i] < full, dis: s.lv[i] >= full, why: 'It is full', run: () => { s.lv[i] = full; } },
         { id: 'half', ic: 'tap', label: 'Fill it half way', hint: 'Or drag the water to the middle', run: () => this.setLv(ctx, i, 0.5) },
         { id: 'empty', ic: 'minus', label: 'Empty it', hint: 'Or drag the water to the bottom', dis: s.lv[i] <= 0, why: 'It is empty', run: () => { s.lv[i] = 0; } },
-        W3.colAct(() => s.col['w' + i] || null, c => this.setCol(ctx, 'w' + i, c), 'Colour the water')] };
+        W3.colAct(() => s.col['w' + i] || null, c => this.setCol(ctx, 'w' + i, c), 'Color the water')] };
     },
     markActs(ctx, k) {
       const s = ctx.s, val = k * sub(s); ctx.sel = { mark: k };

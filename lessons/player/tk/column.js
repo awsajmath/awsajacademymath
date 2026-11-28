@@ -201,7 +201,7 @@
       if (s.mode === 'steps') acts.push({ id: 'step', ic: 'next', label: it.s === s.k ? 'This step' : 'Go to the step that wrote it', hint: 'Or Next / Back at the top', pri: true, dis: it.s === s.k, why: 'This digit was written in this step', run: () => { s.k = it.s; } });
       acts.push(hid ? { id: 'show', ic: 'eye', label: 'Show this digit', hint: 'It was hidden with ?', pri: s.mode !== 'steps', run: () => { delete s.hid[i]; } }
         : { id: 'hide', ic: 'eyeoff', label: 'Hide this digit (?)', hint: 'Ask: what goes here?', run: () => { s.hid[i] = true; s.all = false; } });
-      acts.push({ id: 'col', ic: 'palette', label: 'Colour', hint: 'Colour this digit', colour: { get: () => s.col['i' + i] || null, set: x => def.setCol(ctx, 'i' + i, x) } });
+      acts.push({ id: 'col', ic: 'palette', label: 'Color', hint: 'Color this digit', colour: { get: () => s.col['i' + i] || null, set: x => def.setCol(ctx, 'i' + i, x) } });
       if (s.mode === 'steps') acts.push({ id: 'next', ic: 'fwd', label: 'Next step', hint: 'Or swipe the picture left', dis: s.k >= m.steps.length - 1, why: 'This is the last step', run: () => { s.k++; } });
       return { title: `Digit ${it.t}`, acts };
     },
@@ -209,7 +209,7 @@
       const s = ctx.s, m = model(ctx); if (!m) return null; const p = PV[m.pv[c]]; ctx.sel = null;
       return { title: `${p[0]}: ${p[1]}`, acts: [
         { id: 'say', ic: 'tap', label: s.hdr === c ? 'Hide what it means' : 'Say what it means', hint: `${p[0]} means ${p[1]}`, pri: true, run: () => { s.hdr = s.hdr === c ? null : c; } },
-        { id: 'col', ic: 'palette', label: 'Colour this column', hint: 'Link it to the same place in bundles', colour: { get: () => s.col['c' + c] || null, set: x => def.setCol(ctx, 'c' + c, x) } }] };
+        { id: 'col', ic: 'palette', label: 'Color this column', hint: 'Link it to the same place in bundles', colour: { get: () => s.col['c' + c] || null, set: x => def.setCol(ctx, 'c' + c, x) } }] };
     },
     tap(ctx, el, at) {
       TK.closePops();
@@ -243,14 +243,14 @@
     help: [
       { demo: 'tap', say: 'Tap Next step to see the next move and what it means.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-cm="next"]') || elC(ctx, '[data-mode="steps"]')] }) },
       { demo: 'drag', say: 'Or swipe the picture left for the next step, right to go back.', show: ctx => { const r = TK.util.elR(ctx, '.wy-svg svg'); return { pts: r ? [[r.right - 40, r.top + r.height / 2], [r.left + r.width / 2, r.top + r.height / 2], [r.left + 40, r.top + r.height / 2]] : [null] }; } },
-      { demo: 'tap', say: 'Tap a digit to hide it, colour it, or see the step that wrote it.', show: ctx => ({ tap: true, pts: [def.itC(ctx, it => it.k === 'given') || elC(ctx, '.wy-svg svg')] }) },
+      { demo: 'tap', say: 'Tap a digit to hide it, color it, or see the step that wrote it.', show: ctx => ({ tap: true, pts: [def.itC(ctx, it => it.k === 'given') || elC(ctx, '.wy-svg svg')] }) },
       { demo: 'tap', say: 'Tap a heading (H, T, O) to hear what the place means.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-h]') || elC(ctx, '.wy-svg svg')] }) },
       { demo: 'field', say: 'Write it myself: tap a square, then a digit. Check marks your work.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-mode="manual"]')] }) },
     ],
     tips: ['Step by step reads the school words (regroup, exchange, DMSB); pause on a step and ask what comes next.',
       'Hide a digit (tap it) to make a "what goes here?" question from any step.',
       'Write it myself turns the same problem into practice with Check (red squares to fix).',
-      'Colour a place column to link it to the same column in bundles or the place value chart.'],
+      'Color a place column to link it to the same column in bundles or the place value chart.'],
     coach: [
       { at: ctx => TK.util.elR(ctx, '[data-cm="next"]'), say: 'Tap Next step to work the problem one step at a time.', side: 'below' },
       { at: ctx => { const r = TK.util.elR(ctx, '.wy-svg svg'); return r && r.width ? r : null; }, say: 'Tap a digit or a heading to see what you can do.', side: 'right' },

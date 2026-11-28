@@ -59,7 +59,7 @@
         { id: 'build', ic: 'split', label: 'Build as an array', hint: `${p[0]} rows of ${p[1]}`, pri: true, dis: s.rows === p[0], why: 'The array shows it now', run: () => { s.rows = p[0]; } },
         { id: 'turn', ic: 'reset', label: 'Turn it', hint: `${p[1]} rows of ${p[0]}`, dis: p[0] === p[1] || p[1] > 60, why: p[0] === p[1] ? 'A square looks the same' : 'Too many rows', run: () => { s.rows = s.rows === p[1] ? p[0] : p[1]; } },
         { id: 'hide', ic: 'eyeoff', label: 'Hide it', hint: 'It shows ? × ? again', run: () => { s.rev['p' + i] = false; s.all = false; } },
-        W2.colAct(() => s.col['p' + i] || null, c => this.setCol(ctx, 'p' + i, c), 'Colour this pair')] };
+        W2.colAct(() => s.col['p' + i] || null, c => this.setCol(ctx, 'p' + i, c), 'Color this pair')] };
     },
     arrActs(ctx) {
       const s = ctx.s; ctx.sel = { arr: true };
@@ -67,7 +67,7 @@
         { id: 'more', ic: 'plus', label: '1 more row', hint: 'Or drag the corner down', pri: true, dis: s.rows >= Math.min(60, s.n), why: 'Every dot has its own row', run: () => this.setRows(ctx, s.rows + 1) },
         { id: 'less', ic: 'minus', label: '1 less row', hint: 'Or drag the corner up', dis: s.rows <= 1, why: 'One row is the least', run: () => this.setRows(ctx, s.rows - 1) },
         { id: 'turn', ic: 'reset', label: 'Turn it', hint: 'Rows become columns', dis: s.n % s.rows !== 0 || s.n / s.rows > 60, why: 'Only equal rows turn', run: () => { s.rows = s.n / s.rows; } },
-        W2.colAct(() => s.col.a || null, c => this.setCol(ctx, 'a', c), 'Colour the array')] };
+        W2.colAct(() => s.col.a || null, c => this.setCol(ctx, 'a', c), 'Color the array')] };
     },
     tap(ctx, el, at) {
       TK.closePops(); const s = ctx.s;

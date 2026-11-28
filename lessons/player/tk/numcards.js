@@ -54,7 +54,7 @@
       return { title: c.down ? 'A card, face down' : 'Card ' + c.v, acts: [
         { id: 'turn', ic: c.down ? 'eye' : 'eyeoff', label: 'Turn it over', hint: c.down ? 'See its number' : 'Hide its number', pri: c.down, run: () => { c.down = !c.down; } },
         { id: 'swap', ic: 'next', label: 'Swap with the next card', hint: 'Or drag it to a new place', dis: i >= s.c.length - 1, why: 'It is the last card', run: () => { [s.c[i], s.c[i + 1]] = [s.c[i + 1], s.c[i]]; s.rev.ok = false; ctx.sel = { card: i + 1 }; } },
-        W3.colAct(() => s.col['v' + c.v] || null, col => this.setCol(ctx, 'v' + c.v, col), 'Colour this card')] };
+        W3.colAct(() => s.col['v' + c.v] || null, col => this.setCol(ctx, 'v' + c.v, col), 'Color this card')] };
     },
     tap(ctx, el, at) {
       TK.closePops();

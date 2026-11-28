@@ -15,7 +15,7 @@ Which lessons: every def with L['enrichment'] (True, or the reason as text), e.g
 not in the K-5 CCSS). To move another lesson later: put L['enrichment'] = "why" in its def, add a review lesson for its
 grade to REVIEW below if its slots should be filled, run this script, re-render the lesson (render_site.py) and
 publish. What the script does (same conventions as patch_site_decimals.py):
-  PACING      the step leaves every track (standard, priority, intervention) of its grade; each freed slot gets the
+  PACING      the step leaves every track (standard, priority, essential) of its grade; each freed slot gets the
               next lesson in REVIEW[grade] (a grade-level CCSS review lesson, marked rv; tag x = MARK). Support pills
               with the title go too. Same edits to handoff/scripts/pacing.json; schedule.json rebuilt.
   CURRICULUM  the step leaves the Units tab (core units and support lists).
@@ -28,7 +28,7 @@ import base64, copy, gzip, json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-TRACKS = ('standard', 'priority', 'intervention')
+TRACKS = ('standard', 'priority', 'essential')   # Essential pacing; the old key 'intervention' is still read
 MARK = 'enr27'
 BASE_REV = '48b50235'           # drafts-w09 before the off-grade move (27 Nov)
 # restored and adapted lessons whose title named above-grade content: (grade, old site title) -> new title. Applied to
@@ -41,6 +41,35 @@ RETITLE = {
     ('G3', 'Subtract two 4-digit numbers - one exchange'): 'Subtract two 3-digit numbers - one exchange',
     ('G3', 'Subtract two 4-digit numbers - more than one exchange'): 'Subtract two 3-digit numbers - more than one exchange',
 }
+# US spelling (teacher review, 28 Nov): built lessons titled "Recognise ..." show "Recognize ..." on the site too. norm()
+# reads recognize = recognise, so these also match the UK-spelled pacing steps; the lessons keep their old slugs.
+# Applied by --rebuild like the entries above, and once to the site as it is by --us-titles.
+US_TITLES = {
+    'PK': ['Recognise and name 3-D shapes'],
+    'K': ['Recognise a half of a quantity', 'Recognise a half of an object or a shape', 'Recognise a quarter of a quantity',
+          'Recognise a quarter of an object or a shape', 'Recognise and name 2D shapes', 'Recognise and name 3D shapes',
+          'Recognise coins (dirhams)', 'Recognise equal groups', 'Recognise notes (QR riyals)', 'Recognise numbers as words'],
+    'G1': ['Recognise 2D and 3D shapes', 'Recognise a half', 'Recognise a quarter', 'Recognise a third', 'Recognise equal groups',
+           'Recognise the equivalence of a half and two quarters', 'Recognise tens and ones', 'Recognise three quarters'],
+    'G2': ['Recognise and describe 2D shapes', 'Recognise and describe 3D shapes'],
+    'G4': ['Recognise equivalent fractions'],
+}
+for _g, _ts in US_TITLES.items():
+    for _t in _ts: RETITLE.setdefault((_g, _t), _t.replace('Recognise', 'Recognize'))
+# US spelling of metric units (curriculum lead, 28 Nov: US spelling everywhere): metre, centimetre, millimetre, kilometre,
+# litre, millilitre (and plurals) -> meter, centimeter, millimeter, kilometer, liter, milliliter in every site title, of
+# any grade or lesson: calendar steps, support pills, Units tab and support lists, CCSS map, Enrichment list (title and
+# reason), READY titles, end-of-block paper notes. A spelling change only: norm() (and the site JS) read meter = metre and
+# liter = litre, so every link still matches; the lessons keep their old slugs. White Rose resource names (RESOURCES) and
+# White Rose step references are not titles and keep their spelling. Applied by retitle() (so --rebuild too) and --us-titles.
+US_METRIC = re.compile(r'\b(centi|milli|kilo|Centi|Milli|Kilo|)(metre|litre|Metre|Litre)(s?)\b')
+
+
+def us_metric(t):
+    """'Equivalent lengths (kilometres and metres)' -> 'Equivalent lengths (kilometers and meters)'."""
+    return US_METRIC.sub(lambda m: m.group(1) + m.group(2)[:-2] + 'er' + m.group(3), t) if t else t
+
+
 GRADE_ID = {'PK4': 'PK', 'Kindergarten': 'K', 'Grade 1': 'G1', 'Grade 2': 'G2', 'Grade 3': 'G3', 'Grade 4': 'G4', 'Grade 5': 'G5'}
 
 
@@ -48,7 +77,8 @@ def norm(t):
     """titles as the site writes them: case, punctuation, US/UK spelling (recognize = recognise, meter = metre)."""
     t = re.sub(r'[^a-z0-9]+', ' ', (t or '').lower()).strip()
     t = re.sub(r'([a-z])iz(e|es|ed|ing)\b', r'\1is\2', t)
-    return re.sub(r'\b(centi|milli|kilo|)meters?\b', lambda m: m.group(1) + 'metre' + ('s' if m.group(0).endswith('s') else ''), t)
+    t = re.sub(r'\b(centi|milli|kilo|)meter(s?)\b', r'\1metre\2', t)
+    return re.sub(r'\b(milli|)liter(s?)\b', r'\1litre\2', t)
 
 
 GORD = {'PK': -1, 'K': 0, 'G1': 1, 'G2': 2, 'G3': 3, 'G4': 4, 'G5': 5}
@@ -104,7 +134,7 @@ RENAME = {
     ('G3', 1): 'Place value (skip the numbers to 10,000, round to 1,000 and Roman numeral questions)',
     ('G3', 2): 'Addition and subtraction (skip the 4-digit questions: Grade 4)',
     ('G3', 5): 'Multiplication and division B (skip the 2- and 3-digit by 1-digit and remainder questions: Grade 4)',
-    ('G3', 6): 'Length and perimeter (skip the kilometre questions: Grade 4)',
+    ('G3', 6): 'Length and perimeter (skip the kilometer questions: Grade 4)',
     ('G3', 7): 'Fractions (skip the mixed number and add/subtract fractions questions: Grade 4)',
     ('G3', 12): 'Shape (skip the angle and symmetry questions: Grade 4)',
     ('G3', 13): 'Statistics (skip the line graph questions)',
@@ -232,7 +262,7 @@ def patch_pacing(P, EN):
             used = {norm(s.get('n')) for w in W for s in w['t'].get(tr, {}).get('st', []) if s.get('x') == MARK}
             q = [s for s in full if norm(s['n']) not in used]
             for w in W:
-                T = w['t'].get(tr)
+                T = (w['t'].get(tr) or w['t'].get({'essential': 'intervention'}.get(tr, tr)))
                 if not T: continue
                 wn = int(w['wk'][1:])
                 here = {norm(s.get('n')) for s in T.get('st', [])}
@@ -300,30 +330,74 @@ def patch_assess(D):
     return log
 
 
-def retitle(P=None, C=None):
-    """RETITLE on pacing data P (site PACING or pacing.json) and / or CURRICULUM C. Returns the log."""
-    R = {(g, norm(o)): n for (g, o), n in RETITLE.items()}
+def retitle(P=None, C=None, table=None):
+    """RETITLE (or table) and US_METRIC on pacing data P (site PACING or pacing.json) and / or CURRICULUM C. Returns the log."""
+    R = {(g, norm(o)): n for (g, o), n in (RETITLE if table is None else table).items()}
     log = []
     for g in (P or {}).get('grades', {}):
         for w in P['grades'][g]['weeks']:
             for tr in TRACKS:
-                T = w['t'].get(tr) or {}
+                T = (w['t'].get(tr) or w['t'].get({'essential': 'intervention'}.get(tr, tr))) or {}
                 for s in T.get('st', []):
-                    n = R.get((s.get('g') or g, norm(s.get('n'))))
+                    n = us_metric(R.get((s.get('g') or g, norm(s.get('n')))) or s.get('n'))
                     if n and s['n'] != n: log.append(f'{g} {w["wk"]} {tr}: "{s["n"]}" -> "{n}"'); s['n'] = n
                 for pl in T.get('pl') or []:
-                    n = R.get((tag_grade(pl.get('tag')) or g, norm(pl.get('name'))))
+                    n = us_metric(R.get((tag_grade(pl.get('tag')) or g, norm(pl.get('name')))) or pl.get('name'))
                     if n and pl['name'] != n: log.append(f'{g} {w["wk"]} {tr} pill: "{pl["name"]}" -> "{n}"'); pl['name'] = n
         for u in P['grades'][g].get('units', {}).values():
             for pl in u.get('pills') or []:
-                n = R.get((tag_grade(pl.get('tag')) or g, norm(pl.get('name'))))
+                n = us_metric(R.get((tag_grade(pl.get('tag')) or g, norm(pl.get('name')))) or pl.get('name'))
                 if n and pl['name'] != n: log.append(f'{g} unit pill: "{pl["name"]}" -> "{n}"'); pl['name'] = n
     for g in (C or {}).get('grades', {}):
         for d in C['grades'][g]['domains']:
             for s in [s for u in d['coreUnits'] for s in u['steps']] + list(d.get('enrich') or []):
-                n = R.get((g, norm(s.get('title'))))
+                n = us_metric(R.get((g, norm(s.get('title')))) or s.get('title'))
                 if n and s['title'] != n: log.append(f'Units {g}: "{s["title"]}" -> "{n}"'); s['title'] = n
     return log
+
+
+def us_titles(site):
+    """US_TITLES and US_METRIC once on the site as it is (calendar steps, support pills, Units tab, the READY list's titles;
+    for US_METRIC also the CCSS map, the Enrichment list and the end-of-block paper notes) and on
+    handoff/scripts/pacing.json, nothing else; schedule.json rebuilt. Safe to run again."""
+    s = open(site, encoding='utf-8').read()
+    m = re.search(r'(<script id="__data"[^>]*>)(.*?)(</script>)', s, re.S)
+    D = json.loads(gzip.decompress(base64.b64decode(m.group(2).strip())))
+    T = {(g, t): t.replace('Recognise', 'Recognize') for g, ts in US_TITLES.items() for t in ts}   # these only
+    log = retitle(D['PACING'], D['CURRICULUM'], T)
+    for g, ds in (D.get('CCSSMAP') or {}).get('grades', {}).items():       # CCSS map: lesson titles per standard
+        for d in ds.get('domains', []):
+            for r in d.get('rows', []):
+                for l in r.get('ls') or []:
+                    n = us_metric(l.get('t'))
+                    if n != l.get('t'): log.append(f'CCSS map {g}: "{l["t"]}" -> "{n}"'); l['t'] = n
+    for g, es in (D.get('ENRICH') or {}).items():                       # Enrichment list: title and reason
+        for e in es:
+            for k in ('t', 'why'):
+                n = us_metric(e.get(k))
+                if n != e.get(k): log.append(f'ENRICH {g} {k}: "{e[k]}" -> "{n}"'); e[k] = n
+    for g, rs in (D.get('ASSESS') or {}).items():                       # end-of-block paper notes
+        for r in rs:
+            n = us_metric(r.get('n'))
+            if n != r.get('n'): log.append(f'ASSESS {g}: "{r["n"]}" -> "{n}"'); r['n'] = n
+    blob = base64.b64encode(gzip.compress(json.dumps(D, ensure_ascii=False, separators=(',', ':')).encode('utf-8'), 9, mtime=0)).decode()
+    s = s[:m.start(2)] + blob + s[m.end(2):]
+    R = {(g, norm(o)): n for (g, o), n in T.items()}
+    def ready(mm):                                   # CUSTOM_LESSONS: "G1|recognise a third": {... "title": "Recognise a third" ...}
+        n = us_metric(R.get((mm.group(2), norm(mm.group(3)))) or mm.group(3))
+        if n == mm.group(3): return mm.group(0)
+        log.append(f'READY {mm.group(2)}: "{mm.group(3)}" -> "{n}"')
+        return mm.group(1) + n + mm.group(4)
+    s = re.sub(r'("(PK|K|G\d)\|[^"]*": \{"path": "[^"]*", "sheet": "[^"]*", "title": ")([^"]*)(")', ready, s)
+    open(site, 'w', encoding='utf-8').write(s)
+    pj = os.path.join(HERE, 'handoff', 'scripts', 'pacing.json')
+    P = json.load(open(pj, encoding='utf-8'))
+    log2 = retitle(P, None, T)
+    json.dump(P, open(pj, 'w', encoding='utf-8'), ensure_ascii=False)
+    import spaced
+    json.dump(spaced.build_schedule(pj), open(spaced.SCHEDULE, 'w', encoding='utf-8'), indent=0, ensure_ascii=False)
+    print('\n'.join(log))
+    print(f'site: {len(log)} changes; pacing.json: {len(log2)} changes; schedule.json rebuilt')
 
 
 def base_file(rel):
@@ -334,9 +408,10 @@ def base_file(rel):
 
 
 def main():
-    args = [a for a in sys.argv[1:] if a != '--rebuild']
+    args = [a for a in sys.argv[1:] if a not in ('--rebuild', '--us-titles')]
     rebuild = '--rebuild' in sys.argv[1:]
     site = args[0] if args else os.path.join(HERE, '..', '..', 'index.html')
+    if '--us-titles' in sys.argv[1:]: return us_titles(site)
     EN = enrichment_lessons()
     s = open(site, encoding='utf-8').read()
     m = re.search(r'(<script id="__data"[^>]*>)(.*?)(</script>)', s, re.S)

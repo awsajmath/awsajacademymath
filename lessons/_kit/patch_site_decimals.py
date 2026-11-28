@@ -21,7 +21,7 @@ Safe to run again: a step that is already gone is not found, and nothing is adde
 import base64, copy, gzip, json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-TRACKS = ('standard', 'priority', 'intervention')
+TRACKS = ('standard', 'priority', 'essential')   # Essential pacing; the old key 'intervention' is still read
 MARK = 'dec27'          # tag on every step this script adds, so a second run finds them
 
 
@@ -84,7 +84,7 @@ G4_DEC = {  # standard track, weeks W17-W20, in teaching order (kept G4 steps by
             ('Write money using decimals', 'G3')],
 }
 G4_DEC_QUEUE = [('Hundredths as decimals', 'G3'), ('Compare decimals', 'G3'), ('Order decimals', 'G3'),   # priority and
-                ('Write money using decimals', 'G3'), ('Halves and quarters as decimals', 'G3')]         # intervention tracks
+                ('Write money using decimals', 'G3'), ('Halves and quarters as decimals', 'G3')]         # essential tracks
 G5_IN = [  # what G4 no longer teaches, copied into G5 (5.NBT.B.7, 5.NBT.A.2)
     ('Use known facts to add and subtract decimals within 1', 'G4'), ('Complements to 1', 'G4'),
     ('Add and subtract decimals across 1', 'G4'), ('Add decimals with different numbers of decimal places', 'G4'),
@@ -153,7 +153,7 @@ def patch_pacing(P):
             q = [s for s in q if (norm(s['n']), s.get('g')) not in used]
             for w in W(g):
                 if weeks and w['wk'] not in weeks: continue
-                T = w['t'].get(tr)
+                T = (w['t'].get(tr) or w['t'].get({'essential': 'intervention'}.get(tr, tr)))
                 if not T: continue
                 new = []
                 for s in T.get('st', []):
@@ -183,13 +183,13 @@ def patch_pacing(P):
                 if norm(s['n']) not in had: log.append(f'G4 {w["wk"]} standard: in  "{s["n"]}"' + (f' (copied in from {s["g"]})' if s.get('g') else ''))
             T['st'] = keep + new
     # G4 other tracks, W17-W21: decimals out, G3 tenths/hundredths lessons in
-    for tr in ('priority', 'intervention'):
+    for tr in ('priority', 'essential'):
         q = [make(P, 'G4', t, src, False, ORIG) for t, src in G4_DEC_QUEUE]
         have = {norm(s['n']) for w in W('G4') for s in w['t'].get(tr, {}).get('st', [])}
         q = [s for s in q if norm(s['n']) not in have]
         for w in W('G4'):
             if not ('W17' <= w['wk'] <= 'W21'): continue
-            T = w['t'].get(tr)
+            T = (w['t'].get(tr) or w['t'].get({'essential': 'intervention'}.get(tr, tr)))
             if not T: continue
             new = []
             for s in T['st']:
@@ -209,7 +209,7 @@ def patch_pacing(P):
     for g in ('G4', 'G5'):
         for w in W(g):
             for tr in TRACKS:
-                T = w['t'].get(tr)
+                T = (w['t'].get(tr) or w['t'].get({'essential': 'intervention'}.get(tr, tr)))
                 if not T or not T.get('pl'): continue
                 before = len(T['pl'])
                 T['pl'] = [p for p in T['pl'] if not (PCT.search(p['name']) or (g == 'G4' and w['wk'] < 'W17' and DEC.search(p['name'])))]

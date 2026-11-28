@@ -182,7 +182,7 @@
       return { title: `1 ${P1.ordinal(r.d)} · ${words(shN(r), r.d)} shaded`, acts: [
         { id: 'shade', ic: on ? 'none' : 'fill', label: on ? 'Clear it' : 'Shade it', hint: 'The shaded amount is written beside the strip', pri: true, run: () => this.shade(s, r, [ref.i], !on) },
         { id: 'split', ic: 'split', label: 'Cut every part in 2', hint: `${P1.partWord(r.d, 2)} become ${P1.partWord(r.d * 2, 2)}: the shading stays the same size`, dis: r.d * 2 > 100, why: 'Up to 100 parts in a strip', close: true, run: () => this.split(ctx, r) },
-        W2.colAct(() => s.col['p' + r.id + '_' + ref.i] || null, x => this.setCol(ctx, 'p' + r.id + '_' + ref.i, x), 'Pick any colour for this part'),
+        W2.colAct(() => s.col['p' + r.id + '_' + ref.i] || null, x => this.setCol(ctx, 'p' + r.id + '_' + ref.i, x), 'Pick any color for this part'),
         { id: 'tray', ic: 'next', label: 'Put a copy in the tray', hint: 'Or drag the part down to the tray', run: () => this.toTray(ctx, r.d) }] };
     },
     rowActs(ctx, ref) {
@@ -215,7 +215,7 @@
       return { title: `1 ${P1.ordinal(p.d)} in the tray`, acts: [
         { id: 'out', ic: 'minus', label: 'Take it out', hint: 'Or drag it out of the tray', pri: true, close: true, run: () => { s.tray = s.tray.filter(x => x !== p); delete s.col['t' + p.id]; } },
         { id: 'more', ic: 'plus', label: `Add another ${P1.ordinal(p.d)}`, hint: 'Pieces snap end to end', run: () => this.toTray(ctx, p.d) },
-        W2.colAct(() => s.col['t' + p.id] || null, x => this.setCol(ctx, 't' + p.id, x), 'Pick any colour for this piece')] };
+        W2.colAct(() => s.col['t' + p.id] || null, x => this.setCol(ctx, 't' + p.id, x), 'Pick any color for this piece')] };
     },
     groupActs(ctx, ref) {
       const s = ctx.s; ctx.sel = { parts: ref.parts };
@@ -225,7 +225,7 @@
       return { title: `${W2.plural(items.length, 'part')} circled`, acts: [
         { id: 'shade', ic: 'fill', label: 'Shade them', hint: 'The shaded amount is written beside each strip', pri: true, run: () => rs.forEach(r => this.shade(s, r, by(r), true)) },
         { id: 'clear', ic: 'none', label: 'Clear them', hint: 'Takes the shading off these parts', run: () => rs.forEach(r => this.shade(s, r, by(r), false)) },
-        W2.colAct(() => s.col['p' + ref.parts[0].replace(':', '_')] || null, x => ref.parts.forEach(k => this.setCol(ctx, 'p' + k.replace(':', '_'), x)), 'Show these parts in one colour', 'Colour them'),
+        W2.colAct(() => s.col['p' + ref.parts[0].replace(':', '_')] || null, x => ref.parts.forEach(k => this.setCol(ctx, 'p' + k.replace(':', '_'), x)), 'Show these parts in one color', 'Color them'),
         { id: 'tray', ic: 'next', label: 'Put copies in the tray', hint: 'Pieces snap end to end from 0', run: () => { for (const x of items) if (this.toTray(ctx, x.r.d) === false) break; } }] };
     },
     tap(ctx, el, at) {

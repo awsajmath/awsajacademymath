@@ -1,8 +1,8 @@
 """Which lessons each pacing track taught in a unit (Tim, 28 Nov: one unit test per unit in three versions,
-intervention / priority / normal; "I only want the lesson content that they encountered on the assessment").
+essential / priority / normal; "I only want the lesson content that they encountered on the assessment").
 
 Source: the site's pacing calendar, index.html <script id="__data"> -> PACING.grades[g].weeks[i].t.{standard,priority,
-intervention}.st[] (the same data the Pacing tab and coverage_check.py read). normal = the standard track.
+essential (old key intervention)}.st[] (the same data the Pacing tab and coverage_check.py read). normal = the standard track.
 
     lessons_by_track(uid) -> {track: [Lesson(title, week, lesson def, published, codes)]}, plus .test_week per track
 
@@ -20,10 +20,11 @@ from collections import namedtuple
 KIT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.dirname(KIT)
 REPO = os.path.dirname(SITE)
-TRACKS = ('intervention', 'priority', 'standard')
-TRACK_NAME = {'intervention': 'Intervention', 'priority': 'Priority', 'standard': 'Normal'}
-TRACK_FILE = {'intervention': 'intervention', 'priority': 'priority', 'standard': 'normal'}
-TRACK_PACE = {'intervention': 2, 'priority': 3, 'standard': 4}       # lessons per week (Tim, 28 Nov)
+TRACKS = ('essential', 'priority', 'standard')   # Essential pacing (HANDOFF_STREAMS 4.6); old data key 'intervention' still read
+TRACK_NAME = {'essential': 'Essential', 'priority': 'Priority', 'standard': 'Normal'}
+TRACK_FILE = {'essential': 'intervention',   # file names kept so published links still work
+              'priority': 'priority', 'standard': 'normal'}
+TRACK_PACE = {'essential': 2, 'priority': 3, 'standard': 4}       # lessons per week (Tim, 28 Nov)
 
 Lesson = namedtuple('Lesson', 'title week L published codes')
 _P = _UM = _DEFS = None
@@ -89,7 +90,7 @@ def _week_entries(g, tr):
     out = []
     for w in pacing()['grades'][g]['weeks']:
         wk = int(w['wk'][1:])
-        for st in (w['t'].get(tr) or {}).get('st', []):
+        for st in (w['t'].get(tr) or w['t'].get({'essential': 'intervention'}.get(tr, tr)) or {}).get('st', []):
             out.append((wk, st))
     return out
 
@@ -138,7 +139,7 @@ def oddities(uid):
     u = unit_map()[uid]; w0 = int(u['weeks'][0][1:])
     std = {norm(l.title) for l in by['standard']}
     notes = []
-    for tr in ('priority', 'intervention'):
+    for tr in ('priority', 'essential'):
         extra = [l.title for l in by[tr] if norm(l.title) not in std]
         if extra: notes.append(f'{tr}: not on the standard track by its test week: ' + '; '.join(extra))
         if tw[tr] != tw['standard']: notes.append(f'{tr}: test week W{tw[tr]:02d} (standard W{tw["standard"]:02d})')

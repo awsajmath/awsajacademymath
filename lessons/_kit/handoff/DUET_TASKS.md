@@ -61,7 +61,7 @@ Run these checks and report pass or fail for each, with a screenshot:
 
 ## Task D6: Teacher walkthrough of the live site (any time; good use of spare credit)
 ```
-Open https://timjmills.github.io/awsajacademymath/ in Chrome at full screen. Act as a Grade 3 teacher planning tomorrow's lesson.
+Open https://awsaj-math.tjm-my-worker.workers.dev/ in Chrome at full screen. Act as a Grade 3 teacher planning tomorrow's lesson.
 1. Find Grade 3, open this week's unit and the first lesson. Try the lesson player: slides, student sheet, PDF, the Guide, three best tools from the guide sidebar, the pens, A- and A+ on a tool, dark mode, and the 💬 on a tool and on a problem (send one feedback note marked "Duet walkthrough test").
 2. Repeat for one PK lesson and one Grade 5 lesson.
 3. Report anything that is confusing, slow, cut off, too small to read on a classroom board, or broken, with a screenshot and the lesson name. Do not sign in with any student information.
@@ -112,20 +112,20 @@ Submit it once yourself as SAMPLE-0001 "SAMPLE Student A" (Student online) to sh
 
 ## Task D10: Collect site feedback for Claude Code (weekly)
 ```
-Open https://timjmills.github.io/awsajacademymath/ and sign in to My Teaching with my account. Open the 💬 FEEDBACK page. Filter to notes since last week, press "Copy for Claude", and paste the copied text into a new Google Doc "Feedback for Claude <today's date>" in "Math Delivery Strategy (ELL and SPED)". Tell me the link.
+Open https://awsaj-math.tjm-my-worker.workers.dev/ and sign in to My Teaching with my account. Open the 💬 FEEDBACK page. Filter to notes since last week, press "Copy for Claude", and paste the copied text into a new Google Doc "Feedback for Claude <today's date>" in "Math Delivery Strategy (ELL and SPED)". Tell me the link.
 ```
 Then paste the Doc into Claude Code. Notes with student information must never be pasted.
 
 ## Task D11: Tool-by-tool check on the board size (split across several runs)
 ```
-Open https://timjmills.github.io/awsajacademymath/ in Chrome at 1920x1080 (and once at 1366x768). Open a Grade 2 lesson, then open each tool from the toolbar's Tools menu in turn. For each tool:
+Open https://awsaj-math.tjm-my-worker.workers.dev/ in Chrome at 1920x1080 (and once at 1366x768). Open a Grade 2 lesson, then open each tool from the toolbar's Tools menu in turn. For each tool:
 1) Does it open with sensible numbers? 2) Tap a part: does a small bubble of actions appear, with clear words? 3) Try Show answer, Undo, Start again. 4) Try A- and A+: does ALL the text grow? 5) Switch to dark mode: is everything readable? 6) Is any button faint, too small, cut off, or unclear?
 Write the results as a table in a Google Doc "Tool check <date>" (tool name, pass/fail per question, notes) with screenshots of problems. Do 10 tools per run; next run continue where you stopped.
 ```
 
 ## Task D12: Lesson spot-check per grade (one grade per run)
 ```
-Open https://timjmills.github.io/awsajacademymath/, choose Grade <G>, and open 5 lessons from different units. For each lesson check: the student sheet prints on the expected pages with nothing cut off; pictures are clear (better than clip art); every fraction is written stacked, not with a slash; numbers in problems and answers match; the exit ticket matches the lesson; the teacher Guide's best tools open with the problem's own numbers.
+Open https://awsaj-math.tjm-my-worker.workers.dev/, choose Grade <G>, and open 5 lessons from different units. For each lesson check: the student sheet prints on the expected pages with nothing cut off; pictures are clear (better than clip art); every fraction is written stacked, not with a slash; numbers in problems and answers match; the exit ticket matches the lesson; the teacher Guide's best tools open with the problem's own numbers.
 Write findings in a Google Doc "Lesson check Grade <G> <date>" with the lesson name, slide or page, and a screenshot. Do not change anything on the site.
 ```
 
@@ -155,7 +155,7 @@ Claude Code then copies the source from the Doc into `apps-script/` in the repo,
 One strand per run (7 runs). Claude Code imports the Sheet, checks every answer and renders the paper tests, keys and read-aloud scripts.
 ```
 Create a Google Sheet "Strand test items (draft)" in "Math Delivery Strategy (ELL and SPED)" (or add a tab to it if it exists). One tab per strand; this run: <STRAND NAME>.
-Strand map (which units the questions come from, per grade): https://github.com/timjmills/awsajacademymath/blob/drafts-w09/lessons/_kit/strands/strand_map.json and unit names: https://github.com/timjmills/awsajacademymath/blob/drafts-w09/lessons/_kit/strands/units.json. Lessons are at https://timjmills.github.io/awsajacademymath/ (open the units for the grade to see what is taught).
+Strand map (which units the questions come from, per grade): https://github.com/timjmills/awsajacademymath/blob/drafts-w09/lessons/_kit/strands/strand_map.json and unit names: https://github.com/timjmills/awsajacademymath/blob/drafts-w09/lessons/_kit/strands/units.json. Lessons are at https://awsaj-math.tjm-my-worker.workers.dev/ (open the units for the grade to see what is taught).
 For each grade PK, K, G1, G2, G3, G4, G5 that this strand has, write 3 questions for Form A (pre) and 3 different questions on the same skills for Form B (post): 42 rows per strand. Columns: Strand | Grade | Form (A/B) | Item (1-3) | Unit ID | CCSS | Prompt | Answer | Accept (every correct way a child might write it, separated by " ; ") | Kind (number, text, choice, money, time, fraction, measure) | Choices (if choice) | Picture or model needed (describe it) | Read-aloud line.
 Rules: each grade's 3 items are different problem types; one item at the prerequisite step, two from the core of that grade's units. One short sentence per prompt, one command verb, a picture or model wherever possible, reading must not be the barrier. No em dashes. No pig-related words. US spelling. Money is QR and dirhams (dh). No decimals before G4. No percentages at all (K to 5). Fractions written like 3/4 in this sheet (the site draws them stacked). Use the lesson's own models (ten frames, base ten, number lines, bar models). Never copy a lesson problem exactly.
 Tell me the link when the tab is done.
@@ -163,5 +163,5 @@ Tell me the link when the tab is done.
 
 ## Task D15: Pre-review the prerequisite chains (after Claude Code writes Phase 2)
 ```
-Open https://github.com/timjmills/awsajacademymath/blob/drafts-w09/lessons/_kit/strands/prereq_review.md. For the strand <STRAND NAME>, check each inferred link "B needs A": open both lessons on https://timjmills.github.io/awsajacademymath/ and judge whether A really comes before B and is the nearest step in that grade. Make a Google Doc "Prereq review <strand> <date>" with a table: link, OK / change, suggested step, reason. Do not change the repo.
+Open https://github.com/timjmills/awsajacademymath/blob/drafts-w09/lessons/_kit/strands/prereq_review.md. For the strand <STRAND NAME>, check each inferred link "B needs A": open both lessons on https://awsaj-math.tjm-my-worker.workers.dev/ and judge whether A really comes before B and is the nearest step in that grade. Make a Google Doc "Prereq review <strand> <date>" with a table: link, OK / change, suggested step, reason. Do not change the repo.
 ```

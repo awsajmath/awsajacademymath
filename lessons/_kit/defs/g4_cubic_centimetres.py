@@ -39,7 +39,8 @@ L = dict(
     id="G4_Cubic_centimetres", warm_h=30, check_h=46,
     tools=["volume", "cube", "shapes3d", "dots"],
     grade="Grade 4",
-    title="Cubic centimetres",
+    title="Cubic centimeters",
+    slug="g4-cubic-centimetres",  # old title "Cubic centimetres" (UK spelling): the slug keeps the live URL
     ican="I can find the volume of a shape by counting cubes.",
     ccss="5.MD.C.3, 5.MD.C.4",
     wrm="WRM Year 5 · Summer Block 6 · Step 1",

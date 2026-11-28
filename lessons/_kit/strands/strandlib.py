@@ -14,7 +14,14 @@ ROOT = os.path.abspath(os.path.join(KIT, '..', '..'))
 GRADES = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5']
 GN = {g: i for i, g in enumerate(GRADES)}
 GID = {'PK4': 'PK', 'Kindergarten': 'K', 'Grade 1': 'G1', 'Grade 2': 'G2', 'Grade 3': 'G3', 'Grade 4': 'G4', 'Grade 5': 'G5'}
-TRACKS = ('standard', 'priority', 'intervention')   # 'intervention' = Essential pacing (old key, renamed in a later phase)
+TRACKS = ('standard', 'priority', 'essential')
+OLD_TRACK = {'essential': 'intervention'}   # old data key for Essential pacing, still read for one release
+
+
+def track(w, tr):
+    """A pacing week's track data, reading the old key 'intervention' as 'essential'."""
+    t = w.get('t') or {}
+    return t.get(tr) or t.get(OLD_TRACK.get(tr, tr)) or {}
 
 
 def jload(p):
@@ -89,10 +96,38 @@ def calendar():
         gg = GID.get(g, g)
         for w in G['weeks']:
             for tr in TRACKS:
-                for st in (w['t'].get(tr) or {}).get('st', []):
+                for st in track(w, tr).get('st', []):
                     if st.get('f') in ('exam', 'map') or (st.get('g') and st.get('g') != gg): continue
                     cal.setdefault(gg, {}).setdefault(norm(st.get('n')), set()).add(wk(w['wk']))
     return cal
+
+
+def calendar_tracks():
+    """{grade: {norm title: set(tracks)}}: which pacings (standard, priority, essential) teach each of the grade's own steps."""
+    P = site_data()['PACING']
+    out = {}
+    for g, G in P['grades'].items():
+        gg = GID.get(g, g)
+        for w in G['weeks']:
+            for tr in TRACKS:
+                for st in track(w, tr).get('st', []):
+                    if st.get('f') in ('exam', 'map') or (st.get('g') and st.get('g') != gg): continue
+                    out.setdefault(gg, {}).setdefault(norm(st.get('n')), set()).add(tr)
+    return out
+
+
+def power_steps():
+    """{grade: set(norm title)}: the grade's own steps marked as power standards on the pacing guide (the yellow highlight, st.p)."""
+    P = site_data()['PACING']
+    out = {}
+    for g, G in P['grades'].items():
+        gg = GID.get(g, g)
+        for w in G['weeks']:
+            for tr in TRACKS:
+                for st in track(w, tr).get('st', []):
+                    if st.get('f') in ('exam', 'map') or (st.get('g') and st.get('g') != gg) or not st.get('p'): continue
+                    out.setdefault(gg, set()).add(norm(st.get('n')))
+    return out
 
 
 def site_lessons():

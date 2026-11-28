@@ -95,7 +95,7 @@
         g += `<rect class="tf-frame${fsel === fi ? ' hi' : ''}" x="${x}" y="${y}" width="${G.fw}" height="${G.fh}" rx="6"/>`;
         const n = s.f.slice(fi * G.z, fi * G.z + G.z).filter(Boolean).length;
         g += `<g class="tf-fl" data-frame="${fi}"><rect x="${x}" y="${y + G.fh + 6}" width="${G.fw}" height="52" rx="12" class="fb-bar"/>` +
-          `<text x="${x + G.fw / 2}" y="${y + G.fh + 34}" font-size="24" text-anchor="middle" dominant-baseline="middle" class="tf-lab">${s.nf > 1 ? 'Frame ' + (fi + 1) : s.five ? 'Five frame' : 'Ten frame'}${n === G.z ? ' · full' : ''}</text></g>`;
+          `<text x="${x + G.fw / 2}" y="${y + G.fh + 33}" font-size="${Math.min(40, 28 * (ctx.z || 1))}" text-anchor="middle" dominant-baseline="middle" class="tf-lab">${s.nf > 1 ? 'Frame ' + (fi + 1) : s.five ? 'Five frame' : 'Ten frame'}${n === G.z ? ' · full' : ''}</text></g>`;
       }
       s.f.forEach((c, i) => {
         const [bx, by] = G.box(i);
@@ -108,7 +108,7 @@
           `<circle cx="${cx}" cy="${cy}" r="${r}" class="tf-c${c}"${cc ? ` style="fill:${cc}"` : ''}/><ellipse class="tf-shine" cx="${cx - r * 0.32}" cy="${cy - r * 0.38}" rx="${r * 0.34}" ry="${r * 0.2}" transform="rotate(-30 ${cx - r * 0.32} ${cy - r * 0.38})"/></g>`;
       });
       v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="${s.five ? 'Five' : 'Ten'} frame">${g}</svg>`;
-      size(ctx, G.W, G.H);
+      ctx.minFs = Math.min(40, 28 * (ctx.z || 1)); size(ctx, G.W, G.H);
       if (!v.head.innerHTML) v.head.innerHTML = `<div class="wy-colh w1-colh" style="left:0;width:100%"><button type="button" class="wy-step" data-d="-1" title="Take away 1 counter" aria-label="Take away 1 counter">${icon('minus')}</button>` +
         `<span>Counters</span><button type="button" class="wy-step" data-d="1" title="Add 1 counter" aria-label="Add 1 counter">${icon('plus')}</button></div>`;
     },
@@ -130,8 +130,8 @@
       const s = ctx.s, i = ref.i; if (!s.f[i]) return null; ctx.sel = { ids: [i] };
       const other = s.f[i] === 1 ? 'yellow' : 'red';
       return { title: s.f[i] === 2 ? 'Yellow counter' : 'Red counter', acts: [
-        { id: 'flip', ic: 'reset', label: `Flip to ${other}`, hint: 'Two colours show two numbers', pri: true, run: () => this.flip(ctx, [i]) },
-        { id: 'col', ic: 'palette', label: 'Colour', hint: 'Pick any colour for this counter', colour: { get: () => s.col[i] || null, set: x => this.setCol(ctx, 'c' + i, x) } },
+        { id: 'flip', ic: 'reset', label: `Flip to ${other}`, hint: 'Two colors show two numbers', pri: true, run: () => this.flip(ctx, [i]) },
+        { id: 'col', ic: 'palette', label: 'Color', hint: 'Pick any color for this counter', colour: { get: () => s.col[i] || null, set: x => this.setCol(ctx, 'c' + i, x) } },
         { id: 'take', ic: 'minus', label: 'Take it away', hint: 'Or drag it out of the frame', close: true, run: () => this.take(ctx, [i]) }] };
     },
     frameActs(ctx, fi) {
@@ -148,7 +148,7 @@
       ctx.sel = { ids: ref.ids }; const n = ref.ids.length;
       return { title: `${n} counter${n === 1 ? '' : 's'} circled`, acts: [
         { id: 'flip', ic: 'reset', label: 'Flip them', hint: 'Red ones turn yellow, yellow ones red', pri: true, run: () => this.flip(ctx, ref.ids) },
-        { id: 'col', ic: 'palette', label: 'Colour them', hint: 'Show this group in one colour', colour: { get: () => s.col[ref.ids[0]] || null, set: x => { ref.ids.forEach(i => this.setCol(ctx, 'c' + i, x)); } } },
+        { id: 'col', ic: 'palette', label: 'Color them', hint: 'Show this group in one color', colour: { get: () => s.col[ref.ids[0]] || null, set: x => { ref.ids.forEach(i => this.setCol(ctx, 'c' + i, x)); } } },
         { id: 'take', ic: 'minus', label: 'Take them away', hint: 'Takes away the circled counters', close: true, run: () => { this.take(ctx, ref.ids); ref.gone = true; } }] };
     },
     tap(ctx, el, at) {
@@ -175,18 +175,18 @@
     boxC(ctx, i) { const G = geo(ctx.s), [x, y] = G.box(clamp(i, 0, ctx.s.f.length - 1)); return P2S(ctx, x + B / 2, y + B / 2); },
     help: [
       { demo: 'tap', say: 'Tap an empty box to put a counter in it.', show: ctx => ({ tap: true, pts: [def.boxC(ctx, Math.max(0, ctx.s.f.indexOf(0)))] }) },
-      { demo: 'colour', say: 'Tap a counter to flip it red or yellow, or colour it.', show: ctx => ({ tap: true, pts: [def.boxC(ctx, Math.max(0, ctx.s.f.findIndex(Boolean)))] }) },
-      { demo: 'circle', say: 'Draw a ring around some counters to flip or colour them all.', show: ctx => { const G = geo(ctx.s), [x, y] = G.F(0); return { pts: ellipse(ctx, x + G.fw * 0.3, y + G.fh / 2, G.fw * 0.34, G.fh * 0.56) }; } },
+      { demo: 'colour', say: 'Tap a counter to flip it red or yellow, or color it.', show: ctx => ({ tap: true, pts: [def.boxC(ctx, Math.max(0, ctx.s.f.findIndex(Boolean)))] }) },
+      { demo: 'circle', say: 'Draw a ring around some counters to flip or color them all.', show: ctx => { const G = geo(ctx.s), [x, y] = G.F(0); return { pts: ellipse(ctx, x + G.fw * 0.3, y + G.fh / 2, G.fw * 0.34, G.fh * 0.56) }; } },
       { demo: 'drag', say: 'Drag a counter to another box. Drag it out to take it away.', show: ctx => { const i = Math.max(0, ctx.s.f.findIndex(Boolean)); return { pts: [def.boxC(ctx, i), def.boxC(ctx, i + 2), def.boxC(ctx, i + 4)] }; } },
       { demo: 'field', say: 'Tap a ? to see how many, and how many more make 10.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="m"]')] }) },
     ],
     tips: ['Ask "How many more to make 10?" before showing it; the empty boxes are the answer.',
-      'Two colours show two numbers: 8 red + 7 yellow, then move yellow counters to fill the first frame (make 10).',
+      'Two colors show two numbers: 8 red + 7 yellow, then move yellow counters to fill the first frame (make 10).',
       'The frame label (under each frame) opens Fill it / Empty it / Add a frame / Five or ten frame.',
       'Keep "How many?" hidden and let students subitise the rows of 5 first.'],
     coach: [
       { at: ctx => { const G = geo(ctx.s), [x, y] = G.box(Math.max(0, ctx.s.f.indexOf(0))); return R2S(ctx, x, y, B, B); }, say: 'Tap an empty box to put a counter in it.', side: 'right' },
-      { at: ctx => { const G = geo(ctx.s), [x, y] = G.F(0); return R2S(ctx, x, y, G.fw, G.fh); }, say: 'Tap a counter to flip its colour or take it away.', side: 'below' },
+      { at: ctx => { const G = geo(ctx.s), [x, y] = G.F(0); return R2S(ctx, x, y, G.fw, G.fh); }, say: 'Tap a counter to flip its color or take it away.', side: 'below' },
       HELPBTN],
     geo, N, NC,
   };

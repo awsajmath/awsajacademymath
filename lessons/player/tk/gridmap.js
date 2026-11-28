@@ -130,13 +130,13 @@
           pi < 0 ? { id: 'plot', ic: 'plus', label: 'Plot this point', hint: `x is ${x}, y is ${y}`, pri: true, run: () => { s.plotted.push([x, y]); const h = s.hidden.find(p => p[0] === x && p[1] === y); if (h) ctx.toast(h[2] ? 'You found ' + h[2] : 'You found a point'); } }
             : { id: 'plot', ic: 'minus', label: 'Take the point away', hint: 'Plot it again later', run: () => { s.plotted.splice(pi, 1); } },
           { id: 'show', ic: 'eye', label: ctx.shown('pts') ? 'Hide the points' : 'Show the points', hint: 'The points to plot', dis: !s.hidden.length, why: 'No points to find', run: () => { s.rev.pts = !ctx.shown('pts'); if (!s.rev.pts) s.all = false; } },
-          W3.colAct(() => s.col[id] || null, c => this.setCol(ctx, id, c), 'Colour this point')] };
+          W3.colAct(() => s.col[id] || null, c => this.setCol(ctx, id, c), 'Color this point')] };
       }
       const st = s.stars.findIndex(p => p[0] === x && p[1] === y);
       return { title: s.coords ? `(${x}, ${y})` : 'This square', acts: [
         { id: 'go', ic: 'next', label: 'Go here', hint: 'Or drag the character here', pri: !here, dis: here || this.blocked(s, x, y), why: here ? 'It is here' : 'That square is blocked', run: () => this.goTo(ctx, x, y) },
         st < 0 ? { id: 'star', ic: 'plus', label: 'Put a star here', hint: 'A place to go', run: () => { s.stars.push([x, y]); } } : { id: 'star', ic: 'minus', label: 'Take the star away', hint: 'The star goes', run: () => { s.stars.splice(st, 1); } },
-        W3.colAct(() => s.col[id] || null, c => this.setCol(ctx, id, c), s.coords ? 'Colour this point' : 'Colour this square')] };
+        W3.colAct(() => s.col[id] || null, c => this.setCol(ctx, id, c), s.coords ? 'Color this point' : 'Color this square')] };
     },
     charActs(ctx) {
       const s = ctx.s; ctx.sel = { char: true };
@@ -144,7 +144,7 @@
         { id: 'f', ic: 'next', label: 'Forward 1', hint: 'Or drag it one square', pri: true, run: () => this.step(ctx, 'f') },
         { id: 'L', ic: 'undo', label: 'Turn left', hint: 'A quarter turn, counterclockwise', run: () => this.step(ctx, 'L') },
         { id: 'R', ic: 'fwd', label: 'Turn right', hint: 'A quarter turn, clockwise', run: () => this.step(ctx, 'R') },
-        W3.colAct(() => s.col.char || null, c => this.setCol(ctx, 'char', c), 'Colour the character')] };
+        W3.colAct(() => s.col.char || null, c => this.setCol(ctx, 'char', c), 'Color the character')] };
       return { title: s.coords ? `At (${s.x}, ${s.y})` : 'Move 1 square', acts: [['up', 'up'], ['right', 'next'], ['down', 'down'], ['left', 'back']].map(([w, ic], i) => ({ id: w, ic: ['plus', 'fwd', 'minus', 'back'][i], label: '1 ' + w, hint: 'Or drag it ' + w, pri: !i, dis: this.blocked(s, s.x + VEC[i][0], s.y + VEC[i][1]), why: 'That way is off the map or blocked', run: () => this.step(ctx, w) })) };
     },
     tap(ctx, el, at) {
@@ -163,7 +163,7 @@
     cellC(ctx, x, y) { const s = ctx.s; return P2S(ctx, ...this.at(s, this.geo(s), x, y)); },
     help: [
       { demo: 'drag', say: 'Drag the character one square at a time. Its path is drawn.', show: ctx => { const s = ctx.s, nx = s.x + 1 <= (s.coords ? s.C : s.C - 1) ? s.x + 1 : s.x - 1; return { pts: [def.cellC(ctx, s.x, s.y), def.cellC(ctx, nx, s.y)] }; } },
-      { demo: 'tap', say: 'Tap a square to go there, put a star or colour it.', show: ctx => ({ tap: true, pts: [def.cellC(ctx, Math.min(ctx.s.C - 1, 2), Math.min(ctx.s.R - 1, 1))] }) },
+      { demo: 'tap', say: 'Tap a square to go there, put a star or color it.', show: ctx => ({ tap: true, pts: [def.cellC(ctx, Math.min(ctx.s.C - 1, 2), Math.min(ctx.s.R - 1, 1))] }) },
       { demo: 'tap', say: 'Tap the character for one move, or to turn.', show: ctx => ({ tap: true, pts: [def.cellC(ctx, ctx.s.x, ctx.s.y)] }) },
       { demo: 'field', say: 'Tap the moves at the top to show or hide them.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f button') || def.cellC(ctx, 0, 0)] }) },
     ],

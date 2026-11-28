@@ -148,7 +148,7 @@
       return { title: `The ${colName(ctx, b)} band: ${c.sides} sides`, acts: [
         { id: 'count', ic: 'tap', label: s.lab[id] ? 'Hide the side numbers' : 'Count the sides', hint: 'Numbers each side, then shows sides and vertices', pri: true, run: () => { s.cur = id; s.lab[id] = !s.lab[id]; if (s.lab[id]) { s.rev.sides = true; s.rev.vertices = true; } } },
         { id: 'area', ic: 'split', label: s.ar[id] ? 'Hide the squares' : 'Area and perimeter', hint: 'Shows the squares inside and each side\'s length', run: () => { s.cur = id; s.ar[id] = !s.ar[id]; if (s.ar[id]) ['area', 'perimeter'].forEach(k => { if (!s.show.includes(k)) s.show.push(k); }); } },
-        W2.colAct(() => s.col['b' + id] || null, cc => this.setCol(ctx, 'b' + id, cc), 'Colour this band'),
+        W2.colAct(() => s.col['b' + id] || null, cc => this.setCol(ctx, 'b' + id, cc), 'Color this band'),
         { id: 'take', ic: 'trash', label: 'Take the band off', hint: 'The pegs stay', close: true, run: () => this.takeBand(ctx, id) }] };
     },
     cornerActs(ctx, q) {
@@ -157,7 +157,7 @@
         { id: 'move', ic: 'next', label: 'Move this corner', hint: 'Or drag the corner to another peg', pri: true, close: true, run: () => { s.mv = ref; s.cur = ref.b; ctx.toast('Tap a peg to move the corner there'); } },
         { id: 'start', ic: 'plus', label: 'Start a new band here', hint: 'Then tap more pegs. Tap here again to close', close: true, run: () => { s.dr = [q]; } },
         { id: 'takec', ic: 'minus', label: 'Take this corner out', hint: 'The band gets one side fewer', dis: b.pts.length <= 3, why: 'A shape needs at least 3 corners', run: () => this.takeCorner(ctx, ref) },
-        W2.colAct(() => s.col['b' + b.id] || null, cc => this.setCol(ctx, 'b' + b.id, cc), 'Colour this band')] };
+        W2.colAct(() => s.col['b' + b.id] || null, cc => this.setCol(ctx, 'b' + b.id, cc), 'Color this band')] };
     },
     draftActs(ctx) {
       const s = ctx.s; if (!s.dr) return null;
@@ -215,13 +215,13 @@
       { demo: 'tap', say: 'Tap pegs one after another to stretch a band.', show: ctx => ({ pts: [def.pegC(ctx, [0, ctx.s.n - 1]), def.pegC(ctx, [2, ctx.s.n - 1]), def.pegC(ctx, [2, ctx.s.n - 3])] }) },
       { demo: 'tap', say: 'Tap the first peg again to close the shape.', show: ctx => ({ tap: true, pts: [def.pegC(ctx, [0, ctx.s.n - 1])] }) },
       { demo: 'drag', say: 'Drag a corner to another peg. Watch the shape change.', show: ctx => { const q = def.firstCorner(ctx); return { pts: [def.pegC(ctx, q), def.pegC(ctx, [Math.min(ctx.s.n - 1, q[0] + 1), q[1]])] }; } },
-      { demo: 'tap', say: 'Tap a band to count its sides or colour it.', show: ctx => ({ tap: true, pts: [def.sideC(ctx)] }) },
+      { demo: 'tap', say: 'Tap a band to count its sides or color it.', show: ctx => ({ tap: true, pts: [def.sideC(ctx)] }) },
       { demo: 'field', say: 'Tap the ? to see how many sides.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f button')] }) },
     ],
     tips: ['"Make a square, 3 pegs by 3 pegs." Then ask how many sides; Count the sides (tap the band) numbers them.',
       'Counting pegs is not the side length: 4 pegs in a row make a side 3 units long. Area and perimeter labels each side.',
       'Move one corner: is it still a square? A turned square is still a square.',
-      'Several bands: each has its own colour. The header counts the band you tapped last.'],
+      'Several bands: each has its own color. The header counts the band you tapped last.'],
     coach: [
       { at: ctx => R2S(ctx, PAD - 34, PAD - 34 + (ctx.s.n - 1) * G, 68, 68), say: 'Tap pegs one after another to stretch a band.', side: 'right' },
       { at: ctx => { const b = def.curBand(ctx.s); if (!b) return null; const p = def.pegXY(ctx.s, b.pts[0]); return R2S(ctx, p[0] - 34, p[1] - 34, 68, 68); }, say: 'Drag a corner to another peg.', side: 'right' },

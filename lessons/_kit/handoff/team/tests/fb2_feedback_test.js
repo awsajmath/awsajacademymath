@@ -38,7 +38,7 @@ async function open(b, mock, vp) {
       if (q.method() === 'OPTIONS') return r.fulfill({ status: 204, headers: cors });
       if (!u.pathname.startsWith('/api/feedback')) return r.fulfill({ status: 404, headers: cors, contentType: 'application/json', body: '{"error":"No such endpoint."}' });
       if (mock.fb === 'missing') { if (q.method() === 'POST') rec.posts.push({ refused: true }); return r.fulfill({ status: 404, headers: cors, contentType: 'application/json', body: '{"error":"No such endpoint."}' }); }
-      if (q.method() === 'POST' && u.pathname === '/api/feedback') { rec.posts.push(JSON.parse(q.postData())); return r.fulfill({ status: 200, headers: cors, contentType: 'application/json', body: '{"ok":true}' }); }
+      if (q.method() === 'POST' && u.pathname === '/api/feedback') { { const b = JSON.parse(q.postData()); rec.raw = (rec.raw || []).concat([b]); ['toolCfg', 'toolState'].forEach(k => { if (typeof b[k] === 'string') b[k] = JSON.parse(b[k]); }); rec.posts.push(b); } return r.fulfill({ status: 200, headers: cors, contentType: 'application/json', body: '{"ok":true}' }); }
       if (q.method() === 'POST') { rec.posts.push({ status: JSON.parse(q.postData()) }); return r.fulfill({ status: 200, headers: cors, contentType: 'application/json', body: '{"ok":true}' }); }
       rec.gets.push(u.pathname + u.search);
       return r.fulfill({ status: 200, headers: cors, contentType: 'application/json', body: JSON.stringify({ items: mock.items || [] }) });
@@ -71,7 +71,7 @@ function common(it, L, tag, msg) {
   ok(it && /^\d{4}-\d\d-\d\dT/.test(it.at) && /\/lessons\//.test(it.url) && it.cid, `${msg}: at/url/cid`);
   ok(it && /screen \d+x\d+/.test(it.ua) && ['board', 'laptop', 'desktop', 'touch laptop', 'tablet/phone'].includes(it.device), `${msg}: ua/device ${it && it.ua}`);
   ok(it && /^player \d{4}-\d\d-\d\d/.test(it.version), `${msg}: version ${it && it.version}`);
-  ok(it && ['slide', 'sheet'].includes(it.view) && 'name' in it && 'teacher' in it && 'section' in it && 'page' in it && 'slide' in it, `${msg}: view/name/teacher/section/page`);
+  ok(it && ['slide', 'sheet'].includes(it.view) && !('name' in it) && 'teacher' in it && 'section' in it && 'page' in it && 'slide' in it, `${msg}: view/teacher (no name field)/section/page`);
 }
 
 (async () => {
@@ -152,7 +152,7 @@ function common(it, L, tag, msg) {
     ok(await p.evaluate(s => { const m = document.querySelector(s); return !!m && !m.hidden && m.getBoundingClientRect().width > 0; }, APMAP['#mgFb'] && AP ? APMAP['#mgFb'] : '#mgFb'), `${slug}: magic pen 💬 shows`);
     await p.click('#mgFb'); await p.waitForTimeout(200);
     d = await dlg(p);
-    ok(d.open && d.scope === 'tool' && /Magic colour/.test(d.label), `${slug}: magic 💬 ${JSON.stringify(d)}`);
+    ok(d.open && d.scope === 'tool' && /Magic color/.test(d.label), `${slug}: magic 💬 ${JSON.stringify(d)}`);
     it = await send(p, rec, 'Love it');
     common(it, L, 'Love it', `${slug} magic`);
     ok(it && it.tool === 'magic-color' && it.toolCfg && /^#/.test(it.toolCfg.color), `${slug}: magic payload ${it && JSON.stringify([it.tool, it.toolCfg])}`);
@@ -250,7 +250,7 @@ function common(it, L, tag, msg) {
     await p.click('#sfbM .tags button[data-t="Idea"]'); await p.fill('#sfbText', 'fb2 test: home idea'); await p.fill('#sfbName', 'Test');
     await p.click('#sfbSend'); await p.waitForTimeout(400);
     const it = rec.posts.find(x => x.lesson === 'site');
-    ok(it && it.type === 'general' && it.view === 'home' && it.tags[0] === 'Idea' && it.text === 'fb2 test: home idea' && it.name === 'Test' && /^site /.test(it.version) && it.ua && it.cid && it.url,
+    ok(it && it.type === 'general' && it.view === 'home' && it.tags[0] === 'Idea' && it.text === 'fb2 test: home idea' && it.teacher === 'Test' && !('name' in it) && /^site /.test(it.version) && it.ua && it.cid && it.url,
       `home: general payload ${JSON.stringify(it)}`);
     ok(await p.evaluate(() => getComputedStyle(document.querySelector('#sfbBtn .ct')).display === 'none'), 'home: no waiting count when nothing waits');
     hmock.fb = 'missing';                       // the route missing: the note waits here, and the pill shows the count
@@ -286,7 +286,7 @@ function common(it, L, tag, msg) {
     ok(await p.evaluate(() => document.querySelectorAll('#items .it').length) === 1, 'viewer: grade filter (old-style row)');
     await p.click('#fClear');
     await p.click('#items button[data-st="done"] >> nth=0'); await p.waitForTimeout(300);
-    ok(rec.posts.some(x => x.status && x.status.id === 3 && x.status.status === 'done'), 'viewer: Mark done posts the status');
+    ok(rec.posts.some(x => x.status && x.status.row === 3 && !('id' in x.status) && x.status.status === 'done'), 'viewer: Mark done posts the status (row, no id field)');
     ok(!rec.errs.length, `viewer: errors ${rec.errs.join(' | ')}`);
     await p.close();
   }

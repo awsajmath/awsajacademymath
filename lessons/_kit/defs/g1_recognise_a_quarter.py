@@ -30,7 +30,8 @@ L = dict(
     id="G1_Recognise_a_quarter", warm_h=30, check_h=46,
     tools=["fractionbar", "shapes2d", "equalgroups", "counters"],
     grade="Grade 1",
-    title="Recognise a quarter",
+    title="Recognize a quarter",
+    slug="g1-recognise-a-quarter",  # old title "Recognise a quarter" (UK spelling): the slug keeps the live URL
     ican="I can find 1 quarter of a shape. It is 1 of 4 equal parts.",
     ccss="1.G.A.3",
     wrm="WRM Year 2 · Summer Block 1 · Step 5",
@@ -118,7 +119,7 @@ L["guide"] = guide(
     stuck="Start from half: fold a paper square in 2, then fold again. Count 4 equal parts.",
     indep="Check every student's first ★ problem within 2 minutes. Paper shapes to fold on the tables. Read each question aloud.",
     skip="Protect: 1 of 4 equal parts is a quarter. Leave the ★★★ problems (draw the whole, explain Tiny) until this is secure.",
-    exits=["Color 1 quarter and write 1 over 4: recognises and writes a quarter.", "4 parts that are not equal: not a quarter. Insists on equal parts."],
+    exits=["Color 1 quarter and write 1 over 4: recognizes and writes a quarter.", "4 parts that are not equal: not a quarter. Insists on equal parts."],
     show="Show 3 shapes: 4 equal parts, 4 parts not equal, 3 parts. “Which shows a quarter? How do you know?”",
     stems="“The whole is split into 4 equal parts.” “1 part is a quarter.” “It is not a quarter: the parts are not equal.”",
     support="Paper squares, circles and strips to fold; counters and 4 plates.",
@@ -213,7 +214,7 @@ attach(L, {
     "exit": [
         N("In this problem we color 1 quarter and write it.", "4 equal parts, 1 colored: 1 over 4.", ["Color 1 part.", "Write 1 on top, 4 on the bottom."],
           "Read the question aloud.", "Read aloud. Allow a paper square.", "Writing 4 over 1. Note it; do not correct during the exit ticket.",
-          reveals="Recognises and writes 1 quarter.", tools=[FB(4)]),
+          reveals="Recognizes and writes 1 quarter.", tools=[FB(4)]),
         N("In this problem the parts are not equal.", "4 parts, not equal: not a quarter.", ["Count the parts: 4.", "Same size? No.", "Circle no."],
           "Read the question aloud.", "Read aloud.", "Circling yes. Note it for tomorrow: equal parts again.", reveals="Insists on equal parts.", tools=[FB(4)]),
     ],

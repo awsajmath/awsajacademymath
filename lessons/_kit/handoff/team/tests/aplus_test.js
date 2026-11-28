@@ -15,6 +15,8 @@
 // page follows the finger, tap to focus, + − page ⇟), band across views with ink per view, dock edges by dragging the title bar,
 // the divider, remembered after a reload, split left / right, shadow tab (tap in, tap out to the same place and size), Tidy,
 // overlay tool, at most 5 tool tabs (toast), fold / resize the deck (remembered).
+// Readable drawings (tool_read; --no-readable skips): the Tools-menu tools on g2-multiples-of-10 at 1036x710 and 1366x768: the smallest
+// drawing text >= 14 / 18 px and bigger with A+, not cut off, a band without scrolling, the problem's own set-up.
 // Screenshots (deviceScaleFactor 1, jpg) -> lessons/_kit/handoff/team/qa/aplus/ with --shots.
 'use strict';
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
@@ -526,7 +528,7 @@ async function features(browser, slug, W, H, theme) {
     await p.click('#apLessonMenu [data-cmd=settings]'); await settle(p);
     ok(await p.evaluate(() => document.querySelector('#apSet').classList.contains('on')), `${label}: Lesson ▾ → Settings`);
     await p.click('#apSet .sh-h [data-x]'); await settle(p);
-    // every bar button: a line icon and a word; 🪄 Colour and ✨ Reveal look different; captions >= 13 px
+    // every bar button: a line icon and a word; 🪄 Color and ✨ Reveal look different; captions >= 13 px
     const bb = await p.evaluate(() => {
       const btns = [...document.querySelectorAll('#apbar button')].filter(b => !b.hidden && b.getBoundingClientRect().width && !/^ap(Prev|Next)$/.test(b.id));   // ◀ ▶ frame the problem's name
       const cap = [...document.querySelectorAll('#apbar .ap-cl > i')].map(i => parseFloat(getComputedStyle(i).fontSize));
@@ -536,7 +538,7 @@ async function features(browser, slug, W, H, theme) {
     });
     ok(!bb.bad.length, `${label}: every bar button has an icon and a word (${bb.bad.join(', ')})`);
     ok(bb.cap.length >= 3 && bb.cap.every(f => f >= 13), `${label}: bar captions >= 13 px ${JSON.stringify(bb.cap)}`);
-    ok(bb.magic[0] === 'Colour' && bb.magic[1] === 'Reveal' && bb.magic[2] && bb.magic[3], `${label}: Magic colour and Magic answer labelled and different ${JSON.stringify(bb.magic)}`);
+    ok(bb.magic[0] === 'Color' && bb.magic[1] === 'Reveal' && bb.magic[2] && bb.magic[3], `${label}: Magic colour and Magic answer labelled and different ${JSON.stringify(bb.magic)}`);
     // feedback 💬 from the bar, a tool and a problem
     await p.click('#apFbB', { timeout: 6000 }); await settle(p);
     ok(await p.evaluate(() => document.querySelector('#fbm').classList.contains('open')), `${label}: 💬 opens the feedback dialog`);
@@ -848,6 +850,45 @@ async function oneSheet(browser, slug, W, H, theme) {
   await ctx.close();
 }
 
+/* ------------------------------------------------------------------ readable drawings (tool_read): the tools a teacher
+   opens from the Tools menu on g2-multiples-of-10 (I Do 2, "16 × 10 with ten frames"). At 1036 x 710 every tool's smallest
+   drawing text is >= 14 px (>= 18 px at 1366 x 768) and grows with A+; the drawing is not cut off at the sides; a band tool
+   (number line, bar model) shows its whole drawing without scrolling; the tool opens with the problem's own set-up. */
+const READ_TOOLS = ['numberline', 'barmodel', 'multchart', 'tenframe', 'partwhole', 'countingstick', 'bundles', 'hundred', 'pvchart'];
+async function readable(browser, W, H, theme) {
+  const slug = 'g2-multiples-of-10', min = W >= 1300 ? 18 : W >= 1100 ? 16 : 14, label = `readable ${W}x${H} ${theme}`;
+  if (!fs.existsSync(path.resolve(__dirname, '../../../../', slug))) return;
+  for (const k of READ_TOOLS) {
+    const { ctx, p } = await open(browser, slug, W, H, theme, '#slide=8');
+    try {
+      await p.evaluate(() => { try { localStorage.setItem('awsajPlayer:toolTips', '0'); } catch (e) { } });
+      await p.evaluate(k => AwsajAplus.openTool({ k }), k); await settle(p); await p.waitForTimeout(500);
+      const m = () => p.evaluate(k => {
+        const el = [...document.querySelectorAll('.panel.wyp')].find(x => x._tk && x._tk.def.key === k), t = el && el._tk; if (!t) return null;
+        const svg = t.svg(), sc = svg && svg.getScreenCTM() ? svg.getScreenCTM().a : 0, pr = el.getBoundingClientRect(), sr = svg.getBoundingClientRect(), main = t.root.querySelector('.wy-main');
+        const px = [...svg.querySelectorAll('text')].filter(x => x.textContent.trim() && x.getBBox().width > 0).map(x => parseFloat(getComputedStyle(x).fontSize) * sc);
+        return { z: t.z, cfg: t.cfg, min: px.length ? Math.min(...px) : null, n: px.length, inSide: sr.left >= pr.left - 1 && sr.right <= pr.right + 1, scroll: main.scrollHeight > main.clientHeight + 1, place: t.def.place };
+      }, k);
+      const a = await m();
+      if (!ok(!!a, `${label} ${k}: opens from the Tools menu`)) continue;
+      if (a.n) ok(a.min >= min - 0.05, `${label} ${k}: smallest drawing text ${a.min.toFixed(1)} px >= ${min}`);
+      ok(a.inSide, `${label} ${k}: the drawing is not cut off at the sides`);
+      if (a.place === 'band') ok(!a.scroll, `${label} ${k}: the band shows the whole drawing without scrolling`);
+      if (k === 'bundles') ok(a.cfg.tens === 16, `${label} ${k}: opens with the problem's set-up (16 tens) ${JSON.stringify(a.cfg)}`);
+      if (k === 'hundred') ok(a.cfg.multiples === 10, `${label} ${k}: a lesson about multiples of 10 shades the multiples of 10 ${JSON.stringify(a.cfg)}`);
+      // A+ (Bigger writing): the drawing's text grows too
+      await p.evaluate(k => { const el = [...document.querySelectorAll('.panel.wyp')].find(x => x._tk && x._tk.def.key === k); el._tk.setZoom(el._tk.z + 0.15); }, k);
+      await p.waitForTimeout(450);
+      const b = await m();
+      if (a.n && b.n) ok(b.min > a.min + 0.5, `${label} ${k}: A+ makes the drawing's text bigger (${a.min.toFixed(1)} -> ${b.min.toFixed(1)} px)`);
+      await p.evaluate(k => { const el = [...document.querySelectorAll('.panel.wyp')].find(x => x._tk && x._tk.def.key === k); el._tk.setZoom(1); }, k);
+      await inv(p, `${label} ${k}`);
+      if (W === 1036) await shot(p, `readable-${k}-${W}x${H}-${theme}`);
+    } catch (e) { ok(false, `${label} ${k}: ${e.message.split('\n')[0]}`); }
+    await ctx.close();
+  }
+}
+
 (async () => {
   const browser = await chromium.launch();
   if (flag('--one-sheet-only')) {
@@ -866,6 +907,7 @@ async function oneSheet(browser, slug, W, H, theme) {
   }
   const FS = [[1920, 1080, 'light'], [1366, 768, 'dark'], [1160, 825, 'light']].filter(f => SIZES.some(s => s[0] === f[0]));
   if (!flag('--no-features')) for (const slug of feat) for (const [W, H, t] of FS) await features(browser, slug, W, H, t);
+  if (!flag('--no-readable')) for (const [W, H, t] of [[1036, 710, 'light'], [1366, 768, 'dark']]) { console.log(`readable ${W}x${H} ${t}`); await readable(browser, W, H, t); }
   if (!flag('--no-gaps')) for (const [W, H] of SIZES) for (const t of THEMES) { console.log(`gaps ${W}x${H} ${t}`); await gaps(browser, opt('--gaps') || 'g2-hundreds', W, H, t); }
   if (!flag('--no-one-sheet')) for (const [W, H] of SIZES) for (const t of THEMES) { console.log(`one sheet ${W}x${H} ${t}`); await oneSheet(browser, opt('--one-sheet') || 'g2-hundreds', W, H, t); }
   await browser.close();
