@@ -1,0 +1,155 @@
+#!/usr/bin/env python3
+"""Group view: one printable page per lesson for the adult leading ONE group (HANDOFF_STREAMS 4.4).
+
+    cd lessons/_kit && python3 render_group.py            # every built lesson folder gets lessons/<slug>/group.html
+    cd lessons/_kit && python3 render_group.py G5_Divide  # only lessons whose id starts with this
+
+Light: reads lessons.py only and writes group.html next to the lesson's index.html. It never re-renders slides or
+sheets. The same view works for a teacher or an instructional assistant: the group's level, the small step, the model,
+the key questions, the exit ticket and a short script. Large on screen (Promethean board), one page when printed.
+"""
+import html, os, re, sys
+
+KIT = os.path.dirname(os.path.abspath(__file__))
+LESSONS_DIR = os.path.dirname(KIT)
+os.chdir(KIT)
+sys.path.insert(0, KIT)
+import lessons
+from render_site import slug
+
+GID = {'PK4': 'PK', 'Kindergarten': 'K', 'Grade 1': 'G1', 'Grade 2': 'G2', 'Grade 3': 'G3', 'Grade 4': 'G4', 'Grade 5': 'G5'}
+
+
+def text(h):
+    t = re.sub(r'<[^>]+>', ' ', h or '')
+    t = html.unescape(re.sub(r'\s+', ' ', t)).strip()
+    return t.replace('—', ', ').replace(' ,', ',')
+
+
+def sections(h):
+    """'<h4>A</h4>..<h4>B</h4>..' -> {A: text}."""
+    out = {}
+    parts = re.split(r'<h4>(.*?)</h4>', h or '')
+    for i in range(1, len(parts) - 1, 2):
+        out[text(parts[i])] = parts[i + 1]
+    return out
+
+
+def clip(t, n):
+    if len(t) <= n: return t
+    cut = t[:n].rsplit('. ', 1)[0]
+    return (cut if len(cut) > n // 2 else t[:n].rsplit(' ', 1)[0]) + ('.' if not cut.endswith('.') else '')
+
+
+def svg(s, cls):
+    if not s: return ''
+    s = re.sub(r'<i class="gspace"[^>]*></i>', '', s)            # the sheet's writing-space spacers
+    s = re.sub(r'^(\s*<svg)\s+style="min-height:[^"]*"', r'\1', s)  # and its min-height on the picture
+    s = re.sub(r'\s(width|height)="[^"]*"', '', s, count=2)   # scale with CSS
+    return f'<div class="{cls}">{s}</div>'
+
+
+def item(x, n):
+    a = x.get('a')
+    a = text(a) if isinstance(a, str) else ', '.join(text(str(v)) for v in a) if isinstance(a, (list, tuple)) else ''
+    return (f'<li><span class="n">{n}</span><div><p>{html.escape(text(x.get("prompt")))}</p>{svg(x.get("svg"), "pic")}'
+            f'{f"<p class=a>Answer: <b>{html.escape(a)}</b></p>" if a else ""}</div></li>')
+
+
+PAGE = '''<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Group view · {title}</title>
+<style>
+@font-face{{font-family:Lexend;src:url(../player/fonts/lexend-400.woff) format("woff");font-weight:400}}
+@font-face{{font-family:Lexend;src:url(../player/fonts/lexend-700.woff) format("woff");font-weight:700}}
+@font-face{{font-family:Andika;src:url(../player/fonts/andika-400.woff) format("woff");font-weight:400}}
+:root{{--ink:#1A1614;--ink2:#5A524A;--line:#D9D0C2;--bg:#FBF7EF;--paper:#fff;--hi:#FFF4DC}}
+*{{box-sizing:border-box}}
+body{{margin:0;background:var(--bg);color:var(--ink);font:20px/1.4 Lexend,system-ui,sans-serif}}
+main{{max-width:1500px;margin:0 auto;padding:18px 24px 30px}}
+header{{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;border-bottom:3px solid var(--ink);padding-bottom:8px;margin-bottom:12px}}
+h1{{font-size:34px;margin:0}} .lv{{font-size:22px;font-weight:700;background:var(--ink);color:#FBF7EF;border-radius:10px;padding:2px 12px}}
+.meta{{color:var(--ink2);font-size:17px;width:100%}} .ican{{font-size:22px;font-weight:700;width:100%;margin:2px 0 0}}
+.grid{{display:grid;grid-template-columns:1fr 1fr;gap:14px}}
+section{{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:10px 14px}}
+h2{{font-size:22px;margin:0 0 6px}} p{{margin:4px 0}}
+.model{{display:flex;gap:14px;align-items:flex-start}} .model .pic{{flex:0 0 34%}} .pic>svg{{display:block;width:100%;height:240px}}
+.rule{{font-weight:700;background:var(--hi);border-radius:8px;padding:4px 8px}} .voc b{{font-weight:700}}
+ol.q{{list-style:none;margin:0;padding:0;display:grid;gap:8px}} ol.q li{{display:flex;gap:10px}} ol.q .n{{font-weight:700;min-width:26px;height:26px;border-radius:13px;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:15px}}
+ol.q .pic{{max-width:420px}} ol.q .pic>svg{{height:150px}} .a{{color:#2E5D34}}
+.script p{{margin:3px 0}} .script b{{display:inline-block;min-width:110px}} .time{{color:var(--ink2);font-size:17px}}
+.bar{{display:flex;gap:10px;margin:0 0 10px}} .bar a,.bar button{{font:inherit;font-size:17px;min-height:48px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:var(--paper);color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;cursor:pointer}}
+@media (max-width:900px){{.grid{{grid-template-columns:1fr}}}}
+@media print{{
+ @page{{size:A4 portrait;margin:9mm}}
+ body{{background:#fff;font-size:10.5pt;line-height:1.3}} main{{padding:0;max-width:none}} .bar{{display:none}}
+ h1{{font-size:17pt}} .lv{{font-size:12pt}} .meta{{font-size:9pt}} .ican{{font-size:11.5pt}} h2{{font-size:12pt;margin-bottom:3px}}
+ header{{margin-bottom:6px;padding-bottom:4px}} .grid{{gap:6px}} section{{padding:5px 8px;border-radius:8px;break-inside:avoid}}
+ .grid{{grid-template-columns:1fr 1fr}} .pic>svg{{height:110px}} ol.q .pic{{float:right;margin:0 0 2px 6px;width:36%}} ol.q .pic>svg{{height:66px}} ol.q li>div{{flex:1;overflow:hidden}} ol.q{{gap:3px}} .model{{flex-direction:column;gap:4px}} .model .pic{{flex:none;width:60%}} ol.q .n{{min-width:18px;height:18px;font-size:9pt}}
+ .time{{font-size:9pt}} .script b{{min-width:0}}
+}}
+</style>
+</head>
+<body>
+<!-- Group view: generated by lessons/_kit/render_group.py from lessons.py. Do not hand-edit. -->
+<main>
+<div class="bar"><a href="index.html#slides">Open the lesson</a><button onclick="print()">Print this page</button></div>
+<header><h1>{title}</h1><span class="lv">Level {level}</span><span class="meta">{wrm} · {ccss} · Group view: for the adult leading one group (teacher or instructional assistant)</span>
+<p class="ican">{ican}</p></header>
+<div class="grid">
+<section class="script"><h2>Short script</h2>{script}
+<p class="time">12-minute rotation: model 3 min · together 4 min · try 3 min · exit ticket 2 min. Whole class or longer groups: same order, more time.</p></section>
+<section><h2>The model</h2><div class="model">{model_pic}<div><p class="rule">{rule}</p>{stem}{vocab}</div></div></section>
+<section><h2>Key questions (do together)</h2><ol class="q">{questions}</ol></section>
+<section><h2>Exit ticket</h2><ol class="q">{exit}</ol>{watch}</section>
+</div>
+</main>
+</body>
+</html>
+'''
+
+
+def page(L):
+    lg = sections(L.get('learn_guide'))
+    g = L.get('guide') or {}
+
+    def line(label, key, src, n=200):
+        t = clip(text(src.get(key, '')), n)
+        return f'<p><b>{label}</b> {html.escape(t)}</p>' if t else ''
+    script = (line('Say:', 'Introduce', lg, 160) + line('Teach:', 'Teaching point', lg, 260) + line('They say:', 'Students say', lg, 140)
+              + line('If stuck:', 'Tier 2 access', lg, 170) + line('Language:', 'ELL access', lg, 150))
+    watch_t = clip(text(lg.get('Watch for', '')), 200)
+    intro = L.get('intro') or {}
+    vocab = intro.get('vocab') or []
+    rule = text(intro.get('rule'))
+    stem = text(intro.get('stem'))
+    wm = re.search(r'Year (\d)|Reception', L.get('wrm') or '')
+    return PAGE.format(
+        title=html.escape(L['title']), level=GID.get(L['grade'], L['grade']), ican=html.escape(text(L.get('ican'))),
+        wrm=html.escape(L.get('wrm') or ''), ccss=html.escape(L.get('ccss') or ''), script=script or '<p>Follow the lesson slides.</p>',
+        model_pic=svg(intro.get('svg'), 'pic'), rule=html.escape(rule),
+        stem=f'<p>Sentence stem: <b>{html.escape(stem)}</b></p>' if stem else '',
+        vocab=('<p class="voc">' + '; '.join(f'<b>{html.escape(text(w))}</b>: {html.escape(text(d))}' for w, d in vocab[:3]) + '</p>') if vocab else '',
+        questions=''.join(item(x, i + 1) for i, x in enumerate((L.get('wedo') or [])[:3])),
+        exit=''.join(item(x, i + 1) for i, x in enumerate((L.get('exit') or [])[:2])),
+        watch=f'<p><b>Watch for:</b> {html.escape(watch_t)}</p>' if watch_t else '')
+
+
+def main():
+    only = sys.argv[1] if len(sys.argv) > 1 else ''
+    n = 0
+    for L in lessons.LESSONS:
+        if only and not L['id'].startswith(only): continue
+        d = os.path.join(LESSONS_DIR, slug(L))
+        if not os.path.exists(os.path.join(d, 'index.html')): continue
+        with open(os.path.join(d, 'group.html'), 'w', encoding='utf-8') as f:
+            f.write(page(L))
+        n += 1
+    print(f'{n} group views written')
+
+
+if __name__ == '__main__':
+    main()

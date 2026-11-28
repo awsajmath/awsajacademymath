@@ -1207,6 +1207,7 @@
           (isTool(S.active) && W[kOf(S.active)] && !isOut(W[kOf(S.active)]) ? row('pop', 'float', `Float “${esc(meta(S.active).name)}”`) : '') +
           (Object.keys(W).length ? row('closetools', 'x', 'Close all tools') : '') +
           `<h6>Whole lesson</h6>` + row('print', 'print', 'Print checklist', 'Shift P') + row('whole', 'book', 'Whole guide') +
+          row('group', 'print', 'Group view<small>one group, one page: opens a new tab</small>') +
           (L.sheet ? row('pdf', 'pdf', 'The sheet PDF<small>opens a new tab</small>') : '') + row('fs', 'fs', 'Full screen', 'F') +
           row('home', 'path', esc(back)) + `</div>` +
           `<div class="lm-f"><button class="ap-btn" data-cmd="settings">${ic('gear')}<span>Settings</span></button><button class="ap-btn" data-cmd="feedback">${ic('chat')}<span>Feedback</span></button></div>`;
@@ -1232,6 +1233,7 @@
       if (c === 'answer') { if (view === 'slides') $('#ansBtn').click(); else toast('The answer button is for the slides.'); renderPos(); }
       if (c === 'extra') { P.extraPractice(); setTimeout(renderBits, 60); }
       if (c === 'big') { if (view !== 'slides') setView('slides'); setTimeout(() => $('#pkBig').click(), 150); }
+      if (c === 'group') window.open(new URL('group.html', location.href).href, '_blank', 'noopener');
       if (c === 'pdf') { if (L.sheet) window.open(L.sheet, '_blank', 'noopener'); }
       if (c === 'fs') $('#fs').click();
       if (c === 'home') location.href = new URL('../../index.html', location.href).href;
