@@ -164,7 +164,7 @@ def main():
         o += [f"| {key} | {what} | {why} | {'yes' if key in approved else 'no'} |" for key, _, what, why in rows]
         o.append('')
     if not left: o.append('None.')
-    txt = '\n'.join(o).replace('—', ',') + '\n'
+    txt = '\n'.join(o).replace('\u2014', ',') + '\n'
     open(os.path.join(S.HERE, 'coverage.md'), 'w', encoding='utf-8').write(txt)
     print(f"coverage.md: {len(std)} standards, {len(steps)} steps, {len(left)} leftovers, {len(open_left)} without an approved exception")
     for k, rows in by.items(): print(f'  {k}: {len(rows)}')
