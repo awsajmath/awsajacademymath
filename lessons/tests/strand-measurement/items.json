@@ -1,0 +1,1116 @@
+{
+ "about": "Strand test items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer.",
+ "strand": "Measurement",
+ "slug": "measurement",
+ "pass_mark": 2,
+ "grades": [
+  "PK",
+  "K",
+  "G1",
+  "G2",
+  "G3",
+  "G4",
+  "G5"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "paper": {
+  "A": "strand-measurement/A.pdf",
+  "B": "strand-measurement/B.pdf"
+ },
+ "forms": {
+  "A": {
+   "name": "Form A (pre)",
+   "sections": [
+    {
+     "grade": "PK",
+     "title": "PK4",
+     "items": [
+      {
+       "id": "MEA-PK-A1",
+       "n": 1,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Choose the bigger ball.",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "read_aloud": "Look at the balls. Which ball is bigger? A or B?",
+       "picture": "Two balls side by side on the same line: ball A is small, ball B is big",
+       "source_lesson": "pk-compare-size"
+      },
+      {
+       "id": "MEA-PK-A2",
+       "n": 2,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Choose the heavier fruit.",
+       "kind": "choice",
+       "choices": [
+        "Strawberry",
+        "Melon"
+       ],
+       "answer": "Melon",
+       "accept": [
+        "Melon",
+        "melon"
+       ],
+       "read_aloud": "Look at the balance. Which is heavier, the strawberry or the melon?",
+       "picture": "A balance scale: a strawberry on the left pan that is up high, a melon on the right pan that hangs low",
+       "source_lesson": "pk-compare-mass"
+      },
+      {
+       "id": "MEA-PK-A3",
+       "n": 3,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Choose the longest ribbon.",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C"
+       ],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "read_aloud": "Look at the ribbons. They start at the same line. Which ribbon is the longest? A, B or C?",
+       "picture": "Three ribbons stacked, all starting at one dashed start line: A is middle length, B is the longest, C is the shortest",
+       "source_lesson": "pk-compare-length"
+      }
+     ]
+    },
+    {
+     "grade": "K",
+     "title": "Kindergarten",
+     "items": [
+      {
+       "id": "MEA-K-A1",
+       "n": 1,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "How many cubes balance the apple?",
+       "kind": "measure",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4",
+        "4 cubes",
+        "4cubes",
+        "four",
+        "four cubes"
+       ],
+       "read_aloud": "The apple and the cubes balance. How many cubes balance the apple?",
+       "picture": "A level seesaw scale: an apple on the left, a tower of 4 cubes on the right",
+       "source_lesson": "k-compare-mass"
+      },
+      {
+       "id": "MEA-K-A2",
+       "n": 2,
+       "ccss": [
+        "K.MD.A.1",
+        "K.MD.A.2"
+       ],
+       "prompt": "Choose the longer cube train.",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "read_aloud": "Both trains start at the line. Which train is longer, A or B?",
+       "picture": "Two cube trains lying flat, both starting at the same start line: train A is 5 cubes, train B is 8 cubes",
+       "source_lesson": "k-compare-lengths-and-heights"
+      },
+      {
+       "id": "MEA-K-A3",
+       "n": 3,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the container with the greater capacity.",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b",
+        "the bucket",
+        "bucket"
+       ],
+       "read_aloud": "Look at A and B. Count the cups each one holds. Circle the container with the greater capacity.",
+       "picture": "holds_row([('mug', 3, 'A'), ('bucket', 6, 'B')]): a mug (3 cups) and a bucket (6 cups), letters A and B",
+       "source_lesson": "k-compare-capacity"
+      }
+     ]
+    },
+    {
+     "grade": "G1",
+     "title": "Grade 1",
+     "items": [
+      {
+       "id": "MEA-G1-A1",
+       "n": 1,
+       "ccss": [
+        "1.MD.A.2"
+       ],
+       "prompt": "How long is the crayon?",
+       "kind": "measure",
+       "choices": [],
+       "answer": "9 cm",
+       "accept": [
+        "9 cm",
+        "9cm",
+        "9 centimeters",
+        "9",
+        "nine",
+        "nine centimeters"
+       ],
+       "read_aloud": "Look at the ruler. How long is the crayon in centimeters?",
+       "picture": "A crayon lying on a centimeter ruler; the crayon starts at 0 and ends at 9",
+       "source_lesson": "g1-compare-lengths-and-heights"
+      },
+      {
+       "id": "MEA-G1-A2",
+       "n": 2,
+       "ccss": [
+        "1.MD.B.3"
+       ],
+       "prompt": "Write the time on the clock.",
+       "kind": "time",
+       "choices": [],
+       "answer": "4:30",
+       "accept": [
+        "4:30",
+        "4 30",
+        "four thirty",
+        "half past 4",
+        "half past four"
+       ],
+       "read_aloud": "Look at the clock. What time is it?",
+       "picture": "A clock face: the hour hand is halfway between 4 and 5, the minute hand points to 6",
+       "source_lesson": "g1-o-clock-and-half-past"
+      },
+      {
+       "id": "MEA-G1-A3",
+       "n": 3,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "prompt": "Order the towers, starting with the tallest.",
+       "kind": "text",
+       "choices": [],
+       "answer": "B, C, A",
+       "accept": [
+        "B, C, A",
+        "B C A",
+        "BCA",
+        "B,C,A",
+        "b, c, a",
+        "b c a",
+        "bca"
+       ],
+       "read_aloud": "Look at towers A, B and C. Write the letters in order. Start with the tallest.",
+       "picture": "towers([5, 9, 7]): three cube towers A, B and C on one line (5, 9 and 7 cubes); 3 letter boxes",
+       "source_lesson": "g1-order-lengths-and-heights"
+      }
+     ]
+    },
+    {
+     "grade": "G2",
+     "title": "Grade 2",
+     "items": [
+      {
+       "id": "MEA-G2-A1",
+       "n": 1,
+       "ccss": [
+        "2.MD.A.1"
+       ],
+       "prompt": "Measure the crayon to the nearest centimeter.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "6 cm",
+       "accept": [
+        "6 cm",
+        "6cm",
+        "6 centimeters",
+        "about 6 cm",
+        "about 6",
+        "6",
+        "six",
+        "six centimeters"
+       ],
+       "read_aloud": "The crayon starts at 0. Which centimeter mark is the end closest to?",
+       "picture": "A crayon on a centimeter ruler from 0 to 8; the crayon starts at 0 and ends between 5 and 6, much closer to 6",
+       "source_lesson": "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit"
+      },
+      {
+       "id": "MEA-G2-A2",
+       "n": 2,
+       "ccss": [
+        "2.MD.B.5"
+       ],
+       "prompt": "How many cm longer is the red ribbon than the blue ribbon?",
+       "kind": "measure",
+       "choices": [],
+       "answer": "25 cm",
+       "accept": [
+        "25 cm",
+        "25cm",
+        "25 centimeters",
+        "25",
+        "twenty-five",
+        "twenty five",
+        "twenty-five centimeters",
+        "twenty five centimeters"
+       ],
+       "read_aloud": "The red ribbon is 63 centimeters. The blue ribbon is 38 centimeters. How many centimeters longer is the red ribbon?",
+       "picture": "A comparison bar model: a bar for the blue ribbon (38 cm) and a longer bar for the red ribbon (63 cm), both from one start line, the gap marked ?",
+       "source_lesson": "g2-solve-longer-by-problems-using-bar-models"
+      },
+      {
+       "id": "MEA-G2-A3",
+       "n": 3,
+       "ccss": [
+        "2.MD.C.8"
+       ],
+       "prompt": "How much money is there?",
+       "kind": "money",
+       "choices": [],
+       "answer": "6 QR 85 dh",
+       "accept": [
+        "6 QR 85 dh",
+        "6QR 85dh",
+        "6 QR and 85 dh",
+        "6 riyals 85 dirhams",
+        "6 riyals and 85 dirhams",
+        "six riyals and eighty-five dirhams",
+        "685 dh",
+        "685 dirhams"
+       ],
+       "read_aloud": "Here are 2 notes and 3 coins. How much money is there altogether, in riyals and dirhams?",
+       "picture": "A 5 QR note, a 1 QR note, a 50 dh coin, a 25 dh coin and a 10 dh coin, each labeled with its value",
+       "source_lesson": "g2-pounds-and-pence-us-dollars-cents"
+      }
+     ]
+    },
+    {
+     "grade": "G3",
+     "title": "Grade 3",
+     "items": [
+      {
+       "id": "MEA-G3-A1",
+       "n": 1,
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "prompt": "Write the time on the clock.",
+       "kind": "time",
+       "choices": [],
+       "answer": "8:35",
+       "accept": [
+        "8:35",
+        "8 35",
+        "eight thirty-five",
+        "eight thirty five",
+        "25 to 9",
+        "twenty-five to nine"
+       ],
+       "read_aloud": "Look at the clock. What time is it?",
+       "picture": "A clock face with minute marks: the hour hand is between 8 and 9, the minute hand points to 7",
+       "source_lesson": "g3-convert-between-analogue-and-digital-times"
+      },
+      {
+       "id": "MEA-G3-A2",
+       "n": 2,
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "prompt": "Find the time 35 minutes after 2:45 p.m.",
+       "kind": "time",
+       "choices": [],
+       "answer": "3:20 p.m.",
+       "accept": [
+        "3:20 p.m.",
+        "3:20 pm",
+        "3:20pm",
+        "3:20 PM",
+        "3:20",
+        "3 20",
+        "twenty past 3",
+        "twenty past three"
+       ],
+       "read_aloud": "It is 2:45 in the afternoon. What time is it 35 minutes later?",
+       "picture": "A time number line: 2:45 at the start, a jump of 15 minutes to 3:00, then a jump of 20 minutes to a blank end box",
+       "source_lesson": "g3-convert-between-analogue-and-digital-times"
+      },
+      {
+       "id": "MEA-G3-A3",
+       "n": 3,
+       "ccss": [
+        "3.MD.D.8"
+       ],
+       "prompt": "Find the perimeter of the rectangle.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "26 cm",
+       "accept": [
+        "26 cm",
+        "26cm",
+        "26 centimeters",
+        "26",
+        "twenty-six",
+        "twenty six",
+        "twenty-six centimeters",
+        "twenty six centimeters"
+       ],
+       "read_aloud": "The rectangle is 8 centimeters long and 5 centimeters wide. What is the perimeter?",
+       "picture": "A rectangle with sides labeled 8 cm and 5 cm",
+       "source_lesson": "g3-perimeter-of-a-rectangle"
+      }
+     ]
+    },
+    {
+     "grade": "G4",
+     "title": "Grade 4",
+     "items": [
+      {
+       "id": "MEA-G4-A1",
+       "n": 1,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the area of the shaded rectangle.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "20 cm²",
+       "accept": [
+        "20 cm²",
+        "20 cm2",
+        "20 sq cm",
+        "20 square cm",
+        "20 square centimeters",
+        "20cm²",
+        "20cm2",
+        "20 squares",
+        "20",
+        "twenty",
+        "twenty square centimeters"
+       ],
+       "read_aloud": "Each square is 1 square centimeter. What is the area of the shaded rectangle?",
+       "picture": "A grid of 1 cm squares with a shaded rectangle 5 squares long and 4 squares wide",
+       "source_lesson": "g4-area-of-rectangles"
+      },
+      {
+       "id": "MEA-G4-A2",
+       "n": 2,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Convert 3 kg 450 g to grams.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "3,450 g",
+       "accept": [
+        "3,450 g",
+        "3,450g",
+        "3450 g",
+        "3450g",
+        "3,450 grams",
+        "3450 grams",
+        "3,450",
+        "3450",
+        "three thousand four hundred fifty",
+        "three thousand four hundred fifty grams"
+       ],
+       "read_aloud": "1 kilogram is 1,000 grams. Write 3 kilograms 450 grams in grams.",
+       "picture": "A bar split into 4 parts: 1,000 g, 1,000 g, 1,000 g and 450 g, with the whole labeled 3 kg 450 g",
+       "source_lesson": "g4-kilograms-and-kilometres"
+      },
+      {
+       "id": "MEA-G4-A3",
+       "n": 3,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the area of the shape.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "39 cm²",
+       "accept": [
+        "39 cm²",
+        "39 cm2",
+        "39 sq cm",
+        "39 square cm",
+        "39 square centimeters",
+        "39cm²",
+        "39cm2",
+        "39",
+        "thirty-nine",
+        "thirty nine",
+        "thirty-nine square centimeters"
+       ],
+       "read_aloud": "The dashed line splits the shape into rectangle A and rectangle B. What is the area of the whole shape?",
+       "picture": "An L-shape with all 6 sides labeled (going round: 3 cm, 4 cm, 6 cm, 3 cm, 9 cm, 7 cm); a dashed line splits it into rectangle A (3 cm by 7 cm) and rectangle B (6 cm by 3 cm)",
+       "source_lesson": "g4-area-of-compound-shapes"
+      }
+     ]
+    },
+    {
+     "grade": "G5",
+     "title": "Grade 5",
+     "items": [
+      {
+       "id": "MEA-G5-A1",
+       "n": 1,
+       "ccss": [
+        "5.MD.C.3",
+        "5.MD.C.4"
+       ],
+       "prompt": "Count the cubes in the prism.",
+       "kind": "number",
+       "choices": [],
+       "answer": "16",
+       "accept": [
+        "16",
+        "16 cubes",
+        "16cubes",
+        "16 cubic units",
+        "16 cm³",
+        "sixteen",
+        "sixteen cubes",
+        "sixteen cubic units"
+       ],
+       "read_aloud": "Look at the prism and its layers. How many cubes make the prism?",
+       "picture": "A rectangular prism built from unit cubes, 4 long, 2 wide and 2 high, shown next to its 2 layers set apart so every cube can be seen",
+       "source_lesson": "g5-volume-counting-cubes"
+      },
+      {
+       "id": "MEA-G5-A2",
+       "n": 2,
+       "ccss": [
+        "5.MD.C.5",
+        "5.MD.C.5.A",
+        "5.MD.C.5.B"
+       ],
+       "prompt": "Find the volume of the prism.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "42 cm³",
+       "accept": [
+        "42 cm³",
+        "42 cm3",
+        "42 cubic cm",
+        "42 cubic centimeters",
+        "42cm³",
+        "42cm3",
+        "42",
+        "forty-two",
+        "forty two",
+        "forty-two cubic centimeters"
+       ],
+       "read_aloud": "The prism is 7 centimeters long, 2 centimeters wide and 3 centimeters high. What is the volume?",
+       "picture": "A rectangular prism with edges labeled 7 cm, 2 cm and 3 cm",
+       "source_lesson": "g5-volume-of-a-cuboid"
+      },
+      {
+       "id": "MEA-G5-A3",
+       "n": 3,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "prompt": "Convert 3,600 m to kilometers.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "3.6 km",
+       "accept": [
+        "3.6 km",
+        "3.6km",
+        "3.6 kilometers",
+        "3.60 km",
+        "3.6",
+        "3.60",
+        "3 and 6 tenths km",
+        "three and six tenths kilometers"
+       ],
+       "read_aloud": "1 kilometer is 1,000 meters. Write 3,600 meters in kilometers.",
+       "picture": "A conversion ladder: km, m, cm, mm from top to bottom, with × 1,000, × 100, × 10 going down and ÷ going up",
+       "source_lesson": "g5-convert-metric-measures"
+      }
+     ]
+    }
+   ]
+  },
+  "B": {
+   "name": "Form B (post)",
+   "sections": [
+    {
+     "grade": "PK",
+     "title": "PK4",
+     "items": [
+      {
+       "id": "MEA-PK-B1",
+       "n": 1,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Choose the smaller camel.",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "read_aloud": "Look at the camels. Which camel is smaller? A or B?",
+       "picture": "Two camels side by side on the same line: camel A is big, camel B is small",
+       "source_lesson": "pk-compare-size"
+      },
+      {
+       "id": "MEA-PK-B2",
+       "n": 2,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Choose the lighter one.",
+       "kind": "choice",
+       "choices": [
+        "Feather",
+        "Book"
+       ],
+       "answer": "Feather",
+       "accept": [
+        "Feather",
+        "feather"
+       ],
+       "read_aloud": "Look at the balance. Which is lighter, the feather or the book?",
+       "picture": "A balance scale: a feather on the left pan that is up high, a book on the right pan that hangs low",
+       "source_lesson": "pk-compare-mass"
+      },
+      {
+       "id": "MEA-PK-B3",
+       "n": 3,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Choose the tallest tower.",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C"
+       ],
+       "answer": "C",
+       "accept": [
+        "C",
+        "c"
+       ],
+       "read_aloud": "Look at the towers. Which tower is the tallest? A, B or C?",
+       "picture": "Three cube towers standing on the same line: A is 5 cubes, B is 3 cubes, C is 8 cubes",
+       "source_lesson": "pk-compare-height"
+      }
+     ]
+    },
+    {
+     "grade": "K",
+     "title": "Kindergarten",
+     "items": [
+      {
+       "id": "MEA-K-B1",
+       "n": 1,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "How many cubes balance the car?",
+       "kind": "measure",
+       "choices": [],
+       "answer": "9",
+       "accept": [
+        "9",
+        "9 cubes",
+        "9cubes",
+        "nine",
+        "nine cubes"
+       ],
+       "read_aloud": "The car and the cubes balance. How many cubes balance the car?",
+       "picture": "A level seesaw scale: a toy car on the left, 9 cubes on the right (a column of 5 and a column of 4)",
+       "source_lesson": "k-compare-mass"
+      },
+      {
+       "id": "MEA-K-B2",
+       "n": 2,
+       "ccss": [
+        "K.MD.A.1",
+        "K.MD.A.2"
+       ],
+       "prompt": "Choose the longer cube train.",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "A",
+       "accept": [
+        "A",
+        "a"
+       ],
+       "read_aloud": "Both trains start at the line. Which train is longer, A or B?",
+       "picture": "Two cube trains lying flat, both starting at the same start line: train A is 9 cubes, train B is 6 cubes",
+       "source_lesson": "k-compare-lengths-and-heights"
+      },
+      {
+       "id": "MEA-K-B3",
+       "n": 3,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the container with the greater capacity.",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "A",
+       "accept": [
+        "A",
+        "a",
+        "the pot",
+        "pot"
+       ],
+       "read_aloud": "Look at A and B. Count the cups each one holds. Circle the container with the greater capacity.",
+       "picture": "holds_row([('pot', 5, 'A'), ('glass', 2, 'B')]): a pot (5 cups) and a glass (2 cups), letters A and B",
+       "source_lesson": "k-compare-capacity"
+      }
+     ]
+    },
+    {
+     "grade": "G1",
+     "title": "Grade 1",
+     "items": [
+      {
+       "id": "MEA-G1-B1",
+       "n": 1,
+       "ccss": [
+        "1.MD.A.2"
+       ],
+       "prompt": "How long is the crayon?",
+       "kind": "measure",
+       "choices": [],
+       "answer": "8 cm",
+       "accept": [
+        "8 cm",
+        "8cm",
+        "8 centimeters",
+        "8",
+        "eight",
+        "eight centimeters"
+       ],
+       "read_aloud": "Look at the ruler. How long is the crayon in centimeters?",
+       "picture": "A crayon lying on a centimeter ruler; the crayon starts at 0 and ends at 8",
+       "source_lesson": "g1-compare-lengths-and-heights"
+      },
+      {
+       "id": "MEA-G1-B2",
+       "n": 2,
+       "ccss": [
+        "1.MD.B.3"
+       ],
+       "prompt": "Write the time on the clock.",
+       "kind": "time",
+       "choices": [],
+       "answer": "7:30",
+       "accept": [
+        "7:30",
+        "7 30",
+        "seven thirty",
+        "half past 7",
+        "half past seven"
+       ],
+       "read_aloud": "Look at the clock. What time is it?",
+       "picture": "A clock face: the hour hand is halfway between 7 and 8, the minute hand points to 6",
+       "source_lesson": "g1-o-clock-and-half-past"
+      },
+      {
+       "id": "MEA-G1-B3",
+       "n": 3,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "prompt": "Order the towers, starting with the tallest.",
+       "kind": "text",
+       "choices": [],
+       "answer": "A, C, B",
+       "accept": [
+        "A, C, B",
+        "A C B",
+        "ACB",
+        "A,C,B",
+        "a, c, b",
+        "a c b",
+        "acb"
+       ],
+       "read_aloud": "Look at towers A, B and C. Write the letters in order. Start with the tallest.",
+       "picture": "towers([8, 4, 6]): three cube towers A, B and C on one line (8, 4 and 6 cubes); 3 letter boxes",
+       "source_lesson": "g1-order-lengths-and-heights"
+      }
+     ]
+    },
+    {
+     "grade": "G2",
+     "title": "Grade 2",
+     "items": [
+      {
+       "id": "MEA-G2-B1",
+       "n": 1,
+       "ccss": [
+        "2.MD.A.1"
+       ],
+       "prompt": "Measure the crayon to the nearest centimeter.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "8 cm",
+       "accept": [
+        "8 cm",
+        "8cm",
+        "8 centimeters",
+        "about 8 cm",
+        "about 8",
+        "8",
+        "eight",
+        "eight centimeters"
+       ],
+       "read_aloud": "The crayon starts at 0. Which centimeter mark is the end closest to?",
+       "picture": "A crayon on a centimeter ruler from 0 to 10; the crayon starts at 0 and ends between 8 and 9, closer to 8",
+       "source_lesson": "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit"
+      },
+      {
+       "id": "MEA-G2-B2",
+       "n": 2,
+       "ccss": [
+        "2.MD.B.5"
+       ],
+       "prompt": "How many cm shorter is Hamad's ribbon than Mariam's ribbon?",
+       "kind": "measure",
+       "choices": [],
+       "answer": "37 cm",
+       "accept": [
+        "37 cm",
+        "37cm",
+        "37 centimeters",
+        "37",
+        "thirty-seven",
+        "thirty seven",
+        "thirty-seven centimeters",
+        "thirty seven centimeters"
+       ],
+       "read_aloud": "Hamad's ribbon is 45 centimeters. Mariam's ribbon is 82 centimeters. How many centimeters shorter is Hamad's ribbon?",
+       "picture": "A comparison bar model: a bar for Hamad's ribbon (45 cm) and a longer bar for Mariam's ribbon (82 cm), both from one start line, the gap marked ?",
+       "source_lesson": "g2-solve-shorter-by-problems-using-bar-models"
+      },
+      {
+       "id": "MEA-G2-B3",
+       "n": 3,
+       "ccss": [
+        "2.MD.C.8"
+       ],
+       "prompt": "How much money is there?",
+       "kind": "money",
+       "choices": [],
+       "answer": "12 QR 55 dh",
+       "accept": [
+        "12 QR 55 dh",
+        "12QR 55dh",
+        "12 QR and 55 dh",
+        "12 riyals 55 dirhams",
+        "12 riyals and 55 dirhams",
+        "twelve riyals and fifty-five dirhams",
+        "1255 dh",
+        "1255 dirhams"
+       ],
+       "read_aloud": "Here are 3 notes and 3 coins. How much money is there altogether, in riyals and dirhams?",
+       "picture": "A 10 QR note, two 1 QR notes, two 25 dh coins and a 5 dh coin, each labeled with its value",
+       "source_lesson": "g2-pounds-and-pence-us-dollars-cents"
+      }
+     ]
+    },
+    {
+     "grade": "G3",
+     "title": "Grade 3",
+     "items": [
+      {
+       "id": "MEA-G3-B1",
+       "n": 1,
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "prompt": "Write the time on the clock.",
+       "kind": "time",
+       "choices": [],
+       "answer": "11:50",
+       "accept": [
+        "11:50",
+        "11 50",
+        "eleven fifty",
+        "10 to 12",
+        "ten to twelve"
+       ],
+       "read_aloud": "Look at the clock. What time is it?",
+       "picture": "A clock face with minute marks: the hour hand is almost at 12, the minute hand points to 10",
+       "source_lesson": "g3-convert-between-analogue-and-digital-times"
+      },
+      {
+       "id": "MEA-G3-B2",
+       "n": 2,
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "prompt": "Find the time 40 minutes after 4:35 p.m.",
+       "kind": "time",
+       "choices": [],
+       "answer": "5:15 p.m.",
+       "accept": [
+        "5:15 p.m.",
+        "5:15 pm",
+        "5:15pm",
+        "5:15 PM",
+        "5:15",
+        "5 15",
+        "quarter past 5",
+        "quarter past five"
+       ],
+       "read_aloud": "It is 4:35 in the afternoon. What time is it 40 minutes later?",
+       "picture": "A time number line: 4:35 at the start, a jump of 25 minutes to 5:00, then a jump of 15 minutes to a blank end box",
+       "source_lesson": "g3-convert-between-analogue-and-digital-times"
+      },
+      {
+       "id": "MEA-G3-B3",
+       "n": 3,
+       "ccss": [
+        "3.MD.D.8"
+       ],
+       "prompt": "Find the perimeter of the rectangle.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "34 cm",
+       "accept": [
+        "34 cm",
+        "34cm",
+        "34 centimeters",
+        "34",
+        "thirty-four",
+        "thirty four",
+        "thirty-four centimeters",
+        "thirty four centimeters"
+       ],
+       "read_aloud": "The rectangle is 12 centimeters long and 5 centimeters wide. What is the perimeter?",
+       "picture": "A rectangle with sides labeled 12 cm and 5 cm",
+       "source_lesson": "g3-perimeter-of-a-rectangle"
+      }
+     ]
+    },
+    {
+     "grade": "G4",
+     "title": "Grade 4",
+     "items": [
+      {
+       "id": "MEA-G4-B1",
+       "n": 1,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the area of the shaded rectangle.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "21 cm²",
+       "accept": [
+        "21 cm²",
+        "21 cm2",
+        "21 sq cm",
+        "21 square cm",
+        "21 square centimeters",
+        "21cm²",
+        "21cm2",
+        "21 squares",
+        "21",
+        "twenty-one",
+        "twenty one",
+        "twenty-one square centimeters"
+       ],
+       "read_aloud": "Each square is 1 square centimeter. What is the area of the shaded rectangle?",
+       "picture": "A grid of 1 cm squares with a shaded rectangle 7 squares long and 3 squares wide",
+       "source_lesson": "g4-area-of-rectangles"
+      },
+      {
+       "id": "MEA-G4-B2",
+       "n": 2,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Convert 2 L 650 mL to milliliters.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "2,650 mL",
+       "accept": [
+        "2,650 mL",
+        "2,650mL",
+        "2650 mL",
+        "2650mL",
+        "2,650 ml",
+        "2650 ml",
+        "2,650 milliliters",
+        "2650 milliliters",
+        "2,650",
+        "2650",
+        "two thousand six hundred fifty",
+        "two thousand six hundred fifty milliliters"
+       ],
+       "read_aloud": "1 liter is 1,000 milliliters. Write 2 liters 650 milliliters in milliliters.",
+       "picture": "A bar split into 3 parts: 1,000 mL, 1,000 mL and 650 mL, with the whole labeled 2 L 650 mL",
+       "source_lesson": "g4-millimetres-and-millilitres"
+      },
+      {
+       "id": "MEA-G4-B3",
+       "n": 3,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the area of the shape.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "44 cm²",
+       "accept": [
+        "44 cm²",
+        "44 cm2",
+        "44 sq cm",
+        "44 square cm",
+        "44 square centimeters",
+        "44cm²",
+        "44cm2",
+        "44",
+        "forty-four",
+        "forty four",
+        "forty-four square centimeters"
+       ],
+       "read_aloud": "The dashed line splits the shape into rectangle A and rectangle B. What is the area of the whole shape?",
+       "picture": "An L-shape with all 6 sides labeled (going round: 4 cm, 2 cm, 5 cm, 4 cm, 9 cm, 6 cm); a dashed line splits it into rectangle A (4 cm by 6 cm) and rectangle B (5 cm by 4 cm)",
+       "source_lesson": "g4-area-of-compound-shapes"
+      }
+     ]
+    },
+    {
+     "grade": "G5",
+     "title": "Grade 5",
+     "items": [
+      {
+       "id": "MEA-G5-B1",
+       "n": 1,
+       "ccss": [
+        "5.MD.C.3",
+        "5.MD.C.4"
+       ],
+       "prompt": "Count the cubes in the prism.",
+       "kind": "number",
+       "choices": [],
+       "answer": "24",
+       "accept": [
+        "24",
+        "24 cubes",
+        "24cubes",
+        "24 cubic units",
+        "twenty-four",
+        "twenty four",
+        "twenty-four cubic units",
+        "twenty four cubic units"
+       ],
+       "read_aloud": "Look at the prism and its layers. How many cubes make the prism?",
+       "picture": "A rectangular prism built from unit cubes, 4 long, 2 wide and 3 high, shown next to its 3 layers set apart so every cube can be seen",
+       "source_lesson": "g5-volume-counting-cubes"
+      },
+      {
+       "id": "MEA-G5-B2",
+       "n": 2,
+       "ccss": [
+        "5.MD.C.5",
+        "5.MD.C.5.A",
+        "5.MD.C.5.B"
+       ],
+       "prompt": "Find the volume of the prism.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "48 m³",
+       "accept": [
+        "48 m³",
+        "48 m3",
+        "48 cubic m",
+        "48 cubic meters",
+        "48m³",
+        "48m3",
+        "48",
+        "forty-eight",
+        "forty eight",
+        "forty-eight cubic meters"
+       ],
+       "read_aloud": "The prism is 6 meters long, 2 meters wide and 4 meters high. What is the volume?",
+       "picture": "A rectangular prism with edges labeled 6 m, 2 m and 4 m",
+       "source_lesson": "g5-volume-of-a-cuboid"
+      },
+      {
+       "id": "MEA-G5-B3",
+       "n": 3,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "prompt": "Convert 5,200 m to kilometers.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "5.2 km",
+       "accept": [
+        "5.2 km",
+        "5.2km",
+        "5.2 kilometers",
+        "5.20 km",
+        "5.2",
+        "5.20",
+        "5 and 2 tenths km",
+        "five and two tenths kilometers"
+       ],
+       "read_aloud": "1 kilometer is 1,000 meters. Write 5,200 meters in kilometers.",
+       "picture": "A conversion ladder: km, m, cm, mm from top to bottom, with × 1,000, × 100, × 10 going down and ÷ going up",
+       "source_lesson": "g5-convert-metric-measures"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
