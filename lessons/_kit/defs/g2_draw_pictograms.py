@@ -287,3 +287,82 @@ L["warm4_guides"] = [
        support=_S(["Put down a 50 dh coin and a 25 dh coin.", "Count on from 50: 75."], ["Draw a number line from 50. Jump +25 to 75."], "“50 and 25 more is 75.”",
                   {"k": "numberline", "from": 50, "to": 80, "step": 5, "labels": "all", "jumps": [[50, 75, "+25"]]})),
 ]
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The pictogram with its key first, then the tally, then counting in steps of the key.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "array", "rows": 2, "cols": 7, "showTotal": True}, {"k": "equalgroups", "groups": 2, "each": 7, "total": 14}, {"k": "grid", "cols": 7, "rows": 2}],
+        [{"k": "clock", "time": "4:00", "to": "4:30"}, {"k": "timeline", "start": "4:00", "end": "4:30", "ticks": 5}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "marks": [4]}],
+        [{"k": "hundred", "shade": [63, 43]}, {"k": "bundles", "tens": 6, "ones": 3}, {"k": "base10", "a": 63, "b": 20, "op": "-"}],
+        [{"k": "coins", "coins": [50, 25]}, {"k": "numberline", "from": 50, "to": 80, "step": 5, "labels": "all", "jumps": [[50, 75, "+25"]]}, {"k": "base10", "a": 50, "b": 25, "op": "+"}],
+    ],
+    "prereq": [
+        [{"k": "numbertrack", "from": 0, "to": 25, "label": "Count in 5s"}, {"k": "equalgroups", "groups": 4, "each": 5, "total": 20}, {"k": "barmodel", "mode": "equal", "total": "?", "groups": 4, "each": 5, "answer": 20}],
+        [{"k": "counters", "n": 2, "rows": 5}, {"k": "tenframe", "count": 2}],
+        [{"k": "numbertrack", "from": 0, "to": 80, "label": "Count in 10s"}, {"k": "equalgroups", "groups": 7, "each": 10, "total": "?", "answer": 70}, {"k": "numberline", "from": 0, "to": 70, "step": 10, "labels": "all", "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"], [40, 50, "+10"], [50, 60, "+10"], [60, 70, "+10"]]}],
+    ],
+    "ido": [
+        [{"k": "pictogram", "mode": "picture", "cats": ["apple", "orange", "banana", "pear"], "vals": [0, 0, 0, 0], "key": 1, "unit": "piece", "icon": "circle", "answers": [6, 8, 3, 5]}, {"k": "tally", "cats": ["apple", "orange", "banana", "pear"], "counts": [0, 0, 0, 0]}, {"k": "numbertrack", "from": 0, "to": 8, "label": "Count in 1s"}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["apple", "orange", "banana", "pear"], "vals": [0, 0, 0, 0], "key": 2, "unit": "pieces", "icon": "circle", "answers": [6, 8, 3, 5]}, {"k": "tally", "cats": ["apple", "orange", "banana", "pear"], "counts": [0, 0, 0, 0]}, {"k": "numbertrack", "from": 0, "to": 10, "label": "Count in 2s"}],
+    ],
+    "wedo": [
+        [{"k": "equalgroups", "groups": 4, "each": "?", "total": 8, "answer": 2}, {"k": "barmodel", "mode": "equal", "total": "?", "groups": 4, "each": 2, "answer": 8}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["0 pets", "1 pet", "2 pets", "3 pets"], "vals": [0, 0, 0, 0], "key": 2, "unit": "children", "icon": "circle", "answers": [8, 14, 9, 5]}, {"k": "tally", "cats": ["0 pets", "1 pet", "2 pets", "3 pets"], "counts": [0, 0, 0, 0]}, {"k": "numbertrack", "from": 0, "to": 16, "label": "Count in 2s"}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["blue", "yellow", "green", "red"], "vals": [0, 0, 0, 0], "key": 1, "unit": "vote", "icon": "circle", "answers": [6, 7, 5, 2]}, {"k": "tally", "cats": ["blue", "yellow", "green", "red"], "counts": [0, 0, 0, 0]}, {"k": "numbertrack", "from": 0, "to": 7, "label": "Count in 1s"}],
+        [{"k": "pictogram", "cats": ["blue", "yellow", "green", "red"], "vals": [6, 7, 5, 2], "key": 1}, {"k": "tally", "cats": ["blue", "yellow", "green", "red"], "counts": [6, 7, 5, 2]}, {"k": "barchart", "cats": ["blue", "yellow", "green", "red"], "vals": [6, 7, 5, 2], "showValues": True}],
+    ],
+    "youdo": [
+        [{"k": "numbertrack", "from": 0, "to": 40, "label": "Count in 10s"}, {"k": "equalgroups", "groups": 3, "each": 10, "total": "?", "answer": 30}, {"k": "numberline", "from": 0, "to": 30, "step": 10, "labels": "all", "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"]]}],
+        [{"k": "numbertrack", "from": 0, "to": 20, "label": "Count in 5s"}, {"k": "equalgroups", "groups": 3, "each": 5, "total": "?", "answer": 15}, {"k": "numberline", "from": 0, "to": 15, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"]]}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["cars"], "vals": [0], "key": 2, "unit": "cars", "icon": "circle", "answers": [12]}, {"k": "tally", "cats": ["cars"], "counts": [0]}, {"k": "numbertrack", "from": 0, "to": 12, "label": "Count in 2s"}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "vals": [0, 0, 0, 0, 0], "key": 10, "unit": "minutes", "icon": "circle", "answers": [60, 20, 50, 50, 80]}, {"k": "tally", "cats": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "counts": [0, 0, 0, 0, 0]}, {"k": "numbertrack", "from": 0, "to": 80, "label": "Count in 10s"}],
+        [{"k": "numbertrack", "from": 0, "to": 45, "label": "Count in 5s"}, {"k": "numberline", "from": 0, "to": 45, "step": 5, "labels": "all", "marks": [10, 20, 45]}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["apple", "banana", "grapes", "melon"], "vals": [0, 0, 0, 0], "key": 1, "unit": "vote", "icon": "square", "answers": [8, 4, 6, 3]}, {"k": "tally", "cats": ["apple", "banana", "grapes", "melon"], "counts": [0, 0, 0, 0]}, {"k": "numbertrack", "from": 0, "to": 8, "label": "Count in 1s"}],
+        [{"k": "pictogram", "cats": ["apple", "banana", "grapes", "melon"], "vals": [8, 4, 6, 3], "key": 1}, {"k": "tally", "cats": ["apple", "banana", "grapes", "melon"], "counts": [8, 4, 6, 3]}, {"k": "barchart", "cats": ["apple", "banana", "grapes", "melon"], "vals": [8, 4, 6, 3], "showValues": True}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["red", "blue", "green"], "vals": [0, 0, 0], "key": 5, "unit": "people", "answers": [10, 20, 5]}, {"k": "tally", "cats": ["red", "blue", "green"], "counts": [0, 0, 0]}, {"k": "numbertrack", "from": 0, "to": 25, "label": "Count in 5s"}],
+    ],
+    "exit": [
+        [{"k": "pictogram", "mode": "picture", "cats": ["cats", "dogs", "fish"], "vals": [0, 0, 0], "key": 2, "unit": "pets", "icon": "circle", "answers": [4, 10, 7]}, {"k": "tally", "cats": ["cats", "dogs", "fish"], "counts": [0, 0, 0]}, {"k": "numbertrack", "from": 0, "to": 10, "label": "Count in 2s"}],
+        [{"k": "numbertrack", "from": 0, "to": 50, "label": "Count in 10s"}, {"k": "equalgroups", "groups": 5, "each": "?", "total": 50, "answer": 10}, {"k": "barmodel", "mode": "equal", "total": "?", "groups": 5, "each": 10, "answer": 50}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "array", "rows": 2, "cols": 7, "showTotal": True}, {"k": "equalgroups", "groups": 2, "each": 7, "total": 14}),
+        ({"k": "clock", "time": "4:00", "to": "4:30"}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "marks": [4]}),
+        ([{"k": "base10", "a": 63, "b": 20, "op": "-"}, {"k": "pvchart", "digits": 63}], {"k": "bundles", "tens": 6, "ones": 3}),
+        ({"k": "coins", "coins": [50, 25]}, {"k": "numberline", "from": 50, "to": 80, "step": 5, "labels": "all", "jumps": [[50, 75, "+25"]]}),
+    ],
+    "prereq": [
+        ({"k": "equalgroups", "groups": 4, "each": 5, "total": 20}, {"k": "numbertrack", "from": 0, "to": 25, "label": "Count in 5s"}),
+        ([{"k": "sharemat", "total": 2, "groups": 2, "mode": "share", "pairs": True}, {"k": "cube", "towers": [1, 1]}], {"k": "counters", "n": 2}),
+        ({"k": "equalgroups", "groups": 7, "each": 10, "total": "?", "answer": 70}, {"k": "numberline", "from": 0, "to": 70, "step": 10, "labels": "all", "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"], [40, 50, "+10"], [50, 60, "+10"], [60, 70, "+10"]]}),
+    ],
+    "ido": [
+        ({"k": "cube", "towers": [4, 4]}, {"k": "pictogram", "mode": "picture", "cats": ["apple", "orange", "banana", "pear"], "vals": [0, 0, 0, 0], "key": 1, "unit": "piece", "icon": "circle", "answers": [6, 8, 3, 5]}),
+        ({"k": "pictogram", "mode": "picture", "cats": ["apple", "orange", "banana", "pear"], "vals": [0, 0, 0, 0], "key": 2, "unit": "pieces", "icon": "circle", "answers": [6, 8, 3, 5]}, {"k": "numbertrack", "from": 0, "to": 8, "label": "Count in 2s"}),
+    ],
+    "wedo": [
+        ({"k": "equalgroups", "groups": 4, "each": "?", "total": 8, "answer": 2}, {"k": "barmodel", "mode": "equal", "total": "?", "groups": 4, "each": 2, "answer": 8}),
+        ({"k": "pictogram", "mode": "picture", "cats": ["0 pets", "1 pet", "2 pets", "3 pets"], "vals": [0, 0, 0, 0], "key": 2, "unit": "children", "icon": "circle", "answers": [8, 14, 9, 5]}, {"k": "numbertrack", "from": 0, "to": 14, "label": "Count in 2s"}),
+        ({"k": "cube", "towers": [4, 3]}, {"k": "pictogram", "mode": "picture", "cats": ["blue", "yellow", "green", "red"], "vals": [0, 0, 0, 0], "key": 1, "unit": "vote", "icon": "circle", "answers": [6, 7, 5, 2]}),
+        ({"k": "barchart", "cats": ["blue", "yellow", "green", "red"], "vals": [6, 7, 5, 2], "showValues": True}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "yellow", "value": 7}, {"label": "red", "value": 2}], "diff": "?", "answer": 5, "unit": "children"}),
+    ],
+    "youdo": [
+        ({"k": "equalgroups", "groups": 3, "each": 10, "total": "?", "answer": 30}, {"k": "numberline", "from": 0, "to": 30, "step": 10, "labels": "all", "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"]]}),
+        ({"k": "equalgroups", "groups": 3, "each": 5, "total": "?", "answer": 15}, {"k": "numberline", "from": 0, "to": 15, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"]]}),
+        ({"k": "pictogram", "mode": "picture", "cats": ["cars"], "vals": [0], "key": 2, "unit": "cars", "icon": "circle", "answers": [12]}, {"k": "numbertrack", "from": 0, "to": 12, "label": "Count in 2s"}),
+        ({"k": "pictogram", "mode": "picture", "cats": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "vals": [0, 0, 0, 0, 0], "key": 10, "unit": "minutes", "icon": "circle", "answers": [60, 20, 50, 50, 80]}, {"k": "numbertrack", "from": 0, "to": 80, "label": "Count in 10s"}),
+        ({"k": "numberline", "from": 0, "to": 45, "step": 5, "labels": "all", "marks": [10, 20, 45]}, {"k": "numbertrack", "from": 0, "to": 45, "label": "Count in 5s"}),
+        ({"k": "cube", "towers": [4, 4]}, {"k": "pictogram", "mode": "picture", "cats": ["apple", "banana", "grapes", "melon"], "vals": [0, 0, 0, 0], "key": 1, "unit": "vote", "icon": "square", "answers": [8, 4, 6, 3]}),
+        ({"k": "barchart", "cats": ["apple", "banana", "grapes", "melon"], "vals": [8, 4, 6, 3], "showValues": True}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "apple", "value": 8}, {"label": "melon", "value": 3}], "diff": "?", "answer": 5, "unit": "children"}),
+        ({"k": "pictogram", "mode": "picture", "cats": ["red", "blue", "green"], "vals": [0, 0, 0], "key": 5, "unit": "people", "answers": [10, 20, 5]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "red", "value": 10}, {"label": "blue", "value": 20}], "diff": "?", "answer": 10}),
+    ],
+    "exit": [
+        ({"k": "pictogram", "mode": "picture", "cats": ["cats", "dogs", "fish"], "vals": [0, 0, 0], "key": 2, "unit": "pets", "icon": "circle", "answers": [4, 10, 7]}, {"k": "numbertrack", "from": 0, "to": 10, "label": "Count in 2s"}),
+        ({"k": "equalgroups", "groups": 5, "each": "?", "total": 50, "answer": 10}, {"k": "numbertrack", "from": 0, "to": 50, "label": "Count in 10s"}),
+    ],
+})

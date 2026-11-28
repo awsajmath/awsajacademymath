@@ -395,3 +395,82 @@ L["warm4_guides"] = [
         support=dict(concrete=["Show 12 cm on a ruler: a pencil.", "Take 12 big steps: a bus."], visual=["Draw a pencil and a bus.", "Label: 12 cm, 12 m."],
                      say="“Long things: meters.”", tools=[{"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 12}])),
 ]
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Tens bundles first (tens with tens, ones with ones), then the column method, then ten frames to make 10.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "equalgroups", "groups": 5, "each": 2, "total": 10}, {"k": "array", "rows": 5, "cols": 2}, {"k": "numberline", "from": 0, "to": 10, "step": 2, "labels": "all", "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"]]}],
+        [{"k": "clock", "time": "8:00", "to": "9:00"}, {"k": "timeline", "start": "8:00", "end": "9:00", "ticks": 5}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "marks": [8]}],
+        [{"k": "fractionbar", "den": 3, "shaded": 1}, {"k": "partition", "shape": "rectangle", "parts": 3, "shade": 1}, {"k": "fractioncircles", "den": 3, "shaded": 1}],
+        [{"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 12}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "jumps": [[0, 12, "12 cm"]]}],
+    ],
+    "prereq": [
+        [{"k": "tenframe", "count": 7}, {"k": "rekenrek", "beads": 20, "show": 7}],
+        [{"k": "bundles", "tens": 4, "ones": 0}, {"k": "base10", "a": 40, "op": "show"}],
+        [{"k": "bundles", "tens": 2, "ones": 3}, {"k": "base10", "a": 23, "op": "show"}],
+    ],
+    "ido": [
+        [{"k": "bundles", "tens": 2, "ones": 3}, {"k": "numberline", "from": 0, "to": 70, "step": 10, "labels": "all", "open": True, "jumps": [[0, 60, "+60"], [60, 68, "+8"]]}, {"k": "base10", "a": 23, "op": "show"}],
+        [{"k": "bundles", "tens": 1, "ones": 6}, {"k": "tenframe", "count": 6, "count2": 4}, {"k": "base10", "a": 16, "op": "show"}],
+    ],
+    "wedo": [
+        [{"k": "bundles", "tens": 3, "ones": 2}, {"k": "numberline", "from": 30, "to": 70, "step": 10, "labels": "all", "open": True, "jumps": [[32, 47, "+15"], [47, 68, "+21"]]}, {"k": "base10", "a": 32, "op": "show"}],
+        [{"k": "bundles", "tens": 1, "ones": 4}, {"k": "tenframe", "count": 4, "count2": 6}, {"k": "base10", "a": 14, "op": "show"}],
+        [{"k": "bundles", "tens": 2, "ones": 5}, {"k": "column", "op": "+", "a": 38, "b": 50, "mode": "steps", "label": "Column: 38 + 50 (25 + 13 and 32 + 18)"}, {"k": "numberline", "from": 30, "to": 90, "step": 10, "labels": [30, 38, 88, 90], "jumps": [[38, 88, "+50"]]}],
+        [{"k": "coins", "coins": [25, 10, 25, 25], "price": "85 dh"}, {"k": "numberline", "from": 0, "to": 90, "step": 10, "labels": "all", "open": True, "jumps": [[0, 25, "+25"], [25, 50, "+25"], [50, 75, "+25"], [75, 85, "+10"]]}],
+    ],
+    "youdo": [
+        [{"k": "bundles", "tens": 1, "ones": 2}, {"k": "base10", "a": 12, "op": "show"}],
+        [{"k": "bundles", "tens": 8, "ones": 0}, {"k": "numberline", "from": 20, "to": 80, "step": 1, "labels": [20, 50, 60, 80], "jumps": [[20, 50, "+30"], [50, 60, "+10"], [60, 80, "+20"]]}, {"k": "base10", "a": 80, "op": "show"}],
+        [{"k": "column", "op": "+", "a": 41, "b": 15, "mode": "steps", "label": "Column: 41 + 15"}, {"k": "bundles", "tens": 7, "ones": 8}, {"k": "numberline", "from": 41, "to": 56, "step": 1, "labels": [41, 51, 56], "jumps": [[41, 51, "+10"], [51, 56, "+5"]]}],
+        [{"k": "bundles", "tens": 1, "ones": 7}, {"k": "tenframe", "count": 7, "count2": 3}, {"k": "base10", "a": 17, "op": "show"}],
+        [{"k": "bundles", "tens": 1, "ones": 3}, {"k": "column", "op": "+", "a": 37, "b": 37, "mode": "steps", "label": "Column: 37 + 37 (13 + 24 and 16 + 21)"}, {"k": "numberline", "from": 30, "to": 80, "step": 10, "labels": [30, 37, 67, 74, 80], "jumps": [[37, 67, "+30"], [67, 74, "+7"]]}],
+        [{"k": "bundles", "tens": 7, "ones": 6}, {"k": "base10", "a": 76, "op": "show"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [25, 32, 19], "unit": "flowers"}],
+        [{"k": "bundles", "tens": 6, "ones": 0}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "labels": "all", "open": True, "jumps": [[0, 20, "+20"], [20, 45, "+25"], [45, 60, "+15"]]}, {"k": "base10", "a": 60, "op": "show"}],
+        [{"k": "bundles", "tens": 2, "ones": 6}, {"k": "tenframe", "count": 6, "count2": 4}, {"k": "base10", "a": 26, "op": "show"}],
+    ],
+    "exit": [
+        [{"k": "bundles", "tens": 9, "ones": 0}, {"k": "base10", "a": 90, "op": "show"}],
+        [{"k": "bundles", "tens": 1, "ones": 9}, {"k": "tenframe", "count": 9, "count2": 1}, {"k": "base10", "a": 19, "op": "show"}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "equalgroups", "groups": 5, "each": 2, "total": 10}, {"k": "array", "rows": 5, "cols": 2}),
+        ({"k": "clock", "time": "8:00", "to": "9:00"}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "marks": [8]}),
+        ([{"k": "paperfold", "shape": "strip", "parts": 3, "shade": 1, "line": True}, {"k": "fractioncircles", "den": 3, "shaded": 1}], {"k": "fractionbar", "den": 3, "shaded": 1}),
+        ({"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 12}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "jumps": [[0, 12, "12 cm"]]}),
+    ],
+    "prereq": [
+        ({"k": "tenframe", "count": 7}, {"k": "tenframe", "count": 7}),
+        ([{"k": "base10", "a": 40, "op": "show"}, {"k": "pvchart", "digits": 40}], {"k": "bundles", "tens": 4, "ones": 0}),
+        ({"k": "bundles", "tens": 2, "ones": 3}, [{"k": "base10", "a": 23, "op": "show"}, {"k": "bundles", "tens": 2, "ones": 3}]),
+    ],
+    "ido": [
+        ([{"k": "base10", "a": 23, "op": "show"}, {"k": "pvchart", "digits": 23}], {"k": "bundles", "tens": 2, "ones": 3}),
+        ([{"k": "base10", "a": 16, "op": "show"}, {"k": "pvchart", "digits": 16}], {"k": "bundles", "tens": 1, "ones": 6}),
+    ],
+    "wedo": [
+        ([{"k": "base10", "a": 32, "op": "show"}, {"k": "bundles", "tens": 3, "ones": 2}], {"k": "numberline", "from": 30, "to": 70, "step": 10, "labels": "all", "open": True, "jumps": [[32, 47, "+15"], [47, 68, "+21"]]}),
+        ([{"k": "base10", "a": 14, "op": "show"}, {"k": "pvchart", "digits": 14}], {"k": "bundles", "tens": 1, "ones": 4}),
+        ([{"k": "base10", "a": 38, "b": 50, "op": "+"}, {"k": "bundles", "tens": 3, "ones": 8}], {"k": "column", "op": "+", "a": 38, "b": 50, "mode": "steps", "label": "Column: 38 + 50 (25 + 13 and 32 + 18)"}),
+        ({"k": "coins", "coins": [25, 10, 25, 25], "price": "85 dh"}, {"k": "numberline", "from": 0, "to": 90, "step": 10, "labels": "all", "open": True, "jumps": [[0, 25, "+25"], [25, 50, "+25"], [50, 75, "+25"], [75, 85, "+10"]]}),
+    ],
+    "youdo": [
+        ([{"k": "base10", "a": 12, "op": "show"}, {"k": "pvchart", "digits": 12}], {"k": "bundles", "tens": 1, "ones": 2}),
+        ([{"k": "base10", "a": 80, "op": "show"}, {"k": "bundles", "tens": 8, "ones": 0}], {"k": "numberline", "from": 20, "to": 80, "step": 1, "labels": [20, 50, 60, 80], "jumps": [[20, 50, "+30"], [50, 60, "+10"], [60, 80, "+20"]]}),
+        ([{"k": "base10", "a": 41, "b": 15, "op": "+"}, {"k": "bundles", "tens": 4, "ones": 1}], {"k": "column", "op": "+", "a": 41, "b": 15, "mode": "steps", "label": "Column: 41 + 15"}),
+        ([{"k": "base10", "a": 17, "op": "show"}, {"k": "pvchart", "digits": 17}], {"k": "bundles", "tens": 1, "ones": 7}),
+        ([{"k": "base10", "a": 37, "b": 37, "op": "+"}, {"k": "bundles", "tens": 3, "ones": 7}], {"k": "column", "op": "+", "a": 37, "b": 37, "mode": "steps", "label": "Column: 37 + 37 (13 + 24 and 16 + 21)"}),
+        ([{"k": "base10", "a": 76, "op": "show"}, {"k": "bundles", "tens": 7, "ones": 6}], {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [25, 32, 19], "unit": "flowers"}),
+        ([{"k": "base10", "a": 60, "op": "show"}, {"k": "bundles", "tens": 6, "ones": 0}], {"k": "numberline", "from": 0, "to": 60, "step": 10, "labels": "all", "open": True, "jumps": [[0, 20, "+20"], [20, 45, "+25"], [45, 60, "+15"]]}),
+        ([{"k": "base10", "a": 26, "op": "show"}, {"k": "pvchart", "digits": 26}], {"k": "bundles", "tens": 2, "ones": 6}),
+    ],
+    "exit": [
+        ([{"k": "base10", "a": 90, "op": "show"}, {"k": "pvchart", "digits": 90}], {"k": "bundles", "tens": 9, "ones": 0}),
+        ([{"k": "base10", "a": 19, "op": "show"}, {"k": "pvchart", "digits": 19}], {"k": "bundles", "tens": 1, "ones": 9}),
+    ],
+})
