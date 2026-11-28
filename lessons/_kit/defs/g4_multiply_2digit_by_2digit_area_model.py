@@ -335,3 +335,84 @@ L["warm4_guides"] = [
          support=SP(["Build 246 and 178 with base 10.", "Swap 10 ones for 1 ten, 10 tens for 1 hundred.", "Count: 424."], ["Draw a number line from 246.", "Jump +100 to 346, +70 to 416, +8 to 424."],
                     "“We exchange; we do not lose any.”", [{"k": "column", "op": "+", "a": 246, "b": 178}])),
 ]
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 6, "hit": [7, 6]}, {"k": "array", "rows": 6, "cols": 7, "split": 5, "showTotal": True}, {"k": "countingstick", "step": 6}],
+        [{"k": "column", "op": "x", "a": 46, "b": 3}, {"k": "areamodel", "a": 46, "b": 3, "split": "place"}, {"k": "array", "rows": 3, "cols": 46, "split": 40, "showTotal": True}],
+        [{"k": "numberline", "from": 4300, "to": 4400, "step": 10, "labels": [4300, 4350, 4400], "marks": [4368]}, {"k": "pvchart", "digits": 4368}],
+        [{"k": "column", "op": "+", "a": 246, "b": 178}, {"k": "base10", "a": 246, "b": 178, "op": "+"}, {"k": "pvchart", "digits": "246"}],
+    ],
+    "prereq": [
+        [{"k": "column", "op": "+", "a": 360, "b": 30, "mode": "steps"}, {"k": "base10", "a": 360, "b": 30, "op": "+"}, {"k": "pvchart", "digits": 390}],
+        [{"k": "areamodel", "a": 30, "b": 40, "split": "place"}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}, {"k": "grid", "cols": 4, "rows": 3}],
+        [{"k": "pvchart", "cols": ["T", "O"], "digits": 26}, {"k": "arrowcards", "n": 26, "split": True}, {"k": "numberline", "from": 20, "to": 30, "step": 1, "labels": "ends", "marks": [26]}],
+    ],
+    "ido": [
+        [{"k": "areamodel", "a": 12, "b": 5, "split": "place"}, {"k": "array", "rows": 5, "cols": 12}, {"k": "grid", "cols": 12, "rows": 5}],
+        [{"k": "areamodel", "a": 26, "b": 15, "split": "place"}, {"k": "array", "rows": 15, "cols": 26}, {"k": "grid", "cols": 26, "rows": 15}],
+        [{"k": "areamodel", "a": 14, "b": 21, "split": "place"}, {"k": "array", "rows": 21, "cols": 14}, {"k": "grid", "cols": 14, "rows": 21}],
+    ],
+    "wedo": [
+        [{"k": "areamodel", "a": 42, "b": 32, "split": "place"}, {"k": "array", "rows": 32, "cols": 42}, {"k": "grid", "cols": 42, "rows": 32}],
+        [{"k": "areamodel", "a": 34, "b": 23, "split": "place"}, {"k": "array", "rows": 23, "cols": 34}, {"k": "grid", "cols": 34, "rows": 23}],
+        [{"k": "areamodel", "a": 23, "b": 57, "split": "place"}, {"k": "array", "rows": 23, "cols": 57}, {"k": "grid", "cols": 57, "rows": 23}],
+        [{"k": "areamodel", "a": 46, "b": 32, "split": "place"}, {"k": "array", "rows": 46, "cols": 32}, {"k": "grid", "cols": 32, "rows": 46}],
+    ],
+    "youdo": [
+        [{"k": "areamodel", "a": 21, "b": 12, "split": "place"}, {"k": "array", "rows": 12, "cols": 21}, {"k": "grid", "cols": 21, "rows": 12}],
+        [{"k": "areamodel", "a": 13, "b": 24, "split": "place"}, {"k": "array", "rows": 24, "cols": 13}, {"k": "grid", "cols": 13, "rows": 24}],
+        [{"k": "areamodel", "a": 27, "b": 34, "split": "place"}, {"k": "array", "rows": 34, "cols": 27}, {"k": "grid", "cols": 27, "rows": 34}],
+        [{"k": "areamodel", "a": 32, "b": 45, "split": "place"}, {"k": "array", "rows": 32, "cols": 45}, {"k": "grid", "cols": 45, "rows": 32}],
+        [{"k": "areamodel", "a": 32, "b": 26, "split": "place"}, {"k": "array", "rows": 32, "cols": 26}, {"k": "grid", "cols": 26, "rows": 32}],
+        [{"k": "areamodel", "a": 27, "b": 38, "split": "place"}, {"k": "array", "rows": 27, "cols": 38}, {"k": "grid", "cols": 38, "rows": 27}],
+        [{"k": "areamodel", "a": 22, "b": 23, "split": "place"}, {"k": "array", "rows": 22, "cols": 23}, {"k": "grid", "cols": 23, "rows": 22}],
+        [{"k": "areamodel", "a": 15, "b": 24, "split": "place"}, {"k": "array", "rows": 15, "cols": 24}, {"k": "grid", "cols": 24, "rows": 15}],
+    ],
+    "exit": [
+        [{"k": "areamodel", "a": 26, "b": 31, "split": "place"}, {"k": "array", "rows": 31, "cols": 26}, {"k": "grid", "cols": 26, "rows": 31}],
+        [{"k": "areamodel", "a": 34, "b": 26, "split": "place"}, {"k": "array", "rows": 26, "cols": 34}, {"k": "grid", "cols": 34, "rows": 26}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 6, "cols": 7, "split": 5, "showTotal": True}, {"k": "array", "rows": 6, "cols": 7, "split": 5, "showTotal": True}),
+        ({"k": "array", "rows": 3, "cols": 46, "split": 40, "showTotal": True}, [{"k": "areamodel", "a": 46, "b": 3, "split": "place"}, {"k": "array", "rows": 3, "cols": 46, "split": 40, "showTotal": True}]),
+        ({"k": "numberline", "from": 4300, "to": 4400, "step": 10, "labels": [4300, 4350, 4400], "marks": [4368]}, {"k": "numberline", "from": 4300, "to": 4400, "step": 10, "labels": [4300, 4350, 4400], "marks": [4368]}),
+        ([{"k": "base10", "a": 246, "b": 178, "op": "+"}, {"k": "pvchart", "digits": "246"}], {"k": "numberline", "from": 246, "to": 424, "open": True, "jumps": [[246, 424, "+178"]]}),
+    ],
+    "prereq": [
+        ([{"k": "base10", "a": 360, "b": 30, "op": "+"}, {"k": "pvchart", "digits": 390}], {"k": "pvchart", "digits": 390}),
+        ({"k": "array", "rows": 3, "cols": 4, "showTotal": True}, {"k": "grid", "cols": 4, "rows": 3}),
+        ({"k": "pvchart", "cols": ["T", "O"], "digits": 26}, {"k": "numberline", "from": 20, "to": 30, "step": 1, "labels": "ends", "marks": [26]}),
+    ],
+    "ido": [
+        ({"k": "grid", "cols": 12, "rows": 5}, {"k": "grid", "cols": 12, "rows": 5}),
+        ({"k": "grid", "cols": 26, "rows": 15}, {"k": "grid", "cols": 26, "rows": 15}),
+        ({"k": "grid", "cols": 14, "rows": 21}, {"k": "grid", "cols": 14, "rows": 21}),
+    ],
+    "wedo": [
+        ({"k": "grid", "cols": 42, "rows": 32}, {"k": "grid", "cols": 42, "rows": 32}),
+        ({"k": "grid", "cols": 34, "rows": 23}, {"k": "grid", "cols": 34, "rows": 23}),
+        ({"k": "grid", "cols": 57, "rows": 23}, {"k": "grid", "cols": 57, "rows": 23}),
+        ({"k": "grid", "cols": 32, "rows": 46}, {"k": "grid", "cols": 32, "rows": 46}),
+    ],
+    "youdo": [
+        ({"k": "grid", "cols": 21, "rows": 12}, {"k": "grid", "cols": 21, "rows": 12}),
+        ({"k": "grid", "cols": 13, "rows": 24}, {"k": "grid", "cols": 13, "rows": 24}),
+        ({"k": "array", "rows": 34, "cols": 27}, {"k": "column", "op": "x", "a": "27", "b": "34"}),
+        ({"k": "grid", "cols": 45, "rows": 32}, {"k": "grid", "cols": 45, "rows": 32}),
+        ({"k": "grid", "cols": 26, "rows": 32}, {"k": "grid", "cols": 26, "rows": 32}),
+        ({"k": "grid", "cols": 38, "rows": 27}, {"k": "grid", "cols": 38, "rows": 27}),
+        ({"k": "array", "rows": 22, "cols": 23}, [{"k": "areamodel", "a": 22, "b": 23, "split": "place"}, {"k": "array", "rows": 22, "cols": 23}]),
+        ({"k": "array", "rows": 15, "cols": 24}, [{"k": "areamodel", "a": 15, "b": 24, "split": "place"}, {"k": "array", "rows": 15, "cols": 24}]),
+    ],
+    "exit": [
+        ({"k": "grid", "cols": 26, "rows": 31}, {"k": "grid", "cols": 26, "rows": 31}),
+        ({"k": "grid", "cols": 34, "rows": 26}, {"k": "grid", "cols": 34, "rows": 26}),
+    ],
+})
+# ---- end best tools ----

@@ -301,3 +301,82 @@ L["warm4_guides"] = [
          support=dict(concrete=["Fold a strip into 4 equal parts.", "Color 3 parts."], visual=["Draw a bar in 4 parts. Shade 3."],
                       say="“3 of the 4 equal parts are shaded: 3 quarters.”", tools=[{"k": "fractionbar", "den": 4, "shaded": 3}])),
 ]
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "array", "rows": 7, "cols": 3, "showTotal": True}, {"k": "areamodel", "a": 7, "b": 3, "split": "place"}, {"k": "multchart", "hit": [7, 3]}],
+        [{"k": "clock", "time": "3:15"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [15], "label": "minutes past the hour"}],
+        [{"k": "grid", "cols": 6, "rows": 4}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "areatiles", "cols": 6, "rows": 4}],
+        [{"k": "fractionbar", "den": 4, "shaded": 3}, {"k": "numberline", "from": 0, "to": 1, "den": 4, "labels": "ends", "marks": [{"at": "3/4"}]}, {"k": "fractionstrips", "dens": [1, 4], "shade": {"4": 3}}],
+    ],
+    "prereq": [
+        [{"k": "pvchart", "digits": 253, "show": "hidden", "cols": ["H", "T", "O"]}, {"k": "arrowcards", "n": 253, "split": True}, {"k": "numberline", "from": 200, "to": 300, "step": 10, "labels": "ends", "marks": [253]}],
+        [{"k": "pvchart", "digits": 348, "show": "hidden", "cols": ["H", "T", "O"]}, {"k": "arrowcards", "n": 348, "split": True}, {"k": "numberline", "from": 300, "to": 400, "step": 10, "labels": "ends", "marks": [348]}],
+        [{"k": "pvchart", "digits": 165, "show": "hidden", "cols": ["H", "T", "O"]}, {"k": "arrowcards", "n": 165, "split": True}, {"k": "partwhole", "whole": 165, "parts": [100, 60, 5]}],
+    ],
+    "ido": [
+        [{"k": "pvchart", "digits": 5442, "show": "hidden", "cols": ["Th", "H", "T", "O"]}, {"k": "arrowcards", "n": 5442, "split": True}, {"k": "numberline", "from": 5000, "to": 6000, "step": 100, "labels": "ends", "marks": [5442]}],
+        [{"k": "pvchart", "digits": 3741, "show": "hidden", "cols": ["Th", "H", "T", "O"]}, {"k": "arrowcards", "n": 3741, "split": True}, {"k": "numberline", "from": 3000, "to": 4000, "step": 100, "labels": "ends", "marks": [3741]}],
+    ],
+    "wedo": [
+        [{"k": "pvchart", "digits": 7692, "show": "hidden", "cols": ["Th", "H", "T", "O"]}, {"k": "arrowcards", "n": 7692, "split": True}, {"k": "numberline", "from": 7000, "to": 8000, "step": 100, "labels": "ends", "marks": [7692]}],
+        [{"k": "partwhole", "whole": 2607, "parts": [2000, 600, 7]}, {"k": "barmodel", "mode": "partwhole", "whole": 2607, "parts": [2000, 600, 7]}],
+        [{"k": "pvchart", "digits": 2950, "show": "hidden", "cols": ["Th", "H", "T", "O"]}, {"k": "arrowcards", "n": 2950, "split": True}, {"k": "partwhole", "whole": "?", "parts": [2950, 100], "answer": 3050}],
+        [{"k": "pvchart", "digits": 6510, "show": "hidden", "cols": ["Th", "H", "T", "O"]}, {"k": "arrowcards", "n": 6510, "split": True}, {"k": "partwhole", "whole": 6510, "parts": [10, "?"], "answer": 6500}],
+    ],
+    "youdo": [
+        [{"k": "pvchart", "digits": 2416, "show": "hidden", "cols": ["Th", "H", "T", "O"]}, {"k": "arrowcards", "n": 2416, "split": True}, {"k": "numberline", "from": 2000, "to": 3000, "step": 100, "labels": "ends", "marks": [2416]}],
+        [{"k": "pvchart", "digits": 4382, "show": "hidden", "cols": ["Th", "H", "T", "O"]}, {"k": "arrowcards", "n": 4382, "split": True}, {"k": "numberline", "from": 4000, "to": 5000, "step": 100, "labels": "ends", "marks": [4382]}],
+        [{"k": "pvchart", "digits": 6215, "show": "hidden", "cols": ["Th", "H", "T", "O"]}, {"k": "arrowcards", "n": 6215, "split": True}, {"k": "numberline", "from": 6000, "to": 7000, "step": 100, "labels": "ends", "marks": [6215]}],
+        [{"k": "pvchart", "digits": 295, "show": "hidden", "cols": ["Th", "H", "T", "O"]}, {"k": "arrowcards", "n": 295, "split": True}, {"k": "numberline", "from": 200, "to": 300, "step": 10, "labels": "ends", "marks": [295]}],
+        [{"k": "partwhole", "whole": 5094, "parts": [5000, 90, 4]}, {"k": "barmodel", "mode": "partwhole", "whole": 5094, "parts": [5000, 90, 4]}],
+        [{"k": "pvchart", "digits": 6904, "show": "hidden", "cols": ["Th", "H", "T", "O"]}, {"k": "arrowcards", "n": 6904, "split": True}, {"k": "partwhole", "whole": "?", "parts": [6904, 100], "answer": 7004}],
+        [{"k": "pvchart", "digits": 4250, "show": "hidden", "cols": ["Th", "H", "T", "O"]}, {"k": "arrowcards", "n": 4250, "split": True}, {"k": "numberline", "from": 4000, "to": 5000, "step": 100, "labels": "ends", "marks": [4250]}],
+        [{"k": "pvchart", "digits": 3050, "show": "hidden", "cols": ["Th", "H", "T", "O"]}, {"k": "arrowcards", "n": 3050, "split": True}, {"k": "numberline", "from": 3000, "to": 4000, "step": 100, "labels": "ends", "marks": [3050]}],
+    ],
+    "exit": [
+        [{"k": "pvchart", "digits": 7004, "show": "hidden", "cols": ["Th", "H", "T", "O"]}, {"k": "arrowcards", "n": 7004, "split": True}, {"k": "numberline", "from": 7000, "to": 8000, "step": 100, "labels": "ends", "marks": [7004]}],
+        [{"k": "pvchart", "digits": 1256, "show": "hidden", "cols": ["Th", "H", "T", "O"]}, {"k": "arrowcards", "n": 1256, "split": True}, {"k": "partwhole", "whole": 1256, "parts": [100, "?"], "answer": 1156}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "equalgroups", "groups": 7, "each": 3, "total": 21}, {"k": "array", "rows": 7, "cols": 3, "showTotal": True}),
+        ({"k": "clock", "time": "3:15"}, {"k": "clock", "time": "3:15"}),
+        ({"k": "grid", "cols": 6, "rows": 4}, {"k": "grid", "cols": 6, "rows": 4}),
+        ([{"k": "paperfold", "shape": "strip", "parts": 4, "shade": 3}, {"k": "fractionbar", "den": 4, "shaded": 3}], {"k": "fractionbar", "den": 4, "shaded": 3}),
+    ],
+    "prereq": [
+        ({"k": "pvchart", "digits": 253, "show": "hidden", "cols": ["H", "T", "O"]}, {"k": "numberline", "from": 200, "to": 300, "step": 10, "labels": "ends", "marks": [253]}),
+        ({"k": "pvchart", "digits": 348, "show": "hidden", "cols": ["H", "T", "O"]}, {"k": "pvchart", "digits": 348, "show": "hidden", "cols": ["H", "T", "O"]}),
+        ([{"k": "base10", "a": 100, "b": 60, "op": "+"}, {"k": "pvchart", "digits": 165, "show": "hidden", "cols": ["H", "T", "O"]}], {"k": "partwhole", "whole": 165, "parts": [100, 60, 5]}),
+    ],
+    "ido": [
+        ({"k": "pvchart", "digits": 5442, "show": "hidden", "cols": ["Th", "H", "T", "O"]}, {"k": "pvchart", "digits": 5442, "show": "hidden", "cols": ["Th", "H", "T", "O"]}),
+        ({"k": "pvchart", "digits": 3741, "show": "hidden", "cols": ["Th", "H", "T", "O"]}, {"k": "pvchart", "digits": 3741, "show": "hidden", "cols": ["Th", "H", "T", "O"]}),
+    ],
+    "wedo": [
+        ({"k": "pvchart", "digits": 7692, "show": "hidden", "cols": ["Th", "H", "T", "O"]}, {"k": "pvchart", "digits": 7692, "show": "hidden", "cols": ["Th", "H", "T", "O"]}),
+        ({"k": "partwhole", "whole": 2607, "parts": [2000, 600, 7]}, {"k": "partwhole", "whole": 2607, "parts": [2000, 600, 7]}),
+        ({"k": "pvchart", "digits": 2950, "show": "hidden", "cols": ["Th", "H", "T", "O"]}, {"k": "numberline", "from": 2900, "to": 3100, "step": 50, "labels": [2900, 3000, 3100], "marks": [2950, 3050], "jumps": [[2950, 3050, "+ 100"]]}),
+        ({"k": "pvchart", "digits": 6510, "show": "hidden", "cols": ["Th", "H", "T", "O"]}, {"k": "pvchart", "digits": 6510, "show": "hidden", "cols": ["Th", "H", "T", "O"]}),
+    ],
+    "youdo": [
+        ({"k": "pvchart", "digits": 2416, "show": "hidden", "cols": ["Th", "H", "T", "O"]}, {"k": "numberline", "from": 2000, "to": 3000, "step": 100, "labels": "ends", "marks": [2416]}),
+        ({"k": "pvchart", "digits": 4382, "show": "hidden", "cols": ["Th", "H", "T", "O"]}, {"k": "pvchart", "digits": 4382, "show": "hidden", "cols": ["Th", "H", "T", "O"]}),
+        ({"k": "pvchart", "digits": 6215, "show": "hidden", "cols": ["Th", "H", "T", "O"]}, {"k": "pvchart", "digits": 6215, "show": "hidden", "cols": ["Th", "H", "T", "O"]}),
+        ({"k": "pvchart", "digits": 295, "show": "hidden", "cols": ["Th", "H", "T", "O"]}, {"k": "pvchart", "digits": 295, "show": "hidden", "cols": ["Th", "H", "T", "O"]}),
+        ({"k": "partwhole", "whole": 5094, "parts": [5000, 90, 4]}, {"k": "partwhole", "whole": 5094, "parts": [5000, 90, 4]}),
+        ({"k": "pvchart", "digits": 6904, "show": "hidden", "cols": ["Th", "H", "T", "O"]}, {"k": "numberline", "from": 6900, "to": 7100, "step": 100, "marks": [6904, 7004], "jumps": [[6904, 7004, "+ 100"]]}),
+        ({"k": "pvchart", "digits": 4250, "show": "hidden", "cols": ["Th", "H", "T", "O"]}, {"k": "barmodel", "mode": "partwhole", "whole": 4350, "parts": [4250, 100], "unit": "books"}),
+        ({"k": "pvchart", "digits": 3050, "show": "hidden", "cols": ["Th", "H", "T", "O"]}, {"k": "pvchart", "digits": 3050, "show": "hidden", "cols": ["Th", "H", "T", "O"]}),
+    ],
+    "exit": [
+        ({"k": "pvchart", "digits": 7004, "show": "hidden", "cols": ["Th", "H", "T", "O"]}, {"k": "pvchart", "digits": 7004, "show": "hidden", "cols": ["Th", "H", "T", "O"]}),
+        ({"k": "pvchart", "digits": 1256, "show": "hidden", "cols": ["Th", "H", "T", "O"]}, {"k": "pvchart", "digits": 1256, "show": "hidden", "cols": ["Th", "H", "T", "O"]}),
+    ],
+})
+# ---- end best tools ----
