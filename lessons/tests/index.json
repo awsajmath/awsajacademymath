@@ -672,11 +672,31 @@
  },
  "strand_tests": {
   "layout_by_strand": {
-   "measurement": "1 PASS, 1 WARN only, 0 FAIL of 2 printed tests and rungs"
+   "measurement": "1 PASS, 1 WARN only, 0 FAIL of 2 printed tests and rungs",
+   "counting-place-value": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs"
   },
   "about": "Strand tests (placement), one per strand, Forms A (pre) and B (post), PK4 to Grade 5, 3 items per grade. Built by lessons/_kit/render_strand_test.py from lessons/_kit/tests/strand_items.json.",
   "generated": "2026-11-28",
   "strands": [
+   {
+    "slug": "counting-place-value",
+    "strand": "Counting and Place Value",
+    "files": {
+     "A": "strand-counting-place-value/A.pdf",
+     "A_key": "strand-counting-place-value/A-key.pdf",
+     "A_html": "strand-counting-place-value/A.html",
+     "A_key_html": "strand-counting-place-value/A-key.html",
+     "A_pages": 6,
+     "B": "strand-counting-place-value/B.pdf",
+     "B_key": "strand-counting-place-value/B-key.pdf",
+     "B_html": "strand-counting-place-value/B.html",
+     "B_key_html": "strand-counting-place-value/B-key.html",
+     "B_pages": 6,
+     "images": "strand-counting-place-value/img/",
+     "image_count": 40,
+     "items": "strand-counting-place-value/items.json"
+    }
+   },
    {
     "slug": "measurement",
     "strand": "Measurement",
