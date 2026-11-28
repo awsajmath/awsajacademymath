@@ -19,7 +19,7 @@ change is NOT live until you paste it in. About 5 minutes.
    before, set it again.
 4. In the request handler (`export default { async fetch(request, env, ctx) {`), make these the first lines inside:
    ```js
-   const refused = await refuseStudentFields(request, { 'access-control-allow-origin': 'https://timjmills.github.io' });
+   const refused = await refuseStudentFields(request, cors);
    if (refused) return refused;
    const fb = await handleFeedback(request, env); if (fb) return fb;
    ```
@@ -38,3 +38,11 @@ change is NOT live until you paste it in. About 5 minutes.
 ## D1 schema review
 The `feedback` table has a `name` column (teacher name, from `teacher`) and an `id` primary key (row number). Neither can
 hold student data any more: the guard refuses those fields in requests. No column needs dropping.
+
+## CORS (deployed 28 Nov 2026)
+The Worker answers each request with its own origin when it is on the allow-list: https://awsaj-math.tjm-my-worker.workers.dev
+(the site), https://timjmills.github.io (the old address, still listed) and `env.ALLOW_ORIGIN`; any other origin gets the site's
+address. `Vary: Origin` is set. Both places changed: the `cors()` helper and the feedback route (mirrored in feedback.js here).
+Backup of the code before the change: the Drive Doc "awsaj-math-tracker-api backup 2026-11-28"; the edited code: "awsaj-math-tracker-api CORS edit 2026-11-28".
+Not deployed yet: the student-data guard (student_guard.js, above).
+

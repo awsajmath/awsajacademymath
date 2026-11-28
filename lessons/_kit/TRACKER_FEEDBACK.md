@@ -105,7 +105,7 @@ async function handleFeedback(request, env) {
   if (!url.pathname.startsWith('/api/feedback')) return null;
   const WHO = null;                    // ← the Worker's own "who is signed in" function, e.g. getTeacher (Step 3.5)
   const db = env.DB;                   // ← the D1 binding name from Step 1
-  const cors = { 'access-control-allow-origin': 'https://timjmills.github.io',
+  const cors = { 'access-control-allow-origin': allowOriginFor(request.headers.get('Origin'), env), 'vary': 'Origin',   // allow-list: tracker/feedback.js
     'access-control-allow-headers': 'content-type,authorization', 'access-control-allow-methods': 'GET,POST,OPTIONS' };
   const json = (d, s = 200) => new Response(JSON.stringify(d), { status: s, headers: { ...cors, 'content-type': 'application/json' } });
   if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: { ...cors, 'access-control-max-age': '86400' } });

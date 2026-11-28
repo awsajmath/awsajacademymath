@@ -8,7 +8,7 @@ Read after README.md. Facts here come from `lessons/HANDOFF.md`, `lessons/README
 - **Tim**: Grade 5 teacher and curriculum coordinator, Awsaj Academy, Doha (Asia/Qatar time). He owns the lessons and is
   the person who approves every design. He teaches with the player himself and hands it to colleagues PK to G5.
 - **Teachers**: classroom teachers PK4, K, G1 to G5. Not technical. They open a lesson from the site
-  (https://timjmills.github.io/awsajacademymath/, ▶ READY popup: Presentation / Student sheet / Extra Practice) and teach
+  (https://awsaj-math.tjm-my-worker.workers.dev/, ▶ READY popup: Presentation / Student sheet / Extra Practice) and teach
   from the board. They must be able to teach a lesson they have never seen before, reading the guide as they go.
 - **Students**: ages 4 to 11, mostly **ELL** (Arabic first language), with **SPED** and Tier 2 students in every class.
   They need short words, big clear pictures, one problem at a time, and concrete → pictorial → abstract (CPA) steps.
