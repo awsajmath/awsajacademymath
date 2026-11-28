@@ -46,7 +46,7 @@ Contact sheets: `qa/ui_audit/` (before_*.jpg / after_*.jpg). Automated check: `t
 | Coins | "Bank" ~10 px in a tab (R7) | 30 units, bold |
 | Compare / Rule table / Grid map / Turns / Fraction bar | "▮▮ Towers", "Next ▶", "▶", "▶ Show the turn", bare "½ on" text in toolbar buttons (R5 R6) | `towers` / `next` / `play` icons + words in spans |
 | Keypad | "OK ✓" glyph (R6) | `check` icon |
-| Fingers | flat rectangles: square palm, straight bars, a 3 px near-black outline (Tim: "need to look nice") | redrawn: a shaped palm with palm lines and a sleeve cuff, tapered fingers fanned out with nails and knuckle creases, a thumb at an angle, folded fingers curl over the top of the palm and a folded thumb lies across it; warm brown outline; the right hand is the left mirrored. Same taps, parts, colours and hit areas |
+| Fingers | flat rectangles: square palm, straight bars, a 3 px near-black outline (Tim: "need to look nice") | redrawn (two passes): a shaped palm with a thumb mound, palm lines and a sleeve cuff with a soft shadow; tapered fingers fanned out, each with a nail, two joint creases and a highlight; the thumb grows out of the thumb mound at an angle; curled fingers fold over the top of the palm with a middle-joint crease, and a folded thumb lies across the palm with its nail showing; warm brown outline; the right hand is the left mirrored. Same taps, parts, colours and hit areas (tools_w2 fingers gestures: 122 / 122) |
 
 ## Left (not done here)
 
