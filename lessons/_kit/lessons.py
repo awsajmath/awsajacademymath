@@ -513,7 +513,7 @@ def _np_pics(e):
             p = wordpics.wordpic(w)
             if p: pics[w] = f'<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">{p}</svg>'
     for w in names:
-        if w in pics: continue
+        if w in pics or not str(w).strip(): continue
         for k in (w.split()[-1], w.split()[-1].rstrip('s'), w.replace(' ', '')):
             try:
                 svg = pkpic(k, 50, 50, 84)
