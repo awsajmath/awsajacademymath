@@ -1,0 +1,71 @@
+/* Planned tools, part 1 styles: base10, fractionstrips, countmat (loaded by tk/p1.js). UI colours are kit tokens (light / dark
+   from tk.css); the materials keep their own colours (wooden blocks, the fraction wall's soft row colours, the pictures). */
+.wy {
+  --p1-wood: #f2d39b; --p1-wood-edge: #8a5a1a; --p1-wood-line: #b98b4a; --p1-c0: #fff6e6; --p1-c1: #eef5ff; --p1-c2: #edf2fb; --p1-c3: #f3effa;
+  --p1-glow: #ffe08a; --p1-ans: #1E7B34; --p1-carry: #c0392b; --p1-card: #ffffff; --p1-tray: #eef1f6; --p1-lit: #ffe08a;
+}
+html[data-tk-theme="dark"] .wy {
+  --p1-wood: #e3bf7f; --p1-wood-edge: #f0d7a8; --p1-wood-line: #9a6f34; --p1-c0: #2c261b; --p1-c1: #1c2a3c; --p1-c2: #1d2633; --p1-c3: #261f33;
+  --p1-glow: #6b5520; --p1-ans: #4cc38a; --p1-carry: #ef6f5e; --p1-card: #10161e; --p1-tray: #1a222d; --p1-lit: #6b5520;
+}
+/* base10 */
+.wyt .b10-mat { fill: var(--win); stroke: var(--line); stroke-width: 2; }
+.wyt .b10-cell { stroke: var(--colEdge); stroke-width: 2; cursor: pointer; }
+.wyt .b10-cell.c0 { fill: var(--p1-c0); } .wyt .b10-cell.c1 { fill: var(--p1-c1); } .wyt .b10-cell.c2 { fill: var(--p1-c2); } .wyt .b10-cell.c3 { fill: var(--p1-c3); }
+.wyt .b10-cell.ten { stroke: #e0a020; stroke-width: 5; filter: drop-shadow(0 0 6px var(--p1-glow)); }
+.wyt .b10-cell.hi { stroke: var(--accent); stroke-width: 6; }
+.wyt .b10-p { cursor: grab; }
+.wyt .b10-b { fill: var(--p1-wood); stroke: var(--p1-wood-edge); stroke-width: 2.5; }
+.wyt .b10-gl { fill: none; stroke: var(--p1-wood-line); stroke-width: 1.2; pointer-events: none; }
+.wyt .b10-shade { pointer-events: none; } .wyt .b10-shade.t { fill: #fff; opacity: .35; } .wyt .b10-shade.s { fill: #000; opacity: .16; }
+.wyt .b10-hit { fill: transparent; }
+.wyt .b10-p.sel .b10-b { stroke: var(--accent); stroke-width: 5; }
+.wyt .b10-p.new { animation: p1pop .45s ease-out; transform-box: fill-box; transform-origin: center; }
+@keyframes p1pop { from { opacity: .2; transform: scale(.85); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .wyt .b10-p.new, .wyt .cm-o.wig { animation: none; } }
+.wyt .b10-xch { cursor: pointer; } .wyt .b10-xch rect { fill: var(--accent); } .wyt .b10-xch .b10-xt { fill: var(--accent-ink); }
+.wyt .b10-sep { stroke: var(--line); stroke-width: 3; stroke-dasharray: 10 8; pointer-events: none; }
+.wyt .b10-dot { fill: var(--ink); pointer-events: none; }
+.wyt .b10-wc { fill: var(--win2); stroke: var(--line); stroke-width: 2; }
+.wyt .b10-wd { cursor: pointer; } .wyt .b10-wd.hi .b10-hit { fill: var(--accent); fill-opacity: .18; }
+.wyt .b10-carry { fill: var(--p1-carry); } .wyt .b10-ans { fill: var(--p1-ans); }
+.wyt .b10-x { stroke: var(--p1-carry); stroke-width: 3; pointer-events: none; }
+.wyt .b10-rule { stroke: var(--ink); stroke-width: 3; pointer-events: none; }
+.wy-note .b10-log { margin-left: 6px; }
+/* fraction strips (labels never catch a tap: the part or strip under them does) */
+.wyt .fs-row text, .wyt .fs-tpg text, .wyt .fs-ruler text { pointer-events: none; }
+.wyt .fs-p { stroke: var(--w1-edge, #1f2a37); stroke-width: 2; cursor: pointer; fill: var(--fs); fill-opacity: .22; }
+.wyt .fs-p.on { fill-opacity: 1; }
+.wyt .fs-p.sel { stroke: var(--accent); stroke-width: 5; }
+.wyt .fs-t { fill: var(--ink); pointer-events: none; } .wyt .fs-t.on { fill: #1f2a37; }
+.wyt .fs-t.on .w1-fbar, .wyt .fs-on .w1-fbar { stroke: #1f2a37; }
+.wyt .fs-grip { fill: var(--win2); stroke: var(--line); stroke-width: 2; cursor: grab; }
+.wyt .fs-grip.sel { stroke: var(--accent); stroke-width: 4; }
+.wyt .fs-whole { fill: none; stroke: var(--whole); stroke-width: 4; pointer-events: none; }
+.wyt .fs-eq { fill: none; stroke: var(--good); stroke-width: 5; pointer-events: none; }
+.wyt .fs-eqt { fill: var(--good); font-weight: 700; pointer-events: none; }
+.wyt .fs-rl { stroke: var(--mark); stroke-width: 4; pointer-events: none; }
+.wyt .fs-rl.park { stroke-dasharray: 8 8; opacity: .6; }
+.wyt .fs-h { cursor: ew-resize; } .wyt .fs-h circle { fill: var(--mark); stroke: var(--win); stroke-width: 4; }
+.wyt .fs-h text { fill: #fff; pointer-events: none; }
+.wyt .fs-tray { fill: var(--p1-tray); stroke: var(--line); stroke-width: 2; stroke-dasharray: 8 6; }
+.wyt .fs-tray.hi { stroke: var(--accent); stroke-width: 5; stroke-dasharray: none; }
+.wyt .fs-tp { stroke: var(--w1-edge, #1f2a37); stroke-width: 2; fill: var(--fs); cursor: grab; }
+.wyt .fs-more { fill: var(--good); font-weight: 700; pointer-events: none; }
+/* counting mat */
+.wyt .cm-mat { fill: var(--w2-mat, #f3f6ee); stroke: var(--line); stroke-width: 2; }
+.wyt .cm-tray { fill: var(--p1-tray); stroke: var(--line); stroke-width: 3; stroke-dasharray: 10 8; }
+.wyt .cm-tray.hi { stroke: var(--accent); stroke-width: 6; stroke-dasharray: none; }
+.wyt .cm-o { cursor: pointer; }
+.wyt .cm-o .cm-glow { fill: var(--p1-lit); opacity: 0; }
+.wyt .cm-o.on .cm-glow { opacity: .9; }
+.wyt .cm-o.sel .cm-glow { opacity: 1; stroke: var(--accent); stroke-width: 4; }
+.wyt .cm-o.left .cm-glow { opacity: .6; fill: none; stroke: var(--q); stroke-width: 5; stroke-dasharray: 8 6; }
+.wyt .cm-o.wig { animation: p1wig .5s ease-in-out; transform-box: fill-box; transform-origin: center; }
+@keyframes p1wig { 25% { transform: rotate(-8deg); } 75% { transform: rotate(8deg); } }
+.wyt .cm-badge circle { fill: var(--accent); stroke: var(--win); stroke-width: 3; } .wyt .cm-badge text { fill: var(--accent-ink); }
+.wyt .cm-hm { fill: var(--win); stroke: var(--accent); stroke-width: 4; cursor: pointer; }
+.wyt .cm-tf { fill: var(--win); stroke: var(--ink); stroke-width: 2; pointer-events: none; }
+.wyt .cm-tfd { fill: #e53935; pointer-events: none; }
+.wyt .cm-tk { fill: var(--win); stroke: var(--ink); stroke-width: 2; pointer-events: none; } .wyt .cm-tk.on { fill: var(--p1-lit); }
+.wyt .cm-cover { fill: #3d5a80; cursor: pointer; } .wyt .cm-cover-t { fill: #fff; font-weight: 700; pointer-events: none; }

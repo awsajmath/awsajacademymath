@@ -797,9 +797,10 @@
   const X = window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, {
     // the kit 2D shapes (lessons/player/tk/shapes2d.js) unless ⚙ "New tools (beta)" is off
     shapes2d: ['⬠ 2D shapes', c => (window.AwsajTK && window.AwsajTK.wants('shapes2d')) ? window.AwsajTK.open('shapes2d', c) : open('p-shapes2d', '2D shapes: tap sides and vertices, drag to move', c, shapes2d, 90, 60)],
-    shapes3d: ['🧊 3D shapes', c => open('p-shapes3d', '3D shapes: drag to turn, tap faces, edges and vertices', c, shapes3d, 100, 60)],
-    volume: ['📦 Volume explorer', c => open('p-volume', 'Volume explorer', c, volume, 110, 60)],
+    shapes3d: ['🧊 3D shapes', c => (window.AwsajTK && window.AwsajTK.wants('shapes3d')) ? window.AwsajTK.open('shapes3d', c) : open('p-shapes3d', '3D shapes: drag to turn, tap faces, edges and vertices', c, shapes3d, 100, 60)],
+    // the kit volume (lessons/player/tk/volume.js) unless ⚙ "New tools (beta)" is off
+    volume: ['📦 Volume explorer', c => (window.AwsajTK && window.AwsajTK.wants('volume')) ? window.AwsajTK.open('volume', c) : open('p-volume', 'Volume explorer', c, volume, 110, 60)],
   });
   // for testing: the shape data behind the tools
-  window.AwsajTools3d = { shape2, solid, keys: ['shapes2d', 'shapes3d', 'volume'], extra: X };
+  window.AwsajTools3d = { shape2, solid, render3, flatFaces, fitPolys, SOLIDS, keys: ['shapes2d', 'shapes3d', 'volume'], extra: X };   // render3 / flatFaces / fitPolys: the kit 3D shapes (tk/shapes3d.js)
 })();
