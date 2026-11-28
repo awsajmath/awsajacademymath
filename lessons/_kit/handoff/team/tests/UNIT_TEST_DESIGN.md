@@ -526,3 +526,16 @@ A coverage report per unit lists: standard → lessons that teach it → test it
 - Instruction then runs at that strand level, about one unit's worth: 10–15 lessons at 2 per week.
 - Then a **post-test for that strand at the priority level**.
 - Seven strands, to be confirmed in Tim's handoff. The site's pathway switch reads them from lessons/intervention/pathways.json (provisional for now).
+
+### Built (28 Nov, branch unit3): three-version unit tests, place value pilot
+- `lessons/_kit/render_unit_test.py` + `tests/tracks.py` + `tests/banks/<unit>.py`; recipe for the other units: `UNIT3_SCALE.md`.
+- Each version = exactly the lessons that track's calendar (index.html PACING, standard = normal) gives it in the unit by its
+  test week (slower tracks: the week they finish the unit, never past the domain exam); 2 items per lesson for short
+  lists, else 1; CCSS pill on every problem; key = answers in red on the same pages + table with the teaching lesson
+  id and week (reteach) + class record. Gate: item rules + alignment (lesson taught by that track, published, on-grade,
+  not enrichment, item code one of the lesson's codes, in the school list, every lesson tested) + layout.
+- Output: `lessons/tests/<unit>/{intervention,priority,normal}.pdf` (+ keys, HTML), review page `lessons/tests/unit-tests.html`,
+  `ALIGNMENT.md` (per unit and track: lesson -> week -> codes -> items, calendar notes; then the pilot pre-tests).
+- Pre-tests (`pre.*`) and the diagnostic are unchanged; the single post-tests (`post.*`) are superseded by the three
+  versions and kept until Tim confirms.
+- Page cap: K-G2 5 pages (G1 normal has 17 lessons: 5 pages at the big type; Tim may prefer two sittings), G3-G5 4.
