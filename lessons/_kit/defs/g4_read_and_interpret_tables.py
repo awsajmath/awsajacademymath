@@ -329,3 +329,84 @@ _warm(L, [
                     visual=["Draw the column method.", "Show 5 hundreds, 9 tens, 14 ones."], say="“No tens to exchange, so we go to the hundreds first.”",
                     tools=[{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 604}])),
 ])
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 8, "row": 7}, {"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}, {"k": "countingstick", "step": 8}],
+        [{"k": "grid", "cols": 8, "rows": 6}, {"k": "array", "rows": 6, "cols": 8, "showTotal": True}, {"k": "areatiles", "cols": 8, "rows": 6}],
+        [{"k": "angle", "deg": 120}, {"k": "protractor", "deg": 120}],
+        [{"k": "column", "op": "-", "a": 604, "b": 275}, {"k": "base10", "a": 604, "b": 275, "op": "-"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 604}],
+    ],
+    "prereq": [
+        [{"k": "datatable", "title": "Fruit", "cols": ["Children"], "rows": ["apple", "banana", "mango"], "data": [[8], [12], [6]], "highlight": [[1, 0]]}, {"k": "barchart", "cats": ["apple", "banana", "mango"], "vals": [8, 12, 6], "title": "Fruit"}],
+        [{"k": "column", "op": "-", "a": 32, "b": 14}, {"k": "barmodel", "mode": "partwhole", "whole": 32, "parts": [14, "?"], "answer": 18}, {"k": "base10", "a": 32, "b": 14, "op": "-"}],
+        [{"k": "column", "op": "+", "a": 45, "b": 27}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [45, 27], "answer": 72}, {"k": "base10", "a": 45, "b": 27, "op": "+"}],
+    ],
+    "ido": [
+        [{"k": "datatable", "title": "Pool", "cols": ["Swimmers"], "rows": ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"], "data": [[31], [16], [18], [22], [37], ["?"], [41]], "highlight": [[4, 0]]}, {"k": "barchart", "cats": ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"], "vals": [31, 16, 18, 22, 37, "?", 41], "step": 5, "title": "Swimmers"}, {"k": "tally", "cats": ["Thu"], "counts": [37]}],
+        [{"k": "datatable", "title": "Pool", "cols": ["Swimmers"], "rows": ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"], "data": [[31], [16], [18], [22], [37], ["?"], [41]]}, {"k": "barmodel", "mode": "partwhole", "whole": 103, "parts": [41, "?"], "labels": ["Sat", "Fri"], "answer": 62}],
+        [{"k": "datatable", "title": "Favorite sports", "cols": ["Grade 2", "Grade 4"], "rows": ["Football", "Swimming", "Basketball", "Running"], "data": [[5, 15], [32, 14], [18, 23], [3, 11]]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Grade 4", "value": 11}, {"label": "Grade 2", "value": 3}], "diff": "?", "answer": 8}, {"k": "barchart", "cats": ["Football", "Swimming", "Basketball", "Running"], "vals": [5, 32, 18, 3], "vals2": [15, 14, 23, 11], "series": ["Grade 2", "Grade 4"]}],
+    ],
+    "wedo": [
+        [{"k": "datatable", "title": "Favorite sports", "cols": ["Grade 2", "Grade 4"], "rows": ["Football", "Swimming", "Basketball", "Running"], "data": [[5, 15], [32, 14], [18, 23], [3, 11]], "totals": "rows"}, {"k": "barchart", "cats": ["Football", "Swimming", "Basketball", "Running"], "vals": [5, 32, 18, 3], "vals2": [15, 14, 23, 11], "series": ["Grade 2", "Grade 4"]}],
+        [{"k": "datatable", "title": "Favorite sports", "cols": ["Grade 2", "Grade 4"], "rows": ["Football", "Swimming", "Basketball", "Running"], "data": [[5, 15], [32, 14], [18, 23], [3, 11]], "totals": "cols"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [5, 32, 18, 3], "answer": 58}, {"k": "barchart", "cats": ["Football", "Swimming", "Basketball", "Running"], "vals": [5, 32, 18, 3], "vals2": [15, 14, 23, 11], "series": ["Grade 2", "Grade 4"]}],
+        [{"k": "datatable", "title": "50 m run", "cols": ["Time (seconds)"], "rows": ["Amir", "Dana", "Rami", "Omar"], "data": [[9], [11], [8], [12]]}, {"k": "barchart", "cats": ["Amir", "Dana", "Rami", "Omar"], "vals": [9, 11, 8, 12], "title": "50 m run"}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "marks": [8, 9, 11, 12]}],
+        [{"k": "datatable", "title": "Canteen", "cols": ["Lunches"], "rows": ["Sun", "Mon", "Tue", "Wed", "Thu"], "data": [[23], [18], [26], [27], ["?"]]}, {"k": "barmodel", "mode": "partwhole", "whole": 145, "parts": [23, 18, 26, 27, "?"], "answer": 51}],
+    ],
+    "youdo": [
+        [{"k": "datatable", "title": "Books", "cols": ["Books"], "rows": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"], "data": [[14], [21], [17], [25], [30]], "highlight": [[2, 0]]}, {"k": "barchart", "cats": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"], "vals": [14, 21, 17, 25, 30], "title": "Books"}],
+        [{"k": "datatable", "title": "Books", "cols": ["Books"], "rows": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"], "data": [[14], [21], [17], [25], [30]]}, {"k": "barchart", "cats": ["Sun", "Mon", "Tue", "Wed", "Thu"], "vals": [14, 21, 17, 25, 30], "step": 5}],
+        [{"k": "datatable", "title": "Books", "cols": ["Books"], "rows": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"], "data": [[14], [21], [17], [25], [30]]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Thursday", "value": 30}, {"label": "Sunday", "value": 14}], "diff": "?", "answer": 16}, {"k": "barchart", "cats": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"], "vals": [14, 21, 17, 25, 30], "title": "Books"}],
+        [{"k": "datatable", "title": "Classes", "cols": ["Boys", "Girls"], "rows": ["4A", "4B", "4C"], "data": [[12, 13], [14, 11], [10, 15]], "highlight": [[1, 0], [1, 1]]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [14, 11], "labels": ["boys", "girls"], "answer": 25}, {"k": "barchart", "cats": ["4A", "4B", "4C"], "vals": [12, 14, 10], "vals2": [13, 11, 15], "series": ["Boys", "Girls"]}],
+        [{"k": "datatable", "title": "Classes", "cols": ["Boys", "Girls"], "rows": ["4A", "4B", "4C"], "data": [[12, 13], [14, 11], [10, 15]]}, {"k": "barchart", "cats": ["4A", "4B", "4C"], "vals": [12, 14, 10], "vals2": [13, 11, 15], "series": ["Boys", "Girls"]}],
+        [{"k": "datatable", "title": "Birds seen", "cols": ["Children"], "rows": ["0", "1", "2", "3", "4", "5 or more"], "data": [[4], [6], [7], [3], [2], [3]], "highlight": [[4, 0], [5, 0]]}, {"k": "barchart", "cats": ["0", "1", "2", "3", "4", "5 or more"], "vals": [4, 6, 7, 3, 2, 3], "title": "Birds seen"}, {"k": "numberline", "from": 0, "to": 6, "step": 1, "labels": "all", "marks": [4, 5]}],
+        [{"k": "datatable", "title": "Prices", "cols": ["Price (QR)"], "rows": ["sandwich", "juice", "fruit cup"], "data": [[6], [3], [4]]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [10, 10], "answer": 20}, {"k": "barchart", "cats": ["sandwich", "juice", "fruit cup"], "vals": [6, 3, 4], "title": "Prices"}],
+        [{"k": "datatable", "title": "Birds seen", "cols": ["Children"], "rows": ["0", "1", "2", "3", "4", "5 or more"], "data": [[4], [6], [7], [3], [2], [3]]}, {"k": "barchart", "cats": ["0", "1", "2", "3", "4", "5 or more"], "vals": [4, 6, 7, 3, 2, 3], "title": "Birds seen"}, {"k": "counters", "n": 6, "label": "6 counters"}],
+    ],
+    "exit": [
+        [{"k": "datatable", "title": "Colors", "cols": ["Children"], "rows": ["blue", "red", "green"], "data": [[17], [3], [9]]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "blue", "value": 17}, {"label": "red", "value": 3}], "diff": "?", "answer": 14}, {"k": "barchart", "cats": ["blue", "red", "green"], "vals": [17, 3, 9], "title": "Colors"}],
+        [{"k": "datatable", "title": "50 m run", "cols": ["Time (seconds)"], "rows": ["Amir", "Dana", "Rami", "Omar"], "data": [[9], [11], [8], [12]]}, {"k": "barchart", "cats": ["Amir", "Dana", "Rami", "Omar"], "vals": [9, 11, 8, 12], "title": "50 m run"}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}, {"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}),
+        ([{"k": "geoboard"}, {"k": "grid", "cols": 8, "rows": 6}], {"k": "grid", "cols": 8, "rows": 6}),
+        ({"k": "angle", "deg": 120}, {"k": "angle", "deg": 120}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": 604}, {"k": "column", "op": "-", "a": 604, "b": 275}),
+    ],
+    "prereq": [
+        ({"k": "datatable", "title": "Fruit", "cols": ["Children"], "rows": ["apple", "banana", "mango"], "data": [[8], [12], [6]], "highlight": [[1, 0]]}, {"k": "barchart", "cats": ["apple", "banana", "mango"], "vals": [8, 12, 6], "title": "Fruit"}),
+        ({"k": "column", "op": "-", "a": 32, "b": 14}, {"k": "numberline", "from": 14, "to": 32, "step": 1, "labels": [14, 20, 30, 32], "jumps": [[14, 20, "6"], [20, 30, "10"], [30, 32, "2"]]}),
+        ({"k": "column", "op": "+", "a": 45, "b": 27}, {"k": "pvchart", "cols": ["T", "O"], "digits": 45}),
+    ],
+    "ido": [
+        ({"k": "datatable", "title": "Pool", "cols": ["Swimmers"], "rows": ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"], "data": [[31], [16], [18], [22], [37], ["?"], [41]], "highlight": [[4, 0]]}, {"k": "datatable", "title": "Pool", "cols": ["Swimmers"], "rows": ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"], "data": [[31], [16], [18], [22], [37], ["?"], [41]], "highlight": [[4, 0]]}),
+        ({"k": "datatable", "title": "Pool", "cols": ["Swimmers"], "rows": ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"], "data": [[31], [16], [18], [22], [37], ["?"], [41]]}, {"k": "barmodel", "mode": "partwhole", "whole": 103, "parts": [41, "?"], "labels": ["Sat", "Fri"], "answer": 62}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Grade 4", "value": 11}, {"label": "Grade 2", "value": 3}], "diff": "?", "answer": 8}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Grade 4", "value": 11}, {"label": "Grade 2", "value": 3}], "diff": "?", "answer": 8}),
+    ],
+    "wedo": [
+        ({"k": "datatable", "title": "Favorite sports", "cols": ["Grade 2", "Grade 4"], "rows": ["Football", "Swimming", "Basketball", "Running"], "data": [[5, 15], [32, 14], [18, 23], [3, 11]], "totals": "rows"}, {"k": "datatable", "title": "Favorite sports", "cols": ["Grade 2", "Grade 4"], "rows": ["Football", "Swimming", "Basketball", "Running"], "data": [[5, 15], [32, 14], [18, 23], [3, 11]], "totals": "rows"}),
+        ({"k": "datatable", "title": "Favorite sports", "cols": ["Grade 2", "Grade 4"], "rows": ["Football", "Swimming", "Basketball", "Running"], "data": [[5, 15], [32, 14], [18, 23], [3, 11]], "totals": "cols"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [5, 32, 18, 3], "answer": 58}),
+        ({"k": "datatable", "title": "50 m run", "cols": ["Time (seconds)"], "rows": ["Amir", "Dana", "Rami", "Omar"], "data": [[9], [11], [8], [12]]}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "marks": [8, 9, 11, 12]}),
+        ({"k": "datatable", "title": "Canteen", "cols": ["Lunches"], "rows": ["Sun", "Mon", "Tue", "Wed", "Thu"], "data": [[23], [18], [26], [27], ["?"]]}, {"k": "barmodel", "mode": "partwhole", "whole": 145, "parts": [23, 18, 26, 27, "?"], "answer": 51}),
+    ],
+    "youdo": [
+        ({"k": "datatable", "title": "Books", "cols": ["Books"], "rows": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"], "data": [[14], [21], [17], [25], [30]], "highlight": [[2, 0]]}, {"k": "barchart", "cats": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"], "vals": [14, 21, 17, 25, 30], "title": "Books"}),
+        ({"k": "datatable", "title": "Books", "cols": ["Books"], "rows": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"], "data": [[14], [21], [17], [25], [30]]}, {"k": "barchart", "cats": ["Sun", "Mon", "Tue", "Wed", "Thu"], "vals": [14, 21, 17, 25, 30], "step": 5}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Thursday", "value": 30}, {"label": "Sunday", "value": 14}], "diff": "?", "answer": 16}, {"k": "datatable", "title": "Books", "cols": ["Books"], "rows": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"], "data": [[14], [21], [17], [25], [30]]}),
+        ({"k": "datatable", "title": "Classes", "cols": ["Boys", "Girls"], "rows": ["4A", "4B", "4C"], "data": [[12, 13], [14, 11], [10, 15]], "highlight": [[1, 0], [1, 1]]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [14, 11], "labels": ["boys", "girls"], "answer": 25}),
+        ({"k": "datatable", "title": "Classes", "cols": ["Boys", "Girls"], "rows": ["4A", "4B", "4C"], "data": [[12, 13], [14, 11], [10, 15]]}, {"k": "barchart", "cats": ["4A", "4B", "4C"], "vals": [12, 14, 10], "vals2": [13, 11, 15], "series": ["Boys", "Girls"]}),
+        ({"k": "datatable", "title": "Birds seen", "cols": ["Children"], "rows": ["0", "1", "2", "3", "4", "5 or more"], "data": [[4], [6], [7], [3], [2], [3]], "highlight": [[4, 0], [5, 0]]}, {"k": "numberline", "from": 0, "to": 6, "step": 1, "labels": "all", "marks": [4, 5]}),
+        ({"k": "coins", "bills": [10, 10], "price": "QR 15", "grade": 4}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [10, 10], "answer": 20}),
+        ({"k": "counters", "n": 6, "label": "6 counters"}, {"k": "datatable", "title": "Birds seen", "cols": ["Children"], "rows": ["0", "1", "2", "3", "4", "5 or more"], "data": [[4], [6], [7], [3], [2], [3]]}),
+    ],
+    "exit": [
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "blue", "value": 17}, {"label": "red", "value": 3}], "diff": "?", "answer": 14}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "blue", "value": 17}, {"label": "red", "value": 3}], "diff": "?", "answer": 14}),
+        ({"k": "datatable", "title": "50 m run", "cols": ["Time (seconds)"], "rows": ["Amir", "Dana", "Rami", "Omar"], "data": [[9], [11], [8], [12]]}, {"k": "barchart", "cats": ["Amir", "Dana", "Rami", "Omar"], "vals": [9, 11, 8, 12], "title": "50 m run"}),
+    ],
+})
+# ---- end best tools ----

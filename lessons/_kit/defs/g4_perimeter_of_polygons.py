@@ -273,3 +273,82 @@ L["warm4_guides"] = [
                      visual=["Number line: count on from 125 to 500: 75 + 300 = 375."], say="“We exchange so each column has enough.”",
                      tools=[{"k": "column", "op": "-", "a": 500, "b": 125}])),
 ]
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "hit": [7, 9]}, {"k": "array", "rows": 7, "cols": 9, "showTotal": True}, {"k": "column", "op": "x", "a": "7", "b": "9"}],
+        [{"k": "shapes2d", "shape": "square", "show": ["symmetry"]}, {"k": "geoboard", "size": 5}],
+        [{"k": "column", "op": "+", "a": 250, "b": 350}, {"k": "base10", "a": 250, "b": 350, "op": "+"}, {"k": "pvchart", "digits": "250"}],
+        [{"k": "column", "op": "-", "a": 500, "b": 125}, {"k": "base10", "a": 500, "b": 125, "op": "-"}, {"k": "pvchart", "digits": "500"}],
+    ],
+    "prereq": [
+        [{"k": "grid", "cols": 8, "rows": 3}, {"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 8}, {"k": "array", "rows": 3, "cols": 8, "showTotal": True}],
+        [{"k": "shapes2d", "shapes": ["hexagon"]}, {"k": "geoboard", "size": 5}, {"k": "patternblocks", "pieces": ["hexagon"]}],
+        [{"k": "barmodel", "mode": "share", "total": 90, "groups": 5, "each": "?"}, {"k": "barbuilder", "story": "90 ÷ 5 =", "target": {"mode": "share", "total": 90, "groups": 5, "each": "?"}}, {"k": "column", "op": "÷", "a": "90", "b": "5", "layout": "short"}],
+    ],
+    "ido": [
+        [{"k": "ruler", "unit": "cm", "length": 23, "start": 0, "end": 21}, {"k": "geoboard", "size": 5}, {"k": "shapes2d", "shapes": ["triangle"]}],
+        [{"k": "shapes2d", "shapes": ["octagon"]}, {"k": "geoboard", "size": 5}, {"k": "barmodel", "mode": "equal", "groups": 8, "each": 3, "total": "?", "answer": 24, "unit": "cm"}],
+    ],
+    "wedo": [
+        [{"k": "grid", "cols": 8, "rows": 3}, {"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 8}, {"k": "array", "rows": 3, "cols": 8, "showTotal": True}],
+        [{"k": "shapes2d", "shapes": ["pentagon"]}, {"k": "geoboard", "size": 5}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 7, "total": "?", "answer": 35, "unit": "cm"}],
+        [{"k": "barmodel", "mode": "share", "total": 90, "groups": 5, "each": "?"}, {"k": "barbuilder", "story": "A regular pentagon has a perimeter of 90 cm. How long is 1 side?", "target": {"mode": "share", "total": 90, "groups": 5, "each": "?"}}],
+        [{"k": "ruler", "unit": "cm", "length": 24, "start": 0, "end": 22}, {"k": "geoboard", "size": 5}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": ["3.5", "3.5"], "answer": 7}],
+    ],
+    "youdo": [
+        [{"k": "shapes2d", "shapes": ["triangle"]}, {"k": "geoboard", "size": 5}, {"k": "ruler", "unit": "cm", "length": 20, "start": 0, "end": 18}],
+        [{"k": "shapes2d", "shapes": ["hexagon"]}, {"k": "geoboard", "size": 5}, {"k": "barmodel", "mode": "equal", "groups": 6, "each": 4, "total": "?", "answer": 24, "unit": "cm"}],
+        [{"k": "grid", "cols": 6, "rows": 6}, {"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 6}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 6, "total": "?", "answer": 24, "unit": "cm"}],
+        [{"k": "barmodel", "mode": "share", "total": 56, "groups": 8, "each": "?", "unit": "cm"}, {"k": "barbuilder", "story": "A regular octagon has a perimeter of 56 cm. How long is 1 side?", "target": {"mode": "share", "total": 56, "groups": 8, "each": "?", "unit": "cm"}}],
+        [{"k": "shapes2d", "shapes": ["square", "rectangle", "hexagon", "triangle", "pentagon", "rhombus"]}, {"k": "geoboard", "size": 5}],
+        [{"k": "grid", "cols": 12, "rows": 5}, {"k": "ruler", "unit": "cm", "length": 14, "start": 0, "end": 12}, {"k": "array", "rows": 5, "cols": 12, "showTotal": True}],
+        [{"k": "grid", "cols": 10, "rows": 5}, {"k": "ruler", "unit": "cm", "length": 32, "start": 0, "end": 30}, {"k": "array", "rows": 5, "cols": 10, "showTotal": True}],
+        [{"k": "barmodel", "mode": "share", "total": 21, "groups": 3, "each": "?", "unit": "cm"}, {"k": "barbuilder", "story": "3 sides of a regular octagon measure 21 cm in all. Find the perimeter of the octagon.", "target": {"mode": "share", "total": 21, "groups": 3, "each": "?", "unit": "cm"}}],
+    ],
+    "exit": [
+        [{"k": "shapes2d", "shapes": ["pentagon"]}, {"k": "geoboard", "size": 5}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 5, "total": "?", "answer": 25, "unit": "cm"}],
+        [{"k": "shapes2d", "shapes": ["triangle"]}, {"k": "geoboard", "size": 5}, {"k": "ruler", "unit": "cm", "length": 26, "start": 0, "end": 24}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 7, "cols": 9, "showTotal": True}, {"k": "array", "rows": 7, "cols": 9, "showTotal": True}),
+        ([{"k": "symmetry", "shape": "square", "line": "vertical"}, {"k": "shapes2d", "shape": "square", "show": ["symmetry"]}], {"k": "shapes2d", "shape": "square", "show": ["symmetry"]}),
+        ([{"k": "base10", "a": 250, "b": 350, "op": "+"}, {"k": "pvchart", "digits": "250"}], {"k": "numberline", "from": 200, "to": 650, "step": 50, "marks": [250, 600], "jumps": [[250, 550, "+ 300"], [550, 600, "+ 50"]]}),
+        ([{"k": "base10", "a": 500, "b": 125, "op": "-"}, {"k": "pvchart", "digits": "500"}], {"k": "numberline", "from": 375, "to": 500, "open": True, "jumps": [[500, 375, "−125"]]}),
+    ],
+    "prereq": [
+        ({"k": "ruler", "unit": "cm", "length": 24, "start": 0, "end": 22}, {"k": "grid", "cols": 8, "rows": 3}),
+        ({"k": "shapes2d", "shapes": ["hexagon"]}, {"k": "patternblocks", "pieces": ["hexagon"]}),
+        ({"k": "pvchart", "digits": "90"}, {"k": "barmodel", "mode": "share", "total": 90, "groups": 5, "each": "?", "unit": "cm"}),
+    ],
+    "ido": [
+        ({"k": "ruler", "unit": "cm", "length": 23, "start": 0, "end": 21}, {"k": "numberline", "from": 0, "to": 22, "marks": [5, 14, 21], "jumps": [[0, 5, "5"], [5, 14, "9"], [14, 21, "7"]]}),
+        ({"k": "barmodel", "mode": "equal", "groups": 8, "each": 3, "total": "?", "answer": 24, "unit": "cm"}, {"k": "barmodel", "mode": "equal", "groups": 8, "each": 3, "total": "?", "answer": 24, "unit": "cm"}),
+    ],
+    "wedo": [
+        ({"k": "grid", "cols": 8, "rows": 3}, {"k": "grid", "cols": 8, "rows": 3}),
+        ({"k": "barmodel", "mode": "equal", "groups": 5, "each": 7, "total": "?", "answer": 35, "unit": "cm"}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 7, "total": "?", "answer": 35, "unit": "cm"}),
+        ({"k": "barmodel", "mode": "share", "total": 90, "groups": 5, "each": "?", "unit": "cm"}, {"k": "barmodel", "mode": "share", "total": 90, "groups": 5, "each": "?", "unit": "cm"}),
+        ({"k": "ruler", "unit": "cm", "length": 24, "start": 0, "end": 22}, {"k": "column", "op": "+", "a": "3.5", "b": "3.5"}),
+    ],
+    "youdo": [
+        ({"k": "shapes2d", "shapes": ["triangle"]}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "marks": [18]}),
+        ({"k": "barmodel", "mode": "equal", "groups": 6, "each": 4, "total": "?", "answer": 24, "unit": "cm"}, {"k": "barmodel", "mode": "equal", "groups": 6, "each": 4, "total": "?", "answer": 24, "unit": "cm"}),
+        ({"k": "grid", "cols": 6, "rows": 6}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 6, "total": "?", "answer": 24, "unit": "cm"}),
+        ({"k": "barmodel", "mode": "share", "total": 56, "groups": 8, "each": "?", "unit": "cm"}, {"k": "barmodel", "mode": "share", "total": 56, "groups": 8, "each": "?", "unit": "cm"}),
+        ({"k": "shapes2d", "shapes": ["square", "rectangle", "hexagon", "triangle", "pentagon", "rhombus"]}, {"k": "shapes2d", "shapes": ["square", "rectangle", "hexagon", "triangle", "pentagon", "rhombus"]}),
+        ({"k": "grid", "cols": 12, "rows": 5}, {"k": "ruler", "unit": "cm", "length": 14, "start": 0, "end": 12}),
+        ({"k": "ruler", "unit": "cm", "length": 32, "start": 0, "end": 30}, {"k": "grid", "cols": 10, "rows": 5}),
+        ({"k": "barmodel", "mode": "share", "total": 21, "groups": 3, "each": "?", "unit": "cm"}, {"k": "barmodel", "mode": "share", "total": 21, "groups": 3, "each": "?", "unit": "cm"}),
+    ],
+    "exit": [
+        ({"k": "barmodel", "mode": "equal", "groups": 5, "each": 5, "total": "?", "answer": 25, "unit": "cm"}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 5, "total": "?", "answer": 25, "unit": "cm"}),
+        ({"k": "shapes2d", "shapes": ["triangle"]}, {"k": "ruler", "unit": "cm", "length": 26, "start": 0, "end": 24}),
+    ],
+})
+# ---- end best tools ----
