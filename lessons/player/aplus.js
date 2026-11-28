@@ -410,6 +410,8 @@
       const kids = [...sheetEl.children].filter(c => c !== sheetCam && (c.classList.contains('spage') || c.classList.contains('sheetmsg')));
       if (kids.some(c => c.classList.contains('spage'))) $$('.sheetmsg', sheetCam).forEach(x => x.remove());   // "Loading…" is done
       kids.forEach(c => sheetCam.appendChild(c));
+      // a page drawn before it moved into the camera keeps the zoom it had in the old sheet box: fit each page's frame to the page again
+      if (kids.length) requestAnimationFrame(() => $$('.hpage', sheetCam).forEach(el => { const f = el.querySelector('.hframe'); if (f && f.offsetWidth) f.style.transform = `scale(${el.clientWidth / f.offsetWidth})`; }));
     }
     new MutationObserver(recs => {
       let pages = false, focus = false;
