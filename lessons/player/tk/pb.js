@@ -62,6 +62,18 @@
     return (w ? fmt(w) + ' ' : '') + r + '/' + d;
   }
   const htmlNum = s => TK.util.fracText(String(s));
+  /* SVG text centred at x, y with every a/b written stacked (never a slash), as many as the text has */
+  function textSVG(x, y, str, size, cls = 't-ink') {
+    const parts = String(str == null ? '' : str).split(/(\d+\/\d+)/).filter(t => t !== '');
+    const fs = size * 0.8, wOf = t => /^\d+\/\d+$/.test(t) ? Math.max(...t.split('/').map(z => z.length)) * fs * 0.62 + 10 : [...t.replace(/ $/, '')].reduce((a, c) => a + (c === ' ' ? 0.3 : c === ',' || c === '.' ? 0.3 : 0.56), 0) * size + (/ $/.test(t) ? size * 0.1 : 0);
+    const ws = parts.map(wOf), tot = ws.reduce((a, b) => a + b, 0); let x0 = x - tot / 2, g = '';
+    parts.forEach((t, i) => {
+      if (/^\d+\/\d+$/.test(t)) { const [n, d] = t.split('/'); g += window.AwsajW1.fracSVG(x0 + ws[i] / 2, y, n, d, fs, cls); }
+      else g += `<text x="${x0}" y="${y}" font-size="${size}" text-anchor="start" dominant-baseline="middle" font-weight="700" class="${cls}" pointer-events="none" xml:space="preserve">${esc(t.replace(/ $/, ''))}</text>`;
+      x0 += ws[i];
+    });
+    return g;
+  }
   // register the four keys in the player (player.js copies LESSON_TOOLS_EXTRA into its TOOLS when it loads)
   const open = k => function (cfg) { return TK.open(k, cfg); };
   window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, {
@@ -71,5 +83,5 @@
     partmat: ['⚪ Part-whole mat', open('partmat')],
   });
   ['arrowcards', 'countingstick', 'sharemat', 'partmat'].forEach(k => { window.LESSON_TOOLS_EXTRA[k]._wy = true; });
-  window.AwsajPB = { words, counter, item, kindOf, inkOn, gcd, fracStr, htmlNum };
+  window.AwsajPB = { textSVG, words, counter, item, kindOf, inkOn, gcd, fracStr, htmlNum };
 })();
