@@ -1,0 +1,34 @@
+/* Tool kit, planned tools batch C styles: geoboard, paperfold, partition, matchline (loaded by tk/pc.js). Every UI colour is a
+   kit token (light / dark from tk.css); the materials keep their own colours (bands, shading, pictures). */
+.wy {
+  --pc-board: #f4efe3; --pc-board-edge: #c9b994; --pc-peg: #6b5a3a; --pc-paper: #fffdf7; --pc-paper-edge: #b9ad94; --pc-crease: #8a7a5a;
+  --pc-shadeA: #f6c17a; --pc-shadeB: #9ecbe8; --pc-shape: #ffffff; --pc-shape-edge: #1f2a37; --pc-cut: #1f2a37; --pc-glow: #ffcf4a; --pc-link: #2f6fbd;
+}
+html[data-tk-theme="dark"] .wy {
+  --pc-board: #1f1b14; --pc-board-edge: #6b5c3c; --pc-peg: #d8c49a; --pc-paper: #f3efe4; --pc-paper-edge: #8f8570; --pc-crease: #7a6a4a;
+  --pc-shape: #10161e; --pc-shape-edge: #c8d6e6; --pc-cut: #e9eef4; --pc-glow: #ffcf4a; --pc-link: #7fb0f0;
+}
+.wyt .pc-warn { color: var(--bad); }
+.wyt .pc-t { fill: var(--ink); font-weight: 700; pointer-events: none; }
+.wyt .pc-tm { fill: var(--muted); font-weight: 700; pointer-events: none; }
+/* geoboard */
+.wyt .gb-board { fill: var(--pc-board); stroke: var(--pc-board-edge); stroke-width: 4; }
+.wyt .gb-board.model { opacity: .85; }
+.wyt .gb-board.hi { stroke: var(--accent); stroke-width: 6; }
+.wyt .gb-peg { fill: var(--pc-peg); stroke: var(--pc-board); stroke-width: 3; pointer-events: none; }
+.wyt .gb-peg.corner { fill: var(--pc-board); stroke-width: 6; }
+.wyt .gb-peg.last { fill: var(--accent); stroke: var(--accent); }
+.wyt .gb-phit { fill: transparent; }
+.wyt .gb-phit.sel, .wyt .gb-phit.tgt { fill: var(--accent); fill-opacity: .25; stroke: var(--accent); stroke-width: 3; }
+.wyt .gb-band { fill-opacity: .16; stroke-width: 10; stroke-linejoin: round; stroke-linecap: round; pointer-events: none; }
+.wyt .gb-band.cur { stroke-width: 12; fill-opacity: .22; }
+.wyt .gb-band.sel { stroke-width: 15; }
+.wyt .gb-hit { fill: transparent; stroke: transparent; stroke-width: 36; stroke-linejoin: round; }
+.wyt .gb-cells rect { fill: none; stroke-width: 2; stroke-dasharray: 6 6; pointer-events: none; }
+.wyt .gb-lab circle { fill: var(--win); stroke-width: 3; }
+.wyt .gb-lab text { fill: var(--ink); font-weight: 700; }
+.wyt .gb-lab { pointer-events: none; }
+.wyt .gb-ra { fill: none; stroke: var(--ink); stroke-width: 3; pointer-events: none; }
+.wyt .gb-draft { fill: none; stroke: var(--accent); stroke-width: 9; stroke-dasharray: 16 10; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
+.wyt .gb-first { fill: none; stroke: var(--accent); stroke-width: 4; pointer-events: none; }
+.wyt .gb-pre { stroke: var(--accent); stroke-width: 8; stroke-linecap: round; stroke-dasharray: 12 8; pointer-events: none; }
