@@ -496,3 +496,84 @@ for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 
 # Off-grade audit (27 Nov): restored and adapted (Tim: "as long as it does not add to our CCSS gaps"): same-size cubes
 # instead of a cm ruler (1.MD.A.2), back on the Grade 1 calendar (qa/OFFGRADE_27nov.md, "Restored and adapted").
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 8, "count2": 5}, {"k": "numberline", "from": 5, "to": 15, "marks": [8, 13], "jumps": [[8, 10, "+2"], [10, 13, "+3"]]}, {"k": "partwhole", "whole": "?", "parts": [8, 5], "answer": 13}],
+        [{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], "show": ["sides"]}, {"k": "patternblocks", "pieces": ["hexagon"]}],
+        [{"k": "pvchart", "cols": ["T", "O"], "digits": 57}, {"k": "bundles", "tens": 5, "ones": 7}, {"k": "base10", "a": 57, "op": "show", "cols": ["T", "O"]}],
+        [{"k": "numberline", "from": 5, "to": 15, "marks": [15, 8], "jumps": [[15, 10, "−5"], [10, 8, "−2"]]}, {"k": "tenframe", "count": 10, "count2": 5}, {"k": "partwhole", "whole": 15, "parts": [7, "?"], "answer": 8}],
+    ],
+    "prereq": [
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "pencil", "len": 4, "color": "yellow"}]}, {"k": "ruler", "unit": "cm", "start": 0, "end": 4, "object": "pencil"}, {"k": "numrods", "rods": [4]}],
+        [{"k": "ruler", "unit": "cm", "start": 0, "end": 6, "object": "bottle"}, {"k": "unitmeasure", "mode": "height"}, {"k": "numrods", "rods": [6]}],
+        [{"k": "numberline", "from": 1, "to": 10, "marks": [5]}, {"k": "numbertrack", "from": 1, "to": 10, "hide": [5]}],
+    ],
+    "ido": [
+        [{"k": "ruler", "unit": "cm", "start": 0, "end": 8, "object": "ribbon"}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "ribbon", "len": 8, "color": "red"}]}, {"k": "numrods", "rods": [8]}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "pencil", "len": 8, "color": "yellow"}], "unit": "cubes", "units": True}, {"k": "ruler", "unit": "cm", "start": 0, "end": 8, "object": "pencil"}, {"k": "numrods", "rods": [8]}],
+        [{"k": "unitmeasure", "mode": "height", "items": [{"name": "tower", "len": 5, "color": "orange"}], "unit": "cubes", "units": True}, {"k": "ruler", "unit": "cm", "start": 0, "end": 5, "object": "tower"}, {"k": "numrods", "rods": [5]}],
+    ],
+    "wedo": [
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "crayon", "len": 6, "color": "red"}], "unit": "cubes", "units": True}, {"k": "ruler", "unit": "cm", "start": 0, "end": 6, "object": "crayon"}, {"k": "numrods", "rods": [6]}],
+        [{"k": "ruler", "unit": "cm", "start": 0, "end": 7, "object": "plant"}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "plant", "len": 7, "color": "green"}], "unit": "cubes", "units": True}, {"k": "numrods", "rods": [7]}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "line", "len": 5, "color": "blue"}], "unit": "cubes", "units": True}, {"k": "ruler", "unit": "cm", "start": 0, "end": 5, "object": "line"}, {"k": "numrods", "rods": [5]}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "straw", "len": 9, "color": "green"}], "unit": "cubes", "units": True}, {"k": "ruler", "unit": "cm", "start": 0, "end": 9, "object": "straw"}, {"k": "numrods", "rods": [9]}],
+    ],
+    "youdo": [
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "eraser", "len": 4, "color": "green"}], "unit": "cubes", "units": True}, {"k": "ruler", "unit": "cm", "start": 0, "end": 4, "object": "eraser"}, {"k": "numrods", "rods": [4]}],
+        [{"k": "ruler", "unit": "cm", "start": 0, "end": 6, "object": "bottle"}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "bottle", "len": 6, "color": "blue"}], "unit": "cubes", "units": True}, {"k": "numrods", "rods": [6]}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "pencil", "len": 11, "color": "yellow"}], "unit": "cubes", "units": True}, {"k": "ruler", "unit": "cm", "start": 0, "end": 11, "object": "pencil"}, {"k": "cube", "towers": [11]}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "line", "len": 7, "color": "blue"}], "unit": "cubes", "units": True}, {"k": "ruler", "unit": "cm", "start": 0, "end": 7, "object": "line"}, {"k": "numrods", "rods": [7]}],
+        [{"k": "ruler", "unit": "cm", "start": 0, "end": 3, "object": "glue"}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "glue", "len": 3, "color": "green"}], "unit": "cubes", "units": True}, {"k": "numrods", "rods": [3]}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "crayon", "len": 5, "color": "red"}], "unit": "cubes", "units": True}, {"k": "ruler", "unit": "cm", "start": 0, "end": 5, "object": "crayon"}, {"k": "numrods", "rods": [5]}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "stick", "len": 7, "color": "green"}], "unit": "cubes", "units": True}, {"k": "ruler", "unit": "cm", "start": 0, "end": 7, "object": "stick"}, {"k": "numrods", "rods": [7]}],
+        [{"k": "ruler", "unit": "cm", "start": 0, "end": 7, "object": "line"}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "line", "len": 7, "color": "blue"}], "unit": "cubes", "units": True}, {"k": "numrods", "rods": [7]}],
+    ],
+    "exit": [
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "marker", "len": 9, "color": "red"}], "unit": "cubes", "units": True}, {"k": "ruler", "unit": "cm", "start": 0, "end": 9, "object": "marker"}, {"k": "numrods", "rods": [9]}],
+        [{"k": "numberline", "from": 0, "to": 9, "labels": "all", "jumps": [[2, 3, ""], [3, 4, ""], [4, 5, ""], [5, 6, ""], [6, 7, ""], [7, 8, ""]]}, {"k": "ruler", "unit": "cm", "start": 0, "end": 6, "object": "line"}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "line", "len": 6, "color": "blue"}], "unit": "cubes", "units": True}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 8, "count2": 5}, {"k": "numberline", "from": 5, "to": 15, "marks": [8, 13], "jumps": [[8, 10, "+2"], [10, 13, "+3"]]}),
+        ({"k": "patternblocks", "pieces": ["hexagon"]}, {"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}),
+        ({"k": "base10", "a": 57, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 5, "ones": 7}),
+        ({"k": "tenframe", "count": 10, "count2": 5}, {"k": "numberline", "from": 5, "to": 15, "marks": [15, 8], "jumps": [[15, 10, "−5"], [10, 8, "−2"]]}),
+    ],
+    "prereq": [
+        ({"k": "cube", "towers": [4]}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "object", "len": 4, "color": "red"}], "unit": "cubes", "units": True}),
+        ({"k": "unitmeasure", "mode": "height", "items": [{"name": "bottle", "len": 6, "color": "blue"}]}, {"k": "unitmeasure", "mode": "height"}),
+        ({"k": "numbertrack", "from": 1, "to": 10, "hide": [5]}, {"k": "numberline", "from": 1, "to": 10, "marks": [5]}),
+    ],
+    "ido": [
+        ({"k": "cube", "towers": [8]}, {"k": "ruler", "unit": "cm", "start": 0, "end": 8, "object": "ribbon"}),
+        ({"k": "cube", "towers": [8]}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "pencil", "len": 8, "color": "green"}], "unit": "cubes", "units": True}),
+        ({"k": "cube", "towers": [5]}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "tower of 5 cubes", "len": 5, "color": "green"}], "unit": "cubes", "units": True}),
+    ],
+    "wedo": [
+        ({"k": "cube", "towers": [6]}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "crayon", "len": 6, "color": "green"}], "unit": "cubes", "units": True}),
+        ({"k": "cube", "towers": [7]}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "plant pot", "len": 7, "color": "green"}], "unit": "cubes", "units": True}),
+        ({"k": "cube", "towers": [5]}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "line", "len": 5, "color": "blue"}], "unit": "cubes", "units": True}),
+        ({"k": "cube", "towers": [9]}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "object", "len": 9, "color": "red"}], "unit": "cubes", "units": True}),
+    ],
+    "youdo": [
+        ({"k": "cube", "towers": [4]}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "eraser", "len": 4, "color": "green"}], "unit": "cubes", "units": True}),
+        ({"k": "cube", "towers": [6]}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "bottle", "len": 6, "color": "green"}], "unit": "cubes", "units": True}),
+        ({"k": "cube", "towers": [11]}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "pencil", "len": 11, "color": "green"}], "unit": "cubes", "units": True}),
+        ({"k": "cube", "towers": [7]}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "line", "len": 7, "color": "blue"}], "unit": "cubes", "units": True}),
+        ({"k": "cube", "towers": [3]}, {"k": "cube", "towers": [7]}),
+        ({"k": "cube", "towers": [5]}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "object", "len": 5, "color": "red"}], "unit": "cubes", "units": True}),
+        ({"k": "cube", "towers": [7]}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "object", "len": 7, "color": "red"}], "unit": "cubes", "units": True}),
+        ({"k": "cube", "towers": [7]}, {"k": "numberline", "from": 0, "to": 10, "marks": [6, 7, 8]}),
+    ],
+    "exit": [
+        ({"k": "cube", "towers": [9]}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "marker", "len": 9, "color": "green"}], "unit": "cubes", "units": True}),
+        ({"k": "cube", "towers": [6]}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "object", "len": 6, "color": "red"}], "unit": "cubes", "units": True}),
+    ],
+})
