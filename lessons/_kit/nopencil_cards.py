@@ -76,7 +76,10 @@ def _card(kind, val, label):
         return f'<div class="card">{_pair_svg(val)}<div class="lab">{H.escape(label)}</div></div>'
     if kind == 'word':                       # Tim (K-G2): a small picture beside the word, for children who cannot read yet
         pic = f'<div class="wpic">{val}</div>' if val else ''
-        return f'<div class="card"><div class="wrow">{pic}<div class="word">{H.escape(label)}</div></div></div>'
+        n = len(label)
+        fs = 54 if n <= 6 else 40 if n <= 9 else 32 if n <= 13 else 24
+        col = ' col' if n > 9 else ''                      # long words: the picture above the word
+        return f'<div class="card"><div class="wrow{col}">{pic}<div class="word" style="font-size:{fs}pt">{H.escape(label)}</div></div></div>'
     if label in COLORS:                       # a color: a cube to color in, with its name
         return (f'<div class="card"><svg viewBox="0 0 100 100" width="150" height="150"><rect x="14" y="14" width="72" height="72" rx="8" '
                 f'fill="{COLORS[label]}" stroke="#111" stroke-width="5"/></svg><div class="lab">{H.escape(label)}</div></div>')
@@ -97,10 +100,10 @@ body{{font-family:Andika,Lexend,sans-serif;color:#111;margin:0}}
 .card{{border:1.2pt dashed #555;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4mm;position:relative}}
 .card::before{{content:"\\2702";position:absolute;left:2mm;top:-3.2mm;font-size:10pt;background:white;padding:0 1mm}}
 .big{{font-size:120pt;font-weight:700;line-height:.95}}
-.word{{font-size:54pt;font-weight:700}}
+.word{{font-size:54pt;font-weight:700;white-space:nowrap}}
 .lab{{font-size:30pt;font-weight:700}}
 .pic svg{{width:150px;height:150px}}
-.wrow{{display:flex;align-items:center;gap:5mm;padding:0 4mm}}
+.wrow{{display:flex;align-items:center;gap:5mm;padding:0 4mm}} .wrow.col{{flex-direction:column;gap:3mm}}
 .wpic svg{{width:110px;height:110px}}
 .tf2{{display:flex;flex-direction:column;gap:2mm;align-items:center}} .tf2 svg{{width:150px;height:auto}}
 .big.b2{{font-size:84pt}}
