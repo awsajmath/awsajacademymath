@@ -1,0 +1,164 @@
+# pictures cut at their edge after the pictures branch (sweep.js (b), 934 lessons, 27 Nov). Before: 407 in 93 lessons, 172 over 10 px.
+# now: 162 in 52 lessons, 3 over 10 px (worst 11 px)
+    11  viewport  text    g3-interpret-charts                                     sheet      wedo-1 2Draw the bars: Blue 8, Yellow 5, Green 13, Red 12.02
+  10.6  viewport  text    g3-interpret-charts                                     sheet      youdo-4 5★★How many goals did Team B score?024681012Team ATe
+  10.4  viewport  text    g3-comparison-sum-and-difference                        sheet      ido-0 1How many more hours of sun on Monday than on Friday?0
+   9.8  viewport  text    g3-interpret-charts                                     sheet      youdo-6 7★★★Draw the bars: Cats 6, Dogs 11, Fish 3, Birds 9.
+   9.4  viewport  text    g3-interpret-charts                                     sheet      ido-1 2How many children chose music?0246810ArtMusicPEMathCh
+   9.2  viewport  text    g3-comparison-sum-and-difference                        sheet      exit-1 2How many hours of sun on Monday and Tuesday in all?0
+   8.5  viewport  text    g3-interpret-charts                                     sheet      youdo-1 2★How many children walk to school?051015202530WalkC
+   8.1  viewport  text    g3-comparison-sum-and-difference                        sheet      ido-1 2How many hours of sun in all?02468MonTueWedThuFriHour
+   7.9  viewport  text    g3-comparison-sum-and-difference                        sheet      youdo-0 1★How many children chose banana?048121620AppleBanan
+   7.8  viewport  text    g5-dual-bar-charts                                      sheet      wedo-0 1How many children visited the museum in February?Adu
+   7.8  viewport  text    g5-dual-bar-charts                                      sheet      ido-2 3How many more children had school lunch than home lun
+   7.7  viewport  text    g3-comparison-sum-and-difference                        sheet      exit-0 1How many more hours of sun on Wednesday than on Frid
+   7.4  viewport  text    g3-comparison-sum-and-difference                        sheet      youdo-6 4★★★Tiny says: “More than half of the children chose
+   6.8  viewport  path    g2-measure-mass-in-kilograms-and-grams                  slide 17   Extra PracticeMeasure mass in kilograms and grams
+   6.8  viewport  path    g2-measure-mass-in-kilograms-and-grams                  slide 17   Extra PracticeMeasure mass in kilograms and grams
+   6.8  viewport  path    g2-measure-mass-in-kilograms-and-grams                  slide 13   We DoMeasure mass in kilograms and grams
+   6.8  viewport  path    g2-measure-mass-in-kilograms-and-grams                  slide 13   We DoMeasure mass in kilograms and grams
+   6.8  viewport  path    g2-equivalent-masses-kilograms-and-grams                slide 18   Extra PracticeEquivalent masses (kilograms and grams)
+   6.8  viewport  path    g2-equivalent-masses-kilograms-and-grams                slide 18   Extra PracticeEquivalent masses (kilograms and grams)
+   6.8  viewport  path    g2-compare-mass                                         slide 9    I DoCompare mass
+   6.8  viewport  path    g2-compare-mass                                         slide 9    I DoCompare mass
+   6.8  viewport  path    g1-measure-in-kilograms                                 slide 13   We DoMeasure in kilograms
+   6.8  viewport  path    g1-measure-in-kilograms                                 slide 13   We DoMeasure in kilograms
+     6  viewport  text    g5-dual-bar-charts                                      sheet      exit-0 1How many children had school lunch on Thursday?Schoo
+   5.8  viewport  text    g3-comparison-sum-and-difference                        sheet      wedo-3 4How many more votes for Green than for Blue?0481216B
+   5.5  viewport  path    g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l slide 6    Let's learnMeasure and estimate mass and liquid volume (g, k
+   5.5  viewport  line    g1-count-edges-on-3d-shapes                             slide 11   We DoCount edges on 3D shapes
+   5.4  viewport  path    g2-compare-mass                                         slide 6    Let's learnCompare mass
+   5.4  viewport  path    g2-compare-mass                                         slide 6    Let's learnCompare mass
+   5.4  viewport  path    g1-measure-in-kilograms                                 slide 6    Let's learnMeasure in kilograms
+   5.4  viewport  path    g1-measure-in-kilograms                                 slide 6    Let's learnMeasure in kilograms
+   5.3  viewport  line    pk-combine-shapes-with-4-sides                          slide 7    I DoCombine shapes with 4 sides
+   5.2  viewport  path    pk-double-to-8-make-a-double                            slide 7    I DoDouble to 8 (make a double)
+   5.1  viewport  path    pk-double-to-8-make-a-double                            slide 8    I DoDouble to 8 (make a double)
+   4.9  viewport  text    g4-estimate-capacity                                    sheet      youdo-1 2★Read the jug. The jug holds 1,000 mL when full.500
+   4.9  viewport  path    g1-language-of-position                                 slide 9    I DoLanguage of position
+   4.9  viewport  line    g1-count-edges-on-3d-shapes                             slide 6    Let's learnCount edges on 3D shapes
+   4.8  viewport  text    g5-line-graphs                                          sheet      youdo-3 4★★Find how much the plant grew from week 1 to week 
+   4.8  viewport  text    g5-line-graphs                                          sheet      youdo-1 2★Find the height of the plant after 5 weeks.0481216
+   4.7  viewport  text    g2-interpret-bar-charts                                 sheet      youdo-4 5★★Find how many more books Sara read than Mona.0246
+   4.7  viewport  line    pk-combine-shapes-with-4-sides                          slide 9    We DoCombine shapes with 4 sides
+   4.6  viewport  text    g3-comparison-sum-and-difference                        sheet      youdo-3 3★★How many children in all?048121620AppleBananaGrap
+   4.6  viewport  text    g3-comparison-sum-and-difference                        sheet      youdo-1 2★How many more children chose banana than apple?048
+   4.6  viewport  text    g2-interpret-bar-charts                                 sheet      youdo-3 4★★The scale goes up in 2s. Find how many books Omar
+   4.6  viewport  text    g2-interpret-bar-charts                                 sheet      youdo-2 3★Find how many more children have a cat than a fish
+   4.6  viewport  text    g2-interpret-bar-charts                                 sheet      youdo-1 2★Circle the pet with the fewest children.012345678c
+   4.6  viewport  text    g2-interpret-bar-charts                                 sheet      exit-0 1Find how many points Ali got.01020304050607080SamAli
+   4.6  viewport  path    pk-double-to-8-make-a-double                            slide 10   We DoDouble to 8 (make a double)
+   4.5  viewport  text    g2-interpret-bar-charts                                 sheet      youdo-0 1★Find how many children have a dog.012345678catdogf
+   4.5  viewport  text    g2-interpret-bar-charts                                 sheet      wedo-1 2Find how many more children came on Wednesday than T
+   4.5  viewport  path    pk-double-to-8-make-a-double                            slide 9    We DoDouble to 8 (make a double)
+   4.4  viewport  text    g2-interpret-bar-charts                                 sheet      wedo-0 1Circle the day with the most children.0102030405060M
+   4.4  viewport  text    g2-interpret-bar-charts                                 sheet      ido-1 2Find how many more children chose apple than grapes.0
+   4.4  viewport  text    g2-interpret-bar-charts                                 sheet      ido-0 1Find how many children chose apple.012345678910appleb
+   4.4  viewport  line    g1-count-edges-on-3d-shapes                             slide 9    We DoCount edges on 3D shapes
+   4.3  viewport  text    g5-dual-bar-charts                                      sheet      wedo-1 2Find the difference between adults and children in M
+   4.3  viewport  text    g5-dual-bar-charts                                      sheet      ido-1 2On which day did the most children have home lunch?Sc
+   4.3  viewport  text    g5-dual-bar-charts                                      sheet      ido-0 1How many children had school lunch on Tuesday?School 
+   4.3  viewport  line    pk-how-many-did-i-add                                   slide 12   We DoHow many did I add
+   4.2  viewport  text    g2-interpret-bar-charts                                 sheet      youdo-6 6★★★Tiny says 25 children came on Tuesday. Is Tiny r
+   4.2  viewport  line    pk-how-many-did-i-take-away                             slide 12   We DoHow many did I take away
+   4.2  viewport  line    g1-count-edges-on-3d-shapes                             slide 7    I DoCount edges on 3D shapes
+   4.1  viewport  path    g1-measure-in-kilograms                                 slide 7    I DoMeasure in kilograms
+   4.1  viewport  path    g1-measure-in-grams                                     slide 19   Extra PracticeMeasure in grams
+     4  viewport  path    g2-equivalent-masses-kilograms-and-grams                slide 9    I DoEquivalent masses (kilograms and grams)
+     4  viewport  path    g2-equivalent-masses-kilograms-and-grams                slide 9    I DoEquivalent masses (kilograms and grams)
+     4  viewport  path    g2-equivalent-masses-kilograms-and-grams                slide 9    I DoEquivalent masses (kilograms and grams)
+     4  viewport  path    g2-equivalent-masses-kilograms-and-grams                slide 9    I DoEquivalent masses (kilograms and grams)
+   3.9  viewport  line    pk-double-to-8-make-a-double                            slide 7    I DoDouble to 8 (make a double)
+   3.9  viewport  line    pk-double-to-8-make-a-double                            slide 7    I DoDouble to 8 (make a double)
+   3.9  viewport  line    pk-combine-shapes-with-4-sides                          slide 6    Let's learnCombine shapes with 4 sides
+   3.8  viewport  path    pk-manipulate-shapes                                    slide 9    We DoManipulate shapes
+   3.8  viewport  path    pk-compare-size                                         slide 9    We DoCompare size
+   3.8  viewport  line    pk-double-to-8-make-a-double                            slide 8    I DoDouble to 8 (make a double)
+   3.8  viewport  line    pk-double-to-8-make-a-double                            slide 8    I DoDouble to 8 (make a double)
+   3.8  viewport  circle  k-subtraction-find-a-part                               sheet      youdo-0 1★5 children. 2 have hats. How many do not have hats
+   3.7  viewport  line    pk-how-many-did-i-take-away                             slide 11   We DoHow many did I take away
+   3.6  viewport  line    g1-count-edges-on-3d-shapes                             slide 7    I DoCount edges on 3D shapes
+   3.6  viewport  line    g1-calculate-with-money                                 slide 11   We DoCalculate with money
+   3.5  viewport  line    pk-double-to-8-make-a-double                            slide 10   We DoDouble to 8 (make a double)
+   3.5  viewport  line    pk-double-to-8-make-a-double                            slide 10   We DoDouble to 8 (make a double)
+   3.5  viewport  line    pk-add-more                                             slide 12   We DoAdd more
+   3.4  viewport  line    pk-double-to-8-make-a-double                            slide 9    We DoDouble to 8 (make a double)
+   3.4  viewport  line    pk-double-to-8-make-a-double                            slide 9    We DoDouble to 8 (make a double)
+   3.3  viewport  line    k-compare-capacity                                      slide 21   Extra PracticeCompare capacity
+   3.2  viewport  path    pk-match-pictures-and-objects                           slide 10   We DoMatch pictures and objects
+   3.2  viewport  path    g2-measure-mass-in-grams                                slide 13   We DoMeasure mass in grams
+   3.2  viewport  path    g2-measure-mass-in-grams                                slide 13   We DoMeasure mass in grams
+   3.2  viewport  path    g2-measure-mass-in-grams                                slide 13   We DoMeasure mass in grams
+   3.2  viewport  path    g2-measure-mass-in-grams                                slide 13   We DoMeasure mass in grams
+   3.2  viewport  path    g1-measure-in-grams                                     slide 10   We DoMeasure in grams
+   3.2  viewport  line    pk-deepen-understanding                                 slide 9    We DoDeepen understanding
+   3.2  viewport  line    pk-deepen-understanding                                 slide 9    We DoDeepen understanding
+   3.2  viewport  line    pk-deepen-understanding                                 slide 12   We DoDeepen understanding
+   3.2  viewport  line    k-compare-capacity                                      slide 19   Extra PracticeCompare capacity
+   3.2  viewport  circle  pk-decompose-shapes                                     slide 11   We DoDecompose shapes
+   3.1  viewport  text    g5-dual-bar-charts                                      sheet      youdo-3 2★★How many more Grade 4 than Grade 5 students chose
+   3.1  viewport  text    g5-dual-bar-charts                                      sheet      youdo-0 1★How many Grade 4 students chose football?Grade 4Gr
+   3.1  viewport  path    pk-rotate-shapes                                        slide 7    I DoRotate shapes
+   3.1  viewport  line    pk-how-many-did-i-add                                   slide 11   We DoHow many did I add
+     3  viewport  path    pk-rotate-shapes                                        slide 12   We DoRotate shapes
+     3  viewport  path    pk-rotate-shapes                                        slide 10   We DoRotate shapes
+     3  viewport  line    pk-how-many-did-i-take-away                             slide 6    Let's learnHow many did I take away
+     3  viewport  line    k-compare-capacity                                      slide 9    We DoCompare capacity
+     3  viewport  ellipse pk-double-to-8-make-a-double                            sheet      warm-0 Count the ducks.
+   2.9  viewport  path    g1-language-of-position                                 slide 16   Exit ticketLanguage of position
+   2.9  viewport  circle  g1-count-edges-on-3d-shapes                             slide 9    We DoCount edges on 3D shapes
+   2.8  viewport  rect    pk-compare-mass                                         slide 5    Is it heavy or light?
+   2.8  viewport  rect    pk-compare-mass                                         slide 4    Is it heavy or light?
+   2.8  viewport  path    pk-manipulate-shapes                                    slide 6    Let's learnManipulate shapes
+   2.8  viewport  path    k-measure-mass                                          slide 18   Extra PracticeMeasure mass
+   2.8  viewport  path    k-heavier-and-lighter                                   slide 18   Extra PracticeHeavier and lighter
+   2.8  viewport  path    g1-compare-mass                                         slide 11   We DoCompare mass
+   2.8  viewport  line    pk-add-more                                             slide 6    Let's learnAdd more
+   2.8  viewport  line    pk-add-more                                             slide 11   We DoAdd more
+   2.8  viewport  line    pk-add-more                                             slide 11   We DoAdd more
+   2.8  viewport  ellipse pk-copy-2-d-shape-pictures                              sheet      warm-1 4 ducks. 1 more comes. Count the ducks.
+   2.7  viewport  path    pk-manipulate-shapes                                    slide 7    I DoManipulate shapes
+   2.7  viewport  ellipse pk-represent-0-to-5                                     sheet      pre-0 Count the ducks.
+   2.6  viewport  text    g5-dual-bar-charts                                      sheet      youdo-6 3★★★How many more students chose football than swimm
+   2.6  viewport  path    pk-rotate-shapes                                        slide 9    We DoRotate shapes
+   2.6  viewport  path    pk-rotate-shapes                                        slide 17   Extra PracticeRotate shapes
+   2.6  viewport  path    k-describe-position-above-and-below                     slide 17   Extra PracticeDescribe position - above and below
+   2.6  viewport  path    k-describe-position-above-and-below                     slide 10   We DoDescribe position - above and below
+   2.6  viewport  circle  k-sort-3-d-shapes                                       slide 18   Extra PracticeSort 3-D shapes
+   2.5  viewport  path    g2-measure-mass-in-grams                                slide 8    I DoMeasure mass in grams
+   2.5  viewport  path    g2-measure-mass-in-grams                                slide 12   We DoMeasure mass in grams
+   2.5  viewport  line    k-make-equal-groups-sharing                             slide 10   We DoMake equal groups - sharing
+   2.5  viewport  line    k-full-and-empty                                        slide 7    I DoFull and empty
+   2.4  viewport  path    g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l slide 5    Which is heavier: A, the apple, or B, the melon?
+   2.4  viewport  path    g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l slide 4    Which is heavier: A, the apple, or B, the melon?
+   2.4  viewport  line    pk-decompose-shapes                                     slide 7    I DoDecompose shapes
+   2.4  viewport  line    pk-composition                                          slide 11   We DoComposition
+   2.4  viewport  line    pk-composition                                          slide 11   We DoComposition
+   2.4  viewport  line    pk-composition                                          slide 11   We DoComposition
+   2.4  viewport  circle  pk-shapes-in-the-environment                            slide 16   Extra PracticeShapes in the environment
+   2.3  viewport  path    k-measure-mass                                          slide 7    I DoMeasure mass
+   2.3  viewport  path    k-measure-mass                                          slide 10   We DoMeasure mass
+   2.3  viewport  path    k-heavier-and-lighter                                   slide 7    I DoHeavier and lighter
+   2.3  viewport  path    g1-compare-mass                                         slide 7    I DoCompare mass
+   2.3  viewport  path    g1-compare-mass                                         slide 10   We DoCompare mass
+   2.3  viewport  line    pk-compare-amounts                                      slide 10   We DoCompare amounts
+   2.2  viewport  polyline g2-parallel-and-perpendicular                           slide 16   Extra PracticeParallel and perpendicular
+   2.2  viewport  path    pk-rotate-shapes                                        slide 8    I DoRotate shapes
+   2.2  viewport  line    pk-composition                                          slide 8    I DoComposition
+   2.2  viewport  line    pk-composition                                          slide 8    I DoComposition
+   2.2  viewport  line    k-tell-the-time-to-the-hour                             slide 6    Let's learnTell the time to the hour
+   2.2  viewport  line    k-tell-the-time-to-the-half-hour                        slide 6    Let's learnTell the time to the half hour
+   2.2  viewport  line    g1-mixed-addition-and-subtraction                       slide 8    I DoMixed addition and subtraction
+   2.1  viewport  path    pk-match-pictures-and-objects                           slide 16   Extra PracticeMatch pictures and objects
+   2.1  viewport  path    pk-match-pictures-and-objects                           slide 16   Extra PracticeMatch pictures and objects
+   2.1  viewport  path    k-measure-capacity                                      slide 5    Which holds more: the bucket or the cup?
+   2.1  viewport  path    k-measure-capacity                                      slide 4    Which holds more: the bucket or the cup?
+   2.1  viewport  path    g1-compare-mass                                         slide 6    Let's learnCompare mass
+   2.1  viewport  line    pk-match-pictures-and-objects                           slide 6    Let's learnMatch pictures and objects
+   2.1  viewport  line    pk-identify-a-set                                       slide 8    I DoIdentify a set
+   2.1  viewport  line    pk-identify-a-set                                       slide 8    I DoIdentify a set
+   2.1  viewport  line    pk-explore-length                                       slide 6    Let's learnExplore length
+   2.1  viewport  line    pk-doubles-to-10-find-a-double                          slide 6    Let's learnDoubles to 10 (find a double)
+     2  viewport  path    k-describe-position-above-and-below                     slide 17   Extra PracticeDescribe position - above and below
+     2  viewport  path    k-compare-mass                                          slide 7    I DoCompare mass
+     2  viewport  ellipse pk-bonds-to-10-3-parts                                  sheet      pre-1 Count all the ducks.

@@ -2,6 +2,7 @@
 introduce parts and wholes, part-whole model.
 Not a lesson (name starts with _). Big, simple, uncluttered pictures for SPED/ELL Kindergarten."""
 import svg
+import pictures
 from lessons import BOX, SBOX
 from defs._k_w13 import pic, RED, YEL, GRN, BLU, BRN, ORG, K, _w  # noqa: F401
 
@@ -12,6 +13,9 @@ PNK = "#e85d9a"
 
 def kpic(kind, cx, cy, s=40, col=None):
     """pic() plus a few pictures for these lessons: bee, ant, bean bag, cube, counter."""
+    _p = pictures.draw(kind, cx, cy, s, col)        # a clearer picture from assets/pictures, if there is one
+    if _p:
+        return _p
     h = s / 2
     if kind == "bee":
         return (f'<ellipse cx="{cx-h*0.25}" cy="{cy-h*0.55}" rx="{h*0.32}" ry="{h*0.22}" fill="#dff2ff" {K}/>'

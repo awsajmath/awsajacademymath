@@ -989,6 +989,26 @@ def _load_defs():
 _load_defs()
 
 
+# ---------- arrowheads (check_arrows.py): every head drawn as a small triangle sits with its tip on the end of its line
+# and points along the line there (Tim, Nov 2026: "make sure the arrows are fully on the front of the numberlines").
+# A head that is turned, set off the line or floating is redrawn the same size in the right place.
+# Then nothing in a picture is cut off at its edge (unclip.py): a picture whose content reaches past its view box gets a
+# view box that holds it (same width and height on the page, drawn a little smaller).
+def _fix_pictures():
+    if __import__('os').environ.get('NO_PICFIX'):          # to compare with the pictures as the helpers draw them
+        return
+    try:
+        import check_arrows as _ca, unclip as _uc
+        for _L in LESSONS:
+            _ca.fix_strings(_L); _uc.fix_strings(_L)
+        for _k in list(FRESH):
+            if isinstance(FRESH[_k], str) and '<svg' in FRESH[_k]:
+                FRESH[_k] = _uc.fit_svg(_ca.fix_svg(FRESH[_k]))
+    except Exception as _e:                      # never stop a build over this
+        import sys as _s; print(f'  picture fix skipped: {type(_e).__name__}: {_e}', file=_s.stderr)
+_fix_pictures()
+
+
 # ---------- spaced warm-ups (spaced.py, SPACED.md): rows from last week, last month, last term and a fluency fact.
 # The hand-made warm-up stays in L['warm_hand']. SPACED=1 turns it on (off by default until the samples are checked).
 SPACED = __import__('os').environ.get('SPACED', '0') == '1'   # OFF until checked: run with SPACED=1

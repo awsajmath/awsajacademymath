@@ -369,6 +369,7 @@ def digit_cards(digits, w=46, h=60):
 
 # ---------------------------------------------------------------- warm-up pictures (spaced 4-box warm-up, 24 Nov)
 import math as _m
+import re as _re
 
 
 def clock(h, m, r=62, label=False):
@@ -380,20 +381,50 @@ def clock(h, m, r=62, label=False):
         r1 = r - (9 if i % 5 == 0 else 5)
         b += (f'<line x1="{c + r1 * _m.sin(a):.1f}" y1="{c - r1 * _m.cos(a):.1f}" x2="{c + (r - 2) * _m.sin(a):.1f}" '
               f'y2="{c - (r - 2) * _m.cos(a):.1f}" stroke="#222" stroke-width="{2 if i % 5 == 0 else 1}"/>')
-    fs = r * 0.27
-    for n in range(1, 13):
-        a = _m.radians(n * 30)
-        b += f'<text x="{c + (r - 22) * _m.sin(a):.1f}" y="{c - (r - 22) * _m.cos(a) + fs * .36:.1f}" {_F} font-size="{fs:.0f}" text-anchor="middle">{n}</text>'
     am = _m.radians(m * 6)
     ah = _m.radians((h % 12) * 30 + m * 0.5)
     b += f'<line x1="{c}" y1="{c}" x2="{c + r * .5 * _m.sin(ah):.1f}" y2="{c - r * .5 * _m.cos(ah):.1f}" stroke="#222" stroke-width="6" stroke-linecap="round"/>'
     b += f'<line x1="{c}" y1="{c}" x2="{c + r * .8 * _m.sin(am):.1f}" y2="{c - r * .8 * _m.cos(am):.1f}" stroke="#1f4e8c" stroke-width="4" stroke-linecap="round"/>'
     b += f'<circle cx="{c}" cy="{c}" r="5" fill="#222"/>'
+    b += clock_numbers(c, c, r, 9)
     H = 2 * c
     if label:
         b += f'<text x="{c}" y="{H + 24}" {_F} font-size="22" font-weight="700" text-anchor="middle">{h}:{m:02d}</text>'
         H += 32
     return _svg(2 * c, H, b)
+
+
+_NUM_TEXT = _re.compile(r'<text\b([^>]*)>\s*((?:[1-9]|1[0-2]|[1-5][05]|60|I{1,3}|IV|VI{0,3}|IX|XI{0,2}))\s*</text>')
+
+
+def lift_numbers(body):
+    """move a clock face's numbers (1-12, I-XII, and minute fives) to the end of the drawing, with a white edge, so
+    the hands pass under them and never hide one."""
+    found = _NUM_TEXT.findall(body)
+    if not found:
+        return body
+    body = _NUM_TEXT.sub('', body)
+    for attrs, t in found:
+        if 'paint-order' not in attrs:
+            fs = _re.search(r'font-size="([\d.]+)', attrs)
+            w = float(fs.group(1)) * 0.2 if fs else 4
+            attrs += f' stroke="white" stroke-width="{w:.1f}" stroke-linejoin="round" paint-order="stroke"'
+        body += f'<text{attrs}>{t}</text>'
+    return body
+
+
+def clock_numbers(cx, cy, r, tick, fs=None):
+    """the numbers 1 to 12 just inside the hour ticks, sized to the face so they never crowd, drawn over the hands
+    with a white edge so a hand never hides a number (shared by the clock helpers)."""
+    fs = fs or r * 0.24
+    rn = r - tick - fs * 0.72 - 2
+    out = ''
+    for n in range(1, 13):
+        a = _m.radians(n * 30)
+        out += (f'<text x="{cx + rn * _m.sin(a):.1f}" y="{cy - rn * _m.cos(a) + fs * .36:.1f}" {_F} font-size="{fs:.0f}" '
+                f'font-weight="700" fill="#222" stroke="white" stroke-width="{fs * .2:.1f}" stroke-linejoin="round" '
+                f'paint-order="stroke" text-anchor="middle">{n}</text>')
+    return out
 
 
 def bar_model(parts, whole="?", unit=4.0, h=48, fs=22, fill="#d6ecd0"):

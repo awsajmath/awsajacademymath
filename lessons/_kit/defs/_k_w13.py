@@ -2,6 +2,7 @@
 addition problems, find a part, fact families - the eight facts.
 Not a lesson (name starts with _). Big, simple, uncluttered pictures for SPED/ELL Kindergarten."""
 import svg
+import pictures
 from lessons import BOX, SBOX
 from defs._k_addition import icon, RED, YEL, GRN, BLU, BRN, ORG, K  # noqa: F401
 from defs._k_w11 import _w, pwc, crow, bar, cards, add_sent, whole_sent, TF  # noqa: F401
@@ -14,6 +15,9 @@ MINUS = "−"
 
 def pic(kind, cx, cy, s=40, col=None):
     """one simple picture: the _k_addition icons plus a few more for these stories."""
+    _p = pictures.draw(kind, cx, cy, s, col)        # a clearer picture from assets/pictures, if there is one
+    if _p:
+        return _p
     h = s / 2
     if kind == "star":                      # a sticker
         import math

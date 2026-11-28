@@ -193,6 +193,7 @@
     cur = Math.max(0, Math.min(slides.length - 1, i));
     steps().forEach(x => x.classList.toggle('stephide', !back));
     slides.forEach((s, k) => s.classList.toggle('on', k === cur));
+    if (!slides[cur].dataset.unclip) { slides[cur].dataset.unclip = '1'; unclipSvgs(slides[cur]); fitSvgs(slides[cur]); }
     $('count').textContent = (cur + 1) + ' / ' + slides.length;
     const a = slides[cur].querySelector('.answer');
     const ab = $('ansBtn'); ab.style.display = a ? '' : 'none'; ab.textContent = '👁 Answer';
@@ -1857,6 +1858,35 @@
   window.addEventListener('online', () => flush().catch(() => { }));
   Object.assign(window.AwsajPlayer, { feedbackQueue: queue, feedbackFlush: flush });
 
+  // drawn pictures: when something in a picture reaches past the edge of its drawing (a label, the end of a bar,
+  // an axis), grow the drawing's view box to take it in, so nothing is cut off (the picture shrinks a little instead).
+  // Things clipped on purpose (clip-path, mask) are left alone. Runs on pictures that are on screen.
+  function unclipSvgs(root) {
+    root.querySelectorAll('svg').forEach(sv => {
+      if (sv.dataset.unclip || sv.parentElement.closest('svg') || !sv.getBoundingClientRect().width) return;
+      sv.dataset.unclip = '1';
+      const W = +sv.getAttribute('width') || 0, H = +sv.getAttribute('height') || 0;
+      const v = sv.viewBox && sv.viewBox.baseVal && sv.viewBox.baseVal.width ? sv.viewBox.baseVal : { x: 0, y: 0, width: W, height: H };
+      if (!v.width || !v.height) return;
+      const C = sv.getScreenCTM(); if (!C) return;
+      const inv = C.inverse(); let x0 = v.x, y0 = v.y, x1 = v.x + v.width, y1 = v.y + v.height, grow = false;
+      sv.querySelectorAll('rect, circle, ellipse, line, polyline, polygon, path, text, image, svg').forEach(el => {
+        if (el.closest('defs, clipPath, mask, pattern, marker, symbol, [clip-path], [mask]')) return;
+        if (el.parentElement.closest('svg') !== sv) return;      // inside a nested picture: the nested picture's box counts
+        const r = el.getBoundingClientRect(); if (!r.width && !r.height) return;
+        const sw = el.tagName === 'text' ? 0 : 1;
+        [[r.left, r.top], [r.right, r.bottom]].forEach(([px, py], k) => {
+          const p = new DOMPoint(px, py).matrixTransform(inv);
+          if (k === 0) { if (p.x < x0 - 1) { x0 = p.x - 3 - sw; grow = true; } if (p.y < y0 - 1) { y0 = p.y - 3 - sw; grow = true; } }
+          else { if (p.x > x1 + 1) { x1 = p.x + 3 + sw; grow = true; } if (p.y > y1 + 1) { y1 = p.y + 3 + sw; grow = true; } }
+        });
+      });
+      if (!grow) return;
+      sv.setAttribute('viewBox', `${x0.toFixed(1)} ${y0.toFixed(1)} ${(x1 - x0).toFixed(1)} ${(y1 - y0).toFixed(1)}`);
+      if (W && H) { sv.setAttribute('width', (W * (x1 - x0) / v.width).toFixed(1)); sv.setAttribute('height', (H * (y1 - y0) / v.height).toFixed(1)); }
+    });
+  }
+
   function fitSvgs(root) {
     root.querySelectorAll('section svg[width][height], #ydpop svg[width][height]').forEach(sv => {
       const cs = getComputedStyle(sv), mw = parseFloat(cs.maxWidth), mh = parseFloat(cs.maxHeight);
@@ -1886,7 +1916,14 @@
   });
 
   const start = parseInt((location.hash.match(/slide=(\d+)/) || [])[1] || load('pos', 0), 10) || 0;
-  // drawn (svg) pictures: scale each one up to fill its picture area on the slide, keeping its shape
+  // drawn (svg) pictures: first let any picture whose content reaches past its edge take that content in (each slide
+  // shown for a moment, unseen, to measure it), then scale each one up to fill its picture area, keeping its shape
+  slides.forEach(sec => {
+    const css = sec.style.cssText; sec.dataset.unclip = '1';
+    sec.style.cssText = css + ';display:block!important;visibility:hidden!important;position:absolute!important';
+    try { unclipSvgs(sec); } catch (e) { }
+    sec.style.cssText = css;
+  });
   fitSvgs(document.querySelector('#stage'));
   show(/slide=/.test(location.hash) ? start - 1 : start);
   if (load('guideOpen', true) && $('guideBtn').style.display !== 'none') toggleGuide(true);   // open by default

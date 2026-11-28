@@ -401,12 +401,10 @@ def clock(h, m, r=84):
         l = 9 if k % 5 == 0 else 4
         body += (f'<line x1="{cx + (r - 3) * math.sin(a):.1f}" y1="{cy - (r - 3) * math.cos(a):.1f}" '
                  f'x2="{cx + (r - 3 - l) * math.sin(a):.1f}" y2="{cy - (r - 3 - l) * math.cos(a):.1f}" stroke="#222" stroke-width="{2.4 if k % 5 == 0 else 1.2}"/>')
-    for k in range(1, 13):
-        a = 2 * math.pi * k / 12
-        body += _t(cx + (r - 25) * math.sin(a), cy - (r - 25) * math.cos(a) + 7, k, 20)
     am = 2 * math.pi * m / 60
     ah = 2 * math.pi * ((h % 12) + m / 60) / 12
     body += (f'<line x1="{cx}" y1="{cy}" x2="{cx + r * 0.5 * math.sin(ah):.1f}" y2="{cy - r * 0.5 * math.cos(ah):.1f}" stroke="#222" stroke-width="6" stroke-linecap="round"/>'
              f'<line x1="{cx}" y1="{cy}" x2="{cx + r * 0.8 * math.sin(am):.1f}" y2="{cy - r * 0.8 * math.cos(am):.1f}" stroke="#1f6fb2" stroke-width="3.6" stroke-linecap="round"/>'
              f'<circle cx="{cx}" cy="{cy}" r="5" fill="#222"/>')
+    body += svg.clock_numbers(cx, cy, r, 12, min(20, round(r * 0.24)))   # over the hands, never crowded
     return svg._svg(2 * r + 16, 2 * r + 16, body)

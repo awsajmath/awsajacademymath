@@ -6,6 +6,7 @@ and side / top views of a cup, a ball and a box.
 A scene is a list of (kind, x, base, size): x is the center, base is where the thing stands (y of its bottom).
 Things are drawn in list order, so a later thing is in front of an earlier one."""
 import svg
+import pictures
 from defs._pk_a import pkpic, frame, side, stack, caption, INK, BLU, _F
 from defs._k_addition import RED, YEL, GRN, ORG, K
 from defs._w07_k import _place, _size, _w
@@ -133,6 +134,9 @@ DRAW = {"tree": _tree, "house": _house, "school": _school, "log": _log, "giraffe
 
 
 def thing(kind, x, base, s, col=None):
+    _p = pictures.draw(kind, x, base - s / 2, s, col)        # a clearer picture from assets/pictures, if there is one
+    if _p:
+        return _p
     if kind in DRAW:
         return DRAW[kind](x, base, s) if col is None or kind not in ("house", "box", "giraffe") else DRAW[kind](x, base, s, col)
     return pkpic(kind, x, base - s / 2, s, col)
