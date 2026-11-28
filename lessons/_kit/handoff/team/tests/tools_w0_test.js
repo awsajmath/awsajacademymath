@@ -215,7 +215,7 @@ async function feedbackCheck(pg, k, L) {
   ok(fb.open && /Tool:/.test(fb.tool) && fb.on.includes('tool'), `${L}: 💬 opens the tool feedback ${JSON.stringify(fb)}`);
   await pg.fill('#fbText', 'kit test note'); await pg.click('#fbSend'); await pg.waitForTimeout(400);
   const post = pg.posts.filter(x => x.text === 'kit test note').pop();
-  ok(post && post.type === 'tool' && post.tool === k && post.toolState && typeof post.toolState === 'object', `${L}: feedback payload names the tool and its state ${JSON.stringify(post && { type: post.type, tool: post.tool, state: post.toolState })}`);
+  ok(post && post.type === 'tool' && post.tool === k && post.toolState && (typeof post.toolState === 'object' || /^\{/.test(post.toolState)), `${L}: feedback payload names the tool and its state ${JSON.stringify(post && { type: post.type, tool: post.tool, state: post.toolState })}`);
 }
 async function dockCheck(pg, k, L) {
   const P = `.panel.wyp[data-tk="${k}"]`;

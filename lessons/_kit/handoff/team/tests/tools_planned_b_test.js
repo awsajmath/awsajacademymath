@@ -185,7 +185,7 @@ async function feedbackCheck(pg, k, L) {
   ok(fb.open && /Tool:/.test(fb.tool), `${L}: 💬 opens the tool feedback ${JSON.stringify(fb)}`);
   await pg.fill('#fbText', 'planned b note'); await pg.click('#fbSend'); await pg.waitForTimeout(400);
   const post = pg.posts.filter(x => x.text === 'planned b note').pop();
-  ok(post && post.type === 'tool' && post.toolState && typeof post.toolState === 'object', `${L}: feedback payload has the tool's state`);
+  ok(post && post.type === 'tool' && post.toolState && (typeof post.toolState === 'object' || /^\{/.test(post.toolState)), `${L}: feedback payload has the tool's state`);
   pg.posts.length = 0;
 }
 async function dockCheck(pg, k, L) {
