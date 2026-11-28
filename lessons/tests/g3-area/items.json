@@ -23,8 +23,8 @@
       "ccss": "3.MD.C.5",
       "lesson": "G3_What_is_area",
       "week": "W19",
-      "prompt": "Find the area. Each square is 1 square unit.",
-      "stem": "Area = ___ square units",
+      "prompt": "Find the area. Each square is 1 unit.",
+      "stem": "___ square units",
       "choices": [],
       "picture": true,
       "kind": "number",
@@ -43,7 +43,7 @@
       ],
       "parts": [],
       "points": 1,
-      "read_aloud": "Say: \"Find the area. Each square is 1 square unit.\" Point to the picture. Read: \"Area equals blank square units\""
+      "read_aloud": "Say: \"Find the area. Each square is 1 unit.\" Point to the picture. Read: \"blank square units\""
      },
      {
       "n": 2,
@@ -51,8 +51,8 @@
       "ccss": "3.MD.C.5",
       "lesson": "G3_What_is_area",
       "week": "W19",
-      "prompt": "Find the area. Each square is 1 square unit.",
-      "stem": "Area = ___ square units",
+      "prompt": "Find the area. Each square is 1 unit.",
+      "stem": "___ square units",
       "choices": [],
       "picture": true,
       "kind": "number",
@@ -71,7 +71,7 @@
       ],
       "parts": [],
       "points": 1,
-      "read_aloud": "Say: \"Find the area. Each square is 1 square unit.\" Point to the picture. Read: \"Area equals blank square units\""
+      "read_aloud": "Say: \"Find the area. Each square is 1 unit.\" Point to the picture. Read: \"blank square units\""
      },
      {
       "n": 3,
@@ -80,7 +80,7 @@
       "lesson": "G3_Count_squares",
       "week": "W19",
       "prompt": "Count the squares. Find the area.",
-      "stem": "Area = ___ squares",
+      "stem": "___ squares",
       "choices": [],
       "picture": true,
       "kind": "number",
@@ -98,7 +98,7 @@
       ],
       "parts": [],
       "points": 1,
-      "read_aloud": "Say: \"Count the squares. Find the area.\" Point to the picture. Read: \"Area equals blank squares\""
+      "read_aloud": "Say: \"Count the squares. Find the area.\" Point to the picture. Read: \"blank squares\""
      },
      {
       "n": 4,
@@ -191,8 +191,8 @@
       "ccss": "3.MD.C.5",
       "lesson": "G3_What_is_area",
       "week": "W19",
-      "prompt": "Find the area. Each square is 1 square unit.",
-      "stem": "Area = ___ square units",
+      "prompt": "Find the area. Each square is 1 unit.",
+      "stem": "___ square units",
       "choices": [],
       "picture": true,
       "kind": "number",
@@ -211,7 +211,7 @@
       ],
       "parts": [],
       "points": 1,
-      "read_aloud": "Say: \"Find the area. Each square is 1 square unit.\" Point to the picture. Read: \"Area equals blank square units\""
+      "read_aloud": "Say: \"Find the area. Each square is 1 unit.\" Point to the picture. Read: \"blank square units\""
      },
      {
       "n": 2,
@@ -219,8 +219,8 @@
       "ccss": "3.MD.C.5",
       "lesson": "G3_What_is_area",
       "week": "W19",
-      "prompt": "Find the area. Each square is 1 square unit.",
-      "stem": "Area = ___ square units",
+      "prompt": "Find the area. Each square is 1 unit.",
+      "stem": "___ square units",
       "choices": [],
       "picture": true,
       "kind": "number",
@@ -239,7 +239,7 @@
       ],
       "parts": [],
       "points": 1,
-      "read_aloud": "Say: \"Find the area. Each square is 1 square unit.\" Point to the picture. Read: \"Area equals blank square units\""
+      "read_aloud": "Say: \"Find the area. Each square is 1 unit.\" Point to the picture. Read: \"blank square units\""
      },
      {
       "n": 3,
@@ -248,7 +248,7 @@
       "lesson": "G3_Count_squares",
       "week": "W19",
       "prompt": "Count the squares. Find the area.",
-      "stem": "Area = ___ squares",
+      "stem": "___ squares",
       "choices": [],
       "picture": true,
       "kind": "number",
@@ -266,7 +266,7 @@
       ],
       "parts": [],
       "points": 1,
-      "read_aloud": "Say: \"Count the squares. Find the area.\" Point to the picture. Read: \"Area equals blank squares\""
+      "read_aloud": "Say: \"Count the squares. Find the area.\" Point to the picture. Read: \"blank squares\""
      },
      {
       "n": 4,
@@ -369,8 +369,8 @@
       "ccss": "3.MD.C.5",
       "lesson": "G3_What_is_area",
       "week": "W19",
-      "prompt": "Find the area. Each square is 1 square unit.",
-      "stem": "Area = ___ square units",
+      "prompt": "Find the area. Each square is 1 unit.",
+      "stem": "___ square units",
       "choices": [],
       "picture": true,
       "kind": "number",
@@ -389,7 +389,7 @@
       ],
       "parts": [],
       "points": 1,
-      "read_aloud": "Say: \"Find the area. Each square is 1 square unit.\" Point to the picture. Read: \"Area equals blank square units\""
+      "read_aloud": "Say: \"Find the area. Each square is 1 unit.\" Point to the picture. Read: \"blank square units\""
      },
      {
       "n": 2,
@@ -397,8 +397,8 @@
       "ccss": "3.MD.C.5",
       "lesson": "G3_What_is_area",
       "week": "W19",
-      "prompt": "Find the area. Each square is 1 square unit.",
-      "stem": "Area = ___ square units",
+      "prompt": "Find the area. Each square is 1 unit.",
+      "stem": "___ square units",
       "choices": [],
       "picture": true,
       "kind": "number",
@@ -417,7 +417,7 @@
       ],
       "parts": [],
       "points": 1,
-      "read_aloud": "Say: \"Find the area. Each square is 1 square unit.\" Point to the picture. Read: \"Area equals blank square units\""
+      "read_aloud": "Say: \"Find the area. Each square is 1 unit.\" Point to the picture. Read: \"blank square units\""
      },
      {
       "n": 3,
@@ -426,7 +426,7 @@
       "lesson": "G3_Count_squares",
       "week": "W19",
       "prompt": "Count the squares. Find the area.",
-      "stem": "Area = ___ squares",
+      "stem": "___ squares",
       "choices": [],
       "picture": true,
       "kind": "number",
@@ -444,7 +444,7 @@
       ],
       "parts": [],
       "points": 1,
-      "read_aloud": "Say: \"Count the squares. Find the area.\" Point to the picture. Read: \"Area equals blank squares\""
+      "read_aloud": "Say: \"Count the squares. Find the area.\" Point to the picture. Read: \"blank squares\""
      },
      {
       "n": 4,
@@ -591,8 +591,8 @@
       "ccss": "3.MD.C.5",
       "lesson": "G3_What_is_area",
       "week": "W19",
-      "prompt": "Find the area. Each square is 1 square unit.",
-      "stem": "Area = ___ square units",
+      "prompt": "Find the area. Each square is 1 unit.",
+      "stem": "___ square units",
       "choices": [],
       "picture": true,
       "kind": "number",
@@ -611,7 +611,7 @@
       ],
       "parts": [],
       "points": 1,
-      "read_aloud": "Say: \"Find the area. Each square is 1 square unit.\" Point to the picture. Read: \"Area equals blank square units\""
+      "read_aloud": "Say: \"Find the area. Each square is 1 unit.\" Point to the picture. Read: \"blank square units\""
      },
      {
       "n": 2,
@@ -619,8 +619,8 @@
       "ccss": "3.MD.C.5",
       "lesson": "G3_What_is_area",
       "week": "W19",
-      "prompt": "Find the area. Each square is 1 square unit.",
-      "stem": "Area = ___ square units",
+      "prompt": "Find the area. Each square is 1 unit.",
+      "stem": "___ square units",
       "choices": [],
       "picture": true,
       "kind": "number",
@@ -639,7 +639,7 @@
       ],
       "parts": [],
       "points": 1,
-      "read_aloud": "Say: \"Find the area. Each square is 1 square unit.\" Point to the picture. Read: \"Area equals blank square units\""
+      "read_aloud": "Say: \"Find the area. Each square is 1 unit.\" Point to the picture. Read: \"blank square units\""
      },
      {
       "n": 3,
@@ -648,7 +648,7 @@
       "lesson": "G3_Count_squares",
       "week": "W19",
       "prompt": "Count the squares. Find the area.",
-      "stem": "Area = ___ squares",
+      "stem": "___ squares",
       "choices": [],
       "picture": true,
       "kind": "number",
@@ -666,7 +666,7 @@
       ],
       "parts": [],
       "points": 1,
-      "read_aloud": "Say: \"Count the squares. Find the area.\" Point to the picture. Read: \"Area equals blank squares\""
+      "read_aloud": "Say: \"Count the squares. Find the area.\" Point to the picture. Read: \"blank squares\""
      },
      {
       "n": 4,
@@ -823,8 +823,8 @@
       "ccss": "3.MD.C.5",
       "lesson": "G3_What_is_area",
       "week": "W19",
-      "prompt": "Find the area. Each square is 1 square unit.",
-      "stem": "Area = ___ square units",
+      "prompt": "Find the area. Each square is 1 unit.",
+      "stem": "___ square units",
       "choices": [],
       "picture": true,
       "kind": "number",
@@ -843,7 +843,7 @@
       ],
       "parts": [],
       "points": 1,
-      "read_aloud": "Say: \"Find the area. Each square is 1 square unit.\" Point to the picture. Read: \"Area equals blank square units\""
+      "read_aloud": "Say: \"Find the area. Each square is 1 unit.\" Point to the picture. Read: \"blank square units\""
      },
      {
       "n": 2,
@@ -851,8 +851,8 @@
       "ccss": "3.MD.C.5",
       "lesson": "G3_What_is_area",
       "week": "W19",
-      "prompt": "Find the area. Each square is 1 square unit.",
-      "stem": "Area = ___ square units",
+      "prompt": "Find the area. Each square is 1 unit.",
+      "stem": "___ square units",
       "choices": [],
       "picture": true,
       "kind": "number",
@@ -871,7 +871,7 @@
       ],
       "parts": [],
       "points": 1,
-      "read_aloud": "Say: \"Find the area. Each square is 1 square unit.\" Point to the picture. Read: \"Area equals blank square units\""
+      "read_aloud": "Say: \"Find the area. Each square is 1 unit.\" Point to the picture. Read: \"blank square units\""
      },
      {
       "n": 3,
@@ -880,7 +880,7 @@
       "lesson": "G3_Count_squares",
       "week": "W19",
       "prompt": "Count the squares. Find the area.",
-      "stem": "Area = ___ squares",
+      "stem": "___ squares",
       "choices": [],
       "picture": true,
       "kind": "number",
@@ -898,7 +898,7 @@
       ],
       "parts": [],
       "points": 1,
-      "read_aloud": "Say: \"Count the squares. Find the area.\" Point to the picture. Read: \"Area equals blank squares\""
+      "read_aloud": "Say: \"Count the squares. Find the area.\" Point to the picture. Read: \"blank squares\""
      },
      {
       "n": 4,
@@ -1045,8 +1045,8 @@
       "ccss": "3.MD.C.5",
       "lesson": "G3_What_is_area",
       "week": "W19",
-      "prompt": "Find the area. Each square is 1 square unit.",
-      "stem": "Area = ___ square units",
+      "prompt": "Find the area. Each square is 1 unit.",
+      "stem": "___ square units",
       "choices": [],
       "picture": true,
       "kind": "number",
@@ -1065,7 +1065,7 @@
       ],
       "parts": [],
       "points": 1,
-      "read_aloud": "Say: \"Find the area. Each square is 1 square unit.\" Point to the picture. Read: \"Area equals blank square units\""
+      "read_aloud": "Say: \"Find the area. Each square is 1 unit.\" Point to the picture. Read: \"blank square units\""
      },
      {
       "n": 2,
@@ -1073,8 +1073,8 @@
       "ccss": "3.MD.C.5",
       "lesson": "G3_What_is_area",
       "week": "W19",
-      "prompt": "Find the area. Each square is 1 square unit.",
-      "stem": "Area = ___ square units",
+      "prompt": "Find the area. Each square is 1 unit.",
+      "stem": "___ square units",
       "choices": [],
       "picture": true,
       "kind": "number",
@@ -1093,7 +1093,7 @@
       ],
       "parts": [],
       "points": 1,
-      "read_aloud": "Say: \"Find the area. Each square is 1 square unit.\" Point to the picture. Read: \"Area equals blank square units\""
+      "read_aloud": "Say: \"Find the area. Each square is 1 unit.\" Point to the picture. Read: \"blank square units\""
      },
      {
       "n": 3,
@@ -1102,7 +1102,7 @@
       "lesson": "G3_Count_squares",
       "week": "W19",
       "prompt": "Count the squares. Find the area.",
-      "stem": "Area = ___ squares",
+      "stem": "___ squares",
       "choices": [],
       "picture": true,
       "kind": "number",
@@ -1120,7 +1120,7 @@
       ],
       "parts": [],
       "points": 1,
-      "read_aloud": "Say: \"Count the squares. Find the area.\" Point to the picture. Read: \"Area equals blank squares\""
+      "read_aloud": "Say: \"Count the squares. Find the area.\" Point to the picture. Read: \"blank squares\""
      },
      {
       "n": 4,

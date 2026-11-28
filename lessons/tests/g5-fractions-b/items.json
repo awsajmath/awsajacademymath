@@ -1,0 +1,1576 @@
+{
+ "unit": "G5.NF.2",
+ "name": "Fractions B",
+ "grade": "G5",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "essential": {
+   "name": "Essential pacing",
+   "test_week": "W18",
+   "lessons": [
+    "G5_Multiply_fractions_by_integers",
+    "G5_Multiply_fractions_by_fractions",
+    "G5_Multiplication_as_scaling",
+    "G5_Area_rectangle_fractional_sides",
+    "G5_Divide_a_fraction_by_an_integer",
+    "G5_Fraction_of_an_amount",
+    "G5_Fraction_of_an_amount_find_the_whole",
+    "G5_Divide_whole_by_unit_fraction"
+   ],
+   "pre": {
+    "paper": "essential-pre.pdf",
+    "key": "essential-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_NF_2_L01a",
+      "ccss": "5.NF.B.4",
+      "lesson": "G5_Multiply_fractions_by_integers",
+      "week": "W16",
+      "prompt": "Multiply.",
+      "stem": "2/9 × 4 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "8/9",
+      "accept": [
+       "8/9",
+       "8 / 9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"2 ninths times 4 equals blank over blank\""
+     },
+     {
+      "n": 2,
+      "id": "G5_NF_2_L02a",
+      "ccss": "5.NF.B.4",
+      "lesson": "G5_Multiply_fractions_by_fractions",
+      "week": "W16",
+      "prompt": "Multiply.",
+      "stem": "1/3 × 1/4 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "1/12",
+      "accept": [
+       "1/12",
+       "1 / 12"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"1 third times 1 fourth equals blank over blank\""
+     },
+     {
+      "n": 3,
+      "id": "G5_NF_2_L03a",
+      "ccss": "5.NF.B.5",
+      "lesson": "G5_Multiplication_as_scaling",
+      "week": "W17",
+      "prompt": "Is 5 × 3/4 greater or less than 5? Circle.",
+      "stem": "",
+      "choices": [
+       "greater",
+       "less"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle less",
+      "accept": [
+       "less"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Is 5 times 3 fourths greater or less than 5? Circle.\" Read the choices: \"greater\"; \"less\"."
+     },
+     {
+      "n": 4,
+      "id": "G5_NF_2_L04a",
+      "ccss": "5.NF.B.4.b",
+      "lesson": "G5_Area_rectangle_fractional_sides",
+      "week": "W17",
+      "prompt": "Find the area.",
+      "stem": "1/3 × 1/2 = ___/___ square units",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "1/6",
+      "accept": [
+       "1/6",
+       "1 / 6",
+       "1/6 square units"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area.\" Read: \"1 third times 1 half equals blank over blank square units\""
+     },
+     {
+      "n": 5,
+      "id": "G5_NF_2_L05a",
+      "ccss": "5.NF.B.7",
+      "lesson": "G5_Divide_a_fraction_by_an_integer",
+      "week": "W17",
+      "prompt": "Divide.",
+      "stem": "6/7 ÷ 2 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "3/7",
+      "accept": [
+       "3/7",
+       "3 / 7"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"6 sevenths divided by 2 equals blank over blank\""
+     },
+     {
+      "n": 6,
+      "id": "G5_NF_2_L08a",
+      "ccss": "5.NF.B.4",
+      "lesson": "G5_Fraction_of_an_amount",
+      "week": "W18",
+      "prompt": "Find 3/5 of 35.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "21",
+      "accept": [
+       "21"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find 3 fifths of 35.\""
+     },
+     {
+      "n": 7,
+      "id": "G5_NF_2_L09a",
+      "ccss": "5.NF.B.4",
+      "lesson": "G5_Fraction_of_an_amount_find_the_whole",
+      "week": "W18",
+      "prompt": "Find the whole number.",
+      "stem": "1/6 of a number is 8.The number is ___ .",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "48",
+      "accept": [
+       "48"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the whole number.\" Read: \"1 sixth of a number is 8. The number is blank.\""
+     },
+     {
+      "n": 8,
+      "id": "G5_NF_2_L10a",
+      "ccss": "5.NF.B.7.b",
+      "lesson": "G5_Divide_whole_by_unit_fraction",
+      "week": "W18",
+      "prompt": "Divide.",
+      "stem": "3 ÷ 1/4 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "12",
+      "accept": [
+       "12"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"3 divided by 1 fourth equals blank\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "essential-post.pdf",
+    "key": "essential-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_NF_2_L01b",
+      "ccss": "5.NF.B.4",
+      "lesson": "G5_Multiply_fractions_by_integers",
+      "week": "W16",
+      "prompt": "Multiply.",
+      "stem": "3/8 × 2 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "6/8",
+      "accept": [
+       "6/8",
+       "6 / 8",
+       "3/4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"3 eighths times 2 equals blank over blank\""
+     },
+     {
+      "n": 2,
+      "id": "G5_NF_2_L02b",
+      "ccss": "5.NF.B.4",
+      "lesson": "G5_Multiply_fractions_by_fractions",
+      "week": "W16",
+      "prompt": "Multiply.",
+      "stem": "2/3 × 1/5 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "2/15",
+      "accept": [
+       "2/15",
+       "2 / 15"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"2 thirds times 1 fifth equals blank over blank\""
+     },
+     {
+      "n": 3,
+      "id": "G5_NF_2_L03b",
+      "ccss": "5.NF.B.5",
+      "lesson": "G5_Multiplication_as_scaling",
+      "week": "W17",
+      "prompt": "Is 4/3 × 6 greater or less than 6? Circle.",
+      "stem": "",
+      "choices": [
+       "greater",
+       "less"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle greater",
+      "accept": [
+       "greater"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Is 4 thirds times 6 greater or less than 6? Circle.\" Read the choices: \"greater\"; \"less\"."
+     },
+     {
+      "n": 4,
+      "id": "G5_NF_2_L04b",
+      "ccss": "5.NF.B.4.b",
+      "lesson": "G5_Area_rectangle_fractional_sides",
+      "week": "W17",
+      "prompt": "Find the area.",
+      "stem": "3/4 × 1/2 = ___/___ square units",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "3/8",
+      "accept": [
+       "3/8",
+       "3 / 8",
+       "3/8 square units"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area.\" Read: \"3 fourths times 1 half equals blank over blank square units\""
+     },
+     {
+      "n": 5,
+      "id": "G5_NF_2_L05b",
+      "ccss": "5.NF.B.7",
+      "lesson": "G5_Divide_a_fraction_by_an_integer",
+      "week": "W17",
+      "prompt": "Divide.",
+      "stem": "8/9 ÷ 4 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "2/9",
+      "accept": [
+       "2/9",
+       "2 / 9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"8 ninths divided by 4 equals blank over blank\""
+     },
+     {
+      "n": 6,
+      "id": "G5_NF_2_L08b",
+      "ccss": "5.NF.B.4",
+      "lesson": "G5_Fraction_of_an_amount",
+      "week": "W18",
+      "prompt": "Find 2/7 of 42.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "12",
+      "accept": [
+       "12"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find 2 sevenths of 42.\""
+     },
+     {
+      "n": 7,
+      "id": "G5_NF_2_L09b",
+      "ccss": "5.NF.B.4",
+      "lesson": "G5_Fraction_of_an_amount_find_the_whole",
+      "week": "W18",
+      "prompt": "Find the whole number.",
+      "stem": "1/3 of a number is 14.The number is ___ .",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "42",
+      "accept": [
+       "42"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the whole number.\" Read: \"1 third of a number is 14. The number is blank.\""
+     },
+     {
+      "n": 8,
+      "id": "G5_NF_2_L10b",
+      "ccss": "5.NF.B.7.b",
+      "lesson": "G5_Divide_whole_by_unit_fraction",
+      "week": "W18",
+      "prompt": "Divide.",
+      "stem": "2 ÷ 1/5 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "10",
+      "accept": [
+       "10"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"2 divided by 1 fifth equals blank\""
+     }
+    ]
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "test_week": "W19",
+   "lessons": [
+    "G5_Multiply_fractions_by_integers",
+    "G5_Multiply_fractions_by_fractions",
+    "G5_Multiplication_as_scaling",
+    "G5_Area_rectangle_fractional_sides",
+    "G5_Divide_a_fraction_by_an_integer",
+    "G5_Divide_any_fraction_by_an_integer",
+    "G5_Mixed_questions_with_fractions",
+    "G5_Fraction_of_an_amount",
+    "G5_Fraction_of_an_amount_find_the_whole",
+    "G5_Divide_whole_by_unit_fraction"
+   ],
+   "pre": {
+    "paper": "priority-pre.pdf",
+    "key": "priority-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_NF_2_L01a",
+      "ccss": "5.NF.B.4",
+      "lesson": "G5_Multiply_fractions_by_integers",
+      "week": "W16",
+      "prompt": "Multiply.",
+      "stem": "2/9 × 4 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "8/9",
+      "accept": [
+       "8/9",
+       "8 / 9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"2 ninths times 4 equals blank over blank\""
+     },
+     {
+      "n": 2,
+      "id": "G5_NF_2_L02a",
+      "ccss": "5.NF.B.4",
+      "lesson": "G5_Multiply_fractions_by_fractions",
+      "week": "W16",
+      "prompt": "Multiply.",
+      "stem": "1/3 × 1/4 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "1/12",
+      "accept": [
+       "1/12",
+       "1 / 12"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"1 third times 1 fourth equals blank over blank\""
+     },
+     {
+      "n": 3,
+      "id": "G5_NF_2_L03a",
+      "ccss": "5.NF.B.5",
+      "lesson": "G5_Multiplication_as_scaling",
+      "week": "W17",
+      "prompt": "Is 5 × 3/4 greater or less than 5? Circle.",
+      "stem": "",
+      "choices": [
+       "greater",
+       "less"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle less",
+      "accept": [
+       "less"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Is 5 times 3 fourths greater or less than 5? Circle.\" Read the choices: \"greater\"; \"less\"."
+     },
+     {
+      "n": 4,
+      "id": "G5_NF_2_L04a",
+      "ccss": "5.NF.B.4.b",
+      "lesson": "G5_Area_rectangle_fractional_sides",
+      "week": "W17",
+      "prompt": "Find the area.",
+      "stem": "1/3 × 1/2 = ___/___ square units",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "1/6",
+      "accept": [
+       "1/6",
+       "1 / 6",
+       "1/6 square units"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area.\" Read: \"1 third times 1 half equals blank over blank square units\""
+     },
+     {
+      "n": 5,
+      "id": "G5_NF_2_L05a",
+      "ccss": "5.NF.B.7",
+      "lesson": "G5_Divide_a_fraction_by_an_integer",
+      "week": "W17",
+      "prompt": "Divide.",
+      "stem": "6/7 ÷ 2 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "3/7",
+      "accept": [
+       "3/7",
+       "3 / 7"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"6 sevenths divided by 2 equals blank over blank\""
+     },
+     {
+      "n": 6,
+      "id": "G5_NF_2_L06a",
+      "ccss": "5.NF.B.7",
+      "lesson": "G5_Divide_any_fraction_by_an_integer",
+      "week": "W17",
+      "prompt": "Divide.",
+      "stem": "1/4 ÷ 2 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "1/8",
+      "accept": [
+       "1/8",
+       "1 / 8"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"1 fourth divided by 2 equals blank over blank\""
+     },
+     {
+      "n": 7,
+      "id": "G5_NF_2_L07a",
+      "ccss": "5.NF.B.6",
+      "lesson": "G5_Mixed_questions_with_fractions",
+      "week": "W18",
+      "prompt": "Multiply. Write a mixed number.",
+      "stem": "3/5 × 4 = ___ ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "2 2/5",
+      "accept": [
+       "2 2/5",
+       "2 2 / 5",
+       "12/5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply. Write a mixed number.\" Read: \"3 fifths times 4 equals blank blank over blank\""
+     },
+     {
+      "n": 8,
+      "id": "G5_NF_2_L08a",
+      "ccss": "5.NF.B.4",
+      "lesson": "G5_Fraction_of_an_amount",
+      "week": "W18",
+      "prompt": "Find 3/5 of 35.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "21",
+      "accept": [
+       "21"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find 3 fifths of 35.\""
+     },
+     {
+      "n": 9,
+      "id": "G5_NF_2_L09a",
+      "ccss": "5.NF.B.4",
+      "lesson": "G5_Fraction_of_an_amount_find_the_whole",
+      "week": "W18",
+      "prompt": "Find the whole number.",
+      "stem": "1/6 of a number is 8.The number is ___ .",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "48",
+      "accept": [
+       "48"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the whole number.\" Read: \"1 sixth of a number is 8. The number is blank.\""
+     },
+     {
+      "n": 10,
+      "id": "G5_NF_2_L10a",
+      "ccss": "5.NF.B.7.b",
+      "lesson": "G5_Divide_whole_by_unit_fraction",
+      "week": "W19",
+      "prompt": "Divide.",
+      "stem": "3 ÷ 1/4 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "12",
+      "accept": [
+       "12"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"3 divided by 1 fourth equals blank\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "priority-post.pdf",
+    "key": "priority-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_NF_2_L01b",
+      "ccss": "5.NF.B.4",
+      "lesson": "G5_Multiply_fractions_by_integers",
+      "week": "W16",
+      "prompt": "Multiply.",
+      "stem": "3/8 × 2 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "6/8",
+      "accept": [
+       "6/8",
+       "6 / 8",
+       "3/4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"3 eighths times 2 equals blank over blank\""
+     },
+     {
+      "n": 2,
+      "id": "G5_NF_2_L02b",
+      "ccss": "5.NF.B.4",
+      "lesson": "G5_Multiply_fractions_by_fractions",
+      "week": "W16",
+      "prompt": "Multiply.",
+      "stem": "2/3 × 1/5 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "2/15",
+      "accept": [
+       "2/15",
+       "2 / 15"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"2 thirds times 1 fifth equals blank over blank\""
+     },
+     {
+      "n": 3,
+      "id": "G5_NF_2_L03b",
+      "ccss": "5.NF.B.5",
+      "lesson": "G5_Multiplication_as_scaling",
+      "week": "W17",
+      "prompt": "Is 4/3 × 6 greater or less than 6? Circle.",
+      "stem": "",
+      "choices": [
+       "greater",
+       "less"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle greater",
+      "accept": [
+       "greater"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Is 4 thirds times 6 greater or less than 6? Circle.\" Read the choices: \"greater\"; \"less\"."
+     },
+     {
+      "n": 4,
+      "id": "G5_NF_2_L04b",
+      "ccss": "5.NF.B.4.b",
+      "lesson": "G5_Area_rectangle_fractional_sides",
+      "week": "W17",
+      "prompt": "Find the area.",
+      "stem": "3/4 × 1/2 = ___/___ square units",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "3/8",
+      "accept": [
+       "3/8",
+       "3 / 8",
+       "3/8 square units"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area.\" Read: \"3 fourths times 1 half equals blank over blank square units\""
+     },
+     {
+      "n": 5,
+      "id": "G5_NF_2_L05b",
+      "ccss": "5.NF.B.7",
+      "lesson": "G5_Divide_a_fraction_by_an_integer",
+      "week": "W17",
+      "prompt": "Divide.",
+      "stem": "8/9 ÷ 4 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "2/9",
+      "accept": [
+       "2/9",
+       "2 / 9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"8 ninths divided by 4 equals blank over blank\""
+     },
+     {
+      "n": 6,
+      "id": "G5_NF_2_L06b",
+      "ccss": "5.NF.B.7",
+      "lesson": "G5_Divide_any_fraction_by_an_integer",
+      "week": "W17",
+      "prompt": "Divide.",
+      "stem": "2/5 ÷ 3 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "2/15",
+      "accept": [
+       "2/15",
+       "2 / 15"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"2 fifths divided by 3 equals blank over blank\""
+     },
+     {
+      "n": 7,
+      "id": "G5_NF_2_L07b",
+      "ccss": "5.NF.B.6",
+      "lesson": "G5_Mixed_questions_with_fractions",
+      "week": "W18",
+      "prompt": "Multiply. Write a mixed number.",
+      "stem": "5/6 × 3 = ___ ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "2 3/6",
+      "accept": [
+       "2 3/6",
+       "2 3 / 6",
+       "2 1/2",
+       "15/6",
+       "5/2"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply. Write a mixed number.\" Read: \"5 sixths times 3 equals blank blank over blank\""
+     },
+     {
+      "n": 8,
+      "id": "G5_NF_2_L08b",
+      "ccss": "5.NF.B.4",
+      "lesson": "G5_Fraction_of_an_amount",
+      "week": "W18",
+      "prompt": "Find 2/7 of 42.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "12",
+      "accept": [
+       "12"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find 2 sevenths of 42.\""
+     },
+     {
+      "n": 9,
+      "id": "G5_NF_2_L09b",
+      "ccss": "5.NF.B.4",
+      "lesson": "G5_Fraction_of_an_amount_find_the_whole",
+      "week": "W18",
+      "prompt": "Find the whole number.",
+      "stem": "1/3 of a number is 14.The number is ___ .",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "42",
+      "accept": [
+       "42"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the whole number.\" Read: \"1 third of a number is 14. The number is blank.\""
+     },
+     {
+      "n": 10,
+      "id": "G5_NF_2_L10b",
+      "ccss": "5.NF.B.7.b",
+      "lesson": "G5_Divide_whole_by_unit_fraction",
+      "week": "W19",
+      "prompt": "Divide.",
+      "stem": "2 ÷ 1/5 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "10",
+      "accept": [
+       "10"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"2 divided by 1 fifth equals blank\""
+     }
+    ]
+   }
+  },
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W18",
+   "lessons": [
+    "G5_Multiply_fractions_by_integers",
+    "G5_Multiply_fractions_by_fractions",
+    "G5_Multiplication_as_scaling",
+    "G5_Area_rectangle_fractional_sides",
+    "G5_Divide_a_fraction_by_an_integer",
+    "G5_Divide_any_fraction_by_an_integer",
+    "G5_Mixed_questions_with_fractions",
+    "G5_Fraction_of_an_amount",
+    "G5_Fraction_of_an_amount_find_the_whole",
+    "G5_Divide_whole_by_unit_fraction"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_NF_2_L01a",
+      "ccss": "5.NF.B.4",
+      "lesson": "G5_Multiply_fractions_by_integers",
+      "week": "W16",
+      "prompt": "Multiply.",
+      "stem": "2/9 × 4 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "8/9",
+      "accept": [
+       "8/9",
+       "8 / 9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"2 ninths times 4 equals blank over blank\""
+     },
+     {
+      "n": 2,
+      "id": "G5_NF_2_L02a",
+      "ccss": "5.NF.B.4",
+      "lesson": "G5_Multiply_fractions_by_fractions",
+      "week": "W16",
+      "prompt": "Multiply.",
+      "stem": "1/3 × 1/4 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "1/12",
+      "accept": [
+       "1/12",
+       "1 / 12"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"1 third times 1 fourth equals blank over blank\""
+     },
+     {
+      "n": 3,
+      "id": "G5_NF_2_L03a",
+      "ccss": "5.NF.B.5",
+      "lesson": "G5_Multiplication_as_scaling",
+      "week": "W16",
+      "prompt": "Is 5 × 3/4 greater or less than 5? Circle.",
+      "stem": "",
+      "choices": [
+       "greater",
+       "less"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle less",
+      "accept": [
+       "less"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Is 5 times 3 fourths greater or less than 5? Circle.\" Read the choices: \"greater\"; \"less\"."
+     },
+     {
+      "n": 4,
+      "id": "G5_NF_2_L04a",
+      "ccss": "5.NF.B.4.b",
+      "lesson": "G5_Area_rectangle_fractional_sides",
+      "week": "W17",
+      "prompt": "Find the area.",
+      "stem": "1/3 × 1/2 = ___/___ square units",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "1/6",
+      "accept": [
+       "1/6",
+       "1 / 6",
+       "1/6 square units"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area.\" Read: \"1 third times 1 half equals blank over blank square units\""
+     },
+     {
+      "n": 5,
+      "id": "G5_NF_2_L05a",
+      "ccss": "5.NF.B.7",
+      "lesson": "G5_Divide_a_fraction_by_an_integer",
+      "week": "W17",
+      "prompt": "Divide.",
+      "stem": "6/7 ÷ 2 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "3/7",
+      "accept": [
+       "3/7",
+       "3 / 7"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"6 sevenths divided by 2 equals blank over blank\""
+     },
+     {
+      "n": 6,
+      "id": "G5_NF_2_L06a",
+      "ccss": "5.NF.B.7",
+      "lesson": "G5_Divide_any_fraction_by_an_integer",
+      "week": "W17",
+      "prompt": "Divide.",
+      "stem": "1/4 ÷ 2 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "1/8",
+      "accept": [
+       "1/8",
+       "1 / 8"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"1 fourth divided by 2 equals blank over blank\""
+     },
+     {
+      "n": 7,
+      "id": "G5_NF_2_L07a",
+      "ccss": "5.NF.B.6",
+      "lesson": "G5_Mixed_questions_with_fractions",
+      "week": "W17",
+      "prompt": "Multiply. Write a mixed number.",
+      "stem": "3/5 × 4 = ___ ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "2 2/5",
+      "accept": [
+       "2 2/5",
+       "2 2 / 5",
+       "12/5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply. Write a mixed number.\" Read: \"3 fifths times 4 equals blank blank over blank\""
+     },
+     {
+      "n": 8,
+      "id": "G5_NF_2_L08a",
+      "ccss": "5.NF.B.4",
+      "lesson": "G5_Fraction_of_an_amount",
+      "week": "W18",
+      "prompt": "Find 3/5 of 35.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "21",
+      "accept": [
+       "21"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find 3 fifths of 35.\""
+     },
+     {
+      "n": 9,
+      "id": "G5_NF_2_L09a",
+      "ccss": "5.NF.B.4",
+      "lesson": "G5_Fraction_of_an_amount_find_the_whole",
+      "week": "W18",
+      "prompt": "Find the whole number.",
+      "stem": "1/6 of a number is 8.The number is ___ .",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "48",
+      "accept": [
+       "48"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the whole number.\" Read: \"1 sixth of a number is 8. The number is blank.\""
+     },
+     {
+      "n": 10,
+      "id": "G5_NF_2_L10a",
+      "ccss": "5.NF.B.7.b",
+      "lesson": "G5_Divide_whole_by_unit_fraction",
+      "week": "W18",
+      "prompt": "Divide.",
+      "stem": "3 ÷ 1/4 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "12",
+      "accept": [
+       "12"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"3 divided by 1 fourth equals blank\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_NF_2_L01b",
+      "ccss": "5.NF.B.4",
+      "lesson": "G5_Multiply_fractions_by_integers",
+      "week": "W16",
+      "prompt": "Multiply.",
+      "stem": "3/8 × 2 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "6/8",
+      "accept": [
+       "6/8",
+       "6 / 8",
+       "3/4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"3 eighths times 2 equals blank over blank\""
+     },
+     {
+      "n": 2,
+      "id": "G5_NF_2_L02b",
+      "ccss": "5.NF.B.4",
+      "lesson": "G5_Multiply_fractions_by_fractions",
+      "week": "W16",
+      "prompt": "Multiply.",
+      "stem": "2/3 × 1/5 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "2/15",
+      "accept": [
+       "2/15",
+       "2 / 15"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply.\" Read: \"2 thirds times 1 fifth equals blank over blank\""
+     },
+     {
+      "n": 3,
+      "id": "G5_NF_2_L03b",
+      "ccss": "5.NF.B.5",
+      "lesson": "G5_Multiplication_as_scaling",
+      "week": "W16",
+      "prompt": "Is 4/3 × 6 greater or less than 6? Circle.",
+      "stem": "",
+      "choices": [
+       "greater",
+       "less"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle greater",
+      "accept": [
+       "greater"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Is 4 thirds times 6 greater or less than 6? Circle.\" Read the choices: \"greater\"; \"less\"."
+     },
+     {
+      "n": 4,
+      "id": "G5_NF_2_L04b",
+      "ccss": "5.NF.B.4.b",
+      "lesson": "G5_Area_rectangle_fractional_sides",
+      "week": "W17",
+      "prompt": "Find the area.",
+      "stem": "3/4 × 1/2 = ___/___ square units",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "3/8",
+      "accept": [
+       "3/8",
+       "3 / 8",
+       "3/8 square units"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area.\" Read: \"3 fourths times 1 half equals blank over blank square units\""
+     },
+     {
+      "n": 5,
+      "id": "G5_NF_2_L05b",
+      "ccss": "5.NF.B.7",
+      "lesson": "G5_Divide_a_fraction_by_an_integer",
+      "week": "W17",
+      "prompt": "Divide.",
+      "stem": "8/9 ÷ 4 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "2/9",
+      "accept": [
+       "2/9",
+       "2 / 9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"8 ninths divided by 4 equals blank over blank\""
+     },
+     {
+      "n": 6,
+      "id": "G5_NF_2_L06b",
+      "ccss": "5.NF.B.7",
+      "lesson": "G5_Divide_any_fraction_by_an_integer",
+      "week": "W17",
+      "prompt": "Divide.",
+      "stem": "2/5 ÷ 3 = ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "2/15",
+      "accept": [
+       "2/15",
+       "2 / 15"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"2 fifths divided by 3 equals blank over blank\""
+     },
+     {
+      "n": 7,
+      "id": "G5_NF_2_L07b",
+      "ccss": "5.NF.B.6",
+      "lesson": "G5_Mixed_questions_with_fractions",
+      "week": "W17",
+      "prompt": "Multiply. Write a mixed number.",
+      "stem": "5/6 × 3 = ___ ___/___",
+      "choices": [],
+      "picture": false,
+      "kind": "fraction",
+      "answer": "2 3/6",
+      "accept": [
+       "2 3/6",
+       "2 3 / 6",
+       "2 1/2",
+       "15/6",
+       "5/2"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "fraction",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Multiply. Write a mixed number.\" Read: \"5 sixths times 3 equals blank blank over blank\""
+     },
+     {
+      "n": 8,
+      "id": "G5_NF_2_L08b",
+      "ccss": "5.NF.B.4",
+      "lesson": "G5_Fraction_of_an_amount",
+      "week": "W18",
+      "prompt": "Find 2/7 of 42.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "12",
+      "accept": [
+       "12"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find 2 sevenths of 42.\""
+     },
+     {
+      "n": 9,
+      "id": "G5_NF_2_L09b",
+      "ccss": "5.NF.B.4",
+      "lesson": "G5_Fraction_of_an_amount_find_the_whole",
+      "week": "W18",
+      "prompt": "Find the whole number.",
+      "stem": "1/3 of a number is 14.The number is ___ .",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "42",
+      "accept": [
+       "42"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the whole number.\" Read: \"1 third of a number is 14. The number is blank.\""
+     },
+     {
+      "n": 10,
+      "id": "G5_NF_2_L10b",
+      "ccss": "5.NF.B.7.b",
+      "lesson": "G5_Divide_whole_by_unit_fraction",
+      "week": "W18",
+      "prompt": "Divide.",
+      "stem": "2 ÷ 1/5 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "10",
+      "accept": [
+       "10"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Divide.\" Read: \"2 divided by 1 fifth equals blank\""
+     }
+    ]
+   }
+  }
+ }
+}

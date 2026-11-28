@@ -1,0 +1,1811 @@
+{
+ "unit": "G5.OA.2",
+ "name": "Algebra",
+ "grade": "G5",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "essential": {
+   "name": "Essential pacing",
+   "test_week": "W13",
+   "lessons": [
+    "G5_Evaluate_expressions_with_brackets",
+    "G5_Write_and_interpret_numerical_expressions",
+    "G5_1_step_function_machines",
+    "G5_Generate_two_sequences",
+    "G5_Form_ordered_pairs"
+   ],
+   "pre": {
+    "paper": "essential-pre.pdf",
+    "key": "essential-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_OA_2_L01a",
+      "ccss": "5.OA.A.1",
+      "lesson": "G5_Evaluate_expressions_with_brackets",
+      "week": "W11",
+      "prompt": "Work it out. Start inside the parentheses.",
+      "stem": "3 × (6 + 2) = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "24",
+      "accept": [
+       "24"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Work it out. Start inside the parentheses.\" Read: \"3 times (6 plus 2) equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G5_OA_2_L01c",
+      "ccss": "5.OA.A.1",
+      "lesson": "G5_Evaluate_expressions_with_brackets",
+      "week": "W11",
+      "prompt": "Work it out from the inside out.",
+      "stem": "[2 + (8 − 3)] × 4 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "28",
+      "accept": [
+       "28"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Work it out from the inside out.\" Read: \"[2 plus (8 minus 3)] times 4 equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G5_OA_2_L02a",
+      "ccss": "5.OA.A.2",
+      "lesson": "G5_Write_and_interpret_numerical_expressions",
+      "week": "W11",
+      "prompt": "Circle the expression: add 3 and 7, then multiply by 2.",
+      "stem": "",
+      "choices": [
+       "2 × (3 + 7)",
+       "2 × 3 + 7"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle 2 × (3 + 7)",
+      "accept": [
+       "2 × (3 + 7)"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the expression: add 3 and 7, then multiply by 2.\" Read the choices: \"2 times (3 plus 7)\"; \"2 times 3 plus 7\"."
+     },
+     {
+      "n": 4,
+      "id": "G5_OA_2_L02c",
+      "ccss": "5.OA.A.2",
+      "lesson": "G5_Write_and_interpret_numerical_expressions",
+      "week": "W11",
+      "prompt": "Circle the words for 4 × (6 + 1).",
+      "stem": "",
+      "choices": [
+       "add 6 and 1, then multiply by 4",
+       "multiply 4 by 6, then add 1"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle add 6 and 1, then multiply by 4",
+      "accept": [
+       "add 6 and 1, then multiply by 4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the words for 4 times (6 plus 1).\" Read the choices: \"add 6 and 1, then multiply by 4\"; \"multiply 4 by 6, then add 1\"."
+     },
+     {
+      "n": 5,
+      "id": "G5_OA_2_L03a",
+      "ccss": "5.OA.A.2",
+      "lesson": "G5_1_step_function_machines",
+      "week": "W12",
+      "prompt": "Find the output.",
+      "stem": "36 → [× 3] → ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "108",
+      "accept": [
+       "108"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the output.\" Read: \"36 → [ times 3] → blank\""
+     },
+     {
+      "n": 6,
+      "id": "G5_OA_2_L03c",
+      "ccss": "5.OA.A.2",
+      "lesson": "G5_1_step_function_machines",
+      "week": "W12",
+      "prompt": "Find the output.",
+      "stem": "57 → [+ 18] → ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "75",
+      "accept": [
+       "75"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the output.\" Read: \"57 → [ plus 18] → blank\""
+     },
+     {
+      "n": 7,
+      "id": "G5_OA_2_L05a",
+      "ccss": "5.OA.B.3",
+      "lesson": "G5_Generate_two_sequences",
+      "week": "W13",
+      "prompt": "Start at 0. Add 3 each time.",
+      "stem": "0, 3, 6, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "9, 12",
+      "accept": [
+       "9, 12",
+       "9 12"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "9",
+        "kind": "number",
+        "accept": [
+         "9"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "12",
+        "kind": "number",
+        "accept": [
+         "12"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Start at 0. Add 3 each time.\" Read: \"0, 3, 6, blank, blank\""
+     },
+     {
+      "n": 8,
+      "id": "G5_OA_2_L05c",
+      "ccss": "5.OA.B.3",
+      "lesson": "G5_Generate_two_sequences",
+      "week": "W13",
+      "prompt": "Fill in.",
+      "stem": "A (add 2): 0, 2, 4, 6B (add 6): 0, 6, 12, 18Each B term is ___ times the A term.",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "3",
+      "accept": [
+       "3"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"A (add 2): 0, 2, 4, 6 B (add 6): 0, 6, 12, 18 Each B term is blank times the A term.\""
+     },
+     {
+      "n": 9,
+      "id": "G5_OA_2_L06a",
+      "ccss": "5.OA.B.3",
+      "lesson": "G5_Form_ordered_pairs",
+      "week": "W13",
+      "prompt": "Write the ordered pair from the last column.",
+      "stem": "( ___ , ___ )",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "2, 8",
+      "accept": [
+       "2, 8",
+       "2 8",
+       "(2, 8)",
+       "(2,8)"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "2",
+        "kind": "number",
+        "accept": [
+         "2"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "8",
+        "kind": "number",
+        "accept": [
+         "8"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the ordered pair from the last column.\" Point to the picture. Read: \"(blank, blank)\""
+     },
+     {
+      "n": 10,
+      "id": "G5_OA_2_L06c",
+      "ccss": "5.OA.B.3",
+      "lesson": "G5_Form_ordered_pairs",
+      "week": "W13",
+      "prompt": "Write the missing term.",
+      "stem": "(0, 0), (1, 3), (2, 6), (3, ___ )",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "9",
+      "accept": [
+       "9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the missing term.\" Read: \"(0, 0), (1, 3), (2, 6), (3, blank)\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "essential-post.pdf",
+    "key": "essential-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_OA_2_L01b",
+      "ccss": "5.OA.A.1",
+      "lesson": "G5_Evaluate_expressions_with_brackets",
+      "week": "W11",
+      "prompt": "Work it out. Start inside the parentheses.",
+      "stem": "5 × (7 − 3) = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "20",
+      "accept": [
+       "20"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Work it out. Start inside the parentheses.\" Read: \"5 times (7 minus 3) equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G5_OA_2_L01d",
+      "ccss": "5.OA.A.1",
+      "lesson": "G5_Evaluate_expressions_with_brackets",
+      "week": "W11",
+      "prompt": "Work it out from the inside out.",
+      "stem": "[10 − (2 + 3)] × 6 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "30",
+      "accept": [
+       "30"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Work it out from the inside out.\" Read: \"[10 minus (2 plus 3)] times 6 equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G5_OA_2_L02b",
+      "ccss": "5.OA.A.2",
+      "lesson": "G5_Write_and_interpret_numerical_expressions",
+      "week": "W11",
+      "prompt": "Circle the expression: subtract 4 from 10, then multiply by 5.",
+      "stem": "",
+      "choices": [
+       "5 × 10 − 4",
+       "5 × (10 − 4)"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle 5 × (10 − 4)",
+      "accept": [
+       "5 × (10 − 4)"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the expression: subtract 4 from 10, then multiply by 5.\" Read the choices: \"5 times 10 minus 4\"; \"5 times (10 minus 4)\"."
+     },
+     {
+      "n": 4,
+      "id": "G5_OA_2_L02d",
+      "ccss": "5.OA.A.2",
+      "lesson": "G5_Write_and_interpret_numerical_expressions",
+      "week": "W11",
+      "prompt": "Circle the words for (9 − 2) × 3.",
+      "stem": "",
+      "choices": [
+       "multiply 2 by 3, then subtract from 9",
+       "subtract 2 from 9, then multiply by 3"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle subtract 2 from 9, then multiply by 3",
+      "accept": [
+       "subtract 2 from 9, then multiply by 3"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the words for (9 minus 2) times 3.\" Read the choices: \"multiply 2 by 3, then subtract from 9\"; \"subtract 2 from 9, then multiply by 3\"."
+     },
+     {
+      "n": 5,
+      "id": "G5_OA_2_L03b",
+      "ccss": "5.OA.A.2",
+      "lesson": "G5_1_step_function_machines",
+      "week": "W12",
+      "prompt": "Find the output.",
+      "stem": "84 → [÷ 4] → ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "21",
+      "accept": [
+       "21"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the output.\" Read: \"84 → [ divided by 4] → blank\""
+     },
+     {
+      "n": 6,
+      "id": "G5_OA_2_L03d",
+      "ccss": "5.OA.A.2",
+      "lesson": "G5_1_step_function_machines",
+      "week": "W12",
+      "prompt": "Find the output.",
+      "stem": "92 → [− 27] → ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "65",
+      "accept": [
+       "65"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the output.\" Read: \"92 → [ minus 27] → blank\""
+     },
+     {
+      "n": 7,
+      "id": "G5_OA_2_L05b",
+      "ccss": "5.OA.B.3",
+      "lesson": "G5_Generate_two_sequences",
+      "week": "W13",
+      "prompt": "Start at 0. Add 6 each time.",
+      "stem": "0, 6, 12, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "18, 24",
+      "accept": [
+       "18, 24",
+       "18 24"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "18",
+        "kind": "number",
+        "accept": [
+         "18"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "24",
+        "kind": "number",
+        "accept": [
+         "24"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Start at 0. Add 6 each time.\" Read: \"0, 6, 12, blank, blank\""
+     },
+     {
+      "n": 8,
+      "id": "G5_OA_2_L05d",
+      "ccss": "5.OA.B.3",
+      "lesson": "G5_Generate_two_sequences",
+      "week": "W13",
+      "prompt": "Fill in.",
+      "stem": "A (add 5): 0, 5, 10, 15B (add 10): 0, 10, 20, 30Each B term is ___ times the A term.",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "2",
+      "accept": [
+       "2"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"A (add 5): 0, 5, 10, 15 B (add 10): 0, 10, 20, 30 Each B term is blank times the A term.\""
+     },
+     {
+      "n": 9,
+      "id": "G5_OA_2_L06b",
+      "ccss": "5.OA.B.3",
+      "lesson": "G5_Form_ordered_pairs",
+      "week": "W13",
+      "prompt": "Write the ordered pair from the last column.",
+      "stem": "( ___ , ___ )",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "2, 10",
+      "accept": [
+       "2, 10",
+       "2 10",
+       "(2, 10)",
+       "(2,10)"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "2",
+        "kind": "number",
+        "accept": [
+         "2"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "10",
+        "kind": "number",
+        "accept": [
+         "10"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the ordered pair from the last column.\" Point to the picture. Read: \"(blank, blank)\""
+     },
+     {
+      "n": 10,
+      "id": "G5_OA_2_L06d",
+      "ccss": "5.OA.B.3",
+      "lesson": "G5_Form_ordered_pairs",
+      "week": "W13",
+      "prompt": "Write the missing term.",
+      "stem": "(0, 0), (1, 4), (2, 8), (3, ___ )",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "12",
+      "accept": [
+       "12"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the missing term.\" Read: \"(0, 0), (1, 4), (2, 8), (3, blank)\""
+     }
+    ]
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "test_week": "W13",
+   "lessons": [
+    "G5_Evaluate_expressions_with_brackets",
+    "G5_Write_and_interpret_numerical_expressions",
+    "G5_1_step_function_machines",
+    "G5_Generate_two_sequences",
+    "G5_Form_ordered_pairs"
+   ],
+   "pre": {
+    "paper": "priority-pre.pdf",
+    "key": "priority-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_OA_2_L01a",
+      "ccss": "5.OA.A.1",
+      "lesson": "G5_Evaluate_expressions_with_brackets",
+      "week": "W11",
+      "prompt": "Work it out. Start inside the parentheses.",
+      "stem": "3 × (6 + 2) = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "24",
+      "accept": [
+       "24"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Work it out. Start inside the parentheses.\" Read: \"3 times (6 plus 2) equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G5_OA_2_L01c",
+      "ccss": "5.OA.A.1",
+      "lesson": "G5_Evaluate_expressions_with_brackets",
+      "week": "W11",
+      "prompt": "Work it out from the inside out.",
+      "stem": "[2 + (8 − 3)] × 4 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "28",
+      "accept": [
+       "28"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Work it out from the inside out.\" Read: \"[2 plus (8 minus 3)] times 4 equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G5_OA_2_L02a",
+      "ccss": "5.OA.A.2",
+      "lesson": "G5_Write_and_interpret_numerical_expressions",
+      "week": "W11",
+      "prompt": "Circle the expression: add 3 and 7, then multiply by 2.",
+      "stem": "",
+      "choices": [
+       "2 × (3 + 7)",
+       "2 × 3 + 7"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle 2 × (3 + 7)",
+      "accept": [
+       "2 × (3 + 7)"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the expression: add 3 and 7, then multiply by 2.\" Read the choices: \"2 times (3 plus 7)\"; \"2 times 3 plus 7\"."
+     },
+     {
+      "n": 4,
+      "id": "G5_OA_2_L02c",
+      "ccss": "5.OA.A.2",
+      "lesson": "G5_Write_and_interpret_numerical_expressions",
+      "week": "W11",
+      "prompt": "Circle the words for 4 × (6 + 1).",
+      "stem": "",
+      "choices": [
+       "add 6 and 1, then multiply by 4",
+       "multiply 4 by 6, then add 1"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle add 6 and 1, then multiply by 4",
+      "accept": [
+       "add 6 and 1, then multiply by 4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the words for 4 times (6 plus 1).\" Read the choices: \"add 6 and 1, then multiply by 4\"; \"multiply 4 by 6, then add 1\"."
+     },
+     {
+      "n": 5,
+      "id": "G5_OA_2_L03a",
+      "ccss": "5.OA.A.2",
+      "lesson": "G5_1_step_function_machines",
+      "week": "W12",
+      "prompt": "Find the output.",
+      "stem": "36 → [× 3] → ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "108",
+      "accept": [
+       "108"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the output.\" Read: \"36 → [ times 3] → blank\""
+     },
+     {
+      "n": 6,
+      "id": "G5_OA_2_L03c",
+      "ccss": "5.OA.A.2",
+      "lesson": "G5_1_step_function_machines",
+      "week": "W12",
+      "prompt": "Find the output.",
+      "stem": "57 → [+ 18] → ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "75",
+      "accept": [
+       "75"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the output.\" Read: \"57 → [ plus 18] → blank\""
+     },
+     {
+      "n": 7,
+      "id": "G5_OA_2_L05a",
+      "ccss": "5.OA.B.3",
+      "lesson": "G5_Generate_two_sequences",
+      "week": "W13",
+      "prompt": "Start at 0. Add 3 each time.",
+      "stem": "0, 3, 6, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "9, 12",
+      "accept": [
+       "9, 12",
+       "9 12"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "9",
+        "kind": "number",
+        "accept": [
+         "9"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "12",
+        "kind": "number",
+        "accept": [
+         "12"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Start at 0. Add 3 each time.\" Read: \"0, 3, 6, blank, blank\""
+     },
+     {
+      "n": 8,
+      "id": "G5_OA_2_L05c",
+      "ccss": "5.OA.B.3",
+      "lesson": "G5_Generate_two_sequences",
+      "week": "W13",
+      "prompt": "Fill in.",
+      "stem": "A (add 2): 0, 2, 4, 6B (add 6): 0, 6, 12, 18Each B term is ___ times the A term.",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "3",
+      "accept": [
+       "3"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"A (add 2): 0, 2, 4, 6 B (add 6): 0, 6, 12, 18 Each B term is blank times the A term.\""
+     },
+     {
+      "n": 9,
+      "id": "G5_OA_2_L06a",
+      "ccss": "5.OA.B.3",
+      "lesson": "G5_Form_ordered_pairs",
+      "week": "W13",
+      "prompt": "Write the ordered pair from the last column.",
+      "stem": "( ___ , ___ )",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "2, 8",
+      "accept": [
+       "2, 8",
+       "2 8",
+       "(2, 8)",
+       "(2,8)"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "2",
+        "kind": "number",
+        "accept": [
+         "2"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "8",
+        "kind": "number",
+        "accept": [
+         "8"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the ordered pair from the last column.\" Point to the picture. Read: \"(blank, blank)\""
+     },
+     {
+      "n": 10,
+      "id": "G5_OA_2_L06c",
+      "ccss": "5.OA.B.3",
+      "lesson": "G5_Form_ordered_pairs",
+      "week": "W13",
+      "prompt": "Write the missing term.",
+      "stem": "(0, 0), (1, 3), (2, 6), (3, ___ )",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "9",
+      "accept": [
+       "9"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the missing term.\" Read: \"(0, 0), (1, 3), (2, 6), (3, blank)\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "priority-post.pdf",
+    "key": "priority-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_OA_2_L01b",
+      "ccss": "5.OA.A.1",
+      "lesson": "G5_Evaluate_expressions_with_brackets",
+      "week": "W11",
+      "prompt": "Work it out. Start inside the parentheses.",
+      "stem": "5 × (7 − 3) = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "20",
+      "accept": [
+       "20"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Work it out. Start inside the parentheses.\" Read: \"5 times (7 minus 3) equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G5_OA_2_L01d",
+      "ccss": "5.OA.A.1",
+      "lesson": "G5_Evaluate_expressions_with_brackets",
+      "week": "W11",
+      "prompt": "Work it out from the inside out.",
+      "stem": "[10 − (2 + 3)] × 6 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "30",
+      "accept": [
+       "30"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Work it out from the inside out.\" Read: \"[10 minus (2 plus 3)] times 6 equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G5_OA_2_L02b",
+      "ccss": "5.OA.A.2",
+      "lesson": "G5_Write_and_interpret_numerical_expressions",
+      "week": "W11",
+      "prompt": "Circle the expression: subtract 4 from 10, then multiply by 5.",
+      "stem": "",
+      "choices": [
+       "5 × 10 − 4",
+       "5 × (10 − 4)"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle 5 × (10 − 4)",
+      "accept": [
+       "5 × (10 − 4)"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the expression: subtract 4 from 10, then multiply by 5.\" Read the choices: \"5 times 10 minus 4\"; \"5 times (10 minus 4)\"."
+     },
+     {
+      "n": 4,
+      "id": "G5_OA_2_L02d",
+      "ccss": "5.OA.A.2",
+      "lesson": "G5_Write_and_interpret_numerical_expressions",
+      "week": "W11",
+      "prompt": "Circle the words for (9 − 2) × 3.",
+      "stem": "",
+      "choices": [
+       "multiply 2 by 3, then subtract from 9",
+       "subtract 2 from 9, then multiply by 3"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle subtract 2 from 9, then multiply by 3",
+      "accept": [
+       "subtract 2 from 9, then multiply by 3"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the words for (9 minus 2) times 3.\" Read the choices: \"multiply 2 by 3, then subtract from 9\"; \"subtract 2 from 9, then multiply by 3\"."
+     },
+     {
+      "n": 5,
+      "id": "G5_OA_2_L03b",
+      "ccss": "5.OA.A.2",
+      "lesson": "G5_1_step_function_machines",
+      "week": "W12",
+      "prompt": "Find the output.",
+      "stem": "84 → [÷ 4] → ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "21",
+      "accept": [
+       "21"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the output.\" Read: \"84 → [ divided by 4] → blank\""
+     },
+     {
+      "n": 6,
+      "id": "G5_OA_2_L03d",
+      "ccss": "5.OA.A.2",
+      "lesson": "G5_1_step_function_machines",
+      "week": "W12",
+      "prompt": "Find the output.",
+      "stem": "92 → [− 27] → ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "65",
+      "accept": [
+       "65"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the output.\" Read: \"92 → [ minus 27] → blank\""
+     },
+     {
+      "n": 7,
+      "id": "G5_OA_2_L05b",
+      "ccss": "5.OA.B.3",
+      "lesson": "G5_Generate_two_sequences",
+      "week": "W13",
+      "prompt": "Start at 0. Add 6 each time.",
+      "stem": "0, 6, 12, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "18, 24",
+      "accept": [
+       "18, 24",
+       "18 24"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "18",
+        "kind": "number",
+        "accept": [
+         "18"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "24",
+        "kind": "number",
+        "accept": [
+         "24"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Start at 0. Add 6 each time.\" Read: \"0, 6, 12, blank, blank\""
+     },
+     {
+      "n": 8,
+      "id": "G5_OA_2_L05d",
+      "ccss": "5.OA.B.3",
+      "lesson": "G5_Generate_two_sequences",
+      "week": "W13",
+      "prompt": "Fill in.",
+      "stem": "A (add 5): 0, 5, 10, 15B (add 10): 0, 10, 20, 30Each B term is ___ times the A term.",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "2",
+      "accept": [
+       "2"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"A (add 5): 0, 5, 10, 15 B (add 10): 0, 10, 20, 30 Each B term is blank times the A term.\""
+     },
+     {
+      "n": 9,
+      "id": "G5_OA_2_L06b",
+      "ccss": "5.OA.B.3",
+      "lesson": "G5_Form_ordered_pairs",
+      "week": "W13",
+      "prompt": "Write the ordered pair from the last column.",
+      "stem": "( ___ , ___ )",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "2, 10",
+      "accept": [
+       "2, 10",
+       "2 10",
+       "(2, 10)",
+       "(2,10)"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "2",
+        "kind": "number",
+        "accept": [
+         "2"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "10",
+        "kind": "number",
+        "accept": [
+         "10"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the ordered pair from the last column.\" Point to the picture. Read: \"(blank, blank)\""
+     },
+     {
+      "n": 10,
+      "id": "G5_OA_2_L06d",
+      "ccss": "5.OA.B.3",
+      "lesson": "G5_Form_ordered_pairs",
+      "week": "W13",
+      "prompt": "Write the missing term.",
+      "stem": "(0, 0), (1, 4), (2, 8), (3, ___ )",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "12",
+      "accept": [
+       "12"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the missing term.\" Read: \"(0, 0), (1, 4), (2, 8), (3, blank)\""
+     }
+    ]
+   }
+  },
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W13",
+   "lessons": [
+    "G5_Evaluate_expressions_with_brackets",
+    "G5_Write_and_interpret_numerical_expressions",
+    "G5_1_step_function_machines",
+    "G5_2_step_function_machines",
+    "G5_Generate_two_sequences",
+    "G5_Form_ordered_pairs"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_OA_2_L01a",
+      "ccss": "5.OA.A.1",
+      "lesson": "G5_Evaluate_expressions_with_brackets",
+      "week": "W11",
+      "prompt": "Work it out. Start inside the parentheses.",
+      "stem": "3 × (6 + 2) = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "24",
+      "accept": [
+       "24"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Work it out. Start inside the parentheses.\" Read: \"3 times (6 plus 2) equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G5_OA_2_L02a",
+      "ccss": "5.OA.A.2",
+      "lesson": "G5_Write_and_interpret_numerical_expressions",
+      "week": "W11",
+      "prompt": "Circle the expression: add 3 and 7, then multiply by 2.",
+      "stem": "",
+      "choices": [
+       "2 × (3 + 7)",
+       "2 × 3 + 7"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle 2 × (3 + 7)",
+      "accept": [
+       "2 × (3 + 7)"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the expression: add 3 and 7, then multiply by 2.\" Read the choices: \"2 times (3 plus 7)\"; \"2 times 3 plus 7\"."
+     },
+     {
+      "n": 3,
+      "id": "G5_OA_2_L03a",
+      "ccss": "5.OA.A.2",
+      "lesson": "G5_1_step_function_machines",
+      "week": "W12",
+      "prompt": "Find the output.",
+      "stem": "36 → [× 3] → ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "108",
+      "accept": [
+       "108"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the output.\" Read: \"36 → [ times 3] → blank\""
+     },
+     {
+      "n": 4,
+      "id": "G5_OA_2_L04a",
+      "ccss": "5.OA.A.2",
+      "lesson": "G5_2_step_function_machines",
+      "week": "W12",
+      "prompt": "Find the output.",
+      "stem": "7 → [× 4] → [+ 5] → ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "33",
+      "accept": [
+       "33"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the output.\" Read: \"7 → [ times 4] → [ plus 5] → blank\""
+     },
+     {
+      "n": 5,
+      "id": "G5_OA_2_L05a",
+      "ccss": "5.OA.B.3",
+      "lesson": "G5_Generate_two_sequences",
+      "week": "W13",
+      "prompt": "Start at 0. Add 3 each time.",
+      "stem": "0, 3, 6, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "9, 12",
+      "accept": [
+       "9, 12",
+       "9 12"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "9",
+        "kind": "number",
+        "accept": [
+         "9"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "12",
+        "kind": "number",
+        "accept": [
+         "12"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Start at 0. Add 3 each time.\" Read: \"0, 3, 6, blank, blank\""
+     },
+     {
+      "n": 6,
+      "id": "G5_OA_2_L06a",
+      "ccss": "5.OA.B.3",
+      "lesson": "G5_Form_ordered_pairs",
+      "week": "W13",
+      "prompt": "Write the ordered pair from the last column.",
+      "stem": "( ___ , ___ )",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "2, 8",
+      "accept": [
+       "2, 8",
+       "2 8",
+       "(2, 8)",
+       "(2,8)"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "2",
+        "kind": "number",
+        "accept": [
+         "2"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "8",
+        "kind": "number",
+        "accept": [
+         "8"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the ordered pair from the last column.\" Point to the picture. Read: \"(blank, blank)\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G5_OA_2_L01b",
+      "ccss": "5.OA.A.1",
+      "lesson": "G5_Evaluate_expressions_with_brackets",
+      "week": "W11",
+      "prompt": "Work it out. Start inside the parentheses.",
+      "stem": "5 × (7 − 3) = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "20",
+      "accept": [
+       "20"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Work it out. Start inside the parentheses.\" Read: \"5 times (7 minus 3) equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G5_OA_2_L02b",
+      "ccss": "5.OA.A.2",
+      "lesson": "G5_Write_and_interpret_numerical_expressions",
+      "week": "W11",
+      "prompt": "Circle the expression: subtract 4 from 10, then multiply by 5.",
+      "stem": "",
+      "choices": [
+       "5 × 10 − 4",
+       "5 × (10 − 4)"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle 5 × (10 − 4)",
+      "accept": [
+       "5 × (10 − 4)"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the expression: subtract 4 from 10, then multiply by 5.\" Read the choices: \"5 times 10 minus 4\"; \"5 times (10 minus 4)\"."
+     },
+     {
+      "n": 3,
+      "id": "G5_OA_2_L03b",
+      "ccss": "5.OA.A.2",
+      "lesson": "G5_1_step_function_machines",
+      "week": "W12",
+      "prompt": "Find the output.",
+      "stem": "84 → [÷ 4] → ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "21",
+      "accept": [
+       "21"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the output.\" Read: \"84 → [ divided by 4] → blank\""
+     },
+     {
+      "n": 4,
+      "id": "G5_OA_2_L04b",
+      "ccss": "5.OA.A.2",
+      "lesson": "G5_2_step_function_machines",
+      "week": "W12",
+      "prompt": "Find the output.",
+      "stem": "40 → [÷ 5] → [− 3] → ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "5",
+      "accept": [
+       "5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the output.\" Read: \"40 → [ divided by 5] → [ minus 3] → blank\""
+     },
+     {
+      "n": 5,
+      "id": "G5_OA_2_L05b",
+      "ccss": "5.OA.B.3",
+      "lesson": "G5_Generate_two_sequences",
+      "week": "W13",
+      "prompt": "Start at 0. Add 6 each time.",
+      "stem": "0, 6, 12, ___ , ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "18, 24",
+      "accept": [
+       "18, 24",
+       "18 24"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "18",
+        "kind": "number",
+        "accept": [
+         "18"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "24",
+        "kind": "number",
+        "accept": [
+         "24"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Start at 0. Add 6 each time.\" Read: \"0, 6, 12, blank, blank\""
+     },
+     {
+      "n": 6,
+      "id": "G5_OA_2_L06b",
+      "ccss": "5.OA.B.3",
+      "lesson": "G5_Form_ordered_pairs",
+      "week": "W13",
+      "prompt": "Write the ordered pair from the last column.",
+      "stem": "( ___ , ___ )",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "2, 10",
+      "accept": [
+       "2, 10",
+       "2 10",
+       "(2, 10)",
+       "(2,10)"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "2",
+        "kind": "number",
+        "accept": [
+         "2"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "10",
+        "kind": "number",
+        "accept": [
+         "10"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Write the ordered pair from the last column.\" Point to the picture. Read: \"(blank, blank)\""
+     }
+    ]
+   }
+  }
+ }
+}
