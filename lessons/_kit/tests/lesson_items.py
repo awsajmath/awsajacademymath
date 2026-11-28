@@ -706,6 +706,16 @@ class Plan:
             if v <= 10 and n > 10: return False
             if self.gn <= 1 and v <= 20 and n > 20: return False
             if self.gn == 1 and v <= 120 and n > 120: return False       # Grade 1 counts to 120 (1.NBT.A.1)
+        ints = [v for v in self.order if v >= 10 and v.denominator == 1 and v in self.content or (v >= 10 and v.denominator == 1 and v in self.present_fixed)]
+        for i, x in enumerate(ints):                    # every column keeps its exchange: digit order and digit sums >= 10
+            for y in ints[i + 1:]:
+                if x not in self.content and y not in self.content: continue
+                nx, ny = int(m.get(x, x)), int(m.get(y, y))
+                ox, oy = int(x), int(y)
+                for k in range(max(len(str(ox)), len(str(oy)))):
+                    a0, b0 = ox // 10 ** k % 10, oy // 10 ** k % 10
+                    a1, b1 = nx // 10 ** k % 10, ny // 10 ** k % 10
+                    if (a0 > b0) != (a1 > b1) or (a0 == b0) != (a1 == b1) or (a0 + b0 >= 10) != (a1 + b1 >= 10): return False
         smalls = [v for v in self.order if 1 < v < 10 and v.denominator == 1]
         bigs = [v for v in self.order if v >= 10 and v.denominator == 1]
         for y in smalls:
