@@ -181,16 +181,20 @@
         "2.MD.A.1"
        ],
        "prompt": "How long is the line?",
-       "kind": "measure",
+       "form_prompt": "How long is the line? ___ cm",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "9 cm",
-       "answer_full": "9 cm",
+       "answer": "5",
        "accept": [
-        "9 cm",
-        "9"
+        "5"
        ],
+       "paper_answer": "5 cm",
+       "answer_full": "5 cm",
        "points": 1,
+       "help": "Say: \"How long is the line?\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How long is the line?\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-pre-1.png",
        "source_lesson": {
@@ -203,7 +207,7 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "7": "9"
+        "7": "5"
        }
       },
       {
@@ -213,15 +217,20 @@
         "2.G.A.1"
        ],
        "prompt": "Name the shape. How do you know?",
+       "form_prompt": "Name the shape. How do you know? It is a (a) ___ . It has (b) ___ straight sides. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "hexagon, 6",
-       "answer_full": "hexagon, 6",
        "accept": [
         "hexagon, 6"
        ],
+       "paper_answer": "hexagon, 6",
+       "answer_full": "hexagon, 6",
        "points": 1,
+       "help": "Say: \"Name the shape. How do you know?\" Point to the picture. Read the answer line: \"It is a blank . It has blank straight sides.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Name the shape. How do you know?\" Point to the picture. Read the answer line: \"It is a blank . It has blank straight sides.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-pre-2.png",
        "source_lesson": {
@@ -242,15 +251,21 @@
         "2.G.A.1"
        ],
        "prompt": "Count the faces, edges and vertices.",
+       "form_prompt": "Count the faces, edges and vertices. (a) ___ faces (b) ___ edges (c) ___ vertices Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6 faces, 12 edges, 8 vertices",
-       "answer_full": "6 faces, 12 edges, 8 vertices",
+       "answer": "6; , 12; , 8",
        "accept": [
-        "6 faces, 12 edges, 8 vertices"
+        "6; , 12; , 8",
+        "6, , 12, , 8"
        ],
+       "paper_answer": "6 faces, 12 edges, 8 vertices",
+       "answer_full": "6 faces, 12 edges, 8 vertices",
        "points": 1,
+       "help": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-pre-3.png",
        "source_lesson": {
@@ -271,6 +286,8 @@
         "2.G.A.1"
        ],
        "prompt": "The minute hand turns from 12 to 9. Circle the turn.",
+       "form_prompt": "The minute hand turns from 12 to 9. Circle the turn.",
+       "form": "as on paper",
        "kind": "choice",
        "choices": [
         "a) quarter turn clockwise",
@@ -278,14 +295,17 @@
         "c) three-quarter turn clockwise"
        ],
        "answer": "c) three-quarter turn clockwise",
-       "answer_full": "c) three-quarter turn clockwise",
        "accept": [
         "c) three-quarter turn clockwise",
         "c",
         "three-quarter turn clockwise"
        ],
+       "paper_answer": "c) three-quarter turn clockwise",
+       "answer_full": "c) three-quarter turn clockwise",
        "points": 1,
+       "help": "Say: \"The minute hand turns from 12 to 9. Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) half turn clockwise\", \"c) three-quarter turn clockwise\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The minute hand turns from 12 to 9. Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) half turn clockwise\", \"c) three-quarter turn clockwise\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-pre-4.png",
        "source_lesson": {
@@ -306,16 +326,21 @@
         "2.G.A.1"
        ],
        "prompt": "How many straws and clay balls make a square-based pyramid?",
+       "form_prompt": "How many straws and clay balls make a square-based pyramid? (a) ___ straws (b) ___ clay balls Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "8 straws; 5 clay balls",
-       "answer_full": "8 straws; 5 clay balls",
+       "answer": "8; ; 5",
        "accept": [
-        "8 straws; 5 clay balls",
-        "8 straws, 5 clay balls"
+        "8; ; 5",
+        "8, , 5"
        ],
+       "paper_answer": "8 straws; 5 clay balls",
+       "answer_full": "8 straws; 5 clay balls",
        "points": 1,
+       "help": "Say: \"How many straws and clay balls make a square-based pyramid?\" Point to the picture. Read the answer line: \"blank straws blank clay balls\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many straws and clay balls make a square-based pyramid?\" Point to the picture. Read the answer line: \"blank straws blank clay balls\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-pre-5.png",
        "source_lesson": {
@@ -336,16 +361,21 @@
         "2.G.A.1"
        ],
        "prompt": "Is this a right angle? How do you know?",
+       "form_prompt": "Is this a right angle? How do you know?",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "Yes",
-       "answer_full": "Yes. The checker fits. It is a quarter turn.",
        "accept": [
         "Yes",
         "yes"
        ],
+       "paper_answer": "Yes",
+       "answer_full": "Yes. The checker fits. It is a quarter turn.",
        "points": 1,
+       "help": "Say: \"Is this a right angle? How do you know?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Is this a right angle? How do you know?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-pre-6.png",
        "source_lesson": {
@@ -366,16 +396,20 @@
         "2.G.A.1"
        ],
        "prompt": "Draw a square. Each side is 3 squares long.",
-       "kind": "text",
+       "form_prompt": "Draw a square. Each side is 3 squares long. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "A 3 by 3 square",
-       "answer_full": "A 3 by 3 square.",
+       "answer": "1",
        "accept": [
-        "A 3 by 3 square",
-        "a 3 by 3 square"
+        "1"
        ],
+       "paper_answer": "A 3 by 3 square",
+       "answer_full": "A 3 by 3 square.",
        "points": 1,
+       "help": "Say: \"Draw a square. Each side is 3 squares long.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw a square. Each side is 3 squares long.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-pre-7.png",
        "source_lesson": {
@@ -407,16 +441,20 @@
         "2.MD.A.1"
        ],
        "prompt": "How long is the line?",
-       "kind": "measure",
+       "form_prompt": "How long is the line? ___ cm",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "8 cm",
-       "answer_full": "8 cm",
+       "answer": "8",
        "accept": [
-        "8 cm",
         "8"
        ],
+       "paper_answer": "8 cm",
+       "answer_full": "8 cm",
        "points": 1,
+       "help": "Say: \"How long is the line?\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How long is the line?\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-post-1.png",
        "source_lesson": {
@@ -439,16 +477,21 @@
         "2.G.A.1"
        ],
        "prompt": "Is this shape a triangle? Circle.",
+       "form_prompt": "Is this shape a triangle? Circle.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "Yes",
-       "answer_full": "Yes. Straight.",
        "accept": [
         "Yes",
         "yes"
        ],
+       "paper_answer": "Yes",
+       "answer_full": "Yes. Straight.",
        "points": 1,
+       "help": "Say: \"Is this shape a triangle? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Is this shape a triangle? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-post-2.png",
        "source_lesson": {
@@ -469,15 +512,20 @@
         "2.G.A.1"
        ],
        "prompt": "Write the name of the shape.",
+       "form_prompt": "Write the name of the shape. It is a ___ .",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "cone",
-       "answer_full": "cone",
        "accept": [
         "cone"
        ],
+       "paper_answer": "cone",
+       "answer_full": "cone",
        "points": 1,
+       "help": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-post-3.png",
        "source_lesson": {
@@ -498,6 +546,8 @@
         "2.G.A.1"
        ],
        "prompt": "Circle the turn.",
+       "form_prompt": "Circle the turn.",
+       "form": "as on paper",
        "kind": "choice",
        "choices": [
         "a) quarter turn clockwise",
@@ -505,14 +555,17 @@
         "c) half turn clockwise"
        ],
        "answer": "a) quarter turn clockwise",
-       "answer_full": "a) quarter turn clockwise",
        "accept": [
         "a) quarter turn clockwise",
         "a",
         "quarter turn clockwise"
        ],
+       "paper_answer": "a) quarter turn clockwise",
+       "answer_full": "a) quarter turn clockwise",
        "points": 1,
+       "help": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) quarter turn counterclockwise\", \"c) half turn clockwise\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) quarter turn counterclockwise\", \"c) half turn clockwise\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-post-4.png",
        "source_lesson": {
@@ -533,16 +586,21 @@
         "2.G.A.1"
        ],
        "prompt": "Count the straws and the clay balls.",
+       "form_prompt": "Count the straws and the clay balls. (a) ___ straws (b) ___ clay balls Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6 straws; 4 clay balls",
-       "answer_full": "6 straws; 4 clay balls",
+       "answer": "6; ; 4",
        "accept": [
-        "6 straws; 4 clay balls",
-        "6 straws, 4 clay balls"
+        "6; ; 4",
+        "6, , 4"
        ],
+       "paper_answer": "6 straws; 4 clay balls",
+       "answer_full": "6 straws; 4 clay balls",
        "points": 1,
+       "help": "Say: \"Count the straws and the clay balls.\" Point to the picture. Read the answer line: \"blank straws blank clay balls\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the straws and the clay balls.\" Point to the picture. Read the answer line: \"blank straws blank clay balls\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-post-5.png",
        "source_lesson": {
@@ -563,16 +621,21 @@
         "2.G.A.1"
        ],
        "prompt": "Is this a right angle?",
+       "form_prompt": "Is this a right angle?",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "Yes",
-       "answer_full": "Yes",
        "accept": [
         "Yes",
         "yes"
        ],
+       "paper_answer": "Yes",
+       "answer_full": "Yes",
        "points": 1,
+       "help": "Say: \"Is this a right angle?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Is this a right angle?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-post-6.png",
        "source_lesson": {
@@ -593,16 +656,20 @@
         "2.G.A.1"
        ],
        "prompt": "Draw a square. Each side is 4 squares long.",
-       "kind": "text",
+       "form_prompt": "Draw a square. Each side is 4 squares long. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "A 4 by 4 square",
-       "answer_full": "A 4 by 4 square.",
+       "answer": "1",
        "accept": [
-        "A 4 by 4 square",
-        "a 4 by 4 square"
+        "1"
        ],
+       "paper_answer": "A 4 by 4 square",
+       "answer_full": "A 4 by 4 square.",
        "points": 1,
+       "help": "Say: \"Draw a square. Each side is 4 squares long.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw a square. Each side is 4 squares long.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-post-7.png",
        "source_lesson": {
@@ -745,15 +812,20 @@
         "2.G.A.1"
        ],
        "prompt": "Name the shape. How do you know?",
+       "form_prompt": "Name the shape. How do you know? It is a (a) ___ . It has (b) ___ straight sides. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "hexagon, 6",
-       "answer_full": "hexagon, 6",
        "accept": [
         "hexagon, 6"
        ],
+       "paper_answer": "hexagon, 6",
+       "answer_full": "hexagon, 6",
        "points": 1,
+       "help": "Say: \"Name the shape. How do you know?\" Point to the picture. Read the answer line: \"It is a blank . It has blank straight sides.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Name the shape. How do you know?\" Point to the picture. Read the answer line: \"It is a blank . It has blank straight sides.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-pre-1.png",
        "source_lesson": {
@@ -774,15 +846,21 @@
         "2.G.A.1"
        ],
        "prompt": "Count the faces, edges and vertices.",
+       "form_prompt": "Count the faces, edges and vertices. (a) ___ faces (b) ___ edges (c) ___ vertices Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6 faces, 12 edges, 8 vertices",
-       "answer_full": "6 faces, 12 edges, 8 vertices",
+       "answer": "6; , 12; , 8",
        "accept": [
-        "6 faces, 12 edges, 8 vertices"
+        "6; , 12; , 8",
+        "6, , 12, , 8"
        ],
+       "paper_answer": "6 faces, 12 edges, 8 vertices",
+       "answer_full": "6 faces, 12 edges, 8 vertices",
        "points": 1,
+       "help": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-pre-2.png",
        "source_lesson": {
@@ -803,6 +881,8 @@
         "2.G.A.1"
        ],
        "prompt": "The minute hand turns from 12 to 9. Circle the turn.",
+       "form_prompt": "The minute hand turns from 12 to 9. Circle the turn.",
+       "form": "as on paper",
        "kind": "choice",
        "choices": [
         "a) quarter turn clockwise",
@@ -810,14 +890,17 @@
         "c) three-quarter turn clockwise"
        ],
        "answer": "c) three-quarter turn clockwise",
-       "answer_full": "c) three-quarter turn clockwise",
        "accept": [
         "c) three-quarter turn clockwise",
         "c",
         "three-quarter turn clockwise"
        ],
+       "paper_answer": "c) three-quarter turn clockwise",
+       "answer_full": "c) three-quarter turn clockwise",
        "points": 1,
+       "help": "Say: \"The minute hand turns from 12 to 9. Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) half turn clockwise\", \"c) three-quarter turn clockwise\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The minute hand turns from 12 to 9. Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) half turn clockwise\", \"c) three-quarter turn clockwise\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-pre-3.png",
        "source_lesson": {
@@ -838,16 +921,21 @@
         "2.G.A.1"
        ],
        "prompt": "Is this a right angle? How do you know?",
+       "form_prompt": "Is this a right angle? How do you know?",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "Yes",
-       "answer_full": "Yes. The checker fits. It is a quarter turn.",
        "accept": [
         "Yes",
         "yes"
        ],
+       "paper_answer": "Yes",
+       "answer_full": "Yes. The checker fits. It is a quarter turn.",
        "points": 1,
+       "help": "Say: \"Is this a right angle? How do you know?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Is this a right angle? How do you know?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-pre-4.png",
        "source_lesson": {
@@ -868,16 +956,20 @@
         "2.G.A.1"
        ],
        "prompt": "Draw a square. Each side is 3 squares long.",
-       "kind": "text",
+       "form_prompt": "Draw a square. Each side is 3 squares long. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "A 3 by 3 square",
-       "answer_full": "A 3 by 3 square.",
+       "answer": "1",
        "accept": [
-        "A 3 by 3 square",
-        "a 3 by 3 square"
+        "1"
        ],
+       "paper_answer": "A 3 by 3 square",
+       "answer_full": "A 3 by 3 square.",
        "points": 1,
+       "help": "Say: \"Draw a square. Each side is 3 squares long.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw a square. Each side is 3 squares long.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-pre-5.png",
        "source_lesson": {
@@ -909,16 +1001,21 @@
         "2.G.A.1"
        ],
        "prompt": "Is this shape a triangle? Circle.",
+       "form_prompt": "Is this shape a triangle? Circle.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "Yes",
-       "answer_full": "Yes. Straight.",
        "accept": [
         "Yes",
         "yes"
        ],
+       "paper_answer": "Yes",
+       "answer_full": "Yes. Straight.",
        "points": 1,
+       "help": "Say: \"Is this shape a triangle? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Is this shape a triangle? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-post-1.png",
        "source_lesson": {
@@ -939,15 +1036,20 @@
         "2.G.A.1"
        ],
        "prompt": "Write the name of the shape.",
+       "form_prompt": "Write the name of the shape. It is a ___ .",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "cone",
-       "answer_full": "cone",
        "accept": [
         "cone"
        ],
+       "paper_answer": "cone",
+       "answer_full": "cone",
        "points": 1,
+       "help": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-post-2.png",
        "source_lesson": {
@@ -968,6 +1070,8 @@
         "2.G.A.1"
        ],
        "prompt": "Circle the turn.",
+       "form_prompt": "Circle the turn.",
+       "form": "as on paper",
        "kind": "choice",
        "choices": [
         "a) quarter turn clockwise",
@@ -975,14 +1079,17 @@
         "c) half turn clockwise"
        ],
        "answer": "a) quarter turn clockwise",
-       "answer_full": "a) quarter turn clockwise",
        "accept": [
         "a) quarter turn clockwise",
         "a",
         "quarter turn clockwise"
        ],
+       "paper_answer": "a) quarter turn clockwise",
+       "answer_full": "a) quarter turn clockwise",
        "points": 1,
+       "help": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) quarter turn counterclockwise\", \"c) half turn clockwise\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) quarter turn counterclockwise\", \"c) half turn clockwise\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-post-3.png",
        "source_lesson": {
@@ -1003,16 +1110,21 @@
         "2.G.A.1"
        ],
        "prompt": "Is this a right angle?",
+       "form_prompt": "Is this a right angle?",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "Yes",
-       "answer_full": "Yes",
        "accept": [
         "Yes",
         "yes"
        ],
+       "paper_answer": "Yes",
+       "answer_full": "Yes",
        "points": 1,
+       "help": "Say: \"Is this a right angle?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Is this a right angle?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-post-4.png",
        "source_lesson": {
@@ -1033,16 +1145,20 @@
         "2.G.A.1"
        ],
        "prompt": "Draw a square. Each side is 4 squares long.",
-       "kind": "text",
+       "form_prompt": "Draw a square. Each side is 4 squares long. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "A 4 by 4 square",
-       "answer_full": "A 4 by 4 square.",
+       "answer": "1",
        "accept": [
-        "A 4 by 4 square",
-        "a 4 by 4 square"
+        "1"
        ],
+       "paper_answer": "A 4 by 4 square",
+       "answer_full": "A 4 by 4 square.",
        "points": 1,
+       "help": "Say: \"Draw a square. Each side is 4 squares long.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw a square. Each side is 4 squares long.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-post-5.png",
        "source_lesson": {
@@ -1185,15 +1301,20 @@
         "2.G.A.1"
        ],
        "prompt": "Name the shape. How do you know?",
+       "form_prompt": "Name the shape. How do you know? It is a (a) ___ . It has (b) ___ straight sides. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "hexagon, 6",
-       "answer_full": "hexagon, 6",
        "accept": [
         "hexagon, 6"
        ],
+       "paper_answer": "hexagon, 6",
+       "answer_full": "hexagon, 6",
        "points": 1,
+       "help": "Say: \"Name the shape. How do you know?\" Point to the picture. Read the answer line: \"It is a blank . It has blank straight sides.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Name the shape. How do you know?\" Point to the picture. Read the answer line: \"It is a blank . It has blank straight sides.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-pre-1.png",
        "source_lesson": {
@@ -1214,15 +1335,21 @@
         "2.G.A.1"
        ],
        "prompt": "Count the faces, edges and vertices.",
+       "form_prompt": "Count the faces, edges and vertices. (a) ___ faces (b) ___ edges (c) ___ vertices Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6 faces, 12 edges, 8 vertices",
-       "answer_full": "6 faces, 12 edges, 8 vertices",
+       "answer": "6; , 12; , 8",
        "accept": [
-        "6 faces, 12 edges, 8 vertices"
+        "6; , 12; , 8",
+        "6, , 12, , 8"
        ],
+       "paper_answer": "6 faces, 12 edges, 8 vertices",
+       "answer_full": "6 faces, 12 edges, 8 vertices",
        "points": 1,
+       "help": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-pre-2.png",
        "source_lesson": {
@@ -1243,6 +1370,8 @@
         "2.G.A.1"
        ],
        "prompt": "The minute hand turns from 12 to 9. Circle the turn.",
+       "form_prompt": "The minute hand turns from 12 to 9. Circle the turn.",
+       "form": "as on paper",
        "kind": "choice",
        "choices": [
         "a) quarter turn clockwise",
@@ -1250,14 +1379,17 @@
         "c) three-quarter turn clockwise"
        ],
        "answer": "c) three-quarter turn clockwise",
-       "answer_full": "c) three-quarter turn clockwise",
        "accept": [
         "c) three-quarter turn clockwise",
         "c",
         "three-quarter turn clockwise"
        ],
+       "paper_answer": "c) three-quarter turn clockwise",
+       "answer_full": "c) three-quarter turn clockwise",
        "points": 1,
+       "help": "Say: \"The minute hand turns from 12 to 9. Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) half turn clockwise\", \"c) three-quarter turn clockwise\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The minute hand turns from 12 to 9. Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) half turn clockwise\", \"c) three-quarter turn clockwise\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-pre-3.png",
        "source_lesson": {
@@ -1278,16 +1410,21 @@
         "2.G.A.1"
        ],
        "prompt": "Is this a right angle? How do you know?",
+       "form_prompt": "Is this a right angle? How do you know?",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "Yes",
-       "answer_full": "Yes. The checker fits. It is a quarter turn.",
        "accept": [
         "Yes",
         "yes"
        ],
+       "paper_answer": "Yes",
+       "answer_full": "Yes. The checker fits. It is a quarter turn.",
        "points": 1,
+       "help": "Say: \"Is this a right angle? How do you know?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Is this a right angle? How do you know?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-pre-4.png",
        "source_lesson": {
@@ -1308,16 +1445,20 @@
         "2.G.A.1"
        ],
        "prompt": "Draw a square. Each side is 3 squares long.",
-       "kind": "text",
+       "form_prompt": "Draw a square. Each side is 3 squares long. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "A 3 by 3 square",
-       "answer_full": "A 3 by 3 square.",
+       "answer": "1",
        "accept": [
-        "A 3 by 3 square",
-        "a 3 by 3 square"
+        "1"
        ],
+       "paper_answer": "A 3 by 3 square",
+       "answer_full": "A 3 by 3 square.",
        "points": 1,
+       "help": "Say: \"Draw a square. Each side is 3 squares long.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw a square. Each side is 3 squares long.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-pre-5.png",
        "source_lesson": {
@@ -1349,16 +1490,21 @@
         "2.G.A.1"
        ],
        "prompt": "Is this shape a triangle? Circle.",
+       "form_prompt": "Is this shape a triangle? Circle.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "Yes",
-       "answer_full": "Yes. Straight.",
        "accept": [
         "Yes",
         "yes"
        ],
+       "paper_answer": "Yes",
+       "answer_full": "Yes. Straight.",
        "points": 1,
+       "help": "Say: \"Is this shape a triangle? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Is this shape a triangle? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-post-1.png",
        "source_lesson": {
@@ -1379,15 +1525,20 @@
         "2.G.A.1"
        ],
        "prompt": "Write the name of the shape.",
+       "form_prompt": "Write the name of the shape. It is a ___ .",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "cone",
-       "answer_full": "cone",
        "accept": [
         "cone"
        ],
+       "paper_answer": "cone",
+       "answer_full": "cone",
        "points": 1,
+       "help": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-post-2.png",
        "source_lesson": {
@@ -1408,6 +1559,8 @@
         "2.G.A.1"
        ],
        "prompt": "Circle the turn.",
+       "form_prompt": "Circle the turn.",
+       "form": "as on paper",
        "kind": "choice",
        "choices": [
         "a) quarter turn clockwise",
@@ -1415,14 +1568,17 @@
         "c) half turn clockwise"
        ],
        "answer": "a) quarter turn clockwise",
-       "answer_full": "a) quarter turn clockwise",
        "accept": [
         "a) quarter turn clockwise",
         "a",
         "quarter turn clockwise"
        ],
+       "paper_answer": "a) quarter turn clockwise",
+       "answer_full": "a) quarter turn clockwise",
        "points": 1,
+       "help": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) quarter turn counterclockwise\", \"c) half turn clockwise\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) quarter turn counterclockwise\", \"c) half turn clockwise\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-post-3.png",
        "source_lesson": {
@@ -1443,16 +1599,21 @@
         "2.G.A.1"
        ],
        "prompt": "Is this a right angle?",
+       "form_prompt": "Is this a right angle?",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "Yes",
-       "answer_full": "Yes",
        "accept": [
         "Yes",
         "yes"
        ],
+       "paper_answer": "Yes",
+       "answer_full": "Yes",
        "points": 1,
+       "help": "Say: \"Is this a right angle?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Is this a right angle?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-post-4.png",
        "source_lesson": {
@@ -1473,16 +1634,20 @@
         "2.G.A.1"
        ],
        "prompt": "Draw a square. Each side is 4 squares long.",
-       "kind": "text",
+       "form_prompt": "Draw a square. Each side is 4 squares long. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "A 4 by 4 square",
-       "answer_full": "A 4 by 4 square.",
+       "answer": "1",
        "accept": [
-        "A 4 by 4 square",
-        "a 4 by 4 square"
+        "1"
        ],
+       "paper_answer": "A 4 by 4 square",
+       "answer_full": "A 4 by 4 square.",
        "points": 1,
+       "help": "Say: \"Draw a square. Each side is 4 squares long.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw a square. Each side is 4 squares long.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-post-5.png",
        "source_lesson": {

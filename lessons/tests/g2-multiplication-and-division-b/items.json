@@ -58,13 +58,13 @@
       "level": "WARN",
       "where": "G2.OA.2 Standard pre 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Multiples_of_10 as the lesson has it"
+      "msg": "no number to change: You Do 2 of G2_Multiples_of_10 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.OA.2 Standard post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Multiples_of_10 as the lesson has it"
+      "msg": "no number to change: You Do 3 of G2_Multiples_of_10 as the lesson has it"
      }
     ]
    },
@@ -83,15 +83,21 @@
         "2.NBT.A.2"
        ],
        "prompt": "Complete.",
-       "kind": "number",
+       "form_prompt": "Complete. 72 × 10 = (a) ___ 10 × 65 = (b) ___ (c) ___ = 58 × 10 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "720",
-       "answer_full": "720 · 650 · 580",
+       "answer": "720; 650; 580",
        "accept": [
-        "720"
+        "720; 650; 580",
+        "720, 650, 580"
        ],
+       "paper_answer": "720",
+       "answer_full": "720 · 650 · 580",
        "points": 1,
+       "help": "Say: \"Complete.\" Read the answer line: \"72 × 10 = blank 10 × 65 = blank blank = 58 × 10\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete.\" Read the answer line: \"72 × 10 = blank 10 × 65 = blank blank = 58 × 10\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -118,16 +124,21 @@
        "ccss": [
         "2.NBT.A.2"
        ],
-       "prompt": "Count in 10s. Fill the track.",
-       "kind": "text",
+       "prompt": "How much money?",
+       "form_prompt": "How much money? 6 × 10 = ___ dh",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "220, 240, 250",
-       "answer_full": "220, 240, 250",
+       "answer": "60",
        "accept": [
-        "220, 240, 250"
+        "60"
        ],
+       "paper_answer": "60 dh",
+       "answer_full": "60 dh",
        "points": 1,
-       "read_aloud": "Say: \"Count in 10s. Fill the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"How much money?\" Point to the picture. Read the answer line: \"6 × 10 = blank dh\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How much money?\" Point to the picture. Read the answer line: \"6 × 10 = blank dh\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-standard-pre-2.png",
        "source_lesson": {
@@ -135,8 +146,8 @@
         "title": "Multiples of 10",
         "url": "/lessons/g2-multiples-of-10/",
         "week": "W09",
-        "problem": "You Do 1",
-        "helper": "track"
+        "problem": "You Do 2",
+        "helper": "coins_svg"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -148,15 +159,20 @@
         "2.OA.C.4"
        ],
        "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 2 × 4 ___ 4 × 2",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "=",
-       "answer_full": "=",
        "accept": [
         "="
        ],
+       "paper_answer": "=",
+       "answer_full": "=",
        "points": 1,
+       "help": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"2 × 4 blank 4 × 2\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"2 × 4 blank 4 × 2\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-standard-pre-3.png",
        "source_lesson": {
@@ -179,19 +195,24 @@
        "ccss": [
         "2.OA.C.4"
        ],
-       "prompt": "Share 22 slices into 6 bowls, or onto 4 plates. Circle which has more: a bowl or a plate.",
-       "kind": "number",
+       "prompt": "Share 30 slices into 6 bowls, or onto 5 plates. Circle which has more: a bowl or a plate.",
+       "form_prompt": "Share 30 slices into 6 bowls, or onto 5 plates. Circle which has more: a bowl or a plate.",
+       "form": "as on paper",
+       "kind": "choice",
        "choices": [
         "bowl",
         "plate"
        ],
-       "answer": "4",
-       "answer_full": "4 · 6 · a plate (6 > 4)",
+       "answer": "5",
        "accept": [
-        "4"
+        "5"
        ],
+       "paper_answer": "5",
+       "answer_full": "5 · 6 · a plate (6 > 5)",
        "points": 1,
-       "read_aloud": "Say: \"Share 22 slices into 6 bowls, or onto 4 plates. Circle which has more: a bowl or a plate.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Share 30 slices into 6 bowls, or onto 5 plates. Circle which has more: a bowl or a plate.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Share 30 slices into 6 bowls, or onto 5 plates. Circle which has more: a bowl or a plate.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-standard-pre-4.png",
        "source_lesson": {
@@ -204,9 +225,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "3": "4",
+        "3": "5",
         "4": "6",
-        "12": "22"
+        "12": "30"
        }
       }
      ]
@@ -225,15 +246,21 @@
         "2.NBT.A.2"
        ],
        "prompt": "Complete.",
-       "kind": "number",
+       "form_prompt": "Complete. 72 × 10 = (a) ___ 10 × 55 = (b) ___ (c) ___ = 38 × 10 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "720",
-       "answer_full": "720 · 650 · 380",
+       "answer": "720; 550; 380",
        "accept": [
-        "720"
+        "720; 550; 380",
+        "720, 550, 380"
        ],
+       "paper_answer": "720",
+       "answer_full": "720 · 550 · 380",
        "points": 1,
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"72 × 10 = blank 10 × 65 = blank blank = 38 × 10\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete.\" Read the answer line: \"72 × 10 = blank 10 × 55 = blank blank = 38 × 10\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"72 × 10 = blank 10 × 55 = blank blank = 38 × 10\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -247,10 +274,10 @@
        "how": "numbers changed",
        "numbers_changed": {
         "28": "38",
-        "35": "65",
+        "35": "55",
         "42": "72",
         "280": "380",
-        "350": "650",
+        "350": "550",
         "420": "720"
        }
       },
@@ -260,19 +287,21 @@
        "ccss": [
         "2.NBT.A.2"
        ],
-       "prompt": "How much money?",
-       "kind": "money",
+       "prompt": "Circle the multiples of 10.",
+       "form_prompt": "Circle the multiples of 10. I know (a) ___ is a multiple of 10 because (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "60 dh",
-       "answer_full": "60 dh",
+       "answer": "50, 700, 120, 510",
        "accept": [
-        "60 dh",
-        "60",
-        "60 QR",
-        "QR 60"
+        "50, 700, 120, 510"
        ],
+       "paper_answer": "50, 700, 120, 510",
+       "answer_full": "50, 700, 120, 510",
        "points": 1,
-       "read_aloud": "Say: \"How much money?\" Point to the picture. Read the answer line: \"6 × 10 = blank dh\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the multiples of 10.\" Point to the picture. Read the answer line: \"I know blank is a multiple of 10 because blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the multiples of 10.\" Point to the picture. Read the answer line: \"I know blank is a multiple of 10 because blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-standard-post-2.png",
        "source_lesson": {
@@ -280,8 +309,8 @@
         "title": "Multiples of 10",
         "url": "/lessons/g2-multiples-of-10/",
         "week": "W09",
-        "problem": "You Do 2",
-        "helper": "coins_svg"
+        "problem": "You Do 3",
+        "helper": "cards"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -293,15 +322,20 @@
         "2.OA.C.4"
        ],
        "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 4 × 8 ___ 8 × 4",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "=",
-       "answer_full": "=",
        "accept": [
         "="
        ],
+       "paper_answer": "=",
+       "answer_full": "=",
        "points": 1,
+       "help": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"4 × 8 blank 8 × 4\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"4 × 8 blank 8 × 4\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-standard-post-3.png",
        "source_lesson": {
@@ -324,19 +358,24 @@
        "ccss": [
         "2.OA.C.4"
        ],
-       "prompt": "Share 42 slices into 6 bowls, or onto 4 plates. Circle which has more: a bowl or a plate.",
-       "kind": "number",
+       "prompt": "Share 20 slices into 5 bowls, or onto 4 plates. Circle which has more: a bowl or a plate.",
+       "form_prompt": "Share 20 slices into 5 bowls, or onto 4 plates. Circle which has more: a bowl or a plate.",
+       "form": "as on paper",
+       "kind": "choice",
        "choices": [
         "bowl",
         "plate"
        ],
        "answer": "4",
-       "answer_full": "4 · 6 · a plate (6 > 4)",
        "accept": [
         "4"
        ],
+       "paper_answer": "4",
+       "answer_full": "4 · 5 · a plate (5 > 4)",
        "points": 1,
-       "read_aloud": "Say: \"Share 42 slices into 6 bowls, or onto 4 plates. Circle which has more: a bowl or a plate.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Share 20 slices into 5 bowls, or onto 4 plates. Circle which has more: a bowl or a plate.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Share 20 slices into 5 bowls, or onto 4 plates. Circle which has more: a bowl or a plate.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-standard-post-4.png",
        "source_lesson": {
@@ -350,8 +389,8 @@
        "how": "numbers changed",
        "numbers_changed": {
         "3": "4",
-        "4": "6",
-        "12": "42"
+        "4": "5",
+        "12": "20"
        }
       }
      ]
@@ -392,13 +431,13 @@
       "level": "WARN",
       "where": "G2.OA.2 Priority pre 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Multiples_of_10 as the lesson has it"
+      "msg": "no number to change: You Do 2 of G2_Multiples_of_10 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.OA.2 Priority post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Multiples_of_10 as the lesson has it"
+      "msg": "no number to change: You Do 3 of G2_Multiples_of_10 as the lesson has it"
      }
     ]
    },
@@ -417,15 +456,21 @@
         "2.NBT.A.2"
        ],
        "prompt": "Complete.",
-       "kind": "number",
+       "form_prompt": "Complete. 72 × 10 = (a) ___ 10 × 65 = (b) ___ (c) ___ = 58 × 10 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "720",
-       "answer_full": "720 · 650 · 580",
+       "answer": "720; 650; 580",
        "accept": [
-        "720"
+        "720; 650; 580",
+        "720, 650, 580"
        ],
+       "paper_answer": "720",
+       "answer_full": "720 · 650 · 580",
        "points": 1,
+       "help": "Say: \"Complete.\" Read the answer line: \"72 × 10 = blank 10 × 65 = blank blank = 58 × 10\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete.\" Read the answer line: \"72 × 10 = blank 10 × 65 = blank blank = 58 × 10\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -452,16 +497,21 @@
        "ccss": [
         "2.NBT.A.2"
        ],
-       "prompt": "Count in 10s. Fill the track.",
-       "kind": "text",
+       "prompt": "How much money?",
+       "form_prompt": "How much money? 6 × 10 = ___ dh",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "220, 240, 250",
-       "answer_full": "220, 240, 250",
+       "answer": "60",
        "accept": [
-        "220, 240, 250"
+        "60"
        ],
+       "paper_answer": "60 dh",
+       "answer_full": "60 dh",
        "points": 1,
-       "read_aloud": "Say: \"Count in 10s. Fill the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"How much money?\" Point to the picture. Read the answer line: \"6 × 10 = blank dh\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How much money?\" Point to the picture. Read the answer line: \"6 × 10 = blank dh\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-priority-pre-2.png",
        "source_lesson": {
@@ -469,8 +519,8 @@
         "title": "Multiples of 10",
         "url": "/lessons/g2-multiples-of-10/",
         "week": "W09",
-        "problem": "You Do 1",
-        "helper": "track"
+        "problem": "You Do 2",
+        "helper": "coins_svg"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -482,15 +532,20 @@
         "2.OA.C.4"
        ],
        "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 2 × 4 ___ 4 × 2",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "=",
-       "answer_full": "=",
        "accept": [
         "="
        ],
+       "paper_answer": "=",
+       "answer_full": "=",
        "points": 1,
+       "help": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"2 × 4 blank 4 × 2\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"2 × 4 blank 4 × 2\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-priority-pre-3.png",
        "source_lesson": {
@@ -513,19 +568,24 @@
        "ccss": [
         "2.OA.C.4"
        ],
-       "prompt": "Share 22 slices into 6 bowls, or onto 4 plates. Circle which has more: a bowl or a plate.",
-       "kind": "number",
+       "prompt": "Share 30 slices into 6 bowls, or onto 5 plates. Circle which has more: a bowl or a plate.",
+       "form_prompt": "Share 30 slices into 6 bowls, or onto 5 plates. Circle which has more: a bowl or a plate.",
+       "form": "as on paper",
+       "kind": "choice",
        "choices": [
         "bowl",
         "plate"
        ],
-       "answer": "4",
-       "answer_full": "4 · 6 · a plate (6 > 4)",
+       "answer": "5",
        "accept": [
-        "4"
+        "5"
        ],
+       "paper_answer": "5",
+       "answer_full": "5 · 6 · a plate (6 > 5)",
        "points": 1,
-       "read_aloud": "Say: \"Share 22 slices into 6 bowls, or onto 4 plates. Circle which has more: a bowl or a plate.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Share 30 slices into 6 bowls, or onto 5 plates. Circle which has more: a bowl or a plate.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Share 30 slices into 6 bowls, or onto 5 plates. Circle which has more: a bowl or a plate.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-priority-pre-4.png",
        "source_lesson": {
@@ -538,9 +598,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "3": "4",
+        "3": "5",
         "4": "6",
-        "12": "22"
+        "12": "30"
        }
       }
      ]
@@ -559,15 +619,21 @@
         "2.NBT.A.2"
        ],
        "prompt": "Complete.",
-       "kind": "number",
+       "form_prompt": "Complete. 72 × 10 = (a) ___ 10 × 55 = (b) ___ (c) ___ = 38 × 10 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "720",
-       "answer_full": "720 · 650 · 380",
+       "answer": "720; 550; 380",
        "accept": [
-        "720"
+        "720; 550; 380",
+        "720, 550, 380"
        ],
+       "paper_answer": "720",
+       "answer_full": "720 · 550 · 380",
        "points": 1,
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"72 × 10 = blank 10 × 65 = blank blank = 38 × 10\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete.\" Read the answer line: \"72 × 10 = blank 10 × 55 = blank blank = 38 × 10\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"72 × 10 = blank 10 × 55 = blank blank = 38 × 10\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -581,10 +647,10 @@
        "how": "numbers changed",
        "numbers_changed": {
         "28": "38",
-        "35": "65",
+        "35": "55",
         "42": "72",
         "280": "380",
-        "350": "650",
+        "350": "550",
         "420": "720"
        }
       },
@@ -594,19 +660,21 @@
        "ccss": [
         "2.NBT.A.2"
        ],
-       "prompt": "How much money?",
-       "kind": "money",
+       "prompt": "Circle the multiples of 10.",
+       "form_prompt": "Circle the multiples of 10. I know (a) ___ is a multiple of 10 because (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "60 dh",
-       "answer_full": "60 dh",
+       "answer": "50, 700, 120, 510",
        "accept": [
-        "60 dh",
-        "60",
-        "60 QR",
-        "QR 60"
+        "50, 700, 120, 510"
        ],
+       "paper_answer": "50, 700, 120, 510",
+       "answer_full": "50, 700, 120, 510",
        "points": 1,
-       "read_aloud": "Say: \"How much money?\" Point to the picture. Read the answer line: \"6 × 10 = blank dh\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the multiples of 10.\" Point to the picture. Read the answer line: \"I know blank is a multiple of 10 because blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the multiples of 10.\" Point to the picture. Read the answer line: \"I know blank is a multiple of 10 because blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-priority-post-2.png",
        "source_lesson": {
@@ -614,8 +682,8 @@
         "title": "Multiples of 10",
         "url": "/lessons/g2-multiples-of-10/",
         "week": "W09",
-        "problem": "You Do 2",
-        "helper": "coins_svg"
+        "problem": "You Do 3",
+        "helper": "cards"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -627,15 +695,20 @@
         "2.OA.C.4"
        ],
        "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 4 × 8 ___ 8 × 4",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "=",
-       "answer_full": "=",
        "accept": [
         "="
        ],
+       "paper_answer": "=",
+       "answer_full": "=",
        "points": 1,
+       "help": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"4 × 8 blank 8 × 4\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"4 × 8 blank 8 × 4\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-priority-post-3.png",
        "source_lesson": {
@@ -658,19 +731,24 @@
        "ccss": [
         "2.OA.C.4"
        ],
-       "prompt": "Share 42 slices into 6 bowls, or onto 4 plates. Circle which has more: a bowl or a plate.",
-       "kind": "number",
+       "prompt": "Share 20 slices into 5 bowls, or onto 4 plates. Circle which has more: a bowl or a plate.",
+       "form_prompt": "Share 20 slices into 5 bowls, or onto 4 plates. Circle which has more: a bowl or a plate.",
+       "form": "as on paper",
+       "kind": "choice",
        "choices": [
         "bowl",
         "plate"
        ],
        "answer": "4",
-       "answer_full": "4 · 6 · a plate (6 > 4)",
        "accept": [
         "4"
        ],
+       "paper_answer": "4",
+       "answer_full": "4 · 5 · a plate (5 > 4)",
        "points": 1,
-       "read_aloud": "Say: \"Share 42 slices into 6 bowls, or onto 4 plates. Circle which has more: a bowl or a plate.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Share 20 slices into 5 bowls, or onto 4 plates. Circle which has more: a bowl or a plate.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Share 20 slices into 5 bowls, or onto 4 plates. Circle which has more: a bowl or a plate.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-priority-post-4.png",
        "source_lesson": {
@@ -684,8 +762,8 @@
        "how": "numbers changed",
        "numbers_changed": {
         "3": "4",
-        "4": "6",
-        "12": "42"
+        "4": "5",
+        "12": "20"
        }
       }
      ]
@@ -716,25 +794,25 @@
       "level": "WARN",
       "where": "G2.OA.2 Essential pre 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Multiples_of_10 as the lesson has it"
+      "msg": "no number to change: You Do 2 of G2_Multiples_of_10 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.OA.2 Essential pre 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Multiples_of_10 as the lesson has it"
+      "msg": "no number to change: You Do 3 of G2_Multiples_of_10 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.OA.2 Essential post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Multiples_of_10 as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G2_Multiples_of_10 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.OA.2 Essential post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Multiples_of_10 as the lesson has it"
+      "msg": "no number to change: You Do 4 of G2_Multiples_of_10 as the lesson has it"
      }
     ]
    },
@@ -753,15 +831,21 @@
         "2.NBT.A.2"
        ],
        "prompt": "Complete.",
-       "kind": "number",
+       "form_prompt": "Complete. 72 × 10 = (a) ___ 10 × 65 = (b) ___ (c) ___ = 58 × 10 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "720",
-       "answer_full": "720 · 650 · 580",
+       "answer": "720; 650; 580",
        "accept": [
-        "720"
+        "720; 650; 580",
+        "720, 650, 580"
        ],
+       "paper_answer": "720",
+       "answer_full": "720 · 650 · 580",
        "points": 1,
+       "help": "Say: \"Complete.\" Read the answer line: \"72 × 10 = blank 10 × 65 = blank blank = 58 × 10\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete.\" Read the answer line: \"72 × 10 = blank 10 × 65 = blank blank = 58 × 10\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -788,16 +872,21 @@
        "ccss": [
         "2.NBT.A.2"
        ],
-       "prompt": "Count in 10s. Fill the track.",
-       "kind": "text",
+       "prompt": "How much money?",
+       "form_prompt": "How much money? 6 × 10 = ___ dh",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "220, 240, 250",
-       "answer_full": "220, 240, 250",
+       "answer": "60",
        "accept": [
-        "220, 240, 250"
+        "60"
        ],
+       "paper_answer": "60 dh",
+       "answer_full": "60 dh",
        "points": 1,
-       "read_aloud": "Say: \"Count in 10s. Fill the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"How much money?\" Point to the picture. Read the answer line: \"6 × 10 = blank dh\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How much money?\" Point to the picture. Read the answer line: \"6 × 10 = blank dh\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-essential-pre-2.png",
        "source_lesson": {
@@ -805,8 +894,8 @@
         "title": "Multiples of 10",
         "url": "/lessons/g2-multiples-of-10/",
         "week": "W09",
-        "problem": "You Do 1",
-        "helper": "track"
+        "problem": "You Do 2",
+        "helper": "coins_svg"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -817,19 +906,21 @@
        "ccss": [
         "2.NBT.A.2"
        ],
-       "prompt": "How much money?",
-       "kind": "money",
+       "prompt": "Circle the multiples of 10.",
+       "form_prompt": "Circle the multiples of 10. I know (a) ___ is a multiple of 10 because (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "60 dh",
-       "answer_full": "60 dh",
+       "answer": "50, 700, 120, 510",
        "accept": [
-        "60 dh",
-        "60",
-        "60 QR",
-        "QR 60"
+        "50, 700, 120, 510"
        ],
+       "paper_answer": "50, 700, 120, 510",
+       "answer_full": "50, 700, 120, 510",
        "points": 1,
-       "read_aloud": "Say: \"How much money?\" Point to the picture. Read the answer line: \"6 × 10 = blank dh\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the multiples of 10.\" Point to the picture. Read the answer line: \"I know blank is a multiple of 10 because blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the multiples of 10.\" Point to the picture. Read the answer line: \"I know blank is a multiple of 10 because blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-essential-pre-3.png",
        "source_lesson": {
@@ -837,8 +928,8 @@
         "title": "Multiples of 10",
         "url": "/lessons/g2-multiples-of-10/",
         "week": "W09",
-        "problem": "You Do 2",
-        "helper": "coins_svg"
+        "problem": "You Do 3",
+        "helper": "cards"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -859,15 +950,21 @@
         "2.NBT.A.2"
        ],
        "prompt": "Complete.",
-       "kind": "number",
+       "form_prompt": "Complete. 72 × 10 = (a) ___ 10 × 55 = (b) ___ (c) ___ = 38 × 10 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "720",
-       "answer_full": "720 · 650 · 380",
+       "answer": "720; 550; 380",
        "accept": [
-        "720"
+        "720; 550; 380",
+        "720, 550, 380"
        ],
+       "paper_answer": "720",
+       "answer_full": "720 · 550 · 380",
        "points": 1,
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"72 × 10 = blank 10 × 65 = blank blank = 38 × 10\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete.\" Read the answer line: \"72 × 10 = blank 10 × 55 = blank blank = 38 × 10\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"72 × 10 = blank 10 × 55 = blank blank = 38 × 10\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -881,10 +978,10 @@
        "how": "numbers changed",
        "numbers_changed": {
         "28": "38",
-        "35": "65",
+        "35": "55",
         "42": "72",
         "280": "380",
-        "350": "650",
+        "350": "550",
         "420": "720"
        }
       },
@@ -894,19 +991,21 @@
        "ccss": [
         "2.NBT.A.2"
        ],
-       "prompt": "How much money?",
-       "kind": "money",
+       "prompt": "Circle the multiples of 10. How do you know?",
+       "form_prompt": "Circle the multiples of 10. How do you know? I know (a) ___ is a multiple of 10 because (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "60 dh",
-       "answer_full": "60 dh",
+       "answer": "70 and 300",
        "accept": [
-        "60 dh",
-        "60",
-        "60 QR",
-        "QR 60"
+        "70 and 300"
        ],
+       "paper_answer": "70 and 300",
+       "answer_full": "70 and 300. They end in 0 (they are made of only tens)",
        "points": 1,
-       "read_aloud": "Say: \"How much money?\" Point to the picture. Read the answer line: \"6 × 10 = blank dh\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the multiples of 10. How do you know?\" Point to the picture. Read the answer line: \"I know blank is a multiple of 10 because blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the multiples of 10. How do you know?\" Point to the picture. Read the answer line: \"I know blank is a multiple of 10 because blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-essential-post-2.png",
        "source_lesson": {
@@ -914,8 +1013,8 @@
         "title": "Multiples of 10",
         "url": "/lessons/g2-multiples-of-10/",
         "week": "W09",
-        "problem": "You Do 2",
-        "helper": "coins_svg"
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -926,16 +1025,22 @@
        "ccss": [
         "2.NBT.A.2"
        ],
-       "prompt": "Count in 10s. Fill the track.",
+       "prompt": "27 × 10. Use the ten frames.",
+       "form_prompt": "27 × 10. Use the ten frames. 10 × 10 = (a) ___ 10 × 10 = (b) ___ 7 × 10 = (c) ___ 27 × 10 = (d) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "220, 240, 250",
-       "answer_full": "220, 240, 250",
+       "answer": "100; 100; 70; 270",
        "accept": [
-        "220, 240, 250"
+        "100; 100; 70; 270",
+        "100, 100, 70, 270"
        ],
+       "paper_answer": "100",
+       "answer_full": "100 · 100 · 70 · 270",
        "points": 1,
-       "read_aloud": "Say: \"Count in 10s. Fill the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"27 × 10. Use the ten frames.\" Point to the picture. Read the answer line: \"10 × 10 = blank 10 × 10 = blank 7 × 10 = blank 27 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"27 × 10. Use the ten frames.\" Point to the picture. Read the answer line: \"10 × 10 = blank 10 × 10 = blank 7 × 10 = blank 27 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-essential-post-3.png",
        "source_lesson": {
@@ -943,8 +1048,8 @@
         "title": "Multiples of 10",
         "url": "/lessons/g2-multiples-of-10/",
         "week": "W09",
-        "problem": "You Do 1",
-        "helper": "track"
+        "problem": "You Do 4",
+        "helper": "tf10"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}

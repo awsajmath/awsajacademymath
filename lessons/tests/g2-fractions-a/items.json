@@ -75,31 +75,31 @@
       "level": "WARN",
       "where": "G2.G.1 Standard pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Understand_the_whole as the lesson has it"
+      "msg": "no number to change: You Do 1 of G2_Understand_the_whole as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.G.1 Standard post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
+      "msg": "no number to change: You Do 3 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.G.1 Standard post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.G.1 Standard post 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Understand_the_whole as the lesson has it"
+      "msg": "no number to change: You Do 2 of G2_Understand_the_whole as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.G.1 Standard post 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Understand_the_whole as the lesson has it"
+      "msg": "no number to change: You Do 6 of G2_Understand_the_whole as the lesson has it"
      }
     ]
    },
@@ -118,15 +118,21 @@
         "2.G.A.2"
        ],
        "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
+       "form_prompt": "Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2 rows of 5",
-       "answer_full": "2 rows of 5 · 10 squares",
+       "answer": "2; 5; 10",
        "accept": [
-        "2 rows of 5"
+        "2; 5; 10",
+        "2, 5, 10"
        ],
+       "paper_answer": "2 rows of 5",
+       "answer_full": "2 rows of 5 · 10 squares",
        "points": 1,
+       "help": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-pre-1.png",
        "source_lesson": {
@@ -147,15 +153,20 @@
         "2.G.A.2"
        ],
        "prompt": "1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.",
-       "kind": "text",
+       "form_prompt": "1. Draw lines to make 2 rows and 2 columns. 2. Count the squares. ___ squares",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "4 squares",
-       "answer_full": "4 squares",
+       "answer": "4",
        "accept": [
-        "4 squares"
+        "4"
        ],
+       "paper_answer": "4 squares",
+       "answer_full": "4 squares",
        "points": 1,
+       "help": "Say: \"1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-pre-2.png",
        "source_lesson": {
@@ -176,15 +187,20 @@
         "2.G.A.3"
        ],
        "prompt": "All 3 parts are shaded. Complete.",
-       "kind": "text",
+       "form_prompt": "All 3 parts are shaded. Complete. ___ thirds = 1 whole",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "3 thirds = 1 whole",
-       "answer_full": "3 thirds = 1 whole",
+       "answer": "3",
        "accept": [
-        "3 thirds = 1 whole"
+        "3"
        ],
+       "paper_answer": "3 thirds = 1 whole",
+       "answer_full": "3 thirds = 1 whole",
        "points": 1,
+       "help": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-pre-3.png",
        "source_lesson": {
@@ -204,20 +220,21 @@
        "ccss": [
         "2.G.A.3"
        ],
-       "prompt": "1 half is shaded. How much more makes 1 whole?",
-       "kind": "choice",
-       "choices": [
-        "1 third",
-        "1 half",
-        "2 halves"
-       ],
-       "answer": "1 half",
-       "answer_full": "1 half",
+       "prompt": "All the parts are shaded. Complete.",
+       "form_prompt": "All the parts are shaded. Complete. ___ halves = 1 whole",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
        "accept": [
-        "1 half"
+        "2"
        ],
+       "paper_answer": "2 halves = 1 whole",
+       "answer_full": "2 halves = 1 whole",
        "points": 1,
-       "read_aloud": "Say: \"1 half is shaded. How much more makes 1 whole?\" Point to the picture. Read the choices: \"1 third\", \"1 half\", \"2 halves\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"All the parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank halves = 1 whole\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"All the parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank halves = 1 whole\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-pre-4.png",
        "source_lesson": {
@@ -225,10 +242,10 @@
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
         "week": "W27",
-        "problem": "Exit ticket 2",
-        "helper": "BAR"
+        "problem": "You Do 1",
+        "helper": "PIE"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
      ]
@@ -246,16 +263,22 @@
        "ccss": [
         "2.G.A.2"
        ],
-       "prompt": "1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.",
+       "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
+       "form_prompt": "Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4 squares",
-       "answer_full": "4 squares",
+       "answer": "3; 2; 6",
        "accept": [
-        "4 squares"
+        "3; 2; 6",
+        "3, 2, 6"
        ],
+       "paper_answer": "3 rows of 2",
+       "answer_full": "3 rows of 2 · 6 squares",
        "points": 1,
-       "read_aloud": "Say: \"1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-post-1.png",
        "source_lesson": {
@@ -263,7 +286,7 @@
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
         "week": "W26",
-        "problem": "You Do 2",
+        "problem": "You Do 3",
         "helper": "rect_grid"
        },
        "how": "as in the lesson, no number to change",
@@ -275,16 +298,21 @@
        "ccss": [
         "2.G.A.2"
        ],
-       "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
-       "kind": "text",
+       "prompt": "1. Draw lines to make 2 rows and 4 columns. 2. Count the squares.",
+       "form_prompt": "1. Draw lines to make 2 rows and 4 columns. 2. Count the squares. ___ squares",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2 rows of 5",
-       "answer_full": "2 rows of 5 · 10 squares",
+       "answer": "8",
        "accept": [
-        "2 rows of 5"
+        "8"
        ],
+       "paper_answer": "8 squares",
+       "answer_full": "8 squares",
        "points": 1,
-       "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"1. Draw lines to make 2 rows and 4 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1. Draw lines to make 2 rows and 4 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-post-2.png",
        "source_lesson": {
@@ -292,8 +320,8 @@
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
         "week": "W26",
-        "problem": "You Do 1",
-        "helper": "rect_grid"
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -304,20 +332,21 @@
        "ccss": [
         "2.G.A.3"
        ],
-       "prompt": "1 half is shaded. How much more makes 1 whole?",
-       "kind": "choice",
-       "choices": [
-        "1 third",
-        "1 half",
-        "2 halves"
-       ],
-       "answer": "1 half",
-       "answer_full": "1 half",
+       "prompt": "Shade more parts to make 1 whole.",
+       "form_prompt": "Shade more parts to make 1 whole. I shade ___ more thirds.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "1 half"
+        "1"
        ],
+       "paper_answer": "Shade 2 more",
+       "answer_full": "Shade 2 more. 1 third and 2 thirds make 1 whole.",
        "points": 1,
-       "read_aloud": "Say: \"1 half is shaded. How much more makes 1 whole?\" Point to the picture. Read the choices: \"1 third\", \"1 half\", \"2 halves\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"I shade blank more thirds.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"I shade blank more thirds.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-post-3.png",
        "source_lesson": {
@@ -325,10 +354,10 @@
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
         "week": "W27",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 2",
         "helper": "BAR"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       },
       {
@@ -337,16 +366,25 @@
        "ccss": [
         "2.G.A.3"
        ],
-       "prompt": "All 3 parts are shaded. Complete.",
-       "kind": "text",
-       "choices": [],
-       "answer": "3 thirds = 1 whole",
-       "answer_full": "3 thirds = 1 whole",
-       "accept": [
-        "3 thirds = 1 whole"
+       "prompt": "True or false? The shaded parts are the same amount.",
+       "form_prompt": "True or false? The shaded parts are the same amount.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "True",
+        "False"
        ],
+       "answer": "False",
+       "accept": [
+        "False",
+        "false"
+       ],
+       "paper_answer": "False",
+       "answer_full": "False. One is 1 quarter. One is 1 third.",
        "points": 1,
-       "read_aloud": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"True or false? The shaded parts are the same amount.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"True or false? The shaded parts are the same amount.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-post-4.png",
        "source_lesson": {
@@ -354,8 +392,8 @@
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
         "week": "W27",
-        "problem": "Exit ticket 1",
-        "helper": "BAR"
+        "problem": "You Do 6",
+        "helper": "row"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -415,31 +453,31 @@
       "level": "WARN",
       "where": "G2.G.1 Priority pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Understand_the_whole as the lesson has it"
+      "msg": "no number to change: You Do 1 of G2_Understand_the_whole as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.G.1 Priority post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
+      "msg": "no number to change: You Do 3 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.G.1 Priority post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.G.1 Priority post 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Understand_the_whole as the lesson has it"
+      "msg": "no number to change: You Do 2 of G2_Understand_the_whole as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.G.1 Priority post 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Understand_the_whole as the lesson has it"
+      "msg": "no number to change: You Do 6 of G2_Understand_the_whole as the lesson has it"
      }
     ]
    },
@@ -458,15 +496,21 @@
         "2.G.A.2"
        ],
        "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
+       "form_prompt": "Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2 rows of 5",
-       "answer_full": "2 rows of 5 · 10 squares",
+       "answer": "2; 5; 10",
        "accept": [
-        "2 rows of 5"
+        "2; 5; 10",
+        "2, 5, 10"
        ],
+       "paper_answer": "2 rows of 5",
+       "answer_full": "2 rows of 5 · 10 squares",
        "points": 1,
+       "help": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-pre-1.png",
        "source_lesson": {
@@ -487,15 +531,20 @@
         "2.G.A.2"
        ],
        "prompt": "1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.",
-       "kind": "text",
+       "form_prompt": "1. Draw lines to make 2 rows and 2 columns. 2. Count the squares. ___ squares",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "4 squares",
-       "answer_full": "4 squares",
+       "answer": "4",
        "accept": [
-        "4 squares"
+        "4"
        ],
+       "paper_answer": "4 squares",
+       "answer_full": "4 squares",
        "points": 1,
+       "help": "Say: \"1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-pre-2.png",
        "source_lesson": {
@@ -516,15 +565,20 @@
         "2.G.A.3"
        ],
        "prompt": "All 3 parts are shaded. Complete.",
-       "kind": "text",
+       "form_prompt": "All 3 parts are shaded. Complete. ___ thirds = 1 whole",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "3 thirds = 1 whole",
-       "answer_full": "3 thirds = 1 whole",
+       "answer": "3",
        "accept": [
-        "3 thirds = 1 whole"
+        "3"
        ],
+       "paper_answer": "3 thirds = 1 whole",
+       "answer_full": "3 thirds = 1 whole",
        "points": 1,
+       "help": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-pre-3.png",
        "source_lesson": {
@@ -544,20 +598,21 @@
        "ccss": [
         "2.G.A.3"
        ],
-       "prompt": "1 half is shaded. How much more makes 1 whole?",
-       "kind": "choice",
-       "choices": [
-        "1 third",
-        "1 half",
-        "2 halves"
-       ],
-       "answer": "1 half",
-       "answer_full": "1 half",
+       "prompt": "All the parts are shaded. Complete.",
+       "form_prompt": "All the parts are shaded. Complete. ___ halves = 1 whole",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
        "accept": [
-        "1 half"
+        "2"
        ],
+       "paper_answer": "2 halves = 1 whole",
+       "answer_full": "2 halves = 1 whole",
        "points": 1,
-       "read_aloud": "Say: \"1 half is shaded. How much more makes 1 whole?\" Point to the picture. Read the choices: \"1 third\", \"1 half\", \"2 halves\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"All the parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank halves = 1 whole\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"All the parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank halves = 1 whole\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-pre-4.png",
        "source_lesson": {
@@ -565,10 +620,10 @@
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
         "week": "W28",
-        "problem": "Exit ticket 2",
-        "helper": "BAR"
+        "problem": "You Do 1",
+        "helper": "PIE"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
      ]
@@ -586,16 +641,22 @@
        "ccss": [
         "2.G.A.2"
        ],
-       "prompt": "1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.",
+       "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
+       "form_prompt": "Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4 squares",
-       "answer_full": "4 squares",
+       "answer": "3; 2; 6",
        "accept": [
-        "4 squares"
+        "3; 2; 6",
+        "3, 2, 6"
        ],
+       "paper_answer": "3 rows of 2",
+       "answer_full": "3 rows of 2 · 6 squares",
        "points": 1,
-       "read_aloud": "Say: \"1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-post-1.png",
        "source_lesson": {
@@ -603,7 +664,7 @@
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
         "week": "W26",
-        "problem": "You Do 2",
+        "problem": "You Do 3",
         "helper": "rect_grid"
        },
        "how": "as in the lesson, no number to change",
@@ -615,16 +676,21 @@
        "ccss": [
         "2.G.A.2"
        ],
-       "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
-       "kind": "text",
+       "prompt": "1. Draw lines to make 2 rows and 4 columns. 2. Count the squares.",
+       "form_prompt": "1. Draw lines to make 2 rows and 4 columns. 2. Count the squares. ___ squares",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2 rows of 5",
-       "answer_full": "2 rows of 5 · 10 squares",
+       "answer": "8",
        "accept": [
-        "2 rows of 5"
+        "8"
        ],
+       "paper_answer": "8 squares",
+       "answer_full": "8 squares",
        "points": 1,
-       "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"1. Draw lines to make 2 rows and 4 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1. Draw lines to make 2 rows and 4 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-post-2.png",
        "source_lesson": {
@@ -632,8 +698,8 @@
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
         "week": "W26",
-        "problem": "You Do 1",
-        "helper": "rect_grid"
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -644,20 +710,21 @@
        "ccss": [
         "2.G.A.3"
        ],
-       "prompt": "1 half is shaded. How much more makes 1 whole?",
-       "kind": "choice",
-       "choices": [
-        "1 third",
-        "1 half",
-        "2 halves"
-       ],
-       "answer": "1 half",
-       "answer_full": "1 half",
+       "prompt": "Shade more parts to make 1 whole.",
+       "form_prompt": "Shade more parts to make 1 whole. I shade ___ more thirds.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "1 half"
+        "1"
        ],
+       "paper_answer": "Shade 2 more",
+       "answer_full": "Shade 2 more. 1 third and 2 thirds make 1 whole.",
        "points": 1,
-       "read_aloud": "Say: \"1 half is shaded. How much more makes 1 whole?\" Point to the picture. Read the choices: \"1 third\", \"1 half\", \"2 halves\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"I shade blank more thirds.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"I shade blank more thirds.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-post-3.png",
        "source_lesson": {
@@ -665,10 +732,10 @@
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
         "week": "W28",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 2",
         "helper": "BAR"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       },
       {
@@ -677,16 +744,25 @@
        "ccss": [
         "2.G.A.3"
        ],
-       "prompt": "All 3 parts are shaded. Complete.",
-       "kind": "text",
-       "choices": [],
-       "answer": "3 thirds = 1 whole",
-       "answer_full": "3 thirds = 1 whole",
-       "accept": [
-        "3 thirds = 1 whole"
+       "prompt": "True or false? The shaded parts are the same amount.",
+       "form_prompt": "True or false? The shaded parts are the same amount.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "True",
+        "False"
        ],
+       "answer": "False",
+       "accept": [
+        "False",
+        "false"
+       ],
+       "paper_answer": "False",
+       "answer_full": "False. One is 1 quarter. One is 1 third.",
        "points": 1,
-       "read_aloud": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"True or false? The shaded parts are the same amount.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"True or false? The shaded parts are the same amount.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-post-4.png",
        "source_lesson": {
@@ -694,8 +770,8 @@
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
         "week": "W28",
-        "problem": "Exit ticket 1",
-        "helper": "BAR"
+        "problem": "You Do 6",
+        "helper": "row"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -755,31 +831,31 @@
       "level": "WARN",
       "where": "G2.G.1 Essential pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Understand_the_whole as the lesson has it"
+      "msg": "no number to change: You Do 1 of G2_Understand_the_whole as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.G.1 Essential post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
+      "msg": "no number to change: You Do 3 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.G.1 Essential post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.G.1 Essential post 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Understand_the_whole as the lesson has it"
+      "msg": "no number to change: You Do 2 of G2_Understand_the_whole as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.G.1 Essential post 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Understand_the_whole as the lesson has it"
+      "msg": "no number to change: You Do 6 of G2_Understand_the_whole as the lesson has it"
      }
     ]
    },
@@ -798,15 +874,21 @@
         "2.G.A.2"
        ],
        "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
+       "form_prompt": "Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2 rows of 5",
-       "answer_full": "2 rows of 5 · 10 squares",
+       "answer": "2; 5; 10",
        "accept": [
-        "2 rows of 5"
+        "2; 5; 10",
+        "2, 5, 10"
        ],
+       "paper_answer": "2 rows of 5",
+       "answer_full": "2 rows of 5 · 10 squares",
        "points": 1,
+       "help": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-pre-1.png",
        "source_lesson": {
@@ -827,15 +909,20 @@
         "2.G.A.2"
        ],
        "prompt": "1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.",
-       "kind": "text",
+       "form_prompt": "1. Draw lines to make 2 rows and 2 columns. 2. Count the squares. ___ squares",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "4 squares",
-       "answer_full": "4 squares",
+       "answer": "4",
        "accept": [
-        "4 squares"
+        "4"
        ],
+       "paper_answer": "4 squares",
+       "answer_full": "4 squares",
        "points": 1,
+       "help": "Say: \"1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-pre-2.png",
        "source_lesson": {
@@ -856,15 +943,20 @@
         "2.G.A.3"
        ],
        "prompt": "All 3 parts are shaded. Complete.",
-       "kind": "text",
+       "form_prompt": "All 3 parts are shaded. Complete. ___ thirds = 1 whole",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "3 thirds = 1 whole",
-       "answer_full": "3 thirds = 1 whole",
+       "answer": "3",
        "accept": [
-        "3 thirds = 1 whole"
+        "3"
        ],
+       "paper_answer": "3 thirds = 1 whole",
+       "answer_full": "3 thirds = 1 whole",
        "points": 1,
+       "help": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-pre-3.png",
        "source_lesson": {
@@ -884,20 +976,21 @@
        "ccss": [
         "2.G.A.3"
        ],
-       "prompt": "1 half is shaded. How much more makes 1 whole?",
-       "kind": "choice",
-       "choices": [
-        "1 third",
-        "1 half",
-        "2 halves"
-       ],
-       "answer": "1 half",
-       "answer_full": "1 half",
+       "prompt": "All the parts are shaded. Complete.",
+       "form_prompt": "All the parts are shaded. Complete. ___ halves = 1 whole",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
        "accept": [
-        "1 half"
+        "2"
        ],
+       "paper_answer": "2 halves = 1 whole",
+       "answer_full": "2 halves = 1 whole",
        "points": 1,
-       "read_aloud": "Say: \"1 half is shaded. How much more makes 1 whole?\" Point to the picture. Read the choices: \"1 third\", \"1 half\", \"2 halves\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"All the parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank halves = 1 whole\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"All the parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank halves = 1 whole\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-pre-4.png",
        "source_lesson": {
@@ -905,10 +998,10 @@
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
         "week": "W28",
-        "problem": "Exit ticket 2",
-        "helper": "BAR"
+        "problem": "You Do 1",
+        "helper": "PIE"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
      ]
@@ -926,16 +1019,22 @@
        "ccss": [
         "2.G.A.2"
        ],
-       "prompt": "1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.",
+       "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
+       "form_prompt": "Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4 squares",
-       "answer_full": "4 squares",
+       "answer": "3; 2; 6",
        "accept": [
-        "4 squares"
+        "3; 2; 6",
+        "3, 2, 6"
        ],
+       "paper_answer": "3 rows of 2",
+       "answer_full": "3 rows of 2 · 6 squares",
        "points": 1,
-       "read_aloud": "Say: \"1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-post-1.png",
        "source_lesson": {
@@ -943,7 +1042,7 @@
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
         "week": "W26",
-        "problem": "You Do 2",
+        "problem": "You Do 3",
         "helper": "rect_grid"
        },
        "how": "as in the lesson, no number to change",
@@ -955,16 +1054,21 @@
        "ccss": [
         "2.G.A.2"
        ],
-       "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
-       "kind": "text",
+       "prompt": "1. Draw lines to make 2 rows and 4 columns. 2. Count the squares.",
+       "form_prompt": "1. Draw lines to make 2 rows and 4 columns. 2. Count the squares. ___ squares",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2 rows of 5",
-       "answer_full": "2 rows of 5 · 10 squares",
+       "answer": "8",
        "accept": [
-        "2 rows of 5"
+        "8"
        ],
+       "paper_answer": "8 squares",
+       "answer_full": "8 squares",
        "points": 1,
-       "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"1. Draw lines to make 2 rows and 4 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1. Draw lines to make 2 rows and 4 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-post-2.png",
        "source_lesson": {
@@ -972,8 +1076,8 @@
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
         "week": "W26",
-        "problem": "You Do 1",
-        "helper": "rect_grid"
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -984,20 +1088,21 @@
        "ccss": [
         "2.G.A.3"
        ],
-       "prompt": "1 half is shaded. How much more makes 1 whole?",
-       "kind": "choice",
-       "choices": [
-        "1 third",
-        "1 half",
-        "2 halves"
-       ],
-       "answer": "1 half",
-       "answer_full": "1 half",
+       "prompt": "Shade more parts to make 1 whole.",
+       "form_prompt": "Shade more parts to make 1 whole. I shade ___ more thirds.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "1 half"
+        "1"
        ],
+       "paper_answer": "Shade 2 more",
+       "answer_full": "Shade 2 more. 1 third and 2 thirds make 1 whole.",
        "points": 1,
-       "read_aloud": "Say: \"1 half is shaded. How much more makes 1 whole?\" Point to the picture. Read the choices: \"1 third\", \"1 half\", \"2 halves\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"I shade blank more thirds.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"I shade blank more thirds.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-post-3.png",
        "source_lesson": {
@@ -1005,10 +1110,10 @@
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
         "week": "W28",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 2",
         "helper": "BAR"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       },
       {
@@ -1017,16 +1122,25 @@
        "ccss": [
         "2.G.A.3"
        ],
-       "prompt": "All 3 parts are shaded. Complete.",
-       "kind": "text",
-       "choices": [],
-       "answer": "3 thirds = 1 whole",
-       "answer_full": "3 thirds = 1 whole",
-       "accept": [
-        "3 thirds = 1 whole"
+       "prompt": "True or false? The shaded parts are the same amount.",
+       "form_prompt": "True or false? The shaded parts are the same amount.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "True",
+        "False"
        ],
+       "answer": "False",
+       "accept": [
+        "False",
+        "false"
+       ],
+       "paper_answer": "False",
+       "answer_full": "False. One is 1 quarter. One is 1 third.",
        "points": 1,
-       "read_aloud": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"True or false? The shaded parts are the same amount.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"True or false? The shaded parts are the same amount.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-post-4.png",
        "source_lesson": {
@@ -1034,8 +1148,8 @@
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
         "week": "W28",
-        "problem": "Exit ticket 1",
-        "helper": "BAR"
+        "problem": "You Do 6",
+        "helper": "row"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}

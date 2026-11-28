@@ -3337,7 +3337,7 @@
         "paper": "g2-place-value/standard-post.pdf",
         "key": "g2-place-value/standard-post-key.pdf",
         "items": 8,
-        "pages": 3
+        "pages": 2
        }
       }
      },
@@ -3368,7 +3368,7 @@
         "paper": "g2-place-value/priority-post.pdf",
         "key": "g2-place-value/priority-post-key.pdf",
         "items": 8,
-        "pages": 3
+        "pages": 2
        }
       }
      },
@@ -3725,13 +3725,13 @@
         "paper": "g2-length-and-perimeter/standard-pre.pdf",
         "key": "g2-length-and-perimeter/standard-pre-key.pdf",
         "items": 8,
-        "pages": 2
+        "pages": 3
        },
        "post": {
         "paper": "g2-length-and-perimeter/standard-post.pdf",
         "key": "g2-length-and-perimeter/standard-post-key.pdf",
         "items": 8,
-        "pages": 2
+        "pages": 3
        }
       }
      },
@@ -4036,7 +4036,7 @@
         "paper": "g2-statistics/essential-post.pdf",
         "key": "g2-statistics/essential-post-key.pdf",
         "items": 6,
-        "pages": 2
+        "pages": 3
        }
       }
      }
