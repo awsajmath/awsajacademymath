@@ -71,7 +71,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Plot and label P (5, 9), Q (7, 4) and R (6, 6).\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-standard-pre-1.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -87,46 +89,11 @@
         "5": "6",
         "6": "7",
         "8": "9"
-       },
-       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-standard-pre-1.png"
+       }
       },
       {
        "id": "G5_G_2-standard-pre-2",
        "n": 2,
-       "ccss": [
-        "5.G.A.1",
-        "5.G.A.2"
-       ],
-       "prompt": "These points are on an axis. Write their coordinates.",
-       "kind": "text",
-       "choices": [],
-       "answer": "D",
-       "answer_full": "D (0, 6) · E (3, 0)",
-       "accept": [
-        "D",
-        "d"
-       ],
-       "points": 1,
-       "read_aloud": "Say: \"These points are on an axis. Write their coordinates.\" Point to the picture. Read the answer line: \"D ( blank , blank ) E ( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "picture": true,
-       "source_lesson": {
-        "id": "G5_The_first_quadrant",
-        "title": "The first quadrant",
-        "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W13",
-        "problem": "You Do 3",
-        "helper": "RG"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "3",
-        "7": "6"
-       },
-       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-standard-pre-2.png"
-      },
-      {
-       "id": "G5_G_2-standard-pre-3",
-       "n": 3,
        "ccss": [
         "5.G.A.1",
         "5.G.A.2"
@@ -141,7 +108,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the coordinates of a point 4 across and 7 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -154,8 +123,40 @@
        "numbers_changed": {
         "3": "4",
         "5": "7"
+       }
+      },
+      {
+       "id": "G5_G_2-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "5.G.A.1",
+        "5.G.A.2"
+       ],
+       "prompt": "A point is on the y-axis, 7 up. Write its coordinates.",
+       "kind": "text",
+       "choices": [],
+       "answer": "(0, 7)",
+       "answer_full": "(0, 7)",
+       "accept": [
+        "(0, 7)"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"A point is on the y-axis, 7 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_The_first_quadrant",
+        "title": "The first quadrant",
+        "url": "/lessons/g5-the-first-quadrant/",
+        "week": "W13",
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
-       "image": null
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "7"
+       }
       }
      ]
     },
@@ -184,7 +185,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Plot and label P (5, 9), Q (8, 3) and R (6, 6).\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-standard-post-1.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -200,46 +203,11 @@
         "5": "6",
         "6": "8",
         "8": "9"
-       },
-       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-standard-post-1.png"
+       }
       },
       {
        "id": "G5_G_2-standard-post-2",
        "n": 2,
-       "ccss": [
-        "5.G.A.1",
-        "5.G.A.2"
-       ],
-       "prompt": "These points are on an axis. Write their coordinates.",
-       "kind": "text",
-       "choices": [],
-       "answer": "D",
-       "answer_full": "D (0, 9) · E (6, 0)",
-       "accept": [
-        "D",
-        "d"
-       ],
-       "points": 1,
-       "read_aloud": "Say: \"These points are on an axis. Write their coordinates.\" Point to the picture. Read the answer line: \"D ( blank , blank ) E ( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "picture": true,
-       "source_lesson": {
-        "id": "G5_The_first_quadrant",
-        "title": "The first quadrant",
-        "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W13",
-        "problem": "You Do 3",
-        "helper": "RG"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "6",
-        "7": "9"
-       },
-       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-standard-post-2.png"
-      },
-      {
-       "id": "G5_G_2-standard-post-3",
-       "n": 3,
        "ccss": [
         "5.G.A.1",
         "5.G.A.2"
@@ -254,7 +222,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the coordinates of a point 4 across and 6 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -267,8 +237,40 @@
        "numbers_changed": {
         "3": "4",
         "5": "6"
+       }
+      },
+      {
+       "id": "G5_G_2-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "5.G.A.1",
+        "5.G.A.2"
+       ],
+       "prompt": "A point is on the y-axis, 4 up. Write its coordinates.",
+       "kind": "text",
+       "choices": [],
+       "answer": "(0, 4)",
+       "answer_full": "(0, 4)",
+       "accept": [
+        "(0, 4)"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"A point is on the y-axis, 4 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_The_first_quadrant",
+        "title": "The first quadrant",
+        "url": "/lessons/g5-the-first-quadrant/",
+        "week": "W13",
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
-       "image": null
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "4"
+       }
       }
      ]
     }
@@ -321,7 +323,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Plot and label P (5, 9), Q (7, 4) and R (6, 6).\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-priority-pre-1.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -337,46 +341,11 @@
         "5": "6",
         "6": "7",
         "8": "9"
-       },
-       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-priority-pre-1.png"
+       }
       },
       {
        "id": "G5_G_2-priority-pre-2",
        "n": 2,
-       "ccss": [
-        "5.G.A.1",
-        "5.G.A.2"
-       ],
-       "prompt": "These points are on an axis. Write their coordinates.",
-       "kind": "text",
-       "choices": [],
-       "answer": "D",
-       "answer_full": "D (0, 6) · E (3, 0)",
-       "accept": [
-        "D",
-        "d"
-       ],
-       "points": 1,
-       "read_aloud": "Say: \"These points are on an axis. Write their coordinates.\" Point to the picture. Read the answer line: \"D ( blank , blank ) E ( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "picture": true,
-       "source_lesson": {
-        "id": "G5_The_first_quadrant",
-        "title": "The first quadrant",
-        "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W13",
-        "problem": "You Do 3",
-        "helper": "RG"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "3",
-        "7": "6"
-       },
-       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-priority-pre-2.png"
-      },
-      {
-       "id": "G5_G_2-priority-pre-3",
-       "n": 3,
        "ccss": [
         "5.G.A.1",
         "5.G.A.2"
@@ -391,7 +360,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the coordinates of a point 4 across and 7 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -404,8 +375,40 @@
        "numbers_changed": {
         "3": "4",
         "5": "7"
+       }
+      },
+      {
+       "id": "G5_G_2-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "5.G.A.1",
+        "5.G.A.2"
+       ],
+       "prompt": "A point is on the y-axis, 7 up. Write its coordinates.",
+       "kind": "text",
+       "choices": [],
+       "answer": "(0, 7)",
+       "answer_full": "(0, 7)",
+       "accept": [
+        "(0, 7)"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"A point is on the y-axis, 7 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_The_first_quadrant",
+        "title": "The first quadrant",
+        "url": "/lessons/g5-the-first-quadrant/",
+        "week": "W13",
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
-       "image": null
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "7"
+       }
       }
      ]
     },
@@ -434,7 +437,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Plot and label P (5, 9), Q (8, 3) and R (6, 6).\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-priority-post-1.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -450,46 +455,11 @@
         "5": "6",
         "6": "8",
         "8": "9"
-       },
-       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-priority-post-1.png"
+       }
       },
       {
        "id": "G5_G_2-priority-post-2",
        "n": 2,
-       "ccss": [
-        "5.G.A.1",
-        "5.G.A.2"
-       ],
-       "prompt": "These points are on an axis. Write their coordinates.",
-       "kind": "text",
-       "choices": [],
-       "answer": "D",
-       "answer_full": "D (0, 9) · E (6, 0)",
-       "accept": [
-        "D",
-        "d"
-       ],
-       "points": 1,
-       "read_aloud": "Say: \"These points are on an axis. Write their coordinates.\" Point to the picture. Read the answer line: \"D ( blank , blank ) E ( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "picture": true,
-       "source_lesson": {
-        "id": "G5_The_first_quadrant",
-        "title": "The first quadrant",
-        "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W13",
-        "problem": "You Do 3",
-        "helper": "RG"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "6",
-        "7": "9"
-       },
-       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-priority-post-2.png"
-      },
-      {
-       "id": "G5_G_2-priority-post-3",
-       "n": 3,
        "ccss": [
         "5.G.A.1",
         "5.G.A.2"
@@ -504,7 +474,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the coordinates of a point 4 across and 6 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -517,8 +489,40 @@
        "numbers_changed": {
         "3": "4",
         "5": "6"
+       }
+      },
+      {
+       "id": "G5_G_2-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "5.G.A.1",
+        "5.G.A.2"
+       ],
+       "prompt": "A point is on the y-axis, 4 up. Write its coordinates.",
+       "kind": "text",
+       "choices": [],
+       "answer": "(0, 4)",
+       "answer_full": "(0, 4)",
+       "accept": [
+        "(0, 4)"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"A point is on the y-axis, 4 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_The_first_quadrant",
+        "title": "The first quadrant",
+        "url": "/lessons/g5-the-first-quadrant/",
+        "week": "W13",
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
-       "image": null
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "4"
+       }
       }
      ]
     }
@@ -571,7 +575,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Plot and label P (5, 9), Q (7, 4) and R (6, 6).\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-essential-pre-1.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -587,46 +593,11 @@
         "5": "6",
         "6": "7",
         "8": "9"
-       },
-       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-essential-pre-1.png"
+       }
       },
       {
        "id": "G5_G_2-essential-pre-2",
        "n": 2,
-       "ccss": [
-        "5.G.A.1",
-        "5.G.A.2"
-       ],
-       "prompt": "These points are on an axis. Write their coordinates.",
-       "kind": "text",
-       "choices": [],
-       "answer": "D",
-       "answer_full": "D (0, 6) · E (3, 0)",
-       "accept": [
-        "D",
-        "d"
-       ],
-       "points": 1,
-       "read_aloud": "Say: \"These points are on an axis. Write their coordinates.\" Point to the picture. Read the answer line: \"D ( blank , blank ) E ( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "picture": true,
-       "source_lesson": {
-        "id": "G5_The_first_quadrant",
-        "title": "The first quadrant",
-        "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W12",
-        "problem": "You Do 3",
-        "helper": "RG"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "3",
-        "7": "6"
-       },
-       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-essential-pre-2.png"
-      },
-      {
-       "id": "G5_G_2-essential-pre-3",
-       "n": 3,
        "ccss": [
         "5.G.A.1",
         "5.G.A.2"
@@ -641,7 +612,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the coordinates of a point 4 across and 7 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -654,8 +627,40 @@
        "numbers_changed": {
         "3": "4",
         "5": "7"
+       }
+      },
+      {
+       "id": "G5_G_2-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "5.G.A.1",
+        "5.G.A.2"
+       ],
+       "prompt": "A point is on the y-axis, 7 up. Write its coordinates.",
+       "kind": "text",
+       "choices": [],
+       "answer": "(0, 7)",
+       "answer_full": "(0, 7)",
+       "accept": [
+        "(0, 7)"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"A point is on the y-axis, 7 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_The_first_quadrant",
+        "title": "The first quadrant",
+        "url": "/lessons/g5-the-first-quadrant/",
+        "week": "W12",
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
-       "image": null
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "7"
+       }
       }
      ]
     },
@@ -684,7 +689,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Plot and label P (5, 9), Q (8, 3) and R (6, 6).\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-essential-post-1.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -700,46 +707,11 @@
         "5": "6",
         "6": "8",
         "8": "9"
-       },
-       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-essential-post-1.png"
+       }
       },
       {
        "id": "G5_G_2-essential-post-2",
        "n": 2,
-       "ccss": [
-        "5.G.A.1",
-        "5.G.A.2"
-       ],
-       "prompt": "These points are on an axis. Write their coordinates.",
-       "kind": "text",
-       "choices": [],
-       "answer": "D",
-       "answer_full": "D (0, 9) · E (6, 0)",
-       "accept": [
-        "D",
-        "d"
-       ],
-       "points": 1,
-       "read_aloud": "Say: \"These points are on an axis. Write their coordinates.\" Point to the picture. Read the answer line: \"D ( blank , blank ) E ( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "picture": true,
-       "source_lesson": {
-        "id": "G5_The_first_quadrant",
-        "title": "The first quadrant",
-        "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W12",
-        "problem": "You Do 3",
-        "helper": "RG"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "6",
-        "7": "9"
-       },
-       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-essential-post-2.png"
-      },
-      {
-       "id": "G5_G_2-essential-post-3",
-       "n": 3,
        "ccss": [
         "5.G.A.1",
         "5.G.A.2"
@@ -754,7 +726,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the coordinates of a point 4 across and 6 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -767,8 +741,40 @@
        "numbers_changed": {
         "3": "4",
         "5": "6"
+       }
+      },
+      {
+       "id": "G5_G_2-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "5.G.A.1",
+        "5.G.A.2"
+       ],
+       "prompt": "A point is on the y-axis, 4 up. Write its coordinates.",
+       "kind": "text",
+       "choices": [],
+       "answer": "(0, 4)",
+       "answer_full": "(0, 4)",
+       "accept": [
+        "(0, 4)"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"A point is on the y-axis, 4 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_The_first_quadrant",
+        "title": "The first quadrant",
+        "url": "/lessons/g5-the-first-quadrant/",
+        "week": "W12",
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
-       "image": null
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "4"
+       }
       }
      ]
     }

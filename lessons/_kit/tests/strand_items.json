@@ -1102,7 +1102,7 @@
    "ccss": [
     "3.OA.D.8"
    ],
-   "prompt": "Find how many eggs are left after 5 are used.",
+   "prompt": "Find how many eggs are left from 4 boxes of 7 after 5 are used.",
    "answer": "23",
    "accept": [
     "23",
@@ -1127,7 +1127,7 @@
    },
    "review": [
     {
-     "change": "prompt was 15 words; the bar shows 4 × 7 (the read-aloud line keeps the story)",
+     "change": "prompt was 15 words; 14 words keep the boxes of eggs (the online Form has no read-aloud line, and the bar only shows 4 × 7)",
      "flag": false
     }
    ]
@@ -1227,7 +1227,7 @@
    "ccss": [
     "3.OA.D.8"
    ],
-   "prompt": "Find how many apples are left after 6 are eaten.",
+   "prompt": "Find how many apples are left from 3 bags of 8 after 6 are eaten.",
    "answer": "18",
    "accept": [
     "18",
@@ -1251,7 +1251,7 @@
    },
    "review": [
     {
-     "change": "prompt was 15 words; the bar shows 3 × 8 (the read-aloud line keeps the story)",
+     "change": "prompt was 15 words; 14 words keep the bags of apples (the online Form has no read-aloud line, and the bar only shows 3 × 8)",
      "flag": false
     }
    ]
@@ -7033,7 +7033,7 @@
    "ccss": [
     "K.MD.A.2"
    ],
-   "prompt": "Circle the container with the greater capacity.",
+   "prompt": "Choose the container that holds more.",
    "answer": "B",
    "accept": [
     "B",
@@ -7047,7 +7047,7 @@
     "B"
    ],
    "picture": "holds_row([('mug', 3, 'A'), ('bucket', 6, 'B')]): a mug (3 cups) and a bucket (6 cups), letters A and B",
-   "read_aloud": "Look at A and B. Count the cups each one holds. Circle the container with the greater capacity.",
+   "read_aloud": "Look at A and B. Count the cups each one holds. Which one holds more, A or B?",
    "role": "Core of the grade's units: compare capacity",
    "source_lesson": "k-compare-capacity",
    "source_title": "Compare capacity",
@@ -7158,7 +7158,7 @@
    "ccss": [
     "K.MD.A.2"
    ],
-   "prompt": "Circle the container with the greater capacity.",
+   "prompt": "Choose the container that holds more.",
    "answer": "A",
    "accept": [
     "A",
@@ -7172,7 +7172,7 @@
     "B"
    ],
    "picture": "holds_row([('pot', 5, 'A'), ('glass', 2, 'B')]): a pot (5 cups) and a glass (2 cups), letters A and B",
-   "read_aloud": "Look at A and B. Count the cups each one holds. Circle the container with the greater capacity.",
+   "read_aloud": "Look at A and B. Count the cups each one holds. Which one holds more, A or B?",
    "role": "Core of the grade's units: compare capacity",
    "source_lesson": "k-compare-capacity",
    "source_title": "Compare capacity",
@@ -10896,7 +10896,7 @@
    "ccss": [
     "1.MD.C.4"
    ],
-   "prompt": "Find how many more like yellow than red.",
+   "prompt": "Find how many more children like yellow than red.",
    "answer": "5",
    "accept": [
     "5",
@@ -10920,7 +10920,13 @@
    "render": {
     "svg": "blocks(['yellow', 'red'], [9, 4], top=12, cw=110, bh=20, cols=['#ffd84d', '#ef7f6c'])",
     "minh": 60
-   }
+   },
+   "review": [
+    {
+     "change": "\"how many more like yellow\" had no subject; parallel to Form A",
+     "flag": false
+    }
+   ]
   },
   {
    "id": "STA-G2-A1",

@@ -358,7 +358,7 @@
        "ccss": [
         "3.OA.D.8"
        ],
-       "prompt": "Find how many eggs are left after 5 are used.",
+       "prompt": "Find how many eggs are left from 4 boxes of 7 after 5 are used.",
        "kind": "number",
        "choices": [],
        "answer": "23",
@@ -845,7 +845,7 @@
        "ccss": [
         "3.OA.D.8"
        ],
-       "prompt": "Find how many apples are left after 6 are eaten.",
+       "prompt": "Find how many apples are left from 3 bags of 8 after 6 are eaten.",
        "kind": "number",
        "choices": [],
        "answer": "18",

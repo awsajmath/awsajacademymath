@@ -106,6 +106,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"The bottle is half full. 200 mL is inside. Estimate the capacity.\" Point to the picture. Read the answer line: \"about blank mL\". Do not read out numbers that are only in the picture.",
+       "answer_line": "about ___ mL",
        "picture": true,
        "image": "/lessons/tests/g4-volume/img/G4_MD_4-standard-pre-1.png",
        "source_lesson": {
@@ -140,6 +141,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Read the jug. The jug holds 1,000 mL when full.\" Point to the picture. Read the answer line: \"Volume: blank mL Capacity: blank mL\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Volume: ___ mL Capacity: ___ mL",
        "picture": true,
        "image": "/lessons/tests/g4-volume/img/G4_MD_4-standard-pre-2.png",
        "source_lesson": {
@@ -161,33 +163,33 @@
        "ccss": [
         "3.MD.A.2"
        ],
-       "prompt": "The tank is a quarter full. 240 mL is inside. Estimate the capacity.",
+       "prompt": "A 700 mL carton fills a glass to half full. Estimate the capacity of the glass.",
        "kind": "measure",
        "choices": [],
-       "answer": "1,600 mL = 1 L",
-       "answer_full": "1,600 mL = 1 L",
+       "answer": "1,400 mL",
+       "answer_full": "1,400 mL (1 L)",
        "accept": [
-        "1,600 mL = 1 L",
-        "1600 mL = 1 L",
-        "1,600"
+        "1,400 mL",
+        "1400 mL",
+        "1,400"
        ],
        "points": 1,
-       "read_aloud": "Say: \"The tank is a quarter full. 240 mL is inside. Estimate the capacity.\" Point to the picture. Read the answer line: \"blank mL = blank L\". Do not read out numbers that are only in the picture.",
-       "picture": true,
-       "image": "/lessons/tests/g4-volume/img/G4_MD_4-standard-pre-3.png",
+       "read_aloud": "Say: \"A 700 mL carton fills a glass to half full. Estimate the capacity of the glass.\" Read the answer line: \"about blank mL\". Do not read out numbers that are only in the picture.",
+       "answer_line": "about ___ mL",
+       "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Estimate_capacity",
         "title": "Estimate capacity",
         "url": "/lessons/g4-estimate-capacity/",
         "week": "W32",
-        "problem": "You Do 4",
-        "helper": "cont"
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "250": "240",
-        "0.25": "0.15",
-        "1000": "1600"
+        "500": "700",
+        "1000": "1400"
        }
       }
      ]
@@ -216,6 +218,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"The bottle is half full. 100 mL is inside. Estimate the capacity.\" Point to the picture. Read the answer line: \"about blank mL\". Do not read out numbers that are only in the picture.",
+       "answer_line": "about ___ mL",
        "picture": true,
        "image": "/lessons/tests/g4-volume/img/G4_MD_4-standard-post-1.png",
        "source_lesson": {
@@ -250,6 +253,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Read the jug. The jug holds 1,000 mL when full.\" Point to the picture. Read the answer line: \"Volume: blank mL Capacity: blank mL\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Volume: ___ mL Capacity: ___ mL",
        "picture": true,
        "image": "/lessons/tests/g4-volume/img/G4_MD_4-standard-post-2.png",
        "source_lesson": {
@@ -271,33 +275,33 @@
        "ccss": [
         "3.MD.A.2"
        ],
-       "prompt": "The tank is a quarter full. 270 mL is inside. Estimate the capacity.",
+       "prompt": "A 800 mL carton fills a glass to half full. Estimate the capacity of the glass.",
        "kind": "measure",
        "choices": [],
-       "answer": "1,800 mL = 1 L",
-       "answer_full": "1,800 mL = 1 L",
+       "answer": "1,600 mL",
+       "answer_full": "1,600 mL (1 L)",
        "accept": [
-        "1,800 mL = 1 L",
-        "1800 mL = 1 L",
-        "1,800"
+        "1,600 mL",
+        "1600 mL",
+        "1,600"
        ],
        "points": 1,
-       "read_aloud": "Say: \"The tank is a quarter full. 270 mL is inside. Estimate the capacity.\" Point to the picture. Read the answer line: \"blank mL = blank L\". Do not read out numbers that are only in the picture.",
-       "picture": true,
-       "image": "/lessons/tests/g4-volume/img/G4_MD_4-standard-post-3.png",
+       "read_aloud": "Say: \"A 800 mL carton fills a glass to half full. Estimate the capacity of the glass.\" Read the answer line: \"about blank mL\". Do not read out numbers that are only in the picture.",
+       "answer_line": "about ___ mL",
+       "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Estimate_capacity",
         "title": "Estimate capacity",
         "url": "/lessons/g4-estimate-capacity/",
         "week": "W32",
-        "problem": "You Do 4",
-        "helper": "cont"
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "250": "270",
-        "0.25": "0.15",
-        "1000": "1800"
+        "500": "800",
+        "1000": "1600"
        }
       }
      ]

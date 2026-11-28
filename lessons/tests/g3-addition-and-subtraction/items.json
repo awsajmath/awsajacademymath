@@ -109,6 +109,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-standard-pre-1.png",
        "source_lesson": {
@@ -142,6 +143,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-standard-pre-2.png",
        "source_lesson": {
@@ -175,6 +177,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-standard-pre-3.png",
        "source_lesson": {
@@ -208,6 +211,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Subtract 624 − 285.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-standard-pre-4.png",
        "source_lesson": {
@@ -242,6 +246,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"A school has 405 books. It buys 138 more. Find how many books it has now.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ books",
        "picture": true,
        "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-standard-pre-5.png",
        "source_lesson": {
@@ -284,6 +289,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-standard-post-1.png",
        "source_lesson": {
@@ -317,6 +323,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-standard-post-2.png",
        "source_lesson": {
@@ -350,6 +357,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-standard-post-3.png",
        "source_lesson": {
@@ -383,6 +391,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Subtract 644 − 255.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-standard-post-4.png",
        "source_lesson": {
@@ -417,6 +426,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"A school has 405 books. It buys 338 more. Find how many books it has now.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ books",
        "picture": true,
        "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-standard-post-5.png",
        "source_lesson": {
@@ -523,6 +533,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-priority-pre-1.png",
        "source_lesson": {
@@ -556,6 +567,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-priority-pre-2.png",
        "source_lesson": {
@@ -589,6 +601,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-priority-pre-3.png",
        "source_lesson": {
@@ -622,6 +635,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Subtract 624 − 285.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-priority-pre-4.png",
        "source_lesson": {
@@ -656,6 +670,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"A school has 405 books. It buys 138 more. Find how many books it has now.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ books",
        "picture": true,
        "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-priority-pre-5.png",
        "source_lesson": {
@@ -698,6 +713,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-priority-post-1.png",
        "source_lesson": {
@@ -731,6 +747,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-priority-post-2.png",
        "source_lesson": {
@@ -764,6 +781,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-priority-post-3.png",
        "source_lesson": {
@@ -797,6 +815,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Subtract 644 − 255.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-priority-post-4.png",
        "source_lesson": {
@@ -831,6 +850,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"A school has 405 books. It buys 338 more. Find how many books it has now.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ books",
        "picture": true,
        "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-priority-post-5.png",
        "source_lesson": {
@@ -937,6 +957,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-essential-pre-1.png",
        "source_lesson": {
@@ -970,6 +991,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-essential-pre-2.png",
        "source_lesson": {
@@ -1003,6 +1025,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-essential-pre-3.png",
        "source_lesson": {
@@ -1036,6 +1059,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Subtract 624 − 285.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-essential-pre-4.png",
        "source_lesson": {
@@ -1070,6 +1094,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"A school has 405 books. It buys 138 more. Find how many books it has now.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ books",
        "picture": true,
        "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-essential-pre-5.png",
        "source_lesson": {
@@ -1112,6 +1137,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-essential-post-1.png",
        "source_lesson": {
@@ -1145,6 +1171,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-essential-post-2.png",
        "source_lesson": {
@@ -1178,6 +1205,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-essential-post-3.png",
        "source_lesson": {
@@ -1211,6 +1239,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Subtract 644 − 255.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-essential-post-4.png",
        "source_lesson": {
@@ -1245,6 +1274,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"A school has 405 books. It buys 338 more. Find how many books it has now.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ books",
        "picture": true,
        "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-essential-post-5.png",
        "source_lesson": {

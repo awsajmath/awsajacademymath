@@ -191,6 +191,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"How long is the line?\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ cm",
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-pre-1.png",
        "source_lesson": {
@@ -222,6 +223,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Name the shape. How do you know?\" Point to the picture. Read the answer line: \"It is a blank . It has blank straight sides.\". Do not read out numbers that are only in the picture.",
+       "answer_line": "It is a ___ . It has ___ straight sides.",
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-pre-2.png",
        "source_lesson": {
@@ -251,6 +253,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ faces ___ edges ___ vertices",
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-pre-3.png",
        "source_lesson": {
@@ -286,6 +289,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"The minute hand turns from 12 to 9. Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) half turn clockwise\", \"c) three-quarter turn clockwise\". Do not read out numbers that are only in the picture.",
+       "answer_line": "a) quarter turn clockwise b) half turn clockwise c) three-quarter turn clockwise",
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-pre-4.png",
        "source_lesson": {
@@ -316,6 +320,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"How many straws and clay balls make a square-based pyramid?\" Point to the picture. Read the answer line: \"blank straws blank clay balls\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ straws ___ clay balls",
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-pre-5.png",
        "source_lesson": {
@@ -346,6 +351,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Is this a right angle? How do you know?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": "Yes No",
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-pre-6.png",
        "source_lesson": {
@@ -376,6 +382,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Draw a square. Each side is 3 squares long.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-pre-7.png",
        "source_lesson": {
@@ -417,6 +424,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"How long is the line?\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ cm",
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-post-1.png",
        "source_lesson": {
@@ -449,6 +457,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Is this shape a triangle? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": "Yes No A triangle has 3 straight curved sides.",
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-post-2.png",
        "source_lesson": {
@@ -478,6 +487,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "answer_line": "It is a ___ .",
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-post-3.png",
        "source_lesson": {
@@ -513,6 +523,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) quarter turn counterclockwise\", \"c) half turn clockwise\". Do not read out numbers that are only in the picture.",
+       "answer_line": "a) quarter turn clockwise b) quarter turn counterclockwise c) half turn clockwise",
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-post-4.png",
        "source_lesson": {
@@ -543,6 +554,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Count the straws and the clay balls.\" Point to the picture. Read the answer line: \"blank straws blank clay balls\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ straws ___ clay balls",
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-post-5.png",
        "source_lesson": {
@@ -573,6 +585,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Is this a right angle?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": "Yes No",
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-post-6.png",
        "source_lesson": {
@@ -603,6 +616,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Draw a square. Each side is 4 squares long.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-post-7.png",
        "source_lesson": {
@@ -754,6 +768,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Name the shape. How do you know?\" Point to the picture. Read the answer line: \"It is a blank . It has blank straight sides.\". Do not read out numbers that are only in the picture.",
+       "answer_line": "It is a ___ . It has ___ straight sides.",
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-pre-1.png",
        "source_lesson": {
@@ -783,6 +798,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ faces ___ edges ___ vertices",
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-pre-2.png",
        "source_lesson": {
@@ -818,6 +834,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"The minute hand turns from 12 to 9. Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) half turn clockwise\", \"c) three-quarter turn clockwise\". Do not read out numbers that are only in the picture.",
+       "answer_line": "a) quarter turn clockwise b) half turn clockwise c) three-quarter turn clockwise",
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-pre-3.png",
        "source_lesson": {
@@ -848,6 +865,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Is this a right angle? How do you know?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": "Yes No",
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-pre-4.png",
        "source_lesson": {
@@ -878,6 +896,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Draw a square. Each side is 3 squares long.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-pre-5.png",
        "source_lesson": {
@@ -919,6 +938,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Is this shape a triangle? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": "Yes No A triangle has 3 straight curved sides.",
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-post-1.png",
        "source_lesson": {
@@ -948,6 +968,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "answer_line": "It is a ___ .",
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-post-2.png",
        "source_lesson": {
@@ -983,6 +1004,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) quarter turn counterclockwise\", \"c) half turn clockwise\". Do not read out numbers that are only in the picture.",
+       "answer_line": "a) quarter turn clockwise b) quarter turn counterclockwise c) half turn clockwise",
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-post-3.png",
        "source_lesson": {
@@ -1013,6 +1035,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Is this a right angle?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": "Yes No",
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-post-4.png",
        "source_lesson": {
@@ -1043,6 +1066,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Draw a square. Each side is 4 squares long.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-post-5.png",
        "source_lesson": {
@@ -1194,6 +1218,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Name the shape. How do you know?\" Point to the picture. Read the answer line: \"It is a blank . It has blank straight sides.\". Do not read out numbers that are only in the picture.",
+       "answer_line": "It is a ___ . It has ___ straight sides.",
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-pre-1.png",
        "source_lesson": {
@@ -1223,6 +1248,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ faces ___ edges ___ vertices",
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-pre-2.png",
        "source_lesson": {
@@ -1258,6 +1284,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"The minute hand turns from 12 to 9. Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) half turn clockwise\", \"c) three-quarter turn clockwise\". Do not read out numbers that are only in the picture.",
+       "answer_line": "a) quarter turn clockwise b) half turn clockwise c) three-quarter turn clockwise",
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-pre-3.png",
        "source_lesson": {
@@ -1288,6 +1315,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Is this a right angle? How do you know?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": "Yes No",
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-pre-4.png",
        "source_lesson": {
@@ -1318,6 +1346,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Draw a square. Each side is 3 squares long.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-pre-5.png",
        "source_lesson": {
@@ -1359,6 +1388,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Is this shape a triangle? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": "Yes No A triangle has 3 straight curved sides.",
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-post-1.png",
        "source_lesson": {
@@ -1388,6 +1418,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "answer_line": "It is a ___ .",
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-post-2.png",
        "source_lesson": {
@@ -1423,6 +1454,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) quarter turn counterclockwise\", \"c) half turn clockwise\". Do not read out numbers that are only in the picture.",
+       "answer_line": "a) quarter turn clockwise b) quarter turn counterclockwise c) half turn clockwise",
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-post-3.png",
        "source_lesson": {
@@ -1453,6 +1485,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Is this a right angle?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": "Yes No",
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-post-4.png",
        "source_lesson": {
@@ -1483,6 +1516,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Draw a square. Each side is 4 squares long.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-post-5.png",
        "source_lesson": {

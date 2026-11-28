@@ -272,7 +272,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find 112 × 33. Complete the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-1.png",
        "source_lesson": {
         "id": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
         "title": "Multiply up to a 4-digit number by a 2-digit number",
@@ -288,8 +290,7 @@
         "936": "336",
         "7176": "3696",
         "6240": "3360"
-       },
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-1.png"
+       }
       },
       {
        "id": "G5_NBT_2-standard-pre-2",
@@ -308,7 +309,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find 6,552 ÷ 6. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-2.png",
        "source_lesson": {
         "id": "G5_Short_division",
         "title": "Short division",
@@ -322,8 +325,7 @@
         "4": "6",
         "6252": "6552",
         "1563": "1092"
-       },
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-2.png"
+       }
       },
       {
        "id": "G5_NBT_2-standard-pre-3",
@@ -342,7 +344,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Use a part-whole model: 858 ÷ 2.\" Point to the picture. Read the answer line: \"800 ÷ 2 = blank 58 ÷ 2 = blank 858 ÷ 2 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "800 ÷ 2 = ___ 58 ÷ 2 = ___ 858 ÷ 2 = ___",
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-3.png",
        "source_lesson": {
         "id": "G5_Solve_problems_with_division",
         "title": "Solve problems with division",
@@ -359,8 +363,7 @@
         "217": "429",
         "17": "29",
         "200": "400"
-       },
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-3.png"
+       }
       },
       {
        "id": "G5_NBT_2-standard-pre-4",
@@ -379,7 +382,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Use 18 × 10 = 180.\" Read the answer line: \"I know: 18 × 10 = 180 18 × 9 = 180 − blank = blank 18 × 11 = 180 + blank = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "I know: 18 × 10 = 180 18 × 9 = 180 − ___ = ___ 18 × 11 = 180 + ___ = ___",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Reason_from_known_facts",
         "title": "Reason from known facts",
@@ -394,8 +399,7 @@
         "480": "180",
         "528": "198",
         "432": "162"
-       },
-       "image": null
+       }
       },
       {
        "id": "G5_NBT_2-standard-pre-5",
@@ -413,7 +417,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Follow the arrows. 6.7 × 10 = ?\" Point to the picture. Read the answer line: \"6.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "6.7 × 10 = ___",
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-5.png",
        "source_lesson": {
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
@@ -426,8 +432,7 @@
        "numbers_changed": {
         "5.7": "6.7",
         "57": "67"
-       },
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-5.png"
+       }
       },
       {
        "id": "G5_NBT_2-standard-pre-6",
@@ -446,7 +451,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Follow the arrows. 94 ÷ 10 = ?\" Point to the picture. Read the answer line: \"94 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "94 ÷ 10 = ___",
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-6.png",
        "source_lesson": {
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -459,8 +466,7 @@
        "numbers_changed": {
         "64": "94",
         "6.4": "9.4"
-       },
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-6.png"
+       }
       },
       {
        "id": "G5_NBT_2-standard-pre-7",
@@ -480,7 +486,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Round and adjust: QR 79 + QR 89\" Read the answer line: \"QR 80 + QR 90 = blank QR 79 + QR 89 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "QR 80 + QR 90 = ___ QR 79 + QR 89 = ___",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Mental_calculations_and_estimation",
         "title": "Mental calculations and estimation",
@@ -497,8 +505,7 @@
         "80": "90",
         "128": "168",
         "130": "170"
-       },
-       "image": null
+       }
       },
       {
        "id": "G5_NBT_2-standard-pre-8",
@@ -516,7 +523,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Work it out: 25 + 9 × 13\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-8.png",
        "source_lesson": {
         "id": "G5_Order_of_operations",
         "title": "Order of operations",
@@ -526,8 +535,7 @@
         "helper": "Q"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-8.png"
+       "numbers_changed": {}
       }
      ]
     },
@@ -556,7 +564,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find 292 × 13. Complete the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-1.png",
        "source_lesson": {
         "id": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
         "title": "Multiply up to a 4-digit number by a 2-digit number",
@@ -572,8 +582,7 @@
         "936": "876",
         "7176": "3796",
         "6240": "2920"
-       },
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-1.png"
+       }
       },
       {
        "id": "G5_NBT_2-standard-post-2",
@@ -592,7 +601,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find 9,252 ÷ 6. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-2.png",
        "source_lesson": {
         "id": "G5_Short_division",
         "title": "Short division",
@@ -606,8 +617,7 @@
         "4": "6",
         "6252": "9252",
         "1563": "1542"
-       },
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-2.png"
+       }
       },
       {
        "id": "G5_NBT_2-standard-post-3",
@@ -626,7 +636,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Use a part-whole model: 838 ÷ 2.\" Point to the picture. Read the answer line: \"800 ÷ 2 = blank 38 ÷ 2 = blank 838 ÷ 2 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "800 ÷ 2 = ___ 38 ÷ 2 = ___ 838 ÷ 2 = ___",
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-3.png",
        "source_lesson": {
         "id": "G5_Solve_problems_with_division",
         "title": "Solve problems with division",
@@ -643,8 +655,7 @@
         "217": "419",
         "17": "19",
         "200": "400"
-       },
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-3.png"
+       }
       },
       {
        "id": "G5_NBT_2-standard-post-4",
@@ -663,7 +674,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Use 68 × 10 = 680.\" Read the answer line: \"I know: 68 × 10 = 680 68 × 9 = 680 − blank = blank 68 × 11 = 680 + blank = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "I know: 68 × 10 = 680 68 × 9 = 680 − ___ = ___ 68 × 11 = 680 + ___ = ___",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Reason_from_known_facts",
         "title": "Reason from known facts",
@@ -678,8 +691,7 @@
         "480": "680",
         "528": "748",
         "432": "612"
-       },
-       "image": null
+       }
       },
       {
        "id": "G5_NBT_2-standard-post-5",
@@ -697,7 +709,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Follow the arrows. 8.7 × 10 = ?\" Point to the picture. Read the answer line: \"8.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "8.7 × 10 = ___",
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-5.png",
        "source_lesson": {
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
@@ -710,8 +724,7 @@
        "numbers_changed": {
         "5.7": "8.7",
         "57": "87"
-       },
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-5.png"
+       }
       },
       {
        "id": "G5_NBT_2-standard-post-6",
@@ -730,7 +743,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Follow the arrows. 74 ÷ 10 = ?\" Point to the picture. Read the answer line: \"74 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "74 ÷ 10 = ___",
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-6.png",
        "source_lesson": {
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -743,8 +758,7 @@
        "numbers_changed": {
         "64": "74",
         "6.4": "7.4"
-       },
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-6.png"
+       }
       },
       {
        "id": "G5_NBT_2-standard-post-7",
@@ -764,7 +778,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Round and adjust: QR 29 + QR 89\" Read the answer line: \"QR 30 + QR 90 = blank QR 29 + QR 89 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "QR 30 + QR 90 = ___ QR 29 + QR 89 = ___",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Mental_calculations_and_estimation",
         "title": "Mental calculations and estimation",
@@ -781,8 +797,7 @@
         "80": "90",
         "128": "118",
         "130": "120"
-       },
-       "image": null
+       }
       },
       {
        "id": "G5_NBT_2-standard-post-8",
@@ -800,7 +815,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Number the steps. Then work it out.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-8.png",
        "source_lesson": {
         "id": "G5_Order_of_operations",
         "title": "Order of operations",
@@ -810,8 +827,7 @@
         "helper": "Q"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-8.png"
+       "numbers_changed": {}
       }
      ]
     }
@@ -1065,7 +1081,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find 112 × 33. Complete the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-1.png",
        "source_lesson": {
         "id": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
         "title": "Multiply up to a 4-digit number by a 2-digit number",
@@ -1081,8 +1099,7 @@
         "936": "336",
         "7176": "3696",
         "6240": "3360"
-       },
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-1.png"
+       }
       },
       {
        "id": "G5_NBT_2-priority-pre-2",
@@ -1101,7 +1118,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find 6,552 ÷ 6. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-2.png",
        "source_lesson": {
         "id": "G5_Short_division",
         "title": "Short division",
@@ -1115,8 +1134,7 @@
         "4": "6",
         "6252": "6552",
         "1563": "1092"
-       },
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-2.png"
+       }
       },
       {
        "id": "G5_NBT_2-priority-pre-3",
@@ -1135,7 +1153,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Use a part-whole model: 858 ÷ 2.\" Point to the picture. Read the answer line: \"800 ÷ 2 = blank 58 ÷ 2 = blank 858 ÷ 2 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "800 ÷ 2 = ___ 58 ÷ 2 = ___ 858 ÷ 2 = ___",
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-3.png",
        "source_lesson": {
         "id": "G5_Solve_problems_with_division",
         "title": "Solve problems with division",
@@ -1152,8 +1172,7 @@
         "217": "429",
         "17": "29",
         "200": "400"
-       },
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-3.png"
+       }
       },
       {
        "id": "G5_NBT_2-priority-pre-4",
@@ -1172,7 +1191,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Use 18 × 10 = 180.\" Read the answer line: \"I know: 18 × 10 = 180 18 × 9 = 180 − blank = blank 18 × 11 = 180 + blank = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "I know: 18 × 10 = 180 18 × 9 = 180 − ___ = ___ 18 × 11 = 180 + ___ = ___",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Reason_from_known_facts",
         "title": "Reason from known facts",
@@ -1187,8 +1208,7 @@
         "480": "180",
         "528": "198",
         "432": "162"
-       },
-       "image": null
+       }
       },
       {
        "id": "G5_NBT_2-priority-pre-5",
@@ -1206,7 +1226,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Follow the arrows. 6.7 × 10 = ?\" Point to the picture. Read the answer line: \"6.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "6.7 × 10 = ___",
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-5.png",
        "source_lesson": {
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
@@ -1219,8 +1241,7 @@
        "numbers_changed": {
         "5.7": "6.7",
         "57": "67"
-       },
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-5.png"
+       }
       },
       {
        "id": "G5_NBT_2-priority-pre-6",
@@ -1239,7 +1260,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Follow the arrows. 94 ÷ 10 = ?\" Point to the picture. Read the answer line: \"94 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "94 ÷ 10 = ___",
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-6.png",
        "source_lesson": {
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -1252,8 +1275,7 @@
        "numbers_changed": {
         "64": "94",
         "6.4": "9.4"
-       },
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-6.png"
+       }
       },
       {
        "id": "G5_NBT_2-priority-pre-7",
@@ -1273,7 +1295,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Round and adjust: QR 79 + QR 89\" Read the answer line: \"QR 80 + QR 90 = blank QR 79 + QR 89 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "QR 80 + QR 90 = ___ QR 79 + QR 89 = ___",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Mental_calculations_and_estimation",
         "title": "Mental calculations and estimation",
@@ -1290,8 +1314,7 @@
         "80": "90",
         "128": "168",
         "130": "170"
-       },
-       "image": null
+       }
       },
       {
        "id": "G5_NBT_2-priority-pre-8",
@@ -1309,7 +1332,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Work it out: 25 + 9 × 13\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-8.png",
        "source_lesson": {
         "id": "G5_Order_of_operations",
         "title": "Order of operations",
@@ -1319,8 +1344,7 @@
         "helper": "Q"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-8.png"
+       "numbers_changed": {}
       }
      ]
     },
@@ -1349,7 +1373,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find 292 × 13. Complete the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-1.png",
        "source_lesson": {
         "id": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
         "title": "Multiply up to a 4-digit number by a 2-digit number",
@@ -1365,8 +1391,7 @@
         "936": "876",
         "7176": "3796",
         "6240": "2920"
-       },
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-1.png"
+       }
       },
       {
        "id": "G5_NBT_2-priority-post-2",
@@ -1385,7 +1410,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find 9,252 ÷ 6. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-2.png",
        "source_lesson": {
         "id": "G5_Short_division",
         "title": "Short division",
@@ -1399,8 +1426,7 @@
         "4": "6",
         "6252": "9252",
         "1563": "1542"
-       },
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-2.png"
+       }
       },
       {
        "id": "G5_NBT_2-priority-post-3",
@@ -1419,7 +1445,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Use a part-whole model: 838 ÷ 2.\" Point to the picture. Read the answer line: \"800 ÷ 2 = blank 38 ÷ 2 = blank 838 ÷ 2 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "800 ÷ 2 = ___ 38 ÷ 2 = ___ 838 ÷ 2 = ___",
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-3.png",
        "source_lesson": {
         "id": "G5_Solve_problems_with_division",
         "title": "Solve problems with division",
@@ -1436,8 +1464,7 @@
         "217": "419",
         "17": "19",
         "200": "400"
-       },
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-3.png"
+       }
       },
       {
        "id": "G5_NBT_2-priority-post-4",
@@ -1456,7 +1483,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Use 68 × 10 = 680.\" Read the answer line: \"I know: 68 × 10 = 680 68 × 9 = 680 − blank = blank 68 × 11 = 680 + blank = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "I know: 68 × 10 = 680 68 × 9 = 680 − ___ = ___ 68 × 11 = 680 + ___ = ___",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Reason_from_known_facts",
         "title": "Reason from known facts",
@@ -1471,8 +1500,7 @@
         "480": "680",
         "528": "748",
         "432": "612"
-       },
-       "image": null
+       }
       },
       {
        "id": "G5_NBT_2-priority-post-5",
@@ -1490,7 +1518,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Follow the arrows. 8.7 × 10 = ?\" Point to the picture. Read the answer line: \"8.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "8.7 × 10 = ___",
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-5.png",
        "source_lesson": {
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
@@ -1503,8 +1533,7 @@
        "numbers_changed": {
         "5.7": "8.7",
         "57": "87"
-       },
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-5.png"
+       }
       },
       {
        "id": "G5_NBT_2-priority-post-6",
@@ -1523,7 +1552,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Follow the arrows. 74 ÷ 10 = ?\" Point to the picture. Read the answer line: \"74 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "74 ÷ 10 = ___",
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-6.png",
        "source_lesson": {
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -1536,8 +1567,7 @@
        "numbers_changed": {
         "64": "74",
         "6.4": "7.4"
-       },
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-6.png"
+       }
       },
       {
        "id": "G5_NBT_2-priority-post-7",
@@ -1557,7 +1587,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Round and adjust: QR 29 + QR 89\" Read the answer line: \"QR 30 + QR 90 = blank QR 29 + QR 89 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "QR 30 + QR 90 = ___ QR 29 + QR 89 = ___",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Mental_calculations_and_estimation",
         "title": "Mental calculations and estimation",
@@ -1574,8 +1606,7 @@
         "80": "90",
         "128": "118",
         "130": "120"
-       },
-       "image": null
+       }
       },
       {
        "id": "G5_NBT_2-priority-post-8",
@@ -1593,7 +1624,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Number the steps. Then work it out.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-8.png",
        "source_lesson": {
         "id": "G5_Order_of_operations",
         "title": "Order of operations",
@@ -1603,8 +1636,7 @@
         "helper": "Q"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-8.png"
+       "numbers_changed": {}
       }
      ]
     }
@@ -1821,7 +1853,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find 625,100 − 299,999. Circle the quick way.\" Read the choices: \"a) − 300,000, then + 1\", \"b) − 300,000, then − 1\", \"c) − 100,000, then + 1\". Do not read out numbers that are only in the picture.",
+       "answer_line": "a) − 300,000, then + 1 b) − 300,000, then − 1 c) − 100,000, then + 1 The answer is ___ .",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Add_and_subtract_integers",
         "title": "Add and subtract integers",
@@ -1836,8 +1870,7 @@
         "200000": "300000",
         "625300": "625100",
         "425301": "325101"
-       },
-       "image": null
+       }
       },
       {
        "id": "G5_NBT_2-essential-pre-2",
@@ -1857,7 +1890,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find 83 × 99. Use 83 × 100, then adjust.\" Point to the picture. Read the answer line: \"83 × 100 = blank blank − 83 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "83 × 100 = ___ ___ − 83 = ___",
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-pre-2.png",
        "source_lesson": {
         "id": "G5_Solve_problems_with_multiplication",
         "title": "Solve problems with multiplication",
@@ -1871,8 +1906,7 @@
         "53": "83",
         "5300": "8300",
         "5247": "8217"
-       },
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-pre-2.png"
+       }
       },
       {
        "id": "G5_NBT_2-essential-pre-3",
@@ -1891,7 +1925,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find 6,552 ÷ 6. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-pre-3.png",
        "source_lesson": {
         "id": "G5_Short_division",
         "title": "Short division",
@@ -1905,8 +1941,7 @@
         "4": "6",
         "6252": "6552",
         "1563": "1092"
-       },
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-pre-3.png"
+       }
       },
       {
        "id": "G5_NBT_2-essential-pre-4",
@@ -1924,7 +1959,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Divide 834 ÷ 18. Use long division.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-pre-4.png",
        "source_lesson": {
         "id": "G5_Long_division_with_remainders",
         "title": "Long division with remainders",
@@ -1934,8 +1971,7 @@
         "helper": "ldiv"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-pre-4.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_NBT_2-essential-pre-5",
@@ -1954,7 +1990,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Use a part-whole model: 858 ÷ 2.\" Point to the picture. Read the answer line: \"800 ÷ 2 = blank 58 ÷ 2 = blank 858 ÷ 2 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "800 ÷ 2 = ___ 58 ÷ 2 = ___ 858 ÷ 2 = ___",
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-pre-5.png",
        "source_lesson": {
         "id": "G5_Solve_problems_with_division",
         "title": "Solve problems with division",
@@ -1971,8 +2009,7 @@
         "217": "429",
         "17": "29",
         "200": "400"
-       },
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-pre-5.png"
+       }
       },
       {
        "id": "G5_NBT_2-essential-pre-6",
@@ -1991,7 +2028,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Follow the arrows. 94 ÷ 10 = ?\" Point to the picture. Read the answer line: \"94 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "94 ÷ 10 = ___",
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-pre-6.png",
        "source_lesson": {
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -2004,8 +2043,7 @@
        "numbers_changed": {
         "64": "94",
         "6.4": "9.4"
-       },
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-pre-6.png"
+       }
       },
       {
        "id": "G5_NBT_2-essential-pre-7",
@@ -2023,7 +2061,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"List the factors of 43. Is 43 prime? Circle.\" Point to the picture. Read the answer line: \"Factors: blank blank Yes No\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Factors: ___ ___ Yes No",
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-pre-7.png",
        "source_lesson": {
         "id": "G5_Primes_to_100",
         "title": "Primes to 100",
@@ -2035,8 +2075,7 @@
        "how": "numbers changed",
        "numbers_changed": {
         "13": "43"
-       },
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-pre-7.png"
+       }
       },
       {
        "id": "G5_NBT_2-essential-pre-8",
@@ -2054,7 +2093,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Work it out: 25 + 9 × 13\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-pre-8.png",
        "source_lesson": {
         "id": "G5_Order_of_operations",
         "title": "Order of operations",
@@ -2064,8 +2105,7 @@
         "helper": "Q"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-pre-8.png"
+       "numbers_changed": {}
       }
      ]
     },
@@ -2099,7 +2139,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find 625,200 − 299,999. Circle the quick way.\" Read the choices: \"a) − 300,000, then + 1\", \"b) − 300,000, then − 1\", \"c) − 100,000, then + 1\". Do not read out numbers that are only in the picture.",
+       "answer_line": "a) − 300,000, then + 1 b) − 300,000, then − 1 c) − 100,000, then + 1 The answer is ___ .",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Add_and_subtract_integers",
         "title": "Add and subtract integers",
@@ -2114,8 +2156,7 @@
         "200000": "300000",
         "625300": "625200",
         "425301": "325201"
-       },
-       "image": null
+       }
       },
       {
        "id": "G5_NBT_2-essential-post-2",
@@ -2135,7 +2176,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find 73 × 99. Use 73 × 100, then adjust.\" Point to the picture. Read the answer line: \"73 × 100 = blank blank − 73 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "73 × 100 = ___ ___ − 73 = ___",
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-post-2.png",
        "source_lesson": {
         "id": "G5_Solve_problems_with_multiplication",
         "title": "Solve problems with multiplication",
@@ -2149,8 +2192,7 @@
         "53": "73",
         "5300": "7300",
         "5247": "7227"
-       },
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-post-2.png"
+       }
       },
       {
        "id": "G5_NBT_2-essential-post-3",
@@ -2169,7 +2211,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find 9,252 ÷ 6. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-post-3.png",
        "source_lesson": {
         "id": "G5_Short_division",
         "title": "Short division",
@@ -2183,8 +2227,7 @@
         "4": "6",
         "6252": "9252",
         "1563": "1542"
-       },
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-post-3.png"
+       }
       },
       {
        "id": "G5_NBT_2-essential-post-4",
@@ -2202,7 +2245,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Divide 760 ÷ 15. Multiples of 15: 15, 30, 45, 60, 75.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-post-4.png",
        "source_lesson": {
         "id": "G5_Long_division_with_remainders",
         "title": "Long division with remainders",
@@ -2212,8 +2257,7 @@
         "helper": "ldiv"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-post-4.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_NBT_2-essential-post-5",
@@ -2232,7 +2276,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Use a part-whole model: 838 ÷ 2.\" Point to the picture. Read the answer line: \"800 ÷ 2 = blank 38 ÷ 2 = blank 838 ÷ 2 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "800 ÷ 2 = ___ 38 ÷ 2 = ___ 838 ÷ 2 = ___",
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-post-5.png",
        "source_lesson": {
         "id": "G5_Solve_problems_with_division",
         "title": "Solve problems with division",
@@ -2249,8 +2295,7 @@
         "217": "419",
         "17": "19",
         "200": "400"
-       },
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-post-5.png"
+       }
       },
       {
        "id": "G5_NBT_2-essential-post-6",
@@ -2269,7 +2314,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Follow the arrows. 74 ÷ 10 = ?\" Point to the picture. Read the answer line: \"74 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "74 ÷ 10 = ___",
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-post-6.png",
        "source_lesson": {
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -2282,8 +2329,7 @@
        "numbers_changed": {
         "64": "74",
         "6.4": "7.4"
-       },
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-post-6.png"
+       }
       },
       {
        "id": "G5_NBT_2-essential-post-7",
@@ -2301,7 +2347,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"List the factors of 23. Is 23 prime? Circle.\" Point to the picture. Read the answer line: \"Factors: blank blank Yes No\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Factors: ___ ___ Yes No",
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-post-7.png",
        "source_lesson": {
         "id": "G5_Primes_to_100",
         "title": "Primes to 100",
@@ -2313,8 +2361,7 @@
        "how": "numbers changed",
        "numbers_changed": {
         "13": "23"
-       },
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-post-7.png"
+       }
       },
       {
        "id": "G5_NBT_2-essential-post-8",
@@ -2332,7 +2379,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Number the steps. Then work it out.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-post-8.png",
        "source_lesson": {
         "id": "G5_Order_of_operations",
         "title": "Order of operations",
@@ -2342,8 +2391,7 @@
         "helper": "Q"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-post-8.png"
+       "numbers_changed": {}
       }
      ]
     }

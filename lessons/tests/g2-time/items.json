@@ -160,6 +160,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ minutes past ___",
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-standard-pre-1.png",
        "source_lesson": {
@@ -191,6 +192,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-standard-pre-2.png",
        "source_lesson": {
@@ -222,6 +224,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"It is morning. Write the time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ a.m.",
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-standard-pre-3.png",
        "source_lesson": {
@@ -255,6 +258,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find the days in 4 weeks.\" Point to the picture. Read the answer line: \"4 × 7 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "4 × 7 = ___",
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-standard-pre-4.png",
        "source_lesson": {
@@ -285,6 +289,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete.\" Read the answer line: \"1 day = blank hours 1 week = blank days\". Do not read out numbers that are only in the picture.",
+       "answer_line": "1 day = ___ hours 1 week = ___ days",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -315,6 +320,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Read the stopwatch. Write the time.\" Point to the picture. Read the answer line: \"blank minutes and blank seconds\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ minutes and ___ seconds",
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-standard-pre-6.png",
        "source_lesson": {
@@ -348,6 +354,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Order the times. Start with the shortest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-standard-pre-7.png",
        "source_lesson": {
@@ -387,6 +394,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ minutes past ___",
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-standard-post-1.png",
        "source_lesson": {
@@ -418,6 +426,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-standard-post-2.png",
        "source_lesson": {
@@ -449,6 +458,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"It is morning. Write the time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ a.m.",
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-standard-post-3.png",
        "source_lesson": {
@@ -482,6 +492,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete.\" Read the answer line: \"A year has blank days. A leap year has blank days.\". Do not read out numbers that are only in the picture.",
+       "answer_line": "A year has ___ days. A leap year has ___ days.",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -511,6 +522,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find the hours in 4 days. Add 24 for each day.\" Read the answer line: \"4 days = blank hours\". Do not read out numbers that are only in the picture.",
+       "answer_line": "4 days = ___ hours",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -541,6 +553,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Read the stopwatch. Write the time.\" Point to the picture. Read the answer line: \"blank minutes and blank seconds\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ minutes and ___ seconds",
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-standard-post-6.png",
        "source_lesson": {
@@ -563,7 +576,7 @@
        "ccss": [
         "2.MD.C.7"
        ],
-       "prompt": "Compare. Write or =.",
+       "prompt": "Compare. Write <, > or =.",
        "kind": "text",
        "choices": [],
        "answer": ">",
@@ -572,7 +585,8 @@
         ">"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Compare. Write or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Compare. Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-standard-post-7.png",
        "source_lesson": {
@@ -666,6 +680,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ minutes past ___",
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-priority-pre-1.png",
        "source_lesson": {
@@ -698,6 +713,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ minutes past ___",
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-priority-pre-2.png",
        "source_lesson": {
@@ -729,6 +745,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-priority-pre-3.png",
        "source_lesson": {
@@ -760,6 +777,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-priority-pre-4.png",
        "source_lesson": {
@@ -791,6 +809,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"It is morning. Write the time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ a.m.",
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-priority-pre-5.png",
        "source_lesson": {
@@ -826,6 +845,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Noor goes to bed. Circle the time.\" Point to the picture. Read the choices: \"8:15 p.m.\", \"8:15 a.m.\". Do not read out numbers that are only in the picture.",
+       "answer_line": "8:15 p.m. 8:15 a.m.",
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-priority-pre-6.png",
        "source_lesson": {
@@ -865,6 +885,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ minutes past ___",
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-priority-post-1.png",
        "source_lesson": {
@@ -897,6 +918,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ minutes past ___",
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-priority-post-2.png",
        "source_lesson": {
@@ -928,6 +950,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-priority-post-3.png",
        "source_lesson": {
@@ -959,6 +982,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-priority-post-4.png",
        "source_lesson": {
@@ -990,6 +1014,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"It is morning. Write the time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ a.m.",
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-priority-post-5.png",
        "source_lesson": {
@@ -1022,6 +1047,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"School starts in the morning. Write a.m. or p.m.\" Point to the picture. Read the answer line: \"7:30 blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "7:30 ___",
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-priority-post-6.png",
        "source_lesson": {
@@ -1115,6 +1141,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ minutes past ___",
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-essential-pre-1.png",
        "source_lesson": {
@@ -1147,6 +1174,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ minutes past ___",
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-essential-pre-2.png",
        "source_lesson": {
@@ -1178,6 +1206,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-essential-pre-3.png",
        "source_lesson": {
@@ -1209,6 +1238,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-essential-pre-4.png",
        "source_lesson": {
@@ -1240,6 +1270,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"It is morning. Write the time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ a.m.",
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-essential-pre-5.png",
        "source_lesson": {
@@ -1275,6 +1306,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Noor goes to bed. Circle the time.\" Point to the picture. Read the choices: \"8:15 p.m.\", \"8:15 a.m.\". Do not read out numbers that are only in the picture.",
+       "answer_line": "8:15 p.m. 8:15 a.m.",
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-essential-pre-6.png",
        "source_lesson": {
@@ -1314,6 +1346,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ minutes past ___",
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-essential-post-1.png",
        "source_lesson": {
@@ -1346,6 +1379,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ minutes past ___",
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-essential-post-2.png",
        "source_lesson": {
@@ -1377,6 +1411,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-essential-post-3.png",
        "source_lesson": {
@@ -1408,6 +1443,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-essential-post-4.png",
        "source_lesson": {
@@ -1439,6 +1475,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"It is morning. Write the time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ a.m.",
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-essential-post-5.png",
        "source_lesson": {
@@ -1471,6 +1508,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"School starts in the morning. Write a.m. or p.m.\" Point to the picture. Read the answer line: \"7:30 blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "7:30 ___",
        "picture": true,
        "image": "/lessons/tests/g2-time/img/G2_MD_4-essential-post-6.png",
        "source_lesson": {

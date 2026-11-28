@@ -138,7 +138,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Work from the inside out: [(7 + 3) × 4] − 5\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-pre-1.png",
        "source_lesson": {
         "id": "G5_Evaluate_expressions_with_brackets",
         "title": "Evaluate expressions with parentheses, brackets and braces",
@@ -153,8 +155,7 @@
         "3": "4",
         "8": "7",
         "4": "5"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-pre-1.png"
+       }
       },
       {
        "id": "G5_OA_2-standard-pre-2",
@@ -172,7 +173,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write an expression: add 8 and 5, then multiply by 4.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Expression: ___",
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-pre-2.png",
        "source_lesson": {
         "id": "G5_Write_and_interpret_numerical_expressions",
         "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
@@ -186,8 +189,7 @@
         "5": "4",
         "6": "5",
         "9": "8"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-pre-2.png"
+       }
       },
       {
        "id": "G5_OA_2-standard-pre-3",
@@ -205,7 +207,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find the input. Rule + 8, output 25.\" Point to the picture. Read the answer line: \"The input is blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "The input is ___",
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-pre-3.png",
        "source_lesson": {
         "id": "G5_1_step_function_machines",
         "title": "1-step function machines",
@@ -219,8 +223,7 @@
         "9": "8",
         "45": "25",
         "36": "17"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-pre-3.png"
+       }
       },
       {
        "id": "G5_OA_2-standard-pre-4",
@@ -238,7 +241,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find the input. Undo the last box first.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-pre-4.png",
        "source_lesson": {
         "id": "G5_2_step_function_machines",
         "title": "2-step function machines",
@@ -253,8 +258,7 @@
         "4": "3",
         "40": "30",
         "13": "12"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-pre-4.png"
+       }
       },
       {
        "id": "G5_OA_2-standard-pre-5",
@@ -272,7 +276,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-pre-5.png",
        "source_lesson": {
         "id": "G5_Generate_two_sequences",
         "title": "Generate two sequences using two different rules",
@@ -282,8 +288,7 @@
         "helper": "T"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-pre-5.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_OA_2-standard-pre-6",
@@ -301,7 +306,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"x: Add 2 from 0 gives 0, 2, 4, 6. y: Add 6 from 0 gives 0, 6, 12, 18. Write the ordered pairs.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-pre-6.png",
        "source_lesson": {
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
@@ -311,8 +318,7 @@
         "helper": "big"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-pre-6.png"
+       "numbers_changed": {}
       }
      ]
     },
@@ -339,7 +345,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Work from the inside out: [(7 + 3) × 5] − 6\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-post-1.png",
        "source_lesson": {
         "id": "G5_Evaluate_expressions_with_brackets",
         "title": "Evaluate expressions with parentheses, brackets and braces",
@@ -354,8 +362,7 @@
         "3": "5",
         "8": "7",
         "4": "6"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-post-1.png"
+       }
       },
       {
        "id": "G5_OA_2-standard-post-2",
@@ -373,7 +380,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write an expression: add 8 and 7, then multiply by 6.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Expression: ___",
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-post-2.png",
        "source_lesson": {
         "id": "G5_Write_and_interpret_numerical_expressions",
         "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
@@ -387,8 +396,7 @@
         "5": "6",
         "6": "7",
         "9": "8"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-post-2.png"
+       }
       },
       {
        "id": "G5_OA_2-standard-post-3",
@@ -406,7 +414,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find the input. Rule + 8, output 65.\" Point to the picture. Read the answer line: \"The input is blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "The input is ___",
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-post-3.png",
        "source_lesson": {
         "id": "G5_1_step_function_machines",
         "title": "1-step function machines",
@@ -420,8 +430,7 @@
         "9": "8",
         "45": "65",
         "36": "57"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-post-3.png"
+       }
       },
       {
        "id": "G5_OA_2-standard-post-4",
@@ -439,7 +448,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find the input. Undo the last box first.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-post-4.png",
        "source_lesson": {
         "id": "G5_2_step_function_machines",
         "title": "2-step function machines",
@@ -454,8 +465,7 @@
         "4": "5",
         "40": "50",
         "13": "12"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-post-4.png"
+       }
       },
       {
        "id": "G5_OA_2-standard-post-5",
@@ -473,7 +483,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Start at 0. The rule is Add 5. Write the next terms.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-post-5.png",
        "source_lesson": {
         "id": "G5_Generate_two_sequences",
         "title": "Generate two sequences using two different rules",
@@ -483,8 +495,7 @@
         "helper": "T"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-post-5.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_OA_2-standard-post-6",
@@ -502,7 +513,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Look at the pairs. Complete the sentence.\" Point to the picture. Read the answer line: \"Each y is blank times x.\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Each y is ___ times x.",
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-post-6.png",
        "source_lesson": {
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
@@ -512,8 +525,7 @@
         "helper": "big"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-post-6.png"
+       "numbers_changed": {}
       }
      ]
     }
@@ -624,7 +636,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Work from the inside out: [(7 + 3) × 4] − 5\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-pre-1.png",
        "source_lesson": {
         "id": "G5_Evaluate_expressions_with_brackets",
         "title": "Evaluate expressions with parentheses, brackets and braces",
@@ -639,8 +653,7 @@
         "3": "4",
         "8": "7",
         "4": "5"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-pre-1.png"
+       }
       },
       {
        "id": "G5_OA_2-priority-pre-2",
@@ -658,7 +671,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write an expression: add 8 and 5, then multiply by 4.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Expression: ___",
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-pre-2.png",
        "source_lesson": {
         "id": "G5_Write_and_interpret_numerical_expressions",
         "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
@@ -672,8 +687,7 @@
         "5": "4",
         "6": "5",
         "9": "8"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-pre-2.png"
+       }
       },
       {
        "id": "G5_OA_2-priority-pre-3",
@@ -691,7 +705,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find the input. Rule + 8, output 25.\" Point to the picture. Read the answer line: \"The input is blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "The input is ___",
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-pre-3.png",
        "source_lesson": {
         "id": "G5_1_step_function_machines",
         "title": "1-step function machines",
@@ -705,8 +721,7 @@
         "9": "8",
         "45": "25",
         "36": "17"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-pre-3.png"
+       }
       },
       {
        "id": "G5_OA_2-priority-pre-4",
@@ -724,7 +739,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-pre-4.png",
        "source_lesson": {
         "id": "G5_Generate_two_sequences",
         "title": "Generate two sequences using two different rules",
@@ -734,8 +751,7 @@
         "helper": "T"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-pre-4.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_OA_2-priority-pre-5",
@@ -753,7 +769,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"x: Add 2 from 0 gives 0, 2, 4, 6. y: Add 6 from 0 gives 0, 6, 12, 18. Write the ordered pairs.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-pre-5.png",
        "source_lesson": {
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
@@ -763,8 +781,7 @@
         "helper": "big"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-pre-5.png"
+       "numbers_changed": {}
       }
      ]
     },
@@ -791,7 +808,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Work from the inside out: [(7 + 3) × 5] − 6\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-post-1.png",
        "source_lesson": {
         "id": "G5_Evaluate_expressions_with_brackets",
         "title": "Evaluate expressions with parentheses, brackets and braces",
@@ -806,8 +825,7 @@
         "3": "5",
         "8": "7",
         "4": "6"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-post-1.png"
+       }
       },
       {
        "id": "G5_OA_2-priority-post-2",
@@ -825,7 +843,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write an expression: add 8 and 7, then multiply by 6.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Expression: ___",
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-post-2.png",
        "source_lesson": {
         "id": "G5_Write_and_interpret_numerical_expressions",
         "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
@@ -839,8 +859,7 @@
         "5": "6",
         "6": "7",
         "9": "8"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-post-2.png"
+       }
       },
       {
        "id": "G5_OA_2-priority-post-3",
@@ -858,7 +877,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find the input. Rule + 8, output 65.\" Point to the picture. Read the answer line: \"The input is blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "The input is ___",
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-post-3.png",
        "source_lesson": {
         "id": "G5_1_step_function_machines",
         "title": "1-step function machines",
@@ -872,8 +893,7 @@
         "9": "8",
         "45": "65",
         "36": "57"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-post-3.png"
+       }
       },
       {
        "id": "G5_OA_2-priority-post-4",
@@ -891,7 +911,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Start at 0. The rule is Add 5. Write the next terms.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-post-4.png",
        "source_lesson": {
         "id": "G5_Generate_two_sequences",
         "title": "Generate two sequences using two different rules",
@@ -901,8 +923,7 @@
         "helper": "T"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-post-4.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_OA_2-priority-post-5",
@@ -920,7 +941,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Look at the pairs. Complete the sentence.\" Point to the picture. Read the answer line: \"Each y is blank times x.\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Each y is ___ times x.",
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-post-5.png",
        "source_lesson": {
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
@@ -930,8 +953,7 @@
         "helper": "big"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-post-5.png"
+       "numbers_changed": {}
       }
      ]
     }
@@ -1042,7 +1064,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Work from the inside out: [(7 + 3) × 4] − 5\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-pre-1.png",
        "source_lesson": {
         "id": "G5_Evaluate_expressions_with_brackets",
         "title": "Evaluate expressions with parentheses, brackets and braces",
@@ -1057,8 +1081,7 @@
         "3": "4",
         "8": "7",
         "4": "5"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-pre-1.png"
+       }
       },
       {
        "id": "G5_OA_2-essential-pre-2",
@@ -1076,7 +1099,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write an expression: add 8 and 5, then multiply by 4.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Expression: ___",
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-pre-2.png",
        "source_lesson": {
         "id": "G5_Write_and_interpret_numerical_expressions",
         "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
@@ -1090,8 +1115,7 @@
         "5": "4",
         "6": "5",
         "9": "8"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-pre-2.png"
+       }
       },
       {
        "id": "G5_OA_2-essential-pre-3",
@@ -1109,7 +1133,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find the input. Rule + 8, output 25.\" Point to the picture. Read the answer line: \"The input is blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "The input is ___",
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-pre-3.png",
        "source_lesson": {
         "id": "G5_1_step_function_machines",
         "title": "1-step function machines",
@@ -1123,8 +1149,7 @@
         "9": "8",
         "45": "25",
         "36": "17"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-pre-3.png"
+       }
       },
       {
        "id": "G5_OA_2-essential-pre-4",
@@ -1142,7 +1167,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-pre-4.png",
        "source_lesson": {
         "id": "G5_Generate_two_sequences",
         "title": "Generate two sequences using two different rules",
@@ -1152,8 +1179,7 @@
         "helper": "T"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-pre-4.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_OA_2-essential-pre-5",
@@ -1171,7 +1197,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"x: Add 2 from 0 gives 0, 2, 4, 6. y: Add 6 from 0 gives 0, 6, 12, 18. Write the ordered pairs.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-pre-5.png",
        "source_lesson": {
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
@@ -1181,8 +1209,7 @@
         "helper": "big"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-pre-5.png"
+       "numbers_changed": {}
       }
      ]
     },
@@ -1209,7 +1236,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Work from the inside out: [(7 + 3) × 5] − 6\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-post-1.png",
        "source_lesson": {
         "id": "G5_Evaluate_expressions_with_brackets",
         "title": "Evaluate expressions with parentheses, brackets and braces",
@@ -1224,8 +1253,7 @@
         "3": "5",
         "8": "7",
         "4": "6"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-post-1.png"
+       }
       },
       {
        "id": "G5_OA_2-essential-post-2",
@@ -1243,7 +1271,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write an expression: add 8 and 7, then multiply by 6.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Expression: ___",
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-post-2.png",
        "source_lesson": {
         "id": "G5_Write_and_interpret_numerical_expressions",
         "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
@@ -1257,8 +1287,7 @@
         "5": "6",
         "6": "7",
         "9": "8"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-post-2.png"
+       }
       },
       {
        "id": "G5_OA_2-essential-post-3",
@@ -1276,7 +1305,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find the input. Rule + 8, output 65.\" Point to the picture. Read the answer line: \"The input is blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "The input is ___",
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-post-3.png",
        "source_lesson": {
         "id": "G5_1_step_function_machines",
         "title": "1-step function machines",
@@ -1290,8 +1321,7 @@
         "9": "8",
         "45": "65",
         "36": "57"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-post-3.png"
+       }
       },
       {
        "id": "G5_OA_2-essential-post-4",
@@ -1309,7 +1339,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Start at 0. The rule is Add 5. Write the next terms.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-post-4.png",
        "source_lesson": {
         "id": "G5_Generate_two_sequences",
         "title": "Generate two sequences using two different rules",
@@ -1319,8 +1351,7 @@
         "helper": "T"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-post-4.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_OA_2-essential-post-5",
@@ -1338,7 +1369,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Look at the pairs. Complete the sentence.\" Point to the picture. Read the answer line: \"Each y is blank times x.\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Each y is ___ times x.",
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-post-5.png",
        "source_lesson": {
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
@@ -1348,8 +1381,7 @@
         "helper": "big"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-post-5.png"
+       "numbers_changed": {}
       }
      ]
     }

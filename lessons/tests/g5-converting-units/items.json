@@ -159,7 +159,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Circle the best unit for the capacity of a bucket.\" Point to the picture. Read the choices: \"kg\", \"mL\", \"L\". Do not read out numbers that are only in the picture.",
+       "answer_line": "kg mL L",
        "picture": true,
+       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-standard-pre-1.png",
        "source_lesson": {
         "id": "G5_Metric_measures",
         "title": "Metric measures",
@@ -169,8 +171,7 @@
         "helper": "icon"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-standard-pre-1.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_1-standard-pre-2",
@@ -195,7 +196,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Circle all the measures that are equal to 2.5 m.\" Read the choices: \"250 cm\", \"25 cm\", \"2,500 mm\", \"0.25 km\". Do not read out numbers that are only in the picture.",
+       "answer_line": "250 cm 25 cm 2,500 mm 0.25 km",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
@@ -211,8 +214,7 @@
         "15": "25",
         "150": "250",
         "1500": "2500"
-       },
-       "image": null
+       }
       },
       {
        "id": "G5_MD_1-standard-pre-3",
@@ -237,7 +239,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find the total of 1.2 kg and 800 g. Circle it.\" Read the choices: \"a) 2 kg\", \"b) 1,208 g\", \"c) 9.2 kg\", \"d) 2,000 kg\". Do not read out numbers that are only in the picture.",
+       "answer_line": "a) 2 kg b) 1,208 g c) 9.2 kg d) 2,000 kg",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Calculate_with_metric_measures",
         "title": "Calculate with metric measures",
@@ -247,8 +251,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_1-standard-pre-4",
@@ -266,7 +269,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Use the double number line.\" Point to the picture. Read the answer line: \"20 miles ≈ blank km\". Do not read out numbers that are only in the picture.",
+       "answer_line": "20 miles ≈ ___ km",
        "picture": true,
+       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-standard-pre-4.png",
        "source_lesson": {
         "id": "G5_Miles_and_kilometres",
         "title": "Miles and kilometers",
@@ -276,8 +281,7 @@
         "helper": "dnl2"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-standard-pre-4.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_1-standard-pre-5",
@@ -295,7 +299,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"1 foot = 12 inches. Convert 7 feet to inches.\" Read the answer line: \"7 feet = blank inches\". Do not read out numbers that are only in the picture.",
+       "answer_line": "7 feet = ___ inches",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Imperial_measures",
         "title": "Imperial measures",
@@ -305,8 +311,7 @@
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       }
      ]
     },
@@ -340,7 +345,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Circle the best estimate for the mass of an apple.\" Point to the picture. Read the choices: \"a) 150 g\", \"b) 150 kg\", \"c) 15 kg\", \"d) 2 t\". Do not read out numbers that are only in the picture.",
+       "answer_line": "a) 150 g b) 150 kg c) 15 kg d) 2 t",
        "picture": true,
+       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-standard-post-1.png",
        "source_lesson": {
         "id": "G5_Metric_measures",
         "title": "Metric measures",
@@ -350,8 +357,7 @@
         "helper": "icon"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-standard-post-1.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_1-standard-post-2",
@@ -376,7 +382,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Circle all the measures that are equal to 3.5 m.\" Read the choices: \"350 cm\", \"35 cm\", \"3,500 mm\", \"0.35 km\". Do not read out numbers that are only in the picture.",
+       "answer_line": "350 cm 35 cm 3,500 mm 0.35 km",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
@@ -392,8 +400,7 @@
         "15": "35",
         "150": "350",
         "1500": "3500"
-       },
-       "image": null
+       }
       },
       {
        "id": "G5_MD_1-standard-post-3",
@@ -418,7 +425,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find the total of 1.2 kg and 800 g. Circle it.\" Read the choices: \"a) 2 kg\", \"b) 1,208 g\", \"c) 9.2 kg\", \"d) 2,000 kg\". Do not read out numbers that are only in the picture.",
+       "answer_line": "a) 2 kg b) 1,208 g c) 9.2 kg d) 2,000 kg",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Calculate_with_metric_measures",
         "title": "Calculate with metric measures",
@@ -428,8 +437,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_1-standard-post-4",
@@ -447,7 +455,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"5 miles ≈ 8 km. Convert 20 miles to km.\" Read the answer line: \"20 miles ≈ blank km\". Do not read out numbers that are only in the picture.",
+       "answer_line": "20 miles ≈ ___ km",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Miles_and_kilometres",
         "title": "Miles and kilometers",
@@ -457,8 +467,7 @@
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_1-standard-post-5",
@@ -476,7 +485,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"1 pound = 16 ounces. Convert 160 ounces to pounds.\" Read the answer line: \"160 ounces = blank pounds\". Do not read out numbers that are only in the picture.",
+       "answer_line": "160 ounces = ___ pounds",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Imperial_measures",
         "title": "Imperial measures",
@@ -486,8 +497,7 @@
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       }
      ]
     }
@@ -643,7 +653,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Circle the best unit for the capacity of a bucket.\" Point to the picture. Read the choices: \"kg\", \"mL\", \"L\". Do not read out numbers that are only in the picture.",
+       "answer_line": "kg mL L",
        "picture": true,
+       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-priority-pre-1.png",
        "source_lesson": {
         "id": "G5_Metric_measures",
         "title": "Metric measures",
@@ -653,8 +665,7 @@
         "helper": "icon"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-priority-pre-1.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_1-priority-pre-2",
@@ -678,7 +689,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Circle the best unit for the capacity of a glass.\" Read the choices: \"mL\", \"cm\", \"L\", \"g\". Do not read out numbers that are only in the picture.",
+       "answer_line": "mL cm L g",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Metric_measures",
         "title": "Metric measures",
@@ -688,8 +701,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_1-priority-pre-3",
@@ -714,7 +726,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Circle all the measures that are equal to 2.5 m.\" Read the choices: \"250 cm\", \"25 cm\", \"2,500 mm\", \"0.25 km\". Do not read out numbers that are only in the picture.",
+       "answer_line": "250 cm 25 cm 2,500 mm 0.25 km",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
@@ -730,8 +744,7 @@
         "15": "25",
         "150": "250",
         "1500": "2500"
-       },
-       "image": null
+       }
       },
       {
        "id": "G5_MD_1-priority-pre-4",
@@ -751,7 +764,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"4 km = blank m 9 m = blank cm\". Do not read out numbers that are only in the picture.",
+       "answer_line": "4 km = ___ m 9 m = ___ cm",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
@@ -761,8 +776,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_1-priority-pre-5",
@@ -787,7 +801,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find the total of 1.2 kg and 800 g. Circle it.\" Read the choices: \"a) 2 kg\", \"b) 1,208 g\", \"c) 9.2 kg\", \"d) 2,000 kg\". Do not read out numbers that are only in the picture.",
+       "answer_line": "a) 2 kg b) 1,208 g c) 9.2 kg d) 2,000 kg",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Calculate_with_metric_measures",
         "title": "Calculate with metric measures",
@@ -797,8 +813,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_1-priority-pre-6",
@@ -816,7 +831,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"1 foot = 12 inches. Convert 7 feet to inches.\" Read the answer line: \"7 feet = blank inches\". Do not read out numbers that are only in the picture.",
+       "answer_line": "7 feet = ___ inches",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Imperial_measures",
         "title": "Imperial measures",
@@ -826,8 +843,7 @@
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_1-priority-pre-7",
@@ -845,7 +861,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"1 pound = 16 ounces. Convert 160 ounces to pounds.\" Read the answer line: \"160 ounces = blank pounds\". Do not read out numbers that are only in the picture.",
+       "answer_line": "160 ounces = ___ pounds",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Imperial_measures",
         "title": "Imperial measures",
@@ -855,8 +873,7 @@
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       }
      ]
     },
@@ -890,7 +907,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Circle the best estimate for the mass of an apple.\" Point to the picture. Read the choices: \"a) 150 g\", \"b) 150 kg\", \"c) 15 kg\", \"d) 2 t\". Do not read out numbers that are only in the picture.",
+       "answer_line": "a) 150 g b) 150 kg c) 15 kg d) 2 t",
        "picture": true,
+       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-priority-post-1.png",
        "source_lesson": {
         "id": "G5_Metric_measures",
         "title": "Metric measures",
@@ -900,8 +919,7 @@
         "helper": "icon"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-priority-post-1.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_1-priority-post-2",
@@ -922,7 +940,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Circle the best unit for the length of a soccer field. Explain why.\" Read the choices: \"km\", \"m\". Do not read out numbers that are only in the picture.",
+       "answer_line": "km m",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Metric_measures",
         "title": "Metric measures",
@@ -932,8 +952,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_1-priority-post-3",
@@ -958,7 +977,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Circle all the measures that are equal to 3.5 m.\" Read the choices: \"350 cm\", \"35 cm\", \"3,500 mm\", \"0.35 km\". Do not read out numbers that are only in the picture.",
+       "answer_line": "350 cm 35 cm 3,500 mm 0.35 km",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
@@ -974,8 +995,7 @@
         "15": "35",
         "150": "350",
         "1500": "3500"
-       },
-       "image": null
+       }
       },
       {
        "id": "G5_MD_1-priority-post-4",
@@ -994,7 +1014,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Which is greater: 15 cm or 1.5 m? Show how you know.\" Read the answer line: \"1.5 m = blank cm blank is greater.\". Do not read out numbers that are only in the picture.",
+       "answer_line": "1.5 m = ___ cm ___ is greater.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
@@ -1004,8 +1026,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_1-priority-post-5",
@@ -1030,7 +1051,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find the total of 1.2 kg and 800 g. Circle it.\" Read the choices: \"a) 2 kg\", \"b) 1,208 g\", \"c) 9.2 kg\", \"d) 2,000 kg\". Do not read out numbers that are only in the picture.",
+       "answer_line": "a) 2 kg b) 1,208 g c) 9.2 kg d) 2,000 kg",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Calculate_with_metric_measures",
         "title": "Calculate with metric measures",
@@ -1040,8 +1063,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_1-priority-post-6",
@@ -1059,7 +1081,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"1 pound = 16 ounces. Convert 160 ounces to pounds.\" Read the answer line: \"160 ounces = blank pounds\". Do not read out numbers that are only in the picture.",
+       "answer_line": "160 ounces = ___ pounds",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Imperial_measures",
         "title": "Imperial measures",
@@ -1069,8 +1093,7 @@
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_1-priority-post-7",
@@ -1088,7 +1111,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"1 foot = 12 inches. Convert 7 feet to inches.\" Read the answer line: \"7 feet = blank inches\". Do not read out numbers that are only in the picture.",
+       "answer_line": "7 feet = ___ inches",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Imperial_measures",
         "title": "Imperial measures",
@@ -1098,8 +1123,7 @@
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       }
      ]
     }
@@ -1224,7 +1248,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Circle all the measures that are equal to 2.5 m.\" Read the choices: \"250 cm\", \"25 cm\", \"2,500 mm\", \"0.25 km\". Do not read out numbers that are only in the picture.",
+       "answer_line": "250 cm 25 cm 2,500 mm 0.25 km",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
@@ -1240,8 +1266,7 @@
         "15": "25",
         "150": "250",
         "1500": "2500"
-       },
-       "image": null
+       }
       },
       {
        "id": "G5_MD_1-essential-pre-2",
@@ -1261,7 +1286,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"4 km = blank m 9 m = blank cm\". Do not read out numbers that are only in the picture.",
+       "answer_line": "4 km = ___ m 9 m = ___ cm",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
@@ -1271,8 +1298,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_1-essential-pre-3",
@@ -1297,7 +1323,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find the total of 1.2 kg and 800 g. Circle it.\" Read the choices: \"a) 2 kg\", \"b) 1,208 g\", \"c) 9.2 kg\", \"d) 2,000 kg\". Do not read out numbers that are only in the picture.",
+       "answer_line": "a) 2 kg b) 1,208 g c) 9.2 kg d) 2,000 kg",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Calculate_with_metric_measures",
         "title": "Calculate with metric measures",
@@ -1307,8 +1335,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_1-essential-pre-4",
@@ -1326,7 +1353,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"1 foot = 12 inches. Convert 7 feet to inches.\" Read the answer line: \"7 feet = blank inches\". Do not read out numbers that are only in the picture.",
+       "answer_line": "7 feet = ___ inches",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Imperial_measures",
         "title": "Imperial measures",
@@ -1336,8 +1365,7 @@
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_1-essential-pre-5",
@@ -1355,7 +1383,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"1 pound = 16 ounces. Convert 160 ounces to pounds.\" Read the answer line: \"160 ounces = blank pounds\". Do not read out numbers that are only in the picture.",
+       "answer_line": "160 ounces = ___ pounds",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Imperial_measures",
         "title": "Imperial measures",
@@ -1365,8 +1395,7 @@
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       }
      ]
     },
@@ -1400,7 +1429,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Circle all the measures that are equal to 3.5 m.\" Read the choices: \"350 cm\", \"35 cm\", \"3,500 mm\", \"0.35 km\". Do not read out numbers that are only in the picture.",
+       "answer_line": "350 cm 35 cm 3,500 mm 0.35 km",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
@@ -1416,8 +1447,7 @@
         "15": "35",
         "150": "350",
         "1500": "3500"
-       },
-       "image": null
+       }
       },
       {
        "id": "G5_MD_1-essential-post-2",
@@ -1436,7 +1466,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Which is greater: 15 cm or 1.5 m? Show how you know.\" Read the answer line: \"1.5 m = blank cm blank is greater.\". Do not read out numbers that are only in the picture.",
+       "answer_line": "1.5 m = ___ cm ___ is greater.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
@@ -1446,8 +1478,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_1-essential-post-3",
@@ -1472,7 +1503,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find the total of 1.2 kg and 800 g. Circle it.\" Read the choices: \"a) 2 kg\", \"b) 1,208 g\", \"c) 9.2 kg\", \"d) 2,000 kg\". Do not read out numbers that are only in the picture.",
+       "answer_line": "a) 2 kg b) 1,208 g c) 9.2 kg d) 2,000 kg",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Calculate_with_metric_measures",
         "title": "Calculate with metric measures",
@@ -1482,8 +1515,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_1-essential-post-4",
@@ -1501,7 +1533,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"1 pound = 16 ounces. Convert 160 ounces to pounds.\" Read the answer line: \"160 ounces = blank pounds\". Do not read out numbers that are only in the picture.",
+       "answer_line": "160 ounces = ___ pounds",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Imperial_measures",
         "title": "Imperial measures",
@@ -1511,8 +1545,7 @@
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_1-essential-post-5",
@@ -1530,7 +1563,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"1 foot = 12 inches. Convert 7 feet to inches.\" Read the answer line: \"7 feet = blank inches\". Do not read out numbers that are only in the picture.",
+       "answer_line": "7 feet = ___ inches",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Imperial_measures",
         "title": "Imperial measures",
@@ -1540,8 +1575,7 @@
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       }
      ]
     }

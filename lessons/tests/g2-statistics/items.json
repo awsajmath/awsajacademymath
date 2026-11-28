@@ -150,6 +150,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find how many ice creams were sold on Friday.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-pre-1.png",
        "source_lesson": {
@@ -179,6 +180,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"1 circle = 10. How many circles show 50?\" Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ circles",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -211,6 +213,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find how many points Ali got.\" Point to the picture. Read the answer line: \"blank points\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ points",
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-pre-3.png",
        "source_lesson": {
@@ -240,6 +243,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Draw the bar for Pear. 3 children chose pear.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-pre-4.png",
        "source_lesson": {
@@ -272,6 +276,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Count the tally marks. Write the totals.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-pre-5.png",
        "source_lesson": {
@@ -304,6 +309,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"How many more children chose Football than Rugby?\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ more",
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-pre-6.png",
        "source_lesson": {
@@ -342,6 +348,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find how many more white cars than red cars.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ more",
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-post-1.png",
        "source_lesson": {
@@ -371,6 +378,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"1 circle = 10. How many circles show 60?\" Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ circles",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -403,6 +411,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find how many more points Sam got than Teddy.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-post-3.png",
        "source_lesson": {
@@ -432,6 +441,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Draw the bar for Pear. 6 children chose pear.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-post-4.png",
        "source_lesson": {
@@ -464,6 +474,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Count the tally marks. Write the totals.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-post-5.png",
        "source_lesson": {
@@ -496,6 +507,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"How many girls chose Blue?\" Point to the picture. Read the answer line: \"blank girls\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ girls",
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-post-6.png",
        "source_lesson": {
@@ -645,6 +657,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find how many ice creams were sold on Friday.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-pre-1.png",
        "source_lesson": {
@@ -674,6 +687,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find how many more white cars than red cars.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ more",
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-pre-2.png",
        "source_lesson": {
@@ -703,6 +717,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"1 circle = 10. How many circles show 50?\" Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ circles",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -735,6 +750,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete the pictogram. 1 circle = 2 pets.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-pre-4.png",
        "source_lesson": {
@@ -764,6 +780,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find how many points Ali got.\" Point to the picture. Read the answer line: \"blank points\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ points",
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-pre-5.png",
        "source_lesson": {
@@ -793,6 +810,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find how many more points Sam got than Teddy.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-pre-6.png",
        "source_lesson": {
@@ -822,6 +840,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Draw the bar for Pear. 3 children chose pear.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-pre-7.png",
        "source_lesson": {
@@ -853,6 +872,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Draw the bar for Fish. 6 children chose fish.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-pre-8.png",
        "source_lesson": {
@@ -893,6 +913,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find how many more white cars than red cars.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ more",
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-post-1.png",
        "source_lesson": {
@@ -927,6 +948,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Circle all the colors with more than 8 cars.\" Point to the picture. Read the choices: \"blue\", \"white\", \"yellow\", \"red\". Do not read out numbers that are only in the picture.",
+       "answer_line": "blue white yellow red",
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-post-2.png",
        "source_lesson": {
@@ -956,6 +978,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"1 circle = 10. How many circles show 60?\" Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ circles",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -988,6 +1011,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Draw 12 cars. 1 circle = 2 cars.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-post-4.png",
        "source_lesson": {
@@ -1017,6 +1041,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find how many more points Sam got than Teddy.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-post-5.png",
        "source_lesson": {
@@ -1046,6 +1071,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find how many points Ali got.\" Point to the picture. Read the answer line: \"blank points\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ points",
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-post-6.png",
        "source_lesson": {
@@ -1075,6 +1101,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Draw the bar for Pear. 6 children chose pear.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-post-7.png",
        "source_lesson": {
@@ -1106,6 +1133,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Draw the bar for Fish. 3 children chose fish.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-post-8.png",
        "source_lesson": {
@@ -1236,6 +1264,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find how many ice creams were sold on Friday.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-pre-1.png",
        "source_lesson": {
@@ -1265,6 +1294,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find how many more white cars than red cars.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ more",
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-pre-2.png",
        "source_lesson": {
@@ -1294,6 +1324,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find how many points Ali got.\" Point to the picture. Read the answer line: \"blank points\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ points",
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-pre-3.png",
        "source_lesson": {
@@ -1323,6 +1354,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find how many more points Sam got than Teddy.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-pre-4.png",
        "source_lesson": {
@@ -1352,6 +1384,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Draw the bar for Pear. 3 children chose pear.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-pre-5.png",
        "source_lesson": {
@@ -1383,6 +1416,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Draw the bar for Fish. 6 children chose fish.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-pre-6.png",
        "source_lesson": {
@@ -1423,6 +1457,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find how many more white cars than red cars.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ more",
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-post-1.png",
        "source_lesson": {
@@ -1457,6 +1492,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Circle all the colors with more than 8 cars.\" Point to the picture. Read the choices: \"blue\", \"white\", \"yellow\", \"red\". Do not read out numbers that are only in the picture.",
+       "answer_line": "blue white yellow red",
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-post-2.png",
        "source_lesson": {
@@ -1486,6 +1522,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find how many more points Sam got than Teddy.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-post-3.png",
        "source_lesson": {
@@ -1515,6 +1552,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find how many points Ali got.\" Point to the picture. Read the answer line: \"blank points\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ points",
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-post-4.png",
        "source_lesson": {
@@ -1544,6 +1582,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Draw the bar for Pear. 6 children chose pear.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-post-5.png",
        "source_lesson": {
@@ -1575,6 +1614,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Draw the bar for Fish. 3 children chose fish.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-post-6.png",
        "source_lesson": {

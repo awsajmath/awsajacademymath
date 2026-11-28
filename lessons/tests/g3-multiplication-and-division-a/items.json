@@ -299,6 +299,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Count in 3s. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-standard-pre-1.png",
        "source_lesson": {
@@ -329,6 +330,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Count in 6s. Complete the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-standard-pre-2.png",
        "source_lesson": {
@@ -360,6 +362,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the missing multiples of 9.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-standard-pre-3.png",
        "source_lesson": {
@@ -391,6 +394,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Read the answer line: \"10 × 6 = blank 10 × 9 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "10 × 6 = ___ 10 × 9 = ___",
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-standard-pre-4.png",
        "source_lesson": {
@@ -422,6 +426,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Count in 7s. Write the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-standard-pre-5.png",
        "source_lesson": {
@@ -453,6 +458,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the fact family.\" Point to the picture. Read the answer line: \"5 × 7 = blank 7 × blank = 35 35 ÷ 7 = blank 35 ÷ blank = 7\". Do not read out numbers that are only in the picture.",
+       "answer_line": "5 × 7 = ___ 7 × ___ = 35 35 ÷ 7 = ___ 35 ÷ ___ = 7",
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-standard-pre-6.png",
        "source_lesson": {
@@ -483,6 +489,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find 4 × 12. Use the counters.\" Point to the picture. Read the answer line: \"4 × 10 = blank 4 × 2 = blank 4 × 12 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "4 × 10 = ___ 4 × 2 = ___ 4 × 12 = ___",
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-standard-pre-7.png",
        "source_lesson": {
@@ -513,6 +520,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the missing numbers in the 4 column.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-standard-pre-8.png",
        "source_lesson": {
@@ -551,6 +559,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete.\" Read the answer line: \"4 × 3 + 1 × 3 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "4 × 3 + 1 × 3 = ___",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -582,6 +591,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"6 × blank = 36 blank ÷ 7 = 10\". Do not read out numbers that are only in the picture.",
+       "answer_line": "6 × ___ = 36 ___ ÷ 7 = 10",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -613,6 +623,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find the answers.\" Read the answer line: \"8 × 9 = blank 36 ÷ 9 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "8 × 9 = ___ 36 ÷ 9 = ___",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -644,6 +655,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Use 9 × 3 = 27.\" Read the answer line: \"9 × 6 = blank 9 × 9 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "9 × 6 = ___ 9 × 9 = ___",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -675,6 +687,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Split 7 into 5 + 2.\" Read the answer line: \"5 × 7 = blank 2 × 7 = blank 7 × 7 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "5 × 7 = ___ 2 × 7 = ___ 7 × 7 = ___",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -706,6 +719,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the fact family.\" Read the answer line: \"6 × 7 = blank 7 × 6 = blank 42 ÷ 7 = blank 42 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "6 × 7 = ___ 7 × 6 = ___ 42 ÷ 7 = ___ 42 ÷ 6 = ___",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -736,6 +750,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"1 box holds 12 eggs. How many boxes for 36 eggs?\" Point to the picture. Read the answer line: \"36 ÷ 12 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "36 ÷ 12 = ___",
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-standard-post-7.png",
        "source_lesson": {
@@ -766,6 +781,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the missing numbers in the 2 column.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-standard-post-8.png",
        "source_lesson": {
@@ -1043,6 +1059,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Count in 3s. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-pre-1.png",
        "source_lesson": {
@@ -1073,6 +1090,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Count in 6s. Complete the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-pre-2.png",
        "source_lesson": {
@@ -1104,6 +1122,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the missing multiples of 9.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-pre-3.png",
        "source_lesson": {
@@ -1135,6 +1154,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Read the answer line: \"10 × 6 = blank 10 × 9 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "10 × 6 = ___ 10 × 9 = ___",
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-pre-4.png",
        "source_lesson": {
@@ -1166,6 +1186,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Count in 7s. Write the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-pre-5.png",
        "source_lesson": {
@@ -1197,6 +1218,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the fact family.\" Point to the picture. Read the answer line: \"5 × 7 = blank 7 × blank = 35 35 ÷ 7 = blank 35 ÷ blank = 7\". Do not read out numbers that are only in the picture.",
+       "answer_line": "5 × 7 = ___ 7 × ___ = 35 35 ÷ 7 = ___ 35 ÷ ___ = 7",
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-pre-6.png",
        "source_lesson": {
@@ -1228,6 +1250,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Count in 11s. Write the missing multiples.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-pre-7.png",
        "source_lesson": {
@@ -1258,6 +1281,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the missing numbers in the 4 column.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-pre-8.png",
        "source_lesson": {
@@ -1296,6 +1320,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete.\" Read the answer line: \"4 × 3 + 1 × 3 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "4 × 3 + 1 × 3 = ___",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -1327,6 +1352,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"6 × blank = 36 blank ÷ 7 = 10\". Do not read out numbers that are only in the picture.",
+       "answer_line": "6 × ___ = 36 ___ ÷ 7 = 10",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -1358,6 +1384,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find the answers.\" Read the answer line: \"8 × 9 = blank 36 ÷ 9 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "8 × 9 = ___ 36 ÷ 9 = ___",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -1389,6 +1416,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Use 9 × 3 = 27.\" Read the answer line: \"9 × 6 = blank 9 × 9 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "9 × 6 = ___ 9 × 9 = ___",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -1420,6 +1448,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Split 7 into 5 + 2.\" Read the answer line: \"5 × 7 = blank 2 × 7 = blank 7 × 7 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "5 × 7 = ___ 2 × 7 = ___ 7 × 7 = ___",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -1451,6 +1480,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the fact family.\" Read the answer line: \"6 × 7 = blank 7 × 6 = blank 42 ÷ 7 = blank 42 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "6 × 7 = ___ 7 × 6 = ___ 42 ÷ 7 = ___ 42 ÷ 6 = ___",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -1482,6 +1512,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Use 10 and 1.\" Read the answer line: \"10 × 9 = blank 11 × 9 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "10 × 9 = ___ 11 × 9 = ___",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -1512,6 +1543,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the missing numbers in the 2 column.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-post-8.png",
        "source_lesson": {
@@ -1761,6 +1793,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Count in 3s. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-essential-pre-1.png",
        "source_lesson": {
@@ -1791,6 +1824,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Count in 6s. Complete the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-essential-pre-2.png",
        "source_lesson": {
@@ -1821,6 +1855,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"There are 9 players in a team. How many players are in 6 teams?\" Read the answer line: \"6 × 9 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "6 × 9 = ___",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -1855,6 +1890,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the missing multiples of 9.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-essential-pre-4.png",
        "source_lesson": {
@@ -1886,6 +1922,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Count in 7s. Write the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-essential-pre-5.png",
        "source_lesson": {
@@ -1917,6 +1954,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the fact family.\" Point to the picture. Read the answer line: \"5 × 7 = blank 7 × blank = 35 35 ÷ 7 = blank 35 ÷ blank = 7\". Do not read out numbers that are only in the picture.",
+       "answer_line": "5 × 7 = ___ 7 × ___ = 35 35 ÷ 7 = ___ 35 ÷ ___ = 7",
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-essential-pre-6.png",
        "source_lesson": {
@@ -1947,6 +1985,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find 4 × 12. Use the counters.\" Point to the picture. Read the answer line: \"4 × 10 = blank 4 × 2 = blank 4 × 12 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "4 × 10 = ___ 4 × 2 = ___ 4 × 12 = ___",
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-essential-pre-7.png",
        "source_lesson": {
@@ -1977,6 +2016,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the missing numbers in the 4 column.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-essential-pre-8.png",
        "source_lesson": {
@@ -2015,6 +2055,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete.\" Read the answer line: \"4 × 3 + 1 × 3 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "4 × 3 + 1 × 3 = ___",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -2046,6 +2087,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"6 × blank = 36 blank ÷ 7 = 10\". Do not read out numbers that are only in the picture.",
+       "answer_line": "6 × ___ = 36 ___ ÷ 7 = 10",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -2076,6 +2118,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"There are 9 players in a team. How many players are in 8 teams?\" Read the answer line: \"8 × 9 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "8 × 9 = ___",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -2110,6 +2153,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find the answers.\" Read the answer line: \"8 × 9 = blank 36 ÷ 9 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "8 × 9 = ___ 36 ÷ 9 = ___",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -2141,6 +2185,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Split 7 into 5 + 2.\" Read the answer line: \"5 × 7 = blank 2 × 7 = blank 7 × 7 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "5 × 7 = ___ 2 × 7 = ___ 7 × 7 = ___",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -2172,6 +2217,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the fact family.\" Read the answer line: \"6 × 7 = blank 7 × 6 = blank 42 ÷ 7 = blank 42 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "6 × 7 = ___ 7 × 6 = ___ 42 ÷ 7 = ___ 42 ÷ 6 = ___",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -2202,6 +2248,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"1 box holds 12 eggs. How many boxes for 36 eggs?\" Point to the picture. Read the answer line: \"36 ÷ 12 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "36 ÷ 12 = ___",
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-essential-post-7.png",
        "source_lesson": {
@@ -2232,6 +2279,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the missing numbers in the 2 column.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-essential-post-8.png",
        "source_lesson": {

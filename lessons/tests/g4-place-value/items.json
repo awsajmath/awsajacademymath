@@ -243,17 +243,18 @@
        "ccss": [
         "4.NBT.A.2"
        ],
-       "prompt": "What is the value of the 4 in 215,812?",
+       "prompt": "Add 2 counters to the hundred thousands. What is the number now?",
        "kind": "number",
        "choices": [],
-       "answer": "20,000",
-       "answer_full": "20,000",
+       "answer": "204,521",
+       "answer_full": "204,521",
        "accept": [
-        "20,000",
-        "20000"
+        "204,521",
+        "204521"
        ],
        "points": 1,
-       "read_aloud": "Say: \"What is the value of the 4 in 215,812?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Add 2 counters to the hundred thousands. What is the number now?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-standard-pre-1.png",
        "source_lesson": {
@@ -261,13 +262,12 @@
         "title": "Numbers to 1,000,000",
         "url": "/lessons/g4-numbers-to-1000000/",
         "week": "W01",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 6",
         "helper": "pvc"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "245812": "215812",
-        "40000": "20000"
+        "504521": "204521"
        }
       },
       {
@@ -288,6 +288,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete.\" Read the answer line: \"1,000 less than 21,417 is blank . blank is 10 less than 21,417.\". Do not read out numbers that are only in the picture.",
+       "answer_line": "1,000 less than 21,417 is ___ . ___ is 10 less than 21,417.",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -322,6 +323,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find the value of each interval.\" Point to the picture. Read the answer line: \"Each interval is worth blank .\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Each interval is worth ___ .",
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-standard-pre-3.png",
        "source_lesson": {
@@ -355,6 +357,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"5,000 + 10,000 blank 11,000\". Do not read out numbers that are only in the picture.",
+       "answer_line": "5,000 + 10,000 ___ 11,000",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -388,6 +391,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Round 54 to the nearest 10.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-standard-pre-5.png",
        "source_lesson": {
@@ -423,6 +427,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Round 66,830 to the nearest 10,000.\" Point to the picture. Read the answer line: \"It is closer to blank . It rounds to blank .\". Do not read out numbers that are only in the picture.",
+       "answer_line": "It is closer to ___ . It rounds to ___ .",
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-standard-pre-6.png",
        "source_lesson": {
@@ -457,6 +462,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete the chain.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-standard-pre-7.png",
        "source_lesson": {
@@ -492,6 +498,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find 3 × 20.\" Point to the picture. Read the answer line: \"3 × 2 tens = blank tens 3 × 20 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "3 × 2 tens = ___ tens 3 × 20 = ___",
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-standard-pre-8.png",
        "source_lesson": {
@@ -520,17 +527,18 @@
        "ccss": [
         "4.NBT.A.2"
        ],
-       "prompt": "What is the value of the 4 in 235,812?",
+       "prompt": "Add 2 counters to the hundred thousands. What is the number now?",
        "kind": "number",
        "choices": [],
-       "answer": "20,000",
-       "answer_full": "20,000",
+       "answer": "504,551",
+       "answer_full": "504,551",
        "accept": [
-        "20,000",
-        "20000"
+        "504,551",
+        "504551"
        ],
        "points": 1,
-       "read_aloud": "Say: \"What is the value of the 4 in 235,812?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Add 2 counters to the hundred thousands. What is the number now?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-standard-post-1.png",
        "source_lesson": {
@@ -538,13 +546,12 @@
         "title": "Numbers to 1,000,000",
         "url": "/lessons/g4-numbers-to-1000000/",
         "week": "W01",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 6",
         "helper": "pvc"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "245812": "235812",
-        "40000": "20000"
+        "504521": "504551"
        }
       },
       {
@@ -565,6 +572,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete.\" Read the answer line: \"1,000 less than 20,437 is blank . blank is 10 less than 20,437.\". Do not read out numbers that are only in the picture.",
+       "answer_line": "1,000 less than 20,437 is ___ . ___ is 10 less than 20,437.",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -599,6 +607,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find the value of each interval.\" Point to the picture. Read the answer line: \"Each interval is worth blank .\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Each interval is worth ___ .",
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-standard-post-3.png",
        "source_lesson": {
@@ -632,6 +641,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"6,000 + 10,000 blank 14,000\". Do not read out numbers that are only in the picture.",
+       "answer_line": "6,000 + 10,000 ___ 14,000",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -665,6 +675,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Round 44 to the nearest 10.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-standard-post-5.png",
        "source_lesson": {
@@ -700,6 +711,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Round 76,830 to the nearest 10,000.\" Point to the picture. Read the answer line: \"It is closer to blank . It rounds to blank .\". Do not read out numbers that are only in the picture.",
+       "answer_line": "It is closer to ___ . It rounds to ___ .",
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-standard-post-6.png",
        "source_lesson": {
@@ -734,6 +746,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete the chain.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-standard-post-7.png",
        "source_lesson": {
@@ -770,6 +783,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find 70 × 60.\" Read the answer line: \"7 × 6 = blank 7 tens × 6 tens = blank hundreds 70 × 60 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "7 × 6 = ___ 7 tens × 6 tens = ___ hundreds 70 × 60 = ___",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -1006,17 +1020,18 @@
        "ccss": [
         "4.NBT.A.2"
        ],
-       "prompt": "What is the value of the 4 in 215,812?",
+       "prompt": "Add 2 counters to the hundred thousands. What is the number now?",
        "kind": "number",
        "choices": [],
-       "answer": "20,000",
-       "answer_full": "20,000",
+       "answer": "204,521",
+       "answer_full": "204,521",
        "accept": [
-        "20,000",
-        "20000"
+        "204,521",
+        "204521"
        ],
        "points": 1,
-       "read_aloud": "Say: \"What is the value of the 4 in 215,812?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Add 2 counters to the hundred thousands. What is the number now?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-priority-pre-1.png",
        "source_lesson": {
@@ -1024,13 +1039,12 @@
         "title": "Numbers to 1,000,000",
         "url": "/lessons/g4-numbers-to-1000000/",
         "week": "W01",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 6",
         "helper": "pvc"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "245812": "215812",
-        "40000": "20000"
+        "504521": "204521"
        }
       },
       {
@@ -1051,6 +1065,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete.\" Read the answer line: \"1,000 less than 21,417 is blank . blank is 10 less than 21,417.\". Do not read out numbers that are only in the picture.",
+       "answer_line": "1,000 less than 21,417 is ___ . ___ is 10 less than 21,417.",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -1085,6 +1100,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find the value of each interval.\" Point to the picture. Read the answer line: \"Each interval is worth blank .\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Each interval is worth ___ .",
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-priority-pre-3.png",
        "source_lesson": {
@@ -1118,6 +1134,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"5,000 + 10,000 blank 11,000\". Do not read out numbers that are only in the picture.",
+       "answer_line": "5,000 + 10,000 ___ 11,000",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -1151,6 +1168,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Round 54 to the nearest 10.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-priority-pre-5.png",
        "source_lesson": {
@@ -1186,6 +1204,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Round 66,830 to the nearest 10,000.\" Point to the picture. Read the answer line: \"It is closer to blank . It rounds to blank .\". Do not read out numbers that are only in the picture.",
+       "answer_line": "It is closer to ___ . It rounds to ___ .",
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-priority-pre-6.png",
        "source_lesson": {
@@ -1220,6 +1239,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete the chain.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-priority-pre-7.png",
        "source_lesson": {
@@ -1255,6 +1275,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find 3 × 20.\" Point to the picture. Read the answer line: \"3 × 2 tens = blank tens 3 × 20 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "3 × 2 tens = ___ tens 3 × 20 = ___",
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-priority-pre-8.png",
        "source_lesson": {
@@ -1283,17 +1304,18 @@
        "ccss": [
         "4.NBT.A.2"
        ],
-       "prompt": "What is the value of the 4 in 235,812?",
+       "prompt": "Add 2 counters to the hundred thousands. What is the number now?",
        "kind": "number",
        "choices": [],
-       "answer": "20,000",
-       "answer_full": "20,000",
+       "answer": "504,551",
+       "answer_full": "504,551",
        "accept": [
-        "20,000",
-        "20000"
+        "504,551",
+        "504551"
        ],
        "points": 1,
-       "read_aloud": "Say: \"What is the value of the 4 in 235,812?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Add 2 counters to the hundred thousands. What is the number now?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-priority-post-1.png",
        "source_lesson": {
@@ -1301,13 +1323,12 @@
         "title": "Numbers to 1,000,000",
         "url": "/lessons/g4-numbers-to-1000000/",
         "week": "W01",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 6",
         "helper": "pvc"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "245812": "235812",
-        "40000": "20000"
+        "504521": "504551"
        }
       },
       {
@@ -1328,6 +1349,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete.\" Read the answer line: \"1,000 less than 20,437 is blank . blank is 10 less than 20,437.\". Do not read out numbers that are only in the picture.",
+       "answer_line": "1,000 less than 20,437 is ___ . ___ is 10 less than 20,437.",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -1362,6 +1384,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find the value of each interval.\" Point to the picture. Read the answer line: \"Each interval is worth blank .\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Each interval is worth ___ .",
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-priority-post-3.png",
        "source_lesson": {
@@ -1395,6 +1418,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"6,000 + 10,000 blank 14,000\". Do not read out numbers that are only in the picture.",
+       "answer_line": "6,000 + 10,000 ___ 14,000",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -1428,6 +1452,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Round 44 to the nearest 10.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-priority-post-5.png",
        "source_lesson": {
@@ -1463,6 +1488,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Round 76,830 to the nearest 10,000.\" Point to the picture. Read the answer line: \"It is closer to blank . It rounds to blank .\". Do not read out numbers that are only in the picture.",
+       "answer_line": "It is closer to ___ . It rounds to ___ .",
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-priority-post-6.png",
        "source_lesson": {
@@ -1497,6 +1523,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete the chain.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-priority-post-7.png",
        "source_lesson": {
@@ -1533,6 +1560,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find 70 × 60.\" Read the answer line: \"7 × 6 = blank 7 tens × 6 tens = blank hundreds 70 × 60 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "7 × 6 = ___ 7 tens × 6 tens = ___ hundreds 70 × 60 = ___",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -1735,6 +1763,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"What is the value of the 8 in 8,004?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-pre-1.png",
        "source_lesson": {
@@ -1769,6 +1798,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find 10 times the size of 174.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-pre-2.png",
        "source_lesson": {
@@ -1802,6 +1832,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the number in standard form.\" Read the answer line: \"80,000 + 300 + 7 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "80,000 + 300 + 7 = ___",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -1837,6 +1868,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find the value of each interval.\" Point to the picture. Read the answer line: \"Each interval is worth blank .\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Each interval is worth ___ .",
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-pre-4.png",
        "source_lesson": {
@@ -1871,6 +1903,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Order from smallest to greatest: 48,500 · 5,580 · 75,000\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -1904,6 +1937,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Round 54 to the nearest 10.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-pre-6.png",
        "source_lesson": {
@@ -1938,6 +1972,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete the chain.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-pre-7.png",
        "source_lesson": {
@@ -1973,6 +2008,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find 3 × 20.\" Point to the picture. Read the answer line: \"3 × 2 tens = blank tens 3 × 20 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "3 × 2 tens = ___ tens 3 × 20 = ___",
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-pre-8.png",
        "source_lesson": {
@@ -2012,6 +2048,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"What is the value of the 9 in 9,004?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-post-1.png",
        "source_lesson": {
@@ -2046,6 +2083,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find 10 times the size of 294.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-post-2.png",
        "source_lesson": {
@@ -2079,6 +2117,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the number in standard form.\" Read the answer line: \"60,000 + 600 + 7 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "60,000 + 600 + 7 = ___",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -2114,6 +2153,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find the value of each interval.\" Point to the picture. Read the answer line: \"Each interval is worth blank .\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Each interval is worth ___ .",
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-post-4.png",
        "source_lesson": {
@@ -2148,6 +2188,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Order from smallest to greatest: 20,500 · 5,850 · 75,000\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -2181,6 +2222,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Round 44 to the nearest 10.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-post-6.png",
        "source_lesson": {
@@ -2215,6 +2257,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete the chain.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-post-7.png",
        "source_lesson": {
@@ -2251,6 +2294,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find 70 × 60.\" Read the answer line: \"7 × 6 = blank 7 tens × 6 tens = blank hundreds 70 × 60 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "7 × 6 = ___ 7 tens × 6 tens = ___ hundreds 70 × 60 = ___",
        "picture": false,
        "image": null,
        "source_lesson": {

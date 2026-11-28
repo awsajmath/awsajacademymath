@@ -113,7 +113,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 18,
+    "warn": 22,
     "findings": [
      {
       "level": "WARN",
@@ -156,6 +156,18 @@
       "where": "G5.NF.1 Standard pre 4",
       "rule": "ccss",
       "msg": "4.NF.A.2 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NF.1 Standard pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G5_Add_and_subtract_any_two_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NF.1 Standard pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G5_Add_mixed_numbers as the lesson has it"
      },
      {
       "level": "WARN",
@@ -207,6 +219,18 @@
      },
      {
       "level": "WARN",
+      "where": "G5.NF.1 Standard post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G5_Add_and_subtract_any_two_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NF.1 Standard post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G5_Add_mixed_numbers as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G5.NF.1 Standard post 7",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G5_Multi_step_problems as the lesson has it"
@@ -249,7 +273,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Simplify 9/12.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-pre-1.png",
        "source_lesson": {
         "id": "G5_Equivalent_fractions_and_simplifying",
         "title": "Equivalent fractions and simplifying",
@@ -259,8 +285,7 @@
         "helper": "E"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-pre-1.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_1-standard-pre-2",
@@ -278,7 +303,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the point two ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G5_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
@@ -288,8 +315,7 @@
         "helper": "fl2"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-pre-2.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_1-standard-pre-3",
@@ -311,7 +337,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"True or false? With the same denominator, the greater numerator is the greater fraction.\" Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
+       "answer_line": "False True",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Compare_and_order_denominator",
         "title": "Compare and order (denominator)",
@@ -321,8 +349,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_1-standard-pre-4",
@@ -330,30 +357,31 @@
        "ccss": [
         "4.NF.A.2"
        ],
-       "prompt": "Order 2/8, 2/11 and 2/5 from smallest to greatest.",
+       "prompt": "Order 3/5, 3/11 and 3/7 from greatest to smallest.",
        "kind": "text",
        "choices": [],
-       "answer": "2/11, 2/8, 2/5",
-       "answer_full": "2/11, 2/8, 2/5",
+       "answer": "3/5, 3/7, 3/11",
+       "answer_full": "3/5, 3/7, 3/11",
        "accept": [
-        "2/11, 2/8, 2/5"
+        "3/5, 3/7, 3/11"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Order 2/8, 2/11 and 2/5 from smallest to greatest.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order 3/5, 3/11 and 3/7 from greatest to smallest.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-pre-4.png",
        "source_lesson": {
         "id": "G5_Compare_and_order_numerator",
         "title": "Compare and order (numerator)",
         "url": "/lessons/g5-compare-and-order-numerator/",
         "week": "W14",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 4",
         "helper": "order_row"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "3": "2"
-       },
-       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-pre-4.png"
+        "4": "3"
+       }
       },
       {
        "id": "G5_NF_1-standard-pre-5",
@@ -364,18 +392,20 @@
        "prompt": "Find 1/5 + 1/2. Circle the answer.",
        "kind": "choice",
        "choices": [
-        "4/7",
-        "9/10",
-        "4/10"
+        "7/10",
+        "2/10",
+        "2/7"
        ],
-       "answer": "9/10",
-       "answer_full": "9/10",
+       "answer": "7/10",
+       "answer_full": "7/10",
        "accept": [
-        "9/10"
+        "7/10"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Find 1/5 + 1/2. Circle the answer.\" Point to the picture. Read the choices: \"4/7\", \"9/10\", \"4/10\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 1/5 + 1/2. Circle the answer.\" Point to the picture. Read the choices: \"7/10\", \"2/10\", \"2/7\". Do not read out numbers that are only in the picture.",
+       "answer_line": "7/10 2/10 2/7",
        "picture": true,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-pre-5.png",
        "source_lesson": {
         "id": "G5_Add_and_subtract_any_two_fractions",
         "title": "Add and subtract any two fractions",
@@ -384,12 +414,8 @@
         "problem": "You Do 3",
         "helper": "E"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "4",
-        "7": "9"
-       },
-       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-pre-5.png"
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_1-standard-pre-6",
@@ -400,18 +426,20 @@
        "prompt": "Find 1 1/2 + 2 1/4. Circle the answer.",
        "kind": "choice",
        "choices": [
-        "5 5/4",
-        "5 2/6",
-        "5 2/4"
+        "3 3/4",
+        "3 2/4",
+        "3 2/6"
        ],
-       "answer": "5 5/4",
-       "answer_full": "5 5/4",
+       "answer": "3 3/4",
+       "answer_full": "3 3/4",
        "accept": [
-        "5 5/4"
+        "3 3/4"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Find 1 1/2 + 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"5 5/4\", \"5 2/6\", \"5 2/4\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 1 1/2 + 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 3/4\", \"3 2/4\", \"3 2/6\". Do not read out numbers that are only in the picture.",
+       "answer_line": "3 3/4 3 2/4 3 2/6",
        "picture": true,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-pre-6.png",
        "source_lesson": {
         "id": "G5_Add_mixed_numbers",
         "title": "Add mixed numbers",
@@ -420,11 +448,8 @@
         "problem": "You Do 3",
         "helper": "E"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "5"
-       },
-       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-pre-6.png"
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_1-standard-pre-7",
@@ -442,7 +467,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"How much more water than milk does Noor drink?\" Point to the picture. Read the answer line: \"blank cup\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ cup",
        "picture": true,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-pre-7.png",
        "source_lesson": {
         "id": "G5_Multi_step_problems",
         "title": "Multi-step problems",
@@ -452,8 +479,7 @@
         "helper": "story"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-pre-7.png"
+       "numbers_changed": {}
       }
      ]
     },
@@ -484,7 +510,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Can 7/10 be simplified? Circle Yes or No.\" Point to the picture. Read the choices: \"No\", \"Yes\". Do not read out numbers that are only in the picture.",
+       "answer_line": "No Yes",
        "picture": true,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-post-1.png",
        "source_lesson": {
         "id": "G5_Equivalent_fractions_and_simplifying",
         "title": "Equivalent fractions and simplifying",
@@ -494,8 +522,7 @@
         "helper": "col"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-post-1.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_1-standard-post-2",
@@ -513,7 +540,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write 6/10 in its simplest form.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-post-2.png",
        "source_lesson": {
         "id": "G5_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
@@ -523,8 +552,7 @@
         "helper": "E"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-post-2.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_1-standard-post-3",
@@ -542,7 +570,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Order from smallest to greatest.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-post-3.png",
        "source_lesson": {
         "id": "G5_Compare_and_order_denominator",
         "title": "Compare and order (denominator)",
@@ -552,8 +582,7 @@
         "helper": "order3"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-post-3.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_1-standard-post-4",
@@ -561,30 +590,31 @@
        "ccss": [
         "4.NF.A.2"
        ],
-       "prompt": "Order 5/8, 5/11 and 5/5 from smallest to greatest.",
+       "prompt": "Order 2/5, 2/11 and 2/7 from greatest to smallest.",
        "kind": "text",
        "choices": [],
-       "answer": "5/11, 5/8, 5/5",
-       "answer_full": "5/11, 5/8, 5/5",
+       "answer": "2/5, 2/7, 2/11",
+       "answer_full": "2/5, 2/7, 2/11",
        "accept": [
-        "5/11, 5/8, 5/5"
+        "2/5, 2/7, 2/11"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Order 5/8, 5/11 and 5/5 from smallest to greatest.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order 2/5, 2/11 and 2/7 from greatest to smallest.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-post-4.png",
        "source_lesson": {
         "id": "G5_Compare_and_order_numerator",
         "title": "Compare and order (numerator)",
         "url": "/lessons/g5-compare-and-order-numerator/",
         "week": "W14",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 4",
         "helper": "order_row"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "3": "5"
-       },
-       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-post-4.png"
+        "4": "2"
+       }
       },
       {
        "id": "G5_NF_1-standard-post-5",
@@ -595,18 +625,20 @@
        "prompt": "Find 1/5 + 1/2. Circle the answer.",
        "kind": "choice",
        "choices": [
-        "3/7",
-        "8/10",
-        "3/10"
+        "2/7",
+        "2/10",
+        "7/10"
        ],
-       "answer": "8/10",
-       "answer_full": "8/10",
+       "answer": "7/10",
+       "answer_full": "7/10",
        "accept": [
-        "8/10"
+        "7/10"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Find 1/5 + 1/2. Circle the answer.\" Point to the picture. Read the choices: \"3/7\", \"8/10\", \"3/10\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 1/5 + 1/2. Circle the answer.\" Point to the picture. Read the choices: \"2/7\", \"2/10\", \"7/10\". Do not read out numbers that are only in the picture.",
+       "answer_line": "2/7 2/10 7/10",
        "picture": true,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-post-5.png",
        "source_lesson": {
         "id": "G5_Add_and_subtract_any_two_fractions",
         "title": "Add and subtract any two fractions",
@@ -615,12 +647,8 @@
         "problem": "You Do 3",
         "helper": "E"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "3",
-        "7": "8"
-       },
-       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-post-5.png"
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_1-standard-post-6",
@@ -631,18 +659,20 @@
        "prompt": "Find 1 1/2 + 2 1/4. Circle the answer.",
        "kind": "choice",
        "choices": [
-        "4 4/4",
-        "4 2/6",
-        "4 2/4"
+        "3 2/6",
+        "3 2/4",
+        "3 3/4"
        ],
-       "answer": "4 4/4",
-       "answer_full": "4 4/4",
+       "answer": "3 3/4",
+       "answer_full": "3 3/4",
        "accept": [
-        "4 4/4"
+        "3 3/4"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Find 1 1/2 + 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"4 4/4\", \"4 2/6\", \"4 2/4\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 1 1/2 + 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 2/6\", \"3 2/4\", \"3 3/4\". Do not read out numbers that are only in the picture.",
+       "answer_line": "3 2/6 3 2/4 3 3/4",
        "picture": true,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-post-6.png",
        "source_lesson": {
         "id": "G5_Add_mixed_numbers",
         "title": "Add mixed numbers",
@@ -651,11 +681,8 @@
         "problem": "You Do 3",
         "helper": "E"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "4"
-       },
-       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-post-6.png"
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_1-standard-post-7",
@@ -673,7 +700,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find the answer.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-post-7.png",
        "source_lesson": {
         "id": "G5_Multi_step_problems",
         "title": "Multi-step problems",
@@ -683,8 +712,7 @@
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-post-7.png"
+       "numbers_changed": {}
       }
      ]
     }
@@ -770,7 +798,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 16,
+    "warn": 20,
     "findings": [
      {
       "level": "WARN",
@@ -816,6 +844,18 @@
      },
      {
       "level": "WARN",
+      "where": "G5.NF.1 Priority pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G5_Add_and_subtract_any_two_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NF.1 Priority pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G5_Add_mixed_numbers as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G5.NF.1 Priority post 1",
       "rule": "ccss",
       "msg": "4.NF.A.1 is below G5 (the lesson has no G5 code)"
@@ -858,6 +898,18 @@
      },
      {
       "level": "WARN",
+      "where": "G5.NF.1 Priority post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G5_Add_and_subtract_any_two_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NF.1 Priority post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G5_Add_mixed_numbers as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G5.NF.1 Priority",
       "rule": "sampled",
       "msg": "\"Add and subtract simple fractions\" (G5_Add_and_subtract_simple_fractions, W15) has no problem that makes a test item"
@@ -894,7 +946,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Simplify 9/12.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-pre-1.png",
        "source_lesson": {
         "id": "G5_Equivalent_fractions_and_simplifying",
         "title": "Equivalent fractions and simplifying",
@@ -904,8 +958,7 @@
         "helper": "E"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-pre-1.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_1-priority-pre-2",
@@ -923,7 +976,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the point two ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-pre-2.png",
        "source_lesson": {
         "id": "G5_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
@@ -933,8 +988,7 @@
         "helper": "fl2"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-pre-2.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_1-priority-pre-3",
@@ -956,7 +1010,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"True or false? With the same denominator, the greater numerator is the greater fraction.\" Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
+       "answer_line": "False True",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Compare_and_order_denominator",
         "title": "Compare and order (denominator)",
@@ -966,8 +1022,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_1-priority-pre-4",
@@ -975,30 +1030,31 @@
        "ccss": [
         "4.NF.A.2"
        ],
-       "prompt": "Order 2/8, 2/11 and 2/5 from smallest to greatest.",
+       "prompt": "Order 3/5, 3/11 and 3/7 from greatest to smallest.",
        "kind": "text",
        "choices": [],
-       "answer": "2/11, 2/8, 2/5",
-       "answer_full": "2/11, 2/8, 2/5",
+       "answer": "3/5, 3/7, 3/11",
+       "answer_full": "3/5, 3/7, 3/11",
        "accept": [
-        "2/11, 2/8, 2/5"
+        "3/5, 3/7, 3/11"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Order 2/8, 2/11 and 2/5 from smallest to greatest.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order 3/5, 3/11 and 3/7 from greatest to smallest.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-pre-4.png",
        "source_lesson": {
         "id": "G5_Compare_and_order_numerator",
         "title": "Compare and order (numerator)",
         "url": "/lessons/g5-compare-and-order-numerator/",
         "week": "W14",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 4",
         "helper": "order_row"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "3": "2"
-       },
-       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-pre-4.png"
+        "4": "3"
+       }
       },
       {
        "id": "G5_NF_1-priority-pre-5",
@@ -1009,18 +1065,20 @@
        "prompt": "Find 1/5 + 1/2. Circle the answer.",
        "kind": "choice",
        "choices": [
-        "4/7",
-        "9/10",
-        "4/10"
+        "7/10",
+        "2/10",
+        "2/7"
        ],
-       "answer": "9/10",
-       "answer_full": "9/10",
+       "answer": "7/10",
+       "answer_full": "7/10",
        "accept": [
-        "9/10"
+        "7/10"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Find 1/5 + 1/2. Circle the answer.\" Point to the picture. Read the choices: \"4/7\", \"9/10\", \"4/10\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 1/5 + 1/2. Circle the answer.\" Point to the picture. Read the choices: \"7/10\", \"2/10\", \"2/7\". Do not read out numbers that are only in the picture.",
+       "answer_line": "7/10 2/10 2/7",
        "picture": true,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-pre-5.png",
        "source_lesson": {
         "id": "G5_Add_and_subtract_any_two_fractions",
         "title": "Add and subtract any two fractions",
@@ -1029,12 +1087,8 @@
         "problem": "You Do 3",
         "helper": "E"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "4",
-        "7": "9"
-       },
-       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-pre-5.png"
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_1-priority-pre-6",
@@ -1045,18 +1099,20 @@
        "prompt": "Find 1 1/2 + 2 1/4. Circle the answer.",
        "kind": "choice",
        "choices": [
-        "5 5/4",
-        "5 2/6",
-        "5 2/4"
+        "3 3/4",
+        "3 2/4",
+        "3 2/6"
        ],
-       "answer": "5 5/4",
-       "answer_full": "5 5/4",
+       "answer": "3 3/4",
+       "answer_full": "3 3/4",
        "accept": [
-        "5 5/4"
+        "3 3/4"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Find 1 1/2 + 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"5 5/4\", \"5 2/6\", \"5 2/4\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 1 1/2 + 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 3/4\", \"3 2/4\", \"3 2/6\". Do not read out numbers that are only in the picture.",
+       "answer_line": "3 3/4 3 2/4 3 2/6",
        "picture": true,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-pre-6.png",
        "source_lesson": {
         "id": "G5_Add_mixed_numbers",
         "title": "Add mixed numbers",
@@ -1065,11 +1121,8 @@
         "problem": "You Do 3",
         "helper": "E"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "5"
-       },
-       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-pre-6.png"
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
       }
      ]
     },
@@ -1100,7 +1153,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Can 7/10 be simplified? Circle Yes or No.\" Point to the picture. Read the choices: \"No\", \"Yes\". Do not read out numbers that are only in the picture.",
+       "answer_line": "No Yes",
        "picture": true,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-post-1.png",
        "source_lesson": {
         "id": "G5_Equivalent_fractions_and_simplifying",
         "title": "Equivalent fractions and simplifying",
@@ -1110,8 +1165,7 @@
         "helper": "col"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-post-1.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_1-priority-post-2",
@@ -1129,7 +1183,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write 6/10 in its simplest form.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-post-2.png",
        "source_lesson": {
         "id": "G5_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
@@ -1139,8 +1195,7 @@
         "helper": "E"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-post-2.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_1-priority-post-3",
@@ -1158,7 +1213,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Order from smallest to greatest.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-post-3.png",
        "source_lesson": {
         "id": "G5_Compare_and_order_denominator",
         "title": "Compare and order (denominator)",
@@ -1168,8 +1225,7 @@
         "helper": "order3"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-post-3.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_1-priority-post-4",
@@ -1177,30 +1233,31 @@
        "ccss": [
         "4.NF.A.2"
        ],
-       "prompt": "Order 5/8, 5/11 and 5/5 from smallest to greatest.",
+       "prompt": "Order 2/5, 2/11 and 2/7 from greatest to smallest.",
        "kind": "text",
        "choices": [],
-       "answer": "5/11, 5/8, 5/5",
-       "answer_full": "5/11, 5/8, 5/5",
+       "answer": "2/5, 2/7, 2/11",
+       "answer_full": "2/5, 2/7, 2/11",
        "accept": [
-        "5/11, 5/8, 5/5"
+        "2/5, 2/7, 2/11"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Order 5/8, 5/11 and 5/5 from smallest to greatest.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order 2/5, 2/11 and 2/7 from greatest to smallest.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-post-4.png",
        "source_lesson": {
         "id": "G5_Compare_and_order_numerator",
         "title": "Compare and order (numerator)",
         "url": "/lessons/g5-compare-and-order-numerator/",
         "week": "W14",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 4",
         "helper": "order_row"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "3": "5"
-       },
-       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-post-4.png"
+        "4": "2"
+       }
       },
       {
        "id": "G5_NF_1-priority-post-5",
@@ -1211,18 +1268,20 @@
        "prompt": "Find 1/5 + 1/2. Circle the answer.",
        "kind": "choice",
        "choices": [
-        "3/7",
-        "8/10",
-        "3/10"
+        "2/7",
+        "2/10",
+        "7/10"
        ],
-       "answer": "8/10",
-       "answer_full": "8/10",
+       "answer": "7/10",
+       "answer_full": "7/10",
        "accept": [
-        "8/10"
+        "7/10"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Find 1/5 + 1/2. Circle the answer.\" Point to the picture. Read the choices: \"3/7\", \"8/10\", \"3/10\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 1/5 + 1/2. Circle the answer.\" Point to the picture. Read the choices: \"2/7\", \"2/10\", \"7/10\". Do not read out numbers that are only in the picture.",
+       "answer_line": "2/7 2/10 7/10",
        "picture": true,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-post-5.png",
        "source_lesson": {
         "id": "G5_Add_and_subtract_any_two_fractions",
         "title": "Add and subtract any two fractions",
@@ -1231,12 +1290,8 @@
         "problem": "You Do 3",
         "helper": "E"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "3",
-        "7": "8"
-       },
-       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-post-5.png"
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_1-priority-post-6",
@@ -1247,18 +1302,20 @@
        "prompt": "Find 1 1/2 + 2 1/4. Circle the answer.",
        "kind": "choice",
        "choices": [
-        "4 4/4",
-        "4 2/6",
-        "4 2/4"
+        "3 2/6",
+        "3 2/4",
+        "3 3/4"
        ],
-       "answer": "4 4/4",
-       "answer_full": "4 4/4",
+       "answer": "3 3/4",
+       "answer_full": "3 3/4",
        "accept": [
-        "4 4/4"
+        "3 3/4"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Find 1 1/2 + 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"4 4/4\", \"4 2/6\", \"4 2/4\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 1 1/2 + 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 2/6\", \"3 2/4\", \"3 3/4\". Do not read out numbers that are only in the picture.",
+       "answer_line": "3 2/6 3 2/4 3 3/4",
        "picture": true,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-post-6.png",
        "source_lesson": {
         "id": "G5_Add_mixed_numbers",
         "title": "Add mixed numbers",
@@ -1267,11 +1324,8 @@
         "problem": "You Do 3",
         "helper": "E"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "4"
-       },
-       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-post-6.png"
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
       }
      ]
     }
@@ -1348,7 +1402,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 14,
+    "warn": 18,
     "findings": [
      {
       "level": "WARN",
@@ -1388,6 +1442,18 @@
      },
      {
       "level": "WARN",
+      "where": "G5.NF.1 Essential pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G5_Add_and_subtract_any_two_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NF.1 Essential pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G5_Add_mixed_numbers as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G5.NF.1 Essential post 1",
       "rule": "ccss",
       "msg": "4.NF.A.1 is below G5 (the lesson has no G5 code)"
@@ -1421,6 +1487,18 @@
       "where": "G5.NF.1 Essential post 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 6 of G5_Compare_and_order_denominator as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NF.1 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G5_Add_and_subtract_any_two_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NF.1 Essential post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G5_Add_mixed_numbers as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1460,7 +1538,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Simplify 9/12.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-pre-1.png",
        "source_lesson": {
         "id": "G5_Equivalent_fractions_and_simplifying",
         "title": "Equivalent fractions and simplifying",
@@ -1470,8 +1550,7 @@
         "helper": "E"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-pre-1.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_1-essential-pre-2",
@@ -1489,7 +1568,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the point two ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-pre-2.png",
        "source_lesson": {
         "id": "G5_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
@@ -1499,8 +1580,7 @@
         "helper": "fl2"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-pre-2.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_1-essential-pre-3",
@@ -1522,7 +1602,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"True or false? With the same denominator, the greater numerator is the greater fraction.\" Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
+       "answer_line": "False True",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Compare_and_order_denominator",
         "title": "Compare and order (denominator)",
@@ -1532,8 +1614,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_1-essential-pre-4",
@@ -1544,18 +1625,20 @@
        "prompt": "Find 1/5 + 1/2. Circle the answer.",
        "kind": "choice",
        "choices": [
-        "4/7",
-        "9/10",
-        "4/10"
+        "7/10",
+        "2/10",
+        "2/7"
        ],
-       "answer": "9/10",
-       "answer_full": "9/10",
+       "answer": "7/10",
+       "answer_full": "7/10",
        "accept": [
-        "9/10"
+        "7/10"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Find 1/5 + 1/2. Circle the answer.\" Point to the picture. Read the choices: \"4/7\", \"9/10\", \"4/10\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 1/5 + 1/2. Circle the answer.\" Point to the picture. Read the choices: \"7/10\", \"2/10\", \"2/7\". Do not read out numbers that are only in the picture.",
+       "answer_line": "7/10 2/10 2/7",
        "picture": true,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-pre-4.png",
        "source_lesson": {
         "id": "G5_Add_and_subtract_any_two_fractions",
         "title": "Add and subtract any two fractions",
@@ -1564,12 +1647,8 @@
         "problem": "You Do 3",
         "helper": "E"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "4",
-        "7": "9"
-       },
-       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-pre-4.png"
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_1-essential-pre-5",
@@ -1580,18 +1659,20 @@
        "prompt": "Find 1 1/2 + 2 1/4. Circle the answer.",
        "kind": "choice",
        "choices": [
-        "5 5/4",
-        "5 2/6",
-        "5 2/4"
+        "3 3/4",
+        "3 2/4",
+        "3 2/6"
        ],
-       "answer": "5 5/4",
-       "answer_full": "5 5/4",
+       "answer": "3 3/4",
+       "answer_full": "3 3/4",
        "accept": [
-        "5 5/4"
+        "3 3/4"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Find 1 1/2 + 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"5 5/4\", \"5 2/6\", \"5 2/4\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 1 1/2 + 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 3/4\", \"3 2/4\", \"3 2/6\". Do not read out numbers that are only in the picture.",
+       "answer_line": "3 3/4 3 2/4 3 2/6",
        "picture": true,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-pre-5.png",
        "source_lesson": {
         "id": "G5_Add_mixed_numbers",
         "title": "Add mixed numbers",
@@ -1600,11 +1681,8 @@
         "problem": "You Do 3",
         "helper": "E"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "5"
-       },
-       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-pre-5.png"
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
       }
      ]
     },
@@ -1635,7 +1713,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Can 7/10 be simplified? Circle Yes or No.\" Point to the picture. Read the choices: \"No\", \"Yes\". Do not read out numbers that are only in the picture.",
+       "answer_line": "No Yes",
        "picture": true,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-post-1.png",
        "source_lesson": {
         "id": "G5_Equivalent_fractions_and_simplifying",
         "title": "Equivalent fractions and simplifying",
@@ -1645,8 +1725,7 @@
         "helper": "col"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-post-1.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_1-essential-post-2",
@@ -1664,7 +1743,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write 6/10 in its simplest form.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-post-2.png",
        "source_lesson": {
         "id": "G5_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
@@ -1674,8 +1755,7 @@
         "helper": "E"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-post-2.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_1-essential-post-3",
@@ -1693,7 +1773,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Order from smallest to greatest.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-post-3.png",
        "source_lesson": {
         "id": "G5_Compare_and_order_denominator",
         "title": "Compare and order (denominator)",
@@ -1703,8 +1785,7 @@
         "helper": "order3"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-post-3.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_1-essential-post-4",
@@ -1715,18 +1796,20 @@
        "prompt": "Find 1/5 + 1/2. Circle the answer.",
        "kind": "choice",
        "choices": [
-        "3/7",
-        "8/10",
-        "3/10"
+        "2/7",
+        "2/10",
+        "7/10"
        ],
-       "answer": "8/10",
-       "answer_full": "8/10",
+       "answer": "7/10",
+       "answer_full": "7/10",
        "accept": [
-        "8/10"
+        "7/10"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Find 1/5 + 1/2. Circle the answer.\" Point to the picture. Read the choices: \"3/7\", \"8/10\", \"3/10\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 1/5 + 1/2. Circle the answer.\" Point to the picture. Read the choices: \"2/7\", \"2/10\", \"7/10\". Do not read out numbers that are only in the picture.",
+       "answer_line": "2/7 2/10 7/10",
        "picture": true,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-post-4.png",
        "source_lesson": {
         "id": "G5_Add_and_subtract_any_two_fractions",
         "title": "Add and subtract any two fractions",
@@ -1735,12 +1818,8 @@
         "problem": "You Do 3",
         "helper": "E"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "3",
-        "7": "8"
-       },
-       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-post-4.png"
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_1-essential-post-5",
@@ -1751,18 +1830,20 @@
        "prompt": "Find 1 1/2 + 2 1/4. Circle the answer.",
        "kind": "choice",
        "choices": [
-        "4 4/4",
-        "4 2/6",
-        "4 2/4"
+        "3 2/6",
+        "3 2/4",
+        "3 3/4"
        ],
-       "answer": "4 4/4",
-       "answer_full": "4 4/4",
+       "answer": "3 3/4",
+       "answer_full": "3 3/4",
        "accept": [
-        "4 4/4"
+        "3 3/4"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Find 1 1/2 + 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"4 4/4\", \"4 2/6\", \"4 2/4\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 1 1/2 + 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 2/6\", \"3 2/4\", \"3 3/4\". Do not read out numbers that are only in the picture.",
+       "answer_line": "3 2/6 3 2/4 3 3/4",
        "picture": true,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-post-5.png",
        "source_lesson": {
         "id": "G5_Add_mixed_numbers",
         "title": "Add mixed numbers",
@@ -1771,11 +1852,8 @@
         "problem": "You Do 3",
         "helper": "E"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "4"
-       },
-       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-post-5.png"
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
       }
      ]
     }

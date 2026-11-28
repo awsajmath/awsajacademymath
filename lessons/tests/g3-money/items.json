@@ -142,6 +142,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Order from smallest to greatest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-money/img/G3_MD_3-standard-pre-1.png",
        "source_lesson": {
@@ -161,7 +162,7 @@
        "ccss": [
         "2.MD.C.8"
        ],
-       "prompt": "Write or =.",
+       "prompt": "Write <, > or =.",
        "kind": "text",
        "choices": [],
        "answer": "=",
@@ -170,7 +171,8 @@
         "="
        ],
        "points": 1,
-       "read_aloud": "Say: \"Write or =.\" Point to the picture. Read the answer line: \"A blank B\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"A blank B\". Do not read out numbers that are only in the picture.",
+       "answer_line": "A ___ B",
        "picture": true,
        "image": "/lessons/tests/g3-money/img/G3_MD_3-standard-pre-2.png",
        "source_lesson": {
@@ -190,7 +192,7 @@
        "ccss": [
         "2.MD.C.8"
        ],
-       "prompt": "Write or =.",
+       "prompt": "Write <, > or =.",
        "kind": "text",
        "choices": [],
        "answer": ">",
@@ -199,7 +201,8 @@
         ">"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Write or =.\" Read the answer line: \"QR 40 and 7 dh blank QR 40 and 3 dh\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"QR 40 and 7 dh blank QR 40 and 3 dh\". Do not read out numbers that are only in the picture.",
+       "answer_line": "QR 40 and 7 dh ___ QR 40 and 3 dh",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -228,7 +231,7 @@
        "ccss": [
         "2.MD.C.8"
        ],
-       "prompt": "Write or =.",
+       "prompt": "Write <, > or =.",
        "kind": "text",
        "choices": [],
        "answer": "=",
@@ -237,7 +240,8 @@
         "="
        ],
        "points": 1,
-       "read_aloud": "Say: \"Write or =.\" Point to the picture. Read the answer line: \"A blank B\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"A blank B\". Do not read out numbers that are only in the picture.",
+       "answer_line": "A ___ B",
        "picture": true,
        "image": "/lessons/tests/g3-money/img/G3_MD_3-standard-post-1.png",
        "source_lesson": {
@@ -268,6 +272,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Order from smallest to greatest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-money/img/G3_MD_3-standard-post-2.png",
        "source_lesson": {
@@ -298,6 +303,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Order from smallest to greatest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g3-money/img/G3_MD_3-standard-post-3.png",
        "source_lesson": {

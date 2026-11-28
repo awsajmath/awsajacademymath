@@ -246,7 +246,7 @@ def build_items(uid, tr, by, tw):
 def plain(s):
     s = re.sub(r'<svg\b.*?</svg>', ' ', str(s or ''), flags=re.S)
     s = re.sub(r'<span class="box[^"]*"[^>]*></span>', ' ___ ', s)
-    s = re.sub(r'<[^>]+>', ' ', s)
+    s = re.sub(r'</?[A-Za-z][^>]*>', ' ', s)          # tags only: a bare "<, > or =" in a prompt stays
     return re.sub(r'\s+', ' ', H.unescape(s)).strip()
 
 
@@ -271,9 +271,13 @@ def accept_of(ans, kind):
     if re.search(r'\d,\d{3}', ans): out.append(re.sub(r'(?<=\d),(?=\d{3})', '', ans))
     m = re.fullmatch(r'(-?[\d,.]+)\s*(.*)', ans)
     if kind == 'measure' and m: out += [m.group(1), m.group(1).replace(',', '') + ' ' + m.group(2).strip()]
-    if kind == 'money':
-        n = re.search(r'[\d,.]+', ans)
-        if n: out += [n.group(0), f'{n.group(0)} QR', f'QR {n.group(0)}']
+    if kind == 'money':                 # the bare number only when the answer is one amount in one unit
+        qr = re.fullmatch(r'QR\s*([\d,.]+)|([\d,.]+)\s*QR', ans)
+        dh = re.fullmatch(r'([\d,]+)\s*dh', ans)
+        both = re.fullmatch(r'QR\s*([\d,]+)\s+and\s+([\d,]+)\s*dh', ans)
+        if qr: n = qr.group(1) or qr.group(2); out += [n, f'{n} QR', f'QR {n}']
+        elif dh: out += [dh.group(1), f'{dh.group(1)} dirhams']
+        elif both: out += [f'{both.group(1)} QR and {both.group(2)} dh', f'QR {both.group(1)} {both.group(2)} dh']
     if kind == 'choice':
         m = re.fullmatch(r'([a-d])\)\s*(.*)', ans)
         if m: out += [m.group(1), m.group(2)]
@@ -284,6 +288,14 @@ def accept_of(ans, kind):
         x = x.strip()
         if x and x not in seen: seen.add(x); res.append(x)
     return res
+
+
+def answer_line(work):
+    """the printed answer line as text ("QR 5 and 70 dh − QR 3 and 30 dh = QR ___ and ___ dh"), or None. The Form
+    shows only the prompt and the picture: when the numbers or the sentence to complete are on this line, the Form
+    needs it too (as the question's help text)."""
+    w = plain(work)
+    return w if re.search(r'[A-Za-z0-9]', w.replace('___', '')) else None
 
 
 def read_aloud(d, g, ch):
@@ -543,7 +555,7 @@ def export_images(uid, items_by_id, fc=None):
         sv = picture_svg(it)
         if not sv: out[iid] = None; continue
         ids.append(iid)
-        pages.append(f'<div class="pg">{RH.stack_fracs(sv)}</div>')
+        pages.append(f'<div class="pg">{RH.stack_fracs(RT.RW._paint_order(sv))}</div>')   # white-outlined labels as on paper
     if not ids: return out
     css = ('@page { size: 200mm 200mm; margin: 4mm; } body { margin: 0; background: #fff; font-family: Andika, sans-serif; } '
            '.pg { page-break-after: always; width: 192mm; height: 190mm; display: flex; flex-wrap: wrap; align-items: flex-start; } '
@@ -605,7 +617,7 @@ def forms_json(uid, plans):
                                     pages=(P.get('pages') or {}).get(form), minutes=round(len(P['forms'][form]) * MIN_PER_ITEM[u['grade']]),
                                     items=[dict(id=it['id'], n=it['n'], ccss=it['ccss'], prompt=plain(it['prompt']), kind=it['kind'],
                                                 choices=it['choices'], answer=it['answer'], answer_full=it['answer_full'],
-                                                accept=it['accept'], points=1, read_aloud=it['read_aloud'],
+                                                accept=it['accept'], points=1, read_aloud=it['read_aloud'], answer_line=answer_line(it.get('work')),
                                                 picture=bool(picture_svg(it)), image=it.get('image'),
                                                 source_lesson=dict(id=it['lesson'], title=it['lesson_title'], url=f'/lessons/{it["lesson_slug"]}/',
                                                                    week=f'W{it["week"]:02d}', problem=it['source'], helper=it['helper']),

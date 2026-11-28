@@ -103,7 +103,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write 17/20 as a decimal.\" Read the answer line: \"17 20 = blank 100 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "17 20 = ___ 100 = ___",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
@@ -113,8 +115,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_3-standard-pre-2",
@@ -133,7 +134,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write 137/500 as a decimal.\" Read the answer line: \"137 500 = blank 1,000 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "137 500 = ___ 1,000 = ___",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
@@ -143,8 +146,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_3-standard-pre-3",
@@ -162,7 +164,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write each fraction as a division.\" Read the answer line: \"1 2 = blank ÷ blank 6 8 = blank ÷ blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "1 2 = ___ ÷ ___ 6 8 = ___ ÷ ___",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
@@ -175,8 +179,7 @@
        "numbers_changed": {
         "3": "2",
         "5": "6"
-       },
-       "image": null
+       }
       },
       {
        "id": "G5_NF_3-standard-pre-4",
@@ -194,7 +197,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write each division as a fraction.\" Read the answer line: \"3 ÷ 9 = blank blank 6 ÷ 10 = blank blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "3 ÷ 9 = ___ ___ 6 ÷ 10 = ___ ___",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
@@ -207,8 +212,7 @@
        "numbers_changed": {
         "2": "3",
         "7": "6"
-       },
-       "image": null
+       }
       }
      ]
     },
@@ -236,7 +240,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write 137/500 as a decimal.\" Read the answer line: \"137 500 = blank 1,000 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "137 500 = ___ 1,000 = ___",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
@@ -246,8 +252,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_3-standard-post-2",
@@ -265,7 +270,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write 17/20 as a decimal.\" Read the answer line: \"17 20 = blank 100 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "17 20 = ___ 100 = ___",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
@@ -275,8 +282,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_3-standard-post-3",
@@ -294,7 +300,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write each fraction as a division.\" Read the answer line: \"1 2 = blank ÷ blank 7 9 = blank ÷ blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "1 2 = ___ ÷ ___ 7 9 = ___ ÷ ___",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
@@ -308,8 +316,7 @@
         "3": "2",
         "5": "7",
         "8": "9"
-       },
-       "image": null
+       }
       },
       {
        "id": "G5_NF_3-standard-post-4",
@@ -327,7 +334,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write each division as a fraction.\" Read the answer line: \"4 ÷ 9 = blank blank 8 ÷ 10 = blank blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "4 ÷ 9 = ___ ___ 8 ÷ 10 = ___ ___",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
@@ -340,8 +349,7 @@
        "numbers_changed": {
         "2": "4",
         "7": "8"
-       },
-       "image": null
+       }
       }
      ]
     }
@@ -426,7 +434,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write 17/20 as a decimal.\" Read the answer line: \"17 20 = blank 100 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "17 20 = ___ 100 = ___",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
@@ -436,8 +446,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_3-priority-pre-2",
@@ -456,7 +465,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write 137/500 as a decimal.\" Read the answer line: \"137 500 = blank 1,000 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "137 500 = ___ 1,000 = ___",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
@@ -466,8 +477,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_3-priority-pre-3",
@@ -485,7 +495,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write each fraction as a division.\" Read the answer line: \"1 2 = blank ÷ blank 6 8 = blank ÷ blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "1 2 = ___ ÷ ___ 6 8 = ___ ÷ ___",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
@@ -498,8 +510,7 @@
        "numbers_changed": {
         "3": "2",
         "5": "6"
-       },
-       "image": null
+       }
       },
       {
        "id": "G5_NF_3-priority-pre-4",
@@ -517,7 +528,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write each division as a fraction.\" Read the answer line: \"3 ÷ 9 = blank blank 6 ÷ 10 = blank blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "3 ÷ 9 = ___ ___ 6 ÷ 10 = ___ ___",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
@@ -530,8 +543,7 @@
        "numbers_changed": {
         "2": "3",
         "7": "6"
-       },
-       "image": null
+       }
       }
      ]
     },
@@ -559,7 +571,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write 137/500 as a decimal.\" Read the answer line: \"137 500 = blank 1,000 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "137 500 = ___ 1,000 = ___",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
@@ -569,8 +583,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_3-priority-post-2",
@@ -588,7 +601,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write 17/20 as a decimal.\" Read the answer line: \"17 20 = blank 100 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "17 20 = ___ 100 = ___",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
@@ -598,8 +613,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_3-priority-post-3",
@@ -617,7 +631,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write each fraction as a division.\" Read the answer line: \"1 2 = blank ÷ blank 7 9 = blank ÷ blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "1 2 = ___ ÷ ___ 7 9 = ___ ÷ ___",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
@@ -631,8 +647,7 @@
         "3": "2",
         "5": "7",
         "8": "9"
-       },
-       "image": null
+       }
       },
       {
        "id": "G5_NF_3-priority-post-4",
@@ -650,7 +665,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write each division as a fraction.\" Read the answer line: \"4 ÷ 9 = blank blank 8 ÷ 10 = blank blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "4 ÷ 9 = ___ ___ 8 ÷ 10 = ___ ___",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
@@ -663,8 +680,7 @@
        "numbers_changed": {
         "2": "4",
         "7": "8"
-       },
-       "image": null
+       }
       }
      ]
     }
@@ -749,7 +765,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write 17/20 as a decimal.\" Read the answer line: \"17 20 = blank 100 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "17 20 = ___ 100 = ___",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
@@ -759,8 +777,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_3-essential-pre-2",
@@ -779,7 +796,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write 137/500 as a decimal.\" Read the answer line: \"137 500 = blank 1,000 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "137 500 = ___ 1,000 = ___",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
@@ -789,8 +808,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_3-essential-pre-3",
@@ -808,7 +826,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write each fraction as a division.\" Read the answer line: \"1 2 = blank ÷ blank 6 8 = blank ÷ blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "1 2 = ___ ÷ ___ 6 8 = ___ ÷ ___",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
@@ -821,8 +841,7 @@
        "numbers_changed": {
         "3": "2",
         "5": "6"
-       },
-       "image": null
+       }
       },
       {
        "id": "G5_NF_3-essential-pre-4",
@@ -840,7 +859,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write each division as a fraction.\" Read the answer line: \"3 ÷ 9 = blank blank 6 ÷ 10 = blank blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "3 ÷ 9 = ___ ___ 6 ÷ 10 = ___ ___",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
@@ -853,8 +874,7 @@
        "numbers_changed": {
         "2": "3",
         "7": "6"
-       },
-       "image": null
+       }
       }
      ]
     },
@@ -882,7 +902,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write 137/500 as a decimal.\" Read the answer line: \"137 500 = blank 1,000 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "137 500 = ___ 1,000 = ___",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
@@ -892,8 +914,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_3-essential-post-2",
@@ -911,7 +932,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write 17/20 as a decimal.\" Read the answer line: \"17 20 = blank 100 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "17 20 = ___ 100 = ___",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
@@ -921,8 +944,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_NF_3-essential-post-3",
@@ -940,7 +962,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write each fraction as a division.\" Read the answer line: \"1 2 = blank ÷ blank 7 9 = blank ÷ blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "1 2 = ___ ÷ ___ 7 9 = ___ ÷ ___",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
@@ -954,8 +978,7 @@
         "3": "2",
         "5": "7",
         "8": "9"
-       },
-       "image": null
+       }
       },
       {
        "id": "G5_NF_3-essential-post-4",
@@ -973,7 +996,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Write each division as a fraction.\" Read the answer line: \"4 ÷ 9 = blank blank 8 ÷ 10 = blank blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "4 ÷ 9 = ___ ___ 8 ÷ 10 = ___ ___",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
@@ -986,8 +1011,7 @@
        "numbers_changed": {
         "2": "4",
         "7": "8"
-       },
-       "image": null
+       }
       }
      ]
     }

@@ -105,6 +105,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Draw all the lines of symmetry. Write how many.\" Point to the picture. Read the answer line: \"blank lines\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ lines",
        "picture": true,
        "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-standard-pre-1.png",
        "source_lesson": {
@@ -138,6 +139,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Is the dashed line a line of symmetry? Circle Yes or No.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Yes No",
        "picture": true,
        "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-standard-pre-2.png",
        "source_lesson": {
@@ -167,6 +169,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Draw the line of symmetry.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-standard-pre-3.png",
        "source_lesson": {
@@ -209,6 +212,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Is the dashed line a line of symmetry? Circle Yes or No.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Yes No",
        "picture": true,
        "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-standard-post-1.png",
        "source_lesson": {
@@ -238,6 +242,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Draw all the lines of symmetry. Write how many.\" Point to the picture. Read the answer line: \"blank lines\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ lines",
        "picture": true,
        "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-standard-post-2.png",
        "source_lesson": {
@@ -271,6 +276,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Is the dashed line a line of symmetry? Circle Yes or No.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Yes No",
        "picture": true,
        "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-standard-post-3.png",
        "source_lesson": {
@@ -369,6 +375,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Draw all the lines of symmetry. Write how many.\" Point to the picture. Read the answer line: \"blank lines\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ lines",
        "picture": true,
        "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-priority-pre-1.png",
        "source_lesson": {
@@ -402,6 +409,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Is the dashed line a line of symmetry? Circle Yes or No.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Yes No",
        "picture": true,
        "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-priority-pre-2.png",
        "source_lesson": {
@@ -431,6 +439,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Draw the line of symmetry.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-priority-pre-3.png",
        "source_lesson": {
@@ -473,6 +482,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Is the dashed line a line of symmetry? Circle Yes or No.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Yes No",
        "picture": true,
        "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-priority-post-1.png",
        "source_lesson": {
@@ -502,6 +512,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Draw all the lines of symmetry. Write how many.\" Point to the picture. Read the answer line: \"blank lines\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ lines",
        "picture": true,
        "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-priority-post-2.png",
        "source_lesson": {
@@ -535,6 +546,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Is the dashed line a line of symmetry? Circle Yes or No.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Yes No",
        "picture": true,
        "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-priority-post-3.png",
        "source_lesson": {
@@ -633,6 +645,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Draw all the lines of symmetry. Write how many.\" Point to the picture. Read the answer line: \"blank lines\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ lines",
        "picture": true,
        "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-essential-pre-1.png",
        "source_lesson": {
@@ -666,6 +679,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Is the dashed line a line of symmetry? Circle Yes or No.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Yes No",
        "picture": true,
        "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-essential-pre-2.png",
        "source_lesson": {
@@ -695,6 +709,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Draw the line of symmetry.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
        "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-essential-pre-3.png",
        "source_lesson": {
@@ -737,6 +752,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Is the dashed line a line of symmetry? Circle Yes or No.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Yes No",
        "picture": true,
        "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-essential-post-1.png",
        "source_lesson": {
@@ -766,6 +782,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Draw all the lines of symmetry. Write how many.\" Point to the picture. Read the answer line: \"blank lines\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ lines",
        "picture": true,
        "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-essential-post-2.png",
        "source_lesson": {
@@ -799,6 +816,7 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Is the dashed line a line of symmetry? Circle Yes or No.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Yes No",
        "picture": true,
        "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-essential-post-3.png",
        "source_lesson": {

@@ -824,6 +824,23 @@ def svg_numbers(d):
     return sorted(re.findall(r'>\s*(\d[\d,.]*)\s*<', s))
 
 
+def _fact_check(d):
+    """a fact the new numbers must still respect (found when the printed tests were checked): the value of a digit,
+    a real clock time. None when fine, else why."""
+    t = H.unescape(re.sub(r'<[^>]+>', ' ', ' '.join(str(d.get(k) or '') for k in ('prompt', 'work', 'a'))))
+    for m in re.finditer(r'value of the (\d) in ([\d,]+(?:\.\d+)?)', t):
+        dg, num = m.group(1), m.group(2).replace(',', '')
+        whole, _, dec = num.partition('.')
+        pos = [i for i, c in enumerate(whole) if c == dg]
+        if len(pos) != 1 or '.' in num: continue
+        val = int(dg) * 10 ** (len(whole) - 1 - pos[0])
+        ans = re.sub(r'[,\s]', '', main_answer(d.get('a')))
+        if not re.fullmatch(r'\d+', ans) or int(ans) != val: return f'the value of the {dg} in {m.group(2)} is {val:,}'
+    for m in re.finditer(r'(?<![\d.,])(\d{1,2}):(\d{2})(?!\d)', t):
+        if int(m.group(1)) > 23 or int(m.group(2)) > 59: return f'{m.group(0)} is not a time'
+    return None
+
+
 def _checked(P, orig, node, mapping):
     """(item dict, None) or (None, why) for one changed node."""
     try:
@@ -831,6 +848,8 @@ def _checked(P, orig, node, mapping):
     except Exception as e:
         return None, f'picture helper failed: {type(e).__name__}: {e}'
     if not isinstance(d, dict): return None, 'not a problem dict'
+    bad = _fact_check(d)
+    if bad and mapping: return None, bad
     e0 = equations(filled_text(orig)); e1 = equations(filled_text(d))
     if [t for _x, t in e0] != [t for _x, t in e1]:
         return None, f'a number sentence changed truth: {e0} -> {e1}'
@@ -848,6 +867,58 @@ def _checked(P, orig, node, mapping):
     return d, None
 
 
+# Problems whose new numbers passed the checks above but were wrong when the printed tests were checked by eye
+# (assessment check, 28 Nov): a fact in the words was changed ("1 inch is about 2.5 cm", "half a million", "4 weeks",
+# a 24-hour time, an angle's class), a number in the key's working was not recomputed, or the picture keeps
+# numbers the helper draws on its own (jumps, bar parts, fraction parts, coins). These are used as the lesson has them.
+KEEP_AS_LESSON = {
+    ('G2_Metres_centimetres_and_millimetres', 'Exit ticket 1'): "the key's working said 1 m = 140 cm",
+    ('G2_Compare_lengths', 'Exit ticket 2'): '70 mm and 7 cm were both in the list (equal lengths to order)',
+    ('G2_Add_and_subtract_on_a_number_line', 'You Do 1'): 'the picture keeps its own number of +10 jumps (2 jumps for + 30)',
+    ('G2_Compare_units_inches_feet_yards_cm', 'You Do 4'): '3 inches keyed as about 9 cm (the rulers show about 7.6 cm)',
+    ('G2_Pounds_and_pence', 'Exit ticket 2'): 'coins became 45 dh and 4 x 45 dh = 1 riyal',
+    ('G3_Years_months_weeks_and_days', 'You Do 3'): "'a month is always 4 weeks' became 3 weeks, and the key said 3 weeks = 28 days",
+    ('G3_Convert_from_the_24_hour_clock', 'You Do 4'): 'the 24-hour time became 40:50',
+    ('G3_Understand_the_whole', 'You Do 1'): 'the key kept 1/6 while the picture has 4 or 8 parts',
+    ('G3_Partition_shapes_into_equal_areas', 'You Do 1'): 'the key kept 1/6 while the picture has 4 or 8 parts',
+    ('G4_Round_to_check_answers', 'Exit ticket 1'): "'the actual answer' was not the sum of the new numbers",
+    ('G4_Inverse_operations_add_sub', 'Exit ticket 2'): 'the new part label does not fit its bar (clipped)',
+    ('G4_Find_missing_numbers', 'You Do 1'): "the picture's 56 - 1 step no longer matched the new numbers",
+    ('G4_Convert_between_metric_and_imperial_units', 'Exit ticket 1'): "'1 inch is about 2.5 cm' became 3.5 or 5.5 cm",
+    ('G4_Measurement_word_problems', 'You Do 2'): 'the bar keeps 4 boxes while the words say 6 or 2 apples',
+    ('G4_Convert_improper_fractions_to_mixed_numbers', 'You Do 1'): 'the words, the picture and the key used different denominators',
+    ('G4_Multiply_a_unit_fraction_by_an_integer', 'You Do 2'): 'the key kept the denominator 7 while the bar has 8 parts',
+    ('G4_Multiply_a_mixed_number_by_an_integer', 'You Do 1'): 'the picture kept 1 1/4 or 1 1/8 while the words say 1 1/6',
+    ('G4_Find_the_whole', 'You Do 1'): "the bar's parts do not match the fraction in the words",
+    ('G4_Multiplicative_comparison_times_as_many', 'You Do 2'): 'the key said 50 = 3 x 6',
+    ('G4_Classify_angles', 'You Do 3'): 'angles became 320 degrees (keyed obtuse) and 500 degrees',
+    ('G4_Perimeter_of_rectangles', 'You Do 2'): 'a 7 cm square keyed with perimeter 21 cm',
+    ('G4_Numbers_to_1000000', 'Exit ticket 1'): "the number lost its 4 ('the value of the 4 in 215,812')",
+    ('G4_Estimate_capacity', 'You Do 4'): "'a quarter full, 240 mL' keyed 1,600 mL = 1 L; the water level did not change",
+    ('G4_Angles_are_additive', 'You Do 1'): 'the 10 degree label sits on the rays',
+    ('G5_Numbers_to_1000000', 'Exit ticket 1'): 'the key changed but the number did not (the value of the 4 in 472,692 keyed 200,000)',
+    ('G5_Numbers_to_10000000', 'Exit ticket 2'): 'the key changed but the number did not',
+    ('G5_Read_and_write_numbers_to_10000000', 'Exit ticket 1'): "'half a million' keyed 600,000",
+    ('G5_Place_value_within_1', 'You Do 5'): "the key's working said 0.703 has 4 thousandths",
+    ('G5_Round_decimals', 'You Do 1'): '6.3 keyed as 5; the halfway mark not at the half',
+    ('G5_Compare_and_order_numerator', 'Exit ticket 2'): '3 fractions to order but 2 or 5 answer boxes',
+    ('G5_Add_and_subtract_any_two_fractions', 'You Do 3'): 'the words, the picture and the key used different fractions',
+    ('G5_Add_mixed_numbers', 'You Do 3'): '1 1/2 + 2 1/4 keyed 5 5/4; the right sum not among the choices',
+    ('G5_Mixed_questions_with_fractions', 'Exit ticket 2'): '3/3 + 3/3 x 4 keyed 3 3/3',
+    ('G5_Divide_any_fraction_by_an_integer', 'Exit ticket 1'): '5/5 divided by 3',
+    ('G5_Divide_a_fraction_by_an_integer', 'You Do 1'): '5/7 shared between 3 keyed 3/5',
+    ('G5_Area_rectangle_fractional_sides', 'You Do 2'): 'the key 3/9 is not shown by the picture',
+    ('G5_Fraction_of_an_amount_find_the_whole', 'Exit ticket 1'): 'the words say 1/3 while the bar has 4 or 5 parts',
+    ('G5_The_mean', 'You Do 1'): 'the mean of the new bars is not a whole number (keyed 6)',
+    ('G5_Line_graphs', 'You Do 4'): "the key's working reads the wrong points of the graph",
+    ('G5_The_first_quadrant', 'You Do 3'): 'the points lost their letters D and E',
+    ('G4_Multiplicative_comparison_times_as_many', 'Exit ticket 1'): 'the words said 40 = 8 x 3',
+    ('G4_Numbers_to_1000000', 'You Do 6'): 'the chart and the key no longer agree (304,521 + 200,000 keyed 204,521)',
+    ('G5_Round_decimals', 'You Do 2'): 'the number line ends became 3.6 and 5.7',
+    ('G4_Estimate_capacity', 'Exit ticket 1'): "the key's working said 1,400 mL (1 L)",
+}
+
+
 def variant(P, grade, strand, title, form_seed, avoid=()):
     """(item dict, info) for one form of a problem, or (None, reason). info['how'] is 'numbers' (new numbers) or
     'as the lesson' (no number could be changed safely: the lesson problem as it is; info['why'] says why)."""
@@ -857,7 +928,8 @@ def variant(P, grade, strand, title, form_seed, avoid=()):
     info = dict(mapping=None, how='numbers', derived=len(plan.derive), free=len(plan.free), relations=len(plan.pairs) + len(plan.C))
     tried = list(avoid)
     why = plan.reason or ('no number to change' if not plan.content else None)
-    for k in range(4):
+    keep = KEEP_AS_LESSON.get((P.L.get('id'), P.label))
+    for k in range(0 if keep else 4):
         mapping = plan.solve(form_seed + 7919 * k, avoid=tried)
         if mapping is None:
             why = why or 'no new numbers keep every relation of the problem'
@@ -872,7 +944,7 @@ def variant(P, grade, strand, title, form_seed, avoid=()):
     else: node, moved = reorder_choices(P.node, form_seed)
     d, why2 = _checked(P, orig, node, {})
     if d is None: return None, why2
-    info.update(how='as the lesson' + (' (choices in a new order)' if moved else ''), mapping={}, why=why,
+    info.update(how='as the lesson' + (' (choices in a new order)' if moved else ''), mapping={}, why=keep or why,
                 equations=len(equations(filled_text(d))))
     return d, info
 

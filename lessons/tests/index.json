@@ -623,13 +623,13 @@
         "paper": "g2-length-and-perimeter/standard-pre.pdf",
         "key": "g2-length-and-perimeter/standard-pre-key.pdf",
         "items": 8,
-        "pages": 2
+        "pages": 3
        },
        "post": {
         "paper": "g2-length-and-perimeter/standard-post.pdf",
         "key": "g2-length-and-perimeter/standard-post-key.pdf",
         "items": 8,
-        "pages": 2
+        "pages": 3
        }
       }
      },
@@ -2801,7 +2801,7 @@
         "paper": "g4-perimeter-and-area/priority-pre.pdf",
         "key": "g4-perimeter-and-area/priority-pre-key.pdf",
         "items": 6,
-        "pages": 2
+        "pages": 3
        },
        "post": {
         "paper": "g4-perimeter-and-area/priority-post.pdf",
@@ -2823,7 +2823,7 @@
         "paper": "g4-perimeter-and-area/essential-pre.pdf",
         "key": "g4-perimeter-and-area/essential-pre-key.pdf",
         "items": 6,
-        "pages": 2
+        "pages": 3
        },
        "post": {
         "paper": "g4-perimeter-and-area/essential-post.pdf",
@@ -2940,7 +2940,7 @@
         "paper": "g4-converting-units/standard-post.pdf",
         "key": "g4-converting-units/standard-post-key.pdf",
         "items": 8,
-        "pages": 2
+        "pages": 3
        }
       }
      },
@@ -2968,7 +2968,7 @@
         "paper": "g4-converting-units/priority-post.pdf",
         "key": "g4-converting-units/priority-post-key.pdf",
         "items": 8,
-        "pages": 2
+        "pages": 3
        }
       }
      },
@@ -3262,7 +3262,7 @@
         "paper": "g5-decimals/standard-post.pdf",
         "key": "g5-decimals/standard-post-key.pdf",
         "items": 8,
-        "pages": 2
+        "pages": 3
        }
       }
      },
@@ -3295,7 +3295,7 @@
         "paper": "g5-decimals/priority-post.pdf",
         "key": "g5-decimals/priority-post-key.pdf",
         "items": 8,
-        "pages": 2
+        "pages": 3
        }
       }
      },
@@ -3854,13 +3854,13 @@
         "paper": "g5-statistics/standard-pre.pdf",
         "key": "g5-statistics/standard-pre-key.pdf",
         "items": 6,
-        "pages": 3
+        "pages": 2
        },
        "post": {
         "paper": "g5-statistics/standard-post.pdf",
         "key": "g5-statistics/standard-post-key.pdf",
         "items": 6,
-        "pages": 3
+        "pages": 2
        }
       }
      },

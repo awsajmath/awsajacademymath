@@ -94,7 +94,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"B is blank times the size of A.\". Do not read out numbers that are only in the picture.",
+       "answer_line": "B is ___ times the size of A.",
        "picture": true,
+       "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-pre-1.png",
        "source_lesson": {
         "id": "G5_Add_or_multiply",
         "title": "Add or multiply?",
@@ -108,8 +110,7 @@
         "3": "2",
         "4": "5",
         "12": "10"
-       },
-       "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-pre-1.png"
+       }
       },
       {
        "id": "G5_OA_1-standard-pre-2",
@@ -127,7 +128,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Link 3 and 9 in 2 ways.\" Point to the picture. Read the answer line: \"9 is blank more than 3. 9 is blank times the size of 3.\". Do not read out numbers that are only in the picture.",
+       "answer_line": "9 is ___ more than 3. 9 is ___ times the size of 3.",
        "picture": true,
+       "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G5_Add_or_multiply",
         "title": "Add or multiply?",
@@ -137,8 +140,7 @@
         "helper": "arrows2"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-pre-2.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_OA_1-standard-pre-3",
@@ -156,7 +158,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Link 5 and 15 by adding. Fill the boxes.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-pre-3.png",
        "source_lesson": {
         "id": "G5_Add_or_multiply",
         "title": "Add or multiply?",
@@ -166,8 +170,7 @@
         "helper": "arrows2"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-pre-3.png"
+       "numbers_changed": {}
       }
      ]
     },
@@ -194,7 +197,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"B is blank times the size of A.\". Do not read out numbers that are only in the picture.",
+       "answer_line": "B is ___ times the size of A.",
        "picture": true,
+       "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-post-1.png",
        "source_lesson": {
         "id": "G5_Add_or_multiply",
         "title": "Add or multiply?",
@@ -208,8 +213,7 @@
         "3": "5",
         "4": "6",
         "12": "30"
-       },
-       "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-post-1.png"
+       }
       },
       {
        "id": "G5_OA_1-standard-post-2",
@@ -227,7 +231,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Link 5 and 15 by adding. Fill the boxes.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-post-2.png",
        "source_lesson": {
         "id": "G5_Add_or_multiply",
         "title": "Add or multiply?",
@@ -237,8 +243,7 @@
         "helper": "arrows2"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-post-2.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_OA_1-standard-post-3",
@@ -256,7 +261,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Link 5 and 15 by multiplying. Fill the boxes.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-post-3.png",
        "source_lesson": {
         "id": "G5_Add_or_multiply",
         "title": "Add or multiply?",
@@ -266,8 +273,7 @@
         "helper": "arrows2"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-post-3.png"
+       "numbers_changed": {}
       }
      ]
     }

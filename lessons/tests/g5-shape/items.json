@@ -256,7 +256,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-pre-1.png",
        "source_lesson": {
         "id": "G5_Measure_and_classify_angles",
         "title": "Measure and classify angles",
@@ -269,8 +271,7 @@
        "numbers_changed": {
         "4": "5",
         "40": "50"
-       },
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-pre-1.png"
+       }
       },
       {
        "id": "G5_G_1-standard-pre-2",
@@ -289,7 +290,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G5_Measure_and_classify_angles",
         "title": "Measure and classify angles",
@@ -301,8 +304,7 @@
        "how": "numbers changed",
        "numbers_changed": {
         "60": "40"
-       },
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-pre-2.png"
+       }
       },
       {
        "id": "G5_G_1-standard-pre-3",
@@ -320,7 +322,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
+       "answer_line": "a = ___ °",
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-pre-3.png",
        "source_lesson": {
         "id": "G5_Calculate_angles",
         "title": "Calculate angles",
@@ -333,8 +337,7 @@
        "numbers_changed": {
         "58": "38",
         "122": "142"
-       },
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-pre-3.png"
+       }
       },
       {
        "id": "G5_G_1-standard-pre-4",
@@ -353,7 +356,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
+       "answer_line": "a = ___ °",
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-pre-4.png",
        "source_lesson": {
         "id": "G5_Calculate_angles",
         "title": "Calculate angles",
@@ -368,8 +373,7 @@
         "150": "170",
         "265": "275",
         "95": "85"
-       },
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-pre-4.png"
+       }
       },
       {
        "id": "G5_G_1-standard-pre-5",
@@ -389,7 +393,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Draw a line 9 cm long. Draw an angle of 90° at one end.\" Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Draw_shapes_accurately",
         "title": "Draw shapes accurately",
@@ -402,8 +408,7 @@
        "numbers_changed": {
         "7": "9",
         "70": "90"
-       },
-       "image": null
+       }
       },
       {
        "id": "G5_G_1-standard-pre-6",
@@ -422,7 +427,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Draw a triangle. The base is 5 cm. The angles at the base are 45° and 70°.\" Read the answer line: \"The 3rd angle is blank °.\". Do not read out numbers that are only in the picture.",
+       "answer_line": "The 3rd angle is ___ °.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Draw_shapes_accurately",
         "title": "Draw shapes accurately",
@@ -432,8 +439,7 @@
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_G_1-standard-pre-7",
@@ -456,7 +462,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Circle True or False. All squares are rhombuses.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
+       "answer_line": "True False",
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-pre-7.png",
        "source_lesson": {
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
@@ -466,8 +474,7 @@
         "helper": "quads_row"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-pre-7.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_G_1-standard-pre-8",
@@ -492,7 +499,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
+       "answer_line": "quadrilateral parallelogram rectangle rhombus square",
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-pre-8.png",
        "source_lesson": {
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
@@ -502,8 +511,7 @@
         "helper": "quad"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-pre-8.png"
+       "numbers_changed": {}
       }
      ]
     },
@@ -531,7 +539,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-post-1.png",
        "source_lesson": {
         "id": "G5_Measure_and_classify_angles",
         "title": "Measure and classify angles",
@@ -544,8 +554,7 @@
        "numbers_changed": {
         "4": "6",
         "40": "60"
-       },
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-post-1.png"
+       }
       },
       {
        "id": "G5_G_1-standard-post-2",
@@ -564,7 +573,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-post-2.png",
        "source_lesson": {
         "id": "G5_Measure_and_classify_angles",
         "title": "Measure and classify angles",
@@ -576,8 +587,7 @@
        "how": "numbers changed",
        "numbers_changed": {
         "60": "80"
-       },
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-post-2.png"
+       }
       },
       {
        "id": "G5_G_1-standard-post-3",
@@ -595,7 +605,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
+       "answer_line": "a = ___ °",
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-post-3.png",
        "source_lesson": {
         "id": "G5_Calculate_angles",
         "title": "Calculate angles",
@@ -608,8 +620,7 @@
        "numbers_changed": {
         "58": "28",
         "122": "152"
-       },
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-post-3.png"
+       }
       },
       {
        "id": "G5_G_1-standard-post-4",
@@ -628,7 +639,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
+       "answer_line": "a = ___ °",
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-post-4.png",
        "source_lesson": {
         "id": "G5_Calculate_angles",
         "title": "Calculate angles",
@@ -643,8 +656,7 @@
         "150": "180",
         "265": "285",
         "95": "75"
-       },
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-post-4.png"
+       }
       },
       {
        "id": "G5_G_1-standard-post-5",
@@ -664,7 +676,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Draw a line 8 cm long. Draw an angle of 80° at one end.\" Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Draw_shapes_accurately",
         "title": "Draw shapes accurately",
@@ -677,8 +691,7 @@
        "numbers_changed": {
         "7": "8",
         "70": "80"
-       },
-       "image": null
+       }
       },
       {
        "id": "G5_G_1-standard-post-6",
@@ -703,7 +716,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Which tool do you use to draw a 45° angle? Circle.\" Read the choices: \"a) a ruler\", \"b) a protractor\", \"c) squared paper\". Do not read out numbers that are only in the picture.",
+       "answer_line": "a) a ruler b) a protractor c) squared paper",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Draw_shapes_accurately",
         "title": "Draw shapes accurately",
@@ -713,8 +728,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_G_1-standard-post-7",
@@ -739,7 +753,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
+       "answer_line": "quadrilateral parallelogram rectangle rhombus square",
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-post-7.png",
        "source_lesson": {
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
@@ -749,8 +765,7 @@
         "helper": "quad"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-post-7.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_G_1-standard-post-8",
@@ -769,7 +784,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Count the right angles in the rectangle.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-post-8.png",
        "source_lesson": {
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
@@ -779,8 +796,7 @@
         "helper": "quad"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-post-8.png"
+       "numbers_changed": {}
       }
      ]
     }
@@ -948,7 +964,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-pre-1.png",
        "source_lesson": {
         "id": "G5_Measure_and_classify_angles",
         "title": "Measure and classify angles",
@@ -961,8 +979,7 @@
        "numbers_changed": {
         "4": "5",
         "40": "50"
-       },
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-pre-1.png"
+       }
       },
       {
        "id": "G5_G_1-priority-pre-2",
@@ -981,7 +998,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-pre-2.png",
        "source_lesson": {
         "id": "G5_Measure_and_classify_angles",
         "title": "Measure and classify angles",
@@ -993,8 +1012,7 @@
        "how": "numbers changed",
        "numbers_changed": {
         "60": "40"
-       },
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-pre-2.png"
+       }
       },
       {
        "id": "G5_G_1-priority-pre-3",
@@ -1012,7 +1030,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
+       "answer_line": "a = ___ °",
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-pre-3.png",
        "source_lesson": {
         "id": "G5_Calculate_angles",
         "title": "Calculate angles",
@@ -1025,8 +1045,7 @@
        "numbers_changed": {
         "58": "38",
         "122": "142"
-       },
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-pre-3.png"
+       }
       },
       {
        "id": "G5_G_1-priority-pre-4",
@@ -1045,7 +1064,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
+       "answer_line": "a = ___ °",
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-pre-4.png",
        "source_lesson": {
         "id": "G5_Calculate_angles",
         "title": "Calculate angles",
@@ -1060,8 +1081,7 @@
         "150": "170",
         "265": "275",
         "95": "85"
-       },
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-pre-4.png"
+       }
       },
       {
        "id": "G5_G_1-priority-pre-5",
@@ -1084,7 +1104,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Circle True or False. All squares are rhombuses.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
+       "answer_line": "True False",
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-pre-5.png",
        "source_lesson": {
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
@@ -1094,8 +1116,7 @@
         "helper": "quads_row"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-pre-5.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_G_1-priority-pre-6",
@@ -1120,7 +1141,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
+       "answer_line": "quadrilateral parallelogram rectangle rhombus square",
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-pre-6.png",
        "source_lesson": {
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
@@ -1130,8 +1153,7 @@
         "helper": "quad"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-pre-6.png"
+       "numbers_changed": {}
       }
      ]
     },
@@ -1159,7 +1181,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-post-1.png",
        "source_lesson": {
         "id": "G5_Measure_and_classify_angles",
         "title": "Measure and classify angles",
@@ -1172,8 +1196,7 @@
        "numbers_changed": {
         "4": "6",
         "40": "60"
-       },
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-post-1.png"
+       }
       },
       {
        "id": "G5_G_1-priority-post-2",
@@ -1192,7 +1215,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-post-2.png",
        "source_lesson": {
         "id": "G5_Measure_and_classify_angles",
         "title": "Measure and classify angles",
@@ -1204,8 +1229,7 @@
        "how": "numbers changed",
        "numbers_changed": {
         "60": "80"
-       },
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-post-2.png"
+       }
       },
       {
        "id": "G5_G_1-priority-post-3",
@@ -1223,7 +1247,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
+       "answer_line": "a = ___ °",
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-post-3.png",
        "source_lesson": {
         "id": "G5_Calculate_angles",
         "title": "Calculate angles",
@@ -1236,8 +1262,7 @@
        "numbers_changed": {
         "58": "28",
         "122": "152"
-       },
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-post-3.png"
+       }
       },
       {
        "id": "G5_G_1-priority-post-4",
@@ -1256,7 +1281,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
+       "answer_line": "a = ___ °",
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-post-4.png",
        "source_lesson": {
         "id": "G5_Calculate_angles",
         "title": "Calculate angles",
@@ -1271,8 +1298,7 @@
         "150": "180",
         "265": "285",
         "95": "75"
-       },
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-post-4.png"
+       }
       },
       {
        "id": "G5_G_1-priority-post-5",
@@ -1297,7 +1323,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
+       "answer_line": "quadrilateral parallelogram rectangle rhombus square",
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-post-5.png",
        "source_lesson": {
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
@@ -1307,8 +1335,7 @@
         "helper": "quad"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-post-5.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_G_1-priority-post-6",
@@ -1327,7 +1354,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Count the right angles in the rectangle.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-post-6.png",
        "source_lesson": {
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
@@ -1337,8 +1366,7 @@
         "helper": "quad"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-post-6.png"
+       "numbers_changed": {}
       }
      ]
     }
@@ -1506,7 +1534,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-pre-1.png",
        "source_lesson": {
         "id": "G5_Measure_and_classify_angles",
         "title": "Measure and classify angles",
@@ -1519,8 +1549,7 @@
        "numbers_changed": {
         "4": "5",
         "40": "50"
-       },
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-pre-1.png"
+       }
       },
       {
        "id": "G5_G_1-essential-pre-2",
@@ -1539,7 +1568,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-pre-2.png",
        "source_lesson": {
         "id": "G5_Measure_and_classify_angles",
         "title": "Measure and classify angles",
@@ -1551,8 +1582,7 @@
        "how": "numbers changed",
        "numbers_changed": {
         "60": "40"
-       },
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-pre-2.png"
+       }
       },
       {
        "id": "G5_G_1-essential-pre-3",
@@ -1570,7 +1600,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
+       "answer_line": "a = ___ °",
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-pre-3.png",
        "source_lesson": {
         "id": "G5_Calculate_angles",
         "title": "Calculate angles",
@@ -1583,8 +1615,7 @@
        "numbers_changed": {
         "58": "38",
         "122": "142"
-       },
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-pre-3.png"
+       }
       },
       {
        "id": "G5_G_1-essential-pre-4",
@@ -1603,7 +1634,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
+       "answer_line": "a = ___ °",
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-pre-4.png",
        "source_lesson": {
         "id": "G5_Calculate_angles",
         "title": "Calculate angles",
@@ -1618,8 +1651,7 @@
         "150": "170",
         "265": "275",
         "95": "85"
-       },
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-pre-4.png"
+       }
       },
       {
        "id": "G5_G_1-essential-pre-5",
@@ -1642,7 +1674,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Circle True or False. All squares are rhombuses.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
+       "answer_line": "True False",
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-pre-5.png",
        "source_lesson": {
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
@@ -1652,8 +1686,7 @@
         "helper": "quads_row"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-pre-5.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_G_1-essential-pre-6",
@@ -1678,7 +1711,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
+       "answer_line": "quadrilateral parallelogram rectangle rhombus square",
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-pre-6.png",
        "source_lesson": {
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
@@ -1688,8 +1723,7 @@
         "helper": "quad"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-pre-6.png"
+       "numbers_changed": {}
       }
      ]
     },
@@ -1717,7 +1751,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-post-1.png",
        "source_lesson": {
         "id": "G5_Measure_and_classify_angles",
         "title": "Measure and classify angles",
@@ -1730,8 +1766,7 @@
        "numbers_changed": {
         "4": "6",
         "40": "60"
-       },
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-post-1.png"
+       }
       },
       {
        "id": "G5_G_1-essential-post-2",
@@ -1750,7 +1785,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-post-2.png",
        "source_lesson": {
         "id": "G5_Measure_and_classify_angles",
         "title": "Measure and classify angles",
@@ -1762,8 +1799,7 @@
        "how": "numbers changed",
        "numbers_changed": {
         "60": "80"
-       },
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-post-2.png"
+       }
       },
       {
        "id": "G5_G_1-essential-post-3",
@@ -1781,7 +1817,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
+       "answer_line": "a = ___ °",
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-post-3.png",
        "source_lesson": {
         "id": "G5_Calculate_angles",
         "title": "Calculate angles",
@@ -1794,8 +1832,7 @@
        "numbers_changed": {
         "58": "28",
         "122": "152"
-       },
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-post-3.png"
+       }
       },
       {
        "id": "G5_G_1-essential-post-4",
@@ -1814,7 +1851,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
+       "answer_line": "a = ___ °",
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-post-4.png",
        "source_lesson": {
         "id": "G5_Calculate_angles",
         "title": "Calculate angles",
@@ -1829,8 +1868,7 @@
         "150": "180",
         "265": "285",
         "95": "75"
-       },
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-post-4.png"
+       }
       },
       {
        "id": "G5_G_1-essential-post-5",
@@ -1855,7 +1893,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
+       "answer_line": "quadrilateral parallelogram rectangle rhombus square",
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-post-5.png",
        "source_lesson": {
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
@@ -1865,8 +1905,7 @@
         "helper": "quad"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-post-5.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_G_1-essential-post-6",
@@ -1885,7 +1924,9 @@
        ],
        "points": 1,
        "read_aloud": "Say: \"Count the right angles in the rectangle.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
        "picture": true,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-post-6.png",
        "source_lesson": {
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
@@ -1895,8 +1936,7 @@
         "helper": "quad"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-post-6.png"
+       "numbers_changed": {}
       }
      ]
     }

@@ -729,7 +729,7 @@
        "ccss": [
         "1.MD.C.4"
        ],
-       "prompt": "Find how many more like yellow than red.",
+       "prompt": "Find how many more children like yellow than red.",
        "kind": "number",
        "choices": [],
        "answer": "5",
