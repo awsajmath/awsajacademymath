@@ -267,7 +267,7 @@ GKEY = {0: 'K', 1: 'G1', 2: 'G2', 3: 'G3', 4: 'G4', 5: 'G5'}
 # ------------------------------------------------------------------ the content gate
 CCSS_RE = re.compile(r'^(K|[1-8])\.(CC|OA|NBT|NF|MD|G|NS|RP)\.[A-D]\.\d+(\.[a-z])?$')
 VERBS = {'write', 'circle', 'draw', 'count', 'match', 'color', 'find', 'fill', 'round', 'explain', 'partition', 'use', 'look', 'order',
-         'add', 'subtract', 'multiply', 'divide', 'estimate', 'convert', 'solve', 'name', 'measure', 'compare', 'read', 'shade', 'plot', 'start'}
+         'add', 'subtract', 'multiply', 'divide', 'estimate', 'convert', 'solve', 'name', 'measure', 'compare', 'read', 'shade', 'plot', 'start', 'work', 'simplify', 'link'}
 MONEY_US = re.compile(r'[$¢]|\b(?:cents?|dollars?|penny|pennies|nickels?|dimes?)\b', re.I)
 
 

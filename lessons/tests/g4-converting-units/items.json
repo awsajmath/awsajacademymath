@@ -1,0 +1,1613 @@
+{
+ "unit": "G4.MD.3",
+ "name": "Converting Units",
+ "grade": "G4",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "essential": {
+   "name": "Essential pacing",
+   "test_week": "W32",
+   "lessons": [
+    "G4_Line_plots_with_fractions",
+    "G4_Kilograms_and_kilometres",
+    "G4_Convert_units_of_length",
+    "G4_Convert_units_of_time",
+    "G4_Customary_capacity",
+    "G4_Customary_length_and_weight",
+    "G4_Measurement_word_problems",
+    "G4_Calculate_with_timetables"
+   ],
+   "pre": {
+    "paper": "essential-pre.pdf",
+    "key": "essential-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_MD_3_L01a",
+      "ccss": "4.MD.B.4",
+      "lesson": "G4_Line_plots_with_fractions",
+      "week": "W28",
+      "prompt": "How many shells are 1/2 inch long?",
+      "stem": "___ shells",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "4",
+      "accept": [
+       "4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many shells are 1 half inch long?\" Point to the picture. Read: \"blank shells\""
+     },
+     {
+      "n": 2,
+      "id": "G4_MD_3_L02a",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Kilograms_and_kilometres",
+      "week": "W29",
+      "prompt": "Convert.",
+      "stem": "5 kg = ___ g",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "5,000",
+      "accept": [
+       "5,000",
+       "5000",
+       "5,000 g"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"5 kg equals blank g\""
+     },
+     {
+      "n": 3,
+      "id": "G4_MD_3_L04a",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Convert_units_of_length",
+      "week": "W30",
+      "prompt": "Convert.",
+      "stem": "8 m = ___ cm",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "800",
+      "accept": [
+       "800",
+       "800 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"8 m equals blank cm\""
+     },
+     {
+      "n": 4,
+      "id": "G4_MD_3_L05a",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Convert_units_of_time",
+      "week": "W30",
+      "prompt": "Convert.",
+      "stem": "3 days = ___ hours",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "72",
+      "accept": [
+       "72",
+       "72 hours"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"3 days equals blank hours\""
+     },
+     {
+      "n": 5,
+      "id": "G4_MD_3_L06a",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Customary_capacity",
+      "week": "W31",
+      "prompt": "Convert.",
+      "stem": "3 quarts = ___ pints",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6",
+       "6 pints"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"3 quarts equals blank pints\""
+     },
+     {
+      "n": 6,
+      "id": "G4_MD_3_L07a",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Customary_length_and_weight",
+      "week": "W31",
+      "prompt": "Convert.",
+      "stem": "4 feet = ___ inches",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "48",
+      "accept": [
+       "48",
+       "48 inches"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"4 feet equals blank inches\""
+     },
+     {
+      "n": 7,
+      "id": "G4_MD_3_L09a",
+      "ccss": "4.MD.A.2",
+      "lesson": "G4_Measurement_word_problems",
+      "week": "W32",
+      "prompt": "Find the total distance.",
+      "stem": "A car goes 35 km. Then it goes 48 km. ___ km",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "83",
+      "accept": [
+       "83",
+       "83 km"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the total distance.\" Read: \"A car goes 35 km. Then it goes 48 km. blank km\""
+     },
+     {
+      "n": 8,
+      "id": "G4_MD_3_L10a",
+      "ccss": "4.MD.A.2",
+      "lesson": "G4_Calculate_with_timetables",
+      "week": "W32",
+      "prompt": "Find the time from 9:35 to 10:10.",
+      "stem": "___ minutes",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "35",
+      "accept": [
+       "35",
+       "35 minutes",
+       "35 min"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the time from 9:35 to 10:10.\" Read: \"blank minutes\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "essential-post.pdf",
+    "key": "essential-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_MD_3_L01b",
+      "ccss": "4.MD.B.4",
+      "lesson": "G4_Line_plots_with_fractions",
+      "week": "W28",
+      "prompt": "How many shells are 3/4 inch long?",
+      "stem": "___ shells",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "4",
+      "accept": [
+       "4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many shells are 3 fourths inch long?\" Point to the picture. Read: \"blank shells\""
+     },
+     {
+      "n": 2,
+      "id": "G4_MD_3_L02b",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Kilograms_and_kilometres",
+      "week": "W29",
+      "prompt": "Convert.",
+      "stem": "9 kg = ___ g",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "9,000",
+      "accept": [
+       "9,000",
+       "9000",
+       "9,000 g"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"9 kg equals blank g\""
+     },
+     {
+      "n": 3,
+      "id": "G4_MD_3_L04b",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Convert_units_of_length",
+      "week": "W30",
+      "prompt": "Convert.",
+      "stem": "5 m = ___ cm",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "500",
+      "accept": [
+       "500",
+       "500 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"5 m equals blank cm\""
+     },
+     {
+      "n": 4,
+      "id": "G4_MD_3_L05b",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Convert_units_of_time",
+      "week": "W30",
+      "prompt": "Convert.",
+      "stem": "5 days = ___ hours",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "120",
+      "accept": [
+       "120",
+       "120 hours"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"5 days equals blank hours\""
+     },
+     {
+      "n": 5,
+      "id": "G4_MD_3_L06b",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Customary_capacity",
+      "week": "W31",
+      "prompt": "Convert.",
+      "stem": "5 quarts = ___ pints",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "10",
+      "accept": [
+       "10",
+       "10 pints"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"5 quarts equals blank pints\""
+     },
+     {
+      "n": 6,
+      "id": "G4_MD_3_L07b",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Customary_length_and_weight",
+      "week": "W31",
+      "prompt": "Convert.",
+      "stem": "3 feet = ___ inches",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "36",
+      "accept": [
+       "36",
+       "36 inches"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"3 feet equals blank inches\""
+     },
+     {
+      "n": 7,
+      "id": "G4_MD_3_L09b",
+      "ccss": "4.MD.A.2",
+      "lesson": "G4_Measurement_word_problems",
+      "week": "W32",
+      "prompt": "Find the total distance.",
+      "stem": "A bus goes 46 km. Then it goes 29 km. ___ km",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "75",
+      "accept": [
+       "75",
+       "75 km"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the total distance.\" Read: \"A bus goes 46 km. Then it goes 29 km. blank km\""
+     },
+     {
+      "n": 8,
+      "id": "G4_MD_3_L10b",
+      "ccss": "4.MD.A.2",
+      "lesson": "G4_Calculate_with_timetables",
+      "week": "W32",
+      "prompt": "Find the time from 2:45 to 3:30.",
+      "stem": "___ minutes",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "45",
+      "accept": [
+       "45",
+       "45 minutes",
+       "45 min"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the time from 2:45 to 3:30.\" Read: \"blank minutes\""
+     }
+    ]
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "test_week": "W32",
+   "lessons": [
+    "G4_Line_plots_with_fractions",
+    "G4_Kilograms_and_kilometres",
+    "G4_Millimetres_and_millilitres",
+    "G4_Convert_units_of_length",
+    "G4_Convert_units_of_time",
+    "G4_Customary_capacity",
+    "G4_Customary_length_and_weight",
+    "G4_Convert_between_metric_and_imperial_units",
+    "G4_Measurement_word_problems",
+    "G4_Calculate_with_timetables"
+   ],
+   "pre": {
+    "paper": "priority-pre.pdf",
+    "key": "priority-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_MD_3_L01a",
+      "ccss": "4.MD.B.4",
+      "lesson": "G4_Line_plots_with_fractions",
+      "week": "W28",
+      "prompt": "How many shells are 1/2 inch long?",
+      "stem": "___ shells",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "4",
+      "accept": [
+       "4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many shells are 1 half inch long?\" Point to the picture. Read: \"blank shells\""
+     },
+     {
+      "n": 2,
+      "id": "G4_MD_3_L02a",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Kilograms_and_kilometres",
+      "week": "W29",
+      "prompt": "Convert.",
+      "stem": "5 kg = ___ g",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "5,000",
+      "accept": [
+       "5,000",
+       "5000",
+       "5,000 g"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"5 kg equals blank g\""
+     },
+     {
+      "n": 3,
+      "id": "G4_MD_3_L03a",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Millimetres_and_millilitres",
+      "week": "W29",
+      "prompt": "Convert.",
+      "stem": "6 L = ___ mL",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6,000",
+      "accept": [
+       "6,000",
+       "6000",
+       "6,000 mL"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"6 L equals blank mL\""
+     },
+     {
+      "n": 4,
+      "id": "G4_MD_3_L04a",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Convert_units_of_length",
+      "week": "W30",
+      "prompt": "Convert.",
+      "stem": "8 m = ___ cm",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "800",
+      "accept": [
+       "800",
+       "800 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"8 m equals blank cm\""
+     },
+     {
+      "n": 5,
+      "id": "G4_MD_3_L05a",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Convert_units_of_time",
+      "week": "W30",
+      "prompt": "Convert.",
+      "stem": "3 days = ___ hours",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "72",
+      "accept": [
+       "72",
+       "72 hours"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"3 days equals blank hours\""
+     },
+     {
+      "n": 6,
+      "id": "G4_MD_3_L06a",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Customary_capacity",
+      "week": "W31",
+      "prompt": "Convert.",
+      "stem": "3 quarts = ___ pints",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6",
+       "6 pints"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"3 quarts equals blank pints\""
+     },
+     {
+      "n": 7,
+      "id": "G4_MD_3_L07a",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Customary_length_and_weight",
+      "week": "W31",
+      "prompt": "Convert.",
+      "stem": "4 feet = ___ inches",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "48",
+      "accept": [
+       "48",
+       "48 inches"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"4 feet equals blank inches\""
+     },
+     {
+      "n": 8,
+      "id": "G4_MD_3_L08a",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Convert_between_metric_and_imperial_units",
+      "week": "W31",
+      "prompt": "Use 1 inch ≈ 2.5 cm. Convert.",
+      "stem": "4 inches is about ___ cm",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "10",
+      "accept": [
+       "10",
+       "10 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Use 1 inch ≈ 2.5 cm. Convert.\" Read: \"4 inches is about blank cm\""
+     },
+     {
+      "n": 9,
+      "id": "G4_MD_3_L09a",
+      "ccss": "4.MD.A.2",
+      "lesson": "G4_Measurement_word_problems",
+      "week": "W32",
+      "prompt": "Find the total distance.",
+      "stem": "A car goes 35 km. Then it goes 48 km. ___ km",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "83",
+      "accept": [
+       "83",
+       "83 km"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the total distance.\" Read: \"A car goes 35 km. Then it goes 48 km. blank km\""
+     },
+     {
+      "n": 10,
+      "id": "G4_MD_3_L10a",
+      "ccss": "4.MD.A.2",
+      "lesson": "G4_Calculate_with_timetables",
+      "week": "W32",
+      "prompt": "Find the time from 9:35 to 10:10.",
+      "stem": "___ minutes",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "35",
+      "accept": [
+       "35",
+       "35 minutes",
+       "35 min"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the time from 9:35 to 10:10.\" Read: \"blank minutes\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "priority-post.pdf",
+    "key": "priority-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_MD_3_L01b",
+      "ccss": "4.MD.B.4",
+      "lesson": "G4_Line_plots_with_fractions",
+      "week": "W28",
+      "prompt": "How many shells are 3/4 inch long?",
+      "stem": "___ shells",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "4",
+      "accept": [
+       "4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many shells are 3 fourths inch long?\" Point to the picture. Read: \"blank shells\""
+     },
+     {
+      "n": 2,
+      "id": "G4_MD_3_L02b",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Kilograms_and_kilometres",
+      "week": "W29",
+      "prompt": "Convert.",
+      "stem": "9 kg = ___ g",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "9,000",
+      "accept": [
+       "9,000",
+       "9000",
+       "9,000 g"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"9 kg equals blank g\""
+     },
+     {
+      "n": 3,
+      "id": "G4_MD_3_L03b",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Millimetres_and_millilitres",
+      "week": "W29",
+      "prompt": "Convert.",
+      "stem": "4 L = ___ mL",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "4,000",
+      "accept": [
+       "4,000",
+       "4000",
+       "4,000 mL"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"4 L equals blank mL\""
+     },
+     {
+      "n": 4,
+      "id": "G4_MD_3_L04b",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Convert_units_of_length",
+      "week": "W30",
+      "prompt": "Convert.",
+      "stem": "5 m = ___ cm",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "500",
+      "accept": [
+       "500",
+       "500 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"5 m equals blank cm\""
+     },
+     {
+      "n": 5,
+      "id": "G4_MD_3_L05b",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Convert_units_of_time",
+      "week": "W30",
+      "prompt": "Convert.",
+      "stem": "5 days = ___ hours",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "120",
+      "accept": [
+       "120",
+       "120 hours"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"5 days equals blank hours\""
+     },
+     {
+      "n": 6,
+      "id": "G4_MD_3_L06b",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Customary_capacity",
+      "week": "W31",
+      "prompt": "Convert.",
+      "stem": "5 quarts = ___ pints",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "10",
+      "accept": [
+       "10",
+       "10 pints"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"5 quarts equals blank pints\""
+     },
+     {
+      "n": 7,
+      "id": "G4_MD_3_L07b",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Customary_length_and_weight",
+      "week": "W31",
+      "prompt": "Convert.",
+      "stem": "3 feet = ___ inches",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "36",
+      "accept": [
+       "36",
+       "36 inches"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"3 feet equals blank inches\""
+     },
+     {
+      "n": 8,
+      "id": "G4_MD_3_L08b",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Convert_between_metric_and_imperial_units",
+      "week": "W31",
+      "prompt": "Use 1 inch ≈ 2.5 cm. Convert.",
+      "stem": "6 inches is about ___ cm",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "15",
+      "accept": [
+       "15",
+       "15 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Use 1 inch ≈ 2.5 cm. Convert.\" Read: \"6 inches is about blank cm\""
+     },
+     {
+      "n": 9,
+      "id": "G4_MD_3_L09b",
+      "ccss": "4.MD.A.2",
+      "lesson": "G4_Measurement_word_problems",
+      "week": "W32",
+      "prompt": "Find the total distance.",
+      "stem": "A bus goes 46 km. Then it goes 29 km. ___ km",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "75",
+      "accept": [
+       "75",
+       "75 km"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the total distance.\" Read: \"A bus goes 46 km. Then it goes 29 km. blank km\""
+     },
+     {
+      "n": 10,
+      "id": "G4_MD_3_L10b",
+      "ccss": "4.MD.A.2",
+      "lesson": "G4_Calculate_with_timetables",
+      "week": "W32",
+      "prompt": "Find the time from 2:45 to 3:30.",
+      "stem": "___ minutes",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "45",
+      "accept": [
+       "45",
+       "45 minutes",
+       "45 min"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the time from 2:45 to 3:30.\" Read: \"blank minutes\""
+     }
+    ]
+   }
+  },
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W31",
+   "lessons": [
+    "G4_Line_plots_with_fractions",
+    "G4_Kilograms_and_kilometres",
+    "G4_Millimetres_and_millilitres",
+    "G4_Convert_units_of_length",
+    "G4_Convert_units_of_time",
+    "G4_Customary_capacity",
+    "G4_Customary_length_and_weight",
+    "G4_Convert_between_metric_and_imperial_units",
+    "G4_Measurement_word_problems",
+    "G4_Calculate_with_timetables"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_MD_3_L01a",
+      "ccss": "4.MD.B.4",
+      "lesson": "G4_Line_plots_with_fractions",
+      "week": "W28",
+      "prompt": "How many shells are 1/2 inch long?",
+      "stem": "___ shells",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "4",
+      "accept": [
+       "4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many shells are 1 half inch long?\" Point to the picture. Read: \"blank shells\""
+     },
+     {
+      "n": 2,
+      "id": "G4_MD_3_L02a",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Kilograms_and_kilometres",
+      "week": "W29",
+      "prompt": "Convert.",
+      "stem": "5 kg = ___ g",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "5,000",
+      "accept": [
+       "5,000",
+       "5000",
+       "5,000 g"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"5 kg equals blank g\""
+     },
+     {
+      "n": 3,
+      "id": "G4_MD_3_L03a",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Millimetres_and_millilitres",
+      "week": "W29",
+      "prompt": "Convert.",
+      "stem": "6 L = ___ mL",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6,000",
+      "accept": [
+       "6,000",
+       "6000",
+       "6,000 mL"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"6 L equals blank mL\""
+     },
+     {
+      "n": 4,
+      "id": "G4_MD_3_L04a",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Convert_units_of_length",
+      "week": "W30",
+      "prompt": "Convert.",
+      "stem": "8 m = ___ cm",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "800",
+      "accept": [
+       "800",
+       "800 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"8 m equals blank cm\""
+     },
+     {
+      "n": 5,
+      "id": "G4_MD_3_L05a",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Convert_units_of_time",
+      "week": "W30",
+      "prompt": "Convert.",
+      "stem": "3 days = ___ hours",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "72",
+      "accept": [
+       "72",
+       "72 hours"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"3 days equals blank hours\""
+     },
+     {
+      "n": 6,
+      "id": "G4_MD_3_L06a",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Customary_capacity",
+      "week": "W30",
+      "prompt": "Convert.",
+      "stem": "3 quarts = ___ pints",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6",
+       "6 pints"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"3 quarts equals blank pints\""
+     },
+     {
+      "n": 7,
+      "id": "G4_MD_3_L07a",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Customary_length_and_weight",
+      "week": "W31",
+      "prompt": "Convert.",
+      "stem": "4 feet = ___ inches",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "48",
+      "accept": [
+       "48",
+       "48 inches"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"4 feet equals blank inches\""
+     },
+     {
+      "n": 8,
+      "id": "G4_MD_3_L08a",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Convert_between_metric_and_imperial_units",
+      "week": "W31",
+      "prompt": "Use 1 inch ≈ 2.5 cm. Convert.",
+      "stem": "4 inches is about ___ cm",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "10",
+      "accept": [
+       "10",
+       "10 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Use 1 inch ≈ 2.5 cm. Convert.\" Read: \"4 inches is about blank cm\""
+     },
+     {
+      "n": 9,
+      "id": "G4_MD_3_L09a",
+      "ccss": "4.MD.A.2",
+      "lesson": "G4_Measurement_word_problems",
+      "week": "W31",
+      "prompt": "Find the total distance.",
+      "stem": "A car goes 35 km. Then it goes 48 km. ___ km",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "83",
+      "accept": [
+       "83",
+       "83 km"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the total distance.\" Read: \"A car goes 35 km. Then it goes 48 km. blank km\""
+     },
+     {
+      "n": 10,
+      "id": "G4_MD_3_L10a",
+      "ccss": "4.MD.A.2",
+      "lesson": "G4_Calculate_with_timetables",
+      "week": "W31",
+      "prompt": "Find the time from 9:35 to 10:10.",
+      "stem": "___ minutes",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "35",
+      "accept": [
+       "35",
+       "35 minutes",
+       "35 min"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the time from 9:35 to 10:10.\" Read: \"blank minutes\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_MD_3_L01b",
+      "ccss": "4.MD.B.4",
+      "lesson": "G4_Line_plots_with_fractions",
+      "week": "W28",
+      "prompt": "How many shells are 3/4 inch long?",
+      "stem": "___ shells",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "4",
+      "accept": [
+       "4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many shells are 3 fourths inch long?\" Point to the picture. Read: \"blank shells\""
+     },
+     {
+      "n": 2,
+      "id": "G4_MD_3_L02b",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Kilograms_and_kilometres",
+      "week": "W29",
+      "prompt": "Convert.",
+      "stem": "9 kg = ___ g",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "9,000",
+      "accept": [
+       "9,000",
+       "9000",
+       "9,000 g"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"9 kg equals blank g\""
+     },
+     {
+      "n": 3,
+      "id": "G4_MD_3_L03b",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Millimetres_and_millilitres",
+      "week": "W29",
+      "prompt": "Convert.",
+      "stem": "4 L = ___ mL",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "4,000",
+      "accept": [
+       "4,000",
+       "4000",
+       "4,000 mL"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"4 L equals blank mL\""
+     },
+     {
+      "n": 4,
+      "id": "G4_MD_3_L04b",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Convert_units_of_length",
+      "week": "W30",
+      "prompt": "Convert.",
+      "stem": "5 m = ___ cm",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "500",
+      "accept": [
+       "500",
+       "500 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"5 m equals blank cm\""
+     },
+     {
+      "n": 5,
+      "id": "G4_MD_3_L05b",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Convert_units_of_time",
+      "week": "W30",
+      "prompt": "Convert.",
+      "stem": "5 days = ___ hours",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "120",
+      "accept": [
+       "120",
+       "120 hours"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"5 days equals blank hours\""
+     },
+     {
+      "n": 6,
+      "id": "G4_MD_3_L06b",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Customary_capacity",
+      "week": "W30",
+      "prompt": "Convert.",
+      "stem": "5 quarts = ___ pints",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "10",
+      "accept": [
+       "10",
+       "10 pints"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"5 quarts equals blank pints\""
+     },
+     {
+      "n": 7,
+      "id": "G4_MD_3_L07b",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Customary_length_and_weight",
+      "week": "W31",
+      "prompt": "Convert.",
+      "stem": "3 feet = ___ inches",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "36",
+      "accept": [
+       "36",
+       "36 inches"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Convert.\" Read: \"3 feet equals blank inches\""
+     },
+     {
+      "n": 8,
+      "id": "G4_MD_3_L08b",
+      "ccss": "4.MD.A.1",
+      "lesson": "G4_Convert_between_metric_and_imperial_units",
+      "week": "W31",
+      "prompt": "Use 1 inch ≈ 2.5 cm. Convert.",
+      "stem": "6 inches is about ___ cm",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "15",
+      "accept": [
+       "15",
+       "15 cm"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Use 1 inch ≈ 2.5 cm. Convert.\" Read: \"6 inches is about blank cm\""
+     },
+     {
+      "n": 9,
+      "id": "G4_MD_3_L09b",
+      "ccss": "4.MD.A.2",
+      "lesson": "G4_Measurement_word_problems",
+      "week": "W31",
+      "prompt": "Find the total distance.",
+      "stem": "A bus goes 46 km. Then it goes 29 km. ___ km",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "75",
+      "accept": [
+       "75",
+       "75 km"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the total distance.\" Read: \"A bus goes 46 km. Then it goes 29 km. blank km\""
+     },
+     {
+      "n": 10,
+      "id": "G4_MD_3_L10b",
+      "ccss": "4.MD.A.2",
+      "lesson": "G4_Calculate_with_timetables",
+      "week": "W31",
+      "prompt": "Find the time from 2:45 to 3:30.",
+      "stem": "___ minutes",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "45",
+      "accept": [
+       "45",
+       "45 minutes",
+       "45 min"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the time from 2:45 to 3:30.\" Read: \"blank minutes\""
+     }
+    ]
+   }
+  }
+ }
+}

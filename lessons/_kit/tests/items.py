@@ -401,7 +401,7 @@ def bar_chart(labels, values, step=2, top=None, W=440, H=220, fs=20, color="#7fb
     for v in range(0, top + 1, step):
         y = y0 + ph - v / top * ph
         body.append(f'<line x1="{x0}" y1="{y:.1f}" x2="{W - 6}" y2="{y:.1f}" stroke="#bbb" stroke-width="1"/>'
-                    f'<text x="{x0 - 6}" y="{y + 6:.1f}" font-size="{fs}" text-anchor="end" {F}>{v}</text>')
+                    f'<text x="{x0 - 6}" y="{y + 6:.1f}" font-size="{fs}" text-anchor="end" data-fixed="1" {F}>{v}</text>')
     for i, (lab, v) in enumerate(zip(labels, values)):
         x = x0 + i * bw + bw * .18; h = v / top * ph
         body.append(f'<rect x="{x:.1f}" y="{y0 + ph - h:.1f}" width="{bw * .64:.1f}" height="{h:.1f}" fill="{color}" stroke="{INK}" stroke-width="2"/>'
@@ -513,3 +513,79 @@ def sym_pic(pts, line, fill="#e8f1e4"):
 
 def reg_pts(n, r=80, cx=100, cy=95):
     return [(round(cx + r * math.sin(2 * math.pi * i / n)), round(cy - r * math.cos(2 * math.pi * i / n))) for i in range(n)]
+
+
+def cuboid(l, w, h, s=26):
+    """a cuboid of unit cubes (oblique view): l long, w deep, h high; every cube edge drawn on the 3 visible faces."""
+    dx, dy = s * .5, s * .4                    # depth offset per cube
+    X0, Y0 = 8, 8 + w * dy
+    out = []
+    face = lambda pts, col: out.append(f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in pts)}" fill="{col}" stroke="{INK}" stroke-width="1.6"/>')
+    for i in range(l):                         # front
+        for j in range(h):
+            x, y = X0 + i * s, Y0 + (h - 1 - j) * s
+            face([(x, y), (x + s, y), (x + s, y + s), (x, y + s)], "#cfe3f7")
+    for i in range(l):                         # top
+        for k in range(w):
+            x, y = X0 + i * s + k * dx, Y0 - k * dy
+            face([(x, y), (x + s, y), (x + s + dx, y - dy), (x + dx, y - dy)], "#eaf3fb")
+    for k in range(w):                         # right side
+        for j in range(h):
+            x, y = X0 + l * s + k * dx, Y0 + (h - 1 - j) * s - k * dy
+            face([(x, y), (x + dx, y - dy), (x + dx, y - dy + s), (x, y + s)], "#a9c8e8")
+    return _svg(X0 + l * s + w * dx + 8, Y0 + h * s + 8, ''.join(out))
+
+
+def dual_bar(labels, a, b, names=("Grade 4", "Grade 5"), step=2, W=470, H=250, fs=18):
+    """a dual bar chart (two groups per label) with a legend."""
+    top = (max(a + b) + step - 1) // step * step
+    x0, y0 = 46, 34; ph = H - 76; gw = (W - x0 - 10) / len(labels)
+    cols = ("#7fb3e6", "#f2b45a")
+    body = [f'<rect x="{x0 + 10}" y="6" width="16" height="16" fill="{cols[0]}" stroke="{INK}"/><text x="{x0 + 32}" y="20" font-size="{fs}" {F}>{names[0]}</text>'
+            f'<rect x="{x0 + 160}" y="6" width="16" height="16" fill="{cols[1]}" stroke="{INK}"/><text x="{x0 + 182}" y="20" font-size="{fs}" {F}>{names[1]}</text>']
+    for v in range(0, top + 1, step):
+        y = y0 + ph - v / top * ph
+        body.append(f'<line x1="{x0}" y1="{y:.1f}" x2="{W - 6}" y2="{y:.1f}" stroke="#bbb"/><text x="{x0 - 6}" y="{y + 6:.1f}" font-size="{fs}" text-anchor="end" data-fixed="1" {F}>{v}</text>')
+    for i, lab in enumerate(labels):
+        for k, v in enumerate((a[i], b[i])):
+            x = x0 + i * gw + gw * (.14 + .36 * k); h = v / top * ph
+            body.append(f'<rect x="{x:.1f}" y="{y0 + ph - h:.1f}" width="{gw * .34:.1f}" height="{h:.1f}" fill="{cols[k]}" stroke="{INK}" stroke-width="1.5"/>')
+        body.append(f'<text x="{x0 + i * gw + gw / 2:.1f}" y="{y0 + ph + fs + 6}" font-size="{fs}" text-anchor="middle" {F}>{lab}</text>')
+    body.append(f'<line x1="{x0}" y1="{y0}" x2="{x0}" y2="{y0 + ph}" stroke="{INK}" stroke-width="2.5"/><line x1="{x0}" y1="{y0 + ph}" x2="{W - 6}" y2="{y0 + ph}" stroke="{INK}" stroke-width="2.5"/>')
+    return _svg(W, H, ''.join(body))
+
+
+def line_graph(ys, xlab="Week", ylab="cm", step=2, W=440, H=250, fs=18):
+    """a line graph of ys at x = 0, 1, 2, ... with a grid."""
+    top = (max(ys) + step - 1) // step * step
+    x0, y0 = 50, 12; pw, ph = W - x0 - 16, H - 60; n = len(ys) - 1
+    body = []
+    for v in range(0, top + 1, step):
+        y = y0 + ph - v / top * ph
+        body.append(f'<line x1="{x0}" y1="{y:.1f}" x2="{x0 + pw}" y2="{y:.1f}" stroke="#bbb"/><text x="{x0 - 6}" y="{y + 6:.1f}" font-size="{fs}" text-anchor="end" data-fixed="1" {F}>{v}</text>')
+    pts = []
+    for i, v in enumerate(ys):
+        x = x0 + i / n * pw; y = y0 + ph - v / top * ph; pts.append((x, y))
+        body.append(f'<line x1="{x:.1f}" y1="{y0}" x2="{x:.1f}" y2="{y0 + ph}" stroke="#ddd"/><text x="{x:.1f}" y="{y0 + ph + fs + 4}" font-size="{fs}" text-anchor="middle" data-fixed="1" {F}>{i}</text>')
+    body.append(f'<polyline points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in pts)}" fill="none" stroke="#1f5fa8" stroke-width="3"/>')
+    body += [f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4.5" fill="#1f5fa8"/>' for x, y in pts]
+    body.append(f'<text x="{x0 + pw / 2:.0f}" y="{H - 4}" font-size="{fs}" text-anchor="middle" {F}>{xlab}</text>'
+                f'<text x="8" y="{y0 + 4}" font-size="{fs}" {F}>{ylab}</text>'
+                f'<line x1="{x0}" y1="{y0}" x2="{x0}" y2="{y0 + ph}" stroke="{INK}" stroke-width="2.5"/><line x1="{x0}" y1="{y0 + ph}" x2="{x0 + pw}" y2="{y0 + ph}" stroke="{INK}" stroke-width="2.5"/>')
+    return _svg(W, H, ''.join(body))
+
+
+def coord_grid(points, n=8, cell=30, fs=18):
+    """a first-quadrant grid 0..n with labeled points {'A': (3, 5), ...}."""
+    x0, y0 = 34, 10; S = n * cell
+    body = []
+    for i in range(n + 1):
+        body.append(f'<line x1="{x0 + i * cell}" y1="{y0}" x2="{x0 + i * cell}" y2="{y0 + S}" stroke="#bbb"/>'
+                    f'<line x1="{x0}" y1="{y0 + S - i * cell}" x2="{x0 + S}" y2="{y0 + S - i * cell}" stroke="#bbb"/>'
+                    f'<text x="{x0 + i * cell}" y="{y0 + S + fs + 2}" font-size="{fs}" text-anchor="middle" data-fixed="1" {F}>{i}</text>'
+                    f'<text x="{x0 - 8}" y="{y0 + S - i * cell + 6}" font-size="{fs}" text-anchor="end" data-fixed="1" {F}>{i}</text>')
+    body.append(f'<line x1="{x0}" y1="{y0}" x2="{x0}" y2="{y0 + S}" stroke="{INK}" stroke-width="2.5"/><line x1="{x0}" y1="{y0 + S}" x2="{x0 + S}" y2="{y0 + S}" stroke="{INK}" stroke-width="2.5"/>')
+    for lab, (x, y) in points.items():
+        cx, cy = x0 + x * cell, y0 + S - y * cell
+        body.append(f'<circle cx="{cx}" cy="{cy}" r="6" fill="{ORANGE}"/><text x="{cx + 8}" y="{cy - 8}" font-size="{fs + 4}" font-weight="700" {F}>{lab}</text>')
+    return _svg(x0 + S + 24, y0 + S + fs + 10, ''.join(body))

@@ -1,0 +1,194 @@
+{
+ "unit": "G4.MD.4",
+ "name": "Volume",
+ "grade": "G4",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W32",
+   "lessons": [
+    "G4_Estimate_capacity"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_MD_4_L01a",
+      "ccss": "3.MD.A.2",
+      "lesson": "G4_Estimate_capacity",
+      "week": "W32",
+      "prompt": "Estimate the capacity. The jug is half full with 400 mL.",
+      "stem": "about ___ mL",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "800",
+      "accept": [
+       "800",
+       "800 mL"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Estimate the capacity. The jug is half full with 400 mL.\" Read: \"about blank mL\""
+     },
+     {
+      "n": 2,
+      "id": "G4_MD_4_L01c",
+      "ccss": "3.MD.A.2",
+      "lesson": "G4_Estimate_capacity",
+      "week": "W32",
+      "prompt": "Circle the better estimate for a bucket.",
+      "stem": "",
+      "choices": [
+       "10 L",
+       "10 mL"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle 10 L",
+      "accept": [
+       "10 L"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the better estimate for a bucket.\" Read the choices: \"10 L\"; \"10 mL\"."
+     },
+     {
+      "n": 3,
+      "id": "G4_MD_4_L01e",
+      "ccss": "3.MD.A.2",
+      "lesson": "G4_Estimate_capacity",
+      "week": "W32",
+      "prompt": "Find the volume. The jug holds 1,000 mL and is a quarter full.",
+      "stem": "___ mL",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "250",
+      "accept": [
+       "250",
+       "250 mL"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the volume. The jug holds 1,000 mL and is a quarter full.\" Read: \"blank mL\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_MD_4_L01b",
+      "ccss": "3.MD.A.2",
+      "lesson": "G4_Estimate_capacity",
+      "week": "W32",
+      "prompt": "Estimate the capacity. The bottle is half full with 250 mL.",
+      "stem": "about ___ mL",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "500",
+      "accept": [
+       "500",
+       "500 mL"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Estimate the capacity. The bottle is half full with 250 mL.\" Read: \"about blank mL\""
+     },
+     {
+      "n": 2,
+      "id": "G4_MD_4_L01d",
+      "ccss": "3.MD.A.2",
+      "lesson": "G4_Estimate_capacity",
+      "week": "W32",
+      "prompt": "Circle the better estimate for a spoon.",
+      "stem": "",
+      "choices": [
+       "5 mL",
+       "5 L"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle 5 mL",
+      "accept": [
+       "5 mL"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the better estimate for a spoon.\" Read the choices: \"5 mL\"; \"5 L\"."
+     },
+     {
+      "n": 3,
+      "id": "G4_MD_4_L01f",
+      "ccss": "3.MD.A.2",
+      "lesson": "G4_Estimate_capacity",
+      "week": "W32",
+      "prompt": "Find the volume. The jug holds 2,000 mL and is half full.",
+      "stem": "___ mL",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "1,000",
+      "accept": [
+       "1,000",
+       "1000",
+       "1,000 mL",
+       "1000 mL"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the volume. The jug holds 2,000 mL and is half full.\" Read: \"blank mL\""
+     }
+    ]
+   }
+  }
+ }
+}
