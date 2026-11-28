@@ -20,7 +20,7 @@
   const gcd = (a, b) => b ? gcd(b, a % b) : a;
   const cnt = s => [...s.on].filter(x => x !== '0').length;
   const def = {
-    key: 'paperfold', title: 'Paper folding', icon: '📄', place: 'band', kit: 'Fractions', headH: 0, winId: 'p-paperfold',
+    key: 'paperfold', title: 'Paper folding', icon: '📄', place: 'tab', kit: 'Fractions', headH: 0, winId: 'p-paperfold',
     swatches: [[SW_A, 'Orange pencil'], [SW_B, 'Blue pencil']].concat(COLORS),
     winW: (ctx, AW) => Math.min(AW * 0.62, ctx.s.sq ? 720 : 1000),
     init(cfg) {

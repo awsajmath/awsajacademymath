@@ -59,11 +59,11 @@
     pos(s) {
       const a = s.A.length, b = s.B.length, m = Math.max(a, b, 1);
       if (s.mode === 'towers') { const q = Math.min(46, 400 / (m + Math.max(s.offA, s.offB))); return { q, A: s.A.map((_, i) => [380, TB - (s.offA + i + 0.5) * q]), B: s.B.map((_, i) => [740, TB - (s.offB + i + 0.5) * q]) }; }
-      if (s.mode === 'lengths') { const z = Math.min(84, 980 / (m + Math.max(s.offA, s.offB))); return { z, step: z, A: s.A.map((_, i) => [70 + (s.offA + i + 0.5) * z, YA]), B: s.B.map((_, i) => [70 + (s.offB + i + 0.5) * z, YB]) }; }
-      const even = Math.min(104, 980 / m), z = Math.min(84, even - 10);
-      if (!s.tricky || a === b && a < 2) return { z, A: s.A.map((_, i) => [70 + (i + 0.5) * even, YA]), B: s.B.map((_, i) => [70 + (i + 0.5) * even, YB]) };
+      if (s.mode === 'lengths') { const z = Math.min(84, 1020 / (m + Math.max(s.offA, s.offB))); return { z, step: z, A: s.A.map((_, i) => [50 + (s.offA + i + 0.5) * z, YA]), B: s.B.map((_, i) => [50 + (s.offB + i + 0.5) * z, YB]) }; }
+      const even = Math.min(104, 1020 / m), z = Math.min(84, even - 5);
+      if (!s.tricky || a === b && a < 2) return { z, A: s.A.map((_, i) => [50 + (i + 0.5) * even, YA]), B: s.B.map((_, i) => [50 + (i + 0.5) * even, YB]) };
       const few = a <= b ? 'A' : 'B', nf = Math.min(a, b), tight = z + 6, wide = nf > 1 ? Math.max(tight, Math.min(980 - z, (Math.max(a, b) * tight) * 1.35) / (nf - 1)) : 0;
-      const row = (r, n) => Array.from({ length: n }, (_, i) => [70 + z / 2 + i * (r === few ? wide : tight), r === 'A' ? YA : YB]);
+      const row = (r, n) => Array.from({ length: n }, (_, i) => [50 + z / 2 + i * (r === few ? wide : tight), r === 'A' ? YA : YB]);
       return { z, A: row('A', a), B: row('B', b) };
     },
     H: s => s.mode === 'towers' ? TB + 70 : YB + 110,
@@ -90,7 +90,7 @@
           if (s.bq && r === 'B' && !s.B.length) g += `<text class="w2-lab" x="${W / 2}" y="${y + 2}" font-size="28" text-anchor="middle" dominant-baseline="middle">Tap here to add one</text>`;
           s[r].forEach((id, i) => { const [x, yy] = P[r][i], k = (r === 'A' ? 'a' : 'b') + id;
             g += `<g class="ml-it${lefts.has(k) ? ' left' : ''}${sel.it === k ? ' sel' : ''}" data-it="${k}"><rect class="w2-hit" x="${x - z / 2 - 3}" y="${yy - z / 2 - 3}" width="${z + 6}" height="${z + 6}" rx="12"/>` +
-              (lefts.has(k) ? `<circle class="ml-glow" cx="${x}" cy="${yy}" r="${z / 2 + 4}"/>` : '') + PC.pic(k0, s.col[k] || PC.kindCol(k0), x - z / 2 + 4, yy - z / 2 + 4, z - 8) + '</g>'; });
+              (lefts.has(k) ? `<circle class="ml-glow" cx="${x}" cy="${yy}" r="${z / 2 + 4}"/>` : '') + PC.pic(k0, s.col[k] || PC.kindCol(k0), x - z / 2 + 2, yy - z / 2 + 2, z - 4) + '</g>'; });
         });
         if (s.mode === 'objects') s.links.forEach(([x, y]) => { const i = s.A.indexOf(x), j = s.B.indexOf(y); if (i < 0 || j < 0) return; const a = P.A[i], b = P.B[j];
           g += `<line class="ml-link" x1="${a[0]}" y1="${a[1] + z / 2 + 6}" x2="${b[0]}" y2="${b[1] - z / 2 - 6}"/>`; });
