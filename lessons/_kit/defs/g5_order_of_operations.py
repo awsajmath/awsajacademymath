@@ -445,3 +445,83 @@ L["warm4_guides"] = [
                      "“2 km is 2,000 m, then 80 more.”", [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [1000, 1000, 80], "unit": "m", "answer": 2080}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# expression array numberline barmodel counters column (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 7, "hit": [9, 7]}, {"k": "array", "rows": 9, "cols": 7, "showTotal": True}, {"k": "areamodel", "a": 7, "b": 9, "split": [[7], [5, 4]]}],
+        [{"k": "array", "rows": 3, "cols": 4, "showTotal": True}, {"k": "multchart", "col": 4, "hit": [3, 4]}, {"k": "counters", "n": 12, "rows": 4}],
+        [{"k": "column", "op": "-", "a": "3,000", "b": "1,275"}, {"k": "numberline", "from": 1000, "to": 3000, "step": 250, "labels": [1000, 2000, 3000], "jumps": [[1275, 2000, "+ 725"], [2000, 3000, "+ 1,000"]]}, {"k": "pvchart", "digits": "3,000", "cols": ["Th", "H", "T", "O"]}],
+        [{"k": "convert", "pair": "km-m", "rows": [1, 2]}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 2080}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "km"}, "bottom": {"from": 0, "to": 2000, "step": 1000, "label": "m"}, "pairs": [[1, 1000], [2, 2000]]}],
+    ],
+    "prereq": [
+        [{"k": "expression", "expr": "2 + 4 2 × 4 4 − 2", "steps": True, "model": True}, {"k": "array", "rows": 2, "cols": 4, "showTotal": True}, {"k": "numberline", "open": True, "from": 2, "to": 6, "jumps": [[2, 6, "+4"]]}],
+        [{"k": "array", "rows": 5, "cols": 4, "showTotal": True}, {"k": "counters", "n": 24}, {"k": "column", "op": "x", "a": "5", "b": "4", "mode": "steps"}],
+        [{"k": "expression", "expr": "8 − 3 + 2", "steps": True, "model": True}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": [0, 10]}, {"k": "column", "op": "-", "a": "8", "b": "3", "mode": "steps"}],
+    ],
+    "ido": [
+        [{"k": "expression", "expr": "6 × (5 + 1)", "steps": True, "model": True}, {"k": "array", "rows": 6, "cols": 6, "showTotal": True}, {"k": "numberline", "open": True, "from": 5, "to": 6, "jumps": [[5, 6, "+1"]]}],
+        [{"k": "array", "rows": 2, "cols": 5, "showTotal": True}, {"k": "counters", "n": 12}, {"k": "column", "op": "x", "a": "5", "b": "2", "mode": "steps"}],
+        [{"k": "array", "rows": 3, "cols": 6, "showTotal": True}, {"k": "counters", "n": 18, "rows": 6}, {"k": "multchart", "col": 6, "hit": [3, 6]}],
+    ],
+    "wedo": [
+        [{"k": "array", "rows": 3, "cols": 3, "showTotal": True}, {"k": "counters", "n": 9, "rows": 3}, {"k": "multchart", "col": 3, "hit": [3, 3]}],
+        [{"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": [0, 20]}, {"k": "barmodel", "mode": "share", "total": 12, "groups": 4, "each": "?", "answer": 3}, {"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}],
+        [{"k": "expression", "expr": "10 + 6 × 2", "steps": True, "model": True}, {"k": "array", "rows": 2, "cols": 16, "showTotal": True}, {"k": "numberline", "open": True, "from": 10, "to": 16, "jumps": [[10, 16, "+6"]]}],
+        [{"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": [0, 12]}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "jumps": [[10, 7, "− 3"], [7, 11, "+ 4"]]}],
+    ],
+    "youdo": [
+        [{"k": "array", "rows": 3, "cols": 5, "showTotal": True}, {"k": "counters", "n": 15, "rows": 5}, {"k": "multchart", "col": 5, "hit": [3, 5]}],
+        [{"k": "numberline", "from": 0, "to": 17, "step": 1, "labels": "all", "jumps": [[17, 9, "− 8"]]}, {"k": "barmodel", "mode": "group", "total": 45, "each": 9, "groups": "?", "answer": 5}, {"k": "hundred", "start": 1, "end": 100, "multiples": 9}],
+        [{"k": "array", "rows": 5, "cols": 7, "showTotal": True}, {"k": "counters", "n": 35, "rows": 7}, {"k": "multchart", "col": 7, "hit": [5, 7]}],
+        [{"k": "array", "rows": 4, "cols": 5, "showTotal": True}, {"k": "barmodel", "mode": "partwhole", "whole": 35, "parts": [27, "?"], "answer": 8}, {"k": "counters", "n": 20, "rows": 5}],
+        [{"k": "expression", "expr": "18 − 2 × 6", "steps": True, "model": True}, {"k": "array", "rows": 2, "cols": 6, "showTotal": True}, {"k": "numberline", "from": 0, "to": 18, "step": 1, "labels": "all", "jumps": [[18, 6, "− 12"]]}],
+        [{"k": "expression", "expr": "4 × 1 + 2", "steps": True, "model": True}, {"k": "array", "rows": 4, "cols": 3, "showTotal": True}, {"k": "counters", "n": 12, "rows": 3}],
+        [{"k": "barbuilder", "story": "Annie has 35 stickers. Annie gives 3 friends 7 stickers each. Write one calculation. How many stickers are left?", "target": {"mode": "partwhole", "whole": 35, "parts": [21, "?"], "answer": 14, "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": 35, "parts": [21, "?"], "answer": 14}, {"k": "array", "rows": 3, "cols": 7, "showTotal": True}],
+        [{"k": "barbuilder", "story": "Dora has QR 100. Dora gets QR 25 more. Dora buys 7 books. Each book costs QR 5. Write one calculation. How much money is left?", "target": {"mode": "partwhole", "whole": 125, "parts": [35, "?"], "unit": "QR", "answer": 90, "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": 125, "parts": [35, "?"], "unit": "QR", "answer": 90}, {"k": "array", "rows": 7, "cols": 5, "showTotal": True}],
+    ],
+    "exit": [
+        [{"k": "expression", "expr": "25 + 9 × 13", "steps": True, "model": True}, {"k": "array", "rows": 9, "cols": 13, "showTotal": True}, {"k": "numberline", "open": True, "from": 25, "to": 34, "jumps": [[25, 34, "+9"]]}],
+        [{"k": "expression", "expr": "5 + 5 × 5", "steps": True, "model": True}, {"k": "array", "rows": 5, "cols": 10, "showTotal": True}, {"k": "numberline", "open": True, "from": 5, "to": 10, "jumps": [[5, 10, "+5"]]}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 63, "rows": 7}, {"k": "array", "rows": 9, "cols": 7, "showTotal": True}),
+        ({"k": "counters", "n": 12, "rows": 4}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}),
+        ({"k": "pvchart", "digits": "3,000", "cols": ["Th", "H", "T", "O"]}, {"k": "numberline", "from": 1000, "to": 3000, "step": 250, "labels": [1000, 2000, 3000], "jumps": [[1275, 2000, "+ 725"], [2000, 3000, "+ 1,000"]]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [1000, 1000, 80], "unit": "m", "answer": 2080}, {"k": "convert", "pair": "km-m", "rows": [1, 2]}),
+    ],
+    "prereq": [
+        ({"k": "counters", "n": 8, "rows": 4}, {"k": "array", "rows": 2, "cols": 4, "showTotal": True}),
+        ({"k": "counters", "n": 24, "rows": 4}, {"k": "array", "rows": 5, "cols": 4, "showTotal": True}),
+        ({"k": "pvchart", "digits": "8", "cols": ["O"]}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "jumps": [[8, 5, "− 3"], [5, 7, "+ 2"]]}),
+    ],
+    "ido": [
+        ({"k": "counters", "n": 36, "rows": 6}, {"k": "array", "rows": 6, "cols": 6, "showTotal": True}),
+        ({"k": "counters", "n": 12, "rows": 6}, {"k": "array", "rows": 2, "cols": 5, "showTotal": True}),
+        ({"k": "counters", "n": 6, "rows": 3}, {"k": "array", "rows": 2, "cols": 3, "showTotal": True}),
+    ],
+    "wedo": [
+        ({"k": "counters", "n": 9, "rows": 3}, {"k": "array", "rows": 3, "cols": 3, "showTotal": True}),
+        ({"k": "sharemat", "total": 12, "groups": 4, "mode": "share"}, {"k": "numberline", "from": 10, "to": 20, "step": 1, "labels": "all", "jumps": [[20, 17, "− 3"]]}),
+        ({"k": "counters", "n": 12, "rows": 6}, {"k": "array", "rows": 2, "cols": 6, "showTotal": True}),
+        ({"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "jumps": [[10, 7, "− 3"], [7, 11, "+ 4"]]}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": [0, 12]}),
+    ],
+    "youdo": [
+        ({"k": "counters", "n": 15, "rows": 5}, {"k": "array", "rows": 3, "cols": 5, "showTotal": True}),
+        ({"k": "barmodel", "mode": "group", "total": 45, "each": 9, "groups": "?", "answer": 5}, {"k": "numberline", "from": 0, "to": 17, "step": 1, "labels": "all", "jumps": [[17, 9, "− 8"]]}),
+        ({"k": "counters", "n": 35, "rows": 7}, {"k": "array", "rows": 5, "cols": 7, "showTotal": True}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 35, "parts": [27, "?"], "answer": 8}, {"k": "array", "rows": 4, "cols": 5, "showTotal": True}),
+        ({"k": "counters", "n": 12, "rows": 6}, {"k": "array", "rows": 2, "cols": 6, "showTotal": True}),
+        ({"k": "counters", "n": 12, "rows": 3}, {"k": "array", "rows": 4, "cols": 3, "showTotal": True}),
+        ({"k": "counters", "n": 21, "rows": 7}, {"k": "barmodel", "mode": "partwhole", "whole": 35, "parts": [21, "?"], "answer": 14}),
+        ({"k": "coins", "bills": [100, 10, 10, 5], "price": "QR 125", "total": True}, {"k": "barmodel", "mode": "partwhole", "whole": 125, "parts": [35, "?"], "unit": "QR", "answer": 90}),
+    ],
+    "exit": [
+        ({"k": "base10", "a": 117, "b": 25, "op": "+"}, {"k": "areamodel", "a": 9, "b": 13, "split": [[9], [10, 3]]}),
+        ({"k": "counters", "n": 50, "rows": 10}, {"k": "array", "rows": 5, "cols": 10, "showTotal": True}),
+    ],
+})

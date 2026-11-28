@@ -384,3 +384,79 @@ _support(L, {
          support=SC(["Share 30 counters into 5 cups: 6 each.", "Take 2 cups: 12."], ["Bar of 30 in 5 parts. Shade 2: 12."], "“Fifths: 5 equal parts. We take 2.”",
                     [{"k": "barmodel", "mode": "share", "total": 30, "groups": 5, "each": 6}, {"k": "fractionbar", "den": 5, "shaded": 2}])),
 ])
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# barmodel column pvchart decimalgrid (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "array", "rows": 6, "cols": 7, "split": 5, "showTotal": True}, {"k": "multchart", "col": 7, "hit": [6, 7]}, {"k": "areamodel", "a": 6, "b": 7, "split": [[6], [5, 2]]}],
+        [{"k": "array", "rows": 3, "cols": 5, "showTotal": True}, {"k": "multchart", "col": 5, "hit": [3, 5]}, {"k": "counters", "n": 17}],
+        [{"k": "column", "op": "x", "a": "3,456", "b": "3"}, {"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "3,456"}, {"k": "base10", "a": 3456, "op": "show"}],
+        [{"k": "barmodel", "mode": "share", "total": 30, "groups": 5, "each": 6}, {"k": "fractionbar", "den": 5, "shaded": 2}, {"k": "barbuilder", "target": {"mode": "share", "total": 30, "groups": 5, "each": 6, "k": "barmodel"}}],
+    ],
+    "prereq": [
+        [{"k": "barmodel", "mode": "equal", "groups": 6, "each": 0.3, "total": "?", "unit": ""}, {"k": "column", "op": "x", "a": "0.3", "b": "6", "mode": "steps"}, {"k": "pvchart", "digits": "0.3", "cols": ["O", "t"]}],
+        [{"k": "barmodel", "mode": "share", "total": 8.4, "groups": 4, "each": "?", "unit": ""}, {"k": "column", "op": "÷", "a": "8.4", "b": 4, "mode": "steps"}, {"k": "pvchart", "digits": "8.4", "cols": ["O", "t"]}],
+        [{"k": "barmodel", "mode": "equal", "groups": 5, "each": 0.3, "total": "?", "unit": "kg"}, {"k": "barbuilder", "story": "5 bags. Each is 0.3 kg. Find the total. × ÷", "target": {"mode": "equal", "groups": 5, "each": 0.3, "total": "?", "unit": "kg", "k": "barmodel"}}],
+    ],
+    "ido": [
+        [{"k": "barmodel", "mode": "equal", "groups": 7, "each": 0.18, "total": "?", "unit": "kg"}, {"k": "column", "op": "x", "a": "0.18", "b": "7", "mode": "steps"}, {"k": "pvchart", "digits": "0.18", "cols": ["O", "t", "h"]}],
+        [{"k": "barbuilder", "story": "Ron helped wash the car 7 times. Ron earned QR 29.40 and got the same amount each time. How much did Ron get each time?", "target": {"mode": "share", "total": 29.4, "groups": 7, "each": "?", "unit": "QR", "k": "barmodel"}}, {"k": "barmodel", "mode": "share", "total": 29.4, "groups": 7, "each": "?", "unit": "QR"}, {"k": "column", "op": "÷", "a": "29.40", "b": 7, "mode": "steps"}],
+        [{"k": "barbuilder", "story": "A box of chocolates costs 4 times as much as a chocolate bar. Together they cost QR 7.55. How much more is the box than the bar?", "target": {"mode": "compare", "bars": [{"label": "Box", "value": 6.04}, {"label": "Bar", "value": 1.51}], "diff": "?", "unit": "QR", "k": "barmodel"}}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Box", "value": 6.04}, {"label": "Bar", "value": 1.51}], "diff": "?", "unit": "QR"}, {"k": "column", "op": "÷", "a": "7.55", "b": 5, "mode": "steps"}],
+    ],
+    "wedo": [
+        [{"k": "barbuilder", "story": "3 identical marbles have a total mass of 12.6 g. What is the mass of one marble?", "target": {"mode": "share", "total": 12.6, "groups": 3, "each": "?", "unit": "g", "k": "barmodel"}}, {"k": "barmodel", "mode": "share", "total": 12.6, "groups": 3, "each": "?", "unit": "g"}, {"k": "column", "op": "÷", "a": "12.6", "b": 3, "mode": "steps"}],
+        [{"k": "barmodel", "mode": "equal", "groups": 8, "each": 0.7, "total": "?", "unit": "m"}, {"k": "column", "op": "x", "a": "0.7", "b": "8", "mode": "steps"}, {"k": "pvchart", "digits": "0.7", "cols": ["O", "t"]}],
+        [{"k": "column", "op": "x", "a": "3.29", "b": "5", "mode": "steps"}, {"k": "pvchart", "digits": "3.29", "cols": ["O", "t", "h"]}, {"k": "numberline", "from": 16, "to": 20, "step": 0.05, "labels": [16, 17, 20], "open": True, "jumps": [[16.45, 17, "+0.55"], [17, 20, "+3"]]}],
+    ],
+    "youdo": [
+        [{"k": "barmodel", "mode": "equal", "groups": 6, "each": 0.3, "total": "?", "unit": "kg"}, {"k": "column", "op": "x", "a": "0.3", "b": "6", "mode": "steps"}, {"k": "pvchart", "digits": "0.3", "cols": ["O", "t"]}],
+        [{"k": "column", "op": "x", "a": "0.12", "b": "9", "mode": "steps"}, {"k": "pvchart", "cols": ["O", "t"], "digits": "5.6"}, {"k": "base10", "a": "5.6", "op": "show", "whole": "flat"}],
+        [{"k": "barbuilder", "story": "Huan saved the same amount each week for 5 weeks. Huan saved QR 16.65 in all. How much did Huan save each week?", "target": {"mode": "share", "total": 16.65, "groups": 5, "each": "?", "unit": "QR", "k": "barmodel"}}, {"k": "barmodel", "mode": "share", "total": 16.65, "groups": 5, "each": "?", "unit": "QR"}, {"k": "column", "op": "÷", "a": "16.65", "b": 5, "mode": "steps"}],
+        [{"k": "barbuilder", "story": "4 cans of paint cost QR 19.80. Which calculation finds the cost of 1 can? Circle it.", "target": {"mode": "share", "total": 19.8, "groups": 4, "each": "?", "unit": "QR", "k": "barmodel"}}, {"k": "barmodel", "mode": "share", "total": 19.8, "groups": 4, "each": "?", "unit": "QR"}, {"k": "column", "op": "÷", "a": "19.80", "b": 4, "mode": "steps"}],
+        [{"k": "barbuilder", "story": "Eva jumped 4.6 m. Eva jumped twice as far as Jack. How far did Jack jump?", "target": {"mode": "compare", "bars": [{"label": "Eva", "value": 4.6}, {"label": "Jack", "value": 2.3}], "diff": "?", "unit": "m", "k": "barmodel"}}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Eva", "value": 4.6}, {"label": "Jack", "value": 2.3}], "diff": "?", "unit": "m"}, {"k": "column", "op": "÷", "a": "4.6", "b": 2, "mode": "steps"}],
+        [{"k": "column", "op": "÷", "a": "23.40", "b": 5, "mode": "steps"}, {"k": "pvchart", "digits": "23.40", "cols": ["T", "O", "t", "h"]}, {"k": "multchart", "col": 5}],
+        [{"k": "column", "op": "÷", "a": "2.32", "b": 8, "mode": "steps"}, {"k": "pvchart", "digits": "2.32", "cols": ["O", "t", "h"]}, {"k": "multchart", "col": 8}],
+    ],
+    "exit": [
+        [{"k": "barbuilder", "story": "7 rods have a total length of 0.84 m. How long is one rod?", "target": {"mode": "share", "total": 0.84, "groups": 7, "each": "?", "unit": "m", "k": "barmodel"}}, {"k": "barmodel", "mode": "share", "total": 0.84, "groups": 7, "each": "?", "unit": "m"}, {"k": "column", "op": "÷", "a": "0.84", "b": 7, "mode": "steps"}],
+        [{"k": "barmodel", "mode": "equal", "groups": 5, "each": 1.09, "total": "?", "unit": "QR"}, {"k": "column", "op": "x", "a": "1.09", "b": "5", "mode": "steps"}, {"k": "pvchart", "digits": "1.09", "cols": ["O", "t", "h"]}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 42, "rows": 7}, {"k": "array", "rows": 6, "cols": 7, "showTotal": True}),
+        ({"k": "counters", "n": 17}, {"k": "array", "rows": 3, "cols": 5, "showTotal": True}),
+        ({"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "3,456"}, {"k": "areamodel", "a": 3456, "b": 3, "split": "place"}),
+        ({"k": "sharemat", "total": 30, "groups": 5, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 30, "groups": 5, "each": 6}),
+    ],
+    "prereq": [
+        ({"k": "pvchart", "digits": "0.3", "cols": ["O", "t"]}, {"k": "barmodel", "mode": "equal", "groups": 6, "each": 0.3, "total": "?", "unit": ""}),
+        ({"k": "pvchart", "digits": "8.4", "cols": ["O", "t"]}, {"k": "barmodel", "mode": "share", "total": 8.4, "groups": 4, "each": "?", "unit": ""}),
+        ({"k": "barmodel", "mode": "equal", "groups": 5, "each": 0.3, "total": "?", "unit": "kg"}, {"k": "barbuilder", "story": "5 bags. Each is 0.3 kg. Find the total. × ÷", "target": {"mode": "equal", "groups": 5, "each": 0.3, "total": "?", "unit": "kg", "k": "barmodel"}}),
+    ],
+    "ido": [
+        ({"k": "pvchart", "digits": "0.18", "cols": ["O", "t", "h"]}, {"k": "barmodel", "mode": "equal", "groups": 7, "each": 0.18, "total": "?", "unit": "kg"}),
+        ({"k": "pvchart", "digits": "29.40", "cols": ["T", "O", "t", "h"]}, {"k": "barmodel", "mode": "share", "total": 29.4, "groups": 7, "each": "?", "unit": "QR"}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Box", "value": 6.04}, {"label": "Bar", "value": 1.51}], "diff": "?", "unit": "QR"}, {"k": "column", "op": "÷", "a": "7.55", "b": 5, "mode": "steps"}),
+    ],
+    "wedo": [
+        ({"k": "pvchart", "digits": "12.6", "cols": ["T", "O", "t"]}, {"k": "barmodel", "mode": "share", "total": 12.6, "groups": 3, "each": "?", "unit": "g"}),
+        ({"k": "pvchart", "digits": "0.7", "cols": ["O", "t"]}, {"k": "barmodel", "mode": "equal", "groups": 8, "each": 0.7, "total": "?", "unit": "m"}),
+        ({"k": "pvchart", "digits": "3.29", "cols": ["O", "t", "h"]}, {"k": "numberline", "from": 16, "to": 20, "step": 0.05, "labels": [16, 17, 20], "open": True, "jumps": [[16.45, 17, "+0.55"], [17, 20, "+3"]]}),
+    ],
+    "youdo": [
+        ({"k": "pvchart", "digits": "0.3", "cols": ["O", "t"]}, {"k": "barmodel", "mode": "equal", "groups": 6, "each": 0.3, "total": "?", "unit": "kg"}),
+        ({"k": "pvchart", "cols": ["O", "t"], "digits": "5.6"}, {"k": "column", "op": "x", "a": "0.12", "b": "9", "mode": "steps"}),
+        ({"k": "pvchart", "digits": "16.65", "cols": ["T", "O", "t", "h"]}, {"k": "barmodel", "mode": "share", "total": 16.65, "groups": 5, "each": "?", "unit": "QR"}),
+        ({"k": "pvchart", "digits": "19.80", "cols": ["T", "O", "t", "h"]}, {"k": "barmodel", "mode": "share", "total": 19.8, "groups": 4, "each": "?", "unit": "QR"}),
+        ({"k": "pvchart", "digits": "4.6", "cols": ["O", "t"]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Eva", "value": 4.6}, {"label": "Jack", "value": 2.3}], "diff": "?", "unit": "m"}),
+        ({"k": "pvchart", "digits": "23.40", "cols": ["T", "O", "t", "h"]}, {"k": "column", "op": "÷", "a": "23.40", "b": 5, "mode": "steps"}),
+        ({"k": "pvchart", "digits": "2.32", "cols": ["O", "t", "h"]}, {"k": "column", "op": "÷", "a": "2.32", "b": 8, "mode": "steps"}),
+    ],
+    "exit": [
+        ({"k": "pvchart", "digits": "0.84", "cols": ["O", "t", "h"]}, {"k": "barmodel", "mode": "share", "total": 0.84, "groups": 7, "each": "?", "unit": "m"}),
+        ({"k": "pvchart", "digits": "1.09", "cols": ["O", "t", "h"]}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 1.09, "total": "?", "unit": "QR"}),
+    ],
+})

@@ -364,3 +364,83 @@ L["warm4_guides"] = [
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]):
     _w["guide"] = _g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# coordgrid gridmap datatable numberline (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 7, "hit": [8, 7]}, {"k": "array", "rows": 7, "cols": 8}, {"k": "areamodel", "a": 7, "b": 8, "split": [[7], [5, 3]]}],
+        [{"k": "hundred", "multiples": 3, "shade": [42, 75]}, {"k": "multchart", "col": 3}],
+        [{"k": "column", "op": "x", "a": 1245, "b": 3}, {"k": "pvchart", "digits": "1,245", "cols": ["Th", "H", "T", "O"]}, {"k": "base10", "a": 1245, "op": "show"}],
+        [{"k": "pvchart", "digits": "3.164", "cols": ["O", "t", "h", "th"]}, {"k": "numberline", "from": 3.16, "to": 3.17, "step": 0.001, "decimals": 3, "labels": "ends", "marks": [3.164]}, {"k": "base10", "a": "3.164", "op": "show", "whole": "cube"}],
+    ],
+    "prereq": [
+        [{"k": "coordgrid", "xmax": 6, "ymax": 6, "points": [[4, 0, ""]]}, {"k": "gridmap", "cols": 6, "rows": 6, "start": [0, 0], "goal": [4, 0], "mode": "arrows", "coords": True}, {"k": "numberline", "from": 0, "to": 6, "marks": [4]}],
+        [{"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [], "plot": False}, {"k": "gridmap", "cols": 10, "rows": 10, "start": [0, 0], "goal": [0, 5], "mode": "arrows", "coords": True}, {"k": "numberline", "from": 0, "to": 10, "labels": "all"}],
+        [{"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[5, 7, ""]], "plot": False}, {"k": "gridmap", "cols": 10, "rows": 10, "start": [0, 0], "goal": [5, 7], "mode": "arrows", "coords": True}],
+    ],
+    "ido": [
+        [{"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[2, 4, "A"]], "plot": False}, {"k": "gridmap", "cols": 10, "rows": 10, "start": [0, 0], "goal": [2, 4], "mode": "arrows", "coords": True}],
+        [{"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[0, 8, "B"], [9, 0, "C"]], "plot": False}, {"k": "datatable", "cols": ["B", "C"], "rows": ["x", "y"], "data": [[0, 9], [8, 0]]}, {"k": "linegraph", "xs": [0, 9], "ys": [8, 0]}],
+    ],
+    "wedo": [
+        [{"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[6, 8, "A"], [3, 4, "B"], [0, 3, "C"]], "plot": False}, {"k": "datatable", "cols": ["A", "B", "C"], "rows": ["x", "y"], "data": [[6, 3, 0], [8, 4, 3]]}, {"k": "linegraph", "xs": [0, 3, 6], "ys": [3, 4, 8]}],
+        [{"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[1, 4, "A"], [5, 4, "B"]], "plot": False}, {"k": "datatable", "cols": ["A", "B"], "rows": ["x", "y"], "data": [[1, 5], [4, 4]]}, {"k": "linegraph", "xs": [1, 5], "ys": [4, 4]}],
+        [{"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[7, 1, "A"], [7, 4, "B"], [10, 1, "C"]], "plot": True}, {"k": "datatable", "cols": ["A", "B", "C"], "rows": ["x", "y"], "data": [[7, 7, 10], [1, 4, 1]]}, {"k": "linegraph", "xs": [7, 7, 10], "ys": [1, 4, 1]}],
+        [{"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[3, 5, ""], [9, 5, ""], [3, 1, ""]], "plot": False}, {"k": "datatable", "cols": ["1", "2", "3"], "rows": ["x", "y"], "data": [[3, 9, 3], [5, 5, 1]]}, {"k": "linegraph", "xs": [3, 3, 9], "ys": [1, 5, 5]}],
+    ],
+    "youdo": [
+        [{"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[4, 7, "A"], [8, 2, "B"]], "plot": False}, {"k": "datatable", "cols": ["A", "B"], "rows": ["x", "y"], "data": [[4, 8], [7, 2]]}, {"k": "linegraph", "xs": [4, 8], "ys": [7, 2]}],
+        [{"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[3, 8, "P"], [6, 2, "Q"], [5, 5, "R"]], "plot": True}, {"k": "datatable", "cols": ["P", "Q", "R"], "rows": ["x", "y"], "data": [[3, 6, 5], [8, 2, 5]]}, {"k": "linegraph", "xs": [3, 5, 6], "ys": [8, 5, 2]}],
+        [{"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[0, 7, "D"], [5, 0, "E"]], "plot": False}, {"k": "datatable", "cols": ["D", "E"], "rows": ["x", "y"], "data": [[0, 5], [7, 0]]}, {"k": "linegraph", "xs": [0, 5], "ys": [7, 0]}],
+        [{"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[8, 9, "A"], [0, 5, "E"]], "plot": True}, {"k": "datatable", "cols": ["A", "E"], "rows": ["x", "y"], "data": [[8, 0], [9, 5]]}, {"k": "linegraph", "xs": [0, 8], "ys": [5, 9]}],
+        [{"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[2, 5, "T"], [5, 2, "?"]], "plot": False}, {"k": "datatable", "cols": ["T", "?"], "rows": ["x", "y"], "data": [[2, 5], [5, 2]]}, {"k": "linegraph", "xs": [2, 5], "ys": [5, 2]}],
+        [{"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[3, 6, ""], [7, 3, ""], [7, 6, ""]], "plot": True}, {"k": "datatable", "cols": ["1", "2", "3"], "rows": ["x", "y"], "data": [[3, 7, 7], [6, 3, 6]]}, {"k": "linegraph", "xs": [3, 7, 7], "ys": [6, 3, 6]}],
+        [{"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[4, 2, "J"], [4, 7, "K"]], "plot": False}, {"k": "datatable", "cols": ["J", "K"], "rows": ["x", "y"], "data": [[4, 4], [2, 7]]}, {"k": "linegraph", "xs": [4, 4], "ys": [2, 7]}],
+        [{"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[5, 2, ""], [5, 6, ""]], "plot": True}, {"k": "datatable", "cols": ["1", "2"], "rows": ["x", "y"], "data": [[5, 5], [2, 6]]}, {"k": "linegraph", "xs": [5, 5], "ys": [2, 6]}],
+        [{"k": "coordgrid", "xmax": 14, "ymax": 12, "points": [[4, 6, ""], [12, 10, ""], [12, 6, "?"]], "plot": False}, {"k": "datatable", "cols": ["1", "2", "?"], "rows": ["x", "y"], "data": [[4, 12, 12], [6, 10, 6]]}, {"k": "linegraph", "xs": [4, 12, 12], "ys": [6, 6, 10]}],
+    ],
+    "exit": [
+        [{"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[3, 5, ""]], "plot": False}, {"k": "gridmap", "cols": 10, "rows": 10, "start": [0, 0], "goal": [3, 5], "mode": "arrows", "coords": True}],
+        [{"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[0, 6, ""]], "plot": False}, {"k": "gridmap", "cols": 10, "rows": 10, "start": [0, 0], "goal": [0, 6], "mode": "arrows", "coords": True}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 56, "rows": 8}, {"k": "array", "rows": 7, "cols": 8}),
+        ({"k": "hundred", "multiples": 3}, {"k": "multchart", "col": 3}),
+        ({"k": "pvchart", "digits": "1,245", "cols": ["Th", "H", "T", "O"]}, {"k": "areamodel", "a": 1245, "b": 3, "split": "place"}),
+        ({"k": "pvchart", "digits": "3.164", "cols": ["O", "t", "h", "th"]}, {"k": "numberline", "from": 3.16, "to": 3.17, "step": 0.001, "decimals": 3, "labels": "ends", "marks": [3.164]}),
+    ],
+    "prereq": [
+        ({"k": "numberline", "from": 0, "to": 6, "marks": [4]}, {"k": "coordgrid", "xmax": 6, "ymax": 6, "points": [[4, 0, ""]]}),
+        ({"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [], "plot": False}, {"k": "gridmap", "cols": 10, "rows": 10, "start": [0, 0], "goal": [0, 5], "mode": "arrows", "coords": True}),
+        ({"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[5, 7, ""]], "plot": False}, {"k": "gridmap", "cols": 10, "rows": 10, "start": [0, 0], "goal": [5, 7], "mode": "arrows", "coords": True}),
+    ],
+    "ido": [
+        ({"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[2, 4, "A"]], "plot": False}, {"k": "gridmap", "cols": 10, "rows": 10, "start": [0, 0], "goal": [2, 4], "mode": "arrows", "coords": True}),
+        ({"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[0, 8, "B"], [9, 0, "C"]], "plot": False}, {"k": "datatable", "cols": ["B", "C"], "rows": ["x", "y"], "data": [[0, 9], [8, 0]]}),
+    ],
+    "wedo": [
+        ({"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[6, 8, "A"], [3, 4, "B"], [0, 3, "C"]], "plot": False}, {"k": "datatable", "cols": ["A", "B", "C"], "rows": ["x", "y"], "data": [[6, 3, 0], [8, 4, 3]]}),
+        ({"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[1, 4, "A"], [5, 4, "B"], [8, 4, "?"]], "plot": False}, {"k": "datatable", "cols": ["A", "B"], "rows": ["x", "y"], "data": [[1, 5], [4, 4]]}),
+        ({"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[7, 1, "A"], [7, 4, "B"], [10, 1, "C"]], "plot": True}, {"k": "datatable", "cols": ["A", "B", "C"], "rows": ["x", "y"], "data": [[7, 7, 10], [1, 4, 1]]}),
+        ({"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[3, 5, ""], [9, 5, ""], [3, 1, ""], [9, 1, "?"]], "plot": False}, {"k": "datatable", "cols": ["1", "2", "3"], "rows": ["x", "y"], "data": [[3, 9, 3], [5, 5, 1]]}),
+    ],
+    "youdo": [
+        ({"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[4, 7, "A"], [8, 2, "B"]], "plot": False}, {"k": "datatable", "cols": ["A", "B"], "rows": ["x", "y"], "data": [[4, 8], [7, 2]]}),
+        ({"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[3, 8, "P"], [6, 2, "Q"], [5, 5, "R"]], "plot": True}, {"k": "datatable", "cols": ["P", "Q", "R"], "rows": ["x", "y"], "data": [[3, 6, 5], [8, 2, 5]]}),
+        ({"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[0, 7, "D"], [5, 0, "E"]], "plot": False}, {"k": "datatable", "cols": ["D", "E"], "rows": ["x", "y"], "data": [[0, 5], [7, 0]]}),
+        ({"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[8, 9, "A"], [0, 5, "E"]], "plot": True}, {"k": "datatable", "cols": ["A", "E"], "rows": ["x", "y"], "data": [[8, 0], [9, 5]]}),
+        ({"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[2, 5, "T"], [5, 2, "?"]], "plot": False}, {"k": "datatable", "cols": ["T", "?"], "rows": ["x", "y"], "data": [[2, 5], [5, 2]]}),
+        ({"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[3, 6, ""], [7, 3, ""], [7, 6, ""]], "plot": True}, {"k": "datatable", "cols": ["1", "2", "3"], "rows": ["x", "y"], "data": [[3, 7, 7], [6, 3, 6]]}),
+        ({"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[4, 2, "J"], [4, 7, "K"], [4, 9, "?"]], "plot": False}, {"k": "datatable", "cols": ["J", "K"], "rows": ["x", "y"], "data": [[4, 4], [2, 7]]}),
+        ({"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[5, 2, ""], [5, 6, ""], [9, 2, "?"], [9, 6, "?"]], "plot": False}, {"k": "datatable", "cols": ["1", "2"], "rows": ["x", "y"], "data": [[5, 5], [2, 6]]}),
+        ({"k": "coordgrid", "xmax": 14, "ymax": 12, "points": [[4, 6, ""], [12, 10, ""], [12, 6, "?"]], "plot": False}, {"k": "datatable", "cols": ["1", "2", "?"], "rows": ["x", "y"], "data": [[4, 12, 12], [6, 10, 6]]}),
+    ],
+    "exit": [
+        ({"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[3, 5, ""]], "plot": False}, {"k": "gridmap", "cols": 10, "rows": 10, "start": [0, 0], "goal": [3, 5], "mode": "arrows", "coords": True}),
+        ({"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[0, 6, ""]], "plot": False}, {"k": "gridmap", "cols": 10, "rows": 10, "start": [0, 0], "goal": [0, 6], "mode": "arrows", "coords": True}),
+    ],
+})

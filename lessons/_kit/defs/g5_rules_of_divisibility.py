@@ -391,3 +391,83 @@ L["warm4_guides"] = [
 
 # the renderer reads each warm-up box guide from L["warm4"][i]["guide"]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# multchart hundred pvchart array (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 8}, {"k": "array", "rows": 9, "cols": 8}, {"k": "areamodel", "mode": "divide", "a": "?", "b": 8, "area": 72, "answer": 9}],
+        [{"k": "convert", "pair": "wk-d", "rows": [1, 2, 3]}, {"k": "calendar", "month": "November", "days": 30}],
+        [{"k": "numberline", "from": 4.6, "to": 4.7, "step": 0.01, "decimals": 2, "labels": [4.6, 4.65, 4.7], "marks": [4.68]}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "4.68"}, {"k": "zoomline", "n": "4.68", "round": "0.1"}],
+        [{"k": "grid", "cols": 10, "rows": 5}, {"k": "ruler", "unit": "cm", "length": 30, "start": 0, "end": 22}, {"k": "array", "rows": 5, "cols": 10, "showTotal": True}],
+    ],
+    "prereq": [
+        [{"k": "multchart", "col": 4}, {"k": "hundred", "start": 1, "end": 100, "multiples": 4}, {"k": "array", "rows": 24, "cols": 4}],
+        [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 5462}, {"k": "arrowcards", "n": "5462"}, {"k": "numberline", "from": 5000, "to": 6000, "step": 100, "labels": "ends", "marks": [5462]}],
+        [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 801}, {"k": "arrowcards", "n": "801"}, {"k": "numberline", "open": True, "from": 8, "to": 8, "jumps": [[8, 8, "+0"]]}],
+    ],
+    "ido": [
+        [{"k": "hundred", "end": 100, "window": [1, 30]}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 2375}, {"k": "arrowcards", "n": "2375"}],
+        [{"k": "multchart", "col": 9}, {"k": "hundred", "start": 1, "end": 100, "multiples": 9}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 513}],
+        [{"k": "multchart", "col": 6}, {"k": "hundred", "start": 1, "end": 100, "multiples": 6}, {"k": "pvchart", "digits": "8", "cols": ["O"]}],
+    ],
+    "wedo": [
+        [{"k": "multchart", "col": 9}, {"k": "hundred", "start": 1, "end": 100, "multiples": 9}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 63}],
+        [{"k": "multchart", "col": 4}, {"k": "hundred", "start": 1, "end": 100, "multiples": 4}, {"k": "barbuilder", "story": "÷ 4: halve it. Is the half even? Test 92 and 74.", "target": {"mode": "share", "total": 92, "groups": 4, "each": "?", "answer": 23, "k": "barmodel"}}],
+        [{"k": "multchart", "col": 4}, {"k": "hundred", "start": 1, "end": 100, "multiples": 4}, {"k": "array", "rows": 1, "cols": 4, "showTotal": True}],
+        [{"k": "multchart", "col": 12}, {"k": "hundred", "start": 1, "end": 100, "multiples": 12}, {"k": "array", "rows": 3, "cols": 12}],
+    ],
+    "youdo": [
+        [{"k": "multchart", "col": 5}, {"k": "hundred", "end": 100, "multiples": 5}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 35}],
+        [{"k": "multchart", "col": 2}, {"k": "hundred", "end": 100, "multiples": 2}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 46}],
+        [{"k": "multchart", "col": 9}, {"k": "hundred", "start": 1, "end": 100, "multiples": 9}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 261}],
+        [{"k": "multchart", "col": 9}, {"k": "hundred", "start": 1, "end": 100, "multiples": 9}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 7425}],
+        [{"k": "multchart", "col": 12}, {"k": "hundred", "start": 1, "end": 100, "multiples": 12}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 448}],
+        [{"k": "multchart", "col": 6}, {"k": "hundred", "end": 100, "multiples": 6}],
+        [{"k": "multchart", "col": 5}, {"k": "hundred", "end": 100, "multiples": 5}, {"k": "array", "rows": 1, "cols": 10, "showTotal": True}],
+        [{"k": "multchart", "col": 9}, {"k": "hundred", "start": 1, "end": 100, "multiples": 9}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 315}],
+    ],
+    "exit": [
+        [{"k": "multchart", "col": 9}, {"k": "hundred", "start": 1, "end": 100, "multiples": 9}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 702}],
+        [{"k": "multchart", "col": 4}, {"k": "hundred", "start": 1, "end": 100, "multiples": 4, "shade": [14, 34]}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 72, "rows": 8}, {"k": "array", "rows": 9, "cols": 8}),
+        ({"k": "equalgroups", "groups": 3, "each": 7, "total": "?"}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 7, "total": "?", "answer": 21}),
+        ({"k": "pvchart", "cols": ["O", "t", "h"], "digits": "4.68"}, {"k": "numberline", "from": 4.6, "to": 4.7, "step": 0.01, "decimals": 2, "labels": [4.6, 4.65, 4.7], "marks": [4.68]}),
+        ({"k": "areatiles", "cols": 10, "rows": 5}, {"k": "grid", "cols": 10, "rows": 5}),
+    ],
+    "prereq": [
+        ({"k": "counters", "n": 96, "rows": 4}, {"k": "numberline", "from": 80, "to": 100, "step": 4, "jumps": [[80, 84, "+ 4"], [84, 88, "+ 4"], [88, 92, "+ 4"], [92, 96, "+ 4"]]}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 5462}, {"k": "numberline", "from": 5000, "to": 6000, "step": 100, "labels": "ends", "marks": [5462]}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 801}, {"k": "numberline", "open": True, "from": 8, "to": 8, "jumps": [[8, 8, "+0"]]}),
+    ],
+    "ido": [
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 2375}, {"k": "hundred", "end": 100, "multiples": 5}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 513}, {"k": "multchart", "col": 9}),
+        ({"k": "counters", "n": 84, "rows": 14}, {"k": "array", "rows": 6, "cols": 14}),
+    ],
+    "wedo": [
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 63}, {"k": "multchart", "col": 9}),
+        ({"k": "barmodel", "mode": "share", "total": 92, "groups": 4, "each": "?", "answer": 23}, {"k": "multchart", "col": 4}),
+        ({"k": "sharemat", "total": 4, "groups": 1, "mode": "share"}, {"k": "array", "rows": 1, "cols": 4, "showTotal": True}),
+        ({"k": "counters", "n": 36, "rows": 12}, {"k": "array", "rows": 3, "cols": 12}),
+    ],
+    "youdo": [
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 35}, {"k": "hundred", "end": 100, "multiples": 5}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 46}, {"k": "hundred", "end": 100, "multiples": 2}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 261}, {"k": "multchart", "col": 9}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 7425}, {"k": "multchart", "col": 9}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 448}, {"k": "multchart", "col": 12}),
+        ({"k": "multchart", "col": 6}, {"k": "hundred", "end": 100, "multiples": 6}),
+        ({"k": "sharemat", "total": 10, "groups": 1, "mode": "share"}, {"k": "hundred", "end": 100, "multiples": 5}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 315}, {"k": "multchart", "col": 9}),
+    ],
+    "exit": [
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 702}, {"k": "multchart", "col": 9}),
+        ({"k": "numberline", "from": 0, "to": 20, "step": 4, "marks": [14]}, {"k": "multchart", "col": 4}),
+    ],
+})

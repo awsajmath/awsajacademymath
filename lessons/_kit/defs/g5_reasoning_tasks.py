@@ -275,3 +275,83 @@ L["warm4_guides"] = [
 
 # the renderer reads each warm-up box guide from L["warm4"][i]["guide"]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# decimalgrid counters multchart pvchart numberline fractionlines (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 7, "hit": [9, 7]}, {"k": "array", "rows": 9, "cols": 7}, {"k": "areamodel", "a": 7, "b": 9, "split": [[7], [5, 4]]}],
+        [{"k": "shapes2d", "shapes": ["rhombus", "trapezoid", "kite"], "show": ["parallel"]}, {"k": "geoboard", "size": 6, "shapes": [[[2, 0], [4, 2], [2, 4], [0, 2]]], "show": ["sides", "angles"]}, {"k": "venn", "type": "carroll", "rules": ["4 right angles", "4 equal sides"], "items": ["square", "rectangle", "rhombus", "parallelogram", "trapezoid", "kite"]}],
+        [{"k": "column", "op": "-", "a": "3,452", "b": "1,267"}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 3452}, {"k": "base10", "a": 3452, "b": 1267, "op": "-"}],
+        [{"k": "fractionbar", "den": 8, "shaded": 7}, {"k": "fractionstrips", "dens": [1, 8], "shade": {"8": 7}}, {"k": "numberline", "from": 0, "to": 1, "den": 8, "labels": "ends", "marks": [{"at": "7/8", "show": "?", "answer": "7/8"}]}],
+    ],
+    "prereq": [
+        [{"k": "decimalgrid", "shaded": 50, "shaded2": 25}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.75"}, {"k": "numberline", "open": True, "from": 0.5, "to": 0.75, "jumps": [[0.5, 0.75, "+0.25"]]}],
+        [{"k": "counters", "n": 15, "rows": 2}, {"k": "sharemat", "total": 15, "mode": "fair", "pairs": True}],
+        [{"k": "multchart", "col": 4}, {"k": "numberline", "from": 0, "to": 32, "step": 4, "jumps": [[0, 4, "+ 4"], [4, 8, "+ 4"], [8, 12, "+ 4"], [12, 16, "+ 4"], [16, 20, "+ 4"], [20, 24, "+ 4"]]}, {"k": "hundred", "start": 1, "end": 100, "multiples": 4}],
+    ],
+    "ido": [
+        [{"k": "counters", "n": 8, "rows": 2}, {"k": "sharemat", "total": 8, "mode": "fair", "pairs": True}],
+        [{"k": "barbuilder", "story": "Tiny says: “Multiplying always makes a number bigger.” Circle True or False. Explain.", "target": {"mode": "share", "total": 6, "groups": 2, "each": "?", "answer": 3, "k": "barmodel"}}, {"k": "barmodel", "mode": "share", "total": 6, "groups": 2, "each": "?", "answer": 3}, {"k": "numberline", "from": 0, "to": 12}],
+        [{"k": "decimalgrid", "shaded": 50}, {"k": "pvchart", "digits": "0.50", "cols": ["O", "t", "h"]}, {"k": "thousandgrid", "shaded": 500}],
+    ],
+    "wedo": [
+        [{"k": "multchart", "col": 3}, {"k": "hundred", "multiples": 6}],
+        [{"k": "shapes2d", "shapes": ["rectangle", "square"]}, {"k": "grid", "cols": 8, "rows": 6}, {"k": "geoboard", "size": 9, "shapes": [[[0, 0], [8, 0], [0, 6]]], "show": ["area"]}],
+        [{"k": "pvchart", "cols": ["T", "O", "t"], "digits": "3.4"}, {"k": "numberline", "from": 3, "to": 4, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [3.4]}, {"k": "base10", "a": "3.4", "op": "show", "whole": "flat"}],
+        [{"k": "pvchart", "digits": "123", "cols": ["H", "T", "O"]}, {"k": "numberline", "from": 100, "to": 200, "step": 10, "labels": "ends", "marks": [123]}, {"k": "arrowcards", "n": "123"}],
+    ],
+    "youdo": [
+        [{"k": "multchart", "col": 2}, {"k": "hundred", "multiples": 2}],
+        [{"k": "numberline", "from": 0, "to": 1, "den": 12, "labels": "ends", "marks": [{"at": "9/12", "show": "?", "answer": "9/12"}]}, {"k": "fractionlines", "dens": [3, 4, 12]}, {"k": "fractionbar", "den": 12, "shaded": 9}],
+        [{"k": "multchart", "col": 6}, {"k": "numberline", "from": 0, "to": 36, "step": 6, "marks": [12, 18, 24, 32]}, {"k": "hundred", "start": 1, "end": 100, "multiples": 6}],
+        [{"k": "counters", "n": 12, "rows": 6}, {"k": "multchart", "col": 6, "hit": [2, 6]}, {"k": "array", "rows": 2, "cols": 6}],
+        [{"k": "decimalgrid", "shaded": 30}, {"k": "pvchart", "digits": "0.30", "cols": ["O", "t", "h"]}, {"k": "thousandgrid", "shaded": 300}],
+        [{"k": "decimalgrid", "shaded": 25}, {"k": "pvchart", "digits": "0.25", "cols": ["O", "t", "h"]}, {"k": "numberline", "from": 0, "to": 1, "den": 8, "labels": "ends", "marks": [{"at": "2/8", "show": "?", "answer": "2/8"}]}],
+        [{"k": "counters", "n": 96, "rows": 12}, {"k": "multchart", "col": 12, "hit": [8, 12]}, {"k": "array", "rows": 8, "cols": 12, "showTotal": True}],
+        [{"k": "fractionlines", "dens": [2, 3]}, {"k": "fractionstrips", "dens": [1, 2, 3]}],
+    ],
+    "exit": [
+        [{"k": "counters", "n": 9, "rows": 2}, {"k": "sharemat", "total": 9, "mode": "fair", "pairs": True}],
+        [{"k": "decimalgrid", "shaded": 60}, {"k": "pvchart", "digits": "0.60", "cols": ["O", "t", "h"]}, {"k": "thousandgrid", "shaded": 600}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 63, "rows": 7}, {"k": "array", "rows": 9, "cols": 7}),
+        ({"k": "shapes2d", "shapes": ["rhombus", "trapezoid", "kite"], "show": ["parallel"]}, {"k": "geoboard", "size": 6, "shapes": [[[2, 0], [4, 2], [2, 4], [0, 2]]], "show": ["sides", "angles"]}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 3452}, {"k": "numberline", "from": 1200, "to": 3500, "step": 100, "labels": [1267, 1300, 3300, 3452], "jumps": [[1267, 1300, "+ 33"], [1300, 3300, "+ 2,000"], [3300, 3452, "+ 152"]]}),
+        ({"k": "fractionstrips", "dens": [1, 8], "shade": {"8": 7}}, {"k": "fractionbar", "den": 8, "shaded": 7}),
+    ],
+    "prereq": [
+        ({"k": "decimalgrid", "shaded": 50, "shaded2": 25}, {"k": "column", "op": "+", "a": "0.5", "b": "0.25", "mode": "steps"}),
+        ({"k": "counters", "n": 15, "rows": 2}, {"k": "sharemat", "total": 15, "mode": "fair", "pairs": True}),
+        ({"k": "numberline", "from": 0, "to": 32, "step": 4, "jumps": [[0, 4, "+ 4"], [4, 8, "+ 4"], [8, 12, "+ 4"], [12, 16, "+ 4"], [16, 20, "+ 4"], [20, 24, "+ 4"]]}, {"k": "multchart", "col": 4}),
+    ],
+    "ido": [
+        ({"k": "counters", "n": 8, "rows": 2}, {"k": "counters", "n": 16, "rows": 2}),
+        ({"k": "numberline", "from": 0, "to": 12, "marks": [3, 6, 12]}, {"k": "barmodel", "mode": "share", "total": 6, "groups": 2, "each": "?", "answer": 3}),
+        ({"k": "decimalgrid", "shaded": 50}, {"k": "pvchart", "digits": "0.50", "cols": ["O", "t", "h"]}),
+    ],
+    "wedo": [
+        ({"k": "hundred", "multiples": 6}, {"k": "multchart", "col": 3}),
+        ({"k": "geoboard", "size": 9, "shapes": [[[0, 0], [8, 0], [0, 6]]], "show": ["area"]}, {"k": "shapes2d", "shapes": ["rectangle", "square"], "show": ["sides", "angles"]}),
+        ({"k": "pvchart", "cols": ["T", "O", "t"], "digits": "3.4"}, {"k": "numberline", "from": 3, "to": 4, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [3.4]}),
+        ({"k": "pvchart", "digits": "123", "cols": ["H", "T", "O"]}, {"k": "numcards", "from": 1, "to": 3}),
+    ],
+    "youdo": [
+        ({"k": "hundred", "multiples": 2}, {"k": "multchart", "col": 2}),
+        ({"k": "fractionstrips", "dens": [1, 3, 4, 12], "line": "3/4"}, {"k": "fractionbar", "den": 12, "shaded": 9}),
+        ({"k": "multchart", "col": 6}, {"k": "numberline", "from": 0, "to": 36, "step": 6, "marks": [12, 18, 24, 32]}),
+        ({"k": "counters", "n": 12, "rows": 6}, {"k": "array", "rows": 2, "cols": 6}),
+        ({"k": "decimalgrid", "shaded": 30}, {"k": "pvchart", "digits": "0.30", "cols": ["O", "t", "h"]}),
+        ({"k": "decimalgrid", "shaded": 25}, {"k": "fractionbar", "den": 8, "shaded": 2}),
+        ({"k": "counters", "n": 96, "rows": 12}, {"k": "datatable", "cols": ["Pair", "Sum", "Product"], "data": [["10 and 10", 20, 100], ["9 and 11", 20, 99], ["8 and 12", 20, "?"]], "answers": [96]}),
+        ({"k": "fractionlines", "dens": [2, 3], "marks": ["1/2", "2/3"]}, {"k": "fractionlines", "dens": [2, 3]}),
+    ],
+    "exit": [
+        ({"k": "counters", "n": 9, "rows": 2}, {"k": "sharemat", "total": 9, "mode": "fair", "pairs": True}),
+        ({"k": "pvchart", "digits": "0.60", "cols": ["O", "t", "h"]}, {"k": "decimalgrid", "shaded": 60}),
+    ],
+})

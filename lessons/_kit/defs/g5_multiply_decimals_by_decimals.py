@@ -407,3 +407,73 @@ L["warm4_guides"] = [
                      "“Area is how many squares cover the shape.”", [{"k": "grid", "cols": 8, "rows": 6}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# decimalgrid areamodel array pvchart column (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 7, "hit": [6, 7]}, {"k": "array", "rows": 6, "cols": 7, "showTotal": True}, {"k": "areamodel", "a": 6, "b": 7, "split": [[6], [5, 2]]}],
+        [{"k": "decimalgrid", "shaded": 80}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.80"}, {"k": "thousandgrid", "shaded": 800}],
+        [{"k": "column", "op": "×", "a": "2,345", "b": 6}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 2345}, {"k": "base10", "a": 2345, "op": "show"}],
+        [{"k": "array", "rows": 6, "cols": 8, "showTotal": True}, {"k": "grid", "cols": 8, "rows": 6}, {"k": "multchart", "col": 8, "hit": [6, 8]}],
+    ],
+    "prereq": [
+        [{"k": "array", "rows": 3, "cols": 4, "showTotal": True}, {"k": "pvchart", "digits": "3", "cols": ["O"]}, {"k": "column", "op": "x", "a": "3", "b": "4", "mode": "steps"}],
+        [{"k": "decimalgrid", "shaded": 12}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.12"}, {"k": "thousandgrid", "shaded": 120}],
+        [{"k": "pvchart", "cols": ["O", "t"], "digits": "1.2"}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 0.3, "total": "?", "answer": 1.2}, {"k": "numberline", "from": 0, "to": 2, "step": 0.1, "decimals": 1, "labels": [0, 1, 2], "jumps": [[0, 0.3, "0.3"], [0.3, 0.6, "0.3"], [0.6, 0.9, "0.3"], [0.9, 1.2, "0.3"]]}],
+    ],
+    "ido": [
+        [{"k": "decimalgrid", "shaded": 30, "shaded2": 40}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}, {"k": "pvchart", "digits": "0.30", "cols": ["O", "t", "h"]}],
+        [{"k": "decimalgrid", "grid": 100, "shaded": 36}, {"k": "areamodel", "a": 12, "b": 3, "split": "place"}, {"k": "array", "rows": 3, "cols": 12, "showTotal": True}],
+    ],
+    "wedo": [
+        [{"k": "decimalgrid", "grid": 100, "shaded": 48}, {"k": "areamodel", "a": 24, "b": 2, "split": "place"}, {"k": "array", "rows": 2, "cols": 24, "showTotal": True}],
+        [{"k": "barbuilder", "story": "Dates cost QR 1.20 for 1 kg. Max buys 2.5 kg. How much does Max pay?", "target": {"mode": "partwhole", "whole": "?", "parts": [1.2, 1.2, 0.6], "unit": "QR", "answer": 3, "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [1.2, 1.2, 0.6], "unit": "QR", "answer": 3}, {"k": "areamodel", "a": 12, "b": 25, "split": "place"}],
+    ],
+    "youdo": [
+        [{"k": "decimalgrid", "shaded": 30, "shaded2": 30}, {"k": "pvchart", "digits": "0.30", "cols": ["O", "t", "h"]}, {"k": "thousandgrid", "shaded": 300, "shaded2": 300}],
+        [{"k": "decimalgrid", "shaded": 20, "shaded2": 30}, {"k": "array", "rows": 2, "cols": 3, "showTotal": True}, {"k": "pvchart", "digits": "0.20", "cols": ["O", "t", "h"]}],
+        [{"k": "decimalgrid", "grid": 100, "shaded": 26}, {"k": "areamodel", "a": 13, "b": 2, "split": "place"}, {"k": "array", "rows": 2, "cols": 13, "showTotal": True}],
+        [{"k": "areamodel", "a": 35, "b": 4, "split": "place"}, {"k": "array", "rows": 4, "cols": 35, "showTotal": True}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "1.40"}],
+        [{"k": "decimalgrid", "shaded": 30, "shaded2": 20}, {"k": "pvchart", "digits": "0.30", "cols": ["O", "t", "h"]}, {"k": "thousandgrid", "shaded": 300, "shaded2": 200}],
+        [{"k": "barbuilder", "story": "Ribbon costs QR 2.40 for 1 m. Ella buys 1.5 m. She pays with QR 5. How much change does she get?", "target": {"mode": "partwhole", "whole": 5, "parts": [3.6, "?"], "unit": "QR", "answer": 1.4, "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": 5, "parts": [3.6, "?"], "unit": "QR", "answer": 1.4}, {"k": "areamodel", "a": 24, "b": 15, "split": "place"}],
+    ],
+    "exit": [
+        [{"k": "decimalgrid", "shaded": 60, "shaded2": 30}, {"k": "areamodel", "a": 3, "b": 6, "split": [[3], [5, 1]]}, {"k": "array", "rows": 3, "cols": 6, "showTotal": True}],
+        [{"k": "decimalgrid", "grid": 100, "shaded": 28}, {"k": "areamodel", "a": 14, "b": 2, "split": "place"}, {"k": "array", "rows": 2, "cols": 14, "showTotal": True}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 42, "rows": 7}, {"k": "array", "rows": 6, "cols": 7, "showTotal": True}),
+        ({"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.80"}, {"k": "decimalgrid", "shaded": 80}),
+        ({"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": 14070}, {"k": "areamodel", "a": 2345, "b": 6, "split": "place"}),
+        ({"k": "areatiles", "cols": 8, "rows": 6}, {"k": "grid", "cols": 8, "rows": 6}),
+    ],
+    "prereq": [
+        ({"k": "counters", "n": 12, "rows": 4}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}),
+        ({"k": "base10", "a": "0.12", "op": "show", "whole": "flat"}, {"k": "decimalgrid", "shaded": 12}),
+        ({"k": "barmodel", "mode": "equal", "groups": 4, "each": 0.3, "total": "?", "answer": 1.2}, {"k": "numberline", "from": 0, "to": 2, "step": 0.1, "decimals": 1, "labels": [0, 1, 2], "jumps": [[0, 0.3, "0.3"], [0.3, 0.6, "0.3"], [0.6, 0.9, "0.3"], [0.9, 1.2, "0.3"]]}),
+    ],
+    "ido": [
+        ({"k": "counters", "n": 12, "rows": 4}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}),
+        ({"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.36"}, {"k": "areamodel", "a": 12, "b": 3, "split": "place"}),
+    ],
+    "wedo": [
+        ({"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.48"}, {"k": "areamodel", "a": 24, "b": 2, "split": "place"}),
+        ({"k": "coins", "bills": [1, 1], "coins": [50, 50], "price": "QR 3.00"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [1.2, 1.2, 0.6], "unit": "QR", "answer": 3}),
+    ],
+    "youdo": [
+        ({"k": "decimalgrid", "shaded": 30, "shaded2": 30}, {"k": "pvchart", "digits": "0.30", "cols": ["O", "t", "h"]}),
+        ({"k": "counters", "n": 6, "rows": 3}, {"k": "array", "rows": 2, "cols": 3, "showTotal": True}),
+        ({"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.26"}, {"k": "areamodel", "a": 13, "b": 2, "split": "place"}),
+        ({"k": "pvchart", "cols": ["O", "t", "h"], "digits": "1.40"}, {"k": "areamodel", "a": 35, "b": 4, "split": "place"}),
+        ({"k": "decimalgrid", "shaded": 30, "shaded2": 20}, {"k": "pvchart", "digits": "0.30", "cols": ["O", "t", "h"]}),
+        ({"k": "coins", "bills": [5], "price": "QR 3.60"}, {"k": "barmodel", "mode": "partwhole", "whole": 5, "parts": [3.6, "?"], "unit": "QR", "answer": 1.4}),
+    ],
+    "exit": [
+        ({"k": "counters", "n": 18, "rows": 6}, {"k": "decimalgrid", "shaded": 60, "shaded2": 30}),
+        ({"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.28"}, {"k": "areamodel", "a": 14, "b": 2, "split": "place"}),
+    ],
+})
