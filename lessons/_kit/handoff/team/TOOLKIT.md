@@ -151,4 +151,4 @@ Every set-up shape the lessons use (scanned from `lessons/_kit/defs`: 854 geoboa
 
 Not done: paperfold `cut` (cut on the folds into loose pieces) and diagonal folds (in the catalog's planned keys, no lesson uses them); geoboard "parallel sides" marks; matchline "Show answer" only reveals the header values and the sentence (it does not draw the lines). `TOOLS_SPEC.md` is not updated.
 
-`tools_planned_c_test.js`: see the results in the branch's last commit message.
+`tools_planned_c_test.js` (28 Nov 2026): 1,728 passed / 0 failed (A 9 real lessons per tool at 1920 light, 1366 dark, 1160 light; K 70 set-ups; B every tool at 1920 light and 1366 dark; C beta off, tips, mount, 1160 light and dark; P the A+ layout at 1920 light and 1366 dark). Re-run: `tools_w0` 1,308 / 0, `tools_w1a` 2,428 / 0, `tools_w1b` 1,334 / 0, `tools_w2` (ONLY=A) 681 / 0, `besttools_test` 266 / 0, `pl1_player_test` all pass, `aplus_test --quick` 4,598 / 0. Screenshots: `qa/planned_c/`.
