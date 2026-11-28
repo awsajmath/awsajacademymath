@@ -1,0 +1,1584 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "G4.G.1",
+ "name": "Shape",
+ "grade": "G4",
+ "strand": "Geometry",
+ "slug": "g4-shape",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W23",
+   "lessons": [
+    {
+     "id": "G4_Points_lines_line_segments_and_rays",
+     "title": "Points, lines, line segments and rays",
+     "week": "W21",
+     "codes": [
+      "4.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Understand_and_use_degrees",
+     "title": "Understand and use degrees",
+     "week": "W21",
+     "codes": [
+      "4.MD.C.5",
+      "4.MD.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Measure_angles_up_to_180",
+     "title": "Measure angles up to 180°",
+     "week": "W22",
+     "codes": [
+      "4.MD.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Classify_angles",
+     "title": "Classify angles",
+     "week": "W22",
+     "codes": [
+      "4.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Draw_lines_and_angles_accurately",
+     "title": "Draw lines and angles accurately",
+     "week": "W22",
+     "codes": [
+      "4.G.A.1",
+      "4.MD.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_3D_shapes",
+     "title": "3D shapes",
+     "week": "W23",
+     "codes": [
+      "1.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Regular_and_irregular_polygons",
+     "title": "Regular and irregular polygons",
+     "week": "W23",
+     "codes": [
+      "4.G.A.2",
+      "5.G.B.3"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 10,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Standard pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Points_lines_line_segments_and_rays as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Standard pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Understand_and_use_degrees as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Standard pre 6",
+      "rule": "ccss",
+      "msg": "1.G.A.1 is below G4 (the lesson has no G4 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Standard pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Standard pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Regular_and_irregular_polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Standard post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Points_lines_line_segments_and_rays as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Standard post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G4_Understand_and_use_degrees as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Standard post 6",
+      "rule": "ccss",
+      "msg": "1.G.A.1 is below G4 (the lesson has no G4 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Standard post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Standard post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G4_Regular_and_irregular_polygons as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g4-shape/standard-pre.pdf",
+     "key": "g4-shape/standard-pre-key.pdf",
+     "pages": 2,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "G4_G_1-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "4.G.A.1"
+       ],
+       "prompt": "Circle the ray.",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C"
+       ],
+       "answer": "C",
+       "answer_full": "C",
+       "accept": [
+        "C",
+        "c"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Circle the ray.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Points_lines_line_segments_and_rays",
+        "title": "Points, lines, line segments and rays",
+        "url": "/lessons/g4-points-lines-line-segments-and-rays/",
+        "week": "W21",
+        "problem": "Exit ticket 1",
+        "helper": "lettered"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_1-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "4.MD.C.5",
+        "4.MD.C.6"
+       ],
+       "prompt": "The minute hand turns from 12 to 9. How many degrees does it turn?",
+       "kind": "text",
+       "choices": [],
+       "answer": "270°",
+       "answer_full": "270°",
+       "accept": [
+        "270°"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"The minute hand turns from 12 to 9. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Understand_and_use_degrees",
+        "title": "Understand and use degrees",
+        "url": "/lessons/g4-understand-and-use-degrees/",
+        "week": "W21",
+        "problem": "You Do 2",
+        "helper": "clock_turn"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_1-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "4.MD.C.6"
+       ],
+       "prompt": "Measure the angle.",
+       "kind": "text",
+       "choices": [],
+       "answer": "75°",
+       "answer_full": "75°",
+       "accept": [
+        "75°"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Measure_angles_up_to_180",
+        "title": "Measure angles up to 180°",
+        "url": "/lessons/g4-measure-angles-up-to-180/",
+        "week": "W22",
+        "problem": "Exit ticket 1",
+        "helper": "P"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "55": "75"
+       }
+      },
+      {
+       "id": "G4_G_1-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "4.G.A.1"
+       ],
+       "prompt": "Circle the name of each angle.",
+       "kind": "text",
+       "choices": [],
+       "answer": "45° acute, 140° obtuse, 200° reflex",
+       "answer_full": "45° acute, 140° obtuse, 200° reflex",
+       "accept": [
+        "45° acute, 140° obtuse, 200° reflex"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Circle the name of each angle.\" Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "source_lesson": {
+        "id": "G4_Classify_angles",
+        "title": "Classify angles",
+        "url": "/lessons/g4-classify-angles/",
+        "week": "W22",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "120": "140",
+        "300": "200"
+       }
+      },
+      {
+       "id": "G4_G_1-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "4.G.A.1",
+        "4.MD.C.6"
+       ],
+       "prompt": "Draw a 30° angle. The vertex is the red dot.",
+       "kind": "text",
+       "choices": [],
+       "answer": "An acute angle of 30°",
+       "answer_full": "An acute angle of 30°",
+       "accept": [
+        "An acute angle of 30°",
+        "an acute angle of 30°"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Draw a 30° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Draw_lines_and_angles_accurately",
+        "title": "Draw lines and angles accurately",
+        "url": "/lessons/g4-draw-lines-and-angles-accurately/",
+        "week": "W22",
+        "problem": "You Do 1",
+        "helper": "SL"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "60": "30"
+       }
+      },
+      {
+       "id": "G4_G_1-standard-pre-6",
+       "n": 6,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Name the shape.",
+       "kind": "text",
+       "choices": [],
+       "answer": "cuboid",
+       "answer_full": "cuboid",
+       "accept": [
+        "cuboid"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Name the shape.\" Point to the picture. Read the answer line: \"It is a blank\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_3D_shapes",
+        "title": "3D shapes",
+        "url": "/lessons/g4-3d-shapes/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "solid"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_1-standard-pre-7",
+       "n": 7,
+       "ccss": [
+        "4.G.A.2"
+       ],
+       "prompt": "Circle regular or irregular for this hexagon.",
+       "kind": "text",
+       "choices": [],
+       "answer": "regular",
+       "answer_full": "regular",
+       "accept": [
+        "regular"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Circle regular or irregular for this hexagon.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Regular_and_irregular_polygons",
+        "title": "Regular and irregular polygons",
+        "url": "/lessons/g4-regular-and-irregular-polygons/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "regpoly"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g4-shape/standard-post.pdf",
+     "key": "g4-shape/standard-post-key.pdf",
+     "pages": 2,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "G4_G_1-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "4.G.A.1"
+       ],
+       "prompt": "Draw a line segment from R to S.",
+       "kind": "text",
+       "choices": [],
+       "answer": "A straight segment from R to S, no arrows",
+       "answer_full": "A straight segment from R to S, no arrows",
+       "accept": [
+        "A straight segment from R to S, no arrows",
+        "a straight segment from r to s, no arrows"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Draw a line segment from R to S.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Points_lines_line_segments_and_rays",
+        "title": "Points, lines, line segments and rays",
+        "url": "/lessons/g4-points-lines-line-segments-and-rays/",
+        "week": "W21",
+        "problem": "Exit ticket 2",
+        "helper": "dotpaper"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_1-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "4.MD.C.5",
+        "4.MD.C.6"
+       ],
+       "prompt": "The minute hand turns from 12 to 6. How many degrees does it turn?",
+       "kind": "text",
+       "choices": [],
+       "answer": "180°",
+       "answer_full": "180°",
+       "accept": [
+        "180°"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"The minute hand turns from 12 to 6. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Understand_and_use_degrees",
+        "title": "Understand and use degrees",
+        "url": "/lessons/g4-understand-and-use-degrees/",
+        "week": "W21",
+        "problem": "You Do 5",
+        "helper": "clock_turn"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_1-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "4.MD.C.6"
+       ],
+       "prompt": "Measure the angle.",
+       "kind": "text",
+       "choices": [],
+       "answer": "45°",
+       "answer_full": "45°",
+       "accept": [
+        "45°"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Measure_angles_up_to_180",
+        "title": "Measure angles up to 180°",
+        "url": "/lessons/g4-measure-angles-up-to-180/",
+        "week": "W22",
+        "problem": "Exit ticket 1",
+        "helper": "P"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "55": "45"
+       }
+      },
+      {
+       "id": "G4_G_1-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "4.G.A.1"
+       ],
+       "prompt": "Circle the name of each angle.",
+       "kind": "text",
+       "choices": [],
+       "answer": "45° acute, 320° obtuse, 500° reflex",
+       "answer_full": "45° acute, 320° obtuse, 500° reflex",
+       "accept": [
+        "45° acute, 320° obtuse, 500° reflex"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Circle the name of each angle.\" Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "source_lesson": {
+        "id": "G4_Classify_angles",
+        "title": "Classify angles",
+        "url": "/lessons/g4-classify-angles/",
+        "week": "W22",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "120": "320",
+        "300": "500"
+       }
+      },
+      {
+       "id": "G4_G_1-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "4.G.A.1",
+        "4.MD.C.6"
+       ],
+       "prompt": "Draw a 40° angle. The vertex is the red dot.",
+       "kind": "text",
+       "choices": [],
+       "answer": "An acute angle of 40°",
+       "answer_full": "An acute angle of 40°",
+       "accept": [
+        "An acute angle of 40°",
+        "an acute angle of 40°"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Draw a 40° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Draw_lines_and_angles_accurately",
+        "title": "Draw lines and angles accurately",
+        "url": "/lessons/g4-draw-lines-and-angles-accurately/",
+        "week": "W22",
+        "problem": "You Do 1",
+        "helper": "SL"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "60": "40"
+       }
+      },
+      {
+       "id": "G4_G_1-standard-post-6",
+       "n": 6,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Count the faces, edges and vertices of the triangular-based pyramid.",
+       "kind": "text",
+       "choices": [],
+       "answer": "4, 6, 4",
+       "answer_full": "4, 6, 4",
+       "accept": [
+        "4, 6, 4"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Count the faces, edges and vertices of the triangular-based pyramid.\" Point to the picture. Read the answer line: \"faces blank edges blank vertices blank\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_3D_shapes",
+        "title": "3D shapes",
+        "url": "/lessons/g4-3d-shapes/",
+        "week": "W23",
+        "problem": "You Do 2",
+        "helper": "solid"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_1-standard-post-7",
+       "n": 7,
+       "ccss": [
+        "4.G.A.2"
+       ],
+       "prompt": "A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter.",
+       "kind": "text",
+       "choices": [],
+       "answer": "8 sides; 32 cm",
+       "answer_full": "8 sides; 32 cm",
+       "accept": [
+        "8 sides; 32 cm",
+        "8 sides, 32 cm"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter.\" Point to the picture. Read the answer line: \"blank sides blank cm\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Regular_and_irregular_polygons",
+        "title": "Regular and irregular polygons",
+        "url": "/lessons/g4-regular-and-irregular-polygons/",
+        "week": "W23",
+        "problem": "You Do 6",
+        "helper": "regpoly"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W23",
+   "lessons": [
+    {
+     "id": "G4_Points_lines_line_segments_and_rays",
+     "title": "Points, lines, line segments and rays",
+     "week": "W21",
+     "codes": [
+      "4.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Understand_and_use_degrees",
+     "title": "Understand and use degrees",
+     "week": "W22",
+     "codes": [
+      "4.MD.C.5",
+      "4.MD.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Measure_angles_up_to_180",
+     "title": "Measure angles up to 180°",
+     "week": "W22",
+     "codes": [
+      "4.MD.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Classify_angles",
+     "title": "Classify angles",
+     "week": "W22",
+     "codes": [
+      "4.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Draw_lines_and_angles_accurately",
+     "title": "Draw lines and angles accurately",
+     "week": "W22",
+     "codes": [
+      "4.G.A.1",
+      "4.MD.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Regular_and_irregular_polygons",
+     "title": "Regular and irregular polygons",
+     "week": "W23",
+     "codes": [
+      "4.G.A.2",
+      "5.G.B.3"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 6,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Priority pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Points_lines_line_segments_and_rays as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Priority pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Understand_and_use_degrees as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Priority pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Regular_and_irregular_polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Priority post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Points_lines_line_segments_and_rays as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G4_Understand_and_use_degrees as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Priority post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G4_Regular_and_irregular_polygons as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g4-shape/priority-pre.pdf",
+     "key": "g4-shape/priority-pre-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G4_G_1-priority-pre-1",
+       "n": 1,
+       "ccss": [
+        "4.G.A.1"
+       ],
+       "prompt": "Circle the ray.",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C"
+       ],
+       "answer": "C",
+       "answer_full": "C",
+       "accept": [
+        "C",
+        "c"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Circle the ray.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Points_lines_line_segments_and_rays",
+        "title": "Points, lines, line segments and rays",
+        "url": "/lessons/g4-points-lines-line-segments-and-rays/",
+        "week": "W21",
+        "problem": "Exit ticket 1",
+        "helper": "lettered"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_1-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "4.MD.C.5",
+        "4.MD.C.6"
+       ],
+       "prompt": "The minute hand turns from 12 to 9. How many degrees does it turn?",
+       "kind": "text",
+       "choices": [],
+       "answer": "270°",
+       "answer_full": "270°",
+       "accept": [
+        "270°"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"The minute hand turns from 12 to 9. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Understand_and_use_degrees",
+        "title": "Understand and use degrees",
+        "url": "/lessons/g4-understand-and-use-degrees/",
+        "week": "W22",
+        "problem": "You Do 2",
+        "helper": "clock_turn"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_1-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "4.MD.C.6"
+       ],
+       "prompt": "Measure the angle.",
+       "kind": "text",
+       "choices": [],
+       "answer": "75°",
+       "answer_full": "75°",
+       "accept": [
+        "75°"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Measure_angles_up_to_180",
+        "title": "Measure angles up to 180°",
+        "url": "/lessons/g4-measure-angles-up-to-180/",
+        "week": "W22",
+        "problem": "Exit ticket 1",
+        "helper": "P"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "55": "75"
+       }
+      },
+      {
+       "id": "G4_G_1-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "4.G.A.1"
+       ],
+       "prompt": "Circle the name of each angle.",
+       "kind": "text",
+       "choices": [],
+       "answer": "45° acute, 140° obtuse, 200° reflex",
+       "answer_full": "45° acute, 140° obtuse, 200° reflex",
+       "accept": [
+        "45° acute, 140° obtuse, 200° reflex"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Circle the name of each angle.\" Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "source_lesson": {
+        "id": "G4_Classify_angles",
+        "title": "Classify angles",
+        "url": "/lessons/g4-classify-angles/",
+        "week": "W22",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "120": "140",
+        "300": "200"
+       }
+      },
+      {
+       "id": "G4_G_1-priority-pre-5",
+       "n": 5,
+       "ccss": [
+        "4.G.A.1",
+        "4.MD.C.6"
+       ],
+       "prompt": "Draw a 30° angle. The vertex is the red dot.",
+       "kind": "text",
+       "choices": [],
+       "answer": "An acute angle of 30°",
+       "answer_full": "An acute angle of 30°",
+       "accept": [
+        "An acute angle of 30°",
+        "an acute angle of 30°"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Draw a 30° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Draw_lines_and_angles_accurately",
+        "title": "Draw lines and angles accurately",
+        "url": "/lessons/g4-draw-lines-and-angles-accurately/",
+        "week": "W22",
+        "problem": "You Do 1",
+        "helper": "SL"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "60": "30"
+       }
+      },
+      {
+       "id": "G4_G_1-priority-pre-6",
+       "n": 6,
+       "ccss": [
+        "4.G.A.2"
+       ],
+       "prompt": "Circle regular or irregular for this hexagon.",
+       "kind": "text",
+       "choices": [],
+       "answer": "regular",
+       "answer_full": "regular",
+       "accept": [
+        "regular"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Circle regular or irregular for this hexagon.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Regular_and_irregular_polygons",
+        "title": "Regular and irregular polygons",
+        "url": "/lessons/g4-regular-and-irregular-polygons/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "regpoly"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g4-shape/priority-post.pdf",
+     "key": "g4-shape/priority-post-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G4_G_1-priority-post-1",
+       "n": 1,
+       "ccss": [
+        "4.G.A.1"
+       ],
+       "prompt": "Draw a line segment from R to S.",
+       "kind": "text",
+       "choices": [],
+       "answer": "A straight segment from R to S, no arrows",
+       "answer_full": "A straight segment from R to S, no arrows",
+       "accept": [
+        "A straight segment from R to S, no arrows",
+        "a straight segment from r to s, no arrows"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Draw a line segment from R to S.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Points_lines_line_segments_and_rays",
+        "title": "Points, lines, line segments and rays",
+        "url": "/lessons/g4-points-lines-line-segments-and-rays/",
+        "week": "W21",
+        "problem": "Exit ticket 2",
+        "helper": "dotpaper"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_1-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "4.MD.C.5",
+        "4.MD.C.6"
+       ],
+       "prompt": "The minute hand turns from 12 to 6. How many degrees does it turn?",
+       "kind": "text",
+       "choices": [],
+       "answer": "180°",
+       "answer_full": "180°",
+       "accept": [
+        "180°"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"The minute hand turns from 12 to 6. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Understand_and_use_degrees",
+        "title": "Understand and use degrees",
+        "url": "/lessons/g4-understand-and-use-degrees/",
+        "week": "W22",
+        "problem": "You Do 5",
+        "helper": "clock_turn"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_1-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "4.MD.C.6"
+       ],
+       "prompt": "Measure the angle.",
+       "kind": "text",
+       "choices": [],
+       "answer": "45°",
+       "answer_full": "45°",
+       "accept": [
+        "45°"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Measure_angles_up_to_180",
+        "title": "Measure angles up to 180°",
+        "url": "/lessons/g4-measure-angles-up-to-180/",
+        "week": "W22",
+        "problem": "Exit ticket 1",
+        "helper": "P"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "55": "45"
+       }
+      },
+      {
+       "id": "G4_G_1-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "4.G.A.1"
+       ],
+       "prompt": "Circle the name of each angle.",
+       "kind": "text",
+       "choices": [],
+       "answer": "45° acute, 320° obtuse, 500° reflex",
+       "answer_full": "45° acute, 320° obtuse, 500° reflex",
+       "accept": [
+        "45° acute, 320° obtuse, 500° reflex"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Circle the name of each angle.\" Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "source_lesson": {
+        "id": "G4_Classify_angles",
+        "title": "Classify angles",
+        "url": "/lessons/g4-classify-angles/",
+        "week": "W22",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "120": "320",
+        "300": "500"
+       }
+      },
+      {
+       "id": "G4_G_1-priority-post-5",
+       "n": 5,
+       "ccss": [
+        "4.G.A.1",
+        "4.MD.C.6"
+       ],
+       "prompt": "Draw a 40° angle. The vertex is the red dot.",
+       "kind": "text",
+       "choices": [],
+       "answer": "An acute angle of 40°",
+       "answer_full": "An acute angle of 40°",
+       "accept": [
+        "An acute angle of 40°",
+        "an acute angle of 40°"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Draw a 40° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Draw_lines_and_angles_accurately",
+        "title": "Draw lines and angles accurately",
+        "url": "/lessons/g4-draw-lines-and-angles-accurately/",
+        "week": "W22",
+        "problem": "You Do 1",
+        "helper": "SL"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "60": "40"
+       }
+      },
+      {
+       "id": "G4_G_1-priority-post-6",
+       "n": 6,
+       "ccss": [
+        "4.G.A.2"
+       ],
+       "prompt": "A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter.",
+       "kind": "text",
+       "choices": [],
+       "answer": "8 sides; 32 cm",
+       "answer_full": "8 sides; 32 cm",
+       "accept": [
+        "8 sides; 32 cm",
+        "8 sides, 32 cm"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter.\" Point to the picture. Read the answer line: \"blank sides blank cm\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Regular_and_irregular_polygons",
+        "title": "Regular and irregular polygons",
+        "url": "/lessons/g4-regular-and-irregular-polygons/",
+        "week": "W23",
+        "problem": "You Do 6",
+        "helper": "regpoly"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W23",
+   "lessons": [
+    {
+     "id": "G4_Points_lines_line_segments_and_rays",
+     "title": "Points, lines, line segments and rays",
+     "week": "W21",
+     "codes": [
+      "4.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Understand_and_use_degrees",
+     "title": "Understand and use degrees",
+     "week": "W22",
+     "codes": [
+      "4.MD.C.5",
+      "4.MD.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Measure_angles_up_to_180",
+     "title": "Measure angles up to 180°",
+     "week": "W22",
+     "codes": [
+      "4.MD.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Classify_angles",
+     "title": "Classify angles",
+     "week": "W22",
+     "codes": [
+      "4.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Draw_lines_and_angles_accurately",
+     "title": "Draw lines and angles accurately",
+     "week": "W22",
+     "codes": [
+      "4.G.A.1",
+      "4.MD.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Regular_and_irregular_polygons",
+     "title": "Regular and irregular polygons",
+     "week": "W23",
+     "codes": [
+      "4.G.A.2",
+      "5.G.B.3"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 6,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Essential pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Points_lines_line_segments_and_rays as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Understand_and_use_degrees as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Essential pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Regular_and_irregular_polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Essential post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Points_lines_line_segments_and_rays as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G4_Understand_and_use_degrees as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Essential post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G4_Regular_and_irregular_polygons as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g4-shape/essential-pre.pdf",
+     "key": "g4-shape/essential-pre-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G4_G_1-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "4.G.A.1"
+       ],
+       "prompt": "Circle the ray.",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C"
+       ],
+       "answer": "C",
+       "answer_full": "C",
+       "accept": [
+        "C",
+        "c"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Circle the ray.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Points_lines_line_segments_and_rays",
+        "title": "Points, lines, line segments and rays",
+        "url": "/lessons/g4-points-lines-line-segments-and-rays/",
+        "week": "W21",
+        "problem": "Exit ticket 1",
+        "helper": "lettered"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_1-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "4.MD.C.5",
+        "4.MD.C.6"
+       ],
+       "prompt": "The minute hand turns from 12 to 9. How many degrees does it turn?",
+       "kind": "text",
+       "choices": [],
+       "answer": "270°",
+       "answer_full": "270°",
+       "accept": [
+        "270°"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"The minute hand turns from 12 to 9. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Understand_and_use_degrees",
+        "title": "Understand and use degrees",
+        "url": "/lessons/g4-understand-and-use-degrees/",
+        "week": "W22",
+        "problem": "You Do 2",
+        "helper": "clock_turn"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_1-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "4.MD.C.6"
+       ],
+       "prompt": "Measure the angle.",
+       "kind": "text",
+       "choices": [],
+       "answer": "75°",
+       "answer_full": "75°",
+       "accept": [
+        "75°"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Measure_angles_up_to_180",
+        "title": "Measure angles up to 180°",
+        "url": "/lessons/g4-measure-angles-up-to-180/",
+        "week": "W22",
+        "problem": "Exit ticket 1",
+        "helper": "P"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "55": "75"
+       }
+      },
+      {
+       "id": "G4_G_1-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "4.G.A.1"
+       ],
+       "prompt": "Circle the name of each angle.",
+       "kind": "text",
+       "choices": [],
+       "answer": "45° acute, 140° obtuse, 200° reflex",
+       "answer_full": "45° acute, 140° obtuse, 200° reflex",
+       "accept": [
+        "45° acute, 140° obtuse, 200° reflex"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Circle the name of each angle.\" Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "source_lesson": {
+        "id": "G4_Classify_angles",
+        "title": "Classify angles",
+        "url": "/lessons/g4-classify-angles/",
+        "week": "W22",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "120": "140",
+        "300": "200"
+       }
+      },
+      {
+       "id": "G4_G_1-essential-pre-5",
+       "n": 5,
+       "ccss": [
+        "4.G.A.1",
+        "4.MD.C.6"
+       ],
+       "prompt": "Draw a 30° angle. The vertex is the red dot.",
+       "kind": "text",
+       "choices": [],
+       "answer": "An acute angle of 30°",
+       "answer_full": "An acute angle of 30°",
+       "accept": [
+        "An acute angle of 30°",
+        "an acute angle of 30°"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Draw a 30° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Draw_lines_and_angles_accurately",
+        "title": "Draw lines and angles accurately",
+        "url": "/lessons/g4-draw-lines-and-angles-accurately/",
+        "week": "W22",
+        "problem": "You Do 1",
+        "helper": "SL"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "60": "30"
+       }
+      },
+      {
+       "id": "G4_G_1-essential-pre-6",
+       "n": 6,
+       "ccss": [
+        "4.G.A.2"
+       ],
+       "prompt": "Circle regular or irregular for this hexagon.",
+       "kind": "text",
+       "choices": [],
+       "answer": "regular",
+       "answer_full": "regular",
+       "accept": [
+        "regular"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Circle regular or irregular for this hexagon.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Regular_and_irregular_polygons",
+        "title": "Regular and irregular polygons",
+        "url": "/lessons/g4-regular-and-irregular-polygons/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "regpoly"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g4-shape/essential-post.pdf",
+     "key": "g4-shape/essential-post-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G4_G_1-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "4.G.A.1"
+       ],
+       "prompt": "Draw a line segment from R to S.",
+       "kind": "text",
+       "choices": [],
+       "answer": "A straight segment from R to S, no arrows",
+       "answer_full": "A straight segment from R to S, no arrows",
+       "accept": [
+        "A straight segment from R to S, no arrows",
+        "a straight segment from r to s, no arrows"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Draw a line segment from R to S.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Points_lines_line_segments_and_rays",
+        "title": "Points, lines, line segments and rays",
+        "url": "/lessons/g4-points-lines-line-segments-and-rays/",
+        "week": "W21",
+        "problem": "Exit ticket 2",
+        "helper": "dotpaper"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_1-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "4.MD.C.5",
+        "4.MD.C.6"
+       ],
+       "prompt": "The minute hand turns from 12 to 6. How many degrees does it turn?",
+       "kind": "text",
+       "choices": [],
+       "answer": "180°",
+       "answer_full": "180°",
+       "accept": [
+        "180°"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"The minute hand turns from 12 to 6. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Understand_and_use_degrees",
+        "title": "Understand and use degrees",
+        "url": "/lessons/g4-understand-and-use-degrees/",
+        "week": "W22",
+        "problem": "You Do 5",
+        "helper": "clock_turn"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_1-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "4.MD.C.6"
+       ],
+       "prompt": "Measure the angle.",
+       "kind": "text",
+       "choices": [],
+       "answer": "45°",
+       "answer_full": "45°",
+       "accept": [
+        "45°"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Measure_angles_up_to_180",
+        "title": "Measure angles up to 180°",
+        "url": "/lessons/g4-measure-angles-up-to-180/",
+        "week": "W22",
+        "problem": "Exit ticket 1",
+        "helper": "P"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "55": "45"
+       }
+      },
+      {
+       "id": "G4_G_1-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "4.G.A.1"
+       ],
+       "prompt": "Circle the name of each angle.",
+       "kind": "text",
+       "choices": [],
+       "answer": "45° acute, 320° obtuse, 500° reflex",
+       "answer_full": "45° acute, 320° obtuse, 500° reflex",
+       "accept": [
+        "45° acute, 320° obtuse, 500° reflex"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Circle the name of each angle.\" Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "source_lesson": {
+        "id": "G4_Classify_angles",
+        "title": "Classify angles",
+        "url": "/lessons/g4-classify-angles/",
+        "week": "W22",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "120": "320",
+        "300": "500"
+       }
+      },
+      {
+       "id": "G4_G_1-essential-post-5",
+       "n": 5,
+       "ccss": [
+        "4.G.A.1",
+        "4.MD.C.6"
+       ],
+       "prompt": "Draw a 40° angle. The vertex is the red dot.",
+       "kind": "text",
+       "choices": [],
+       "answer": "An acute angle of 40°",
+       "answer_full": "An acute angle of 40°",
+       "accept": [
+        "An acute angle of 40°",
+        "an acute angle of 40°"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Draw a 40° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Draw_lines_and_angles_accurately",
+        "title": "Draw lines and angles accurately",
+        "url": "/lessons/g4-draw-lines-and-angles-accurately/",
+        "week": "W22",
+        "problem": "You Do 1",
+        "helper": "SL"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "60": "40"
+       }
+      },
+      {
+       "id": "G4_G_1-essential-post-6",
+       "n": 6,
+       "ccss": [
+        "4.G.A.2"
+       ],
+       "prompt": "A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter.",
+       "kind": "text",
+       "choices": [],
+       "answer": "8 sides; 32 cm",
+       "answer_full": "8 sides; 32 cm",
+       "accept": [
+        "8 sides; 32 cm",
+        "8 sides, 32 cm"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter.\" Point to the picture. Read the answer line: \"blank sides blank cm\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Regular_and_irregular_polygons",
+        "title": "Regular and irregular polygons",
+        "url": "/lessons/g4-regular-and-irregular-polygons/",
+        "week": "W23",
+        "problem": "You Do 6",
+        "helper": "regpoly"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}

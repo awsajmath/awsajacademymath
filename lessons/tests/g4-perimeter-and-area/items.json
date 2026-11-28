@@ -1,0 +1,1512 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "G4.MD.1",
+ "name": "Perimeter and Area",
+ "grade": "G4",
+ "strand": "Measurement",
+ "slug": "g4-perimeter-and-area",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W27",
+   "lessons": [
+    {
+     "id": "G4_Perimeter_of_rectangles",
+     "title": "Perimeter of rectangles",
+     "week": "W26",
+     "codes": [
+      "4.MD.A.3",
+      "3.MD.D.8"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Perimeter_of_rectilinear_shapes",
+     "title": "Perimeter of rectilinear shapes",
+     "week": "W26",
+     "codes": [
+      "3.MD.D.8"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Perimeter_of_polygons",
+     "title": "Perimeter of polygons",
+     "week": "W26",
+     "codes": [
+      "3.MD.D.8"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Area_of_rectangles",
+     "title": "Area of rectangles",
+     "week": "W26",
+     "codes": [
+      "4.MD.A.3",
+      "3.MD.C.7"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Area_of_compound_shapes",
+     "title": "Area of compound shapes",
+     "week": "W26",
+     "codes": [
+      "4.MD.A.3",
+      "3.MD.C.7"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Estimate_area",
+     "title": "Estimate area",
+     "week": "W27",
+     "codes": [
+      "3.MD.C.5",
+      "3.MD.C.6",
+      "4.MD.A.3"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 16,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Standard pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Perimeter_of_rectangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Standard pre 2",
+      "rule": "ccss",
+      "msg": "3.MD.D.8 is below G4 (the lesson has no G4 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Standard pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Perimeter_of_rectilinear_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Standard pre 3",
+      "rule": "ccss",
+      "msg": "3.MD.D.8 is below G4 (the lesson has no G4 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Standard pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Perimeter_of_polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Standard pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Area_of_rectangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Standard pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Area_of_compound_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Standard pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Estimate_area as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Standard post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Perimeter_of_rectangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Standard post 2",
+      "rule": "ccss",
+      "msg": "3.MD.D.8 is below G4 (the lesson has no G4 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Standard post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Perimeter_of_rectilinear_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Standard post 3",
+      "rule": "ccss",
+      "msg": "3.MD.D.8 is below G4 (the lesson has no G4 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Standard post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Perimeter_of_polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Standard post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Area_of_rectangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Standard post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Area_of_compound_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Standard post 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Estimate_area as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g4-perimeter-and-area/standard-pre.pdf",
+     "key": "g4-perimeter-and-area/standard-pre-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G4_MD_1-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the perimeter.",
+       "kind": "text",
+       "choices": [],
+       "answer": "7 + 4 + 7 + 4 = 22 cm",
+       "answer_full": "7 + 4 + 7 + 4 = 22 cm",
+       "accept": [
+        "7 + 4 + 7 + 4 = 22 cm"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Perimeter_of_rectangles",
+        "title": "Perimeter of rectangles",
+        "url": "/lessons/g4-perimeter-of-rectangles/",
+        "week": "W26",
+        "problem": "Exit ticket 1",
+        "helper": "rect"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_1-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "3.MD.D.8"
+       ],
+       "prompt": "Find the perimeter.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "30 cm",
+       "answer_full": "30 cm",
+       "accept": [
+        "30 cm",
+        "30"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Perimeter_of_rectilinear_shapes",
+        "title": "Perimeter of rectilinear shapes",
+        "url": "/lessons/g4-perimeter-of-rectilinear-shapes/",
+        "week": "W26",
+        "problem": "Exit ticket 1",
+        "helper": "lab"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_1-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "3.MD.D.8"
+       ],
+       "prompt": "A regular pentagon has sides of 5 cm. Find the perimeter.",
+       "kind": "number",
+       "choices": [],
+       "answer": "25",
+       "answer_full": "25",
+       "accept": [
+        "25"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"A regular pentagon has sides of 5 cm. Find the perimeter.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Perimeter_of_polygons",
+        "title": "Perimeter of polygons",
+        "url": "/lessons/g4-perimeter-of-polygons/",
+        "week": "W26",
+        "problem": "Exit ticket 1",
+        "helper": "pshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_1-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the area of the rectangle.",
+       "kind": "text",
+       "choices": [],
+       "answer": "7 × 6 = 42",
+       "answer_full": "7 × 6 = 42. 42 square cm.",
+       "accept": [
+        "7 × 6 = 42"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"blank × blank = blank Area = blank square cm\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Area_of_rectangles",
+        "title": "Area of rectangles",
+        "url": "/lessons/g4-area-of-rectangles/",
+        "week": "W26",
+        "problem": "Exit ticket 1",
+        "helper": "rect"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_1-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the area. Split it into rectangles.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "46 cm²",
+       "answer_full": "46 cm²",
+       "accept": [
+        "46 cm²",
+        "46"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the area. Split it into rectangles.\" Point to the picture. Read the answer line: \"blank cm²\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Area_of_compound_shapes",
+        "title": "Area of compound shapes",
+        "url": "/lessons/g4-area-of-compound-shapes/",
+        "week": "W26",
+        "problem": "Exit ticket 1",
+        "helper": "tri"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_1-standard-pre-6",
+       "n": 6,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Estimate the area.",
+       "kind": "text",
+       "choices": [],
+       "answer": "Area about 11 cm²",
+       "answer_full": "Area about 11 cm² (accept 9 to 13).",
+       "accept": [
+        "Area about 11 cm²",
+        "area about 11 cm²"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Estimate the area.\" Point to the picture. Read the answer line: \"about blank cm²\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Estimate_area",
+        "title": "Estimate area",
+        "url": "/lessons/g4-estimate-area/",
+        "week": "W27",
+        "problem": "Exit ticket 1",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g4-perimeter-and-area/standard-post.pdf",
+     "key": "g4-perimeter-and-area/standard-post-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G4_MD_1-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the perimeter.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "18 cm",
+       "answer_full": "18 cm",
+       "accept": [
+        "18 cm",
+        "18"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"6 + 3 + 6 + 3 = blank cm\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Perimeter_of_rectangles",
+        "title": "Perimeter of rectangles",
+        "url": "/lessons/g4-perimeter-of-rectangles/",
+        "week": "W26",
+        "problem": "You Do 1",
+        "helper": "rect"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_1-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "3.MD.D.8"
+       ],
+       "prompt": "Find a.",
+       "kind": "text",
+       "choices": [],
+       "answer": "a = 10 − 3 = 7 cm",
+       "answer_full": "a = 10 − 3 = 7 cm",
+       "accept": [
+        "a = 10 − 3 = 7 cm"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank cm\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Perimeter_of_rectilinear_shapes",
+        "title": "Perimeter of rectilinear shapes",
+        "url": "/lessons/g4-perimeter-of-rectilinear-shapes/",
+        "week": "W26",
+        "problem": "Exit ticket 2",
+        "helper": "lab"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_1-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "3.MD.D.8"
+       ],
+       "prompt": "A triangle has sides of 6 cm, 10 cm and 8 cm. Find the perimeter.",
+       "kind": "number",
+       "choices": [],
+       "answer": "24",
+       "answer_full": "24",
+       "accept": [
+        "24"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"A triangle has sides of 6 cm, 10 cm and 8 cm. Find the perimeter.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Perimeter_of_polygons",
+        "title": "Perimeter of polygons",
+        "url": "/lessons/g4-perimeter-of-polygons/",
+        "week": "W26",
+        "problem": "Exit ticket 2",
+        "helper": "pshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_1-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Each square is 1 square cm. Find the area.",
+       "kind": "text",
+       "choices": [],
+       "answer": "3 × 4 = 12",
+       "answer_full": "3 × 4 = 12. 12 square cm.",
+       "accept": [
+        "3 × 4 = 12"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Each square is 1 square cm. Find the area.\" Point to the picture. Read the answer line: \"blank × blank = blank Area = blank square cm\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Area_of_rectangles",
+        "title": "Area of rectangles",
+        "url": "/lessons/g4-area-of-rectangles/",
+        "week": "W26",
+        "problem": "You Do 1",
+        "helper": "area"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_1-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the area. Split the shape into A and B.",
+       "kind": "text",
+       "choices": [],
+       "answer": "A 24, B 12, total 36 cm²",
+       "answer_full": "A 24, B 12, total 36 cm²",
+       "accept": [
+        "A 24, B 12, total 36 cm²",
+        "a 24, b 12, total 36 cm²"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the area. Split the shape into A and B.\" Point to the picture. Read the answer line: \"A = blank cm² B = blank cm² total = blank cm²\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Area_of_compound_shapes",
+        "title": "Area of compound shapes",
+        "url": "/lessons/g4-area-of-compound-shapes/",
+        "week": "W26",
+        "problem": "You Do 1",
+        "helper": "tri"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_1-standard-post-6",
+       "n": 6,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "1 square is 100 m². Estimate the area of the lake.",
+       "kind": "text",
+       "choices": [],
+       "answer": "about 23 squares, so about 2,300 m²",
+       "answer_full": "about 23 squares, so about 2,300 m² (accept 2,100 to 2,500)",
+       "accept": [
+        "about 23 squares, so about 2,300 m²",
+        "about 23 squares, so about 2300 m²"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"1 square is 100 m². Estimate the area of the lake.\" Point to the picture. Read the answer line: \"about blank m²\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Estimate_area",
+        "title": "Estimate area",
+        "url": "/lessons/g4-estimate-area/",
+        "week": "W27",
+        "problem": "Exit ticket 2",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W27",
+   "lessons": [
+    {
+     "id": "G4_Perimeter_of_rectangles",
+     "title": "Perimeter of rectangles",
+     "week": "W26",
+     "codes": [
+      "4.MD.A.3",
+      "3.MD.D.8"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Area_of_rectangles",
+     "title": "Area of rectangles",
+     "week": "W26",
+     "codes": [
+      "4.MD.A.3",
+      "3.MD.C.7"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Area_of_compound_shapes",
+     "title": "Area of compound shapes",
+     "week": "W26",
+     "codes": [
+      "4.MD.A.3",
+      "3.MD.C.7"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 12,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Priority pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Perimeter_of_rectangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Priority pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Perimeter_of_rectangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Priority pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Area_of_rectangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Priority pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Area_of_rectangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Priority pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Area_of_compound_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Priority pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Area_of_compound_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Priority post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Perimeter_of_rectangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Perimeter_of_rectangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Priority post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Area_of_rectangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Priority post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Area_of_rectangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Priority post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Area_of_compound_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Priority post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G4_Area_of_compound_shapes as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g4-perimeter-and-area/priority-pre.pdf",
+     "key": "g4-perimeter-and-area/priority-pre-key.pdf",
+     "pages": 3,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G4_MD_1-priority-pre-1",
+       "n": 1,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the perimeter.",
+       "kind": "text",
+       "choices": [],
+       "answer": "7 + 4 + 7 + 4 = 22 cm",
+       "answer_full": "7 + 4 + 7 + 4 = 22 cm",
+       "accept": [
+        "7 + 4 + 7 + 4 = 22 cm"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Perimeter_of_rectangles",
+        "title": "Perimeter of rectangles",
+        "url": "/lessons/g4-perimeter-of-rectangles/",
+        "week": "W26",
+        "problem": "Exit ticket 1",
+        "helper": "rect"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_1-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the perimeter.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "18 cm",
+       "answer_full": "18 cm",
+       "accept": [
+        "18 cm",
+        "18"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"6 + 3 + 6 + 3 = blank cm\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Perimeter_of_rectangles",
+        "title": "Perimeter of rectangles",
+        "url": "/lessons/g4-perimeter-of-rectangles/",
+        "week": "W26",
+        "problem": "You Do 1",
+        "helper": "rect"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_1-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the area of the rectangle.",
+       "kind": "text",
+       "choices": [],
+       "answer": "7 × 6 = 42",
+       "answer_full": "7 × 6 = 42. 42 square cm.",
+       "accept": [
+        "7 × 6 = 42"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"blank × blank = blank Area = blank square cm\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Area_of_rectangles",
+        "title": "Area of rectangles",
+        "url": "/lessons/g4-area-of-rectangles/",
+        "week": "W26",
+        "problem": "Exit ticket 1",
+        "helper": "rect"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_1-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Each square is 1 square cm. Find the area.",
+       "kind": "text",
+       "choices": [],
+       "answer": "3 × 4 = 12",
+       "answer_full": "3 × 4 = 12. 12 square cm.",
+       "accept": [
+        "3 × 4 = 12"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Each square is 1 square cm. Find the area.\" Point to the picture. Read the answer line: \"blank × blank = blank Area = blank square cm\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Area_of_rectangles",
+        "title": "Area of rectangles",
+        "url": "/lessons/g4-area-of-rectangles/",
+        "week": "W26",
+        "problem": "You Do 1",
+        "helper": "area"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_1-priority-pre-5",
+       "n": 5,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the area. Split it into rectangles.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "46 cm²",
+       "answer_full": "46 cm²",
+       "accept": [
+        "46 cm²",
+        "46"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the area. Split it into rectangles.\" Point to the picture. Read the answer line: \"blank cm²\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Area_of_compound_shapes",
+        "title": "Area of compound shapes",
+        "url": "/lessons/g4-area-of-compound-shapes/",
+        "week": "W26",
+        "problem": "Exit ticket 1",
+        "helper": "tri"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_1-priority-pre-6",
+       "n": 6,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the area. Split the shape into A and B.",
+       "kind": "text",
+       "choices": [],
+       "answer": "A 24, B 12, total 36 cm²",
+       "answer_full": "A 24, B 12, total 36 cm²",
+       "accept": [
+        "A 24, B 12, total 36 cm²",
+        "a 24, b 12, total 36 cm²"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the area. Split the shape into A and B.\" Point to the picture. Read the answer line: \"A = blank cm² B = blank cm² total = blank cm²\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Area_of_compound_shapes",
+        "title": "Area of compound shapes",
+        "url": "/lessons/g4-area-of-compound-shapes/",
+        "week": "W26",
+        "problem": "You Do 1",
+        "helper": "tri"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g4-perimeter-and-area/priority-post.pdf",
+     "key": "g4-perimeter-and-area/priority-post-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G4_MD_1-priority-post-1",
+       "n": 1,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the perimeter.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "18 cm",
+       "answer_full": "18 cm",
+       "accept": [
+        "18 cm",
+        "18"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"6 + 3 + 6 + 3 = blank cm\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Perimeter_of_rectangles",
+        "title": "Perimeter of rectangles",
+        "url": "/lessons/g4-perimeter-of-rectangles/",
+        "week": "W26",
+        "problem": "You Do 1",
+        "helper": "rect"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_1-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the perimeter of the square.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "20 cm",
+       "answer_full": "20 cm",
+       "accept": [
+        "20 cm",
+        "20"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the perimeter of the square.\" Point to the picture. Read the answer line: \"4 × 5 = blank cm\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Perimeter_of_rectangles",
+        "title": "Perimeter of rectangles",
+        "url": "/lessons/g4-perimeter-of-rectangles/",
+        "week": "W26",
+        "problem": "You Do 2",
+        "helper": "rect"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_1-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Each square is 1 square cm. Find the area.",
+       "kind": "text",
+       "choices": [],
+       "answer": "3 × 4 = 12",
+       "answer_full": "3 × 4 = 12. 12 square cm.",
+       "accept": [
+        "3 × 4 = 12"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Each square is 1 square cm. Find the area.\" Point to the picture. Read the answer line: \"blank × blank = blank Area = blank square cm\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Area_of_rectangles",
+        "title": "Area of rectangles",
+        "url": "/lessons/g4-area-of-rectangles/",
+        "week": "W26",
+        "problem": "You Do 1",
+        "helper": "area"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_1-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the area of the rectangle.",
+       "kind": "text",
+       "choices": [],
+       "answer": "7 × 6 = 42",
+       "answer_full": "7 × 6 = 42. 42 square cm.",
+       "accept": [
+        "7 × 6 = 42"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"blank × blank = blank Area = blank square cm\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Area_of_rectangles",
+        "title": "Area of rectangles",
+        "url": "/lessons/g4-area-of-rectangles/",
+        "week": "W26",
+        "problem": "Exit ticket 1",
+        "helper": "rect"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_1-priority-post-5",
+       "n": 5,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the area. Split the shape into A and B.",
+       "kind": "text",
+       "choices": [],
+       "answer": "A 24, B 12, total 36 cm²",
+       "answer_full": "A 24, B 12, total 36 cm²",
+       "accept": [
+        "A 24, B 12, total 36 cm²",
+        "a 24, b 12, total 36 cm²"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the area. Split the shape into A and B.\" Point to the picture. Read the answer line: \"A = blank cm² B = blank cm² total = blank cm²\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Area_of_compound_shapes",
+        "title": "Area of compound shapes",
+        "url": "/lessons/g4-area-of-compound-shapes/",
+        "week": "W26",
+        "problem": "You Do 1",
+        "helper": "tri"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_1-priority-post-6",
+       "n": 6,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the area. Whole − cut-out.",
+       "kind": "text",
+       "choices": [],
+       "answer": "70 − 12 = 58 m²",
+       "answer_full": "70 − 12 = 58 m²",
+       "accept": [
+        "70 − 12 = 58 m²"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the area. Whole − cut-out.\" Point to the picture. Read the answer line: \"blank m²\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Area_of_compound_shapes",
+        "title": "Area of compound shapes",
+        "url": "/lessons/g4-area-of-compound-shapes/",
+        "week": "W26",
+        "problem": "You Do 3",
+        "helper": "tri"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W27",
+   "lessons": [
+    {
+     "id": "G4_Perimeter_of_rectangles",
+     "title": "Perimeter of rectangles",
+     "week": "W26",
+     "codes": [
+      "4.MD.A.3",
+      "3.MD.D.8"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Area_of_rectangles",
+     "title": "Area of rectangles",
+     "week": "W26",
+     "codes": [
+      "4.MD.A.3",
+      "3.MD.C.7"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Area_of_compound_shapes",
+     "title": "Area of compound shapes",
+     "week": "W27",
+     "codes": [
+      "4.MD.A.3",
+      "3.MD.C.7"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 12,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Essential pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Perimeter_of_rectangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Perimeter_of_rectangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Essential pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Area_of_rectangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Essential pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Area_of_rectangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Essential pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Area_of_compound_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Essential pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Area_of_compound_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Essential post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Perimeter_of_rectangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Perimeter_of_rectangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Essential post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Area_of_rectangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Area_of_rectangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Essential post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Area_of_compound_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.1 Essential post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G4_Area_of_compound_shapes as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g4-perimeter-and-area/essential-pre.pdf",
+     "key": "g4-perimeter-and-area/essential-pre-key.pdf",
+     "pages": 3,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G4_MD_1-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the perimeter.",
+       "kind": "text",
+       "choices": [],
+       "answer": "7 + 4 + 7 + 4 = 22 cm",
+       "answer_full": "7 + 4 + 7 + 4 = 22 cm",
+       "accept": [
+        "7 + 4 + 7 + 4 = 22 cm"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Perimeter_of_rectangles",
+        "title": "Perimeter of rectangles",
+        "url": "/lessons/g4-perimeter-of-rectangles/",
+        "week": "W26",
+        "problem": "Exit ticket 1",
+        "helper": "rect"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_1-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the perimeter.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "18 cm",
+       "answer_full": "18 cm",
+       "accept": [
+        "18 cm",
+        "18"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"6 + 3 + 6 + 3 = blank cm\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Perimeter_of_rectangles",
+        "title": "Perimeter of rectangles",
+        "url": "/lessons/g4-perimeter-of-rectangles/",
+        "week": "W26",
+        "problem": "You Do 1",
+        "helper": "rect"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_1-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the area of the rectangle.",
+       "kind": "text",
+       "choices": [],
+       "answer": "7 × 6 = 42",
+       "answer_full": "7 × 6 = 42. 42 square cm.",
+       "accept": [
+        "7 × 6 = 42"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"blank × blank = blank Area = blank square cm\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Area_of_rectangles",
+        "title": "Area of rectangles",
+        "url": "/lessons/g4-area-of-rectangles/",
+        "week": "W26",
+        "problem": "Exit ticket 1",
+        "helper": "rect"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_1-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Each square is 1 square cm. Find the area.",
+       "kind": "text",
+       "choices": [],
+       "answer": "3 × 4 = 12",
+       "answer_full": "3 × 4 = 12. 12 square cm.",
+       "accept": [
+        "3 × 4 = 12"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Each square is 1 square cm. Find the area.\" Point to the picture. Read the answer line: \"blank × blank = blank Area = blank square cm\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Area_of_rectangles",
+        "title": "Area of rectangles",
+        "url": "/lessons/g4-area-of-rectangles/",
+        "week": "W26",
+        "problem": "You Do 1",
+        "helper": "area"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_1-essential-pre-5",
+       "n": 5,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the area. Split it into rectangles.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "46 cm²",
+       "answer_full": "46 cm²",
+       "accept": [
+        "46 cm²",
+        "46"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the area. Split it into rectangles.\" Point to the picture. Read the answer line: \"blank cm²\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Area_of_compound_shapes",
+        "title": "Area of compound shapes",
+        "url": "/lessons/g4-area-of-compound-shapes/",
+        "week": "W27",
+        "problem": "Exit ticket 1",
+        "helper": "tri"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_1-essential-pre-6",
+       "n": 6,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the area. Split the shape into A and B.",
+       "kind": "text",
+       "choices": [],
+       "answer": "A 24, B 12, total 36 cm²",
+       "answer_full": "A 24, B 12, total 36 cm²",
+       "accept": [
+        "A 24, B 12, total 36 cm²",
+        "a 24, b 12, total 36 cm²"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the area. Split the shape into A and B.\" Point to the picture. Read the answer line: \"A = blank cm² B = blank cm² total = blank cm²\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Area_of_compound_shapes",
+        "title": "Area of compound shapes",
+        "url": "/lessons/g4-area-of-compound-shapes/",
+        "week": "W27",
+        "problem": "You Do 1",
+        "helper": "tri"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g4-perimeter-and-area/essential-post.pdf",
+     "key": "g4-perimeter-and-area/essential-post-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G4_MD_1-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the perimeter.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "18 cm",
+       "answer_full": "18 cm",
+       "accept": [
+        "18 cm",
+        "18"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"6 + 3 + 6 + 3 = blank cm\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Perimeter_of_rectangles",
+        "title": "Perimeter of rectangles",
+        "url": "/lessons/g4-perimeter-of-rectangles/",
+        "week": "W26",
+        "problem": "You Do 1",
+        "helper": "rect"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_1-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the perimeter of the square.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "20 cm",
+       "answer_full": "20 cm",
+       "accept": [
+        "20 cm",
+        "20"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the perimeter of the square.\" Point to the picture. Read the answer line: \"4 × 5 = blank cm\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Perimeter_of_rectangles",
+        "title": "Perimeter of rectangles",
+        "url": "/lessons/g4-perimeter-of-rectangles/",
+        "week": "W26",
+        "problem": "You Do 2",
+        "helper": "rect"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_1-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Each square is 1 square cm. Find the area.",
+       "kind": "text",
+       "choices": [],
+       "answer": "3 × 4 = 12",
+       "answer_full": "3 × 4 = 12. 12 square cm.",
+       "accept": [
+        "3 × 4 = 12"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Each square is 1 square cm. Find the area.\" Point to the picture. Read the answer line: \"blank × blank = blank Area = blank square cm\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Area_of_rectangles",
+        "title": "Area of rectangles",
+        "url": "/lessons/g4-area-of-rectangles/",
+        "week": "W26",
+        "problem": "You Do 1",
+        "helper": "area"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_1-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the area of the rectangle.",
+       "kind": "text",
+       "choices": [],
+       "answer": "7 × 6 = 42",
+       "answer_full": "7 × 6 = 42. 42 square cm.",
+       "accept": [
+        "7 × 6 = 42"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"blank × blank = blank Area = blank square cm\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Area_of_rectangles",
+        "title": "Area of rectangles",
+        "url": "/lessons/g4-area-of-rectangles/",
+        "week": "W26",
+        "problem": "Exit ticket 1",
+        "helper": "rect"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_1-essential-post-5",
+       "n": 5,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the area. Split the shape into A and B.",
+       "kind": "text",
+       "choices": [],
+       "answer": "A 24, B 12, total 36 cm²",
+       "answer_full": "A 24, B 12, total 36 cm²",
+       "accept": [
+        "A 24, B 12, total 36 cm²",
+        "a 24, b 12, total 36 cm²"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the area. Split the shape into A and B.\" Point to the picture. Read the answer line: \"A = blank cm² B = blank cm² total = blank cm²\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Area_of_compound_shapes",
+        "title": "Area of compound shapes",
+        "url": "/lessons/g4-area-of-compound-shapes/",
+        "week": "W27",
+        "problem": "You Do 1",
+        "helper": "tri"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_1-essential-post-6",
+       "n": 6,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the area. Whole − cut-out.",
+       "kind": "text",
+       "choices": [],
+       "answer": "70 − 12 = 58 m²",
+       "answer_full": "70 − 12 = 58 m²",
+       "accept": [
+        "70 − 12 = 58 m²"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the area. Whole − cut-out.\" Point to the picture. Read the answer line: \"blank m²\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Area_of_compound_shapes",
+        "title": "Area of compound shapes",
+        "url": "/lessons/g4-area-of-compound-shapes/",
+        "week": "W27",
+        "problem": "You Do 3",
+        "helper": "tri"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}

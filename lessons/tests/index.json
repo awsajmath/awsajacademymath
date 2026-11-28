@@ -1052,6 +1052,1089 @@
       }
      }
     }
+   },
+   {
+    "unit": "G4.NBT.1",
+    "name": "Place Value",
+    "grade": "G4",
+    "strand": "Counting and Place Value",
+    "items": "g4-place-value/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W06",
+      "lessons": [
+       "G4_Numbers_to_10000",
+       "G4_Numbers_to_100000",
+       "G4_Numbers_to_1000000",
+       "G4_Read_and_write_numbers_to_1000000",
+       "G4_Powers_of_10",
+       "G4_10_100_1000_10000_100000_more_or_less",
+       "G4_Partition_numbers_to_1000000",
+       "G4_Number_line_to_1000000",
+       "G4_Compare_and_order_numbers_to_100000",
+       "G4_Compare_and_order_numbers_to_1000000",
+       "G4_Round_to_nearest_10_100_or_1000",
+       "G4_Round_within_100000",
+       "G4_Round_within_1000000",
+       "G4_Place_value_10_times_and_one_tenth",
+       "G4_Multiply_divide_multiples_of_10_basic_facts"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-place-value/standard-pre.pdf",
+        "key": "g4-place-value/standard-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g4-place-value/standard-post.pdf",
+        "key": "g4-place-value/standard-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W07",
+      "lessons": [
+       "G4_Numbers_to_10000",
+       "G4_Numbers_to_100000",
+       "G4_Numbers_to_1000000",
+       "G4_Read_and_write_numbers_to_1000000",
+       "G4_Powers_of_10",
+       "G4_10_100_1000_10000_100000_more_or_less",
+       "G4_Partition_numbers_to_1000000",
+       "G4_Number_line_to_1000000",
+       "G4_Compare_and_order_numbers_to_100000",
+       "G4_Compare_and_order_numbers_to_1000000",
+       "G4_Round_to_nearest_10_100_or_1000",
+       "G4_Round_within_100000",
+       "G4_Round_within_1000000",
+       "G4_Place_value_10_times_and_one_tenth",
+       "G4_Multiply_divide_multiples_of_10_basic_facts"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-place-value/priority-pre.pdf",
+        "key": "g4-place-value/priority-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g4-place-value/priority-post.pdf",
+        "key": "g4-place-value/priority-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W07",
+      "lessons": [
+       "G4_Numbers_to_10000",
+       "G4_Numbers_to_100000",
+       "G4_Numbers_to_1000000",
+       "G4_Powers_of_10",
+       "G4_10_100_1000_10000_100000_more_or_less",
+       "G4_Partition_numbers_to_1000000",
+       "G4_Number_line_to_1000000",
+       "G4_Compare_and_order_numbers_to_1000000",
+       "G4_Round_to_nearest_10_100_or_1000",
+       "G4_Round_within_1000000",
+       "G4_Place_value_10_times_and_one_tenth",
+       "G4_Multiply_divide_multiples_of_10_basic_facts"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-place-value/essential-pre.pdf",
+        "key": "g4-place-value/essential-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g4-place-value/essential-post.pdf",
+        "key": "g4-place-value/essential-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "G4.NBT.2",
+    "name": "Addition and Subtraction",
+    "grade": "G4",
+    "strand": "Addition and Subtraction",
+    "items": "g4-addition-and-subtraction/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W10",
+      "lessons": [
+       "G4_Mental_strategies",
+       "G4_Add_whole_numbers_more_than_four_digits",
+       "G4_Subtract_whole_numbers_more_than_four_digits",
+       "G4_Round_to_check_answers",
+       "G4_Inverse_operations_add_sub",
+       "G4_Multi_step_addition_and_subtraction_problems",
+       "G4_Compare_calculations",
+       "G4_Find_missing_numbers"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-addition-and-subtraction/standard-pre.pdf",
+        "key": "g4-addition-and-subtraction/standard-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g4-addition-and-subtraction/standard-post.pdf",
+        "key": "g4-addition-and-subtraction/standard-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W10",
+      "lessons": [
+       "G4_Mental_strategies",
+       "G4_Add_whole_numbers_more_than_four_digits",
+       "G4_Subtract_whole_numbers_more_than_four_digits",
+       "G4_Round_to_check_answers",
+       "G4_Inverse_operations_add_sub",
+       "G4_Multi_step_addition_and_subtraction_problems",
+       "G4_Compare_calculations"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-addition-and-subtraction/priority-pre.pdf",
+        "key": "g4-addition-and-subtraction/priority-pre-key.pdf",
+        "items": 7,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g4-addition-and-subtraction/priority-post.pdf",
+        "key": "g4-addition-and-subtraction/priority-post-key.pdf",
+        "items": 7,
+        "pages": 3
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W10",
+      "lessons": [
+       "G4_Mental_strategies",
+       "G4_Add_whole_numbers_more_than_four_digits",
+       "G4_Subtract_whole_numbers_more_than_four_digits",
+       "G4_Round_to_check_answers",
+       "G4_Multi_step_addition_and_subtraction_problems"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-addition-and-subtraction/essential-pre.pdf",
+        "key": "g4-addition-and-subtraction/essential-pre-key.pdf",
+        "items": 5,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g4-addition-and-subtraction/essential-post.pdf",
+        "key": "g4-addition-and-subtraction/essential-post-key.pdf",
+        "items": 5,
+        "pages": 2
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "G4.NBT.3",
+    "name": "Multiplication and Division B",
+    "grade": "G4",
+    "strand": "Multiplication, Division, Operations",
+    "items": "g4-multiplication-and-division-b/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W10",
+      "lessons": [
+       "G4_Multiply_up_to_4digit_by_1digit",
+       "G4_Multiply_2digit_by_2digit_area_model",
+       "G4_Multiply_2digit_by_2digit",
+       "G4_Short_division",
+       "G4_Divide_4digit_by_1digit",
+       "G4_Divide_with_remainders",
+       "G4_Efficient_division",
+       "G4_Solve_problems_with_multiplication"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-multiplication-and-division-b/standard-pre.pdf",
+        "key": "g4-multiplication-and-division-b/standard-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g4-multiplication-and-division-b/standard-post.pdf",
+        "key": "g4-multiplication-and-division-b/standard-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W10",
+      "lessons": [
+       "G4_Multiply_up_to_4digit_by_1digit",
+       "G4_Multiply_2digit_by_2digit_area_model",
+       "G4_Multiply_2digit_by_2digit",
+       "G4_Short_division",
+       "G4_Divide_4digit_by_1digit",
+       "G4_Divide_with_remainders"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-multiplication-and-division-b/priority-pre.pdf",
+        "key": "g4-multiplication-and-division-b/priority-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g4-multiplication-and-division-b/priority-post.pdf",
+        "key": "g4-multiplication-and-division-b/priority-post-key.pdf",
+        "items": 6,
+        "pages": 3
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W10",
+      "lessons": [
+       "G4_Multiply_up_to_4digit_by_1digit",
+       "G4_Multiply_2digit_by_2digit_area_model",
+       "G4_Multiply_2digit_by_2digit",
+       "G4_Short_division",
+       "G4_Divide_4digit_by_1digit",
+       "G4_Divide_with_remainders"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-multiplication-and-division-b/essential-pre.pdf",
+        "key": "g4-multiplication-and-division-b/essential-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g4-multiplication-and-division-b/essential-post.pdf",
+        "key": "g4-multiplication-and-division-b/essential-post-key.pdf",
+        "items": 6,
+        "pages": 3
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "G4.OA.1",
+    "name": "Multiplication and Division A",
+    "grade": "G4",
+    "strand": "Multiplication, Division, Operations",
+    "items": "g4-multiplication-and-division-a/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W11",
+      "lessons": [
+       "G4_Multiply_by_10_100_and_1000",
+       "G4_Divide_by_10_100_and_1000",
+       "G4_Multiples",
+       "G4_Factors",
+       "G4_Prime_numbers",
+       "G4_Multiples_of_10_100_and_1000",
+       "G4_Follow_a_given_rule_to_extend_a_number_pattern",
+       "G4_Find_emergent_features",
+       "G4_Extend_growing_shape_patterns",
+       "G4_Multiplicative_comparison_times_as_many",
+       "G4_Multiplicative_comparison_word_problems",
+       "G4_Divide_and_interpret_the_remainder"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-multiplication-and-division-a/standard-pre.pdf",
+        "key": "g4-multiplication-and-division-a/standard-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g4-multiplication-and-division-a/standard-post.pdf",
+        "key": "g4-multiplication-and-division-a/standard-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W11",
+      "lessons": [
+       "G4_Multiply_by_10_100_and_1000",
+       "G4_Divide_by_10_100_and_1000",
+       "G4_Multiples",
+       "G4_Factors",
+       "G4_Prime_numbers",
+       "G4_Multiples_of_10_100_and_1000",
+       "G4_Follow_a_given_rule_to_extend_a_number_pattern",
+       "G4_Find_emergent_features",
+       "G4_Extend_growing_shape_patterns",
+       "G4_Multiplicative_comparison_times_as_many",
+       "G4_Multiplicative_comparison_word_problems",
+       "G4_Divide_and_interpret_the_remainder"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-multiplication-and-division-a/priority-pre.pdf",
+        "key": "g4-multiplication-and-division-a/priority-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g4-multiplication-and-division-a/priority-post.pdf",
+        "key": "g4-multiplication-and-division-a/priority-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W11",
+      "lessons": [
+       "G4_Multiply_by_10_100_and_1000",
+       "G4_Divide_by_10_100_and_1000",
+       "G4_Multiples",
+       "G4_Factors",
+       "G4_Prime_numbers",
+       "G4_Follow_a_given_rule_to_extend_a_number_pattern",
+       "G4_Find_emergent_features",
+       "G4_Extend_growing_shape_patterns",
+       "G4_Multiplicative_comparison_times_as_many",
+       "G4_Multiplicative_comparison_word_problems",
+       "G4_Divide_and_interpret_the_remainder"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-multiplication-and-division-a/essential-pre.pdf",
+        "key": "g4-multiplication-and-division-a/essential-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g4-multiplication-and-division-a/essential-post.pdf",
+        "key": "g4-multiplication-and-division-a/essential-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "G4.NF.1",
+    "name": "Fractions A",
+    "grade": "G4",
+    "strand": "Fractions, Decimals and Percentages",
+    "items": "g4-fractions-a/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W19",
+      "lessons": [
+       "G4_Equivalent_to_a_unit_fraction",
+       "G4_Equivalent_to_a_non_unit_fraction",
+       "G4_Recognise_equivalent_fractions",
+       "G4_Convert_improper_fractions_to_mixed_numbers",
+       "G4_Convert_mixed_numbers_to_improper_fractions",
+       "G4_Compare_fractions_less_than_1",
+       "G4_Order_fractions_less_than_1",
+       "G4_Compare_and_order_fractions_greater_than_1",
+       "G4_Decompose_a_fraction",
+       "G4_Add_subtract_fractions_same_denominator",
+       "G4_Add_fractions_within_1",
+       "G4_Add_fractions_with_total_greater_than_1",
+       "G4_Add_to_a_mixed_number",
+       "G4_Add_two_mixed_numbers",
+       "G4_Subtract_fractions",
+       "G4_Subtract_two_mixed_numbers",
+       "G4_Subtract_from_a_mixed_number_breaking_the_whole",
+       "G4_Subtract_from_a_mixed_number",
+       "G4_Add_tenths_and_hundredths"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-fractions-a/standard-pre.pdf",
+        "key": "g4-fractions-a/standard-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g4-fractions-a/standard-post.pdf",
+        "key": "g4-fractions-a/standard-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W19",
+      "lessons": [
+       "G4_Equivalent_to_a_unit_fraction",
+       "G4_Equivalent_to_a_non_unit_fraction",
+       "G4_Recognise_equivalent_fractions",
+       "G4_Convert_improper_fractions_to_mixed_numbers",
+       "G4_Convert_mixed_numbers_to_improper_fractions",
+       "G4_Compare_fractions_less_than_1",
+       "G4_Order_fractions_less_than_1",
+       "G4_Compare_and_order_fractions_greater_than_1",
+       "G4_Decompose_a_fraction",
+       "G4_Add_subtract_fractions_same_denominator",
+       "G4_Add_fractions_within_1",
+       "G4_Add_fractions_with_total_greater_than_1",
+       "G4_Add_to_a_mixed_number",
+       "G4_Add_two_mixed_numbers",
+       "G4_Subtract_fractions",
+       "G4_Subtract_two_mixed_numbers",
+       "G4_Subtract_from_a_mixed_number",
+       "G4_Add_tenths_and_hundredths"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-fractions-a/priority-pre.pdf",
+        "key": "g4-fractions-a/priority-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g4-fractions-a/priority-post.pdf",
+        "key": "g4-fractions-a/priority-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W19",
+      "lessons": [
+       "G4_Equivalent_to_a_unit_fraction",
+       "G4_Equivalent_to_a_non_unit_fraction",
+       "G4_Convert_improper_fractions_to_mixed_numbers",
+       "G4_Convert_mixed_numbers_to_improper_fractions",
+       "G4_Compare_fractions_less_than_1",
+       "G4_Order_fractions_less_than_1",
+       "G4_Decompose_a_fraction",
+       "G4_Add_subtract_fractions_same_denominator",
+       "G4_Add_fractions_within_1",
+       "G4_Add_fractions_with_total_greater_than_1",
+       "G4_Subtract_fractions",
+       "G4_Subtract_from_a_mixed_number",
+       "G4_Add_tenths_and_hundredths"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-fractions-a/essential-pre.pdf",
+        "key": "g4-fractions-a/essential-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g4-fractions-a/essential-post.pdf",
+        "key": "g4-fractions-a/essential-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "G4.NF.2",
+    "name": "Fractions B",
+    "grade": "G4",
+    "strand": "Fractions, Decimals and Percentages",
+    "items": "g4-fractions-b/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W17",
+      "lessons": [
+       "G4_Multiply_a_unit_fraction_by_an_integer",
+       "G4_Multiply_a_non_unit_fraction_by_an_integer",
+       "G4_Multiply_a_mixed_number_by_an_integer",
+       "G4_Calculate_a_fraction_of_a_quantity",
+       "G4_Fraction_of_an_amount",
+       "G4_Find_the_whole",
+       "G4_Use_fractions_as_operators"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-fractions-b/standard-pre.pdf",
+        "key": "g4-fractions-b/standard-pre-key.pdf",
+        "items": 7,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g4-fractions-b/standard-post.pdf",
+        "key": "g4-fractions-b/standard-post-key.pdf",
+        "items": 7,
+        "pages": 3
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W17",
+      "lessons": [
+       "G4_Multiply_a_unit_fraction_by_an_integer",
+       "G4_Multiply_a_non_unit_fraction_by_an_integer",
+       "G4_Calculate_a_fraction_of_a_quantity",
+       "G4_Fraction_of_an_amount"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-fractions-b/priority-pre.pdf",
+        "key": "g4-fractions-b/priority-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g4-fractions-b/priority-post.pdf",
+        "key": "g4-fractions-b/priority-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W17",
+      "lessons": [
+       "G4_Multiply_a_unit_fraction_by_an_integer",
+       "G4_Multiply_a_non_unit_fraction_by_an_integer",
+       "G4_Calculate_a_fraction_of_a_quantity",
+       "G4_Fraction_of_an_amount"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-fractions-b/essential-pre.pdf",
+        "key": "g4-fractions-b/essential-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g4-fractions-b/essential-post.pdf",
+        "key": "g4-fractions-b/essential-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "G4.NF.3",
+    "name": "Decimals (tenths and hundredths)",
+    "grade": "G4",
+    "strand": "Fractions, Decimals and Percentages",
+    "items": "g4-decimals-tenths-and-hundredths/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W20",
+      "lessons": [
+       "G4_Decimals_up_to_2_decimal_places",
+       "G4_Equivalent_fractions_and_decimals_tenths",
+       "G4_Equivalent_fractions_and_decimals_hundredths",
+       "G4_Equivalent_fractions_and_decimals"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-decimals-tenths-and-hundredths/standard-pre.pdf",
+        "key": "g4-decimals-tenths-and-hundredths/standard-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g4-decimals-tenths-and-hundredths/standard-post.pdf",
+        "key": "g4-decimals-tenths-and-hundredths/standard-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W20",
+      "lessons": [
+       "G4_Decimals_up_to_2_decimal_places",
+       "G4_Equivalent_fractions_and_decimals_tenths",
+       "G4_Equivalent_fractions_and_decimals_hundredths",
+       "G4_Equivalent_fractions_and_decimals"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-decimals-tenths-and-hundredths/priority-pre.pdf",
+        "key": "g4-decimals-tenths-and-hundredths/priority-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g4-decimals-tenths-and-hundredths/priority-post.pdf",
+        "key": "g4-decimals-tenths-and-hundredths/priority-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W20",
+      "lessons": [
+       "G4_Decimals_up_to_2_decimal_places",
+       "G4_Equivalent_fractions_and_decimals_tenths",
+       "G4_Equivalent_fractions_and_decimals_hundredths",
+       "G4_Equivalent_fractions_and_decimals"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-decimals-tenths-and-hundredths/essential-pre.pdf",
+        "key": "g4-decimals-tenths-and-hundredths/essential-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g4-decimals-tenths-and-hundredths/essential-post.pdf",
+        "key": "g4-decimals-tenths-and-hundredths/essential-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "G4.G.1",
+    "name": "Shape",
+    "grade": "G4",
+    "strand": "Geometry",
+    "items": "g4-shape/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W23",
+      "lessons": [
+       "G4_Points_lines_line_segments_and_rays",
+       "G4_Understand_and_use_degrees",
+       "G4_Measure_angles_up_to_180",
+       "G4_Classify_angles",
+       "G4_Draw_lines_and_angles_accurately",
+       "G4_3D_shapes",
+       "G4_Regular_and_irregular_polygons"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-shape/standard-pre.pdf",
+        "key": "g4-shape/standard-pre-key.pdf",
+        "items": 7,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g4-shape/standard-post.pdf",
+        "key": "g4-shape/standard-post-key.pdf",
+        "items": 7,
+        "pages": 2
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W23",
+      "lessons": [
+       "G4_Points_lines_line_segments_and_rays",
+       "G4_Understand_and_use_degrees",
+       "G4_Measure_angles_up_to_180",
+       "G4_Classify_angles",
+       "G4_Draw_lines_and_angles_accurately",
+       "G4_Regular_and_irregular_polygons"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-shape/priority-pre.pdf",
+        "key": "g4-shape/priority-pre-key.pdf",
+        "items": 6,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g4-shape/priority-post.pdf",
+        "key": "g4-shape/priority-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W23",
+      "lessons": [
+       "G4_Points_lines_line_segments_and_rays",
+       "G4_Understand_and_use_degrees",
+       "G4_Measure_angles_up_to_180",
+       "G4_Classify_angles",
+       "G4_Draw_lines_and_angles_accurately",
+       "G4_Regular_and_irregular_polygons"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-shape/essential-pre.pdf",
+        "key": "g4-shape/essential-pre-key.pdf",
+        "items": 6,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g4-shape/essential-post.pdf",
+        "key": "g4-shape/essential-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "G4.G.2",
+    "name": "Position and Direction",
+    "grade": "G4",
+    "strand": "Geometry",
+    "items": "g4-position-and-direction/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W25",
+      "lessons": [
+       "G4_Lines_of_symmetry"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-position-and-direction/standard-pre.pdf",
+        "key": "g4-position-and-direction/standard-pre-key.pdf",
+        "items": 3,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g4-position-and-direction/standard-post.pdf",
+        "key": "g4-position-and-direction/standard-post-key.pdf",
+        "items": 3,
+        "pages": 2
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W25",
+      "lessons": [
+       "G4_Lines_of_symmetry"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-position-and-direction/priority-pre.pdf",
+        "key": "g4-position-and-direction/priority-pre-key.pdf",
+        "items": 3,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g4-position-and-direction/priority-post.pdf",
+        "key": "g4-position-and-direction/priority-post-key.pdf",
+        "items": 3,
+        "pages": 2
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W25",
+      "lessons": [
+       "G4_Lines_of_symmetry"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-position-and-direction/essential-pre.pdf",
+        "key": "g4-position-and-direction/essential-pre-key.pdf",
+        "items": 3,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g4-position-and-direction/essential-post.pdf",
+        "key": "g4-position-and-direction/essential-post-key.pdf",
+        "items": 3,
+        "pages": 2
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "G4.MD.1",
+    "name": "Perimeter and Area",
+    "grade": "G4",
+    "strand": "Measurement",
+    "items": "g4-perimeter-and-area/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W27",
+      "lessons": [
+       "G4_Perimeter_of_rectangles",
+       "G4_Perimeter_of_rectilinear_shapes",
+       "G4_Perimeter_of_polygons",
+       "G4_Area_of_rectangles",
+       "G4_Area_of_compound_shapes",
+       "G4_Estimate_area"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-perimeter-and-area/standard-pre.pdf",
+        "key": "g4-perimeter-and-area/standard-pre-key.pdf",
+        "items": 6,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g4-perimeter-and-area/standard-post.pdf",
+        "key": "g4-perimeter-and-area/standard-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W27",
+      "lessons": [
+       "G4_Perimeter_of_rectangles",
+       "G4_Area_of_rectangles",
+       "G4_Area_of_compound_shapes"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-perimeter-and-area/priority-pre.pdf",
+        "key": "g4-perimeter-and-area/priority-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g4-perimeter-and-area/priority-post.pdf",
+        "key": "g4-perimeter-and-area/priority-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W27",
+      "lessons": [
+       "G4_Perimeter_of_rectangles",
+       "G4_Area_of_rectangles",
+       "G4_Area_of_compound_shapes"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-perimeter-and-area/essential-pre.pdf",
+        "key": "g4-perimeter-and-area/essential-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g4-perimeter-and-area/essential-post.pdf",
+        "key": "g4-perimeter-and-area/essential-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "G4.MD.2",
+    "name": "Statistics",
+    "grade": "G4",
+    "strand": "Statistics and Data",
+    "items": "g4-statistics/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W28",
+      "lessons": [
+       "G4_Read_and_interpret_tables",
+       "G4_Read_and_interpret_timetables",
+       "G4_Two_way_tables",
+       "G4_Angles_are_additive"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-statistics/standard-pre.pdf",
+        "key": "g4-statistics/standard-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g4-statistics/standard-post.pdf",
+        "key": "g4-statistics/standard-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W28",
+      "lessons": [
+       "G4_Read_and_interpret_timetables",
+       "G4_Angles_are_additive"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-statistics/priority-pre.pdf",
+        "key": "g4-statistics/priority-pre-key.pdf",
+        "items": 4,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g4-statistics/priority-post.pdf",
+        "key": "g4-statistics/priority-post-key.pdf",
+        "items": 4,
+        "pages": 1
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W28",
+      "lessons": [
+       "G4_Read_and_interpret_timetables",
+       "G4_Angles_are_additive"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-statistics/essential-pre.pdf",
+        "key": "g4-statistics/essential-pre-key.pdf",
+        "items": 4,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g4-statistics/essential-post.pdf",
+        "key": "g4-statistics/essential-post-key.pdf",
+        "items": 4,
+        "pages": 1
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "G4.MD.3",
+    "name": "Converting Units",
+    "grade": "G4",
+    "strand": "Measurement",
+    "items": "g4-converting-units/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W31",
+      "lessons": [
+       "G4_Line_plots_with_fractions",
+       "G4_Kilograms_and_kilometres",
+       "G4_Convert_units_of_length",
+       "G4_Convert_units_of_time",
+       "G4_Customary_capacity",
+       "G4_Customary_length_and_weight",
+       "G4_Convert_between_metric_and_imperial_units",
+       "G4_Measurement_word_problems",
+       "G4_Calculate_with_timetables"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-converting-units/standard-pre.pdf",
+        "key": "g4-converting-units/standard-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g4-converting-units/standard-post.pdf",
+        "key": "g4-converting-units/standard-post-key.pdf",
+        "items": 8,
+        "pages": 2
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W32",
+      "lessons": [
+       "G4_Line_plots_with_fractions",
+       "G4_Kilograms_and_kilometres",
+       "G4_Convert_units_of_length",
+       "G4_Convert_units_of_time",
+       "G4_Customary_capacity",
+       "G4_Customary_length_and_weight",
+       "G4_Convert_between_metric_and_imperial_units",
+       "G4_Measurement_word_problems",
+       "G4_Calculate_with_timetables"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-converting-units/priority-pre.pdf",
+        "key": "g4-converting-units/priority-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g4-converting-units/priority-post.pdf",
+        "key": "g4-converting-units/priority-post-key.pdf",
+        "items": 8,
+        "pages": 2
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W32",
+      "lessons": [
+       "G4_Line_plots_with_fractions",
+       "G4_Kilograms_and_kilometres",
+       "G4_Convert_units_of_length",
+       "G4_Convert_units_of_time",
+       "G4_Customary_capacity",
+       "G4_Customary_length_and_weight",
+       "G4_Measurement_word_problems",
+       "G4_Calculate_with_timetables"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-converting-units/essential-pre.pdf",
+        "key": "g4-converting-units/essential-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g4-converting-units/essential-post.pdf",
+        "key": "g4-converting-units/essential-post-key.pdf",
+        "items": 8,
+        "pages": 2
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "G4.MD.4",
+    "name": "Volume",
+    "grade": "G4",
+    "strand": "Measurement",
+    "items": "g4-volume/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W32",
+      "lessons": [
+       "G4_Estimate_capacity"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-volume/standard-pre.pdf",
+        "key": "g4-volume/standard-pre-key.pdf",
+        "items": 3,
+        "pages": 1
+       },
+       "post": {
+        "paper": "g4-volume/standard-post.pdf",
+        "key": "g4-volume/standard-post-key.pdf",
+        "items": 3,
+        "pages": 1
+       }
+      }
+     }
+    }
    }
   ],
   "no_test": [
@@ -1333,71 +2416,6 @@
    {
     "unit": "G3.G.2",
     "name": "Position and Direction",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G4.NBT.1",
-    "name": "Place Value",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G4.NBT.2",
-    "name": "Addition and Subtraction",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G4.NBT.3",
-    "name": "Multiplication and Division B",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G4.OA.1",
-    "name": "Multiplication and Division A",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G4.NF.1",
-    "name": "Fractions A",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G4.NF.2",
-    "name": "Fractions B",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G4.NF.3",
-    "name": "Decimals (tenths and hundredths)",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G4.G.1",
-    "name": "Shape",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G4.G.2",
-    "name": "Position and Direction",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G4.MD.1",
-    "name": "Perimeter and Area",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G4.MD.2",
-    "name": "Statistics",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G4.MD.3",
-    "name": "Converting Units",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G4.MD.4",
-    "name": "Volume",
     "why": "no lessons of its own on the calendar"
    },
    {

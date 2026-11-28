@@ -1,0 +1,802 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "G4.G.2",
+ "name": "Position and Direction",
+ "grade": "G4",
+ "strand": "Geometry",
+ "slug": "g4-position-and-direction",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W25",
+   "lessons": [
+    {
+     "id": "G4_Lines_of_symmetry",
+     "title": "Lines of symmetry",
+     "week": "W25",
+     "codes": [
+      "4.G.A.3"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 6,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G4.G.2 Standard pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Lines_of_symmetry as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.2 Standard pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Lines_of_symmetry as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.2 Standard pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Lines_of_symmetry as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.2 Standard post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Lines_of_symmetry as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.2 Standard post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Lines_of_symmetry as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.2 Standard post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Lines_of_symmetry as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g4-position-and-direction/standard-pre.pdf",
+     "key": "g4-position-and-direction/standard-pre-key.pdf",
+     "pages": 2,
+     "minutes": 3,
+     "items": [
+      {
+       "id": "G4_G_2-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "4.G.A.3"
+       ],
+       "prompt": "Draw all the lines of symmetry. Write how many.",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "answer_full": "1",
+       "accept": [
+        "1"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Draw all the lines of symmetry. Write how many.\" Point to the picture. Read the answer line: \"blank lines\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Lines_of_symmetry",
+        "title": "Lines of symmetry",
+        "url": "/lessons/g4-lines-of-symmetry/",
+        "week": "W25",
+        "problem": "Exit ticket 1",
+        "helper": "sshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_2-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "4.G.A.3"
+       ],
+       "prompt": "Is the dashed line a line of symmetry? Circle Yes or No.",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "No",
+       "answer_full": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Is the dashed line a line of symmetry? Circle Yes or No.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Lines_of_symmetry",
+        "title": "Lines of symmetry",
+        "url": "/lessons/g4-lines-of-symmetry/",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "sshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_2-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "4.G.A.3"
+       ],
+       "prompt": "Draw the line of symmetry.",
+       "kind": "text",
+       "choices": [],
+       "answer": "1 vertical line from the top vertex",
+       "answer_full": "1 vertical line from the top vertex.",
+       "accept": [
+        "1 vertical line from the top vertex"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Draw the line of symmetry.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Lines_of_symmetry",
+        "title": "Lines of symmetry",
+        "url": "/lessons/g4-lines-of-symmetry/",
+        "week": "W25",
+        "problem": "You Do 1",
+        "helper": "sshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g4-position-and-direction/standard-post.pdf",
+     "key": "g4-position-and-direction/standard-post-key.pdf",
+     "pages": 2,
+     "minutes": 3,
+     "items": [
+      {
+       "id": "G4_G_2-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "4.G.A.3"
+       ],
+       "prompt": "Is the dashed line a line of symmetry? Circle Yes or No.",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "No",
+       "answer_full": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Is the dashed line a line of symmetry? Circle Yes or No.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Lines_of_symmetry",
+        "title": "Lines of symmetry",
+        "url": "/lessons/g4-lines-of-symmetry/",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "sshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_2-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "4.G.A.3"
+       ],
+       "prompt": "Draw all the lines of symmetry. Write how many.",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "answer_full": "1",
+       "accept": [
+        "1"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Draw all the lines of symmetry. Write how many.\" Point to the picture. Read the answer line: \"blank lines\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Lines_of_symmetry",
+        "title": "Lines of symmetry",
+        "url": "/lessons/g4-lines-of-symmetry/",
+        "week": "W25",
+        "problem": "Exit ticket 1",
+        "helper": "sshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_2-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "4.G.A.3"
+       ],
+       "prompt": "Is the dashed line a line of symmetry? Circle Yes or No.",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "Yes",
+       "answer_full": "Yes",
+       "accept": [
+        "Yes",
+        "yes"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Is the dashed line a line of symmetry? Circle Yes or No.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Lines_of_symmetry",
+        "title": "Lines of symmetry",
+        "url": "/lessons/g4-lines-of-symmetry/",
+        "week": "W25",
+        "problem": "You Do 2",
+        "helper": "sshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W25",
+   "lessons": [
+    {
+     "id": "G4_Lines_of_symmetry",
+     "title": "Lines of symmetry",
+     "week": "W25",
+     "codes": [
+      "4.G.A.3"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 6,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G4.G.2 Priority pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Lines_of_symmetry as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.2 Priority pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Lines_of_symmetry as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.2 Priority pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Lines_of_symmetry as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.2 Priority post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Lines_of_symmetry as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.2 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Lines_of_symmetry as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.2 Priority post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Lines_of_symmetry as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g4-position-and-direction/priority-pre.pdf",
+     "key": "g4-position-and-direction/priority-pre-key.pdf",
+     "pages": 2,
+     "minutes": 3,
+     "items": [
+      {
+       "id": "G4_G_2-priority-pre-1",
+       "n": 1,
+       "ccss": [
+        "4.G.A.3"
+       ],
+       "prompt": "Draw all the lines of symmetry. Write how many.",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "answer_full": "1",
+       "accept": [
+        "1"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Draw all the lines of symmetry. Write how many.\" Point to the picture. Read the answer line: \"blank lines\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Lines_of_symmetry",
+        "title": "Lines of symmetry",
+        "url": "/lessons/g4-lines-of-symmetry/",
+        "week": "W25",
+        "problem": "Exit ticket 1",
+        "helper": "sshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_2-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "4.G.A.3"
+       ],
+       "prompt": "Is the dashed line a line of symmetry? Circle Yes or No.",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "No",
+       "answer_full": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Is the dashed line a line of symmetry? Circle Yes or No.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Lines_of_symmetry",
+        "title": "Lines of symmetry",
+        "url": "/lessons/g4-lines-of-symmetry/",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "sshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_2-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "4.G.A.3"
+       ],
+       "prompt": "Draw the line of symmetry.",
+       "kind": "text",
+       "choices": [],
+       "answer": "1 vertical line from the top vertex",
+       "answer_full": "1 vertical line from the top vertex.",
+       "accept": [
+        "1 vertical line from the top vertex"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Draw the line of symmetry.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Lines_of_symmetry",
+        "title": "Lines of symmetry",
+        "url": "/lessons/g4-lines-of-symmetry/",
+        "week": "W25",
+        "problem": "You Do 1",
+        "helper": "sshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g4-position-and-direction/priority-post.pdf",
+     "key": "g4-position-and-direction/priority-post-key.pdf",
+     "pages": 2,
+     "minutes": 3,
+     "items": [
+      {
+       "id": "G4_G_2-priority-post-1",
+       "n": 1,
+       "ccss": [
+        "4.G.A.3"
+       ],
+       "prompt": "Is the dashed line a line of symmetry? Circle Yes or No.",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "No",
+       "answer_full": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Is the dashed line a line of symmetry? Circle Yes or No.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Lines_of_symmetry",
+        "title": "Lines of symmetry",
+        "url": "/lessons/g4-lines-of-symmetry/",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "sshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_2-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "4.G.A.3"
+       ],
+       "prompt": "Draw all the lines of symmetry. Write how many.",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "answer_full": "1",
+       "accept": [
+        "1"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Draw all the lines of symmetry. Write how many.\" Point to the picture. Read the answer line: \"blank lines\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Lines_of_symmetry",
+        "title": "Lines of symmetry",
+        "url": "/lessons/g4-lines-of-symmetry/",
+        "week": "W25",
+        "problem": "Exit ticket 1",
+        "helper": "sshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_2-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "4.G.A.3"
+       ],
+       "prompt": "Is the dashed line a line of symmetry? Circle Yes or No.",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "Yes",
+       "answer_full": "Yes",
+       "accept": [
+        "Yes",
+        "yes"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Is the dashed line a line of symmetry? Circle Yes or No.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Lines_of_symmetry",
+        "title": "Lines of symmetry",
+        "url": "/lessons/g4-lines-of-symmetry/",
+        "week": "W25",
+        "problem": "You Do 2",
+        "helper": "sshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W25",
+   "lessons": [
+    {
+     "id": "G4_Lines_of_symmetry",
+     "title": "Lines of symmetry",
+     "week": "W25",
+     "codes": [
+      "4.G.A.3"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 6,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G4.G.2 Essential pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Lines_of_symmetry as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.2 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Lines_of_symmetry as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.2 Essential pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Lines_of_symmetry as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.2 Essential post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Lines_of_symmetry as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.2 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Lines_of_symmetry as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.2 Essential post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Lines_of_symmetry as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g4-position-and-direction/essential-pre.pdf",
+     "key": "g4-position-and-direction/essential-pre-key.pdf",
+     "pages": 2,
+     "minutes": 3,
+     "items": [
+      {
+       "id": "G4_G_2-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "4.G.A.3"
+       ],
+       "prompt": "Draw all the lines of symmetry. Write how many.",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "answer_full": "1",
+       "accept": [
+        "1"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Draw all the lines of symmetry. Write how many.\" Point to the picture. Read the answer line: \"blank lines\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Lines_of_symmetry",
+        "title": "Lines of symmetry",
+        "url": "/lessons/g4-lines-of-symmetry/",
+        "week": "W25",
+        "problem": "Exit ticket 1",
+        "helper": "sshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_2-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "4.G.A.3"
+       ],
+       "prompt": "Is the dashed line a line of symmetry? Circle Yes or No.",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "No",
+       "answer_full": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Is the dashed line a line of symmetry? Circle Yes or No.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Lines_of_symmetry",
+        "title": "Lines of symmetry",
+        "url": "/lessons/g4-lines-of-symmetry/",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "sshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_2-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "4.G.A.3"
+       ],
+       "prompt": "Draw the line of symmetry.",
+       "kind": "text",
+       "choices": [],
+       "answer": "1 vertical line from the top vertex",
+       "answer_full": "1 vertical line from the top vertex.",
+       "accept": [
+        "1 vertical line from the top vertex"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Draw the line of symmetry.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Lines_of_symmetry",
+        "title": "Lines of symmetry",
+        "url": "/lessons/g4-lines-of-symmetry/",
+        "week": "W25",
+        "problem": "You Do 1",
+        "helper": "sshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g4-position-and-direction/essential-post.pdf",
+     "key": "g4-position-and-direction/essential-post-key.pdf",
+     "pages": 2,
+     "minutes": 3,
+     "items": [
+      {
+       "id": "G4_G_2-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "4.G.A.3"
+       ],
+       "prompt": "Is the dashed line a line of symmetry? Circle Yes or No.",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "No",
+       "answer_full": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Is the dashed line a line of symmetry? Circle Yes or No.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Lines_of_symmetry",
+        "title": "Lines of symmetry",
+        "url": "/lessons/g4-lines-of-symmetry/",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "sshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_2-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "4.G.A.3"
+       ],
+       "prompt": "Draw all the lines of symmetry. Write how many.",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "answer_full": "1",
+       "accept": [
+        "1"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Draw all the lines of symmetry. Write how many.\" Point to the picture. Read the answer line: \"blank lines\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Lines_of_symmetry",
+        "title": "Lines of symmetry",
+        "url": "/lessons/g4-lines-of-symmetry/",
+        "week": "W25",
+        "problem": "Exit ticket 1",
+        "helper": "sshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_2-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "4.G.A.3"
+       ],
+       "prompt": "Is the dashed line a line of symmetry? Circle Yes or No.",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "Yes",
+       "answer_full": "Yes",
+       "accept": [
+        "Yes",
+        "yes"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Is the dashed line a line of symmetry? Circle Yes or No.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "source_lesson": {
+        "id": "G4_Lines_of_symmetry",
+        "title": "Lines of symmetry",
+        "url": "/lessons/g4-lines-of-symmetry/",
+        "week": "W25",
+        "problem": "You Do 2",
+        "helper": "sshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}
