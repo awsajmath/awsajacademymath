@@ -225,7 +225,9 @@
     function stageBox(k, e) {
       if (!k || !e) return null;
       const m = mainR(), mh = m.h - penOff, dw = deckW(), cw = camW(), sw = m.w - dw - cw, f = sizeOf(W[k] ? W[k].k : k, e);
-      if (bandE(e)) { const hh = Math.round(Math.min(mh * 0.6, Math.max(200, mh * f))); return { e, x: cw, w: sw, y: m.y + (e === 'top' ? 0 : mh - hh), h: hh }; }
+      // a band is at least as tall as its kit tool needs to show its drawing readable, without scrolling (tool_read)
+      const el = W[k] && W[k].el, pad = el && stHost.contains(el) && el.offsetHeight ? Math.max(0, stHost.offsetHeight - el.offsetHeight) : 18, want = el && el._tkWant ? (el._tkWant() || 0) + pad : 0;
+      if (bandE(e)) { const hh = Math.round(Math.min(mh * 0.62, Math.max(200, mh * f, want))); return { e, x: cw, w: sw, y: m.y + (e === 'top' ? 0 : mh - hh), h: hh }; }
       const ww = Math.round(Math.min(sw - 360, Math.max(320, sw * f)));
       return { e, y: m.y, h: mh, w: ww, x: e === 'left' ? cw : cw + sw - ww };
     }
@@ -483,7 +485,9 @@
       const w = W[kOf(id)], t = w && TOOLS[w.k];
       const full = w ? ((w.el.querySelector('.ph .pt') || {}).textContent || (t ? t[0] : w.k)).trim() : id;
       const lab = t ? t[0] : full, m = lab.match(/^([^\sA-Za-z0-9(]+)\s*(.*)$/);
-      return { icon: m ? m[1] : '🧰', name: (m ? m[2] : lab).replace(/\s*\(.*\)$/, '').trim() || full, full };
+      // a kit tool's short tab name (def.short: "Stick" for the counting stick), so two tools' tabs stay readable
+      const kd = w && window.AwsajTK && window.AwsajTK.defs[w.k], sh = kd && kd.short;
+      return { icon: m ? m[1] : '🧰', name: sh || (m ? m[2] : lab).replace(/\s*\(.*\)$/, '').trim() || full, full };
     }
     const iconOf = k => { const t = TOOLS[k], m = t && t[0].match(/^([^\sA-Za-z0-9(]+)/); return m ? m[1] : '🧰'; };
     const nameOf = k => { const t = TOOLS[k]; return t ? t[0].replace(/^[^\sA-Za-z0-9(]+\s*/, '').trim() : k; };
@@ -794,7 +798,10 @@
     }
     // fit each hosted tool to its box: the whole tool shows, the main controls at the top, no scroll if it can be helped
     function fitTool(w) {
-      const el = w.el; if (!el.isConnected || !el._setZ || (w.where !== 'tab' && w.where !== 'stage')) return;
+      const el = w.el;
+      // a band takes the height its kit tool asks for (tool_read): lay out again when the band is off by more than a little
+      if (el._tk && el.isConnected && w.where === 'stage' && stageW() === w.id && bandE(edgeOf(w.k))) { const b = curBox(), r = stHost.getBoundingClientRect(); if (b && Math.abs(b.h - r.height) > 3) layout(false); }
+      if (!el.isConnected || !el._setZ || (w.where !== 'tab' && w.where !== 'stage')) return;
       if (el._tk) return;                   // a kit tool is never scaled: it is redrawn to its box (tk.js, its ResizeObserver)
       const pb = el.querySelector('.pb2'); if (!pb || pb.style.display === 'none') return;
       if (w.where === 'tab' && !el.closest('.appane.on')) return;
@@ -1216,7 +1223,9 @@
         const best = bestList(), host = hostNote();
         const sup = host ? [...host.querySelectorAll('details.gsupport .gstool')].map(el => { try { return P.bestParse(el).list[0]; } catch (e) { return null; } }).filter(Boolean) : [];
         const mine = (L.tools || []).filter(k => TOOLS[k]);
-        const btn = c => toolBtn(c, 0, `<span class="pl">${PLACE_LBL[catPlace(c.k)] || ''}</span>`);
+        // a tool this problem has a set-up for opens with it (tk.js setupFor: best tools, support card, the old .gtools row)
+        const TK = window.AwsajTK, su = k => { try { return (TK && TK.setupFor && TK.wants(k) && TK.setupFor(k)) || { k }; } catch (e) { return { k }; } };
+        const btn = c => toolBtn(Object.keys(c).length > 1 ? c : su(c.k), 0, `<span class="pl">${PLACE_LBL[catPlace(c.k)] || ''}</span>`);
         const used = new Set(best.concat(sup).map(c => c.k));
         toolsPop.innerHTML = `<h6>★ Best for ${esc(curLabel())}</h6>${best.length ? best.slice(0, 3).map((c, i) => toolBtn(c, i + 1, `<span class="pl">${PLACE_LBL[catPlace(c.k)] || ''}</span>`)).join('') : '<p class="ap-none">No best tools for this problem yet.</p>'}` +
           (sup.length ? `<h6>Support card</h6>${sup.map(btn).join('')}` : '') +
@@ -1426,6 +1435,12 @@
       else if (e.key.startsWith('Arrow')) released = false;
     }, true);
     window.addEventListener('resize', () => { render(); layout(false); setTimeout(fitHosted, 60); });
+    // a band's kit tool asks for the height it needs (tk.js fit): lay out again (once per frame)
+    let wantQ = 0;
+    document.addEventListener('wy-want', e => {
+      const k = stageW(); if (!k || !W[k] || W[k].el !== e.target || !bandE(edgeOf(W[k].k))) return;
+      cancelAnimationFrame(wantQ); wantQ = requestAnimationFrame(() => { const b = curBox(), r = stHost.getBoundingClientRect(); if (b && Math.abs(b.h - r.height) > 3) layout(false); });
+    });
     // the page itself never scrolls (scrollIntoView on a problem frame could move it): the camera moves the pages
     window.addEventListener('scroll', () => { if (scrollX || scrollY) scrollTo(0, 0); });
     [document.documentElement, body, wrap].forEach(el => el.addEventListener('scroll', () => { if (el.scrollTop || el.scrollLeft) { el.scrollTop = 0; el.scrollLeft = 0; } }));

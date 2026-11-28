@@ -32,7 +32,7 @@
   const NAME = k => k === 'w' ? 'Whole' : 'Part ' + (+k.slice(1) + 1);
 
   const def = {
-    key: 'partwhole', aliases: ['factfamily'], title: 'Part-whole model', titleFor: key => key === 'factfamily' ? 'Fact family' : 'Part-whole model', icon: '🍒', place: 'tab', kit: 'Bar', headH: 0, winId: 'p-partwhole',
+    key: 'partwhole', aliases: ['factfamily'], title: 'Part-whole model', titleFor: key => key === 'factfamily' ? 'Fact family' : 'Part-whole model', icon: '🍒', place: 'tab', kit: 'Bar', headH: 0, winId: 'p-partwhole', fluid: 'both',
     winW: (ctx, AW) => Math.min(AW * 0.5, 760),
     init(cfg, ctx) {
       const ff = ctx.key === 'factfamily' || cfg.k === 'factfamily';
@@ -65,7 +65,12 @@
     summary: ctx => { const s = ctx.s, S = solved(s); return { whole: S.whole.v, parts: S.parts.map(p => p.v), facts: s.facts, counters: s.ctr, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     hidden(ctx, k) { return (this.isQk(ctx.s, k) || ctx.s.hid[k]) && !ctx.shown(k); },
     draw(ctx) {
-      const { s, v } = ctx, G = geo(s), S = solved(s), sel = ctx.sel || {};
+      // the facts go under the model or beside it, whichever lets the whole picture show bigger in its room (tool_read):
+      // the model is never shrunk to make room for the facts; text grows with A− / A+ (tz)
+      const { s, v } = ctx, G = geo(s), S = solved(s), sel = ctx.sel || {}, tz = ctx.z || 1, FS = facts(s), nf = FS.length;
+      const fc = nf > 4 ? 2 : 1, FW = 400, side = { W: W + 20 + fc * (FW + 12), H: Math.max(452, 40 + Math.ceil(nf / fc) * 78) }, below = { W, H: G.H }, rm = ctx.room();
+      const sc = L => Math.min(rm.w / L.W, (rm.h > 40 ? rm.h : 1e9) / L.H);
+      const beside = nf > 0 && rm.w > 60 && sc(side) > sc(below) * 1.05, VW = beside ? side.W : W, VH = beside ? side.H : G.H;
       let g = '';
       const edge = (x1, y1, r1, x2, y2, r2) => { const d = Math.hypot(x2 - x1, y2 - y1), ux = (x2 - x1) / d, uy = (y2 - y1) / d; return `<line class="pw-link" x1="${x1 + ux * r1}" y1="${y1 + uy * r1}" x2="${x2 - ux * r2}" y2="${y2 - uy * r2}"/>`; };
       G.xs.forEach(x => { g += edge(G.cx, G.wy, G.wr, x, G.py, G.pr); });
@@ -76,18 +81,20 @@
         if (s.ctr && !hid && Number.isInteger(n) && n > 0 && n <= 20) {
           const per = n <= 5 ? n : Math.ceil(n / Math.ceil(n / 5)), rows = Math.ceil(n / per), d = Math.min(r * 1.5 / per, r * 1.3 / rows, 30), rr = d * 0.4;
           for (let j = 0; j < n; j++) { const cx = x + ((j % per) - (per - 1) / 2) * d, cy = y + 16 + (Math.floor(j / per) - (rows - 1) / 2) * d; o += `<circle class="pw-dot" data-dot="${k}" cx="${cx}" cy="${cy}" r="${rr}"/>`; }
-          o += `<text x="${x}" y="${y - r * 0.62}" font-size="26" font-weight="700" text-anchor="middle" dominant-baseline="middle" class="t-ink" pointer-events="none">${esc(t)}</text>`;
-        } else o += W1.textSVG(x, y, t, hid ? 52 : W1.fitSize(t, r * 1.85, 46), hid ? 'qtxt' : 't-ink');
+          o += `<text x="${x}" y="${y - r * 0.62}" font-size="${Math.min(40, 30 * tz)}" font-weight="700" text-anchor="middle" dominant-baseline="middle" class="t-ink" pointer-events="none">${esc(t)}</text>`;
+        } else o += W1.textSVG(x, y, t, hid ? 52 * Math.min(tz, 1.3) : W1.fitSize(t, r * 1.85, Math.min(r * 0.8, 46 * tz)), hid ? 'qtxt' : 't-ink');
         return o + '</g>';
       };
       g += circ('w', G.cx, G.wy, G.wr, S.whole);
       S.parts.forEach((p, i) => { g += circ('p' + i, G.xs[i], G.py, G.pr, p); });
-      facts(s).forEach((f, i) => {
-        const x = i % 2 ? W / 2 + 12 : 40, y = G.fy + Math.floor(i / 2) * 78, w = W / 2 - 52, on = ctx.shown('f' + i);
-        g += `<g data-fact="${i}"><rect class="pw-fact${on ? '' : ' q'}" x="${x}" y="${y}" width="${w}" height="64" rx="14"/>` + W1.textSVG(x + w / 2, y + 32, on ? f : '?', on ? W1.fitSize(f, w, 32) : 36, on ? 't-ink' : 'qtxt') + '</g>';
+      const ff = Math.min(46, 32 * tz);
+      FS.forEach((f, i) => {
+        const rows = Math.ceil(nf / fc), x = beside ? W + 20 + Math.floor(i / rows) * (FW + 12) : i % 2 ? W / 2 + 12 : 40,
+          y = beside ? Math.max(20, (VH - rows * 78) / 2) + (i % rows) * 78 : G.fy + Math.floor(i / 2) * 78, w = beside ? FW : W / 2 - 52, on = ctx.shown('f' + i);
+        g += `<g data-fact="${i}"><rect class="pw-fact${on ? '' : ' q'}" x="${x}" y="${y}" width="${w}" height="64" rx="14"/>` + W1.textSVG(x + w / 2, y + 32, on ? f : '?', on ? W1.fitSize(f, w, ff) : 36 * Math.min(tz, 1.3), on ? 't-ink' : 'qtxt') + '</g>';
       });
-      v.box.innerHTML = `<svg viewBox="0 0 ${W} ${G.H}" xmlns="${NS}" role="img" aria-label="Part-whole model">${g}</svg>`;
-      size(ctx, W, G.H);
+      v.box.innerHTML = `<svg viewBox="0 0 ${VW} ${VH}" xmlns="${NS}" role="img" aria-label="Part-whole model">${g}</svg>`;
+      ctx.minFs = nf ? Math.min(ff, Math.min(40, 30 * tz)) : Math.min(40, 30 * tz); size(ctx, VW, VH);
     },
     parts: '[data-c], [data-fact]',
     partLabel: (ctx, el) => el.dataset.c ? NAME(el.dataset.c) : 'Fact ' + (+el.dataset.fact + 1),

@@ -95,7 +95,7 @@
         g += `<rect class="tf-frame${fsel === fi ? ' hi' : ''}" x="${x}" y="${y}" width="${G.fw}" height="${G.fh}" rx="6"/>`;
         const n = s.f.slice(fi * G.z, fi * G.z + G.z).filter(Boolean).length;
         g += `<g class="tf-fl" data-frame="${fi}"><rect x="${x}" y="${y + G.fh + 6}" width="${G.fw}" height="52" rx="12" class="fb-bar"/>` +
-          `<text x="${x + G.fw / 2}" y="${y + G.fh + 34}" font-size="24" text-anchor="middle" dominant-baseline="middle" class="tf-lab">${s.nf > 1 ? 'Frame ' + (fi + 1) : s.five ? 'Five frame' : 'Ten frame'}${n === G.z ? ' · full' : ''}</text></g>`;
+          `<text x="${x + G.fw / 2}" y="${y + G.fh + 33}" font-size="${Math.min(40, 28 * (ctx.z || 1))}" text-anchor="middle" dominant-baseline="middle" class="tf-lab">${s.nf > 1 ? 'Frame ' + (fi + 1) : s.five ? 'Five frame' : 'Ten frame'}${n === G.z ? ' · full' : ''}</text></g>`;
       }
       s.f.forEach((c, i) => {
         const [bx, by] = G.box(i);
@@ -108,7 +108,7 @@
           `<circle cx="${cx}" cy="${cy}" r="${r}" class="tf-c${c}"${cc ? ` style="fill:${cc}"` : ''}/><ellipse class="tf-shine" cx="${cx - r * 0.32}" cy="${cy - r * 0.38}" rx="${r * 0.34}" ry="${r * 0.2}" transform="rotate(-30 ${cx - r * 0.32} ${cy - r * 0.38})"/></g>`;
       });
       v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="${s.five ? 'Five' : 'Ten'} frame">${g}</svg>`;
-      size(ctx, G.W, G.H);
+      ctx.minFs = Math.min(40, 28 * (ctx.z || 1)); size(ctx, G.W, G.H);
       if (!v.head.innerHTML) v.head.innerHTML = `<div class="wy-colh w1-colh" style="left:0;width:100%"><button type="button" class="wy-step" data-d="-1" title="Take away 1 counter" aria-label="Take away 1 counter">${icon('minus')}</button>` +
         `<span>Counters</span><button type="button" class="wy-step" data-d="1" title="Add 1 counter" aria-label="Add 1 counter">${icon('plus')}</button></div>`;
     },
