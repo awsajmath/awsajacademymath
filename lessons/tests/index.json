@@ -200,8 +200,344 @@
  "unit_tests": {
   "about": "Curriculum unit tests, one per unit in three versions (Tim, 28 Nov). Built by lessons/_kit/render_unit_test.py.",
   "generated": "2026-11-28",
-  "layout": "1 PASS, 20 WARN only, 0 FAIL of 21 printed tests and rungs",
+  "layout": "7 PASS, 92 WARN only, 0 FAIL of 99 printed tests and rungs",
   "units": [
+   {
+    "unit": "K.CC.1",
+    "name": "Place Value within 10",
+    "files": {
+     "intervention": "k-place-value-within-10/intervention.pdf",
+     "intervention_html": "k-place-value-within-10/intervention.html",
+     "intervention_key": "k-place-value-within-10/intervention-key.pdf",
+     "intervention_key_html": "k-place-value-within-10/intervention-key.html",
+     "priority": "k-place-value-within-10/priority.pdf",
+     "priority_html": "k-place-value-within-10/priority.html",
+     "priority_key": "k-place-value-within-10/priority-key.pdf",
+     "priority_key_html": "k-place-value-within-10/priority-key.html",
+     "normal": "k-place-value-within-10/normal.pdf",
+     "normal_html": "k-place-value-within-10/normal.html",
+     "normal_key": "k-place-value-within-10/normal-key.pdf",
+     "normal_key_html": "k-place-value-within-10/normal-key.html"
+    },
+    "tracks": {
+     "intervention": {
+      "lessons": [
+       "K_Count_objects",
+       "K_Count_objects_from_a_larger_group",
+       "K_Represent_objects",
+       "K_Count_on_from_any_number",
+       "K_1_more",
+       "K_Count_backwards_within_10",
+       "K_1_less",
+       "K_Compare_groups_by_matching",
+       "K_Less_than_greater_than_equal_to",
+       "K_Compare_numbers",
+       "K_The_number_line"
+      ],
+      "items": 11,
+      "test_week": "W05"
+     },
+     "priority": {
+      "lessons": [
+       "K_Count_objects",
+       "K_Count_objects_from_a_larger_group",
+       "K_Represent_objects",
+       "K_Recognise_numbers_as_words",
+       "K_Count_on_from_any_number",
+       "K_1_more",
+       "K_Count_backwards_within_10",
+       "K_1_less",
+       "K_Compare_groups_by_matching",
+       "K_Fewer_more_same",
+       "K_Less_than_greater_than_equal_to",
+       "K_Compare_numbers",
+       "K_Order_objects_and_numbers",
+       "K_The_number_line"
+      ],
+      "items": 14,
+      "test_week": "W05"
+     },
+     "normal": {
+      "lessons": [
+       "K_Count_objects",
+       "K_Count_objects_from_a_larger_group",
+       "K_Represent_objects",
+       "K_Recognise_numbers_as_words",
+       "K_Count_on_from_any_number",
+       "K_1_more",
+       "K_Count_backwards_within_10",
+       "K_1_less",
+       "K_Compare_groups_by_matching",
+       "K_Fewer_more_same",
+       "K_Less_than_greater_than_equal_to",
+       "K_Compare_numbers",
+       "K_Order_objects_and_numbers",
+       "K_The_number_line"
+      ],
+      "items": 14,
+      "test_week": "W05"
+     }
+    }
+   },
+   {
+    "unit": "K.CC.2",
+    "name": "Place Value within 20",
+    "files": {
+     "intervention": "k-place-value-within-20/intervention.pdf",
+     "intervention_html": "k-place-value-within-20/intervention.html",
+     "intervention_key": "k-place-value-within-20/intervention-key.pdf",
+     "intervention_key_html": "k-place-value-within-20/intervention-key.html",
+     "priority": "k-place-value-within-20/priority.pdf",
+     "priority_html": "k-place-value-within-20/priority.html",
+     "priority_key": "k-place-value-within-20/priority-key.pdf",
+     "priority_key_html": "k-place-value-within-20/priority-key.html",
+     "normal": "k-place-value-within-20/normal.pdf",
+     "normal_html": "k-place-value-within-20/normal.html",
+     "normal_key": "k-place-value-within-20/normal-key.pdf",
+     "normal_key_html": "k-place-value-within-20/normal-key.html"
+    },
+    "tracks": {
+     "intervention": {
+      "lessons": [
+       "K_Count_within_20",
+       "K_1_more_and_1_less",
+       "K_The_number_line_to_20",
+       "K_Compare_numbers_to_20",
+       "K_Order_numbers_to_20"
+      ],
+      "items": 5,
+      "test_week": "W07"
+     },
+     "priority": {
+      "lessons": [
+       "K_Count_within_20",
+       "K_1_more_and_1_less",
+       "K_The_number_line_to_20",
+       "K_Use_a_number_line_to_20",
+       "K_Estimate_on_a_number_line_to_20",
+       "K_Compare_numbers_to_20",
+       "K_Order_numbers_to_20"
+      ],
+      "items": 7,
+      "test_week": "W07"
+     },
+     "normal": {
+      "lessons": [
+       "K_Count_within_20",
+       "K_1_more_and_1_less",
+       "K_The_number_line_to_20",
+       "K_Use_a_number_line_to_20",
+       "K_Estimate_on_a_number_line_to_20",
+       "K_Compare_numbers_to_20",
+       "K_Order_numbers_to_20"
+      ],
+      "items": 7,
+      "test_week": "W07"
+     }
+    }
+   },
+   {
+    "unit": "K.G.1",
+    "name": "Shape",
+    "files": {
+     "intervention": "k-shape/intervention.pdf",
+     "intervention_html": "k-shape/intervention.html",
+     "intervention_key": "k-shape/intervention-key.pdf",
+     "intervention_key_html": "k-shape/intervention-key.html",
+     "priority": "k-shape/priority.pdf",
+     "priority_html": "k-shape/priority.html",
+     "priority_key": "k-shape/priority-key.pdf",
+     "priority_key_html": "k-shape/priority-key.html",
+     "normal": "k-shape/normal.pdf",
+     "normal_html": "k-shape/normal.html",
+     "normal_key": "k-shape/normal-key.pdf",
+     "normal_key_html": "k-shape/normal-key.html"
+    },
+    "tracks": {
+     "intervention": {
+      "lessons": [
+       "K_Recognise_and_name_3D_shapes",
+       "K_Recognise_and_name_2D_shapes",
+       "K_Build_and_draw_shapes",
+       "K_Compose_shapes"
+      ],
+      "items": 8,
+      "test_week": "W30"
+     },
+     "priority": {
+      "lessons": [
+       "K_Recognise_and_name_3D_shapes",
+       "K_Sort_3D_shapes",
+       "K_Recognise_and_name_2D_shapes",
+       "K_Sort_2D_shapes",
+       "K_Build_and_draw_shapes",
+       "K_Compose_shapes"
+      ],
+      "items": 6,
+      "test_week": "W30"
+     },
+     "normal": {
+      "lessons": [
+       "K_Recognise_and_name_3D_shapes",
+       "K_Sort_3D_shapes",
+       "K_Recognise_and_name_2D_shapes",
+       "K_Sort_2D_shapes",
+       "K_Patterns_with_2D_and_3D_shapes",
+       "K_Build_and_draw_shapes",
+       "K_Compose_shapes"
+      ],
+      "items": 7,
+      "test_week": "W29"
+     }
+    }
+   },
+   {
+    "unit": "K.G.3",
+    "name": "Position and Direction",
+    "files": {
+     "intervention": "k-position-and-direction/intervention.pdf",
+     "intervention_html": "k-position-and-direction/intervention.html",
+     "intervention_key": "k-position-and-direction/intervention-key.pdf",
+     "intervention_key_html": "k-position-and-direction/intervention-key.html",
+     "priority": "k-position-and-direction/priority.pdf",
+     "priority_html": "k-position-and-direction/priority.html",
+     "priority_key": "k-position-and-direction/priority-key.pdf",
+     "priority_key_html": "k-position-and-direction/priority-key.html",
+     "normal": "k-position-and-direction/normal.pdf",
+     "normal_html": "k-position-and-direction/normal.html",
+     "normal_key": "k-position-and-direction/normal-key.pdf",
+     "normal_key_html": "k-position-and-direction/normal-key.html"
+    },
+    "tracks": {
+     "intervention": {
+      "lessons": [
+       "K_Describe_position_left_and_right",
+       "K_Describe_position_forwards_and_backwards",
+       "K_Describe_position_above_and_below"
+      ],
+      "items": 6,
+      "test_week": "W27"
+     },
+     "priority": {
+      "lessons": [
+       "K_Describe_position_left_and_right",
+       "K_Describe_position_forwards_and_backwards",
+       "K_Describe_position_above_and_below",
+       "K_Ordinal_numbers"
+      ],
+      "items": 8,
+      "test_week": "W27"
+     },
+     "normal": {
+      "lessons": [
+       "K_Describe_turns",
+       "K_Describe_position_left_and_right",
+       "K_Describe_position_forwards_and_backwards",
+       "K_Describe_position_above_and_below",
+       "K_Ordinal_numbers"
+      ],
+      "items": 5,
+      "test_week": "W27"
+     }
+    }
+   },
+   {
+    "unit": "K.MD.1",
+    "name": "Length and Height",
+    "files": {
+     "intervention": "k-length-and-height/intervention.pdf",
+     "intervention_html": "k-length-and-height/intervention.html",
+     "intervention_key": "k-length-and-height/intervention-key.pdf",
+     "intervention_key_html": "k-length-and-height/intervention-key.html",
+     "priority": "k-length-and-height/priority.pdf",
+     "priority_html": "k-length-and-height/priority.html",
+     "priority_key": "k-length-and-height/priority-key.pdf",
+     "priority_key_html": "k-length-and-height/priority-key.html",
+     "normal": "k-length-and-height/normal.pdf",
+     "normal_html": "k-length-and-height/normal.html",
+     "normal_key": "k-length-and-height/normal-key.pdf",
+     "normal_key_html": "k-length-and-height/normal-key.html"
+    },
+    "tracks": {
+     "intervention": {
+      "lessons": [
+       "K_Sort_count_find_total",
+       "K_Compare_lengths_and_heights"
+      ],
+      "items": 4,
+      "test_week": "W21"
+     },
+     "priority": {
+      "lessons": [
+       "K_Sort_count_find_total",
+       "K_Compare_lengths_and_heights"
+      ],
+      "items": 4,
+      "test_week": "W21"
+     },
+     "normal": {
+      "lessons": [
+       "K_Sort_count_find_total",
+       "K_Compare_lengths_and_heights"
+      ],
+      "items": 4,
+      "test_week": "W21"
+     }
+    }
+   },
+   {
+    "unit": "K.MD.2",
+    "name": "Mass and Volume",
+    "files": {
+     "intervention": "k-mass-and-volume/intervention.pdf",
+     "intervention_html": "k-mass-and-volume/intervention.html",
+     "intervention_key": "k-mass-and-volume/intervention-key.pdf",
+     "intervention_key_html": "k-mass-and-volume/intervention-key.html",
+     "priority": "k-mass-and-volume/priority.pdf",
+     "priority_html": "k-mass-and-volume/priority.html",
+     "priority_key": "k-mass-and-volume/priority-key.pdf",
+     "priority_key_html": "k-mass-and-volume/priority-key.html",
+     "normal": "k-mass-and-volume/normal.pdf",
+     "normal_html": "k-mass-and-volume/normal.html",
+     "normal_key": "k-mass-and-volume/normal-key.pdf",
+     "normal_key_html": "k-mass-and-volume/normal-key.html"
+    },
+    "tracks": {
+     "intervention": {
+      "lessons": [
+       "K_Heavier_and_lighter",
+       "K_Compare_mass",
+       "K_Compare_capacity"
+      ],
+      "items": 6,
+      "test_week": "W25"
+     },
+     "priority": {
+      "lessons": [
+       "K_Heavier_and_lighter",
+       "K_Measure_mass",
+       "K_Compare_mass",
+       "K_Measure_capacity",
+       "K_Compare_capacity"
+      ],
+      "items": 5,
+      "test_week": "W25"
+     },
+     "normal": {
+      "lessons": [
+       "K_Heavier_and_lighter",
+       "K_Measure_mass",
+       "K_Compare_mass",
+       "K_Full_and_empty",
+       "K_Compare_volume",
+       "K_Measure_capacity",
+       "K_Compare_capacity"
+      ],
+      "items": 7,
+      "test_week": "W25"
+     }
+    }
+   },
    {
     "unit": "K.NBT.1",
     "name": "Place Value within 50",
@@ -321,6 +657,545 @@
     }
    },
    {
+    "unit": "K.OA.1",
+    "name": "Addition and Subtraction within 10",
+    "files": {
+     "intervention": "k-addition-and-subtraction-within-10/intervention.pdf",
+     "intervention_html": "k-addition-and-subtraction-within-10/intervention.html",
+     "intervention_key": "k-addition-and-subtraction-within-10/intervention-key.pdf",
+     "intervention_key_html": "k-addition-and-subtraction-within-10/intervention-key.html",
+     "priority": "k-addition-and-subtraction-within-10/priority.pdf",
+     "priority_html": "k-addition-and-subtraction-within-10/priority.html",
+     "priority_key": "k-addition-and-subtraction-within-10/priority-key.pdf",
+     "priority_key_html": "k-addition-and-subtraction-within-10/priority-key.html",
+     "normal": "k-addition-and-subtraction-within-10/normal.pdf",
+     "normal_html": "k-addition-and-subtraction-within-10/normal.html",
+     "normal_key": "k-addition-and-subtraction-within-10/normal-key.pdf",
+     "normal_key_html": "k-addition-and-subtraction-within-10/normal-key.html"
+    },
+    "tracks": {
+     "intervention": {
+      "lessons": [
+       "K_Part_whole_model",
+       "K_Write_number_sentences",
+       "K_Fact_families_addition_facts",
+       "K_Number_bonds_within_10",
+       "K_Systematic_number_bonds_within_10",
+       "K_Number_bonds_to_10",
+       "K_Addition_add_together",
+       "K_Addition_add_more",
+       "K_Subtraction_find_a_part",
+       "K_Subtraction_take_away_cross_out",
+       "K_Subtraction_take_away_How_many_left",
+       "K_Add_or_subtract_1_or_2"
+      ],
+      "items": 12,
+      "test_week": "W16"
+     },
+     "priority": {
+      "lessons": [
+       "K_Introduce_parts_and_wholes",
+       "K_Part_whole_model",
+       "K_Write_number_sentences",
+       "K_Fact_families_addition_facts",
+       "K_Number_bonds_within_10",
+       "K_Systematic_number_bonds_within_10",
+       "K_Number_bonds_to_10",
+       "K_Addition_add_together",
+       "K_Addition_add_more",
+       "K_Addition_problems",
+       "K_Find_a_part",
+       "K_Fact_families_the_eight_facts",
+       "K_Subtraction_find_a_part",
+       "K_Subtraction_take_away_cross_out",
+       "K_Subtraction_take_away_How_many_left",
+       "K_Subtraction_on_a_number_line",
+       "K_Add_or_subtract_1_or_2"
+      ],
+      "items": 17,
+      "test_week": "W16"
+     },
+     "normal": {
+      "lessons": [
+       "K_Introduce_parts_and_wholes",
+       "K_Part_whole_model",
+       "K_Write_number_sentences",
+       "K_Fact_families_addition_facts",
+       "K_Number_bonds_within_10",
+       "K_Systematic_number_bonds_within_10",
+       "K_Number_bonds_to_10",
+       "K_Addition_add_together",
+       "K_Addition_add_more",
+       "K_Addition_problems",
+       "K_Find_a_part",
+       "K_Fact_families_the_eight_facts",
+       "K_Subtraction_find_a_part",
+       "K_Subtraction_take_away_cross_out",
+       "K_Subtraction_take_away_How_many_left",
+       "K_Subtraction_on_a_number_line",
+       "K_Add_or_subtract_1_or_2"
+      ],
+      "items": 17,
+      "test_week": "W15"
+     }
+    }
+   },
+   {
+    "unit": "K.OA.2",
+    "name": "Addition and Subtraction within 20",
+    "files": {
+     "intervention": "k-addition-and-subtraction-within-20/intervention.pdf",
+     "intervention_html": "k-addition-and-subtraction-within-20/intervention.html",
+     "intervention_key": "k-addition-and-subtraction-within-20/intervention-key.pdf",
+     "intervention_key_html": "k-addition-and-subtraction-within-20/intervention-key.html",
+     "priority": "k-addition-and-subtraction-within-20/priority.pdf",
+     "priority_html": "k-addition-and-subtraction-within-20/priority.html",
+     "priority_key": "k-addition-and-subtraction-within-20/priority-key.pdf",
+     "priority_key_html": "k-addition-and-subtraction-within-20/priority-key.html",
+     "normal": "k-addition-and-subtraction-within-20/normal.pdf",
+     "normal_html": "k-addition-and-subtraction-within-20/normal.html",
+     "normal_key": "k-addition-and-subtraction-within-20/normal-key.pdf",
+     "normal_key_html": "k-addition-and-subtraction-within-20/normal-key.html"
+    },
+    "tracks": {
+     "intervention": {
+      "lessons": [
+       "K_Add_subtract_within_5_column",
+       "K_Add_by_counting_on_within_20",
+       "K_Doubles",
+       "K_Subtraction_counting_back",
+       "K_Subtraction_finding_the_difference"
+      ],
+      "items": 5,
+      "test_week": "W18"
+     },
+     "priority": {
+      "lessons": [
+       "K_Add_subtract_within_5_column",
+       "K_Add_by_counting_on_within_20",
+       "K_Doubles",
+       "K_Subtraction_counting_back",
+       "K_Subtraction_finding_the_difference"
+      ],
+      "items": 5,
+      "test_week": "W18"
+     },
+     "normal": {
+      "lessons": [
+       "K_Add_subtract_within_5_column",
+       "K_Add_by_counting_on_within_20",
+       "K_Doubles",
+       "K_Subtraction_counting_back",
+       "K_Subtraction_finding_the_difference",
+       "K_Missing_number_problems"
+      ],
+      "items": 6,
+      "test_week": "W17"
+     }
+    }
+   },
+   {
+    "unit": "K.OA.3",
+    "name": "Multiplication and Division",
+    "files": {
+     "intervention": "k-multiplication-and-division/intervention.pdf",
+     "intervention_html": "k-multiplication-and-division/intervention.html",
+     "intervention_key": "k-multiplication-and-division/intervention-key.pdf",
+     "intervention_key_html": "k-multiplication-and-division/intervention-key.html",
+     "priority": "k-multiplication-and-division/priority.pdf",
+     "priority_html": "k-multiplication-and-division/priority.html",
+     "priority_key": "k-multiplication-and-division/priority-key.pdf",
+     "priority_key_html": "k-multiplication-and-division/priority-key.html",
+     "normal": "k-multiplication-and-division/normal.pdf",
+     "normal_html": "k-multiplication-and-division/normal.html",
+     "normal_key": "k-multiplication-and-division/normal-key.pdf",
+     "normal_key_html": "k-multiplication-and-division/normal-key.html"
+    },
+    "tracks": {
+     "intervention": {
+      "lessons": [
+       "K_Count_in_10s"
+      ],
+      "items": 2,
+      "test_week": "W17"
+     },
+     "priority": {
+      "lessons": [
+       "K_Count_in_10s"
+      ],
+      "items": 2,
+      "test_week": "W17"
+     },
+     "normal": {
+      "lessons": [
+       "K_Count_in_10s",
+       "K_Make_doubles"
+      ],
+      "items": 4,
+      "test_week": "W17"
+     }
+    }
+   },
+   {
+    "unit": "G1.G.1",
+    "name": "Shape",
+    "files": {
+     "intervention": "g1-shape/intervention.pdf",
+     "intervention_html": "g1-shape/intervention.html",
+     "intervention_key": "g1-shape/intervention-key.pdf",
+     "intervention_key_html": "g1-shape/intervention-key.html",
+     "priority": "g1-shape/priority.pdf",
+     "priority_html": "g1-shape/priority.html",
+     "priority_key": "g1-shape/priority-key.pdf",
+     "priority_key_html": "g1-shape/priority-key.html",
+     "normal": "g1-shape/normal.pdf",
+     "normal_html": "g1-shape/normal.html",
+     "normal_key": "g1-shape/normal-key.pdf",
+     "normal_key_html": "g1-shape/normal-key.html"
+    },
+    "tracks": {
+     "intervention": {
+      "lessons": [
+       "G1_Count_sides_on_2D_shapes",
+       "G1_Count_vertices_on_2D_shapes",
+       "G1_Sort_2D_shapes",
+       "G1_Make_patterns_with_2D_and_3D_shapes",
+       "G1_Recognise_2D_and_3D_shapes"
+      ],
+      "items": 10,
+      "test_week": "W15"
+     },
+     "priority": {
+      "lessons": [
+       "G1_Count_sides_on_2D_shapes",
+       "G1_Count_vertices_on_2D_shapes",
+       "G1_Sort_2D_shapes",
+       "G1_Count_faces_on_3D_shapes",
+       "G1_Sort_3D_shapes",
+       "G1_Make_patterns_with_2D_and_3D_shapes",
+       "G1_Recognise_2D_and_3D_shapes"
+      ],
+      "items": 7,
+      "test_week": "W15"
+     },
+     "normal": {
+      "lessons": [
+       "G1_Count_sides_on_2D_shapes",
+       "G1_Count_vertices_on_2D_shapes",
+       "G1_Draw_2D_shapes",
+       "G1_Sort_2D_shapes",
+       "G1_Count_faces_on_3D_shapes",
+       "G1_Count_edges_on_3D_shapes",
+       "G1_Count_vertices_on_3D_shapes",
+       "G1_Sort_3D_shapes",
+       "G1_Make_patterns_with_2D_and_3D_shapes",
+       "G1_Recognise_2D_and_3D_shapes"
+      ],
+      "items": 10,
+      "test_week": "W15"
+     }
+    }
+   },
+   {
+    "unit": "G1.G.2",
+    "name": "Fractions",
+    "files": {
+     "intervention": "g1-fractions/intervention.pdf",
+     "intervention_html": "g1-fractions/intervention.html",
+     "intervention_key": "g1-fractions/intervention-key.pdf",
+     "intervention_key_html": "g1-fractions/intervention-key.html",
+     "priority": "g1-fractions/priority.pdf",
+     "priority_html": "g1-fractions/priority.html",
+     "priority_key": "g1-fractions/priority-key.pdf",
+     "priority_key_html": "g1-fractions/priority-key.html",
+     "normal": "g1-fractions/normal.pdf",
+     "normal_html": "g1-fractions/normal.html",
+     "normal_key": "g1-fractions/normal-key.pdf",
+     "normal_key_html": "g1-fractions/normal-key.html"
+    },
+    "tracks": {
+     "intervention": {
+      "lessons": [
+       "G1_Introduction_to_parts_and_whole",
+       "G1_Equal_and_unequal_parts",
+       "G1_Recognise_a_half",
+       "G1_Find_a_half",
+       "G1_Recognise_a_quarter",
+       "G1_Find_a_quarter",
+       "G1_Find_the_whole",
+       "G1_Recognise_three_quarters"
+      ],
+      "items": 8,
+      "test_week": "W19"
+     },
+     "priority": {
+      "lessons": [
+       "G1_Introduction_to_parts_and_whole",
+       "G1_Equal_and_unequal_parts",
+       "G1_Recognise_a_half",
+       "G1_Find_a_half",
+       "G1_Recognise_a_quarter",
+       "G1_Find_a_quarter",
+       "G1_Find_the_whole",
+       "G1_Unit_fractions",
+       "G1_Recognise_three_quarters"
+      ],
+      "items": 9,
+      "test_week": "W19"
+     },
+     "normal": {
+      "lessons": [
+       "G1_Introduction_to_parts_and_whole",
+       "G1_Equal_and_unequal_parts",
+       "G1_Recognise_a_half",
+       "G1_Find_a_half",
+       "G1_Recognise_a_quarter",
+       "G1_Find_a_quarter",
+       "G1_Find_the_whole",
+       "G1_Unit_fractions",
+       "G1_Recognise_three_quarters"
+      ],
+      "items": 9,
+      "test_week": "W18"
+     }
+    }
+   },
+   {
+    "unit": "G1.G.3",
+    "name": "Position and Direction",
+    "files": {
+     "intervention": "g1-position-and-direction/intervention.pdf",
+     "intervention_html": "g1-position-and-direction/intervention.html",
+     "intervention_key": "g1-position-and-direction/intervention-key.pdf",
+     "intervention_key_html": "g1-position-and-direction/intervention-key.html",
+     "priority": "g1-position-and-direction/priority.pdf",
+     "priority_html": "g1-position-and-direction/priority.html",
+     "priority_key": "g1-position-and-direction/priority-key.pdf",
+     "priority_key_html": "g1-position-and-direction/priority-key.html",
+     "normal": "g1-position-and-direction/normal.pdf",
+     "normal_html": "g1-position-and-direction/normal.html",
+     "normal_key": "g1-position-and-direction/normal-key.pdf",
+     "normal_key_html": "g1-position-and-direction/normal-key.html"
+    },
+    "tracks": {
+     "intervention": {
+      "lessons": [
+       "G1_Compose_and_recompose_shapes",
+       "G1_Language_of_position",
+       "G1_Describe_turns"
+      ],
+      "items": 6,
+      "test_week": "W20"
+     },
+     "priority": {
+      "lessons": [
+       "G1_Compose_and_recompose_shapes",
+       "G1_Language_of_position",
+       "G1_Describe_movement",
+       "G1_Describe_turns"
+      ],
+      "items": 8,
+      "test_week": "W20"
+     },
+     "normal": {
+      "lessons": [
+       "G1_Compose_and_recompose_shapes",
+       "G1_Language_of_position",
+       "G1_Describe_movement",
+       "G1_Describe_turns",
+       "G1_Describe_movement_and_turns",
+       "G1_Shape_patterns_with_turns"
+      ],
+      "items": 12,
+      "test_week": "W20"
+     }
+    }
+   },
+   {
+    "unit": "G1.MD.2",
+    "name": "Length and Height",
+    "files": {
+     "intervention": "g1-length-and-height/intervention.pdf",
+     "intervention_html": "g1-length-and-height/intervention.html",
+     "intervention_key": "g1-length-and-height/intervention-key.pdf",
+     "intervention_key_html": "g1-length-and-height/intervention-key.html",
+     "priority": "g1-length-and-height/priority.pdf",
+     "priority_html": "g1-length-and-height/priority.html",
+     "priority_key": "g1-length-and-height/priority-key.pdf",
+     "priority_key_html": "g1-length-and-height/priority-key.html",
+     "normal": "g1-length-and-height/normal.pdf",
+     "normal_html": "g1-length-and-height/normal.html",
+     "normal_key": "g1-length-and-height/normal-key.pdf",
+     "normal_key_html": "g1-length-and-height/normal-key.html"
+    },
+    "tracks": {
+     "intervention": {
+      "lessons": [
+       "G1_Measure_in_centimetres",
+       "G1_Compare_lengths_and_heights",
+       "G1_Order_lengths_and_heights"
+      ],
+      "items": 6,
+      "test_week": "W22"
+     },
+     "priority": {
+      "lessons": [
+       "G1_Measure_in_centimetres",
+       "G1_Compare_lengths_and_heights",
+       "G1_Order_lengths_and_heights"
+      ],
+      "items": 6,
+      "test_week": "W21"
+     },
+     "normal": {
+      "lessons": [
+       "G1_Measure_in_centimetres",
+       "G1_Compare_lengths_and_heights",
+       "G1_Order_lengths_and_heights"
+      ],
+      "items": 6,
+      "test_week": "W21"
+     }
+    }
+   },
+   {
+    "unit": "G1.MD.3",
+    "name": "Mass, Capacity and Temperature",
+    "files": {
+     "intervention": "g1-mass-capacity-and-temperature/intervention.pdf",
+     "intervention_html": "g1-mass-capacity-and-temperature/intervention.html",
+     "intervention_key": "g1-mass-capacity-and-temperature/intervention-key.pdf",
+     "intervention_key_html": "g1-mass-capacity-and-temperature/intervention-key.html",
+     "priority": "g1-mass-capacity-and-temperature/priority.pdf",
+     "priority_html": "g1-mass-capacity-and-temperature/priority.html",
+     "priority_key": "g1-mass-capacity-and-temperature/priority-key.pdf",
+     "priority_key_html": "g1-mass-capacity-and-temperature/priority-key.html",
+     "normal": "g1-mass-capacity-and-temperature/normal.pdf",
+     "normal_html": "g1-mass-capacity-and-temperature/normal.html",
+     "normal_key": "g1-mass-capacity-and-temperature/normal-key.pdf",
+     "normal_key_html": "g1-mass-capacity-and-temperature/normal-key.html"
+    },
+    "tracks": {
+     "intervention": {
+      "lessons": [
+       "G1_Compare_mass",
+       "G1_Compare_volume_and_capacity"
+      ],
+      "items": 4,
+      "test_week": "W23"
+     },
+     "priority": {
+      "lessons": [
+       "G1_Compare_mass",
+       "G1_Compare_volume_and_capacity"
+      ],
+      "items": 4,
+      "test_week": "W22"
+     },
+     "normal": {
+      "lessons": [
+       "G1_Compare_mass",
+       "G1_Compare_volume_and_capacity"
+      ],
+      "items": 4,
+      "test_week": "W22"
+     }
+    }
+   },
+   {
+    "unit": "G1.MD.4",
+    "name": "Time",
+    "files": {
+     "intervention": "g1-time/intervention.pdf",
+     "intervention_html": "g1-time/intervention.html",
+     "intervention_key": "g1-time/intervention-key.pdf",
+     "intervention_key_html": "g1-time/intervention-key.html",
+     "priority": "g1-time/priority.pdf",
+     "priority_html": "g1-time/priority.html",
+     "priority_key": "g1-time/priority-key.pdf",
+     "priority_key_html": "g1-time/priority-key.html",
+     "normal": "g1-time/normal.pdf",
+     "normal_html": "g1-time/normal.html",
+     "normal_key": "g1-time/normal-key.pdf",
+     "normal_key_html": "g1-time/normal-key.html"
+    },
+    "tracks": {
+     "intervention": {
+      "lessons": [
+       "G1_Oclock_and_half_past"
+      ],
+      "items": 2,
+      "test_week": "W23"
+     },
+     "priority": {
+      "lessons": [
+       "G1_Oclock_and_half_past"
+      ],
+      "items": 2,
+      "test_week": "W23"
+     },
+     "normal": {
+      "lessons": [
+       "G1_Oclock_and_half_past",
+       "G1_Hours_in_a_day",
+       "G1_Minutes_in_an_hour"
+      ],
+      "items": 6,
+      "test_week": "W23"
+     }
+    }
+   },
+   {
+    "unit": "G1.MD.5",
+    "name": "Statistics",
+    "files": {
+     "intervention": "g1-statistics/intervention.pdf",
+     "intervention_html": "g1-statistics/intervention.html",
+     "intervention_key": "g1-statistics/intervention-key.pdf",
+     "intervention_key_html": "g1-statistics/intervention-key.html",
+     "priority": "g1-statistics/priority.pdf",
+     "priority_html": "g1-statistics/priority.html",
+     "priority_key": "g1-statistics/priority-key.pdf",
+     "priority_key_html": "g1-statistics/priority-key.html",
+     "normal": "g1-statistics/normal.pdf",
+     "normal_html": "g1-statistics/normal.html",
+     "normal_key": "g1-statistics/normal-key.pdf",
+     "normal_key_html": "g1-statistics/normal-key.html"
+    },
+    "tracks": {
+     "intervention": {
+      "lessons": [
+       "G1_Make_tally_charts",
+       "G1_Draw_pictograms_1_1",
+       "G1_Interpret_pictograms_1_1"
+      ],
+      "items": 6,
+      "test_week": "W25"
+     },
+     "priority": {
+      "lessons": [
+       "G1_Make_tally_charts",
+       "G1_Tables",
+       "G1_Draw_pictograms_1_1",
+       "G1_Interpret_pictograms_1_1"
+      ],
+      "items": 8,
+      "test_week": "W25"
+     },
+     "normal": {
+      "lessons": [
+       "G1_Make_tally_charts",
+       "G1_Tables",
+       "G1_Block_diagrams",
+       "G1_Draw_pictograms_1_1",
+       "G1_Interpret_pictograms_1_1"
+      ],
+      "items": 10,
+      "test_week": "W25"
+     }
+    }
+   },
+   {
     "unit": "G1.NBT.1",
     "name": "Place Value",
     "files": {
@@ -404,6 +1279,405 @@
     }
    },
    {
+    "unit": "G1.OA.1",
+    "name": "Addition and Subtraction",
+    "files": {
+     "intervention": "g1-addition-and-subtraction/intervention.pdf",
+     "intervention_html": "g1-addition-and-subtraction/intervention.html",
+     "intervention_key": "g1-addition-and-subtraction/intervention-key.pdf",
+     "intervention_key_html": "g1-addition-and-subtraction/intervention-key.html",
+     "priority": "g1-addition-and-subtraction/priority.pdf",
+     "priority_html": "g1-addition-and-subtraction/priority.html",
+     "priority_key": "g1-addition-and-subtraction/priority-key.pdf",
+     "priority_key_html": "g1-addition-and-subtraction/priority-key.html",
+     "normal": "g1-addition-and-subtraction/normal.pdf",
+     "normal_html": "g1-addition-and-subtraction/normal.html",
+     "normal_key": "g1-addition-and-subtraction/normal-key.pdf",
+     "normal_key_html": "g1-addition-and-subtraction/normal-key.html"
+    },
+    "tracks": {
+     "intervention": {
+      "lessons": [
+       "G1_Bonds_to_10",
+       "G1_Fact_families_addition_and_subtraction_bonds_within_20",
+       "G1_Add_by_making_10",
+       "G1_Subtract_across_10",
+       "G1_Missing_number_problems",
+       "G1_Word_problems_within_20_bar_models"
+      ],
+      "items": 12,
+      "test_week": "W04"
+     },
+     "priority": {
+      "lessons": [
+       "G1_Bonds_to_10",
+       "G1_Fact_families_addition_and_subtraction_bonds_within_20",
+       "G1_Related_facts",
+       "G1_Add_and_subtract_1s",
+       "G1_Add_by_making_10",
+       "G1_Add_three_1digit_numbers",
+       "G1_Subtract_across_10",
+       "G1_Compare_number_sentences",
+       "G1_Missing_number_problems",
+       "G1_Word_problems_within_20_bar_models"
+      ],
+      "items": 10,
+      "test_week": "W04"
+     },
+     "normal": {
+      "lessons": [
+       "G1_Bonds_to_10",
+       "G1_Fact_families_addition_and_subtraction_bonds_within_20",
+       "G1_Related_facts",
+       "G1_Add_and_subtract_1s",
+       "G1_Add_by_making_10",
+       "G1_Add_three_1digit_numbers",
+       "G1_Subtract_across_10",
+       "G1_Compare_number_sentences",
+       "G1_Missing_number_problems",
+       "G1_Word_problems_within_20_bar_models"
+      ],
+      "items": 10,
+      "test_week": "W03"
+     }
+    }
+   },
+   {
+    "unit": "G2.G.1",
+    "name": "Fractions A",
+    "files": {
+     "intervention": "g2-fractions-a/intervention.pdf",
+     "intervention_html": "g2-fractions-a/intervention.html",
+     "intervention_key": "g2-fractions-a/intervention-key.pdf",
+     "intervention_key_html": "g2-fractions-a/intervention-key.html",
+     "priority": "g2-fractions-a/priority.pdf",
+     "priority_html": "g2-fractions-a/priority.html",
+     "priority_key": "g2-fractions-a/priority-key.pdf",
+     "priority_key_html": "g2-fractions-a/priority-key.html",
+     "normal": "g2-fractions-a/normal.pdf",
+     "normal_html": "g2-fractions-a/normal.html",
+     "normal_key": "g2-fractions-a/normal-key.pdf",
+     "normal_key_html": "g2-fractions-a/normal-key.html"
+    },
+    "tracks": {
+     "intervention": {
+      "lessons": [
+       "G2_Partition_rectangle_rows_columns_squares",
+       "G2_Understand_the_whole"
+      ],
+      "items": 4,
+      "test_week": "W28"
+     },
+     "priority": {
+      "lessons": [
+       "G2_Partition_rectangle_rows_columns_squares",
+       "G2_Understand_the_whole"
+      ],
+      "items": 4,
+      "test_week": "W28"
+     },
+     "normal": {
+      "lessons": [
+       "G2_Partition_rectangle_rows_columns_squares",
+       "G2_Understand_the_whole"
+      ],
+      "items": 4,
+      "test_week": "W27"
+     }
+    }
+   },
+   {
+    "unit": "G2.G.2",
+    "name": "Shape",
+    "files": {
+     "intervention": "g2-shape/intervention.pdf",
+     "intervention_html": "g2-shape/intervention.html",
+     "intervention_key": "g2-shape/intervention-key.pdf",
+     "intervention_key_html": "g2-shape/intervention-key.html",
+     "priority": "g2-shape/priority.pdf",
+     "priority_html": "g2-shape/priority.html",
+     "priority_key": "g2-shape/priority-key.pdf",
+     "priority_key_html": "g2-shape/priority-key.html",
+     "normal": "g2-shape/normal.pdf",
+     "normal_html": "g2-shape/normal.html",
+     "normal_key": "g2-shape/normal-key.pdf",
+     "normal_key_html": "g2-shape/normal-key.html"
+    },
+    "tracks": {
+     "intervention": {
+      "lessons": [
+       "G2_Recognise_and_describe_2D_shapes",
+       "G2_Recognise_and_describe_3D_shapes",
+       "G2_Turns_and_angles",
+       "G2_Right_angles",
+       "G2_Draw_polygons"
+      ],
+      "items": 10,
+      "test_week": "W30"
+     },
+     "priority": {
+      "lessons": [
+       "G2_Recognise_and_describe_2D_shapes",
+       "G2_Recognise_and_describe_3D_shapes",
+       "G2_Turns_and_angles",
+       "G2_Right_angles",
+       "G2_Draw_polygons"
+      ],
+      "items": 10,
+      "test_week": "W30"
+     },
+     "normal": {
+      "lessons": [
+       "G2_Measure_and_draw_accurately",
+       "G2_Recognise_and_describe_2D_shapes",
+       "G2_Recognise_and_describe_3D_shapes",
+       "G2_Turns_and_angles",
+       "G2_Make_3D_shapes",
+       "G2_Right_angles",
+       "G2_Draw_polygons"
+      ],
+      "items": 7,
+      "test_week": "W29"
+     }
+    }
+   },
+   {
+    "unit": "G2.MD.1",
+    "name": "Length and Perimeter",
+    "files": {
+     "intervention": "g2-length-and-perimeter/intervention.pdf",
+     "intervention_html": "g2-length-and-perimeter/intervention.html",
+     "intervention_key": "g2-length-and-perimeter/intervention-key.pdf",
+     "intervention_key_html": "g2-length-and-perimeter/intervention-key.html",
+     "priority": "g2-length-and-perimeter/priority.pdf",
+     "priority_html": "g2-length-and-perimeter/priority.html",
+     "priority_key": "g2-length-and-perimeter/priority-key.pdf",
+     "priority_key_html": "g2-length-and-perimeter/priority-key.html",
+     "normal": "g2-length-and-perimeter/normal.pdf",
+     "normal_html": "g2-length-and-perimeter/normal.html",
+     "normal_key": "g2-length-and-perimeter/normal-key.pdf",
+     "normal_key_html": "g2-length-and-perimeter/normal-key.html"
+    },
+    "tracks": {
+     "intervention": {
+      "lessons": [
+       "G2_Add_and_subtract_on_a_number_line",
+       "G2_Measure_in_metres_and_centimetres",
+       "G2_Measure_in_millimetres",
+       "G2_Measure_in_centimetres_and_millimetres",
+       "G2_Compare_lengths",
+       "G2_Add_lengths",
+       "G2_Subtract_lengths",
+       "G2_Measure_estimate_inches_feet",
+       "G2_Compare_units_inches_feet_yards_cm",
+       "G2_Measure_set_of_objects_nearest_unit",
+       "G2_Record_measurement_data_in_a_table",
+       "G2_Show_measurement_data_on_a_line_plot",
+       "G2_Solve_longer_by_problems_bar_models",
+       "G2_Solve_shorter_by_problems_bar_models"
+      ],
+      "items": 14,
+      "test_week": "W19"
+     },
+     "priority": {
+      "lessons": [
+       "G2_Add_and_subtract_on_a_number_line",
+       "G2_Measure_in_metres_and_centimetres",
+       "G2_Measure_in_millimetres",
+       "G2_Measure_in_centimetres_and_millimetres",
+       "G2_Compare_lengths",
+       "G2_Add_lengths",
+       "G2_Subtract_lengths",
+       "G2_Measure_estimate_inches_feet",
+       "G2_Compare_units_inches_feet_yards_cm",
+       "G2_Measure_set_of_objects_nearest_unit",
+       "G2_Record_measurement_data_in_a_table",
+       "G2_Show_measurement_data_on_a_line_plot",
+       "G2_Solve_longer_by_problems_bar_models",
+       "G2_Solve_shorter_by_problems_bar_models"
+      ],
+      "items": 14,
+      "test_week": "W19"
+     },
+     "normal": {
+      "lessons": [
+       "G2_Add_and_subtract_on_a_number_line",
+       "G2_Measure_in_metres_and_centimetres",
+       "G2_Measure_in_millimetres",
+       "G2_Measure_in_centimetres_and_millimetres",
+       "G2_Metres_centimetres_and_millimetres",
+       "G2_Compare_lengths",
+       "G2_Add_lengths",
+       "G2_Subtract_lengths",
+       "G2_Measure_estimate_inches_feet",
+       "G2_Compare_units_inches_feet_yards_cm",
+       "G2_Measure_set_of_objects_nearest_unit",
+       "G2_Record_measurement_data_in_a_table",
+       "G2_Show_measurement_data_on_a_line_plot",
+       "G2_Solve_longer_by_problems_bar_models",
+       "G2_Solve_shorter_by_problems_bar_models"
+      ],
+      "items": 15,
+      "test_week": "W18"
+     }
+    }
+   },
+   {
+    "unit": "G2.MD.3",
+    "name": "Money",
+    "files": {
+     "intervention": "g2-money/intervention.pdf",
+     "intervention_html": "g2-money/intervention.html",
+     "intervention_key": "g2-money/intervention-key.pdf",
+     "intervention_key_html": "g2-money/intervention-key.html",
+     "priority": "g2-money/priority.pdf",
+     "priority_html": "g2-money/priority.html",
+     "priority_key": "g2-money/priority-key.pdf",
+     "priority_key_html": "g2-money/priority-key.html",
+     "normal": "g2-money/normal.pdf",
+     "normal_html": "g2-money/normal.html",
+     "normal_key": "g2-money/normal-key.pdf",
+     "normal_key_html": "g2-money/normal-key.html"
+    },
+    "tracks": {
+     "intervention": {
+      "lessons": [
+       "G2_Pounds_and_pence",
+       "G2_Convert_pounds_and_pence",
+       "G2_Add_money",
+       "G2_Subtract_money",
+       "G2_Find_change"
+      ],
+      "items": 10,
+      "test_week": "W22"
+     },
+     "priority": {
+      "lessons": [
+       "G2_Pounds_and_pence",
+       "G2_Convert_pounds_and_pence",
+       "G2_Add_money",
+       "G2_Subtract_money",
+       "G2_Find_change"
+      ],
+      "items": 10,
+      "test_week": "W21"
+     },
+     "normal": {
+      "lessons": [
+       "G2_Pounds_and_pence",
+       "G2_Convert_pounds_and_pence",
+       "G2_Add_money",
+       "G2_Subtract_money",
+       "G2_Find_change"
+      ],
+      "items": 10,
+      "test_week": "W20"
+     }
+    }
+   },
+   {
+    "unit": "G2.MD.4",
+    "name": "Time",
+    "files": {
+     "intervention": "g2-time/intervention.pdf",
+     "intervention_html": "g2-time/intervention.html",
+     "intervention_key": "g2-time/intervention-key.pdf",
+     "intervention_key_html": "g2-time/intervention-key.html",
+     "priority": "g2-time/priority.pdf",
+     "priority_html": "g2-time/priority.html",
+     "priority_key": "g2-time/priority-key.pdf",
+     "priority_key_html": "g2-time/priority-key.html",
+     "normal": "g2-time/normal.pdf",
+     "normal_html": "g2-time/normal.html",
+     "normal_key": "g2-time/normal-key.pdf",
+     "normal_key_html": "g2-time/normal-key.html"
+    },
+    "tracks": {
+     "intervention": {
+      "lessons": [
+       "G2_Tell_the_time_to_5_minutes",
+       "G2_Read_time_on_a_digital_clock",
+       "G2_Use_am_and_pm"
+      ],
+      "items": 6,
+      "test_week": "W23"
+     },
+     "priority": {
+      "lessons": [
+       "G2_Tell_the_time_to_5_minutes",
+       "G2_Read_time_on_a_digital_clock",
+       "G2_Use_am_and_pm"
+      ],
+      "items": 6,
+      "test_week": "W22"
+     },
+     "normal": {
+      "lessons": [
+       "G2_Tell_the_time_to_5_minutes",
+       "G2_Read_time_on_a_digital_clock",
+       "G2_Use_am_and_pm",
+       "G2_Years_months_and_days",
+       "G2_Days_and_hours",
+       "G2_Minutes_and_seconds",
+       "G2_Units_of_time"
+      ],
+      "items": 7,
+      "test_week": "W22"
+     }
+    }
+   },
+   {
+    "unit": "G2.MD.5",
+    "name": "Statistics",
+    "files": {
+     "intervention": "g2-statistics/intervention.pdf",
+     "intervention_html": "g2-statistics/intervention.html",
+     "intervention_key": "g2-statistics/intervention-key.pdf",
+     "intervention_key_html": "g2-statistics/intervention-key.html",
+     "priority": "g2-statistics/priority.pdf",
+     "priority_html": "g2-statistics/priority.html",
+     "priority_key": "g2-statistics/priority-key.pdf",
+     "priority_key_html": "g2-statistics/priority-key.html",
+     "normal": "g2-statistics/normal.pdf",
+     "normal_html": "g2-statistics/normal.html",
+     "normal_key": "g2-statistics/normal-key.pdf",
+     "normal_key_html": "g2-statistics/normal-key.html"
+    },
+    "tracks": {
+     "intervention": {
+      "lessons": [
+       "G2_Interpret_pictograms",
+       "G2_Interpret_bar_charts",
+       "G2_Draw_bar_charts"
+      ],
+      "items": 6,
+      "test_week": "W25"
+     },
+     "priority": {
+      "lessons": [
+       "G2_Interpret_pictograms",
+       "G2_Draw_pictograms",
+       "G2_Interpret_bar_charts",
+       "G2_Draw_bar_charts"
+      ],
+      "items": 8,
+      "test_week": "W25"
+     },
+     "normal": {
+      "lessons": [
+       "G2_Interpret_pictograms",
+       "G2_Draw_pictograms",
+       "G2_Interpret_bar_charts",
+       "G2_Draw_bar_charts",
+       "G2_Collect_and_represent_data",
+       "G2_Two_way_tables"
+      ],
+      "items": 12,
+      "test_week": "W25"
+     }
+    }
+   },
+   {
     "unit": "G2.NBT.1",
     "name": "Place Value",
     "files": {
@@ -471,6 +1745,214 @@
       ],
       "items": 12,
       "test_week": "W03"
+     }
+    }
+   },
+   {
+    "unit": "G2.NBT.2",
+    "name": "Addition and Subtraction",
+    "files": {
+     "intervention": "g2-addition-and-subtraction/intervention.pdf",
+     "intervention_html": "g2-addition-and-subtraction/intervention.html",
+     "intervention_key": "g2-addition-and-subtraction/intervention-key.pdf",
+     "intervention_key_html": "g2-addition-and-subtraction/intervention-key.html",
+     "priority": "g2-addition-and-subtraction/priority.pdf",
+     "priority_html": "g2-addition-and-subtraction/priority.html",
+     "priority_key": "g2-addition-and-subtraction/priority-key.pdf",
+     "priority_key_html": "g2-addition-and-subtraction/priority-key.html",
+     "normal": "g2-addition-and-subtraction/normal.pdf",
+     "normal_html": "g2-addition-and-subtraction/normal.html",
+     "normal_key": "g2-addition-and-subtraction/normal-key.pdf",
+     "normal_key_html": "g2-addition-and-subtraction/normal-key.html"
+    },
+    "tracks": {
+     "intervention": {
+      "lessons": [
+       "G2_Add_and_subtract_1s",
+       "G2_Add_and_subtract_10s",
+       "G2_Add_and_subtract_100s",
+       "G2_Add_1s_across_a_10",
+       "G2_Subtract_1s_across_a_10",
+       "G2_Add_two_numbers_no_exchange",
+       "G2_Subtract_two_numbers_no_exchange",
+       "G2_Add_two_numbers_across_a_10",
+       "G2_Subtract_two_numbers_across_a_10",
+       "G2_Add_2digit_and_3digit_numbers",
+       "G2_Subtract_2digit_from_3digit",
+       "G2_Make_decisions",
+       "G2_Add_up_to_four_two_digit_numbers",
+       "G2_Apply_number_bonds_within_10"
+      ],
+      "items": 14,
+      "test_week": "W09"
+     },
+     "priority": {
+      "lessons": [
+       "G2_Add_and_subtract_1s",
+       "G2_Add_and_subtract_10s",
+       "G2_Add_and_subtract_100s",
+       "G2_Spot_the_pattern",
+       "G2_Add_1s_across_a_10",
+       "G2_Subtract_1s_across_a_10",
+       "G2_Make_connections",
+       "G2_Add_two_numbers_no_exchange",
+       "G2_Subtract_two_numbers_no_exchange",
+       "G2_Add_two_numbers_across_a_10",
+       "G2_Subtract_two_numbers_across_a_10",
+       "G2_Add_2digit_and_3digit_numbers",
+       "G2_Subtract_2digit_from_3digit",
+       "G2_Complements_to_100",
+       "G2_Estimate_answers",
+       "G2_Inverse_operations",
+       "G2_Make_decisions",
+       "G2_Add_up_to_four_two_digit_numbers",
+       "G2_Apply_number_bonds_within_10"
+      ],
+      "items": 19,
+      "test_week": "W09"
+     },
+     "normal": {
+      "lessons": [
+       "G2_Add_and_subtract_1s",
+       "G2_Add_and_subtract_10s",
+       "G2_Add_and_subtract_100s",
+       "G2_Spot_the_pattern",
+       "G2_Add_1s_across_a_10",
+       "G2_Add_10s_across_a_100",
+       "G2_Subtract_1s_across_a_10",
+       "G2_Subtract_10s_across_a_100",
+       "G2_Make_connections",
+       "G2_Add_two_numbers_no_exchange",
+       "G2_Subtract_two_numbers_no_exchange",
+       "G2_Add_two_numbers_across_a_10",
+       "G2_Add_two_numbers_across_a_100",
+       "G2_Subtract_two_numbers_across_a_10",
+       "G2_Subtract_two_numbers_across_a_100",
+       "G2_Add_2digit_and_3digit_numbers",
+       "G2_Subtract_2digit_from_3digit",
+       "G2_Complements_to_100",
+       "G2_Estimate_answers",
+       "G2_Inverse_operations",
+       "G2_Make_decisions",
+       "G2_Add_up_to_four_two_digit_numbers",
+       "G2_Apply_number_bonds_within_10"
+      ],
+      "items": 23,
+      "test_week": "W09"
+     }
+    }
+   },
+   {
+    "unit": "G2.OA.1",
+    "name": "Multiplication and Division A",
+    "files": {
+     "intervention": "g2-multiplication-and-division-a/intervention.pdf",
+     "intervention_html": "g2-multiplication-and-division-a/intervention.html",
+     "intervention_key": "g2-multiplication-and-division-a/intervention-key.pdf",
+     "intervention_key_html": "g2-multiplication-and-division-a/intervention-key.html",
+     "priority": "g2-multiplication-and-division-a/priority.pdf",
+     "priority_html": "g2-multiplication-and-division-a/priority.html",
+     "priority_key": "g2-multiplication-and-division-a/priority-key.pdf",
+     "priority_key_html": "g2-multiplication-and-division-a/priority-key.html",
+     "normal": "g2-multiplication-and-division-a/normal.pdf",
+     "normal_html": "g2-multiplication-and-division-a/normal.html",
+     "normal_key": "g2-multiplication-and-division-a/normal-key.pdf",
+     "normal_key_html": "g2-multiplication-and-division-a/normal-key.html"
+    },
+    "tracks": {
+     "intervention": {
+      "lessons": [
+       "G2_One_step_word_problems_bar_models",
+       "G2_Two_step_word_problems",
+       "G2_Multiplication_equal_groups",
+       "G2_Use_arrays",
+       "G2_Multiples_of_2",
+       "G2_Multiples_of_5_and_10",
+       "G2_Multiply_by_3",
+       "G2_The_3_times_table",
+       "G2_Multiply_by_4",
+       "G2_The_4_times_table",
+       "G2_Odd_and_even_numbers"
+      ],
+      "items": 11,
+      "test_week": "W13"
+     },
+     "priority": {
+      "lessons": [
+       "G2_One_step_word_problems_bar_models",
+       "G2_Two_step_word_problems",
+       "G2_Multiplication_equal_groups",
+       "G2_Use_arrays",
+       "G2_Multiples_of_2",
+       "G2_Multiples_of_5_and_10",
+       "G2_Multiply_by_3",
+       "G2_The_3_times_table",
+       "G2_Multiply_by_4",
+       "G2_The_4_times_table",
+       "G2_Odd_and_even_numbers"
+      ],
+      "items": 11,
+      "test_week": "W13"
+     },
+     "normal": {
+      "lessons": [
+       "G2_One_step_word_problems_bar_models",
+       "G2_Two_step_word_problems",
+       "G2_Multiplication_equal_groups",
+       "G2_Use_arrays",
+       "G2_Multiples_of_2",
+       "G2_Multiples_of_5_and_10",
+       "G2_Multiply_by_3",
+       "G2_The_3_times_table",
+       "G2_Multiply_by_4",
+       "G2_The_4_times_table",
+       "G2_Odd_and_even_numbers"
+      ],
+      "items": 11,
+      "test_week": "W12"
+     }
+    }
+   },
+   {
+    "unit": "G2.OA.2",
+    "name": "Multiplication and Division B",
+    "files": {
+     "intervention": "g2-multiplication-and-division-b/intervention.pdf",
+     "intervention_html": "g2-multiplication-and-division-b/intervention.html",
+     "intervention_key": "g2-multiplication-and-division-b/intervention-key.pdf",
+     "intervention_key_html": "g2-multiplication-and-division-b/intervention-key.html",
+     "priority": "g2-multiplication-and-division-b/priority.pdf",
+     "priority_html": "g2-multiplication-and-division-b/priority.html",
+     "priority_key": "g2-multiplication-and-division-b/priority-key.pdf",
+     "priority_key_html": "g2-multiplication-and-division-b/priority-key.html",
+     "normal": "g2-multiplication-and-division-b/normal.pdf",
+     "normal_html": "g2-multiplication-and-division-b/normal.html",
+     "normal_key": "g2-multiplication-and-division-b/normal-key.pdf",
+     "normal_key_html": "g2-multiplication-and-division-b/normal-key.html"
+    },
+    "tracks": {
+     "intervention": {
+      "lessons": [
+       "G2_Multiples_of_10"
+      ],
+      "items": 2,
+      "test_week": "W12"
+     },
+     "priority": {
+      "lessons": [
+       "G2_Multiples_of_10",
+       "G2_Reasoning_about_multiplication"
+      ],
+      "items": 4,
+      "test_week": "W13"
+     },
+     "normal": {
+      "lessons": [
+       "G2_Multiples_of_10",
+       "G2_Reasoning_about_multiplication"
+      ],
+      "items": 4,
+      "test_week": "W12"
      }
     }
    },
