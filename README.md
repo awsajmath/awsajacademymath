@@ -6,13 +6,15 @@ The whole site is one self-contained file, `index.html`. All data, fonts and cod
 
 ## Hosting on GitHub Pages
 
+**Hosting (28 Nov 2026): the live site is the Cloudflare Worker `awsaj-math`** at https://awsaj-math.tjm-my-worker.workers.dev (static assets only), deployed from Tim's local clone with `deploy-cloudflare.bat` (wrangler deploy --name awsaj-math). Never deploy to `awsaj-math-tracker-api`: that Worker is sign-in, My Teaching and feedback. GitHub Pages (below) is paused while the GitHub account is flagged.
+
 Settings → Pages → Source: **Deploy from a branch**, branch `main`, folder `/ (root)`.
-The site is then served at `https://timjmills.github.io/awsajacademymath/`.
+The site is then served at `https://awsaj-math.tjm-my-worker.workers.dev/`.
 
 ## MY TEACHING (sign-in and tracking)
 
 The tracker is a separate Cloudflare Worker (`awsaj-math-tracker-api`) with a D1 database. It stays on Cloudflare, because GitHub Pages can't run a server.
-After moving the site, set the Worker's `ALLOW_ORIGIN` setting to `https://timjmills.github.io`. Otherwise sign-in fails with "Failed to fetch".
+After moving the site, set the Worker's `ALLOW_ORIGIN` setting (and the feedback handler's allowed origin) to the site's address: now https://awsaj-math.tjm-my-worker.workers.dev (it was https://timjmills.github.io). Otherwise sign-in fails with "Failed to fetch".
 
 ## Site versions
 

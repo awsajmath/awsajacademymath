@@ -16,7 +16,7 @@ Every 💬 on the site sends a note to the My Teaching tracker (`awsaj-math-trac
 waits in the teacher's browser (the 💬 button shows how many). Nothing is lost: once the steps below are done, the waiting
 notes are sent automatically the next time that teacher opens a lesson or the home page (and every 3 minutes while one is open).
 
-Teachers read the notes at **`lessons/feedback.html`** (https://timjmills.github.io/awsajacademymath/lessons/feedback.html):
+Teachers read the notes at **`lessons/feedback.html`** (https://awsaj-math.tjm-my-worker.workers.dev/lessons/feedback.html):
 filters for type, grade, lesson, tool, tag and status, counts per tool and per problem, and Mark done. Until the route is
 installed it says so and shows the notes waiting in that browser (with a Download button).
 
