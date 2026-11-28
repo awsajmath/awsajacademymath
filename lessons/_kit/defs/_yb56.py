@@ -341,8 +341,9 @@ def dbar(cats, a, b_, step, top, key=("A", "B"), cols=("#2f6fd1", "#f2a33a"), yl
     s += (f'<line x1="{x0}" y1="{y0 + ph}" x2="{x0 + Wd}" y2="{y0 + ph}" stroke="{INK}" stroke-width="3"/>'
           f'<line x1="{x0}" y1="{y0 - 6}" x2="{x0}" y2="{y0 + ph}" stroke="{INK}" stroke-width="3"/>')
     if ylab:
-        s += (f'<text x="18" y="{y0 + ph / 2}" font-family="Andika, sans-serif" font-size="{fs - 2}" font-weight="700" fill="{INK}" '
-              f'text-anchor="middle" transform="rotate(-90 18 {y0 + ph / 2})">{ylab}</text>')
+        xl = max(18, round(0.78 * (fs - 2) + 2))          # the turned title's tall letters stay inside the left edge
+        s += (f'<text x="{xl}" y="{y0 + ph / 2}" font-family="Andika, sans-serif" font-size="{fs - 2}" font-weight="700" fill="{INK}" '
+              f'text-anchor="middle" transform="rotate(-90 {xl} {y0 + ph / 2})">{ylab}</text>')
     out = svg._svg(round(x0 + Wd + 16), round(y0 + ph + fs + 18), s)
     wr = (None in a or (b_ is not None and None in b_)) if write is None else write
     return W(out) if wr else nc(out)

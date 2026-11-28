@@ -1,0 +1,68 @@
+# clips before pictures2 with the CORRECTED sweep (nested svgs measured by their viewport): 66 in 20 lessons
+# (the old sweep counted 162 in 52: 96 were nested-svg content-box artefacts, e.g. every 6.8 px weight handle)
+  11.0  text     g3-interpret-charts                                     sheet      wedo-1 2Draw the bars: Blue 8, Yellow 5, Green 13,
+  10.6  text     g3-interpret-charts                                     sheet      youdo-4 5★★How many goals did Team B score?0246810
+  10.4  text     g3-comparison-sum-and-difference                        sheet      ido-0 1How many more hours of sun on Monday than o
+   9.8  text     g3-interpret-charts                                     sheet      youdo-6 7★★★Draw the bars: Cats 6, Dogs 11, Fish 3
+   9.4  text     g3-interpret-charts                                     sheet      ido-1 2How many children chose music?0246810ArtMus
+   9.2  text     g3-comparison-sum-and-difference                        sheet      exit-1 2How many hours of sun on Monday and Tuesda
+   8.5  text     g3-interpret-charts                                     sheet      youdo-1 2★How many children walk to school?0510152
+   8.1  text     g3-comparison-sum-and-difference                        sheet      ido-1 2How many hours of sun in all?02468MonTueWed
+   7.9  text     g3-comparison-sum-and-difference                        sheet      youdo-0 1★How many children chose banana?048121620
+   7.8  text     g5-dual-bar-charts                                      sheet      wedo-0 1How many children visited the museum in Fe
+   7.8  text     g5-dual-bar-charts                                      sheet      ido-2 3How many more children had school lunch tha
+   7.7  text     g3-comparison-sum-and-difference                        sheet      exit-0 1How many more hours of sun on Wednesday th
+   7.4  text     g3-comparison-sum-and-difference                        sheet      youdo-6 4★★★Tiny says: “More than half of the chil
+   7.0  circle   g1-compare-objects                                      slide 7    I DoCompare objects
+   6.7  circle   g1-compare-objects                                      slide 18   Extra PracticeCompare objects
+   6.1  polygon  pk-rotate-shapes                                        slide 6    Let's learnRotate shapes
+   6.1  ellipse  pk-composition                                          slide 16   Extra PracticeComposition
+   6.1  ellipse  pk-composition                                          slide 16   Extra PracticeComposition
+   6.0  text     g5-dual-bar-charts                                      sheet      exit-0 1How many children had school lunch on Thur
+   6.0  text     g4-estimate-capacity                                    sheet      youdo-1 2★Read the jug. The jug holds 1,000 mL whe
+   5.8  text     g3-comparison-sum-and-difference                        sheet      wedo-3 4How many more votes for Green than for Blu
+   5.0  circle   g1-compare-objects                                      slide 20   Extra PracticeCompare objects
+   4.8  text     g5-line-graphs                                          sheet      youdo-3 4★★Find how much the plant grew from week 
+   4.8  text     g5-line-graphs                                          sheet      youdo-1 2★Find the height of the plant after 5 wee
+   4.7  text     g2-interpret-bar-charts                                 sheet      youdo-4 5★★Find how many more books Sara read than
+   4.7  circle   g1-compare-objects                                      slide 22   Extra PracticeCompare objects
+   4.7  circle   g1-compare-objects                                      slide 12   We DoCompare objects
+   4.6  text     g3-comparison-sum-and-difference                        sheet      youdo-3 3★★How many children in all?048121620Apple
+   4.6  text     g3-comparison-sum-and-difference                        sheet      youdo-1 2★How many more children chose banana than
+   4.6  text     g2-interpret-bar-charts                                 sheet      youdo-3 4★★The scale goes up in 2s. Find how many 
+   4.6  text     g2-interpret-bar-charts                                 sheet      youdo-2 3★Find how many more children have a cat t
+   4.6  text     g2-interpret-bar-charts                                 sheet      youdo-1 2★Circle the pet with the fewest children.
+   4.6  text     g2-interpret-bar-charts                                 sheet      exit-0 1Find how many points Ali got.0102030405060
+   4.5  text     g2-interpret-bar-charts                                 sheet      youdo-0 1★Find how many children have a dog.012345
+   4.5  text     g2-interpret-bar-charts                                 sheet      wedo-1 2Find how many more children came on Wednes
+   4.5  ellipse  pk-take-away                                            slide 16   Extra PracticeTake away
+   4.4  text     g2-interpret-bar-charts                                 sheet      wedo-0 1Circle the day with the most children.0102
+   4.4  text     g2-interpret-bar-charts                                 sheet      ido-1 2Find how many more children chose apple tha
+   4.4  text     g2-interpret-bar-charts                                 sheet      ido-0 1Find how many children chose apple.01234567
+   4.3  text     g5-dual-bar-charts                                      sheet      wedo-1 2Find the difference between adults and chi
+   4.3  text     g5-dual-bar-charts                                      sheet      ido-1 2On which day did the most children have hom
+   4.3  text     g5-dual-bar-charts                                      sheet      ido-0 1How many children had school lunch on Tuesd
+   4.2  text     g2-interpret-bar-charts                                 sheet      youdo-6 6★★★Tiny says 25 children came on Tuesday.
+   4.2  ellipse  pk-match-pictures-and-objects                           slide 2    Warm-upMatch pictures and objects
+   4.2  ellipse  pk-match-pictures-and-objects                           slide 2    Warm-upMatch pictures and objects
+   4.2  ellipse  pk-match-pictures-and-objects                           slide 2    Warm-upMatch pictures and objects
+   4.2  circle   g1-order-objects-and-numbers                            slide 10   We DoOrder objects and numbers
+   3.8  circle   k-subtraction-find-a-part                               sheet      youdo-0 1★5 children. 2 have hats. How many do not
+   3.6  ellipse  pk-how-many-did-i-take-away                             slide 12   We DoHow many did I take away
+   3.6  ellipse  pk-how-many-did-i-take-away                             slide 12   We DoHow many did I take away
+   3.1  text     g5-dual-bar-charts                                      sheet      youdo-3 2★★How many more Grade 4 than Grade 5 stud
+   3.1  text     g5-dual-bar-charts                                      sheet      youdo-0 1★How many Grade 4 students chose football
+   3.1  ellipse  pk-match-pictures-and-objects                           slide 16   Extra PracticeMatch pictures and objects
+   3.1  ellipse  pk-match-pictures-and-objects                           slide 16   Extra PracticeMatch pictures and objects
+   3.0  ellipse  pk-double-to-8-make-a-double                            sheet      warm-0 Count the ducks.
+   2.9  ellipse  pk-match-pictures-and-objects                           slide 3    1Circle the yellow duck.= the yellow duck (right)
+   2.9  ellipse  pk-match-pictures-and-objects                           slide 3    1Circle the yellow duck.= the yellow duck (right)
+   2.9  ellipse  pk-match-pictures-and-objects                           slide 3    1Circle the yellow duck.= the yellow duck (right)
+   2.9  circle   g1-estimate-numbers-on-a-number-line                    sheet      youdo-6 4★★★Kim spills paint on a number on the li
+   2.8  ellipse  pk-copy-2-d-shape-pictures                              sheet      warm-1 4 ducks. 1 more comes. Count the ducks.
+   2.7  ellipse  pk-represent-0-to-5                                     sheet      pre-0 Count the ducks.
+   2.6  text     g5-dual-bar-charts                                      sheet      youdo-6 3★★★How many more students chose football 
+   2.6  circle   k-sort-3-d-shapes                                       slide 18   Extra PracticeSort 3-D shapes
+   2.3  ellipse  pk-copy-2-d-shape-pictures                              slide 2    Warm-upCopy 2-D shape pictures
+   2.3  ellipse  pk-copy-2-d-shape-pictures                              slide 2    Warm-upCopy 2-D shape pictures
+   2.0  ellipse  pk-bonds-to-10-3-parts                                  sheet      pre-1 Count all the ducks.
