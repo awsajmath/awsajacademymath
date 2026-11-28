@@ -1,0 +1,1048 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "G2.G.1",
+ "name": "Fractions A",
+ "grade": "G2",
+ "strand": "Fractions, Decimals and Percentages",
+ "slug": "g2-fractions-a",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W27",
+   "lessons": [
+    {
+     "id": "G2_Partition_rectangle_rows_columns_squares",
+     "title": "Partition a rectangle into rows and columns of squares",
+     "week": "W26",
+     "codes": [
+      "2.G.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Understand_the_whole",
+     "title": "Understand the whole",
+     "week": "W27",
+     "codes": [
+      "2.G.A.3",
+      "3.NF.A.1"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 8,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G2.G.1 Standard pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.G.1 Standard pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.G.1 Standard pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Understand_the_whole as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.G.1 Standard pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Understand_the_whole as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.G.1 Standard post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.G.1 Standard post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.G.1 Standard post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Understand_the_whole as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.G.1 Standard post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Understand_the_whole as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g2-fractions-a/standard-pre.pdf",
+     "key": "g2-fractions-a/standard-pre-key.pdf",
+     "pages": 2,
+     "minutes": 4,
+     "items": [
+      {
+       "id": "G2_G_1-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "2.G.A.2"
+       ],
+       "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
+       "kind": "text",
+       "choices": [],
+       "answer": "2 rows of 5",
+       "answer_full": "2 rows of 5 · 10 squares",
+       "accept": [
+        "2 rows of 5"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-pre-1.png",
+       "source_lesson": {
+        "id": "G2_Partition_rectangle_rows_columns_squares",
+        "title": "Partition a rectangle into rows and columns of squares",
+        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
+        "week": "W26",
+        "problem": "You Do 1",
+        "helper": "rect_grid"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_G_1-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "2.G.A.2"
+       ],
+       "prompt": "1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.",
+       "kind": "text",
+       "choices": [],
+       "answer": "4 squares",
+       "answer_full": "4 squares",
+       "accept": [
+        "4 squares"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-pre-2.png",
+       "source_lesson": {
+        "id": "G2_Partition_rectangle_rows_columns_squares",
+        "title": "Partition a rectangle into rows and columns of squares",
+        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
+        "week": "W26",
+        "problem": "You Do 2",
+        "helper": "rect_grid"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_G_1-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "2.G.A.3"
+       ],
+       "prompt": "All 3 parts are shaded. Complete.",
+       "kind": "text",
+       "choices": [],
+       "answer": "3 thirds = 1 whole",
+       "answer_full": "3 thirds = 1 whole",
+       "accept": [
+        "3 thirds = 1 whole"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-pre-3.png",
+       "source_lesson": {
+        "id": "G2_Understand_the_whole",
+        "title": "Understand the whole",
+        "url": "/lessons/g2-understand-the-whole/",
+        "week": "W27",
+        "problem": "Exit ticket 1",
+        "helper": "BAR"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_G_1-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "2.G.A.3"
+       ],
+       "prompt": "1 half is shaded. How much more makes 1 whole?",
+       "kind": "choice",
+       "choices": [
+        "1 third",
+        "1 half",
+        "2 halves"
+       ],
+       "answer": "1 half",
+       "answer_full": "1 half",
+       "accept": [
+        "1 half"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"1 half is shaded. How much more makes 1 whole?\" Point to the picture. Read the choices: \"1 third\", \"1 half\", \"2 halves\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-pre-4.png",
+       "source_lesson": {
+        "id": "G2_Understand_the_whole",
+        "title": "Understand the whole",
+        "url": "/lessons/g2-understand-the-whole/",
+        "week": "W27",
+        "problem": "Exit ticket 2",
+        "helper": "BAR"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g2-fractions-a/standard-post.pdf",
+     "key": "g2-fractions-a/standard-post-key.pdf",
+     "pages": 2,
+     "minutes": 4,
+     "items": [
+      {
+       "id": "G2_G_1-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "2.G.A.2"
+       ],
+       "prompt": "1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.",
+       "kind": "text",
+       "choices": [],
+       "answer": "4 squares",
+       "answer_full": "4 squares",
+       "accept": [
+        "4 squares"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-post-1.png",
+       "source_lesson": {
+        "id": "G2_Partition_rectangle_rows_columns_squares",
+        "title": "Partition a rectangle into rows and columns of squares",
+        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
+        "week": "W26",
+        "problem": "You Do 2",
+        "helper": "rect_grid"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_G_1-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "2.G.A.2"
+       ],
+       "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
+       "kind": "text",
+       "choices": [],
+       "answer": "2 rows of 5",
+       "answer_full": "2 rows of 5 · 10 squares",
+       "accept": [
+        "2 rows of 5"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-post-2.png",
+       "source_lesson": {
+        "id": "G2_Partition_rectangle_rows_columns_squares",
+        "title": "Partition a rectangle into rows and columns of squares",
+        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
+        "week": "W26",
+        "problem": "You Do 1",
+        "helper": "rect_grid"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_G_1-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "2.G.A.3"
+       ],
+       "prompt": "1 half is shaded. How much more makes 1 whole?",
+       "kind": "choice",
+       "choices": [
+        "1 third",
+        "1 half",
+        "2 halves"
+       ],
+       "answer": "1 half",
+       "answer_full": "1 half",
+       "accept": [
+        "1 half"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"1 half is shaded. How much more makes 1 whole?\" Point to the picture. Read the choices: \"1 third\", \"1 half\", \"2 halves\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-post-3.png",
+       "source_lesson": {
+        "id": "G2_Understand_the_whole",
+        "title": "Understand the whole",
+        "url": "/lessons/g2-understand-the-whole/",
+        "week": "W27",
+        "problem": "Exit ticket 2",
+        "helper": "BAR"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_G_1-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "2.G.A.3"
+       ],
+       "prompt": "All 3 parts are shaded. Complete.",
+       "kind": "text",
+       "choices": [],
+       "answer": "3 thirds = 1 whole",
+       "answer_full": "3 thirds = 1 whole",
+       "accept": [
+        "3 thirds = 1 whole"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-post-4.png",
+       "source_lesson": {
+        "id": "G2_Understand_the_whole",
+        "title": "Understand the whole",
+        "url": "/lessons/g2-understand-the-whole/",
+        "week": "W27",
+        "problem": "Exit ticket 1",
+        "helper": "BAR"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W28",
+   "lessons": [
+    {
+     "id": "G2_Partition_rectangle_rows_columns_squares",
+     "title": "Partition a rectangle into rows and columns of squares",
+     "week": "W26",
+     "codes": [
+      "2.G.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Understand_the_whole",
+     "title": "Understand the whole",
+     "week": "W28",
+     "codes": [
+      "2.G.A.3",
+      "3.NF.A.1"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 8,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G2.G.1 Priority pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.G.1 Priority pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.G.1 Priority pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Understand_the_whole as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.G.1 Priority pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Understand_the_whole as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.G.1 Priority post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.G.1 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.G.1 Priority post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Understand_the_whole as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.G.1 Priority post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Understand_the_whole as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g2-fractions-a/priority-pre.pdf",
+     "key": "g2-fractions-a/priority-pre-key.pdf",
+     "pages": 2,
+     "minutes": 4,
+     "items": [
+      {
+       "id": "G2_G_1-priority-pre-1",
+       "n": 1,
+       "ccss": [
+        "2.G.A.2"
+       ],
+       "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
+       "kind": "text",
+       "choices": [],
+       "answer": "2 rows of 5",
+       "answer_full": "2 rows of 5 · 10 squares",
+       "accept": [
+        "2 rows of 5"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-pre-1.png",
+       "source_lesson": {
+        "id": "G2_Partition_rectangle_rows_columns_squares",
+        "title": "Partition a rectangle into rows and columns of squares",
+        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
+        "week": "W26",
+        "problem": "You Do 1",
+        "helper": "rect_grid"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_G_1-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "2.G.A.2"
+       ],
+       "prompt": "1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.",
+       "kind": "text",
+       "choices": [],
+       "answer": "4 squares",
+       "answer_full": "4 squares",
+       "accept": [
+        "4 squares"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-pre-2.png",
+       "source_lesson": {
+        "id": "G2_Partition_rectangle_rows_columns_squares",
+        "title": "Partition a rectangle into rows and columns of squares",
+        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
+        "week": "W26",
+        "problem": "You Do 2",
+        "helper": "rect_grid"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_G_1-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "2.G.A.3"
+       ],
+       "prompt": "All 3 parts are shaded. Complete.",
+       "kind": "text",
+       "choices": [],
+       "answer": "3 thirds = 1 whole",
+       "answer_full": "3 thirds = 1 whole",
+       "accept": [
+        "3 thirds = 1 whole"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-pre-3.png",
+       "source_lesson": {
+        "id": "G2_Understand_the_whole",
+        "title": "Understand the whole",
+        "url": "/lessons/g2-understand-the-whole/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "BAR"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_G_1-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "2.G.A.3"
+       ],
+       "prompt": "1 half is shaded. How much more makes 1 whole?",
+       "kind": "choice",
+       "choices": [
+        "1 third",
+        "1 half",
+        "2 halves"
+       ],
+       "answer": "1 half",
+       "answer_full": "1 half",
+       "accept": [
+        "1 half"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"1 half is shaded. How much more makes 1 whole?\" Point to the picture. Read the choices: \"1 third\", \"1 half\", \"2 halves\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-pre-4.png",
+       "source_lesson": {
+        "id": "G2_Understand_the_whole",
+        "title": "Understand the whole",
+        "url": "/lessons/g2-understand-the-whole/",
+        "week": "W28",
+        "problem": "Exit ticket 2",
+        "helper": "BAR"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g2-fractions-a/priority-post.pdf",
+     "key": "g2-fractions-a/priority-post-key.pdf",
+     "pages": 2,
+     "minutes": 4,
+     "items": [
+      {
+       "id": "G2_G_1-priority-post-1",
+       "n": 1,
+       "ccss": [
+        "2.G.A.2"
+       ],
+       "prompt": "1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.",
+       "kind": "text",
+       "choices": [],
+       "answer": "4 squares",
+       "answer_full": "4 squares",
+       "accept": [
+        "4 squares"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-post-1.png",
+       "source_lesson": {
+        "id": "G2_Partition_rectangle_rows_columns_squares",
+        "title": "Partition a rectangle into rows and columns of squares",
+        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
+        "week": "W26",
+        "problem": "You Do 2",
+        "helper": "rect_grid"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_G_1-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "2.G.A.2"
+       ],
+       "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
+       "kind": "text",
+       "choices": [],
+       "answer": "2 rows of 5",
+       "answer_full": "2 rows of 5 · 10 squares",
+       "accept": [
+        "2 rows of 5"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-post-2.png",
+       "source_lesson": {
+        "id": "G2_Partition_rectangle_rows_columns_squares",
+        "title": "Partition a rectangle into rows and columns of squares",
+        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
+        "week": "W26",
+        "problem": "You Do 1",
+        "helper": "rect_grid"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_G_1-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "2.G.A.3"
+       ],
+       "prompt": "1 half is shaded. How much more makes 1 whole?",
+       "kind": "choice",
+       "choices": [
+        "1 third",
+        "1 half",
+        "2 halves"
+       ],
+       "answer": "1 half",
+       "answer_full": "1 half",
+       "accept": [
+        "1 half"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"1 half is shaded. How much more makes 1 whole?\" Point to the picture. Read the choices: \"1 third\", \"1 half\", \"2 halves\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-post-3.png",
+       "source_lesson": {
+        "id": "G2_Understand_the_whole",
+        "title": "Understand the whole",
+        "url": "/lessons/g2-understand-the-whole/",
+        "week": "W28",
+        "problem": "Exit ticket 2",
+        "helper": "BAR"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_G_1-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "2.G.A.3"
+       ],
+       "prompt": "All 3 parts are shaded. Complete.",
+       "kind": "text",
+       "choices": [],
+       "answer": "3 thirds = 1 whole",
+       "answer_full": "3 thirds = 1 whole",
+       "accept": [
+        "3 thirds = 1 whole"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-post-4.png",
+       "source_lesson": {
+        "id": "G2_Understand_the_whole",
+        "title": "Understand the whole",
+        "url": "/lessons/g2-understand-the-whole/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "BAR"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W28",
+   "lessons": [
+    {
+     "id": "G2_Partition_rectangle_rows_columns_squares",
+     "title": "Partition a rectangle into rows and columns of squares",
+     "week": "W26",
+     "codes": [
+      "2.G.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Understand_the_whole",
+     "title": "Understand the whole",
+     "week": "W28",
+     "codes": [
+      "2.G.A.3",
+      "3.NF.A.1"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 8,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G2.G.1 Essential pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.G.1 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.G.1 Essential pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Understand_the_whole as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.G.1 Essential pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Understand_the_whole as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.G.1 Essential post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.G.1 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.G.1 Essential post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Understand_the_whole as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.G.1 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Understand_the_whole as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g2-fractions-a/essential-pre.pdf",
+     "key": "g2-fractions-a/essential-pre-key.pdf",
+     "pages": 2,
+     "minutes": 4,
+     "items": [
+      {
+       "id": "G2_G_1-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "2.G.A.2"
+       ],
+       "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
+       "kind": "text",
+       "choices": [],
+       "answer": "2 rows of 5",
+       "answer_full": "2 rows of 5 · 10 squares",
+       "accept": [
+        "2 rows of 5"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-pre-1.png",
+       "source_lesson": {
+        "id": "G2_Partition_rectangle_rows_columns_squares",
+        "title": "Partition a rectangle into rows and columns of squares",
+        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
+        "week": "W26",
+        "problem": "You Do 1",
+        "helper": "rect_grid"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_G_1-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "2.G.A.2"
+       ],
+       "prompt": "1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.",
+       "kind": "text",
+       "choices": [],
+       "answer": "4 squares",
+       "answer_full": "4 squares",
+       "accept": [
+        "4 squares"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-pre-2.png",
+       "source_lesson": {
+        "id": "G2_Partition_rectangle_rows_columns_squares",
+        "title": "Partition a rectangle into rows and columns of squares",
+        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
+        "week": "W26",
+        "problem": "You Do 2",
+        "helper": "rect_grid"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_G_1-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "2.G.A.3"
+       ],
+       "prompt": "All 3 parts are shaded. Complete.",
+       "kind": "text",
+       "choices": [],
+       "answer": "3 thirds = 1 whole",
+       "answer_full": "3 thirds = 1 whole",
+       "accept": [
+        "3 thirds = 1 whole"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-pre-3.png",
+       "source_lesson": {
+        "id": "G2_Understand_the_whole",
+        "title": "Understand the whole",
+        "url": "/lessons/g2-understand-the-whole/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "BAR"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_G_1-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "2.G.A.3"
+       ],
+       "prompt": "1 half is shaded. How much more makes 1 whole?",
+       "kind": "choice",
+       "choices": [
+        "1 third",
+        "1 half",
+        "2 halves"
+       ],
+       "answer": "1 half",
+       "answer_full": "1 half",
+       "accept": [
+        "1 half"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"1 half is shaded. How much more makes 1 whole?\" Point to the picture. Read the choices: \"1 third\", \"1 half\", \"2 halves\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-pre-4.png",
+       "source_lesson": {
+        "id": "G2_Understand_the_whole",
+        "title": "Understand the whole",
+        "url": "/lessons/g2-understand-the-whole/",
+        "week": "W28",
+        "problem": "Exit ticket 2",
+        "helper": "BAR"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g2-fractions-a/essential-post.pdf",
+     "key": "g2-fractions-a/essential-post-key.pdf",
+     "pages": 2,
+     "minutes": 4,
+     "items": [
+      {
+       "id": "G2_G_1-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "2.G.A.2"
+       ],
+       "prompt": "1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.",
+       "kind": "text",
+       "choices": [],
+       "answer": "4 squares",
+       "answer_full": "4 squares",
+       "accept": [
+        "4 squares"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-post-1.png",
+       "source_lesson": {
+        "id": "G2_Partition_rectangle_rows_columns_squares",
+        "title": "Partition a rectangle into rows and columns of squares",
+        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
+        "week": "W26",
+        "problem": "You Do 2",
+        "helper": "rect_grid"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_G_1-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "2.G.A.2"
+       ],
+       "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
+       "kind": "text",
+       "choices": [],
+       "answer": "2 rows of 5",
+       "answer_full": "2 rows of 5 · 10 squares",
+       "accept": [
+        "2 rows of 5"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-post-2.png",
+       "source_lesson": {
+        "id": "G2_Partition_rectangle_rows_columns_squares",
+        "title": "Partition a rectangle into rows and columns of squares",
+        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
+        "week": "W26",
+        "problem": "You Do 1",
+        "helper": "rect_grid"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_G_1-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "2.G.A.3"
+       ],
+       "prompt": "1 half is shaded. How much more makes 1 whole?",
+       "kind": "choice",
+       "choices": [
+        "1 third",
+        "1 half",
+        "2 halves"
+       ],
+       "answer": "1 half",
+       "answer_full": "1 half",
+       "accept": [
+        "1 half"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"1 half is shaded. How much more makes 1 whole?\" Point to the picture. Read the choices: \"1 third\", \"1 half\", \"2 halves\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-post-3.png",
+       "source_lesson": {
+        "id": "G2_Understand_the_whole",
+        "title": "Understand the whole",
+        "url": "/lessons/g2-understand-the-whole/",
+        "week": "W28",
+        "problem": "Exit ticket 2",
+        "helper": "BAR"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_G_1-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "2.G.A.3"
+       ],
+       "prompt": "All 3 parts are shaded. Complete.",
+       "kind": "text",
+       "choices": [],
+       "answer": "3 thirds = 1 whole",
+       "answer_full": "3 thirds = 1 whole",
+       "accept": [
+        "3 thirds = 1 whole"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-post-4.png",
+       "source_lesson": {
+        "id": "G2_Understand_the_whole",
+        "title": "Understand the whole",
+        "url": "/lessons/g2-understand-the-whole/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "BAR"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}

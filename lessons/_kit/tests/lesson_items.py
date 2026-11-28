@@ -574,6 +574,7 @@ class Plan:
             for v in loose: self.free.remove(v); self.content.discard(v); self.present_fixed.add(v)
             if not self.free and self.reason is None: self.reason = None
         self.order = sorted(content | (self.present_fixed & (T | A)) | {F(0), F(1)})
+        self.vmax = max(allv) if allv else F(0)
         self.truth = [_holds(c, {}) for c in self.C]
         self.parity = bool(re.search(r'\b(odd|even)\b', ctx, re.I))
         self.mods = []
@@ -667,6 +668,7 @@ class Plan:
             if v.denominator == 1 and n.denominator != 1: return False
             if self.frac_sets and v in self.frac_sets and n not in self.frac_sets: return False
             if self.gn <= 0 and v <= 20 and n > 20: return False
+            if self.gn <= 0 and n > self.vmax: return False        # PK and K: never past the problem's own biggest number
             if v <= 10 and n > 10: return False
             if self.gn <= 1 and v <= 20 and n > 20: return False
         smalls = [v for v in self.order if 1 < v < 10 and v.denominator == 1]
