@@ -242,3 +242,84 @@ close_gaps(L, {
          ell="Frame: “34 + 25 = ___.”", tier2="Build with base 10.", watch="Writing 14 (adds the tens as ones). Response: “5 tens is 50.”", tools=[COL("+", 34, 25)],
          support=S(["Build 34 and 25. Push the rods together, then the cubes."], ["Draw sticks and dots."], "“5 tens and 9 ones.”", [BUN(59)])),
 ])
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The 3D shape to turn first, then its net, then picture counters (straws and clay).
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 9, "count2": 6, "frames": 2}, {"k": "partwhole", "whole": "?", "parts": [6, 9], "answer": 15}, {"k": "rekenrek", "beads": 20, "show": 15}],
+        [{"k": "barchart", "mode": "picture", "cats": ["Dog"], "vals": [5], "key": 1, "unit": "child"}, {"k": "pictogram", "cats": ["Dog"], "vals": [5], "key": 1}, {"k": "tally", "cats": ["Dog"], "counts": [5]}],
+        [{"k": "coins", "coins": [10, 10, 10, 10, 10]}, {"k": "numberline", "from": 10, "to": 50, "step": 5, "labels": [10, 20, 30, 40, 50], "jumps": [[10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"], [40, 50, "+10"]]}],
+        [{"k": "column", "op": "+", "a": 34, "b": 25, "mode": "steps"}, {"k": "bundles", "tens": 5, "ones": 9}, {"k": "base10", "a": 34, "b": 25, "op": "+"}],
+    ],
+    "prereq": [
+        [{"k": "shapes3d", "shape": "cube", "show": ["faces"]}, {"k": "nets", "shape": "cube"}],
+        [{"k": "shapes3d", "shape": "cube", "show": ["faces"]}, {"k": "nets", "shape": "cube"}],
+        [{"k": "shapes3d", "shape": "cuboid", "show": ["faces"]}, {"k": "nets", "shape": "cuboid"}],
+    ],
+    "ido": [
+        [{"k": "shapes3d", "shape": "cube", "show": ["edges", "vertices"]}, {"k": "nets", "shape": "cube"}],
+        [{"k": "objects", "kind": "cube", "n": 8}, {"k": "volume"}],
+        [{"k": "shapes3d", "shape": "square pyramid", "show": ["edges", "vertices"]}, {"k": "nets", "shape": "square pyramid"}],
+    ],
+    "wedo": [
+        [{"k": "shapes3d", "shape": "cuboid", "show": ["edges", "vertices"]}, {"k": "nets", "shape": "cuboid"}],
+        [{"k": "objects", "kind": "cube", "n": 6}, {"k": "volume"}],
+        [{"k": "shapes3d", "shape": "square pyramid", "show": ["edges", "vertices"]}, {"k": "nets", "shape": "square pyramid"}],
+        [{"k": "shapes3d", "shape": "cone", "show": ["edges", "vertices"]}, {"k": "objects", "kind": "cube", "n": 6}],
+    ],
+    "youdo": [
+        [{"k": "shapes3d", "shape": "triangular pyramid", "show": ["edges", "vertices"]}, {"k": "shapes2d", "shapes": ["triangle"], "show": ["sides", "vertices"]}],
+        [{"k": "objects", "kind": "cube", "n": 4}, {"k": "volume"}],
+        [{"k": "shapes3d", "shape": "cube", "show": ["edges", "vertices"]}, {"k": "nets", "shape": "cube"}],
+        [{"k": "shapes3d", "shape": "triangular prism", "show": ["edges", "vertices"]}, {"k": "nets", "shape": "triangular prism"}],
+        [{"k": "objects", "kind": "cube", "n": 5}, {"k": "volume"}],
+        [{"k": "shapes3d", "shape": "cuboid", "show": ["edges", "vertices"]}, {"k": "nets", "shape": "cuboid"}, {"k": "grid", "cols": 8, "rows": 4}],
+        [{"k": "shapes3d", "shape": "square pyramid", "show": ["edges", "vertices"]}, {"k": "nets", "shape": "square pyramid"}],
+        [{"k": "shapes3d", "shape": "cuboid", "show": ["edges", "vertices"]}, {"k": "nets", "shape": "cuboid"}],
+    ],
+    "exit": [
+        [{"k": "shapes3d", "shape": "square pyramid", "show": ["edges", "vertices"]}, {"k": "nets", "shape": "square pyramid"}],
+        [{"k": "shapes3d", "shape": "cuboid", "show": ["edges", "vertices"]}, {"k": "nets", "shape": "cuboid"}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 9, "count2": 6, "frames": 2}, {"k": "partwhole", "whole": "?", "parts": [6, 9], "answer": 15}),
+        ({"k": "barchart", "mode": "picture", "cats": ["Dog"], "vals": [5], "key": 1, "unit": "child"}, {"k": "pictogram", "cats": ["Dog"], "vals": [5], "key": 1}),
+        ({"k": "coins", "coins": [10, 10, 10, 10, 10]}, {"k": "numberline", "from": 10, "to": 50, "step": 5, "labels": [10, 20, 30, 40, 50], "jumps": [[10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"], [40, 50, "+10"]]}),
+        ([{"k": "base10", "a": 34, "b": 25, "op": "+"}, {"k": "pvchart", "digits": 34}], {"k": "bundles", "tens": 5, "ones": 9}),
+    ],
+    "prereq": [
+        ({"k": "shapes3d", "shape": "cube", "show": ["faces"]}, [{"k": "nets", "shape": "cube"}, {"k": "shapes3d", "shape": "cube", "show": ["faces"]}]),
+        ({"k": "shapes3d", "shape": "cube", "show": ["faces", "net"]}, [{"k": "nets", "shape": "cube"}, {"k": "shapes3d", "shape": "cube", "show": ["faces"]}]),
+        ({"k": "shapes3d", "shape": "cuboid", "show": ["faces"]}, [{"k": "nets", "shape": "cuboid"}, {"k": "shapes3d", "shape": "cuboid", "show": ["faces"]}]),
+    ],
+    "ido": [
+        ({"k": "shapes3d", "shape": "cube", "show": ["edges", "vertices"]}, [{"k": "nets", "shape": "cube"}, {"k": "shapes3d", "shape": "cube", "show": ["edges", "vertices"]}]),
+        ({"k": "objects", "kind": "cube", "n": 8}, {"k": "volume"}),
+        ({"k": "shapes3d", "shape": "square pyramid", "show": ["edges", "vertices"]}, [{"k": "nets", "shape": "square pyramid"}, {"k": "shapes3d", "shape": "square pyramid", "show": ["edges", "vertices"]}]),
+    ],
+    "wedo": [
+        ({"k": "shapes3d", "shape": "cuboid", "show": ["edges", "vertices"]}, [{"k": "nets", "shape": "cuboid"}, {"k": "shapes3d", "shape": "cuboid", "show": ["edges", "vertices"]}]),
+        ({"k": "objects", "kind": "cube", "n": 6}, {"k": "volume"}),
+        ({"k": "shapes3d", "shape": "square pyramid", "show": ["edges", "vertices"]}, [{"k": "nets", "shape": "square pyramid"}, {"k": "shapes3d", "shape": "square pyramid", "show": ["edges", "vertices"]}]),
+        ({"k": "shapes3d", "shape": "cone", "show": ["faces"]}, {"k": "objects", "kind": "cube", "n": 6}),
+    ],
+    "youdo": [
+        ({"k": "shapes3d", "shape": "triangular pyramid", "show": ["edges", "vertices"]}, {"k": "shapes2d", "shapes": ["triangle"], "show": ["vertices"]}),
+        ({"k": "objects", "kind": "cube", "n": 4}, {"k": "volume"}),
+        ({"k": "shapes3d", "shape": "cube", "show": ["edges", "vertices"]}, [{"k": "nets", "shape": "cube"}, {"k": "shapes3d", "shape": "cube", "show": ["edges", "vertices"]}]),
+        ({"k": "shapes3d", "shape": "triangular prism", "show": ["edges", "vertices"]}, [{"k": "nets", "shape": "triangular prism"}, {"k": "shapes3d", "shape": "triangular prism", "show": ["edges", "vertices"]}]),
+        ({"k": "objects", "kind": "cube", "n": 5}, {"k": "volume"}),
+        ({"k": "shapes3d", "shape": "cuboid", "show": ["edges", "vertices"]}, {"k": "column", "op": "+", "a": 12, "b": 12, "mode": "steps"}),
+        ({"k": "shapes3d", "shape": "square pyramid", "show": ["edges", "vertices"]}, [{"k": "nets", "shape": "square pyramid"}, {"k": "shapes3d", "shape": "square pyramid", "show": ["edges", "vertices"]}]),
+        ({"k": "shapes3d", "shape": "cuboid", "show": ["edges", "vertices"]}, [{"k": "nets", "shape": "cuboid"}, {"k": "shapes3d", "shape": "cuboid", "show": ["edges", "vertices"]}]),
+    ],
+    "exit": [
+        ({"k": "shapes3d", "shape": "square pyramid", "show": ["edges", "vertices"]}, [{"k": "nets", "shape": "square pyramid"}, {"k": "shapes3d", "shape": "square pyramid", "show": ["edges", "vertices"]}]),
+        ({"k": "shapes3d", "shape": "cuboid", "show": ["edges", "vertices"]}, [{"k": "nets", "shape": "cuboid"}, {"k": "shapes3d", "shape": "cuboid", "show": ["edges", "vertices"]}]),
+    ],
+})

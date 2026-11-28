@@ -50,7 +50,8 @@ def T_PV(n):
 
 W4, WARM = w4([
     dict(q=big("7 + 3 = {B}"), a="10", slide="7 + 3 = ___", strand="Add", when="fluency", calc=True),
-    dict(q=f'Count on.{vis(trk([108, 109, None], cell=70, h=60, fs=28))}', a="110", slide="Count on: 108, 109, ___",
+    dict(q=f'Count on.{vis(trk([88, 89, None], cell=70, h=60, fs=28))}', a="90", slide="Count on: 88, 89, ___",   # 27 Nov: was 108, 109 (count to 120 is this grade)
+        
          strand="Counting", when="last month"),
     dict(q=f'Circle the <b>longer</b> line.{vis(svg.two_lines(long_first=False))}', a="the bottom line",
          slide="Which line is longer: the top line or the bottom line?", strand="Length", when="last term"),
@@ -140,11 +141,11 @@ L["guide"] = {
 }
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
-    tools=[{"k": "numbertrack", "from": 106, "to": 110, "hide": [110], "marker": 108}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "jumps": [[50, 40, "−10"], [40, 30, "−10"]]}],
+    tools=[{"k": "numbertrack", "from": 86, "to": 90, "hide": [90], "marker": 88}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "jumps": [[50, 40, "−10"], [40, 30, "−10"]]}],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
     ell="Read each box aloud; point to the key word (longer, count on).",
-    tier2="Read every box aloud. Allow cubes, a 120 chart and base 10.",
-    watch="Box 2: writing 200 after 109. Response: “After 109 comes 110.”")
+    tier2="Read every box aloud. Allow cubes, a hundred square and base 10.",
+    watch="Box 2: writing 810 after 89. Response: “After 89 comes 90.”")
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we read a number from base 10.",
         steps=["Count the rods in tens: 10, 20, 30.", "Count on the cubes: 31 ... 35.", "Write 35."],
@@ -346,11 +347,11 @@ L["warm4_guides"] = [
         watch="Writing 9. Response: “Count on from 7, not from 1.”", tools=[{"k": "tenframe", "count": 10}, {"k": "partwhole", "whole": 10, "parts": [7, 3]}],
         support=S(["Put 7 red counters on a ten frame.", "Add 3 yellow counters.", "The frame is full: 10."], ["Draw a ten frame.", "Draw 7 dots and 3 crosses.", "Write 7 + 3 = 10."],
                   "“7 and 3 fill the frame, so they make 10.”", [{"k": "tenframe", "count": 10}, {"k": "counters", "n": 10, "rows": 5}])),
-    _gd(intro="In this box we count on from 108.", steps=["Say 108, 109.", "Next is 110.", "Write 110."],
-        point="After 109 the ones go back to 0 and we have 1 more ten: 110.", ell="Frame: “After 109 comes ___.”", tier2="Point along a 120 chart.",
-        watch="Writing 200 or 1010. Response: “109 and 1 more is 110.”", tools=[{"k": "numbertrack", "from": 106, "to": 110, "hide": [110], "marker": 108}],
-        support=S(["Show 109 with 1 flat, 0 rods and 9 cubes.", "Add 1 cube: 10 cubes make a new rod.", "Read 110."], ["Draw a number line 105 to 112.", "Jump 1 from 108 to 109, then to 110."],
-                  "“10 ones make a new ten: 109 and 1 more is 110.”", [{"k": "numbertrack", "from": 106, "to": 112, "hide": [110]}, {"k": "hundred", "end": 120, "window": [101, 120], "shade": [108, 109, 110]}])),
+    _gd(intro="In this box we count on from 88.", steps=["Say 88, 89.", "Next is 90.", "Write 90."],
+        point="After 89 the ones go back to 0 and we have 1 more ten: 90.", ell="Frame: “After 89 comes ___.”", tier2="Point along a hundred square.",
+        watch="Writing 810 or 100. Response: “89 and 1 more is 90.”", tools=[{"k": "numbertrack", "from": 86, "to": 90, "hide": [90], "marker": 88}],
+        support=S(["Show 89 with 8 rods and 9 cubes.", "Add 1 cube: 10 cubes make a new rod.", "Read 90."], ["Draw a number line 85 to 92.", "Jump 1 from 88 to 89, then to 90."],
+                  "“10 ones make a new ten: 89 and 1 more is 90.”", [{"k": "numbertrack", "from": 86, "to": 92, "hide": [90]}, {"k": "hundred", "end": 100, "window": [81, 100], "shade": [88, 89, 90]}])),
     _gd(intro="In this box we find the longer line.", steps=["Look where the lines start.", "Look where they end.", "Circle the longer line."],
         point="Lines that start together: the one that goes further is longer.", ell="Frame: “The ___ line is longer.”", tier2="Lay 2 strips of paper on the lines.",
         watch="Circling the top line. Response: “Which one goes further?”", tools=[{"k": "unitmeasure", "items": [{"name": "top", "len": 5, "color": "red"}, {"name": "bottom", "len": 8, "color": "blue"}]}],
@@ -365,3 +366,82 @@ L["warm4_guides"] = [
 
 # warm-up notes: render_site reads each warm4 box guide
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 10}, {"k": "partwhole", "whole": 10, "parts": [7, 3]}, {"k": "counters", "n": 10, "rows": 5}],
+        [{"k": "numbertrack", "from": 86, "to": 90, "hide": [90], "marker": 88}, {"k": "hundred", "end": 100, "window": [81, 100], "shade": [88, 89, 90]}, {"k": "numberline", "from": 86, "to": 90, "marks": [88, 90]}],
+        [{"k": "unitmeasure", "items": [{"name": "top", "len": 5, "color": "red"}, {"name": "bottom", "len": 8, "color": "blue"}]}, {"k": "numrods", "rods": [5, 8]}, {"k": "cube", "towers": [5, 8]}],
+        [{"k": "bundles", "tens": 5, "ones": 0}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "jumps": [[50, 40, "−10"], [40, 30, "−10"]]}, {"k": "barmodel", "mode": "partwhole", "whole": 50, "parts": [20, "?"], "answer": 30}],
+    ],
+    "prereq": [
+        [{"k": "base10", "a": 35, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 3, "ones": 5}, {"k": "arrowcards", "n": 35, "split": True}],
+        [{"k": "base10", "a": 67, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 6, "ones": 7}, {"k": "arrowcards", "n": 67, "split": True}],
+        [{"k": "partwhole", "whole": 17, "parts": ["?", 5]}, {"k": "tenframe", "count": 17}, {"k": "partmat", "whole": 17, "parts": [12, 5], "start": "whole", "hide": "part"}],
+    ],
+    "ido": [
+        [{"k": "partwhole", "whole": 25, "parts": ["?", "?"]}, {"k": "base10", "a": 25, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 2, "ones": 5}],
+        [{"k": "partwhole", "whole": 63, "parts": [60, 3]}, {"k": "base10", "a": 63, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 6, "ones": 3}],
+    ],
+    "wedo": [
+        [{"k": "partwhole", "whole": 48, "parts": ["?", "?"]}, {"k": "base10", "a": 48, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 8}],
+        [{"k": "partwhole", "whole": 79, "parts": [70, 9]}, {"k": "base10", "a": 79, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 7, "ones": 9}],
+        [{"k": "partwhole", "whole": 32, "parts": [30, 2]}, {"k": "base10", "a": 32, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 3, "ones": 2}],
+        [{"k": "partwhole", "whole": 87, "parts": [80, 7]}, {"k": "base10", "a": 87, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 8, "ones": 7}],
+    ],
+    "youdo": [
+        [{"k": "partwhole", "whole": 34, "parts": ["?", "?"]}, {"k": "base10", "a": 34, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 3, "ones": 4}],
+        [{"k": "base10", "a": 52, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 5, "ones": 2}, {"k": "arrowcards", "n": 52, "split": True}],
+        [{"k": "partwhole", "whole": 86, "parts": [80, "?"]}, {"k": "base10", "a": 86, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 8, "ones": 6}],
+        [{"k": "base10", "a": 85, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 8, "ones": 5}, {"k": "arrowcards", "n": 85, "split": True}],
+        [{"k": "partwhole", "whole": "?", "parts": [50, 9]}, {"k": "base10", "a": 59, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 5, "ones": 9}],
+        [{"k": "partwhole", "whole": "?", "parts": [90, 3]}, {"k": "base10", "a": 93, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 9, "ones": 3}],
+        [{"k": "partwhole", "whole": 45, "parts": [40, 5]}, {"k": "base10", "a": 45, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 5}],
+        [{"k": "partwhole", "whole": 59, "parts": [50, 9]}, {"k": "base10", "a": 15, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 1, "ones": 5}],
+    ],
+    "exit": [
+        [{"k": "partwhole", "whole": 74, "parts": [70, 4]}, {"k": "base10", "a": 74, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 7, "ones": 4}],
+        [{"k": "base10", "a": 58, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 5, "ones": 8}, {"k": "arrowcards", "n": 58, "split": True}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 10}, {"k": "tenframe", "count": 7, "count2": 3}),
+        ({"k": "base10", "a": 88, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 86, "to": 90, "marks": [88, 90]}),
+        ({"k": "unitmeasure", "items": [{"name": "top", "len": 5, "color": "red"}, {"name": "bottom", "len": 8, "color": "blue"}], "units": True}, {"k": "unitmeasure", "items": [{"name": "top", "len": 5, "color": "red"}, {"name": "bottom", "len": 8, "color": "blue"}]}),
+        ({"k": "bundles", "tens": 5, "ones": 0}, {"k": "barmodel", "mode": "partwhole", "whole": 50, "parts": [20, "?"], "answer": 30}),
+    ],
+    "prereq": [
+        ({"k": "base10", "a": 35, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 3, "ones": 5}),
+        ({"k": "base10", "a": 67, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 67}),
+        ({"k": "counters", "n": 17, "rows": 5}, {"k": "partwhole", "whole": 17, "parts": ["?", 5]}),
+    ],
+    "ido": [
+        ({"k": "base10", "a": 25, "op": "show", "cols": ["T", "O"]}, {"k": "partwhole", "whole": 25, "parts": [20, 5]}),
+        ({"k": "base10", "a": 63, "op": "show", "cols": ["T", "O"]}, {"k": "partwhole", "whole": 63, "parts": [60, 3]}),
+    ],
+    "wedo": [
+        ({"k": "base10", "a": 48, "op": "show", "cols": ["T", "O"]}, {"k": "partwhole", "whole": 48, "parts": [40, 8]}),
+        ({"k": "base10", "a": 79, "op": "show", "cols": ["T", "O"]}, {"k": "partwhole", "whole": 79, "parts": [70, 9]}),
+        ({"k": "base10", "a": 32, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 3, "ones": 2}),
+        ({"k": "base10", "a": 87, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 8, "ones": 7}),
+    ],
+    "youdo": [
+        ({"k": "base10", "a": 34, "op": "show", "cols": ["T", "O"]}, {"k": "partwhole", "whole": 34, "parts": [30, 4]}),
+        ({"k": "base10", "a": 52, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 5, "ones": 2}),
+        ({"k": "base10", "a": 86, "op": "show", "cols": ["T", "O"]}, {"k": "barmodel", "mode": "partwhole", "whole": 86, "parts": [80, "?"]}),
+        ({"k": "base10", "a": 85, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 93}),
+        ({"k": "base10", "a": 59, "op": "show", "cols": ["T", "O"]}, {"k": "partwhole", "whole": "?", "parts": [50, 9]}),
+        ({"k": "base10", "a": 93, "op": "show", "cols": ["T", "O"]}, {"k": "partwhole", "whole": "?", "parts": [90, 3]}),
+        ({"k": "base10", "a": 45, "op": "show", "cols": ["T", "O"]}, {"k": "partwhole", "whole": 45, "parts": [40, 5]}),
+        ({"k": "base10", "a": 15, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 59}),
+    ],
+    "exit": [
+        ({"k": "base10", "a": 74, "op": "show", "cols": ["T", "O"]}, {"k": "partwhole", "whole": 74, "parts": [70, 4]}),
+        ({"k": "base10", "a": 58, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 5, "ones": 8}),
+    ],
+})

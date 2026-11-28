@@ -441,3 +441,84 @@ warm(L, [
       S(["Lay out 25 dh, 25 dh and 10 dh.", "Count on: 25, 50, 60."], ["Draw the 3 coins. Jump on a number line: 25, 50, 60."],
         "“Big coins first. Count on.”", [MONEY(coins=[25, 25, 10]), NL(0, 60, 5, marks=[25, 50, 60])])),
 ])
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Jumps of 2 first, then groups of 2, then the 100 square pattern.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 8, "count2": 7, "frames": 2}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "jumps": [[8, 10, "+2"], [10, 15, "+5"]]}, {"k": "partwhole", "whole": "?", "parts": [8, 7], "answer": 15}],
+        [{"k": "hundred", "multiples": 10}, {"k": "bundles", "tens": 7, "ones": 0}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"], [40, 50, "+10"], [50, 60, "+10"], [60, 70, "+10"], [70, 80, "+10"], [80, 90, "+10"], [90, 100, "+10"]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [60, "?"], "answer": 40}, {"k": "bundles", "tens": 10, "ones": 0}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[60, 100, "+40"]]}],
+        [{"k": "coins", "coins": [25, 25, 10]}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [25, 50, 60]}, {"k": "pvchart", "digits": 25}],
+    ],
+    "prereq": [
+        [{"k": "numberline", "from": 0, "to": 8, "step": 1, "labels": "all", "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"]]}, {"k": "equalgroups", "groups": 3, "each": 2, "total": 6}, {"k": "hundred", "shade": [2, 4, 6], "window": [1, 10]}],
+        [{"k": "numberline", "from": 24, "to": 30, "step": 1, "labels": "all", "jumps": [[24, 26, "+2"], [26, 28, "+2"], [28, 30, "+2"]]}, {"k": "hundred", "shade": [24, 26, 28, 30], "window": [21, 30]}, {"k": "numbertrack", "from": 24, "to": 30, "hide": [30]}],
+        [{"k": "numberline", "from": 0, "to": 8, "step": 2, "labels": "all", "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"]]}, {"k": "equalgroups", "groups": 4, "each": 2, "total": 8}, {"k": "counters", "n": 8, "rows": 2}],
+    ],
+    "ido": [
+        [{"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"], [10, 12, "+2"], [12, 14, "+2"], [14, 16, "+2"], [16, 18, "+2"], [18, 20, "+2"]]}, {"k": "equalgroups", "groups": 10, "each": 2, "total": "?", "answer": 20}, {"k": "hundred", "window": [1, 20], "multiples": 2}],
+        [{"k": "numberline", "from": 0, "to": 16, "step": 2, "labels": "all", "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"], [10, 12, "+2"], [12, 14, "+2"], [14, 16, "+2"]]}, {"k": "equalgroups", "groups": 8, "each": 2, "total": 16}, {"k": "counters", "n": 16}],
+        [{"k": "counters", "n": 4, "rows": 2}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 194}],
+    ],
+    "wedo": [
+        [{"k": "numberline", "from": 68, "to": 82, "step": 1, "labels": "all", "marks": [74, 76, 78, 80]}, {"k": "numbertrack", "from": 68, "to": 82, "hide": [74, 76, 78, 80]}],
+        [{"k": "hundred", "end": 100, "window": [1, 30], "multiples": 2}, {"k": "numberline", "from": 0, "to": 20, "step": 2, "labels": "all", "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"], [10, 12, "+2"], [12, 14, "+2"], [14, 16, "+2"], [16, 18, "+2"], [18, 20, "+2"]]}, {"k": "countingstick", "step": 2}],
+        [{"k": "numberline", "from": 194, "to": 202, "step": 1, "labels": "all", "jumps": [[198, 200, "+2"], [198, 196, "−2"]]}, {"k": "pvchart", "digits": 198}],
+        [{"k": "sorter", "items": [52, 9, 772, 200, 39, 261], "groups": ["even", "odd"], "sort": "even"}, {"k": "counters", "n": 9}, {"k": "pvchart", "digits": 772}],
+    ],
+    "youdo": [
+        [{"k": "numberline", "from": 0, "to": 16, "step": 1, "labels": "all", "jumps": [[2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"], [10, 12, "+2"], [12, 14, "+2"], [14, 16, "+2"]]}, {"k": "hundred", "shade": [2, 4, 6, 8, 10, 12, 14, 16], "window": [1, 20]}, {"k": "numbertrack", "from": 2, "to": 16, "hide": [8, 10, 14, 16]}],
+        [{"k": "numberline", "from": 0, "to": 18, "step": 1, "labels": "all", "jumps": [[18, 16, "−2"], [16, 14, "−2"], [14, 12, "−2"], [12, 10, "−2"], [10, 8, "−2"], [8, 6, "−2"], [6, 4, "−2"]]}, {"k": "hundred", "shade": [4, 6, 8, 10, 12, 14, 16, 18], "window": [1, 20]}, {"k": "numbertrack", "from": 18, "to": 4, "hide": [14, 10, 8, 4]}],
+        [{"k": "numberline", "from": 0, "to": 12, "step": 2, "labels": "all", "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"], [10, 12, "+2"]]}, {"k": "equalgroups", "groups": 6, "each": 2, "total": 12}, {"k": "countingstick", "step": 2, "ask": [6]}],
+        [{"k": "counters", "n": 8, "rows": 2}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 636}],
+        [{"k": "numberline", "from": 80, "to": 100, "step": 2, "labels": "all"}, {"k": "hundred", "window": [81, 100], "multiples": 2}, {"k": "countingstick", "step": 2, "from": 80}],
+        [{"k": "numberline", "from": 0, "to": 12, "step": 2, "labels": "all", "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"], [10, 12, "+2"]]}, {"k": "equalgroups", "groups": 6, "each": 2, "total": 12}, {"k": "countingstick", "step": 2, "ask": [6]}],
+        [{"k": "counters", "n": 8}, {"k": "tenframe", "count": 8}],
+        [{"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"], [10, 12, "+2"], [12, 14, "+2"], [14, 16, "+2"], [16, 18, "+2"]]}, {"k": "equalgroups", "groups": 9, "each": 2, "total": "?", "answer": 18}, {"k": "hundred", "shade": [2, 4, 6, 8, 10, 12, 14, 16, 18], "window": [1, 20]}],
+    ],
+    "exit": [
+        [{"k": "numberline", "from": 26, "to": 34, "step": 1, "labels": "all", "jumps": [[30, 32, "+2"], [30, 28, "−2"]]}, {"k": "hundred", "shade": [28, 30, 32], "window": [21, 40]}, {"k": "pvchart", "digits": 30}],
+        [{"k": "counters", "n": 4, "rows": 2}, {"k": "pvchart", "digits": 354}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 8, "count2": 7, "frames": 2}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "jumps": [[8, 10, "+2"], [10, 15, "+5"]]}),
+        ([{"k": "base10", "a": 70, "op": "show"}, {"k": "bundles", "tens": 7, "ones": 0}], {"k": "hundred", "multiples": 10}),
+        ([{"k": "base10", "a": 100, "op": "show"}, {"k": "pvchart", "digits": 100}], {"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [60, "?"], "answer": 40}),
+        ({"k": "coins", "coins": [25, 25, 10]}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [25, 50, 60]}),
+    ],
+    "prereq": [
+        ({"k": "equalgroups", "groups": 3, "each": 2, "total": 6}, {"k": "numberline", "from": 0, "to": 8, "step": 1, "labels": "all", "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"]]}),
+        ({"k": "numberline", "from": 24, "to": 30, "step": 1, "labels": "all", "jumps": [[24, 26, "+2"], [26, 28, "+2"], [28, 30, "+2"]]}, {"k": "numbertrack", "from": 24, "to": 30, "hide": [30]}),
+        ({"k": "equalgroups", "groups": 4, "each": 2, "total": "?", "answer": 8}, {"k": "counters", "n": 8, "rows": 2}),
+    ],
+    "ido": [
+        ({"k": "equalgroups", "groups": 10, "each": 2, "total": "?", "answer": 20}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"], [10, 12, "+2"], [12, 14, "+2"], [14, 16, "+2"], [16, 18, "+2"], [18, 20, "+2"]]}),
+        ({"k": "counters", "n": 16}, {"k": "array", "rows": 8, "cols": 2, "showTotal": True}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": 194}, {"k": "counters", "n": 4, "rows": 2}),
+    ],
+    "wedo": [
+        ({"k": "numberline", "from": 68, "to": 82, "step": 1, "labels": "all", "marks": [74, 76, 78, 80]}, {"k": "numbertrack", "from": 68, "to": 82, "hide": [74, 76, 78, 80]}),
+        ({"k": "hundred", "window": [1, 30], "multiples": 2}, {"k": "numberline", "from": 0, "to": 20, "step": 2, "labels": "all", "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"], [10, 12, "+2"], [12, 14, "+2"], [14, 16, "+2"], [16, 18, "+2"], [18, 20, "+2"]]}),
+        ({"k": "numberline", "from": 194, "to": 202, "step": 1, "labels": "all", "jumps": [[198, 200, "+2"], [198, 196, "−2"]]}, {"k": "pvchart", "digits": 198}),
+        ({"k": "cube", "towers": [5, 4]}, {"k": "pvchart", "digits": 772}),
+    ],
+    "youdo": [
+        ({"k": "numberline", "from": 0, "to": 16, "step": 1, "labels": "all", "jumps": [[2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"], [10, 12, "+2"], [12, 14, "+2"], [14, 16, "+2"]]}, {"k": "numbertrack", "from": 2, "to": 16, "hide": [8, 10, 14, 16]}),
+        ({"k": "numberline", "from": 0, "to": 18, "step": 1, "labels": "all", "jumps": [[18, 16, "−2"], [16, 14, "−2"], [14, 12, "−2"], [12, 10, "−2"], [10, 8, "−2"], [8, 6, "−2"], [6, 4, "−2"]]}, {"k": "numbertrack", "from": 18, "to": 4, "hide": [14, 10, 8, 4]}),
+        ({"k": "equalgroups", "groups": 6, "each": 2, "total": 12}, {"k": "array", "rows": 6, "cols": 2, "showTotal": True}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": 636}, {"k": "counters", "n": 8, "rows": 2}),
+        ({"k": "numberline", "from": 80, "to": 100, "step": 2, "labels": "all"}, {"k": "hundred", "window": [81, 100], "multiples": 2}),
+        ({"k": "equalgroups", "groups": 6, "each": 2, "total": "?", "answer": 12}, {"k": "multchart", "col": 2, "hit": [6, 2]}),
+        ({"k": "cube", "towers": [4, 4]}, {"k": "counters", "n": 8, "rows": 2}),
+        ({"k": "equalgroups", "groups": 9, "each": 2, "total": "?", "answer": 18}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"], [10, 12, "+2"], [12, 14, "+2"], [14, 16, "+2"], [16, 18, "+2"]]}),
+    ],
+    "exit": [
+        ({"k": "numberline", "from": 26, "to": 34, "step": 1, "labels": "all", "jumps": [[30, 32, "+2"], [30, 28, "−2"]]}, {"k": "pvchart", "digits": 30}),
+        ({"k": "pvchart", "digits": 354}, {"k": "counters", "n": 4, "rows": 2}),
+    ],
+})

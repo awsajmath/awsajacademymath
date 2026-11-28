@@ -353,3 +353,82 @@ for _k in ("prereq", "ido", "wedo", "youdo", "exit"):
         if "data-tools" not in _g.split("<details")[0]:
             _m = _re.search(r'<details class="gsupport"><summary>[^<]*</summary><div class="gtools" data-tools="([^"]*)"', _g)
             if _m: _p["guide"] = f'<div class="gtools" data-tools="{_m.group(1)}"></div>' + _g
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Equal groups first, then the array (rows), then the counting stick.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "bundles", "tens": 4, "ones": 6}, {"k": "pvchart", "cols": ["T", "O"], "digits": 46}, {"k": "base10", "a": 46, "op": "show"}],
+        [{"k": "column", "op": "+", "a": 57, "b": 36}, {"k": "numberline", "from": 50, "to": 100, "step": 10, "labels": "all", "open": True, "jumps": [[57, 87, "+30"], [87, 93, "+6"]]}, {"k": "bundles", "tens": 9, "ones": 3}],
+        [{"k": "clock", "time": "10:30"}, {"k": "fractioncircles", "den": 4, "shaded": 2}],
+        [{"k": "coins", "coins": [25, 25, 10, 5], "grade": "Grade 2"}, {"k": "numberline", "from": 25, "to": 65, "step": 5, "labels": [25, 50, 60, 65], "jumps": [[25, 50, "+25"], [50, 60, "+10"], [60, 65, "+5"]]}],
+    ],
+    "prereq": [
+        [{"k": "counters", "n": 6}, {"k": "tenframe", "count": 6}],
+        [{"k": "equalgroups", "groups": 3, "each": 4, "total": 12}, {"k": "array", "rows": 3, "cols": 4}, {"k": "countingstick", "step": 4, "ask": [3]}],
+        [{"k": "numberline", "from": 0, "to": 10, "step": 10, "labels": "ends", "marks": [4, 4]}, {"k": "compare", "a": 4, "b": 4}],
+    ],
+    "ido": [
+        [{"k": "equalgroups", "groups": 3, "each": 5, "total": 15, "item": "counters"}, {"k": "array", "rows": 3, "cols": 5}, {"k": "countingstick", "step": 5, "ask": [3]}],
+        [{"k": "equalgroups", "groups": 5, "each": 4, "total": 20, "item": "spots"}, {"k": "array", "rows": 5, "cols": 4}, {"k": "countingstick", "step": 4, "ask": [5]}],
+    ],
+    "wedo": [
+        [{"k": "equalgroups", "groups": 3, "each": 4, "total": 12, "item": "counters"}, {"k": "array", "rows": 3, "cols": 4}, {"k": "countingstick", "step": 4, "ask": [3]}],
+        [{"k": "equalgroups", "groups": 4, "each": 5, "total": 20}, {"k": "array", "rows": 4, "cols": 5}, {"k": "countingstick", "step": 5, "ask": [4]}],
+        [{"k": "equalgroups", "groups": 3, "each": 4, "total": 12, "item": "counters"}, {"k": "array", "rows": 3, "cols": 4}, {"k": "countingstick", "step": 4, "ask": [3]}],
+        [{"k": "equalgroups", "groups": 4, "each": 3, "total": 12, "item": "apples"}, {"k": "array", "rows": 4, "cols": 3}, {"k": "countingstick", "step": 3, "ask": [4]}],
+    ],
+    "youdo": [
+        [{"k": "equalgroups", "groups": 4, "each": 3, "total": 12}, {"k": "array", "rows": 4, "cols": 3}, {"k": "countingstick", "step": 3, "ask": [4]}],
+        [{"k": "equalgroups", "groups": 4, "each": 5, "total": 20, "item": "apples"}, {"k": "array", "rows": 4, "cols": 5}, {"k": "countingstick", "step": 5, "ask": [4]}],
+        [{"k": "equalgroups", "groups": 3, "each": 4, "total": 12}, {"k": "array", "rows": 3, "cols": 4}, {"k": "countingstick", "step": 4, "ask": [3]}],
+        [{"k": "coins", "coins": [5, 5, 5, 5, 5, 5]}, {"k": "equalgroups", "groups": 3, "each": 2, "total": 6, "item": "coins"}, {"k": "array", "rows": 3, "cols": 2}],
+        [{"k": "equalgroups", "groups": 3, "each": 4, "total": 12}, {"k": "array", "rows": 3, "cols": 4}, {"k": "countingstick", "step": 4, "ask": [3]}],
+        [{"k": "array", "rows": 2, "cols": 4}, {"k": "equalgroups", "groups": 4, "each": 2, "total": 8}, {"k": "countingstick", "step": 4, "ask": [2]}],
+        [{"k": "equalgroups", "groups": 5, "each": 0, "total": 0}, {"k": "barmodel", "mode": "equal", "total": "?", "groups": 5, "each": 0, "answer": 0}],
+        [{"k": "equalgroups", "groups": 5, "each": 4, "total": 20}, {"k": "array", "rows": 5, "cols": 4}, {"k": "countingstick", "step": 4, "ask": [5]}],
+    ],
+    "exit": [
+        [{"k": "equalgroups", "groups": 4, "each": 3, "total": 12}, {"k": "array", "rows": 4, "cols": 3}, {"k": "countingstick", "step": 3, "ask": [4]}],
+        [{"k": "equalgroups", "groups": 3, "each": 5, "total": 15}, {"k": "array", "rows": 3, "cols": 5}, {"k": "countingstick", "step": 5, "ask": [3]}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "bundles", "tens": 4, "ones": 6}, {"k": "pvchart", "cols": ["T", "O"], "digits": 46}),
+        ([{"k": "base10", "a": 57, "b": 36, "op": "+"}, {"k": "bundles", "tens": 5, "ones": 7}], {"k": "numberline", "from": 50, "to": 100, "step": 10, "labels": "all", "open": True, "jumps": [[57, 87, "+30"], [87, 93, "+6"]]}),
+        ({"k": "clock", "time": "10:30"}, {"k": "fractioncircles", "den": 4, "shaded": 2}),
+        ({"k": "coins", "coins": [25, 25, 10, 5], "grade": "Grade 2"}, {"k": "numberline", "from": 25, "to": 65, "step": 5, "labels": [25, 50, 60, 65], "jumps": [[25, 50, "+25"], [50, 60, "+10"], [60, 65, "+5"]]}),
+    ],
+    "prereq": [
+        ([{"k": "sharemat", "total": 6, "groups": 2, "mode": "share", "pairs": True}, {"k": "cube", "towers": [3, 3]}], {"k": "counters", "n": 6}),
+        ({"k": "equalgroups", "groups": 3, "each": 4, "total": 12}, {"k": "counters", "n": 11}),
+        ({"k": "compare", "a": 4, "b": 4}, {"k": "numberline", "from": 0, "to": 10, "step": 10, "labels": "ends", "marks": [4, 4]}),
+    ],
+    "ido": [
+        ({"k": "equalgroups", "groups": 3, "each": 5, "total": 15, "item": "counters"}, {"k": "array", "rows": 3, "cols": 5}),
+        ({"k": "equalgroups", "groups": 5, "each": 4, "total": 20, "item": "spots"}, {"k": "array", "rows": 5, "cols": 4}),
+    ],
+    "wedo": [
+        ({"k": "equalgroups", "groups": 3, "each": 4, "total": 12, "item": "counters"}, {"k": "dotcards", "n": 4, "layout": "dice"}),
+        ({"k": "equalgroups", "groups": 4, "each": 5, "total": 20}, {"k": "array", "rows": 4, "cols": 5}),
+        ({"k": "equalgroups", "groups": 3, "each": 4, "total": 12, "item": "counters"}, {"k": "array", "rows": 3, "cols": 4}),
+        ({"k": "equalgroups", "groups": 4, "each": 3, "total": 12, "item": "apples"}, {"k": "array", "rows": 4, "cols": 3}),
+    ],
+    "youdo": [
+        ({"k": "equalgroups", "groups": 4, "each": 3, "total": 12}, {"k": "array", "rows": 4, "cols": 3}),
+        ({"k": "equalgroups", "groups": 4, "each": 5, "total": 20, "item": "apples"}, {"k": "array", "rows": 4, "cols": 5}),
+        ({"k": "equalgroups", "groups": 3, "each": 4, "total": 12}, {"k": "counters", "n": 9}),
+        ({"k": "coins", "coins": [5, 5, 5, 5, 5, 5]}, {"k": "equalgroups", "groups": 3, "each": 2, "total": 6, "item": "coins"}),
+        ({"k": "equalgroups", "groups": 3, "each": 4, "total": 12}, {"k": "array", "rows": 3, "cols": 4}),
+        ({"k": "array", "rows": 2, "cols": 4}, {"k": "equalgroups", "groups": 4, "each": 2, "total": 8}),
+        ({"k": "equalgroups", "groups": 5, "each": 0, "total": 0}, {"k": "barmodel", "mode": "equal", "total": "?", "groups": 5, "each": 0, "answer": 0}),
+        ({"k": "array", "rows": 5, "cols": 4}, {"k": "equalgroups", "groups": 5, "each": 4, "total": 20}),
+    ],
+    "exit": [
+        ({"k": "equalgroups", "groups": 4, "each": 3, "total": 12}, {"k": "array", "rows": 4, "cols": 3}),
+        ({"k": "equalgroups", "groups": 3, "each": 5, "total": 15}, {"k": "counters", "n": 13}),
+    ],
+})

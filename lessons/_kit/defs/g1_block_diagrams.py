@@ -270,3 +270,82 @@ L["warm4_guides"] = [
                      say="“Double 4 is 4 and 4: 8.”", tools=[{"k": "dice", "n": 2, "values": [4, 4], "doubles": True}, {"k": "tenframe", "count": 8}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 8, "count2": 7}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[8, 10, "+2"], [10, 15, "+5"]]}, {"k": "partwhole", "whole": "?", "parts": [8, 7], "answer": 15}],
+        [{"k": "tally", "n": 11}, {"k": "counters", "n": 11, "rows": 5}, {"k": "tenframe", "count": 11, "frames": 2}],
+        [{"k": "tenframe", "count": 10, "count2": 2}, {"k": "numberline", "from": 0, "to": 12, "jumps": [[12, 10, "−2"], [10, 7, "−3"]]}, {"k": "partwhole", "whole": 12, "parts": [5, "?"], "answer": 7}],
+        [{"k": "dice", "n": 2, "values": [4, 4], "doubles": True}, {"k": "tenframe", "count": 8}, {"k": "counters", "n": 8, "rows": 5}],
+    ],
+    "prereq": [
+        [{"k": "barchart", "cats": ["A"], "vals": [6], "step": 1, "max": 8}, {"k": "cube", "towers": [6]}, {"k": "tally", "cats": ["A"], "counts": [6]}],
+        [{"k": "barchart", "cats": ["A", "B", "C"], "vals": [4, 7, 2], "step": 1, "max": 8}, {"k": "cube", "towers": [4, 7, 2]}, {"k": "tally", "cats": ["A", "B", "C"], "counts": [4, 7, 2]}],
+        [{"k": "barchart", "cats": ["A", "B", "C"], "vals": [4, 7, 2], "step": 1, "max": 8}, {"k": "cube", "towers": [9, 7]}, {"k": "compare", "a": 9, "b": 7}],
+    ],
+    "ido": [
+        [{"k": "barchart", "cats": ["strawberry", "mint", "lemon", "vanilla", "chocolate"], "vals": [7, 3, 0, 4, 9], "step": 1, "max": 10}, {"k": "cube", "towers": [7, 3, 0, 4]}, {"k": "tally", "cats": ["strawberry", "mint", "lemon", "vanilla", "chocolate"], "counts": [7, 3, 0, 4, 9]}],
+        [{"k": "barchart", "cats": ["strawberry", "mint", "lemon", "vanilla", "chocolate"], "vals": [7, 3, 0, 4, 9], "step": 1, "max": 10}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "chocolate", "value": 9}, {"label": "strawberry", "value": 7}], "diff": "?", "answer": 2}, {"k": "cube", "towers": [7, 3, 0, 4]}],
+    ],
+    "wedo": [
+        [{"k": "barchart", "cats": ["strawberry", "mint", "lemon", "vanilla", "chocolate"], "vals": [7, 3, 0, 4, 9], "step": 1, "max": 10}, {"k": "cube", "towers": [7, 3, 0, 4]}, {"k": "tally", "cats": ["strawberry", "mint", "lemon", "vanilla", "chocolate"], "counts": [7, 3, 0, 4, 9]}],
+        [{"k": "barchart", "cats": ["yellow", "orange", "red", "blue"], "vals": [11, 9, 5, 9], "step": 1, "max": 12}, {"k": "cube", "towers": [11, 9, 5, 9]}, {"k": "tally", "cats": ["yellow", "orange", "red", "blue"], "counts": [11, 9, 5, 9]}],
+        [{"k": "barchart", "cats": ["yellow", "orange", "red", "blue"], "vals": [11, 9, 5, 9], "step": 1, "max": 12}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "yellow", "value": 11}, {"label": "red", "value": 5}], "diff": "?", "answer": 6}, {"k": "cube", "towers": [11, 9, 5, 9]}],
+        [{"k": "barchart", "cats": ["football", "tennis", "running"], "vals": [0, 0, 0], "step": 1, "max": 10}, {"k": "cube", "towers": [0, 0, 0]}, {"k": "tally", "cats": ["football", "tennis", "running"], "counts": [0, 0, 0]}],
+    ],
+    "youdo": [
+        [{"k": "barchart", "cats": ["cat", "dog", "fish", "bird"], "vals": [6, 8, 2, 5], "step": 1, "max": 10}, {"k": "cube", "towers": [6, 8, 2, 5]}, {"k": "tally", "cats": ["cat", "dog", "fish", "bird"], "counts": [6, 8, 2, 5]}],
+        [{"k": "barchart", "cats": ["cat", "dog", "fish", "bird"], "vals": [6, 8, 2, 5], "step": 1, "max": 10}, {"k": "cube", "towers": [6, 8, 2, 5]}, {"k": "tally", "cats": ["cat", "dog", "fish", "bird"], "counts": [6, 8, 2, 5]}],
+        [{"k": "barchart", "cats": ["red"], "vals": [0], "step": 1, "max": 6}, {"k": "cube", "towers": [0]}, {"k": "tally", "cats": ["red"], "counts": [0]}],
+        [{"k": "barchart", "cats": ["cat", "dog", "fish", "bird"], "vals": [6, 8, 2, 5], "step": 1, "max": 10}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "dog", "value": 8}, {"label": "cat", "value": 6}], "diff": "?", "answer": 2}, {"k": "cube", "towers": [6, 8, 2, 5]}],
+        [{"k": "tally", "cats": ["scissors", "eraser", "pen"], "counts": [4, 9, 6]}, {"k": "barchart", "cats": ["scissors", "eraser", "pen"], "vals": [0, 0, 0], "step": 1, "max": 10}, {"k": "cube", "towers": [0, 0, 0]}],
+        [{"k": "barchart", "cats": ["cat", "dog", "fish", "bird"], "vals": [6, 8, 2, 5], "step": 1, "max": 10}, {"k": "cube", "towers": [6, 8, 2, 5]}, {"k": "tally", "cats": ["cat", "dog", "fish", "bird"], "counts": [6, 8, 2, 5]}],
+        [{"k": "barchart", "cats": ["cat", "dog", "fish", "bird"], "vals": [6, 8, 2, 5], "step": 1, "max": 10}, {"k": "cube", "towers": [6, 8, 2, 5]}, {"k": "tally", "cats": ["cat", "dog", "fish", "bird"], "counts": [6, 8, 2, 5]}],
+        [{"k": "barchart", "cats": ["yellow", "orange", "red", "blue"], "vals": [11, 9, 5, 9], "step": 1, "max": 12}, {"k": "cube", "towers": [11, 9, 5, 9]}, {"k": "tally", "cats": ["yellow", "orange", "red", "blue"], "counts": [11, 9, 5, 9]}],
+    ],
+    "exit": [
+        [{"k": "barchart", "cats": ["yellow", "red"], "vals": [11, 5], "step": 1, "max": 12}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "yellow", "value": 11}, {"label": "red", "value": 5}], "diff": "?", "answer": 6}, {"k": "cube", "towers": [11, 5]}],
+        [{"k": "barchart", "cats": ["strawberry", "mint", "lemon", "vanilla", "chocolate"], "vals": [7, 3, 0, 4, 9], "step": 1, "max": 10}, {"k": "cube", "towers": [7, 3, 0, 4]}, {"k": "tally", "cats": ["strawberry", "mint", "lemon", "vanilla", "chocolate"], "counts": [7, 3, 0, 4, 9]}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 8, "count2": 7}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[8, 10, "+2"], [10, 15, "+5"]]}),
+        ({"k": "tally", "n": 11}, {"k": "counters", "n": 11, "rows": 5}),
+        ({"k": "tenframe", "count": 10, "count2": 2}, {"k": "numberline", "from": 0, "to": 12, "jumps": [[12, 10, "−2"], [10, 7, "−3"]]}),
+        ({"k": "dice", "n": 2, "values": [4, 4], "doubles": True}, {"k": "dotcards", "n": 8, "layout": "frame"}),
+    ],
+    "prereq": [
+        ({"k": "cube", "towers": [6]}, {"k": "barchart", "cats": ["A"], "vals": [6], "step": 1, "max": 8}),
+        ({"k": "cube", "towers": [4, 7, 2]}, {"k": "barchart", "cats": ["A", "B", "C"], "vals": [4, 7, 2], "step": 1, "max": 8}),
+        ({"k": "cube", "towers": [9, 7]}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[7, 9, "+2"]]}),
+    ],
+    "ido": [
+        ({"k": "cube", "towers": [7, 3, 0, 4]}, {"k": "barchart", "cats": ["strawberry", "mint", "lemon", "vanilla", "chocolate"], "vals": [7, 3, 0, 4, 9], "step": 1, "max": 10}),
+        ({"k": "cube", "towers": [7, 3, 0, 4]}, {"k": "barchart", "cats": ["strawberry", "mint", "lemon", "vanilla", "chocolate"], "vals": [7, 3, 0, 4, 9], "step": 1, "max": 10}),
+    ],
+    "wedo": [
+        ({"k": "cube", "towers": [7, 3, 0, 4]}, {"k": "barchart", "cats": ["strawberry", "mint", "lemon", "vanilla", "chocolate"], "vals": [7, 3, 0, 4, 9], "step": 1, "max": 10}),
+        ({"k": "cube", "towers": [11, 9, 5, 9]}, {"k": "barchart", "cats": ["yellow", "orange", "red", "blue"], "vals": [11, 9, 5, 9], "step": 1, "max": 12}),
+        ({"k": "cube", "towers": [11, 9, 5, 9]}, {"k": "barchart", "cats": ["yellow", "orange", "red", "blue"], "vals": [11, 9, 5, 9], "step": 1, "max": 12}),
+        ({"k": "cube", "towers": [0, 0, 0]}, {"k": "barchart", "cats": ["football", "tennis", "running"], "vals": [0, 0, 0], "step": 1, "max": 10}),
+    ],
+    "youdo": [
+        ({"k": "cube", "towers": [6, 8, 2, 5]}, {"k": "barchart", "cats": ["cat", "dog", "fish", "bird"], "vals": [6, 8, 2, 5], "step": 1, "max": 10}),
+        ({"k": "cube", "towers": [6, 8, 2, 5]}, {"k": "barchart", "cats": ["cat", "dog", "fish", "bird"], "vals": [6, 8, 2, 5], "step": 1, "max": 10}),
+        ({"k": "cube", "towers": [0]}, {"k": "barchart", "cats": ["red"], "vals": [0], "step": 1, "max": 6}),
+        ({"k": "cube", "towers": [6, 8, 2, 5]}, {"k": "barchart", "cats": ["cat", "dog", "fish", "bird"], "vals": [6, 8, 2, 5], "step": 1, "max": 10}),
+        ({"k": "tally", "cats": ["scissors", "eraser", "pen"], "counts": [4, 9, 6]}, {"k": "tally", "cats": ["scissors", "eraser", "pen"], "counts": [0, 0, 0]}),
+        ({"k": "cube", "towers": [6, 8, 2, 5]}, {"k": "barchart", "cats": ["cat", "dog", "fish", "bird"], "vals": [6, 8, 2, 5], "step": 1, "max": 10}),
+        ({"k": "cube", "towers": [6, 8, 2, 5]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [6, 8, 5], "answer": 19}),
+        ({"k": "cube", "towers": [11, 9, 5, 9]}, {"k": "barchart", "cats": ["yellow", "orange", "red", "blue"], "vals": [11, 9, 5, 9], "step": 1, "max": 12}),
+    ],
+    "exit": [
+        ({"k": "cube", "towers": [11, 5]}, {"k": "barchart", "cats": ["yellow", "red"], "vals": [11, 5], "step": 1, "max": 12}),
+        ({"k": "cube", "towers": [7, 3, 0, 4]}, {"k": "barchart", "cats": ["strawberry", "mint", "lemon", "vanilla", "chocolate"], "vals": [7, 3, 0, 4, 9], "step": 1, "max": 10}),
+    ],
+})

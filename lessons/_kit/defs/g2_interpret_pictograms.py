@@ -268,3 +268,74 @@ L["warm4_guides"] = [
 ]
 
 finish(L)
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The pictogram with its key first, then a bar model to compare, then counting in steps.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "equalgroups", "groups": 6, "each": 5, "total": 30}, {"k": "array", "rows": 6, "cols": 5}, {"k": "numberline", "from": 0, "to": 30, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"]]}],
+        [{"k": "clock", "time": "3:15", "to": "4:15"}, {"k": "timeline", "start": "3:15", "end": "4:15", "ticks": 5}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+        [{"k": "numberline", "from": 40, "to": 80, "step": 5, "labels": "all", "jumps": [[45, 55, "+10"], [55, 65, "+10"], [65, 75, "+10"]]}, {"k": "hundred", "shade": [45, 55, 65, 75]}, {"k": "base10", "a": 45, "b": 30, "op": "+"}],
+        [{"k": "coins", "coins": [25, 25, 10]}, {"k": "numberline", "from": 25, "to": 60, "step": 5, "labels": [25, 50, 60], "jumps": [[25, 50, "+25"], [50, 60, "+10"]]}],
+    ],
+    "prereq": [
+        [{"k": "numbertrack", "from": 0, "to": 50, "label": "Count in 10s"}, {"k": "numberline", "from": 0, "to": 50, "step": 1, "labels": "all"}, {"k": "bundles", "tens": 4, "ones": 0}],
+        [{"k": "barmodel", "mode": "share", "total": 10, "groups": 2, "each": "?", "answer": 5}, {"k": "counters", "n": 10, "rows": 5}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "40", "value": 40}, {"label": "15", "value": 15}], "diff": "?", "answer": 25}, {"k": "numberline", "from": 20, "to": 40, "step": 5, "labels": "all", "jumps": [[40, 30, "−10"], [30, 25, "−5"]]}],
+    ],
+    "ido": [
+        [{"k": "pictogram", "mode": "picture", "cats": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "vals": [30, 20, 40, 15, 25], "key": 10, "unit": "ice creams", "icon": "star"}, {"k": "numbertrack", "from": 0, "to": 50, "label": "Count in 10s"}, {"k": "numberline", "from": 0, "to": 50, "step": 1, "labels": "all"}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "vals": [30, 20, 40, 15, 25], "key": 10, "unit": "ice creams", "icon": "star"}, {"k": "numbertrack", "from": 0, "to": 20, "label": "Count in 5s"}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all"}],
+    ],
+    "wedo": [
+        [{"k": "pictogram", "mode": "picture", "cats": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "vals": [30, 20, 40, 15, 25], "key": 10, "unit": "ice creams", "icon": "star"}, {"k": "numbertrack", "from": 0, "to": 50, "label": "Count in 10s"}, {"k": "numberline", "from": 0, "to": 50, "step": 1, "labels": "all"}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "vals": [30, 20, 40, 15, 25], "key": 10, "unit": "ice creams", "icon": "star"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Wednesday", "value": 40}, {"label": "Tuesday", "value": 20}], "diff": "?", "answer": 20}, {"k": "tally", "cats": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "counts": [30, 20, 40, 15, 25]}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "vals": [30, 20, 40, 15, 25], "key": 10, "unit": "ice creams", "icon": "star"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Mon + Tue", "value": 50}, {"label": "Wed", "value": 40}], "diff": "?", "answer": 10}, {"k": "tally", "cats": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "counts": [30, 20, 40, 15, 25]}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "vals": [30, 20, 40, 15, 25], "key": 10, "unit": "ice creams", "icon": "star"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [30, 20, 40, 15, 25], "answer": 130}, {"k": "tally", "cats": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "counts": [30, 20, 40, 15, 25]}],
+    ],
+    "youdo": [
+        [{"k": "pictogram", "mode": "picture", "cats": ["red", "blue", "white", "yellow"], "vals": [10, 7, 12, 3], "key": 2, "unit": "cars", "icon": "square"}, {"k": "numbertrack", "from": 0, "to": 12, "label": "Count in 2s"}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all"}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["red", "blue", "white", "yellow"], "vals": [10, 7, 12, 3], "key": 2, "unit": "cars", "icon": "square"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "white", "value": 12}, {"label": "red", "value": 10}], "diff": "?", "answer": 2}, {"k": "tally", "cats": ["red", "blue", "white", "yellow"], "counts": [10, 7, 12, 3]}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["red", "blue", "white", "yellow"], "vals": [10, 7, 12, 3], "key": 2, "unit": "cars", "icon": "square"}, {"k": "numbertrack", "from": 0, "to": 12, "label": "Count in 2s"}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "marks": [3, 7, 8, 10, 12]}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["red", "blue", "white", "yellow"], "vals": [10, 7, 12, 3], "key": 2, "unit": "cars", "icon": "square"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [10, 7, 12, 3], "answer": 32}, {"k": "tally", "cats": ["red", "blue", "white", "yellow"], "counts": [10, 7, 12, 3]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Class 4", "value": 40}, {"label": "Class 3", "value": 20}], "diff": "?", "answer": 20}, {"k": "numbertrack", "from": 0, "to": 20, "label": "Count in 5s"}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all"}],
+    ],
+    "exit": [
+        [{"k": "pictogram", "mode": "picture", "cats": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "vals": [30, 20, 40, 15, 25], "key": 10, "unit": "ice creams", "icon": "star"}, {"k": "numbertrack", "from": 0, "to": 30, "label": "Count in 5s"}, {"k": "numberline", "from": 0, "to": 30, "step": 1, "labels": "all"}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "equalgroups", "groups": 6, "each": 5, "total": 30}, {"k": "array", "rows": 6, "cols": 5}),
+        ({"k": "clock", "time": "3:15", "to": "4:15"}, {"k": "fractioncircles", "den": 4, "shaded": 1}),
+        ([{"k": "base10", "a": 45, "b": 30, "op": "+"}, {"k": "bundles", "tens": 4, "ones": 5}], {"k": "hundred", "shade": [45, 55, 65, 75]}),
+        ({"k": "coins", "coins": [25, 25, 10]}, {"k": "numberline", "from": 25, "to": 60, "step": 5, "labels": [25, 50, 60], "jumps": [[25, 50, "+25"], [50, 60, "+10"]]}),
+    ],
+    "prereq": [
+        ({"k": "bundles", "tens": 4, "ones": 0}, {"k": "numbertrack", "from": 0, "to": 50, "label": "Count in 10s"}),
+        ([{"k": "sharemat", "total": 10, "groups": 2, "mode": "share", "pairs": True}, {"k": "counters", "n": 10, "rows": 5}], {"k": "barmodel", "mode": "share", "total": 10, "groups": 2, "each": "?", "answer": 5}),
+        ({"k": "numberline", "from": 20, "to": 40, "step": 5, "labels": "all", "jumps": [[40, 30, "−10"], [30, 25, "−5"]]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "40", "value": 40}, {"label": "15", "value": 15}], "diff": "?", "answer": 25}),
+    ],
+    "ido": [
+        ({"k": "pictogram", "mode": "picture", "cats": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "vals": [30, 20, 40, 15, 25], "key": 10, "unit": "ice creams", "icon": "star"}, {"k": "numbertrack", "from": 0, "to": 50, "label": "Count in 10s"}),
+        ({"k": "pictogram", "mode": "picture", "cats": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "vals": [30, 20, 40, 15, 25], "key": 10, "unit": "ice creams", "icon": "star"}, {"k": "numbertrack", "from": 0, "to": 20, "label": "Count in 5s"}),
+    ],
+    "wedo": [
+        ({"k": "pictogram", "mode": "picture", "cats": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "vals": [30, 20, 40, 15, 25], "key": 10, "unit": "ice creams", "icon": "star"}, {"k": "barchart", "cats": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "vals": [30, 20, 40, 15, 25], "step": 10}),
+        ({"k": "pictogram", "mode": "picture", "cats": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "vals": [30, 20, 40, 15, 25], "key": 10, "unit": "ice creams", "icon": "star"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Wednesday", "value": 40}, {"label": "Tuesday", "value": 20}], "diff": "?", "answer": 20}),
+        ({"k": "pictogram", "mode": "picture", "cats": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "vals": [30, 20, 40, 15, 25], "key": 10, "unit": "ice creams", "icon": "star"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Mon + Tue", "value": 50}, {"label": "Wed", "value": 40}], "diff": "?", "answer": 10}),
+        ({"k": "pictogram", "mode": "picture", "cats": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "vals": [30, 20, 40, 15, 25], "key": 10, "unit": "ice creams", "icon": "star"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [30, 20, 40, 15, 25], "answer": 130}),
+    ],
+    "youdo": [
+        ({"k": "pictogram", "mode": "picture", "cats": ["red", "blue", "white", "yellow"], "vals": [10, 7, 12, 3], "key": 2, "unit": "cars", "icon": "square"}, {"k": "numbertrack", "from": 0, "to": 12, "label": "Count in 2s"}),
+        ({"k": "pictogram", "mode": "picture", "cats": ["red", "blue", "white", "yellow"], "vals": [10, 7, 12, 3], "key": 2, "unit": "cars", "icon": "square"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "white", "value": 12}, {"label": "red", "value": 10}], "diff": "?", "answer": 2}),
+        ({"k": "pictogram", "mode": "picture", "cats": ["red", "blue", "white", "yellow"], "vals": [10, 7, 12, 3], "key": 2, "unit": "cars", "icon": "square"}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "marks": [3, 7, 8, 10, 12]}),
+        ({"k": "pictogram", "mode": "picture", "cats": ["red", "blue", "white", "yellow"], "vals": [10, 7, 12, 3], "key": 2, "unit": "cars", "icon": "square"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [10, 7, 12, 3], "answer": 32}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Class 4", "value": 40}, {"label": "Class 3", "value": 20}], "diff": "?", "answer": 20}, {"k": "numbertrack", "from": 0, "to": 20, "label": "Count in 5s"}),
+    ],
+    "exit": [
+        ({"k": "pictogram", "mode": "picture", "cats": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "vals": [30, 20, 40, 15, 25], "key": 10, "unit": "ice creams", "icon": "star"}, {"k": "numbertrack", "from": 0, "to": 30, "label": "Count in 5s"}),
+    ],
+})

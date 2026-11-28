@@ -257,3 +257,82 @@ warm(L, [
       S(["Build 45. Add 3 rods. Count in 10s: 55, 65, 75."], ["Find 45 on a 100 square. Jump down 3 rows: 75."], "“Only the tens change.”",
         [BUN(75), HUND([45, 55, 65, 75])])),
 ])
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The grid of squares first, then the array of rows and columns, then equal groups.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "clock", "time": "4:00", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "marks": [4]}],
+        [{"k": "tally", "cats": ["Marks"], "counts": [7]}, {"k": "barchart", "cats": ["Marks"], "vals": [7], "step": 1}, {"k": "pictogram", "cats": ["Marks"], "vals": [7], "key": 1}],
+        [{"k": "coins", "coins": [10, 10, 5, 1]}, {"k": "numberline", "from": 0, "to": 30, "step": 5, "labels": "all", "marks": [10, 20, 25, 26]}, {"k": "pvchart", "digits": 10}],
+        [{"k": "bundles", "tens": 4, "ones": 5}, {"k": "hundred", "shade": [45, 55, 65, 75]}, {"k": "base10", "a": 45, "b": 30, "op": "+"}],
+    ],
+    "prereq": [
+        [{"k": "grid", "rows": 2, "cols": 3}, {"k": "array", "rows": 2, "cols": 3, "showTotal": True}, {"k": "areatiles", "cols": 3, "rows": 2}],
+        [{"k": "grid", "cols": 4, "rows": 3}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}, {"k": "equalgroups", "groups": 3, "each": 4, "total": "?", "answer": 12}],
+        [{"k": "grid", "cols": 4, "rows": 2}, {"k": "array", "rows": 2, "cols": 4}, {"k": "areatiles", "cols": 4, "rows": 2}],
+    ],
+    "ido": [
+        [{"k": "grid", "rows": 2, "cols": 4}, {"k": "array", "rows": 2, "cols": 4, "showTotal": True}, {"k": "areatiles", "cols": 4, "rows": 2}],
+        [{"k": "grid", "rows": 3, "cols": 3}, {"k": "array", "rows": 3, "cols": 3, "showTotal": True}, {"k": "areatiles", "cols": 3, "rows": 3}],
+    ],
+    "wedo": [
+        [{"k": "grid", "rows": 3, "cols": 5}, {"k": "array", "rows": 3, "cols": 5, "showTotal": True}, {"k": "areatiles", "cols": 5, "rows": 3}],
+        [{"k": "grid", "rows": 2, "cols": 3}, {"k": "array", "rows": 2, "cols": 3, "showTotal": True}, {"k": "areatiles", "cols": 3, "rows": 2}],
+        [{"k": "grid", "cols": 4, "rows": 2}, {"k": "array", "rows": 2, "cols": 4}, {"k": "areatiles", "cols": 4, "rows": 2}],
+        [{"k": "grid", "rows": 4, "cols": 2}, {"k": "array", "rows": 4, "cols": 2, "showTotal": True}, {"k": "areatiles", "cols": 2, "rows": 4}],
+    ],
+    "youdo": [
+        [{"k": "grid", "rows": 2, "cols": 5}, {"k": "array", "rows": 2, "cols": 5, "showTotal": True}, {"k": "areatiles", "cols": 5, "rows": 2}],
+        [{"k": "grid", "rows": 2, "cols": 2}, {"k": "array", "rows": 2, "cols": 2, "showTotal": True}, {"k": "areatiles", "cols": 2, "rows": 2}],
+        [{"k": "grid", "rows": 3, "cols": 2}, {"k": "array", "rows": 3, "cols": 2, "showTotal": True}, {"k": "areatiles", "cols": 2, "rows": 3}],
+        [{"k": "grid", "rows": 3, "cols": 4}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}, {"k": "areatiles", "cols": 4, "rows": 3}],
+        [{"k": "grid", "cols": 3, "rows": 3}, {"k": "array", "rows": 3, "cols": 3}, {"k": "areatiles", "cols": 3, "rows": 3}],
+        [{"k": "grid", "rows": 4, "cols": 3}, {"k": "array", "rows": 4, "cols": 3, "showTotal": True}, {"k": "areatiles", "cols": 3, "rows": 4}],
+        [{"k": "grid", "rows": 3, "cols": 5}, {"k": "array", "rows": 3, "cols": 5, "showTotal": True}, {"k": "areatiles", "cols": 5, "rows": 3}],
+        [{"k": "grid", "rows": 4, "cols": 4}, {"k": "array", "rows": 4, "cols": 4, "showTotal": True}, {"k": "areatiles", "cols": 4, "rows": 4}],
+    ],
+    "exit": [
+        [{"k": "grid", "rows": 2, "cols": 4}, {"k": "array", "rows": 2, "cols": 4, "showTotal": True}, {"k": "areatiles", "cols": 4, "rows": 2}],
+        [{"k": "grid", "rows": 4, "cols": 3}, {"k": "array", "rows": 4, "cols": 3, "showTotal": True}, {"k": "areatiles", "cols": 3, "rows": 4}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "clock", "time": "4:00", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "marks": [4]}),
+        ({"k": "tally", "cats": ["Marks"], "counts": [7]}, {"k": "barchart", "cats": ["Marks"], "vals": [7], "step": 1}),
+        ({"k": "coins", "coins": [10, 10, 5, 1]}, {"k": "numberline", "from": 0, "to": 30, "step": 5, "labels": "all", "marks": [10, 20, 25, 26]}),
+        ([{"k": "base10", "a": 45, "b": 30, "op": "+"}, {"k": "bundles", "tens": 4, "ones": 5}], {"k": "numberline", "from": 40, "to": 80, "step": 1, "labels": [45, 55, 65, 75], "jumps": [[45, 55, "+10"], [55, 65, "+10"], [65, 75, "+10"]]}),
+    ],
+    "prereq": [
+        ({"k": "array", "rows": 2, "cols": 3, "showTotal": True}, {"k": "equalgroups", "groups": 2, "each": 3, "total": "?", "answer": 6}),
+        ({"k": "equalgroups", "groups": 3, "each": 4, "total": "?", "answer": 12}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "jumps": [[0, 4, "+4"], [4, 8, "+4"], [8, 12, "+4"]]}),
+        ({"k": "grid", "cols": 4, "rows": 2}, {"k": "areatiles", "cols": 4, "rows": 2}),
+    ],
+    "ido": [
+        ({"k": "array", "rows": 2, "cols": 4, "showTotal": True}, {"k": "equalgroups", "groups": 2, "each": 4, "total": "?", "answer": 8}),
+        ([{"k": "partition", "shape": "rectangle", "parts": 9}, {"k": "equalgroups", "groups": 3, "each": 3, "total": "?", "answer": 9}], {"k": "array", "rows": 3, "cols": 3, "showTotal": True}),
+    ],
+    "wedo": [
+        ({"k": "array", "rows": 3, "cols": 5, "showTotal": True}, {"k": "equalgroups", "groups": 3, "each": 5, "total": "?", "answer": 15}),
+        ([{"k": "partition", "shape": "rectangle", "parts": 6}, {"k": "equalgroups", "groups": 2, "each": 3, "total": "?", "answer": 6}], {"k": "array", "rows": 2, "cols": 3, "showTotal": True}),
+        ({"k": "grid", "cols": 4, "rows": 2}, {"k": "areatiles", "cols": 4, "rows": 2}),
+        ([{"k": "partition", "shape": "rectangle", "parts": 8}, {"k": "equalgroups", "groups": 4, "each": 2, "total": "?", "answer": 8}], {"k": "array", "rows": 4, "cols": 2, "showTotal": True}),
+    ],
+    "youdo": [
+        ({"k": "array", "rows": 2, "cols": 5, "showTotal": True}, {"k": "equalgroups", "groups": 2, "each": 5, "total": "?", "answer": 10}),
+        ([{"k": "partition", "shape": "rectangle", "parts": 4}, {"k": "equalgroups", "groups": 2, "each": 2, "total": "?", "answer": 4}], {"k": "array", "rows": 2, "cols": 2, "showTotal": True}),
+        ({"k": "array", "rows": 3, "cols": 2, "showTotal": True}, {"k": "equalgroups", "groups": 3, "each": 2, "total": "?", "answer": 6}),
+        ([{"k": "partition", "shape": "rectangle", "parts": 12}, {"k": "equalgroups", "groups": 3, "each": 4, "total": "?", "answer": 12}], {"k": "array", "rows": 3, "cols": 4, "showTotal": True}),
+        ({"k": "grid", "cols": 3, "rows": 3}, {"k": "areatiles", "cols": 3, "rows": 3}),
+        ([{"k": "partition", "shape": "rectangle", "parts": 12}, {"k": "equalgroups", "groups": 4, "each": 3, "total": "?", "answer": 12}], {"k": "array", "rows": 4, "cols": 3, "showTotal": True}),
+        ({"k": "array", "rows": 3, "cols": 5, "showTotal": True}, {"k": "equalgroups", "groups": 3, "each": 5, "total": "?", "answer": 15}),
+        ({"k": "array", "rows": 4, "cols": 4, "showTotal": True}, {"k": "equalgroups", "groups": 4, "each": 4, "total": "?", "answer": 16}),
+    ],
+    "exit": [
+        ([{"k": "partition", "shape": "rectangle", "parts": 8}, {"k": "equalgroups", "groups": 2, "each": 4, "total": "?", "answer": 8}], {"k": "array", "rows": 2, "cols": 4, "showTotal": True}),
+        ({"k": "array", "rows": 4, "cols": 3, "showTotal": True}, {"k": "equalgroups", "groups": 4, "each": 3, "total": "?", "answer": 12}),
+    ],
+})

@@ -325,3 +325,82 @@ warm(L, [
       S(["Line up a 14 cm and a 9 cm strip.", "Measure the part that sticks out: 5 cm."], ["Draw 2 bars. The gap is 14 − 9 = 5."], "“The gap is the difference.”",
         [CMP("crayon", 9, "pencil", 14, "cm", answer=5), NL(0, 15, jumps=[[9, 14, "+5"]])])),
 ])
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Base-ten blocks first, then the place value chart, then the part-whole model.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "bundles", "tens": 7, "ones": 0}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[40, 70, "+30"]]}, {"k": "base10", "a": 40, "b": 30, "op": "+"}],
+        [{"k": "shapes2d", "shapes": ["triangle", "square", "pentagon"], "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [2, 3]], [[0, 0], [3, 0], [3, 3], [0, 3]], [[2, 0], [4, 1], [3, 3], [1, 3], [0, 1]]], "show": ["sides"]}, {"k": "dots"}],
+        [{"k": "coins", "coins": [50, 10, 10, 5]}, {"k": "numberline", "from": 0, "to": 80, "step": 5, "labels": [0, 50, 60, 70, 75], "marks": [50, 60, 70, 75]}, {"k": "pvchart", "digits": 50}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "crayon", "value": 9}, {"label": "pencil", "value": 14}], "diff": "?", "unit": "cm", "answer": 5}, {"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all", "jumps": [[9, 14, "+5"]]}, {"k": "hundred", "shade": [9, 14], "window": [1, 20]}],
+    ],
+    "prereq": [
+        [{"k": "base10", "a": 60, "op": "show"}, {"k": "pvchart", "digits": 60}, {"k": "arrowcards", "n": 60, "split": True}],
+        [{"k": "base10", "a": 400, "op": "show"}, {"k": "pvchart", "digits": 400}, {"k": "arrowcards", "n": 400, "split": True}],
+        [{"k": "base10", "a": 100, "op": "show"}, {"k": "pvchart", "digits": 100}, {"k": "arrowcards", "n": 100, "split": True}],
+    ],
+    "ido": [
+        [{"k": "base10", "a": 548, "op": "show"}, {"k": "pvchart", "digits": 548}, {"k": "partwhole", "whole": 548, "parts": [500, 40, 8]}],
+        [{"k": "base10", "a": 316, "op": "show"}, {"k": "pvchart", "digits": 316}, {"k": "partwhole", "whole": 316, "parts": [300, 10, 6]}],
+    ],
+    "wedo": [
+        [{"k": "base10", "a": 605, "op": "show"}, {"k": "pvchart", "digits": 605}, {"k": "partwhole", "whole": 605, "parts": [600, 5]}],
+        [{"k": "base10", "a": 342, "op": "show"}, {"k": "pvchart", "digits": 342}, {"k": "arrowcards", "n": 342, "split": True}],
+        [{"k": "base10", "a": 214, "op": "show"}, {"k": "pvchart", "digits": 214}, {"k": "partwhole", "whole": 327, "parts": [214, "?"], "answer": 113}],
+        [{"k": "partwhole", "whole": "?", "parts": [200, 70, 5], "answer": 275}, {"k": "base10", "a": 275, "op": "show"}, {"k": "pvchart", "digits": 275}],
+    ],
+    "youdo": [
+        [{"k": "base10", "a": 431, "op": "show"}, {"k": "pvchart", "digits": 431}, {"k": "partwhole", "whole": 431, "parts": [400, 30, 1]}],
+        [{"k": "base10", "a": 529, "op": "show"}, {"k": "pvchart", "digits": 529}, {"k": "partwhole", "whole": 529, "parts": [500, 20, 9]}],
+        [{"k": "base10", "a": 270, "op": "show"}, {"k": "pvchart", "digits": 270}, {"k": "partwhole", "whole": 270, "parts": [200, 70]}],
+        [{"k": "partwhole", "whole": "?", "parts": [500, 20, 7], "answer": 527}, {"k": "base10", "a": 527, "op": "show"}, {"k": "pvchart", "digits": 527}],
+        [{"k": "base10", "a": 540, "op": "show"}, {"k": "pvchart", "digits": 540}, {"k": "arrowcards", "n": 540, "split": True}],
+        [{"k": "base10", "a": 573, "op": "show"}, {"k": "pvchart", "digits": 573}, {"k": "partwhole", "whole": 573, "parts": [351, "?"], "answer": 222}],
+        [{"k": "base10", "a": 222, "op": "show"}, {"k": "pvchart", "digits": 222}, {"k": "arrowcards", "n": 222, "split": True}],
+        [{"k": "partwhole", "whole": 540, "parts": [500, "?"], "answer": 40}, {"k": "base10", "a": 540, "op": "show"}, {"k": "pvchart", "digits": 540}],
+    ],
+    "exit": [
+        [{"k": "base10", "a": 258, "op": "show"}, {"k": "pvchart", "digits": 258}, {"k": "partwhole", "whole": 258, "parts": [200, 50, 8]}],
+        [{"k": "base10", "a": 307, "op": "show"}, {"k": "pvchart", "digits": 307}, {"k": "partwhole", "whole": 307, "parts": [300, 7]}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ([{"k": "base10", "a": 40, "b": 30, "op": "+"}, {"k": "bundles", "tens": 4, "ones": 0}], {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[40, 70, "+30"]]}),
+        ({"k": "shapes2d", "shapes": ["triangle"], "show": ["sides"]}, [{"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [2, 3]], [[0, 0], [3, 0], [3, 3], [0, 3]], [[2, 0], [4, 1], [3, 3], [1, 3], [0, 1]]], "show": ["sides"]}, {"k": "shapes2d", "shapes": ["triangle", "square", "pentagon"], "show": ["sides"]}]),
+        ({"k": "coins", "coins": [50, 10, 10, 5]}, {"k": "numberline", "from": 0, "to": 80, "step": 5, "labels": [0, 50, 60, 70, 75], "marks": [50, 60, 70, 75]}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "crayon", "value": 9}, {"label": "pencil", "value": 14}], "diff": "?", "unit": "cm", "answer": 5}, {"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all", "jumps": [[9, 14, "+5"]]}),
+    ],
+    "prereq": [
+        ([{"k": "base10", "a": 60, "op": "show"}, {"k": "pvchart", "digits": 60}], {"k": "bundles", "tens": 6, "ones": 0}),
+        ([{"k": "base10", "a": 400, "op": "show"}, {"k": "pvchart", "digits": 400}], {"k": "pvchart", "digits": 400}),
+        ([{"k": "base10", "a": 100, "op": "show"}, {"k": "pvchart", "digits": 100}], {"k": "bundles", "tens": 10, "ones": 0}),
+    ],
+    "ido": [
+        ([{"k": "base10", "a": 548, "op": "show"}, {"k": "pvchart", "digits": 548}], {"k": "pvchart", "digits": 548}),
+        ([{"k": "base10", "a": 316, "op": "show"}, {"k": "pvchart", "digits": 316}], {"k": "pvchart", "digits": 316}),
+    ],
+    "wedo": [
+        ({"k": "pvchart", "digits": 605}, {"k": "partwhole", "whole": 605, "parts": [600, 5]}),
+        ({"k": "pvchart", "digits": 342}, [{"k": "base10", "a": 342, "op": "show"}, {"k": "pvchart", "digits": 342}]),
+        ([{"k": "base10", "a": 214, "op": "show"}, {"k": "pvchart", "digits": 214}], {"k": "partwhole", "whole": 327, "parts": [214, "?"], "answer": 113}),
+        ([{"k": "base10", "a": 275, "op": "show"}, {"k": "pvchart", "digits": 275}], {"k": "partwhole", "whole": "?", "parts": [200, 70, 5], "answer": 275}),
+    ],
+    "youdo": [
+        ([{"k": "base10", "a": 431, "op": "show"}, {"k": "pvchart", "digits": 431}], {"k": "pvchart", "digits": 431}),
+        ([{"k": "base10", "a": 529, "op": "show"}, {"k": "pvchart", "digits": 529}], {"k": "pvchart", "digits": 529}),
+        ({"k": "pvchart", "digits": 270}, {"k": "partwhole", "whole": 270, "parts": [200, 70]}),
+        ([{"k": "base10", "a": 527, "op": "show"}, {"k": "pvchart", "digits": 527}], {"k": "partwhole", "whole": "?", "parts": [500, 20, 7], "answer": 527}),
+        ([{"k": "base10", "a": 540, "op": "show"}, {"k": "pvchart", "digits": 540}], {"k": "pvchart", "digits": 540}),
+        ([{"k": "base10", "a": 573, "op": "show"}, {"k": "pvchart", "digits": 573}], {"k": "partwhole", "whole": 573, "parts": [351, "?"], "answer": 222}),
+        ([{"k": "base10", "a": 222, "op": "show"}, {"k": "pvchart", "digits": 222}], {"k": "pvchart", "digits": 222}),
+        ([{"k": "base10", "a": 540, "op": "show"}, {"k": "pvchart", "digits": 540}], {"k": "partwhole", "whole": 540, "parts": [500, "?"], "answer": 40}),
+    ],
+    "exit": [
+        ([{"k": "base10", "a": 258, "op": "show"}, {"k": "pvchart", "digits": 258}], {"k": "pvchart", "digits": 258}),
+        ([{"k": "base10", "a": 307, "op": "show"}, {"k": "pvchart", "digits": 307}], {"k": "pvchart", "digits": 307}),
+    ],
+})

@@ -245,3 +245,84 @@ warm(L, [
        S(["Build 45. Add 3 rods. Count in 10s: 55, 65, 75."], ["Find 45 on a 100 square. Jump down 3 rows: 75."], "“Only the tens change.”",
          [BUN(75), HUND([45, 55, 65, 75])])),
 ])
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The clock (digital shown) first, then the minutes as a number line in 5s.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "equalgroups", "groups": 6, "each": 5, "total": "?", "answer": 30}, {"k": "array", "rows": 6, "cols": 5, "showTotal": True}, {"k": "numberline", "from": 0, "to": 30, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"]]}],
+        [{"k": "clock", "time": "4:20", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [20]}, {"k": "pvchart", "digits": 20}],
+        [{"k": "numberline", "from": 40, "to": 60, "step": 5, "labels": "all", "jumps": [[45, 60, "+15"]]}, {"k": "barmodel", "mode": "partwhole", "whole": 60, "parts": [45, "?"], "answer": 15}, {"k": "base10", "a": 45, "b": 15, "op": "+"}],
+        [{"k": "bundles", "tens": 7, "ones": 5}, {"k": "hundred", "shade": [45, 55, 65, 75]}, {"k": "base10", "a": 30, "b": 45, "op": "+"}],
+    ],
+    "prereq": [
+        [{"k": "clock", "time": "9:15", "digital": False, "hands": True}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+        [{"k": "clock", "time": "12:00", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [60]}],
+        [{"k": "numberline", "from": 50, "to": 60}, {"k": "pvchart", "digits": 60}],
+    ],
+    "ido": [
+        [{"k": "clock", "time": "3:20", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [20]}],
+        [{"k": "clock", "time": "8:07", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [7]}],
+        [{"k": "clock", "time": "5:55", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [55]}],
+    ],
+    "wedo": [
+        [{"k": "clock", "time": "11:30", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [30]}],
+        [{"k": "clock", "time": "6:45", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [45]}],
+        [{"k": "clock", "time": "10:40", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [40], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"], [30, 35, "+5"], [35, 40, "+5"]]}],
+        [{"k": "clock", "time": "4:20", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [20], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"]]}],
+    ],
+    "youdo": [
+        [{"k": "clock", "time": "7:10", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [10]}],
+        [{"k": "clock", "time": "2:30", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [30]}],
+        [{"k": "clock", "time": "9:15", "digital": True, "hands": True}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+        [{"k": "clock", "time": "1:05", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [5]}],
+        [{"k": "clock", "time": "10:50", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [50]}],
+        [{"k": "clock", "time": "4:25", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [25], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"]]}],
+        [{"k": "clock", "time": "6:35", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [35], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"], [30, 35, "+5"]]}],
+        [{"k": "clock", "time": "5:55", "digital": True, "hands": True}, {"k": "numberline", "from": 50, "to": 60, "step": 1, "labels": "all", "marks": [55], "jumps": [[60, 55, "−5"]]}],
+    ],
+    "exit": [
+        [{"k": "clock", "time": "9:45", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [45]}],
+        [{"k": "clock", "time": "10:40", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [40], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"], [30, 35, "+5"], [35, 40, "+5"]]}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "equalgroups", "groups": 6, "each": 5, "total": "?", "answer": 30}, {"k": "array", "rows": 6, "cols": 5, "showTotal": True}),
+        ({"k": "clock", "time": "4:20", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [20]}),
+        ({"k": "numberline", "from": 40, "to": 60, "step": 5, "labels": "all", "jumps": [[45, 50, "+5"], [50, 55, "+5"], [55, 60, "+5"]]}, {"k": "barmodel", "mode": "partwhole", "whole": 60, "parts": [45, "?"], "answer": 15}),
+        ([{"k": "base10", "a": 30, "b": 45, "op": "+"}, {"k": "bundles", "tens": 3, "ones": 0}], {"k": "numberline", "from": 40, "to": 80, "step": 1, "labels": [45, 55, 65, 75], "jumps": [[45, 55, "+10"], [55, 65, "+10"], [65, 75, "+10"]]}),
+    ],
+    "prereq": [
+        ({"k": "clock", "time": "9:15", "digital": False, "hands": True}, {"k": "clock", "time": "9:15", "digital": False, "hands": True}),
+        ({"k": "clock", "time": "12:00", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [60]}),
+        ({"k": "numberline", "from": 50, "to": 60, "step": 1, "labels": "all", "marks": [55], "jumps": [[60, 55, "−5"]]}, {"k": "numberline", "from": 50, "to": 60, "step": 1, "labels": "all", "marks": [55], "jumps": [[60, 55, "−5"]]}),
+    ],
+    "ido": [
+        ({"k": "clock", "time": "3:20", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [20]}),
+        ({"k": "clock", "time": "8:07", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [7]}),
+        ({"k": "clock", "time": "5:55", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [55]}),
+    ],
+    "wedo": [
+        ({"k": "clock", "time": "11:30", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [30]}),
+        ({"k": "clock", "time": "6:45", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [45]}),
+        ({"k": "clock", "time": "10:40", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [40], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"], [30, 35, "+5"], [35, 40, "+5"]]}),
+        ({"k": "clock", "time": "4:20", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [20], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"]]}),
+    ],
+    "youdo": [
+        ({"k": "clock", "time": "7:10", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [10]}),
+        ({"k": "clock", "time": "2:30", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [30]}),
+        ({"k": "clock", "time": "9:15", "digital": True, "hands": True}, {"k": "clock", "time": "9:15", "digital": True, "hands": True}),
+        ({"k": "clock", "time": "1:05", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [5]}),
+        ({"k": "clock", "time": "10:50", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [50]}),
+        ({"k": "clock", "time": "4:25", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [25], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"]]}),
+        ({"k": "clock", "time": "6:35", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [35], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"], [30, 35, "+5"]]}),
+        ({"k": "clock", "time": "5:55", "digital": True, "hands": True}, {"k": "numberline", "from": 50, "to": 60, "step": 1, "labels": "all", "marks": [55], "jumps": [[60, 55, "−5"]]}),
+    ],
+    "exit": [
+        ({"k": "clock", "time": "9:45", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [45]}),
+        ({"k": "clock", "time": "10:40", "digital": True, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [40], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"], [30, 35, "+5"], [35, 40, "+5"]]}),
+    ],
+})

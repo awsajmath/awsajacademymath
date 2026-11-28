@@ -303,3 +303,84 @@ L["warm4_guides"] = [
                      say="“Double 4 is 4 and 4: 8.”", tools=[{"k": "dice", "n": 2, "values": [4, 4], "doubles": True}, {"k": "tenframe", "count": 8}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 7}, {"k": "partwhole", "whole": 10, "parts": [7, 3]}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[7, 10, "+3"]]}],
+        [{"k": "bundles", "tens": 3, "ones": 0}, {"k": "base10", "a": 30, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 30}],
+        [{"k": "bundles", "tens": 3, "ones": 6}, {"k": "pvchart", "cols": ["T", "O"], "digits": 36}, {"k": "base10", "a": 36, "op": "show", "cols": ["T", "O"]}],
+        [{"k": "dice", "n": 2, "values": [4, 4], "doubles": True}, {"k": "tenframe", "count": 8}, {"k": "counters", "n": 8, "rows": 5}],
+    ],
+    "prereq": [
+        [{"k": "partwhole", "whole": 10, "parts": [3, "?"]}, {"k": "rekenrek", "beads": 20, "show": 3}, {"k": "tenframe", "count": 3}],
+        [{"k": "base10", "a": 10, "op": "show", "cols": ["T", "O"]}, {"k": "rekenrek", "beads": 20, "show": 10}, {"k": "bundles", "tens": 1, "ones": 0}],
+        [{"k": "base10", "a": 100, "op": "show", "cols": ["H", "T", "O"]}, {"k": "bundles", "tens": 10, "ones": 0}, {"k": "hundred", "multiples": 10, "hide": [90, 100]}],
+    ],
+    "ido": [
+        [{"k": "rekenrek", "beads": 100, "show": 30}, {"k": "base10", "a": 30, "b": 70, "op": "+", "cols": ["H", "T", "O"]}, {"k": "partwhole", "whole": 100, "parts": [30, 70]}],
+        [{"k": "rekenrek", "beads": 100, "show": 10}, {"k": "base10", "a": 10, "b": 90, "op": "+", "cols": ["H", "T", "O"]}, {"k": "partwhole", "whole": 100, "parts": [10, 90]}],
+        [{"k": "rekenrek", "beads": 100, "show": 70}, {"k": "base10", "a": 70, "b": 30, "op": "+", "cols": ["H", "T", "O"]}, {"k": "partwhole", "whole": 100, "parts": [70, 30]}],
+    ],
+    "wedo": [
+        [{"k": "rekenrek", "beads": 100, "show": 50}, {"k": "base10", "a": 50, "b": 50, "op": "+", "cols": ["H", "T", "O"]}, {"k": "partwhole", "whole": 100, "parts": [50, 50]}],
+        [{"k": "rekenrek", "beads": 100, "show": 90}, {"k": "base10", "a": 90, "b": 10, "op": "+", "cols": ["H", "T", "O"]}, {"k": "partwhole", "whole": 100, "parts": [90, 10]}],
+        [{"k": "base10", "a": 37, "op": "show", "cols": ["T", "O"]}, {"k": "partwhole", "whole": "?", "parts": [3, 7], "answer": 10}, {"k": "bundles", "tens": 3, "ones": 7}],
+        [{"k": "base10", "a": 30, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 3, "ones": 0}, {"k": "hundred", "end": 100, "shade": [30]}],
+    ],
+    "youdo": [
+        [{"k": "rekenrek", "beads": 100, "show": 60}, {"k": "base10", "a": 60, "b": 40, "op": "+", "cols": ["H", "T", "O"]}, {"k": "partwhole", "whole": 100, "parts": [60, 40]}],
+        [{"k": "rekenrek", "beads": 100, "show": 20}, {"k": "base10", "a": 20, "b": 80, "op": "+", "cols": ["H", "T", "O"]}, {"k": "partwhole", "whole": 100, "parts": [20, 80]}],
+        [{"k": "rekenrek", "beads": 100, "show": 50}, {"k": "base10", "a": 50, "b": 50, "op": "+", "cols": ["H", "T", "O"]}, {"k": "partwhole", "whole": 100, "parts": [50, 50]}],
+        [{"k": "rekenrek", "beads": 100, "show": 10}, {"k": "base10", "a": 10, "b": 90, "op": "+", "cols": ["H", "T", "O"]}, {"k": "partwhole", "whole": 100, "parts": [10, 90]}],
+        [{"k": "rekenrek", "beads": 100, "show": 40}, {"k": "base10", "a": 40, "b": 60, "op": "+", "cols": ["H", "T", "O"]}, {"k": "partwhole", "whole": 100, "parts": [40, 60]}],
+        [{"k": "rekenrek", "beads": 100, "show": 20}, {"k": "base10", "a": 20, "b": 80, "op": "+", "cols": ["H", "T", "O"]}, {"k": "partwhole", "whole": 100, "parts": [20, 80]}],
+        [{"k": "base10", "a": 6, "b": 40, "op": "+", "cols": ["T", "O"], "answer": 46}, {"k": "bundles", "tens": 6, "ones": 0}, {"k": "hundred", "end": 100, "shade": [6, 46]}],
+        [{"k": "rekenrek", "beads": 100, "show": 50}, {"k": "base10", "a": 50, "b": 50, "op": "+", "cols": ["H", "T", "O"]}, {"k": "partwhole", "whole": 100, "parts": [50, 50]}],
+    ],
+    "exit": [
+        [{"k": "rekenrek", "beads": 100, "show": 40}, {"k": "base10", "a": 40, "b": 60, "op": "+", "cols": ["H", "T", "O"]}, {"k": "partwhole", "whole": 100, "parts": [40, 60]}],
+        [{"k": "rekenrek", "beads": 100, "show": 80}, {"k": "base10", "a": 80, "b": 20, "op": "+", "cols": ["H", "T", "O"]}, {"k": "partwhole", "whole": 100, "parts": [80, 20]}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 10}, {"k": "tenframe", "count": 7}),
+        ({"k": "base10", "a": 30, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 3, "ones": 0}),
+        ({"k": "base10", "a": 36, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 3, "ones": 6}),
+        ({"k": "dice", "n": 2, "values": [4, 4], "doubles": True}, {"k": "dotcards", "n": 8, "layout": "frame"}),
+    ],
+    "prereq": [
+        ({"k": "tenframe", "count": 3}, {"k": "partwhole", "whole": 10, "parts": [3, "?"]}),
+        ({"k": "bundles", "tens": 1, "ones": 0}, {"k": "tenframe", "count": 10}),
+        ({"k": "bundles", "tens": 10, "ones": 0}, {"k": "hundred", "multiples": 10, "hide": [90, 100]}),
+    ],
+    "ido": [
+        ({"k": "rekenrek", "beads": 100, "show": 30}, {"k": "bundles", "tens": 3, "ones": 0}),
+        ({"k": "rekenrek", "beads": 100, "show": 10}, {"k": "bundles", "tens": 1, "ones": 0}),
+        ({"k": "rekenrek", "beads": 100, "show": 70}, {"k": "bundles", "tens": 7, "ones": 0}),
+    ],
+    "wedo": [
+        ({"k": "rekenrek", "beads": 100, "show": 50}, {"k": "bundles", "tens": 5, "ones": 0}),
+        ({"k": "rekenrek", "beads": 100, "show": 90}, {"k": "bundles", "tens": 9, "ones": 0}),
+        ({"k": "base10", "a": 37, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 3, "ones": 7}),
+        ({"k": "bundles", "tens": 10, "ones": 0}, {"k": "bundles", "tens": 11, "ones": 0}),
+    ],
+    "youdo": [
+        ({"k": "rekenrek", "beads": 100, "show": 60}, {"k": "bundles", "tens": 6, "ones": 0}),
+        ({"k": "rekenrek", "beads": 100, "show": 20}, {"k": "bundles", "tens": 2, "ones": 0}),
+        ({"k": "rekenrek", "beads": 100, "show": 50}, {"k": "bundles", "tens": 5, "ones": 0}),
+        ({"k": "rekenrek", "beads": 100, "show": 10}, {"k": "rekenrek", "beads": 100, "show": 40}),
+        ({"k": "rekenrek", "beads": 100, "show": 40}, {"k": "rekenrek", "beads": 100, "show": 20}),
+        ({"k": "rekenrek", "beads": 100, "show": 20}, {"k": "rekenrek", "beads": 100, "show": 30}),
+        ({"k": "bundles", "tens": 4, "ones": 6}, {"k": "bundles", "tens": 10, "ones": 0}),
+        ({"k": "rekenrek", "beads": 100, "show": 10}, {"k": "rekenrek", "beads": 100, "show": 50}),
+    ],
+    "exit": [
+        ({"k": "rekenrek", "beads": 100, "show": 40}, {"k": "bundles", "tens": 4, "ones": 0}),
+        ({"k": "rekenrek", "beads": 100, "show": 80}, {"k": "bundles", "tens": 8, "ones": 0}),
+    ],
+})

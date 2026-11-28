@@ -264,3 +264,84 @@ warm_guides(L, [
       "Frame: “The arrow is on ___.”", "Put a finger on the arrow. Go straight down.", "Writing 60 or 80. Response: “Go straight down from the arrow.”", [NL(0, 100, step=10, marks=[70])],
       S(["Make a floor number line: 0, 10, 20 ... 100.", "Walk in 10s. Stop at 70."], ["Draw 7 sticks of 10.", "Count in 10s: 10, 20 ... 70."], "“Count in 10s to the arrow: 70.”", [NL(0, 100, step=10, marks=[70])])),
 ])
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 10, "frames": 2, "count2": 5}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[15, 10, "−5"], [10, 9, "−1"]]}, {"k": "partwhole", "whole": 15, "parts": [6, "?"], "answer": 9}],
+        [{"k": "unitmeasure", "mode": "height", "unit": "cubes", "items": [{"name": "tower 1", "len": 5, "color": "red"}, {"name": "tower 2", "len": 8, "color": "blue"}]}, {"k": "numrods", "rods": [5, 8]}, {"k": "cube", "towers": [5, 8]}],
+        [{"k": "bundles", "tens": 5, "ones": 6}, {"k": "pvchart", "digits": 56, "cols": ["T", "O"]}, {"k": "base10", "a": 50, "b": 6, "op": "+", "cols": ["T", "O"], "answer": 56}],
+        [{"k": "numberline", "from": 0, "to": 100, "step": 10, "marks": [70]}, {"k": "bundles", "tens": 7, "ones": 0}, {"k": "hundred", "end": 100, "shade": [70]}],
+    ],
+    "prereq": [
+        [{"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "equalgroups", "groups": 2, "each": 4, "total": 8}, {"k": "sharemat", "total": 8, "groups": 2, "mode": "share"}],
+        [{"k": "fractionbar", "den": 3, "shaded": 0}, {"k": "partition", "shape": "rectangle", "parts": 3}, {"k": "paperfold", "shape": "strip", "parts": 3}],
+        [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 3, "total": 6}, {"k": "equalgroups", "groups": 2, "each": 3, "total": 6}, {"k": "sharemat", "total": 6, "groups": 2, "mode": "share"}],
+    ],
+    "ido": [
+        [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 2, "total": "?", "answer": 8}, {"k": "barbuilder", "story": "The whole is 8. It has 4 equal parts. Find 1 part.", "target": {"mode": "equal", "groups": 4, "each": 2, "total": "?", "answer": 8}}, {"k": "fractionbar", "den": 4, "shaded": 1}],
+        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 4, "total": "?", "answer": 12}, {"k": "barbuilder", "story": "Ron eats 1/3 of the sweets. He eats 4. Find how many sweets there were.", "target": {"mode": "equal", "groups": 3, "each": 4, "total": "?", "answer": 12}}, {"k": "equalgroups", "groups": 3, "each": 4, "total": 12}],
+        [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 5, "total": "?", "answer": 20}, {"k": "equalgroups", "groups": 4, "each": 5, "total": 20}, {"k": "sharemat", "total": "?", "groups": 4, "mode": "share"}],
+    ],
+    "wedo": [
+        [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 3, "total": "?", "answer": 6}, {"k": "equalgroups", "groups": 2, "each": 3, "total": 6}, {"k": "sharemat", "total": "?", "groups": 2, "mode": "share"}],
+        [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 2, "total": "?", "answer": 8}, {"k": "equalgroups", "groups": 4, "each": 2, "total": 8}, {"k": "sharemat", "total": "?", "groups": 4, "mode": "share"}],
+        [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 8, "total": "?", "answer": 16}, {"k": "barbuilder", "story": "Tiny says: “1/2 of ___ = 8, so the whole is 4.” Is Tiny right? Circle Yes or No.", "target": {"mode": "equal", "groups": 2, "each": 8, "total": "?", "answer": 16}}, {"k": "equalgroups", "groups": 2, "each": 8, "total": 16}],
+        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 2, "total": "?", "answer": 6}, {"k": "barbuilder", "story": "1/3 of the whole is 2. Write 2 in each part. Find the whole.", "target": {"mode": "equal", "groups": 3, "each": 2, "total": "?", "answer": 6}}, {"k": "equalgroups", "groups": 3, "each": 2, "total": 6}],
+    ],
+    "youdo": [
+        [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 4, "total": "?", "answer": 8}, {"k": "equalgroups", "groups": 2, "each": 4, "total": 8}, {"k": "sharemat", "total": "?", "groups": 2, "mode": "share"}],
+        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 3, "total": "?", "answer": 9}, {"k": "equalgroups", "groups": 3, "each": 3, "total": 9}, {"k": "sharemat", "total": "?", "groups": 3, "mode": "share"}],
+        [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 1, "total": "?", "answer": 4}, {"k": "equalgroups", "groups": 4, "each": 1, "total": 4}, {"k": "sharemat", "total": "?", "groups": 4, "mode": "share"}],
+        [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 5, "total": "?", "answer": 10}, {"k": "equalgroups", "groups": 2, "each": 5, "total": 10}, {"k": "sharemat", "total": "?", "groups": 2, "mode": "share"}],
+        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 6, "total": "?", "answer": 18}, {"k": "equalgroups", "groups": 3, "each": 6, "total": 18}, {"k": "sharemat", "total": "?", "groups": 3, "mode": "share"}],
+        [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 3, "total": "?", "answer": 12}, {"k": "equalgroups", "groups": 4, "each": 3, "total": 12}, {"k": "sharemat", "total": "?", "groups": 4, "mode": "share"}],
+        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 3, "total": "?", "answer": 9}, {"k": "barbuilder", "story": "Max has a ribbon. 1/3 of the ribbon is 3 cm. Find the length of the ribbon.", "target": {"mode": "equal", "groups": 3, "each": 3, "total": "?", "answer": 9}}, {"k": "equalgroups", "groups": 3, "each": 3, "total": "?"}],
+        [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 7, "total": "?", "answer": 14}, {"k": "barbuilder", "story": "1. Find each whole. 2. Circle the greater whole.", "target": {"mode": "equal", "groups": 2, "each": 7, "total": "?", "answer": 14}}, {"k": "equalgroups", "groups": 2, "each": 7, "total": "?"}],
+    ],
+    "exit": [
+        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 5, "total": "?", "answer": 15}, {"k": "equalgroups", "groups": 3, "each": 5, "total": 15}, {"k": "sharemat", "total": "?", "groups": 3, "mode": "share"}],
+        [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 10, "total": "?", "answer": 20}, {"k": "barbuilder", "story": "Kay runs 10 m. That is 1/2 of the race. Find the length of the race.", "target": {"mode": "equal", "groups": 2, "each": 10, "total": "?", "answer": 20}}, {"k": "equalgroups", "groups": 2, "each": 10, "total": "?"}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 10, "frames": 2, "count2": 5}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[15, 10, "−5"], [10, 9, "−1"]]}),
+        ({"k": "cube", "towers": [5, 8]}, {"k": "unitmeasure", "mode": "height", "unit": "cubes", "items": [{"name": "tower 1", "len": 5, "color": "red"}, {"name": "tower 2", "len": 8, "color": "blue"}]}),
+        ({"k": "base10", "a": 50, "b": 6, "op": "+", "cols": ["T", "O"], "answer": 56}, {"k": "bundles", "tens": 5, "ones": 6}),
+        ({"k": "numberline", "from": 0, "to": 100, "step": 10, "marks": [70]}, {"k": "bundles", "tens": 7, "ones": 0}),
+    ],
+    "prereq": [
+        ({"k": "sharemat", "total": 8, "groups": 2, "mode": "share"}, {"k": "fractionbar", "den": 2, "shaded": 1}),
+        ({"k": "paperfold", "shape": "strip", "parts": 3}, {"k": "fractionbar", "den": 3, "shaded": 0}),
+        ({"k": "sharemat", "total": 6, "groups": 2, "mode": "share"}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 3, "total": 6}),
+    ],
+    "ido": [
+        ({"k": "sharemat", "total": "?", "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 8, "groups": 4, "each": 2}),
+        ({"k": "sharemat", "total": "?", "groups": 3, "mode": "share"}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 4, "total": "?", "answer": 12}),
+        ({"k": "sharemat", "total": "?", "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 5, "total": "?", "answer": 20}),
+    ],
+    "wedo": [
+        ({"k": "sharemat", "total": "?", "groups": 2, "mode": "share"}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 3, "total": "?", "answer": 6}),
+        ({"k": "sharemat", "total": "?", "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 2, "total": "?", "answer": 8}),
+        ({"k": "sharemat", "total": "?", "groups": 2, "mode": "share"}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 8, "total": "?", "answer": 16}),
+        ({"k": "sharemat", "total": "?", "groups": 3, "mode": "share"}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 2, "total": "?", "answer": 6}),
+    ],
+    "youdo": [
+        ({"k": "sharemat", "total": "?", "groups": 2, "mode": "share"}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 4, "total": "?", "answer": 8}),
+        ({"k": "sharemat", "total": "?", "groups": 3, "mode": "share"}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 3, "total": "?", "answer": 9}),
+        ({"k": "sharemat", "total": "?", "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 1, "total": "?", "answer": 4}),
+        ({"k": "sharemat", "total": "?", "groups": 2, "mode": "share"}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 5, "total": "?", "answer": 10}),
+        ({"k": "sharemat", "total": "?", "groups": 3, "mode": "share"}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 6, "total": "?", "answer": 18}),
+        ({"k": "sharemat", "total": "?", "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 3, "total": "?", "answer": 12}),
+        ({"k": "barmodel", "mode": "equal", "groups": 3, "each": 3, "total": "?", "answer": 9}, {"k": "unitmeasure", "mode": "length", "unit": "cubes", "items": [{"name": "1 third", "len": 3, "color": "red"}, {"name": "ribbon", "len": 9, "color": "blue"}]}),
+        ({"k": "sharemat", "total": "?", "groups": 2, "mode": "share"}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 7, "total": "?", "answer": 14}),
+    ],
+    "exit": [
+        ({"k": "sharemat", "total": "?", "groups": 3, "mode": "share"}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 5, "total": "?", "answer": 15}),
+        ({"k": "barmodel", "mode": "equal", "groups": 2, "each": 10, "total": "?", "answer": 20}, {"k": "numberline", "from": 0, "to": 20, "step": 10, "labels": "all", "jumps": [[0, 10, "10"], [10, 20, "10"]]}),
+    ],
+})

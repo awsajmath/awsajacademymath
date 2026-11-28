@@ -127,7 +127,8 @@ W4, WARM = w4([
     dict(q=big("8 + 8 = {B}"), a="16", slide="8 + 8 = ___", strand="Add facts", when="fluency", calc=True),
     dict(q=f'What time is it?{vis(svg.clock(3, 0, r=52))}{big("{B} o’clock")}', a="3 o’clock", slide="What time is it? ___ o’clock",
          strand="Time", when="last term"),
-    dict(q=f'Count on.{vis(trk([117, 118, None, None], cell=62, h=56, fs=26))}', a="119, 120", slide="Count on: 117, 118, ___, ___",
+    dict(q=f'Count on.{vis(trk([97, 98, None, None], cell=62, h=56, fs=26))}', a="99, 100", slide="Count on: 97, 98, ___, ___",   # 27 Nov: was 117, 118 (count to 120 is this grade)
+        
          strand="Counting", when="last month"),
     dict(q=f'10 more than 46 is{big("{B}")}', a="56", slide="10 more than 46 is ___", strand="Place value", when="last week"),
 ])
@@ -219,10 +220,10 @@ L["guide"] = {
 }
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
-    tools=[{"k": "clock", "time": "3:00"}, {"k": "hundred", "end": 120, "window": [111, 120], "hide": [119, 120]}],
+    tools=[{"k": "clock", "time": "3:00"}, {"k": "hundred", "end": 100, "window": [91, 100], "hide": [99, 100]}],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
     ell="Read each box aloud; point to the key word (time, count on, 10 more).",
-    tier2="Read every box aloud. Allow cubes, a 120 chart and base 10.",
+    tier2="Read every box aloud. Allow cubes, a hundred square and base 10.",
     watch="Box 4: writing 47 (1 more). Response: “10 more: the tens digit changes. 46, 56.”")
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we read the symbol.",
@@ -458,11 +459,90 @@ warm_guides(L, [
     W("In this box we tell the time.", ["The minute hand points to 12.", "The hour hand points to 3.", "It is 3 o’clock."], "Minute hand on 12 means o’clock.",
       "Frame: “It is ___ o’clock.”", "Use a toy clock.", "Writing 12 o’clock. Response: “Read the short hand.”", [CLOCK("3:00", digital=False, hands=True)],
       S(["Set a toy clock to 3 o’clock.", "Point to the short hand: 3."], ["Draw the clock. Hour hand to 3, minute hand to 12."], "“The hour hand points to 3.”", [CLOCK("3:00", digital=False, hands=True)])),
-    W("In this box we count on past 117.", ["Say 117, 118.", "Count on 1: 119.", "Then 120."], "Count on 1 each time.",
-      "Frame: “After 118 comes ___.”", "Use a 120 chart.", "Writing 1110 for 120. Response: “After 119 comes 120.”", [HUND([117, 118, 119, 120], end=120, window=[101, 120])],
-      S(["Point along a 120 chart: 117, 118, 119, 120."], ["Draw a number track 115 to 120.", "Fill in 119 and 120."], "“1 more each time.”",
-        [{"k": "numbertrack", "from": 115, "to": 120, "hide": [119, 120]}])),
+    W("In this box we count on from 98.", ["Say 97, 98.", "Count on 1: 99.", "Then 100."], "Count on 1 each time.",
+      "Frame: “After 98 comes ___.”", "Use a hundred square.", "Writing 910 for 100. Response: “After 99 comes 100.”", [HUND([97, 98, 99, 100], end=100, window=[81, 100])],
+      S(["Point along a hundred square: 97, 98, 99, 100."], ["Draw a number track 95 to 100.", "Fill in 99 and 100."], "“1 more each time.”",
+        [{"k": "numbertrack", "from": 95, "to": 100, "hide": [99, 100]}])),
     W("In this box we find 10 more than 46.", ["46 is 4 tens and 6 ones.", "Add 1 ten: 5 tens.", "Write 56."], "10 more: the tens digit goes up 1.",
       "Frame: “10 more than 46 is ___.”", "Build 46 and add 1 rod.", "Writing 47 (1 more). Response: “10 more is 1 more ten.”", [BUN(46), HUND([46, 56])],
       S(["Build 46 with rods and cubes.", "Add 1 rod. Count: 56."], ["Find 46 on a hundred square.", "Go down 1 row: 56."], "“10 more: 1 more ten.”", [BUN(56), HUND([46, 56])])),
 ])
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 8, "frames": 2, "count2": 8}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[8, 10, "+2"], [10, 16, "+6"]]}, {"k": "partwhole", "whole": "?", "parts": [8, 8], "answer": 16}],
+        [{"k": "clock", "time": "3:00", "digital": False, "hands": True}, {"k": "clock", "time": "3:00", "digital": True}],
+        [{"k": "hundred", "shade": [97, 98, 99, 100], "end": 100, "window": [81, 100]}, {"k": "numbertrack", "from": 95, "to": 100, "hide": [99, 100]}, {"k": "numberline", "from": 80, "to": 100, "step": 1, "labels": "ends", "marks": [97, 98, 99, 100]}],
+        [{"k": "bundles", "tens": 4, "ones": 6}, {"k": "hundred", "shade": [46, 56]}, {"k": "base10", "a": 46, "op": "show", "cols": ["T", "O"]}],
+    ],
+    "prereq": [
+        [{"k": "numberline", "from": 40, "to": 65, "labels": "all", "jumps": [[63, 42, "−21"]]}, {"k": "base10", "a": 63, "b": 21, "op": "-", "cols": ["T", "O"]}, {"k": "bundles", "tens": 6, "ones": 3}],
+        [{"k": "numberline", "from": 30, "to": 60, "step": 1, "labels": "ends", "jumps": [[31, 57, "+26"]]}, {"k": "base10", "a": 31, "b": 26, "op": "+", "cols": ["T", "O"], "answer": 57}, {"k": "bundles", "tens": 3, "ones": 1}],
+        [{"k": "base10", "a": 10, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 1, "ones": 0}, {"k": "pvchart", "cols": ["T", "O"], "digits": 10}],
+    ],
+    "ido": [
+        [{"k": "numberline", "from": 54, "to": 64, "labels": "all", "jumps": [[58, 63, "+5"], [61, 55, "−6"]]}, {"k": "base10", "a": 58, "b": 3, "op": "-", "cols": ["T", "O"]}, {"k": "bundles", "tens": 5, "ones": 8}],
+        [{"k": "numberline", "from": 40, "to": 75, "labels": "all", "jumps": [[72, 32, "−40"], [32, 26, "−6"]]}, {"k": "base10", "a": 72, "b": 46, "op": "-", "cols": ["T", "O"]}, {"k": "bundles", "tens": 7, "ones": 2}],
+    ],
+    "wedo": [
+        [{"k": "numberline", "from": 35, "to": 45, "labels": "all", "jumps": [[37, 43, "+6"], [44, 37, "−7"]]}, {"k": "base10", "a": 37, "b": 0, "op": "-", "cols": ["T", "O"]}, {"k": "bundles", "tens": 3, "ones": 7}],
+        [{"k": "base10", "a": 45, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 5}, {"k": "pvchart", "cols": ["T", "O"], "digits": 45}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 48, "parts": [13, "?"]}, {"k": "base10", "a": 48, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 8}],
+        [{"k": "numberline", "from": 20, "to": 40, "labels": "all", "jumps": [[23, 33, "+10"], [33, 37, "+4"]]}, {"k": "base10", "a": 23, "b": 14, "op": "+", "cols": ["T", "O"]}, {"k": "bundles", "tens": 2, "ones": 3}],
+    ],
+    "youdo": [
+        [{"k": "numberline", "from": 35, "to": 45, "labels": "all", "jumps": [[37, 39, "+2"], [44, 41, "−3"]]}, {"k": "base10", "a": 37, "b": 4, "op": "+", "cols": ["T", "O"]}, {"k": "bundles", "tens": 3, "ones": 7}],
+        [{"k": "base10", "a": 36, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 3, "ones": 6}, {"k": "pvchart", "cols": ["T", "O"], "digits": 36}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [26, 35]}, {"k": "base10", "a": 26, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 2, "ones": 6}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 56, "parts": [23, "?"]}, {"k": "base10", "a": 56, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 5, "ones": 6}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 82, "parts": ["?", 36]}, {"k": "base10", "a": 82, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 8, "ones": 2}],
+        [{"k": "base10", "a": 34, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 3, "ones": 4}, {"k": "barmodel", "mode": "partwhole", "whole": 34, "parts": [17, "?"]}],
+        [{"k": "base10", "a": 34, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 3, "ones": 4}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "blue", "value": 34}, {"label": "green", "value": 51}], "diff": 17}],
+        [{"k": "numberline", "from": 15, "to": 50, "labels": "all", "jumps": [[35, 19, "−16"], [19, 47, "+28"]]}, {"k": "base10", "a": 35, "b": 12, "op": "+", "cols": ["T", "O"]}, {"k": "bundles", "tens": 3, "ones": 5}],
+    ],
+    "exit": [
+        [{"k": "base10", "a": 45, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 5}, {"k": "pvchart", "cols": ["T", "O"], "digits": 45}],
+        [{"k": "numberline", "from": 50, "to": 70, "labels": "all", "jumps": [[68, 58, "−10"], [58, 57, "−1"]]}, {"k": "base10", "a": 68, "b": 11, "op": "-", "cols": ["T", "O"]}, {"k": "bundles", "tens": 6, "ones": 8}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 8, "frames": 2, "count2": 8}, {"k": "tenframe", "count": 8, "count2": 8, "frames": 2}),
+        ({"k": "clock", "time": "3:00", "digital": False, "hands": True}, {"k": "clock", "time": "3:00", "digital": True}),
+        ({"k": "hundred", "shade": [97, 98, 99, 100], "end": 100, "window": [81, 100]}, {"k": "numbertrack", "from": 95, "to": 100, "hide": [99, 100]}),
+        ({"k": "base10", "a": 46, "op": "show", "cols": ["T", "O"]}, {"k": "hundred", "shade": [46, 56]}),
+    ],
+    "prereq": [
+        ({"k": "base10", "a": 63, "b": 21, "op": "-", "cols": ["T", "O"]}, {"k": "bundles", "tens": 6, "ones": 3}),
+        ({"k": "base10", "a": 31, "b": 26, "op": "+", "cols": ["T", "O"], "answer": 57}, {"k": "bundles", "tens": 3, "ones": 1}),
+        ({"k": "bundles", "tens": 1, "ones": 0}, {"k": "dotcards", "n": 10, "layout": "frame"}),
+    ],
+    "ido": [
+        ({"k": "numberline", "from": 54, "to": 64, "labels": "all", "jumps": [[58, 60, "+2"], [60, 63, "+3"]]}, {"k": "numberline", "from": 54, "to": 64, "labels": "all", "jumps": [[61, 60, "−1"], [60, 55, "−5"]]}),
+        ({"k": "base10", "a": 72, "b": 46, "op": "-", "cols": ["T", "O"]}, {"k": "numberline", "from": 40, "to": 75, "labels": "all", "jumps": [[46, 50, "+4"], [50, 72, "+22"]]}),
+    ],
+    "wedo": [
+        ({"k": "numberline", "from": 36, "to": 45, "labels": "all", "jumps": [[37, 40, "+3"], [40, 43, "+3"]]}, {"k": "numberline", "from": 36, "to": 45, "labels": "all", "jumps": [[44, 40, "−4"], [40, 37, "−3"]]}),
+        ({"k": "base10", "a": 45, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 5}),
+        ({"k": "base10", "a": 48, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 8}),
+        ({"k": "base10", "a": 23, "b": 14, "op": "+", "cols": ["T", "O"]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Omar", "value": 37}, {"label": "Mariam", "value": 23}], "diff": 14}),
+    ],
+    "youdo": [
+        ({"k": "numberline", "from": 36, "to": 45, "labels": "all", "jumps": [[37, 39, "+2"]]}, {"k": "numberline", "from": 36, "to": 45, "labels": "all", "jumps": [[44, 41, "−3"]]}),
+        ({"k": "base10", "a": 36, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 3, "ones": 6}),
+        ({"k": "base10", "a": 26, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 2, "ones": 6}),
+        ({"k": "base10", "a": 56, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 5, "ones": 6}),
+        ({"k": "base10", "a": 82, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 8, "ones": 2}),
+        ({"k": "base10", "a": 34, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 3, "ones": 4}),
+        ({"k": "base10", "a": 34, "op": "show", "cols": ["T", "O"]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "green", "value": 51}, {"label": "blue", "value": 34}], "diff": 17}),
+        ({"k": "numberline", "from": 15, "to": 50, "labels": "all", "jumps": [[35, 19, "−16"], [19, 47, "+28"]]}, {"k": "column", "op": "-", "a": 35, "b": 16}),
+    ],
+    "exit": [
+        ({"k": "base10", "a": 45, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 5}),
+        ({"k": "base10", "a": 68, "b": 11, "op": "-", "cols": ["T", "O"]}, {"k": "barmodel", "mode": "partwhole", "whole": 68, "parts": ["?", 11]}),
+    ],
+})

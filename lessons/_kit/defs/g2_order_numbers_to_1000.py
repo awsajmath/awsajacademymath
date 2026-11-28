@@ -267,3 +267,84 @@ L["warm4_guides"] = [
        support=S(["Build 45 with 4 rods and 5 cubes. Add 3 rods.", "Count: 75."], ["Number line from 45: 3 jumps of 10."], "“Only the tens change.”",
                  [{"k": "numberline", "from": 40, "to": 80, "step": 5, "labels": "all", "jumps": [[45, 55, "+10"], [55, 65, "+10"], [65, 75, "+10"]]}])),
 ]
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The place value chart first, then the number line, then number cards to order.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 7, "frames": 2, "count2": 8}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "jumps": [[7, 10, "+3"], [10, 15, "+5"]]}, {"k": "partwhole", "whole": "?", "parts": [7, 8], "answer": 15}],
+        [{"k": "equalgroups", "groups": 4, "each": 5, "total": 20}, {"k": "array", "rows": 4, "cols": 5}, {"k": "numberline", "from": 0, "to": 20, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"]]}],
+        [{"k": "shapes2d", "shapes": ["hexagon"]}, {"k": "patternblocks", "pieces": ["hexagon"]}, {"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], "show": ["sides"]}],
+        [{"k": "bundles", "tens": 4, "ones": 5}, {"k": "numberline", "from": 40, "to": 80, "step": 5, "labels": "all", "jumps": [[45, 55, "+10"], [55, 65, "+10"], [65, 75, "+10"]]}, {"k": "base10", "a": 45, "b": 30, "op": "+"}],
+    ],
+    "prereq": [
+        [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "476"}, {"k": "numberline", "from": 460, "to": 480, "step": 1, "labels": "all"}, {"k": "base10", "a": 476, "op": "show"}],
+        [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "432"}, {"k": "numberline", "from": 200, "to": 500, "step": 10, "labels": "ends", "marks": [234, 432, 324]}, {"k": "base10", "a": 432, "op": "show"}],
+        [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "538"}, {"k": "base10", "a": 538, "op": "show"}],
+    ],
+    "ido": [
+        [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "216"}, {"k": "numberline", "from": 200, "to": 400, "step": 10, "labels": "ends", "marks": [241, 315, 216]}, {"k": "base10", "a": 216, "op": "show"}],
+        [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "435"}, {"k": "numberline", "from": 0, "to": 500, "step": 100, "labels": "all"}, {"k": "base10", "a": 435, "op": "show"}],
+        [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "762"}, {"k": "numberline", "from": 600, "to": 800, "step": 10, "labels": "ends", "marks": [762, 726, 627]}, {"k": "base10", "a": 762, "op": "show"}],
+    ],
+    "wedo": [
+        [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "509"}, {"k": "numberline", "from": 0, "to": 600, "step": 100, "labels": "all"}, {"k": "base10", "a": 509, "op": "show"}],
+        [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "540"}, {"k": "numberline", "from": 400, "to": 600, "step": 10, "labels": "ends", "marks": [450, 405, 540]}, {"k": "base10", "a": 540, "op": "show"}],
+        [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "84"}, {"k": "numberline", "from": 0, "to": 500, "step": 100, "labels": "all"}, {"k": "base10", "a": 84, "op": "show"}],
+        [{"k": "numberline", "from": 100, "to": 300, "step": 10, "labels": "all"}, {"k": "numcards", "from": 1, "to": 3}],
+    ],
+    "youdo": [
+        [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "125"}, {"k": "numberline", "from": 100, "to": 300, "step": 10, "labels": "ends", "marks": [152, 125, 215]}, {"k": "base10", "a": 125, "op": "show"}],
+        [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "607"}, {"k": "numberline", "from": 600, "to": 800, "step": 10, "labels": "ends", "marks": [670, 760, 607]}, {"k": "base10", "a": 607, "op": "show"}],
+        [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "438"}, {"k": "numberline", "from": 300, "to": 500, "step": 10, "labels": "ends", "marks": [384, 438, 348]}, {"k": "base10", "a": 438, "op": "show"}],
+        [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "516"}, {"k": "numberline", "from": 100, "to": 600, "step": 100, "labels": "all", "marks": [516, 165, 561, 156]}, {"k": "base10", "a": 516, "op": "show"}],
+        [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "520"}, {"k": "numberline", "from": 200, "to": 600, "step": 100, "labels": "all", "marks": [250, 205, 520]}, {"k": "base10", "a": 520, "op": "show"}],
+        [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "450"}, {"k": "numberline", "from": 400, "to": 600, "step": 10, "labels": "all"}, {"k": "base10", "a": 450, "op": "show"}],
+        [{"k": "numberline", "from": 320, "to": 350, "step": 5, "labels": "all"}, {"k": "countingstick", "step": 5, "from": 320}],
+        [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "909"}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all", "marks": [909, 99, 990, 900]}, {"k": "base10", "a": 909, "op": "show"}],
+    ],
+    "exit": [
+        [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "412"}, {"k": "numberline", "from": 400, "to": 800, "step": 100, "labels": "all", "marks": [412, 718, 429, 405]}, {"k": "base10", "a": 412, "op": "show"}],
+        [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "195"}, {"k": "numberline", "from": 100, "to": 300, "step": 10, "labels": "ends", "marks": [195, 179, 279, 199]}, {"k": "base10", "a": 195, "op": "show"}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 7, "frames": 2, "count2": 8}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "jumps": [[7, 10, "+3"], [10, 15, "+5"]]}),
+        ({"k": "equalgroups", "groups": 4, "each": 5, "total": 20}, {"k": "array", "rows": 4, "cols": 5}),
+        ({"k": "shapes2d", "shapes": ["hexagon"]}, {"k": "patternblocks", "pieces": ["hexagon"]}),
+        ([{"k": "base10", "a": 45, "b": 30, "op": "+"}, {"k": "bundles", "tens": 4, "ones": 5}], {"k": "numberline", "from": 40, "to": 80, "step": 5, "labels": "all", "jumps": [[45, 55, "+10"], [55, 65, "+10"], [65, 75, "+10"]]}),
+    ],
+    "prereq": [
+        ([{"k": "base10", "a": 476, "op": "show"}, {"k": "pvchart", "digits": 476}], {"k": "numberline", "from": 460, "to": 480, "step": 1, "labels": "all"}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "432"}, {"k": "numberline", "from": 200, "to": 500, "step": 10, "labels": "ends", "marks": [234, 432, 324]}),
+        ([{"k": "base10", "a": 538, "op": "show"}, {"k": "pvchart", "digits": 538}], {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "538"}),
+    ],
+    "ido": [
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "216"}, {"k": "numberline", "from": 200, "to": 400, "step": 10, "labels": "ends", "marks": [241, 315, 216]}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "435"}, {"k": "numberline", "from": 0, "to": 500, "step": 100, "labels": "all"}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "762"}, {"k": "numberline", "from": 600, "to": 800, "step": 10, "labels": "ends", "marks": [762, 726, 627]}),
+    ],
+    "wedo": [
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "509"}, {"k": "numberline", "from": 0, "to": 600, "step": 100, "labels": "all"}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "540"}, {"k": "numberline", "from": 400, "to": 600, "step": 10, "labels": "ends", "marks": [450, 405, 540]}),
+        ([{"k": "base10", "a": 84, "op": "show"}, {"k": "bundles", "tens": 8, "ones": 4}], {"k": "numberline", "from": 0, "to": 500, "step": 100, "labels": "all"}),
+        ({"k": "numcards", "from": 1, "to": 3}, {"k": "numberline", "from": 100, "to": 300, "step": 10, "labels": "all"}),
+    ],
+    "youdo": [
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "125"}, {"k": "numberline", "from": 100, "to": 300, "step": 10, "labels": "ends", "marks": [152, 125, 215]}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "607"}, {"k": "numberline", "from": 600, "to": 800, "step": 10, "labels": "ends", "marks": [670, 760, 607]}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "438"}, {"k": "numberline", "from": 300, "to": 500, "step": 10, "labels": "ends", "marks": [384, 438, 348]}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "516"}, {"k": "numberline", "from": 100, "to": 600, "step": 100, "labels": "all", "marks": [516, 165, 561, 156]}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "520"}, {"k": "numberline", "from": 200, "to": 600, "step": 100, "labels": "all", "marks": [250, 205, 520]}),
+        ([{"k": "base10", "a": 450, "op": "show"}, {"k": "pvchart", "digits": 450}], {"k": "numberline", "from": 400, "to": 600, "step": 10, "labels": "all"}),
+        ({"k": "numberline", "from": 320, "to": 350, "step": 5, "labels": "all"}, {"k": "numberline", "from": 320, "to": 350, "step": 5, "labels": "all"}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "909"}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all", "marks": [909, 99, 990, 900]}),
+    ],
+    "exit": [
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "412"}, {"k": "numberline", "from": 400, "to": 800, "step": 100, "labels": "all", "marks": [412, 718, 429, 405]}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "195"}, {"k": "numberline", "from": 100, "to": 300, "step": 10, "labels": "ends", "marks": [195, 179, 279, 199]}),
+    ],
+})

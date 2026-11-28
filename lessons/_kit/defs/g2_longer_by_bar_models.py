@@ -301,3 +301,82 @@ warm(L, [
       S(["Build 67 and 76 with rods and cubes.", "Count the rods: 6 and 7. 76 has more."], ["Draw both on a number line from 60 to 80."], "“More tens is bigger.”",
         [NL(60, 80, 1, labels=[60, 67, 70, 76, 80], marks=[67, 76])])),
 ])
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The compare bar model first, then the bar builder (students draw it), then the number line or column.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 7, "count2": 6, "frames": 2}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "jumps": [[7, 10, "+3"], [10, 13, "+3"]]}, {"k": "partwhole", "whole": "?", "parts": [7, 6], "answer": 13}],
+        [{"k": "shapes2d", "shapes": ["triangle"], "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides"]}, {"k": "dots"}],
+        [{"k": "counters", "n": 17, "rows": 2}, {"k": "tenframe", "count": 17, "frames": 2}, {"k": "cube", "towers": [9, 8]}],
+        [{"k": "pvchart", "digits": 67}, {"k": "numberline", "from": 60, "to": 80, "step": 1, "labels": [60, 67, 70, 76, 80], "marks": [67, 76]}, {"k": "base10", "a": 67, "op": "show"}],
+    ],
+    "prereq": [
+        [{"k": "numberline", "from": 0, "to": 50, "step": 5, "labels": "all", "jumps": [[45, 25, "−20"]]}, {"k": "bundles", "tens": 4, "ones": 5}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "9 cm", "value": 9}, {"label": "12 cm", "value": 12}], "diff": "?", "unit": "cm", "answer": 3}, {"k": "barbuilder", "story": "Which is longer: 12 cm or 9 cm?", "target": {"mode": "compare", "bars": [{"label": "9 cm", "value": 9}, {"label": "12 cm", "value": 12}], "diff": "?", "unit": "cm", "answer": 3}}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 20, "parts": [12, "?"], "answer": 8}, {"k": "barbuilder", "story": "The whole is 20. One part is 12. What is the other part?", "target": {"mode": "partwhole", "whole": 20, "parts": [12, "?"], "answer": 8}}, {"k": "partwhole", "whole": 20, "parts": [12, "?"], "answer": 8}],
+    ],
+    "ido": [
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "blue", "value": 28}, {"label": "red", "value": 45}], "diff": "?", "unit": "cm", "answer": 17}, {"k": "barbuilder", "story": "The red ribbon is 45 cm. The blue ribbon is 28 cm. Find how much longer the red ribbon is.", "target": {"mode": "compare", "bars": [{"label": "blue", "value": 28}, {"label": "red", "value": 45}], "diff": "?", "unit": "cm", "answer": 17}}, {"k": "numberline", "from": 0, "to": 50, "step": 5, "labels": [0, 28, 45], "jumps": [[28, 45, "+17"]]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "red", "value": 30}, {"label": "blue", "value": "?"}], "diff": "?", "unit": "inches", "answer": 45}, {"k": "barbuilder", "story": "The red rope is 30 inches. The blue rope is 15 inches longer. Find the length of the blue rope.", "target": {"mode": "compare", "bars": [{"label": "red", "value": 30}, {"label": "blue", "value": "?"}], "diff": "?", "unit": "inches", "answer": 45}}, {"k": "numberline", "from": 30, "to": 45, "step": 1, "labels": [30, 40, 45], "jumps": [[30, 40, "+10"], [40, 45, "+5"]]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "crayon", "value": 5}, {"label": "pencil", "value": 9}], "diff": "?", "unit": "inches", "answer": 4}, {"k": "barbuilder", "story": "Find how much longer the pencil is than the crayon.", "target": {"mode": "compare", "bars": [{"label": "crayon", "value": 5}, {"label": "pencil", "value": 9}], "diff": "?", "unit": "inches", "answer": 4}}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": [0, 10], "jumps": [[5, 9, "+4"]]}],
+    ],
+    "wedo": [
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Sara", "value": 36}, {"label": "Omar", "value": 52}], "diff": "?", "unit": "cm", "answer": 16}, {"k": "barbuilder", "story": "Omar's stick is 52 cm. Sara's stick is 36 cm. Find how much longer Omar's stick is.", "target": {"mode": "compare", "bars": [{"label": "Sara", "value": 36}, {"label": "Omar", "value": 52}], "diff": "?", "unit": "cm", "answer": 16}}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": [0, 36, 52], "jumps": [[36, 52, "+16"]]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "eraser", "value": 2}, {"label": "straw", "value": 7}], "diff": "?", "unit": "inches", "answer": 5}, {"k": "barbuilder", "story": "Find how much longer the straw is than the eraser.", "target": {"mode": "compare", "bars": [{"label": "eraser", "value": 2}, {"label": "straw", "value": 7}], "diff": "?", "unit": "inches", "answer": 5}}, {"k": "numberline", "from": 0, "to": 8, "step": 1, "labels": [0, 8], "jumps": [[2, 7, "+5"]]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "green", "value": 24}, {"label": "yellow", "value": "?"}], "diff": "?", "unit": "cm", "answer": 42}, {"k": "barbuilder", "story": "The green ribbon is 24 cm. The yellow ribbon is 18 cm longer. Find the length of the yellow ribbon.", "target": {"mode": "compare", "bars": [{"label": "green", "value": 24}, {"label": "yellow", "value": "?"}], "diff": "?", "unit": "cm", "answer": 42}}, {"k": "numberline", "from": 24, "to": 42, "step": 1, "labels": [24, 34, 42], "jumps": [[24, 34, "+10"], [34, 42, "+8"]]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "desk", "value": 48}, {"label": "table", "value": 60}], "diff": "?", "unit": "inches", "answer": 12}, {"k": "barbuilder", "story": "The table is 60 inches. The desk is 48 inches. Write the lengths in the bars. Find how much longer the table is.", "target": {"mode": "compare", "bars": [{"label": "desk", "value": 48}, {"label": "table", "value": 60}], "diff": "?", "unit": "inches", "answer": 12}}, {"k": "numberline", "from": 0, "to": 70, "step": 5, "labels": [0, 48, 60], "jumps": [[48, 60, "+12"]]}],
+    ],
+    "youdo": [
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "crayon", "value": 8}, {"label": "pencil", "value": 15}], "diff": "?", "unit": "cm", "answer": 7}, {"k": "barbuilder", "story": "The crayon is 8 cm. The pencil is 15 cm. Find how much longer the pencil is.", "target": {"mode": "compare", "bars": [{"label": "crayon", "value": 8}, {"label": "pencil", "value": 15}], "diff": "?", "unit": "cm", "answer": 7}}, {"k": "numberline", "from": 0, "to": 17, "step": 1, "labels": [0, 8, 15], "jumps": [[8, 15, "+7"]]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "eraser", "value": 2}, {"label": "marker", "value": 6}], "diff": "?", "unit": "inches", "answer": 4}, {"k": "barbuilder", "story": "Find how much longer the marker is than the eraser.", "target": {"mode": "compare", "bars": [{"label": "eraser", "value": 2}, {"label": "marker", "value": 6}], "diff": "?", "unit": "inches", "answer": 4}}, {"k": "numberline", "from": 0, "to": 7, "step": 1, "labels": [0, 7], "jumps": [[2, 6, "+4"]]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "blue", "value": 20}, {"label": "red", "value": 50}], "diff": "?", "unit": "cm", "answer": 30}, {"k": "barbuilder", "story": "The blue ribbon is 20 cm. The red ribbon is 50 cm. Find how much longer the red ribbon is.", "target": {"mode": "compare", "bars": [{"label": "blue", "value": 20}, {"label": "red", "value": 50}], "diff": "?", "unit": "cm", "answer": 30}}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": [0, 20, 50], "jumps": [[20, 50, "+30"]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 54, "parts": [17, "?"], "answer": 37}, {"k": "barbuilder", "story": "Ali starts on the 17-meter line. He runs to the 54-meter line. Find how far he runs.", "target": {"mode": "partwhole", "whole": 54, "parts": [17, "?"], "answer": 37}}, {"k": "numberline", "from": 17, "to": 54, "step": 1, "labels": [17, 54], "jumps": [[17, 20, "+3"], [20, 50, "+30"], [50, 54, "+4"]]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Ali", "value": 34}, {"label": "Noor", "value": 61}], "diff": "?", "unit": "inches", "answer": 27}, {"k": "barbuilder", "story": "Noor's rope is 61 inches. Ali's rope is 34 inches. Find how much longer Noor's rope is.", "target": {"mode": "compare", "bars": [{"label": "Ali", "value": 34}, {"label": "Noor", "value": 61}], "diff": "?", "unit": "inches", "answer": 27}}, {"k": "numberline", "from": 0, "to": 70, "step": 5, "labels": [0, 34, 61], "jumps": [[34, 61, "+27"]]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Yusuf", "value": "?"}, {"label": "Fatima", "value": 47}], "diff": "?", "unit": "cm", "answer": 38}, {"k": "barbuilder", "story": "Fatima's ribbon is 47 cm. It is 9 cm longer than Yusuf's ribbon. Find the length of Yusuf's ribbon.", "target": {"mode": "compare", "bars": [{"label": "Yusuf", "value": "?"}, {"label": "Fatima", "value": 47}], "diff": "?", "unit": "cm", "answer": 38}}, {"k": "numberline", "from": 38, "to": 47, "step": 1, "labels": [38, 47], "jumps": [[47, 38, "−9"]]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "blue", "value": 56}, {"label": "red", "value": "?"}], "diff": "?", "unit": "inches", "answer": 73}, {"k": "barbuilder", "story": "The blue rope is 56 inches. The red rope is 17 inches longer. Find the length of the red rope.", "target": {"mode": "compare", "bars": [{"label": "blue", "value": 56}, {"label": "red", "value": "?"}], "diff": "?", "unit": "inches", "answer": 73}}, {"k": "numberline", "from": 56, "to": 73, "step": 1, "labels": [56, 66, 73], "jumps": [[56, 66, "+10"], [66, 73, "+7"]]}],
+    ],
+    "exit": [
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "green", "value": 29}, {"label": "black", "value": 64}], "diff": "?", "unit": "cm", "answer": 35}, {"k": "barbuilder", "story": "The green ribbon is 29 cm. The black ribbon is 64 cm. Find how much longer the black ribbon is.", "target": {"mode": "compare", "bars": [{"label": "green", "value": 29}, {"label": "black", "value": 64}], "diff": "?", "unit": "cm", "answer": 35}}, {"k": "numberline", "from": 0, "to": 70, "step": 5, "labels": [0, 29, 64], "jumps": [[29, 64, "+35"]]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "mat", "value": 40}, {"label": "rug", "value": "?"}], "diff": "?", "unit": "inches", "answer": 66}, {"k": "barbuilder", "story": "The mat is 40 inches. The rug is 26 inches longer. Find the length of the rug.", "target": {"mode": "compare", "bars": [{"label": "mat", "value": 40}, {"label": "rug", "value": "?"}], "diff": "?", "unit": "inches", "answer": 66}}, {"k": "numberline", "from": 40, "to": 66, "step": 1, "labels": [40, 60, 66], "jumps": [[40, 60, "+20"], [60, 66, "+6"]]}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 7, "count2": 6, "frames": 2}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "jumps": [[7, 10, "+3"], [10, 13, "+3"]]}),
+        ({"k": "shapes2d", "shapes": ["triangle"], "show": ["vertices"]}, {"k": "dots"}),
+        ({"k": "counters", "n": 17, "rows": 2}, {"k": "tenframe", "count": 17, "frames": 2}),
+        ([{"k": "base10", "a": 67, "op": "show"}, {"k": "bundles", "tens": 6, "ones": 7}], {"k": "numberline", "from": 60, "to": 80, "step": 1, "labels": [60, 67, 70, 76, 80], "marks": [67, 76]}),
+    ],
+    "prereq": [
+        ({"k": "bundles", "tens": 4, "ones": 5}, {"k": "numberline", "from": 0, "to": 50, "step": 5, "labels": "all", "jumps": [[45, 25, "−20"]]}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "9 cm", "value": 9}, {"label": "12 cm", "value": 12}], "diff": "?", "unit": "cm", "answer": 3}, [{"k": "barbuilder", "story": "Which is longer: 12 cm or 9 cm?", "target": {"mode": "compare", "bars": [{"label": "9 cm", "value": 9}, {"label": "12 cm", "value": 12}], "diff": "?", "unit": "cm", "answer": 3}}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "9 cm", "value": 9}, {"label": "12 cm", "value": 12}], "diff": "?", "unit": "cm", "answer": 3}]),
+        ({"k": "tenframe", "count": 10, "count2": 10, "frames": 2}, {"k": "barmodel", "mode": "partwhole", "whole": 20, "parts": [12, "?"], "answer": 8}),
+    ],
+    "ido": [
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "blue", "value": 28}, {"label": "red", "value": 45}], "diff": "?", "unit": "cm", "answer": 17}, {"k": "numberline", "from": 0, "to": 50, "step": 5, "labels": [0, 28, 45], "jumps": [[28, 45, "+17"]]}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "red rope", "value": 30}, {"label": "blue rope", "value": "?"}], "diff": "?", "unit": "inches", "answer": 45}, {"k": "column", "op": "+", "a": 30, "b": 15}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "crayon", "value": 5}, {"label": "pencil", "value": 9}], "diff": "?", "unit": "inches", "answer": 4}, {"k": "numberline", "from": 0, "to": 11, "step": 1, "labels": [0, 5, 9], "jumps": [[5, 9, "+4"]]}),
+    ],
+    "wedo": [
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Sara", "value": 36}, {"label": "Omar", "value": 52}], "diff": "?", "unit": "cm", "answer": 16}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": [0, 36, 52], "jumps": [[36, 52, "+16"]]}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "eraser", "value": 2}, {"label": "straw", "value": 7}], "diff": "?", "unit": "inches", "answer": 5}, {"k": "numberline", "from": 0, "to": 9, "step": 1, "labels": [0, 2, 7], "jumps": [[2, 7, "+5"]]}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "green ribbon", "value": 24}, {"label": "yellow ribbon", "value": "?"}], "diff": "?", "unit": "cm", "answer": 42}, {"k": "column", "op": "+", "a": 24, "b": 18}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "desk", "value": 48}, {"label": "table", "value": 60}], "diff": "?", "unit": "inches", "answer": 12}, {"k": "numberline", "from": 0, "to": 70, "step": 5, "labels": [0, 48, 60], "jumps": [[48, 60, "+12"]]}),
+    ],
+    "youdo": [
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "crayon", "value": 8}, {"label": "pencil", "value": 15}], "diff": "?", "unit": "cm", "answer": 7}, {"k": "numberline", "from": 0, "to": 17, "step": 1, "labels": [0, 8, 15], "jumps": [[8, 15, "+7"]]}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "eraser", "value": 2}, {"label": "marker", "value": 6}], "diff": "?", "unit": "inches", "answer": 4}, {"k": "numberline", "from": 0, "to": 8, "step": 1, "labels": [0, 2, 6], "jumps": [[2, 6, "+4"]]}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "blue", "value": 20}, {"label": "red", "value": 50}], "diff": "?", "unit": "cm", "answer": 30}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": [0, 20, 50], "jumps": [[20, 50, "+30"]]}),
+        ({"k": "numberline", "from": 17, "to": 54, "step": 1, "labels": [17, 54], "jumps": [[17, 20, "+3"], [20, 50, "+30"], [50, 54, "+4"]]}, {"k": "barmodel", "mode": "partwhole", "whole": 54, "parts": [17, "?"], "answer": 37}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Ali", "value": 34}, {"label": "Noor", "value": 61}], "diff": "?", "unit": "inches", "answer": 27}, {"k": "numberline", "from": 0, "to": 70, "step": 5, "labels": [0, 34, 61], "jumps": [[34, 61, "+27"]]}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Yusuf", "value": "?"}, {"label": "Fatima", "value": 47}], "diff": "?", "unit": "cm", "answer": 38}, {"k": "column", "op": "-", "a": 47, "b": 9}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "blue rope", "value": 56}, {"label": "red rope", "value": "?"}], "diff": "?", "unit": "inches", "answer": 73}, {"k": "column", "op": "+", "a": 56, "b": 17}),
+    ],
+    "exit": [
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "green", "value": 29}, {"label": "black", "value": 64}], "diff": "?", "unit": "cm", "answer": 35}, {"k": "numberline", "from": 0, "to": 70, "step": 5, "labels": [0, 29, 64], "jumps": [[29, 64, "+35"]]}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "mat", "value": 40}, {"label": "rug", "value": "?"}], "diff": "?", "unit": "inches", "answer": 66}, {"k": "column", "op": "+", "a": 40, "b": 26}),
+    ],
+})

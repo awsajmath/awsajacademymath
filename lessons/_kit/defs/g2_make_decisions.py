@@ -358,3 +358,82 @@ for _k in ("prereq", "ido", "wedo", "youdo", "exit"):
         if "data-tools" not in _g.split("<details")[0]:
             _m = _re.search(r'<details class="gsupport"><summary>[^<]*</summary><div class="gtools" data-tools="([^"]*)"', _g)
             if _m: _p["guide"] = f'<div class="gtools" data-tools="{_m.group(1)}"></div>' + _g
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The bar model first, then the bar builder, then the number line.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 7, "count2": 8}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "jumps": [[7, 10, "+3"], [10, 15, "+5"]]}, {"k": "partwhole", "whole": "?", "parts": [7, 8], "answer": 15}],
+        [{"k": "equalgroups", "groups": 2, "each": 9, "total": 18}, {"k": "barmodel", "mode": "share", "total": 18, "groups": 2, "each": "?", "answer": 9}, {"k": "array", "rows": 2, "cols": 9}],
+        [{"k": "compare", "a": 409, "b": 490, "towers": False}, {"k": "pvchart", "digits": 490}, {"k": "numberline", "from": 400, "to": 500, "step": 10, "labels": "all", "marks": [409, 490]}],
+        [{"k": "array", "rows": 4, "cols": 5, "showTotal": True}, {"k": "equalgroups", "groups": 5, "each": 4, "total": 20}, {"k": "grid", "cols": 5, "rows": 4}],
+    ],
+    "prereq": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [6, 4]}, {"k": "barbuilder", "story": "How many altogether? Add or subtract?", "target": {"mode": "partwhole", "whole": 10, "parts": [6, 4]}}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "tall tower", "value": 9}, {"label": "short tower", "value": 5}], "diff": "?"}, {"k": "barbuilder", "story": "What is the difference? Add or subtract?", "target": {"mode": "compare", "bars": [{"label": "tall tower", "value": 9}, {"label": "short tower", "value": 5}], "diff": "?"}}],
+        [{"k": "numberline", "from": 47, "to": 65, "open": True, "jumps": [[52, 60, "+8"]]}, {"k": "tenframe", "count": 2}],
+    ],
+    "ido": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": 95, "parts": [67, 28]}, {"k": "barbuilder", "story": "Ron scores 67 points, then 28 points. Find Ron's total score.", "target": {"mode": "partwhole", "whole": 95, "parts": [67, 28]}}, {"k": "numberline", "from": 62, "to": 102, "open": True, "jumps": [[67, 97, "+30"], [97, 95, "−2"]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 64, "parts": [26, 38]}, {"k": "barbuilder", "story": "A baker has 64 cookies. The baker sells 26. Find how many are left.", "target": {"mode": "partwhole", "whole": 64, "parts": [26, 38]}}, {"k": "numberline", "from": 33, "to": 69, "open": True, "jumps": [[64, 44, "−20"], [44, 38, "−6"]]}],
+    ],
+    "wedo": [
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Filip", "value": 56}, {"label": "Nijah", "value": "?"}], "diff": 18}, {"k": "barbuilder", "story": "Filip has 56 dirhams. Filip has 18 dirhams more than Nijah. Find how much Nijah has.", "target": {"mode": "compare", "bars": [{"label": "Filip", "value": 56}, {"label": "Nijah", "value": "?"}], "diff": 18}}, {"k": "numberline", "from": 10, "to": 56, "step": 1, "labels": [10, 20, 30, 40, 50, 55, 56], "jumps": [[10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"], [40, 50, "+10"], [50, 55, "+5"], [55, 56, "+1"]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [34, 25]}, {"k": "barbuilder", "story": "Circle + (add) or − (subtract).", "target": {"mode": "partwhole", "whole": "?", "parts": [34, 25]}}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 81, "parts": [37, 28, 16]}, {"k": "barbuilder", "story": "Factory A packs 37 boxes. B packs 28. C packs 16. Find how many altogether.", "target": {"mode": "partwhole", "whole": 81, "parts": [37, 28, 16]}}],
+        [{"k": "numberline", "from": 57, "to": 97, "open": True, "jumps": [[62, 92, "+30"], [92, 91, "−1"]]}, {"k": "pvchart", "digits": 62}],
+    ],
+    "youdo": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": 77, "parts": [45, 32]}, {"k": "barbuilder", "story": "Mo scores 45 points, then 32 points. Find Mo's total.", "target": {"mode": "partwhole", "whole": 77, "parts": [45, 32]}}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 80, "parts": [35, 45]}, {"k": "barbuilder", "story": "There are 80 cookies. 35 are eaten. Find how many are left.", "target": {"mode": "partwhole", "whole": 80, "parts": [35, 45]}}, {"k": "numberline", "from": 40, "to": 85, "open": True, "jumps": [[80, 50, "−30"], [50, 45, "−5"]]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Sara", "value": 52}, {"label": "Ben", "value": 24}], "diff": "?"}, {"k": "barbuilder", "story": "Sara has 52 dirhams. Ben has 24 dirhams. Circle the number sentence for how much more Sara has.", "target": {"mode": "compare", "bars": [{"label": "Sara", "value": 52}, {"label": "Ben", "value": 24}], "diff": "?"}}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Car A", "value": 45}, {"label": "Car B", "value": "?"}], "diff": 26}, {"k": "barbuilder", "story": "Car A goes 45 miles. Car B goes 26 miles further than Car A. Find how far Car B goes.", "target": {"mode": "compare", "bars": [{"label": "Car A", "value": 45}, {"label": "Car B", "value": "?"}], "diff": 26}}, {"k": "numberline", "from": 40, "to": 76, "open": True, "jumps": [[45, 65, "+20"], [65, 71, "+6"]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 92, "parts": [39, 53]}, {"k": "barbuilder", "story": "Mia has 92 dirhams. Mia spends 39 dirhams. Find how much is left.", "target": {"mode": "partwhole", "whole": 92, "parts": [39, 53]}}, {"k": "numberline", "from": 47, "to": 97, "open": True, "jumps": [[92, 52, "−40"], [52, 53, "+1"]]}],
+        [{"k": "numberline", "from": 53, "to": 83, "open": True, "jumps": [[58, 78, "+20"], [78, 77, "−1"]]}, {"k": "pvchart", "digits": 58}],
+        [{"k": "numberline", "from": 19, "to": 79, "open": True, "jumps": [[24, 74, "+50"], [74, 59, "−15"]]}, {"k": "pvchart", "digits": 24}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 77, "parts": [31, 46]}, {"k": "barbuilder", "story": "There are 31 green and 46 blue marbles. There are 20 fewer yellow marbles than green and blue together. Find how many yellow marbles.", "target": {"mode": "partwhole", "whole": 77, "parts": [31, 46]}}],
+    ],
+    "exit": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [46, 37]}, {"k": "barbuilder", "story": "A machine packs 46 boxes, then 37 more. Complete the bar. Then complete the number sentence.", "target": {"mode": "partwhole", "whole": "?", "parts": [46, 37]}}],
+        [{"k": "numberline", "from": 40, "to": 70, "open": True, "jumps": [[65, 45, "−20"], [45, 46, "+1"]]}, {"k": "pvchart", "digits": 65}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 7, "count2": 8}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "jumps": [[7, 10, "+3"], [10, 15, "+5"]]}),
+        ({"k": "equalgroups", "groups": 2, "each": 9, "total": 18}, {"k": "barmodel", "mode": "share", "total": 18, "groups": 2, "each": "?", "answer": 9}),
+        ([{"k": "base10", "a": 490, "op": "show"}, {"k": "pvchart", "digits": 490}], {"k": "numberline", "from": 400, "to": 500, "step": 10, "labels": "all", "marks": [409, 490]}),
+        ({"k": "equalgroups", "groups": 5, "each": 4, "total": 20}, {"k": "array", "rows": 4, "cols": 5, "showTotal": True}),
+    ],
+    "prereq": [
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [6, 4]}, [{"k": "barbuilder", "story": "How many altogether? Add or subtract?", "target": {"mode": "partwhole", "whole": 10, "parts": [6, 4]}}, {"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [6, 4]}]),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "tall tower", "value": 9}, {"label": "short tower", "value": 5}], "diff": "?"}, [{"k": "barbuilder", "story": "What is the difference? Add or subtract?", "target": {"mode": "compare", "bars": [{"label": "tall tower", "value": 9}, {"label": "short tower", "value": 5}], "diff": "?"}}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "tall tower", "value": 9}, {"label": "short tower", "value": 5}], "diff": "?"}]),
+        ({"k": "tenframe", "count": 2}, {"k": "numberline", "from": 47, "to": 65, "open": True, "jumps": [[52, 60, "+8"]]}),
+    ],
+    "ido": [
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [67, 28]}, {"k": "numberline", "from": 62, "to": 102, "open": True, "jumps": [[67, 97, "+30"], [97, 95, "−2"]]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 64, "parts": [26, "?"]}, {"k": "numberline", "from": 33, "to": 69, "open": True, "jumps": [[64, 44, "−20"], [44, 38, "−6"]]}),
+    ],
+    "wedo": [
+        ({"k": "coins", "coins": [10, 10, 10, 10, 10, 5, 1], "grade": "Grade 2"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Filip", "value": 56}, {"label": "Nijah", "value": "?"}], "diff": 18}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [34, 25]}, [{"k": "barbuilder", "story": "Circle + (add) or − (subtract).", "target": {"mode": "partwhole", "whole": "?", "parts": [34, 25]}}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [34, 25]}]),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [37, 28, 16]}, [{"k": "barbuilder", "story": "Factory A packs 37 boxes. B packs 28. C packs 16. Find how many altogether.", "target": {"mode": "partwhole", "whole": 81, "parts": [37, 28, 16]}}, {"k": "barmodel", "mode": "partwhole", "whole": 81, "parts": [37, 28, 16]}]),
+        ({"k": "numberline", "from": 57, "to": 97, "open": True, "jumps": [[62, 92, "+30"], [92, 91, "−1"]]}, {"k": "numberline", "from": 57, "to": 97, "open": True, "jumps": [[62, 92, "+30"], [92, 91, "−1"]]}),
+    ],
+    "youdo": [
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [45, 32]}, [{"k": "barbuilder", "story": "Mo scores 45 points, then 32 points. Find Mo's total.", "target": {"mode": "partwhole", "whole": 77, "parts": [45, 32]}}, {"k": "barmodel", "mode": "partwhole", "whole": 77, "parts": [45, 32]}]),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 80, "parts": [35, "?"]}, {"k": "numberline", "from": 40, "to": 85, "open": True, "jumps": [[80, 50, "−30"], [50, 45, "−5"]]}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Sara", "value": 52}, {"label": "Ben", "value": 24}], "diff": "?"}, [{"k": "barbuilder", "story": "Sara has 52 dirhams. Ben has 24 dirhams. Circle the number sentence for how much more Sara has.", "target": {"mode": "compare", "bars": [{"label": "Sara", "value": 52}, {"label": "Ben", "value": 24}], "diff": "?"}}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Sara", "value": 52}, {"label": "Ben", "value": 24}], "diff": "?"}]),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Car A", "value": 45}, {"label": "Car B", "value": "?"}], "diff": 26}, {"k": "numberline", "from": 40, "to": 76, "open": True, "jumps": [[45, 65, "+20"], [65, 71, "+6"]]}),
+        ({"k": "coins", "coins": [50, 25, 10, 5, 1, 1], "grade": "Grade 2"}, {"k": "barmodel", "mode": "partwhole", "whole": 92, "parts": [39, 53]}),
+        ({"k": "numberline", "from": 53, "to": 83, "open": True, "jumps": [[58, 78, "+20"], [78, 77, "−1"]]}, {"k": "numberline", "from": 53, "to": 83, "open": True, "jumps": [[58, 78, "+20"], [78, 77, "−1"]]}),
+        ({"k": "numberline", "from": 19, "to": 79, "open": True, "jumps": [[24, 74, "+50"], [74, 59, "−15"]]}, {"k": "numberline", "from": 19, "to": 79, "open": True, "jumps": [[24, 74, "+50"], [74, 59, "−15"]]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [31, 46]}, [{"k": "barbuilder", "story": "There are 31 green and 46 blue marbles. There are 20 fewer yellow marbles than green and blue together. Find how many yellow marbles.", "target": {"mode": "partwhole", "whole": 77, "parts": [31, 46]}}, {"k": "barmodel", "mode": "partwhole", "whole": 77, "parts": [31, 46]}]),
+    ],
+    "exit": [
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [46, 37]}, [{"k": "barbuilder", "story": "A machine packs 46 boxes, then 37 more. Complete the bar. Then complete the number sentence.", "target": {"mode": "partwhole", "whole": "?", "parts": [46, 37]}}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [46, 37]}]),
+        ({"k": "numberline", "from": 40, "to": 70, "open": True, "jumps": [[65, 45, "−20"], [45, 46, "+1"]]}, {"k": "numberline", "from": 40, "to": 70, "open": True, "jumps": [[65, 45, "−20"], [45, 46, "+1"]]}),
+    ],
+})

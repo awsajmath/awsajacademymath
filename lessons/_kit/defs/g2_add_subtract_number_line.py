@@ -363,3 +363,82 @@ close_gaps(L, {
          watch="Writing 8. Response: “Count every group.”", tools=[EQG(4, 4)],
          support=S(["Put 4 cubes on each of 4 plates.", "Count in 4s: 16."], ["Draw a 4 by 4 array. Count the rows."], "“4 fours is 16.”", [ARR(4, 4)])),
 ])
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The number line with tens and ones jumps first, then tens bundles (the same jumps in sticks), then a 100 square.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "equalgroups", "groups": 6, "each": 2, "total": 12}, {"k": "array", "rows": 6, "cols": 2, "showTotal": True}, {"k": "numberline", "from": 0, "to": 12, "step": 2, "labels": "all", "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"], [10, 12, "+2"]]}],
+        [{"k": "clock", "time": "9:00"}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "marks": [9]}],
+        [{"k": "fractionbar", "den": 4, "shaded": 2}, {"k": "partition", "shape": "rectangle", "parts": 4, "shade": 2}, {"k": "fractioncircles", "den": 4, "shaded": 2}],
+        [{"k": "equalgroups", "groups": 4, "each": 4, "total": 16}, {"k": "array", "rows": 4, "cols": 4, "showTotal": True}, {"k": "numberline", "from": 0, "to": 16, "step": 4, "labels": "all", "jumps": [[0, 4, "+4"], [4, 8, "+4"], [8, 12, "+4"], [12, 16, "+4"]]}],
+    ],
+    "prereq": [
+        [{"k": "numberline", "from": 40, "to": 60, "labels": [40, 44, 50, 60], "jumps": [[44, 54, "+10"]], "marks": [{"at": 54, "show": "?"}], "answer": 54}, {"k": "bundles", "tens": 4, "ones": 4}, {"k": "base10", "a": 44, "b": 10, "op": "+"}],
+        [{"k": "numberline", "from": 20, "to": 23, "step": 1, "labels": [20, 23], "jumps": [[20, 23, "+3"]]}, {"k": "bundles", "tens": 2, "ones": 3}, {"k": "base10", "a": 20, "b": 3, "op": "+"}],
+        [{"k": "numberline", "from": 35, "to": 40, "labels": "all", "jumps": [[37, 38, "+1"]], "marks": [37]}, {"k": "base10", "a": 37, "b": 1, "op": "+"}, {"k": "hundred", "shade": [37, 38], "window": [31, 40]}],
+    ],
+    "ido": [
+        [{"k": "numberline", "from": 30, "to": 60, "labels": [30, 34, 40, 50, 60], "marks": [34], "jumps": [[34, 44, "+10"], [44, 54, "+10"], [54, 55, "+1"], [55, 56, "+1"], [56, 57, "+1"]], "answer": 57}, {"k": "bundles", "tens": 2, "ones": 3}, {"k": "base10", "a": 34, "b": 23, "op": "+"}],
+        [{"k": "numberline", "from": 40, "to": 70, "labels": [40, 50, 60, 68, 70], "marks": [68], "jumps": [[68, 58, "−10"], [58, 48, "−10"], [48, 47, "−1"], [47, 46, "−1"], [46, 45, "−1"], [45, 44, "−1"], [44, 43, "−1"]], "answer": 43}, {"k": "bundles", "tens": 2, "ones": 5}, {"k": "base10", "a": 68, "b": 25, "op": "-"}],
+    ],
+    "wedo": [
+        [{"k": "numberline", "from": 40, "to": 70, "labels": [40, 41, 50, 60, 70], "marks": [41], "jumps": [[41, 51, "+10"], [51, 61, "+10"], [61, 62, "+1"], [62, 63, "+1"], [63, 64, "+1"]], "answer": 64}, {"k": "bundles", "tens": 4, "ones": 1}, {"k": "base10", "a": 41, "b": 23, "op": "+"}],
+        [{"k": "numberline", "from": 50, "to": 80, "labels": [50, 60, 70, 74, 80], "marks": [74], "jumps": [[74, 64, "−10"], [64, 63, "−1"], [63, 62, "−1"]], "answer": 62}, {"k": "bundles", "tens": 7, "ones": 4}, {"k": "base10", "a": 74, "b": 12, "op": "-"}],
+        [{"k": "numberline", "from": 30, "to": 60, "labels": [30, 40, 50, 57, 60], "marks": [57], "jumps": [[57, 47, "−10"], [47, 37, "−10"], [37, 36, "−1"], [36, 35, "−1"]], "answer": 35}, {"k": "base10", "a": 57, "b": 22, "op": "-"}, {"k": "hundred", "shade": [35, 36, 37, 47, 57], "window": [31, 60]}],
+        [{"k": "numberline", "from": 50, "to": 80, "labels": [50, 52, 60, 70, 80], "marks": [52], "jumps": [[52, 62, "+10"], [62, 72, "+10"]], "answer": 72}, {"k": "base10", "a": 52, "b": 20, "op": "+"}, {"k": "hundred", "shade": [52, 62, 72], "window": [51, 80]}],
+    ],
+    "youdo": [
+        [{"k": "numberline", "from": 30, "to": 60, "labels": [30, 32, 40, 50, 60], "marks": [32], "jumps": [[32, 42, "+10"], [42, 52, "+10"]], "answer": 52}, {"k": "bundles", "tens": 3, "ones": 2}, {"k": "base10", "a": 32, "b": 20, "op": "+"}],
+        [{"k": "numberline", "from": 10, "to": 40, "labels": [10, 14, 20, 30, 40], "marks": [14], "jumps": [[14, 24, "+10"], [24, 34, "+10"]], "answer": 34}, {"k": "bundles", "tens": 1, "ones": 4}, {"k": "base10", "a": 14, "b": 20, "op": "+"}],
+        [{"k": "numberline", "from": 30, "to": 60, "labels": [30, 40, 50, 56, 60], "marks": [56], "jumps": [[56, 46, "−10"], [46, 36, "−10"]], "answer": 36}, {"k": "bundles", "tens": 5, "ones": 6}, {"k": "base10", "a": 56, "b": 20, "op": "-"}],
+        [{"k": "numberline", "from": 20, "to": 60, "labels": [20, 23, 30, 40, 50, 60], "marks": [23], "jumps": [[23, 33, "+10"], [33, 43, "+10"], [43, 53, "+10"], [53, 54, "+1"], [54, 55, "+1"]], "answer": 55}, {"k": "base10", "a": 23, "b": 32, "op": "+"}, {"k": "hundred", "shade": [23, 33, 43, 53, 54, 55], "window": [21, 60]}],
+        [{"k": "numberline", "from": 30, "to": 60, "labels": [30, 37, 40, 50, 60], "marks": [37], "jumps": [[37, 47, "+10"], [47, 57, "+10"], [57, 58, "+1"], [58, 59, "+1"]], "answer": 59}, {"k": "bundles", "tens": 2, "ones": 2}, {"k": "base10", "a": 37, "b": 22, "op": "+"}],
+        [{"k": "numberline", "from": 20, "to": 50, "labels": [20, 30, 40, 49, 50], "marks": [49], "jumps": [[49, 39, "−10"], [39, 29, "−10"], [29, 28, "−1"]], "answer": 28}, {"k": "bundles", "tens": 4, "ones": 9}, {"k": "base10", "a": 49, "b": 21, "op": "-"}],
+        [{"k": "numberline", "from": 50, "to": 80, "labels": [50, 60, 65, 70, 80], "marks": [65], "jumps": [[65, 55, "−10"], [55, 54, "−1"], [54, 53, "−1"], [53, 52, "−1"]], "answer": 52}, {"k": "base10", "a": 65, "b": 13, "op": "-"}, {"k": "hundred", "shade": [52, 53, 54, 55, 65], "window": [51, 70]}],
+        [{"k": "numberline", "from": 30, "to": 70, "labels": [30, 38, 40, 50, 60, 70], "marks": [38], "jumps": [[38, 48, "+10"], [48, 58, "+10"], [58, 59, "+1"], [59, 60, "+1"], [60, 61, "+1"], [61, 62, "+1"], [62, 63, "+1"]], "answer": 63}, {"k": "bundles", "tens": 3, "ones": 8}, {"k": "base10", "a": 38, "b": 25, "op": "+"}],
+    ],
+    "exit": [
+        [{"k": "numberline", "from": 40, "to": 70, "step": 1, "labels": [40, 43, 68, 70], "jumps": [[43, 53, "+10"], [53, 63, "+10"], [63, 64, "+1"], [64, 65, "+1"], [65, 66, "+1"], [66, 67, "+1"], [67, 68, "+1"]]}, {"k": "bundles", "tens": 4, "ones": 3}, {"k": "base10", "a": 43, "b": 25, "op": "+"}],
+        [{"k": "numberline", "from": 50, "to": 90, "step": 1, "labels": [50, 52, 86, 90], "jumps": [[86, 76, "−10"], [76, 66, "−10"], [66, 56, "−10"], [56, 55, "−1"], [55, 54, "−1"], [54, 53, "−1"], [53, 52, "−1"]]}, {"k": "bundles", "tens": 8, "ones": 6}, {"k": "base10", "a": 86, "b": 34, "op": "-"}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "equalgroups", "groups": 6, "each": 2, "total": 12}, {"k": "array", "rows": 6, "cols": 2, "showTotal": True}),
+        ({"k": "clock", "time": "9:00"}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "marks": [9]}),
+        ([{"k": "paperfold", "shape": "strip", "parts": 4, "shade": 2, "line": True}, {"k": "fractioncircles", "den": 4, "shaded": 2}], {"k": "fractionbar", "den": 4, "shaded": 2}),
+        ({"k": "equalgroups", "groups": 4, "each": 4, "total": 16}, {"k": "array", "rows": 4, "cols": 4, "showTotal": True}),
+    ],
+    "prereq": [
+        ([{"k": "base10", "a": 44, "b": 10, "op": "+"}, {"k": "bundles", "tens": 4, "ones": 4}], {"k": "hundred", "end": 100, "shade": [44], "hide": [54]}),
+        ([{"k": "base10", "a": 20, "b": 3, "op": "+"}, {"k": "pvchart", "digits": 20}], {"k": "bundles", "tens": 2, "ones": 3}),
+        ({"k": "numberline", "from": 35, "to": 40, "labels": "all", "jumps": [[37, 38, "+1"]], "marks": [37]}, {"k": "hundred", "shade": [37, 38], "window": [31, 40]}),
+    ],
+    "ido": [
+        ([{"k": "base10", "a": 34, "b": 23, "op": "+"}, {"k": "bundles", "tens": 3, "ones": 4}], {"k": "numberline", "from": 30, "to": 60, "labels": [30, 34, 40, 50, 60], "marks": [34], "jumps": [[34, 44, "+10"], [44, 54, "+10"], [54, 55, "+1"], [55, 56, "+1"], [56, 57, "+1"]], "answer": 57}),
+        ([{"k": "base10", "a": 68, "b": 25, "op": "-"}, {"k": "bundles", "tens": 6, "ones": 8}], {"k": "numberline", "from": 40, "to": 70, "labels": [40, 50, 60, 68, 70], "marks": [68], "jumps": [[68, 58, "−10"], [58, 48, "−10"], [48, 47, "−1"], [47, 46, "−1"], [46, 45, "−1"], [45, 44, "−1"], [44, 43, "−1"]], "answer": 43}),
+    ],
+    "wedo": [
+        ([{"k": "base10", "a": 41, "b": 23, "op": "+"}, {"k": "bundles", "tens": 4, "ones": 1}], {"k": "numberline", "from": 40, "to": 70, "labels": [40, 41, 50, 60, 70], "marks": [41], "jumps": [[41, 51, "+10"], [51, 61, "+10"], [61, 62, "+1"], [62, 63, "+1"], [63, 64, "+1"]], "answer": 64}),
+        ([{"k": "base10", "a": 74, "b": 12, "op": "-"}, {"k": "bundles", "tens": 7, "ones": 4}], {"k": "numberline", "from": 50, "to": 80, "labels": [50, 60, 70, 74, 80], "marks": [74], "jumps": [[74, 64, "−10"], [64, 63, "−1"], [63, 62, "−1"]], "answer": 62}),
+        ([{"k": "base10", "a": 57, "b": 22, "op": "-"}, {"k": "bundles", "tens": 5, "ones": 7}], {"k": "numberline", "from": 30, "to": 60, "labels": [30, 40, 50, 57, 60], "marks": [57], "jumps": [[57, 47, "−10"], [47, 37, "−10"], [37, 36, "−1"], [36, 35, "−1"]], "answer": 35}),
+        ({"k": "coins", "coins": [10, 10], "price": "52 dh"}, {"k": "numberline", "from": 50, "to": 80, "labels": [50, 52, 60, 70, 80], "marks": [52], "jumps": [[52, 62, "+10"], [62, 72, "+10"]], "answer": 72}),
+    ],
+    "youdo": [
+        ([{"k": "base10", "a": 32, "b": 20, "op": "+"}, {"k": "bundles", "tens": 3, "ones": 2}], {"k": "numberline", "from": 30, "to": 60, "labels": [30, 32, 40, 50, 60], "marks": [32], "jumps": [[32, 42, "+10"], [42, 52, "+10"]], "answer": 52}),
+        ([{"k": "base10", "a": 14, "b": 20, "op": "+"}, {"k": "bundles", "tens": 1, "ones": 4}], {"k": "numberline", "from": 10, "to": 40, "labels": [10, 14, 20, 30, 40], "marks": [14], "jumps": [[14, 24, "+10"], [24, 34, "+10"]], "answer": 34}),
+        ([{"k": "base10", "a": 56, "b": 20, "op": "-"}, {"k": "bundles", "tens": 5, "ones": 6}], {"k": "numberline", "from": 30, "to": 60, "labels": [30, 40, 50, 56, 60], "marks": [56], "jumps": [[56, 46, "−10"], [46, 36, "−10"]], "answer": 36}),
+        ([{"k": "base10", "a": 23, "b": 32, "op": "+"}, {"k": "bundles", "tens": 2, "ones": 3}], {"k": "numberline", "from": 20, "to": 60, "labels": [20, 23, 30, 40, 50, 60], "marks": [23], "jumps": [[23, 33, "+10"], [33, 43, "+10"], [43, 53, "+10"], [53, 54, "+1"], [54, 55, "+1"]], "answer": 55}),
+        ([{"k": "base10", "a": 37, "b": 22, "op": "+"}, {"k": "bundles", "tens": 3, "ones": 7}], {"k": "numberline", "from": 30, "to": 60, "labels": [30, 37, 40, 50, 60], "marks": [37], "jumps": [[37, 47, "+10"], [47, 57, "+10"], [57, 58, "+1"], [58, 59, "+1"]], "answer": 59}),
+        ([{"k": "base10", "a": 49, "b": 21, "op": "-"}, {"k": "bundles", "tens": 4, "ones": 9}], {"k": "numberline", "from": 20, "to": 50, "labels": [20, 30, 40, 49, 50], "marks": [49], "jumps": [[49, 39, "−10"], [39, 29, "−10"], [29, 28, "−1"]], "answer": 28}),
+        ({"k": "numberline", "from": 50, "to": 80, "labels": [50, 60, 65, 70, 80], "marks": [65], "jumps": [[65, 55, "−10"], [55, 54, "−1"], [54, 53, "−1"], [53, 52, "−1"]], "answer": 52}, {"k": "hundred", "shade": [52, 53, 54, 55, 65], "window": [51, 70]}),
+        ([{"k": "base10", "a": 38, "b": 25, "op": "+"}, {"k": "bundles", "tens": 3, "ones": 8}], {"k": "numberline", "from": 30, "to": 70, "labels": [30, 38, 40, 50, 60, 70], "marks": [38], "jumps": [[38, 48, "+10"], [48, 58, "+10"], [58, 59, "+1"], [59, 60, "+1"], [60, 61, "+1"], [61, 62, "+1"], [62, 63, "+1"]], "answer": 63}),
+    ],
+    "exit": [
+        ([{"k": "base10", "a": 43, "b": 25, "op": "+"}, {"k": "bundles", "tens": 4, "ones": 3}], {"k": "numberline", "from": 40, "to": 70, "step": 1, "labels": [40, 43, 68, 70], "jumps": [[43, 53, "+10"], [53, 63, "+10"], [63, 64, "+1"], [64, 65, "+1"], [65, 66, "+1"], [66, 67, "+1"], [67, 68, "+1"]]}),
+        ([{"k": "base10", "a": 86, "b": 34, "op": "-"}, {"k": "bundles", "tens": 8, "ones": 6}], {"k": "numberline", "from": 50, "to": 90, "step": 1, "labels": [50, 52, 86, 90], "jumps": [[86, 76, "−10"], [76, 66, "−10"], [66, 56, "−10"], [56, 55, "−1"], [55, 54, "−1"], [54, 53, "−1"], [53, 52, "−1"]]}),
+    ],
+})

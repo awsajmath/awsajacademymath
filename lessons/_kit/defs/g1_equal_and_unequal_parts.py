@@ -318,3 +318,84 @@ L["warm4_guides"] = [
                      say="“Each jump is 10. 4 jumps is 40.”", tools=[{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"]]}, {"k": "bundles", "tens": 4, "ones": 0}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 9, "count2": 4}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[9, 10, "+1"], [10, 13, "+3"]]}, {"k": "partwhole", "whole": "?", "parts": [9, 4], "answer": 13}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "top", "len": 6, "color": "yellow"}, {"name": "bottom", "len": 9, "color": "blue"}], "unit": "cubes"}, {"k": "numrods", "rods": [6, 9]}, {"k": "cube", "towers": [6, 9]}],
+        [{"k": "bundles", "tens": 4, "ones": 3}, {"k": "pvchart", "cols": ["T", "O"], "digits": 43}, {"k": "base10", "a": 40, "b": 3, "op": "+", "cols": ["T", "O"], "answer": 43}],
+        [{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [{"at": 40, "show": "?"}], "answer": 40}, {"k": "bundles", "tens": 4, "ones": 0}, {"k": "base10", "a": 40, "op": "show", "cols": ["T", "O"]}],
+    ],
+    "prereq": [
+        [{"k": "equalgroups", "groups": 3, "each": 3, "item": "sweets"}, {"k": "sharemat", "total": 9, "groups": 3, "mode": "share"}, {"k": "counters", "n": 9, "rows": 5}],
+        [{"k": "equalgroups", "groups": 2, "each": 4, "item": "sweets"}, {"k": "sharemat", "total": 8, "groups": 2, "mode": "share"}, {"k": "counters", "n": 8, "rows": 4}],
+        [{"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 3, "color": "green"}, {"name": "B", "len": 5, "color": "yellow"}, {"name": "C", "len": 3, "color": "blue"}], "unit": "cubes", "units": True}, {"k": "numrods", "rods": [3, 5, 3]}, {"k": "cube", "towers": [3, 5, 3]}],
+    ],
+    "ido": [
+        [{"k": "equalgroups", "groups": 4, "each": 3, "item": "sweets"}, {"k": "sharemat", "total": 12, "groups": 4, "mode": "share"}, {"k": "counters", "n": 12, "rows": 3}],
+        [{"k": "partition", "shape": "rectangle", "parts": 4, "shade": 1}, {"k": "fractionbar", "den": 4, "shaded": 1}, {"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}],
+        [{"k": "shapes2d", "shape": "rectangle"}, {"k": "grid", "cols": 4, "rows": 2}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides"]}],
+    ],
+    "wedo": [
+        [{"k": "equalgroups", "groups": 2, "each": 6, "item": "counters"}, {"k": "sharemat", "total": 12, "groups": 2, "mode": "share"}, {"k": "counters", "n": 12}],
+        [{"k": "shapes2d", "shape": "square"}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides"]}, {"k": "patternblocks", "pieces": ["square"]}],
+        [{"k": "partition", "shape": "rectangle", "parts": 3}, {"k": "fractionbar", "den": 3}, {"k": "paperfold", "shape": "strip", "parts": 3}],
+        [{"k": "partition", "shape": "rectangle", "parts": 2}, {"k": "fractionbar", "den": 2}, {"k": "paperfold", "shape": "strip", "parts": 2}],
+    ],
+    "youdo": [
+        [{"k": "partition", "shape": "rectangle", "parts": 2}, {"k": "fractionbar", "den": 2}, {"k": "paperfold", "shape": "strip", "parts": 2}],
+        [{"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}],
+        [{"k": "shapes2d", "shape": "pentagon"}, {"k": "counters", "n": 5}, {"k": "geoboard", "size": 5, "shapes": [[[2, 0], [4, 1], [3, 4], [1, 4], [0, 1]]], "show": ["sides"]}],
+        [{"k": "equalgroups", "groups": 3, "each": 2, "item": "sweets"}, {"k": "sharemat", "total": 6, "groups": 3, "mode": "share"}, {"k": "counters", "n": 6, "rows": 2}],
+        [{"k": "partition", "shape": "rectangle", "parts": 4}, {"k": "fractionbar", "den": 4}, {"k": "paperfold", "shape": "strip", "parts": 4}],
+        [{"k": "shapes2d", "shape": "rectangle"}, {"k": "grid", "cols": 6, "rows": 1}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides"]}],
+        [{"k": "shapes2d", "shape": "square"}, {"k": "grid", "cols": 4, "rows": 4}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides"]}],
+        [{"k": "equalgroups", "groups": 2, "each": 4, "item": "sweets"}, {"k": "sharemat", "total": 8, "groups": 2, "mode": "share"}, {"k": "counters", "n": 8, "rows": 4}],
+    ],
+    "exit": [
+        [{"k": "partition", "shape": "rectangle", "parts": 2}, {"k": "fractionbar", "den": 2}, {"k": "paperfold", "shape": "strip", "parts": 2}],
+        [{"k": "shapes2d", "shape": "rectangle"}, {"k": "grid", "cols": 6, "rows": 1}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides"]}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 9, "count2": 4}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[9, 10, "+1"], [10, 13, "+3"]]}),
+        ({"k": "cube", "towers": [6, 9]}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "top", "len": 6, "color": "yellow"}, {"name": "bottom", "len": 9, "color": "blue"}], "unit": "cubes", "units": True}),
+        ({"k": "bundles", "tens": 4, "ones": 3}, {"k": "bundles", "tens": 4, "ones": 0}),
+        ({"k": "bundles", "tens": 4, "ones": 0}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"]]}),
+    ],
+    "prereq": [
+        ({"k": "sharemat", "total": 9, "groups": 3, "mode": "share"}, {"k": "counters", "n": 9, "rows": 5}),
+        ({"k": "sharemat", "total": 8, "groups": 2, "mode": "share"}, {"k": "dotcards", "n": 8, "layout": "scatter"}),
+        ({"k": "cube", "towers": [3, 5, 3]}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 3, "color": "green"}, {"name": "B", "len": 5, "color": "yellow"}, {"name": "C", "len": 3, "color": "blue"}], "unit": "cubes", "units": True}),
+    ],
+    "ido": [
+        ({"k": "sharemat", "total": 12, "groups": 4, "mode": "share"}, {"k": "counters", "n": 12, "rows": 3}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}, {"k": "grid", "cols": 2, "rows": 2}),
+        ({"k": "shapes2d", "shape": "rectangle"}, {"k": "grid", "cols": 4, "rows": 1}),
+    ],
+    "wedo": [
+        ({"k": "sharemat", "total": 12, "groups": 2, "mode": "share"}, {"k": "counters", "n": 12, "rows": 6}),
+        ({"k": "shapes2d", "shape": "square"}, {"k": "shapes2d", "shape": "square", "show": ["symmetry"]}),
+        ({"k": "partition", "shape": "rectangle", "parts": 3}, {"k": "fractionbar", "den": 3}),
+        ({"k": "paperfold", "shape": "strip", "parts": 2}, {"k": "grid", "cols": 4, "rows": 2}),
+    ],
+    "youdo": [
+        ({"k": "paperfold", "shape": "strip", "parts": 2}, {"k": "shapes2d", "shape": "rectangle"}),
+        ({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}),
+        ({"k": "shapes2d", "shape": "pentagon"}, {"k": "dotcards", "n": 5, "layout": "scatter"}),
+        ({"k": "sharemat", "total": 6, "groups": 3, "mode": "share"}, {"k": "dotcards", "n": 6, "layout": "scatter"}),
+        ({"k": "partition", "shape": "rectangle", "parts": 4}, {"k": "fractionbar", "den": 4}),
+        ({"k": "shapes2d", "shape": "rectangle"}, {"k": "grid", "cols": 6, "rows": 1}),
+        ({"k": "shapes2d", "shape": "square"}, {"k": "grid", "cols": 4, "rows": 4}),
+        ({"k": "sharemat", "total": 8, "groups": 2, "mode": "share"}, {"k": "equalgroups", "groups": 2, "each": 4, "item": "sweets"}),
+    ],
+    "exit": [
+        ({"k": "paperfold", "shape": "strip", "parts": 2}, {"k": "grid", "cols": 4, "rows": 4}),
+        ({"k": "shapes2d", "shape": "rectangle"}, {"k": "grid", "cols": 6, "rows": 1}),
+    ],
+})

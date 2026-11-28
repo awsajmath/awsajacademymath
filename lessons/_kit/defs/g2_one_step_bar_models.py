@@ -387,3 +387,84 @@ L["warm4_guides"] = [
          support=dict(concrete=["Make a pentagon on a geoboard.", "Touch each corner peg: 5."], visual=["Draw a pentagon.", "Dot and number each corner."],
                       say="“5 sides, 5 vertices.”", tools=[{"k": "shapes2d", "shape": "pentagon", "show": ["vertices"]}])),
 ]
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The bar model first, then the bar builder (students draw it), then the number line or column.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "equalgroups", "groups": 3, "each": 5, "total": 15}, {"k": "array", "rows": 3, "cols": 5}, {"k": "numberline", "from": 0, "to": 15, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"]]}],
+        [{"k": "pvchart", "digits": 369}, {"k": "base10", "a": 369, "op": "show"}, {"k": "arrowcards", "n": 369, "split": True}],
+        [{"k": "coins", "coins": [25, 25, 10, 5], "grade": "Grade 2"}, {"k": "numberline", "from": 25, "to": 65, "step": 5, "labels": [25, 50, 60, 65], "jumps": [[25, 50, "+25"], [50, 60, "+10"], [60, 65, "+5"]]}],
+        [{"k": "shapes2d", "shape": "pentagon", "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[2, 0], [4, 1], [3, 3], [1, 3], [0, 1]]], "show": ["sides"]}, {"k": "dots"}],
+    ],
+    "prereq": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [6, "?"], "unit": ""}, {"k": "barbuilder", "story": "The whole is 10. One part is 6. What is the other part?", "target": {"mode": "partwhole", "whole": 10, "parts": [6, "?"], "unit": ""}}, {"k": "partwhole", "whole": 10, "parts": [6, "?"]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [3, 4], "unit": ""}, {"k": "barbuilder", "story": "How many altogether? Add or subtract?", "target": {"mode": "partwhole", "whole": "?", "parts": [3, 4], "unit": ""}}, {"k": "partwhole", "whole": "?", "parts": [3, 4]}],
+        [{"k": "numberline", "from": 30, "to": 60, "step": 5, "labels": "all", "jumps": [[35, 45, "+10"], [45, 55, "+10"]]}, {"k": "bundles", "tens": 3, "ones": 5}],
+    ],
+    "ido": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [24, 15], "unit": "apples"}, {"k": "barbuilder", "story": "There are 24 red apples and 15 green apples. How many apples altogether?", "target": {"mode": "partwhole", "whole": "?", "parts": [24, 15], "unit": "apples"}}, {"k": "numberline", "from": 24, "to": 39, "step": 1, "labels": [24, 34, 39], "jumps": [[24, 34, "+10"], [34, 39, "+5"]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 48, "parts": [23, "?"], "unit": "balloons"}, {"k": "barbuilder", "story": "There are 48 balloons. 23 pop. How many balloons are left?", "target": {"mode": "partwhole", "whole": 48, "parts": [23, "?"], "unit": "balloons"}}, {"k": "numberline", "from": 25, "to": 48, "step": 1, "labels": [25, 28, 48], "jumps": [[48, 28, "−20"], [28, 25, "−3"]]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Sam", "value": 36}, {"label": "Ana", "value": 52}], "diff": "?", "unit": "stickers"}, {"k": "barbuilder", "story": "Sam has 36 stickers. Ana has 52 stickers. How many more stickers does Ana have?", "target": {"mode": "compare", "bars": [{"label": "Sam", "value": 36}, {"label": "Ana", "value": 52}], "diff": "?", "unit": "stickers"}}, {"k": "numberline", "from": 30, "to": 60, "step": 1, "labels": "ends", "open": True, "jumps": [[36, 52, "+16"]]}],
+    ],
+    "wedo": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [27, 18], "unit": "children"}, {"k": "barbuilder", "story": "27 children are on a bus. 18 more get on. How many children are on the bus now?", "target": {"mode": "partwhole", "whole": "?", "parts": [27, 18], "unit": "children"}}, {"k": "numberline", "from": 20, "to": 50, "step": 1, "labels": "ends", "open": True, "jumps": [[27, 30, "+3"], [30, 45, "+15"]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 47, "parts": [30, "?"], "unit": "cards"}, {"k": "barbuilder", "story": "Jo had 30 cards. Then Jo got some more. Now Jo has 47. How many cards did Jo get?", "target": {"mode": "partwhole", "whole": 47, "parts": [30, "?"], "unit": "cards"}}, {"k": "numberline", "from": 30, "to": 50, "step": 1, "labels": "ends", "open": True, "jumps": [[30, 47, "+17"]]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Lee", "value": 40}, {"label": "Toy", "value": 65}], "diff": "?", "unit": "dirhams"}, {"k": "barbuilder", "story": "A toy costs 65 dirhams. Lee has 40 dirhams. How many more dirhams does Lee need?", "target": {"mode": "compare", "bars": [{"label": "Lee", "value": 40}, {"label": "Toy", "value": 65}], "diff": "?", "unit": "dirhams"}}, {"k": "numberline", "from": 25, "to": 40, "step": 5, "labels": [25, 35, 40], "jumps": [[25, 35, "+10"], [35, 40, "+5"]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 25], "unit": "birds"}, {"k": "barbuilder", "story": "Some birds are in a tree. 12 fly away. 25 are left. How many birds were there at first?", "target": {"mode": "partwhole", "whole": "?", "parts": [12, 25], "unit": "birds"}}, {"k": "partwhole", "whole": "?", "parts": [12, 25]}],
+    ],
+    "youdo": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [34, 25], "unit": "animals"}, {"k": "barbuilder", "story": "There are 34 cats and 25 dogs. How many animals altogether?", "target": {"mode": "partwhole", "whole": "?", "parts": [34, 25], "unit": "animals"}}, {"k": "partwhole", "whole": "?", "parts": [34, 25]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 56, "parts": [31, "?"], "unit": "pencils"}, {"k": "barbuilder", "story": "There are 56 pencils. 31 are used. Circle True or False: 56 − 31 = ? matches the story. Then find ?.", "target": {"mode": "partwhole", "whole": 56, "parts": [31, "?"], "unit": "pencils"}}, {"k": "numberline", "from": 20, "to": 60, "step": 10, "labels": [20, 25, 26, 56, 60], "jumps": [[56, 26, "−30"], [26, 25, "−1"]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [23, 14], "unit": "children"}, {"k": "barbuilder", "story": "23 boys and 14 girls are in a class. How many children? Fill in the bar.", "target": {"mode": "partwhole", "whole": "?", "parts": [23, 14], "unit": "children"}}, {"k": "partwhole", "whole": "?", "parts": [23, 14]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 60, "parts": [38, "?"], "unit": "cars"}, {"k": "barbuilder", "story": "There were 38 cars. More cars came. Now there are 60 cars. How many came? Circle all the number sentences that match.", "target": {"mode": "partwhole", "whole": 60, "parts": [38, "?"], "unit": "cars"}}, {"k": "numberline", "from": 30, "to": 60, "step": 1, "labels": "ends", "open": True, "jumps": [[38, 60, "+22"]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 72, "parts": [35, "?"], "unit": "marbles"}, {"k": "barbuilder", "story": "Max has 72 marbles. Max gives 35 away. How many are left? Circle the number sentence.", "target": {"mode": "partwhole", "whole": 72, "parts": [35, "?"], "unit": "marbles"}}, {"k": "numberline", "from": 30, "to": 80, "step": 1, "labels": "ends", "open": True, "jumps": [[72, 42, "−30"], [42, 37, "−5"]]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "blue", "value": 28}, {"label": "red", "value": 45}], "diff": "?", "unit": "cm"}, {"k": "barbuilder", "story": "A red ribbon is 45 cm. A blue ribbon is 28 cm. How much longer is the red ribbon?", "target": {"mode": "compare", "bars": [{"label": "blue", "value": 28}, {"label": "red", "value": 45}], "diff": "?", "unit": "cm"}}, {"k": "numberline", "from": 17, "to": 45, "step": 1, "labels": [17, 25, 45], "jumps": [[45, 25, "−20"], [25, 17, "−8"]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [26, 48], "unit": "dirhams"}, {"k": "barbuilder", "story": "Pia spent 26 dirhams. Now Pia has 48 dirhams. How many dirhams did Pia have at first? Fill in the bar.", "target": {"mode": "partwhole", "whole": "?", "parts": [26, 48], "unit": "dirhams"}}, {"k": "numberline", "from": 25, "to": 74, "step": 1, "labels": [25, 50, 60, 70, 71, 72, 73, 74], "jumps": [[25, 50, "+25"], [50, 60, "+10"], [60, 70, "+10"], [70, 71, "+1"], [71, 72, "+1"], [72, 73, "+1"], [73, 74, "+1"]]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Kay", "value": 44}, {"label": "Tom", "value": 63}], "diff": "?", "unit": "books"}, {"k": "barbuilder", "story": "Kay has 44 books. Tom has 19 more books than Kay. How many books does Tom have? Explain why you add.", "target": {"mode": "compare", "bars": [{"label": "Kay", "value": 44}, {"label": "Tom", "value": 63}], "diff": "?", "unit": "books"}}, {"k": "numberline", "from": 40, "to": 70, "step": 1, "labels": "ends", "open": True, "jumps": [[44, 63, "+19"]]}],
+    ],
+    "exit": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": 63, "parts": [28, "?"], "unit": "fish"}, {"k": "barbuilder", "story": "There are 63 fish in a tank. 28 are sold. How many fish are left? Fill in the bar. Use ? for the unknown.", "target": {"mode": "partwhole", "whole": 63, "parts": [28, "?"], "unit": "fish"}}, {"k": "partwhole", "whole": 63, "parts": [28, "?"]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 61, "parts": ["?", 25], "unit": "apples"}, {"k": "barbuilder", "story": "There were some apples. Mom bought 25 more. Now there are 61. How many apples were there at first?", "target": {"mode": "partwhole", "whole": 61, "parts": ["?", 25], "unit": "apples"}}, {"k": "partwhole", "whole": 61, "parts": ["?", 25]}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "equalgroups", "groups": 3, "each": 5, "total": 15}, {"k": "array", "rows": 3, "cols": 5}),
+        ([{"k": "base10", "a": 369, "op": "show"}, {"k": "pvchart", "digits": 369}], {"k": "pvchart", "digits": 369}),
+        ({"k": "coins", "coins": [25, 25, 10, 5], "grade": "Grade 2"}, {"k": "numberline", "from": 25, "to": 65, "step": 5, "labels": [25, 50, 60, 65], "jumps": [[25, 50, "+25"], [50, 60, "+10"], [60, 65, "+5"]]}),
+        ([{"k": "geoboard", "size": 5, "shapes": [[[2, 0], [4, 1], [3, 3], [1, 3], [0, 1]]], "show": ["sides"]}, {"k": "dots"}], {"k": "shapes2d", "shape": "pentagon", "show": ["vertices"]}),
+    ],
+    "prereq": [
+        ({"k": "tenframe", "count": 6}, {"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [6, "?"], "unit": ""}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [3, 4], "unit": ""}, {"k": "partwhole", "whole": "?", "parts": [3, 4]}),
+        ({"k": "bundles", "tens": 3, "ones": 5}, {"k": "numberline", "from": 30, "to": 60, "step": 5, "labels": "all", "jumps": [[35, 45, "+10"], [45, 55, "+10"]]}),
+    ],
+    "ido": [
+        ({"k": "bundles", "tens": 3, "ones": 9}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [24, 15], "unit": "apples"}),
+        ({"k": "bundles", "tens": 4, "ones": 8}, {"k": "barmodel", "mode": "partwhole", "whole": 48, "parts": [23, "?"], "unit": "balloons"}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Sam", "value": 36}, {"label": "Ana", "value": 52}], "diff": "?", "unit": "stickers"}, {"k": "numberline", "from": 30, "to": 60, "step": 1, "labels": "ends", "open": True, "jumps": [[36, 52, "+16"]]}),
+    ],
+    "wedo": [
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [27, 18], "unit": "children"}, {"k": "numberline", "from": 20, "to": 50, "step": 1, "labels": "ends", "open": True, "jumps": [[27, 30, "+3"], [30, 45, "+15"]]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 47, "parts": [30, "?"], "unit": "cards"}, {"k": "numberline", "from": 30, "to": 50, "step": 1, "labels": "ends", "open": True, "jumps": [[30, 47, "+17"]]}),
+        ({"k": "coins", "coins": [25, 10, 5], "price": "65 dh"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Lee", "value": 40}, {"label": "Toy", "value": 65}], "diff": "?", "unit": "dirhams"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 25], "unit": "birds"}, {"k": "partwhole", "whole": "?", "parts": [12, 25]}),
+    ],
+    "youdo": [
+        ({"k": "bundles", "tens": 5, "ones": 9}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [34, 25], "unit": "animals"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 56, "parts": [31, "?"], "unit": "pencils"}, {"k": "column", "op": "-", "a": 56, "b": 31, "mode": "steps"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [23, 14], "unit": "children"}, {"k": "partwhole", "whole": "?", "parts": [23, 14]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 60, "parts": [38, "?"], "unit": "cars"}, {"k": "numberline", "from": 30, "to": 60, "step": 1, "labels": "ends", "open": True, "jumps": [[38, 60, "+22"]]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 72, "parts": [35, "?"], "unit": "marbles"}, {"k": "numberline", "from": 30, "to": 80, "step": 1, "labels": "ends", "open": True, "jumps": [[72, 42, "−30"], [42, 37, "−5"]]}),
+        ({"k": "ruler", "unit": "cm", "length": 30, "start": 0, "end": 28}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "blue", "value": 28}, {"label": "red", "value": 45}], "diff": "?", "unit": "cm"}),
+        ({"k": "coins", "coins": [25, 25, 10, 10, 1, 1, 1, 1], "grade": "Grade 2"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [26, 48], "unit": "dirhams"}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Kay", "value": 44}, {"label": "Tom", "value": "?"}], "diff": "?", "unit": "books"}, {"k": "numberline", "from": 40, "to": 70, "step": 1, "labels": "ends", "open": True, "jumps": [[44, 63, "+19"]]}),
+    ],
+    "exit": [
+        ({"k": "barmodel", "mode": "partwhole", "whole": 63, "parts": [28, "?"], "unit": "fish"}, {"k": "partwhole", "whole": 63, "parts": [28, "?"]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 61, "parts": ["?", 25], "unit": "apples"}, {"k": "partwhole", "whole": 61, "parts": ["?", 25]}),
+    ],
+})

@@ -273,3 +273,82 @@ finish(L)
 
 # warm-up notes: render_site reads each warm4 box guide
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "numberline", "from": 5, "to": 15, "marks": [15, 9], "jumps": [[15, 10, "−5"], [10, 9, "−1"]]}, {"k": "tenframe", "count": 10, "count2": 5}, {"k": "partwhole", "whole": 15, "parts": [6, "?"], "answer": 9}],
+        [{"k": "scale", "mode": "balance", "left": ["teddy"], "right": ["leaf"], "label": "Balance: the heavier side goes down"}, {"k": "scale", "mode": "balance", "left": ["teddy"], "right": ["leaf"], "label": "Balance: heavier and lighter"}],
+        [{"k": "pvchart", "cols": ["T", "O"], "digits": 43}, {"k": "bundles", "tens": 4, "ones": 3}, {"k": "base10", "a": 43, "op": "show", "cols": ["T", "O"]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [3, 5, 7], "answer": 15}, {"k": "tenframe", "count": 10, "count2": 5}, {"k": "partwhole", "whole": "?", "parts": [3, 5, 7], "answer": 15}],
+    ],
+    "prereq": [
+        [{"k": "counters", "n": 7, "rows": 5}, {"k": "tenframe", "count": 7}, {"k": "dotcards", "n": 7, "layout": "scatter"}],
+        [{"k": "numbertrack", "from": 0, "to": 10}, {"k": "compare", "a": 9, "b": 6}, {"k": "numberline", "from": 0, "to": 10, "marks": [6, 9]}],
+        [{"k": "counters", "n": 9, "rows": 5}, {"k": "numbertrack", "from": 0, "to": 10, "marker": 6}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "9", "value": 9}, {"label": "6", "value": 6}], "diff": "?", "answer": 3}],
+    ],
+    "ido": [
+        [{"k": "pictogram", "mode": "picture", "cats": ["cheese", "egg", "chicken", "tuna"], "vals": [7, 5, 3, 0], "key": 1, "unit": "children", "icon": "square"}, {"k": "tally", "cats": ["cheese", "egg", "chicken", "tuna"], "counts": [7, 5, 3, 0]}, {"k": "barchart", "cats": ["cheese", "egg", "chicken", "tuna"], "vals": [7, 5, 3, 0], "step": 1}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["cheese", "egg", "chicken", "tuna"], "vals": [7, 5, 3, 0], "key": 1, "unit": "children", "icon": "square"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "cheese", "value": 7}, {"label": "egg", "value": 5}], "diff": "?", "answer": 2}, {"k": "compare", "a": 7, "b": 5}],
+    ],
+    "wedo": [
+        [{"k": "pictogram", "mode": "picture", "cats": ["cheese", "egg", "chicken", "tuna"], "vals": [7, 5, 3, 0], "key": 1, "unit": "children", "icon": "square"}, {"k": "tally", "cats": ["cheese", "egg", "chicken", "tuna"], "counts": [7, 5, 3, 0]}, {"k": "barchart", "cats": ["cheese", "egg", "chicken", "tuna"], "vals": [7, 5, 3, 0], "step": 1}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["cheese", "egg", "chicken", "tuna"], "vals": [7, 5, 3, 0], "key": 1, "unit": "children", "icon": "square"}, {"k": "tally", "cats": ["cheese", "egg", "chicken", "tuna"], "counts": [7, 5, 3, 0]}, {"k": "barchart", "cats": ["cheese", "egg", "chicken", "tuna"], "vals": [7, 5, 3, 0], "step": 1}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["cheese", "egg", "chicken", "tuna"], "vals": [7, 5, 3, 0], "key": 1, "unit": "children", "icon": "square"}, {"k": "tally", "cats": ["cheese", "egg", "chicken", "tuna"], "counts": [7, 5, 3, 0]}, {"k": "barchart", "cats": ["cheese", "egg", "chicken", "tuna"], "vals": [7, 5, 3, 0], "step": 1}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["butterfly", "ladybug", "ant"], "vals": [5, 2, 0], "key": 1, "unit": "insects", "icon": "circle"}, {"k": "tally", "cats": ["butterfly", "ladybug", "ant"], "counts": [5, 2, 0]}, {"k": "barchart", "cats": ["butterfly", "ladybug", "ant"], "vals": [5, 2, 0], "step": 1}],
+    ],
+    "youdo": [
+        [{"k": "pictogram", "mode": "picture", "cats": ["yellow", "green", "blue", "purple"], "vals": [6, 1, 2, 5], "key": 1, "unit": "children", "icon": "circle"}, {"k": "tally", "cats": ["yellow", "green", "blue", "purple"], "counts": [6, 1, 2, 5]}, {"k": "barchart", "cats": ["yellow", "green", "blue", "purple"], "vals": [6, 1, 2, 5], "step": 1}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["yellow", "green", "blue", "purple"], "vals": [6, 1, 2, 5], "key": 1, "unit": "children", "icon": "circle"}, {"k": "tally", "cats": ["yellow", "green", "blue", "purple"], "counts": [6, 1, 2, 5]}, {"k": "barchart", "cats": ["yellow", "green", "blue", "purple"], "vals": [6, 1, 2, 5], "step": 1}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["yellow", "green", "blue", "purple"], "vals": [6, 1, 2, 5], "key": 1, "unit": "children", "icon": "circle"}, {"k": "tally", "cats": ["yellow", "green", "blue", "purple"], "counts": [6, 1, 2, 5]}, {"k": "barchart", "cats": ["yellow", "green", "blue", "purple"], "vals": [6, 1, 2, 5], "step": 1}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["yellow", "green", "blue", "purple"], "vals": [6, 1, 2, 5], "key": 1, "unit": "children", "icon": "circle"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "purple", "value": 5}, {"label": "blue", "value": 2}], "diff": "?", "answer": 3}, {"k": "compare", "a": 5, "b": 2}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["yellow", "green", "blue", "purple"], "vals": [6, 1, 2, 5], "key": 1, "unit": "children", "icon": "circle"}, {"k": "tally", "cats": ["yellow", "green", "blue", "purple"], "counts": [6, 1, 2, 5]}, {"k": "barchart", "cats": ["yellow", "green", "blue", "purple"], "vals": [6, 1, 2, 5], "step": 1}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["yellow", "green", "blue", "purple"], "vals": [6, 1, 2, 5], "key": 1, "unit": "children", "icon": "circle"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "yellow", "value": 6}, {"label": "green", "value": 1}], "diff": "?", "answer": 5}, {"k": "compare", "a": 6, "b": 1}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["yellow", "green", "blue", "purple"], "vals": [6, 1, 2, 5], "key": 1, "unit": "children", "icon": "circle"}, {"k": "tally", "cats": ["yellow", "green", "blue", "purple"], "counts": [6, 1, 2, 5]}, {"k": "barchart", "cats": ["yellow", "green", "blue", "purple"], "vals": [6, 1, 2, 5], "step": 1}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["yellow", "green", "blue", "purple"], "vals": [6, 1, 2, 5], "key": 1, "unit": "children", "icon": "circle"}, {"k": "tally", "cats": ["yellow", "green", "blue", "purple"], "counts": [6, 1, 2, 5]}, {"k": "barchart", "cats": ["yellow", "green", "blue", "purple"], "vals": [6, 1, 2, 5], "step": 1}],
+    ],
+    "exit": [
+        [{"k": "pictogram", "mode": "picture", "cats": ["fish", "rice", "salad"], "vals": [3, 6, 2], "key": 1, "unit": "teachers", "icon": "circle"}, {"k": "tally", "cats": ["fish", "rice", "salad"], "counts": [3, 6, 2]}, {"k": "barchart", "cats": ["fish", "rice", "salad"], "vals": [3, 6, 2], "step": 1}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["fish", "rice", "salad"], "vals": [3, 6, 2], "key": 1, "unit": "teachers", "icon": "circle"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "rice", "value": 6}, {"label": "fish", "value": 3}], "diff": "?", "answer": 3}, {"k": "compare", "a": 6, "b": 3}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 10, "count2": 5}, {"k": "numberline", "from": 5, "to": 15, "marks": [15, 9], "jumps": [[15, 10, "−5"], [10, 9, "−1"]]}),
+        ({"k": "scale", "mode": "balance", "left": ["teddy"], "right": ["leaf"], "label": "Balance: heavier and lighter"}, {"k": "scale", "mode": "balance", "left": ["teddy"], "right": ["leaf"], "label": "Balance: the heavier side goes down"}),
+        ({"k": "base10", "a": 43, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 3}),
+        ({"k": "cube", "towers": [3, 5, 7]}, {"k": "partwhole", "whole": "?", "parts": [3, 5, 7], "answer": 15}),
+    ],
+    "prereq": [
+        ({"k": "counters", "n": 7, "rows": 5}, {"k": "tenframe", "count": 7}),
+        ({"k": "cube", "towers": [9, 6]}, {"k": "numberline", "from": 0, "to": 10, "marks": [6, 9]}),
+        ({"k": "counters", "n": 9, "rows": 5}, {"k": "numberline", "from": 0, "to": 10, "marks": [6, 9], "jumps": [[6, 7, "1"], [7, 8, "1"], [8, 9, "1"]]}),
+    ],
+    "ido": [
+        ({"k": "pictogram", "mode": "picture", "cats": ["cheese", "egg", "chicken", "tuna"], "vals": [7, 5, 3, 0], "key": 1, "unit": "children", "icon": "square"}, {"k": "dotcards", "n": 7, "layout": "scatter"}),
+        ({"k": "cube", "towers": [7, 5]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "cheese", "value": 7}, {"label": "egg", "value": 5}], "diff": "?", "answer": 2}),
+    ],
+    "wedo": [
+        ({"k": "pictogram", "mode": "picture", "cats": ["cheese", "egg", "chicken", "tuna"], "vals": [7, 5, 3, 0], "key": 1, "unit": "children", "icon": "square"}, {"k": "counters", "n": 7, "rows": 5}),
+        ({"k": "pictogram", "mode": "picture", "cats": ["cheese", "egg", "chicken", "tuna"], "vals": [7, 5, 3, 0], "key": 1, "unit": "children", "icon": "square"}, {"k": "counters", "n": 0, "rows": 5}),
+        ({"k": "cube", "towers": [5, 3]}, {"k": "partwhole", "whole": "?", "parts": [5, 3]}),
+        ({"k": "cube", "towers": [5, 2, 0]}, {"k": "partwhole", "whole": "?", "parts": [5, 2, 0]}),
+    ],
+    "youdo": [
+        ({"k": "pictogram", "mode": "picture", "cats": ["yellow", "green", "blue", "purple"], "vals": [6, 1, 2, 5], "key": 1, "unit": "children", "icon": "circle"}, {"k": "dotcards", "n": 6, "layout": "scatter"}),
+        ({"k": "pictogram", "mode": "picture", "cats": ["yellow", "green", "blue", "purple"], "vals": [6, 1, 2, 5], "key": 1, "unit": "children", "icon": "circle"}, {"k": "counters", "n": 1, "rows": 5}),
+        ({"k": "pictogram", "mode": "picture", "cats": ["yellow", "green", "blue", "purple"], "vals": [6, 1, 2, 5], "key": 1, "unit": "children", "icon": "circle"}, {"k": "dotcards", "n": 2, "layout": "scatter"}),
+        ({"k": "cube", "towers": [5, 2]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "purple", "value": 5}, {"label": "blue", "value": 2}], "diff": "?", "answer": 3}),
+        ({"k": "pictogram", "mode": "picture", "cats": ["yellow", "green", "blue", "purple"], "vals": [6, 1, 2, 5], "key": 1, "unit": "children", "icon": "circle"}, {"k": "counters", "n": 4, "rows": 5}),
+        ({"k": "cube", "towers": [6, 1]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "yellow", "value": 6}, {"label": "green", "value": 1}], "diff": "?", "answer": 5}),
+        ({"k": "cube", "towers": [6, 1, 2, 5]}, {"k": "partwhole", "whole": "?", "parts": [6, 1, 2, 5]}),
+        ({"k": "cube", "towers": [6, 5]}, {"k": "partwhole", "whole": "?", "parts": [6, 5]}),
+    ],
+    "exit": [
+        ({"k": "pictogram", "mode": "picture", "cats": ["fish", "rice", "salad"], "vals": [3, 6, 2], "key": 1, "unit": "teachers", "icon": "circle"}, {"k": "counters", "n": 6, "rows": 5}),
+        ({"k": "cube", "towers": [6, 3]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "rice", "value": 6}, {"label": "fish", "value": 3}], "diff": "?", "answer": 3}),
+    ],
+})

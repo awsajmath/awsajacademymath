@@ -278,3 +278,82 @@ L["exit"] = L["exit"][::-1]
 
 # warm-up notes: render_site reads each warm4 box guide
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 10, "frames": 2, "count2": 3}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[8, 10, "+2"], [10, 13, "+3"]]}, {"k": "partwhole", "whole": 5, "parts": [2, 3]}],
+        [{"k": "fractionbar", "den": 4, "shaded": 1}, {"k": "partition", "shape": "rectangle", "parts": 4, "shade": 1}, {"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}],
+        [{"k": "turns", "start": "up", "turn": "quarter", "dir": "counterclockwise", "end": True}, {"k": "clock", "time": "12:15"}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+        [{"k": "bundles", "tens": 8, "ones": 0}, {"k": "hundred", "shade": [50, 60, 70, 80]}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "jumps": [[50, 60, ""], [60, 70, ""], [70, 80, ""]]}],
+    ],
+    "prereq": [
+        [{"k": "clock", "time": "8:00"}, {"k": "clock", "time": "8:00", "digital": True}],
+        [{"k": "clock", "time": "3:00"}, {"k": "clock", "time": "3:00", "digital": True}],
+        [{"k": "clock", "time": "12:30"}, {"k": "fractioncircles", "den": 2, "shaded": 1}],
+    ],
+    "ido": [
+        [{"k": "clock", "time": "2:30"}, {"k": "fractioncircles", "den": 2, "shaded": 1}],
+        [{"k": "clock", "time": "4:30", "digital": True}, {"k": "fractioncircles", "den": 2, "shaded": 1}],
+    ],
+    "wedo": [
+        [{"k": "clock", "time": "7:30"}, {"k": "fractioncircles"}],
+        [{"k": "clock", "time": "10:30", "digital": True}, {"k": "fractioncircles", "den": 2, "shaded": 1}],
+        [{"k": "clock", "time": "11:00"}, {"k": "clock", "time": "11:00", "digital": True}],
+        [{"k": "clock", "time": "11:30"}, {"k": "fractioncircles"}],
+    ],
+    "youdo": [
+        [{"k": "clock", "time": "1:30"}, {"k": "fractioncircles"}],
+        [{"k": "clock", "time": "4:00"}, {"k": "clock", "time": "4:00", "digital": True}],
+        [{"k": "clock", "time": "2:00", "digital": True}, {"k": "clock", "time": "2:00"}],
+        [{"k": "clock", "time": "9:30", "digital": True}, {"k": "fractioncircles", "den": 2, "shaded": 1}],
+        [{"k": "clock", "time": "3:30"}, {"k": "fractioncircles", "den": 2, "shaded": 1}],
+        [{"k": "clock", "time": "5:30"}, {"k": "fractioncircles"}],
+        [{"k": "clock", "time": "2:00"}, {"k": "fractioncircles", "den": 2, "shaded": 1}],
+        [{"k": "clock", "time": "12:30"}, {"k": "fractioncircles"}],
+    ],
+    "exit": [
+        [{"k": "clock", "time": "6:30", "digital": True}, {"k": "fractioncircles", "den": 2, "shaded": 1}],
+        [{"k": "clock", "time": "8:30"}, {"k": "fractioncircles", "den": 2, "shaded": 1}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 10, "frames": 2, "count2": 3}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[8, 10, "+2"], [10, 13, "+3"]]}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}, {"k": "fractionbar", "den": 4, "shaded": 1}),
+        ({"k": "clock", "time": "12:15"}, {"k": "clock", "time": "12:15", "digital": True}),
+        ({"k": "bundles", "tens": 8, "ones": 0}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "jumps": [[50, 60, ""], [60, 70, ""], [70, 80, ""]]}),
+    ],
+    "prereq": [
+        ({"k": "clock", "time": "8:00"}, {"k": "clock", "time": "8:00", "digital": True}),
+        ({"k": "clock", "time": "3:00"}, {"k": "clock", "time": "3:00", "digital": True}),
+        ({"k": "clock", "time": "12:30"}, {"k": "clock", "time": "12:30", "digital": True}),
+    ],
+    "ido": [
+        ({"k": "clock", "time": "2:30"}, {"k": "fractioncircles", "den": 2, "shaded": 1}),
+        ({"k": "clock", "time": "4:30"}, {"k": "fractioncircles", "den": 2, "shaded": 1}),
+    ],
+    "wedo": [
+        ({"k": "clock", "time": "7:30"}, {"k": "fractioncircles"}),
+        ({"k": "clock", "time": "10:30"}, {"k": "fractioncircles", "den": 2, "shaded": 1}),
+        ({"k": "clock", "time": "11:00"}, {"k": "clock", "time": "11:00", "digital": True}),
+        ({"k": "clock", "time": "11:30"}, {"k": "fractioncircles"}),
+    ],
+    "youdo": [
+        ({"k": "clock", "time": "1:30"}, {"k": "fractioncircles"}),
+        ({"k": "clock", "time": "4:00"}, {"k": "clock", "time": "4:00", "digital": True}),
+        ({"k": "clock", "time": "2:00"}, {"k": "clock", "time": "2:00", "digital": True}),
+        ({"k": "clock", "time": "9:30"}, {"k": "fractioncircles", "den": 2, "shaded": 1}),
+        ({"k": "clock", "time": "3:30"}, {"k": "clock", "time": "10:30"}),
+        ({"k": "clock", "time": "5:30"}, {"k": "fractioncircles"}),
+        ({"k": "clock", "time": "2:00"}, {"k": "clock", "time": "3:00"}),
+        ({"k": "clock", "time": "12:30"}, {"k": "fractioncircles"}),
+    ],
+    "exit": [
+        ({"k": "clock", "time": "6:30"}, {"k": "fractioncircles", "den": 2, "shaded": 1}),
+        ({"k": "clock", "time": "8:30"}, {"k": "fractioncircles", "den": 2, "shaded": 1}),
+    ],
+})

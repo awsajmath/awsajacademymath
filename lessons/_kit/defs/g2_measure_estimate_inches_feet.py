@@ -286,3 +286,86 @@ close_gaps(L, {
          ell="Frame: “70 and ___ make 100.”", tier2="Use 10 rods.", watch="Writing 3. Response: “3 tens. Write 30.”", tools=[NLJ(0, 100, 10, [[70, 100, "+30"]])],
          support=S(["Put out 7 rods. Add rods to make 10: 3 more."], ["Draw a line in 10s. Jump from 70 to 100."], "“7 and 3 make 10.”", [BUN(70)])),
 ])
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The inch ruler first, then the unit table (12 inches = 1 foot), then the number line.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "clock", "time": "3:00"}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "marks": [3]}],
+        [{"k": "counters", "n": 12, "rows": 2}, {"k": "tenframe", "count": 12, "frames": 2}, {"k": "cube", "towers": [6, 6]}],
+        [{"k": "equalgroups", "groups": 3, "each": 4, "total": 12}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}, {"k": "numberline", "from": 0, "to": 12, "step": 4, "labels": "all", "jumps": [[0, 4, "+4"], [4, 8, "+4"], [8, 12, "+4"]]}],
+        [{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[70, 100, "+30"]]}, {"k": "bundles", "tens": 7, "ones": 0}, {"k": "base10", "a": 70, "b": 30, "op": "+"}],
+    ],
+    "prereq": [
+        [{"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 5}, {"k": "numberline", "from": 0, "to": 5, "step": 1, "labels": "all", "jumps": [[0, 5, "5 in"]]}],
+        [{"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 1}, {"k": "numberline", "from": 0, "to": 1, "step": 1, "labels": "all", "jumps": [[0, 1, "1 in"]]}],
+        [{"k": "ruler"}, {"k": "convert", "pair": "m-cm", "rows": [1]}],
+    ],
+    "ido": [
+        [{"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 5}, {"k": "numberline", "from": 0, "to": 5, "step": 1, "labels": "all", "jumps": [[0, 5, "5 in"]]}],
+        [{"k": "ruler"}, {"k": "convert", "pair": "ft-in", "rows": [1, 2, 3]}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "jumps": [[0, 12, "12 in"]]}],
+        [{"k": "ruler", "length": 12}, {"k": "convert", "pair": "ft-in", "rows": [1]}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "jumps": [[0, 12, "12 in"]]}],
+    ],
+    "wedo": [
+        [{"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 3}, {"k": "numberline", "from": 0, "to": 3, "step": 1, "labels": "all", "jumps": [[0, 3, "3 in"]]}],
+        [{"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 2}, {"k": "numberline", "from": 0, "to": 2, "step": 1, "labels": "all", "jumps": [[0, 2, "2 in"]]}],
+        [{"k": "ruler", "length": 12}, {"k": "convert", "pair": "ft-in", "rows": [1, 2, 3]}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "jumps": [[0, 12, "12 in"]]}],
+        [{"k": "ruler", "unit": "in", "length": 6, "start": 1, "end": 5}, {"k": "numberline", "from": 0, "to": 6, "jumps": [[1, 5, "4 in"]]}],
+    ],
+    "youdo": [
+        [{"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 2}, {"k": "numberline", "from": 0, "to": 2, "step": 1, "labels": "all", "jumps": [[0, 2, "2 in"]]}],
+        [{"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 6}, {"k": "numberline", "from": 0, "to": 6, "step": 1, "labels": "all", "jumps": [[0, 6, "6 in"]]}],
+        [{"k": "ruler"}, {"k": "convert", "pair": "ft-in", "rows": [1, 2, 3]}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "jumps": [[0, 12, "12 in"]]}],
+        [{"k": "ruler", "unit": "in", "length": 6, "start": 2, "end": 5}, {"k": "numberline", "from": 0, "to": 6, "jumps": [[2, 5, "3 in"]]}],
+        [{"k": "ruler", "length": 12}, {"k": "convert", "pair": "ft-in", "rows": [1, 2, 3]}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "jumps": [[0, 12, "12 in"]]}],
+        [{"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 6}, {"k": "convert", "pair": "ft-in", "rows": [1, 2, 3]}, {"k": "numberline", "from": 0, "to": 6, "step": 1, "labels": "all", "jumps": [[0, 6, "6 in"]]}],
+        [{"k": "ruler", "length": 12}, {"k": "convert", "pair": "ft-in", "rows": [1, 2, 3]}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "jumps": [[0, 12, "12 in"]]}],
+        [{"k": "ruler", "unit": "in", "length": 6, "start": 1, "end": 6}, {"k": "numberline", "from": 0, "to": 6, "jumps": [[1, 6, "5 in"]]}],
+        [{"k": "convert", "pair": "ft-in", "rows": [1, 2]}, {"k": "numberline", "from": 0, "to": 24, "step": 12, "labels": "all", "jumps": [[0, 12, "1 ft"], [12, 24, "1 ft"]]}],
+    ],
+    "exit": [
+        [{"k": "ruler", "length": 12}, {"k": "convert", "pair": "ft-in", "rows": [1, 2, 3]}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "jumps": [[0, 12, "12 in"]]}],
+        [{"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 4}, {"k": "numberline", "from": 0, "to": 4, "step": 1, "labels": "all", "jumps": [[0, 4, "4 in"]]}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "clock", "time": "3:00"}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "marks": [3]}),
+        ({"k": "cube", "towers": [6, 6]}, {"k": "counters", "n": 12, "rows": 2}),
+        ({"k": "equalgroups", "groups": 3, "each": 4, "total": 12}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}),
+        ([{"k": "base10", "a": 70, "b": 30, "op": "+"}, {"k": "bundles", "tens": 7, "ones": 0}], {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[70, 100, "+30"]]}),
+    ],
+    "prereq": [
+        ({"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 5, "object": "pencil"}, {"k": "numberline", "from": 0, "to": 5, "step": 1, "labels": "all", "jumps": [[0, 5, "5 in"]]}),
+        ({"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 1}, {"k": "numberline", "from": 0, "to": 1, "step": 1, "labels": "all", "jumps": [[0, 1, "1 in"]]}),
+        ({"k": "ruler"}, {"k": "convert", "pair": "m-cm", "rows": [1]}),
+    ],
+    "ido": [
+        ({"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 5}, {"k": "numberline", "from": 0, "to": 5, "step": 1, "labels": "all", "jumps": [[0, 5, "5 in"]]}),
+        ({"k": "ruler"}, {"k": "convert", "pair": "ft-in", "rows": [1, 2, 3]}),
+        ({"k": "ruler", "length": 12}, {"k": "convert", "pair": "ft-in", "rows": [1]}),
+    ],
+    "wedo": [
+        ({"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 3}, {"k": "numberline", "from": 0, "to": 3, "step": 1, "labels": "all", "jumps": [[0, 3, "3 in"]]}),
+        ({"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 2}, {"k": "numberline", "from": 0, "to": 2, "step": 1, "labels": "all", "jumps": [[0, 2, "2 in"]]}),
+        ({"k": "ruler", "length": 12}, {"k": "convert", "pair": "ft-in", "rows": [1, 2, 3]}),
+        ({"k": "ruler", "unit": "in", "length": 6, "start": 1, "end": 5}, {"k": "numberline", "from": 0, "to": 6, "jumps": [[1, 5, "4 in"]]}),
+    ],
+    "youdo": [
+        ({"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 2}, {"k": "numberline", "from": 0, "to": 2, "step": 1, "labels": "all", "jumps": [[0, 2, "2 in"]]}),
+        ({"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 6}, {"k": "numberline", "from": 0, "to": 6, "step": 1, "labels": "all", "jumps": [[0, 6, "6 in"]]}),
+        ({"k": "ruler"}, {"k": "convert", "pair": "ft-in", "rows": [1, 2, 3]}),
+        ({"k": "ruler", "unit": "in", "length": 6, "start": 2, "end": 5}, {"k": "numberline", "from": 0, "to": 6, "jumps": [[2, 5, "3 in"]]}),
+        ({"k": "ruler", "length": 12}, {"k": "convert", "pair": "ft-in", "rows": [1, 2, 3]}),
+        ({"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 6}, {"k": "convert", "pair": "ft-in", "rows": [1, 2, 3]}),
+        ({"k": "ruler", "length": 12}, {"k": "convert", "pair": "ft-in", "rows": [1, 2, 3]}),
+        ({"k": "ruler", "unit": "in", "length": 6, "start": 1, "end": 6}, {"k": "numberline", "from": 0, "to": 6, "jumps": [[1, 6, "5 in"]]}),
+        ({"k": "numberline", "from": 0, "to": 24, "step": 12, "labels": "all", "jumps": [[0, 12, "1 ft"], [12, 24, "1 ft"]]}, {"k": "convert", "pair": "ft-in", "rows": [1, 2]}),
+    ],
+    "exit": [
+        ({"k": "ruler", "length": 12}, {"k": "convert", "pair": "ft-in", "rows": [1, 2, 3]}),
+        ({"k": "ruler", "unit": "in", "length": 6, "start": 0, "end": 4}, {"k": "numberline", "from": 0, "to": 4, "step": 1, "labels": "all", "jumps": [[0, 4, "4 in"]]}),
+    ],
+})

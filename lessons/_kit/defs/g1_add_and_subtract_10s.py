@@ -422,3 +422,74 @@ L["warm4_guides"] = [
                      say="“6 is 5 and 1. Back to 10, then 1 more.”", tools=[{"k": "tenframe", "count": 10, "count2": 5}, {"k": "numberline", "from": 0, "to": 15, "jumps": [[15, 10, "−5"], [10, 9, "−1"]]}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 7}, {"k": "partwhole", "whole": 10, "parts": [7, 3]}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[7, 10, "+3"]]}],
+        [{"k": "compare", "a": 47, "b": 74}, {"k": "bundles", "tens": 4, "ones": 7}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [47, 74]}],
+        [{"k": "bundles", "tens": 1, "ones": 6}, {"k": "base10", "a": 16, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 16}],
+        [{"k": "tenframe", "count": 10, "count2": 5}, {"k": "numberline", "from": 0, "to": 15, "jumps": [[15, 10, "−5"], [10, 9, "−1"]]}, {"k": "partwhole", "whole": 15, "parts": [6, "?"], "answer": 9}],
+    ],
+    "prereq": [
+        [{"k": "numberline", "from": 0, "to": 6, "jumps": [[6, 3, "−3"]]}, {"k": "counters", "n": 6}, {"k": "numbertrack", "from": 0, "to": 6}],
+        [{"k": "base10", "a": 50, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 5, "ones": 0}, {"k": "numberline", "from": 0, "to": 50, "step": 10, "labels": "ends"}],
+        [{"k": "base10", "a": 76, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 7, "ones": 6}, {"k": "numberline", "from": 60, "to": 80, "step": 1, "labels": "ends", "marks": [66, 76]}],
+    ],
+    "ido": [
+        [{"k": "base10", "a": 42, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 2}, {"k": "numberline", "from": 42, "to": 62, "step": 10, "labels": "all", "jumps": [[42, 52, "+10"], [52, 62, "+10"]]}],
+        [{"k": "base10", "a": 42, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 2}, {"k": "numberline", "from": 22, "to": 42, "step": 10, "labels": "all", "jumps": [[42, 32, "−10"], [32, 22, "−10"]]}],
+    ],
+    "wedo": [
+        [{"k": "base10", "a": 93, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 9, "ones": 3}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "ends", "marks": [13, 63, 93]}],
+        [{"k": "base10", "a": 60, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 6, "ones": 0}, {"k": "hundred", "end": 100, "shade": [60]}],
+        [{"k": "numberline", "from": 23, "to": 73, "step": 10, "labels": "all", "jumps": [[23, 33, "+10"], [33, 43, "+10"], [43, 53, "+10"], [53, 63, "+10"], [63, 73, "+10"]]}, {"k": "base10", "a": 23, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 2, "ones": 3}],
+    ],
+    "youdo": [
+        [{"k": "base10", "a": 75, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 7, "ones": 5}, {"k": "hundred", "end": 100, "shade": [75]}],
+        [{"k": "base10", "a": 40, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 0}, {"k": "numberline", "from": 40, "to": 70, "step": 10, "labels": "all", "jumps": [[40, 50, "+10"], [50, 60, "+10"], [60, 70, "+10"]]}],
+        [{"k": "base10", "a": 17, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 1, "ones": 7}, {"k": "hundred", "end": 100, "shade": [17]}],
+        [{"k": "base10", "a": 40, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 0}, {"k": "numberline", "from": 0, "to": 70, "step": 10, "labels": "all", "jumps": [[40, 60, "+20"], [60, 30, "−30"]]}],
+        [{"k": "base10", "a": 70, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 7, "ones": 0}, {"k": "numberline", "from": 0, "to": 80, "step": 10, "labels": "all", "jumps": [[30, 70, "+40"], [30, 20, "−10"], [40, 10, "−30"]]}],
+    ],
+    "exit": [
+        [{"k": "base10", "a": 24, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 2, "ones": 4}, {"k": "numberline", "from": 24, "to": 44, "step": 10, "labels": "all", "jumps": [[24, 34, "+10"], [34, 44, "+10"]]}],
+        [{"k": "base10", "a": 77, "b": 20, "op": "-", "cols": ["T", "O"], "answer": 57}, {"k": "bundles", "tens": 7, "ones": 7}, {"k": "numberline", "from": 50, "to": 80, "step": 10, "labels": "all", "jumps": [[77, 57, "−20"]]}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 10}, {"k": "tenframe", "count": 7}),
+        ({"k": "base10", "a": 47, "b": 74, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [47, 74]}),
+        ({"k": "base10", "a": 16, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 1, "ones": 6}),
+        ({"k": "tenframe", "count": 10, "count2": 5}, {"k": "numberline", "from": 0, "to": 15, "jumps": [[15, 10, "−5"], [10, 9, "−1"]]}),
+    ],
+    "prereq": [
+        ({"k": "counters", "n": 6}, {"k": "dotcards", "n": 6, "layout": "scatter"}),
+        ({"k": "bundles", "tens": 5, "ones": 0}, {"k": "hundred", "multiples": 10, "window": [1, 50]}),
+        ({"k": "base10", "a": 76, "op": "show", "cols": ["T", "O"]}, {"k": "hundred", "window": [61, 80], "shade": [66, 76]}),
+    ],
+    "ido": [
+        ({"k": "base10", "a": 42, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 2}),
+        ({"k": "base10", "a": 42, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 2}),
+    ],
+    "wedo": [
+        ({"k": "base10", "a": 93, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 9, "ones": 3}),
+        ({"k": "column", "op": "-", "a": 60, "b": 40}, {"k": "column", "op": "-", "a": 80, "b": 30}),
+        ({"k": "base10", "a": 23, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 2, "ones": 3}),
+    ],
+    "youdo": [
+        ({"k": "column", "op": "-", "a": 90, "b": 60}, {"k": "column", "op": "-", "a": 75, "b": 30}),
+        ({"k": "bundles", "tens": 7, "ones": 0}, {"k": "numberline", "from": 40, "to": 70, "step": 10, "labels": "all", "jumps": [[40, 50, "+10"], [50, 60, "+10"], [60, 70, "+10"]]}),
+        ({"k": "column", "op": "+", "a": 31, "b": 20}, {"k": "column", "op": "+", "a": 17, "b": 50}),
+        ({"k": "bundles", "tens": 4, "ones": 0}, {"k": "numberline", "from": 0, "to": 70, "step": 10, "labels": "all", "jumps": [[40, 60, "+20"], [60, 30, "−30"]]}),
+        ({"k": "bundles", "tens": 7, "ones": 0}, {"k": "numberline", "from": 0, "to": 80, "step": 10, "labels": "all", "jumps": [[30, 70, "+40"], [30, 20, "−10"], [40, 10, "−30"]]}),
+    ],
+    "exit": [
+        ({"k": "bundles", "tens": 2, "ones": 4}, {"k": "numberline", "from": 24, "to": 44, "step": 10, "labels": "all", "jumps": [[24, 34, "+10"], [34, 44, "+10"]]}),
+        ({"k": "base10", "a": 77, "b": 20, "op": "-", "cols": ["T", "O"], "answer": 57}, {"k": "bundles", "tens": 7, "ones": 7}),
+    ],
+})

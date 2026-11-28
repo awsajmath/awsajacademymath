@@ -244,3 +244,84 @@ warm_guides(L, [
       "Frame: “10 less than 24 is ___.”", "Build 24 and take 1 rod.", "Writing 23 (took 1). Response: “10 is 1 ten.”", [BUN(24), HUND([24, 14])],
       S(["Build 24 with rods and cubes.", "Take away 1 rod. Count: 14."], ["Find 24 on a hundred square.", "Go up 1 row: 14."], "“Only the tens change.”", [BUN(14), HUND([24, 14])])),
 ])
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "bundles", "tens": 1, "ones": 2}, {"k": "column", "op": "+", "a": 12, "b": 12}, {"k": "base10", "a": 12, "b": 12, "op": "+", "cols": ["T", "O"], "answer": 24}],
+        [{"k": "clock", "time": "12:00", "digital": False, "hands": True}, {"k": "clock", "time": "12:00", "digital": True}],
+        [{"k": "numberline", "from": 16, "to": 26, "jumps": [[18, 20, "+2"], [20, 22, "+2"], [22, 24, "+2"]]}, {"k": "hundred", "shade": [18, 20, 22, 24]}, {"k": "numbertrack", "from": 16, "to": 26}],
+        [{"k": "bundles", "tens": 2, "ones": 4}, {"k": "hundred", "shade": [24, 14]}, {"k": "base10", "a": 24, "b": 10, "op": "-", "cols": ["T", "O"], "answer": 14}],
+    ],
+    "prereq": [
+        [{"k": "clock", "time": "8:00", "digital": False, "hands": True}, {"k": "clock", "time": "8:00", "digital": True}],
+        [{"k": "clock", "time": "12:00", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": [0, 15, 30, 45, 60]}],
+        [{"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": [0, 6, 12, 18, 24], "jumps": [[0, 12, "12 hours"], [12, 24, "12 hours"]]}, {"k": "sequencecards", "cards": ["wake up", "school", "lunch", "bed"], "slots": ["First", "Then", "Next", "Last"]}],
+    ],
+    "ido": [
+        [{"k": "clock", "time": "12:00", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": [0, 6, 12, 18, 24], "jumps": [[0, 12, "12 hours"], [12, 24, "12 hours"]]}],
+        [{"k": "clock", "time": "8:00", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": [0, 8, 12, 20, 24], "marks": [8, 20]}],
+        [{"k": "clock", "time": "12:00", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": [0, 6, 12, 18, 24], "jumps": [[0, 12, "12 hours"], [12, 24, "12 hours"]]}],
+    ],
+    "wedo": [
+        [{"k": "clock", "time": "12:00", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": [0, 6, 12, 18, 24], "jumps": [[0, 12, "12 hours"], [12, 24, "12 hours"]]}],
+        [{"k": "numberline", "from": 0, "to": 24, "labels": [0, 7, 14, 24], "jumps": [[24, 14, "−10"], [14, 7, "−7"]]}, {"k": "bar", "parts": [10, 7, 7]}, {"k": "partwhole", "whole": 24, "parts": [10, 7, "?"]}],
+        [{"k": "clock", "time": "12:00"}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": [0, 6, 12, 18, 24], "jumps": [[0, 12, "12 hours"], [12, 24, "12 hours"]]}, {"k": "timer", "label": "Timer: 1 minute"}],
+        [{"k": "clock", "time": "12:00", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": [0, 6, 12, 18, 24], "jumps": [[0, 12, "12 hours"], [12, 24, "12 hours"]]}],
+    ],
+    "youdo": [
+        [{"k": "clock", "time": "12:00", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": [0, 6, 12, 18, 24], "jumps": [[0, 12, "12 hours"], [12, 24, "12 hours"]]}],
+        [{"k": "clock", "time": "12:00", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": [0, 6, 12, 18, 24], "jumps": [[0, 12, "12 hours"], [12, 24, "12 hours"]]}],
+        [{"k": "clock", "time": "12:00"}, {"k": "timer", "label": "Timer: 1 minute"}],
+        [{"k": "numberline", "from": 0, "to": 30}, {"k": "tenframe", "count": 10, "frames": 2, "count2": 2}, {"k": "base10", "a": 12, "b": 12, "op": "+", "cols": ["T", "O"]}],
+        [{"k": "clock", "time": "2:00", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": [0, 6, 12, 18, 24], "jumps": [[0, 12, "12 hours"], [12, 24, "12 hours"]]}, {"k": "fractioncircles", "den": 2, "shaded": 1}],
+        [{"k": "clock", "time": "12:00"}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": [0, 6, 12, 18, 24], "jumps": [[0, 12, "12 hours"], [12, 24, "12 hours"]]}, {"k": "timer", "label": "Timer: 1 minute"}],
+        [{"k": "numberline", "from": 0, "to": 24, "labels": [0, 7, 13, 24], "jumps": [[24, 13, "−11"], [13, 7, "−6"]]}, {"k": "bar", "parts": [11, 6, 7]}, {"k": "partwhole", "whole": 24, "parts": [11, 6, "?"]}],
+        [{"k": "clock", "time": "12:00", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": [0, 6, 12, 18, 24], "jumps": [[0, 12, "12 hours"], [12, 24, "12 hours"]]}],
+    ],
+    "exit": [
+        [{"k": "clock", "time": "12:00", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": [0, 6, 12, 18, 24], "jumps": [[0, 12, "12 hours"], [12, 24, "12 hours"]]}],
+        [{"k": "clock", "time": "12:00", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": [0, 6, 12, 18, 24], "jumps": [[0, 12, "12 hours"], [12, 24, "12 hours"]]}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "base10", "a": 12, "b": 12, "op": "+", "cols": ["T", "O"], "answer": 24}, {"k": "bundles", "tens": 2, "ones": 4}),
+        ({"k": "clock", "time": "12:00", "digital": False, "hands": True}, {"k": "clock", "time": "12:00", "digital": True}),
+        ({"k": "numberline", "from": 16, "to": 26, "jumps": [[18, 20, "+2"], [20, 22, "+2"], [22, 24, "+2"]]}, {"k": "hundred", "shade": [18, 20, 22, 24]}),
+        ({"k": "base10", "a": 24, "b": 10, "op": "-", "cols": ["T", "O"], "answer": 14}, {"k": "hundred", "shade": [24, 14]}),
+    ],
+    "prereq": [
+        ({"k": "clock", "time": "8:00", "digital": False, "hands": True}, {"k": "clock", "time": "8:00", "digital": True}),
+        ({"k": "clock", "time": "12:00", "digital": False, "hands": True}, {"k": "clock", "time": "12:00", "digital": True}),
+        ({"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": [0, 6, 12, 18, 24], "jumps": [[0, 12, "12 hours"], [12, 24, "12 hours"]]}, {"k": "sequencecards", "cards": ["wake up", "school", "lunch", "bed"], "slots": ["First", "Then", "Next", "Last"]}),
+    ],
+    "ido": [
+        ({"k": "clock", "time": "12:00", "digital": False, "hands": True}, {"k": "clock", "time": "12:00", "digital": True}),
+        ({"k": "clock", "time": "8:00", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": [0, 8, 12, 20, 24], "marks": [8, 20]}),
+        ({"k": "clock", "time": "12:00", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": [0, 6, 12, 18, 24], "jumps": [[0, 12, "12 hours"], [12, 24, "12 hours"]]}),
+    ],
+    "wedo": [
+        ({"k": "clock", "time": "12:00", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": [0, 6, 12, 18, 24], "jumps": [[0, 12, "12 hours"], [12, 24, "12 hours"]]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 24, "parts": [10, 7, "?"], "unit": "hours"}, {"k": "bar", "parts": [10, 7, 7]}),
+        ({"k": "timer", "label": "Timer: 1 minute"}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": [0, 6, 12, 18, 24], "jumps": [[0, 12, "12 hours"], [12, 24, "12 hours"]]}),
+        ({"k": "clock", "time": "12:00", "digital": False, "hands": True}, {"k": "clock", "time": "12:00", "digital": True}),
+    ],
+    "youdo": [
+        ({"k": "clock", "time": "12:00", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": [0, 6, 12, 18, 24], "jumps": [[0, 12, "12 hours"], [12, 24, "12 hours"]]}),
+        ({"k": "clock", "time": "12:00", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": [0, 6, 12, 18, 24], "jumps": [[0, 12, "12 hours"], [12, 24, "12 hours"]]}),
+        ({"k": "timer", "label": "Timer: 1 minute"}, {"k": "clock", "time": "12:00"}),
+        ({"k": "numberline", "from": 0, "to": 30, "jumps": [[12, 24, "+12"]]}, {"k": "numberline", "from": 0, "to": 30}),
+        ({"k": "clock", "time": "2:00", "digital": False, "hands": True}, {"k": "fractioncircles", "den": 2, "shaded": 1}),
+        ({"k": "timer", "label": "Timer: 1 minute"}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": [0, 6, 12, 18, 24], "jumps": [[0, 12, "12 hours"], [12, 24, "12 hours"]]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 24, "parts": [11, 6, "?"], "unit": "hours"}, {"k": "bar", "parts": [11, 6, 7]}),
+        ({"k": "clock", "time": "12:00", "digital": False, "hands": True}, {"k": "clock", "time": "12:00", "digital": True}),
+    ],
+    "exit": [
+        ({"k": "clock", "time": "12:00", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": [0, 6, 12, 18, 24], "jumps": [[0, 12, "12 hours"], [12, 24, "12 hours"]]}),
+        ({"k": "clock", "time": "12:00", "digital": False, "hands": True}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": [0, 6, 12, 18, 24], "jumps": [[0, 12, "12 hours"], [12, 24, "12 hours"]]}),
+    ],
+})

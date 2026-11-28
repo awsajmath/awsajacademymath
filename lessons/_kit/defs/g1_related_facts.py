@@ -267,3 +267,80 @@ L["warm4_guides"] = [
 
 # warm-up notes: render_site reads each warm4 box guide
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 10}, {"k": "partwhole", "whole": 10, "parts": [9, 1]}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[9, 10, "+1"]]}],
+        [{"k": "bundles", "tens": 2, "ones": 0}, {"k": "base10", "a": 20, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 20}],
+        [{"k": "compare", "a": 39, "b": 93}, {"k": "bundles", "tens": 9, "ones": 3}, {"k": "base10", "a": 39, "b": 93, "op": "show", "cols": ["T", "O"]}],
+        [{"k": "tenframe", "count": 10, "frames": 2, "count2": 10}, {"k": "numberline", "from": 10, "to": 20, "jumps": [[16, 20, "+4"]]}, {"k": "partwhole", "whole": "?", "parts": [16, 4], "answer": 20}],
+    ],
+    "prereq": [
+        [{"k": "partwhole", "whole": 8, "parts": [3, 5]}, {"k": "tenframe", "count": 3, "count2": 5}, {"k": "rekenrek", "beads": 20, "show": 8}],
+        [{"k": "bundles", "tens": 4, "ones": 0}, {"k": "base10", "a": 40, "op": "show", "cols": ["T", "O"]}, {"k": "hundred", "end": 100, "shade": [40]}],
+        [{"k": "partwhole", "whole": 8, "parts": [3, "?"]}, {"k": "tenframe", "count": 8}, {"k": "rekenrek", "beads": 20, "show": 8}],
+    ],
+    "ido": [
+        [{"k": "partwhole", "whole": 80, "parts": [30, 50]}, {"k": "bundles", "tens": 3, "ones": 0}, {"k": "base10", "a": 30, "op": "show", "cols": ["T", "O"]}],
+        [{"k": "partwhole", "whole": 7, "parts": [1, "?"]}, {"k": "bundles", "tens": 7, "ones": 0}, {"k": "base10", "a": 70, "op": "show", "cols": ["T", "O"]}],
+    ],
+    "wedo": [
+        [{"k": "partwhole", "whole": "?", "parts": [1, 7]}, {"k": "bundles", "tens": 1, "ones": 0}, {"k": "base10", "a": 10, "op": "show", "cols": ["T", "O"]}],
+        [{"k": "partwhole", "whole": 90, "parts": [10, 80]}, {"k": "bundles", "tens": 1, "ones": 0}, {"k": "base10", "a": 10, "op": "show", "cols": ["T", "O"]}],
+        [{"k": "partwhole", "whole": 13, "parts": [7, "?"]}, {"k": "tenframe", "count": 7, "count2": 6}, {"k": "rekenrek", "beads": 20, "show": 13}],
+        [{"k": "partwhole", "whole": "?", "parts": [3, 1], "answer": 4}, {"k": "bundles", "tens": 3, "ones": 0}, {"k": "base10", "a": 30, "op": "show", "cols": ["T", "O"]}],
+    ],
+    "youdo": [
+        [{"k": "partwhole", "whole": 60, "parts": [40, 20]}, {"k": "bundles", "tens": 4, "ones": 0}, {"k": "base10", "a": 40, "op": "show", "cols": ["T", "O"]}],
+        [{"k": "partwhole", "whole": 50, "parts": [30, 20]}, {"k": "bundles", "tens": 5, "ones": 0}, {"k": "base10", "a": 50, "op": "show", "cols": ["T", "O"]}],
+        [{"k": "partwhole", "whole": "?", "parts": [6, 2]}, {"k": "bundles", "tens": 6, "ones": 0}, {"k": "base10", "a": 60, "op": "show", "cols": ["T", "O"]}],
+        [{"k": "partwhole", "whole": 15, "parts": [8, "?"]}, {"k": "tenframe", "count": 8, "count2": 7}, {"k": "rekenrek", "beads": 20, "show": 15}],
+        [{"k": "partwhole", "whole": "?", "parts": [4, 5], "answer": 9}, {"k": "bundles", "tens": 4, "ones": 0}, {"k": "base10", "a": 40, "op": "show", "cols": ["T", "O"]}],
+        [{"k": "partwhole", "whole": 80, "parts": [30, 50]}, {"k": "bundles", "tens": 8, "ones": 0}, {"k": "base10", "a": 80, "op": "show", "cols": ["T", "O"]}],
+        [{"k": "bundles", "tens": 6, "ones": 0}, {"k": "base10", "a": 60, "op": "show", "cols": ["T", "O"]}, {"k": "hundred", "end": 100, "shade": [60]}],
+    ],
+    "exit": [
+        [{"k": "partwhole", "whole": 90, "parts": [60, 30]}, {"k": "bundles", "tens": 6, "ones": 0}, {"k": "base10", "a": 60, "op": "show", "cols": ["T", "O"]}],
+        [{"k": "partwhole", "whole": 11, "parts": [4, "?"]}, {"k": "tenframe", "count": 4, "count2": 7}, {"k": "rekenrek", "beads": 20, "show": 11}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 10}, {"k": "tenframe", "count": 9, "count2": 1}),
+        None,
+        ({"k": "base10", "a": 39, "b": 93, "op": "show", "cols": ["T", "O"]}, {"k": "compare", "a": 39, "b": 93}),
+        ({"k": "tenframe", "count": 10, "frames": 2, "count2": 10}, {"k": "numberline", "from": 10, "to": 20, "jumps": [[16, 20, "+4"]]}),
+    ],
+    "prereq": [
+        ({"k": "cube", "towers": [3, 5]}, {"k": "dotcards", "n": 8, "layout": "frame"}),
+        ({"k": "base10", "a": 40, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 0}),
+        ({"k": "counters", "n": 8, "rows": 5}, {"k": "dotcards", "n": 8, "layout": "frame"}),
+    ],
+    "ido": [
+        ({"k": "bundles", "tens": 3, "ones": 0}, {"k": "partwhole", "whole": 80, "parts": [30, 50]}),
+        ({"k": "cube", "towers": [1, 6]}, {"k": "partwhole", "whole": 70, "parts": [10, 60]}),
+    ],
+    "wedo": [
+        ({"k": "cube", "towers": [1, 7]}, {"k": "partwhole", "whole": 80, "parts": [10, 70]}),
+        ({"k": "bundles", "tens": 1, "ones": 0}, {"k": "partwhole", "whole": 90, "parts": [10, 80]}),
+        ({"k": "tenframe", "count": 10, "frames": 2, "count2": 3}, {"k": "numberline", "from": 6, "to": 14, "jumps": [[7, 10, "+3"], [10, 13, "+3"]]}),
+        ({"k": "bundles", "tens": 3, "ones": 0}, {"k": "bundles", "tens": 1, "ones": 0}),
+    ],
+    "youdo": [
+        ({"k": "bundles", "tens": 4, "ones": 0}, {"k": "partwhole", "whole": 60, "parts": [40, 20]}),
+        ({"k": "bundles", "tens": 5, "ones": 0}, {"k": "partwhole", "whole": 50, "parts": [30, 20]}),
+        ({"k": "cube", "towers": [6, 2]}, {"k": "partwhole", "whole": 80, "parts": [60, 20]}),
+        ({"k": "tenframe", "count": 10, "frames": 2, "count2": 5}, {"k": "numberline", "from": 7, "to": 16, "jumps": [[8, 10, "+2"], [10, 15, "+5"]]}),
+        ({"k": "base10", "a": 40, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 0}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 80, "parts": [30, 50]}, {"k": "bundles", "tens": 8, "ones": 0}),
+        ({"k": "bundles", "tens": 6, "ones": 0}, {"k": "bundles", "tens": 8, "ones": 0}),
+    ],
+    "exit": [
+        ({"k": "bundles", "tens": 6, "ones": 0}, {"k": "partwhole", "whole": 90, "parts": [60, 30]}),
+        ({"k": "tenframe", "count": 10, "frames": 2, "count2": 1}, {"k": "numberline", "from": 3, "to": 12, "jumps": [[4, 10, "+6"], [10, 11, "+1"]]}),
+    ],
+})

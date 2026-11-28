@@ -13,7 +13,7 @@ from defs._yb36 import (choices, N, attach, finish_warm, guide, gd, finish, vis,
 Q, H, TQ = QUARTER, HALF, SF(3, 4)
 CT = lambda n: {"k": "counters", "n": n}
 EG = lambda n, g: {"k": "equalgroups", "total": n, "groups": g}
-BM = {"k": "barmodel"}
+BM = lambda t: {"k": "barmodel", "mode": "share", "total": t, "groups": 4, "each": t // 4}   # 27 Nov: pre-loaded (was a bare {"k": "barmodel"})
 FB = lambda s: {"k": "fractionbar", "den": 4, "shaded": s}
 
 WARM4 = [
@@ -140,7 +140,7 @@ attach(L, {
           tools=[EG(8, 4)]),
         N("In this problem we use a bar model.", "12 in 4 equal parts: 3 in each. 3 parts shaded: 3 + 3 + 3 = 9.", ["Each part is 3.", "Count 3 parts: 3, 6, 9."],
           "Frame: “3 quarters of 12 is 9.”", "Put 3 counters in each part.", "Writing 3. Response: “How many parts are shaded?”", say="“How many groups do we count?”",
-          tools=[BM, EG(12, 4)]),
+          tools=[BM(12), EG(12, 4)]),
     ],
     "wedo": [
         N("In this problem we use an array.", "4 equal rows of 4: 1 quarter is 4. 3 rows are 4 + 4 + 4 = 12.", ["1 row is 1 quarter: 4.", "Count 3 rows: 4, 8, 12."],
@@ -149,7 +149,7 @@ attach(L, {
           "Frame: “Tiny is not right because 3 is 1 quarter.”", "Use 12 counters on 4 plates.", "Agreeing with Tiny. Response: “How many groups did Tiny count?”",
           tools=[EG(12, 4)]),
         N("In this problem we fill a bar model.", "20 in 4 equal parts: 5 in each. 3 parts: 15.", ["Share 20 into 4: 5.", "Write 5 in each part.", "Count 3 parts: 15."],
-          "Frame: “3 quarters of 20 is 15.”", "Deal 20 counters into 4 parts.", "Writing 5. Response: “That is 1 part. Count 3.”", tools=[BM, EG(20, 4)]),
+          "Frame: “3 quarters of 20 is 15.”", "Deal 20 counters into 4 parts.", "Writing 5. Response: “That is 1 part. Count 3.”", tools=[BM(20), EG(20, 4)]),
         N("In this problem we pick the answer.", "1 quarter of 8 is 2; 3 quarters is 6.", ["Find 1 quarter: 2.", "Count 3 groups: 6.", "Circle b."],
           "Read each choice aloud.", "Use counters.", "Picking 3. Response: “3 groups of 2.”", tools=[EG(8, 4)]),
     ],
@@ -161,7 +161,7 @@ attach(L, {
         N("In this problem we use an array.", "★ 4 rows of 3: 1 quarter is 3. 3 rows: 9.", ["1 row is 3.", "Count 3 rows: 3, 6, 9."], "Frame: “3 quarters of 12 is 9.”",
           "Cover 1 row.", "Writing 12. Response: “Count 3 rows.”", tell="“1 row is 1 quarter.”", tools=[{"k": "array", "rows": 4, "cols": 3}]),
         N("In this problem we fill a bar model.", "★★ 24 in 4 equal parts: 6 in each. 3 parts: 18.", ["Share 24 into 4: 6.", "Write 6 in each part.", "Count 3 parts: 6, 12, 18."],
-          "Frame: “3 quarters of 24 is 18.”", "Deal 24 counters.", "Writing 6. Response: “Count 3 parts.”", tell="“Find 1 part first.”", tools=[BM, EG(24, 4)]),
+          "Frame: “3 quarters of 24 is 18.”", "Deal 24 counters.", "Writing 6. Response: “Count 3 parts.”", tell="“Find 1 part first.”", tools=[BM(24), EG(24, 4)]),
         N("In this problem we complete a pattern.", "★★ Each quarter of 8 is 2 more: 2, 4, 6, 8.", ["1 quarter: 2.", "2 quarters: 4.", "3 quarters: 6."],
           "Frame: “2 quarters of 8 is 4.”", "Ring 1, then 2, then 3 plates.", "Writing 3. Response: “Add 1 more group of 2.”", tell="“Each step adds 1 more group.”",
           tools=[EG(8, 4)]),
@@ -171,7 +171,7 @@ attach(L, {
         N("In this problem we explain how.", "★★★ 1 quarter is 10, so 3 quarters is 10 + 10 + 10 = 30. Or the whole subtract 1 quarter: 40 − 10 = 30.",
           ["Write 10 in each part.", "Count 3 parts.", "Write how."], "Frame: “I count 3 groups of 10.”", "Use tens rods.",
           "Writing 10. Response: “That is 1 quarter.”", tell="“There are 2 ways: add 3 groups or take 1 from the whole.”",
-          reveals="Uses 1 quarter to find 3 quarters. Skip if overloaded.", tools=[BM]),
+          reveals="Uses 1 quarter to find 3 quarters. Skip if overloaded.", tools=[BM(40), {"k": "bundles", "tens": 4, "ones": 0}]),
         N("In this problem we solve a 2-step problem.", "★★★ 1 quarter of 16 is 4. She eats 3 quarters: 12. Left: 16 − 12 = 4.",
           ["1. Find 3 quarters of 16.", "2. Subtract from 16."], "Frame: “She eats ___. ___ are left.”", "Use 16 counters on 4 plates.",
           "Stopping at 12. Response: “How many are left?”", tell="“Step 1: how many she eats. Step 2: how many are left.”",
@@ -258,3 +258,82 @@ warm_guides(L, [
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
 L["enrichment"] = "Beyond the Grade 1 CCSS: Three quarters (a non-unit fraction) is Grade 3 (3.NF.A.1); Grade 1 names halves and quarters of shapes (1.G.A.3)."
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 8, "frames": 2, "count2": 6}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[8, 10, "+2"], [10, 14, "+4"]]}, {"k": "partwhole", "whole": "?", "parts": [8, 6], "answer": 14}],
+        [{"k": "equalgroups", "groups": 2, "each": 5, "total": 10}, {"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "sharemat", "total": 10, "groups": 2, "mode": "share"}],
+        [{"k": "bundles", "tens": 4, "ones": 5}, {"k": "hundred", "shade": [45, 55]}, {"k": "base10", "a": 45, "b": 10, "op": "+", "cols": ["T", "O"], "answer": 55}],
+        [{"k": "tenframe", "count": 10, "frames": 2, "count2": 10}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[20, 13, "−7"]]}, {"k": "partwhole", "whole": 20, "parts": [7, "?"], "answer": 13}],
+    ],
+    "prereq": [
+        [{"k": "barmodel", "mode": "share", "total": 8, "groups": 4, "each": 2}, {"k": "sharemat", "total": 8, "groups": 4, "mode": "share"}, {"k": "equalgroups", "total": 8, "groups": 4}],
+        [{"k": "fractionbar", "den": 4, "shaded": 3}, {"k": "partition", "shape": "rectangle", "parts": 4, "shade": 3}, {"k": "paperfold", "shape": "strip", "parts": 4, "shade": 3}],
+        [{"k": "counters", "n": 12}, {"k": "tenframe", "count": 12, "frames": 2}],
+    ],
+    "ido": [
+        [{"k": "barmodel", "mode": "share", "total": 8, "groups": 4, "each": 2}, {"k": "sharemat", "total": 8, "groups": 4, "mode": "share"}, {"k": "equalgroups", "total": 8, "groups": 4}],
+        [{"k": "barmodel", "mode": "share", "total": 12, "groups": 4, "each": 3}, {"k": "sharemat", "total": 12, "groups": 4, "mode": "share"}, {"k": "equalgroups", "total": 12, "groups": 4}],
+    ],
+    "wedo": [
+        [{"k": "array", "rows": 4, "cols": 4}, {"k": "barmodel", "mode": "share", "total": 16, "groups": 4, "each": 4}, {"k": "sharemat", "total": 16, "groups": 4, "mode": "share"}],
+        [{"k": "barmodel", "mode": "share", "total": 12, "groups": 4, "each": 3}, {"k": "sharemat", "total": 12, "groups": 4, "mode": "share"}, {"k": "equalgroups", "total": 12, "groups": 4}],
+        [{"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": 5}, {"k": "sharemat", "total": 20, "groups": 4, "mode": "share"}, {"k": "equalgroups", "total": 20, "groups": 4}],
+        [{"k": "barmodel", "mode": "share", "total": 8, "groups": 4, "each": 2}, {"k": "sharemat", "total": 8, "groups": 4, "mode": "share"}, {"k": "equalgroups", "total": 8, "groups": 4}],
+    ],
+    "youdo": [
+        [{"k": "barmodel", "mode": "share", "total": 4, "groups": 4, "each": 1}, {"k": "sharemat", "total": 4, "groups": 4, "mode": "share"}, {"k": "equalgroups", "total": 4, "groups": 4}],
+        [{"k": "barmodel", "mode": "share", "total": 8, "groups": 4, "each": 2}, {"k": "sharemat", "total": 8, "groups": 4, "mode": "share"}, {"k": "equalgroups", "total": 8, "groups": 4}],
+        [{"k": "array", "rows": 4, "cols": 3}, {"k": "barmodel", "mode": "share", "total": 12, "groups": 4, "each": 3}, {"k": "sharemat", "total": 12, "groups": 4, "mode": "share"}],
+        [{"k": "barmodel", "mode": "share", "total": 24, "groups": 4, "each": 6}, {"k": "sharemat", "total": 24, "groups": 4, "mode": "share"}, {"k": "equalgroups", "total": 24, "groups": 4}],
+        [{"k": "barmodel", "mode": "share", "total": 8, "groups": 4, "each": 2}, {"k": "sharemat", "total": 8, "groups": 4, "mode": "share"}, {"k": "equalgroups", "total": 8, "groups": 4}],
+        [{"k": "barmodel", "mode": "share", "total": 12, "groups": 4, "each": 3}, {"k": "sharemat", "total": 12, "groups": 4, "mode": "share"}, {"k": "equalgroups", "groups": 4, "each": 3, "total": 12}],
+        [{"k": "barmodel", "mode": "share", "total": 40, "groups": 4, "each": 10}, {"k": "sharemat", "total": 40, "groups": 4, "mode": "share"}, {"k": "equalgroups", "groups": 4, "each": 10, "total": 40}],
+        [{"k": "barmodel", "mode": "share", "total": 16, "groups": 4, "each": 4}, {"k": "sharemat", "total": 16, "groups": 4, "mode": "share"}, {"k": "equalgroups", "total": 16, "groups": 4}],
+    ],
+    "exit": [
+        [{"k": "barmodel", "mode": "share", "total": 8, "groups": 4, "each": 2}, {"k": "sharemat", "total": 8, "groups": 4, "mode": "share"}, {"k": "equalgroups", "groups": 4, "each": 2, "total": 8}],
+        [{"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": 5}, {"k": "sharemat", "total": 20, "groups": 4, "mode": "share"}, {"k": "equalgroups", "groups": 4, "each": 5, "total": 20}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 8, "frames": 2, "count2": 6}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[8, 10, "+2"], [10, 14, "+4"]]}),
+        ({"k": "sharemat", "total": 10, "groups": 2, "mode": "share"}, {"k": "fractionbar", "den": 2, "shaded": 1}),
+        ({"k": "base10", "a": 45, "b": 10, "op": "+", "cols": ["T", "O"], "answer": 55}, {"k": "hundred", "shade": [45, 55]}),
+        ({"k": "tenframe", "count": 10, "frames": 2, "count2": 10}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[20, 13, "−7"]]}),
+    ],
+    "prereq": [
+        ({"k": "sharemat", "total": 8, "groups": 4, "mode": "share"}, {"k": "counters", "n": 8, "rows": 5}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4, "shade": 3}, {"k": "fractionbar", "den": 4, "shaded": 3}),
+        ({"k": "counters", "n": 12, "rows": 3}, {"k": "counters", "n": 12}),
+    ],
+    "ido": [
+        ({"k": "sharemat", "total": 8, "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 8, "groups": 4, "each": 2}),
+        ({"k": "sharemat", "total": 12, "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 12, "groups": 4, "each": 3}),
+    ],
+    "wedo": [
+        ({"k": "array", "rows": 4, "cols": 4, "showTotal": True}, {"k": "array", "rows": 4, "cols": 4}),
+        ({"k": "sharemat", "total": 12, "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 12, "groups": 4, "each": 3}),
+        ({"k": "sharemat", "total": 20, "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": 5}),
+        ({"k": "sharemat", "total": 8, "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 8, "groups": 4, "each": 2}),
+    ],
+    "youdo": [
+        ({"k": "sharemat", "total": 4, "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 4, "groups": 4, "each": 1}),
+        ({"k": "sharemat", "total": 8, "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 8, "groups": 4, "each": 2}),
+        ({"k": "array", "rows": 4, "cols": 3, "showTotal": True}, {"k": "array", "rows": 4, "cols": 3}),
+        ({"k": "sharemat", "total": 24, "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 24, "groups": 4, "each": 6}),
+        ({"k": "sharemat", "total": 8, "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 8, "groups": 4, "each": 2}),
+        ({"k": "sharemat", "total": 12, "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 12, "groups": 4, "each": 3}),
+        ({"k": "sharemat", "total": 40, "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 40, "groups": 4, "each": 10}),
+        ({"k": "sharemat", "total": 16, "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 16, "groups": 4, "each": 4}),
+    ],
+    "exit": [
+        ({"k": "sharemat", "total": 8, "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 8, "groups": 4, "each": 2}),
+        ({"k": "sharemat", "total": 20, "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": 5}),
+    ],
+})

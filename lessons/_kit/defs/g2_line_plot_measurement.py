@@ -276,3 +276,84 @@ warm(L, [
       S(["Build 63 and 29. Put the ones together: 12. Swap 10 for 1 rod.", "Count: 9 tens and 2 ones."], ["Draw sticks and dots. Circle 10 dots: 1 new ten. 92."],
         "“10 ones make 1 ten.”", [BUN(92), COL("+", 63, 29)])),
 ])
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The line plot first, then the ruler (the measurements), then the scale as a number line.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "coins", "coins": [25, 10, 5]}, {"k": "numberline", "from": 0, "to": 40, "step": 5, "labels": "all", "marks": [25, 35, 40]}, {"k": "pvchart", "digits": 25}],
+        [{"k": "bundles", "tens": 5, "ones": 6}, {"k": "hundred", "shade": [56, 66]}, {"k": "base10", "a": 56, "op": "show"}],
+        [{"k": "equalgroups", "groups": 2, "each": 9, "total": "?", "answer": 18}, {"k": "array", "rows": 2, "cols": 9, "showTotal": True}, {"k": "numberline", "from": 0, "to": 18, "step": 9, "labels": "all", "jumps": [[0, 9, "+9"], [9, 18, "+9"]]}],
+        [{"k": "column", "op": "+", "a": 63, "b": 29}, {"k": "bundles", "tens": 9, "ones": 2}, {"k": "base10", "a": 63, "b": 29, "op": "+"}],
+    ],
+    "prereq": [
+        [{"k": "ruler", "unit": "in", "length": 8, "start": 0, "end": 6, "object": "pencil"}, {"k": "numberline", "from": 0, "to": 6, "step": 1, "labels": "all", "jumps": [[0, 6, "6 in"]]}, {"k": "datatable", "cols": ["Length (in)"], "rows": ["pencil", "crayon"], "data": [[6], [3]], "corner": "Object"}],
+        [{"k": "numberline", "from": 2, "to": 7, "step": 1, "labels": "all", "marks": [5]}, {"k": "hundred", "shade": [5]}],
+        [{"k": "lineplot", "from": 3, "to": 7, "den": 1, "data": [4, 6, 4, 5, 4]}, {"k": "tally", "cats": ["4", "5", "6"], "counts": [3, 1, 1]}],
+    ],
+    "ido": [
+        [{"k": "lineplot", "from": 3, "to": 8, "den": 1, "data": [4, 5, 5, 6, 6, 6, 7]}, {"k": "numberline", "from": 3, "to": 8, "step": 1, "labels": "all", "marks": [6]}],
+        [{"k": "lineplot", "from": 2, "to": 6, "den": 1, "data": [3, 4, 4, 5, 4]}, {"k": "numberline", "from": 2, "to": 6, "step": 1, "labels": "all", "marks": [3, 4, 5]}],
+        [{"k": "lineplot", "from": 5, "to": 10, "den": 1, "data": [6, 7, 7, 8, 8, 8, 8, 9]}, {"k": "numberline", "from": 5, "to": 10, "step": 1, "labels": "all", "marks": [8]}],
+    ],
+    "wedo": [
+        [{"k": "lineplot", "from": 4, "to": 8, "den": 1, "data": [5, 6, 6, 7, 6]}, {"k": "numberline", "from": 4, "to": 8, "step": 1, "labels": "all", "marks": [5, 6, 7]}],
+        [{"k": "lineplot", "from": 2, "to": 7, "den": 1, "data": [3, 4, 4, 4, 5, 5, 6]}, {"k": "numberline", "from": 2, "to": 7, "step": 1, "labels": "all", "marks": [5]}],
+        [{"k": "lineplot", "from": 1, "to": 5, "den": 1, "data": [1, 2, 2, 3, 3, 3, 4]}, {"k": "tally", "cats": ["1", "2", "3", "4"], "counts": [1, 2, 3, 1]}],
+        [{"k": "lineplot", "from": 5, "to": 9, "den": 1, "data": [6, 8, 6]}, {"k": "numberline", "from": 5, "to": 9, "step": 1, "labels": "all", "marks": [6, 8]}],
+    ],
+    "youdo": [
+        [{"k": "lineplot", "from": 3, "to": 7, "den": 1, "data": [4, 4, 5, 5, 5, 6]}, {"k": "numberline", "from": 3, "to": 7, "step": 1, "labels": "all", "marks": [5]}],
+        [{"k": "lineplot", "from": 1, "to": 5, "den": 1, "data": [2, 3, 3, 4]}, {"k": "numberline", "from": 1, "to": 5, "step": 1, "labels": "all", "marks": [2, 3, 4]}],
+        [{"k": "lineplot", "from": 4, "to": 8, "den": 1, "data": [5, 6, 6, 7]}, {"k": "numberline", "from": 4, "to": 8, "step": 1, "labels": "all", "marks": [6]}],
+        [{"k": "lineplot", "from": 5, "to": 9, "den": 1, "data": [6, 8, 7, 8, 8, 6]}, {"k": "numberline", "from": 5, "to": 9, "step": 1, "labels": "all", "marks": [6, 7, 8]}],
+        [{"k": "lineplot", "from": 2, "to": 6, "den": 1, "data": [3, 3, 4, 4, 4, 4, 5]}, {"k": "numberline", "from": 2, "to": 6, "step": 1, "labels": "all", "marks": [4]}],
+        [{"k": "lineplot", "from": 4, "to": 8, "den": 1, "data": [5, 7, 5, 6]}, {"k": "numberline", "from": 4, "to": 8, "step": 1, "labels": "all", "marks": [5, 6, 7]}],
+        [{"k": "lineplot", "from": 4, "to": 8, "den": 1, "data": [5, 6, 7, 7, 7, 8]}, {"k": "tally", "cats": ["5", "6", "7", "8"], "counts": [1, 1, 3, 1]}],
+        [{"k": "lineplot", "from": 3, "to": 8, "den": 1, "data": [4, 5, 5, 6, 7, 7, 8]}, {"k": "tally", "cats": ["4", "5", "6", "7", "8"], "counts": [1, 2, 1, 2, 1]}],
+    ],
+    "exit": [
+        [{"k": "lineplot", "from": 2, "to": 6, "den": 1, "data": [3, 5, 4, 5, 5]}, {"k": "numberline", "from": 2, "to": 6, "step": 1, "labels": "all", "marks": [3, 4, 5]}],
+        [{"k": "lineplot", "from": 5, "to": 9, "den": 1, "data": [6, 7, 7, 8]}, {"k": "numberline", "from": 5, "to": 9, "step": 1, "labels": "all", "marks": [7]}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "coins", "coins": [25, 10, 5]}, {"k": "numberline", "from": 0, "to": 40, "step": 5, "labels": "all", "marks": [25, 35, 40]}),
+        ([{"k": "base10", "a": 56, "op": "show"}, {"k": "bundles", "tens": 5, "ones": 6}], {"k": "numberline", "from": 50, "to": 70, "step": 1, "labels": [56, 66], "jumps": [[56, 66, "+10"]]}),
+        ({"k": "equalgroups", "groups": 2, "each": 9, "total": "?", "answer": 18}, {"k": "array", "rows": 2, "cols": 9, "showTotal": True}),
+        ([{"k": "base10", "a": 63, "b": 29, "op": "+"}, {"k": "pvchart", "digits": 63}], {"k": "bundles", "tens": 9, "ones": 2}),
+    ],
+    "prereq": [
+        ({"k": "ruler", "unit": "in", "length": 8, "start": 0, "end": 6, "object": "pencil"}, {"k": "datatable", "cols": ["Length (in)"], "rows": ["pencil", "crayon"], "data": [[6], [3]], "corner": "Object"}),
+        ({"k": "numberline", "from": 2, "to": 7, "step": 1, "labels": "all", "marks": [5]}, {"k": "numberline", "from": 2, "to": 7, "step": 1, "labels": "all", "marks": [5]}),
+        ({"k": "lineplot", "from": 3, "to": 7, "den": 1, "data": [4, 6, 4, 5, 4]}, {"k": "lineplot", "from": 3, "to": 7, "den": 1, "data": [4, 6, 4, 5, 4]}),
+    ],
+    "ido": [
+        ({"k": "lineplot", "from": 3, "to": 8, "den": 1, "data": [4, 5, 5, 6, 6, 6, 7]}, {"k": "numberline", "from": 3, "to": 8, "step": 1, "labels": "all", "marks": [6]}),
+        ({"k": "numberline", "from": 2, "to": 6, "step": 1, "labels": "all", "marks": [3, 4, 5]}, {"k": "lineplot", "from": 2, "to": 6, "den": 1, "data": [3, 4, 4, 5, 4]}),
+        ({"k": "numberline", "from": 5, "to": 10, "step": 1, "labels": "all", "marks": [8]}, {"k": "lineplot", "from": 5, "to": 10, "den": 1, "data": [6, 7, 7, 8, 8, 8, 8, 9]}),
+    ],
+    "wedo": [
+        ({"k": "numberline", "from": 4, "to": 8, "step": 1, "labels": "all", "marks": [5, 6, 7]}, {"k": "lineplot", "from": 4, "to": 8, "den": 1, "data": [5, 6, 6, 7, 6]}),
+        ({"k": "lineplot", "from": 2, "to": 7, "den": 1, "data": [3, 4, 4, 4, 5, 5, 6]}, {"k": "numberline", "from": 2, "to": 7, "step": 1, "labels": "all", "marks": [5]}),
+        ({"k": "lineplot", "from": 1, "to": 5, "den": 1, "data": [1, 2, 2, 3, 3, 3, 4]}, {"k": "lineplot", "from": 1, "to": 5, "den": 1, "data": [1, 2, 2, 3, 3, 3, 4]}),
+        ({"k": "numberline", "from": 5, "to": 9, "step": 1, "labels": "all", "marks": [6, 8]}, {"k": "lineplot", "from": 5, "to": 9, "den": 1, "data": [6, 8, 6]}),
+    ],
+    "youdo": [
+        ({"k": "lineplot", "from": 3, "to": 7, "den": 1, "data": [4, 4, 5, 5, 5, 6]}, {"k": "numberline", "from": 3, "to": 7, "step": 1, "labels": "all", "marks": [5]}),
+        ({"k": "numberline", "from": 1, "to": 5, "step": 1, "labels": "all", "marks": [2, 3, 4]}, {"k": "lineplot", "from": 1, "to": 5, "den": 1, "data": [2, 3, 3, 4]}),
+        ({"k": "lineplot", "from": 4, "to": 8, "den": 1, "data": [5, 6, 6, 7]}, {"k": "numberline", "from": 4, "to": 8, "step": 1, "labels": "all", "marks": [6]}),
+        ({"k": "numberline", "from": 5, "to": 9, "step": 1, "labels": "all", "marks": [6, 7, 8]}, {"k": "lineplot", "from": 5, "to": 9, "den": 1, "data": [6, 8, 7, 8, 8, 6]}),
+        ({"k": "numberline", "from": 2, "to": 6, "step": 1, "labels": "all", "marks": [4]}, {"k": "lineplot", "from": 2, "to": 6, "den": 1, "data": [3, 3, 4, 4, 4, 4, 5]}),
+        ({"k": "numberline", "from": 4, "to": 8, "step": 1, "labels": "all", "marks": [5, 6, 7]}, {"k": "lineplot", "from": 4, "to": 8, "den": 1, "data": [5, 7, 5, 6]}),
+        ({"k": "lineplot", "from": 4, "to": 8, "den": 1, "data": [5, 6, 7, 7, 7, 8]}, {"k": "lineplot", "from": 4, "to": 8, "den": 1, "data": [5, 6, 7, 7, 7, 8]}),
+        ({"k": "lineplot", "from": 3, "to": 8, "den": 1, "data": [4, 5, 5, 6, 7, 7, 8]}, {"k": "lineplot", "from": 3, "to": 8, "den": 1, "data": [4, 5, 5, 6, 7, 7, 8]}),
+    ],
+    "exit": [
+        ({"k": "numberline", "from": 2, "to": 6, "step": 1, "labels": "all", "marks": [3, 4, 5]}, {"k": "lineplot", "from": 2, "to": 6, "den": 1, "data": [3, 5, 4, 5, 5]}),
+        ({"k": "lineplot", "from": 5, "to": 9, "den": 1, "data": [6, 7, 7, 8]}, {"k": "numberline", "from": 5, "to": 9, "step": 1, "labels": "all", "marks": [7]}),
+    ],
+})

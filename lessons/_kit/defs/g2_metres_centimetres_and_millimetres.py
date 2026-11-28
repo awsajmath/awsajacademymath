@@ -292,3 +292,84 @@ warm(L, [
       "Writing 12 (5 + 7). Response: “× means groups. Count in 5s 7 times.”", [EQ(7, 5), ARR(7, 5)],
       S(["Make 7 groups of 5 counters.", "Count in 5s: 5, 10 ... 35."], ["Draw 7 rows of 5 dots.", "Write 5, 10 ... 35."], "“7 fives is 35.”", [ARR(7, 5)])),
 ])
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# A double number line of the two units first, then the unit table, then the ruler.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 10, "count2": 6, "frames": 2}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "jumps": [[16, 10, "−6"], [10, 7, "−3"]]}, {"k": "partwhole", "whole": 16, "parts": [9, "?"], "answer": 7}],
+        [{"k": "coins", "coins": [25, 25, 10]}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [25, 50, 60]}, {"k": "pvchart", "digits": 25}],
+        [{"k": "counters", "n": 17, "rows": 2}, {"k": "hundred", "shade": [14, 17, 20]}, {"k": "tenframe", "count": 17, "frames": 2}],
+        [{"k": "equalgroups", "groups": 7, "each": 5, "total": "?", "answer": 35}, {"k": "array", "rows": 7, "cols": 5, "showTotal": True}, {"k": "numberline", "from": 0, "to": 35, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"], [30, 35, "+5"]]}],
+    ],
+    "prereq": [
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "cm"}, "bottom": {"from": 0, "to": 20, "step": 10, "label": "mm"}, "pairs": [[1, 10], [2, 20]]}, {"k": "convert", "pair": "cm-mm", "rows": [1, 2]}, {"k": "ruler", "unit": "cm", "length": 3, "start": 0, "end": 1, "object": "ribbon", "mm": True}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "m"}, "bottom": {"from": 0, "to": 200, "step": 100, "label": "cm"}, "pairs": [[1, 100], [2, 200]]}, {"k": "convert", "pair": "m-cm", "rows": [1, 2]}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [100]}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "m"}, "bottom": {"from": 0, "to": 100, "step": 100, "label": "cm"}, "pairs": [[1, 100]]}, {"k": "convert", "pair": "m-cm", "rows": [1]}],
+    ],
+    "ido": [
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 11, "step": 1, "label": "cm"}, "bottom": {"from": 0, "to": 110, "step": 10, "label": "mm"}, "pairs": [[10, 100]]}, {"k": "convert", "pair": "m-cm", "rows": [1]}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 10, "object": "ribbon", "mm": True}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "m"}, "bottom": {"from": 0, "to": 100, "step": 100, "label": "cm"}, "pairs": [[1, 100]]}, {"k": "convert", "pair": "m-cm", "rows": [1]}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 7, "step": 1, "label": "cm"}, "bottom": {"from": 0, "to": 70, "step": 10, "label": "mm"}, "pairs": [[1, 10], [7, 70]]}, {"k": "convert", "pair": "cm-mm", "rows": [1, 7]}, {"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 7, "object": "ribbon", "mm": True}],
+    ],
+    "wedo": [
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 11, "step": 1, "label": "cm"}, "bottom": {"from": 0, "to": 110, "step": 10, "label": "mm"}, "pairs": [[10, 100]]}, {"k": "convert", "pair": "m-cm", "rows": [1]}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 10, "object": "ribbon", "mm": True}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 11, "step": 1, "label": "cm"}, "bottom": {"from": 0, "to": 110, "step": 10, "label": "mm"}, "pairs": [[10, 100]]}, {"k": "convert", "pair": "m-cm", "rows": [1]}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 10, "object": "ribbon", "mm": True}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "cm"}, "bottom": {"from": 0, "to": 10, "step": 10, "label": "mm"}, "pairs": [[1, 10]]}, {"k": "convert", "pair": "cm-mm", "rows": [1]}, {"k": "ruler", "unit": "cm", "length": 3, "start": 0, "end": 1, "object": "ribbon", "mm": True}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "cm"}, "bottom": {"from": 0, "to": 40, "step": 10, "label": "mm"}, "pairs": [[1, 10], [4, 40]]}, {"k": "convert", "pair": "cm-mm", "rows": [1, 4]}, {"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 4, "object": "ribbon", "mm": True}],
+    ],
+    "youdo": [
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 11, "step": 1, "label": "cm"}, "bottom": {"from": 0, "to": 110, "step": 10, "label": "mm"}, "pairs": [[10, 100]]}, {"k": "convert", "pair": "m-cm", "rows": [1]}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 10, "object": "ribbon", "mm": True}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 11, "step": 1, "label": "cm"}, "bottom": {"from": 0, "to": 110, "step": 10, "label": "mm"}, "pairs": [[10, 100]]}, {"k": "convert", "pair": "m-cm", "rows": [1]}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 10, "object": "ribbon", "mm": True}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "cm"}, "bottom": {"from": 0, "to": 10, "step": 10, "label": "mm"}, "pairs": [[1, 10]]}, {"k": "convert", "pair": "cm-mm", "rows": [1]}, {"k": "ruler", "unit": "cm", "length": 3, "start": 0, "end": 1, "object": "ribbon", "mm": True}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "m"}, "bottom": {"from": 0, "to": 100, "step": 100, "label": "cm"}, "pairs": [[1, 100]]}, {"k": "convert", "pair": "m-cm", "rows": [1]}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [100]}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "m"}, "bottom": {"from": 0, "to": 300, "step": 100, "label": "cm"}, "pairs": [[1, 100], [3, 300]]}, {"k": "convert", "pair": "m-cm", "rows": [1, 3]}, {"k": "numberline", "from": 0, "to": 300, "step": 50, "labels": "all", "marks": [2, 98, 300]}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 6, "step": 1, "label": "cm"}, "bottom": {"from": 0, "to": 60, "step": 10, "label": "mm"}, "pairs": [[1, 10], [6, 60]]}, {"k": "convert", "pair": "cm-mm", "rows": [1, 6]}, {"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 6, "object": "ribbon", "mm": True}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "m"}, "bottom": {"from": 0, "to": 100, "step": 100, "label": "cm"}, "pairs": [[1, 100]]}, {"k": "convert", "pair": "m-cm", "rows": [1]}, {"k": "numberline", "from": 0, "to": 150, "step": 10, "labels": "all", "marks": [100, 131]}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "m"}, "bottom": {"from": 0, "to": 200, "step": 100, "label": "cm"}, "pairs": [[1, 100], [2, 200]]}, {"k": "convert", "pair": "m-cm", "rows": [1, 2]}],
+    ],
+    "exit": [
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "m"}, "bottom": {"from": 0, "to": 100, "step": 100, "label": "cm"}, "pairs": [[1, 100]]}, {"k": "convert", "pair": "m-cm", "rows": [1]}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [50, 100]}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 8, "step": 1, "label": "cm"}, "bottom": {"from": 0, "to": 80, "step": 10, "label": "mm"}, "pairs": [[1, 10], [8, 80]]}, {"k": "convert", "pair": "cm-mm", "rows": [1, 8]}, {"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 9.4, "object": "ribbon", "mm": True}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 10, "count2": 6, "frames": 2}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "jumps": [[16, 10, "−6"], [10, 7, "−3"]]}),
+        ({"k": "coins", "coins": [25, 25, 10]}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [25, 50, 60]}),
+        ({"k": "counters", "n": 17, "rows": 2}, {"k": "hundred", "shade": [14, 17, 20]}),
+        ({"k": "equalgroups", "groups": 7, "each": 5, "total": "?", "answer": 35}, {"k": "array", "rows": 7, "cols": 5, "showTotal": True}),
+    ],
+    "prereq": [
+        ({"k": "ruler", "unit": "cm", "length": 3, "start": 0, "end": 1, "object": "ribbon", "mm": True}, {"k": "convert", "pair": "cm-mm", "rows": [1, 2]}),
+        ({"k": "convert", "pair": "m-cm", "rows": [1, 2]}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [100]}),
+        ({"k": "convert", "pair": "m-cm", "rows": [1]}, [{"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "m"}, "bottom": {"from": 0, "to": 100, "step": 100, "label": "cm"}, "pairs": [[1, 100]]}, {"k": "convert", "pair": "m-cm", "rows": [1]}]),
+    ],
+    "ido": [
+        ({"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 10, "object": "ribbon", "mm": True}, {"k": "convert", "pair": "m-cm", "rows": [1]}),
+        ({"k": "convert", "pair": "m-cm", "rows": [1]}, [{"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "m"}, "bottom": {"from": 0, "to": 100, "step": 100, "label": "cm"}, "pairs": [[1, 100]]}, {"k": "convert", "pair": "m-cm", "rows": [1]}]),
+        ({"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 7, "object": "ribbon", "mm": True}, {"k": "convert", "pair": "cm-mm", "rows": [1, 7]}),
+    ],
+    "wedo": [
+        ({"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 10, "object": "ribbon", "mm": True}, {"k": "convert", "pair": "m-cm", "rows": [1]}),
+        ({"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 10, "object": "ribbon", "mm": True}, {"k": "convert", "pair": "m-cm", "rows": [1]}),
+        ({"k": "ruler", "unit": "cm", "length": 3, "start": 0, "end": 1, "object": "ribbon", "mm": True}, {"k": "convert", "pair": "cm-mm", "rows": [1]}),
+        ({"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 4, "object": "ribbon", "mm": True}, {"k": "convert", "pair": "cm-mm", "rows": [1, 4]}),
+    ],
+    "youdo": [
+        ({"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 10, "object": "ribbon", "mm": True}, {"k": "convert", "pair": "m-cm", "rows": [1]}),
+        ({"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 10, "object": "ribbon", "mm": True}, {"k": "convert", "pair": "m-cm", "rows": [1]}),
+        ({"k": "ruler", "unit": "cm", "length": 3, "start": 0, "end": 1, "object": "ribbon", "mm": True}, {"k": "convert", "pair": "cm-mm", "rows": [1]}),
+        ({"k": "convert", "pair": "m-cm", "rows": [1]}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [100]}),
+        ({"k": "convert", "pair": "m-cm", "rows": [1, 3]}, {"k": "numberline", "from": 0, "to": 300, "step": 50, "labels": "all", "marks": [2, 98, 300]}),
+        ({"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 6, "object": "ribbon", "mm": True}, {"k": "convert", "pair": "cm-mm", "rows": [1, 6]}),
+        ({"k": "convert", "pair": "m-cm", "rows": [1]}, {"k": "numberline", "from": 0, "to": 150, "step": 10, "labels": "all", "marks": [100, 131]}),
+        ({"k": "convert", "pair": "m-cm", "rows": [1, 2]}, [{"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "m"}, "bottom": {"from": 0, "to": 200, "step": 100, "label": "cm"}, "pairs": [[1, 100], [2, 200]]}, {"k": "convert", "pair": "m-cm", "rows": [1, 2]}]),
+    ],
+    "exit": [
+        ({"k": "convert", "pair": "m-cm", "rows": [1]}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [50, 100]}),
+        ({"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 9.4, "object": "ribbon", "mm": True}, {"k": "convert", "pair": "cm-mm", "rows": [1, 8]}),
+    ],
+})
