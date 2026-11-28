@@ -56,6 +56,20 @@ US_TITLES = {
 }
 for _g, _ts in US_TITLES.items():
     for _t in _ts: RETITLE.setdefault((_g, _t), _t.replace('Recognise', 'Recognize'))
+# US spelling of metric units (curriculum lead, 28 Nov: US spelling everywhere): metre, centimetre, millimetre, kilometre,
+# litre, millilitre (and plurals) -> meter, centimeter, millimeter, kilometer, liter, milliliter in every site title, of
+# any grade or lesson: calendar steps, support pills, Units tab and support lists, CCSS map, Enrichment list (title and
+# reason), READY titles, end-of-block paper notes. A spelling change only: norm() (and the site JS) read meter = metre and
+# liter = litre, so every link still matches; the lessons keep their old slugs. White Rose resource names (RESOURCES) and
+# White Rose step references are not titles and keep their spelling. Applied by retitle() (so --rebuild too) and --us-titles.
+US_METRIC = re.compile(r'\b(centi|milli|kilo|Centi|Milli|Kilo|)(metre|litre|Metre|Litre)(s?)\b')
+
+
+def us_metric(t):
+    """'Equivalent lengths (kilometres and metres)' -> 'Equivalent lengths (kilometers and meters)'."""
+    return US_METRIC.sub(lambda m: m.group(1) + m.group(2)[:-2] + 'er' + m.group(3), t) if t else t
+
+
 GRADE_ID = {'PK4': 'PK', 'Kindergarten': 'K', 'Grade 1': 'G1', 'Grade 2': 'G2', 'Grade 3': 'G3', 'Grade 4': 'G4', 'Grade 5': 'G5'}
 
 
@@ -120,7 +134,7 @@ RENAME = {
     ('G3', 1): 'Place value (skip the numbers to 10,000, round to 1,000 and Roman numeral questions)',
     ('G3', 2): 'Addition and subtraction (skip the 4-digit questions: Grade 4)',
     ('G3', 5): 'Multiplication and division B (skip the 2- and 3-digit by 1-digit and remainder questions: Grade 4)',
-    ('G3', 6): 'Length and perimeter (skip the kilometre questions: Grade 4)',
+    ('G3', 6): 'Length and perimeter (skip the kilometer questions: Grade 4)',
     ('G3', 7): 'Fractions (skip the mixed number and add/subtract fractions questions: Grade 4)',
     ('G3', 12): 'Shape (skip the angle and symmetry questions: Grade 4)',
     ('G3', 13): 'Statistics (skip the line graph questions)',
@@ -317,7 +331,7 @@ def patch_assess(D):
 
 
 def retitle(P=None, C=None, table=None):
-    """RETITLE (or table) on pacing data P (site PACING or pacing.json) and / or CURRICULUM C. Returns the log."""
+    """RETITLE (or table) and US_METRIC on pacing data P (site PACING or pacing.json) and / or CURRICULUM C. Returns the log."""
     R = {(g, norm(o)): n for (g, o), n in (RETITLE if table is None else table).items()}
     log = []
     for g in (P or {}).get('grades', {}):
@@ -325,37 +339,53 @@ def retitle(P=None, C=None, table=None):
             for tr in TRACKS:
                 T = w['t'].get(tr) or {}
                 for s in T.get('st', []):
-                    n = R.get((s.get('g') or g, norm(s.get('n'))))
+                    n = us_metric(R.get((s.get('g') or g, norm(s.get('n')))) or s.get('n'))
                     if n and s['n'] != n: log.append(f'{g} {w["wk"]} {tr}: "{s["n"]}" -> "{n}"'); s['n'] = n
                 for pl in T.get('pl') or []:
-                    n = R.get((tag_grade(pl.get('tag')) or g, norm(pl.get('name'))))
+                    n = us_metric(R.get((tag_grade(pl.get('tag')) or g, norm(pl.get('name')))) or pl.get('name'))
                     if n and pl['name'] != n: log.append(f'{g} {w["wk"]} {tr} pill: "{pl["name"]}" -> "{n}"'); pl['name'] = n
         for u in P['grades'][g].get('units', {}).values():
             for pl in u.get('pills') or []:
-                n = R.get((tag_grade(pl.get('tag')) or g, norm(pl.get('name'))))
+                n = us_metric(R.get((tag_grade(pl.get('tag')) or g, norm(pl.get('name')))) or pl.get('name'))
                 if n and pl['name'] != n: log.append(f'{g} unit pill: "{pl["name"]}" -> "{n}"'); pl['name'] = n
     for g in (C or {}).get('grades', {}):
         for d in C['grades'][g]['domains']:
             for s in [s for u in d['coreUnits'] for s in u['steps']] + list(d.get('enrich') or []):
-                n = R.get((g, norm(s.get('title'))))
+                n = us_metric(R.get((g, norm(s.get('title')))) or s.get('title'))
                 if n and s['title'] != n: log.append(f'Units {g}: "{s["title"]}" -> "{n}"'); s['title'] = n
     return log
 
 
 def us_titles(site):
-    """RETITLE once on the site as it is (calendar steps, support pills, Units tab, the READY list's titles) and on
+    """US_TITLES and US_METRIC once on the site as it is (calendar steps, support pills, Units tab, the READY list's titles;
+    for US_METRIC also the CCSS map, the Enrichment list and the end-of-block paper notes) and on
     handoff/scripts/pacing.json, nothing else; schedule.json rebuilt. Safe to run again."""
     s = open(site, encoding='utf-8').read()
     m = re.search(r'(<script id="__data"[^>]*>)(.*?)(</script>)', s, re.S)
     D = json.loads(gzip.decompress(base64.b64decode(m.group(2).strip())))
     T = {(g, t): t.replace('Recognise', 'Recognize') for g, ts in US_TITLES.items() for t in ts}   # these only
     log = retitle(D['PACING'], D['CURRICULUM'], T)
+    for g, ds in (D.get('CCSSMAP') or {}).get('grades', {}).items():       # CCSS map: lesson titles per standard
+        for d in ds.get('domains', []):
+            for r in d.get('rows', []):
+                for l in r.get('ls') or []:
+                    n = us_metric(l.get('t'))
+                    if n != l.get('t'): log.append(f'CCSS map {g}: "{l["t"]}" -> "{n}"'); l['t'] = n
+    for g, es in (D.get('ENRICH') or {}).items():                       # Enrichment list: title and reason
+        for e in es:
+            for k in ('t', 'why'):
+                n = us_metric(e.get(k))
+                if n != e.get(k): log.append(f'ENRICH {g} {k}: "{e[k]}" -> "{n}"'); e[k] = n
+    for g, rs in (D.get('ASSESS') or {}).items():                       # end-of-block paper notes
+        for r in rs:
+            n = us_metric(r.get('n'))
+            if n != r.get('n'): log.append(f'ASSESS {g}: "{r["n"]}" -> "{n}"'); r['n'] = n
     blob = base64.b64encode(gzip.compress(json.dumps(D, ensure_ascii=False, separators=(',', ':')).encode('utf-8'), 9, mtime=0)).decode()
     s = s[:m.start(2)] + blob + s[m.end(2):]
     R = {(g, norm(o)): n for (g, o), n in T.items()}
     def ready(mm):                                   # CUSTOM_LESSONS: "G1|recognise a third": {... "title": "Recognise a third" ...}
-        n = R.get((mm.group(2), norm(mm.group(3))))
-        if not n or n == mm.group(3): return mm.group(0)
+        n = us_metric(R.get((mm.group(2), norm(mm.group(3)))) or mm.group(3))
+        if n == mm.group(3): return mm.group(0)
         log.append(f'READY {mm.group(2)}: "{mm.group(3)}" -> "{n}"')
         return mm.group(1) + n + mm.group(4)
     s = re.sub(r'("(PK|K|G\d)\|[^"]*": \{"path": "[^"]*", "sheet": "[^"]*", "title": ")([^"]*)(")', ready, s)

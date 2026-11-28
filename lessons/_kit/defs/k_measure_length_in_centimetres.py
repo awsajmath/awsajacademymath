@@ -1,4 +1,4 @@
-"""Kindergarten · Measure length in centimetres (the site's title; US spelling "centimeters" everywhere else).
+"""Kindergarten · Measure length in centimeters (US spelling everywhere; the WRM step is "Measure length in centimetres").
 Sources: WRM Y1 Spring Block 4 (Length and height) Step 3 teaching slides, worksheet, TA pre-teach, TA worksheet,
 answers, true or false, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: plain objects lying on
 a 0 to 15 cm ruler with dashed lines from their ends, a cube tower beside an upright ruler, Tiny's line that does
@@ -52,7 +52,8 @@ L = dict(
     id="K_Measure_length_in_centimetres", warm_h=30, check_h=46,
     tools=["ruler", "cube", "numberline", "counters"],
     grade="Kindergarten",
-    title="Measure length in centimetres",
+    title="Measure length in centimeters",
+    slug="k-measure-length-in-centimetres",  # old title "Measure length in centimetres" (UK spelling): the slug keeps the live URL
     ican="I can measure length in centimeters with a ruler.",
     ccss="K.MD.A.1, 2.MD.A.1",
     wrm="WRM Year 1 · Spring Block 4 · Step 3",
@@ -316,7 +317,7 @@ L["warm4_guides"] = [
 ]
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
-L["enrichment"] = "Beyond the Kindergarten CCSS: Measuring with a ruler in centimetres is Grade 2 (2.MD.A.1); Kindergarten describes and directly compares lengths (K.MD.A.1-2)."
+L["enrichment"] = "Beyond the Kindergarten CCSS: Measuring with a ruler in centimeters is Grade 2 (2.MD.A.1); Kindergarten describes and directly compares lengths (K.MD.A.1-2)."
 
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
 # The cm ruler (the lesson's tool) first; then 1 cm cubes laid along the object (each cm is one unit, no gaps); then the
