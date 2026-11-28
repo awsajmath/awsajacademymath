@@ -116,6 +116,7 @@ def gate(uid, tr, its, by, tw, k, bank, units):
         if not l.published: add('FAIL', w, 'alignment', f'{L["id"]} is not published')
         if l.week > tw[tr]: add('FAIL', w, 'alignment', f'{L["id"]} is taught in W{l.week:02d}, after the test (W{tw[tr]:02d})')
         lb = {RT.base_code(c) for c in l.codes}
+        lb |= {RT.base_code(m.group(1)) for c in l.codes for m in [re.match(r'^([KG1-5]\.[A-Z]+\.[A-Z]\.\d+) \(readiness', c)] if m}   # 'K.CC.B.4 (readiness)': the lesson's own code
         for c in RT.codes_of(U, it, units):
             if RT.base_code(c) not in lb and c not in l.codes:
                 add('FAIL', w, 'alignment', f'{c} is not one of the lesson\'s codes ({", ".join(l.codes) or "none"})')
