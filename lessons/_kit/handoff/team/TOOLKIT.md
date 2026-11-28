@@ -169,3 +169,23 @@ These are the three model tools from `../fable/TOOL_SPECS.md` (sections 3.1 to 3
 `countmat` (583 uses):
 - Shapes: `{n, kind, layout}`, plus `target` (count out onto a plate) and `done_side`.
 - n runs from 0 to 27, and the lessons use 42 different picture words. An unknown word is drawn as a counter.
+
+**Gaps**
+- The written column beside base10 is the tool's own compact version, not the `column` tool driven step by step.
+- Not built yet: the `rod`, `cube`, `flat` and `fractionbar` aliases that would open the new tools, and countmat's "which number" mode.
+- At 1366 with the guide open, the counting-mat pictures are about 56–60 px wide. The spec asks for at least 80 px; they reach about 90 px at 1920.
+
+**Test results (28 Nov 2026), run after merging `drafts-w09`**
+
+| Suite | Passed | Failed |
+|---|---|---|
+| `tools_planned1_test.js` (A: 12 real lessons per tool at 1920/1366/1160; K: 40 setups; B: every gesture; C: beta off, tips, mount) | 1,262 | 0 |
+| `besttools_test.js` | 266 | 0 |
+| `tools_w0` (part A) | 434 | 0 |
+| `tools_w1a` (part A) | 524 | 0 |
+| `tools_w1b` (part A) | 538 | 0 |
+| `tools_w2` (part A) | 681 | 0 |
+| `pl1_player_test.js` | all pass | 0 |
+| `aplus_test.js --quick` | 4,598 | 0 |
+
+Screenshots are in `qa/planned1/`.
