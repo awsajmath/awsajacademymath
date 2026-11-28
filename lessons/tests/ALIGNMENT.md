@@ -8,7 +8,7 @@ Built by `lessons/_kit/render_unit_test.py` (Tim, 28 Nov: one lesson-focused tes
 |---|---|---|---|---|---|
 | PK | 17 | 102 | 574 | 28 (4%) | 0 |
 | K | 11 | 66 | 406 | 182 (44%) | 0 |
-| G1 | 9 | 54 | 346 | 160 (46%) | 0 |
+| G1 | 9 | 54 | 346 | 156 (45%) | 0 |
 | G2 | 10 | 60 | 398 | 220 (55%) | 0 |
 | G3 | 11 | 62 | 394 | 154 (39%) | 0 |
 | G4 | 13 | 74 | 496 | 234 (47%) | 0 |
@@ -1743,14 +1743,14 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
 | Standard pacing | 3 | 3 | 6 / 6 | 4 of 12 | W23 | 0 FAIL, 8 WARN |
-| Priority pacing | 1 | 1 | 3 / 3 | 6 of 6 | W23 | 0 FAIL, 0 WARN |
-| Essential pacing | 1 | 1 | 3 / 3 | 6 of 6 | W23 | 0 FAIL, 0 WARN |
+| Priority pacing | 1 | 1 | 3 / 3 | 4 of 6 | W23 | 0 FAIL, 2 WARN |
+| Essential pacing | 1 | 1 | 3 / 3 | 4 of 6 | W23 | 0 FAIL, 2 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| O'clock and half past | `G1_Oclock_and_half_past` | W22 | 1.MD.B.3 | 1 (1.MD.B.3; Exit ticket 2; numbers changed); 2 (1.MD.B.3; Exit ticket 1; numbers changed) | 1 (Exit ticket 2); 2 (Exit ticket 1) |
+| O'clock and half past | `G1_Oclock_and_half_past` | W22 | 1.MD.B.3 | 1 (1.MD.B.3; Exit ticket 2; numbers changed); 2 (1.MD.B.3; You Do 6; numbers changed) | 1 (Exit ticket 2); 2 (You Do 6) |
 | Hours in a day | `G1_Hours_in_a_day` | W22 | 1.MD.B.3 (readiness), 2.MD.C.7 (readiness), 1.MD.B.3 | 3 (1.MD.B.3; Exit ticket 1; as in the lesson, no number to change); 4 (1.MD.B.3; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 5); 4 (You Do 1) |
 | Minutes in an hour | `G1_Minutes_in_an_hour` | W23 | 1.MD.B.3 (readiness), 2.MD.C.7 (readiness), 1.MD.B.3, 4.MD.A.1 | 5 (1.MD.B.3; Exit ticket 2; as in the lesson, no number to change); 6 (1.MD.B.3; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 4); 6 (You Do 5) |
 
@@ -1758,13 +1758,13 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| O'clock and half past | `G1_Oclock_and_half_past` | W23 | 1.MD.B.3 | 1 (1.MD.B.3; Exit ticket 2; numbers changed); 2 (1.MD.B.3; Exit ticket 1; numbers changed); 3 (1.MD.B.3; You Do 6; numbers changed) | 1 (Exit ticket 2); 2 (Exit ticket 1); 3 (You Do 6) |
+| O'clock and half past | `G1_Oclock_and_half_past` | W23 | 1.MD.B.3 | 1 (1.MD.B.3; Exit ticket 2; numbers changed); 2 (1.MD.B.3; You Do 6; numbers changed); 3 (1.MD.B.3; Exit ticket 1; as in the lesson, no number to change) | 1 (Exit ticket 2); 2 (You Do 6); 3 (You Do 1) |
 
 ### Essential pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| O'clock and half past | `G1_Oclock_and_half_past` | W23 | 1.MD.B.3 | 1 (1.MD.B.3; Exit ticket 2; numbers changed); 2 (1.MD.B.3; Exit ticket 1; numbers changed); 3 (1.MD.B.3; You Do 6; numbers changed) | 1 (Exit ticket 2); 2 (Exit ticket 1); 3 (You Do 6) |
+| O'clock and half past | `G1_Oclock_and_half_past` | W23 | 1.MD.B.3 | 1 (1.MD.B.3; Exit ticket 2; numbers changed); 2 (1.MD.B.3; You Do 6; numbers changed); 3 (1.MD.B.3; Exit ticket 1; as in the lesson, no number to change) | 1 (Exit ticket 2); 2 (You Do 6); 3 (You Do 1) |
 
 ## G1.MD.5 Statistics
 

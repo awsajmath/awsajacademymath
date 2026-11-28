@@ -262,7 +262,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-sharing-grouping-doubles | priority-post 2 | Circle the plates that are fair. | Circle the plates that are fair. Which one? Type top or bottom. | top |
 | pk-sharing-grouping-doubles | essential-post 3 | 1. Circle groups of 3. 2. Color the one left over. | 1. Circle groups of 3. 2. Color the one left over. Which one? Type left, middle or right. | left |
 
-## Paper only: the teacher marks the paper copy and enters right / wrong (336)
+## Paper only: the teacher marks the paper copy and enters right / wrong (332)
 
 | Test | Item | Paper | Answer |
 |---|---|---|---|
@@ -289,12 +289,8 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g1-statistics | essential-pre 2 | Draw tally marks for 14. | 2 gates and 4 marks |
 | g1-statistics | essential-pre 3 | Complete the pictogram. Use the numbers. | blue 6, red 5 circles |
 | g1-statistics | essential-post 3 | Complete the pictogram. Use the numbers. | blue 3, red 2 circles |
-| g1-time | standard-pre 2 | Draw the hands. Show 5:30. | minute hand to 5; hour hand halfway between 5 and 7 |
-| g1-time | standard-post 2 | Draw the hands. Show 4:30. | minute hand to 4; hour hand halfway between 4 and 7 |
-| g1-time | priority-pre 2 | Draw the hands. Show 5:30. | minute hand to 5; hour hand halfway between 5 and 7 |
-| g1-time | priority-post 2 | Draw the hands. Show 4:30. | minute hand to 4; hour hand halfway between 4 and 7 |
-| g1-time | essential-pre 2 | Draw the hands. Show 5:30. | minute hand to 5; hour hand halfway between 5 and 7 |
-| g1-time | essential-post 2 | Draw the hands. Show 4:30. | minute hand to 4; hour hand halfway between 4 and 7 |
+| g1-time | priority-pre 3 | Draw the hands. Show 6:30. | minute hand to 6; hour hand halfway between 6 and 7 |
+| g1-time | essential-pre 3 | Draw the hands. Show 6:30. | minute hand to 6; hour hand halfway between 6 and 7 |
 | k-length-and-height | standard-pre 3 | Circle all the words for the butterfly. | light, small, short |
 | k-length-and-height | priority-pre 3 | Circle all the words for the butterfly. | light, small, short |
 | k-length-and-height | essential-pre 3 | Circle all the words for the butterfly. | light, small, short |

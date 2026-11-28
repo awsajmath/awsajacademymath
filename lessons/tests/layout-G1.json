@@ -252,15 +252,15 @@
   "findings": []
  },
  "G1.MD.4 standard-pre": {
-  "pages": 2,
+  "pages": 3,
   "fail": 0,
-  "warn": 1,
+  "warn": 3,
   "findings": []
  },
  "G1.MD.4 standard-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 3,
+  "warn": 4,
   "findings": []
  },
  "G1.MD.4 priority-pre": {
@@ -272,7 +272,7 @@
  "G1.MD.4 priority-post": {
   "pages": 2,
   "fail": 0,
-  "warn": 0,
+  "warn": 3,
   "findings": []
  },
  "G1.MD.4 essential-pre": {
@@ -284,7 +284,7 @@
  "G1.MD.4 essential-post": {
   "pages": 2,
   "fail": 0,
-  "warn": 0,
+  "warn": 3,
   "findings": []
  },
  "G1.MD.5 standard-pre": {
