@@ -316,7 +316,7 @@
         `<button type="button" data-k="${esc(it.k)}" class="${on ? 'on' : 'q'}" aria-label="${esc(it.label)}${on ? ': ' + esc(it.val) + (ed ? ', tap to change' : '') : ', hidden, tap to show'}">${on ? (it.html || esc(it.val)) : '?'}</button></label>`;
     }).join('') + '</div><div class="wy-right">' + (def.extras ? def.extras(ctx) : '') +
       `<button type="button" class="wy-tb" data-t="undo" title="Undo" aria-label="Undo"${ctx.hist.length ? '' : ' disabled'}>${icon('undo')}<span>Undo</span></button>` +
-      `<button type="button" class="wy-tb" data-t="reset" title="Start again: back to the problem's own numbers" aria-label="Start again">${icon('reset')}<span>Start again</span></button>` +
+      `<button type="button" class="wy-tb" data-t="reset" title="Start again: back to how it opened" aria-label="Start again">${icon('reset')}<span>Start again</span></button>` +
       `<button type="button" class="wy-eye" data-t="eye" aria-pressed="${all}" title="${all ? 'Hide answer' : 'Show answer'}">${icon(all ? 'eyeoff' : 'eye')}<span>${all ? 'Hide answer' : 'Show answer'}</span></button></div>`;
     v.note.innerHTML = def.note ? def.note(ctx) || '' : '';
   }
@@ -699,6 +699,11 @@
      one (its best tools, its support card's tools, its old .gtools row); the 100 square in a lesson about multiples of N
      shades the multiples of N. Otherwise nothing (the tool's own defaults). (tool_read, item 8) */
   const PIECES = ['pv100', 'pv10', 'pv1'];
+  // Settings > Tools > "When a tool opens" (Tim, 28 Nov): blank (the default) or with this problem's numbers.
+  // Automated test browsers keep the problem's numbers, as before.
+  const LOADP = 'awsajTK:loadProblem';
+  function loadProblem() { try { const v = localStorage.getItem(LOADP); return v == null ? !!navigator.webdriver : v === 'true'; } catch (e) { return !!navigator.webdriver; } }
+  function setLoadProblem(on) { try { localStorage.setItem(LOADP, on ? 'true' : 'false'); } catch (e) { /* private mode */ } }
   function setupFor(key) {
     const def = DEFS[key]; if (!def) return null;
     const keys = [key].concat(key === def.key ? (def.aliases || []).filter(a => !PIECES.includes(a)) : []);
@@ -728,7 +733,8 @@
     const AP = window.AwsajPlayer, def = DEFS[key]; if (!AP || !AP.panel || !def) return null;
     let cfg = norm(cfgRaw), has = Object.keys(cfg).length > 0;
     const id = def.winId || ('p-' + def.key), old = document.getElementById(id);
-    if (!old && !Object.keys(cfg).some(x => x !== 'k')) { const su = setupFor(key); if (su) { cfg = norm(su); has = true; } }
+    if (!old && loadProblem() && !Object.keys(cfg).some(x => x !== 'k')) { const su = setupFor(key); if (su) { cfg = norm(su); has = true; } }
+    if (!loadProblem() && Object.keys(cfg).some(x => x !== 'k')) cfg = { k: cfg.k || key };   // blank: the tool's own start
     let keep = null;
     if (old) {
       if (!has) { closeWin(old, false); return null; }
@@ -795,7 +801,7 @@
     define: AwsajTool.define, defs: DEFS, open: openWin, mount, wants, beta, setBeta: on => LS.set(K_BETA, on ? 1 : 0),
     live: () => [...LIVE], closePops, popup, resetCoach, theme, place: k => (DEFS[k] || {}).place || null,
     // for tool defs
-    setupFor,
+    setupFor, loadProblem, setLoadProblem,
     util: { esc, clamp, fmt, num, int, parseNum, norm, grade, fracHTML, fracText, T, icon, NS, COLORS, P2S, R2S, elC, elR, ellipse, HELPBTN, svgPt, hitAt, pt, rectAt, size: ctxSize, LS },
   };
 })();
