@@ -42,7 +42,7 @@
     extras(ctx) {
       const s = ctx.s;
       return `<span class="wy-set">Each bar in <button type="button" data-f="d" title="Parts in each bar" aria-label="Parts in each bar: ${s.d}">${s.d}</button> parts · bars <button type="button" data-f="b" title="How many bars" aria-label="How many bars: ${s.nb}">${s.nb}</button></span>` +
-        `<button type="button" class="wy-tb" data-lab="1" aria-pressed="${s.lab}" title="Write the fraction on each part">${s.lab ? '½ on' : '½ off'}</button>`;
+        `<button type="button" class="wy-tb" data-lab="1" aria-pressed="${s.lab}" title="Write the fraction on each part"><span>${s.lab ? '½ on' : '½ off'}</span></button>`;
     },
     headClick(ctx, b) { if (b.dataset.lab) ctx.act(() => { ctx.s.lab = !ctx.s.lab; }); },
     setN(s, v) {

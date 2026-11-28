@@ -22,6 +22,7 @@
 (function () {
   'use strict';
   const KEY = 'awsajPlayer:dock';
+  const IC = (n, g) => (window.AwsajTK && window.AwsajTK.icon) ? window.AwsajTK.icon(n) : g;   // the kit's icon set (UI_AUDIT.md)
   const GAP = 8, BAR = 64, MIN_W = 240, MAX_FRAC = 0.34, MAX_W = 560, UP = 1.25, AUTO_W = 1100, ZMAX = 3, PAD = 12;
   const PROB_SEL = '.wcell, .acell, .ccell, .ylist > li, .ecell';      // the same problems player.js picks
   const L = window.LESSON || {}, GS = L.guideSlides || [], GP = L.guideProblems || {}, SMAP = L.sheetMap || [];
@@ -107,16 +108,16 @@
     const mk = (cls, fn) => { const b = document.createElement('button'); b.className = cls; b.type = 'button'; b.onclick = e => { e.stopPropagation(); fn(); }; return b; };
     const z = mk('dz', () => { if (Z.box) zoomOut(); else { Z.manual = true; Z.wanted = true; layout(); } });
     const b = mk('dk', () => setLayout(docked() ? 'float' : 'side'));
-    const s = mk('dks', () => setSide(st.side === 'l' ? 'r' : 'l')); s.textContent = '⇆'; s.title = 'Move the tool column to the other side';
+    const s = mk('dks', () => setSide(st.side === 'l' ? 'r' : 'l')); s.innerHTML = IC('swap', '⇆'); s.title = 'Move the tool column to the other side';
     grp.insertBefore(s, grp.firstChild); grp.insertBefore(b, grp.firstChild); grp.insertBefore(z, grp.firstChild);
     label(p);
   }
   function label(p) {
     const b = p.querySelector('.ph .dk'), z = p.querySelector('.ph .dz'); if (!b) return;
     const d = docked();
-    b.textContent = d ? '⧉' : '◫'; b.classList.toggle('on', d);
+    b.innerHTML = d ? IC('float', '⧉') : IC('side', '◫'); b.classList.toggle('on', d);
     b.title = d ? 'Popup: let the tools float again, back where they were' : 'Side by side: put the open tools in a column at the side, so the page stays clear for writing';
-    z.textContent = '🔍'; z.classList.toggle('on', !!Z.box);
+    z.innerHTML = IC('zoom', '🔍'); z.classList.toggle('on', !!Z.box);
     z.title = Z.box ? 'Zoom out to the whole page' : 'Zoom in on the problem';
   }
 

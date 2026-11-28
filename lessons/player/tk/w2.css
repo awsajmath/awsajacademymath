@@ -107,10 +107,16 @@ html[data-tk-theme="dark"] .wy {
 .wyt .cp-sign { fill: var(--ink); font-weight: 700; pointer-events: none; }
 .wyt .cp-num { fill: var(--ink); font-weight: 700; cursor: pointer; }
 /* fingers */
-.wyt .fg-f { stroke: var(--w2-edge); stroke-width: 3; }
+/* the hands (UI audit, Tim 28 Nov: "they need to look nice"): warm outline, nails, creases, a sleeve cuff */
+.wy { --fg-edge: #9a5f35; --fg-nail: #fbe3cf; --fg-line: #d9a27a; --fg-cuff: #3b7dd8; --fg-cuff-edge: #1f4f9f; }
+html[data-tk-theme="dark"] .wy { --fg-edge: #f0c49a; --fg-cuff: #4f8ff0; --fg-cuff-edge: #9cbcf0; }
+.wyt .fg-f { stroke: var(--fg-edge); stroke-width: 3; stroke-linejoin: round; }
 .wyt .fg-f.up { fill: var(--w2-skin); } .wyt .fg-f.dn { fill: var(--w2-skin2); }
-.wyt .fg-crease { fill: none; stroke: var(--w2-crease); stroke-width: 2.5; pointer-events: none; }
-.wyt .fg-palm { fill: var(--w2-skin); stroke: var(--w2-edge); stroke-width: 3; cursor: pointer; }
+.wyt .fg-nail { fill: var(--fg-nail); stroke: var(--fg-line); stroke-width: 1.5; pointer-events: none; opacity: .95; }
+.wyt .fg-crease { fill: none; stroke: var(--w2-crease); stroke-width: 2.5; stroke-linecap: round; pointer-events: none; }
+.wyt .fg-line { fill: none; stroke: var(--fg-line); stroke-width: 3; stroke-linecap: round; pointer-events: none; }
+.wyt .fg-cuff { fill: var(--fg-cuff); stroke: var(--fg-cuff-edge); stroke-width: 3; pointer-events: none; }
+.wyt .fg-palm { fill: var(--w2-skin); stroke: var(--fg-edge); stroke-width: 3; stroke-linejoin: round; cursor: pointer; }
 .wyt .fg-finger { cursor: pointer; }
 .wyt .fg-finger.sel .w2-hit { fill: var(--accent); fill-opacity: .2; }
 /* calendar */

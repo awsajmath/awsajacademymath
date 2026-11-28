@@ -11,6 +11,8 @@
   --accent: #2f6fbd; --accent-ink: #ffffff; --accent-soft: #e3edfa; --good: #2e8b57; --bad: #c0392b;
   /* AA fix (TOOL_DESIGN 7.2): the light "?" orange was 2.99:1 on its soft fill; #b45f0e is 4.2:1 (large bold text) */
   --q: #b45f0e; --q-soft: #fff3e6;
+  /* UI audit (UI_AUDIT.md): a plain button is a soft filled chip, never outline-only (outline-only reads as disabled) */
+  --btn: #e9edf2; --btn-line: #c3cbd6; --btn-hover: #dde3ea;
   --go: #23744a; --go-ink: #ffffff;
   --stick: #e9b96e; --stick-edge: #8a5a1a; --band10: #c0392b; --band100: #1f5fbf;
   --colH: #edf2fb; --colT: #eef5ff; --colO: #fff6e6; --colEdge: #c9d3e0;
@@ -25,6 +27,7 @@ html[data-tk-theme="dark"] .wy {
   --bg: #0f1318; --win: #1a2029; --win2: #212833; --ink: #e9eef4; --muted: #9eabba; --line: #313b48;
   --accent: #5b9be6; --accent-ink: #0d1520; --accent-soft: #1f3550; --good: #4cc38a; --bad: #ef6f5e;
   --q: #f29a45; --q-soft: #3a2a1a;
+  --btn: #2b3442; --btn-line: #46526a; --btn-hover: #354052;
   /* AA fix: white on the dark green was 2.2:1, so the green buttons carry dark ink */
   --go: #4cc38a; --go-ink: #0d1520;
   --stick: #e3b064; --stick-edge: #6e4612; --band10: #e0533f; --band100: #4f8ff0;
@@ -41,6 +44,7 @@ html[data-tk-theme="dark"] .wy {
 .wy :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 .wy svg text { font-family: var(--num); }
 .wy .ic { width: 24px; height: 24px; flex: none; }
+.wy .ic, .panel.wyp .ic { stroke-width: 2.4; }
 
 /* ---------- the window (a player .panel restyled: title bar 64 px, every control 56 px) ---------- */
 .panel.wyp { background: var(--win); border: 1px solid var(--line); border-radius: 22px; box-shadow: var(--shadow); font: 16px/1.35 var(--ui); overflow: visible; }
@@ -48,21 +52,23 @@ html[data-tk-theme="dark"] .wy {
 .panel.wyp .ph .pt { font-size: calc(18px * var(--z, 1)); }
 .panel.wyp .ph .pbtns { gap: 4px; }
 body .panel.wyp .ph button {
-  min-width: 56px; width: auto; height: 56px; margin: 0; padding: 0 8px; border: 0; border-radius: 28px; background: none; color: var(--muted);
+  min-width: 56px; width: auto; height: 56px; margin: 0; padding: 0 8px; border: 1px solid transparent; border-radius: 16px; background: var(--btn); color: var(--ink);
   font: 700 18px/1 var(--ui); display: inline-grid; place-items: center; }
 body .panel.wyp .ph button.dks { display: none; }
 body.dock-on .panel.wyp[data-docked="1"] .ph button.dks { display: inline-grid; }
 .panel.wyp .ph .wybtns { flex: none; display: flex; align-items: center; gap: 4px; }
-body .panel.wyp .ph button:hover { background: var(--win2); color: var(--ink); }
+body .panel.wyp .ph button:hover { background: var(--btn-hover); color: var(--ink); }
+body .panel.wyp .ph button .ic { width: 26px; height: 26px; }
 body .panel.wyp .ph button.x:hover { background: var(--bad); color: #fff; }
-body .panel.wyp .ph button.dk.on, body .panel.wyp .ph button.dz.on { background: var(--accent-soft); color: var(--ink); }
-body .panel.wyp .ph button.wyhelp { color: var(--accent); border: 3px solid var(--accent); font: 700 26px/1 var(--ui); width: 56px; }
+body .panel.wyp .ph button.dk.on, body .panel.wyp .ph button.dz.on { background: var(--accent); color: var(--accent-ink); }
+body .panel.wyp .ph button.wyhelp { color: var(--accent); background: var(--accent-soft); border: 2px solid var(--accent); font: 700 26px/1 var(--ui); width: 56px; }
 body .panel.wyp .ph button.wyhelp:hover { background: var(--accent); color: var(--accent-ink); }
 body .panel.wyp .ph button.wyink[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
 .panel.wyp .ph .sm { display: none !important; }
 .panel.wyp .ph .wyico { font-size: 22px; margin-right: 8px; }
 .panel.wyp .pb2 { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
 .panel.wyp > .rz { display: none; }
+.panel.wyp .wyrz .ic { width: 22px; height: 22px; stroke-width: 2.8; }
 .panel.wyp .wyrz { position: absolute; right: -12px; bottom: -12px; width: 40px; height: 40px; border-radius: 50%; background: var(--accent); color: var(--accent-ink);
   border: 3px solid var(--win); box-shadow: 0 2px 8px rgba(0, 0, 0, .35); display: grid; place-items: center; cursor: nwse-resize; touch-action: none; z-index: 3; font: 700 18px/1 var(--ui); }
 body.dock-on .panel.wyp[data-docked="1"] .wyrz { display: none; }
@@ -70,14 +76,21 @@ body.dock-on .panel.wyp[data-docked="1"] .ph .pbtns { flex: 0 1 auto; gap: 0; ju
 body.dock-on .panel.wyp[data-docked="1"] .ph .wybtns { margin-left: auto; gap: 0; }
 body.dock-on .panel.wyp[data-docked="1"] .ph { padding-left: 12px; }
 /* narrow window (docked tab, < 600 px): heading words and button labels hide */
-.wyt.compact .wy-tb span, .wyt.narrow .wy-tb span, .wyt.narrow .wy-colh span, .wyt.narrow .wy-inkbar button span, .wyt.narrow .wy-inkhint, .wyt.narrow .wy-eye span { display: none; }
+.wyt.narrow .wy-colh span, .wyt.narrow .wy-inkhint { display: none; }
+/* UI audit: Undo, Start again, Show answer and the ink bar keep their words; under 600 px the word sits under the icon
+   (13 px), and only under 360 px (a very thin window) do the words hide */
+.wyt.narrow .wy-tb, .wyt.narrow .wy-eye, .wyt.narrow .wy-inkbar button { flex-direction: column; justify-content: center; gap: 1px; padding: 3px 6px; }
+.wyt.narrow .wy-tb span, .wyt.narrow .wy-eye span, .wyt.narrow .wy-inkbar button span { font-size: 13px; line-height: 1.05; text-align: center; max-width: 76px; }
+.wyt.narrow .wy-tb svg, .wyt.narrow .wy-eye svg, .wyt.narrow .wy-inkbar button svg { width: 22px; height: 22px; }
+.wyt.narrow .wy-eye { border-radius: 18px; padding: 3px 10px; }
+@container (max-width: 359px) { .wyt.narrow .wy-tb span, .wyt.narrow .wy-eye span, .wyt.narrow .wy-inkbar button span { display: none; } }
 
 /* ---------- the tool body ---------- */
 .wyt { position: relative; flex: 1; min-height: 0; display: flex; flex-direction: column; background: var(--win); font: 16px/1.35 var(--ui); --z: 1; border-radius: 0 0 21px 21px; }
 .wyt.mounted { border-radius: 0; height: 100%; }
 .wy-mbar { flex: none; display: flex; align-items: center; justify-content: flex-end; gap: 4px; padding: 4px 6px; border-bottom: 1px solid var(--line); }
-.wy-mbar button { min-width: 56px; height: 56px; border: 0; border-radius: 28px; background: none; color: var(--muted); font: 700 18px/1 var(--ui); display: inline-grid; place-items: center; }
-.wy-mbar button.wyhelp { color: var(--accent); border: 3px solid var(--accent); font-size: 26px; }
+.wy-mbar button { min-width: 56px; height: 56px; border: 0; border-radius: 16px; background: var(--btn); color: var(--ink); font: 700 18px/1 var(--ui); display: inline-grid; place-items: center; }
+.wy-mbar button.wyhelp { color: var(--accent); background: var(--accent-soft); border: 2px solid var(--accent); font-size: 26px; }
 .wy-mbar button.wyink[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
 .wy-top { flex: none; padding: 8px 14px 6px 18px; border-bottom: 1px solid var(--line); }
 .wy-vals, .wy-inkbar { display: flex; align-items: center; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap; }
@@ -99,10 +112,11 @@ body.dock-on .panel.wyp[data-docked="1"] .ph { padding-left: 12px; }
 .wy-seg button { min-height: 56px; min-width: 56px; padding: 0 14px; border: 0; border-radius: 12px; background: none; font-size: calc(17px * var(--z)); color: var(--muted); display: inline-flex; align-items: center; gap: 6px; }
 .wy-seg button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); font-weight: 700; }
 .wy-seg .wy-sh { width: 26px; height: 26px; border-radius: 6px; border: 2px solid var(--line); background: var(--sw); }
-.wy-tb { display: inline-flex; align-items: center; gap: 6px; min-height: 56px; min-width: 56px; padding: 0 12px; border-radius: 14px; border: 1px solid var(--line); background: var(--win); color: var(--ink); font-size: 15px; }
+.wy-tb { display: inline-flex; align-items: center; gap: 6px; min-height: 56px; min-width: 56px; padding: 0 12px; border-radius: 14px; border: 1px solid var(--btn-line); background: var(--btn); color: var(--ink); font-size: 15px; font-weight: 700; }
+.wy-tb:hover:not(:disabled) { background: var(--btn-hover); }
 .wy-tb svg, .wy-eye svg { width: 24px; height: 24px; }
 .wy-eye { display: inline-flex; align-items: center; gap: 8px; min-height: 60px; min-width: 60px; padding: 0 20px 0 16px; border-radius: 30px; border: 0; background: var(--accent); color: var(--accent-ink); font-size: calc(17px * var(--z)); font-weight: 700; }
-.wy-eye[aria-pressed="true"] { background: var(--win2); color: var(--ink); border: 2px solid var(--line); }
+.wy-eye[aria-pressed="true"] { background: var(--btn); color: var(--ink); border: 2px solid var(--accent); }
 .wy-note { flex: none; padding: 2px 18px 4px; color: var(--muted); font-size: calc(16px * var(--z)); min-height: 0; }
 .wy-note:empty { display: none; }
 .wy-note b { color: var(--ink); }
@@ -113,7 +127,7 @@ body.dock-on .panel.wyp[data-docked="1"] .ph { padding-left: 12px; }
 
 /* ink bar (replaces the header while drawing on the tool) */
 .wy-ib { display: flex; gap: 6px; flex-wrap: wrap; }
-.wy-inkbar button { display: inline-flex; align-items: center; gap: 6px; min-height: 56px; min-width: 56px; padding: 0 12px; border-radius: 14px; border: 1px solid var(--line); background: var(--win2); color: var(--ink); font-size: 15px; }
+.wy-inkbar button { display: inline-flex; align-items: center; gap: 6px; min-height: 56px; min-width: 56px; padding: 0 12px; border-radius: 14px; border: 1px solid var(--btn-line); background: var(--btn); color: var(--ink); font-size: 15px; }
 .wy-inkbar button svg { width: 24px; height: 24px; }
 .wy-inkbar button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 700; }
 .wy-inkbar .wy-dot { width: 26px; height: 26px; border-radius: 50%; background: var(--sw); border: 2px solid var(--line); }

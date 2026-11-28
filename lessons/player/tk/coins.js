@@ -82,7 +82,7 @@
     draw(ctx) {
       const { s, v } = ctx, g = G(ctx), BP = bankPos(g), sel = new Set(ctx.sel && ctx.sel.ids || []), hh = H(s);
       let o = `<rect class="w2-tray${ctx.sel && ctx.sel.tray ? ' hi' : ''}" data-tray="1" x="6" y="6" width="${W - 12}" height="${TRAY - 12}" rx="18"/>` +
-        `<text class="w2-lab" x="${W - 24}" y="${TRAY - 24}" font-size="20" text-anchor="end">Bank</text>` +
+        `<text class="w2-lab w2-tag" x="${W - 24}" y="${TRAY - 20}" font-size="30" text-anchor="end">Bank</text>` +
         `<rect class="w2-mat${ctx.sel && ctx.sel.mat ? ' hi' : ''}" data-mat="1" x="6" y="${TRAY + 6}" width="${W - 12}" height="${hh - TRAY - 12}" rx="18"/>`;
       Object.entries(BP).forEach(([vv, [x, y]]) => { o += coinSVG(ctx, +vv, x, y, `data-bank="${vv}"`, null); });
       s.it.forEach(it => {

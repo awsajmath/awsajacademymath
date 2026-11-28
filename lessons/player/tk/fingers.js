@@ -9,25 +9,41 @@
   const W = 840, H = 450;
   const N = s => s.up.filter(Boolean).length;
   const setN = (s, n) => { n = clamp(n, 0, 10); s.up = s.up.map((x, i) => i < n); };
-  const F = [[28, 104, 38], [74, 132, 42], [122, 146, 42], [170, 132, 42]];
+  // the hand, drawn in its own 300 x 450 frame with the thumb on the right (the right hand is the same hand mirrored).
+  // Fingers: [centre x, top y when up, width, tilt]; up fingers sit behind the palm, folded ones curl over its top edge.
+  const F = [[56, 98, 36, -9], [100, 56, 41, -3], [146, 38, 43, 1], [192, 60, 41, 6]];
+  const PALM = 'M44 222 C30 222 26 236 27 256 L30 318 C33 366 48 396 70 414 L192 414 C210 396 222 366 230 326 L238 286 C242 262 236 228 214 222 Z';
   function hand(ctx, ox, mirror, base) {
-    const s = ctx.s, px = x => mirror ? ox + 300 - x : ox + x, order = mirror ? [4, 3, 2, 1, 0] : [0, 1, 2, 3, 4], sel = ctx.sel || {};
-    let g = `<rect class="fg-palm${sel.hand === (mirror ? 1 : 0) ? ' hi' : ''}" data-hand="${mirror ? 1 : 0}" x="${px(mirror ? 206 : 6)}" y="230" width="200" height="190" rx="54"${sel.hand === (mirror ? 1 : 0) ? ' style="stroke:var(--accent);stroke-width:6"' : ''}/>`;
-    order.forEach((fi, pos) => {
-      const k = base + pos, on = s.up[k], c = s.col[k], st = c ? ` style="fill:${c}"` : '';
+    const s = ctx.s, sel = ctx.sel || {}, hi = sel.hand === (mirror ? 1 : 0), back = [], front = [];
+    const st = k => s.col[k] ? ` style="fill:${s.col[k]}"` : '';
+    for (let fi = 0; fi < 5; fi++) {
+      const k = base + (mirror ? 4 - fi : fi), on = s.up[k];
       if (fi < 4) {
-        const [cx, h, w] = F[fi], x = px(cx + 6) - w / 2, HH = on ? h : 34, y = 250 - HH;
-        g += `<g class="fg-finger" data-f="${k}"><rect class="w2-hit" x="${x - 8}" y="${Math.min(y - 10, 250 - 56)}" width="${w + 16}" height="${Math.max(HH + 40, 66)}" rx="18"/>` +
-          `<rect class="fg-f ${on ? 'up' : 'dn'}" x="${x}" y="${y}" width="${w}" height="${HH + 30}" rx="${w / 2}"${st}/>` + (on ? `<path class="fg-crease" d="M${x + 9} ${y + 22} q${w / 2 - 9} -10 ${w - 18} 0"/>` : '') + '</g>';
+        const [cx, top, w, t] = F[fi], x = cx - w / 2;
+        if (on) {
+          const h = 262 - top, c1 = top + h * 0.42, c2 = top + h * 0.68;
+          back.push(`<g class="fg-finger" data-f="${k}" transform="rotate(${t} ${cx} 250)"><rect class="w2-hit" x="${x - 6}" y="${top - 8}" width="${w + 12}" height="${h - 20}" rx="18"/>` +
+            `<rect class="fg-f up" x="${x}" y="${top}" width="${w}" height="${h}" rx="${w / 2}"${st(k)}/>` +
+            `<ellipse class="fg-nail" cx="${cx}" cy="${top + w * 0.46}" rx="${w * 0.29}" ry="${w * 0.34}"/>` +
+            `<path class="fg-crease" d="M${x + 9} ${c1} q${w / 2 - 9} 6 ${w - 18} 0M${x + 9} ${c2} q${w / 2 - 9} 6 ${w - 18} 0"/></g>`);
+        } else {
+          front.push(`<g class="fg-finger" data-f="${k}"><rect class="w2-hit" x="${x - 4}" y="186" width="${w + 8}" height="74" rx="18"/>` +
+            `<rect class="fg-f dn" x="${x + 1}" y="196" width="${w - 2}" height="58" rx="${(w - 2) / 2}"${st(k)}/>` +
+            `<path class="fg-crease" d="M${x + 8} 214 q${w / 2 - 8} -6 ${w - 16} 0"/></g>`);
+        }
       } else if (on) {
-        const tr = `rotate(${mirror ? 38 : -38} ${px(196)} 330)`, bx = mirror ? ox + 300 - 214 - 56 : ox + 204;
-        g += `<g class="fg-finger" data-f="${k}" transform="${tr}"><rect class="w2-hit" x="${bx - 8}" y="246" width="66" height="114" rx="20"/><rect class="fg-f up" x="${bx}" y="250" width="50" height="104" rx="25"${st}/></g>`;
+        back.push(`<g class="fg-finger" data-f="${k}" transform="rotate(34 226 344)"><rect class="w2-hit" x="196" y="204" width="62" height="130" rx="22"/>` +
+          `<rect class="fg-f up" x="202" y="212" width="48" height="146" rx="24"${st(k)}/><ellipse class="fg-nail" cx="226" cy="236" rx="14" ry="16"/>` +
+          `<path class="fg-crease" d="M211 280 q15 6 30 0"/></g>`);
       } else {
-        const bx = mirror ? ox + 100 : ox + 80;
-        g += `<g class="fg-finger" data-f="${k}"><rect class="w2-hit" x="${bx - 4}" y="280" width="128" height="64" rx="24"/><rect class="fg-f dn" x="${bx}" y="292" width="120" height="48" rx="24"${st}/></g>`;
+        front.push(`<g class="fg-finger" data-f="${k}"><rect class="w2-hit" x="96" y="286" width="150" height="70" rx="28"/>` +
+          `<rect class="fg-f dn" x="104" y="296" width="134" height="50" rx="25"${st(k)}/><ellipse class="fg-nail" cx="128" cy="321" rx="15" ry="13"/></g>`);
       }
-    });
-    return g;
+    }
+    const palm = `<path class="fg-palm${hi ? ' hi' : ''}" data-hand="${mirror ? 1 : 0}" d="${PALM}"${hi ? ' style="stroke:var(--accent);stroke-width:6"' : ''}/>` +
+      `<path class="fg-line" d="M58 300 q60 -18 150 -6M70 352 q50 -6 100 14"/><rect class="fg-cuff" x="60" y="404" width="144" height="40" rx="12"/>`;
+    const tr = mirror ? `translate(${ox + 300} 0) scale(-1 1)` : `translate(${ox} 0)`;
+    return `<g class="fg-hand" transform="${tr}">${back.join('')}${palm}${front.join('')}</g>`;
   }
   const def = {
     key: 'fingers', title: 'Fingers', icon: '✋', place: 'tab', kit: 'Counting', headH: 70, winId: 'p-fingers',

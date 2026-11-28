@@ -41,7 +41,7 @@
       if (s.route) out.push({ k: 'r', label: 'Route', val: s.route, small: true });
       return out;
     },
-    extras: ctx => ctx.s.char === 'none' ? '' : W3.seg('Moves or turns', [['arrows', 'Moves'], ['turns', 'Turns']], ctx.s.mode) + (ctx.s.route ? `<button type="button" class="wy-tb" data-route="1" title="Follow the route" aria-label="Follow the route">▶<span>Route</span></button>` : ''),
+    extras: ctx => ctx.s.char === 'none' ? '' : W3.seg('Moves or turns', [['arrows', 'Moves'], ['turns', 'Turns']], ctx.s.mode) + (ctx.s.route ? `<button type="button" class="wy-tb" data-route="1" title="Follow the route" aria-label="Follow the route">${TK.util.icon('play')}<span>Route</span><span>Route</span></button>` : ''),
     headClick(ctx, b) {
       const s = ctx.s;
       if (b.dataset.m && b.dataset.m !== s.mode) ctx.act(() => { s.mode = b.dataset.m; s.log = []; s.trail = [[s.x, s.y]]; });
