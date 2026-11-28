@@ -306,16 +306,17 @@
   function askValue(ctx, anchor, ed) {
     if (!ed) return;
     const done = n => { ctx.save(); if (ed.ok(n) === false) { ctx.hist.pop(); ctx.toast(ed.bad || 'That number does not fit'); } ctx.draw(); };
-    if (ed.choice) return choice({ anchor, title: ed.title, value: ed.value, options: ed.choice, onPick: done });
-    if (ed.digits) return digits({ anchor, value: ed.value, title: ed.title, max: ed.max != null ? ed.max : 9, onPick: done });
-    keypad({ anchor, title: ed.title, value: ed.value, dot: ed.dot, neg: ed.neg, onOk: x => { const n = ed.text ? x : parseNum(x); if (!ed.text && !Number.isFinite(n)) return ctx.toast(ed.bad || 'That number does not fit'); done(n); } });
+    const zz = () => { if (pop) pop.style.setProperty('--z', ctx.z || 1); };
+    if (ed.choice) { choice({ anchor, title: ed.title, value: ed.value, options: ed.choice, onPick: done }); return zz(); }
+    if (ed.digits) { digits({ anchor, value: ed.value, title: ed.title, max: ed.max != null ? ed.max : 9, onPick: done }); return zz(); }
+    keypad({ anchor, title: ed.title, value: ed.value, dot: ed.dot, neg: ed.neg, onOk: x => { const n = ed.text ? x : parseNum(x); if (!ed.text && !Number.isFinite(n)) return ctx.toast(ed.bad || 'That number does not fit'); done(n); } }); zz();
   }
 
   /* ---------------- the context bubble: 2-4 actions, each with a hint; disabled actions say why */
   function bubble(ctx, at, spec, onClose) {
     let view = 'acts', colId = null;
     const el = popup('', at, 'wy-bub', 'above', () => { ctx.sel = null; unmark(ctx); if (onClose) onClose(); });
-    el._ctx = ctx; el.setAttribute('role', 'menu');
+    el._ctx = ctx; el.style.setProperty('--z', ctx.z || 1); el.setAttribute('role', 'menu');
     const paint = () => {
       const sp = spec(); if (!sp) return closePops();
       if (view === 'col') {
@@ -725,7 +726,7 @@
 
   window.AwsajTK = {
     define: AwsajTool.define, defs: DEFS, open: openWin, mount, wants, beta, setBeta: on => LS.set(K_BETA, on ? 1 : 0),
-    live: () => [...LIVE], closePops, resetCoach, theme, place: k => (DEFS[k] || {}).place || null,
+    live: () => [...LIVE], closePops, popup, resetCoach, theme, place: k => (DEFS[k] || {}).place || null,
     // for tool defs
     util: { esc, clamp, fmt, num, int, parseNum, norm, grade, fracHTML, fracText, T, icon, NS, COLORS, P2S, R2S, elC, elR, ellipse, HELPBTN, svgPt, hitAt, pt, rectAt, size: ctxSize, LS },
   };
