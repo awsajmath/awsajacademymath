@@ -239,9 +239,12 @@ body.fillg p.ans { display: flex; flex-wrap: wrap; justify-content: center; alig
 /* a wrapping flex row inside a column-flex cell: without a definite width WeasyPrint sizes its height as if every
    item wrapped onto its own line (the row then reserves 2x the height and starves the picture above it) */
 body.fillg p.ans { min-width: 100%; box-sizing: border-box; }
+/* but not in a .pwork column beside a picture (a flex: 1 1 0 item): there WeasyPrint resolves the 100% against half
+   the row (89 mm in a 77 mm column), so the frame stuck out of the cell and its lines sat off center */
+body.fillg .pwork > p.ans { min-width: 0; }
 /* a wrapped number sentence's last line in a warm-up box (fixed height): its glyph box (Andika's tall descent) hangs below the line; hold it in the unit */
 body.fillg .warmrow p.ans .u.wd.ns { padding-bottom: 0.1em; }
-body.fillg p.ans .u { white-space: nowrap; } body.fillg p.ans .u.wd { white-space: normal; max-width: 100%; } body.fillg p.ans .nw { white-space: nowrap; }
+body.fillg p.ans .u { white-space: nowrap; } body.fillg p.ans.tight { column-gap: 0.5em; } body.fillg p.ans.tight .u:not(.wd) { word-spacing: -0.12em; } body.fillg p.ans .u.wd { white-space: normal; max-width: 100%; } body.fillg p.ans .nw { white-space: nowrap; }
 body.fillg p.ans .box, body.fillg p.ans .box.sm { height: 1.35em; margin: 0 0.1em; vertical-align: middle; }
 body.fillg .cell > p.frame:not(.ans), body.fillg .cell > p.big:not(.ans), body.fillg .choices { text-align: center; }
 body.fillg .cell .vis { text-align: center; }
@@ -1313,6 +1316,10 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
         if need(f) > av:
             while need(f) > av and f > lo: f = max(lo, f * .97)
             if need(f) > av * 1.02: fits[0] = False
+        # a number line (or number unit) held at its digit floor that still needs more than the cell (a long sequence
+        # "2, 4, 6, 8, [ ]" in a half cell): its digits and boxes keep their size, its spaces close up a little so it
+        # stays inside the cell (since R8 the row is exactly the cell's width and can no longer grow past it)
+        tight = ' tight' if need(f) > av and (digits or any(o.startswith('<span class="u nu"') for o in out)) else ''
         html = "".join(out)
         if wordy:                                                      # box height stays the grade's answer height
             sc = min(F / f, 1.6)
@@ -1346,7 +1353,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
                 out2.append(x)                                         # words and numbers in a sentence stay the sentence's size
             html = ''.join(out2)
         fsz = f'{f:.2f}mm' if digits else f'calc({f:.2f}mm * var(--k))'   # lines with digits never shrink below their size
-        return f'<p class="ans {kind}{extra}" style="font-size:{fsz}">{html}</p>'
+        return f'<p class="ans {kind}{extra}{tight}" style="font-size:{fsz}">{html}</p>'
     return _ANS.sub(one, cell), fits[0]
 
 def _split_top(inner):
