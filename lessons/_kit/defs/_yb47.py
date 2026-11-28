@@ -36,10 +36,6 @@ def clock(h=None, m=0, r=110, write=False):
         r1 = r - (14 if i % 5 == 0 else 7)
         b += (f'<line x1="{c + r1 * math.sin(a):.1f}" y1="{c - r1 * math.cos(a):.1f}" x2="{c + (r - 3) * math.sin(a):.1f}" '
               f'y2="{c - (r - 3) * math.cos(a):.1f}" stroke="{INK}" stroke-width="{3 if i % 5 == 0 else 1.4}"/>')
-    fs = r * 0.24
-    for n in range(1, 13):
-        a = math.radians(n * 30)
-        b += T(c + (r - 34) * math.sin(a), c - (r - 34) * math.cos(a) + fs * 0.36, n, round(fs))
     if h is not None:
         am = math.radians(m * 6)
         ah = math.radians((h % 12) * 30 + m * 0.5)
@@ -48,6 +44,7 @@ def clock(h=None, m=0, r=110, write=False):
               f'<line x1="{c}" y1="{c}" x2="{c + r * .8 * math.sin(am):.1f}" y2="{c - r * .8 * math.cos(am):.1f}" stroke="{BLU}" '
               f'stroke-width="6" stroke-linecap="round"/>')
     b += f'<circle cx="{c}" cy="{c}" r="7" fill="{INK}" data-cell="0"/>'
+    b += svg.clock_numbers(c, c, r, 14, round(r * 0.24))   # over the hands, with a white edge: a hand never hides a number
     return svgw(2 * c, 2 * c, b, write)
 
 

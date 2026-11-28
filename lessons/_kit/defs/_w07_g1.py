@@ -108,10 +108,10 @@ def clock(h, m=0, r=54):
                  f'text-anchor="middle">{k}</text>')
     ah = math.radians(((h % 12) + m / 60) * 30)
     am = math.radians(m * 6)
-    body += (f'<line x1="{c}" y1="{c}" x2="{c + r*0.48*math.sin(ah):.1f}" y2="{c - r*0.48*math.cos(ah):.1f}" stroke="{RED}" stroke-width="5" stroke-linecap="round"/>'
-             f'<line x1="{c}" y1="{c}" x2="{c + r*0.74*math.sin(am):.1f}" y2="{c - r*0.74*math.cos(am):.1f}" stroke="#222" stroke-width="3" stroke-linecap="round"/>'
+    body += (f'<line x1="{c}" y1="{c}" x2="{c + r*0.48*math.sin(ah):.1f}" y2="{c - r*0.48*math.cos(ah):.1f}" stroke="#222" stroke-width="5" stroke-linecap="round"/>'
+             f'<line x1="{c}" y1="{c}" x2="{c + r*0.74*math.sin(am):.1f}" y2="{c - r*0.74*math.cos(am):.1f}" stroke="#1f4e8c" stroke-width="3.4" stroke-linecap="round"/>'
              f'<circle cx="{c}" cy="{c}" r="4" fill="#222"/>')
-    return svg._svg(2 * c, 2 * c, body)
+    return svg._svg(2 * c, 2 * c, svg.lift_numbers(body))
 
 
 def towers(heights, labels=("A", "B", "C"), unit=12, w=40, gap=34):

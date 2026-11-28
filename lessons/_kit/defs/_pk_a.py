@@ -8,6 +8,7 @@ import math
 import random
 import re
 import svg
+import pictures
 from defs._k_w10 import kpic, HOOP
 from defs._k_addition import RED, YEL, GRN, BLU, BRN, ORG, K
 from defs._w07_k import _place, _size, _w
@@ -22,6 +23,9 @@ HEAD = "#dcebfa"
 def pkpic(kind, cx, cy, s=50, col=None):
     """one picture centered at (cx, cy), about s wide: every kpic kind plus chick, strawberry, pencil, duck,
     fish, flower, button, dot."""
+    _p = pictures.draw(kind, cx, cy, s, col)        # a clearer picture from assets/pictures, if there is one
+    if _p:
+        return _p
     h = s / 2
     if kind == "chick":
         c = col or "#ffd84a"

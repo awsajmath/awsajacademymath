@@ -69,7 +69,7 @@ def clock(h=None, m=0, r=120, write=False, sides=False, fives=False, five_blanks
     if label:
         b += T(c, H + fs_lab, label, fs_lab)
         H += fs_lab + 12
-    s = svg._svg(2 * c, H, b)
+    s = svg._svg(2 * c, H, svg.lift_numbers(b))
     return W(s) if write else nc(s)
 
 
