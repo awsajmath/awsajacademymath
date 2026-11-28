@@ -1,0 +1,121 @@
+/* Kit tool: unitmeasure (Measure with units). Key and set-up keys as before: { k: 'unitmeasure', mode: 'length' | 'height',
+   items: [{ name, len, color }] (up to 4; len 1 to 15), unit: 'cubes' | 'clips', units: true (the units shown), aligned: false
+   (the ends start apart), label }. Gestures: drag a thing along (or a tower up onto a box); drag the white circle at its end
+   (its length; a tower's top); tap a thing -> bubble (measure with units, line up the ends, colour).
+   Header: how many units each thing is (? until shown) and which is longer / taller; Length | Height; cubes | paperclips. */
+(function () {
+  'use strict';
+  const TK = window.AwsajTK, W3 = window.AwsajW3; if (!TK || !W3) return;
+  const { esc, clamp, num, NS, P2S, HELPBTN, elC, size } = TK.util;
+  const W = 900, X0 = 170, BASE = 470;
+  const COLS = ['red', 'blue', 'yellow', 'green'];
+  const U = s => s.h ? Math.min(52, 380 / Math.max(...s.it.map(x => x.len), 6)) : Math.min(64, 680 / (Math.max(...s.it.map(x => x.len), 6) + 1.5));
+  const uw = (s, n) => s.unit === 'clips' ? W3.plural(n, 'paperclip') : W3.plural(n, 'cube');
+  const fmtL = v => W3.nice(Math.round(v * 10) / 10);
+  function which(s) {
+    const L = s.it.map(o => o.len), mx = Math.max(...L), mn = Math.min(...L); if (s.it.length < 2) return '';
+    if (mx === mn) return 'They are the same';
+    const w = s.h ? (s.it.length > 2 ? 'the tallest' : 'taller') : (s.it.length > 2 ? 'the longest' : 'longer');
+    return `The ${s.it[L.indexOf(mx)].name} is ${w}`;
+  }
+  const def = {
+    key: 'unitmeasure', title: 'Measure with units', icon: '📐', place: 'band', kit: 'Line', headH: 0, winId: 'p-unitmeasure',
+    winW: (ctx, AW) => Math.min(AW * 0.6, 860),
+    init(cfg) {
+      const h = cfg.mode === 'height' || /tall|height|tower/i.test(cfg.label || '');
+      let items = Array.isArray(cfg.items) ? cfg.items : h ? [{ name: 'red tower', len: 7, color: 'red' }, { name: 'blue tower', len: 4, color: 'blue' }] : [{ name: 'red ribbon', len: 8, color: 'red' }, { name: 'blue ribbon', len: 5, color: 'blue' }];
+      const it = items.slice(0, 4).map((x, i) => typeof x === 'object' && x ? { name: String(x.name || 'item ' + (i + 1)), len: clamp(num(x.len != null ? x.len : x.value) || 4, 1, 15), c: W3.colHex(x.color || COLS[i]) || W3.colHex(COLS[i]) } : { name: 'item ' + (i + 1), len: clamp(num(x) || 4, 1, 15), c: W3.colHex(COLS[i]) });
+      return { h, unit: cfg.unit === 'clips' ? 'clips' : 'cubes', units: cfg.units != null ? !!cfg.units : h, it, off: it.map((_, i) => cfg.aligned === false ? [0, 60, 25, 90][i] : 0) };
+    },
+    read(ctx) {
+      const s = ctx.s, out = s.units ? s.it.map((o, i) => ({ k: 'u' + i, label: o.name, val: uw(s, Math.round(o.len * 10) / 10) })) : [];
+      if (s.it.length > 1) out.push({ k: 'w', label: s.h ? 'Which is taller?' : 'Which is longer?', val: which(s), small: s.units });
+      return out;
+    },
+    extras: ctx => W3.seg('Length or height', [['l', 'Length'], ['h', 'Height']], ctx.s.h ? 'h' : 'l') + W3.seg('Unit', [['cubes', 'cubes'], ['clips', 'clips']], ctx.s.unit, 'data-u'),
+    headClick(ctx, b) {
+      const s = ctx.s;
+      if (b.dataset.m && (b.dataset.m === 'h') !== s.h) ctx.act(() => { s.h = b.dataset.m === 'h'; s.off = s.it.map(() => 0); s.it.forEach(o => { o.len = Math.max(1, Math.round(o.len)); }); });
+      if (b.dataset.u && b.dataset.u !== s.unit) ctx.act(() => { s.unit = b.dataset.u; s.units = true; });
+    },
+    summary: ctx => { const s = ctx.s; return { mode: s.h ? 'height' : 'length', unit: s.unit, units: s.units, lens: s.it.map(o => o.len), names: s.it.map(o => o.name), off: s.off.slice(), which: which(s), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
+    unitSVG(s, x, y, u, k) {
+      if (s.unit === 'clips') return `<rect class="um-clip" x="${x + 2}" y="${y + u * 0.3}" width="${u - 4}" height="${u * 0.4}" rx="${u * 0.2}"/><rect class="um-clip" x="${x + 8}" y="${y + u * 0.38}" width="${u - 20}" height="${u * 0.24}" rx="${u * 0.12}"/>`;
+      return `<rect class="um-cube${k % 2 ? ' b' : ''}" x="${x}" y="${y}" width="${u}" height="${u}"/>`;
+    },
+    draw(ctx) {
+      const { s, v } = ctx, u = U(s), sel = ctx.sel || {};
+      let g = '', H;
+      if (!s.h) {
+        H = 30 + s.it.length * 140;
+        g += `<line class="um-start" x1="${X0}" y1="10" x2="${X0}" y2="${H - 10}"/>`;
+        s.it.forEach((o, i) => {
+          const y = 30 + i * 140, x = X0 + s.off[i], w = o.len * u, c = s.col['i' + i] || o.c;
+          g += `<text class="w3-ink" x="${X0 - 16}" y="${y + 30}" font-size="${Math.min(26, 150 / Math.max(4, o.name.length) * 1.7)}" text-anchor="end" dominant-baseline="middle" font-weight="700">${esc(o.name)}</text>`;
+          g += `<g data-it="${i}"><rect class="w3-hit${sel.it === i ? ' sel' : ''}" x="${x - 6}" y="${y}" width="${w + 12}" height="60" rx="10"/><rect class="um-bar" x="${x}" y="${y + 10}" width="${w}" height="40" rx="8" style="fill:${c}"/></g>`;
+          g += `<g data-end="${i}"><circle class="w3-hit" cx="${x + w}" cy="${y + 30}" r="30"/><circle class="w3-grip${sel.end === i ? ' hi' : ''}" cx="${x + w}" cy="${y + 30}" r="16"/></g>`;
+          if (s.units) for (let k = 0; k < Math.ceil(o.len - 1e-9); k++) g += this.unitSVG(s, x + k * u, y + 66, u, k);
+        });
+      } else {
+        H = 530; const gap = 820 / s.it.length;
+        g += `<line class="um-floor" x1="40" y1="${BASE}" x2="860" y2="${BASE}"/>`;
+        s.it.forEach((o, i) => {
+          const cx = 40 + gap * (i + 0.5), yb = BASE - s.off[i], n = Math.round(o.len), c = s.col['i' + i] || o.c, top = yb - n * u;
+          if (s.off[i]) g += `<rect class="um-box" x="${cx - u}" y="${yb}" width="${2 * u}" height="${s.off[i]}"/>`;
+          g += `<g data-it="${i}"><rect class="w3-hit${sel.it === i ? ' sel' : ''}" x="${cx - u / 2 - 8}" y="${top - 4}" width="${u + 16}" height="${n * u + 8}" rx="8"/>`;
+          for (let k = 0; k < n; k++) g += `<rect class="um-tw" x="${cx - u / 2}" y="${yb - (k + 1) * u}" width="${u}" height="${u}" style="fill:${c}"/>`;
+          g += `</g><g data-end="${i}"><circle class="w3-hit" cx="${cx}" cy="${top - 22}" r="28"/><circle class="w3-grip${sel.end === i ? ' hi' : ''}" cx="${cx}" cy="${top - 22}" r="15"/></g>`;
+          if (s.units) for (let k = 0; k < n; k++) g += `<text class="w3-mut" x="${cx + u / 2 + 14}" y="${yb - (k + 0.5) * u}" font-size="${Math.min(20, u * 0.6)}" dominant-baseline="middle">${k + 1}</text>`;
+          g += `<text class="w3-ink" x="${cx}" y="${BASE + 30}" font-size="${Math.min(24, (gap - 10) / Math.max(4, o.name.length) * 1.7)}" text-anchor="middle" dominant-baseline="middle" font-weight="700">${esc(o.name)}</text>`;
+        });
+      }
+      if (s.it.some((_, i) => s.off[i])) g += `<text class="um-warn" x="${W - 20}" y="${H - 14}" font-size="20" text-anchor="end">The ends are not lined up!</text>`;
+      v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Measure with units">${g}</svg>`;
+      size(ctx, W, H);
+    },
+    parts: '[data-it], [data-end]',
+    partLabel: (ctx, el) => { const i = +(el.dataset.it || el.dataset.end); return (el.dataset.end ? 'The end of the ' : 'The ') + ctx.s.it[i].name; },
+    part(ctx, el) { const g = el.closest && el.closest('.wyt [data-it]'); return g ? 'i' + g.dataset.it : null; },
+    getCol: (ctx, id) => ctx.s.col[id] || null,
+    setCol(ctx, id, c) { if (!/^i\d$/.test(id)) return; if (c) ctx.s.col[id] = c; else delete ctx.s.col[id]; },
+    itActs(ctx, i) {
+      const s = ctx.s, o = s.it[i], lined = s.off.every(x => !x); ctx.sel = { it: i };
+      return { title: `The ${o.name}${ctx.shown('u' + i) && s.units ? ': ' + uw(s, fmtL(o.len)) : ''}`, acts: [
+        s.units ? { id: 'units', ic: 'eyeoff', label: s.unit === 'clips' ? 'Hide the paperclips' : 'Hide the cubes', hint: 'Compare by looking first', run: () => { s.units = false; } }
+          : { id: 'units', ic: 'plus', label: s.unit === 'clips' ? 'Measure with paperclips' : 'Measure with cubes', hint: 'Count the units under it', pri: true, run: () => { s.units = true; } },
+        { id: 'line', ic: 'tap', label: 'Line up the ends', hint: 'Or drag them to the start line', pri: !lined, dis: lined, why: 'The ends are lined up', run: () => { s.off = s.off.map(() => 0); } },
+        { id: 'longer', ic: 'plus', label: s.h ? 'Add a cube on top' : 'Make it 1 longer', hint: 'Or drag the white circle', dis: o.len >= 15, why: 'Up to 15', run: () => { o.len = Math.min(15, Math.round(o.len) + 1); } },
+        W3.colAct(() => s.col['i' + i] || null, c => this.setCol(ctx, 'i' + i, c), 'Colour the ' + o.name)] };
+    },
+    tap(ctx, el, at) {
+      TK.closePops();
+      const g = el.closest && el.closest('[data-it], [data-end]'); if (!g) return;
+      const i = +(g.dataset.it != null ? g.dataset.it : g.dataset.end); ctx.sel = { it: i }; ctx.draw(); ctx.bubble(at, () => this.itActs(ctx, i));
+    },
+    mount(ctx) {
+      W3.live(ctx, {
+        grab: (el, p) => { const e = el.closest && el.closest('[data-end]'); if (e) return { e: +e.dataset.end }; const g = el.closest && el.closest('[data-it]'); return g ? { i: +g.dataset.it, p, o: ctx.s.off[+g.dataset.it] } : null; },
+        move: (ref, p) => {
+          const s = ctx.s, u = U(s);
+          if (ref.e != null) { const o = s.it[ref.e]; o.len = s.h ? clamp(Math.round((BASE - s.off[ref.e] - p[1]) / u), 1, 15) : clamp(Math.round((p[0] - X0 - s.off[ref.e]) / u * 2) / 2, 1, 15); ctx.sel = { end: ref.e }; }
+          else s.off[ref.i] = s.h ? clamp(Math.round(ref.o - (p[1] - ref.p[1])), 0, 120) : clamp(Math.round(ref.o + p[0] - ref.p[0]), -100, 300);
+        },
+        end: ref => { const s = ctx.s; if (ref.i != null && Math.abs(s.off[ref.i]) < 14) s.off[ref.i] = 0; ctx.sel = null; },
+      });
+    },
+    itC(ctx, i) { const s = ctx.s, u = U(s), o = s.it[i]; if (!s.h) return P2S(ctx, X0 + s.off[i] + o.len * u / 2, 30 + i * 140 + 30); const gap = 820 / s.it.length; return P2S(ctx, 40 + gap * (i + 0.5), BASE - s.off[i] - o.len * u / 2); },
+    endC(ctx, i) { const s = ctx.s, u = U(s), o = s.it[i]; if (!s.h) return P2S(ctx, X0 + s.off[i] + o.len * u, 60 + i * 140); const gap = 820 / s.it.length; return P2S(ctx, 40 + gap * (i + 0.5), BASE - s.off[i] - Math.round(o.len) * u - 22); },
+    help: [
+      { demo: 'drag', say: 'Drag the white circle to make it longer or shorter.', show: ctx => { const a = def.endC(ctx, 0); return { pts: [a, ctx.s.h ? [a[0], a[1] - 50] : [a[0] + 60, a[1]]] }; } },
+      { demo: 'drag', say: 'Drag a thing to move it. Line up the ends to compare.', show: ctx => { const a = def.itC(ctx, 0); return { pts: [a, ctx.s.h ? [a[0], a[1] - 40] : [a[0] + 70, a[1]], a] }; } },
+      { demo: 'tap', say: 'Tap a thing to measure it with cubes or line up the ends.', show: ctx => ({ tap: true, pts: [def.itC(ctx, ctx.s.it.length - 1)] }) },
+      { demo: 'field', say: 'Tap the ? at the top to check how many.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f button')] }) },
+    ],
+    tips: ['Start with the ends apart: "Can we tell which is longer?" Then line up the ends.',
+      'Measure with cubes, then with paperclips: why are the numbers different?',
+      'Height: towers stand on the floor; drag one up onto a box to show why the bottoms must line up.'],
+    coach: [{ at: ctx => { const p = def.endC(ctx, 0); return p && { left: p[0] - 28, top: p[1] - 28, right: p[0] + 28, bottom: p[1] + 28, width: 56, height: 56 }; }, say: 'Drag the white circle to change the length.', side: 'right' }, HELPBTN],
+    which,
+  };
+  TK.define(def);
+})();

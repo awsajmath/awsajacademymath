@@ -492,8 +492,193 @@ async function features(browser, slug, W, H, theme) {
   await ctx.close();
 }
 
+/* ------------------------------------------------------------------ the gaps closed after the trial build (APLUS.md "Closed")
+   1. the kit tools (lessons/player/tk, ⚙ New tools on) in every place: tab, band, split, floating; never scaled, fit their box,
+      pop out + resize (the number line widens), shadow tab in / out to the same size, any edge, dark mode, the old tools when off;
+      opening a tool in a tab never shrinks the lesson
+   2. an overlay tool turns (⟳ handle), remembered, double tap straight, gone in a tab
+   3. the PDF: 💬 by each problem (opens the note about it), ✨ magic answer and 🪄 magic colour (mirrored from the sheet), Undo
+   4. two tabs at once: side by side (wide screens) or one above the other (1160), swap, off */
+async function gaps(browser, slug, W, H, theme) {
+  const label = `gaps ${slug} ${W}x${H} ${theme}`;
+  const { ctx, p } = await open(browser, slug, W, H, theme, '#slide=3');
+  let last = 'open';
+  const V = async (step, o) => { last = step; await inv(p, `${label} ${step}`, o); };
+  const tkOf = id => p.evaluate(id => { const el = document.getElementById(id); if (!el) return null; const host = el.parentElement.getBoundingClientRect(), r = el.getBoundingClientRect(), root = el.querySelector('.wyt');
+    const rr = root && root.getBoundingClientRect(), pb = el.querySelector('.pb2');
+    return { tk: !!(root && el._tk), zoom: pb ? pb.style.zoom || '' : '', inHost: r.left >= host.left - 2 && r.right <= host.right + 2 && r.top >= host.top - 2 && r.bottom <= host.bottom + 2,
+      rootIn: !!rr && rr.right <= r.right + 2 && rr.bottom <= r.bottom + 2, w: r.width, h: r.height, x: r.left, y: r.top, par: el.parentElement.className, rz: (() => { const z = el.querySelector('.wyrz'); return !!z && getComputedStyle(z).display !== 'none'; })() }; }, id);
+  try {
+    await p.evaluate(() => { localStorage.removeItem('awsajPlayer:newTools'); localStorage.setItem('awsajPlayer:toolTips', '0'); });   // no first-time tips over the handles
+    ok(await p.evaluate(t => document.documentElement.dataset.tkTheme === (t === 'dark' ? 'dark' : 'light'), theme), `${label}: the kit tools follow the A+ theme`);
+    // --- 1. a tab tool: the kit's ten frame, in its tab; the lesson keeps its size
+    const s0 = (await st(p)).slideT.s;
+    await p.evaluate(() => AwsajAplus.openTool({ k: 'tenframe' })); await settle(p);
+    let t = await tkOf('p-tenframe'), s = await st(p);
+    ok(t && t.tk && /appane-tool/.test(t.par) && t.inHost && t.rootIn && !t.zoom && !t.rz, `${label}: ten frame is the kit tool, fitted in its tab ${JSON.stringify(t)}`);
+    ok(Math.abs(s.slideT.s - s0) < 0.002, `${label}: a tool in a tab does not shrink the lesson (${s0} -> ${s.slideT.s})`);
+    await V('kit tab');
+    if (W === 1366) await shot(p, `${W}-${theme}-kit-tab`);
+    // a band: the kit number line, as wide as the stage
+    await p.evaluate(() => AwsajAplus.openTool({ k: 'numberline' })); await settle(p); await p.waitForTimeout(300);
+    const nl = await p.evaluate(() => (Object.values(AwsajAplus.W).find(w => w.k === 'numberline') || {}).id);
+    t = await tkOf(nl); s = await st(p);
+    const fr = await p.evaluate(() => AwsajAplus.freeRect());
+    ok(t && t.tk && s.stage === nl && t.inHost && !t.zoom && t.w > fr.w * 0.9, `${label}: number line: kit tool in a band as wide as the stage ${JSON.stringify(t)}`);
+    await V('kit band');
+    // redock to every edge (the same tool, never scaled)
+    for (const e of ['top', 'left', 'right', 'bottom']) {
+      await p.evaluate(([id, e]) => AwsajAplus.toStage(id, e), [nl, e]); await settle(p);
+      t = await tkOf(nl);
+      ok(t && t.tk && t.inHost && !t.zoom && await p.evaluate(e => document.querySelector('#apStage').classList.contains('e-' + e), e), `${label}: number line docked ${e} ${JSON.stringify(t)}`);
+      await V('kit edge ' + e);
+    }
+    if (W === 1920) await shot(p, `${W}-${theme}-kit-band`);
+    // pop out: a floating kit window with its ⇲ handle; the handle makes it wider (the number line can be widened)
+    await p.evaluate(id => AwsajAplus.popOut(id), nl); await settle(p); await p.waitForTimeout(250);
+    t = await tkOf(nl);
+    ok(t && t.tk && t.rz && !t.zoom, `${label}: number line floats with its resize handle ${JSON.stringify(t)}`);
+    const hz = await p.evaluate(id => { const r = document.getElementById(id).querySelector('.wyrz').getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; }, nl);
+    const w0 = t.w;
+    await p.evaluate(id => { const el = document.getElementById(id); el.style.left = '20px'; el.style.width = '520px'; }, nl); await settle(p);
+    const hz2 = await p.evaluate(id => { const r = document.getElementById(id).querySelector('.wyrz').getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; }, nl);
+    await drag(p, hz2, [hz2[0] + 260, hz2[1]]); await settle(p);
+    const t2 = await tkOf(nl);
+    ok(t2.w > 520 + 200 && !t2.zoom, `${label}: the floating number line widens by its handle (520 -> ${Math.round(t2.w)}; was ${Math.round(w0)})`);
+    void hz;
+    await V('kit float');
+    // shadow tab: in, then out again at the same place and size
+    await p.click(tabSel('tool:' + nl)); await settle(p);
+    t = await tkOf(nl);
+    ok(t && /appane-tool/.test(t.par) && t.inHost && !t.rz, `${label}: shadow tab brings the kit number line into its tab`);
+    await p.click(tabSel('tool:' + nl)); await settle(p); await p.waitForTimeout(200);
+    const t3 = await tkOf(nl);
+    ok(t3 && Math.abs(t3.w - t2.w) < 6 && Math.abs(t3.x - t2.x) < 6 && t3.rz, `${label}: tapped again it floats at the same place and size (${Math.round(t2.w)} / ${Math.round(t3.w)})`);
+    await V('kit shadow out');
+    await p.click('#apbar [data-tidy]'); await settle(p);
+    // a split: the kit place value chart beside the problem
+    await p.evaluate(() => AwsajAplus.openTool({ k: 'pvchart' })); await settle(p); await p.waitForTimeout(250);
+    const pv = await p.evaluate(() => (Object.values(AwsajAplus.W).find(w => w.k === 'pvchart') || {}).id);
+    t = await tkOf(pv);
+    ok(t && t.tk && /st-in/.test(t.par) && t.inHost && t.rootIn && !t.zoom, `${label}: place value chart: kit tool in a split ${JSON.stringify(t)}`);
+    await V('kit split');
+    await p.click('#apbar [data-tidy]'); await settle(p);
+    // ⚙ New tools off: the old tool opens (and on again)
+    await p.evaluate(() => { AwsajTK.setBeta(false); document.querySelectorAll('.panel').forEach(x => x.remove()); }); await settle(p);
+    await p.evaluate(() => AwsajAplus.openTool({ k: 'numberline' })); await settle(p);
+    ok(await p.evaluate(() => { const w = Object.values(AwsajAplus.W).find(x => x.k === 'numberline'); return !!w && w.el.isConnected && !w.el.querySelector('.wyt'); }), `${label}: New tools off: the old number line opens`);
+    await p.evaluate(() => { AwsajTK.setBeta(true); document.querySelectorAll('.panel').forEach(x => x.remove()); }); await settle(p);
+    await V('kit closed');
+
+    // --- 2. overlay tools turn
+    await p.evaluate(() => AwsajAplus.openTool({ k: 'ruler' })); await settle(p);
+    const ru = await p.evaluate(() => (Object.values(AwsajAplus.W).find(w => w.k === 'ruler') || {}).id);
+    ok(ru && await p.evaluate(id => AwsajAplus.W[id].where === 'overlay' && getComputedStyle(document.getElementById(id).querySelector('.ap-rot')).display !== 'none', ru), `${label}: ruler on the problem with a ⟳ handle`);
+    const rh = await p.evaluate(id => { const el = document.getElementById(id), r = el.getBoundingClientRect(), h = el.querySelector('.ap-rot').getBoundingClientRect(); return { c: [r.left + r.width / 2, r.top + r.height / 2], h: [h.left + h.width / 2, h.top + h.height / 2] }; }, ru);
+    // turn by about 30 degrees round the centre
+    const ang = Math.atan2(rh.h[1] - rh.c[1], rh.h[0] - rh.c[0]) + Math.PI / 6, rad = Math.hypot(rh.h[0] - rh.c[0], rh.h[1] - rh.c[1]);
+    await drag(p, rh.h, [Math.max(5, Math.min(W - 5, rh.c[0] + rad * Math.cos(ang))), Math.max(70, Math.min(H - 95, rh.c[1] + rad * Math.sin(ang)))], 14); await settle(p);
+    const rot = await p.evaluate(id => parseFloat(document.getElementById(id).querySelector('.pb2').style.rotate) || 0, ru);
+    ok(Math.abs(rot) >= 10 && rot % 5 === 0, `${label}: the ruler turned to ${rot}° (snaps to 5°)`);
+    ok(await p.evaluate(() => (+localStorage.getItem('awsajPlayer:aplus:rot:ruler') || 0) !== 0), `${label}: its turn is remembered`);
+    await V('overlay turned', { overlay: true });
+    if (W === 1366) await shot(p, `${W}-${theme}-overlay-turned`);
+    await p.evaluate(id => document.getElementById(id).querySelector('.ap-rot').dispatchEvent(new MouseEvent('dblclick', { bubbles: true })), ru); await settle(p);
+    ok(await p.evaluate(id => (parseFloat(document.getElementById(id).querySelector('.pb2').style.rotate) || 0) === 0, ru), `${label}: double tap sets it straight`);
+    await p.evaluate(id => AwsajAplus.toTab(id), ru); await settle(p);
+    ok(await p.evaluate(id => !document.getElementById(id).querySelector('.pb2').style.rotate, ru), `${label}: in its tab it is not turned`);
+    await p.evaluate(() => document.querySelectorAll('.panel').forEach(x => x.remove())); await settle(p);
+
+    // --- 4. two tabs at once
+    await p.evaluate(() => { AwsajAplus.openTool({ k: 'tenframe' }); }); await settle(p);
+    await p.evaluate(() => { AwsajAplus.openTool({ k: 'clock' }); }); await settle(p);
+    const twoBtn = async () => { if (await p.isVisible('#apTwo')) await p.click('#apTwo'); else { await p.click('#apMore'); await p.click('#apMoreMenu [data-mm="two"]'); } await settle(p); };
+    await twoBtn(); await p.waitForTimeout(250);
+    let two = await p.evaluate(() => { const on = [...document.querySelectorAll('#apBody .appane.on')].sort((a, b) => a.classList.contains('p2') - b.classList.contains('p2')), r = on.map(x => x.getBoundingClientRect());
+      return { n: on.length, ids: on.map(x => x.dataset.id), side: r.length === 2 && r[0].right <= r[1].left + 1 && Math.abs(r[0].top - r[1].top) < 2, stack: r.length === 2 && r[0].bottom <= r[1].top + 1,
+        w: r.map(x => Math.round(x.width)), second: !!document.querySelector('#apTabs .ap-tab.second'), pressed: document.querySelector('#apTwo').getAttribute('aria-pressed') }; });
+    const wide = W - 560 >= 720;
+    ok(two.n === 2 && two.second && two.pressed === 'true' && (wide ? two.side : two.stack), `${label}: two tabs ${wide ? 'side by side' : 'one above the other'} ${JSON.stringify(two)}`);
+    ok(!wide || two.w.every(x => x >= 340), `${label}: each of the two tabs is wide enough ${JSON.stringify(two.w)}`);
+    const tools2 = await p.evaluate(() => [...document.querySelectorAll('#apBody .appane.on .panel')].map(el => { const h = el.parentElement.getBoundingClientRect(), r = el.getBoundingClientRect(); return r.width > 100 && r.right <= h.right + 2 && r.bottom <= h.bottom + 2; }));
+    ok(tools2.length >= 1 && tools2.every(Boolean), `${label}: the tools fit their half ${JSON.stringify(tools2)}`);
+    await V('two tabs');
+    await shot(p, `${W}-${theme}-two-tabs`);
+    // a tap on the second tab swaps them; Guide goes into the first
+    const act0 = (await st(p)).active, sec = two.ids.find(x => x !== act0);
+    await p.click(tabSel(sec)); await settle(p);
+    let s2 = await st(p);
+    ok(s2.active === sec && await p.evaluate(() => document.querySelectorAll('#apBody .appane.on').length === 2), `${label}: tapping the second tab swaps the two`);
+    await p.click(tabSel('guide')); await settle(p);
+    ok(await p.evaluate(() => [...document.querySelectorAll('#apBody .appane.on')].map(x => x.dataset.id).includes('guide') && document.querySelectorAll('#apBody .appane.on').length === 2), `${label}: Guide beside a tool`);
+    await V('two tabs guide');
+    await twoBtn();
+    ok(await p.evaluate(() => document.querySelectorAll('#apBody .appane.on').length === 1 && !document.querySelector('#apBody.two')), `${label}: ⊟ again: one tab`);
+    await p.evaluate(() => document.querySelectorAll('.panel').forEach(x => x.remove())); await settle(p);
+
+    // --- 3. the PDF: 💬 by each problem, magic answer, magic colour, undo
+    if (await p.evaluate(() => /\.pdf$/i.test((window.LESSON || {}).sheet || ''))) {
+      await p.click('#apViews [data-v="pdf"]'); await p.waitForTimeout(2600);
+      const fb = await p.evaluate(() => { const ids = new Set((AwsajPlayer.sheetMap || []).filter(m => AwsajAplus.pdfPages()[m.p]).map(m => m.p + '|' + m.q)); return { want: ids.size, got: document.querySelectorAll('#appdf .appage > .sqfb').length }; });
+      ok(fb.want > 0 && fb.got === fb.want, `${label}: PDF 💬 by every problem ${JSON.stringify(fb)}`);
+      const q0 = await p.evaluate(() => { const b = [...document.querySelectorAll('#appdf .appage > .sqfb')].find(x => { const r = x.getBoundingClientRect(); return r.top > 70 && r.bottom < innerHeight - 100 && r.left > 0 && r.right < innerWidth - 80; }); if (!b) return null; const r = b.getBoundingClientRect(); return { q: b.dataset.q, x: r.left + r.width / 2, y: r.top + r.height / 2 }; });
+      if (q0) {
+        await p.mouse.click(q0.x, q0.y); await settle(p);
+        ok(await p.evaluate(() => document.getElementById('fbm').classList.contains('open')), `${label}: PDF 💬 opens the note about its problem`);
+        await p.evaluate(() => document.getElementById('fbm').classList.remove('open'));
+      } else ok(false, `${label}: no PDF 💬 on screen`);
+      // a box with an answer and a picture part, on the problem in focus' page
+      const tg = await p.evaluate(() => {
+        const P = AwsajPlayer, pages = AwsajAplus.pdfPages(), out = {};
+        for (let i = 0; i < pages.length && !(out.ans && out.col); i++) {
+          const sp = P.sheetPages()[i], fr = sp && sp.el.querySelector('iframe.hframe'), d = fr && fr.contentDocument; if (!d) continue;
+          for (const prob of d.querySelectorAll('[data-q]')) {
+            const R = AwsajMagic.solve(prob, AwsajMagic.sheetAns(prob), true), bx = R.boxes.find(x => R.vals.get(x));
+            const at = el => { const r = el.getBoundingClientRect(); return { i, q: prob.dataset.q, fx: (r.left + r.width / 2) / fr.offsetWidth, fy: (r.top + r.height / 2) / fr.offsetHeight }; };
+            if (!out.ans && bx) out.ans = Object.assign(at(bx), { v: R.vals.get(bx) });
+            const sh = [...prob.querySelectorAll('svg polygon, svg circle')].find(x => { const r = x.getBoundingClientRect(); return r.width > 30 && r.height > 30; });
+            if (!out.col && sh) out.col = at(sh);
+          }
+        }
+        return out;
+      });
+      const tapAt = async g => {
+        await p.evaluate(g => { const m = (AwsajPlayer.sheetMap || []).find(x => x.q === g.q && x.p === g.i); if (m) AwsajPlayer.focusSheet(m); }, g); await p.waitForTimeout(700);
+        const pt = await p.evaluate(g => { const r = AwsajAplus.pdfPages()[g.i].el.getBoundingClientRect(); return [r.left + g.fx * r.width, r.top + g.fy * r.height]; }, g);
+        await p.mouse.click(pt[0], pt[1]); await p.waitForTimeout(400);
+      };
+      const marks = () => p.evaluate(() => ({ n: document.querySelectorAll('#appdf .apmg svg > *').length, txt: [...document.querySelectorAll('#appdf .apmg text')].map(x => x.textContent), fills: [...document.querySelectorAll('#appdf .apmg svg > :not(text):not(rect[fill="none"])')].map(x => x.getAttribute('fill')) }));
+      if (tg.ans) {
+        await p.click('#apTeach [data-ink="answer"]'); await p.waitForTimeout(500);
+        await tapAt(tg.ans);
+        const m = await marks();
+        ok(m.txt.includes(String(tg.ans.v)), `${label}: PDF ✨ magic answer shows ${tg.ans.v} ${JSON.stringify(m)}`);
+        await V('pdf magic answer', { overlay: true });
+        if (W === 1920 || W === 1160) await shot(p, `${W}-${theme}-pdf-magic`);
+        await p.click('#apUndo'); await p.waitForTimeout(300);
+        ok((await marks()).txt.length === 0, `${label}: Undo takes the magic answer back`);
+      } else ok(false, `${label}: no sheet box with an answer`);
+      if (tg.col) {
+        await p.click('#apTeach [data-ink="color"]'); await p.waitForTimeout(500);
+        const c = await p.evaluate(() => AwsajMagic.color());
+        await tapAt(tg.col);
+        const m = await marks();
+        ok(m.fills.map(x => (x || '').toLowerCase()).includes(c.toLowerCase()), `${label}: PDF 🪄 magic colour fills the part ${c} ${JSON.stringify(m)}`);
+        await p.click('#apTeach [data-ink="color"]'); await p.waitForTimeout(200);
+      }
+      await p.click('#apTeach [data-ink="point"]'); await settle(p);
+      await V('pdf after magic');
+    }
+  } catch (e) { ok(false, `${label}: crashed after "${last}": ${e.message.split('\n').slice(0, 3).join(' ')}`); }
+  await ctx.close();
+}
+
 (async () => {
   const browser = await chromium.launch();
+  if (flag('--gaps-only')) {
+    for (const [W, H] of SIZES) for (const t of THEMES) { console.log(`gaps ${W}x${H} ${t}`); await gaps(browser, opt('--gaps') || 'g2-hundreds', W, H, t); }
+    await browser.close(); console.log(`${passes} passed, ${fails} failed`); if (fails) console.log(failList.slice(0, 40).join('\n')); process.exit(fails ? 1 : 0);
+  }
   const t0 = Date.now();
   const feat = (opt('--features') || 'g2-hundreds,g4-equivalent-fractions-and-decimals-tenths').split(',').filter(s => LESSONS.includes(s) || opt('--features'));
   if (!flag('--no-main')) for (const slug of LESSONS) for (const [W, H] of SIZES) for (const t of THEMES) {
@@ -502,6 +687,7 @@ async function features(browser, slug, W, H, theme) {
   }
   const FS = [[1920, 1080, 'light'], [1366, 768, 'dark'], [1160, 825, 'light']].filter(f => SIZES.some(s => s[0] === f[0]));
   if (!flag('--no-features')) for (const slug of feat) for (const [W, H, t] of FS) await features(browser, slug, W, H, t);
+  if (!flag('--no-gaps')) for (const [W, H] of SIZES) for (const t of THEMES) { console.log(`gaps ${W}x${H} ${t}`); await gaps(browser, opt('--gaps') || 'g2-hundreds', W, H, t); }
   await browser.close();
   if (SHOTS) console.log('screenshots: ' + shots.length + ' in ' + SHOTS);
   console.log(`${passes} passed, ${fails} failed (${Math.round((Date.now() - t0) / 1000)} s)`);

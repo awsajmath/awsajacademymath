@@ -196,5 +196,478 @@
  ],
  "layout": {
   "summary": "3 PASS, 19 WARN only, 0 FAIL of 22 printed tests and rungs"
+ },
+ "unit_tests": {
+  "about": "Curriculum unit tests, one per unit in three versions (Tim, 28 Nov). Built by lessons/_kit/render_unit_test.py.",
+  "generated": "2026-11-28",
+  "layout": "1 PASS, 20 WARN only, 0 FAIL of 21 printed tests and rungs",
+  "units": [
+   {
+    "unit": "K.NBT.1",
+    "name": "Place Value within 50",
+    "files": {
+     "intervention": "k-place-value-within-50/intervention.pdf",
+     "intervention_html": "k-place-value-within-50/intervention.html",
+     "intervention_key": "k-place-value-within-50/intervention-key.pdf",
+     "intervention_key_html": "k-place-value-within-50/intervention-key.html",
+     "priority": "k-place-value-within-50/priority.pdf",
+     "priority_html": "k-place-value-within-50/priority.html",
+     "priority_key": "k-place-value-within-50/priority-key.pdf",
+     "priority_key_html": "k-place-value-within-50/priority-key.html",
+     "normal": "k-place-value-within-50/normal.pdf",
+     "normal_html": "k-place-value-within-50/normal.html",
+     "normal_key": "k-place-value-within-50/normal-key.pdf",
+     "normal_key_html": "k-place-value-within-50/normal-key.html"
+    },
+    "tracks": {
+     "intervention": {
+      "lessons": [
+       "K_1_more_and_1_less",
+       "K_Count_from_20_to_50",
+       "K_20_30_40_and_50",
+       "K_1_more_1_less",
+       "K_Count_by_making_groups_of_tens",
+       "K_Groups_of_tens_and_ones",
+       "K_Partition_into_tens_and_ones"
+      ],
+      "items": 7,
+      "test_week": "W21"
+     },
+     "priority": {
+      "lessons": [
+       "K_1_more_and_1_less",
+       "K_Count_from_20_to_50",
+       "K_20_30_40_and_50",
+       "K_The_number_line_to_50",
+       "K_Estimate_on_a_number_line_to_50",
+       "K_1_more_1_less",
+       "K_Count_by_making_groups_of_tens",
+       "K_Groups_of_tens_and_ones",
+       "K_Partition_into_tens_and_ones"
+      ],
+      "items": 9,
+      "test_week": "W21"
+     },
+     "normal": {
+      "lessons": [
+       "K_1_more_and_1_less",
+       "K_Count_from_20_to_50",
+       "K_20_30_40_and_50",
+       "K_The_number_line_to_50",
+       "K_Estimate_on_a_number_line_to_50",
+       "K_1_more_1_less",
+       "K_Count_by_making_groups_of_tens",
+       "K_Groups_of_tens_and_ones",
+       "K_Partition_into_tens_and_ones"
+      ],
+      "items": 9,
+      "test_week": "W20"
+     }
+    }
+   },
+   {
+    "unit": "K.NBT.2",
+    "name": "Place Value within 100",
+    "files": {
+     "intervention": "k-place-value-within-100/intervention.pdf",
+     "intervention_html": "k-place-value-within-100/intervention.html",
+     "intervention_key": "k-place-value-within-100/intervention-key.pdf",
+     "intervention_key_html": "k-place-value-within-100/intervention-key.html",
+     "priority": "k-place-value-within-100/priority.pdf",
+     "priority_html": "k-place-value-within-100/priority.html",
+     "priority_key": "k-place-value-within-100/priority-key.pdf",
+     "priority_key_html": "k-place-value-within-100/priority-key.html",
+     "normal": "k-place-value-within-100/normal.pdf",
+     "normal_html": "k-place-value-within-100/normal.html",
+     "normal_key": "k-place-value-within-100/normal-key.pdf",
+     "normal_key_html": "k-place-value-within-100/normal-key.html"
+    },
+    "tracks": {
+     "intervention": {
+      "lessons": [
+       "K_1_more_and_1_less",
+       "K_1_more_1_less",
+       "K_Count_from_50_to_100",
+       "K_Tens_to_100",
+       "K_Partition_into_tens_and_ones"
+      ],
+      "items": 5,
+      "test_week": "W21"
+     },
+     "priority": {
+      "lessons": [
+       "K_1_more_and_1_less",
+       "K_1_more_1_less",
+       "K_Count_from_50_to_100",
+       "K_Tens_to_100",
+       "K_The_number_line_to_100",
+       "K_Partition_into_tens_and_ones"
+      ],
+      "items": 6,
+      "test_week": "W21"
+     },
+     "normal": {
+      "lessons": [
+       "K_1_more_and_1_less",
+       "K_1_more_1_less",
+       "K_Count_from_50_to_100",
+       "K_Tens_to_100",
+       "K_The_number_line_to_100",
+       "K_Partition_into_tens_and_ones"
+      ],
+      "items": 6,
+      "test_week": "W20"
+     }
+    }
+   },
+   {
+    "unit": "G1.NBT.1",
+    "name": "Place Value",
+    "files": {
+     "intervention": "g1-place-value/intervention.pdf",
+     "intervention_html": "g1-place-value/intervention.html",
+     "intervention_key": "g1-place-value/intervention-key.pdf",
+     "intervention_key_html": "g1-place-value/intervention-key.html",
+     "priority": "g1-place-value/priority.pdf",
+     "priority_html": "g1-place-value/priority.html",
+     "priority_key": "g1-place-value/priority-key.pdf",
+     "priority_key_html": "g1-place-value/priority-key.html",
+     "normal": "g1-place-value/normal.pdf",
+     "normal_html": "g1-place-value/normal.html",
+     "normal_key": "g1-place-value/normal-key.pdf",
+     "normal_key_html": "g1-place-value/normal-key.html"
+    },
+    "tracks": {
+     "intervention": {
+      "lessons": [
+       "G1_Numbers_to_20",
+       "G1_Count_objects_to_100_by_making_10s",
+       "G1_Recognise_tens_and_ones",
+       "G1_Use_a_place_value_chart",
+       "G1_Partition_numbers_to_100",
+       "G1_Flexibly_partition_numbers_to_100",
+       "G1_10s_on_the_number_line_to_100",
+       "G1_10s_and_1s_on_the_number_line_to_100",
+       "G1_Compare_numbers",
+       "G1_Order_objects_and_numbers",
+       "G1_Count_in_2s_5s_and_10s",
+       "G1_Count_on_to_120"
+      ],
+      "items": 12,
+      "test_week": "W09"
+     },
+     "priority": {
+      "lessons": [
+       "G1_Numbers_to_20",
+       "G1_Count_objects_to_100_by_making_10s",
+       "G1_Recognise_tens_and_ones",
+       "G1_Use_a_place_value_chart",
+       "G1_Partition_numbers_to_100",
+       "G1_Write_numbers_to_100_in_words",
+       "G1_Flexibly_partition_numbers_to_100",
+       "G1_Write_numbers_to_100_in_expanded_form",
+       "G1_10s_on_the_number_line_to_100",
+       "G1_10s_and_1s_on_the_number_line_to_100",
+       "G1_Estimate_numbers_on_a_number_line",
+       "G1_Compare_numbers",
+       "G1_Order_objects_and_numbers",
+       "G1_Count_in_2s_5s_and_10s",
+       "G1_Count_in_3s",
+       "G1_Count_on_to_120"
+      ],
+      "items": 16,
+      "test_week": "W09"
+     },
+     "normal": {
+      "lessons": [
+       "G1_Numbers_to_20",
+       "G1_Count_objects_to_100_by_making_10s",
+       "G1_Recognise_tens_and_ones",
+       "G1_Use_a_place_value_chart",
+       "G1_Partition_numbers_to_100",
+       "G1_Write_numbers_to_100_in_words",
+       "G1_Flexibly_partition_numbers_to_100",
+       "G1_Write_numbers_to_100_in_expanded_form",
+       "G1_10s_on_the_number_line_to_100",
+       "G1_10s_and_1s_on_the_number_line_to_100",
+       "G1_Estimate_numbers_on_a_number_line",
+       "G1_Compare_objects",
+       "G1_Compare_numbers",
+       "G1_Order_objects_and_numbers",
+       "G1_Count_in_2s_5s_and_10s",
+       "G1_Count_in_3s",
+       "G1_Count_on_to_120"
+      ],
+      "items": 17,
+      "test_week": "W09"
+     }
+    }
+   },
+   {
+    "unit": "G2.NBT.1",
+    "name": "Place Value",
+    "files": {
+     "intervention": "g2-place-value/intervention.pdf",
+     "intervention_html": "g2-place-value/intervention.html",
+     "intervention_key": "g2-place-value/intervention-key.pdf",
+     "intervention_key_html": "g2-place-value/intervention-key.html",
+     "priority": "g2-place-value/priority.pdf",
+     "priority_html": "g2-place-value/priority.html",
+     "priority_key": "g2-place-value/priority-key.pdf",
+     "priority_key_html": "g2-place-value/priority-key.html",
+     "normal": "g2-place-value/normal.pdf",
+     "normal_html": "g2-place-value/normal.html",
+     "normal_key": "g2-place-value/normal-key.pdf",
+     "normal_key_html": "g2-place-value/normal-key.html"
+    },
+    "tracks": {
+     "intervention": {
+      "lessons": [
+       "G2_Represent_numbers_to_100",
+       "G2_Partition_numbers_to_100",
+       "G2_Hundreds",
+       "G2_Represent_numbers_to_1000",
+       "G2_Partition_numbers_to_1000",
+       "G2_Read_write_numbers_to_1000",
+       "G2_Hundreds_tens_and_ones",
+       "G2_Find_1_10_or_100_more_or_less",
+       "G2_Compare_numbers_to_1000"
+      ],
+      "items": 9,
+      "test_week": "W04"
+     },
+     "priority": {
+      "lessons": [
+       "G2_Represent_numbers_to_100",
+       "G2_Partition_numbers_to_100",
+       "G2_Hundreds",
+       "G2_Represent_numbers_to_1000",
+       "G2_Partition_numbers_to_1000",
+       "G2_Flexible_partitioning_of_numbers_to_1000",
+       "G2_Read_write_numbers_to_1000",
+       "G2_Hundreds_tens_and_ones",
+       "G2_Find_1_10_or_100_more_or_less",
+       "G2_Compare_numbers_to_1000",
+       "G2_Order_numbers_to_1000",
+       "G2_Count_in_50s"
+      ],
+      "items": 12,
+      "test_week": "W04"
+     },
+     "normal": {
+      "lessons": [
+       "G2_Represent_numbers_to_100",
+       "G2_Partition_numbers_to_100",
+       "G2_Hundreds",
+       "G2_Represent_numbers_to_1000",
+       "G2_Partition_numbers_to_1000",
+       "G2_Flexible_partitioning_of_numbers_to_1000",
+       "G2_Read_write_numbers_to_1000",
+       "G2_Hundreds_tens_and_ones",
+       "G2_Find_1_10_or_100_more_or_less",
+       "G2_Compare_numbers_to_1000",
+       "G2_Order_numbers_to_1000",
+       "G2_Count_in_50s"
+      ],
+      "items": 12,
+      "test_week": "W03"
+     }
+    }
+   },
+   {
+    "unit": "G3.NBT.1",
+    "name": "Place Value",
+    "files": {
+     "intervention": "g3-place-value/intervention.pdf",
+     "intervention_html": "g3-place-value/intervention.html",
+     "intervention_key": "g3-place-value/intervention-key.pdf",
+     "intervention_key_html": "g3-place-value/intervention-key.html",
+     "priority": "g3-place-value/priority.pdf",
+     "priority_html": "g3-place-value/priority.html",
+     "priority_key": "g3-place-value/priority-key.pdf",
+     "priority_key_html": "g3-place-value/priority-key.html",
+     "normal": "g3-place-value/normal.pdf",
+     "normal_html": "g3-place-value/normal.html",
+     "normal_key": "g3-place-value/normal-key.pdf",
+     "normal_key_html": "g3-place-value/normal-key.html"
+    },
+    "tracks": {
+     "intervention": {
+      "lessons": [
+       "G3_Represent_numbers_to_1000",
+       "G3_Partition_numbers_to_1000",
+       "G3_Round_to_the_nearest_10",
+       "G3_Round_to_the_nearest_100",
+       "G3_Round_to_nearest_10_100_or_1000"
+      ],
+      "items": 10,
+      "test_week": "W14"
+     },
+     "priority": {
+      "lessons": [
+       "G3_Represent_numbers_to_1000",
+       "G3_Partition_numbers_to_1000",
+       "G3_Number_line_to_1000",
+       "G3_Round_to_the_nearest_10",
+       "G3_Round_to_the_nearest_100",
+       "G3_Round_to_nearest_10_100_or_1000"
+      ],
+      "items": 12,
+      "test_week": "W14"
+     },
+     "normal": {
+      "lessons": [
+       "G3_Represent_numbers_to_1000",
+       "G3_Partition_numbers_to_1000",
+       "G3_Number_line_to_1000",
+       "G3_Round_to_the_nearest_10",
+       "G3_Round_to_the_nearest_100",
+       "G3_Round_to_nearest_10_100_or_1000"
+      ],
+      "items": 12,
+      "test_week": "W14"
+     }
+    }
+   },
+   {
+    "unit": "G4.NBT.1",
+    "name": "Place Value",
+    "files": {
+     "intervention": "g4-place-value/intervention.pdf",
+     "intervention_html": "g4-place-value/intervention.html",
+     "intervention_key": "g4-place-value/intervention-key.pdf",
+     "intervention_key_html": "g4-place-value/intervention-key.html",
+     "priority": "g4-place-value/priority.pdf",
+     "priority_html": "g4-place-value/priority.html",
+     "priority_key": "g4-place-value/priority-key.pdf",
+     "priority_key_html": "g4-place-value/priority-key.html",
+     "normal": "g4-place-value/normal.pdf",
+     "normal_html": "g4-place-value/normal.html",
+     "normal_key": "g4-place-value/normal-key.pdf",
+     "normal_key_html": "g4-place-value/normal-key.html"
+    },
+    "tracks": {
+     "intervention": {
+      "lessons": [
+       "G4_Numbers_to_10000",
+       "G4_Numbers_to_100000",
+       "G4_Numbers_to_1000000",
+       "G4_Powers_of_10",
+       "G4_10_100_1000_10000_100000_more_or_less",
+       "G4_Partition_numbers_to_1000000",
+       "G4_Number_line_to_1000000",
+       "G4_Compare_and_order_numbers_to_1000000",
+       "G4_Round_to_nearest_10_100_or_1000",
+       "G4_Round_within_1000000",
+       "G4_Place_value_10_times_and_one_tenth",
+       "G4_Multiply_divide_multiples_of_10_basic_facts"
+      ],
+      "items": 12,
+      "test_week": "W07"
+     },
+     "priority": {
+      "lessons": [
+       "G4_Numbers_to_10000",
+       "G4_Numbers_to_100000",
+       "G4_Numbers_to_1000000",
+       "G4_Read_and_write_numbers_to_1000000",
+       "G4_Powers_of_10",
+       "G4_10_100_1000_10000_100000_more_or_less",
+       "G4_Partition_numbers_to_1000000",
+       "G4_Number_line_to_1000000",
+       "G4_Compare_and_order_numbers_to_100000",
+       "G4_Compare_and_order_numbers_to_1000000",
+       "G4_Round_to_nearest_10_100_or_1000",
+       "G4_Round_within_100000",
+       "G4_Round_within_1000000",
+       "G4_Place_value_10_times_and_one_tenth",
+       "G4_Multiply_divide_multiples_of_10_basic_facts"
+      ],
+      "items": 15,
+      "test_week": "W07"
+     },
+     "normal": {
+      "lessons": [
+       "G4_Numbers_to_10000",
+       "G4_Numbers_to_100000",
+       "G4_Numbers_to_1000000",
+       "G4_Read_and_write_numbers_to_1000000",
+       "G4_Powers_of_10",
+       "G4_10_100_1000_10000_100000_more_or_less",
+       "G4_Partition_numbers_to_1000000",
+       "G4_Number_line_to_1000000",
+       "G4_Compare_and_order_numbers_to_100000",
+       "G4_Compare_and_order_numbers_to_1000000",
+       "G4_Round_to_nearest_10_100_or_1000",
+       "G4_Round_within_100000",
+       "G4_Round_within_1000000",
+       "G4_Place_value_10_times_and_one_tenth",
+       "G4_Multiply_divide_multiples_of_10_basic_facts"
+      ],
+      "items": 15,
+      "test_week": "W06"
+     }
+    }
+   },
+   {
+    "unit": "G5.NBT.1",
+    "name": "Place Value",
+    "files": {
+     "intervention": "g5-place-value/intervention.pdf",
+     "intervention_html": "g5-place-value/intervention.html",
+     "intervention_key": "g5-place-value/intervention-key.pdf",
+     "intervention_key_html": "g5-place-value/intervention-key.html",
+     "priority": "g5-place-value/priority.pdf",
+     "priority_html": "g5-place-value/priority.html",
+     "priority_key": "g5-place-value/priority-key.pdf",
+     "priority_key_html": "g5-place-value/priority-key.html",
+     "normal": "g5-place-value/normal.pdf",
+     "normal_html": "g5-place-value/normal.html",
+     "normal_key": "g5-place-value/normal-key.pdf",
+     "normal_key_html": "g5-place-value/normal-key.html"
+    },
+    "tracks": {
+     "intervention": {
+      "lessons": [
+       "G5_Numbers_to_1000000",
+       "G5_Numbers_to_10000000",
+       "G5_Read_and_write_numbers_to_10000000",
+       "G5_Powers_of_10",
+       "G5_Number_line_to_10000000",
+       "G5_Compare_and_order_any_integers",
+       "G5_Round_any_integer"
+      ],
+      "items": 14,
+      "test_week": "W03"
+     },
+     "priority": {
+      "lessons": [
+       "G5_Numbers_to_1000000",
+       "G5_Numbers_to_10000000",
+       "G5_Read_and_write_numbers_to_10000000",
+       "G5_Powers_of_10",
+       "G5_Number_line_to_10000000",
+       "G5_Compare_and_order_any_integers",
+       "G5_Round_any_integer"
+      ],
+      "items": 14,
+      "test_week": "W02"
+     },
+     "normal": {
+      "lessons": [
+       "G5_Numbers_to_1000000",
+       "G5_Numbers_to_10000000",
+       "G5_Read_and_write_numbers_to_10000000",
+       "G5_Powers_of_10",
+       "G5_Number_line_to_10000000",
+       "G5_Compare_and_order_any_integers",
+       "G5_Round_any_integer"
+      ],
+      "items": 14,
+      "test_week": "W02"
+     }
+    }
+   }
+  ]
  }
 }

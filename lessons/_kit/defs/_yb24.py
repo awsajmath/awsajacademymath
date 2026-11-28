@@ -9,6 +9,7 @@ tenths as decimals). Not a lesson (the leading underscore keeps it from auto-loa
 - pvc(): a Thousands / Hundreds / Tens / Ones chart with labeled place value counters, rows of 5, a dashed ring for
   an exchange and dashed crossed-out ghosts for pieces exchanged away.
 Every picture uses svg._svg (width, height, viewBox)."""
+from model_colors import PV as _PV, PV_TINT as _PVT, DEC as _DEC, DEC_TINT as _DECT  # one scheme with the tools
 import re
 import svg
 from lessons import BOX, SBOX  # noqa: F401
@@ -17,8 +18,8 @@ from defs._yb18 import gd, upgrade, calc, Wm, wq, big, fr, pick, TF, choices, nc
 F = 'font-family="Andika, sans-serif"'
 INK, BLUE = "#222", "#1f5fbf"
 PVK = ["th", "h", "t", "o"]
-HEAD = {"th": "#e3d7f3", "h": "#d6ecd0", "t": "#fdeebd", "o": "#f8cfca"}
-CCOL = {"th": "#7b4fb3", "h": "#3f9b3a", "t": "#f2b705", "o": "#e04a3a"}
+HEAD = {"th": _PVT["Th"], "h": _PVT["H"], "t": _PVT["T"], "o": _PVT["O"]}
+CCOL = {"th": _PV["Th"], "h": _PV["H"], "t": _PV["T"], "o": _PV["O"]}
 CVAL = {"th": "1,000", "h": "100", "t": "10", "o": "1"}
 NAME = {"th": "Thousands", "h": "Hundreds", "t": "Tens", "o": "Ones"}
 SHORT = {"th": "Th", "h": "H", "t": "T", "o": "O"}

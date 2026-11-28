@@ -16,15 +16,18 @@
   const NOTES = L.notes || [];
   const LESSON_TOOLS = L.tools || ['hundred'];
   const $ = id => document.getElementById(id);
-  /* ---------- New layout A+ ("Calm stage with tabs", lessons/_kit/handoff/team/APLUS.md): off unless chosen in ⚙ Settings
+  /* ---------- New layout A+ ("Calm stage with tabs", lessons/_kit/handoff/team/APLUS.md): ON by default; off when chosen in ⚙ Settings
      (remembered on this device) or asked for with ?layout=aplus (?layout=classic turns it off again). aplus.js + aplus.css
      are loaded at the end; until they are ready the old bars stay hidden, so the page does not flash. */
   const APLUS = (() => {
     try {
       const q = (location.search.match(/[?&]layout=(\w+)/) || [])[1];
       if (q) localStorage.setItem('awsajPlayer:layout', q === 'aplus' ? 'aplus' : 'classic');
-      return localStorage.getItem('awsajPlayer:layout') === 'aplus';
-    } catch (e) { return /[?&]layout=aplus\b/.test(location.search); }
+      const v = localStorage.getItem('awsajPlayer:layout');
+      // A+ is the default (Tim, 28 Nov); ⚙ Settings or ?layout=classic keeps the old layout. Automated test browsers
+      // (navigator.webdriver) stay classic unless a test asks for A+, so the classic suites keep testing what they test.
+      return v ? v === 'aplus' : !navigator.webdriver;
+    } catch (e) { return !/[?&]layout=classic\b/.test(location.search) && !navigator.webdriver; }
   })();
   if (APLUS && PLAYER_DIR) {
     document.documentElement.classList.add('aplus', 'aplus-boot');
@@ -997,6 +1000,7 @@
   }
   const TOOLS = {
     hundred: ['🔢 100 square', cfg => {
+      if (window.AwsajTK && window.AwsajTK.wants('hundred')) return window.AwsajTK.open('hundred', cfg);   // the kit 100 square (tk/hundred.js)
       const c = cfgOf(cfg), start = c && int(c.start, 1) === 0 ? 0 : 1, rows = c && int(c.end, 100) >= 120 ? 12 : 10;
       const name = rows === 12 ? '120 chart' : start === 0 ? '0 to 99 chart' : '100 square';
       openPanel('p-hundred', name + ': pick a color, then click or drag over squares', b => {
@@ -1065,6 +1069,7 @@
     }],
     // cube: towers [4, 6] (cube towers side by side), or n / count cubes in one tower; with no cfg one cube, as before
     cube: ['▪ One cube', cfg => {
+      if (window.AwsajTK && window.AwsajTK.wants('cube')) return window.AwsajTK.open('cube', cfg);   // the kit cubes mat (tk/cube.js)
       const c = cfgOf(cfg); if (!c) return addPiece('cube');
       let tw = nums(c.towers).map(x => clamp(Math.round(x), 0, 20));
       if (!tw.length) { const n = int(c.n != null ? c.n : c.count, 0); if (n > 0) tw = [clamp(n, 1, 30)]; }
@@ -1074,8 +1079,9 @@
       showPieces('cube', list, tw.length > 1 ? 'Cube towers: ' + tw.join(' and ') : tw[0] + (tw[0] === 1 ? ' cube' : ' cubes'));
     }],
     // cubes: the cube towers (towers [4, 6], or n)
-    cubes: ['▪ Cube towers', cfg => TOOLS.cube[1](cfgOf(cfg) ? cfg : { k: 'cubes', towers: [5, 3] })],
+    cubes: ['▪ Cube towers', cfg => (window.AwsajTK && window.AwsajTK.wants('cubes')) ? window.AwsajTK.open('cubes', cfgOf(cfg) ? cfg : { k: 'cubes', towers: [5, 3] }) : TOOLS.cube[1](cfgOf(cfg) ? cfg : { k: 'cubes', towers: [5, 3] })],
     counters: ['🔴 Counter', cfg => {
+      if (window.AwsajTK && window.AwsajTK.wants('counters')) return window.AwsajTK.open('counters', cfg);   // the kit counters mat (tk/counters.js)
       const c = cfgOf(cfg); if (!c) return addPiece('red');
       const n = clamp(int(c.n, 10), 1, 100), col = c.color === 'yellow' ? 'yellow' : 'red';
       const per = clamp(int(c.rows, n <= 5 ? n : n <= 10 ? 5 : 10), 1, 20), g = 60, o = placeAt(per * g, Math.ceil(n / per) * g), list = [];
@@ -1099,7 +1105,7 @@
       showPieces('pvchart', [{ k: 'pvchart', cols, n: pvCounts(cols, d), x: Math.max(20, (1600 - w) / 2), y: Math.max(110, 900 - h - 40) }],
         'Place value chart: tap a column to add a counter, tap a counter to take it away');
     }],
-    timer: ['⏱ Timer', () => panel('p-timer', 'Timer', b => {
+    timer: ['⏱ Timer', cfg => (window.AwsajTK && window.AwsajTK.wants('timer')) ? window.AwsajTK.open('timer', cfgOf(cfg) || { k: 'timer' }) : panel('p-timer', 'Timer', b => {
       b.innerHTML = '<div class="timer">0:00</div><div class="tbtns"><button data-m="1">1 min</button><button data-m="2">2</button><button data-m="3">3</button><button data-m="5">5</button><button class="stop">Stop</button></div>';
       let left = 0, iv = null; const out = b.querySelector('.timer');
       const tick = () => { out.textContent = Math.floor(left / 60) + ':' + String(left % 60).padStart(2, '0'); out.classList.toggle('done', left === 0 && iv === null); };
@@ -1109,12 +1115,13 @@
     grid: ['▦ Grid paper', cfg => {
       const c = cfgOf(cfg), C = c ? clamp(int(c.cols, 0), 0, 40) : 0, R = c ? clamp(int(c.rows, 0), 0, 30) : 0;
       if (!C && !R) { paper.className = paper.className === 'grid' ? '' : 'grid'; return; }   // no size: the whole-slide grid paper, on or off
+      if (window.AwsajTK && window.AwsajTK.wants('grid')) return window.AwsajTK.open(c.k === 'areatiles' ? 'areatiles' : 'grid', c);   // the kit grid paper / area tiles (tk/grid.js)
       const cc = C || 10, rr = R || 10, sq = clamp(Math.floor(Math.min(64, 1300 / cc, 700 / rr)), 20, 64), sp = clamp(int(c.split, 0), 0, cc);
       const sh = []; if (sp && sp < cc) for (let i = 0; i < cc * rr; i++) if (i % cc < sp) sh.push(i);     // split: the first columns shaded
       showPieces('grid', [Object.assign({ k: 'gridp', c: cc, r: rr, sq, sh }, placeAt(cc * sq + 4, rr * sq + 4))], (c.label ? c.label + ': ' : '') + `Grid paper ${cc} × ${rr}: tap a square to shade it`);
     }],
     // area tiles: a grid of square tiles to shade (cols, rows; 6 × 4 when not given)
-    areatiles: ['▦ Area tiles', cfg => { const c = cfgOf(cfg) || {}; TOOLS.grid[1](Object.assign({ cols: 6, rows: 4 }, c, { k: 'areatiles' })); }],
+    areatiles: ['▦ Area tiles', cfg => { const c = cfgOf(cfg) || {}; TOOLS.grid[1](Object.assign({ cols: c.w != null ? c.w : 6, rows: c.h != null ? c.h : 4 }, c, { k: 'areatiles' })); }],   // w, h: other names for cols, rows
     dots: ['⠿ Dot paper', () => { paper.className = paper.className === 'dots' ? '' : 'dots'; }],
   };
   // Lesson-specific tools can be added by a lesson: window.LESSON_TOOLS_EXTRA = { key: [label, fn] }

@@ -3,6 +3,7 @@ addition problems, find a part, fact families - the eight facts.
 Not a lesson (name starts with _). Big, simple, uncluttered pictures for SPED/ELL Kindergarten."""
 import svg
 import pictures
+import drawn
 from lessons import BOX, SBOX
 from defs._k_addition import icon, RED, YEL, GRN, BLU, BRN, ORG, K  # noqa: F401
 from defs._k_w11 import _w, pwc, crow, bar, cards, add_sent, whole_sent, TF  # noqa: F401
@@ -40,15 +41,10 @@ def pic(kind, cx, cy, s=40, col=None):
         c = col or BLU
         return (f'<circle cx="{cx}" cy="{cy}" r="{h*0.75}" fill="{c}" {K}/>'
                 f'<circle cx="{cx-h*0.25}" cy="{cy-h*0.25}" r="{h*0.18}" fill="white" opacity="0.8"/>')
-    if kind == "pen":
-        c = col or BLU
-        return (f'<rect x="{cx-h*0.16}" y="{cy-h*0.8}" width="{h*0.32}" height="{h*1.25}" fill="{c}" {K}/>'
-                f'<polygon points="{cx-h*0.16},{cy+h*0.45} {cx+h*0.16},{cy+h*0.45} {cx},{cy+h*0.9}" fill="#f2d7a0" {K}/>')
-    if kind == "crayon":
-        c = col or RED
-        return (f'<rect x="{cx-h*0.2}" y="{cy-h*0.75}" width="{h*0.4}" height="{h*1.2}" fill="{c}" {K}/>'
-                f'<polygon points="{cx-h*0.2},{cy+h*0.45} {cx+h*0.2},{cy+h*0.45} {cx},{cy+h*0.9}" fill="{c}" {K}/>'
-                f'<line x1="{cx-h*0.2}" y1="{cy-h*0.45}" x2="{cx+h*0.2}" y2="{cy-h*0.45}" stroke="#222" stroke-width="1.5"/>')
+    if kind == "pen":                       # redrawn (pictures2): cap, clip, grip and nib
+        return drawn.pen(cx, cy, h, col or BLU)
+    if kind == "crayon":                    # redrawn (pictures2): paper wrapper with bands, blunt tip
+        return drawn.crayon(cx, cy, h, col or RED)
     if kind == "balloon":
         c = col or RED
         return (f'<ellipse cx="{cx}" cy="{cy-h*0.2}" rx="{h*0.6}" ry="{h*0.72}" fill="{c}" {K}/>'

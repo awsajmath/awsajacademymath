@@ -6,13 +6,14 @@ Re-exports the yb66 note and sheet helpers (N, attach, finish_warm, guide, gd, b
 nline, ...) and adds big, plain pictures: short multiplication in headed place value columns with the exchanges
 written small under the answer line, a place value chart with one row of counters per group, a column fact (vertical
 + or -) for the CCSS test format. Every picture uses svg._svg."""
+from model_colors import PV as _PV, PV_TINT as _PVT, DEC as _DEC, DEC_TINT as _DECT  # one scheme with the tools
 import svg
 from defs._yb66 import (N, attach, finish_warm, guide, gd, big, fr, frs, pick, TF, wq, Wm, calc, mc, choices,  # noqa: F401
                         raw_row, place, nc, W, T, INK, RED, YEL, GRN, BLU, tf_rows, vis, svgw, _lab, _wh, cq, nline,
                         side, num, longmult, BOX, SBOX)
 
 HEADS = {"O": "#f8cfca", "T": "#fdeebd", "H": "#d6ecd0", "Th": "#d3e3f8", "TTh": "#e6dcf3", "HTh": "#f3e0cf"}
-CNT = {"O": "#e04a3a", "T": "#f2b705", "H": "#3f9b3a", "Th": "#2f6fd1", "TTh": "#8e5cc4"}
+CNT = {k: _PV[k] for k in ("O", "T", "H", "Th", "TTh")}
 VAL = {"O": "1", "T": "10", "H": "100", "Th": "1,000", "TTh": "10,000"}
 NAMES = ["TTh", "Th", "H", "T", "O"]
 

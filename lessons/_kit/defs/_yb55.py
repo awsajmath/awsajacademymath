@@ -70,9 +70,9 @@ def bar_graph(cats, vals, top, step=1, every=None, uh=None, cw=104, gap=36, fs=2
     b += f'<line x1="{x0}" y1="{y0 - 6}" x2="{x0}" y2="{y0 + Hg}" stroke="{INK}" stroke-width="3"/>'
     b += f'<line x1="{x0}" y1="{y0 + Hg}" x2="{x0 + n * (cw + gap) + gap}" y2="{y0 + Hg}" stroke="{INK}" stroke-width="3"/>'
     if ylab:
-        yx = max(22, round((fs - 2) * 0.8) + 3)      # the title's capitals (rotated: their height runs left) stay inside
-        b += (f'<text x="{yx}" y="{y0 + Hg / 2:.1f}" {F} font-size="{fs - 2}" font-weight="700" text-anchor="middle" '
-              f'transform="rotate(-90 {yx} {y0 + Hg / 2:.1f})">{ylab}</text>')
+        xl = max(22, round(0.8 * (fs - 2) + 3))          # the turned title's tall letters stay inside the left edge
+        b += (f'<text x="{xl}" y="{y0 + Hg / 2:.1f}" {F} font-size="{fs - 2}" font-weight="700" text-anchor="middle" '
+              f'transform="rotate(-90 {xl} {y0 + Hg / 2:.1f})">{ylab}</text>')
     wr = write if write is not None else (any(v is None for v in vals) or not scale)
     return svgw(x0 + n * (cw + gap) + gap + 8, y0 + Hg + fs + 20, b, wr)
 

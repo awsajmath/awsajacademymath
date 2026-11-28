@@ -3,13 +3,14 @@ order and compare decimals, same and any number of decimal places). Not a lesson
 Big, plain pictures: a Ones / Tenths / Hundredths / Thousandths chart with labeled counters (pvd, from yb37, with a
 thousandths column added), a chart of several numbers lined up digit by digit (pvrows), a number line with any
 number of equal steps (nline), and a row of number cards (cards). Every picture uses svg._svg."""
+from model_colors import PV as _PV, PV_TINT as _PVT, DEC as _DEC, DEC_TINT as _DECT  # one scheme with the tools
 import svg
 from defs._yb37 import _t, W, INK
 from defs import _yb37_dec as D
 
 # a thousandths column for the yb37 chart (added, nothing changed)
-D.HEADS.setdefault("th", ("Thousandths", "#e3d7f3", "0.001"))
-D.RING.setdefault("th", "#7b4fb3")
+D.HEADS.setdefault("th", ("Thousandths", _DECT["th"], "0.001"))
+D.RING.setdefault("th", _DEC["th"])
 HEADS, RING = D.HEADS, D.RING
 SHADE = D.SHADE
 

@@ -62,7 +62,7 @@ def paint_line(lo=41, hi=59):
     y = 22
     cx, rx = (X(lo) + X(hi)) / 2, (X(hi) - X(lo)) / 2
     blob = (f'<ellipse cx="{cx:.1f}" cy="{y}" rx="{rx:.1f}" ry="21" fill="#7fc8f8" stroke="#2f6fd1" stroke-width="2"/>'
-            f'<circle cx="{cx-rx*0.75:.1f}" cy="{y-17}" r="7" fill="#7fc8f8" stroke="#2f6fd1" stroke-width="2"/>'
+            f'<circle cx="{cx-rx*0.75:.1f}" cy="{y-13}" r="6" fill="#7fc8f8" stroke="#2f6fd1" stroke-width="2"/>'
             f'<circle cx="{cx+rx*0.6:.1f}" cy="{y+18}" r="6" fill="#7fc8f8" stroke="#2f6fd1" stroke-width="2"/>')
     return _w(s.replace('</svg>', blob + '</svg>'))
 

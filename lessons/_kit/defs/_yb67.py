@@ -6,6 +6,7 @@ Re-exports the yb66 / yb65 note and sheet helpers and adds big, plain pictures: 
 sacks with their mass, a bar model with units, an algebra balance (letter cubes and counters on 2 level pans), a recipe
 card, ten frames of tenths, a hundred square shaded in 2 colors, a place value table (ones, tenths, hundredths) and a
 decimal number line with labeled jumps of any size (bridging 1). Every picture uses svg._svg."""
+from model_colors import PV as _PV, PV_TINT as _PVT, DEC as _DEC, DEC_TINT as _DECT  # one scheme with the tools
 import svg
 from lessons import BOX, SBOX  # noqa: F401
 from defs._yb66 import (N, attach, finish_warm, guide, gd, big, fr, frs, pick, TF, wq, Wm, calc, mc, choices,  # noqa: F401
@@ -283,7 +284,7 @@ def hsq(runs, cell=26, gap=0, cross=0):
     return nc(svg._svg(8 + 10 * cell, 8 + 10 * cell, b))
 
 
-PVC = {"Ones": "#f2b705", "Tenths": "#7ab648", "Hundredths": "#4f8fcc"}
+PVC = {"Ones": _PVT["O"], "Tenths": _DECT["t"], "Hundredths": _DECT["h"]}
 
 
 def pvtab(rows, heads=("Ones", "Tenths", "Hundredths"), sign=None, cw=150, rh=70, fs=44, line_after=None):

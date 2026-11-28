@@ -130,12 +130,27 @@ def _style(el, k, inh):
     return m.group(1).strip() if m else (el.get(k) or inh.get(k))
 
 
+# advance widths (em) of the Andika regular / bold glyphs the lessons use (fonts/andika-latin-*.woff, read with
+# fontTools, pictures2 Nov 2026). The old guess (0.5 em a digit, 0.32 for "1") was short: "1,000 mL" came out
+# 3.7 em for 4.4 em of ink, so labels on jugs and scales were still cut at the left edge.
+_CH = ' !"#$%&\'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~×÷−–—°£€¢½¼¾·’“”‘é'
+_AW4 = dict(zip(_CH, (int(v) / 1000 for v in '''269 373 500 586 586 745 597 295 388 388 502 586 317 420 312 488 586 586 586 586 586
+586 586 586 586 586 312 317 586 586 586 513 831 681 627 662 701 566 562 693 720 476 471 640 527 876 732 713 583 720 637 574 618
+703 667 1016 647 645 601 386 488 386 415 622 283 562 564 498 581 535 366 549 574 276 291 505 276 823 579 557 571 552 435 471 408
+579 522 757 530 518 508 488 337 488 544 586 586 586 515 847 312 586 586 586 781 781 781 332 266 513 493 259 535'''.split())))
+_AW7 = dict(zip(_CH, (int(v) / 1000 for v in '''269 381 530 605 605 764 662 305 420 420 508 586 325 437 347 527 605 605 605 605 605
+605 605 605 605 605 347 347 586 586 586 532 851 725 676 676 725 592 586 719 740 510 503 698 552 906 754 732 623 754 674 607 618
+728 715 1042 667 666 610 415 527 415 430 632 312 613 593 499 618 542 391 579 603 312 327 556 312 859 608 566 603 591 486 505 432
+608 539 767 579 537 518 508 337 508 544 586 586 586 540 872 349 605 605 532 843 843 843 366 378 642 620 374 542'''.split())))
+
+
 def _text_box(el, inh):
     txt = ''.join(el.itertext()).strip()
     if not txt: return None
     fs = float(NUM.findall(_style(el, 'font-size', inh) or '16')[0] or 16)
     bold = (_style(el, 'font-weight', inh) or '') in ('700', 'bold', '800', '900')
-    w = sum(0.32 if ch in ' .,:;!|il1\'' else 0.62 if ch.isupper() or ch in 'mwMW×÷+=−<>?' else 0.5 for ch in txt) * fs * (1.05 if bold else 1)
+    wt = _AW7 if bold else _AW4
+    w = sum(wt.get(ch, 1.0 if ord(ch) > 0x2000 else 0.6) for ch in txt) * fs
     x, y = _f(el, 'x'), _f(el, 'y')
     anc = _style(el, 'text-anchor', inh) or 'start'
     x0 = x - w / 2 if anc == 'middle' else x - w if anc == 'end' else x

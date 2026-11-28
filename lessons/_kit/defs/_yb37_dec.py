@@ -2,12 +2,13 @@
 decimals, tenths). Not a lesson (leading underscore). Big, plain pictures: a Ones / Tenths / Hundredths place value
 chart with labeled counters, a hundred square shaded down the columns, a 0 to 1 decimal number line marked in tenths,
 bars of 10 tenths labeled with stacked fractions or decimals, ten frames. Every picture uses svg._svg."""
+from model_colors import PV as _PV, PV_TINT as _PVT, DEC as _DEC, DEC_TINT as _DECT  # one scheme with the tools
 import svg
 from defs._yb37 import sfrac, _t, W, F, INK  # noqa: F401
 
-HEADS = {"T": ("Tens", "#fdeebd", "10"), "O": ("Ones", "#f8cfca", "1"), "t": ("Tenths", "#d6ecd0", "0.1"),
-         "h": ("Hundredths", "#d7e6f7", "0.01")}
-RING = {"T": "#d69e00", "O": "#e04a3a", "t": "#3f9b3a", "h": "#2f6fd1"}
+HEADS = {"T": ("Tens", _PVT["T"], "10"), "O": ("Ones", _PVT["O"], "1"), "t": ("Tenths", _DECT["t"], "0.1"),
+         "h": ("Hundredths", _DECT["h"], "0.01")}
+RING = {"T": "#d69e00", "O": _PV["O"], "t": _DEC["t"], "h": _DEC["h"]}
 SHADE = "#9ecbe8"
 
 

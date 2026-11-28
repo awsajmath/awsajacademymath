@@ -1,14 +1,15 @@
 """Shared drawings for the yb08 batch (G3 W12 / G4 W12): sharing tens and ones into rows (one row per group),
 part-whole division, decimal place value charts (ones, tenths, hundredths), hundredths grids, bar models for
 inverse operations and a few small text helpers. Not a lesson file (leading underscore)."""
+from model_colors import PV as _PV, PV_TINT as _PVT, DEC as _DEC, DEC_TINT as _DECT  # one scheme with the tools
 import svg
 
 F = "Andika, sans-serif"
 INK = "#222"
 PV_COL = {"h": "#3f9b3a", "t": "#f2b705", "o": "#e04a3a"}          # WRM colors: 100 green, 10 yellow, 1 red
 PV_HEAD = {"h": "#d6ecd0", "t": "#fdeebd", "o": "#f8cfca"}
-DEC_COL = {"o": "#e04a3a", "d": "#2f6fd1", "c": "#7b4fb3"}           # 1 red, 0.1 blue, 0.01 purple
-DEC_HEAD = {"o": "#f8cfca", "d": "#d3e3f8", "c": "#e6dcf3"}
+DEC_COL = {"o": _PV["O"], "d": _DEC["t"], "c": _DEC["h"]}           # 1 red, 0.1 pink, 0.01 purple (the tool)
+DEC_HEAD = {"o": _PVT["O"], "d": _DECT["t"], "c": _DECT["h"]}
 BLUE, ORANGE, GREEN = "#9ecbe8", "#f6c17a", "#b9dfb0"
 
 
