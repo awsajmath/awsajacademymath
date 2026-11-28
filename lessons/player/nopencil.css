@@ -85,3 +85,6 @@ html.aplus .np-strip .np-sb button,html.aplus .np-strip .np-sb a{color:#3d2a7a}h
 /* A+ dark theme: the strip's buttons keep a dark face (aplus_test low-contrast check, G2 28 Nov) */
 html.aplus[data-theme=dark] .np-strip .np-sb :is(button,a){background:#2a2340;color:#e6dcff;border-color:#9b82e0}
 html.aplus[data-theme=dark] .np-strip .np-sb .np-board{background:#7a5cc4;color:#fff}
+/* the Lesson menu row "No-pencil answer cards" lines up with the other rows: the hand is the icon, the words are not a link style */
+html.aplus #apLessonMenu a.ap-mm.np-mm{text-decoration:none;color:var(--c-ink)}
+html.aplus #apLessonMenu .ap-mm.np-mm>.np-hand{flex:0 0 24px;width:24px;font-size:20px;line-height:1;text-align:center;display:block}
