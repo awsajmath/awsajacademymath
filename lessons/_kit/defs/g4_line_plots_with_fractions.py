@@ -328,3 +328,86 @@ L["warm4_guides"] = [
          support=_sup(["Take 35 counters.", "Share them into 5 groups, one at a time.", "Count one group: 7."], ["Draw a bar of 35 in 5 equal parts. Write 7 in each."],
                       "“1 fifth is 1 of 5 equal parts.”", [{"k": "barmodel", "mode": "share", "total": 35, "groups": 5, "each": "?", "answer": 7}, FB(5, 1)])),
 ]
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 8, "hit": [9, 8]}, {"k": "array", "rows": 8, "cols": 9, "showTotal": True}, {"k": "countingstick", "step": 8}],
+        [{"k": "decimalgrid", "grid": 10, "shaded": 3}, {"k": "pvchart", "cols": ["O", "t"], "digits": "0.3"}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "marks": [0.3]}],
+        [{"k": "column", "op": "-", "a": 402, "b": 156}, {"k": "base10", "a": 402, "b": 156, "op": "-"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "402"}],
+        [{"k": "barmodel", "mode": "share", "total": 35, "groups": 5, "each": "?", "answer": 7}, {"k": "barbuilder", "story": "Find 1/5 of 35.", "target": {"mode": "share", "total": 35, "groups": 5, "each": "?", "answer": 7}}, {"k": "numberline", "from": 0, "to": 1, "den": 5, "labels": "ends", "marks": [{"at": "1/5"}]}],
+    ],
+    "prereq": [
+        [{"k": "numberline", "from": 0, "to": 1, "step": 1, "den": 8, "labels": "all", "marks": ["5/8"]}, {"k": "fractionstrips", "dens": [1, 8], "line": "5/8"}, {"k": "fractionbar", "den": 8, "shaded": 5, "labelParts": True}],
+        [{"k": "lineplot", "from": 0, "to": 1, "den": 4, "data": ["1/4", "2/4", "2/4", "3/4", "2/4"], "title": ""}, {"k": "numberline", "from": 0, "to": 1, "den": 4, "labels": "all"}, {"k": "tally", "cats": ["1/4", "2/4", "3/4"], "counts": [1, 3, 1]}],
+        [{"k": "numberline", "from": 0, "to": 1, "step": 1, "den": 8, "labels": "all", "marks": ["7/8", "4/8"]}, {"k": "fractionstrips", "dens": [1, 8], "line": "7/8"}, {"k": "fractionbar", "den": 8, "shaded": 7, "labelParts": True}],
+    ],
+    "ido": [
+        [{"k": "lineplot", "from": 0, "to": 1, "den": 8, "data": [], "title": "Bug lengths (inches)"}, {"k": "numberline", "from": 0, "to": 1, "step": 1, "den": 8, "labels": "all", "marks": []}, {"k": "fractionstrips", "dens": [1, 8]}],
+        [{"k": "numberline", "from": 0, "to": 1, "step": 1, "den": 8, "labels": "all", "marks": ["2/8", "7/8"]}, {"k": "lineplot", "from": 0, "to": 1, "den": 8, "data": ["2/8", "3/8", "4/8", "4/8", "6/8", "7/8"], "title": ""}, {"k": "fractionstrips", "dens": [1, 8], "line": "2/8"}],
+        [{"k": "numberline", "from": 0, "to": 2, "step": 1, "den": 8, "labels": "all", "marks": ["9/8"]}, {"k": "fractionstrips", "dens": [1, 8], "line": "9/8"}, {"k": "fractionbar", "den": 8, "shaded": 9, "labelParts": True}],
+    ],
+    "wedo": [
+        [{"k": "lineplot", "from": 0, "to": 2, "den": 4, "data": [], "title": "Water in bottles (liters)"}, {"k": "numberline", "from": 0, "to": 2, "step": 1, "den": 4, "labels": "all", "marks": []}, {"k": "fractionstrips", "dens": [1, 4]}],
+        [{"k": "numberline", "from": 0, "to": 2, "step": 1, "den": 4, "labels": "all", "marks": ["1/4", "7/4"]}, {"k": "lineplot", "from": 0, "to": 2, "den": 4, "data": ["1/4", "3/4", "3/4", "5/4", "7/4"], "title": ""}, {"k": "fractionstrips", "dens": [1, 4], "line": "1/4"}],
+        [{"k": "lineplot", "from": 0, "to": 1, "den": 8, "data": ["2/8", "4/8", "4/8", "5/8", "6/8", "6/8", "7/8"], "title": ""}, {"k": "numberline", "from": 0, "to": 1, "den": 8, "labels": "all"}, {"k": "tally", "cats": ["2/8", "4/8", "5/8", "6/8", "7/8"], "counts": [1, 2, 1, 2, 1]}],
+        [{"k": "numberline", "from": 0, "to": 1, "step": 1, "den": 8, "labels": "all", "marks": ["3/8", "7/8"]}, {"k": "lineplot", "from": 0, "to": 1, "den": 8, "data": ["3/8", "4/8", "4/8", "5/8", "7/8"], "title": ""}, {"k": "fractionstrips", "dens": [1, 8], "line": "3/8"}],
+    ],
+    "youdo": [
+        [{"k": "lineplot", "from": 0, "to": 1, "den": 8, "data": ["3/8", "5/8", "5/8", "5/8", "6/8", "7/8"], "title": "Shells (inches)"}, {"k": "numberline", "from": 0, "to": 1, "den": 8, "labels": "all"}, {"k": "tally", "cats": ["3/8", "5/8", "6/8", "7/8"], "counts": [1, 3, 1, 1]}],
+        [{"k": "lineplot", "from": 0, "to": 2, "den": 2, "data": [], "title": "Juice in jugs (liters)"}, {"k": "numberline", "from": 0, "to": 2, "step": 1, "den": 2, "labels": "all", "marks": []}, {"k": "fractionstrips", "dens": [1, 2]}],
+        [{"k": "numberline", "from": 0, "to": 1, "step": 1, "den": 8, "labels": "all", "marks": ["3/8", "7/8"]}, {"k": "lineplot", "from": 0, "to": 1, "den": 8, "data": ["3/8", "4/8", "5/8", "5/8", "7/8"], "title": ""}, {"k": "fractionstrips", "dens": [1, 8], "line": "3/8"}],
+        [{"k": "lineplot", "from": 0, "to": 1, "den": 8, "data": [], "title": "Seed lengths (inches)"}, {"k": "numberline", "from": 0, "to": 1, "step": 1, "den": 8, "labels": "all", "marks": []}, {"k": "fractionstrips", "dens": [1, 8]}],
+        [{"k": "numberline", "from": 0, "to": 1, "step": 1, "den": 8, "labels": "all", "marks": ["8/8"]}, {"k": "fractionstrips", "dens": [1, 8], "line": "8/8"}, {"k": "fractionbar", "den": 8, "shaded": 8, "labelParts": True}],
+        [{"k": "numberline", "from": 1, "to": 3, "step": 1, "den": 4, "labels": "all", "marks": ["5/4", "11/4"]}, {"k": "lineplot", "from": 1, "to": 3, "den": 4, "data": ["5/4", "6/4", "8/4", "9/4", "11/4"], "title": ""}, {"k": "fractionstrips", "dens": [1, 4], "line": "5/4"}],
+        [{"k": "numberline", "from": 0, "to": 3, "step": 1, "den": 8, "labels": "all", "marks": ["24/8"]}, {"k": "lineplot", "from": 0, "to": 1, "den": 8, "data": ["1/8", "3/8", "3/8", "4/8", "6/8", "7/8"], "title": "Laps"}, {"k": "fractionstrips", "dens": [1, 8], "line": "24/8"}],
+        [{"k": "lineplot", "from": 0, "to": 1, "den": 8, "data": ["2/8", "3/8", "3/8", "6/8"], "title": "Laps"}, {"k": "numberline", "from": 0, "to": 2, "step": 1, "den": 8, "labels": "all", "marks": ["14/8"]}, {"k": "fractionstrips", "dens": [1, 8], "line": "14/8"}],
+        [{"k": "numberline", "from": 0, "to": 1, "step": 1, "den": 8, "labels": "all", "marks": ["4/8", "7/8"]}, {"k": "lineplot", "from": 0, "to": 1, "den": 8, "data": ["2/8", "3/8", "4/8", "5/8", "5/8", "7/8"], "title": ""}, {"k": "fractionstrips", "dens": [1, 8], "line": "4/8"}],
+    ],
+    "exit": [
+        [{"k": "lineplot", "from": 0, "to": 1, "den": 8, "data": [], "title": "Pin lengths (inches)"}, {"k": "numberline", "from": 0, "to": 1, "step": 1, "den": 8, "labels": "all", "marks": []}, {"k": "fractionstrips", "dens": [1, 8]}],
+        [{"k": "numberline", "from": 0, "to": 1, "step": 1, "den": 8, "labels": "all", "marks": ["2/8", "6/8"]}, {"k": "lineplot", "from": 0, "to": 1, "den": 8, "data": ["2/8", "3/8", "3/8", "6/8"], "title": ""}, {"k": "fractionstrips", "dens": [1, 8], "line": "2/8"}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "barmodel", "mode": "share", "total": 72, "groups": 8, "each": "?", "answer": 9}, {"k": "pvchart", "digits": "72"}),
+        ({"k": "fractionbar", "den": 10, "shaded": 3}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "marks": [0.3]}),
+        ([{"k": "base10", "a": 402, "b": 156, "op": "-"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "402"}], {"k": "numberline", "from": 150, "to": 410, "step": 10, "labels": "ends", "open": True, "jumps": [[156, 200, "44"], [200, 402, "202"]]}),
+        ([{"k": "fractionofset", "total": 35, "num": 1, "den": 5}, {"k": "barmodel", "mode": "share", "total": 35, "groups": 5, "each": "?", "answer": 7}], {"k": "fractionbar", "den": 5, "shaded": 1, "labelParts": True}),
+    ],
+    "prereq": [
+        ({"k": "fractionbar", "den": 8, "shaded": 5, "labelParts": True}, {"k": "fractionbar", "den": 8, "shaded": 5, "labelParts": True}),
+        ({"k": "lineplot", "from": 0, "to": 1, "den": 4, "data": ["1/4", "2/4", "2/4", "3/4", "2/4"], "title": ""}, {"k": "tally", "cats": ["1/4", "2/4", "3/4"], "counts": [1, 3, 1]}),
+        ({"k": "fractionbar", "den": 8, "shaded": 7, "labelParts": True}, {"k": "numberline", "from": 0, "to": 1, "step": 1, "den": 8, "labels": "all", "marks": ["7/8", "4/8"]}),
+    ],
+    "ido": [
+        ([{"k": "fractionstrips", "dens": [1, 8]}, {"k": "lineplot", "from": 0, "to": 1, "den": 8, "data": ["1/8", "3/8", "3/8", "5/8", "3/8", "7/8"], "title": "Bug lengths (inches)"}], {"k": "lineplot", "from": 0, "to": 1, "den": 8, "data": ["1/8", "3/8", "3/8", "5/8", "3/8", "7/8"], "title": "Bug lengths (inches)"}),
+        ([{"k": "fractionstrips", "dens": [1, 8], "line": "2/8"}, {"k": "numberline", "from": 0, "to": 1, "step": 1, "den": 8, "labels": "all", "marks": ["2/8", "7/8"]}], {"k": "numberline", "from": 0, "to": 1, "step": 1, "den": 8, "labels": "all", "marks": ["2/8", "7/8"]}),
+        ([{"k": "fractionstrips", "dens": [1, 8], "line": "9/8"}, {"k": "fractionbar", "den": 8, "shaded": 9, "labelParts": True}], {"k": "numberline", "from": 0, "to": 2, "step": 1, "den": 8, "labels": "all", "jumps": [[0, "3/8", "3/8"], ["3/8", "6/8", "3/8"], ["6/8", "9/8", "3/8"]]}),
+    ],
+    "wedo": [
+        ([{"k": "fractionstrips", "dens": [1, 4]}, {"k": "lineplot", "from": 0, "to": 2, "den": 4, "data": ["1/4", "2/4", "2/4", "3/4", "4/4", "5/4"], "title": "Water in bottles (liters)"}], {"k": "lineplot", "from": 0, "to": 2, "den": 4, "data": ["1/4", "2/4", "2/4", "3/4", "4/4", "5/4"], "title": "Water in bottles (liters)"}),
+        ([{"k": "fractionstrips", "dens": [1, 4], "line": "1/4"}, {"k": "numberline", "from": 0, "to": 2, "step": 1, "den": 4, "labels": "all", "marks": ["1/4", "1 3/4"]}], {"k": "numberline", "from": 0, "to": 2, "step": 1, "den": 4, "labels": "all", "marks": ["1/4", "1 3/4"]}),
+        ({"k": "lineplot", "from": 0, "to": 1, "den": 8, "data": ["2/8", "4/8", "4/8", "5/8", "6/8", "6/8", "7/8"], "title": ""}, {"k": "numberline", "from": 0, "to": 1, "den": 8, "labels": "all"}),
+        ([{"k": "fractionstrips", "dens": [1, 8], "line": "3/8"}, {"k": "numberline", "from": 0, "to": 1, "step": 1, "den": 8, "labels": "all", "marks": ["3/8", "7/8"]}], {"k": "numberline", "from": 0, "to": 1, "step": 1, "den": 8, "labels": "all", "marks": ["3/8", "7/8"]}),
+    ],
+    "youdo": [
+        ({"k": "lineplot", "from": 0, "to": 1, "den": 8, "data": ["3/8", "5/8", "5/8", "5/8", "6/8", "7/8"], "title": ""}, {"k": "lineplot", "from": 0, "to": 1, "den": 8, "data": ["3/8", "5/8", "5/8", "5/8", "6/8", "7/8"], "title": "Shells (inches)"}),
+        ([{"k": "fractionstrips", "dens": [1, 2]}, {"k": "lineplot", "from": 0, "to": 2, "den": 2, "data": ["1/2", "2/2", "2/2", "3/2", "4/2", "2/2"], "title": "Juice in jugs (liters)"}], {"k": "lineplot", "from": 0, "to": 2, "den": 2, "data": ["1/2", "2/2", "2/2", "3/2", "4/2", "2/2"], "title": "Juice in jugs (liters)"}),
+        ([{"k": "fractionstrips", "dens": [1, 8], "line": "3/8"}, {"k": "numberline", "from": 0, "to": 1, "step": 1, "den": 8, "labels": "all", "marks": ["3/8", "7/8"]}], {"k": "numberline", "from": 0, "to": 1, "step": 1, "den": 8, "labels": "all", "marks": ["3/8", "7/8"]}),
+        ([{"k": "fractionstrips", "dens": [1, 8]}, {"k": "lineplot", "from": 0, "to": 1, "den": 8, "data": ["2/8", "4/8", "4/8", "5/8", "7/8", "4/8"], "title": "Seed lengths (inches)"}], {"k": "lineplot", "from": 0, "to": 1, "den": 8, "data": ["2/8", "4/8", "4/8", "5/8", "7/8", "4/8"], "title": "Seed lengths (inches)"}),
+        ([{"k": "fractionstrips", "dens": [1, 8], "line": "8/8"}, {"k": "fractionbar", "den": 8, "shaded": 8, "labelParts": True}], {"k": "numberline", "from": 0, "to": 1, "step": 1, "den": 8, "labels": "all", "jumps": [[0, "2/8", "2/8"], ["2/8", "4/8", "2/8"], ["4/8", "6/8", "2/8"], ["6/8", "8/8", "2/8"]]}),
+        ([{"k": "fractionstrips", "dens": [1, 4], "line": "5/4"}, {"k": "numberline", "from": 1, "to": 3, "step": 1, "den": 4, "labels": "all", "marks": ["1 1/4", "2 3/4"]}], {"k": "numberline", "from": 1, "to": 3, "step": 1, "den": 4, "labels": "all", "marks": ["1 1/4", "2 3/4"]}),
+        ({"k": "lineplot", "from": 0, "to": 1, "den": 8, "data": ["1/8", "3/8", "3/8", "4/8", "6/8", "7/8"], "title": "Laps"}, {"k": "numberline", "from": 0, "to": 3, "step": 1, "den": 8, "labels": "all", "marks": ["24/8"]}),
+        ({"k": "lineplot", "from": 0, "to": 1, "den": 8, "data": ["2/8", "3/8", "3/8", "6/8"], "title": "Laps"}, {"k": "numberline", "from": 0, "to": 2, "step": 1, "den": 8, "labels": "all", "marks": ["14/8"]}),
+        ({"k": "numberline", "from": 0, "to": 1, "step": 1, "den": 8, "labels": "all", "marks": ["4/8", "7/8"]}, {"k": "numberline", "from": 0, "to": 1, "step": 1, "den": 8, "labels": "all", "marks": ["4/8", "7/8"]}),
+    ],
+    "exit": [
+        ([{"k": "fractionstrips", "dens": [1, 8]}, {"k": "lineplot", "from": 0, "to": 1, "den": 8, "data": ["1/8", "4/8", "4/8", "6/8"], "title": "Pin lengths (inches)"}], {"k": "lineplot", "from": 0, "to": 1, "den": 8, "data": ["1/8", "4/8", "4/8", "6/8"], "title": "Pin lengths (inches)"}),
+        ([{"k": "fractionstrips", "dens": [1, 8], "line": "2/8"}, {"k": "numberline", "from": 0, "to": 1, "step": 1, "den": 8, "labels": "all", "marks": ["2/8", "6/8"]}], {"k": "numberline", "from": 0, "to": 1, "step": 1, "den": 8, "labels": "all", "marks": ["2/8", "6/8"]}),
+    ],
+})
+# ---- end best tools ----

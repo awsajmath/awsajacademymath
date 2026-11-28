@@ -384,3 +384,84 @@ L["warm4_guides"] = [
        support=_sup(["Build 6,305 with counters.", "Count the hundreds counters: 3. 3 hundreds = 300."], ["Part-whole: 6,305 = 6,000 + 300 + 5."],
                     "“The place tells what the digit is worth.”", [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "6,305"}, {"k": "partwhole", "whole": 6305, "parts": [6000, 300, 5]}])),
 ]
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "hit": [6, 8]}, {"k": "array", "rows": 6, "cols": 8, "split": 5, "showTotal": True}, {"k": "column", "op": "x", "a": "6", "b": "8"}],
+        [{"k": "clock", "time": "2:30", "to": "3:10"}, {"k": "timeline", "start": "2:30", "end": "3:10", "ticks": 5}],
+        [{"k": "column", "op": "+", "a": "458", "b": "375", "mode": "steps"}, {"k": "base10", "a": 458, "b": 375, "op": "+"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "458"}],
+        [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "6,305"}, {"k": "arrowcards", "n": 6305, "split": True}, {"k": "numberline", "from": 6000, "to": 7000, "step": 100, "labels": "ends", "marks": [6305]}],
+    ],
+    "prereq": [
+        [{"k": "array", "rows": 3, "cols": 5, "showTotal": True}, {"k": "barbuilder", "story": "Look at the groups. 5 + 5 + 5 = × 5 =", "target": {"mode": "equal", "groups": 3, "each": 5, "total": 15}}, {"k": "column", "op": "+", "a": "5", "b": "5"}],
+        [{"k": "multchart", "col": 4}, {"k": "column", "op": "x", "a": "6", "b": "4"}, {"k": "array", "rows": 6, "cols": 4, "showTotal": True}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "8", "value": 8}, {"label": "double", "value": 16}]}, {"k": "barbuilder", "story": "Double 8 = 2 × 8 =", "target": {"mode": "compare", "bars": [{"label": "8", "value": 8}, {"label": "double", "value": 16}]}}, {"k": "column", "op": "x", "a": "2", "b": "8"}],
+    ],
+    "ido": [
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Ali", "value": 3}, {"label": "Ben", "value": 12}]}, {"k": "barbuilder", "story": "Ali has 3 cards. Ben has 4 times as many cards as Ali.", "target": {"mode": "compare", "bars": [{"label": "Ali", "value": 3}, {"label": "Ben", "value": 12}]}}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "7", "value": 7}, {"label": "35", "value": 35}]}, {"k": "barbuilder", "story": "35 = 5 × 7. Say it two ways.", "target": {"mode": "compare", "bars": [{"label": "7", "value": 7}, {"label": "35", "value": 35}]}}, {"k": "column", "op": "x", "a": "5", "b": "7"}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "4", "value": 4}, {"label": "24", "value": 24}]}, {"k": "barbuilder", "story": "24 is 6 times as many as 4. Write the equation.", "target": {"mode": "compare", "bars": [{"label": "4", "value": 4}, {"label": "24", "value": 24}]}}],
+    ],
+    "wedo": [
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Red", "value": 2}, {"label": "Blue", "value": 10}]}, {"k": "barbuilder", "story": "Write a sentence and an equation.", "target": {"mode": "compare", "bars": [{"label": "Red", "value": 2}, {"label": "Blue", "value": 10}]}}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "6", "value": 6}, {"label": "18", "value": 18}]}, {"k": "barbuilder", "story": "18 = 3 × 6. Write two sentences.", "target": {"mode": "compare", "bars": [{"label": "6", "value": 6}, {"label": "18", "value": 18}]}}, {"k": "column", "op": "x", "a": "3", "b": "6"}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Pen", "value": 4}, {"label": "Book", "value": 20}]}, {"k": "barbuilder", "story": "A pen costs QR 4. A book costs 5 times as much as the pen. How much is the book?", "target": {"mode": "compare", "bars": [{"label": "Pen", "value": 4}, {"label": "Book", "value": 20}]}}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "4", "value": 4}, {"label": "12", "value": 12}]}, {"k": "barbuilder", "story": "Which bars show “12 is 3 times as many as 4”?", "target": {"mode": "compare", "bars": [{"label": "4", "value": 4}, {"label": "12", "value": 12}]}}],
+    ],
+    "youdo": [
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "7", "value": 7}, {"label": "28", "value": 28}]}, {"k": "barbuilder", "story": "Write the equation.", "target": {"mode": "compare", "bars": [{"label": "7", "value": 7}, {"label": "28", "value": 28}]}}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "5", "value": 5}, {"label": "20", "value": 20}]}, {"k": "barbuilder", "story": "20 = 4 × 5. Finish the sentence.", "target": {"mode": "compare", "bars": [{"label": "5", "value": 5}, {"label": "20", "value": 20}]}}, {"k": "column", "op": "x", "a": "4", "b": "5"}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "5", "value": 5}, {"label": "15", "value": 15}]}, {"k": "barbuilder", "story": "15 is 3 times as many as 5. Circle the equation.", "target": {"mode": "compare", "bars": [{"label": "5", "value": 5}, {"label": "15", "value": 15}]}}],
+        [{"k": "multchart", "col": 7}, {"k": "barbuilder", "story": "42 = 6 × 7. Write two sentences.", "target": {"mode": "compare", "bars": [{"label": "7", "value": 7}, {"label": "42", "value": 42}]}}, {"k": "column", "op": "x", "a": "6", "b": "7"}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Kim", "value": 8}, {"label": "Joe", "value": 32}]}, {"k": "barbuilder", "story": "Kim has QR 8. Joe has 4 times as much money. How much does Joe have?", "target": {"mode": "compare", "bars": [{"label": "Kim", "value": 8}, {"label": "Joe", "value": 32}]}}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Mia", "value": 7}, {"label": "Leo", "value": 21}]}, {"k": "barbuilder", "story": "Mia has 7 stickers. Leo has 3 times as many. Shade the bars. Write the equation.", "target": {"mode": "compare", "bars": [{"label": "Mia", "value": 7}, {"label": "Leo", "value": 21}]}}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "4", "value": 4}, {"label": "12", "value": 12}]}, {"k": "barbuilder", "story": "Tiny says: “12 = 3 × 4 means 12 is 3 more than 4.” Is it true or false?", "target": {"mode": "compare", "bars": [{"label": "4", "value": 4}, {"label": "12", "value": 12}]}}, {"k": "column", "op": "x", "a": "3", "b": "4"}],
+        [{"k": "multchart", "col": 8}, {"k": "array", "rows": 7, "cols": 8, "showTotal": True}, {"k": "countingstick", "step": 8}],
+    ],
+    "exit": [
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "5", "value": 5}, {"label": "30", "value": 30}]}, {"k": "barbuilder", "story": "Write two sentences for 30 = 6 × 5.", "target": {"mode": "compare", "bars": [{"label": "5", "value": 5}, {"label": "30", "value": 30}]}}, {"k": "column", "op": "x", "a": "6", "b": "5"}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "9", "value": 9}, {"label": "36", "value": 36}]}, {"k": "barbuilder", "story": "A puppy weighs 9 pounds. A big dog weighs 4 times as much. Write an equation. How much does the big dog weigh?", "target": {"mode": "compare", "bars": [{"label": "9", "value": 9}, {"label": "36", "value": 36}]}}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 6, "cols": 8, "split": 5, "showTotal": True}, {"k": "array", "rows": 6, "cols": 8, "split": 5, "showTotal": True}),
+        ({"k": "clock", "time": "2:30", "to": "3:10"}, [{"k": "timeline", "start": "2:30", "end": "3:10", "ticks": 5}, {"k": "clock", "time": "2:30", "to": "3:10"}]),
+        ([{"k": "base10", "a": 458, "b": 375, "op": "+"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "458"}], {"k": "numberline", "from": 450, "to": 840, "open": True, "jumps": [[458, 758, "+300"], [758, 833, "+75"]]}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "6,305"}, {"k": "partwhole", "whole": 6305, "parts": [6000, 300, 5]}),
+    ],
+    "prereq": [
+        ({"k": "array", "rows": 3, "cols": 5, "showTotal": True}, {"k": "array", "rows": 3, "cols": 5, "showTotal": True}),
+        ({"k": "array", "rows": 6, "cols": 4, "showTotal": True}, {"k": "array", "rows": 6, "cols": 4, "showTotal": True}),
+        ({"k": "array", "rows": 8, "cols": 2, "showTotal": True}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 8, "total": 16}),
+    ],
+    "ido": [
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "3", "value": 3}, {"label": "12", "value": 12}]}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 3, "total": 12}),
+        ({"k": "array", "rows": 7, "cols": 5, "showTotal": True}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "7", "value": 7}, {"label": "35", "value": 35}]}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "4", "value": 4}, {"label": "24", "value": 24}]}, {"k": "barmodel", "mode": "equal", "groups": 6, "each": 4, "total": 24}),
+    ],
+    "wedo": [
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "2", "value": 2}, {"label": "10", "value": 10}]}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 2, "total": 10}),
+        ({"k": "array", "rows": 6, "cols": 3, "showTotal": True}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "6", "value": 6}, {"label": "18", "value": 18}]}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "4", "value": 4}, {"label": "20", "value": 20}]}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 4, "total": 20}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "4", "value": 4}, {"label": "12", "value": 12}]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "4", "value": 4}, {"label": "12", "value": 12}]}),
+    ],
+    "youdo": [
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "7", "value": 7}, {"label": "28", "value": 28}]}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 7, "total": 28}),
+        ({"k": "array", "rows": 5, "cols": 4, "showTotal": True}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "5", "value": 5}, {"label": "20", "value": 20}]}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "5", "value": 5}, {"label": "15", "value": 15}]}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 5, "total": 15}),
+        ({"k": "array", "rows": 7, "cols": 6, "showTotal": True}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "7", "value": 7}, {"label": "42", "value": 42}]}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "8", "value": 8}, {"label": "32", "value": 32}]}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 8, "total": 32}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "7", "value": 7}, {"label": "21", "value": 21}]}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 7, "total": 21}),
+        ({"k": "array", "rows": 4, "cols": 3, "showTotal": True}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "4", "value": 4}, {"label": "12", "value": 12}]}),
+        ({"k": "array", "rows": 7, "cols": 8, "showTotal": True}, {"k": "array", "rows": 7, "cols": 8, "showTotal": True}),
+    ],
+    "exit": [
+        ({"k": "array", "rows": 5, "cols": 6, "showTotal": True}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "5", "value": 5}, {"label": "30", "value": 30}]}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "9", "value": 9}, {"label": "36", "value": 36}]}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 9, "total": 36}),
+    ],
+})
+# ---- end best tools ----

@@ -288,3 +288,84 @@ L["warm4_guides"] = [
 from defs._gapg1 import set_tools as _set_tools  # noqa: E402
 _set_tools(L, "prereq", 1, [{"k": "shapes2d", "shapes": ["rectangle"], "show": ["symmetry"]}, {"k": "grid", "cols": 6, "rows": 6}])
 _set_tools(L, "youdo", 1, [{"k": "grid", "cols": 8, "rows": 8}, {"k": "shapes2d", "shapes": ["kite"], "show": ["symmetry"]}])
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 9, "hit": [7, 9]}, {"k": "array", "rows": 9, "cols": 7, "showTotal": True}, {"k": "countingstick", "step": 9}],
+        [{"k": "numberline", "from": 0, "to": 20, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"]]}, {"k": "hundred", "end": 100, "shade": [0, 5, 10, 15, 20], "window": [1, 20]}, {"k": "ruletable", "rule": "+ 5", "inputs": [0, 5, 10, 15], "outputs": [5, 10, 15, 20]}],
+        [{"k": "angle", "deg": 120}, {"k": "protractor", "deg": 120}],
+        [{"k": "decimalgrid", "shaded": 25}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.25"}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 2, "labels": "ends", "marks": ["0.25"]}],
+    ],
+    "prereq": [
+        [{"k": "shapes2d", "shapes": ["square"], "show": ["symmetry"]}, {"k": "symmetry", "shape": "square", "line": "vertical"}, {"k": "geoboard", "size": 5}],
+        [{"k": "shapes2d", "shapes": ["rectangle"], "show": ["symmetry"]}, {"k": "symmetry", "shape": "rectangle", "line": "vertical"}, {"k": "grid", "cols": 6, "rows": 6}],
+        [{"k": "shapes2d", "shapes": ["hexagon"], "show": ["symmetry"]}, {"k": "symmetry", "shape": "hexagon", "line": "vertical"}, {"k": "geoboard", "size": 5}],
+    ],
+    "ido": [
+        [{"k": "shapes2d", "shapes": ["rectangle"], "show": ["symmetry"]}, {"k": "symmetry", "shape": "rectangle", "line": "vertical"}, {"k": "geoboard", "size": 5}],
+        [{"k": "shapes2d", "shapes": ["right triangle"], "show": ["symmetry"]}, {"k": "symmetry", "shape": "right triangle", "line": "vertical"}, {"k": "geoboard", "size": 5}],
+        [{"k": "shapes2d", "shapes": ["square"], "show": ["symmetry"]}, {"k": "symmetry", "shape": "square", "line": "vertical"}, {"k": "geoboard", "size": 5}],
+    ],
+    "wedo": [
+        [{"k": "grid", "cols": 8, "rows": 6}, {"k": "symmetry", "line": "vertical", "complete": True}],
+        [{"k": "shapes2d", "shapes": ["right triangle", "rectangle", "parallelogram", "octagon"], "show": ["symmetry"]}, {"k": "symmetry", "shape": "right triangle", "line": "vertical"}, {"k": "geoboard", "size": 5}],
+        [{"k": "shapes2d", "shapes": ["circle", "trapezoid", "octagon", "rhombus"], "show": ["symmetry"]}, {"k": "symmetry", "shape": "circle", "line": "vertical"}, {"k": "geoboard", "size": 5}],
+        [{"k": "shapes2d", "shapes": ["rectangle"], "show": ["symmetry"]}, {"k": "symmetry", "shape": "rectangle", "line": "vertical"}, {"k": "geoboard", "size": 5}],
+    ],
+    "youdo": [
+        [{"k": "shapes2d", "shapes": ["triangle"], "show": ["symmetry"]}, {"k": "symmetry", "shape": "triangle", "line": "vertical"}, {"k": "geoboard", "size": 5}],
+        [{"k": "grid", "cols": 8, "rows": 8}, {"k": "symmetry", "line": "vertical", "complete": True}, {"k": "shapes2d", "shapes": ["kite"], "show": ["symmetry"]}],
+        [{"k": "grid", "cols": 8, "rows": 6}, {"k": "symmetry", "line": "vertical", "complete": True}],
+        [{"k": "shapes2d", "shapes": ["hexagon"], "show": ["symmetry"]}, {"k": "symmetry", "shape": "hexagon", "line": "vertical"}, {"k": "geoboard", "size": 5}],
+        [{"k": "shapes2d", "shapes": ["pentagon"], "show": ["symmetry"]}, {"k": "symmetry", "shape": "pentagon", "line": "vertical"}, {"k": "geoboard", "size": 5}],
+        [{"k": "shapes2d", "shapes": ["kite", "square", "hexagon"], "show": ["symmetry"]}, {"k": "symmetry", "shape": "kite", "line": "vertical"}, {"k": "geoboard", "size": 5}],
+        [{"k": "grid", "cols": 9, "rows": 7}, {"k": "symmetry", "line": "vertical", "complete": True}],
+        [{"k": "shapes2d", "shapes": ["parallelogram"], "show": ["symmetry"]}, {"k": "symmetry", "shape": "parallelogram", "line": "vertical"}, {"k": "geoboard", "size": 5}],
+    ],
+    "exit": [
+        [{"k": "grid", "cols": 8, "rows": 8}, {"k": "symmetry", "line": "vertical", "complete": True}],
+        [{"k": "shapes2d", "shapes": ["right triangle"], "show": ["symmetry"]}, {"k": "symmetry", "shape": "right triangle", "line": "vertical"}, {"k": "geoboard", "size": 5}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 9, "cols": 7, "showTotal": True}, {"k": "array", "rows": 9, "cols": 7, "showTotal": True}),
+        ({"k": "numberline", "from": 0, "to": 20, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"]]}, {"k": "hundred", "end": 100, "shade": [0, 5, 10, 15, 20], "window": [1, 20]}),
+        ({"k": "angle", "deg": 120}, {"k": "angle", "deg": 120}),
+        ({"k": "decimalgrid", "shaded": 25}, {"k": "decimalgrid", "shaded": 25}),
+    ],
+    "prereq": [
+        ([{"k": "symmetry", "shape": "square", "line": "vertical"}, {"k": "shapes2d", "shapes": ["square"], "show": ["symmetry"]}], {"k": "shapes2d", "shapes": ["square"], "show": ["symmetry"]}),
+        ({"k": "shapes2d", "shapes": ["rectangle"], "show": ["symmetry"]}, {"k": "shapes2d", "shapes": ["rectangle"], "show": ["symmetry"]}),
+        ({"k": "shapes2d", "shapes": ["hexagon"], "show": ["symmetry"]}, [{"k": "symmetry", "shape": "hexagon", "line": "vertical"}, {"k": "shapes2d", "shapes": ["hexagon"], "show": ["symmetry"]}]),
+    ],
+    "ido": [
+        ([{"k": "symmetry", "shape": "rectangle", "line": "vertical"}, {"k": "shapes2d", "shapes": ["rectangle"], "show": ["symmetry"]}], {"k": "shapes2d", "shapes": ["rectangle"], "show": ["symmetry"]}),
+        ([{"k": "symmetry", "shape": "right triangle", "line": "vertical"}, {"k": "shapes2d", "shapes": ["right triangle"], "show": ["symmetry"]}], {"k": "shapes2d", "shapes": ["right triangle"], "show": ["symmetry"]}),
+        ([{"k": "symmetry", "shape": "square", "line": "vertical"}, {"k": "shapes2d", "shapes": ["square"], "show": ["symmetry"]}], {"k": "shapes2d", "shapes": ["square"], "show": ["symmetry"]}),
+    ],
+    "wedo": [
+        ({"k": "areatiles", "cols": 8, "rows": 6}, {"k": "grid", "cols": 8, "rows": 6}),
+        ([{"k": "symmetry", "shape": "right triangle", "line": "vertical"}, {"k": "shapes2d", "shapes": ["right triangle", "rectangle", "parallelogram", "octagon"], "show": ["symmetry"]}], {"k": "shapes2d", "shapes": ["right triangle", "rectangle", "parallelogram", "octagon"], "show": ["symmetry"]}),
+        ([{"k": "symmetry", "shape": "circle", "line": "vertical"}, {"k": "shapes2d", "shapes": ["circle", "trapezoid", "octagon", "rhombus"], "show": ["symmetry"]}], {"k": "shapes2d", "shapes": ["circle", "trapezoid", "octagon", "rhombus"], "show": ["symmetry"]}),
+        ([{"k": "symmetry", "shape": "rectangle", "line": "vertical"}, {"k": "shapes2d", "shapes": ["rectangle"], "show": ["symmetry"]}], {"k": "shapes2d", "shapes": ["rectangle"], "show": ["symmetry"]}),
+    ],
+    "youdo": [
+        ([{"k": "symmetry", "shape": "triangle", "line": "vertical"}, {"k": "shapes2d", "shapes": ["triangle"], "show": ["symmetry"]}], {"k": "shapes2d", "shapes": ["triangle"], "show": ["symmetry"]}),
+        ([{"k": "symmetry", "line": "vertical", "complete": True}, {"k": "shapes2d", "shapes": ["kite"], "show": ["symmetry"]}], {"k": "grid", "cols": 8, "rows": 8}),
+        ({"k": "areatiles", "cols": 8, "rows": 6}, {"k": "grid", "cols": 8, "rows": 6}),
+        ([{"k": "symmetry", "shape": "hexagon", "line": "vertical"}, {"k": "shapes2d", "shapes": ["hexagon"], "show": ["symmetry"]}], {"k": "shapes2d", "shapes": ["hexagon"], "show": ["symmetry"]}),
+        ([{"k": "symmetry", "shape": "pentagon", "line": "vertical"}, {"k": "shapes2d", "shapes": ["pentagon"], "show": ["symmetry"]}], {"k": "shapes2d", "shapes": ["pentagon"], "show": ["symmetry"]}),
+        ([{"k": "symmetry", "shape": "kite", "line": "vertical"}, {"k": "shapes2d", "shapes": ["kite", "square", "hexagon"], "show": ["symmetry"]}], {"k": "shapes2d", "shapes": ["kite", "square", "hexagon"], "show": ["symmetry"]}),
+        ([{"k": "symmetry", "line": "vertical", "complete": True}, {"k": "grid", "cols": 9, "rows": 7}], {"k": "grid", "cols": 9, "rows": 7}),
+        ([{"k": "symmetry", "shape": "parallelogram", "line": "vertical"}, {"k": "shapes2d", "shapes": ["parallelogram"], "show": ["symmetry"]}], {"k": "shapes2d", "shapes": ["parallelogram"], "show": ["symmetry"]}),
+    ],
+    "exit": [
+        ([{"k": "symmetry", "line": "vertical", "complete": True}, {"k": "grid", "cols": 8, "rows": 8}], {"k": "grid", "cols": 8, "rows": 8}),
+        ([{"k": "symmetry", "shape": "right triangle", "line": "vertical"}, {"k": "shapes2d", "shapes": ["right triangle"], "show": ["symmetry"]}], {"k": "shapes2d", "shapes": ["right triangle"], "show": ["symmetry"]}),
+    ],
+})
+# ---- end best tools ----

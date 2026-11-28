@@ -346,3 +346,84 @@ L["warm4_guides"] = [
 
 # R7 (page cap: answer-sized boxes made the sheet longer; the last I Do is taught on the slides only)
 L["ido"][-1]["sheet"] = False
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 9, "hit": [6, 9]}, {"k": "array", "rows": 9, "cols": 6, "showTotal": True}, {"k": "countingstick", "step": 9}],
+        [{"k": "fractionlines", "dens": [3, 6], "marks": ["2/3"]}, {"k": "fractionstrips", "dens": [1, 3, 6], "line": "2/3"}, {"k": "fractionbar", "den": 6, "shaded": 4}],
+        [{"k": "numberline", "from": 0, "to": 100, "step": 25, "labels": "all", "jumps": [[0, 25, "+25"], [25, 50, "+25"], [50, 75, "+25"], [75, 100, "+25"]]}, {"k": "hundred", "end": 100, "shade": [0, 25, 50, 75, 100], "window": [1, 100]}, {"k": "ruletable", "rule": "+ 25", "inputs": [0, 25, 50, 75], "outputs": [25, 50, 75, 100]}],
+        [{"k": "grid", "cols": 8, "rows": 6}, {"k": "array", "rows": 6, "cols": 8, "showTotal": True}, {"k": "areatiles", "cols": 8, "rows": 6}],
+    ],
+    "prereq": [
+        [{"k": "column", "op": "-", "a": 7114, "b": 2009}, {"k": "numberline", "from": 7000, "to": 8000, "step": 100, "labels": "ends", "marks": [7114]}, {"k": "base10", "a": 7114, "b": 2009, "op": "-"}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Dora", "value": 45}, {"label": "Teddy", "value": 30}], "diff": "?"}, {"k": "barbuilder", "story": "Find the difference between 45 and 30.", "target": {"mode": "compare", "bars": [{"label": "Dora", "value": 45}, {"label": "Teddy", "value": 30}], "diff": "?"}}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [150, 130]}, {"k": "barbuilder", "story": "Find the whole.", "target": {"mode": "partwhole", "whole": "?", "parts": [150, 130]}}],
+    ],
+    "ido": [
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Monday", "value": 38}, {"label": "Tuesday", "value": 44}], "diff": "?"}, {"k": "barbuilder", "story": "Eva reads 38 pages on Monday. On Tuesday Eva reads 6 pages more. Find the pages Eva reads altogether.", "target": {"mode": "compare", "bars": [{"label": "Monday", "value": 38}, {"label": "Tuesday", "value": 44}], "diff": "?"}}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Monday", "value": 652}, {"label": "Tuesday", "value": 348}], "diff": "?"}, {"k": "barbuilder", "story": "652 people visit the museum on Monday. On Tuesday 304 fewer people visit. Find the people on both days.", "target": {"mode": "compare", "bars": [{"label": "Monday", "value": 652}, {"label": "Tuesday", "value": 348}], "diff": "?"}}, {"k": "column", "op": "-", "a": 652, "b": 304}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Adults", "value": 7114}, {"label": "Children", "value": 5105}], "diff": "?"}, {"k": "barbuilder", "story": "There are 7,114 adults at a match. There are 2,009 fewer children than adults. Tiny says there are 9,123 people. Is Tiny correct?", "target": {"mode": "compare", "bars": [{"label": "Adults", "value": 7114}, {"label": "Children", "value": 5105}], "diff": "?"}}, {"k": "column", "op": "-", "a": 7114, "b": 2009}],
+    ],
+    "wedo": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": 2900, "parts": [800, "?"]}, {"k": "barbuilder", "story": "Two numbers have a total of 2,900. One number is 800. Find the difference between the numbers.", "target": {"mode": "partwhole", "whole": 2900, "parts": [800, "?"]}}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 1000, "parts": [349, 199, "?"]}, {"k": "barbuilder", "story": "Mo has QR 1,000. Mo buys a TV for QR 349 and a game for QR 199. Can Mo buy a phone for QR 479?", "target": {"mode": "partwhole", "whole": 1000, "parts": [349, 199, "?"]}}, {"k": "coins", "bills": [100, 100, 100, 100, 50], "price": "QR 479"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 15600, "parts": [9050, "?"]}, {"k": "barbuilder", "story": "There are 15,600 people at a concert. 9,050 are adults. The rest are children. Find how many more adults than children.", "target": {"mode": "partwhole", "whole": 15600, "parts": [9050, "?"]}}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Boys", "value": 580}, {"label": "Girls", "value": 620}], "diff": "?"}, {"k": "barbuilder", "story": "There are 1,200 students. There are 40 more girls than boys. Tiny says 600 boys and 640 girls. True or false?", "target": {"mode": "compare", "bars": [{"label": "Boys", "value": 580}, {"label": "Girls", "value": 620}], "diff": "?"}}],
+    ],
+    "youdo": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": 123, "parts": [38, 44, "?"]}, {"k": "barbuilder", "story": "A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left.", "target": {"mode": "partwhole", "whole": 123, "parts": [38, 44, "?"]}}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Ali", "value": 250}, {"label": "Ben", "value": 325}], "diff": "?"}, {"k": "barbuilder", "story": "Ali has 250 stickers. Ben has 75 more stickers than Ali. Find the stickers altogether.", "target": {"mode": "compare", "bars": [{"label": "Ali", "value": 250}, {"label": "Ben", "value": 325}], "diff": "?"}}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 900, "parts": [350, "?"]}, {"k": "barbuilder", "story": "Find the missing part. Then find the difference between the parts.", "target": {"mode": "partwhole", "whole": 900, "parts": [350, "?"]}}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 1800, "parts": [465, 420, 120, "?"]}, {"k": "barbuilder", "story": "Each family has QR 1,800. Find which family has more money left. Find how much more.", "target": {"mode": "partwhole", "whole": 1800, "parts": [465, 420, 120, "?"]}}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 1450, "parts": [638, "?"]}, {"k": "barbuilder", "story": "A school has 1,450 students. 638 are girls. Find how many more boys than girls.", "target": {"mode": "partwhole", "whole": 1450, "parts": [638, "?"]}}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 4600, "parts": [1900, "?"]}, {"k": "barbuilder", "story": "Two numbers have a total of 4,600. One number is 1,900. Find the difference.", "target": {"mode": "partwhole", "whole": 4600, "parts": [1900, "?"]}}],
+        [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 250, "total": 1000}, {"k": "barbuilder", "story": "Jack has 2 times as many stickers as Whitney. Amir has 100 fewer than Whitney. They have 900 stickers altogether. Find each.", "target": {"mode": "equal", "groups": 4, "each": 250, "total": 1000}}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 2642}, {"label": "B", "value": 3842}], "diff": "?"}, {"k": "barbuilder", "story": "Two numbers have a difference of 1,200 and a total of 6,484. Find the two numbers.", "target": {"mode": "compare", "bars": [{"label": "A", "value": 2642}, {"label": "B", "value": 3842}], "diff": "?"}}],
+    ],
+    "exit": [
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Monday", "value": 45}, {"label": "Tuesday", "value": 53}], "diff": "?"}, {"k": "barbuilder", "story": "Huda runs 45 laps on Monday. On Tuesday Huda runs 8 laps more. Find the laps altogether.", "target": {"mode": "compare", "bars": [{"label": "Monday", "value": 45}, {"label": "Tuesday", "value": 53}], "diff": "?"}}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 3500, "parts": [900, "?"]}, {"k": "barbuilder", "story": "Two numbers have a total of 3,500. One number is 900. Find the difference between the numbers.", "target": {"mode": "partwhole", "whole": 3500, "parts": [900, "?"]}}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 9, "cols": 6, "showTotal": True}, {"k": "array", "rows": 9, "cols": 6, "showTotal": True}),
+        ([{"k": "fractionstrips", "dens": [1, 3, 6], "line": "2/3"}, {"k": "fractionbar", "den": 6, "shaded": 4}], {"k": "fractionbar", "den": 6, "shaded": 4}),
+        ({"k": "numberline", "from": 0, "to": 100, "step": 25, "labels": "all", "marks": [100]}, {"k": "numberline", "from": 0, "to": 100, "step": 25, "labels": "all", "marks": [100]}),
+        ({"k": "grid", "cols": 8, "rows": 6}, {"k": "grid", "cols": 8, "rows": 6}),
+    ],
+    "prereq": [
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 7114}, {"k": "numberline", "from": 7000, "to": 8000, "step": 100, "labels": "ends", "marks": [7114]}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Dora", "value": 45}, {"label": "Teddy", "value": 30}], "diff": "?"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Dora", "value": 45}, {"label": "Teddy", "value": 30}], "diff": "?"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [150, 130]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [150, 130]}),
+    ],
+    "ido": [
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Monday", "value": 38}, {"label": "Tuesday", "value": 44}], "diff": "?"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Monday", "value": 38}, {"label": "Tuesday", "value": 44}], "diff": "?"}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Monday", "value": 652}, {"label": "Tuesday", "value": 348}], "diff": "?"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Monday", "value": 652}, {"label": "Tuesday", "value": 348}], "diff": "?"}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Adults", "value": 7114}, {"label": "Children", "value": 5105}], "diff": "?"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Adults", "value": 7114}, {"label": "Children", "value": 5105}], "diff": "?"}),
+    ],
+    "wedo": [
+        ({"k": "barmodel", "mode": "partwhole", "whole": 2900, "parts": [800, "?"]}, {"k": "barmodel", "mode": "partwhole", "whole": 2900, "parts": [800, "?"]}),
+        ({"k": "coins", "bills": [500, 200, 100, 100, 50, 50], "price": "QR 479"}, {"k": "barmodel", "mode": "partwhole", "whole": 1000, "parts": [349, 199, "?"]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 15600, "parts": [9050, "?"]}, {"k": "barmodel", "mode": "partwhole", "whole": 15600, "parts": [9050, "?"]}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Boys", "value": 580}, {"label": "Girls", "value": 620}], "diff": "?"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Boys", "value": 580}, {"label": "Girls", "value": 620}], "diff": "?"}),
+    ],
+    "youdo": [
+        ({"k": "barmodel", "mode": "partwhole", "whole": 123, "parts": [38, 44, "?"]}, {"k": "barmodel", "mode": "partwhole", "whole": 123, "parts": [38, 44, "?"]}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Ali", "value": 250}, {"label": "Ben", "value": 325}], "diff": "?"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Ali", "value": 250}, {"label": "Ben", "value": 325}], "diff": "?"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 900, "parts": [350, "?"]}, {"k": "barmodel", "mode": "partwhole", "whole": 900, "parts": [350, "?"]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 1800, "parts": [465, 420, 120, "?"]}, {"k": "barmodel", "mode": "partwhole", "whole": 1800, "parts": [465, 420, 120, "?"]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 1450, "parts": [638, "?"]}, {"k": "barmodel", "mode": "partwhole", "whole": 1450, "parts": [638, "?"]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 4600, "parts": [1900, "?"]}, {"k": "barmodel", "mode": "partwhole", "whole": 4600, "parts": [1900, "?"]}),
+        ({"k": "barmodel", "mode": "equal", "groups": 4, "each": 250, "total": 1000}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 250, "total": 1000}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 2642}, {"label": "B", "value": 3842}], "diff": "?"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 2642}, {"label": "B", "value": 3842}], "diff": "?"}),
+    ],
+    "exit": [
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Monday", "value": 45}, {"label": "Tuesday", "value": 53}], "diff": "?"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Monday", "value": 45}, {"label": "Tuesday", "value": 53}], "diff": "?"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 3500, "parts": [900, "?"]}, {"k": "barmodel", "mode": "partwhole", "whole": 3500, "parts": [900, "?"]}),
+    ],
+})
+# ---- end best tools ----
