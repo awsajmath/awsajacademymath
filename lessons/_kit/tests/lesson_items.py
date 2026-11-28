@@ -458,6 +458,8 @@ class Plan:
             for k in range(1, 8):
                 if v == 10 ** k: fixed.add(F(k))                        # 1,000 = 10 to the 3: the 3 stays
         self.angle = bool(ANGLE_CTX.search(ctx))
+        if re.search(r'\b(minute|hour) hand|hands? (?:point|show)|halfway between', low) and (TIME_CTX.search(ctx) or any(s.clock for s in self.slots)):
+            fixed |= set(reg); self.reason = self.reason or 'clock hands: an hour number is also a minute position, so the numbers stay'
         if re.search(r'value of the \d|\bdigits?\b|has \d+ (?:ones|tens|hundreds|thousands|tenths|hundredths|thousandths)\b|in the (?:ones|tens|hundreds|thousands|tenths|hundredths|thousandths) place', low):
             fixed |= set(reg); self.reason = self.reason or 'a digit\'s value is asked: the digits stay'
         UNITS = (('mm', 'cm', 'm', 'km', 'inch', 'inches', 'feet', 'foot', 'yard', 'yards'), ('g', 'kg'), ('ml', 'l'),
