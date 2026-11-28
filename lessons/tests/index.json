@@ -674,7 +674,8 @@
   "layout_by_strand": {
    "measurement": "1 PASS, 1 WARN only, 0 FAIL of 2 printed tests and rungs",
    "counting-place-value": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs",
-   "addition-subtraction": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs"
+   "addition-subtraction": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs",
+   "multiplication-division-operations": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs"
   },
   "about": "Strand tests (placement), one per strand, Forms A (pre) and B (post), PK4 to Grade 5, 3 items per grade. Built by lessons/_kit/render_strand_test.py from lessons/_kit/tests/strand_items.json.",
   "generated": "2026-11-28",
@@ -715,6 +716,25 @@
      "images": "strand-addition-subtraction/img/",
      "image_count": 34,
      "items": "strand-addition-subtraction/items.json"
+    }
+   },
+   {
+    "slug": "multiplication-division-operations",
+    "strand": "Multiplication, Division, Operations",
+    "files": {
+     "A": "strand-multiplication-division-operations/A.pdf",
+     "A_key": "strand-multiplication-division-operations/A-key.pdf",
+     "A_html": "strand-multiplication-division-operations/A.html",
+     "A_key_html": "strand-multiplication-division-operations/A-key.html",
+     "A_pages": 7,
+     "B": "strand-multiplication-division-operations/B.pdf",
+     "B_key": "strand-multiplication-division-operations/B-key.pdf",
+     "B_html": "strand-multiplication-division-operations/B.html",
+     "B_key_html": "strand-multiplication-division-operations/B-key.html",
+     "B_pages": 7,
+     "images": "strand-multiplication-division-operations/img/",
+     "image_count": 36,
+     "items": "strand-multiplication-division-operations/items.json"
     }
    },
    {
