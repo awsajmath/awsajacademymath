@@ -41,9 +41,9 @@
     draw(ctx) {
       const { s, v } = ctx, sel = ctx.sel || {}, L = lib(s), keys = Object.keys(L), sc = s.set === 'tangram' ? 0.34 : 0.62, dy = (H - 20) / keys.length;
       let g = `<rect class="pb-tray" x="0" y="0" width="${PAL}" height="${H}"/>`;
-      keys.forEach((k, i) => { const pts = L[k].pts.map(([x, y]) => [PAL / 2 + x * sc, 10 + dy * (i + 0.5) + y * sc]); g += `<g data-tray="${esc(k)}"><rect class="w3-hit${sel.tray === k ? ' sel' : ''}" x="4" y="${10 + dy * i}" width="${PAL - 8}" height="${dy}" rx="10"/><polygon class="pb-b" points="${P(pts)}" style="fill:${L[k].fill}"/></g>`; });
+      keys.forEach((k, i) => { const pts = L[k].pts.map(([x, y]) => [PAL / 2 + x * sc, 10 + dy * (i + 0.5) + y * sc]); g += `<g data-tray="${esc(k)}"><rect class="w3-hit${sel.tray === k ? ' sel' : ''}" x="4" y="${10 + dy * i}" width="${PAL - 8}" height="${dy}" rx="10"/><polygon class="pb-b" points="${P(pts)}" style="fill:${s.col['t' + k] || L[k].fill}"/></g>`; });
       const op = this.outlinePts(s); if (op) g += `<polygon class="pb-out" points="${P(op)}"/>`;
-      s.pc.forEach((p, i) => { g += `<g data-pc="${i}"><polygon class="pb-b${sel.pc === i ? ' hi' : ''}" points="${P(ptsOf(s, p))}" style="fill:${s.col['b' + p.id] || (L[p.k] || {}).fill}"/></g>`; });
+      s.pc.forEach((p, i) => { g += `<g data-pc="${i}"><polygon class="pb-b${sel.pc === i ? ' hi' : ''}" points="${P(ptsOf(s, p))}" style="fill:${s.col['b' + p.id] || s.col['t' + p.k] || (L[p.k] || {}).fill}"/></g>`; });
       if (sel.pc != null && s.pc[sel.pc]) { const p = s.pc[sel.pc], top = Math.min(...ptsOf(s, p).map(q => q[1])); g += `<g data-turn="${sel.pc}"><line class="pb-tl" x1="${p.x}" y1="${p.y}" x2="${p.x}" y2="${Math.max(24, top - 34)}"/><circle class="w3-hit" cx="${p.x}" cy="${Math.max(24, top - 34)}" r="30"/><circle class="w3-grip" cx="${p.x}" cy="${Math.max(24, top - 34)}" r="16"/></g>`; }
       v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="${s.set === 'tangram' ? 'Tangram' : 'Pattern blocks'}">${g}</svg>`;
       size(ctx, W, H);
@@ -57,9 +57,9 @@
     add(ctx, k) { const s = ctx.s; if (s.pc.length >= 40) { ctx.toast('Up to 40 blocks'); return false; } s.pc.push({ id: s.nid++, k, x: PAL + 160 + (s.pc.length % 4) * 150, y: 120 + (Math.floor(s.pc.length / 4) % 3) * 160, rot: 0, flip: false }); this.snap(s, s.pc.length - 1); return s.pc.length - 1; },
     parts: '[data-pc], [data-tray]',
     partLabel: (ctx, el) => el.dataset.pc != null ? 'A ' + nameOf(ctx.s.pc[+el.dataset.pc].k) : 'A ' + nameOf(el.dataset.tray) + ' in the tray',
-    part(ctx, el) { const g = el.closest && el.closest('.wyt [data-pc]'); return g && ctx.s.pc[+g.dataset.pc] ? 'b' + ctx.s.pc[+g.dataset.pc].id : null; },
+    part(ctx, el) { const g = el.closest && el.closest('.wyt [data-pc]'); if (g && ctx.s.pc[+g.dataset.pc]) return 'b' + ctx.s.pc[+g.dataset.pc].id; const t = el.closest && el.closest('.wyt [data-tray]'); return t ? 't' + t.dataset.tray : null; },
     getCol: (ctx, id) => ctx.s.col[id] || null,
-    setCol(ctx, id, c) { if (!/^b\d+$/.test(id)) return; if (c) ctx.s.col[id] = c; else delete ctx.s.col[id]; },
+    setCol(ctx, id, c) { if (!/^(b\d+|t[a-z 2]+)$/.test(id)) return; if (c) ctx.s.col[id] = c; else delete ctx.s.col[id]; },
     pcActs(ctx, i) {
       const s = ctx.s, p = s.pc[i], st = s.set === 'tangram' ? 45 : 30, id = 'b' + p.id; ctx.sel = { pc: i };
       return { title: 'A ' + nameOf(p.k), acts: [

@@ -28,7 +28,7 @@ const TK = { fractioncircles: 'mixedfrac', protractor: 'angle', balance: 'scale'
 const tkOf = k => TK[k] || k;
 const LESSONS = {
   convert: ['g1-compare-lengths-and-heights', 'g4-customary-capacity-cups-pints-quarts-and-gallons', 'g5-draw-shapes-accurately'],
-  fractionlines: ['g1-non-unit-fractions', 'g4-add-fractions-within-1', 'g4-multi-step-addition-and-subtraction-problems'],
+  fractionlines: ['g4-add-fractions-within-1', 'g4-multi-step-addition-and-subtraction-problems', 'g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left'],
   shapes3d: ['k-sort-3d-shapes', 'g1-compose-and-recompose-shapes', 'pk-identify-and-name-circles-and-triangles'],
   ruler: ['g1-compare-lengths-and-heights', 'g2-measure-in-millimetres', 'g4-perimeter-of-rectangles'],
   mixedfrac: ['g3-compare-and-order-mixed-numbers', 'g4-add-fractions-with-total-greater-than-1', 'g5-divide-any-fraction-by-an-integer'],
@@ -358,7 +358,7 @@ const SPECS = [
   { k: 'fractionlines', slug: 'g4-add-fractions-within-1', cfg: { k: 'fractionlines', dens: [3, 12], to: 1, marks: ['2/3', '4/12'] }, tap: ['tickC', 0, 1], title: /1 over 3/, act: ['line', 'guide'], drag: [['markC', 0], ['tickC', 0, 3], 'values'], col: 'm0', tapcol: ['markC', 0], field: 'm1' },
   { k: 'patternblocks', slug: 'pk-composition', cfg: { k: 'patternblocks', outline: 'hexagon', pieces: ['triangle', 'trapezoid'] }, tap: ['pcC', 0], title: /triangle/, act: ['turn', 'pieces'], drag: [['trayC', 'hexagon'], ['matC'], 'count'], col: 'b0', field: 'n' },
   { k: 'tangram', tk: 'patternblocks', slug: 'pk-compose-shapes', cfg: { k: 'tangram', set: 'tangram' }, tap: ['pcC', 5], title: /square/, act: ['turn', 'pieces'], drag: [['pcC', 0], ['matC'], 'pieces'], col: 'b5', field: 'n' },
-  { k: 'gridmap', slug: 'g1-describe-movement-and-turns', cfg: { k: 'gridmap', cols: 6, rows: 4, start: [0, 2], goal: [3, 2], mode: 'arrows' }, tap: ['cellC', 3, 0], title: /square/, act: ['go', 'at'], drag: [['cellC', 0, 2], ['cellC', 1, 2], 'at'], col: 'c3_0', field: 'm' },
+  { k: 'gridmap', slug: 'g1-describe-movement-and-turns', cfg: { k: 'gridmap', cols: 6, rows: 4, start: [0, 2], goal: [3, 2], mode: 'arrows' }, tap: ['cellC', 3, 0], title: /square/, act: ['go', 'at'], drag: [['cellC', 0, 2], ['cellC', 1, 2], 'at'], col: 'c3_3', tapcol: ['cellC', 3, 3], field: 'm' },
   { k: 'coordgrid', tk: 'gridmap', slug: 'g3-describe-position-using-coordinates', cfg: { k: 'coordgrid', xmax: 6, ymax: 6, points: [[3, 4, 'A']], plot: true }, tap: ['cellC', 3, 4], title: /\(3, 4\)/, act: ['plot', 'plotted'], col: 'c3_4', field: 'pl' },
   { k: 'shapes3d', slug: 'k-sort-3d-shapes', cfg: { k: 'shapes3d', shapes: ['cube', 'cylinder'] }, tap: ['solC', 0], title: /cube/, act: ['count', 'marked'], drag: [['solC', 0, -60], ['solC', 0, 60], 'turned'], col: 's1', tapcol: ['solC', 1], field: 'f0' },
 ];
