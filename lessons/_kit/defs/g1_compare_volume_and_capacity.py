@@ -280,3 +280,84 @@ L["warm4_guides"] = [
 
 # warm-up notes: render_site reads each warm4 box guide
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 9, "count2": 6}, {"k": "numberline", "from": 0, "to": 20, "marks": [9], "jumps": [[9, 10, "+1"], [10, 15, "+5"]]}, {"k": "partwhole", "whole": "?", "parts": [9, 6], "answer": 15}],
+        [{"k": "bundles", "tens": 3, "ones": 0}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "marks": [30], "jumps": [[30, 40, "+10"], [40, 50, "+10"]]}, {"k": "base10", "a": 30, "b": 20, "op": "+", "cols": ["T", "O"], "answer": 50}],
+        [{"k": "shapes2d", "shape": "triangle", "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]]], "show": ["vertices"]}, {"k": "patternblocks", "pieces": ["triangle"]}],
+        [{"k": "fractionbar", "den": 4, "shaded": 0}, {"k": "partition", "shape": "rectangle", "parts": 4}, {"k": "paperfold", "shape": "strip", "parts": 4}],
+    ],
+    "prereq": [
+        [{"k": "jug", "scale": False, "jugs": [1, 0]}, {"k": "pour", "containers": ["glass", "glass"], "levels": [1, 0], "mode": "pour"}],
+        [{"k": "jug", "scale": False, "jugs": [0.3, 0.8]}, {"k": "pour", "containers": ["glass", "glass"], "levels": [0.3, 0.8], "mode": "pour"}],
+        [{"k": "compare", "a": 7, "b": 4, "towers": False}, {"k": "cube", "towers": [7, 4]}, {"k": "counters", "n": 7, "rows": 7}],
+    ],
+    "ido": [
+        [{"k": "jug", "scale": False, "jugs": [0.5]}, {"k": "pour", "containers": ["jug"], "levels": [0.5], "mode": "pour"}],
+        [{"k": "jug", "scale": False, "jugs": [0.8, 0.3]}, {"k": "pour", "containers": ["glass", "glass"], "levels": [0.8, 0.3], "mode": "pour"}],
+        [{"k": "jug", "scale": False, "jugs": [0.2, 0.9]}, {"k": "pour", "containers": ["glass", "glass"], "levels": [0.2, 0.9], "mode": "pour"}],
+    ],
+    "wedo": [
+        [{"k": "jug", "scale": False, "jugs": [0.9, 0.1, 0]}, {"k": "pour", "containers": ["glass", "glass", "glass"], "levels": [0.9, 0.1, 0], "mode": "pour"}],
+        [{"k": "jug", "scale": False, "jugs": [0.3, 0.7]}, {"k": "pour", "containers": ["glass", "glass"], "levels": [0.3, 0.7], "mode": "pour"}],
+        [{"k": "jug", "scale": False, "jugs": [0.6, 0.5]}, {"k": "pour", "containers": ["glass", "glass"], "levels": [0.6, 0.5], "mode": "pour"}],
+        [{"k": "jug", "scale": False, "jugs": [0.6, 0.2, 0.9]}, {"k": "pour", "containers": ["glass", "glass", "glass"], "levels": [0.6, 0.2, 0.9], "mode": "pour"}],
+    ],
+    "youdo": [
+        [{"k": "jug", "scale": False, "jugs": [0.5, 0, 1]}, {"k": "pour", "containers": ["glass", "glass", "glass"], "levels": [0.5, 0, 1], "mode": "pour"}],
+        [{"k": "jug", "scale": False, "jugs": [0.4, 0.7]}, {"k": "pour", "containers": ["glass", "glass"], "levels": [0.4, 0.7], "mode": "pour"}],
+        [{"k": "jug", "scale": False, "jugs": [0.2, 0.9]}, {"k": "pour", "containers": ["glass", "glass"], "levels": [0.2, 0.9], "mode": "pour"}],
+        [{"k": "jug", "scale": False, "jugs": [0.5, 0.5]}, {"k": "pour", "containers": ["glass", "glass"], "levels": [0.5, 0.5], "mode": "pour"}],
+        [{"k": "jug", "scale": False, "jugs": [0.2, 0.6]}, {"k": "pour", "containers": ["glass", "glass"], "levels": [0.2, 0.6], "mode": "pour"}],
+        [{"k": "jug", "scale": False, "jugs": [0.5, 0.9, 0.2, 0.7]}, {"k": "pour", "containers": ["glass", "glass", "glass", "glass"], "levels": [0.5, 0.9, 0.2, 0.7], "mode": "pour"}],
+        [{"k": "jug", "scale": False, "jugs": [0.1, 0.4, 0.9]}, {"k": "pour", "containers": ["glass", "glass", "glass"], "levels": [0.1, 0.4, 0.9], "mode": "pour"}],
+        [{"k": "jug", "scale": False, "jugs": [0.4, 0.8, 0.4]}, {"k": "pour", "containers": ["glass", "glass", "glass"], "levels": [0.4, 0.8, 0.4], "mode": "pour"}],
+    ],
+    "exit": [
+        [{"k": "jug", "scale": False, "jugs": [0.3, 0.8]}, {"k": "pour", "containers": ["glass", "glass"], "levels": [0.3, 0.8], "mode": "pour"}],
+        [{"k": "jug", "scale": False, "jugs": [1, 1]}, {"k": "pour", "containers": ["glass", "glass"], "levels": [1, 1], "mode": "pour"}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 9, "count2": 6}, {"k": "tenframe", "count": 9, "count2": 6, "frames": 2}),
+        ({"k": "bundles", "tens": 5, "ones": 0}, {"k": "bundles", "tens": 3, "ones": 0}),
+        ({"k": "shapes2d", "shape": "triangle", "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]]], "show": ["vertices"]}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4}, {"k": "fractionbar", "den": 4, "shaded": 0}),
+    ],
+    "prereq": [
+        ({"k": "pour", "containers": ["glass", "glass"], "levels": [1, 0], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [1, 0]}),
+        ({"k": "pour", "containers": ["glass", "glass"], "levels": [0.3, 0.8], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.3, 0.8]}),
+        ({"k": "cube", "towers": [7, 4]}, {"k": "dotcards", "n": 7, "layout": "scatter"}),
+    ],
+    "ido": [
+        ({"k": "pour", "containers": ["jug"], "levels": [0.5], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.5]}),
+        ({"k": "pour", "containers": ["glass", "glass"], "levels": [0.8, 0.3], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.8, 0.3]}),
+        ({"k": "pour", "containers": ["glass", "glass"], "levels": [0.2, 0.9], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.2, 0.9]}),
+    ],
+    "wedo": [
+        ({"k": "jug", "scale": False, "jugs": [0.9, 0.1, 0]}, {"k": "pour", "containers": ["glass", "glass", "glass"], "levels": [0.9, 0.1, 0], "mode": "pour"}),
+        ({"k": "jug", "scale": False, "jugs": [0.3, 0.7]}, {"k": "pour", "containers": ["glass", "glass"], "levels": [0.3, 0.7], "mode": "pour"}),
+        ({"k": "pour", "containers": ["glass", "glass"], "levels": [0.6, 0.5], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.6, 0.5]}),
+        ({"k": "jug", "scale": False, "jugs": [0.6, 0.2, 0.9]}, {"k": "pour", "containers": ["glass", "glass", "glass"], "levels": [0.6, 0.2, 0.9], "mode": "pour"}),
+    ],
+    "youdo": [
+        ({"k": "jug", "scale": False, "jugs": [0.5, 0, 1]}, {"k": "pour", "containers": ["glass", "glass", "glass"], "levels": [0.5, 0, 1], "mode": "pour"}),
+        ({"k": "pour", "containers": ["glass", "glass"], "levels": [0.4, 0.7], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.4, 0.7]}),
+        ({"k": "pour", "containers": ["glass", "glass"], "levels": [0.2, 0.9], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.2, 0.9]}),
+        ({"k": "pour", "containers": ["glass", "glass"], "levels": [0.5, 0.5], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.5, 0.5]}),
+        ({"k": "pour", "containers": ["glass", "glass"], "levels": [0.2, 0.6], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.2, 0.6]}),
+        ({"k": "pour", "containers": ["glass", "glass", "glass", "glass"], "levels": [0.5, 0.9, 0.2, 0.7], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.5, 0.9, 0.2, 0.7]}),
+        ({"k": "pour", "containers": ["glass", "glass", "glass"], "levels": [0.1, 0.4, 0.9], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.1, 0.4, 0.9]}),
+        ({"k": "jug", "scale": False, "jugs": [0.4, 0.8, 0.4]}, {"k": "pour", "containers": ["glass", "glass", "glass"], "levels": [0.4, 0.8, 0.4], "mode": "pour"}),
+    ],
+    "exit": [
+        ({"k": "pour", "containers": ["glass", "glass"], "levels": [0.3, 0.8], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [0.3, 0.8]}),
+        ({"k": "pour", "containers": ["glass", "glass"], "levels": [1, 1], "mode": "pour"}, {"k": "jug", "scale": False, "jugs": [1, 1]}),
+    ],
+})

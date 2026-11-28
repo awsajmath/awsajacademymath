@@ -335,3 +335,82 @@ warm_guides(L, [
       S(["Set a toy clock to 4 o’clock.", "Point to the short hand: 4. The long hand: 12."], ["Draw a clock face.", "Draw the short hand to 4 and the long hand to 12."], "“The hour hand points to 4.”",
         [CLOCK("4:00")])),
 ])
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 9, "frames": 2, "count2": 5}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[9, 10, "+1"], [10, 14, "+4"]]}, {"k": "partwhole", "whole": "?", "parts": [9, 5], "answer": 14}],
+        [{"k": "bundles", "tens": 4, "ones": 3}, {"k": "pvchart", "digits": 43, "cols": ["T", "O"]}, {"k": "base10", "a": 43, "op": "show", "cols": ["T", "O"]}],
+        [{"k": "bundles", "tens": 1, "ones": 7}, {"k": "base10", "a": 17, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 17}],
+        [{"k": "clock", "time": "4:00"}, {"k": "clock", "time": "4:00", "digital": True}],
+    ],
+    "prereq": [
+        [{"k": "tenframe", "count": 5, "count2": 5, "frames": 2}, {"k": "sharemat", "total": 10, "groups": 2, "mode": "share"}, {"k": "equalgroups", "groups": 2, "each": 5, "total": 10}],
+        [{"k": "equalgroups", "groups": 4, "each": 2, "total": "?", "answer": 8}, {"k": "sharemat", "total": 8, "groups": 4, "mode": "share"}, {"k": "counters", "n": 8, "rows": 5}],
+        [{"k": "tenframe", "count": 6}, {"k": "counters", "n": 6, "rows": 4}, {"k": "dotcards", "n": 6, "layout": "scatter"}],
+    ],
+    "ido": [
+        [{"k": "tenframe", "count": 3}, {"k": "sharemat", "total": 6, "groups": 2, "mode": "share"}, {"k": "equalgroups", "groups": 2, "each": 3, "total": "?", "answer": 6}],
+        [{"k": "tenframe", "count": 10}, {"k": "sharemat", "total": 10, "groups": 2, "mode": "share"}, {"k": "equalgroups", "groups": 2, "each": 5, "total": 10}],
+    ],
+    "wedo": [
+        [{"k": "tenframe", "count": 4, "count2": 4, "frames": 2}, {"k": "partwhole", "whole": 8, "parts": [4, 4]}, {"k": "rekenrek", "beads": 20, "show": 8}],
+        [{"k": "tenframe", "count": 10}, {"k": "sharemat", "total": 10, "groups": 2, "mode": "share"}, {"k": "equalgroups", "groups": 2, "each": 5, "total": "?", "answer": 10}],
+        [{"k": "equalgroups", "groups": 2, "each": 4, "total": 8}, {"k": "sharemat", "total": 8, "groups": 2, "mode": "share"}, {"k": "counters", "n": 8, "rows": 5}],
+        [{"k": "bundles", "tens": 2, "ones": 0}, {"k": "base10", "a": 20, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 20}],
+    ],
+    "youdo": [
+        [{"k": "tenframe", "count": 4, "count2": 4, "frames": 2}, {"k": "sharemat", "total": 8, "groups": 2, "mode": "share"}, {"k": "equalgroups", "groups": 2, "each": 4, "total": 8}],
+        [{"k": "tenframe", "count": 6, "count2": 6, "frames": 2}, {"k": "sharemat", "total": 12, "groups": 2, "mode": "share"}, {"k": "equalgroups", "groups": 2, "each": 6, "total": 12}],
+        [{"k": "tenframe", "count": 8}, {"k": "sharemat", "total": 8, "groups": 2, "mode": "share"}, {"k": "equalgroups", "groups": 2, "each": 4, "total": 8}],
+        [{"k": "tenframe", "count": 12}, {"k": "sharemat", "total": 12, "groups": 2, "mode": "share"}, {"k": "equalgroups", "groups": 2, "each": 6, "total": 12}],
+        [{"k": "tenframe", "count": 16, "frames": 2}, {"k": "sharemat", "total": 16, "groups": 2, "mode": "share"}, {"k": "equalgroups", "groups": 2, "each": 8, "total": 16}],
+        [{"k": "bundles", "tens": 3, "ones": 0}, {"k": "base10", "a": 30, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 30}],
+        [{"k": "equalgroups", "groups": 2, "each": 6, "total": "?", "answer": 12}, {"k": "sharemat", "total": 12, "groups": 2, "mode": "share"}, {"k": "counters", "n": 12, "rows": 5}],
+        [{"k": "tenframe", "count": 14}, {"k": "sharemat", "total": 10, "groups": 2, "mode": "share"}, {"k": "equalgroups", "groups": 2, "each": 5, "total": "?", "answer": 10}],
+    ],
+    "exit": [
+        [{"k": "tenframe", "count": 9, "count2": 9, "frames": 2}, {"k": "sharemat", "total": 18, "groups": 2, "mode": "share"}, {"k": "equalgroups", "groups": 2, "each": 9, "total": 18}],
+        [{"k": "tenframe", "count": 14, "frames": 2}, {"k": "sharemat", "total": 14, "groups": 2, "mode": "share"}, {"k": "equalgroups", "groups": 2, "each": 7, "total": 14}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 9, "frames": 2, "count2": 5}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[9, 10, "+1"], [10, 14, "+4"]]}),
+        ({"k": "base10", "a": 43, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 3}),
+        ({"k": "base10", "a": 17, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 1, "ones": 7}),
+        ({"k": "clock", "time": "4:00"}, {"k": "clock", "time": "4:00", "digital": True}),
+    ],
+    "prereq": [
+        ({"k": "tenframe", "count": 5, "frames": 2, "count2": 5}, {"k": "counters", "n": 10, "rows": 5}),
+        ({"k": "equalgroups", "groups": 4, "each": 2, "total": 8}, {"k": "counters", "n": 8, "rows": 5}),
+        ({"k": "counters", "n": 6, "rows": 4}, {"k": "dotcards", "n": 6, "layout": "scatter"}),
+    ],
+    "ido": [
+        ({"k": "tenframe", "count": 3, "frames": 2, "count2": 3}, {"k": "dotcards", "n": 3, "layout": "frame"}),
+        ({"k": "sharemat", "total": 10, "groups": 2, "mode": "share"}, {"k": "dotcards", "n": 10, "layout": "frame"}),
+    ],
+    "wedo": [
+        ({"k": "tenframe", "count": 4, "frames": 2, "count2": 4}, {"k": "tenframe", "count": 4, "frames": 2, "count2": 2}),
+        ({"k": "tenframe", "count": 5, "frames": 2, "count2": 5}, {"k": "dotcards", "n": 10, "layout": "frame"}),
+        ({"k": "counters", "n": 8, "rows": 5}, {"k": "equalgroups", "groups": 2, "each": 4, "total": 8}),
+        ({"k": "bundles", "tens": 2, "ones": 0}, {"k": "bundles", "tens": 4, "ones": 0}),
+    ],
+    "youdo": [
+        ({"k": "tenframe", "count": 4, "frames": 2, "count2": 4}, {"k": "counters", "n": 8, "rows": 5}),
+        ({"k": "tenframe", "count": 6, "frames": 2, "count2": 6}, {"k": "counters", "n": 12, "rows": 5}),
+        ({"k": "sharemat", "total": 8, "groups": 2, "mode": "share"}, {"k": "dotcards", "n": 8, "layout": "scatter"}),
+        ({"k": "sharemat", "total": 12, "groups": 2, "mode": "share"}, {"k": "counters", "n": 12, "rows": 5}),
+        ({"k": "sharemat", "total": 16, "groups": 2, "mode": "share"}, {"k": "counters", "n": 16}),
+        ({"k": "bundles", "tens": 3, "ones": 0}, {"k": "bundles", "tens": 6, "ones": 0}),
+        ({"k": "sharemat", "total": 12, "groups": 2, "mode": "share"}, {"k": "counters", "n": 12, "rows": 5}),
+        ({"k": "sharemat", "total": 10, "groups": 2, "mode": "share"}, {"k": "counters", "n": 14, "rows": 5}),
+    ],
+    "exit": [
+        ({"k": "tenframe", "count": 9, "frames": 2, "count2": 9}, {"k": "counters", "n": 18, "rows": 5}),
+        ({"k": "sharemat", "total": 14, "groups": 2, "mode": "share"}, {"k": "counters", "n": 14}),
+    ],
+})

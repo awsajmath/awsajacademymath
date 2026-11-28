@@ -290,3 +290,80 @@ L["warm4_guides"] = [
                      say="“2 + 3 = 5, so 2 tens + 3 tens = 5 tens.”", tools=[{"k": "bundles", "tens": 5, "ones": 0}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "jumps": [[20, 50, "+30"]]}])),
 ]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 8, "count2": 6}, {"k": "numberline", "from": 7, "to": 15, "jumps": [[8, 10, "+2"], [10, 14, "+4"]]}, {"k": "partwhole", "whole": "?", "parts": [8, 6], "answer": 14}],
+        [{"k": "scale", "mode": "balance", "left": ["ball"], "right": ["apple"]}, {"k": "balance", "left": ["ball"], "right": ["apple"]}],
+        [{"k": "equalgroups", "groups": 2, "each": 6, "total": 12}, {"k": "sharemat", "total": 12, "groups": 2, "mode": "share"}, {"k": "array", "rows": 2, "cols": 6}],
+        [{"k": "bundles", "tens": 5, "ones": 0}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "jumps": [[20, 50, "+30"]]}, {"k": "base10", "a": 20, "b": 30, "op": "+", "cols": ["T", "O"], "answer": 50}],
+    ],
+    "prereq": [
+        [{"k": "tally", "cats": ["marks"], "counts": [9]}, {"k": "pictogram", "cats": ["marks"], "vals": [9], "key": 1}, {"k": "barchart", "cats": ["marks"], "vals": [9], "step": 1}],
+        [{"k": "pictogram", "cats": ["marks"], "vals": [9], "key": 1}, {"k": "tenframe", "count": 3, "count2": 3}, {"k": "partwhole", "whole": 6, "parts": [3, 3]}],
+        [{"k": "pictogram", "cats": ["marks"], "vals": [9], "key": 1}, {"k": "objects", "kind": "apple", "n": 7, "color": "red"}, {"k": "counters", "n": 7, "rows": 5}],
+    ],
+    "ido": [
+        [{"k": "pictogram", "mode": "picture", "cats": ["spotty", "stripy", "plain"], "vals": [5, 4, 6], "key": 1, "unit": "socks", "icon": "circle"}, {"k": "tally", "cats": ["spotty", "stripy", "plain"], "counts": [5, 4, 6]}, {"k": "counters", "n": 6, "rows": 5}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["cat", "dog", "bird"], "vals": [4, 6, 3], "key": 1, "unit": "animals", "icon": "circle"}, {"k": "tally", "cats": ["cat", "dog", "bird"], "counts": [4, 6, 3]}, {"k": "barchart", "cats": ["cat", "dog", "bird"], "vals": [4, 6, 3], "step": 1}],
+    ],
+    "wedo": [
+        [{"k": "tally", "cats": ["apple", "banana", "pear"], "counts": [7, 3, 5]}, {"k": "pictogram", "mode": "picture", "cats": ["apple", "banana", "pear"], "vals": [7, 3, 5], "key": 1, "unit": "children", "icon": "circle"}, {"k": "counters", "n": 7, "rows": 5}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["football", "tennis", "rugby"], "vals": [5, 0, 6], "key": 1, "unit": "children", "icon": "square"}, {"k": "tally", "cats": ["football", "tennis", "rugby"], "counts": [5, 0, 6]}, {"k": "barchart", "cats": ["football", "tennis", "rugby"], "vals": [5, 0, 6], "step": 1}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["blue", "yellow", "green"], "vals": [6, 7, 5], "key": 1, "unit": "votes", "icon": "circle"}, {"k": "tally", "cats": ["blue", "yellow", "green"], "counts": [6, 7, 5]}, {"k": "counters", "n": 7, "rows": 5}],
+    ],
+    "youdo": [
+        [{"k": "pictogram", "mode": "picture", "cats": ["red"], "vals": [4], "key": 1, "unit": "children", "icon": "circle"}, {"k": "tally", "cats": ["red"], "counts": [4]}, {"k": "counters", "n": 4, "rows": 5}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["cat", "dog"], "vals": [3, 5], "key": 1, "unit": "children", "icon": "circle"}, {"k": "tally", "cats": ["cat", "dog"], "counts": [3, 5]}, {"k": "counters", "n": 5, "rows": 5}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["square", "triangle"], "vals": [5, 3], "key": 1, "unit": "shapes", "icon": "circle"}, {"k": "tally", "cats": ["square", "triangle"], "counts": [5, 3]}, {"k": "counters", "n": 5, "rows": 5}],
+        [{"k": "tally", "cats": ["pencil", "eraser", "ruler"], "counts": [4, 7, 6]}, {"k": "pictogram", "mode": "picture", "cats": ["pencil", "eraser", "ruler"], "vals": [4, 7, 6], "key": 1, "unit": "items", "icon": "circle"}, {"k": "counters", "n": 7, "rows": 5}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["rice", "fish", "salad"], "vals": [6, 3, 4], "key": 1, "unit": "children", "icon": "triangle", "hideKey": True}, {"k": "tally", "cats": ["rice", "fish", "salad"], "counts": [6, 3, 4]}, {"k": "barchart", "cats": ["rice", "fish", "salad"], "vals": [6, 3, 4], "step": 1}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["football"], "vals": [7], "key": 1, "unit": "children", "icon": "circle"}, {"k": "tally", "cats": ["football"], "counts": [7]}, {"k": "counters", "n": 7, "rows": 5}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["sunflower", "daisy"], "vals": [4, 3], "key": 1, "unit": "flowers", "icon": "star"}, {"k": "tally", "cats": ["sunflower", "daisy"], "counts": [4, 3]}, {"k": "barchart", "cats": ["sunflower", "daisy"], "vals": [4, 3], "step": 1}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["sunflower", "daisy", "tulip"], "vals": [4, 3, 5], "key": 1, "unit": "flowers", "icon": "star"}, {"k": "tally", "cats": ["sunflower", "daisy", "tulip"], "counts": [4, 3, 5]}, {"k": "barchart", "cats": ["sunflower", "daisy", "tulip"], "vals": [4, 3, 5], "step": 1}],
+    ],
+    "exit": [
+        [{"k": "pictogram", "mode": "picture", "cats": ["blue", "red"], "vals": [5, 3], "key": 1, "unit": "votes", "icon": "circle"}, {"k": "tally", "cats": ["blue", "red"], "counts": [5, 3]}, {"k": "counters", "n": 5, "rows": 5}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["blue", "red"], "vals": [5, 3], "key": 1, "unit": "votes", "icon": "circle"}, {"k": "counters", "n": 8, "rows": 5}, {"k": "tenframe", "count": 8}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 8, "count2": 6}, {"k": "numberline", "from": 7, "to": 15, "jumps": [[8, 10, "+2"], [10, 14, "+4"]]}),
+        ({"k": "scale", "mode": "balance", "left": ["ball"], "right": ["apple"]}, {"k": "balance", "left": ["ball"], "right": ["apple"]}),
+        ({"k": "sharemat", "total": 12, "groups": 2, "mode": "share"}, {"k": "counters", "n": 12, "rows": 5}),
+        ({"k": "bundles", "tens": 5, "ones": 0}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "jumps": [[20, 50, "+30"]]}),
+    ],
+    "prereq": [
+        ({"k": "tally", "cats": ["marks"], "counts": [9]}, {"k": "pictogram", "cats": ["marks"], "vals": [9], "key": 1}),
+        ({"k": "tenframe", "count": 3, "count2": 3}, {"k": "pictogram", "cats": ["marks"], "vals": [9], "key": 1}),
+        ({"k": "counters", "n": 7, "rows": 5}, {"k": "objects", "kind": "apple", "n": 7, "color": "red"}),
+    ],
+    "ido": [
+        ({"k": "counters", "n": 6, "rows": 5}, {"k": "pictogram", "mode": "picture", "cats": ["spotty", "stripy", "plain"], "vals": [5, 4, 6], "key": 1, "unit": "socks", "icon": "circle"}),
+        ({"k": "tally", "cats": ["cat", "dog", "bird"], "counts": [4, 6, 3]}, {"k": "pictogram", "mode": "picture", "cats": ["cat", "dog", "bird"], "vals": [4, 6, 3], "key": 1, "unit": "animals", "icon": "circle"}),
+    ],
+    "wedo": [
+        ({"k": "tally", "cats": ["apple", "banana", "pear"], "counts": [7, 3, 5]}, {"k": "pictogram", "mode": "picture", "cats": ["apple", "banana", "pear"], "vals": [7, 3, 5], "key": 1, "unit": "children", "icon": "circle"}),
+        ({"k": "pictogram", "mode": "picture", "cats": ["football", "tennis", "rugby"], "vals": [5, 0, 6], "key": 1, "unit": "children", "icon": "square"}, {"k": "tally", "cats": ["football", "tennis", "rugby"], "counts": [5, 0, 6]}),
+        ({"k": "counters", "n": 7, "rows": 5}, {"k": "pictogram", "mode": "picture", "cats": ["blue", "yellow", "green"], "vals": [6, 7, 5], "key": 1, "unit": "votes", "icon": "circle"}),
+    ],
+    "youdo": [
+        ({"k": "counters", "n": 4, "rows": 5}, {"k": "pictogram", "mode": "picture", "cats": ["red"], "vals": [4], "key": 1, "unit": "children", "icon": "circle"}),
+        ({"k": "counters", "n": 5, "rows": 5}, {"k": "pictogram", "mode": "picture", "cats": ["cat", "dog"], "vals": [3, 5], "key": 1, "unit": "children", "icon": "circle"}),
+        ({"k": "counters", "n": 5, "rows": 5}, {"k": "pictogram", "mode": "picture", "cats": ["square", "triangle"], "vals": [5, 3], "key": 1, "unit": "shapes", "icon": "circle"}),
+        ({"k": "tally", "cats": ["pencil", "eraser", "ruler"], "counts": [4, 7, 6]}, {"k": "pictogram", "mode": "picture", "cats": ["pencil", "eraser", "ruler"], "vals": [4, 7, 6], "key": 1, "unit": "items", "icon": "circle"}),
+        ({"k": "pictogram", "mode": "picture", "cats": ["rice", "fish", "salad"], "vals": [6, 3, 4], "key": 1, "unit": "children", "icon": "triangle", "hideKey": True}, {"k": "tally", "cats": ["rice", "fish", "salad"], "counts": [6, 3, 4]}),
+        ({"k": "counters", "n": 7, "rows": 5}, {"k": "pictogram", "mode": "picture", "cats": ["football"], "vals": [7], "key": 1, "unit": "children", "icon": "circle"}),
+        ({"k": "pictogram", "mode": "picture", "cats": ["sunflower", "daisy"], "vals": [4, 3], "key": 1, "unit": "flowers", "icon": "star"}, {"k": "numberline", "from": 0, "to": 6, "jumps": [[4, 3, "1 fewer"]]}),
+        ({"k": "cube", "towers": [4, 3, 5]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [4, 3, 5], "answer": 12}),
+    ],
+    "exit": [
+        ({"k": "counters", "n": 5, "rows": 5}, {"k": "pictogram", "mode": "picture", "cats": ["blue", "red"], "vals": [5, 3], "key": 1, "unit": "votes", "icon": "circle"}),
+        ({"k": "counters", "n": 8, "rows": 5}, {"k": "pictogram", "mode": "picture", "cats": ["blue", "red"], "vals": [5, 3], "key": 1, "unit": "votes", "icon": "circle"}),
+    ],
+})

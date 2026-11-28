@@ -275,3 +275,82 @@ L["warm4_guides"] = [
                      say="“5 − 3 = 2, so 5 tens − 3 tens = 2 tens.”", tools=[{"k": "bundles", "tens": 5, "ones": 0}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "jumps": [[50, 20, "−30"]]}])),
 ]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 7, "count2": 7}, {"k": "numberline", "from": 6, "to": 15, "jumps": [[7, 10, "+3"], [10, 14, "+4"]]}, {"k": "partwhole", "whole": "?", "parts": [7, 7], "answer": 14}],
+        [{"k": "pvchart", "cols": ["T", "O"], "digits": 62}, {"k": "bundles", "tens": 6, "ones": 2}, {"k": "base10", "a": 62, "op": "show", "cols": ["T", "O"]}],
+        [{"k": "bundles", "tens": 1, "ones": 6}, {"k": "base10", "a": 16, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 16}],
+        [{"k": "bundles", "tens": 5, "ones": 0}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "jumps": [[50, 20, "−30"]]}, {"k": "base10", "a": 50, "b": 30, "op": "-", "cols": ["T", "O"], "answer": 20}],
+    ],
+    "prereq": [
+        [{"k": "equalgroups", "groups": 2, "each": 4, "item": "counters"}, {"k": "sharemat", "total": 8, "groups": 2, "mode": "share"}, {"k": "counters", "n": 8, "rows": 5}],
+        [{"k": "fractionbar", "den": 4, "shaded": 1}, {"k": "partition", "shape": "rectangle", "parts": 4, "shade": 1}, {"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}],
+        [{"k": "equalgroups", "groups": 4, "each": 2, "item": "counters"}, {"k": "sharemat", "total": 8, "groups": 4, "mode": "share"}, {"k": "counters", "n": 8}],
+    ],
+    "ido": [
+        [{"k": "equalgroups", "groups": 4, "each": 5, "item": "counters"}, {"k": "sharemat", "total": 20, "groups": 4, "mode": "share"}, {"k": "counters", "n": 20}],
+        [{"k": "array", "rows": 4, "cols": 4}, {"k": "equalgroups", "groups": 4, "each": 4, "total": 16}, {"k": "counters", "n": 16}],
+    ],
+    "wedo": [
+        [{"k": "equalgroups", "groups": 4, "each": 2, "item": "counters"}, {"k": "sharemat", "total": 8, "groups": 4, "mode": "share"}, {"k": "counters", "n": 8}],
+        [{"k": "equalgroups", "groups": 2, "each": 6, "item": "counters"}, {"k": "sharemat", "total": 12, "groups": 2, "mode": "share"}, {"k": "counters", "n": 12, "rows": 5}],
+        [{"k": "equalgroups", "groups": 4, "each": 2, "item": "counters"}, {"k": "sharemat", "total": 8, "groups": 4, "mode": "share"}, {"k": "counters", "n": 8}],
+        [{"k": "equalgroups", "groups": 4, "each": 5, "item": "counters"}, {"k": "sharemat", "total": 20, "groups": 4, "mode": "share"}, {"k": "counters", "n": 20}],
+    ],
+    "youdo": [
+        [{"k": "equalgroups", "groups": 4, "each": 1, "item": "counters"}, {"k": "sharemat", "total": 4, "groups": 4, "mode": "share"}, {"k": "counters", "n": 4}],
+        [{"k": "equalgroups", "groups": 4, "each": 2, "item": "counters"}, {"k": "sharemat", "total": 8, "groups": 4, "mode": "share"}, {"k": "counters", "n": 8}],
+        [{"k": "equalgroups", "groups": 4, "each": 3, "item": "counters"}, {"k": "sharemat", "total": 12, "groups": 4, "mode": "share"}, {"k": "counters", "n": 12, "rows": 5}],
+        [{"k": "equalgroups", "groups": 4, "each": 4, "item": "counters"}, {"k": "sharemat", "total": 16, "groups": 4, "mode": "share"}, {"k": "counters", "n": 16}],
+        [{"k": "equalgroups", "groups": 2, "each": 4, "item": "counters"}, {"k": "sharemat", "total": 8, "groups": 2, "mode": "share"}, {"k": "counters", "n": 8, "rows": 5}],
+        [{"k": "fractionbar", "den": 4, "shaded": 1}, {"k": "partition", "shape": "rectangle", "parts": 4, "shade": 1}, {"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}],
+        [{"k": "equalgroups", "groups": 4, "each": 2, "item": "counters"}, {"k": "sharemat", "total": 8, "groups": 4, "mode": "share"}, {"k": "counters", "n": 8, "rows": 5}],
+        [{"k": "equalgroups", "groups": 4, "each": 5, "item": "counters"}, {"k": "sharemat", "total": 20, "groups": 4, "mode": "share"}, {"k": "counters", "n": 20}],
+    ],
+    "exit": [
+        [{"k": "equalgroups", "groups": 4, "each": 4, "item": "counters"}, {"k": "sharemat", "total": 16, "groups": 4, "mode": "share"}, {"k": "counters", "n": 16}],
+        [{"k": "equalgroups", "groups": 4, "each": 3, "item": "counters"}, {"k": "sharemat", "total": 12, "groups": 4, "mode": "share"}, {"k": "counters", "n": 12, "rows": 5}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 7, "count2": 7}, {"k": "numberline", "from": 6, "to": 15, "jumps": [[7, 10, "+3"], [10, 14, "+4"]]}),
+        ({"k": "base10", "a": 62, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 6, "ones": 2}),
+        ({"k": "base10", "a": 16, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 1, "ones": 6}),
+        ({"k": "bundles", "tens": 5, "ones": 0}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "jumps": [[50, 20, "−30"]]}),
+    ],
+    "prereq": [
+        ({"k": "sharemat", "total": 8, "groups": 2, "mode": "share"}, {"k": "counters", "n": 8, "rows": 5}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}, {"k": "fractionbar", "den": 4, "shaded": 1}),
+        ({"k": "sharemat", "total": 8, "groups": 4, "mode": "share"}, {"k": "dotcards", "n": 8, "layout": "scatter"}),
+    ],
+    "ido": [
+        ({"k": "sharemat", "total": 20, "groups": 4, "mode": "share"}, {"k": "fractionbar", "den": 4, "shaded": 1}),
+        ({"k": "array", "rows": 4, "cols": 4}, {"k": "counters", "n": 16}),
+    ],
+    "wedo": [
+        ({"k": "sharemat", "total": 8, "groups": 4, "mode": "share"}, {"k": "fractionbar", "den": 4, "shaded": 1}),
+        ({"k": "sharemat", "total": 12, "groups": 2, "mode": "share"}, {"k": "equalgroups", "groups": 2, "each": 6, "item": "counters"}),
+        ({"k": "sharemat", "total": 8, "groups": 4, "mode": "share"}, {"k": "dotcards", "n": 8, "layout": "scatter"}),
+        ({"k": "sharemat", "total": 20, "groups": 4, "mode": "share"}, {"k": "fractionbar", "den": 4, "shaded": 1}),
+    ],
+    "youdo": [
+        ({"k": "sharemat", "total": 4, "groups": 4, "mode": "share"}, {"k": "fractionbar", "den": 4, "shaded": 1}),
+        ({"k": "sharemat", "total": 8, "groups": 4, "mode": "share"}, {"k": "fractionbar", "den": 4, "shaded": 1}),
+        ({"k": "array", "rows": 4, "cols": 3}, {"k": "counters", "n": 12, "rows": 5}),
+        ({"k": "sharemat", "total": 16, "groups": 4, "mode": "share"}, {"k": "fractionbar", "den": 4, "shaded": 1}),
+        ({"k": "sharemat", "total": 8, "groups": 2, "mode": "share"}, {"k": "equalgroups", "groups": 2, "each": 4, "item": "counters"}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}, {"k": "fractionbar", "den": 4, "shaded": 1}),
+        ({"k": "sharemat", "total": 8, "groups": 4, "mode": "share"}, {"k": "fractionbar", "den": 4, "shaded": 1}),
+        ({"k": "sharemat", "total": 20, "groups": 4, "mode": "share"}, {"k": "equalgroups", "groups": 4, "each": 5, "item": "counters"}),
+    ],
+    "exit": [
+        ({"k": "sharemat", "total": 16, "groups": 4, "mode": "share"}, {"k": "fractionbar", "den": 4, "shaded": 1}),
+        ({"k": "sharemat", "total": 12, "groups": 4, "mode": "share"}, {"k": "fractionbar", "den": 4, "shaded": 1}),
+    ],
+})

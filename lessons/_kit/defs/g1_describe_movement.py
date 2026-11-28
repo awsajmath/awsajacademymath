@@ -294,3 +294,82 @@ L["warm4_guides"] = [
 
 # warm-up notes: render_site reads each warm4 box guide
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 9, "count2": 6}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[9, 10, "+1"], [10, 15, "+5"]]}, {"k": "partwhole", "whole": "?", "parts": [9, 6], "answer": 15}],
+        [{"k": "fractionbar", "den": 2, "shaded": 0}, {"k": "partition", "shape": "rectangle", "parts": 2}, {"k": "paperfold", "shape": "strip", "parts": 2}],
+        [{"k": "bundles", "tens": 4, "ones": 3}, {"k": "pvchart", "cols": ["T", "O"], "digits": 43}, {"k": "base10", "a": 43, "op": "show", "cols": ["T", "O"]}],
+        [{"k": "fractionbar", "den": 4, "shaded": 3}, {"k": "partition", "shape": "rectangle", "parts": 4, "shade": 3}, {"k": "paperfold", "shape": "strip", "parts": 4, "shade": 3}],
+    ],
+    "prereq": [
+        [{"k": "position", "obj": "ball"}, {"k": "placescene", "scene": "classroom", "ask": "The circle is to the left or right of the square?", "hide": True}],
+        [{"k": "numbertrack", "from": 1, "to": 6}, {"k": "counters", "n": 6, "rows": 6}, {"k": "numberline", "from": 1, "to": 6}],
+        [{"k": "gridmap", "size": 5, "start": [2, 2], "face": "down", "mode": "turns"}, {"k": "turns", "start": "down"}],
+    ],
+    "ido": [
+        [{"k": "gridmap", "cols": 6, "rows": 4, "start": [0, 2], "goal": [3, 2], "mode": "arrows"}, {"k": "numbertrack", "from": 0, "to": 6, "marker": 0}],
+        [{"k": "gridmap", "cols": 6, "rows": 4, "start": [2, 0], "face": "up", "mode": "turns", "char": "arrow"}, {"k": "numbertrack", "from": 0, "to": 6, "marker": 0, "hide": [2]}],
+    ],
+    "wedo": [
+        [{"k": "gridmap", "cols": 6, "rows": 4, "start": [3, 0], "goal": [3, 3], "mode": "arrows"}, {"k": "numbertrack", "from": 0, "to": 6, "marker": 0}],
+        [{"k": "gridmap", "cols": 6, "rows": 4, "start": [4, 2], "face": "left", "mode": "turns", "char": "arrow"}, {"k": "numbertrack", "from": 0, "to": 6, "marker": 0, "hide": [3]}],
+        [{"k": "gridmap", "cols": 3, "rows": 3, "start": [1, 1], "face": "down", "mode": "turns", "char": "arrow"}, {"k": "numbertrack", "from": 0, "to": 3, "marker": 0}, {"k": "turns", "start": "down"}],
+        [{"k": "gridmap", "cols": 6, "rows": 4, "start": [0, 0], "goal": [3, 2], "mode": "arrows"}, {"k": "numbertrack", "from": 0, "to": 6, "marker": 0}],
+    ],
+    "youdo": [
+        [{"k": "gridmap", "cols": 6, "rows": 4, "start": [1, 1], "goal": [4, 1], "mode": "arrows"}, {"k": "numbertrack", "from": 0, "to": 6, "marker": 0}],
+        [{"k": "gridmap", "cols": 6, "rows": 4, "start": [2, 3], "goal": [2, 0], "mode": "arrows"}, {"k": "numbertrack", "from": 0, "to": 6, "marker": 0}],
+        [{"k": "gridmap", "cols": 6, "rows": 4, "start": [3, 2], "mode": "arrows"}, {"k": "numbertrack", "from": 0, "to": 6, "marker": 0, "hide": [2]}],
+        [{"k": "gridmap", "cols": 6, "rows": 4, "start": [0, 1], "face": "right", "mode": "turns", "char": "arrow"}, {"k": "numbertrack", "from": 0, "to": 6, "marker": 0, "hide": [3]}],
+        [{"k": "gridmap", "cols": 6, "rows": 4, "start": [3, 1], "face": "left", "mode": "turns", "char": "arrow"}, {"k": "numbertrack", "from": 0, "to": 6, "marker": 0, "hide": [2]}],
+        [{"k": "gridmap", "cols": 6, "rows": 4, "start": [0, 0], "goal": [2, 3], "mode": "arrows"}, {"k": "numbertrack", "from": 0, "to": 6, "marker": 0}],
+        [{"k": "gridmap", "cols": 4, "rows": 4, "start": [1, 0], "goal": [1, 2], "face": "up", "mode": "turns", "char": "arrow"}, {"k": "numbertrack", "from": 0, "to": 4, "marker": 0, "hide": [2]}],
+        [{"k": "gridmap", "cols": 6, "rows": 4, "start": [0, 0], "mode": "arrows"}, {"k": "numbertrack", "from": 0, "to": 6, "marker": 0, "hide": [1]}],
+    ],
+    "exit": [
+        [{"k": "gridmap", "cols": 6, "rows": 4, "start": [3, 1], "mode": "arrows"}, {"k": "numbertrack", "from": 0, "to": 6, "marker": 0, "hide": [2]}],
+        [{"k": "gridmap", "cols": 5, "rows": 3, "start": [2, 1], "face": "down", "mode": "turns", "char": "arrow"}, {"k": "numbertrack", "from": 0, "to": 5, "marker": 0, "hide": [1]}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 9, "count2": 6}, {"k": "tenframe", "count": 9, "count2": 6, "frames": 2}),
+        ({"k": "paperfold", "shape": "strip", "parts": 2}, {"k": "fractionbar", "den": 2, "shaded": 0}),
+        ({"k": "base10", "a": 43, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 43}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4, "shade": 3}, {"k": "fractionbar", "den": 4, "shaded": 3}),
+    ],
+    "prereq": [
+        ({"k": "position", "obj": "ball"}, {"k": "placescene", "scene": "classroom", "ask": "The circle is to the left or right of the square?", "hide": True}),
+        ({"k": "numbertrack", "from": 1, "to": 6}, {"k": "counters", "n": 6, "rows": 6}),
+        ({"k": "turns", "start": "down"}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "down", "mode": "turns"}),
+    ],
+    "ido": [
+        ({"k": "gridmap", "cols": 6, "rows": 4, "start": [0, 2], "goal": [3, 2], "mode": "arrows"}, {"k": "numbertrack", "from": 0, "to": 6, "marker": 0}),
+        ({"k": "gridmap", "cols": 6, "rows": 4, "start": [2, 0], "face": "up", "mode": "turns", "char": "arrow"}, {"k": "numbertrack", "from": 0, "to": 6, "marker": 0, "hide": [2]}),
+    ],
+    "wedo": [
+        ({"k": "gridmap", "cols": 6, "rows": 4, "start": [3, 0], "goal": [3, 3], "mode": "arrows"}, {"k": "numbertrack", "from": 0, "to": 6, "marker": 0}),
+        ({"k": "gridmap", "cols": 6, "rows": 4, "start": [4, 2], "face": "left", "mode": "turns", "char": "arrow"}, {"k": "numbertrack", "from": 0, "to": 6, "marker": 0, "hide": [3]}),
+        ({"k": "turns", "start": "down"}, {"k": "gridmap", "cols": 3, "rows": 3, "start": [1, 1], "face": "down", "mode": "turns", "char": "arrow"}),
+        ({"k": "gridmap", "cols": 6, "rows": 4, "start": [0, 0], "goal": [3, 2], "mode": "arrows"}, {"k": "numbertrack", "from": 0, "to": 6, "marker": 0}),
+    ],
+    "youdo": [
+        ({"k": "gridmap", "cols": 6, "rows": 4, "start": [1, 1], "goal": [4, 1], "mode": "arrows"}, {"k": "numbertrack", "from": 0, "to": 6, "marker": 0}),
+        ({"k": "gridmap", "cols": 6, "rows": 4, "start": [2, 3], "goal": [2, 0], "mode": "arrows"}, {"k": "numbertrack", "from": 0, "to": 6, "marker": 0}),
+        ({"k": "gridmap", "cols": 6, "rows": 4, "start": [3, 2], "mode": "arrows"}, {"k": "numbertrack", "from": 0, "to": 6, "marker": 0, "hide": [2]}),
+        ({"k": "gridmap", "cols": 6, "rows": 4, "start": [0, 1], "face": "right", "mode": "turns", "char": "arrow"}, {"k": "numbertrack", "from": 0, "to": 6, "marker": 0, "hide": [3]}),
+        ({"k": "gridmap", "cols": 6, "rows": 4, "start": [3, 1], "face": "left", "mode": "turns", "char": "arrow"}, {"k": "numbertrack", "from": 0, "to": 6, "marker": 0, "hide": [2]}),
+        ({"k": "gridmap", "cols": 6, "rows": 4, "start": [0, 0], "goal": [2, 3], "mode": "arrows"}, {"k": "numbertrack", "from": 0, "to": 6, "marker": 0}),
+        ({"k": "gridmap", "cols": 4, "rows": 4, "start": [1, 0], "goal": [1, 2], "face": "up", "mode": "turns", "char": "arrow"}, {"k": "numbertrack", "from": 0, "to": 4, "marker": 0, "hide": [2]}),
+        ({"k": "gridmap", "cols": 6, "rows": 4, "start": [0, 0], "mode": "arrows"}, {"k": "numbertrack", "from": 0, "to": 6, "marker": 0, "hide": [1]}),
+    ],
+    "exit": [
+        ({"k": "gridmap", "cols": 6, "rows": 4, "start": [3, 1], "mode": "arrows"}, {"k": "numbertrack", "from": 0, "to": 6, "marker": 0, "hide": [2]}),
+        ({"k": "gridmap", "cols": 5, "rows": 3, "start": [2, 1], "face": "down", "mode": "turns", "char": "arrow"}, {"k": "numbertrack", "from": 0, "to": 5, "marker": 0, "hide": [1]}),
+    ],
+})

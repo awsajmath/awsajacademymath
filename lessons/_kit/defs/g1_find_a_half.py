@@ -287,3 +287,84 @@ warm_guides(L, [
       "Frame: “The parts are not equal.”", "Fold a paper strip. Do the parts match?", "Circling yes (there are 2 parts). Response: “Are they the same size?”", [FB(2, 1), FB(3, 1)],
       S(["Cut a strip into 2 unequal parts.", "Lay one on the other: they do not match."], ["Draw the bar. Trace each part.", "One part is longer."], "“Equal parts match exactly.”", [FB(2, 1)])),
 ])
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 6, "frames": 2, "count2": 6}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[6, 10, "+4"], [10, 12, "+2"]]}, {"k": "partwhole", "whole": "?", "parts": [6, 6], "answer": 12}],
+        [{"k": "shapes2d", "shapes": ["hexagon"], "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], "show": ["sides"]}, {"k": "patternblocks", "pieces": ["hexagon"]}],
+        [{"k": "bundles", "tens": 3, "ones": 4}, {"k": "hundred", "shade": [34, 44, 54]}, {"k": "base10", "a": 34, "b": 20, "op": "+", "cols": ["T", "O"], "answer": 54}],
+        [{"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}, {"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}],
+    ],
+    "prereq": [
+        [{"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}, {"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}],
+        [{"k": "equalgroups", "groups": 2, "each": 3, "item": "counters"}, {"k": "sharemat", "total": 6, "groups": 2, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 6, "groups": 2, "each": 3}],
+        [{"k": "counters", "n": 7}, {"k": "tenframe", "count": 7}, {"k": "dotcards", "n": 7, "layout": "scatter"}],
+    ],
+    "ido": [
+        [{"k": "equalgroups", "groups": 2, "each": 4, "item": "sweets"}, {"k": "sharemat", "total": 8, "groups": 2, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 8, "groups": 2, "each": 4}],
+        [{"k": "equalgroups", "groups": 2, "each": 5, "item": "counters"}, {"k": "sharemat", "total": 10, "groups": 2, "mode": "share"}, {"k": "counters", "n": 10, "rows": 5}],
+        [{"k": "array", "rows": 3, "cols": 6, "split": 3}, {"k": "sharemat", "total": 18, "groups": 2, "mode": "share"}, {"k": "equalgroups", "groups": 2, "each": 9, "item": "counters", "total": 18}],
+    ],
+    "wedo": [
+        [{"k": "equalgroups", "groups": 2, "each": 6, "item": "counters"}, {"k": "sharemat", "total": 12, "groups": 2, "mode": "share"}, {"k": "counters", "n": 12, "rows": 5}],
+        [{"k": "equalgroups", "groups": 2, "each": 3, "item": "counters"}, {"k": "sharemat", "total": 6, "groups": 2, "mode": "share"}, {"k": "counters", "n": 7}],
+        [{"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "shapes2d", "shape": "rectangle"}, {"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}],
+        [{"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}, {"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}],
+    ],
+    "youdo": [
+        [{"k": "equalgroups", "groups": 2, "each": 3, "item": "counters"}, {"k": "sharemat", "total": 6, "groups": 2, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 6, "groups": 2, "each": 3}],
+        [{"k": "equalgroups", "groups": 2, "each": 5, "item": "counters"}, {"k": "sharemat", "total": 10, "groups": 2, "mode": "share"}, {"k": "counters", "n": 10, "rows": 5}],
+        [{"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}, {"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}],
+        [{"k": "equalgroups", "groups": 2, "each": 8, "item": "counters", "total": 16}, {"k": "sharemat", "total": 16, "groups": 2, "mode": "share"}, {"k": "counters", "n": 16}],
+        [{"k": "equalgroups", "groups": 2, "each": 10, "item": "counters"}, {"k": "sharemat", "total": 20, "groups": 2, "mode": "share"}, {"k": "counters", "n": 20, "rows": 5}],
+        [{"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "shapes2d", "shapes": ["rectangle", "circle"]}, {"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}],
+        [{"k": "equalgroups", "groups": 2, "each": 5, "item": "counters"}, {"k": "sharemat", "total": 10, "groups": 2, "mode": "share"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [5, 5]}],
+        [{"k": "equalgroups", "groups": 2, "each": 4, "item": "counters"}, {"k": "sharemat", "total": 8, "groups": 2, "mode": "share"}, {"k": "counters", "n": 9}],
+    ],
+    "exit": [
+        [{"k": "equalgroups", "groups": 2, "each": 8, "item": "counters"}, {"k": "sharemat", "total": 16, "groups": 2, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 16, "groups": 2, "each": 8}],
+        [{"k": "equalgroups", "groups": 2, "each": 6, "item": "counters"}, {"k": "sharemat", "total": 12, "groups": 2, "mode": "share"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [6, 6]}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 6, "frames": 2, "count2": 6}, {"k": "tenframe", "count": 6, "count2": 6, "frames": 2}),
+        ({"k": "shapes2d", "shapes": ["hexagon"], "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], "show": ["sides"]}),
+        ({"k": "base10", "a": 34, "b": 20, "op": "+", "cols": ["T", "O"], "answer": 54}, {"k": "hundred", "shade": [34, 44, 54]}),
+        ({"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}),
+    ],
+    "prereq": [
+        ({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}),
+        ({"k": "sharemat", "total": 6, "groups": 2, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 6, "groups": 2, "each": 3}),
+        ({"k": "counters", "n": 7, "rows": 4}, {"k": "counters", "n": 7}),
+    ],
+    "ido": [
+        ({"k": "sharemat", "total": 8, "groups": 2, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 8, "groups": 2, "each": 4}),
+        ({"k": "sharemat", "total": 10, "groups": 2, "mode": "share"}, {"k": "fractionbar", "den": 2, "shaded": 1}),
+        ({"k": "counters", "n": 18}, {"k": "array", "rows": 3, "cols": 6, "showTotal": True}),
+    ],
+    "wedo": [
+        ({"k": "counters", "n": 12, "rows": 5}, {"k": "array", "rows": 2, "cols": 6, "showTotal": True}),
+        ({"k": "sharemat", "total": 6, "groups": 2, "mode": "share"}, {"k": "dotcards", "n": 7, "layout": "scatter"}),
+        ({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "shapes2d", "shapes": ["rectangle"]}),
+        ({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}),
+    ],
+    "youdo": [
+        ({"k": "sharemat", "total": 6, "groups": 2, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 6, "groups": 2, "each": 3}),
+        ({"k": "sharemat", "total": 10, "groups": 2, "mode": "share"}, {"k": "fractionbar", "den": 2, "shaded": 1}),
+        ({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}),
+        ({"k": "counters", "n": 16}, {"k": "array", "rows": 2, "cols": 8, "showTotal": True}),
+        ({"k": "sharemat", "total": 20, "groups": 2, "mode": "share"}, {"k": "equalgroups", "groups": 2, "each": 10, "item": "counters", "total": 20}),
+        ({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}),
+        ({"k": "sharemat", "total": 10, "groups": 2, "mode": "share"}, {"k": "equalgroups", "groups": 2, "each": 5, "item": "counters", "total": 10}),
+        ({"k": "sharemat", "total": 8, "groups": 2, "mode": "share"}, {"k": "dotcards", "n": 9, "layout": "scatter"}),
+    ],
+    "exit": [
+        ({"k": "sharemat", "total": 16, "groups": 2, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 16, "groups": 2, "each": 8}),
+        ({"k": "sharemat", "total": 12, "groups": 2, "mode": "share"}, {"k": "equalgroups", "groups": 2, "each": 6, "item": "counters", "total": 12}),
+    ],
+})

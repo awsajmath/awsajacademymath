@@ -343,3 +343,82 @@ L["exit"] = L["exit"][::-1]
 
 # warm-up notes: render_site reads each warm4 box guide
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 10}, {"k": "partwhole", "whole": 10, "parts": [4, 6]}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[4, 10, "+6"]]}],
+        [{"k": "bundles", "tens": 7, "ones": 0}, {"k": "hundred", "multiples": 10}, {"k": "base10", "a": 70, "op": "show", "cols": ["T", "O"]}],
+        [{"k": "tenframe", "count": 10, "frames": 2, "count2": 5}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[15, 10, "−5"]]}, {"k": "partwhole", "whole": 15, "parts": [5, "?"], "answer": 10}],
+        [{"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 6, "color": "red"}, {"name": "B", "len": 10, "color": "blue"}, {"name": "C", "len": 8, "color": "green"}], "units": True}, {"k": "numrods", "rods": [6, 10, 8]}, {"k": "cube", "towers": [6, 10, 8]}],
+    ],
+    "prereq": [
+        [{"k": "shapes2d", "shapes": ["pentagon"], "show": ["sides"]}, {"k": "patternblocks", "pieces": ["hexagon"]}, {"k": "geoboard", "size": 5, "shapes": [[[2, 0], [4, 1], [3, 4], [1, 4], [0, 1]]], "show": ["sides"]}],
+        [{"k": "shapes2d", "shapes": ["kite"], "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[2, 0], [3, 1], [2, 4], [1, 1]]], "show": ["sides"]}, {"k": "shapehunt", "mode": "2d", "shapes": ["kite"]}],
+        [{"k": "shapes2d", "shapes": [{"name": "pentagon", "regular": False}], "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[2, 0], [4, 1], [3, 4], [1, 4], [0, 1]]], "show": ["vertices"]}, {"k": "shapehunt", "mode": "2d", "shapes": ["pentagon"]}],
+    ],
+    "ido": [
+        [{"k": "shapes2d", "shapes": ["triangle", {"name": "square", "rotate": 20}, "isosceles triangle", "square"], "show": ["sides"]}, {"k": "sorter", "items": ["triangle", "square", "isosceles triangle", "square"], "groups": ["triangles", "squares"]}, {"k": "patternblocks", "pieces": ["triangle", "square", "square"]}],
+        [{"k": "shapes2d", "shapes": ["triangle", "right triangle", {"name": "triangle", "regular": False}, "square", "rectangle", "kite"], "show": ["sides"]}, {"k": "patternblocks", "pieces": ["triangle", "triangle", "square"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]], [[0, 0], [0, 3], [3, 3]], [[0, 4], [4, 4], [2, 0]]], "show": ["sides"]}],
+    ],
+    "wedo": [
+        [{"k": "shapes2d", "shapes": ["square", "rectangle", {"name": "square", "rotate": 25}, "pentagon", "hexagon", {"name": "pentagon", "regular": False}], "show": ["sides"]}, {"k": "patternblocks", "pieces": ["square", "square", "hexagon"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]], [[0, 0], [4, 0], [4, 2], [0, 2]], [[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides"]}],
+        [{"k": "shapes2d", "shapes": ["triangle", {"name": "pentagon", "regular": False}, {"name": "triangle", "regular": False}, "square", "right triangle"], "show": ["sides"]}, {"k": "venn", "rules": ["triangle"], "items": ["triangle", "pentagon", "triangle", "square", "right triangle"], "type": "carroll"}, {"k": "sorter", "items": ["triangle", "pentagon", "triangle", "square", "right triangle"], "groups": ["triangle", "not a triangle"]}],
+        [{"k": "shapes2d", "shapes": ["hexagon", "triangle", "pentagon", "square"], "show": ["sides"]}, {"k": "patternblocks", "pieces": ["hexagon", "triangle", "square"]}, {"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]], [[0, 4], [4, 4], [2, 0]], [[2, 0], [4, 1], [3, 4], [1, 4], [0, 1]]], "show": ["sides"]}],
+        [{"k": "shapes2d", "shapes": ["circle", "square", "semicircle", "triangle", "oval"], "show": ["sides"]}, {"k": "sorter", "items": ["circle", "square", "semicircle", "triangle", "oval"], "groups": ["straight sides", "curved sides"]}, {"k": "patternblocks", "pieces": ["square", "triangle"]}],
+    ],
+    "youdo": [
+        [{"k": "shapes2d", "shapes": ["triangle", {"name": "pentagon", "regular": False}, "pentagon", {"name": "triangle", "regular": False}, {"name": "pentagon", "regular": False}, "isosceles triangle"], "show": ["sides"]}, {"k": "sorter", "items": ["triangle", "pentagon", "pentagon", "triangle", "pentagon", "isosceles triangle"], "groups": ["triangles", "pentagons"]}, {"k": "patternblocks", "pieces": ["triangle", "triangle"]}],
+        [{"k": "shapes2d", "shapes": ["rectangle", "triangle", "kite", "hexagon", "parallelogram", "circle"], "show": ["sides"]}, {"k": "venn", "rules": ["4 sides"], "items": ["rectangle", "triangle", "kite", "hexagon", "parallelogram", "circle"], "type": "carroll"}, {"k": "sorter", "items": ["rectangle", "triangle", "kite", "hexagon", "parallelogram", "circle"], "groups": ["4 sides", "not 4 sides"]}],
+        [{"k": "shapes2d", "shapes": ["square", {"name": "square", "rotate": 30}, "circle"], "show": ["sides"]}, {"k": "patternblocks", "pieces": ["square", "square"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]], [[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides"]}],
+        [{"k": "shapes2d", "shapes": ["triangle", "kite", "right triangle", "pentagon", {"name": "pentagon", "regular": False}], "show": ["sides"]}, {"k": "patternblocks", "pieces": ["triangle"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]], [[2, 0], [3, 1], [2, 4], [1, 1]], [[0, 0], [0, 3], [3, 3]]], "show": ["sides"]}],
+        [{"k": "shapes2d", "shapes": ["pentagon", "parallelogram", "octagon", "triangle", "circle"], "show": ["sides"]}, {"k": "patternblocks", "pieces": ["triangle"]}, {"k": "geoboard", "size": 5, "shapes": [[[2, 0], [4, 1], [3, 4], [1, 4], [0, 1]], [[1, 0], [4, 0], [3, 2], [0, 2]], [[1, 0], [3, 0], [4, 1], [4, 3], [3, 4], [1, 4], [0, 3], [0, 1]]], "show": ["sides"]}],
+        [{"k": "shapes2d", "shapes": ["square", "rectangle"], "show": ["sides"]}, {"k": "patternblocks", "pieces": ["square"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]], [[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides"]}],
+        [{"k": "shapes2d", "shapes": [{"name": "square", "rotate": 30}, "rectangle", "parallelogram", "triangle", "rectangle", "hexagon"], "show": ["sides", "angles"]}, {"k": "patternblocks", "pieces": ["square", "triangle", "hexagon"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]], [[0, 0], [4, 0], [4, 2], [0, 2]], [[1, 0], [4, 0], [3, 2], [0, 2]]], "show": ["sides"]}],
+        [{"k": "shapes2d", "shapes": ["triangle", "square", "right triangle", "rectangle", {"name": "triangle", "regular": False}, "kite"], "show": ["sides"]}, {"k": "patternblocks", "pieces": ["triangle", "square", "triangle"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]], [[0, 0], [3, 0], [3, 3], [0, 3]], [[0, 0], [0, 3], [3, 3]]], "show": ["sides"]}],
+    ],
+    "exit": [
+        [{"k": "shapes2d", "shapes": ["right triangle"], "show": ["sides"]}, {"k": "patternblocks", "pieces": ["triangle"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [0, 3], [3, 3]]], "show": ["sides"]}],
+        [{"k": "shapes2d", "shapes": ["triangle", "right triangle", {"name": "triangle", "regular": False}, "hexagon", {"name": "hexagon", "regular": False}, {"name": "hexagon", "regular": False}], "show": ["sides"]}, {"k": "patternblocks", "pieces": ["triangle", "triangle", "hexagon", "hexagon", "hexagon"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]], [[0, 0], [0, 3], [3, 3]], [[0, 4], [4, 4], [2, 0]]], "show": ["sides"]}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 10}, {"k": "tenframe", "count": 4, "count2": 6}),
+        ({"k": "bundles", "tens": 7, "ones": 0}, {"k": "hundred", "multiples": 10}),
+        ({"k": "tenframe", "count": 10, "frames": 2, "count2": 5}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[15, 10, "−5"]]}),
+        ({"k": "cube", "towers": [6, 10, 8]}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 6, "color": "red"}, {"name": "B", "len": 10, "color": "blue"}, {"name": "C", "len": 8, "color": "green"}], "units": True}),
+    ],
+    "prereq": [
+        ({"k": "shapes2d", "shapes": ["pentagon", "hexagon"], "show": ["sides"]}, {"k": "shapes2d", "shapes": ["pentagon"], "show": ["sides"]}),
+        ({"k": "shapes2d", "shapes": ["kite"], "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[2, 0], [3, 1], [2, 4], [1, 1]]], "show": ["sides"]}),
+        ({"k": "shapes2d", "shapes": [{"name": "pentagon", "regular": False}], "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[2, 0], [4, 1], [3, 4], [1, 4], [0, 1]]], "show": ["vertices"]}),
+    ],
+    "ido": [
+        ({"k": "shapes2d", "shapes": ["triangle", {"name": "square", "rotate": 20}, "isosceles triangle", "square"], "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]], [[0, 0], [3, 0], [3, 3], [0, 3]], [[0, 4], [4, 4], [2, 0]]], "show": ["sides"]}),
+        ({"k": "shapes2d", "shapes": ["triangle", "right triangle", "square", "rectangle", "kite"], "show": ["sides"]}, {"k": "shapes2d", "shapes": ["triangle", "right triangle", {"name": "triangle", "regular": False}, "square", "rectangle", "kite"], "show": ["sides"]}),
+    ],
+    "wedo": [
+        ({"k": "shapes2d", "shapes": ["square", "rectangle", "pentagon", "hexagon"], "show": ["sides"]}, {"k": "shapes2d", "shapes": ["square", "rectangle", {"name": "square", "rotate": 25}, "pentagon", "hexagon", {"name": "pentagon", "regular": False}], "show": ["sides"]}),
+        ({"k": "shapes2d", "shapes": ["triangle", {"name": "pentagon", "regular": False}, {"name": "triangle", "regular": False}, "square", "right triangle"], "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]], [[2, 0], [4, 1], [3, 4], [1, 4], [0, 1]], [[0, 4], [4, 4], [2, 0]]], "show": ["sides"]}),
+        ({"k": "shapes2d", "shapes": ["hexagon", "triangle", "pentagon", "square"], "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]], [[0, 4], [4, 4], [2, 0]], [[2, 0], [4, 1], [3, 4], [1, 4], [0, 1]]], "show": ["sides"]}),
+        ({"k": "shapes2d", "shapes": ["circle", "square", "semicircle", "triangle", "oval"], "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]], [[0, 4], [4, 4], [2, 0]]], "show": ["sides"]}),
+    ],
+    "youdo": [
+        ({"k": "shapes2d", "shapes": ["triangle", "pentagon", {"name": "pentagon", "regular": False}], "show": ["sides"]}, {"k": "shapes2d", "shapes": ["triangle", {"name": "pentagon", "regular": False}, "pentagon", {"name": "triangle", "regular": False}, {"name": "pentagon", "regular": False}, "isosceles triangle"], "show": ["sides"]}),
+        ({"k": "shapes2d", "shapes": ["rectangle", "triangle", "kite", "hexagon", "parallelogram", "circle"], "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]], [[0, 4], [4, 4], [2, 0]], [[2, 0], [3, 1], [2, 4], [1, 1]]], "show": ["sides"]}),
+        ({"k": "shapes2d", "shapes": ["square", {"name": "square", "rotate": 30}, "circle"], "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]], [[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides"]}),
+        ({"k": "shapes2d", "shapes": ["triangle", "kite", "right triangle"], "show": ["sides"]}, {"k": "shapes2d", "shapes": ["triangle", "kite", "right triangle", "pentagon", {"name": "pentagon", "regular": False}], "show": ["sides"]}),
+        ({"k": "shapes2d", "shapes": ["pentagon", "parallelogram", "octagon", "triangle", "circle"], "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[2, 0], [4, 1], [3, 4], [1, 4], [0, 1]], [[1, 0], [4, 0], [3, 2], [0, 2]], [[1, 0], [3, 0], [4, 1], [4, 3], [3, 4], [1, 4], [0, 3], [0, 1]]], "show": ["sides"]}),
+        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]], [[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides"]}, {"k": "grid", "cols": 10, "rows": 7}),
+        ({"k": "shapes2d", "shapes": [{"name": "square", "rotate": 30}, "rectangle", "parallelogram"], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": [{"name": "square", "rotate": 30}, "rectangle", "parallelogram", "triangle", "rectangle", "hexagon"], "show": ["sides", "angles"]}),
+        ({"k": "shapes2d", "shapes": ["triangle", "square", "right triangle", "rectangle", "kite"], "show": ["sides"]}, {"k": "shapes2d", "shapes": ["triangle", "square", "right triangle", "rectangle", {"name": "triangle", "regular": False}, "kite"], "show": ["sides"]}),
+    ],
+    "exit": [
+        ({"k": "shapes2d", "shapes": ["right triangle", "triangle"], "show": ["sides"]}, {"k": "shapes2d", "shapes": ["right triangle"], "show": ["sides"]}),
+        ({"k": "shapes2d", "shapes": ["triangle", "hexagon", {"name": "hexagon", "regular": False}], "show": ["sides"]}, {"k": "shapes2d", "shapes": ["triangle", "right triangle", {"name": "triangle", "regular": False}, "hexagon", {"name": "hexagon", "regular": False}, {"name": "hexagon", "regular": False}], "show": ["sides"]}),
+    ],
+})

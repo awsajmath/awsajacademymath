@@ -260,3 +260,80 @@ L["warm4_guides"] = [
 
 # warm-up notes: render_site reads each warm4 box guide
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 9, "count2": 5}, {"k": "numberline", "from": 5, "to": 15, "marks": [9, 14], "jumps": [[9, 10, "+1"], [10, 14, "+4"]]}, {"k": "partwhole", "whole": "?", "parts": [9, 5], "answer": 14}],
+        [{"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 7}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "pencil", "len": 7, "color": "blue"}], "unit": "cubes", "units": True}],
+        [{"k": "hundred", "multiples": 10}, {"k": "bundles", "tens": 7, "ones": 0}, {"k": "countingstick", "step": 10, "from": 0}],
+        [{"k": "shapes2d", "shape": "pentagon", "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[2, 0], [4, 1], [3, 4], [1, 4], [0, 1]]], "show": ["vertices"]}, {"k": "shapehunt", "mode": "2d", "shapes": ["pentagon"]}],
+    ],
+    "prereq": [
+        [{"k": "partwhole", "whole": 10, "parts": [6, 4]}, {"k": "partmat", "whole": 10, "parts": [6, 4], "start": "whole"}, {"k": "cube", "count": 10}],
+        [{"k": "partwhole", "whole": 5, "parts": [3, 2]}, {"k": "partmat", "whole": 5, "parts": [3, 2], "start": "whole"}, {"k": "cube", "count": 5}],
+        [{"k": "partwhole", "whole": "pizza", "parts": ["slice", "?"]}, {"k": "partition", "shape": "circle", "parts": 4, "shade": 1}],
+    ],
+    "ido": [
+        [{"k": "partwhole", "whole": "house", "parts": ["door", "roof"]}, {"k": "shapepicture", "picture": "house", "mode": "describe"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 12, "parts": [4, 8]}, {"k": "partwhole", "whole": 12, "parts": [2, 10]}, {"k": "cube", "count": 12}],
+    ],
+    "wedo": [
+        [{"k": "partwhole", "whole": "tree", "parts": ["leaf", "trunk"]}, {"k": "shapepicture", "picture": "tree", "mode": "describe"}],
+        [{"k": "partwhole", "whole": 15, "parts": [9, 6]}, {"k": "partmat", "whole": 15, "parts": [9, 6], "start": "whole"}, {"k": "cube", "count": 15}],
+        [{"k": "partwhole", "whole": 20, "parts": [2, 18]}, {"k": "barmodel", "mode": "partwhole", "whole": 20, "parts": [16, 4]}, {"k": "cube", "count": 20}],
+    ],
+    "youdo": [
+        [{"k": "partwhole", "whole": "car", "parts": ["wheel", "door"]}, {"k": "shapepicture", "picture": "car", "mode": "describe"}],
+        [{"k": "partwhole", "whole": 9, "parts": [5, 4]}, {"k": "partmat", "whole": 9, "parts": [5, 4], "start": "whole"}, {"k": "cube", "count": 9}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [7, 3]}, {"k": "partwhole", "whole": 10, "parts": [2, 8]}, {"k": "cube", "count": 10}],
+        [{"k": "partwhole", "whole": 6, "parts": [2, 4]}, {"k": "cube", "count": 6}],
+        [{"k": "partwhole", "whole": 20, "parts": [2, 18]}, {"k": "barmodel", "mode": "partwhole", "whole": 20, "parts": [16, 4]}, {"k": "cube", "count": 20}],
+        [{"k": "partwhole", "whole": "hand", "parts": ["finger", "thumb"]}, {"k": "fingers", "n": 5}],
+        [{"k": "partwhole", "whole": "house", "parts": ["door", "roof"]}, {"k": "shapepicture", "picture": "house", "mode": "describe"}],
+        [{"k": "partwhole", "whole": "?", "parts": [4, 3, 2]}, {"k": "barmodel", "mode": "partwhole", "whole": 9, "parts": [4, 3, 2]}, {"k": "cube", "count": 9}],
+    ],
+    "exit": [
+        [{"k": "partwhole", "whole": 7, "parts": [4, 3]}, {"k": "partmat", "whole": 7, "parts": [4, 3], "start": "whole"}, {"k": "cube", "count": 7}],
+        [{"k": "partwhole", "whole": "house", "parts": ["roof", "door"]}, {"k": "shapepicture", "picture": "house", "mode": "describe"}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 9, "count2": 5}, {"k": "numberline", "from": 5, "to": 15, "marks": [9, 14], "jumps": [[9, 10, "+1"], [10, 14, "+4"]]}),
+        ({"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 7}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "pencil", "len": 7, "color": "blue"}], "unit": "cubes", "units": True}),
+        ({"k": "bundles", "tens": 7, "ones": 0}, {"k": "hundred", "multiples": 10}),
+        ({"k": "shapes2d", "shape": "pentagon", "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[2, 0], [4, 1], [3, 4], [1, 4], [0, 1]]], "show": ["vertices"]}),
+    ],
+    "prereq": [
+        ({"k": "partmat", "whole": 10, "parts": [6, 4], "start": "whole"}, {"k": "partwhole", "whole": 10, "parts": [6, 4]}),
+        ({"k": "partmat", "whole": 5, "parts": [3, 2], "start": "whole"}, {"k": "partwhole", "whole": 5, "parts": [3, 2]}),
+        ({"k": "partition", "shape": "circle", "parts": 4, "shade": 1}, {"k": "partwhole", "whole": "pizza", "parts": ["slice", "slice"]}),
+    ],
+    "ido": [
+        ({"k": "partwhole", "whole": "house", "parts": ["door", "window", "roof"]}, {"k": "partwhole", "whole": "house", "parts": ["door", "roof"]}),
+        ({"k": "cube", "count": 12}, {"k": "barmodel", "mode": "partwhole", "whole": 12, "parts": [4, 8]}),
+    ],
+    "wedo": [
+        ({"k": "partwhole", "whole": "tree", "parts": ["leaf", "trunk"]}, {"k": "shapepicture", "picture": "tree", "mode": "describe"}),
+        ({"k": "partmat", "whole": 15, "parts": [9, 6], "start": "whole"}, {"k": "partwhole", "whole": 15, "parts": [9, 6]}),
+        ({"k": "cube", "count": 20}, {"k": "barmodel", "mode": "partwhole", "whole": 20, "parts": [16, 4]}),
+    ],
+    "youdo": [
+        ({"k": "partwhole", "whole": "car", "parts": ["wheel", "door", "window"]}, {"k": "partwhole", "whole": "car", "parts": ["wheel", "door"]}),
+        ({"k": "partmat", "whole": 9, "parts": [5, 4], "start": "whole"}, {"k": "partwhole", "whole": 9, "parts": [5, 4]}),
+        ({"k": "cube", "count": 10}, {"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [7, 3]}),
+        ({"k": "cube", "count": 6}, {"k": "partwhole", "whole": 6, "parts": [2, 4]}),
+        ({"k": "cube", "count": 20}, {"k": "barmodel", "mode": "partwhole", "whole": 20, "parts": [16, 4]}),
+        ({"k": "fingers", "n": 5}, {"k": "partwhole", "whole": "hand", "parts": ["finger", "thumb", "nail"]}),
+        ({"k": "partwhole", "whole": "house", "parts": ["door", "window", "roof"]}, {"k": "partwhole", "whole": "house", "parts": ["door", "roof"]}),
+        ({"k": "cube", "count": 9}, {"k": "partwhole", "whole": "?", "parts": [4, 3, 2]}),
+    ],
+    "exit": [
+        ({"k": "partmat", "whole": 7, "parts": [4, 3], "start": "whole"}, {"k": "partwhole", "whole": 7, "parts": [4, 3]}),
+        ({"k": "partwhole", "whole": "house", "parts": ["roof", "door", "window"]}, {"k": "partwhole", "whole": "house", "parts": ["roof", "door"]}),
+    ],
+})

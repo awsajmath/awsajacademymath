@@ -277,3 +277,82 @@ L["warm4_guides"] = [
                      tools=[{"k": "hundred", "multiples": 5, "end": 100}, {"k": "numberline", "from": 0, "to": 30, "step": 5, "marks": [5, 10, 15]}])),
 ]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 9, "count2": 6}, {"k": "numberline", "from": 8, "to": 16, "jumps": [[9, 10, "+1"], [10, 15, "+5"]]}, {"k": "partwhole", "whole": "?", "parts": [9, 6], "answer": 15}],
+        [{"k": "pvchart", "cols": ["T", "O"], "digits": 34}, {"k": "bundles", "tens": 3, "ones": 4}, {"k": "base10", "a": 34, "op": "show", "cols": ["T", "O"]}],
+        [{"k": "fractionbar", "den": 4, "shaded": 3}, {"k": "partition", "shape": "rectangle", "parts": 4, "shade": 3}, {"k": "paperfold", "shape": "strip", "parts": 4, "shade": 3}],
+        [{"k": "hundred", "multiples": 5, "end": 100}, {"k": "numberline", "from": 0, "to": 30, "step": 5, "marks": [5, 10, 15]}, {"k": "countingstick", "step": 5, "from": 0}],
+    ],
+    "prereq": [
+        [{"k": "fractioncircles", "den": 2}, {"k": "fractionbar", "den": 2}, {"k": "partition", "shape": "rectangle", "parts": 2}],
+        [{"k": "position", "obj": "cup"}, {"k": "placescene", "scene": "classroom", "ask": "Is the pencil left of or right of the lollipop?", "hide": True}],
+        [{"k": "clock", "time": "3:00"}, {"k": "clock", "time": "3:00", "digital": True}],
+    ],
+    "ido": [
+        [{"k": "turns", "start": "up", "turn": "full", "dir": "clockwise", "end": True}, {"k": "fractioncircles", "den": 4, "shaded": 4}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "up", "mode": "turns"}],
+        [{"k": "turns", "start": "up", "turn": "quarter", "dir": "counterclockwise", "hide": True}, {"k": "fractioncircles", "den": 4, "shaded": 1}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "up", "mode": "turns"}],
+    ],
+    "wedo": [
+        [{"k": "turns", "start": "up", "turn": "half", "dir": "clockwise"}, {"k": "fractioncircles", "den": 4, "shaded": 2}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "up", "mode": "turns"}],
+        [{"k": "turns", "start": "up", "turn": "half", "dir": "counterclockwise", "char": "car"}, {"k": "fractioncircles", "den": 4, "shaded": 2}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "up", "mode": "turns"}],
+        [{"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "fractioncircles", "den": 4, "shaded": 1}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "up", "mode": "turns"}],
+        [{"k": "turns", "start": "up", "turn": "half", "dir": "clockwise"}, {"k": "fractioncircles", "den": 4, "shaded": 2}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "up", "mode": "turns"}],
+    ],
+    "youdo": [
+        [{"k": "turns", "start": "up", "turn": "half", "dir": "clockwise", "hide": True}, {"k": "fractioncircles", "den": 4, "shaded": 2}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "up", "mode": "turns"}],
+        [{"k": "turns", "start": "up", "turn": "quarter", "dir": "counterclockwise", "hide": True}, {"k": "fractioncircles", "den": 4, "shaded": 1}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "up", "mode": "turns"}],
+        [{"k": "turns", "start": "right", "turn": "full", "dir": "clockwise"}, {"k": "fractioncircles", "den": 4, "shaded": 4}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "right", "mode": "turns"}],
+        [{"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "hide": True}, {"k": "fractioncircles", "den": 4, "shaded": 1}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "up", "mode": "turns"}],
+        [{"k": "turns", "start": "up", "turn": "half", "dir": "counterclockwise"}, {"k": "fractioncircles", "den": 4, "shaded": 2}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "up", "mode": "turns"}],
+        [{"k": "turns", "start": "right", "turn": "quarter", "dir": "clockwise"}, {"k": "fractioncircles", "den": 4, "shaded": 1}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "right", "mode": "turns"}],
+        [{"k": "turns", "start": "up", "turn": "quarter", "dir": "counterclockwise", "char": "car", "hide": True}, {"k": "fractioncircles", "den": 4, "shaded": 1}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "up", "mode": "turns"}],
+        [{"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "fractioncircles", "den": 4, "shaded": 1}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "up", "mode": "turns"}],
+    ],
+    "exit": [
+        [{"k": "turns", "start": "up", "turn": "half", "dir": "clockwise"}, {"k": "fractioncircles", "den": 4, "shaded": 2}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "up", "mode": "turns"}],
+        [{"k": "turns", "start": "up", "turn": "full", "dir": "clockwise"}, {"k": "fractioncircles", "den": 4, "shaded": 4}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "up", "mode": "turns"}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 9, "count2": 6}, {"k": "numberline", "from": 8, "to": 16, "jumps": [[9, 10, "+1"], [10, 15, "+5"]]}),
+        ({"k": "base10", "a": 34, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 3, "ones": 4}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4, "shade": 3}, {"k": "fractionbar", "den": 4, "shaded": 3}),
+        ({"k": "hundred", "multiples": 5, "end": 100}, {"k": "numberline", "from": 0, "to": 30, "step": 5, "marks": [5, 10, 15]}),
+    ],
+    "prereq": [
+        ({"k": "paperfold", "shape": "strip", "parts": 2}, {"k": "fractionbar", "den": 2}),
+        ({"k": "position", "obj": "cup"}, {"k": "placescene", "scene": "classroom", "ask": "Is the pencil left of or right of the lollipop?", "hide": True}),
+        ({"k": "clock", "time": "3:00"}, {"k": "clock", "time": "3:00", "digital": True}),
+    ],
+    "ido": [
+        ({"k": "turns", "start": "up", "turn": "full", "dir": "clockwise", "end": True}, {"k": "fractioncircles", "den": 4, "shaded": 4}),
+        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "counterclockwise"}, {"k": "fractioncircles", "den": 4, "shaded": 1}),
+    ],
+    "wedo": [
+        ({"k": "turns", "start": "up", "turn": "half", "dir": "clockwise"}, {"k": "fractioncircles", "den": 4, "shaded": 2}),
+        ({"k": "turns", "start": "up", "turn": "half", "dir": "counterclockwise", "char": "car"}, {"k": "fractioncircles", "den": 4, "shaded": 2}),
+        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "fractioncircles", "den": 4, "shaded": 1}),
+        ({"k": "turns", "start": "up", "turn": "half", "dir": "clockwise"}, {"k": "fractioncircles", "den": 4, "shaded": 2}),
+    ],
+    "youdo": [
+        ({"k": "turns", "start": "up", "turn": "half", "dir": "clockwise"}, {"k": "fractioncircles", "den": 4, "shaded": 2}),
+        ({"k": "clock", "time": "12:00"}, {"k": "clock", "time": "12:00", "digital": True}),
+        ({"k": "turns", "start": "right", "turn": "full", "dir": "clockwise"}, {"k": "fractioncircles", "den": 4, "shaded": 4}),
+        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "fractioncircles", "den": 4, "shaded": 1}),
+        ({"k": "turns", "start": "up", "turn": "half", "dir": "counterclockwise"}, {"k": "fractioncircles", "den": 4, "shaded": 2}),
+        ({"k": "turns", "start": "right", "turn": "quarter", "dir": "clockwise"}, {"k": "fractioncircles", "den": 4, "shaded": 1}),
+        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "counterclockwise", "char": "car"}, {"k": "fractioncircles", "den": 4, "shaded": 1}),
+        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "fractioncircles", "den": 4, "shaded": 1}),
+    ],
+    "exit": [
+        ({"k": "turns", "start": "up", "turn": "half", "dir": "clockwise"}, {"k": "fractioncircles", "den": 4, "shaded": 2}),
+        ({"k": "turns", "start": "up", "turn": "full", "dir": "clockwise"}, {"k": "fractioncircles", "den": 4, "shaded": 4}),
+    ],
+})

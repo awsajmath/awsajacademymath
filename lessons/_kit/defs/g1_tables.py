@@ -295,3 +295,82 @@ L["warm4_guides"] = [
 ]
 
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 10, "frames": 2, "count2": 4}, {"k": "numberline", "from": 8, "to": 15, "jumps": [[9, 10, "+1"], [10, 14, "+4"]]}, {"k": "partwhole", "whole": "?", "parts": [9, 5], "answer": 14}],
+        [{"k": "tally", "n": 7, "hide": True}, {"k": "tenframe", "count": 7}, {"k": "counters", "n": 7, "rows": 5}],
+        [{"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "fractioncircles", "den": 2, "shaded": 1}, {"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}],
+        [{"k": "bundles", "tens": 5, "ones": 0}, {"k": "numberline", "from": 0, "to": 50, "step": 10, "jumps": [[50, 40, "−10"], [40, 30, "−10"]]}, {"k": "hundred", "shade": [50, 40, 30]}],
+    ],
+    "prereq": [
+        [{"k": "tally", "n": 12, "hide": True}, {"k": "counters", "n": 12}, {"k": "tenframe", "count": 10, "frames": 2, "count2": 2}],
+        [{"k": "tenframe", "count": 10, "frames": 2, "count2": 4}, {"k": "numberline", "from": 4, "to": 14, "jumps": [[14, 10, "−4"], [10, 6, "−4"]]}, {"k": "partwhole", "whole": 14, "parts": [8, "?"], "answer": 6}],
+        [{"k": "cube", "towers": [16, 8]}, {"k": "compare", "a": 16, "b": 8}, {"k": "numberline", "from": 0, "to": 20, "marks": [8, 16]}],
+    ],
+    "ido": [
+        [{"k": "datatable", "cols": ["Total"], "rows": ["cow", "sheep", "bird"], "data": [[""], [""], [""]], "corner": "Animal"}, {"k": "tally", "cats": ["cow", "sheep", "bird"], "counts": [2, 6, 3], "hide": True}, {"k": "pictogram", "cats": ["cow", "sheep", "bird"], "vals": [2, 6, 3], "key": 1}],
+        [{"k": "tally", "cats": ["sun", "rain", "cloud"], "counts": [9, 8, 14], "hide": True}, {"k": "datatable", "cols": ["Total"], "rows": ["cow", "sheep", "bird"], "data": [[""], [""], [""]], "corner": "Animal"}, {"k": "pictogram", "cats": ["sun", "rain", "cloud"], "vals": [9, 8, 14], "key": 1}],
+    ],
+    "wedo": [
+        [{"k": "datatable", "cols": ["Children"], "rows": ["football", "tennis", "running"], "data": [[16], [8], [3]], "corner": "Sport"}, {"k": "tally", "cats": ["football", "tennis", "running"], "counts": [16, 8, 3]}, {"k": "pictogram", "cats": ["football", "tennis", "running"], "vals": [16, 8, 3], "key": 1}],
+        [{"k": "datatable", "cols": ["Children"], "rows": ["football", "tennis", "running"], "data": [[16], [8], [3]], "corner": "Sport"}, {"k": "tally", "cats": ["football", "tennis", "running"], "counts": [16, 8, 3]}, {"k": "pictogram", "cats": ["football", "tennis", "running"], "vals": [16, 8, 3], "key": 1}],
+        [{"k": "datatable", "cols": ["Children"], "rows": ["football", "tennis", "running"], "data": [[16], [8], [3]], "corner": "Sport"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "football", "value": 16}, {"label": "tennis", "value": 8}], "diff": "?", "answer": 8}, {"k": "cube", "towers": [16, 8]}],
+        [{"k": "datatable", "cols": ["Total"], "rows": ["square", "triangle", "circle"], "data": [[""], [""], [""]], "corner": "Shape"}, {"k": "tally", "cats": ["square", "triangle", "circle"], "counts": [7, 5, 6], "hide": True}, {"k": "pictogram", "cats": ["square", "triangle", "circle"], "vals": [7, 5, 6], "key": 1}],
+    ],
+    "youdo": [
+        [{"k": "datatable", "cols": ["Children"], "rows": ["apple", "banana", "orange", "grapes"], "data": [[7], [4], [9], [5]], "corner": "Fruit"}, {"k": "tally", "cats": ["apple", "banana", "orange", "grapes"], "counts": [7, 4, 9, 5]}, {"k": "pictogram", "cats": ["apple", "banana", "orange", "grapes"], "vals": [7, 4, 9, 5], "key": 1}],
+        [{"k": "datatable", "cols": ["Children"], "rows": ["apple", "banana", "orange", "grapes"], "data": [[7], [4], [9], [5]], "corner": "Fruit"}, {"k": "tally", "cats": ["apple", "banana", "orange", "grapes"], "counts": [7, 4, 9, 5]}, {"k": "pictogram", "cats": ["apple", "banana", "orange", "grapes"], "vals": [7, 4, 9, 5], "key": 1}],
+        [{"k": "datatable", "cols": ["Total"], "rows": ["star", "circle"], "data": [[""], [""]], "corner": "Shape"}, {"k": "tally", "cats": ["star", "circle"], "counts": [4, 6], "hide": True}, {"k": "pictogram", "cats": ["star", "circle"], "vals": [4, 6], "key": 1}],
+        [{"k": "datatable", "cols": ["Children"], "rows": ["apple", "banana", "orange", "grapes"], "data": [[7], [4], [9], [5]], "corner": "Fruit"}, {"k": "tally", "cats": ["apple", "banana", "orange", "grapes"], "counts": [7, 4, 9, 5]}, {"k": "pictogram", "cats": ["apple", "banana", "orange", "grapes"], "vals": [7, 4, 9, 5], "key": 1}],
+        [{"k": "datatable", "cols": ["Children"], "rows": ["apple", "banana", "orange", "grapes"], "data": [[7], [4], [9], [5]], "corner": "Fruit"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "orange", "value": 9}, {"label": "banana", "value": 4}], "diff": "?", "answer": 5}, {"k": "cube", "towers": [9, 4]}],
+        [{"k": "tally", "cats": ["red", "blue", "green"], "counts": [6, 11, 3], "hide": True}, {"k": "datatable", "cols": ["Children"], "rows": ["apple", "banana", "orange", "grapes"], "data": [[7], [4], [9], [5]], "corner": "Fruit"}, {"k": "pictogram", "cats": ["red", "blue", "green"], "vals": [6, 11, 3], "key": 1}],
+        [{"k": "datatable", "cols": ["Children"], "rows": ["apple", "banana", "orange", "grapes"], "data": [[7], [4], [9], [5]], "corner": "Fruit"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [7, 4, 9, 5], "answer": 25}, {"k": "partwhole", "whole": "?", "parts": [7, 4, 9, 5]}],
+        [{"k": "datatable", "cols": ["Children"], "rows": ["apple", "banana", "orange", "grapes"], "data": [[7], [4], [9], [5]], "corner": "Fruit"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "orange", "value": 9}, {"label": "banana", "value": 4}], "diff": "?", "answer": 5}, {"k": "cube", "towers": [9, 4]}],
+    ],
+    "exit": [
+        [{"k": "datatable", "cols": ["Children"], "rows": ["chocolate", "vanilla"], "data": [[13], [7]], "corner": "Flavor"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "chocolate", "value": 13}, {"label": "vanilla", "value": 7}], "diff": "?", "answer": 6}, {"k": "cube", "towers": [13, 7]}],
+        [{"k": "datatable", "cols": ["Children"], "rows": ["cat", "dog", "fish"], "data": [[5], [12], [7]], "corner": "Pet"}, {"k": "tally", "cats": ["cat", "dog", "fish"], "counts": [5, 12, 7]}, {"k": "pictogram", "cats": ["cat", "dog", "fish"], "vals": [5, 12, 7], "key": 1}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 9}, {"k": "numberline", "from": 8, "to": 15, "jumps": [[9, 10, "+1"], [10, 14, "+4"]]}),
+        ({"k": "tally", "n": 7, "hide": True}, {"k": "tenframe", "count": 7}),
+        ({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}),
+        ({"k": "bundles", "tens": 5, "ones": 0}, {"k": "numberline", "from": 0, "to": 50, "step": 10, "jumps": [[50, 40, "−10"], [40, 30, "−10"]]}),
+    ],
+    "prereq": [
+        ({"k": "tally", "n": 12, "hide": True}, {"k": "tenframe", "count": 10, "frames": 2, "count2": 2}),
+        ({"k": "tenframe", "count": 10, "frames": 2, "count2": 4}, {"k": "numberline", "from": 4, "to": 14, "jumps": [[14, 10, "−4"], [10, 6, "−4"]]}),
+        ({"k": "cube", "towers": [16, 8]}, {"k": "numberline", "from": 0, "to": 20, "marks": [8, 16]}),
+    ],
+    "ido": [
+        ({"k": "objects", "items": [{"kind": "ball", "n": 2}, {"kind": "cube", "n": 6}, {"kind": "star", "n": 3}]}, {"k": "tally", "cats": ["cow", "sheep", "bird"], "counts": [2, 6, 3], "hide": True}),
+        ({"k": "tally", "cats": ["sun", "rain", "cloud"], "counts": [9, 8, 14], "hide": True}, {"k": "counters", "n": 14}),
+    ],
+    "wedo": [
+        ({"k": "datatable", "cols": ["Children"], "rows": ["football", "tennis", "running"], "data": [[16], [8], [3]], "corner": "Sport"}, {"k": "barchart", "cats": ["football", "tennis", "running"], "vals": [16, 8, 3], "step": 2, "showValues": True}),
+        ({"k": "cube", "towers": [16, 8]}, {"k": "datatable", "cols": ["Children"], "rows": ["football", "tennis", "running"], "data": [[16], [8], [3]], "corner": "Sport"}),
+        ({"k": "cube", "towers": [16, 8]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "football", "value": 16}, {"label": "tennis", "value": 8}], "diff": "?", "answer": 8}),
+        ({"k": "objects", "items": [{"kind": "cube", "n": 7}, {"kind": "star", "n": 5}, {"kind": "ball", "n": 6}]}, {"k": "tally", "cats": ["square", "triangle", "circle"], "counts": [7, 5, 6], "hide": True}),
+    ],
+    "youdo": [
+        ({"k": "cube", "towers": [7, 4, 9, 5]}, {"k": "datatable", "cols": ["Children"], "rows": ["apple", "banana", "orange", "grapes"], "data": [[7], [4], [9], [5]], "corner": "Fruit"}),
+        ({"k": "cube", "towers": [9, 7]}, {"k": "datatable", "cols": ["Children"], "rows": ["apple", "banana", "orange", "grapes"], "data": [[7], [4], [9], [5]], "corner": "Fruit"}),
+        ({"k": "objects", "items": [{"kind": "star", "n": 4}, {"kind": "ball", "n": 6}]}, {"k": "tally", "cats": ["star", "circle"], "counts": [4, 6], "hide": True}),
+        ({"k": "cube", "towers": [4, 5]}, {"k": "datatable", "cols": ["Children"], "rows": ["apple", "banana", "orange", "grapes"], "data": [[7], [4], [9], [5]], "corner": "Fruit"}),
+        ({"k": "cube", "towers": [9, 4]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "orange", "value": 9}, {"label": "banana", "value": 4}], "diff": "?", "answer": 5}),
+        ({"k": "tally", "cats": ["red", "blue", "green"], "counts": [6, 11, 3], "hide": True}, {"k": "counters", "n": 11}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [7, 4, 9, 5], "answer": 25}, {"k": "partwhole", "whole": "?", "parts": [7, 4, 9, 5]}),
+        ({"k": "cube", "towers": [9, 4]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "orange", "value": 9}, {"label": "banana", "value": 4}], "diff": "?", "answer": 5}),
+    ],
+    "exit": [
+        ({"k": "cube", "towers": [13, 7]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "chocolate", "value": 13}, {"label": "vanilla", "value": 7}], "diff": "?", "answer": 6}),
+        ({"k": "cube", "towers": [12, 7]}, {"k": "datatable", "cols": ["Children"], "rows": ["cat", "dog", "fish"], "data": [[5], [12], [7]], "corner": "Pet"}),
+    ],
+})

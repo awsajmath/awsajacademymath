@@ -242,3 +242,84 @@ L["warm4_guides"] = [
 ]
 
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 10, "frames": 2, "count2": 4}, {"k": "numberline", "from": 6, "to": 16, "jumps": [[8, 10, "+2"], [10, 14, "+4"]]}, {"k": "partwhole", "whole": "?", "parts": [8, 6], "answer": 14}],
+        [{"k": "equalgroups", "groups": 2, "each": 7, "total": 14}, {"k": "barmodel", "mode": "share", "total": 14, "groups": 2, "each": "?", "answer": 7}, {"k": "sharemat", "total": 14, "groups": 2, "mode": "share"}],
+        [{"k": "bundles", "tens": 2, "ones": 0}, {"k": "base10", "a": 20, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 20}],
+        [{"k": "numberline", "from": 0, "to": 10, "step": 2, "jumps": [[2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"]]}, {"k": "counters", "n": 8, "rows": 2}, {"k": "hundred", "multiples": 2, "window": [1, 20]}],
+    ],
+    "prereq": [
+        [{"k": "thermometer", "min": 0, "max": 50, "step": 10, "unit": "°C", "value": 40}, {"k": "numberline", "from": 0, "to": 50, "step": 10, "labels": "all"}, {"k": "hundred", "multiples": 10, "window": [1, 50]}],
+        [{"k": "thermometer", "min": 0, "max": 10, "step": 2, "unit": "°C", "value": 6}, {"k": "numberline", "from": 0, "to": 10, "step": 2, "labels": "all"}, {"k": "counters", "n": 8, "rows": 2}],
+        [{"k": "thermometer", "min": 0, "max": 30, "step": 1, "unit": "°C", "value": 25}, {"k": "numberline", "from": 0, "to": 30, "step": 1, "labels": "all"}, {"k": "compare", "a": 25, "b": 18}],
+    ],
+    "ido": [
+        [{"k": "thermometer", "min": 0, "max": 20, "step": 2, "unit": "°C", "value": 14}, {"k": "numberline", "from": 0, "to": 20, "step": 2, "labels": "all"}, {"k": "numbertrack", "from": 0, "to": 20}],
+        [{"k": "thermometer", "min": 0, "max": 50, "step": 5, "unit": "°C", "value": 35}, {"k": "numberline", "from": 0, "to": 50, "step": 5, "labels": "all"}, {"k": "hundred", "end": 100, "shade": [35]}],
+        [{"k": "thermometer", "min": 0, "max": 50, "step": 5, "unit": "°C", "value": 30}, {"k": "numberline", "from": 0, "to": 50, "step": 5, "labels": "all", "marks": [30], "label": "Thermometer 0 to 50: 30 °C"}, {"k": "hundred", "end": 100, "shade": [30]}],
+    ],
+    "wedo": [
+        [{"k": "thermometer", "min": 0, "max": 100, "step": 10, "unit": "°C", "value": 70}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all"}, {"k": "hundred", "end": 100, "shade": [70]}],
+        [{"k": "thermometer", "min": 0, "max": 40, "step": 2, "unit": "°C", "value": 35}, {"k": "numberline", "from": 0, "to": 40, "step": 2, "labels": "all"}],
+        [{"k": "thermometer", "min": 0, "max": 30, "step": 2, "unit": "°C", "value": 24}, {"k": "numberline", "from": 0, "to": 30, "step": 2, "marks": [18, 24]}, {"k": "compare", "a": 24, "b": 18}],
+        [{"k": "thermometer", "min": 0, "max": 20, "step": 1, "unit": "°C", "value": 12, "value2": 5}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all"}, {"k": "numbertrack", "from": 0, "to": 20}],
+    ],
+    "youdo": [
+        [{"k": "thermometer", "min": 0, "max": 20, "step": 1, "unit": "°C", "value": 9}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all"}, {"k": "numbertrack", "from": 0, "to": 20}],
+        [{"k": "thermometer", "min": 0, "max": 50, "step": 10, "unit": "°C", "value": 40}, {"k": "numberline", "from": 0, "to": 50, "step": 10, "labels": "all"}, {"k": "hundred", "end": 100, "shade": [40]}],
+        [{"k": "thermometer", "min": 0, "max": 100, "step": 10, "unit": "°C", "value": 60}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all"}, {"k": "hundred", "end": 100, "shade": [60]}],
+        [{"k": "thermometer", "min": 0, "max": 20, "step": 2, "unit": "°C", "value": 16}, {"k": "numberline", "from": 0, "to": 20, "step": 2, "labels": "all"}, {"k": "numbertrack", "from": 0, "to": 20}],
+        [{"k": "thermometer", "min": 0, "max": 50, "step": 5, "unit": "°C", "value": 45}, {"k": "numberline", "from": 0, "to": 50, "step": 5, "labels": "all", "marks": [45], "label": "Thermometer 0 to 50: 45 °C"}, {"k": "hundred", "end": 100, "shade": [45]}],
+        [{"k": "thermometer", "min": 0, "max": 40, "step": 5, "unit": "°C", "value": 9}, {"k": "numberline", "from": 0, "to": 40, "step": 5, "marks": [9, 25, 31]}],
+        [{"k": "thermometer", "min": 0, "max": 40, "step": 2, "unit": "°C", "value": 32, "value2": 14}, {"k": "numberline", "from": 0, "to": 40, "step": 2, "labels": "all"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Doha", "value": 32}, {"label": "London", "value": 14}], "diff": "?", "answer": 18}],
+        [{"k": "thermometer", "min": 0, "max": 20, "step": 1, "unit": "°C", "value": 19}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "marks": [19], "label": "Thermometer 0 to 20: 19 °C"}, {"k": "numbertrack", "from": 0, "to": 20, "marker": 19}],
+    ],
+    "exit": [
+        [{"k": "thermometer", "min": 0, "max": 20, "step": 2, "unit": "°C", "value": 12}, {"k": "numberline", "from": 0, "to": 20, "step": 2, "labels": "all", "marks": [12], "label": "Thermometer 0 to 20: 12 °C"}, {"k": "numbertrack", "from": 0, "to": 20, "marker": 12}],
+        [{"k": "thermometer", "min": 10, "max": 20, "step": 1, "unit": "°C", "value": 17, "value2": 3}, {"k": "numberline", "from": 10, "to": 20, "jumps": [[17, 14, "−3"]]}, {"k": "numbertrack", "from": 10, "to": 20}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 8}, {"k": "numberline", "from": 6, "to": 16, "jumps": [[8, 10, "+2"], [10, 14, "+4"]]}),
+        ({"k": "sharemat", "total": 14, "groups": 2, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 14, "groups": 2, "each": "?", "answer": 7}),
+        ({"k": "base10", "a": 20, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 2, "ones": 0}),
+        ({"k": "counters", "n": 8, "rows": 2}, {"k": "numberline", "from": 0, "to": 10, "step": 2, "jumps": [[2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"]]}),
+    ],
+    "prereq": [
+        ({"k": "numberline", "from": 0, "to": 50, "step": 10, "labels": "all"}, {"k": "numberline", "from": 0, "to": 50, "step": 10, "labels": "ends"}),
+        ({"k": "counters", "n": 8, "rows": 2}, {"k": "numberline", "from": 0, "to": 10, "step": 2, "labels": "all"}),
+        ({"k": "base10", "a": 25, "b": 18, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 0, "to": 30, "marks": [18, 25]}),
+    ],
+    "ido": [
+        ({"k": "thermometer", "min": 0, "max": 20, "step": 2, "unit": "°C", "value": 14}, {"k": "numberline", "from": 0, "to": 20, "step": 2, "labels": "all", "marks": [14], "label": "Thermometer 0 to 20: 14 °C"}),
+        ({"k": "thermometer", "min": 0, "max": 50, "step": 5, "unit": "°C", "value": 35}, {"k": "numberline", "from": 0, "to": 50, "step": 5, "labels": "all", "marks": [35], "label": "Thermometer 0 to 50: 35 °C"}),
+        ({"k": "thermometer", "min": 0, "max": 50, "step": 5, "unit": "°C", "value": 30}, {"k": "numberline", "from": 0, "to": 50, "step": 5, "labels": "all", "marks": [30], "label": "Thermometer 0 to 50: 30 °C"}),
+    ],
+    "wedo": [
+        ({"k": "thermometer", "min": 0, "max": 100, "step": 10, "unit": "°C", "value": 70}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [70], "label": "Thermometer 0 to 100: 70 °C"}),
+        ({"k": "thermometer", "min": 0, "max": 40, "step": 2, "unit": "°C", "value": 35}, {"k": "numberline", "from": 0, "to": 40, "step": 2, "labels": "all", "marks": [38], "label": "Thermometer 0 to 40: 38 °C"}),
+        ({"k": "numberline", "from": 0, "to": 30, "step": 2, "marks": [18, 24]}, {"k": "numberline", "from": 10, "to": 30, "marks": [24, 18]}),
+        ({"k": "numberline", "from": 10, "to": 20, "jumps": [[12, 17, "+5"]]}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all"}),
+    ],
+    "youdo": [
+        ({"k": "thermometer", "min": 0, "max": 20, "step": 1, "unit": "°C", "value": 9}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "marks": [9], "label": "Thermometer 0 to 20: 9 °C"}),
+        ({"k": "thermometer", "min": 0, "max": 50, "step": 10, "unit": "°C", "value": 40}, {"k": "numberline", "from": 0, "to": 50, "step": 10, "labels": "all", "marks": [40], "label": "Thermometer 0 to 50: 40 °C"}),
+        ({"k": "thermometer", "min": 0, "max": 100, "step": 10, "unit": "°C", "value": 60}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [60], "label": "Thermometer 0 to 100: 60 °C"}),
+        ({"k": "thermometer", "min": 0, "max": 20, "step": 2, "unit": "°C", "value": 16}, {"k": "numberline", "from": 0, "to": 20, "step": 2, "labels": "all", "marks": [16], "label": "Thermometer 0 to 20: 16 °C"}),
+        ({"k": "thermometer", "min": 0, "max": 50, "step": 5, "unit": "°C", "value": 45}, {"k": "numberline", "from": 0, "to": 50, "step": 5, "labels": "all", "marks": [45], "label": "Thermometer 0 to 50: 45 °C"}),
+        ({"k": "numberline", "from": 0, "to": 40, "step": 5, "marks": [9, 25, 31]}, {"k": "thermometer", "min": 0, "max": 40, "step": 5, "unit": "°C", "value": 9}),
+        ({"k": "numberline", "from": 10, "to": 35, "jumps": [[14, 20, "+6"], [20, 32, "+12"]]}, {"k": "numberline", "from": 0, "to": 40, "step": 2, "labels": "all"}),
+        ({"k": "thermometer", "min": 0, "max": 20, "step": 1, "unit": "°C", "value": 19}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "marks": [19], "label": "Thermometer 0 to 20: 19 °C"}),
+    ],
+    "exit": [
+        ({"k": "thermometer", "min": 0, "max": 20, "step": 2, "unit": "°C", "value": 12}, {"k": "numberline", "from": 0, "to": 20, "step": 2, "labels": "all", "marks": [12], "label": "Thermometer 0 to 20: 12 °C"}),
+        ({"k": "numberline", "from": 10, "to": 20, "jumps": [[17, 14, "−3"]]}, {"k": "thermometer", "min": 10, "max": 20, "step": 1, "unit": "°C", "value": 17, "value2": 3}),
+    ],
+})

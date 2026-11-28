@@ -241,3 +241,82 @@ L["warm4_guides"] = [
                      say="“Half past 9 is half an hour after 9 o'clock.”", tools=[{"k": "clock", "time": "9:00", "to": "9:30"}])),
 ]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 7, "count2": 6}, {"k": "numberline", "from": 6, "to": 14, "jumps": [[7, 10, "+3"], [10, 13, "+3"]]}, {"k": "partwhole", "whole": "?", "parts": [6, 7], "answer": 13}],
+        [{"k": "tenframe", "count": 8, "count2": 8}, {"k": "partwhole", "whole": 16, "parts": [8, 8]}, {"k": "rekenrek", "beads": 20, "show": 16}],
+        [{"k": "bundles", "tens": 2, "ones": 5}, {"k": "base10", "a": 25, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 25}],
+        [{"k": "clock", "time": "9:30"}, {"k": "fractioncircles", "den": 2, "shaded": 1}, {"k": "timeline", "start": "9:00", "end": "9:30", "ticks": 30}],
+    ],
+    "prereq": [
+        [{"k": "base10", "a": 45, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 5}, {"k": "arrowcards", "n": 45, "split": True}],
+        [{"k": "partwhole", "whole": 45, "parts": [40, 5]}, {"k": "base10", "a": 45, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 5}],
+        [{"k": "base10", "a": 32, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 3, "ones": 2}, {"k": "arrowcards", "n": 32, "split": True}],
+    ],
+    "ido": [
+        [{"k": "partwhole", "whole": 35, "parts": [30, 5]}, {"k": "base10", "a": 35, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 3, "ones": 5}],
+        [{"k": "partwhole", "whole": 35, "parts": [20, 15]}, {"k": "base10", "a": 35, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 2, "ones": 15}],
+        [{"k": "partwhole", "whole": 46, "parts": [30, 16]}, {"k": "base10", "a": 46, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 3, "ones": 16}],
+    ],
+    "wedo": [
+        [{"k": "partwhole", "whole": 42, "parts": [30, 12]}, {"k": "base10", "a": 42, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 3, "ones": 12}],
+        [{"k": "partwhole", "whole": 64, "parts": [50, 14]}, {"k": "base10", "a": 64, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 5, "ones": 14}],
+        [{"k": "partwhole", "whole": 56, "parts": [40, 16]}, {"k": "base10", "a": 40, "b": 6, "op": "+", "cols": ["T", "O"], "answer": 46}, {"k": "bundles", "tens": 4, "ones": 16}],
+    ],
+    "youdo": [
+        [{"k": "partwhole", "whole": 27, "parts": [10, 17]}, {"k": "base10", "a": 27, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 1, "ones": 17}],
+        [{"k": "partwhole", "whole": 38, "parts": [20, 18]}, {"k": "base10", "a": 38, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 2, "ones": 18}],
+        [{"k": "base10", "a": 45, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 3, "ones": 15}, {"k": "arrowcards", "n": 45, "split": True}],
+        [{"k": "base10", "a": 63, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 23}, {"k": "arrowcards", "n": 63, "split": True}],
+        [{"k": "base10", "a": 52, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 12}, {"k": "arrowcards", "n": 52, "split": True}],
+        [{"k": "base10", "a": 35, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 2, "ones": 15}, {"k": "arrowcards", "n": 35, "split": True}],
+        [{"k": "partwhole", "whole": 81, "parts": [60, 21]}, {"k": "base10", "a": 81, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 8, "ones": 1}],
+        [{"k": "base10", "a": 33, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 2, "ones": 13}, {"k": "arrowcards", "n": 33, "split": True}],
+    ],
+    "exit": [
+        [{"k": "partwhole", "whole": 53, "parts": [40, 13]}, {"k": "base10", "a": 53, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 5, "ones": 3}],
+        [{"k": "partwhole", "whole": 74, "parts": [70, 4]}, {"k": "base10", "a": 30, "b": 40, "op": "+", "cols": ["T", "O"], "answer": 70}, {"k": "bundles", "tens": 7, "ones": 4}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 7, "count2": 6}, {"k": "numberline", "from": 6, "to": 14, "jumps": [[7, 10, "+3"], [10, 13, "+3"]]}),
+        ({"k": "tenframe", "count": 8, "count2": 8}, {"k": "partwhole", "whole": 16, "parts": [8, 8]}),
+        ({"k": "base10", "a": 25, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 2, "ones": 5}),
+        ({"k": "clock", "time": "9:00", "to": "9:30"}, {"k": "clock", "time": "9:30"}),
+    ],
+    "prereq": [
+        ({"k": "base10", "a": 45, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 5}),
+        ({"k": "base10", "a": 45, "op": "show", "cols": ["T", "O"]}, {"k": "partwhole", "whole": 45, "parts": [40, 5]}),
+        ({"k": "base10", "a": 32, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 3, "ones": 2}),
+    ],
+    "ido": [
+        ({"k": "base10", "a": 35, "op": "show", "cols": ["T", "O"]}, {"k": "partwhole", "whole": 35, "parts": [30, 5]}),
+        ({"k": "base10", "a": 35, "op": "show", "cols": ["T", "O"]}, {"k": "partwhole", "whole": 35, "parts": [20, 15]}),
+        ({"k": "base10", "a": 46, "op": "show", "cols": ["T", "O"]}, {"k": "partwhole", "whole": 46, "parts": [30, 16]}),
+    ],
+    "wedo": [
+        ({"k": "base10", "a": 42, "op": "show", "cols": ["T", "O"]}, {"k": "partwhole", "whole": 42, "parts": [30, 12]}),
+        ({"k": "base10", "a": 64, "op": "show", "cols": ["T", "O"]}, {"k": "partwhole", "whole": 64, "parts": [50, 14]}),
+        ({"k": "base10", "a": 40, "b": 6, "op": "+", "cols": ["T", "O"], "answer": 46}, {"k": "partwhole", "whole": 56, "parts": [40, 16]}),
+    ],
+    "youdo": [
+        ({"k": "base10", "a": 27, "op": "show", "cols": ["T", "O"]}, {"k": "partwhole", "whole": 27, "parts": [10, 17]}),
+        ({"k": "base10", "a": 38, "op": "show", "cols": ["T", "O"]}, {"k": "partwhole", "whole": 38, "parts": [20, 18]}),
+        ({"k": "base10", "a": 45, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 5}),
+        ({"k": "base10", "a": 63, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 5, "ones": 13}),
+        ({"k": "base10", "a": 52, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 12}),
+        ({"k": "base10", "a": 35, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 2, "ones": 15}),
+        ({"k": "base10", "a": 81, "op": "show", "cols": ["T", "O"]}, {"k": "partwhole", "whole": 81, "parts": ["?", 21]}),
+        ({"k": "base10", "a": 33, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 2, "ones": 13}),
+    ],
+    "exit": [
+        ({"k": "base10", "a": 53, "op": "show", "cols": ["T", "O"]}, {"k": "partwhole", "whole": 53, "parts": [40, 13]}),
+        ({"k": "base10", "a": 30, "b": 40, "op": "+", "cols": ["T", "O"], "answer": 70}, {"k": "bundles", "tens": 7, "ones": 0}),
+    ],
+})
