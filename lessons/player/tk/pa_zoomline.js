@@ -17,12 +17,13 @@
   const TK = window.AwsajTK, W1 = window.AwsajW1, PA = window.AwsajPA; if (!TK || !W1 || !PA) return;
   const { esc, clamp, NS, P2S, R2S, elC, HELPBTN, size } = TK.util;
   const { num, fin, round, nfmt, places } = PA;
-  const W = 1100, X0 = 110, X1 = 1030, Y0 = 120, GAP = 250, MAXL = 3;
+  const W = 1100, X0 = 110, X1 = 1030, Y0 = 136, GAP = 250, MAXL = 3;
   const ROUNDS = [1000000, 100000, 10000, 1000, 100, 10, 1, 0.1, 0.01];
   const p10 = e => round(10 ** e, 9);
   // a power-of-ten step that cuts a..b into 2 to 10 parts
   function stepFor(a, b) { const sp = b - a; let st = p10(Math.floor(Math.log10(sp) + 1e-9)); if (sp / st < 1.999) st = round(st / 10, 9); return st; }
-  const mkLine = (a, b) => ({ a: round(a, 9), b: round(b, 9), st: stepFor(a, b) });
+  // a line from a to b; a b that is not a whole number of steps from a moves out to the next step (3 to 3.25 -> 3 to 3.3)
+  const mkLine = (a, b) => { const st = stepFor(a, b); return { a: round(a, 9), b: round(a + Math.ceil((b - a) / st - 1e-6) * st, 9), st }; };
   const cnt = L => Math.max(1, Math.round((L.b - L.a) / L.st));
   const X = (L, v) => X0 + (v - L.a) / (L.b - L.a) * (X1 - X0);
   const V = (L, x) => L.a + (x - X0) / (X1 - X0) * (L.b - L.a);
@@ -65,7 +66,7 @@
   }
   const ytop = k => Y0 + k * GAP;
   const def = {
-    key: 'zoomline', title: 'Zoom number line', icon: '🔍', place: 'band', kit: 'Line', headH: 0, winId: 'p-zoomline',
+    key: 'zoomline', title: 'Zoom number line', icon: '🔍', place: 'tab', kit: 'Line', headH: 0, winId: 'p-zoomline',
     winW: (ctx, AW) => Math.min(AW, 1240),
     init,
     col0: () => ({}),
@@ -119,30 +120,29 @@
           const a = round(L.a + i * L.st, 9), id = 'i' + nfmt(a) + '_' + nfmt(L.st), c = s.col[id], zd = k + 1 < nL && Math.abs(s.lines[k + 1].a - a) < 1e-9 && Math.abs(s.lines[k + 1].st * 10 - L.st) < 1e-9;
           g += `<rect class="pa-iv${sel.k === id ? ' hi' : ''}" data-iv="${k}_${i}" data-z="${zd ? 1 : 0}" x="${X(L, a) + 3}" y="${y - 44}" width="${px - 6}" height="88" rx="8"${c ? ` style="fill:${c};fill-opacity:.45"` : ''}/>`;
         }
-        g += `<line class="nl-line" x1="${X0 - 18}" x2="${X1 + 18}" y1="${y}" y2="${y}"/>`;
+        g += `<line class="nl-line" pointer-events="none" x1="${X0 - 18}" x2="${X1 + 18}" y1="${y}" y2="${y}"/>`;
         // tenths of each part as small ticks on the last line (a ruler's mm)
         for (let i = 0; i <= n; i++) {
           const t = round(L.a + i * L.st, 9), x = X(L, t), tk = 't' + nfmt(t), isLo = R && Math.abs(t - R.lo) < 1e-9, isHi = R && Math.abs(t - R.hi) < 1e-9, isMid = R && Math.abs(t - R.mid) < 1e-9;
-          g += `<line class="nl-tick" x1="${x}" x2="${x}" y1="${y - 18}" y2="${y + 18}" stroke-width="4"/>`;
+          g += `<line class="nl-tick" pointer-events="none" x1="${x}" x2="${x}" y1="${y - 18}" y2="${y + 18}" stroke-width="4"/>`;
           const lab = nfmt(t, dp), hid = s.hideT[tk], fs = W1.fitSize(lab, px - 4, 34);
           let lb = '';
-          if (isLo || isHi) lb = `<rect class="pa-nbox" x="${x - Math.max(36, lab.length * 9 + 14)}" y="${y - 76}" width="${Math.max(72, lab.length * 18 + 28)}" height="50" rx="12"/>` + PA.label(x, y - 50, lab, Math.max(fs, 26), 'pa-near');
-          else if (isMid && ctx.shown('half')) lb = PA.label(x, y - 50, lab, Math.max(fs, 24), 'pa-halft');
+          if (isLo || isHi) { const bw = Math.max(72, lab.length * 18 + 28), bx = clamp(x, bw / 2 + 4, W - bw / 2 - 4); lb = `<rect class="pa-nbox" x="${bx - bw / 2}" y="${y - 76}" width="${bw}" height="50" rx="12"/>` + PA.label(bx, y - 50, lab, Math.max(fs, 26), 'pa-near', bw - 8); }
+          else if (isMid && ctx.shown('half')) lb = PA.label(x, y - 50, lab, Math.max(fs, 24), 'pa-halft') + `<text x="${x}" y="${y - 96}" font-size="22" text-anchor="middle" class="pa-halft" pointer-events="none">halfway</text>`;
           else if (!hid) lb = PA.label(x, y - 50, lab, fs, 'pa-tl');
           g += `<g data-tick="${k}_${i}"><rect class="pa-hit${sel.k === tk ? ' hi' : ''}" x="${x - Math.min(px, 90) / 2}" y="${y - 84}" width="${Math.min(px, 90)}" height="40" rx="8"/>${lb}</g>`;
         }
         // halfway between ticks (450 on a 0 to 1,000 line)
         if (R && ctx.shown('half') && R.mid > L.a && R.mid < L.b) {
           const x = X(L, R.mid); g += `<line class="pa-half" x1="${x}" x2="${x}" y1="${y - 30}" y2="${y + 30}" pointer-events="none"/>`;
-          if (!onTick(L, R.mid)) g += PA.label(x, y - 50, nfmt(R.mid), 24, 'pa-halft');
-          g += `<text x="${x}" y="${y + 52}" font-size="22" text-anchor="middle" class="pa-halft" pointer-events="none">halfway</text>`;
+          if (!onTick(L, R.mid)) g += `<text x="${clamp(x, 90, W - 90)}" y="${y - 96}" font-size="24" text-anchor="middle" class="pa-halft" pointer-events="none">halfway ${esc(nfmt(R.mid))}</text>`;
         }
         // ◀ zoom out (a zoomed line)
         if (k > 0) g += `<g data-out="${k}"><circle class="pa-out" cx="${X0 - 64}" cy="${y}" r="34"/><text x="${X0 - 66}" y="${y + 2}" font-size="30" text-anchor="middle" dominant-baseline="middle" class="pa-outt">◀</text></g>`;
         // the number: a red marker on every line that holds it; its value on the deepest one
         if (fin(s.n) && s.n >= L.a - 1e-9 && s.n <= L.b + 1e-9) {
           const x = X(L, s.n), c = s.col.n, hidN = s.hideN && !ctx.shown('nmark');
-          g += `<g data-pin="${k}"><circle class="pa-hit" cx="${x}" cy="${y + 30}" r="40"/><path class="pa-pin${sel.k === 'n' ? ' hi' : ''}" d="M${x} ${y + 4} L${x - 15} ${y + 30} L${x + 15} ${y + 30} Z"${c ? ` style="fill:${c}"` : ''}/>`;
+          g += `<g data-pin="${k}"><rect class="pa-hit" x="${x - 32}" y="${y + 6}" width="64" height="${k === deepest ? 84 : 56}" rx="12"/><path class="pa-pin${sel.k === 'n' ? ' hi' : ''}" d="M${x} ${y + 4} L${x - 15} ${y + 30} L${x + 15} ${y + 30} Z"${c ? ` style="fill:${c}"` : ''}/>`;
           if (k === deepest) {
             const t = hidN ? '?' : nfmt(s.n), w = Math.max(80, t.length * 20 + 26), xc = clamp(x, X0 - 30 + w / 2, X1 + 30 - w / 2);
             g += hidN ? `<rect class="qbox" x="${xc - w / 2}" y="${y + 36}" width="${w}" height="54" rx="12"/><text x="${xc}" y="${y + 64}" font-size="34" text-anchor="middle" dominant-baseline="middle" class="qtxt">?</text>`

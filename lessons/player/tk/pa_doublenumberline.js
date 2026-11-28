@@ -80,7 +80,7 @@
   const eqTxt = (s, p) => `${txt(s.top, pv(s, p, 0))} ${s.top.lab} = ${txt(s.bot, pv(s, p, 1))} ${s.bot.lab}`.replace(/\s+/g, ' ').trim();
 
   const def = {
-    key: 'doublenumberline', title: 'Double number line', icon: '📏', place: 'band', kit: 'Line', headH: 0, winId: 'p-dnl',
+    key: 'doublenumberline', title: 'Double number line', icon: '📏', place: 'tab', kit: 'Line', headH: 0, winId: 'p-dnl',
     winW: (ctx, AW) => Math.min(AW, 1240),
     init,
     col0: () => ({}),
@@ -100,10 +100,10 @@
       const T = s.top, dec = PA.gradeN() >= 4 || decLine(T);
       return { title: `Move this pair: type the ${T.lab || 'top'} number (${nfmt(T.a)} to ${nfmt(T.b)})`, value: fin(p.t) ? p.t : '', dot: dec,
         bad: dec ? `Pick a number from ${nfmt(T.a)} to ${nfmt(T.b)}` : 'Use whole numbers on this line',
-        ok: n => def.place(s, p, 0, n, dec) };
+        ok: n => def.putPair(s, p, 0, n, dec) };
     },
     // put pair p's side value at n (false = refused)
-    place(s, p, side, n, dec) {
+    putPair(s, p, side, n, dec) {
       const L = side ? s.bot : s.top; if (!(n >= L.a - 1e-9 && n <= L.b + 1e-9)) return false;
       if (!dec && !Number.isInteger(round(n, 6))) return false;
       if (side) { p.b = n; p.bs = null; p.ba = null; p.t = other(s, 1, n); p.ts = null; p.ta = null; }
@@ -126,10 +126,10 @@
         const wMax = Math.max(...ts.map(t => String(txt(L, t)).length)) * fs * 0.5 + 18, every = Math.max(1, Math.ceil(wMax / gapPx));
         const c = s.col['L' + side];
         g += `<g data-line="${side}"><rect class="pa-hit${sel.k === 'L' + side ? ' hi' : ''}" x="8" y="${y - 44}" width="${X0 - 40}" height="88" rx="14"/>` + def.unitLab((X0 - 30) / 2 + 4, y, L.lab || (side ? 'bottom' : 'top'), X0 - 46) + '</g>';
-        g += `<line class="nl-line" x1="${X0 - 14}" x2="${X1 + 14}" y1="${y}" y2="${y}"${c ? ` style="stroke:${c}"` : ''}/>`;
+        g += `<line class="nl-line" pointer-events="none" x1="${X0 - 14}" x2="${X1 + 14}" y1="${y}" y2="${y}"${c ? ` style="stroke:${c}"` : ''}/>`;
         ts.forEach((t, i) => {
           const x = X(L, t), major = i % every === 0 || i === ts.length - 1, tk = 't' + side + '_' + i, tc = s.col[tk];
-          g += `<line class="nl-tick" x1="${x}" x2="${x}" y1="${y - (major ? 16 : 10)}" y2="${y + (major ? 16 : 10)}" stroke-width="${major ? 4 : 2.5}"/>`;
+          g += `<line class="nl-tick" pointer-events="none" x1="${x}" x2="${x}" y1="${y - (major ? 16 : 10)}" y2="${y + (major ? 16 : 10)}" stroke-width="${major ? 4 : 2.5}"/>`;
           const show = major && !used[side].has(i) && !s.hideL[side] && !s.hideT[tk] && !(i === ts.length - 1 && i % every && ts.length - 1 - Math.floor((ts.length - 1) / every) * every < every * 0.6 && (ts.length - 1) % every);
           g += `<g data-tick="${side}_${i}"><rect class="pa-hit${sel.k === tk ? ' hi' : ''}" x="${x - Math.min(gapPx, 84) / 2}" y="${side ? y - 30 : y - 84}" width="${Math.min(gapPx, 84)}" height="114" rx="10"/>` +
             (show ? PA.label(x, y + d * 48, txt(L, t), fs, 'pa-tl', Math.max(gapPx * every - 8, 40)) : '') + '</g>';
@@ -156,7 +156,7 @@
           `<circle class="pa-dot" cx="${x1}" cy="${TY}" r="11"${c ? ` style="fill:${c}"` : ''}/><circle class="pa-dot" cx="${x2}" cy="${BY}" r="11"${c ? ` style="fill:${c}"` : ''}/></g>`;
         [0, 1].forEach(side => {
           const L = LS[side], x = side ? x2 : x1, y = LY[side] + dir[side] * 50, k = qk(p, side), q = pq(p, side), hid = q && !ctx.shown(k);
-          const t = String(txt(L, pv(s, p, side))), w = Math.min(260, Math.max(76, t.replace(/\d+\/\d+/, 'xx').length * 19 + 28)), xc = clamp(x, X0 - 40 + w / 2 - 60, X1 + 40 - w / 2 + 40);
+          const t = String(txt(L, pv(s, p, side))), w = Math.min(260, Math.max(76, t.replace(/\d+\/\d+/, 'xx').length * 19 + 28)), xc = clamp(x, w / 2 + 6, W - w / 2 - 6);
           g += `<g data-pv="${p.id}_${side}">` + (hid ? `<rect class="qbox" x="${x - 40}" y="${y - 30}" width="80" height="60" rx="12"/>` + `<text x="${x}" y="${y + 2}" font-size="36" text-anchor="middle" dominant-baseline="middle" class="qtxt">?</text>`
             : `<rect class="pa-pv${q ? ' ans' : ''}${on ? ' hi' : ''}" x="${xc - w / 2}" y="${y - 28}" width="${w}" height="56" rx="12"${c ? ` style="stroke:${c}"` : ''}/>` + PA.label(xc, y + 1, t, 32, q ? 'atxt' : 'pa-pt', w - 14)) + '</g>';
         });
@@ -270,8 +270,11 @@
     nearTick(s, side, x) { const L = side ? s.bot : s.top, ts = ticks(L); let best = 0; ts.forEach((t, i) => { if (Math.abs(X(L, t) - x) < Math.abs(X(L, ts[best]) - x)) best = i; }); return ts[best]; },
     mount(ctx) {
       // drag from a number to another on the same line: a jump on both lines
-      PA.drag(ctx, '[data-tick]', {
-        start: el => { const [side, i] = el.dataset.tick.split('_').map(Number), L = side ? ctx.s.bot : ctx.s.top; return { side, a: ticks(L)[i] }; },
+      PA.drag(ctx, '[data-tick], [data-pv]', {
+        start: el => {
+          if (el.dataset.pv) { const [id, side] = el.dataset.pv.split('_').map(Number), p = ctx.s.pairs.find(x => x.id === id); return p ? { side, a: def.nearTick(ctx.s, side, X(side ? ctx.s.bot : ctx.s.top, side ? p.b : p.t)) } : null; }
+          const [side, i] = el.dataset.tick.split('_').map(Number), L = side ? ctx.s.bot : ctx.s.top; return { side, a: ticks(L)[i] };
+        },
         move: (st, p) => { ctx.tmp = { side: st.side, a: st.a, x: clamp(p[0], X0, X1) }; ctx.draw(); },
         end: (st, p) => {
           ctx.tmp = null; if (!p) return ctx.draw();

@@ -200,7 +200,7 @@
   }
   const STEPS = 4;
   const def = {
-    key: 'barbuilder', title: 'Bar model builder', icon: '▭', place: 'band', kit: 'Bar', headH: 0, winId: 'p-barbuilder',
+    key: 'barbuilder', title: 'Bar model builder', icon: '▭', place: 'tab', kit: 'Bar', headH: 0, winId: 'p-barbuilder',
     winW: (ctx, AW) => Math.min(AW, 1280),
     init,
     col0: () => ({}),

@@ -179,8 +179,8 @@
       // the small parts' lines, then the unit squares' edges
       for (let c = 0; c < cols; c++) for (let i = 1; i < s.fa.d; i++) { const x = x0 + (c + i / s.fa.d) * U; g += `<line class="pa-unitsq" x1="${x}" x2="${x}" y1="${TY}" y2="${TY + h}"/>`; }
       for (let r = 0; r < rows; r++) for (let i = 1; i < s.fb.d; i++) { const y = TY + (r + i / s.fb.d) * U; g += `<line class="pa-unitsq" x1="${x0}" x2="${x0 + w}" y1="${y}" y2="${y}"/>`; }
-      for (let c = 0; c <= cols; c++) g += `<line class="nl-line" x1="${x0 + c * U}" x2="${x0 + c * U}" y1="${TY}" y2="${TY + h}"/>`;
-      for (let r = 0; r <= rows; r++) g += `<line class="nl-line" x1="${x0}" x2="${x0 + w}" y1="${TY + r * U}" y2="${TY + r * U}"/>`;
+      for (let c = 0; c <= cols; c++) g += `<line class="nl-line" pointer-events="none" x1="${x0 + c * U}" x2="${x0 + c * U}" y1="${TY}" y2="${TY + h}"/>`;
+      for (let r = 0; r <= rows; r++) g += `<line class="nl-line" pointer-events="none" x1="${x0}" x2="${x0 + w}" y1="${TY + r * U}" y2="${TY + r * U}"/>`;
       g += `<g data-fp="fo"><rect class="pa-fo${sel.k === 'fo' ? ' hi' : ''}" x="${x0}" y="${TY}" width="${A * U}" height="${B * U}"${co ? ` style="stroke:${co}"` : ''}/></g>`;
       // side lengths outside, stacked
       g += `<g pointer-events="none">${expr(x0 + A * U / 2, TY - 46, [fstr(s.fa)], 44).svg}${expr(x0 - 80, TY + B * U / 2, [fstr(s.fb)], 44).svg}</g>`;
@@ -323,7 +323,7 @@
       { at: ctx => { const el = (ctx.win || ctx.root).querySelector('[data-reg] rect, [data-rest] rect, [data-chunk] rect, [data-fp="fo"] rect'); return el ? el.getBoundingClientRect() : null; }, say: 'Tap a part to see or type its product.', side: 'right' },
       { at: ctx => { const el = (ctx.win || ctx.root).querySelector('[data-grip] .pa-griphit, [data-side] rect'); return el ? el.getBoundingClientRect() : null; }, say: 'Drag a red handle to move the split, or tap a side number.', side: 'below' },
       HELPBTN],
-    place, init, geo,
+    pvParts: place, init, geo,
   };
   TK.define(def);
 })();
