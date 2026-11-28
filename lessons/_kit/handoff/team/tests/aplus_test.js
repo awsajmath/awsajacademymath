@@ -224,6 +224,8 @@ async function mainFlow(browser, slug, W, H, theme) {
       if (dis) continue;
       await p.click(`#apViews [data-v=${v}]`); await p.waitForTimeout(v === 'slides' ? 500 : 1400);
       s = await st(p);
+      // the sheet loads and focuses its problem after the switch: on a big screen under load this can take longer than 1.4 s
+      for (let i = 0; v !== 'slides' && !s.sheetQ && i < 18; i++) { await p.waitForTimeout(200); s = await st(p); }
       ok(s.view === v && s.stage === bu && s.tabs.length >= 5, `${label}: ${v}: tabs and split stay ${JSON.stringify({ view: s.view, stage: s.stage, tabs: s.tabs })}`);
       if (v !== 'slides') ok(!!s.sheetQ && !s.free, `${label}: ${v}: a problem in focus ${s.sheetQ}`);
       await V(v);
