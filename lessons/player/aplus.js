@@ -20,7 +20,12 @@
    - Focus: a slide with several boxes focuses one box (tap it, or ◀ ▶): framed, the rest dimmed; a drag, a pinch or
      ⤢ lets go smoothly. The sheet and the PDF move freely (drag, two fingers with the pen, wheel, + −): a tap on a
      problem focuses it again; a drag past 8 px lets go exactly where the page is (no jump).
-   - Dark mode: ☾ / ☀ in the header, Auto / Light / Dark and Dim slides in Settings. Slides, sheet and PDF stay white. */
+   - Dark mode: Auto / Light / Dark and Dim slides in ⚙ Settings (the one place). Slides, sheet and PDF stay white.
+   - Menus (option A "One tidy sheet", lessons/_kit/handoff/fable/mockups/menus/a.html): ONE line-icon set (ICP) and a word on
+     every header and bar button; the header is title · Answer · Extra · Lesson ▾ · Settings. Lesson ▾ is the one grouped menu
+     (This slide · Side deck · Tools · Whole lesson; Settings and Feedback at its foot): it replaces the old ≡ drawer, the
+     deck's ▾ and ⊟. Settings is one two-column sheet with 56 px switches that fits 1366 x 768; theme and pen size live there
+     only; "Put every tool back" is a button; the classic player is a quiet button in its foot, with a confirm. */
 (function () {
   'use strict';
   const root = document.documentElement;
@@ -33,6 +38,34 @@
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const h = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
+  // ONE line-icon set for the header, the bar and the menus (24 px grid, stroke 2; the menus mockup, option A)
+  const ICP = {
+    menu: 'M4 6h16M4 12h16M4 18h16', x: 'M6 6l12 12M18 6L6 18', check: 'M5 12l5 5 9-10', down: 'M6 9l6 6 6-6', prev: 'M15 5l-7 7 7 7', next: 'M9 5l7 7-7 7',
+    guide: 'M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 19V5M8 7h7', support: 'M9 3h6v4a2 2 0 1 0 0 4v4h-4a2 2 0 1 0-4 0H3V9h4a2 2 0 1 0 0-4V3z',
+    list: 'M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01', sun: 'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4',
+    moon: 'M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z', auto: 'M12 3a9 9 0 1 0 0 18zM12 3a9 9 0 0 1 0 18', print: 'M6 9V3h12v6M6 18H4v-7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v7h-2M7 14h10v7H7z',
+    gear: 'M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.7 1.7 0 0 0 3 14H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.2-2.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.7 1.7 0 0 0 10 3V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 2.9 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1A1.7 1.7 0 0 0 21 10h.1a2 2 0 1 1 0 4H21a1.7 1.7 0 0 0-1.6 1z',
+    slides: 'M3 4h18v12H3zM8 20h8M12 16v4', sheet: 'M6 2h9l5 5v15H6zM14 2v6h6M9 13h7M9 17h7', pdf: 'M6 2h9l5 5v15H6zM14 2v6h6M9 15l3 3 3-3M12 11v7',
+    point: 'M9 11V5a2 2 0 1 1 4 0v5l4.5 1a2 2 0 0 1 1.5 2.3L18 19a3 3 0 0 1-3 2.5h-3.5a3 3 0 0 1-2.4-1.2L5.5 15a1.6 1.6 0 0 1 2.4-2l1.1 1',
+    pen: 'M4 20l4-1 11-11a2.1 2.1 0 0 0-3-3L5 16zM14 7l3 3', hl: 'M9 14l-4 4v2h5l3-3M9 14l7-9 4 3-7 9zM9 14l4 3', eraser: 'M20 20H9l-5-5a2 2 0 0 1 0-3L13 3a2 2 0 0 1 3 0l5 5a2 2 0 0 1 0 3l-9 9M7 10l7 7',
+    wand: 'M4 20L16 8M14 4l1 2 2 1-2 1-1 2-1-2-2-1 2-1zM19 11l.7 1.3L21 13l-1.3.7L19 15l-.7-1.3L17 13l1.3-.7z', spark: 'M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z',
+    eye: 'M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z', hide: 'M3 3l18 18M10.6 6.1A10 10 0 0 1 12 6c6.5 0 10 6 10 6a17 17 0 0 1-3.3 3.9M6.6 6.6C3.7 8.4 2 12 2 12s3.5 6 10 6a9.6 9.6 0 0 0 4.4-1M9.9 9.9a3 3 0 0 0 4.2 4.2',
+    undo: 'M9 14L4 9l5-5M4 9h10a6 6 0 0 1 0 12h-3', tidy: 'M4 4l7 7M11 5v6H5M20 14v6h-6M14 14h6v6',
+    tools: 'M3 9h18v11H3zM8 9V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v3M3 14h18', chat: 'M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z', plus: 'M12 5v14M5 12h14',
+    notes: 'M5 3h14v18H5zM9 8h6M9 12h6M9 16h4', big: 'M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7', fs: 'M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5', book: 'M2 4h7a3 3 0 0 1 3 3v14a2 2 0 0 0-2-2H2zM22 4h-7a3 3 0 0 0-3 3v14a2 2 0 0 1 2-2h8z',
+    two: 'M3 4h18v16H3zM12 4v16', reset: 'M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5', layout: 'M3 4h18v16H3zM3 9h18M15 9v11', trash: 'M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13',
+    float: 'M14 4h6v6M20 4l-8 8M18 14v6H4V6h6', path: 'M5 19h4v-4h4v-4h4V7h3M3 21h2',
+    bars: 'M4 6h16v4H4zM4 14h7v4H4zM13 14h7v4h-7z', line: 'M2 12h20M6 9v6M12 9v6M18 9v6', grid: 'M4 4h16v16H4zM4 10h16M4 15h16M10 4v16M15 4v16', clock: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l3 2',
+    coin: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM14.5 9.5A3 3 0 0 0 12 8.5c-1.7 0-2.5.9-2.5 1.8 0 2.4 5 1.2 5 3.6 0 .9-.9 1.8-2.5 1.8a3 3 0 0 1-2.5-1M12 6.5v2M12 15.5v2',
+    shape: 'M12 3l9 16H3z', dots: 'M6 6h.01M12 6h.01M18 6h.01M6 12h.01M12 12h.01M18 12h.01M6 18h.01M12 18h.01M18 18h.01', ruler: 'M3 17L17 3l4 4L7 21zM7 13l2 2M10 10l2 2M13 7l2 2'
+  };
+  const ic = n => `<svg class="ap-ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${ICP[n] || ICP.tools}"/></svg>`;
+  // a tool's line icon (the catalogue has emoji; the bar keeps to the one icon set): by its key and name
+  const toolIc = (k, nm) => { const t = (k + ' ' + (nm || '')).toLowerCase();
+    return /frac|bar model|strip|wall/.test(t) ? 'bars' : /clock|time/.test(t) ? 'clock' : /coin|money|cash|riyal|dollar/.test(t) ? 'coin' : /ruler|measur|scale|jug|thermo/.test(t) ? 'ruler'
+      : /line|jump/.test(t) ? 'line' : /shape|geo|angle|3d|cube|solid|tangram|pattern/.test(t) ? 'shape' : /count|bead|rack|dot|dice|domino|tally/.test(t) ? 'dots'
+      : /grid|square|array|frame|place|base|dien|block|chart|table|area/.test(t) ? 'grid' : 'tools'; };
+  A.ic = ic;
   const LS = {
     get(k, d) { try { const v = localStorage.getItem('awsajPlayer:aplus:' + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
     set(k, v) { try { if (v == null) localStorage.removeItem('awsajPlayer:aplus:' + k); else localStorage.setItem('awsajPlayer:aplus:' + k, JSON.stringify(v)); } catch (e) { } }
@@ -52,8 +85,6 @@
     root.dataset.theme = d ? 'dark' : 'light';
     root.toggleAttribute('data-dim', d && dimSlides);
     root.dataset.tkTheme = d ? 'dark' : 'light';       // the kit tools (lessons/player/tk) follow the A+ theme
-    const b = $('#apTheme');
-    if (b) { b.textContent = d ? '☀' : '☾'; b.title = d ? 'Light mode' : 'Dark mode'; b.setAttribute('aria-label', b.title); }
     $$('[data-th]').forEach(x => x.classList.toggle('on', x.dataset.th === themePref));
   }
   applyTheme(false);
@@ -83,39 +114,36 @@
 
     /* ================================================================ chrome */
     const hdr = h('header', 'ap-ui'); hdr.id = 'aphdr';
-    hdr.innerHTML = `<button class="ap-ib" id="apMenu" aria-label="Lesson menu" title="Lesson menu: print, settings, notes, full screen">≡</button>
-      <div class="ttl"><b>${esc(L.title || document.title)}</b><span>${esc([L.gradeName || L.grade, L.ccss].filter(Boolean).join(' · '))}</span></div>
-      <button class="ap-btn" id="apHdrAns" title="Show the answer on this slide (A)" hidden>👁 <span class="bl">Answer</span></button>
-      <button class="ap-btn" id="apHdrXp" title="Extra Practice (X)" hidden>➕ <span class="bl">Extra</span></button>
-      <button class="ap-btn" data-open="guide" title="Show the Guide tab (G)">📘 <span class="bl">Guide</span></button>
-      <button class="ap-btn" data-open="support" title="Show the Support tab">🧩 <span class="bl">Support</span></button>
-      <button class="ap-btn" data-open="contents" title="Show the Contents tab (C)">☰ <span class="bl">Contents</span></button>
-      <button class="ap-ib" id="apTheme" aria-label="Dark mode" title="Dark mode">☾</button>
-      <button class="ap-btn" id="apPrint" title="Print checklist (Shift+P)">🖨 <span class="bl">Print</span></button>
-      <button class="ap-ib" id="apSetB" aria-label="Settings" title="Settings">⚙</button>`;
+    hdr.innerHTML = `<div class="ttl"><b>${esc(L.title || document.title)}</b><span>${esc([L.gradeName || L.grade, L.ccss].filter(Boolean).join(' · '))}</span></div>
+      <button class="ap-btn" id="apHdrAns" title="Show the answer on this slide (A)" hidden>${ic('eye')}<span class="bl">Answer</span></button>
+      <button class="ap-btn" id="apHdrXp" title="Extra Practice (X)" hidden>${ic('plus')}<span class="bl">Extra</span></button>
+      <button class="ap-btn" id="apLesson" aria-haspopup="menu" aria-expanded="false" title="Lesson menu: this slide, the side deck, tools, print, full screen">${ic('menu')}<span class="bl">Lesson</span>${ic('down')}</button>
+      <button class="ap-btn" id="apSetB" title="Settings: screen, pen, tools, layout">${ic('gear')}<span class="bl">Settings</span></button>`;
     body.appendChild(hdr);
 
     const bar = h('footer', 'ap-ui'); bar.id = 'apbar';
+    // every bar button: a line icon and its word (the menus mockup, option A)
+    const vb = (attrs, icon, word, title, cls = '') => `<button class="ap-ib ap-vb${cls}" ${attrs} aria-label="${esc(title.split(':')[0].split(' (')[0])}" title="${esc(title)}">${ic(icon)}<span class="vw">${esc(word)}</span></button>`;
     bar.innerHTML = `<div class="ap-cl" id="apNav"><i>Navigate</i>
-        <button class="ap-ib" id="apPrev" aria-label="Previous problem" title="Previous problem (←)">◀</button>
+        <button class="ap-ib" id="apPrev" aria-label="Previous problem" title="Previous problem (←)">${ic('prev')}</button>
         <div class="ap-pos" id="apPos"></div>
-        <button class="ap-ib" id="apNext" aria-label="Next problem" title="Next problem (→)">▶</button>
-        <div class="ap-seg" id="apViews" role="group" aria-label="View"><button data-v="slides" title="Slides">🖥<span class="vl"> Slides</span></button><button data-v="sheet" title="Student sheet (S)">📄<span class="vl"> Sheet</span></button><button data-v="pdf" title="The sheet PDF">🖨<span class="vl"> PDF</span></button></div>
+        <button class="ap-ib" id="apNext" aria-label="Next problem" title="Next problem (→)">${ic('next')}</button>
+        <div class="ap-seg" id="apViews" role="group" aria-label="View"><button data-v="slides" title="Slides">${ic('slides')}<span class="vl">Slides</span></button><button data-v="sheet" title="Student sheet (S)">${ic('sheet')}<span class="vl">Sheet</span></button><button data-v="pdf" title="The sheet PDF">${ic('pdf')}<span class="vl">PDF</span></button></div>
       </div>
       <div class="ap-cl" id="apTeach"><i>Teach</i>
-        <button class="ap-ib" data-ink="point" aria-label="Pointer" title="Pointer: tap, and move the page (Esc)">👆</button>
-        <button class="ap-ib" data-ink="pen" aria-label="Pen" title="Pen (P). Two fingers move the page">✏️</button>
-        <button class="ap-ib" data-ink="hl" aria-label="Highlighter" title="Highlighter (H)">🖍️</button>
-        <button class="ap-ib" data-ink="eraser" aria-label="Eraser" title="Eraser (E)">🧽</button>
-        <button class="ap-ib" data-ink="color" aria-label="Magic colour" title="Magic colour: tap part of a picture (M)">🪄</button>
-        <button class="ap-ib" data-ink="answer" aria-label="Magic answer" title="Magic answer: tap an answer box">✨</button>
-        <button class="ap-ib" id="apUndo" aria-label="Undo" title="Undo (Ctrl+Z)">↶</button>
-        <button class="ap-ib" data-tidy aria-label="Tidy" title="Tidy: bring every tool back into its tab">⇲<small>Tidy</small></button>
+        ${vb('data-ink="point"', 'point', 'Pointer', 'Pointer: tap, and move the page (Esc)')}
+        ${vb('data-ink="pen"', 'pen', 'Pen', 'Pen (P). Two fingers move the page')}
+        ${vb('data-ink="hl"', 'hl', 'Highlight', 'Highlighter (H)')}
+        ${vb('data-ink="eraser"', 'eraser', 'Eraser', 'Eraser (E)')}
+        ${vb('data-ink="color"', 'wand', 'Colour', 'Magic colour: tap part of a picture to colour it in (M)', ' ap-mgc')}
+        ${vb('data-ink="answer"', 'spark', 'Reveal', 'Magic answer: tap an answer box to reveal its answer', ' ap-mga')}
+        ${vb('id="apUndo"', 'undo', 'Undo', 'Undo (Ctrl+Z)')}
+        ${vb('data-tidy hidden', 'tidy', 'Tidy', 'Tidy: bring every tool back into its tab')}
       </div>
       <div class="sp"></div>
-      <div class="ap-cl" id="apToolsCl"><i>★ Best tools</i><span id="apBest"></span>
-        <button class="ap-ib" id="apAll" aria-label="All tools" title="All tools for this problem">🧰</button></div>
-      <button class="ap-ib" id="apFbB" aria-label="Feedback" title="Feedback on this problem, a tool, the slide or the player (K)">💬<b class="ct"></b></button>`;
+      <div class="ap-cl" id="apToolsCl"><i>Best tools</i><span id="apBest"></span>
+        ${vb('id="apAll"', 'tools', 'All tools', 'All tools for this problem')}</div>
+      <div class="ap-cl ap-cl1" id="apFbCl"><i>Help us</i>${vb('id="apFbB"', 'chat', 'Feedback', 'Feedback on this problem, a tool, the slide or the player (K)').replace('</button>', '<b class="ct"></b></button>')}</div>`;
     body.appendChild(bar);
 
     const penPop = h('div', 'ap-pop ap-ui'); penPop.id = 'apPen'; body.appendChild(penPop);
@@ -124,10 +152,7 @@
     const deck = h('aside', 'ap-ui'); deck.id = 'apdeck'; deck.setAttribute('aria-label', 'Side deck');
     deck.innerHTML = `<div id="apEdge" title="Drag to make the deck wider or narrower" aria-label="Resize the side deck"><i></i></div>
       <div id="apTabbar"><div id="apTabs" role="tablist" aria-label="Open tabs"><div id="apPins"></div><div id="apScroll"></div></div>
-        <button class="ap-ib" id="apTwo" title="Two tabs at once (side by side)" aria-label="Two tabs at once" aria-pressed="false">⊟</button>
-        <button class="ap-ib" id="apMore" title="All tabs and more" aria-label="All tabs and more">▾<b></b></button>
-        <button class="ap-ib" id="apCollapse" title="Fold the deck to a thin rail" aria-label="Fold the deck">⟩</button></div>
-      <div id="apMoreMenu" role="menu"></div>
+        <button class="ap-ib" id="apCollapse" title="Fold the deck to a thin rail" aria-label="Fold the deck">${ic('next')}</button></div>
       <div id="apBody"><div id="apOut"><p class="on-t"></p><p>Tap the tab to bring it into the deck. Tap it again to send it back out.</p><button class="ap-btn" data-bring>⇲ Bring it in</button></div></div>`;
     body.appendChild(deck);
     const tabsEl = $('#apTabs'), pinsEl = $('#apPins'), scrollEl = $('#apScroll'), deckBody = $('#apBody');
@@ -140,20 +165,9 @@
     const zonesEl = h('div', 'ap-ui', `<div class="zn" data-z="top"><span>⬆ Band at the top</span></div><div class="zn" data-z="bottom"><span>⬇ Band at the bottom</span></div>
       <div class="zn" data-z="left"><span>⬅ Split left</span></div><div class="zn" data-z="right"><span>➡ Split right</span></div><div class="zn" data-z="tab"><span>📑 Into its tab</span></div><div class="zghost"></div>`);
     zonesEl.id = 'apZones'; body.appendChild(zonesEl);
-    const drawer = h('aside', 'ap-ui'); drawer.id = 'apDrawer';
-    drawer.innerHTML = `<div class="dh">Lesson menu <button class="ap-ib" id="apDrawerX" aria-label="Close">✕</button></div><div class="db">
-      <button class="ap-mm" data-cmd="contents">☰ Contents<small>C</small></button>
-      <button class="ap-mm" data-cmd="print">🖨 Print checklist<small>Shift+P</small></button>
-      <button class="ap-mm" data-cmd="whole">📖 Whole guide</button>
-      <button class="ap-mm" data-cmd="notes">📝 Teacher notes for this slide<small>N</small></button>
-      <button class="ap-mm" data-cmd="answer">👁 Answer on this slide<small>A</small></button>
-      <button class="ap-mm" data-cmd="extra">➕ Extra Practice<small>X</small></button>
-      <button class="ap-mm" data-cmd="big">⤢ You Do problem big<small>Enter</small></button>
-      <button class="ap-mm" data-cmd="pdf">⬇ The sheet PDF (new tab)</button>
-      <button class="ap-mm" data-cmd="fs">⛶ Full screen<small>F</small></button>
-      <button class="ap-mm" data-cmd="settings">⚙ Settings</button>
-      <button class="ap-mm" data-cmd="feedback">💬 Feedback<small>K</small></button></div>`;
-    body.appendChild(drawer);
+    // the ONE Lesson ▾ menu (it replaces the old ≡ drawer and the deck's ▾): grouped, filled when it opens
+    const lmenu = h('div', 'ap-ui'); lmenu.id = 'apLessonMenu'; lmenu.setAttribute('role', 'menu'); lmenu.setAttribute('aria-label', 'Lesson');
+    body.appendChild(lmenu);
     const scrim = h('div', 'ap-ui'); scrim.id = 'apScrim'; body.appendChild(scrim);
     const setDlg = h('div', 'ap-ui'); setDlg.id = 'apSet'; body.appendChild(setDlg);
 
@@ -596,7 +610,7 @@
     const tabEl = id => $$('.ap-tab', tabsEl).find(e => e.dataset.id === id && !e.classList.contains('closing'));
     function makeTab(id) {
       const m = meta(id), pin = PINNED.includes(id);
-      const el = h('div', 'ap-tab' + (pin ? ' pinned' : ''), `<span class="ti" aria-hidden="true">${esc(m.icon)}</span><span class="tn">${esc(m.name)}</span><span class="tst" title="Tap to send it back out">↗</span>` +
+      const el = h('div', 'ap-tab' + (pin ? ' pinned' : ''), `<span class="ti" aria-hidden="true">${ic(id === 'guide' ? 'guide' : id === 'support' ? 'support' : id === 'contents' ? 'list' : toolIc(W[kOf(id)] ? W[kOf(id)].k : id, m.name))}</span><span class="tn">${esc(m.name)}</span><span class="tst" title="Tap to send it back out">↗</span>` +
         (isTool(id) ? '<button class="tpl" data-pl="1" type="button">⤢</button>' : '') + (pin ? '' : `<button class="tx" type="button" aria-label="Close ${esc(m.name)}" title="Close">✕</button>`));
       el.dataset.id = id; el.setAttribute('role', 'tab'); el.tabIndex = 0;
       return el;
@@ -644,13 +658,11 @@
       $$('.appane', deckBody).forEach(p => { const a = p.dataset.id === S.active && !actOut, b = !!S.two && p.dataset.id === S.two;
         p.classList.toggle('on', a || b); p.classList.toggle('p1', a && !!S.two); p.classList.toggle('p2', b); });
       deckBody.classList.toggle('two', !!S.two && !actOut); deckBody.classList.toggle('stack', !!S.two && !twoSide());
-      const tw = $('#apTwo'); tw.classList.toggle('on', !!S.two); tw.setAttribute('aria-pressed', S.two ? 'true' : 'false');
-      tw.title = S.two ? 'One tab at a time' : 'Two tabs at once (side by side)'; tw.setAttribute('aria-label', tw.title);
-      tw.hidden = !S.two && openW() < 440;          // a narrow deck keeps its room for the tabs (▾ has "Two tabs at once")
+
       const note = $('#apOut'); note.classList.toggle('on', !!actOut);
       if (actOut) { const m = meta(act.id); $('.on-t', note).innerHTML = `<b>${esc(m.icon)} ${esc(m.full)}</b> is ${esc(whereName(W[kOf(act.id)]))}.`; }
       deck.classList.toggle('collapsed', folded());
-      $$('[data-tidy]').forEach(b => { b.disabled = !Object.values(W).some(isOut); });
+      $$('[data-tidy]').forEach(b => { b.hidden = !Object.values(W).some(isOut); });      // Tidy shows when a tool is out of its tab
       $('#apCollapse').title = folded() ? 'Open the deck' : 'Fold the deck to a thin rail'; $('#apCollapse').setAttribute('aria-label', $('#apCollapse').title);
       $$('[data-open]').forEach(b => b.classList.toggle('primary', S.active === b.dataset.open && !folded()));
       Object.values(W).forEach(chromeBtns);
@@ -659,7 +671,7 @@
     function overflow() {
       const r = scrollEl.getBoundingClientRect();
       const hidden = folded() ? 0 : $$('.ap-tab:not(.closing)', scrollEl).filter(e => { const b = e.getBoundingClientRect(); return b.right > r.right + 2 || b.left < r.left - 2; }).length;
-      $('#apMore b').textContent = hidden ? '+' + hidden : '';
+      $('#apLesson').dataset.more = hidden ? '+' + hidden : '';
       scrollEl.classList.toggle('more-r', !folded() && scrollEl.scrollLeft + scrollEl.clientWidth < scrollEl.scrollWidth - 2);
     }
     scrollEl.addEventListener('scroll', overflow);
@@ -843,7 +855,11 @@
       el.style.setProperty('transform', `translate(${dx}px,${dy}px) scale(${from.width / to.width},${from.height / to.height})`, 'important');
       void el.offsetWidth;
       el.classList.add('ap-fly'); el.style.removeProperty('transform');
-      clearTimeout(el._apfly); el._apfly = setTimeout(() => { el.classList.remove('ap-fly'); el.style.transformOrigin = ''; }, DUR + 40);
+      // a keep-on-screen check during the flight measures the moving (transformed) box and may nudge the window: put a
+      // floating window back where it was placed, if that place is on screen
+      const L0 = el.style.left, T0 = el.style.top;
+      clearTimeout(el._apfly); el._apfly = setTimeout(() => { el.classList.remove('ap-fly'); el.style.transformOrigin = '';
+        if (L0 && el.parentNode === body && (el.style.left !== L0 || el.style.top !== T0) && parseFloat(L0) >= 0 && parseFloat(L0) + el.offsetWidth <= innerWidth && parseFloat(T0) + el.offsetHeight <= innerHeight - BAR) { el.style.left = L0; el.style.top = T0; } }, DUR + 40);
     }
     // fit each hosted tool to its box: the whole tool shows, the main controls at the top, no scroll if it can be helped
     function fitTool(w) {
@@ -1157,8 +1173,7 @@
     $('#apOut').addEventListener('click', e => { if (e.target.closest('[data-bring]') && isTool(S.active)) bringIn(kOf(S.active)); });
     $$('[data-open]').forEach(b => { b.onclick = () => { if (S.active === b.dataset.open && !folded()) { S.collapsed = true; render(); schedule(); save(); } else activate(b.dataset.open); }; });
     // fold, resize, ▾ menu
-    $('#apTwo').onclick = e => { e.stopPropagation(); moreMenu(false); setTwo(!S.two); };
-    $('#apCollapse').onclick = () => { if (folded()) unfold(); else S.collapsed = true; moreMenu(false); render(); schedule(); save(); };
+    $('#apCollapse').onclick = () => { if (folded()) unfold(); else S.collapsed = true; lessonMenu(false); render(); schedule(); save(); };
     (function () {
       const edge = $('#apEdge'); let d = null, raf = 0;
       edge.addEventListener('pointerdown', e => { d = { sx: e.clientX, w0: deckW() }; if (folded()) { unfold(); S.width = RAIL + 300; d.w0 = RAIL; } edge.setPointerCapture(e.pointerId); deck.classList.add('resizing'); e.stopPropagation(); });
@@ -1168,32 +1183,62 @@
       const up = () => { if (!d) return; d = null; deck.classList.remove('resizing'); if (S.width < 330) { S.collapsed = true; S.width = null; } render(); layout(false); save(); setTimeout(fitHosted, 30); };
       edge.addEventListener('pointerup', up); edge.addEventListener('pointercancel', up);
     })();
-    function moreMenu(show) {
-      const m = $('#apMoreMenu');
+    // Lesson ▾: This slide · Side deck (every open tab, Contents once) · Tools · Whole lesson; Settings and Feedback at the foot
+    function lessonMenu(show) {
+      const m = lmenu;
       if (show) {
-        m.innerHTML = '<h6>Open tabs</h6>' + S.tabs.map(t => { const mm = meta(t.id), w = isTool(t.id) ? W[kOf(t.id)] : null, st = w ? (isOut(w) ? whereName(w) : w.tucked ? 'in its tab ↗' : '') : '';
-          return `<button class="ap-mm" data-mm="go:${esc(t.id)}">${esc(mm.icon)} ${esc(mm.full)}${st ? `<small>${esc(st)}</small>` : ''}</button>`; }).join('') + '<h6>More</h6>' +
-          '<button class="ap-mm" data-mm="tools">🧰 Open a tool…</button>' +
-          `<button class="ap-mm" data-mm="two">⊟ ${S.two ? 'One tab at a time' : 'Two tabs at once'}</button>` +
-          (Object.values(W).some(isOut) ? '<button class="ap-mm" data-mm="tidy">⇲ Tidy: bring every tool in</button>' : '') +
-          (isTool(S.active) && W[kOf(S.active)] && !isOut(W[kOf(S.active)]) ? `<button class="ap-mm" data-mm="pop">⇱ Float “${esc(meta(S.active).name)}”</button>` : '') +
-          (Object.keys(W).length ? '<button class="ap-mm" data-mm="closetools">✕ Close all tools</button>' : '');
+        const row = (cmd, icon, label, key, extra = '') => `<button class="ap-mm" role="menuitem" data-cmd="${esc(cmd)}"${extra}>${ic(icon)}<span>${label}</span>${key ? `<kbd>${esc(key)}</kbd>` : ''}</button>`;
+        const tabRow = t => { const mm = meta(t.id), w = isTool(t.id) ? W[kOf(t.id)] : null, st = w ? (isOut(w) ? whereName(w) : w.tucked ? 'in its tab, back out with a tap' : '') : ({ guide: 'teacher wording', support: 'visual / concrete', contents: 'parts and problems' })[t.id] || '';
+          const icon = t.id === 'guide' ? 'guide' : t.id === 'support' ? 'support' : t.id === 'contents' ? 'list' : toolIc(w ? w.k : t.id, mm.full);
+          const on = t.id === S.active && !folded();
+          return `<button class="ap-mm${on ? ' sel' : ''}" role="menuitemradio" aria-checked="${on}" data-cmd="go:${esc(t.id)}">${ic(icon)}<span>${esc(PINNED.includes(t.id) ? mm.name : mm.full)}${st ? `<small>${esc(st)}</small>` : ''}</span>${on ? ic('check') : t.id === 'contents' ? '<kbd>C</kbd>' : t.id === 'guide' ? '<kbd>G</kbd>' : ''}</button>`; };
+        const slides = view === 'slides', ans = $('#stage section.on .answer');
+        let back = 'Lesson list (all grades)';
+        try { if (localStorage.getItem('awsaj_pathway') === 'intervention') back = 'Back to the Intervention pathway'; } catch (e) { }
+        m.innerHTML = `<div class="lm-c"><h6>This slide</h6>` +
+          row('answer', ans && !ans.hidden ? 'hide' : 'eye', ans && !ans.hidden ? 'Hide the answer' : 'Answer on this slide', 'A', slides && ans ? '' : ' disabled') +
+          row('notes', 'notes', 'Teacher notes', 'N') +
+          ($('#xpBtn') && !$('#xpBtn').hidden ? row('extra', 'plus', 'Extra Practice', 'X') : '') +
+          row('big', 'big', 'You Do problem big', 'Enter') +
+          `<h6>Side deck</h6>` + S.tabs.map(tabRow).join('') + `</div><div class="lm-c"><h6>Tools</h6>` +
+          row('tools', 'tools', 'Open a tool…') +
+          `<button class="ap-mm" role="menuitemcheckbox" aria-checked="${!!S.two}" data-cmd="two">${ic('two')}<span>Two tabs side by side</span><i class="ap-tg${S.two ? ' on' : ''}" aria-hidden="true"></i></button>` +
+          (Object.values(W).some(isOut) ? row('tidy', 'tidy', 'Tidy: bring every tool in') : '') +
+          (isTool(S.active) && W[kOf(S.active)] && !isOut(W[kOf(S.active)]) ? row('pop', 'float', `Float “${esc(meta(S.active).name)}”`) : '') +
+          (Object.keys(W).length ? row('closetools', 'x', 'Close all tools') : '') +
+          `<h6>Whole lesson</h6>` + row('print', 'print', 'Print checklist', 'Shift P') + row('whole', 'book', 'Whole guide') +
+          (L.sheet ? row('pdf', 'pdf', 'The sheet PDF<small>opens a new tab</small>') : '') + row('fs', 'fs', 'Full screen', 'F') +
+          row('home', 'path', esc(back)) + `</div>` +
+          `<div class="lm-f"><button class="ap-btn" data-cmd="settings">${ic('gear')}<span>Settings</span></button><button class="ap-btn" data-cmd="feedback">${ic('chat')}<span>Feedback</span></button></div>`;
       }
       m.classList.toggle('on', !!show);
-      $('#apMore').setAttribute('aria-expanded', show ? 'true' : 'false');
+      $('#apLesson').setAttribute('aria-expanded', show ? 'true' : 'false');
+      $('#apLesson').classList.toggle('on', !!show);
     }
-    $('#apMore').onclick = e => { e.stopPropagation(); moreMenu(!$('#apMoreMenu').classList.contains('on')); };
-    $('#apMoreMenu').addEventListener('click', e => {
-      const b = e.target.closest('[data-mm]'); if (!b) return;
-      const [a, ...rest] = b.dataset.mm.split(':'), v = rest.join(':'); moreMenu(false);
-      if (a === 'go') { if (tabOut(v)) bringIn(kOf(v)); else activate(v); }
-      if (a === 'tools') setTimeout(() => showTools(true), 0);
-      if (a === 'tidy') tidy();
-      if (a === 'two') setTwo(!S.two);
-      if (a === 'pop' && isTool(S.active)) popOut(kOf(S.active));
-      if (a === 'closetools') { Object.values(W).forEach(w => w.el.remove()); reconcile(); }
+    A.lessonMenu = lessonMenu;
+    $('#apLesson').onclick = e => { e.stopPropagation(); lessonMenu(!lmenu.classList.contains('on')); };
+    lmenu.addEventListener('click', e => {
+      const b = e.target.closest('[data-cmd]'); if (!b || b.disabled) return;
+      const [c, ...rest] = b.dataset.cmd.split(':'), v = rest.join(':'); lessonMenu(false);
+      if (c === 'go') { if (tabOut(v)) bringIn(kOf(v)); else { if (folded()) unfold(); activate(v); render(); schedule(); } }
+      if (c === 'tools') setTimeout(() => showTools(true), 0);
+      if (c === 'tidy') tidy();
+      if (c === 'two') setTwo(!S.two);
+      if (c === 'pop' && isTool(S.active)) popOut(kOf(S.active));
+      if (c === 'closetools') { Object.values(W).forEach(w => w.el.remove()); reconcile(); }
+      if (c === 'print') setTimeout(() => NAV.openPrint && NAV.openPrint(), 30);
+      if (c === 'whole') { activate('guide'); const w = $('#gWhole'); if (w) w.click(); }
+      if (c === 'notes') { if (view !== 'slides') setView('slides'); $('#notesBtn').click(); }
+      if (c === 'answer') { if (view === 'slides') $('#ansBtn').click(); else toast('The answer button is for the slides.'); renderPos(); }
+      if (c === 'extra') { P.extraPractice(); setTimeout(renderBits, 60); }
+      if (c === 'big') { if (view !== 'slides') setView('slides'); setTimeout(() => $('#pkBig').click(), 150); }
+      if (c === 'pdf') { if (L.sheet) window.open(L.sheet, '_blank', 'noopener'); }
+      if (c === 'fs') $('#fs').click();
+      if (c === 'home') location.href = new URL('../../index.html', location.href).href;
+      if (c === 'settings') settings(true);
+      if (c === 'feedback') $('#fbBtn').click();
     });
-    document.addEventListener('click', e => { if (!e.target.closest('#apMoreMenu,#apMore')) moreMenu(false); });
+    document.addEventListener('click', e => { if (!e.target.closest('#apLessonMenu,#apLesson')) lessonMenu(false); });
 
     /* ================================================================ opening tools */
     function openTool(cfg, o = {}) {
@@ -1221,7 +1266,7 @@
     function toolBtn(cfg, rank, extra = '') {
       const t = TOOLS[cfg.k], nm = cfg.label || (t ? nameOf(cfg.k) : cfg.k);
       return `<button class="ap-tb${t ? '' : ' planned'}" type="button" data-tool='${esc(JSON.stringify(cfg))}' title="${esc(t ? 'Open ' + nm + ' with this problem' : nm + ': coming soon')}" ${t ? '' : 'disabled'}>` +
-        (rank ? `<span class="rk">${rank}</span>` : '') + `<span class="ti">${esc(iconOf(cfg.k))}</span><span class="tn"><b>${esc(nm)}</b><small>${t ? (Object.keys(cfg).some(x => x !== 'k' && x !== 'label') ? 'from the problem' : '') : 'coming soon'}</small></span>${extra}</button>`;
+        (rank ? `<span class="rk">${rank}</span>` : '') + `<span class="ti">${ic(toolIc(cfg.k, nm))}</span><span class="tn"><b>${esc(nm)}</b><small>${t ? (Object.keys(cfg).some(x => x !== 'k' && x !== 'label') ? 'from the problem' : '') : 'coming soon'}</small></span>${extra}</button>`;
     }
     function renderBest() {
       const l = bestList().filter(c => TOOLS[c.k]).slice(0, 2);
@@ -1267,7 +1312,7 @@
       $$('#apViews button').forEach(b => { b.classList.toggle('on', b.dataset.v === view); if (b.dataset.v === 'pdf') b.disabled = !hasPdf; if (b.dataset.v === 'sheet') b.disabled = !hasHtmlSheet && !L.sheet; });
       const ans = $('#stage section.on .answer');
       $('#apHdrAns').hidden = view !== 'slides' || !ans;
-      if (ans) $('#apHdrAns').innerHTML = (ans.hidden ? '👁' : '🙈') + ` <span class="bl">${ans.hidden ? 'Answer' : 'Hide'}</span>`;
+      if (ans) $('#apHdrAns').innerHTML = ic(ans.hidden ? 'eye' : 'hide') + `<span class="bl">${ans.hidden ? 'Answer' : 'Hide'}</span>`;
       $('#apHdrXp').hidden = $('#xpBtn').hidden;
       const ct = ($('#fbCt') || {}).textContent || ''; $('#apFbB .ct').textContent = ct.trim();
     }
@@ -1300,10 +1345,11 @@
       const m = curInk(), cl = $('#apTeach').getBoundingClientRect();
       let html = '';
       if (m === 'pen') html = [...document.querySelectorAll('#bar .sw')].map(b => `<button class="ap-sw${b.dataset.col === P.color() ? ' on' : ''}" type="button" data-col="${esc(b.dataset.col)}" style="background:${esc(b.dataset.col)}" aria-label="Pen colour"></button>`).join('');
-      if (m === 'pen' || m === 'hl' || m === 'eraser') html += [4, 8, 14].map((d, i) => `<button class="ap-sz${P.size() === i ? ' on' : ''}" type="button" data-sz="${i}" aria-label="${['Thin', 'Medium', 'Thick'][i]}" title="${['Thin', 'Medium', 'Thick'][i]} ([ and ])"><i style="width:${d + 4}px;height:${d + 4}px"></i></button>`).join('') +
-        `<button class="ap-ib" type="button" data-clear title="Clear the ink here" aria-label="Clear the ink">🗑</button><span class="hint">${m === 'eraser' ? 'Rub out a line' : 'Two fingers move the page'}</span>`;
-      if (m === 'color') html = [...document.querySelectorAll('#mgPal [data-mgc]')].map(b => `<button class="ap-sw${b.dataset.mgc === MG.color() ? ' on' : ''}" type="button" data-mgc="${esc(b.dataset.mgc)}" style="background:${esc(b.dataset.mgc)}" aria-label="${esc(b.title)}"></button>`).join('') + '<button class="ap-ib" type="button" data-fbm title="Feedback on the magic pen" aria-label="Feedback on the magic pen">💬</button><span class="hint">Tap part of a picture</span>';
-      if (m === 'answer') html = '<span class="hint" style="font-size:16px">✨ Tap an answer box to show its answer. Tap again to hide.</span><button class="ap-ib" type="button" data-fbm title="Feedback on the magic pen" aria-label="Feedback on the magic pen">💬</button>';
+      // pen size lives in ⚙ Settings (one place; [ and ] still change it)
+      if (m === 'pen' || m === 'hl' || m === 'eraser') html += `<button class="ap-ib ap-vb" type="button" data-clear title="Clear the ink here" aria-label="Clear the ink">${ic('trash')}<span class="vw">Clear</span></button><span class="hint">${m === 'eraser' ? 'Rub out a line' : 'Two fingers move the page'} · size: ${['thin', 'medium', 'thick'][P.size()] || 'medium'} (Settings)</span>`;
+      const fbm = `<button class="ap-ib ap-vb" type="button" data-fbm title="Feedback on the magic pen" aria-label="Feedback on the magic pen">${ic('chat')}<span class="vw">Feedback</span></button>`;
+      if (m === 'color') html = `<span class="hint mgk">${ic('wand')}<b>Magic colour</b></span>` + [...document.querySelectorAll('#mgPal [data-mgc]')].map(b => `<button class="ap-sw${b.dataset.mgc === MG.color() ? ' on' : ''}" type="button" data-mgc="${esc(b.dataset.mgc)}" style="background:${esc(b.dataset.mgc)}" aria-label="${esc(b.title)}"></button>`).join('') + fbm + '<span class="hint">Tap part of a picture to colour it in</span>';
+      if (m === 'answer') html = `<span class="hint mgk">${ic('spark')}<b>Magic answer</b></span><span class="hint" style="font-size:16px">Tap an answer box to reveal its answer. Tap again to hide it.</span>` + fbm;
       penPop.innerHTML = html;
       penPop.style.left = Math.max(8, cl.left) + 'px';
       const on = m !== 'point';
@@ -1324,40 +1370,29 @@
     $('#apFbB').onclick = () => $('#fbBtn').click();
 
     /* ================================================================ header, drawer, settings */
-    $('#apTheme').onclick = () => { themePref = isDark() ? 'light' : 'dark'; LS.set('theme', themePref); applyTheme(true); };
-    $('#apPrint').onclick = e => { e.stopPropagation(); if (NAV.openPrint) NAV.openPrint(); };
+
     $('#apHdrAns').onclick = () => { $('#ansBtn').click(); setTimeout(renderPos, 0); };
     $('#apHdrXp').onclick = () => { P.extraPractice(); setTimeout(renderBits, 60); };
     $('#apSetB').onclick = () => settings(true);
-    const openDrawer = on => { drawer.classList.toggle('on', on); scrim.classList.toggle('on', on); };
-    $('#apMenu').onclick = () => openDrawer(true);
-    $('#apDrawerX').onclick = () => openDrawer(false); scrim.onclick = () => openDrawer(false);
-    drawer.addEventListener('click', e => {
-      const b = e.target.closest('[data-cmd]'); if (!b) return; openDrawer(false);
-      const c = b.dataset.cmd;
-      if (c === 'contents') activate('contents');
-      if (c === 'print') setTimeout(() => NAV.openPrint && NAV.openPrint(), 30);
-      if (c === 'whole') { activate('guide'); const w = $('#gWhole'); if (w) w.click(); }
-      if (c === 'notes') { if (view !== 'slides') setView('slides'); $('#notesBtn').click(); }
-      if (c === 'answer') { if (view === 'slides') $('#ansBtn').click(); else toast('The answer button is for the slides.'); renderPos(); }
-      if (c === 'extra') { P.extraPractice(); setTimeout(renderBits, 60); }
-      if (c === 'big') { if (view !== 'slides') setView('slides'); setTimeout(() => $('#pkBig').click(), 150); }
-      if (c === 'pdf') { if (L.sheet) window.open(L.sheet, '_blank', 'noopener'); }
-      if (c === 'fs') $('#fs').click();
-      if (c === 'settings') settings(true);
-      if (c === 'feedback') $('#fbBtn').click();
-    });
+    // ⚙ Settings: ONE two-column sheet that fits a 1366 x 768 screen. 56 px switches and segments; resetting the tools
+    // is a button (an action, not a setting); theme and pen size live here only; the layout switch is a quiet button in
+    // the foot, with a confirm.
+    const sw = (k, on, title, sub, badge = '') => `<div class="ap-sw-row"><span><b>${title}${badge}</b><small>${sub}</small></span><button type="button" class="ap-tg${on ? ' on' : ''}" role="switch" aria-checked="${on}" data-set="${k}" aria-label="${esc(title)}"></button></div>`;
     function settings(show) {
       if (show) {
-        const dk = DK && DK.state ? DK.state() : {};
-        setDlg.innerHTML = `<div class="box" role="dialog" aria-label="Settings"><h3>⚙ Settings <button class="ap-ib" data-x aria-label="Close">✕</button></h3>
-          <div class="grp"><b>Layout</b><label><input type="checkbox" data-set="aplus" checked><span>✨ New layout (A+)<small>Calm stage, one side deck with tabs. Off = the classic player. Remembered on this device.</small></span></label></div>
-          <div class="grp"><b>Theme</b><div class="ap-seg" role="group" aria-label="Theme"><button data-th="auto">Auto (device)</button><button data-th="light">☀ Light</button><button data-th="dark">☾ Dark</button></div>
-            <label><input type="checkbox" data-set="dim" ${dimSlides ? 'checked' : ''}><span>Dim slides in dark mode<small>Slides, sheet and PDF stay white by default: easiest to read from the back. Dim them for a dark room.</small></span></label></div>
-          <div class="grp"><b>Student sheet and PDF</b><label><input type="checkbox" data-set="whole" ${LS.get('wholePage', false) ? 'checked' : ''}><span>Show the whole page<small>Off: zoom in on the problem in focus (the rest of the page is still there: drag to move).</small></span></label></div>
-          <div class="grp"><b>Pen (Promethean board)</b><div class="ap-seg" role="group" aria-label="Pen size">${['Thin', 'Medium', 'Thick'].map((n, i) => `<button data-psz="${i}" class="${P.size() === i ? 'on' : ''}">${n}</button>`).join('')}</div>
-            <label><span><small>Palm and sleeve touches are ignored, a stylus beats a finger, two fingers move the page. [ and ] change the size.</small></span></label></div>
-          <div class="grp" style="border:0"><b>Tools</b>${window.AwsajTK ? `<label><input type="checkbox" data-set="tk" ${window.AwsajTK.beta() ? 'checked' : ''}><span>✨ New tools (beta)<small>The redesigned tools (Touch + Context) in their tab, band, split or window. Off: the old tools. Open a tool again to see the change.</small></span></label>` : ''}<label><input type="checkbox" data-set="resetplaces"><span>Forget where I put each tool<small>Tools open at their catalogue place again (tab, band, split or on the problem).</small></span></label></div></div>`;
+        const tk = window.AwsajTK;
+        setDlg.innerHTML = `<div class="box" role="dialog" aria-modal="true" aria-label="Settings"><div class="sh-h"><h3>${ic('gear')}Settings</h3><span class="hint">Remembered on this device</span><button class="ap-ib" data-x aria-label="Close" title="Close (Esc)">${ic('x')}</button></div>
+          <div class="cols"><div>
+            <div class="sec"><h4>Screen</h4><div class="ap-seg full" role="group" aria-label="Theme"><button data-th="auto">${ic('auto')}<span>Auto</span></button><button data-th="light">${ic('sun')}<span>Light</span></button><button data-th="dark">${ic('moon')}<span>Dark</span></button></div>
+              ${sw('dim', dimSlides, 'Dim the slides in dark mode', 'Off: slides, sheet and PDF stay white, easiest to read from the back.')}</div>
+            <div class="sec"><h4>Student sheet and PDF</h4>${sw('whole', !!LS.get('wholePage', false), 'Show the whole page', 'Off: zoom in on the problem in focus (drag to see the rest).')}</div>
+          </div><div>
+            <div class="sec"><h4>Pen on the board</h4><div class="ap-seg full" role="group" aria-label="Pen size">${['Thin', 'Medium', 'Thick'].map((n, i) => `<button data-psz="${i}" class="${P.size() === i ? 'on' : ''}"><i class="dot" style="width:${[6, 11, 17][i]}px;height:${[6, 11, 17][i]}px"></i><span>${n}</span></button>`).join('')}</div>
+              <p class="hint">Palm and sleeve touches are ignored; a stylus beats a finger; two fingers move the page. <kbd>[</kbd> <kbd>]</kbd> change the size.</p></div>
+            <div class="sec"><h4>Tools</h4>${tk ? sw('tk', tk.beta(), 'New tools', 'The redesigned Touch + Context tools. Open a tool again to see it.', ' <em class="ap-badge">beta</em>') : ''}
+              <button type="button" class="ap-btn wide" data-act="resetplaces">${ic('reset')}<span>Put every tool back in its usual place</span></button></div>
+          </div></div>
+          <div class="sh-f">${ic('layout')}<span class="hint">Layout: <b>A+ (calm stage with tabs)</b></span><button type="button" class="ap-btn quiet" data-act="classic">Use the classic player</button><button type="button" class="ap-btn primary" data-x>Done</button></div></div>`;
         applyTheme(false);
       }
       setDlg.classList.toggle('on', !!show);
@@ -1366,14 +1401,21 @@
       if (e.target === setDlg || e.target.closest('[data-x]')) return settings(false);
       const t = e.target.closest('[data-th]'); if (t) { themePref = t.dataset.th; LS.set('theme', themePref); applyTheme(true); }
       const z = e.target.closest('[data-psz]'); if (z) { P.setSize(+z.dataset.psz); $$('[data-psz]').forEach(b => b.classList.toggle('on', b === z)); syncInk(); }
-    });
-    setDlg.addEventListener('change', e => {
-      const k = e.target.dataset.set;
-      if (k === 'dim') { dimSlides = e.target.checked; LS.set('dim', dimSlides); applyTheme(true); }
-      if (k === 'tk' && window.AwsajTK) { window.AwsajTK.setBeta(e.target.checked); toast(e.target.checked ? 'New tools on: open a tool again to see it' : 'Old tools on: open a tool again to see it'); }
-      if (k === 'whole') { LS.set('wholePage', e.target.checked); if (view !== 'slides') camFor(view).focus(); }
-      if (k === 'resetplaces') { try { Object.keys(localStorage).filter(x => /^awsajPlayer:aplus:(place|edge|size|float|out|ovl):/.test(x)).forEach(x => localStorage.removeItem(x)); } catch (x) { } toast('Tools open at their catalogue place again.'); }
-      if (k === 'aplus' && !e.target.checked) { try { localStorage.setItem('awsajPlayer:layout', 'classic'); } catch (x) { } const u = new URL(location.href); u.searchParams.delete('layout'); if (u.href === location.href) location.reload(); else location.replace(u.href); }
+      const s = e.target.closest('[data-set]');
+      if (s) {
+        const on = s.getAttribute('aria-checked') !== 'true', k = s.dataset.set;
+        s.setAttribute('aria-checked', on ? 'true' : 'false'); s.classList.toggle('on', on);
+        if (k === 'dim') { dimSlides = on; LS.set('dim', dimSlides); applyTheme(true); }
+        if (k === 'tk' && window.AwsajTK) { window.AwsajTK.setBeta(on); toast(on ? 'New tools on: open a tool again to see it' : 'Old tools on: open a tool again to see it'); }
+        if (k === 'whole') { LS.set('wholePage', on); if (view !== 'slides') camFor(view).focus(); }
+      }
+      const a = e.target.closest('[data-act]'), act = a && a.dataset.act;
+      if (act === 'resetplaces') { try { Object.keys(localStorage).filter(x => /^awsajPlayer:aplus:(place|edge|size|float|out|ovl):/.test(x)).forEach(x => localStorage.removeItem(x)); } catch (x) { } toast('Every tool opens at its usual place again.'); a.classList.add('done'); }
+      if (act === 'classic') {          // a whole-player switch: ask first, in the sheet (no browser pop-up on the board)
+        $('.sh-f', setDlg).innerHTML = `${ic('layout')}<span class="hint"><b>Switch to the classic player?</b> The lesson reloads; your ink and tools stay. Switch back in the classic ⚙ Settings.</span><button type="button" class="ap-btn" data-act="keep">Cancel</button><button type="button" class="ap-btn primary" data-act="toclassic">Switch</button>`;
+      }
+      if (act === 'keep') settings(true);
+      if (act === 'toclassic') { try { localStorage.setItem('awsajPlayer:layout', 'classic'); } catch (x) { } const u = new URL(location.href); u.searchParams.delete('layout'); if (u.href === location.href) location.reload(); else location.replace(u.href); }
     });
 
     /* ================================================================ camera column */
@@ -1448,7 +1490,7 @@
       if ($('#fbm').classList.contains('open')) return;
       if (e.key === 'g') { e.stopImmediatePropagation(); e.preventDefault(); if (S.active === 'guide' && !folded()) { S.collapsed = true; render(); schedule(); save(); } else activate('guide'); }
       else if (e.key === 'c' || e.key === 'C') { e.stopImmediatePropagation(); e.preventDefault(); activate('contents'); }
-      else if (e.key === 'Escape') { if (setDlg.classList.contains('on')) { settings(false); e.stopImmediatePropagation(); } else if (drawer.classList.contains('on')) { openDrawer(false); e.stopImmediatePropagation(); } showTools(false); moreMenu(false); }
+      else if (e.key === 'Escape') { if (setDlg.classList.contains('on')) { settings(false); e.stopImmediatePropagation(); } else if (lmenu.classList.contains('on')) { lessonMenu(false); e.stopImmediatePropagation(); } showTools(false); }
       else if (e.key.startsWith('Arrow')) released = false;
     }, true);
     window.addEventListener('resize', () => { render(); layout(false); setTimeout(fitHosted, 60); });
