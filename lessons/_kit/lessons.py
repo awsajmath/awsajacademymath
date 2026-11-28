@@ -453,7 +453,7 @@ def set_best(L, best):
 
 
 NOPENCIL_MODES = ('point', 'tap', 'hold_up', 'build', 'sort', 'match', 'say')
-NOPENCIL_CARDS = ('number', 'fingers', 'yesno', 'samediff', 'morefewer', 'word', 'picture')
+NOPENCIL_CARDS = ('number', 'fingers', 'yesno', 'samediff', 'morefewer', 'word', 'picture', 'money', 'clock', 'fraction')
 
 
 def nopencil_check(e, where=''):
@@ -487,10 +487,92 @@ def nopencil_check(e, where=''):
     return e
 
 
+def _np_clock(t):
+    """a small b/w clock face for a time card ("half past 3", "quarter to 4", "8 o'clock", "25 minutes past 9")."""
+    import re as _re, math as _m
+    s = str(t).lower().replace('’', "'"); n = [int(x) for x in _re.findall(r'\d+', s)]
+    if not n: return ''
+    h, mi = n[-1], 0
+    if s.startswith('half past'): mi = 30
+    elif s.startswith('quarter past'): mi = 15
+    elif s.startswith('quarter to'): mi, h = 45, h - 1
+    elif 'minutes past' in s: mi = n[0]
+    elif 'minutes to' in s: mi, h = 60 - n[0], h - 1
+    h = (h - 1) % 12 + 1
+    def hand(a, r, w):
+        x, y = 50 + r * _m.sin(_m.radians(a)), 50 - r * _m.cos(_m.radians(a))
+        return f'<line x1="50" y1="50" x2="{x:.1f}" y2="{y:.1f}" stroke="#111" stroke-width="{w}" stroke-linecap="round"/>'
+    ticks = ''.join(f'<text x="{50 + 34 * _m.sin(_m.radians(k * 30)):.1f}" y="{50 - 34 * _m.cos(_m.radians(k * 30)) + 4:.1f}" font-size="11" '
+                    f'text-anchor="middle" font-family="sans-serif">{k or 12}</text>' for k in range(12))
+    return (f'<circle cx="50" cy="50" r="45" fill="white" stroke="#111" stroke-width="4"/>{ticks}'
+            + hand((h % 12) * 30 + mi * 0.5, 20, 5) + hand(mi * 6, 30, 3) + '<circle cx="50" cy="50" r="3" fill="#111"/>')
+
+
+def _np_money(t):
+    """a coin (dh, a circle) or a note (QR, a rectangle) with its value: b/w friendly."""
+    import re as _re
+    s = str(t); v = _re.search(r'\d+', s)
+    if not v: return ''
+    if 'QR' in s:
+        return (f'<rect x="4" y="24" width="92" height="52" rx="5" fill="white" stroke="#111" stroke-width="4"/>'
+                f'<rect x="10" y="30" width="80" height="40" rx="3" fill="none" stroke="#111" stroke-width="1.5" stroke-dasharray="3 2"/>'
+                f'<text x="50" y="58" font-size="22" font-weight="700" text-anchor="middle" font-family="sans-serif">QR {v.group(0)}</text>')
+    return (f'<circle cx="50" cy="50" r="42" fill="white" stroke="#111" stroke-width="4"/><circle cx="50" cy="50" r="34" fill="none" stroke="#111" stroke-width="1.5"/>'
+            f'<text x="50" y="56" font-size="22" font-weight="700" text-anchor="middle" font-family="sans-serif">{v.group(0)} dh</text>')
+
+
+def _np_fraction(t):
+    """a bar cut into d equal parts with n shaded (grey: b/w friendly) for a fraction card "n/d"."""
+    import re as _re
+    m = _re.match(r'\s*(\d+)\s*/\s*(\d+)', str(t))
+    if not m or not 0 < int(m.group(2)) <= 12: return ''
+    n, d = int(m.group(1)), int(m.group(2)); w = 92 / d
+    return ''.join(f'<rect x="{4 + i * w:.1f}" y="34" width="{w:.1f}" height="32" fill="{"#888" if i < n else "white"}" stroke="#111" stroke-width="3"/>' for i in range(d))
+
+
+# small b/w pictures beside word cards (Tim, 28 Nov: "word cards get a small picture beside the word"), for words that are
+# not objects (objects use the PK pictures). viewBox 0 0 100 100.
+_NP_WORD = {
+    'taller': '<rect x="18" y="10" width="24" height="80" fill="#888" stroke="#111" stroke-width="3"/><rect x="58" y="50" width="24" height="40" fill="white" stroke="#111" stroke-width="3"/>',
+    'shorter': '<rect x="18" y="10" width="24" height="80" fill="white" stroke="#111" stroke-width="3"/><rect x="58" y="50" width="24" height="40" fill="#888" stroke="#111" stroke-width="3"/>',
+    'longer': '<rect x="6" y="24" width="88" height="20" fill="#888" stroke="#111" stroke-width="3"/><rect x="6" y="60" width="46" height="20" fill="white" stroke="#111" stroke-width="3"/>',
+    'heavier': '<path d="M50 14 V30 M14 42 L86 26" stroke="#111" stroke-width="4"/><rect x="66" y="10" width="22" height="18" fill="#888" stroke="#111" stroke-width="3"/><path d="M40 88 H60 L50 30 Z" fill="white" stroke="#111" stroke-width="3"/>',
+    'lighter': '<path d="M14 26 L86 42" stroke="#111" stroke-width="4"/><rect x="12" y="10" width="22" height="18" fill="#888" stroke="#111" stroke-width="3"/><path d="M40 88 H60 L50 34 Z" fill="white" stroke="#111" stroke-width="3"/>',
+    'full': '<path d="M26 14 H74 L68 88 H32 Z" fill="#888" stroke="#111" stroke-width="4"/>',
+    'empty': '<path d="M26 14 H74 L68 88 H32 Z" fill="white" stroke="#111" stroke-width="4"/>',
+    'left': '<path d="M86 50 H20 M40 28 L16 50 L40 72" fill="none" stroke="#111" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>',
+    'right': '<path d="M14 50 H80 M60 28 L84 50 L60 72" fill="none" stroke="#111" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>',
+    'up': '<path d="M50 86 V20 M28 40 L50 16 L72 40" fill="none" stroke="#111" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>',
+    'down': '<path d="M50 14 V80 M28 60 L50 84 L72 60" fill="none" stroke="#111" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>',
+    'clockwise': '<path d="M50 14 A36 36 0 1 1 18 66" fill="none" stroke="#111" stroke-width="6"/><path d="M8 58 L18 70 L30 60" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="round"/>',
+    'counterclockwise': '<path d="M50 14 A36 36 0 1 0 82 66" fill="none" stroke="#111" stroke-width="6"/><path d="M92 58 L82 70 L70 60" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="round"/>',
+    'quarter': '<circle cx="50" cy="50" r="40" fill="white" stroke="#111" stroke-width="3"/><path d="M50 50 V10 A40 40 0 0 1 90 50 Z" fill="#888" stroke="#111" stroke-width="3"/>',
+    'half': '<circle cx="50" cy="50" r="40" fill="white" stroke="#111" stroke-width="3"/><path d="M50 10 A40 40 0 0 1 50 90 Z" fill="#888" stroke="#111" stroke-width="3"/>',
+    'equal': ''.join(f'<rect x="{6 + i * 22}" y="34" width="22" height="32" fill="white" stroke="#111" stroke-width="3"/>' for i in range(4)),
+    'unequal': '<rect x="6" y="34" width="50" height="32" fill="white" stroke="#111" stroke-width="3"/><rect x="56" y="34" width="14" height="32" fill="white" stroke="#111" stroke-width="3"/><rect x="70" y="34" width="24" height="32" fill="white" stroke="#111" stroke-width="3"/>',
+}
+_NP_WORD['forwards'] = _NP_WORD['up']; _NP_WORD['backwards'] = _NP_WORD['down']; _NP_WORD['anticlockwise'] = _NP_WORD['counterclockwise']
+
+
 def _np_pics(e):
     """the PK picture (defs/_pk_a.pkpic, assets/pictures) for each picture choice, match item and sort item that has one:
-    e["pics"] = {name: svg}. The board's tap cards and cards.pdf draw them; names with no picture show as words."""
+    e["pics"] = {name: svg}. The board's tap cards and cards.pdf draw them; names with no picture show as words.
+    G1-2 card kinds draw their own: clock (a clock face), money (a dh coin or a QR note), fraction (a shaded bar); word
+    cards get a small picture beside the word where one fits (_NP_WORD, else a PK picture)."""
+    wrap = lambda b: f'<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">{b}</svg>'
+    own = {'clock': _np_clock, 'money': _np_money, 'fraction': _np_fraction}.get(e.get('card'))
+    if own:
+        pics = {str(c): wrap(own(c)) for c in e.get('choices') or [] if own(c)}
+        if pics: e['pics'] = pics
+        return e
     names = []
+    if e.get('card') == 'word':
+        pics = {}
+        for c in e.get('choices') or []:
+            w = str(c).lower().replace(' turn', '').replace(' of', '')
+            if w in _NP_WORD: pics[str(c)] = wrap(_NP_WORD[w])
+        if pics: e['pics'] = pics
+        names += [str(x) for x in e.get('choices') or [] if str(x) not in pics and len(str(x)) > 2]
     if e.get('card') == 'picture': names += [str(x) for x in e.get('choices') or []]
     for x, y in e.get('pairs') or []: names += [str(x), str(y)]
     for items in (e.get('groups') or {}).values(): names += [str(x) for x in items]
@@ -506,7 +588,7 @@ def _np_pics(e):
             except Exception:
                 continue
             if svg: pics[w] = f'<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">{svg}</svg>'; break
-    if pics: e['pics'] = pics
+    if pics: e['pics'] = {**e.get('pics', {}), **pics}
     return e
 
 

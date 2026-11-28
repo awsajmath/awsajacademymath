@@ -20,7 +20,10 @@ def needs(L):
             elif c in ('yesno', 'samediff', 'morefewer'):
                 if c not in pairs: pairs.append(c)
             elif c == 'word':
-                words += [w for w in e.get('choices') or [] if w not in words]
+                for w in e.get('choices') or []:
+                    if w not in [x for x, _ in words]: words.append((w, (e.get('pics') or {}).get(str(w))))
+            elif c in ('money', 'clock', 'fraction'):       # G1-2: a coin / note, a clock face, a shaded bar, with its label
+                for w in e.get('choices') or []: pics.setdefault(str(w), (e.get('pics') or {}).get(str(w)))
             elif c == 'picture':
                 for w in e.get('choices') or []: pics.setdefault(w, (e.get('pics') or {}).get(w))
             for x, y in e.get('pairs') or []:
@@ -33,7 +36,7 @@ def needs(L):
     PAIRS = {'yesno': [('yes', 'yes'), ('no', 'no')], 'samediff': [('same', 'same'), ('diff', 'different')],
              'morefewer': [('more', 'more'), ('fewer', 'fewer')]}
     for c in pairs: out += [('pair', k, lab) for k, lab in PAIRS[c]]
-    out += [('word', w, w) for w in words]
+    out += [('word', svg, w) for w, svg in words]
     out += [('pic', svg, w) for w, svg in pics.items()]
     return out
 
@@ -43,6 +46,13 @@ COLORS = {'red': '#d33', 'blue': '#2f6fd1', 'yellow': '#f2c300', 'green': '#3f9b
 
 def _dots(n):
     """a ten frame (two rows of 5) with n black dots: b/w friendly."""
+    if 10 < n <= 120:                         # G1-2: tens and ones (a rod per ten, a small square per one)
+        t, o = divmod(n, 10); W = t * 14 + (o > 0) * (4 + ((o + 4) // 5) * 14)
+        b = ''.join(f'<rect x="{2 + i * 14}" y="2" width="10" height="100" fill="white" stroke="#222" stroke-width="2"/>'
+                    + ''.join(f'<line x1="{2 + i * 14}" x2="{12 + i * 14}" y1="{2 + k * 10}" y2="{2 + k * 10}" stroke="#222" stroke-width="1"/>' for k in range(1, 10))
+                    for i in range(t))
+        b += ''.join(f'<rect x="{6 + t * 14 + (k // 5) * 14}" y="{2 + (k % 5) * 14}" width="10" height="10" fill="#111"/>' for k in range(o))
+        return f'<svg class="tf" viewBox="0 0 {W + 4} 104" width="{min(300, (W + 4) * 1.4):.0f}" height="{104 * 1.4 * min(1, 300 / ((W + 4) * 1.4)):.0f}">{b}</svg>'
     if n > 10 or n < 0: return ''
     s, g = 34, 6
     b = ''
@@ -71,8 +81,9 @@ def _card(kind, val, label):
         return f'<div class="card"><div class="big">{val}</div>{_dots(val)}</div>'
     if kind == 'pair':
         return f'<div class="card">{_pair_svg(val)}<div class="lab">{H.escape(label)}</div></div>'
-    if kind == 'word':
-        return f'<div class="card"><div class="word">{H.escape(label)}</div></div>'
+    if kind == 'word':                        # a small picture beside the word where one fits (Tim, 28 Nov)
+        pic = f'<div class="wpic">{val}</div>' if val else ''
+        return f'<div class="card"><div class="wrow">{pic}<div class="word">{H.escape(str(label))}</div></div></div>'
     if label in COLORS:                       # a color: a cube to color in, with its name
         return (f'<div class="card"><svg viewBox="0 0 100 100" width="150" height="150"><rect x="14" y="14" width="72" height="72" rx="8" '
                 f'fill="{COLORS[label]}" stroke="#111" stroke-width="5"/></svg><div class="lab">{H.escape(label)}</div></div>')
@@ -96,6 +107,7 @@ body{{font-family:Andika,Lexend,sans-serif;color:#111;margin:0}}
 .word{{font-size:54pt;font-weight:700}}
 .lab{{font-size:30pt;font-weight:700}}
 .pic svg{{width:150px;height:150px}}
+.wrow{{display:flex;align-items:center;gap:5mm}} .wpic svg{{width:90px;height:90px}}
 .ft{{font-size:9pt;margin-top:2mm;color:#333}}
 """
 
@@ -110,7 +122,8 @@ def build(L, out):
         body += (f'<div class="pg"><div class="hd"><b>&#9995; No-pencil answer cards &middot; {H.escape(L["title"])}</b>'
                  f'<span>{H.escape(L.get("grade", ""))} &middot; page {k + 1} of {len(pages)}</span></div>'
                  f'<div class="grid">{"".join(_card(*c) for c in pg)}</div>'
-                 f'<div class="ft">Cut on the dashed lines. The child holds up or points to a card to answer. Keep each set in an envelope.</div></div>')
+                 f'<div class="ft">Cut on the dashed lines. The child holds up or points to a card to answer. Keep each set in an envelope. '
+                 f'Numbers 0 to 20, yes / no and same / different: use the laminated master set (<a href="../cards/master.html">lessons/cards/master.html</a>).</div></div>')
     doc = f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Answer cards &middot; {H.escape(L["title"])}</title><style>{CSS}</style></head><body>{body}</body></html>'
     open(os.path.join(out, 'cards.html'), 'w', encoding='utf-8').write(doc.replace(FONTS, '../player/fonts/'))
     from weasyprint import HTML
