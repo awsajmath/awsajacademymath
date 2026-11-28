@@ -63,7 +63,8 @@ def norm(t):
     """titles as the site writes them: case, punctuation, US/UK spelling (recognize = recognise, meter = metre)."""
     t = re.sub(r'[^a-z0-9]+', ' ', (t or '').lower()).strip()
     t = re.sub(r'([a-z])iz(e|es|ed|ing)\b', r'\1is\2', t)
-    return re.sub(r'\b(centi|milli|kilo|)meters?\b', lambda m: m.group(1) + 'metre' + ('s' if m.group(0).endswith('s') else ''), t)
+    t = re.sub(r'\b(centi|milli|kilo|)meter(s?)\b', r'\1metre\2', t)
+    return re.sub(r'\b(milli|)liter(s?)\b', r'\1litre\2', t)
 
 
 GORD = {'PK': -1, 'K': 0, 'G1': 1, 'G2': 2, 'G3': 3, 'G4': 4, 'G5': 5}
