@@ -49,10 +49,10 @@ OUT = os.path.join(RT.SITE, 'tests')
 UNITS_JSON = os.path.join(B, 'strands', 'units.json')
 GRADES = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5']
 VERSIONS = ('standard', 'priority', 'essential')
-VNAME = {'standard': 'Standard pacing', 'priority': 'Priority pacing', 'essential': 'Essential pacing'}
-VSHORT = {'standard': 'Standard', 'priority': 'Priority', 'essential': 'Essential'}
-VPACE = {'standard': 4, 'priority': 3, 'essential': 2}
-VCOLOR = {'standard': '#1f5fa8', 'priority': '#a86a00', 'essential': '#2e7d4f'}
+VNAME = {'standard': 'Standard pacing', 'priority': 'Priority pacing', 'essential': 'Essential pacing', 'rung': 'Intervention pathway'}
+VSHORT = {'standard': 'Standard', 'priority': 'Priority', 'essential': 'Essential', 'rung': 'Rung'}
+VPACE = {'standard': 4, 'priority': 3, 'essential': 2, 'rung': 2}
+VCOLOR = {'standard': '#1f5fa8', 'priority': '#a86a00', 'essential': '#2e7d4f', 'rung': '#6a3d9a'}
 FORMS = (('pre', 'Pre-test', 'Before the unit'), ('post', 'Post-test', 'After the unit'))
 CAP = {'PK': 6, 'K': 8, 'G1': 8, 'G2': 8, 'G3': 8, 'G4': 8, 'G5': 8}       # about 8 minutes
 MIN_PER_ITEM = {'PK': 1.2, 'K': 1.0, 'G1': 1.0, 'G2': 1.0, 'G3': 1.0, 'G4': 1.0, 'G5': 1.0}
@@ -87,11 +87,16 @@ def units_list():
     return _UL
 
 
+EXTRA_UNITS = {}      # pseudo units (render_rung_test.py: an Intervention pathway rung is tested like a unit)
+
+
 def unit_info(uid):
+    if uid in EXTRA_UNITS: return EXTRA_UNITS[uid]
     return next(u for u in units_list() if u['unit'] == uid)
 
 
 def slug(uid):
+    if uid in EXTRA_UNITS: return EXTRA_UNITS[uid]['slug']
     return RT.slug(dict(unit=uid))
 
 
@@ -119,15 +124,19 @@ def load_lessons():
         _LOADED = True
 
 
-def item_codes(l, g):
+def item_codes(l, g, uid=None):
     """the CCSS codes printed on an item from lesson l: its on-grade codes (at most 2), else its first code."""
     cs = [c for c in l.codes if CODE_RE.match(c) and code_g(c) <= gnum(g)]
     og = [c for c in cs if on_grade(c, g)]
+    if not cs and uid:                 # a lesson with no code of its own: its unit's codes (units.json, the record Sheet)
+        cs = [c for c in unit_info(uid).get('ccss') or [] if CODE_RE.match(c) and code_g(c) <= gnum(g)]
+        og = [c for c in cs if on_grade(c, g)]
     return (og or cs)[:2]
 
 
 # ------------------------------------------------------------------ items from lessons
 _CAND = {}
+SALT = ''          # render_rung_test.py sets its own, so a rung test never repeats a unit test's numbers
 
 
 def _helper(P):
@@ -152,12 +161,13 @@ def lesson_candidates(l, uid):
         if o.get('multistep') or o.get('work') is True: continue
         if re.search(r'\b(problem|question|number) \d\b|\babove\b|\bprevious\b|\blast (problem|question)\b', plain(o.get('prompt')), re.I): continue
         pr = re.sub(r'<[^>]+>', ' ', str(o.get('prompt', '')))
-        sA = zlib.crc32(f'{l.L["id"]}|{P.kind}|{P.idx}|A'.encode()); sB = zlib.crc32(f'{l.L["id"]}|{P.kind}|{P.idx}|B'.encode())
+        sA = zlib.crc32(f'{SALT}{l.L["id"]}|{P.kind}|{P.idx}|A'.encode()); sB = zlib.crc32(f'{SALT}{l.L["id"]}|{P.kind}|{P.idx}|B'.encode())
         dA, iA = LI.variant(P, g, u['strand'], l.L['title'], sA)
         if dA is None: continue
         avoid = [iA['mapping']] if iA.get('mapping') else []
         dB, iB = LI.variant(P, g, u['strand'], l.L['title'], sB, avoid=avoid)
         if dB is None: continue
+        if any(not isinstance(d.get(k) or '', str) for d in (dA, dB) for k in ('prompt', 'work', 'svg', 'a')): continue
         num = iA['how'] == 'numbers' and iB['how'] == 'numbers'
         if not num and (iA['how'] == 'numbers') != (iB['how'] == 'numbers'): continue
         if num and LI.visible_numbers(dA) == LI.visible_numbers(dB) and LI.svg_numbers(dA) == LI.svg_numbers(dB): continue
@@ -189,7 +199,7 @@ def choose(uid, tr, ls, g):
     """([(lesson, k)], untested lessons): the lessons on the test and how many items each, within the 8-minute cap;
     every on-grade standard of the version's lessons keeps an item."""
     cap = CAP[g]
-    usable = [l for l in ls if lesson_candidates(l, uid)]
+    usable = [l for l in ls if lesson_candidates(l, uid) and item_codes(l, g, uid)]     # (a lesson with no CCSS code at all is not tested)
     if not usable: return [], list(ls)
     k = per_lesson(len(usable))
     if len(usable) * k <= cap or len(usable) <= cap and k == 1:
@@ -204,14 +214,14 @@ def choose(uid, tr, ls, g):
         return res, [l for l in ls if l not in usable]
     need = set()
     for l in usable:
-        for c in item_codes(l, g):
+        for c in item_codes(l, g, uid):
             if on_grade(c, g): need.add(RT.base_code(c))
     pick, covered = [], set()
     while need - covered:                      # greedy: the lesson that covers most uncovered standards
         mid = len(usable) / 2
         best = max((l for l in usable if l not in pick),
-                   key=lambda l: (len({RT.base_code(c) for c in item_codes(l, g)} & (need - covered)), -abs(usable.index(l) - mid)))
-        gain = {RT.base_code(c) for c in item_codes(best, g)} & (need - covered)
+                   key=lambda l: (len({RT.base_code(c) for c in item_codes(l, g, uid)} & (need - covered)), -abs(usable.index(l) - mid)))
+        gain = {RT.base_code(c) for c in item_codes(best, g, uid)} & (need - covered)
         if not gain: break
         pick.append(best); covered |= gain
     rest = [l for l in usable if l not in pick]
@@ -234,9 +244,17 @@ def build_items(uid, tr, by, tw):
     chosen, untested = choose(uid, tr, ls, g)
     forms = {'pre': [], 'post': []}
     for l, k in chosen:
-        for x in lesson_candidates(l, uid)[:k]:
+        cands = lesson_candidates(l, uid)
+        pick = cands[:k]
+        used = {x[1].label for x in pick}
+        for x in pick:
             sc, P, (dA, iA), (dB, iB) = x[:4]
             sibP = x[4] if len(x) > 4 else P
+            if sibP is not P and sibP.label in used:        # the post-test never repeats another pre-test problem
+                alt = next((y for y in cands if y[2][1]['how'] != 'numbers' and y[1].label not in used and y[1] is not P), None)
+                if alt: sibP, dB, iB = alt[1], alt[2][0], dict(alt[2][1], sibling=alt[1].label)
+                else: sibP, (dB, iB) = P, x[2]
+            used.add(sibP.label)
             for form, d, info, PP in (('pre', dA, iA, P), ('post', dB, iB, sibP)):
                 forms[form].append(make_item(uid, tr, form, len(forms[form]) + 1, l, PP, d, info, g, tw[tr]))
     return forms, untested
@@ -298,6 +316,57 @@ def read_aloud(d, g, ch):
     return ' '.join(parts)
 
 
+DRAW_VERBS = {'draw': 'draw', 'shade': 'shade', 'color': 'color', 'colour': 'color', 'circle': 'circle', 'ring': 'ring',
+              'cross': 'cross out', 'mark': 'mark', 'put': 'put', 'make': 'make', 'build': 'build', 'show': 'show', 'plot': 'plot',
+              'join': 'join', 'label': 'label', 'tick': 'tick', 'match': 'match', 'sort': 'sort', 'complete': 'complete', 'fill': 'fill in'}
+POS = re.compile(r'\b(left|middle|right|top|bottom|first|second|third|last)\b', re.I)
+
+
+def form_version(d, ans, ch, g):
+    """the Google Form version of an item (curriculum lead, 28 Nov): one typed answer (or one choice) that tests the same
+    skill with the item's numbers. Returns (form_prompt, form_answer, form_kind, how) ; how is None when the paper
+    question works as it is, 'rephrased' when it was made into a question, 'paper' when it cannot be typed (the teacher
+    marks the paper copy)."""
+    from tests import lesson_items as LI
+    pr = plain(d.get('prompt'))
+    w = str(d.get('work') or '')
+    nbox = len(re.findall(r'<span class="box', w))
+    wtxt = plain(w)
+    first = (re.findall(r"[A-Za-z]+", pr) or [''])[0].lower()
+    if ch:
+        return pr + (' ' + wtxt if wtxt and not all(c in wtxt for c in ch) else ''), ans, 'choice', None
+    p2 = dict(d)
+    import render_sheet2 as R2_
+    ann = R2_.annotate_answers({k: d.get(k) for k in ('prompt', 'work', 'a') if d.get(k) is not None})
+    an = re.findall(r'data-an="([^"]*)"', str(ann.get('work') or ''))
+    if nbox >= 1 and wtxt.count('___') == nbox:                 # read each blank's answer off the answer text by the frame
+        pat = r'\s*'.join(re.escape(x) for x in re.split(r'\s+', wtxt.strip()))
+        pat = pat.replace(re.escape('___'), r'(.+?)')
+        for src in (plain(d.get('a')), ans):
+            mm = re.search('^' + pat + r'(?=$|[.;,·(]|\s)', src) or re.search(pat + r'(?=$|[.;,·(]|\s)', src)
+            if mm and all(x.strip() for x in mm.groups()):
+                an = [x.strip() for x in mm.groups()]; break
+    if nbox >= 2:
+        k = iter('abcdefghij')
+        frame = re.sub(r'_{3}', lambda m: f'({next(k)}) ___', wtxt)
+        fa = '; '.join(an) if len(an) == nbox else ans
+        return f'{pr} {frame} Type the answers in order, with a ; between them.', fa, 'text', 'rephrased'
+    if nbox == 1:
+        fa = an[0] if len(an) == 1 and (d.get('model_boxes') or not re.fullmatch(r'-?[\d,.]+', ans) or an[0] == ans) else ans
+        return (f'{pr} {wtxt}'.strip() if wtxt != '___' else pr), fa, None, None
+    if first in DRAW_VERBS or not ans:
+        nums = re.findall(r'(?<![\w/])\d[\d,]*(?:\.\d+)?(?![\w/])', ans)
+        verb = DRAW_VERBS.get(first, first)
+        if len(nums) == 1:
+            what = 'parts' if verb == 'shade' else ''
+            return f'{pr} How many {what + " " if what else ""}do you {verb}? Type the number.'.replace('  ', ' '), nums[0], 'number', 'rephrased'
+        m = POS.search(ans)
+        if m:
+            return f'{pr} Which one? Type {"left, middle or right" if m.group(1).lower() in ("left", "middle", "right") else "top or bottom" if m.group(1).lower() in ("top", "bottom") else "first, second or third"}.', m.group(1).lower(), 'text', 'rephrased'
+        return f'{pr} (Teacher: check the paper copy. Type 1 if right, 0 if not.)', '1', 'number', 'paper'
+    return pr, ans, None, None
+
+
 def make_item(uid, tr, form, n, l, P, d, info, g, tw):
     from tests import lesson_items as LI
     a_full = plain(d.get('a'))
@@ -307,9 +376,11 @@ def make_item(uid, tr, form, n, l, P, d, info, g, tw):
     how = ('numbers changed' if info['how'] == 'numbers' else
            'as in the lesson, no number to change' + (', choices in a new order' if 'new order' in info['how'] else ''))
     mp = {LI._fmt(k): LI._fmt(v) for k, v in (info.get('mapping') or {}).items() if k != v}
-    return dict(
+    fp, fa, fk, fhow = form_version(d, ans, ch, g)
+    fk = fk or kind_of(fa, ch)
+    return dict(form_prompt=fp, form_answer=fa, form_kind=fk, form_how=fhow, form_accept=accept_of(fa, fk), model_boxes=bool(d.get('model_boxes')),
         id=f'{uid.replace(".", "_")}-{tr}-{form}-{n}', n=n, unit=uid, version=tr, form=form,
-        ccss=item_codes(l, g), lesson=l.L['id'], lesson_title=l.L['title'], lesson_slug=T.lesson_slug(l.L), week=l.week,
+        ccss=item_codes(l, g, uid), lesson=l.L['id'], lesson_title=l.L['title'], lesson_slug=T.lesson_slug(l.L), week=l.week,
         lesson_codes=l.codes, source=P.label, source_kind=P.kind, helper=_helper(P), how=how, mapping=mp,
         equations=info.get('equations', 0), derived=info.get('derived', 0),
         prompt=d.get('prompt', ''), svg=d.get('svg'), work=d.get('work', ''), a=d.get('a', ''), wide=d.get('wide'),
@@ -348,7 +419,9 @@ def gate(uid, tr, forms, by, tw, untested):
             for c in it['ccss']:
                 if not CODE_RE.match(c): add('FAIL', w, 'ccss', f'{c} is not a CCSS code')
                 if code_g(c) > gn: add('FAIL', w, 'ccss', f'{c} is above {g}')
-                if c not in l.codes: add('FAIL', w, 'ccss', f'{c} is not one of the lesson\'s codes')
+                if c not in l.codes:
+                    if not any(CODE_RE.match(x) and code_g(x) <= gn for x in l.codes) and c in (unit_info(uid).get('ccss') or []): add('WARN', w, 'ccss', f'{c}: the lesson has no code; the unit\'s code')
+                    else: add('FAIL', w, 'ccss', f'{c} is not one of the lesson\'s codes')
                 ck = RT.GKEY.get(code_g(c))
                 if ck and RT.base_code(c) not in std.get(ck, set()) and c not in std.get(ck, set()):
                     add('FAIL', w, 'ccss', f'{c} is not in the school standards list for {ck}')
@@ -373,7 +446,7 @@ def gate(uid, tr, forms, by, tw, untested):
             words = re.findall(r"[A-Za-z][A-Za-z'-]*", plain(it.get('prompt')))
             if len(words) > 16: add('WARN', w, 'language', f'prompt has {len(words)} words (the lesson\'s own wording)')
             if it['how'].startswith('as in the lesson'): add('WARN', w, 'numbers', f'no number to change: {it["source"]} of {L["id"]} as the lesson has it')
-        need = {RT.base_code(c) for l in by[tr] for c in item_codes(l, g) if on_grade(c, g)}
+        need = {RT.base_code(c) for l in by[tr] for c in item_codes(l, g, uid) if on_grade(c, g)}
         got = {RT.base_code(c) for it in its for c in it['ccss']}
         miss = sorted(need - got)
         if miss: add('FAIL', f'{name} {form}', 'coverage', f'misses {", ".join(miss)} (taught by this version\'s lessons)')
@@ -385,6 +458,7 @@ def gate(uid, tr, forms, by, tw, untested):
     mins = len(pre) * MIN_PER_ITEM[g]
     if mins > 11: add('WARN', name, 'time', f'{len(pre)} items, about {mins:.0f} minutes (aim: 8)')
     for l in untested:
+        if not item_codes(l, g, uid): add('WARN', name, 'no-ccss', f'"{l.title}" ({l.L["id"]}) has no CCSS code (nor its unit): not tested'); continue
         add('WARN', name, 'sampled', f'"{l.title}" ({l.L["id"]}, W{l.week:02d}) has no item: the 8-minute test samples the lessons'
             if lesson_candidates(l, uid) else f'"{l.title}" ({l.L["id"]}, W{l.week:02d}) has no problem that makes a test item')
     return F
@@ -424,12 +498,12 @@ def build_html(uid, tr, form, its, key=False):
     fname = dict((f, n) for f, n, _ in FORMS)[form]
     chip = f'<span class="gchip" style="background:{RT.GRADE_COLOR[g]}">{G_}</span>'
     trk = f'<span class="trk" style="background:{VCOLOR[tr]}">{VNAME[tr]}</span><span class="frm">{fname}</span>'
-    title = f'Unit test: {H.escape(u["name"])}'
+    title = f'{u.get("kind_title", "Unit test")}: {H.escape(u["name"])}'
     head = (f'<div class="hdr"><div>Name: <span style="width:70mm">&nbsp;</span></div><div>Class: <span style="width:22mm">&nbsp;</span></div>'
             f'<div>Date: <span style="width:30mm">&nbsp;</span></div></div>'
             f'<div class="title" style="border-bottom-color:{RT.GRADE_COLOR[g]}">{chip}{title}{" · ANSWER KEY" if key else ""}{trk}'
-            f'<small>{G_} · {uid} · Awsaj Academy</small></div>')
-    foot = f'<span>{G_} · {uid} {H.escape(u["name"])} · Unit test · {VNAME[tr]} · {fname} · Awsaj Academy</span>'
+            f'<small>{G_} · {H.escape(u.get("code", uid))} · Awsaj Academy</small></div>')
+    foot = f'<span>{G_} · {H.escape(u.get("code", uid))} {H.escape(u["name"])} · {u.get("kind_title", "Unit test")} · {VNAME[tr]} · {fname} · Awsaj Academy</span>'
     blocks = []
     def blk(inner, grow=False):
         inner = R2._num_space(inner, G_, 1, 180)
@@ -483,7 +557,13 @@ def notes_html(uid, tr, form, its, by, tw, untested):
             f'{len(its)}. <b>Secure</b> 80% or more, <b>Developing</b> 50% or more, else <b>Beginning</b>.</li>'
             f'<li>Every question is a problem from the lesson named in the table, drawn the same way, with new numbers. When a question is '
             f'wrong, that lesson teaches the skill.</li></ul>')
-    title = f'Unit test: {H.escape(u["name"])} · {VNAME[tr]} · {fname} · Key'
+    if u.get('kind') == 'rung':
+        lead = (f'<p class="lead"><b>Intervention pathway rung test</b>: {H.escape(u["name"])}. This {fname.lower()} covers only the critical '
+                f'path of the rung: its {n_l} critical and connection lessons (power standard steps and the steps they need), and nothing '
+                f'else.{samp} About {len(its) * MIN_PER_ITEM[g]:.0f} minutes. '
+                f'{"Give it before the rung lessons start." if form == "pre" else "Give it after the last rung lesson."} No timer, no calculator.</p>'
+                + lead[lead.index('<ul class="rules">'):])
+    title = f'{u.get("kind_title", "Unit test")}: {H.escape(u["name"])} · {VNAME[tr]} · {fname} · Key'
     cols = ''.join(f'<th>{n}</th>' for n in range(1, len(its) + 1))
     body = ''.join(f'<tr><td class="nm"></td>{"<td></td>" * (len(its) + 2)}</tr>' for _ in range(18))
     rec = (f'<div class="pg"><h1>{title}: class record<small>1 point per question. Secure 80% or more, Developing 50% or more, '
@@ -603,9 +683,11 @@ def forms_json(uid, plans):
         for form, fname, _ in FORMS:
             v['forms'][form] = dict(name=fname, paper=f'{slug(uid)}/{tr}-{form}.pdf', key=f'{slug(uid)}/{tr}-{form}-key.pdf',
                                     pages=(P.get('pages') or {}).get(form), minutes=round(len(P['forms'][form]) * MIN_PER_ITEM[u['grade']]),
-                                    items=[dict(id=it['id'], n=it['n'], ccss=it['ccss'], prompt=plain(it['prompt']), kind=it['kind'],
-                                                choices=it['choices'], answer=it['answer'], answer_full=it['answer_full'],
-                                                accept=it['accept'], points=1, read_aloud=it['read_aloud'],
+                                    items=[dict(id=it['id'], n=it['n'], ccss=it['ccss'], prompt=plain(it['prompt']),
+                                                form_prompt=it['form_prompt'], form=it['form_how'] or 'as on paper', kind=it['form_kind'],
+                                                choices=it['choices'], answer=it['form_answer'], accept=it['form_accept'],
+                                                paper_answer=it['answer'], answer_full=it['answer_full'], points=1,
+                                                help=it['read_aloud'], read_aloud=it['read_aloud'], model_boxes=it['model_boxes'],
                                                 picture=bool(picture_svg(it)), image=it.get('image'),
                                                 source_lesson=dict(id=it['lesson'], title=it['lesson_title'], url=f'/lessons/{it["lesson_slug"]}/',
                                                                    week=f'W{it["week"]:02d}', problem=it['source'], helper=it['helper']),
@@ -676,7 +758,7 @@ def built():
             d = json.load(open(p, encoding='utf-8'))
         except Exception:
             continue
-        if 'versions' in d and 'unit' in d: out[d['unit']] = d
+        if 'versions' in d and 'unit' in d and d.get('kind') != 'rung': out[d['unit']] = d
     return out
 
 
@@ -739,6 +821,29 @@ def write_page():
         no_test=[dict(unit=u['unit'], name=u['name'], why='no lessons of its own on the calendar') for u in notest])
     json.dump(data, open(p, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
     return tot
+
+
+def write_form_list():
+    """lessons/tests/FORM_REPHRASED.md: every question whose Google Form version differs from the paper (Draw / Shade items
+    and sentence frames made into one typed answer), and the ones the teacher marks on paper."""
+    rows, paper = [], []
+    for p in sorted(glob.glob(os.path.join(OUT, '*', 'items.json'))):
+        d = json.load(open(p, encoding='utf-8'))
+        for tr, v in (d.get('versions') or {}).items():
+            for f, x in v['forms'].items():
+                for it in x['items']:
+                    if it.get('form') == 'rephrased':
+                        rows.append(f'| {d["slug"]} | {tr}-{f} {it["n"]} | {it["prompt"]} | {it["form_prompt"]} | {it["answer"]} |')
+                    elif it.get('form') == 'paper':
+                        paper.append(f'| {d["slug"]} | {tr}-{f} {it["n"]} | {it["prompt"]} | {it.get("paper_answer", "")} |')
+    out = ['# Google Form versions of the questions', '',
+           'Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one typed answer in the Google Form '
+           '(items.json form_prompt, answer; the picture is the Form image; help = the read-aloud line). Built by render_unit_test.py '
+           'and render_rung_test.py.', '', f'## Rephrased ({len(rows)})', '', '| Test | Item | Paper | Form | Form answer |', '|---|---|---|---|---|'] + rows + \
+          ['', f'## Paper only: the teacher marks the paper copy and enters right / wrong ({len(paper)})', '',
+           '| Test | Item | Paper | Answer |', '|---|---|---|---|'] + paper
+    open(os.path.join(OUT, 'FORM_REPHRASED.md'), 'w', encoding='utf-8').write('\n'.join(out) + '\n')
+    return len(rows), len(paper)
 
 
 def write_report():
@@ -835,7 +940,7 @@ def images_only(uids, args):
 def main(argv):
     args = list(argv)
     if '--page' in args:
-        print(write_page()); print(write_report()); return 0
+        print(write_page()); print(write_report()); print(write_form_list()); return 0
     if '--plan' in args:
         for u in args[args.index('--plan') + 1:]: plan_print(u)
         return 0
@@ -869,7 +974,7 @@ def main(argv):
                                findings=[f for f in r['findings'] if f['level'] == 'FAIL']) for r in lr}
         tag = '-'.join(gs) if gs else 'units'
         json.dump(lay, open(os.path.join(OUT, f'layout-{tag}.json'), 'w'), indent=1)
-        write_page(); write_report()
+        write_page(); write_report(); write_form_list()
         nfail += CL.n_fail(lr)
     print(f'done in {time.time() - t0:.0f}s')
     return 1 if nfail else 0

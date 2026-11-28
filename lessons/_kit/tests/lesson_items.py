@@ -50,7 +50,7 @@ NUMWORDS = re.compile(r'\b(two|three|four|five|six|seven|eight|nine|ten|eleven|t
 POS_WORDS = re.compile(r'\b(left|right|middle|first|second|third|top|bottom|[a-d]\))|^\s*[A-Da-d]\b', re.I)
 TIME_WORDS = re.compile(r"o['’]clock|half past|quarter (?:past|to)", re.I)
 # a number token in a string: digits with optional thousands commas and decimals, not inside a word ("3D", "x2", "10s")
-TOK = re.compile(r'(?<![\w#.,\-−/])(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?(?![\w²³]|,\d{3})')
+TOK = re.compile(r'(?<![\w#.,\-−])(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?(?![\w²³]|,\d{3})')
 
 
 def F(x, d=1): return Fraction(int(x) if isinstance(x, str) else x, d)
@@ -163,6 +163,9 @@ def slots_of(node):
         masked = re.sub(r'&#?\w+;', lambda m: ' ' * len(m.group(0)), masked)
         for m in TOK.finditer(masked):
             tok = m.group(0)
+            before = masked[:m.start()].rstrip()
+            if masked[m.end():m.end() + 2] == '. ' and (not before or before[-1] in '.!?:'): continue   # a step number: "2. Count"
+            if re.match(r'\s*(?:different )?colou?rs?\b', masked[m.end():]): continue                  # "Use 3 colors"
             pre = masked[:m.start()].rstrip()
             minute = masked[m.start() - 1:m.start()] == ':' if m.start() else False
             out.append(Slot(node=c, kind='str', start=m.start(), end=m.end(), val=_num_of(tok), tok=tok, region=ctx['region'],
@@ -298,6 +301,12 @@ def equations_of(text):
             out.append(('rem', tpl, tuple(ops), (r, _num_of(m.group(3)))))
         else:
             out.append(('eq', tpl, tuple(ops), (r,)))
+    for m in re.finditer(rf'(?<![\d.,/])({NUM_RE}) and ({NUM_RE}) (?:make|makes|is|are) ({NUM_RE})(?![\d.,/])', t):    # "3 and 3 make 6"
+        out.append(('eq', '{0} + {1}', (_num_of(m.group(1)), _num_of(m.group(2))), (_num_of(m.group(3)),)))
+    for m in re.finditer(rf'\b[Dd]ouble (?:of )?({NUM_RE}) (?:is|makes|=) ({NUM_RE})(?![\d.,/])', t):                 # "double 4 is 8"
+        out.append(('eq', '{0} * 2', (_num_of(m.group(1)),), (_num_of(m.group(2)),)))
+    for m in re.finditer(rf'\b[Hh]alf (?:of )?({NUM_RE}) (?:is|makes|=) ({NUM_RE})(?![\d.,/])', t):                   # "half of 8 is 4"
+        out.append(('eq', '{0} / 2', (_num_of(m.group(1)),), (_num_of(m.group(2)),)))
     for m in EXPR_ONLY.finditer(t):
         tpl, ops = _tpl(m.group(1))
         if len(ops) >= 2: out.append(('ex', tpl, tuple(ops), ()))
@@ -438,6 +447,26 @@ class Plan:
         if frac_unit and self.gn == 3: self.frac_sets = {F(x) for x in (2, 3, 4, 6, 8)}
         if frac_unit and self.gn == 4: self.frac_sets = {F(x) for x in (2, 3, 4, 5, 6, 8, 10, 12, 100)}
         fixed |= word_values(self.text)
+        low = ctx.lower()
+        for w, n in (('triangle', 3), ('square', 4), ('rectangle', 4), ('quadrilateral', 4), ('pentagon', 5), ('hexagon', 6),
+                     ('heptagon', 7), ('octagon', 8), ('cube', 6), ('week', 7)):
+            if w in low: fixed.add(F(n))
+        if re.search(r'\binch', low): fixed |= {F(x) for x in ('2.5', '2.54')} if False else {Fraction(5, 2), Fraction(127, 50), F(12)}
+        if re.search(r'\b(hundred|thousand|million)\b', low): fixed |= {v for v in reg if v >= 100}
+        for v in list(reg):
+            for k in range(1, 8):
+                if v == 10 ** k: fixed.add(F(k))                        # 1,000 = 10 to the 3: the 3 stays
+        self.angle = bool(ANGLE_CTX.search(ctx))
+        if re.search(r'value of the \d|\bdigits?\b|has \d+ (?:ones|tens|hundreds|thousands|tenths|hundredths|thousandths)\b|in the (?:ones|tens|hundreds|thousands|tenths|hundredths|thousandths) place', low):
+            fixed |= set(reg); self.reason = self.reason or 'a digit\'s value is asked: the digits stay'
+        UNITS = (('mm', 'cm', 'm', 'km', 'inch', 'inches', 'feet', 'foot', 'yard', 'yards'), ('g', 'kg'), ('ml', 'l'),
+                 ('second', 'seconds', 'minute', 'minutes', 'hour', 'hours', 'day', 'days', 'week', 'weeks'))
+        used = set(m.group(1).lower() for m in re.finditer(r'\d\s*(mm|cm|km|m|kg|g|mL|ml|L|l|inch(?:es)?|feet|foot|yards?|seconds?|minutes?|hours?|days?|weeks?)\b', self.text + ' ' + str(d.get('a') or '')))
+        for kind in UNITS:
+            ks = {re.sub(r'(e?s)$', '', u) if u not in ('inches',) else 'inch' for u in used if u in kind}
+            ks = {('inch' if u.startswith('inch') else 'foot' if u in ('feet', 'foot') else u.rstrip('s') if len(u) > 2 else u) for u in used if u in kind}
+            if len(ks) >= 2:
+                fixed |= set(reg); self.reason = self.reason or 'two units of the same measure (a conversion): the numbers stay'
         # explicit number sentences (prompt, answer line with its boxes filled, answer)
         C = equations_of(filled_text(d))
         # structural relations: rounding, x 10 / 100 / 1,000, number-track steps; and plain sums / products
@@ -448,7 +477,7 @@ class Plan:
                 if x == z or z == 0: continue
                 for k in (10, 100, 1000):
                     if x * k == z: struct.append(('*', x, F(k), z))
-                for p in (F(10), F(100), F(1000)):
+                for p in (F(10), F(100), F(1000), F(1), Fraction(1, 10), Fraction(1, 100)):
                     if z % p or abs(x - z) >= p: continue
                     for how in ('n', 'u', 'd'):
                         if _round(x, p, how) == z: struct.append(('r' + how, x, p, z)); break
@@ -482,7 +511,7 @@ class Plan:
                     if x > 1 and y > 1 and x * y == z: plain.append(('*', x, y, z))
         # an answer worked out from three of the numbers (a volume l x w x h, a perimeter 2 x (l + w) or a + b + c)
         explained = {r[3] for r in plain} | {v for c in C for v in c[3]}
-        for z in sorted(ans_only - explained):
+        for z in sorted((ans_only | (A & fixed)) - explained):
             src = sorted((T | S) - optv - {z} - {F(0), F(1)})
             hit = None
             for i, x in enumerate(src):
@@ -529,7 +558,8 @@ class Plan:
         good = lambda r: {r[1], r[2], r[3]} & content and all(x in okv for x in (r[1], r[2], r[3]))
         self.struct = [r for r in struct if {r[1], r[2], r[3]} & content and all(x in allv or x in okv for x in (r[1], r[2], r[3]))]
         svgish = (S - T) | ans_only
-        self.plain = [r for r in plain if good(r) and {r[1], r[2], r[3]} & svgish & content]
+        self.plain = [r for r in plain if good(r) and (True or {r[1], r[2], r[3]} & svgish & content
+                                                       or (r[3] in self.present_fixed and r[3] in (T | A) and {r[1], r[2]} <= content))]
         self.pairs = self.struct + self.plain
         self.C = [c for c in C if (set(c[2]) | set(c[3])) & content and all(v in okv or v in fixed for v in c[2] + c[3])]
         # derivation (fixpoint): equations first, then structure, then plain sums for picture / answer numbers
@@ -573,7 +603,7 @@ class Plan:
         if loose:                                  # "Circle the shapes with 4 sides": 4 is not drawn or worked with
             for v in loose: self.free.remove(v); self.content.discard(v); self.present_fixed.add(v)
             if not self.free and self.reason is None: self.reason = None
-        self.order = sorted(content | (self.present_fixed & (T | A)) | {F(0), F(1)})
+        self.order = sorted(content | (self.present_fixed & (T | A)) | {F(0), F(1)} | ({F(90), F(180), F(360)} if self.angle else set()))
         self.vmax = max(allv) if allv else F(0)
         self.truth = [_holds(c, {}) for c in self.C]
         self.parity = bool(re.search(r'\b(odd|even)\b', ctx, re.I))
@@ -801,6 +831,15 @@ def _qval(e):
     return v
 
 
+def value_tokens(text):
+    """the values of every number token in a text, fractions and mixed numbers as one value ('1 3/4' -> 7/4)."""
+    out = []
+    for m in re.finditer(r'(?<![\d.,/])(?:\d+\s+\d+/\d+|\d+/\d+|\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?)(?![\d.,/])', text):
+        v = _qval(m.group(0))
+        if v is not None: out.append(v)
+    return out
+
+
 def equations(text):
     """[(sentence, true?)] for every number sentence 'a op b = c (= d ...)' in the text, fractions and mixed numbers
     included; the independent check: a true sentence must stay true, a false one (True or False item) false."""
@@ -824,13 +863,56 @@ def svg_numbers(d):
     return sorted(re.findall(r'>\s*(\d[\d,.]*)\s*<', s))
 
 
+MODEL_BOX_KW = {'boxes', 'box', 'blank', 'blanks', 'ask'}
+
+
+def model_boxes(node, orig):
+    """(node, True) with the picture's own answer boxes turned off when the problem also has an answer box below
+    (curriculum lead: keep only the box below; the picture's boxes become part of the model)."""
+    if '<span class="box' not in str(orig.get('work') or ''): return node, False
+    nn = copy.deepcopy(node)
+    hit = False
+    for k in nn.keywords:
+        if k.arg != 'svg': continue
+        for c in ast.walk(k.value):
+            if not isinstance(c, ast.Call): continue
+            keep = []
+            for kw in c.keywords:
+                if kw.arg in MODEL_BOX_KW and isinstance(kw.value, ast.Constant) and kw.value.value is True:
+                    kw.value = ast.Constant(False); hit = True
+                elif kw.arg == 'ans' and isinstance(kw.value, ast.Constant) and kw.value.value == 'blank':
+                    hit = True; continue
+                keep.append(kw)
+            c.keywords = keep
+    return (nn, True) if hit else (node, False)
+
+
 def _checked(P, orig, node, mapping):
     """(item dict, None) or (None, why) for one changed node."""
+    node2, mb = model_boxes(node, orig)
     try:
-        d = evaluate(P, node)
-    except Exception as e:
-        return None, f'picture helper failed: {type(e).__name__}: {e}'
+        d = evaluate(P, node2)
+        if mb:
+            d0 = evaluate(P, node)          # the picture with its own boxes: turning them off must not print an answer
+            new = set(svg_numbers(d)) - set(svg_numbers(d0))
+            ans_nums = set(re.findall(r'\d[\d,.]*', re.sub(r'<[^>]+>', ' ', str(d.get('a') or ''))))
+            if new & ans_nums: d = d0
+            else: d = dict(d, model_boxes=True)
+    except Exception:
+        mb = False
+        try:
+            d = evaluate(P, node)
+        except Exception as e:
+            return None, f'picture helper failed: {type(e).__name__}: {e}'
     if not isinstance(d, dict): return None, 'not a problem dict'
+    v0, v1 = value_tokens(filled_text(orig)), value_tokens(filled_text(d))
+    if len(v0) == len(v1):
+        for i in range(len(v0)):
+            for j in range(i + 1, len(v0)):
+                if (v0[i] == v0[j]) != (v1[i] == v1[j]) or (v0[i] < v0[j]) != (v1[i] < v1[j]) and mapping == {}:
+                    return None, 'two numbers that were equal (or not) changed: a fraction, mixed number or decimal no longer matches'
+                if (v0[i] == v0[j]) != (v1[i] == v1[j]):
+                    return None, 'two numbers that were equal (or not) changed'
     e0 = equations(filled_text(orig)); e1 = equations(filled_text(d))
     if [t for _x, t in e0] != [t for _x, t in e1]:
         return None, f'a number sentence changed truth: {e0} -> {e1}'
@@ -843,6 +925,8 @@ def _checked(P, orig, node, mapping):
             if k != v and so.count(t0) and sn.count(t0) >= so.count(t0) and t1 not in sn and t1 not in so:
                 return None, f'the picture still shows {t0} (it is drawn once, not from the numbers)'
         a0 = str(orig.get('a', ''))
+        if re.search(r'\b[A-Za-z]+, [A-Za-z]+, [A-Za-z]+\b', re.sub(r'<[^>]+>', '', a0)):
+            return None, 'the answer is a list of words (a pattern or a sort): its length depends on the picture'
         if a0 == str(d.get('a', '')) and not re.fullmatch(r'[\s<>=·,;.]*', re.sub(r'<[^>]+>', '', a0)):
             return None, 'the answer does not change with the numbers (it depends on the picture)'
     return d, None
