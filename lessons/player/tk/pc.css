@@ -32,3 +32,25 @@ html[data-tk-theme="dark"] .wy {
 .wyt .gb-draft { fill: none; stroke: var(--accent); stroke-width: 9; stroke-dasharray: 16 10; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
 .wyt .gb-first { fill: none; stroke: var(--accent); stroke-width: 4; pointer-events: none; }
 .wyt .gb-pre { stroke: var(--accent); stroke-width: 8; stroke-linecap: round; stroke-dasharray: 12 8; pointer-events: none; }
+/* paperfold */
+.wyt .pf-paper { fill: var(--pc-paper); stroke: var(--pc-paper-edge); stroke-width: 3; filter: drop-shadow(0 3px 3px rgba(0, 0, 0, .18)); }
+.wyt .pf-paper.under { filter: none; }
+.wyt .pf-part { fill: transparent; }
+.wyt .pf-sh { fill-opacity: .85; pointer-events: none; }
+.wyt .pf-sh.b { fill-opacity: .6; mix-blend-mode: multiply; }
+.wyt .pf-selr { fill: none; stroke: var(--accent); stroke-width: 6; pointer-events: none; }
+.wyt .pf-crease { stroke: var(--pc-crease); stroke-width: 3; stroke-dasharray: 10 8; pointer-events: none; }
+.wyt .pf-nl, .wyt .pf-tick { stroke: var(--nl-line); stroke-width: 4; stroke-linecap: round; pointer-events: none; }
+.wyt .pf-guide { stroke: var(--pc-crease); stroke-width: 2; stroke-dasharray: 4 8; pointer-events: none; }
+.wyt .pf-gc { fill: var(--accent); pointer-events: none; }
+.wyt .pf-ga { fill: none; stroke: var(--accent-ink); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
+.wyt .pf-grip.sel .pf-gc { stroke: var(--ink); stroke-width: 4; }
+.wyt .pf-fold.sel .pf-paper:not(.under) { stroke: var(--accent); stroke-width: 6; }
+.wyt .pf-flap { transform-box: view-box; animation: pfh .6s ease-in-out forwards; pointer-events: none; }
+.wyt .pf-flap.v { animation-name: pfv; }
+.wyt .pf-fade { animation: pff .5s ease-out; }
+@keyframes pfh { from { transform: scaleX(1); } to { transform: scaleX(-1); } }
+@keyframes pfv { from { transform: scaleY(1); } to { transform: scaleY(-1); } }
+@keyframes pff { from { opacity: .3; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .wyt .pf-flap, .wyt .pf-fade { animation: none; } }
+.wyt .pf-garr .w2-al { stroke: var(--accent-ink); } .wyt .pf-garr .w2-ah { fill: var(--accent-ink); }
