@@ -32,7 +32,7 @@ GUIDES = [
                                'Priority pacing: about 3 new steps a week, the priority standards.',
                                'Essential pacing: 2 new steps a week, the steps every student must have.']),
         ('What they share', ['All three are the Grade level stream. They teach grade level steps.',
-                             'Essential pacing is not reteaching: its steps are new to the students.',
+                             'Essential pacing steps are new to the students: they have not been taught before.',
                              'The days a pacing does not use for new steps become support blocks: extend a step, an instructional assistant pre-teach, or review.']),
         ('Moving between them', ['Move a class up towards Standard when they are secure.',
                                  'Move down to Priority or Essential when they are struggling, in any week.',
@@ -41,7 +41,7 @@ GUIDES = [
     ('lessons', 'How lessons work', 'One lesson, 45 minutes, for the whole class or for groups.', [
         ('The parts', ['Warm-up, then the model (I do), together (we do), on your own (you do), and an exit ticket.',
                        'Each slide has teacher notes. The Lesson menu has the whole guide, the sheet and the tools.']),
-        ('Groups are one option', ['Whole class is fine. Three groups is one way to run a lesson, not a requirement.',
+        ('Groups are one option', ['Whole class is fine: three groups is one option, not a requirement.',
                                    'Use the group planner on the unit page: 1 to 4 groups, each with a level, a stream and who teaches it.',
                                    'A group is described only by level, stream and teacher, for example "Intervention group A: G2, Instructional assistant".']),
         ('Group view', ['Every lesson has a Group view: one page for the adult leading one group.',

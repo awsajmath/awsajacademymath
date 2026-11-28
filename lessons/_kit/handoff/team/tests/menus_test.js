@@ -12,7 +12,12 @@
 //    and the Feedback inbox only inside "My settings"; ONE link to lessons/feedback.html on the site and only there;
 //    catch-up chips >= 44 px; "Open lesson" buttons
 //  - every page: no console errors, nothing past the right edge of the screen, no sideways scroll
-// Screenshots -> lessons/_kit/handoff/team/qa/menus_a/ (site, plus the A+ player's Settings sheet and Lesson menu).
+//  - Streams Phase 5: the unit view's "Intervention stream for this unit" panel and intervention_units.json; the group
+//    planner (1 to 4 groups, only level / stream / taught by, no text field, the copy lines); the Group view (Lesson menu,
+//    lesson list, one printed page, every lesson has one); the PD page (a guide per topic, one-page lesson flow); Essential
+//    pacing labels on the pacing guide (no "Intervention", no "TA")
+// Screenshots -> lessons/_kit/handoff/team/qa/menus_a/ (site, plus the A+ player's Settings sheet and Lesson menu) and
+// lessons/_kit/handoff/team/qa/streams_p5/ (Phase 5).
 'use strict';
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -227,6 +232,107 @@ async function site(b, W, H) {
 }
 const innerHeightOf = H => H;
 
+// ---- Streams Phase 5: unit panel, group planner, Group view, PD page, Essential pacing labels
+const SHOTS5 = argv.includes('--no-shots') ? null : path.resolve(__dirname, '../qa/streams_p5');
+if (SHOTS5) fs.mkdirSync(SHOTS5, { recursive: true });
+async function shot5(p, name, sel) { if (!SHOTS5) return; await p.waitForTimeout(200); const o = { path: path.join(SHOTS5, name + '.jpg'), type: 'jpeg', quality: 70 }; if (sel) await p.locator(sel).first().screenshot(o); else await p.screenshot(o); }
+async function streams(b, W, H) {
+  const L = `p5 ${W}x${H}`;
+  let { ctx, p } = await open(b, W, H);
+  await home(p);
+  await p.click('#maTop [data-grade=G5]'); await p.waitForSelector('#maUnits'); await p.waitForTimeout(300);
+  // the unit panel
+  await p.waitForSelector('#maIvPanel [data-iv-unit]', { timeout: 10000 });
+  const iu = JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons/intervention/intervention_units.json'), 'utf8'));
+  const pv = await p.evaluate(() => { const e = document.querySelector('#maIvPanel'); return { h: (e.querySelector('h3') || {}).textContent, units: e.dataset.units.split(' '),
+    strand: !!e.querySelector('[data-strand-link]'), tests: [...e.querySelector('[data-iv-unit]').querySelectorAll('[data-test]')].map(x => x.dataset.test + ':' + x.textContent),
+    rungs: [...e.querySelectorAll('[data-iv-unit] [data-iv-rung]')].map(x => x.dataset.ivRung) }; });
+  ok(/Intervention stream for this unit/.test(pv.h) && pv.units.length >= 1 && pv.units.every(u => iu.units[u] && iu.units[u].grade === 'G5'), `${L}: unit panel for G5 Sheet units ${pv.units.join(',')}`);
+  ok(pv.strand && pv.tests.filter(t => /^Paper/.test(t)).length === 2 && pv.tests.filter(t => /^Key/.test(t)).length === 2 && pv.tests.filter(t => /^Form:.*from the school Drive/.test(t)).length === 2, `${L}: strand link, pre/post paper + key, Form from the school Drive ${JSON.stringify(pv.tests)}`);
+  ok(pv.rungs.length > 0 && pv.rungs.every(g => ['PK', 'K', 'G1', 'G2', 'G3', 'G4'].includes(g)), `${L}: only lower grade rungs (${pv.rungs.length})`);
+  // intervention units: same length, core first, 2 days a step
+  const badU = [];
+  Object.entries(iu.units).forEach(([id, u]) => u.rungs.forEach(r => {
+    if (r.days > u.days) badU.push(id + ' ' + r.grade + ' longer than the unit');
+    if (r.steps.some(st => st.days !== 2)) badU.push(id + ' ' + r.grade + ' not 2 days a step');
+    r.steps.forEach((st, i) => { if (i && st.kind === 'core' && r.steps[i - 1].kind === 'optional') badU.push(id + ' ' + r.grade + ' core after optional'); });
+    if (r.steps.some(x => x.kind === 'optional') && r.next_unit.some(x => x.kind === 'core')) badU.push(id + ' ' + r.grade + ' optional taught before core');
+  }));
+  ok(Object.keys(iu.units).length >= 90 && !badU.length, `${L}: intervention_units.json: same length, core first, 2 days a step (${badU.slice(0, 3).join('; ')})`);
+  await p.click('#maIvPanel [data-iv-rung] summary'); await shot5(p, `unit-panel-${W}`, '#maIvPanel');
+  await inv(p, `${L} unit panel`);
+  // the group planner: levels, stream and taught by only; 1 to 4 groups; no name field
+  await p.click('#maPlanner summary'); await p.waitForTimeout(150);
+  const plan = async n => { await p.click(`[data-ngroups="${n}"]`); await p.waitForTimeout(80); return p.evaluate(() => ({ lines: document.querySelector('#maPlanLines').textContent.split('\n'), flow: document.querySelector('#maPlanFlow').textContent,
+    inputs: document.querySelectorAll('#maPlanner input, #maPlanner textarea, #maPlanner [contenteditable]').length, sel: [...document.querySelectorAll('#maPlanner select')].map(x => x.dataset.f) })); };
+  for (const n of [1, 2, 3, 4]) {
+    const r = await plan(n);
+    ok(r.lines.length === n && r.inputs === 0 && r.sel.length === 3 * n && r.sel.every(f => ['stream', 'level', 'by'].includes(f)), `${L}: planner ${n} group(s): ${n} lines, only stream/level/taught-by selects, no text field (${r.inputs})`);
+    ok(new RegExp(n === 1 ? '36 min whole class' : `${n} rotations`).test(r.flow), `${L}: planner ${n}: flow "${r.flow}"`);
+  }
+  await plan(3);
+  await p.selectOption('[data-group="1"] [data-f=level]', 'G2'); await p.selectOption('[data-group="2"] [data-f=by]', 'ia');
+  const lines = await p.evaluate(() => document.querySelector('#maPlanLines').textContent);
+  ok(/^Grade level stream: G5, Teacher\nIntervention group A: G2, Instructional assistant\nIntervention group B: G5, Instructional assistant$/.test(lines), `${L}: planner lines ${JSON.stringify(lines)}`);
+  ok(await p.evaluate(() => /three groups is one option/i.test(document.querySelector('#maPlanner').textContent)), `${L}: planner says three groups is one option`);
+  await shot5(p, `planner-${W}`, '#maPlanner');
+  await plan(1);
+  // Group view: the lesson list's Group button, and every built lesson has one
+  const gv = await p.evaluate(() => [...document.querySelectorAll('#maLessonList a[data-group-view]')].map(a => a.getAttribute('href')));
+  ok(gv.length > 3 && gv.every(h => fs.existsSync(path.join(ROOT, h))), `${L}: lesson list Group buttons (${gv.length})`);
+  await inv(p, `${L} planner`);
+  // Essential pacing labels on the pacing guide
+  await p.evaluate(() => { localStorage.setItem('awsaj_route', JSON.stringify({ g: 'G5' })); localStorage.setItem('awsaj_grade_sub_G5', JSON.stringify('weekly')); });
+  await p.reload(); await p.waitForTimeout(2000);
+  const pg = await p.evaluate(() => document.body.innerText);
+  ok(/ESSENTIAL/.test(pg) && /ESSENTIAL \d+ · PICK ONE/.test(pg) && !/intervention/i.test(pg) && !/\bTA\b/.test(pg), `${L}: pacing guide: Essential labels, no "Intervention", no "TA"`);
+  await shot5(p, `pacing-essential-${W}`);
+  await p.evaluate(() => { localStorage.setItem('awsaj_grade_sub_G5', JSON.stringify('overview')); localStorage.removeItem('awsaj_route'); });
+  await ctx.close();
+  // the Group view page, from the player's Lesson menu
+  ({ ctx, p } = await open(b, W, H));
+  await ctx.addInitScript(() => { try { localStorage.setItem('awsajPlayer:layout', 'aplus'); } catch (e) { } });
+  await p.goto(BASE + 'lessons/g5-multiply-fractions-by-fractions/index.html#slide=3');
+  await p.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready, null, { timeout: 15000 }); await p.waitForTimeout(600);
+  await p.click('#apLesson'); await p.waitForTimeout(200);
+  ok(await p.evaluate(() => !!document.querySelector('#apLessonMenu [data-cmd=group]')), `${L}: Lesson menu has "Group view"`);
+  const [gp] = await Promise.all([ctx.waitForEvent('page'), p.click('#apLessonMenu [data-cmd=group]')]);
+  await gp.waitForLoadState(); await gp.waitForTimeout(300);
+  const g = await gp.evaluate(() => ({ url: location.pathname, h2: [...document.querySelectorAll('h2')].map(x => x.textContent), lv: (document.querySelector('.lv') || {}).textContent, t: document.body.innerText }));
+  ok(/g5-multiply-fractions-by-fractions\/group\.html$/.test(g.url) && g.lv === 'Level G5' && ['Short script', 'The model', 'Key questions (do together)', 'Exit ticket'].every(x => g.h2.includes(x)) && /instructional assistant/.test(g.t) && /12-minute rotation/.test(g.t),
+    `${L}: Group view: level, script, model, key questions, exit ticket ${JSON.stringify(g.h2)}`);
+  ok(!/—/.test(g.t), `${L}: Group view has no em dash`);
+  if (W === 1920) await shot5(gp, 'group-view-promethean-1920');
+  await gp.emulateMedia({ media: 'print' });
+  const pdf = await gp.pdf({ format: 'A4', preferCSSPageSize: true }); const pages = (pdf.toString('latin1').match(/\/Type\s*\/Page[^s]/g) || []).length;
+  ok(pages === 1, `${L}: Group view prints on one page (${pages})`);
+  if (W === 1366) { await gp.setViewportSize({ width: 794, height: 1123 }); await shot5(gp, 'group-view-print'); }
+  const nGroup = fs.readdirSync(path.join(ROOT, 'lessons')).filter(d => fs.existsSync(path.join(ROOT, 'lessons', d, 'index.html')) && /^(pk|k|g\d)-/.test(d));
+  const missing = nGroup.filter(d => !fs.existsSync(path.join(ROOT, 'lessons', d, 'group.html')));
+  ok(nGroup.length > 500 && !missing.length, `${L}: every lesson has a group.html (${nGroup.length}, missing ${missing.slice(0, 3).join(', ')})`);
+  await ctx.close();
+  // the PD page
+  ({ ctx, p } = await open(b, W, H));
+  await home(p);
+  await p.click('[data-nav=school]'); await p.waitForTimeout(150);
+  ok(await p.evaluate(() => (document.querySelector('[role=menu] a[data-act=pd]') || {}).getAttribute && document.querySelector('[role=menu] a[data-act=pd]').getAttribute('href') === 'lessons/pd/'), `${L}: Whole school menu links the PD guides`);
+  await p.goto(BASE + 'lessons/pd/'); await p.waitForSelector('.tiles');
+  const pd = await p.evaluate(() => [...document.querySelectorAll('.tile')].map(a => a.dataset.guide + '|' + a.getAttribute('href')));
+  const want = ['streams', 'pacings', 'lessons', 'assessments', 'record', 'promethean', 'lesson-flow'];
+  ok(want.every(w => pd.some(x => x.startsWith(w + '|'))) && pd.every(x => fs.existsSync(path.join(ROOT, 'lessons/pd', x.split('|')[1]))), `${L}: PD page links a guide per topic and the lesson flow ${JSON.stringify(pd)}`);
+  await shot5(p, `pd-${W}`);
+  for (const w of want) {
+    await p.goto(BASE + `lessons/pd/${w}.html`); await p.waitForTimeout(100);
+    const t = await p.evaluate(() => document.body.innerText);
+    ok(!/—/.test(t) && !/\bTA\b|teaching assistant|curriculum coordinator|reteach/i.test(t) && (w === 'lesson-flow' || /instructional assistants/.test(t)), `${L}: PD ${w}: wording`);
+  }
+  ok(/three groups is one option/i.test(fs.readFileSync(path.join(ROOT, 'lessons/pd/lessons.html'), 'utf8')) && /Essential pacing/.test(fs.readFileSync(path.join(ROOT, 'lessons/pd/pacings.html'), 'utf8')), `${L}: PD: "three groups is one option", "Essential pacing"`);
+  ok(/Docs will replace|Google Docs/.test(fs.readFileSync(path.join(ROOT, 'lessons/pd/index.html'), 'utf8')), `${L}: PD source notes the Docs will replace the text`);
+  await p.goto(BASE + 'lessons/pd/lesson-flow.html'); await p.emulateMedia({ media: 'print' });
+  const fp = (await p.pdf({ format: 'A4', preferCSSPageSize: true })).toString('latin1').match(/\/Type\s*\/Page[^s]/g).length;
+  ok(fp === 1, `${L}: lesson flow prints on one page (${fp})`);
+  await ctx.close();
+}
 // the A+ player: the Settings sheet and the Lesson menu (light + dark), for the screenshots Tim sees
 async function player(b, W, H, theme) {
   if (!SHOTS) return;
@@ -249,6 +355,7 @@ async function player(b, W, H, theme) {
   for (const [W, H] of [[1366, 768], [1920, 1080]]) {
     console.log(`site ${W}x${H}`);
     try { await site(b, W, H); } catch (e) { ok(false, `${W}x${H}: crashed: ${e.message.split('\n').slice(0, 3).join(' ')}`); }
+    try { await streams(b, W, H); } catch (e) { ok(false, `p5 ${W}x${H}: crashed: ${e.message.split('\n').slice(0, 3).join(' ')}`); }
     for (const t of ['light', 'dark']) try { await player(b, W, H, t); } catch (e) { ok(false, `player ${W} ${t}: crashed: ${e.message.split('\n')[0]}`); }
   }
   await b.close();
