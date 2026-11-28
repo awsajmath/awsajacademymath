@@ -261,3 +261,82 @@ _add_support(L, {
 })
 # the sheet places the full-width check first: keep the letters in order (A = count in 10s)
 L["prereq"].insert(0, L["prereq"].pop(2))
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# Tens bundles first, then base-ten blocks, then the place value chart.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 6, "count2": 4}, {"k": "partwhole", "whole": "?", "parts": [6, 4], "answer": 10}, {"k": "rekenrek", "beads": 20, "show": 10}],
+        [{"k": "numberline", "from": 0, "to": 10, "step": 2, "labels": "all"}, {"k": "counters", "n": 8, "rows": 2}, {"k": "hundred", "multiples": 2, "window": [1, 20]}],
+        [{"k": "tenframe", "count": 10, "count2": 5}, {"k": "bundles", "tens": 1, "ones": 5}, {"k": "numberline", "from": 8, "to": 16, "step": 1, "jumps": [[15, 10, "−5"]]}],
+        [{"k": "numberline", "from": 0, "to": 25, "step": 5, "labels": "all"}, {"k": "hundred", "multiples": 5, "window": [1, 30]}],
+    ],
+    "prereq": [
+        [{"k": "bundles", "tens": 7, "ones": 0}, {"k": "base10", "a": 70, "op": "show"}, {"k": "pvchart", "digits": 70}],
+        [{"k": "bundles", "tens": 1, "ones": 0}, {"k": "base10", "a": 10, "op": "show"}, {"k": "pvchart", "digits": 10}],
+        [{"k": "bundles", "tens": 1, "ones": 4}, {"k": "base10", "a": 14, "op": "show"}, {"k": "pvchart", "cols": ["T", "O"], "digits": "14"}],
+    ],
+    "ido": [
+        [{"k": "bundles", "tens": 2, "ones": 3}, {"k": "base10", "a": 23, "op": "show"}, {"k": "pvchart", "cols": ["T", "O"], "digits": "23"}],
+        [{"k": "bundles", "tens": 4, "ones": 2}, {"k": "base10", "a": 42, "op": "show"}, {"k": "pvchart", "cols": ["T", "O"], "digits": "42"}],
+    ],
+    "wedo": [
+        [{"k": "bundles", "tens": 3, "ones": 2}, {"k": "base10", "a": 32, "op": "show"}, {"k": "pvchart", "cols": ["T", "O"], "digits": "32"}],
+        [{"k": "bundles", "tens": 4, "ones": 1}, {"k": "base10", "a": 41, "op": "show"}, {"k": "pvchart", "digits": 41}],
+        [{"k": "bundles", "tens": 4, "ones": 3}, {"k": "base10", "a": 43, "op": "show"}, {"k": "pvchart", "cols": ["T", "O"], "digits": "43"}],
+        [{"k": "bundles", "tens": 4, "ones": 3}, {"k": "base10", "a": 43, "op": "show"}, {"k": "pvchart", "cols": ["T", "O"], "digits": "43"}],
+    ],
+    "youdo": [
+        [{"k": "bundles", "tens": 5, "ones": 6}, {"k": "base10", "a": 56, "op": "show"}, {"k": "pvchart", "cols": ["T", "O"], "digits": "56"}],
+        [{"k": "bundles", "tens": 3, "ones": 7}, {"k": "base10", "a": 37, "op": "show"}, {"k": "pvchart", "cols": ["T", "O"], "digits": "37"}],
+        [{"k": "bundles", "tens": 6, "ones": 4}, {"k": "base10", "a": 64, "op": "show"}, {"k": "pvchart", "cols": ["T", "O"], "digits": "64"}],
+        [{"k": "bundles", "tens": 5, "ones": 0}, {"k": "base10", "a": 50, "op": "show"}, {"k": "pvchart", "cols": ["T", "O"], "digits": "50"}],
+        [{"k": "bundles", "tens": 4, "ones": 7}, {"k": "base10", "a": 47, "op": "show"}, {"k": "pvchart", "digits": 47}],
+        [{"k": "bundles", "tens": 8, "ones": 5}, {"k": "base10", "a": 85, "op": "show"}, {"k": "pvchart", "cols": ["T", "O"], "digits": "85"}],
+        [{"k": "bundles", "tens": 10, "ones": 0}, {"k": "base10", "a": 100, "op": "show"}, {"k": "pvchart", "digits": 100}],
+        [{"k": "bundles", "tens": 2, "ones": 0}, {"k": "base10", "a": 20, "op": "show"}, {"k": "pvchart", "cols": ["T", "O"], "digits": "20"}],
+    ],
+    "exit": [
+        [{"k": "bundles", "tens": 5, "ones": 2}, {"k": "base10", "a": 52, "op": "show"}, {"k": "pvchart", "cols": ["T", "O"], "digits": "52"}],
+        [{"k": "bundles", "tens": 6, "ones": 7}, {"k": "base10", "a": 67, "op": "show"}, {"k": "pvchart", "cols": ["T", "O"], "digits": "67"}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 6, "count2": 4}, {"k": "partwhole", "whole": "?", "parts": [6, 4], "answer": 10}),
+        ({"k": "cube", "towers": [4, 4]}, {"k": "numberline", "from": 0, "to": 10, "step": 2, "labels": "all"}),
+        ([{"k": "base10", "a": 15, "op": "show"}, {"k": "bundles", "tens": 1, "ones": 5}], {"k": "numberline", "from": 8, "to": 16, "step": 1, "jumps": [[15, 10, "−5"]]}),
+        ({"k": "numberline", "from": 0, "to": 25, "step": 5, "labels": "all"}, {"k": "hundred", "multiples": 5, "window": [1, 30]}),
+    ],
+    "prereq": [
+        ([{"k": "base10", "a": 70, "op": "show"}, {"k": "pvchart", "digits": 70}], {"k": "bundles", "tens": 7, "ones": 0}),
+        ([{"k": "base10", "a": 10, "op": "show"}, {"k": "pvchart", "digits": 10}], {"k": "bundles", "tens": 0, "ones": 10}),
+        ([{"k": "base10", "a": 14, "op": "show"}, {"k": "pvchart", "digits": 14}], {"k": "bundles", "tens": 1, "ones": 4}),
+    ],
+    "ido": [
+        ([{"k": "base10", "a": 23, "op": "show"}, {"k": "pvchart", "digits": 23}], {"k": "bundles", "tens": 2, "ones": 3}),
+        ([{"k": "base10", "a": 42, "op": "show"}, {"k": "pvchart", "digits": 42}], {"k": "bundles", "tens": 4, "ones": 2}),
+    ],
+    "wedo": [
+        ([{"k": "base10", "a": 32, "op": "show"}, {"k": "pvchart", "digits": 32}], {"k": "bundles", "tens": 3, "ones": 2}),
+        ([{"k": "base10", "a": 41, "op": "show"}, {"k": "pvchart", "digits": 41}], {"k": "bundles", "tens": 4, "ones": 1}),
+        ([{"k": "base10", "a": 43, "op": "show"}, {"k": "pvchart", "digits": 43}], {"k": "bundles", "tens": 4, "ones": 3}),
+        ([{"k": "base10", "a": 43, "op": "show"}, {"k": "pvchart", "digits": 43}], {"k": "bundles", "tens": 4, "ones": 3}),
+    ],
+    "youdo": [
+        ([{"k": "base10", "a": 56, "op": "show"}, {"k": "pvchart", "digits": 56}], {"k": "bundles", "tens": 5, "ones": 6}),
+        ([{"k": "base10", "a": 37, "op": "show"}, {"k": "pvchart", "digits": 37}], {"k": "bundles", "tens": 3, "ones": 7}),
+        ([{"k": "base10", "a": 64, "op": "show"}, {"k": "pvchart", "digits": 64}], {"k": "bundles", "tens": 6, "ones": 4}),
+        ([{"k": "base10", "a": 50, "op": "show"}, {"k": "pvchart", "digits": 50}], {"k": "bundles", "tens": 5, "ones": 0}),
+        ([{"k": "base10", "a": 47, "op": "show"}, {"k": "pvchart", "digits": 47}], {"k": "bundles", "tens": 4, "ones": 7}),
+        ([{"k": "base10", "a": 85, "op": "show"}, {"k": "pvchart", "digits": 85}], {"k": "bundles", "tens": 8, "ones": 5}),
+        ([{"k": "base10", "a": 100, "op": "show"}, {"k": "pvchart", "digits": 100}], {"k": "bundles", "tens": 10, "ones": 0}),
+        ({"k": "pvchart", "cols": ["T", "O"], "digits": "20"}, {"k": "bundles", "tens": 2, "ones": 0}),
+    ],
+    "exit": [
+        ([{"k": "base10", "a": 52, "op": "show"}, {"k": "pvchart", "digits": 52}], {"k": "bundles", "tens": 5, "ones": 2}),
+        ([{"k": "base10", "a": 67, "op": "show"}, {"k": "pvchart", "digits": 67}], {"k": "bundles", "tens": 6, "ones": 7}),
+    ],
+})
