@@ -1,0 +1,86 @@
+/* Tool kit, planned tools batch C styles: geoboard, paperfold, partition, matchline (loaded by tk/pc.js). Every UI colour is a
+   kit token (light / dark from tk.css); the materials keep their own colours (bands, shading, pictures). */
+.wy {
+  --pc-board: #f4efe3; --pc-board-edge: #c9b994; --pc-peg: #6b5a3a; --pc-paper: #fffdf7; --pc-paper-edge: #b9ad94; --pc-crease: #8a7a5a;
+  --pc-shadeA: #f6c17a; --pc-shadeB: #9ecbe8; --pc-shape: #ffffff; --pc-shape-edge: #1f2a37; --pc-cut: #1f2a37; --pc-glow: #ffcf4a; --pc-link: #2f6fbd;
+}
+html[data-tk-theme="dark"] .wy {
+  --pc-board: #1f1b14; --pc-board-edge: #6b5c3c; --pc-peg: #d8c49a; --pc-paper: #f3efe4; --pc-paper-edge: #8f8570; --pc-crease: #7a6a4a;
+  --pc-shape: #10161e; --pc-shape-edge: #c8d6e6; --pc-cut: #e9eef4; --pc-glow: #ffcf4a; --pc-link: #7fb0f0;
+}
+.wyt .pc-warn { color: var(--bad); }
+.wyt .pc-t { fill: var(--ink); font-weight: 700; pointer-events: none; }
+.wyt .pc-tm { fill: var(--muted); font-weight: 700; pointer-events: none; }
+/* geoboard */
+.wyt .gb-board { fill: var(--pc-board); stroke: var(--pc-board-edge); stroke-width: 4; }
+.wyt .gb-board.model { opacity: .85; }
+.wyt .gb-board.hi { stroke: var(--accent); stroke-width: 6; }
+.wyt .gb-peg { fill: var(--pc-peg); stroke: var(--pc-board); stroke-width: 3; pointer-events: none; }
+.wyt .gb-peg.corner { fill: var(--pc-board); stroke-width: 6; }
+.wyt .gb-peg.last { fill: var(--accent); stroke: var(--accent); }
+.wyt .gb-phit { fill: transparent; }
+.wyt .gb-phit.sel, .wyt .gb-phit.tgt { fill: var(--accent); fill-opacity: .25; stroke: var(--accent); stroke-width: 3; }
+.wyt .gb-band { fill-opacity: .16; stroke-width: 10; stroke-linejoin: round; stroke-linecap: round; pointer-events: none; }
+.wyt .gb-band.cur { stroke-width: 12; fill-opacity: .22; }
+.wyt .gb-band.sel { stroke-width: 15; }
+.wyt .gb-hit { fill: transparent; stroke: transparent; stroke-width: 36; stroke-linejoin: round; }
+.wyt .gb-cells rect { fill: none; stroke-width: 2; stroke-dasharray: 6 6; pointer-events: none; }
+.wyt .gb-lab circle { fill: var(--win); stroke-width: 3; }
+.wyt .gb-lab text { fill: var(--ink); font-weight: 700; }
+.wyt .gb-lab { pointer-events: none; }
+.wyt .gb-ra { fill: none; stroke: var(--ink); stroke-width: 3; pointer-events: none; }
+.wyt .gb-draft { fill: none; stroke: var(--accent); stroke-width: 9; stroke-dasharray: 16 10; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
+.wyt .gb-first { fill: none; stroke: var(--accent); stroke-width: 4; pointer-events: none; }
+.wyt .gb-pre { stroke: var(--accent); stroke-width: 8; stroke-linecap: round; stroke-dasharray: 12 8; pointer-events: none; }
+/* paperfold */
+.wyt .pf-paper { fill: var(--pc-paper); stroke: var(--pc-paper-edge); stroke-width: 3; filter: drop-shadow(0 3px 3px rgba(0, 0, 0, .18)); }
+.wyt .pf-paper.under { filter: none; }
+.wyt .pf-part { fill: transparent; }
+.wyt .pf-sh { fill-opacity: .85; pointer-events: none; }
+.wyt .pf-sh.b { fill-opacity: .6; mix-blend-mode: multiply; }
+.wyt .pf-selr { fill: none; stroke: var(--accent); stroke-width: 6; pointer-events: none; }
+.wyt .pf-crease { stroke: var(--pc-crease); stroke-width: 3; stroke-dasharray: 10 8; pointer-events: none; }
+.wyt .pf-nl, .wyt .pf-tick { stroke: var(--nl-line); stroke-width: 4; stroke-linecap: round; pointer-events: none; }
+.wyt .pf-guide { stroke: var(--pc-crease); stroke-width: 2; stroke-dasharray: 4 8; pointer-events: none; }
+.wyt .pf-gc { fill: var(--accent); pointer-events: none; }
+.wyt .pf-ga { fill: none; stroke: var(--accent-ink); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
+.wyt .pf-grip.sel .pf-gc { stroke: var(--ink); stroke-width: 4; }
+.wyt .pf-fold.sel .pf-paper:not(.under) { stroke: var(--accent); stroke-width: 6; }
+.wyt .pf-flap { transform-box: view-box; animation: pfh .6s ease-in-out forwards; pointer-events: none; }
+.wyt .pf-flap.v { animation-name: pfv; }
+.wyt .pf-fade { animation: pff .5s ease-out; }
+@keyframes pfh { from { transform: scaleX(1); } to { transform: scaleX(-1); } }
+@keyframes pfv { from { transform: scaleY(1); } to { transform: scaleY(-1); } }
+@keyframes pff { from { opacity: .3; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .wyt .pf-flap, .wyt .pf-fade { animation: none; } }
+.wyt .pf-garr .w2-al { stroke: var(--accent-ink); } .wyt .pf-garr .w2-ah { fill: var(--accent-ink); }
+/* partition */
+.wyt .pt-shape { fill: var(--pc-shape); stroke: none; }
+.wyt .pt-part { fill: transparent; stroke: none; }
+.wyt .pt-part.on { fill: #f6c17a; fill-opacity: .9; }
+.wyt .pt-part.sel { stroke: var(--accent); stroke-width: 6; stroke-linejoin: round; }
+.wyt .pt-edge { fill: none; stroke: var(--pc-shape-edge); stroke-width: 5; stroke-linejoin: round; pointer-events: none; }
+.wyt .pt-cut { stroke: var(--pc-cut); stroke-width: 5; stroke-linecap: round; pointer-events: none; }
+.wyt .pt-hit { stroke: transparent; stroke-width: 44; stroke-linecap: round; cursor: grab; }
+.wyt [data-cut].sel .pt-cut { stroke: var(--accent); stroke-width: 8; }
+.wyt .pt-bar { fill: var(--win2); stroke: var(--pc-shape-edge); stroke-width: 3; }
+.wyt .w2-q.on.pt-yes rect { stroke: var(--good); stroke-width: 4; } .wyt .w2-q.on.pt-yes text { fill: var(--good); }
+.wyt .w2-q.on.pt-no rect { stroke: var(--bad); stroke-width: 4; } .wyt .w2-q.on.pt-no text { fill: var(--bad); }
+/* writing on paper or on a shaded part stays dark in both themes (the paper and the shading are light) */
+.wyt .pc-onsh text { fill: #1f2a37; } .wyt .pc-onsh .w1-fbar { stroke: #1f2a37; }
+/* matchline */
+.wyt .ml-mat { fill: var(--w2-mat); stroke: var(--line); stroke-width: 2; }
+.wyt .ml-mat.hi { stroke: var(--accent); stroke-width: 5; }
+.wyt .ml-row { fill: var(--w2-tray); stroke: var(--line); stroke-width: 2; }
+.wyt .sel > .ml-row { stroke: var(--accent); stroke-width: 5; }
+.wyt .ml-link { stroke: var(--pc-link); stroke-width: 6; stroke-linecap: round; pointer-events: none; }
+.wyt .ml-link.dash { stroke-dasharray: 10 8; stroke-width: 4; }
+.wyt .ml-pre { stroke: var(--accent); stroke-width: 6; stroke-linecap: round; stroke-dasharray: 10 8; pointer-events: none; }
+.wyt .ml-glow { fill: var(--pc-glow); fill-opacity: .55; stroke: var(--pc-glow); stroke-width: 5; pointer-events: none; }
+.wyt .ml-it.sel .w2-hit, .wyt .ml-it.tgt .w2-hit { fill: var(--accent); fill-opacity: .22; stroke: var(--accent); stroke-width: 3; }
+.wyt .ml-cube { stroke: var(--w2-edge); stroke-width: 2; }
+.wyt .ml-cube.left { stroke: var(--pc-glow); stroke-width: 7; }
+.wyt .ml-step { fill: var(--w2-soft); stroke: var(--line); stroke-width: 2; }
+.wyt .ml-base { stroke: var(--ink); stroke-width: 4; stroke-linecap: round; pointer-events: none; }
+/* w3.css switches off pointer events for rects inside any [data-it]; matchline's pictures are tapped and dragged by their hit rect */
+.wyt g.ml-it[data-it] rect.w2-hit { pointer-events: auto; }

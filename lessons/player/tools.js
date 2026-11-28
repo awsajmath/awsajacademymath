@@ -1210,5 +1210,11 @@
     if (me) ['tk/w4.js', 'tk/dice.js', 'tk/position.js', 'tk/tally.js', 'tk/lineplot.js', 'tk/ruletable.js', 'tk/functionmachine.js', 'tk/factorpairs.js', 'tk/sorter.js', 'tk/barchart.js', 'tk/turns.js', 'tk/volume.js', 'tk/timer.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
     // wave 3: the measures, shapes and fractions tools (tk/w3.js: shared helpers and styles for these tools)
     if (me) ['tk/w3.js', 'tk/convert.js', 'tk/jug.js', 'tk/angle.js', 'tk/ruler.js', 'tk/scale.js', 'tk/unitmeasure.js', 'tk/numcards.js', 'tk/datatable.js', 'tk/rekenrek.js', 'tk/patternmaker.js', 'tk/mixedfrac.js', 'tk/fractionlines.js', 'tk/patternblocks.js', 'tk/gridmap.js', 'tk/shapes3d.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
+    // planned tools, batch A (tk/pa.js: shared helpers, styles and the TOOLS keys for these four tools)
+    if (me) ['tk/pa.js', 'tk/pa_doublenumberline.js', 'tk/pa_zoomline.js', 'tk/pa_areamodel.js', 'tk/pa_barbuilder.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
+    // planned tools, batch B: arrow cards, counting stick, share and group, part-whole mat (tk/pb.js: shared helpers, styles and their player keys)
+    if (me) ['tk/pb.js', 'tk/pb_arrowcards.js', 'tk/pb_countingstick.js', 'tk/pb_sharemat.js', 'tk/pb_partmat.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
+    // planned tools, batch C (tk/pc.js: shared helpers and styles for these tools; each registers its own new key)
+    if (me) ['tk/pc.js', 'tk/geoboard.js', 'tk/paperfold.js', 'tk/partition.js', 'tk/matchline.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
   }
 })();

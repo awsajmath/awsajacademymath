@@ -1407,9 +1407,9 @@
       if (!b) { b = { kind, label, parts: [] }; blocks.push(b); } return b; };
     [...el.childNodes].forEach(n => {
       if (n.nodeType === 3 && !n.textContent.trim()) return;
-      if (n.nodeType === 1 && n.matches('.gph, .gqh, .gbest')) return top.push(n);     // best tools: first, under the heading
+      if (n.nodeType === 1 && n.matches('.gph, .gqh, .gbest, .gnopencil')) return top.push(n);     // best tools: first, under the heading (✋ nopencil.js places its strip)
       if (n.nodeType === 1 && n.matches('.gtools')) return tools.push(n);
-      if (n.nodeType === 1 && n.matches('.gsupport')) return sup.push(n);       // Visual / concrete support card: last
+      if (n.nodeType === 1 && n.matches('.gsupport, .gnopencil')) return sup.push(n);       // Visual / concrete support card, No-pencil way: last (nav.js moves them to Additional supports)
       if (n.nodeType === 1 && n.tagName === 'H4') {
         const t = n.textContent.trim(), k = noteKind(t);
         const sub = k[0] === 'oth' || GMAIN.test(t) || k[2].toLowerCase() === t.toLowerCase() ? '' : (GSUB[t.toLowerCase()] || t);
@@ -1542,6 +1542,17 @@
       el = document.createElement('div'); el.className = 'gbest'; el.dataset.src = 'tools'; el.dataset.best = JSON.stringify(l); el.dataset.copy = '1';
     }
     el.classList.add('gbest-top'); bestFill(el, label); put(el);
+    npChip(el, host);
+  }
+  // the problem has a ✋ No-pencil way: a small chip on its best-tools top row opens it in Additional supports (Tim, 28 Nov)
+  function npChip(el, host) {
+    const old = el.querySelector('.gbnp'); if (old) old.remove();
+    const np = host && (host.querySelector('.gnopencil, .gsi-np') || [...host.querySelectorAll('.gbh, .gsub, h4')].some(x => /no.?pencil/i.test(x.textContent)));
+    if (!np) return;
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'gbnp'; b.dataset.si = 'np';
+    b.textContent = '✋ No-pencil'; b.title = 'Open the No-pencil way in Additional supports';
+    b.onclick = e => { e.stopPropagation(); const N = window.AwsajNav; if (N && N.openSupport) N.openSupport(host, 'np'); };
+    (el.querySelector('.gbrow') || el).appendChild(b);
   }
   Object.assign(window.AwsajPlayer, { bestFill, bestParse });
   function renderGuide() {
@@ -1956,5 +1967,7 @@
     sheet: m => { if (mode !== 'sheet') setMode('sheet'); else loadSheet();
       const done = () => { if (!m) return; sheetQ = null; focusSheet(m); const f = document.querySelector('.sfocus'); if (f) scrollToFocus(f); };
       let t = 0; const wait = () => sheetPages.length > (m ? m.p : 0) ? done() : (++t < 150 && setTimeout(wait, 100)); wait(); } };
+  // ✋ No-pencil way (nopencil.js, handoff/team/NOPENCIL.md): guide strips, the board's tap-to-answer and the answer cards
+  if (PLAYER_DIR && !window.AwsajNopencil) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'nopencil.js'; document.body.appendChild(sc); }
   if (APLUS && PLAYER_DIR && !window.AwsajAplus) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'aplus.js'; document.body.appendChild(sc); }
 })();

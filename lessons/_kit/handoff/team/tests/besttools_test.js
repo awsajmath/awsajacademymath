@@ -75,8 +75,11 @@ async function pilot0(pg, base, slug, vp) {
     await pg.evaluate(() => document.querySelectorAll('.panel').forEach(p => p.remove()));
   }
   // 3. planned chip: greyed "coming soon", popover with the purpose, feedback hook
-  const pi = await slideWith(pg, `h.includes('data-meta') && !h.includes('class="gq"')`);
-  ok(pi >= 0, `${slug}: a slide with a planned tool`);
+  // a slide whose planned tool is still planned (a key the player does not register yet: built tools leave the "coming soon" chips)
+  const pi = await slideWith(pg, `h.includes('data-meta') && !h.includes('class="gq"') && [...h.matchAll(/data-meta=[^>]*?&quot;([a-z0-9]+)&quot;: \\{&quot;name/g)].some(m => !window.AwsajPlayer.TOOLS[m[1]])`);
+  // once every planned tool a lesson names has been built, it has no "coming soon" chip left to test
+  const anyPlanned = await pg.evaluate(() => (window.LESSON.guideSlides || []).some(h => (h || '').includes('data-meta') && !(h || '').includes('class="gq"') && [...(h || '').matchAll(/data-meta=[^>]*?&quot;([a-z0-9]+)&quot;: \{&quot;name/g)].some(m => !window.AwsajPlayer.TOOLS[m[1]])));
+  ok(pi >= 0 || !anyPlanned, `${slug}: a slide with a planned tool${anyPlanned ? '' : ' (none left: all built)'}`);
   if (pi >= 0) {
     await go(pg, base, slug, pi);
     await pg.evaluate(() => { if (!document.querySelector('#guideBody > .gbest-top .gbb.planned')) document.querySelectorAll('#guideBody details.gsupport').forEach(d => d.open = true); });
@@ -100,7 +103,7 @@ async function pilot0(pg, base, slug, vp) {
   // 4. support card: a concrete and a visual tool row, buttons open tools
   await go(pg, base, slug, i1);
   if (AP) { await pg.evaluate(() => window.AwsajAplus.activate('support')); await pg.waitForTimeout(300); }
-  r = await pg.evaluate(S => { const d = document.querySelector(S); if (!d) return null; d.open = true;
+  r = await pg.evaluate(S => { const d = document.querySelector(S); if (!d) return null; d.open = true; const sp = d.closest('.gsplit'); if (sp) sp.open = true;   // classic: the card is in the folded Additional supports section
     return { roles: [...d.querySelectorAll('.gstool')].map(g => g.dataset.role + ':' + g.querySelectorAll('.gbb').length + ':' + g.querySelector('.gbh2').textContent) }; }, SUP);
   ok(r && r.roles.some(x => /^concrete:[12]:/.test(x)) && r.roles.some(x => /^visual:[12]:/.test(x)), `${slug}: support card has concrete + visual tool rows (${r && r.roles})`);
   const sb = pg.locator(SUP + ' .gstool .gbb:not(.planned)').first();

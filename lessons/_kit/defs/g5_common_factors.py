@@ -450,3 +450,6 @@ _sst(L, {
         ({"k": "counters", "n": 24, "rows": 24}, {"k": "array", "rows": 1, "cols": 24, "showTotal": True}),
     ],
 })
+
+# Off-grade audit (Tim, 28 Nov: GCF/LCM and percent are Grade 6; "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 5 CCSS: Common factors and the greatest common factor are Grade 6 (6.NS.B.4); factor pairs (4.OA.B.4) are taught in Factors and Factor pairs."

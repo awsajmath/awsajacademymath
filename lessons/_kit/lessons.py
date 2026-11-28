@@ -452,6 +452,105 @@ def set_best(L, best):
     return L
 
 
+NOPENCIL_MODES = ('point', 'tap', 'hold_up', 'build', 'sort', 'match', 'say')
+NOPENCIL_CARDS = ('number', 'fingers', 'yesno', 'samediff', 'morefewer', 'word', 'picture')
+
+
+def nopencil_check(e, where=''):
+    """Check one No-pencil way entry (handoff/team/NOPENCIL.md) and return it cleaned. mode: point | tap | hold_up | build |
+    sort | match | say; prompt: one short child-facing sentence; choices + answer (point / tap / hold_up; answer is one of the
+    choices); card (hold_up / tap: number, fingers, yesno, samediff, morefewer, picture); at (point: where the answer is on the
+    picture: left, middle, right, top, bottom or its place 1, 2, 3 ... in the row); pairs (match: [[thing, its match], ...]);
+    groups (sort: {group: [things]}); frame (say: a sentence frame with ___); correct_when: one line for the adult; tool:
+    an optional built tool setup (tools_catalog.py), pre-loaded with the problem's numbers."""
+    import re as _re, tools_catalog as _tc
+    e = dict(e)
+    m = e.get('mode')
+    assert m in NOPENCIL_MODES, f'{where}: no-pencil mode {m!r}'
+    for k in ('prompt', 'correct_when'):
+        v = str(e.get(k) or '').strip()
+        assert v, f'{where}: no-pencil {k} is empty'
+        assert '—' not in v and not _re.search(r'\bTA\b', v), f'{where}: no-pencil {k}: no em dashes, say instructional assistant'
+        e[k] = v
+    assert not _re.search(r'[.!?]\s+[A-Z]', e['prompt'].replace('...', '')), f'{where}: no-pencil prompt must be one sentence: {e["prompt"]}'
+    if m in ('point', 'tap', 'hold_up') and e.get('choices') is not None:
+        assert e.get('answer') in e['choices'] or isinstance(e.get('answer'), int) and m == 'point', f'{where}: no-pencil answer {e.get("answer")!r} not in {e["choices"]}'
+    if m in ('tap', 'hold_up'):
+        assert e.get('choices') and e.get('card') in NOPENCIL_CARDS, f'{where}: no-pencil {m} needs choices and a card'
+    if m == 'match': assert len(e.get('pairs') or []) >= 2, f'{where}: no-pencil match needs 2+ pairs'
+    if m == 'sort': assert len(e.get('groups') or {}) >= 2, f'{where}: no-pencil sort needs 2+ groups'
+    if m == 'say': assert '___' in str(e.get('frame') or ''), f'{where}: no-pencil say needs a frame with ___'
+    if e.get('tool') is not None:
+        t = _tc.validate_tools([e['tool']], f'{where} no-pencil tool', maxn=1)[0]
+        assert not _tc.is_planned(t['k']), f'{where}: no-pencil tool must be built: {t["k"]}'
+        e['tool'] = t
+    return e
+
+
+def _np_pics(e):
+    """the PK picture (defs/_pk_a.pkpic, assets/pictures) for each picture choice, match item and sort item that has one:
+    e["pics"] = {name: svg}. The board's tap cards and cards.pdf draw them; names with no picture show as words."""
+    names = []
+    if e.get('card') == 'picture': names += [str(x) for x in e.get('choices') or []]
+    for x, y in e.get('pairs') or []: names += [str(x), str(y)]
+    for items in (e.get('groups') or {}).values(): names += [str(x) for x in items]
+    try:
+        from defs._pk_a import pkpic
+    except Exception:
+        return e
+    pics = {}
+    for w in names:
+        for k in (w.split()[-1], w.split()[-1].rstrip('s'), w.replace(' ', '')):
+            try:
+                svg = pkpic(k, 50, 50, 84)
+            except Exception:
+                continue
+            if svg: pics[w] = f'<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">{svg}</svg>'; break
+    if pics: e['pics'] = pics
+    return e
+
+
+def set_nopencil(L, ways):
+    """Give every problem its No-pencil way (handoff/team/NOPENCIL.md, Tim 28 Nov: PK-2 lessons can be taught to children
+    who cannot write yet; the papers stay, but every problem can also be answered by pointing, tapping, holding up a card
+    or fingers, building, sorting, matching or saying). ways = {"warm": [4 entries], "prereq": [...], "ido": [...],
+    "wedo": [...], "youdo": [...], "exit": [...]}: one entry per problem in the def's FINAL order (see nopencil_check);
+    None leaves a problem without one. Writes <div class="gnopencil" data-np="..."> at the end of each problem's note
+    (the player draws the guide strip and the board's ✋ from it) and L["nopencil"] (render_site.py builds cards.pdf from
+    it). Call it last in the def (after set_best / set_support_tools)."""
+    import re as _re, json as _j, html as _h
+    out = {}
+    def put(g, e):
+        g0 = g or ''
+        ng = _re.sub(r'<div class="gnopencil"[^>]*></div>', '', str(g0)) + f'<div class="gnopencil" data-np="{_h.escape(_j.dumps(e))}"></div>'
+        if hasattr(g0, 'kw'):
+            n2 = type(g0)(ng); n2.kw = dict(g0.kw); return n2
+        return ng
+    for sec, lists in ways.items():
+        if sec == 'warm':
+            W = L.get('warm4') or []; wg = list(L.get('warm4_guides') or []); wg += [''] * (len(W) - len(wg))
+            assert len(lists) == len(W), (L['id'], 'warm', len(lists), len(W))
+            for i, e in enumerate(lists):
+                if e is None: continue
+                e = _np_pics(nopencil_check(e, f'{L["id"]} warm[{i}]')); e['key'] = f'warm-{i}'
+                if isinstance(W[i], dict) and W[i].get('guide'):
+                    W[i]['guide'] = put(W[i]['guide'], e)
+                    if wg[i]: wg[i] = W[i]['guide']
+                else: wg[i] = put(wg[i] or L.get('warm_guide', ''), e)
+                out.setdefault(sec, [None] * len(W))[i] = e
+            L['warm4_guides'] = wg
+            continue
+        items = L[sec]
+        assert len(lists) == len(items), (L['id'], sec, len(lists), len(items))
+        for i, (p, e) in enumerate(zip(items, lists)):
+            if e is None: continue
+            e = _np_pics(nopencil_check(e, f'{L["id"]} {sec}[{i}]')); e['key'] = f'{"pre" if sec == "prereq" else sec}-{i}'
+            p['guide'] = put(p.get('guide', ''), e)
+            out.setdefault(sec, [None] * len(items))[i] = e
+    L['nopencil'] = out
+    return L
+
+
 def support_tool_div(role, tools):
     """The support card's tool row for role "concrete" or "visual": one setup or a list of up to 2 (checked against
     tools_catalog.py). Planned tools carry their name and purpose for the player's "coming soon" chip."""

@@ -14,6 +14,7 @@ import os, re, sys, json, shutil, html as H
 B = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, B)
 import render_html as R
+import nopencil_cards
 from lessons import LESSONS, FRESH
 
 SITE = os.path.abspath(os.path.join(B, '..'))          # the repo's lessons/ folder
@@ -89,6 +90,8 @@ def render(L):
               'sheetHtml': 'sheet.html' if os.path.exists(os.path.join(out, 'sheet.html')) else None,
               'extraHtml': 'extra.html' if has_extra and os.path.exists(os.path.join(out, 'extra.html')) else None,
               'studentIntro': L.get('student_intro', ''), 'keyWords': R.key_words(L),
+              # No-pencil answer cards (handoff/team/NOPENCIL.md): the printable cards the lesson's No-pencil ways need
+              'cards': 'cards.pdf' if L.get('nopencil') and nopencil_cards.build(L, out) else None,
               'warm4': [{'slide': w['slide'], 'a': w['a'], 'strand': w.get('strand', ''), 'when': w.get('when', ''), 'calc': w['calc']}
                         for w in R.warm4(L)]}
     page = f'''<!DOCTYPE html>

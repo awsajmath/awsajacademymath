@@ -439,3 +439,6 @@ _sst(L, {
         ({"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "ends", "jumps": [[0, 4, ""], [4, 8, ""], [8, 12, ""], [12, 16, ""], [16, 20, ""], [20, 24, ""]], "marks": [12]}, {"k": "hundred", "multiples": 4, "window": [1, 30]}),
     ],
 })
+
+# Off-grade audit (Tim, 28 Nov: GCF/LCM and percent are Grade 6; "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 5 CCSS: Common multiples and the least common multiple are Grade 6 (6.NS.B.4); multiples (4.OA.B.4) are taught in Multiples."
