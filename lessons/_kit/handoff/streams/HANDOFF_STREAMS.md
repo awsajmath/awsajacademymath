@@ -775,3 +775,21 @@ Each phase is one draft pull request. Do not start a phase until the one before 
 - Every Google Form result is kept and can be printed: see lessons/_kit/handoff/STREAMS_PLAN.md section 2 (Printout.gs, Results folder, "Response row" and "Printout" columns appended to Strand Tests and Lesson Tests).
 - Lesson tests (Phase 4) come in one version per pacing (Standard, Priority, Essential), each covering only the lessons that pacing taught in the unit; CCSS next to every problem; large SPED student-sheet format.
 - Claude Duet does the Google Workspace side (deploy, Forms, acceptance tests): lessons/_kit/handoff/DUET_TASKS.md.
+
+## Tim's answers to the assumptions (28 Nov)
+- A1 Lower-grade rule: as written.
+- **A2 CHANGED: every strand test starts at PK for every student** (no "3 grades below" start; no grades counted as passed below the start). The stop rule still ends the test after a grade with 0 or 1 right. Phase 3 and Forms: sections PK upward; Strand Tests placement formulas unchanged (lowest grade given is always PK).
+- A3 Stop rule applied in the Sheet, not enforced in the Form. **Every paper test must also be entered in the Google Form** ("Teacher entered paper copy"); there are no paper-only results.
+- A4 Whole class intervention at 75%: as written.
+- **A5 CHANGED: archive dates are 1 Oct, 1 Dec, 1 Feb, 1 Apr and 1 Jul** (plus the year-end copy).
+- A6 Strand placements: as written.
+- A7 Borrowed question sources: as written.
+- A8 No percentages in K–5 items: as written.
+- **A9 Groups A to D, and the record SUGGESTS groupings from the strand scores**; the teacher can override them (new computed suggestion; the teacher's P column stays the decision).
+- A10 Support flag only in the Drive record: as written.
+- A11 Student History: teachers view only.
+- A12 Student ID typed, no list in the Form: as written.
+- A13 Name check on the first word: as written.
+- A14 Instructional assistants: view only.
+- A15 Teachers edit their whole grade tab: as written.
+- A16 School IDs are never 11 digits; an 11-digit ID is a temporary Qatar ID: as written.
