@@ -1214,5 +1214,7 @@
     if (me) ['tk/pa.js', 'tk/pa_doublenumberline.js', 'tk/pa_zoomline.js', 'tk/pa_areamodel.js', 'tk/pa_barbuilder.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
     // planned tools, batch B: arrow cards, counting stick, share and group, part-whole mat (tk/pb.js: shared helpers, styles and their player keys)
     if (me) ['tk/pb.js', 'tk/pb_arrowcards.js', 'tk/pb_countingstick.js', 'tk/pb_sharemat.js', 'tk/pb_partmat.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
+    // planned tools, batch C (tk/pc.js: shared helpers and styles for these tools; each registers its own new key)
+    if (me) ['tk/pc.js', 'tk/geoboard.js', 'tk/paperfold.js', 'tk/partition.js', 'tk/matchline.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
   }
 })();
