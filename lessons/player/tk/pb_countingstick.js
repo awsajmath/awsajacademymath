@@ -39,7 +39,7 @@
   const H = s => SY + SH + (layoutLabels(s).two ? 190 : 140) + (s.mid ? 70 : 0);
   const labY = (s, i, L) => SY + SH + 46 + (L.two && i % 2 ? 56 : 0);
   const def = {
-    key: 'countingstick', title: 'Counting stick', icon: '📏', place: 'band', kit: 'Number', headH: 0, winId: 'p-countingstick',
+    key: 'countingstick', title: 'Counting stick', icon: '📏', place: 'tab', kit: 'Number', headH: 0, winId: 'p-countingstick',
     winW: (ctx, AW) => Math.min(AW * 0.7, 1150),
     init(cfg) {
       const st = rat(cfg.step != null ? cfg.step : 1) || rat(1), fr = rat(cfg.from != null ? cfg.from : 0) || rat(0);
@@ -116,7 +116,7 @@
         W2.colAct(() => s.col['s' + i] || null, c => this.setCol(ctx, 's' + i, c), 'Colour this section')] };
     },
     stickActs(ctx) {
-      const s = ctx.s, allOn = s.m.every((x, i) => !i || x === 'on'); ctx.sel = null;
+      const s = ctx.s, allOn = s.m.every((x, i) => !i || x !== 'off'); ctx.sel = null;
       return { title: 'Count in ' + stepText(s), acts: [
         { id: 'on', ic: 'plus', label: 'Count on one jump', hint: 'Or drag along the stick', pri: true, dis: s.cnt >= s.N, why: 'This is the end of the stick', run: () => { this.count(ctx, s.cnt + 1); } },
         { id: 'back', ic: 'minus', label: 'Count back one jump', hint: 'Takes away the last jump', dis: !s.cnt, why: 'No jumps yet', run: () => { s.cnt--; } },

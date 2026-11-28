@@ -15,10 +15,10 @@
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2, PB = window.AwsajPB; if (!TK || !W1 || !W2 || !PB) return;
   const { esc, clamp, fmt, NS, P2S, R2S, elC, ellipse, HELPBTN, pt, size } = TK.util;
-  const W = 1000, BASEH = 930, FACTH = 100;
+  const W = 1000, BASEH = 900, FACTH = 100;
   const GEO = {
-    top: [[500, 225, 200], [250, 660, 165], [750, 660, 165]],
-    bottom: [[500, 680, 200], [250, 210, 165], [750, 210, 165]],
+    top: [[500, 215, 200], [240, 640, 165], [760, 640, 165]],
+    bottom: [[500, 630, 180], [240, 200, 165], [760, 200, 165]],
     left: [[290, 440, 215], [760, 215, 160], [760, 650, 160]],
     right: [[710, 440, 215], [240, 215, 160], [240, 650, 160]],
   };
@@ -39,7 +39,7 @@
         tens.forEach((p, i) => { pos[p.id] = { x: x0 + (i * 30 + 13) * k, y: y0 + 60 * k, k, ten: true }; });
         ones.forEach((p, i) => { pos[p.id] = { x: x0 + (tens.length * 30 + (tens.length ? 16 : 0) + (i % 5) * 26 + 12) * k, y: y0 + (Math.floor(i / 5) * 26 + 12) * k, k }; });
       } else {
-        const n = ones.length, cols = Math.min(5, Math.max(1, n)), rows = Math.ceil(n / 5) || 1, cell = Math.min(60, R * 1.4 / 5, R * 1.4 / Math.max(rows, 1));
+        const n = ones.length, cols = Math.min(5, Math.max(1, n)), rows = Math.ceil(n / 5) || 1, cell = Math.min(72, R * 0.94 / Math.hypot(cols / 2, rows / 2), R * 1.6 / Math.max(cols, rows));
         ones.forEach((p, i) => { pos[p.id] = { x: cx + ((i % 5) - (cols - 1) / 2) * cell, y: cy + (Math.floor(i / 5) - (rows - 1) / 2) * cell, z: cell * 0.86 }; });
       }
     });

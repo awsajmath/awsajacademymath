@@ -681,7 +681,7 @@ P('estimateline', 'Estimate on a number line (place it, then check)', 34, 150, '
 # see-through layer on the problem, for measuring tools. The teacher can move a tool anywhere; this is the first time
 # only. Pieces tools (counters, ten frame, rods, cubes ...) drop pieces on the slide and keep doing so.
 PLACE = {
-    'band': ['countingstick', 'numberline', 'barmodel', 'bar', 'fractionbar', 'fractionlines', 'numbertrack', 'rekenrek', 'numcards',
+    'band': ['numberline', 'barmodel', 'bar', 'fractionbar', 'fractionlines', 'numbertrack', 'rekenrek', 'numcards',
              'lineplot', 'mixedfrac'],
     'split': ['bundles', 'pvchart', 'areatiles', 'array', 'hundred', 'multchart', 'decimalgrid', 'column', 'grid',
               'coordgrid', 'gridmap', 'patternblocks', 'tangram', 'volume', 'shapes3d', 'equalgroups', 'partmat', 'sharemat'],

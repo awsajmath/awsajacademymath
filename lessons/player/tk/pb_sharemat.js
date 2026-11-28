@@ -98,11 +98,11 @@
     setE(ctx, v) { const s = ctx.s; s.E = v; s.it.forEach(x => { x.loc = -1; }); s.hoops = 0; s.ans = null; },
     note(ctx) {
       const s = ctx.s, c = counts(s), T = s.mode === 'build' ? onPlates(s) : s.T, left = pileN(s), P = PLN[s.plate], eq = c.length && c.every(x => x === c[0]);
-      let t;
-      if (s.mode === 'group') t = left >= s.E || (!s.hoops) ? `${s.hoops} ${s.hoops === 1 ? 'group' : 'groups'} of ${s.E} so far. ${left} left.` : `${T} makes ${s.hoops} ${s.hoops === 1 ? 'group' : 'groups'} of ${s.E}` + (left ? `, ${left} left over.` : '.') + (gNum() >= 3 ? ` ${T} ÷ ${s.E} = ${s.hoops}` : '');
-      else if (s.mode === 'fair') t = eq ? `Fair: <b>${c[0]}</b> each` + (left ? `, ${left} left over.` : '.') : `Not fair yet: ${c.join(' and ')}.`;
+      let t; const v = (k, x) => ctx.shown(k) ? x : '?';     // the answer in the words only once its header field shows
+      if (s.mode === 'group') t = left >= s.E || (!s.hoops) ? `${s.hoops} ${s.hoops === 1 ? 'group' : 'groups'} of ${s.E} so far. ${left} left.` : `${T} makes <b>${v('n', s.hoops)}</b> groups of ${s.E}` + (left ? `, ${left} left over.` : '.') + (gNum() >= 3 ? ` ${T} ÷ ${s.E} = ${v('n', s.hoops)}` : '');
+      else if (s.mode === 'fair') t = eq ? `Fair: <b>${v('e', c[0])}</b> each` + (left ? `, ${left} left over.` : '.') : `Not fair yet: ${c.join(' and ')}.`;
       else if (s.mode === 'build') t = `${s.G} ${P[1]}, <b>${eq ? c[0] : '?'}</b> each. Count them all: how many?`;
-      else if (left < s.G && eq) t = `${T} shared between ${s.G} is <b>${c[0]}</b> each` + (left ? `, <b>${left}</b> left over.` : '.') + (gNum() >= 3 && !left ? ` ${T} ÷ ${s.G} = ${c[0]}` : '');
+      else if (left < s.G && eq) t = `${T} shared between ${s.G} is <b>${v('e', c[0])}</b> each` + (left ? `, <b>${left}</b> left over.` : '.') + (gNum() >= 3 && !left ? ` ${T} ÷ ${s.G} = ${v('e', c[0])}` : '');
       else t = `Dealt ${onPlates(s)}. ${left} left in the pile.`;
       return (s.note ? `<span>${esc(s.note)}</span> ` : '') + `<span class="pb-words">${t}</span>`;
     },
