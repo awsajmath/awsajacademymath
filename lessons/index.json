@@ -4985,7 +4985,8 @@
    "extra": "lessons/g4-common-factors/extra.pdf",
    "slides": 17,
    "wrm": "WRM Year 5 · Autumn Block 3 · Step 4",
-   "ccss": "4.OA.B.4, 6.NS.B.4"
+   "ccss": "4.OA.B.4, 6.NS.B.4",
+   "enrichment": true
   },
   {
    "id": "G4_Common_multiples",
@@ -4996,7 +4997,8 @@
    "extra": "lessons/g4-common-multiples/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 5 · Autumn Block 3 · Step 2",
-   "ccss": "4.OA.B.4, 6.NS.B.4"
+   "ccss": "4.OA.B.4, 6.NS.B.4",
+   "enrichment": true
   },
   {
    "id": "G4_Compare_and_order_fractions_greater_than_1",
@@ -5360,7 +5362,8 @@
    "extra": "lessons/g4-equivalent-fractions-decimals-and-percentages/extra.pdf",
    "slides": 15,
    "wrm": "WRM Year 5 · Spring Block 3 · Step 15",
-   "ccss": "4.NF.C.5, 4.NF.C.6, 6.RP.A.3"
+   "ccss": "4.NF.C.5, 4.NF.C.6, 6.RP.A.3",
+   "enrichment": true
   },
   {
    "id": "G4_Estimate_angles",
@@ -5894,7 +5897,8 @@
    "extra": "lessons/g4-percentages-as-decimals/extra.pdf",
    "slides": 17,
    "wrm": "WRM Year 5 · Spring Block 3 · Step 14",
-   "ccss": "4.NF.C.6, 6.RP.A.3"
+   "ccss": "4.NF.C.6, 6.RP.A.3",
+   "enrichment": true
   },
   {
    "id": "G4_Percentages_as_fractions",
@@ -5905,7 +5909,8 @@
    "extra": "lessons/g4-percentages-as-fractions/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 5 · Spring Block 3 · Step 13",
-   "ccss": "4.NF.C.6, 6.RP.A.3"
+   "ccss": "4.NF.C.6, 6.RP.A.3",
+   "enrichment": true
   },
   {
    "id": "G4_Perimeter_of_polygons",
@@ -6383,7 +6388,8 @@
    "extra": "lessons/g4-understand-percentages/extra.pdf",
    "slides": 18,
    "wrm": "WRM Year 5 · Spring Block 3 · Step 12",
-   "ccss": "4.NF.C.6, 6.RP.A.3"
+   "ccss": "4.NF.C.6, 6.RP.A.3",
+   "enrichment": true
   },
   {
    "id": "G4_Use_fractions_as_operators",
@@ -6665,7 +6671,8 @@
    "sheet": "lessons/g5-common-factors/sheet.pdf",
    "slides": 17,
    "wrm": "WRM Year 6 · Autumn Block 2 · Step 2",
-   "ccss": "4.OA.B.4, 6.NS.B.4"
+   "ccss": "4.OA.B.4, 6.NS.B.4",
+   "enrichment": true
   },
   {
    "id": "G5_Common_multiples",
@@ -6676,7 +6683,8 @@
    "extra": "lessons/g5-common-multiples/extra.pdf",
    "slides": 19,
    "wrm": "WRM Year 6 · Autumn Block 2 · Step 3",
-   "ccss": "4.OA.B.4, 6.NS.B.4"
+   "ccss": "4.OA.B.4, 6.NS.B.4",
+   "enrichment": true
   },
   {
    "id": "G5_Compare_and_order_denominator",
@@ -6917,7 +6925,8 @@
    "extra": "lessons/g5-equivalent-fractions-decimals-and-percentages/extra.pdf",
    "slides": 17,
    "wrm": "WRM Year 6 · Spring Block 4 · Step 5",
-   "ccss": "4.NF.C.6, 6.RP.A.3"
+   "ccss": "4.NF.C.6, 6.RP.A.3",
+   "enrichment": true
   },
   {
    "id": "G5_Evaluate_expressions_with_brackets",
@@ -7062,7 +7071,8 @@
    "extra": "lessons/g5-fractions-to-percentages/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 6 · Spring Block 4 · Step 4",
-   "ccss": "6.RP.A.3"
+   "ccss": "6.RP.A.3",
+   "enrichment": true
   },
   {
    "id": "G5_Generate_two_sequences",
@@ -7357,7 +7367,8 @@
    "extra": "lessons/g5-order-fractions-decimals-and-percentages/extra.pdf",
    "slides": 17,
    "wrm": "WRM Year 6 · Spring Block 4 · Step 6",
-   "ccss": "4.NF.A.2, 6.RP.A.3"
+   "ccss": "4.NF.A.2, 6.RP.A.3",
+   "enrichment": true
   },
   {
    "id": "G5_Order_of_operations",
@@ -7379,7 +7390,8 @@
    "extra": "lessons/g5-percentage-of-an-amount-multi-step/extra.pdf",
    "slides": 23,
    "wrm": "WRM Year 6 · Spring Block 4 · Step 8",
-   "ccss": "6.RP.A.3"
+   "ccss": "6.RP.A.3",
+   "enrichment": true
   },
   {
    "id": "G5_Percentage_of_an_amount_one_step",
@@ -7390,7 +7402,8 @@
    "extra": "lessons/g5-percentage-of-an-amount-one-step/extra.pdf",
    "slides": 19,
    "wrm": "WRM Year 6 · Spring Block 4 · Step 7",
-   "ccss": "6.RP.A.3"
+   "ccss": "6.RP.A.3",
+   "enrichment": true
   },
   {
    "id": "G5_Percentages_missing_values",
@@ -7401,7 +7414,8 @@
    "extra": "lessons/g5-percentages-missing-values/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 6 · Spring Block 4 · Step 9",
-   "ccss": "6.RP.A.3"
+   "ccss": "6.RP.A.3",
+   "enrichment": true
   },
   {
    "id": "G5_Pie_charts_with_percentages",
@@ -7834,7 +7848,8 @@
    "extra": "lessons/g5-understand-percentages/extra.pdf",
    "slides": 21,
    "wrm": "WRM Year 6 · Spring Block 4 · Step 3",
-   "ccss": "6.RP.A.3"
+   "ccss": "6.RP.A.3",
+   "enrichment": true
   },
   {
    "id": "G5_Use_ratio_language",
