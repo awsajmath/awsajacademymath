@@ -78,13 +78,13 @@
       return { title: 'Mark ' + String.fromCharCode(65 + i), acts: [
         { id: 'right', ic: 'next', label: 'One part right', hint: 'Or drag the mark along the line', pri: true, dis: m.k >= n, why: 'It is at the end', run: () => { m.k++; } },
         { id: 'left', ic: 'minus', label: 'One part left', hint: 'Or drag it back', dis: m.k <= 0, why: 'It is at 0', run: () => { m.k--; } },
-        W3.colAct(() => s.col['m' + i] || null, c => this.setCol(ctx, 'm' + i, c), 'Colour this mark')] };
+        W3.colAct(() => s.col['m' + i] || null, c => this.setCol(ctx, 'm' + i, c), 'Color this mark')] };
     },
     lineActs(ctx, li) {
       const s = ctx.s; ctx.sel = { line: li };
       return { title: 'The ' + (DEN_WORD[s.dens[li]] || '') + ' line', acts: [
         { id: 'hideall', ic: 'eyeoff', label: 'Hide its labels', hint: 'They show ? until shown', pri: true, run: () => { for (let k = 0; k <= s.to * s.dens[li]; k++) { const id = li + '_' + k; if (k % s.dens[li] && !s.hid.includes(id)) s.hid.push(id); } } },
-        W3.colAct(() => s.col['l' + li] || null, c => this.setCol(ctx, 'l' + li, c), 'Colour this line')] };
+        W3.colAct(() => s.col['l' + li] || null, c => this.setCol(ctx, 'l' + li, c), 'Color this line')] };
     },
     tap(ctx, el, at) {
       TK.closePops();
@@ -105,7 +105,7 @@
     help: [
       { demo: 'tap', say: 'Tap a tick, then Line up the others here.', show: ctx => ({ tap: true, pts: [def.tickC(ctx, 0, 1)] }) },
       { demo: 'drag', say: 'Drag a mark along its line. It stops on the ticks.', show: ctx => ctx.s.marks.length ? { pts: [def.markC(ctx, 0), P2S(ctx, px(ctx.s, Math.min(ctx.s.to, val(ctx.s, ctx.s.marks[0]) + 0.3)), def.lineY(ctx.s, ctx.s.marks[0].li) - 36)] } : { pts: [def.tickC(ctx, 0, 0), def.tickC(ctx, 0, 1)] } },
-      { demo: 'tap', say: 'Tap a line to hide its labels or colour it.', show: ctx => ({ tap: true, pts: [P2S(ctx, X0 + L * 0.3, def.lineY(ctx.s, ctx.s.dens.length - 1) - 9)] }) },
+      { demo: 'tap', say: 'Tap a line to hide its labels or color it.', show: ctx => ({ tap: true, pts: [P2S(ctx, X0 + L * 0.3, def.lineY(ctx.s, ctx.s.dens.length - 1) - 9)] }) },
       { demo: 'field', say: 'Tap Lines at the top to pick other lines.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-f="dens"]')] }) },
     ],
     tips: ['Ask "Which fractions land on the same spot?" Line up the others at a tick to find equivalent fractions.',

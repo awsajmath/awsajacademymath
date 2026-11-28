@@ -102,7 +102,8 @@ L = dict(
     id="K_Recognise_a_quarter_of_an_object_or_a_shape", warm_h=30, check_h=46,
     tools=["shapes2d", "patternblocks", "grid", "counters"],
     grade="Kindergarten",
-    title="Recognise a quarter of an object or a shape",
+    title="Recognize a quarter of an object or a shape",
+    slug="k-recognise-a-quarter-of-an-object-or-a-shape",  # old title "Recognise a quarter of an object or a shape" (UK spelling): the slug keeps the live URL
     ican="I can tell if an object or a shape is cut into quarters.",
     ccss="1.G.A.3",
     wrm="WRM Year 1 · Summer Block 2 · Step 5",
@@ -168,7 +169,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Paper circles and squares folded in half, then in half again: 4 equal parts.</p>
 <h4>Avoid</h4><p>The fraction symbol, “divide by 4”, and calling 2 parts a quarter.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), shape (last term), compare (last month), count in 10s (last week).</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Count 4 parts.</li><li>Equal or not equal parts.</li><li>Recognise a half: 2 equal parts.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>Count 4 parts.</li><li>Equal or not equal parts.</li><li>Recognize a half: 2 equal parts.</li></ul>
 <div class="dnm"><b>Gate:</b> if equal parts is not secure, stay here. Run the TA pre-teach: cut an apple into 4 equal parts and a doughnut into 4 parts that are not equal. “Which shows quarters? Why?”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of it</li><li><b>equal parts</b> = parts that are the same size</li><li><b>quarter</b> = 1 of 4 equal parts</li></ul>
 <h4>Teacher words</h4><ul><li>“How many parts is the whole split into?”</li><li>“Are all 4 parts equal? How do you know?”</li><li>“Fold it in half, then in half again.”</li></ul>

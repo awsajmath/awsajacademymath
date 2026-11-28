@@ -106,7 +106,7 @@
         hid ? { id: 'show', ic: 'eye', label: 'Show the number', hint: 'Or tap the ? at the top', pri: true, run: () => { s.rev[k] = true; } }
           : { id: 'hide', ic: 'eyeoff', label: 'Hide it (?)', hint: 'It shows ? until you tap it', run: () => { s.hid[k] = true; s.rev[k] = false; s.all = false; } },
         { id: 'chg', ic: 'pencil', label: 'Change the number', hint: 'Type a new number', pri: !hid, dis: !numeric, why: 'This part is a word, not a number', close: true, run: () => { s.rev[k] = true; setTimeout(() => { const b = ctx.v.vals.querySelector(`[data-k="${k}"]`); if (b) b.click(); }, 0); } },
-        { id: 'col', ic: 'palette', label: 'Colour', hint: 'Colour this circle', colour: { get: () => s.col[k] || null, set: x => def.setCol(ctx, k, x) } }];
+        { id: 'col', ic: 'palette', label: 'Color', hint: 'Color this circle', colour: { get: () => s.col[k] || null, set: x => def.setCol(ctx, k, x) } }];
       if (s.ctr && k !== 'w' && s.parts.length === 2) acts.push({ id: 'move', ic: 'next', label: 'Move 1 counter here', hint: 'Or drag a counter into this part', dis: !this.canMove(s, k), why: 'The other part has no counters to move', run: () => this.move1(s, k) });
       else acts.push({ id: 'ctr', ic: 'fill', label: s.ctr ? 'Hide the counters' : 'Show counters', hint: 'Counters show each number (up to 20)', dis: !s.ctr && !(Number.isInteger(n) && n <= 20 && n > 0), why: 'Counters show whole numbers up to 20', run: () => { s.ctr = !s.ctr; } });
       return { title: NAME(k) + (hid ? ' (?)' : ': ' + txt(s, v)), acts };

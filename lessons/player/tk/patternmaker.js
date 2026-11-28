@@ -78,7 +78,7 @@
       const s = ctx.s; ctx.sel = { it: i };
       return { title: 'A ' + NAME(s, s.row[i]), acts: [
         { id: 'swap', ic: 'next', label: 'Change it to the next thing', hint: 'To fix a mistake (or make one)', pri: s.mis === i, run: () => { s.row[i] = (s.row[i] + 1) % this.trayN(s); if (s.mis === i && unitOf(s)) ctx.toast('Fixed: the pattern repeats now'); } },
-        W3.colAct(() => s.col['p' + i] || null, c => this.setCol(ctx, 'p' + i, c), 'Colour this one')] };
+        W3.colAct(() => s.col['p' + i] || null, c => this.setCol(ctx, 'p' + i, c), 'Color this one')] };
     },
     trayActs(ctx, v) {
       const s = ctx.s, k = this.nextBlank(s); ctx.sel = { tray: v };

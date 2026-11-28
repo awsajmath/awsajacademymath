@@ -77,7 +77,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Use the ten frames. Complete.",
-             work=vis(tf10(24, cell=26)) + eqn("24 × 10 = {B}") + frame(f'24 tens is {BOX}'),
+             work=vis(tf10(24, cell=40, per_row=1)) + eqn("24 × 10 = {B}") + frame(f'24 tens is {BOX}'),
              a="240 · 24 tens is 240"),
         dict(wide=True, prompt="Circle the multiples of 10. How do you know?",
              work=vis(cards([70, 55, 300, 806], w=80)) + frame(f'I know {BOX} is a multiple of 10 because {BOX}'),

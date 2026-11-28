@@ -361,7 +361,7 @@ warm(L, [
     W("In this box we name the fraction shaded.", ["Count the equal parts: 2.", "Count the shaded parts: 1.", "1 out of 2 equal parts: one half."],
       "One half is 1 of 2 equal parts.", "Frame: “1 of 2 equal parts is shaded. It is one half.”", "Fold a paper rectangle in half. Shade 1 part.",
       "Choosing one quarter. Response: “How many equal parts? 2, not 4.”", [FB(2, 1)],
-      S(["Fold a paper strip in half. Colour 1 part.", "2 equal parts, 1 shaded: one half."], ["Draw a bar in 2 equal parts. Shade 1."], "“2 equal parts: halves.”",
+      S(["Fold a paper strip in half. Color 1 part.", "2 equal parts, 1 shaded: one half."], ["Draw a bar in 2 equal parts. Shade 1."], "“2 equal parts: halves.”",
         [FB(2, 1), FB(4, 1)])),
     W("In this box we count in 50s.", ["50, 100.", "Add 50 more.", "150."], "Each jump is 50: 2 jumps make 100.", "Frame: “After 100 comes ___.”",
       "Use 50 dh coins.", "Writing 101 or 110. Response: “We count in 50s.”", [NL(0, 200, 50, marks=[150])],

@@ -32,7 +32,8 @@ L = dict(
     id="K_Recognise_equal_groups", warm_h=30, check_h=48,
     tools=["equalgroups", "counters", "objects"],
     grade="Kindergarten",
-    title="Recognise equal groups",
+    title="Recognize equal groups",
+    slug="k-recognise-equal-groups",  # old title "Recognise equal groups" (UK spelling): the slug keeps the live URL
     ican="I can tell if groups are equal.",
     ccss="K.OA.A.1, 3.OA.A.1",
     wrm="WRM Year 1 · Summer Block 1 · Step 4",

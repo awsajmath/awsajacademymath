@@ -106,9 +106,9 @@ L = dict(
         stem="I know ___ is equivalent to ___ because they are in line.",
     ),
     ido=[
-        dict(prompt="Which quarter is in line with 1/2?", svg=pic(lines([2, 4], ring=[(1, 2)]), E((1, 2), "=", (None, 4))), work='', a="1/2 = 2/4",
+        dict(prompt="1/2 is in line with which quarter?", svg=pic(lines([2, 4], ring=[(1, 2)]), E((1, 2), "=", (None, 4))), work='', a="1/2 = 2/4",
              notes="SAY: 'Two lines. The same length. 0 is under 0. 1 is under 1.' Trace the orange line down from 1/2. 'It lands on 2/4. 1/2 is equivalent to 2/4.'"),
-        dict(prompt="Find the ninths in line with 1/3 and 2/3.", svg=pic(lines([3, 9], ring=[(1, 3), (2, 3)]), E((1, 3), "=", (None, 9)), E((2, 3), "=", (None, 9))), work='',
+        dict(prompt="1/3 and 2/3: find the ninths in line.", svg=pic(lines([3, 9], ring=[(1, 3), (2, 3)]), E((1, 3), "=", (None, 9)), E((2, 3), "=", (None, 9))), work='',
              a="1/3 = 3/9 and 2/3 = 6/9",
              notes="Trace each orange line down. SAY: '1/3 is in line with 3/9. 2/3 is in line with 6/9.' ASK: 'What do you notice?' (3 ninths in each third.)"),
         dict(prompt="Find the tenths in line with 1/5.", svg=pic(lines([5, 10], ring=[(1, 5)]), E((1, 5), "=", (None, 10))), work='', a="1/5 = 2/10",
@@ -132,7 +132,7 @@ L = dict(
         dict(stars=2, prompt="Find the thirds in line with 4/6.", svg=pic(lines([6, 3]), E((4, 6), "=", (None, 3))), work='', a="2/3"),
         dict(stars=2, prompt="Find the twelfths in line with 5/6.", svg=pic(lines([6, 12]), E((5, 6), "=", (None, 12))), work='', a="10/12"),
         dict(stars=3, prompt="Tiny draws these lines. What mistake has Tiny made? Circle.", svg=lines([2, 4], lens=[170, 340]),
-             work=choices(["The lines are not the same length.", "The lines start at 0."]), a="The lines are not the same length, so 0 and 1 do not line up."),
+             work=choices(["The lines are not the same length.", "The lines start at 0."]).replace('<p class="choices">', '<p class="choices" style="display:flex;flex-direction:column;align-items:center;gap:5mm">'), a="The lines are not the same length, so 0 and 1 do not line up."),
         dict(stars=3, prompt="Complete. Use the number lines.", svg=pic(lines([3, 6, 9]), E((2, 3), "=", (None, 6), "=", (None, 9), fs=46)), work='', a="4/6 and 6/9"),
     ],
     exit=[

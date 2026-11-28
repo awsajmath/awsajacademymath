@@ -526,7 +526,7 @@ async function features(browser, slug, W, H, theme) {
     await p.click('#apLessonMenu [data-cmd=settings]'); await settle(p);
     ok(await p.evaluate(() => document.querySelector('#apSet').classList.contains('on')), `${label}: Lesson ▾ → Settings`);
     await p.click('#apSet .sh-h [data-x]'); await settle(p);
-    // every bar button: a line icon and a word; 🪄 Colour and ✨ Reveal look different; captions >= 13 px
+    // every bar button: a line icon and a word; 🪄 Color and ✨ Reveal look different; captions >= 13 px
     const bb = await p.evaluate(() => {
       const btns = [...document.querySelectorAll('#apbar button')].filter(b => !b.hidden && b.getBoundingClientRect().width && !/^ap(Prev|Next)$/.test(b.id));   // ◀ ▶ frame the problem's name
       const cap = [...document.querySelectorAll('#apbar .ap-cl > i')].map(i => parseFloat(getComputedStyle(i).fontSize));
@@ -536,7 +536,7 @@ async function features(browser, slug, W, H, theme) {
     });
     ok(!bb.bad.length, `${label}: every bar button has an icon and a word (${bb.bad.join(', ')})`);
     ok(bb.cap.length >= 3 && bb.cap.every(f => f >= 13), `${label}: bar captions >= 13 px ${JSON.stringify(bb.cap)}`);
-    ok(bb.magic[0] === 'Colour' && bb.magic[1] === 'Reveal' && bb.magic[2] && bb.magic[3], `${label}: Magic colour and Magic answer labelled and different ${JSON.stringify(bb.magic)}`);
+    ok(bb.magic[0] === 'Color' && bb.magic[1] === 'Reveal' && bb.magic[2] && bb.magic[3], `${label}: Magic colour and Magic answer labelled and different ${JSON.stringify(bb.magic)}`);
     // feedback 💬 from the bar, a tool and a problem
     await p.click('#apFbB', { timeout: 6000 }); await settle(p);
     ok(await p.evaluate(() => document.querySelector('#fbm').classList.contains('open')), `${label}: 💬 opens the feedback dialog`);

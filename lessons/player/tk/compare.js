@@ -62,7 +62,7 @@
         { id: 'add', ic: 'plus', label: 'Add a cube', hint: 'The number grows by 1', pri: true, dis: n >= 20, why: 'Up to 20 cubes in a tower', run: () => { s[k] = n + 1; s.sign = ''; } },
         { id: 'sub', ic: 'minus', label: 'Take a cube', hint: 'The number gets 1 smaller', dis: n <= 0, why: 'That tower has no cubes', run: () => { s[k] = n - 1; s.sign = ''; } },
         { id: 'move', ic: 'next', label: 'Move a cube across', hint: 'Or drag the top cube to the other tower', dis: n <= 0, why: 'That tower has no cubes', run: () => this.move(ctx, k) },
-        W2.colAct(() => s.col['t' + k] || null, c => this.setCol(ctx, 't' + k, c), 'Colour this tower')] };
+        W2.colAct(() => s.col['t' + k] || null, c => this.setCol(ctx, 't' + k, c), 'Color this tower')] };
     },
     tap(ctx, el, at) {
       TK.closePops();

@@ -44,7 +44,7 @@
       return { title: `Row ${i + 1}: ${c} on the left`, acts: [
         { id: 'five', ic: 'next', label: c === 5 ? 'Slide all 10' : 'Slide 5', hint: 'The red beads together. Or tap the 5th bead', pri: true, run: () => { s.rows[i] = c === 5 ? 10 : 5; } },
         { id: 'clear', ic: 'minus', label: 'Clear the row', hint: 'All the beads go back to the right', dis: !c, why: 'The row is clear', run: () => { s.rows[i] = 0; } },
-        W3.colAct(() => s.col['r' + i] || null, col => this.setCol(ctx, 'r' + i, col), 'Colour the first 5 beads')] };
+        W3.colAct(() => s.col['r' + i] || null, col => this.setCol(ctx, 'r' + i, col), 'Color the first 5 beads')] };
     },
     tap(ctx, el, at) {
       TK.closePops();

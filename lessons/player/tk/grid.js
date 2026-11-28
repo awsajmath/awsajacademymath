@@ -64,7 +64,7 @@
       return { title: `Row ${r + 1}, column ${c + 1}`, acts: [
         { id: 'tog', ic: on ? 'minus' : 'fill', label: on ? 'Unshade it' : 'Shade it', hint: on ? 'Or drag from a shaded square' : 'Or drag across squares', pri: true, run: () => this.setOn(s, k, !on) },
         { id: 'rect', ic: 'split', label: `Shade ${c + 1} × ${r + 1}`, hint: 'A rectangle from the top left to here', run: () => { for (let i = 0; i <= r; i++) for (let j = 0; j <= c; j++) this.setOn(s, key(i, j), 1); } },
-        W2.colAct(() => s.col[k] || null, x => this.setCol(ctx, 'q' + k, x), 'Colour this square'),
+        W2.colAct(() => s.col[k] || null, x => this.setCol(ctx, 'q' + k, x), 'Color this square'),
         { id: 'clr', ic: 'trash', label: 'Clear the shading', hint: 'Takes the shading off every square', dis: !N(s), why: 'Nothing is shaded', close: true, run: () => { s.on = {}; s.col = {}; } }] };
     },
     tap(ctx, el, at) {
@@ -91,12 +91,12 @@
     gripC(ctx) { const G = geo(ctx.s), [x, y] = G.at(ctx.s.R, ctx.s.C); return P2S(ctx, x, y); },
     help: [
       { demo: 'paint', say: 'Drag across the squares to shade them.', show: ctx => ({ pts: [def.cellC(ctx, 0, 0), def.cellC(ctx, 0, Math.min(3, ctx.s.C - 1))] }) },
-      { demo: 'tap', say: 'Tap a square to shade it, shade a rectangle or colour it.', show: ctx => ({ tap: true, pts: [def.cellC(ctx, Math.min(1, ctx.s.R - 1), Math.min(2, ctx.s.C - 1))] }) },
+      { demo: 'tap', say: 'Tap a square to shade it, shade a rectangle or color it.', show: ctx => ({ tap: true, pts: [def.cellC(ctx, Math.min(1, ctx.s.R - 1), Math.min(2, ctx.s.C - 1))] }) },
       { demo: 'drag', say: 'Drag the round grip to make the grid bigger or smaller.', show: ctx => { const a = def.gripC(ctx); return { pts: [a, a && [a[0] + 60, a[1] + 40]] }; } },
       { demo: 'field', say: 'Tap the ? to see how many squares.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="a"]')] }) },
     ],
     tips: ['Ask "How many squares? How did you count them?" before showing the area; rows of the same size lead to multiplication.',
-      'Tap a square and "Shade 4 × 3" to build a rectangle at once, then colour one row to show the rows.',
+      'Tap a square and "Shade 4 × 3" to build a rectangle at once, then color one row to show the rows.',
       'Dots turns the squares into dot paper for drawing shapes with the pen (✎).',
       'Columns and Rows at the top change the size; so does the round grip.'],
     coach: [

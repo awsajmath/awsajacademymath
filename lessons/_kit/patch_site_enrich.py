@@ -41,6 +41,21 @@ RETITLE = {
     ('G3', 'Subtract two 4-digit numbers - one exchange'): 'Subtract two 3-digit numbers - one exchange',
     ('G3', 'Subtract two 4-digit numbers - more than one exchange'): 'Subtract two 3-digit numbers - more than one exchange',
 }
+# US spelling (teacher review, 28 Nov): built lessons titled "Recognise ..." show "Recognize ..." on the site too. norm()
+# reads recognize = recognise, so these also match the UK-spelled pacing steps; the lessons keep their old slugs.
+# Applied by --rebuild like the entries above, and once to the site as it is by --us-titles.
+US_TITLES = {
+    'PK': ['Recognise and name 3-D shapes'],
+    'K': ['Recognise a half of a quantity', 'Recognise a half of an object or a shape', 'Recognise a quarter of a quantity',
+          'Recognise a quarter of an object or a shape', 'Recognise and name 2D shapes', 'Recognise and name 3D shapes',
+          'Recognise coins (dirhams)', 'Recognise equal groups', 'Recognise notes (QR riyals)', 'Recognise numbers as words'],
+    'G1': ['Recognise 2D and 3D shapes', 'Recognise a half', 'Recognise a quarter', 'Recognise a third', 'Recognise equal groups',
+           'Recognise the equivalence of a half and two quarters', 'Recognise tens and ones', 'Recognise three quarters'],
+    'G2': ['Recognise and describe 2D shapes', 'Recognise and describe 3D shapes'],
+    'G4': ['Recognise equivalent fractions'],
+}
+for _g, _ts in US_TITLES.items():
+    for _t in _ts: RETITLE.setdefault((_g, _t), _t.replace('Recognise', 'Recognize'))
 GRADE_ID = {'PK4': 'PK', 'Kindergarten': 'K', 'Grade 1': 'G1', 'Grade 2': 'G2', 'Grade 3': 'G3', 'Grade 4': 'G4', 'Grade 5': 'G5'}
 
 
@@ -300,9 +315,9 @@ def patch_assess(D):
     return log
 
 
-def retitle(P=None, C=None):
-    """RETITLE on pacing data P (site PACING or pacing.json) and / or CURRICULUM C. Returns the log."""
-    R = {(g, norm(o)): n for (g, o), n in RETITLE.items()}
+def retitle(P=None, C=None, table=None):
+    """RETITLE (or table) on pacing data P (site PACING or pacing.json) and / or CURRICULUM C. Returns the log."""
+    R = {(g, norm(o)): n for (g, o), n in (RETITLE if table is None else table).items()}
     log = []
     for g in (P or {}).get('grades', {}):
         for w in P['grades'][g]['weeks']:
@@ -326,6 +341,34 @@ def retitle(P=None, C=None):
     return log
 
 
+def us_titles(site):
+    """RETITLE once on the site as it is (calendar steps, support pills, Units tab, the READY list's titles) and on
+    handoff/scripts/pacing.json, nothing else; schedule.json rebuilt. Safe to run again."""
+    s = open(site, encoding='utf-8').read()
+    m = re.search(r'(<script id="__data"[^>]*>)(.*?)(</script>)', s, re.S)
+    D = json.loads(gzip.decompress(base64.b64decode(m.group(2).strip())))
+    T = {(g, t): t.replace('Recognise', 'Recognize') for g, ts in US_TITLES.items() for t in ts}   # these only
+    log = retitle(D['PACING'], D['CURRICULUM'], T)
+    blob = base64.b64encode(gzip.compress(json.dumps(D, ensure_ascii=False, separators=(',', ':')).encode('utf-8'), 9, mtime=0)).decode()
+    s = s[:m.start(2)] + blob + s[m.end(2):]
+    R = {(g, norm(o)): n for (g, o), n in T.items()}
+    def ready(mm):                                   # CUSTOM_LESSONS: "G1|recognise a third": {... "title": "Recognise a third" ...}
+        n = R.get((mm.group(2), norm(mm.group(3))))
+        if not n or n == mm.group(3): return mm.group(0)
+        log.append(f'READY {mm.group(2)}: "{mm.group(3)}" -> "{n}"')
+        return mm.group(1) + n + mm.group(4)
+    s = re.sub(r'("(PK|K|G\d)\|[^"]*": \{"path": "[^"]*", "sheet": "[^"]*", "title": ")([^"]*)(")', ready, s)
+    open(site, 'w', encoding='utf-8').write(s)
+    pj = os.path.join(HERE, 'handoff', 'scripts', 'pacing.json')
+    P = json.load(open(pj, encoding='utf-8'))
+    log2 = retitle(P, None, T)
+    json.dump(P, open(pj, 'w', encoding='utf-8'), ensure_ascii=False)
+    import spaced
+    json.dump(spaced.build_schedule(pj), open(spaced.SCHEDULE, 'w', encoding='utf-8'), indent=0, ensure_ascii=False)
+    print('\n'.join(log))
+    print(f'site: {len(log)} changes; pacing.json: {len(log2)} changes; schedule.json rebuilt')
+
+
 def base_file(rel):
     """a file of the repo at BASE_REV."""
     import subprocess
@@ -334,9 +377,10 @@ def base_file(rel):
 
 
 def main():
-    args = [a for a in sys.argv[1:] if a != '--rebuild']
+    args = [a for a in sys.argv[1:] if a not in ('--rebuild', '--us-titles')]
     rebuild = '--rebuild' in sys.argv[1:]
     site = args[0] if args else os.path.join(HERE, '..', '..', 'index.html')
+    if '--us-titles' in sys.argv[1:]: return us_titles(site)
     EN = enrichment_lessons()
     s = open(site, encoding='utf-8').read()
     m = re.search(r'(<script id="__data"[^>]*>)(.*?)(</script>)', s, re.S)

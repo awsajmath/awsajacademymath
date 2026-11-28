@@ -113,7 +113,7 @@
       const s = ctx.s; ctx.sel = { sec: i };
       return { title: `Section ${i + 1}`, acts: [
         { id: 'to', ic: 'jump', label: 'Count to its end', hint: `${i + 1} jumps of ${stepText(s)}`, pri: true, run: () => { this.count(ctx, i + 1); } },
-        W2.colAct(() => s.col['s' + i] || null, c => this.setCol(ctx, 's' + i, c), 'Colour this section')] };
+        W2.colAct(() => s.col['s' + i] || null, c => this.setCol(ctx, 's' + i, c), 'Color this section')] };
     },
     stickActs(ctx) {
       const s = ctx.s, allOn = s.m.every((x, i) => !i || x !== 'off'); ctx.sel = null;

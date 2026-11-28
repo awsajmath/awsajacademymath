@@ -321,9 +321,9 @@
       const sp = spec(); if (!sp) return closePops();
       if (view === 'col') {
         const a = sp.acts.find(x => x.id === colId), cur = a.colour.get(), sw = ctx.def.swatches || COLORS;
-        el.innerHTML = `<div class="wy-bt">${esc(a.colTitle || 'Pick a colour')}</div><div class="wy-sw">` +
+        el.innerHTML = `<div class="wy-bt">${esc(a.colTitle || 'Pick a color')}</div><div class="wy-sw">` +
           sw.map(([c, n]) => `<button type="button" data-c="${c}" title="${n}" aria-label="${n}" style="--sw:${c}"${cur === c ? ' aria-pressed="true"' : ''}></button>`).join('') +
-          `<button type="button" data-c="" class="none" title="No colour" aria-label="No colour">${icon('none')}</button></div>` +
+          `<button type="button" data-c="" class="none" title="No color" aria-label="No color">${icon('none')}</button></div>` +
           `<button type="button" class="wy-back" data-v="acts">${icon('back')}<span>Back</span></button>`;
       } else {
         el.innerHTML = `<div class="wy-bt">${esc(sp.title)}</div>` + sp.acts.map(a => `<button type="button" class="wy-act${a.pri ? ' pri' : ''}" role="menuitem" data-a="${a.id}"${a.dis ? ' aria-disabled="true"' : ''}>` +
@@ -393,9 +393,9 @@
   function paintInkBar(ctx) {
     const t = ctx.ink.tool, c = ctx.ink.c, sw = c === 'ink' ? 'var(--ink)' : c;
     const B1 = (id, ico, lab) => `<button type="button" data-ink="${id}" aria-pressed="${t === id}" title="${lab}" aria-label="${lab}">${icon(ico)}<span>${lab}</span></button>`;
-    ctx.v.inkbar.innerHTML = `<div class="wy-ib">${B1('pen', 'pencil', 'Pen')}${B1('hi', 'hi', 'Highlighter')}${B1('eraser', 'eraser', 'Eraser')}${B1('magic', 'wand', 'Colour parts')}` +
-      `<button type="button" data-ink="c" title="Colour" aria-label="Pick the colour"><i class="wy-dot" style="--sw:${sw}"></i></button></div>` +
-      `<span class="wy-inkhint">${t === 'magic' ? 'Tap or drag over parts to colour them' : 'Draw on the tool. Done = use the tool again'}</span>` +
+    ctx.v.inkbar.innerHTML = `<div class="wy-ib">${B1('pen', 'pencil', 'Pen')}${B1('hi', 'hi', 'Highlighter')}${B1('eraser', 'eraser', 'Eraser')}${B1('magic', 'wand', 'Color parts')}` +
+      `<button type="button" data-ink="c" title="Color" aria-label="Pick the color"><i class="wy-dot" style="--sw:${sw}"></i></button></div>` +
+      `<span class="wy-inkhint">${t === 'magic' ? 'Tap or drag over parts to color them' : 'Draw on the tool. Done = use the tool again'}</span>` +
       `<div class="wy-ib"><button type="button" data-ink="clear" title="Clear the ink" aria-label="Clear the ink">${icon('trash')}<span>Clear</span></button><button type="button" class="done" data-ink="done" title="Done drawing" aria-label="Done drawing">${icon('check')}<span>Done</span></button></div>`;
   }
   function inkBar(ctx) {
@@ -405,7 +405,7 @@
       if (k === 'done') return setInk(ctx, false);
       if (k === 'clear') { ctx.s.ink = []; paintInk(ctx); persist(ctx); return ctx.toast('Ink cleared'); }
       if (k === 'c') {
-        const p = popup(`<div class="wy-bt">Colour</div><div class="wy-sw">` + INKC.map(([c, n]) => `<button type="button" data-c="${c}" title="${n}" aria-label="${n}" style="--sw:${c === 'ink' ? 'var(--ink)' : c}"${ctx.ink.c === c ? ' aria-pressed="true"' : ''}></button>`).join('') + '</div>', rectAt(b), 'wy-bub', 'below');
+        const p = popup(`<div class="wy-bt">Color</div><div class="wy-sw">` + INKC.map(([c, n]) => `<button type="button" data-c="${c}" title="${n}" aria-label="${n}" style="--sw:${c === 'ink' ? 'var(--ink)' : c}"${ctx.ink.c === c ? ' aria-pressed="true"' : ''}></button>`).join('') + '</div>', rectAt(b), 'wy-bub', 'below');
         p.onclick = ev => { const sb = ev.target.closest('[data-c]'); if (!sb) return; ctx.ink.c = sb.dataset.c; savePref(ctx); closePops(); paintInkBar(ctx); };
         return;
       }
@@ -710,7 +710,7 @@
     const box = document.createElement('div'); box.className = 'wyset';
     box.innerHTML = `<div class="dmg">Tools:</div><label><input type="checkbox" data-wy="beta"> ✨ New tools (beta): the redesigned tools in the new touch design</label>` +
       `<label><input type="checkbox" data-wy="tips"> Tool tips: show 3 first-time tips when a new tool opens</label>` +
-      `<div class="dmg">Tool colours:</div><label class="dmi"><input type="radio" name="wyTheme" value="light"> Light</label><label class="dmi"><input type="radio" name="wyTheme" value="dark"> Dark</label><label class="dmi"><input type="radio" name="wyTheme" value="auto"> Like this device</label>` +
+      `<div class="dmg">Tool colors:</div><label class="dmi"><input type="radio" name="wyTheme" value="light"> Light</label><label class="dmi"><input type="radio" name="wyTheme" value="dark"> Dark</label><label class="dmi"><input type="radio" name="wyTheme" value="auto"> Like this device</label>` +
       `<div><button type="button" data-wy="again">Show the tool tips again</button></div>`;
     m.appendChild(box);
     const sync = () => { box.querySelector('[data-wy="beta"]').checked = beta(); box.querySelector('[data-wy="tips"]').checked = tipsOn(); box.querySelectorAll('[name="wyTheme"]').forEach(r => { r.checked = r.value === theme.get(); }); };

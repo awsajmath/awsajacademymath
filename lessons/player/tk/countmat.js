@@ -157,7 +157,7 @@
         : { id: 'plate', ic: 'next', label: 'Put it on the plate', hint: 'Or drag it onto the plate', pri: true, close: true, run: () => this.toSide(ctx, it.id) });
       else if (it.n) acts.push({ id: 'uncount', ic: 'undo', label: `Take back ${it.n + s.from}`, hint: 'Takes back this count and every one after it', pri: true, close: true, run: () => this.uncount(ctx, it.id) });
       else acts.push({ id: 'count', ic: 'tap', label: 'Count it', hint: 'Or just tap it', pri: true, close: true, run: () => this.count(ctx, it.id) });
-      acts.push(W2.colAct(() => s.col[it.id] || null, x => this.setCol(ctx, 'o' + it.id, x), 'Pick any colour for this one'));
+      acts.push(W2.colAct(() => s.col[it.id] || null, x => this.setCol(ctx, 'o' + it.id, x), 'Pick any color for this one'));
       if (s.done && !it.side && s.target == null) acts.push({ id: 'side', ic: 'next', label: 'Move it to Counted', hint: 'Counted ones go to the side, so none are missed', close: true, run: () => this.toSide(ctx, it.id) });
       acts.push({ id: 'take', ic: 'minus', label: 'Take it away', hint: 'Or drag it off the mat', close: true, run: () => this.take(ctx, [it.id]) });
       return { title: it.n ? `${label(s, 1)}: ${it.n + s.from}` : label(s, 1), acts: acts.slice(0, 4) };
@@ -174,7 +174,7 @@
       const s = ctx.s; ref.ids = ref.ids.filter(i => s.it.some(x => x.id === i)); if (!ref.ids.length || ref.gone) return null; ctx.sel = { ids: ref.ids };
       return { title: `${W2.plural(ref.ids.length, label(s, 1), label(s, 2))} circled`, acts: [
         { id: 'count', ic: 'tap', label: 'Count them', hint: 'One number each, in order', pri: true, dis: ref.ids.every(i => s.it.find(x => x.id === i).n), why: 'They are all counted', run: () => ref.ids.forEach(i => this.count(ctx, i)) },
-        W2.colAct(() => s.col[ref.ids[0]] || null, x => ref.ids.forEach(i => this.setCol(ctx, 'o' + i, x)), 'Show this group in one colour', 'Colour them'),
+        W2.colAct(() => s.col[ref.ids[0]] || null, x => ref.ids.forEach(i => this.setCol(ctx, 'o' + i, x)), 'Show this group in one color', 'Color them'),
         { id: 'take', ic: 'minus', label: 'Take them away', hint: 'Takes away the circled ones', close: true, run: () => { this.take(ctx, ref.ids); ref.gone = true; } }] };
     },
     tap(ctx, el, at) {
@@ -221,7 +221,7 @@
       { demo: 'tap', say: 'Tap each one once to count it. It lights up and its number is said. It cannot be counted twice.', show: ctx => ({ tap: true, pts: [def.objC(ctx, 0)] }) },
       { demo: 'field', say: 'The last number tells how many. Tap the ? in the big box to check.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-svg [data-q]') || def.objC(ctx, 0)] }) },
       { demo: 'drag', say: 'Drag one to move it, onto the plate or the Counted side, or off the mat to take it away.', show: ctx => { const G = geo(ctx.s); return { pts: [def.objC(ctx, 0), P2S(ctx, G.hasSide ? G.sideX + G.sideW / 2 : G.matW - 60, 120)] }; } },
-      { demo: 'circle', say: 'Draw a ring around some to count them, colour them or take them away.', show: ctx => { const p = def.objC(ctx, 0), G = geo(ctx.s), pos = posOf(ctx.s, G), f = ctx.s.it[0]; const c = f ? pos[f.id] : [G.matW / 2, G.matH / 2]; void p; return { pts: ellipse(ctx, c[0] + P / 2, c[1], P * 1.2, P * 0.6) }; } },
+      { demo: 'circle', say: 'Draw a ring around some to count them, color them or take them away.', show: ctx => { const p = def.objC(ctx, 0), G = geo(ctx.s), pos = posOf(ctx.s, G), f = ctx.s.it[0]; const c = f ? pos[f.id] : [G.matW / 2, G.matH / 2]; void p; return { pts: ellipse(ctx, c[0] + P / 2, c[1], P * 1.2, P * 0.6) }; } },
       { demo: 'tap', say: 'Tap the mat to count again, mix them up, add 1 more or hide them.', show: ctx => { const G = geo(ctx.s); return { tap: true, pts: [P2S(ctx, 20, G.matH - 20)] }; } },
     ],
     tips: ['Model first: "I touch each one and say a number." Tap slowly: the last number tells how many.',

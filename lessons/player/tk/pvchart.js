@@ -198,7 +198,7 @@
       return { title: `1 ${one(p, 1)}`, acts: [
         { id: 'up', ic: 'make', label: `Exchange 10 for 1 ${p + 1 <= 6 ? one(p + 1, 1) : ''}`.trim(), hint: L ? `Or drag it to the ${L}` : 'No bigger place', pri: cnt(s, p) >= 10, dis: !this.canUp(s, p), why: this.why(s, 'up', p), run: () => this.up(ctx, p, [k]) },
         { id: 'down', ic: 'brk', label: p - 1 >= -3 ? `Break into 10 ${one(p - 1, 2)}` : 'Break into 10', hint: R ? `Or drag it to the ${R}` : 'No smaller place', pri: cnt(s, p) < 10, dis: !this.canDown(s, p), why: this.why(s, 'down', p), run: () => this.down(ctx, p, k) },
-        { id: 'col', ic: 'palette', label: 'Colour', hint: `Colour this ${one(p, 1)} to show a group`, colour: { get: () => s.col.c[p][ref.k] || null, set: x => { s.col.c[p][ref.k] = x; } } },
+        { id: 'col', ic: 'palette', label: 'Color', hint: `Color this ${one(p, 1)} to show a group`, colour: { get: () => s.col.c[p][ref.k] || null, set: x => { s.col.c[p][ref.k] = x; } } },
         { id: 'take', ic: 'minus', label: 'Take it away', hint: 'Or drag it out of the chart', run: () => this.take(ctx, p, [k]) }] };
     },
     colActs(ctx, p) {
@@ -208,7 +208,7 @@
         { id: 'add', ic: 'plus', label: `Add 1 ${one(p, 1)}`, hint: `Or tap + above ${name}`, pri: true, dis: cnt(s, p) >= MAX, why: `That column is full (${MAX})`, run: () => this.step(ctx, p, 1) },
         { id: 'sub', ic: 'minus', label: `Take 1 ${one(p, 1)}`, hint: `Or tap − above ${name}`, dis: !cnt(s, p), why: `There are no ${one(p, 2)} to take away`, run: () => this.step(ctx, p, -1) },
         { id: 'dig', ic: on ? 'eyeoff' : 'eye', label: on ? 'Hide this digit' : 'Show this digit', hint: on ? 'It shows ? until you tap it' : 'Or tap the ? under the column', run: () => { s.rev['d' + p] = !on; if (on) s.all = false; } },
-        { id: 'col', ic: 'palette', label: 'Colour this column', hint: `Every ${one(p, 1)} in this column`, colour: { get: () => s.col.k[p] || null, set: x => { if (x) s.col.k[p] = x; else delete s.col.k[p]; s.col.c[p] = (s.col.c[p] || []).map(() => x); } } }] };
+        { id: 'col', ic: 'palette', label: 'Color this column', hint: `Every ${one(p, 1)} in this column`, colour: { get: () => s.col.k[p] || null, set: x => { if (x) s.col.k[p] = x; else delete s.col.k[p]; s.col.c[p] = (s.col.c[p] || []).map(() => x); } } }] };
     },
     digActs(ctx, p) {
       const s = ctx.s; if (!s.cols.includes(p)) return null; ctx.sel = { col: p };
@@ -216,13 +216,13 @@
       return { title: `${name} digit`, acts: [
         { id: 'chg', ic: 'pencil', label: 'Change the digit', hint: 'Pick 0 to 9', pri: true, close: true, run: () => { setTimeout(() => { const el = ctx.v.box.querySelector(`[data-dg="${p}"]`); if (el) this.pickDigit(ctx, el, p); }, 0); return false; } },
         { id: 'dig', ic: 'eyeoff', label: 'Hide this digit (?)', hint: 'Tap the ? to show it again', run: () => { s.rev['d' + p] = false; s.all = false; } },
-        { id: 'col', ic: 'palette', label: 'Colour', hint: 'Colour the digit card', colour: { get: () => s.col.d[p] || null, set: x => { if (x) s.col.d[p] = x; else delete s.col.d[p]; } } }] };
+        { id: 'col', ic: 'palette', label: 'Color', hint: 'Color the digit card', colour: { get: () => s.col.d[p] || null, set: x => { if (x) s.col.d[p] = x; else delete s.col.d[p]; } } }] };
     },
     groupActs(ctx, p, ref) {
       const s = ctx.s; if (ref.gone || !ref.ids.length) return null;
       ctx.sel = { ids: ref.ids.map(k => p + '_' + k) }; const n = ref.ids.length;
       return { title: `${n} ${one(p, n)} circled`, acts: [
-        { id: 'col', ic: 'palette', label: 'Colour them', hint: 'Show this group in one colour', pri: true, colour: { get: () => s.col.c[p][ref.ids[0]] || null, set: x => { ref.ids.forEach(i => { s.col.c[p][i] = x; }); } } },
+        { id: 'col', ic: 'palette', label: 'Color them', hint: 'Show this group in one color', pri: true, colour: { get: () => s.col.c[p][ref.ids[0]] || null, set: x => { ref.ids.forEach(i => { s.col.c[p][i] = x; }); } } },
         { id: 'up', ic: 'make', label: 'Exchange 10 for 1', hint: `Circle 10 ${one(p, 2)} to exchange`, dis: true, why: `Circle 10 ${one(p, 2)} to exchange them` },
         { id: 'take', ic: 'minus', label: 'Take them away', hint: 'Takes away the circled counters', close: true, run: () => { this.take(ctx, p, ref.ids); ref.gone = true; } }] };
     },

@@ -40,7 +40,7 @@ L = dict(
     id="K_Recognise_notes", warm_h=30, check_h=48,
     tools=["coins", "numberline", "counters"],
     grade="Kindergarten",
-    title="Recognise notes (QR riyals)",
+    title="Recognize notes (QR riyals)",
     slug="k-recognise-notes-us-dollars-cents",  # old title "Recognise notes (US: dollars & cents)": the slug keeps the live URL
     ican="I can name a riyal note. I can say which note is worth more.",
     ccss="2.MD.C.8 (readiness)",

@@ -97,7 +97,7 @@ SHAPES = {
     "square": [(-1, -1), (1, -1), (1, 1), (-1, 1)],
     "rectangle": [(-1, -.6), (1, -.6), (1, .6), (-1, .6)],
     "triangle": [(0, -1), (.9, .8), (-.9, .8)],                 # isosceles
-    "equilateral": [(0, -.95), (.95, .7), (-.95, .7)],
+    "equilateral": [(0, -.945), (.95, .7), (-.95, .7)],       # exactly equilateral: height = 1.9 × √3 / 2
     "right triangle": [(-.6, -.95), (-.6, .95), (.65, .95)],
     "scalene": [(-.9, .8), (.95, .8), (-.3, -.9)],
     "rhombus": [(0, -1), (.65, 0), (0, 1), (-.65, 0)],
@@ -121,7 +121,6 @@ SYM = {
     "square": [((0, -1.25), (0, 1.25)), ((-1.25, 0), (1.25, 0)), ((-1.2, -1.2), (1.2, 1.2)), ((-1.2, 1.2), (1.2, -1.2))],
     "rectangle": [((0, -.85), (0, .85)), ((-1.25, 0), (1.25, 0))],
     "triangle": [((0, -1.2), (0, 1.05))],
-    "equilateral": [((0, -1.2), (0, .95))],
     "right triangle": [], "scalene": [], "parallelogram": [],
     "rhombus": [((0, -1.25), (0, 1.25)), ((-.9, 0), (.9, 0))],
     "kite": [((0, -1.25), (0, 1.25))],
@@ -142,6 +141,14 @@ def _sym_poly(kind):
             o = ((P[(i + 2) % 5][0] + P[(i + 3) % 5][0]) / 2, (P[(i + 2) % 5][1] + P[(i + 3) % 5][1]) / 2)
             lines.append(((a[0] * 1.2, a[1] * 1.2), (o[0] * 1.3, o[1] * 1.3)))
         return lines
+    if kind == "equilateral":                    # 3 lines: each vertex to the middle of the opposite side
+        g = (sum(p[0] for p in P) / 3, sum(p[1] for p in P) / 3)
+        out = []
+        for i in range(3):
+            a, b, c = P[i], P[(i + 1) % 3], P[(i + 2) % 3]
+            m = ((b[0] + c[0]) / 2, (b[1] + c[1]) / 2)
+            out.append(((g[0] + (a[0] - g[0]) * 1.22, g[1] + (a[1] - g[1]) * 1.22), (g[0] + (m[0] - g[0]) * 1.6, g[1] + (m[1] - g[1]) * 1.6)))
+        return out
     if kind in ("hexagon", "octagon"):
         n = len(P)
         out = []

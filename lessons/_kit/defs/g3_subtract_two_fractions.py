@@ -165,7 +165,7 @@ for p, g in zip(L["prereq"], [
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
     _gd(point="Take away on one bar: 7 eighths, cross out 1 eighth, 6 eighths left. The parts stay eighths.",
-        say="“7 eighths subtract 1 eighth is 6 eighths.”", steps=["Shade 7 eighths.", "Cross out", "3. Count what is left:", "4. Keep eighths."],
+        say="“7 eighths subtract 1 eighth is 6 eighths.”", steps=["Shade 7 eighths.", "Cross out 1 eighth.", "Count what is left: 6.", "Keep eighths: 6 eighths."],
         ell="Students echo the stem twice.", tier2="Fold a strip into eighths; tear off 1 part.",
         watch="Writing 6 over 0. Response: “Did the parts change size? Still eighths.”"),
     _gd(point="Difference: compare 7 eighths and 3 eighths. The gap is 4 eighths, the same as taking away.",
@@ -194,7 +194,7 @@ for p, g in zip(L["wedo"], [
         watch="Agreeing with Tiny. Response: “Can a whole have 0 parts? The parts are still tenths.”", reveals="Knows the denominator names the part size."),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(point="★ 4 fifths, cross out 1, 3 fifths left.", steps=["Count the shaded parts:", "2. Cross out", "3. Count what is left:", "4. Keep fifths."],
+    _gd(point="★ 4 fifths, cross out 1, 3 fifths left.", steps=["Count the shaded parts: 4.", "Cross out 1 part.", "Count what is left: 3.", "Keep fifths: 3 fifths."],
         tell="“Only cross out shaded parts. Keep the denominator.”", ell="Frame: “4 fifths subtract 1 fifth is ___ fifths.”",
         tier2="Fifths strip; cover the crossed-out part.", watch="Writing 3 over 0. Response: “Still fifths.”"),
     _gd(point="★ True or false: row 2 is false because the denominator stays 10: 5 tenths.",
@@ -202,16 +202,16 @@ for p, g in zip(L["youdo"], [
         tell="“Check the denominator in every row.”", ell="Teach True = right, False = not right.", tier2="Cover 2 rows; check one at a time.",
         watch="Circling True for row 2. Response: “Can the parts be zeroths? The parts are tenths.”"),
     _gd(point="★ Shade 7 ninths, cross out 4: 3 ninths left. The picture shows why the denominator stays 9.",
-        steps=["Shade 7 parts.", "Cross out 4 of them.", "Count what is left:", "4. Write 3 over 9."],
+        steps=["Shade 7 parts.", "Cross out 4 of them.", "Count what is left: 3.", "Write 3 over 9."],
         tell="“Shade first. Then cross out shaded parts.”", ell="Frame: “I shaded ___. I crossed out ___. ___ are left.”",
         tier2="Shade with the student first.", watch="Crossing out white parts. Response: “Take away from the parts you have.”"),
     _gd(point="★★ Explain why: 8 ninths − 3 ninths = 5 ninths, not 5. The parts are ninths, so the answer is 5 ninths.",
-        steps=["Subtract the numerators: 8 − 3 =", "2. Keep the denominator", "3. Write 5 ninths.", "Write why Omar is not right."],
+        steps=["Subtract the numerators: 8 − 3 = 5.", "Keep the denominator: 9.", "Write 5 ninths.", "Write why Omar is not right."],
         tell="“5 wholes would be much more than 8 ninths.”", ell="Frame: “Omar is not right because ___.”",
         tier2="Ninths strip: 8 shaded, cross out 3, count the ninths.", watch="Agreeing with Omar. Response: “5 what? 5 ninths.”",
         reveals="Keeps the unit (ninths) in the answer."),
     _gd(point="★★ Multiple choice: the difference is 5 tenths (a). The denominator stays 10.",
-        steps=["Count the gap:", "2. Keep tenths.", "Circle a."], tell="“Look out: b, c and d change the denominator or add.”",
+        steps=["Count the gap: 9 − 4 = 5.", "Keep tenths: 5 tenths.", "Circle a."], tell="“Look out: b, c and d change the denominator or add.”",
         ell="Read the 4 choices aloud.", tier2="Cross out the choices that are not tenths first.",
         watch="Circling c (adding). Response: “Difference means subtract.”"),
     _gd(point="★★ Count back 6 eighths from 13 eighths: land on 7 eighths.",
@@ -225,7 +225,7 @@ for p, g in zip(L["youdo"], [
         tier2="Draw a bar of 12; color 7 for adults, 2 for glasses; count the rest.",
         watch="Stopping at 5 twelfths. Response: “Some children wear glasses. Take them away too.”", reveals="Solves a 2-step fraction problem. Skip if overloaded."),
     _gd(point="★★★ Missing numerators: 10 − 3 = 7, so 3; 2 wholes = 8 fourths, and 15 − 7 = 8, so 7.",
-        steps=["Think: 10 − ? =", "2. Write", "3. 2 = 8 fourths.", "15 − ? =", "5. Write 7."],
+        steps=["Think: 10 − ? = 7.", "Write 3.", "2 wholes = 8 fourths.", "15 − ? = 8.", "Write 7."],
         tell="“Change the 2 into fourths first.”", ell="Frame: “10 subtract ___ is 7.”", tier2="Fourths strips: build 15 fourths, take away until 2 wholes are left.",
         watch="Writing 13 for the second (15 − 2). Response: “2 is 2 wholes. How many fourths is that?”"),
 ]): p["guide"] = g

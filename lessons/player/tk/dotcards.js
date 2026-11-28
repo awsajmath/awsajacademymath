@@ -59,15 +59,15 @@
       const s = ctx.s; ctx.sel = { card: true };
       return { title: 'The dot card', acts: [
         { id: 'flash', ic: 'eye', label: 'Flash', hint: `Shows the dots for ${s.flash} seconds`, pri: true, close: true, run: () => { setTimeout(() => this.flash(ctx), 0); return false; } },
-        { id: 'two', ic: 'split', label: s.two ? 'One colour' : 'Two colours', hint: s.two ? 'All the dots red' : 'See the number in 2 parts', run: () => { s.two = !s.two; if (s.two && !s.p.slice(0, s.n).some(Boolean)) for (let i = Math.ceil(s.n / 2); i < s.n; i++) s.p[i] = 1; } },
+        { id: 'two', ic: 'split', label: s.two ? 'One color' : 'Two colors', hint: s.two ? 'All the dots red' : 'See the number in 2 parts', run: () => { s.two = !s.two; if (s.two && !s.p.slice(0, s.n).some(Boolean)) for (let i = Math.ceil(s.n / 2); i < s.n; i++) s.p[i] = 1; } },
         { id: 'mix', ic: 'reset', label: 'Mix up', hint: 'The same dots, scattered a new way', run: () => { s.seed++; s.lay = 'scatter'; } },
         { id: 'next', ic: 'next', label: 'Next card', hint: 'One more dot (after 10, back to 1)', run: () => { this.setN(s, s.n >= 10 ? 1 : s.n + 1); s.rev.n = false; s.all = false; } }] };
     },
     dotActs(ctx, i) {
       const s = ctx.s; if (i >= s.n) return null; ctx.sel = { ids: [i] };
       return { title: 'Dot ' + (i + 1), acts: [
-        { id: 'sw', ic: 'reset', label: s.two && s.p[i] ? 'Make it red' : 'Make it blue', hint: 'Two colours show two parts', pri: true, run: () => { if (!s.two) { s.two = true; s.p = s.p.map(() => 0); } s.p[i] = s.p[i] ? 0 : 1; delete s.col[i]; } },
-        W2.colAct(() => s.col[i] || null, c => this.setCol(ctx, 'd' + i, c), 'Pick any colour for this dot'),
+        { id: 'sw', ic: 'reset', label: s.two && s.p[i] ? 'Make it red' : 'Make it blue', hint: 'Two colors show two parts', pri: true, run: () => { if (!s.two) { s.two = true; s.p = s.p.map(() => 0); } s.p[i] = s.p[i] ? 0 : 1; delete s.col[i]; } },
+        W2.colAct(() => s.col[i] || null, c => this.setCol(ctx, 'd' + i, c), 'Pick any color for this dot'),
         { id: 'take', ic: 'minus', label: 'Take it away', hint: 'Or tap − at the top', close: true, run: () => { s.p.splice(i, 1); s.p.push(0); const c = {}; Object.keys(s.col).forEach(k => { if (+k < i) c[k] = s.col[k]; else if (+k > i) c[+k - 1] = s.col[k]; }); s.col = c; s.n--; } }] };
     },
     groupActs(ctx, ref) {
@@ -75,7 +75,7 @@
       return { title: `${W2.plural(ref.ids.length, 'dot')} circled`, acts: [
         { id: 'blue', ic: 'split', label: 'Make them blue', hint: 'The other part of the number', pri: true, run: () => { if (!s.two) { s.two = true; s.p = s.p.map(() => 0); } ref.ids.forEach(i => { s.p[i] = 1; delete s.col[i]; }); } },
         { id: 'red', ic: 'split', label: 'Make them red', hint: 'The first part of the number', run: () => { ref.ids.forEach(i => { s.p[i] = 0; delete s.col[i]; }); } },
-        W2.colAct(() => s.col[ref.ids[0]] || null, c => ref.ids.forEach(i => this.setCol(ctx, 'd' + i, c)), 'Show this group in one colour', 'Colour them')] };
+        W2.colAct(() => s.col[ref.ids[0]] || null, c => ref.ids.forEach(i => this.setCol(ctx, 'd' + i, c)), 'Show this group in one color', 'Color them')] };
     },
     tap(ctx, el, at) {
       TK.closePops();
@@ -97,18 +97,18 @@
     dotC(ctx, i) { const q = pos(ctx.s)[i]; return q ? P2S(ctx, q[0], q[1]) : P2S(ctx, 300, 180); },
     help: [
       { demo: 'tap', say: 'Tap the card to flash it: look fast, then say how many.', show: ctx => ({ tap: true, pts: [P2S(ctx, 40, 40)] }) },
-      { demo: 'tap', say: 'Tap a dot to make it blue. Two colours show two parts.', show: ctx => ({ tap: true, pts: [def.dotC(ctx, 0)] }) },
+      { demo: 'tap', say: 'Tap a dot to make it blue. Two colors show two parts.', show: ctx => ({ tap: true, pts: [def.dotC(ctx, 0)] }) },
       { demo: 'circle', say: 'Draw a ring around some dots to make them all blue.', show: ctx => ({ pts: ellipse(ctx, 300, 180, 150, 90) }) },
       { demo: 'step', say: 'Tap + or − at the top for 1 more or 1 less dot.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-head .wy-step[data-d="1"]')] }) },
       { demo: 'field', say: 'Tap the ? to see how many dots.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="n"]')] }) },
     ],
     tips: ['Flash the card (tap it) and ask "How many? How did you see them?" before showing the number.',
-      'Two colours show the parts: "I see 3 and 2." Tap dots or ring them to change the parts.',
+      'Two colors show the parts: "I see 3 and 2." Tap dots or ring them to change the parts.',
       'Change the layout at the top: dice and ten-frame patterns help students see without counting.',
       'Mix up scatters the same dots: is it still 5?'],
     coach: [
       { at: ctx => R2S(ctx, 6, 6, CW - 12, CH - 12), say: 'Tap the card to flash it.', side: 'right' },
-      { at: ctx => { const q = pos(ctx.s)[0]; return q ? R2S(ctx, q[0] - RD, q[1] - RD, 2 * RD, 2 * RD) : null; }, say: 'Tap a dot to change its colour.', side: 'right' },
+      { at: ctx => { const q = pos(ctx.s)[0]; return q ? R2S(ctx, q[0] - RD, q[1] - RD, 2 * RD, 2 * RD) : null; }, say: 'Tap a dot to change its color.', side: 'right' },
       HELPBTN],
     LAYS, partsOf: parts,
   };

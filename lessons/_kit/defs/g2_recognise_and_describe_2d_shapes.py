@@ -27,7 +27,8 @@ L = dict(
     id="G2_Recognise_and_describe_2D_shapes", warm_h=30, check_h=46,
     tools=["shapes2d", "dots", "geoboard", "ruler"],
     grade="Grade 2",
-    title="Recognise and describe 2D shapes",
+    title="Recognize and describe 2D shapes",
+    slug="g2-recognise-and-describe-2d-shapes",  # old title "Recognise and describe 2D shapes" (UK spelling): the slug keeps the live URL
     ican="I can name a 2D shape by counting its straight sides.",
     ccss="",
     wrm="WRM Year 3 · Summer Block 4 · Step 7",

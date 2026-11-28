@@ -74,13 +74,13 @@
         { id: 'sh', ic: on ? 'minus' : 'fill', label: on ? 'Unshade it' : 'Shade it', hint: on ? 'Or drag from a shaded number' : 'Or drag across numbers', pri: true, run: () => this.shade(s, v, !on) },
         { id: 'jump', ic: 'jump', label: `Jump +10 to ${up}`, hint: 'An arrow to the number below. Tap it to turn it', dis: !onChart(s, up) || s.jumps.some(j => j[0] === v && j[1] === up), why: !onChart(s, up) ? 'There is no number 10 more on this chart' : 'That jump is already there', run: () => { s.jumps.push([v, up]); } },
         { id: 'hide', ic: 'eyeoff', label: 'Hide it', hint: 'It turns into ? to find', run: () => { if (!s.hid.includes(v)) s.hid.push(v); s.rev['q' + v] = false; s.all = false; } },
-        W2.colAct(() => this.getCol(ctx, 'v' + v), c => this.setCol(ctx, 'v' + v, c), 'Shade it in any colour')] };
+        W2.colAct(() => this.getCol(ctx, 'v' + v), c => this.setCol(ctx, 'v' + v, c), 'Shade it in any color')] };
     },
     jumpActs(ctx, i) {
       const s = ctx.s, j = s.jumps[i]; if (!j) return null; ctx.sel = { j: i };
       return { title: `Jump ${j[1] > j[0] ? '+' : '−'}${Math.abs(j[1] - j[0])}: ${j[0]} to ${j[1]}`, acts: [
         { id: 'turn', ic: 'reset', label: 'Turn it around', hint: `${j[1]} to ${j[0]}: ${j[1] > j[0] ? '10 less' : '10 more'}`, pri: true, run: () => { s.jumps[i] = [j[1], j[0]]; } },
-        W2.colAct(() => s.col['j' + i] || null, c => this.setCol(ctx, 'j' + i, c), 'Colour this jump'),
+        W2.colAct(() => s.col['j' + i] || null, c => this.setCol(ctx, 'j' + i, c), 'Color this jump'),
         { id: 'take', ic: 'minus', label: 'Take it away', hint: 'Takes away this arrow', close: true, run: () => { s.jumps.splice(i, 1); const c = {}; Object.keys(s.col).forEach(k => { const n = +k.slice(1); if (n < i) c[k] = s.col[k]; else if (n > i) c['j' + (n - 1)] = s.col[k]; }); s.col = c; } }] };
     },
     titleActs(ctx) {
@@ -116,7 +116,7 @@
     first: s => s.start + s.r0 * 10,
     help: [
       { demo: 'paint', say: 'Drag across numbers to shade them.', show: ctx => { const a = def.first(ctx.s); return { pts: [def.numC(ctx, a + 1), def.numC(ctx, a + 5)] }; } },
-      { demo: 'tap', say: 'Tap a number to shade it, jump 10 more, hide it or colour it.', show: ctx => ({ tap: true, pts: [def.numC(ctx, def.first(ctx.s) + 3)] }) },
+      { demo: 'tap', say: 'Tap a number to shade it, jump 10 more, hide it or color it.', show: ctx => ({ tap: true, pts: [def.numC(ctx, def.first(ctx.s) + 3)] }) },
       { demo: 'jump', say: 'Jump +10 draws an arrow to the number below. Tap the arrow to turn it.', show: ctx => { const a = def.first(ctx.s) + 3; return { pts: [def.numC(ctx, a), def.numC(ctx, a + (ctx.s.r1 > ctx.s.r0 ? 10 : 1))] }; } },
       { demo: 'field', say: 'Tap a ? on the chart to see the number.', show: ctx => { const h = ctx.s.hid.find(v => onChart(ctx.s, v)); return { tap: true, pts: [h != null ? def.numC(ctx, h) : elC(ctx, '.wy-f [data-k="m"]')] }; } },
     ],

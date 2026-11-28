@@ -1750,7 +1750,7 @@
   // the tool open now (for the bottom bar's 💬): a magic pen, the top tool window, or the last pieces on the slide
   function openTool() {
     const M = window.AwsajMagic, mm = M && M.mode && M.mode();
-    if (mm) return { tool: { k: 'magic-' + mm, cfg: mm === 'color' ? { color: M.color() } : null, q: currentProblem() }, title: mm === 'color' ? 'Magic colour pen' : 'Magic answer pen' };
+    if (mm) return { tool: { k: 'magic-' + mm, cfg: mm === 'color' ? { color: M.color() } : null, q: currentProblem() }, title: mm === 'color' ? 'Magic color pen' : 'Magic answer pen' };
     const ps = [...document.querySelectorAll('.panel')].filter(p => p.isConnected && p.offsetParent !== null);
     ps.sort((a, b) => (+b.style.zIndex || 0) - (+a.style.zIndex || 0));
     const p = ps[0];

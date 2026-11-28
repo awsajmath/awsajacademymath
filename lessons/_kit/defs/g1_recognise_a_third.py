@@ -27,7 +27,8 @@ L = dict(
     id="G1_Recognise_a_third", warm_h=30, check_h=46,
     tools=["fractionbar", "shapes2d", "equalgroups", "counters"],
     grade="Grade 1",
-    title="Recognise a third",
+    title="Recognize a third",
+    slug="g1-recognise-a-third",  # old title "Recognise a third" (UK spelling): the slug keeps the live URL
     ican="I can find 1 third of a shape. It is 1 of 3 equal parts.",
     ccss="",
     wrm="WRM Year 2 · Summer Block 1 · Step 7",
@@ -198,7 +199,7 @@ attach(L, {
     "exit": [
         N("In this problem we check for 1 third and write it.", "3 equal parts, 1 shaded: 1 over 3.", ["Check the parts are equal.", "Circle yes.", "Write 1 over 3."],
           "Read the question aloud.", "Read aloud. Allow a paper strip.", "Writing 3 over 1. Note it; do not correct during the exit ticket.",
-          reveals="Recognises and writes 1 third.", tools=[FB(3)]),
+          reveals="Recognizes and writes 1 third.", tools=[FB(3)]),
         N("In this problem the parts are not equal.", "3 parts, not equal: not a third.", ["Count the parts: 3.", "Same size? No.", "Circle no."],
           "Read the question aloud.", "Read aloud.", "Circling yes. Note it for tomorrow: equal parts again.", reveals="Insists on equal parts.", tools=[FB(3)]),
     ],

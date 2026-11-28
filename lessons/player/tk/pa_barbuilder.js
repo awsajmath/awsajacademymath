@@ -309,7 +309,7 @@
         { id: 'type', ic: 'pencil', label: 'Type the number', hint: 'Or tap a number in the story', pri: true, close: true, run: () => { setTimeout(() => def.askVal(ctx, b, 'seg', i, 'the number in this part'), 0); return false; } },
         q ? { id: 'unq', ic: 'none', label: 'Take the ? away', hint: 'The part is blank again', run: () => { sg.v = ''; } } : { id: 'q', ic: 'eye', label: 'Put ? here', hint: 'Or drag the ? from the tray', run: () => { sg.v = '?'; } },
         { id: 'split', ic: 'split', label: 'Split into equal parts', hint: 'Pick 2 to 10 parts', dis: !s.split || b.segs.length >= MAXS, why: s.split ? 'Up to 12 parts' : 'Splitting is off for this problem', close: true, run: () => { setTimeout(() => def.splitMenu(ctx, b, i), 0); return false; } },
-        PA.colAct(() => s.col[k] || null, c => def.setCol(ctx, k, c), b.eq ? 'Colour this part' : 'Colour this part')] };
+        PA.colAct(() => s.col[k] || null, c => def.setCol(ctx, k, c), b.eq ? 'Color this part' : 'Color this part')] };
     },
     splitMenu(ctx, b, i) {
       const el = ctx.v.box.querySelector(`[data-seg="${b.id}_${i}"]`) || ctx.v.box;
@@ -331,7 +331,7 @@
         { id: 'type', ic: 'pencil', label: 'Type the difference', hint: 'Or tap a number in the story', pri: true, close: true, run: () => { setTimeout(() => def.askVal(ctx, b, 'gap', 0, 'the difference'), 0); return false; } },
         q ? { id: 'unq', ic: 'none', label: 'Take the ? away', hint: 'It is blank again', run: () => { b.gap.v = ''; } } : { id: 'q', ic: 'eye', label: 'Put ? here', hint: 'Or drag the ? from the tray', run: () => { b.gap.v = '?'; } },
         { id: 'del', ic: 'trash', label: 'Take the difference away', hint: 'The bar stays', close: true, run: () => { b.gap = null; delete s.col[k]; } },
-        PA.colAct(() => s.col[k] || null, c => def.setCol(ctx, k, c), 'Colour the difference')] };
+        PA.colAct(() => s.col[k] || null, c => def.setCol(ctx, k, c), 'Color the difference')] };
     },
     braceBub(ctx, bid) {
       const s = ctx.s, b = def.bar(s, bid); if (!b || !b.brace) return null; const k = 'b' + bid + 'r', q = isQ(b.brace.v);
@@ -340,7 +340,7 @@
         { id: 'type', ic: 'pencil', label: 'Type the total', hint: 'Or tap a number in the story', pri: true, close: true, run: () => { setTimeout(() => def.askVal(ctx, b, 'brace', 0, 'the total'), 0); return false; } },
         q ? { id: 'unq', ic: 'none', label: 'Take the ? away', hint: 'It is blank again', run: () => { b.brace.v = ''; } } : { id: 'q', ic: 'eye', label: 'Put ? here', hint: 'Or drag the ? from the tray', run: () => { b.brace.v = '?'; } },
         { id: 'del', ic: 'trash', label: 'Take the brace away', hint: 'The bar stays', close: true, run: () => { b.brace = null; delete s.col[k]; } },
-        PA.colAct(() => s.col[k] || null, c => def.setCol(ctx, k, c), 'Colour the brace')] };
+        PA.colAct(() => s.col[k] || null, c => def.setCol(ctx, k, c), 'Color the brace')] };
     },
     labBub(ctx, bid) {
       const s = ctx.s, b = def.bar(s, bid); if (!b) return null; const mx = Math.max(...s.bars.map(total));

@@ -369,7 +369,7 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem the straw starts over cube 3.", steps=["Find the start of the straw: over cube 3.", "Count only the green cubes under it.", "Write 9."],
         tools=[NLC(2, 9), CU(9, "straw")],
         point="The length is the cubes under the object only. Tiny counted 2 cubes that are not under the straw.", say="“Where does the straw start? Count from there.”",
-        student="“I count only the cubes under the straw. It is 9 cubes long.”", ell="Frame: “It starts over cube ___. It is ___ cubes long.”", tier2="Cover the grey cubes with a card.",
+        student="“I count only the cubes under the straw. It is 9 cubes long.”", ell="Frame: “It starts over cube ___. It is ___ cubes long.”", tier2="Cover the gray cubes with a card.",
         watch="Writing 11. Response: “Is cube 1 under the straw?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
@@ -392,12 +392,12 @@ for p, g in zip(L["youdo"], [
         watch="Counting both rows together (10). Response: “One object at a time.”"),
     _gd(intro="In this problem Kim says the crayon is 6 cubes long.", steps=["Where does it start? Over cube 2.", "Count only the green cubes: 5.", "Kim counted cube 1 too.", "Write 5."],
         tools=[NLC(1, 5), CU(5, "crayon", color="red")],
-        point="★★ Kim counted a cube that is not under the crayon.", tell="“Look at the start first.”", ell="Frame: “Kim is wrong. The crayon is 5 cubes long.”", tier2="Cover the grey cube with a finger.",
+        point="★★ Kim counted a cube that is not under the crayon.", tell="“Look at the start first.”", ell="Frame: “Kim is wrong. The crayon is 5 cubes long.”", tier2="Cover the gray cube with a finger.",
         watch="Writing 6 like Kim. Response: “Is cube 1 under the crayon?”"),
     _gd(intro="In this problem the stick starts over cube 4.", steps=["Find the start: over cube 4.", "Count only the green cubes: 7.", "Write 7."],
         tools=[NLC(3, 7), CU(7, "stick")],
         point="★★★ Count only the cubes under the object.", tell="“It does not start at the first cube. Count from where it starts.”", ell="Frame: “It starts over cube ___. It is ___ cubes long.”",
-        tier2="Cover the grey cubes with cards.", watch="Writing 10 or 12. Response: “Which cubes are under the stick?”", reveals="Understands length as the units it covers. Skip if overloaded."),
+        tier2="Cover the gray cubes with cards.", watch="Writing 10 or 12. Response: “Which cubes are under the stick?”", reveals="Understands length as the units it covers. Skip if overloaded."),
     _gd(intro="In this problem we draw a line longer than 5 cubes and shorter than 9 cubes.", steps=["Choose 6, 7 or 8.", "Start on the dot.", "Draw and stop after your number of cubes.", "Write the length."],
         tools=[CU(7, "line", color="blue")],
         point="★★★ Reason about length: more than 5 and less than 9.", tell="“Pick a number between 5 and 9.”", ell="Frame: “My line is ___ cubes long.”",
@@ -409,7 +409,7 @@ for p, g in zip(L["exit"], [
         watch="Writing 10. Note it for tomorrow."),
     _gd(intro="In this problem the line starts over cube 3.", steps=["Find the start: over cube 3.", "Count only the green cubes: 6."], tools=[NLC(2, 6), CU(6, "line", color="blue")],
         point="Count only the cubes under the object.", reveals="6 cubes. Students who write 8 or 10 need more practice lining up with the start.", ell="Read the prompt aloud.",
-        tier2="Read aloud; allow covering the grey cubes.", watch="Writing 8. Note it; do not correct during the exit ticket."),
+        tier2="Read aloud; allow covering the gray cubes.", watch="Writing 8. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
 
 # ---- 26 Nov: visual / concrete support card on every problem, warm-up teacher wording (def-only)

@@ -225,14 +225,14 @@ from defs._g2b import S, sup, W, warm, NL, BUN, FB, PWM, MONEY, COL, SH2  # noqa
 
 
 def _all(d):
-    return S([f"Fold a paper strip into {d} equal parts.", f"Colour every part: {d} out of {d}.", "The whole strip is coloured: 1 whole."],
+    return S([f"Fold a paper strip into {d} equal parts.", f"Color every part: {d} out of {d}.", "The whole strip is colored: 1 whole."],
              [f"Draw a bar in {d} equal parts. Shade them all."], f"“{d} {NM[d]} is 1 whole.”", [FB(d, d)])
 
 
 def _more(n, d):
     m = d - n
-    return S([f"Fold a strip into {d} equal parts. Colour {n}.", f"Count the parts still white: {m}.", f"{n} and {m} {NM[d]} make 1 whole."],
-             [f"Draw a bar in {d} parts. Shade {n}. Shade the rest in another colour: {m}."], f"“{n} and {m} make {d}: the whole.”", [FB(d, n), PWM(d, [n, "?"], answer=m)])
+    return S([f"Fold a strip into {d} equal parts. Color {n}.", f"Count the parts still white: {m}.", f"{n} and {m} {NM[d]} make 1 whole."],
+             [f"Draw a bar in {d} parts. Shade {n}. Shade the rest in another color: {m}."], f"“{n} and {m} make {d}: the whole.”", [FB(d, n), PWM(d, [n, "?"], answer=m)])
 
 
 sup(L, {
@@ -240,13 +240,13 @@ sup(L, {
         S(["Cut out the parts. Lay one on top of another.", "They do not match: not equal."], ["Draw the shape. Measure each part with a ruler."], "“Equal parts match exactly.”",
           [FB(3, 0)]),
         S(["Fold a strip into 4 equal parts.", "Count the parts: 4."], ["Draw a bar in 4 parts. Number them 1 to 4."], "“4 equal parts: quarters.”", [FB(4, 1)]),
-        S(["Fold a strip in 2. Colour 1 part.", "1 of 2 equal parts: a half."], ["Draw a bar in 2 parts. Shade 1."], "“2 equal parts are halves. 1 of them is a half.”", [FB(2, 1)]),
+        S(["Fold a strip in 2. Color 1 part.", "1 of 2 equal parts: a half."], ["Draw a bar in 2 parts. Shade 1."], "“2 equal parts are halves. 1 of them is a half.”", [FB(2, 1)]),
     ],
     "ido": [_all(3), _more(1, 4),
             S(["Fold strips into 2, 3 and 4 equal parts. Shade every part of each.", "2 halves, 3 thirds, 4 quarters: every part shaded."],
               ["Draw a bar for each card. Circle the bars that are full."], "“All the parts: 1 whole.”", [FB(2, 2), FB(4, 4), FB(3, 3)])],
     "wedo": [_more(2, 4),
-             S(["Fold a paper circle into 3 parts. Colour 1.", "The rest is 2 parts: 2 thirds."], ["Draw a circle in 3 parts. Shade 1. Count the white parts."], "“1 third and 2 thirds make 1 whole.”",
+             S(["Fold a paper circle into 3 parts. Color 1.", "The rest is 2 parts: 2 thirds."], ["Draw a circle in 3 parts. Shade 1. Count the white parts."], "“1 third and 2 thirds make 1 whole.”",
                [FB(3, 1), PWM(3, [1, "?"], answer=2)]),
              S(["Cut 2 same-size paper squares. Fold each into 4 equal parts a different way.", "Cut out 1 part of each. Lay them on top: the same amount."],
                ["Draw both squares. Shade 1 quarter of each."], "“Same-size wholes, 1 quarter each: the same amount.”", [FB(4, 1, bars=2), SH2(["square"])]),
@@ -255,7 +255,7 @@ sup(L, {
     "youdo": [_all(2), _more(1, 3),
               S(["Fold strips into 2, 3 and 4 equal parts. Shade the parts on each card.", "3 thirds, 2 halves, 4 quarters: every part shaded."],
                 ["Draw a bar for each card. Circle the bars that are full."], "“All the parts: 1 whole.”", [FB(3, 3), FB(2, 2), FB(4, 4)]),
-              S(["Fold a strip in 4. Colour 3. 1 part is white: 1 quarter.", "Fold a strip in 2. Colour 1. 1 part is white: 1 half."],
+              S(["Fold a strip in 4. Color 3. 1 part is white: 1 quarter.", "Fold a strip in 2. Color 1. 1 part is white: 1 half."],
                 ["Draw both bars. Shade the given parts. Count the white parts."], "“Count the parts left to make 1 whole.”", [FB(4, 3), FB(2, 1)]),
               S(["Fold one strip in 4 and one in 3.", "Count the parts: 4 quarters, 3 thirds."], ["Draw both bars. Number the parts."], "“4 quarters is 1 whole. 3 thirds is 1 whole.”",
                 [FB(4, 4), FB(3, 3)]),
@@ -263,7 +263,7 @@ sup(L, {
                 "“1 quarter and 1 third are not the same amount.”", [FB(4, 1), FB(3, 1)]),
               S(["Fold a paper pizza in 3. Put olives on 1 part.", "Count the parts with no olives: 2."], ["Draw a circle in 3 parts. Shade 1. Count the white parts."],
                 "“The whole is 3 thirds. 2 thirds have no olives.”", [FB(3, 1)]),
-              S(["Fold a strip into 4 parts. Colour all 4.", "The whole strip is coloured: 1 whole, not less."], ["Draw a bar in 4 parts. Shade all 4."], "“4 quarters is 1 whole.”",
+              S(["Fold a strip into 4 parts. Color all 4.", "The whole strip is colored: 1 whole, not less."], ["Draw a bar in 4 parts. Shade all 4."], "“4 quarters is 1 whole.”",
                 [FB(4, 4)])],
     "exit": [_all(3), _more(1, 2)],
 })

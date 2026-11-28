@@ -76,7 +76,7 @@
       return { title: (back ? 'Out: ' : 'In: ') + (ctx.shown(key) ? (back ? V.outV : V.inV) : '?'), acts: [
         { id: 'go', ic: 'next', label: back ? 'Run it backwards' : 'Put it in the machine', hint: back ? 'Or drag Out into a machine' : 'Or drag In into a machine', pri: true, run: () => this.run(ctx, back) },
         { id: 'chg', ic: 'mark', label: 'Change the number', hint: 'Type a new ' + (back ? 'Out' : 'In') + ' number', close: true, run: () => this.clickField(ctx, key) },
-        W2.colAct(() => s.col[key] || null, c => this.setCol(ctx, key, c), 'Colour this box')] };
+        W2.colAct(() => s.col[key] || null, c => this.setCol(ctx, key, c), 'Color this box')] };
     },
     machActs(ctx, i) {
       const s = ctx.s, q = W4.isQ(s.rules[i]), on = !hidR(s, i) || ctx.shown('r' + i); ctx.sel = { m: i };
@@ -85,7 +85,7 @@
         { id: 'chg', ic: 'mark', label: 'Change the rule', hint: 'Pick a new rule', close: true, run: () => this.clickField(ctx, 'r' + i) },
         s.rules.length < 3 ? { id: 'more', ic: 'plus', label: 'Add a machine', hint: 'A second step: + 1', run: () => { s.rules.push('+ 1'); s.rev['r' + (s.rules.length - 1)] = true; s.answer = s.answers = null; if (W4.isQ(s.out)) s.rev.out = false; } }
           : { id: 'less', ic: 'minus', label: 'Take a machine away', hint: 'Back to 2 steps', run: () => { s.rules.pop(); delete s.hr[2]; s.answer = s.answers = null; } },
-        W2.colAct(() => s.col['m' + i] || null, c => this.setCol(ctx, 'm' + i, c), 'Colour this machine')] };
+        W2.colAct(() => s.col['m' + i] || null, c => this.setCol(ctx, 'm' + i, c), 'Color this machine')] };
     },
     tap(ctx, el, at) {
       TK.closePops(); const s = ctx.s, V = vals(s);
