@@ -1,4 +1,4 @@
-"""Grade 1 · Measure in litres (the site title keeps the WRM spelling; the lesson text uses US "liters").
+"""Grade 1 · Measure in liters (US spelling in the title and text; the WRM step is "Measure in litres").
 Sources: WRM Y2 Spring Block 4 (Mass, capacity and temperature) Step 7 teaching slides, worksheet, TA pre-teach and its
 Guide D teaching guide (Curriculum Hub). Milliliters make too many for a big container, so we use a bigger unit: the
 liter (L). Read a liter scale: find what each line is worth first (1, 2, 5 or 10 liters), then read the level; read
@@ -37,7 +37,8 @@ L = dict(
     id="G1_Measure_in_litres", warm_h=30, check_h=46,
     tools=["jug", "numberline", "counters"],
     grade="Grade 1",
-    title="Measure in litres",
+    title="Measure in liters",
+    slug="g1-measure-in-litres",  # old title "Measure in litres" (UK spelling): the slug keeps the live URL
     ican="I can measure volume in liters. I find what each line is worth.",
     ccss="3.MD.A.2",
     wrm="WRM Year 2 · Spring Block 4 · Step 7",
@@ -280,4 +281,4 @@ L["warm4_guides"] = [
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
-L["enrichment"] = "Beyond the Grade 1 CCSS: Measuring volume in litres is Grade 3 (3.MD.A.2)."
+L["enrichment"] = "Beyond the Grade 1 CCSS: Measuring volume in liters is Grade 3 (3.MD.A.2)."

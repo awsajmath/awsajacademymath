@@ -32,7 +32,8 @@ L = dict(
     id="G2_Measure_capacity_and_volume_in_litres_and_millilitres", warm_h=30, check_h=46,
     tools=["jug", "convert", "numberline", "grid"],
     grade="Grade 2",
-    title="Measure capacity and volume in litres and millilitres",
+    title="Measure capacity and volume in liters and milliliters",
+    slug="g2-measure-capacity-and-volume-in-litres-and-millilitres",  # old title "Measure capacity and volume in litres and millilitres" (UK spelling): the slug keeps the live URL
     ican="I can read the volume in a jug in liters and milliliters.",
     ccss="2.MD.B.6, 3.MD.A.2",
     wrm="WRM Year 3 · Spring Block 4 · Step 8",
@@ -237,4 +238,4 @@ close_gaps(L, {
 ])
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
-L["enrichment"] = "Beyond the Grade 2 CCSS: Liquid volume in litres and millilitres is Grade 3 (3.MD.A.2)."
+L["enrichment"] = "Beyond the Grade 2 CCSS: Liquid volume in liters and milliliters is Grade 3 (3.MD.A.2)."

@@ -1,5 +1,5 @@
-"""Grade 2 · Measure capacity and volume in millilitres (support block; the site title keeps the WRM spelling, the
-lesson text uses US "milliliters").
+"""Grade 2 · Measure capacity and volume in milliliters (support block; US spelling in the title and text, the
+WRM step is "Measure capacity and volume in millilitres").
 Sources: WRM Y3 Spring Block 4 (Mass and capacity) Step 7 teaching slides, worksheet, TA pre-teach and its Guide D teaching
 guide (Curriculum Hub). Volume is how much liquid is in a container now; capacity is the most it can hold. To read a
 scale, count the equal parts between 2 numbers, share the number by the parts to find 1 interval (1,000 ÷ 10 = 100,
@@ -36,7 +36,8 @@ L = dict(
     id="G2_Measure_capacity_and_volume_in_millilitres", warm_h=30, check_h=46,
     tools=["jug", "numberline", "convert"],
     grade="Grade 2",
-    title="Measure capacity and volume in millilitres",
+    title="Measure capacity and volume in milliliters",
+    slug="g2-measure-capacity-and-volume-in-millilitres",  # old title "Measure capacity and volume in millilitres" (UK spelling): the slug keeps the live URL
     ican="I can read a scale in milliliters. I find what 1 interval is worth.",
     ccss="2.MD.B.6, 3.MD.A.2",
     wrm="WRM Year 3 · Spring Block 4 · Step 7",
@@ -256,4 +257,4 @@ L["warm4_guides"] = [
 ]
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
-L["enrichment"] = "Beyond the Grade 2 CCSS: Liquid volume in millilitres is Grade 3 (3.MD.A.2)."
+L["enrichment"] = "Beyond the Grade 2 CCSS: Liquid volume in milliliters is Grade 3 (3.MD.A.2)."

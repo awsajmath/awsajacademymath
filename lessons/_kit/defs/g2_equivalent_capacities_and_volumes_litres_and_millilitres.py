@@ -29,7 +29,8 @@ L = dict(
     id="G2_Equivalent_capacities_and_volumes_litres_and_millilitres", warm_h=30, check_h=46,
     tools=["jug", "barmodel", "numberline", "convert", "grid"],
     grade="Grade 2",
-    title="Equivalent capacities and volumes (litres and millilitres)",
+    title="Equivalent capacities and volumes (liters and milliliters)",
+    slug="g2-equivalent-capacities-and-volumes-litres-and-millilitres",  # old title "Equivalent capacities and volumes (litres and millilitres)" (UK spelling): the slug keeps the live URL
     ican="I can make 1 liter with milliliters.",
     ccss="2.NBT.B.7, 3.MD.A.2",
     wrm="WRM Year 3 · Spring Block 4 · Step 9",
@@ -245,4 +246,4 @@ for _k in ("prereq", "ido", "wedo", "youdo", "exit"):
             if _m: _p["guide"] = f'<div class="gtools" data-tools="{_m.group(1)}"></div>' + _g
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
-L["enrichment"] = "Beyond the Grade 2 CCSS: Converting litres and millilitres is Grade 4 (4.MD.A.1)."
+L["enrichment"] = "Beyond the Grade 2 CCSS: Converting liters and milliliters is Grade 4 (4.MD.A.1)."

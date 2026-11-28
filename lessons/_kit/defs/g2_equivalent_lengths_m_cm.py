@@ -19,7 +19,8 @@ L = dict(
     id="G2_Equivalent_lengths_m_and_cm", warm_h=30, check_h=46,
     tools=["convert", "ruler", "numberline", "partwhole"],
     grade="Grade 2",
-    title="Equivalent lengths (metres and centimetres)",
+    title="Equivalent lengths (meters and centimeters)",
+    slug="g2-equivalent-lengths-metres-and-centimetres",  # old title "Equivalent lengths (metres and centimetres)" (UK spelling): the slug keeps the live URL
     ican="I can change meters to centimeters and centimeters to meters.",
     ccss="2.MD.A.1, 4.MD.A.1",
     wrm="WRM Year 3 · Spring Block 2 · Step 5",
@@ -246,4 +247,4 @@ L["warm4_guides"] = [
 ]
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
-L["enrichment"] = "Beyond the Grade 2 CCSS: Converting metres and centimetres (1 m = 100 cm) is Grade 4 (4.MD.A.1)."
+L["enrichment"] = "Beyond the Grade 2 CCSS: Converting meters and centimeters (1 m = 100 cm) is Grade 4 (4.MD.A.1)."

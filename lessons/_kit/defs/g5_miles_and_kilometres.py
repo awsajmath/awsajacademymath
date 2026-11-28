@@ -1,4 +1,4 @@
-"""Grade 5 · Miles and kilometres (US spelling in student text: kilometers; the site title keeps its spelling).
+"""Grade 5 · Miles and kilometers (US spelling in the title and student text; the WRM step is "Miles and kilometres").
 Sources: WRM Y6 Autumn Block 5 (Converting units) Step 4 teaching slides, worksheet, answers, TA pre-teach and its
 Guide D teaching guide (Curriculum Hub). 5 miles is approximately equal to 8 km (≈ means close, not exact), so 1 mile
 is longer than 1 km. Convert by scaling both numbers by the same factor on a double number line or a ratio table
@@ -27,7 +27,8 @@ L = dict(
     id="G5_Miles_and_kilometres", warm_h=30, check_h=46,
     tools=["convert", "numberline", "barmodel", "grid"],
     grade="Grade 5",
-    title="Miles and kilometres",
+    title="Miles and kilometers",
+    slug="g5-miles-and-kilometres",  # old title "Miles and kilometres" (UK spelling): the slug keeps the live URL
     ican="I can use 5 miles ≈ 8 km to convert between miles and kilometers.",
     ccss="5.MD.A.1",
     wrm="WRM Year 6 · Autumn Block 5 · Step 4",

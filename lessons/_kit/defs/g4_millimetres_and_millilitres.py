@@ -24,7 +24,8 @@ L = dict(
     id="G4_Millimetres_and_millilitres", warm_h=30, check_h=46,
     tools=["convert", "jug", "ruler", "pvchart"],
     grade="Grade 4",
-    title="Millimetres and millilitres",
+    title="Millimeters and milliliters",
+    slug="g4-millimetres-and-millilitres",  # old title "Millimetres and millilitres" (UK spelling): the slug keeps the live URL
     ican="I can convert meters and millimeters, and liters and milliliters. 1 L = 1,000 mL.",
     ccss="4.MD.A.1",
     wrm="WRM Year 5 · Summer Block 5 · Step 2",
