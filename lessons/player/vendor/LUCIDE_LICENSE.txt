@@ -1,5 +1,5 @@
 Lucide icons (lucide-static 1.83.0, https://lucide.dev), vendored as inline SVG markup in
-lessons/player/vendor/lucide.js and index.html (MA_P). Licence text from the package:
+lessons/player/vendor/lucide.js and index.html (MA_P). License text from the package:
 
 ISC License
 

@@ -1,5 +1,5 @@
 /* Lucide icons, vendored (no network): the inner markup of each icon the lesson player uses, from lucide-static 1.83.0
-   (https://lucide.dev, ISC licence: lessons/player/vendor/LUCIDE_LICENSE.txt). One icon set for every button, tab and menu
+   (https://lucide.dev, ISC license: lessons/player/vendor/LUCIDE_LICENSE.txt). One icon set for every button, tab and menu
    of the player, the tool windows and the tools (table: lessons/_kit/handoff/ICONS.md). Loaded by tools.js before tk/tk.js.
    AwsajIcons.svg(name, { cls, sw, label }) -> an inline <svg> (24 x 24 grid, currentColor, round caps, stroke 2 by default);
    AwsajIcons.inner(name) -> the inner markup only. To add an icon: copy its inner markup from lucide-static/icons/<name>.svg. */

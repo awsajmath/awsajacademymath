@@ -5,7 +5,7 @@ look good". The old icons were a mix of hand-drawn SVG paths (three slightly dif
 index.html `MA_P`) and emoji or Unicode arrows used as button icons (🪄 ✨ ⤢ ⤡ ⇱ ⇲ ↗ ✕ ⊙ ⇞ ⇟ ＋ 🖨 📝 📘 💬 🔍 ⧉ ◫ ...), each drawn
 at a different size and weight by the browser's emoji font.
 
-Now every button, tab, rail and menu icon is a **Lucide** icon (https://lucide.dev, lucide-static 1.83.0, ISC licence:
+Now every button, tab, rail and menu icon is a **Lucide** icon (https://lucide.dev, lucide-static 1.83.0, ISC license:
 `lessons/player/vendor/LUCIDE_LICENSE.txt`). The inner SVG markup is vendored (no runtime network):
 
 - `lessons/player/vendor/lucide.js` defines `window.AwsajIcons` (`svg(name, {cls, sw})`, `inner(name)`). `tools.js` loads it
