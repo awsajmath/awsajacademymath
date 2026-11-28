@@ -16,7 +16,7 @@ Every task follows these rules:
 ## Task D1: Curriculum hub folders and a test copy (do now)
 ```
 In my Google Drive, in the folder "Math Delivery Strategy (ELL and SPED)", create a folder "Curriculum hub (TEST)" with subfolders: Forms, Results, Archive, Responses.
-Make a copy of the Google Sheet "Elementary Math Strand Record TEMPLATE 2026-27" (https://docs.google.com/spreadsheets/d/16wZFLWxWkMvx_bTMc6fcjYFCXMGZ9VcaLp_bWPH7RA4/edit) into "Curriculum hub (TEST)", named "Elementary Math Strand Record TEST 2026-27". Do not change the original template.
+Make a copy of the Google Sheet "Elementary Math Strand Record TEMPLATE 2026-27" (the current template, NOT any file named "OLD ...") into "Curriculum hub (TEST)", named "Elementary Math Strand Record TEST 2026-27". Do not change the original template.
 In the Responses folder create an empty Google Sheet "Central responses (TEST)" and in the hub a Google Sheet "Router log (TEST)" with one tab "Router log" and headers: Timestamp, Form, Row, Status.
 Do not share any of these with anyone. When done, tell me the file IDs (the part of each URL between /d/ and /edit) for: the TEST record, Central responses (TEST), Router log (TEST), and the folder IDs of Forms, Results and Archive. Do not change any sharing settings.
 ```
@@ -24,7 +24,7 @@ Paste the IDs Duet reports back to Claude Code. They go only into the local `app
 
 ## Task D2: Export Units and Strand Map (Phase 1 input; do now)
 ```
-Open the Google Sheet "Elementary Math Strand Record TEMPLATE 2026-27" (https://docs.google.com/spreadsheets/d/16wZFLWxWkMvx_bTMc6fcjYFCXMGZ9VcaLp_bWPH7RA4/edit). It has hidden tabs "Units" and "Strand Map". Unhide them only in a copy if needed, never edit the template.
+Open the Google Sheet "Elementary Math Strand Record TEMPLATE 2026-27" (the current template, NOT any file named "OLD ..."). It has hidden tabs "Units" and "Strand Map". Unhide them only in a copy if needed, never edit the template.
 Download each of those two tabs as CSV (File > Download > Comma-separated values) and save them as units.csv and strand_map.csv. Also download the hidden "Lists" tab as lists.csv.
 Tell me where the files are saved. Do not change the template.
 ```

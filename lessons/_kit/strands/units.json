@@ -1,5 +1,5 @@
 {
- "about": "Unit to strand mapping, exported from the record template's Units tab (28 Nov). The Sheet is the source of truth. The Sheet has 95 units (the handoff says 96).",
+ "about": "Unit to strand mapping, exported from the record template Units tab (28 Nov; checked the same against the current template 1_sTvb..., not OLD 2). The Sheet is the source of truth. The Sheet has 95 units (the handoff says 96).",
  "count": 95,
  "strands": [
   {

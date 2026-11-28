@@ -793,3 +793,8 @@ Each phase is one draft pull request. Do not start a phase until the one before 
 - A14 Instructional assistants: view only.
 - A15 Teachers edit their whole grade tab: as written.
 - A16 School IDs are never 11 digits; an 11-digit ID is a temporary Qatar ID: as written.
+
+## More decisions (28 Nov, afternoon)
+- **Strand test questions come from real lessons (Tim).** Every strand-test item is taken from a real lesson problem at that grade: it uses that lesson's exact picture or model, and only the numbers change. Items record their source lesson and picture. Where a lesson problem has no number to change (PK balance scales, matching, odd one out, counting sides), the item is a reordered or re-pictured copy of the lesson problem. Where a strand cell has no lesson (K Fractions: the Strand Map's K unit K.G.2 has no lessons), use the nearest on-grade lessons (the three K halves lessons) and record that.
+- **Suggested groups A to D (A9).** Within a class, for the unit's strand, students recommended for the Intervention stream are sorted by their strand pre-test "Start at" (lowest first). Students with the same Start at share a group; group letters go A (lowest Start at) to D. If there are more than 4 different Start at levels, the two closest levels nearest the bottom merge until 4 remain. A group's level taught defaults to its lowest Start at (section 1). Grade level stream students are not lettered. This is a suggestion column only; the teacher's group (grade tab P) is the decision.
+- **Paper tests always entered in the Form** (A3) and **strand tests start at PK** (A2), as recorded above.
