@@ -136,7 +136,98 @@ Tools (TOOL_AUDIT.md section 7, wave 2, plus `calendar` from the Time family): `
 
 `tools_w2_test.js` (28 Nov 2026): 2,677 passed / 0 failed (A real lessons at 1920 light, 1366 dark, 1160 light; K 56 set-ups; B every tool at 1920 light and 1366 dark; C beta off, tips, mount, 1160 dark). Re-run: `tools_w0` 1,308 / 0, `tools_w1a` 2,428 / 0, `tools_w1b` 1,334 / 0, `pl1_player_test` all pass; `besttools_test` 80 / 22 failing exactly as on `drafts-w09` before this branch (its "other" lessons now have best tools, so the "falls back to Tools" checks are out of date). Screenshots: `qa/tools_w2/`.
 
-## 10. Planned tools, batch A (branch `planned-a`)
+## 10. Planned tools, part 1: base10, fractionstrips, countmat (branch `planned-1`)
+
+These are the three model tools from `../fable/TOOL_SPECS.md` (sections 3.1 to 3.3), now built on the kit: `lessons/player/tk/base10.js`, `fractionstrips.js` and `countmat.js`. Shared helpers and styles are in `tk/p1.js` and `tk/p1.css`: English number words and speech, the names of fraction parts, and the counting mat's pictures.
+
+**How they reach the lessons**
+- They are new keys with no old tool behind them. Each file registers itself in `LESSON_TOOLS_EXTRA`, so they open the kit tool even when "New tools (beta)" is off.
+- Every best-tools row and support card that already named them now opens the real tool. The player shows a grey "coming soon" chip only for keys it does not know.
+- `tools_catalog.py` moves them from PLANNED to EXISTING and now also scans `tk/*.js` when it checks which keys the player registers.
+- A+ places: base10 opens in split, fractionstrips in band, countmat in a tab.
+
+**Setups.** Every setup shape the lessons use (scanned from `lessons/_kit/defs`) works.
+
+`base10` (3,173 uses):
+- Shapes: `{a, op}` and `{a, b, op}`, with or without `cols`, `answer` and `whole`.
+- `op`: show, + or −. Show with `b` compares the two numbers.
+- Whole numbers up to 4 digits; the thousands place uses thousands cubes.
+- Decimals: a flat is 1 whole with `whole: "flat"`, or for any decimal with no `whole`.
+- Decimals with 3 places, or `whole: "cube"` with a decimal: the thousands cube is 1 whole.
+- Meanings I added where the spec is silent:
+  - `cols` is the smallest set of places. A place the number or the sum needs is added; the lessons contain `{a: 100, cols: ["T","O"]}`.
+  - `whole: "flat"` with whole numbers below Grade 4 gives whole-number blocks and a note.
+  - A `"?"` for a or b is worked out from `answer`.
+
+`fractionstrips` (1,157 uses):
+- Shapes: `{dens}`, with or without `shade` and `line`.
+- Meanings I added where the spec is silent:
+  - An improper or mixed `line` ("7/4", "2 3/4", "7 5/8", "107/10") makes the wall that many wholes long, up to 12. Parts too thin to label lose their labels.
+  - If no strip has a part end at the `line`, a strip for the line's own fraction is added.
+  - In `pieces`, "9/12" means 9 pieces of 1 twelfth.
+
+`countmat` (583 uses):
+- Shapes: `{n, kind, layout}`, plus `target` (count out onto a plate) and `done_side`.
+- n runs from 0 to 27, and the lessons use 42 different picture words. An unknown word is drawn as a counter.
+
+**Gaps**
+- The written column beside base10 is the tool's own compact version, not the `column` tool driven step by step.
+- Not built yet: the `rod`, `cube`, `flat` and `fractionbar` aliases that would open the new tools, and countmat's "which number" mode.
+- At 1366 with the guide open, the counting-mat pictures are about 56–60 px wide. The spec asks for at least 80 px; they reach about 90 px at 1920.
+
+**Test results (28 Nov 2026), run after merging `drafts-w09`**
+
+| Suite | Passed | Failed |
+|---|---|---|
+| `tools_planned1_test.js` (A: 12 real lessons per tool at 1920/1366/1160; K: 40 setups; B: every gesture; C: beta off, tips, mount) | 1,262 | 0 |
+| `besttools_test.js` | 266 | 0 |
+| `tools_w0` (part A) | 434 | 0 |
+| `tools_w1a` (part A) | 524 | 0 |
+| `tools_w1b` (part A) | 538 | 0 |
+| `tools_w2` (part A) | 681 | 0 |
+| `pl1_player_test.js` | all pass | 0 |
+| `aplus_test.js --quick` | 4,598 | 0 |
+
+Screenshots are in `qa/planned1/`.
+## 11. Wave 4: data, rule and classroom tools (branch `tools-w4`)
+
+Tools (TOOL_AUDIT.md section 7, wave 4; `calendar` was done in wave 2): `dice`, `position`, `tally`, `lineplot`, `ruletable`, `functionmachine`, `factorpairs`, `sorter`, `barchart` (+ `bargraph`, `pictogram`, `picturegraph` as aliases: the picture keys open in Pictures mode, titled Picture graph), `turns`, `volume`, `timer`. One file each in `lessons/player/tk/`, shared helpers in `tk/w4.js` + `tk/w4.css` (an arc arrow whose head tip is exactly the arc's end, text that fits a width with stacked fractions, the rule parser / inverse of tools2.js). Loaded by the wave 4 line in tools.js. `volume` lives in tools3d.js (loaded after the kit) and `timer` in player.js, so both call `AwsajTK.open` themselves when ⚙ "New tools (beta)" is on. tools2.js now also exports `charSVG, PIC, quarters, dirOf, turnName, wayWord, PIPS, niceStep, listOf` (additive).
+
+| Tool | Direct touch | Bubble (tap a part) | Header |
+|---|---|---|---|
+| dice | flick a dice = roll | dice: roll, one more, dots / numbers, colour; mat: roll both, doubles, add / take a dice | each dice · total (?) ; 1 dice / 2 dice, sides |
+| position | drag the picture to a place (settles on the nearest) | picture: on / under / next to, colour; place: put it here, say it, hide the word; table: colour | the position word (? with `hide`) ; picture |
+| tally | tap a row = add a mark (the tally move); drag a mark off = take 1 | row: add, take 1, hide the count, colour | total (one row: how many) ; Tally marks / Numbers |
+| lineplot | tap above a number = add an X; drag an X off = take 1 | column: take 1, add, show the count, colour | from · to · parts in 1 · X marks · the most (?, stacked) |
+| ruletable | drag an In number into the rule = show its Out | cell: hide, next, add a column, colour; rule: show / hide, next, colour | rule (? with `hideRule`; choice list) ; Next ▶ |
+| functionmachine | drag In into a machine (Out shows); drag Out back = run it backwards | In / Out: put it in, change it, colour; machine: hide the rule, change it, add / take a machine, colour | In · each rule · Out (?) |
+| factorpairs | drag the array's corner = more / fewer rows (equal rows show their pair) | pair: build, turn, hide, colour; array: 1 more / less row, turn, colour | number · rows · pairs (?) |
+| sorter | drag a card into a box (or back to the pile) | card: move to …, back to the pile, colour; box: count, empty, colour | sorted · right (?: marks each card) ; 👁 sorts them all |
+| barchart | drag a bar's top (a picture row's end) | bar: compare (2 bars: difference in the header), show its number / hide a ? bar, colour; graph: show numbers, all to 0, bars / pictures | total (?) · how many more (?) · scale step / key ; Bars / Pictures |
+| turns | drag the picture round (settles on a quarter turn; the turn animates) | dot on the circle: turn clockwise / counterclockwise to face it; picture: quarter, half, quarter back, back to start | start · it faces · the turn (? with `hide`) ; ▶ Show the turn |
+| volume | drag up / down on the cubes = build / take off a layer; sideways = turn | layer: count, take off, build, colour; edge: 1 more / less, hide; cuboid: turn, build all, take all off | length · width · height · volume (?) · cubes so far |
+| timer | drag the dial's handle = set the time | start / pause, back to the start time, 1 more minute, colour | minutes · seconds · time left |
+
+- Every set-up key the lessons use still works (checked by `tools_w4_test.js` part K against real set-ups from `lessons/_kit/defs`), including `"?"` In / Out / rules / bars / edges worked out (`answer`, `answers`, the inverse rule, `volume` ÷ the other edges). New optional keys: `timer` `minutes` / `seconds` (a `label` "Timer: 2 minutes" sets 2).
+- Picture checks in the tests: arrow heads at the end of their lines (line plot axis, rule table and machine arrows, the turn arc), dice / tally pictures / picture-graph pictures / the position picture at least 40 px, every svg label inside the picture and at least 11 px tall (graph scale, names, axis titles; part K on every set-up).
+- Not done: volume's `capacity` jug (no lesson uses it; the old tool keeps it with beta off); 3 dice (the old tool had at most 2). Left to wave 3 (branch `tools-w3`): convert, fractionlines, shapes3d, ruler, mixedfrac (+fractioncircles), angle (+protractor), jug, numcards, rekenrek, patternmaker, unitmeasure, datatable, scale (+balance), gridmap (+coordgrid), patternblocks (+tangram). `base10`, `fractionstrips`, `countmat`: branch `planned-1`.
+
+`tools_w4_test.js` (28 Nov 2026, after merging `drafts-w09` e8084b2e): 2,631 passed / 0 failed (A real lessons at 1920 light, 1366 dark, 1160 light; K 52 real set-ups; B every tool at 1920 light and 1366 dark; C beta off, tips, mount, 1160 dark). Re-run with ONLY=A: `tools_w0` 434 / 0, `tools_w1a` 524 / 0, `tools_w1b` 538 / 0, `tools_w2` 681 / 0; `pl1_player_test` all pass; `aplus_test --quick` 4,598 / 0. `besttools_test` 80 passed and then crashes on `#guide` being null: drafts-w09 e8084b2e made A+ the default layout and that test does not ask for the classic layout yet (not a wave 4 change). Screenshots: `qa/tools_w4/` (bubbles at both sizes, Pictures mode, first-time tips, 1160 light / dark).
+## 12. Wave 3: measures, shapes and fractions (branch `tools-w3`)
+
+Tools (TOOL_AUDIT.md section 7, wave 3): `convert`, `fractionlines`, `shapes3d`, `ruler`, `mixedfrac` (+ `fractioncircles`), `angle` (+ `protractor`), `jug`, `numcards`, `unitmeasure`, `datatable`, `scale` (+ `balance`), `gridmap` (+ `coordgrid`), `patternblocks` (+ `tangram`), `rekenrek`, `patternmaker`. One file each in `lessons/player/tk/`, shared helpers in `tk/w3.js` + `tk/w3.css`, loaded by the wave 3 line in tools.js. All of them were old `LESSON_TOOLS_EXTRA` tools, so `AwsajTool.define` switches them; `shapes3d` lives in tools3d.js (loaded after tools.js), so its entry there calls `AwsajTK.open` when ⚙ "New tools (beta)" is on, like `shapes2d`.
+
+- **`tk/w3.js`**: `live(ctx, { grab, move, end, bg, noTap })` (a drag where the part follows the finger: one undo step per drag, a press that does not move is a tap -> `def.tap`); stacked fractions in SVG (`frac`, `mixed`) and in the header (`fracH`, `fracT` for words: never a slash); `tapQ` (a ? on the picture shows on tap); `seg` (a mode switch for `extras`).
+- **Shell**: one additive line in tk.js, `ctx.ask(anchor, ed)`: a keypad / choice list opened from a bubble action (convert's Change the number). tools2.js now also exports `CONV, OBJ, BLOCKS, TANGRAM, PSETS, pshape, charSVG, PIC, dirOf`, and tools3d.js `render3, flatFaces, fitPolys, SOLIDS`, so the kit tools reuse the old drawings and data (no copies).
+- Every set-up key the lessons use still works (checked by `tools_w3_test.js` part K, which reads every set-up shape from `lessons/_kit/defs` at run time). New readings kept from the old tools: fractionlines marks as `{ den, num }` and mixed numbers (`"2 1/3"`); ruler ends as `"1 1/2"`; datatable `answers` in reading order; coordgrid `plot` (points hidden to plot).
+- Pictures: the protractor has a tick every degree (longer every 5 and 10), both scales 0-180 with no number overlapping (0 / 180 sit just under the base); ruler marks evenly spaced, numbers on every whole unit; jug and dial numbers outside the water / needle; fraction pieces are exact (equal rectangles or sectors); fraction labels stacked; the arrows (convert ×, coordinate axes, grid map steps) end exactly at their lines' ends.
+- Gestures with bubble parity: drag the water / needle / arm / ruler / object end / mark / card / block / character / bead row; paint parts (mixedfrac); drag from a tray (balance, patternmaker, patternblocks); drag a 3D shape to turn it. Rekenrek keeps its one exception: a tap on a bead slides it (and every bead before it).
+- Not done: the planned `nets`, `pour` / `pourfill`, `equationbalance`, `shapepicture`, `ratiotable`, `doublenumberline` companions; `fractionstrips` (planned, another helper) will sit beside `mixedfrac` / `fractionbar`. The coordinate grid makes every point a tab stop (up to 256); a later pass could use arrow keys instead.
+
+
+`tools_w3_test.js` (28 Nov 2026): 4,277 passed / 0 failed (A real lessons at 1920 light, 1366 dark, 1160 light; K every set-up shape in lessons/_kit/defs; B every tool at 1920 light and 1366 dark plus protractor / ruler / fraction-piece / rekenrek / balance picture checks; C beta off, tips, mount, 1160 dark). Re-run after merging drafts-w09 (e8084b2e): `tools_w0` 434 / 0, `tools_w1a` 524 / 0, `tools_w1b` 538 / 0, `tools_w2` 681 / 0 (ONLY=A), `besttools_test` 266 / 0, `pl1_player_test` all pass, `aplus_test --quick` 4,598 / 0. Screenshots: `qa/tools_w3/`.
+
+## 13. Planned tools, batch A (branch `planned-a`)
 
 Four planned tools are now built on the kit: `barbuilder`, `doublenumberline`, `areamodel`, `zoomline` (`lessons/player/tk/pa.js` shared helpers + `pa.css`, one `pa_<key>.js` each; one loader line in tools.js). They had no old tool, so `tk/pa.js` registers the keys in `LESSON_TOOLS_EXTRA` (best-tools rows, support cards, the Tools menu and the A+ bar open them; ⚙ New tools off still opens them). `tools_catalog.py` lists them as built (A+ place: `areamodel` split, the others tab) and its sync check now also reads `lessons/player/tk/*.js`.
 

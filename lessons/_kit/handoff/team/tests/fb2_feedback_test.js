@@ -121,9 +121,20 @@ function common(it, L, tag, msg) {
     // 3. pieces on the slide: the 💬 ✕ chip (counters, set up)
     await p.evaluate(() => { window.AwsajPlayer.nav.go(1); window.AwsajPlayer.TOOLS.counters[1]({ k: 'counters', n: 6, rows: 3 }); });
     await p.waitForTimeout(300);
-    const chips = await p.evaluate(() => ({ n: document.querySelectorAll('#manip .piece').length, first: document.querySelectorAll('#manip .piece.pcfirst').length,
-      vis: (() => { const c = document.querySelector('#manip .piece.pcfirst .pcfb'); return !!c && c.getBoundingClientRect().width > 0; })() }));
-    ok(chips.n === 6 && chips.first === 1 && chips.vis, `${slug}: counters chip ${JSON.stringify(chips)}`);
+    // with ⚙ New tools (beta) on (the default), counters open as a kit mat window whose title bar has its own 💬
+    const kit = await p.evaluate(() => !!(window.AwsajTK && window.AwsajTK.beta && window.AwsajTK.beta()));
+    if (kit) {
+      const w = await p.evaluate(() => { const b = [...document.querySelectorAll('.panel .ph .pfb, .panel .wyfb')].find(x => x.getBoundingClientRect().width > 0); return { fb: !!b }; });
+      ok(w.fb, `${slug}: counters (kit window) has a visible 💬 ${JSON.stringify(w)}`);
+      // the old on-slide pieces (⚙ New tools (beta) off) keep their own 💬 ✕ chip: test them too
+      await p.evaluate(() => { document.querySelectorAll('.panel').forEach(x => x.remove()); window.AwsajTK.setBeta(false); window.AwsajPlayer.TOOLS.counters[1]({ k: 'counters', n: 6, rows: 3 }); });
+      await p.waitForTimeout(300);
+    }
+    {
+      const chips = await p.evaluate(() => ({ n: document.querySelectorAll('#manip .piece').length, first: document.querySelectorAll('#manip .piece.pcfirst').length,
+        vis: (() => { const c = document.querySelector('#manip .piece.pcfirst .pcfb'); return !!c && c.getBoundingClientRect().width > 0; })() }));
+      ok(chips.n === 6 && chips.first === 1 && chips.vis, `${slug}: counters chip ${JSON.stringify(chips)}`);
+    }
     await p.screenshot({ path: path.join(OUT, `${slug}_pieces_chip.png`) });
     await p.click('#manip .piece.pcfirst .pcfb'); await p.waitForTimeout(200);
     let d = await dlg(p);
@@ -134,6 +145,7 @@ function common(it, L, tag, msg) {
       `${slug}: pieces payload ${it && JSON.stringify([it.tool, it.toolCfg, it.toolState])}`);
     await p.click('#manip .piece.pcfirst .pcx'); await p.waitForTimeout(150);
     ok(await p.evaluate(() => document.querySelectorAll('#manip .piece').length) === 0, `${slug}: chip ✕ takes the counters off the slide`);
+    if (kit) await p.evaluate(() => window.AwsajTK.setBeta(true));
 
     // 4. magic pen: 💬 Magic pen while it is on
     await p.evaluate(() => window.AwsajMagic && window.AwsajMagic.set('color')); await p.waitForTimeout(150);

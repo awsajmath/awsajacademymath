@@ -211,6 +211,7 @@
     ctx.reset = () => { ctx.save(); restore(ctx, JSON.parse(ctx.start)); ctx.s.ink = []; ctx.sel = null; if (def.onReset) def.onReset(ctx); ctx.draw(); };
     ctx.draw = () => { def.draw(ctx); paintInk(ctx); focusables(ctx); header(ctx); persist(ctx); };
     ctx.bubble = (at, spec, onClose) => bubble(ctx, at, spec, onClose);
+    ctx.ask = (anchor, ed) => askValue(ctx, anchor, ed);      // a keypad / choice list from a bubble action (wave 3)
     ctx.toScreen = (x, y) => P2S(ctx, x, y);
     ctx.shown = k => !!(ctx.s.all || ctx.s.rev[k]);
     // the magic-pen bridge (TOOL_DESIGN 5.1): colours belong to the tool, by stable part id

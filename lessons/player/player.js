@@ -1105,7 +1105,7 @@
       showPieces('pvchart', [{ k: 'pvchart', cols, n: pvCounts(cols, d), x: Math.max(20, (1600 - w) / 2), y: Math.max(110, 900 - h - 40) }],
         'Place value chart: tap a column to add a counter, tap a counter to take it away');
     }],
-    timer: ['⏱ Timer', () => panel('p-timer', 'Timer', b => {
+    timer: ['⏱ Timer', cfg => (window.AwsajTK && window.AwsajTK.wants('timer')) ? window.AwsajTK.open('timer', cfgOf(cfg) || { k: 'timer' }) : panel('p-timer', 'Timer', b => {
       b.innerHTML = '<div class="timer">0:00</div><div class="tbtns"><button data-m="1">1 min</button><button data-m="2">2</button><button data-m="3">3</button><button data-m="5">5</button><button class="stop">Stop</button></div>';
       let left = 0, iv = null; const out = b.querySelector('.timer');
       const tick = () => { out.textContent = Math.floor(left / 60) + ':' + String(left % 60).padStart(2, '0'); out.classList.toggle('done', left === 0 && iv === null); };

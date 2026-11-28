@@ -1,0 +1,102 @@
+/* Tool kit wave 4 styles: the data, rule and classroom tools (loaded by tk/w4.js). Every UI colour is a kit token (light / dark
+   from tk.css); the materials keep their own colours (dice, bars, the table, the cubes). */
+.wy {
+  --w4-card: #ffffff; --w4-soft: #f4f6f9; --w4-alt: #f7f9fc; --w4-in: #e6f4ea; --w4-out: #fff3c4; --w4-mach: #d9c8f5; --w4-gl: #d5dde6;
+  --w4-sky: #eef6ff; --w4-floor: #e9dcc3; --w4-wood: #b07a46; --w4-wood2: #9c6b3f; --w4-key: #fff8dc; --w4-key-edge: #b8900a;
+  --w4-x: #c0392b; --w4-dot: #e63946; --w4-mat: #f3f6ee;
+}
+html[data-tk-theme="dark"] .wy {
+  --w4-card: #10161e; --w4-soft: #1c232d; --w4-alt: #161d26; --w4-in: #173024; --w4-out: #332c12; --w4-mach: #3a2f55; --w4-gl: #34404e;
+  --w4-sky: #142233; --w4-floor: #2e2619; --w4-wood: #8a5f37; --w4-wood2: #74502e; --w4-key: #2c2714; --w4-key-edge: #d8b43a;
+  --w4-x: #ff8a80; --w4-dot: #ff6b75; --w4-mat: #16201a;
+}
+/* text */
+.wyt .w4-t { fill: var(--ink); font-weight: 700; font-family: var(--num); }
+.wyt .w4-tq { fill: var(--q); font-weight: 700; font-family: var(--num); }
+.wyt .w4-tok { fill: var(--good); font-weight: 700; font-family: var(--num); }
+.wyt .w4-lab { fill: var(--muted); font-weight: 700; font-family: var(--num); }
+.wyt .w4-t, .wyt .w4-tq, .wyt .w4-tok, .wyt .w4-lab { pointer-events: none; }
+.wyt .w4-mat { fill: var(--w4-mat); stroke: var(--line); stroke-width: 2; }
+.wyt .w4-mat.hi { stroke: var(--accent); stroke-width: 5; }
+.w4-next { white-space: nowrap; }
+/* dice */
+.wyt .w4-die { fill: #ffffff; stroke: #1d2a3a; stroke-width: 5; cursor: grab; }
+.wyt .w4-die.hi { stroke: var(--accent); stroke-width: 8; }
+.wyt .w4-pip { fill: #1d2a3a; pointer-events: none; }
+.wyt .w4-pipn { fill: #1d2a3a; font-weight: 700; font-family: var(--num); }
+.wyt .w4-roll { animation: w4Roll .6s ease-in-out; }
+@keyframes w4Roll { 20% { transform: rotate(-14deg); } 45% { transform: rotate(12deg); } 70% { transform: rotate(-6deg); } }
+/* position */
+.wyt .w4-sky { fill: var(--w4-sky); } .wyt .w4-floor { fill: var(--w4-floor); }
+.wyt .w4-top, .wyt .w4-leg { fill: var(--w4-wood); stroke: var(--w2-edge); stroke-width: 4; cursor: pointer; }
+.wyt .w4-leg { fill: var(--w4-wood2); stroke-width: 3; }
+.wyt .w4-top.hi { stroke: var(--accent); stroke-width: 6; }
+.wyt .w4-spot { fill: var(--accent); fill-opacity: .06; stroke: var(--accent); stroke-width: 3; stroke-dasharray: 8 7; cursor: pointer; }
+.wyt .w4-spot.hi { fill-opacity: .25; stroke-width: 5; }
+.wyt .w4-pos { cursor: grab; }
+/* tables: tally, rule table, function machine */
+.wyt .w4-th { fill: var(--w4-soft); stroke: var(--line); stroke-width: 2; }
+.wyt .w4-row, .wyt .w4-cell { fill: var(--w4-card); stroke: var(--line); stroke-width: 2; cursor: pointer; }
+.wyt .w4-row.alt, .wyt .w4-cell.alt { fill: var(--w4-alt); }
+.wyt .w4-row.hi { fill: var(--accent-soft); }
+.wyt .w4-mk { stroke: var(--ink); stroke-width: 6; stroke-linecap: round; pointer-events: none; }
+.wyt .w4-gate { stroke: var(--mark); stroke-width: 6; stroke-linecap: round; pointer-events: none; }
+.wyt .w4-mach { fill: var(--w4-mach); stroke: var(--w2-edge); stroke-width: 4; cursor: pointer; }
+.wyt .w4-mach.q { stroke: var(--q); stroke-dasharray: 12 7; }
+.wyt .w4-mach.hi, .wyt .w4-io.hi, .wyt .w4-rc.hi, .wyt .w4-card.hi, .wyt .w4-scard.hi, .wyt .w4-sbox.hi { stroke: var(--accent); stroke-width: 6; stroke-dasharray: none; }
+.wyt .w4-gear { fill: var(--w4-card); stroke: var(--w2-edge); stroke-width: 3; pointer-events: none; }
+.wyt .w4-rin { fill: var(--w4-in); stroke: var(--w2-edge); stroke-width: 3; }
+.wyt .w4-rout { fill: var(--w4-out); stroke: var(--w2-edge); stroke-width: 3; }
+.wyt .w4-rc { fill: var(--w4-card); stroke: var(--w2-edge); stroke-width: 3; cursor: pointer; }
+.wyt .w4-rc.q, .wyt .w4-io.q { fill: var(--q-soft); stroke: var(--q); stroke-dasharray: 9 6; }
+.wyt .w4-io { stroke: var(--w2-edge); stroke-width: 4; cursor: pointer; }
+/* line plot */
+.wyt .w4-colhit { fill: transparent; cursor: pointer; }
+.wyt .w4-colhit.hi { fill: var(--accent); fill-opacity: .1; }
+.wyt .w4-x { stroke: var(--w4-x); stroke-width: 5; stroke-linecap: round; cursor: grab; }
+.wyt .w4-tick { stroke: var(--nl-line); pointer-events: none; }
+.wyt .w4-axis .w2-al { stroke: var(--nl-line); } .wyt .w4-axis .w2-ah { fill: var(--nl-line); }
+/* factor pairs */
+.wyt .w4-card { fill: var(--w4-card); stroke: var(--good); stroke-width: 3; cursor: pointer; }
+.wyt .w4-card.q { fill: var(--q-soft); stroke: var(--q); stroke-dasharray: 9 6; }
+.wyt .w4-arr { fill: var(--w4-soft); stroke: var(--line); stroke-width: 3; cursor: pointer; }
+.wyt .w4-arr.eq { stroke: var(--good); stroke-width: 4; }
+.wyt .w4-arr.hi { stroke: var(--accent); stroke-width: 6; }
+.wyt .w4-dot { fill: var(--w4-dot); stroke: var(--w2-edge); stroke-width: 1.5; pointer-events: none; }
+.wyt .w4-grip { fill: var(--accent); stroke: var(--win); stroke-width: 4; cursor: grab; }
+.wyt .w4-gripm { fill: none; stroke: var(--accent-ink); stroke-width: 3; stroke-linecap: round; pointer-events: none; }
+/* sorter */
+.wyt .w4-scard { fill: var(--w4-card); stroke: var(--w2-edge); stroke-width: 3; cursor: grab; }
+.wyt .w4-scard.ok { stroke: var(--good); stroke-width: 5; } .wyt .w4-scard.no { stroke: var(--bad); stroke-width: 5; }
+.wyt .w4-mark.ok { fill: var(--good); } .wyt .w4-mark.no { fill: var(--bad); } .wyt .w4-mark { font-weight: 700; }
+.wyt .w4-lift { opacity: .35; }
+.wyt .w4-sbox { fill: var(--w4-soft); stroke: var(--line); stroke-width: 3; }
+.wyt .w4-sname { fill: var(--accent-soft); stroke: none; cursor: pointer; }
+/* bar graph and picture graph */
+.wyt .w4-plot { fill: transparent; cursor: pointer; }
+.wyt .w4-gl { stroke: var(--w4-gl); stroke-width: 2; pointer-events: none; }
+.wyt .w4-ax { stroke: var(--nl-line); stroke-width: 4; pointer-events: none; }
+.wyt .w4-half { stroke: var(--muted); stroke-width: 2; pointer-events: none; }
+.wyt .w4-bar { stroke: var(--w2-edge); stroke-width: 3; cursor: ns-resize; }
+.wyt .w4-bar.hi { stroke: var(--accent); stroke-width: 7; }
+.wyt .w4-bartop { fill: var(--win); stroke: var(--w2-edge); stroke-width: 2; cursor: ns-resize; }
+.wyt .w4-qbar { fill: var(--q-soft); stroke: var(--q); stroke-width: 3; stroke-dasharray: 9 6; cursor: pointer; }
+.wyt .w4-key { stroke: var(--w2-edge); stroke-width: 2; }
+.wyt .w4-prow { fill: var(--w4-card); cursor: ew-resize; } .wyt .w4-prow.alt { fill: var(--w4-alt); } .wyt .w4-prow.hi { fill: var(--accent-soft); }
+.wyt .w4-keybox { fill: var(--w4-key); stroke: var(--w4-key-edge); stroke-width: 3; }
+.wyt .w4-pic { pointer-events: none; }
+/* turns */
+.wyt .w4-ring { fill: var(--w4-soft); stroke: var(--grid-line); stroke-width: 4; stroke-dasharray: 14 10; }
+.wyt .w4-tdot { fill: var(--grid-line); cursor: pointer; } .wyt .w4-tdot.hi { fill: var(--accent); }
+.wyt .w4-ghost { opacity: .45; pointer-events: none; }
+.wyt .w4-char { cursor: grab; }
+/* volume */
+.wyt .w4-cube { stroke: #1d2a3a; stroke-width: 1.6; stroke-linejoin: round; cursor: grab; }
+.wyt .w4-lsel .w4-cube { stroke: var(--accent); stroke-width: 3; }
+.wyt .w4-dash { stroke: var(--muted); stroke-width: 2.5; stroke-dasharray: 8 6; pointer-events: none; }
+/* timer */
+.wyt .w4-face { fill: var(--w4-card); stroke: var(--w2-edge); stroke-width: 6; cursor: pointer; }
+.wyt .w4-face.hi { stroke: var(--accent); }
+.wyt .w4-sec { opacity: .85; pointer-events: none; }
+.wyt .w4-tk { stroke: var(--w2-edge); stroke-width: 3; pointer-events: none; }
+.wyt .w4-mid { fill: var(--win); stroke: var(--line); stroke-width: 3; pointer-events: none; }

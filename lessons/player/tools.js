@@ -1204,6 +1204,12 @@
     if (me) ['tk/multchart.js', 'tk/array.js', 'tk/equalgroups.js', 'tk/shapes2d.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
     // wave 2: the early-years, money and time tools (tk/w2.js: shared helpers and styles for these tools)
     if (me) ['tk/w2.js', 'tk/counters.js', 'tk/numbertrack.js', 'tk/grid.js', 'tk/coins.js', 'tk/clock.js', 'tk/cube.js', 'tk/objects.js', 'tk/dotcards.js', 'tk/hundred.js', 'tk/compare.js', 'tk/fingers.js', 'tk/calendar.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
+    // the first planned tools, built (tk/p1.js: shared helpers and styles for base10, fractionstrips, countmat)
+    if (me) ['tk/p1.js', 'tk/base10.js', 'tk/fractionstrips.js', 'tk/countmat.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
+    // wave 4: the data, rule and classroom tools (tk/w4.js: shared helpers and styles for these tools)
+    if (me) ['tk/w4.js', 'tk/dice.js', 'tk/position.js', 'tk/tally.js', 'tk/lineplot.js', 'tk/ruletable.js', 'tk/functionmachine.js', 'tk/factorpairs.js', 'tk/sorter.js', 'tk/barchart.js', 'tk/turns.js', 'tk/volume.js', 'tk/timer.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
+    // wave 3: the measures, shapes and fractions tools (tk/w3.js: shared helpers and styles for these tools)
+    if (me) ['tk/w3.js', 'tk/convert.js', 'tk/jug.js', 'tk/angle.js', 'tk/ruler.js', 'tk/scale.js', 'tk/unitmeasure.js', 'tk/numcards.js', 'tk/datatable.js', 'tk/rekenrek.js', 'tk/patternmaker.js', 'tk/mixedfrac.js', 'tk/fractionlines.js', 'tk/patternblocks.js', 'tk/gridmap.js', 'tk/shapes3d.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
     // planned tools, batch A (tk/pa.js: shared helpers, styles and the TOOLS keys for these four tools)
     if (me) ['tk/pa.js', 'tk/pa_doublenumberline.js', 'tk/pa_zoomline.js', 'tk/pa_areamodel.js', 'tk/pa_barbuilder.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
   }
