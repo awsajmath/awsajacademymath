@@ -293,3 +293,78 @@ L["warm4_guides"] = [
                     "“When a column gets 10 or more, we regroup.”", [{"k": "column", "op": "+", "a": 456, "b": 378}, PV_T(456, ("H", "T", "O"))])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 8, "hit": [6, 8]}, {"k": "array", "rows": 6, "cols": 8, "showTotal": True}, {"k": "countingstick", "step": 8}],
+        [{"k": "pvchart", "digits": 23450}, {"k": "arrowcards", "n": 23450, "split": True}, {"k": "numberline", "from": 22000, "to": 26000, "step": 1000, "marks": [23450, 24450]}],
+        [{"k": "coins", "coins": [25, 25, 25, 25], "bills": [1]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [25, 25, 25, 25], "unit": "dh", "answer": 100}],
+        [{"k": "column", "op": "+", "a": 456, "b": 378}, {"k": "base10", "a": 456, "b": 378, "op": "+"}, {"k": "pvchart", "digits": 456, "cols": ["H", "T", "O"]}],
+    ],
+    "prereq": [
+        [{"k": "numberline", "from": 400, "to": 500, "step": 10, "marks": [470]}, {"k": "pvchart", "digits": 470}],
+        [{"k": "numberline", "from": 4000, "to": 5000, "step": 100, "marks": [4700]}, {"k": "pvchart", "digits": 4700, "cols": ["Th", "H", "T", "O"]}],
+        [{"k": "pvchart", "digits": 50000}, {"k": "numberline", "from": 0, "to": 100000, "step": 10000, "labels": "all", "marks": [40000, 50000]}, {"k": "column", "op": "+", "a": "40,000", "b": "10,000"}],
+    ],
+    "ido": [
+        [{"k": "numberline", "from": 80000, "to": 90000, "step": 1000, "marks": [84000]}, {"k": "pvchart", "digits": 84000}],
+        [{"k": "pvchart", "digits": 65124}, {"k": "numberline", "from": 60000, "to": 70000, "step": 1000, "marks": [65000, 65124]}, {"k": "arrowcards", "n": 65124, "split": True}],
+    ],
+    "wedo": [
+        [{"k": "numberline", "from": 20000, "to": 30000, "step": 1000, "marks": [22000, 28000, 25000]}, {"k": "pvchart", "digits": 22000}, {"k": "ruletable", "rule": "+ 3000", "inputs": [22000, 25000, 28000], "outputs": [25000, 28000, "?"]}],
+        [{"k": "pvchart", "digits": 53555}, {"k": "numberline", "from": 50000, "to": 60000, "step": 1000, "marks": [53555, 55000]}, {"k": "arrowcards", "n": 53555, "split": True}],
+        [{"k": "numberline", "from": 80000, "to": 100000, "step": 5000, "marks": [84999, 85000, 91500, 95000]}, {"k": "pvchart", "digits": 84999}],
+    ],
+    "youdo": [
+        [{"k": "numberline", "from": 30000, "to": 40000, "step": 1000, "marks": [32442]}, {"k": "pvchart", "digits": 32442}],
+        [{"k": "pvchart", "digits": 78675}, {"k": "numberline", "from": 70000, "to": 80000, "step": 1000, "marks": [75000, 78675]}, {"k": "arrowcards", "n": 78675, "split": True}],
+        [{"k": "numberline", "from": 0, "to": 10000, "step": 1000, "marks": [7906]}, {"k": "pvchart", "digits": 7906}],
+        [{"k": "pvchart", "digits": 72315}, {"k": "numberline", "from": 72310, "to": 72320, "step": 1, "marks": [72315]}, {"k": "arrowcards", "n": 72315, "split": True}],
+        [{"k": "numberline", "from": 30000, "to": 50000, "step": 5000, "marks": [34999, 35000, 45000, 46000]}, {"k": "pvchart", "digits": 34999}],
+        [{"k": "pvchart", "digits": 24555}, {"k": "numberline", "from": 20000, "to": 30000, "step": 1000, "marks": [24555, 25000]}, {"k": "arrowcards", "n": 24555, "split": True}],
+        [{"k": "numberline", "from": 80000, "to": 100000, "step": 5000, "marks": [85000, 95000]}, {"k": "pvchart", "digits": 85000}],
+    ],
+    "exit": [
+        [{"k": "numberline", "from": 40000, "to": 50000, "step": 1000, "marks": [45000, 46830]}, {"k": "pvchart", "digits": 46830}],
+        [{"k": "pvchart", "digits": 38472}, {"k": "numberline", "from": 38000, "to": 39000, "step": 100, "marks": [38472, 38500]}, {"k": "arrowcards", "n": 38472, "split": True}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 6, "cols": 8, "split": 5, "showTotal": True}, {"k": "array", "rows": 6, "cols": 8, "split": 5, "showTotal": True}),
+        ({"k": "pvchart", "digits": 23450}, {"k": "numberline", "from": 22000, "to": 26000, "step": 1000, "marks": [23450, 24450]}),
+        ({"k": "coins", "coins": [25, 25, 25, 25], "bills": [1], "total": True}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [25, 25, 25, 25], "unit": "dh", "answer": 100}),
+        ([{"k": "base10", "a": 456, "b": 378, "op": "+"}, {"k": "pvchart", "digits": 456, "cols": ["H", "T", "O"]}], {"k": "numberline", "from": 456, "to": 834, "open": True, "jumps": [[456, 834, "+378"]]}),
+    ],
+    "prereq": [
+        ({"k": "pvchart", "digits": 470}, {"k": "numberline", "from": 400, "to": 500, "step": 10, "marks": [450, 470]}),
+        ({"k": "pvchart", "digits": 4700, "cols": ["Th", "H", "T", "O"]}, {"k": "numberline", "from": 4000, "to": 5000, "step": 100, "marks": [4700]}),
+        ({"k": "pvchart", "digits": 40000}, {"k": "numberline", "from": 0, "to": 100000, "step": 10000, "labels": "all", "marks": [40000, 50000]}),
+    ],
+    "ido": [
+        ({"k": "numberline", "from": 80000, "to": 90000, "step": 1000, "marks": [84000, 85000]}, {"k": "numberline", "from": 80000, "to": 90000, "step": 1000, "marks": [84000, 85000]}),
+        ({"k": "pvchart", "digits": 65124}, {"k": "numberline", "from": 60000, "to": 70000, "step": 1000, "marks": [65000, 65124]}),
+    ],
+    "wedo": [
+        ({"k": "numberline", "from": 20000, "to": 30000, "step": 1000, "marks": [22000, 25000, 28000]}, {"k": "numberline", "from": 20000, "to": 30000, "step": 1000, "marks": [22000, 25000, 28000]}),
+        ({"k": "pvchart", "digits": 53555}, {"k": "numberline", "from": 50000, "to": 60000, "step": 1000, "marks": [53555, 55000]}),
+        ({"k": "numberline", "from": 80000, "to": 100000, "step": 1000, "marks": [84999, 85000, 91500, 95000]}, {"k": "numberline", "from": 80000, "to": 100000, "step": 1000, "marks": [84999, 85000, 91500, 95000]}),
+    ],
+    "youdo": [
+        ({"k": "numberline", "from": 30000, "to": 40000, "step": 1000, "marks": [32442, 35000]}, {"k": "numberline", "from": 30000, "to": 40000, "step": 1000, "marks": [32442, 35000]}),
+        ({"k": "pvchart", "digits": 78675}, {"k": "numberline", "from": 70000, "to": 80000, "step": 1000, "marks": [75000, 78675]}),
+        ({"k": "numberline", "from": 0, "to": 10000, "step": 1000, "marks": [5000, 7906]}, {"k": "numberline", "from": 0, "to": 10000, "step": 1000, "marks": [5000, 7906]}),
+        ({"k": "pvchart", "digits": 72315}, {"k": "numberline", "from": 72310, "to": 72320, "step": 1, "marks": [72315]}),
+        ({"k": "numberline", "from": 30000, "to": 50000, "step": 1000, "marks": [34999, 35000, 45000, 46000]}, {"k": "numberline", "from": 30000, "to": 50000, "step": 1000, "marks": [34999, 35000, 45000, 46000]}),
+        ({"k": "pvchart", "digits": 24555}, {"k": "numberline", "from": 20000, "to": 30000, "step": 1000, "marks": [24555, 25000]}),
+        ({"k": "numberline", "from": 80000, "to": 100000, "step": 1000, "marks": [85000, 95000]}, {"k": "numberline", "from": 80000, "to": 100000, "step": 1000, "marks": [85000, 95000]}),
+    ],
+    "exit": [
+        ({"k": "numberline", "from": 40000, "to": 50000, "step": 1000, "marks": [45000, 46830]}, {"k": "numberline", "from": 40000, "to": 50000, "step": 1000, "marks": [45000, 46830]}),
+        ({"k": "pvchart", "digits": 38472}, {"k": "numberline", "from": 38000, "to": 39000, "step": 100, "marks": [38472, 38500]}),
+    ],
+})
+# ---- end best tools ----

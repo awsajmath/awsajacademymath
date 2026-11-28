@@ -296,3 +296,82 @@ L["warm4_guides"] = [
          support=_sup(["Take 24 counters.", "Try rows of 5, 7 and 8.", "Only rows of 8 come out equal: 3 rows."], ["Draw a 3 by 8 array: 24."],
                       "“A factor makes equal rows with none left.”", [{"k": "array", "rows": 3, "cols": 8, "showTotal": True}])),
 ]
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "hit": [9, 6]}, {"k": "array", "rows": 9, "cols": 6, "showTotal": True}, {"k": "column", "op": "x", "a": "9", "b": "6"}],
+        [{"k": "clock", "time": "3:15", "to": "3:45"}, {"k": "timeline", "start": "3:15", "end": "3:45", "ticks": 5}, {"k": "numberline", "from": 15, "to": 45, "step": 5, "labels": "all", "jumps": [[15, 45, "30 min"]]}],
+        [{"k": "column", "op": "+", "a": 347, "b": 286}, {"k": "base10", "a": 347, "b": 286, "op": "+"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "347"}],
+        [{"k": "array", "rows": 3, "cols": 8, "showTotal": True}, {"k": "multchart", "hit": [3, 8]}, {"k": "grid", "cols": 8, "rows": 3}],
+    ],
+    "prereq": [
+        [{"k": "multchart", "hit": [6, 5]}, {"k": "array", "rows": 6, "cols": 5, "showTotal": True}, {"k": "column", "op": "x", "a": "6", "b": "5"}],
+        [{"k": "counters", "n": 20, "rows": 10}, {"k": "sharemat", "total": 20, "groups": 2, "mode": "share", "answer": 10}, {"k": "barbuilder", "story": "20 ÷ 2 =", "target": {"mode": "share", "total": 20, "groups": 2, "each": "?", "answer": 10}}],
+        [{"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": "?"}, {"k": "fractionofset", "total": 20, "num": 1, "den": 4}, {"k": "fractionbar", "den": 4, "shaded": 1, "labelParts": True}],
+    ],
+    "ido": [
+        [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 5, "total": "?"}, {"k": "fractionofset", "total": 5, "num": 1, "den": 4}, {"k": "fractionbar", "den": 4, "shaded": 1, "labelParts": True}],
+        [{"k": "barmodel", "mode": "equal", "groups": 5, "each": 3, "total": "?"}, {"k": "fractionofset", "total": 6, "num": 2, "den": 5}, {"k": "fractionbar", "den": 5, "shaded": 2, "labelParts": True}],
+    ],
+    "wedo": [
+        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 8, "total": "?"}, {"k": "fractionofset", "total": 8, "num": 1, "den": 3}, {"k": "fractionbar", "den": 3, "shaded": 1, "labelParts": True}],
+        [{"k": "fractionbar", "den": 4, "shaded": 3}, {"k": "fractionofset", "total": 30, "num": 3, "den": 4}, {"k": "barbuilder", "story": "3/4 of a number is 30. Find the whole.", "target": {"mode": "equal", "groups": 4, "each": 10, "total": "?", "answer": 40}}],
+        [{"k": "fractionbar", "den": 7, "shaded": 2}, {"k": "fractionofset", "total": 20, "num": 2, "den": 7}, {"k": "sharemat", "total": 20, "groups": 7, "mode": "share", "answer": 2}],
+        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 1500, "total": "?"}, {"k": "fractionbar", "den": 3, "shaded": 2, "labelParts": True}, {"k": "barbuilder", "story": "Sara has run 2/3 of a race. She has run 3,000 m. How long is the race?", "target": {"mode": "equal", "groups": 3, "each": 1500, "total": "?"}}],
+    ],
+    "youdo": [
+        [{"k": "barmodel", "mode": "equal", "groups": 6, "each": 5, "total": "?"}, {"k": "fractionofset", "total": 5, "num": 1, "den": 6}, {"k": "fractionbar", "den": 6, "shaded": 1, "labelParts": True}],
+        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 15, "total": "?"}, {"k": "fractionofset", "total": 30, "num": 2, "den": 3}, {"k": "fractionbar", "den": 3, "shaded": 2, "labelParts": True}],
+        [{"k": "multchart", "hit": [7, 8]}, {"k": "fractionofset", "total": 7, "num": 1, "den": 8}, {"k": "fractionbar", "den": 8, "shaded": 1, "labelParts": True}],
+        [{"k": "fractionbar", "den": 6, "shaded": 5}, {"k": "fractionofset", "total": 45, "num": 5, "den": 6}, {"k": "barbuilder", "story": "5/6 of a number is 45. What is the whole? Circle one.", "target": {"mode": "equal", "groups": 6, "each": 9, "total": "?", "answer": 54}}],
+        [{"k": "fractionbar", "den": 3, "shaded": 2}, {"k": "barbuilder", "story": "Circle True or False for each one.", "target": {"mode": "equal", "groups": 5, "each": 4, "total": "?", "answer": 20}}, {"k": "numberline", "from": 0, "to": 1, "den": 3, "labels": "ends", "marks": [{"at": "2/3"}]}],
+        [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 100, "total": "?"}, {"k": "fractionbar", "den": 4, "shaded": 3, "labelParts": True}, {"k": "barbuilder", "story": "Max drinks 3/4 of a bottle of juice. There is 100 ml left. How much juice was in the full bottle?", "target": {"mode": "equal", "groups": 4, "each": 100, "total": "?"}}],
+        [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 10, "total": "?", "answer": 40}, {"k": "fractionofset", "total": 30, "num": 3, "den": 4}, {"k": "barbuilder", "story": "A: 3/4 of a number is 30. B: 5/6 of a number is 30. Which whole is greater? Explain.", "target": {"mode": "equal", "groups": 4, "each": 10, "total": "?", "answer": 40}}],
+        [{"k": "barmodel", "mode": "equal", "groups": 5, "each": 300, "total": "?"}, {"k": "barbuilder", "story": "A school spends 2/5 of its money on books. It spends QR 600 on books. How much money does the school have? How much is left?", "target": {"mode": "equal", "groups": 5, "each": 300, "total": "?"}}, {"k": "coins", "bills": [100, 100, 100], "total": True}],
+    ],
+    "exit": [
+        [{"k": "barmodel", "mode": "equal", "groups": 5, "each": 9, "total": "?", "answer": 45}, {"k": "fractionofset", "total": 9, "num": 1, "den": 5}, {"k": "fractionbar", "den": 5, "shaded": 1, "labelParts": True}],
+        [{"k": "barmodel", "mode": "equal", "groups": 7, "each": 4, "total": "?", "answer": 28}, {"k": "fractionofset", "total": 8, "num": 2, "den": 7}, {"k": "fractionbar", "den": 7, "shaded": 2, "labelParts": True}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 9, "cols": 6, "split": 5, "showTotal": True}, {"k": "array", "rows": 9, "cols": 6, "split": 5, "showTotal": True}),
+        ({"k": "clock", "time": "3:15", "to": "3:45"}, [{"k": "timeline", "start": "3:15", "end": "3:45", "ticks": 5}, {"k": "clock", "time": "3:15", "to": "3:45"}]),
+        ([{"k": "base10", "a": 347, "b": 286, "op": "+"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "347"}], {"k": "numberline", "from": 340, "to": 640, "step": 20, "labels": "ends", "open": True, "jumps": [[347, 547, "+200"], [547, 627, "+80"], [627, 633, "+6"]]}),
+        ({"k": "array", "rows": 3, "cols": 8, "showTotal": True}, {"k": "array", "rows": 3, "cols": 8, "showTotal": True}),
+    ],
+    "prereq": [
+        ({"k": "array", "rows": 6, "cols": 5, "showTotal": True}, {"k": "array", "rows": 6, "cols": 5, "showTotal": True}),
+        ([{"k": "sharemat", "total": 20, "groups": 2, "mode": "share", "answer": 10}, {"k": "barmodel", "mode": "share", "total": 20, "groups": 2, "each": "?", "answer": 10}], {"k": "barmodel", "mode": "share", "total": 20, "groups": 2, "each": "?", "answer": 10}),
+        ([{"k": "fractionofset", "total": 20, "num": 1, "den": 4}, {"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": "?"}], {"k": "fractionbar", "den": 4, "shaded": 1, "labelParts": True}),
+    ],
+    "ido": [
+        ({"k": "barmodel", "mode": "equal", "groups": 4, "each": 5, "total": "?", "answer": 20}, {"k": "fractionbar", "den": 4, "shaded": 1, "labelParts": True}),
+        ({"k": "barmodel", "mode": "equal", "groups": 5, "each": 3, "total": "?", "answer": 15}, {"k": "fractionbar", "den": 5, "shaded": 2, "labelParts": True}),
+    ],
+    "wedo": [
+        ({"k": "barmodel", "mode": "equal", "groups": 3, "each": 8, "total": "?", "answer": 24}, {"k": "fractionbar", "den": 3, "shaded": 1, "labelParts": True}),
+        ({"k": "barmodel", "mode": "equal", "groups": 4, "each": 10, "total": "?", "answer": 40}, {"k": "fractionbar", "den": 4, "shaded": 3, "labelParts": True}),
+        ({"k": "barmodel", "mode": "equal", "groups": 7, "each": 10, "total": "?", "answer": 70}, {"k": "fractionbar", "den": 7, "shaded": 2, "labelParts": True}),
+        ([{"k": "fractionstrips", "dens": [1, 3], "shade": {"3": 2}}, {"k": "fractionbar", "den": 3, "shaded": 2, "labelParts": True}], {"k": "fractionbar", "den": 3, "shaded": 2, "labelParts": True}),
+    ],
+    "youdo": [
+        ({"k": "barmodel", "mode": "equal", "groups": 6, "each": 5, "total": "?", "answer": 30}, {"k": "fractionbar", "den": 6, "shaded": 1, "labelParts": True}),
+        ({"k": "barmodel", "mode": "equal", "groups": 3, "each": 15, "total": "?", "answer": 45}, {"k": "fractionbar", "den": 3, "shaded": 2, "labelParts": True}),
+        ({"k": "barmodel", "mode": "equal", "groups": 8, "each": 7, "total": "?", "answer": 56}, {"k": "fractionbar", "den": 8, "shaded": 1, "labelParts": True}),
+        ({"k": "barmodel", "mode": "equal", "groups": 6, "each": 9, "total": "?", "answer": 54}, {"k": "fractionbar", "den": 6, "shaded": 5, "labelParts": True}),
+        ({"k": "barmodel", "mode": "equal", "groups": 5, "each": 4, "total": "?", "answer": 20}, {"k": "fractionbar", "den": 3, "shaded": 2}),
+        ({"k": "barmodel", "mode": "equal", "groups": 4, "each": 100, "total": "?", "answer": 400}, {"k": "fractionbar", "den": 4, "shaded": 3, "labelParts": True}),
+        ({"k": "barmodel", "mode": "equal", "groups": 4, "each": 10, "total": "?", "answer": 40}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 10, "total": "?", "answer": 40}),
+        ({"k": "coins", "bills": [100, 100, 100], "total": True}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 300, "total": "?", "answer": 1500}),
+    ],
+    "exit": [
+        ({"k": "barmodel", "mode": "equal", "groups": 5, "each": 9, "total": "?", "answer": 45}, {"k": "fractionbar", "den": 5, "shaded": 1, "labelParts": True}),
+        ({"k": "barmodel", "mode": "equal", "groups": 7, "each": 4, "total": "?", "answer": 28}, {"k": "fractionbar", "den": 7, "shaded": 2, "labelParts": True}),
+    ],
+})
+# ---- end best tools ----

@@ -327,3 +327,84 @@ L["warm4_guides"] = [
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]):   # render_site.py reads each warm-up box's note from warm4[i]["guide"]
     _w["guide"] = _g
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 9, "row": 8}, {"k": "array", "rows": 8, "cols": 9, "showTotal": True}, {"k": "countingstick", "step": 9}],
+        [{"k": "clock", "time": "9:15", "to": "9:40"}, {"k": "timeline", "start": "9:15", "end": "9:40", "ticks": 5}],
+        [{"k": "numberline", "from": 90, "to": 180, "step": 5, "labels": [95, 100, 180], "open": True, "jumps": [[95, 100, "+ 5"], [100, 180, "+ 80"]]}, {"k": "angle", "deg": 180, "split": 95}, {"k": "protractor", "deg": 180}],
+        [{"k": "column", "op": "+", "a": "450", "b": "375"}, {"k": "base10", "a": 450, "b": 375, "op": "+"}, {"k": "pvchart", "digits": 450, "cols": ["H", "T", "O"]}],
+    ],
+    "prereq": [
+        [{"k": "datatable", "cols": ["Red", "Blue"], "rows": ["Pens", "Pencils"], "data": [[12, 8], [5, 9]], "highlight": [[1, 1]]}, {"k": "barchart", "cats": ["Pens", "Pencils"], "vals": [12, 5], "vals2": [8, 9], "series": ["Red", "Blue"]}],
+        [{"k": "numberline", "from": 60, "to": 100, "step": 2, "labels": [66, 70, 100], "open": True, "jumps": [[66, 70, "+ 4"], [70, 100, "+ 30"]]}, {"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [66, "?"], "answer": 34}, {"k": "column", "op": "-", "a": "100", "b": "66"}],
+        [{"k": "numberline", "from": 10, "to": 20, "step": 1, "labels": "all", "jumps": [[14, 19, "+ 5"]]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [14, 5], "answer": 19}, {"k": "column", "op": "+", "a": "14", "b": "5"}],
+    ],
+    "ido": [
+        [{"k": "datatable", "cols": ["Boys", "Girls", "Total"], "rows": ["Football", "Art", "Total"], "data": [[14, 6, 20], [5, 11, 16], [19, 17, 36]], "highlight": [[1, 1]]}, {"k": "barchart", "cats": ["Football", "Art", "Total"], "vals": [14, 5, 19], "vals2": [6, 11, 17], "series": ["Boys", "Girls"]}],
+        [{"k": "datatable", "cols": ["Boys", "Girls", "Total"], "rows": ["Football", "Art", "Total"], "data": [[14, 6, 20], [5, 11, 16], [19, 17, 36]], "highlight": [[0, 1]]}, {"k": "barmodel", "mode": "partwhole", "whole": 20, "parts": [14, "?"], "answer": 6}, {"k": "barchart", "cats": ["Football", "Art", "Total"], "vals": [14, 5, 19], "vals2": [6, 11, 17], "series": ["Boys", "Girls"]}],
+        [{"k": "datatable", "cols": ["Boys", "Girls", "Total"], "rows": ["Football", "Art", "Total"], "data": [[14, 6, 20], [5, 11, 16], [19, 17, 36]], "highlight": [[2, 0]]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [14, 5], "answer": 19}, {"k": "barchart", "cats": ["Football", "Art", "Total"], "vals": [14, 5, 19], "vals2": [6, 11, 17], "series": ["Boys", "Girls"]}],
+    ],
+    "wedo": [
+        [{"k": "datatable", "cols": ["Bus", "Car", "Total"], "rows": ["Boys", "Girls", "Total"], "data": [[18, 7, 25], [13, 12, 25], [31, 19, 50]], "highlight": [[1, 1]]}, {"k": "barchart", "cats": ["Boys", "Girls", "Total"], "vals": [18, 13, 31], "vals2": [7, 12, 19], "series": ["Bus", "Car"]}],
+        [{"k": "datatable", "cols": ["Rice", "Pasta", "Total"], "rows": ["Class 4A", "Class 4B", "Total"], "data": [[15, 9, 24], ["?", 12, 25], ["?", 21, 49]], "answers": [13, 28]}, {"k": "barmodel", "mode": "partwhole", "whole": 25, "parts": [12, "?"], "answer": 13}],
+        [{"k": "datatable", "cols": ["Boys", "Girls", "Total"], "rows": ["Football", "Art", "Total"], "data": [[14, 6, 20], [5, 11, 16], [19, 17, 36]], "highlight": [[2, 2]]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [36, 36], "answer": 72}, {"k": "barchart", "cats": ["Football", "Art", "Total"], "vals": [14, 5, 19], "vals2": [6, 11, 17], "series": ["Boys", "Girls"]}],
+        [{"k": "datatable", "cols": ["Bus", "Walk", "Total"], "rows": ["Boys", "Girls", "Total"], "data": [[16, "?", 24], ["?", 11, 26], [31, "?", 50]], "answers": [8, 15, 19]}, {"k": "barmodel", "mode": "partwhole", "whole": 24, "parts": [16, "?"], "answer": 8}],
+    ],
+    "youdo": [
+        [{"k": "datatable", "cols": ["Apple", "Banana", "Total"], "rows": ["Grade 3", "Grade 4", "Total"], "data": [[22, 18, 40], [16, 29, 45], [38, 47, 85]], "highlight": [[1, 1]]}, {"k": "barchart", "cats": ["Grade 3", "Grade 4", "Total"], "vals": [22, 16, 38], "vals2": [18, 29, 47], "series": ["Apple", "Banana"]}],
+        [{"k": "datatable", "cols": ["Apple", "Banana", "Total"], "rows": ["Grade 3", "Grade 4", "Total"], "data": [[22, 18, 40], [16, 29, 45], [38, 47, 85]], "highlight": [[2, 0]]}, {"k": "barchart", "cats": ["Grade 3", "Grade 4", "Total"], "vals": [22, 16, 38], "vals2": [18, 29, 47], "series": ["Apple", "Banana"]}],
+        [{"k": "datatable", "cols": ["Can swim", "Cannot swim", "Total"], "rows": ["Boys", "Girls", "Total"], "data": [[21, "?", 30], ["?", 6, 30], [45, 15, 60]], "answers": [9, 24]}, {"k": "barmodel", "mode": "partwhole", "whole": 30, "parts": [21, "?"], "answer": 9}],
+        [{"k": "datatable", "cols": ["Can swim", "Cannot swim", "Total"], "rows": ["Boys", "Girls", "Total"], "data": [[21, 9, 30], ["?", 6, 30], [45, 15, 60]], "answers": [24]}, {"k": "barmodel", "mode": "partwhole", "whole": 45, "parts": [21, "?"], "answer": 24}],
+        [{"k": "datatable", "cols": ["Cat", "Dog", "Total"], "rows": ["Class 4A", "Class 4B", "Total"], "data": [[11, 8, 19], ["?", 10, 26], ["?", 18, 45]], "answers": [16, 27]}, {"k": "barmodel", "mode": "partwhole", "whole": 26, "parts": [10, "?"], "answer": 16}],
+        [{"k": "datatable", "cols": ["Apple", "Banana", "Total"], "rows": ["Grade 3", "Grade 4", "Total"], "data": [[22, 18, 40], [16, 29, 45], [38, 47, 85]], "highlight": [[1, 0], [1, 1]]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Bananas", "value": 29}, {"label": "Apples", "value": 16}], "diff": "?", "answer": 13}, {"k": "barchart", "cats": ["Grade 3", "Grade 4", "Total"], "vals": [22, 16, 38], "vals2": [18, 29, 47], "series": ["Apple", "Banana"]}],
+        [{"k": "datatable", "cols": ["Chess", "Puzzles", "Total"], "rows": ["Boys", "Girls", "Total"], "data": [["?", "?", 20], ["?", 8, "?"], [19, "?", 40]], "answers": [7, 13, 12, 20, 21]}, {"k": "barmodel", "mode": "partwhole", "whole": 40, "parts": [20, "?"], "answer": 20}],
+        [{"k": "datatable", "cols": ["Boys", "Girls", "Total"], "rows": ["Football", "Art", "Total"], "data": [[14, 6, 20], [5, 11, 16], [19, 17, 36]], "highlight": [[2, 2]]}, {"k": "barchart", "cats": ["Football", "Art", "Total"], "vals": [14, 5, 19], "vals2": [6, 11, 17], "series": ["Boys", "Girls"]}],
+    ],
+    "exit": [
+        [{"k": "datatable", "cols": ["Bus", "Car", "Total"], "rows": ["Boys", "Girls", "Total"], "data": [[18, 7, 25], [13, 12, 25], [31, 19, 50]], "highlight": [[0, 0]]}, {"k": "barchart", "cats": ["Boys", "Girls", "Total"], "vals": [18, 13, 31], "vals2": [7, 12, 19], "series": ["Bus", "Car"]}],
+        [{"k": "datatable", "cols": ["Running", "Swimming", "Total"], "rows": ["Boys", "Girls", "Total"], "data": [[13, 7, 20], [9, "?", 22], [22, "?", 42]], "answers": [13, 20]}, {"k": "barmodel", "mode": "partwhole", "whole": 22, "parts": [9, "?"], "answer": 13}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 8, "cols": 9, "showTotal": True}, {"k": "array", "rows": 8, "cols": 9, "showTotal": True}),
+        ({"k": "clock", "time": "9:15", "to": "9:40"}, [{"k": "timeline", "start": "9:15", "end": "9:40", "ticks": 5}, {"k": "clock", "time": "9:15", "to": "9:40"}]),
+        ({"k": "angle", "deg": 180, "split": 95}, {"k": "numberline", "from": 90, "to": 180, "step": 5, "labels": [95, 100, 180], "open": True, "jumps": [[95, 100, "+ 5"], [100, 180, "+ 80"]]}),
+        ([{"k": "base10", "a": 450, "b": 375, "op": "+"}, {"k": "pvchart", "digits": 450, "cols": ["H", "T", "O"]}], {"k": "numberline", "from": 450, "to": 825, "open": True, "jumps": [[450, 825, "+375"]]}),
+    ],
+    "prereq": [
+        ({"k": "datatable", "cols": ["Red", "Blue"], "rows": ["Pens", "Pencils"], "data": [[12, 8], [5, 9]], "highlight": [[1, 1]]}, {"k": "barchart", "cats": ["Pens", "Pencils"], "vals": [12, 5], "vals2": [8, 9], "series": ["Red", "Blue"]}),
+        ([{"k": "base10", "a": 100, "b": 66, "op": "-"}, {"k": "pvchart", "digits": "100"}], {"k": "numberline", "from": 60, "to": 100, "step": 2, "labels": [66, 70, 100], "open": True, "jumps": [[66, 70, "+ 4"], [70, 100, "+ 30"]]}),
+        ({"k": "numberline", "from": 10, "to": 20, "step": 1, "labels": "all", "jumps": [[14, 19, "+ 5"]]}, {"k": "numberline", "from": 10, "to": 20, "step": 1, "labels": "all", "jumps": [[14, 19, "+ 5"]]}),
+    ],
+    "ido": [
+        ({"k": "datatable", "cols": ["Boys", "Girls", "Total"], "rows": ["Football", "Art", "Total"], "data": [[14, 6, 20], [5, 11, 16], [19, 17, 36]], "highlight": [[1, 1]]}, {"k": "barchart", "cats": ["Football", "Art", "Total"], "vals": [14, 5, 19], "vals2": [6, 11, 17], "series": ["Boys", "Girls"]}),
+        ({"k": "datatable", "cols": ["Boys", "Girls", "Total"], "rows": ["Football", "Art", "Total"], "data": [[14, 6, 20], [5, 11, 16], [19, 17, 36]], "highlight": [[0, 1]]}, {"k": "barmodel", "mode": "partwhole", "whole": 20, "parts": [14, "?"], "answer": 6}),
+        ({"k": "datatable", "cols": ["Boys", "Girls", "Total"], "rows": ["Football", "Art", "Total"], "data": [[14, 6, 20], [5, 11, 16], [19, 17, 36]], "highlight": [[2, 0]]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [14, 5], "answer": 19}),
+    ],
+    "wedo": [
+        ({"k": "datatable", "cols": ["Bus", "Car", "Total"], "rows": ["Boys", "Girls", "Total"], "data": [[18, 7, 25], [13, 12, 25], [31, 19, 50]], "highlight": [[1, 1]]}, {"k": "barchart", "cats": ["Boys", "Girls", "Total"], "vals": [18, 13, 31], "vals2": [7, 12, 19], "series": ["Bus", "Car"]}),
+        ({"k": "datatable", "cols": ["Rice", "Pasta", "Total"], "rows": ["Class 4A", "Class 4B", "Total"], "data": [[15, 9, 24], ["?", 12, 25], ["?", 21, 49]], "answers": [13, 28]}, {"k": "barmodel", "mode": "partwhole", "whole": 25, "parts": [12, "?"], "answer": 13}),
+        ({"k": "pvchart", "digits": "36"}, {"k": "column", "op": "+", "a": "36", "b": "36"}),
+        ({"k": "datatable", "cols": ["Bus", "Walk", "Total"], "rows": ["Boys", "Girls", "Total"], "data": [[16, "?", 24], ["?", 11, 26], [31, "?", 50]], "answers": [8, 15, 19]}, {"k": "barmodel", "mode": "partwhole", "whole": 24, "parts": [16, "?"], "answer": 8}),
+    ],
+    "youdo": [
+        ({"k": "datatable", "cols": ["Apple", "Banana", "Total"], "rows": ["Grade 3", "Grade 4", "Total"], "data": [[22, 18, 40], [16, 29, 45], [38, 47, 85]], "highlight": [[1, 1]]}, {"k": "barchart", "cats": ["Grade 3", "Grade 4", "Total"], "vals": [22, 16, 38], "vals2": [18, 29, 47], "series": ["Apple", "Banana"]}),
+        ({"k": "datatable", "cols": ["Apple", "Banana", "Total"], "rows": ["Grade 3", "Grade 4", "Total"], "data": [[22, 18, 40], [16, 29, 45], [38, 47, 85]], "highlight": [[2, 0]]}, {"k": "barchart", "cats": ["Grade 3", "Grade 4", "Total"], "vals": [22, 16, 38], "vals2": [18, 29, 47], "series": ["Apple", "Banana"]}),
+        ({"k": "datatable", "cols": ["Can swim", "Cannot swim", "Total"], "rows": ["Boys", "Girls", "Total"], "data": [[21, "?", 30], ["?", 6, 30], [45, 15, 60]], "answers": [9, 24]}, {"k": "barmodel", "mode": "partwhole", "whole": 30, "parts": [21, "?"], "answer": 9}),
+        ({"k": "datatable", "cols": ["Can swim", "Cannot swim", "Total"], "rows": ["Boys", "Girls", "Total"], "data": [[21, 9, 30], ["?", 6, 30], [45, 15, 60]], "answers": [24]}, {"k": "barmodel", "mode": "partwhole", "whole": 45, "parts": [21, "?"], "answer": 24}),
+        ({"k": "datatable", "cols": ["Cat", "Dog", "Total"], "rows": ["Class 4A", "Class 4B", "Total"], "data": [[11, 8, 19], ["?", 10, 26], ["?", 18, 45]], "answers": [16, 27]}, {"k": "barmodel", "mode": "partwhole", "whole": 26, "parts": [10, "?"], "answer": 16}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Bananas", "value": 29}, {"label": "Apples", "value": 16}], "diff": "?", "answer": 13}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Bananas", "value": 29}, {"label": "Apples", "value": 16}], "diff": "?", "answer": 13}),
+        ({"k": "datatable", "cols": ["Chess", "Puzzles", "Total"], "rows": ["Boys", "Girls", "Total"], "data": [["?", "?", 20], ["?", 8, "?"], [19, "?", 40]], "answers": [7, 13, 12, 20, 21]}, {"k": "datatable", "cols": ["Chess", "Puzzles", "Total"], "rows": ["Boys", "Girls", "Total"], "data": [["?", "?", 20], ["?", 8, "?"], [19, "?", 40]], "answers": [7, 13, 12, 20, 21]}),
+        ({"k": "datatable", "cols": ["Boys", "Girls", "Total"], "rows": ["Football", "Art", "Total"], "data": [[14, 6, 20], [5, 11, 16], [19, 17, 36]], "highlight": [[2, 2]]}, {"k": "barchart", "cats": ["Football", "Art", "Total"], "vals": [14, 5, 19], "vals2": [6, 11, 17], "series": ["Boys", "Girls"]}),
+    ],
+    "exit": [
+        ({"k": "datatable", "cols": ["Bus", "Car", "Total"], "rows": ["Boys", "Girls", "Total"], "data": [[18, 7, 25], [13, 12, 25], [31, 19, 50]], "highlight": [[0, 0]]}, {"k": "barchart", "cats": ["Boys", "Girls", "Total"], "vals": [18, 13, 31], "vals2": [7, 12, 19], "series": ["Bus", "Car"]}),
+        ({"k": "datatable", "cols": ["Running", "Swimming", "Total"], "rows": ["Boys", "Girls", "Total"], "data": [[13, 7, 20], [9, "?", 22], [22, "?", 42]], "answers": [13, 20]}, {"k": "barmodel", "mode": "partwhole", "whole": 22, "parts": [9, "?"], "answer": 13}),
+    ],
+})
+# ---- end best tools ----

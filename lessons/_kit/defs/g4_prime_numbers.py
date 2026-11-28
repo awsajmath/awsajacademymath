@@ -398,3 +398,84 @@ _warm(L, [
                      visual=["1. Draw a scale from 0 to 1,000 g.", "2. Mark 1 kg at 1,000."], say="“1 kg and 1,000 g are the same mass.”",
                      tools=[{"k": "scale", "mode": "dial", "value": 1000, "max": 1000, "step": 100, "unit": "g"}])),
 ])
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 8, "row": 7}, {"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}, {"k": "countingstick", "step": 8}],
+        [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "3,600"}, {"k": "arrowcards", "n": 3600, "split": True}, {"k": "numberline", "from": 3000, "to": 4000, "step": 100, "labels": "ends", "marks": [3600]}],
+        [{"k": "column", "op": "+", "a": 527, "b": 346}, {"k": "base10", "a": 527, "b": 346, "op": "+"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 527}],
+        [{"k": "convert", "pair": "kg-g", "rows": [1, 2, 3]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "kg"}, "bottom": {"from": 0, "to": 3000, "step": 1000, "label": "g"}}, {"k": "ratiotable", "rows": ["kg", "g"], "pairs": [[1, 1000], [2, 2000], [3, 3000]]}],
+    ],
+    "prereq": [
+        [{"k": "counters", "n": 1, "rows": 1, "label": "1 counters"}, {"k": "factorpairs", "n": 1}, {"k": "array", "rows": 1, "cols": 1, "showTotal": True}],
+        [{"k": "array", "rows": 1, "cols": 9}, {"k": "factorpairs", "n": 9}, {"k": "multchart", "col": 3}],
+        [{"k": "counters", "n": 17, "rows": 17, "label": "17 counters"}, {"k": "factorpairs", "n": 17}, {"k": "array", "rows": 1, "cols": 17, "showTotal": True}],
+    ],
+    "ido": [
+        [{"k": "counters", "n": 5, "rows": 5, "label": "5 counters"}, {"k": "factorpairs", "n": 5}, {"k": "array", "rows": 1, "cols": 5, "showTotal": True}],
+        [{"k": "counters", "n": 6, "rows": 3, "label": "6 counters"}, {"k": "factorpairs", "n": 6}, {"k": "array", "rows": 1, "cols": 6, "showTotal": True}],
+        [{"k": "counters", "n": 1, "rows": 1, "label": "1 counters"}, {"k": "factorpairs", "n": 1}, {"k": "array", "rows": 1, "cols": 1, "showTotal": True}],
+    ],
+    "wedo": [
+        [{"k": "array", "rows": 3, "cols": 3}, {"k": "factorpairs", "n": 9}, {"k": "multchart", "col": 7}],
+        [{"k": "hundred", "start": 1, "end": 100, "window": [1, 20], "shade": [2, 3, 5, 7, 11, 13, 17, 19]}, {"k": "counters", "n": 9, "rows": 3}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "marks": [2, 3, 5, 7, 11, 13, 17, 19]}],
+        [{"k": "column", "op": "÷", "a": 126, "b": 2}, {"k": "areamodel", "mode": "divide", "area": 126, "b": 2, "a": "?", "answer": 63}, {"k": "barmodel", "mode": "share", "total": 126, "groups": 2, "each": "?", "answer": 63}],
+        [{"k": "counters", "n": 2, "rows": 2, "label": "2 counters"}, {"k": "factorpairs", "n": 2}, {"k": "array", "rows": 1, "cols": 2, "showTotal": True}],
+    ],
+    "youdo": [
+        [{"k": "counters", "n": 7, "rows": 7, "label": "7 counters"}, {"k": "factorpairs", "n": 7}, {"k": "array", "rows": 1, "cols": 7, "showTotal": True}],
+        [{"k": "counters", "n": 14, "rows": 7, "label": "14 counters"}, {"k": "factorpairs", "n": 14}, {"k": "array", "rows": 1, "cols": 14, "showTotal": True}],
+        [{"k": "array", "rows": 1, "cols": 13}, {"k": "factorpairs", "n": 13}, {"k": "multchart", "col": 7, "hit": [3, 7]}],
+        [{"k": "counters", "n": 25, "rows": 5, "label": "25 counters"}, {"k": "factorpairs", "n": 25}, {"k": "array", "rows": 1, "cols": 25, "showTotal": True}],
+        [{"k": "hundred", "start": 1, "end": 100, "window": [1, 40], "shade": [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37]}, {"k": "numberline", "from": 0, "to": 38, "step": 1, "marks": [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37]}],
+        [{"k": "hundred", "start": 1, "end": 100, "window": [51, 80]}, {"k": "multchart", "col": 7}, {"k": "countingstick", "step": 7}],
+        [{"k": "hundred", "start": 1, "end": 100, "window": [11, 40], "shade": [13, 19, 31, 37]}, {"k": "numberline", "from": 30, "to": 40, "marks": [36, 37, 40]}],
+        [{"k": "array", "rows": 6, "cols": 8, "showTotal": True}, {"k": "factorpairs", "n": 48}, {"k": "multchart", "col": 8, "hit": [6, 8]}],
+    ],
+    "exit": [
+        [{"k": "counters", "n": 15, "rows": 5, "label": "15 counters"}, {"k": "factorpairs", "n": 15}, {"k": "array", "rows": 1, "cols": 15, "showTotal": True}],
+        [{"k": "counters", "n": 2, "rows": 2, "label": "2 counters"}, {"k": "factorpairs", "n": 2}, {"k": "array", "rows": 1, "cols": 2, "showTotal": True}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}, {"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "3,600"}, {"k": "numberline", "from": 3000, "to": 4000, "step": 100, "labels": "ends", "marks": [3600]}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": 527}, {"k": "column", "op": "+", "a": 527, "b": 346}),
+        ({"k": "scale", "mode": "dial", "value": 1000, "max": 1000, "step": 100, "unit": "g"}, {"k": "convert", "pair": "kg-g", "rows": [1, 2, 3]}),
+    ],
+    "prereq": [
+        ({"k": "array", "rows": 1, "cols": 1, "showTotal": True}, {"k": "array", "rows": 1, "cols": 1, "showTotal": True}),
+        ({"k": "array", "rows": 1, "cols": 9}, {"k": "array", "rows": 1, "cols": 9}),
+        ({"k": "array", "rows": 1, "cols": 17, "showTotal": True}, {"k": "array", "rows": 1, "cols": 17, "showTotal": True}),
+    ],
+    "ido": [
+        ({"k": "array", "rows": 1, "cols": 5, "showTotal": True}, {"k": "array", "rows": 1, "cols": 5, "showTotal": True}),
+        ({"k": "array", "rows": 1, "cols": 6, "showTotal": True}, {"k": "array", "rows": 1, "cols": 6, "showTotal": True}),
+        ({"k": "array", "rows": 1, "cols": 1, "showTotal": True}, {"k": "array", "rows": 1, "cols": 1, "showTotal": True}),
+    ],
+    "wedo": [
+        ({"k": "array", "rows": 3, "cols": 3}, {"k": "array", "rows": 3, "cols": 3}),
+        ({"k": "counters", "n": 9, "rows": 3}, {"k": "hundred", "start": 1, "end": 100, "window": [1, 20], "shade": [2, 3, 5, 7, 11, 13, 17, 19]}),
+        ({"k": "column", "op": "÷", "a": 126, "b": 2}, {"k": "column", "op": "÷", "a": 126, "b": 2}),
+        ({"k": "array", "rows": 1, "cols": 2, "showTotal": True}, {"k": "array", "rows": 1, "cols": 2, "showTotal": True}),
+    ],
+    "youdo": [
+        ({"k": "array", "rows": 1, "cols": 7, "showTotal": True}, {"k": "array", "rows": 1, "cols": 7, "showTotal": True}),
+        ({"k": "array", "rows": 1, "cols": 14, "showTotal": True}, {"k": "array", "rows": 1, "cols": 14, "showTotal": True}),
+        ({"k": "array", "rows": 1, "cols": 13}, {"k": "array", "rows": 1, "cols": 13}),
+        ({"k": "array", "rows": 1, "cols": 25, "showTotal": True}, {"k": "array", "rows": 1, "cols": 25, "showTotal": True}),
+        ({"k": "hundred", "start": 1, "end": 100, "window": [1, 40], "shade": [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37]}, {"k": "hundred", "start": 1, "end": 100, "window": [1, 40], "shade": [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37]}),
+        ({"k": "hundred", "start": 1, "end": 100, "window": [51, 80]}, {"k": "hundred", "start": 1, "end": 100, "window": [51, 80]}),
+        ({"k": "hundred", "start": 1, "end": 100, "window": [11, 40], "shade": [13, 19, 31, 37]}, {"k": "numberline", "from": 30, "to": 40, "marks": [36, 37, 40]}),
+        ({"k": "array", "rows": 6, "cols": 8, "showTotal": True}, {"k": "numberline", "from": 20, "to": 25, "marks": [22, 23, 24]}),
+    ],
+    "exit": [
+        ({"k": "array", "rows": 1, "cols": 15, "showTotal": True}, {"k": "array", "rows": 1, "cols": 15, "showTotal": True}),
+        ({"k": "array", "rows": 1, "cols": 2, "showTotal": True}, {"k": "array", "rows": 1, "cols": 2, "showTotal": True}),
+    ],
+})
+# ---- end best tools ----

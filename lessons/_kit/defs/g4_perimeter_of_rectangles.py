@@ -268,3 +268,84 @@ L["warm4_guides"] = [
                      visual=["Number line: count on from 147 to 150 (3), to 530 (380). 383."], say="“We exchange so each column has enough.”",
                      tools=[{"k": "column", "op": "-", "a": 530, "b": 147}])),
 ]
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "hit": [6, 9]}, {"k": "array", "rows": 6, "cols": 9, "showTotal": True}, {"k": "column", "op": "x", "a": "6", "b": "9"}],
+        [{"k": "angle", "deg": 90}, {"k": "protractor", "deg": 90, "protractor": True}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}],
+        [{"k": "column", "op": "+", "a": 250, "b": 500}, {"k": "base10", "a": 250, "b": 500, "op": "+"}, {"k": "pvchart", "digits": "250"}],
+        [{"k": "column", "op": "-", "a": 530, "b": 147}, {"k": "base10", "a": 530, "b": 147, "op": "-"}, {"k": "pvchart", "digits": "530"}],
+    ],
+    "prereq": [
+        [{"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 5}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [5]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [8, 3, 8, 3], "answer": 22}, {"k": "perimeter", "sides": [8, 3, 8, 3], "show": "perimeter"}, {"k": "barbuilder", "story": "Complete. 8 + 3 + 8 + 3 =", "target": {"mode": "partwhole", "whole": "?", "parts": [8, 3, 8, 3], "answer": 22}}],
+        [{"k": "multchart", "hit": [2, 7]}, {"k": "grid", "cols": 7, "rows": 2}, {"k": "array", "rows": 2, "cols": 7, "showTotal": True}],
+    ],
+    "ido": [
+        [{"k": "grid", "cols": 8, "rows": 5}, {"k": "perimeter", "sides": [8, 5, 8, 5], "show": "perimeter"}, {"k": "array", "rows": 5, "cols": 8, "showTotal": True}],
+        [{"k": "grid", "cols": 12, "rows": 3}, {"k": "perimeter", "sides": [12, 3, 12, 3], "show": "perimeter"}, {"k": "array", "rows": 3, "cols": 12, "showTotal": True}],
+        [{"k": "grid", "cols": 7, "rows": 7}, {"k": "array", "rows": 7, "cols": 7, "showTotal": True}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 7, "total": "?", "answer": 28, "unit": "cm"}],
+    ],
+    "wedo": [
+        [{"k": "grid", "cols": 10, "rows": 2}, {"k": "perimeter", "sides": [10, 2, 10, 2], "show": "perimeter"}, {"k": "array", "rows": 2, "cols": 10, "showTotal": True}],
+        [{"k": "grid", "cols": 9, "rows": 9}, {"k": "array", "rows": 9, "cols": 9, "showTotal": True}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 9, "total": "?", "answer": 36, "unit": "m"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 26, "parts": [10, "?", 10, "?"], "answer": 3, "unit": "cm"}, {"k": "barbuilder", "story": "The perimeter of a rectangle is 26 cm. The length is 10 cm. Find the width.", "target": {"mode": "partwhole", "whole": 26, "parts": [10, "?", 10, "?"], "answer": 3, "unit": "cm"}}],
+        [{"k": "grid", "cols": 5, "rows": 3}, {"k": "perimeter", "sides": [5, 3, 5, 3], "show": "perimeter"}, {"k": "array", "rows": 3, "cols": 5, "showTotal": True}],
+    ],
+    "youdo": [
+        [{"k": "grid", "cols": 6, "rows": 3}, {"k": "perimeter", "sides": [6, 3, 6, 3], "show": "perimeter"}, {"k": "array", "rows": 3, "cols": 6, "showTotal": True}],
+        [{"k": "grid", "cols": 5, "rows": 5}, {"k": "array", "rows": 5, "cols": 5, "showTotal": True}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 5, "total": "?", "answer": 20, "unit": "cm"}],
+        [{"k": "grid", "cols": 4, "rows": 2}, {"k": "perimeter", "sides": [4, 2, 4, 2], "show": "perimeter"}, {"k": "array", "rows": 2, "cols": 4, "showTotal": True}],
+        [{"k": "grid", "cols": 9, "rows": 3}, {"k": "perimeter", "sides": [9, 3, 9, 3], "show": "perimeter"}, {"k": "array", "rows": 3, "cols": 9, "showTotal": True}],
+        [{"k": "grid", "cols": 15, "rows": 4}, {"k": "perimeter", "sides": [15, 4, 15, 4], "show": "perimeter"}, {"k": "array", "rows": 4, "cols": 15, "showTotal": True}],
+        [{"k": "grid", "cols": 6, "rows": 4}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "areatiles", "cols": 6, "rows": 4}],
+        [{"k": "barmodel", "mode": "equal", "groups": 4, "each": "?", "total": 100, "answer": 25, "unit": "mm"}, {"k": "barbuilder", "story": "The perimeter of a square is 100 mm. Find the length of 1 side.", "target": {"mode": "equal", "groups": 4, "each": "?", "total": 100, "answer": 25, "unit": "mm"}}],
+        [{"k": "grid", "cols": 12, "rows": 8}, {"k": "perimeter", "sides": [5, 4, 5, 4], "show": "perimeter"}, {"k": "array", "rows": 8, "cols": 12, "showTotal": True}],
+    ],
+    "exit": [
+        [{"k": "grid", "cols": 7, "rows": 4}, {"k": "perimeter", "sides": [7, 4, 7, 4], "show": "perimeter"}, {"k": "array", "rows": 4, "cols": 7, "showTotal": True}],
+        [{"k": "barmodel", "mode": "equal", "groups": 4, "each": "?", "total": 36, "answer": 9, "unit": "cm"}, {"k": "barbuilder", "story": "A square has a perimeter of 36 cm. How long is 1 side?", "target": {"mode": "equal", "groups": 4, "each": "?", "total": 36, "answer": 9, "unit": "cm"}}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 6, "cols": 9, "showTotal": True}, {"k": "array", "rows": 6, "cols": 9, "showTotal": True}),
+        ({"k": "angle", "deg": 90}, {"k": "angle", "deg": 90}),
+        ([{"k": "base10", "a": 250, "b": 500, "op": "+"}, {"k": "pvchart", "digits": "250"}], {"k": "numberline", "from": 200, "to": 800, "step": 50, "marks": [250, 750], "jumps": [[250, 750, "+ 500"]]}),
+        ([{"k": "base10", "a": 530, "b": 147, "op": "-"}, {"k": "pvchart", "digits": "530"}], {"k": "numberline", "from": 383, "to": 530, "open": True, "jumps": [[530, 383, "−147"]]}),
+    ],
+    "prereq": [
+        ({"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 5}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [5]}),
+        ([{"k": "base10", "a": 8, "b": 3, "op": "+"}, {"k": "pvchart", "digits": "8"}], {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [8, 3, 8, 3], "unit": "", "answer": 22}),
+        ({"k": "array", "rows": 2, "cols": 7, "showTotal": True}, {"k": "array", "rows": 2, "cols": 7, "showTotal": True}),
+    ],
+    "ido": [
+        ({"k": "grid", "cols": 8, "rows": 5}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [8, 5, 8, 5], "unit": "cm", "answer": 26}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 3, 12, 3], "unit": "cm", "answer": 30}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 3, 12, 3], "unit": "cm", "answer": 30}),
+        ({"k": "barmodel", "mode": "equal", "groups": 4, "each": 7, "total": "?", "answer": 28, "unit": "cm"}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 7, "total": "?", "answer": 28, "unit": "cm"}),
+    ],
+    "wedo": [
+        ({"k": "grid", "cols": 10, "rows": 2}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [10, 2, 10, 2], "unit": "cm", "answer": 24}),
+        ({"k": "barmodel", "mode": "equal", "groups": 4, "each": 9, "total": "?", "answer": 36, "unit": "m"}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 9, "total": "?", "answer": 36, "unit": "m"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 26, "parts": [10, "?", 10, "?"], "unit": "cm", "answer": 3}, {"k": "barmodel", "mode": "partwhole", "whole": 26, "parts": [10, "?", 10, "?"], "unit": "cm", "answer": 3}),
+        ({"k": "grid", "cols": 5, "rows": 3}, {"k": "grid", "cols": 5, "rows": 3}),
+    ],
+    "youdo": [
+        ({"k": "grid", "cols": 6, "rows": 3}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [6, 3, 6, 3], "unit": "cm", "answer": 18}),
+        ({"k": "barmodel", "mode": "equal", "groups": 4, "each": 5, "total": "?", "answer": 20, "unit": "cm"}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 5, "total": "?", "answer": 20, "unit": "cm"}),
+        ({"k": "grid", "cols": 4, "rows": 2}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [4, 2, 4, 2], "unit": "cm", "answer": 12}),
+        ({"k": "grid", "cols": 9, "rows": 3}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [9, 3, 9, 3], "unit": "cm", "answer": 24}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [15, 4, 15, 4], "unit": "m", "answer": 38}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [15, 4, 15, 4], "unit": "m", "answer": 38}),
+        ({"k": "grid", "cols": 6, "rows": 4}, {"k": "grid", "cols": 8, "rows": 2}),
+        ({"k": "barmodel", "mode": "equal", "groups": 4, "each": "?", "total": 100, "answer": 25, "unit": "mm"}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": "?", "total": 100, "answer": 25, "unit": "mm"}),
+        ({"k": "grid", "cols": 8, "rows": 5}, {"k": "barmodel", "mode": "partwhole", "whole": 18, "parts": [5, 4, 5, 4], "unit": "cm"}),
+    ],
+    "exit": [
+        ({"k": "grid", "cols": 7, "rows": 4}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [7, 4, 7, 4], "unit": "cm", "answer": 22}),
+        ({"k": "barmodel", "mode": "equal", "groups": 4, "each": "?", "total": 36, "answer": 9, "unit": "cm"}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": "?", "total": 36, "answer": 9, "unit": "cm"}),
+    ],
+})
+# ---- end best tools ----

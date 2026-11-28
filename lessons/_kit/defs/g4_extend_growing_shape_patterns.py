@@ -312,3 +312,83 @@ L["warm4_guides"] = [
 for w, g in zip(L["warm4"], L["warm4_guides"]):
     w["guide"] = g
 
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 6, "hit": [9, 6]}, {"k": "array", "rows": 9, "cols": 6, "showTotal": True}, {"k": "countingstick", "step": 6}],
+        [{"k": "clock", "time": "6:30", "to": "6:55"}, {"k": "timeline", "start": "6:30", "end": "6:55", "ticks": 5}],
+        [{"k": "fractionlines", "dens": [3, 9], "marks": ["2/3", "2/9"]}, {"k": "fractionstrips", "dens": [1, 3, 9], "line": "2/3"}, {"k": "fractionbar", "den": 3, "shaded": 2}],
+        [{"k": "pvchart", "digits": "40,075", "cols": ["TTh", "Th", "H", "T", "O"]}, {"k": "arrowcards", "n": 40075, "split": True}, {"k": "numberline", "from": 40000, "to": 50000, "step": 1000, "labels": "ends", "marks": [40075]}],
+    ],
+    "prereq": [
+        [{"k": "grid", "cols": 16, "rows": 10}, {"k": "array", "rows": 10, "cols": 16, "showTotal": True}, {"k": "areatiles", "cols": 16, "rows": 10}],
+        [{"k": "numberline", "from": 0, "to": 12, "jumps": [[5, 7, "+ 2"], [7, 9, "+ 2"], [9, 11, "+ 2"]]}, {"k": "ruletable", "rule": "+ 2", "inputs": [5, 7, 9], "outputs": [7, 9, 11]}, {"k": "hundred", "end": 100, "shade": [5, 7, 9, 11], "window": [1, 20]}],
+        [{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 1}, {"k": "shapes2d", "shapes": ["circle", "triangle"]}],
+    ],
+    "ido": [
+        [{"k": "ruletable", "rule": "× 2 + 1", "inputs": [1, 2, 3, 4]}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "marks": [3, 5, 7, 9]}, {"k": "grid", "cols": 16, "rows": 10}],
+        [{"k": "ruletable", "rule": "× 2", "inputs": [1, 2, 3, 4, 5]}, {"k": "numberline", "from": 0, "to": 11, "step": 1, "marks": [2, 4, 6, 8]}, {"k": "grid", "cols": 16, "rows": 10}],
+        [{"k": "ruletable", "rule": "× 4 + 1", "inputs": [1, 2, 3, 4]}, {"k": "numberline", "from": 0, "to": 18, "step": 1, "marks": [5, 9, 13, 17]}, {"k": "grid", "cols": 16, "rows": 10}],
+    ],
+    "wedo": [
+        [{"k": "ruletable", "rule": "+ 1", "inputs": [1, 2, 3, 4]}, {"k": "numberline", "from": 0, "to": 6, "step": 1, "marks": [2, 3, 4, 5]}, {"k": "grid", "cols": 16, "rows": 10}],
+        [{"k": "grid", "cols": 16, "rows": 10}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[1, 3, "+ 2"], [3, 6, "+ 3"], [6, 10, "+ 4"]]}, {"k": "array", "rows": 10, "cols": 16, "showTotal": True}],
+        [{"k": "ruletable", "rule": "× 4 + 1", "inputs": [1, 2, 3, 4, 5]}, {"k": "numberline", "from": 5, "to": 21, "step": 1, "jumps": [[13, 17, "+ 4"], [17, 21, "+ 4"]]}, {"k": "hundred", "end": 100, "shade": [5, 9, 13, 17, 21], "window": [1, 30]}],
+        [{"k": "ruletable", "rule": "× 2", "inputs": [1, 2, 3, 10]}, {"k": "numberline", "from": 0, "to": 21, "step": 1, "marks": [2, 4, 6, 20]}, {"k": "grid", "cols": 10, "rows": 2}],
+    ],
+    "youdo": [
+        [{"k": "ruletable", "rule": "× 2 - 1", "inputs": [1, 2, 3, 4]}, {"k": "numberline", "from": 0, "to": 8, "step": 1, "marks": [1, 3, 5, 7]}, {"k": "grid", "cols": 16, "rows": 10}],
+        [{"k": "ruletable", "rule": "× 2", "inputs": [1, 2, 3, 4, 5]}, {"k": "numberline", "from": 0, "to": 11, "step": 1, "marks": [2, 4, 6, 8]}, {"k": "grid", "cols": 16, "rows": 10}],
+        [{"k": "ruletable", "rule": "× 4", "inputs": [1, 2, 3, 4]}, {"k": "numberline", "from": 0, "to": 17, "step": 1, "marks": [4, 8, 12, 16]}, {"k": "grid", "cols": 16, "rows": 10}],
+        [{"k": "ruletable", "rule": "× 3", "inputs": [1, 2, 3, 4, 5]}, {"k": "numberline", "from": 0, "to": 16, "step": 1, "marks": [3, 6, 9, 12]}, {"k": "grid", "cols": 16, "rows": 10}],
+        [{"k": "ruletable", "rule": "× 3 + 1", "inputs": [1, 2, 3, 4]}, {"k": "numberline", "from": 0, "to": 16, "jumps": [[4, 7, "+ 3"], [7, 10, "+ 3"], [10, 13, "+ 3"]]}, {"k": "hundred", "end": 100, "shade": [4, 7, 10, 13], "window": [1, 20]}],
+        [{"k": "ruletable", "rule": "× 3 + 1", "inputs": [1, 2, 3, 4]}, {"k": "numberline", "from": 0, "to": 14, "step": 1, "marks": [4, 7, 10, 13]}, {"k": "grid", "cols": 16, "rows": 10}],
+        [{"k": "ruletable", "rule": "× 2 + 1", "inputs": [1, 2, 3, 4, 5, 6, 7]}, {"k": "numberline", "from": 0, "to": 16, "step": 1, "marks": [3, 5, 7, 9]}, {"k": "hundred", "end": 100, "shade": [3, 5, 7, 9, 11, 13, 15], "window": [1, 20]}],
+        [{"k": "grid", "cols": 16, "rows": 10}, {"k": "numberline", "from": 0, "to": 15, "jumps": [[1, 3, "+ 2"], [3, 6, "+ 3"], [6, 10, "+ 4"], [10, 15, "+ 5"]]}, {"k": "array", "rows": 10, "cols": 16, "showTotal": True}],
+    ],
+    "exit": [
+        [{"k": "ruletable", "rule": "× 3 - 1", "inputs": [1, 2, 3, 4]}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "marks": [2, 5, 8, 11]}, {"k": "grid", "cols": 16, "rows": 10}],
+        [{"k": "ruletable", "rule": "× 2 + 1", "inputs": [1, 2, 3, 4, 5]}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "marks": [3, 5, 7, 9]}, {"k": "hundred", "end": 100, "shade": [3, 5, 7, 9, 11], "window": [1, 20]}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 9, "cols": 6}, {"k": "array", "rows": 9, "cols": 6}),
+        ({"k": "clock", "time": "6:30", "to": "6:55"}, [{"k": "timeline", "start": "6:30", "end": "6:55", "ticks": 5}, {"k": "clock", "time": "6:30", "to": "6:55"}]),
+        ([{"k": "fractionstrips", "dens": [1, 3, 9], "line": "2/3"}, {"k": "fractionbar", "den": 3, "shaded": 2}], {"k": "fractionbar", "den": 3, "shaded": 2}),
+        ({"k": "pvchart", "digits": "40,075", "cols": ["TTh", "Th", "H", "T", "O"]}, {"k": "pvchart", "digits": "40,075", "cols": ["TTh", "Th", "H", "T", "O"]}),
+    ],
+    "prereq": [
+        ({"k": "areatiles", "cols": 16, "rows": 10}, {"k": "grid", "cols": 16, "rows": 10}),
+        ({"k": "numberline", "from": 0, "to": 12, "jumps": [[5, 7, "+ 2"], [7, 9, "+ 2"], [9, 11, "+ 2"]]}, {"k": "numberline", "from": 0, "to": 12, "jumps": [[5, 7, "+ 2"], [7, 9, "+ 2"], [9, 11, "+ 2"]]}),
+        ({"k": "shapes2d", "shapes": ["circle", "triangle"]}, {"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 1}),
+    ],
+    "ido": [
+        ({"k": "areatiles", "cols": 16, "rows": 10}, {"k": "grid", "cols": 16, "rows": 10}),
+        ({"k": "areatiles", "cols": 16, "rows": 10}, {"k": "ruletable", "rule": "× 2", "inputs": [1, 2, 3, 4, 5]}),
+        ({"k": "areatiles", "cols": 16, "rows": 10}, {"k": "grid", "cols": 16, "rows": 10}),
+    ],
+    "wedo": [
+        ({"k": "areatiles", "cols": 16, "rows": 10}, {"k": "ruletable", "rule": "+ 1", "inputs": [1, 2, 3, 4]}),
+        ({"k": "areatiles", "cols": 16, "rows": 10}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[1, 3, "+ 2"], [3, 6, "+ 3"], [6, 10, "+ 4"]]}),
+        ({"k": "numberline", "from": 5, "to": 21, "step": 1, "jumps": [[13, 17, "+ 4"], [17, 21, "+ 4"]]}, {"k": "numberline", "from": 5, "to": 21, "step": 1, "jumps": [[13, 17, "+ 4"], [17, 21, "+ 4"]]}),
+        ({"k": "array", "rows": 2, "cols": 10, "showTotal": True}, {"k": "array", "rows": 2, "cols": 10, "showTotal": True}),
+    ],
+    "youdo": [
+        ({"k": "areatiles", "cols": 16, "rows": 10}, {"k": "grid", "cols": 16, "rows": 10}),
+        ({"k": "array", "rows": 10, "cols": 16, "showTotal": True}, {"k": "ruletable", "rule": "× 2", "inputs": [1, 2, 3, 4, 5]}),
+        ({"k": "areatiles", "cols": 16, "rows": 10}, {"k": "numberline", "from": 0, "to": 17, "step": 1, "marks": [4, 8, 12, 16]}),
+        ({"k": "array", "rows": 10, "cols": 16, "showTotal": True}, {"k": "numberline", "from": 0, "to": 16, "step": 1, "marks": [3, 6, 9, 12]}),
+        ({"k": "numberline", "from": 0, "to": 16, "jumps": [[4, 7, "+ 3"], [7, 10, "+ 3"], [10, 13, "+ 3"]]}, {"k": "numberline", "from": 0, "to": 16, "jumps": [[4, 7, "+ 3"], [7, 10, "+ 3"], [10, 13, "+ 3"]]}),
+        ({"k": "areatiles", "cols": 16, "rows": 10}, {"k": "grid", "cols": 16, "rows": 10}),
+        ({"k": "ruletable", "rule": "× 2 + 1", "inputs": [1, 2, 3, 4, 5, 6, 7]}, {"k": "ruletable", "rule": "× 2 + 1", "inputs": [1, 2, 3, 4, 5, 6, 7]}),
+        ({"k": "numberline", "from": 0, "to": 15, "jumps": [[1, 3, "+ 2"], [3, 6, "+ 3"], [6, 10, "+ 4"], [10, 15, "+ 5"]]}, {"k": "numberline", "from": 0, "to": 15, "jumps": [[1, 3, "+ 2"], [3, 6, "+ 3"], [6, 10, "+ 4"], [10, 15, "+ 5"]]}),
+    ],
+    "exit": [
+        ({"k": "areatiles", "cols": 16, "rows": 10}, {"k": "ruletable", "rule": "× 3 - 1", "inputs": [1, 2, 3, 4]}),
+        ({"k": "ruletable", "rule": "× 2 + 1", "inputs": [1, 2, 3, 4, 5]}, {"k": "ruletable", "rule": "× 2 + 1", "inputs": [1, 2, 3, 4, 5]}),
+    ],
+})
+# ---- end best tools ----

@@ -271,3 +271,84 @@ L["warm4_guides"] = [
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 
 L["student_intro"] = "In this lesson we will find a fraction of an amount. We divide by the denominator, then multiply by the numerator."
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 8, "hit": [7, 8]}, {"k": "array", "rows": 7, "cols": 8, "split": 5, "showTotal": True}, {"k": "countingstick", "step": 8}],
+        [{"k": "numberline", "from": 400, "to": 500, "step": 10, "labels": [400, 450, 500], "marks": [482]}, {"k": "pvchart", "digits": 482}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [5, 3, 5, 3], "unit": "cm", "answer": 16}, {"k": "barbuilder", "story": "A rectangle is 5 cm by 3 cm. Perimeter = cm", "target": {"mode": "partwhole", "whole": "?", "parts": [5, 3, 5, 3], "unit": "cm", "answer": 16}}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "marks": [16]}],
+        [{"k": "column", "op": "+", "a": 426, "b": 357}, {"k": "base10", "a": 426, "b": 357, "op": "+"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 426}],
+    ],
+    "prereq": [
+        [{"k": "barmodel", "mode": "share", "total": 20, "groups": 5, "each": "?", "answer": 4}, {"k": "equalgroups", "groups": 5, "each": 4, "total": 20, "item": "counters"}, {"k": "sharemat", "total": 20, "groups": 5, "mode": "share", "answer": 4}],
+        [{"k": "fractionbar", "den": 5, "shaded": 3}, {"k": "numberline", "from": 0, "to": 1, "den": 5, "labels": "ends", "marks": [{"at": "3/5"}]}, {"k": "fractionstrips", "dens": [1, 5], "shade": {"5": 3}}],
+        [{"k": "array", "rows": 6, "cols": 4, "showTotal": True}, {"k": "areamodel", "a": 6, "b": 4, "split": "place"}, {"k": "multchart", "col": 4, "hit": [6, 4]}],
+    ],
+    "ido": [
+        [{"k": "barmodel", "mode": "share", "total": 15, "groups": 3, "each": "?", "answer": 5}, {"k": "fractionofset", "total": 15, "num": 1, "den": 3}, {"k": "barbuilder", "story": "Find 1/3 of 15.", "target": {"mode": "share", "total": 15, "groups": 3, "each": "?", "answer": 5}}],
+        [{"k": "barmodel", "mode": "share", "total": 20, "groups": 5, "each": "?", "answer": 4}, {"k": "fractionofset", "total": 20, "num": 2, "den": 5}, {"k": "barbuilder", "story": "Find 2/5 of 20.", "target": {"mode": "share", "total": 20, "groups": 5, "each": "?", "answer": 4}}],
+        [{"k": "pvchart", "digits": 84, "cols": ["T", "O"]}, {"k": "fractionofset", "total": 84, "num": 1, "den": 4}, {"k": "barbuilder", "story": "Find 1/4 of 84. Share the tens, then the ones.", "target": {"mode": "share", "total": 84, "groups": 4, "each": "?", "answer": 21}}],
+    ],
+    "wedo": [
+        [{"k": "barmodel", "mode": "share", "total": 12, "groups": 3, "each": "?", "answer": 4}, {"k": "fractionofset", "total": 12, "num": 2, "den": 3}, {"k": "barbuilder", "story": "Find 2/3 of 12.", "target": {"mode": "share", "total": 12, "groups": 3, "each": "?", "answer": 4}}],
+        [{"k": "barmodel", "mode": "share", "total": 28, "groups": 4, "each": "?", "answer": 7}, {"k": "fractionofset", "total": 28, "num": 3, "den": 4}, {"k": "barbuilder", "story": "Find 3/4 of 28.", "target": {"mode": "share", "total": 28, "groups": 4, "each": "?", "answer": 7}}],
+        [{"k": "fractionbar", "den": 8, "shaded": 4}, {"k": "fractionofset", "total": 20, "num": 4, "den": 8}, {"k": "barbuilder", "story": "Ron says 4/8 of 20 is 5. Is Ron right? Explain.", "target": {"mode": "share", "total": 20, "groups": 2, "each": "?", "answer": 10}}],
+        [{"k": "barmodel", "mode": "share", "total": 10, "groups": 5, "each": "?", "answer": 2}, {"k": "barbuilder", "story": "Circle True or False for each one.", "target": {"mode": "share", "total": 10, "groups": 5, "each": "?", "answer": 2}}],
+    ],
+    "youdo": [
+        [{"k": "barmodel", "mode": "share", "total": 18, "groups": 3, "each": "?", "answer": 6}, {"k": "fractionofset", "total": 18, "num": 1, "den": 3}, {"k": "barbuilder", "story": "Find 1/3 of 18.", "target": {"mode": "share", "total": 18, "groups": 3, "each": "?", "answer": 6}}],
+        [{"k": "barmodel", "mode": "share", "total": 24, "groups": 4, "each": "?", "answer": 6}, {"k": "fractionofset", "total": 24, "num": 3, "den": 4}, {"k": "barbuilder", "story": "Find 3/4 of 24.", "target": {"mode": "share", "total": 24, "groups": 4, "each": "?", "answer": 6}}],
+        [{"k": "barmodel", "mode": "share", "total": 35, "groups": 5, "each": "?", "answer": 7}, {"k": "fractionofset", "total": 35, "num": 1, "den": 5}, {"k": "barbuilder", "story": "Find 1/5 of 35.", "target": {"mode": "share", "total": 35, "groups": 5, "each": "?", "answer": 7}}],
+        [{"k": "barmodel", "mode": "share", "total": 32, "groups": 8, "each": "?", "answer": 4}, {"k": "barbuilder", "story": "A class has 32 students. 3/8 of them walk to school. How many students walk?", "target": {"mode": "share", "total": 32, "groups": 8, "each": "?", "answer": 4}}],
+        [{"k": "barmodel", "mode": "share", "total": 21, "groups": 7, "each": "?", "answer": 3}, {"k": "fractionofset", "total": 21, "num": 2, "den": 7}, {"k": "barbuilder", "story": "What is 2/7 of 21? Circle it.", "target": {"mode": "share", "total": 21, "groups": 7, "each": "?", "answer": 3}}],
+        [{"k": "barmodel", "mode": "share", "total": 42, "groups": 6, "each": "?", "answer": 7}, {"k": "fractionofset", "total": 42, "num": 5, "den": 6}, {"k": "barbuilder", "story": "Find 5/6 of 42.", "target": {"mode": "share", "total": 42, "groups": 6, "each": "?", "answer": 7}}],
+        [{"k": "barmodel", "mode": "share", "total": 60, "groups": 3, "each": "?", "answer": 20}, {"k": "barbuilder", "story": "Noor has QR 60. Noor spends 2/3 of it. How much money does Noor have left?", "target": {"mode": "share", "total": 60, "groups": 3, "each": "?", "answer": 20}}, {"k": "coins", "bills": [10, 10, 10, 10, 10, 10], "total": True}],
+        [{"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": "?", "answer": 5}, {"k": "fractionofset", "total": 20, "num": 3, "den": 4}, {"k": "barbuilder", "story": "Which is more: 3/4 of 20 or 2/3 of 24? Explain.", "target": {"mode": "share", "total": 20, "groups": 4, "each": "?", "answer": 5}}],
+    ],
+    "exit": [
+        [{"k": "barmodel", "mode": "share", "total": 15, "groups": 5, "each": "?", "answer": 3}, {"k": "fractionofset", "total": 15, "num": 1, "den": 5}, {"k": "barbuilder", "story": "1/5 of 15 = 3. Use this to find 2/5 of 15.", "target": {"mode": "share", "total": 15, "groups": 5, "each": "?", "answer": 3}}],
+        [{"k": "barmodel", "mode": "share", "total": 15, "groups": 5, "each": "?", "answer": 3}, {"k": "fractionofset", "total": 15, "num": 3, "den": 5}, {"k": "barbuilder", "story": "True or false? 3/5 of 15 = 5. Circle. Then find 3/5 of 15.", "target": {"mode": "share", "total": 15, "groups": 5, "each": "?", "answer": 3}}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 7, "cols": 8, "split": 5, "showTotal": True}, {"k": "array", "rows": 7, "cols": 8, "split": 5, "showTotal": True}),
+        ({"k": "pvchart", "digits": 482}, {"k": "numberline", "from": 400, "to": 500, "step": 10, "labels": [400, 450, 500], "marks": [450, 482]}),
+        ({"k": "ruler", "unit": "cm", "length": 20, "start": 0, "end": 16}, {"k": "grid", "cols": 5, "rows": 3}),
+        ([{"k": "base10", "a": 426, "b": 357, "op": "+"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 426}], {"k": "numberline", "from": 400, "to": 800, "step": 50, "open": True, "jumps": [[426, 726, "+300"], [726, 776, "+50"], [776, 783, "+7"]]}),
+    ],
+    "prereq": [
+        ({"k": "equalgroups", "groups": 5, "each": 4, "total": 20, "item": "counters"}, {"k": "array", "rows": 5, "cols": 4, "showTotal": True}),
+        ([{"k": "fractionstrips", "dens": [1, 5], "shade": {"5": 3}}, {"k": "fractionbar", "den": 5, "shaded": 3}], {"k": "fractionbar", "den": 5, "shaded": 3}),
+        ({"k": "array", "rows": 6, "cols": 4, "split": 5, "showTotal": True}, {"k": "array", "rows": 6, "cols": 4, "split": 5, "showTotal": True}),
+    ],
+    "ido": [
+        ([{"k": "fractionofset", "total": 15, "num": 1, "den": 3}, {"k": "barmodel", "mode": "share", "total": 15, "groups": 3, "each": "?", "answer": 5}], {"k": "barmodel", "mode": "share", "total": 15, "groups": 3, "each": "?", "answer": 5}),
+        ([{"k": "fractionofset", "total": 20, "num": 2, "den": 5}, {"k": "barmodel", "mode": "share", "total": 20, "groups": 5, "each": "?", "answer": 4}], {"k": "barmodel", "mode": "share", "total": 20, "groups": 5, "each": "?", "answer": 4}),
+        ([{"k": "fractionofset", "total": 84, "num": 1, "den": 4}, {"k": "barmodel", "mode": "share", "total": 84, "groups": 4, "each": "?", "answer": 21}], {"k": "barmodel", "mode": "share", "total": 84, "groups": 4, "each": "?", "answer": 21}),
+    ],
+    "wedo": [
+        ([{"k": "fractionofset", "total": 12, "num": 2, "den": 3}, {"k": "barmodel", "mode": "share", "total": 12, "groups": 3, "each": "?", "answer": 4}], {"k": "barmodel", "mode": "share", "total": 12, "groups": 3, "each": "?", "answer": 4}),
+        ([{"k": "fractionofset", "total": 28, "num": 3, "den": 4}, {"k": "barmodel", "mode": "share", "total": 28, "groups": 4, "each": "?", "answer": 7}], {"k": "barmodel", "mode": "share", "total": 28, "groups": 4, "each": "?", "answer": 7}),
+        ([{"k": "fractionofset", "total": 20, "num": 4, "den": 8}, {"k": "barmodel", "mode": "share", "total": 20, "groups": 2, "each": "?", "answer": 10}], {"k": "fractionbar", "den": 8, "shaded": 4}),
+        ({"k": "barmodel", "mode": "share", "total": 10, "groups": 5, "each": "?", "answer": 2}, {"k": "barmodel", "mode": "share", "total": 10, "groups": 5, "each": "?", "answer": 2}),
+    ],
+    "youdo": [
+        ([{"k": "fractionofset", "total": 18, "num": 1, "den": 3}, {"k": "barmodel", "mode": "share", "total": 18, "groups": 3, "each": "?", "answer": 6}], {"k": "barmodel", "mode": "share", "total": 18, "groups": 3, "each": "?", "answer": 6}),
+        ([{"k": "fractionofset", "total": 24, "num": 3, "den": 4}, {"k": "barmodel", "mode": "share", "total": 24, "groups": 4, "each": "?", "answer": 6}], {"k": "barmodel", "mode": "share", "total": 24, "groups": 4, "each": "?", "answer": 6}),
+        ([{"k": "fractionofset", "total": 35, "num": 1, "den": 5}, {"k": "barmodel", "mode": "share", "total": 35, "groups": 5, "each": "?", "answer": 7}], {"k": "barmodel", "mode": "share", "total": 35, "groups": 5, "each": "?", "answer": 7}),
+        ({"k": "barmodel", "mode": "share", "total": 32, "groups": 8, "each": "?", "answer": 4}, {"k": "barmodel", "mode": "share", "total": 32, "groups": 8, "each": "?", "answer": 4}),
+        ([{"k": "fractionofset", "total": 21, "num": 2, "den": 7}, {"k": "barmodel", "mode": "share", "total": 21, "groups": 7, "each": "?", "answer": 3}], {"k": "barmodel", "mode": "share", "total": 21, "groups": 7, "each": "?", "answer": 3}),
+        ([{"k": "fractionofset", "total": 42, "num": 5, "den": 6}, {"k": "barmodel", "mode": "share", "total": 42, "groups": 6, "each": "?", "answer": 7}], {"k": "barmodel", "mode": "share", "total": 42, "groups": 6, "each": "?", "answer": 7}),
+        ({"k": "coins", "bills": [10, 10, 10, 10, 10, 10], "total": True}, {"k": "barmodel", "mode": "share", "total": 60, "groups": 3, "each": "?", "answer": 20}),
+        ([{"k": "fractionofset", "total": 20, "num": 3, "den": 4}, {"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": "?", "answer": 5}], {"k": "barmodel", "mode": "partwhole", "whole": 20, "parts": [5, 5, 5, 5], "answer": 15}),
+    ],
+    "exit": [
+        ([{"k": "fractionofset", "total": 15, "num": 1, "den": 5}, {"k": "barmodel", "mode": "share", "total": 15, "groups": 5, "each": "?", "answer": 3}], {"k": "barmodel", "mode": "share", "total": 15, "groups": 5, "each": "?", "answer": 3}),
+        ([{"k": "fractionofset", "total": 15, "num": 3, "den": 5}, {"k": "barmodel", "mode": "share", "total": 15, "groups": 5, "each": "?", "answer": 3}], {"k": "barmodel", "mode": "share", "total": 15, "groups": 5, "each": "?", "answer": 3}),
+    ],
+})
+# ---- end best tools ----
