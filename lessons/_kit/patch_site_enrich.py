@@ -15,7 +15,7 @@ Which lessons: every def with L['enrichment'] (True, or the reason as text), e.g
 not in the K-5 CCSS). To move another lesson later: put L['enrichment'] = "why" in its def, add a review lesson for its
 grade to REVIEW below if its slots should be filled, run this script, re-render the lesson (render_site.py) and
 publish. What the script does (same conventions as patch_site_decimals.py):
-  PACING      the step leaves every track (standard, priority, intervention) of its grade; each freed slot gets the
+  PACING      the step leaves every track (standard, priority, essential) of its grade; each freed slot gets the
               next lesson in REVIEW[grade] (a grade-level CCSS review lesson, marked rv; tag x = MARK). Support pills
               with the title go too. Same edits to handoff/scripts/pacing.json; schedule.json rebuilt.
   CURRICULUM  the step leaves the Units tab (core units and support lists).
@@ -28,7 +28,7 @@ import base64, copy, gzip, json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-TRACKS = ('standard', 'priority', 'intervention')
+TRACKS = ('standard', 'priority', 'essential')   # Essential pacing; the old key 'intervention' is still read
 MARK = 'enr27'
 BASE_REV = '48b50235'           # drafts-w09 before the off-grade move (27 Nov)
 # restored and adapted lessons whose title named above-grade content: (grade, old site title) -> new title. Applied to
@@ -262,7 +262,7 @@ def patch_pacing(P, EN):
             used = {norm(s.get('n')) for w in W for s in w['t'].get(tr, {}).get('st', []) if s.get('x') == MARK}
             q = [s for s in full if norm(s['n']) not in used]
             for w in W:
-                T = w['t'].get(tr)
+                T = (w['t'].get(tr) or w['t'].get({'essential': 'intervention'}.get(tr, tr)))
                 if not T: continue
                 wn = int(w['wk'][1:])
                 here = {norm(s.get('n')) for s in T.get('st', [])}
@@ -337,7 +337,7 @@ def retitle(P=None, C=None, table=None):
     for g in (P or {}).get('grades', {}):
         for w in P['grades'][g]['weeks']:
             for tr in TRACKS:
-                T = w['t'].get(tr) or {}
+                T = (w['t'].get(tr) or w['t'].get({'essential': 'intervention'}.get(tr, tr))) or {}
                 for s in T.get('st', []):
                     n = us_metric(R.get((s.get('g') or g, norm(s.get('n')))) or s.get('n'))
                     if n and s['n'] != n: log.append(f'{g} {w["wk"]} {tr}: "{s["n"]}" -> "{n}"'); s['n'] = n

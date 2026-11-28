@@ -27,3 +27,4 @@ h1{display:flex;align-items:center;gap:12px;font-size:32px;margin:14px 0 6px}
 .pw-step.optional .pw-sh>span:last-child{color:var(--ink2)}
 .pw-ls{display:flex;gap:8px;flex-wrap:wrap}
 .pw-nb{font-size:14px;color:var(--ink2)}
+.pw-unit{font-size:13px;color:var(--ink2);margin-left:auto}

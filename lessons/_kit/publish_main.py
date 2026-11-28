@@ -310,6 +310,8 @@ def publish(ok):
     rsync(os.path.join(DRAFT, 'lessons', 'player'), os.path.join(MAIN, 'lessons', 'player'), delete=False)
     if os.path.isdir(os.path.join(DRAFT, 'lessons', 'intervention')):   # the Intervention pathway pages (strand ladders, pathways.json)
         rsync(os.path.join(DRAFT, 'lessons', 'intervention'), os.path.join(MAIN, 'lessons', 'intervention'), delete=True)
+    if os.path.isdir(os.path.join(DRAFT, 'lessons', 'pd')):             # the PD guides (HANDOFF_STREAMS 1.2)
+        rsync(os.path.join(DRAFT, 'lessons', 'pd'), os.path.join(MAIN, 'lessons', 'pd'), delete=True)
     for page in ('feedback.html',):   # teacher pages that live next to the lessons
         if os.path.isfile(os.path.join(DRAFT, 'lessons', page)): shutil.copy2(os.path.join(DRAFT, 'lessons', page), os.path.join(MAIN, 'lessons', page))
     # lessons/_kit: refresh the files main already tracks, add the published lessons' def files (no scratch)

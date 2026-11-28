@@ -48,7 +48,7 @@
   <div id="fbOn"><div class="fbon"><span>Feedback on: <b id="fbOnLabel"></b></span></div><div id="fbOnText"></div><div id="fbOnTool"></div></div>
   <div class="fbtags" id="fbTags" role="group" aria-label="What kind?"></div>
   <label>Your note<textarea id="fbText" placeholder="What should change? Be as specific as you can."></textarea></label>
-  <label id="fbNameRow">Your name<input id="fbName" placeholder="So we can ask you about it"></label>
+  <label id="fbNameRow">Teacher name (optional)<input id="fbName" placeholder="So we can ask you about it"></label>
   <div class="fbwait" id="fbWait"></div>
   <div class="row"><button id="fbCancel">Cancel</button><button class="go" id="fbSend">Send</button></div><div class="msg" id="fbMsg"></div>
 </div></div>
@@ -1667,10 +1667,14 @@
     const device = touch && big >= 1800 ? 'board' : touch && big < 1100 ? 'tablet/phone' : touch ? 'touch laptop' : big >= 1800 ? 'desktop' : 'laptop';
     return { ua: `${name} ${b[2] || ''} · ${os} · ${device} · screen ${sw}x${sh} · window ${innerWidth}x${innerHeight}`.replace(/\s+/g, ' '), device };
   }
+// the tracker refuses any field named student, name, id or score (HANDOFF_STREAMS 4.5): the typed name travels as
+  // 'teacher', and tool values as JSON text
+  const wire = it => { const o = Object.assign({}, it); if (o.name && !o.teacher) o.teacher = o.name; delete o.name;
+    ['toolCfg', 'toolState'].forEach(k => { if (o[k] != null && typeof o[k] !== 'string') o[k] = JSON.stringify(o[k]); }); return o; };
   async function sendOne(item) {
     const a = trkAuth(); const h = { 'content-type': 'application/json' };
     if (a.token) h.authorization = 'Bearer ' + a.token;
-    const r = await fetch(TRACKER + '/api/feedback', { method: 'POST', headers: h, body: JSON.stringify(item) });
+    const r = await fetch(TRACKER + '/api/feedback', { method: 'POST', headers: h, body: JSON.stringify(wire(item)) });
     if (!r.ok) { const e = new Error('tracker ' + r.status); e.status = r.status; throw e; }
   }
   // send what is waiting, oldest first; stop at the first "not set up / not reachable" (404, 5xx, offline), so the tracker

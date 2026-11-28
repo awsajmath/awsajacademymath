@@ -234,7 +234,7 @@ ${r.reply ? `<div class="ptext">Reply: ${esc(r.reply)}</div>` : ''}
     b.disabled = true;
     try {
       const r = await fetch(TRACKER + '/api/feedback/status', { method: 'POST', headers: { 'content-type': 'application/json', authorization: 'Bearer ' + A.token },
-        body: JSON.stringify({ id: +b.dataset.id, status: b.dataset.st }) });
+        body: JSON.stringify({ row: +b.dataset.id, status: b.dataset.st }) });   // 'row', not 'id': the tracker refuses id fields
       if (!r.ok) throw new Error('tracker ' + r.status);
       const row = rows.find(x => String(x.id) === b.dataset.id); if (row) row.status = b.dataset.st; render();
     } catch (err) { b.disabled = false; banner('err', 'Could not change it (' + esc(err.message) + ').'); }
