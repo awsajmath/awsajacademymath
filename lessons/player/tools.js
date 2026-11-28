@@ -1204,5 +1204,7 @@
     if (me) ['tk/multchart.js', 'tk/array.js', 'tk/equalgroups.js', 'tk/shapes2d.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
     // wave 2: the early-years, money and time tools (tk/w2.js: shared helpers and styles for these tools)
     if (me) ['tk/w2.js', 'tk/counters.js', 'tk/numbertrack.js', 'tk/grid.js', 'tk/coins.js', 'tk/clock.js', 'tk/cube.js', 'tk/objects.js', 'tk/dotcards.js', 'tk/hundred.js', 'tk/compare.js', 'tk/fingers.js', 'tk/calendar.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
+    // planned tools, batch A (tk/pa.js: shared helpers, styles and the TOOLS keys for these four tools)
+    if (me) ['tk/pa.js', 'tk/pa_doublenumberline.js', 'tk/pa_zoomline.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
   }
 })();

@@ -1,0 +1,83 @@
+/* Tool kit, planned tools batch A (barbuilder, doublenumberline, areamodel, zoomline): loaded by tk/pa.js.
+   Every UI colour is a kit token (light, and dark under html[data-tk-theme="dark"]); part colours are set inline. */
+.wy {
+  --pa-link: #1f5fbf; --pa-pv: #ffffff; --pa-rule: #e3edfa; --pa-tens: #cfe3fa; --pa-ones: #fde7c2; --pa-hund: #b9d7f7; --pa-rest: #f1f3f6;
+  --pa-fa: rgba(59, 125, 216, .32); --pa-fb: rgba(245, 197, 24, .45); --pa-fo: #2e8b57; --pa-funnel: rgba(47, 111, 189, .10);
+  --pa-bar: #d7e8fb; --pa-bar2: #fde2c4; --pa-tray: #eef1f6; --pa-near: #2e8b57; --pa-half: #b45f0e;
+}
+html[data-tk-theme="dark"] .wy {
+  --pa-link: #7fb0f0; --pa-pv: #10161e; --pa-rule: #1f3550; --pa-tens: #1f3550; --pa-ones: #3a2e1a; --pa-hund: #24456b; --pa-rest: #1c232d;
+  --pa-fa: rgba(127, 176, 240, .35); --pa-fb: rgba(245, 197, 24, .30); --pa-fo: #4cc38a; --pa-funnel: rgba(127, 176, 240, .12);
+  --pa-bar: #22344a; --pa-bar2: #3d2f1d; --pa-tray: #1a222d; --pa-near: #4cc38a; --pa-half: #f29a45;
+}
+.wyt .pa-hit { fill: transparent; cursor: pointer; }
+.wyt .pa-hit.hi { fill: var(--accent); fill-opacity: .14; }
+.wyt .pa-unit { fill: var(--ink); font-weight: 700; }
+.wyt .pa-tl { fill: var(--ink); }
+.wyt .pa-pt { fill: var(--ink); }
+.wyt .pa-link { stroke: var(--pa-link); stroke-width: 4; stroke-dasharray: 10 8; pointer-events: none; }
+.wyt .pa-link.hi { stroke-width: 7; }
+.wyt .pa-dot { fill: var(--pa-link); pointer-events: none; }
+.wyt .pa-pv { fill: var(--pa-pv); stroke: var(--pa-link); stroke-width: 3; cursor: pointer; }
+.wyt .pa-pv.ans { stroke: var(--good); }
+.wyt .pa-pv.hi { stroke-width: 6; }
+.wyt .pa-rule { fill: var(--pa-rule); stroke: var(--accent); stroke-width: 2; }
+.wyt .pa-rt { fill: var(--ink); }
+.wyt .pa-jl { fill: var(--win); stroke: var(--line); stroke-width: 2; pointer-events: none; }
+.wyt .pa-jt { fill: var(--jump); }
+.wyt .pa-ghost { stroke: var(--jump); stroke-width: 5; stroke-dasharray: 8 8; fill: none; pointer-events: none; }
+.wy-note .pa-eqs { font: 700 calc(24px * var(--z)) var(--num); color: var(--ink); display: inline-flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; }
+.wy-note .pa-sep { color: var(--muted); padding: 0 6px; }
+.wy-note .pa-story { display: block; font: 600 calc(22px * var(--z)) var(--ui); color: var(--ink); line-height: 1.45; padding: 2px 0 4px; }
+.wy-note .pa-story button { font: 700 calc(22px * var(--z)) var(--num); color: var(--accent); background: var(--accent-soft); border: 0; border-radius: 10px; padding: 0 8px; min-height: 56px; min-width: 56px; cursor: pointer; margin: 2px 1px; }
+.wy-note .pa-story button.nm { color: var(--ink); background: var(--pa-bar2); }
+.wy-note .pa-chk { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; font: 700 calc(20px * var(--z)) var(--ui); color: var(--ink); padding: 2px 0; }
+.wy-note .pa-chk .y { color: var(--good); }
+.wy-note .pa-chk .ask { color: var(--q); }
+.wy-pop .pa-fk { grid-template-columns: repeat(4, 1fr); }
+.wy-pop .pa-fk .fr { font-size: 1.05em; }
+/* area model */
+.wyt .pa-reg { stroke: var(--grid-edge); stroke-width: 3; cursor: pointer; }
+.wyt .pa-reg.r0 { fill: var(--pa-hund); } .wyt .pa-reg.r1 { fill: var(--pa-tens); } .wyt .pa-reg.r2 { fill: var(--pa-ones); } .wyt .pa-reg.r3 { fill: var(--pa-rest); }
+.wyt .pa-reg.blank { stroke-dasharray: 10 7; }
+.wyt .pa-reg.hi { stroke: var(--accent); stroke-width: 6; }
+.wyt .pa-unitsq { fill: none; stroke: var(--grid-line); stroke-width: 1.5; pointer-events: none; }
+.wyt .pa-split { stroke: var(--mark); stroke-width: 5; pointer-events: none; }
+.wyt .pa-grip { fill: var(--mark); stroke: var(--win); stroke-width: 3; cursor: grab; }
+.wyt .pa-griphit { fill: transparent; cursor: grab; }
+.wyt .pa-side { fill: var(--ink); font-weight: 700; }
+.wyt .pa-fa { fill: var(--pa-fa); pointer-events: none; }
+.wyt .pa-fb { fill: var(--pa-fb); pointer-events: none; }
+.wyt .pa-fo { fill: url(#paHatch); stroke: var(--pa-fo); stroke-width: 4; }
+.wyt .pa-hatch { stroke: var(--pa-fo); stroke-width: 4; }
+.wyt .pa-rem { fill: var(--pa-rest); stroke: var(--q); stroke-width: 3; stroke-dasharray: 10 7; cursor: pointer; }
+.wyt .pa-ns { fill: var(--muted); font-style: italic; }
+/* zoom line */
+.wyt .pa-funnel { fill: var(--pa-funnel); stroke: var(--accent); stroke-width: 2.5; stroke-dasharray: 8 6; pointer-events: none; }
+.wyt .pa-iv { fill: transparent; cursor: zoom-in; }
+.wyt .pa-iv.hi, .wyt .pa-iv:hover { fill: var(--accent); fill-opacity: .10; }
+.wyt .pa-ivz { fill: var(--accent); fill-opacity: .18; pointer-events: none; }
+.wyt .pa-near { fill: var(--pa-near); }
+.wyt .pa-nbox { fill: var(--win); stroke: var(--pa-near); stroke-width: 4; }
+.wyt .pa-half { stroke: var(--pa-half); stroke-width: 4; stroke-dasharray: 7 6; }
+.wyt .pa-halft { fill: var(--pa-half); font-weight: 700; }
+.wyt .pa-pin { fill: var(--mark); stroke: var(--win); stroke-width: 3; cursor: grab; }
+.wyt .pa-pint { fill: var(--mark); font-weight: 700; }
+.wyt .pa-out { fill: var(--win2); stroke: var(--line); stroke-width: 2; cursor: pointer; }
+.wyt .pa-outt { fill: var(--ink); font-weight: 700; pointer-events: none; }
+/* bar builder */
+.wyt .pa-seg { fill: var(--pa-bar); stroke: var(--w1-edge, var(--ink)); stroke-width: 3; cursor: pointer; }
+.wyt .pa-seg.alt { fill: var(--pa-bar2); }
+.wyt .pa-seg.gap { fill: var(--win); stroke: var(--good); stroke-dasharray: 10 6; }
+.wyt .pa-seg.q { fill: var(--q-soft); stroke: var(--q); stroke-dasharray: 10 6; }
+.wyt .pa-seg.hi, .wyt .pa-seg.lit { stroke: var(--accent); stroke-width: 6; }
+.wyt .pa-brace { fill: none; stroke: var(--muted); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
+.wyt .pa-brace.hi { stroke: var(--accent); stroke-width: 6; }
+.wyt .pa-trayb { fill: var(--pa-tray); stroke: var(--line); stroke-width: 2; }
+.wyt .pa-ti { fill: var(--win); stroke: var(--accent); stroke-width: 3; stroke-dasharray: 9 6; cursor: grab; }
+.wyt .pa-tt { fill: var(--accent); font-weight: 700; pointer-events: none; }
+.wyt .pa-end { fill: var(--accent); fill-opacity: 0; cursor: ew-resize; }
+.wyt .pa-end:hover, .wyt .pa-end.on { fill-opacity: .25; }
+.wyt .pa-modelbox { fill: var(--win2); stroke: var(--line); stroke-width: 2; }
+.wyt .pa-next { fill: var(--accent); cursor: pointer; } .wyt .pa-nextt { fill: var(--accent-ink); font-weight: 700; pointer-events: none; }
+.wyt .pa-empty { fill: var(--muted); font-style: italic; }
