@@ -494,11 +494,18 @@ def _np_pics(e):
     if e.get('card') == 'picture': names += [str(x) for x in e.get('choices') or []]
     for x, y in e.get('pairs') or []: names += [str(x), str(y)]
     for items in (e.get('groups') or {}).values(): names += [str(x) for x in items]
+    pics = {}
+    if e.get('card') in ('word', 'picture'):           # G2: clocks, fraction bars, coins, tick / cross (nopencil_pics.py)
+        import nopencil_pics as _npp
+        for w in [str(x) for x in e.get('choices') or []]:
+            svg = _npp.pic(w)
+            if svg: pics[w] = svg
+        names = [w for w in names if w not in pics]
     try:
         from defs._pk_a import pkpic
     except Exception:
+        if pics: e['pics'] = pics
         return e
-    pics = {}
     for w in names:
         for k in (w.split()[-1], w.split()[-1].rstrip('s'), w.replace(' ', '')):
             try:
