@@ -264,6 +264,35 @@ T('functionmachine', 'Function machine', T2, 'Input → rules → output; any "?
   'input, rules (["× 6"] or ["+ 2", "× 3"]), output, answer / answers', {'input': 7, 'rules': ['× 6'], 'output': '?', 'answer': 42})
 
 
+# --- built from the planned list (planned-1, 28 Nov: lessons/player/tk/base10.js, fractionstrips.js, countmat.js on the kit)
+TK1 = 'tk/'
+T('base10', 'Base-ten blocks mat (regroup)', TK1 + 'base10.js',
+  'Flats, rods and cubes (and thousands cubes) on a place value mat: the top row a, the row below b; exchange 10 for 1 '
+  '(ring 10, drag up a column, or Exchange), break 1 into 10 (tap or drag down); the written column method fills in '
+  'beside the mat step by step (Next step, ones first). Decimal mode: a flat (or the thousands cube) is 1 whole.',
+  'tens and ones, regrouping in + and -, partitioning, comparing, decimals as blocks', 'K.NBT.A.1, 1.NBT.B.2-C.4, 2.NBT.A.1, 2.NBT.B.5-9, 3.NBT.A.2, 4.NBT.B.4, 4.NF.C.6, 5.NBT.B.7', 'K-5',
+  'a, b (whole numbers to 4 digits or decimals; any "?"), op ("show" | "+" | "-"; show with b = compare), cols (the least places: '
+  '["T","O"], ["H","T","O"], ["Th","H","T","O"], ["O","t","h"], ["T","O","t","h"]; a place a number or the sum needs is added), '
+  'whole ("cube" | "flat": flat = 1; 3 decimal places or cube with decimals: the thousands cube = 1), answer, steps, column, start ("empty"), words',
+  {'a': 46, 'b': 27, 'op': '+'})
+T('fractionstrips', 'Fraction wall / strips', TK1 + 'fractionstrips.js',
+  'A fraction wall: 1 whole over strips cut into equal parts (1 to 100); tap to shade or cut every part in 2, drag the '
+  'ruler line (snaps to part ends; the rows that line up are ringed and written as equal fractions), drag parts into a '
+  'tray to add (past 1 a new whole starts). Stacked fractions only.',
+  'unit fractions, equivalent fractions, compare, add like fractions, fractions greater than 1', '1.G.A.3, 2.G.A.3, 3.NF.A.1, 3.NF.A.3, 4.NF.A.1-2, 4.NF.B.3, 5.NF.A.1', '1-5',
+  'dens [1, 2, 4, 8], shade {"4": 3}, line ("3/4", improper "7/4" or mixed "2 3/4": the wall grows to that many wholes; a line no row '
+  'ends at adds its own row), pieces (["3/8"] = 3 pieces of 1/8), labels ("fraction" | "word" | "none"), wholes, compare ["5/8", "5/7"], answer',
+  {'dens': [1, 2, 3, 4, 6, 8], 'shade': {'4': 3, '8': 6}, 'line': '3/4'})
+T('countmat', 'Counting mat (one-to-one + how many)', TK1 + 'countmat.js',
+  'Pictures in a line, rows, a ring or scattered; each tap counts one (it lights up, its number shows and is spoken, '
+  'and it cannot be counted twice); the last number grows into a big "How many?" with ten-frame dots. Mix, count again, '
+  'hide, count out onto a plate (target), a Counted side (done_side).',
+  'one-to-one counting, cardinality, conservation, counting out a number', 'K.CC.B.4a-c, K.CC.B.5', 'PK-K',
+  'n, kind (any picture word: counter, cube, apple, duck, frog, strawberry ...; unknown = counter), layout ("line"|"array"|"ring"|"scatter"), '
+  'target (count out), done_side, speak, track, start_from, answer',
+  {'n': 7, 'kind': 'apple', 'layout': 'scatter'})
+
+
 # ======================================================================= PLANNED (not built yet; ranked by build priority)
 # est = estimated problems where it would be a top-3 best tool (title-keyword count of the 935 lessons × the share of their
 # problems it fits; a rough guide until best_tools_report.py gives real counts).
@@ -281,27 +310,6 @@ P('areamodel', 'Area model (grid method)', 1, 1100, '3-5', '3.OA.B.5, 3.MD.C.7c-
   {'a': 23, 'b': 14, 'split': 'place'},
   'Concrete array of unit squares → area sketch with partial products → the column method: the same four numbers in all three.',
   near='array (split), grid, areatiles, column')
-P('fractionstrips', 'Fraction wall / strips', 2, 1100, '1-5', '1.G.A.3, 2.G.A.3, 3.NF.A.1, 3.NF.A.3, 4.NF.A.1-2, 4.NF.B.3, 5.NF.A.1',
-  'A fraction wall: 1 whole over halves, thirds ... twelfths, to compare and find equal fractions.',
-  'A stack of strips, each one whole long, cut into 1, 2, 3, 4, 5, 6, 8, 10, 12 equal parts (choose which rows). '
-  'Students tap parts to shade, drag a vertical ruler line across the wall to find equal fractions (1/2 = 2/4 = 3/6 = '
-  '4/8), and drag single pieces off the wall to build sums (3/8 + 2/8) or compare (is 2/3 bigger than 3/5?). The whole '
-  'row is ringed "1 whole". Pre-loaded rows, shading and a compare line make the problem show at once.',
-  'dens [1, 2, 4, 8], shade {"4": 3} (parts shaded per row), line (an "at" fraction for the ruler line), pieces, labels',
-  {'dens': [1, 2, 3, 4, 6, 8], 'shade': {'4': 3, '8': 6}, 'line': '3/4'},
-  'Paper strips folded in class → the same strips on screen → equal fractions written as numbers.',
-  near='fractionbar, fractionlines')
-P('base10', 'Base-ten blocks mat (regroup)', 3, 1200, 'K-4', 'K.NBT.A.1, 1.NBT.B.2-C.4, 2.NBT.A.1, 2.NBT.B.5-9, 3.NBT.A.2, 4.NBT.B.4',
-  'Flats, rods and cubes on a place value mat; regroup 10 cubes into a rod (or break a rod) as you add or subtract.',
-  'A hundreds / tens / ones mat with the problem\'s numbers built in base-ten blocks (e.g. 46 + 27 as two rows). '
-  'Students drag blocks together; when a column has 10 or more, an "Exchange" button (or dragging 10 cubes onto a rod) '
-  'animates them snapping into one rod and moving it to the tens column; for subtraction, tapping a rod breaks it into 10 '
-  'cubes. The written column method runs beside it step by step, so each exchange matches the small 1 written in the '
-  'column. Decimal mode: a flat is 1 whole (rods tenths, cubes hundredths).',
-  'a, b, op ("+"|"-"|"show"), cols (["H","T","O"]), whole ("cube"|"flat": decimal mode), steps (true: step by step), answer',
-  {'a': 46, 'b': 27, 'op': '+'},
-  'Real blocks on a mat → the same blocks on screen with each exchange animated → the column method, digit by digit.',
-  near='rod, cube, flat, bundles, pvchart, column')
 P('barbuilder', 'Bar model builder (students draw it)', 4, 800, '1-5', '1.OA.A.1-2, 2.OA.A.1, 3.OA.D.8, 4.OA.A.3, 5.NF.B.6',
   'Read a word problem, then build its bar model: drag bars, split them, label parts and the "?".',
   'Starts blank or with the story sentence on top. Students drag out bars, stretch them to size (snap to a scale or free), '
@@ -490,16 +498,6 @@ P('paperfold', 'Paper folding (strips and squares)', 25, 700, '1-5', '1.G.A.3, 2
 
 # ---- early years (PK/K) — added 27 Nov at Tim's request: "make sure for PK and KG we have effective visual math tools
 #      for every lesson ... or at least conceptions of them"
-P('countmat', 'Counting mat (one-to-one + how many)', 27, 400, 'PK-K', 'K.CC.B.4a-c, K.CC.B.5',
-  'Tap each object once to count it: it lights up, a number word is spoken and shown, and it cannot be counted twice.',
-  'A mat with objects (counters, animals, fruit) in a line, a ring, an array or scattered. Each tap marks the object, '
-  'shows the next number above it and says it aloud; the last number grows into a big "How many? 7". Scattered mode '
-  'lets students drag counted objects to a "done" side so none are missed. Shows that the last number said tells how '
-  'many (cardinality) and that the arrangement does not change the count.',
-  'n, kind (picture-counter kind), layout ("line"|"ring"|"array"|"scatter"), speak (true/false), done_side (true/false)',
-  {'n': 7, 'kind': 'apple', 'layout': 'scatter'},
-  'Touching real objects and counting aloud -> tapping pictures that light up -> the numeral and "how many".',
-  near='objects, counters, numbertrack')
 P('flashdots', 'Subitising flash (quick looks)', 28, 250, 'PK-1', 'K.CC.B.5, K.OA.A.3, K.OA.A.5',
   'Flash a dot pattern, a ten frame, fingers or a domino for 1-3 seconds, then hide it: "How many did you see? How did you see it?"',
   'Teacher picks the pattern and the flash time. After the flash the pattern can be shown again with the parts ringed '
@@ -681,9 +679,9 @@ P('estimateline', 'Estimate on a number line (place it, then check)', 34, 150, '
 # see-through layer on the problem, for measuring tools. The teacher can move a tool anywhere; this is the first time
 # only. Pieces tools (counters, ten frame, rods, cubes ...) drop pieces on the slide and keep doing so.
 PLACE = {
-    'band': ['numberline', 'barmodel', 'bar', 'fractionbar', 'fractionlines', 'numbertrack', 'rekenrek', 'numcards',
+    'band': ['fractionstrips', 'numberline', 'barmodel', 'bar', 'fractionbar', 'fractionlines', 'numbertrack', 'rekenrek', 'numcards',
              'lineplot', 'mixedfrac'],
-    'split': ['bundles', 'pvchart', 'areatiles', 'array', 'hundred', 'multchart', 'decimalgrid', 'column', 'grid',
+    'split': ['base10', 'bundles', 'pvchart', 'areatiles', 'array', 'hundred', 'multchart', 'decimalgrid', 'column', 'grid',
               'coordgrid', 'gridmap', 'patternblocks', 'tangram', 'volume', 'shapes3d', 'equalgroups', 'partmat', 'sharemat'],
     'overlay': ['ruler', 'protractor', 'angle'],
 }
@@ -824,7 +822,7 @@ def audit_support(L):
 
 # ======================================================================= player sync check and the markdown copy
 def player_keys():
-    """Every tool key the player registers: the TOOLS object in player.js and each LESSON_TOOLS_EXTRA block."""
+    """Every tool key the player registers: the TOOLS object in player.js and each LESSON_TOOLS_EXTRA block (tk/*.js too)."""
     keys = {}
     tk = sorted('tk/' + f for f in os.listdir(os.path.join(PLAYER, 'tk')) if f.endswith('.js'))
     for f in ('player.js', 'tools.js', 'tools2.js', 'tools3d.js', 'toolscol.js', *tk):

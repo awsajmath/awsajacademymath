@@ -107,6 +107,12 @@ def I(skill, part, prompt, work='', svg=None, a=None, stars=1, **kw):
     return it
 
 
+def Q(ccss, prompt, work='', svg=None, **kw):
+    """a unit-test bank item (tests/banks/*.py, Tim 28 Nov): its lesson is the BANK key it sits under; ccss = one of
+    that lesson's own codes (on or below the grade)."""
+    return I('', 'new', prompt, work, svg, ccss=ccss, **kw)
+
+
 # ------------------------------------------------------------------ number words (US: no "and")
 ONES = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve",
         "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen"]

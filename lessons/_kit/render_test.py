@@ -1115,7 +1115,9 @@ def main(argv):
         print(f"{'FAIL' if any(f['level'] == 'FAIL' for f in F) else 'PASS'}  ladder {_LD.LADDER['id']}  ({len(_LD.rungs(units))} rungs)")
         print_findings(F); allF += F
         ladder_ok = not any(f['level'] == 'FAIL' for f in F)
-    if not args: print('alignment report:', write_alignment(units))
+    if not args:                                  # the unit tests' tables + these pilot sections (render_unit_test.py)
+        import render_unit_test as RU
+        print('alignment report:', RU.write_report())
     if check_only:
         return 1 if any(f['level'] == 'FAIL' for f in allF) else 0
     from weasyprint.text.fonts import FontConfiguration

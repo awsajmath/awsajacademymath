@@ -297,3 +297,6 @@ html[data-tk-theme="dark"] .wy-coach button { border-color: rgba(0, 0, 0, .35); 
 .wyt.narrow .wy-seg button { padding: 0 10px; }
 .wyt.narrow .wy-top { padding: 6px 8px 4px 10px; }
 .wyt.narrow .wy-main { padding: 4px 8px 8px; }
+
+/* the feedback dialog (sitefb.js #fbm) is above everything: a first-time tip must never cover its buttons */
+body:has(#fbm.open) .wy-coach { display: none !important; }
