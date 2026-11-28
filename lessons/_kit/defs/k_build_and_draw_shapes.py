@@ -378,7 +378,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='point', prompt='Point to the shape you can build.', correct_when='Points to square (4 sticks, 4 balls)', tool={'k': 'shapes2d', 'shape': 'square', 'show': ['sides', 'vertices']}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4 sticks · rectangle', tool={'k': 'shapes2d', 'shape': 'rectangle', 'show': ['sides', 'vertices']}),
-        dict(mode='build', prompt='Use counters to show a square.', correct_when='Builds it: any square, for example 2 dots by 2 dots', tool={'k': 'dots'}),
+        dict(mode='build', prompt='Use the geoboard bands to make a square.', correct_when='Builds it: any square', tool={'k': 'geoboard'}),
         dict(mode='hold_up', card='fingers', prompt='Show how many sides with your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6 sticks (a hexagon)', tool={'k': 'shapes2d', 'shape': 'hexagon', 'show': ['sides', 'vertices']}),
     ],
     "youdo": [
@@ -387,12 +387,12 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the shape you can build.', correct_when='Points to triangle', tool={'k': 'shapes2d', 'shape': 'triangle', 'show': ['sides', 'vertices']}),
         dict(mode='say', prompt='Count out loud.', frame='a rectangle · ___ sides', correct_when='Says it (or points while the adult says it): a rectangle · 4 sides', tool={'k': 'dots'}),
         dict(mode='hold_up', card='fingers', prompt='Show how many sides with your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5 sticks (a pentagon)', tool={'k': 'shapes2d', 'shape': 'pentagon', 'show': ['sides', 'vertices']}),
-        dict(mode='build', prompt='Use counters to show a triangle.', correct_when='Builds it: any triangle: 3 straight sides, 3 corners', tool={'k': 'dots'}),
+        dict(mode='build', prompt='Use the geoboard bands to make a triangle.', correct_when='Builds it: any triangle', tool={'k': 'geoboard'}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. A square needs 4 sticks.', tool={'k': 'shapes2d', 'shape': 'square', 'show': ['sides', 'vertices']}),
-        dict(mode='build', prompt='Use the geoboard bands to make a shape with 4 sides that is not a square.', correct_when='Builds it: for example a rectangle', tool={'k': 'dots'}),
+        dict(mode='build', prompt='Use the geoboard bands to make a shape with 4 sides that is not a square.', correct_when='Builds it: for example a rectangle', tool={'k': 'geoboard'}),
     ],
     "exit": [
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4 sticks · square', tool={'k': 'shapes2d', 'shape': 'square', 'show': ['sides', 'vertices']}),
-        dict(mode='build', prompt='Use counters to show a rectangle.', correct_when='Builds it: any rectangle: 2 long sides, 2 short sides', tool={'k': 'dots'}),
+        dict(mode='build', prompt='Use the geoboard bands to make a rectangle.', correct_when='Builds it: any rectangle', tool={'k': 'geoboard'}),
     ],
 })
