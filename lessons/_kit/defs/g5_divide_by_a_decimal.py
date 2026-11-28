@@ -390,3 +390,83 @@ _support(L, {
          support=SC(["Build one layer: 4 by 3 = 12 cubes.", "Stack a second layer: 24."], ["Draw the cuboid with layers.", "12 + 12 = 24."], "“Volume counts the cubes that fill it.”",
                     [{"k": "volume", "l": 4, "w": 3, "h": 2, "layers": True}])),
 ])
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# numberline fractionbar column pvchart decimalgrid (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "array", "rows": 9, "cols": 8, "showTotal": True}, {"k": "multchart", "col": 8, "hit": [9, 8]}, {"k": "areamodel", "a": 8, "b": 9, "split": [[8], [5, 4]]}],
+        [{"k": "decimalgrid", "shaded": 40}, {"k": "pvchart", "digits": "0.40", "cols": ["O", "t", "h"]}, {"k": "thousandgrid", "shaded": 400}],
+        [{"k": "column", "op": "x", "a": 46, "b": 23}, {"k": "grid", "cols": 46, "rows": 23}, {"k": "pvchart", "digits": "46", "cols": ["T", "O"]}],
+        [{"k": "volume", "l": 4, "w": 3, "h": 2, "layers": True}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}, {"k": "multchart", "col": 4, "hit": [3, 4]}],
+    ],
+    "prereq": [
+        [{"k": "equalgroups", "groups": 5, "each": 2, "total": 10}, {"k": "array", "rows": 5, "cols": 2, "showTotal": True}, {"k": "sharemat", "total": 10, "groups": 5, "mode": "share"}],
+        [{"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [0.6]}, {"k": "pvchart", "cols": ["T", "O", "t"], "digits": "0.6"}, {"k": "decimalgrid", "grid": 100, "shaded": 60}],
+        [{"k": "numberline", "from": 0, "to": 3, "den": 10, "labels": "ends", "marks": [{"at": "24/10", "show": "?", "answer": "24/10"}]}, {"k": "fractionbar", "den": 10, "shaded": 24, "bars": 3}, {"k": "paperfold", "shape": "strip", "parts": 10}],
+    ],
+    "ido": [
+        [{"k": "numberline", "from": 0, "to": 1, "step": 0.1, "labels": "ends", "jumps": [[0.0, 0.2, ""], [0.2, 0.4, ""], [0.4, 0.6, ""], [0.6, 0.8, ""], [0.8, 1.0, ""]]}, {"k": "fractionbar", "den": 10, "shaded": 10, "bars": 1}, {"k": "paperfold", "shape": "strip", "parts": 10, "shade": 10}],
+        [{"k": "numberline", "from": 0, "to": 2, "step": 0.1, "labels": "ends", "jumps": [[0.0, 0.3, ""], [0.3, 0.6, ""], [0.6, 0.9, ""], [0.9, 1.2, ""]]}, {"k": "fractionbar", "den": 10, "shaded": 12, "bars": 2}, {"k": "paperfold", "shape": "strip", "parts": 10}],
+        [{"k": "numberline", "from": 3, "to": 4, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [3.6]}, {"k": "column", "op": "÷", "a": 36, "b": 4}, {"k": "pvchart", "cols": ["T", "O", "t", "h"], "digits": 3.6}],
+    ],
+    "wedo": [
+        [{"k": "numberline", "from": 0, "to": 1, "step": 0.01, "labels": "ends", "jumps": [[0.0, 0.12, ""], [0.12, 0.24, ""], [0.24, 0.36, ""], [0.36, 0.48, ""]]}, {"k": "pvchart", "digits": "0.48", "cols": ["O", "t", "h"]}, {"k": "decimalgrid", "shaded": 48}],
+        [{"k": "numberline", "from": 0, "to": 2, "step": 0.1, "labels": "ends", "jumps": [[0.0, 0.5, ""], [0.5, 1.0, ""], [1.0, 1.5, ""], [1.5, 2.0, ""]]}, {"k": "fractionbar", "den": 10, "shaded": 20, "bars": 2}, {"k": "paperfold", "shape": "strip", "parts": 10}],
+        [{"k": "numberline", "from": 4, "to": 5, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [4.8]}, {"k": "column", "op": "÷", "a": 48, "b": 6}, {"k": "pvchart", "cols": ["T", "O", "t", "h"], "digits": 4.8}],
+        [{"k": "numberline", "from": 0, "to": 3, "den": 4, "labels": "ends", "marks": [{"at": "12/4", "show": "?", "answer": "12/4"}]}, {"k": "fractionbar", "den": 4, "shaded": 12, "bars": 3}, {"k": "paperfold", "shape": "strip", "parts": 4}],
+    ],
+    "youdo": [
+        [{"k": "numberline", "from": 0, "to": 1, "step": 0.1, "labels": "ends", "jumps": [[0.0, 0.5, ""], [0.5, 1.0, ""]]}, {"k": "fractionbar", "den": 10, "shaded": 10, "bars": 1}, {"k": "paperfold", "shape": "strip", "parts": 10, "shade": 10}],
+        [{"k": "numberline", "from": 0, "to": 1, "step": 0.1, "labels": "ends", "jumps": [[0.0, 0.2, ""], [0.2, 0.4, ""], [0.4, 0.6, ""], [0.6, 0.8, ""]]}, {"k": "fractionbar", "den": 10, "shaded": 8, "bars": 1}, {"k": "paperfold", "shape": "strip", "parts": 10, "shade": 8}],
+        [{"k": "numberline", "from": 0, "to": 1, "step": 0.01, "labels": "ends", "jumps": [[0.0, 0.12, ""], [0.12, 0.24, ""], [0.24, 0.36, ""]]}, {"k": "pvchart", "digits": "0.36", "cols": ["O", "t", "h"]}, {"k": "decimalgrid", "shaded": 36}],
+        [{"k": "numberline", "from": 2, "to": 3, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [2.7]}, {"k": "column", "op": "÷", "a": 27, "b": 9}, {"k": "pvchart", "cols": ["T", "O", "t", "h"], "digits": 2.7}],
+        [{"k": "numberline", "from": 0, "to": 2, "step": 0.1, "labels": "ends", "jumps": [[0, 0.5, ""], [0.5, 1, ""], [1, 1.5, ""]]}, {"k": "column", "op": "÷", "a": 56, "b": 7}, {"k": "pvchart", "digits": "56", "cols": ["T", "O"]}],
+        [{"k": "column", "op": "÷", "a": 60, "b": 2}, {"k": "pvchart", "cols": ["T", "O", "t", "h"], "digits": 6}, {"k": "base10", "a": 6, "op": "show"}],
+        [{"k": "numberline", "from": 0, "to": 3, "step": 0.1, "labels": "ends", "jumps": [[0.0, 0.5, ""], [0.5, 1.0, ""], [1.0, 1.5, ""], [1.5, 2.0, ""], [2.0, 2.5, ""], [2.5, 3.0, ""]]}, {"k": "fractionbar", "den": 10, "shaded": 30, "bars": 3}, {"k": "paperfold", "shape": "strip", "parts": 10}],
+        [{"k": "barbuilder", "story": "Sara has QR 5. She buys a pen for QR 2.20. She spends the rest on stickers. A sticker costs QR 0.35. How many stickers does she buy?", "target": {"mode": "partwhole", "whole": 5, "parts": [2.2, "?"], "unit": "QR", "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": 5, "parts": [2.2, "?"], "unit": "QR"}, {"k": "column", "op": "÷", "a": 280, "b": 35}],
+    ],
+    "exit": [
+        [{"k": "numberline", "from": 2, "to": 3, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [2.4]}, {"k": "column", "op": "÷", "a": 24, "b": 3}, {"k": "pvchart", "cols": ["T", "O", "t", "h"], "digits": 2.4}],
+        [{"k": "numberline", "from": 0, "to": 1, "step": 0.1, "labels": "ends", "jumps": [[0.0, 0.2, ""], [0.2, 0.4, ""], [0.4, 0.6, ""]]}, {"k": "fractionbar", "den": 10, "shaded": 6, "bars": 1}, {"k": "paperfold", "shape": "strip", "parts": 10, "shade": 6}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 72, "rows": 8}, {"k": "array", "rows": 9, "cols": 8, "showTotal": True}),
+        ({"k": "pvchart", "digits": "0.40", "cols": ["O", "t", "h"]}, {"k": "decimalgrid", "shaded": 40}),
+        ({"k": "pvchart", "digits": "46", "cols": ["T", "O"]}, {"k": "areamodel", "a": 46, "b": 23, "split": "place"}),
+        ({"k": "volume", "l": 4, "w": 3, "h": 2, "layers": True}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}),
+    ],
+    "prereq": [
+        ({"k": "sharemat", "total": 10, "groups": 5, "mode": "share"}, {"k": "equalgroups", "groups": 5, "each": 2, "total": 10}),
+        ({"k": "pvchart", "cols": ["T", "O", "t"], "digits": "0.6"}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [0.6]}),
+        ({"k": "fractionstrips", "dens": [1, 10]}, {"k": "fractionbar", "den": 10, "shaded": 24, "bars": 3}),
+    ],
+    "ido": [
+        ({"k": "fractionstrips", "dens": [1, 10], "shade": {"10": 10}}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "labels": "ends", "jumps": [[0.0, 0.2, ""], [0.2, 0.4, ""], [0.4, 0.6, ""], [0.6, 0.8, ""], [0.8, 1.0, ""]]}),
+        ({"k": "fractionstrips", "dens": [1, 10]}, {"k": "numberline", "from": 0, "to": 2, "step": 0.1, "labels": "ends", "jumps": [[0.0, 0.3, ""], [0.3, 0.6, ""], [0.6, 0.9, ""], [0.9, 1.2, ""]]}),
+        ({"k": "pvchart", "cols": ["T", "O", "t", "h"], "digits": 3.6}, {"k": "numberline", "from": 3, "to": 4, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [3.6]}),
+    ],
+    "wedo": [
+        ({"k": "decimalgrid", "shaded": 48}, {"k": "numberline", "from": 0, "to": 1, "step": 0.01, "labels": "ends", "jumps": [[0.0, 0.12, ""], [0.12, 0.24, ""], [0.24, 0.36, ""], [0.36, 0.48, ""]]}),
+        ({"k": "fractionstrips", "dens": [1, 10]}, {"k": "numberline", "from": 0, "to": 2, "step": 0.1, "labels": "ends", "jumps": [[0.0, 0.5, ""], [0.5, 1.0, ""], [1.0, 1.5, ""], [1.5, 2.0, ""]]}),
+        ({"k": "pvchart", "cols": ["T", "O", "t", "h"], "digits": 4.8}, {"k": "numberline", "from": 4, "to": 5, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [4.8]}),
+        ({"k": "coins", "coins": [25, 25, 25, 25, 25, 25, 25, 25, 25, 25, 25, 25], "price": "QR 3"}, {"k": "fractionbar", "den": 4, "shaded": 12, "bars": 3}),
+    ],
+    "youdo": [
+        ({"k": "fractionstrips", "dens": [1, 10], "shade": {"10": 10}}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "labels": "ends", "jumps": [[0.0, 0.5, ""], [0.5, 1.0, ""]]}),
+        ({"k": "fractionstrips", "dens": [1, 10], "shade": {"10": 8}}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "labels": "ends", "jumps": [[0.0, 0.2, ""], [0.2, 0.4, ""], [0.4, 0.6, ""], [0.6, 0.8, ""]]}),
+        ({"k": "decimalgrid", "shaded": 36}, {"k": "numberline", "from": 0, "to": 1, "step": 0.01, "labels": "ends", "jumps": [[0.0, 0.12, ""], [0.12, 0.24, ""], [0.24, 0.36, ""]]}),
+        ({"k": "pvchart", "cols": ["T", "O", "t", "h"], "digits": 2.7}, {"k": "numberline", "from": 2, "to": 3, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [2.7]}),
+        ({"k": "pvchart", "digits": "56", "cols": ["T", "O"]}, {"k": "numberline", "from": 0, "to": 2, "step": 0.1, "labels": "ends", "jumps": [[0, 0.5, ""], [0.5, 1, ""], [1, 1.5, ""]]}),
+        ({"k": "pvchart", "cols": ["T", "O", "t", "h"], "digits": 6}, {"k": "column", "op": "÷", "a": 60, "b": 2}),
+        ({"k": "fractionstrips", "dens": [1, 10]}, {"k": "numberline", "from": 0, "to": 3, "step": 0.1, "labels": "ends", "jumps": [[0.0, 0.5, ""], [0.5, 1.0, ""], [1.0, 1.5, ""], [1.5, 2.0, ""], [2.0, 2.5, ""], [2.5, 3.0, ""]]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 5, "parts": [2.2, "?"], "unit": "QR"}, {"k": "column", "op": "÷", "a": 280, "b": 35}),
+    ],
+    "exit": [
+        ({"k": "pvchart", "cols": ["T", "O", "t", "h"], "digits": 2.4}, {"k": "numberline", "from": 2, "to": 3, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [2.4]}),
+        ({"k": "fractionstrips", "dens": [1, 10], "shade": {"10": 6}}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "labels": "ends", "jumps": [[0.0, 0.2, ""], [0.2, 0.4, ""], [0.4, 0.6, ""]]}),
+    ],
+})

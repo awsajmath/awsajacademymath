@@ -493,3 +493,81 @@ L["warm4_guides"] = [
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 L["guide"]["Warm-up"] = L["guide"]["Warm-up"].replace("Rotate: multiply, prime numbers, decimals, angles.", "Rotate: multiply, prime numbers, decimals (tenths and hundredths), angles.")
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# barmodel array grid equalgroups (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 7, "hit": [8, 7]}, {"k": "array", "rows": 8, "cols": 7}, {"k": "areamodel", "a": 7, "b": 8, "split": [[7], [5, 3]]}],
+        [{"k": "array", "rows": 3, "cols": 7}, {"k": "multchart", "col": 7, "hit": [3, 7]}, {"k": "areamodel", "a": 3, "b": 7, "split": [[3], [5, 2]]}],
+        [{"k": "decimalgrid", "shaded": 30}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.30"}, {"k": "thousandgrid", "shaded": 300}],
+        [{"k": "angle", "deg": 90, "split": 34}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [34, "?"], "answer": 56}, {"k": "protractor", "deg": 90, "split": 34, "protractor": True}],
+    ],
+    "prereq": [
+        [{"k": "barmodel", "mode": "equal", "groups": 6, "each": 55, "total": "?", "answer": 330}, {"k": "array", "rows": 5, "cols": 6, "showTotal": True}, {"k": "grid", "cols": 6, "rows": 5}],
+        [{"k": "barbuilder", "story": "Each box holds 6 eggs. How many eggs in 4 boxes? Which operation? + − × ÷", "target": {"mode": "equal", "groups": 4, "each": 6, "total": "?", "unit": "eggs", "answer": 24, "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 6, "total": "?", "unit": "eggs", "answer": 24}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}],
+        [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 100, "total": "?", "unit": "cm", "answer": 400}, {"k": "numberline", "from": 0, "to": 400, "step": 100, "labels": [0, 100]}, {"k": "barbuilder", "story": "4 m = cm", "target": {"mode": "equal", "groups": 4, "each": 100, "total": "?", "unit": "cm", "answer": 400, "k": "barmodel"}}],
+    ],
+    "ido": [
+        [{"k": "barbuilder", "story": "A box of apples is 25 kg. A box of oranges is 24 kg. A shop orders 300 kg of apples and 600 kg of oranges. How many boxes altogether?", "target": {"mode": "group", "total": 300, "each": 25, "groups": "?", "unit": "kg", "answer": 12, "label": "Step 1: apples", "k": "barmodel"}}, {"k": "barmodel", "mode": "group", "total": 300, "each": 25, "groups": "?", "unit": "kg", "answer": 12, "label": "Step 1: apples"}],
+        [{"k": "barbuilder", "story": "A coach has 55 seats. A minibus has 17 seats. A school books 6 coaches and 8 minibuses. 431 people go. How many spare seats?", "target": {"mode": "equal", "groups": 6, "each": 55, "total": "?", "unit": "seats", "answer": 330, "label": "Step 1: coach seats", "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 6, "each": 55, "total": "?", "unit": "seats", "answer": 330, "label": "Step 1: coach seats"}],
+    ],
+    "wedo": [
+        [{"k": "barbuilder", "story": "A tile is 40 cm². It is 5 cm wide. How many tiles make a strip 4 m long?", "target": {"mode": "group", "total": 400, "each": 8, "groups": "?", "unit": "cm", "answer": 50, "label": "Step 3: tiles in 400 cm", "k": "barmodel"}}, {"k": "barmodel", "mode": "group", "total": 400, "each": 8, "groups": "?", "unit": "cm", "answer": 50, "label": "Step 3: tiles in 400 cm"}, {"k": "array", "rows": 5, "cols": 8, "showTotal": True}],
+        [{"k": "barbuilder", "story": "There are 12 sweets in a bag. Friends have 16 bags. They eat 9 bags. How many sweets are left?", "target": {"mode": "partwhole", "whole": 16, "parts": [9, "?"], "unit": "bags", "answer": 7, "label": "Step 1: bags left", "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": 16, "parts": [9, "?"], "unit": "bags", "answer": 7, "label": "Step 1: bags left"}],
+    ],
+    "youdo": [
+        [{"k": "barbuilder", "story": "There are 8 pencils in a pack. Ms Lee buys 5 packs. Ms Lee gives out 26 pencils. How many are left?", "target": {"mode": "equal", "groups": 5, "each": 8, "total": "?", "unit": "pencils", "answer": 40, "label": "Step 1: 5 packs", "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 8, "total": "?", "unit": "pencils", "answer": 40, "label": "Step 1: 5 packs"}, {"k": "equalgroups", "groups": 5, "each": 8, "total": "?"}],
+        [{"k": "barbuilder", "story": "A cinema has 9 rows of 12 seats. 85 people come. How many seats are empty?", "target": {"mode": "partwhole", "whole": 108, "parts": [85, "?"], "unit": "seats", "answer": 23, "label": "Step 2: empty seats", "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": 108, "parts": [85, "?"], "unit": "seats", "answer": 23, "label": "Step 2: empty seats"}, {"k": "array", "rows": 9, "cols": 12, "showTotal": True}],
+        [{"k": "barbuilder", "story": "Apples cost QR 2 each. Bananas cost QR 1 each. Sam buys 6 apples and 5 bananas. How much does Sam pay?", "target": {"mode": "equal", "groups": 6, "each": 2, "total": "?", "unit": "QR", "answer": 12, "label": "Step 1: apples", "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 6, "each": 2, "total": "?", "unit": "QR", "answer": 12, "label": "Step 1: apples"}, {"k": "equalgroups", "groups": 6, "each": 2, "total": "?"}],
+        [{"k": "barbuilder", "story": "Noor plays marbles with 8 friends. They have 3 bags of 123 marbles. They share them equally. How many does each person get?", "target": {"mode": "equal", "groups": 3, "each": 123, "total": "?", "unit": "marbles", "answer": 369, "label": "Step 1: 3 bags", "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 123, "total": "?", "unit": "marbles", "answer": 369, "label": "Step 1: 3 bags"}],
+        [{"k": "barbuilder", "story": "A car travels 13 miles in 15 minutes. How far does it go in 3 hours at the same speed?", "target": {"mode": "equal", "groups": 4, "each": 13, "total": "?", "unit": "miles", "answer": 52, "label": "Step 2: 1 hour", "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 13, "total": "?", "unit": "miles", "answer": 52, "label": "Step 2: 1 hour"}, {"k": "equalgroups", "groups": 4, "each": 13, "total": "?"}],
+        [{"k": "barbuilder", "story": "Pens cost QR 3. Pencils cost QR 1. Jack buys 7 pens and 6 pencils. Jack has QR 20. Is that enough money?", "target": {"mode": "equal", "groups": 7, "each": 3, "total": "?", "unit": "QR", "answer": 21, "label": "Step 1: pens", "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 7, "each": 3, "total": "?", "unit": "QR", "answer": 21, "label": "Step 1: pens"}, {"k": "equalgroups", "groups": 7, "each": 3, "total": "?"}],
+        [{"k": "barbuilder", "story": "Ron saves QR 3 every week. Mo saves QR 4 every week. How much do they save altogether in 13 weeks?", "target": {"mode": "partwhole", "whole": "?", "parts": [3, 4], "unit": "QR", "answer": 7, "label": "Step 1: each week", "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [3, 4], "unit": "QR", "answer": 7, "label": "Step 1: each week"}],
+        [{"k": "barbuilder", "story": "Ron saves QR 3 a week and Mo saves QR 4 a week. A games console costs QR 343. How many weeks until they have enough?", "target": {"mode": "partwhole", "whole": "?", "parts": [3, 4], "unit": "QR", "answer": 7, "label": "Step 1: each week", "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [3, 4], "unit": "QR", "answer": 7, "label": "Step 1: each week"}],
+        [{"k": "barbuilder", "story": "Sticker book A: 6 pages of 5 columns and 12 rows. Book B: 8 pages of 9 columns and 16 rows. How many more stickers does B hold?", "target": {"mode": "compare", "bars": [{"label": "Book B", "value": 1152}, {"label": "Book A", "value": 360}], "diff": "?", "unit": "stickers", "answer": 792, "k": "barmodel"}}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Book B", "value": 1152}, {"label": "Book A", "value": 360}], "diff": "?", "unit": "stickers", "answer": 792}, {"k": "array", "rows": 12, "cols": 5, "showTotal": True, "label": "Book A: 12 × 5"}],
+        [{"k": "barbuilder", "story": "268 children need 1 bottle of water each. A pack of 6 costs QR 4. A pack of 9 costs QR 5. 1. Circle the cheaper packs. 2. Find how much cheaper.", "target": {"mode": "group", "total": 268, "each": 6, "groups": "?", "unit": "bottles", "answer": "44 r 4", "label": "Step 1: packs of 6", "k": "barmodel"}}, {"k": "barmodel", "mode": "group", "total": 268, "each": 6, "groups": "?", "unit": "bottles", "answer": "44 r 4", "label": "Step 1: packs of 6"}],
+    ],
+    "exit": [
+        [{"k": "barbuilder", "story": "There are 12 sweets in a bag. There are 16 bags. They eat 9 sweets. How many sweets are left?", "target": {"mode": "equal", "groups": 16, "each": 12, "total": "?", "unit": "sweets", "answer": 192, "label": "Step 1: 16 bags", "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 16, "each": 12, "total": "?", "unit": "sweets", "answer": 192, "label": "Step 1: 16 bags"}],
+        [{"k": "barbuilder", "story": "A school has 561 textbooks. 45 are given out. The rest go in boxes of 24. How many FULL boxes?", "target": {"mode": "partwhole", "whole": 561, "parts": [45, "?"], "unit": "books", "answer": 516, "label": "Step 1: books left", "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": 561, "parts": [45, "?"], "unit": "books", "answer": 516, "label": "Step 1: books left"}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 56, "rows": 7}, {"k": "array", "rows": 8, "cols": 7, "showTotal": True}),
+        ({"k": "counters", "n": 23, "rows": 23}, {"k": "array", "rows": 1, "cols": 23}),
+        ({"k": "decimalgrid", "shaded": 30}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.30"}),
+        ({"k": "protractor", "deg": 90, "split": 34, "protractor": True}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [34, "?"], "answer": 56}),
+    ],
+    "prereq": [
+        ({"k": "pvchart", "digits": "55", "cols": ["T", "O"]}, {"k": "areamodel", "a": 55, "b": 6, "split": "place"}),
+        ({"k": "sharemat", "total": 24, "groups": 4, "mode": "share"}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}),
+        ({"k": "convert", "pair": "m-cm", "rows": [1, 4]}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 100, "total": "?", "answer": 400, "unit": "cm"}),
+    ],
+    "ido": [
+        ({"k": "barmodel", "mode": "group", "total": 300, "each": 25, "groups": "?", "answer": 12, "unit": "kg"}, {"k": "barmodel", "mode": "group", "total": 600, "each": 24, "groups": "?", "answer": 25, "unit": "kg"}),
+        ({"k": "barmodel", "mode": "equal", "groups": 6, "each": 55, "total": "?", "answer": 330, "unit": "seats"}, {"k": "barmodel", "mode": "equal", "groups": 8, "each": 17, "total": "?", "answer": 136, "unit": "seats"}),
+    ],
+    "wedo": [
+        ({"k": "areatiles", "cols": 8, "rows": 5}, {"k": "barmodel", "mode": "group", "total": 400, "each": 8, "groups": "?", "answer": 50, "unit": "cm"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 16, "parts": [9, "?"], "answer": 7, "unit": "bags"}, {"k": "barmodel", "mode": "equal", "groups": 7, "each": 12, "total": "?", "answer": 84, "unit": "sweets"}),
+    ],
+    "youdo": [
+        ({"k": "pvchart", "digits": "5", "cols": ["O"]}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 8, "total": "?", "answer": 40, "unit": "pencils"}),
+        ({"k": "array", "rows": 9, "cols": 12, "showTotal": True}, {"k": "barmodel", "mode": "partwhole", "whole": 108, "parts": [85, "?"], "answer": 23, "unit": "seats"}),
+        ({"k": "coins", "bills": [10, 5, 1, 1], "price": "QR 17", "total": True}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 5], "answer": 17, "unit": "QR"}),
+        ({"k": "barmodel", "mode": "equal", "groups": 3, "each": 123, "total": "?", "answer": 369, "unit": "marbles"}, {"k": "barmodel", "mode": "share", "total": 369, "groups": 9, "each": "?", "answer": 41}),
+        ({"k": "equalgroups", "groups": 4, "each": 13, "total": "?"}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 13, "total": "?", "unit": "miles", "answer": 52, "label": "Step 2: 1 hour"}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "cost", "value": 27}, {"label": "Jack has", "value": 20}], "diff": "?", "unit": "QR"}, {"k": "equalgroups", "groups": 7, "each": 3, "total": "?"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [3, 4], "answer": 7, "unit": "QR"}, {"k": "barmodel", "mode": "equal", "groups": 13, "each": 7, "total": "?", "answer": 91, "unit": "QR"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [3, 4], "answer": 7, "unit": "QR"}, {"k": "multchart", "col": 7}),
+        ({"k": "counters", "n": 60, "rows": 5}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Book B", "value": 1152}, {"label": "Book A", "value": 360}], "diff": "?", "answer": 792}),
+        ({"k": "barmodel", "mode": "group", "total": 268, "each": 6, "groups": "?", "answer": "44 r 4", "unit": "bottles"}, {"k": "barmodel", "mode": "group", "total": 268, "each": 9, "groups": "?", "answer": "29 r 7", "unit": "bottles"}),
+    ],
+    "exit": [
+        ({"k": "barmodel", "mode": "equal", "groups": 16, "each": 12, "total": "?", "answer": 192, "unit": "sweets"}, {"k": "barmodel", "mode": "partwhole", "whole": 192, "parts": [9, "?"], "answer": 183, "unit": "sweets"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 561, "parts": [45, "?"], "answer": 516, "unit": "books"}, {"k": "barmodel", "mode": "group", "total": 516, "each": 24, "groups": "?", "answer": "21 r 12", "unit": "books"}),
+    ],
+})

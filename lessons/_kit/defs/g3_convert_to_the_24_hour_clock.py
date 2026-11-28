@@ -253,3 +253,85 @@ L["warm4_guides"] = [
                                                                     {"k": "numberline", "from": 420, "to": 570, "step": 10, "marks": [425], "jumps": [[425, 525, "+100"], [525, 555, "+30"], [555, 563, "+8"]]}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "array", "rows": 7, "cols": 8, "showTotal": True}, {"k": "countingstick", "step": 8, "ask": [7]}, {"k": "multchart", "hit": [7, 8]}],
+        [{"k": "equalgroups", "groups": 3, "each": 60, "total": "?", "answer": 180}, {"k": "barmodel", "mode": "equal", "total": "?", "groups": 3, "each": 60, "answer": 180}],
+        [{"k": "numberline", "from": 0, "to": 800, "step": 50, "jumps": [[0, 350, "350"], [350, 750, "+400"]]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [350, 400], "answer": 750}],
+        [{"k": "base10", "a": 425, "b": 138, "op": "+", "cols": ["H", "T", "O"]}, {"k": "column", "op": "+", "a": 425, "b": 138, "mode": "steps"}, {"k": "numberline", "from": 420, "to": 570, "step": 10, "marks": [425], "jumps": [[425, 525, "+100"], [525, 555, "+30"], [555, 563, "+8"]]}],
+    ],
+    "prereq": [
+        [{"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": ["14 1/2"]}, {"k": "clock", "time": "2:30 p.m."}, {"k": "doublenumberline", "top": {"from": 0, "to": 12, "step": 1, "label": "p.m."}, "bottom": {"from": 12, "to": 24, "step": 1, "label": "24-hour clock"}, "pairs": [[2, "?"]], "answers": [14]}],
+        [{"k": "numberline", "from": 0, "to": 24, "step": 1, "marks": [12], "jumps": [[12, 20, "+ 8"]]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 8], "answer": 20}, {"k": "column", "op": "+", "a": 12, "b": 8, "mode": "steps"}],
+        [{"k": "clock", "time": "4:15"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 15, "show": "?", "answer": 15}], "label": "Minutes past the hour"}, {"k": "countingstick", "step": 5, "ask": [3]}],
+    ],
+    "ido": [
+        [{"k": "clock", "time": "8:45 a.m."}, {"k": "doublenumberline", "top": {"from": 0, "to": 12, "step": 1, "label": "a.m."}, "bottom": {"from": 0, "to": 12, "step": 1, "label": "24-hour clock"}, "pairs": [[8, "?"]], "answers": [8]}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [8]}],
+        [{"k": "clock", "time": "8:45 p.m."}, {"k": "doublenumberline", "top": {"from": 0, "to": 12, "step": 1, "label": "p.m."}, "bottom": {"from": 12, "to": 24, "step": 1, "label": "24-hour clock"}, "pairs": [[8, "?"]], "answers": [20]}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [8], "jumps": [[8, 20, "+ 12"]]}],
+        [{"k": "clock", "time": "12:41 a.m."}, {"k": "doublenumberline", "top": {"from": 0, "to": 12, "step": 1, "label": "a.m."}, "bottom": {"from": 0, "to": 12, "step": 1, "label": "24-hour clock"}, "pairs": [[0, "?"]], "answers": [0]}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [0]}],
+    ],
+    "wedo": [
+        [{"k": "clock", "time": "3:15 p.m."}, {"k": "doublenumberline", "top": {"from": 0, "to": 12, "step": 1, "label": "p.m."}, "bottom": {"from": 12, "to": 24, "step": 1, "label": "24-hour clock"}, "pairs": [[3, "?"]], "answers": [15]}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [3], "jumps": [[3, 15, "+ 12"]]}],
+        [{"k": "clock", "time": "7:05 a.m."}, {"k": "doublenumberline", "top": {"from": 0, "to": 12, "step": 1, "label": "a.m."}, "bottom": {"from": 0, "to": 12, "step": 1, "label": "24-hour clock"}, "pairs": [[7, "?"]], "answers": [7]}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [7]}],
+        [{"k": "clock", "time": "10:22 a.m."}, {"k": "doublenumberline", "top": {"from": 0, "to": 12, "step": 1, "label": "p.m."}, "bottom": {"from": 12, "to": 24, "step": 1, "label": "24-hour clock"}, "pairs": [[10, "?"]], "answers": [22]}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [10]}],
+        [{"k": "clock", "time": "11:30 p.m.", "to": "12:45 a.m."}, {"k": "timeline", "start": "11:30 p.m.", "end": "12:45 a.m.", "ticks": 5, "clock": True}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": ["23 1/2"], "jumps": [["23 1/2", "24 3/4", "later"]]}],
+    ],
+    "youdo": [
+        [{"k": "clock", "time": "4:00 p.m."}, {"k": "doublenumberline", "top": {"from": 0, "to": 12, "step": 1, "label": "p.m."}, "bottom": {"from": 12, "to": 24, "step": 1, "label": "24-hour clock"}, "pairs": [[4, "?"]], "answers": [16]}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [4], "jumps": [[4, 16, "+ 12"]]}],
+        [{"k": "clock", "time": "9:30 a.m."}, {"k": "doublenumberline", "top": {"from": 0, "to": 12, "step": 1, "label": "a.m."}, "bottom": {"from": 0, "to": 12, "step": 1, "label": "24-hour clock"}, "pairs": [[9, "?"]], "answers": [9]}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [9]}],
+        [{"k": "clock", "time": "6:20 p.m."}, {"k": "doublenumberline", "top": {"from": 0, "to": 12, "step": 1, "label": "p.m."}, "bottom": {"from": 12, "to": 24, "step": 1, "label": "24-hour clock"}, "pairs": [[6, "?"]], "answers": [18]}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [6], "jumps": [[6, 18, "+ 12"]]}],
+        [{"k": "clock", "time": "2:35 p.m."}, {"k": "doublenumberline", "top": {"from": 0, "to": 12, "step": 1, "label": "p.m."}, "bottom": {"from": 12, "to": 24, "step": 1, "label": "24-hour clock"}, "pairs": [[2, "?"]], "answers": [14]}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [2], "jumps": [[2, 14, "+ 12"]]}],
+        [{"k": "clock", "time": "12:15 p.m."}, {"k": "doublenumberline", "top": {"from": 0, "to": 12, "step": 1, "label": "p.m."}, "bottom": {"from": 12, "to": 24, "step": 1, "label": "24-hour clock"}, "pairs": [[12, "?"]], "answers": [12]}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [12]}],
+        [{"k": "clock", "time": "12:00 a.m."}, {"k": "doublenumberline", "top": {"from": 0, "to": 12, "step": 1, "label": "a.m."}, "bottom": {"from": 0, "to": 12, "step": 1, "label": "24-hour clock"}, "pairs": [[0, "?"]], "answers": [0]}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [0]}],
+        [{"k": "clock", "time": "7:30 a.m.", "to": "2:00 p.m."}, {"k": "timeline", "start": "7:30 a.m.", "end": "2:00 p.m.", "ticks": 5, "clock": True}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": ["7 1/2"], "jumps": [["7 1/2", 14, "later"]]}],
+        [{"k": "clock", "time": "8:00 a.m."}, {"k": "doublenumberline", "top": {"from": 0, "to": 12, "step": 1, "label": "p.m."}, "bottom": {"from": 12, "to": 24, "step": 1, "label": "24-hour clock"}, "pairs": [[8, "?"]], "answers": [20]}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [8]}],
+    ],
+    "exit": [
+        [{"k": "clock", "time": "5:50 p.m."}, {"k": "doublenumberline", "top": {"from": 0, "to": 12, "step": 1, "label": "p.m."}, "bottom": {"from": 12, "to": 24, "step": 1, "label": "24-hour clock"}, "pairs": [[5, "?"]], "answers": [17]}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [5], "jumps": [[5, 17, "+ 12"]]}],
+        [{"k": "clock", "time": "6:10 a.m."}, {"k": "doublenumberline", "top": {"from": 0, "to": 12, "step": 1, "label": "a.m."}, "bottom": {"from": 0, "to": 12, "step": 1, "label": "24-hour clock"}, "pairs": [[6, "?"]], "answers": [6]}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [6]}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "array", "rows": 7, "cols": 8, "showTotal": True}, {"k": "array", "rows": 7, "cols": 8, "showTotal": True}),
+        ({"k": "timer"}, {"k": "barmodel", "mode": "equal", "total": "?", "groups": 3, "each": 60, "answer": 180}),
+        ({"k": "numberline", "from": 0, "to": 800, "step": 50, "jumps": [[0, 350, "350"], [350, 750, "+400"]]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [350, 400], "answer": 750}),
+        ({"k": "base10", "a": 425, "b": 138, "op": "+", "cols": ["H", "T", "O"]}, {"k": "numberline", "from": 420, "to": 570, "step": 10, "marks": [425], "jumps": [[425, 525, "+100"], [525, 555, "+30"], [555, 563, "+8"]]}),
+    ],
+    "prereq": [
+        ({"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": ["14 1/2"]}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": ["14 1/2"]}),
+        ({"k": "base10", "a": 12, "b": 8, "op": "+", "cols": ["T", "O"]}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "marks": [12], "jumps": [[12, 20, "+ 8"]]}),
+        ({"k": "clock", "time": "4:15"}, {"k": "clock", "time": "4:15"}),
+    ],
+    "ido": [
+        ({"k": "clock", "time": "8:45 a.m."}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [8]}),
+        ({"k": "clock", "time": "8:45 p.m."}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [8], "jumps": [[8, 20, "+ 12"]]}),
+        ({"k": "clock", "time": "12:41 a.m."}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [0]}),
+    ],
+    "wedo": [
+        ({"k": "clock", "time": "3:15 p.m."}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [3], "jumps": [[3, 15, "+ 12"]]}),
+        ({"k": "clock", "time": "7:05 a.m."}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [7]}),
+        ({"k": "clock", "time": "10:22 a.m."}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [10]}),
+        ({"k": "clock", "time": "11:30 p.m.", "to": "12:45 a.m."}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": ["23 1/2"], "jumps": [["23 1/2", "24 3/4", "later"]]}),
+    ],
+    "youdo": [
+        ({"k": "clock", "time": "4:00 p.m."}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [4], "jumps": [[4, 16, "+ 12"]]}),
+        ({"k": "clock", "time": "9:30 a.m."}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [9]}),
+        ({"k": "clock", "time": "6:20 p.m."}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [6], "jumps": [[6, 18, "+ 12"]]}),
+        ({"k": "clock", "time": "2:35 p.m."}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [2], "jumps": [[2, 14, "+ 12"]]}),
+        ({"k": "clock", "time": "12:15 p.m."}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [12]}),
+        ({"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [0]}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [0]}),
+        ({"k": "clock", "time": "7:30 a.m.", "to": "2:00 p.m."}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": ["7 1/2"], "jumps": [["7 1/2", 14, "later"]]}),
+        ({"k": "clock", "time": "8:00 a.m."}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [8]}),
+    ],
+    "exit": [
+        ({"k": "clock", "time": "5:50 p.m."}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [5], "jumps": [[5, 17, "+ 12"]]}),
+        ({"k": "clock", "time": "6:10 a.m."}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [6]}),
+    ],
+})

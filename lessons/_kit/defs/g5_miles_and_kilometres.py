@@ -291,3 +291,83 @@ L["warm4_guides"] = [
                      "“3 feet is 3 groups of 12 inches.”", [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 12, "total": "?", "unit": "inches", "answer": 36}, {"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 12}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# doublenumberline convert ratiotable numberline barmodel (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 7, "hit": [8, 7]}, {"k": "array", "rows": 8, "cols": 7}, {"k": "areamodel", "a": 7, "b": 8, "split": [[7], [5, 3]]}],
+        [{"k": "convert", "pair": "km-m", "rows": [1, 2]}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 1000, "total": "?", "unit": "m", "answer": 2000}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "km"}, "bottom": {"from": 0, "to": 2000, "step": 1000, "label": "m"}, "pairs": [[1, 1000], [2, 2000]]}],
+        [{"k": "decimalgrid", "shaded": 46}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.46"}, {"k": "thousandgrid", "shaded": 460}],
+        [{"k": "convert", "pair": "ft-in", "rows": [1, 2, 3]}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 12, "total": "?", "unit": "inches", "answer": 36}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "ft"}, "bottom": {"from": 0, "to": 36, "step": 12, "label": "in"}, "pairs": [[1, 12], [2, 24], [3, 36]]}],
+    ],
+    "prereq": [
+        [{"k": "multchart", "col": 5, "hit": [4, 5]}, {"k": "array", "rows": 4, "cols": 5}, {"k": "counters", "n": 20, "rows": 5}],
+        [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 8, "total": "?", "answer": 32}, {"k": "multchart", "col": 8, "hit": [4, 8]}, {"k": "barbuilder", "story": "8 × 4 =", "target": {"mode": "equal", "groups": 4, "each": 8, "total": "?", "answer": 32, "k": "barmodel"}}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "1 mile", "value": 1.6}, {"label": "1 km", "value": 1}], "unit": "km"}, {"k": "barbuilder", "story": "Circle what ≈ means. exactly equal to approximately equal to", "target": {"mode": "compare", "bars": [{"label": "1 mile", "value": 1.6}, {"label": "1 km", "value": 1}], "unit": "km", "k": "barmodel"}}],
+    ],
+    "ido": [
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "1 mile", "value": 1.6}, {"label": "1 km", "value": 1}], "unit": "km"}, {"k": "barbuilder", "story": "Use the bars. Circle True or False. 1 mile is longer than 1 km.", "target": {"mode": "compare", "bars": [{"label": "1 mile", "value": 1.6}, {"label": "1 km", "value": 1}], "unit": "km", "k": "barmodel"}}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 15, "step": 5, "label": "miles"}, "bottom": {"from": 0, "to": 24, "step": 8, "label": "km"}, "pairs": [[5, 8], [10, 16], [15, 24]]}, {"k": "convert", "from": "miles", "to": "km", "factor": 1.6, "rows": [5, 10, 15]}, {"k": "ratiotable", "rows": ["miles", "km"], "pairs": [[5, 8], [10, 16], [15, 24]], "moves": True}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 25, "step": 5, "label": "miles"}, "bottom": {"from": 0, "to": 40, "step": 8, "label": "km"}, "pairs": [[5, 8], [25, 40]]}, {"k": "convert", "from": "miles", "to": "km", "factor": 1.6, "rows": [5, 25]}, {"k": "ratiotable", "rows": ["miles", "km"], "pairs": [[5, 8], [25, 40]], "moves": True}],
+    ],
+    "wedo": [
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 10, "step": 5, "label": "miles"}, "bottom": {"from": 0, "to": 16, "step": 8, "label": "km"}, "pairs": [[5, 8], [10, 16]]}, {"k": "convert", "from": "miles", "to": "km", "factor": 1.6, "rows": [5, 10]}, {"k": "ratiotable", "rows": ["miles", "km"], "pairs": [[5, 8], [10, 16]], "moves": True}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 100, "step": 5, "label": "miles"}, "bottom": {"from": 0, "to": 160, "step": 8, "label": "km"}, "pairs": [[5, 8], [100, 160]]}, {"k": "convert", "from": "miles", "to": "km", "factor": 1.6, "rows": [5, 100]}, {"k": "ratiotable", "rows": ["miles", "km"], "pairs": [[5, 8], [100, 160]], "moves": True}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 10, "step": 5, "label": "miles"}, "bottom": {"from": 0, "to": 16, "step": 8, "label": "km"}, "pairs": [[5, 8], [10, 16]]}, {"k": "convert", "from": "miles", "to": "km", "factor": 1.6, "rows": [5, 10]}, {"k": "ratiotable", "rows": ["miles", "km"], "pairs": [[5, 8], [10, 16]], "moves": True}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 30, "step": 5, "label": "miles"}, "bottom": {"from": 0, "to": 48, "step": 8, "label": "km"}, "pairs": [[5, 8], [30, 48]]}, {"k": "convert", "from": "miles", "to": "km", "factor": 1.6, "rows": [5, 30]}, {"k": "ratiotable", "rows": ["miles", "km"], "pairs": [[5, 8], [30, 48]], "moves": True}],
+    ],
+    "youdo": [
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 5, "step": 5, "label": "miles"}, "bottom": {"from": 0, "to": 8, "step": 8, "label": "km"}, "pairs": [[5, 8]]}, {"k": "convert", "from": "miles", "to": "km", "factor": 1.6, "rows": [5]}, {"k": "ratiotable", "rows": ["miles", "km"], "pairs": [[5, 8]], "moves": True}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 20, "step": 5, "label": "miles"}, "bottom": {"from": 0, "to": 32, "step": 8, "label": "km"}, "pairs": [[5, 8], [10, 16], [15, 24], [20, 32]]}, {"k": "convert", "from": "miles", "to": "km", "factor": 1.6, "rows": [5, 10, 15, 20]}, {"k": "ratiotable", "rows": ["miles", "km"], "pairs": [[5, 8], [10, 16], [15, 24], [20, 32]], "moves": True}],
+        [{"k": "convert", "pair": "km-m", "rows": [1, 2, 3, 4]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "1 mile", "value": 1.6}, {"label": "1 km", "value": 1}], "unit": "km"}, {"k": "barbuilder", "story": "Circle the true sentence.", "target": {"mode": "compare", "bars": [{"label": "1 mile", "value": 1.6}, {"label": "1 km", "value": 1}], "unit": "km", "k": "barmodel"}}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 400, "step": 5, "label": "miles"}, "bottom": {"from": 0, "to": 640, "step": 8, "label": "km"}, "pairs": [[5, 8], [400, 640]]}, {"k": "convert", "from": "miles", "to": "km", "factor": 1.6, "rows": [5, 400]}, {"k": "ratiotable", "rows": ["miles", "km"], "pairs": [[5, 8], [400, 640]], "moves": True}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 45, "step": 5, "label": "miles"}, "bottom": {"from": 0, "to": 72, "step": 8, "label": "km"}, "pairs": [[5, 8], [45, 72]]}, {"k": "convert", "from": "miles", "to": "km", "factor": 1.6, "rows": [5, 45]}, {"k": "ratiotable", "rows": ["miles", "km"], "pairs": [[5, 8], [45, 72]], "moves": True}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 5, "step": 5, "label": "miles"}, "bottom": {"from": 0, "to": 8, "step": 8, "label": "km"}, "pairs": [[2.5, 4.0], [5, 8]]}, {"k": "convert", "from": "miles", "to": "km", "factor": 1.6, "rows": [2.5, 5]}, {"k": "ratiotable", "rows": ["miles", "km"], "pairs": [[2.5, 4], [5, 8]], "moves": True}],
+        [{"k": "barbuilder", "story": "Ali cycles 15 miles on day 1. He cycles 32 km on day 2. 1. Convert 15 miles to km. 2. Find the total in km.", "target": {"mode": "partwhole", "whole": "?", "parts": [24, 32], "unit": "km", "answer": 56, "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [24, 32], "unit": "km", "answer": 56}, {"k": "doublenumberline", "top": {"from": 0, "to": 15, "step": 5, "label": "miles"}, "bottom": {"from": 0, "to": 24, "step": 8, "label": "km"}, "pairs": [[5, 8], [15, 24]]}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 50, "step": 5, "label": "miles"}, "bottom": {"from": 0, "to": 80, "step": 8, "label": "km"}, "pairs": [[5, 8], [50, 80]]}, {"k": "convert", "from": "miles", "to": "km", "factor": 1.6, "rows": [5, 50]}, {"k": "ratiotable", "rows": ["miles", "km"], "pairs": [[5, 8], [50, 80]], "moves": True}],
+    ],
+    "exit": [
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 20, "step": 5, "label": "miles"}, "bottom": {"from": 0, "to": 32, "step": 8, "label": "km"}, "pairs": [[5, 8], [20, 32]]}, {"k": "convert", "from": "miles", "to": "km", "factor": 1.6, "rows": [5, 20]}, {"k": "ratiotable", "rows": ["miles", "km"], "pairs": [[5, 8], [20, 32]], "moves": True}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 25, "step": 5, "label": "miles"}, "bottom": {"from": 0, "to": 40, "step": 8, "label": "km"}, "pairs": [[5, 8], [25, 40]]}, {"k": "convert", "from": "miles", "to": "km", "factor": 1.6, "rows": [5, 25]}, {"k": "ratiotable", "rows": ["miles", "km"], "pairs": [[5, 8], [25, 40]], "moves": True}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 56, "rows": 7}, {"k": "array", "rows": 8, "cols": 7, "showTotal": True}),
+        ({"k": "barmodel", "mode": "equal", "groups": 2, "each": 1000, "total": "?", "unit": "m", "answer": 2000}, {"k": "convert", "pair": "km-m", "rows": [1, 2]}),
+        ({"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.46"}, {"k": "decimalgrid", "shaded": 46}),
+        ({"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 12}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 12, "total": "?", "unit": "inches", "answer": 36}),
+    ],
+    "prereq": [
+        ({"k": "pvchart", "digits": "5", "cols": ["O"]}, {"k": "array", "rows": 4, "cols": 5, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 4, "each": 8, "total": "?"}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 8, "total": "?", "answer": 32}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "1 mile", "value": 1.6}, {"label": "1 km", "value": 1}], "unit": "km"}, {"k": "barbuilder", "story": "Circle what ≈ means. exactly equal to approximately equal to", "target": {"mode": "compare", "bars": [{"label": "1 mile", "value": 1.6}, {"label": "1 km", "value": 1}], "unit": "km", "k": "barmodel"}}),
+    ],
+    "ido": [
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "1 mile", "value": 1.6}, {"label": "1 km", "value": 1}], "unit": "km"}, {"k": "barbuilder", "story": "Use the bars. Circle True or False. 1 mile is longer than 1 km.", "target": {"mode": "compare", "bars": [{"label": "1 mile", "value": 1.6}, {"label": "1 km", "value": 1}], "unit": "km", "k": "barmodel"}}),
+        ({"k": "convert", "from": "miles", "to": "km", "factor": 1.6, "rows": [5, 10, 15]}, {"k": "doublenumberline", "top": {"from": 0, "to": 15, "step": 5, "label": "miles"}, "bottom": {"from": 0, "to": 24, "step": 8, "label": "km"}, "pairs": [[5, 8], [10, 16], [15, 24]]}),
+        ({"k": "convert", "from": "miles", "to": "km", "factor": 1.6, "rows": [5, 25]}, {"k": "ratiotable", "rows": ["miles", "km"], "pairs": [[5, 8], [25, 40]], "moves": True}),
+    ],
+    "wedo": [
+        ({"k": "convert", "from": "miles", "to": "km", "factor": 1.6, "rows": [5, 10]}, {"k": "ratiotable", "rows": ["miles", "km"], "pairs": [[5, 8], [10, 16]], "moves": True}),
+        ({"k": "convert", "from": "miles", "to": "km", "factor": 1.6, "rows": [5, 100]}, {"k": "ratiotable", "rows": ["miles", "km"], "pairs": [[5, 8], [100, 160]], "moves": True}),
+        ({"k": "convert", "from": "miles", "to": "km", "factor": 1.6, "rows": [5, 10]}, {"k": "doublenumberline", "top": {"from": 0, "to": 10, "step": 5, "label": "miles"}, "bottom": {"from": 0, "to": 16, "step": 8, "label": "km"}, "pairs": [[5, 8], [10, 16]]}),
+        ({"k": "convert", "from": "miles", "to": "km", "factor": 1.6, "rows": [5, 30]}, {"k": "ratiotable", "rows": ["miles", "km"], "pairs": [[5, 8], [30, 48]], "moves": True}),
+    ],
+    "youdo": [
+        ({"k": "convert", "from": "miles", "to": "km", "factor": 1.6, "rows": [5]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "1 mile", "value": 1.6}, {"label": "1 km", "value": 1}], "unit": "km"}),
+        ({"k": "convert", "from": "miles", "to": "km", "factor": 1.6, "rows": [5, 10, 15, 20]}, {"k": "doublenumberline", "top": {"from": 0, "to": 20, "step": 5, "label": "miles"}, "bottom": {"from": 0, "to": 32, "step": 8, "label": "km"}, "pairs": [[5, 8], [10, 16], [15, 24], [20, 32]]}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "1 mile", "value": 1.6}, {"label": "1 km", "value": 1}], "unit": "km"}, {"k": "convert", "pair": "km-m", "rows": [1, 2, 3, 4]}),
+        ({"k": "convert", "from": "miles", "to": "km", "factor": 1.6, "rows": [5, 400]}, {"k": "ratiotable", "rows": ["miles", "km"], "pairs": [[5, 8], [400, 640]], "moves": True}),
+        ({"k": "array", "rows": 9, "cols": 8, "showTotal": True}, {"k": "ratiotable", "rows": ["miles", "km"], "pairs": [[5, 8], [45, 72]], "moves": True}),
+        ({"k": "convert", "from": "miles", "to": "km", "factor": 1.6, "rows": [2.5, 5]}, {"k": "ratiotable", "rows": ["miles", "km"], "pairs": [[2.5, 4], [5, 8]], "moves": True}),
+        ({"k": "areatiles", "cols": 12, "rows": 8}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [24, 32], "unit": "km", "answer": 56}),
+        ({"k": "convert", "from": "miles", "to": "km", "factor": 1.6, "rows": [5, 50]}, {"k": "ratiotable", "rows": ["miles", "km"], "pairs": [[5, 8], [50, 80]], "moves": True}),
+    ],
+    "exit": [
+        ({"k": "convert", "from": "miles", "to": "km", "factor": 1.6, "rows": [5, 20]}, {"k": "doublenumberline", "top": {"from": 0, "to": 20, "step": 5, "label": "miles"}, "bottom": {"from": 0, "to": 32, "step": 8, "label": "km"}, "pairs": [[5, 8], [20, 32]]}),
+        ({"k": "convert", "from": "miles", "to": "km", "factor": 1.6, "rows": [5, 25]}, {"k": "ratiotable", "rows": ["miles", "km"], "pairs": [[5, 8], [25, 40]], "moves": True}),
+    ],
+})

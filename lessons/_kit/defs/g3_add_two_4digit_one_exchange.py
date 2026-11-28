@@ -256,3 +256,85 @@ done(L, warm=[
 # Off-grade audit (27 Nov): restored and adapted (Tim: "as long as it does not add to our CCSS gaps"): 3-digit numbers within
 # 1,000 (3.NBT.A.2), back on the Grade 3 calendar (qa/OFFGRADE_27nov.md, "Restored and adapted").
 hto(L)
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "array", "rows": 8, "cols": 7, "showTotal": True}, {"k": "countingstick", "step": 7, "ask": [8]}, {"k": "multchart", "col": 7, "hit": [8, 7]}],
+        [{"k": "coins", "bills": [1], "coins": [50, 25, 5], "grade": 3}, {"k": "numberline", "from": 0, "to": 180, "step": 10, "labels": "ends", "jumps": [[0, 100, "+100"], [100, 150, "+50"], [150, 175, "+25"], [175, 180, "+5"]], "label": "dh"}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 200, "step": 100, "label": "dh"}, "pairs": [["QR 1 and 80 dh", "?"]], "answers": [180]}],
+        [{"k": "fractionbar", "den": 5, "shaded": 3}, {"k": "fractionstrips", "dens": [1, 5, 8], "shade": {"5": 3, "8": 3}}, {"k": "numberline", "from": 0, "to": 1, "den": 5, "labels": "ends", "marks": [{"at": "3/5", "show": "?"}]}],
+        [{"k": "pvchart", "digits": 682}, {"k": "base10", "a": 682, "op": "show", "cols": ["H", "T", "O"]}, {"k": "arrowcards", "n": 682, "split": True}],
+    ],
+    "prereq": [
+        [{"k": "base10", "a": 55, "b": 37, "op": "+", "cols": ["T", "O"]}, {"k": "column", "a": 55, "b": 37, "op": "+"}, {"k": "pvchart", "digits": 92}],
+        [{"k": "base10", "a": 25, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 25}, {"k": "arrowcards", "n": 25, "split": True}],
+        [{"k": "base10", "a": 100, "op": "show", "cols": ["H", "T", "O"]}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 100}, {"k": "arrowcards", "n": 100, "split": True}],
+    ],
+    "ido": [
+        [{"k": "base10", "a": 151, "b": 352, "op": "+", "cols": ["H", "T", "O"]}, {"k": "column", "a": 151, "b": 352, "op": "+"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 151}],
+        [{"k": "base10", "a": 125, "b": 346, "op": "+", "cols": ["H", "T", "O"]}, {"k": "column", "a": 125, "b": 346, "op": "+"}, {"k": "pvchart", "digits": 471}],
+        [{"k": "base10", "a": 146, "b": 336, "op": "+", "cols": ["H", "T", "O"]}, {"k": "column", "a": 146, "b": 336, "op": "+"}, {"k": "pvchart", "digits": 482}],
+    ],
+    "wedo": [
+        [{"k": "base10", "a": 245, "b": 326, "op": "+", "cols": ["H", "T", "O"]}, {"k": "column", "a": 245, "b": 326, "op": "+"}, {"k": "pvchart", "digits": 571}],
+        [{"k": "base10", "a": 563, "b": 281, "op": "+", "cols": ["H", "T", "O"]}, {"k": "column", "a": 563, "b": 281, "op": "+"}, {"k": "pvchart", "digits": 844}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [351, 263]}, {"k": "barbuilder", "story": "Ali runs 351 m. Sara runs 263 m. How far do they run altogether?", "target": {"mode": "partwhole", "whole": "?", "parts": [351, 263]}}, {"k": "column", "a": 351, "b": 263, "op": "+"}],
+        [{"k": "base10", "a": 214, "b": 256, "op": "+", "cols": ["H", "T", "O"]}, {"k": "column", "a": 214, "b": 256, "op": "+"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 214}],
+    ],
+    "youdo": [
+        [{"k": "base10", "a": 427, "b": 355, "op": "+", "cols": ["H", "T", "O"]}, {"k": "column", "a": 427, "b": 355, "op": "+"}, {"k": "pvchart", "digits": 782}],
+        [{"k": "base10", "a": 264, "b": 173, "op": "+", "cols": ["H", "T", "O"]}, {"k": "column", "a": 264, "b": 173, "op": "+"}, {"k": "pvchart", "digits": 437}],
+        [{"k": "base10", "a": 482, "b": 365, "op": "+", "cols": ["H", "T", "O"]}, {"k": "column", "a": 482, "b": 365, "op": "+"}, {"k": "pvchart", "digits": 847}],
+        [{"k": "base10", "a": 346, "b": 528, "op": "+", "cols": ["H", "T", "O"]}, {"k": "column", "a": 346, "b": 528, "op": "+"}, {"k": "pvchart", "digits": 874}],
+        [{"k": "base10", "a": 365, "b": 273, "op": "+", "cols": ["H", "T", "O"]}, {"k": "column", "a": 365, "b": 273, "op": "+"}, {"k": "pvchart", "digits": 638}],
+        [{"k": "base10", "a": 509, "b": 416, "op": "+", "cols": ["H", "T", "O"]}, {"k": "column", "a": 509, "b": 416, "op": "+"}, {"k": "pvchart", "digits": 925}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Mo", "value": 215}, {"label": "Amir", "value": 345}], "diff": 130}, {"k": "barbuilder", "story": "Mo has 215 stickers. Amir has 130 more stickers than Mo. How many stickers do they have altogether?", "target": {"mode": "compare", "bars": [{"label": "Mo", "value": 215}, {"label": "Amir", "value": 345}], "diff": 130}}, {"k": "column", "a": 215, "b": 130, "op": "+"}],
+        [{"k": "base10", "a": 247, "b": 516, "op": "+", "cols": ["H", "T", "O"]}, {"k": "column", "a": 247, "b": 516, "op": "+"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 247}],
+    ],
+    "exit": [
+        [{"k": "base10", "a": 437, "b": 218, "op": "+", "cols": ["H", "T", "O"]}, {"k": "column", "a": 437, "b": 218, "op": "+"}, {"k": "pvchart", "digits": 655}],
+        [{"k": "base10", "a": 465, "b": 273, "op": "+", "cols": ["H", "T", "O"]}, {"k": "column", "a": 465, "b": 273, "op": "+"}, {"k": "pvchart", "digits": 738}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "array", "rows": 8, "cols": 7, "showTotal": True}, {"k": "array", "rows": 8, "cols": 7, "showTotal": True}),
+        ({"k": "coins", "bills": [1], "coins": [50, 25, 5], "grade": 3}, {"k": "numberline", "from": 0, "to": 180, "step": 10, "labels": "ends", "jumps": [[0, 100, "+100"], [100, 150, "+50"], [150, 175, "+25"], [175, 180, "+5"]], "label": "dh"}),
+        ({"k": "paperfold", "shape": "strip", "parts": 5, "shade": 3}, {"k": "fractionbar", "den": 5, "shaded": 3}),
+        ({"k": "pvchart", "digits": 682}, {"k": "pvchart", "digits": 682}),
+    ],
+    "prereq": [
+        ({"k": "pvchart", "digits": 92}, {"k": "pvchart", "digits": 92}),
+        ({"k": "pvchart", "digits": 25, "cols": ["T", "O"]}, {"k": "base10", "a": 25, "op": "show", "cols": ["T", "O"]}),
+        ({"k": "base10", "a": 100, "op": "show", "cols": ["H", "T", "O"]}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 100}),
+    ],
+    "ido": [
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": 151}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 151}),
+        ({"k": "pvchart", "digits": 471}, {"k": "pvchart", "digits": 471}),
+        ({"k": "column", "op": "+", "a": 146, "b": 336, "mode": "steps"}, {"k": "column", "a": 146, "b": 336, "op": "+"}),
+    ],
+    "wedo": [
+        ({"k": "pvchart", "digits": 571}, {"k": "pvchart", "digits": 571}),
+        ({"k": "pvchart", "digits": 844}, {"k": "pvchart", "digits": 844}),
+        ({"k": "pvchart", "digits": 614}, {"k": "pvchart", "digits": 614}),
+        ({"k": "column", "op": "+", "a": 214, "b": 256, "mode": "steps"}, {"k": "column", "a": 214, "b": 256, "op": "+"}),
+    ],
+    "youdo": [
+        ({"k": "pvchart", "digits": 782}, {"k": "pvchart", "digits": 782}),
+        ({"k": "pvchart", "digits": 437}, {"k": "pvchart", "digits": 437}),
+        ({"k": "pvchart", "digits": 847}, {"k": "pvchart", "digits": 847}),
+        ({"k": "pvchart", "digits": 874}, {"k": "pvchart", "digits": 874}),
+        ({"k": "pvchart", "digits": 638}, {"k": "pvchart", "digits": 638}),
+        ({"k": "pvchart", "digits": 925}, {"k": "pvchart", "digits": 925}),
+        ({"k": "barmodel", "mode": "partwhole", "parts": [215, 345], "whole": "?"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Mo", "value": 215}, {"label": "Amir", "value": 345}], "diff": 130}),
+        ({"k": "column", "op": "+", "a": 247, "b": 516, "mode": "steps"}, {"k": "column", "a": 247, "b": 516, "op": "+"}),
+    ],
+    "exit": [
+        ({"k": "pvchart", "digits": 655}, {"k": "pvchart", "digits": 655}),
+        ({"k": "pvchart", "digits": 738}, {"k": "pvchart", "digits": 738}),
+    ],
+})

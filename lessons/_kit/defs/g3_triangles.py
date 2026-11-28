@@ -269,3 +269,85 @@ done(L, warm=[
         S(["Make a shape with 2 straws and a bent pipe cleaner.", "One side is curved: not a triangle."], ["Draw it. Tick the straight sides: only 2.", "A triangle needs 3 straight sides."], "“Triangle sides are straight.”", [SH("triangle")]),
     ],
 })
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "array", "rows": 8, "cols": 4, "showTotal": True}, {"k": "countingstick", "step": 4, "ask": [8]}, {"k": "multchart", "col": 4, "hit": [8, 4]}],
+        [{"k": "base10", "a": 500, "b": 275, "op": "-", "cols": ["H", "T", "O"]}, {"k": "column", "op": "-", "a": 500, "b": 275, "mode": "steps"}, {"k": "pvchart", "digits": 500}],
+        [{"k": "grid", "cols": 5, "rows": 5}, {"k": "areatiles", "cols": 5, "rows": 5}, {"k": "geoboard", "size": 6}],
+        [{"k": "barmodel", "mode": "group", "total": 24, "groups": 3, "each": 8}, {"k": "array", "rows": 8, "cols": 3, "showTotal": True}, {"k": "multchart", "col": 3, "hit": [8, 3]}],
+    ],
+    "prereq": [
+        [{"k": "shapes2d", "shapes": ["triangle"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "angles"]}],
+        [{"k": "angle", "deg": 90}, {"k": "geoboard", "size": 6}],
+        [{"k": "shapes2d", "shapes": ["square"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "angles"]}],
+    ],
+    "ido": [
+        [{"k": "shapes2d", "shapes": ["triangle", "square"]}, {"k": "geoboard", "size": 9, "shapes": [[[0, 0], [4, 0], [2, 3]], [[5, 0], [8, 0], [8, 3], [5, 3]]], "show": ["sides", "angles"]}],
+        [{"k": "shapes2d", "shapes": ["isosceles triangle"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [2, 4]]], "show": ["sides", "angles"]}],
+        [{"k": "shapes2d", "shapes": ["scalene triangle"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [5, 0], [1, 3]]], "show": ["sides", "angles"]}],
+    ],
+    "wedo": [
+        [{"k": "shapes2d", "shapes": ["equilateral triangle"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "angles"]}],
+        [{"k": "shapes2d", "shapes": ["right triangle"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [0, 3]]], "show": ["sides", "angles"]}],
+        [{"k": "shapes2d", "shapes": ["scalene triangle", "equilateral triangle", "isosceles triangle", "right triangle"], "show": ["sides", "angles"]}, {"k": "geoboard", "size": 11, "shapes": [[[0, 0], [5, 0], [1, 3]], [[6, 0], [10, 0], [8, 3]]], "show": ["sides", "angles"]}],
+        [{"k": "geoboard", "size": 6}, {"k": "grid", "cols": 10, "rows": 6}, {"k": "areatiles", "cols": 10, "rows": 6}],
+    ],
+    "youdo": [
+        [{"k": "shapes2d", "shapes": ["scalene triangle", "equilateral triangle", "square", "right triangle"], "show": ["sides"]}, {"k": "geoboard", "size": 11, "shapes": [[[0, 0], [5, 0], [1, 3]], [[6, 0], [10, 0], [8, 3]]], "show": ["sides", "angles"]}],
+        [{"k": "shapes2d", "shapes": ["equilateral triangle"], "show": ["sides", "angles"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "angles"]}],
+        [{"k": "shapes2d", "shapes": ["isosceles triangle"], "show": ["sides", "angles"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [2, 4]]], "show": ["sides", "angles"]}],
+        [{"k": "shapes2d", "shapes": ["triangle"], "show": ["sides"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "angles"]}],
+        [{"k": "shapes2d", "shapes": ["isosceles triangle", "scalene triangle", "right triangle", "equilateral triangle"], "show": ["sides", "angles"]}, {"k": "geoboard", "size": 11, "shapes": [[[0, 0], [4, 0], [2, 4]], [[5, 0], [10, 0], [6, 3]]], "show": ["sides", "angles"]}],
+        [{"k": "shapes2d", "shapes": ["triangle"], "show": ["sides"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "angles"]}],
+        [{"k": "geoboard", "size": 6}, {"k": "grid", "cols": 12, "rows": 6}, {"k": "areatiles", "cols": 12, "rows": 6}],
+        [{"k": "geoboard", "size": 6}, {"k": "grid", "cols": 10, "rows": 6}, {"k": "areatiles", "cols": 10, "rows": 6}],
+    ],
+    "exit": [
+        [{"k": "shapes2d", "shapes": ["scalene triangle"], "show": ["sides", "angles"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [5, 0], [1, 3]]], "show": ["sides", "angles"]}],
+        [{"k": "shapes2d", "shapes": ["triangle"], "show": ["sides"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "angles"]}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "array", "rows": 8, "cols": 4, "showTotal": True}, {"k": "array", "rows": 8, "cols": 4, "showTotal": True}),
+        ({"k": "base10", "a": 500, "b": 275, "op": "-", "cols": ["H", "T", "O"]}, {"k": "pvchart", "digits": 500}),
+        ({"k": "geoboard", "size": 6}, {"k": "grid", "cols": 5, "rows": 5}),
+        ({"k": "equalgroups", "groups": 3, "each": 8, "total": 24}, {"k": "equalgroups", "groups": 3, "each": 8, "total": 24}),
+    ],
+    "prereq": [
+        ({"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["triangle"]}),
+        ({"k": "angle", "deg": 90}, {"k": "geoboard", "size": 6}),
+        ({"k": "geoboard", "size": 6, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["square"]}),
+    ],
+    "ido": [
+        ({"k": "geoboard", "size": 9, "shapes": [[[0, 0], [4, 0], [2, 3]], [[5, 0], [8, 0], [8, 3], [5, 3]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["triangle", "square"]}),
+        ({"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [2, 4]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["isosceles triangle"]}),
+        ({"k": "geoboard", "size": 6, "shapes": [[[0, 0], [5, 0], [1, 3]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["scalene triangle"]}),
+    ],
+    "wedo": [
+        ({"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["equilateral triangle"]}),
+        ({"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [0, 3]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["right triangle"]}),
+        ({"k": "geoboard", "size": 11, "shapes": [[[0, 0], [5, 0], [1, 3]], [[6, 0], [10, 0], [8, 3]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["scalene triangle", "equilateral triangle", "isosceles triangle", "right triangle"], "show": ["sides", "angles"]}),
+        ({"k": "grid", "cols": 10, "rows": 6}, {"k": "grid", "cols": 10, "rows": 6}),
+    ],
+    "youdo": [
+        ({"k": "geoboard", "size": 11, "shapes": [[[0, 0], [5, 0], [1, 3]], [[6, 0], [10, 0], [8, 3]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["scalene triangle", "equilateral triangle", "square", "right triangle"], "show": ["sides"]}),
+        ({"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["equilateral triangle"], "show": ["sides", "angles"]}),
+        ({"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [2, 4]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["isosceles triangle"], "show": ["sides", "angles"]}),
+        ({"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["triangle"], "show": ["sides"]}),
+        ({"k": "geoboard", "size": 11, "shapes": [[[0, 0], [4, 0], [2, 4]], [[5, 0], [10, 0], [6, 3]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["isosceles triangle", "scalene triangle", "right triangle", "equilateral triangle"], "show": ["sides", "angles"]}),
+        ({"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["triangle"], "show": ["sides"]}),
+        ({"k": "grid", "cols": 12, "rows": 6}, {"k": "grid", "cols": 12, "rows": 6}),
+        ({"k": "geoboard", "size": 6}, {"k": "grid", "cols": 10, "rows": 6}),
+    ],
+    "exit": [
+        ({"k": "geoboard", "size": 6, "shapes": [[[0, 0], [5, 0], [1, 3]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["scalene triangle"], "show": ["sides", "angles"]}),
+        ({"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [2, 3]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["triangle"], "show": ["sides"]}),
+    ],
+})

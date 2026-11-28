@@ -241,3 +241,81 @@ L["warm4_guides"] = [
                     ideas="Say it with the hand mouth open to 50.", tools=[{"k": "compare", "a": 50, "b": 45}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "array", "rows": 4, "cols": 3, "showTotal": True}, {"k": "countingstick", "step": 3}, {"k": "multchart", "col": 3}],
+        [{"k": "pvchart", "digits": 345}, {"k": "base10", "a": 345, "op": "show", "cols": ["H", "T", "O"]}, {"k": "arrowcards", "n": 345, "split": True}],
+        [{"k": "base10", "a": 46, "b": 27, "op": "+", "cols": ["T", "O"]}, {"k": "column", "op": "+", "a": 46, "b": 27}, {"k": "numberline", "from": 40, "to": 80, "step": 1, "labels": [40, 46, 66, 73, 80], "jumps": [[46, 66, "+20"], [66, 73, "+7"]]}],
+        [{"k": "compare", "a": 50, "b": 45}, {"k": "numberline", "from": 45, "to": 50, "step": 1, "labels": "ends", "marks": [50, 45]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 50}],
+    ],
+    "prereq": [
+        [{"k": "array", "rows": 5, "cols": 3, "showTotal": True}, {"k": "countingstick", "step": 3}, {"k": "multchart", "col": 3}],
+        [{"k": "array", "rows": 8, "cols": 3, "showTotal": True}, {"k": "countingstick", "step": 3}, {"k": "multchart", "col": 3}],
+        [{"k": "counters", "n": 12}, {"k": "array", "rows": 4, "cols": 3, "showTotal": True}, {"k": "equalgroups", "groups": 4, "each": 3, "total": 12}],
+    ],
+    "ido": [
+        [{"k": "equalgroups", "groups": 4, "each": 6, "total": 24}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "countingstick", "step": 6}],
+        [{"k": "array", "rows": 9, "cols": 6, "showTotal": True}, {"k": "countingstick", "step": 6, "ask": [9]}, {"k": "multchart", "col": 6, "hit": [9, 6]}],
+    ],
+    "wedo": [
+        [{"k": "barmodel", "mode": "share", "total": 24, "groups": 6, "each": 4}, {"k": "barbuilder", "story": "Share 24 strawberries into 6 equal groups. How many in each group?", "target": {"mode": "share", "total": 24, "groups": 6, "each": 4}}, {"k": "array", "rows": 6, "cols": 4, "showTotal": True}],
+        [{"k": "array", "rows": 6, "cols": 7, "showTotal": True}, {"k": "countingstick", "step": 7, "ask": [6]}, {"k": "multchart", "col": 7, "hit": [6, 7]}],
+        [{"k": "array", "rows": 3, "cols": 6, "showTotal": True}, {"k": "countingstick", "step": 6, "ask": [3]}, {"k": "multchart", "col": 6, "hit": [3, 6]}],
+    ],
+    "youdo": [
+        [{"k": "equalgroups", "groups": 5, "each": 6, "total": 30}, {"k": "array", "rows": 5, "cols": 6, "showTotal": True}, {"k": "countingstick", "step": 6}],
+        [{"k": "counters", "n": 30}, {"k": "array", "rows": 5, "cols": 6, "showTotal": True}, {"k": "equalgroups", "groups": 5, "each": 6, "total": 30}],
+        [{"k": "array", "rows": 7, "cols": 6, "split": 3, "showTotal": True}, {"k": "countingstick", "step": 6}, {"k": "multchart", "col": 6}],
+        [{"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "countingstick", "step": 6, "ask": [4]}, {"k": "multchart", "col": 6, "hit": [4, 6]}],
+        [{"k": "array", "rows": 8, "cols": 6, "showTotal": True}, {"k": "countingstick", "step": 6, "ask": [8]}, {"k": "multchart", "col": 6, "hit": [8, 6]}],
+        [{"k": "countingstick", "step": 6}, {"k": "numberline", "from": 0, "to": 66, "step": 6}, {"k": "hundred", "end": 100, "multiples": 6}],
+        [{"k": "barmodel", "mode": "share", "total": 42, "groups": 7, "each": 6}, {"k": "barbuilder", "story": "A red ribbon is 6 cm long. A blue ribbon is 7 times as long. How long are the 2 ribbons together?", "target": {"mode": "share", "total": 42, "groups": 7, "each": 6}}, {"k": "array", "rows": 7, "cols": 6, "showTotal": True}],
+        [{"k": "counters", "n": 25}, {"k": "array", "rows": 6, "cols": 4, "showTotal": True}, {"k": "equalgroups", "groups": 6, "each": 4, "total": 25, "remainder": 1}],
+    ],
+    "exit": [
+        [{"k": "array", "rows": 6, "cols": 6, "showTotal": True}, {"k": "countingstick", "step": 6, "ask": [6]}, {"k": "multchart", "col": 6}],
+        [{"k": "array", "rows": 6, "cols": 10, "showTotal": True}, {"k": "countingstick", "step": 6}, {"k": "multchart", "col": 6}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "equalgroups", "groups": 4, "each": 3, "total": 12}, {"k": "array", "rows": 4, "cols": 3, "showTotal": True}),
+        ({"k": "pvchart", "digits": 345}, {"k": "pvchart", "digits": 345}),
+        ({"k": "base10", "a": 46, "b": 27, "op": "+", "cols": ["T", "O"]}, {"k": "numberline", "from": 40, "to": 80, "step": 1, "labels": [40, 46, 66, 73, 80], "jumps": [[46, 66, "+20"], [66, 73, "+7"]]}),
+        ({"k": "base10", "a": 50, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 45, "to": 50, "step": 1, "labels": "ends", "marks": [50, 45]}),
+    ],
+    "prereq": [
+        ({"k": "equalgroups", "groups": 5, "each": 3, "total": 15}, {"k": "array", "rows": 5, "cols": 3, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 8, "each": 3, "total": "?", "answer": 24}, {"k": "array", "rows": 8, "cols": 3, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 4, "each": 3, "total": 12}, {"k": "equalgroups", "groups": 4, "each": 3, "total": 12}),
+    ],
+    "ido": [
+        ({"k": "equalgroups", "groups": 4, "each": 6, "total": 24}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}),
+        ({"k": "array", "rows": 9, "cols": 6, "split": 3, "showTotal": True}, {"k": "array", "rows": 9, "cols": 6, "showTotal": True}),
+    ],
+    "wedo": [
+        ({"k": "equalgroups", "groups": 6, "each": 4, "total": 24}, {"k": "equalgroups", "groups": 6, "each": 4, "total": 24}),
+        ({"k": "array", "rows": 6, "cols": 7, "showTotal": True}, {"k": "array", "rows": 6, "cols": 7, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 3, "each": 6, "total": "?", "answer": 18}, {"k": "array", "rows": 3, "cols": 6, "showTotal": True}),
+    ],
+    "youdo": [
+        ({"k": "equalgroups", "groups": 5, "each": 6, "total": 30}, {"k": "equalgroups", "groups": 5, "each": 6, "total": 30}),
+        ({"k": "equalgroups", "groups": 5, "each": 6, "total": 30}, {"k": "equalgroups", "groups": 5, "each": 6, "total": 30}),
+        ({"k": "array", "rows": 7, "cols": 6, "split": 3, "showTotal": True}, {"k": "array", "rows": 7, "cols": 6, "split": 3, "showTotal": True}),
+        ({"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}),
+        ({"k": "array", "rows": 8, "cols": 6, "showTotal": True}, {"k": "array", "rows": 8, "cols": 6, "showTotal": True}),
+        ({"k": "numberline", "from": 0, "to": 66, "step": 6}, {"k": "numberline", "from": 0, "to": 66, "step": 6}),
+        ({"k": "equalgroups", "groups": 7, "each": 6, "total": 42}, {"k": "barmodel", "mode": "share", "total": 42, "groups": 7, "each": 6}),
+        ({"k": "equalgroups", "groups": 6, "each": 4, "total": 25, "remainder": 1}, {"k": "counters", "n": 25}),
+    ],
+    "exit": [
+        ({"k": "array", "rows": 6, "cols": 6, "showTotal": True}, {"k": "array", "rows": 6, "cols": 6, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 6, "each": 10, "total": 60}, {"k": "barmodel", "mode": "share", "total": 60, "groups": 6, "each": 10}),
+    ],
+})

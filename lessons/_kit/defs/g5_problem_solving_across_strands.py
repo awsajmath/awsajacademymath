@@ -258,3 +258,83 @@ L["warm4_guides"] = [
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]):
     _w["guide"] = _g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# barmodel column coins grid convert jug (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 7, "hit": [8, 7]}, {"k": "array", "rows": 7, "cols": 8}, {"k": "areamodel", "a": 7, "b": 8, "split": [[7], [5, 3]]}],
+        [{"k": "volume", "l": 2, "w": 2, "h": 2, "layers": True}, {"k": "array", "rows": 2, "cols": 2, "showTotal": True}, {"k": "multchart", "col": 2, "hit": [2, 2]}],
+        [{"k": "barmodel", "mode": "share", "total": 250, "groups": 5, "each": 50}, {"k": "equalgroups", "groups": 5, "each": 50, "total": 250}, {"k": "barbuilder", "story": "250 ÷ 5 =", "target": {"mode": "share", "total": 250, "groups": 5, "each": 50, "k": "barmodel"}}],
+        [{"k": "column", "op": "+", "a": "3,600", "b": "2,750"}, {"k": "pvchart", "digits": "3,600", "cols": ["Th", "H", "T", "O"]}, {"k": "base10", "a": 3600, "b": 2750, "op": "+"}],
+    ],
+    "prereq": [
+        [{"k": "convert", "pair": "kg-g"}, {"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "kg"}, "bottom": {"from": 0, "to": 4000, "step": 1000, "label": "g"}, "pairs": [[1, 1000], [2, 2000], [3, 3000], [4, 4000]]}, {"k": "ratiotable", "rows": ["kg", "g"], "pairs": [[1, 1000], [2, 2000], [3, 3000], [4, 4000]], "moves": True}],
+        [{"k": "column", "op": "-", "a": "5.00", "b": "1.75"}, {"k": "coins", "bills": [1, 1, 1, 1, 1]}, {"k": "pvchart", "digits": "5.00", "cols": ["O", "t", "h"]}],
+        [{"k": "grid", "cols": 7, "rows": 5}, {"k": "array", "rows": 5, "cols": 7, "showTotal": True}, {"k": "perimeter", "sides": [7, 5, 7, 5], "show": "both", "units": True}],
+    ],
+    "ido": [
+        [{"k": "barbuilder", "story": "Sara buys 3 books. Each book costs QR 12.50. She pays with QR 50. Find her change.", "target": {"mode": "partwhole", "whole": 50, "parts": [37.5, "?"], "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": 50, "parts": [37.5, "?"]}, {"k": "coins", "bills": [10, 10, 10, 10, 10]}],
+        [{"k": "grid"}, {"k": "array", "rows": 5, "cols": 8, "showTotal": True}, {"k": "multchart", "col": 8, "hit": [5, 8]}],
+        [{"k": "barbuilder", "story": "A jug holds 2 liters. A cup holds 250 ml. How many cups can be filled?", "target": {"mode": "group", "total": 2000, "each": 250, "groups": 8, "k": "barmodel"}}, {"k": "barmodel", "mode": "group", "total": 2000, "each": 250, "groups": 8}, {"k": "convert", "pair": "l-ml", "rows": [1, 2, 3, 4]}],
+    ],
+    "wedo": [
+        [{"k": "barbuilder", "target": {"mode": "equal", "groups": 5, "each": 6, "total": 30, "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 6, "total": 30}, {"k": "equalgroups", "groups": 5, "each": 6, "total": 30}],
+        [{"k": "clock", "time": "8:45", "to": "10:10"}, {"k": "timeline", "start": "8:45", "end": "10:10", "ticks": 5}],
+        [{"k": "volume", "l": 5, "w": 4, "h": 3}, {"k": "array", "rows": 4, "cols": 5, "showTotal": True}, {"k": "multchart", "col": 5, "hit": [4, 5]}],
+        [{"k": "barbuilder", "target": {"mode": "equal", "groups": 5, "each": 6, "total": 30, "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 6, "total": 30}, {"k": "equalgroups", "groups": 5, "each": 6, "total": 30}],
+    ],
+    "youdo": [
+        [{"k": "column", "op": "-", "a": "20.00", "b": "4.75"}, {"k": "coins", "bills": [10, 10]}, {"k": "pvchart", "digits": "20.00", "cols": ["T", "O", "t", "h"]}],
+        [{"k": "barbuilder", "story": "A rope is 3 m long. It is cut into 6 equal pieces. How long is each piece in cm?", "target": {"mode": "share", "total": 300, "groups": 6, "each": 50, "k": "barmodel"}}, {"k": "barmodel", "mode": "share", "total": 300, "groups": 6, "each": 50}, {"k": "convert", "pair": "m-cm"}],
+        [{"k": "barchart", "cats": ["A", "B", "C"], "vals": [6, 8, 10], "step": 2, "max": 12}, {"k": "datatable", "cols": ["A", "B", "C"], "rows": ["Number"], "data": [[6, 8, 10]]}, {"k": "cubes", "towers": [6, 8, 10]}],
+        [{"k": "barbuilder", "story": "4 friends share QR 50 equally. How much does each friend get?", "target": {"mode": "share", "total": 50, "groups": 4, "each": 12.5, "k": "barmodel"}}, {"k": "barmodel", "mode": "share", "total": 50, "groups": 4, "each": 12.5}, {"k": "coins", "bills": [10, 10, 10, 10, 10]}],
+        [{"k": "grid"}, {"k": "array", "rows": 6, "cols": 8, "showTotal": True}, {"k": "multchart", "col": 8, "hit": [6, 8]}],
+        [{"k": "column", "op": "x", "a": 125, "b": 14}, {"k": "calendar", "month": "March", "from": 1, "to": 15}, {"k": "pvchart", "digits": "125", "cols": ["H", "T", "O"]}],
+        [{"k": "column", "op": "-", "a": "3.50", "b": "1.75"}, {"k": "jug", "value": 3500, "max": 4000, "step": 500, "unit": "ml"}, {"k": "pvchart", "digits": "3.50", "cols": ["O", "t", "h"]}],
+        [{"k": "barbuilder", "target": {"mode": "share", "total": 240, "groups": 4, "each": 60, "k": "barmodel"}}, {"k": "barmodel", "mode": "share", "total": 240, "groups": 4, "each": 60}, {"k": "fractionofset", "total": 240, "num": 1, "den": 4}],
+    ],
+    "exit": [
+        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 7.5, "total": 22.5}, {"k": "barbuilder", "story": "3 tickets cost QR 7.50 each. Find the total cost.", "target": {"mode": "equal", "groups": 3, "each": 7.5, "total": 22.5, "k": "barmodel"}}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 200, "parts": [35, "?"], "answer": 165}, {"k": "barbuilder", "story": "A ribbon is 2 m long. 35 cm is cut off. How much is left in cm?", "target": {"mode": "partwhole", "whole": 200, "parts": [35, "?"], "answer": 165, "k": "barmodel"}}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 56, "rows": 8}, {"k": "array", "rows": 7, "cols": 8}),
+        ({"k": "volume", "l": 2, "w": 2, "h": 2, "layers": True}, {"k": "array", "rows": 2, "cols": 2, "showTotal": True}),
+        ({"k": "pvchart", "digits": "250", "cols": ["H", "T", "O"]}, {"k": "barmodel", "mode": "share", "total": 250, "groups": 5, "each": 50}),
+        ({"k": "pvchart", "digits": "3,600", "cols": ["Th", "H", "T", "O"]}, {"k": "numberline", "open": True, "from": 3600, "to": 6350, "jumps": [[3600, 6350, "+2,750"]]}),
+    ],
+    "prereq": [
+        ({"k": "convert", "pair": "kg-g", "rows": [1, 2]}, {"k": "convert", "pair": "kg-g"}),
+        ({"k": "coins", "bills": [1, 1, 1, 1, 1]}, {"k": "numberline", "from": 1.5, "to": 5, "step": 0.25, "labels": "ends", "marks": [1.75, 2, 5]}),
+        ({"k": "areatiles", "cols": 7, "rows": 5}, {"k": "grid", "cols": 7, "rows": 5}),
+    ],
+    "ido": [
+        ({"k": "coins", "bills": [10, 10, 10, 10, 10]}, {"k": "barmodel", "mode": "partwhole", "whole": 50, "parts": [37.5, "?"], "answer": 12.5}),
+        ({"k": "areatiles", "cols": 8, "rows": 5}, {"k": "array", "rows": 5, "cols": 8, "showTotal": True}),
+        ({"k": "jug", "value": 2000, "max": 2000, "step": 250, "unit": "ml"}, {"k": "barmodel", "mode": "group", "total": 2000, "each": 250, "groups": 8}),
+    ],
+    "wedo": [
+        ({"k": "equalgroups", "groups": 5, "each": 6, "total": 30}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 6, "total": 30}),
+        ({"k": "clock", "time": "8:45", "to": "10:10"}, {"k": "timeline", "start": "8:45", "end": "10:10", "ticks": 5}),
+        ({"k": "volume", "l": 5, "w": 4, "h": 3, "layers": True}, {"k": "array", "rows": 4, "cols": 5, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 5, "each": 6, "total": 30}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 6, "total": 30}),
+    ],
+    "youdo": [
+        ({"k": "coins", "bills": [10, 10]}, {"k": "numberline", "from": 4, "to": 20, "step": 1, "labels": "ends", "marks": [4.75, 5, 20]}),
+        ({"k": "convert", "pair": "m-cm", "rows": [1, 3]}, {"k": "barmodel", "mode": "share", "total": 300, "groups": 6, "each": 50}),
+        ({"k": "cubes", "towers": [6, 8, 10]}, {"k": "barchart", "cats": ["A", "B", "C"], "vals": [6, 8, 10], "step": 2, "max": 12}),
+        ({"k": "coins", "bills": [10, 10, 10, 10, 10]}, {"k": "barmodel", "mode": "share", "total": 50, "groups": 4, "each": 12.5}),
+        ({"k": "areatiles", "cols": 8, "rows": 6}, {"k": "array", "rows": 6, "cols": 8, "showTotal": True}),
+        ({"k": "pvchart", "digits": "125", "cols": ["H", "T", "O"]}, {"k": "areamodel", "a": 125, "b": 14, "split": "place"}),
+        ({"k": "jug", "value": 3500, "max": 4000, "step": 500, "unit": "ml"}, {"k": "column", "op": "-", "a": "3.50", "b": "1.75"}),
+        ({"k": "fractionofset", "total": 240, "num": 1, "den": 4}, {"k": "barmodel", "mode": "share", "total": 240, "groups": 4, "each": 60}),
+    ],
+    "exit": [
+        ({"k": "barmodel", "mode": "equal", "groups": 3, "each": 7.5, "total": 22.5}, {"k": "barbuilder", "story": "3 tickets cost QR 7.50 each. Find the total cost.", "target": {"mode": "equal", "groups": 3, "each": 7.5, "total": 22.5, "k": "barmodel"}}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 200, "parts": [35, "?"], "answer": 165}, {"k": "barbuilder", "story": "A ribbon is 2 m long. 35 cm is cut off. How much is left in cm?", "target": {"mode": "partwhole", "whole": 200, "parts": [35, "?"], "answer": 165, "k": "barmodel"}}),
+    ],
+})

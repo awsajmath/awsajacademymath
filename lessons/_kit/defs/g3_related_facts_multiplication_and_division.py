@@ -322,3 +322,83 @@ L["warm4_guides"] = [
                   "“10 ones make 1 ten.”", "Try 45 + 28 first.", [{"k": "pvchart", "digits": 345}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "array", "rows": 7, "cols": 6, "showTotal": True}, {"k": "countingstick", "step": 6, "ask": [7]}, {"k": "multchart", "hit": [7, 6]}],
+        [{"k": "numberline", "from": 20, "to": 60, "step": 1, "labels": [20, 30, 40, 50, 60], "marks": [32, 49]}, {"k": "compare", "a": 32, "b": 49, "towers": True}, {"k": "pvchart", "cols": ["T", "O"], "digits": 32}],
+        [{"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "countingstick", "step": 6, "ask": [4]}, {"k": "multchart", "col": 6, "hit": [4, 6]}],
+        [{"k": "base10", "a": 345, "b": 428, "op": "+", "cols": ["H", "T", "O"]}, {"k": "column", "op": "+", "a": 345, "b": 428}, {"k": "pvchart", "digits": 345}],
+    ],
+    "prereq": [
+        [{"k": "pvchart", "digits": "4", "cols": ["H", "T", "O"]}, {"k": "pvslide", "n": 4, "op": "×", "by": 10}, {"k": "base10", "a": 4, "op": "show", "cols": ["T", "O"]}],
+        [{"k": "pvchart", "digits": "300", "cols": ["H", "T", "O"]}, {"k": "base10", "a": 300, "op": "show", "cols": ["H", "T", "O"]}, {"k": "arrowcards", "n": 300, "split": True}],
+        [{"k": "counters", "n": 15, "rows": 5}, {"k": "array", "rows": 5, "cols": 3, "showTotal": True}],
+    ],
+    "ido": [
+        [{"k": "array", "rows": 3, "cols": 5, "showTotal": True}, {"k": "countingstick", "step": 5, "ask": [3]}, {"k": "multchart", "col": 5, "hit": [3, 5]}],
+        [{"k": "equalgroups", "groups": 3, "each": 6, "total": 18}, {"k": "array", "rows": 3, "cols": 6, "showTotal": True}, {"k": "countingstick", "step": 6}],
+    ],
+    "wedo": [
+        [{"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "countingstick", "step": 6, "ask": [4]}, {"k": "multchart", "hit": [4, 6]}],
+        [{"k": "pvchart", "digits": "360", "cols": ["Th", "H", "T", "O"]}, {"k": "base10", "a": 360, "op": "show", "cols": ["H", "T", "O"]}, {"k": "equalgroups", "groups": 4, "each": 9, "total": 36}],
+        [{"k": "counters", "n": 12, "rows": 4}, {"k": "array", "rows": 4, "cols": 3, "showTotal": True}, {"k": "equalgroups", "groups": 3, "each": 40, "total": 120}],
+        [{"k": "array", "rows": 7, "cols": 3}, {"k": "countingstick", "step": 3, "ask": [7]}, {"k": "multchart", "col": 3, "hit": [7, 3]}],
+    ],
+    "youdo": [
+        [{"k": "array", "rows": 8, "cols": 7, "showTotal": True}, {"k": "multchart", "hit": [8, 7]}],
+        [{"k": "counters", "n": 21, "rows": 7}, {"k": "array", "rows": 7, "cols": 3, "showTotal": True}, {"k": "equalgroups", "groups": 7, "each": 3, "total": 21}],
+        [{"k": "pvchart", "digits": "3500", "cols": ["Th", "H", "T", "O"]}, {"k": "base10", "a": 3500, "op": "show", "cols": ["Th", "H", "T", "O"]}, {"k": "arrowcards", "n": 3500, "split": True}],
+        [{"k": "array", "rows": 6, "cols": 4, "showTotal": True}, {"k": "multchart", "hit": [6, 4]}],
+        [{"k": "array", "rows": 6, "cols": 8, "showTotal": True}, {"k": "multchart", "hit": [6, 8]}],
+        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 400, "total": "?"}, {"k": "barbuilder", "story": "3 machines make toys. Each machine makes 400 toys. The toys are packed into 6 boxes equally. How many toys are in each box?", "target": {"mode": "equal", "groups": 3, "each": 400, "total": "?"}}, {"k": "equalgroups", "groups": 3, "each": 400, "total": "?"}],
+        [{"k": "array", "rows": 9, "cols": 7, "showTotal": True}, {"k": "countingstick", "step": 7, "ask": [9]}, {"k": "multchart", "hit": [9, 7]}],
+        [{"k": "array", "rows": 3, "cols": 9, "showTotal": True}, {"k": "countingstick", "step": 9, "ask": [3]}, {"k": "multchart", "hit": [9, 3]}],
+    ],
+    "exit": [
+        [{"k": "pvchart", "digits": "480", "cols": ["Th", "H", "T", "O"]}, {"k": "base10", "a": 480, "op": "show", "cols": ["H", "T", "O"]}, {"k": "equalgroups", "groups": 8, "each": 6, "total": "?", "answer": 48}],
+        [{"k": "counters", "n": 42, "rows": 6}, {"k": "array", "rows": 6, "cols": 7, "showTotal": True}, {"k": "equalgroups", "groups": 6, "each": 7, "total": 42}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "array", "rows": 7, "cols": 6, "showTotal": True}, {"k": "array", "rows": 7, "cols": 6, "showTotal": True}),
+        ({"k": "numberline", "from": 20, "to": 60, "step": 1, "labels": [20, 30, 40, 50, 60], "marks": [32, 49]}, {"k": "numberline", "from": 20, "to": 60, "step": 1, "labels": [20, 30, 40, 50, 60], "marks": [32, 49]}),
+        ({"k": "areatiles", "cols": 6, "rows": 4}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}),
+        ({"k": "pvchart", "digits": 345}, {"k": "base10", "a": 345, "b": 428, "op": "+", "cols": ["H", "T", "O"]}),
+    ],
+    "prereq": [
+        ({"k": "base10", "a": 4, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "digits": "4", "cols": ["H", "T", "O"]}),
+        ({"k": "base10", "a": 300, "op": "show", "cols": ["H", "T", "O"]}, {"k": "pvchart", "digits": "300", "cols": ["H", "T", "O"]}),
+        ({"k": "base10", "a": 150, "op": "show", "cols": ["H", "T", "O"]}, {"k": "counters", "n": 15, "rows": 5}),
+    ],
+    "ido": [
+        ({"k": "array", "rows": 3, "cols": 5, "showTotal": True}, {"k": "array", "rows": 3, "cols": 5, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 3, "each": 6, "total": 18}, {"k": "array", "rows": 3, "cols": 6, "showTotal": True}),
+    ],
+    "wedo": [
+        ({"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 4, "each": 9, "total": 36}, {"k": "pvchart", "digits": "360", "cols": ["Th", "H", "T", "O"]}),
+        ({"k": "equalgroups", "groups": 3, "each": 40, "total": 120}, {"k": "counters", "n": 12, "rows": 4}),
+        ({"k": "array", "rows": 7, "cols": 3, "showTotal": True}, {"k": "countingstick", "step": 3, "ask": [7]}),
+    ],
+    "youdo": [
+        ({"k": "multchart", "hit": [8, 7]}, {"k": "array", "rows": 8, "cols": 7, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 7, "each": 3, "total": 21}, {"k": "counters", "n": 21, "rows": 7}),
+        ({"k": "pvchart", "digits": "3500", "cols": ["Th", "H", "T", "O"]}, {"k": "base10", "a": 3500, "op": "show", "cols": ["Th", "H", "T", "O"]}),
+        ({"k": "multchart", "hit": [6, 4]}, {"k": "array", "rows": 6, "cols": 4, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 6, "each": 8, "total": "?", "answer": 48}, {"k": "array", "rows": 6, "cols": 8, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 3, "each": 400, "total": "?"}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 400, "total": "?"}),
+        ({"k": "array", "rows": 9, "cols": 7, "showTotal": True}, {"k": "array", "rows": 9, "cols": 7, "showTotal": True}),
+        ({"k": "array", "rows": 9, "cols": 3, "showTotal": True}, {"k": "array", "rows": 3, "cols": 9, "showTotal": True}),
+    ],
+    "exit": [
+        ({"k": "array", "rows": 8, "cols": 6, "showTotal": True}, {"k": "pvchart", "digits": "480", "cols": ["Th", "H", "T", "O"]}),
+        ({"k": "equalgroups", "groups": 6, "each": 7, "total": 42}, {"k": "counters", "n": 42, "rows": 6}),
+    ],
+})

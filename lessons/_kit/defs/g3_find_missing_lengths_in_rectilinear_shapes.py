@@ -241,3 +241,85 @@ L["warm4_guides"] = [
                  "Use 2 ten frames: 1 full frame each.", [{"k": "counters", "n": 20}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "array", "rows": 6, "cols": 4, "showTotal": True}, {"k": "countingstick", "step": 4}, {"k": "multchart", "hit": [6, 4]}],
+        [{"k": "clock", "time": "3:47"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 47, "show": "?", "answer": 47}], "label": "Minutes past the hour"}],
+        [{"k": "base10", "a": 532, "b": 127, "op": "-", "cols": ["H", "T", "O"]}, {"k": "column", "op": "-", "a": 532, "b": 127}, {"k": "pvchart", "digits": 532}],
+        [{"k": "barmodel", "mode": "share", "total": 20, "groups": 2, "each": "?", "answer": 10}, {"k": "array", "rows": 2, "cols": 10, "showTotal": True}, {"k": "sharemat", "total": 20, "groups": 2, "mode": "share", "answer": 10}],
+    ],
+    "prereq": [
+        [{"k": "numberline", "from": 0, "to": 12, "step": 1, "marks": [6, 11], "jumps": [[6, 11, "+5"]]}, {"k": "barmodel", "mode": "partwhole", "whole": 11, "parts": [6, "?"], "answer": 5}, {"k": "column", "op": "-", "a": 11, "b": 6, "mode": "steps"}],
+        [{"k": "partwhole", "whole": 9, "parts": [3, 6]}, {"k": "barmodel", "mode": "partwhole", "whole": 9, "parts": [3, 6]}],
+        [{"k": "ruler", "unit": "cm", "length": 15}, {"k": "shapes2d", "shape": "rectangle", "show": ["sides"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides", "angles"]}],
+    ],
+    "ido": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": 7, "parts": [4, 3], "unit": "cm"}, {"k": "numberline", "from": 0, "to": 7, "step": 1, "labels": "ends", "jumps": [[0, 4, "+4"], [4, 7, "+3"]], "label": "cm"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 8, "parts": [4, "?"], "unit": "cm"}, {"k": "numberline", "from": 0, "to": 8, "step": 1, "labels": "ends", "jumps": [[0, 4, "+4"], [4, 8, "+4"]], "label": "cm"}, {"k": "column", "op": "-", "a": 8, "b": 4, "mode": "steps"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 12, "parts": [7, "?"], "unit": "cm"}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "ends", "jumps": [[0, 7, "+7"], [7, 12, "+5"]], "label": "cm"}, {"k": "column", "op": "-", "a": 12, "b": 7, "mode": "steps"}],
+    ],
+    "wedo": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [6, "?"], "unit": "cm"}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "ends", "jumps": [[0, 6, "+6"], [6, 10, "+4"]], "label": "cm"}, {"k": "column", "op": "-", "a": 10, "b": 6, "mode": "steps"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 9, "parts": [5, 4], "unit": "cm"}, {"k": "numberline", "from": 0, "to": 9, "step": 1, "labels": "ends", "jumps": [[0, 5, "+5"], [5, 9, "+4"]], "label": "cm"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 12, "parts": [5, "?"], "unit": "cm"}, {"k": "grid", "cols": 10, "rows": 8}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "ends", "jumps": [[0, 5, "+5"], [5, 12, "+7"]], "label": "cm"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [2, "?"], "unit": "cm"}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "ends", "jumps": [[0, 2, "+2"], [2, 10, "+8"]], "label": "cm"}, {"k": "column", "op": "-", "a": 10, "b": 2, "mode": "steps"}],
+    ],
+    "youdo": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": 8, "parts": [3, 5], "unit": "cm"}, {"k": "numberline", "from": 0, "to": 8, "step": 1, "labels": "ends", "jumps": [[0, 3, "+3"], [3, 8, "+5"]], "label": "cm"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 9, "parts": [5, "?"], "unit": "cm"}, {"k": "numberline", "from": 0, "to": 9, "step": 1, "labels": "ends", "jumps": [[0, 5, "+5"], [5, 9, "+4"]], "label": "cm"}, {"k": "column", "op": "-", "a": 9, "b": 5, "mode": "steps"}],
+        [{"k": "ruler", "unit": "cm", "length": 15}, {"k": "shapes2d", "shape": "rectangle", "show": ["sides"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides", "angles"]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 13, "parts": [6, 7], "unit": "cm"}, {"k": "numberline", "from": 0, "to": 13, "step": 1, "labels": "ends", "jumps": [[0, 6, "+6"], [6, 13, "+7"]], "label": "cm"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 11, "parts": [4, "?"], "unit": "cm"}, {"k": "numberline", "from": 0, "to": 11, "step": 1, "labels": "ends", "jumps": [[0, 4, "+4"], [4, 11, "+7"]], "label": "cm"}, {"k": "column", "op": "-", "a": 11, "b": 4, "mode": "steps"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 14, "parts": [6, "?"], "unit": "cm"}, {"k": "numberline", "from": 0, "to": 14, "step": 1, "labels": "ends", "jumps": [[0, 6, "+6"], [6, 14, "+8"]], "label": "cm"}, {"k": "column", "op": "-", "a": 14, "b": 6, "mode": "steps"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 15, "parts": [9, "?"], "unit": "cm"}, {"k": "grid", "cols": 10, "rows": 8}, {"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "ends", "jumps": [[0, 9, "+9"], [9, 15, "+6"]], "label": "cm"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 13, "parts": [9, "?"], "unit": "cm"}, {"k": "numberline", "from": 0, "to": 13, "step": 1, "labels": "ends", "jumps": [[0, 9, "+9"], [9, 13, "+4"]], "label": "cm"}, {"k": "column", "op": "-", "a": 13, "b": 9, "mode": "steps"}],
+    ],
+    "exit": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": 6, "parts": [4, "?"], "unit": "cm"}, {"k": "numberline", "from": 0, "to": 6, "step": 1, "labels": "ends", "jumps": [[0, 4, "+4"], [4, 6, "+2"]], "label": "cm"}, {"k": "column", "op": "-", "a": 6, "b": 4, "mode": "steps"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 7, "parts": [4, 3], "unit": "cm"}, {"k": "numberline", "from": 0, "to": 7, "step": 1, "labels": "ends", "jumps": [[0, 4, "+4"], [4, 7, "+3"]], "label": "cm"}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "equalgroups", "groups": 6, "each": 4, "total": 24}, {"k": "array", "rows": 6, "cols": 4, "showTotal": True}),
+        ({"k": "clock", "time": "3:47"}, {"k": "clock", "time": "3:47"}),
+        ({"k": "pvchart", "digits": 532}, {"k": "base10", "a": 532, "b": 127, "op": "-", "cols": ["H", "T", "O"]}),
+        ({"k": "sharemat", "total": 20, "groups": 2, "mode": "share", "answer": 10}, {"k": "barmodel", "mode": "share", "total": 20, "groups": 2, "each": "?", "answer": 10}),
+    ],
+    "prereq": [
+        ({"k": "numberline", "from": 0, "to": 12, "step": 1, "jumps": [[6, 11, "+5"]]}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "marks": [6, 11], "jumps": [[6, 11, "+5"]]}),
+        ({"k": "partwhole", "whole": 9, "parts": [3, 6]}, {"k": "partwhole", "whole": 9, "parts": [3, 6]}),
+        ({"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shape": "rectangle", "show": ["sides"]}),
+    ],
+    "ido": [
+        ({"k": "barmodel", "mode": "partwhole", "whole": 7, "parts": [4, 3], "unit": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": 7, "parts": [4, 3], "unit": "cm"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 8, "parts": [4, "?"], "unit": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": 8, "parts": [4, "?"], "unit": "cm"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 12, "parts": [7, "?"], "unit": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": 12, "parts": [7, "?"], "unit": "cm"}),
+    ],
+    "wedo": [
+        ({"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [6, "?"], "unit": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [6, "?"], "unit": "cm"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 9, "parts": [5, 4], "unit": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": 9, "parts": [5, 4], "unit": "cm"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 12, "parts": [5, "?"], "unit": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": 12, "parts": [5, "?"], "unit": "cm"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [2, "?"], "unit": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [2, "?"], "unit": "cm"}),
+    ],
+    "youdo": [
+        ({"k": "barmodel", "mode": "partwhole", "whole": 8, "parts": [3, 5], "unit": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": 8, "parts": [3, 5], "unit": "cm"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 9, "parts": [5, "?"], "unit": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": 9, "parts": [5, "?"], "unit": "cm"}),
+        ({"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides", "angles"]}, {"k": "ruler", "unit": "cm", "length": 15}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 13, "parts": [6, 7], "unit": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": 13, "parts": [6, 7], "unit": "cm"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 11, "parts": [4, "?"], "unit": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": 11, "parts": [4, "?"], "unit": "cm"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 14, "parts": [6, "?"], "unit": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": 14, "parts": [6, "?"], "unit": "cm"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 15, "parts": [9, "?"], "unit": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": 15, "parts": [9, "?"], "unit": "cm"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 13, "parts": [9, "?"], "unit": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": 13, "parts": [9, "?"], "unit": "cm"}),
+    ],
+    "exit": [
+        ({"k": "barmodel", "mode": "partwhole", "whole": 6, "parts": [4, "?"], "unit": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": 6, "parts": [4, "?"], "unit": "cm"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 7, "parts": [4, 3], "unit": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": 7, "parts": [4, 3], "unit": "cm"}),
+    ],
+})

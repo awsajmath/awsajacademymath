@@ -273,3 +273,85 @@ L["warm4_guides"] = [
                   {"k": "numberline", "from": 25, "to": 75, "step": 5, "jumps": [[28, 30, "+2"], [30, 73, "+43"]]})),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "equalgroups", "groups": 2, "each": 12, "total": 24}, {"k": "array", "rows": 2, "cols": 12, "split": 10}, {"k": "countingstick", "step": 12}],
+        [{"k": "pvchart", "digits": 386}, {"k": "base10", "a": 386, "op": "show", "cols": ["H", "T", "O"]}, {"k": "arrowcards", "n": 386, "split": True}],
+        [{"k": "clock", "time": "3:30"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [{"at": 30, "show": "?", "answer": 30}], "label": "Minutes past the hour"}, {"k": "countingstick", "step": 5, "ask": [6]}],
+        [{"k": "numberline", "from": 25, "to": 75, "step": 5, "jumps": [[28, 30, "+2"], [30, 73, "+43"]]}, {"k": "barmodel", "mode": "partwhole", "whole": 73, "parts": [28, "?"], "answer": 45}, {"k": "column", "op": "-", "a": 73, "b": 28, "mode": "steps"}],
+    ],
+    "prereq": [
+        [{"k": "numberline", "from": 0, "to": 15, "jumps": [[8, 12, "?"]]}, {"k": "partwhole", "whole": 12, "parts": [8, "?"]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [8, 4], "answer": 12}],
+        [{"k": "ruletable", "rule": "+ 5", "inputs": [7], "hideRule": True}, {"k": "numberline", "from": 0, "to": 15, "jumps": [[7, 12, "+5"]]}, {"k": "functionmachine", "input": 7, "rules": ["+ 5"], "output": "?"}],
+        [{"k": "array", "rows": 3, "cols": 4, "showTotal": True}, {"k": "multchart", "col": 4, "row": 3, "hit": [3, 4]}, {"k": "countingstick", "step": 4, "ask": [3]}],
+    ],
+    "ido": [
+        [{"k": "ruletable", "rule": "+ 4", "inputs": [2], "hideRule": True}, {"k": "numberline", "from": 2, "to": 9, "jumps": [[2, 6, "+4"]]}, {"k": "functionmachine", "input": 2, "rules": ["+ 4"], "output": "?"}],
+        [{"k": "ruletable", "rule": "× 5", "inputs": [1, 2, 3, 4], "outputs": [5, 10, 15, 20], "hideRule": True}, {"k": "multchart", "col": 5}, {"k": "numberline", "from": 1, "to": 20, "jumps": [[1, 5, "+4"], [5, 9, "+4"], [9, 13, "+4"], [13, 17, "+4"]]}],
+        [{"k": "ruletable", "rule": "− 3", "inputs": [15, 20], "hideRule": True}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[15, 12, "−3"], [20, 17, "−3"]]}, {"k": "functionmachine", "input": 20, "rules": ["− 3"], "output": "?"}],
+    ],
+    "wedo": [
+        [{"k": "ruletable", "rule": "+ 10", "inputs": [3, 5, 7, 9], "outputs": [13, 15, 17, "?"], "hideRule": True}, {"k": "hundred", "shade": [3, 13, 5, 15, 7, 17, 9, 19]}],
+        [{"k": "ruletable", "rule": "× 3", "inputs": [2, 3, 4, 6], "outputs": [6, 9, 12, "?"], "hideRule": True}, {"k": "multchart", "col": 3}, {"k": "array", "rows": 3, "cols": 6, "showTotal": True}],
+        [{"k": "ruletable", "rule": "× 2", "inputs": [2, 3, 4], "outputs": [4, 6, 8], "hideRule": True}, {"k": "multchart", "col": 2}, {"k": "countingstick", "step": 2}],
+        [{"k": "ruletable", "rule": "× 4", "inputs": [1, 2, 3, 4], "outputs": [4, 8, "?", "?"], "hideRule": True}, {"k": "equalgroups", "groups": 4, "each": 4, "item": "chairs"}, {"k": "multchart", "col": 4}],
+    ],
+    "youdo": [
+        [{"k": "ruletable", "rule": "+ 2", "inputs": [1, 3], "hideRule": True}, {"k": "numberline", "from": 1, "to": 6, "jumps": [[1, 3, "+2"], [3, 5, "+2"]]}, {"k": "functionmachine", "input": 3, "rules": ["+ 2"], "output": "?"}],
+        [{"k": "ruletable", "rule": "+ 5", "inputs": [6, 8], "hideRule": True}, {"k": "numberline", "from": 0, "to": 15, "jumps": [[6, 11, "+5"], [8, 13, "+5"]]}, {"k": "functionmachine", "input": 8, "rules": ["+ 5"], "output": "?"}],
+        [{"k": "ruletable", "rule": "− 2", "inputs": [10, 7], "hideRule": True}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[10, 8, "−2"], [7, 5, "−2"]]}, {"k": "functionmachine", "input": 7, "rules": ["− 2"], "output": "?"}],
+        [{"k": "ruletable", "rule": "× 5", "inputs": [2, 3, 4, 5], "outputs": [10, 15, 20, "?"], "hideRule": True}, {"k": "multchart", "col": 5}, {"k": "countingstick", "step": 5}],
+        [{"k": "ruletable", "rule": "÷ 2", "inputs": [6, 8, 10, 12], "outputs": [3, 4, 5, "?"], "hideRule": True}, {"k": "equalgroups", "groups": 2, "each": 6, "total": 12}, {"k": "multchart", "col": 6, "hit": [2, 6]}],
+        [{"k": "ruletable", "rule": "+ 6", "inputs": [7, 14], "hideRule": True}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[7, 13, "+6"], [14, 20, "+6"]]}, {"k": "functionmachine", "input": 14, "rules": ["+ 6"], "output": "?"}],
+        [{"k": "ruletable", "rule": "× 4", "inputs": [2, 4, 5], "outputs": [8, 16, 20], "hideRule": True}, {"k": "multchart", "col": 4}, {"k": "countingstick", "step": 4}],
+        [{"k": "ruletable", "rule": "× 3", "inputs": [1, 2, 4, 5], "outputs": [3, 6, "?", "?"], "hideRule": True}, {"k": "functionmachine", "input": 4, "rules": ["× 3"], "output": "?"}, {"k": "multchart", "col": 3}],
+    ],
+    "exit": [
+        [{"k": "ruletable", "rule": "+ 7", "inputs": [1, 3, 5, 7], "outputs": [8, 10, 12, "?"], "hideRule": True}, {"k": "functionmachine", "input": 7, "rules": ["+ 7"], "output": "?"}, {"k": "numberline", "from": 1, "to": 14, "jumps": [[1, 8, "+7"]]}],
+        [{"k": "ruletable", "rule": "× 10", "inputs": [1, 2, 3, 4], "outputs": [10, 20, 30, "?"], "hideRule": True}, {"k": "functionmachine", "input": 4, "rules": ["× 10"], "output": "?"}, {"k": "multchart", "col": 10}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "array", "rows": 2, "cols": 12, "split": 10}, {"k": "array", "rows": 2, "cols": 12, "split": 10}),
+        ({"k": "base10", "a": 386, "op": "show", "cols": ["H", "T", "O"]}, {"k": "pvchart", "digits": 386}),
+        ({"k": "clock", "time": "3:30"}, {"k": "clock", "time": "3:30"}),
+        ({"k": "numberline", "from": 25, "to": 75, "step": 5, "jumps": [[28, 30, "+2"], [30, 73, "+43"]]}, {"k": "numberline", "from": 25, "to": 75, "step": 5, "jumps": [[28, 30, "+2"], [30, 73, "+43"]]}),
+    ],
+    "prereq": [
+        ({"k": "partwhole", "whole": 12, "parts": [8, "?"]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [8, 4], "answer": 12}),
+        ({"k": "tenframe", "count": 7, "count2": 5}, {"k": "numberline", "from": 0, "to": 15, "jumps": [[7, 12, "+5"]]}),
+        ({"k": "equalgroups", "groups": 4, "each": 3}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}),
+    ],
+    "ido": [
+        ({"k": "ruletable", "rule": "+ 4", "inputs": [2, 3, 4, 5], "outputs": [6, 7, 8, 9], "hideRule": True}, {"k": "numberline", "from": 2, "to": 9, "jumps": [[2, 6, "+4"]]}),
+        ({"k": "ruletable", "rule": "× 5", "inputs": [1, 2, 3, 4], "outputs": [5, 10, 15, 20], "hideRule": True}, {"k": "multchart", "col": 5}),
+        ({"k": "ruletable", "rule": "− 3", "inputs": [10, 8, 15, 20], "outputs": [7, 5, "?", "?"], "hideRule": False}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[15, 12, "−3"], [20, 17, "−3"]]}),
+    ],
+    "wedo": [
+        ({"k": "ruletable", "rule": "+ 10", "inputs": [3, 5, 7, 9], "outputs": [13, 15, 17, "?"], "hideRule": True}, {"k": "hundred", "shade": [3, 13, 5, 15, 7, 17, 9, 19]}),
+        ({"k": "equalgroups", "groups": 3, "each": 6, "total": "?", "answer": 18}, {"k": "ruletable", "rule": "× 3", "inputs": [2, 3, 4, 6], "outputs": [6, 9, 12, "?"], "hideRule": True}),
+        ({"k": "ruletable", "rule": "× 2", "inputs": [2, 3, 4], "outputs": [4, 6, 8], "hideRule": True}, {"k": "multchart", "col": 2}),
+        ({"k": "ruletable", "rule": "× 4", "inputs": [1, 2, 3, 4], "outputs": [4, 8, "?", "?"], "hideRule": True}, {"k": "ruletable", "rule": "× 4", "inputs": [1, 2, 3, 4], "outputs": [4, 8, "?", "?"], "hideRule": True}),
+    ],
+    "youdo": [
+        ({"k": "ruletable", "rule": "+ 2", "inputs": [1, 2, 3, 4], "outputs": [3, 4, 5, "?"], "hideRule": True}, {"k": "numberline", "from": 1, "to": 6, "jumps": [[1, 3, "+2"], [3, 5, "+2"]]}),
+        ({"k": "ruletable", "rule": "+ 5", "inputs": [2, 4, 6, 8], "outputs": [7, 9, "?", "?"], "hideRule": False}, {"k": "numberline", "from": 0, "to": 15, "jumps": [[6, 11, "+5"], [8, 13, "+5"]]}),
+        ({"k": "ruletable", "rule": "− 2", "inputs": [10, 9, 8, 7], "outputs": [8, 7, 6, "?"], "hideRule": True}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[10, 8, "−2"], [7, 5, "−2"]]}),
+        ({"k": "ruletable", "rule": "× 5", "inputs": [2, 3, 4, 5], "outputs": [10, 15, 20, "?"], "hideRule": True}, {"k": "multchart", "col": 5}),
+        ({"k": "equalgroups", "groups": 2, "each": 6, "total": 12}, {"k": "equalgroups", "groups": 2, "each": 6, "total": 12}),
+        ({"k": "ruletable", "rule": "+ 6", "inputs": [4, "?", 9, "?"], "outputs": [10, 13, 15, 20], "hideRule": False}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[7, 13, "+6"], [14, 20, "+6"]]}),
+        ({"k": "ruletable", "rule": "× 4", "inputs": [2, 4, 5], "outputs": [8, 16, 20], "hideRule": True}, {"k": "multchart", "col": 4}),
+        ({"k": "coins", "bills": [1, 1, 1], "grade": 3}, {"k": "ruletable", "rule": "× 3", "inputs": [1, 2, 4, 5], "outputs": [3, 6, "?", "?"], "hideRule": True}),
+    ],
+    "exit": [
+        ({"k": "ruletable", "rule": "+ 7", "inputs": [1, 3, 5, 7], "outputs": [8, 10, 12, "?"], "hideRule": True}, {"k": "functionmachine", "input": 7, "rules": ["+ 7"], "output": "?"}),
+        ({"k": "ruletable", "rule": "× 10", "inputs": [1, 2, 3, 4], "outputs": [10, 20, 30, "?"], "hideRule": True}, {"k": "functionmachine", "input": 4, "rules": ["× 10"], "output": "?"}),
+    ],
+})

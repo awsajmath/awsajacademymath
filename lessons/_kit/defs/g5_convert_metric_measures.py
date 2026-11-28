@@ -266,3 +266,81 @@ _support(L, {
          support=SC(["Show both numbers with counters on a place value chart.", "Join each column. 10 of a place become 1 of the next place."], ["Column method with each regrouped 1 written above."],
                     "“10 ones make 1 ten, 10 tens make 1 hundred.”", [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "2,346"}, {"k": "column", "op": "+", "a": "2,346", "b": "5,879"}])),
 ])
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# doublenumberline convert pvchart ruler scale (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "array", "rows": 7, "cols": 12, "split": 10, "showTotal": True}, {"k": "multchart", "col": 12, "hit": [7, 12]}, {"k": "areamodel", "a": 7, "b": 12, "split": "place"}],
+        [{"k": "scale", "mode": "dial", "value": 2, "max": 5, "step": 1}, {"k": "convert", "pair": "kg-g", "rows": [1, 2, 3, 4]}],
+        [{"k": "fractionbar", "den": 8, "shaded": 7}, {"k": "fractionstrips", "dens": [1, 8], "shade": {"8": 7}}, {"k": "numberline", "from": 0, "to": 1, "den": 8, "labels": "ends", "marks": [{"at": "7/8", "show": "?", "answer": "7/8"}]}],
+        [{"k": "column", "op": "+", "a": "2,346", "b": "5,879"}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "2,346"}, {"k": "base10", "a": 2346, "b": 5879, "op": "+"}],
+    ],
+    "prereq": [
+        [{"k": "pvchart", "cols": ["Th", "H", "T", "O", "t", "h"], "digits": "3.4"}, {"k": "numberline", "from": 3, "to": 4, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [3.4]}, {"k": "base10", "a": "3.4", "op": "show", "whole": "flat"}],
+        [{"k": "pvchart", "cols": ["Th", "H", "T", "O", "t", "h"], "digits": "2500"}, {"k": "arrowcards", "n": "2500"}, {"k": "numberline", "from": 2000, "to": 3000, "step": 100, "labels": "ends", "marks": [2500]}],
+        [{"k": "convert", "pair": "cm-mm", "rows": [1, 2, 3, 4]}, {"k": "ruler", "unit": "cm", "mm": True}],
+    ],
+    "ido": [
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "km"}, "bottom": {"from": 0, "to": 4000, "step": 1000, "label": "m"}, "pairs": [[1, 1000], [2, 2000], [3, 3000], [4, 4000]]}, {"k": "convert", "pair": "km-m", "rows": [1, 2, 3, 4]}, {"k": "ratiotable", "rows": ["km", "m"], "pairs": [[1, 1000], [2, 2000], [3, 3000], [4, 4000]], "moves": True}],
+        [{"k": "barbuilder", "story": "A bag of flour has a mass of 200 g. Ali buys 3 bags. Find the mass in kg.", "target": {"mode": "equal", "groups": 3, "each": 200, "total": "?", "unit": "g", "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 200, "total": "?", "unit": "g"}, {"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "kg"}, "bottom": {"from": 0, "to": 1000, "step": 1000, "label": "g"}, "pairs": [[0.2, 200], [0.6, 600], [1, 1000]]}],
+    ],
+    "wedo": [
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "kg"}, "bottom": {"from": 0, "to": 4000, "step": 1000, "label": "g"}, "pairs": [[1, 1000], [2, 2000], [3, 3000], [4, 4000]]}, {"k": "convert", "pair": "kg-g"}, {"k": "ratiotable", "rows": ["kg", "g"], "pairs": [[1, 1000], [2, 2000], [3, 3000], [4, 4000]], "moves": True}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "m"}, "bottom": {"from": 0, "to": 300, "step": 100, "label": "cm"}, "pairs": [[1, 100], [2, 200], [2.5, 250], [3, 300]]}, {"k": "convert", "pair": "m-cm", "rows": [1, 2, 2.5, 3]}, {"k": "ratiotable", "rows": ["m", "cm"], "pairs": [[1, 100], [2, 200], [2.5, 250], [3, 300]], "moves": True}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "m"}, "bottom": {"from": 0, "to": 200, "step": 100, "label": "cm"}, "pairs": [[1, 100], [1.5, 150]]}, {"k": "convert", "pair": "m-cm", "rows": [1, 1.5]}, {"k": "ratiotable", "rows": ["m", "cm"], "pairs": [[1, 100], [1.5, 150]], "moves": True}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "km"}, "bottom": {"from": 0, "to": 4000, "step": 1000, "label": "m"}, "pairs": [[1, 1000], [2, 2000], [3, 3000], [4, 4000]]}, {"k": "convert", "pair": "km-m"}, {"k": "ratiotable", "rows": ["km", "m"], "pairs": [[1, 1000], [2, 2000], [3, 3000], [4, 4000]], "moves": True}],
+    ],
+    "youdo": [
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 7, "step": 1, "label": "km"}, "bottom": {"from": 0, "to": 7000, "step": 1000, "label": "m"}, "pairs": [[1, 1000], [2, 2000], [7, 7000]]}, {"k": "convert", "pair": "km-m", "rows": [1, 2, 7]}, {"k": "ratiotable", "rows": ["km", "m"], "pairs": [[1, 1000], [2, 2000], [7, 7000]], "moves": True}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 5, "step": 1, "label": "kg"}, "bottom": {"from": 0, "to": 5000, "step": 1000, "label": "g"}, "pairs": [[1, 1000], [5, 5000]]}, {"k": "convert", "pair": "kg-g", "rows": [1, 5]}, {"k": "ratiotable", "rows": ["kg", "g"], "pairs": [[1, 1000], [5, 5000]], "moves": True}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 8, "step": 1, "label": "cm"}, "bottom": {"from": 0, "to": 80, "step": 10, "label": "mm"}, "pairs": [[8, 80]]}, {"k": "convert", "pair": "cm-mm", "rows": [8]}, {"k": "ratiotable", "rows": ["cm", "mm"], "pairs": [[8, 80]], "moves": True}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "kg"}, "bottom": {"from": 0, "to": 3000, "step": 1000, "label": "g"}, "pairs": [[1, 1000], [2.5, 2500]]}, {"k": "convert", "pair": "kg-g", "rows": [1, 2.5]}, {"k": "pvchart", "cols": ["Th", "H", "T", "O", "t", "h"], "digits": "2.5"}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "km"}, "bottom": {"from": 0, "to": 4000, "step": 1000, "label": "m"}, "pairs": [[1, 1000], [2, 2000], [3, 3000], [4, 4000]]}, {"k": "convert", "pair": "km-m"}, {"k": "ratiotable", "rows": ["km", "m"], "pairs": [[1, 1000], [2, 2000], [3, 3000], [4, 4000]], "moves": True}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "m"}, "bottom": {"from": 0, "to": 200, "step": 100, "label": "cm"}, "pairs": [[1.5, 150]]}, {"k": "convert", "pair": "m-cm", "rows": [1.5]}, {"k": "ratiotable", "rows": ["m", "cm"], "pairs": [[1.5, 150]], "moves": True}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "t"}, "bottom": {"from": 0, "to": 2000, "step": 1000, "label": "kg"}, "pairs": [[1, 1000], [1.3, 1300]]}, {"k": "convert", "from": "t", "to": "kg", "factor": 1000, "rows": [1, 1.3]}, {"k": "pvchart", "cols": ["M", "HTh", "TTh", "Th", "H", "T", "O"], "digits": "1300"}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "m"}, "bottom": {"from": 0, "to": 200, "step": 100, "label": "cm"}, "pairs": [[1.05, 105]]}, {"k": "convert", "pair": "m-cm", "rows": [1.05]}, {"k": "ratiotable", "rows": ["m", "cm"], "pairs": [[1.05, 105]], "moves": True}],
+    ],
+    "exit": [
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "km"}, "bottom": {"from": 0, "to": 4000, "step": 1000, "label": "m"}, "pairs": [[1, 1000], [4, 4000]]}, {"k": "convert", "pair": "km-m", "rows": [1, 4]}, {"k": "ratiotable", "rows": ["km", "m"], "pairs": [[1, 1000], [4, 4000]], "moves": True}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "m"}, "bottom": {"from": 0, "to": 200, "step": 100, "label": "cm"}, "pairs": [[1, 100], [1.5, 150]]}, {"k": "convert", "pair": "m-cm", "rows": [1, 1.5]}, {"k": "ratiotable", "rows": ["m", "cm"], "pairs": [[1, 100], [1.5, 150]], "moves": True}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 84, "rows": 12}, {"k": "areamodel", "a": 7, "b": 12, "split": "place"}),
+        ({"k": "scale", "mode": "dial", "value": 2, "max": 5, "step": 1}, {"k": "convert", "pair": "kg-g", "rows": [1, 2, 3, 4]}),
+        ({"k": "fractionstrips", "dens": [1, 8], "shade": {"8": 7}}, {"k": "fractionbar", "den": 8, "shaded": 7}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "2,346"}, {"k": "column", "op": "+", "a": "2,346", "b": "5,879"}),
+    ],
+    "prereq": [
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O", "t", "h"], "digits": "3.4"}, {"k": "numberline", "from": 3, "to": 4, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [3.4]}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O", "t", "h"], "digits": "2500"}, {"k": "numberline", "from": 2000, "to": 3000, "step": 100, "labels": "ends", "marks": [2500]}),
+        ({"k": "ruler", "unit": "cm", "length": 30, "mm": True}, {"k": "convert", "pair": "cm-mm", "rows": [1, 2, 3, 4]}),
+    ],
+    "ido": [
+        ({"k": "convert", "pair": "km-m", "rows": [1, 4]}, {"k": "convert", "pair": "km-m", "rows": [1, 2, 3, 4]}),
+        ({"k": "scale", "mode": "dial", "value": 600, "max": 1000, "step": 100}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 200, "total": "?", "unit": "g"}),
+    ],
+    "wedo": [
+        ({"k": "convert", "pair": "kg-g", "rows": [1]}, {"k": "convert", "pair": "kg-g"}),
+        ({"k": "convert", "pair": "km-m", "rows": [1, 3.4]}, {"k": "convert", "pair": "m-cm", "rows": [1, 2, 2.5, 3]}),
+        ({"k": "convert", "pair": "m-cm", "rows": [1, 1.5]}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "m"}, "bottom": {"from": 0, "to": 200, "step": 100, "label": "cm"}, "pairs": [[1, 100], [1.5, 150]]}),
+        ({"k": "convert", "pair": "km-m", "rows": [1, 3]}, {"k": "convert", "pair": "km-m"}),
+    ],
+    "youdo": [
+        ({"k": "convert", "pair": "km-m", "rows": [1, 2]}, {"k": "convert", "pair": "km-m", "rows": [1, 2, 7]}),
+        ({"k": "convert", "pair": "kg-g", "rows": [1, 5]}, {"k": "doublenumberline", "top": {"from": 0, "to": 5, "step": 1, "label": "kg"}, "bottom": {"from": 0, "to": 5000, "step": 1000, "label": "g"}, "pairs": [[1, 1000], [5, 5000]]}),
+        ({"k": "convert", "pair": "cm-mm", "rows": [1, 8]}, {"k": "convert", "pair": "cm-mm", "rows": [8]}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O", "t", "h"], "digits": "2.5"}, {"k": "convert", "pair": "kg-g", "rows": [1, 2.5]}),
+        ({"k": "convert", "pair": "km-m", "rows": [1]}, {"k": "convert", "pair": "km-m"}),
+        ({"k": "convert", "pair": "m-cm", "rows": [1, 1.5]}, {"k": "convert", "pair": "m-cm", "rows": [1.5]}),
+        ({"k": "pvchart", "cols": ["M", "HTh", "TTh", "Th", "H", "T", "O"], "digits": "1300"}, {"k": "convert", "from": "t", "to": "kg", "factor": 1000, "rows": [1, 1.3]}),
+        ({"k": "convert", "from": "m", "to": "mm", "factor": 1000, "rows": [1, 1.05]}, {"k": "convert", "pair": "m-cm", "rows": [1.05]}),
+    ],
+    "exit": [
+        ({"k": "convert", "pair": "km-m", "rows": [1, 4]}, {"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "km"}, "bottom": {"from": 0, "to": 4000, "step": 1000, "label": "m"}, "pairs": [[1, 1000], [4, 4000]]}),
+        ({"k": "convert", "pair": "m-cm", "rows": [1, 1.5]}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "m"}, "bottom": {"from": 0, "to": 200, "step": 100, "label": "cm"}, "pairs": [[1, 100], [1.5, 150]]}),
+    ],
+})

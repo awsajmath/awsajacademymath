@@ -304,3 +304,85 @@ for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 # Off-grade audit (27 Nov): restored and adapted (Tim: "as long as it does not add to our CCSS gaps"): 3-digit numbers within
 # one thousand (3.NBT.A.2), back on the Grade 3 calendar (qa/OFFGRADE_27nov.md, "Restored and adapted").
 hto(L)
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "array", "rows": 8, "cols": 4, "showTotal": True}, {"k": "countingstick", "step": 4, "ask": [8]}, {"k": "multchart", "hit": [8, 4]}],
+        [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "347"}, {"k": "base10", "a": 347, "op": "show", "cols": ["H", "T", "O"]}, {"k": "arrowcards", "n": 347, "split": True}],
+        [{"k": "base10", "a": 58, "b": 36, "op": "+", "cols": ["T", "O"]}, {"k": "column", "op": "+", "a": 58, "b": 36}, {"k": "numberline", "from": 50, "to": 100, "step": 1, "labels": [50, 58, 88, 94, 100], "jumps": [[58, 88, "+30"], [88, 94, "+6"]]}],
+        [{"k": "grid", "cols": 7, "rows": 7}, {"k": "areatiles", "cols": 7, "rows": 7}, {"k": "geoboard", "size": 6}],
+    ],
+    "prereq": [
+        [{"k": "base10", "a": 42, "op": "show", "cols": ["T", "O"]}, {"k": "column", "op": "-", "a": "42", "b": "18", "mode": "steps"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "42"}],
+        [{"k": "base10", "a": 100, "op": "show", "cols": ["H", "T", "O"]}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "100"}, {"k": "arrowcards", "n": 100, "split": True}],
+        [{"k": "column", "op": "-", "a": "435", "b": "268", "mode": "steps"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 167}],
+    ],
+    "ido": [
+        [{"k": "base10", "a": 435, "op": "show", "cols": ["H", "T", "O"]}, {"k": "column", "op": "-", "a": "435", "b": "268", "mode": "steps"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "435"}],
+        [{"k": "base10", "a": 402, "op": "show", "cols": ["H", "T", "O"]}, {"k": "column", "op": "-", "a": "402", "b": "119", "mode": "steps"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "402"}],
+        [{"k": "base10", "a": 500, "op": "show", "cols": ["H", "T", "O"]}, {"k": "column", "op": "-", "a": "500", "b": "174", "mode": "steps"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "500"}],
+    ],
+    "wedo": [
+        [{"k": "base10", "a": 461, "op": "show", "cols": ["H", "T", "O"]}, {"k": "column", "op": "-", "a": "461", "b": "278", "mode": "steps"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "461"}],
+        [{"k": "column", "op": "-", "a": "435", "b": "136", "mode": "steps"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 299}],
+        [{"k": "base10", "a": 413, "op": "show", "cols": ["H", "T", "O"]}, {"k": "column", "op": "-", "a": "413", "b": "234", "mode": "steps"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "413"}],
+        [{"k": "base10", "a": 415, "b": 417, "op": "+", "cols": ["H", "T", "O"]}, {"k": "column", "op": "-", "a": "832", "b": "417", "mode": "steps"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 415}],
+    ],
+    "youdo": [
+        [{"k": "base10", "a": 725, "op": "show", "cols": ["H", "T", "O"]}, {"k": "column", "op": "-", "a": "725", "b": "436", "mode": "steps"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "725"}],
+        [{"k": "base10", "a": 112, "op": "show", "cols": ["H", "T", "O"]}, {"k": "column", "op": "-", "a": "112", "b": "398", "mode": "steps"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "112"}],
+        [{"k": "base10", "a": 654, "op": "show", "cols": ["H", "T", "O"]}, {"k": "column", "op": "-", "a": "654", "b": "178", "mode": "steps"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "654"}],
+        [{"k": "base10", "a": 502, "op": "show", "cols": ["H", "T", "O"]}, {"k": "column", "op": "-", "a": "502", "b": "263", "mode": "steps"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "502"}],
+        [{"k": "base10", "a": 910, "op": "show", "cols": ["H", "T", "O"]}, {"k": "column", "op": "-", "a": "910", "b": "456", "mode": "steps"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "910"}],
+        [{"k": "base10", "a": 803, "op": "show", "cols": ["H", "T", "O"]}, {"k": "column", "op": "-", "a": "803", "b": "447", "mode": "steps"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "803"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 900, "parts": [258, 258, "?"], "unit": "ml"}, {"k": "barbuilder", "story": "A jug has 900 ml of juice. Mo fills 2 glasses. Each glass has 258 ml. How much juice is left in the jug?", "target": {"mode": "partwhole", "whole": 900, "parts": [258, 258, "?"], "unit": "ml"}}, {"k": "column", "op": "-", "a": "900", "b": "516", "mode": "steps"}],
+        [{"k": "base10", "a": 135, "b": 276, "op": "+", "cols": ["H", "T", "O"]}, {"k": "column", "op": "-", "a": "803", "b": "456", "mode": "steps"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 135}],
+    ],
+    "exit": [
+        [{"k": "base10", "a": 634, "op": "show", "cols": ["H", "T", "O"]}, {"k": "column", "op": "-", "a": "634", "b": "275", "mode": "steps"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "634"}],
+        [{"k": "base10", "a": 702, "op": "show", "cols": ["H", "T", "O"]}, {"k": "column", "op": "-", "a": "702", "b": "128", "mode": "steps"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "702"}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "array", "rows": 8, "cols": 4, "showTotal": True}, {"k": "array", "rows": 8, "cols": 4, "showTotal": True}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "347"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "347"}),
+        ({"k": "base10", "a": 58, "b": 36, "op": "+", "cols": ["T", "O"]}, {"k": "numberline", "from": 50, "to": 100, "step": 1, "labels": [50, 58, 88, 94, 100], "jumps": [[58, 88, "+30"], [88, 94, "+6"]]}),
+        ({"k": "geoboard", "size": 6}, {"k": "grid", "cols": 7, "rows": 7}),
+    ],
+    "prereq": [
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "42"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "42"}),
+        ({"k": "base10", "a": 100, "op": "show", "cols": ["H", "T", "O"]}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "100"}),
+        ({"k": "column", "op": "-", "a": "435", "b": "268", "mode": "steps"}, {"k": "column", "op": "-", "a": "435", "b": "268", "mode": "steps"}),
+    ],
+    "ido": [
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "435"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "435"}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "402"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "402"}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "500"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "500"}),
+    ],
+    "wedo": [
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "461"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "461"}),
+        ({"k": "column", "op": "-", "a": "435", "b": "136", "mode": "steps"}, {"k": "column", "op": "-", "a": "435", "b": "136", "mode": "steps"}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "413"}, {"k": "base10", "a": 413, "op": "show", "cols": ["H", "T", "O"]}),
+        ({"k": "column", "op": "-", "a": "832", "b": "417", "mode": "steps"}, {"k": "base10", "a": 415, "b": 417, "op": "+", "cols": ["H", "T", "O"]}),
+    ],
+    "youdo": [
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "725"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "725"}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "112"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "112"}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "654"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "654"}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "502"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "502"}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "910"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "910"}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "803"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "803"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 900, "parts": [258, 258, "?"], "unit": "ml", "answer": 384}, {"k": "barmodel", "mode": "partwhole", "whole": 900, "parts": [258, 258, "?"], "unit": "ml"}),
+        ({"k": "column", "op": "-", "a": "401", "b": "276", "mode": "steps"}, {"k": "base10", "a": 135, "b": 276, "op": "+", "cols": ["H", "T", "O"]}),
+    ],
+    "exit": [
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "634"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "634"}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "702"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "702"}),
+    ],
+})

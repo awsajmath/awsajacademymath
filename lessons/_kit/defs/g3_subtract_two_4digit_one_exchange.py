@@ -255,3 +255,85 @@ done(L, warm=[
 # Off-grade audit (27 Nov): restored and adapted (Tim: "as long as it does not add to our CCSS gaps"): 3-digit numbers within
 # 1,000 (3.NBT.A.2), back on the Grade 3 calendar (qa/OFFGRADE_27nov.md, "Restored and adapted").
 hto(L)
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "array", "rows": 9, "cols": 6, "showTotal": True}, {"k": "countingstick", "step": 6, "ask": [9]}, {"k": "multchart", "col": 6, "hit": [9, 6]}],
+        [{"k": "coins", "bills": [1, 1], "coins": [50, 10], "grade": 3}, {"k": "numberline", "from": 0, "to": 260, "step": 10, "labels": "ends", "jumps": [[0, 100, "+100"], [100, 200, "+100"], [200, 250, "+50"], [250, 260, "+10"]], "label": "dh"}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 300, "step": 100, "label": "dh"}, "pairs": [["QR 2 and 60 dh", "?"]], "answers": [260]}],
+        [{"k": "fractionbar", "den": 6, "shaded": 6}, {"k": "fractionstrips", "dens": [1, 6], "shade": {"6": 6}}, {"k": "numberline", "from": 0, "to": 1, "den": 6, "labels": "ends", "marks": [{"at": "6/6", "show": "?"}]}],
+        [{"k": "base10", "a": 648, "b": 275, "op": "+", "cols": ["H", "T", "O"]}, {"k": "column", "op": "+", "a": 648, "b": 275, "mode": "steps"}, {"k": "pvchart", "digits": 923}],
+    ],
+    "prereq": [
+        [{"k": "base10", "a": 57, "b": 28, "op": "-", "cols": ["T", "O"]}, {"k": "column", "a": 57, "b": 28, "op": "-"}, {"k": "pvchart", "digits": 57}],
+        [{"k": "base10", "a": 10, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 10}, {"k": "arrowcards", "n": 10, "split": True}],
+        [{"k": "base10", "a": 100, "op": "show", "cols": ["H", "T", "O"]}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 100}, {"k": "arrowcards", "n": 100, "split": True}],
+    ],
+    "ido": [
+        [{"k": "base10", "a": 454, "b": 182, "op": "-", "cols": ["H", "T", "O"]}, {"k": "column", "a": 454, "b": 182, "op": "-"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 454}],
+        [{"k": "base10", "a": 829, "b": 145, "op": "-", "cols": ["H", "T", "O"]}, {"k": "column", "a": 829, "b": 145, "op": "-"}, {"k": "pvchart", "digits": 829}],
+        [{"k": "base10", "a": 472, "b": 238, "op": "-", "cols": ["H", "T", "O"]}, {"k": "column", "a": 472, "b": 238, "op": "-"}, {"k": "pvchart", "digits": 472}],
+    ],
+    "wedo": [
+        [{"k": "base10", "a": 346, "b": 125, "op": "-", "cols": ["H", "T", "O"]}, {"k": "column", "a": 346, "b": 125, "op": "-"}, {"k": "pvchart", "digits": 346}],
+        [{"k": "base10", "a": 583, "b": 264, "op": "-", "cols": ["H", "T", "O"]}, {"k": "column", "a": 583, "b": 264, "op": "-"}, {"k": "pvchart", "digits": 583}],
+        [{"k": "base10", "a": 364, "b": 82, "op": "-", "cols": ["H", "T", "O"]}, {"k": "column", "a": 364, "b": 82, "op": "-"}, {"k": "pvchart", "digits": 364}],
+        [{"k": "base10", "a": 450, "b": 280, "op": "-", "cols": ["H", "T", "O"]}, {"k": "column", "a": 450, "b": 280, "op": "-"}, {"k": "pvchart", "digits": 450}],
+    ],
+    "youdo": [
+        [{"k": "base10", "a": 476, "b": 158, "op": "-", "cols": ["H", "T", "O"]}, {"k": "column", "a": 476, "b": 158, "op": "-"}, {"k": "pvchart", "digits": 476}],
+        [{"k": "base10", "a": 629, "b": 472, "op": "-", "cols": ["H", "T", "O"]}, {"k": "column", "a": 629, "b": 472, "op": "-"}, {"k": "pvchart", "digits": 629}],
+        [{"k": "base10", "a": 835, "b": 416, "op": "-", "cols": ["H", "T", "O"]}, {"k": "column", "a": 835, "b": 416, "op": "-"}, {"k": "pvchart", "digits": 835}],
+        [{"k": "base10", "a": 527, "b": 62, "op": "-", "cols": ["H", "T", "O"]}, {"k": "column", "a": 527, "b": 62, "op": "-"}, {"k": "pvchart", "digits": 527}],
+        [{"k": "base10", "a": 467, "b": 148, "op": "-", "cols": ["H", "T", "O"]}, {"k": "column", "a": 467, "b": 148, "op": "-"}, {"k": "pvchart", "digits": 467}],
+        [{"k": "base10", "a": 436, "b": 218, "op": "-", "cols": ["H", "T", "O"]}, {"k": "column", "a": 436, "b": 218, "op": "-"}, {"k": "pvchart", "digits": 436}],
+        [{"k": "barmodel", "mode": "partwhole", "parts": [226, 315, "?"], "whole": 852}, {"k": "barbuilder", "story": "A farm has 852 eggs. It sells 226 eggs on Monday. It sells 315 eggs on Tuesday. How many eggs are left?", "target": {"mode": "partwhole", "parts": [226, 315, "?"], "whole": 852}}, {"k": "column", "a": 852, "b": 226, "op": "-"}],
+        [{"k": "base10", "a": 862, "b": 318, "op": "-", "cols": ["H", "T", "O"]}, {"k": "column", "a": 862, "b": 318, "op": "-"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 862}],
+    ],
+    "exit": [
+        [{"k": "base10", "a": 361, "b": 255, "op": "-", "cols": ["H", "T", "O"]}, {"k": "column", "a": 361, "b": 255, "op": "-"}, {"k": "pvchart", "digits": 361}],
+        [{"k": "base10", "a": 100, "op": "show", "cols": ["H", "T", "O"]}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 100}, {"k": "arrowcards", "n": 100, "split": True}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "array", "rows": 9, "cols": 6, "showTotal": True}, {"k": "array", "rows": 9, "cols": 6, "showTotal": True}),
+        ({"k": "coins", "bills": [1, 1], "coins": [50, 10], "grade": 3}, {"k": "numberline", "from": 0, "to": 260, "step": 10, "labels": "ends", "jumps": [[0, 100, "+100"], [100, 200, "+100"], [200, 250, "+50"], [250, 260, "+10"]], "label": "dh"}),
+        ({"k": "paperfold", "shape": "strip", "parts": 6, "shade": 6}, {"k": "fractionbar", "den": 6, "shaded": 6}),
+        ({"k": "base10", "a": 648, "b": 275, "op": "+", "cols": ["H", "T", "O"]}, {"k": "pvchart", "digits": 923}),
+    ],
+    "prereq": [
+        ({"k": "pvchart", "digits": 57}, {"k": "pvchart", "digits": 57}),
+        ({"k": "base10", "a": 10, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 10}),
+        ({"k": "base10", "a": 100, "op": "show", "cols": ["H", "T", "O"]}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 100}),
+    ],
+    "ido": [
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": 454}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 454}),
+        ({"k": "pvchart", "digits": 829}, {"k": "pvchart", "digits": 829}),
+        ({"k": "pvchart", "digits": 472}, {"k": "pvchart", "digits": 472}),
+    ],
+    "wedo": [
+        ({"k": "pvchart", "digits": 346}, {"k": "pvchart", "digits": 346}),
+        ({"k": "pvchart", "digits": 583}, {"k": "pvchart", "digits": 583}),
+        ({"k": "column", "op": "-", "a": 364, "b": 82, "mode": "steps"}, {"k": "column", "a": 364, "b": 82, "op": "-"}),
+        ({"k": "pvchart", "digits": 450}, {"k": "pvchart", "digits": 450}),
+    ],
+    "youdo": [
+        ({"k": "pvchart", "digits": 476}, {"k": "pvchart", "digits": 476}),
+        ({"k": "pvchart", "digits": 629}, {"k": "pvchart", "digits": 629}),
+        ({"k": "pvchart", "digits": 835}, {"k": "pvchart", "digits": 835}),
+        ({"k": "pvchart", "digits": 527}, {"k": "pvchart", "digits": 527}),
+        ({"k": "pvchart", "digits": 467}, {"k": "pvchart", "digits": 467}),
+        ({"k": "pvchart", "digits": 436}, {"k": "pvchart", "digits": 436}),
+        ({"k": "barmodel", "mode": "partwhole", "parts": [226, 315, "?"], "whole": 852}, {"k": "barmodel", "mode": "partwhole", "parts": [226, 315, "?"], "whole": 852}),
+        ({"k": "column", "op": "-", "a": 862, "b": 318, "mode": "steps"}, {"k": "column", "a": 862, "b": 318, "op": "-"}),
+    ],
+    "exit": [
+        ({"k": "pvchart", "digits": 361}, {"k": "pvchart", "digits": 361}),
+        ({"k": "base10", "a": 100, "op": "show", "cols": ["H", "T", "O"]}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 100}),
+    ],
+})

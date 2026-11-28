@@ -264,3 +264,83 @@ L["warm4_guides"] = [
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]):
     _w["guide"] = _g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# perimeter array grid areatiles (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "array", "rows": 7, "cols": 12, "split": 10}, {"k": "multchart", "col": 7}, {"k": "areamodel", "a": 12, "b": 7, "split": "place"}],
+        [{"k": "convert", "pair": "ft-in", "rows": [1, 2, 3]}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 12, "total": 36, "unit": "inches"}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "ft"}, "bottom": {"from": 0, "to": 36, "step": 12, "label": "in"}, "pairs": [[1, 12], [2, 24], [3, 36]]}],
+        [{"k": "decimalgrid", "shaded": 25}, {"k": "fractionbar", "den": 4, "shaded": 1}, {"k": "pvchart", "digits": "0.25", "cols": ["O", "t", "h"]}],
+        [{"k": "column", "op": "x", "a": 345, "b": 6}, {"k": "pvchart", "digits": 345, "cols": ["Th", "H", "T", "O"]}, {"k": "base10", "a": 345, "op": "show"}],
+    ],
+    "prereq": [
+        [{"k": "perimeter", "sides": [5, 4, 5, 4], "show": "both", "units": True}, {"k": "array", "rows": 4, "cols": 5, "showTotal": True}, {"k": "areatiles", "cols": 5, "rows": 4}],
+        [{"k": "perimeter", "sides": [7, 6, 7, 6], "show": "both", "units": True}, {"k": "array", "rows": 6, "cols": 7, "showTotal": True}, {"k": "grid", "cols": 7, "rows": 6}],
+        [{"k": "perimeter", "sides": [6, 4, 6, 4], "show": "both", "units": True}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "grid", "cols": 6, "rows": 4}],
+    ],
+    "ido": [
+        [{"k": "perimeter", "sides": [6, 4, 6, 4], "show": "both", "units": True}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "grid", "cols": 8, "rows": 6}],
+        [{"k": "perimeter", "sides": [8, 7, 8, 7], "show": "both", "units": True}, {"k": "array", "rows": 7, "cols": 8, "showTotal": True}, {"k": "grid", "cols": 8, "rows": 7}],
+        [{"k": "perimeter", "sides": [8, 4, 8, 4], "show": "both", "units": True}, {"k": "array", "rows": 4, "cols": 8, "showTotal": True}, {"k": "areatiles", "cols": 8, "rows": 4}],
+    ],
+    "wedo": [
+        [{"k": "perimeter", "sides": [7, 5, 7, 5], "show": "both", "units": True}, {"k": "array", "rows": 5, "cols": 7, "showTotal": True}, {"k": "grid", "cols": 9, "rows": 7}],
+        [{"k": "perimeter", "sides": [9, 7, 9, 7], "show": "both", "units": True}, {"k": "array", "rows": 7, "cols": 9, "showTotal": True}, {"k": "grid", "cols": 9, "rows": 7}],
+        [{"k": "perimeter", "sides": [8, 5, 8, 5], "show": "both", "units": True}, {"k": "array", "rows": 2, "cols": 6, "showTotal": True}, {"k": "grid", "cols": 8, "rows": 5}],
+        [{"k": "perimeter", "sides": [6, 6, 6, 6], "show": "both", "units": True}, {"k": "array", "rows": 5, "cols": 5, "showTotal": True}, {"k": "grid", "cols": 6, "rows": 6}],
+    ],
+    "youdo": [
+        [{"k": "perimeter", "sides": [8, 3, 8, 3], "show": "both", "units": True}, {"k": "array", "rows": 3, "cols": 8, "showTotal": True}, {"k": "grid", "cols": 10, "rows": 5}],
+        [{"k": "perimeter", "sides": [5, 5, 5, 5], "show": "both", "units": True}, {"k": "array", "rows": 5, "cols": 5, "showTotal": True}, {"k": "grid", "cols": 7, "rows": 7}],
+        [{"k": "perimeter", "sides": [6, 4, 6, 4], "show": "both", "units": True}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "grid", "cols": 6, "rows": 4}],
+        [{"k": "perimeter", "sides": [9, 7, 9, 7], "show": "both", "units": True}, {"k": "array", "rows": 7, "cols": 9, "showTotal": True}, {"k": "grid", "cols": 9, "rows": 7}],
+        [{"k": "perimeter", "sides": [9, 4, 9, 4], "show": "both", "units": True}, {"k": "array", "rows": 4, "cols": 9, "showTotal": True}, {"k": "areatiles", "cols": 9, "rows": 4}],
+        [{"k": "perimeter", "sides": [6, 4, 6, 4], "show": "both", "units": True}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "areatiles", "cols": 6, "rows": 4}],
+        [{"k": "perimeter", "sides": [10, 10, 10, 10], "show": "both", "units": True}, {"k": "array", "rows": 10, "cols": 10, "showTotal": True}, {"k": "grid", "cols": 10, "rows": 10}],
+        [{"k": "perimeter", "sides": [9, 8, 9, 8], "show": "both", "units": True}, {"k": "array", "rows": 8, "cols": 9, "showTotal": True}, {"k": "grid", "cols": 11, "rows": 10}],
+    ],
+    "exit": [
+        [{"k": "perimeter", "sides": [7, 4, 7, 4], "show": "both", "units": True}, {"k": "array", "rows": 4, "cols": 7, "showTotal": True}, {"k": "grid", "cols": 9, "rows": 6}],
+        [{"k": "perimeter", "sides": [10, 8, 10, 8], "show": "both", "units": True}, {"k": "array", "rows": 8, "cols": 10, "showTotal": True}, {"k": "grid", "cols": 10, "rows": 8}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 84, "rows": 12}, {"k": "array", "rows": 7, "cols": 12, "split": 10}),
+        ({"k": "convert", "pair": "ft-in", "rows": [1, 2, 3]}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 12, "total": 36, "unit": "inches"}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}, {"k": "decimalgrid", "shaded": 25}),
+        ({"k": "pvchart", "digits": 345, "cols": ["Th", "H", "T", "O"]}, {"k": "areamodel", "a": 345, "b": 6, "split": "place"}),
+    ],
+    "prereq": [
+        ({"k": "areatiles", "cols": 5, "rows": 4}, {"k": "array", "rows": 4, "cols": 5, "showTotal": True}),
+        ({"k": "areatiles", "cols": 7, "rows": 6}, {"k": "grid", "cols": 7, "rows": 6}),
+        ({"k": "areatiles", "cols": 6, "rows": 4}, {"k": "grid", "cols": 6, "rows": 4}),
+    ],
+    "ido": [
+        ({"k": "areatiles", "cols": 6, "rows": 4}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}),
+        ({"k": "areatiles", "cols": 10, "rows": 8}, {"k": "grid", "cols": 10, "rows": 8}),
+        ({"k": "areatiles", "cols": 8, "rows": 4}, {"k": "array", "rows": 4, "cols": 8, "showTotal": True}),
+    ],
+    "wedo": [
+        ({"k": "areatiles", "cols": 7, "rows": 5}, {"k": "array", "rows": 5, "cols": 7, "showTotal": True}),
+        ({"k": "areatiles", "cols": 10, "rows": 8}, {"k": "grid", "cols": 10, "rows": 8}),
+        ({"k": "areatiles", "cols": 6, "rows": 2}, {"k": "array", "rows": 2, "cols": 6, "showTotal": True}),
+        ({"k": "areatiles", "cols": 5, "rows": 5}, {"k": "array", "rows": 5, "cols": 5, "showTotal": True}),
+    ],
+    "youdo": [
+        ({"k": "areatiles", "cols": 8, "rows": 3}, {"k": "array", "rows": 3, "cols": 8, "showTotal": True}),
+        ({"k": "areatiles", "cols": 5, "rows": 5}, {"k": "array", "rows": 5, "cols": 5, "showTotal": True}),
+        ({"k": "areatiles", "cols": 6, "rows": 4}, {"k": "grid", "cols": 6, "rows": 4}),
+        ({"k": "areatiles", "cols": 10, "rows": 8}, {"k": "grid", "cols": 10, "rows": 8}),
+        ({"k": "areatiles", "cols": 9, "rows": 4}, {"k": "array", "rows": 4, "cols": 9, "showTotal": True}),
+        ({"k": "areatiles", "cols": 6, "rows": 4}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}),
+        ({"k": "areatiles", "cols": 10, "rows": 10}, {"k": "grid", "cols": 10, "rows": 10}),
+        ({"k": "areatiles", "cols": 9, "rows": 8}, {"k": "array", "rows": 8, "cols": 9, "showTotal": True}),
+    ],
+    "exit": [
+        ({"k": "areatiles", "cols": 7, "rows": 4}, {"k": "array", "rows": 4, "cols": 7, "showTotal": True}),
+        ({"k": "areatiles", "cols": 10, "rows": 8}, {"k": "grid", "cols": 10, "rows": 8}),
+    ],
+})

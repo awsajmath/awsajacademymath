@@ -395,3 +395,81 @@ done(L, warm=[
     ],
     "exit": [count([1, 1, 1], [10, 10]), count([1, 1, 1, 1], [5])],
 })
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "array", "rows": 8, "cols": 7, "showTotal": True}, {"k": "countingstick", "step": 7, "ask": [8]}, {"k": "multchart", "col": 7, "hit": [8, 7]}],
+        [{"k": "fractionbar", "den": 8, "shaded": 3}, {"k": "fractionstrips", "dens": [1, 8], "shade": {"8": 3}}, {"k": "numberline", "from": 0, "to": 1, "den": 8, "labels": "ends", "marks": [{"at": "3/8", "show": "?"}]}],
+        [{"k": "shapes2d", "shapes": ["square"], "show": ["sides"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "angles"]}, {"k": "grid", "cols": 6, "rows": 6}],
+        [{"k": "numberline", "from": 4300, "to": 4400, "step": 10, "labels": [4300, 4350, 4400], "marks": [4362]}, {"k": "zoomline", "n": 4362, "from": 4300, "to": 4400, "showHalf": True}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4362}],
+    ],
+    "prereq": [
+        [{"k": "coins", "bills": [1], "coins": [50, 50], "grade": 3}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 200, "step": 100, "label": "dh"}, "pairs": [[2, "?"]], "answers": [200]}, {"k": "numberline", "from": 0, "to": 200, "step": 10, "labels": "ends", "jumps": [[0, 100, "+100"], [100, 150, "+50"], [150, 200, "+50"]], "label": "dh"}],
+        [{"k": "coins", "bills": [], "coins": [10, 10, 10, 1, 1, 1, 1], "grade": 3}, {"k": "numberline", "from": 0, "to": 35, "step": 5, "labels": "ends", "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 31, "+1"], [31, 32, "+1"], [32, 33, "+1"], [33, 34, "+1"]], "label": "dh"}],
+        [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 376}, {"k": "base10", "a": 376, "op": "show", "cols": ["H", "T", "O"]}, {"k": "arrowcards", "n": 376, "split": True}],
+    ],
+    "ido": [
+        [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 234}, {"k": "decimalgrid", "shaded": 100}, {"k": "base10", "a": 234, "op": "show", "cols": ["H", "T", "O"]}],
+        [{"k": "coins", "bills": [5], "coins": [50, 25, 10, 1, 1], "grade": 3}, {"k": "doublenumberline", "top": {"from": 0, "to": 6, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 600, "step": 100, "label": "dh"}, "pairs": [["QR 5 and 87 dh", "?"]], "answers": [587]}, {"k": "numberline", "from": 0, "to": 600, "step": 100, "labels": "ends", "jumps": [[0, 500, "+500"], [500, 550, "+50"], [550, 575, "+25"], [575, 585, "+10"], [585, 586, "+1"], [586, 587, "+1"]], "label": "dh"}],
+        [{"k": "coins", "bills": [1], "coins": [10], "grade": 3}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 200, "step": 100, "label": "dh"}, "pairs": [["QR 1 and 10 dh", "?"]], "answers": [110]}, {"k": "numberline", "from": 0, "to": 110, "step": 10, "labels": "ends", "jumps": [[0, 100, "+100"], [100, 110, "+10"]], "label": "dh"}],
+    ],
+    "wedo": [
+        [{"k": "coins", "bills": [10, 1, 1, 1], "coins": [5], "grade": 3}, {"k": "numberline", "from": 0, "to": 1400, "step": 100, "labels": "ends", "jumps": [[0, 1000, "+1000"], [1000, 1100, "+100"], [1100, 1200, "+100"], [1200, 1300, "+100"], [1300, 1305, "+5"]], "label": "dh"}],
+        [{"k": "coins", "bills": [5, 1, 1], "coins": [10, 10, 10, 10, 1], "grade": 3}, {"k": "doublenumberline", "top": {"from": 0, "to": 8, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 800, "step": 100, "label": "dh"}, "pairs": [["QR 7 and 41 dh", "?"]], "answers": [741]}, {"k": "pvchart", "digits": 41, "cols": ["T", "O"]}],
+    ],
+    "youdo": [
+        [{"k": "coins", "bills": [], "coins": [50, 5, 1, 1, 1, 1], "grade": 3}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "labels": "ends", "jumps": [[0, 50, "+50"], [50, 55, "+5"], [55, 56, "+1"], [56, 57, "+1"], [57, 58, "+1"], [58, 59, "+1"]], "label": "dh"}],
+        [{"k": "coins", "bills": [1, 1, 1, 1, 1, 1], "coins": [10, 10, 10], "grade": 3}, {"k": "doublenumberline", "top": {"from": 0, "to": 7, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 700, "step": 100, "label": "dh"}, "pairs": [["QR 6 and 30 dh", "?"]], "answers": [630]}],
+        [{"k": "coins", "bills": [10, 1], "coins": [50, 10, 10], "grade": 3}, {"k": "doublenumberline", "top": {"from": 0, "to": 12, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 1200, "step": 100, "label": "dh"}, "pairs": [["QR 11 and 70 dh", "?"]], "answers": [1170]}, {"k": "numberline", "from": 0, "to": 1200, "step": 100, "labels": "ends", "jumps": [[0, 1000, "+1000"], [1000, 1100, "+100"], [1100, 1150, "+50"], [1150, 1160, "+10"], [1160, 1170, "+10"]], "label": "dh"}],
+        [{"k": "coins", "bills": [1, 1, 1], "coins": [5, 1, 1], "grade": 3}, {"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 400, "step": 100, "label": "dh"}, "pairs": [["QR 3 and 7 dh", "?"]], "answers": [307]}, {"k": "numberline", "from": 0, "to": 400, "step": 100, "labels": "ends", "jumps": [[0, 100, "+100"], [100, 200, "+100"], [200, 300, "+100"], [300, 305, "+5"], [305, 306, "+1"], [306, 307, "+1"]], "label": "dh"}],
+        [{"k": "coins", "bills": [1, 1], "coins": [50], "grade": 3}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 300, "step": 100, "label": "dh"}, "pairs": [["QR 2 and 50 dh", "?"]], "answers": [250]}, {"k": "numberline", "from": 0, "to": 250, "step": 10, "labels": "ends", "jumps": [[0, 100, "+100"], [100, 200, "+100"], [200, 250, "+50"]], "label": "dh"}],
+        [{"k": "coins", "bills": [1], "coins": [10], "grade": 3}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 200, "step": 100, "label": "dh"}, "pairs": [["QR 1 and 10 dh", "?"]], "answers": [110]}, {"k": "numberline", "from": 0, "to": 110, "step": 10, "labels": "ends", "jumps": [[0, 100, "+100"], [100, 110, "+10"]], "label": "dh"}],
+        [{"k": "coins", "bills": [5, 1], "coins": [25, 25, 25, 10, 10], "grade": 3}, {"k": "doublenumberline", "top": {"from": 0, "to": 7, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 700, "step": 100, "label": "dh"}, "pairs": [["QR 6 and 95 dh", "?"]], "answers": [695]}, {"k": "numberline", "from": 0, "to": 700, "step": 100, "labels": "ends", "jumps": [[0, 500, "+500"], [500, 600, "+100"], [600, 625, "+25"], [625, 650, "+25"], [650, 675, "+25"], [675, 685, "+10"], [685, 695, "+10"]], "label": "dh"}],
+        [{"k": "coins", "bills": [], "coins": [50, 25, 25, 10], "grade": 3}, {"k": "numberline", "from": 0, "to": 110, "step": 10, "labels": "ends", "jumps": [[0, 50, "+50"], [50, 75, "+25"], [75, 100, "+25"], [100, 110, "+10"]], "label": "dh"}],
+    ],
+    "exit": [
+        [{"k": "coins", "bills": [1, 1, 1], "coins": [10, 10], "grade": 3}, {"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 400, "step": 100, "label": "dh"}, "pairs": [["QR 3 and 20 dh", "?"]], "answers": [320]}, {"k": "numberline", "from": 0, "to": 400, "step": 100, "labels": "ends", "jumps": [[0, 100, "+100"], [100, 200, "+100"], [200, 300, "+100"], [300, 310, "+10"], [310, 320, "+10"]], "label": "dh"}],
+        [{"k": "coins", "bills": [1, 1, 1, 1], "coins": [5], "grade": 3}, {"k": "doublenumberline", "top": {"from": 0, "to": 5, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 500, "step": 100, "label": "dh"}, "pairs": [["QR 4 and 5 dh", "?"]], "answers": [405]}, {"k": "numberline", "from": 0, "to": 500, "step": 100, "labels": "ends", "jumps": [[0, 100, "+100"], [100, 200, "+100"], [200, 300, "+100"], [300, 400, "+100"], [400, 405, "+5"]], "label": "dh"}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "array", "rows": 8, "cols": 7, "showTotal": True}, {"k": "array", "rows": 8, "cols": 7, "showTotal": True}),
+        ({"k": "paperfold", "shape": "strip", "parts": 8, "shade": 3}, {"k": "fractionbar", "den": 8, "shaded": 3}),
+        ({"k": "geoboard", "size": 6, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["square"], "show": ["sides"]}),
+        ({"k": "numberline", "from": 4300, "to": 4400, "step": 10, "labels": [4300, 4350, 4400], "marks": [4362]}, {"k": "numberline", "from": 4300, "to": 4400, "step": 10, "labels": [4300, 4350, 4400], "marks": [4362]}),
+    ],
+    "prereq": [
+        ({"k": "coins", "bills": [1], "coins": [50, 50], "grade": 3}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 200, "step": 100, "label": "dh"}, "pairs": [[2, "?"]], "answers": [200]}),
+        ({"k": "coins", "bills": [], "coins": [10, 10, 10, 1, 1, 1, 1], "grade": 3}, {"k": "numberline", "from": 0, "to": 35, "step": 5, "labels": "ends", "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 31, "+1"], [31, 32, "+1"], [32, 33, "+1"], [33, 34, "+1"]], "label": "dh"}),
+        ({"k": "base10", "a": 376, "op": "show", "cols": ["H", "T", "O"]}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 376}),
+    ],
+    "ido": [
+        ({"k": "decimalgrid", "shaded": 100}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 234}),
+        ({"k": "coins", "bills": [5], "coins": [50, 25, 10, 1, 1], "grade": 3}, {"k": "doublenumberline", "top": {"from": 0, "to": 6, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 600, "step": 100, "label": "dh"}, "pairs": [["QR 5 and 87 dh", "?"]], "answers": [587]}),
+        ({"k": "coins", "bills": [1], "coins": [10], "grade": 3}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 200, "step": 100, "label": "dh"}, "pairs": [["QR 1 and 10 dh", "?"]], "answers": [110]}),
+    ],
+    "wedo": [
+        ({"k": "coins", "bills": [10, 1, 1, 1], "coins": [5], "grade": 3}, {"k": "numberline", "from": 0, "to": 1400, "step": 100, "labels": "ends", "jumps": [[0, 1000, "+1000"], [1000, 1100, "+100"], [1100, 1200, "+100"], [1200, 1300, "+100"], [1300, 1305, "+5"]], "label": "dh"}),
+        ({"k": "coins", "bills": [5, 1, 1], "coins": [10, 10, 10, 10, 1], "grade": 3}, {"k": "pvchart", "digits": 41, "cols": ["T", "O"]}),
+    ],
+    "youdo": [
+        ({"k": "coins", "bills": [], "coins": [50, 5, 1, 1, 1, 1], "grade": 3}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "labels": "ends", "jumps": [[0, 50, "+50"], [50, 55, "+5"], [55, 56, "+1"], [56, 57, "+1"], [57, 58, "+1"], [58, 59, "+1"]], "label": "dh"}),
+        ({"k": "coins", "bills": [1, 1, 1, 1, 1, 1], "coins": [10, 10, 10], "grade": 3}, {"k": "doublenumberline", "top": {"from": 0, "to": 7, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 700, "step": 100, "label": "dh"}, "pairs": [["QR 6 and 30 dh", "?"]], "answers": [630]}),
+        ({"k": "coins", "bills": [10, 1], "coins": [50, 10, 10], "grade": 3}, {"k": "doublenumberline", "top": {"from": 0, "to": 12, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 1200, "step": 100, "label": "dh"}, "pairs": [["QR 11 and 70 dh", "?"]], "answers": [1170]}),
+        ({"k": "coins", "bills": [1, 1, 1], "coins": [5, 1, 1], "grade": 3}, {"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 400, "step": 100, "label": "dh"}, "pairs": [["QR 3 and 7 dh", "?"]], "answers": [307]}),
+        ({"k": "coins", "bills": [1, 1], "coins": [50], "grade": 3}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 300, "step": 100, "label": "dh"}, "pairs": [["QR 2 and 50 dh", "?"]], "answers": [250]}),
+        ({"k": "coins", "bills": [1], "coins": [10], "grade": 3}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 200, "step": 100, "label": "dh"}, "pairs": [["QR 1 and 10 dh", "?"]], "answers": [110]}),
+        ({"k": "coins", "bills": [5, 1], "coins": [25, 25, 25, 10, 10], "grade": 3}, {"k": "doublenumberline", "top": {"from": 0, "to": 7, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 700, "step": 100, "label": "dh"}, "pairs": [["QR 6 and 95 dh", "?"]], "answers": [695]}),
+        ({"k": "coins", "bills": [], "coins": [50, 25, 25, 10], "grade": 3}, {"k": "numberline", "from": 0, "to": 110, "step": 10, "labels": "ends", "jumps": [[0, 50, "+50"], [50, 75, "+25"], [75, 100, "+25"], [100, 110, "+10"]], "label": "dh"}),
+    ],
+    "exit": [
+        ({"k": "coins", "bills": [1, 1, 1], "coins": [10, 10], "grade": 3}, {"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 400, "step": 100, "label": "dh"}, "pairs": [["QR 3 and 20 dh", "?"]], "answers": [320]}),
+        ({"k": "coins", "bills": [1, 1, 1, 1], "coins": [5], "grade": 3}, {"k": "doublenumberline", "top": {"from": 0, "to": 5, "step": 1, "label": "QR"}, "bottom": {"from": 0, "to": 500, "step": 100, "label": "dh"}, "pairs": [["QR 4 and 5 dh", "?"]], "answers": [405]}),
+    ],
+})

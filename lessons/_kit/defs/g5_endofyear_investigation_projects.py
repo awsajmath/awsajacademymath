@@ -306,3 +306,83 @@ _support(L, {
                     [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "5,000"}, {"k": "numberline", "from": 2300, "to": 5000, "step": 100, "labels": "ends", "open": True,
                      "jumps": [[2346, 2400, "+54"], [2400, 3000, "+600"], [3000, 5000, "+2,000"]]}])),
 ])
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# barmodel column grid fractionbar volume datatable (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "coins", "coins": [25, 25, 25, 25], "total": True}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 25, "total": "?"}],
+        [{"k": "barmodel", "mode": "share", "total": 60, "groups": 4, "each": "?"}, {"k": "barbuilder", "target": {"mode": "share", "total": 60, "groups": 4, "each": "?", "k": "barmodel"}}, {"k": "fractionofset", "total": 60, "num": 1, "den": 4, "answer": 15}],
+        [{"k": "volume", "l": 3, "w": 2, "h": 2, "layers": True}, {"k": "array", "rows": 2, "cols": 3, "showTotal": True}, {"k": "multchart", "col": 3, "hit": [2, 3]}],
+        [{"k": "column", "op": "-", "a": "5,000", "b": "2,346"}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "5,000"}, {"k": "base10", "a": 5000, "b": 2346, "op": "-"}],
+    ],
+    "prereq": [
+        [{"k": "coins", "bills": [1, 1], "coins": [50]}, {"k": "coins", "bills": [1, 1, 1, 1, 1, 1, 1, 1], "coins": [50, 50, 50, 50], "total": True}],
+        [{"k": "grid"}, {"k": "array", "rows": 3, "cols": 5, "showTotal": True}, {"k": "multchart", "col": 5, "hit": [3, 5]}],
+        [{"k": "barmodel", "mode": "share", "total": 24, "groups": 4, "each": 6}, {"k": "fractionbar", "den": 4, "shaded": 1}, {"k": "barbuilder", "target": {"mode": "share", "total": 24, "groups": 4, "each": 6, "k": "barmodel"}}],
+    ],
+    "ido": [
+        [{"k": "barbuilder", "story": "Plan a class party. The budget is QR 200. 24 students each get 1 juice. A juice costs QR 2.50. Find the cost of the juice.", "target": {"mode": "equal", "groups": 24, "each": 2.5, "total": "?", "unit": "QR", "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 24, "each": 2.5, "total": "?", "unit": "QR"}, {"k": "column", "op": "x", "a": "24", "b": "2.50"}],
+        [{"k": "barbuilder", "story": "QR 140 of the budget is left. A pizza costs QR 35. How many pizzas can we buy?", "target": {"mode": "group", "total": 140, "each": 35, "groups": "?", "k": "barmodel"}}, {"k": "barmodel", "mode": "group", "total": 140, "each": 35, "groups": "?"}],
+        [{"k": "volume", "l": 2, "w": 3, "h": 4}, {"k": "array", "rows": 3, "cols": 2, "showTotal": True}, {"k": "multchart", "col": 2, "hit": [3, 2]}],
+    ],
+    "wedo": [
+        [{"k": "barmodel", "mode": "share", "total": 24, "groups": 2, "each": 12}, {"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "datatable"}],
+        [{"k": "barmodel", "mode": "share", "total": 24, "groups": 4, "each": 6}, {"k": "fractionbar", "den": 4, "shaded": 1}, {"k": "datatable"}],
+        [{"k": "datatable", "cols": ["Sport", "Students"], "data": [["Football", 12], ["Basketball", 6], ["Swimming", 4], ["Tennis", 2]]}, {"k": "barchart", "cats": ["Football", "Basketball", "Swimming", "Tennis"], "vals": [12, 6, 4, 2]}, {"k": "cubes", "towers": [12, 6, 4, 2]}],
+        [{"k": "fractionbar", "den": 4, "shaded": 3}, {"k": "lineplot", "from": 0, "to": 1, "den": 4, "data": [0.25, 0.5, 0.5, 0.5, 0.75, 0.75, 1, 1], "title": "Seedling heights (inches)"}, {"k": "fractionstrips", "dens": [1, 4], "shade": {"4": 3}}],
+    ],
+    "youdo": [
+        [{"k": "grid"}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "multchart", "col": 6, "hit": [4, 6]}],
+        [{"k": "grid"}, {"k": "grid", "cols": 8, "rows": 6}],
+        [{"k": "barbuilder", "story": "A fence goes around the bed (20 m). The fence costs QR 15 for each meter. Find the cost.", "target": {"mode": "equal", "groups": 20, "each": 15, "total": "?", "unit": "QR", "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 20, "each": 15, "total": "?", "unit": "QR"}, {"k": "column", "op": "x", "a": 20, "b": 15}],
+        [{"k": "barbuilder", "story": "1 packet of seeds covers 3 m². How many packets do we need for 24 m²?", "target": {"mode": "group", "total": 24, "each": 3, "groups": "?", "k": "barmodel"}}, {"k": "barmodel", "mode": "group", "total": 24, "each": 3, "groups": "?"}],
+        [{"k": "column", "op": "x", "a": "4.50", "b": 8}, {"k": "pvchart", "digits": "4.50", "cols": ["O", "t", "h"]}, {"k": "multchart", "col": 8, "hit": [4.5, 8]}],
+        [{"k": "barbuilder", "story": "The class has QR 350. The fence is QR 300. The seeds are QR 36. Is there enough money? How much is left?", "target": {"mode": "partwhole", "whole": 350, "parts": [300, 36, "?"], "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": 350, "parts": [300, 36, "?"]}],
+        [{"k": "datatable", "cols": ["Week", "Height (cm)"], "data": [[1, 2], [2, 5], [3, 9], [4, "?"], [5, "?"]], "answers": [14, 20]}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[2, 5, "+3"], [5, 9, "+4"], [9, 14, "+5"], [14, 20, "+6"]]}, {"k": "coordgrid", "xmax": 6, "ymax": 20, "points": [[1, 2, ""], [2, 5, ""], [3, 9, ""]]}],
+        [{"k": "grid", "cols": 26, "rows": 14}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "perimeter", "sides": [6, 4, 6, 4], "show": "both", "units": True}],
+    ],
+    "exit": [
+        [{"k": "volume", "l": 3, "w": 2, "h": 5, "layers": True}, {"k": "array", "rows": 2, "cols": 3, "showTotal": True}, {"k": "multchart", "col": 3, "hit": [2, 3]}],
+        [{"k": "barbuilder", "story": "20 students chose a color. 5 chose red. What fraction chose red?", "target": {"mode": "share", "total": 20, "groups": 4, "each": 5, "k": "barmodel"}}, {"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": 5}, {"k": "fractionbar", "den": 4, "shaded": 1}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "coins", "coins": [25, 25, 25, 25], "total": True}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 25, "total": "?"}),
+        ({"k": "sharemat", "total": 60, "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 60, "groups": 4, "each": "?"}),
+        ({"k": "volume", "l": 3, "w": 2, "h": 2, "layers": True}, {"k": "array", "rows": 2, "cols": 3, "showTotal": True}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "5,000"}, {"k": "numberline", "from": 2300, "to": 5000, "step": 100, "labels": "ends", "open": True, "jumps": [[2346, 2400, "+54"], [2400, 3000, "+600"], [3000, 5000, "+2,000"]]}),
+    ],
+    "prereq": [
+        ({"k": "coins", "bills": [1, 1, 1, 1, 1, 1, 1, 1], "coins": [50, 50, 50, 50], "total": True}, {"k": "coins", "bills": [1, 1], "coins": [50]}),
+        ({"k": "areatiles", "cols": 5, "rows": 3}, {"k": "array", "rows": 3, "cols": 5, "showTotal": True}),
+        ({"k": "sharemat", "total": 24, "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 24, "groups": 4, "each": 6}),
+    ],
+    "ido": [
+        ({"k": "pvchart", "digits": "24", "cols": ["T", "O"]}, {"k": "areamodel", "a": 24, "b": 2.5, "split": "place"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 200, "parts": [60, "?"], "unit": "QR"}, {"k": "barmodel", "mode": "group", "total": 140, "each": 35, "groups": "?"}),
+        ({"k": "volume", "l": 2, "w": 3, "h": 4, "layers": True}, {"k": "array", "rows": 3, "cols": 2, "showTotal": True}),
+    ],
+    "wedo": [
+        ({"k": "sharemat", "total": 24, "groups": 2, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 24, "groups": 2, "each": 12}),
+        ({"k": "sharemat", "total": 24, "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 24, "groups": 4, "each": 6}),
+        ({"k": "cubes", "towers": [12, 6, 4, 2]}, {"k": "barchart", "cats": ["Football", "Basketball", "Swimming", "Tennis"], "vals": [12, 6, 4, 2]}),
+        ({"k": "fractionbar", "den": 4, "shaded": 3}, {"k": "lineplot", "from": 0, "to": 1, "den": 4, "data": [0.25, 0.5, 0.5, 0.5, 0.75, 0.75, 1, 1], "title": "Seedling heights (inches)"}),
+    ],
+    "youdo": [
+        ({"k": "areatiles", "cols": 6, "rows": 4}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}),
+        ({"k": "areatiles", "cols": 8, "rows": 6}, {"k": "grid", "cols": 8, "rows": 6}),
+        ({"k": "pvchart", "digits": "20", "cols": ["T", "O"]}, {"k": "areamodel", "a": 20, "b": 15, "split": "place"}),
+        ({"k": "barmodel", "mode": "group", "total": 24, "each": 3, "groups": "?"}, {"k": "barbuilder", "story": "1 packet of seeds covers 3 m². How many packets do we need for 24 m²?", "target": {"mode": "group", "total": 24, "each": 3, "groups": "?", "k": "barmodel"}}),
+        ({"k": "pvchart", "digits": "4.50", "cols": ["O", "t", "h"]}, {"k": "column", "op": "x", "a": "4.50", "b": 8}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 350, "parts": [300, 36, "?"], "unit": "QR"}, {"k": "barmodel", "mode": "partwhole", "whole": 350, "parts": [300, 36, "?"]}),
+        ({"k": "datatable", "cols": ["Week", "Height (cm)"], "data": [[1, 2], [2, 5], [3, 9], [4, "?"], [5, "?"]], "answers": [14, 20]}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[2, 5, "+3"], [5, 9, "+4"], [9, 14, "+5"], [14, 20, "+6"]]}),
+        ({"k": "areatiles", "cols": 6, "rows": 4}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}),
+    ],
+    "exit": [
+        ({"k": "volume", "l": 3, "w": 2, "h": 5, "layers": True}, {"k": "array", "rows": 2, "cols": 3, "showTotal": True}),
+        ({"k": "sharemat", "total": 20, "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": 5}),
+    ],
+})

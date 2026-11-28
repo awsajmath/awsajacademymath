@@ -372,3 +372,83 @@ L["warm4_guides"] = [
                  "“10 of a place make 1 of the next place.”", "Try 356 + 200 first.", [COL(356, 248)])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G3 best-tools wave, 27 Nov; handoff/team/BESTTOOLS.md) ----------
+# Each problem's 2-3 best tools, best first, pre-loaded with its own numbers (rank 1 = the model that shows the
+# problem's structure; planned tools show as coming soon, at least one built tool in every row), then the Visual /
+# concrete support card's (concrete_tool, visual_tool). Called last, after any no_slash / post-processing.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "array", "rows": 6, "cols": 8, "showTotal": True}, {"k": "countingstick", "step": 8, "ask": [6]}, {"k": "multchart", "col": 8, "hit": [6, 8]}],
+        [{"k": "ruler", "unit": "cm", "length": 30}, {"k": "convert", "pair": "m-cm", "rows": [1, 2, 3]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "m"}, "bottom": {"from": 0, "to": 300, "step": 100, "label": "cm"}}],
+        [{"k": "angle", "deg": 90, "hideDeg": True}, {"k": "geoboard", "size": 6}],
+        [{"k": "base10", "a": 356, "b": 248, "op": "+", "cols": ["H", "T", "O"]}, {"k": "column", "op": "+", "a": 356, "b": 248}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 356}],
+    ],
+    "prereq": [
+        [{"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "ends", "jumps": [[0, 6, "+6"], [6, 10, "+4"], [10, 17, "+7"]]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [6, 4, 7], "answer": 17}],
+        [{"k": "numberline", "from": 35, "to": 40, "step": 1, "labels": "ends", "jumps": [[37, 40, "+3"]]}, {"k": "barmodel", "mode": "partwhole", "whole": 40, "parts": [37, "?"], "answer": 3}, {"k": "column", "op": "-", "a": 40, "b": 37, "mode": "steps"}],
+        [{"k": "perimeter", "sides": [5, 3, 5, 3], "show": "both", "units": "cm"}, {"k": "shapes2d", "shape": "rectangle", "show": ["sides"]}, {"k": "ruler", "length": 15, "unit": "cm"}],
+    ],
+    "ido": [
+        [{"k": "shapes2d", "shapes": ["rhombus", "square", "kite"], "show": ["sides", "angles"]}, {"k": "geoboard", "size": 9, "shapes": [[[2, 0], [4, 2], [2, 4], [0, 2]], [[5, 0], [8, 0], [8, 3], [5, 3]]], "show": ["sides", "angles"]}],
+        [{"k": "shapes2d", "shapes": ["trapezoid"], "show": ["sides"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [5, 0], [4, 2], [1, 2]]], "show": ["sides", "angles"]}, {"k": "ruler", "unit": "cm", "length": 15}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 38, "parts": [34, "?"], "unit": "cm"}, {"k": "numberline", "from": 0, "to": 40, "step": 10, "labels": "ends", "jumps": [[0, 34, "+34"], [34, 38, "+4"]], "label": "cm"}, {"k": "column", "op": "-", "a": 38, "b": 34, "mode": "steps"}],
+    ],
+    "wedo": [
+        [{"k": "shapes2d", "shapes": ["pentagon"], "show": ["sides"]}, {"k": "geoboard", "size": 6, "shapes": [[[1, 0], [3, 0], [4, 2], [2, 4], [0, 2]]], "show": ["sides", "angles"]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 8, 8], "answer": 28}],
+        [{"k": "shapes2d", "shapes": ["hexagon"], "show": ["sides"]}, {"k": "barmodel", "mode": "equal", "groups": 6, "each": 5, "total": "?", "answer": 30, "unit": "cm"}, {"k": "geoboard", "size": 6, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], "show": ["sides", "angles"]}],
+        [{"k": "perimeter", "sides": [9, 9, 6, 6], "show": "perimeter", "unknown": 2}, {"k": "barmodel", "mode": "partwhole", "whole": 30, "parts": [9, 9, "?", "?"], "unit": "cm"}],
+    ],
+    "youdo": [
+        [{"k": "shapes2d", "shapes": ["isosceles triangle"], "show": ["sides"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [2, 4]]], "show": ["sides", "angles"]}],
+        [{"k": "shapes2d", "shapes": ["pentagon"], "show": ["sides"]}, {"k": "geoboard", "size": 6, "shapes": [[[1, 0], [3, 0], [4, 2], [2, 4], [0, 2]]], "show": ["sides", "angles"]}, {"k": "array", "rows": 5, "cols": 9, "showTotal": True}],
+        [{"k": "shapes2d", "shapes": ["equilateral triangle", "rhombus", "square"], "show": ["sides", "angles"]}, {"k": "geoboard", "size": 10, "shapes": [[[0, 0], [4, 0], [2, 3]], [[7, 0], [9, 2], [7, 4], [5, 2]]], "show": ["sides", "angles"]}],
+        [{"k": "perimeter", "sides": [12, 4, 4, 12, 7], "show": "perimeter", "units": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 4, 4, 12, 7], "unit": "cm", "answer": 39}, {"k": "numberline", "from": 0, "to": 40, "step": 1, "labels": "ends", "jumps": [[0, 12, "+12"], [12, 16, "+4"], [16, 20, "+4"], [20, 32, "+12"], [32, 39, "+7"]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [47, 28], "answer": 75}, {"k": "column", "op": "+", "a": 47, "b": 28}, {"k": "base10", "a": 47, "b": 28, "op": "+", "cols": ["T", "O"]}],
+        [{"k": "shapes2d", "shapes": ["rhombus", "square"], "show": ["angles"]}, {"k": "geoboard", "size": 9, "shapes": [[[2, 0], [4, 2], [2, 4], [0, 2]], [[5, 0], [8, 0], [8, 3], [5, 3]]], "show": ["sides", "angles"]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 34, "parts": [31, "?"], "unit": "cm"}, {"k": "numberline", "from": 0, "to": 40, "step": 10, "labels": "ends", "jumps": [[0, 31, "+31"], [31, 34, "+3"]], "label": "cm"}, {"k": "column", "op": "-", "a": 34, "b": 31, "mode": "steps"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 40, "parts": [30, "?"], "unit": "cm"}, {"k": "numberline", "from": 0, "to": 40, "step": 10, "labels": "ends", "jumps": [[0, 30, "+30"], [30, 40, "+10"]], "label": "cm"}, {"k": "column", "op": "-", "a": 40, "b": 30, "mode": "steps"}],
+    ],
+    "exit": [
+        [{"k": "shapes2d", "shapes": ["isosceles triangle"], "show": ["sides"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [2, 4]]], "show": ["sides", "angles"]}],
+        [{"k": "perimeter", "sides": [8, 8, 5, 5], "show": "perimeter", "unknown": 2}, {"k": "barmodel", "mode": "partwhole", "whole": 26, "parts": [8, 8, "?", "?"], "unit": "cm"}],
+    ],
+})
+set_support_tools(L, {
+    "warm": [
+        ({"k": "array", "rows": 6, "cols": 8, "showTotal": True}, {"k": "array", "rows": 6, "cols": 8, "showTotal": True}),
+        ({"k": "ruler", "unit": "cm", "length": 30}, {"k": "convert", "pair": "m-cm", "rows": [1, 2, 3]}),
+        ({"k": "angle", "deg": 90, "hideDeg": True}, {"k": "geoboard", "size": 6}),
+        ({"k": "base10", "a": 356, "b": 248, "op": "+", "cols": ["H", "T", "O"]}, {"k": "column", "op": "+", "a": 356, "b": 248}),
+    ],
+    "prereq": [
+        ({"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "ends", "jumps": [[0, 6, "+6"], [6, 10, "+4"], [10, 17, "+7"]]}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "ends", "jumps": [[0, 6, "+6"], [6, 10, "+4"], [10, 17, "+7"]]}),
+        ({"k": "numberline", "from": 35, "to": 40, "step": 1, "labels": "ends", "jumps": [[37, 40, "+3"]]}, {"k": "numberline", "from": 35, "to": 40, "step": 1, "labels": "ends", "jumps": [[37, 40, "+3"]]}),
+        ({"k": "ruler", "unit": "cm", "length": 15}, {"k": "shapes2d", "shape": "rectangle", "show": ["sides"]}),
+    ],
+    "ido": [
+        ({"k": "shapes2d", "shapes": ["rhombus", "square", "kite"], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["rhombus", "square", "kite"], "show": ["sides", "angles"]}),
+        ({"k": "geoboard", "size": 6, "shapes": [[[0, 0], [5, 0], [4, 2], [1, 2]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["trapezoid"], "show": ["sides"]}),
+        ({"k": "numberline", "from": 0, "to": 40, "step": 10, "labels": "ends", "jumps": [[0, 34, "+34"], [34, 38, "+4"]], "label": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": 38, "parts": [34, "?"], "unit": "cm"}),
+    ],
+    "wedo": [
+        ({"k": "geoboard", "size": 6, "shapes": [[[1, 0], [3, 0], [4, 2], [2, 4], [0, 2]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["pentagon"], "show": ["sides"]}),
+        ({"k": "geoboard", "size": 6, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["hexagon"], "show": ["sides"]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 30, "parts": [9, 9, "?", "?"], "unit": "cm"}, {"k": "perimeter", "sides": [9, 9, 6, 6], "show": "perimeter", "unknown": 2}),
+    ],
+    "youdo": [
+        ({"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [2, 4]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["isosceles triangle"], "show": ["sides"]}),
+        ({"k": "geoboard", "size": 6, "shapes": [[[1, 0], [3, 0], [4, 2], [2, 4], [0, 2]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["pentagon"], "show": ["sides"]}),
+        ({"k": "shapes2d", "shapes": ["equilateral triangle", "rhombus", "square"], "show": ["sides", "angles"]}, {"k": "geoboard", "size": 10, "shapes": [[[0, 0], [4, 0], [2, 3]], [[7, 0], [9, 2], [7, 4], [5, 2]]], "show": ["sides", "angles"]}),
+        ({"k": "ruler", "unit": "cm", "length": 15}, {"k": "perimeter", "sides": [12, 4, 4, 12, 7], "show": "perimeter", "units": "cm"}),
+        ({"k": "base10", "a": 47, "b": 28, "op": "+", "cols": ["T", "O"]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [47, 28], "answer": 75}),
+        ({"k": "shapes2d", "shapes": ["rhombus", "square"], "show": ["angles"]}, {"k": "shapes2d", "shapes": ["rhombus", "square"], "show": ["angles"]}),
+        ({"k": "numberline", "from": 0, "to": 40, "step": 10, "labels": "ends", "jumps": [[0, 31, "+31"], [31, 34, "+3"]], "label": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": 34, "parts": [31, "?"], "unit": "cm"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 40, "parts": [30, "?"], "unit": "cm"}, {"k": "barmodel", "mode": "partwhole", "whole": 40, "parts": [30, "?"], "unit": "cm"}),
+    ],
+    "exit": [
+        ({"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [2, 4]]], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["isosceles triangle"], "show": ["sides"]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 26, "parts": [8, 8, "?", "?"], "unit": "cm"}, {"k": "perimeter", "sides": [8, 8, 5, 5], "show": "perimeter", "unknown": 2}),
+    ],
+})

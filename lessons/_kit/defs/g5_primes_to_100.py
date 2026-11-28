@@ -367,3 +367,83 @@ L["warm4_guides"] = [
 
 # the renderer shows a warm-up box note from L["warm4"][i]["guide"]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# array factorpairs hundred column multchart (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 6, "row": 8}, {"k": "array", "rows": 6, "cols": 8, "showTotal": True}, {"k": "areamodel", "a": 6, "b": 8, "split": [[6], [5, 3]]}],
+        [{"k": "clock", "time": "9:50", "to": "10:15"}, {"k": "timeline", "start": "9:50", "end": "10:15", "ticks": 5}],
+        [{"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.45"}, {"k": "decimalgrid", "shaded": 45}, {"k": "numberline", "from": 0.4, "to": 0.5, "step": 0.01, "decimals": 2, "labels": "ends", "marks": [0.45]}],
+        [{"k": "column", "op": "+", "a": "2675", "b": "4836", "mode": "steps"}, {"k": "pvchart", "digits": "2675", "cols": ["Th", "H", "T", "O"]}, {"k": "base10", "a": 2675, "b": 4836, "op": "+"}],
+    ],
+    "prereq": [
+        [{"k": "array", "rows": 2, "cols": 4, "showTotal": True}, {"k": "factorpairs", "n": 8}, {"k": "multchart", "col": 4, "hit": [2, 4]}],
+        [{"k": "array", "rows": 4, "cols": 3, "showTotal": True}, {"k": "factorpairs", "n": 12}, {"k": "column", "op": "÷", "a": "12", "b": "3", "mode": "steps"}],
+        [{"k": "hundred", "start": 1, "end": 100, "multiples": 3}, {"k": "column", "op": "÷", "a": "51", "b": "3", "mode": "steps"}, {"k": "multchart", "col": 3}],
+    ],
+    "ido": [
+        [{"k": "array", "rows": 1, "cols": 7, "showTotal": True}, {"k": "factorpairs", "n": 7}, {"k": "multchart", "col": 7, "hit": [1, 7]}],
+        [{"k": "array", "rows": 1, "cols": 2, "showTotal": True}, {"k": "factorpairs", "n": 2}, {"k": "multchart", "col": 2, "hit": [1, 2]}],
+        [{"k": "hundred", "end": 100, "window": [1, 30]}, {"k": "hundred", "end": 100, "window": [1, 30], "multiples": 2}],
+    ],
+    "wedo": [
+        [{"k": "array", "rows": 3, "cols": 3, "showTotal": True}, {"k": "factorpairs", "n": 9}, {"k": "multchart", "col": 3, "hit": [3, 3]}],
+        [{"k": "array", "rows": 1, "cols": 2, "showTotal": True}, {"k": "factorpairs", "n": 2}, {"k": "multchart", "col": 2, "hit": [1, 2]}],
+        [{"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "factorpairs", "n": 24}, {"k": "column", "op": "÷", "a": "24", "b": "2", "mode": "steps"}],
+        [{"k": "hundred", "start": 1, "end": 100, "multiples": 3}, {"k": "column", "op": "÷", "a": "57", "b": "3", "mode": "steps"}, {"k": "multchart", "col": 3}],
+    ],
+    "youdo": [
+        [{"k": "factorpairs", "n": 6}, {"k": "hundred", "end": 100, "window": [1, 10]}],
+        [{"k": "array", "rows": 3, "cols": 7, "showTotal": True}, {"k": "factorpairs", "n": 21}, {"k": "hundred", "end": 100, "window": [1, 40]}],
+        [{"k": "array", "rows": 1, "cols": 13, "showTotal": True}, {"k": "factorpairs", "n": 13}, {"k": "areamodel", "a": 1, "b": 13, "split": [[1], [10, 3]]}],
+        [{"k": "array", "rows": 2, "cols": 2, "showTotal": True}, {"k": "factorpairs", "n": 4}, {"k": "hundred", "end": 100, "window": [1, 30]}],
+        [{"k": "array", "rows": 7, "cols": 7, "showTotal": True}, {"k": "factorpairs", "n": 49}, {"k": "hundred", "end": 100, "window": [31, 50]}],
+        [{"k": "array", "rows": 5, "cols": 9, "showTotal": True}, {"k": "factorpairs", "n": 45}, {"k": "column", "op": "÷", "a": "45", "b": "3", "mode": "steps"}],
+        [{"k": "hundred", "start": 1, "end": 100, "multiples": 3}, {"k": "column", "op": "÷", "a": "87", "b": "3", "mode": "steps"}, {"k": "multchart", "col": 3}],
+        [{"k": "hundred", "end": 100, "window": [1, 30]}, {"k": "partwhole", "whole": 30, "parts": [13, 17]}, {"k": "barmodel", "mode": "partwhole", "whole": 30, "parts": [13, 17]}],
+    ],
+    "exit": [
+        [{"k": "array", "rows": 1, "cols": 2, "showTotal": True}, {"k": "factorpairs", "n": 2}, {"k": "multchart", "col": 2, "hit": [1, 2]}],
+        [{"k": "array", "rows": 2, "cols": 15, "showTotal": True}, {"k": "factorpairs", "n": 30}, {"k": "column", "op": "÷", "a": "30", "b": "2", "mode": "steps"}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 48, "rows": 8}, {"k": "array", "rows": 6, "cols": 8, "showTotal": True}),
+        ({"k": "clock", "time": "9:50", "to": "10:15"}, {"k": "timeline", "start": "9:50", "end": "10:15", "ticks": 5}),
+        ({"k": "decimalgrid", "shaded": 50}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.45"}),
+        ({"k": "base10", "a": 2675, "b": 4836, "op": "+"}, {"k": "column", "op": "+", "a": "2675", "b": "4836", "mode": "steps"}),
+    ],
+    "prereq": [
+        ({"k": "counters", "n": 8, "rows": 8}, {"k": "array", "rows": 1, "cols": 8, "showTotal": True}),
+        ({"k": "counters", "n": 12, "rows": 3}, {"k": "array", "rows": 4, "cols": 3, "showTotal": True}),
+        ({"k": "pvchart", "digits": "51", "cols": ["T", "O"]}, {"k": "column", "op": "÷", "a": "51", "b": "3", "mode": "steps"}),
+    ],
+    "ido": [
+        ({"k": "counters", "n": 7, "rows": 7}, {"k": "array", "rows": 1, "cols": 7, "showTotal": True}),
+        ({"k": "counters", "n": 1, "rows": 1}, {"k": "array", "rows": 1, "cols": 1, "showTotal": True}),
+        ({"k": "hundred", "end": 100, "window": [1, 30], "multiples": 2}, {"k": "hundred", "end": 100, "window": [1, 30]}),
+    ],
+    "wedo": [
+        ({"k": "counters", "n": 9, "rows": 9}, {"k": "array", "rows": 1, "cols": 9, "showTotal": True}),
+        ({"k": "counters", "n": 2, "rows": 2}, {"k": "array", "rows": 1, "cols": 2, "showTotal": True}),
+        ({"k": "counters", "n": 24, "rows": 6}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}),
+        ({"k": "pvchart", "digits": "57", "cols": ["T", "O"]}, {"k": "column", "op": "÷", "a": "57", "b": "3", "mode": "steps"}),
+    ],
+    "youdo": [
+        ({"k": "hundred", "end": 100, "window": [1, 10]}, {"k": "sorter", "items": [1, 2, 3, 4, 5, 6, 7], "groups": ["prime", "not prime"]}),
+        ({"k": "counters", "n": 21, "rows": 7}, {"k": "array", "rows": 3, "cols": 7, "showTotal": True}),
+        ({"k": "counters", "n": 13, "rows": 13}, {"k": "array", "rows": 1, "cols": 13, "showTotal": True}),
+        ({"k": "counters", "n": 4, "rows": 2}, {"k": "hundred", "end": 100, "window": [1, 30]}),
+        ({"k": "hundred", "end": 100, "window": [31, 50]}, {"k": "array", "rows": 7, "cols": 7, "showTotal": True}),
+        ({"k": "counters", "n": 45, "rows": 5}, {"k": "array", "rows": 9, "cols": 5, "showTotal": True}),
+        ({"k": "pvchart", "digits": "87", "cols": ["T", "O"]}, {"k": "column", "op": "÷", "a": "87", "b": "3", "mode": "steps"}),
+        ({"k": "hundred", "end": 100, "window": [1, 30]}, {"k": "barmodel", "mode": "partwhole", "whole": 30, "parts": [13, 17]}),
+    ],
+    "exit": [
+        ({"k": "counters", "n": 2, "rows": 2}, {"k": "array", "rows": 1, "cols": 2, "showTotal": True}),
+        ({"k": "counters", "n": 30, "rows": 15}, {"k": "array", "rows": 2, "cols": 15, "showTotal": True}),
+    ],
+})

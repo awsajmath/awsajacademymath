@@ -303,3 +303,83 @@ L["warm4_guides"] = [
                      tools=[{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "1,476"}, {"k": "column", "op": "÷", "a": "1,476", "b": 4, "layout": "short"}])),
 ]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# fractionbar barmodel numberline mixedfrac pvchart equalgroups (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 9}, {"k": "array", "rows": 7, "cols": 9, "showTotal": True}, {"k": "areamodel", "mode": "divide", "a": "?", "b": 9, "area": 63, "answer": 7}],
+        [{"k": "fractionbar", "den": 9, "shaded": 7}, {"k": "fractionlines", "dens": [9], "marks": ["2/9", "7/9"]}, {"k": "fractionstrips", "dens": [1, 9], "line": "2/9"}],
+        [{"k": "barmodel", "mode": "share", "total": 12, "groups": 4, "each": "?", "answer": 3}, {"k": "equalgroups", "groups": 4, "each": 3, "total": 12}, {"k": "barbuilder", "target": {"mode": "share", "total": 12, "groups": 4, "each": "?", "answer": 3, "k": "barmodel"}}],
+        [{"k": "column", "op": "÷", "a": "1,476", "b": 4, "layout": "short"}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "1,476"}, {"k": "base10", "a": 1476, "op": "show"}],
+    ],
+    "prereq": [
+        [{"k": "pvchart", "digits": "12", "cols": ["T", "O"]}, {"k": "equalgroups", "groups": 4, "each": 3, "total": 12}, {"k": "array", "rows": 4, "cols": 3, "showTotal": True}],
+        [{"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1}, {"k": "pvchart", "cols": ["O", "t", "h", "th"], "digits": "1"}, {"k": "base10", "a": 1, "op": "show"}],
+        [{"k": "fractionbar", "den": 4, "shaded": 3}, {"k": "numberline", "from": 0, "to": 1, "den": 4, "labels": "ends", "marks": [{"at": "3/4", "show": "?", "answer": "3/4"}]}, {"k": "pvchart", "digits": "0.75", "cols": ["O", "t", "h"]}],
+    ],
+    "ido": [
+        [{"k": "fractionbar", "den": 4, "shaded": 3}, {"k": "numberline", "from": 0, "to": 1, "den": 4, "labels": "ends", "marks": [{"at": "3/4", "show": "?", "answer": "3/4"}]}, {"k": "mixedfrac", "num": 3, "den": 4, "shape": "circle"}],
+        [{"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "marks": [0.5]}, {"k": "pvchart", "cols": ["O", "t", "h", "th"], "digits": "1"}],
+        [{"k": "fractionbar", "den": 4, "shaded": 3}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "marks": [0.75]}, {"k": "pvchart", "cols": ["O", "t", "h", "th"], "digits": "3"}],
+    ],
+    "wedo": [
+        [{"k": "fractionbar", "den": 3, "shaded": 2}, {"k": "numberline", "from": 0, "to": 1, "den": 3, "labels": "ends", "marks": [{"at": "2/3", "show": "?", "answer": "2/3"}]}, {"k": "pvchart", "digits": "3", "cols": ["O"]}],
+        [{"k": "fractionbar", "den": 5, "shaded": 4}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "marks": [0.8]}, {"k": "pvchart", "cols": ["O", "t", "h", "th"], "digits": "4"}],
+        [{"k": "barbuilder", "story": "4 children share 22 dates equally. 1. How many dates does each child get? 2. Between which 2 whole numbers is the answer?", "target": {"mode": "share", "total": 22, "groups": 4, "each": "?", "k": "barmodel"}}, {"k": "barmodel", "mode": "share", "total": 22, "groups": 4, "each": "?"}, {"k": "fractionbar", "den": 4, "shaded": 22, "bars": 6}],
+        [{"k": "fractionbar", "den": 5, "shaded": 3}, {"k": "numberline", "from": 0, "to": 1, "den": 5, "labels": "ends", "marks": [{"at": "3/5", "show": "?", "answer": "3/5"}]}, {"k": "pvchart", "digits": "5", "cols": ["O"]}],
+    ],
+    "youdo": [
+        [{"k": "fractionbar", "den": 8, "shaded": 5}, {"k": "numberline", "from": 0, "to": 1, "den": 8, "labels": "ends", "marks": [{"at": "5/8", "show": "?", "answer": "5/8"}]}, {"k": "fractionstrips", "dens": [1, 3, 8], "shade": {"8": 5, "3": 1}}],
+        [{"k": "fractionbar", "den": 9, "shaded": 2}, {"k": "numberline", "from": 0, "to": 1, "den": 9, "labels": "ends", "marks": [{"at": "2/9", "show": "?", "answer": "2/9"}]}, {"k": "pvchart", "digits": "2", "cols": ["O"]}],
+        [{"k": "fractionbar", "den": 4, "shaded": 1}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "marks": [0.25]}, {"k": "pvchart", "cols": ["O", "t", "h", "th"], "digits": "1"}],
+        [{"k": "fractionbar", "den": 8, "shaded": 3}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "marks": [0.375]}, {"k": "pvchart", "cols": ["O", "t", "h", "th"], "digits": "3"}],
+        [{"k": "fractionbar", "den": 8, "shaded": 7}, {"k": "numberline", "from": 0, "to": 1, "den": 8, "labels": "ends", "marks": [{"at": "7/8", "show": "?", "answer": "7/8"}]}, {"k": "pvchart", "digits": "7", "cols": ["O"]}],
+        [{"k": "numberline", "from": 0, "to": 2, "step": 0.1, "decimals": 1, "marks": [0.4, 0.5, 0.625]}, {"k": "pvchart", "cols": ["O", "t", "h", "th"], "digits": "5"}, {"k": "base10", "a": 5, "op": "show"}],
+        [{"k": "fractionbar", "den": 5, "shaded": 12, "bars": 3}, {"k": "numberline", "from": 0, "to": 3, "den": 5, "labels": "ends", "marks": ["12/5"]}, {"k": "mixedfrac", "num": 12, "den": 5, "shape": "circle"}],
+        [{"k": "numberline", "from": 0, "to": 1, "step": 0.05, "decimals": 2, "marks": [0.75, 0.8]}, {"k": "fractionlines", "dens": [4, 5], "marks": ["3/4", "4/5"]}, {"k": "zoomline", "n": "0.75"}],
+    ],
+    "exit": [
+        [{"k": "fractionbar", "den": 8, "shaded": 1}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "marks": [0.125]}, {"k": "pvchart", "cols": ["O", "t", "h", "th"], "digits": "1"}],
+        [{"k": "fractionbar", "den": 3, "shaded": 7, "bars": 3}, {"k": "numberline", "from": 0, "to": 3, "den": 3, "labels": "ends", "marks": ["7/3"]}, {"k": "mixedfrac", "num": 7, "den": 3, "shape": "circle"}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 63, "rows": 9}, {"k": "array", "rows": 7, "cols": 9, "showTotal": True}),
+        ({"k": "fractionbar", "den": 9, "shaded": 7}, {"k": "fractionlines", "dens": [9], "marks": ["2/9", "7/9"]}),
+        ({"k": "sharemat", "total": 12, "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 12, "groups": 4, "each": "?", "answer": 3}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "1,476"}, {"k": "column", "op": "÷", "a": "1,476", "b": 4, "layout": "short"}),
+    ],
+    "prereq": [
+        ({"k": "sharemat", "total": 12, "groups": 4, "mode": "share"}, {"k": "equalgroups", "groups": 4, "each": 3, "total": 12}),
+        ({"k": "pvchart", "cols": ["O", "t", "h", "th"], "digits": "1"}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1}),
+        ({"k": "decimalgrid", "shaded": 75}, {"k": "fractionbar", "den": 4, "shaded": 3}),
+    ],
+    "ido": [
+        ({"k": "pvchart", "digits": "3", "cols": ["O"]}, {"k": "fractionbar", "den": 4, "shaded": 3}),
+        ({"k": "pvchart", "cols": ["O", "t", "h", "th"], "digits": "1"}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "marks": [0.5]}),
+        ({"k": "pvchart", "cols": ["O", "t", "h", "th"], "digits": "3"}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "marks": [0.75]}),
+    ],
+    "wedo": [
+        ({"k": "pvchart", "digits": "3", "cols": ["O"]}, {"k": "fractionbar", "den": 3, "shaded": 2}),
+        ({"k": "pvchart", "cols": ["O", "t", "h", "th"], "digits": "4"}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "marks": [0.8]}),
+        ({"k": "sharemat", "total": 20, "groups": 4, "mode": "share"}, {"k": "numberline", "from": 0, "to": 6, "den": 4, "labels": "ends", "marks": ["22/4"]}),
+        ({"k": "paperfold", "shape": "strip", "parts": 5, "shade": 3}, {"k": "fractionbar", "den": 5, "shaded": 3}),
+    ],
+    "youdo": [
+        ({"k": "fractionbar", "den": 3, "shaded": 1}, {"k": "numberline", "from": 0, "to": 1, "den": 8, "labels": "ends", "marks": [{"at": "5/8", "show": "?", "answer": "5/8"}]}),
+        ({"k": "pvchart", "digits": "2", "cols": ["O"]}, {"k": "fractionbar", "den": 9, "shaded": 2}),
+        ({"k": "pvchart", "cols": ["O", "t", "h", "th"], "digits": "1"}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "marks": [0.25]}),
+        ({"k": "pvchart", "cols": ["O", "t", "h", "th"], "digits": "3"}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "marks": [0.375]}),
+        ({"k": "paperfold", "shape": "strip", "parts": 8, "shade": 7}, {"k": "fractionbar", "den": 8, "shaded": 7}),
+        ({"k": "pvchart", "cols": ["O", "t", "h", "th"], "digits": "5"}, {"k": "numberline", "from": 0, "to": 2, "step": 0.1, "decimals": 1, "marks": [0.4, 0.5, 0.625]}),
+        ({"k": "sharemat", "total": 10, "groups": 5, "mode": "share"}, {"k": "numberline", "from": 0, "to": 3, "den": 5, "labels": "ends", "marks": ["12/5"]}),
+        ({"k": "fractionlines", "dens": [4, 5], "marks": ["3/4", "4/5"]}, {"k": "numberline", "from": 0, "to": 1, "step": 0.05, "decimals": 2, "marks": [0.75, 0.8]}),
+    ],
+    "exit": [
+        ({"k": "pvchart", "cols": ["O", "t", "h", "th"], "digits": "1"}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "marks": [0.125]}),
+        ({"k": "sharemat", "total": 6, "groups": 3, "mode": "share"}, {"k": "numberline", "from": 0, "to": 3, "den": 3, "labels": "ends", "marks": ["7/3"]}),
+    ],
+})

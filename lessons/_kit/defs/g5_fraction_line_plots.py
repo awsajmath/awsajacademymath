@@ -359,3 +359,83 @@ L["warm4_guides"] = [
        (["Show 6,750 with place value counters.", "Ask: 6 thousands or 7 thousands? 7 hundreds is more than 5."], ["Draw a line from 6,000 to 7,000 with 6,500 in the middle.", "Mark 6,750: past the middle."], "“Past the middle, so we round up to 7,000.”")),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# lineplot numberline fractionbar datatable (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 8, "hit": [7, 8]}, {"k": "array", "rows": 7, "cols": 8}, {"k": "areamodel", "a": 7, "b": 8, "split": [[7], [5, 3]]}],
+        [{"k": "volume", "l": 4, "w": 2, "h": 2, "layers": True, "unit": "cubes"}, {"k": "array", "rows": 2, "cols": 4, "showTotal": True}, {"k": "multchart", "col": 4, "hit": [2, 4]}],
+        [{"k": "barmodel", "mode": "share", "total": 12, "groups": 3, "each": "?", "answer": 4}, {"k": "fractionbar", "den": 3, "shaded": 2}, {"k": "barbuilder", "story": "⅔ of 12 =", "target": {"mode": "share", "total": 12, "groups": 3, "each": "?", "answer": 4, "k": "barmodel"}}],
+        [{"k": "numberline", "from": 6000, "to": 7000, "step": 100, "labels": [6000, 6500, 7000], "marks": [6750]}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 6750}, {"k": "zoomline", "n": "6750", "round": "1000"}],
+    ],
+    "prereq": [
+        [{"k": "numberline", "from": 0, "to": 1, "den": 4, "labels": "all", "marks": [0.75]}, {"k": "fractionbar", "den": 4, "shaded": 4, "bars": 1}, {"k": "zoomline", "n": "0.75"}],
+        [{"k": "numberline", "from": 0, "to": 1, "den": 4, "labels": "ends", "marks": [{"at": "3/4", "show": "?", "answer": "3/4"}]}, {"k": "fractionbar", "den": 4, "shaded": 3}, {"k": "paperfold", "shape": "strip", "parts": 4, "shade": 3}],
+        [{"k": "numberline", "from": 0, "to": 1, "den": 8, "labels": "ends", "marks": [{"at": "4/8", "show": "?", "answer": "4/8"}]}, {"k": "fractionbar", "den": 8, "shaded": 4}, {"k": "paperfold", "shape": "strip", "parts": 8, "shade": 4}],
+    ],
+    "ido": [
+        [{"k": "lineplot", "from": 1, "to": 3, "den": 4, "data": ["1 1/2", "1 3/4", 2, 2, 2, "2 1/4", "2 1/2", "2 1/2", "2 3/4"], "title": "Crayon length (inches)"}, {"k": "numberline", "from": 1, "to": 3, "den": 4, "labels": "all", "marks": [2.0]}, {"k": "zoomline", "n": "2.0"}],
+        [{"k": "lineplot", "from": 0, "to": 1, "den": 4, "data": [], "title": "Leaf length (inches)"}, {"k": "numberline", "from": 0, "to": 1, "den": 4, "labels": "all", "marks": [0.25, 0.5, 0.75, 1.0]}, {"k": "fractionbar", "den": 4, "shaded": 4, "bars": 1}],
+        [{"k": "lineplot", "from": 0, "to": 1, "den": 4, "data": ["1/4", "1/4", "1/2", "1/2", "1/2", "3/4", 1], "title": "Water in cups (liters)"}, {"k": "numberline", "from": 0, "to": 2, "den": 2, "labels": "all", "marks": [0.5, 1.0, 1.5]}, {"k": "fractionbar", "den": 2, "shaded": 3, "label": "3 halves"}],
+    ],
+    "wedo": [
+        [{"k": "lineplot", "from": 0, "to": 1, "den": 8, "data": ["1/8", "3/8", "3/8", "4/8", "4/8", "5/8", "5/8", "5/8", "7/8"], "title": "Ribbon length (inches)"}, {"k": "numberline", "from": 0, "to": 1, "den": 8, "labels": "all", "marks": [0.625]}, {"k": "fractionbar", "den": 8, "shaded": 8, "bars": 1}],
+        [{"k": "lineplot", "from": 0, "to": 2, "den": 2, "data": [], "title": "Bean plant height (inches)"}, {"k": "numberline", "from": 0, "to": 2, "den": 2, "labels": "all", "marks": [0.5, 1.0, 1.5, 2.0]}, {"k": "fractionbar", "den": 2, "shaded": 4, "bars": 2}],
+        [{"k": "lineplot", "from": 0, "to": 2, "den": 4, "data": ["1/2", "3/4", "3/4", 1, "1 1/4", "1 1/4", "1 1/2"], "title": "Sand in bags (kg)"}, {"k": "numberline", "from": 0, "to": 2, "den": 4, "labels": "all", "marks": [0.5, 1.5]}, {"k": "fractionbar", "den": 4, "shaded": 8, "bars": 2}],
+        [{"k": "lineplot", "from": 0, "to": 1, "den": 4, "data": ["1/4", "1/4", "1/4", "1/4", "1/2", "1/2", "3/4"], "title": "Juice in bottles (liters)"}, {"k": "numberline", "from": 0, "to": 1, "den": 4, "labels": "ends", "marks": [{"at": "4/4", "show": "?", "answer": "4/4"}]}, {"k": "fractionbar", "den": 4, "shaded": 4, "label": "4 quarters"}],
+    ],
+    "youdo": [
+        [{"k": "lineplot", "from": 0, "to": 2, "den": 2, "data": ["1/2", "1/2", 1, 1, 1, "1 1/2", 2], "title": "Paper strip length (inches)"}, {"k": "numberline", "from": 0, "to": 2, "den": 2, "labels": "all", "marks": [1.0]}, {"k": "fractionbar", "den": 2, "shaded": 4, "bars": 2}],
+        [{"k": "lineplot", "from": 0, "to": 1, "den": 4, "data": ["1/4", "1/4", "1/2", "1/2", "1/2", "3/4", "3/4"], "title": "Water for a plant (liters)"}, {"k": "numberline", "from": 0, "to": 1, "den": 4, "labels": "all", "marks": [0.25, 0.5, 0.75]}, {"k": "fractionbar", "den": 4, "shaded": 4, "bars": 1}],
+        [{"k": "lineplot", "from": 0, "to": 2, "den": 2, "data": [], "title": "Pencil length (inches)"}, {"k": "numberline", "from": 0, "to": 2, "den": 2, "labels": "all", "marks": [0.5, 1.0, 1.5]}, {"k": "fractionbar", "den": 2, "shaded": 4, "bars": 2}],
+        [{"k": "lineplot", "from": 0, "to": 2, "den": 4, "data": ["3/4", 1, 1, "1 1/4", "1 1/2", "1 3/4"], "title": "Shell length (inches)"}, {"k": "numberline", "from": 0, "to": 2, "den": 4, "labels": "all", "marks": [0.75, 1.75]}, {"k": "fractionbar", "den": 4, "shaded": 8, "bars": 2}],
+        [{"k": "lineplot", "from": 0, "to": 1, "den": 4, "data": ["1/4", "1/2", "1/2", "1/2", "1/2", "3/4", 1], "title": "Flour in bags (kg)"}, {"k": "numberline", "from": 0, "to": 2, "den": 2, "labels": "ends", "marks": [{"at": "4/2", "show": "?", "answer": "4/2"}]}, {"k": "fractionbar", "den": 2, "shaded": 4, "label": "4 halves"}],
+        [{"k": "lineplot", "from": 0, "to": 1, "den": 8, "data": ["1/8", "1/8", "3/8", "3/8", "3/8", "3/8", "5/8", "7/8"], "title": "Ribbon length (inches)"}, {"k": "numberline", "from": 0, "to": 1, "den": 8, "labels": "all", "marks": [0.125, 0.375]}, {"k": "fractionbar", "den": 8, "shaded": 8, "bars": 1}],
+        [{"k": "lineplot", "from": 0, "to": 1, "den": 4, "data": ["1/4", "1/4", "1/2", "1/2", "1/2", 1], "title": "Water in cups (liters)"}, {"k": "numberline", "from": 0, "to": 3, "den": 4, "labels": "all", "marks": []}, {"k": "fractionbar", "den": 4, "shaded": 12, "label": "6 cups in quarters"}],
+        [{"k": "lineplot", "from": 0, "to": 1, "den": 4, "data": ["1/4", "1/4", "1/2", "1/2", "1/2", "1/2", "3/4", "3/4"], "title": "Water in beakers (liters)"}, {"k": "numberline", "from": 0, "to": 4, "den": 2, "labels": "ends", "marks": [{"at": "8/2", "show": "?", "answer": "8/2"}]}, {"k": "fractionbar", "den": 2, "shaded": 8, "label": "4 liters in halves"}],
+    ],
+    "exit": [
+        [{"k": "lineplot", "from": 0, "to": 2, "den": 4, "data": ["1/2", "3/4", "3/4", "3/4", 1, "1 1/4", "1 1/2"], "title": "Bead string length (inches)"}, {"k": "numberline", "from": 0, "to": 2, "den": 4, "labels": "all", "marks": [0.75]}, {"k": "fractionbar", "den": 4, "shaded": 8, "bars": 2}],
+        [{"k": "lineplot", "from": 0, "to": 2, "den": 4, "data": ["1/4", "1/2", "1/2", 1, "1 1/4", "1 3/4"], "title": "Shoe lace length (feet)"}, {"k": "numberline", "from": 0, "to": 2, "den": 4, "labels": "all", "marks": [0.25, 1.75]}, {"k": "fractionbar", "den": 4, "shaded": 8, "bars": 2}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 56, "rows": 8}, {"k": "array", "rows": 7, "cols": 8}),
+        ({"k": "volume", "l": 4, "w": 2, "h": 2, "layers": True, "unit": "cubes"}, {"k": "array", "rows": 2, "cols": 4, "showTotal": True}),
+        ({"k": "sharemat", "total": 12, "groups": 3, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 12, "groups": 3, "each": "?", "answer": 4}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 6750}, {"k": "numberline", "from": 6000, "to": 7000, "step": 100, "labels": [6000, 6500, 7000], "marks": [6750]}),
+    ],
+    "prereq": [
+        ({"k": "fractionbar", "den": 4, "shaded": 4, "bars": 1}, {"k": "numberline", "from": 0, "to": 1, "den": 4, "labels": "all", "marks": [0.75]}),
+        ({"k": "fractionbar", "den": 4, "shaded": 3}, {"k": "numberline", "from": 0, "to": 1, "den": 4, "labels": "ends", "marks": [{"at": "3/4", "show": "?", "answer": "3/4"}]}),
+        ({"k": "fractionbar", "den": 8, "shaded": 4}, {"k": "numberline", "from": 0, "to": 1, "den": 8, "labels": "ends", "marks": [{"at": "4/8", "show": "?", "answer": "4/8"}]}),
+    ],
+    "ido": [
+        ({"k": "lineplot", "from": 1, "to": 3, "den": 4, "data": ["1 1/2", "1 3/4", 2, 2, 2, "2 1/4", "2 1/2", "2 1/2", "2 3/4"], "title": "Crayon length (inches)"}, {"k": "numberline", "from": 1, "to": 3, "den": 4, "labels": "all", "marks": [2.0]}),
+        ({"k": "fractionbar", "den": 4, "shaded": 4, "bars": 1}, {"k": "lineplot", "from": 0, "to": 1, "den": 4, "data": [], "title": "Leaf length (inches)"}),
+        ({"k": "fractionbar", "den": 2, "shaded": 3, "label": "3 halves"}, {"k": "lineplot", "from": 0, "to": 1, "den": 4, "data": ["1/4", "1/4", "1/2", "1/2", "1/2", "3/4", 1], "title": "Water in cups (liters)"}),
+    ],
+    "wedo": [
+        ({"k": "fractionbar", "den": 8, "shaded": 8, "bars": 1}, {"k": "lineplot", "from": 0, "to": 1, "den": 8, "data": ["1/8", "3/8", "3/8", "4/8", "4/8", "5/8", "5/8", "5/8", "7/8"], "title": "Ribbon length (inches)"}),
+        ({"k": "fractionbar", "den": 2, "shaded": 4, "bars": 2}, {"k": "lineplot", "from": 0, "to": 2, "den": 2, "data": [], "title": "Bean plant height (inches)"}),
+        ({"k": "fractionbar", "den": 4, "shaded": 8, "bars": 2}, {"k": "lineplot", "from": 0, "to": 2, "den": 4, "data": ["1/2", "3/4", "3/4", 1, "1 1/4", "1 1/4", "1 1/2"], "title": "Sand in bags (kg)"}),
+        ({"k": "fractionbar", "den": 4, "shaded": 4, "label": "4 quarters"}, {"k": "lineplot", "from": 0, "to": 1, "den": 4, "data": ["1/4", "1/4", "1/4", "1/4", "1/2", "1/2", "3/4"], "title": "Juice in bottles (liters)"}),
+    ],
+    "youdo": [
+        ({"k": "fractionbar", "den": 2, "shaded": 4, "bars": 2}, {"k": "lineplot", "from": 0, "to": 2, "den": 2, "data": ["1/2", "1/2", 1, 1, 1, "1 1/2", 2], "title": "Paper strip length (inches)"}),
+        ({"k": "fractionbar", "den": 4, "shaded": 4, "bars": 1}, {"k": "lineplot", "from": 0, "to": 1, "den": 4, "data": ["1/4", "1/4", "1/2", "1/2", "1/2", "3/4", "3/4"], "title": "Water for a plant (liters)"}),
+        ({"k": "fractionbar", "den": 2, "shaded": 4, "bars": 2}, {"k": "lineplot", "from": 0, "to": 2, "den": 2, "data": [], "title": "Pencil length (inches)"}),
+        ({"k": "fractionbar", "den": 4, "shaded": 8, "bars": 2}, {"k": "lineplot", "from": 0, "to": 2, "den": 4, "data": ["3/4", 1, 1, "1 1/4", "1 1/2", "1 3/4"], "title": "Shell length (inches)"}),
+        ({"k": "fractionbar", "den": 2, "shaded": 4, "label": "4 halves"}, {"k": "lineplot", "from": 0, "to": 1, "den": 4, "data": ["1/4", "1/2", "1/2", "1/2", "1/2", "3/4", 1], "title": "Flour in bags (kg)"}),
+        ({"k": "fractionbar", "den": 8, "shaded": 8, "bars": 1}, {"k": "lineplot", "from": 0, "to": 1, "den": 8, "data": ["1/8", "1/8", "3/8", "3/8", "3/8", "3/8", "5/8", "7/8"], "title": "Ribbon length (inches)"}),
+        ({"k": "fractionstrips", "dens": [1, 4]}, {"k": "lineplot", "from": 0, "to": 1, "den": 4, "data": ["1/4", "1/4", "1/2", "1/2", "1/2", 1], "title": "Water in cups (liters)"}),
+        ({"k": "equalgroups", "groups": 8, "each": "?", "total": 4, "answer": "1/2"}, {"k": "fractionbar", "den": 2, "shaded": 8, "label": "4 liters in halves"}),
+    ],
+    "exit": [
+        ({"k": "fractionbar", "den": 4, "shaded": 8, "bars": 2}, {"k": "lineplot", "from": 0, "to": 2, "den": 4, "data": ["1/2", "3/4", "3/4", "3/4", 1, "1 1/4", "1 1/2"], "title": "Bead string length (inches)"}),
+        ({"k": "fractionbar", "den": 4, "shaded": 8, "bars": 2}, {"k": "lineplot", "from": 0, "to": 2, "den": 4, "data": ["1/4", "1/2", "1/2", 1, "1 1/4", "1 3/4"], "title": "Shoe lace length (feet)"}),
+    ],
+})

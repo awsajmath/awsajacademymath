@@ -285,3 +285,81 @@ L["warm4_guides"] = [
                       [BM(mode="share", total=1704, groups=4, each="?", answer=426)])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# convert doublenumberline barmodel column jug ruler (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 9, "row": 7}, {"k": "array", "rows": 9, "cols": 7, "showTotal": True}, {"k": "areamodel", "a": 7, "b": 9, "split": [[7], [5, 4]]}],
+        [{"k": "column", "op": "+", "a": "3,265", "b": "1,948"}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "3,265"}, {"k": "base10", "a": 3265, "b": 1948, "op": "+"}],
+        [{"k": "barmodel", "mode": "share", "total": 1000, "groups": 4, "each": "?", "answer": 250}, {"k": "jug", "value": 250, "max": 1000, "step": 250, "unit": "mL"}, {"k": "barbuilder", "story": "1 4 of 1,000 =", "target": {"mode": "share", "total": 1000, "groups": 4, "each": "?", "answer": 250, "k": "barmodel"}}],
+        [{"k": "column", "op": "÷", "a": "1,704", "b": 4, "layout": "short"}, {"k": "barmodel", "mode": "share", "total": 1704, "groups": 4, "each": "?", "answer": 426}, {"k": "pvchart", "digits": "1,704", "cols": ["Th", "H", "T", "O"]}],
+    ],
+    "prereq": [
+        [{"k": "convert", "pair": "km-m", "rows": [1, 1.5]}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "km"}, "bottom": {"from": 0, "to": 2000, "step": 1000, "label": "m"}, "pairs": [[1, 1000], [1.5, 1500]]}, {"k": "ratiotable", "rows": ["km", "m"], "pairs": [[1, 1000], [1.5, 1500]], "moves": True}],
+        [{"k": "convert", "pair": "kg-g", "rows": [2.4]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "kg"}, "bottom": {"from": 0, "to": 3000, "step": 1000, "label": "g"}, "pairs": [[2.4, 2400]]}, {"k": "ratiotable", "rows": ["kg", "g"], "pairs": [[2.4, 2400]], "moves": True}],
+        [{"k": "convert", "pair": "l-ml", "rows": [1, 2, 3, 4]}, {"k": "jug", "value": 500, "max": 1000, "step": 100, "unit": "mL"}],
+    ],
+    "ido": [
+        [{"k": "barbuilder", "story": "A running track is 400 m. Jack runs 3 laps. How far does Jack run? Write it in m and in km. Draw a bar model.", "target": {"mode": "equal", "groups": 3, "each": 400, "unit": "m", "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 400, "unit": "m"}, {"k": "convert", "pair": "km-m", "rows": [1, 1.2]}],
+        [{"k": "convert", "pair": "kg-g", "rows": [1, 2, 3, 4]}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 426, "unit": "g", "total": "?", "answer": 1704}, {"k": "column", "op": "x", "a": "426", "b": "4"}],
+    ],
+    "wedo": [
+        [{"k": "barbuilder", "story": "Mo has 2 L of juice. Mo drinks 200 mL. Mo pours the rest equally into 6 glasses. How much juice is in each glass? Draw a bar model.", "target": {"mode": "partwhole", "whole": 2000, "parts": [200, 1800], "unit": "mL", "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": 2000, "parts": [200, 1800], "unit": "mL"}],
+        [{"k": "barbuilder", "story": "A bottle has 1 L of water. Sara pours out 250 mL. Then Sara pours out 0.5 L. How much water is left? Draw a bar model.", "target": {"mode": "partwhole", "whole": 1000, "parts": [250, 500, "?"], "unit": "mL", "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": 1000, "parts": [250, 500, "?"], "unit": "mL"}, {"k": "convert", "pair": "l-ml", "rows": [1, 2, 3, 4]}],
+        [{"k": "barbuilder", "story": "A cat is 76 cm long. A lion is 3 times as long as the cat. How long is the lion? Write the answer in meters.", "target": {"mode": "equal", "groups": 3, "each": 76, "unit": "cm", "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 76, "unit": "cm"}, {"k": "convert", "pair": "m-cm", "rows": [1, 2, 3, 4]}],
+        [{"k": "convert", "pair": "l-ml", "rows": [3]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "L"}, "bottom": {"from": 0, "to": 3000, "step": 1000, "label": "ml"}, "pairs": [[3, 3000]]}, {"k": "ratiotable", "rows": ["L", "ml"], "pairs": [[3, 3000]], "moves": True}],
+    ],
+    "youdo": [
+        [{"k": "barbuilder", "story": "A bag has 3 kg of rice. Ali uses 500 g. How much rice is left? Write the answer in g.", "target": {"mode": "partwhole", "whole": 3000, "parts": [500, "?"], "unit": "g", "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": 3000, "parts": [500, "?"], "unit": "g"}, {"k": "convert", "pair": "kg-g", "rows": [1, 3]}],
+        [{"k": "barbuilder", "story": "A jug holds 1.5 L. Huan fills 3 jugs with water. How much water is that in mL?", "target": {"mode": "equal", "groups": 3, "each": 1500, "unit": "mL", "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 1500, "unit": "mL"}, {"k": "convert", "pair": "l-ml", "rows": [1, 1.5]}],
+        [{"k": "barbuilder", "story": "A pool is 25 m long. Sara swims 8 lengths. How far does Sara swim in m?", "target": {"mode": "equal", "groups": 8, "each": 25, "unit": "m", "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 8, "each": 25, "unit": "m"}],
+        [{"k": "barbuilder", "story": "A bag of apples has a mass of 350 g. A box holds 12 bags. Find the mass of the box of apples in kg.", "target": {"mode": "equal", "groups": 12, "each": 350, "unit": "g", "total": "?", "answer": 4200, "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 12, "each": 350, "unit": "g", "total": "?", "answer": 4200}, {"k": "column", "op": "x", "a": "350", "b": "12"}],
+        [{"k": "barbuilder", "story": "Dani collects 220 mL of rain on Monday. Dani collects 1 fourth of a liter on Tuesday. How much does Dani collect in all?", "target": {"mode": "partwhole", "whole": "?", "parts": [220, 250], "unit": "mL", "answer": 470, "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [220, 250], "unit": "mL", "answer": 470}, {"k": "convert", "pair": "l-ml", "rows": [1, 2, 3, 4]}],
+        [{"k": "convert", "pair": "kg-g", "rows": [1.2, 2]}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "kg"}, "bottom": {"from": 0, "to": 2000, "step": 1000, "label": "g"}, "pairs": [[1.2, 1200], [2, 2000]]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [1200, 800], "unit": "g", "answer": 2000}],
+        [{"k": "barbuilder", "story": "Jack has a mass of 34.5 kg. Jack stands on a scale with a suitcase. The scale shows 47.2 kg. Find the mass of the suitcase.", "target": {"mode": "partwhole", "whole": 47.2, "parts": [34.5, "?"], "unit": "kg", "answer": 12.7, "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": 47.2, "parts": [34.5, "?"], "unit": "kg", "answer": 12.7}, {"k": "column", "op": "-", "a": "47.2", "b": "34.5"}],
+        [{"k": "barbuilder", "story": "8 cupcakes need 120 g of flour. Mona makes 24 cupcakes. How much flour does Mona need? Write the answer in kg.", "target": {"mode": "equal", "groups": 3, "each": 120, "unit": "g", "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 120, "unit": "g"}, {"k": "convert", "pair": "kg-g", "rows": [0.36, 1]}],
+    ],
+    "exit": [
+        [{"k": "convert", "pair": "kg-g", "rows": [1, 1.32]}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "kg"}, "bottom": {"from": 0, "to": 2000, "step": 1000, "label": "g"}, "pairs": [[1, 1000], [1.32, 1320]]}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 440, "unit": "g", "total": "?", "answer": 1320}],
+        [{"k": "barbuilder", "story": "A ribbon is 296 cm long. Ali cuts off 1.75 m. How long is the piece that is left in cm?", "target": {"mode": "partwhole", "whole": 296, "parts": [175, "?"], "unit": "cm", "answer": 121, "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": 296, "parts": [175, "?"], "unit": "cm", "answer": 121}, {"k": "convert", "pair": "m-cm", "rows": [1, 1.75]}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 63, "rows": 7}, {"k": "array", "rows": 9, "cols": 7, "showTotal": True}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "3,265"}, {"k": "column", "op": "+", "a": "3,265", "b": "1,948"}),
+        ({"k": "jug", "value": 250, "max": 1000, "step": 250, "unit": "mL"}, {"k": "barmodel", "mode": "share", "total": 1000, "groups": 4, "each": "?", "answer": 250}),
+        ({"k": "barmodel", "mode": "share", "total": 1704, "groups": 4, "each": "?", "answer": 426}, {"k": "column", "op": "÷", "a": "1,704", "b": 4, "layout": "short"}),
+    ],
+    "prereq": [
+        ({"k": "convert", "pair": "km-m", "rows": [1, 1.5, 2]}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "km"}, "bottom": {"from": 0, "to": 2000, "step": 1000, "label": "m"}, "pairs": [[1, 1000], [1.5, 1500], [2, 2000]]}),
+        ({"k": "convert", "pair": "kg-g", "rows": [1, 2, 2.4]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "kg"}, "bottom": {"from": 0, "to": 3000, "step": 1000, "label": "g"}, "pairs": [[1, 1000], [2, 2000], [2.4, 2400]]}),
+        ({"k": "jug", "value": 500, "max": 1000, "step": 100, "unit": "mL"}, {"k": "convert", "pair": "l-ml", "rows": [1, 2, 3, 4]}),
+    ],
+    "ido": [
+        ({"k": "paperfold", "shape": "strip", "parts": 3, "shade": 1}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "km"}, "bottom": {"from": 0, "to": 2000, "step": 1000, "label": "m"}, "pairs": [[1, 1000], [1.2, 1200]]}),
+        ({"k": "barmodel", "mode": "equal", "groups": 4, "each": 426, "unit": "g", "total": "?", "answer": 1704}, {"k": "column", "op": "x", "a": "426", "b": "4"}),
+    ],
+    "wedo": [
+        ({"k": "barmodel", "mode": "partwhole", "whole": 2000, "parts": [200, "?"], "unit": "mL", "answer": 1800}, {"k": "barmodel", "mode": "share", "total": 1800, "groups": 6, "each": "?", "answer": 300, "unit": "mL"}),
+        ({"k": "jug", "value": 250, "max": 1000, "step": 250, "unit": "mL"}, {"k": "barmodel", "mode": "partwhole", "whole": 1000, "parts": [250, 500, "?"], "unit": "mL", "answer": 250}),
+        ({"k": "paperfold", "shape": "strip", "parts": 3, "shade": 1}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 76, "unit": "cm", "total": "?", "answer": 228}),
+        ({"k": "convert", "pair": "l-ml", "rows": [3, 3.2]}, {"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "L"}, "bottom": {"from": 0, "to": 4000, "step": 1000, "label": "ml"}, "pairs": [[3, 3000], [3.2, 3200]]}),
+    ],
+    "youdo": [
+        ({"k": "barmodel", "mode": "partwhole", "whole": 3000, "parts": [500, "?"], "unit": "g", "answer": 2500}, {"k": "convert", "pair": "kg-g", "rows": [1, 3]}),
+        ({"k": "barmodel", "mode": "equal", "groups": 3, "each": 1500, "unit": "mL", "total": "?", "answer": 4500}, {"k": "convert", "pair": "l-ml", "rows": [1, 1.5]}),
+        ({"k": "paperfold", "shape": "strip", "parts": 8, "shade": 1}, {"k": "barmodel", "mode": "equal", "groups": 8, "each": 25, "unit": "m", "total": "?", "answer": 200}),
+        ({"k": "barmodel", "mode": "equal", "groups": 12, "each": 350, "unit": "g", "total": "?", "answer": 4200}, {"k": "column", "op": "x", "a": "350", "b": "12"}),
+        ({"k": "jug", "value": 250, "max": 1000, "step": 250, "unit": "mL"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [220, 250], "unit": "mL", "answer": 470}),
+        ({"k": "convert", "pair": "kg-g", "rows": [1.2, 2]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [1200, 800], "unit": "g", "answer": 2000}),
+        ({"k": "pvchart", "digits": "47.2", "cols": ["T", "O", "t"]}, {"k": "barmodel", "mode": "partwhole", "whole": 47.2, "parts": [34.5, "?"], "unit": "kg", "answer": 12.7}),
+        ({"k": "barmodel", "mode": "equal", "groups": 3, "each": 120, "unit": "g", "total": "?", "answer": 360}, {"k": "ratiotable", "rows": ["kg", "g"], "pairs": [[0.36, 360], [1, 1000]], "moves": True}),
+    ],
+    "exit": [
+        ({"k": "barmodel", "mode": "equal", "groups": 3, "each": 440, "unit": "g", "total": "?", "answer": 1320}, {"k": "convert", "pair": "kg-g", "rows": [1, 1.32]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 296, "parts": [175, "?"], "unit": "cm", "answer": 121}, {"k": "convert", "pair": "m-cm", "rows": [1, 1.75]}),
+    ],
+})

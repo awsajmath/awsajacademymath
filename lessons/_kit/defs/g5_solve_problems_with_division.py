@@ -248,3 +248,81 @@ L["warm4_guides"] = [
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]):
     _w["guide"] = _g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# barmodel partwhole equalgroups column multchart (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 8, "hit": [9, 8]}, {"k": "equalgroups", "groups": 8, "each": 9, "total": 72}, {"k": "array", "rows": 9, "cols": 8, "showTotal": True}],
+        [{"k": "column", "op": "÷", "a": 1368, "b": 4}, {"k": "partwhole", "whole": 1368, "parts": [1200, 160, 8]}, {"k": "pvchart", "digits": "1368", "cols": ["Th", "H", "T", "O"]}],
+        [{"k": "column", "op": "-", "a": "5,000", "b": "1,236"}, {"k": "numberline", "from": 1000, "to": 5000, "step": 250, "marks": [1236, 1300, 2000, 5000]}, {"k": "pvchart", "digits": "5,000", "cols": ["Th", "H", "T", "O"]}],
+        [{"k": "numberline", "from": 4500, "to": 4600, "step": 10, "labels": "ends", "marks": [4550, 4567]}, {"k": "zoomline", "n": "4,567", "round": "100"}, {"k": "pvchart", "digits": "4,567", "cols": ["Th", "H", "T", "O"]}],
+    ],
+    "prereq": [
+        [{"k": "equalgroups", "groups": 6, "each": 100, "total": 600}, {"k": "column", "op": "÷", "a": "600", "b": "6", "mode": "steps"}, {"k": "multchart", "col": 6}],
+        [{"k": "equalgroups", "groups": 6, "each": 30, "total": 180}, {"k": "column", "op": "÷", "a": "180", "b": "6", "mode": "steps"}, {"k": "multchart", "col": 6}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 84, "parts": [80, 4]}, {"k": "partwhole", "whole": 84, "parts": [80, 4]}, {"k": "equalgroups", "groups": 4, "each": 21, "total": 84}],
+    ],
+    "ido": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": 560, "parts": [400, 160]}, {"k": "partwhole", "whole": 560, "parts": [400, 160]}, {"k": "equalgroups", "groups": 4, "each": 140, "total": 560}],
+        [{"k": "barmodel", "mode": "share", "total": 720, "groups": 2, "each": 360}, {"k": "column", "op": "÷", "a": "720", "b": "6", "mode": "steps"}, {"k": "multchart", "col": 6}],
+        [{"k": "barbuilder", "story": "A bus holds 40 people. 130 people go on a trip. How many buses are needed?", "target": {"mode": "share", "total": 130, "groups": 4, "each": 40, "k": "barmodel"}}, {"k": "barmodel", "mode": "share", "total": 130, "groups": 4, "each": 40}, {"k": "column", "op": "÷", "a": 130, "b": 40}],
+    ],
+    "wedo": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": 780, "parts": [600, 180]}, {"k": "partwhole", "whole": 780, "parts": [600, 180]}, {"k": "equalgroups", "groups": 6, "each": 130, "total": 780}],
+        [{"k": "barbuilder", "story": "Tiny says: “To divide by 6, divide by 2, then by 2, then by 2.” Is Tiny correct? Explain.", "target": {"mode": "share", "total": 48, "groups": 6, "each": 8, "k": "barmodel"}}, {"k": "barmodel", "mode": "share", "total": 48, "groups": 6, "each": 8}, {"k": "equalgroups", "groups": 6, "each": 8, "total": 48}],
+        [{"k": "column", "op": "÷", "a": "68,000", "b": "20", "mode": "steps"}, {"k": "pvchart", "digits": 3400}, {"k": "base10", "a": 3400, "op": "show"}],
+    ],
+    "youdo": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": 840, "parts": [800, 40]}, {"k": "partwhole", "whole": 840, "parts": [800, 40]}, {"k": "equalgroups", "groups": 4, "each": 210, "total": 840}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 636, "parts": [600, 36]}, {"k": "partwhole", "whole": 636, "parts": [600, 36]}, {"k": "equalgroups", "groups": 6, "each": 106, "total": 636}],
+        [{"k": "barmodel", "mode": "share", "total": 480, "groups": 2, "each": 240}, {"k": "column", "op": "÷", "a": "480", "b": "6", "mode": "steps"}, {"k": "multchart", "col": 3}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 952, "parts": [700, 252]}, {"k": "partwhole", "whole": 952, "parts": [700, 252]}, {"k": "equalgroups", "groups": 7, "each": 136, "total": 952}],
+        [{"k": "barmodel", "mode": "share", "total": 90, "groups": 5, "each": 18}, {"k": "equalgroups", "groups": 5, "each": 18, "total": 90}, {"k": "column", "op": "÷", "a": "500", "b": "200", "mode": "steps"}],
+        [{"k": "barbuilder", "story": "Eggs go in boxes of 6. There are 255 eggs. How many boxes can be filled?", "target": {"mode": "group", "total": 255, "each": 6, "groups": 42, "k": "barmodel"}}, {"k": "barmodel", "mode": "group", "total": 255, "each": 6, "groups": 42}, {"k": "equalgroups", "groups": 42, "each": 6, "total": 255, "remainder": 3}],
+        [{"k": "barbuilder", "story": "A school pays QR 960 for 8 footballs. It buys 5 more footballs at the same price. How much do the 5 footballs cost?", "target": {"mode": "share", "total": 960, "groups": 8, "each": 120, "k": "barmodel"}}, {"k": "barmodel", "mode": "share", "total": 960, "groups": 8, "each": 120}, {"k": "column", "op": "÷", "a": "960", "b": "8", "mode": "steps"}],
+        [{"k": "barbuilder", "story": "532 people go on a trip. 1 bus holds 24 people. Amir says: “532 ÷ 24 = 22 r 4, so 22 buses.” Explain why Amir is wrong.", "target": {"mode": "group", "total": 532, "each": 24, "groups": 22, "k": "barmodel"}}, {"k": "barmodel", "mode": "group", "total": 532, "each": 24, "groups": 22}, {"k": "column", "op": "÷", "a": 532, "b": 24}],
+    ],
+    "exit": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": 868, "parts": [800, 68]}, {"k": "partwhole", "whole": 868, "parts": [800, 68]}, {"k": "equalgroups", "groups": 4, "each": 217, "total": 868}],
+        [{"k": "barbuilder", "story": "A coach seats 24 people. 768 people travel. How many coaches are needed?", "target": {"mode": "group", "total": 768, "each": 24, "groups": 32, "k": "barmodel"}}, {"k": "barmodel", "mode": "group", "total": 768, "each": 24, "groups": 32}, {"k": "column", "op": "÷", "a": 768, "b": 24}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "equalgroups", "groups": 8, "each": 9, "total": 72}, {"k": "array", "rows": 9, "cols": 8, "showTotal": True}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 1368, "parts": [1200, 160, 8]}, {"k": "partwhole", "whole": 1368, "parts": [1200, 160, 8]}),
+        ({"k": "pvchart", "digits": "5,000", "cols": ["Th", "H", "T", "O"]}, {"k": "numberline", "from": 1000, "to": 5000, "step": 250, "marks": [1236, 1300, 2000, 5000]}),
+        ({"k": "pvchart", "digits": "4,567", "cols": ["Th", "H", "T", "O"]}, {"k": "numberline", "from": 4500, "to": 4600, "step": 10, "labels": "ends", "marks": [4550, 4567]}),
+    ],
+    "prereq": [
+        ({"k": "equalgroups", "groups": 6, "each": 100, "total": 600}, {"k": "column", "op": "÷", "a": "600", "b": "6", "mode": "steps"}),
+        ({"k": "equalgroups", "groups": 6, "each": 30, "total": 180}, {"k": "column", "op": "÷", "a": "180", "b": "6", "mode": "steps"}),
+        ({"k": "pvchart", "digits": "84", "cols": ["T", "O"]}, {"k": "partwhole", "whole": 84, "parts": [80, 4]}),
+    ],
+    "ido": [
+        ({"k": "pvchart", "digits": "560", "cols": ["H", "T", "O"]}, {"k": "partwhole", "whole": 560, "parts": [400, 160]}),
+        ({"k": "barmodel", "mode": "share", "total": 720, "groups": 2, "each": 360}, {"k": "multchart", "col": 6}),
+        ({"k": "barmodel", "mode": "group", "total": 130, "each": 40, "groups": 3}, {"k": "column", "op": "÷", "a": 130, "b": 40}),
+    ],
+    "wedo": [
+        ({"k": "pvchart", "digits": "780", "cols": ["H", "T", "O"]}, {"k": "partwhole", "whole": 780, "parts": [600, 180]}),
+        ({"k": "sharemat", "total": 48, "groups": 6, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 48, "groups": 6, "each": 8}),
+        ({"k": "pvchart", "digits": "34,000", "cols": ["TTh", "Th", "H", "T", "O"]}, {"k": "column", "op": "÷", "a": "68,000", "b": "20", "mode": "steps"}),
+    ],
+    "youdo": [
+        ({"k": "pvchart", "digits": "840", "cols": ["H", "T", "O"]}, {"k": "partwhole", "whole": 840, "parts": [800, 40]}),
+        ({"k": "pvchart", "digits": "636", "cols": ["H", "T", "O"]}, {"k": "partwhole", "whole": 636, "parts": [600, 36]}),
+        ({"k": "barmodel", "mode": "share", "total": 480, "groups": 2, "each": 240}, {"k": "multchart", "col": 3}),
+        ({"k": "pvchart", "digits": "952", "cols": ["H", "T", "O"]}, {"k": "partwhole", "whole": 952, "parts": [700, 252]}),
+        ({"k": "equalgroups", "groups": 5, "each": 18, "total": 90}, {"k": "multchart", "col": 6}),
+        ({"k": "equalgroups", "groups": 42, "each": 6, "total": 255, "remainder": 3}, {"k": "barmodel", "mode": "group", "total": 255, "each": 6, "groups": 42}),
+        ({"k": "barmodel", "mode": "share", "total": 960, "groups": 8, "each": 120}, {"k": "column", "op": "÷", "a": "960", "b": "8", "mode": "steps"}),
+        ({"k": "barmodel", "mode": "group", "total": 532, "each": 24, "groups": 22}, {"k": "column", "op": "÷", "a": 532, "b": 24}),
+    ],
+    "exit": [
+        ({"k": "pvchart", "digits": "868", "cols": ["H", "T", "O"]}, {"k": "partwhole", "whole": 868, "parts": [800, 68]}),
+        ({"k": "barmodel", "mode": "group", "total": 768, "each": 24, "groups": 32}, {"k": "column", "op": "÷", "a": 768, "b": 24}),
+    ],
+})

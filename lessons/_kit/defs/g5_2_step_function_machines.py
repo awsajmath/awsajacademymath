@@ -388,3 +388,81 @@ L["warm4_guides"] = [
                      tools=[NL(3.4, 3.5, 0.01, decimals=2, marks=[3.47]), {"k": "decimalgrid", "shaded": 47}])),
 ]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# functionmachine ruletable barmodel numberline equalgroups multchart (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 8, "row": 7}, {"k": "array", "rows": 7, "cols": 8, "split": 4, "showTotal": True}, {"k": "areamodel", "a": 7, "b": 8, "split": [[7], [5, 3]]}],
+        [{"k": "expression", "expr": "4 + 3 × 5"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [4, 15], "answer": 19}],
+        [{"k": "column", "op": "×", "a": "1,236", "b": 4}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "1,236"}, {"k": "base10", "a": 1236, "op": "show"}],
+        [{"k": "numberline", "from": 3.4, "to": 3.5, "step": 0.01, "decimals": 2, "marks": [3.47]}, {"k": "decimalgrid", "shaded": 47}, {"k": "zoomline", "n": "3.47", "round": "0.1"}],
+    ],
+    "prereq": [
+        [{"k": "functionmachine", "input": 5, "rules": ["× 3"], "output": "?", "answer": 15}, {"k": "ruletable", "rule": "× 3", "inputs": [5, 6, 7, 8]}, {"k": "equalgroups", "groups": 5, "each": 3, "total": 15}],
+        [{"k": "equalgroups", "groups": 5, "each": 2, "total": 10}, {"k": "multchart", "col": 5}, {"k": "array", "rows": 5, "cols": 2, "showTotal": True}],
+        [{"k": "functionmachine", "input": "?", "rules": ["− 8"], "output": 2, "answer": 10}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "marks": [2, 10], "jumps": [[2, 10, "+ 8"]]}],
+    ],
+    "ido": [
+        [{"k": "functionmachine", "input": 3, "rules": ["× 2", "+ 1"], "output": "?", "answer": 7}, {"k": "ruletable", "rule": "× 2 + 1", "inputs": [3, 4, 5, 6]}, {"k": "sharemat", "total": 7, "mode": "fair", "pairs": True}],
+        [{"k": "functionmachine", "input": "?", "rules": ["× 2", "+ 1"], "output": 11, "answer": 5}, {"k": "barmodel", "mode": "share", "total": 10, "groups": 2, "each": "?", "answer": 5}, {"k": "barbuilder", "story": "Find the input. Start at the output. Undo the last box first.", "target": {"mode": "share", "total": 10, "groups": 2, "each": "?", "answer": 5, "k": "barmodel"}}],
+    ],
+    "wedo": [
+        [{"k": "functionmachine", "input": 1, "rules": ["× 2", "+ 1"], "output": "?", "answer": 3}, {"k": "ruletable", "rule": "× 2 + 1", "inputs": [1, 2, 3, 4]}],
+        [{"k": "functionmachine", "input": 1, "rules": ["× 5", "+ 2"], "output": "?"}, {"k": "ruletable", "inputs": [1, 2, 3, 10], "rule": "× 5, + 2"}, {"k": "multchart", "col": 5}],
+        [{"k": "functionmachine", "input": "?", "rules": ["+ 10", "− 3"], "output": 8, "answer": 1}, {"k": "numberline", "from": 0, "to": 12, "jumps": [[8, 11, "+ 3"], [11, 1, "− 10"]]}],
+        [{"k": "functionmachine", "input": 2, "rules": ["× 4", "× 6"], "output": "?", "answer": 48}, {"k": "ruletable", "rule": "× 4 × 6", "inputs": [2, 3, 4, 5]}, {"k": "areamodel", "a": 2, "b": 24, "split": [[2], [10, 14]]}],
+    ],
+    "youdo": [
+        [{"k": "functionmachine", "input": 2, "rules": ["× 5", "+ 2"], "output": "?", "answer": 12}, {"k": "ruletable", "rule": "× 5 + 2", "inputs": [2, 3, 4, 5]}, {"k": "equalgroups", "groups": 5, "each": 2, "total": 10}],
+        [{"k": "functionmachine", "input": 13, "rules": ["− 3", "÷ 2"], "output": "?", "answer": 5}, {"k": "ruletable", "rule": "− 3 ÷ 2", "inputs": [13, 14, 15, 16]}, {"k": "barmodel", "mode": "share", "total": 10, "groups": 2, "each": "?", "answer": 5}],
+        [{"k": "functionmachine", "input": 1, "rules": ["× 5", "+ 4"], "output": "?"}, {"k": "ruletable", "inputs": [1, 5, 8, "?"], "outputs": ["?", "?", "?", 39], "rule": "× 5, + 4"}, {"k": "multchart", "col": 5}],
+        [{"k": "functionmachine", "input": "?", "rules": ["× 3", "+ 4"], "output": 19, "answer": 5}, {"k": "barmodel", "mode": "share", "total": 15, "groups": 3, "each": "?", "answer": 5}, {"k": "barbuilder", "story": "Find the input. Undo the last box first.", "target": {"mode": "share", "total": 15, "groups": 3, "each": "?", "answer": 5, "k": "barmodel"}}],
+        [{"k": "functionmachine", "input": "?", "rules": ["− 3", "× 4"], "output": 40, "answer": 13}, {"k": "barmodel", "mode": "share", "total": 40, "groups": 4, "each": "?", "answer": 10}, {"k": "numberline", "from": 0, "to": 15, "step": 1, "marks": [10, 13], "jumps": [[10, 13, "+ 3"]]}],
+        [{"k": "functionmachine", "input": 1, "rules": ["× 5", "+ 2"], "output": "?", "answer": 7}, {"k": "ruletable", "rule": "× 5 + 2", "inputs": [1, 2, 3, 4]}],
+        [{"k": "functionmachine", "input": 1, "rules": ["× 5", "× 2"], "output": "?", "answer": 10}, {"k": "ruletable", "rule": "× 5 × 2", "inputs": [1, 2, 3, 4]}],
+        [{"k": "functionmachine", "input": 4, "rules": ["× 3", "+ 2"], "output": "?", "answer": 14}, {"k": "ruletable", "rule": "× 3 + 2", "inputs": [4, 5, 6, 7]}],
+    ],
+    "exit": [
+        [{"k": "functionmachine", "input": 3, "rules": ["× 5", "+ 4"], "output": "?", "answer": 19}, {"k": "ruletable", "rule": "× 5 + 4", "inputs": [3, 4, 5, 6]}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "marks": [15, 19], "jumps": [[15, 19, "+ 4"]]}],
+        [{"k": "functionmachine", "input": "?", "rules": ["× 5", "− 4"], "output": 51, "answer": 11}, {"k": "barmodel", "mode": "share", "total": 55, "groups": 5, "each": "?", "answer": 11}, {"k": "barbuilder", "story": "Find the input. × 5, then − 4, output 51.", "target": {"mode": "share", "total": 55, "groups": 5, "each": "?", "answer": 11, "k": "barmodel"}}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 56, "rows": 8}, {"k": "array", "rows": 7, "cols": 8, "split": 4, "showTotal": True}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [4, 15], "answer": 19}, {"k": "expression", "expr": "4 + 3 × 5"}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "1,236"}, {"k": "areamodel", "a": 1236, "b": 4, "split": "place"}),
+        ({"k": "decimalgrid", "shaded": 47}, {"k": "numberline", "from": 3.4, "to": 3.5, "step": 0.01, "decimals": 2, "marks": [3.47]}),
+    ],
+    "prereq": [
+        ({"k": "sharemat", "total": 15, "groups": 5, "mode": "share"}, {"k": "functionmachine", "input": 5, "rules": ["× 3"], "output": "?", "answer": 15}),
+        ({"k": "sharemat", "total": 10, "groups": 5, "mode": "share"}, {"k": "equalgroups", "groups": 5, "each": 2, "total": 10}),
+        ({"k": "functionmachine", "input": "?", "rules": ["− 8"], "output": 2, "answer": 10}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "marks": [2, 10], "jumps": [[2, 10, "+ 8"]]}),
+    ],
+    "ido": [
+        ({"k": "sharemat", "total": 7, "mode": "fair", "pairs": True}, {"k": "functionmachine", "input": 3, "rules": ["× 2", "+ 1"], "output": "?", "answer": 7}),
+        ({"k": "sharemat", "total": 10, "groups": 2, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 10, "groups": 2, "each": "?", "answer": 5}),
+    ],
+    "wedo": [
+        ({"k": "functionmachine", "input": 1, "rules": ["× 2", "+ 1"], "output": "?", "answer": 3}, {"k": "ruletable", "rule": "× 2 + 1", "inputs": [1, 2, 3, 4]}),
+        ({"k": "ruletable", "inputs": [1, 2, 3, 10], "rule": "× 5 + 2", "outputs": ["?", "?", "?", "?"]}, {"k": "multchart", "col": 5}),
+        ({"k": "functionmachine", "input": "?", "rules": ["+ 10", "− 3"], "output": 8, "answer": 1}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "marks": [1, 8, 11], "jumps": [[8, 11, "+ 3"], [11, 1, "− 10"]]}),
+        ({"k": "counters", "n": 48, "rows": 24}, {"k": "array", "rows": 2, "cols": 24, "showTotal": True}),
+    ],
+    "youdo": [
+        ({"k": "sharemat", "total": 10, "groups": 5, "mode": "share"}, {"k": "functionmachine", "input": 2, "rules": ["× 5", "+ 2"], "output": "?", "answer": 12}),
+        ({"k": "sharemat", "total": 10, "groups": 2, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 10, "groups": 2, "each": "?", "answer": 5}),
+        ({"k": "ruletable", "inputs": [1, 5, 8, "?"], "outputs": ["?", "?", "?", 39], "rule": "× 5 + 4"}, {"k": "multchart", "col": 5}),
+        ({"k": "sharemat", "total": 15, "groups": 3, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 15, "groups": 3, "each": "?", "answer": 5}),
+        ({"k": "sharemat", "total": 40, "groups": 4, "mode": "share"}, {"k": "numberline", "from": 0, "to": 15, "step": 1, "marks": [10, 13], "jumps": [[10, 13, "+ 3"]]}),
+        ({"k": "functionmachine", "input": 1, "rules": ["× 5", "+ 2"], "output": "?", "answer": 7}, {"k": "ruletable", "rule": "× 5 + 2", "inputs": [1, 2, 3, 4]}),
+        ({"k": "functionmachine", "input": 1, "rules": ["× 5", "× 2"], "output": "?", "answer": 10}, {"k": "ruletable", "rule": "× 5 × 2", "inputs": [1, 2, 3, 4]}),
+        ({"k": "coins", "bills": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], "price": "QR 14"}, {"k": "functionmachine", "input": 4, "rules": ["× 3", "+ 2"], "output": "?", "answer": 14}),
+    ],
+    "exit": [
+        ({"k": "functionmachine", "input": 3, "rules": ["× 5", "+ 4"], "output": "?", "answer": 19}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "marks": [15, 19], "jumps": [[15, 19, "+ 4"]]}),
+        ({"k": "sharemat", "total": 55, "groups": 5, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 55, "groups": 5, "each": "?", "answer": 11}),
+    ],
+})

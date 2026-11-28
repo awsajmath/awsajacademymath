@@ -291,3 +291,85 @@ L["warm4_guides"] = [
                      "“The parts fill the right angle.”", [{"k": "angle", "deg": 90, "split": 60}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [60, "?"], "answer": 30}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# doublenumberline convert barmodel ratiotable ruler numberline (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 8, "row": 12}, {"k": "array", "rows": 8, "cols": 12, "split": 10, "showTotal": True}, {"k": "areamodel", "a": 8, "b": 12, "split": "place"}],
+        [{"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": "?", "answer": 5}, {"k": "fractionbar", "den": 4, "shaded": 3}, {"k": "barbuilder", "target": {"mode": "share", "total": 20, "groups": 4, "each": "?", "answer": 5, "k": "barmodel"}}],
+        [{"k": "column", "op": "-", "a": "3,508", "b": "1,276"}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "3,508"}, {"k": "base10", "a": 3508, "b": 1276, "op": "-"}],
+        [{"k": "angle", "deg": 90, "split": 60}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [60, "?"], "answer": 30}, {"k": "protractor", "deg": 90}],
+    ],
+    "prereq": [
+        [{"k": "convert", "pair": "ft-in", "rows": [1, 2, 3, 4]}, {"k": "ruler"}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "yd"}, "bottom": {"from": 0, "to": 6, "step": 3, "label": "ft"}, "pairs": [[1, 3], [2, 6]]}, {"k": "convert", "pair": "yd-ft", "rows": [1, 2]}, {"k": "ratiotable", "rows": ["yd", "ft"], "pairs": [[1, 3], [2, 6]], "moves": True}],
+        [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 12, "total": "?", "unit": "", "answer": 48}, {"k": "multchart", "col": 4}, {"k": "barbuilder", "story": "4 × 12 =", "target": {"mode": "equal", "groups": 4, "each": 12, "total": "?", "unit": "", "answer": 48, "k": "barmodel"}}],
+    ],
+    "ido": [
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "ft"}, "bottom": {"from": 0, "to": 36, "step": 12, "label": "in"}, "pairs": [[1, 12], [2, 24], [3, 36]]}, {"k": "convert", "pair": "ft-in", "rows": [1, 2, 3]}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 12, "total": "?", "unit": "inches", "answer": 36}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 6, "step": 1, "label": "yd"}, "bottom": {"from": 0, "to": 18, "step": 3, "label": "ft"}, "pairs": [[1, 3], [2, 6], [6, 18]]}, {"k": "convert", "pair": "yd-ft", "rows": [1, 2, 6]}, {"k": "barmodel", "mode": "equal", "groups": 6, "each": 3, "total": "?", "unit": "feet", "answer": 18}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "ft"}, "bottom": {"from": 0, "to": 48, "step": 12, "label": "in"}, "pairs": [[1, 12], [2, 24], [3, 36], [4, 48]]}, {"k": "convert", "pair": "ft-in", "rows": [1, 2, 3, 4]}, {"k": "barmodel", "mode": "group", "total": 48, "each": 12, "groups": "?", "unit": "inches", "answer": 4}],
+    ],
+    "wedo": [
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 5, "step": 1, "label": "ft"}, "bottom": {"from": 0, "to": 60, "step": 12, "label": "in"}, "pairs": [[1, 12], [5, 60]]}, {"k": "convert", "pair": "ft-in", "rows": [1, 5]}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 12, "total": "?", "unit": "inches", "answer": 60}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "yd"}, "bottom": {"from": 0, "to": 12, "step": 3, "label": "ft"}, "pairs": [[1, 3], [4, 12]]}, {"k": "convert", "pair": "yd-ft", "rows": [1, 4]}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 3, "total": "?", "unit": "feet", "answer": 12}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "mi"}, "bottom": {"from": 0, "to": "10,560", "step": 5280, "label": "ft"}, "pairs": [[1, 5280], [2, "10,560"]]}, {"k": "convert", "pair": "mi-ft", "rows": [1, 2]}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 5280, "total": "?", "unit": "feet", "answer": 10560}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "yd"}, "bottom": {"from": 0, "to": 9, "step": 3, "label": "ft"}, "pairs": [[1, 3], [2, 6], [3, 9]]}, {"k": "convert", "pair": "yd-ft", "rows": [1, 2, 3]}, {"k": "barmodel", "mode": "group", "total": 9, "each": 3, "groups": "?", "unit": "feet", "answer": 3}],
+    ],
+    "youdo": [
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "ft"}, "bottom": {"from": 0, "to": 24, "step": 12, "label": "in"}, "pairs": [[1, 12], [2, 24]]}, {"k": "convert", "pair": "ft-in", "rows": [1, 2]}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 12, "total": "?", "unit": "inches", "answer": 24}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "yd"}, "bottom": {"from": 0, "to": 9, "step": 3, "label": "ft"}, "pairs": [[1, 3], [2, 6], [3, 9]]}, {"k": "convert", "pair": "yd-ft", "rows": [1, 2, 3]}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 3, "total": "?", "unit": "feet", "answer": 9}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "yd"}, "bottom": {"from": 0, "to": 36, "step": 36, "label": "in"}, "pairs": [[1, 36]]}, {"k": "convert", "pair": "yd-in", "rows": [1]}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 12, "total": "?", "unit": "inches", "answer": 36}],
+        [{"k": "convert", "pair": "ft-in", "rows": [1, 2, 3, 4]}, {"k": "barmodel", "mode": "group", "total": 72, "each": 12, "groups": "?", "unit": "inches", "answer": 6}, {"k": "numberline", "from": 0, "to": 72, "step": 12, "labels": "all"}],
+        [{"k": "convert", "pair": "yd-ft", "rows": [1, 2, 3, 4]}, {"k": "barmodel", "mode": "group", "total": 15, "each": 3, "groups": "?", "unit": "feet", "answer": 5}, {"k": "numberline", "from": 0, "to": 15, "step": 3, "labels": "all"}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "ft"}, "bottom": {"from": 0, "to": 48, "step": 12, "label": "in"}, "pairs": [[1, 12], [4, 48]]}, {"k": "convert", "pair": "ft-in", "rows": [1, 4]}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 12, "total": "?", "unit": "inches", "answer": 48}],
+        [{"k": "barbuilder", "story": "Ali jumps 6 feet. Omar jumps 5 feet. Find how many inches they jump in all.", "target": {"mode": "equal", "groups": 11, "each": 12, "total": "?", "unit": "inches", "answer": 132, "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 11, "each": 12, "total": "?", "unit": "inches", "answer": 132}, {"k": "doublenumberline", "top": {"from": 0, "to": 11, "step": 1, "label": "ft"}, "bottom": {"from": 0, "to": 132, "step": 12, "label": "in"}, "pairs": [[1, 12], [5, 60], [6, 72], [11, 132]]}],
+        [{"k": "barbuilder", "story": "A rope is 7 yards long. Ali cuts off 5 feet. 1. Convert 7 yards to feet. 2. Find the feet left.", "target": {"mode": "equal", "groups": 7, "each": 3, "total": "?", "unit": "feet", "answer": 21, "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 7, "each": 3, "total": "?", "unit": "feet", "answer": 21}, {"k": "convert", "pair": "yd-ft", "rows": [1, 2, 3, 4]}],
+        [{"k": "barbuilder", "story": "A track is 440 yards long. 1 mile = 1,760 yards. Find the laps in 1 mile.", "target": {"mode": "group", "total": 1760, "each": 440, "groups": "?", "unit": "yards", "answer": 4, "k": "barmodel"}}, {"k": "barmodel", "mode": "group", "total": 1760, "each": 440, "groups": "?", "unit": "yards", "answer": 4}, {"k": "convert", "pair": "yd-ft", "rows": [1, 2, 3, 4]}],
+    ],
+    "exit": [
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 8, "step": 1, "label": "ft"}, "bottom": {"from": 0, "to": 96, "step": 12, "label": "in"}, "pairs": [[1, 12], [8, 96]]}, {"k": "convert", "pair": "ft-in", "rows": [1, 8]}, {"k": "barmodel", "mode": "equal", "groups": 8, "each": 12, "total": "?", "unit": "inches", "answer": 96}],
+        [{"k": "convert", "pair": "yd-ft", "rows": [1, 2, 3, 4]}, {"k": "barmodel", "mode": "group", "total": 24, "each": 3, "groups": "?", "unit": "feet", "answer": 8}, {"k": "numberline", "from": 0, "to": 24, "step": 3, "labels": "all"}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 96, "rows": 12}, {"k": "areamodel", "a": 8, "b": 12, "split": "place"}),
+        ({"k": "sharemat", "total": 20, "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": "?", "answer": 5}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "3,508"}, {"k": "numberline", "open": True, "from": 1276, "to": 3508, "jumps": [[1276, 1300, "+24"], [1300, 3500, "+2,200"], [3500, 3508, "+8"]]}),
+        ({"k": "protractor", "deg": 90}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [60, "?"], "answer": 30}),
+    ],
+    "prereq": [
+        ({"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 12}, {"k": "convert", "pair": "ft-in", "rows": [1, 2, 3, 4]}),
+        ({"k": "convert", "pair": "yd-ft", "rows": [1, 2]}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "yd"}, "bottom": {"from": 0, "to": 6, "step": 3, "label": "ft"}, "pairs": [[1, 3], [2, 6]]}),
+        ({"k": "equalgroups", "groups": 4, "each": 12, "total": "?"}, {"k": "areamodel", "a": 4, "b": 12, "split": "place"}),
+    ],
+    "ido": [
+        ({"k": "convert", "pair": "ft-in", "rows": [1, 2, 3]}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 12, "total": "?", "unit": "inches", "answer": 36}),
+        ({"k": "paperfold", "shape": "strip", "parts": 6, "shade": 1}, {"k": "barmodel", "mode": "equal", "groups": 6, "each": 3, "total": "?", "unit": "feet", "answer": 18}),
+        ({"k": "barmodel", "mode": "group", "total": 48, "each": 12, "groups": "?", "unit": "inches", "answer": 4}, {"k": "numberline", "from": 0, "to": 48, "step": 12, "labels": "all"}),
+    ],
+    "wedo": [
+        ({"k": "convert", "pair": "ft-in", "rows": [1, 5]}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 12, "total": "?", "unit": "inches", "answer": 60}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 3, "total": "?", "unit": "feet", "answer": 12}),
+        ({"k": "pvchart", "digits": "5280", "cols": ["Th", "H", "T", "O"]}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 5280, "total": "?", "unit": "feet", "answer": 10560}),
+        ({"k": "barmodel", "mode": "group", "total": 9, "each": 3, "groups": "?", "unit": "feet", "answer": 3}, {"k": "convert", "pair": "yd-ft", "rows": [1, 2, 3]}),
+    ],
+    "youdo": [
+        ({"k": "convert", "pair": "ft-in", "rows": [1, 2]}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 12, "total": "?", "unit": "inches", "answer": 24}),
+        ({"k": "paperfold", "shape": "strip", "parts": 3, "shade": 1}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 3, "total": "?", "unit": "feet", "answer": 9}),
+        ({"k": "convert", "pair": "yd-in", "rows": [1]}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 12, "total": "?", "unit": "inches", "answer": 36}),
+        ({"k": "barmodel", "mode": "group", "total": 72, "each": 12, "groups": "?", "unit": "inches", "answer": 6}, {"k": "numberline", "from": 0, "to": 72, "step": 12, "labels": "all"}),
+        ({"k": "barmodel", "mode": "group", "total": 15, "each": 3, "groups": "?", "unit": "feet", "answer": 5}, {"k": "numberline", "from": 0, "to": 15, "step": 3, "labels": "all"}),
+        ({"k": "convert", "pair": "ft-in", "rows": [1, 4]}, {"k": "numberline", "from": 40, "to": 52, "step": 1, "labels": [40, 48, 50, 52], "marks": [48, 50]}),
+        ({"k": "convert", "pair": "ft-in", "rows": [1, 5, 6, 11]}, {"k": "barmodel", "mode": "equal", "groups": 11, "each": 12, "total": "?", "unit": "inches", "answer": 132}),
+        ({"k": "paperfold", "shape": "strip", "parts": 7, "shade": 1}, {"k": "barmodel", "mode": "equal", "groups": 7, "each": 3, "total": "?", "unit": "feet", "answer": 21}),
+        ({"k": "barmodel", "mode": "group", "total": 1760, "each": 440, "groups": "?", "unit": "yards", "answer": 4}, {"k": "numberline", "from": 0, "to": 1760, "step": 440, "labels": "all"}),
+    ],
+    "exit": [
+        ({"k": "convert", "pair": "ft-in", "rows": [1, 8]}, {"k": "barmodel", "mode": "equal", "groups": 8, "each": 12, "total": "?", "unit": "inches", "answer": 96}),
+        ({"k": "barmodel", "mode": "group", "total": 24, "each": 3, "groups": "?", "unit": "feet", "answer": 8}, {"k": "numberline", "from": 0, "to": 24, "step": 3, "labels": "all"}),
+    ],
+})

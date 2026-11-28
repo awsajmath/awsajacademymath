@@ -282,3 +282,87 @@ L["warm4_guides"] = [
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]):
     _w["guide"] = _g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# fractionlines mixedfrac partwhole numberline barmodel (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "array", "rows": 11, "cols": 12, "split": 10}, {"k": "multchart", "col": 12, "hit": [11, 12]}, {"k": "areamodel", "a": 12, "b": 11, "split": "place"}],
+        [{"k": "fractionbar", "den": 5, "shaded": 3}, {"k": "fractionstrips", "dens": [1, 5], "shade": {"5": 3}}, {"k": "numberline", "from": 0, "to": 1, "den": 5, "labels": "ends", "marks": [{"at": "3/5", "show": "?", "answer": "3/5"}]}],
+        [{"k": "column", "op": "x", "a": 1236, "b": 4}, {"k": "pvchart", "digits": "1,236", "cols": ["Th", "H", "T", "O"]}, {"k": "base10", "a": 1236, "op": "show"}],
+        [{"k": "mixedfrac", "num": 11, "den": 4}, {"k": "fractionbar", "den": 4, "shaded": 11, "bars": 3}, {"k": "numberline", "from": 0, "to": 3, "den": 4, "labels": "ends", "marks": ["11/4"]}],
+    ],
+    "prereq": [
+        [{"k": "fractionlines", "dens": [3, 6], "to": 2}, {"k": "fractionstrips", "dens": [1, 3, 6]}, {"k": "fractionbar", "den": 3, "shaded": 2, "bars": 1}],
+        [{"k": "mixedfrac", "num": 13, "den": 4}, {"k": "numberline", "from": 0, "to": 4, "den": 4, "labels": "ends", "marks": ["13/4"]}, {"k": "fractionbar", "den": 4, "shaded": 13, "bars": 4}],
+        [{"k": "fractionlines", "dens": [3, 6], "to": 2}, {"k": "fractionstrips", "dens": [1, 3, 6]}, {"k": "fractionbar", "den": 6, "shaded": 5, "bars": 1}],
+    ],
+    "ido": [
+        [{"k": "fractionlines", "dens": [2, 6, 9], "to": 2}, {"k": "fractionstrips", "dens": [1, 2, 6, 9]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "green", "value": "1 4/15"}, {"label": "purple", "value": "5/12"}], "diff": "?"}, {"k": "barbuilder", "story": "How much more green paint than purple paint?", "target": {"mode": "compare", "bars": [{"label": "green", "value": "1 4/15"}, {"label": "purple", "value": "5/12"}], "diff": "?", "k": "barmodel"}}],
+    ],
+    "wedo": [
+        [{"k": "fractionlines", "dens": [4, 5], "to": 2}, {"k": "fractionstrips", "dens": [1, 4, 5]}],
+        [{"k": "mixedfrac", "num": 33, "den": 8}, {"k": "numberline", "from": 2, "to": 5, "step": "1/8", "labels": "ends", "marks": ["2 1/2", "4 1/8"]}, {"k": "fractionbar", "den": 8, "shaded": 33, "bars": 5}],
+        [{"k": "mixedfrac", "num": 27, "den": 4}, {"k": "numberline", "from": 3, "to": 10, "step": "1/4", "labels": "ends", "jumps": [["3 1/4", 4, "3/4"], [4, 10, "6"]]}, {"k": "fractionbar", "den": 4, "shaded": 27, "bars": 7}],
+        [{"k": "partwhole", "whole": "4 1/2", "parts": ["1 1/3", "2 1/6", "?"]}, {"k": "barmodel", "mode": "partwhole", "whole": "4 1/2", "parts": ["1 1/3", "2 1/6", "?"]}],
+    ],
+    "youdo": [
+        [{"k": "fractionlines", "dens": [3, 6, 12], "to": 2}, {"k": "fractionstrips", "dens": [1, 3, 6, 12]}],
+        [{"k": "mixedfrac", "num": 14, "den": 4}, {"k": "numberline", "from": 0, "to": 4, "den": 4, "labels": "ends", "marks": ["14/4"]}, {"k": "fractionbar", "den": 4, "shaded": 14, "bars": 4}],
+        [{"k": "mixedfrac", "num": 6, "den": 4}, {"k": "numberline", "from": 0, "to": 2, "den": 4, "labels": "ends", "marks": ["6/4"]}, {"k": "fractionbar", "den": 4, "shaded": 6, "bars": 2}],
+        [{"k": "fractionlines", "dens": [2, 4], "to": 2}, {"k": "fractionstrips", "dens": [1, 2, 4]}],
+        [{"k": "fractionlines", "dens": [5, 10], "to": 2}, {"k": "fractionstrips", "dens": [1, 5, 10]}],
+        [{"k": "mixedfrac", "num": 21, "den": 4}, {"k": "numberline", "from": 0, "to": 6, "den": 4, "labels": "ends", "marks": ["21/4"]}, {"k": "fractionbar", "den": 4, "shaded": 21, "bars": 6}],
+        [{"k": "fractionlines", "dens": [2, 3, 6], "to": 2}, {"k": "fractionstrips", "dens": [1, 2, 3, 6]}],
+        [{"k": "fractionlines", "dens": [2, 4], "to": 2}, {"k": "mixedfrac", "num": 9, "den": 4}, {"k": "numberline", "from": 0, "to": 3, "step": "1/4", "labels": "ends", "jumps": [["1 1/2", "2 1/4", "3/4"]]}],
+        [{"k": "partwhole", "whole": "3 1/2", "parts": ["3/4", "1 1/8", "?"]}, {"k": "barmodel", "mode": "partwhole", "whole": "3 1/2", "parts": ["3/4", "1 1/8", "?"]}],
+        [{"k": "mixedfrac", "num": 19, "den": 8}, {"k": "numberline", "from": 0, "to": 3, "den": 8, "labels": "ends", "marks": ["19/8"]}, {"k": "fractionbar", "den": 8, "shaded": 19, "bars": 3}],
+        [{"k": "partwhole", "whole": 5, "parts": ["1 1/2", "2 1/4", "?"]}, {"k": "barmodel", "mode": "partwhole", "whole": 5, "parts": ["1 1/2", "2 1/4", "?"]}],
+    ],
+    "exit": [
+        [{"k": "fractionlines", "dens": [2, 3, 4], "to": 2}, {"k": "fractionstrips", "dens": [1, 2, 3, 4]}],
+        [{"k": "fractionlines", "dens": [4, 5], "to": 2}, {"k": "fractionstrips", "dens": [1, 4, 5]}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 11, "cols": 12}, {"k": "multchart", "col": 12, "hit": [11, 12]}),
+        ({"k": "fractionbar", "den": 5, "shaded": 3}, {"k": "numberline", "from": 0, "to": 1, "den": 5, "labels": "ends", "marks": [{"at": "3/5", "show": "?", "answer": "3/5"}]}),
+        ({"k": "pvchart", "digits": "1,236", "cols": ["Th", "H", "T", "O"]}, {"k": "areamodel", "a": 1236, "b": 4, "split": "place"}),
+        ({"k": "fractionbar", "den": 4, "shaded": 11, "bars": 3}, {"k": "mixedfrac", "num": 11, "den": 4}),
+    ],
+    "prereq": [
+        ({"k": "fractionstrips", "dens": [1, 3, 6]}, {"k": "fractionbar", "den": 3, "shaded": 2, "bars": 1}),
+        ({"k": "pvchart", "digits": "4", "cols": ["O"]}, {"k": "fractionbar", "den": 4, "shaded": 13, "bars": 4}),
+        ({"k": "fractionstrips", "dens": [1, 2, 3, 6]}, {"k": "fractionbar", "den": 6, "shaded": 5, "bars": 1}),
+    ],
+    "ido": [
+        ({"k": "fractionstrips", "dens": [1, 2, 6, 9]}, {"k": "fractionlines", "dens": [2, 6, 9], "to": 2}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "green", "value": "1 4/15"}, {"label": "purple", "value": "5/12"}], "diff": "?"}, {"k": "barbuilder", "story": "How much more green paint than purple paint?", "target": {"mode": "compare", "bars": [{"label": "green", "value": "1 4/15"}, {"label": "purple", "value": "5/12"}], "diff": "?", "k": "barmodel"}}),
+    ],
+    "wedo": [
+        ({"k": "fractionstrips", "dens": [1, 4, 5]}, {"k": "fractionlines", "dens": [4, 5], "to": 2}),
+        ({"k": "fractionstrips", "dens": [1, 8]}, {"k": "numberline", "from": 2, "to": 5, "step": "1/8", "labels": "ends", "marks": ["2 1/2", "4 1/8"]}),
+        ({"k": "fractionbar", "den": 4, "shaded": 27, "bars": 7}, {"k": "numberline", "from": 3, "to": 10, "step": "1/4", "labels": "ends", "jumps": [["3 1/4", 4, "3/4"], [4, 10, "6"]]}),
+        ({"k": "partwhole", "whole": "4 1/2", "parts": ["1 1/3", "2 1/6", "?"]}, {"k": "barmodel", "mode": "partwhole", "whole": "4 1/2", "parts": ["1 1/3", "2 1/6", "?"]}),
+    ],
+    "youdo": [
+        ({"k": "fractionstrips", "dens": [1, 3, 6, 12]}, {"k": "fractionlines", "dens": [3, 6, 12], "to": 2}),
+        ({"k": "fractionbar", "den": 4, "shaded": 14, "bars": 4}, {"k": "mixedfrac", "num": 14, "den": 4}),
+        ({"k": "fractionstrips", "dens": [1, 4]}, {"k": "fractionbar", "den": 4, "shaded": 6, "bars": 2}),
+        ({"k": "fractionlines", "dens": [3, 4], "to": 2}, {"k": "fractionlines", "dens": [2, 4], "to": 2}),
+        ({"k": "fractionstrips", "dens": [1, 5, 10]}, {"k": "fractionlines", "dens": [5, 10], "to": 2}),
+        ({"k": "fractionstrips", "dens": [1, 4]}, {"k": "fractionbar", "den": 4, "shaded": 21, "bars": 6}),
+        ({"k": "fractionstrips", "dens": [1, 2, 3, 6]}, {"k": "fractionlines", "dens": [2, 3, 6], "to": 2}),
+        ({"k": "fractionbar", "den": 4, "shaded": 9, "bars": 3}, {"k": "numberline", "from": 0, "to": 3, "step": "1/4", "labels": "ends", "jumps": [["1 1/2", "2 1/4", "3/4"]]}),
+        ({"k": "partwhole", "whole": "3 1/2", "parts": ["3/4", "1 1/8", "?"]}, {"k": "barmodel", "mode": "partwhole", "whole": "3 1/2", "parts": ["3/4", "1 1/8", "?"]}),
+        ({"k": "jug", "value": 2250, "max": 3000, "step": 250, "unit": "ml"}, {"k": "mixedfrac", "num": 19, "den": 8}),
+        ({"k": "partwhole", "whole": 5, "parts": ["1 1/2", "2 1/4", "?"]}, {"k": "barmodel", "mode": "partwhole", "whole": 5, "parts": ["1 1/2", "2 1/4", "?"]}),
+    ],
+    "exit": [
+        ({"k": "fractionstrips", "dens": [1, 2, 3, 4]}, {"k": "fractionlines", "dens": [2, 3, 4], "to": 2}),
+        ({"k": "fractionstrips", "dens": [1, 4, 5]}, {"k": "fractionlines", "dens": [4, 5], "to": 2}),
+    ],
+})
