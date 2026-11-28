@@ -103,7 +103,7 @@ async function pilot0(pg, base, slug, vp) {
   // 4. support card: a concrete and a visual tool row, buttons open tools
   await go(pg, base, slug, i1);
   if (AP) { await pg.evaluate(() => window.AwsajAplus.activate('support')); await pg.waitForTimeout(300); }
-  r = await pg.evaluate(S => { const d = document.querySelector(S); if (!d) return null; d.open = true;
+  r = await pg.evaluate(S => { const d = document.querySelector(S); if (!d) return null; d.open = true; const sp = d.closest('.gsplit'); if (sp) sp.open = true;   // classic: the card is in the folded Additional supports section
     return { roles: [...d.querySelectorAll('.gstool')].map(g => g.dataset.role + ':' + g.querySelectorAll('.gbb').length + ':' + g.querySelector('.gbh2').textContent) }; }, SUP);
   ok(r && r.roles.some(x => /^concrete:[12]:/.test(x)) && r.roles.some(x => /^visual:[12]:/.test(x)), `${slug}: support card has concrete + visual tool rows (${r && r.roles})`);
   const sb = pg.locator(SUP + ' .gstool .gbb:not(.planned)').first();

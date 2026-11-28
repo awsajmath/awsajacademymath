@@ -512,3 +512,29 @@ html.aplus .ap-btn.quiet:hover{background:var(--c-hover)}
 }
 @media print{html.aplus #aphdr,html.aplus #apbar,html.aplus #apdeck,html.aplus #apStage,html.aplus #apCam,html.aplus .ap-pop,html.aplus #appdf{display:none!important}
   html.aplus #sheet{position:static!important;overflow:visible!important}html.aplus .apcam{transform:none!important;position:static!important}}
+
+/* Teach | Additional supports (Tim, 28 Nov): the guide card is Teach; the deck's "Additional supports" tab shows the
+   focused problem's supports (nav.js .gsplit is the source, hidden here); the strip's chips open that tab */
+html.aplus #guide details.gsplit{display:none!important}
+html.aplus #guide .tws-pt{font-size:16px}
+html.aplus .ap-tab{position:relative}
+html.aplus .ap-tab .tbadge{margin-left:4px;flex:none}
+html.aplus .ap-tab:not(.on) .tbadge{position:absolute;top:4px;right:4px;min-width:20px;height:20px;font-size:11.5px}
+html.aplus #apSupport .ap-sups{margin:6px 0 10px}
+html.aplus #apSupport .gsi{background:var(--c-panel2);font-size:16px;padding:8px 12px}
+html.aplus #apSupport .gsi .ap-sup{margin:0}
+html.aplus[data-theme=dark] #guide .tws-pt{background:#2C2140;border-left-color:#B48BE0;color:#E6DDF3}
+html.aplus[data-theme=dark] #guide .tws-pt .tws-pl{color:#C9A8F0}
+html.aplus[data-theme=dark] #guide .tws-wh,html.aplus[data-theme=dark] #guide .tws-wt .rs{color:#FF8A80}
+html.aplus[data-theme=dark] #guide .tws-stu .tws-stuh{color:#8AB8F5}
+html.aplus[data-theme=dark] #guide .tws-moreb{background:var(--c-panel2);color:#8FD694;border-color:#4F9A55}
+html.aplus[data-theme=dark] #guide .gsupstrip{background:#3A2A16;border-color:#FFB060}
+html.aplus[data-theme=dark] #guide .gss-l{color:#FFC98A}
+html.aplus[data-theme=dark] #guide .gss-c{background:#1A2129;color:#FFC98A;border-color:#FFB060}
+html.aplus[data-theme=dark] #guide .gss-c:hover{background:#FFB060;color:#1A2129}
+html.aplus[data-theme=dark] .tbadge{background:#FFB060;color:#1A2129}
+html.aplus[data-theme=dark] #apSupport .gsi{background:var(--c-panel2);border-left-color:#FFB060;color:var(--c-ink)}
+html.aplus[data-theme=dark] #apSupport .gsi .gsih{color:#FFC98A}
+html.aplus[data-theme=dark] #apSupport .gsi-np,html.aplus[data-theme=dark] #apSupport .gsi-cv,html.aplus[data-theme=dark] #apSupport .gsi-stuck{border-left-color:#6FCF97}
+html.aplus[data-theme=dark] #apSupport .gsi-np .gsih,html.aplus[data-theme=dark] #apSupport .gsi-cv .gsih,html.aplus[data-theme=dark] #apSupport .gsi-stuck .gsih{color:#8FE3B0}
+html.aplus[data-theme=dark] .gbnp{background:#18301E;color:#8FE3B0;border-color:#6FCF97}
