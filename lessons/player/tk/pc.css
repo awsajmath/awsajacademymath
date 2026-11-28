@@ -82,3 +82,5 @@ html[data-tk-theme="dark"] .wy {
 .wyt .ml-cube.left { stroke: var(--pc-glow); stroke-width: 7; }
 .wyt .ml-step { fill: var(--w2-soft); stroke: var(--line); stroke-width: 2; }
 .wyt .ml-base { stroke: var(--ink); stroke-width: 4; stroke-linecap: round; pointer-events: none; }
+/* w3.css switches off pointer events for rects inside any [data-it]; matchline's pictures are tapped and dragged by their hit rect */
+.wyt g.ml-it[data-it] rect.w2-hit { pointer-events: auto; }
