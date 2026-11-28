@@ -675,7 +675,8 @@
    "measurement": "1 PASS, 1 WARN only, 0 FAIL of 2 printed tests and rungs",
    "counting-place-value": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs",
    "addition-subtraction": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs",
-   "multiplication-division-operations": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs"
+   "multiplication-division-operations": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs",
+   "fractions-decimals-percentages": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs"
   },
   "about": "Strand tests (placement), one per strand, Forms A (pre) and B (post), PK4 to Grade 5, 3 items per grade. Built by lessons/_kit/render_strand_test.py from lessons/_kit/tests/strand_items.json.",
   "generated": "2026-11-28",
@@ -735,6 +736,25 @@
      "images": "strand-multiplication-division-operations/img/",
      "image_count": 36,
      "items": "strand-multiplication-division-operations/items.json"
+    }
+   },
+   {
+    "slug": "fractions-decimals-percentages",
+    "strand": "Fractions, Decimals and Percentages",
+    "files": {
+     "A": "strand-fractions-decimals-percentages/A.pdf",
+     "A_key": "strand-fractions-decimals-percentages/A-key.pdf",
+     "A_html": "strand-fractions-decimals-percentages/A.html",
+     "A_key_html": "strand-fractions-decimals-percentages/A-key.html",
+     "A_pages": 8,
+     "B": "strand-fractions-decimals-percentages/B.pdf",
+     "B_key": "strand-fractions-decimals-percentages/B-key.pdf",
+     "B_html": "strand-fractions-decimals-percentages/B.html",
+     "B_key_html": "strand-fractions-decimals-percentages/B-key.html",
+     "B_pages": 8,
+     "images": "strand-fractions-decimals-percentages/img/",
+     "image_count": 42,
+     "items": "strand-fractions-decimals-percentages/items.json"
     }
    },
    {
