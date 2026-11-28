@@ -2,7 +2,7 @@
  "G3.OA.1 standard-pre": {
   "pages": 3,
   "fail": 0,
-  "warn": 2,
+  "warn": 5,
   "findings": []
  },
  "G3.OA.1 standard-post": {
@@ -14,7 +14,7 @@
  "G3.OA.1 priority-pre": {
   "pages": 3,
   "fail": 0,
-  "warn": 3,
+  "warn": 5,
   "findings": []
  },
  "G3.OA.1 priority-post": {
@@ -26,7 +26,7 @@
  "G3.OA.1 essential-pre": {
   "pages": 3,
   "fail": 0,
-  "warn": 4,
+  "warn": 5,
   "findings": []
  },
  "G3.OA.1 essential-post": {
@@ -42,15 +42,15 @@
   "findings": []
  },
  "G3.OA.2 standard-post": {
-  "pages": 3,
+  "pages": 2,
   "fail": 0,
-  "warn": 3,
+  "warn": 4,
   "findings": []
  },
  "G3.OA.2 priority-pre": {
   "pages": 2,
   "fail": 0,
-  "warn": 2,
+  "warn": 3,
   "findings": []
  },
  "G3.OA.2 priority-post": {
@@ -60,13 +60,13 @@
   "findings": []
  },
  "G3.OA.2 essential-pre": {
-  "pages": 3,
+  "pages": 2,
   "fail": 0,
-  "warn": 2,
+  "warn": 3,
   "findings": []
  },
  "G3.OA.2 essential-post": {
-  "pages": 3,
+  "pages": 2,
   "fail": 0,
   "warn": 3,
   "findings": []
@@ -182,7 +182,7 @@
  "G3.MD.1 standard-pre": {
   "pages": 3,
   "fail": 0,
-  "warn": 1,
+  "warn": 2,
   "findings": []
  },
  "G3.MD.1 standard-post": {
@@ -194,7 +194,7 @@
  "G3.MD.1 priority-pre": {
   "pages": 3,
   "fail": 0,
-  "warn": 1,
+  "warn": 2,
   "findings": []
  },
  "G3.MD.1 priority-post": {
@@ -204,51 +204,51 @@
   "findings": []
  },
  "G3.MD.1 essential-pre": {
-  "pages": 3,
+  "pages": 2,
   "fail": 0,
-  "warn": 0,
+  "warn": 1,
   "findings": []
  },
  "G3.MD.1 essential-post": {
-  "pages": 3,
+  "pages": 2,
   "fail": 0,
-  "warn": 2,
+  "warn": 0,
   "findings": []
  },
  "G3.MD.2 standard-pre": {
   "pages": 3,
   "fail": 0,
-  "warn": 3,
+  "warn": 2,
   "findings": []
  },
  "G3.MD.2 standard-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 4,
+  "warn": 2,
   "findings": []
  },
  "G3.MD.2 priority-pre": {
-  "pages": 2,
+  "pages": 3,
   "fail": 0,
-  "warn": 0,
+  "warn": 1,
   "findings": []
  },
  "G3.MD.2 priority-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 4,
+  "warn": 3,
   "findings": []
  },
  "G3.MD.2 essential-pre": {
-  "pages": 2,
+  "pages": 3,
   "fail": 0,
-  "warn": 0,
+  "warn": 1,
   "findings": []
  },
  "G3.MD.2 essential-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 4,
+  "warn": 3,
   "findings": []
  },
  "G3.MD.3 standard-pre": {

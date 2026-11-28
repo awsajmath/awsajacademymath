@@ -37,7 +37,7 @@
       "4.NBT.A.1",
       "5.NBT.A.2"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G4_Divide_by_10_100_and_1000",
@@ -65,7 +65,7 @@
      "codes": [
       "4.OA.B.4"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G4_Prime_numbers",
@@ -74,7 +74,7 @@
      "codes": [
       "4.OA.B.4"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G4_Multiples_of_10_100_and_1000",
@@ -101,7 +101,7 @@
      "codes": [
       "4.OA.C.5"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G4_Extend_growing_shape_patterns",
@@ -143,13 +143,49 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 12,
     "findings": [
+     {
+      "level": "WARN",
+      "where": "G4.OA.1 Standard pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Factors as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.OA.1 Standard pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Multiples_of_10_100_and_1000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.OA.1 Standard pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Find_emergent_features as the lesson has it"
+     },
      {
       "level": "WARN",
       "where": "G4.OA.1 Standard pre 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G4_Divide_and_interpret_the_remainder as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.OA.1 Standard post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Factors as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.OA.1 Standard post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Multiples_of_10_100_and_1000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.OA.1 Standard post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Find_emergent_features as the lesson has it"
      },
      {
       "level": "WARN",
@@ -161,19 +197,19 @@
       "level": "WARN",
       "where": "G4.OA.1 Standard",
       "rule": "sampled",
+      "msg": "\"Multiply by 10, 100 and 1,000\" (G4_Multiply_by_10_100_and_1000, W05) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.OA.1 Standard",
+      "rule": "sampled",
       "msg": "\"Multiples\" (G4_Multiples, W08) has no problem that makes a test item"
      },
      {
       "level": "WARN",
       "where": "G4.OA.1 Standard",
       "rule": "sampled",
-      "msg": "\"Factors\" (G4_Factors, W08) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "G4.OA.1 Standard",
-      "rule": "sampled",
-      "msg": "\"Find emergent features (e.g., units digit cycle)\" (G4_Find_emergent_features, W09) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Prime numbers\" (G4_Prime_numbers, W09) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -197,38 +233,6 @@
        "ccss": [
         "4.NBT.A.1"
        ],
-       "prompt": "Find 25 × 100.",
-       "kind": "number",
-       "choices": [],
-       "answer": "2,500",
-       "answer_full": "2,500",
-       "accept": [
-        "2,500",
-        "2500"
-       ],
-       "points": 1,
-       "read_aloud": "Say: \"Find 25 × 100.\" Point to the picture. Read the answer line: \"25 × 100 = blank\". Do not read out numbers that are only in the picture.",
-       "picture": true,
-       "source_lesson": {
-        "id": "G4_Multiply_by_10_100_and_1000",
-        "title": "Multiply by 10, 100 and 1,000",
-        "url": "/lessons/g4-multiply-by-10-100-and-1000/",
-        "week": "W05",
-        "problem": "Exit ticket 1",
-        "helper": "chart"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "45": "25",
-        "4500": "2500"
-       }
-      },
-      {
-       "id": "G4_OA_1-standard-pre-2",
-       "n": 2,
-       "ccss": [
-        "4.NBT.A.1"
-       ],
        "prompt": "Find 4,500 ÷ 100.",
        "kind": "number",
        "choices": [],
@@ -240,6 +244,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 4,500 ÷ 100.\" Point to the picture. Read the answer line: \"4,500 ÷ 100 = blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-pre-1.png",
        "source_lesson": {
         "id": "G4_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -255,72 +260,67 @@
        }
       },
       {
+       "id": "G4_OA_1-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "4.OA.B.4"
+       ],
+       "prompt": "Look at the array. Complete.",
+       "kind": "text",
+       "choices": [],
+       "answer": "3 × 5 = 15, so 3 and 5 are factors of 15",
+       "answer_full": "3 × 5 = 15, so 3 and 5 are factors of 15",
+       "accept": [
+        "3 × 5 = 15, so 3 and 5 are factors of 15"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Look at the array. Complete.\" Point to the picture. Read the answer line: \"blank × blank = 15, so blank and blank are factors of 15.\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-pre-2.png",
+       "source_lesson": {
+        "id": "G4_Factors",
+        "title": "Factors",
+        "url": "/lessons/g4-factors/",
+        "week": "W08",
+        "problem": "You Do 1",
+        "helper": "arrays"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
        "id": "G4_OA_1-standard-pre-3",
        "n": 3,
        "ccss": [
         "4.OA.B.4"
        ],
-       "prompt": "Is 5 a prime number?",
+       "prompt": "Show the 2 steps for 13 × 300.",
        "kind": "text",
        "choices": [],
-       "answer": "1 and 5",
-       "answer_full": "1 and 5. Yes, 5 is prime.",
+       "answer": "1,300, then 3,900",
+       "answer_full": "1,300, then 3,900",
        "accept": [
-        "1 and 5"
+        "1,300, then 3,900",
+        "1300, then 3900"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Is 5 a prime number?\" Point to the picture. Read the answer line: \"Factors: blank and blank Yes No\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Show the 2 steps for 13 × 300.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
-       "source_lesson": {
-        "id": "G4_Prime_numbers",
-        "title": "Prime numbers",
-        "url": "/lessons/g4-prime-numbers/",
-        "week": "W09",
-        "problem": "You Do 1",
-        "helper": "A"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7": "5"
-       }
-      },
-      {
-       "id": "G4_OA_1-standard-pre-4",
-       "n": 4,
-       "ccss": [
-        "4.OA.B.4"
-       ],
-       "prompt": "Show the 2 steps for 2,000 ÷ 50.",
-       "kind": "text",
-       "choices": [],
-       "answer": "200, then 40",
-       "answer_full": "200, then 40",
-       "accept": [
-        "200, then 40"
-       ],
-       "points": 1,
-       "read_aloud": "Say: \"Show the 2 steps for 2,000 ÷ 50.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-pre-3.png",
        "source_lesson": {
         "id": "G4_Multiples_of_10_100_and_1000",
         "title": "Multiples of 10, 100 and 1,000",
         "url": "/lessons/g4-multiples-of-10-100-and-1000/",
         "week": "W09",
-        "problem": "Exit ticket 2",
+        "problem": "Exit ticket 1",
         "helper": "C"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "70": "50",
-        "7": "5",
-        "60": "40",
-        "420": "200",
-        "4200": "2000"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
-       "id": "G4_OA_1-standard-pre-5",
-       "n": 5,
+       "id": "G4_OA_1-standard-pre-4",
+       "n": 4,
        "ccss": [
         "4.OA.C.5"
        ],
@@ -336,6 +336,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-pre-4.png",
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
@@ -354,6 +355,39 @@
        }
       },
       {
+       "id": "G4_OA_1-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "4.OA.C.5"
+       ],
+       "prompt": "Start at 2. Add 3. Write O or E. What do you notice?",
+       "kind": "text",
+       "choices": [
+        "Alternate",
+        "All odd",
+        "All even"
+       ],
+       "answer": "11, 14",
+       "answer_full": "11, 14. E, O, E, O, E: odd and even alternate.",
+       "accept": [
+        "11, 14"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Start at 2. Add 3. Write O or E. What do you notice?\" Point to the picture. Read the choices: \"Alternate\", \"All odd\", \"All even\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-pre-5.png",
+       "source_lesson": {
+        "id": "G4_Find_emergent_features",
+        "title": "Find emergent features (e.g., units digit cycle)",
+        "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
+        "week": "W09",
+        "problem": "Exit ticket 1",
+        "helper": "two"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
        "id": "G4_OA_1-standard-pre-6",
        "n": 6,
        "ccss": [
@@ -370,6 +404,7 @@
        "points": 1,
        "read_aloud": "Say: \"50 = 3 × 6. Finish the sentence.\" Point to the picture. Read the answer line: \"50 is blank times as many as 6.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-pre-6.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
@@ -402,6 +437,7 @@
        "points": 1,
        "read_aloud": "Say: \"How many times as many?\" Point to the picture. Read the answer line: \"21 ÷ 3 = blank 21 is blank times as many as 3.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-pre-7.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
@@ -434,6 +470,7 @@
        "points": 1,
        "read_aloud": "Say: \"22 eggs. A box holds 6. How many full boxes?\" Point to the picture. Read the answer line: \"22 ÷ 6 = blank Round up Drop it The answer Share it Answer: blank full boxes\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-pre-8.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
@@ -460,38 +497,6 @@
        "ccss": [
         "4.NBT.A.1"
        ],
-       "prompt": "Find 35 × 100.",
-       "kind": "number",
-       "choices": [],
-       "answer": "3,500",
-       "answer_full": "3,500",
-       "accept": [
-        "3,500",
-        "3500"
-       ],
-       "points": 1,
-       "read_aloud": "Say: \"Find 35 × 100.\" Point to the picture. Read the answer line: \"35 × 100 = blank\". Do not read out numbers that are only in the picture.",
-       "picture": true,
-       "source_lesson": {
-        "id": "G4_Multiply_by_10_100_and_1000",
-        "title": "Multiply by 10, 100 and 1,000",
-        "url": "/lessons/g4-multiply-by-10-100-and-1000/",
-        "week": "W05",
-        "problem": "Exit ticket 1",
-        "helper": "chart"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "45": "35",
-        "4500": "3500"
-       }
-      },
-      {
-       "id": "G4_OA_1-standard-post-2",
-       "n": 2,
-       "ccss": [
-        "4.NBT.A.1"
-       ],
        "prompt": "Find 3,700 ÷ 100.",
        "kind": "number",
        "choices": [],
@@ -503,6 +508,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 3,700 ÷ 100.\" Point to the picture. Read the answer line: \"3,700 ÷ 100 = blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-post-1.png",
        "source_lesson": {
         "id": "G4_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -518,52 +524,52 @@
        }
       },
       {
+       "id": "G4_OA_1-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "4.OA.B.4"
+       ],
+       "prompt": "Fill the factor bug for 26.",
+       "kind": "text",
+       "choices": [],
+       "answer": "1 × 26, 2 × 13",
+       "answer_full": "1 × 26, 2 × 13. Factors: 1, 2, 13, 26",
+       "accept": [
+        "1 × 26, 2 × 13"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Fill the factor bug for 26.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-post-2.png",
+       "source_lesson": {
+        "id": "G4_Factors",
+        "title": "Factors",
+        "url": "/lessons/g4-factors/",
+        "week": "W08",
+        "problem": "You Do 2",
+        "helper": "factor_bug"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
        "id": "G4_OA_1-standard-post-3",
        "n": 3,
        "ccss": [
         "4.OA.B.4"
        ],
-       "prompt": "Is 8 a prime number?",
+       "prompt": "Show the 2 steps for 4,200 ÷ 70.",
        "kind": "text",
        "choices": [],
-       "answer": "1 and 8",
-       "answer_full": "1 and 8. Yes, 8 is prime.",
+       "answer": "420, then 60",
+       "answer_full": "420, then 60",
        "accept": [
-        "1 and 8"
+        "420, then 60"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Is 8 a prime number?\" Point to the picture. Read the answer line: \"Factors: blank and blank Yes No\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Show the 2 steps for 4,200 ÷ 70.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
-       "source_lesson": {
-        "id": "G4_Prime_numbers",
-        "title": "Prime numbers",
-        "url": "/lessons/g4-prime-numbers/",
-        "week": "W09",
-        "problem": "You Do 1",
-        "helper": "A"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7": "8"
-       }
-      },
-      {
-       "id": "G4_OA_1-standard-post-4",
-       "n": 4,
-       "ccss": [
-        "4.OA.B.4"
-       ],
-       "prompt": "Show the 2 steps for 5,600 ÷ 80.",
-       "kind": "text",
-       "choices": [],
-       "answer": "560, then 70",
-       "answer_full": "560, then 70",
-       "accept": [
-        "560, then 70"
-       ],
-       "points": 1,
-       "read_aloud": "Say: \"Show the 2 steps for 5,600 ÷ 80.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-post-3.png",
        "source_lesson": {
         "id": "G4_Multiples_of_10_100_and_1000",
         "title": "Multiples of 10, 100 and 1,000",
@@ -572,18 +578,12 @@
         "problem": "Exit ticket 2",
         "helper": "C"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "70": "80",
-        "7": "8",
-        "60": "70",
-        "420": "560",
-        "4200": "5600"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
-       "id": "G4_OA_1-standard-post-5",
-       "n": 5,
+       "id": "G4_OA_1-standard-post-4",
+       "n": 4,
        "ccss": [
         "4.OA.C.5"
        ],
@@ -599,6 +599,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-post-4.png",
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
@@ -617,6 +618,35 @@
        }
       },
       {
+       "id": "G4_OA_1-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "4.OA.C.5"
+       ],
+       "prompt": "Start at 4. Add 4. Write the units digits.",
+       "kind": "text",
+       "choices": [],
+       "answer": "12, 16, 20",
+       "answer_full": "12, 16, 20. Units 4, 8, 2, 6, 0: then they repeat.",
+       "accept": [
+        "12, 16, 20"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Start at 4. Add 4. Write the units digits.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-post-5.png",
+       "source_lesson": {
+        "id": "G4_Find_emergent_features",
+        "title": "Find emergent features (e.g., units digit cycle)",
+        "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
+        "week": "W09",
+        "problem": "Exit ticket 2",
+        "helper": "two"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
        "id": "G4_OA_1-standard-post-6",
        "n": 6,
        "ccss": [
@@ -633,6 +663,7 @@
        "points": 1,
        "read_aloud": "Say: \"50 = 2 × 4. Finish the sentence.\" Point to the picture. Read the answer line: \"50 is blank times as many as 4.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-post-6.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
@@ -665,6 +696,7 @@
        "points": 1,
        "read_aloud": "Say: \"How many times as many?\" Point to the picture. Read the answer line: \"30 ÷ 5 = blank 30 is blank times as many as 5.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-post-7.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
@@ -697,6 +729,7 @@
        "points": 1,
        "read_aloud": "Say: \"17 children. A tent sleeps 3. How many tents are needed?\" Point to the picture. Read the answer line: \"17 ÷ 3 = blank Round up Drop it The answer Share it Answer: blank tents\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-post-8.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
@@ -725,7 +758,7 @@
       "4.NBT.A.1",
       "5.NBT.A.2"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G4_Divide_by_10_100_and_1000",
@@ -753,7 +786,7 @@
      "codes": [
       "4.OA.B.4"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G4_Prime_numbers",
@@ -762,7 +795,7 @@
      "codes": [
       "4.OA.B.4"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G4_Multiples_of_10_100_and_1000",
@@ -789,7 +822,7 @@
      "codes": [
       "4.OA.C.5"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G4_Extend_growing_shape_patterns",
@@ -831,13 +864,49 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 12,
     "findings": [
+     {
+      "level": "WARN",
+      "where": "G4.OA.1 Priority pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Factors as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.OA.1 Priority pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Multiples_of_10_100_and_1000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.OA.1 Priority pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Find_emergent_features as the lesson has it"
+     },
      {
       "level": "WARN",
       "where": "G4.OA.1 Priority pre 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G4_Divide_and_interpret_the_remainder as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.OA.1 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Factors as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.OA.1 Priority post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Multiples_of_10_100_and_1000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.OA.1 Priority post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Find_emergent_features as the lesson has it"
      },
      {
       "level": "WARN",
@@ -849,19 +918,19 @@
       "level": "WARN",
       "where": "G4.OA.1 Priority",
       "rule": "sampled",
+      "msg": "\"Multiply by 10, 100 and 1,000\" (G4_Multiply_by_10_100_and_1000, W06) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.OA.1 Priority",
+      "rule": "sampled",
       "msg": "\"Multiples\" (G4_Multiples, W08) has no problem that makes a test item"
      },
      {
       "level": "WARN",
       "where": "G4.OA.1 Priority",
       "rule": "sampled",
-      "msg": "\"Factors\" (G4_Factors, W08) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "G4.OA.1 Priority",
-      "rule": "sampled",
-      "msg": "\"Find emergent features (e.g., units digit cycle)\" (G4_Find_emergent_features, W09) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Prime numbers\" (G4_Prime_numbers, W09) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -885,38 +954,6 @@
        "ccss": [
         "4.NBT.A.1"
        ],
-       "prompt": "Find 25 × 100.",
-       "kind": "number",
-       "choices": [],
-       "answer": "2,500",
-       "answer_full": "2,500",
-       "accept": [
-        "2,500",
-        "2500"
-       ],
-       "points": 1,
-       "read_aloud": "Say: \"Find 25 × 100.\" Point to the picture. Read the answer line: \"25 × 100 = blank\". Do not read out numbers that are only in the picture.",
-       "picture": true,
-       "source_lesson": {
-        "id": "G4_Multiply_by_10_100_and_1000",
-        "title": "Multiply by 10, 100 and 1,000",
-        "url": "/lessons/g4-multiply-by-10-100-and-1000/",
-        "week": "W06",
-        "problem": "Exit ticket 1",
-        "helper": "chart"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "45": "25",
-        "4500": "2500"
-       }
-      },
-      {
-       "id": "G4_OA_1-priority-pre-2",
-       "n": 2,
-       "ccss": [
-        "4.NBT.A.1"
-       ],
        "prompt": "Find 4,500 ÷ 100.",
        "kind": "number",
        "choices": [],
@@ -928,6 +965,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 4,500 ÷ 100.\" Point to the picture. Read the answer line: \"4,500 ÷ 100 = blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-pre-1.png",
        "source_lesson": {
         "id": "G4_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -943,72 +981,67 @@
        }
       },
       {
+       "id": "G4_OA_1-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "4.OA.B.4"
+       ],
+       "prompt": "Look at the array. Complete.",
+       "kind": "text",
+       "choices": [],
+       "answer": "3 × 5 = 15, so 3 and 5 are factors of 15",
+       "answer_full": "3 × 5 = 15, so 3 and 5 are factors of 15",
+       "accept": [
+        "3 × 5 = 15, so 3 and 5 are factors of 15"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Look at the array. Complete.\" Point to the picture. Read the answer line: \"blank × blank = 15, so blank and blank are factors of 15.\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-pre-2.png",
+       "source_lesson": {
+        "id": "G4_Factors",
+        "title": "Factors",
+        "url": "/lessons/g4-factors/",
+        "week": "W08",
+        "problem": "You Do 1",
+        "helper": "arrays"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
        "id": "G4_OA_1-priority-pre-3",
        "n": 3,
        "ccss": [
         "4.OA.B.4"
        ],
-       "prompt": "Is 5 a prime number?",
+       "prompt": "Show the 2 steps for 13 × 300.",
        "kind": "text",
        "choices": [],
-       "answer": "1 and 5",
-       "answer_full": "1 and 5. Yes, 5 is prime.",
+       "answer": "1,300, then 3,900",
+       "answer_full": "1,300, then 3,900",
        "accept": [
-        "1 and 5"
+        "1,300, then 3,900",
+        "1300, then 3900"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Is 5 a prime number?\" Point to the picture. Read the answer line: \"Factors: blank and blank Yes No\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Show the 2 steps for 13 × 300.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
-       "source_lesson": {
-        "id": "G4_Prime_numbers",
-        "title": "Prime numbers",
-        "url": "/lessons/g4-prime-numbers/",
-        "week": "W09",
-        "problem": "You Do 1",
-        "helper": "A"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7": "5"
-       }
-      },
-      {
-       "id": "G4_OA_1-priority-pre-4",
-       "n": 4,
-       "ccss": [
-        "4.OA.B.4"
-       ],
-       "prompt": "Show the 2 steps for 2,000 ÷ 50.",
-       "kind": "text",
-       "choices": [],
-       "answer": "200, then 40",
-       "answer_full": "200, then 40",
-       "accept": [
-        "200, then 40"
-       ],
-       "points": 1,
-       "read_aloud": "Say: \"Show the 2 steps for 2,000 ÷ 50.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-pre-3.png",
        "source_lesson": {
         "id": "G4_Multiples_of_10_100_and_1000",
         "title": "Multiples of 10, 100 and 1,000",
         "url": "/lessons/g4-multiples-of-10-100-and-1000/",
         "week": "W09",
-        "problem": "Exit ticket 2",
+        "problem": "Exit ticket 1",
         "helper": "C"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "70": "50",
-        "7": "5",
-        "60": "40",
-        "420": "200",
-        "4200": "2000"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
-       "id": "G4_OA_1-priority-pre-5",
-       "n": 5,
+       "id": "G4_OA_1-priority-pre-4",
+       "n": 4,
        "ccss": [
         "4.OA.C.5"
        ],
@@ -1024,6 +1057,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-pre-4.png",
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
@@ -1042,6 +1076,39 @@
        }
       },
       {
+       "id": "G4_OA_1-priority-pre-5",
+       "n": 5,
+       "ccss": [
+        "4.OA.C.5"
+       ],
+       "prompt": "Start at 2. Add 3. Write O or E. What do you notice?",
+       "kind": "text",
+       "choices": [
+        "Alternate",
+        "All odd",
+        "All even"
+       ],
+       "answer": "11, 14",
+       "answer_full": "11, 14. E, O, E, O, E: odd and even alternate.",
+       "accept": [
+        "11, 14"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Start at 2. Add 3. Write O or E. What do you notice?\" Point to the picture. Read the choices: \"Alternate\", \"All odd\", \"All even\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-pre-5.png",
+       "source_lesson": {
+        "id": "G4_Find_emergent_features",
+        "title": "Find emergent features (e.g., units digit cycle)",
+        "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
+        "week": "W09",
+        "problem": "Exit ticket 1",
+        "helper": "two"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
        "id": "G4_OA_1-priority-pre-6",
        "n": 6,
        "ccss": [
@@ -1058,6 +1125,7 @@
        "points": 1,
        "read_aloud": "Say: \"50 = 3 × 6. Finish the sentence.\" Point to the picture. Read the answer line: \"50 is blank times as many as 6.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-pre-6.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
@@ -1090,6 +1158,7 @@
        "points": 1,
        "read_aloud": "Say: \"How many times as many?\" Point to the picture. Read the answer line: \"21 ÷ 3 = blank 21 is blank times as many as 3.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-pre-7.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
@@ -1122,6 +1191,7 @@
        "points": 1,
        "read_aloud": "Say: \"22 eggs. A box holds 6. How many full boxes?\" Point to the picture. Read the answer line: \"22 ÷ 6 = blank Round up Drop it The answer Share it Answer: blank full boxes\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-pre-8.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
@@ -1148,38 +1218,6 @@
        "ccss": [
         "4.NBT.A.1"
        ],
-       "prompt": "Find 35 × 100.",
-       "kind": "number",
-       "choices": [],
-       "answer": "3,500",
-       "answer_full": "3,500",
-       "accept": [
-        "3,500",
-        "3500"
-       ],
-       "points": 1,
-       "read_aloud": "Say: \"Find 35 × 100.\" Point to the picture. Read the answer line: \"35 × 100 = blank\". Do not read out numbers that are only in the picture.",
-       "picture": true,
-       "source_lesson": {
-        "id": "G4_Multiply_by_10_100_and_1000",
-        "title": "Multiply by 10, 100 and 1,000",
-        "url": "/lessons/g4-multiply-by-10-100-and-1000/",
-        "week": "W06",
-        "problem": "Exit ticket 1",
-        "helper": "chart"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "45": "35",
-        "4500": "3500"
-       }
-      },
-      {
-       "id": "G4_OA_1-priority-post-2",
-       "n": 2,
-       "ccss": [
-        "4.NBT.A.1"
-       ],
        "prompt": "Find 3,700 ÷ 100.",
        "kind": "number",
        "choices": [],
@@ -1191,6 +1229,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 3,700 ÷ 100.\" Point to the picture. Read the answer line: \"3,700 ÷ 100 = blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-post-1.png",
        "source_lesson": {
         "id": "G4_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -1206,52 +1245,52 @@
        }
       },
       {
+       "id": "G4_OA_1-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "4.OA.B.4"
+       ],
+       "prompt": "Fill the factor bug for 26.",
+       "kind": "text",
+       "choices": [],
+       "answer": "1 × 26, 2 × 13",
+       "answer_full": "1 × 26, 2 × 13. Factors: 1, 2, 13, 26",
+       "accept": [
+        "1 × 26, 2 × 13"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Fill the factor bug for 26.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-post-2.png",
+       "source_lesson": {
+        "id": "G4_Factors",
+        "title": "Factors",
+        "url": "/lessons/g4-factors/",
+        "week": "W08",
+        "problem": "You Do 2",
+        "helper": "factor_bug"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
        "id": "G4_OA_1-priority-post-3",
        "n": 3,
        "ccss": [
         "4.OA.B.4"
        ],
-       "prompt": "Is 8 a prime number?",
+       "prompt": "Show the 2 steps for 4,200 ÷ 70.",
        "kind": "text",
        "choices": [],
-       "answer": "1 and 8",
-       "answer_full": "1 and 8. Yes, 8 is prime.",
+       "answer": "420, then 60",
+       "answer_full": "420, then 60",
        "accept": [
-        "1 and 8"
+        "420, then 60"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Is 8 a prime number?\" Point to the picture. Read the answer line: \"Factors: blank and blank Yes No\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Show the 2 steps for 4,200 ÷ 70.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
-       "source_lesson": {
-        "id": "G4_Prime_numbers",
-        "title": "Prime numbers",
-        "url": "/lessons/g4-prime-numbers/",
-        "week": "W09",
-        "problem": "You Do 1",
-        "helper": "A"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7": "8"
-       }
-      },
-      {
-       "id": "G4_OA_1-priority-post-4",
-       "n": 4,
-       "ccss": [
-        "4.OA.B.4"
-       ],
-       "prompt": "Show the 2 steps for 5,600 ÷ 80.",
-       "kind": "text",
-       "choices": [],
-       "answer": "560, then 70",
-       "answer_full": "560, then 70",
-       "accept": [
-        "560, then 70"
-       ],
-       "points": 1,
-       "read_aloud": "Say: \"Show the 2 steps for 5,600 ÷ 80.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-post-3.png",
        "source_lesson": {
         "id": "G4_Multiples_of_10_100_and_1000",
         "title": "Multiples of 10, 100 and 1,000",
@@ -1260,18 +1299,12 @@
         "problem": "Exit ticket 2",
         "helper": "C"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "70": "80",
-        "7": "8",
-        "60": "70",
-        "420": "560",
-        "4200": "5600"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
-       "id": "G4_OA_1-priority-post-5",
-       "n": 5,
+       "id": "G4_OA_1-priority-post-4",
+       "n": 4,
        "ccss": [
         "4.OA.C.5"
        ],
@@ -1287,6 +1320,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-post-4.png",
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
@@ -1305,6 +1339,35 @@
        }
       },
       {
+       "id": "G4_OA_1-priority-post-5",
+       "n": 5,
+       "ccss": [
+        "4.OA.C.5"
+       ],
+       "prompt": "Start at 4. Add 4. Write the units digits.",
+       "kind": "text",
+       "choices": [],
+       "answer": "12, 16, 20",
+       "answer_full": "12, 16, 20. Units 4, 8, 2, 6, 0: then they repeat.",
+       "accept": [
+        "12, 16, 20"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Start at 4. Add 4. Write the units digits.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-post-5.png",
+       "source_lesson": {
+        "id": "G4_Find_emergent_features",
+        "title": "Find emergent features (e.g., units digit cycle)",
+        "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
+        "week": "W09",
+        "problem": "Exit ticket 2",
+        "helper": "two"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
        "id": "G4_OA_1-priority-post-6",
        "n": 6,
        "ccss": [
@@ -1321,6 +1384,7 @@
        "points": 1,
        "read_aloud": "Say: \"50 = 2 × 4. Finish the sentence.\" Point to the picture. Read the answer line: \"50 is blank times as many as 4.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-post-6.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
@@ -1353,6 +1417,7 @@
        "points": 1,
        "read_aloud": "Say: \"How many times as many?\" Point to the picture. Read the answer line: \"30 ÷ 5 = blank 30 is blank times as many as 5.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-post-7.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
@@ -1385,6 +1450,7 @@
        "points": 1,
        "read_aloud": "Say: \"17 children. A tent sleeps 3. How many tents are needed?\" Point to the picture. Read the answer line: \"17 ÷ 3 = blank Round up Drop it The answer Share it Answer: blank tents\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-post-8.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
@@ -1510,8 +1576,14 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 9,
     "findings": [
+     {
+      "level": "WARN",
+      "where": "G4.OA.1 Essential pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Prime_numbers as the lesson has it"
+     },
      {
       "level": "WARN",
       "where": "G4.OA.1 Essential pre 5",
@@ -1523,6 +1595,12 @@
       "where": "G4.OA.1 Essential pre 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G4_Divide_and_interpret_the_remainder as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.OA.1 Essential post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G4_Prime_numbers as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1582,6 +1660,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 25 × 100.\" Point to the picture. Read the answer line: \"25 × 100 = blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-pre-1.png",
        "source_lesson": {
         "id": "G4_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
@@ -1613,6 +1692,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 4,500 ÷ 100.\" Point to the picture. Read the answer line: \"4,500 ÷ 100 = blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-pre-2.png",
        "source_lesson": {
         "id": "G4_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -1633,29 +1713,28 @@
        "ccss": [
         "4.OA.B.4"
        ],
-       "prompt": "Is 5 a prime number?",
+       "prompt": "Is 14 a prime number?",
        "kind": "text",
        "choices": [],
-       "answer": "1 and 5",
-       "answer_full": "1 and 5. Yes, 5 is prime.",
+       "answer": "1, 2, 7, 14",
+       "answer_full": "1, 2, 7, 14. No, 14 is composite.",
        "accept": [
-        "1 and 5"
+        "1, 2, 7, 14"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Is 5 a prime number?\" Point to the picture. Read the answer line: \"Factors: blank and blank Yes No\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Is 14 a prime number?\" Point to the picture. Read the answer line: \"Factors: blank blank blank blank Yes No\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-pre-3.png",
        "source_lesson": {
         "id": "G4_Prime_numbers",
         "title": "Prime numbers",
         "url": "/lessons/g4-prime-numbers/",
         "week": "W08",
-        "problem": "You Do 1",
-        "helper": "A"
+        "problem": "You Do 2",
+        "helper": "col"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7": "5"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_OA_1-essential-pre-4",
@@ -1675,6 +1754,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-pre-4.png",
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
@@ -1713,6 +1793,7 @@
        "points": 1,
        "read_aloud": "Say: \"Start at 2. Add 3. Write O or E. What do you notice?\" Point to the picture. Read the choices: \"Alternate\", \"All odd\", \"All even\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-pre-5.png",
        "source_lesson": {
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
@@ -1741,6 +1822,7 @@
        "points": 1,
        "read_aloud": "Say: \"50 = 3 × 6. Finish the sentence.\" Point to the picture. Read the answer line: \"50 is blank times as many as 6.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-pre-6.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
@@ -1773,6 +1855,7 @@
        "points": 1,
        "read_aloud": "Say: \"How many times as many?\" Point to the picture. Read the answer line: \"21 ÷ 3 = blank 21 is blank times as many as 3.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-pre-7.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
@@ -1805,6 +1888,7 @@
        "points": 1,
        "read_aloud": "Say: \"22 eggs. A box holds 6. How many full boxes?\" Point to the picture. Read the answer line: \"22 ÷ 6 = blank Round up Drop it The answer Share it Answer: blank full boxes\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-pre-8.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
@@ -1843,6 +1927,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 35 × 100.\" Point to the picture. Read the answer line: \"35 × 100 = blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-post-1.png",
        "source_lesson": {
         "id": "G4_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
@@ -1874,6 +1959,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 3,700 ÷ 100.\" Point to the picture. Read the answer line: \"3,700 ÷ 100 = blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-post-2.png",
        "source_lesson": {
         "id": "G4_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -1894,29 +1980,28 @@
        "ccss": [
         "4.OA.B.4"
        ],
-       "prompt": "Is 8 a prime number?",
+       "prompt": "These are prime numbers in order. Complete them.",
        "kind": "text",
        "choices": [],
-       "answer": "1 and 8",
-       "answer_full": "1 and 8. Yes, 8 is prime.",
+       "answer": "17 and 23",
+       "answer_full": "17 and 23",
        "accept": [
-        "1 and 8"
+        "17 and 23"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Is 8 a prime number?\" Point to the picture. Read the answer line: \"Factors: blank and blank Yes No\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"These are prime numbers in order. Complete them.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-post-3.png",
        "source_lesson": {
         "id": "G4_Prime_numbers",
         "title": "Prime numbers",
         "url": "/lessons/g4-prime-numbers/",
         "week": "W08",
-        "problem": "You Do 1",
-        "helper": "A"
+        "problem": "You Do 5",
+        "helper": "col"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7": "8"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_OA_1-essential-post-4",
@@ -1936,6 +2021,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-post-4.png",
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
@@ -1970,6 +2056,7 @@
        "points": 1,
        "read_aloud": "Say: \"Start at 4. Add 4. Write the units digits.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-post-5.png",
        "source_lesson": {
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
@@ -1998,6 +2085,7 @@
        "points": 1,
        "read_aloud": "Say: \"50 = 2 × 4. Finish the sentence.\" Point to the picture. Read the answer line: \"50 is blank times as many as 4.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-post-6.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
@@ -2030,6 +2118,7 @@
        "points": 1,
        "read_aloud": "Say: \"How many times as many?\" Point to the picture. Read the answer line: \"30 ÷ 5 = blank 30 is blank times as many as 5.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-post-7.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
@@ -2062,6 +2151,7 @@
        "points": 1,
        "read_aloud": "Say: \"17 children. A tent sleeps 3. How many tents are needed?\" Point to the picture. Read the answer line: \"17 ÷ 3 = blank Round up Drop it The answer Share it Answer: blank tents\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-post-8.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",

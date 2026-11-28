@@ -153,25 +153,13 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 13,
+    "warn": 9,
     "findings": [
      {
       "level": "WARN",
       "where": "G3.MD.2 Standard pre 2",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G3_Distributive_and_additive_area as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G3.MD.2 Standard pre 3",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Perimeter_on_a_grid as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G3.MD.2 Standard pre 5",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Calculate_the_perimeter_of_rectilinear_shapes as the lesson has it"
      },
      {
       "level": "WARN",
@@ -184,18 +172,6 @@
       "where": "G3.MD.2 Standard post 2",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G3_Distributive_and_additive_area as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G3.MD.2 Standard post 3",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Perimeter_on_a_grid as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G3.MD.2 Standard post 5",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Calculate_the_perimeter_of_rectilinear_shapes as the lesson has it"
      },
      {
       "level": "WARN",
@@ -260,6 +236,7 @@
        "points": 1,
        "read_aloud": "Say: \"What fraction of the area is the shaded part?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-pre-1.png",
        "source_lesson": {
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
@@ -292,6 +269,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the area of each part. Add.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-pre-2.png",
        "source_lesson": {
         "id": "G3_Distributive_and_additive_area",
         "title": "Distributive and additive area",
@@ -309,27 +287,32 @@
        "ccss": [
         "3.MD.D.8"
        ],
-       "prompt": "Each square is 1 cm. Find the perimeter.",
+       "prompt": "Find the perimeter of the rectangle.",
        "kind": "text",
        "choices": [],
-       "answer": "7 + 2 + 7 + 2 = 18 cm",
-       "answer_full": "7 + 2 + 7 + 2 = 18 cm",
+       "answer": "8 + 2 + 8 + 2 = 20 cm",
+       "answer_full": "8 + 2 + 8 + 2 = 20 cm",
        "accept": [
-        "7 + 2 + 7 + 2 = 18 cm"
+        "8 + 2 + 8 + 2 = 20 cm"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Each square is 1 cm. Find the perimeter.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the perimeter of the rectangle.\" Point to the picture. Read the answer line: \"blank + blank + blank + blank = blank cm\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-pre-3.png",
        "source_lesson": {
         "id": "G3_Perimeter_on_a_grid",
         "title": "Perimeter on a grid",
         "url": "/lessons/g3-perimeter-on-a-grid/",
         "week": "W20",
-        "problem": "Exit ticket 1",
-        "helper": "pgrid"
+        "problem": "You Do 3",
+        "helper": "plain_rect"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "7": "8",
+        "22": "20"
+       }
       },
       {
        "id": "G3_MD_2-standard-pre-4",
@@ -349,6 +332,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the missing side.\" Point to the picture. Read the answer line: \"blank m\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-pre-4.png",
        "source_lesson": {
         "id": "G3_Find_missing_lengths_in_rectilinear_shapes",
         "title": "Find missing lengths in rectilinear shapes",
@@ -368,28 +352,33 @@
        "ccss": [
         "3.MD.D.8"
        ],
-       "prompt": "Find the perimeter.",
+       "prompt": "A rectangle is 8 cm long and 3 cm wide. Find the perimeter.",
        "kind": "measure",
        "choices": [],
-       "answer": "38 cm",
-       "answer_full": "38 cm (missing side 4 cm)",
+       "answer": "22 cm",
+       "answer_full": "22 cm",
        "accept": [
-        "38 cm",
-        "38"
+        "22 cm",
+        "22"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
-       "picture": true,
+       "read_aloud": "Say: \"A rectangle is 8 cm long and 3 cm wide. Find the perimeter.\" Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
         "title": "Calculate the perimeter of rectilinear shapes",
         "url": "/lessons/g3-calculate-the-perimeter-of-rectilinear-shapes/",
         "week": "W21",
-        "problem": "Exit ticket 1",
-        "helper": "lsh"
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3",
+        "7": "8",
+        "24": "22"
+       }
       },
       {
        "id": "G3_MD_2-standard-pre-6",
@@ -397,32 +386,31 @@
        "ccss": [
         "3.MD.D.8"
        ],
-       "prompt": "A rectangle is 77 cm long and 18 cm wide. 1. Add in columns. 2. Double it.",
+       "prompt": "Find the perimeter of the triangle.",
        "kind": "text",
        "choices": [],
-       "answer": "77 + 18 = 95; 95 + 95 = 190 cm",
-       "answer_full": "77 + 18 = 95; 95 + 95 = 190 cm",
+       "answer": "5 + 9 + 9 = 23 cm",
+       "answer_full": "5 + 9 + 9 = 23 cm",
        "accept": [
-        "77 + 18 = 95; 95 + 95 = 190 cm",
-        "77 + 18 = 95, 95 + 95 = 190 cm"
+        "5 + 9 + 9 = 23 cm"
        ],
        "points": 1,
-       "read_aloud": "Say: \"A rectangle is 77 cm long and 18 cm wide. 1. Add in columns. 2. Double it.\" Point to the picture. Read the answer line: \"blank + blank = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the perimeter of the triangle.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-pre-6.png",
        "source_lesson": {
         "id": "G3_Perimeter_of_polygons",
         "title": "Perimeter of polygons",
         "url": "/lessons/g3-perimeter-of-polygons/",
         "week": "W22",
-        "problem": "You Do 5",
-        "helper": "rect"
+        "problem": "Exit ticket 1",
+        "helper": "tri"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "28": "18",
-        "47": "77",
-        "75": "95",
-        "150": "190"
+        "6": "5",
+        "8": "9",
+        "22": "23"
        }
       },
       {
@@ -443,6 +431,7 @@
        "points": 1,
        "read_aloud": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-pre-7.png",
        "source_lesson": {
         "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
@@ -474,6 +463,7 @@
        "points": 1,
        "read_aloud": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-pre-8.png",
        "source_lesson": {
         "id": "G3_Measure_to_the_half_and_quarter_inch",
         "title": "Measure to the half and quarter inch",
@@ -511,6 +501,7 @@
        "points": 1,
        "read_aloud": "Say: \"What fraction of the area is the shaded part?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-post-1.png",
        "source_lesson": {
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
@@ -543,6 +534,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the area of the L shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-post-2.png",
        "source_lesson": {
         "id": "G3_Distributive_and_additive_area",
         "title": "Distributive and additive area",
@@ -560,28 +552,32 @@
        "ccss": [
         "3.MD.D.8"
        ],
-       "prompt": "Each square is 1 cm. Find the perimeter of the shape.",
-       "kind": "measure",
+       "prompt": "Find the perimeter of the rectangle.",
+       "kind": "text",
        "choices": [],
-       "answer": "14 cm",
-       "answer_full": "14 cm",
+       "answer": "9 + 6 + 9 + 6 = 30 cm",
+       "answer_full": "9 + 6 + 9 + 6 = 30 cm",
        "accept": [
-        "14 cm",
-        "14"
+        "9 + 6 + 9 + 6 = 30 cm"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Each square is 1 cm. Find the perimeter of the shape.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the perimeter of the rectangle.\" Point to the picture. Read the answer line: \"blank + blank + blank + blank = blank cm\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-post-3.png",
        "source_lesson": {
         "id": "G3_Perimeter_on_a_grid",
         "title": "Perimeter on a grid",
         "url": "/lessons/g3-perimeter-on-a-grid/",
         "week": "W20",
-        "problem": "Exit ticket 2",
-        "helper": "pgrid"
+        "problem": "You Do 3",
+        "helper": "plain_rect"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "6",
+        "7": "9",
+        "22": "30"
+       }
       },
       {
        "id": "G3_MD_2-standard-post-4",
@@ -601,6 +597,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the missing side.\" Point to the picture. Read the answer line: \"blank m\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-post-4.png",
        "source_lesson": {
         "id": "G3_Find_missing_lengths_in_rectilinear_shapes",
         "title": "Find missing lengths in rectilinear shapes",
@@ -620,28 +617,33 @@
        "ccss": [
         "3.MD.D.8"
        ],
-       "prompt": "Find the perimeter.",
+       "prompt": "A rectangle is 9 cm long and 7 cm wide. Find the perimeter.",
        "kind": "measure",
        "choices": [],
-       "answer": "20 cm",
-       "answer_full": "20 cm",
+       "answer": "32 cm",
+       "answer_full": "32 cm",
        "accept": [
-        "20 cm",
-        "20"
+        "32 cm",
+        "32"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
-       "picture": true,
+       "read_aloud": "Say: \"A rectangle is 9 cm long and 7 cm wide. Find the perimeter.\" Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
         "title": "Calculate the perimeter of rectilinear shapes",
         "url": "/lessons/g3-calculate-the-perimeter-of-rectilinear-shapes/",
         "week": "W21",
-        "problem": "You Do 1",
-        "helper": "rect"
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "7",
+        "7": "9",
+        "24": "32"
+       }
       },
       {
        "id": "G3_MD_2-standard-post-6",
@@ -649,30 +651,30 @@
        "ccss": [
         "3.MD.D.8"
        ],
-       "prompt": "A rectangle is 57 cm long and 18 cm wide. 1. Add in columns. 2. Double it.",
+       "prompt": "Find the perimeter of the triangle.",
        "kind": "text",
        "choices": [],
-       "answer": "57 + 18 = 75; 75 + 75 = 150 cm",
-       "answer_full": "57 + 18 = 75; 75 + 75 = 150 cm",
+       "answer": "4 + 9 + 9 = 22 cm",
+       "answer_full": "4 + 9 + 9 = 22 cm",
        "accept": [
-        "57 + 18 = 75; 75 + 75 = 150 cm",
-        "57 + 18 = 75, 75 + 75 = 150 cm"
+        "4 + 9 + 9 = 22 cm"
        ],
        "points": 1,
-       "read_aloud": "Say: \"A rectangle is 57 cm long and 18 cm wide. 1. Add in columns. 2. Double it.\" Point to the picture. Read the answer line: \"blank + blank = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the perimeter of the triangle.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-post-6.png",
        "source_lesson": {
         "id": "G3_Perimeter_of_polygons",
         "title": "Perimeter of polygons",
         "url": "/lessons/g3-perimeter-of-polygons/",
         "week": "W22",
-        "problem": "You Do 5",
-        "helper": "rect"
+        "problem": "Exit ticket 1",
+        "helper": "tri"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "28": "18",
-        "47": "57"
+        "6": "4",
+        "8": "9"
        }
       },
       {
@@ -693,6 +695,7 @@
        "points": 1,
        "read_aloud": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-post-7.png",
        "source_lesson": {
         "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
@@ -724,6 +727,7 @@
        "points": 1,
        "read_aloud": "Say: \"Measure the crayon to the nearest quarter inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-post-8.png",
        "source_lesson": {
         "id": "G3_Measure_to_the_half_and_quarter_inch",
         "title": "Measure to the half and quarter inch",
@@ -782,7 +786,7 @@
      "codes": [
       "3.MD.D.8"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G3_Perimeter_of_a_rectangle",
@@ -827,19 +831,13 @@
      "codes": [
       "3.MD.B.4"
      ],
-     "tested": true
+     "tested": false
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 13,
+    "warn": 5,
     "findings": [
-     {
-      "level": "WARN",
-      "where": "G3.MD.2 Priority pre 2",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Area_as_multiplication as the lesson has it"
-     },
      {
       "level": "WARN",
       "where": "G3.MD.2 Priority pre 3",
@@ -848,33 +846,9 @@
      },
      {
       "level": "WARN",
-      "where": "G3.MD.2 Priority pre 4",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Perimeter_of_a_rectangle as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G3.MD.2 Priority pre 5",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Calculate_the_perimeter_of_rectilinear_shapes as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G3.MD.2 Priority pre 7",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Measure_to_the_half_and_quarter_inch as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "G3.MD.2 Priority pre 8",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Build_a_line_plot_from_inch_measurements as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G3.MD.2 Priority post 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Area_as_multiplication as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G3_Measure_to_the_half_and_quarter_inch as the lesson has it"
      },
      {
       "level": "WARN",
@@ -884,33 +858,15 @@
      },
      {
       "level": "WARN",
-      "where": "G3.MD.2 Priority post 4",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Perimeter_of_a_rectangle as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G3.MD.2 Priority post 5",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Calculate_the_perimeter_of_rectilinear_shapes as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G3.MD.2 Priority post 7",
+      "where": "G3.MD.2 Priority post 8",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G3_Measure_to_the_half_and_quarter_inch as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G3.MD.2 Priority post 8",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Build_a_line_plot_from_inch_measurements as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "G3.MD.2 Priority",
       "rule": "sampled",
-      "msg": "\"Perimeter on a grid\" (G3_Perimeter_on_a_grid, W21) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Build a line plot from inch measurements\" (G3_Build_a_line_plot_from_inch_measurements, W28) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -919,7 +875,7 @@
      "name": "Pre-test",
      "paper": "g3-length-and-perimeter/priority-pre.pdf",
      "key": "g3-length-and-perimeter/priority-pre-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 8,
      "items": [
       {
@@ -939,6 +895,7 @@
        "points": 1,
        "read_aloud": "Say: \"What fraction of the area is the shaded part?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-pre-1.png",
        "source_lesson": {
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
@@ -962,15 +919,16 @@
        "prompt": "Find the area.",
        "kind": "measure",
        "choices": [],
-       "answer": "30 square units",
-       "answer_full": "30 square units (5 × 6)",
+       "answer": "12 square units",
+       "answer_full": "12 square units (3 × 4)",
        "accept": [
-        "30 square units",
-        "30"
+        "12 square units",
+        "12"
        ],
        "points": 1,
        "read_aloud": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"Area = blank square units\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-pre-2.png",
        "source_lesson": {
         "id": "G3_Area_as_multiplication",
         "title": "Area as multiplication",
@@ -979,8 +937,12 @@
         "problem": "Exit ticket 1",
         "helper": "area"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3",
+        "6": "4",
+        "30": "12"
+       }
       },
       {
        "id": "G3_MD_2-priority-pre-3",
@@ -1001,6 +963,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the area of each part. Add.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-pre-3.png",
        "source_lesson": {
         "id": "G3_Distributive_and_additive_area",
         "title": "Distributive and additive area",
@@ -1018,28 +981,32 @@
        "ccss": [
         "3.MD.D.8"
        ],
-       "prompt": "Find the perimeter.",
-       "kind": "measure",
+       "prompt": "Find the perimeter of the rectangle.",
+       "kind": "text",
        "choices": [],
-       "answer": "22 cm",
-       "answer_full": "22 cm",
+       "answer": "8 + 2 + 8 + 2 = 20 cm",
+       "answer_full": "8 + 2 + 8 + 2 = 20 cm",
        "accept": [
-        "22 cm",
-        "22"
+        "8 + 2 + 8 + 2 = 20 cm"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the perimeter of the rectangle.\" Point to the picture. Read the answer line: \"blank + blank + blank + blank = blank cm\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-pre-4.png",
        "source_lesson": {
-        "id": "G3_Perimeter_of_a_rectangle",
-        "title": "Perimeter of a rectangle",
-        "url": "/lessons/g3-perimeter-of-a-rectangle/",
-        "week": "W22",
-        "problem": "Exit ticket 1",
-        "helper": "rect"
+        "id": "G3_Perimeter_on_a_grid",
+        "title": "Perimeter on a grid",
+        "url": "/lessons/g3-perimeter-on-a-grid/",
+        "week": "W21",
+        "problem": "You Do 3",
+        "helper": "plain_rect"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "7": "8",
+        "22": "20"
+       }
       },
       {
        "id": "G3_MD_2-priority-pre-5",
@@ -1050,29 +1017,68 @@
        "prompt": "Find the perimeter.",
        "kind": "measure",
        "choices": [],
-       "answer": "38 cm",
-       "answer_full": "38 cm (missing side 4 cm)",
+       "answer": "30 cm",
+       "answer_full": "30 cm",
        "accept": [
-        "38 cm",
-        "38"
+        "30 cm",
+        "30"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-pre-5.png",
+       "source_lesson": {
+        "id": "G3_Perimeter_of_a_rectangle",
+        "title": "Perimeter of a rectangle",
+        "url": "/lessons/g3-perimeter-of-a-rectangle/",
+        "week": "W22",
+        "problem": "Exit ticket 1",
+        "helper": "rect"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "6",
+        "7": "9",
+        "22": "30"
+       }
+      },
+      {
+       "id": "G3_MD_2-priority-pre-6",
+       "n": 6,
+       "ccss": [
+        "3.MD.D.8"
+       ],
+       "prompt": "A rectangle is 8 cm long and 3 cm wide. Find the perimeter.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "22 cm",
+       "answer_full": "22 cm",
+       "accept": [
+        "22 cm",
+        "22"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"A rectangle is 8 cm long and 3 cm wide. Find the perimeter.\" Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
         "title": "Calculate the perimeter of rectilinear shapes",
         "url": "/lessons/g3-calculate-the-perimeter-of-rectilinear-shapes/",
         "week": "W22",
-        "problem": "Exit ticket 1",
-        "helper": "lsh"
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3",
+        "7": "8",
+        "24": "22"
+       }
       },
       {
-       "id": "G3_MD_2-priority-pre-6",
-       "n": 6,
+       "id": "G3_MD_2-priority-pre-7",
+       "n": 7,
        "ccss": [
         "3.MD.A.2"
        ],
@@ -1088,6 +1094,7 @@
        "points": 1,
        "read_aloud": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-pre-7.png",
        "source_lesson": {
         "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
@@ -1103,8 +1110,8 @@
        }
       },
       {
-       "id": "G3_MD_2-priority-pre-7",
-       "n": 7,
+       "id": "G3_MD_2-priority-pre-8",
+       "n": 8,
        "ccss": [
         "3.MD.B.4"
        ],
@@ -1119,6 +1126,7 @@
        "points": 1,
        "read_aloud": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-pre-8.png",
        "source_lesson": {
         "id": "G3_Measure_to_the_half_and_quarter_inch",
         "title": "Measure to the half and quarter inch",
@@ -1126,34 +1134,6 @@
         "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "R"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G3_MD_2-priority-pre-8",
-       "n": 8,
-       "ccss": [
-        "3.MD.B.4"
-       ],
-       "prompt": "Find how many sticks are 1 3/4 inches long.",
-       "kind": "text",
-       "choices": [],
-       "answer": "2 sticks",
-       "answer_full": "2 sticks",
-       "accept": [
-        "2 sticks"
-       ],
-       "points": 1,
-       "read_aloud": "Say: \"Find how many sticks are 1 3/4 inches long.\" Point to the picture. Read the answer line: \"blank sticks\". Do not read out numbers that are only in the picture.",
-       "picture": true,
-       "source_lesson": {
-        "id": "G3_Build_a_line_plot_from_inch_measurements",
-        "title": "Build a line plot from inch measurements",
-        "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
-        "week": "W28",
-        "problem": "Exit ticket 2",
-        "helper": "lplot"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1184,6 +1164,7 @@
        "points": 1,
        "read_aloud": "Say: \"What fraction of the area is the shaded part?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-post-1.png",
        "source_lesson": {
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
@@ -1205,26 +1186,32 @@
         "3.MD.C.7.A"
        ],
        "prompt": "Find the area.",
-       "kind": "text",
+       "kind": "measure",
        "choices": [],
-       "answer": "2 rows of 5",
-       "answer_full": "2 rows of 5. 2 × 5 = 10 square units.",
+       "answer": "21 square units",
+       "answer_full": "21 square units (3 × 7)",
        "accept": [
-        "2 rows of 5"
+        "21 square units",
+        "21"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"blank rows of blank squares blank × blank = blank square units\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"Area = blank square units\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-post-2.png",
        "source_lesson": {
         "id": "G3_Area_as_multiplication",
         "title": "Area as multiplication",
         "url": "/lessons/g3-area-as-multiplication/",
         "week": "W20",
-        "problem": "You Do 1",
+        "problem": "Exit ticket 1",
         "helper": "area"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3",
+        "6": "7",
+        "30": "21"
+       }
       },
       {
        "id": "G3_MD_2-priority-post-3",
@@ -1245,6 +1232,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the area of the L shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-post-3.png",
        "source_lesson": {
         "id": "G3_Distributive_and_additive_area",
         "title": "Distributive and additive area",
@@ -1262,28 +1250,32 @@
        "ccss": [
         "3.MD.D.8"
        ],
-       "prompt": "The perimeter is 30 cm. Find the width.",
-       "kind": "measure",
+       "prompt": "Find the perimeter of the rectangle.",
+       "kind": "text",
        "choices": [],
-       "answer": "4 cm",
-       "answer_full": "4 cm",
+       "answer": "9 + 6 + 9 + 6 = 30 cm",
+       "answer_full": "9 + 6 + 9 + 6 = 30 cm",
        "accept": [
-        "4 cm",
-        "4"
+        "9 + 6 + 9 + 6 = 30 cm"
        ],
        "points": 1,
-       "read_aloud": "Say: \"The perimeter is 30 cm. Find the width.\" Point to the picture. Read the answer line: \"The width is blank cm.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the perimeter of the rectangle.\" Point to the picture. Read the answer line: \"blank + blank + blank + blank = blank cm\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-post-4.png",
        "source_lesson": {
-        "id": "G3_Perimeter_of_a_rectangle",
-        "title": "Perimeter of a rectangle",
-        "url": "/lessons/g3-perimeter-of-a-rectangle/",
-        "week": "W22",
-        "problem": "Exit ticket 2",
-        "helper": "rect"
+        "id": "G3_Perimeter_on_a_grid",
+        "title": "Perimeter on a grid",
+        "url": "/lessons/g3-perimeter-on-a-grid/",
+        "week": "W21",
+        "problem": "You Do 3",
+        "helper": "plain_rect"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "6",
+        "7": "9",
+        "22": "30"
+       }
       },
       {
        "id": "G3_MD_2-priority-post-5",
@@ -1301,22 +1293,61 @@
         "20"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-post-5.png",
+       "source_lesson": {
+        "id": "G3_Perimeter_of_a_rectangle",
+        "title": "Perimeter of a rectangle",
+        "url": "/lessons/g3-perimeter-of-a-rectangle/",
+        "week": "W22",
+        "problem": "Exit ticket 1",
+        "helper": "rect"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "7": "8",
+        "22": "20"
+       }
+      },
+      {
+       "id": "G3_MD_2-priority-post-6",
+       "n": 6,
+       "ccss": [
+        "3.MD.D.8"
+       ],
+       "prompt": "A rectangle is 9 cm long and 7 cm wide. Find the perimeter.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "32 cm",
+       "answer_full": "32 cm",
+       "accept": [
+        "32 cm",
+        "32"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"A rectangle is 9 cm long and 7 cm wide. Find the perimeter.\" Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
         "title": "Calculate the perimeter of rectilinear shapes",
         "url": "/lessons/g3-calculate-the-perimeter-of-rectilinear-shapes/",
         "week": "W22",
-        "problem": "You Do 1",
-        "helper": "rect"
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "7",
+        "7": "9",
+        "24": "32"
+       }
       },
       {
-       "id": "G3_MD_2-priority-post-6",
-       "n": 6,
+       "id": "G3_MD_2-priority-post-7",
+       "n": 7,
        "ccss": [
         "3.MD.A.2"
        ],
@@ -1332,6 +1363,7 @@
        "points": 1,
        "read_aloud": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-post-7.png",
        "source_lesson": {
         "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
@@ -1347,8 +1379,8 @@
        }
       },
       {
-       "id": "G3_MD_2-priority-post-7",
-       "n": 7,
+       "id": "G3_MD_2-priority-post-8",
+       "n": 8,
        "ccss": [
         "3.MD.B.4"
        ],
@@ -1363,6 +1395,7 @@
        "points": 1,
        "read_aloud": "Say: \"Measure the crayon to the nearest quarter inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-post-8.png",
        "source_lesson": {
         "id": "G3_Measure_to_the_half_and_quarter_inch",
         "title": "Measure to the half and quarter inch",
@@ -1370,34 +1403,6 @@
         "week": "W28",
         "problem": "Exit ticket 2",
         "helper": "R"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G3_MD_2-priority-post-8",
-       "n": 8,
-       "ccss": [
-        "3.MD.B.4"
-       ],
-       "prompt": "Find how many crayons are 3 inches long.",
-       "kind": "text",
-       "choices": [],
-       "answer": "4 crayons",
-       "answer_full": "4 crayons",
-       "accept": [
-        "4 crayons"
-       ],
-       "points": 1,
-       "read_aloud": "Say: \"Find how many crayons are 3 inches long.\" Point to the picture. Read the answer line: \"blank crayons\". Do not read out numbers that are only in the picture.",
-       "picture": true,
-       "source_lesson": {
-        "id": "G3_Build_a_line_plot_from_inch_measurements",
-        "title": "Build a line plot from inch measurements",
-        "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
-        "week": "W28",
-        "problem": "You Do 1",
-        "helper": "lplot"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1449,7 +1454,7 @@
      "codes": [
       "3.MD.D.8"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G3_Perimeter_of_a_rectangle",
@@ -1494,19 +1499,13 @@
      "codes": [
       "3.MD.B.4"
      ],
-     "tested": true
+     "tested": false
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 13,
+    "warn": 5,
     "findings": [
-     {
-      "level": "WARN",
-      "where": "G3.MD.2 Essential pre 2",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Area_as_multiplication as the lesson has it"
-     },
      {
       "level": "WARN",
       "where": "G3.MD.2 Essential pre 3",
@@ -1515,33 +1514,9 @@
      },
      {
       "level": "WARN",
-      "where": "G3.MD.2 Essential pre 4",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Perimeter_of_a_rectangle as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G3.MD.2 Essential pre 5",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Calculate_the_perimeter_of_rectilinear_shapes as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G3.MD.2 Essential pre 7",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Measure_to_the_half_and_quarter_inch as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "G3.MD.2 Essential pre 8",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Build_a_line_plot_from_inch_measurements as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G3.MD.2 Essential post 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Area_as_multiplication as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G3_Measure_to_the_half_and_quarter_inch as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1551,33 +1526,15 @@
      },
      {
       "level": "WARN",
-      "where": "G3.MD.2 Essential post 4",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Perimeter_of_a_rectangle as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G3.MD.2 Essential post 5",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Calculate_the_perimeter_of_rectilinear_shapes as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G3.MD.2 Essential post 7",
+      "where": "G3.MD.2 Essential post 8",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G3_Measure_to_the_half_and_quarter_inch as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G3.MD.2 Essential post 8",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Build_a_line_plot_from_inch_measurements as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "G3.MD.2 Essential",
       "rule": "sampled",
-      "msg": "\"Perimeter on a grid\" (G3_Perimeter_on_a_grid, W21) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Build a line plot from inch measurements\" (G3_Build_a_line_plot_from_inch_measurements, W28) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -1586,7 +1543,7 @@
      "name": "Pre-test",
      "paper": "g3-length-and-perimeter/essential-pre.pdf",
      "key": "g3-length-and-perimeter/essential-pre-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 8,
      "items": [
       {
@@ -1606,6 +1563,7 @@
        "points": 1,
        "read_aloud": "Say: \"What fraction of the area is the shaded part?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-pre-1.png",
        "source_lesson": {
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
@@ -1629,15 +1587,16 @@
        "prompt": "Find the area.",
        "kind": "measure",
        "choices": [],
-       "answer": "30 square units",
-       "answer_full": "30 square units (5 × 6)",
+       "answer": "12 square units",
+       "answer_full": "12 square units (3 × 4)",
        "accept": [
-        "30 square units",
-        "30"
+        "12 square units",
+        "12"
        ],
        "points": 1,
        "read_aloud": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"Area = blank square units\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-pre-2.png",
        "source_lesson": {
         "id": "G3_Area_as_multiplication",
         "title": "Area as multiplication",
@@ -1646,8 +1605,12 @@
         "problem": "Exit ticket 1",
         "helper": "area"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3",
+        "6": "4",
+        "30": "12"
+       }
       },
       {
        "id": "G3_MD_2-essential-pre-3",
@@ -1668,6 +1631,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the area of each part. Add.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-pre-3.png",
        "source_lesson": {
         "id": "G3_Distributive_and_additive_area",
         "title": "Distributive and additive area",
@@ -1685,28 +1649,32 @@
        "ccss": [
         "3.MD.D.8"
        ],
-       "prompt": "Find the perimeter.",
-       "kind": "measure",
+       "prompt": "Find the perimeter of the rectangle.",
+       "kind": "text",
        "choices": [],
-       "answer": "22 cm",
-       "answer_full": "22 cm",
+       "answer": "8 + 2 + 8 + 2 = 20 cm",
+       "answer_full": "8 + 2 + 8 + 2 = 20 cm",
        "accept": [
-        "22 cm",
-        "22"
+        "8 + 2 + 8 + 2 = 20 cm"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the perimeter of the rectangle.\" Point to the picture. Read the answer line: \"blank + blank + blank + blank = blank cm\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-pre-4.png",
        "source_lesson": {
-        "id": "G3_Perimeter_of_a_rectangle",
-        "title": "Perimeter of a rectangle",
-        "url": "/lessons/g3-perimeter-of-a-rectangle/",
-        "week": "W22",
-        "problem": "Exit ticket 1",
-        "helper": "rect"
+        "id": "G3_Perimeter_on_a_grid",
+        "title": "Perimeter on a grid",
+        "url": "/lessons/g3-perimeter-on-a-grid/",
+        "week": "W21",
+        "problem": "You Do 3",
+        "helper": "plain_rect"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "7": "8",
+        "22": "20"
+       }
       },
       {
        "id": "G3_MD_2-essential-pre-5",
@@ -1717,29 +1685,68 @@
        "prompt": "Find the perimeter.",
        "kind": "measure",
        "choices": [],
-       "answer": "38 cm",
-       "answer_full": "38 cm (missing side 4 cm)",
+       "answer": "30 cm",
+       "answer_full": "30 cm",
        "accept": [
-        "38 cm",
-        "38"
+        "30 cm",
+        "30"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-pre-5.png",
+       "source_lesson": {
+        "id": "G3_Perimeter_of_a_rectangle",
+        "title": "Perimeter of a rectangle",
+        "url": "/lessons/g3-perimeter-of-a-rectangle/",
+        "week": "W22",
+        "problem": "Exit ticket 1",
+        "helper": "rect"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "6",
+        "7": "9",
+        "22": "30"
+       }
+      },
+      {
+       "id": "G3_MD_2-essential-pre-6",
+       "n": 6,
+       "ccss": [
+        "3.MD.D.8"
+       ],
+       "prompt": "A rectangle is 8 cm long and 3 cm wide. Find the perimeter.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "22 cm",
+       "answer_full": "22 cm",
+       "accept": [
+        "22 cm",
+        "22"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"A rectangle is 8 cm long and 3 cm wide. Find the perimeter.\" Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
         "title": "Calculate the perimeter of rectilinear shapes",
         "url": "/lessons/g3-calculate-the-perimeter-of-rectilinear-shapes/",
         "week": "W22",
-        "problem": "Exit ticket 1",
-        "helper": "lsh"
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3",
+        "7": "8",
+        "24": "22"
+       }
       },
       {
-       "id": "G3_MD_2-essential-pre-6",
-       "n": 6,
+       "id": "G3_MD_2-essential-pre-7",
+       "n": 7,
        "ccss": [
         "3.MD.A.2"
        ],
@@ -1755,6 +1762,7 @@
        "points": 1,
        "read_aloud": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-pre-7.png",
        "source_lesson": {
         "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
@@ -1770,8 +1778,8 @@
        }
       },
       {
-       "id": "G3_MD_2-essential-pre-7",
-       "n": 7,
+       "id": "G3_MD_2-essential-pre-8",
+       "n": 8,
        "ccss": [
         "3.MD.B.4"
        ],
@@ -1786,6 +1794,7 @@
        "points": 1,
        "read_aloud": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-pre-8.png",
        "source_lesson": {
         "id": "G3_Measure_to_the_half_and_quarter_inch",
         "title": "Measure to the half and quarter inch",
@@ -1793,34 +1802,6 @@
         "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "R"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G3_MD_2-essential-pre-8",
-       "n": 8,
-       "ccss": [
-        "3.MD.B.4"
-       ],
-       "prompt": "Find how many sticks are 1 3/4 inches long.",
-       "kind": "text",
-       "choices": [],
-       "answer": "2 sticks",
-       "answer_full": "2 sticks",
-       "accept": [
-        "2 sticks"
-       ],
-       "points": 1,
-       "read_aloud": "Say: \"Find how many sticks are 1 3/4 inches long.\" Point to the picture. Read the answer line: \"blank sticks\". Do not read out numbers that are only in the picture.",
-       "picture": true,
-       "source_lesson": {
-        "id": "G3_Build_a_line_plot_from_inch_measurements",
-        "title": "Build a line plot from inch measurements",
-        "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
-        "week": "W28",
-        "problem": "Exit ticket 2",
-        "helper": "lplot"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1851,6 +1832,7 @@
        "points": 1,
        "read_aloud": "Say: \"What fraction of the area is the shaded part?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-post-1.png",
        "source_lesson": {
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
@@ -1872,26 +1854,32 @@
         "3.MD.C.7.A"
        ],
        "prompt": "Find the area.",
-       "kind": "text",
+       "kind": "measure",
        "choices": [],
-       "answer": "2 rows of 5",
-       "answer_full": "2 rows of 5. 2 × 5 = 10 square units.",
+       "answer": "21 square units",
+       "answer_full": "21 square units (3 × 7)",
        "accept": [
-        "2 rows of 5"
+        "21 square units",
+        "21"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"blank rows of blank squares blank × blank = blank square units\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"Area = blank square units\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-post-2.png",
        "source_lesson": {
         "id": "G3_Area_as_multiplication",
         "title": "Area as multiplication",
         "url": "/lessons/g3-area-as-multiplication/",
         "week": "W20",
-        "problem": "You Do 1",
+        "problem": "Exit ticket 1",
         "helper": "area"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3",
+        "6": "7",
+        "30": "21"
+       }
       },
       {
        "id": "G3_MD_2-essential-post-3",
@@ -1912,6 +1900,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the area of the L shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-post-3.png",
        "source_lesson": {
         "id": "G3_Distributive_and_additive_area",
         "title": "Distributive and additive area",
@@ -1929,28 +1918,32 @@
        "ccss": [
         "3.MD.D.8"
        ],
-       "prompt": "The perimeter is 30 cm. Find the width.",
-       "kind": "measure",
+       "prompt": "Find the perimeter of the rectangle.",
+       "kind": "text",
        "choices": [],
-       "answer": "4 cm",
-       "answer_full": "4 cm",
+       "answer": "9 + 6 + 9 + 6 = 30 cm",
+       "answer_full": "9 + 6 + 9 + 6 = 30 cm",
        "accept": [
-        "4 cm",
-        "4"
+        "9 + 6 + 9 + 6 = 30 cm"
        ],
        "points": 1,
-       "read_aloud": "Say: \"The perimeter is 30 cm. Find the width.\" Point to the picture. Read the answer line: \"The width is blank cm.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the perimeter of the rectangle.\" Point to the picture. Read the answer line: \"blank + blank + blank + blank = blank cm\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-post-4.png",
        "source_lesson": {
-        "id": "G3_Perimeter_of_a_rectangle",
-        "title": "Perimeter of a rectangle",
-        "url": "/lessons/g3-perimeter-of-a-rectangle/",
-        "week": "W22",
-        "problem": "Exit ticket 2",
-        "helper": "rect"
+        "id": "G3_Perimeter_on_a_grid",
+        "title": "Perimeter on a grid",
+        "url": "/lessons/g3-perimeter-on-a-grid/",
+        "week": "W21",
+        "problem": "You Do 3",
+        "helper": "plain_rect"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "6",
+        "7": "9",
+        "22": "30"
+       }
       },
       {
        "id": "G3_MD_2-essential-post-5",
@@ -1968,22 +1961,61 @@
         "20"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-post-5.png",
+       "source_lesson": {
+        "id": "G3_Perimeter_of_a_rectangle",
+        "title": "Perimeter of a rectangle",
+        "url": "/lessons/g3-perimeter-of-a-rectangle/",
+        "week": "W22",
+        "problem": "Exit ticket 1",
+        "helper": "rect"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "7": "8",
+        "22": "20"
+       }
+      },
+      {
+       "id": "G3_MD_2-essential-post-6",
+       "n": 6,
+       "ccss": [
+        "3.MD.D.8"
+       ],
+       "prompt": "A rectangle is 9 cm long and 7 cm wide. Find the perimeter.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "32 cm",
+       "answer_full": "32 cm",
+       "accept": [
+        "32 cm",
+        "32"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"A rectangle is 9 cm long and 7 cm wide. Find the perimeter.\" Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
         "title": "Calculate the perimeter of rectilinear shapes",
         "url": "/lessons/g3-calculate-the-perimeter-of-rectilinear-shapes/",
         "week": "W22",
-        "problem": "You Do 1",
-        "helper": "rect"
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "7",
+        "7": "9",
+        "24": "32"
+       }
       },
       {
-       "id": "G3_MD_2-essential-post-6",
-       "n": 6,
+       "id": "G3_MD_2-essential-post-7",
+       "n": 7,
        "ccss": [
         "3.MD.A.2"
        ],
@@ -1999,6 +2031,7 @@
        "points": 1,
        "read_aloud": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-post-7.png",
        "source_lesson": {
         "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
@@ -2014,8 +2047,8 @@
        }
       },
       {
-       "id": "G3_MD_2-essential-post-7",
-       "n": 7,
+       "id": "G3_MD_2-essential-post-8",
+       "n": 8,
        "ccss": [
         "3.MD.B.4"
        ],
@@ -2030,6 +2063,7 @@
        "points": 1,
        "read_aloud": "Say: \"Measure the crayon to the nearest quarter inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-post-8.png",
        "source_lesson": {
         "id": "G3_Measure_to_the_half_and_quarter_inch",
         "title": "Measure to the half and quarter inch",
@@ -2037,34 +2071,6 @@
         "week": "W28",
         "problem": "Exit ticket 2",
         "helper": "R"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G3_MD_2-essential-post-8",
-       "n": 8,
-       "ccss": [
-        "3.MD.B.4"
-       ],
-       "prompt": "Find how many crayons are 3 inches long.",
-       "kind": "text",
-       "choices": [],
-       "answer": "4 crayons",
-       "answer_full": "4 crayons",
-       "accept": [
-        "4 crayons"
-       ],
-       "points": 1,
-       "read_aloud": "Say: \"Find how many crayons are 3 inches long.\" Point to the picture. Read the answer line: \"blank crayons\". Do not read out numbers that are only in the picture.",
-       "picture": true,
-       "source_lesson": {
-        "id": "G3_Build_a_line_plot_from_inch_measurements",
-        "title": "Build a line plot from inch measurements",
-        "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
-        "week": "W28",
-        "problem": "You Do 1",
-        "helper": "lplot"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}

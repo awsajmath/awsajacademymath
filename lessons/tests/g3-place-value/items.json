@@ -228,6 +228,7 @@
        "points": 1,
        "read_aloud": "Say: \"Count the sweets.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-pre-1.png",
        "source_lesson": {
         "id": "G3_Represent_numbers_to_1000",
         "title": "Represent numbers to 1,000",
@@ -257,6 +258,7 @@
        "points": 1,
        "read_aloud": "Say: \"Partition 364.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G3_Partition_numbers_to_1000",
         "title": "Partition numbers to 1,000",
@@ -286,6 +288,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-pre-3.png",
        "source_lesson": {
         "id": "G3_Number_line_to_1000",
         "title": "Number line to 1,000",
@@ -314,6 +317,7 @@
        "points": 1,
        "read_aloud": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"812 rounds to blank 145 rounds to blank 797 rounds to blank\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_10",
         "title": "Round to the nearest 10",
@@ -349,6 +353,7 @@
        "points": 1,
        "read_aloud": "Say: \"Round 780 to the nearest 100.\" Point to the picture. Read the answer line: \"780 rounds to blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-pre-5.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_100",
         "title": "Round to the nearest 100",
@@ -382,6 +387,7 @@
        "points": 1,
        "read_aloud": "Say: \"Round 3,552 to the nearest 10.\" Point to the picture. Read the answer line: \"3,552 → blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-pre-6.png",
        "source_lesson": {
         "id": "G3_Round_to_nearest_10_100_or_1000",
         "title": "Round to the nearest 10, 100 or 1,000",
@@ -424,6 +430,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the number shown.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-post-1.png",
        "source_lesson": {
         "id": "G3_Represent_numbers_to_1000",
         "title": "Represent numbers to 1,000",
@@ -453,6 +460,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-post-2.png",
        "source_lesson": {
         "id": "G3_Partition_numbers_to_1000",
         "title": "Partition numbers to 1,000",
@@ -482,6 +490,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-post-3.png",
        "source_lesson": {
         "id": "G3_Number_line_to_1000",
         "title": "Number line to 1,000",
@@ -510,6 +519,7 @@
        "points": 1,
        "read_aloud": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"812 rounds to blank 425 rounds to blank 797 rounds to blank\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_10",
         "title": "Round to the nearest 10",
@@ -545,6 +555,7 @@
        "points": 1,
        "read_aloud": "Say: \"Round 280 to the nearest 100.\" Point to the picture. Read the answer line: \"280 rounds to blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-post-5.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_100",
         "title": "Round to the nearest 100",
@@ -578,6 +589,7 @@
        "points": 1,
        "read_aloud": "Say: \"Round 3,422 to the nearest 10.\" Point to the picture. Read the answer line: \"3,422 → blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-post-6.png",
        "source_lesson": {
         "id": "G3_Round_to_nearest_10_100_or_1000",
         "title": "Round to the nearest 10, 100 or 1,000",
@@ -801,6 +813,7 @@
        "points": 1,
        "read_aloud": "Say: \"Count the sweets.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-pre-1.png",
        "source_lesson": {
         "id": "G3_Represent_numbers_to_1000",
         "title": "Represent numbers to 1,000",
@@ -830,6 +843,7 @@
        "points": 1,
        "read_aloud": "Say: \"Partition 364.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-pre-2.png",
        "source_lesson": {
         "id": "G3_Partition_numbers_to_1000",
         "title": "Partition numbers to 1,000",
@@ -859,6 +873,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-pre-3.png",
        "source_lesson": {
         "id": "G3_Number_line_to_1000",
         "title": "Number line to 1,000",
@@ -887,6 +902,7 @@
        "points": 1,
        "read_aloud": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"812 rounds to blank 145 rounds to blank 797 rounds to blank\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_10",
         "title": "Round to the nearest 10",
@@ -922,6 +938,7 @@
        "points": 1,
        "read_aloud": "Say: \"Round 780 to the nearest 100.\" Point to the picture. Read the answer line: \"780 rounds to blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-pre-5.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_100",
         "title": "Round to the nearest 100",
@@ -955,6 +972,7 @@
        "points": 1,
        "read_aloud": "Say: \"Round 3,552 to the nearest 10.\" Point to the picture. Read the answer line: \"3,552 → blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-pre-6.png",
        "source_lesson": {
         "id": "G3_Round_to_nearest_10_100_or_1000",
         "title": "Round to the nearest 10, 100 or 1,000",
@@ -997,6 +1015,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the number shown.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-post-1.png",
        "source_lesson": {
         "id": "G3_Represent_numbers_to_1000",
         "title": "Represent numbers to 1,000",
@@ -1026,6 +1045,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-post-2.png",
        "source_lesson": {
         "id": "G3_Partition_numbers_to_1000",
         "title": "Partition numbers to 1,000",
@@ -1055,6 +1075,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-post-3.png",
        "source_lesson": {
         "id": "G3_Number_line_to_1000",
         "title": "Number line to 1,000",
@@ -1083,6 +1104,7 @@
        "points": 1,
        "read_aloud": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"812 rounds to blank 425 rounds to blank 797 rounds to blank\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_10",
         "title": "Round to the nearest 10",
@@ -1118,6 +1140,7 @@
        "points": 1,
        "read_aloud": "Say: \"Round 280 to the nearest 100.\" Point to the picture. Read the answer line: \"280 rounds to blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-post-5.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_100",
         "title": "Round to the nearest 100",
@@ -1151,6 +1174,7 @@
        "points": 1,
        "read_aloud": "Say: \"Round 3,422 to the nearest 10.\" Point to the picture. Read the answer line: \"3,422 → blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-post-6.png",
        "source_lesson": {
         "id": "G3_Round_to_nearest_10_100_or_1000",
         "title": "Round to the nearest 10, 100 or 1,000",
@@ -1328,6 +1352,7 @@
        "points": 1,
        "read_aloud": "Say: \"Count the sweets.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-essential-pre-1.png",
        "source_lesson": {
         "id": "G3_Represent_numbers_to_1000",
         "title": "Represent numbers to 1,000",
@@ -1357,6 +1382,7 @@
        "points": 1,
        "read_aloud": "Say: \"Partition 364.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-essential-pre-2.png",
        "source_lesson": {
         "id": "G3_Partition_numbers_to_1000",
         "title": "Partition numbers to 1,000",
@@ -1385,6 +1411,7 @@
        "points": 1,
        "read_aloud": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"812 rounds to blank 145 rounds to blank 797 rounds to blank\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_10",
         "title": "Round to the nearest 10",
@@ -1420,6 +1447,7 @@
        "points": 1,
        "read_aloud": "Say: \"Round 780 to the nearest 100.\" Point to the picture. Read the answer line: \"780 rounds to blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-essential-pre-4.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_100",
         "title": "Round to the nearest 100",
@@ -1453,6 +1481,7 @@
        "points": 1,
        "read_aloud": "Say: \"Round 3,552 to the nearest 10.\" Point to the picture. Read the answer line: \"3,552 → blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-essential-pre-5.png",
        "source_lesson": {
         "id": "G3_Round_to_nearest_10_100_or_1000",
         "title": "Round to the nearest 10, 100 or 1,000",
@@ -1495,6 +1524,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the number shown.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-essential-post-1.png",
        "source_lesson": {
         "id": "G3_Represent_numbers_to_1000",
         "title": "Represent numbers to 1,000",
@@ -1524,6 +1554,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-essential-post-2.png",
        "source_lesson": {
         "id": "G3_Partition_numbers_to_1000",
         "title": "Partition numbers to 1,000",
@@ -1552,6 +1583,7 @@
        "points": 1,
        "read_aloud": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"812 rounds to blank 425 rounds to blank 797 rounds to blank\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_10",
         "title": "Round to the nearest 10",
@@ -1587,6 +1619,7 @@
        "points": 1,
        "read_aloud": "Say: \"Round 280 to the nearest 100.\" Point to the picture. Read the answer line: \"280 rounds to blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-essential-post-4.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_100",
         "title": "Round to the nearest 100",
@@ -1620,6 +1653,7 @@
        "points": 1,
        "read_aloud": "Say: \"Round 3,422 to the nearest 10.\" Point to the picture. Read the answer line: \"3,422 → blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-essential-post-5.png",
        "source_lesson": {
         "id": "G3_Round_to_nearest_10_100_or_1000",
         "title": "Round to the nearest 10, 100 or 1,000",

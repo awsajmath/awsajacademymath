@@ -104,7 +104,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 10,
+    "warn": 12,
     "findings": [
      {
       "level": "WARN",
@@ -129,6 +129,12 @@
       "where": "G4.NBT.3 Standard pre 5",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G4_Divide_4digit_by_1digit as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.3 Standard pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Divide_with_remainders as the lesson has it"
      },
      {
       "level": "WARN",
@@ -159,6 +165,12 @@
       "where": "G4.NBT.3 Standard post 5",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G4_Divide_4digit_by_1digit as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.3 Standard post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Divide_with_remainders as the lesson has it"
      },
      {
       "level": "WARN",
@@ -194,6 +206,7 @@
        "points": 1,
        "read_aloud": "Say: \"Multiply. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-pre-1.png",
        "source_lesson": {
         "id": "G4_Multiply_up_to_4digit_by_1digit",
         "title": "Multiply up to a 4-digit number by a 1-digit number",
@@ -226,6 +239,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 26 × 31. Complete the area model.\" Point to the picture. Read the answer line: \"Total: blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-pre-2.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit_area_model",
         "title": "Multiply a 2-digit number by a 2-digit number (area model)",
@@ -254,6 +268,7 @@
        "points": 1,
        "read_aloud": "Say: \"Work out 23 × 14. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-pre-3.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit",
         "title": "Multiply a 2-digit number by a 2-digit number",
@@ -282,6 +297,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 552 ÷ 6. Write the digit in the hundreds place.\" Point to the picture. Read the answer line: \"In the hundreds place I write blank 552 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-pre-4.png",
        "source_lesson": {
         "id": "G4_Short_division",
         "title": "Short division",
@@ -310,6 +326,7 @@
        "points": 1,
        "read_aloud": "Say: \"Work out 6,115 ÷ 5. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-pre-5.png",
        "source_lesson": {
         "id": "G4_Divide_4digit_by_1digit",
         "title": "Divide a 4-digit number by a 1-digit number",
@@ -327,32 +344,28 @@
        "ccss": [
         "4.NBT.B.6"
        ],
-       "prompt": "Sam divides a number by 6. Sam gets a remainder of 8. Can Sam be right? Explain.",
+       "prompt": "Work out 8,407 ÷ 4. Use short division.",
        "kind": "text",
        "choices": [],
-       "answer": "No",
-       "answer_full": "No. 8 has another group of 6 in it. The remainder must be less than 6 (5 at most).",
+       "answer": "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3",
+       "answer_full": "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3. 8,407 ÷ 4 = 2,101 r 3",
        "accept": [
-        "No",
-        "no"
+        "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Sam divides a number by 6. Sam gets a remainder of 8. Can Sam be right? Explain.\" Do not read out numbers that are only in the picture.",
-       "picture": false,
+       "read_aloud": "Say: \"Work out 8,407 ÷ 4. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-pre-6.png",
        "source_lesson": {
         "id": "G4_Divide_with_remainders",
         "title": "Divide with remainders",
         "url": "/lessons/g4-divide-with-remainders/",
         "week": "W07",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "Exit ticket 1",
+        "helper": "B"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "8": "6",
-        "9": "8",
-        "7": "5"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_NBT_3-standard-pre-7",
@@ -371,6 +384,7 @@
        "points": 1,
        "read_aloud": "Say: \"Work out 396 ÷ 6. Split 6 into 2 × 3: divide by 2, then by 3.\" Point to the picture. Read the answer line: \"396 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-pre-7.png",
        "source_lesson": {
         "id": "G4_Efficient_division",
         "title": "Efficient division",
@@ -400,6 +414,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 21 × 99. Use 21 × 100 first.\" Point to the picture. Read the answer line: \"21 × 100 = blank blank − 21 = blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-pre-8.png",
        "source_lesson": {
         "id": "G4_Solve_problems_with_multiplication",
         "title": "Solve problems with multiplication",
@@ -442,6 +457,7 @@
        "points": 1,
        "read_aloud": "Say: \"Multiply. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-post-1.png",
        "source_lesson": {
         "id": "G4_Multiply_up_to_4digit_by_1digit",
         "title": "Multiply up to a 4-digit number by a 1-digit number",
@@ -474,6 +490,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 21 × 12. Complete the area model.\" Point to the picture. Read the answer line: \"Total: blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-post-2.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit_area_model",
         "title": "Multiply a 2-digit number by a 2-digit number (area model)",
@@ -502,6 +519,7 @@
        "points": 1,
        "read_aloud": "Say: \"Use the area model: 31 × 12.\" Point to the picture. Read the answer line: \"31 × 12 = blank + blank + blank + blank = blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-post-3.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit",
         "title": "Multiply a 2-digit number by a 2-digit number",
@@ -530,6 +548,7 @@
        "points": 1,
        "read_aloud": "Say: \"78 ÷ 3. Use the counters to help.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-post-4.png",
        "source_lesson": {
         "id": "G4_Short_division",
         "title": "Short division",
@@ -558,6 +577,7 @@
        "points": 1,
        "read_aloud": "Say: \"Work out 9,306 ÷ 3. What goes in the tens place?\" Point to the picture. Read the answer line: \"In the tens place I write blank 9,306 ÷ 3 = blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-post-5.png",
        "source_lesson": {
         "id": "G4_Divide_4digit_by_1digit",
         "title": "Divide a 4-digit number by a 1-digit number",
@@ -575,32 +595,28 @@
        "ccss": [
         "4.NBT.B.6"
        ],
-       "prompt": "Sam divides a number by 6. Sam gets a remainder of 7. Can Sam be right? Explain.",
+       "prompt": "Ring groups of 4. Then complete.",
        "kind": "text",
        "choices": [],
-       "answer": "No",
-       "answer_full": "No. 7 has another group of 6 in it. The remainder must be less than 6 (5 at most).",
+       "answer": "27 ÷ 4 = 6 r 3",
+       "answer_full": "27 ÷ 4 = 6 r 3",
        "accept": [
-        "No",
-        "no"
+        "27 ÷ 4 = 6 r 3"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Sam divides a number by 6. Sam gets a remainder of 7. Can Sam be right? Explain.\" Do not read out numbers that are only in the picture.",
-       "picture": false,
+       "read_aloud": "Say: \"Ring groups of 4. Then complete.\" Point to the picture. Read the answer line: \"27 ÷ 4 = blank r blank\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-post-6.png",
        "source_lesson": {
         "id": "G4_Divide_with_remainders",
         "title": "Divide with remainders",
         "url": "/lessons/g4-divide-with-remainders/",
         "week": "W07",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "dotset"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "8": "6",
-        "9": "7",
-        "7": "5"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_NBT_3-standard-post-7",
@@ -619,6 +635,7 @@
        "points": 1,
        "read_aloud": "Say: \"24 ÷ 6. Split the array in half, then into 3 rows.\" Point to the picture. Read the answer line: \"24 ÷ 2 = blank blank ÷ 3 = blank 24 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-post-7.png",
        "source_lesson": {
         "id": "G4_Efficient_division",
         "title": "Efficient division",
@@ -648,6 +665,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 11 × 99. Use 11 × 100 first.\" Point to the picture. Read the answer line: \"11 × 100 = blank blank − 11 = blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-post-8.png",
        "source_lesson": {
         "id": "G4_Solve_problems_with_multiplication",
         "title": "Solve problems with multiplication",
@@ -729,7 +747,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 10,
     "findings": [
      {
       "level": "WARN",
@@ -757,6 +775,12 @@
      },
      {
       "level": "WARN",
+      "where": "G4.NBT.3 Priority pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Divide_with_remainders as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G4.NBT.3 Priority post 2",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G4_Multiply_2digit_by_2digit_area_model as the lesson has it"
@@ -778,6 +802,12 @@
       "where": "G4.NBT.3 Priority post 5",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G4_Divide_4digit_by_1digit as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.3 Priority post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Divide_with_remainders as the lesson has it"
      }
     ]
    },
@@ -807,6 +837,7 @@
        "points": 1,
        "read_aloud": "Say: \"Multiply. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-pre-1.png",
        "source_lesson": {
         "id": "G4_Multiply_up_to_4digit_by_1digit",
         "title": "Multiply up to a 4-digit number by a 1-digit number",
@@ -839,6 +870,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 26 × 31. Complete the area model.\" Point to the picture. Read the answer line: \"Total: blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-pre-2.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit_area_model",
         "title": "Multiply a 2-digit number by a 2-digit number (area model)",
@@ -867,6 +899,7 @@
        "points": 1,
        "read_aloud": "Say: \"Work out 23 × 14. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-pre-3.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit",
         "title": "Multiply a 2-digit number by a 2-digit number",
@@ -895,6 +928,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 552 ÷ 6. Write the digit in the hundreds place.\" Point to the picture. Read the answer line: \"In the hundreds place I write blank 552 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-pre-4.png",
        "source_lesson": {
         "id": "G4_Short_division",
         "title": "Short division",
@@ -923,6 +957,7 @@
        "points": 1,
        "read_aloud": "Say: \"Work out 6,115 ÷ 5. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-pre-5.png",
        "source_lesson": {
         "id": "G4_Divide_4digit_by_1digit",
         "title": "Divide a 4-digit number by a 1-digit number",
@@ -940,32 +975,28 @@
        "ccss": [
         "4.NBT.B.6"
        ],
-       "prompt": "Sam divides a number by 6. Sam gets a remainder of 8. Can Sam be right? Explain.",
+       "prompt": "Work out 8,407 ÷ 4. Use short division.",
        "kind": "text",
        "choices": [],
-       "answer": "No",
-       "answer_full": "No. 8 has another group of 6 in it. The remainder must be less than 6 (5 at most).",
+       "answer": "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3",
+       "answer_full": "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3. 8,407 ÷ 4 = 2,101 r 3",
        "accept": [
-        "No",
-        "no"
+        "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Sam divides a number by 6. Sam gets a remainder of 8. Can Sam be right? Explain.\" Do not read out numbers that are only in the picture.",
-       "picture": false,
+       "read_aloud": "Say: \"Work out 8,407 ÷ 4. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-pre-6.png",
        "source_lesson": {
         "id": "G4_Divide_with_remainders",
         "title": "Divide with remainders",
         "url": "/lessons/g4-divide-with-remainders/",
         "week": "W08",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "Exit ticket 1",
+        "helper": "B"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "8": "6",
-        "9": "8",
-        "7": "5"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     },
@@ -994,6 +1025,7 @@
        "points": 1,
        "read_aloud": "Say: \"Multiply. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-post-1.png",
        "source_lesson": {
         "id": "G4_Multiply_up_to_4digit_by_1digit",
         "title": "Multiply up to a 4-digit number by a 1-digit number",
@@ -1026,6 +1058,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 21 × 12. Complete the area model.\" Point to the picture. Read the answer line: \"Total: blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-post-2.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit_area_model",
         "title": "Multiply a 2-digit number by a 2-digit number (area model)",
@@ -1054,6 +1087,7 @@
        "points": 1,
        "read_aloud": "Say: \"Use the area model: 31 × 12.\" Point to the picture. Read the answer line: \"31 × 12 = blank + blank + blank + blank = blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-post-3.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit",
         "title": "Multiply a 2-digit number by a 2-digit number",
@@ -1082,6 +1116,7 @@
        "points": 1,
        "read_aloud": "Say: \"78 ÷ 3. Use the counters to help.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-post-4.png",
        "source_lesson": {
         "id": "G4_Short_division",
         "title": "Short division",
@@ -1110,6 +1145,7 @@
        "points": 1,
        "read_aloud": "Say: \"Work out 9,306 ÷ 3. What goes in the tens place?\" Point to the picture. Read the answer line: \"In the tens place I write blank 9,306 ÷ 3 = blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-post-5.png",
        "source_lesson": {
         "id": "G4_Divide_4digit_by_1digit",
         "title": "Divide a 4-digit number by a 1-digit number",
@@ -1127,32 +1163,28 @@
        "ccss": [
         "4.NBT.B.6"
        ],
-       "prompt": "Sam divides a number by 6. Sam gets a remainder of 7. Can Sam be right? Explain.",
+       "prompt": "Ring groups of 4. Then complete.",
        "kind": "text",
        "choices": [],
-       "answer": "No",
-       "answer_full": "No. 7 has another group of 6 in it. The remainder must be less than 6 (5 at most).",
+       "answer": "27 ÷ 4 = 6 r 3",
+       "answer_full": "27 ÷ 4 = 6 r 3",
        "accept": [
-        "No",
-        "no"
+        "27 ÷ 4 = 6 r 3"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Sam divides a number by 6. Sam gets a remainder of 7. Can Sam be right? Explain.\" Do not read out numbers that are only in the picture.",
-       "picture": false,
+       "read_aloud": "Say: \"Ring groups of 4. Then complete.\" Point to the picture. Read the answer line: \"27 ÷ 4 = blank r blank\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-post-6.png",
        "source_lesson": {
         "id": "G4_Divide_with_remainders",
         "title": "Divide with remainders",
         "url": "/lessons/g4-divide-with-remainders/",
         "week": "W08",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "dotset"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "8": "6",
-        "9": "7",
-        "7": "5"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     }
@@ -1220,7 +1252,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 10,
     "findings": [
      {
       "level": "WARN",
@@ -1248,6 +1280,12 @@
      },
      {
       "level": "WARN",
+      "where": "G4.NBT.3 Essential pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Divide_with_remainders as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G4.NBT.3 Essential post 2",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G4_Multiply_2digit_by_2digit_area_model as the lesson has it"
@@ -1269,6 +1307,12 @@
       "where": "G4.NBT.3 Essential post 5",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G4_Divide_4digit_by_1digit as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.3 Essential post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Divide_with_remainders as the lesson has it"
      }
     ]
    },
@@ -1298,6 +1342,7 @@
        "points": 1,
        "read_aloud": "Say: \"Multiply. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-pre-1.png",
        "source_lesson": {
         "id": "G4_Multiply_up_to_4digit_by_1digit",
         "title": "Multiply up to a 4-digit number by a 1-digit number",
@@ -1330,6 +1375,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 26 × 31. Complete the area model.\" Point to the picture. Read the answer line: \"Total: blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-pre-2.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit_area_model",
         "title": "Multiply a 2-digit number by a 2-digit number (area model)",
@@ -1358,6 +1404,7 @@
        "points": 1,
        "read_aloud": "Say: \"Work out 23 × 14. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-pre-3.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit",
         "title": "Multiply a 2-digit number by a 2-digit number",
@@ -1386,6 +1433,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 552 ÷ 6. Write the digit in the hundreds place.\" Point to the picture. Read the answer line: \"In the hundreds place I write blank 552 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-pre-4.png",
        "source_lesson": {
         "id": "G4_Short_division",
         "title": "Short division",
@@ -1414,6 +1462,7 @@
        "points": 1,
        "read_aloud": "Say: \"Work out 6,115 ÷ 5. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-pre-5.png",
        "source_lesson": {
         "id": "G4_Divide_4digit_by_1digit",
         "title": "Divide a 4-digit number by a 1-digit number",
@@ -1431,32 +1480,28 @@
        "ccss": [
         "4.NBT.B.6"
        ],
-       "prompt": "Sam divides a number by 6. Sam gets a remainder of 8. Can Sam be right? Explain.",
+       "prompt": "Work out 8,407 ÷ 4. Use short division.",
        "kind": "text",
        "choices": [],
-       "answer": "No",
-       "answer_full": "No. 8 has another group of 6 in it. The remainder must be less than 6 (5 at most).",
+       "answer": "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3",
+       "answer_full": "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3. 8,407 ÷ 4 = 2,101 r 3",
        "accept": [
-        "No",
-        "no"
+        "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Sam divides a number by 6. Sam gets a remainder of 8. Can Sam be right? Explain.\" Do not read out numbers that are only in the picture.",
-       "picture": false,
+       "read_aloud": "Say: \"Work out 8,407 ÷ 4. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-pre-6.png",
        "source_lesson": {
         "id": "G4_Divide_with_remainders",
         "title": "Divide with remainders",
         "url": "/lessons/g4-divide-with-remainders/",
         "week": "W08",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "Exit ticket 1",
+        "helper": "B"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "8": "6",
-        "9": "8",
-        "7": "5"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     },
@@ -1485,6 +1530,7 @@
        "points": 1,
        "read_aloud": "Say: \"Multiply. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-post-1.png",
        "source_lesson": {
         "id": "G4_Multiply_up_to_4digit_by_1digit",
         "title": "Multiply up to a 4-digit number by a 1-digit number",
@@ -1517,6 +1563,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 21 × 12. Complete the area model.\" Point to the picture. Read the answer line: \"Total: blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-post-2.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit_area_model",
         "title": "Multiply a 2-digit number by a 2-digit number (area model)",
@@ -1545,6 +1592,7 @@
        "points": 1,
        "read_aloud": "Say: \"Use the area model: 31 × 12.\" Point to the picture. Read the answer line: \"31 × 12 = blank + blank + blank + blank = blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-post-3.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit",
         "title": "Multiply a 2-digit number by a 2-digit number",
@@ -1573,6 +1621,7 @@
        "points": 1,
        "read_aloud": "Say: \"78 ÷ 3. Use the counters to help.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-post-4.png",
        "source_lesson": {
         "id": "G4_Short_division",
         "title": "Short division",
@@ -1601,6 +1650,7 @@
        "points": 1,
        "read_aloud": "Say: \"Work out 9,306 ÷ 3. What goes in the tens place?\" Point to the picture. Read the answer line: \"In the tens place I write blank 9,306 ÷ 3 = blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-post-5.png",
        "source_lesson": {
         "id": "G4_Divide_4digit_by_1digit",
         "title": "Divide a 4-digit number by a 1-digit number",
@@ -1618,32 +1668,28 @@
        "ccss": [
         "4.NBT.B.6"
        ],
-       "prompt": "Sam divides a number by 6. Sam gets a remainder of 7. Can Sam be right? Explain.",
+       "prompt": "Ring groups of 4. Then complete.",
        "kind": "text",
        "choices": [],
-       "answer": "No",
-       "answer_full": "No. 7 has another group of 6 in it. The remainder must be less than 6 (5 at most).",
+       "answer": "27 ÷ 4 = 6 r 3",
+       "answer_full": "27 ÷ 4 = 6 r 3",
        "accept": [
-        "No",
-        "no"
+        "27 ÷ 4 = 6 r 3"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Sam divides a number by 6. Sam gets a remainder of 7. Can Sam be right? Explain.\" Do not read out numbers that are only in the picture.",
-       "picture": false,
+       "read_aloud": "Say: \"Ring groups of 4. Then complete.\" Point to the picture. Read the answer line: \"27 ÷ 4 = blank r blank\". Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-post-6.png",
        "source_lesson": {
         "id": "G4_Divide_with_remainders",
         "title": "Divide with remainders",
         "url": "/lessons/g4-divide-with-remainders/",
         "week": "W08",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "dotset"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "8": "6",
-        "9": "7",
-        "7": "5"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     }

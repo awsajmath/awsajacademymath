@@ -119,6 +119,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle True or False. A month is always 3 weeks.\" Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
@@ -149,6 +150,7 @@
        "points": 1,
        "read_aloud": "Say: \"Convert 4 minutes to seconds.\" Read the answer line: \"4 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
@@ -177,6 +179,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the digital time.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-standard-pre-3.png",
        "source_lesson": {
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
@@ -208,6 +211,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write 8:10 a.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Convert_to_the_24_hour_clock",
         "title": "Convert to the 24 hour clock",
@@ -243,6 +247,7 @@
        "points": 1,
        "read_aloud": "Say: \"Which is the same as 40:50? Circle one.\" Read the choices: \"a) 4:50 p.m.\", \"b) 8:50 a.m.\", \"c) 8:50 p.m.\", \"d) 10:50 p.m.\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Convert_from_the_24_hour_clock",
         "title": "Convert from the 24 hour clock",
@@ -285,6 +290,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle True or False. A month is always 2 weeks.\" Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
@@ -318,6 +324,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle the longer time.\" Read the choices: \"360 seconds\", \"5 minutes\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
@@ -346,6 +353,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the digital time.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-standard-post-3.png",
        "source_lesson": {
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
@@ -377,6 +385,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write 7:10 a.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Convert_to_the_24_hour_clock",
         "title": "Convert to the 24 hour clock",
@@ -412,6 +421,7 @@
        "points": 1,
        "read_aloud": "Say: \"Which is the same as 30:50? Circle one.\" Read the choices: \"a) 3:50 p.m.\", \"b) 8:50 a.m.\", \"c) 8:50 p.m.\", \"d) 10:50 p.m.\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Convert_from_the_24_hour_clock",
         "title": "Convert from the 24 hour clock",
@@ -541,6 +551,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle True or False. A month is always 3 weeks.\" Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
@@ -571,6 +582,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"5 weeks = blank days\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-pre-2.png",
        "source_lesson": {
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
@@ -599,6 +611,7 @@
        "points": 1,
        "read_aloud": "Say: \"Convert 4 minutes to seconds.\" Read the answer line: \"4 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
@@ -630,6 +643,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle the longer time.\" Read the choices: \"360 seconds\", \"5 minutes\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
@@ -658,6 +672,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the digital time.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-pre-5.png",
        "source_lesson": {
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
@@ -689,6 +704,7 @@
        "points": 1,
        "read_aloud": "Say: \"It is morning. Write the digital time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-pre-6.png",
        "source_lesson": {
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
@@ -719,6 +735,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write 8:10 a.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Convert_to_the_24_hour_clock",
         "title": "Convert to the 24 hour clock",
@@ -749,6 +766,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write 7:30 a.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Convert_to_the_24_hour_clock",
         "title": "Convert to the 24 hour clock",
@@ -789,6 +807,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle True or False. A month is always 2 weeks.\" Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
@@ -820,6 +839,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the days.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-post-2.png",
        "source_lesson": {
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
@@ -851,6 +871,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle the longer time.\" Read the choices: \"360 seconds\", \"5 minutes\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
@@ -879,6 +900,7 @@
        "points": 1,
        "read_aloud": "Say: \"Convert 4 minutes to seconds.\" Read the answer line: \"4 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
@@ -907,6 +929,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the digital time.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-post-5.png",
        "source_lesson": {
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
@@ -938,6 +961,7 @@
        "points": 1,
        "read_aloud": "Say: \"It is morning. Write the digital time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-post-6.png",
        "source_lesson": {
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
@@ -968,6 +992,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write 7:10 a.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Convert_to_the_24_hour_clock",
         "title": "Convert to the 24 hour clock",
@@ -998,6 +1023,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write 8:30 a.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Convert_to_the_24_hour_clock",
         "title": "Convert to the 24 hour clock",
@@ -1116,6 +1142,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle True or False. A month is always 3 weeks.\" Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
@@ -1146,6 +1173,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"5 weeks = blank days\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-pre-2.png",
        "source_lesson": {
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
@@ -1174,6 +1202,7 @@
        "points": 1,
        "read_aloud": "Say: \"Convert 4 minutes to seconds.\" Read the answer line: \"4 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
@@ -1205,6 +1234,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle the longer time.\" Read the choices: \"360 seconds\", \"5 minutes\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
@@ -1233,6 +1263,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the digital time.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-pre-5.png",
        "source_lesson": {
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
@@ -1264,6 +1295,7 @@
        "points": 1,
        "read_aloud": "Say: \"It is morning. Write the digital time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-pre-6.png",
        "source_lesson": {
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
@@ -1304,6 +1336,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle True or False. A month is always 2 weeks.\" Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
@@ -1335,6 +1368,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the days.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-post-2.png",
        "source_lesson": {
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
@@ -1366,6 +1400,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle the longer time.\" Read the choices: \"360 seconds\", \"5 minutes\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
@@ -1394,6 +1429,7 @@
        "points": 1,
        "read_aloud": "Say: \"Convert 4 minutes to seconds.\" Read the answer line: \"4 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
@@ -1422,6 +1458,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the digital time.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-post-5.png",
        "source_lesson": {
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
@@ -1453,6 +1490,7 @@
        "points": 1,
        "read_aloud": "Say: \"It is morning. Write the digital time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-post-6.png",
        "source_lesson": {
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",

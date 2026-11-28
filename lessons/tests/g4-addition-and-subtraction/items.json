@@ -136,6 +136,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 3,395 + 2,516. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-1.png",
        "source_lesson": {
         "id": "G4_Mental_strategies",
         "title": "Mental strategies",
@@ -169,6 +170,7 @@
        "points": 1,
        "read_aloud": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-2.png",
        "source_lesson": {
         "id": "G4_Add_whole_numbers_more_than_four_digits",
         "title": "Add whole numbers with more than four digits",
@@ -202,6 +204,7 @@
        "points": 1,
        "read_aloud": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-3.png",
        "source_lesson": {
         "id": "G4_Subtract_whole_numbers_more_than_four_digits",
         "title": "Subtract whole numbers with more than four digits",
@@ -236,6 +239,7 @@
        "points": 1,
        "read_aloud": "Say: \"Estimate 6,889 + 2,970. Round to the nearest 1,000. The actual answer is 9,669. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Round_to_check_answers",
         "title": "Round to check answers",
@@ -269,6 +273,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the missing part.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-5.png",
        "source_lesson": {
         "id": "G4_Inverse_operations_add_sub",
         "title": "Inverse operations (addition and subtraction)",
@@ -303,6 +308,7 @@
        "points": 1,
        "read_aloud": "Say: \"Ali has 270 stickers. Ben has 95 more stickers than Ali. Find the stickers altogether.\" Point to the picture. Read the answer line: \"Ben = blank Altogether = blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-6.png",
        "source_lesson": {
         "id": "G4_Multi_step_addition_and_subtraction_problems",
         "title": "Multi-step addition and subtraction problems",
@@ -336,6 +342,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write or =.\" Read the answer line: \"2,560 − 907 blank 2,560 − 1,410\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Compare_calculations",
         "title": "Compare calculations",
@@ -368,6 +375,7 @@
        "points": 1,
        "read_aloud": "Say: \"56 + 65 = 55 + □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-8.png",
        "source_lesson": {
         "id": "G4_Find_missing_numbers",
         "title": "Find missing numbers",
@@ -411,6 +419,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 6,425 + 2,336. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-1.png",
        "source_lesson": {
         "id": "G4_Mental_strategies",
         "title": "Mental strategies",
@@ -444,6 +453,7 @@
        "points": 1,
        "read_aloud": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-2.png",
        "source_lesson": {
         "id": "G4_Add_whole_numbers_more_than_four_digits",
         "title": "Add whole numbers with more than four digits",
@@ -477,6 +487,7 @@
        "points": 1,
        "read_aloud": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-3.png",
        "source_lesson": {
         "id": "G4_Subtract_whole_numbers_more_than_four_digits",
         "title": "Subtract whole numbers with more than four digits",
@@ -511,6 +522,7 @@
        "points": 1,
        "read_aloud": "Say: \"Estimate 6,769 + 2,890. Round to the nearest 1,000. The actual answer is 9,649. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Round_to_check_answers",
         "title": "Round to check answers",
@@ -544,6 +556,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the missing part.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-5.png",
        "source_lesson": {
         "id": "G4_Inverse_operations_add_sub",
         "title": "Inverse operations (addition and subtraction)",
@@ -578,6 +591,7 @@
        "points": 1,
        "read_aloud": "Say: \"Ali has 150 stickers. Ben has 45 more stickers than Ali. Find the stickers altogether.\" Point to the picture. Read the answer line: \"Ben = blank Altogether = blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-6.png",
        "source_lesson": {
         "id": "G4_Multi_step_addition_and_subtraction_problems",
         "title": "Multi-step addition and subtraction problems",
@@ -611,6 +625,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write or =.\" Read the answer line: \"5,560 − 717 blank 5,560 − 2,380\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Compare_calculations",
         "title": "Compare calculations",
@@ -643,6 +658,7 @@
        "points": 1,
        "read_aloud": "Say: \"56 + 75 = 45 + □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-8.png",
        "source_lesson": {
         "id": "G4_Find_missing_numbers",
         "title": "Find missing numbers",
@@ -766,6 +782,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 3,395 + 2,516. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-pre-1.png",
        "source_lesson": {
         "id": "G4_Mental_strategies",
         "title": "Mental strategies",
@@ -799,6 +816,7 @@
        "points": 1,
        "read_aloud": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-pre-2.png",
        "source_lesson": {
         "id": "G4_Add_whole_numbers_more_than_four_digits",
         "title": "Add whole numbers with more than four digits",
@@ -832,6 +850,7 @@
        "points": 1,
        "read_aloud": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-pre-3.png",
        "source_lesson": {
         "id": "G4_Subtract_whole_numbers_more_than_four_digits",
         "title": "Subtract whole numbers with more than four digits",
@@ -866,6 +885,7 @@
        "points": 1,
        "read_aloud": "Say: \"Estimate 6,889 + 2,970. Round to the nearest 1,000. The actual answer is 9,669. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Round_to_check_answers",
         "title": "Round to check answers",
@@ -899,6 +919,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the missing part.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-pre-5.png",
        "source_lesson": {
         "id": "G4_Inverse_operations_add_sub",
         "title": "Inverse operations (addition and subtraction)",
@@ -933,6 +954,7 @@
        "points": 1,
        "read_aloud": "Say: \"Ali has 270 stickers. Ben has 95 more stickers than Ali. Find the stickers altogether.\" Point to the picture. Read the answer line: \"Ben = blank Altogether = blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-pre-6.png",
        "source_lesson": {
         "id": "G4_Multi_step_addition_and_subtraction_problems",
         "title": "Multi-step addition and subtraction problems",
@@ -966,6 +988,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write or =.\" Read the answer line: \"2,560 − 907 blank 2,560 − 1,410\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Compare_calculations",
         "title": "Compare calculations",
@@ -1008,6 +1031,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 6,425 + 2,336. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-post-1.png",
        "source_lesson": {
         "id": "G4_Mental_strategies",
         "title": "Mental strategies",
@@ -1041,6 +1065,7 @@
        "points": 1,
        "read_aloud": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-post-2.png",
        "source_lesson": {
         "id": "G4_Add_whole_numbers_more_than_four_digits",
         "title": "Add whole numbers with more than four digits",
@@ -1074,6 +1099,7 @@
        "points": 1,
        "read_aloud": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-post-3.png",
        "source_lesson": {
         "id": "G4_Subtract_whole_numbers_more_than_four_digits",
         "title": "Subtract whole numbers with more than four digits",
@@ -1108,6 +1134,7 @@
        "points": 1,
        "read_aloud": "Say: \"Estimate 6,769 + 2,890. Round to the nearest 1,000. The actual answer is 9,649. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Round_to_check_answers",
         "title": "Round to check answers",
@@ -1141,6 +1168,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the missing part.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-post-5.png",
        "source_lesson": {
         "id": "G4_Inverse_operations_add_sub",
         "title": "Inverse operations (addition and subtraction)",
@@ -1175,6 +1203,7 @@
        "points": 1,
        "read_aloud": "Say: \"Ali has 150 stickers. Ben has 45 more stickers than Ali. Find the stickers altogether.\" Point to the picture. Read the answer line: \"Ben = blank Altogether = blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-post-6.png",
        "source_lesson": {
         "id": "G4_Multi_step_addition_and_subtraction_problems",
         "title": "Multi-step addition and subtraction problems",
@@ -1208,6 +1237,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write or =.\" Read the answer line: \"5,560 − 717 blank 5,560 − 2,380\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Compare_calculations",
         "title": "Compare calculations",
@@ -1312,6 +1342,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 3,395 + 2,516. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-pre-1.png",
        "source_lesson": {
         "id": "G4_Mental_strategies",
         "title": "Mental strategies",
@@ -1345,6 +1376,7 @@
        "points": 1,
        "read_aloud": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-pre-2.png",
        "source_lesson": {
         "id": "G4_Add_whole_numbers_more_than_four_digits",
         "title": "Add whole numbers with more than four digits",
@@ -1378,6 +1410,7 @@
        "points": 1,
        "read_aloud": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-pre-3.png",
        "source_lesson": {
         "id": "G4_Subtract_whole_numbers_more_than_four_digits",
         "title": "Subtract whole numbers with more than four digits",
@@ -1412,6 +1445,7 @@
        "points": 1,
        "read_aloud": "Say: \"Estimate 6,889 + 2,970. Round to the nearest 1,000. The actual answer is 9,669. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Round_to_check_answers",
         "title": "Round to check answers",
@@ -1446,6 +1480,7 @@
        "points": 1,
        "read_aloud": "Say: \"Ali has 270 stickers. Ben has 95 more stickers than Ali. Find the stickers altogether.\" Point to the picture. Read the answer line: \"Ben = blank Altogether = blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-pre-5.png",
        "source_lesson": {
         "id": "G4_Multi_step_addition_and_subtraction_problems",
         "title": "Multi-step addition and subtraction problems",
@@ -1489,6 +1524,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 6,425 + 2,336. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-post-1.png",
        "source_lesson": {
         "id": "G4_Mental_strategies",
         "title": "Mental strategies",
@@ -1522,6 +1558,7 @@
        "points": 1,
        "read_aloud": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-post-2.png",
        "source_lesson": {
         "id": "G4_Add_whole_numbers_more_than_four_digits",
         "title": "Add whole numbers with more than four digits",
@@ -1555,6 +1592,7 @@
        "points": 1,
        "read_aloud": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-post-3.png",
        "source_lesson": {
         "id": "G4_Subtract_whole_numbers_more_than_four_digits",
         "title": "Subtract whole numbers with more than four digits",
@@ -1589,6 +1627,7 @@
        "points": 1,
        "read_aloud": "Say: \"Estimate 6,769 + 2,890. Round to the nearest 1,000. The actual answer is 9,649. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Round_to_check_answers",
         "title": "Round to check answers",
@@ -1623,6 +1662,7 @@
        "points": 1,
        "read_aloud": "Say: \"Ali has 150 stickers. Ben has 45 more stickers than Ali. Find the stickers altogether.\" Point to the picture. Read the answer line: \"Ben = blank Altogether = blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-post-5.png",
        "source_lesson": {
         "id": "G4_Multi_step_addition_and_subtraction_problems",
         "title": "Multi-step addition and subtraction problems",

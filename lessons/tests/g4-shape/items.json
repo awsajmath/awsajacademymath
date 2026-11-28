@@ -192,6 +192,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle the ray.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-pre-1.png",
        "source_lesson": {
         "id": "G4_Points_lines_line_segments_and_rays",
         "title": "Points, lines, line segments and rays",
@@ -221,6 +222,7 @@
        "points": 1,
        "read_aloud": "Say: \"The minute hand turns from 12 to 9. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G4_Understand_and_use_degrees",
         "title": "Understand and use degrees",
@@ -249,6 +251,7 @@
        "points": 1,
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-pre-3.png",
        "source_lesson": {
         "id": "G4_Measure_angles_up_to_180",
         "title": "Measure angles up to 180°",
@@ -279,6 +282,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle the name of each angle.\" Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Classify_angles",
         "title": "Classify angles",
@@ -312,6 +316,7 @@
        "points": 1,
        "read_aloud": "Say: \"Draw a 30° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-pre-5.png",
        "source_lesson": {
         "id": "G4_Draw_lines_and_angles_accurately",
         "title": "Draw lines and angles accurately",
@@ -342,6 +347,7 @@
        "points": 1,
        "read_aloud": "Say: \"Name the shape.\" Point to the picture. Read the answer line: \"It is a blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-pre-6.png",
        "source_lesson": {
         "id": "G4_3D_shapes",
         "title": "3D shapes",
@@ -370,6 +376,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle regular or irregular for this hexagon.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-pre-7.png",
        "source_lesson": {
         "id": "G4_Regular_and_irregular_polygons",
         "title": "Regular and irregular polygons",
@@ -408,6 +415,7 @@
        "points": 1,
        "read_aloud": "Say: \"Draw a line segment from R to S.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-post-1.png",
        "source_lesson": {
         "id": "G4_Points_lines_line_segments_and_rays",
         "title": "Points, lines, line segments and rays",
@@ -437,6 +445,7 @@
        "points": 1,
        "read_aloud": "Say: \"The minute hand turns from 12 to 6. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-post-2.png",
        "source_lesson": {
         "id": "G4_Understand_and_use_degrees",
         "title": "Understand and use degrees",
@@ -465,6 +474,7 @@
        "points": 1,
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-post-3.png",
        "source_lesson": {
         "id": "G4_Measure_angles_up_to_180",
         "title": "Measure angles up to 180°",
@@ -495,6 +505,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle the name of each angle.\" Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Classify_angles",
         "title": "Classify angles",
@@ -528,6 +539,7 @@
        "points": 1,
        "read_aloud": "Say: \"Draw a 40° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-post-5.png",
        "source_lesson": {
         "id": "G4_Draw_lines_and_angles_accurately",
         "title": "Draw lines and angles accurately",
@@ -558,6 +570,7 @@
        "points": 1,
        "read_aloud": "Say: \"Count the faces, edges and vertices of the triangular-based pyramid.\" Point to the picture. Read the answer line: \"faces blank edges blank vertices blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-post-6.png",
        "source_lesson": {
         "id": "G4_3D_shapes",
         "title": "3D shapes",
@@ -587,6 +600,7 @@
        "points": 1,
        "read_aloud": "Say: \"A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter.\" Point to the picture. Read the answer line: \"blank sides blank cm\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-post-7.png",
        "source_lesson": {
         "id": "G4_Regular_and_irregular_polygons",
         "title": "Regular and irregular polygons",
@@ -737,6 +751,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle the ray.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-pre-1.png",
        "source_lesson": {
         "id": "G4_Points_lines_line_segments_and_rays",
         "title": "Points, lines, line segments and rays",
@@ -766,6 +781,7 @@
        "points": 1,
        "read_aloud": "Say: \"The minute hand turns from 12 to 9. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-pre-2.png",
        "source_lesson": {
         "id": "G4_Understand_and_use_degrees",
         "title": "Understand and use degrees",
@@ -794,6 +810,7 @@
        "points": 1,
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-pre-3.png",
        "source_lesson": {
         "id": "G4_Measure_angles_up_to_180",
         "title": "Measure angles up to 180°",
@@ -824,6 +841,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle the name of each angle.\" Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Classify_angles",
         "title": "Classify angles",
@@ -857,6 +875,7 @@
        "points": 1,
        "read_aloud": "Say: \"Draw a 30° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-pre-5.png",
        "source_lesson": {
         "id": "G4_Draw_lines_and_angles_accurately",
         "title": "Draw lines and angles accurately",
@@ -887,6 +906,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle regular or irregular for this hexagon.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-pre-6.png",
        "source_lesson": {
         "id": "G4_Regular_and_irregular_polygons",
         "title": "Regular and irregular polygons",
@@ -925,6 +945,7 @@
        "points": 1,
        "read_aloud": "Say: \"Draw a line segment from R to S.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-post-1.png",
        "source_lesson": {
         "id": "G4_Points_lines_line_segments_and_rays",
         "title": "Points, lines, line segments and rays",
@@ -954,6 +975,7 @@
        "points": 1,
        "read_aloud": "Say: \"The minute hand turns from 12 to 6. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-post-2.png",
        "source_lesson": {
         "id": "G4_Understand_and_use_degrees",
         "title": "Understand and use degrees",
@@ -982,6 +1004,7 @@
        "points": 1,
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-post-3.png",
        "source_lesson": {
         "id": "G4_Measure_angles_up_to_180",
         "title": "Measure angles up to 180°",
@@ -1012,6 +1035,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle the name of each angle.\" Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Classify_angles",
         "title": "Classify angles",
@@ -1045,6 +1069,7 @@
        "points": 1,
        "read_aloud": "Say: \"Draw a 40° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-post-5.png",
        "source_lesson": {
         "id": "G4_Draw_lines_and_angles_accurately",
         "title": "Draw lines and angles accurately",
@@ -1076,6 +1101,7 @@
        "points": 1,
        "read_aloud": "Say: \"A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter.\" Point to the picture. Read the answer line: \"blank sides blank cm\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-post-6.png",
        "source_lesson": {
         "id": "G4_Regular_and_irregular_polygons",
         "title": "Regular and irregular polygons",
@@ -1226,6 +1252,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle the ray.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-pre-1.png",
        "source_lesson": {
         "id": "G4_Points_lines_line_segments_and_rays",
         "title": "Points, lines, line segments and rays",
@@ -1255,6 +1282,7 @@
        "points": 1,
        "read_aloud": "Say: \"The minute hand turns from 12 to 9. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-pre-2.png",
        "source_lesson": {
         "id": "G4_Understand_and_use_degrees",
         "title": "Understand and use degrees",
@@ -1283,6 +1311,7 @@
        "points": 1,
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-pre-3.png",
        "source_lesson": {
         "id": "G4_Measure_angles_up_to_180",
         "title": "Measure angles up to 180°",
@@ -1313,6 +1342,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle the name of each angle.\" Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Classify_angles",
         "title": "Classify angles",
@@ -1346,6 +1376,7 @@
        "points": 1,
        "read_aloud": "Say: \"Draw a 30° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-pre-5.png",
        "source_lesson": {
         "id": "G4_Draw_lines_and_angles_accurately",
         "title": "Draw lines and angles accurately",
@@ -1376,6 +1407,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle regular or irregular for this hexagon.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-pre-6.png",
        "source_lesson": {
         "id": "G4_Regular_and_irregular_polygons",
         "title": "Regular and irregular polygons",
@@ -1414,6 +1446,7 @@
        "points": 1,
        "read_aloud": "Say: \"Draw a line segment from R to S.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-post-1.png",
        "source_lesson": {
         "id": "G4_Points_lines_line_segments_and_rays",
         "title": "Points, lines, line segments and rays",
@@ -1443,6 +1476,7 @@
        "points": 1,
        "read_aloud": "Say: \"The minute hand turns from 12 to 6. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-post-2.png",
        "source_lesson": {
         "id": "G4_Understand_and_use_degrees",
         "title": "Understand and use degrees",
@@ -1471,6 +1505,7 @@
        "points": 1,
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-post-3.png",
        "source_lesson": {
         "id": "G4_Measure_angles_up_to_180",
         "title": "Measure angles up to 180°",
@@ -1501,6 +1536,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle the name of each angle.\" Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Classify_angles",
         "title": "Classify angles",
@@ -1534,6 +1570,7 @@
        "points": 1,
        "read_aloud": "Say: \"Draw a 40° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-post-5.png",
        "source_lesson": {
         "id": "G4_Draw_lines_and_angles_accurately",
         "title": "Draw lines and angles accurately",
@@ -1565,6 +1602,7 @@
        "points": 1,
        "read_aloud": "Say: \"A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter.\" Point to the picture. Read the answer line: \"blank sides blank cm\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-post-6.png",
        "source_lesson": {
         "id": "G4_Regular_and_irregular_polygons",
         "title": "Regular and irregular polygons",

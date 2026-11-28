@@ -199,6 +199,7 @@
        "points": 1,
        "read_aloud": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-1.png",
        "source_lesson": {
         "id": "G4_Line_plots_with_fractions",
         "title": "Line plots with fractions",
@@ -229,6 +230,7 @@
        "points": 1,
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
@@ -258,6 +260,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-3.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
@@ -289,6 +292,7 @@
        "points": 1,
        "read_aloud": "Say: \"Convert 5 hours to minutes.\" Read the answer line: \"5 hours = blank minutes\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
@@ -320,6 +324,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-5.png",
        "source_lesson": {
         "id": "G4_Customary_length_and_weight",
         "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
@@ -350,6 +355,7 @@
        "points": 1,
        "read_aloud": "Say: \"1 inch ≈ 3.5 cm. Convert.\" Read the answer line: \"6 inches is about blank cm\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Convert_between_metric_and_imperial_units",
         "title": "Convert between metric and imperial units",
@@ -383,6 +389,7 @@
        "points": 1,
        "read_aloud": "Say: \"1 apple has a mass of 150 g. Find the mass of 6 apples.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-7.png",
        "source_lesson": {
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
@@ -414,6 +421,7 @@
        "points": 1,
        "read_aloud": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.\" Point to the picture. Read the answer line: \"The journey is blank h blank min.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-8.png",
        "source_lesson": {
         "id": "G4_Calculate_with_timetables",
         "title": "Calculate with timetables",
@@ -451,6 +459,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the difference between the longest and the shortest.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-1.png",
        "source_lesson": {
         "id": "G4_Line_plots_with_fractions",
         "title": "Line plots with fractions",
@@ -480,6 +489,7 @@
        "points": 1,
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
@@ -509,6 +519,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-3.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
@@ -540,6 +551,7 @@
        "points": 1,
        "read_aloud": "Say: \"Convert 4 hours to minutes.\" Read the answer line: \"4 hours = blank minutes\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
@@ -571,6 +583,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-5.png",
        "source_lesson": {
         "id": "G4_Customary_length_and_weight",
         "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
@@ -601,6 +614,7 @@
        "points": 1,
        "read_aloud": "Say: \"1 inch ≈ 5.5 cm. Convert.\" Read the answer line: \"6 inches is about blank cm\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Convert_between_metric_and_imperial_units",
         "title": "Convert between metric and imperial units",
@@ -634,6 +648,7 @@
        "points": 1,
        "read_aloud": "Say: \"1 apple has a mass of 150 g. Find the mass of 2 apples.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-7.png",
        "source_lesson": {
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
@@ -665,6 +680,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the duration from 10:45 to 11:10.\" Point to the picture. Read the answer line: \"The duration is blank minutes.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-8.png",
        "source_lesson": {
         "id": "G4_Calculate_with_timetables",
         "title": "Calculate with timetables",
@@ -855,6 +871,7 @@
        "points": 1,
        "read_aloud": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-1.png",
        "source_lesson": {
         "id": "G4_Line_plots_with_fractions",
         "title": "Line plots with fractions",
@@ -885,6 +902,7 @@
        "points": 1,
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
@@ -914,6 +932,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-3.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
@@ -945,6 +964,7 @@
        "points": 1,
        "read_aloud": "Say: \"Convert 5 hours to minutes.\" Read the answer line: \"5 hours = blank minutes\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
@@ -976,6 +996,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-5.png",
        "source_lesson": {
         "id": "G4_Customary_length_and_weight",
         "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
@@ -1006,6 +1027,7 @@
        "points": 1,
        "read_aloud": "Say: \"1 inch ≈ 3.5 cm. Convert.\" Read the answer line: \"6 inches is about blank cm\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Convert_between_metric_and_imperial_units",
         "title": "Convert between metric and imperial units",
@@ -1039,6 +1061,7 @@
        "points": 1,
        "read_aloud": "Say: \"1 apple has a mass of 150 g. Find the mass of 6 apples.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-7.png",
        "source_lesson": {
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
@@ -1070,6 +1093,7 @@
        "points": 1,
        "read_aloud": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.\" Point to the picture. Read the answer line: \"The journey is blank h blank min.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-8.png",
        "source_lesson": {
         "id": "G4_Calculate_with_timetables",
         "title": "Calculate with timetables",
@@ -1107,6 +1131,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the difference between the longest and the shortest.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-1.png",
        "source_lesson": {
         "id": "G4_Line_plots_with_fractions",
         "title": "Line plots with fractions",
@@ -1136,6 +1161,7 @@
        "points": 1,
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
@@ -1165,6 +1191,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-3.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
@@ -1196,6 +1223,7 @@
        "points": 1,
        "read_aloud": "Say: \"Convert 4 hours to minutes.\" Read the answer line: \"4 hours = blank minutes\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
@@ -1227,6 +1255,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-5.png",
        "source_lesson": {
         "id": "G4_Customary_length_and_weight",
         "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
@@ -1257,6 +1286,7 @@
        "points": 1,
        "read_aloud": "Say: \"1 inch ≈ 5.5 cm. Convert.\" Read the answer line: \"6 inches is about blank cm\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Convert_between_metric_and_imperial_units",
         "title": "Convert between metric and imperial units",
@@ -1290,6 +1320,7 @@
        "points": 1,
        "read_aloud": "Say: \"1 apple has a mass of 150 g. Find the mass of 2 apples.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-7.png",
        "source_lesson": {
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
@@ -1321,6 +1352,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the duration from 10:45 to 11:10.\" Point to the picture. Read the answer line: \"The duration is blank minutes.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-8.png",
        "source_lesson": {
         "id": "G4_Calculate_with_timetables",
         "title": "Calculate with timetables",
@@ -1507,6 +1539,7 @@
        "points": 1,
        "read_aloud": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-1.png",
        "source_lesson": {
         "id": "G4_Line_plots_with_fractions",
         "title": "Line plots with fractions",
@@ -1537,6 +1570,7 @@
        "points": 1,
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
@@ -1566,6 +1600,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-3.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
@@ -1597,6 +1632,7 @@
        "points": 1,
        "read_aloud": "Say: \"Convert 5 hours to minutes.\" Read the answer line: \"5 hours = blank minutes\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
@@ -1628,6 +1664,7 @@
        "points": 1,
        "read_aloud": "Say: \"Convert 6 quarts to pints.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-5.png",
        "source_lesson": {
         "id": "G4_Customary_capacity",
         "title": "Customary capacity: cups, pints, quarts and gallons",
@@ -1656,6 +1693,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-6.png",
        "source_lesson": {
         "id": "G4_Customary_length_and_weight",
         "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
@@ -1685,6 +1723,7 @@
        "points": 1,
        "read_aloud": "Say: \"1 apple has a mass of 150 g. Find the mass of 6 apples.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-7.png",
        "source_lesson": {
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
@@ -1716,6 +1755,7 @@
        "points": 1,
        "read_aloud": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.\" Point to the picture. Read the answer line: \"The journey is blank h blank min.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-8.png",
        "source_lesson": {
         "id": "G4_Calculate_with_timetables",
         "title": "Calculate with timetables",
@@ -1753,6 +1793,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the difference between the longest and the shortest.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-1.png",
        "source_lesson": {
         "id": "G4_Line_plots_with_fractions",
         "title": "Line plots with fractions",
@@ -1782,6 +1823,7 @@
        "points": 1,
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
@@ -1811,6 +1853,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-3.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
@@ -1842,6 +1885,7 @@
        "points": 1,
        "read_aloud": "Say: \"Convert 4 hours to minutes.\" Read the answer line: \"4 hours = blank minutes\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
@@ -1874,6 +1918,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-5.png",
        "source_lesson": {
         "id": "G4_Customary_capacity",
         "title": "Customary capacity: cups, pints, quarts and gallons",
@@ -1902,6 +1947,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-6.png",
        "source_lesson": {
         "id": "G4_Customary_length_and_weight",
         "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
@@ -1931,6 +1977,7 @@
        "points": 1,
        "read_aloud": "Say: \"1 apple has a mass of 150 g. Find the mass of 2 apples.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-7.png",
        "source_lesson": {
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
@@ -1962,6 +2009,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the duration from 10:45 to 11:10.\" Point to the picture. Read the answer line: \"The duration is blank minutes.\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-8.png",
        "source_lesson": {
         "id": "G4_Calculate_with_timetables",
         "title": "Calculate with timetables",

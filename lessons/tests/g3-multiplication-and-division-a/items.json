@@ -151,13 +151,25 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 16,
+    "warn": 20,
     "findings": [
      {
       "level": "WARN",
       "where": "G3.OA.1 Standard pre 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G3_Multiples_of_3 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.OA.1 Standard pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_6_times_table_and_division_facts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.OA.1 Standard pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G3_9_times_table_and_division_facts as the lesson has it"
      },
      {
       "level": "WARN",
@@ -194,6 +206,18 @@
       "where": "G3.OA.1 Standard post 1",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G3_Multiples_of_3 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.OA.1 Standard post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_6_times_table_and_division_facts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.OA.1 Standard post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_9_times_table_and_division_facts as the lesson has it"
      },
      {
       "level": "WARN",
@@ -276,6 +300,7 @@
        "points": 1,
        "read_aloud": "Say: \"Count in 3s. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-standard-pre-1.png",
        "source_lesson": {
         "id": "G3_Multiples_of_3",
         "title": "Multiples of 3",
@@ -294,31 +319,28 @@
         "3.OA.B.6",
         "3.OA.C.7"
        ],
-       "prompt": "Find the missing number.",
+       "prompt": "Count in 6s. Complete the track.",
        "kind": "text",
        "choices": [],
-       "answer": "6; 80",
-       "answer_full": "6; 80",
+       "answer": "18, 24, 36",
+       "answer_full": "18, 24, 36",
        "accept": [
-        "6; 80",
-        "6, 80"
+        "18, 24, 36"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"6 × blank = 36 blank ÷ 8 = 10\". Do not read out numbers that are only in the picture.",
-       "picture": false,
+       "read_aloud": "Say: \"Count in 6s. Complete the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G3_6_times_table_and_division_facts",
         "title": "6 times-table and division facts",
         "url": "/lessons/g3-6-times-table-and-division-facts/",
         "week": "W02",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "track"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7": "8",
-        "70": "80"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G3_OA_1-standard-pre-3",
@@ -327,31 +349,29 @@
         "3.OA.B.6",
         "3.OA.C.7"
        ],
-       "prompt": "Use 4 × 10 = 40. Find 4 × 9.",
-       "kind": "number",
+       "prompt": "Write the missing multiples of 9.",
+       "kind": "text",
        "choices": [],
-       "answer": "36",
-       "answer_full": "36",
+       "answer": "9; 36; 54",
+       "answer_full": "9; 36; 54",
        "accept": [
-        "36"
+        "9; 36; 54",
+        "9, 36, 54"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Use 4 × 10 = 40. Find 4 × 9.\" Read the answer line: \"4 × 9 = 40 − 4 = blank\". Do not read out numbers that are only in the picture.",
-       "picture": false,
+       "read_aloud": "Say: \"Write the missing multiples of 9.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-standard-pre-3.png",
        "source_lesson": {
         "id": "G3_9_times_table_and_division_facts",
         "title": "9 times-table and division facts",
         "url": "/lessons/g3-9-times-table-and-division-facts/",
         "week": "W03",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "You Do 3",
+        "helper": "mtrack"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "4",
-        "27": "36",
-        "30": "40"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G3_OA_1-standard-pre-4",
@@ -372,6 +392,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Read the answer line: \"10 × 6 = blank 10 × 9 = blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-standard-pre-4.png",
        "source_lesson": {
         "id": "G3_The_3_6_and_9_times_tables",
         "title": "The 3, 6 and 9 times-tables",
@@ -402,6 +423,7 @@
        "points": 1,
        "read_aloud": "Say: \"Count in 7s. Write the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-standard-pre-5.png",
        "source_lesson": {
         "id": "G3_Multiply_and_divide_by_7",
         "title": "Multiply and divide by 7",
@@ -432,6 +454,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the fact family.\" Point to the picture. Read the answer line: \"5 × 7 = blank 7 × blank = 35 35 ÷ 7 = blank 35 ÷ blank = 7\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-standard-pre-6.png",
        "source_lesson": {
         "id": "G3_7_times_table_and_division_facts",
         "title": "7 times-table and division facts",
@@ -461,6 +484,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 4 × 12. Use the counters.\" Point to the picture. Read the answer line: \"4 × 10 = blank 4 × 2 = blank 4 × 12 = blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-standard-pre-7.png",
        "source_lesson": {
         "id": "G3_12_times_table_and_division_facts",
         "title": "12 times-table and division facts",
@@ -490,6 +514,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the missing numbers in the 4 column.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-standard-pre-8.png",
        "source_lesson": {
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
@@ -527,6 +552,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete.\" Read the answer line: \"4 × 3 + 1 × 3 = blank\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Multiples_of_3",
         "title": "Multiples of 3",
@@ -548,15 +574,16 @@
        "prompt": "Find the missing number.",
        "kind": "text",
        "choices": [],
-       "answer": "6; 90",
-       "answer_full": "6; 90",
+       "answer": "6; 70",
+       "answer_full": "6; 70",
        "accept": [
-        "6; 90",
-        "6, 90"
+        "6; 70",
+        "6, 70"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"6 × blank = 36 blank ÷ 9 = 10\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"6 × blank = 36 blank ÷ 7 = 10\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_6_times_table_and_division_facts",
         "title": "6 times-table and division facts",
@@ -565,11 +592,8 @@
         "problem": "Exit ticket 1",
         "helper": ""
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7": "9",
-        "70": "90"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G3_OA_1-standard-post-3",
@@ -578,31 +602,29 @@
         "3.OA.B.6",
         "3.OA.C.7"
        ],
-       "prompt": "Use 2 × 10 = 20. Find 2 × 9.",
-       "kind": "number",
+       "prompt": "Find the answers.",
+       "kind": "text",
        "choices": [],
-       "answer": "18",
-       "answer_full": "18",
+       "answer": "72; 4",
+       "answer_full": "72; 4",
        "accept": [
-        "18"
+        "72; 4",
+        "72, 4"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Use 2 × 10 = 20. Find 2 × 9.\" Read the answer line: \"2 × 9 = 20 − 2 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the answers.\" Read the answer line: \"8 × 9 = blank 36 ÷ 9 = blank\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_9_times_table_and_division_facts",
         "title": "9 times-table and division facts",
         "url": "/lessons/g3-9-times-table-and-division-facts/",
         "week": "W03",
-        "problem": "Exit ticket 2",
+        "problem": "Exit ticket 1",
         "helper": ""
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "2",
-        "27": "18",
-        "30": "20"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G3_OA_1-standard-post-4",
@@ -623,6 +645,7 @@
        "points": 1,
        "read_aloud": "Say: \"Use 9 × 3 = 27.\" Read the answer line: \"9 × 6 = blank 9 × 9 = blank\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_The_3_6_and_9_times_tables",
         "title": "The 3, 6 and 9 times-tables",
@@ -653,6 +676,7 @@
        "points": 1,
        "read_aloud": "Say: \"Split 7 into 5 + 2.\" Read the answer line: \"5 × 7 = blank 2 × 7 = blank 7 × 7 = blank\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Multiply_and_divide_by_7",
         "title": "Multiply and divide by 7",
@@ -683,6 +707,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the fact family.\" Read the answer line: \"6 × 7 = blank 7 × 6 = blank 42 ÷ 7 = blank 42 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_7_times_table_and_division_facts",
         "title": "7 times-table and division facts",
@@ -712,6 +737,7 @@
        "points": 1,
        "read_aloud": "Say: \"1 box holds 12 eggs. How many boxes for 36 eggs?\" Point to the picture. Read the answer line: \"36 ÷ 12 = blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-standard-post-7.png",
        "source_lesson": {
         "id": "G3_12_times_table_and_division_facts",
         "title": "12 times-table and division facts",
@@ -741,6 +767,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the missing numbers in the 2 column.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-standard-post-8.png",
        "source_lesson": {
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
@@ -874,13 +901,25 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 13,
+    "warn": 19,
     "findings": [
      {
       "level": "WARN",
       "where": "G3.OA.1 Priority pre 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G3_Multiples_of_3 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.OA.1 Priority pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_6_times_table_and_division_facts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.OA.1 Priority pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G3_9_times_table_and_division_facts as the lesson has it"
      },
      {
       "level": "WARN",
@@ -902,6 +941,12 @@
      },
      {
       "level": "WARN",
+      "where": "G3.OA.1 Priority pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G3_11_times_table_and_division_facts as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G3.OA.1 Priority pre 8",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G3_Patterns_on_the_multiplication_table as the lesson has it"
@@ -911,6 +956,18 @@
       "where": "G3.OA.1 Priority post 1",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G3_Multiples_of_3 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.OA.1 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_6_times_table_and_division_facts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.OA.1 Priority post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_9_times_table_and_division_facts as the lesson has it"
      },
      {
       "level": "WARN",
@@ -929,6 +986,12 @@
       "where": "G3.OA.1 Priority post 6",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G3_7_times_table_and_division_facts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.OA.1 Priority post 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_11_times_table_and_division_facts as the lesson has it"
      },
      {
       "level": "WARN",
@@ -981,6 +1044,7 @@
        "points": 1,
        "read_aloud": "Say: \"Count in 3s. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-pre-1.png",
        "source_lesson": {
         "id": "G3_Multiples_of_3",
         "title": "Multiples of 3",
@@ -999,31 +1063,28 @@
         "3.OA.B.6",
         "3.OA.C.7"
        ],
-       "prompt": "Find the missing number.",
+       "prompt": "Count in 6s. Complete the track.",
        "kind": "text",
        "choices": [],
-       "answer": "6; 80",
-       "answer_full": "6; 80",
+       "answer": "18, 24, 36",
+       "answer_full": "18, 24, 36",
        "accept": [
-        "6; 80",
-        "6, 80"
+        "18, 24, 36"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"6 × blank = 36 blank ÷ 8 = 10\". Do not read out numbers that are only in the picture.",
-       "picture": false,
+       "read_aloud": "Say: \"Count in 6s. Complete the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-pre-2.png",
        "source_lesson": {
         "id": "G3_6_times_table_and_division_facts",
         "title": "6 times-table and division facts",
         "url": "/lessons/g3-6-times-table-and-division-facts/",
         "week": "W03",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "track"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7": "8",
-        "70": "80"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G3_OA_1-priority-pre-3",
@@ -1032,31 +1093,29 @@
         "3.OA.B.6",
         "3.OA.C.7"
        ],
-       "prompt": "Use 4 × 10 = 40. Find 4 × 9.",
-       "kind": "number",
+       "prompt": "Write the missing multiples of 9.",
+       "kind": "text",
        "choices": [],
-       "answer": "36",
-       "answer_full": "36",
+       "answer": "9; 36; 54",
+       "answer_full": "9; 36; 54",
        "accept": [
-        "36"
+        "9; 36; 54",
+        "9, 36, 54"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Use 4 × 10 = 40. Find 4 × 9.\" Read the answer line: \"4 × 9 = 40 − 4 = blank\". Do not read out numbers that are only in the picture.",
-       "picture": false,
+       "read_aloud": "Say: \"Write the missing multiples of 9.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-pre-3.png",
        "source_lesson": {
         "id": "G3_9_times_table_and_division_facts",
         "title": "9 times-table and division facts",
         "url": "/lessons/g3-9-times-table-and-division-facts/",
         "week": "W03",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "You Do 3",
+        "helper": "mtrack"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "4",
-        "27": "36",
-        "30": "40"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G3_OA_1-priority-pre-4",
@@ -1077,6 +1136,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Read the answer line: \"10 × 6 = blank 10 × 9 = blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-pre-4.png",
        "source_lesson": {
         "id": "G3_The_3_6_and_9_times_tables",
         "title": "The 3, 6 and 9 times-tables",
@@ -1107,6 +1167,7 @@
        "points": 1,
        "read_aloud": "Say: \"Count in 7s. Write the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-pre-5.png",
        "source_lesson": {
         "id": "G3_Multiply_and_divide_by_7",
         "title": "Multiply and divide by 7",
@@ -1137,6 +1198,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the fact family.\" Point to the picture. Read the answer line: \"5 × 7 = blank 7 × blank = 35 35 ÷ 7 = blank 35 ÷ blank = 7\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-pre-6.png",
        "source_lesson": {
         "id": "G3_7_times_table_and_division_facts",
         "title": "7 times-table and division facts",
@@ -1155,32 +1217,29 @@
         "3.OA.B.6",
         "3.OA.C.7"
        ],
-       "prompt": "Use 10 and 1.",
+       "prompt": "Count in 11s. Write the missing multiples.",
        "kind": "text",
        "choices": [],
-       "answer": "40; 4; 44",
-       "answer_full": "40; 4; 44",
+       "answer": "22; 44; 66",
+       "answer_full": "22; 44; 66",
        "accept": [
-        "40; 4; 44",
-        "40, 4, 44"
+        "22; 44; 66",
+        "22, 44, 66"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Use 10 and 1.\" Read the answer line: \"10 × 4 = blank 1 × 4 = blank 11 × 4 = blank\". Do not read out numbers that are only in the picture.",
-       "picture": false,
+       "read_aloud": "Say: \"Count in 11s. Write the missing multiples.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-pre-7.png",
        "source_lesson": {
         "id": "G3_11_times_table_and_division_facts",
         "title": "11 times-table and division facts",
         "url": "/lessons/g3-11-times-table-and-division-facts/",
         "week": "W05",
-        "problem": "You Do 1",
-        "helper": ""
+        "problem": "You Do 3",
+        "helper": "mtrack"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "4",
-        "30": "40",
-        "33": "44"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G3_OA_1-priority-pre-8",
@@ -1200,6 +1259,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the missing numbers in the 4 column.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-pre-8.png",
        "source_lesson": {
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
@@ -1237,6 +1297,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete.\" Read the answer line: \"4 × 3 + 1 × 3 = blank\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Multiples_of_3",
         "title": "Multiples of 3",
@@ -1258,15 +1319,16 @@
        "prompt": "Find the missing number.",
        "kind": "text",
        "choices": [],
-       "answer": "6; 90",
-       "answer_full": "6; 90",
+       "answer": "6; 70",
+       "answer_full": "6; 70",
        "accept": [
-        "6; 90",
-        "6, 90"
+        "6; 70",
+        "6, 70"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"6 × blank = 36 blank ÷ 9 = 10\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"6 × blank = 36 blank ÷ 7 = 10\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_6_times_table_and_division_facts",
         "title": "6 times-table and division facts",
@@ -1275,11 +1337,8 @@
         "problem": "Exit ticket 1",
         "helper": ""
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7": "9",
-        "70": "90"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G3_OA_1-priority-post-3",
@@ -1288,31 +1347,29 @@
         "3.OA.B.6",
         "3.OA.C.7"
        ],
-       "prompt": "Use 2 × 10 = 20. Find 2 × 9.",
-       "kind": "number",
+       "prompt": "Find the answers.",
+       "kind": "text",
        "choices": [],
-       "answer": "18",
-       "answer_full": "18",
+       "answer": "72; 4",
+       "answer_full": "72; 4",
        "accept": [
-        "18"
+        "72; 4",
+        "72, 4"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Use 2 × 10 = 20. Find 2 × 9.\" Read the answer line: \"2 × 9 = 20 − 2 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the answers.\" Read the answer line: \"8 × 9 = blank 36 ÷ 9 = blank\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_9_times_table_and_division_facts",
         "title": "9 times-table and division facts",
         "url": "/lessons/g3-9-times-table-and-division-facts/",
         "week": "W03",
-        "problem": "Exit ticket 2",
+        "problem": "Exit ticket 1",
         "helper": ""
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "2",
-        "27": "18",
-        "30": "20"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G3_OA_1-priority-post-4",
@@ -1333,6 +1390,7 @@
        "points": 1,
        "read_aloud": "Say: \"Use 9 × 3 = 27.\" Read the answer line: \"9 × 6 = blank 9 × 9 = blank\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_The_3_6_and_9_times_tables",
         "title": "The 3, 6 and 9 times-tables",
@@ -1363,6 +1421,7 @@
        "points": 1,
        "read_aloud": "Say: \"Split 7 into 5 + 2.\" Read the answer line: \"5 × 7 = blank 2 × 7 = blank 7 × 7 = blank\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Multiply_and_divide_by_7",
         "title": "Multiply and divide by 7",
@@ -1393,6 +1452,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the fact family.\" Read the answer line: \"6 × 7 = blank 7 × 6 = blank 42 ÷ 7 = blank 42 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_7_times_table_and_division_facts",
         "title": "7 times-table and division facts",
@@ -1414,29 +1474,26 @@
        "prompt": "Use 10 and 1.",
        "kind": "text",
        "choices": [],
-       "answer": "20; 2; 22",
-       "answer_full": "20; 2; 22",
+       "answer": "90; 99",
+       "answer_full": "90; 99",
        "accept": [
-        "20; 2; 22",
-        "20, 2, 22"
+        "90; 99",
+        "90, 99"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Use 10 and 1.\" Read the answer line: \"10 × 2 = blank 1 × 2 = blank 11 × 2 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use 10 and 1.\" Read the answer line: \"10 × 9 = blank 11 × 9 = blank\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_11_times_table_and_division_facts",
         "title": "11 times-table and division facts",
         "url": "/lessons/g3-11-times-table-and-division-facts/",
         "week": "W05",
-        "problem": "You Do 1",
+        "problem": "Exit ticket 1",
         "helper": ""
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "2",
-        "30": "20",
-        "33": "22"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G3_OA_1-priority-post-8",
@@ -1456,6 +1513,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the missing numbers in the 2 column.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-priority-post-8.png",
        "source_lesson": {
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
@@ -1579,13 +1637,25 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 12,
+    "warn": 16,
     "findings": [
      {
       "level": "WARN",
       "where": "G3.OA.1 Essential pre 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G3_Multiples_of_3 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.OA.1 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_6_times_table_and_division_facts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.OA.1 Essential pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G3_9_times_table_and_division_facts as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1616,6 +1686,18 @@
       "where": "G3.OA.1 Essential post 1",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G3_Multiples_of_3 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.OA.1 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_6_times_table_and_division_facts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.OA.1 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_9_times_table_and_division_facts as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1680,6 +1762,7 @@
        "points": 1,
        "read_aloud": "Say: \"Count in 3s. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-essential-pre-1.png",
        "source_lesson": {
         "id": "G3_Multiples_of_3",
         "title": "Multiples of 3",
@@ -1698,31 +1781,28 @@
         "3.OA.B.6",
         "3.OA.C.7"
        ],
-       "prompt": "Find the missing number.",
+       "prompt": "Count in 6s. Complete the track.",
        "kind": "text",
        "choices": [],
-       "answer": "6; 80",
-       "answer_full": "6; 80",
+       "answer": "18, 24, 36",
+       "answer_full": "18, 24, 36",
        "accept": [
-        "6; 80",
-        "6, 80"
+        "18, 24, 36"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"6 × blank = 36 blank ÷ 8 = 10\". Do not read out numbers that are only in the picture.",
-       "picture": false,
+       "read_aloud": "Say: \"Count in 6s. Complete the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-essential-pre-2.png",
        "source_lesson": {
         "id": "G3_6_times_table_and_division_facts",
         "title": "6 times-table and division facts",
         "url": "/lessons/g3-6-times-table-and-division-facts/",
         "week": "W03",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "track"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7": "8",
-        "70": "80"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G3_OA_1-essential-pre-3",
@@ -1742,6 +1822,7 @@
        "points": 1,
        "read_aloud": "Say: \"There are 9 players in a team. How many players are in 6 teams?\" Read the answer line: \"6 × 9 = blank\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Multiply_and_divide_by_9",
         "title": "Multiply and divide by 9",
@@ -1763,31 +1844,29 @@
         "3.OA.B.6",
         "3.OA.C.7"
        ],
-       "prompt": "Use 4 × 10 = 40. Find 4 × 9.",
-       "kind": "number",
+       "prompt": "Write the missing multiples of 9.",
+       "kind": "text",
        "choices": [],
-       "answer": "36",
-       "answer_full": "36",
+       "answer": "9; 36; 54",
+       "answer_full": "9; 36; 54",
        "accept": [
-        "36"
+        "9; 36; 54",
+        "9, 36, 54"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Use 4 × 10 = 40. Find 4 × 9.\" Read the answer line: \"4 × 9 = 40 − 4 = blank\". Do not read out numbers that are only in the picture.",
-       "picture": false,
+       "read_aloud": "Say: \"Write the missing multiples of 9.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-essential-pre-4.png",
        "source_lesson": {
         "id": "G3_9_times_table_and_division_facts",
         "title": "9 times-table and division facts",
         "url": "/lessons/g3-9-times-table-and-division-facts/",
         "week": "W04",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "You Do 3",
+        "helper": "mtrack"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "4",
-        "27": "36",
-        "30": "40"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G3_OA_1-essential-pre-5",
@@ -1808,6 +1887,7 @@
        "points": 1,
        "read_aloud": "Say: \"Count in 7s. Write the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-essential-pre-5.png",
        "source_lesson": {
         "id": "G3_Multiply_and_divide_by_7",
         "title": "Multiply and divide by 7",
@@ -1838,6 +1918,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the fact family.\" Point to the picture. Read the answer line: \"5 × 7 = blank 7 × blank = 35 35 ÷ 7 = blank 35 ÷ blank = 7\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-essential-pre-6.png",
        "source_lesson": {
         "id": "G3_7_times_table_and_division_facts",
         "title": "7 times-table and division facts",
@@ -1867,6 +1948,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 4 × 12. Use the counters.\" Point to the picture. Read the answer line: \"4 × 10 = blank 4 × 2 = blank 4 × 12 = blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-essential-pre-7.png",
        "source_lesson": {
         "id": "G3_12_times_table_and_division_facts",
         "title": "12 times-table and division facts",
@@ -1896,6 +1978,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the missing numbers in the 4 column.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-essential-pre-8.png",
        "source_lesson": {
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
@@ -1933,6 +2016,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete.\" Read the answer line: \"4 × 3 + 1 × 3 = blank\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Multiples_of_3",
         "title": "Multiples of 3",
@@ -1954,15 +2038,16 @@
        "prompt": "Find the missing number.",
        "kind": "text",
        "choices": [],
-       "answer": "6; 90",
-       "answer_full": "6; 90",
+       "answer": "6; 70",
+       "answer_full": "6; 70",
        "accept": [
-        "6; 90",
-        "6, 90"
+        "6; 70",
+        "6, 70"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"6 × blank = 36 blank ÷ 9 = 10\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"6 × blank = 36 blank ÷ 7 = 10\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_6_times_table_and_division_facts",
         "title": "6 times-table and division facts",
@@ -1971,11 +2056,8 @@
         "problem": "Exit ticket 1",
         "helper": ""
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7": "9",
-        "70": "90"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G3_OA_1-essential-post-3",
@@ -1995,6 +2077,7 @@
        "points": 1,
        "read_aloud": "Say: \"There are 9 players in a team. How many players are in 8 teams?\" Read the answer line: \"8 × 9 = blank\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Multiply_and_divide_by_9",
         "title": "Multiply and divide by 9",
@@ -2016,31 +2099,29 @@
         "3.OA.B.6",
         "3.OA.C.7"
        ],
-       "prompt": "Use 2 × 10 = 20. Find 2 × 9.",
-       "kind": "number",
+       "prompt": "Find the answers.",
+       "kind": "text",
        "choices": [],
-       "answer": "18",
-       "answer_full": "18",
+       "answer": "72; 4",
+       "answer_full": "72; 4",
        "accept": [
-        "18"
+        "72; 4",
+        "72, 4"
        ],
        "points": 1,
-       "read_aloud": "Say: \"Use 2 × 10 = 20. Find 2 × 9.\" Read the answer line: \"2 × 9 = 20 − 2 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the answers.\" Read the answer line: \"8 × 9 = blank 36 ÷ 9 = blank\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_9_times_table_and_division_facts",
         "title": "9 times-table and division facts",
         "url": "/lessons/g3-9-times-table-and-division-facts/",
         "week": "W04",
-        "problem": "Exit ticket 2",
+        "problem": "Exit ticket 1",
         "helper": ""
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "2",
-        "27": "18",
-        "30": "20"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G3_OA_1-essential-post-5",
@@ -2061,6 +2142,7 @@
        "points": 1,
        "read_aloud": "Say: \"Split 7 into 5 + 2.\" Read the answer line: \"5 × 7 = blank 2 × 7 = blank 7 × 7 = blank\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Multiply_and_divide_by_7",
         "title": "Multiply and divide by 7",
@@ -2091,6 +2173,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the fact family.\" Read the answer line: \"6 × 7 = blank 7 × 6 = blank 42 ÷ 7 = blank 42 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_7_times_table_and_division_facts",
         "title": "7 times-table and division facts",
@@ -2120,6 +2203,7 @@
        "points": 1,
        "read_aloud": "Say: \"1 box holds 12 eggs. How many boxes for 36 eggs?\" Point to the picture. Read the answer line: \"36 ÷ 12 = blank\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-essential-post-7.png",
        "source_lesson": {
         "id": "G3_12_times_table_and_division_facts",
         "title": "12 times-table and division facts",
@@ -2149,6 +2233,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the missing numbers in the 2 column.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-essential-post-8.png",
        "source_lesson": {
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",

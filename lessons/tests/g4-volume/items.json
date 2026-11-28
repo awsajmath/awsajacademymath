@@ -107,6 +107,7 @@
        "points": 1,
        "read_aloud": "Say: \"The bottle is half full. 200 mL is inside. Estimate the capacity.\" Point to the picture. Read the answer line: \"about blank mL\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-volume/img/G4_MD_4-standard-pre-1.png",
        "source_lesson": {
         "id": "G4_Estimate_capacity",
         "title": "Estimate capacity",
@@ -140,6 +141,7 @@
        "points": 1,
        "read_aloud": "Say: \"Read the jug. The jug holds 1,000 mL when full.\" Point to the picture. Read the answer line: \"Volume: blank mL Capacity: blank mL\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-volume/img/G4_MD_4-standard-pre-2.png",
        "source_lesson": {
         "id": "G4_Estimate_capacity",
         "title": "Estimate capacity",
@@ -172,6 +174,7 @@
        "points": 1,
        "read_aloud": "Say: \"The tank is a quarter full. 240 mL is inside. Estimate the capacity.\" Point to the picture. Read the answer line: \"blank mL = blank L\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-volume/img/G4_MD_4-standard-pre-3.png",
        "source_lesson": {
         "id": "G4_Estimate_capacity",
         "title": "Estimate capacity",
@@ -214,6 +217,7 @@
        "points": 1,
        "read_aloud": "Say: \"The bottle is half full. 100 mL is inside. Estimate the capacity.\" Point to the picture. Read the answer line: \"about blank mL\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-volume/img/G4_MD_4-standard-post-1.png",
        "source_lesson": {
         "id": "G4_Estimate_capacity",
         "title": "Estimate capacity",
@@ -247,6 +251,7 @@
        "points": 1,
        "read_aloud": "Say: \"Read the jug. The jug holds 1,000 mL when full.\" Point to the picture. Read the answer line: \"Volume: blank mL Capacity: blank mL\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-volume/img/G4_MD_4-standard-post-2.png",
        "source_lesson": {
         "id": "G4_Estimate_capacity",
         "title": "Estimate capacity",
@@ -279,6 +284,7 @@
        "points": 1,
        "read_aloud": "Say: \"The tank is a quarter full. 270 mL is inside. Estimate the capacity.\" Point to the picture. Read the answer line: \"blank mL = blank L\". Do not read out numbers that are only in the picture.",
        "picture": true,
+       "image": "/lessons/tests/g4-volume/img/G4_MD_4-standard-post-3.png",
        "source_lesson": {
         "id": "G4_Estimate_capacity",
         "title": "Estimate capacity",
