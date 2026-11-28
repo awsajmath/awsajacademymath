@@ -253,6 +253,8 @@ def ensure_main():
         sh(['git', '-C', MAIN, 'fetch', 'origin', 'main'])
         sh(['git', '-C', MAIN, 'reset', '--hard', 'origin/main'])
         sh(['git', '-C', MAIN, 'clean', '-fd', 'lessons/'])
+    if os.environ.get('AWSAJ_OFFLINE') == '1':     # GitHub unreachable (28 Nov 2026: account flagged): build on local main as it is
+        print('offline: not pulling main from GitHub', flush=True); return
     for i in range(4):
         r = sh(['git', '-C', MAIN, 'pull', '--ff-only', 'origin', 'main'], check=False)
         if r.returncode == 0: return
