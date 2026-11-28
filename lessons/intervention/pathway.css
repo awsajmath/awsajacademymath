@@ -36,3 +36,6 @@ h1{display:flex;align-items:center;gap:12px;font-size:32px;margin:14px 0 6px}
 .pw-views button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
 .pw-crit{display:inline-block;background:#F6C96A;color:#1a1614;border-radius:999px;padding:1px 10px;font-size:.8em;font-weight:700;margin-right:6px}
 #pw[data-view="crit"] .pw-step:not(.crit){display:none}
+.pw-conn{display:inline-block;background:var(--note);color:var(--note-ink);border:1px dashed var(--note-ink);border-radius:999px;padding:1px 10px;font-size:.8em;font-weight:700;margin-right:6px}
+.pw-links{margin:4px 0;font-size:14px;color:var(--ink2)} .pw-links a{display:inline-block;margin:2px 6px 2px 0;padding:2px 8px;border:1px solid var(--line);border-radius:8px;color:var(--ink);text-decoration:none}
+.pw-step:target{outline:3px solid #F6C96A;outline-offset:4px;border-radius:8px}
