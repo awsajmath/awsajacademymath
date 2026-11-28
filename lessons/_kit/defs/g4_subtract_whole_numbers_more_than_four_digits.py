@@ -318,3 +318,84 @@ L["warm4_guides"] = [
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]):   # render_site.py reads each warm-up box's note from warm4[i]["guide"]
     _w["guide"] = _g
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 7, "hit": [8, 7]}, {"k": "array", "rows": 8, "cols": 7, "showTotal": True}, {"k": "equalgroups", "groups": 8, "each": 7, "total": 56}],
+        [{"k": "column", "op": "+", "a": "472", "b": "365"}, {"k": "base10", "a": 472, "b": 365, "op": "+"}, {"k": "pvchart", "digits": 472, "cols": ["H", "T", "O"]}],
+        [{"k": "numberline", "from": 60000, "to": 70000, "step": 1000, "labels": [60000, 65000, 70000], "marks": [67450]}, {"k": "pvchart", "digits": 67450}],
+        [{"k": "convert", "pair": "h-min", "rows": [1, 2]}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "h"}, "bottom": {"from": 0, "to": 120, "step": 60, "label": "min"}}, {"k": "ratiotable", "rows": ["h", "min"], "pairs": [[1, 60], [2, 120]]}],
+    ],
+    "prereq": [
+        [{"k": "column", "op": "-", "a": 5841, "b": 1920, "mode": "steps"}, {"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "5,841"}, {"k": "barmodel", "mode": "partwhole", "whole": 5841, "parts": [1920, "?"], "answer": 3921}],
+        [{"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "1,000"}, {"k": "numberline", "from": 1000, "to": 2000, "step": 100, "labels": "ends", "marks": [1000]}, {"k": "arrowcards", "n": 1000, "split": True}],
+        [{"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "47,382"}, {"k": "numberline", "from": 40000, "to": 50000, "step": 1000, "labels": "ends", "marks": [47382]}, {"k": "arrowcards", "n": 47382, "split": True}],
+    ],
+    "ido": [
+        [{"k": "column", "op": "-", "a": 36582, "b": 13201, "mode": "steps"}, {"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "36,582"}, {"k": "barmodel", "mode": "partwhole", "whole": 36582, "parts": [13201, "?"], "answer": 23381}],
+        [{"k": "column", "op": "-", "a": 31534, "b": 3274, "mode": "steps"}, {"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "31,534"}, {"k": "barmodel", "mode": "partwhole", "whole": 31534, "parts": [3274, "?"], "answer": 28260}],
+        [{"k": "column", "op": "-", "a": 30723, "b": 4516, "mode": "steps"}, {"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "30,723"}, {"k": "barmodel", "mode": "partwhole", "whole": 30723, "parts": [4516, "?"], "answer": 26207}],
+    ],
+    "wedo": [
+        [{"k": "column", "op": "-", "a": 4214, "b": 2539, "mode": "steps"}, {"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "4,214"}, {"k": "barmodel", "mode": "partwhole", "whole": 4214, "parts": [2539, "?"], "answer": 1675}],
+        [{"k": "column", "op": "-", "a": 68945, "b": 34758, "mode": "steps"}, {"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "68,945"}, {"k": "barmodel", "mode": "partwhole", "whole": 68945, "parts": [34758, "?"], "answer": 34187}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 22658, "parts": [3600, "?"], "answer": 19058}, {"k": "pvchart", "digits": "22658"}, {"k": "barbuilder", "story": "A family has QR 22,658. They spend QR 3,600 on a holiday. How much money is left?", "target": {"mode": "partwhole", "whole": 22658, "parts": [3600, "?"], "answer": 19058}}],
+        [{"k": "column", "op": "-", "a": 10000, "b": 6727, "mode": "steps"}, {"k": "pvchart", "digits": "10000"}, {"k": "barmodel", "mode": "partwhole", "whole": 10000, "parts": [6727, "?"], "answer": 3273}],
+    ],
+    "youdo": [
+        [{"k": "column", "op": "-", "a": 57315, "b": 22104, "mode": "steps"}, {"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "57,315"}, {"k": "barmodel", "mode": "partwhole", "whole": 57315, "parts": [22104, "?"], "answer": 35211}],
+        [{"k": "column", "op": "-", "a": 46832, "b": 19024, "mode": "steps"}, {"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "46,832"}, {"k": "barmodel", "mode": "partwhole", "whole": 46832, "parts": [19024, "?"], "answer": 27808}],
+        [{"k": "column", "op": "-", "a": 34520, "b": 679, "mode": "steps"}, {"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "34,520"}, {"k": "barmodel", "mode": "partwhole", "whole": 34520, "parts": [679, "?"], "answer": 33841}],
+        [{"k": "column", "op": "-", "a": 245630, "b": 128415, "mode": "steps"}, {"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "245,630"}, {"k": "barmodel", "mode": "partwhole", "whole": 245630, "parts": [128415, "?"], "answer": 117215}],
+        [{"k": "column", "op": "-", "a": 45000, "b": 26000, "mode": "steps"}, {"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "20,000"}, {"k": "barmodel", "mode": "partwhole", "whole": 45000, "parts": [26000, "?"], "answer": 19000}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Plane A", "value": 14825}, {"label": "Plane B", "value": 9968}], "diff": "?", "unit": "km"}, {"k": "pvchart", "digits": "14825"}, {"k": "barbuilder", "story": "Plane A flies 14,825 km. Plane B flies 9,968 km. How much farther does plane A fly?", "target": {"mode": "compare", "bars": [{"label": "Plane A", "value": 14825}, {"label": "Plane B", "value": 9968}], "diff": "?", "unit": "km"}}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Teddy", "value": 55890}, {"label": "Jack", "value": 19415}], "diff": 36475}, {"k": "pvchart", "digits": "55890"}, {"k": "barbuilder", "story": "Teddy scores 55,890 points. Jack scores 36,475 fewer points than Teddy. 1. Find Jack's score. 2. Find the total score.", "target": {"mode": "compare", "bars": [{"label": "Teddy", "value": 55890}, {"label": "Jack", "value": 19415}], "diff": 36475}}],
+        [{"k": "column", "op": "-", "a": 45541, "b": 25865, "mode": "steps"}, {"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "45,541"}, {"k": "barmodel", "mode": "partwhole", "whole": 45541, "parts": [25865, "?"], "answer": 19676}],
+    ],
+    "exit": [
+        [{"k": "column", "op": "-", "a": 52413, "b": 18265, "mode": "steps"}, {"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "52,413"}, {"k": "barmodel", "mode": "partwhole", "whole": 52413, "parts": [18265, "?"], "answer": 34148}],
+        [{"k": "column", "op": "-", "a": 10000, "b": 3456, "mode": "steps"}, {"k": "pvchart", "digits": "10000"}, {"k": "barmodel", "mode": "partwhole", "whole": 10000, "parts": [3456, "?"], "answer": 6544}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ([{"k": "sharemat", "total": 56, "groups": 7, "mode": "share", "answer": 8}, {"k": "equalgroups", "groups": 8, "each": 7, "total": 56}], {"k": "barmodel", "mode": "share", "total": 56, "groups": 7, "each": "?", "answer": 8}),
+        ([{"k": "base10", "a": 472, "b": 365, "op": "+"}, {"k": "pvchart", "digits": 472, "cols": ["H", "T", "O"]}], {"k": "numberline", "from": 472, "to": 837, "open": True, "jumps": [[472, 837, "+365"]]}),
+        ({"k": "pvchart", "digits": 67450}, {"k": "numberline", "from": 60000, "to": 70000, "step": 1000, "labels": [60000, 65000, 70000], "marks": [67450]}),
+        ({"k": "clock", "time": "1:00", "to": "3:00"}, [{"k": "timeline", "start": "1:00", "end": "3:00", "ticks": 5}, {"k": "clock", "time": "1:00", "to": "3:00"}]),
+    ],
+    "prereq": [
+        ({"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "5,841"}, {"k": "barmodel", "mode": "partwhole", "whole": 5841, "parts": [1920, "?"], "answer": 3921}),
+        ({"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "1,000"}, {"k": "bundles", "tens": 10, "ones": 0}),
+        ({"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "47,382"}, {"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "47,382"}),
+    ],
+    "ido": [
+        ({"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "36,582"}, {"k": "barmodel", "mode": "partwhole", "whole": 36582, "parts": [13201, "?"], "answer": 23381}),
+        ({"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "31,534"}, {"k": "barmodel", "mode": "partwhole", "whole": 31534, "parts": [3274, "?"], "answer": 28260}),
+        ({"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "30,723"}, {"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "30,723"}),
+    ],
+    "wedo": [
+        ({"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "4,214"}, {"k": "barmodel", "mode": "partwhole", "whole": 4214, "parts": [2539, "?"], "answer": 1675}),
+        ({"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "68,945"}, {"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "68,945"}),
+        ({"k": "pvchart", "digits": "22658"}, {"k": "barmodel", "mode": "partwhole", "whole": 22658, "parts": [3600, "?"], "answer": 19058}),
+        ({"k": "pvchart", "digits": "10000"}, {"k": "numberline", "from": 6700, "to": 10000, "step": 100, "labels": [6727, 7000, 10000], "open": True, "jumps": [[6727, 6730, "+ 3"], [6730, 6800, "+ 70"], [6800, 7000, "+ 200"], [7000, 10000, "+ 3,000"]]}),
+    ],
+    "youdo": [
+        ({"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "57,315"}, {"k": "barmodel", "mode": "partwhole", "whole": 57315, "parts": [22104, "?"], "answer": 35211}),
+        ({"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "46,832"}, {"k": "barmodel", "mode": "partwhole", "whole": 46832, "parts": [19024, "?"], "answer": 27808}),
+        ({"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "34,520"}, {"k": "barmodel", "mode": "partwhole", "whole": 34520, "parts": [679, "?"], "answer": 33841}),
+        ({"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "245,630"}, {"k": "barmodel", "mode": "partwhole", "whole": 245630, "parts": [128415, "?"], "answer": 117215}),
+        ({"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "20,000"}, {"k": "numberline", "from": 20000, "to": 30000, "step": 1000, "labels": "ends", "marks": [20000]}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Plane A", "value": 14825}, {"label": "Plane B", "value": 9968}], "diff": "?", "unit": "km"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Plane A", "value": 14825}, {"label": "Plane B", "value": 9968}], "diff": "?", "unit": "km"}),
+        ({"k": "pvchart", "digits": "55890"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Teddy", "value": 55890}, {"label": "Jack", "value": 19415}], "diff": 36475}),
+        ({"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "45,541"}, {"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "45,541"}),
+    ],
+    "exit": [
+        ({"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "52,413"}, {"k": "barmodel", "mode": "partwhole", "whole": 52413, "parts": [18265, "?"], "answer": 34148}),
+        ({"k": "pvchart", "digits": "10000"}, {"k": "numberline", "from": 3400, "to": 10000, "step": 100, "labels": [3456, 3500, 4000, 10000], "open": True, "jumps": [[3456, 3460, "+ 4"], [3460, 3500, "+ 40"], [3500, 4000, "+ 500"], [4000, 10000, "+ 6,000"]]}),
+    ],
+})
+# ---- end best tools ----

@@ -328,3 +328,84 @@ L["warm4_guides"] = [
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]):   # render_site.py reads each warm-up box's note from warm4[i]["guide"]
     _w["guide"] = _g
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 7, "row": 8}, {"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}, {"k": "countingstick", "step": 7}],
+        [{"k": "convert", "pair": "min-s", "rows": [1, 2]}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "min"}, "bottom": {"from": 0, "to": 120, "step": 60, "label": "s"}}, {"k": "ratiotable", "rows": ["min", "s"], "pairs": [[1, 60], [2, 120]]}],
+        [{"k": "decimalgrid", "grid": 100, "shaded": 63}, {"k": "pvchart", "digits": "0.63", "cols": ["O", "t", "h"]}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 2, "labels": "ends", "marks": ["0.63"]}],
+        [{"k": "column", "op": "+", "a": "456", "b": "375"}, {"k": "base10", "a": 456, "b": 375, "op": "+"}, {"k": "pvchart", "digits": 456, "cols": ["H", "T", "O"]}],
+    ],
+    "prereq": [
+        [{"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "end": True, "hide": True}, {"k": "angle", "deg": 90}, {"k": "clock", "time": "12:00", "to": "12:15"}],
+        [{"k": "numberline", "from": 0, "to": 200, "step": 10, "labels": [0, 90, 180], "jumps": [[0, 90, "+ 90"], [90, 180, "+ 90"]]}, {"k": "pvchart", "digits": "90"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [90, 90], "answer": 180}],
+        [{"k": "angle", "deg": 130}, {"k": "protractor", "deg": 130}],
+    ],
+    "ido": [
+        [{"k": "turns", "start": "up", "turn": "full", "dir": "clockwise", "end": True}, {"k": "angle", "deg": 360}, {"k": "protractor", "deg": 180, "protractor": True}],
+        [{"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "end": True}, {"k": "angle", "deg": 90}, {"k": "protractor", "deg": 90}],
+        [{"k": "turns", "start": "up", "turn": "three-quarter", "dir": "clockwise", "end": True}, {"k": "angle", "deg": 180, "split": 90}, {"k": "protractor", "deg": 180}],
+    ],
+    "wedo": [
+        [{"k": "turns", "start": "up", "turn": "half", "dir": "clockwise", "end": True}, {"k": "angle", "deg": 180}, {"k": "protractor", "deg": 180}],
+        [{"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "end": True, "around": ["north", "east", "south", "west"]}, {"k": "angle", "deg": 90}, {"k": "clock", "time": "12:00", "to": "12:15"}],
+        [{"k": "clock", "time": "12:00", "to": "12:15"}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "end": True}, {"k": "angle", "deg": 90}],
+        [{"k": "angle", "deg": 135}, {"k": "protractor", "deg": 135}, {"k": "numberline", "from": 0, "to": 360, "step": 45, "labels": [0, 90, 180, 360], "marks": [45, 135, 200]}],
+    ],
+    "youdo": [
+        [{"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "end": True}, {"k": "angle", "deg": 90}, {"k": "clock", "time": "12:00", "to": "12:15"}],
+        [{"k": "clock", "time": "12:00", "to": "12:45"}, {"k": "turns", "start": "up", "turn": "three-quarter", "dir": "clockwise", "end": True}, {"k": "angle", "deg": 270}],
+        [{"k": "turns", "start": "right", "turn": "half", "dir": "clockwise", "end": True, "around": ["north", "east", "south", "west"]}, {"k": "angle", "deg": 180}, {"k": "clock", "time": "12:00", "to": "12:30"}],
+        [{"k": "angle", "deg": 45}, {"k": "protractor", "deg": 45}],
+        [{"k": "clock", "time": "12:00", "to": "12:30"}, {"k": "turns", "start": "up", "turn": "half", "dir": "clockwise", "end": True}, {"k": "angle", "deg": 180}],
+        [{"k": "turns", "start": "up", "turn": "three-quarter", "dir": "clockwise", "end": True}, {"k": "angle", "deg": 270}, {"k": "clock", "time": "12:00", "to": "12:45"}],
+        [{"k": "turns", "start": "up", "turn": 3, "dir": "clockwise", "end": True}, {"k": "angle", "deg": 270, "split": 90}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": ["90°", "180°"], "answer": "270°"}],
+        [{"k": "turns", "start": "up", "turn": "full", "dir": "clockwise", "end": True}, {"k": "angle", "deg": 180}, {"k": "protractor", "deg": 180}],
+    ],
+    "exit": [
+        [{"k": "angle", "deg": 89}, {"k": "protractor", "deg": 89}],
+        [{"k": "turns", "start": "up", "turn": "three-quarter", "dir": "clockwise", "end": True, "around": ["north", "east", "south", "west"]}, {"k": "angle", "deg": 270}, {"k": "clock", "time": "12:00", "to": "12:45"}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}, {"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}),
+        ({"k": "convert", "pair": "min-s", "rows": [1, 2]}, [{"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "min"}, "bottom": {"from": 0, "to": 120, "step": 60, "label": "s"}}, {"k": "convert", "pair": "min-s", "rows": [1, 2]}]),
+        ({"k": "pvchart", "digits": "0.63", "cols": ["O", "t", "h"]}, {"k": "decimalgrid", "grid": 100, "shaded": 63}),
+        ([{"k": "base10", "a": 456, "b": 375, "op": "+"}, {"k": "pvchart", "digits": 456, "cols": ["H", "T", "O"]}], {"k": "numberline", "from": 456, "to": 831, "open": True, "jumps": [[456, 831, "+375"]]}),
+    ],
+    "prereq": [
+        ({"k": "clock", "time": "12:00", "to": "12:15"}, {"k": "clock", "time": "12:00", "to": "12:15"}),
+        ([{"k": "base10", "a": 90, "b": 90, "op": "+"}, {"k": "pvchart", "digits": "90"}], {"k": "numberline", "from": 0, "to": 200, "step": 10, "labels": [0, 90, 180], "jumps": [[0, 90, "+ 90"], [90, 180, "+ 90"]]}),
+        ({"k": "angle", "deg": 130}, {"k": "angle", "deg": 130}),
+    ],
+    "ido": [
+        ({"k": "angle", "deg": 360}, {"k": "turns", "start": "up", "turn": "full", "dir": "clockwise", "end": True}),
+        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "end": True}, {"k": "angle", "deg": 90}),
+        ({"k": "angle", "deg": 180, "split": 90}, {"k": "turns", "start": "up", "turn": "three-quarter", "dir": "clockwise", "end": True}),
+    ],
+    "wedo": [
+        ({"k": "angle", "deg": 180}, {"k": "turns", "start": "up", "turn": "half", "dir": "clockwise", "end": True}),
+        ({"k": "clock", "time": "12:00", "to": "12:15"}, {"k": "clock", "time": "12:00", "to": "12:15"}),
+        ({"k": "clock", "time": "12:00", "to": "12:15"}, {"k": "clock", "time": "12:00", "to": "12:15"}),
+        ({"k": "angle", "deg": 135}, {"k": "numberline", "from": 0, "to": 360, "step": 45, "labels": [0, 90, 180, 360], "marks": [45, 135, 200]}),
+    ],
+    "youdo": [
+        ({"k": "angle", "deg": 90}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "end": True}),
+        ({"k": "angle", "deg": 270}, {"k": "clock", "time": "12:00", "to": "12:45"}),
+        ({"k": "angle", "deg": 180}, {"k": "turns", "start": "right", "turn": "half", "dir": "clockwise", "end": True, "around": ["north", "east", "south", "west"]}),
+        ({"k": "angle", "deg": 45}, {"k": "angle", "deg": 120}),
+        ({"k": "angle", "deg": 180}, {"k": "clock", "time": "12:00", "to": "12:30"}),
+        ({"k": "turns", "start": "up", "turn": "three-quarter", "dir": "clockwise", "end": True}, {"k": "turns", "start": "up", "turn": "full", "dir": "clockwise", "end": True}),
+        ({"k": "turns", "start": "up", "turn": 1, "dir": "clockwise", "end": True}, {"k": "turns", "start": "up", "turn": 2, "dir": "clockwise", "end": True}),
+        ({"k": "angle", "deg": 180}, {"k": "turns", "start": "up", "turn": "full", "dir": "clockwise", "end": True}),
+    ],
+    "exit": [
+        ({"k": "angle", "deg": 89}, {"k": "angle", "deg": 91}),
+        ({"k": "clock", "time": "12:00", "to": "12:45"}, {"k": "turns", "start": "up", "turn": "three-quarter", "dir": "clockwise", "end": True, "around": ["north", "east", "south", "west"]}),
+    ],
+})
+# ---- end best tools ----

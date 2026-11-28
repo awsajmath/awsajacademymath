@@ -465,3 +465,84 @@ L["warm4_guides"] = [
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]):   # render_site.py reads each warm-up box's note from warm4[i]["guide"]
     _w["guide"] = _g
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 8, "row": 7}, {"k": "array", "rows": 7, "cols": 8, "split": 5, "showTotal": True}, {"k": "countingstick", "step": 8}],
+        [{"k": "hundred", "multiples": 4, "window": [1, 40]}, {"k": "multchart", "col": 4}, {"k": "countingstick", "step": 4}],
+        [{"k": "column", "op": "+", "a": "470", "b": "299", "mode": "steps"}, {"k": "base10", "a": 470, "b": 299, "op": "+"}, {"k": "pvchart", "digits": 470, "cols": ["H", "T", "O"]}],
+        [{"k": "clock", "time": "5:05", "to": "5:45"}, {"k": "timeline", "start": "5:05", "end": "5:45", "ticks": 5}],
+    ],
+    "prereq": [
+        [{"k": "pvchart", "digits": 35, "cols": ["Th", "H", "T", "O"]}, {"k": "column", "op": "x", "a": "100", "b": "35"}, {"k": "numberline", "from": 30, "to": 40, "step": 1, "labels": "ends", "marks": [35]}],
+        [{"k": "array", "rows": 3, "cols": 4, "showTotal": True}, {"k": "areamodel", "a": 1, "b": 12, "split": "place"}, {"k": "multchart", "col": 4, "hit": [3, 4]}],
+        [{"k": "barmodel", "mode": "equal", "groups": 12, "each": 1497, "total": "?"}, {"k": "barbuilder", "story": "A plane flies 1,497 miles. It makes 12 flights. Which operation? + − × ÷", "target": {"mode": "equal", "groups": 12, "each": 1497, "total": "?"}}],
+    ],
+    "ido": [
+        [{"k": "barmodel", "mode": "equal", "groups": 12, "each": 1497, "total": "?"}, {"k": "barbuilder", "story": "A plane flies 1,497 miles in one flight. It makes 12 flights. How far does it fly?", "target": {"mode": "equal", "groups": 12, "each": 1497, "total": "?"}}, {"k": "column", "op": "×", "a": "1497", "b": "12", "mode": "steps"}],
+        [{"k": "numberline", "from": 3600, "to": 3700, "step": 10, "labels": "ends", "jumps": [[3700, 3663, "− 37"]], "marks": [3663]}, {"k": "column", "op": "-", "a": "3700", "b": "37", "mode": "steps"}, {"k": "pvchart", "digits": "3700"}],
+        [{"k": "column", "op": "×", "a": "152", "b": "6", "mode": "steps"}, {"k": "areamodel", "a": 152, "b": 6, "split": "place"}, {"k": "barmodel", "mode": "equal", "groups": 6, "each": 152, "total": "?", "answer": 912}],
+    ],
+    "wedo": [
+        [{"k": "numberline", "from": 2200, "to": 2300, "step": 10, "labels": "ends", "jumps": [[2300, 2277, "− 23"]], "marks": [2277]}, {"k": "column", "op": "-", "a": "2300", "b": "23", "mode": "steps"}, {"k": "pvchart", "digits": "2300"}],
+        [{"k": "numberline", "from": 4300, "to": 4350, "step": 5, "labels": "ends", "jumps": [[4300, 4343, "+ 43"]], "marks": [4343]}, {"k": "column", "op": "+", "a": "4300", "b": "43", "mode": "steps"}, {"k": "pvchart", "digits": "4300"}],
+        [{"k": "column", "op": "×", "a": "121", "b": "3", "mode": "steps"}, {"k": "areamodel", "a": 121, "b": 3, "split": "place"}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 121, "total": "?", "answer": 363}],
+        [{"k": "barmodel", "mode": "equal", "groups": 12, "each": 85, "total": "?"}, {"k": "barbuilder", "story": "12 children raise QR 85 each. 8 children raise QR 40 each. How much do they raise altogether?", "target": {"mode": "equal", "groups": 12, "each": 85, "total": "?"}}, {"k": "column", "op": "+", "a": "1020", "b": "320", "mode": "steps"}],
+    ],
+    "youdo": [
+        [{"k": "numberline", "from": 4000, "to": 4100, "step": 10, "labels": "ends", "jumps": [[4100, 4059, "− 41"]], "marks": [4059]}, {"k": "column", "op": "-", "a": "4100", "b": "41", "mode": "steps"}, {"k": "pvchart", "digits": "4100"}],
+        [{"k": "numberline", "from": 3100, "to": 3200, "step": 10, "labels": "ends", "jumps": [[3200, 3168, "− 32"]], "marks": [3168]}, {"k": "column", "op": "-", "a": "3200", "b": "32", "mode": "steps"}, {"k": "pvchart", "digits": "3200"}],
+        [{"k": "barmodel", "mode": "equal", "groups": 5, "each": 134, "total": "?"}, {"k": "barbuilder", "story": "134 dinners a day. How many in 5 days?", "target": {"mode": "equal", "groups": 5, "each": 134, "total": "?"}}, {"k": "column", "op": "×", "a": "134", "b": "5", "mode": "steps"}],
+        [{"k": "numberline", "from": 20900, "to": 21000, "step": 10, "labels": "ends", "jumps": [[21000, 20979, "− 21"]], "marks": [20979]}, {"k": "column", "op": "-", "a": "21000", "b": "21", "mode": "steps"}, {"k": "pvchart", "digits": "21000"}],
+        [{"k": "column", "op": "×", "a": "235", "b": "2", "mode": "steps"}, {"k": "areamodel", "a": 235, "b": 2, "split": "place"}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 235, "total": "?", "answer": 470}],
+        [{"k": "barmodel", "mode": "equal", "groups": 16, "each": 26, "total": 416}, {"k": "barbuilder", "story": "26 × 15 = 390. Use this to work out 26 × 16.", "target": {"mode": "equal", "groups": 16, "each": 26, "total": 416}}, {"k": "column", "op": "+", "a": "390", "b": "26", "mode": "steps"}],
+        [{"k": "numberline", "from": 4400, "to": 4500, "step": 10, "labels": "ends", "jumps": [[4500, 4455, "− 45"]], "marks": [4455]}, {"k": "column", "op": "-", "a": "4500", "b": "45", "mode": "steps"}, {"k": "pvchart", "digits": "4500"}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Truck", "value": 5289}, {"label": "Train", "value": 4488}]}, {"k": "barbuilder", "story": "A truck goes 123 km a day for 43 days. A train goes 132 km a day for 34 days. Which goes further? How much further?", "target": {"mode": "compare", "bars": [{"label": "Truck", "value": 5289}, {"label": "Train", "value": 4488}]}}, {"k": "column", "op": "×", "a": "123", "b": "43", "mode": "steps"}],
+    ],
+    "exit": [
+        [{"k": "numberline", "from": 5000, "to": 5100, "step": 10, "labels": "ends", "jumps": [[5100, 5049, "− 51"]], "marks": [5049]}, {"k": "column", "op": "-", "a": "5100", "b": "51", "mode": "steps"}, {"k": "pvchart", "digits": "5100"}],
+        [{"k": "column", "op": "+", "a": "39474", "b": "1462", "mode": "steps"}, {"k": "barbuilder", "story": "1,462 × 27 = 39,474. Use it to work out 1,462 × 28.", "target": {"mode": "equal", "groups": 28, "each": 1462, "total": "?"}}, {"k": "pvchart", "digits": "39474"}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 7, "cols": 8, "split": 5, "showTotal": True}, {"k": "array", "rows": 7, "cols": 8, "split": 5, "showTotal": True}),
+        ({"k": "hundred", "multiples": 4, "window": [1, 40]}, {"k": "hundred", "multiples": 4, "window": [1, 40]}),
+        ([{"k": "base10", "a": 470, "b": 299, "op": "+"}, {"k": "pvchart", "digits": 470, "cols": ["H", "T", "O"]}], {"k": "numberline", "from": 450, "to": 800, "step": 50, "labels": "all", "jumps": [[470, 770, "+ 300"], [770, 769, "− 1"]]}),
+        ({"k": "clock", "time": "5:05", "to": "5:45"}, [{"k": "timeline", "start": "5:05", "end": "5:45", "ticks": 5}, {"k": "clock", "time": "5:05", "to": "5:45"}]),
+    ],
+    "prereq": [
+        ({"k": "pvchart", "digits": 35, "cols": ["Th", "H", "T", "O"]}, {"k": "pvchart", "digits": 35, "cols": ["Th", "H", "T", "O"]}),
+        ({"k": "array", "rows": 3, "cols": 4, "showTotal": True}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}),
+        ({"k": "barmodel", "mode": "equal", "groups": 12, "each": 1497, "total": "?"}, {"k": "barmodel", "mode": "equal", "groups": 12, "each": 1497, "total": "?"}),
+    ],
+    "ido": [
+        ({"k": "barmodel", "mode": "equal", "groups": 12, "each": 1497, "total": "?"}, {"k": "barmodel", "mode": "equal", "groups": 12, "each": 1497, "total": "?"}),
+        ({"k": "pvchart", "digits": "3700"}, {"k": "numberline", "from": 3600, "to": 3700, "step": 10, "labels": "ends", "jumps": [[3700, 3663, "− 37"]], "marks": [3663]}),
+        ({"k": "column", "op": "×", "a": "152", "b": "6", "mode": "steps"}, {"k": "barmodel", "mode": "equal", "groups": 6, "each": 152, "total": "?", "answer": 912}),
+    ],
+    "wedo": [
+        ({"k": "pvchart", "digits": "2300"}, {"k": "numberline", "from": 2200, "to": 2300, "step": 10, "labels": "ends", "jumps": [[2300, 2277, "− 23"]], "marks": [2277]}),
+        ({"k": "pvchart", "digits": "4300"}, {"k": "numberline", "from": 4300, "to": 4350, "step": 5, "labels": "ends", "jumps": [[4300, 4343, "+ 43"]], "marks": [4343]}),
+        ({"k": "column", "op": "×", "a": "121", "b": "3", "mode": "steps"}, {"k": "column", "op": "×", "a": "363", "b": "4", "mode": "steps"}),
+        ({"k": "barmodel", "mode": "equal", "groups": 12, "each": 85, "total": "?"}, {"k": "barmodel", "mode": "equal", "groups": 12, "each": 85, "total": "?"}),
+    ],
+    "youdo": [
+        ({"k": "pvchart", "digits": "4100"}, {"k": "numberline", "from": 4000, "to": 4100, "step": 10, "labels": "ends", "jumps": [[4100, 4059, "− 41"]], "marks": [4059]}),
+        ({"k": "pvchart", "digits": "3200"}, {"k": "numberline", "from": 3100, "to": 3200, "step": 10, "labels": "ends", "jumps": [[3200, 3168, "− 32"]], "marks": [3168]}),
+        ({"k": "barmodel", "mode": "equal", "groups": 5, "each": 134, "total": "?"}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 134, "total": "?"}),
+        ({"k": "numberline", "from": 20900, "to": 21000, "step": 10, "labels": "ends", "jumps": [[21000, 20979, "− 21"]], "marks": [20979]}, {"k": "numberline", "from": 20900, "to": 21000, "step": 10, "labels": "ends", "jumps": [[21000, 20979, "− 21"]], "marks": [20979]}),
+        ({"k": "column", "op": "×", "a": "235", "b": "2", "mode": "steps"}, {"k": "column", "op": "×", "a": "470", "b": "4", "mode": "steps"}),
+        ({"k": "barmodel", "mode": "equal", "groups": 16, "each": 26, "total": 416}, {"k": "barmodel", "mode": "equal", "groups": 16, "each": 26, "total": 416}),
+        ({"k": "pvchart", "digits": "4500"}, {"k": "barmodel", "mode": "partwhole", "whole": 4500, "parts": [45, "?"], "answer": 4455}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Truck", "value": 5289}, {"label": "Train", "value": 4488}]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Truck", "value": 5289}, {"label": "Train", "value": 4488}]}),
+    ],
+    "exit": [
+        ({"k": "numberline", "from": 5000, "to": 5100, "step": 10, "labels": "ends", "jumps": [[5100, 5049, "− 51"]], "marks": [5049]}, {"k": "numberline", "from": 5000, "to": 5100, "step": 10, "labels": "ends", "jumps": [[5100, 5049, "− 51"]], "marks": [5049]}),
+        ({"k": "column", "op": "+", "a": "39474", "b": "1462", "mode": "steps"}, {"k": "barmodel", "mode": "equal", "groups": 28, "each": 1462, "total": "?"}),
+    ],
+})
+# ---- end best tools ----

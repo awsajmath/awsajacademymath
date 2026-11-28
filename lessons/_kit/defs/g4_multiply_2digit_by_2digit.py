@@ -355,3 +355,78 @@ L["warm4_guides"] = [
                      ["Number line 0 to 2 in QR 0.10: jump 0.50, 0.50, 0.50, 0.10."], "“100 dirhams make QR 1.”",
                      [{"k": "coins", "coins": [50, 50, 50, 10]}])),
 ]
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "hit": [7, 9]}, {"k": "array", "rows": 7, "cols": 9, "showTotal": True, "split": 5}, {"k": "column", "op": "x", "a": "7", "b": "9"}],
+        [{"k": "clock", "time": "3:40", "to": "4:15"}, {"k": "timeline", "start": "3:40", "end": "4:15", "ticks": 5}, {"k": "numberline", "from": 0, "to": 35, "open": True, "jumps": [[0, 20, "20 min"], [20, 35, "15 min"]]}],
+        [{"k": "numberline", "from": 6740, "to": 6750, "step": 1, "labels": "all", "marks": [6749]}, {"k": "pvchart", "digits": 6749}],
+        [{"k": "coins", "coins": [50, 50, 50, 10], "total": False}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [50, 50, 50, 10], "unit": "dh", "answer": 160}],
+    ],
+    "prereq": [
+        [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "210"}, {"k": "areamodel", "a": 7, "b": 30, "split": "place"}, {"k": "arrowcards", "n": 210, "split": True}],
+        [{"k": "column", "op": "x", "a": "47", "b": "3"}, {"k": "areamodel", "a": 47, "b": 3, "split": "place"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "47"}],
+        [{"k": "column", "op": "+", "a": "560", "b": "84"}, {"k": "pvchart", "digits": "560"}, {"k": "base10", "a": 560, "b": 84, "op": "+"}],
+    ],
+    "ido": [
+        [{"k": "column", "op": "x", "a": "32", "b": "21"}, {"k": "areamodel", "a": 32, "b": 21, "split": "place"}, {"k": "grid", "cols": 14, "rows": 8}],
+        [{"k": "column", "op": "x", "a": "28", "b": "41"}, {"k": "areamodel", "a": 28, "b": 41, "split": "place"}, {"k": "grid", "cols": 14, "rows": 8}],
+    ],
+    "wedo": [
+        [{"k": "column", "op": "x", "a": "35", "b": "23"}, {"k": "areamodel", "a": 35, "b": 23, "split": "place"}, {"k": "grid", "cols": 14, "rows": 8}],
+        [{"k": "column", "op": "x", "a": "52", "b": "16"}, {"k": "areamodel", "a": 52, "b": 16, "split": "place"}, {"k": "grid", "cols": 14, "rows": 8}],
+    ],
+    "youdo": [
+        [{"k": "multchart", "hit": [8, 7]}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "560"}, {"k": "array", "rows": 8, "cols": 7, "showTotal": True}],
+        [{"k": "column", "op": "x", "a": "31", "b": "12"}, {"k": "areamodel", "a": 31, "b": 12, "split": "place"}, {"k": "grid", "cols": 14, "rows": 8}],
+        [{"k": "column", "op": "x", "a": "24", "b": "12"}, {"k": "areamodel", "a": 24, "b": 12, "split": "place"}, {"k": "grid", "cols": 14, "rows": 8}],
+        [{"k": "column", "op": "x", "a": "45", "b": "32"}, {"k": "areamodel", "a": 45, "b": 32, "split": "place"}, {"k": "grid", "cols": 14, "rows": 8}],
+        [{"k": "column", "op": "x", "a": "67", "b": "24"}, {"k": "areamodel", "a": 67, "b": 24, "split": "place"}, {"k": "grid", "cols": 14, "rows": 8}],
+        [{"k": "column", "op": "x", "a": "36", "b": "24"}, {"k": "areamodel", "a": 36, "b": 24, "split": "place"}, {"k": "grid", "cols": 36, "rows": 4}],
+        [{"k": "column", "op": "x", "a": "52", "b": "28"}, {"k": "areamodel", "a": 52, "b": 28, "split": "place"}, {"k": "grid", "cols": 14, "rows": 8}],
+        [{"k": "column", "op": "x", "a": "356", "b": "47"}, {"k": "areamodel", "a": 356, "b": 47, "split": "place"}, {"k": "grid", "cols": 16, "rows": 8}],
+    ],
+    "exit": [
+        [{"k": "column", "op": "x", "a": "23", "b": "14"}, {"k": "areamodel", "a": 23, "b": 14, "split": "place"}, {"k": "grid", "cols": 14, "rows": 8}],
+        [{"k": "column", "op": "x", "a": "47", "b": "63"}, {"k": "areamodel", "a": 47, "b": 63, "split": "place"}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 7, "cols": 9, "showTotal": True, "split": 5}, {"k": "array", "rows": 7, "cols": 9, "showTotal": True, "split": 5}),
+        ({"k": "clock", "time": "3:40", "to": "4:15"}, [{"k": "timeline", "start": "3:40", "end": "4:15", "ticks": 5}, {"k": "clock", "time": "3:40", "to": "4:15"}]),
+        ({"k": "pvchart", "digits": 6749}, {"k": "numberline", "from": 6740, "to": 6750, "step": 1, "labels": "all", "marks": [6745, 6749]}),
+        ({"k": "coins", "coins": [50, 50, 50, 10]}, {"k": "coins", "coins": [50, 50, 50, 10], "total": False}),
+    ],
+    "prereq": [
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "210"}, {"k": "numberline", "from": 0, "to": 210, "step": 30, "labels": "all"}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "47"}, [{"k": "areamodel", "a": 47, "b": 3, "split": "place"}, {"k": "array", "rows": 3, "cols": 47, "showTotal": True}]),
+        ([{"k": "base10", "a": 560, "b": 84, "op": "+"}, {"k": "pvchart", "digits": "560"}], {"k": "column", "op": "+", "a": "560", "b": "84"}),
+    ],
+    "ido": [
+        ({"k": "grid", "cols": 14, "rows": 8}, {"k": "column", "op": "x", "a": "32", "b": "21"}),
+        ({"k": "column", "op": "x", "a": "28", "b": "41"}, {"k": "column", "op": "x", "a": "28", "b": "41"}),
+    ],
+    "wedo": [
+        ({"k": "grid", "cols": 14, "rows": 8}, {"k": "column", "op": "x", "a": "35", "b": "23"}),
+        ({"k": "grid", "cols": 14, "rows": 8}, {"k": "column", "op": "x", "a": "52", "b": "16"}),
+    ],
+    "youdo": [
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": "560"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "560"}),
+        ({"k": "grid", "cols": 14, "rows": 8}, {"k": "column", "op": "x", "a": "31", "b": "12"}),
+        ({"k": "grid", "cols": 14, "rows": 8}, {"k": "column", "op": "x", "a": "24", "b": "12"}),
+        ({"k": "grid", "cols": 14, "rows": 8}, {"k": "column", "op": "x", "a": "45", "b": "32"}),
+        ({"k": "grid", "cols": 14, "rows": 8}, {"k": "column", "op": "x", "a": "67", "b": "24"}),
+        ({"k": "column", "op": "x", "a": "36", "b": "24"}, [{"k": "areamodel", "a": 36, "b": 24, "split": "place"}, {"k": "array", "rows": 4, "cols": 36, "showTotal": True}]),
+        ({"k": "grid", "cols": 14, "rows": 8}, {"k": "column", "op": "x", "a": "52", "b": "28"}),
+        ({"k": "array", "rows": 8, "cols": 16, "showTotal": True}, [{"k": "areamodel", "a": 356, "b": 47, "split": "place"}, {"k": "array", "rows": 8, "cols": 16, "showTotal": True}]),
+    ],
+    "exit": [
+        ({"k": "grid", "cols": 14, "rows": 8}, {"k": "column", "op": "x", "a": "23", "b": "14"}),
+        ({"k": "column", "op": "x", "a": "47", "b": "63"}, {"k": "column", "op": "x", "a": "47", "b": "63"}),
+    ],
+})
+# ---- end best tools ----

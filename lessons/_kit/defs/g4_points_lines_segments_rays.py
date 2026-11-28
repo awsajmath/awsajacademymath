@@ -319,3 +319,84 @@ L["warm4_guides"] = [
                   "“1 quarter is 1 of 4 equal groups.”", [{"k": "equalgroups", "groups": 4, "each": 5, "total": 20}, {"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": "?", "answer": 5}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 9, "hit": [6, 9]}, {"k": "array", "rows": 9, "cols": 6, "showTotal": True}, {"k": "countingstick", "step": 9}],
+        [{"k": "decimalgrid", "grid": 100, "shaded": 30, "show": "hidden"}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.3"}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 2, "labels": "ends", "marks": ["0.3"]}],
+        [{"k": "column", "op": "-", "a": 702, "b": 358}, {"k": "base10", "a": 702, "b": 358, "op": "-"}, {"k": "pvchart", "digits": "702"}],
+        [{"k": "equalgroups", "groups": 4, "each": 5, "total": 20}, {"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": "?", "answer": 5}, {"k": "sharemat", "total": 20, "groups": 4, "mode": "share", "answer": 5}],
+    ],
+    "prereq": [
+        [{"k": "shapes2d", "shapes": ["hexagon"], "show": ["sides", "vertices"]}, {"k": "geoboard", "size": 5}],
+        [{"k": "shapes2d", "shapes": ["pentagon"], "show": ["sides", "vertices"]}, {"k": "geoboard", "size": 5}],
+        [{"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 8, "object": "stick"}, {"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all", "marks": [8]}],
+    ],
+    "ido": [
+        [{"k": "coordgrid", "xmax": 6, "ymax": 2, "points": [[1, 1, "C"], [5, 1, "D"]]}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 8, "object": "stick"}, {"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all", "marks": [8]}],
+        [{"k": "coordgrid", "xmax": 6, "ymax": 2, "points": [[1, 1, "P"], [5, 1, "Q"]]}, {"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 6, "object": "stick"}],
+        [{"k": "coordgrid", "xmax": 7, "ymax": 3, "points": [[1, 1, "A"], [5, 2, "B"]]}, {"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 6, "object": "stick"}],
+    ],
+    "wedo": [
+        [{"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 8, "object": "stick"}, {"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all", "marks": [8]}],
+        [{"k": "coordgrid", "xmax": 7, "ymax": 3, "points": [[1, 2, "C"], [5, 1, "D"]]}, {"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 6, "object": "stick"}],
+        [{"k": "shapes2d", "shape": "rectangle", "show": ["sides", "vertices"]}, {"k": "geoboard", "size": 5}],
+        [{"k": "coordgrid", "xmax": 6, "ymax": 2, "points": [[1, 1, "G"], [5, 1, "H"]]}, {"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 6, "object": "stick"}],
+    ],
+    "youdo": [
+        [{"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 8, "object": "stick"}, {"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all", "marks": [8]}],
+        [{"k": "coordgrid", "xmax": 6, "ymax": 2, "points": [[1, 1, "E"], [5, 1, "F"]]}, {"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 6, "object": "stick"}],
+        [{"k": "coordgrid", "xmax": 7, "ymax": 3, "points": [[1, 2, "E"], [6, 1, "F"]]}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 8, "object": "stick"}, {"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all", "marks": [8]}],
+        [{"k": "coordgrid", "xmax": 6, "ymax": 2, "points": [[0, 2, "G"], [5, 0, "H"]]}, {"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 6, "object": "stick"}],
+        [{"k": "coordgrid", "xmax": 7, "ymax": 3, "points": [[2, 1, "J"], [5, 2, "K"]]}, {"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 6, "object": "stick"}],
+        [{"k": "shapes2d", "shapes": ["square", "triangle"], "show": ["sides"]}, {"k": "geoboard", "size": 5}],
+        [{"k": "angle", "deg": 80}, {"k": "protractor", "deg": 80}],
+        [{"k": "coordgrid", "xmax": 7, "ymax": 3, "points": [[0, 1, "M"], [3, 2, "N"], [6, 1, "P"]]}, {"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 6, "object": "stick"}],
+    ],
+    "exit": [
+        [{"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 8, "object": "stick"}, {"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all", "marks": [8]}],
+        [{"k": "coordgrid", "xmax": 6, "ymax": 2, "points": [[1, 0, "R"], [5, 1, "S"]]}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 8, "object": "stick"}, {"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all", "marks": [8]}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 9, "cols": 6, "split": 5, "showTotal": True}, {"k": "array", "rows": 9, "cols": 6, "split": 5, "showTotal": True}),
+        ({"k": "decimalgrid", "grid": 100, "shaded": 30, "show": "hidden"}, {"k": "decimalgrid", "grid": 100, "shaded": 30, "show": "hidden"}),
+        ([{"k": "base10", "a": 702, "b": 358, "op": "-"}, {"k": "pvchart", "digits": "702"}], {"k": "numberline", "from": 350, "to": 710, "step": 10, "labels": "ends", "open": True, "jumps": [[358, 400, "42"], [400, 700, "300"], [700, 702, "2"]]}),
+        ([{"k": "fractionofset", "total": 20, "num": 1, "den": 4}, {"k": "equalgroups", "groups": 4, "each": 5, "total": 20}], {"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": "?", "answer": 5}),
+    ],
+    "prereq": [
+        ({"k": "shapes2d", "shapes": ["hexagon"], "show": ["sides", "vertices"]}, {"k": "shapes2d", "shapes": ["hexagon"], "show": ["sides", "vertices"]}),
+        ({"k": "shapes2d", "shapes": ["pentagon"], "show": ["sides", "vertices"]}, {"k": "shapes2d", "shapes": ["pentagon"], "show": ["sides", "vertices"]}),
+        ({"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 8, "object": "stick"}, {"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all", "marks": [8]}),
+    ],
+    "ido": [
+        ({"k": "coordgrid", "xmax": 6, "ymax": 2, "points": [[1, 1, "C"], [5, 1, "D"]]}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 8, "object": "stick"}),
+        ({"k": "coordgrid", "xmax": 6, "ymax": 2, "points": [[1, 1, "P"], [5, 1, "Q"]]}, {"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 6, "object": "stick"}),
+        ({"k": "coordgrid", "xmax": 7, "ymax": 3, "points": [[1, 1, "A"], [5, 2, "B"]]}, {"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 6, "object": "stick"}),
+    ],
+    "wedo": [
+        ({"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 8, "object": "stick"}, {"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all", "marks": [8]}),
+        ({"k": "coordgrid", "xmax": 7, "ymax": 3, "points": [[1, 2, "C"], [5, 1, "D"]]}, {"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 6, "object": "stick"}),
+        ({"k": "shapes2d", "shape": "rectangle", "show": ["sides", "vertices"]}, [{"k": "symmetry", "shape": "rectangle", "line": "vertical"}, {"k": "shapes2d", "shape": "rectangle", "show": ["sides", "vertices"]}]),
+        ({"k": "coordgrid", "xmax": 6, "ymax": 2, "points": [[1, 1, "G"], [5, 1, "H"]]}, {"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 6, "object": "stick"}),
+    ],
+    "youdo": [
+        ({"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 8, "object": "stick"}, {"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all", "marks": [8]}),
+        ({"k": "coordgrid", "xmax": 6, "ymax": 2, "points": [[1, 1, "E"], [5, 1, "F"]]}, {"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 6, "object": "stick"}),
+        ({"k": "coordgrid", "xmax": 7, "ymax": 3, "points": [[1, 2, "E"], [6, 1, "F"]]}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 8, "object": "stick"}),
+        ({"k": "coordgrid", "xmax": 6, "ymax": 2, "points": [[0, 2, "G"], [5, 0, "H"]]}, {"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 6, "object": "stick"}),
+        ({"k": "coordgrid", "xmax": 7, "ymax": 3, "points": [[2, 1, "J"], [5, 2, "K"]]}, {"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 6, "object": "stick"}),
+        ({"k": "shapes2d", "shapes": ["square", "triangle"], "show": ["sides"]}, [{"k": "symmetry", "shape": "square", "line": "vertical"}, {"k": "shapes2d", "shapes": ["square", "triangle"], "show": ["sides"]}]),
+        ({"k": "angle", "deg": 80}, {"k": "protractor", "deg": 80}),
+        ({"k": "coordgrid", "xmax": 7, "ymax": 3, "points": [[0, 1, "M"], [3, 2, "N"], [6, 1, "P"]]}, {"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 6, "object": "stick"}),
+    ],
+    "exit": [
+        ({"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 8, "object": "stick"}, {"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all", "marks": [8]}),
+        ({"k": "coordgrid", "xmax": 6, "ymax": 2, "points": [[1, 0, "R"], [5, 1, "S"]]}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 8, "object": "stick"}),
+    ],
+})
+# ---- end best tools ----

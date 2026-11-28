@@ -353,3 +353,84 @@ L["warm4_guides"] = [
                    "“Count on from the biggest coin.”", [{"k": "coins", "coins": [25, 25, 25, 10, 5], "grade": "Grade 4"}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "array", "rows": 6, "cols": 8, "showTotal": True}, {"k": "areamodel", "a": 6, "b": 8, "split": "place"}, {"k": "multchart", "col": 8, "hit": [6, 8]}],
+        [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4723}, {"k": "arrowcards", "n": 4723, "split": True}, {"k": "numberline", "from": 4000, "to": 5000, "step": 100, "labels": "ends", "marks": [4723]}],
+        [{"k": "column", "op": "-", "a": 524, "b": 267}, {"k": "base10", "a": 524, "b": 267, "op": "-"}, {"k": "pvchart", "digits": "524"}],
+        [{"k": "coins", "coins": [25, 25, 25, 10, 5], "grade": "Grade 4"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [25, 25, 25, 10, 5], "unit": "dh", "answer": 90}],
+    ],
+    "prereq": [
+        [{"k": "array", "rows": 3, "cols": 5, "showTotal": True}, {"k": "factorpairs", "n": 15}, {"k": "multchart", "col": 5, "hit": [3, 5]}],
+        [{"k": "equalgroups", "groups": 7, "each": 4, "total": 30, "remainder": 2}, {"k": "barmodel", "mode": "equal", "groups": 7, "each": 4, "total": 30}, {"k": "sharemat", "total": 30, "groups": 7, "mode": "share", "answer": 4}],
+        [{"k": "array", "rows": 1, "cols": 13, "showTotal": True}, {"k": "factorpairs", "n": 13}, {"k": "areamodel", "a": 1, "b": 13, "split": "place"}],
+    ],
+    "ido": [
+        [{"k": "array", "rows": 1, "cols": 14, "showTotal": True}, {"k": "factorpairs", "n": 14}, {"k": "multchart", "col": 12, "upTo": 12}],
+        [{"k": "sorter"}, {"k": "multchart", "col": 3, "upTo": 12}],
+        [{"k": "array", "rows": 1, "cols": 16, "showTotal": True}, {"k": "factorpairs", "n": 16}, {"k": "multchart", "col": 12, "upTo": 12}],
+    ],
+    "wedo": [
+        [{"k": "array", "rows": 1, "cols": 10, "showTotal": True}, {"k": "factorpairs", "n": 10}, {"k": "multchart", "col": 10, "upTo": 12}],
+        [{"k": "sorter"}, {"k": "multchart", "col": 6, "upTo": 12}],
+        [{"k": "array", "rows": 3, "cols": 3, "showTotal": True}, {"k": "factorpairs", "n": 9}, {"k": "multchart", "col": 3, "hit": [3, 3]}],
+        [{"k": "equalgroups", "groups": 5, "each": 4, "total": 20}, {"k": "array", "rows": 5, "cols": 4, "showTotal": True}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 4, "total": 20}],
+    ],
+    "youdo": [
+        [{"k": "array", "rows": 1, "cols": 6, "showTotal": True}, {"k": "factorpairs", "n": 6}, {"k": "multchart", "col": 6, "upTo": 12}],
+        [{"k": "sorter"}, {"k": "multchart", "col": 2, "upTo": 12}],
+        [{"k": "multchart", "col": 3, "upTo": 12}, {"k": "countingstick", "step": 3}],
+        [{"k": "array", "rows": 1, "cols": 22, "showTotal": True}, {"k": "factorpairs", "n": 22}, {"k": "multchart", "col": 12, "upTo": 12}],
+        [{"k": "multchart", "col": 6, "upTo": 12}, {"k": "factorpairs", "n": 30}, {"k": "array", "rows": 5, "cols": 6, "showTotal": True}],
+        [{"k": "array", "rows": 1, "cols": 27, "showTotal": True}, {"k": "factorpairs", "n": 27}, {"k": "multchart", "col": 12, "upTo": 12}],
+        [{"k": "barmodel", "mode": "share", "total": 32, "groups": 8, "each": "?", "answer": 4}, {"k": "barbuilder", "story": "Huda has 32 dates and 40 apricots. Huda puts them into bags so every bag is the same, with none left over. What is the greatest number of bags? What is in each bag?", "target": {"mode": "share", "total": 32, "groups": 8, "each": "?", "answer": 4}}],
+        [{"k": "array", "rows": 3, "cols": 15, "showTotal": True}, {"k": "factorpairs", "n": 45}, {"k": "areamodel", "a": 3, "b": 15, "split": "place"}],
+    ],
+    "exit": [
+        [{"k": "array", "rows": 1, "cols": 20, "showTotal": True}, {"k": "factorpairs", "n": 20}, {"k": "multchart", "col": 12, "upTo": 12}],
+        [{"k": "array", "rows": 1, "cols": 28, "showTotal": True}, {"k": "factorpairs", "n": 28}, {"k": "multchart", "col": 12, "upTo": 12}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 6, "cols": 8, "showTotal": True}, {"k": "array", "rows": 6, "cols": 8, "showTotal": True}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4723}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 4723}),
+        ([{"k": "base10", "a": 524, "b": 267, "op": "-"}, {"k": "pvchart", "digits": "524"}], {"k": "column", "op": "-", "a": 524, "b": 267}),
+        ({"k": "coins", "coins": [25, 25, 25, 10, 5], "grade": "Grade 4"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [25, 25, 25, 10, 5], "unit": "dh", "answer": 90}),
+    ],
+    "prereq": [
+        ({"k": "array", "rows": 3, "cols": 5, "showTotal": True}, {"k": "factorpairs", "n": 15}),
+        ({"k": "equalgroups", "groups": 7, "each": 4, "total": 30, "remainder": 2}, {"k": "barmodel", "mode": "equal", "groups": 7, "each": 4, "total": 30}),
+        ({"k": "array", "rows": 1, "cols": 13, "showTotal": True}, {"k": "array", "rows": 1, "cols": 13, "showTotal": True}),
+    ],
+    "ido": [
+        ({"k": "array", "rows": 1, "cols": 14, "showTotal": True}, {"k": "multchart", "col": 12, "upTo": 12}),
+        ({"k": "sorter"}, {"k": "multchart", "col": 3, "upTo": 12}),
+        ({"k": "array", "rows": 1, "cols": 16, "showTotal": True}, {"k": "multchart", "col": 12, "upTo": 12}),
+    ],
+    "wedo": [
+        ({"k": "array", "rows": 1, "cols": 10, "showTotal": True}, {"k": "multchart", "col": 10, "upTo": 12}),
+        ({"k": "sorter"}, {"k": "multchart", "col": 6, "upTo": 12}),
+        ({"k": "array", "rows": 3, "cols": 3, "showTotal": True}, {"k": "array", "rows": 2, "cols": 5, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 5, "each": 4, "total": 20}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 4, "total": 20}),
+    ],
+    "youdo": [
+        ({"k": "array", "rows": 1, "cols": 6, "showTotal": True}, {"k": "multchart", "col": 6, "upTo": 12}),
+        ({"k": "sorter"}, {"k": "multchart", "col": 2, "upTo": 12}),
+        ({"k": "multchart", "col": 3, "upTo": 12}, {"k": "multchart", "col": 5, "upTo": 12}),
+        ({"k": "array", "rows": 1, "cols": 22, "showTotal": True}, {"k": "multchart", "col": 12, "upTo": 12}),
+        ({"k": "array", "rows": 5, "cols": 6, "showTotal": True}, {"k": "multchart", "col": 6, "upTo": 12}),
+        ({"k": "array", "rows": 1, "cols": 27, "showTotal": True}, {"k": "multchart", "col": 12, "upTo": 12}),
+        ({"k": "barmodel", "mode": "share", "total": 32, "groups": 8, "each": "?", "answer": 4}, {"k": "barmodel", "mode": "share", "total": 32, "groups": 8, "each": "?", "answer": 4}),
+        ({"k": "array", "rows": 3, "cols": 15, "showTotal": True}, {"k": "factorpairs", "n": 45}),
+    ],
+    "exit": [
+        ({"k": "array", "rows": 1, "cols": 20, "showTotal": True}, {"k": "multchart", "col": 12, "upTo": 12}),
+        ({"k": "array", "rows": 1, "cols": 28, "showTotal": True}, {"k": "multchart", "col": 12, "upTo": 12}),
+    ],
+})
+# ---- end best tools ----

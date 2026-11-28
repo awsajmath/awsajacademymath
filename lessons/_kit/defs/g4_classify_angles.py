@@ -306,3 +306,80 @@ _warm_guides(L, [
                     ["Draw 756 as hundreds, tens and ones.", "Cross out 389, exchanging as you go.", "Count what is left: 367."], "“We exchange, then take away. 756 − 389 = 367.”",
                     [{"k": "column", "op": "-", "a": 756, "b": 389}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 756}])),
 ])
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 25, "total": "?", "answer": 100}, {"k": "barbuilder", "story": "4 × 25 =", "target": {"mode": "equal", "groups": 4, "each": 25, "total": "?", "answer": 100}}, {"k": "column", "op": "x", "a": "4", "b": "25"}],
+        [{"k": "numberline", "from": 600, "to": 700, "step": 10, "labels": [600, 650, 700], "marks": [682]}, {"k": "pvchart", "digits": 682}],
+        [{"k": "decimalgrid", "grid": 10, "shaded": 3}, {"k": "pvchart", "cols": ["O", "t"], "digits": "0.3"}, {"k": "fractionbar", "den": 10, "shaded": 3}],
+        [{"k": "column", "op": "-", "a": 756, "b": 389}, {"k": "base10", "a": 756, "b": 389, "op": "-"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 756}],
+    ],
+    "prereq": [
+        [{"k": "angle", "deg": 90}, {"k": "protractor", "deg": 90}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}],
+        [{"k": "angle", "deg": 180}, {"k": "protractor", "deg": 180}, {"k": "turns", "start": "up", "turn": "half", "dir": "clockwise"}],
+        [{"k": "protractor", "deg": 50}, {"k": "angle", "deg": 50}],
+    ],
+    "ido": [
+        [{"k": "protractor", "deg": 40}, {"k": "angle", "deg": 40}],
+        [{"k": "protractor", "deg": 130}, {"k": "angle", "deg": 130}],
+        [{"k": "angle", "deg": 250}, {"k": "protractor", "deg": 250}],
+    ],
+    "wedo": [
+        [{"k": "protractor", "deg": 130}, {"k": "angle", "deg": 130}],
+        [{"k": "angle", "deg": 160}, {"k": "protractor", "deg": 160}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}],
+        [{"k": "numberline", "from": 0, "to": 360, "step": 30, "labels": [0, 90, 180, 360], "marks": [12, 89, 91, 199]}, {"k": "sorter", "items": ["12°", "91°", "199°", "89°"], "groups": ["acute", "obtuse", "reflex"]}, {"k": "angle", "deg": 89}],
+    ],
+    "youdo": [
+        [{"k": "protractor", "deg": 70}, {"k": "angle", "deg": 70}],
+        [{"k": "protractor", "deg": 145}, {"k": "angle", "deg": 145}],
+        [{"k": "protractor", "deg": 120}, {"k": "angle", "deg": 120}, {"k": "numberline", "from": 0, "to": 360, "step": 30, "labels": [0, 90, 180, 360], "marks": [45, 120, 300]}],
+        [{"k": "grid", "cols": 12, "rows": 5}, {"k": "protractor", "deg": 90}, {"k": "angle", "deg": 90}],
+        [{"k": "protractor", "deg": 121}, {"k": "angle", "deg": 121}, {"k": "shapes2d", "shapes": ["trapezoid"], "show": ["angles"]}],
+        [{"k": "protractor", "deg": 105}, {"k": "angle", "deg": 105}, {"k": "numberline", "from": 0, "to": 360, "step": 30, "labels": [0, 90, 180, 360], "marks": [85, 90, 105, 190]}],
+        [{"k": "grid", "cols": 12, "rows": 5}, {"k": "array", "rows": 5, "cols": 12, "showTotal": True}, {"k": "areatiles", "cols": 12, "rows": 5}],
+        [{"k": "protractor", "deg": 93}, {"k": "angle", "deg": 93}, {"k": "numberline", "from": 80, "to": 100, "step": 1, "labels": [80, 90, 100], "jumps": [[90, 93, "+3"]]}],
+    ],
+    "exit": [
+        [{"k": "shapes2d", "shapes": ["square", "hexagon", "right triangle", "parallelogram", "equilateral triangle", "pentagon"], "show": ["angles"]}, {"k": "geoboard", "size": 5}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 25, "cols": 4, "showTotal": True}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 25, "total": "?", "answer": 100}),
+        ({"k": "numberline", "from": 600, "to": 700, "step": 10, "labels": [600, 650, 700], "marks": [682]}, {"k": "pvchart", "digits": 682}),
+        ({"k": "fractionbar", "den": 10, "shaded": 3}, {"k": "fractionbar", "den": 10, "shaded": 3}),
+        ([{"k": "base10", "a": 756, "b": 389, "op": "-"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 756}], {"k": "column", "op": "-", "a": 756, "b": 389}),
+    ],
+    "prereq": [
+        ({"k": "angle", "deg": 90}, {"k": "protractor", "deg": 90}),
+        ({"k": "angle", "deg": 180}, {"k": "angle", "deg": 180}),
+        ({"k": "protractor", "deg": 50}, {"k": "angle", "deg": 50}),
+    ],
+    "ido": [
+        ({"k": "protractor", "deg": 40}, {"k": "angle", "deg": 40}),
+        ({"k": "protractor", "deg": 130}, {"k": "angle", "deg": 130}),
+        ({"k": "angle", "deg": 250}, {"k": "protractor", "deg": 250}),
+    ],
+    "wedo": [
+        ({"k": "angle", "deg": 130}, {"k": "angle", "deg": 130}),
+        ({"k": "angle", "deg": 160}, {"k": "angle", "deg": 90}),
+        ({"k": "numberline", "from": 0, "to": 360, "step": 30, "labels": [0, 90, 180, 360], "marks": [12, 89, 91, 199]}, {"k": "numberline", "from": 0, "to": 360, "step": 30, "labels": [0, 90, 180, 360], "marks": [12, 89, 91, 199]}),
+    ],
+    "youdo": [
+        ({"k": "protractor", "deg": 70}, {"k": "angle", "deg": 70}),
+        ({"k": "protractor", "deg": 145}, {"k": "angle", "deg": 145}),
+        ({"k": "numberline", "from": 0, "to": 360, "step": 30, "labels": [0, 90, 180, 360], "marks": [45, 120, 300]}, {"k": "numberline", "from": 0, "to": 360, "step": 30, "labels": [0, 90, 180, 360], "marks": [45, 120, 300]}),
+        ({"k": "angle", "deg": 45}, {"k": "grid", "cols": 12, "rows": 5}),
+        ([{"k": "symmetry", "shape": "trapezoid", "line": "vertical"}, {"k": "shapes2d", "shapes": ["trapezoid"], "show": ["angles"]}], {"k": "angle", "deg": 121}),
+        ({"k": "numberline", "from": 0, "to": 360, "step": 30, "labels": [0, 90, 180, 360], "marks": [85, 90, 105, 190]}, {"k": "protractor", "deg": 105}),
+        ({"k": "shapes2d", "shapes": ["hexagon", "right triangle"], "show": ["angles"]}, {"k": "grid", "cols": 12, "rows": 5}),
+        ({"k": "angle", "deg": 93}, {"k": "numberline", "from": 80, "to": 100, "step": 1, "labels": [80, 90, 100], "jumps": [[90, 93, "+3"]]}),
+    ],
+    "exit": [
+        ({"k": "shapes2d", "shapes": ["square", "hexagon", "right triangle", "parallelogram", "equilateral triangle", "pentagon"], "show": ["angles"]}, {"k": "shapes2d", "shapes": ["square", "hexagon", "right triangle", "parallelogram", "equilateral triangle", "pentagon"], "show": ["angles"]}),
+    ],
+})
+# ---- end best tools ----

@@ -250,3 +250,84 @@ L["warm4_guides"] = [
          watch="Writing 8 or 32. Response: “Check: 4 × 9 = 36.”", tools=[{"k": "equalgroups", "groups": 4, "each": 9, "total": 36}],
          support=SP(["Share 36 counters into 4 cups, 1 at a time.", "Count 1 cup: 9."], ["Draw 4 circles and share 36 dots.", "Or draw a 4 by 9 array."], "“Divide means share equally.”", [{"k": "equalgroups", "groups": 4, "each": 9, "total": 36}])),
 ]
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 9, "hit": [7, 9]}, {"k": "array", "rows": 9, "cols": 7, "showTotal": True}, {"k": "countingstick", "step": 9}],
+        [{"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": 83950}, {"k": "arrowcards", "n": 83950, "split": True}, {"k": "numberline", "from": 83900, "to": 84100, "step": 50, "labels": "all", "marks": [84050]}],
+        [{"k": "column", "op": "+", "a": 600, "b": 350}, {"k": "base10", "a": 600, "b": 350, "op": "+"}, {"k": "pvchart", "digits": "600"}],
+        [{"k": "equalgroups", "groups": 4, "each": 9, "total": 36}, {"k": "barmodel", "mode": "share", "total": 36, "groups": 4, "each": "?", "answer": 9}, {"k": "sharemat", "total": 36, "groups": 4, "mode": "share", "answer": 9}],
+    ],
+    "prereq": [
+        [{"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "100000"}, {"k": "numberline", "from": 100000, "to": 200000, "step": 10000, "labels": "ends", "marks": [100000]}, {"k": "arrowcards", "n": 100000, "split": True}],
+        [{"k": "numberline", "from": 0, "to": 10000, "step": 1000, "labels": "all"}, {"k": "pvchart", "digits": "10,000"}, {"k": "barmodel", "mode": "share", "total": 10000, "groups": 2, "each": "?", "answer": 5000}],
+        [{"k": "numberline", "from": 0, "to": 1000000, "step": 100000, "labels": "all"}, {"k": "pvchart", "digits": "1,000,000"}, {"k": "barmodel", "mode": "share", "total": 1000000, "groups": 10, "each": "?", "answer": 100000}],
+    ],
+    "ido": [
+        [{"k": "numberline", "from": 0, "to": 1000000, "step": 100000, "labels": "all"}, {"k": "countingstick", "step": 100000, "from": 0}, {"k": "pvchart", "digits": 100000}],
+        [{"k": "numberline", "from": 200000, "to": 400000, "step": 20000, "labels": "all"}, {"k": "estimateline", "from": 200000, "to": 400000, "n": "?", "at": 260000, "half": True, "ticks": "all"}, {"k": "pvchart", "digits": 260000}],
+        [{"k": "numberline", "from": 60000, "to": 70000, "step": 2000, "labels": "all"}, {"k": "estimateline", "from": 60000, "to": 70000, "n": "?", "at": 64000, "half": True, "ticks": "all"}, {"k": "pvchart", "digits": 64000}],
+    ],
+    "wedo": [
+        [{"k": "numberline", "from": 4000, "to": 5000, "step": 250, "labels": "all"}, {"k": "zoomline", "n": 4250, "from": 4000, "to": 5000, "levels": 1}, {"k": "barmodel", "mode": "equal", "total": 1000, "groups": 4, "each": "?", "answer": 250}],
+        [{"k": "numberline", "from": 30000, "to": 40000, "step": 1000, "labels": "all"}, {"k": "estimateline", "from": 30000, "to": 40000, "n": "?", "at": 35500, "half": True, "ticks": "all"}, {"k": "pvchart", "digits": 35500}],
+        [{"k": "numberline", "from": 0, "to": 1000000, "step": 200000, "labels": "all"}, {"k": "estimateline", "from": 0, "to": 1000000, "n": "?", "at": 600000, "half": True, "ticks": "all"}, {"k": "pvchart", "digits": 600000}],
+        [{"k": "numberline", "from": 400000, "to": 500000, "step": 10000, "labels": "all"}, {"k": "estimateline", "from": 400000, "to": 500000, "n": "?", "at": 450000, "half": True, "ticks": "all"}, {"k": "pvchart", "digits": 450000}],
+    ],
+    "youdo": [
+        [{"k": "numberline", "from": 0, "to": 100000, "step": 10000, "labels": "all"}, {"k": "estimateline", "from": 0, "to": 100000, "n": "?", "at": 70000, "half": True, "ticks": "all"}, {"k": "pvchart", "digits": 70000}],
+        [{"k": "numberline", "from": 0, "to": 1000000, "step": 100000, "labels": "all"}, {"k": "estimateline", "from": 0, "to": 1000000, "n": "?", "at": 400000, "half": True, "ticks": "all"}, {"k": "pvchart", "digits": 400000}],
+        [{"k": "numberline", "from": 500000, "to": 600000, "step": 10000, "labels": "all"}, {"k": "pvchart", "digits": 530000}, {"k": "countingstick", "step": 10000, "from": 500000}],
+        [{"k": "numberline", "from": 0, "to": 1000000, "step": 250000, "labels": "all"}, {"k": "estimateline", "from": 0, "to": 1000000, "n": "?", "at": 750000, "half": True, "ticks": "all"}, {"k": "pvchart", "digits": 750000}],
+        [{"k": "numberline", "from": 0, "to": 1000000, "step": 100000, "labels": "all"}, {"k": "estimateline", "from": 0, "to": 1000000, "n": 550000, "at": 550000, "half": True, "ticks": "all"}, {"k": "pvchart", "digits": 550000}],
+        [{"k": "numberline", "from": 200000, "to": 300000, "step": 10000, "labels": "all"}, {"k": "estimateline", "from": 200000, "to": 300000, "n": "?", "at": 281000, "half": True, "ticks": "all"}, {"k": "pvchart", "digits": 281000}],
+        [{"k": "numberline", "from": 1000, "to": 2000, "step": 100, "labels": "all"}, {"k": "estimateline", "from": 1000, "to": 2000, "n": "?", "at": 1500, "half": True, "ticks": "all"}, {"k": "pvchart", "digits": 1500}],
+        [{"k": "numberline", "from": 0, "to": 100000, "step": 20000, "labels": "all"}, {"k": "countingstick", "step": 20000, "from": 0}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 20000, "total": "?", "answer": 100000}],
+    ],
+    "exit": [
+        [{"k": "numberline", "from": 0, "to": 80000, "step": 20000, "labels": "all"}, {"k": "barmodel", "mode": "equal", "total": 80000, "groups": 4, "each": "?", "answer": 20000}, {"k": "countingstick", "step": 20000, "from": 0}],
+        [{"k": "numberline", "from": 50000, "to": 60000, "step": 1000, "labels": "all"}, {"k": "estimateline", "from": 50000, "to": 60000, "n": "?", "at": 53000, "half": True, "ticks": "all"}, {"k": "pvchart", "digits": 53000}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 9, "cols": 7, "showTotal": True}, {"k": "array", "rows": 9, "cols": 7, "showTotal": True}),
+        ({"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": 83950}, {"k": "numberline", "from": 83900, "to": 84100, "step": 50, "labels": "all", "marks": [84050]}),
+        ([{"k": "base10", "a": 600, "b": 350, "op": "+"}, {"k": "pvchart", "digits": "600"}], {"k": "numberline", "from": 600, "to": 1000, "step": 50, "labels": "all", "marks": [950]}),
+        ([{"k": "sharemat", "total": 36, "groups": 4, "mode": "share", "answer": 9}, {"k": "equalgroups", "groups": 4, "each": 9, "total": 36}], {"k": "array", "rows": 4, "cols": 9, "showTotal": True}),
+    ],
+    "prereq": [
+        ({"k": "pvchart", "cols": ["HTh", "TTh", "Th", "H", "T", "O"], "digits": "100000"}, {"k": "barmodel", "mode": "share", "total": 100000, "groups": 10, "each": "?", "answer": 10000}),
+        ({"k": "barmodel", "mode": "share", "total": 10000, "groups": 2, "each": "?", "answer": 5000}, {"k": "numberline", "from": 0, "to": 10000, "step": 1000, "labels": "all", "marks": [5000]}),
+        ({"k": "pvchart", "digits": "1,000,000"}, {"k": "barmodel", "mode": "share", "total": 1000000, "groups": 10, "each": "?", "answer": 100000}),
+    ],
+    "ido": [
+        ({"k": "numberline", "from": 0, "to": 1000000, "step": 100000, "labels": "all"}, {"k": "numberline", "from": 0, "to": 1000000, "step": 100000, "labels": "all"}),
+        ({"k": "numberline", "from": 200000, "to": 400000, "step": 20000, "labels": "all", "marks": [260000]}, {"k": "numberline", "from": 200000, "to": 400000, "step": 20000, "labels": "all", "marks": [260000]}),
+        ({"k": "numberline", "from": 60000, "to": 70000, "step": 2000, "labels": "all", "marks": [64000]}, {"k": "numberline", "from": 60000, "to": 70000, "step": 2000, "labels": "all", "marks": [64000]}),
+    ],
+    "wedo": [
+        ({"k": "numberline", "from": 4000, "to": 5000, "step": 250, "labels": "all"}, {"k": "numberline", "from": 4000, "to": 5000, "step": 250, "labels": "all"}),
+        ({"k": "numberline", "from": 30000, "to": 40000, "step": 1000, "labels": "all", "marks": [35500]}, {"k": "numberline", "from": 30000, "to": 40000, "step": 1000, "labels": "all", "marks": [35500]}),
+        ({"k": "numberline", "from": 0, "to": 1000000, "step": 200000, "labels": "all", "marks": [600000]}, {"k": "numberline", "from": 0, "to": 1000000, "step": 200000, "labels": "all", "marks": [600000]}),
+        ({"k": "numberline", "from": 400000, "to": 500000, "step": 10000, "labels": "all", "marks": [450000]}, {"k": "numberline", "from": 400000, "to": 500000, "step": 10000, "labels": "all", "marks": [450000]}),
+    ],
+    "youdo": [
+        ({"k": "numberline", "from": 0, "to": 100000, "step": 10000, "labels": "all", "marks": [70000]}, {"k": "numberline", "from": 0, "to": 100000, "step": 10000, "labels": "all", "marks": [70000]}),
+        ({"k": "numberline", "from": 0, "to": 1000000, "step": 100000, "labels": "all", "marks": [400000]}, {"k": "numberline", "from": 0, "to": 1000000, "step": 100000, "labels": "all", "marks": [400000]}),
+        ({"k": "numberline", "from": 500000, "to": 600000, "step": 10000, "labels": "all"}, {"k": "numberline", "from": 500000, "to": 600000, "step": 10000, "labels": "all"}),
+        ({"k": "numberline", "from": 0, "to": 1000000, "step": 250000, "labels": "all", "marks": [750000]}, {"k": "numberline", "from": 0, "to": 1000000, "step": 250000, "labels": "all", "marks": [750000]}),
+        ({"k": "numberline", "from": 0, "to": 1000000, "step": 100000, "labels": "all", "marks": [550000]}, {"k": "numberline", "from": 0, "to": 1000000, "step": 100000, "labels": "all"}),
+        ({"k": "numberline", "from": 200000, "to": 300000, "step": 10000, "labels": "all", "marks": [281000]}, {"k": "numberline", "from": 200000, "to": 300000, "step": 10000, "labels": "all", "marks": [281000]}),
+        ({"k": "numberline", "from": 1000, "to": 2000, "step": 100, "labels": "all", "marks": [1500]}, {"k": "numberline", "from": 1000, "to": 2000, "step": 100, "labels": "all", "marks": [1500]}),
+        ({"k": "numberline", "from": 0, "to": 100000, "step": 20000, "labels": "all", "marks": [100000]}, {"k": "numberline", "from": 0, "to": 100000, "step": 20000, "labels": "all", "marks": [100000]}),
+    ],
+    "exit": [
+        ({"k": "numberline", "from": 0, "to": 80000, "step": 20000, "labels": "all"}, {"k": "numberline", "from": 0, "to": 80000, "step": 20000, "labels": "all"}),
+        ({"k": "numberline", "from": 50000, "to": 60000, "step": 1000, "labels": "all", "marks": [53000]}, {"k": "numberline", "from": 50000, "to": 60000, "step": 1000, "labels": "all", "marks": [53000]}),
+    ],
+})
+# ---- end best tools ----

@@ -276,3 +276,83 @@ L["warm4_guides"] = [
 for w, g in zip(L["warm4"], L["warm4_guides"]):
     w["guide"] = g
 
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 6, "hit": [7, 6]}, {"k": "array", "rows": 7, "cols": 6, "showTotal": True}, {"k": "countingstick", "step": 6}],
+        [{"k": "column", "op": "-", "a": 500, "b": 125}, {"k": "base10", "a": 500, "b": 125, "op": "-"}, {"k": "pvchart", "digits": 500}],
+        [{"k": "fractionlines", "dens": [6], "marks": ["2/6", "5/6"]}, {"k": "fractionstrips", "dens": [1, 6], "line": "2/6"}, {"k": "fractionbar", "den": 6, "shaded": 2}],
+        [{"k": "numberline", "from": 4600, "to": 4700, "step": 10, "labels": [4600, 4650, 4700], "marks": [4682]}, {"k": "pvchart", "digits": "4,682"}],
+    ],
+    "prereq": [
+        [{"k": "angle", "deg": 90}, {"k": "protractor", "deg": 90}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}],
+        [{"k": "angle", "deg": 180}, {"k": "protractor", "deg": 180}, {"k": "turns", "start": "up", "turn": "half", "dir": "clockwise"}],
+        [{"k": "numberline", "from": 30, "to": 90, "step": 5}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [35, "?"]}, {"k": "pvchart", "digits": "90"}],
+    ],
+    "ido": [
+        [{"k": "angle", "deg": 90, "split": 45}, {"k": "protractor", "deg": 90}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}],
+        [{"k": "angle", "deg": 90, "split": 35}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [35, "?"]}, {"k": "protractor", "deg": 90}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [5, "?"]}, {"k": "barbuilder", "story": "Find the missing lengths a and b.", "target": {"mode": "partwhole", "whole": 10, "parts": [5, "?"]}}, {"k": "grid", "cols": 12, "rows": 10}],
+    ],
+    "wedo": [
+        [{"k": "barmodel", "mode": "share", "total": 36, "groups": 4, "each": "?"}, {"k": "barbuilder", "story": "The perimeter of the square is 36 cm. Find the length of 1 side.", "target": {"mode": "share", "total": 36, "groups": 4, "each": "?"}}],
+        [{"k": "patternblocks", "set": "blocks"}, {"k": "angle", "deg": 120, "split": 60}, {"k": "protractor", "deg": 120}],
+        [{"k": "shapes2d", "shapes": ["rectangle"]}, {"k": "geoboard", "size": 5}, {"k": "grid", "cols": 9, "rows": 4}],
+        [{"k": "angle", "deg": 90, "split": 45}, {"k": "protractor", "deg": 90}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}],
+    ],
+    "youdo": [
+        [{"k": "angle", "deg": 90, "split": 60}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [60, "?"]}, {"k": "protractor", "deg": 90}],
+        [{"k": "shapes2d", "shapes": ["rectangle"]}, {"k": "geoboard", "size": 5}, {"k": "grid", "cols": 12, "rows": 5}],
+        [{"k": "angle", "deg": 90, "split": 45}, {"k": "protractor", "deg": 90}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [6, "?"]}, {"k": "barbuilder", "story": "Find the missing lengths a and b.", "target": {"mode": "partwhole", "whole": 10, "parts": [6, "?"]}}, {"k": "grid", "cols": 12, "rows": 9}],
+        [{"k": "patternblocks", "set": "blocks"}, {"k": "angle", "deg": 120, "split": 60}, {"k": "protractor", "deg": 120}],
+        [{"k": "grid", "cols": 10, "rows": 5}, {"k": "array", "rows": 5, "cols": 10, "showTotal": True}, {"k": "areatiles", "cols": 10, "rows": 5}],
+        [{"k": "grid", "cols": 10, "rows": 5}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 6, "total": 30}, {"k": "array", "rows": 5, "cols": 10, "showTotal": True}],
+        [{"k": "angle", "deg": 90, "split": 45}, {"k": "protractor", "deg": 90}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}],
+    ],
+    "exit": [
+        [{"k": "angle", "deg": 90, "split": 28}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [28, "?"]}, {"k": "protractor", "deg": 90}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 9, "parts": [4, "?"]}, {"k": "barbuilder", "story": "Find the missing lengths a and b.", "target": {"mode": "partwhole", "whole": 9, "parts": [4, "?"]}}, {"k": "grid", "cols": 11, "rows": 8}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 7, "cols": 6}, {"k": "array", "rows": 7, "cols": 6}),
+        ([{"k": "base10", "a": 500, "b": 125, "op": "-"}, {"k": "pvchart", "digits": 500}], {"k": "numberline", "from": 125, "to": 500, "open": True, "jumps": [[125, 200, "+75"], [200, 500, "+300"]]}),
+        ([{"k": "fractionstrips", "dens": [1, 6], "line": "2/6"}, {"k": "fractionbar", "den": 6, "shaded": 2}], {"k": "fractionbar", "den": 6, "shaded": 2}),
+        ({"k": "pvchart", "digits": "4,682"}, {"k": "numberline", "from": 4600, "to": 4700, "step": 10, "labels": [4600, 4650, 4700], "marks": [4682]}),
+    ],
+    "prereq": [
+        ({"k": "angle", "deg": 90}, {"k": "protractor", "deg": 90}),
+        ({"k": "angle", "deg": 180, "split": 90}, {"k": "angle", "deg": 180, "split": 90}),
+        ({"k": "numberline", "from": 30, "to": 90, "step": 5, "jumps": [[35, 40, "+5"], [40, 90, "+50"]]}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [35, "?"]}),
+    ],
+    "ido": [
+        ({"k": "angle", "deg": 90, "split": 45}, {"k": "protractor", "deg": 90}),
+        ({"k": "angle", "deg": 90, "split": 35}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [35, "?"]}),
+        ({"k": "grid", "cols": 12, "rows": 10}, {"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [5, "?"]}),
+    ],
+    "wedo": [
+        ({"k": "barmodel", "mode": "share", "total": 36, "groups": 4, "each": "?", "answer": 9}, {"k": "barmodel", "mode": "share", "total": 36, "groups": 4, "each": "?", "answer": 9}),
+        ({"k": "patternblocks", "set": "blocks", "pieces": ["triangle", "triangle"]}, {"k": "angle", "deg": 120, "split": 60}),
+        ({"k": "shapes2d", "shapes": ["rectangle"], "show": ["sides"]}, {"k": "shapes2d", "shapes": ["rectangle"], "show": ["sides"]}),
+        ({"k": "angle", "deg": 90, "split": 45}, {"k": "protractor", "deg": 90}),
+    ],
+    "youdo": [
+        ({"k": "angle", "deg": 90, "split": 60}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [60, "?"]}),
+        ({"k": "shapes2d", "shapes": ["rectangle"], "show": ["sides"]}, {"k": "shapes2d", "shapes": ["rectangle"], "show": ["sides"]}),
+        ({"k": "angle", "deg": 90, "split": 45}, {"k": "protractor", "deg": 90}),
+        ({"k": "grid", "cols": 12, "rows": 9}, {"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [6, "?"]}),
+        ({"k": "patternblocks", "set": "blocks", "pieces": ["triangle", "triangle", "triangle"]}, {"k": "angle", "deg": 120, "split": 60}),
+        ({"k": "grid", "cols": 10, "rows": 5}, {"k": "grid", "cols": 10, "rows": 5}),
+        ({"k": "shapes2d", "shapes": ["square", "equilateral triangle"]}, {"k": "shapes2d", "shapes": ["square", "equilateral triangle"]}),
+        ({"k": "angle", "deg": 90, "split": 45}, {"k": "protractor", "deg": 90}),
+    ],
+    "exit": [
+        ({"k": "angle", "deg": 90, "split": 28}, {"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [28, "?"]}),
+        ({"k": "grid", "cols": 11, "rows": 8}, {"k": "barmodel", "mode": "partwhole", "whole": 9, "parts": [4, "?"]}),
+    ],
+})
+# ---- end best tools ----

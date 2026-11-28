@@ -243,3 +243,84 @@ L["warm4_guides"] = [
 ]
 for w, g in zip(L["warm4"], L["warm4_guides"]):
     w["guide"] = g
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 7, "hit": [9, 7]}, {"k": "array", "rows": 9, "cols": 7, "showTotal": True}, {"k": "countingstick", "step": 7}],
+        [{"k": "fractionlines", "dens": [2, 6], "marks": ["1/2", "3/6"]}, {"k": "fractionstrips", "dens": [1, 2, 6], "line": "1/2"}, {"k": "fractionbar", "den": 6, "shaded": 3}],
+        [{"k": "numberline", "from": 600, "to": 700, "step": 10, "labels": [600, 650, 700], "marks": [682]}, {"k": "pvchart", "digits": 682}],
+        [{"k": "column", "op": "-", "a": 800, "b": 375}, {"k": "base10", "a": 800, "b": 375, "op": "-"}, {"k": "pvchart", "digits": 800}],
+    ],
+    "prereq": [
+        [{"k": "angle", "deg": 130, "hideDeg": True}, {"k": "protractor", "deg": 130}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}],
+        [{"k": "angle", "deg": 45, "hideDeg": True}, {"k": "protractor", "deg": 45}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}],
+        [{"k": "angle", "deg": 135, "hideDeg": True}, {"k": "protractor", "deg": 135}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [90, 45], "answer": 135}],
+    ],
+    "ido": [
+        [{"k": "angle", "deg": 70, "hideDeg": True}, {"k": "protractor", "deg": 70}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}],
+        [{"k": "angle", "deg": 90, "hideDeg": True, "split": 45}, {"k": "protractor", "deg": 90}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}],
+        [{"k": "angle", "deg": 135, "hideDeg": True, "split": 90}, {"k": "protractor", "deg": 135}],
+    ],
+    "wedo": [
+        [{"k": "angle", "deg": 165, "hideDeg": True}, {"k": "protractor", "deg": 165}, {"k": "turns", "start": "up", "turn": "half", "dir": "clockwise"}],
+        [{"k": "angle", "deg": 100, "hideDeg": True}, {"k": "protractor", "deg": 100}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}],
+        [{"k": "angle", "deg": 30, "hideDeg": True}, {"k": "protractor", "deg": 30}],
+        [{"k": "angle", "deg": 260, "hideDeg": True}, {"k": "protractor", "deg": 260}, {"k": "turns", "start": "up", "turn": "three-quarter", "dir": "clockwise"}],
+    ],
+    "youdo": [
+        [{"k": "angle", "deg": 40, "hideDeg": True}, {"k": "protractor", "deg": 40}],
+        [{"k": "angle", "deg": 120, "hideDeg": True}, {"k": "protractor", "deg": 120}],
+        [{"k": "angle", "deg": 10, "hideDeg": True}, {"k": "protractor", "deg": 10}],
+        [{"k": "angle", "deg": 80, "hideDeg": True}, {"k": "protractor", "deg": 80}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}],
+        [{"k": "angle", "deg": 150, "hideDeg": True}, {"k": "protractor", "deg": 150}],
+        [{"k": "angle", "deg": 85, "hideDeg": True}, {"k": "protractor", "deg": 85}],
+        [{"k": "angle", "deg": 170, "hideDeg": True}, {"k": "protractor", "deg": 170}, {"k": "turns", "start": "up", "turn": "half", "dir": "clockwise"}],
+        [{"k": "angle", "deg": 120, "hideDeg": True}, {"k": "protractor", "deg": 120}],
+    ],
+    "exit": [
+        [{"k": "angle", "deg": 140, "hideDeg": True}, {"k": "protractor", "deg": 140}],
+        [{"k": "angle", "deg": 30, "hideDeg": True}, {"k": "protractor", "deg": 30}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 9, "cols": 7}, {"k": "array", "rows": 9, "cols": 7}),
+        ([{"k": "fractionstrips", "dens": [1, 2, 6], "line": "1/2"}, {"k": "fractionbar", "den": 6, "shaded": 3}], {"k": "fractionbar", "den": 6, "shaded": 3}),
+        ({"k": "pvchart", "digits": 682}, {"k": "numberline", "from": 600, "to": 700, "step": 10, "labels": [600, 650, 700], "marks": [682]}),
+        ([{"k": "base10", "a": 800, "b": 375, "op": "-"}, {"k": "pvchart", "digits": 800}], {"k": "numberline", "from": 375, "to": 800, "open": True, "jumps": [[375, 400, "+25"], [400, 800, "+400"]]}),
+    ],
+    "prereq": [
+        ({"k": "angle", "deg": 130, "hideDeg": True}, {"k": "angle", "deg": 130, "hideDeg": True}),
+        ({"k": "angle", "deg": 90, "hideDeg": True, "split": 45}, {"k": "angle", "deg": 90, "hideDeg": True, "split": 45}),
+        ({"k": "angle", "deg": 135, "hideDeg": True, "split": 90}, {"k": "numberline", "from": 0, "to": 180, "step": 45, "jumps": [[0, 90, "+90"], [90, 135, "+45"]]}),
+    ],
+    "ido": [
+        ({"k": "angle", "deg": 70, "hideDeg": True}, {"k": "angle", "deg": 90, "hideDeg": True}),
+        ({"k": "angle", "deg": 90, "hideDeg": True, "split": 45}, {"k": "angle", "deg": 90, "hideDeg": True, "split": 45}),
+        ({"k": "angle", "deg": 135, "hideDeg": True, "split": 90}, {"k": "angle", "deg": 135, "hideDeg": True, "split": 90}),
+    ],
+    "wedo": [
+        ({"k": "angle", "deg": 165, "hideDeg": True}, {"k": "angle", "deg": 165, "hideDeg": True}),
+        ({"k": "angle", "deg": 100, "hideDeg": True}, {"k": "angle", "deg": 90, "hideDeg": True}),
+        ({"k": "angle", "deg": 30, "hideDeg": True}, {"k": "angle", "deg": 30, "hideDeg": True}),
+        ({"k": "angle", "deg": 260, "hideDeg": True}, {"k": "angle", "deg": 260, "hideDeg": True}),
+    ],
+    "youdo": [
+        ({"k": "angle", "deg": 40, "hideDeg": True}, {"k": "angle", "deg": 40, "hideDeg": True}),
+        ({"k": "angle", "deg": 120, "hideDeg": True}, {"k": "angle", "deg": 135, "hideDeg": True, "split": 90}),
+        ({"k": "angle", "deg": 10, "hideDeg": True}, {"k": "angle", "deg": 45, "hideDeg": True}),
+        ({"k": "angle", "deg": 80, "hideDeg": True}, {"k": "angle", "deg": 90, "hideDeg": True}),
+        ({"k": "angle", "deg": 150, "hideDeg": True}, {"k": "angle", "deg": 135, "hideDeg": True, "split": 90}),
+        ({"k": "angle", "deg": 85, "hideDeg": True}, {"k": "angle", "deg": 85, "hideDeg": True}),
+        ({"k": "angle", "deg": 170, "hideDeg": True}, {"k": "angle", "deg": 170, "hideDeg": True}),
+        ({"k": "angle", "deg": 120, "hideDeg": True}, {"k": "angle", "deg": 60, "hideDeg": True}),
+    ],
+    "exit": [
+        ({"k": "angle", "deg": 140, "hideDeg": True}, {"k": "angle", "deg": 135, "hideDeg": True, "split": 90}),
+        ({"k": "angle", "deg": 30, "hideDeg": True}, {"k": "angle", "deg": 30, "hideDeg": True}),
+    ],
+})
+# ---- end best tools ----

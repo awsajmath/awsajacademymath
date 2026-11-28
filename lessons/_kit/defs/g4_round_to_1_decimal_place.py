@@ -289,3 +289,84 @@ _warm(L, [
        support=dict(concrete=["Shade 7 of 10 strips on a tenths grid.", "Put 7 counters in the tenths column."], visual=["Draw a bar in 10 parts. Shade 7.", "Write 0.7."],
                     say="“7 out of 10 equal parts is 7 tenths: 0.7.”", tools=[{"k": "decimalgrid", "grid": 10, "shaded": 7}])),
 ])
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 7, "row": 6}, {"k": "array", "rows": 7, "cols": 6, "split": 5, "showTotal": True}, {"k": "countingstick", "step": 7}],
+        [{"k": "numberline", "from": 8, "to": 9, "step": 0.1, "decimals": 1, "labels": [8, 8.5, 9], "marks": [8.3]}, {"k": "zoomline", "n": "8.3", "from": 8, "to": 9, "levels": 1, "round": "1"}, {"k": "pvchart", "digits": "8.3"}],
+        [{"k": "column", "op": "x", "a": 34, "b": 6}, {"k": "areamodel", "a": 34, "b": 6, "split": "place"}, {"k": "array", "rows": 6, "cols": 34, "split": 30}],
+        [{"k": "decimalgrid", "shaded": 70}, {"k": "pvchart", "cols": ["O", "t"], "digits": 0.7}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 2, "labels": "ends", "marks": ["0.7"]}],
+    ],
+    "prereq": [
+        [{"k": "numberline", "from": 4.1, "to": 4.2, "step": 0.01, "decimals": 2, "labels": [4.1, 4.15, 4.2], "marks": [4.15]}, {"k": "zoomline", "n": "4.15", "from": "4.1", "to": "4.2", "levels": 2}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": 4.15}],
+        [{"k": "pvchart", "cols": ["O", "t", "h"], "digits": 12.3}, {"k": "zoomline", "n": "12.3", "from": 12, "to": 13, "levels": 1}, {"k": "decimalgrid", "shaded": 30}],
+        [{"k": "numberline", "from": 4, "to": 5, "step": 0.1, "decimals": 1, "labels": [4, 4.5, 5], "marks": [4.7]}, {"k": "zoomline", "n": "4.7", "from": 4, "to": 5, "levels": 1, "round": "1"}, {"k": "pvchart", "digits": "4.7"}],
+    ],
+    "ido": [
+        [{"k": "numberline", "from": 3.7, "to": 3.8, "step": 0.01, "decimals": 2, "labels": [3.7, 3.75, 3.8], "marks": [3.72]}, {"k": "zoomline", "n": "3.72", "from": 3, "to": 4, "levels": 2, "round": "0.1"}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": 3.72}],
+        [{"k": "numberline", "from": 3.4, "to": 3.5, "step": 0.01, "decimals": 2, "labels": [3.4, 3.45, 3.5], "marks": [3.48]}, {"k": "zoomline", "n": "3.48", "from": 3, "to": 4, "levels": 2, "round": "0.1"}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": 3.48}],
+        [{"k": "numberline", "from": 6.9, "to": 7.0, "step": 0.01, "decimals": 2, "labels": [6.9, 6.95, 7.0], "marks": [6.95]}, {"k": "zoomline", "n": "6.95", "from": 6, "to": 7, "levels": 2, "round": "0.1"}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": 6.95}],
+    ],
+    "wedo": [
+        [{"k": "numberline", "from": 5.6, "to": 5.7, "step": 0.01, "decimals": 2, "labels": [5.6, 5.65, 5.7], "marks": [5.63]}, {"k": "zoomline", "n": "5.63", "from": 5, "to": 6, "levels": 2, "round": "0.1"}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": 5.63}],
+        [{"k": "numberline", "from": 3.7, "to": 3.8, "step": 0.01, "decimals": 2, "labels": [3.7, 3.75, 3.8], "marks": [3.75]}, {"k": "zoomline", "n": "3.75", "from": 3, "to": 4, "levels": 2, "round": "0.1"}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": 3.75}],
+        [{"k": "numberline", "from": 34.0, "to": 34.1, "step": 0.01, "decimals": 2, "labels": [34.0, 34.05, 34.1], "marks": [34.04]}, {"k": "zoomline", "n": "34.04", "from": 34, "to": "34.1", "levels": 2}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": 34.04}],
+        [{"k": "numberline", "from": 10.6, "to": 10.7, "step": 0.01, "decimals": 2, "labels": [10.6, 10.65, 10.7], "marks": [10.65]}, {"k": "zoomline", "n": "10.65", "from": 10, "to": 11, "levels": 2, "round": "0.1"}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": 10.65}],
+    ],
+    "youdo": [
+        [{"k": "numberline", "from": 2.3, "to": 2.4, "step": 0.01, "decimals": 2, "labels": [2.3, 2.35, 2.4], "marks": [2.31]}, {"k": "zoomline", "n": "2.31", "from": 2, "to": 3, "levels": 2, "round": "0.1"}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": 2.31}],
+        [{"k": "numberline", "from": 8.5, "to": 8.6, "step": 0.01, "decimals": 2, "labels": [8.5, 8.55, 8.6], "marks": [8.57]}, {"k": "zoomline", "n": "8.57", "from": 8, "to": 9, "levels": 2, "round": "0.1"}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": 8.57}],
+        [{"k": "numberline", "from": 4.2, "to": 4.3, "step": 0.01, "decimals": 2, "labels": [4.2, 4.25, 4.3], "marks": [4.26]}, {"k": "zoomline", "n": "4.26", "from": "4.2", "to": "4.3", "levels": 2}, {"k": "pvchart", "digits": "4.26"}],
+        [{"k": "numberline", "from": 2.4, "to": 2.6, "step": 0.01, "decimals": 2, "labels": [2.4, 2.45, 2.5, 2.55, 2.6], "marks": [2.45, 2.54, 2.56, 2.49]}, {"k": "zoomline", "n": "2.45", "from": "2.4", "to": "2.6", "levels": 2}, {"k": "pvchart", "digits": "2.45"}],
+        [{"k": "pvchart", "cols": ["Th", "H", "T", "O", "t", "h", "th"], "digits": "3,086.157"}, {"k": "numberline", "from": 3086.1, "to": 3086.2, "step": 0.01, "decimals": 2, "labels": [3086.1, 3086.15, 3086.2], "marks": [3086.157]}],
+        [{"k": "numberline", "from": 1.6, "to": 1.7, "step": 0.01, "decimals": 2, "labels": [1.6, 1.65, 1.7], "marks": [1.68]}, {"k": "zoomline", "n": "1.68", "from": "1.6", "to": "1.7", "levels": 2}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": 1.68}],
+        [{"k": "numberline", "from": 4.2, "to": 4.4, "step": 0.01, "decimals": 2, "labels": [4.2, 4.25, 4.3, 4.35, 4.4], "marks": [4.25, 4.34]}, {"k": "zoomline", "n": "4.25", "from": "4.2", "to": "4.4", "levels": 2}, {"k": "pvchart", "digits": "4.25"}],
+        [{"k": "numberline", "from": 9.9, "to": 10.0, "step": 0.01, "decimals": 2, "labels": [9.9, 9.95, 10.0], "marks": [9.96]}, {"k": "zoomline", "n": "9.96", "from": "9.9", "to": 10, "levels": 2}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": 9.96}],
+    ],
+    "exit": [
+        [{"k": "numberline", "from": 6.5, "to": 6.6, "step": 0.01, "decimals": 2, "labels": [6.5, 6.55, 6.6], "marks": [6.51]}, {"k": "zoomline", "n": "6.51", "from": 6, "to": 7, "levels": 2, "round": "0.1"}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": 6.51}],
+        [{"k": "numberline", "from": 8.4, "to": 8.5, "step": 0.01, "decimals": 2, "labels": [8.4, 8.45, 8.5], "marks": [8.45]}, {"k": "zoomline", "n": "8.45", "from": 8, "to": 9, "levels": 2, "round": "0.1"}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": 8.45}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 7, "cols": 6, "split": 5, "showTotal": True}, {"k": "array", "rows": 7, "cols": 6, "split": 5, "showTotal": True}),
+        ([{"k": "zoomline", "n": "8.3", "from": 8, "to": 9, "levels": 1, "round": "1"}, {"k": "numberline", "from": 8, "to": 9, "step": 0.1, "decimals": 1, "labels": [8, 8.5, 9], "marks": [8.3]}], {"k": "numberline", "from": 8, "to": 9, "step": 0.1, "decimals": 1, "labels": [8, 8.5, 9], "marks": [8.3]}),
+        ({"k": "array", "rows": 6, "cols": 34, "split": 30}, [{"k": "areamodel", "a": 34, "b": 6, "split": "place"}, {"k": "array", "rows": 6, "cols": 34, "split": 30}]),
+        ({"k": "fractionbar", "den": 10, "shaded": 7}, {"k": "fractionbar", "den": 10, "shaded": 7}),
+    ],
+    "prereq": [
+        ([{"k": "zoomline", "n": "4.15", "from": "4.1", "to": "4.2", "levels": 2}, {"k": "numberline", "from": 4.1, "to": 4.2, "step": 0.01, "decimals": 2, "labels": [4.1, 4.15, 4.2], "marks": [4.15]}], {"k": "numberline", "from": 4.1, "to": 4.2, "step": 0.01, "decimals": 2, "labels": [4.1, 4.15, 4.2], "marks": [4.15]}),
+        ({"k": "pvchart", "cols": ["O", "t", "h"], "digits": 12.3}, {"k": "decimalgrid", "shaded": 30}),
+        ([{"k": "zoomline", "n": "4.7", "from": 4, "to": 5, "levels": 1, "round": "1"}, {"k": "numberline", "from": 4, "to": 5, "step": 0.1, "decimals": 1, "labels": [4, 4.5, 5], "marks": [4.7]}], {"k": "numberline", "from": 4, "to": 5, "step": 0.1, "decimals": 1, "labels": [4, 4.5, 5], "marks": [4.7]}),
+    ],
+    "ido": [
+        ([{"k": "zoomline", "n": "3.72", "from": 3, "to": 4, "levels": 2, "round": "0.1"}, {"k": "numberline", "from": 3.7, "to": 3.8, "step": 0.01, "decimals": 2, "labels": [3.7, 3.75, 3.8], "marks": [3.72]}], {"k": "numberline", "from": 3.7, "to": 3.8, "step": 0.01, "decimals": 2, "labels": [3.7, 3.75, 3.8], "marks": [3.72]}),
+        ([{"k": "zoomline", "n": "3.48", "from": 3, "to": 4, "levels": 2, "round": "0.1"}, {"k": "numberline", "from": 3.4, "to": 3.5, "step": 0.01, "decimals": 2, "labels": [3.4, 3.45, 3.5], "marks": [3.48]}], {"k": "numberline", "from": 3.4, "to": 3.5, "step": 0.01, "decimals": 2, "labels": [3.4, 3.45, 3.5], "marks": [3.48]}),
+        ([{"k": "zoomline", "n": "6.95", "from": 6, "to": 7, "levels": 2, "round": "0.1"}, {"k": "numberline", "from": 6.9, "to": 7.0, "step": 0.01, "decimals": 2, "labels": [6.9, 6.95, 7.0], "marks": [6.95]}], {"k": "numberline", "from": 6.9, "to": 7.0, "step": 0.01, "decimals": 2, "labels": [6.9, 6.95, 7.0], "marks": [6.95]}),
+    ],
+    "wedo": [
+        ([{"k": "zoomline", "n": "5.63", "from": 5, "to": 6, "levels": 2, "round": "0.1"}, {"k": "numberline", "from": 5.6, "to": 5.7, "step": 0.01, "decimals": 2, "labels": [5.6, 5.65, 5.7], "marks": [5.63]}], {"k": "numberline", "from": 5.6, "to": 5.7, "step": 0.01, "decimals": 2, "labels": [5.6, 5.65, 5.7], "marks": [5.63]}),
+        ([{"k": "zoomline", "n": "3.75", "from": 3, "to": 4, "levels": 2, "round": "0.1"}, {"k": "numberline", "from": 3.7, "to": 3.8, "step": 0.01, "decimals": 2, "labels": [3.7, 3.75, 3.8], "marks": [3.75]}], {"k": "numberline", "from": 3.7, "to": 3.8, "step": 0.01, "decimals": 2, "labels": [3.7, 3.75, 3.8], "marks": [3.75]}),
+        ([{"k": "zoomline", "n": "34.04", "from": 34, "to": "34.1", "levels": 2}, {"k": "numberline", "from": 34.0, "to": 34.1, "step": 0.01, "decimals": 2, "labels": [34.0, 34.05, 34.1], "marks": [34.04]}], {"k": "numberline", "from": 34.0, "to": 34.1, "step": 0.01, "decimals": 2, "labels": [34.0, 34.05, 34.1], "marks": [34.04]}),
+        ([{"k": "zoomline", "n": "10.65", "from": 10, "to": 11, "levels": 2, "round": "0.1"}, {"k": "numberline", "from": 10.6, "to": 10.7, "step": 0.01, "decimals": 2, "labels": [10.6, 10.65, 10.7], "marks": [10.65]}], {"k": "numberline", "from": 10.6, "to": 10.7, "step": 0.01, "decimals": 2, "labels": [10.6, 10.65, 10.7], "marks": [10.65]}),
+    ],
+    "youdo": [
+        ([{"k": "zoomline", "n": "2.31", "from": 2, "to": 3, "levels": 2, "round": "0.1"}, {"k": "numberline", "from": 2.3, "to": 2.4, "step": 0.01, "decimals": 2, "labels": [2.3, 2.35, 2.4], "marks": [2.31]}], {"k": "numberline", "from": 2.3, "to": 2.4, "step": 0.01, "decimals": 2, "labels": [2.3, 2.35, 2.4], "marks": [2.31]}),
+        ([{"k": "zoomline", "n": "8.57", "from": 8, "to": 9, "levels": 2, "round": "0.1"}, {"k": "numberline", "from": 8.5, "to": 8.6, "step": 0.01, "decimals": 2, "labels": [8.5, 8.55, 8.6], "marks": [8.57]}], {"k": "numberline", "from": 8.5, "to": 8.6, "step": 0.01, "decimals": 2, "labels": [8.5, 8.55, 8.6], "marks": [8.57]}),
+        ([{"k": "zoomline", "n": "4.26", "from": "4.2", "to": "4.3", "levels": 2}, {"k": "numberline", "from": 4.2, "to": 4.3, "step": 0.01, "decimals": 2, "labels": [4.2, 4.25, 4.3], "marks": [4.26]}], {"k": "numberline", "from": 4.2, "to": 4.3, "step": 0.01, "decimals": 2, "labels": [4.2, 4.25, 4.3], "marks": [4.26]}),
+        ([{"k": "zoomline", "n": "2.45", "from": "2.4", "to": "2.6", "levels": 2}, {"k": "numberline", "from": 2.4, "to": 2.6, "step": 0.01, "decimals": 2, "labels": [2.4, 2.45, 2.5, 2.55, 2.6], "marks": [2.45, 2.54, 2.56, 2.49]}], {"k": "numberline", "from": 2.4, "to": 2.6, "step": 0.01, "decimals": 2, "labels": [2.4, 2.45, 2.5, 2.55, 2.6], "marks": [2.45, 2.54, 2.56, 2.49]}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O", "t", "h", "th"], "digits": "3,086.157"}, {"k": "numberline", "from": 3086.1, "to": 3086.2, "step": 0.01, "decimals": 2, "labels": [3086.1, 3086.15, 3086.2], "marks": [3086.157]}),
+        ([{"k": "zoomline", "n": "1.68", "from": "1.6", "to": "1.7", "levels": 2}, {"k": "numberline", "from": 1.6, "to": 1.7, "step": 0.01, "decimals": 2, "labels": [1.6, 1.65, 1.7], "marks": [1.68]}], {"k": "numberline", "from": 1.6, "to": 1.7, "step": 0.01, "decimals": 2, "labels": [1.6, 1.65, 1.7], "marks": [1.68]}),
+        ([{"k": "zoomline", "n": "4.25", "from": "4.2", "to": "4.4", "levels": 2}, {"k": "numberline", "from": 4.2, "to": 4.4, "step": 0.01, "decimals": 2, "labels": [4.2, 4.25, 4.3, 4.35, 4.4], "marks": [4.25, 4.34]}], {"k": "numberline", "from": 4.2, "to": 4.4, "step": 0.01, "decimals": 2, "labels": [4.2, 4.25, 4.3, 4.35, 4.4], "marks": [4.25, 4.34]}),
+        ([{"k": "zoomline", "n": "9.96", "from": "9.9", "to": 10, "levels": 2}, {"k": "numberline", "from": 9.9, "to": 10.0, "step": 0.01, "decimals": 2, "labels": [9.9, 9.95, 10.0], "marks": [9.96]}], {"k": "numberline", "from": 9.9, "to": 10.0, "step": 0.01, "decimals": 2, "labels": [9.9, 9.95, 10.0], "marks": [9.96]}),
+    ],
+    "exit": [
+        ([{"k": "zoomline", "n": "6.51", "from": 6, "to": 7, "levels": 2, "round": "0.1"}, {"k": "numberline", "from": 6.5, "to": 6.6, "step": 0.01, "decimals": 2, "labels": [6.5, 6.55, 6.6], "marks": [6.51]}], {"k": "numberline", "from": 6.5, "to": 6.6, "step": 0.01, "decimals": 2, "labels": [6.5, 6.55, 6.6], "marks": [6.51]}),
+        ([{"k": "zoomline", "n": "8.45", "from": 8, "to": 9, "levels": 2, "round": "0.1"}, {"k": "numberline", "from": 8.4, "to": 8.5, "step": 0.01, "decimals": 2, "labels": [8.4, 8.45, 8.5], "marks": [8.45]}], {"k": "numberline", "from": 8.4, "to": 8.5, "step": 0.01, "decimals": 2, "labels": [8.4, 8.45, 8.5], "marks": [8.45]}),
+    ],
+})
+# ---- end best tools ----

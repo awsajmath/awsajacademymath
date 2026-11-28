@@ -282,3 +282,84 @@ L["warm4_guides"] = [
                     [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "502"}, {"k": "numberline", "from": 100, "to": 520, "step": 20, "open": True, "jumps": [[148, 150, "+ 2"], [150, 500, "+ 350"], [500, 502, "+ 2"]]}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "hit": [8, 7]}, {"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}, {"k": "column", "op": "x", "a": "8", "b": "7"}],
+        [{"k": "grid", "cols": 11, "rows": 6}, {"k": "array", "rows": 6, "cols": 11, "showTotal": True}, {"k": "areatiles", "cols": 11, "rows": 6}],
+        [{"k": "decimalgrid", "grid": 10, "shaded": 7}, {"k": "pvchart", "cols": ["O", "t"], "digits": "0.7"}, {"k": "fractionbar", "den": 10, "shaded": 7}],
+        [{"k": "column", "op": "-", "a": 502, "b": 148}, {"k": "base10", "a": 502, "b": 148, "op": "-"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "502"}],
+    ],
+    "prereq": [
+        [{"k": "angle", "deg": 360}, {"k": "protractor", "deg": 360}, {"k": "turns", "turn": "full", "end": True}],
+        [{"k": "angle", "deg": 110}, {"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [70, "?"], "unit": "°", "answer": 110}, {"k": "protractor", "deg": 110}],
+        [{"k": "numberline", "from": 130, "to": 360, "step": 10, "jumps": [[130, 200, ""], [200, 360, ""]]}, {"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [130, "?"], "answer": 230}, {"k": "pvchart", "digits": "360"}],
+    ],
+    "ido": [
+        [{"k": "angle", "deg": 230}, {"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [130, "?"], "unit": "°", "answer": 230}, {"k": "protractor", "deg": 230}],
+        [{"k": "angle", "deg": 66}, {"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [137, 157, "?"], "answer": 66}, {"k": "protractor", "deg": 66}],
+        [{"k": "angle", "deg": 120}, {"k": "barmodel", "mode": "share", "total": 360, "groups": 3, "each": "?", "answer": 120}, {"k": "protractor", "deg": 120}],
+    ],
+    "wedo": [
+        [{"k": "angle", "deg": 285}, {"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [75, "?"], "unit": "°", "answer": 285}, {"k": "protractor", "deg": 285}],
+        [{"k": "angle", "deg": 70}, {"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [100, 80, 110, "?"], "unit": "°", "answer": 70}, {"k": "protractor", "deg": 70}],
+        [{"k": "angle", "deg": 155, "split": 75}, {"k": "barmodel", "mode": "partwhole", "whole": 155, "parts": [75, "?"], "unit": "°", "answer": 80}, {"k": "protractor", "deg": 155}],
+        [{"k": "angle", "deg": 230}, {"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [130, "?"], "unit": "°", "answer": 230}, {"k": "protractor", "deg": 230}],
+    ],
+    "youdo": [
+        [{"k": "angle", "deg": 300}, {"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [60, "?"], "unit": "°", "answer": 300}, {"k": "protractor", "deg": 300}],
+        [{"k": "angle", "deg": 190}, {"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [170, "?"], "unit": "°", "answer": 190}, {"k": "protractor", "deg": 190}],
+        [{"k": "angle", "deg": 90}, {"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [90, 90, 90, "?"], "unit": "°", "answer": 90}, {"k": "protractor", "deg": 90}],
+        [{"k": "angle", "deg": 145}, {"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [145, 70, "?"], "unit": "°", "answer": 145}, {"k": "protractor", "deg": 145}],
+        [{"k": "angle", "deg": 70, "split": 30}, {"k": "barmodel", "mode": "partwhole", "whole": 70, "parts": [30, "?"], "unit": "°", "answer": 40}, {"k": "protractor", "deg": 70}],
+        [{"k": "angle", "deg": 360}, {"k": "protractor", "deg": 360}, {"k": "turns", "start": "up", "turn": "full", "dir": "clockwise"}],
+        [{"k": "angle", "deg": 57}, {"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [190, 65, 48, "?"], "unit": "°", "answer": 57}, {"k": "protractor", "deg": 57}],
+        [{"k": "angle", "deg": 70}, {"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [220, "?", "?"], "unit": "°", "answer": 70}, {"k": "protractor", "deg": 70}],
+    ],
+    "exit": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [90, 90, "?"], "unit": "°", "answer": 180}, {"k": "angle", "deg": 180}, {"k": "protractor", "deg": 180}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [115, 95, "?"], "unit": "°", "answer": 150}, {"k": "angle", "deg": 150}, {"k": "protractor", "deg": 150}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}, {"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}),
+        ({"k": "grid", "cols": 11, "rows": 6}, {"k": "grid", "cols": 11, "rows": 6}),
+        ({"k": "decimalgrid", "grid": 10, "shaded": 7}, {"k": "pvchart", "cols": ["O", "t"], "digits": "0.7"}),
+        ([{"k": "base10", "a": 502, "b": 148, "op": "-"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "502"}], {"k": "numberline", "from": 100, "to": 520, "step": 20, "open": True, "jumps": [[148, 150, "+ 2"], [150, 500, "+ 350"], [500, 502, "+ 2"]]}),
+    ],
+    "prereq": [
+        ({"k": "angle", "deg": 360}, {"k": "angle", "deg": 360}),
+        ({"k": "angle", "deg": 180, "split": 70}, {"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [70, "?"], "unit": "°", "answer": 110}),
+        ([{"k": "base10", "a": 360, "b": 130, "op": "-"}, {"k": "pvchart", "digits": "360"}], {"k": "numberline", "from": 100, "to": 360, "step": 10, "open": True, "jumps": [[130, 200, "+ 70"], [200, 360, "+ 160"]]}),
+    ],
+    "ido": [
+        ({"k": "angle", "deg": 230}, {"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [130, "?"], "unit": "°", "answer": 230}),
+        ({"k": "angle", "deg": 66}, {"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [137, 157, "?"], "unit": "°", "answer": 66}),
+        ({"k": "barmodel", "mode": "share", "total": 360, "groups": 3, "each": "?", "answer": 120}, {"k": "barmodel", "mode": "share", "total": 360, "groups": 3, "each": "?", "answer": 120}),
+    ],
+    "wedo": [
+        ({"k": "angle", "deg": 285}, {"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [75, "?"], "unit": "°", "answer": 285}),
+        ({"k": "angle", "deg": 70}, {"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [100, 80, 110, "?"], "unit": "°", "answer": 70}),
+        ({"k": "angle", "deg": 155, "split": 75}, {"k": "barmodel", "mode": "partwhole", "whole": 155, "parts": [75, "?"], "unit": "°", "answer": 80}),
+        ({"k": "angle", "deg": 230}, {"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [130, "?"], "unit": "°", "answer": 230}),
+    ],
+    "youdo": [
+        ({"k": "angle", "deg": 300}, {"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [60, "?"], "unit": "°", "answer": 300}),
+        ({"k": "angle", "deg": 190}, {"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [170, "?"], "unit": "°", "answer": 190}),
+        ({"k": "angle", "deg": 90}, {"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [90, 90, 90, "?"], "unit": "°", "answer": 90}),
+        ({"k": "angle", "deg": 145}, {"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [145, 70, "?"], "unit": "°", "answer": 145}),
+        ({"k": "angle", "deg": 70, "split": 30}, {"k": "barmodel", "mode": "partwhole", "whole": 70, "parts": [30, "?"], "unit": "°", "answer": 40}),
+        ({"k": "angle", "deg": 180, "split": 90}, {"k": "angle", "deg": 300}),
+        ({"k": "angle", "deg": 57}, {"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [190, 65, 48, "?"], "unit": "°", "answer": 57}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [220, "?", "?"], "unit": "°", "answer": 70}, {"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [220, "?", "?"], "unit": "°", "answer": 70}),
+    ],
+    "exit": [
+        ({"k": "angle", "deg": 180}, {"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [90, 90, "?"], "unit": "°", "answer": 180}),
+        ({"k": "angle", "deg": 150}, {"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [115, 95, "?"], "unit": "°", "answer": 150}),
+    ],
+})
+# ---- end best tools ----

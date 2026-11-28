@@ -329,3 +329,84 @@ L["warm4_guides"] = [
                  "“Same-size parts: more parts is greater.”", [{"k": "fractionbar", "den": 8, "shaded": 3}, {"k": "fractionbar", "den": 8, "shaded": 5}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 8, "hit": [7, 8]}, {"k": "array", "rows": 8, "cols": 7, "showTotal": True}, {"k": "countingstick", "step": 8}],
+        [{"k": "numberline", "from": 6000, "to": 7000, "step": 100, "labels": [6000, 6500, 7000], "marks": [6250]}, {"k": "pvchart", "digits": 6250}],
+        [{"k": "angle", "deg": 130}, {"k": "protractor", "deg": 130}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}],
+        [{"k": "fractionbar", "den": 8, "shaded": 5}, {"k": "numberline", "from": 0, "to": 1, "den": 8, "labels": "ends", "marks": [{"at": "5/8"}]}, {"k": "fractionstrips", "dens": [1, 8], "shade": {"8": 5}}],
+    ],
+    "prereq": [
+        [{"k": "grid", "cols": 6, "rows": 4}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "areatiles", "cols": 6, "rows": 4}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 17, "parts": [9, "?"]}, {"k": "barbuilder", "story": "Find the missing part.  ? =", "target": {"mode": "partwhole", "whole": 17, "parts": [9, "?"]}}],
+        [{"k": "numberline", "from": 0, "to": 30, "step": 1, "labels": [0, 5, 7, 10, 14, 20, 28, 30], "jumps": [[0, 7, "5 + 2"], [7, 14, "3 + 4"], [14, 28, "8 + 6"]]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [5, 2], "answer": 7}, {"k": "pvchart", "digits": "5"}],
+    ],
+    "ido": [
+        [{"k": "grid", "cols": 6, "rows": 7}, {"k": "array", "rows": 7, "cols": 6, "showTotal": True}, {"k": "areatiles", "cols": 6, "rows": 7}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 8, "parts": [5, "?"]}, {"k": "grid", "cols": 10, "rows": 8}, {"k": "array", "rows": 8, "cols": 10, "showTotal": True}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 9, "parts": [5, "?"]}, {"k": "grid", "cols": 9, "rows": 6}, {"k": "array", "rows": 6, "cols": 9, "showTotal": True}],
+    ],
+    "wedo": [
+        [{"k": "grid", "cols": 6, "rows": 5}, {"k": "array", "rows": 5, "cols": 6, "showTotal": True}, {"k": "areatiles", "cols": 6, "rows": 5}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 9, "parts": [4, "?"]}, {"k": "grid", "cols": 10, "rows": 7}, {"k": "array", "rows": 7, "cols": 10, "showTotal": True}],
+        [{"k": "grid", "cols": 7, "rows": 6}, {"k": "array", "rows": 6, "cols": 7, "showTotal": True}, {"k": "barmodel", "mode": "partwhole", "whole": 7, "parts": [3, "?"]}],
+        [{"k": "grid", "cols": 5, "rows": 7}, {"k": "array", "rows": 7, "cols": 5, "showTotal": True}, {"k": "areatiles", "cols": 5, "rows": 7}],
+    ],
+    "youdo": [
+        [{"k": "grid", "cols": 5, "rows": 4}, {"k": "array", "rows": 4, "cols": 5, "showTotal": True}, {"k": "areatiles", "cols": 5, "rows": 4}],
+        [{"k": "grid", "cols": 6, "rows": 6}, {"k": "array", "rows": 6, "cols": 6, "showTotal": True}, {"k": "areatiles", "cols": 6, "rows": 6}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 7, "parts": [3, "?"]}, {"k": "grid", "cols": 8, "rows": 8}, {"k": "array", "rows": 8, "cols": 8, "showTotal": True}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 8, "parts": [5, "?"]}, {"k": "grid", "cols": 10, "rows": 9}, {"k": "array", "rows": 9, "cols": 10, "showTotal": True}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [6, "?"]}, {"k": "grid", "cols": 10, "rows": 7}, {"k": "array", "rows": 7, "cols": 10, "showTotal": True}],
+        [{"k": "grid", "cols": 6, "rows": 6}, {"k": "array", "rows": 6, "cols": 6, "showTotal": True}, {"k": "areatiles", "cols": 6, "rows": 6}],
+        [{"k": "grid", "cols": 9, "rows": 3}, {"k": "array", "rows": 3, "cols": 9, "showTotal": True}, {"k": "areatiles", "cols": 9, "rows": 3}],
+        [{"k": "grid", "cols": 6, "rows": 4}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "areatiles", "cols": 6, "rows": 4}],
+    ],
+    "exit": [
+        [{"k": "grid", "cols": 7, "rows": 8}, {"k": "array", "rows": 8, "cols": 7, "showTotal": True}, {"k": "areatiles", "cols": 7, "rows": 8}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [3, "?"]}, {"k": "grid", "cols": 11, "rows": 8}, {"k": "array", "rows": 8, "cols": 11, "showTotal": True}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 8, "cols": 7, "split": 4, "showTotal": True}, {"k": "array", "rows": 8, "cols": 7, "split": 4, "showTotal": True}),
+        ({"k": "numberline", "from": 6000, "to": 7000, "step": 100, "labels": [6000, 6500, 7000], "marks": [6250]}, {"k": "numberline", "from": 6000, "to": 7000, "step": 100, "labels": [6000, 6500, 7000], "marks": [6250]}),
+        ({"k": "angle", "deg": 130}, {"k": "angle", "deg": 130}),
+        ([{"k": "fractionstrips", "dens": [1, 8], "shade": {"8": 5}}, {"k": "fractionbar", "den": 8, "shaded": 5}], {"k": "fractionbar", "den": 8, "shaded": 3}),
+    ],
+    "prereq": [
+        ({"k": "grid", "cols": 6, "rows": 4}, {"k": "grid", "cols": 6, "rows": 4}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 17, "parts": [9, "?"]}, {"k": "barmodel", "mode": "partwhole", "whole": 17, "parts": [9, "?"]}),
+        ({"k": "numberline", "from": 0, "to": 30, "step": 1, "labels": [0, 7, 14, 28, 30], "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 28, "14"]]}, {"k": "numberline", "from": 0, "to": 30, "step": 1, "labels": [0, 7, 14, 28, 30], "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 28, "14"]]}),
+    ],
+    "ido": [
+        ({"k": "grid", "cols": 6, "rows": 7}, {"k": "grid", "cols": 6, "rows": 7}),
+        ({"k": "grid", "cols": 11, "rows": 9}, {"k": "barmodel", "mode": "partwhole", "whole": 8, "parts": [5, "?"]}),
+        ({"k": "grid", "cols": 10, "rows": 7}, {"k": "barmodel", "mode": "partwhole", "whole": 9, "parts": [5, "?"]}),
+    ],
+    "wedo": [
+        ({"k": "array", "rows": 5, "cols": 6, "showTotal": True}, {"k": "grid", "cols": 7, "rows": 6}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 9, "parts": [4, "?"]}, {"k": "barmodel", "mode": "partwhole", "whole": 9, "parts": [4, "?"]}),
+        ({"k": "grid", "cols": 8, "rows": 7}, {"k": "grid", "cols": 8, "rows": 7}),
+        ({"k": "grid", "cols": 6, "rows": 8}, {"k": "grid", "cols": 6, "rows": 8}),
+    ],
+    "youdo": [
+        ({"k": "grid", "cols": 6, "rows": 5}, {"k": "grid", "cols": 6, "rows": 5}),
+        ({"k": "grid", "cols": 7, "rows": 7}, {"k": "grid", "cols": 6, "rows": 6}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 7, "parts": [3, "?"]}, {"k": "barmodel", "mode": "partwhole", "whole": 7, "parts": [3, "?"]}),
+        ({"k": "grid", "cols": 10, "rows": 9}, {"k": "barmodel", "mode": "partwhole", "whole": 8, "parts": [5, "?"]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [3, "?", 3], "answer": 4}, {"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [3, "?", 3], "answer": 4}),
+        ({"k": "grid", "cols": 7, "rows": 7}, {"k": "grid", "cols": 7, "rows": 7}),
+        ({"k": "grid", "cols": 9, "rows": 3}, {"k": "grid", "cols": 9, "rows": 3}),
+        ({"k": "grid", "cols": 7, "rows": 5}, {"k": "grid", "cols": 6, "rows": 4}),
+    ],
+    "exit": [
+        ({"k": "grid", "cols": 8, "rows": 9}, {"k": "grid", "cols": 8, "rows": 9}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [3, "?"]}, {"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [3, "?"]}),
+    ],
+})
+# ---- end best tools ----
