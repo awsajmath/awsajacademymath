@@ -48,7 +48,10 @@
       let g = `<rect class="w2-tray${ctx.sel && ctx.sel.tray != null ? ' hi' : ''}" x="6" y="6" width="${W - 12}" height="${TRAY - 12}" rx="18"/>` +
         `<rect class="w2-mat${ctx.sel && ctx.sel.mat ? ' hi' : ''}" data-mat="1" x="6" y="${TRAY + 6}" width="${W - 12}" height="${hh - TRAY - 12}" rx="18"/>`;
       s.tray.forEach((t, i) => { const x = 24 + i * 118; g += `<g data-tray="${i}"><rect class="w2-hit" x="${x - 6}" y="14" width="${BIG + 12}" height="${BIG + 12}" rx="14"/>${W2.pic(t.k, t.c, x, 20, BIG)}</g>`; });
-      g += `<text class="w2-lab" x="${W - 24}" y="34" font-size="20" text-anchor="end">Tray</text>`;
+      if (s.tray.length < 7) { const x = 24 + s.tray.length * 118; g += `<g data-trayadd="1" class="ob-add"><rect class="w2-hit" x="${x - 6}" y="14" width="${BIG + 12}" height="${BIG + 12}" rx="14"/>` +
+        `<rect x="${x}" y="20" width="${BIG}" height="${BIG}" rx="14" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="8 6" opacity=".6"/>` +
+        `<path d="M${x + BIG / 2} ${20 + 24}v${BIG - 48}M${x + 24} ${20 + BIG / 2}h${BIG - 48}" stroke="currentColor" stroke-width="7" stroke-linecap="round"/></g>`; }
+      if (s.tray.length < 7) g += `<text class="w2-lab" x="${W - 24}" y="34" font-size="20" text-anchor="end">Tray</text>`;
       if (s.hoops) HOOPS.forEach(([hx, h]) => { g += `<ellipse class="ob-hoop h${h}" cx="${hx}" cy="${TRAY + 190}" rx="${HRX}" ry="150"/>`; });
       s.it.forEach(it => {
         g += `<g class="ob-it${sel.has(it.id) ? ' sel' : ''}" data-it="${it.id}"><rect class="w2-hit" x="${it.x - it.z / 2 - 4}" y="${it.y - it.z / 2 - 4}" width="${it.z + 8}" height="${it.z + 8}" rx="14"/>${W2.pic(it.k, s.col[it.id] || it.c, it.x - it.z / 2, it.y - it.z / 2, it.z)}</g>`;
@@ -63,8 +66,8 @@
       return it;
     },
     take(ctx, ids) { const s = ctx.s; s.it = s.it.filter(x => !ids.includes(x.id)); ids.forEach(i => delete s.col[i]); },
-    parts: '[data-it], [data-tray]',
-    partLabel: (ctx, el) => { if (el.dataset.tray) { const t = ctx.s.tray[+el.dataset.tray]; return 'Tray: ' + (t ? t.k : 'picture'); } const it = ctx.s.it.find(x => x.id === +el.dataset.it); return it ? 'A ' + it.k : 'A picture'; },
+    parts: '[data-it], [data-tray], [data-trayadd]',
+    partLabel: (ctx, el) => { if (el.dataset.trayadd) return 'Add a picture to the tray'; if (el.dataset.tray) { const t = ctx.s.tray[+el.dataset.tray]; return 'Tray: ' + (t ? t.k : 'picture'); } const it = ctx.s.it.find(x => x.id === +el.dataset.it); return it ? 'A ' + it.k : 'A picture'; },
     part(ctx, el) { const c = el.closest && el.closest('.wyt [data-it]'); return c ? 'o' + c.dataset.it : null; },
     getCol: (ctx, id) => ctx.s.col[+id.slice(1)] || null,
     setCol(ctx, id, c) { const i = +id.slice(1); if (!ctx.s.it.some(x => x.id === i)) return; if (c) ctx.s.col[i] = c; else delete ctx.s.col[i]; },
@@ -76,9 +79,22 @@
         { id: 'size', ic: 'split', label: it.z > SMALL ? 'Make it small' : 'Make it big', hint: 'Sort by size: big and small', run: () => { it.z = it.z > SMALL ? SMALL : BIG; } },
         { id: 'take', ic: 'minus', label: 'Take it away', hint: 'Or drag it back to the tray', close: true, run: () => this.take(ctx, [it.id]) }] };
     },
+    // picture chooser: every picture kind, tap one to add it to the tray (up to 7)
+    chooser(ctx, at) {
+      const s = ctx.s, kinds = W2.KINDS();
+      const el = TK.popup(`<div class="wy-bt">Add a picture to the tray</div><div class="ob-pick">` +
+        kinds.map(k => `<button type="button" data-k="${k}" aria-label="${k}" title="${k}"${s.tray.some(t => t.k === k) ? ' aria-pressed="true"' : ''}>` +
+          `<svg viewBox="0 0 100 100" width="56" height="56" xmlns="${NS}">${W2.pic(k, colOf(k), 0, 0, 100)}</svg><span>${k}</span></button>`).join('') + `</div>`,
+        at.getBoundingClientRect ? at.getBoundingClientRect() : at, 'wy-bub', 'below');
+      el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', 'Add a picture to the tray');
+      el.addEventListener('click', e => { const b = e.target.closest('[data-k]'); if (!b) return; const k = b.dataset.k;
+        TK.closePops(); if (s.tray.some(t => t.k === k)) return ctx.toast('That picture is already in the tray');
+        ctx.act(() => { if (s.tray.length >= 7) return false; s.tray.push({ k, c: colOf(k) }); }); });
+    },
     trayActs(ctx, i) {
       const s = ctx.s, t = s.tray[i]; if (!t) return null; ctx.sel = { tray: i };
       return { title: 'A ' + t.k, acts: [
+        { id: 'trayout', ic: 'minus', label: 'Take it out of the tray', hint: 'Pictures on the mat stay', dis: s.tray.length < 2, why: 'The tray needs one picture', close: true, run: () => { s.tray.splice(i, 1); } },
         { id: 'add', ic: 'plus', label: 'Put one on the mat', hint: 'Or drag it onto the mat', pri: true, run: () => this.add(ctx, t.k, t.c, BIG) },
         { id: 'add5', ic: 'plus', label: 'Put 5 on the mat', hint: 'Five at once', run: () => { for (let k = 0; k < 5; k++) if (this.add(ctx, t.k, t.c, BIG) === false) break; } }] };
     },
@@ -100,6 +116,7 @@
       TK.closePops();
       const it = el.closest && el.closest('[data-it]'), tr = el.closest && el.closest('[data-tray]');
       if (it) { const ref = { id: +it.dataset.it }; ctx.sel = { ids: [ref.id] }; ctx.draw(); return ctx.bubble(at, () => this.itActs(ctx, ref)); }
+      if (el.closest && el.closest('[data-trayadd]')) return this.chooser(ctx, at);
       if (tr) { const i = +tr.dataset.tray; ctx.sel = { tray: i }; ctx.draw(); return ctx.bubble(at, () => this.trayActs(ctx, i)); }
       if (el.closest && el.closest('[data-mat]')) { ctx.sel = { mat: true }; ctx.draw(); return ctx.bubble(at, () => this.matActs(ctx)); }
     },

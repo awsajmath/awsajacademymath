@@ -125,3 +125,9 @@ html[data-tk-theme="dark"] .wy {
 .wyt .cl-m { fill: var(--w2-card); stroke: var(--line); stroke-width: 2; cursor: pointer; }
 .wyt .cl-m.on { stroke: var(--accent); stroke-width: 5; }
 .wy-note .w2-big { color: var(--ink); font-weight: 700; font-size: calc(20px * var(--z)); }
+
+/* picture counters: + slot and picture chooser */
+.ob-add { color: var(--muted, #667); cursor: pointer; }
+.ob-pick { display: grid; grid-template-columns: repeat(6, 84px); gap: 8px; padding: 4px 8px 8px; }
+.ob-pick button { min-height: 84px; border-radius: 14px; border: 2px solid var(--line, #ccd); background: var(--win, #fff); color: var(--ink, #222); display: grid; place-items: center; gap: 2px; padding: 6px 2px; font-size: 13px; }
+.ob-pick button[aria-pressed="true"] { opacity: .45; }
