@@ -226,3 +226,17 @@ Tools (TOOL_AUDIT.md section 7, wave 3): `convert`, `fractionlines`, `shapes3d`,
 
 
 `tools_w3_test.js` (28 Nov 2026): 4,277 passed / 0 failed (A real lessons at 1920 light, 1366 dark, 1160 light; K every set-up shape in lessons/_kit/defs; B every tool at 1920 light and 1366 dark plus protractor / ruler / fraction-piece / rekenrek / balance picture checks; C beta off, tips, mount, 1160 dark). Re-run after merging drafts-w09 (e8084b2e): `tools_w0` 434 / 0, `tools_w1a` 524 / 0, `tools_w1b` 538 / 0, `tools_w2` 681 / 0 (ONLY=A), `besttools_test` 266 / 0, `pl1_player_test` all pass, `aplus_test --quick` 4,598 / 0. Screenshots: `qa/tools_w3/`.
+
+## 13. Planned tools, batch A (branch `planned-a`)
+
+Four planned tools are now built on the kit: `barbuilder`, `doublenumberline`, `areamodel`, `zoomline` (`lessons/player/tk/pa.js` shared helpers + `pa.css`, one `pa_<key>.js` each; one loader line in tools.js). They had no old tool, so `tk/pa.js` registers the keys in `LESSON_TOOLS_EXTRA` (best-tools rows, support cards, the Tools menu and the A+ bar open them; ⚙ New tools off still opens them). `tools_catalog.py` lists them as built (A+ place: `areamodel` split, the others tab) and its sync check now also reads `lessons/player/tk/*.js`.
+
+Set-up shapes (every one in `lessons/_kit/defs`, tested by part K of `tools_planned_a_test.js`):
+- `barbuilder`: `story` + `target` (any barmodel set-up: partwhole / compare / equal / share / group, values numbers, "?", decimals, fractions, money; `target.k` / `target.label` ignored). No lesson gives `start`: G1-G2 open with the target's bars placed (no numbers), G3+ blank. `answer` (top level) is the one "?" (barmodel's compare solver assumes bar 1 is longer).
+- `doublenumberline`: `top` / `bottom` `{from, to, step, label}` (strings like "10,560", "2.5"; `den` or step "1/4" = fraction ticks), `pairs` (numbers, "?", "1 2/4", "QR 1 and 75 dh" = 1.75 written as given), `answers` in "?" order.
+- `areamodel`: `a`, `b`, `split` ("place" or `[[parts of a], [parts of b]]`), `units`; `mode: "divide"` with `area`, `b`, `a: "?"`, `answer`; `mode: "fraction"` with `a`, `b` ("1/2", "1 1/2").
+- `zoomline`: `n`, `from`, `to` (numbers or strings), `levels` (= lines open at the start, max 3), `round` ("1000000" ... "0.01"), `showHalf`. A `to` that is not a whole number of steps moves out to the next step (3 to 3.25 -> 3 to 3.3). G1-G3 zoom stops at ones unless the problem itself has decimals.
+
+Not built (gaps): barbuilder `tiny` (wrong model beside), typed fractions in the builder (keypad has no fraction entry), story-number ↔ part two-way highlight is one way; areamodel base-ten shading in sketch mode and the column method beside it; doublenumberline `write` mode; zoomline thousandths stop at 3 lines. In a narrow A+ tab the pictures (1100 units wide) scale down.
+
+`tools_planned_a_test.js` (28 Nov 2026): 1,985 passed / 0 failed. Re-run: w0 1,308 / 0, w1a 2,428 / 0, w1b 1,334 / 0, w2 (ONLY=A) 681 / 0, besttools 266 / 0 (as on the base commit), pl1 all pass, aplus_test --quick 4,598 / 0. Screenshots: `qa/planned_a/`.
