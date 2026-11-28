@@ -2,10 +2,77 @@
 
 Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one typed answer in the Google Form (items.json form_prompt, answer; the picture is the Form image; help = the read-aloud line). Built by render_unit_test.py and render_rung_test.py.
 
-## Rephrased (118)
+## Rephrased (185)
 
 | Test | Item | Paper | Form | Form answer |
 |---|---|---|---|---|
+| k-addition-and-subtraction-within-10 | standard-pre 1 | The parts are 2 and 5. Write the number sentence. | The parts are 2 and 5. Write the number sentence. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 2; 5; 7 |
+| k-addition-and-subtraction-within-10 | standard-pre 6 | Finish the subtract facts. | Finish the subtract facts. 7 − 4 = (a) ___ 7 − 3 = (b) ___ Type the answers in order, with a ; between them. | 3,; 4 |
+| k-addition-and-subtraction-within-10 | standard-pre 7 | 7 counters. 3 are taken away. Write the subtraction. | 7 counters. 3 are taken away. Write the subtraction. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 7; 3; 4 |
+| k-addition-and-subtraction-within-10 | standard-post 1 | The parts are 2 and 3. Write the number sentence. | The parts are 2 and 3. Write the number sentence. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 2; 3; 5 |
+| k-addition-and-subtraction-within-10 | standard-post 2 | Parts 6 and 1. Whole 7. Put the whole first. Write 2 facts. | Parts 6 and 1. Whole 7. Put the whole first. Write 2 facts. (a) ___ = (b) ___ + (c) ___ (d) ___ = (e) ___ + (f) ___ Type the answers in order, with a ; between them. | 7; 6; 1; and 7; 1; 6 |
+| k-addition-and-subtraction-within-10 | standard-post 6 | Finish the subtract facts. | Finish the subtract facts. 8 − 5 = (a) ___ 8 − 3 = (b) ___ Type the answers in order, with a ; between them. | 3,; 5 |
+| k-addition-and-subtraction-within-10 | standard-post 7 | 7 counters. 2 are taken away. Write the subtraction. | 7 counters. 2 are taken away. Write the subtraction. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 7; 2; 5 |
+| k-addition-and-subtraction-within-10 | priority-pre 1 | The parts are 2 and 5. Write the number sentence. | The parts are 2 and 5. Write the number sentence. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 2; 5; 7 |
+| k-addition-and-subtraction-within-10 | priority-pre 6 | Finish the subtract facts. | Finish the subtract facts. 7 − 4 = (a) ___ 7 − 3 = (b) ___ Type the answers in order, with a ; between them. | 3,; 4 |
+| k-addition-and-subtraction-within-10 | priority-pre 7 | 7 counters. 3 are taken away. Write the subtraction. | 7 counters. 3 are taken away. Write the subtraction. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 7; 3; 4 |
+| k-addition-and-subtraction-within-10 | priority-post 1 | The parts are 2 and 3. Write the number sentence. | The parts are 2 and 3. Write the number sentence. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 2; 3; 5 |
+| k-addition-and-subtraction-within-10 | priority-post 2 | Parts 6 and 1. Whole 7. Put the whole first. Write 2 facts. | Parts 6 and 1. Whole 7. Put the whole first. Write 2 facts. (a) ___ = (b) ___ + (c) ___ (d) ___ = (e) ___ + (f) ___ Type the answers in order, with a ; between them. | 7; 6; 1; and 7; 1; 6 |
+| k-addition-and-subtraction-within-10 | priority-post 6 | Finish the subtract facts. | Finish the subtract facts. 8 − 5 = (a) ___ 8 − 3 = (b) ___ Type the answers in order, with a ; between them. | 3,; 5 |
+| k-addition-and-subtraction-within-10 | priority-post 7 | 7 counters. 2 are taken away. Write the subtraction. | 7 counters. 2 are taken away. Write the subtraction. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 7; 2; 5 |
+| k-addition-and-subtraction-within-10 | essential-pre 1 | The parts are 2 and 5. Write the number sentence. | The parts are 2 and 5. Write the number sentence. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 2; 5; 7 |
+| k-addition-and-subtraction-within-10 | essential-pre 3 | Write the bond. All are yellow. | Write the bond. All are yellow. (a) ___ + (b) ___ = 5 Type the answers in order, with a ; between them. | 0; 5 |
+| k-addition-and-subtraction-within-10 | essential-pre 7 | 7 counters. 3 are taken away. Write the subtraction. | 7 counters. 3 are taken away. Write the subtraction. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 7; 3; 4 |
+| k-addition-and-subtraction-within-10 | essential-post 1 | The parts are 2 and 3. Write the number sentence. | The parts are 2 and 3. Write the number sentence. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 2; 3; 5 |
+| k-addition-and-subtraction-within-10 | essential-post 2 | Parts 6 and 1. Whole 7. Put the whole first. Write 2 facts. | Parts 6 and 1. Whole 7. Put the whole first. Write 2 facts. (a) ___ = (b) ___ + (c) ___ (d) ___ = (e) ___ + (f) ___ Type the answers in order, with a ; between them. | 7; 6; 1; and 7; 1; 6 |
+| k-addition-and-subtraction-within-10 | essential-post 3 | Write the bond. All are yellow. | Write the bond. All are yellow. (a) ___ + (b) ___ = 6 Type the answers in order, with a ; between them. | 0; 6 |
+| k-addition-and-subtraction-within-10 | essential-post 7 | 7 counters. 2 are taken away. Write the subtraction. | 7 counters. 2 are taken away. Write the subtraction. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 7; 2; 5 |
+| k-multiplication-and-division | standard-pre 4 | Draw the same on the empty ten frame. Complete. | Draw the same on the empty ten frame. Complete. 5 + 5 = (a) ___ Double 5 is (b) ___ . Type the answers in order, with a ; between them. | 10.; 10 |
+| k-multiplication-and-division | standard-post 1 | How many apples? | How many apples? There are (a) ___ groups of 10. There are (b) ___ altogether. Type the answers in order, with a ; between them. | 2; 20 |
+| k-multiplication-and-division | standard-post 2 | How many counters? | How many counters? I have (a) ___ full ten frames. I have (b) ___ in total. Type the answers in order, with a ; between them. | 2; 20 |
+| k-multiplication-and-division | priority-pre 3 | How many apples? | How many apples? There are (a) ___ groups of 10. There are (b) ___ altogether. Type the answers in order, with a ; between them. | 2; 20 |
+| k-multiplication-and-division | priority-post 1 | How many counters? | How many counters? I have (a) ___ full ten frames. I have (b) ___ in total. Type the answers in order, with a ; between them. | 2; 20 |
+| k-multiplication-and-division | essential-pre 3 | How many apples? | How many apples? There are (a) ___ groups of 10. There are (b) ___ altogether. Type the answers in order, with a ; between them. | 2; 20 |
+| k-multiplication-and-division | essential-post 1 | How many counters? | How many counters? I have (a) ___ full ten frames. I have (b) ___ in total. Type the answers in order, with a ; between them. | 2; 20 |
+| k-place-value-within-10 | standard-pre 8 | Order from smallest to greatest. | Order from smallest to greatest. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 1; 2; 8 |
+| k-place-value-within-10 | standard-post 8 | Order from smallest to greatest. | Order from smallest to greatest. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 1; 3; 8 |
+| k-place-value-within-10 | priority-pre 8 | Order from smallest to greatest. | Order from smallest to greatest. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 1; 2; 8 |
+| k-place-value-within-10 | priority-post 8 | Order from smallest to greatest. | Order from smallest to greatest. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 1; 3; 8 |
+| k-place-value-within-100 | standard-pre 1 | Fill in the numbers. | Fill in the numbers. 1 more than 17 is (a) ___ . 1 less than 20 is (b) ___ . Type the answers in order, with a ; between them. | 18; 19 |
+| k-place-value-within-100 | standard-pre 4 | 6 full ten frames. How many tens? What number? | 6 full ten frames. How many tens? What number? There are (a) ___ tens. This is equal to (b) ___ . Type the answers in order, with a ; between them. | 6; 60 |
+| k-place-value-within-100 | standard-pre 6 | How many tens? How many ones? | How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them. | 1; 4 |
+| k-place-value-within-100 | standard-post 4 | 5 full ten frames. How many tens? What number? | 5 full ten frames. How many tens? What number? There are (a) ___ tens. This is equal to (b) ___ . Type the answers in order, with a ; between them. | 5; 50 |
+| k-place-value-within-100 | priority-pre 1 | Fill in the numbers. | Fill in the numbers. 1 more than 17 is (a) ___ . 1 less than 20 is (b) ___ . Type the answers in order, with a ; between them. | 18; 19 |
+| k-place-value-within-100 | priority-pre 4 | 6 full ten frames. How many tens? What number? | 6 full ten frames. How many tens? What number? There are (a) ___ tens. This is equal to (b) ___ . Type the answers in order, with a ; between them. | 6; 60 |
+| k-place-value-within-100 | priority-pre 6 | How many tens? How many ones? | How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them. | 1; 4 |
+| k-place-value-within-100 | priority-post 4 | 5 full ten frames. How many tens? What number? | 5 full ten frames. How many tens? What number? There are (a) ___ tens. This is equal to (b) ___ . Type the answers in order, with a ; between them. | 5; 50 |
+| k-place-value-within-100 | essential-pre 1 | Fill in the numbers. | Fill in the numbers. 1 more than 17 is (a) ___ . 1 less than 20 is (b) ___ . Type the answers in order, with a ; between them. | 18; 19 |
+| k-place-value-within-100 | essential-pre 4 | 6 full ten frames. How many tens? What number? | 6 full ten frames. How many tens? What number? There are (a) ___ tens. This is equal to (b) ___ . Type the answers in order, with a ; between them. | 6; 60 |
+| k-place-value-within-100 | essential-pre 5 | How many tens? How many ones? | How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them. | 1; 4 |
+| k-place-value-within-100 | essential-post 4 | 5 full ten frames. How many tens? What number? | 5 full ten frames. How many tens? What number? There are (a) ___ tens. This is equal to (b) ___ . Type the answers in order, with a ; between them. | 5; 50 |
+| k-place-value-within-20 | standard-pre 2 | Fill in the numbers. | Fill in the numbers. 1 more than 17 is (a) ___ . 1 less than 20 is (b) ___ . Type the answers in order, with a ; between them. | 18; 19 |
+| k-place-value-within-20 | priority-pre 2 | Fill in the numbers. | Fill in the numbers. 1 more than 17 is (a) ___ . 1 less than 20 is (b) ___ . Type the answers in order, with a ; between them. | 18; 19 |
+| k-place-value-within-20 | essential-pre 2 | Fill in the numbers. | Fill in the numbers. 1 more than 17 is (a) ___ . 1 less than 20 is (b) ___ . Type the answers in order, with a ; between them. | 18; 19 |
+| k-place-value-within-50 | standard-pre 1 | Fill in the numbers. | Fill in the numbers. 1 more than 17 is (a) ___ . 1 less than 20 is (b) ___ . Type the answers in order, with a ; between them. | 18; 19 |
+| k-place-value-within-50 | standard-pre 3 | How many tens? What number? | How many tens? What number? (a) ___ tens = (b) ___ Type the answers in order, with a ; between them. | 4; 40 |
+| k-place-value-within-50 | standard-pre 7 | Draw tens and ones to show 32. | Draw tens and ones to show 32. (a) ___ tens and (b) ___ ones Type the answers in order, with a ; between them. | 3; 2 |
+| k-place-value-within-50 | standard-pre 8 | How many tens? How many ones? | How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them. | 1; 4 |
+| k-place-value-within-50 | standard-post 7 | Count the tens and ones. Complete. | Count the tens and ones. Complete. (a) ___ tens and (b) ___ ones Type the answers in order, with a ; between them. | 2; 5 |
+| k-place-value-within-50 | priority-pre 1 | Fill in the numbers. | Fill in the numbers. 1 more than 17 is (a) ___ . 1 less than 20 is (b) ___ . Type the answers in order, with a ; between them. | 18; 19 |
+| k-place-value-within-50 | priority-pre 3 | How many tens? What number? | How many tens? What number? (a) ___ tens = (b) ___ Type the answers in order, with a ; between them. | 4; 40 |
+| k-place-value-within-50 | priority-pre 7 | Draw tens and ones to show 32. | Draw tens and ones to show 32. (a) ___ tens and (b) ___ ones Type the answers in order, with a ; between them. | 3; 2 |
+| k-place-value-within-50 | priority-pre 8 | How many tens? How many ones? | How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them. | 1; 4 |
+| k-place-value-within-50 | priority-post 7 | Count the tens and ones. Complete. | Count the tens and ones. Complete. (a) ___ tens and (b) ___ ones Type the answers in order, with a ; between them. | 2; 5 |
+| k-place-value-within-50 | essential-pre 1 | Fill in the numbers. | Fill in the numbers. 1 more than 17 is (a) ___ . 1 less than 20 is (b) ___ . Type the answers in order, with a ; between them. | 18; 19 |
+| k-place-value-within-50 | essential-pre 3 | How many tens? What number? | How many tens? What number? (a) ___ tens = (b) ___ Type the answers in order, with a ; between them. | 4; 40 |
+| k-place-value-within-50 | essential-pre 6 | Draw tens and ones to show 32. | Draw tens and ones to show 32. (a) ___ tens and (b) ___ ones Type the answers in order, with a ; between them. | 3; 2 |
+| k-place-value-within-50 | essential-pre 7 | How many tens? How many ones? | How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them. | 1; 4 |
+| k-place-value-within-50 | essential-post 6 | Count the tens and ones. Complete. | Count the tens and ones. Complete. (a) ___ tens and (b) ___ ones Type the answers in order, with a ; between them. | 2; 5 |
+| k-position-and-direction | standard-post 2 | Draw a square to the right of the star. | Draw a square to the right of the star. Which one? Type left, middle or right. | right |
+| k-position-and-direction | standard-post 5 | Color the 5th star. Is it the last one? Circle. | Color the 5th star. Is it the last one? Circle. Which one? Type first, second or third. | last |
+| k-position-and-direction | priority-pre 2 | Draw a square to the right of the star. | Draw a square to the right of the star. Which one? Type left, middle or right. | right |
+| k-position-and-direction | priority-pre 8 | Color the 5th star. Is it the last one? Circle. | Color the 5th star. Is it the last one? Circle. Which one? Type first, second or third. | last |
+| k-position-and-direction | essential-pre 2 | Draw a square to the right of the star. | Draw a square to the right of the star. Which one? Type left, middle or right. | right |
 | pk-3-d-shapes-patterns | standard-pre 5 | 1. Show the same pattern. 2. Show the next 2. | 1. Show the same pattern. 2. Show the next 2. How many do you show? Type the number. | 2 |
 | pk-3-d-shapes-patterns | standard-post 6 | Circle the pattern. | Circle the pattern. Which one? Type top or bottom. | top |
 | pk-3-d-shapes-patterns | priority-pre 6 | 1. Show the same pattern. 2. Show the next 2. | 1. Show the same pattern. 2. Show the next 2. How many do you show? Type the number. | 2 |
@@ -125,10 +192,75 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-sharing-grouping-doubles | priority-post 2 | Circle the plates that are fair. | Circle the plates that are fair. Which one? Type top or bottom. | top |
 | pk-sharing-grouping-doubles | essential-post 3 | 1. Circle groups of 3. 2. Color the one left over. | 1. Circle groups of 3. 2. Color the one left over. Which one? Type left, middle or right. | left |
 
-## Paper only: the teacher marks the paper copy and enters right / wrong (242)
+## Paper only: the teacher marks the paper copy and enters right / wrong (307)
 
 | Test | Item | Paper | Answer |
 |---|---|---|---|
+| k-length-and-height | standard-pre 3 | Circle all the words for the butterfly. | light, small, short |
+| k-length-and-height | priority-pre 3 | Circle all the words for the butterfly. | light, small, short |
+| k-length-and-height | essential-pre 3 | Circle all the words for the butterfly. | light, small, short |
+| k-mass-and-volume | standard-pre 5 | Draw the water. Make the glass half full. | water halfway up |
+| k-mass-and-volume | standard-post 1 | Circle all the words for the melon. | heavy, large |
+| k-mass-and-volume | priority-post 1 | Circle all the words for the melon. | heavy, large |
+| k-mass-and-volume | essential-pre 2 | Circle all the words for the melon. | heavy, large |
+| k-multiplication-and-division | standard-pre 1 | Fill the track. Count back in 10s. | 30, 20 |
+| k-multiplication-and-division | priority-pre 1 | Fill the track. Count back in 10s. | 30, 20 |
+| k-multiplication-and-division | priority-post 2 | Complete the number track. | 30, 40, 50 |
+| k-multiplication-and-division | essential-pre 1 | Fill the track. Count back in 10s. | 30, 20 |
+| k-multiplication-and-division | essential-post 2 | Complete the number track. | 30, 40, 50 |
+| k-place-value-within-10 | standard-pre 6 | Circle the box with fewer balls. | A |
+| k-place-value-within-10 | standard-pre 7 | Circle the words. | 1 is less than 3 |
+| k-place-value-within-10 | standard-post 6 | Circle the box with fewer balls. | A |
+| k-place-value-within-10 | standard-post 7 | Circle the words. | 1 is less than 2 |
+| k-place-value-within-10 | priority-pre 6 | Circle the box with fewer balls. | A |
+| k-place-value-within-10 | priority-pre 7 | Circle the words. | 1 is less than 3 |
+| k-place-value-within-10 | priority-post 6 | Circle the box with fewer balls. | A |
+| k-place-value-within-10 | priority-post 7 | Circle the words. | 1 is less than 2 |
+| k-place-value-within-10 | essential-pre 6 | Draw 1 worm for each bird. | 3 worms, 1 under each bird |
+| k-place-value-within-10 | essential-pre 7 | Circle the words. | 1 is less than 3 |
+| k-place-value-within-10 | essential-post 6 | Draw 1 worm for each bird. | 2 worms, 1 under each bird |
+| k-place-value-within-10 | essential-post 7 | Circle the words. | 1 is less than 2 |
+| k-place-value-within-100 | standard-pre 3 | Complete the number track. | 37, 38 |
+| k-place-value-within-100 | standard-post 3 | Complete the number track. | 57, 58 |
+| k-place-value-within-100 | priority-pre 3 | Complete the number track. | 37, 38 |
+| k-place-value-within-100 | priority-post 3 | Complete the number track. | 57, 58 |
+| k-place-value-within-100 | essential-pre 3 | Complete the number track. | 37, 38 |
+| k-place-value-within-100 | essential-post 3 | Complete the number track. | 57, 58 |
+| k-place-value-within-20 | standard-pre 1 | Fill in the track. | 18 and 19 |
+| k-place-value-within-20 | standard-pre 3 | Complete the number line. | 9, 10, 12 |
+| k-place-value-within-20 | standard-post 5 | Draw an arrow to estimate 18. | after 15, close to 20 |
+| k-place-value-within-20 | priority-pre 1 | Fill in the track. | 18 and 19 |
+| k-place-value-within-20 | priority-pre 3 | Complete the number line. | 9, 10, 12 |
+| k-place-value-within-20 | priority-post 5 | Draw an arrow to estimate 18. | after 15, close to 20 |
+| k-place-value-within-20 | essential-pre 1 | Fill in the track. | 18 and 19 |
+| k-place-value-within-20 | essential-pre 3 | Complete the number line. | 9, 10, 12 |
+| k-position-and-direction | standard-post 1 | Complete the sentence. Circle the turn. | quarter turn |
+| k-position-and-direction | standard-post 4 | Draw a square below the triangle. | a square under the triangle |
+| k-position-and-direction | priority-pre 6 | Draw a square below the triangle. | a square under the triangle |
+| k-position-and-direction | priority-post 8 | Circle the last cube. | the blue cube |
+| k-position-and-direction | essential-pre 6 | Draw a square below the triangle. | a square under the triangle |
+| k-shape | standard-pre 1 | Circle the cylinder. | B |
+| k-shape | standard-pre 2 | Circle the odd one out. | the cylinder |
+| k-shape | standard-pre 4 | Sort the shapes. Write the letters. | triangles: A, D |
+| k-shape | standard-pre 5 | Draw the next 2 shapes. | circle, circle |
+| k-shape | standard-post 1 | Circle the cubes. | A and C |
+| k-shape | standard-post 2 | Sort the shapes. Write the letters in the hoops. | spheres: A, C |
+| k-shape | standard-post 3 | Circle the triangles. | B and C |
+| k-shape | standard-post 6 | Draw a rectangle. Use the dots. | any rectangle: 2 long sides, 2 short sides |
+| k-shape | priority-pre 1 | Circle the cylinder. | B |
+| k-shape | priority-pre 2 | Circle the odd one out. | the cylinder |
+| k-shape | priority-pre 4 | Sort the shapes. Write the letters. | triangles: A, D |
+| k-shape | priority-post 1 | Circle the cubes. | A and C |
+| k-shape | priority-post 2 | Sort the shapes. Write the letters in the hoops. | spheres: A, C |
+| k-shape | priority-post 3 | Circle the triangles. | B and C |
+| k-shape | priority-post 5 | Draw a rectangle. Use the dots. | any rectangle: 2 long sides, 2 short sides |
+| k-shape | essential-pre 1 | Circle the cylinder. | B |
+| k-shape | essential-pre 2 | Circle the cubes. | A and C |
+| k-shape | essential-pre 4 | Circle the triangles. | B and C |
+| k-shape | essential-pre 6 | Draw a rectangle. Use the dots. | any rectangle: 2 long sides, 2 short sides |
+| k-shape | essential-post 1 | Circle the cone. | B |
+| k-shape | essential-post 2 | Color the flat shapes blue. Color the solid shapes red. | blue: A, C, E |
+| k-shape | essential-post 6 | Complete the triangle. Draw the last side. | a line along the dashed side |
 | pk-3-d-shapes-patterns | standard-pre 1 | Circle the cylinder. | the cylinder |
 | pk-3-d-shapes-patterns | standard-pre 2 | Circle the shape of a cube face. | the square |
 | pk-3-d-shapes-patterns | standard-pre 3 | Circle the shape that will roll down the ramp. | the cylinder |

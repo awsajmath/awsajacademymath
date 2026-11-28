@@ -1604,6 +1604,948 @@
     }
    },
    {
+    "unit": "K.CC.1",
+    "name": "Place Value within 10",
+    "grade": "K",
+    "strand": "Counting and Place Value",
+    "items": "k-place-value-within-10/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W05",
+      "lessons": [
+       "K_Count_objects",
+       "K_Count_objects_from_a_larger_group",
+       "K_Represent_objects",
+       "K_Recognise_numbers_as_words",
+       "K_Count_on_from_any_number",
+       "K_1_more",
+       "K_Count_backwards_within_10",
+       "K_1_less",
+       "K_Compare_groups_by_matching",
+       "K_Fewer_more_same",
+       "K_Less_than_greater_than_equal_to",
+       "K_Compare_numbers",
+       "K_Order_objects_and_numbers",
+       "K_The_number_line"
+      ],
+      "files": {
+       "pre": {
+        "paper": "k-place-value-within-10/standard-pre.pdf",
+        "key": "k-place-value-within-10/standard-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "k-place-value-within-10/standard-post.pdf",
+        "key": "k-place-value-within-10/standard-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W05",
+      "lessons": [
+       "K_Count_objects",
+       "K_Count_objects_from_a_larger_group",
+       "K_Represent_objects",
+       "K_Recognise_numbers_as_words",
+       "K_Count_on_from_any_number",
+       "K_1_more",
+       "K_Count_backwards_within_10",
+       "K_1_less",
+       "K_Compare_groups_by_matching",
+       "K_Fewer_more_same",
+       "K_Less_than_greater_than_equal_to",
+       "K_Compare_numbers",
+       "K_Order_objects_and_numbers",
+       "K_The_number_line"
+      ],
+      "files": {
+       "pre": {
+        "paper": "k-place-value-within-10/priority-pre.pdf",
+        "key": "k-place-value-within-10/priority-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "k-place-value-within-10/priority-post.pdf",
+        "key": "k-place-value-within-10/priority-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W05",
+      "lessons": [
+       "K_Count_objects",
+       "K_Count_objects_from_a_larger_group",
+       "K_Represent_objects",
+       "K_Count_on_from_any_number",
+       "K_1_more",
+       "K_Count_backwards_within_10",
+       "K_1_less",
+       "K_Compare_groups_by_matching",
+       "K_Less_than_greater_than_equal_to",
+       "K_Compare_numbers",
+       "K_The_number_line"
+      ],
+      "files": {
+       "pre": {
+        "paper": "k-place-value-within-10/essential-pre.pdf",
+        "key": "k-place-value-within-10/essential-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "k-place-value-within-10/essential-post.pdf",
+        "key": "k-place-value-within-10/essential-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "K.CC.2",
+    "name": "Place Value within 20",
+    "grade": "K",
+    "strand": "Counting and Place Value",
+    "items": "k-place-value-within-20/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W07",
+      "lessons": [
+       "K_Count_within_20",
+       "K_1_more_and_1_less",
+       "K_The_number_line_to_20",
+       "K_Use_a_number_line_to_20",
+       "K_Estimate_on_a_number_line_to_20",
+       "K_Compare_numbers_to_20",
+       "K_Order_numbers_to_20"
+      ],
+      "files": {
+       "pre": {
+        "paper": "k-place-value-within-20/standard-pre.pdf",
+        "key": "k-place-value-within-20/standard-pre-key.pdf",
+        "items": 7,
+        "pages": 3
+       },
+       "post": {
+        "paper": "k-place-value-within-20/standard-post.pdf",
+        "key": "k-place-value-within-20/standard-post-key.pdf",
+        "items": 7,
+        "pages": 3
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W07",
+      "lessons": [
+       "K_Count_within_20",
+       "K_1_more_and_1_less",
+       "K_The_number_line_to_20",
+       "K_Use_a_number_line_to_20",
+       "K_Estimate_on_a_number_line_to_20",
+       "K_Compare_numbers_to_20",
+       "K_Order_numbers_to_20"
+      ],
+      "files": {
+       "pre": {
+        "paper": "k-place-value-within-20/priority-pre.pdf",
+        "key": "k-place-value-within-20/priority-pre-key.pdf",
+        "items": 7,
+        "pages": 3
+       },
+       "post": {
+        "paper": "k-place-value-within-20/priority-post.pdf",
+        "key": "k-place-value-within-20/priority-post-key.pdf",
+        "items": 7,
+        "pages": 3
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W07",
+      "lessons": [
+       "K_Count_within_20",
+       "K_1_more_and_1_less",
+       "K_The_number_line_to_20",
+       "K_Compare_numbers_to_20",
+       "K_Order_numbers_to_20"
+      ],
+      "files": {
+       "pre": {
+        "paper": "k-place-value-within-20/essential-pre.pdf",
+        "key": "k-place-value-within-20/essential-pre-key.pdf",
+        "items": 5,
+        "pages": 3
+       },
+       "post": {
+        "paper": "k-place-value-within-20/essential-post.pdf",
+        "key": "k-place-value-within-20/essential-post-key.pdf",
+        "items": 5,
+        "pages": 3
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "K.OA.3",
+    "name": "Multiplication and Division",
+    "grade": "K",
+    "strand": "Multiplication, Division, Operations",
+    "items": "k-multiplication-and-division/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W17",
+      "lessons": [
+       "K_Count_in_10s",
+       "K_Make_doubles"
+      ],
+      "files": {
+       "pre": {
+        "paper": "k-multiplication-and-division/standard-pre.pdf",
+        "key": "k-multiplication-and-division/standard-pre-key.pdf",
+        "items": 4,
+        "pages": 2
+       },
+       "post": {
+        "paper": "k-multiplication-and-division/standard-post.pdf",
+        "key": "k-multiplication-and-division/standard-post-key.pdf",
+        "items": 4,
+        "pages": 3
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W17",
+      "lessons": [
+       "K_Count_in_10s"
+      ],
+      "files": {
+       "pre": {
+        "paper": "k-multiplication-and-division/priority-pre.pdf",
+        "key": "k-multiplication-and-division/priority-pre-key.pdf",
+        "items": 3,
+        "pages": 2
+       },
+       "post": {
+        "paper": "k-multiplication-and-division/priority-post.pdf",
+        "key": "k-multiplication-and-division/priority-post-key.pdf",
+        "items": 3,
+        "pages": 2
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W17",
+      "lessons": [
+       "K_Count_in_10s"
+      ],
+      "files": {
+       "pre": {
+        "paper": "k-multiplication-and-division/essential-pre.pdf",
+        "key": "k-multiplication-and-division/essential-pre-key.pdf",
+        "items": 3,
+        "pages": 2
+       },
+       "post": {
+        "paper": "k-multiplication-and-division/essential-post.pdf",
+        "key": "k-multiplication-and-division/essential-post-key.pdf",
+        "items": 3,
+        "pages": 2
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "K.OA.1",
+    "name": "Addition and Subtraction within 10",
+    "grade": "K",
+    "strand": "Addition and Subtraction",
+    "items": "k-addition-and-subtraction-within-10/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W15",
+      "lessons": [
+       "K_Introduce_parts_and_wholes",
+       "K_Part_whole_model",
+       "K_Write_number_sentences",
+       "K_Fact_families_addition_facts",
+       "K_Number_bonds_within_10",
+       "K_Systematic_number_bonds_within_10",
+       "K_Number_bonds_to_10",
+       "K_Addition_add_together",
+       "K_Addition_add_more",
+       "K_Addition_problems",
+       "K_Find_a_part",
+       "K_Fact_families_the_eight_facts",
+       "K_Subtraction_find_a_part",
+       "K_Subtraction_take_away_cross_out",
+       "K_Subtraction_take_away_How_many_left",
+       "K_Subtraction_on_a_number_line",
+       "K_Add_or_subtract_1_or_2"
+      ],
+      "files": {
+       "pre": {
+        "paper": "k-addition-and-subtraction-within-10/standard-pre.pdf",
+        "key": "k-addition-and-subtraction-within-10/standard-pre-key.pdf",
+        "items": 8,
+        "pages": 4
+       },
+       "post": {
+        "paper": "k-addition-and-subtraction-within-10/standard-post.pdf",
+        "key": "k-addition-and-subtraction-within-10/standard-post-key.pdf",
+        "items": 8,
+        "pages": 4
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W16",
+      "lessons": [
+       "K_Introduce_parts_and_wholes",
+       "K_Part_whole_model",
+       "K_Write_number_sentences",
+       "K_Fact_families_addition_facts",
+       "K_Number_bonds_within_10",
+       "K_Systematic_number_bonds_within_10",
+       "K_Number_bonds_to_10",
+       "K_Addition_add_together",
+       "K_Addition_add_more",
+       "K_Addition_problems",
+       "K_Find_a_part",
+       "K_Fact_families_the_eight_facts",
+       "K_Subtraction_find_a_part",
+       "K_Subtraction_take_away_cross_out",
+       "K_Subtraction_take_away_How_many_left",
+       "K_Subtraction_on_a_number_line",
+       "K_Add_or_subtract_1_or_2"
+      ],
+      "files": {
+       "pre": {
+        "paper": "k-addition-and-subtraction-within-10/priority-pre.pdf",
+        "key": "k-addition-and-subtraction-within-10/priority-pre-key.pdf",
+        "items": 8,
+        "pages": 4
+       },
+       "post": {
+        "paper": "k-addition-and-subtraction-within-10/priority-post.pdf",
+        "key": "k-addition-and-subtraction-within-10/priority-post-key.pdf",
+        "items": 8,
+        "pages": 4
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W16",
+      "lessons": [
+       "K_Part_whole_model",
+       "K_Write_number_sentences",
+       "K_Fact_families_addition_facts",
+       "K_Number_bonds_within_10",
+       "K_Systematic_number_bonds_within_10",
+       "K_Number_bonds_to_10",
+       "K_Addition_add_together",
+       "K_Addition_add_more",
+       "K_Subtraction_find_a_part",
+       "K_Subtraction_take_away_cross_out",
+       "K_Subtraction_take_away_How_many_left",
+       "K_Add_or_subtract_1_or_2"
+      ],
+      "files": {
+       "pre": {
+        "paper": "k-addition-and-subtraction-within-10/essential-pre.pdf",
+        "key": "k-addition-and-subtraction-within-10/essential-pre-key.pdf",
+        "items": 8,
+        "pages": 4
+       },
+       "post": {
+        "paper": "k-addition-and-subtraction-within-10/essential-post.pdf",
+        "key": "k-addition-and-subtraction-within-10/essential-post-key.pdf",
+        "items": 8,
+        "pages": 4
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "K.OA.2",
+    "name": "Addition and Subtraction within 20",
+    "grade": "K",
+    "strand": "Addition and Subtraction",
+    "items": "k-addition-and-subtraction-within-20/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W17",
+      "lessons": [
+       "K_Add_subtract_within_5_column",
+       "K_Add_by_counting_on_within_20",
+       "K_Doubles",
+       "K_Subtraction_counting_back",
+       "K_Subtraction_finding_the_difference",
+       "K_Missing_number_problems"
+      ],
+      "files": {
+       "pre": {
+        "paper": "k-addition-and-subtraction-within-20/standard-pre.pdf",
+        "key": "k-addition-and-subtraction-within-20/standard-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "k-addition-and-subtraction-within-20/standard-post.pdf",
+        "key": "k-addition-and-subtraction-within-20/standard-post-key.pdf",
+        "items": 6,
+        "pages": 3
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W18",
+      "lessons": [
+       "K_Add_subtract_within_5_column",
+       "K_Add_by_counting_on_within_20",
+       "K_Doubles",
+       "K_Subtraction_counting_back",
+       "K_Subtraction_finding_the_difference"
+      ],
+      "files": {
+       "pre": {
+        "paper": "k-addition-and-subtraction-within-20/priority-pre.pdf",
+        "key": "k-addition-and-subtraction-within-20/priority-pre-key.pdf",
+        "items": 5,
+        "pages": 3
+       },
+       "post": {
+        "paper": "k-addition-and-subtraction-within-20/priority-post.pdf",
+        "key": "k-addition-and-subtraction-within-20/priority-post-key.pdf",
+        "items": 5,
+        "pages": 3
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W18",
+      "lessons": [
+       "K_Add_subtract_within_5_column",
+       "K_Add_by_counting_on_within_20",
+       "K_Doubles",
+       "K_Subtraction_counting_back",
+       "K_Subtraction_finding_the_difference"
+      ],
+      "files": {
+       "pre": {
+        "paper": "k-addition-and-subtraction-within-20/essential-pre.pdf",
+        "key": "k-addition-and-subtraction-within-20/essential-pre-key.pdf",
+        "items": 5,
+        "pages": 3
+       },
+       "post": {
+        "paper": "k-addition-and-subtraction-within-20/essential-post.pdf",
+        "key": "k-addition-and-subtraction-within-20/essential-post-key.pdf",
+        "items": 5,
+        "pages": 3
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "K.NBT.1",
+    "name": "Place Value within 50",
+    "grade": "K",
+    "strand": "Counting and Place Value",
+    "items": "k-place-value-within-50/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W20",
+      "lessons": [
+       "K_1_more_and_1_less",
+       "K_Count_from_20_to_50",
+       "K_20_30_40_and_50",
+       "K_The_number_line_to_50",
+       "K_Estimate_on_a_number_line_to_50",
+       "K_1_more_1_less",
+       "K_Count_by_making_groups_of_tens",
+       "K_Groups_of_tens_and_ones",
+       "K_Partition_into_tens_and_ones"
+      ],
+      "files": {
+       "pre": {
+        "paper": "k-place-value-within-50/standard-pre.pdf",
+        "key": "k-place-value-within-50/standard-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "k-place-value-within-50/standard-post.pdf",
+        "key": "k-place-value-within-50/standard-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W21",
+      "lessons": [
+       "K_1_more_and_1_less",
+       "K_Count_from_20_to_50",
+       "K_20_30_40_and_50",
+       "K_The_number_line_to_50",
+       "K_Estimate_on_a_number_line_to_50",
+       "K_1_more_1_less",
+       "K_Count_by_making_groups_of_tens",
+       "K_Groups_of_tens_and_ones",
+       "K_Partition_into_tens_and_ones"
+      ],
+      "files": {
+       "pre": {
+        "paper": "k-place-value-within-50/priority-pre.pdf",
+        "key": "k-place-value-within-50/priority-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "k-place-value-within-50/priority-post.pdf",
+        "key": "k-place-value-within-50/priority-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W21",
+      "lessons": [
+       "K_1_more_and_1_less",
+       "K_Count_from_20_to_50",
+       "K_20_30_40_and_50",
+       "K_1_more_1_less",
+       "K_Count_by_making_groups_of_tens",
+       "K_Groups_of_tens_and_ones",
+       "K_Partition_into_tens_and_ones"
+      ],
+      "files": {
+       "pre": {
+        "paper": "k-place-value-within-50/essential-pre.pdf",
+        "key": "k-place-value-within-50/essential-pre-key.pdf",
+        "items": 7,
+        "pages": 3
+       },
+       "post": {
+        "paper": "k-place-value-within-50/essential-post.pdf",
+        "key": "k-place-value-within-50/essential-post-key.pdf",
+        "items": 7,
+        "pages": 3
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "K.NBT.2",
+    "name": "Place Value within 100",
+    "grade": "K",
+    "strand": "Counting and Place Value",
+    "items": "k-place-value-within-100/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W20",
+      "lessons": [
+       "K_1_more_and_1_less",
+       "K_1_more_1_less",
+       "K_Count_from_50_to_100",
+       "K_Tens_to_100",
+       "K_The_number_line_to_100",
+       "K_Partition_into_tens_and_ones"
+      ],
+      "files": {
+       "pre": {
+        "paper": "k-place-value-within-100/standard-pre.pdf",
+        "key": "k-place-value-within-100/standard-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "k-place-value-within-100/standard-post.pdf",
+        "key": "k-place-value-within-100/standard-post-key.pdf",
+        "items": 6,
+        "pages": 3
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W21",
+      "lessons": [
+       "K_1_more_and_1_less",
+       "K_1_more_1_less",
+       "K_Count_from_50_to_100",
+       "K_Tens_to_100",
+       "K_The_number_line_to_100",
+       "K_Partition_into_tens_and_ones"
+      ],
+      "files": {
+       "pre": {
+        "paper": "k-place-value-within-100/priority-pre.pdf",
+        "key": "k-place-value-within-100/priority-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "k-place-value-within-100/priority-post.pdf",
+        "key": "k-place-value-within-100/priority-post-key.pdf",
+        "items": 6,
+        "pages": 3
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W21",
+      "lessons": [
+       "K_1_more_and_1_less",
+       "K_1_more_1_less",
+       "K_Count_from_50_to_100",
+       "K_Tens_to_100",
+       "K_Partition_into_tens_and_ones"
+      ],
+      "files": {
+       "pre": {
+        "paper": "k-place-value-within-100/essential-pre.pdf",
+        "key": "k-place-value-within-100/essential-pre-key.pdf",
+        "items": 5,
+        "pages": 3
+       },
+       "post": {
+        "paper": "k-place-value-within-100/essential-post.pdf",
+        "key": "k-place-value-within-100/essential-post-key.pdf",
+        "items": 5,
+        "pages": 3
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "K.MD.1",
+    "name": "Length and Height",
+    "grade": "K",
+    "strand": "Measurement",
+    "items": "k-length-and-height/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W21",
+      "lessons": [
+       "K_Sort_count_find_total",
+       "K_Compare_lengths_and_heights"
+      ],
+      "files": {
+       "pre": {
+        "paper": "k-length-and-height/standard-pre.pdf",
+        "key": "k-length-and-height/standard-pre-key.pdf",
+        "items": 4,
+        "pages": 2
+       },
+       "post": {
+        "paper": "k-length-and-height/standard-post.pdf",
+        "key": "k-length-and-height/standard-post-key.pdf",
+        "items": 4,
+        "pages": 2
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W21",
+      "lessons": [
+       "K_Sort_count_find_total",
+       "K_Compare_lengths_and_heights"
+      ],
+      "files": {
+       "pre": {
+        "paper": "k-length-and-height/priority-pre.pdf",
+        "key": "k-length-and-height/priority-pre-key.pdf",
+        "items": 4,
+        "pages": 2
+       },
+       "post": {
+        "paper": "k-length-and-height/priority-post.pdf",
+        "key": "k-length-and-height/priority-post-key.pdf",
+        "items": 4,
+        "pages": 2
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W21",
+      "lessons": [
+       "K_Sort_count_find_total",
+       "K_Compare_lengths_and_heights"
+      ],
+      "files": {
+       "pre": {
+        "paper": "k-length-and-height/essential-pre.pdf",
+        "key": "k-length-and-height/essential-pre-key.pdf",
+        "items": 4,
+        "pages": 2
+       },
+       "post": {
+        "paper": "k-length-and-height/essential-post.pdf",
+        "key": "k-length-and-height/essential-post-key.pdf",
+        "items": 4,
+        "pages": 2
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "K.MD.2",
+    "name": "Mass and Volume",
+    "grade": "K",
+    "strand": "Measurement",
+    "items": "k-mass-and-volume/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W25",
+      "lessons": [
+       "K_Heavier_and_lighter",
+       "K_Measure_mass",
+       "K_Compare_mass",
+       "K_Full_and_empty",
+       "K_Compare_volume",
+       "K_Measure_capacity",
+       "K_Compare_capacity"
+      ],
+      "files": {
+       "pre": {
+        "paper": "k-mass-and-volume/standard-pre.pdf",
+        "key": "k-mass-and-volume/standard-pre-key.pdf",
+        "items": 7,
+        "pages": 3
+       },
+       "post": {
+        "paper": "k-mass-and-volume/standard-post.pdf",
+        "key": "k-mass-and-volume/standard-post-key.pdf",
+        "items": 7,
+        "pages": 3
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W25",
+      "lessons": [
+       "K_Heavier_and_lighter",
+       "K_Measure_mass",
+       "K_Compare_mass",
+       "K_Measure_capacity",
+       "K_Compare_capacity"
+      ],
+      "files": {
+       "pre": {
+        "paper": "k-mass-and-volume/priority-pre.pdf",
+        "key": "k-mass-and-volume/priority-pre-key.pdf",
+        "items": 5,
+        "pages": 3
+       },
+       "post": {
+        "paper": "k-mass-and-volume/priority-post.pdf",
+        "key": "k-mass-and-volume/priority-post-key.pdf",
+        "items": 5,
+        "pages": 3
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W25",
+      "lessons": [
+       "K_Heavier_and_lighter",
+       "K_Compare_mass",
+       "K_Compare_capacity"
+      ],
+      "files": {
+       "pre": {
+        "paper": "k-mass-and-volume/essential-pre.pdf",
+        "key": "k-mass-and-volume/essential-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "k-mass-and-volume/essential-post.pdf",
+        "key": "k-mass-and-volume/essential-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "K.G.3",
+    "name": "Position and Direction",
+    "grade": "K",
+    "strand": "Geometry",
+    "items": "k-position-and-direction/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W27",
+      "lessons": [
+       "K_Describe_turns",
+       "K_Describe_position_left_and_right",
+       "K_Describe_position_forwards_and_backwards",
+       "K_Describe_position_above_and_below",
+       "K_Ordinal_numbers"
+      ],
+      "files": {
+       "pre": {
+        "paper": "k-position-and-direction/standard-pre.pdf",
+        "key": "k-position-and-direction/standard-pre-key.pdf",
+        "items": 5,
+        "pages": 3
+       },
+       "post": {
+        "paper": "k-position-and-direction/standard-post.pdf",
+        "key": "k-position-and-direction/standard-post-key.pdf",
+        "items": 5,
+        "pages": 3
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W27",
+      "lessons": [
+       "K_Describe_position_left_and_right",
+       "K_Describe_position_forwards_and_backwards",
+       "K_Describe_position_above_and_below",
+       "K_Ordinal_numbers"
+      ],
+      "files": {
+       "pre": {
+        "paper": "k-position-and-direction/priority-pre.pdf",
+        "key": "k-position-and-direction/priority-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "k-position-and-direction/priority-post.pdf",
+        "key": "k-position-and-direction/priority-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W27",
+      "lessons": [
+       "K_Describe_position_left_and_right",
+       "K_Describe_position_forwards_and_backwards",
+       "K_Describe_position_above_and_below"
+      ],
+      "files": {
+       "pre": {
+        "paper": "k-position-and-direction/essential-pre.pdf",
+        "key": "k-position-and-direction/essential-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "k-position-and-direction/essential-post.pdf",
+        "key": "k-position-and-direction/essential-post-key.pdf",
+        "items": 6,
+        "pages": 3
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "K.G.1",
+    "name": "Shape",
+    "grade": "K",
+    "strand": "Geometry",
+    "items": "k-shape/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W29",
+      "lessons": [
+       "K_Recognise_and_name_3D_shapes",
+       "K_Sort_3D_shapes",
+       "K_Recognise_and_name_2D_shapes",
+       "K_Sort_2D_shapes",
+       "K_Patterns_with_2D_and_3D_shapes",
+       "K_Build_and_draw_shapes",
+       "K_Compose_shapes"
+      ],
+      "files": {
+       "pre": {
+        "paper": "k-shape/standard-pre.pdf",
+        "key": "k-shape/standard-pre-key.pdf",
+        "items": 7,
+        "pages": 3
+       },
+       "post": {
+        "paper": "k-shape/standard-post.pdf",
+        "key": "k-shape/standard-post-key.pdf",
+        "items": 7,
+        "pages": 3
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W30",
+      "lessons": [
+       "K_Recognise_and_name_3D_shapes",
+       "K_Sort_3D_shapes",
+       "K_Recognise_and_name_2D_shapes",
+       "K_Sort_2D_shapes",
+       "K_Build_and_draw_shapes",
+       "K_Compose_shapes"
+      ],
+      "files": {
+       "pre": {
+        "paper": "k-shape/priority-pre.pdf",
+        "key": "k-shape/priority-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "k-shape/priority-post.pdf",
+        "key": "k-shape/priority-post-key.pdf",
+        "items": 6,
+        "pages": 3
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W30",
+      "lessons": [
+       "K_Recognise_and_name_3D_shapes",
+       "K_Recognise_and_name_2D_shapes",
+       "K_Build_and_draw_shapes",
+       "K_Compose_shapes"
+      ],
+      "files": {
+       "pre": {
+        "paper": "k-shape/essential-pre.pdf",
+        "key": "k-shape/essential-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "k-shape/essential-post.pdf",
+        "key": "k-shape/essential-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     }
+    }
+   },
+   {
     "unit": "G2.NBT.1",
     "name": "Place Value",
     "grade": "G2",
@@ -5521,61 +6463,6 @@
    {
     "unit": "PK.G.7",
     "name": "Consolidation: Patterns & Relationships",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "K.CC.1",
-    "name": "Place Value within 10",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "K.CC.2",
-    "name": "Place Value within 20",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "K.OA.3",
-    "name": "Multiplication and Division",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "K.OA.1",
-    "name": "Addition and Subtraction within 10",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "K.OA.2",
-    "name": "Addition and Subtraction within 20",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "K.NBT.1",
-    "name": "Place Value within 50",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "K.NBT.2",
-    "name": "Place Value within 100",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "K.MD.1",
-    "name": "Length and Height",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "K.MD.2",
-    "name": "Mass and Volume",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "K.G.3",
-    "name": "Position and Direction",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "K.G.1",
-    "name": "Shape",
     "why": "no lessons of its own on the calendar"
    },
    {
