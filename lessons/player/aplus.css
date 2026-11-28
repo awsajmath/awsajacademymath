@@ -386,6 +386,44 @@ html.aplus #toast{bottom:calc(var(--ap-bar) + 14px)}
 html.aplus[data-theme=dark] #toast{background:#E6EBF0;color:#0F1419}
 html.aplus #bar #mgFb{display:none}
 
+/* ---------- the kit tools (lessons/player/tk, ⚙ New tools): a tab, a band, a split or a floating window. Never scaled:
+   the tool is redrawn to its box (its own ResizeObserver). Title bar in the A+ size (52 px, 44 px buttons) */
+html.aplus .panel.wyp{border-radius:14px}
+html.aplus .ap-host>.panel.wyp{container-type:inline-size;overflow:hidden;border-width:2px}
+html.aplus .ap-host>.panel.wyp .wyrz{display:none}
+html.aplus .panel.wyp .wyrz{right:2px;bottom:2px;width:44px;height:44px}   /* inside the window: never under the bottom bar */
+html.aplus .panel.wyp .ph{min-height:52px;padding:2px 4px 2px 10px;border-radius:13px 13px 0 0;background:var(--win);color:var(--ink)}
+html.aplus body .panel.wyp .ph button{min-width:44px;height:44px;border-radius:12px;padding:0 6px;font-size:17px;color:var(--muted)}
+html.aplus body .panel.wyp .ph button.wyhelp{width:44px;font-size:22px;border-width:2px;color:var(--accent)}
+html.aplus body .panel.wyp .ph button.zm,html.aplus body .panel.wyp .ph button.zp{border:1px solid var(--line)}
+html.aplus body .panel.wyp .ph button:hover{background:var(--win2);color:var(--ink)}
+html.aplus body .panel.wyp .ph button.x:hover{background:var(--bad);color:#fff}
+html.aplus .panel.wyp .ph .pbtns,html.aplus .panel.wyp .ph .wybtns{gap:0}
+html.aplus .panel.wyp .ph .wyico{margin-right:4px}
+html.aplus .panel.wyp .wyt{border-radius:0 0 13px 13px}
+@container (max-width:560px){html.aplus .panel.wyp .ph .pt{font-size:0!important}html.aplus .panel.wyp .ph{padding-left:6px}}
+@container (max-width:470px){html.aplus body .panel.wyp .ph button.zm,html.aplus body .panel.wyp .ph button.zp{display:none}}
+/* an overlay tool (ruler, protractor, angle) turns: the round handle at its bottom-left corner (double-tap: straight again) */
+html.aplus .panel .ap-rot{display:none}
+html.aplus .panel.ap-ovl .ap-rot{display:grid;place-items:center;position:absolute;left:-14px;bottom:-14px;width:46px;height:46px;border-radius:50%;background:var(--c-acc);color:#fff;
+  border:3px solid var(--c-panel);box-shadow:0 2px 8px rgba(0,0,0,.35);font:700 22px/1 Lexend,sans-serif;cursor:grab;touch-action:none;z-index:4;user-select:none}
+html.aplus .panel.ap-ovl.ap-turning,html.aplus .panel.ap-ovl.ap-turning>.pb2{transition:none!important}
+html.aplus .panel.ap-ovl{overflow:visible}
+/* two tabs at once: side by side (a wide screen) or one above the other */
+html.aplus #apBody.two .appane.on.p1{right:calc(50% + 4px)}html.aplus #apBody.two .appane.on.p2{left:calc(50% + 4px)}
+html.aplus #apBody.two.stack .appane.on.p1{right:0;bottom:calc(50% + 4px)}html.aplus #apBody.two.stack .appane.on.p2{left:0;top:calc(50% + 4px)}
+html.aplus #apBody.two::after{content:'';position:absolute;top:12px;bottom:12px;left:calc(50% - 1px);width:2px;background:var(--c-line);border-radius:1px}
+html.aplus #apBody.two.stack::after{top:calc(50% - 1px);bottom:auto;left:12px;right:12px;width:auto;height:2px}
+html.aplus .ap-tab.second{background:var(--c-panel2);color:var(--c-ink);box-shadow:inset 0 -4px 0 var(--c-acc)}
+html.aplus #apTwo.on{background:var(--c-acc-soft);box-shadow:inset 0 0 0 2px var(--c-acc)}
+html.aplus #apdeck.collapsed #apTwo,html.aplus #apTwo[hidden]{display:none}
+/* the PDF view: the magic pens' marks (mirrored from the sheet page) and 💬 by each problem */
+html.aplus .appage .apmg{position:absolute;inset:0;pointer-events:none;z-index:3}
+html.aplus .appage .apmg svg{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible}
+html.aplus .appage .sqfb{position:absolute;z-index:6;transform:translate(-100%,-100%);margin:-4px 0 0 -4px;font-size:12px;line-height:1;padding:2px 3px;border:1px solid #9aaabd;border-radius:6px;background:rgba(255,255,255,.92);cursor:pointer;opacity:.55}
+html.aplus .appage .sqfb:hover{opacity:1;border-color:#1F5FA8}
+html.aplus body.inking .appage .sqfb{pointer-events:none;opacity:.2}
+
 /* laptop widths */
 @media (max-width:1500px){
   html.aplus #aphdr .ttl span{display:none}

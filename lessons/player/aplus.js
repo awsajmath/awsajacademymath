@@ -51,6 +51,7 @@
     const d = isDark();
     root.dataset.theme = d ? 'dark' : 'light';
     root.toggleAttribute('data-dim', d && dimSlides);
+    root.dataset.tkTheme = d ? 'dark' : 'light';       // the kit tools (lessons/player/tk) follow the A+ theme
     const b = $('#apTheme');
     if (b) { b.textContent = d ? '☀' : '☾'; b.title = d ? 'Light mode' : 'Dark mode'; b.setAttribute('aria-label', b.title); }
     $$('[data-th]').forEach(x => x.classList.toggle('on', x.dataset.th === themePref));
@@ -72,6 +73,7 @@
 
   function init() {
     const P = window.AwsajPlayer, N = P.nav, NAV = window.AwsajNav || {}, MG = window.AwsajMagic || null, DK = window.AwsajDock || null;
+    root.dataset.tkTheme = isDark() ? 'dark' : 'light';      // again: tk.js may have set its own after aplus.js ran
     const TOOLS = P.TOOLS;
     const PLACES = window.AWSAJ_TOOL_PLACES || {};
     const body = document.body, stage = $('#stage'), wrap = $('#wrap'), sheetEl = $('#sheet');
@@ -122,6 +124,7 @@
     const deck = h('aside', 'ap-ui'); deck.id = 'apdeck'; deck.setAttribute('aria-label', 'Side deck');
     deck.innerHTML = `<div id="apEdge" title="Drag to make the deck wider or narrower" aria-label="Resize the side deck"><i></i></div>
       <div id="apTabbar"><div id="apTabs" role="tablist" aria-label="Open tabs"><div id="apPins"></div><div id="apScroll"></div></div>
+        <button class="ap-ib" id="apTwo" title="Two tabs at once (side by side)" aria-label="Two tabs at once" aria-pressed="false">⊟</button>
         <button class="ap-ib" id="apMore" title="All tabs and more" aria-label="All tabs and more">▾<b></b></button>
         <button class="ap-ib" id="apCollapse" title="Fold the deck to a thin rail" aria-label="Fold the deck">⟩</button></div>
       <div id="apMoreMenu" role="menu"></div>
@@ -162,15 +165,15 @@
 
     /* ================================================================ state */
     const KEY = 'deck:' + LID;
-    const S = { tabs: [], active: 'guide', collapsed: false, width: null, stage: null };
+    const S = { tabs: [], active: 'guide', collapsed: false, width: null, stage: null, two: null, width2: null, prev: null };
     const W = {};                  // panel id -> { id, k, el, where: 'tab'|'stage'|'float'|'overlay', tucked, used, upd }
     let view = 'slides', quiet = 0, penOff = 0, released = false, restoring = false;
     const saved = LS.get(KEY, null);
-    if (saved) Object.assign(S, { collapsed: !!saved.collapsed, width: saved.width || null, active: saved.active || 'guide' });
+    if (saved) Object.assign(S, { collapsed: !!saved.collapsed, width: saved.width || null, active: saved.active || 'guide', two: saved.two || null, width2: saved.width2 || null });
     function save() {
       if (quiet || restoring) return;
       LS.set(KEY, { tabs: S.tabs.filter(t => isTool(t.id) && !/^tool:p-pc-/.test(t.id)).map(t => { const w = W[kOf(t.id)]; return w && w.el && w.el._tool ? { id: t.id, k: w.k, cfg: w.el._tool.cfg || null, where: w.where, tucked: !!w.tucked } : null; }).filter(Boolean),
-        active: S.active, collapsed: S.collapsed, width: S.width, view });
+        active: S.active, collapsed: S.collapsed, width: S.width, view, two: S.two, width2: S.width2 });
     }
     const isTool = id => !!id && id.startsWith('tool:'), kOf = id => id.slice(5);
     const tab = id => S.tabs.find(t => t.id === id);
@@ -193,7 +196,11 @@
     let autoFold = false, autoKeep = null;
     const folded = () => S.collapsed || autoFold;
     const unfold = () => { if (autoFold) { autoKeep = S.stage; autoFold = false; } S.collapsed = false; };
-    const deckW = () => (folded() ? RAIL : openW());
+    // two tabs at once: side by side when the screen leaves the problem 560 px beside a 720 px deck, else one above the other
+    const twoSide = () => !!S.two && innerWidth - 560 >= 720;
+    const twoW = () => Math.round(Math.min(innerWidth - 560, Math.max(720, S.width2 || openW() * 1.7)));
+    const bodyW = () => (twoSide() ? twoW() : openW());
+    const deckW = () => (folded() ? RAIL : bodyW());
     const mainR = () => ({ x: 0, y: HDR, w: innerWidth, h: innerHeight - HDR - BAR });
     const slideCells = () => view === 'slides' && !P.popOpen() && P.probs().length > 1;
     const camW = () => (view !== 'slides' || slideCells() ? CAMW : 0);
@@ -265,12 +272,12 @@
       const k = stageW(); if (!k) autoKeep = null;
       let af = false;
       if (k && !S.collapsed && autoKeep !== k && !bandE(edgeOf(W[k].k))) {
-        const sw = innerWidth - openW() - camW(), ww = Math.min(sw - 360, Math.max(320, sw * sizeOf(W[k].k, 'right')));
+        const sw = innerWidth - bodyW() - camW(), ww = Math.min(sw - 360, Math.max(320, sw * sizeOf(W[k].k, 'right')));
         af = sw - ww < 560;
       }
       if (af !== autoFold) { autoFold = af; render(); }
       deck.style.width = deckW() + 'px';
-      $('#apBody').style.width = openW() + 'px';
+      $('#apBody').style.width = bodyW() + 'px';
       const b = curBox();
       stHost.classList.toggle('on', !!b);
       ['top', 'bottom', 'left', 'right'].forEach(e => stHost.classList.toggle('e-' + e, !!b && b.e === e));
@@ -434,8 +441,68 @@
         for (const [page, base, vp, i] of pages) { await page.render({ canvasContext: base.getContext('2d'), viewport: vp }).promise; pdfRedraw(i); }
       } catch (e) { pdfCam.innerHTML = `<div class="sheetmsg">The PDF could not be shown here (${esc(e.message)}). <a href="${esc(src)}" target="_blank">Open it</a></div>`; }
     }
+    /* the PDF's 🪄 magic colour and ✨ magic answer: magic.js acts on the sheet page under the PDF page (the same place,
+       kept hidden), and its marks are mirrored here onto the PDF page (one SVG over the picture, under the ink) */
+    const SVGNS = 'http://www.w3.org/2000/svg';
+    const sheetFrame = i => { const sp = P.sheetPages()[i]; const fr = sp && sp.el && sp.el.querySelector('iframe.hframe'); return fr && fr.contentDocument && fr.contentDocument.body ? { sp: sp.el, fr, d: fr.contentDocument } : null; };
+    let mgQ = 0;
+    const mgSoon = () => { cancelAnimationFrame(mgQ); mgQ = requestAnimationFrame(() => pdfPages.forEach((p, i) => mirrorMagic(i))); };
+    function mirrorMagic(i) {
+      const pg = pdfPages[i], S0 = sheetFrame(i); if (!pg) return;
+      let lay = pg.el.querySelector(':scope > .apmg');
+      if (!S0) { if (lay) lay.remove(); return; }
+      const { sp, fr, d } = S0;
+      if (!fr._apmg && window.MutationObserver) { fr._apmg = new MutationObserver(mgSoon); fr._apmg.observe(d.body, { subtree: true, childList: true, attributes: true, attributeFilter: ['data-mg-c', 'data-mg-on', 'class'] }); }
+      const marks = [...d.querySelectorAll('[data-mg-c], [data-mg="cell"], [data-mg="txt"], .mg-a, .mg-circ')];
+      if (!marks.length) { if (lay) lay.remove(); return; }
+      const s = sp.getBoundingClientRect(), r = fr.getBoundingClientRect(); if (!s.width || !r.width) return;
+      const k = r.width / fr.offsetWidth, ox = r.left - s.left, oy = r.top - s.top;
+      if (!lay) { lay = h('div', 'apmg'); pg.el.insertBefore(lay, pg.cv); }
+      const svg = document.createElementNS(SVGNS, 'svg'); svg.setAttribute('viewBox', `0 0 ${s.width} ${s.height}`); svg.setAttribute('preserveAspectRatio', 'none');
+      const add = (tag, at) => { const e = document.createElementNS(SVGNS, tag); Object.keys(at).forEach(a => e.setAttribute(a, at[a])); svg.appendChild(e); return e; };
+      const box = el => { const b = el.getBoundingClientRect(); return { x: ox + b.left * k, y: oy + b.top * k, w: b.width * k, h: b.height * k }; };
+      marks.forEach(el => {
+        const cs = d.defaultView.getComputedStyle(el);
+        if (el.namespaceURI === SVGNS) {          // a coloured part, a coloured cell, an answer in a picture: the same shape, in the same place
+          const M = el.getScreenCTM(); if (!M) return;
+          const c = el.cloneNode(true); c.removeAttribute('transform'); c.removeAttribute('class'); c.removeAttribute('style');
+          c.setAttribute('transform', `translate(${ox} ${oy}) scale(${k}) matrix(${M.a} ${M.b} ${M.c} ${M.d} ${M.e} ${M.f})`);
+          if (el.dataset.mg === 'txt') { c.setAttribute('fill', cs.fill); }
+          else { c.setAttribute('fill', el.getAttribute('data-mg-c') || cs.fill); c.setAttribute('fill-opacity', '1'); c.setAttribute('stroke', cs.stroke || 'none'); c.setAttribute('stroke-width', cs.strokeWidth || '0'); }
+          svg.appendChild(c); return;
+        }
+        if (el.classList.contains('mg-a')) {      // an answer written in a box
+          const b = box(el); if (!b.w) return;
+          if (el.classList.contains('blank')) add('rect', { x: b.x, y: b.y, width: b.w, height: b.h, rx: 4 * k, fill: 'rgba(255,255,255,.85)' });
+          const t = add('text', { x: b.x + b.w / 2, y: b.y + b.h / 2, 'text-anchor': 'middle', 'dominant-baseline': 'central', 'font-family': 'Andika, sans-serif', 'font-weight': 700, 'font-size': parseFloat(cs.fontSize) * k, fill: cs.color });
+          t.textContent = el.textContent; return;
+        }
+        if (el.classList.contains('mg-circ')) {   // a ring round the right choice (its ::after: 12 / 10 px outside)
+          const b = box(el), x = b.x - 12 * k, y = b.y - 10 * k, w = b.w + 24 * k, hh = b.h + 20 * k;
+          add('rect', { x, y, width: w, height: hh, rx: w / 2, ry: hh / 2, fill: 'none', stroke: '#6A1B9A', 'stroke-width': 4 * k });
+        }
+      });
+      lay.replaceChildren(svg);
+    }
+    // 💬 by each problem on the PDF page (as on the sheet): the same note, about that problem
+    function pdfFbMarks() {
+      const seen = new Set();
+      (P.sheetMap || []).forEach(m => {
+        const pg = pdfPages[m.p], id = m.p + '|' + m.q; if (!pg || seen.has(id)) return; seen.add(id);
+        let b = [...pg.el.querySelectorAll(':scope > .sqfb')].find(x => x.dataset.id === id);
+        if (!b) {
+          b = h('button', 'sqfb', '💬'); b.type = 'button'; b.dataset.id = id; b.dataset.q = m.q;
+          const sb = $$('#sheet .sqfb').find(x => x.dataset.id === id); b.title = sb ? sb.title : 'Feedback on this problem';
+          ['pointerdown', 'pointerup'].forEach(t => b.addEventListener(t, e => e.stopPropagation()));
+          b.addEventListener('click', e => { e.stopPropagation(); const sb2 = $$('#sheet .sqfb').find(x => x.dataset.id === id); if (sb2) sb2.click(); else P.feedback({ type: 'problem' }); });
+          pg.el.appendChild(b);
+        }
+        b.style.top = (m.b * 100) + '%'; b.style.left = (m.r * 100) + '%';
+      });
+    }
     // the sheet problem in focus, on the PDF page (the same map: L.sheetMap)
     function mirrorPdfFocus() {
+      try { pdfFbMarks(); mgSoon(); } catch (e) { }
       const q = N.sheetQ(); $$('.apfocus', pdfCam).forEach(x => x.remove());
       if (!q || !pdfPages[q.p]) return;
       const f = h('div', 'apfocus'), pad = 7;
@@ -537,7 +604,26 @@
     function order() { S.tabs.sort((a, b) => (PINNED.includes(b.id) ? 1 : 0) - (PINNED.includes(a.id) ? 1 : 0) || (PINNED.includes(a.id) ? PINNED.indexOf(a.id) - PINNED.indexOf(b.id) : 0)); }
     // a tool that is out (on the stage, floating, on the problem) is seen there: its tab is a shadow, and the deck shows
     // the guide (tap the shadow tab to bring the tool in)
-    function fixActive() { if (!tab(S.active) || tabOut(S.active)) S.active = 'guide'; }
+    function fixActive() {
+      if (!tab(S.active) || tabOut(S.active)) S.active = 'guide';
+      if (S.two && (S.two === S.active || !tab(S.two) || tabOut(S.two))) S.two = pickTwo();
+    }
+    // the second tab: the one shown before, else a tool tab, else a pinned tab
+    function pickTwo() {
+      const okT = id => id && id !== S.active && tab(id) && !tabOut(id);
+      if (okT(S.prev)) return S.prev;
+      const t = S.tabs.find(x => isTool(x.id) && okT(x.id)) || S.tabs.find(x => okT(x.id));
+      return t ? t.id : null;
+    }
+    function setTwo(on) {
+      const was = !!S.two;
+      S.two = on ? (S.two || pickTwo()) : null;
+      if (S.two && folded()) unfold();
+      render(); schedule(); save();
+      if (!!S.two !== was) toast(S.two ? `Two tabs: ${meta(S.active).name} and ${meta(S.two).name}. Tap a tab to change the first one; ⊟ for one tab again.` : 'One tab again.');
+      setTimeout(fitHosted, DUR + 60);
+    }
+    A.setTwo = setTwo;
     function render() {
       order(); fixActive();
       const live = new Map($$('.ap-tab', tabsEl).filter(e => !e.classList.contains('closing')).map(e => [e.dataset.id, e]));
@@ -547,7 +633,7 @@
         (PINNED.includes(t.id) ? pinsEl : scrollEl).appendChild(el);
         const m = meta(t.id), on = t.id === S.active, w = isTool(t.id) ? W[kOf(t.id)] : null, out = !!w && isOut(w);
         $('.tn', el).textContent = m.name;
-        el.classList.toggle('on', on); el.classList.toggle('shadow', out); el.classList.toggle('tucked', !!w && !out && !!w.tucked); el.classList.toggle('upd', !!(w && w.upd));
+        el.classList.toggle('on', on); el.classList.toggle('second', !!S.two && t.id === S.two); el.classList.toggle('shadow', out); el.classList.toggle('tucked', !!w && !out && !!w.tucked); el.classList.toggle('upd', !!(w && w.upd));
         el.setAttribute('aria-selected', on ? 'true' : 'false');
         el.title = out ? `${m.full}: ${whereName(w)}. Tap to bring it into the tab` : w && w.tucked ? `${m.full}: tap to send it back out` : m.full;
         const pl = $('.tpl', el);
@@ -555,7 +641,12 @@
           pl.textContent = st ? '⤡' : '⤢'; pl.title = st ? 'Back into its tab' : `Bigger: ${catPlace(w.k) === 'overlay' ? 'on the problem' : EDGE_NAME[edgeOf(w.k)]}`; pl.setAttribute('aria-label', pl.title); }
       });
       const act = tab(S.active), actOut = act && tabOut(act.id);
-      $$('.appane', deckBody).forEach(p => p.classList.toggle('on', p.dataset.id === S.active && !actOut));
+      $$('.appane', deckBody).forEach(p => { const a = p.dataset.id === S.active && !actOut, b = !!S.two && p.dataset.id === S.two;
+        p.classList.toggle('on', a || b); p.classList.toggle('p1', a && !!S.two); p.classList.toggle('p2', b); });
+      deckBody.classList.toggle('two', !!S.two && !actOut); deckBody.classList.toggle('stack', !!S.two && !twoSide());
+      const tw = $('#apTwo'); tw.classList.toggle('on', !!S.two); tw.setAttribute('aria-pressed', S.two ? 'true' : 'false');
+      tw.title = S.two ? 'One tab at a time' : 'Two tabs at once (side by side)'; tw.setAttribute('aria-label', tw.title);
+      tw.hidden = !S.two && openW() < 440;          // a narrow deck keeps its room for the tabs (▾ has "Two tabs at once")
       const note = $('#apOut'); note.classList.toggle('on', !!actOut);
       if (actOut) { const m = meta(act.id); $('.on-t', note).innerHTML = `<b>${esc(m.icon)} ${esc(m.full)}</b> is ${esc(whereName(W[kOf(act.id)]))}.`; }
       deck.classList.toggle('collapsed', folded());
@@ -574,6 +665,8 @@
     scrollEl.addEventListener('scroll', overflow);
     function activate(id, o = {}) {
       const t = tab(id); if (!t) return;
+      if (S.two && id === S.two) S.two = S.active;            // two tabs: the second one swaps with the first
+      if (id !== S.active) S.prev = S.active;
       S.active = id;
       if (isTool(id)) { const w = W[kOf(id)]; if (w) { w.upd = false; w.used = Date.now(); } }
       if (folded() && o.expand !== false) { unfold(); schedule(); }
@@ -695,6 +788,7 @@
       const el = w.el, from = o.from || rect(el);
       const host = hostOf(w);
       el.classList.toggle('ap-ovl', w.where === 'overlay');
+      turnable(w);
       if (w.where === 'tab' || w.where === 'stage') {
         el.dataset.docked = '1';
         if (el.parentNode !== host) host.appendChild(el);
@@ -706,8 +800,12 @@
         if (w.where === 'float') {
           const r = LS.get('float:' + w.k, null) || o.at || defaultFloat(el);
           el.style.left = Math.round(r.x) + 'px'; el.style.top = Math.round(r.y) + 'px';
-          if (r.z && el._setZ) el._setZ(r.z);
+          if (r.z && el._setZ && !el._tk) el._setZ(r.z);
+          // a kit tool: the size it had floating, else a window beside the problem at the height its picture needs
+          if (el._tk) { const A0 = A.area(), sw = r.w > 200 && r.h > 160;
+            el.style.width = Math.round(sw ? r.w : Math.min(el.offsetWidth || 860, Math.max(480, (A0.r - A0.l) * 0.55))) + 'px'; if (sw) el.style.height = Math.round(r.h) + 'px'; }
           if (el._fit) el._fit(true);
+          if (el._tk && !(r.w > 200 && r.h > 160) && el._wyFit) el._wyFit();
         } else placeOverlay(w);
       }
       if (o.fly !== false) requestAnimationFrame(() => fly(el, from));
@@ -750,6 +848,7 @@
     // fit each hosted tool to its box: the whole tool shows, the main controls at the top, no scroll if it can be helped
     function fitTool(w) {
       const el = w.el; if (!el.isConnected || !el._setZ || (w.where !== 'tab' && w.where !== 'stage')) return;
+      if (el._tk) return;                   // a kit tool is never scaled: it is redrawn to its box (tk.js, its ResizeObserver)
       const pb = el.querySelector('.pb2'); if (!pb || pb.style.display === 'none') return;
       if (w.where === 'tab' && !el.closest('.appane.on')) return;
       const auto = w.zoomUser == null;
@@ -874,7 +973,32 @@
       if (at) { w.el.style.left = Math.round(Math.max(4, at.x - 160)) + 'px'; w.el.style.top = Math.round(Math.max(HDR + 4, at.y - 24)) + 'px'; if (w.el._fit) w.el._fit(); saveFloat(w); }
       render(); schedule(); save();
     }
-    function saveFloat(w) { const r = w.el.getBoundingClientRect(); if (r.width) LS.set('float:' + w.k, { x: r.left, y: r.top, z: w.el._getZ ? w.el._getZ() : 1 }); }
+    function saveFloat(w) { const r = w.el.getBoundingClientRect(); if (r.width) LS.set('float:' + w.k, Object.assign({ x: r.left, y: r.top, z: w.el._getZ ? w.el._getZ() : 1 }, w.el._tk ? { w: r.width, h: r.height } : {})); }
+    // an overlay tool (ruler, protractor, angle) lies on the problem and turns: drag the round ⟳ handle (it snaps to
+    // 5°, and to 0 / 90 / 180 / 270 near them); a double tap sets it straight again. Remembered per tool. The tool turns,
+    // its title bar stays level (it can still be moved and closed).
+    const ROT_SNAP = 5;
+    function turnable(w) {
+      const el = w.el, on = w.where === 'overlay', tb = el.querySelector(':scope > .pb2') || el;
+      let hd = el.querySelector(':scope > .ap-rot');
+      if (!on) { tb.style.rotate = ''; return; }
+      tb.style.rotate = (LS.get('rot:' + w.k, 0) || 0) + 'deg';
+      if (hd) return;
+      hd = h('b', 'ap-rot', '⟳'); hd.title = 'Turn: drag round. Double tap: straight again'; hd.setAttribute('aria-label', 'Turn the tool'); hd.setAttribute('role', 'button');
+      el.appendChild(hd);
+      let d = null;
+      const ang = e => { const r = tb.getBoundingClientRect(); return Math.atan2(e.clientY - (r.top + r.height / 2), e.clientX - (r.left + r.width / 2)) * 180 / Math.PI; };
+      hd.addEventListener('pointerdown', e => { e.stopPropagation(); e.preventDefault(); hd.setPointerCapture(e.pointerId); d = { a0: ang(e), r0: parseFloat(tb.style.rotate) || 0 }; el.classList.add('ap-turning'); });
+      hd.addEventListener('pointermove', e => {
+        if (!d) return; e.stopPropagation();
+        let r = d.r0 + ang(e) - d.a0; r = ((r % 360) + 540) % 360 - 180;
+        const q = Math.round(r / 90) * 90; r = Math.abs(r - q) < 4 ? q : Math.round(r / ROT_SNAP) * ROT_SNAP;
+        tb.style.rotate = (r === -180 ? 180 : r) + 'deg';
+      });
+      const up = () => { if (!d) return; d = null; el.classList.remove('ap-turning'); const W0 = Object.values(W).find(x => x.el === el); if (W0) LS.set('rot:' + W0.k, parseFloat(tb.style.rotate) || 0); };
+      hd.addEventListener('pointerup', up); hd.addEventListener('pointercancel', up);
+      hd.addEventListener('dblclick', e => { e.stopPropagation(); tb.style.rotate = '0deg'; const W0 = Object.values(W).find(x => x.el === el); if (W0) LS.set('rot:' + W0.k, 0); });
+    }
     // a shadow tab, 1st tap: the tool comes back into its tab (its numbers kept); its outside place is remembered
     function bringIn(id, o = {}) {
       const w = W[id]; if (!w || !isOut(w)) return;
@@ -1033,11 +1157,14 @@
     $('#apOut').addEventListener('click', e => { if (e.target.closest('[data-bring]') && isTool(S.active)) bringIn(kOf(S.active)); });
     $$('[data-open]').forEach(b => { b.onclick = () => { if (S.active === b.dataset.open && !folded()) { S.collapsed = true; render(); schedule(); save(); } else activate(b.dataset.open); }; });
     // fold, resize, ▾ menu
+    $('#apTwo').onclick = e => { e.stopPropagation(); moreMenu(false); setTwo(!S.two); };
     $('#apCollapse').onclick = () => { if (folded()) unfold(); else S.collapsed = true; moreMenu(false); render(); schedule(); save(); };
     (function () {
       const edge = $('#apEdge'); let d = null, raf = 0;
       edge.addEventListener('pointerdown', e => { d = { sx: e.clientX, w0: deckW() }; if (folded()) { unfold(); S.width = RAIL + 300; d.w0 = RAIL; } edge.setPointerCapture(e.pointerId); deck.classList.add('resizing'); e.stopPropagation(); });
-      edge.addEventListener('pointermove', e => { if (!d) return; S.width = Math.round(Math.max(280, Math.min(maxW(), d.w0 - (e.clientX - d.sx)))); cancelAnimationFrame(raf); raf = requestAnimationFrame(() => { render(); layout(false); }); });
+      edge.addEventListener('pointermove', e => { if (!d) return;
+        if (twoSide()) S.width2 = Math.round(Math.max(720, Math.min(innerWidth - 560, d.w0 - (e.clientX - d.sx))));
+        else S.width = Math.round(Math.max(280, Math.min(maxW(), d.w0 - (e.clientX - d.sx)))); cancelAnimationFrame(raf); raf = requestAnimationFrame(() => { render(); layout(false); }); });
       const up = () => { if (!d) return; d = null; deck.classList.remove('resizing'); if (S.width < 330) { S.collapsed = true; S.width = null; } render(); layout(false); save(); setTimeout(fitHosted, 30); };
       edge.addEventListener('pointerup', up); edge.addEventListener('pointercancel', up);
     })();
@@ -1047,6 +1174,7 @@
         m.innerHTML = '<h6>Open tabs</h6>' + S.tabs.map(t => { const mm = meta(t.id), w = isTool(t.id) ? W[kOf(t.id)] : null, st = w ? (isOut(w) ? whereName(w) : w.tucked ? 'in its tab ↗' : '') : '';
           return `<button class="ap-mm" data-mm="go:${esc(t.id)}">${esc(mm.icon)} ${esc(mm.full)}${st ? `<small>${esc(st)}</small>` : ''}</button>`; }).join('') + '<h6>More</h6>' +
           '<button class="ap-mm" data-mm="tools">🧰 Open a tool…</button>' +
+          `<button class="ap-mm" data-mm="two">⊟ ${S.two ? 'One tab at a time' : 'Two tabs at once'}</button>` +
           (Object.values(W).some(isOut) ? '<button class="ap-mm" data-mm="tidy">⇲ Tidy: bring every tool in</button>' : '') +
           (isTool(S.active) && W[kOf(S.active)] && !isOut(W[kOf(S.active)]) ? `<button class="ap-mm" data-mm="pop">⇱ Float “${esc(meta(S.active).name)}”</button>` : '') +
           (Object.keys(W).length ? '<button class="ap-mm" data-mm="closetools">✕ Close all tools</button>' : '');
@@ -1061,6 +1189,7 @@
       if (a === 'go') { if (tabOut(v)) bringIn(kOf(v)); else activate(v); }
       if (a === 'tools') setTimeout(() => showTools(true), 0);
       if (a === 'tidy') tidy();
+      if (a === 'two') setTwo(!S.two);
       if (a === 'pop' && isTool(S.active)) popOut(kOf(S.active));
       if (a === 'closetools') { Object.values(W).forEach(w => w.el.remove()); reconcile(); }
     });
@@ -1157,7 +1286,8 @@
       $('#undo').click();
     };
     function clearHere() {
-      if (view === 'pdf') { const i = pdfC.pageAt().pg; if (!confirm('Clear all marks on PDF page ' + (i + 1) + '?')) return; pdfInk[i] = []; pdfRedraw(i); pdfStore(); return; }
+      if (view === 'pdf') { const i = pdfC.pageAt().pg; if (!confirm('Clear all marks on PDF page ' + (i + 1) + '?')) return; pdfInk[i] = []; pdfRedraw(i); pdfStore();
+        const S0 = sheetFrame(i); if (S0 && MG && MG.clearRoot) MG.clearRoot(S0.d.body); mirrorMagic(i); return; }
       $('#clear').click();
     }
     function syncInk() {
@@ -1227,7 +1357,7 @@
           <div class="grp"><b>Student sheet and PDF</b><label><input type="checkbox" data-set="whole" ${LS.get('wholePage', false) ? 'checked' : ''}><span>Show the whole page<small>Off: zoom in on the problem in focus (the rest of the page is still there: drag to move).</small></span></label></div>
           <div class="grp"><b>Pen (Promethean board)</b><div class="ap-seg" role="group" aria-label="Pen size">${['Thin', 'Medium', 'Thick'].map((n, i) => `<button data-psz="${i}" class="${P.size() === i ? 'on' : ''}">${n}</button>`).join('')}</div>
             <label><span><small>Palm and sleeve touches are ignored, a stylus beats a finger, two fingers move the page. [ and ] change the size.</small></span></label></div>
-          <div class="grp" style="border:0"><b>Tools</b><label><input type="checkbox" data-set="resetplaces"><span>Forget where I put each tool<small>Tools open at their catalogue place again (tab, band, split or on the problem).</small></span></label></div></div>`;
+          <div class="grp" style="border:0"><b>Tools</b>${window.AwsajTK ? `<label><input type="checkbox" data-set="tk" ${window.AwsajTK.beta() ? 'checked' : ''}><span>✨ New tools (beta)<small>The redesigned tools (Touch + Context) in their tab, band, split or window. Off: the old tools. Open a tool again to see the change.</small></span></label>` : ''}<label><input type="checkbox" data-set="resetplaces"><span>Forget where I put each tool<small>Tools open at their catalogue place again (tab, band, split or on the problem).</small></span></label></div></div>`;
         applyTheme(false);
       }
       setDlg.classList.toggle('on', !!show);
@@ -1240,6 +1370,7 @@
     setDlg.addEventListener('change', e => {
       const k = e.target.dataset.set;
       if (k === 'dim') { dimSlides = e.target.checked; LS.set('dim', dimSlides); applyTheme(true); }
+      if (k === 'tk' && window.AwsajTK) { window.AwsajTK.setBeta(e.target.checked); toast(e.target.checked ? 'New tools on: open a tool again to see it' : 'Old tools on: open a tool again to see it'); }
       if (k === 'whole') { LS.set('wholePage', e.target.checked); if (view !== 'slides') camFor(view).focus(); }
       if (k === 'resetplaces') { try { Object.keys(localStorage).filter(x => /^awsajPlayer:aplus:(place|edge|size|float|out|ovl):/.test(x)).forEach(x => localStorage.removeItem(x)); } catch (x) { } toast('Tools open at their catalogue place again.'); }
       if (k === 'aplus' && !e.target.checked) { try { localStorage.setItem('awsajPlayer:layout', 'classic'); } catch (x) { } const u = new URL(location.href); u.searchParams.delete('layout'); if (u.href === location.href) location.reload(); else location.replace(u.href); }
@@ -1345,6 +1476,7 @@
       });
       restoring = false;
       S.active = saved.active || 'guide';
+      if (saved.two && tab(saved.two)) S.two = saved.two;
     }
     render();
     syncInk();
