@@ -337,7 +337,7 @@
       const acts = [];
       if (e > s.lo) acts.push({ id: 'brk', ic: 'brk', label: `Break it into 10 ${PL[e - 1][2]}`, hint: `1 ${PL[e][1]} is 10 ${PL[e - 1][2]}: the total stays the same`, pri: true, dis: !!why.brk(s, r, e), why: why.brk(s, r, e), close: true, run: () => brk(s, r, e, ref.id) });
       if (e < 3 - s.off) acts.push({ id: 'make', ic: 'make', label: `Make 1 ${PL[e + 1][1]} (10 ${PL[e][2]})`, hint: 'Or draw a ring around 10 of them', pri: e <= s.lo, dis: !!why.make(s, r, e), why: why.make(s, r, e), close: true, run: () => make(s, r, e) });
-      acts.push(W2.colAct(() => s.col[ref.id] || null, x => this.setCol(ctx, 'b' + ref.id, x), 'Pick any colour for this block'));
+      acts.push(W2.colAct(() => s.col[ref.id] || null, x => this.setCol(ctx, 'b' + ref.id, x), 'Pick any color for this block'));
       acts.push({ id: 'take', ic: 'minus', label: 'Take it away', hint: 'Or drag it off the mat', close: true, run: () => takeB(s, r, e, ref.id) });
       return { title: `1 ${PL[e][1]} · ${plural(s, e, n)} in the ${r ? 'bottom' : 'top'} row`, acts: acts.slice(0, 4) };
     },
@@ -363,7 +363,7 @@
       ctx.sel = { ids: ref.ids }; const w = where(s, ref.ids[0]);
       return { title: `${W2.plural(ref.ids.length, 'block')} circled`, acts: [
         { id: 'make', ic: 'make', label: w.e < 3 - s.off ? `Make 1 ${PL[w.e + 1][1]}` : 'Make 1 more place', hint: 'Ring 10 blocks of one column', dis: true, why: `Ring 10 ${PL[w.e][2]} in one column to make 1 ${w.e < 3 - s.off ? PL[w.e + 1][1] : 'more'}`, run: () => false },
-        W2.colAct(() => s.col[ref.ids[0]] || null, x => ref.ids.forEach(i => this.setCol(ctx, 'b' + i, x)), 'Show these blocks in one colour', 'Colour them'),
+        W2.colAct(() => s.col[ref.ids[0]] || null, x => ref.ids.forEach(i => this.setCol(ctx, 'b' + i, x)), 'Show these blocks in one color', 'Color them'),
         { id: 'take', ic: 'minus', label: 'Take them away', hint: 'Takes away the circled blocks', close: true, run: () => { ref.ids.forEach(i => { const q = where(s, i); if (q) takeB(s, q.r, q.e, i); }); ref.gone = true; } }] };
     },
     matActs(ctx) {

@@ -28,7 +28,8 @@ L = dict(
     id="G1_Recognise_a_half", warm_h=30, check_h=46,
     tools=["shapes2d", "fractionbar", "counters", "grid"],
     grade="Grade 1",
-    title="Recognise a half",
+    title="Recognize a half",
+    slug="g1-recognise-a-half",  # old title "Recognise a half" (UK spelling): the slug keeps the live URL
     ican="I can find and write one half: 1 of 2 equal parts.",
     ccss="1.G.A.3",
     wrm="WRM Year 2 · Summer Block 1 · Step 3",

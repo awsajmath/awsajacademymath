@@ -30,7 +30,8 @@ L = dict(
     id="K_Recognise_and_name_3D_shapes", warm_h=30, check_h=46,
     tools=["shapes3d", "shapes2d", "timer"],
     grade="Kindergarten",
-    title="Recognise and name 3D shapes",
+    title="Recognize and name 3D shapes",
+    slug="k-recognise-and-name-3d-shapes",  # old title "Recognise and name 3D shapes" (UK spelling): the slug keeps the live URL
     ican="I can name 3D shapes: sphere, cube, cuboid, cylinder, cone and pyramid.",
     ccss="K.G.A.2, K.G.A.3",
     wrm="WRM Year 1 · Autumn Block 3 · Step 1",

@@ -173,7 +173,7 @@
         { id: 'to', ic: 'fill', label: 'Shade up to here', hint: 'Or drag across the grid', pri: true, run: () => { const b = cells(s); for (let j = 0; j <= i; j++) if (!b[j]) b[j] = s.paint; setCells(s, b); s.rounded = false; } },
         on ? { id: 'off', ic: 'minus', label: `Unshade this ${unit}`, hint: 'Takes the shading off this part', run: () => { this.paint(s, i, 0); s.rounded = false; } }
           : { id: 'on', ic: 'plus', label: `Shade this ${unit}`, hint: 'Or drag over it', run: () => { this.paint(s, i, s.paint); s.rounded = false; } },
-        { id: 'col', ic: 'palette', label: 'Colour', hint: 'Two colours show 0.3 + 0.4', colour: { get: () => s.col[ref.i] || null, set: x => this.setCol(ctx, 'c' + ref.i, x) } }];
+        { id: 'col', ic: 'palette', label: 'Color', hint: 'Two colors show 0.3 + 0.4', colour: { get: () => s.col[ref.i] || null, set: x => this.setCol(ctx, 'c' + ref.i, x) } }];
       if (finer) acts.push({ id: 'cut', ic: 'split', label: `Cut into ${UNIT[finer]}s`, hint: 'Or use the switch at the top', run: () => { regrid(s, finer); ref.i = ref.i * (finer / n) + (finer / n) - 1; ctx.sel = ref.i; } });
       else if (coarser) acts.push({ id: 'join', ic: 'join', label: `Join into ${UNIT[coarser]}s`, hint: 'Or use the switch at the top', run: () => { regrid(s, coarser); ref.i = Math.floor(ref.i / (n / coarser)); ctx.sel = ref.i; if (s.rounded) ctx.toast('Rounded: this grid cannot show that amount exactly'); } });
       return { title: `This ${unit}`, acts };
@@ -200,17 +200,17 @@
     help: [
       { demo: 'paint', say: 'Drag across the grid to shade it.', show: ctx => { const L = layout(ctx.s); return { pts: [P2S(ctx, L.x0(0) + 20, L.y0 + L.S / 2), P2S(ctx, L.x0(0) + L.S * 0.35, L.y0 + L.S / 2), P2S(ctx, L.x0(0) + L.S * 0.65, L.y0 + L.S / 2)] }; } },
       { demo: 'tap', say: 'Tap a part. A bubble shows what you can do with it.', show: ctx => ({ tap: true, pts: [def.cellC(ctx, Math.floor(ctx.s.n * 0.35))] }) },
-      { demo: 'colour', say: 'Colour parts in two colours to show 0.3 + 0.4.', show: ctx => ({ tap: true, pts: [def.cellC(ctx, Math.floor(ctx.s.n * 0.15))] }) },
+      { demo: 'colour', say: 'Color parts in two colors to show 0.3 + 0.4.', show: ctx => ({ tap: true, pts: [def.cellC(ctx, Math.floor(ctx.s.n * 0.15))] }) },
       { demo: 'step', say: 'Switch to hundredths: 0.7 is the same as 0.70.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-mode="100"]')] }) },
       { demo: 'field', say: 'Tap a ? to see it. Tap the decimal to type a new one.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="d"]')] }) },
     ],
     tips: ['Shade 7 tenths, then switch to hundredths: the shading stays, so 0.7 = 0.70 is seen, not told.',
       'Use the two shades for addition: 3 tenths blue + 4 tenths orange = 0.7 (the header adds them).',
-      'The 🪄 Colour parts pen (✎ in the title bar) colours many parts fast: drag it across the strips.',
+      'The 🪄 Color parts pen (✎ in the title bar) colors many parts fast: drag it across the strips.',
       'Hide the reading (tap a value, or set show: "hidden") and ask students to read the shading first.'],
     coach: [
       { at: ctx => { const L = layout(ctx.s); return R2S(ctx, L.x0(0), L.y0, L.S * 0.3, L.S); }, say: 'Drag across the grid to shade it.', side: 'right' },
-      { at: ctx => { const L = layout(ctx.s); return R2S(ctx, L.x0(0) + L.S * 0.3, L.y0, L.S * 0.1, L.S); }, say: 'Tap a part to colour it or cut it into hundredths.', side: 'right' },
+      { at: ctx => { const L = layout(ctx.s); return R2S(ctx, L.x0(0) + L.S * 0.3, L.y0, L.S * 0.1, L.S); }, say: 'Tap a part to color it or cut it into hundredths.', side: 'right' },
       HELPBTN],
     regrid, setTotal, count,
   };

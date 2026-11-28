@@ -24,7 +24,8 @@ L = dict(
     id="K_Recognise_numbers_as_words", warm_h=30, check_h=48,
     tools=["tenframe", "counters", "numbertrack", "cube"],
     grade="Kindergarten",
-    title="Recognise numbers as words",
+    title="Recognize numbers as words",
+    slug="k-recognise-numbers-as-words",  # old title "Recognise numbers as words" (UK spelling): the slug keeps the live URL
     ican="I can match numbers to their words, zero to ten.",
     ccss="K.CC.A.3, 2.NBT.A.3",
     wrm="WRM Year 1 · Autumn Block 1 · Step 5",

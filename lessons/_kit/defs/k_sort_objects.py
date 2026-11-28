@@ -151,7 +151,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Counting and writing how many: that is the next step. Only 1 light count, at the end.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting, shape, compare, number order.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name a color: the blue ball.</li><li>Find 2 that are the same.</li><li>Find the one that is different.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student cannot say what is the same about 2 things, sorting will not make sense. Run the TA pre-teach first: sort small animals by one rule (grey and not grey).</div>""",
+<div class="dnm"><b>Gate:</b> if a student cannot say what is the same about 2 things, sorting will not make sense. Run the TA pre-teach first: sort small animals by one rule (gray and not gray).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>sort</b> = put the same things together</li><li><b>group</b> = things that are the same</li><li><b>rule</b> = how we sort: color, shape, size or kind</li></ul>
 <h4>Teacher words</h4><ul><li>“How can we sort these things?”</li><li>“What is the same about this group?”</li><li>“How have these been sorted?”</li><li>“How else could we sort them?”</li></ul>
 <h4>Routine</h4><p>See it, touch it, sort it, say the rule. Real objects first, then the picture. Choral, partner, alone.</p>""",

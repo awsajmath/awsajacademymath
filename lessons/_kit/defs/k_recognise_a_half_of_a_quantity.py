@@ -22,7 +22,8 @@ L = dict(
     id="K_Recognise_a_half_of_a_quantity", warm_h=30, check_h=48,
     tools=["counters", "equalgroups", "objects", "dotcards"],
     grade="Kindergarten",
-    title="Recognise a half of a quantity",
+    title="Recognize a half of a quantity",
+    slug="k-recognise-a-half-of-a-quantity",  # old title "Recognise a half of a quantity" (UK spelling): the slug keeps the live URL
     ican="I can tell when a group is split into halves: 2 equal groups.",
     ccss="",
     wrm="WRM Year 1 · Summer Block 2 · Step 3",
@@ -99,7 +100,7 @@ L["guide"] = guide(
     stuck="Move the counters in the 2 groups into 2 lines, one under the other: are any left without a partner?",
     indep="Check every student's first ★ problem within 2 minutes. Counters on the tables. Read each problem aloud.",
     skip="Protect: 2 groups, equal or not, halves or not. Leave Tiny's plates and circling half of 10 until this is secure.",
-    exits=["Yes: 6 and 6 are halves. Shows: recognises half as 2 equal groups.", "No: 5 and 2 are not halves. Shows: justifies with “equal groups”."],
+    exits=["Yes: 6 and 6 are halves. Shows: recognizes half as 2 equal groups.", "No: 5 and 2 are not halves. Shows: justifies with “equal groups”."],
     show="Show 8 counters in groups of 5 and 3: “Tiny says each group is half. Is Tiny right? How do you know?”",
     stems="“There are 2 equal groups. Each group is half of ___.” “They are not halves because the groups are not equal.”",
     support="Counters, string rings or hoops, plates, mini whiteboards.",
@@ -166,7 +167,7 @@ fin(L, {
     ],
     "exit": [
         N("In this problem 12 grapes in 2 groups of 6.", "6 and 6 are equal: each is half of 12.", ["Count each group.", "Equal: Yes."],
-          "Read the problem aloud.", "No prompting.", "Circling No. Note it for tomorrow.", reveals="Yes. Recognises half as 2 equal groups.", tools=[EQG(2, 6)]),
+          "Read the problem aloud.", "No prompting.", "Circling No. Note it for tomorrow.", reveals="Yes. Recognizes half as 2 equal groups.", tools=[EQG(2, 6)]),
         N("In this problem groups of 5 and 2.", "5 and 2 are not equal: not halves.", ["Count each group.", "Not equal: No."],
           "Read the problem aloud.", "No prompting.", "Circling Yes (2 groups). Note it for tomorrow.", reveals="No. Checks the groups are equal.", tools=[CNT(7)]),
     ],

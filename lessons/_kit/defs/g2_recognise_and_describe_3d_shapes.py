@@ -27,7 +27,8 @@ L = dict(
     id="G2_Recognise_and_describe_3D_shapes", warm_h=30, check_h=46,
     tools=["shapes3d", "shapes2d", "cubes"],
     grade="Grade 2",
-    title="Recognise and describe 3D shapes",
+    title="Recognize and describe 3D shapes",
+    slug="g2-recognise-and-describe-3d-shapes",  # old title "Recognise and describe 3D shapes" (UK spelling): the slug keeps the live URL
     ican="I can name 3D shapes and count their faces, edges and vertices.",
     ccss="",
     wrm="WRM Year 3 · Summer Block 4 · Step 9",
@@ -53,7 +54,7 @@ L = dict(
     wedo=[
         dict(prompt="Write the name of each shape.", svg=solids(["cube", "sphere", "cylinder"], size=110), wide=True,
              work=fr("A is a {B}. B is a {B}. C is a {B}."), a="A cube, B sphere, C cylinder"),
-        dict(prompt="Count the faces, edges and vertices of the pyramid.", svg=solid("pyramid", 160, "green"), work=FEV, a="5 faces, 8 edges, 5 vertices"),
+        dict(prompt="Count the faces, edges and vertices of the pyramid.", svg=solid("pyramid", 160, "green", yaw=-30, pitch=34), work=FEV, a="5 faces, 8 edges, 5 vertices"),
         dict(prompt="Circle all the shapes with a curved surface.", svg=solids(["cube", "cone", "sphere", "pyramid", "cylinder"], size=90), wide=True,
              work="", a="B, C and E"),
         dict(prompt="Tiny says: “A cube has 6 faces, 9 edges and 8 vertices.” Circle True or False.", svg=solid("cube", 140, "purple"), work=TF,

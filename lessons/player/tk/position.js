@@ -61,7 +61,7 @@
       const s = ctx.s; ctx.sel = { obj: true };
       const go = (id, k, hint) => ({ id, ic: 'next', label: 'Put it ' + SPOTS[k].w + ' the table', hint, dis: s.spot === k, why: 'It is there now', run: () => this.put(ctx, k) });
       return { title: 'The ' + nm(s.obj), acts: [go('on', 'on', 'Or drag it onto the table'), go('under', 'under', 'Or drag it under the table'), go('next', 'next', 'Or drag it beside the table'),
-        W2.colAct(() => s.col.o || null, c => this.setCol(ctx, 'o', c), 'Colour the ' + nm(s.obj))].map((a, i) => i === 0 && s.spot !== 'on' ? Object.assign(a, { pri: true }) : a) };
+        W2.colAct(() => s.col.o || null, c => this.setCol(ctx, 'o', c), 'Color the ' + nm(s.obj))].map((a, i) => i === 0 && s.spot !== 'on' ? Object.assign(a, { pri: true }) : a) };
     },
     spotActs(ctx, k) {
       const s = ctx.s, p = SPOTS[k]; ctx.sel = { spot: k };
@@ -78,7 +78,7 @@
       if (t) { ctx.sel = { table: true }; ctx.draw(); return ctx.bubble(at, () => ({ title: 'The table', acts: [
         { id: 'on', ic: 'next', label: 'Put it on the table', hint: 'Or drag it onto the table', pri: true, dis: ctx.s.spot === 'on', why: 'It is there now', run: () => this.put(ctx, 'on') },
         { id: 'under', ic: 'next', label: 'Put it under the table', hint: 'Or drag it under', dis: ctx.s.spot === 'under', why: 'It is there now', run: () => this.put(ctx, 'under') },
-        W2.colAct(() => ctx.s.col.t || null, c => this.setCol(ctx, 't', c), 'Colour the table')] })); }
+        W2.colAct(() => ctx.s.col.t || null, c => this.setCol(ctx, 't', c), 'Color the table')] })); }
     },
     mount(ctx) {
       const { v } = ctx;

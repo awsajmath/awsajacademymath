@@ -108,7 +108,7 @@
         { id: 'to', ic: 'fill', label: 'Shade up to here', hint: 'Or drag across the bar', pri: true, run: () => { for (let j = k * s.d; j <= i; j++) this.paint(s, j, 1); } },
         lit ? { id: 'off', ic: 'minus', label: 'Unshade this part', hint: 'Or drag from a shaded part', run: () => this.paint(s, i, 0) }
           : { id: 'on', ic: 'plus', label: 'Shade this part', hint: 'Or drag over it', run: () => this.paint(s, i, 1) },
-        { id: 'col', ic: 'palette', label: 'Colour', hint: 'Two colours show 2/5 + 1/5', colour: { get: () => s.col[ref.i] || null, set: x => this.setCol(ctx, 'p' + ref.i, x) } },
+        { id: 'col', ic: 'palette', label: 'Color', hint: 'Two colors show 2/5 + 1/5', colour: { get: () => s.col[ref.i] || null, set: x => this.setCol(ctx, 'p' + ref.i, x) } },
         { id: 'cut', ic: 'split', label: 'Cut each part in 2', hint: `${s.d} ${nameOf(s.d, 2)} become ${s.d * 2} ${nameOf(s.d * 2, 2)}`, dis: s.d * 2 > 100, why: 'Up to 100 parts in a bar', run: () => { this.recut(ctx, s.d * 2); ref.i = ref.i * 2 + 1; ctx.sel = { i: ref.i }; } }] };
     },
     barActs(ctx, ref) {
@@ -147,7 +147,7 @@
     ],
     tips: ['Shade 1/2, then Cut each part in 2: the shading stays, so 1/2 = 2/4 is seen.',
       'Tap the "1" left of a bar to add or take away bars (wholes) for improper fractions.',
-      'Colour 2 parts one colour and 1 part another to show 2/5 + 1/5.',
+      'Color 2 parts one color and 1 part another to show 2/5 + 1/5.',
       'With shaded "?" in the set-up the bars open empty; 👁 shades the answer.'],
     coach: [
       { at: ctx => { const G = geo(ctx.s), [x, y] = G.rect(0); return R2S(ctx, x, y, BW * 0.4, BH); }, say: 'Drag across the bar to shade it.', side: 'below' },

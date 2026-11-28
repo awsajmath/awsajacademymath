@@ -140,7 +140,7 @@
         ${vb('data-ink="pen"', 'pen', 'Pen', 'Pen (P). Two fingers move the page')}
         ${vb('data-ink="hl"', 'hl', 'Highlight', 'Highlighter (H)')}
         ${vb('data-ink="eraser"', 'eraser', 'Eraser', 'Eraser (E)')}
-        ${vb('data-ink="color"', 'wand', 'Colour', 'Magic colour: tap part of a picture to colour it in (M)', ' ap-mgc')}
+        ${vb('data-ink="color"', 'wand', 'Color', 'Magic color: tap part of a picture to color it in (M)', ' ap-mgc')}
         ${vb('data-ink="answer"', 'spark', 'Reveal', 'Magic answer: tap an answer box to reveal its answer', ' ap-mga')}
         ${vb('id="apUndo"', 'undo', 'Undo', 'Undo (Ctrl+Z)')}
         ${vb('data-tidy hidden', 'tidy', 'Tidy', 'Tidy: bring every tool back into its tab')}
@@ -1276,11 +1276,11 @@
     function penPopRender() {
       const m = curInk(), cl = $('#apTeach').getBoundingClientRect();
       let html = '';
-      if (m === 'pen') html = [...document.querySelectorAll('#bar .sw')].map(b => `<button class="ap-sw${b.dataset.col === P.color() ? ' on' : ''}" type="button" data-col="${esc(b.dataset.col)}" style="background:${esc(b.dataset.col)}" aria-label="Pen colour"></button>`).join('');
+      if (m === 'pen') html = [...document.querySelectorAll('#bar .sw')].map(b => `<button class="ap-sw${b.dataset.col === P.color() ? ' on' : ''}" type="button" data-col="${esc(b.dataset.col)}" style="background:${esc(b.dataset.col)}" aria-label="Pen color"></button>`).join('');
       // pen size lives in ⚙ Settings (one place; [ and ] still change it)
       if (m === 'pen' || m === 'hl' || m === 'eraser') html += `<button class="ap-ib ap-vb" type="button" data-clear title="Clear the ink here" aria-label="Clear the ink">${ic('trash')}<span class="vw">Clear</span></button><span class="hint">${m === 'eraser' ? 'Rub out a line' : 'Two fingers move the page'} · size: ${['thin', 'medium', 'thick'][P.size()] || 'medium'} (Settings)</span>`;
       const fbm = `<button class="ap-ib ap-vb" type="button" data-fbm title="Feedback on the magic pen" aria-label="Feedback on the magic pen">${ic('chat')}<span class="vw">Feedback</span></button>`;
-      if (m === 'color') html = `<span class="hint mgk">${ic('wand')}<b>Magic colour</b></span>` + [...document.querySelectorAll('#mgPal [data-mgc]')].map(b => `<button class="ap-sw${b.dataset.mgc === MG.color() ? ' on' : ''}" type="button" data-mgc="${esc(b.dataset.mgc)}" style="background:${esc(b.dataset.mgc)}" aria-label="${esc(b.title)}"></button>`).join('') + fbm + '<span class="hint">Tap part of a picture to colour it in</span>';
+      if (m === 'color') html = `<span class="hint mgk">${ic('wand')}<b>Magic color</b></span>` + [...document.querySelectorAll('#mgPal [data-mgc]')].map(b => `<button class="ap-sw${b.dataset.mgc === MG.color() ? ' on' : ''}" type="button" data-mgc="${esc(b.dataset.mgc)}" style="background:${esc(b.dataset.mgc)}" aria-label="${esc(b.title)}"></button>`).join('') + fbm + '<span class="hint">Tap part of a picture to color it in</span>';
       if (m === 'answer') html = `<span class="hint mgk">${ic('spark')}<b>Magic answer</b></span><span class="hint" style="font-size:16px">Tap an answer box to reveal its answer. Tap again to hide it.</span>` + fbm;
       penPop.innerHTML = html;
       penPop.style.left = Math.max(8, cl.left) + 'px';

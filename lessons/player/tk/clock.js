@@ -112,7 +112,7 @@
       return { title: hour ? 'The hour hand' : 'The minute hand', acts: [
         { id: 'fwd', ic: 'plus', label: hour ? '1 hour later' : '5 minutes later', hint: hour ? 'Or drag the hour hand' : 'Or drag the minute hand round', pri: true, run: () => this.add(ctx, i, hour ? 60 : 5) },
         { id: 'back', ic: 'minus', label: hour ? '1 hour earlier' : '5 minutes earlier', hint: 'The other hand moves too', run: () => this.add(ctx, i, hour ? -60 : -5) },
-        W2.colAct(() => s.col[id] || null, c => this.setCol(ctx, id, c), 'Colour this hand')] };
+        W2.colAct(() => s.col[id] || null, c => this.setCol(ctx, id, c), 'Color this hand')] };
     },
     numActs(ctx, k, i) {
       const s = ctx.s; ctx.sel = { num: k };
@@ -162,7 +162,7 @@
     tips: ['Ask "Where is the short hand? Where is the long hand?" before showing the digital time.',
       'Hide the hands (tap the face) to ask students to show a time; tap Show the hands to check.',
       'Add an end clock (tap the face, or End time at the top) for the time between: the hops on the time line count the hours and minutes.',
-      'Colour the hands (tap a hand) when students mix them up: hour hand blue, minute hand red.'],
+      'Color the hands (tap a hand) when students mix them up: hour hand blue, minute hand red.'],
     coach: [
       { at: ctx => { const p = def.handC(ctx, 'm0', 0.5); return p && { left: p[0] - 30, top: p[1] - 30, right: p[0] + 30, bottom: p[1] + 30, width: 60, height: 60 }; }, say: 'Drag the long hand to change the time.', side: 'right' },
       { at: ctx => { const p = def.numC(ctx, 3); return p && { left: p[0] - 26, top: p[1] - 26, right: p[0] + 26, bottom: p[1] + 26, width: 52, height: 52 }; }, say: 'Tap a number to put a hand on it.', side: 'right' },

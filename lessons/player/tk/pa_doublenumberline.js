@@ -209,7 +209,7 @@
         { id: 'jump', ic: 'fwd', label: 'Draw a jump from here', hint: 'Or drag from this number to another', close: true, run: () => def.addJump(s, tv, side ? other(s, 1, nxt) : nxt) },
         hid ? { id: 'showt', ic: 'eye', label: 'Show this number', hint: 'It is hidden now', run: () => { delete s.hideT[tk]; s.hideL[side] = false; } }
           : { id: 'hidet', ic: 'eyeoff', label: 'Hide this number', hint: 'Ask the class what goes here', run: () => { s.hideT[tk] = true; } },
-        PA.colAct(() => s.col[tk] || null, c => def.setCol(ctx, tk, c), 'Colour this number')] };
+        PA.colAct(() => s.col[tk] || null, c => def.setCol(ctx, tk, c), 'Color this number')] };
     },
     pairBub(ctx, id) {
       const s = ctx.s, p = s.pairs.find(x => x.id === id); if (!p) return null;
@@ -219,14 +219,14 @@
           : { id: 'hide', ic: 'eyeoff', label: 'Hide the partner (?)', hint: 'It shows ? until you tap it', run: () => { if (!p.tq && !p.bq) { p.bq = true; p.ba = null; } s.rev[qk(p, side)] = false; s.all = false; } },
         { id: 'eq', ic: 'pencil', label: s.eq[id] ? 'Take the equation away' : 'Write it as an equation', hint: 'It shows under the header', dis: hid, why: 'Show the partner first', run: () => { if (s.eq[id]) delete s.eq[id]; else s.eq[id] = true; } },
         { id: 'del', ic: 'trash', label: 'Take this link away', hint: 'The numbers stay on the lines', close: true, run: () => { s.pairs = s.pairs.filter(x => x !== p); delete s.col['p' + id]; delete s.eq[id]; } },
-        PA.colAct(() => s.col['p' + id] || null, c => def.setCol(ctx, 'p' + id, c), 'Colour this link')] };
+        PA.colAct(() => s.col['p' + id] || null, c => def.setCol(ctx, 'p' + id, c), 'Color this link')] };
     },
     jumpBub(ctx, id) {
       const s = ctx.s, j = s.jumps.find(x => x.id === id); if (!j) return null;
       return { title: `Jump: ${txt(s.top, j.a)} to ${txt(s.top, j.b)} ${s.top.lab}`, acts: [
         { id: 'del', ic: 'trash', label: 'Take the jump away', hint: 'From both lines', pri: true, close: true, run: () => { s.jumps = s.jumps.filter(x => x !== j); delete s.col['j' + id]; } },
         { id: 'jl', ic: s.jhide ? 'eye' : 'eyeoff', label: s.jhide ? 'Show the jump sizes' : 'Hide the jump sizes', hint: 'For every jump', run: () => { s.jhide = !s.jhide; } },
-        PA.colAct(() => s.col['j' + id] || null, c => def.setCol(ctx, 'j' + id, c), 'Colour this jump')] };
+        PA.colAct(() => s.col['j' + id] || null, c => def.setCol(ctx, 'j' + id, c), 'Color this jump')] };
     },
     lineBub(ctx, side) {
       const s = ctx.s, L = side ? s.bot : s.top, dec = PA.gradeN() >= 4 || decLine(L);
@@ -234,7 +234,7 @@
         { id: 'hidel', ic: s.hideL[side] ? 'eye' : 'eyeoff', label: s.hideL[side] ? 'Show its numbers' : 'Hide its numbers', hint: 'Then link and ask', pri: true, run: () => { s.hideL[side] = !s.hideL[side]; } },
         { id: 'type', ic: 'pencil', label: 'Link a number', hint: 'Type a number on this line', close: true, run: () => { setTimeout(() => def.typeLink(ctx, side, dec), 0); return false; } },
         { id: 'lines', ic: 'split', label: 'Change the lines', hint: 'm and cm, kg and g, quarters and eighths', close: true, run: () => { setTimeout(() => def.presetMenu(ctx), 0); return false; } },
-        PA.colAct(() => s.col['L' + side] || null, c => def.setCol(ctx, 'L' + side, c), 'Colour this line')] };
+        PA.colAct(() => s.col['L' + side] || null, c => def.setCol(ctx, 'L' + side, c), 'Color this line')] };
     },
     typeLink(ctx, side, dec) {
       const s = ctx.s, L = side ? s.bot : s.top;

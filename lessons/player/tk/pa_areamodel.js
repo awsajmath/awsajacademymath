@@ -212,7 +212,7 @@
           : { id: 'show', ic: 'eye', label: 'Show the product', hint: 'Or type it to check', pri: !s.write, run: () => { s.rev[id] = true; } },
         type,
         { id: 'all', ic: 'eye', label: 'Show every product', hint: 'Then add the parts', dis: s.ys.every((_, a) => s.xs.every((_, b) => ctx.shown('r' + a + '_' + b))), why: 'They all show already', run: () => { s.ys.forEach((_, a) => s.xs.forEach((_, b) => { s.rev['r' + a + '_' + b] = true; })); } },
-        PA.colAct(() => s.col[id] || null, c => def.setCol(ctx, id, c), 'Colour this part')] };
+        PA.colAct(() => s.col[id] || null, c => def.setCol(ctx, id, c), 'Color this part')] };
     },
     typeProd(ctx, i, j) {
       const s = ctx.s, x = s.xs[j], y = s.ys[i], p = round(x * y, 6);
@@ -246,7 +246,7 @@
       return { title: `${nfmt(left)} left`, acts: [
         { id: 'chunk', ic: 'pencil', label: `Take a chunk of ${nfmt(s.d)}s`, hint: `How many ${nfmt(s.d)}s?`, pri: true, dis: !can || s.ch.length >= 6, why: can ? 'Up to 6 chunks' : `Less than ${nfmt(s.d)} is left: the remainder`, close: true, run: () => { setTimeout(() => def.askChunk(ctx), 0); return false; } },
         { id: 'big', ic: 'plus', label: `Take ${nfmt(big)} × ${nfmt(s.d)}`, hint: 'The biggest easy chunk', dis: !big || s.ch.length >= 6, why: can ? 'Up to 6 chunks' : `Less than ${nfmt(s.d)} is left`, run: () => def.chunk(s, big) },
-        PA.colAct(() => s.col.rest || null, c => def.setCol(ctx, 'rest', c), 'Colour what is left')] };
+        PA.colAct(() => s.col.rest || null, c => def.setCol(ctx, 'rest', c), 'Color what is left')] };
     },
     askChunk(ctx) {
       const s = ctx.s, left = divLeft(s);
@@ -257,17 +257,17 @@
       return { title: `${nfmt(s.d)} × ${nfmt(q)}`, acts: [
         on ? { id: 'hide', ic: 'eyeoff', label: 'Hide its area', hint: 'Ask the class first', run: () => { s.rev['ca' + j] = false; s.all = false; } } : { id: 'show', ic: 'eye', label: 'Show its area', hint: `${nfmt(s.d)} × ${nfmt(q)}`, pri: true, run: () => { s.rev['ca' + j] = true; } },
         { id: 'del', ic: 'trash', label: 'Give this chunk back', hint: 'It goes back to what is left', close: true, run: () => { s.ch.splice(j, 1); const c = {}; Object.keys(s.col).forEach(k => { const m = k.match(/^c(\d+)$/); if (!m) c[k] = s.col[k]; else if (+m[1] < j) c[k] = s.col[k]; else if (+m[1] > j) c['c' + (+m[1] - 1)] = s.col[k]; }); s.col = c; } },
-        PA.colAct(() => s.col[id] || null, c => def.setCol(ctx, id, c), 'Colour this chunk')] };
+        PA.colAct(() => s.col[id] || null, c => def.setCol(ctx, id, c), 'Color this chunk')] };
     },
     fracBub(ctx, k) {
       const s = ctx.s;
       if (k === 'fo') return { title: 'The overlap', acts: [
         ctx.shown('p') ? { id: 'hide', ic: 'eyeoff', label: 'Hide its size (?)', hint: 'Ask the class first', run: () => { s.rev.p = false; s.all = false; } } : { id: 'show', ic: 'eye', label: 'Show its size', hint: 'Or tap ? at the top', pri: true, run: () => { s.rev.p = true; } },
         { id: 'count', ic: 'eye', label: 'Count the small parts', hint: 'How many in one whole square?', run: () => { setTimeout(() => ctx.toast(`${s.fa.n * s.fb.n} small parts are shaded twice. One whole square has ${s.fa.d * s.fb.d}.`), 0); return false; } },
-        PA.colAct(() => s.col.fo || null, c => def.setCol(ctx, 'fo', c), 'Colour the overlap')] };
+        PA.colAct(() => s.col.fo || null, c => def.setCol(ctx, 'fo', c), 'Color the overlap')] };
       return { title: k === 'fa' ? 'Across: ' + fstr(s.fa).replace('/', ' over ') : 'Down: ' + fstr(s.fb).replace('/', ' over '), acts: [
         { id: 'chg', ic: 'pencil', label: 'Change this fraction', hint: 'Or tap it at the top', pri: true, close: true, run: () => { setTimeout(() => def.pickFrac(ctx, k), 0); return false; } },
-        PA.colAct(() => s.col[k] || null, c => def.setCol(ctx, k, c), 'Colour this shading')] };
+        PA.colAct(() => s.col[k] || null, c => def.setCol(ctx, k, c), 'Color this shading')] };
     },
     tap(ctx, el, at) {
       TK.closePops();

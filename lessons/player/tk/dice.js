@@ -73,7 +73,7 @@
         { id: 'roll', ic: 'reset', label: 'Roll it', hint: 'Or flick the dice', pri: true, run: () => this.roll(ctx, s.dbl ? [0] : [i]) },
         { id: 'more', ic: 'plus', label: 'One more', hint: s.v[i] >= hi(s) ? `Back to ${lo(s)}` : `Make it ${s.v[i] + 1}`, run: () => { s.v[i] = s.v[i] >= hi(s) ? lo(s) : s.v[i] + 1; if (s.dbl) s.v[1 - i] = s.v[i]; s.rev.t = false; } },
         { id: 'num', ic: 'mark', label: s.numer ? 'Show dots' : 'Show numbers', hint: s.sides > 6 ? 'Dice above 6 show numbers' : 'Dots or a number', dis: s.sides > 6, why: 'Dice above 6 show numbers', run: () => { s.numer = !s.numer; } },
-        W2.colAct(() => s.col['d' + i] || null, c => this.setCol(ctx, 'd' + i, c), 'Colour this dice')] };
+        W2.colAct(() => s.col['d' + i] || null, c => this.setCol(ctx, 'd' + i, c), 'Color this dice')] };
     },
     matActs(ctx) {
       const s = ctx.s; ctx.sel = { bg: true };

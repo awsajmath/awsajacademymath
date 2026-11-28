@@ -139,7 +139,8 @@ L = dict(
     id="G1_Recognise_equal_groups", warm_h=30, check_h=46,
     tools=["equalgroups", "counters", "objects", "numbertrack"],
     grade="Grade 1",
-    title="Recognise equal groups",
+    title="Recognize equal groups",
+    slug="g1-recognise-equal-groups",  # old title "Recognise equal groups" (UK spelling): the slug keeps the live URL
     ican="I can tell if groups are equal and describe them.",
     ccss="3.OA.A.1",
     wrm="WRM Year 2 · Spring Block 2 · Step 1",
@@ -232,7 +233,7 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>A counts each group aloud; B says “equal” or “unequal” and why. Swap.</p>
 <h4>Watch for</h4><ul><li><b>Says spread-out groups are unequal:</b> count them: 2 each, equal.</li><li><b>Swaps groups and in each (Tiny):</b> “How many plates? Now how many on ONE plate?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and paper plates on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: recognise, complete and describe equal groups. Leave the ★★★ “same total” and “explain why” problems until counting each group is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: recognize, complete and describe equal groups. Leave the ★★★ “same total” and “explain why” problems until counting each group is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Draw 3 equal groups of 2: 3, 2, 6. Shows: makes and describes equal groups.</li><li>Joined and spread groups of 3: equal. Shows: beats the look distractor.</li></ul>
 <h4>Show call</h4><p>Tiny: “I see 5 equal groups of 2” beside 2 plates of 5. “Is Tiny correct? How do you know?” (No: 2 equal groups of 5.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>

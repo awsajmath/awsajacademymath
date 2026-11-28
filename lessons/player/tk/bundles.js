@@ -146,7 +146,7 @@
         { id: 'make', ic: 'make', label: 'Make 1 hundred', hint: 'Or drag it into the bucket', dis: s.t < 10 || s.h >= 9, why: why(s, 'make', 'h'), run: () => this.make(ctx, 't', [k]) });
       if (c === 'o') acts.push({ id: 'make', ic: 'make', label: 'Make 1 ten', hint: 'Or draw a ring around 10 ones', pri: true, dis: s.o < 10 || s.t >= 30, why: why(s, 'make', 't'), run: () => this.make(ctx, 'o', [k]) });
       if (c === 'h') acts.push({ id: 'brk', ic: 'brk', label: 'Break into 10 tens', hint: 'Or drag it to the Tens', pri: true, dis: s.t > 20, why: why(s, 'brk', 'h'), run: () => this.brk(ctx, 'h', k) });
-      acts.push({ id: 'col', ic: 'palette', label: 'Colour', hint: `Colour this ${PLN[c]} to show a group`, colour: { get: () => s.col[c][ref.k] || null, set: x => { s.col[c][ref.k] = x; } } },
+      acts.push({ id: 'col', ic: 'palette', label: 'Color', hint: `Color this ${PLN[c]} to show a group`, colour: { get: () => s.col[c][ref.k] || null, set: x => { s.col[c][ref.k] = x; } } },
         { id: 'take', ic: 'minus', label: 'Take it away', hint: `Or tap − above ${LAB[c]}`, run: () => this.take(ctx, c, [k]) });
       return { title: `1 ${PLN[c]}`, acts };
     },
@@ -156,14 +156,14 @@
         { id: 'sub', ic: 'minus', label: `Take 1 ${PLN[c]}`, hint: `Or tap − above ${LAB[c]}`, dis: !s[c], why: why(s, 'sub', c), run: () => this.step(ctx, c, -1) }];
       if (UP[c]) acts.push({ id: 'make', ic: 'make', label: `Make 1 ${PLN[UP[c]]}`, hint: c === 'o' ? 'Or draw a ring around 10 ones' : 'Or drag a ten into the bucket', dis: s[c] < 10, why: why(s, 'make', UP[c]), run: () => this.make(ctx, c) });
       else acts.push({ id: 'brk', ic: 'brk', label: 'Break 1 hundred', hint: 'Or drag a hundred to the Tens', dis: !s.h || s.t > 20, why: why(s, 'brk', 'h'), run: () => this.brk(ctx, 'h') });
-      acts.push({ id: 'col', ic: 'palette', label: 'Colour them all', hint: `Every ${PLN[c]} in this column`, colour: { get: () => s.col[c][0] || null, set: x => { s.col[c] = s.col[c].map(() => x); } } });
+      acts.push({ id: 'col', ic: 'palette', label: 'Color them all', hint: `Every ${PLN[c]} in this column`, colour: { get: () => s.col[c][0] || null, set: x => { s.col[c] = s.col[c].map(() => x); } } });
       return { title: LAB[c], acts };
     },
     groupActs(ctx, c, ref) {
       const { s } = ctx; if (ref.gone || !ref.ids.length) return null;
       ctx.sel = { c, ids: ref.ids }; const n = ref.ids.length;
       return { title: `${n} ${PLN[c]}${n === 1 ? '' : 's'} circled`, acts: [
-        { id: 'col', ic: 'palette', label: 'Colour them', hint: 'Show this group in one colour', pri: true, colour: { get: () => s.col[c][ref.ids[0]] || null, set: x => { ref.ids.forEach(i => { s.col[c][i] = x; }); } } },
+        { id: 'col', ic: 'palette', label: 'Color them', hint: 'Show this group in one color', pri: true, colour: { get: () => s.col[c][ref.ids[0]] || null, set: x => { ref.ids.forEach(i => { s.col[c][i] = x; }); } } },
         UP[c] ? { id: 'make', ic: 'make', label: `Make 1 ${PLN[UP[c]]}`, hint: `Circle 10 ${PLN[c]}s to make 1 ${PLN[UP[c]]}`, dis: true, why: `Circle 10 ${PLN[c]}s to make 1 ${PLN[UP[c]]}` } : null,
         { id: 'take', ic: 'minus', label: 'Take them away', hint: 'Takes away the circled ones', close: true, run: () => { this.take(ctx, c, ref.ids); ref.gone = true; } }].filter(Boolean) };
     },
@@ -237,12 +237,12 @@
       { demo: 'circle', say: 'Draw a ring around 10 ones. They make 1 ten.', show: ctx => { const C = cols(ctx.s); return { pts: ellipse(ctx, C.o[0] + C.o[1] / 2, 76, 150, 82) }; } },
       { demo: 'drag', say: 'Drag a ten into the bucket to make 1 hundred. You need 10 tens.', show: ctx => { const s = ctx.s, C = cols(s), [x, y, w, h] = box(s, 't', 0); return { pts: [P2S(ctx, x + w / 2, y + h / 2), P2S(ctx, C.h ? 300 : C.t[0] + 30, 200), P2S(ctx, C.h ? 190 : C.t[0] + 10, 320)] }; } },
       { demo: 'step', say: 'Tap + or − at the top to add or take away 1.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-step[data-c="t"][data-d="1"]')] }) },
-      { demo: 'colour', say: 'Tap a ten, then Colour. Colour 3 tens red to show 30.', show: ctx => { const s = ctx.s, [x, y, w, h] = box(s, s.t > 1 ? 't' : 'o', s.t > 1 ? 1 : 0); return { tap: true, pts: [P2S(ctx, x + w / 2, y + h / 2)] }; } },
+      { demo: 'colour', say: 'Tap a ten, then Color. Color 3 tens red to show 30.', show: ctx => { const s = ctx.s, [x, y, w, h] = box(s, s.t > 1 ? 't' : 'o', s.t > 1 ? 1 : 0); return { tap: true, pts: [P2S(ctx, x + w / 2, y + h / 2)] }; } },
       { demo: 'field', say: 'Tap a ? to see the number. Tap the number to change it.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="n"]')] }) },
     ],
     tips: ['Ask "How many ones are in 1 ten?" before you break a ten, then break it to check.',
       'Circling 10 ones (a ring) is the same move as bundling real sticks with a rubber band.',
-      'Colour 3 of the tens red, then ask: how much is red? (30)',
+      'Color 3 of the tens red, then ask: how much is red? (30)',
       'Keep the Number "?" hidden and let students count the bundles first; 👁 shows every answer at once.',
       'Undo takes back the last move; Start again goes back to the problem\'s own numbers.'],
     coach: [

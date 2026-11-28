@@ -129,21 +129,21 @@
     acts(ctx, r, c) {
       const s = ctx.s, id = cid(r, c); ctx.sel = id;
       if (!r && !c) return { title: 'The chart', acts: [
-        { id: 'clr', ic: 'reset', label: 'Clear the highlights', hint: 'The colours stay', pri: true, dis: !s.hit && !s.hc && !s.hr, why: 'Nothing is lit up yet', run: () => { s.hit = null; s.hc = s.hr = 0; } },
+        { id: 'clr', ic: 'reset', label: 'Clear the highlights', hint: 'The colors stay', pri: true, dis: !s.hit && !s.hc && !s.hr, why: 'Nothing is lit up yet', run: () => { s.hit = null; s.hc = s.hr = 0; } },
         { id: 'fact', ic: 'tap', label: 'Show a fact', hint: 'Drag from × to a number', dis: true, why: 'Drag from × to a number to show its fact' }] };
       if (!r || !c) {
         const a = r ? 'r' : 'c', k = r || c, w = a === 'c' ? 'column' : 'row', hidden = this.lineHidden(s, a, k);
         return { title: `${w[0].toUpperCase() + w.slice(1)} ${k}`, acts: [
           { id: 'hl', ic: 'fill', label: `Highlight this ${w}`, hint: a === 'c' ? 'Or drag down the column' : 'Or drag along the row', pri: true, run: () => { s.hit = null; if (a === 'c') { s.hc = k; s.hr = 0; } else { s.hr = k; s.hc = 0; } } },
           { id: 'hide', ic: hidden ? 'eye' : 'eyeoff', label: hidden ? `Show the ${w}` : `Hide the ${w}`, hint: hidden ? 'Every ? shows its number' : 'Its numbers show ? until tapped', run: () => this.hideLine(s, a, k, !hidden) },
-          { id: 'col', ic: 'palette', label: `Colour the ${w}`, hint: 'Shows the pattern of multiples', colour: { get: () => lineCol(s, a, k), set: x => colourLine(s, a, k, x) } }] };
+          { id: 'col', ic: 'palette', label: `Color the ${w}`, hint: 'Shows the pattern of multiples', colour: { get: () => lineCol(s, a, k), set: x => colourLine(s, a, k, x) } }] };
       }
       const on = s.hit && s.hit[0] === r && s.hit[1] === c;
       return { title: `${r} × ${c}`, acts: [
         { id: 'fact', ic: 'tap', label: `Show the fact ${r} × ${c}`, hint: 'Or drag from × to this number', pri: true, dis: on, why: 'This fact is already shown', run: () => setFact(s, r, c) },
         { id: 'colm', ic: 'next', label: 'Show its column', hint: 'Or drag down the column', run: () => { s.hit = null; s.hc = c; s.hr = 0; } },
         { id: 'hide', ic: 'eyeoff', label: 'Hide this number', hint: 'It shows ? until someone taps it', run: () => { s.hid[id] = 1; } },
-        { id: 'col', ic: 'palette', label: 'Colour', hint: 'Colour the multiples to see a pattern', colour: { get: () => s.col[id] || null, set: x => { if (x) s.col[id] = x; else delete s.col[id]; } } }] };
+        { id: 'col', ic: 'palette', label: 'Color', hint: 'Color the multiples to see a pattern', colour: { get: () => s.col[id] || null, set: x => { if (x) s.col[id] = x; else delete s.col[id]; } } }] };
     },
     tap(ctx, el, at) {
       TK.closePops(); const u = el.closest && el.closest('[data-r]'); if (!u) return;
@@ -176,12 +176,12 @@
       { demo: 'tap', say: 'Tap a number. A bubble shows its fact and what you can do.', show: ctx => ({ tap: true, pts: [def.cellC(ctx, Math.min(3, ctx.s.N), Math.min(4, ctx.s.N))] }) },
       { demo: 'drag', say: 'Drag down a column to light it. Read down: 6, 12, 18 …', show: ctx => { const c = Math.min(6, ctx.s.N); return { pts: [def.cellC(ctx, 0, c), def.cellC(ctx, Math.ceil(ctx.s.N / 2), c), def.cellC(ctx, ctx.s.N, c)] }; } },
       { demo: 'drag', say: 'Drag from the × corner to a number to see row × column.', show: ctx => ({ pts: [def.cellC(ctx, 0, 0), def.cellC(ctx, 2, 3), def.cellC(ctx, Math.min(4, ctx.s.N), Math.min(6, ctx.s.N))] }) },
-      { demo: 'colour', say: 'Tap a top number, then Colour the column to see the multiples.', show: ctx => ({ tap: true, pts: [def.cellC(ctx, 0, Math.min(5, ctx.s.N))] }) },
+      { demo: 'colour', say: 'Tap a top number, then Color the column to see the multiples.', show: ctx => ({ tap: true, pts: [def.cellC(ctx, 0, Math.min(5, ctx.s.N))] }) },
       { demo: 'field', say: 'Tap the ? to see the answer. Tap a value to type a new one.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="p"]')] }) },
     ],
     tips: ['Read down the columns: the top number is the table, the row number is how many times.',
       'Hide a column (tap its top number) and ask students to say the multiples before tapping each ?.',
-      'Colour the multiples of 2 and of 4 in two colours: every multiple of 4 is also a multiple of 2.',
+      'Color the multiples of 2 and of 4 in two colors: every multiple of 4 is also a multiple of 2.',
       'Drag from × to a number to show a fact as row × column; the header gives the product (? until shown).'],
     coach: [
       { at: ctx => { const G = geo(ctx.s), c = Math.min(4, ctx.s.N); return R2S(ctx, G.X(c), G.Y(Math.min(3, ctx.s.N)), G.z, G.z); }, say: 'Tap a number to see its fact.', side: 'right' },

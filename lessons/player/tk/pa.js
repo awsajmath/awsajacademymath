@@ -135,6 +135,6 @@
     Object.defineProperty(o, 'bad', { get: () => why || e.bad || 'That number does not fit' });
     return o;
   }
-  const colAct = (get, set, hint) => ({ id: 'col', ic: 'palette', label: 'Colour', hint, colour: { get, set } });
+  const colAct = (get, set, hint) => ({ id: 'col', ic: 'palette', label: 'Color', hint, colour: { get, set } });
   window.AwsajPA = { num, isQ, fin, round, nfmt, places, gcd, frac, fracStr, expr, label, fhtml, fracPick, FRACS, choose, gradeN, drag, colAct, ask, edit };
 })();

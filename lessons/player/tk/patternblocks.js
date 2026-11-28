@@ -66,7 +66,7 @@
         { id: 'turn', ic: 'fwd', label: `Turn it ${st}°`, hint: 'Or drag the white circle above it', pri: true, run: () => this.turn(s, i, st) },
         s.set === 'tangram' ? { id: 'flip', ic: 'next', label: 'Flip it over', hint: 'A mirror image', run: () => { p.flip = !p.flip; this.snap(s, i); } }
           : { id: 'copy', ic: 'plus', label: 'Copy it', hint: 'Another one just like it', dis: s.pc.length >= 40, why: 'Up to 40 blocks', run: () => { s.pc.push(Object.assign({}, p, { id: s.nid++, x: p.x + 40, y: p.y + 40 })); if (s.col[id]) s.col['b' + (s.nid - 1)] = s.col[id]; ctx.sel = { pc: s.pc.length - 1 }; } },
-        W3.colAct(() => s.col[id] || null, c => this.setCol(ctx, id, c), 'Colour this block'),
+        W3.colAct(() => s.col[id] || null, c => this.setCol(ctx, id, c), 'Color this block'),
         { id: 'take', ic: 'trash', label: 'Take it away', hint: 'Or drag it back to the tray', close: true, run: () => { s.pc.splice(i, 1); delete s.col[id]; ctx.sel = null; } }] };
     },
     trayActs(ctx, k) {
@@ -110,7 +110,7 @@
     help: [
       { demo: 'drag', say: 'Drag a block from the tray onto the mat.', show: ctx => ({ pts: [def.trayC(ctx, Object.keys(lib(ctx.s))[0]), P2S(ctx, 450, 300)] }) },
       { demo: 'drag', say: 'Drag a block to move it. Corners snap together.', show: ctx => ({ pts: [def.pcC(ctx, 0), P2S(ctx, 600, 260)] }) },
-      { demo: 'tap', say: 'Tap a block to turn, copy, colour or take it away.', show: ctx => ({ tap: true, pts: [def.pcC(ctx, ctx.s.pc.length - 1)] }) },
+      { demo: 'tap', say: 'Tap a block to turn, copy, color or take it away.', show: ctx => ({ tap: true, pts: [def.pcC(ctx, ctx.s.pc.length - 1)] }) },
       { demo: 'tap', say: 'Tap Fill at the top to get a shape to fill.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-f="out"]')] }) },
     ],
     tips: ['Fill the hexagon in different ways: 2 trapezoids, 3 rhombuses, 6 triangles. "How many triangles make a hexagon?"',

@@ -152,7 +152,7 @@ function common(it, L, tag, msg) {
     ok(await p.evaluate(s => { const m = document.querySelector(s); return !!m && !m.hidden && m.getBoundingClientRect().width > 0; }, APMAP['#mgFb'] && AP ? APMAP['#mgFb'] : '#mgFb'), `${slug}: magic pen 💬 shows`);
     await p.click('#mgFb'); await p.waitForTimeout(200);
     d = await dlg(p);
-    ok(d.open && d.scope === 'tool' && /Magic colour/.test(d.label), `${slug}: magic 💬 ${JSON.stringify(d)}`);
+    ok(d.open && d.scope === 'tool' && /Magic color/.test(d.label), `${slug}: magic 💬 ${JSON.stringify(d)}`);
     it = await send(p, rec, 'Love it');
     common(it, L, 'Love it', `${slug} magic`);
     ok(it && it.tool === 'magic-color' && it.toolCfg && /^#/.test(it.toolCfg.color), `${slug}: magic payload ${it && JSON.stringify([it.tool, it.toolCfg])}`);

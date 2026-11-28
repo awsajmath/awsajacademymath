@@ -91,7 +91,7 @@
       return { title: (side ? 'The right pan: ' : 'The left pan: ') + (a.length ? W3.plural(a.length, 'thing') : 'empty'), acts: [
         { id: 'add', ic: 'plus', label: 'Add a ' + k, hint: 'Or drag a thing from the tray', pri: true, dis: a.length >= 6, why: 'Up to 6 things on a pan', run: () => this.put(ctx, side, k) },
         { id: 'take', ic: 'minus', label: 'Take one off', hint: 'Or drag it off the pan', dis: !a.length, why: 'The pan is empty', run: () => { a.pop(); } },
-        W3.colAct(() => s.col['pan' + side] || null, c => this.setCol(ctx, 'pan' + side, c), 'Colour this pan')] };
+        W3.colAct(() => s.col['pan' + side] || null, c => this.setCol(ctx, 'pan' + side, c), 'Color this pan')] };
     },
     trayActs(ctx, k) {
       ctx.sel = { tray: k };
@@ -102,7 +102,7 @@
       return { title: 'The needle', acts: [
         { id: 'up', ic: 'plus', label: 'One mark more', hint: 'Or drag the needle round', pri: true, dis: s.v >= s.max, why: 'It is at the top', run: () => { s.v = Math.min(s.max, Math.round((s.v + sub(s)) / sub(s)) * sub(s)); } },
         { id: 'down', ic: 'minus', label: 'One mark less', hint: 'Or drag it back', dis: s.v <= 0, why: 'It is at 0', run: () => { s.v = Math.max(0, Math.round((s.v - sub(s)) / sub(s)) * sub(s)); } },
-        W3.colAct(() => s.col.needle || null, c => this.setCol(ctx, 'needle', c), 'Colour the needle')] };
+        W3.colAct(() => s.col.needle || null, c => this.setCol(ctx, 'needle', c), 'Color the needle')] };
     },
     markActs(ctx, k) {
       const s = ctx.s, v = k * sub(s); ctx.sel = { mark: k };

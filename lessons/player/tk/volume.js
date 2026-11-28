@@ -76,12 +76,12 @@
         return `<g data-edge="${k}"><rect class="w2-hit" x="${x - 60}" y="${y - 30}" width="120" height="72" rx="12"/>${W2.qbox(x, y, Math.max(70, t.length * 16 + 26), 44, k, on, t, 26)}${W4.txt(x, y + 34, WORD[k], 18, 'w4-lab')}</g>`; };
       const a = P(0, 0, D), b = P(L, 0, D), c = P(L, 0, 0), t = P(0, Hh, D);
       g += lab(G.kx, (a[0] + b[0]) / 2 - 24, (a[1] + b[1]) / 2 + 38) + lab(G.kz, (b[0] + c[0]) / 2 + 42, (b[1] + c[1]) / 2 + 34) + lab('h', a[0] - 70, (a[1] + t[1]) / 2 - 10);
-      v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="A cuboid of cubes">${g}</svg>`;
+      v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="A rectangular prism of cubes">${g}</svg>`;
       size(ctx, W, H);
     },
     build(ctx, d) { const s = ctx.s, b = s.built + d; if (b < 0) { ctx.toast('No layers to take off'); return false; } if (b > s.d.h) { ctx.toast('Every layer is built'); return false; } s.built = b; },
     parts: '[data-layer], [data-edge], [data-bg]',
-    partLabel: (ctx, el) => el.dataset.layer != null ? 'Layer ' + (+el.dataset.layer + 1) : el.dataset.edge ? 'The ' + WORD[el.dataset.edge] : 'The cuboid',
+    partLabel: (ctx, el) => el.dataset.layer != null ? 'Layer ' + (+el.dataset.layer + 1) : el.dataset.edge ? 'The ' + WORD[el.dataset.edge] : 'The rectangular prism',
     part(ctx, el) { const c = el.closest && el.closest('.wyt [data-layer]'); return c ? 'y' + c.dataset.layer : null; },
     getCol: (ctx, id) => ctx.s.col[id] || null,
     setCol(ctx, id, c) { const y = +id.slice(1); if (id[0] !== 'y' || !(y >= 0 && y < 10)) return; if (c) ctx.s.col[id] = c; else delete ctx.s.col[id]; },
@@ -89,9 +89,9 @@
       const s = ctx.s, lw = s.d.l * s.d.w; ctx.sel = { layer: y };
       return { title: `Layer ${y + 1} of ${s.d.h}`, acts: [
         { id: 'count', ic: 'check', label: 'Count this layer', hint: 'Length × width cubes', pri: true, run: () => { ctx.toast(`${s.d.l} × ${s.d.w} = ${lw} cubes in a layer`); return false; } },
-        { id: 'top', ic: 'minus', label: 'Take off the top layer', hint: 'Or drag the cuboid down', dis: !s.built, why: 'No layers to take off', run: () => this.build(ctx, -1) },
-        { id: 'add', ic: 'plus', label: 'Build a layer', hint: 'Or drag the cuboid up', dis: s.built >= s.d.h, why: 'Every layer is built', run: () => this.build(ctx, 1) },
-        W2.colAct(() => s.col['y' + y] || null, c => this.setCol(ctx, 'y' + y, c), 'Colour this layer')] };
+        { id: 'top', ic: 'minus', label: 'Take off the top layer', hint: 'Or drag the prism down', dis: !s.built, why: 'No layers to take off', run: () => this.build(ctx, -1) },
+        { id: 'add', ic: 'plus', label: 'Build a layer', hint: 'Or drag the prism up', dis: s.built >= s.d.h, why: 'Every layer is built', run: () => this.build(ctx, 1) },
+        W2.colAct(() => s.col['y' + y] || null, c => this.setCol(ctx, 'y' + y, c), 'Color this layer')] };
     },
     edgeActs(ctx, k) {
       const s = ctx.s, on = ctx.shown(k);
@@ -130,7 +130,7 @@
     help: [
       { demo: 'drag', say: 'Drag up on the cubes to build a layer. Drag down to take one off.', show: ctx => { const p = def.topC(ctx); return { pts: [p, [p[0], p[1] - 90]] }; } },
       { demo: 'drag', say: 'Drag sideways to turn it.', show: ctx => { const p = def.topC(ctx); return { pts: [p, [p[0] + 140, p[1]]] }; } },
-      { demo: 'tap', say: 'Tap a layer to count it or colour it.', show: ctx => ({ tap: true, pts: [def.topC(ctx)] }) },
+      { demo: 'tap', say: 'Tap a layer to count it or color it.', show: ctx => ({ tap: true, pts: [def.topC(ctx)] }) },
       { demo: 'tap', say: 'Tap a number on an edge to make it longer or shorter.', show: ctx => ({ tap: true, pts: [def.edgeC(ctx, 'h')] }) },
       { demo: 'field', say: 'Work out the volume. Tap the ? to check.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="v"]')] }) },
     ],
@@ -140,7 +140,7 @@
       'A ? edge (from the problem) is found from the volume and the other two edges.'],
     coach: [
       { at: ctx => { const p = def.topC(ctx); return p && { left: p[0] - 60, top: p[1] - 50, right: p[0] + 60, bottom: p[1] + 50, width: 120, height: 100 }; }, say: 'Drag up on the cubes to build a layer.', side: 'right' },
-      { at: ctx => { const p = def.edgeC(ctx, 'h'); return p && { left: p[0] - 40, top: p[1] - 30, right: p[0] + 40, bottom: p[1] + 30, width: 80, height: 60 }; }, say: 'Tap a number to change the cuboid.', side: 'right' },
+      { at: ctx => { const p = def.edgeC(ctx, 'h'); return p && { left: p[0] - 40, top: p[1] - 30, right: p[0] + 40, bottom: p[1] + 30, width: 80, height: 60 }; }, say: 'Tap a number to change the prism.', side: 'right' },
       HELPBTN],
     geo,
   };

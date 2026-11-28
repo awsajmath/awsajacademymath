@@ -29,13 +29,13 @@ def cm_ruler(x0, y, n, ppc=40, h=64, mmlab=False, fs=22):
     return b
 
 
-def meas(kind, mm, n=None, ppc=40, edge=False, mmlab=False, color=None, oh=34):
-    """one object (kind) of length mm lying above a cm ruler. It starts at 0 (edge=True: at the ruler's left edge,
-    the start is wrong) and red dashed lines drop from both ends to the ruler."""
+def meas(kind, mm, n=None, ppc=40, start=0, mmlab=False, color=None, oh=34):
+    """one object (kind) lying above a cm ruler, its right end at mm. It starts at 0 (start=6: it starts at the 6 mm
+    mark, not at 0, Tiny's mistake) and red dashed lines drop from both ends to the ruler."""
     n = n or math.ceil(mm / 10 + 0.4)
     x0, oy = 46, 6
     ry = oy + oh + 14
-    a = x0 - 40 if edge else x0          # edge: the object starts at the ruler's end, not at 0 (Tiny's mistake)
+    a = x0 + start * ppc / 10            # start > 0: the object does not start at 0 (Tiny's mistake)
     b_ = x0 + mm * ppc / 10
     body = thing(kind, a, b_, oy, h=oh, color=color)
     for x in (a, b_):
@@ -131,8 +131,9 @@ L = dict(
         dict(stars=2, prompt="Use a real ruler. Draw a line 5 cm and 7 mm long.", wide=True, work=DRAW, a="A line 57 mm long (check with a ruler)."),
         dict(stars=2, prompt="This ruler shows mm. Write the length in cm and mm.", wide=True, svg=meas("stick", 63, n=8, mmlab=True, ppc=48),
              work='<p class="big">63 mm</p>' + frame("= {B} cm and {B} mm"), a="6 cm and 3 mm"),
-        dict(stars=3, prompt="Tiny says the glue stick is 6 cm and 4 mm long. Is Tiny right? Circle.", wide=True, svg=meas("glue", 64, n=8, edge=True, ppc=48),
-             work=choices(["Yes", "No"]), a="No. The glue stick does not start at 0."),
+        dict(stars=3, prompt="Tiny says the glue stick is 6 cm and 4 mm long. Is Tiny right? Circle.", wide=True, svg=meas("glue", 64, n=8, start=6, ppc=48),
+             work=choices(["Yes", "No"]) + frame("It is {B} cm and {B} mm long."),
+             a="No. The glue stick starts at 6 mm, not at 0. 64 − 6 = 58 mm, so it is 5 cm and 8 mm long."),
         dict(stars=3, prompt="This is Sara's line: 5 cm and 4 mm. Omar's line is 5 mm shorter. Find the length of Omar's line.",
              wide=True, svg=meas("ribbon", 54, n=7, ppc=56, color="#7cc16b", oh=12), work=frame("Omar's line: {B} cm and {B} mm"), a="4 cm and 9 mm (49 mm)"),
     ],
@@ -162,7 +163,7 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>A says the whole cm, B counts the extra mm; both say the length. Then each draws a line with a real ruler and the partner checks it.</p>
 <h4>Watch for</h4><ul><li><b>Writes mm before cm:</b> “Centimeters first, then millimeters.”</li><li><b>Miscounts the mm:</b> “Start at the 5 mm mark. Count on.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Real cm/mm rulers and objects on the tables. Read each question aloud. For the drawing problems students MUST use a real ruler: the sheet's rulers are not true size.</p>
-<h4>Skip if overloaded</h4><p>Protect: measure and record one length as “___ cm and ___ mm”. Leave Tiny's start-at-the-edge and Sara and Omar (★★★) until measuring is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: measure and record one length as “___ cm and ___ mm”. Leave Tiny's start-not-at-0 and Sara and Omar (★★★) until measuring is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Straw: 3 cm and 5 mm. Shows: reads whole cm, then extra mm, cm first.</li><li>85 mm is the same as 8 cm and 5 mm. Shows: the same length written two ways.</li></ul>
 <h4>Show call</h4><p>Show a crayon box on a mm ruler ending at 75. Tiny says “75 cm”. “Do you agree? Why not?” (75 mm = 7 cm and 5 mm.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone. The ruler pictures are not true size: never put a real ruler on them. Draw lines with a real ruler.</p>
@@ -270,8 +271,8 @@ for p, g in zip(L["youdo"], [
         tier2="Count in 10s: 10, 20 ... 60 is 6 cm.", tell="“Look at the ruler numbers first: cm or mm?”",
         watch="Writing 63 cm. Response: “The ruler is in mm. How many 10s in 63?”"),
     _gd(intro="In this problem we decide if Tiny measured the right way.",
-        steps=["Look at the start of the glue stick.", "It starts at the ruler's edge, not at 0.", "So 6 cm and 4 mm is wrong.", "Circle No."],
-        tools=[RU(64, "stick", start=0.6)], point="★★★ The start must be at 0, or the reading is wrong.", ell="Frame: “Tiny is wrong. It does not start at 0.”",
+        steps=["Look at the start of the glue stick: it starts at 6 mm, not at 0.", "Tiny read only the end: 6 cm and 4 mm.", "Count from the start: 64 − 6 = 58 mm.", "Circle No. It is 5 cm and 8 mm."],
+        tools=[RU(64, "stick", start=0.6)], point="★★★ The start must be at 0, or count the spaces from the start: 5 cm and 8 mm.", ell="Frame: “Tiny is wrong. It starts at 6 mm. It is ___ cm and ___ mm.”",
         tier2="Show it with a real ruler: line up at the edge, then at 0.", tell="“Check the start, then the end.”",
         watch="Circling Yes. Response: “Where does the glue stick start? Is that 0?”", reveals="Knows to start at 0. Skip if overloaded."),
     _gd(intro="In this problem we find a length 5 mm shorter.",
@@ -344,7 +345,7 @@ close_gaps(L, {
         S(["Measure A and B one at a time, each from 0."], ["Draw each on a ruler line. Count cm, then mm."], "“Count the cm, then the mm.”", [_r(6.4), _r(2.3)]),
         _draw(5, 7),
         S(["Count the mm on the ruler: 63.", "Every 10 mm is 1 cm: 6 cm and 3 mm."], ["Ring each group of 10 mm. Count the groups."], "“60 mm is 6 cm. 3 mm left.”", [_r(6.3, "stick"), CONV("cm-mm", [1, 6])]),
-        S(["Slide the glue stick to start at 0.", "Now read the end."], ["Draw it. Ring where it starts: not 0."], "“Start at 0, or count the spaces.”", [_r(6.4, "stick", start=0.6)]),
+        S(["Slide the glue stick to start at 0.", "Now read the end: 5 cm and 8 mm."], ["Draw it. Ring where it starts: 6 mm, not 0. Count 58 small spaces."], "“Start at 0, or count the spaces.”", [_r(6.4, "stick", start=0.6)]),
         S(["Draw Sara's line: 54 mm.", "Rub out 5 mm from the end: 49 mm."], ["Draw a mm line 44 to 54. Jump back 5 from 54."], "“5 mm shorter: take away 5 mm.”", [_r(5.4, "ribbon"), NLJ(44, 54, 1, [[54, 49, "−5"]])]),
     ],
     "exit": [
@@ -399,7 +400,7 @@ set_best(L, {
         [{"k": "ruler", "unit": "cm", "mm": True, "length": 10, "start": 0, "end": 6.4, "object": "pencil"}, {"k": "doublenumberline", "top": {"from": 0, "to": 7, "step": 1, "label": "cm"}, "bottom": {"from": 0, "to": 70, "step": 10, "label": "mm"}, "pairs": [[6.4, 64]]}, {"k": "convert", "pair": "cm-mm", "rows": [1, 2, 6]}],
         [{"k": "ruler", "unit": "cm", "mm": True, "length": 10, "start": 0, "end": 5.7, "object": "pencil"}, {"k": "doublenumberline", "top": {"from": 0, "to": 6, "step": 1, "label": "cm"}, "bottom": {"from": 0, "to": 60, "step": 10, "label": "mm"}, "pairs": [[5.7, 57]]}, {"k": "convert", "pair": "cm-mm", "rows": [1, 2, 5]}],
         [{"k": "ruler", "unit": "cm", "mm": True, "length": 10, "start": 0, "end": 6.3, "object": "stick"}, {"k": "doublenumberline", "top": {"from": 0, "to": 7, "step": 1, "label": "cm"}, "bottom": {"from": 0, "to": 70, "step": 10, "label": "mm"}, "pairs": [[6.3, 63]]}, {"k": "convert", "pair": "cm-mm", "rows": [1, 6]}],
-        [{"k": "ruler", "unit": "cm", "mm": True, "length": 10, "start": 0.6, "end": 6.4, "object": "stick"}, {"k": "doublenumberline", "top": {"from": 0, "to": 7, "step": 1, "label": "cm"}, "bottom": {"from": 0, "to": 70, "step": 10, "label": "mm"}, "pairs": [[6.4, 64]]}, {"k": "convert", "pair": "cm-mm", "rows": [1, 2, 6]}],
+        [{"k": "ruler", "unit": "cm", "mm": True, "length": 10, "start": 0.6, "end": 6.4, "object": "stick"}, {"k": "doublenumberline", "top": {"from": 0, "to": 7, "step": 1, "label": "cm"}, "bottom": {"from": 0, "to": 70, "step": 10, "label": "mm"}, "pairs": [[0.6, 6], [6.4, 64]]}, {"k": "convert", "pair": "cm-mm", "rows": [1, 5]}],
         [{"k": "ruler", "unit": "cm", "mm": True, "length": 10, "start": 0, "end": 5.4, "object": "ribbon"}, {"k": "doublenumberline", "top": {"from": 0, "to": 6, "step": 1, "label": "cm"}, "bottom": {"from": 0, "to": 60, "step": 10, "label": "mm"}, "pairs": [[5.4, 54]]}, {"k": "convert", "pair": "cm-mm", "rows": [1, 2, 5]}],
     ],
     "exit": [
@@ -438,7 +439,7 @@ set_support_tools(L, {
         ({"k": "ruler", "unit": "cm", "mm": True, "length": 10, "start": 0, "end": 6.4, "object": "pencil"}, [{"k": "doublenumberline", "top": {"from": 0, "to": 7, "step": 1, "label": "cm"}, "bottom": {"from": 0, "to": 70, "step": 10, "label": "mm"}, "pairs": [[6.4, 64]]}, {"k": "ruler", "unit": "cm", "mm": True, "length": 10, "start": 0, "end": 6.4, "object": "pencil"}]),
         ({"k": "ruler", "unit": "cm", "mm": True, "length": 10, "start": 0, "end": 5.7, "object": "pencil"}, [{"k": "doublenumberline", "top": {"from": 0, "to": 6, "step": 1, "label": "cm"}, "bottom": {"from": 0, "to": 60, "step": 10, "label": "mm"}, "pairs": [[5.7, 57]]}, {"k": "ruler", "unit": "cm", "mm": True, "length": 10, "start": 0, "end": 5.7, "object": "pencil"}]),
         ({"k": "ruler", "unit": "cm", "mm": True, "length": 10, "start": 0, "end": 6.3, "object": "stick"}, {"k": "convert", "pair": "cm-mm", "rows": [1, 6]}),
-        ({"k": "ruler", "unit": "cm", "mm": True, "length": 10, "start": 0.6, "end": 6.4, "object": "stick"}, {"k": "convert", "pair": "cm-mm", "rows": [1, 2, 6]}),
+        ({"k": "ruler", "unit": "cm", "mm": True, "length": 10, "start": 0.6, "end": 6.4, "object": "stick"}, {"k": "convert", "pair": "cm-mm", "rows": [1, 5]}),
         ({"k": "ruler", "unit": "cm", "mm": True, "length": 10, "start": 0, "end": 5.4, "object": "ribbon"}, {"k": "numberline", "from": 44, "to": 54, "step": 1, "labels": "all", "marks": [49]}),
     ],
     "exit": [

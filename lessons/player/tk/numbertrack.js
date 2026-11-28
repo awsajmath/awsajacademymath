@@ -96,7 +96,7 @@
         hid ? { id: 'hide', ic: 'eye', label: shown ? 'Hide it again' : 'Show it', hint: shown ? 'It turns back into ?' : 'Or tap the ?', run: () => { s.rev['q' + x] = !shown; if (shown) s.all = false; } }
           : { id: 'hide', ic: 'eyeoff', label: 'Hide it', hint: 'It turns into ? to find', run: () => { s.hid.push(x); s.rev['q' + x] = false; s.all = false; } },
         { id: 'ring', ic: 'mark', label: s.ring.includes(x) ? 'Take the ring off' : 'Ring it', hint: 'A red ring marks a number', run: () => { s.ring = s.ring.includes(x) ? s.ring.filter(y => y !== x) : s.ring.concat(x); } },
-        W2.colAct(() => s.col[x] || null, c => this.setCol(ctx, 'v' + x, c), 'Colour this square')] };
+        W2.colAct(() => s.col[x] || null, c => this.setCol(ctx, 'v' + x, c), 'Color this square')] };
     },
     mkActs(ctx) {
       const s = ctx.s; if (s.mk == null) return null; ctx.sel = { mk: true };
@@ -131,7 +131,7 @@
     mkC(ctx) { const s = ctx.s, G = geo(s), [bx, by] = G.at(s.mk == null ? s.a : s.mk); return P2S(ctx, bx + S / 2, by - 30); },
     help: [
       { demo: 'drag', say: 'Drag the marker to a number. The hops show under the track.', show: ctx => { const s = ctx.s, m = s.mk == null ? s.a : s.mk; return { pts: [def.mkC(ctx), def.sqC(ctx, m + 2 * s.dir)] }; } },
-      { demo: 'tap', say: 'Tap a number to hop there, hide it, ring it or colour it.', show: ctx => ({ tap: true, pts: [def.sqC(ctx, ctx.s.a + ctx.s.dir)] }) },
+      { demo: 'tap', say: 'Tap a number to hop there, hide it, ring it or color it.', show: ctx => ({ tap: true, pts: [def.sqC(ctx, ctx.s.a + ctx.s.dir)] }) },
       { demo: 'step', say: 'Tap + for 1 more. Tap − for 1 less.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-head .wy-step[data-d="1"]')] }) },
       { demo: 'field', say: 'Tap a ? on the track to see the number.', show: ctx => { const x = ctx.s.hid[0]; return { tap: true, pts: [x != null ? def.sqC(ctx, x) : elC(ctx, '.wy-f [data-k="m"]')] }; } },
     ],

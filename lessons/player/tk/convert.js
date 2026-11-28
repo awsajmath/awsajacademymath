@@ -54,7 +54,7 @@
         : { id: 'show', ic: 'eye', label: 'Show the answer', hint: 'Or drag the left number across', pri: true, run: () => this.show(ctx, i, true) }];
       if (id[0] === 'l') acts.push({ id: 'num', ic: 'pencil', label: 'Change the number', hint: `How many ${s.big}?`, close: true, run: () => { setTimeout(() => this.numEd(ctx, i), 0); return false; } });
       acts.push({ id: 'add', ic: 'plus', label: 'Add a row', hint: 'The next number', dis: s.rows.length >= 8, why: 'Up to 8 rows', run: () => { s.rows.push(num(s.rows[s.rows.length - 1] || 0) + 1); } });
-      acts.push(W3.colAct(() => s.col[id] || null, c => this.setCol(ctx, id, c), 'Colour this cell'));
+      acts.push(W3.colAct(() => s.col[id] || null, c => this.setCol(ctx, id, c), 'Color this cell'));
       return { title: id[0] === 'l' ? `${W3.nice(num(s.rows[i]))} ${s.big}` : on ? `${W3.nice(out(s, i))} ${s.small}` : `? ${s.small}`, acts };
     },
     numEd(ctx, i) {

@@ -542,7 +542,7 @@
       });
     };
     const allIds = n => Array.from({ length: n }, (x, i) => i);
-    const label = (so, i) => (st.hideNames && !shown(st, 'n' + i)) ? 'Shape ' + (i + 1) : so.m.name;
+    const label = (so, i) => (st.hideNames && !shown(st, 'n' + i)) ? 'Shape ' + (i + 1) : String(so.m.name).replace(/\bcuboid\b/gi, 'rectangular prism');
     function extra(m, x, y, w, h) {
       let g = `<rect x="${x + 6}" y="${y + 6}" width="${w - 12}" height="${h - 12}" rx="12" fill="#fafbfd" stroke="#ccd" stroke-width="2"/>`;
       const title = (s) => T(x + w / 2, y + 30, s, 22);
@@ -594,7 +594,7 @@
       sols.forEach((so, i) => {
         const [x, y, w, h] = cells[i], cx = x + w / 2, cy = y + (h - 46) / 2 + 4, s = (Math.min(w, h - 56) / 2 - 14) / so.m.maxR;
         g += `<g data-sol="${i}"><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#fff" fill-opacity="0"/>` + render3(so.m, so, cx, cy, s);
-        const ny = y + h - 24, nm = so.m.name;
+        const ny = y + h - 24, nm = String(so.m.name).replace(/\bcuboid\b/gi, 'rectangular prism');
         g += st.hideNames ? qbox(st, 'n' + i, cx, ny, nm, 22) : T(cx, ny, nm, 24, n > 1 && i === act ? BLUE : INK);
         g += '</g>';
       });

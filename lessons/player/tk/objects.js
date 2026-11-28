@@ -75,7 +75,7 @@
       const s = ctx.s, it = s.it.find(x => x.id === ref.id); if (!it) return null; ctx.sel = { ids: [it.id] };
       return { title: 'A ' + it.k, acts: [
         { id: 'copy', ic: 'plus', label: 'Add one more', hint: 'Or drag one from the tray', pri: true, run: () => this.add(ctx, it.k, s.col[it.id] || it.c, it.z) },
-        W2.colAct(() => s.col[it.id] || null, c => this.setCol(ctx, 'o' + it.id, c), 'Colour this picture'),
+        W2.colAct(() => s.col[it.id] || null, c => this.setCol(ctx, 'o' + it.id, c), 'Color this picture'),
         { id: 'size', ic: 'split', label: it.z > SMALL ? 'Make it small' : 'Make it big', hint: 'Sort by size: big and small', run: () => { it.z = it.z > SMALL ? SMALL : BIG; } },
         { id: 'take', ic: 'minus', label: 'Take it away', hint: 'Or drag it back to the tray', close: true, run: () => this.take(ctx, [it.id]) }] };
     },
@@ -109,7 +109,7 @@
       const s = ctx.s; if (ref.gone) return null; ref.ids = ref.ids.filter(i => s.it.some(x => x.id === i)); if (!ref.ids.length) return null; ctx.sel = { ids: ref.ids };
       return { title: `${pl(ref.ids.length, 'picture')} circled`, acts: [
         { id: 'line', ic: 'split', label: 'Line them up', hint: 'Puts them in a row to count', pri: true, run: () => { const g = s.it.filter(x => ref.ids.includes(x.id)), y0 = Math.min(...g.map(x => x.y)); let x = Math.max(20, Math.min(...g.map(x => x.x - x.z / 2))); g.forEach(o => { if (x + o.z > W - 20) x = 20; o.x = x + o.z / 2; o.y = y0; x += o.z + 10; }); } },
-        W2.colAct(() => s.col[ref.ids[0]] || null, c => ref.ids.forEach(i => this.setCol(ctx, 'o' + i, c)), 'Show this group in one colour', 'Colour them'),
+        W2.colAct(() => s.col[ref.ids[0]] || null, c => ref.ids.forEach(i => this.setCol(ctx, 'o' + i, c)), 'Show this group in one color', 'Color them'),
         { id: 'take', ic: 'minus', label: 'Take them away', hint: 'Takes away the circled pictures', close: true, run: () => { this.take(ctx, ref.ids); ref.gone = true; } }] };
     },
     tap(ctx, el, at) {
@@ -144,13 +144,13 @@
     trayC(ctx, i) { return P2S(ctx, 24 + i * 118 + BIG / 2, 20 + BIG / 2); },
     help: [
       { demo: 'drag', say: 'Drag a picture from the tray onto the mat.', show: ctx => ({ pts: [def.trayC(ctx, 0), P2S(ctx, 600, TRAY + 220)] }) },
-      { demo: 'tap', say: 'Tap a picture to copy it, colour it or take it away.', show: ctx => ({ tap: true, pts: [def.itC(ctx, 0) || def.trayC(ctx, 0)] }) },
-      { demo: 'circle', say: 'Draw a ring around pictures to count or colour them.', show: ctx => ({ pts: ellipse(ctx, 220, TRAY + 70, 210, 60) }) },
+      { demo: 'tap', say: 'Tap a picture to copy it, color it or take it away.', show: ctx => ({ tap: true, pts: [def.itC(ctx, 0) || def.trayC(ctx, 0)] }) },
+      { demo: 'circle', say: 'Draw a ring around pictures to count or color them.', show: ctx => ({ pts: ellipse(ctx, 220, TRAY + 70, 210, 60) }) },
       { demo: 'drag', say: 'Tap the mat for sorting hoops. Drag pictures into a hoop.', show: ctx => ({ pts: [def.itC(ctx, 0), P2S(ctx, 740, TRAY + 190)] }) },
       { demo: 'field', say: 'Tap the ? to see how many.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="n"]')] }) },
     ],
     tips: ['Ask students to count by touching each picture once; "Line them up" (tap the mat) makes it easier.',
-      'Ring a group to colour it, then ask "How many red? How many green? How many in all?"',
+      'Ring a group to color it, then ask "How many red? How many green? How many in all?"',
       'Sorting hoops: drag pictures into the red or blue hoop; the header counts each hoop.',
       'Make some pictures small (tap one) to sort by size.'],
     coach: [

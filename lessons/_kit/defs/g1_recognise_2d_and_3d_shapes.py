@@ -40,7 +40,8 @@ L = dict(
     id="G1_Recognise_2D_and_3D_shapes", warm_h=30, check_h=46,
     tools=["shapes2d", "shapes3d", "objects"],
     grade="Grade 1",
-    title="Recognise 2D and 3D shapes",
+    title="Recognize 2D and 3D shapes",
+    slug="g1-recognise-2d-and-3d-shapes",  # old title "Recognise 2D and 3D shapes" (UK spelling): the slug keeps the live URL
     ican="I can name 2D and 3D shapes and sort them.",
     ccss="1.G.A.1",
     wrm="WRM Year 2 · Autumn Block 3 · Step 1",

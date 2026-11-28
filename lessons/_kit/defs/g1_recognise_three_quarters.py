@@ -32,7 +32,8 @@ L = dict(
     id="G1_Recognise_three_quarters", warm_h=30, check_h=46,
     tools=["fractionbar", "fractioncircles", "partition"],
     grade="Grade 1",
-    title="Recognise three quarters",
+    title="Recognize three quarters",
+    slug="g1-recognise-three-quarters",  # old title "Recognise three quarters" (UK spelling): the slug keeps the live URL
     ican="I can find and shade three quarters: 3 of 4 equal parts.",
     ccss="1.G.A.3",
     wrm="WRM Year 2 · Summer Block 1 · Step 13",

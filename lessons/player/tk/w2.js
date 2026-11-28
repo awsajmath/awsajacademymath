@@ -65,7 +65,7 @@
   }
   const coinTxt = (v, G) => G >= 4 ? (v / 100).toFixed(2) : String(v);
   /* a Colour ▸ action for the bubble */
-  const colAct = (get, set, hint, label = 'Colour') => ({ id: 'col', ic: 'palette', label, hint, colour: { get, set } });
+  const colAct = (get, set, hint, label = 'Color') => ({ id: 'col', ic: 'palette', label, hint, colour: { get, set } });
   // the +/− heading over the picture (TOOL_DESIGN 3.1): one pair, on the picture's own heading
   function stepHead(ctx, word, lessT, moreT, extra = '') {
     if (ctx.v.head.dataset.w2 === word + extra) return;
