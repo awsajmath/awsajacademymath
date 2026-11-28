@@ -99,9 +99,19 @@ T('pvchart', 'Place value chart (with counters / disks)', T1,
   'reading/writing/partitioning numbers to millions and thousandths, exchange, comparing, x/÷ by 10', '1.NBT.B.2, 2.NBT.A.1, 4.NBT.A.1-2, 5.NBT.A.1-3', '1-5',
   'digits (or n / value: "3,748,215", "3045.27"), cols ["M","HTh","TTh","Th","H","T","O","t","h","th"], show ("number"|"hidden")',
   {'digits': '3,045.27'})
+T('arrowcards', 'Place value arrow cards', 'tk/pb_arrowcards.js',
+  'Arrow cards for each place stacked into one number (347) and pulled apart (300, 40, 7): the zeros hide under the digits; a zero digit is an empty slot; expanded form and words "?" to tap.',
+  'value of a digit, partitioning, expanded form, numbers with zeros, reading and writing numbers', 'K.NBT.A.1, 1.NBT.B.2, 2.NBT.A.1, 2.NBT.A.3, 4.NBT.A.2', 'K-4',
+  'n (the number, up to 9,999,999 and 3 decimal places; "?" takes answer), split (true: start apart), words (true), cols ["H","T","O",...], target (build mode), blocks (true: base-ten pictures, up to 999), ask (a place shown "?"), answer',
+  {'n': 347, 'split': True})
 T('partwhole', 'Part-whole model (number bond)', T1, 'Whole circle and 2-4 part circles ("?" to tap); optional fact family.',
   'number bonds, addition and subtraction as one structure, partitioning', 'K.OA.A.3, 1.OA.B.4, 1.OA.C.6, 2.NBT.B.5', 'K-3',
   'whole, parts [2 to 4], answer / answers, facts (true: the fact family)', {'whole': 10, 'parts': [7, '?'], 'answer': 3})
+T('partmat', 'Part-whole mat with counters', 'tk/pb_partmat.js',
+  'Three joined circles; counters (or pictures, or tens and ones) start in the whole and are dragged into the parts and slid back; a part can hide under a cup; the facts are written from the mat.',
+  'number bonds, put together and take apart, missing part, fact families, partitioning into tens and ones', 'K.OA.A.1-5, 1.OA.B.3-4, 1.OA.C.6, 2.OA.B.2', 'PK-2',
+  'whole, parts [a, b] ("?" allowed), kind ("counter"|picture kind|"ten"), start ("whole"|"parts"), side ("top"|"left"|"right"|"bottom"), hide ("part": a cup over the second part; "whole"), facts (true), answer',
+  {'whole': 6, 'parts': [5, 1], 'start': 'whole'})
 T('factfamily', 'Fact family', T1, 'The part-whole model with its 4 (or 8) facts, each "?" to tap.',
   'inverse relationship of + and −, × and ÷', '1.OA.B.4, 3.OA.B.6', '1-3', 'whole, parts [a, b], facts (8: eight facts)',
   {'whole': 12, 'parts': [8, 4]}, variant_of='partwhole')
@@ -152,6 +162,16 @@ T('array', 'Array', T1, 'rows × cols dots, a split line in two colors, "rows ×
 T('equalgroups', 'Equal groups', T1, 'Plates/bags with the same number in each, a remainder, total "?".',
   'multiplication as equal groups, division by sharing/grouping, remainders', '2.OA.C.3-4, 3.OA.A.1-2, 4.NBT.B.6', '1-4',
   'groups, each, total (any "?"), remainder, item, answer', {'groups': 4, 'each': 5, 'total': '?', 'answer': 20, 'item': 'cookies'})
+T('countingstick', 'Counting stick', 'tk/pb_countingstick.js',
+  'A stick of 10 equal sections for counting in a step (0, 7, 14 ... 70): marks shown, blank or "?", jumps drawn as you count, the middle and the end (5 × 7, 10 × 7).',
+  'skip counting, multiples, times-table facts from known facts, counting from any start', 'K.CC.A.1, 2.NBT.A.2, 3.OA.C.7, 4.OA.B.4', 'K-4',
+  'step (7, 0.1, "1/4"; 0 too), from (0), hide (true: marks start blank), marks (which to show), ask (mark index or list shown "?"; past 10 makes the stick longer, up to 12), answer',
+  {'step': 7, 'ask': [6]})
+T('sharemat', 'Share and group (deal one by one)', 'tk/pb_sharemat.js',
+  'A pile dealt one at a time onto plates (the shares stay equal; a remainder is left over), grouped into hoops of n, or an uneven share made fair; the words build "12 shared between 4 is 3 each".',
+  'sharing and grouping, division as equal shares, remainders, fair shares, halves and doubles', 'K.OA.A.1 (readiness), 1.OA, 2.OA.C.3-4, 3.OA.A.2', 'PK-3',
+  'total (alias n; "?": deal from a bag and count the whole), groups, each (alias size), mode ("share"|"group"|"groups"|"fair"), pairs (true: each share in one row), start ([6, 4]: uneven share), item (alias kind), plate ("plate"|"child"|"box"|"hoop"), answer',
+  {'total': 12, 'groups': 4, 'mode': 'share', 'answer': 3})
 T('factorpairs', 'Factor pairs', T2, 'Every factor pair of n as a "?" to tap, with its array.',
   'factors, factor pairs, prime and composite', '4.OA.B.4', '4-5', 'n', {'n': 24})
 T('sorter', 'Sorter', T2, 'Cards to tap into labeled boxes (by ones digit, even/odd, any groups).',
@@ -293,16 +313,6 @@ T('countmat', 'Counting mat (one-to-one + how many)', TK1 + 'countmat.js',
 # ======================================================================= PLANNED (not built yet; ranked by build priority)
 # est = estimated problems where it would be a top-3 best tool (title-keyword count of the 935 lessons × the share of their
 # problems it fits; a rough guide until best_tools_report.py gives real counts).
-P('arrowcards', 'Place value arrow cards', 6, 550, 'K-4', 'K.NBT.A.1, 1.NBT.B.2, 2.NBT.A.1, 2.NBT.A.3, 4.NBT.A.2',
-  'Stack and pull apart arrow cards (300 + 40 + 7 = 347) to see the value of each digit.',
-  'Cards for the number\'s parts (hundreds, tens, ones; up to millions and decimals) start stacked as one number (347). '
-  'Tapping pulls them apart into 300, 40 and 7, showing each zero that hides under the digits; pushing back stacks them. '
-  'Written as expanded form below (300 + 40 + 7) and in words. A zero digit (407) shows the empty tens card. Students can '
-  'build a number by dragging cards into the stack.',
-  'n (the number), split (true: start apart), words (true), cols',
-  {'n': 347, 'split': True},
-  'Base-ten blocks → arrow cards that pull apart → expanded form and the digit\'s value.',
-  near='pvchart, partwhole')
 P('pvslide', 'Place value slider (× and ÷ by 10, 100, 1,000)', 8, 500, '3-5', '4.NBT.A.1, 5.NBT.A.1-2, 5.NBT.B.7',
   'Digits slide left or right across a place value chart when you multiply or divide by 10, 100 or 1,000.',
   'A place value chart with the problem\'s number in digit cards. Buttons × 10, × 100, ÷ 10, ÷ 1,000 animate every '
@@ -379,15 +389,6 @@ P('thousandgrid', 'Thousandths grid (decimal 1,000)', 15, 260, '4-5', '4.NF.C.6-
   {'shaded': 347},
   'Base-ten blocks with a big cube as 1 → the grid → decimal digits to three places.',
   near='decimalgrid, pvchart')
-P('countingstick', 'Counting stick', 16, 220, 'K-4', 'K.CC.A.1, 2.NBT.A.2, 3.OA.C.7, 4.OA.B.4',
-  'A stick of 10 sections for counting in steps; hide, jump to the middle, and derive facts (5 × 7 from 10 × 7).',
-  'A stick split into 10 equal parts, numbered 0 at one end and 10 × step at the other. Counting in the step reveals '
-  'each mark; the teacher can hide marks, point to a mark ("what is here?") and use the middle (5 × step) and the end '
-  '(10 × step) to work out nearby facts. Decimal or fraction steps too (0.1, 1/4).',
-  'step, from (0), hide (true: start hidden), marks (which to show), ask (mark index as "?")',
-  {'step': 7, 'hide': True, 'ask': [6]},
-  'Counting in a step together → the counting stick → times-table facts linked by doubling and halving.',
-  near='numberline, multchart, hundred')
 P('ratiotable', 'Ratio table', 17, 250, '4-5', '4.OA.A.2, 4.MD.A.1, 5.OA.B.3, 5.MD.A.1',
   'A two-row table you grow by × and + (1 pack = 6, 2 packs = 12, 10 packs = 60), with the moves shown.',
   'Two rows of linked values; students add columns by doubling, × 10, or adding two columns, and arrows show the move '
@@ -466,16 +467,6 @@ P('paperfold', 'Paper folding (strips and squares)', 25, 700, '1-5', '1.G.A.3, 2
   {'shape': 'strip', 'parts': 4, 'shade': 3, 'line': True},
   'Real paper folded in class -> the same fold on screen (creases -> ticks, overlap -> product) -> the fraction written.',
   near='fractionbar, numberline (den), grid')
-P('partmat', 'Part-whole mat with counters', 26, 500, 'PK-2', 'K.OA.A.1-5, 1.OA.B.3-4, 1.OA.C.6, 2.OA.B.2',
-  'A part-whole mat: counters start in the whole and are dragged out into the two parts and back again.',
-  'Three circles joined by lines (whole on top, left, right or bottom). The whole holds the counters (or pictures: bugs, '
-  'animals). Students drag them into the part circles; the numbers update ("5 is a part, 1 is a part, the whole is 6") '
-  'and "Slide back" returns them to show the whole is unchanged. Unknown part mode: some counters are hidden under a cup. '
-  'The virtual twin of the paper mat and counters, between real counters and the drawn part-whole model.',
-  'whole, parts [a, b], kind ("counter"|picture-counter kind), start ("whole"|"parts"), side ("top"|"left"|"right"|"bottom"), hide ("part": one part under a cup)',
-  {'whole': 6, 'parts': [5, 1], 'start': 'whole'},
-  'Real counters on a paper mat -> counters dragged on the virtual mat -> the numbers in the part-whole model and the number sentence.',
-  near='partwhole, counters, tenframe')
 
 # ---- early years (PK/K) — added 27 Nov at Tim's request: "make sure for PK and KG we have effective visual math tools
 #      for every lesson ... or at least conceptions of them"
@@ -607,20 +598,6 @@ P('numrods', 'Number rods (Cuisenaire-style, lengths 1 to 10)', 35, 200, 'PK-2',
   {'rods': [{'len': 4}], 'trains': [[2, 2]], 'units': True},
   'Real number rods lined up on the table -> rods snapping into trains on screen -> "4 is double 2" and number bonds.',
   near='unitmeasure, cube, numbertrack')
-P('sharemat', 'Share and group (deal one by one)', 32, 530, 'PK-3', 'K.OA.A.1 (readiness), 1.OA, 2.OA.C.3-4, 2.G.A.3 (readiness), 3.OA.A.2',
-  'A pile of objects dealt one at a time onto plates ("one for you, one for you") or taken away in groups of n until none are left; then "Is it fair?".',
-  'Share mode: a pile of total objects and groups plates (or children, boxes); tap Deal and one object goes to each plate in '
-  'turn, so the shares are always equal; the count under each plate grows; a leftover (remainder) is flagged. Group mode: '
-  'drag (or tap) a group of each objects into a new hoop until the pile is empty; the hoops are counted ("4 groups of 2"). '
-  'Fair-check mode: start with an uneven share (start [6, 4]) and move one object at a time until every plate has the same; '
-  'each plate\'s objects line up in a row so the rows can be matched. Halves mode: 2 plates, read as "half of 8 is 4". '
-  'Below, the words build: "8 shared between 2 is 4 each" (later "8 ÷ 2 = 4"). Reuses countmat counters and speech.',
-  'total (alias n), groups (plates; share mode), each (group mode; alias size), mode ("share"|"group"|"fair"|"groups"=group), pairs (true: line the two shares up in pairs to show the double / even-odd), deal ("one"|"drag"), start ([6, 4]: an uneven share to fix), '
-  'item (picture kind; alias kind), plate ("plate"|"child"|"box"|"hoop"), answer',
-  {'total': 8, 'groups': 2, 'mode': 'share', 'item': 'sweet', 'answer': 4},
-  'Dealing real sweets onto paper plates -> dealing on screen with the count under each plate -> "8 shared between 2 is 4" '
-  'and the bar model share later.',
-  near='equalgroups, barmodel (share), counters')
 P('pourfill', 'Fill and count (capacity with cups)', 33, 120, 'PK-2', 'K.MD.A.1, K.MD.A.2, 1.MD.A.2 (readiness), 2.MD.A.1 (readiness)',
   'Pour full cups (scoops, spoons) one at a time into a jug, bucket or bottle until it is full, and count the pours: "4 cups fill the jug".',
   'A container with a fill line at the top and a cup beside it. Tap Pour: the cup fills to its top line, tips into the '
@@ -677,7 +654,7 @@ PLACE = {
     'band': ['fractionstrips', 'numberline', 'barmodel', 'bar', 'fractionbar', 'fractionlines', 'numbertrack', 'rekenrek', 'numcards',
              'lineplot', 'mixedfrac'],
     'split': ['base10', 'bundles', 'pvchart', 'areatiles', 'areamodel', 'array', 'hundred', 'multchart', 'decimalgrid', 'column', 'grid',
-              'coordgrid', 'gridmap', 'patternblocks', 'tangram', 'volume', 'shapes3d', 'equalgroups'],
+              'coordgrid', 'gridmap', 'patternblocks', 'tangram', 'volume', 'shapes3d', 'equalgroups', 'partmat', 'sharemat'],
     'overlay': ['ruler', 'protractor', 'angle'],
 }
 for _pl, _keys in PLACE.items():
